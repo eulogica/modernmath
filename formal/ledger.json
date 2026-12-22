@@ -1561,12 +1561,26 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AccPt.map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "theorem",
+  "line": 24,
+  "labels": [
+   "prop:derived-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AccPt.nhds_inter",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
   "kind": "theorem",
   "line": 65,
   "labels": [
+   "prop:derived-sets-t1",
    "prop:preperfect-basic"
   ],
   "sha256": null,
@@ -2800,6 +2814,240 @@
   "line": 268,
   "labels": [
    "def:lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.isClosed_iteratedDerivedSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 127,
+  "labels": [
+   "prop:cantor-bendixson-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.isClosed_perfectKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 194,
+  "labels": [
+   "thm:perfect-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.iteratedDerivedSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 71,
+  "labels": [
+   "def:cantor-bendixson-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.iteratedDerivedSet_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 133,
+  "labels": [
+   "prop:cantor-bendixson-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.iteratedDerivedSet_constant_iff_preperfect",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 113,
+  "labels": [
+   "prop:cantor-bendixson-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.iteratedDerivedSet_limit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 102,
+  "labels": [
+   "def:cantor-bendixson-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.iteratedDerivedSet_mem_fixedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 157,
+  "labels": [
+   "prop:cantor-bendixson-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.iteratedDerivedSet_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 139,
+  "labels": [
+   "prop:cantor-bendixson-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.iteratedDerivedSet_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 95,
+  "labels": [
+   "def:cantor-bendixson-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.iteratedDerivedSet_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 86,
+  "labels": [
+   "def:cantor-bendixson-derivative"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.mem_fixedPoints_of_iteratedDerivedSet_succ_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 150,
+  "labels": [
+   "prop:cantor-bendixson-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.perfectKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 166,
+  "labels": [
+   "def:perfect-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.perfectKernel_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 201,
+  "labels": [
+   "thm:perfect-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.perfectKernel_eq_iteratedDerivedSet_of_mem_fixedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 214,
+  "labels": [
+   "def:perfect-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.perfectKernel_idem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 242,
+  "labels": [
+   "thm:perfect-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.perfectKernel_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 187,
+  "labels": [
+   "thm:perfect-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.perfectKernel_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 180,
+  "labels": [
+   "thm:perfect-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CantorBendixson.perfect_perfectKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "alias",
+  "line": 233,
+  "labels": [
+   "thm:perfect-kernel"
   ],
   "sha256": null,
   "group": 2,
@@ -8437,6 +8685,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.discrete_of_tendsto_cofinite_cocompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 188,
+  "labels": [
+   "prop:closed-discrete-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.div'",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Defs.lean",
@@ -8548,6 +8809,19 @@
   "line": 608,
   "labels": [
    "prop:connected-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.image_derivedSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:derived-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -9552,6 +9826,19 @@
   "line": 511,
   "labels": [
    "prop:relative-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousOn.isSeparable_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "prop:separable-pseudometrizable"
   ],
   "sha256": null,
   "group": 2,
@@ -12828,6 +13115,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Filter.codiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "def",
+  "line": 413,
+  "labels": [
+   "def:codiscrete-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.codiscreteWithin",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "def",
+  "line": 235,
+  "labels": [
+   "def:codiscrete-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.codiscreteWithin_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 298,
+  "labels": [
+   "prop:codiscrete-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Filter.cofinite",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Cofinite.lean",
@@ -13110,6 +13436,19 @@
   "line": 83,
   "labels": [
    "lem:ultraproduct-relation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.self_mem_codiscreteWithin",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 293,
+  "labels": [
+   "prop:codiscrete-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -21324,6 +21663,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "GδEmbedding.continuous_gδEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "lem:gdelta-closed-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GδEmbedding.gδEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "def",
+  "line": 271,
+  "labels": [
+   "lem:gdelta-closed-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GδEmbedding.isClosedEmbedding_gδEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "lem:gdelta-closed-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GδEmbedding.range_gδEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "lem:gdelta-closed-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasCardinalLT.exists_regular_cardinal_forall",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Cardinal/HasCardinalLT.lean",
@@ -23071,6 +23462,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClosed.isCompletelyMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "prop:completely-metrizable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.isCompletelyPseudoMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:completely-metrizable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosed.isCountablyCompact",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
@@ -23280,6 +23697,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClosed.relDerivedSet_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "prop:derived-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosed.sigmaCompactSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/SigmaCompact.lean",
@@ -23300,6 +23730,32 @@
   "line": 264,
   "labels": [
    "prop:stable-under-specialisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.tendsto_coe_cofinite_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 210,
+  "labels": [
+   "prop:closed-discrete-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.tendsto_coe_cofinite_of_isDiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 204,
+  "labels": [
+   "prop:closed-discrete-subsets"
   ],
   "sha256": null,
   "group": 2,
@@ -23762,6 +24218,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCompact.codiscreteWithin_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 538,
+  "labels": [
+   "prop:codiscrete-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsCompact.cthickening",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
@@ -23821,6 +24290,19 @@
   "line": 461,
   "labels": [
    "thm:tube-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.exists_countable_dense_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "prop:separable-pseudometrizable"
   ],
   "sha256": null,
   "group": 2,
@@ -23996,6 +24478,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCompact.finite_sdiff_of_mem_codiscreteWithin",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 524,
+  "labels": [
+   "prop:codiscrete-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsCompact.image",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -24122,6 +24617,19 @@
   "line": 520,
   "labels": [
    "thm:compact-countably-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.isSeparable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "prop:separable-pseudometrizable"
   ],
   "sha256": null,
   "group": 2,
@@ -24965,6 +25473,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsDiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Constructions.lean",
+  "kind": "structure",
+  "line": 269,
+  "labels": [
+   "def:discrete-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscrete.biUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 571,
+  "labels": [
+   "prop:closed-discrete-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscrete.iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 559,
+  "labels": [
+   "prop:closed-discrete-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscrete.image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 142,
+  "labels": [
+   "prop:discrete-subsets-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscrete.image_of_isOpenMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 124,
+  "labels": [
+   "prop:discrete-subsets-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscrete.image_of_isOpenMap_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:discrete-subsets-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscrete.isLocallyClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 172,
+  "labels": [
+   "prop:discrete-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscrete.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Constructions.lean",
+  "kind": "lemma",
+  "line": 652,
+  "labels": [
+   "prop:discrete-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscrete.preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "prop:discrete-subsets-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscrete.preimage'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 157,
+  "labels": [
+   "prop:discrete-subsets-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDiscrete.union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 565,
+  "labels": [
+   "prop:closed-discrete-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsGreatest.csSup_eq",
   "source": "mathlib",
   "file": "Mathlib/Order/ConditionallyCompletePartialOrder/Basic.lean",
@@ -25206,6 +25857,19 @@
   "line": 54,
   "labels": [
    "prop:continuity-gdelta"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGδ.setOfPred_irrational",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/Irrational.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:irrational-numbers-gdelta"
   ],
   "sha256": null,
   "group": 2,
@@ -26463,6 +27127,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOpen.isCompletelyMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "prop:complete-metric-open-set",
+   "thm:gdelta-polish"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsOpen.isConnected_iff_isPathConnected",
   "source": "mathlib",
   "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
@@ -26769,6 +27447,19 @@
   "line": 388,
   "labels": [
    "prop:open-map-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpenMap.isDiscrete_range",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "prop:discrete-subsets-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -27187,6 +27878,19 @@
   "line": 38,
   "labels": [
    "prop:connected-t1"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPreconnected.inter_derivedSet_nonempty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "lemma",
+  "line": 117,
+  "labels": [
+   "prop:derived-sets-t1"
   ],
   "sha256": null,
   "group": 2,
@@ -27958,6 +28662,19 @@
   "line": 318,
   "labels": [
    "prop:sequentially-compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSeqCompact.isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "prop:metrizable-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -32550,7 +33267,8 @@
   "kind": "lemma",
   "line": 1102,
   "labels": [
-   "prop:separating-embedding"
+   "prop:separating-embedding",
+   "thm:compact-metrizable"
   ],
   "sha256": null,
   "group": 2,
@@ -45071,6 +45789,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Perfect.subset_perfectKernel",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CantorBendixson.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "thm:perfect-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PerfectSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
@@ -47633,6 +48364,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PseudoMetricSpace.dist_ofPreNNDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Uniformity.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "lem:chain-pseudometric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PseudoMetricSpace.dist_ofPreNNDist_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Uniformity.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "lem:chain-pseudometric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PseudoMetricSpace.induced",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean",
@@ -47640,6 +48397,32 @@
   "line": 29,
   "labels": [
    "prop:induced-pseudometric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PseudoMetricSpace.le_two_mul_dist_ofPreNNDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Uniformity.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "lem:chain-pseudometric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PseudoMetricSpace.ofPreNNDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Uniformity.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "lem:chain-pseudometric"
   ],
   "sha256": null,
   "group": 2,
@@ -48044,6 +48827,45 @@
   "line": 1164,
   "labels": [
    "ex:metric-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.fromBinary",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "lem:binary-expansions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.fromBinary_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "lem:binary-expansions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.fromBinary_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "lem:binary-expansions"
   ],
   "sha256": null,
   "group": 2,
@@ -50238,6 +51060,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.Infinite.of_accPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 512,
+  "labels": [
+   "prop:derived-sets-t1"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.InjOn.exists_isOpen_superset",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -50271,6 +51106,19 @@
   "line": 489,
   "labels": [
    "prop:separable-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Subsingleton.isDiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "prop:discrete-subsets"
   ],
   "sha256": null,
   "group": 2,
@@ -52993,6 +53841,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.DiscreteTopology.metrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "instance",
+  "line": 212,
+  "labels": [
+   "ex:metrizable-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.GenerateOpen",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -53000,6 +53861,19 @@
   "line": 62,
   "labels": [
    "def:generated-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IndiscreteTopology.pseudoMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "instance",
+  "line": 112,
+  "labels": [
+   "ex:metrizable-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -53019,13 +53893,40 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.IsCompletelyMetrizableSpace.of_completeSpace_metrizable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "instance",
+  "line": 188,
+  "labels": [
+   "prop:completely-pseudometrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.IsCompletelyMetrizableSpace.pi_countable",
   "source": "mathlib",
   "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
   "kind": "instance",
   "line": 225,
   "labels": [
+   "prop:completely-metrizable-permanence",
    "prop:polish-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsCompletelyMetrizableSpace.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "instance",
+  "line": 239,
+  "labels": [
+   "prop:completely-metrizable-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -53038,7 +53939,112 @@
   "kind": "instance",
   "line": 231,
   "labels": [
+   "prop:completely-metrizable-permanence",
    "prop:polish-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsCompletelyMetrizableSpace.sum",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "instance",
+  "line": 246,
+  "labels": [
+   "prop:completely-metrizable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsCompletelyMetrizableSpace.toIsCompletelyPseudoMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "instance",
+  "line": 164,
+  "labels": [
+   "prop:completely-pseudometrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsCompletelyMetrizableSpace_of_isCompletelyPseudoMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "lemma",
+  "line": 170,
+  "labels": [
+   "prop:completely-pseudometrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsCompletelyPseudoMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "class",
+  "line": 55,
+  "labels": [
+   "def:completely-pseudometrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsCompletelyPseudoMetrizableSpace.of_completeSpace_pseudometrizable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "instance",
+  "line": 75,
+  "labels": [
+   "prop:completely-pseudometrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsCompletelyPseudoMetrizableSpace.pi_countable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "instance",
+  "line": 114,
+  "labels": [
+   "prop:completely-metrizable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsCompletelyPseudoMetrizableSpace.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "instance",
+  "line": 121,
+  "labels": [
+   "prop:completely-metrizable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsCompletelyPseudoMetrizableSpace.sum",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "instance",
+  "line": 128,
+  "labels": [
+   "prop:completely-metrizable-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -53266,6 +54272,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.IsSeparable.exists_countable_dense_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "prop:separable-pseudometrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.IsSeparable.iUnion",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -53350,6 +54369,7 @@
   "kind": "theorem",
   "line": 154,
   "labels": [
+   "prop:separable-pseudometrizable",
    "thm:separable-metric-spaces"
   ],
   "sha256": null,
@@ -53363,6 +54383,7 @@
   "kind": "theorem",
   "line": 205,
   "labels": [
+   "prop:separable-pseudometrizable",
    "thm:separable-metric-spaces"
   ],
   "sha256": null,
@@ -53638,6 +54659,32 @@
   "line": 1094,
   "labels": [
    "prop:basis-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.MetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "class",
+  "line": 125,
+  "labels": [
+   "def:metrizable-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.MetrizableSpace.subtype",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "instance",
+  "line": 149,
+  "labels": [
+   "prop:metrizable-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -54081,6 +55128,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.Opens.CompleteCopy",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "def",
+  "line": 152,
+  "labels": [
+   "prop:complete-metric-open-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Opens.CompleteCopy.dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:complete-metric-open-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Opens.CompleteCopy.dist_val_le_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "prop:complete-metric-open-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Opens.CompleteCopy.instCompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "instance",
+  "line": 217,
+  "labels": [
+   "prop:complete-metric-open-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Opens.CompleteCopy.instMetricSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Polish.lean",
+  "kind": "instance",
+  "line": 190,
+  "labels": [
+   "prop:complete-metric-open-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.Opens.coe_compl_eq_interior_compl",
   "source": "mathlib",
   "file": "Mathlib/Topology/Sets/Opens.lean",
@@ -54127,6 +55239,84 @@
   "line": 32,
   "labels": [
    "def:locally-compact-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.PseudoMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "class",
+  "line": 42,
+  "labels": [
+   "def:metrizable-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.PseudoMetrizableSpace.firstCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "instance",
+  "line": 91,
+  "labels": [
+   "prop:metrizable-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.PseudoMetrizableSpace.of_regularSpace_secondCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Urysohn.lean",
+  "kind": "instance",
+  "line": 112,
+  "labels": [
+   "thm:urysohn-metrization"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.PseudoMetrizableSpace.regularSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "instance",
+  "line": 108,
+  "labels": [
+   "prop:metrizable-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.PseudoMetrizableSpace.subtype",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "instance",
+  "line": 98,
+  "labels": [
+   "prop:metrizable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.PseudoMetrizableSpace.toMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "instance",
+  "line": 132,
+  "labels": [
+   "prop:metrizable-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -54237,6 +55427,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.complete_completelyMetrizableMetric",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "theorem",
+  "line": 200,
+  "labels": [
+   "def:completely-pseudometrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.complete_completelyPseudoMetrizableMetric",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "def:completely-pseudometrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.completelyMetrizableMetric",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "def",
+  "line": 196,
+  "labels": [
+   "def:completely-pseudometrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.completelyPseudoMetrizableMetric",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "def",
+  "line": 83,
+  "labels": [
+   "def:completely-pseudometrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.countable_cover_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -54296,6 +55538,32 @@
   "line": 366,
   "labels": [
    "prop:separable-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.exists_embedding_l_infty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Urysohn.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "thm:urysohn-metrization"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.exists_isInducing_l_infty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Urysohn.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "thm:urysohn-metrization"
   ],
   "sha256": null,
   "group": 2,
@@ -54510,6 +55778,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.metrizableSpaceMetric",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Uniformity.lean",
+  "kind": "abbrev",
+  "line": 274,
+  "labels": [
+   "def:metrizable-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.metrizableSpace_of_t3_secondCountable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Urysohn.lean",
+  "kind": "instance",
+  "line": 128,
+  "labels": [
+   "thm:urysohn-metrization"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.metrizableSpace_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "instance",
+  "line": 152,
+  "labels": [
+   "prop:metrizable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.metrizableSpace_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "instance",
+  "line": 139,
+  "labels": [
+   "prop:metrizable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.mkOfNhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -54562,6 +55882,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.pseudoMetrizableSpacePseudoMetric",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Uniformity.lean",
+  "kind": "abbrev",
+  "line": 263,
+  "labels": [
+   "def:metrizable-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.pseudoMetrizableSpaceUniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "abbrev",
+  "line": 55,
+  "labels": [
+   "thm:metrizable-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.pseudoMetrizableSpaceUniformity_countably_generated",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "thm:metrizable-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.pseudoMetrizableSpace_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "instance",
+  "line": 102,
+  "labels": [
+   "prop:metrizable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.pseudoMetrizableSpace_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "instance",
+  "line": 70,
+  "labels": [
+   "prop:metrizable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.secondCountableTopology_iInf",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -54601,6 +55986,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.t2Space_of_metrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "instance",
+  "line": 135,
+  "labels": [
+   "prop:metrizable-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.upgradeIsCompletelyMetrizable",
   "source": "mathlib",
   "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
@@ -54608,6 +56006,19 @@
   "line": 210,
   "labels": [
    "def:polish-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.upgradeIsCompletelyPseudoMetrizable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "def:completely-pseudometrizable"
   ],
   "sha256": null,
   "group": 2,
@@ -54699,6 +56110,32 @@
   "line": 161,
   "labels": [
    "def:open-closed-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsClosedEmbedding.IsCompletelyMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:completely-metrizable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsClosedEmbedding.IsCompletelyPseudoMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "prop:completely-metrizable-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -55226,6 +56663,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsEmbedding.image_mem_codiscreteWithin",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 483,
+  "labels": [
+   "prop:codiscrete-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsEmbedding.inclusion",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -55233,6 +56683,19 @@
   "line": 625,
   "labels": [
    "prop:subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsEmbedding.isSeparable_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:separable-pseudometrizable"
   ],
   "sha256": null,
   "group": 2,
@@ -55272,6 +56735,19 @@
   "line": 164,
   "labels": [
    "prop:totally-disconnected-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsEmbedding.metrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:metrizable-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -55605,6 +57081,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsInducing.isDiscrete_range",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 145,
+  "labels": [
+   "prop:discrete-subsets-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsInducing.isEmbedding",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -55664,6 +57153,19 @@
   "line": 338,
   "labels": [
    "thm:connected-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.isSeparable_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
+  "kind": "lemma",
+  "line": 213,
+  "labels": [
+   "prop:separable-pseudometrizable"
   ],
   "sha256": null,
   "group": 2,
@@ -55781,6 +57283,19 @@
   "line": 585,
   "labels": [
    "prop:product-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.pseudoMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:metrizable-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -58533,6 +60048,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UniformSpace.metricSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Uniformity.lean",
+  "kind": "abbrev",
+  "line": 252,
+  "labels": [
+   "thm:metrizable-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.metrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Uniformity.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "thm:metrizable-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.metrizable_uniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Uniformity.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:metrizable-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.pseudoMetricSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Uniformity.lean",
+  "kind": "abbrev",
+  "line": 245,
+  "labels": [
+   "thm:metrizable-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.pseudoMetrizableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Metrizable/Basic.lean",
+  "kind": "instance",
+  "line": 47,
+  "labels": [
+   "thm:metrizable-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "UniformSpace.secondCountable_of_separable",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
@@ -60942,6 +62522,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "accPt_principal_iff_clusterPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ClusterPt.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "prop:derived-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "acc_def",
   "source": "mathlib",
   "file": "Mathlib/Order/WellFounded.lean",
@@ -61503,6 +63096,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "cantorToHilbert",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "lem:binary-expansions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorToHilbert_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "lem:binary-expansions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cantorToHilbert_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "lem:binary-expansions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "cantorToTernary_ne_one",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -61738,6 +63370,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "closure_eq_self_union_derivedSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "prop:derived-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "closure_indiscrete",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -61907,6 +63552,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "codiscreteWithin_eq_bot_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 497,
+  "labels": [
+   "prop:codiscrete-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "codiscreteWithin_iff_locallyEmptyComplementWithin",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 316,
+  "labels": [
+   "prop:codiscrete-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "codiscreteWithin_iff_locallyFiniteComplementWithin",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 358,
+  "labels": [
+   "prop:codiscrete-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "codiscrete_eq_cofinite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 549,
+  "labels": [
+   "prop:codiscrete-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "coinduced_compose",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -61966,6 +63663,19 @@
   "line": 833,
   "labels": [
    "thm:alexander-subbase"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compactSpace_iff_seqCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 418,
+  "labels": [
+   "prop:metrizable-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -62137,6 +63847,32 @@
   "labels": [
    "prop:pseudocomplement-rules",
    "thm:regular-boolean"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compl_finite_mem_codiscreteWithin",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 400,
+  "labels": [
+   "prop:codiscrete-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compl_mem_codiscrete_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 475,
+  "labels": [
+   "prop:codiscrete-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -63562,6 +65298,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "dense_irrational",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/Irrational.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:irrational-numbers-gdelta"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "dense_of_mem_residual",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -63653,6 +65402,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "derivedSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "def:derived-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "derivedSet_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "lemma",
+  "line": 94,
+  "labels": [
+   "prop:derived-sets-t1"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "derivedSet_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "prop:derived-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "derivedSet_subset_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "prop:derived-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "derivedSet_union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "lemma",
+  "line": 41,
+  "labels": [
+   "prop:derived-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "discreteTopology_bot",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -63712,6 +65526,19 @@
   "line": 386,
   "labels": [
    "prop:discrete-indiscrete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "discreteTopology_of_noAccPts",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 58,
+  "labels": [
+   "prop:discrete-subsets"
   ],
   "sha256": null,
   "group": 2,
@@ -63972,6 +65799,19 @@
   "line": 187,
   "labels": [
    "prop:baire-comeagre"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eventually_residual_irrational",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/Irrational.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "prop:irrational-numbers-gdelta"
   ],
   "sha256": null,
   "group": 2,
@@ -64343,6 +66183,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_nat_bool_continuous_surjective_of_compact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:hausdorff-alexandroff"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_nat_nat_continuous_surjective_of_completeSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
@@ -64402,6 +66255,19 @@
   "line": 259,
   "labels": [
    "cor:perfect-subset-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_retractionCantorSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:hausdorff-alexandroff"
   ],
   "sha256": null,
   "group": 2,
@@ -65660,6 +67526,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isClosed_and_discrete_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "prop:closed-discrete-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClosed_cantorSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -65706,6 +67585,19 @@
   "line": 603,
   "labels": [
    "prop:connected-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_derivedSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "prop:derived-sets-t1"
   ],
   "sha256": null,
   "group": 2,
@@ -65803,6 +67695,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isClosed_iff_derivedSet_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "lemma",
+  "line": 70,
+  "labels": [
+   "prop:derived-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClosed_iff_ultrafilter",
   "source": "mathlib",
   "file": "Mathlib/Topology/Ultrafilter.lean",
@@ -65837,6 +67742,19 @@
   "line": 256,
   "labels": [
    "prop:nowhere-dense"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_of_subset_discrete_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "prop:closed-discrete-subsets"
   ],
   "sha256": null,
   "group": 2,
@@ -65902,6 +67820,19 @@
   "line": 155,
   "labels": [
    "prop:open-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_sdiff_of_codiscreteWithin",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "prop:codiscrete-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -66139,6 +68070,7 @@
   "kind": "theorem",
   "line": 415,
   "labels": [
+   "prop:metrizable-spaces",
    "thm:compact-metric-spaces"
   ],
   "sha256": null,
@@ -66378,6 +68310,97 @@
   "line": 186,
   "labels": [
    "thm:stone-cech-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isDiscrete_iff_discreteTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Constructions.lean",
+  "kind": "lemma",
+  "line": 272,
+  "labels": [
+   "def:discrete-subset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isDiscrete_iff_forall_mem_exists_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:discrete-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isDiscrete_iff_forall_mem_exists_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:discrete-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isDiscrete_iff_forall_subset_exists_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:discrete-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isDiscrete_iff_nhdsNE",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "prop:discrete-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isDiscrete_of_codiscreteWithin",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "prop:codiscrete-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isDiscrete_univ_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 117,
+  "labels": [
+   "prop:discrete-subsets"
   ],
   "sha256": null,
   "group": 2,
@@ -68332,6 +70355,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mem_codiscrete'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 471,
+  "labels": [
+   "prop:codiscrete-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_codiscreteWithin_accPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 288,
+  "labels": [
+   "def:codiscrete-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_codiscreteWithin_iff_forall_mem_nhdsNE",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "prop:codiscrete-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_codiscrete_accPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 467,
+  "labels": [
+   "def:codiscrete-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_codiscrete_subtype_iff_mem_codiscreteWithin",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 492,
+  "labels": [
+   "prop:codiscrete-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_derivedSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "lemma",
+  "line": 39,
+  "labels": [
+   "def:derived-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mem_interior_iff_mem_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Neighborhoods.lean",
@@ -69466,6 +71567,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "perfect_iff_eq_derivedSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "lemma",
+  "line": 113,
+  "labels": [
+   "prop:derived-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "perfectlyNormalSpace_iff_forall_isClosed_preimage_zero",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/PerfectlyNormal.lean",
@@ -69596,6 +71710,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "preperfect_iff_eq_relDerivedSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "lemma",
+  "line": 110,
+  "labels": [
+   "prop:derived-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "preperfect_iff_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
@@ -69616,6 +71743,19 @@
   "line": 147,
   "labels": [
    "thm:preperfect-iff-perfect-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "preperfect_iff_subset_derivedSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "lemma",
+  "line": 107,
+  "labels": [
+   "prop:derived-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -69838,6 +71978,32 @@
   "line": 84,
   "labels": [
    "thm:regular-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "relDerivedSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:derived-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "relDerivedSet_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DerivedSet.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "def:derived-set"
   ],
   "sha256": null,
   "group": 2,
@@ -70870,6 +73036,19 @@
   "line": 786,
   "labels": [
    "thm:completely-normal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_cofinite_cocompact_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteSubset.lean",
+  "kind": "lemma",
+  "line": 182,
+  "labels": [
+   "prop:closed-discrete-subsets"
   ],
   "sha256": null,
   "group": 2,

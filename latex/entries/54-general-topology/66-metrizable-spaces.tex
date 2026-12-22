@@ -1,0 +1,204 @@
+\section{Metrizable spaces}\label{sec:metrizable-spaces}
+
+A topological space is metrizable if its topology comes from a metric (Definition~\ref{def:metrizable-space}). This entry collects the topological properties of such spaces (Proposition~\ref{prop:metrizable-spaces}) and the operations under which they are stable
+(Proposition~\ref{prop:metrizable-permanence}). It contains two metrisation theorems. A uniformity comes from a pseudometric if and only if it has a countable fundamental system of entourages (Theorem~\ref{thm:metrizable-uniformity}), and a second countable space is metrizable if and only if it is a $T_3$ space,
+which is Urysohn's metrisation theorem (Theorem~\ref{thm:urysohn-metrization}). For compact Hausdorff spaces, metrizable and second countable mean the same (Theorem~\ref{thm:compact-metrizable}).
+
+Most results are stated for pseudometrics, and those for metrics follow with the $T_0$ axiom. Spaces that are metrizable by a complete metric are treated in Section~\ref{sec:completely-metrizable-spaces}.
+
+\begin{definition}[Metrizable space, pseudometrizable space]\label{def:metrizable-space}
+\uses{def:metric-topology, def:metric-space}
+Let $X$ be a topological space. A pseudometric or metric on $X$ is \emph{compatible} with the topology of $X$ if its topology (Definition~\ref{def:metric-topology}) is the topology of $X$. The space $X$ is \emph{pseudometrizable} if there is a compatible pseudometric on $X$
+\cite[Chapter~4, p.~124]{Kelley1975}, and \emph{metrizable} if there is a compatible metric on $X$ \cite[Section~4.1, p.~249]{Engelking1989}.
+\end{definition}
+
+\begin{proposition}[Properties of pseudometrizable spaces]\label{prop:metrizable-spaces}
+\uses{def:metrizable-space, def:t0-t1-spaces, def:hausdorff-space, def:separation-quotient, def:countability-axioms, def:regular-space, def:perfectly-normal, def:paracompact-space, def:compact-space, def:sequentially-compact}
+Let $X$ be a topological space.
+\begin{enumerate}
+\item $X$ is metrizable if and only if it is a pseudometrizable $T_0$ space, and then every compatible pseudometric on $X$ is a metric \cite[Chapter~4, p.~124]{Kelley1975}. In particular metrizable spaces are Hausdorff spaces.
+\item $X$ is pseudometrizable if and only if its separation quotient is metrizable.
+\item If $X$ is pseudometrizable, it is first countable, regular, perfectly normal and paracompact.
+\item If $X$ is pseudometrizable, a subset of $X$ is compact if and only if it is sequentially compact. In particular $X$ is a compact space if and only if every sequence in $X$ has a convergent subsequence.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:metric-perfectly-normal, prop:metric-identification, thm:separation-quotient, prop:induced-pseudometric, prop:metric-balls, thm:stone-paracompact, thm:compact-metric-spaces, prop:normal-criteria}
+(1) is Theorem~\ref{thm:metric-perfectly-normal}(2).
+
+(2) If $d$ is a compatible pseudometric on $X$, the separation quotient $X_0$ has a compatible metric by Proposition~\ref{prop:metric-identification}. Conversely the canonical map $X\to X_0$ is inducing (Theorem~\ref{thm:separation-quotient}(1)), and so a compatible metric on $X_0$ gives a
+compatible pseudometric on $X$ (Proposition~\ref{prop:induced-pseudometric}(2)).
+
+(3) The space is first countable by Proposition~\ref{prop:metric-balls}(2), perfectly normal by Theorem~\ref{thm:metric-perfectly-normal}(1) and paracompact by Theorem~\ref{thm:stone-paracompact}. It is regular, because the closed balls about a point are closed neighbourhoods that form a fundamental system of
+neighbourhoods (Proposition~\ref{prop:metric-balls}(2) and (3)).
+
+(4) is contained in Theorem~\ref{thm:compact-metric-spaces}.
+\end{proof}
+
+\begin{proposition}[Permanence of metrizability]\label{prop:metrizable-permanence}
+\uses{def:metrizable-space, def:embedding, def:product-topology, def:sum-topology, def:subspace}
+Let $X$ be a topological space.
+\begin{enumerate}
+\item If there is an inducing map from $X$ to a pseudometrizable space, then $X$ is pseudometrizable. If there is an embedding of $X$ into a metrizable space, then $X$ is metrizable. In particular subspaces of pseudometrizable spaces, or of metrizable spaces, are pseudometrizable, or
+metrizable \cite[Section~4.2, p.~258]{Engelking1989}.
+\item The product of a countable family of pseudometrizable spaces is pseudometrizable \cite[Chapter~4, Theorem~14]{Kelley1975}, and the product of a countable family of metrizable spaces is metrizable \cite[Theorem~4.2.2]{Engelking1989}.
+\item The sum of a family of pseudometrizable spaces is pseudometrizable, and the sum of a family of metrizable spaces is metrizable \cite[Theorem~4.2.1]{Engelking1989}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:induced-pseudometric, prop:metric-identification, prop:countable-product-metric, prop:initial-topologies, prop:extended-pseudometrics, thm:separation-quotient}
+(1) follows from Proposition~\ref{prop:induced-pseudometric}.
+
+(2) For metrizable spaces this is Proposition~\ref{prop:countable-product-metric}(2). Let $(X_i)_{i\in I}$ be a countable family of pseudometrizable spaces, and let $\pi_i\colon X_i\to Y_i$ be their separation quotients. The spaces $Y_i$ are metrizable by Proposition~\ref{prop:metric-identification}, and
+the maps $\pi_i$ are inducing (Theorem~\ref{thm:separation-quotient}(1)). The topology of $\prod_iX_i$ is the coarsest one for which all the projections to the spaces $X_i$ are continuous. As $\pi_i$ is inducing, it is also the coarsest one for which all the maps $x\mapsto\pi_i(x_i)$ are continuous
+(Proposition~\ref{prop:initial-topologies}). So the map $\prod_iX_i\to\prod_iY_i$ with components $\pi_i$ is inducing, and the claim follows from (1).
+
+(3) Let $(X_i)_{i\in I}$ be a family of spaces with compatible pseudometrics $d_i$. By Proposition~\ref{prop:extended-pseudometrics}(3) the topology of the sum is the topology of an extended pseudometric $d$, and by part (1) of the same proposition it is also the topology of the pseudometric
+$\min(1,d)$. If all the $d_i$ are metrics, $\min(1,d)$ is a metric.
+\end{proof}
+
+\begin{lemma}[Pseudometrics from chains]\label{lem:chain-pseudometric}
+\uses{def:metric-space}
+Let $X$ be a set and $r\colon X\times X\to[0,\infty)$ a map with $r(x,x)=0$ and $r(x,y)=r(y,x)$ for all $x,y\in X$. For $x,y\in X$ let $d(x,y)$ be the infimum of the sums
+\[
+r(x_0,x_1)+r(x_1,x_2)+\dots+r(x_{n-1},x_n)
+\]
+over all $n\ge1$ and all finite sequences $x_0,\dots,x_n$ in $X$ with $x_0=x$ and $x_n=y$.
+\begin{enumerate}
+\item The map $d$ is a pseudometric on $X$, and $d(x,y)\le r(x,y)$ for all $x,y\in X$.
+\item Suppose that $r(w,z)\le2\max\bigl(r(w,x),r(x,y),r(y,z)\bigr)$ for all $w,x,y,z\in X$. Then $r(x,y)\le2d(x,y)$ for all $x,y\in X$.
+\end{enumerate}
+This is contained in the proof of \cite[Chapter~6, Lemma~12]{Kelley1975}.
+\end{lemma}
+
+\begin{proof}
+(1) The sequence $x,y$ gives $d(x,y)\le r(x,y)$, and so $d(x,x)=0$. A sequence from $x$ to $y$, read backwards, is a sequence from $y$ to $x$ with the same sum. A sequence from $x$ to $y$ and one from $y$ to $z$ give together a sequence from $x$ to $z$, whose sum is the sum of the two sums. So $d$ is symmetric and
+the triangle inequality holds.
+
+(2) Let $x_0,\dots,x_n$ be a finite sequence in $X$ with $n\ge1$, put $a_i=r(x_i,x_{i+1})$ and $S=a_0+\dots+a_{n-1}$. We show that $r(x_0,x_n)\le2S$ by induction on $n$. This is clear for $n=1$. Let $n\ge2$, and let $m$ be the largest number in $\{0,\dots,n-1\}$ with $a_0+\dots+a_{m-1}\le\frac12S$. The number
+$m=0$ has this property, because the empty sum is $0$. If $m<n-1$, then $a_0+\dots+a_m>\frac12S$, and hence $a_{m+1}+\dots+a_{n-1}<\frac12S$. If $m=n-1$, the last sum is empty. By the induction hypothesis $r(x_0,x_m)\le S$ and $r(x_{m+1},x_n)\le S$; if $m=0$, or if $m=n-1$, one of the two numbers is $0$. Moreover
+$r(x_m,x_{m+1})=a_m\le S$. The assumption gives $r(x_0,x_n)\le2S$.
+\end{proof}
+
+\begin{theorem}[Metrisation of uniformities]\label{thm:metrizable-uniformity}
+\uses{def:metrizable-space, def:uniform-structure, prop:metric-balls, def:t0-t1-spaces, def:metric-space}
+Let $X$ be a set.
+\begin{enumerate}
+\item A uniformity on $X$ is the uniformity of a pseudometric (Proposition~\ref{prop:metric-balls}(5)) if and only if it has a countable fundamental system of entourages, that is, a sequence of entourages $V_1,V_2,\dots$ such that every entourage contains some $V_n$ \cite[Chapter~6, Theorem~13]{Kelley1975}. If moreover the
+topology of the uniformity is $T_0$, every such pseudometric is a metric \cite[Theorem~8.1.21]{Engelking1989}.
+\item A topology on $X$ is pseudometrizable if and only if it is the topology of a uniformity on $X$ with a countable fundamental system of entourages. It is metrizable if and only if moreover it is a $T_0$ topology.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{lem:chain-pseudometric, prop:metric-balls, prop:metrizable-spaces}
+(1) The uniformity of a pseudometric $d$ has the fundamental system of the entourages $\{d<\frac1n\}$ with $n\ge1$. Conversely, let $V_1,V_2,\dots$ be a fundamental system of entourages of a uniformity on $X$. Put $U_0=X\times X$, and choose symmetric entourages $U_1,U_2,\dots$ with
+\[
+U_n\circ U_n\circ U_n\subseteq U_{n-1}\qquad\text{and}\qquad U_n\subseteq V_n
+\]
+for all $n\ge1$. As every $U_n$ contains the diagonal, $U_n\subseteq U_{n-1}$. For $x,y\in X$ let $r(x,y)$ be the infimum of the numbers $2^{-n}$ with $(x,y)\in U_n$. Then $r(x,y)\le2^{-n}$ if and only if $(x,y)\in U_n$. The map $r$ is symmetric, and $r(x,x)=0$.
+
+Let $w,x,y,z\in X$ and let $t$ be the maximum of $r(w,x)$, $r(x,y)$ and $r(y,z)$. If $t=2^{-n}$ with $n\ge1$, the three pairs lie in $U_n$. So $(w,z)\in U_{n-1}$ and $r(w,z)\le2t$. If $t=0$, the same argument for all $n$ gives $r(w,z)=0$. If $t=1$, then $r(w,z)\le1\le2t$. By Lemma~\ref{lem:chain-pseudometric} there is a
+pseudometric $d$ on $X$ with $\frac12r\le d\le r$. Hence
+\[
+\{d<2^{-n-1}\}\subseteq U_n\subseteq\{d\le2^{-n}\}
+\]
+for all $n$, and the uniformity of $d$ is the given one. If the topology is $T_0$, then $d$ is a metric by Proposition~\ref{prop:metrizable-spaces}(1).
+
+(2) The topology of a pseudometric is the topology of its uniformity (Proposition~\ref{prop:metric-balls}(5)). So the first claim follows from (1), and the second one from Proposition~\ref{prop:metrizable-spaces}(1).
+\end{proof}
+
+According to \cite[Chapter~6, Note~14]{Kelley1975}, part (2) goes back to Alexandroff and Urysohn, a uniform form of the result was first proved by Chittenden, whose proof was simplified by A.~H.~Frink and by Aronszajn, and part (1) appears in this form first in Weil's monograph on uniform spaces. The same construction gives left-invariant metrics on
+topological groups (Theorem~\ref{thm:birkhoff-kakutani}).
+
+\begin{proposition}[Separable subsets of pseudometrizable spaces]\label{prop:separable-pseudometrizable}
+\uses{def:metrizable-space, def:separable, def:countability-axioms, def:lindelof, def:embedding, def:sigma-compact, def:subspace, def:dense, def:compact-space, def:continuous-map}
+Let $X$ be a pseudometrizable space and $A\subseteq X$.
+\begin{enumerate}
+\item The following are equivalent: the set $A$ is separable; $A$ has a countable subset that is dense in $A$; the subspace $A$ is second countable; the subspace $A$ is a Lindelöf space. In particular $X$ is separable if and only if it is second countable, and if and only if it is a Lindelöf
+space \cite[Corollary~4.1.16]{Engelking1989}.
+\item If $A$ is compact, or $\sigma$-compact, then $A$ is separable.
+\item If $f\colon Y\to X$ is an inducing map and $A$ is separable, then $f^{-1}(A)$ is separable.
+\item If $A$ is separable and $f$ is a continuous map of the subspace $A$ to a topological space $Y$, then $f(A)$ is separable.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:separable-metric-spaces, prop:induced-pseudometric, prop:sigma-compact-sets, prop:second-countable, prop:separable-spaces, prop:separable-sets}
+(1) A compatible pseudometric on $X$ gives a compatible pseudometric on the subspace $A$ (Proposition~\ref{prop:induced-pseudometric}(2)). So the claim is contained in Theorem~\ref{thm:separable-metric-spaces}.
+
+(2) A $\sigma$-compact set is Lindelöf (Proposition~\ref{prop:sigma-compact-sets}(5)).
+
+(3) The map $f^{-1}(A)\to A$ given by $f$ is inducing, and $A$ is second countable by (1). So the subspace $f^{-1}(A)$ is second countable (Proposition~\ref{prop:second-countable}(3)), and hence separable.
+
+(4) The subspace $A$ is separable by (1), and so is its continuous image $f(A)$ (Proposition~\ref{prop:separable-spaces}(2)). A separable subspace is a separable set (Proposition~\ref{prop:separable-sets}(1)).
+\end{proof}
+
+The \emph{Hilbert cube} is the product $[0,1]^{\mathbb{N}}$. Let $\ell^\infty$ be the space of all bounded sequences of real numbers with the metric $d(s,t)=\sup_n|s_n-t_n|$.
+
+\begin{theorem}[Urysohn's metrisation theorem]\label{thm:urysohn-metrization}
+\uses{def:metrizable-space, def:countability-axioms, def:regular-space, def:embedding, def:metric-space, def:product-topology}
+Let $X$ be a second countable topological space.
+\begin{enumerate}
+\item $X$ is pseudometrizable if and only if it is regular. In this case there are inducing maps $X\to[0,1]^{\mathbb{N}}$ and $X\to\ell^\infty$.
+\item $X$ is metrizable if and only if it is a $T_3$ space \cite[Theorem~4.2.9]{Engelking1989}, \cite[Theorem~1.1]{Kechris1995}. In this case there are embeddings $X\to[0,1]^{\mathbb{N}}$ and $X\to\ell^\infty$.
+\end{enumerate}
+Urysohn proved that a second countable Hausdorff space is metrizable if and only if it is normal \cite[p.~310]{Urysohn1925a}. Tychonoff showed that every regular second countable Hausdorff space is normal, and so it is enough to assume regularity \cite{Tychonoff1926}.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:metrizable-spaces, thm:regular-lindelof-normal, prop:regular-bases, thm:urysohn-lemma, prop:metrizable-permanence, prop:embeddings, prop:t0-criteria}
+Pseudometrizable spaces are regular, and metrizable spaces are $T_3$ spaces, by Proposition~\ref{prop:metrizable-spaces}. Let now $X$ be regular. Then $X$ is normal by Theorem~\ref{thm:regular-lindelof-normal}(2). Let $\mathcal{B}$ be a countable base of $X$, and let $(U_n,V_n)_{n\in\mathbb{N}}$ be a sequence in which every pair
+$(U,V)$ of sets of $\mathcal{B}$ with $\overline{U}\subseteq V$ occurs; if there is no such pair, then $X$ is empty and the claims are clear. By Urysohn's lemma (Theorem~\ref{thm:urysohn-lemma}) there are continuous functions $f_n\colon X\to[0,1]$ with $f_n=0$ on $\overline{U_n}$ and $f_n=1$ on $X\setminus V_n$.
+
+Let $f\colon X\to[0,1]^{\mathbb{N}}$ be the map $x\mapsto(f_n(x))_n$, and $g\colon X\to\ell^\infty$ the map $x\mapsto(2^{-n}f_n(x))_n$. The map $f$ is continuous. The map $g$ is continuous too: for $x\in X$ and $N\in\mathbb{N}$ the points $y$ with $|f_n(y)-f_n(x)|\le2^{-N}$ for all $n<N$ form a neighbourhood of $x$, and for them
+$d(g(x),g(y))\le2^{-N}$. To show that $f$ and $g$ are inducing, let $W\subseteq X$ be open and $x\in W$. There is $V\in\mathcal{B}$ with $x\in V\subseteq W$, and by Proposition~\ref{prop:regular-bases} there is $U\in\mathcal{B}$ with $x\in U$ and $\overline{U}\subseteq V$. Let $(U,V)=(U_n,V_n)$. Then $f_n(x)=0$, and
+$f_n(y)<1$ implies $y\in V\subseteq W$. The sets $\{t:t_n<1\}\subseteq[0,1]^{\mathbb{N}}$ and $\{s:s_n<2^{-n}\}\subseteq\ell^\infty$ are open, they contain $f(x)$ and $g(x)$, and their inverse images under $f$ and $g$ are contained in $W$.
+
+The spaces $[0,1]^{\mathbb{N}}$ and $\ell^\infty$ are metrizable, so $X$ is pseudometrizable by Proposition~\ref{prop:metrizable-permanence}(1). If $X$ is a $T_3$ space, it is a $T_0$ space. Then $f$ and $g$ are injective, because two points with the same image under an inducing map are inseparable. So they are embeddings, and $X$ is metrizable.
+\end{proof}
+
+\begin{theorem}[Compact metrizable spaces]\label{thm:compact-metrizable}
+\uses{def:metrizable-space, def:compact-space, def:hausdorff-space, def:countability-axioms, def:continuous-map, def:homeomorphism, def:subspace, def:product-topology}
+\begin{enumerate}
+\item For a compact Hausdorff space $X$ the following are equivalent:
+\begin{enumerate}
+\item[(a)] $X$ is metrizable;
+\item[(b)] $X$ is second countable;
+\item[(c)] there is a countable set of continuous functions $X\to[0,1]$ such that for any two different points $x,y\in X$ one of them has different values at $x$ and $y$;
+\item[(d)] $X$ is homeomorphic to a closed subspace of the Hilbert cube.
+\end{enumerate}
+The equivalence of \textup{(a)} and \textup{(b)} is due to Urysohn \cite[p.~275]{Urysohn1924}; see \cite[Theorem~4.2.8]{Engelking1989}.
+\item Let $f\colon X\to Y$ be a continuous surjective map of a compact metrizable space $X$ onto a Hausdorff space $Y$. Then $Y$ is compact and metrizable \cite[Satz~VI, p.~562]{Alexandroff1927}.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:compact-metric-spaces, thm:compact-normal, thm:urysohn-metrization, prop:compact-sets, thm:compact-sets-hausdorff, prop:separating-embedding, thm:compact-to-hausdorff}
+(1) If $X$ is metrizable, it is second countable by Theorem~\ref{thm:compact-metric-spaces}. If $X$ is second countable, it is a $T_3$ space (Theorem~\ref{thm:compact-normal}), and by Theorem~\ref{thm:urysohn-metrization}(2) there is an embedding of $X$ into the Hilbert cube. Its image is compact
+(Proposition~\ref{prop:compact-sets}(3)) and therefore closed (Theorem~\ref{thm:compact-sets-hausdorff}). If $X$ is a subspace of the Hilbert cube, the coordinates are functions as in (c). Finally (c) implies (a) by Proposition~\ref{prop:separating-embedding}(2).
+
+(2) The space $Y$ is compact by Proposition~\ref{prop:compact-sets}(3), and $f$ is closed by Theorem~\ref{thm:compact-to-hausdorff}(1). By (1) there is a countable base $\mathcal{B}$ of $X$, and we may assume that finite unions of sets of $\mathcal{B}$ belong to $\mathcal{B}$. For $V\in\mathcal{B}$ the set $V^*=Y\setminus f(X\setminus V)$ is open,
+and $V^*\subseteq f(V)$. We show that the sets $V^*$ form a base of $Y$. Let $W\subseteq Y$ be open and $y\in W$. The set $f^{-1}(y)$ is closed in $X$ and therefore compact. It is covered by finitely many sets of $\mathcal{B}$ that are contained in $f^{-1}(W)$, and so there is $V\in\mathcal{B}$ with
+$f^{-1}(y)\subseteq V\subseteq f^{-1}(W)$. Then $y\in V^*\subseteq f(V)\subseteq W$. So $Y$ is second countable, and metrizable by (1).
+\end{proof}
+
+The nonempty spaces in (2) are the continuous images of the Cantor space in Hausdorff spaces (Corollary~\ref{cor:images-of-cantor-space}).
+
+\begin{example}\label{ex:metrizable-spaces}
+\uses{def:metrizable-space, prop:metrizable-spaces, prop:separable-pseudometrizable}
+\begin{enumerate}
+\item A discrete space is metrizable, with $d(x,y)=1$ for $x\ne y$. An indiscrete space is pseudometrizable, with $d=0$. It is metrizable only if it has at most one point.
+\item The spaces $[0,\infty]$ and $[-\infty,\infty]$ are metrizable, because they are homeomorphic to $[0,1]$.
+\item If $I$ is uncountable, the compact Hausdorff space $\{0,1\}^I$ is not metrizable. In fact it is not first countable. A neighbourhood of a point $x$ contains all points $y$ with $y_i=x_i$ for all $i$ in a certain finite set. So for a sequence of neighbourhoods of $x$ there is a countable set $J\subseteq I$ such that all points $y$
+with $y_i=x_i$ for $i\in J$ belong to every neighbourhood of the sequence. If $j\in I\setminus J$, the neighbourhood $\{y:y_j=x_j\}$ of $x$ contains none of them.
+\item The \emph{Sorgenfrey line} is the set $\mathbb{R}$ with the topology that has the intervals $[a,b)$ as a base. It is first countable, and the rational numbers are dense in it. It is not second countable: if $\mathcal{B}$ is a base, for every $x\in\mathbb{R}$ there is $U_x\in\mathcal{B}$ with $x\in U_x\subseteq[x,x+1)$, and $U_x\ne U_y$ for $x\ne y$
+because $x=\min U_x$. So by Proposition~\ref{prop:separable-pseudometrizable}(1) it is not pseudometrizable \cite[Examples~1.2.2 and~1.3.9]{Engelking1989}.
+\end{enumerate}
+\end{example}
+
+% formalisation-note
+
+Most of the statements are formalised in Mathlib, in the files \texttt{Basic.lean}, \texttt{Uniformity.lean} and \texttt{Urysohn.lean} of the folder \texttt{Topology/Metrizable}, by Yury Kudryashov, and \texttt{Topology/Sequences.lean}, by Jan-David Salchow, Patrick Massot and Yury Kudryashov. Of Theorem~\ref{thm:compact-metrizable} Mathlib has one implication, in \texttt{Topology/MetricSpace/PiNat.lean}, by Sébastien Gouëzel.

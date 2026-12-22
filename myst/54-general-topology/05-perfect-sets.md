@@ -24,7 +24,9 @@ ternary Cantor set, which is homeomorphic to the Cantor space
 ({prf:ref}`def-cantor-set`, {prf:ref}`prop-cantor-set-basic` and
 {prf:ref}`thm-cantor-set-ternary` and {prf:ref}`thm-cantor-set-homeomorphic`), as
 the Cantor space is to its own countable power
-({prf:ref}`prop-cantor-space-power`).
+({prf:ref}`prop-cantor-space-power`). Every nonempty compact metrizable
+space is a continuous image of the Cantor space, by the theorem of Hausdorff and
+Alexandroff ({prf:ref}`thm-hausdorff-alexandroff`).
 
 In this entry no separation axiom is assumed unless it is stated. A set is
 *countable* if it is finite or countably infinite. For a subset $A$ of a
@@ -508,6 +510,57 @@ continuous, and the map and its inverse carry the coordinates
 $x\mapsto x(p(m,k))$ and $(x_m)_m\mapsto x_m(k)$ to each other.
 :::
 
+:::{prf:lemma} Binary expansions
+:label: lem-binary-expansions
+
+The map $\varphi\colon2^{\mathbb{N}}\to[0,1]$,
+$\varphi(x)=\sum_{i=0}^{\infty}x(i)2^{-(i+1)}$, is continuous and surjective. The
+map $(2^{\mathbb{N}})^{\mathbb{N}}\to[0,1]^{\mathbb{N}}$,
+$(x_m)_m\mapsto(\varphi(x_m))_m$, is continuous and surjective too. So the Hilbert
+cube $[0,1]^{\mathbb{N}}$ is a continuous image of $2^{\mathbb{N}}$
+(proof of Theorem 4.18 of {cite}`Kechris1995`).
+:::
+
+:::{prf:proof}
+If $x|n=y|n$, then $|\varphi(x)-\varphi(y)|\leq\sum_{i\geq n}2^{-(i+1)}=2^{-n}$, so
+$\varphi$ is continuous. It is surjective, because every number in $[0,1]$ has a
+binary expansion. The second map is continuous and surjective, because it is so in
+every coordinate. With the homeomorphism of $2^{\mathbb{N}}$ onto
+$(2^{\mathbb{N}})^{\mathbb{N}}$ of {prf:ref}`prop-cantor-space-power` this
+gives the last claim.
+:::
+
+:::{prf:theorem} Hausdorff–Alexandroff theorem
+:label: thm-hausdorff-alexandroff
+
+Every nonempty compact metrizable space is a continuous image of the Cantor space
+$2^{\mathbb{N}}$ (Satz VII, p. 563 of {cite}`Alexandroff1927`; Theorem 4.18 of {cite}`Kechris1995`).
+:::
+
+:::{prf:proof}
+Let $X$ be a nonempty compact metrizable space. By
+{prf:ref}`thm-compact-metrizable`(1) we may assume that $X$ is a closed subspace
+of the Hilbert cube. Let $g\colon2^{\mathbb{N}}\to[0,1]^{\mathbb{N}}$ be a
+continuous surjective map ({prf:ref}`lem-binary-expansions`). The set
+$F=g^{-1}(X)$ is closed and not empty. By {prf:ref}`thm-retraction` there is a
+continuous map $r\colon2^{\mathbb{N}}\to F$ with $r(x)=x$ for every $x\in F$. The map
+$x\mapsto g(r(x))$ is continuous, and its image is $g(F)=X$.
+:::
+
+:::{prf:corollary}
+:label: cor-images-of-cantor-space
+
+A nonempty Hausdorff space is a continuous image of $2^{\mathbb{N}}$ if and only if
+it is compact and metrizable (p. 567 of {cite}`Alexandroff1927`).
+:::
+
+:::{prf:proof}
+Compact metrizable spaces are continuous images of $2^{\mathbb{N}}$ by
+{prf:ref}`thm-hausdorff-alexandroff`. Conversely, $2^{\mathbb{N}}$ is compact and
+metrizable, and so is every Hausdorff space that is a continuous image of it, by
+{prf:ref}`thm-compact-metrizable`(2).
+:::
+
 % formalisation-note
 
 The statements of this entry are formalised in Mathlib, in the files
@@ -520,4 +573,5 @@ Zanichelli, Alina Yan, Emilie Uthaiwat, Jana Göken and Filippo A. E. Nuccio), w
 accumulation points in `Mathlib/Topology/Defs/Filter.lean` and
 `Mathlib/Topology/ClusterPt.lean` (by Johannes Hölzl, Mario Carneiro and
 Jeremy Avigad) and ternary expansions in
-`Mathlib/Analysis/Real/OfDigits.lean` (by Vasilii Nesterov).
+`Mathlib/Analysis/Real/OfDigits.lean` and the Hausdorff–Alexandroff theorem in
+`Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean` (by Vasilii Nesterov).

@@ -23,7 +23,9 @@ ternary Cantor set, which is homeomorphic to the Cantor space
 (Definition~\ref{def:cantor-set}, Proposition~\ref{prop:cantor-set-basic} and
 Theorems~\ref{thm:cantor-set-ternary} and~\ref{thm:cantor-set-homeomorphic}), as
 the Cantor space is to its own countable power
-(Proposition~\ref{prop:cantor-space-power}).
+(Proposition~\ref{prop:cantor-space-power}). Every nonempty compact metrizable
+space is a continuous image of the Cantor space, by the theorem of Hausdorff and
+Alexandroff (Theorem~\ref{thm:hausdorff-alexandroff}).
 
 In this entry no separation axiom is assumed unless it is stated. A set is
 \emph{countable} if it is finite or countably infinite. For a subset $A$ of a
@@ -502,6 +504,58 @@ continuous, and the map and its inverse carry the coordinates
 $x\mapsto x(p(m,k))$ and $(x_m)_m\mapsto x_m(k)$ to each other.
 \end{proof}
 
+\begin{lemma}[Binary expansions]\label{lem:binary-expansions}
+\uses{ex:polish-spaces, def:product-topology, def:continuous-map}
+The map $\varphi\colon2^{\mathbb{N}}\to[0,1]$,
+$\varphi(x)=\sum_{i=0}^{\infty}x(i)2^{-(i+1)}$, is continuous and surjective. The
+map $(2^{\mathbb{N}})^{\mathbb{N}}\to[0,1]^{\mathbb{N}}$,
+$(x_m)_m\mapsto(\varphi(x_m))_m$, is continuous and surjective too. So the Hilbert
+cube $[0,1]^{\mathbb{N}}$ is a continuous image of $2^{\mathbb{N}}$
+\cite[proof of Theorem~4.18]{Kechris1995}.
+\end{lemma}
+
+\begin{proof}
+\uses{prop:cantor-space-power, prop:product-continuity}
+If $x|n=y|n$, then $|\varphi(x)-\varphi(y)|\leq\sum_{i\geq n}2^{-(i+1)}=2^{-n}$, so
+$\varphi$ is continuous. It is surjective, because every number in $[0,1]$ has a
+binary expansion. The second map is continuous and surjective, because it is so in
+every coordinate. With the homeomorphism of $2^{\mathbb{N}}$ onto
+$(2^{\mathbb{N}})^{\mathbb{N}}$ of Proposition~\ref{prop:cantor-space-power} this
+gives the last claim.
+\end{proof}
+
+\begin{theorem}[Hausdorff--Alexandroff theorem]\label{thm:hausdorff-alexandroff}
+\uses{def:metrizable-space, def:compact-space, ex:polish-spaces, def:continuous-map}
+Every nonempty compact metrizable space is a continuous image of the Cantor space
+$2^{\mathbb{N}}$ \cite[Satz~VII, p.~563]{Alexandroff1927},
+\cite[Theorem~4.18]{Kechris1995}.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:compact-metrizable, lem:binary-expansions, thm:retraction}
+Let $X$ be a nonempty compact metrizable space. By
+Theorem~\ref{thm:compact-metrizable}(1) we may assume that $X$ is a closed subspace
+of the Hilbert cube. Let $g\colon2^{\mathbb{N}}\to[0,1]^{\mathbb{N}}$ be a
+continuous surjective map (Lemma~\ref{lem:binary-expansions}). The set
+$F=g^{-1}(X)$ is closed and not empty. By Theorem~\ref{thm:retraction} there is a
+continuous map $r\colon2^{\mathbb{N}}\to F$ with $r(x)=x$ for every $x\in F$. The map
+$x\mapsto g(r(x))$ is continuous, and its image is $g(F)=X$.
+\end{proof}
+
+\begin{corollary}\label{cor:images-of-cantor-space}
+\uses{def:metrizable-space, def:compact-space, def:hausdorff-space, ex:polish-spaces, def:continuous-map}
+A nonempty Hausdorff space is a continuous image of $2^{\mathbb{N}}$ if and only if
+it is compact and metrizable \cite[p.~567]{Alexandroff1927}.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:hausdorff-alexandroff, thm:compact-metrizable}
+Compact metrizable spaces are continuous images of $2^{\mathbb{N}}$ by
+Theorem~\ref{thm:hausdorff-alexandroff}. Conversely, $2^{\mathbb{N}}$ is compact and
+metrizable, and so is every Hausdorff space that is a continuous image of it, by
+Theorem~\ref{thm:compact-metrizable}(2).
+\end{proof}
+
 % formalisation-note
 
 The statements of this entry are formalised in Mathlib, in the files
@@ -514,4 +568,5 @@ Zanichelli, Alina Yan, Emilie Uthaiwat, Jana Göken and Filippo A. E. Nuccio), w
 accumulation points in \texttt{Mathlib/Topology/Defs/Filter.lean} and
 \texttt{Mathlib/Topology/ClusterPt.lean} (by Johannes Hölzl, Mario Carneiro and
 Jeremy Avigad) and ternary expansions in
-\texttt{Mathlib/Analysis/Real/OfDigits.lean} (by Vasilii Nesterov).
+\texttt{Mathlib/Analysis/Real/OfDigits.lean} and the Hausdorff--Alexandroff theorem in
+\texttt{Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean} (by Vasilii Nesterov).
