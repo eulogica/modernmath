@@ -1,6 +1,6 @@
 {
  "source": "tauceti",
- "commit": "860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1",
+ "commit": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
  "note": "Excerpts of Tau Ceti (https://github.com/TauCetiProject/TauCeti), Apache License 2.0; each with its file's copyright notice.",
  "declarations": {
   "BaireMeasurableSet.eventually_eventually_left_iff_mem_residual": {
@@ -812,9 +812,9 @@
   "TauCeti.RelationalConfiguration.instMulActionPerm": {
    "file": "TauCeti/ModelTheory/RelationalConfiguration/Basic.lean",
    "module": "TauCeti.ModelTheory.RelationalConfiguration.Basic",
-   "line": 422,
-   "end": 426,
-   "start": 421,
+   "line": 430,
+   "end": 434,
+   "start": 429,
    "kind": "instance",
    "doc": "Relabelling by permutations is a left action on configurations.",
    "statement": "instance instMulActionPerm : MulAction (Equiv.Perm V) (RelationalConfiguration L V)",

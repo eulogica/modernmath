@@ -7,9 +7,10 @@ areas_markdown() and areas_html()). The nodes of rank 4 are the entries, whose p
 are the entries themselves: the same two scripts write under each entry's title a
 dropdown with its MSC2020 codes, its dependency graph and the links to its place in the
 dependency graph of its area and in the atlas (entry_info_markdown() and
-entry_info_html()), and the LaTeX site its breadcrumb above it (crumbs_html()). The
-introduction of an area that holds entries has the same dropdown, for the area
-(area_info_markdown() and area_info_html()). This script writes, into SITE/msc/:
+entry_info_html()), and the LaTeX site its breadcrumb above the title (crumbs_html()).
+The introduction of an area that holds entries has the same dropdown, for the area
+(area_info_markdown() and area_info_html()). menu() gives both versions their menu. This
+script writes, into SITE/msc/:
 
   * one page for every class of MSC2020, at /msc/<code>/ (46-XX, 46Bxx, 46B20, and
     the hyphen classes such as 46-01, which cross-references can point to): its
@@ -40,6 +41,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parents[1] / "latex" / "tools"))
 import depgraph  # noqa: E402  (latex/tools/depgraph.py: the addresses of the graphs)
+import layout  # noqa: E402  (latex/tools/layout.py: the areas and their strands)
 import mathlib  # noqa: E402
 import msc  # noqa: E402
 import site_map  # noqa: E402
@@ -505,6 +507,55 @@ def areas_html():
     return f'<ul class="msc-areas">{rows}</ul>'
 
 
+# ------------------------------------------------------------- the menu of both versions
+
+
+def class_title(t, code):
+    """The code and the title of a class of MSC2020 as plain text, for the menus and the
+    breadcrumbs: its maths in Unicode, as in the tooltips of the tree ("46L05 General theory
+    of C*-algebras"), and TeX's quotation marks as typographic ones."""
+    title = t.title(code).replace("``", "“").replace("''", "”")
+    return f"{code} {plain(title)}"
+
+
+def menu(t):
+    """The menu of ModernMath, the same in both versions, in four levels: the areas, the
+    sub-areas that hold entries, under each of them every subject of MSC2020 in it, in the
+    order of MSC2020, and under each subject the entries whose primary code it is
+    (msc/entries.tsv), in the order of part.tex. A list of
+    (stem of the area's introduction, [(title of the sub-area, [(code, [stem, ...]), ...]), ...]).
+
+    myst/tools/site_map.py writes it into the table of contents of myst.yml, and
+    latex/tools/menu.py into the menu of the LaTeX site and the contents of the PDF."""
+    starts = dict(layout.strands())
+    areas = []
+    for stem in layout.stems():
+        if stem == layout.FRONT:
+            continue
+        if layout.is_intro(stem):
+            areas.append((stem, []))
+        elif stem in starts:
+            areas[-1][1].append((starts[stem], [stem]))
+        elif areas[-1][1]:
+            areas[-1][1][-1][1].append(stem)
+        else:
+            raise SystemExit(f"{stem} comes before the first strand of {layout.part_of(stem)}/part.tex")
+    out = []
+    for intro, strands in areas:
+        subs = []
+        for title, stems in strands:
+            sub = title.split()[0]
+            subjects = [(code, [s for s in stems if t.entries[s]["primary"] == code])
+                        for code in t.children.get(sub, []) if t.node[code]["rank"] == 3]
+            placed = {s for _, held in subjects for s in held}
+            lost = [s for s in stems if s not in placed]
+            if lost:
+                raise SystemExit(f"Not under a subject of {sub} in the menu: {', '.join(lost)}")
+            subs.append((title, subjects))
+        out.append((intro, subs))
+    return out
+
+
 # ------------------------------------------------------------------- the entry pages
 
 
@@ -520,11 +571,9 @@ MARKUP = re.compile(r"([\\`*_{}\[\]<>#+!|~^$&])")
 
 def crumbs(t, stem, link):
     """The path from the root to the subject of an entry's primary code, as a compact
-    breadcrumb: the titles of the classes, with the code of the last one. link(code, text)
-    writes a class (None for the root)."""
-    path = t.path(stem)[1:-1]
-    return " › ".join([link(None, "ModernMath")] + [link(c, None) for c in path]
-                      ) + f" ({path[-1]})"
+    breadcrumb, in the words of the menu: the title of the area, then the codes and titles of
+    the sub-area and the subject. link(code) writes a class (None for the root)."""
+    return " › ".join([link(None)] + [link(c) for c in t.path(stem)[1:-1]])
 
 
 def classified(t, stem, link):
@@ -581,10 +630,11 @@ def info_markdown(codes, graph, title, links):
 
 def info_html(codes, graph, title, links):
     """The same dropdown, for a LaTeX page."""
-    return (f'<details class="mm-entry-info"><summary>{INFO}</summary><p>{"<br>".join(codes)}</p>'
+    return (f'<details class="mm-entry-info mm-fold"><summary>{INFO}</summary>'
+            f'<div class="mm-body"><p>{"<br>".join(codes)}</p>'
             f'<iframe src="{esc(graph)}" loading="lazy" title="Dependency graph of {esc(title)}" '
             'style="width:100%;height:32rem;border:1px solid #d6dbe0;border-radius:6px"></iframe>'
-            f'<p>{links}</p></details>')
+            f'<p>{links}</p></div></details>')
 
 
 def entry_info_markdown(t, stem):
@@ -608,16 +658,20 @@ def area_info_markdown(t, part):
 
 
 def crumbs_html(t, stem):
-    """The breadcrumb of an entry for the LaTeX site, with the link to its page in the MyST
-    version, which has the same text and is the one that search engines show."""
-    def link(c, text):
-        return f'<a href="/">{text}</a>' if c is None else f'<a href="{url(c)}">{tex(t.title(c))}</a>'
+    """The breadcrumb of an entry for the LaTeX site, which goes above its title as the theme
+    of the MyST site puts its own, with the link to its page in the MyST version, which has
+    the same text and is the one that search engines show."""
+    def link(c):
+        if c is None:
+            return '<a href="/">ModernMath</a>'
+        code = "" if t.node[c]["rank"] == 1 else f"{esc(c)} "
+        return f'<a href="{url(c)}">{code}{tex(t.title(c))}</a>'
     return (f'<p class="msc-path mm-crumbs">{crumbs(t, stem, link)} · '
             f'<a href="{esc(t.entries[stem]["url"])}">MyST version of this entry</a></p>')
 
 
 def entry_info_html(t, stem):
-    """The same dropdown, for under the breadcrumb of an entry's LaTeX page."""
+    """The same dropdown, for under the title of an entry's LaTeX page."""
     return info_html(classified(t, stem, lambda c: code_html(t, c)),
                      depgraph.embed_url(stem, base=".."), t.entries[stem]["title"],
                      shown(lambda text: f'<a href="{esc(depgraph.graph_url(stem, base=".."))}">{text}</a>',
