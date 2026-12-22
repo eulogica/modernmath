@@ -1,0 +1,135 @@
+\section{Isometries and similarities}\label{sec:isometries}
+
+A map between pseudometric spaces is isometric if it preserves all distances, and it is a dilation if it multiplies all distances by the same positive number (Definition~\ref{def:isometric-map}). Bijective isometric maps are isometries, and bijective dilations are
+similarities; those of a space onto itself form groups (Propositions~\ref{prop:isometry-group} and~\ref{prop:dilations}). Every metric space is isometric to a subset of a space of bounded functions with the supremum metric
+(Theorem~\ref{thm:kuratowski-embedding}). Families of points with the same distances are congruent, and families with proportional distances are similar (Definition~\ref{def:congruent-families}).
+
+The topology of the group of isometries of a Polish metric space is treated in the part on topological groups. Linear isometries of normed spaces are treated in the part on functional analysis.
+
+\begin{definition}[Isometry, dilation, similarity]\label{def:isometric-map}
+\uses{def:metric-space}
+Let $X$ and $Y$ be pseudometric spaces and $f\colon X\to Y$ a map.
+\begin{enumerate}
+\item The map $f$ is \emph{isometric} if $d(f(x),f(x'))=d(x,x')$ for all $x,x'\in X$. It is an \emph{isometry} if it is isometric and bijective \cite[Chapter~I.1, Definitions~1.1]{BridsonHaefliger1999}, and $X$ and $Y$ are \emph{isometric} if there is an isometry
+$X\to Y$. In \cite[Section~4.1, p.~253]{Engelking1989} the isometric maps of metric spaces are called isometries, and the isometries are called isometries onto.
+\item The map $f$ is a \emph{dilation} of \emph{ratio} $r$, for a real number $r>0$, if $d(f(x),f(x'))=r\,d(x,x')$ for all $x,x'\in X$. A \emph{similarity} is a bijective dilation.
+\end{enumerate}
+\end{definition}
+
+\begin{proposition}[Isometric maps]\label{prop:isometric-maps}
+\uses{def:isometric-map, def:lipschitz-map, def:metric-topology, def:bounded-set, def:embedding, def:open-closed-embedding, def:cauchy-sequence, prop:finite-product-metric, def:continuous-map, def:uniform-structure}
+Let $X$, $Y$ and $Z$ be pseudometric spaces and $f\colon X\to Y$ an isometric map.
+\begin{enumerate}
+\item The map $f$ is $1$-Lipschitz and $1$-antilipschitz. It is uniformly continuous and inducing. If $X$ is a metric space, $f$ is an embedding; if moreover $X$ is complete and $Y$ is a metric space, $f$ is a closed embedding.
+\item If $g\colon Y\to Z$ is isometric, so is $g\circ f$. If $h\colon Y\to X$ is a map with $f(h(y))=y$ for all $y\in Y$, then $h$ is isometric.
+\item For $x\in X$ and $r\in\mathbb{R}$ the inverse images under $f$ of $B(f(x),r)$, $B[f(x),r]$ and $S(f(x),r)$ are $B(x,r)$, $B[x,r]$ and $S(x,r)$. For $A\subseteq X$ we have $\operatorname{diam}f(A)=\operatorname{diam}A$.
+\item A map $g$ from a topological space $T$ to $X$ is continuous if and only if $f\circ g$ is continuous, and a sequence $(x_n)$ in $X$ converges to $x$ if and only if $(f(x_n))$ converges to $f(x)$.
+\item Let $(f_i\colon X_i\to Y_i)_{i\in I}$ be a finite nonempty family of isometric maps. The map $(x_i)\mapsto(f_i(x_i))$ from $\prod_{i\in I}X_i$ to $\prod_{i\in I}Y_i$ is isometric for the maximum pseudometrics.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:lipschitz-maps, prop:antilipschitz-maps, prop:embeddings, prop:metric-convergence}
+(1) The first claim is clear, and the others follow from Propositions~\ref{prop:lipschitz-maps}(1) and~\ref{prop:antilipschitz-maps}(4) and~(5).
+
+(2) The first claim is clear, and $d(h(y),h(y'))=d(f(h(y)),f(h(y')))=d(y,y')$.
+
+(3) and (5) follow from the definitions.
+
+(4) The first claim follows from (1) and Proposition~\ref{prop:embeddings}(1), and the second one from $d(f(x_n),f(x))=d(x_n,x)$ and Proposition~\ref{prop:metric-convergence}(1).
+\end{proof}
+
+\begin{proposition}[Isometry groups]\label{prop:isometry-group}
+\uses{def:isometric-map, def:homeomorphism}
+Every isometry $X\to Y$ of pseudometric spaces is a homeomorphism, and its inverse is an isometry. The isometries of a pseudometric space $X$ onto itself form a group under composition, which is denoted by $\operatorname{Isom}(X)$
+\cite[Chapter~I.1, Definitions~1.1]{BridsonHaefliger1999}.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:isometric-maps}
+By Proposition~\ref{prop:isometric-maps}(2) the inverse of an isometry and the composite of two isometries are isometries, and isometric maps are continuous by Proposition~\ref{prop:isometric-maps}(1).
+\end{proof}
+
+\begin{theorem}[Kuratowski embedding]\label{thm:kuratowski-embedding}
+\uses{def:isometric-map, def:dense, def:separable}
+Let $X$ be a pseudometric space, $x_0\in X$ and $(a_i)_{i\in I}$ a family of points whose set is dense in $X$. For $x\in X$ let $\Phi(x)$ be the function $i\mapsto d(x,a_i)-d(x_0,a_i)$ on $I$. Then $\Phi$ is an isometric map from $X$ to the metric
+space $\ell^\infty(I)$ of bounded functions $u\colon I\to\mathbb{R}$, with $d(u,v)=\sup_{i\in I}|u(i)-v(i)|$.
+
+So every metric space $X$ is isometric to a subset of $\ell^\infty(X)$, which is contained in \cite[Lemma~1.1(i)]{BenyaminiLindenstrauss2000}, and every separable metric space is isometric to a subset of $\ell^\infty(\mathbb{N})$.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:distance-function, prop:metric-convergence, prop:isometric-maps}
+Let $x,x'\in X$. For $i\in I$ we have $|\Phi(x)(i)|\le d(x,x_0)$ and $|\Phi(x)(i)-\Phi(x')(i)|=|d(x,a_i)-d(x',a_i)|\le d(x,x')$ (Proposition~\ref{prop:distance-function}(1)). So $\Phi(x)$ is bounded and $d(\Phi(x),\Phi(x'))\le d(x,x')$. Conversely let
+$\varepsilon>0$. There is $i\in I$ with $d(x,a_i)<\varepsilon$ (Proposition~\ref{prop:metric-convergence}(2)), and
+\[
+\Phi(x')(i)-\Phi(x)(i)=d(x',a_i)-d(x,a_i)\ge d(x,x')-2d(x,a_i)>d(x,x')-2\varepsilon.
+\]
+Hence $d(\Phi(x),\Phi(x'))\ge d(x,x')$, and $\Phi$ is isometric.
+
+If $X$ is a metric space, $\Phi$ is injective (Proposition~\ref{prop:isometric-maps}(1)), so it is an isometry of $X$ onto its image. For the last claims take the family of all points of $X$, and a sequence of points whose set is dense in $X$. The empty space is
+isometric to the empty subset.
+\end{proof}
+
+\begin{proposition}[Dilations]\label{prop:dilations}
+\uses{def:isometric-map, def:lipschitz-map, def:bounded-set, def:embedding, def:open-closed-embedding, def:cauchy-sequence, def:metric-topology, prop:isometry-group, def:uniform-structure}
+Let $X$, $Y$ and $Z$ be pseudometric spaces and $f\colon X\to Y$ a dilation of ratio $r$.
+\begin{enumerate}
+\item The map $f$ is $r$-Lipschitz and $r^{-1}$-antilipschitz. So it is uniformly continuous and inducing. If $X$ is a metric space, $f$ is an embedding; if moreover $X$ is complete and $Y$ is a metric space, $f$ is a closed embedding.
+\item If $A\subseteq X$, then $\operatorname{diam}f(A)=r\operatorname{diam}A$. For $x\in X$ and $s\in\mathbb{R}$ the map $f$ sends $B(x,s)$, $B[x,s]$ and $S(x,s)$ into $B(f(x),rs)$, $B[f(x),rs]$ and $S(f(x),rs)$.
+\item If there are $x,x'\in X$ with $d(x,x')\ne0$, then $f$ has only one ratio. If $g\colon Y\to Z$ is a dilation of ratio $s$, then $g\circ f$ is a dilation of ratio $sr$.
+\item If $f$ is a similarity, then $f^{-1}$ is a similarity of ratio $r^{-1}$. The similarities of $X$ onto itself form a group under composition. If there are $x,x'\in X$ with $d(x,x')\ne0$, the ratio is a homomorphism from this group to the multiplicative group of
+the positive real numbers, and its kernel is $\operatorname{Isom}(X)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:lipschitz-maps, prop:antilipschitz-maps}
+(1) The first claim is clear, and the others follow from Propositions~\ref{prop:lipschitz-maps}(1) and~\ref{prop:antilipschitz-maps}(4) and~(5).
+
+(2) follows from the definitions.
+
+(3) If $d(x,x')\ne0$, then $r=d(f(x),f(x'))/d(x,x')$. The second claim is clear.
+
+(4) Let $x,x'\in X$, $y=f(x)$ and $y'=f(x')$. Then $d(f^{-1}(y),f^{-1}(y'))=d(x,x')=r^{-1}d(y,y')$. This is the first claim, because $f$ is surjective. The other claims follow from it and from (3), because the similarities of ratio $1$ are the isometries.
+\end{proof}
+
+\begin{definition}[Congruent and similar families]\label{def:congruent-families}
+\uses{def:metric-space}
+Let $X$ and $Y$ be pseudometric spaces, and let $(v_i)_{i\in I}$ and $(w_i)_{i\in I}$ be families of points of $X$ and of $Y$ with the same index set. The families are \emph{congruent} if $d(v_i,v_j)=d(w_i,w_j)$ for all $i,j\in I$. They are \emph{similar} if there
+is a real number $r>0$ with $d(v_i,v_j)=r\,d(w_i,w_j)$ for all $i,j\in I$.
+\end{definition}
+
+\begin{proposition}[Congruent and similar families]\label{prop:congruent-families}
+\uses{def:congruent-families, def:isometric-map}
+Let $X$, $Y$ and $Z$ be pseudometric spaces and $I$ a set.
+\begin{enumerate}
+\item Congruence and similarity are equivalence relations between families with index set $I$ in pseudometric spaces. Congruent families are similar.
+\item If $(v_i)_{i\in I}$ and $(w_i)_{i\in I}$ are congruent, then so are $(v_{s(j)})_{j\in J}$ and $(w_{s(j)})_{j\in J}$ for every map $s\colon J\to I$. The same holds for similar families.
+\item Let $(v_i)_{i\in I}$ be a family in $X$. If $f\colon X\to Z$ is isometric, then $(f(v_i))_{i\in I}$ is congruent to $(v_i)_{i\in I}$. If $f$ is a dilation, then $(f(v_i))_{i\in I}$ is similar to $(v_i)_{i\in I}$.
+\item Let $a,b,c\in X$ and $a',b',c'\in Y$ with $d(a,b)\ne0$ and $d(a',b')\ne0$. If $d(a,b)\,d(b',c')=d(b,c)\,d(a',b')$ and $d(a,b)\,d(c',a')=d(c,a)\,d(a',b')$, then the triples $(a,b,c)$ and $(a',b',c')$ are similar.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) Similarity is symmetric, because $d(v_i,v_j)=r\,d(w_i,w_j)$ implies $d(w_i,w_j)=r^{-1}d(v_i,v_j)$, and it is transitive, because the factors are multiplied. The other claims are clear. (2) and (3) follow from the definitions.
+
+(4) Let $r=d(a,b)/d(a',b')$. Then $d(a,b)=r\,d(a',b')$, and the two conditions say that $d(b,c)=r\,d(b',c')$ and $d(c,a)=r\,d(c',a')$.
+\end{proof}
+
+\begin{example}\label{ex:isometries}
+\uses{def:isometric-map, prop:isometric-maps, prop:isometry-group, def:congruent-families}
+\begin{enumerate}
+\item The isometric maps $\mathbb{R}\to\mathbb{R}$ are the maps $x\mapsto a+x$ and $x\mapsto a-x$ with $a\in\mathbb{R}$. For let $f$ be isometric. We may subtract $f(0)$ and assume that $f(0)=0$. Then $|f(1)|=1$, and we may replace $f$ by $-f$ and assume that
+$f(1)=1$. For $x\in\mathbb{R}$ now $|f(x)|=|x|$ and $|f(x)-1|=|x-1|$. So $f(x)\in\{x,-x\}$, and $f(x)=-x$ is only possible if $|x+1|=|x-1|$, that is, if $x=0$. It follows that the dilations $\mathbb{R}\to\mathbb{R}$ of ratio $r$ are the maps $x\mapsto a\pm rx$, and
+that every dilation $\mathbb{R}\to\mathbb{R}$ is a similarity.
+\item The map $x\mapsto x+1$ from $[0,\infty)$ to itself is isometric, but it is not an isometry.
+\item Let $X$ and $Y$ be metric spaces. Two families $(v_i)_{i\in I}$ in $X$ and $(w_i)_{i\in I}$ in $Y$ are congruent if and only if there is an isometry $\varphi$ from the subspace $\{v_i:i\in I\}$ onto the subspace $\{w_i:i\in I\}$ with $\varphi(v_i)=w_i$ for all
+$i\in I$. For if the families are congruent, then $v_i=v_j$ holds if and only if $w_i=w_j$, so the map $\varphi$ is well defined.
+\end{enumerate}
+\end{example}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files \texttt{Isometry.lean}, by Sébastien Gouëzel, \texttt{Dilation.lean}, by Hanting Zhang, \texttt{DilationEquiv.lean}, by Yury Kudryashov, \texttt{Congruence.lean} and \texttt{Similarity.lean}, by
+Jovan Gerbscheid and Newell Jensen, and \texttt{Kuratowski.lean}, by Sébastien Gouëzel, all in the folder \texttt{Topology/MetricSpace}.
