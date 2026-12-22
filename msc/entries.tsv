@@ -279,6 +279,7 @@ stem	primary	secondary	note
 54-general-topology/13-products-and-sums	54B10		product and sum topologies, their open sets, closures and maps
 54-general-topology/14-quotient-spaces	54B15		quotient spaces, quotient maps and open quotient maps
 54-general-topology/28-gluing	54B17	54B15 54C10	gluing along open sets and coherent topologies (54B17); the glued space as a quotient (54B15); properties of maps local on the target (54C10)
+54-general-topology/63-vietoris-topology	54B20	54E35 54D30 54D05	the Vietoris topology on spaces of compact sets (54B20); its relation to the Hausdorff distance (54E35); compactness (54D30) and connectedness (54D05)
 54-general-topology/11-continuous-maps	54C05	54A10	continuity, relative continuity and pasting (54C05); induced, coinduced, initial and final topologies (54A10)
 54-general-topology/15-open-closed-maps	54C10	54C05	open and closed maps, open and closed embeddings (54C10); homeomorphisms (54C05)
 54-general-topology/25-strict-maps	54C10	54B15	strict maps (54C10); the quotient by the fibres of a map (54B15)
@@ -326,6 +327,9 @@ stem	primary	secondary	note
 54-general-topology/59-thickenings	54E35	54E45	open and closed thickenings of sets in metric spaces (54E35), and of compact sets (54E45)
 54-general-topology/60-covering-numbers	54E35	54E45 41A46	covering and packing numbers of sets in metric spaces (54E35); total boundedness (54E45); epsilon-entropy (41A46)
 54-general-topology/61-holder-maps	54E40	54E35 26A16	Hölder maps between metric spaces (54E40); powers of metrics (54E35)
+54-general-topology/62-hausdorff-distance	54E35	54B20 54E50 54E45	the Hausdorff distance of sets in metric spaces (54E35); spaces of closed and of compact sets (54B20), their completeness (54E50) and compactness (54E45)
+54-general-topology/64-gluing-metric-spaces	54E35	54B17	gluings, sums and direct limits of metric spaces (54E35); adjunction spaces and similar constructions (54B17)
+54-general-topology/65-gromov-hausdorff	54E35	53C23 51F30 54E45 54E50	the Gromov--Hausdorff distance and the space of compact metric spaces (54E35, 53C23); completeness (54E50) and precompactness (54E45)
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	

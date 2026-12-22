@@ -19,7 +19,8 @@ connected components, totally disconnected and locally connected spaces, path-co
 spaces, locally constant maps, zero-dimensional
 and extremally disconnected spaces, metric spaces, bounded sets, proper, complete and
 compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, completions,
-thickenings, covering numbers, Hölder maps, Baire
+thickenings, covering numbers, Hölder maps, the Hausdorff distance and the Vietoris
+topology, gluing of metric spaces, the Gromov–Hausdorff distance, Baire
 category and Baire spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -37,8 +38,9 @@ description of closures by ultrafilters; and the
 the complete lattice of the topologies on a set. *54Bxx Basic constructions in
 general topology* treats [subspaces and embeddings](#sec-subspaces), with locally
 closed sets; [products and sums](#sec-products-and-sums);
-[quotient spaces and quotient maps](#sec-quotient-spaces), with open quotient maps; and
-[coherent topologies, open covers and gluing](#sec-gluing).
+[quotient spaces and quotient maps](#sec-quotient-spaces), with open quotient maps;
+[coherent topologies, open covers and gluing](#sec-gluing); and the
+[Vietoris topology](#sec-vietoris-topology) on spaces of compact sets.
 *54Cxx Maps and general types of
 topological spaces defined by maps* treats [continuous maps](#sec-continuous-maps):
 the criteria for continuity, continuity relative to a set and pasting, and initial
@@ -87,7 +89,10 @@ Lipschitz functions; [isometries, dilations and similarities](#sec-isometries);
 [completions of metric spaces](#sec-metric-completion);
 [thickenings of sets](#sec-thickenings);
 [covering and packing numbers](#sec-covering-numbers);
-[Hölder maps and snowflakes](#sec-holder-maps); [Baire category](#sec-baire-category): $G_\delta$ sets,
+[Hölder maps and snowflakes](#sec-holder-maps);
+[the Hausdorff distance of sets](#sec-hausdorff-distance);
+[gluings, sums and direct limits of metric spaces](#sec-gluing-metric-spaces);
+[the Gromov–Hausdorff distance](#sec-gromov-hausdorff); [Baire category](#sec-baire-category): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; [spaces of sequences and trees](#sec-sequence-spaces): the
 metric of first differences on products of discrete spaces, retractions onto
@@ -149,6 +154,9 @@ Section 27 of {cite}`Willard1970`,
 [](#sec-complete-metric-spaces), [](#sec-compact-metric-spaces)
 and [](#sec-metric-completion) follow Chapter 4 of {cite}`Engelking1989`, and
 [](#sec-covering-numbers) follows §1 of {cite}`KolmogorovTikhomirov1959`.
+[](#sec-vietoris-topology) follows {cite}`Michael1951`, and
+[](#sec-gromov-hausdorff) follows §6 of {cite}`Gromov1981` and Chapter I.5 of
+{cite}`BridsonHaefliger1999`.
 [](#sec-baire-category), [](#sec-sequence-spaces), [](#sec-polish-spaces)
 and [](#sec-perfect-sets) set up the spaces and the
 notions of size of descriptive set theory, in the
