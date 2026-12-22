@@ -1966,7 +1966,7 @@ def:theory-acf:
       FieldAxiom.toSentence, which do
       not include the commutativity of the addition (it follows from the others)
       and say that there are two different elements instead of 0 ≠ 1.
-      genericMonicPoly n is the polynomial x^n + y_{n-1}x^{n-1} + ... + y_0 with
+      genericMonicPoly n is the polynomial xⁿ + yₙ₋₁xⁿ⁻¹ + … + y₀ with
       variables as coefficients, whose root genericMonicPolyHasRoot n asks for. For p not 0
       and not prime, fieldOfChar p contains ⊥. The theory ACF of the entry, without
       a fixed characteristic, has no name in Mathlib; it is the union of
