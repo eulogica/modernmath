@@ -2344,7 +2344,7 @@
    "file": "Mathlib/SetTheory/Cardinal/Basic.lean",
    "module": "Mathlib.SetTheory.Cardinal.Basic",
    "line": 371,
-   "end": 379,
+   "end": 375,
    "start": 371,
    "kind": "lemma"
   },
@@ -2592,7 +2592,7 @@
    "file": "Mathlib/SetTheory/Cardinal/Aleph.lean",
    "module": "Mathlib.SetTheory.Cardinal.Aleph",
    "line": 614,
-   "end": 618,
+   "end": 616,
    "start": 614,
    "kind": "theorem"
   },
@@ -3754,7 +3754,7 @@
    "file": "Mathlib/Computability/Halting.lean",
    "module": "Mathlib.Computability.Halting",
    "line": 64,
-   "end": 70,
+   "end": 65,
    "start": 63,
    "kind": "theorem"
   },
@@ -3762,7 +3762,7 @@
    "file": "Mathlib/Computability/Halting.lean",
    "module": "Mathlib.Computability.Halting",
    "line": 67,
-   "end": 70,
+   "end": 68,
    "start": 67,
    "kind": "theorem"
   },
@@ -3786,7 +3786,7 @@
    "file": "Mathlib/Computability/RE.lean",
    "module": "Mathlib.Computability.RE",
    "line": 204,
-   "end": 213,
+   "end": 206,
    "start": 204,
    "kind": "theorem"
   },
@@ -5694,7 +5694,7 @@
    "file": "Mathlib/NumberTheory/Dioph.lean",
    "module": "Mathlib.NumberTheory.Dioph",
    "line": 366,
-   "end": 403,
+   "end": 382,
    "start": 366,
    "kind": "theorem"
   },
@@ -5798,7 +5798,7 @@
    "file": "Mathlib/NumberTheory/Dioph.lean",
    "module": "Mathlib.NumberTheory.Dioph",
    "line": 339,
-   "end": 357,
+   "end": 353,
    "start": 338,
    "kind": "theorem"
   },
@@ -7220,7 +7220,7 @@
    "file": "Mathlib/ModelTheory/Algebra/Field/Basic.lean",
    "module": "Mathlib.ModelTheory.Algebra.Field.Basic",
    "line": 41,
-   "end": 81,
+   "end": 50,
    "start": 38,
    "kind": "inductive"
   },
@@ -7340,7 +7340,7 @@
    "file": "Mathlib/ModelTheory/Syntax.lean",
    "module": "Mathlib.ModelTheory.Syntax",
    "line": 309,
-   "end": 321,
+   "end": 316,
    "start": 307,
    "kind": "inductive"
   },
@@ -7348,7 +7348,7 @@
    "file": "Mathlib/ModelTheory/Complexity.lean",
    "module": "Mathlib.ModelTheory.Complexity",
    "line": 49,
-   "end": 55,
+   "end": 52,
    "start": 47,
    "kind": "inductive"
   },
@@ -7364,7 +7364,7 @@
    "file": "Mathlib/ModelTheory/Complexity.lean",
    "module": "Mathlib.ModelTheory.Complexity",
    "line": 342,
-   "end": 347,
+   "end": 344,
    "start": 340,
    "kind": "inductive"
   },
@@ -7380,7 +7380,7 @@
    "file": "Mathlib/ModelTheory/Complexity.lean",
    "module": "Mathlib.ModelTheory.Complexity",
    "line": 118,
-   "end": 124,
+   "end": 121,
    "start": 116,
    "kind": "inductive"
   },
@@ -7388,7 +7388,7 @@
    "file": "Mathlib/ModelTheory/Complexity.lean",
    "module": "Mathlib.ModelTheory.Complexity",
    "line": 71,
-   "end": 77,
+   "end": 74,
    "start": 69,
    "kind": "inductive"
   },
@@ -7404,7 +7404,7 @@
    "file": "Mathlib/ModelTheory/Complexity.lean",
    "module": "Mathlib.ModelTheory.Complexity",
    "line": 330,
-   "end": 335,
+   "end": 332,
    "start": 328,
    "kind": "inductive"
   },
@@ -7420,7 +7420,7 @@
    "file": "Mathlib/ModelTheory/Semantics.lean",
    "module": "Mathlib.ModelTheory.Semantics",
    "line": 247,
-   "end": 259,
+   "end": 252,
    "start": 245,
    "kind": "def"
   },
@@ -7468,7 +7468,7 @@
    "file": "Mathlib/ModelTheory/Syntax.lean",
    "module": "Mathlib.ModelTheory.Syntax",
    "line": 403,
-   "end": 410,
+   "end": 408,
    "start": 401,
    "kind": "def"
   },
@@ -7540,7 +7540,7 @@
    "file": "Mathlib/ModelTheory/Encoding.lean",
    "module": "Mathlib.ModelTheory.Encoding",
    "line": 162,
-   "end": 180,
+   "end": 169,
    "start": 161,
    "kind": "def"
   },
@@ -7708,7 +7708,7 @@
    "file": "Mathlib/ModelTheory/Complexity.lean",
    "module": "Mathlib.ModelTheory.Complexity",
    "line": 203,
-   "end": 213,
+   "end": 208,
    "start": 201,
    "kind": "def"
   },
@@ -8732,7 +8732,7 @@
    "file": "Mathlib/ModelTheory/Syntax.lean",
    "module": "Mathlib.ModelTheory.Syntax",
    "line": 274,
-   "end": 283,
+   "end": 276,
    "start": 272,
    "kind": "def"
   },
@@ -9636,7 +9636,7 @@
    "file": "Mathlib/ModelTheory/Syntax.lean",
    "module": "Mathlib.ModelTheory.Syntax",
    "line": 79,
-   "end": 98,
+   "end": 81,
    "start": 77,
    "kind": "inductive"
   },
@@ -9668,7 +9668,7 @@
    "file": "Mathlib/ModelTheory/Encoding.lean",
    "module": "Mathlib.ModelTheory.Encoding",
    "line": 56,
-   "end": 92,
+   "end": 59,
    "start": 55,
    "kind": "def"
   },
@@ -9684,7 +9684,7 @@
    "file": "Mathlib/ModelTheory/Semantics.lean",
    "module": "Mathlib.ModelTheory.Semantics",
    "line": 69,
-   "end": 74,
+   "end": 71,
    "start": 68,
    "kind": "def"
   },
@@ -9716,7 +9716,7 @@
    "file": "Mathlib/ModelTheory/Syntax.lean",
    "module": "Mathlib.ModelTheory.Syntax",
    "line": 247,
-   "end": 261,
+   "end": 249,
    "start": 245,
    "kind": "def"
   },
@@ -9724,7 +9724,7 @@
    "file": "Mathlib/ModelTheory/Syntax.lean",
    "module": "Mathlib.ModelTheory.Syntax",
    "line": 104,
-   "end": 124,
+   "end": 106,
    "start": 102,
    "kind": "def"
   },
@@ -11329,7 +11329,7 @@
    "file": "Mathlib/ModelTheory/Arithmetic/Presburger/Basic.lean",
    "module": "Mathlib.ModelTheory.Arithmetic.Presburger.Basic",
    "line": 36,
-   "end": 46,
+   "end": 40,
    "start": 35,
    "kind": "inductive"
   },
@@ -11345,7 +11345,7 @@
    "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
    "module": "Mathlib.ModelTheory.Algebra.Ring.Basic",
    "line": 50,
-   "end": 62,
+   "end": 56,
    "start": 48,
    "kind": "inductive"
   },
@@ -11685,7 +11685,7 @@
    "file": "Mathlib/Logic/Function/Basic.lean",
    "module": "Mathlib.Logic.Function.Basic",
    "line": 380,
-   "end": 397,
+   "end": 382,
    "start": 378,
    "kind": "theorem"
   },
@@ -15420,7 +15420,7 @@
    "file": "Mathlib/NumberTheory/Dioph.lean",
    "module": "Mathlib.NumberTheory.Dioph",
    "line": 80,
-   "end": 87,
+   "end": 84,
    "start": 76,
    "kind": "inductive"
   },
@@ -17180,7 +17180,7 @@
    "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
    "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
    "line": 269,
-   "end": 276,
+   "end": 271,
    "start": 268,
    "kind": "theorem"
   },
@@ -17292,7 +17292,7 @@
    "file": "Mathlib/SetTheory/Lists.lean",
    "module": "Mathlib.SetTheory.Lists",
    "line": 404,
-   "end": 408,
+   "end": 405,
    "start": 404,
    "kind": "theorem"
   },
@@ -17348,7 +17348,7 @@
    "file": "Mathlib/SetTheory/Lists.lean",
    "module": "Mathlib.SetTheory.Lists",
    "line": 263,
-   "end": 268,
+   "end": 265,
    "start": 261,
    "kind": "def"
   },
@@ -17764,7 +17764,7 @@
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
    "line": 56,
-   "end": 63,
+   "end": 60,
    "start": 55,
    "kind": "theorem"
   },
@@ -19180,7 +19180,7 @@
    "file": "Mathlib/Computability/NFA.lean",
    "module": "Mathlib.Computability.NFA",
    "line": 268,
-   "end": 295,
+   "end": 271,
    "start": 260,
    "kind": "inductive"
   },
@@ -19380,7 +19380,7 @@
    "file": "Mathlib/Computability/Partrec.lean",
    "module": "Mathlib.Computability.Partrec",
    "line": 157,
-   "end": 172,
+   "end": 167,
    "start": 156,
    "kind": "inductive"
   },
@@ -19388,7 +19388,7 @@
    "file": "Mathlib/Computability/PartrecBasis.lean",
    "module": "Mathlib.Computability.PartrecBasis",
    "line": 32,
-   "end": 57,
+   "end": 38,
    "start": 31,
    "kind": "inductive"
   },
@@ -19404,7 +19404,7 @@
    "file": "Mathlib/Computability/PartrecCode.lean",
    "module": "Mathlib.Computability.PartrecCode",
    "line": 74,
-   "end": 91,
+   "end": 82,
    "start": 71,
    "kind": "inductive"
   },
@@ -19436,7 +19436,7 @@
    "file": "Mathlib/Computability/PartrecCode.lean",
    "module": "Mathlib.Computability.PartrecCode",
    "line": 115,
-   "end": 146,
+   "end": 123,
    "start": 114,
    "kind": "def"
   },
@@ -19444,7 +19444,7 @@
    "file": "Mathlib/Computability/PartrecCode.lean",
    "module": "Mathlib.Computability.PartrecCode",
    "line": 458,
-   "end": 478,
+   "end": 472,
    "start": 444,
    "kind": "def"
   },
@@ -19492,7 +19492,7 @@
    "file": "Mathlib/Computability/PartrecCode.lean",
    "module": "Mathlib.Computability.PartrecCode",
    "line": 565,
-   "end": 646,
+   "end": 599,
    "start": 561,
    "kind": "def"
   },
@@ -19500,7 +19500,7 @@
    "file": "Mathlib/Computability/PartrecCode.lean",
    "module": "Mathlib.Computability.PartrecCode",
    "line": 601,
-   "end": 646,
+   "end": 606,
    "start": 601,
    "kind": "theorem"
   },
@@ -19634,7 +19634,7 @@
    "file": "Mathlib/Computability/Primrec/Basic.lean",
    "module": "Mathlib.Computability.Primrec.Basic",
    "line": 57,
-   "end": 72,
+   "end": 67,
    "start": 56,
    "kind": "inductive"
   },
@@ -19642,7 +19642,7 @@
    "file": "Mathlib/Computability/Primrec/List.lean",
    "module": "Mathlib.Computability.Primrec.List",
    "line": 617,
-   "end": 647,
+   "end": 627,
    "start": 612,
    "kind": "inductive"
   },
@@ -19666,7 +19666,7 @@
    "file": "Mathlib/Computability/Primrec/List.lean",
    "module": "Mathlib.Computability.Primrec.List",
    "line": 653,
-   "end": 658,
+   "end": 655,
    "start": 653,
    "kind": "theorem"
   },
@@ -20137,7 +20137,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 41,
-   "end": 52,
+   "end": 44,
    "start": 37,
    "kind": "inductive"
   },
@@ -20145,7 +20145,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 967,
-   "end": 976,
+   "end": 972,
    "start": 961,
    "kind": "def"
   },
@@ -20169,7 +20169,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 180,
-   "end": 188,
+   "end": 182,
    "start": 179,
    "kind": "inductive"
   },
@@ -20185,7 +20185,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 341,
-   "end": 347,
+   "end": 343,
    "start": 339,
    "kind": "def"
   },
@@ -20193,7 +20193,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 375,
-   "end": 380,
+   "end": 377,
    "start": 374,
    "kind": "def"
   },
@@ -20209,7 +20209,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 420,
-   "end": 447,
+   "end": 423,
    "start": 420,
    "kind": "instance"
   },
@@ -20217,7 +20217,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 155,
-   "end": 174,
+   "end": 160,
    "start": 151,
    "kind": "def"
   },
@@ -20337,7 +20337,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 925,
-   "end": 947,
+   "end": 938,
    "start": 920,
    "kind": "def"
   },
@@ -20353,7 +20353,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 508,
-   "end": 515,
+   "end": 512,
    "start": 507,
    "kind": "def"
   },
@@ -20361,7 +20361,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 602,
-   "end": 626,
+   "end": 605,
    "start": 601,
    "kind": "def"
   },
@@ -20377,7 +20377,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 541,
-   "end": 572,
+   "end": 543,
    "start": 541,
    "kind": "instance"
   },
@@ -20385,7 +20385,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 349,
-   "end": 362,
+   "end": 353,
    "start": 349,
    "kind": "theorem"
   },
@@ -20457,7 +20457,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 125,
-   "end": 130,
+   "end": 127,
    "start": 124,
    "kind": "def"
   },
@@ -20481,7 +20481,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 608,
-   "end": 626,
+   "end": 611,
    "start": 607,
    "kind": "def"
   },
@@ -20497,7 +20497,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 70,
-   "end": 73,
+   "end": 72,
    "start": 69,
    "kind": "def"
   },
@@ -20569,7 +20569,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 597,
-   "end": 626,
+   "end": 599,
    "start": 596,
    "kind": "def"
   },
@@ -20609,7 +20609,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 390,
-   "end": 403,
+   "end": 400,
    "start": 389,
    "kind": "def"
   },
@@ -20617,7 +20617,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 468,
-   "end": 505,
+   "end": 469,
    "start": 468,
    "kind": "instance"
   },
@@ -20657,7 +20657,7 @@
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
    "line": 172,
-   "end": 178,
+   "end": 174,
    "start": 172,
    "kind": "theorem"
   },
@@ -20705,7 +20705,7 @@
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
    "line": 93,
-   "end": 99,
+   "end": 95,
    "start": 93,
    "kind": "theorem"
   },
@@ -20713,7 +20713,7 @@
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
    "line": 87,
-   "end": 99,
+   "end": 91,
    "start": 86,
    "kind": "theorem"
   },
@@ -22438,7 +22438,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Arithmetic.lean",
    "module": "Mathlib.SetTheory.Ordinal.Arithmetic",
    "line": 689,
-   "end": 700,
+   "end": 693,
    "start": 689,
    "kind": "theorem"
   },
@@ -23513,7 +23513,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Arithmetic.lean",
    "module": "Mathlib.SetTheory.Ordinal.Arithmetic",
    "line": 821,
-   "end": 830,
+   "end": 823,
    "start": 820,
    "kind": "theorem"
   },
@@ -23537,7 +23537,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Exponential.lean",
    "module": "Mathlib.SetTheory.Ordinal.Exponential",
    "line": 530,
-   "end": 537,
+   "end": 532,
    "start": 529,
    "kind": "theorem"
   },
@@ -24329,7 +24329,7 @@
    "file": "Mathlib/SetTheory/ZFC/PSet.lean",
    "module": "Mathlib.SetTheory.ZFC.PSet",
    "line": 66,
-   "end": 75,
+   "end": 67,
    "start": 64,
    "kind": "def"
   },
@@ -24337,7 +24337,7 @@
    "file": "Mathlib/SetTheory/ZFC/PSet.lean",
    "module": "Mathlib.SetTheory.ZFC.PSet",
    "line": 81,
-   "end": 85,
+   "end": 82,
    "start": 80,
    "kind": "theorem"
   },
@@ -24369,7 +24369,7 @@
    "file": "Mathlib/SetTheory/ZFC/PSet.lean",
    "module": "Mathlib.SetTheory.ZFC.PSet",
    "line": 201,
-   "end": 208,
+   "end": 202,
    "start": 201,
    "kind": "theorem"
   },
@@ -24377,7 +24377,7 @@
    "file": "Mathlib/SetTheory/ZFC/PSet.lean",
    "module": "Mathlib.SetTheory.ZFC.PSet",
    "line": 184,
-   "end": 199,
+   "end": 191,
    "start": 184,
    "kind": "theorem"
   },
@@ -24385,7 +24385,7 @@
    "file": "Mathlib/SetTheory/ZFC/PSet.lean",
    "module": "Mathlib.SetTheory.ZFC.PSet",
    "line": 69,
-   "end": 75,
+   "end": 72,
    "start": 69,
    "kind": "theorem"
   },
@@ -24772,7 +24772,7 @@
    "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
    "module": "Mathlib.NumberTheory.PellMatiyasevic",
    "line": 95,
-   "end": 101,
+   "end": 97,
    "start": 93,
    "kind": "def"
   },
@@ -24828,7 +24828,7 @@
    "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
    "module": "Mathlib.NumberTheory.PellMatiyasevic",
    "line": 221,
-   "end": 228,
+   "end": 225,
    "start": 221,
    "kind": "theorem"
   },
@@ -24892,7 +24892,7 @@
    "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
    "module": "Mathlib.NumberTheory.PellMatiyasevic",
    "line": 712,
-   "end": 811,
+   "end": 722,
    "start": 712,
    "kind": "theorem"
   },
@@ -24940,7 +24940,7 @@
    "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
    "module": "Mathlib.NumberTheory.PellMatiyasevic",
    "line": 362,
-   "end": 388,
+   "end": 365,
    "start": 362,
    "kind": "theorem"
   },
@@ -24948,7 +24948,7 @@
    "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
    "module": "Mathlib.NumberTheory.PellMatiyasevic",
    "line": 459,
-   "end": 480,
+   "end": 465,
    "start": 459,
    "kind": "theorem"
   },
@@ -24956,7 +24956,7 @@
    "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
    "module": "Mathlib.NumberTheory.PellMatiyasevic",
    "line": 467,
-   "end": 480,
+   "end": 473,
    "start": 467,
    "kind": "theorem"
   },
@@ -25524,7 +25524,7 @@
    "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
    "module": "Mathlib.Topology.MetricSpace.PiNat",
    "line": 198,
-   "end": 204,
+   "end": 200,
    "start": 194,
    "kind": "def"
   },
@@ -26204,7 +26204,7 @@
    "file": "Mathlib/Computability/Primrec/Basic.lean",
    "module": "Mathlib.Computability.Primrec.Basic",
    "line": 638,
-   "end": 651,
+   "end": 640,
    "start": 638,
    "kind": "theorem"
   },
@@ -26212,7 +26212,7 @@
    "file": "Mathlib/Computability/Primrec/Basic.lean",
    "module": "Mathlib.Computability.Primrec.Basic",
    "line": 421,
-   "end": 427,
+   "end": 423,
    "start": 421,
    "kind": "theorem"
   },
@@ -26220,7 +26220,7 @@
    "file": "Mathlib/Computability/RE.lean",
    "module": "Mathlib.Computability.RE",
    "line": 152,
-   "end": 161,
+   "end": 154,
    "start": 152,
    "kind": "lemma"
   },
@@ -26228,7 +26228,7 @@
    "file": "Mathlib/Computability/Primrec/Basic.lean",
    "module": "Mathlib.Computability.Primrec.Basic",
    "line": 634,
-   "end": 651,
+   "end": 636,
    "start": 634,
    "kind": "theorem"
   },
@@ -26236,7 +26236,7 @@
    "file": "Mathlib/Computability/Primrec/Basic.lean",
    "module": "Mathlib.Computability.Primrec.Basic",
    "line": 642,
-   "end": 651,
+   "end": 644,
    "start": 642,
    "kind": "theorem"
   },
@@ -26815,7 +26815,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 48,
-   "end": 61,
+   "end": 54,
    "start": 39,
    "kind": "inductive"
   },
@@ -26823,7 +26823,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 145,
-   "end": 155,
+   "end": 151,
    "start": 143,
    "kind": "def"
   },
@@ -26831,7 +26831,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 326,
-   "end": 371,
+   "end": 332,
    "start": 324,
    "kind": "def"
   },
@@ -26839,7 +26839,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 132,
-   "end": 155,
+   "end": 138,
    "start": 131,
    "kind": "def"
   },
@@ -26847,7 +26847,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 99,
-   "end": 108,
+   "end": 105,
    "start": 94,
    "kind": "def"
   },
@@ -26855,7 +26855,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 360,
-   "end": 371,
+   "end": 369,
    "start": 358,
    "kind": "theorem"
   },
@@ -26863,7 +26863,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 123,
-   "end": 129,
+   "end": 126,
    "start": 122,
    "kind": "theorem"
   },
@@ -26871,7 +26871,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 179,
-   "end": 185,
+   "end": 181,
    "start": 177,
    "kind": "def"
   },
@@ -26919,7 +26919,7 @@
    "file": "Mathlib/Order/RelIso/Basic.lean",
    "module": "Mathlib.Order.RelIso.Basic",
    "line": 389,
-   "end": 398,
+   "end": 390,
    "start": 389,
    "kind": "theorem"
   },
@@ -26951,7 +26951,7 @@
    "file": "Mathlib/Logic/Relation.lean",
    "module": "Mathlib.Logic.Relation",
    "line": 390,
-   "end": 400,
+   "end": 392,
    "start": 388,
    "kind": "inductive"
   },
@@ -26959,7 +26959,7 @@
    "file": "Mathlib/Logic/Relation.lean",
    "module": "Mathlib.Logic.Relation",
    "line": 382,
-   "end": 400,
+   "end": 384,
    "start": 380,
    "kind": "inductive"
   },
@@ -27055,7 +27055,7 @@
    "file": "Mathlib/Logic/Relation.lean",
    "module": "Mathlib.Logic.Relation",
    "line": 842,
-   "end": 849,
+   "end": 846,
    "start": 842,
    "kind": "lemma"
   },
@@ -28410,7 +28410,7 @@
    "file": "Mathlib/Computability/StateTransition.lean",
    "module": "Mathlib.Computability.StateTransition",
    "line": 230,
-   "end": 242,
+   "end": 232,
    "start": 229,
    "kind": "def"
   },
@@ -29574,7 +29574,7 @@
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
    "line": 62,
-   "end": 74,
+   "end": 66,
    "start": 61,
    "kind": "inductive"
   },
@@ -30110,7 +30110,7 @@
    "file": "Mathlib/Topology/Basic.lean",
    "module": "Mathlib.Topology.Basic",
    "line": 61,
-   "end": 67,
+   "end": 63,
    "start": 60,
    "kind": "theorem"
   },
@@ -31441,7 +31441,7 @@
    "file": "Mathlib/Computability/TuringMachine/ToPartrec.lean",
    "module": "Mathlib.Computability.TuringMachine.ToPartrec",
    "line": 300,
-   "end": 345,
+   "end": 340,
    "start": 299,
    "kind": "def"
   },
@@ -31449,7 +31449,7 @@
    "file": "Mathlib/Computability/TuringMachine/ToPartrec.lean",
    "module": "Mathlib.Computability.TuringMachine.ToPartrec",
    "line": 462,
-   "end": 495,
+   "end": 464,
    "start": 451,
    "kind": "def"
   },
@@ -31497,7 +31497,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 220,
-   "end": 237,
+   "end": 221,
    "start": 217,
    "kind": "def"
   },
@@ -31513,7 +31513,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 223,
-   "end": 237,
+   "end": 234,
    "start": 223,
    "kind": "theorem"
   },
@@ -31521,7 +31521,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 116,
-   "end": 121,
+   "end": 118,
    "start": 114,
    "kind": "inductive"
   },
@@ -31569,7 +31569,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 984,
-   "end": 1009,
+   "end": 991,
    "start": 983,
    "kind": "def"
   },
@@ -31577,7 +31577,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 994,
-   "end": 1009,
+   "end": 995,
    "start": 993,
    "kind": "def"
   },
@@ -31601,7 +31601,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 310,
-   "end": 320,
+   "end": 316,
    "start": 298,
    "kind": "inductive"
   },
@@ -31625,7 +31625,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 347,
-   "end": 371,
+   "end": 349,
    "start": 346,
    "kind": "def"
   },
@@ -31633,7 +31633,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 338,
-   "end": 371,
+   "end": 344,
    "start": 337,
    "kind": "def"
   },
@@ -31641,7 +31641,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 515,
-   "end": 538,
+   "end": 517,
    "start": 514,
    "kind": "def"
   },
@@ -31649,7 +31649,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 520,
-   "end": 538,
+   "end": 521,
    "start": 519,
    "kind": "def"
   },
@@ -31697,7 +31697,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 751,
-   "end": 776,
+   "end": 753,
    "start": 750,
    "kind": "def"
   },
@@ -31705,7 +31705,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 756,
-   "end": 776,
+   "end": 757,
    "start": 755,
    "kind": "def"
   },
@@ -31745,7 +31745,7 @@
    "file": "Mathlib/Computability/TuringMachine/StackTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.StackTuringMachine",
    "line": 125,
-   "end": 137,
+   "end": 132,
    "start": 119,
    "kind": "inductive"
   },
@@ -31769,7 +31769,7 @@
    "file": "Mathlib/Computability/TuringMachine/StackTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.StackTuringMachine",
    "line": 169,
-   "end": 178,
+   "end": 171,
    "start": 168,
    "kind": "def"
   },
@@ -31777,7 +31777,7 @@
    "file": "Mathlib/Computability/TuringMachine/StackTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.StackTuringMachine",
    "line": 159,
-   "end": 178,
+   "end": 166,
    "start": 158,
    "kind": "def"
   },
@@ -31809,7 +31809,7 @@
    "file": "Mathlib/Computability/TuringMachine/StackTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.StackTuringMachine",
    "line": 632,
-   "end": 650,
+   "end": 635,
    "start": 631,
    "kind": "inductive"
   },
@@ -31817,7 +31817,7 @@
    "file": "Mathlib/Computability/TuringMachine/StackTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.StackTuringMachine",
    "line": 624,
-   "end": 650,
+   "end": 629,
    "start": 622,
    "kind": "def"
   },
@@ -31881,7 +31881,7 @@
    "file": "Mathlib/Computability/TuringMachine/Tape.lean",
    "module": "Mathlib.Computability.TuringMachine.Tape",
    "line": 438,
-   "end": 445,
+   "end": 440,
    "start": 436,
    "kind": "def"
   },
@@ -31889,7 +31889,7 @@
    "file": "Mathlib/Computability/TuringMachine/Tape.lean",
    "module": "Mathlib.Computability.TuringMachine.Tape",
    "line": 501,
-   "end": 508,
+   "end": 504,
    "start": 499,
    "kind": "def"
   },
@@ -31905,7 +31905,7 @@
    "file": "Mathlib/Computability/TuringMachine/Config.lean",
    "module": "Mathlib.Computability.TuringMachine.Config",
    "line": 76,
-   "end": 88,
+   "end": 84,
    "start": 74,
    "kind": "inductive"
   },
@@ -31937,7 +31937,7 @@
    "file": "Mathlib/Computability/TuringMachine/Config.lean",
    "module": "Mathlib.Computability.TuringMachine.Config",
    "line": 112,
-   "end": 129,
+   "end": 123,
    "start": 86,
    "kind": "def"
   },
@@ -33668,7 +33668,7 @@
    "file": "Mathlib/Computability/Ackermann.lean",
    "module": "Mathlib.Computability.Ackermann",
    "line": 66,
-   "end": 72,
+   "end": 69,
    "start": 58,
    "kind": "def"
   },
@@ -33684,7 +33684,7 @@
    "file": "Mathlib/Computability/Ackermann.lean",
    "module": "Mathlib.Computability.Ackermann",
    "line": 236,
-   "end": 252,
+   "end": 244,
    "start": 236,
    "kind": "theorem"
   },
@@ -33716,7 +33716,7 @@
    "file": "Mathlib/Computability/Ackermann.lean",
    "module": "Mathlib.Computability.Ackermann",
    "line": 125,
-   "end": 136,
+   "end": 133,
    "start": 125,
    "kind": "theorem"
   },
@@ -35271,7 +35271,7 @@
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
    "line": 258,
-   "end": 270,
+   "end": 263,
    "start": 258,
    "kind": "theorem"
   },
@@ -38670,7 +38670,7 @@
    "file": "Mathlib/Topology/Instances/CantorSet.lean",
    "module": "Mathlib.Topology.Instances.CantorSet",
    "line": 42,
-   "end": 46,
+   "end": 44,
    "start": 36,
    "kind": "def"
   },
@@ -39930,7 +39930,7 @@
    "file": "Mathlib/Computability/EpsilonNFA.lean",
    "module": "Mathlib.Computability.EpsilonNFA",
    "line": 189,
-   "end": 197,
+   "end": 192,
    "start": 186,
    "kind": "inductive"
   },
