@@ -79,7 +79,8 @@ A topological vector space over $\mathbb{F}$ that is a Baire space is barrelled.
 Fréchet spaces, and so Banach spaces, are barrelled. Osborne proves that a Hausdorff locally
 convex space of the second category is barrelled, and that Fréchet spaces are barrelled
 (Theorem 4.5 of {cite}`Osborne2014`). Bourbaki proves both statements for locally convex spaces
-(Chapter III, §4, no. 1, Proposition 2 and its corollary of {cite}`Bourbaki1987TVS`).
+(Chapter III, §4, no. 1, Proposition 2 and its corollary of {cite}`Bourbaki1987TVS`). Meise and Vogt prove that Fréchet spaces are
+barrelled (Proposition 23.23 of {cite}`MeiseVogt1997`).
 :::
 
 :::{prf:proof}
@@ -99,7 +100,8 @@ is bounded for every $x\in E$. Then $\mathcal{T}$ is *equicontinuous*: for every
 neighbourhood $V$ of $0$ in $G$ there is a neighbourhood $U$ of $0$ in $E$ with $T(U)\subseteq V$
 for every $T\in\mathcal{T}$. Osborne proves this for Hausdorff spaces
 (Proposition 4.14(a) and Theorem 4.16(d) of {cite}`Osborne2014`). Bourbaki proves it for locally convex $E$
-(Chapter III, §4, no. 2, Theorem 1 of {cite}`Bourbaki1987TVS`).
+(Chapter III, §4, no. 2, Theorem 1 of {cite}`Bourbaki1987TVS`). Meise and Vogt prove it for Hausdorff
+locally convex $E$ and $G$ (Proposition 23.27 of {cite}`MeiseVogt1997`).
 :::
 
 :::{prf:proof}

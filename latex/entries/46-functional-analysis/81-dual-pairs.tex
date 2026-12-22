@@ -187,7 +187,8 @@ In particular, the weak* topology of the dual of a topological vector space is H
 the weak topology of a topological vector space $E$ is coarser than its topology. Rudin proves
 (1) and (4) when $F$ is a space of linear functionals on $E$ that separates points
 \cite[Theorem~3.10]{Rudin1991}, and Davidson proves (1) and (3) for a subspace of the dual of
-a Banach space that separates points \cite[Examples~3.1.4(2)]{Davidson2025}.
+a Banach space that separates points \cite[Examples~3.1.4(2)]{Davidson2025}. Schaefer
+notes (4) when $F$ is a space of linear functionals on $E$ \cite[Chapter~II, \S5]{Schaefer1966}.
 \end{proposition}
 
 \begin{proof}
@@ -237,7 +238,8 @@ then $y$ is unique. In particular, for a topological vector space $E$, the dual 
 its weak topology is $E^*$, and every continuous linear functional on $E^*$ with the weak*
 topology is the evaluation $f\mapsto f(x)$ at some $x\in E$, unique if $E^*$ separates the
 points of $E$ \cite[Corollary~3.23]{Osborne2014}, \cite[Theorem~3.10 and Section~3.14]{Rudin1991},
-\cite[Corollary~3.1.8]{Davidson2025}.
+\cite[Corollary~3.1.8]{Davidson2025}. Schaefer proves the first assertion for pairings that
+separate the points of both spaces \cite[Chapter~IV, \S1, 1.2]{Schaefer1966}.
 \end{theorem}
 
 \begin{proof}
@@ -265,7 +267,10 @@ and the polar $D^\circ\subseteq E$ of a set $D\subseteq F$ is defined in the sam
 topological vector space $E$ and the pairing of $E$ and $E^*$, the polar of $A\subseteq E$ is a
 subset of $E^*$, and the polar of $D\subseteq E^*$ is a subset of $E$; the set $A^{\circ\circ}$
 is the \emph{bipolar} of $A$ \cite[Definition~3.18]{Osborne2014}. Robertson and Robertson define polars and bipolars for pairings that separate the points of
-both spaces \cite[Chapter~II, \S4]{RobertsonRobertson1973}.
+both spaces \cite[Chapter~II, \S4]{RobertsonRobertson1973}. For such pairings, Schaefer calls $A^\circ$ the
+\emph{absolute polar} of $A$, and calls the polar of $A$ the set of all $y\in F$ with
+$\operatorname{Re}\langle x,y\rangle\leq1$ for every $x\in A$, which is the same set when $A$ is
+balanced \cite[Chapter~IV, \S1]{Schaefer1966}.
 \end{definition}
 
 \begin{proposition}[Properties of polars]\label{prop:polar-properties}
@@ -285,7 +290,8 @@ and let $A,A_i\subseteq E$.
 (2), that $A^\circ$ is absolutely convex and $\sigma(F,E)$-closed, $A\subseteq A^{\circ\circ}$
 and the description of $A^\circ$ for a linear subspace $A$
 \cite[Chapter~II, \S4, Proposition~9 and the remarks after it]{RobertsonRobertson1973}, and $A^{\circ\circ\circ}=A^\circ$
-\cite[Chapter~II, \S4, Corollary~2 to Theorem~4]{RobertsonRobertson1973}.
+\cite[Chapter~II, \S4, Corollary~2 to Theorem~4]{RobertsonRobertson1973}. For such pairings and balanced $A$, whose
+polar is the same in his sense, Schaefer states~(3) \cite[Chapter~IV, \S1, 1.4]{Schaefer1966}.
 \end{proposition}
 
 \begin{proof}
@@ -309,7 +315,12 @@ and $E^*$, the bipolar $A^{\circ\circ}$ is the closed absolutely convex hull of
 $A\cup\{0\}$, the smallest closed absolutely convex set containing $A$ and $0$. In particular,
 $B^{\circ\circ}=B$ for every non-empty closed absolutely convex set $B\subseteq E$
 \cite[Theorem~3.20(a) and~(b)]{Osborne2014}. Robertson and Robertson prove it for Hausdorff $E$ and non-empty $A$
-\cite[Chapter~II, \S4, Corollary~1 to Theorem~4]{RobertsonRobertson1973}.
+\cite[Chapter~II, \S4, Corollary~1 to Theorem~4]{RobertsonRobertson1973}. Meise and Vogt prove that
+$A^{\circ\circ}$ is the closure of $A$ for Hausdorff $E$ and non-empty absolutely convex $A$
+\cite[Theorem~22.13]{MeiseVogt1997}. Schaefer proves the theorem for his polars, defined with
+$\operatorname{Re}\langle x,y\rangle\leq1$: for a pairing of $E$ and $F$ that separates the points
+of both spaces, the bipolar of $A$ is then the $\sigma(E,F)$-closed convex hull of $A\cup\{0\}$
+\cite[Chapter~IV, \S1, Theorem~1.5]{Schaefer1966}.
 \end{theorem}
 
 \begin{proof}

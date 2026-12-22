@@ -98,7 +98,7 @@ approximate unit (Lemma 4.2 of {cite}`VignatiYilmaz2026`).
 
 For $A=c_0$, an ideal $\mathcal{I}$ of $M(A)=\ell^\infty$ that contains $c_0$ is nonmeagre if and only if the
 family of the sets $S\subseteq\mathbb{N}$ whose characteristic function is in $\mathcal{I}$ is not meagre in
-$2^{\mathbb{N}}$. This follows from {prf:ref}`thm-hereditary-nonmeagre` below, with the characteristic
+$2^{\mathbb{N}}$. This follows from {prf:ref}`thm-hereditary-nonmeagre`, with the characteristic
 functions of the sets $\{1,\dots,n\}$ as approximate unit.
 
 :::{prf:theorem} Vignati–Yilmaz
@@ -115,21 +115,6 @@ ideal:
    and $s([q])=1$ has only finitely many extreme points
 
 Propositions 4.8 and 4.14 of {cite}`VignatiYilmaz2026`.
-:::
-
-:::{prf:theorem} Jalali-Naini, Talagrand
-:label: thm-hereditary-nonmeagre
-
-Let $\mathcal{J}$ be a family of subsets of $\mathbb{N}$ that contains every subset of each of its members.
-
-1. The family $\mathcal{J}$ is not meagre in $2^{\mathbb{N}}$ if and only if for every sequence
-   $(s_i)_{i\geq1}$ of disjoint finite subsets of $\mathbb{N}$ there is an infinite set $a\subseteq\mathbb{N}$ with
-   $\bigcup_{i\in a}s_i\in\mathcal{J}$.
-2. If moreover $\mathcal{J}$ contains all finite sets, is closed under finite unions and does not contain
-   $\mathbb{N}$, then $\mathcal{J}$ has the Baire property if and only if it is meagre
-
-Theorem 3.10.1(a) and Corollary 3.10.2 of {cite}`Farah2000`. Farah attributes the second statement to
-Jalali-Naini and Talagrand, whose proofs he follows for the first.
 :::
 
 :::{prf:theorem} Lupini
@@ -1123,22 +1108,34 @@ Continuum Hypothesis, this homomorphism is not onto, although the kernel $D$ of 
 :::{prf:proposition}
 :label: prop-moved-corona
 
-Let $J$ be a C*-algebra and $Q$ a C*-subalgebra of $M(J)$ that contains the unit of $M(J)$ and isometries $s_1$ and $s_2$ with
-$s_1s_1^*+s_2s_2^*=1$. Suppose that $m\in M(J)$ satisfies $0\leq m\leq1$ and has distance $1/2$ from $Q$. Let
+Let $J$ be a C*-algebra and $Q$ a unital C*-subalgebra of $M(J)$ containing isometries $s_1,s_2$ with
+$s_1s_1^*+s_2s_2^*=1$. Put $p=s_1s_1^*$.
+The following are equivalent:
+
+1. $Q\neq M(J)$;
+2. there is a unitary $u\in M(J)$ such that $uQu^*\neq Q$;
+3. for every $\varepsilon>0$ there is a unitary $u\in M(J)$ with $\|u-1\|<\varepsilon$ and $upu^*\notin Q$.
+
+More precisely, if $m\in M(J)$ is any positive contraction outside $Q$ and
+$d=\operatorname{dist}(m,Q)>0$, put
 
 $$
-h=s_1ms_2^*+s_2ms_1^*,\qquad u_t=e^{ith}\quad(t\in\mathbb{R}),\qquad p=s_1s_1^*.
+h=s_1ms_2^*+s_2ms_1^*,\qquad u_t=e^{ith}\quad(t\in\mathbb{R}).
 $$
 
-Then the distance of $u_tpu_t^*$ from $Q$ is at least $|t|/2-2|t|^3/3$. In particular, under the Continuum
-Hypothesis and for $J_\tau$ and $Q$ as in {prf:ref}`def-trace-ideal`, there is a unitary $u\in M(J_\tau)$
-with $uQu^*\neq Q$. The automorphism $x\mapsto uxu^*$ of $J_\tau$ then extends to an automorphism of $M(J_\tau)$
-that does not map the corona algebra $Q$ onto itself (Proposition 6.1 and the paragraph after
-it of {cite}`LupiniLocalUnits2026`).
+Then
+
+$$
+\operatorname{dist}(u_tpu_t^*,Q)\geq |t|d-\frac{2}{3}|t|^3
+\qquad(t\in\mathbb{R}).
+$$
 :::
 
 :::{prf:proof}
-The map $x\mapsto(s_i^*xs_j)_{i,j}$ is an isomorphism of $M(J)$ onto $M_2(M(J))$, for which
+Since positive contractions linearly span $M(J)$, properness of $Q$ gives a positive contraction
+$m\in M(J)\setminus Q$. The isometries identify $M(J)$ with $M_2(M(J))$ by the
+isomorphism $x\mapsto(s_i^*xs_j)_{i,j}$, whose inverse sends $(x_{ij})$ to
+$\sum_{i,j}s_ix_{ij}s_j^*$. In these coordinates,
 
 $$
 h\mapsto\begin{pmatrix}0&m\\m&0\end{pmatrix},\qquad
@@ -1146,17 +1143,75 @@ u_t\mapsto\begin{pmatrix}\cos(tm)&i\sin(tm)\\i\sin(tm)&\cos(tm)\end{pmatrix},\qq
 p\mapsto\begin{pmatrix}1&0\\0&0\end{pmatrix}.
 $$
 
-Hence $s_2^*u_tpu_t^*s_1=i\sin(tm)\cos(tm)=\frac i2\sin(2tm)$. By the inequality $|\sin r-r|\leq|r|^3/6$, this
-element is at distance at most $2|t|^3/3$ from $itm$, whose distance from $Q$ is $|t|/2$. Since
-$x\mapsto s_2^*xs_1$ does not increase norms and maps $Q$ into $Q$, the estimate follows. For $t=1/2$ the bound is
-$1/6$. The corona algebra $Q$ of $A\otimes\mathcal{K}$ contains the images of $1\otimes v$ and $1\otimes w$ for
-isometries $v$ and $w$ in $B(\ell^2)$ with $vv^*+ww^*=1$, so by {prf:ref}`thm-corona-ideal-multipliers` the
-estimate applies to $J_\tau$ and $Q$. For $u=u_{1/2}$ it gives $upu^*\notin Q$, while $p\in Q$, so $uQu^*\neq Q$. By
-{prf:ref}`prop-multiplier-extension` the only extension of the automorphism $x\mapsto uxu^*$ of $J_\tau$ to
-$M(J_\tau)$ is $y\mapsto uyu^*$, which maps $Q$ onto $uQu^*$.
+Hence
+
+$$
+s_2^*u_tpu_t^*s_1=i\sin(tm)\cos(tm)=\frac{i}{2}\sin(2tm).
+$$
+
+The compression $C(x)=s_2^*xs_1$ is contractive and maps $Q$ into $Q$, so
+
+$$
+\operatorname{dist}(u_tpu_t^*,Q)\geq
+\operatorname{dist}(C(u_tpu_t^*),Q).
+$$
+
+By $|\sin r-r|\leq |r|^3/6$ and continuous functional calculus,
+
+$$
+\left\|\frac{i}{2}\sin(2tm)-itm\right\|\leq\frac{2}{3}|t|^3.
+$$
+
+Since $Q$ is complex linear, $\operatorname{dist}(itm,Q)=|t|d$. Therefore
+
+$$
+\operatorname{dist}(u_tpu_t^*,Q)
+\geq\operatorname{dist}\left(\frac{i}{2}\sin(2tm),Q\right)
+\geq |t|d-\frac{2}{3}|t|^3.
+$$
+
+This is positive whenever $0<|t|<\sqrt{3d/2}$. Also
+$\|u_t-1\|\leq |t|\|h\|=|t|\|m\|\leq |t|$. Thus such a $t$ can be chosen with
+$|t|<\varepsilon$ for any prescribed $\varepsilon>0$, and then $u_tpu_t^*\notin Q$.
+As $p\in Q$, this implies $u_tQu_t^*\neq Q$. The reverse implications are immediate:
+if $Q=M(J)$, every inner automorphism preserves $Q$, and (3) implies (2).
 :::
 
-So, under the Continuum Hypothesis, the position of $Q$ in $M(J_\tau)$ is not determined by the C*-algebra $J_\tau$.
+:::{prf:corollary}
+:label: cor-af-corona-inner-invariance
+
+In the situation of {prf:ref}`def-trace-ideal`, assume the Continuum Hypothesis. There is a unitary
+$u\in M(J_\tau)$ such that $uQu^*\neq Q$. In fact, for the positive contraction $m$ supplied by
+{prf:ref}`thm-corona-ideal-multipliers` and the unitaries $u_t$ of {prf:ref}`prop-moved-corona`,
+one can take $u=u_{1/2}$, for which
+
+$$
+\operatorname{dist}(upu^*,Q)\geq\frac16,
+$$
+
+where $p=s_1s_1^*$ is formed from the standard pair of isometries in $Q$. The automorphism
+$x\mapsto uxu^*$ of $J_\tau$ extends uniquely to an automorphism of $M(J_\tau)$ that does not preserve
+the canonical corona subalgebra $Q$.
+:::
+
+:::{prf:proof}
+By {prf:ref}`thm-corona-ideal-multipliers`, there is a positive contraction
+$m\in M(J_\tau)$ with $\operatorname{dist}(m,Q)=1/2$. The corona algebra $Q$ contains the images of
+$1\otimes v$ and $1\otimes w$, where $v,w\in B(\ell^2)$ are isometries with $vv^*+ww^*=1$.
+Apply {prf:ref}`prop-moved-corona` with this $m$ and $t=1/2$. The quantitative estimate gives
+the lower bound $1/6$, so $upu^*\notin Q$ and hence $uQu^*\neq Q$. The unique multiplier extension
+of the automorphism of $J_\tau$ is conjugation by $u$, which therefore does not preserve $Q$.
+:::
+
+For the AF corona inclusion, {prf:ref}`prop-moved-corona` shows in ZFC that properness,
+failure of invariance under some inner automorphism, and failure of invariance under such an
+automorphism arbitrarily close to the identity are equivalent. Thus removing the Continuum Hypothesis
+from {prf:ref}`cor-af-corona-inner-invariance` is exactly the separate question whether
+$Q\subsetneq M(J_\tau)$. The conjugacy argument itself requires no additional set-theoretic hypothesis.
+This equivalence does not establish properness in ZFC. The original quantitative statement is
+Proposition 6.1 of {cite}`LupiniLocalUnits2026`; the arbitrary-distance estimate and the equivalence above
+are the ZFC strengthening.
+
 An isomorphism between two such ideals extends to their multiplier algebras
 ({prf:ref}`prop-multiplier-extension`), but under the Continuum Hypothesis it need not map one corona algebra
 onto the other. Lupini mentions the separate question whether $A\otimes\mathcal{K}$ and $B\otimes\mathcal{K}$ are isomorphic if $A$ and $B$ are nonzero separable unital

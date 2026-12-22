@@ -12,12 +12,18 @@ Adds, on top of plasTeX + plastexdepgraph:
   * tags.html, an index of all tags with a lookup box;
   * graph.html, a static dependency graph (SVG drawn by Graphviz at build
     time, so it needs no WebAssembly in the browser);
-  * links from every section page and tag page to its source files on GitHub
-    (LaTeX and MyST twins), their history and the GitHub editor;
-  * under the title of every entry, the path from the root of the tree of ModernMath to
-    the subject of its primary MSC2020 code, and a dropdown with its codes, its
-    dependency graph and the links to its place in the dependency graph of its area and
-    in the atlas (msc/tools/pages.py);
+  * the menu of the site, the tree of ModernMath in four levels, as in the MyST version
+    (menu.py);
+  * above the title of every entry, the path from the root of the tree of ModernMath to
+    the subject of its primary MSC2020 code, and under the title a dropdown with its codes,
+    its dependency graph and the links to its place in the dependency graph of its area and
+    in the atlas, and under the title of the introduction of an area that holds entries the
+    same dropdown for the area (msc/tools/pages.py);
+  * after every statement, the flag of a result and a dropdown with its dependencies and
+    links, and then its proof, folded;
+  * at the foot of every page a dropdown with the note on the formalisation of the entry,
+    its source files on GitHub (LaTeX and MyST twins), their history and the GitHub editor,
+    its date, copies and licence, and the works it cites (page_foot());
   * on the page of every entry, of every area and of its introduction, the page in the
     MyST version as the canonical address, with a link to it;
   * extra navigation links and a small stylesheet;
@@ -39,7 +45,9 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 
+import dates
 import layout
+import menu
 import proof_tree_page
 import site_map
 import status as result_status
@@ -88,20 +96,81 @@ div.content-wrapper.wide{max-width:none}
 .graph-legend span{display:inline-block;margin-right:1.2em}
 .graph-legend i{display:inline-block;width:1em;height:1em;border:1px solid #888;vertical-align:-.15em;margin-right:.3em}
 nav.toc ul.extra-nav{margin-top:1.2em;padding-top:.8em;border-top:1px solid rgba(0,0,0,.12)}
+/* The menu (menu.py, menu.js): the tree of ModernMath in four levels, each indented under
+   the one above, as in the menu of the MyST site. */
+@media (min-width:1024px){nav.toc{max-width:none;width:20rem}}
+nav.toc ul.mm-menu,nav.toc ul.mm-menu ul,nav.toc ul.extra-nav{font:400 .92rem/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.toc ul.mm-menu li{display:block;background:none}
+.toc ul.mm-menu ul{min-width:0;margin-left:.8rem;border-left:1px solid #dfe3e9}
+.toc ul.mm-menu ul[hidden]{display:none}
+.toc ul.mm-menu .row{display:flex;align-items:flex-start;border-radius:4px}
+.toc ul.mm-menu .row:hover{background:#e9edf2}
+.toc ul.mm-menu .row a,.toc ul.mm-menu .row>span{display:block;flex:1 1 auto;min-width:0;max-width:none;
+  padding:.36rem .3rem .36rem .7rem;font-size:inherit;color:#2b3644}
+.toc ul.mm-menu .row a:hover{background:none}
+.toc ul.mm-menu>li>.row a{font-weight:500}
+.toc ul.mm-menu .empty>.row a{opacity:.6}
+.toc ul.mm-menu a[aria-current]{color:#1f4e9c;font-weight:700}
+.toc ul.mm-menu button{display:flex;flex:0 0 auto;align-items:flex-start;margin:0;padding:.36rem .5rem;
+  border:0;background:none;color:#2b3644;font:inherit;text-align:left;cursor:pointer}
+.toc ul.mm-menu button>span{flex:1 1 auto}
+.toc ul.mm-menu button:only-child{flex:1 1 auto;padding-left:.7rem}
+.toc ul.extra-nav a{font-size:inherit}
+/* The arrow at the right of what opens: a line of the menu and every dropdown. */
+.toc ul.mm-menu button::after,details.mm-fold>summary::after{content:"";flex:none;width:.45em;height:.45em;
+  margin:.4em .25em 0 .6em;border:solid #7b8794;border-width:1.5px 1.5px 0 0;transform:rotate(45deg);transition:transform .15s}
+.toc ul.mm-menu li.open>.row>button::after,details.mm-fold[open]>summary::after{transform:rotate(135deg)}
+/* The dropdowns, as the theme of the MyST site draws them: a card whose heading is a bar,
+   with the arrow at its right. */
+details.mm-fold{margin:0 0 1.25rem;border-radius:6px;background:#f9fafb;overflow:hidden;
+  box-shadow:0 1px 3px rgba(0,0,0,.12),0 1px 2px -1px rgba(0,0,0,.12)}
+details.mm-fold>summary{display:flex;justify-content:space-between;align-items:flex-start;list-style:none;
+  padding:.4rem .6rem .4rem .75rem;background:#eef3fb;color:#1f2933;cursor:pointer;
+  font:500 1.1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+details.mm-fold>summary::-webkit-details-marker{display:none}
+details.mm-fold>summary:hover{background:#e6edf8}
+details.mm-fold>.mm-body{padding:.3rem .9rem .5rem}
+details.mm-fold>.mm-body>:first-child{margin-top:.4rem}
+hr.mm-rule{margin:2.2rem 0 1.4rem;border:0;border-top:1px solid #dfe3e9}
+.mm-page-foot{font-size:.95em}
+.mm-page-foot h2{margin:1.2em 0 .4em;font-size:1.1em}
+dl.mm-references{margin:0;font-size:.88em;line-height:1.45}
+dl.mm-references dt{float:left;clear:left;min-width:2.6em;margin:0;color:#4a5560}
+dl.mm-references dd{margin:0 0 .45em 3.2em}
+dl.mm-references dd p{margin:0}
 .source-links{font-size:.85em;color:#666;margin:.3em 0 1.2em}
+.mm-page-foot .source-links{font-size:inherit;color:inherit;margin:0 0 .8em}
 .source-links a{color:#2e4a6b}
 .msc-path{font-size:.9em;color:#4a5560;margin:.3em 0 .2em}
 .msc-path a{color:#2e4a6b}
 .msc-path.mm-crumbs{font-size:.85em;margin:.2em 0 1em}
-details.mm-entry-info{margin:.2em 0 1.2em}
-details.mm-entry-info>summary{cursor:pointer;font-weight:600;color:#2b3540}
+.msc-path.mm-crumbs a{text-decoration:none}
+.msc-path.mm-crumbs a:hover{text-decoration:underline}
 .tag-page .tree-note{font-size:.9em;color:#555;margin:.2em 0 .6em}
 .tag-page .graph-wrap{max-height:80vh}
 .graph-wrap svg a{text-decoration:none}
 .dep-links{font-size:.85em;line-height:1.5;color:#4a5560;background:#f3f5f8;border-left:3px solid #a9b8c9;
   padding:.3em .8em;margin:.3em 0 1.2em}
 .dep-links p{margin:.15em 0}.dep-links b{color:#2b3540;font-weight:600}
-.dep-links>details>summary{cursor:pointer;color:#2b3540;margin:.1em 0}
+/* The box after a statement, as on the MyST site: the flag of a result shows, as a chip and
+   the colour of the edge; the rest is folded, a plain line inside the box. */
+.dep-links details.mm-fold{margin:.1em 0;border-radius:0;background:none;box-shadow:none}
+.dep-links details.mm-fold>summary{padding:.1em 0;background:none;color:#2b3540;font-size:1em;line-height:1.5}
+.dep-links details.mm-fold>.mm-body{padding:.1em 0 .2em}
+.dep-links.flag-certified{border-left-color:#2e7d32}
+.dep-links.flag-published{border-left-color:#9ccc65}
+.dep-links.flag-preprint{border-left-color:#f57c00}
+.dep-links p.flag{margin:.15em 0 .25em}
+.dep-links p.flag .status-badge{margin:0;font-size:.88em}
+.dep-links p.flag a.status-badge,.dep-links p.flag a.status-badge:visited{text-decoration:none}
+.dep-links p.flag .st-certified,.dep-links p.flag .st-certified:visited{color:#fff}
+.dep-links p.flag .st-published,.dep-links p.flag .st-published:visited{color:#1b3a0e}
+.dep-links p.flag .st-preprint,.dep-links p.flag .st-preprint:visited{color:#1f1300}
+/* A proof, folded under its statement: the card of the MyST site, with a grey edge. */
+details.proof_wrapper{border-left:4px solid #6b7280;border-radius:0}
+details.proof_wrapper>summary.proof_heading{font-size:1em;color:#098a4d;background:#f3f5f8}
+details.proof_wrapper>summary.proof_heading:hover{background:#e9edf2}
+details.proof_wrapper>.proof_content{padding:.3rem .9rem .5rem}
 .fold-note{font-size:.85em;color:#4a5560;margin:.2em 0 1em}
 .fold-note button.all-proofs,.fold-note button.all-links{font:inherit;color:inherit;background:none;
   border:1px solid #a9b8c9;border-radius:3px;padding:0 .5em;cursor:pointer}
@@ -111,8 +180,6 @@ details.links-area .links-count{font-weight:400;color:#4a5560;font-size:.9em}
 .moved-proof{font-size:.85em;color:#4a5560;border-left:3px solid #d5dbe3;padding:.1em .8em;margin:.4em 0 1em}
 .moved-proof p{margin:.2em 0}
 .lean-code pre{font-size:.85em;line-height:1.45;padding:.6em .8em;overflow:auto;max-height:36em;white-space:pre;border-radius:3px;margin:.3em 0 .6em}
-details.lean-code-block{margin:.4em 0 .2em}
-details.lean-code-block>summary{cursor:pointer;font-weight:600;color:#2b3540}
 details.lean-code-block .lean-decl{margin:.6em 0 .2em}
 details.lean-long>summary{cursor:pointer;color:#2e4a6b;margin:.3em 0}
 .lean-signature-head{margin:.4em 0 .1em}
@@ -377,8 +444,17 @@ def set_main(soup, nodes, doc_title, tab=None):
         main.append(n)
     if soup.title:
         soup.title.string = site_map.untex(f"{tab} · {TITLE}" if tab else f"{TITLE}: {doc_title}")
-    for li in soup.select("nav.toc li"):
-        li["class"] = [c for c in li.get("class", []) if c not in ("active", "current")]
+    # The menu stays open at the entry of the page this one is made from (a tag page), which
+    # is not the page shown; a page made from the front page is at no entry.
+    for ul in soup.select("nav.toc ul.mm-menu[data-current]"):
+        front = ul["data-current"] == "index.html"
+        for a in ul.select("[aria-current]"):
+            if front:
+                del a["aria-current"]
+            else:
+                a["aria-current"] = "true"
+        if front:
+            del ul["data-current"]
     pun = soup.find("nav", class_="prev_up_next")
     if pun:
         pun.decompose()
@@ -499,12 +575,6 @@ def source_locations():
     return locs
 
 
-def myst_twin(tex_path):
-    """The MyST file with the same content as a LaTeX entry file."""
-    stem = tex_path[len("latex/entries/"):-len(".tex")]
-    return layout.myst_rel(stem)
-
-
 def file_links(path, line=None):
     anchor = f"#L{line}" if line else ""
     return (f'<a href="{REPO}/blob/{BRANCH}/{path}{anchor}">{html.escape(path)}</a> '
@@ -512,13 +582,69 @@ def file_links(path, line=None):
             f'<a href="{REPO}/edit/{BRANCH}/{path}">edit</a>)')
 
 
-def section_source_note(tex_path):
-    twin = myst_twin(tex_path)
-    twin_part = (f" and {file_links(twin)}" if (ROOT.parent / twin).exists() else "")
-    return frag(f'<p class="source-links">Source of this section: {file_links(tex_path)}'
-                f'{twin_part}. To propose a change, see '
-                f'<a href="{REPO}/blob/{BRANCH}/CONTRIBUTING.md">how to contribute</a>. Licence of the text and the figures: '
-                f'<a rel="license" href="{layout.LICENCE_URL}">{layout.LICENCE}</a>.</p>')
+NOTE = "\n% formalisation-note\n"  # before the note on the formalisation, at the end of an entry
+
+
+def formalisation_note(stem, main_text):
+    """The paragraphs of the note that ends an entry after the line `% formalisation-note`,
+    on its page; [] for an entry without one. The line is a comment, which plasTeX drops, so
+    they are the last paragraphs of the page, as many as in the source, and the first of
+    them begins with the words of the source: stop when it does not."""
+    _, mark, text = (ROOT / "entries" / f"{stem}.tex").read_text(encoding="utf-8").partition(NOTE)
+    if not mark:
+        return []
+    source = [p for p in re.split(r"\n\s*\n", re.sub(r"(?<!\\)%.*", "", text)) if p.strip()]
+    found = main_text.find_all(True, recursive=False)[-len(source):]
+
+    def words(s):
+        return re.findall(r"[a-z]+", s.lower())
+    first = words(re.split(r"[\\$~]", source[0].strip())[0])[:6]  # those before any TeX
+    if [p.name for p in found] != ["p"] * len(source) or not first \
+            or words(found[0].get_text(" "))[:len(first)] != first:
+        sys.exit(f"{stem}: the note after '% formalisation-note' is not at the end of its page")
+    return found
+
+
+def cited_works(main_text, works):
+    """The references of a page: the works that it cites, in the order of their numbers, each
+    as the bibliography gives it. works: key -> (its place in the bibliography, its address
+    there, its number, its text)."""
+    keys = {a["href"].split("#", 1)[1] for a in main_text.select("span.cite a[href*='#']")}
+    rows = "".join(f'<dt><a href="{html.escape(href)}">{number}</a></dt><dd>{text}</dd>'
+                   for _, href, number, text in sorted(works[k] for k in keys if k in works))
+    return f'<h2>References</h2><dl class="mm-references">{rows}</dl>' if rows else ""
+
+
+def page_foot(stem, main_text, works, changed):
+    """The dropdown at the foot of the page of a source file, with the content, the order and
+    the words of the one that myst/tools/source_links.py writes in the MyST version: the
+    note on the formalisation, the source, the date, the copies for programs, the licence and
+    the references."""
+    tex, twin = layout.tex_rel(stem), layout.myst_rel(stem)
+    note = formalisation_note(stem, main_text)
+    rows = [f'<p class="source-links"><em>Source of this page:</em> {file_links(tex)}'
+            + (f" and {file_links(twin)}" if (ROOT.parent / twin).exists() else "")
+            + f'. To propose a change, see <a href="{REPO}/blob/{BRANCH}/CONTRIBUTING.md">how to '
+              'contribute</a>.</p>']
+    if stem != layout.FRONT:
+        if twin in changed:
+            rows.append(f"<p><em>Last changed:</em> {dates.written(changed[twin])}.</p>")
+        rows.append(f'<p><em>For programs:</em> <a href="/{layout.markdown_rel(stem)}">this page as '
+                    'Markdown</a>, and <a href="/guide/#sec-copies-for-programs">the data of all '
+                    'statements</a>.</p>')
+    rows.append('<p><em>Licence of the text and the figures:</em> '
+                f'<a rel="license" href="{layout.LICENCE_URL}">{layout.LICENCE}</a>. '
+                '<a href="/guide/#sec-licence">How to reuse them</a>.</p>')
+    title = ("Formalisation, source, licence and references" if note
+             else "Source, licence and references")
+    rows.append(cited_works(main_text, works))  # with the works that the note cites
+    rule, foot = frag('<hr class="mm-rule"/><details class="mm-foot mm-fold">'
+                      f'<summary>{title}</summary><div class="mm-body mm-page-foot">{"".join(rows)}</div>'
+                      '</details>')
+    for p in reversed(note):
+        foot.div.insert(0, p.extract())
+    main_text.append(rule)
+    main_text.append(foot)
 
 
 def extract_dot():
@@ -705,30 +831,38 @@ def after_opening(heading):
 
 
 def place_entry(heading, tree, stem):
-    """Put an entry's place in the tree on its page: under its title the breadcrumb and the
-    dropdown with its codes and its dependency graph, then the opening, then the notes on
-    its sources and proofs."""
+    """Put an entry's place in the tree on its page, as on the MyST site: above its title the
+    breadcrumb, under it the dropdown with its codes and its dependency graph, then the
+    opening, then the note on its proofs."""
     end = after_opening(heading)
     put = end.insert_before if end else heading.parent.append
-    for node in heading.find_next_siblings("p", class_=["source-links", "fold-note"]):
+    for node in heading.find_next_siblings("p", class_="fold-note"):
         put(node)
-    for node in reversed(frag(msc_pages.crumbs_html(tree, stem))
-                         + frag(msc_pages.entry_info_html(tree, stem))):
-        heading.insert_after(node)
+    heading.insert_before(frag(msc_pages.crumbs_html(tree, stem))[0])
+    heading.insert_after(frag(msc_pages.entry_info_html(tree, stem))[0])
+
+
+def place_area(heading, tree, part):
+    """Put under the title of an area's introduction the same dropdown, for the area: its
+    class of MSC2020 and its dependency graph."""
+    heading.insert_after(frag(msc_pages.area_info_html(tree, part))[0])
 
 
 def name_twin(soup, stem):
     """Name the page of stem in the MyST version, which has the same text, as the canonical
     one, so that search engines show one of the two and not both, and link to it where the
-    breadcrumb of an entry (crumbs_html) does not."""
+    breadcrumb of an entry (crumbs_html) does not: on the pages of an area, whose breadcrumb
+    ends with its title."""
     twin = f"/{layout.myst_slug(stem)}"
     if not soup.head.find("link", rel="canonical"):
         soup.head.append(soup.new_tag("link", rel="canonical", href=layout.SITE + twin))
     main_text = soup.find("div", class_="main-text")
     heading = main_text.find(["h1", "h2"]) if main_text else None
     if heading and not main_text.find("p", class_="msc-path"):
-        heading.insert_after(frag(f'<p class="msc-path"><a href="{twin}">MyST version of this '
-                                  'page</a></p>')[0])
+        area = layout.PART_TITLE.get(layout.part_of(stem))
+        path = '<a href="/">ModernMath</a>' + (f" › {html.escape(area)}" if area else "")
+        heading.insert_before(frag(f'<p class="msc-path mm-crumbs">{path} · '
+                                   f'<a href="{twin}">MyST version of this page</a></p>')[0])
 
 
 def name_twins(pages, page_of_file):
@@ -756,6 +890,29 @@ def main():
     pairs = read_tags()
     tag_of = {label: tag for tag, label in pairs}
     pages = load_pages()
+    sources = site_map.read(ROOT)
+    page_of_file = {e["file"]: e["label"].replace(":", "-") + ".html" for e in sources["entries"]}
+
+    # The menu, in place of plasTeX's table of contents (first, since the tag pages and the
+    # indexes are made from these pages).
+    tree = msc_pages.Tree()
+    bibliography = next((name for name, soup in pages.items() if soup.find("dl", class_="bibliography")), None)
+    the_menu = menu.Menu(tree, page_of_file, [(bibliography, "Bibliography")] if bibliography else [])
+    lost = [page for page in the_menu.pages() if page not in pages]
+    if lost:
+        sys.exit("Pages of the menu that plasTeX did not write: " + ", ".join(lost))
+    for name, soup in pages.items():
+        the_menu.put(soup, name)
+    (SITE / "js").mkdir(exist_ok=True)
+    (SITE / "js" / "menu.js").write_text(the_menu.script(), encoding="utf-8", newline="\n")
+    # The works of the bibliography, for the references of each page: key -> (place, address,
+    # number, text).
+    works = {}
+    if bibliography:
+        for i, dt in enumerate(pages[bibliography].select("dl.bibliography > dt")):
+            dd = dt.find_next_sibling("dd")
+            works[dt.a["name"]] = (i, f'{bibliography}#{dt.a["name"]}', dt.get_text(strip=True),
+                                   dd.decode_contents().strip())
 
     # Figures: plasTeX shows a PNG copy, with the \\includegraphics command as alt text.
     # Show the SVG instead (from ../figures, drawn by figures/make_figures.py), and give it
@@ -877,7 +1034,6 @@ def main():
             LEAN[label] = "yes"
         elif st == "partial":
             LEAN[label] = "partial"
-    sources = site_map.read(ROOT)
     STATUS.update(result_status.classify(sources, F.links))
     # The source file of each statement, for the links to its place in the dependency
     # graph of its area (latex/tools/depgraph.py), from its tag page and from the links
@@ -969,8 +1125,8 @@ def main():
         if not parts:
             return ""
         where = " and ".join(dict.fromkeys(names))
-        return (f'<details class="lean-code-block"><summary>Lean code in {html.escape(where)}</summary>'
-                + "".join(parts) + "</details>")
+        return (f'<details class="lean-code-block mm-fold"><summary>Lean code in {html.escape(where)}</summary>'
+                '<div class="mm-body">' + "".join(parts) + "</div></details>")
 
     def formal_section(label):
         """The Formalisation section of a tag page (links relative to the LaTeX site)."""
@@ -1677,24 +1833,9 @@ def main():
     dg = SITE / "dep_graph_document.html"
     if dg.exists():
         soup = BeautifulSoup(dg.read_text(encoding="utf-8"), "html.parser")
+        the_menu.put(soup)
         add_chrome(soup, 0)
         dg.write_text(str(soup), encoding="utf-8", newline="\n")
-
-    # Links from each section page to its source files.
-    for label, it in items.items():
-        if it["kind"] != "Section" or label not in locs:
-            continue
-        main_text = pages[it["page"]].find("div", class_="main-text")
-        if not main_text or main_text.find("p", class_="source-links"):
-            continue
-        heading = main_text.find(["h1", "h2"])
-        note = section_source_note(locs[label][0])
-        if heading:
-            for node in reversed(note):
-                heading.insert_after(node)
-        else:
-            for node in reversed(note):
-                main_text.insert(0, node)
 
     # The interactive proof tree of the whole encyclopaedia, next to the LaTeX
     # version: _site/proof-tree/ when this is _site/latex/, and the proof trees of
@@ -1714,10 +1855,11 @@ def main():
         status_of=lambda label: STATUS.get(label), too_large=too_large_tree)
     print("interactive proof tree: %d nodes, %d dependencies, %d main results, in %s" % (count + (out,)))
 
-    # Links after every statement on the section pages: what the statement and its
-    # proof use, what uses it, where its proof is when that is on another page, and its
-    # proof tree. (Added last, so that tag pages and the proof tree pages, which copy
-    # the statements, do not repeat them.)
+    # The box after every statement on the section pages, as on the MyST site (block() in
+    # myst/tools/site_map.py): the flag of a result, and folded under it what the statement
+    # and its proof use, what uses it, its formalisations and the links to its other views.
+    # (Added last, so that tag pages and the proof tree pages, which copy the statements, do
+    # not repeat it; the flag was in the heading of the statement for them.)
     def number_key(label):
         return tuple(int(x) for x in re.findall(r"\d+", items[label]["num"])) or (0,)
 
@@ -1761,6 +1903,7 @@ def main():
             last.append(f'<a href="{html.escape(depgraph.graph_url(file_of[label], label, base=".."))}">'
                         'Dependency graph</a>')
             last.append(f'<a href="{html.escape(atlas.atlas_url(label=label, base=".."))}">Atlas</a>')
+        last.append(f'<a href="tag/{it["tag"]}.html">Tag {it["tag"]}</a>')
         code = ""
         lean = label in F.links
         if lean:
@@ -1772,9 +1915,16 @@ def main():
         rows.append(" · ".join(last))
         # Folded, as on the MyST site (myst/tools/site_map.py): readers open it when they
         # want it, and programs read it in the page as it is.
-        nav = frag(f'<nav class="dep-links" aria-label="Links for {html.escape(site_map.untex(name_of(label)))}">'
-                   f'<details><summary>{site_map.links_summary(lean or cert)}</summary>'
-                   + "".join(f"<p>{r}</p>" for r in rows) + code + "</details></nav>")
+        st = STATUS.get(label)
+        flag = (f'<p class="flag"><a class="status-badge st-{st}" href="status.html" title="'
+                f'{html.escape(result_status.HELP[st])}">{result_status.LONG[st]}</a></p>') if st else ""
+        for badge in el.select("div[class$=_thmheading] > .status-badge"):
+            badge.decompose()
+        nav = frag(f'<nav class="dep-links{f" flag-{st}" if st else ""}" '
+                   f'aria-label="Links for {html.escape(site_map.untex(name_of(label)))}">{flag}'
+                   f'<details class="mm-fold"><summary>{site_map.links_summary(lean or cert)}</summary>'
+                   '<div class="mm-body">' + "".join(f"<p>{r}</p>" for r in rows) + code
+                   + "</div></details></nav>")
         el.insert_after(nav[0])
 
     # Every proof is shown under its statement, folded (click its heading to open
@@ -1783,8 +1933,7 @@ def main():
     # a preprint gives after the lemmas it uses) is moved under its statement, and a
     # short note stays where it was. A proof cites the statements it uses by link, as
     # everywhere in ModernMath.
-    src = site_map.read(ROOT)
-    page_of_file = {e["file"]: e["label"].replace(":", "-") + ".html" for e in src["entries"]}
+    src = sources
     wrapper_of, page_of_proof = {}, {}
     for stem, name in page_of_file.items():
         soup = pages.get(name)
@@ -1838,16 +1987,17 @@ def main():
             moved += 1
     print(f"moved {moved} proofs under their statements")
 
-    # Fold every proof.
+    # Fold every proof: a dropdown like the others, which opens without a script, when a
+    # reader searches the page and from the keyboard.
     folded, folded_pages = 0, set()
     for i, w in wrapper_of.items():
-        w["class"] = w.get("class", []) + ["folded"]
-        content = w.find("div", class_="proof_content")
-        arrow = w.find("span", class_="expand-proof")
-        if content is not None:
-            content["style"] = "display:none"
+        w.name = "details"
+        w["class"] = w.get("class", []) + ["folded", "mm-fold"]
+        head = w.find("div", class_="proof_heading", recursive=False)
+        head.name = "summary"
+        arrow = head.find("span", class_="expand-proof")
         if arrow is not None:
-            arrow.string = "▶"
+            arrow.decompose()
         folded += 1
         folded_pages.add(page_of_proof[i])
     note_row = ('Every proof is folded under its statement: click “Proof” to open one, '
@@ -1858,25 +2008,21 @@ def main():
             continue
         main_text = soup.find("div", class_="main-text")
         if main_text is not None and not soup.find("p", class_="fold-note"):
-            where = main_text.find("p", class_="source-links") or main_text.find("p", class_="msc-path") \
-                or main_text.find("h1")
+            where = main_text.find("h1")
             if where is not None:
                 where.insert_after(frag(f'<p class="fold-note">{note_row}</p>')[0])
         script = soup.new_tag("script")
         script.string = (
             'document.addEventListener("DOMContentLoaded",function(){'
-            'function set(w,open){var c=w.querySelector(".proof_content"),'
-            'a=w.querySelector(".expand-proof");if(c)c.style.display=open?"":"none";'
-            'if(a)a.textContent=open?"▼":"▶";}'
             'var b=document.querySelector("button.all-proofs");'
             'if(b)b.addEventListener("click",function(){var open=b.dataset.open!=="1";'
-            'document.querySelectorAll("div.proof_wrapper.folded").forEach(function(w){set(w,open)});'
+            'document.querySelectorAll("details.proof_wrapper").forEach(function(w){w.open=open});'
             'b.dataset.open=open?"1":"";b.textContent=open?"fold them again":"open all proofs";});'
-            'function reveal(id){var t=id&&document.getElementById(id);'
-            'var w=t&&t.closest("div.proof_wrapper");if(w)set(w,true);}'
-            'reveal(decodeURIComponent(location.hash.slice(1)));'
-            'window.addEventListener("hashchange",function(){'
-            'reveal(decodeURIComponent(location.hash.slice(1)))});'
+            'function reveal(id){var t=id&&document.getElementById(id),shut=false;'
+            'for(var d=t&&t.closest("details");d;d=d.parentElement.closest("details"))'
+            'if(!d.open){d.open=true;shut=true;}if(shut)t.scrollIntoView();}'
+            'function revealHash(){try{reveal(decodeURIComponent(location.hash.slice(1)))}catch(e){if(!(e instanceof URIError))throw e;}}'
+            'revealHash();window.addEventListener("hashchange",revealHash);'
             'document.querySelectorAll("a.proof[href], .moved-proof a[href]").forEach(function(a){'
             'a.addEventListener("click",function(){reveal(a.getAttribute("href").split("#")[1])})});'
             '});')
@@ -1943,9 +2089,8 @@ def main():
     else:
         print("no section 'The tree of ModernMath' in the front matter: areas of MSC2020 not listed")
 
-    # Each entry is a node of the tree (rank 4): under its title, the path from the root
-    # down to the subject of its primary MSC2020 code.
-    tree = msc_pages.Tree()
+    # Each entry is a node of the tree (rank 4): above its title, the path from the root
+    # down to the subject of its primary MSC2020 code; under it, its codes and its graph.
     first_section = {}
     for label, it in items.items():
         if it["kind"] == "Section" and label in locs:
@@ -1962,6 +2107,28 @@ def main():
         place_entry(heading, tree, stem)
         placed += 1
     print(f"place in the tree of ModernMath on the pages of {placed} of {len(tree.entries)} entries")
+
+    # The introduction of each area that holds entries, and so has a graph, has the same
+    # dropdown, for the area.
+    placed = 0
+    for part, _, _ in layout.PARTS:
+        soup = pages.get(page_of_file.get(f"{part}/00-about"))
+        main_text = soup.find("div", class_="main-text") if soup else None
+        heading = main_text.find(["h1", "h2"]) if main_text else None
+        if heading and depgraph.area_has_graph(part):
+            place_area(heading, tree, part)
+            placed += 1
+    print(f"codes and dependency graph in the introductions of {placed} areas")
+
+    # The foot of every page, folded: its source, date, copies, licence and references.
+    changed = dates.modified()
+    feet = 0
+    for stem, name in page_of_file.items():
+        main_text = pages[name].find("div", class_="main-text")
+        if not main_text.find("details", class_="mm-foot"):
+            page_foot(stem, main_text, works, changed)
+            feet += 1
+    print(f"source, date, licence and references folded at the foot of {feet} pages")
 
     # Each entry, and each area, is also a page of the MyST version.
     print(f"{name_twins(pages, page_of_file)} pages name their page in the MyST version as the canonical one")

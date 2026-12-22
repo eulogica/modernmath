@@ -187,7 +187,8 @@ In particular, the weak\* topology of the dual of a topological vector space is 
 the weak topology of a topological vector space $E$ is coarser than its topology. Rudin proves
 (1) and (4) when $F$ is a space of linear functionals on $E$ that separates points
 (Theorem 3.10 of {cite}`Rudin1991`), and Davidson proves (1) and (3) for a subspace of the dual of
-a Banach space that separates points (Examples 3.1.4(2) of {cite}`Davidson2025`).
+a Banach space that separates points (Examples 3.1.4(2) of {cite}`Davidson2025`). Schaefer
+notes (4) when $F$ is a space of linear functionals on $E$ (Chapter II, §5 of {cite}`Schaefer1966`).
 :::
 
 :::{prf:proof}
@@ -236,7 +237,8 @@ $x\mapsto\langle x,y\rangle$ with $y\in F$, and if the pairing separates the poi
 then $y$ is unique. In particular, for a topological vector space $E$, the dual of $E$ with
 its weak topology is $E^*$, and every continuous linear functional on $E^*$ with the weak\*
 topology is the evaluation $f\mapsto f(x)$ at some $x\in E$, unique if $E^*$ separates the
-points of $E$ (Corollary 3.23 of {cite}`Osborne2014`; Theorem 3.10 and Section 3.14 of {cite}`Rudin1991`; Corollary 3.1.8 of {cite}`Davidson2025`).
+points of $E$ (Corollary 3.23 of {cite}`Osborne2014`; Theorem 3.10 and Section 3.14 of {cite}`Rudin1991`; Corollary 3.1.8 of {cite}`Davidson2025`). Schaefer proves the first assertion for pairings that
+separate the points of both spaces (Chapter IV, §1, 1.2 of {cite}`Schaefer1966`).
 :::
 
 :::{prf:proof}
@@ -264,7 +266,10 @@ and the polar $D^\circ\subseteq E$ of a set $D\subseteq F$ is defined in the sam
 topological vector space $E$ and the pairing of $E$ and $E^*$, the polar of $A\subseteq E$ is a
 subset of $E^*$, and the polar of $D\subseteq E^*$ is a subset of $E$; the set $A^{\circ\circ}$
 is the *bipolar* of $A$ (Definition 3.18 of {cite}`Osborne2014`). Robertson and Robertson define polars and bipolars for pairings that separate the points of
-both spaces (Chapter II, §4 of {cite}`RobertsonRobertson1973`).
+both spaces (Chapter II, §4 of {cite}`RobertsonRobertson1973`). For such pairings, Schaefer calls $A^\circ$ the
+*absolute polar* of $A$, and calls the polar of $A$ the set of all $y\in F$ with
+$\operatorname{Re}\langle x,y\rangle\leq1$ for every $x\in A$, which is the same set when $A$ is
+balanced (Chapter IV, §1 of {cite}`Schaefer1966`).
 :::
 
 :::{prf:proposition} Properties of polars
@@ -285,7 +290,8 @@ and let $A,A_i\subseteq E$.
 (2), that $A^\circ$ is absolutely convex and $\sigma(F,E)$-closed, $A\subseteq A^{\circ\circ}$
 and the description of $A^\circ$ for a linear subspace $A$
 (Chapter II, §4, Proposition 9 and the remarks after it of {cite}`RobertsonRobertson1973`), and $A^{\circ\circ\circ}=A^\circ$
-(Chapter II, §4, Corollary 2 to Theorem 4 of {cite}`RobertsonRobertson1973`).
+(Chapter II, §4, Corollary 2 to Theorem 4 of {cite}`RobertsonRobertson1973`). For such pairings and balanced $A$, whose
+polar is the same in his sense, Schaefer states (3) (Chapter IV, §1, 1.4 of {cite}`Schaefer1966`).
 :::
 
 :::{prf:proof}
@@ -309,7 +315,12 @@ and $E^*$, the bipolar $A^{\circ\circ}$ is the closed absolutely convex hull of
 $A\cup\{0\}$, the smallest closed absolutely convex set containing $A$ and $0$. In particular,
 $B^{\circ\circ}=B$ for every non-empty closed absolutely convex set $B\subseteq E$
 (Theorem 3.20(a) and (b) of {cite}`Osborne2014`). Robertson and Robertson prove it for Hausdorff $E$ and non-empty $A$
-(Chapter II, §4, Corollary 1 to Theorem 4 of {cite}`RobertsonRobertson1973`).
+(Chapter II, §4, Corollary 1 to Theorem 4 of {cite}`RobertsonRobertson1973`). Meise and Vogt prove that
+$A^{\circ\circ}$ is the closure of $A$ for Hausdorff $E$ and non-empty absolutely convex $A$
+(Theorem 22.13 of {cite}`MeiseVogt1997`). Schaefer proves the theorem for his polars, defined with
+$\operatorname{Re}\langle x,y\rangle\leq1$: for a pairing of $E$ and $F$ that separates the points
+of both spaces, the bipolar of $A$ is then the $\sigma(E,F)$-closed convex hull of $A\cup\{0\}$
+(Chapter IV, §1, Theorem 1.5 of {cite}`Schaefer1966`).
 :::
 
 :::{prf:proof}

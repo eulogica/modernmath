@@ -57,20 +57,20 @@ class MenuTest(unittest.TestCase):
                 sub = group["title"].split()[0]
                 subjects = [c for c in self.tree.children[sub] if self.tree.node[c]["rank"] == 3]
                 self.assertEqual([s["title"] for s in group["children"]],
-                                 [myst_site_map.subject_title(self.tree, c) for c in subjects])
+                                 [pages.class_title(self.tree, c) for c in subjects])
 
     def test_no_title_of_a_subject_of_msc2020_shows_tex(self):
         # mystmd shows the titles of the menu as they are, and check_site.py fails the build
         # on raw TeX; every subject is checked, for the sub-areas that later entries open.
         for code in self.tree.classes:
             if msc.SUBJECT.fullmatch(code):
-                title = myst_site_map.subject_title(self.tree, code)
+                title = pages.class_title(self.tree, code)
                 self.assertIsNone(check_site.TEX.search(title), title)
                 self.assertNotRegex(title, r"\\|``|''")
-        self.assertEqual(myst_site_map.subject_title(self.tree, "46L05"),
+        self.assertEqual(pages.class_title(self.tree, "46L05"),
                          "46L05 General theory of C*-algebras")
-        self.assertEqual(myst_site_map.subject_title(self.tree, "16Y80"), "16Y80 Γ and fuzzy structures")
-        self.assertEqual(myst_site_map.subject_title(self.tree, "16W55"),
+        self.assertEqual(pages.class_title(self.tree, "16Y80"), "16Y80 Γ and fuzzy structures")
+        self.assertEqual(pages.class_title(self.tree, "16W55"),
                          "16W55 \u201cSuper\u201d (or \u201cskew\u201d) structure")
 
     def test_every_entry_is_once_in_the_menu_under_its_primary_code(self):

@@ -91,6 +91,7 @@ LEAN = ROOT / "formal" / "lean"
 # an arXiv topic"). A new strand needs a line here; the tool stops without one.
 TOPIC = {
     "03Cxx": "math.LO", "03Dxx": "math.LO", "03Exx": "math.LO", "03Fxx": "math.LO",
+    "03Gxx": "math.LO", "03Hxx": "math.LO",
     "06Fxx": "math.RA",
     "12Dxx": "math.AC", "12Jxx": "math.AC",
     "16Dxx": "math.RA", "16Exx": "math.RA", "16Kxx": "math.RA", "16Nxx": "math.RA",
@@ -105,7 +106,7 @@ TOPIC = {
     "46Hxx": "math.FA", "46Lxx": "math.OA",
     "47Axx": "math.FA", "47Bxx": "math.FA",
     "54Axx": "math.GN", "54Bxx": "math.GN", "54Cxx": "math.GN", "54Dxx": "math.GN",
-    "54Exx": "math.GN", "54Hxx": "math.GN",
+    "54Exx": "math.GN", "54Fxx": "math.GN", "54Gxx": "math.GN", "54Hxx": "math.GN",
 }
 # Every area of ModernMath is a core area of Tau Ceti (algebra, analysis, topology, logic,
 # ...), so every roadmap says core = true.
@@ -120,7 +121,8 @@ NAME = {"12Jxx": "TopologicalFieldsAndValuations", "30Fxx": "RiemannSurfaceTheor
 SUPPLIERS = {"mathlib": "Mathlib", "tauceti": "Tau Ceti"}
 SUPPLIED = ("same", "general", "definition")
 # The axioms a declaration of Mathlib or Tau Ceti may rest on (#print axioms); any other,
-# sorryAx included, means it is no proof in Lean's standard foundations.
+# sorryAx included, means it is no proof in Lean's standard foundations. A declaration whose
+# inventory records no axioms is not accepted either (supplier_problems).
 STANDARD_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 TARGETS = ("definition", "theorem", "proposition", "lemma", "corollary")
 KIND_NAME = {"definition": "Definition", "theorem": "Theorem", "proposition": "Proposition",
@@ -1279,6 +1281,11 @@ def supplier_problems(lib, link):
               or not all(isinstance(a, str) for a in info.get("axioms", []))
               or "exported" in info and not isinstance(info["exported"], bool)):
             problems.append(f"{decl} has malformed axiom or visibility evidence")
+        elif "axioms" not in info:
+            # The same rule for every supplier: without the axioms Lean reports
+            # (#print axioms, formal/lean/Extract.lean) nothing shows that the declaration
+            # rests only on the standard ones.
+            problems.append(f"{decl} has no axiom audit (#print axioms) in the pinned inventory")
         elif not ((isinstance(info.get("file"), str) and info["file"]
                    and type(info.get("line")) is int and info["line"] > 0)
                   or (isinstance(info.get("signature"), str) and info["signature"]
@@ -1960,7 +1967,7 @@ def run(a, ap):
         def evidence(source, decl):
             info = lib.data.get(source, {}).get("declarations", {}).get(decl, {})
             return dict(file=info.get("file"), line=info.get("line"),
-                        axioms=info.get("axioms"))  # None: the inventory records no axiom audit
+                        axioms=info.get("axioms"))  # a supplier always has its axioms recorded
         report = dict(format=1, mode="strict-global" if a.strict else "partial",
                       valid=not problems, counts=counts, exported=stems,
                       required=analysis["stems"] if analysis else None,

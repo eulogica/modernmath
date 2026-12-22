@@ -471,9 +471,10 @@ in the written Needs. Its check date must be valid and not in the future;
 its declarations must all occur in the pinned inventory; every extraction shard must
 agree with the source pin; and no declaration may be private, an axiom, or recorded as
 depending on `sorryAx` or on any axiom beyond `propext`, `Classical.choice` and
-`Quot.sound`. The Tau Ceti inventory records no axioms, so for its declarations no axiom
-audit has been made; the report gives each declaration's recorded location and axioms
-(`null` where none are recorded).
+`Quot.sound`. The axioms must be recorded: a declaration whose inventory has no
+`#print axioms` record (`formal/data/mathlib-lean.json`, `formal/data/tauceti-lean.json`)
+is not accepted, from Tau Ceti as from Mathlib. The report gives each supplier
+declaration's recorded location and axioms.
 Partial and related matches do not discharge targets. Invalid covering links remain
 explicit strict-validation problems, even when another link for the statement is valid.
 The checked date and mathematical match remain reviewed repository metadata: this tool

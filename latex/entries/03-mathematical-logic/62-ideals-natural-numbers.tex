@@ -1,0 +1,618 @@
+\section{Ideals on the natural numbers}\label{sec:ideals-natural-numbers}
+
+An ideal on a countably infinite set is a family of subsets that contains the finite sets
+and is closed under subsets and finite unions. Identified with the set of characteristic functions
+of its members, it is a subset of a Cantor space, and so it has a place in the Borel
+hierarchy. The ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$ and
+$\mathrm{Fin}\otimes\mathrm{Fin}$ are complete for the classes
+$\boldsymbol{\Sigma}^0_2$, $\boldsymbol{\Pi}^0_3$ and $\boldsymbol{\Sigma}^0_4$
+(Example~\ref{ex:complete-sets} and Proposition~\ref{prop:fin-fin-complete}). Lower
+semicontinuous submeasures describe two large classes of ideals: by Mazur's theorem the
+$\boldsymbol{\Sigma}^0_2$ ideals are the ideals $\mathrm{Fin}(\varphi)$
+(Theorem~\ref{thm:mazur-fsigma}), and by Solecki's theorem the analytic P-ideals are the
+ideals $\mathrm{Exh}(\varphi)$, and also the ideals that are Polish subgroups of
+$(\mathcal{P}(\mathbb{N}),\triangle)$ (Theorem~\ref{thm:solecki-analytic-p-ideals}). An analytic
+P-ideal is either $\boldsymbol{\Sigma}^0_2$ or $\boldsymbol{\Pi}^0_3$-complete
+(Corollary~\ref{cor:analytic-p-ideal-complexity}). No proper ideal is
+$\boldsymbol{\Pi}^0_2$ (Proposition~\ref{prop:proper-ideal-not-gdelta}), and an ideal that
+is the intersection of a
+$\boldsymbol{\Sigma}^0_2$ set and a $\boldsymbol{\Pi}^0_2$ set is already
+$\boldsymbol{\Sigma}^0_2$ (Theorem~\ref{thm:ideal-fsigma-gdelta}); hence no ideal is
+homeomorphic to $\mathbb{Q}\times\mathcal{N}$
+(Corollary~\ref{cor:ideal-not-rationals-baire}). An analytic ideal fails to be a
+P$^+$-ideal exactly when a copy of $\mathrm{Fin}^{\omega}$ sits in it on pairwise disjoint
+finite cells (Lemma~\ref{lem:finite-cells-p-plus}); the cells come from the theorem of
+Jalali-Naini and Talagrand on meagre hereditary families
+(Theorem~\ref{thm:hereditary-nonmeagre}). The results headed Lupini are from the preprint
+\cite{LupiniCriticalIdeals2026} of Lupini, posted on Zenodo, which has not been refereed.
+Propositions~\ref{prop:fin-fin-complete} and~\ref{prop:proper-ideal-not-gdelta} and
+Lemmas~\ref{lem:fsigma-p-plus} and~\ref{lem:meagre-hereditary-cells} are cited from the
+preprint, which recalls them from earlier work or proves them in passing.
+
+This entry contains:
+\begin{itemize}
+\item Section~\ref{sec:ideals-borel-classes}: ideals, P-ideals and tall ideals, the ideals
+  $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$ and their
+  Borel classes, and ideals that are the intersection of a $\boldsymbol{\Sigma}^0_2$ set and a
+  $\boldsymbol{\Pi}^0_2$ set;
+\item Section~\ref{sec:ideals-submeasures}: lower semicontinuous submeasures, the theorems of
+  Mazur and Solecki, the $\boldsymbol{\Sigma}^0_2$ P-ideals and the density-zero ideal;
+\item Section~\ref{sec:ideals-finite-cells}: P$^+$-ideals, finite-cell schemes, the theorem of
+  Jalali-Naini and Talagrand, and partitions into finite cells of meagre hereditary
+  families.
+\end{itemize}
+
+\subsection{Ideals and their Borel classes}\label{sec:ideals-borel-classes}
+
+\begin{definition}[Ideals on a countably infinite set]\label{def:ideal-countable-set}
+\uses{def:borel-hierarchy, def:analytic}
+Let $M$ be a countably infinite set. An \emph{ideal} on $M$ is a family
+$\mathcal{I}\subseteq\mathcal{P}(M)$ that contains every finite subset of $M$ and is closed
+under subsets and finite unions: if $A\subseteq B\in\mathcal{I}$, then $A\in\mathcal{I}$, and
+if $A,B\in\mathcal{I}$, then $A\cup B\in\mathcal{I}$. It is \emph{proper} if
+$M\notin\mathcal{I}$. A set $A\subseteq M$ is \emph{$\mathcal{I}$-positive} if
+$A\notin\mathcal{I}$, and the \emph{restriction} of $\mathcal{I}$ to $A$ is
+$\mathcal{I}\upharpoonright A=\mathcal{I}\cap\mathcal{P}(A)$. Write $A\subseteq^*B$ if
+$A\setminus B$ is finite. A \emph{pseudointersection} of a family of subsets of $M$ is a set
+$B\subseteq M$ with $B\subseteq^*A$ for every member $A$ of the family. An ideal
+$\mathcal{I}$ is a \emph{P-ideal} if for every sequence $(A_n)$ in $\mathcal{I}$ there is
+$A\in\mathcal{I}$ with $A_n\subseteq^*A$ for every $n$
+\cite[Section~1.2]{LupiniCriticalIdeals2026}, \cite[p.~340]{Solecki1996}. It is \emph{tall}
+if every infinite subset of $M$ has an infinite subset that belongs to $\mathcal{I}$
+\cite[Section~1.2]{LupiniCriticalIdeals2026}.
+
+Identifying each subset of $M$ with its characteristic function identifies $\mathcal{P}(M)$
+with the space $2^M$, the product of the discrete topologies, which is compact, metrizable
+and zero-dimensional. With this topology a family of subsets of $M$ is open, closed,
+$\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$ or analytic if it is so as a subset of
+$2^M$ \cite[Section~1.2]{LupiniCriticalIdeals2026}. A map from $\mathcal{P}(M)$ to
+$\mathcal{P}(M')$, for a countable set $M'$, is continuous if and only if for each $m\in M'$
+the set of $A$ whose image contains $m$ is clopen.
+\end{definition}
+
+\begin{definition}[The ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$]\label{def:fin-ideals}
+\uses{def:ideal-countable-set, ex:complete-sets}
+The ideal of finite subsets of $\mathbb{N}$ is denoted by $\mathrm{Fin}$. For
+$a\subseteq\mathbb{N}\times\mathbb{N}$ and $i\in\mathbb{N}$, the \emph{$i$th row} of $a$ is
+$a_i=\{j\in\mathbb{N}:(i,j)\in a\}$. Following \cite[Section~1.2]{LupiniCriticalIdeals2026}
+(and, for $\mathrm{Fin}^{\omega}$, \cite[p.~340]{Solecki1996}), the ideals
+$\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$ on $\mathbb{N}\times\mathbb{N}$
+are
+\begin{align*}
+\mathrm{Fin}^{\omega}&=\{a\subseteq\mathbb{N}\times\mathbb{N}:a_i\text{ is finite for every }i\},\\
+\mathrm{Fin}\otimes\mathrm{Fin}&=\{a\subseteq\mathbb{N}\times\mathbb{N}:a_i\text{ is finite for all but finitely many }i\}.
+\end{align*}
+Under the identification of a set with its characteristic function, $\mathrm{Fin}$ is the set of
+$x\in2^{\mathbb{N}}$ with $x(n)=0$ for all but finitely many $n$, and
+$\mathrm{Fin}^{\omega}$ is the set of $0$-$1$ matrices every row of which is eventually $0$,
+so that by Example~\ref{ex:complete-sets} the first is $\boldsymbol{\Sigma}^0_2$-complete
+and the second is $\boldsymbol{\Pi}^0_3$-complete.
+\end{definition}
+
+\begin{proposition}\label{prop:fin-fin-complete}
+\uses{def:fin-ideals, def:complete-set, def:borel-hierarchy}
+The ideal $\mathrm{Fin}\otimes\mathrm{Fin}\subseteq\mathcal{P}(\mathbb{N}\times\mathbb{N})$
+is $\boldsymbol{\Sigma}^0_4$-complete and not $\boldsymbol{\Pi}^0_4$
+\cite[Section~1.2]{LupiniCriticalIdeals2026}.
+\end{proposition}
+
+\begin{proof}
+\uses{def:fin-ideals, def:complete-set, def:wadge, def:borel-hierarchy, prop:hierarchy-closure, prop:hierarchy-inclusions, ex:complete-sets, thm:wadge-complete, thm:zero-dimensional}
+For $i,N\in\mathbb{N}$ the set of $a$ with $a_i\subseteq\{0,\dots,N\}$ is closed, as the
+intersection of the clopen sets $\{a:(i,j)\notin a\}$ for $j>N$. So the set of $a$ whose
+$i$th row is finite is $\boldsymbol{\Sigma}^0_2$, and
+\[
+\mathrm{Fin}\otimes\mathrm{Fin}=\bigcup_{k}\bigcap_{i\geq k}\{a:a_i\text{ is finite}\}
+\]
+is $\boldsymbol{\Sigma}^0_4$, by Propositions~\ref{prop:hierarchy-inclusions}
+and~\ref{prop:hierarchy-closure}.
+
+Let $X$ be a zero-dimensional Polish space; it has a basis of clopen sets
+(Theorem~\ref{thm:zero-dimensional}). First, every $\boldsymbol{\Sigma}^0_2$ set
+$V\subseteq X$ is the union of a sequence of pairwise disjoint closed sets. Indeed,
+$V=\bigcup_nF_n$ with $F_n$ closed, and replacing $F_n$ by $F_0\cup\dots\cup F_n$ we may
+assume that $(F_n)$ is increasing. The open set $X\setminus F_{n-1}$ (with $F_{-1}=\emptyset$)
+is a union of clopen sets, and since $X$ is second countable, of countably many of them,
+$W_0,W_1,\dots$; the sets $W_m\setminus(W_0\cup\dots\cup W_{m-1})$ are clopen, pairwise
+disjoint, with the same union. So $F_n\setminus F_{n-1}$ is the union of the pairwise
+disjoint closed sets $F_n\cap(W_m\setminus(W_0\cup\dots\cup W_{m-1}))$, and $V$ is the
+union of all these sets. Second, every $\boldsymbol{\Sigma}^0_3$ set $U\subseteq X$ is the
+union of a sequence of pairwise disjoint $\boldsymbol{\Pi}^0_2$ sets. Indeed,
+$U=\bigcup_nG_n$ with $G_n\in\boldsymbol{\Pi}^0_2(X)$, which we may assume increasing by
+Proposition~\ref{prop:hierarchy-closure}. With $G_{-1}=\emptyset$, the set
+$X\setminus G_{n-1}$ is $\boldsymbol{\Sigma}^0_2$, hence the union of pairwise disjoint
+closed sets $H_{n,m}$, and $U$ is the union of the pairwise disjoint sets $G_n\cap H_{n,m}$,
+which are $\boldsymbol{\Pi}^0_2$ by Propositions~\ref{prop:hierarchy-inclusions}
+and~\ref{prop:hierarchy-closure}.
+
+Now let $B\in\boldsymbol{\Sigma}^0_4(X)$. Then $B=\bigcup_kC_k$ with
+$C_k\in\boldsymbol{\Pi}^0_3(X)$ (Definition~\ref{def:borel-hierarchy} and
+Proposition~\ref{prop:hierarchy-inclusions}), and we may assume that $(C_k)$ is increasing.
+Each set $X\setminus C_k$ is $\boldsymbol{\Sigma}^0_3$, so it is the union of pairwise
+disjoint $\boldsymbol{\Pi}^0_2$ sets $G_{k,m}$, $m\in\mathbb{N}$. The set
+$Z=\{z\in2^{\mathbb{N}}:z(n)=0\text{ for infinitely many }n\}$ is
+$\boldsymbol{\Pi}^0_2$-complete (Example~\ref{ex:complete-sets}), so there are continuous
+maps $u_{k,m}\colon X\to2^{\mathbb{N}}$ with $G_{k,m}=u_{k,m}^{-1}(Z)$. Fix a bijection
+$\pi\colon\mathbb{N}\to\mathbb{N}\times\mathbb{N}$ and define
+\[
+g(x)=\{(i,j)\in\mathbb{N}\times\mathbb{N}:u_{\pi(i)}(x)(j)=0\}\qquad(x\in X),
+\]
+where $u_{\pi(i)}$ stands for $u_{k,m}$ and $G_{\pi(i)}$ for $G_{k,m}$ when $\pi(i)=(k,m)$. Each
+condition $(i,j)\in g(x)$ depends continuously on $x$, so $g$ is continuous. The
+$i$th row of $g(x)$ is infinite if and only if $u_{\pi(i)}(x)\in Z$, that is, if and only
+if $x\in G_{\pi(i)}$. For each $k$ at most one of the disjoint sets $G_{k,m}$ contains $x$,
+and one does if and only if $x\notin C_k$. Hence the number of infinite rows of $g(x)$ is
+the number of $k$ with $x\notin C_k$. Since $(C_k)$ is increasing, $x\in B$ if and only if
+$x\in C_k$ for all but finitely many $k$, if and only if $g(x)\in\mathrm{Fin}\otimes\mathrm{Fin}$.
+So $g$ is a continuous reduction of $B$ to $\mathrm{Fin}\otimes\mathrm{Fin}$, and
+$\mathrm{Fin}\otimes\mathrm{Fin}$ is $\boldsymbol{\Sigma}^0_4$-hard, hence
+$\boldsymbol{\Sigma}^0_4$-complete (Definition~\ref{def:complete-set}). It is not
+$\boldsymbol{\Pi}^0_4$ by Theorem~\ref{thm:wadge-complete}, since
+$2^{\mathbb{N}\times\mathbb{N}}$ is a zero-dimensional Polish space.
+\end{proof}
+
+\begin{proposition}\label{prop:proper-ideal-not-gdelta}
+\uses{def:ideal-countable-set, def:borel-hierarchy, def:complete-set}
+Let $\mathcal{I}$ be a proper ideal on a countably infinite set $M$. Then $\mathcal{I}$ is not
+$\boldsymbol{\Pi}^0_2$ in $\mathcal{P}(M)$. In particular, if $\mathcal{I}$ is
+$\boldsymbol{\Sigma}^0_2$, then it is $\boldsymbol{\Sigma}^0_2$-complete
+\cite[discussion after Theorem~2.6]{LupiniCriticalIdeals2026}.
+\end{proposition}
+
+\begin{proof}
+\uses{def:ideal-countable-set, def:borel-hierarchy, prop:nowhere-dense, prop:meagre, thm:baire-category, ex:polish-spaces, thm:wadge-complete}
+Every nonempty basic open subset $\{B:B\cap T_0=s\}$ of $\mathcal{P}(M)$, with $T_0\subseteq M$
+finite and $s\subseteq T_0$, contains the finite set $s$, which belongs to $\mathcal{I}$; so
+$\mathcal{I}$ is dense. Suppose that $\mathcal{I}$ is $\boldsymbol{\Pi}^0_2$, the intersection
+of a sequence of open sets $U_n$. Each $U_n$ is dense, since it contains $\mathcal{I}$, so its
+complement is closed with empty interior, hence nowhere dense
+(Proposition~\ref{prop:nowhere-dense}), and $\mathcal{I}$ is comeagre
+(Proposition~\ref{prop:meagre}). The map $B\mapsto M\setminus B$ is a homeomorphism of
+$\mathcal{P}(M)$, so the family $\{B:M\setminus B\in\mathcal{I}\}$ is comeagre as well, and so
+is its intersection with $\mathcal{I}$. The space $\mathcal{P}(M)$ is compact metrizable, hence
+Polish (Example~\ref{ex:polish-spaces}), so by the Baire category theorem
+(Theorem~\ref{thm:baire-category}) a comeagre subset of it, which contains the intersection of
+a sequence of dense open sets, is nonempty. If $B$ lies in this intersection, then $B$ and
+$M\setminus B$ belong to $\mathcal{I}$, and so does their union $M$, a contradiction.
+
+If $\mathcal{I}$ is $\boldsymbol{\Sigma}^0_2$, it is therefore in
+$\boldsymbol{\Sigma}^0_2\setminus\boldsymbol{\Pi}^0_2$, and it is
+$\boldsymbol{\Sigma}^0_2$-complete by Theorem~\ref{thm:wadge-complete}, since $\mathcal{P}(M)$
+is a zero-dimensional Polish space.
+\end{proof}
+
+The intersections of a $\boldsymbol{\Sigma}^0_2$ set and a $\boldsymbol{\Pi}^0_2$ set are
+the differences of two $\boldsymbol{\Pi}^0_2$ sets. The next theorem shows that a family
+closed under subsets and finite unions that is such an intersection is already
+$\boldsymbol{\Sigma}^0_2$.
+
+\begin{theorem}[Lupini]\label{thm:ideal-fsigma-gdelta}
+\uses{def:borel-hierarchy, def:ideal-countable-set}
+Let $\mathcal{I}\subseteq\mathcal{P}(\mathbb{N})$ be a nonempty family that is closed under
+subsets and finite unions. If $\mathcal{I}=F\cap G$ with $F$ a
+$\boldsymbol{\Sigma}^0_2$ set and $G$ a $\boldsymbol{\Pi}^0_2$ set in
+$\mathcal{P}(\mathbb{N})=2^{\mathbb{N}}$, then $\mathcal{I}$ is
+$\boldsymbol{\Sigma}^0_2$ \cite[Theorem~5.22]{LupiniCriticalIdeals2026}.
+\end{theorem}
+
+\begin{proof}
+\uses{def:borel-hierarchy, def:ideal-countable-set, prop:hierarchy-closure, def:baire-property, prop:meagre, prop:nowhere-dense, thm:baire-category, ex:polish-spaces}
+Suppose first that $\mathcal{I}$ contains all finite sets. Write $F=\bigcup_jF_j$ with closed
+sets $F_j$. For $j,N\in\mathbb{N}$ and $p\subseteq\{0,\dots,N-1\}$ put
+\[
+K_{j,N,p}=\{A\subseteq\mathbb{N}:p\cup B\in F_j\text{ for every }B\subseteq A\setminus\{0,\dots,N-1\}\}.
+\]
+Each $K_{j,N,p}$ is closed. Let $A_l\to A$ with $A_l\in K_{j,N,p}$, and let
+$B\subseteq A\setminus\{0,\dots,N-1\}$. Then $B_l=B\cap A_l$ is contained in
+$A_l\setminus\{0,\dots,N-1\}$, and $B_l\to B$ coordinatewise because $B\subseteq A$. Hence
+the sets $p\cup B_l\in F_j$ converge to $p\cup B$, which therefore lies in the closed set
+$F_j$.
+
+Each $K_{j,N,p}$ is contained in $\mathcal{I}$. Let $A\in K_{j,N,p}$ and
+$D=A\setminus\{0,\dots,N-1\}$; we show that $D\in\mathcal{I}$, which gives
+$A=D\cup(A\cap\{0,\dots,N-1\})\in\mathcal{I}$. If $D$ is finite, this holds. Otherwise
+$H=\mathcal{I}\cap\mathcal{P}(D)$ is a subgroup of the group $\mathcal{P}(D)$ under
+symmetric difference, since $B\triangle B'\subseteq B\cup B'$, and it is dense in the
+compact metrizable space $\mathcal{P}(D)$, since it contains every finite subset of $D$. For
+$B\subseteq D$ we have $B\in\mathcal{I}$ if and only if $p\cup B\in\mathcal{I}$, because $p$
+is finite; moreover $p\cup B\in F_j\subseteq F$ by the choice of $A$, so $p\cup
+B\in\mathcal{I}$ if and only if $p\cup B\in G$. Thus $H$ is the preimage of $G$ under the
+continuous map $B\mapsto p\cup B$, and so it is a dense $\boldsymbol{\Pi}^0_2$ subset of
+$\mathcal{P}(D)$ (Proposition~\ref{prop:hierarchy-closure}). Its complement is the union of
+a sequence of closed sets with empty interior, which are nowhere dense
+(Proposition~\ref{prop:nowhere-dense}), so $H$ is comeagre
+(Proposition~\ref{prop:meagre}). For $C\subseteq D$ the map $B\mapsto C\triangle B$ is a
+homeomorphism of $\mathcal{P}(D)$, so $C\triangle H$ is comeagre as well. The space
+$\mathcal{P}(D)$ is Polish (Example~\ref{ex:polish-spaces}), so by the Baire category theorem
+(Theorem~\ref{thm:baire-category}) the comeagre set $H\cap(C\triangle H)$, which contains
+the intersection of a sequence of dense open sets, is nonempty. If $B$ lies in it, then
+$B\in H$ and $C\triangle B\in H$, so $C\subseteq B\cup(C\triangle B)\in\mathcal{I}$. Hence
+$H=\mathcal{P}(D)$, and $D\in\mathcal{I}$.
+
+Finally, $\mathcal{I}\subseteq\bigcup_{j,N,p}K_{j,N,p}$. Let $A\in\mathcal{I}$. Then
+$\mathcal{P}(A)\subseteq\mathcal{I}\subseteq\bigcup_jF_j$, and $\mathcal{P}(A)$ is a compact
+metrizable space, the union of its closed subsets $F_j\cap\mathcal{P}(A)$. By the Baire
+category theorem, one of them has nonempty interior in $\mathcal{P}(A)$. A nonempty
+relatively open subset of $\mathcal{P}(A)$ contains a set of the form
+$\{p\cup B:B\subseteq A\setminus\{0,\dots,N-1\}\}$ with $p\subseteq A\cap\{0,\dots,N-1\}$,
+which says exactly that $A\in K_{j,N,p}$. Hence $\mathcal{I}$ is the union of the countably
+many closed sets $K_{j,N,p}$, and it is $\boldsymbol{\Sigma}^0_2$.
+
+For the general case, put $A_0=\{n:\{n\}\in\mathcal{I}\}$. Then
+$\emptyset\in\mathcal{I}$, $\mathcal{I}\subseteq\mathcal{P}(A_0)$, and $\mathcal{I}$
+contains every finite subset of $A_0$. If $A_0$ is finite, then
+$\mathcal{I}=\mathcal{P}(A_0)$ is finite, hence closed. Otherwise let
+$e\colon\mathbb{N}\to A_0$ be the increasing enumeration of $A_0$, and let
+$\iota\colon\mathcal{P}(\mathbb{N})\to\mathcal{P}(\mathbb{N})$ be the continuous map
+$\iota(B)=e(B)$. The family $\mathcal{J}=\iota^{-1}(\mathcal{I})$ contains all finite sets,
+is closed under subsets and finite unions, and equals $\iota^{-1}(F)\cap\iota^{-1}(G)$, the
+intersection of a $\boldsymbol{\Sigma}^0_2$ set and a $\boldsymbol{\Pi}^0_2$ set. By the
+first case $\mathcal{J}$ is the union of a sequence of closed, hence compact, sets, and
+$\mathcal{I}=\iota(\mathcal{J})$ is the union of their images, which are compact, hence
+closed. So $\mathcal{I}$ is $\boldsymbol{\Sigma}^0_2$.
+\end{proof}
+
+\begin{corollary}[Lupini]\label{cor:ideal-not-rationals-baire}
+\uses{thm:ideal-fsigma-gdelta, def:ideal-countable-set, ex:polish-spaces}
+No family $\mathcal{I}\subseteq\mathcal{P}(\mathbb{N})$ that is closed under subsets and
+finite unions is homeomorphic to $\mathbb{Q}\times\mathcal{N}$, where $\mathbb{Q}$ carries
+its usual topology and $\mathcal{N}=\mathbb{N}^{\mathbb{N}}$ is the Baire space
+\cite[Corollary~5.23]{LupiniCriticalIdeals2026}.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:ideal-fsigma-gdelta, thm:gdelta-polish, ex:polish-spaces, thm:baire-category, prop:meagre, prop:nowhere-dense, prop:hierarchy-closure, def:borel-hierarchy}
+Let $E\subseteq2^{\mathbb{N}}$ be a subspace and $h\colon\mathbb{Q}\times\mathcal{N}\to E$
+a homeomorphism. For $q\in\mathbb{Q}$ put $E_q=h(\{q\}\times\mathcal{N})$, which is closed
+in $E$ and homeomorphic to $\mathcal{N}$. Each $E_q$ is Polish
+(Example~\ref{ex:polish-spaces}), hence a $\boldsymbol{\Pi}^0_2$ subset of $2^{\mathbb{N}}$
+(Theorem~\ref{thm:gdelta-polish}), so $\overline{E_q}\setminus E_q$ is
+$\boldsymbol{\Sigma}^0_2$ and
+\[
+P=2^{\mathbb{N}}\setminus\bigcup_{q\in\mathbb{Q}}\bigl(\overline{E_q}\setminus E_q\bigr)
+\]
+is $\boldsymbol{\Pi}^0_2$ (Proposition~\ref{prop:hierarchy-closure}). Since $E_q$ is closed
+in $E$, we have $\overline{E_q}\cap E=E_q$; hence $E\subseteq P$ and
+$\overline{E_q}\cap P=E_q$ for every $q$. Thus
+$E=\bigl(\bigcup_q\overline{E_q}\bigr)\cap P$ is the intersection of a
+$\boldsymbol{\Sigma}^0_2$ set and a $\boldsymbol{\Pi}^0_2$ set.
+
+If $E$ were closed under subsets and finite unions, Theorem~\ref{thm:ideal-fsigma-gdelta}
+would make it $\boldsymbol{\Sigma}^0_2$ in $2^{\mathbb{N}}$, that is, the union of a
+sequence of closed, hence compact, sets $L_n$. Then $\mathcal{N}$, which is homeomorphic to
+the closed subset $E_0$ of $E$, would be the union of the compact sets $E_0\cap L_n$. This
+is impossible. If $K\subseteq\mathcal{N}$ is compact, then for each $n$ the set
+$S_n=\{x(n):x\in K\}$ is compact in the discrete space $\mathbb{N}$, hence finite, so $K$
+is contained in the closed set $\prod_nS_n$, which has empty interior: every nonempty
+basic open set, determined by finitely many coordinates, contains a point $x$ with
+$x(n)\notin S_n$ for some larger $n$. So a $\sigma$-compact subset of $\mathcal{N}$ is
+meagre (Propositions~\ref{prop:nowhere-dense} and~\ref{prop:meagre}), whereas $\mathcal{N}$
+is a nonempty Polish space (Example~\ref{ex:polish-spaces}), which is not meagre in itself
+by the Baire category theorem (Theorem~\ref{thm:baire-category}).
+\end{proof}
+
+\subsection{Submeasures}\label{sec:ideals-submeasures}
+
+\begin{definition}[Lower semicontinuous submeasures]\label{def:lsc-submeasure}
+\uses{def:ideal-countable-set}
+A \emph{submeasure} on $\mathbb{N}$ is a map
+$\varphi\colon\mathcal{P}(\mathbb{N})\to[0,\infty]$ with $\varphi(\emptyset)=0$ that is
+monotone, $\varphi(A)\leq\varphi(B)$ for $A\subseteq B$, subadditive,
+$\varphi(A\cup B)\leq\varphi(A)+\varphi(B)$, and finite on singletons. It is \emph{lower
+semicontinuous} if $\varphi(A)=\lim_n\varphi(A\cap\{0,\dots,n-1\})$ for every
+$A\subseteq\mathbb{N}$, equivalently, for a submeasure, if it is lower semicontinuous as a
+function on $2^{\mathbb{N}}$; it is \emph{finite} if $\varphi(\mathbb{N})<\infty$. A lower
+semicontinuous submeasure $\varphi$ defines the ideals
+\[
+\mathrm{Fin}(\varphi)=\{A\subseteq\mathbb{N}:\varphi(A)<\infty\},\qquad
+\mathrm{Exh}(\varphi)=\Bigl\{A\subseteq\mathbb{N}:\lim_n\varphi(A\setminus\{0,\dots,n-1\})=0\Bigr\},
+\]
+and $\mathrm{Exh}(\varphi)\subseteq\mathrm{Fin}(\varphi)$
+\cite[pp.~339--340]{Solecki1996}, \cite[Section~1.2]{LupiniCriticalIdeals2026}.
+\end{definition}
+
+\begin{theorem}[Mazur]\label{thm:mazur-fsigma}
+\uses{def:lsc-submeasure, def:borel-hierarchy}
+An ideal $\mathcal{I}$ on $\mathbb{N}$ is $\boldsymbol{\Sigma}^0_2$ if and only if
+$\mathcal{I}=\mathrm{Fin}(\varphi)$ for some lower semicontinuous submeasure $\varphi$ on
+$\mathbb{N}$ \cite[Lemma~1.2]{Mazur1991}.
+\end{theorem}
+
+\begin{proof}
+\uses{def:lsc-submeasure, def:borel-hierarchy}
+If $\mathcal{I}=\mathrm{Fin}(\varphi)$, then $\mathcal{I}$ is the union over $k\in\mathbb{N}$
+of the sets $\{A:\varphi(A)\leq k\}=\bigcap_n\{A:\varphi(A\cap\{0,\dots,n-1\})\leq k\}$,
+which are closed, as intersections of clopen sets; so $\mathcal{I}$ is
+$\boldsymbol{\Sigma}^0_2$. Conversely, let $\mathcal{I}$ be $\boldsymbol{\Sigma}^0_2$. If
+$\mathcal{I}=\mathcal{P}(\mathbb{N})$, take $\varphi=0$. Otherwise $\mathcal{I}$ is proper,
+and by condition~(iii) of Mazur's lemma \cite[Lemma~1.2]{Mazur1991} there is a map $f$ from the finite subsets
+of $\mathbb{N}$ to $[0,\infty)$ such that $f(a)\leq f(b)$ for $a\subseteq b$,
+$f(a\cup b)\leq f(a)+f(b)$, and
+$\mathcal{I}=\{A:\lim_nf(A\cap\{0,\dots,n-1\})<\infty\}$. Let $f'(\emptyset)=0$ and $f'(a)=f(a)$
+for $a\neq\emptyset$; then $f'$ has the same two properties, and
+$\varphi(A)=\sup_nf'(A\cap\{0,\dots,n-1\})$ is a lower semicontinuous submeasure with
+$\mathrm{Fin}(\varphi)=\mathcal{I}$, since $f'(A\cap\{0,\dots,n-1\})$ increases with $n$
+and differs from $f(A\cap\{0,\dots,n-1\})$ only while $A\cap\{0,\dots,n-1\}$ is empty.
+\end{proof}
+
+\begin{definition}[Finite-to-one reductions]\label{def:finite-to-one-reduction}
+\uses{def:ideal-countable-set}
+Let $\mathcal{I}$ be an ideal on $\mathbb{N}$ and $\mathcal{J}$ an ideal on a countably
+infinite set $M$. Then $\mathcal{J}\leq_f\mathcal{I}$ if there is a finite-to-one map
+$h\colon\mathbb{N}\to M$ such that $A\in\mathcal{J}$ if and only if
+$h^{-1}(A)\in\mathcal{I}$, for every $A\subseteq M$ \cite[p.~340]{Solecki1996}. The map
+$A\mapsto h^{-1}(A)$ from $\mathcal{P}(M)$ to $\mathcal{P}(\mathbb{N})$ is then a continuous
+reduction of $\mathcal{J}$ to $\mathcal{I}$.
+\end{definition}
+
+\begin{theorem}[Solecki]\label{thm:solecki-analytic-p-ideals}
+\uses{def:lsc-submeasure, def:ideal-countable-set, def:analytic, def:cc-polish-subgroup, rem:cc-terminology, prop:cc-polish-subgroup-ranges, thm:lusin-souslin}
+For an ideal $\mathcal{I}$ on $\mathbb{N}$ the following are equivalent
+\cite[Theorem~3.1]{Solecki1996}:
+\begin{enumerate}
+\item $\mathcal{I}$ is a Polish subgroup of the compact group $(\mathcal{P}(\mathbb{N}),\triangle)$,
+  where $\triangle$ is symmetric difference;
+\item $\mathcal{I}$ is an analytic P-ideal;
+\item $\mathcal{I}=\mathrm{Exh}(\varphi)$ for some finite lower semicontinuous submeasure
+  $\varphi$ on $\mathbb{N}$.
+\end{enumerate}
+\end{theorem}
+
+In \cite[p.~340]{Solecki1996} the first condition reads: $\mathcal{I}$ is
+\emph{Polishable}, that is, some Polish group topology on $\mathcal{I}$ has as its Borel sets
+the Borel subsets of $\mathcal{I}$ for the topology inherited from $\mathcal{P}(\mathbb{N})$.
+This is the same as being a Polish subgroup (Remark~\ref{rem:cc-terminology}). A Polish group
+topology on a Polish subgroup generates the inherited Borel structure
+(Proposition~\ref{prop:cc-polish-subgroup-ranges}). Conversely, if $\tau$ is a Polish group
+topology on $\mathcal{I}$ whose Borel sets are the Borel subsets of $\mathcal{I}$, the
+inclusion of $(\mathcal{I},\tau)$ in $\mathcal{P}(\mathbb{N})$ is an injective Borel map, so
+$\mathcal{I}$ is Borel by Theorem~\ref{thm:lusin-souslin}, and the open sets of $\tau$ are
+Borel in $\mathcal{P}(\mathbb{N})$.
+
+\begin{theorem}[Solecki]\label{thm:solecki-dichotomy}
+\uses{def:lsc-submeasure, def:fin-ideals, def:finite-to-one-reduction, def:analytic, def:ideal-countable-set}
+Let $\mathcal{I}$ be an analytic P-ideal on $\mathbb{N}$. Then exactly one of the following
+holds \cite[Theorem~3.3]{Solecki1996}:
+\begin{enumerate}
+\item $\mathrm{Fin}^{\omega}\leq_f\mathcal{I}$;
+\item there is a lower semicontinuous submeasure $\psi$ on $\mathbb{N}$ with
+  $\mathcal{I}=\mathrm{Fin}(\psi)=\mathrm{Exh}(\psi)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}[Solecki]\label{cor:analytic-p-ideal-complexity}
+\uses{def:analytic, def:complete-set, def:ideal-countable-set, def:borel-hierarchy}
+Every analytic P-ideal on $\mathbb{N}$ is $\boldsymbol{\Pi}^0_3$. Moreover, it is either
+$\boldsymbol{\Pi}^0_3$-complete or $\boldsymbol{\Sigma}^0_2$
+\cite[Corollary~3.4]{Solecki1996}.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:solecki-analytic-p-ideals, thm:solecki-dichotomy, thm:mazur-fsigma, def:lsc-submeasure, ex:complete-sets, def:fin-ideals, def:complete-set, def:finite-to-one-reduction, prop:hierarchy-closure, prop:hierarchy-inclusions}
+Let $\mathcal{I}$ be an analytic P-ideal. By Theorem~\ref{thm:solecki-analytic-p-ideals},
+$\mathcal{I}=\mathrm{Exh}(\varphi)$ for a lower semicontinuous submeasure $\varphi$, and
+\[
+\mathrm{Exh}(\varphi)=\bigcap_{k\geq1}\bigcup_n\{A:\varphi(A\setminus\{0,\dots,n-1\})\leq1/k\},
+\]
+where each set $\{A:\varphi(A\setminus\{0,\dots,n-1\})\leq1/k\}$ is closed by lower
+semicontinuity, as in the proof of Theorem~\ref{thm:mazur-fsigma}. So $\mathcal{I}$ is
+$\boldsymbol{\Pi}^0_3$ (Propositions~\ref{prop:hierarchy-closure}
+and~\ref{prop:hierarchy-inclusions}). By Theorem~\ref{thm:solecki-dichotomy}, either
+$\mathrm{Fin}^{\omega}\leq_f\mathcal{I}$, and then $\mathcal{I}$ is
+$\boldsymbol{\Pi}^0_3$-hard, since $\mathrm{Fin}^{\omega}$ is $\boldsymbol{\Pi}^0_3$-complete
+(Definition~\ref{def:fin-ideals} and Example~\ref{ex:complete-sets}) and reduces continuously to $\mathcal{I}$
+(Definition~\ref{def:finite-to-one-reduction}), hence $\boldsymbol{\Pi}^0_3$-complete; or
+$\mathcal{I}=\mathrm{Fin}(\psi)$ for a lower semicontinuous submeasure $\psi$, and then
+$\mathcal{I}$ is $\boldsymbol{\Sigma}^0_2$ by Theorem~\ref{thm:mazur-fsigma}.
+\end{proof}
+
+\begin{corollary}[Solecki]\label{cor:fsigma-p-ideals}
+\uses{def:lsc-submeasure, def:ideal-countable-set, def:borel-hierarchy}
+An ideal $\mathcal{I}$ on $\mathbb{N}$ is a $\boldsymbol{\Sigma}^0_2$ P-ideal if and only if
+$\mathcal{I}=\mathrm{Fin}(\psi)=\mathrm{Exh}(\psi)$ for some lower semicontinuous
+submeasure $\psi$ on $\mathbb{N}$ \cite[Theorem~3.1 and p.~343]{Solecki1996}.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:solecki-analytic-p-ideals, thm:solecki-dichotomy, thm:mazur-fsigma, def:lsc-submeasure, ex:complete-sets, def:fin-ideals, def:complete-set, def:finite-to-one-reduction, thm:wadge-complete, prop:analytic-closure, prop:hierarchy-inclusions}
+Suppose that $\mathcal{I}=\mathrm{Fin}(\psi)=\mathrm{Exh}(\psi)$. Then $\mathcal{I}$ is
+$\boldsymbol{\Sigma}^0_2$ by Theorem~\ref{thm:mazur-fsigma}. The map
+$\psi'=\min(\psi,1)$ is a finite lower semicontinuous submeasure (for subadditivity, note
+that $\min(\psi(A\cup B),1)\leq1$ when $\psi(A)\geq1$ or $\psi(B)\geq1$), and
+$\mathrm{Exh}(\psi')=\mathrm{Exh}(\psi)$, so $\mathcal{I}$ is a P-ideal by
+Theorem~\ref{thm:solecki-analytic-p-ideals}. Conversely, let $\mathcal{I}$ be a
+$\boldsymbol{\Sigma}^0_2$ P-ideal. It is Borel, hence analytic
+(Proposition~\ref{prop:analytic-closure}). If $\mathrm{Fin}^{\omega}\leq_f\mathcal{I}$, then
+$\mathcal{I}$ would be $\boldsymbol{\Pi}^0_3$-hard, since $\mathrm{Fin}^{\omega}$ is
+$\boldsymbol{\Pi}^0_3$-complete (Definition~\ref{def:fin-ideals} and
+Example~\ref{ex:complete-sets}) and reduces continuously to $\mathcal{I}$
+(Definition~\ref{def:finite-to-one-reduction}), hence not $\boldsymbol{\Sigma}^0_3$ by
+Theorem~\ref{thm:wadge-complete}; but $\boldsymbol{\Sigma}^0_2$ sets are
+$\boldsymbol{\Sigma}^0_3$ (Proposition~\ref{prop:hierarchy-inclusions}). So the second
+alternative of Theorem~\ref{thm:solecki-dichotomy} holds.
+\end{proof}
+
+\begin{definition}[The density-zero ideal]\label{def:density-zero-ideal}
+\uses{def:ideal-countable-set}
+The \emph{density-zero ideal} is
+\[
+\mathcal{Z}=\Bigl\{A\subseteq\mathbb{N}:\lim_{n\to\infty}\frac{|A\cap\{0,1,\dots,n\}|}{n+1}=0\Bigr\},
+\]
+the ideal of sets of asymptotic density zero \cite[Example~1.3]{KwelaSwaczyna2025}.
+\end{definition}
+
+\begin{proposition}\label{prop:density-zero-ideal}
+\uses{def:density-zero-ideal, def:ideal-countable-set, def:borel-hierarchy, def:complete-set}
+The density-zero ideal $\mathcal{Z}$ is a tall P-ideal; it is $\boldsymbol{\Pi}^0_3$ and not
+$\boldsymbol{\Sigma}^0_2$ \cite[Example~1.3]{KwelaSwaczyna2025}. Hence it is
+$\boldsymbol{\Pi}^0_3$-complete.
+\end{proposition}
+
+\begin{proof}
+\uses{cor:analytic-p-ideal-complexity, prop:analytic-closure, def:borel-hierarchy}
+The first sentence is \cite[Example~1.3]{KwelaSwaczyna2025}. Being $\boldsymbol{\Pi}^0_3$,
+$\mathcal{Z}$ is Borel (Definition~\ref{def:borel-hierarchy}), hence analytic
+(Proposition~\ref{prop:analytic-closure}), so it is an analytic P-ideal that is not
+$\boldsymbol{\Sigma}^0_2$, and Corollary~\ref{cor:analytic-p-ideal-complexity} shows that it
+is $\boldsymbol{\Pi}^0_3$-complete.
+\end{proof}
+
+\subsection{Finite cells and P\texorpdfstring{$^+$}{+}-ideals}\label{sec:ideals-finite-cells}
+
+\begin{definition}[P$^+$-ideals]\label{def:p-plus-ideal}
+\uses{def:ideal-countable-set}
+An ideal $\mathcal{I}$ on a countably infinite set $M$ is a \emph{P$^+$-ideal} if every
+decreasing sequence $(X_n)$ of $\mathcal{I}$-positive sets has an $\mathcal{I}$-positive
+pseudointersection: a set $X\notin\mathcal{I}$ with $X\setminus X_n$ finite for every $n$
+\cite[Definition~5.10]{LupiniCriticalIdeals2026}.
+\end{definition}
+
+\begin{lemma}\label{lem:fsigma-p-plus}
+\uses{def:p-plus-ideal, def:borel-hierarchy}
+Every $\boldsymbol{\Sigma}^0_2$ ideal on $\mathbb{N}$ is a P$^+$-ideal
+\cite[Section~1.2 and proof of Theorem~5.12]{LupiniCriticalIdeals2026}.
+\end{lemma}
+
+\begin{proof}
+\uses{thm:mazur-fsigma, def:lsc-submeasure, def:p-plus-ideal}
+Let $\mathcal{I}$ be a $\boldsymbol{\Sigma}^0_2$ ideal on $\mathbb{N}$. By
+Theorem~\ref{thm:mazur-fsigma}, $\mathcal{I}=\mathrm{Fin}(\varphi)$ for a lower
+semicontinuous submeasure $\varphi$. Let $(X_n)$ be a decreasing sequence of
+$\mathcal{I}$-positive sets. Then $\varphi(X_n)=\infty$, so by lower semicontinuity there is
+a finite set $E_n\subseteq X_n$ with $\varphi(E_n)\geq n$. Put $X=\bigcup_nE_n$. For each $n$,
+$X\setminus X_n\subseteq E_0\cup\dots\cup E_{n-1}$, since $E_k\subseteq X_k\subseteq X_n$
+for $k\geq n$; so $X\setminus X_n$ is finite. And $\varphi(X)\geq\varphi(E_n)\geq n$ for
+every $n$, so $X\notin\mathcal{I}$.
+\end{proof}
+
+\begin{definition}[Finite-cell schemes]\label{def:finite-cell-scheme}
+\uses{def:fin-ideals, def:ideal-countable-set}
+Let $\mathcal{I}$ be an ideal on a countably infinite set $M$, and let $\mathcal{K}$ be one
+of the ideals $\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$ on
+$\mathbb{N}\times\mathbb{N}$. For a family $(F_{i,j})_{i,j\in\mathbb{N}}$ of subsets of $M$ and
+$a\subseteq\mathbb{N}\times\mathbb{N}$, the \emph{cell union} of $a$ is
+$\bigcup_{(i,j)\in a}F_{i,j}$. A \emph{finite-cell $\mathcal{K}$-scheme} for $\mathcal{I}$
+is a family $(F_{i,j})_{i,j\in\mathbb{N}}$ of pairwise disjoint nonempty finite subsets of
+$M$ such that, for every $a\subseteq\mathbb{N}\times\mathbb{N}$, the cell union of $a$
+belongs to $\mathcal{I}$ if and only if $a\in\mathcal{K}$
+\cite[Section~5.3]{LupiniCriticalIdeals2026}. The map sending $a$ to its cell union is then
+a continuous reduction of $\mathcal{K}$ to $\mathcal{I}$.
+\end{definition}
+
+\begin{theorem}[Jalali-Naini, Talagrand]\label{thm:hereditary-nonmeagre}
+\uses{def:baire-property}
+Let $\mathcal{J}$ be a family of subsets of $\mathbb{N}$ that contains every subset of each of its members.
+\begin{enumerate}
+\item The family $\mathcal{J}$ is not meagre in $2^{\mathbb{N}}$ if and only if for every sequence
+  $(s_i)_{i\geq1}$ of disjoint finite subsets of $\mathbb{N}$ there is an infinite set $a\subseteq\mathbb{N}$ with
+  $\bigcup_{i\in a}s_i\in\mathcal{J}$.
+\item If moreover $\mathcal{J}$ contains all finite sets, is closed under finite unions and does not contain
+  $\mathbb{N}$, then $\mathcal{J}$ has the Baire property if and only if it is meagre
+\end{enumerate}
+\cite[Theorem~3.10.1(a) and Corollary~3.10.2]{Farah2000}. Farah attributes the second statement to
+Jalali-Naini and Talagrand, whose proofs he follows for the first.
+\end{theorem}
+
+\begin{lemma}\label{lem:meagre-hereditary-cells}
+\uses{def:baire-property}
+Let $A$ be a countably infinite set and $\mathcal{H}\subseteq\mathcal{P}(A)$ a family that
+is closed under subsets and meagre in $\mathcal{P}(A)$. There is a partition
+$(F_j)_{j\in\mathbb{N}}$ of $A$ into nonempty finite sets such that the union of any infinitely
+many of the sets $F_j$ does not belong to $\mathcal{H}$
+\cite[Lemma~5.14]{LupiniCriticalIdeals2026}.
+\end{lemma}
+
+\begin{proof}
+\uses{thm:hereditary-nonmeagre, prop:meagre}
+If $\mathcal{H}$ is empty, the partition of $A$ into singletons will do; so let $\mathcal{H}$
+be nonempty, and hence $\emptyset\in\mathcal{H}$. Enumerate $A=\{a_0,a_1,\dots\}$ without
+repetitions. The bijection $k\mapsto a_k$ induces a homeomorphism from $2^{\mathbb{N}}$ onto
+$\mathcal{P}(A)$, which carries a family $\mathcal{H}'$ of subsets of $\mathbb{N}$ onto
+$\mathcal{H}$; this family contains every subset of each of its members and is meagre in
+$2^{\mathbb{N}}$ (Proposition~\ref{prop:meagre}). By Theorem~\ref{thm:hereditary-nonmeagre}(1)
+there is a sequence $(s_i)_{i\geq1}$ of disjoint finite subsets of $\mathbb{N}$ such that
+$\bigcup_{i\in a}s_i\notin\mathcal{H}'$ for every infinite set $a$. Only finitely many $s_i$
+are empty, since the union of infinitely many empty ones is $\emptyset\in\mathcal{H}'$. Let
+$t_0,t_1,\dots$ be the nonempty sets $s_i$, in their order, and let $r_0,r_1,\dots$ be the
+elements of $\mathbb{N}$ outside $\bigcup_it_i$, finitely or infinitely many. Put
+$F_j=\{a_k:k\in t_j\}\cup\{a_{r_j}\}$ if $r_j$ is defined, and
+$F_j=\{a_k:k\in t_j\}$ otherwise. The sets $F_j$, $j\in\mathbb{N}$, are nonempty, finite and
+pairwise disjoint, and they cover $A$. A union of infinitely many of them contains the set
+$\{a_k:k\in t_j\text{ for some }j\in J\}$ for an infinite set $J$, which does not belong to
+$\mathcal{H}$; since $\mathcal{H}$ is closed under subsets, neither does the union.
+\end{proof}
+
+\begin{lemma}[Lupini]\label{lem:finite-cells-p-plus}
+\uses{def:p-plus-ideal, def:finite-cell-scheme, def:analytic}
+Let $\mathcal{I}$ be an analytic ideal on a countably infinite set $M$. Then $\mathcal{I}$ is
+not a P$^+$-ideal if and only if $\mathcal{I}$ has a finite-cell
+$\mathrm{Fin}^{\omega}$-scheme \cite[Lemma~5.11]{LupiniCriticalIdeals2026}.
+\end{lemma}
+
+\begin{proof}
+\uses{def:p-plus-ideal, def:finite-cell-scheme, lem:meagre-hereditary-cells, thm:hereditary-nonmeagre, def:baire-property, prop:meagre, thm:baire-category, prop:analytic-closure, ex:polish-spaces}
+Suppose that $(F_{i,j})$ is a finite-cell $\mathrm{Fin}^{\omega}$-scheme for $\mathcal{I}$.
+Put $H_i=\bigcup_jF_{i,j}$ and $Y_k=\bigcup_{i\geq k}H_i$. Each $Y_k$ is positive, since it
+contains $H_k$, the cell union of $\{k\}\times\mathbb{N}$, which has an infinite row. Let $B\subseteq^*Y_k$
+for every $k$. Then $B\setminus Y_0$ is finite, and $B\cap H_i\subseteq B\setminus Y_{i+1}$
+is finite for every $i$. So the set $a$ of pairs $(i,j)$ with $F_{i,j}\cap B\neq\emptyset$
+has finite rows, its cell union belongs to $\mathcal{I}$ and contains $B\cap Y_0$, and
+$B$, the union of $B\cap Y_0$ and the finite set $B\setminus Y_0$, belongs to
+$\mathcal{I}$. Thus the decreasing sequence $(Y_k)$ of positive sets has no positive
+pseudointersection, and $\mathcal{I}$ is not a P$^+$-ideal.
+
+Conversely, we use the following claim: if $T$ is a countably infinite set, every proper
+analytic ideal $\mathcal{J}$ on $T$ is meagre in $\mathcal{P}(T)$. Indeed, $\mathcal{J}$ has
+the Baire property (Definition~\ref{def:baire-property}). A bijection from $\mathbb{N}$ onto
+$T$ induces a homeomorphism of $2^{\mathbb{N}}$ onto $\mathcal{P}(T)$, which carries a family
+of subsets of $\mathbb{N}$ satisfying the hypotheses of
+Theorem~\ref{thm:hereditary-nonmeagre}(2) onto $\mathcal{J}$; that family has the Baire
+property, so it is meagre, and so is $\mathcal{J}$ (Proposition~\ref{prop:meagre}).
+
+Now let $(X_n)$ be a decreasing sequence of positive sets with no positive
+pseudointersection. Its intersection $X_\infty$ is a pseudointersection, so it belongs to
+$\mathcal{I}$. The sets $X_n\setminus X_\infty$ form a decreasing sequence of positive sets,
+since $X_n$ is the union of $X_n\setminus X_\infty$ and $X_\infty\in\mathcal{I}$, and every
+pseudointersection of this sequence is one of $(X_n)$, hence belongs to $\mathcal{I}$.
+Replacing $X_n$ by $X_n\setminus X_\infty$, we may therefore assume that the intersection is
+empty. The sets $D_n=X_n\setminus X_{n+1}$ then partition $X_0$, some of them possibly
+empty. Then
+\begin{equation}\label{eq:pplus-row-finite-small}
+B\subseteq X_0\text{ and }B\cap D_n\text{ is finite for every }n\implies B\in\mathcal{I}.
+\end{equation}
+Indeed, for such a set $B$ and every $n$, $B\setminus X_n\subseteq B\cap(D_0\cup\dots\cup D_{n-1})$
+is finite, so $B$ is a pseudointersection of $(X_n)$.
+
+We find pairwise disjoint positive sets $H_i\subseteq X_0$, $i\in\mathbb{N}$, such that each
+$D_n$ meets at most one of them. If infinitely many $D_n$ are positive, let the $H_i$ be these
+sets. Otherwise there is $N$ with $D_n\in\mathcal{I}$ for every $n\geq N$; consider the
+ideal on $T=\{N,N+1,\dots\}$
+\[
+\mathcal{J}=\Bigl\{S\subseteq T:\bigcup_{n\in S}D_n\in\mathcal{I}\Bigr\}.
+\]
+It is analytic, as the preimage of $\mathcal{I}$ under the continuous map
+$S\mapsto\bigcup_{n\in S}D_n$ (Proposition~\ref{prop:analytic-closure}); it contains the
+finite sets, and it is proper because $\bigcup_{n\geq N}D_n=X_N\notin\mathcal{I}$. Every
+$\mathcal{J}$-positive set $S$ is the union of two disjoint $\mathcal{J}$-positive sets.
+Otherwise $\mathcal{J}\upharpoonright S$, which is analytic by
+Proposition~\ref{prop:analytic-closure}, would be a proper ideal on the infinite set $S$
+such that exactly one of $B$ and $S\setminus B$ belongs to it for every $B\subseteq S$. Then
+the homeomorphism $B\mapsto S\setminus B$ of $\mathcal{P}(S)$ would map
+$\mathcal{J}\upharpoonright S$ onto its complement. By the claim
+$\mathcal{J}\upharpoonright S$ is meagre, so its complement would be meagre as well, and
+$\mathcal{P}(S)$ would be meagre in itself, contrary to the Baire category theorem
+(Theorem~\ref{thm:baire-category}). Splitting $T$, then the second piece, and so on, gives
+pairwise disjoint $\mathcal{J}$-positive sets $T_i$, and the sets
+$H_i=\bigcup_{n\in T_i}D_n$ have the required properties.
+
+For each $i$ the ideal $\mathcal{I}\upharpoonright H_i$ on the infinite set $H_i$ is analytic
+and proper, hence meagre in $\mathcal{P}(H_i)$ by the claim. By
+Lemma~\ref{lem:meagre-hereditary-cells} there is a partition $(F_{i,j})_{j\in\mathbb{N}}$ of
+$H_i$ into nonempty finite sets such that no union of infinitely many of them belongs to
+$\mathcal{I}$. The sets $F_{i,j}$, $i,j\in\mathbb{N}$, are pairwise disjoint. If
+$a\subseteq\mathbb{N}\times\mathbb{N}$ has an infinite row $a_i$, the cell union of $a$
+contains the positive set $\bigcup_{j\in a_i}F_{i,j}$. If every row of $a$ is finite, the cell
+union $U$ of $a$ meets each $H_i$ in a finite set; since each $D_n$ meets at most one $H_i$,
+$U\cap D_n$ is finite for every $n$, and $U\in\mathcal{I}$ by~\eqref{eq:pplus-row-finite-small}.
+So $(F_{i,j})$ is a finite-cell $\mathrm{Fin}^{\omega}$-scheme for $\mathcal{I}$.
+\end{proof}

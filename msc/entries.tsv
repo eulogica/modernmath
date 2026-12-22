@@ -61,8 +61,11 @@ stem	primary	secondary	note
 03-mathematical-logic/32-computability-relations	03E15	03D30 03D28	Turing equivalence and other computability-theoretic relations as countable Borel equivalence relations
 03-mathematical-logic/33-compact-realisations	03E15	46B45	ℓ^p equivalence relations on the Hilbert cube and on a dyadic grid; Gao's reduction to ℓ^∞
 03-mathematical-logic/34-reducibility-map	03E15	20F65 20K15 37B05 37B10	A map of Borel reducibility among benchmarks and classification problems from algebra, dynamics and geometric group theory
+03-mathematical-logic/62-ideals-natural-numbers	03E15	03E05 28A12 54H05	Ideals on the natural numbers: Borel classes, lower semicontinuous submeasures, P-ideals and P⁺-ideals
 03-mathematical-logic/58-ordinal-notations	03F15	03D20 03E10	
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
+03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	
+03-mathematical-logic/60-hyperreal-numbers	03H05	26E35 12J15	
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
@@ -211,6 +214,8 @@ stem	primary	secondary	note
 46-functional-analysis/17-wcg-wld	46B26	46B50 54D30	
 46-functional-analysis/18-asplund-rnp	46B22	46G05 46B10	
 46-functional-analysis/19-banach-descriptive	46B20	03E15 54H05	judgement call: Banach or descriptive primary
+46-functional-analysis/77-ideal-schauder-bases	46B15	40A35 03E15	bases and summability along ideals; the critical ideals are classified by Borel class
+46-functional-analysis/78-borel-complexity-critical-ideals	46B15	03E15	Borel classes of critical ideals: the trichotomy, dichotomies and Polishable critical ideals
 46-functional-analysis/62-ordered-banach-spaces	46B40	46B50 46B25	cones in Banach spaces, not Banach lattices (46B42)
 46-functional-analysis/70-banach-lattices	46B42	46A40 47A10 47B60 47B65 47D06	after ordered Banach spaces, which it uses
 46-functional-analysis/72-free-banach-lattices	46B42	46A40 46M15 46M40	
@@ -273,8 +278,40 @@ stem	primary	secondary	note
 54-general-topology/12-subspaces	54B05		subspaces, embeddings and locally closed sets
 54-general-topology/13-products-and-sums	54B10		product and sum topologies, their open sets, closures and maps
 54-general-topology/14-quotient-spaces	54B15		quotient spaces, quotient maps and open quotient maps
+54-general-topology/28-gluing	54B17	54B15 54C10	gluing along open sets and coherent topologies (54B17); the glued space as a quotient (54B15); properties of maps local on the target (54C10)
 54-general-topology/11-continuous-maps	54C05	54A10	continuity, relative continuity and pasting (54C05); induced, coinduced, initial and final topologies (54A10)
 54-general-topology/15-open-closed-maps	54C10	54C05	open and closed maps, open and closed embeddings (54C10); homeomorphisms (54C05)
+54-general-topology/25-strict-maps	54C10	54B15	strict maps (54C10); the quotient by the fibres of a map (54B15)
+54-general-topology/26-local-homeomorphisms	54C10	54C25	open partial homeomorphisms and local homeomorphisms (54C10); open embeddings (54C25)
+54-general-topology/27-separated-maps	54C10	54D10	separated and locally injective maps (54C10); the relative Hausdorff property (54D10)
+54-general-topology/24-dense-embeddings	54C20	54C25	extension by continuity (54C20); dense embeddings (54C25)
+54-general-topology/32-proper-maps	54C10	54D30	proper maps (54C10); their description by compact fibres, and maps from compact spaces (54D30)
+54-general-topology/16-bases-countability	54D70	54D65	bases and subbases, first and second countability (54D70); separable spaces and separable sets (54D65)
+54-general-topology/17-sequential-spaces	54D55	54A20	sequential closure, Fréchet–Urysohn spaces and sequential spaces (54D55); cluster points and subsequences in first countable spaces (54A20)
+54-general-topology/18-lindelof-spaces	54D20		Lindelöf and hereditarily Lindelöf sets and spaces, and Lindelöf's theorem
+54-general-topology/19-t0-t1-spaces	54D10	54B15	specialisation and inseparable points, T0, R0 and T1 spaces (54D10); the separation quotient (54B15)
+54-general-topology/20-hausdorff-spaces	54D10	54A20 54B15	Hausdorff, preregular and Urysohn spaces (54D10); uniqueness of limits (54A20); Hausdorff quotients (54B15)
+54-general-topology/21-regular-spaces	54D10	54D15	regular and T3 spaces (54D10); completely regular and Tychonoff spaces (54D15)
+54-general-topology/22-normal-spaces	54D15	54A25	normal, completely normal and perfectly normal spaces (54D15); Jones' lemma (54A25)
+54-general-topology/23-urysohn-tietze	54D15	54C20 54C30	Urysohn's lemma and the shrinking lemma (54D15); Tietze's extension theorem (54C20); zero sets of continuous real functions (54C30)
+54-general-topology/29-compact-spaces	54D30	54A20	compact sets and spaces and Alexander's subbase theorem (54D30); cluster points and limits in compact sets (54A20)
+54-general-topology/30-products-of-compact-spaces	54D30	54B10 54C10	Tychonoff's theorem and the tube lemma (54D30); products and sums (54B10); closed projections (54C10)
+54-general-topology/31-compact-hausdorff-spaces	54D30	54D10 54D15	compact sets in Hausdorff and regular spaces (54D30, 54D10); normality of compact Hausdorff spaces (54D15)
+54-general-topology/33-countably-compact-spaces	54D30	54D20 54D55	countably compact and sequentially compact spaces (54D30); their relation to Lindelöf spaces (54D20) and first countable spaces (54D55)
+54-general-topology/34-locally-compact-spaces	54D45	54D15 54C30	weakly locally compact and locally compact spaces (54D45); Urysohn's lemma for compact sets (54D15); functions with compact support (54C30)
+54-general-topology/35-sigma-compact-spaces	54D45	54D20	sigma-compact spaces and exhaustions by compact sets (54D45); their relation to Lindelöf spaces (54D20)
+54-general-topology/36-paracompact-spaces	54D20	54D15 54D45	locally finite families and paracompact spaces (54D20); normality (54D15); sigma-compact locally compact spaces (54D45)
+54-general-topology/37-partitions-of-unity	54D20	54C30 54D45	partitions of unity subordinate to open covers (54D20); sums of continuous real functions (54C30); locally compact spaces (54D45)
+54-general-topology/38-compactly-generated-spaces	54D50	54C10 54D55	k-spaces and compactly generated spaces (54D50); proper maps into them (54C10); sequential spaces (54D55)
+54-general-topology/39-one-point-compactification	54D35	54D45	the one-point compactification of a space (54D35); locally compact Hausdorff spaces (54D45)
+54-general-topology/40-ultrafilter-spaces	54D80	54D30 54C10	spaces of ultrafilters (54D80); their compactness (54D30); proper maps (54C10)
+54-general-topology/41-stone-cech-compactification	54D35	54D15 54C45	the Stone--Čech compactification (54D35); completely regular spaces (54D15); extension of bounded functions (54C45)
+54-general-topology/42-zero-dimensional-spaces	54F45	54D30 54D15	zero-dimensional spaces (54F45); compact zero-dimensional spaces (54D30); completely regular spaces (54D15)
+54-general-topology/43-extremally-disconnected-spaces	54G05	54D30 54D35	extremally disconnected spaces (54G05); projective compact Hausdorff spaces (54D30); compactifications of discrete spaces (54D35)
+54-general-topology/44-connected-spaces	54D05	54D10 54D35	connected spaces (54D05); connected spaces with separation axioms (54D10); connected compactifications (54D35)
+54-general-topology/45-connected-components	54D05	54B15 54D30	connected components and quasi-components (54D05); the space of components (54B15); components of compact Hausdorff spaces (54D30)
+54-general-topology/46-totally-disconnected-spaces	54D05	54F45 54D45	totally disconnected and totally separated spaces (54D05); zero-dimensional spaces (54F45); locally compact spaces (54D45)
+54-general-topology/47-locally-connected-spaces	54D05	54B10 54B15	locally connected spaces (54D05); their products and sums (54B10) and quotients (54B15)
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	

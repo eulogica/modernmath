@@ -246,7 +246,9 @@ Let $p$ be a seminorm on a vector space $E$ over $\mathbb{F}$.
 1. If $(p_i)_{i\in I}$ is a family of seminorms on $E$ and $F\subseteq I$ is finite,
    then $p_F$ is a seminorm, and $B_{p_F}(x,r)=\bigcap_{i\in F}B_{p_i}(x,r)$ for $r>0$.
 
-Rudin proves (1), and (2) for $r=1$ (Theorem 1.34 of {cite}`Rudin1991`).
+Rudin proves (1), and (2) for $r=1$ (Theorem 1.34 of {cite}`Rudin1991`). Schaefer notes the inequality $|p(x)-p(y)|\leq p(x-y)$ and that
+$B_p(0,1)$ is absolutely convex and absorbent
+(Chapter II, §1, proofs of 1.6 and 1.4 of {cite}`Schaefer1966`).
 :::
 
 :::{prf:proof}
@@ -283,7 +285,8 @@ absorbent.
 1. If $A$ is moreover balanced, then $g_A$ is a seminorm.
 1. If $p$ is a seminorm on $E$, then $p$ is the Minkowski functional of $B_p(0,1)$.
 
-(Theorems 1.34(e) and 1.35 of {cite}`Rudin1991`; Theorem 3.7 of {cite}`Osborne2014`).
+(Theorems 1.34(e) and 1.35 of {cite}`Rudin1991`; Theorem 3.7 of {cite}`Osborne2014`). Schaefer proves (3) and (4) (Chapter II, §1, 1.4 of {cite}`Schaefer1966`), and states (2) for
+balanced $A$ (Chapter II, §1, 1.5 of {cite}`Schaefer1966`).
 :::
 
 :::{prf:proof}
