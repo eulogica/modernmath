@@ -14,13 +14,6 @@ The section follows \cite[Chapter~I, \S8]{Bourbaki1989} and
 \cite[Section~13]{Willard1970}; the condition $R_1$ is stated as in Mathlib. Inseparable
 points and $T_0$, $T_1$ and $R_0$ spaces are those of Section~\ref{sec:t0-t1-spaces}.
 
-The statements are formalised in Mathlib, in the files
-\texttt{Topology/Separation/SeparatedNhds.lean},
-\texttt{Topology/Separation/Basic.lean} and
-\texttt{Topology/Separation/Hausdorff.lean}, by Johannes Hölzl and Mario Carneiro, with
-the definition of $T_{2\frac12}$ spaces in \texttt{Topology/Separation/Regular.lean}, by
-the same authors.
-
 \begin{definition}[Separation by neighbourhoods]\label{def:separated-by-neighbourhoods}
 \uses{def:neighbourhood}
 Subsets $A$ and $B$ of a topological space $X$ are \emph{separated by neighbourhoods} if
@@ -360,3 +353,12 @@ $X/E(f)$ is a Hausdorff space by Proposition~\ref{prop:hausdorff-permanence}. He
 $x\equiv x'$ implies $f(x)=f(x')$, and $\bar f$ exists and is continuous by
 Proposition~\ref{prop:quotient-universal}. It is unique because $\pi$ is surjective.
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+\texttt{Topology/Separation/SeparatedNhds.lean},
+\texttt{Topology/Separation/Basic.lean} and
+\texttt{Topology/Separation/Hausdorff.lean}, by Johannes Hölzl and Mario Carneiro, with
+the definition of $T_{2\frac12}$ spaces in \texttt{Topology/Separation/Regular.lean}, by
+the same authors.

@@ -24,9 +24,6 @@ point its neighbourhoods; the two readings give the same fundamental systems up 
 passing to interiors. Mathlib's separable sets are not the separable subspaces
 ({prf:ref}`def-separable`).
 
-The statements are formalised in Mathlib, in the file `Topology/Bases.lean`, by
-Johannes Hölzl and Mario Carneiro.
-
 :::{prf:definition} Base of a topology
 :label: def-topological-basis
 
@@ -191,12 +188,13 @@ Let $X$ and $Y$ be topological spaces.
 1. If $X$ is separable, every family of pairwise disjoint nonempty open subsets of $X$
    is countable: if $(U_i)_{i\in I}$ is a family of nonempty open sets with
    $U_i\cap U_j=\emptyset$ for $i\neq j$, then $I$ is countable
-   (Corollary 2.3.18, for one factor of {cite}`Engelking1989`).
+   (Chapter 1, Problem N of {cite}`Kelley1975`).
 
 :::
 
 :::{prf:proof}
-(1) A countable space is dense in itself ({prf:ref}`prop-dense`). A nonempty
+(1) A countable space is a countable dense subset of itself
+({prf:ref}`prop-dense`). A nonempty
 countable set is the set of terms of a sequence ({prf:ref}`prop-countable-sets`),
 and the image of a countable set is countable.
 
@@ -387,3 +385,11 @@ these are second countable by the first statement of (3).
 (4) This follows from {prf:ref}`prop-basis-constructions`, as the image of a
 countable base is countable.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the file `Topology/Bases.lean`, by
+Johannes Hölzl and Mario Carneiro. The decreasing fundamental systems of
+{prf:ref}`prop-first-countable` are in the file
+`Order/Filter/CountablyGenerated.lean`, by Gabriel Ebner, Yury Kudryashov and
+Patrick Massot.

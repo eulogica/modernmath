@@ -12,7 +12,8 @@ paracompact spaces, partitions of unity, compactly generated spaces, the one-poi
 Stone--Čech compactifications, spaces of ultrafilters, connected spaces and
 connected components, totally disconnected and locally connected spaces, path-connected
 spaces, locally constant maps, zero-dimensional
-and extremally disconnected spaces, Baire
+and extremally disconnected spaces, metric spaces, bounded sets, proper, complete and
+compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, Baire
 category and Baire spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -71,7 +72,17 @@ paracompact spaces (Section~\ref{sec:paracompact-spaces}), partitions of unity
 (Section~\ref{sec:locally-connected-spaces}), path-connected spaces
 (Section~\ref{sec:path-connected-spaces}), and locally constant maps and discrete
 quotients (Section~\ref{sec:locally-constant-maps}).
-\emph{54Exx Topological spaces with richer structures} treats Baire category (Section~\ref{sec:baire-category}): $G_\delta$ sets,
+\emph{54Exx Topological spaces with richer structures} treats metric and pseudometric
+spaces (Section~\ref{sec:metric-spaces}), with Stone's theorem that they are
+paracompact; bounded sets and proper spaces
+(Section~\ref{sec:bounded-sets-proper-spaces}); complete metric spaces
+(Section~\ref{sec:complete-metric-spaces}), with Cantor's intersection theorem;
+totally bounded sets and compact metric spaces
+(Section~\ref{sec:compact-metric-spaces}), with Lebesgue numbers; Lipschitz and
+bi-Lipschitz maps (Section~\ref{sec:lipschitz-maps}), with the extension of Lipschitz
+functions; isometries, dilations and similarities (Section~\ref{sec:isometries});
+ultrametric spaces (Section~\ref{sec:ultrametric-spaces}); Baire category
+(Section~\ref{sec:baire-category}): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; spaces of sequences and trees (Section~\ref{sec:sequence-spaces}): the
 metric of first differences on products of discrete spaces, retractions onto
@@ -88,10 +99,11 @@ applications} treats perfect sets (Section~\ref{sec:perfect-sets}), with the
 Cantor--Bendixson theorem, the embedding of the Cantor space into nonempty perfect
 complete metric spaces and the ternary Cantor set;
 Baire category and automatic continuity (Section~\ref{sec:automatic-continuity}) for
-Polish groups, with the open mapping theorem for Polish groups; and the topology of
+Polish groups, with the open mapping theorem for Polish groups; the topology of
 operator images (Section~\ref{sec:operator-image-topology}): their absolute Borel
 classes, $Z$-sets, strong universality and absorbing spaces, with universal operator
-images of $\ell^1$ in every additive class.
+images of $\ell^1$ in every additive class; and contractions of metric spaces
+(Section~\ref{sec:contracting-maps}), with Banach's fixed-point theorem.
 
 Sections~\ref{sec:topological-spaces}, \ref{sec:filter-convergence},
 \ref{sec:comparison-of-topologies} and~\ref{sec:continuous-maps} follow Chapter~I of
@@ -102,7 +114,7 @@ and~\ref{sec:open-closed-maps} follow the same chapter together with Sections~1.
 and~2.1--2.4 of \cite{Engelking1989}.
 Sections~\ref{sec:bases-countability}, \ref{sec:sequential-spaces}
 and~\ref{sec:lindelof-spaces} follow Chapters~1 and~2 of \cite{Kelley1975} and
-Sections~1.1--1.6 and~2.1--2.3 of \cite{Engelking1989}.
+Sections~1.1--1.6 and~2.1--2.4 of \cite{Engelking1989}.
 Sections~\ref{sec:t0-t1-spaces}, \ref{sec:hausdorff-spaces},
 \ref{sec:regular-spaces}, \ref{sec:normal-spaces} and~\ref{sec:urysohn-tietze} follow
 Sections~13--15 of \cite{Willard1970}, with Chapter~I of \cite{Bourbaki1989},
@@ -128,6 +140,9 @@ Chapter~6 of \cite{Engelking1989}, Section~\ref{sec:path-connected-spaces} follo
 Section~27 of \cite{Willard1970},
 Section~\ref{sec:zero-dimensional-spaces} follows Section~6.2 of \cite{Engelking1989}, and
 Section~\ref{sec:extremally-disconnected-spaces} follows \cite{Gleason1958}.
+Sections~\ref{sec:metric-spaces}, \ref{sec:bounded-sets-proper-spaces},
+\ref{sec:complete-metric-spaces} and~\ref{sec:compact-metric-spaces} follow Chapter~4 of
+\cite{Engelking1989}.
 Sections~\ref{sec:baire-category}, \ref{sec:sequence-spaces}, \ref{sec:polish-spaces}
 and~\ref{sec:perfect-sets} set up the spaces and the
 notions of size of descriptive set theory, in the
@@ -151,6 +166,9 @@ improper, and of two topologies on one set the finer has more open sets.
 Regular, completely regular and normal spaces need not be $T_1$ spaces, and compact,
 countably compact, sequentially compact, locally compact and paracompact spaces need not
 be Hausdorff spaces.
+Lindelöf spaces need not be regular spaces. Countable sets are finite or equinumerous
+with $\mathbb{N}$ (Definition~\ref{def:cardinality}), and sequences are indexed by
+$\mathbb{N}$.
 $\mathbb{N}=\{0,1,2,\dots\}$, and the Baire space
 $\mathbb{N}^{\mathbb{N}}$ carries the product of the discrete topologies. A
 Polish space is a separable, completely metrizable topological space.

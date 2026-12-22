@@ -14,12 +14,6 @@ As in \cite{Willard1970} and \cite{Kelley1975}, normal spaces need not be $T_1$ 
 Definition~\ref{def:separated-by-neighbourhoods}, and $G_\delta$ sets in
 Definition~\ref{def:gdelta}.
 
-The statements are formalised in Mathlib, in the files
-\texttt{Topology/Separation/SeparatedNhds.lean},
-\texttt{Topology/Separation/Regular.lean} and \texttt{Topology/Separation/GDelta.lean}, by
-Johannes Hölzl and Mario Carneiro, and \texttt{Topology/Separation/NotNormal.lean}, by Yury
-Kudryashov and Tian Chen.
-
 \begin{definition}[Normal and $T_4$ spaces]\label{def:normal-space}
 \uses{def:separated-by-neighbourhoods, def:t0-t1-spaces}
 A topological space $X$ is \emph{normal} if every two disjoint closed subsets of $X$ are
@@ -261,3 +255,11 @@ gives $2^{|S|}\leq2^{|D|}$, and $|S|<2^{|S|}$ by Theorem~\ref{thm:cantor-cardina
 
 (2) Take $D$ countable in (1); then $2^{|D|}\leq2^{\aleph_0}$. The last assertion follows.
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+\texttt{Topology/Separation/SeparatedNhds.lean},
+\texttt{Topology/Separation/Regular.lean} and \texttt{Topology/Separation/GDelta.lean}, by
+Johannes Hölzl and Mario Carneiro, and \texttt{Topology/Separation/NotNormal.lean}, by Yury
+Kudryashov and Tian Chen.

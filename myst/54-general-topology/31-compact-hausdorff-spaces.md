@@ -16,12 +16,6 @@ in [](#sec-regular-spaces) and normal spaces in [](#sec-normal-spaces). The
 section follows Chapter I, §9 of {cite}`Bourbaki1989`, Section 3.1 of {cite}`Engelking1989` and
 Chapter 5 of {cite}`Kelley1975`; the statements on $R_1$ spaces are as in Mathlib.
 
-The statements are formalised in Mathlib, in the files `Topology/Separation/Basic.lean`,
-`Topology/Separation/Hausdorff.lean` and `Topology/Separation/Regular.lean`, by
-Johannes Hölzl and Mario Carneiro, `Topology/DenseEmbedding.lean`, by Johannes Hölzl, Mario
-Carneiro and Patrick Massot, and `Topology/Homeomorph/Lemmas.lean`, by Johannes Hölzl,
-Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton.
-
 :::{prf:proposition} Compact sets in $R_1$ spaces
 :label: prop-compact-sets-r1
 
@@ -233,3 +227,11 @@ closed, so $W\subseteq i(K)\subseteq i(X)$. An open set that does not meet the d
 $Y\setminus i(X)$ is empty, so $W=\emptyset$ and $U=\emptyset$. For the last assertion take for $i$
 the inclusion of $\mathbb{Q}$ in $\mathbb{R}$.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files `Topology/Separation/Basic.lean`,
+`Topology/Separation/Hausdorff.lean` and `Topology/Separation/Regular.lean`, by
+Johannes Hölzl and Mario Carneiro, `Topology/DenseEmbedding.lean`, by Johannes Hölzl, Mario
+Carneiro and Patrick Massot, and `Topology/Homeomorph/Lemmas.lean`, by Johannes Hölzl,
+Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton.

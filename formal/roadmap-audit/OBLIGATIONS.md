@@ -124,8 +124,9 @@ the other is named `CompactOperators` again.
 inventory, `formal/data/tauceti.json` (this item first called the folder
 `formal/inventories/`), recorded no axioms for its declarations, then 62 and now 81, and the
 exporter took a missing record for an empty one. They now have a Lean shard,
-`formal/data/tauceti-lean.json`, written as `mathlib-lean.json` is: signature, axioms
-(`#print axioms`) and dependencies, read with Lean 4.37.0-rc1 at Tau Ceti `860c6c9`, and again
+`formal/data/tauceti-lean.json`, written as `mathlib-lean.json` is: signature (dropped from
+both since: formal/README.md, "Credits and licences"), axioms (`#print axioms`) and
+dependencies, read with Lean 4.37.0-rc1 at Tau Ceti `860c6c9`, and again
 at the new pin `f98bd9c3c` (C2) with the same result, by `formal/lean/Extract.lean` through `formal/tools/lean_data.py input tauceti` and
 `output tauceti` ([TAUCETI-PIN.md](TAUCETI-PIN.md)). Lean found all 81. 74 rest on `propext`,
 `Classical.choice` and `Quot.sound`, one on `propext` and `Quot.sound`, one on `Quot.sound`
@@ -139,10 +140,11 @@ as `...Ultraproduct.structure`, the key of `mathlib-lean.json`. `lean_data.py` n
 shards by the spelling of the links; the Mathlib declarations were read again with Lean
 (at `9a422c5`, outside the workflow), and the new `mathlib-lean.json` differs from the old
 only in that key and the 23 `uses_linked` lists that name it. All 659 covering links to
-Mathlib and 20 to Tau Ceti pass the check, as before. *Still open:* no workflow writes the
-Tau Ceti shard. It must be written again by hand (formal/README.md, "Mathlib first, then
-Tau Ceti") when the links to Tau Ceti or its pin change; until then a new covering link to
-Tau Ceti is not accepted as a supplier.
+Mathlib and 20 to Tau Ceti pass the check, as before. Since 22 December 2026 the workflow
+that writes the Mathlib shard writes the Tau Ceti shard too (`extract-tauceti` in
+`.github/workflows/formal.yml`), when the links, the pins or `formal/data/tauceti.json`
+change. As for Mathlib, its artifact must then be committed; until it is, a new covering
+link to Tau Ceti is not accepted as a supplier.
 
 **C2. Pin difference (closed on 21 December 2026).** ModernMath pinned Tau Ceti
 `860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1`. TauCetiRoadmap `a47988c` builds against Tau Ceti

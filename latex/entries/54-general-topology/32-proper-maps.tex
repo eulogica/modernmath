@@ -14,9 +14,6 @@ continuous maps with compact fibres that are defined on Hausdorff spaces
 spaces are those of Section~\ref{sec:compact-spaces}, and proper actions of topological groups are in
 Section~\ref{sec:properly-discontinuous-actions}.
 
-The statements are formalised in Mathlib, in the files \texttt{Topology/Maps/Proper/Basic.lean} and
-\texttt{Topology/Maps/Proper/UniversallyClosed.lean}, by Anatole Dedecker and Etienne Marion.
-
 \begin{definition}[Proper map]\label{def:proper-map}
 \uses{def:continuous-map, def:open-closed-map, def:product-topology}
 Let $X$ and $Y$ be topological spaces. A map $f\colon X\to Y$ is \emph{proper} if it is continuous
@@ -186,3 +183,8 @@ contains $K$, so it converges to a point $y\in K$ (Theorem~\ref{thm:compact-crit
 Theorem~\ref{thm:proper-map-criteria}, $\mathcal{U}$ converges to a point $x$ with $f(x)=y$, and
 $x\in f^{-1}(K)$. So $f^{-1}(K)$ is compact by Theorem~\ref{thm:compact-criteria}.
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files \texttt{Topology/Maps/Proper/Basic.lean} and
+\texttt{Topology/Maps/Proper/UniversallyClosed.lean}, by Anatole Dedecker and Etienne Marion.
