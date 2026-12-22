@@ -77,7 +77,7 @@ prop:nowhere-dense:
       induced by f, which is the inducing maps of this entry.
       isNowhereDense_iff_forall_notMem_nhds is (4) in terms of points: no point of A is interior to the
       closure of A.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 prop:meagre:
   - decl: [IsMeagre.empty, IsMeagre.mono, IsMeagre.union, isMeagre_iUnion, isMeagre_biUnion, IsNowhereDense.isMeagre, isMeagre_iff_eq_countable_union_isNowhereDense, nonempty_of_not_isMeagre, Topology.IsInducing.isMeagre_image, IsMeagre.image_val, IsMeagre.preimage_of_isOpenMap, IsMeagre.inter]
@@ -89,7 +89,7 @@ prop:meagre:
       this entry, and isMeagre_iff_eq_countable_union_isNowhereDense gives (2)
       with a countable set of nowhere dense sets in place of a sequence.
       IsMeagre.inter is the case of (1) of the intersection with a meagre set.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 prop:comeagre:
   - decl: [mem_residual_iff, isMeagre_iff_countable_union_isNowhereDense, residual_of_dense_open, residual_of_dense_Gδ, countableInterFilter_residual]
@@ -201,7 +201,7 @@ def:cylinder:
       reverse order ([x (n-1), ..., x 0]), and cylinder_eq_res describes the
       cylinder with it.
       res_eq_res says that x|n = y|n if and only if x and y agree below n.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 prop:cylinders:
   - decl: [PiNat.cylinder_zero, PiNat.cylinder_anti, PiNat.mem_cylinder_comm, PiNat.mem_cylinder_iff_eq, PiNat.firstDiff_comm, PiNat.mem_cylinder_iff_le_firstDiff, PiNat.min_firstDiff_le, PiNat.isOpen_cylinder, PiNat.isTopologicalBasis_cylinders]
@@ -256,7 +256,7 @@ thm:retraction:
       The tools of the proof in Mathlib: shortestPrefixDiff x s is the least n such that no element of s
       agrees with x below n, longestPrefix x s is the number before it, and the theorem compares the two for
       points x and y that agree further than that.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 def:countable-product-metric:
   - decl: [PiCountable.dist, PiCountable.dist_eq_tsum, PiCountable.dist_summable, PiCountable.edist]
@@ -276,7 +276,7 @@ prop:countable-product-metric:
       whose uniform structure is by construction the product uniformity
       Pi.uniformSpace, so the metric is compatible with the product topology.
       The last declaration is that structure, for extended pseudo-metrics.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 prop:separating-embedding:
   - decl: [Metric.PiNatEmbed, Metric.PiNatEmbed.embed, Metric.PiNatEmbed.embed_injective, Metric.PiNatEmbed.metricSpace, Metric.PiNatEmbed.isometry_embed, Metric.PiNatEmbed.continuous_toPiNat, Metric.PiNatEmbed.isHomeomorph_toPiNat, Metric.PiNatEmbed.toPiNatHomeo, Metric.PiNatEmbed.TopologicalSpace.MetrizableSpace.of_countable_separating, Metric.PiNatEmbed.toPiNatEquiv]
@@ -289,7 +289,7 @@ prop:separating-embedding:
       homeomorphism onto the copy with this metric, which is item (2). The index
       type is Encodable.
       toPiNatEquiv is the passage from X to the copy as a bijection.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 def:tree:
   - decl: [Descriptive.tree, Descriptive.Tree.mem_of_append, Descriptive.Tree.mem_of_prefix]
@@ -315,7 +315,7 @@ def:tree-operations:
     note: >-
       For a node x of T, take n x is its initial segment of length n as a node of T, and drop n x is the rest
       of x, as a node of the subtree of T at take n x.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 prop:tree-operations:
   - decl: [Descriptive.tree, Descriptive.Tree.tree_eq_bot, Descriptive.Tree.subAt_nil, Descriptive.Tree.subAt_append, Descriptive.Tree.pullSub_nil, Descriptive.Tree.pullSub_append, Descriptive.Tree.subAt_mono, Descriptive.Tree.pullSub_mono, Descriptive.Tree.subAt_pullSub, Descriptive.Tree.pullSub_subAt, Descriptive.Tree.pullSub_adjunction]
@@ -574,7 +574,7 @@ thm:cantor-set-ternary:
       The last four declarations define this sequence of digits: cantorStep maps the third of [0, 1] that
       contains x back to [0, 1], cantorSequence repeats this, cantorToBinary records the thirds that occur,
       and cantorToTernary writes them with the digits 0 and 2.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 thm:cantor-set-homeomorphic:
   - decl: [cantorSetEquivNatToBool, cantorSetHomeomorphNatToBool]

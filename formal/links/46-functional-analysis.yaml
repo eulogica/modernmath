@@ -949,7 +949,7 @@ thm:baire-barrelled:
     note: >-
       The step of the proof that uses the hypothesis: a closed absorbent set in a nonempty Baire space has
       nonempty interior, here for the action of a group with zero, such as a field.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 thm:barrelled-banach-steinhaus:
   - decl: [PolynormableSpace.banach_steinhaus, WithSeminorms.banach_steinhaus]

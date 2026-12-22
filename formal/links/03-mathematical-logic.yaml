@@ -58,7 +58,7 @@ def:standard-borel:
       not covered.
       Equiv.polishSpace_induced carries a Polish topology along a bijection, which is why the two forms of the
       definition are equivalent.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 def:countably-generated:
   - decl: [MeasurableSpace.CountablyGenerated, MeasurableSpace.countableGeneratingSet, MeasurableSpace.SeparatesPoints, MeasurableSpace.CountablySeparated, HasCountableSeparatingOn]
@@ -96,7 +96,7 @@ def:measurable-atom:
     note: >-
       measurableAtom x is the intersection of the measurable sets that contain x. mem_of_mem_measurableAtom
       says that a measurable set containing x contains the atom of x.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 prop:measurable-atoms:
   - decl: [MeasurableSpace.countablyGeneratedAtom, MeasurableSpace.disjoint_countablyGeneratedAtom, MeasurableSpace.iUnion_countablyGeneratedAtom, MeasurableSpace.measurableAtom_eq_countablyGeneratedAtom_natGeneratingSequence, MeasurableSpace.measurableSet_measurableAtom, MeasurableSpace.exists_eq_iUnion_countablyGeneratedAtom]
@@ -106,7 +106,7 @@ prop:measurable-atoms:
       sequence p of propositions in place of z. The next two declarations are (1), the two after them (2), and
       the last one is (3): a measurable set is the union of the sets A(z) for the z that satisfy some
       condition q.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 prop:convergence-set:
   - decl: [MeasureTheory.measurableSet_tendsto_fun, MeasureTheory.measurableSet_exists_tendsto]
@@ -115,7 +115,7 @@ prop:convergence-set:
       Items (1) and (2), for families indexed by a countable type and convergence along a countably generated
       filter. The target is only pseudo-metrizable, completely so for (2), and second countable, and its
       σ-algebra contains the open sets.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 prop:zero-one-measure:
   - decl: [MeasureTheory.IsZeroOneMeasure, MeasureTheory.IsZeroOneMeasure.exists_eq_dirac]
@@ -123,7 +123,7 @@ prop:zero-one-measure:
     note: >-
       IsZeroOneMeasure μ says that every measurable set has measure 0 or 1, and NeZero μ excludes the zero
       measure, so that μ(X) = 1. The uniqueness of the point is not part of the declaration.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 thm:clopen-topology:
   - decl: [MeasurableSet.isClopenable, MeasureTheory.borel_eq_borel_of_le, MeasurableSet.isClopenable']
@@ -172,7 +172,7 @@ prop:monotone-image-borel:
       For a function between linear orders with their order topologies, defined on a Polish one and with
       values in a second countable one. Mathlib removes the countably many points of discontinuity instead of
       proving that the function is Borel.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 thm:borel-schroeder-bernstein:
   - decl: [PolishSpace.borelSchroederBernstein, MeasurableEmbedding.schroederBernstein]
@@ -217,7 +217,7 @@ def:analytic:
     note: >-
       The image of an open subset of a Polish space under a continuous map is analytic. This follows from the
       definition, since an open subspace of a Polish space is Polish.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 prop:analytic-closure:
   - decl: [MeasureTheory.AnalyticSet.iUnion, MeasureTheory.AnalyticSet.iInter, MeasureTheory.AnalyticSet.image_of_continuous, MeasureTheory.AnalyticSet.image_of_continuousOn, MeasureTheory.AnalyticSet.preimage, MeasurableSet.analyticSet]
@@ -266,7 +266,7 @@ thm:borel-surjection:
       The first three declarations are the three sentences of (1), and map_measurableSpace_eq states the last
       of them as an equality of σ-algebras. The last two are (2). The σ-algebra on the image f(X), the range
       of f, is the one of the subtype.
-    checked: 2026-12-23
+    checked: 2026-12-22
 
 thm:perfect-set-analytic:
   - decl: MeasureTheory.AnalyticSet.exists_nat_bool_injection_of_not_countable
