@@ -88,7 +88,8 @@ def main : MetaM Unit := do
     match env.find? n with
     | none => missing := missing.push n.toString
     | some c =>
-      let sig ← PrettyPrinter.ppSignature n
+      -- Each declaration has its own limit of heartbeats: together they exceed one.
+      let sig ← withCurrHeartbeats <| PrettyPrinter.ppSignature n
       let axioms ← collectAxioms n
       let linked ← reach env cache targets n
       let direct := (refs env c).foldl (fun (acc : Array Name) m =>
