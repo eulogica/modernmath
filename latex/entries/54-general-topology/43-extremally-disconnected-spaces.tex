@@ -1,0 +1,223 @@
+\section{Extremally disconnected spaces}\label{sec:extremally-disconnected-spaces}
+
+A topological space is extremally disconnected if the closure of every open set is open
+(Definition~\ref{def:extremally-disconnected}). Gleason proved that the extremally disconnected compact Hausdorff spaces are the
+projective objects among the compact Hausdorff spaces: the spaces from which every continuous map lifts along every continuous
+surjection (Theorem~\ref{thm:gleason-projective}). The Stone--Čech compactifications of discrete spaces are examples, and every
+compact Hausdorff space is a continuous image of one of them (Proposition~\ref{prop:projective-compact-spaces} and
+Corollary~\ref{cor:stone-cech-extremally-disconnected}).
+
+No separation axiom is included in the definition, as in \cite[Problem~15G]{Willard1970}. In \cite{Gleason1958}, where every
+space is a Hausdorff space, in \cite[Section~6.2]{Engelking1989} and in \cite[Chapter~I, \S11, Exercise~21]{Bourbaki1989} an
+extremally disconnected space is moreover a Hausdorff space. The proof of Gleason's theorem follows \cite[Section~2]{Gleason1958}.
+
+The statements are formalised in Mathlib, in the files \texttt{Topology/ExtremallyDisconnected.lean} and
+\texttt{Topology/Category/CompHaus/Projective.lean}, by Johan Commelin, and
+\texttt{Topology/Category/Stonean/Adjunctions.lean}, by Dagur Asgeirsson.
+
+\begin{definition}[Extremally disconnected space]\label{def:extremally-disconnected}
+\uses{def:topological-space, def:interior-closure}
+A topological space $X$ is \emph{extremally disconnected} if the closure of every open subset of $X$ is open
+\cite[Definition~1.1]{Gleason1958}, \cite[Problem~15G]{Willard1970}.
+\end{definition}
+
+\begin{proposition}[Disjoint open sets]\label{prop:extremally-disconnected-criteria}
+\uses{def:extremally-disconnected, def:interior-closure}
+Let $X$ be a topological space. The following are equivalent:
+\begin{enumerate}
+\item[(a)] $X$ is extremally disconnected;
+\item[(b)] every two disjoint open subsets of $X$ have disjoint closures;
+\item[(c)] the interior of every closed subset of $X$ is closed.
+\end{enumerate}
+The equivalence of (a) and (b) is \cite[Problem~15G.1]{Willard1970}, and for Hausdorff spaces
+\cite[Theorem~6.2.26]{Engelking1989}; that (a) implies (b) is also \cite[Lemma~2.2]{Gleason1958}.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:closure}
+Let (a) hold, and let $U$ and $V$ be disjoint open sets. Since $V$ is open, $\overline{U}\cap V=\emptyset$. Since $\overline{U}$ is
+open, $\overline{U}\cap\overline{V}=\emptyset$. Conversely, let (b) hold and let $U$ be open. The open sets $U$ and
+$X\setminus\overline{U}$ are disjoint, so $\overline{U}$ does not meet the closure of $X\setminus\overline{U}$, whose complement is
+the interior of $\overline{U}$ (Proposition~\ref{prop:closure}). So $\overline{U}$ is contained in its interior, and it is open.
+Finally, (a) and (c) are equivalent, because the complement of the closure of an open set $U$ is the interior of the closed set
+$X\setminus U$ (Proposition~\ref{prop:closure}).
+\end{proof}
+
+\begin{proposition}[Properties of extremally disconnected spaces]\label{prop:extremally-disconnected-spaces}
+\uses{def:extremally-disconnected, def:homeomorphism, def:subspace, def:dense, def:sum-topology, def:finer-topology, def:hausdorff-space, def:regular-space, def:zero-dimensional-space, def:filter-convergence, def:compact-space}
+\begin{enumerate}
+\item Discrete spaces are extremally disconnected, and a space that is homeomorphic to an extremally disconnected space is
+  extremally disconnected.
+\item Open subspaces and dense subspaces of extremally disconnected spaces are extremally disconnected
+  \cite[Problem~15G.2]{Willard1970}.
+\item The sum of a family $(X_i)_{i\in I}$ of topological spaces is extremally disconnected if and only if every $X_i$ is
+  extremally disconnected \cite[Theorem~6.2.30]{Engelking1989}.
+\item Let $X$ be an extremally disconnected Hausdorff space. For all $x\neq y$ in $X$ there is a clopen set that contains $x$ and
+  does not contain $y$. Every convergent sequence in $X$ is eventually constant \cite[Theorem~1.3]{Gleason1958}.
+\item Every extremally disconnected regular space is zero-dimensional \cite[Theorem~6.2.25]{Engelking1989}. In particular this
+  holds for compact Hausdorff spaces.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:discrete-indiscrete, prop:homeomorphisms, prop:subspace-closure, prop:closure, prop:sum-topology, prop:extremally-disconnected-criteria, thm:regular-criteria, thm:hausdorff-criteria, prop:closure-filters, thm:compact-normal, prop:hausdorff-hierarchy, prop:subspaces}
+(1) Every subset of a discrete space is open, and a homeomorphism maps open sets to open sets and closures to closures
+(Proposition~\ref{prop:homeomorphisms}).
+
+(2) Let $X$ be extremally disconnected, let $A\subseteq X$ be open or dense, and let $U=V\cap A$ with $V$ open in $X$. The closure of
+$U$ in $A$ is $\overline{U}\cap A$ (Proposition~\ref{prop:subspace-closure}). If $A$ is open, $U$ is open in $X$. If $A$ is dense, then
+$V=V\cap\overline{A}\subseteq\overline{V\cap A}$ (Proposition~\ref{prop:closure}), so $\overline{U}=\overline{V}$. In both cases
+$\overline{U}$ is open in $X$, so $\overline{U}\cap A$ is open in $A$.
+
+(3) If the sum is extremally disconnected, so is every $X_i$, which is homeomorphic to an open subspace of the sum
+(Proposition~\ref{prop:sum-topology}). Conversely, let every $X_i$ be extremally disconnected and let $U$ be an open subset of the
+sum. A subset of the sum is open, or closed, if and only if its inverse images in all the $X_i$ are. So the inverse image of
+$\overline{U}$ in $X_i$ is the closure of the inverse image of $U$, and it is open. So $\overline{U}$ is open.
+
+(4) Let $U$ and $V$ be disjoint open sets with $x\in U$ and $y\in V$. The set $\overline{U}$ is clopen, it contains $x$, and it does not
+contain $y$. Now let $(x_n)$ be a sequence with limit $p$, and suppose that it is not eventually constant. Then $x_n\neq p$ for
+infinitely many $n$. We construct pairwise disjoint open sets $U_1,U_2,\dots$ with $p\notin\overline{U_k}$ and indices
+$n(1)<n(2)<\cdots$ with $x_{n(k)}\in U_k$. Let $U_1,\dots,U_k$ and $n(1),\dots,n(k)$ be constructed. The open set
+$O=X\setminus(\overline{U_1}\cup\dots\cup\overline{U_k})$ contains $p$, so there is an index $n(k+1)$, greater than $n(k)$ if $k\geq1$,
+with $x_{n(k+1)}\in O$ and $x_{n(k+1)}\neq p$. There are disjoint open sets $W\ni x_{n(k+1)}$ and $W'\ni p$. Let $U_{k+1}=W\cap O$; then
+$p\notin\overline{U_{k+1}}$. The union of the $U_k$ with $k$ even and the union of the
+$U_k$ with $k$ odd are open and disjoint. Each of them contains $x_{n(k)}$ for infinitely many $k$, so $p$ belongs to both closures. This contradicts
+Proposition~\ref{prop:extremally-disconnected-criteria}.
+
+(5) Let $U$ be an open set and $x\in U$. There is an open set $V$ with $x\in V\subseteq\overline{V}\subseteq U$
+(Theorem~\ref{thm:regular-criteria}), and $\overline{V}$ is clopen. A compact Hausdorff space is normal
+(Theorem~\ref{thm:compact-normal}) and its points are closed, so it is regular.
+\end{proof}
+
+\begin{example}[The one-point compactification of the natural numbers]\label{ex:zero-dimensional-not-extremally}
+\uses{def:extremally-disconnected, def:zero-dimensional-space, def:one-point-compactification, thm:one-point-compactification, prop:extremally-disconnected-spaces, prop:small-completely-regular, prop:one-point-separation, prop:one-point-maps, prop:locally-compact-r1, thm:compact-normal, prop:regular-hierarchy, prop:completely-regular, cor:normal-completely-regular}
+A compact Hausdorff zero-dimensional space need not be extremally disconnected. The one-point compactification $\mathbb{N}^{+}$ of the
+discrete space $\mathbb{N}$ is a compact Hausdorff space (Theorem~\ref{thm:one-point-compactification} and
+Proposition~\ref{prop:one-point-separation}). It is completely regular (Theorem~\ref{thm:compact-normal} and
+Corollary~\ref{cor:normal-completely-regular}) and countable, so it is zero-dimensional
+(Proposition~\ref{prop:small-completely-regular}). By Proposition~\ref{prop:one-point-maps}, applied to the identity of
+$\mathbb{N}^{+}$, the sequence $0,1,2,\dots$ converges to $\infty$, and it is not eventually constant. So $\mathbb{N}^{+}$ is not
+extremally disconnected (Proposition~\ref{prop:extremally-disconnected-spaces}).
+\end{example}
+
+\begin{definition}[Irreducible surjection]\label{def:irreducible-surjection}
+\uses{def:continuous-map, def:topological-space}
+Let $E$ and $A$ be topological spaces. A continuous surjective map $f\colon E\to A$ is \emph{irreducible} if $f(E_0)\neq A$ for
+every closed subset $E_0\neq E$ of $E$ \cite[Exercise~3.1.C]{Engelking1989}.
+\end{definition}
+
+\begin{lemma}[Restriction to an irreducible surjection]\label{lem:irreducible-restriction}
+\uses{def:irreducible-surjection, def:compact-space, def:t0-t1-spaces, def:subspace, def:continuous-map}
+Let $D$ be a compact space, $A$ a $T_1$ space and $f\colon D\to A$ a continuous surjective map. There is a compact set
+$E\subseteq D$ such that the restriction $f|_E\colon E\to A$ is an irreducible surjection. For compact Hausdorff spaces this is
+\cite[Lemma~2.4]{Gleason1958} and \cite[Problem~17P.1]{Willard1970}.
+\end{lemma}
+
+\begin{proof}
+\uses{thm:zorn-lemma, prop:compact-intersections, prop:compact-sets, prop:subspaces, prop:subspace-maps, thm:continuity-criteria, prop:open-closed-sets, def:chain-partial-order}
+Let $\mathcal{F}$ be the set of the closed sets $F\subseteq D$ with $f(F)=A$. It contains $D$. Let $\mathcal{C}$ be a nonempty chain in
+$\mathcal{F}$ with respect to inclusion, and let $a\in A$. The sets $C\cap f^{-1}(\{a\})$ with $C\in\mathcal{C}$ are nonempty and
+closed, hence compact, and of any two of them one contains the other. So their intersection is not empty
+(Proposition~\ref{prop:compact-intersections}), and $a\in f(\bigcap\mathcal{C})$. Hence $\bigcap\mathcal{C}\in\mathcal{F}$. By
+Theorem~\ref{thm:zorn-lemma} the set $\mathcal{F}$ has a minimal element $E$. It is closed in $D$, so it is compact. If $E_0\neq E$ is a
+closed subset of the subspace $E$, it is closed in $D$, and $f(E_0)\neq A$, because $E$ is minimal.
+\end{proof}
+
+\begin{lemma}[Images of open sets under irreducible surjections]\label{lem:irreducible-open-image}
+\uses{def:irreducible-surjection, def:interior-closure}
+Let $E$ and $A$ be topological spaces, $f\colon E\to A$ an irreducible surjection and $G\subseteq E$ an open set. Then
+$f(G)\subseteq\overline{A\setminus f(E\setminus G)}$. For Hausdorff spaces this is \cite[Lemma~2.1]{Gleason1958}.
+\end{lemma}
+
+\begin{proof}
+\uses{prop:closure}
+Let $x\in G$ and let $N$ be an open set that contains $f(x)$. The set $G'=G\cap f^{-1}(N)$ is open, and it is not empty, because it
+contains $x$. So $E\setminus G'$ is a closed set different from $E$, and there is a point $a\in A\setminus f(E\setminus G')$. Since $f$ is
+surjective, $a=f(z)$ for some $z\in E$, and $z\in G'$. So $a\in N$. Moreover $a\notin f(E\setminus G)$, because
+$E\setminus G\subseteq E\setminus G'$. So $N$ meets $A\setminus f(E\setminus G)$, and $f(x)$ belongs to the closure of this set
+(Proposition~\ref{prop:closure}).
+\end{proof}
+
+\begin{lemma}[Irreducible surjections onto extremally disconnected spaces]\label{lem:irreducible-homeomorphism}
+\uses{def:irreducible-surjection, def:extremally-disconnected, def:compact-space, def:hausdorff-space, def:homeomorphism}
+Let $E$ be a compact Hausdorff space, $A$ an extremally disconnected Hausdorff space and $f\colon E\to A$ an irreducible surjection.
+Then $f$ is a homeomorphism \cite[Lemma~2.3]{Gleason1958}, \cite[Problem~17P.2]{Willard1970}.
+\end{lemma}
+
+\begin{proof}
+\uses{lem:irreducible-open-image, prop:extremally-disconnected-criteria, thm:compact-to-hausdorff}
+Let $x_1\neq x_2$ in $E$, and let $G_1\ni x_1$ and $G_2\ni x_2$ be disjoint open sets. The map $f$ is closed
+(Theorem~\ref{thm:compact-to-hausdorff}), so the sets $O_i=A\setminus f(E\setminus G_i)$ are open. They are disjoint: if
+$f(z)\in O_1\cap O_2$, then $z\in G_1\cap G_2=\emptyset$. So their closures are disjoint
+(Proposition~\ref{prop:extremally-disconnected-criteria}). By Lemma~\ref{lem:irreducible-open-image} the point $f(x_i)$ belongs to
+$\overline{O_i}$, so $f(x_1)\neq f(x_2)$. Hence $f$ is a continuous bijection of a compact space onto a Hausdorff space, and it is a
+homeomorphism (Theorem~\ref{thm:compact-to-hausdorff}).
+\end{proof}
+
+\begin{definition}[Projective compact Hausdorff space]\label{def:projective-compact-space}
+\uses{def:compact-space, def:hausdorff-space, def:continuous-map}
+A compact Hausdorff space $P$ is \emph{projective} if for all compact Hausdorff spaces $Y$ and $Z$, every continuous map
+$f\colon P\to Z$ and every continuous surjective map $g\colon Y\to Z$ there is a continuous map $h\colon P\to Y$ with $g\circ h=f$
+\cite[Problem~17Q]{Willard1970}, \cite[p.~482]{Gleason1958}.
+\end{definition}
+
+\begin{proposition}[Examples of projective compact Hausdorff spaces]\label{prop:projective-compact-spaces}
+\uses{def:projective-compact-space, def:stone-cech-compactification, def:ultrafilter-space, def:compact-space, def:hausdorff-space, def:finer-topology, def:continuous-map, def:homeomorphism}
+\begin{enumerate}
+\item For every discrete space $X$ the space $\beta X$, which is homeomorphic to the ultrafilter space $\operatorname{Ult}(X)$, is
+  projective.
+\item Every compact Hausdorff space is the image of a projective compact Hausdorff space under a continuous map
+  \cite[Corollary~3.3]{Gleason1958}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:stone-cech-discrete, thm:stone-cech-universal, prop:closed-conditions-dense, prop:discrete-indiscrete, def:projective-compact-space}
+(1) The homeomorphism is that of Proposition~\ref{prop:stone-cech-discrete}. Let $f\colon\beta X\to Z$ and $g\colon Y\to Z$ be as in
+Definition~\ref{def:projective-compact-space}. For every $x\in X$ choose a point $s(x)\in Y$ with $g(s(x))=f(i_X(x))$. The map
+$s\colon X\to Y$ is continuous, because $X$ is discrete, so there is a continuous map $h\colon\beta X\to Y$ with $h\circ i_X=s$
+(Theorem~\ref{thm:stone-cech-universal}). The continuous maps $g\circ h$ and $f$ agree on the dense set $i_X(X)$, so they are equal
+(Proposition~\ref{prop:closed-conditions-dense}).
+
+(2) Let $Y$ be a compact Hausdorff space and $X$ the set $Y$ with the discrete topology. The identity $X\to Y$ is continuous, so it
+extends to a continuous map $\beta X\to Y$, which is surjective, and $\beta X$ is projective by (1).
+\end{proof}
+
+\begin{theorem}[Gleason's theorem]\label{thm:gleason-projective}
+\uses{def:projective-compact-space, def:extremally-disconnected, def:compact-space, def:hausdorff-space}
+A compact Hausdorff space is projective if and only if it is extremally disconnected
+\cite[Theorem~2.5]{Gleason1958}.
+\end{theorem}
+
+\begin{proof}
+\uses{lem:irreducible-restriction, lem:irreducible-homeomorphism, prop:coincidence-set, thm:tychonoff, prop:compact-sets, prop:hausdorff-permanence, prop:hausdorff-hierarchy, prop:sum-topology, thm:continuity-criteria, prop:subspace-maps, prop:open-closed-sets, prop:closure, prop:product-topology, thm:compact-sets-hausdorff, def:projective-compact-space}
+Let $P$ be a projective compact Hausdorff space and $U\subseteq P$ an open set. The set
+$Y=\bigl((P\setminus U)\times\{0\}\bigr)\cup\bigl(\overline{U}\times\{1\}\bigr)$ is a closed subset of the product of $P$ and the
+discrete space $\{0,1\}$. So $Y$ is a compact Hausdorff space, and the projection $g\colon Y\to P$ is continuous and surjective. Hence
+there is a continuous map $h\colon P\to Y$ with $g\circ h=\mathrm{id}_P$. The set $Y_1=\overline{U}\times\{1\}$ is clopen in $Y$, so
+$h^{-1}(Y_1)$ is clopen in $P$. It contains $U$, because for $x\in U$ the only point of $Y$ over $x$ is $(x,1)$. So it contains
+$\overline{U}$. If $h(x)\in Y_1$, then $x=g(h(x))\in\overline{U}$. Hence $\overline{U}=h^{-1}(Y_1)$ is open.
+
+Conversely, let $A$ be an extremally disconnected compact Hausdorff space, and let $f\colon A\to Z$ and $g\colon Y\to Z$ be as in
+Definition~\ref{def:projective-compact-space}. The set $D=\{(a,y)\in A\times Y:f(a)=g(y)\}$ is closed in $A\times Y$, because $Z$ is a
+Hausdorff space (Proposition~\ref{prop:coincidence-set}), so $D$ is a compact Hausdorff space. The projection $p\colon D\to A$ is
+surjective, because $g$ is. By Lemma~\ref{lem:irreducible-restriction} there is a compact set $E\subseteq D$ such that $p|_E$ is an
+irreducible surjection onto $A$, and by Lemma~\ref{lem:irreducible-homeomorphism} the map $p|_E$ is a homeomorphism. For $a\in A$ let
+$h(a)$ be the second component of the point $(p|_E)^{-1}(a)=(a,h(a))$. The map $h\colon A\to Y$ is continuous, and $g(h(a))=f(a)$, because
+$(a,h(a))\in D$.
+\end{proof}
+
+\begin{corollary}[Stone--Čech compactifications of discrete spaces]\label{cor:stone-cech-extremally-disconnected}
+\uses{def:stone-cech-compactification, def:ultrafilter-space, def:extremally-disconnected, def:compact-space, def:hausdorff-space, def:continuous-map, def:homeomorphism}
+For every discrete space $X$ the space $\beta X$, which is homeomorphic to the ultrafilter space $\operatorname{Ult}(X)$, is
+extremally disconnected \cite[Corollary~6.2.28]{Engelking1989}. Every compact Hausdorff space is the image of an extremally disconnected
+compact Hausdorff space under a continuous map \cite[Theorem~3.2]{Gleason1958}.
+\end{corollary}
+
+\begin{proof}
+\uses{prop:projective-compact-spaces, thm:gleason-projective}
+This follows from Proposition~\ref{prop:projective-compact-spaces} and Theorem~\ref{thm:gleason-projective}.
+\end{proof}
+
+Gleason shows moreover that the extremally disconnected space and the map onto a given compact Hausdorff space can be chosen so that the
+map is irreducible, and that the pair is then unique up to homeomorphism \cite[Theorem~3.2]{Gleason1958}.

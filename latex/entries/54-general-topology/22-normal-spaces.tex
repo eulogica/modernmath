@@ -1,0 +1,263 @@
+\section{Normal spaces}\label{sec:normal-spaces}
+
+A space is normal if any two disjoint closed sets are separated by neighbourhoods
+(Definition~\ref{def:normal-space}). This property does not pass to subspaces in general,
+and the spaces all of whose subspaces are normal are the completely normal spaces
+(Theorem~\ref{thm:completely-normal}). Regular Lindelöf spaces are normal
+(Theorem~\ref{thm:regular-lindelof-normal}), and the perfectly normal spaces, those normal
+spaces in which every closed set is a $G_\delta$ set, are completely normal
+(Proposition~\ref{prop:perfectly-normal}). By Jones' lemma, a closed discrete subspace of a
+normal space is small compared with the dense sets (Theorem~\ref{thm:jones-lemma}).
+
+As in \cite{Willard1970} and \cite{Kelley1975}, normal spaces need not be $T_1$ spaces; in
+\cite{Engelking1989} they are. Separation by neighbourhoods is defined in
+Definition~\ref{def:separated-by-neighbourhoods}, and $G_\delta$ sets in
+Definition~\ref{def:gdelta}.
+
+The statements are formalised in Mathlib, in the files
+\texttt{Topology/Separation/SeparatedNhds.lean},
+\texttt{Topology/Separation/Regular.lean} and \texttt{Topology/Separation/GDelta.lean}, by
+Johannes Hölzl and Mario Carneiro, and \texttt{Topology/Separation/NotNormal.lean}, by Yury
+Kudryashov and Tian Chen.
+
+\begin{definition}[Normal and $T_4$ spaces]\label{def:normal-space}
+\uses{def:separated-by-neighbourhoods, def:t0-t1-spaces}
+A topological space $X$ is \emph{normal} if every two disjoint closed subsets of $X$ are
+separated by neighbourhoods. A \emph{$T_4$ space} is a normal $T_1$ space
+\cite[Definition~15.1]{Willard1970}, \cite[Chapter~4, p.~112]{Kelley1975}.
+\end{definition}
+
+\begin{proposition}[Neighbourhoods of closed sets in normal spaces]\label{prop:normal-criteria}
+\uses{def:normal-space, def:neighbourhood, def:interior-closure}
+Let $X$ be a topological space.
+\begin{enumerate}
+\item The space $X$ is normal if and only if, for all closed sets $A,B\subseteq X$, every
+  neighbourhood of $A\cap B$ contains $U\cap V$ for some neighbourhood $U$ of $A$ and some
+  neighbourhood $V$ of $B$.
+\item Let $X$ be normal, $F\subseteq X$ closed and $U$ an open set that contains $F$. Then
+  there is an open set $V$ with $F\subseteq V\subseteq\overline{V}\subseteq U$
+  \cite[Section~1.5]{Engelking1989}. So the closed neighbourhoods of $F$ form a
+  fundamental system of neighbourhoods of $F$ \cite[Chapter~4, p.~112]{Kelley1975}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:neighbourhoods, prop:closure, prop:open-closed-sets}
+(1) Let $X$ be normal, $A$ and $B$ closed and $W$ an open set that contains $A\cap B$. The
+closed sets $A\setminus W$ and $B\setminus W$ are disjoint, so they are contained in
+disjoint open sets $U'$ and $V'$. Then $U=U'\cup W$ and $V=V'\cup W$ are neighbourhoods of
+$A$ and $B$ with $U\cap V=(U'\cap V')\cup W=W$. Conversely, if the condition holds and $A$
+and $B$ are disjoint closed sets, then $\emptyset$ is a neighbourhood of
+$A\cap B=\emptyset$, so $A$ and $B$ have disjoint neighbourhoods.
+
+(2) The closed sets $F$ and $X\setminus U$ are contained in disjoint open sets $V$ and $W$.
+Then $\overline{V}\subseteq X\setminus W\subseteq U$, since $X\setminus W$ is closed.
+\end{proof}
+
+The condition in (2) characterises normal spaces: if $A$ and $B$ are disjoint closed sets
+and $V$ is an open set with $A\subseteq V\subseteq\overline{V}\subseteq X\setminus B$, then
+$V$ and $X\setminus\overline{V}$ are disjoint open sets that contain $A$ and $B$.
+
+\begin{proposition}[Closed subspaces of normal spaces]\label{prop:normal-permanence}
+\uses{def:normal-space, def:open-closed-embedding, def:regular-space, def:subspace}
+\begin{enumerate}
+\item If there is a closed embedding of a topological space $X$ into a normal space, or
+  into a $T_4$ space, then $X$ is a normal space, or a $T_4$ space. In particular, closed
+  subspaces of normal spaces are normal \cite[Theorem~15.4]{Willard1970}.
+\item Every $T_4$ space is a $T_3$ space.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:separated-by-neighbourhoods, prop:open-closed-embeddings, prop:t0-t1-permanence, thm:t1-criteria}
+(1) Let $f\colon X\to Y$ be a closed embedding, $Y$ normal and $A,B\subseteq X$ closed and
+disjoint. The sets $f(A)$ and $f(B)$ are closed (Proposition~\ref{prop:open-closed-embeddings})
+and disjoint, so they are separated by neighbourhoods, and so are their inverse images $A$
+and $B$ (Proposition~\ref{prop:separated-by-neighbourhoods}). If $Y$ is $T_1$, so is $X$ by
+Proposition~\ref{prop:t0-t1-permanence}. If $X$ is a closed subspace, take the inclusion.
+
+(2) In a $T_1$ space the sets $\{x\}$ are closed, so a normal $T_1$ space is regular; and it
+is a $T_0$ space by Theorem~\ref{thm:t1-criteria}.
+\end{proof}
+
+\begin{lemma}[Separating sequences of open sets]\label{lem:separating-sequences}
+\uses{def:separated-by-neighbourhoods, def:interior-closure}
+Subsets $A$ and $B$ of a topological space $X$ are separated by neighbourhoods if and only
+if there are sequences $(U_n)_{n\in\mathbb{N}}$ and $(V_n)_{n\in\mathbb{N}}$ of open sets
+such that $A\subseteq\bigcup_nU_n$, $B\subseteq\bigcup_nV_n$, and
+$\overline{U_n}\cap B=\emptyset$ and $\overline{V_n}\cap A=\emptyset$ for every $n$.
+\end{lemma}
+
+\begin{proof}
+\uses{prop:separated-by-neighbourhoods, prop:closure, prop:open-closed-sets}
+If $U\supseteq A$ and $V\supseteq B$ are disjoint open sets, the constant sequences $U_n=U$
+and $V_n=V$ have these properties by Proposition~\ref{prop:separated-by-neighbourhoods},
+applied to the sets $U$ and $V$. Conversely, given the two sequences, put
+\[
+U_n'=U_n\setminus\bigcup_{m\leq n}\overline{V_m}\qquad\text{and}\qquad
+V_n'=V_n\setminus\bigcup_{m\leq n}\overline{U_m}.
+\]
+These sets are open, and $A\subseteq\bigcup_nU_n'$ and $B\subseteq\bigcup_nV_n'$, because
+the sets $\overline{V_m}$ do not meet $A$ and the sets $\overline{U_m}$ do not meet $B$. If
+$n\leq m$, then $U_n'\cap V_m'=\emptyset$, since $U_n'\subseteq U_n$ and $V_m'$ does not
+meet $U_n$; if $m\leq n$, the same holds, since $V_m'\subseteq V_m$ and $U_n'$ does not meet
+$V_m$. So $\bigcup_nU_n'$ and $\bigcup_nV_n'$ are disjoint. This is the argument of
+\cite[Lemma~1.5.15]{Engelking1989}.
+\end{proof}
+
+\begin{definition}[Completely normal and $T_5$ spaces]\label{def:completely-normal}
+\uses{def:separated-by-neighbourhoods, def:interior-closure, def:t0-t1-spaces}
+A topological space $X$ is \emph{completely normal} if every two sets $A,B\subseteq X$ with
+$\overline{A}\cap B=\emptyset$ and $A\cap\overline{B}=\emptyset$ are separated by
+neighbourhoods. A \emph{$T_5$ space} is a completely normal $T_1$ space. Willard defines
+completely normal spaces as those whose subspaces are all normal
+\cite[Problem~15B]{Willard1970}, which is equivalent
+(cf. Theorem~\ref{thm:completely-normal}).
+\end{definition}
+
+\begin{theorem}[Completely normal spaces]\label{thm:completely-normal}
+\uses{def:completely-normal, def:normal-space, def:subspace, def:embedding}
+Let $X$ be a topological space.
+\begin{enumerate}
+\item The following are equivalent:
+  \begin{enumerate}
+  \item[(a)] $X$ is completely normal;
+  \item[(b)] every open subspace of $X$ is normal;
+  \item[(c)] every subspace of $X$ is normal.
+  \end{enumerate}
+  For $T_1$ spaces this is \cite[Theorem~2.1.7]{Engelking1989}; see also
+  \cite[Problem~15B.1]{Willard1970}. For Hausdorff spaces the equivalence of (a) and (c) is
+  proved in \cite[Section~18, p.~284]{Urysohn1925}.
+\item If there is an inducing map from $X$ to a completely normal space, then $X$ is
+  completely normal.
+\item The space $X$ is a $T_5$ space if and only if every subspace of $X$ is a $T_4$ space.
+  In particular every $T_5$ space is a $T_4$ space.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:embeddings, prop:separated-by-neighbourhoods, prop:subspace-closure, prop:closure, prop:subspaces, prop:t0-t1-permanence}
+(2) Let $f\colon X\to Y$ be inducing with $Y$ completely normal, and let
+$\overline{A}\cap B=\emptyset$ and $A\cap\overline{B}=\emptyset$ in $X$. Since
+$\overline{A}=f^{-1}(\overline{f(A)})$ by Proposition~\ref{prop:embeddings}, the sets
+$\overline{f(A)}$ and $f(B)$ are disjoint, and so are $f(A)$ and $\overline{f(B)}$. So
+$f(A)$ and $f(B)$ are separated by neighbourhoods, and so are the sets $A$ and $B$, which
+are contained in their inverse images
+(Proposition~\ref{prop:separated-by-neighbourhoods}).
+
+(1) (a) implies (c): subspaces of $X$ are completely normal by (2), and a completely normal
+space is normal, since disjoint closed sets $A$ and $B$ satisfy
+$\overline{A}\cap B=A\cap B=A\cap\overline{B}=\emptyset$. (c) implies (b) trivially. (b)
+implies (a): let $\overline{A}\cap B=\emptyset$ and $A\cap\overline{B}=\emptyset$. The set
+$E=X\setminus(\overline{A}\cap\overline{B})$ is open and contains $A$ and $B$. The sets
+$\overline{A}\cap E$ and $\overline{B}\cap E$ are disjoint and closed in $E$, so they are
+contained in disjoint open subsets of the normal space $E$, which are open in $X$.
+
+(3) If every subspace of $X$ is $T_4$, then $X$ is $T_1$ and completely normal by (1).
+Conversely, subspaces of $T_1$ spaces are $T_1$ (Proposition~\ref{prop:t0-t1-permanence}),
+and (1) applies.
+\end{proof}
+
+\begin{theorem}[Regular Lindelöf spaces]\label{thm:regular-lindelof-normal}
+\uses{def:regular-space, def:normal-space, def:completely-normal, def:lindelof, def:countability-axioms}
+\begin{enumerate}
+\item Every regular Lindelöf space is normal \cite[Chapter~4, Lemma~1]{Kelley1975}.
+\item Every regular second countable space is completely normal. For Hausdorff spaces this
+  combines two theorems: that a regular second countable space is normal is proved in
+  \cite[Section~2]{Tychonoff1926}, and that a normal second countable space is completely
+  normal in \cite[Section~19, p.~285]{Urysohn1925}; see also
+  \cite[Theorem~1.5.16]{Engelking1989}.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:regular-criteria, lem:separating-sequences, prop:lindelof-sets, thm:second-countable-lindelof, prop:regular-permanence, prop:second-countable, thm:completely-normal}
+(1) Let $X$ be a regular Lindelöf space and let $A$ and $B$ be disjoint closed sets. By
+Theorem~\ref{thm:regular-criteria}, every $a\in A$ has an open neighbourhood $U_a$ with
+$\overline{U_a}\cap B=\emptyset$. The closed set $A$ is a Lindelöf set
+(Proposition~\ref{prop:lindelof-sets}), so countably many of the sets $U_a$ cover $A$. In
+the same way $B$ is covered by countably many open sets whose closures do not meet $A$. So
+$A$ and $B$ are separated by neighbourhoods by Lemma~\ref{lem:separating-sequences}.
+
+(2) Subspaces of a regular second countable space are regular
+(Proposition~\ref{prop:regular-permanence}) and second countable
+(Proposition~\ref{prop:second-countable}), so they are Lindelöf spaces by
+Theorem~\ref{thm:second-countable-lindelof} and normal by (1).
+Theorem~\ref{thm:completely-normal} applies.
+\end{proof}
+
+\begin{definition}[Perfectly normal and $T_6$ spaces]\label{def:perfectly-normal}
+\uses{def:normal-space, def:gdelta, def:t0-t1-spaces}
+A topological space $X$ is \emph{perfectly normal} if it is normal and every closed subset
+of $X$ is a $G_\delta$ set \cite[Chapter~4, Problem~K]{Kelley1975}. A \emph{$T_6$ space} is
+a perfectly normal $T_0$ space.
+\end{definition}
+
+\begin{proposition}[Perfectly normal spaces]\label{prop:perfectly-normal}
+\uses{def:perfectly-normal, def:completely-normal, def:embedding, def:subspace, def:t0-t1-spaces}
+\begin{enumerate}
+\item Every perfectly normal space is completely normal and an $R_0$ space. In particular
+  every $T_6$ space is a $T_5$ space. That normal Hausdorff spaces in which every closed
+  set is a $G_\delta$ set are completely normal is proved in
+  \cite[Section~20, p.~286]{Urysohn1925}.
+\item If there is an inducing map from a topological space $X$ to a perfectly normal space,
+  then $X$ is perfectly normal. In particular, subspaces of perfectly normal spaces are
+  perfectly normal, and subspaces of $T_6$ spaces are $T_6$ spaces
+  \cite[Theorem~2.1.6]{Engelking1989}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:normal-criteria, lem:separating-sequences, prop:closure, prop:specialisation-criteria, thm:t1-criteria, thm:completely-normal, prop:initial-topologies, prop:gdelta-operations, prop:t0-t1-permanence}
+(1) Let $X$ be perfectly normal and let $C\subseteq X$ be closed, so $C=\bigcap_nG_n$ with
+$G_n$ open. By Proposition~\ref{prop:normal-criteria} there are open sets $H_n$ with
+$C\subseteq H_n\subseteq\overline{H_n}\subseteq G_n$. The sets $U_n=X\setminus\overline{H_n}$
+are open, their union is $X\setminus C$, since $\bigcap_n\overline{H_n}=C$, and
+$\overline{U_n}\subseteq X\setminus H_n$ does not meet $C$.
+
+Now let $\overline{A}\cap B=\emptyset$ and $A\cap\overline{B}=\emptyset$. Taking
+$C=\overline{B}$ gives open sets $U_n$ that cover $A$ and whose closures do not meet $B$,
+and taking $C=\overline{A}$ gives open sets $V_n$ that cover $B$ and whose closures do not
+meet $A$. So $A$ and $B$ are separated by neighbourhoods by
+Lemma~\ref{lem:separating-sequences}, and $X$ is completely normal.
+
+Let $x\rightsquigarrow y$ in $X$ and let $C$ be a closed set that contains $y$. Then $C$ is
+an intersection of open sets, each of which contains $y$ and hence $x$, so $x\in C$. By
+Proposition~\ref{prop:specialisation-criteria}, $y\rightsquigarrow x$. So $X$ is $R_0$, and
+if $X$ is also $T_0$, it is $T_1$ by Theorem~\ref{thm:t1-criteria}.
+
+(2) Let $f\colon X\to Y$ be inducing and $Y$ perfectly normal. By (1) and
+Theorem~\ref{thm:completely-normal}, $X$ is completely normal, hence normal. A closed set of
+$X$ is $f^{-1}(C)$ for a closed set $C\subseteq Y$, and it is a $G_\delta$ set because $C$
+is. The assertion on $T_6$ spaces follows from Proposition~\ref{prop:t0-t1-permanence}.
+\end{proof}
+
+\begin{theorem}[Jones' lemma]\label{thm:jones-lemma}
+\uses{def:normal-space, def:dense, def:separable, def:subspace, prop:discrete-indiscrete, def:cardinality, def:cardinal-operations, def:finer-topology}
+Let $X$ be a normal space, $D\subseteq X$ a dense set and $S\subseteq X$ a closed set that is
+discrete as a subspace.
+\begin{enumerate}
+\item $2^{|S|}\leq2^{|D|}$, and in particular $|S|<2^{|D|}$
+  \cite[Lemma~15.2]{Willard1970}.
+\item If $X$ is separable, then $2^{|S|}\leq2^{\aleph_0}$, and in particular
+  $|S|<2^{\aleph_0}$.
+\end{enumerate}
+Consequently, a separable space that contains a closed discrete subspace of cardinality at
+least $2^{\aleph_0}$ is not normal; for $T_1$ spaces this is
+\cite[Corollary~2.1.10]{Engelking1989}. This goes back to \cite[Theorem~1]{Jones1937}.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:normal-criteria, prop:subspaces, prop:dense, prop:closure, thm:cantor-cardinality, thm:continuum-cardinality, prop:infinite-cardinal-powers, prop:cardinal-operations-laws}
+(1) Every subset of $S$ is closed in $S$, hence in $X$. For $T\subseteq S$ the closed set
+$T$ is contained in the open set $X\setminus(S\setminus T)$, so by
+Proposition~\ref{prop:normal-criteria} there is an open set $U_T\supseteq T$ whose closure
+does not meet $S\setminus T$. The map $T\mapsto U_T\cap D$ from the subsets of $S$ to the
+subsets of $D$ is injective: let $T\neq T'$ be subsets of $S$, and suppose that there is
+$x\in T\setminus T'$, the other case being the same. Since $D$ is dense and $U_T$ is open,
+$\overline{U_T\cap D}=\overline{U_T}$ contains $x$, while $\overline{U_{T'}\cap D}\subseteq
+\overline{U_{T'}}$ does not, as $x\in S\setminus T'$. So $U_T\cap D\neq U_{T'}\cap D$. This
+gives $2^{|S|}\leq2^{|D|}$, and $|S|<2^{|S|}$ by Theorem~\ref{thm:cantor-cardinality}.
+
+(2) Take $D$ countable in (1); then $2^{|D|}\leq2^{\aleph_0}$. The last assertion follows.
+\end{proof}

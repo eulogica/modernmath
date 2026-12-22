@@ -34,13 +34,23 @@ $Y$. The \emph{index} of a Fredholm operator $T$ is the integer
 \operatorname{ind}T=\dim\ker T-\dim(Y/TX)
 \]
 \cite[Definition~5.3.1]{Davidson2025}, \cite[Comments on Chapter~6, item~1]{Brezis2011}.
+For $X=Y$ a complex Banach space, Atkinson studies these operators, with this index, under
+the name ``generalised Fredholm operators'' \cite[Section~3]{Atkinson1951}. According to
+Bourbaki, the notion took shape around 1950 in works of Atkinson, Gohberg, Mikhlin and Yood
+\cite[Historical note, p.~V.525]{Bourbaki2023Spectral}.
+Bourbaki defines a Fredholm operator between locally convex spaces as one that is
+invertible modulo operators of finite rank, which for Banach spaces is the same
+\cite[Chapter~III, Section~3, Definition~1 and Proposition~11]{Bourbaki2023Spectral}, and
+gives the index the opposite sign
+\cite[Chapter~III, Section~3, no.~3, formula~(1)]{Bourbaki2023Spectral}.
 \end{definition}
 
 \begin{proposition}[Ranges and kernels of Fredholm operators]\label{prop:fredholm-closed-range}
 \uses{def:fredholm-operator, def:complemented-subspace}
 Let $X$ and $Y$ be Banach spaces and $T\in B(X,Y)$ a Fredholm operator. Then the range
 of $T$ is closed, and $\ker T$ and the range of $T$ are complemented subspaces of $X$
-and of $Y$ \cite[Proposition~5.3.2 and Lemma~5.2.1]{Davidson2025}.
+and of $Y$ \cite[Proposition~5.3.2 and Lemma~5.2.1]{Davidson2025},
+\cite[Chapter~III, Section~3, Propositions~2 and~11]{Bourbaki2023Spectral}.
 \end{proposition}
 
 \begin{proof}
@@ -86,8 +96,15 @@ class in the quotient of $B(X)$ by the ideal of compact operators is invertible.
 Invertibility here is relative to the quotient identity $[I_X]$, also when the
 quotient is the zero algebra, as it is for finite-dimensional $X$
 \cite[Theorem~5.3.8 and its proof]{Davidson2025},
-\cite[Comments on Chapter~6, item~1(b)]{Brezis2011}. Davidson states the case $X=Y$ in this
-form, and Brezis the implications from (1) to (2) and from (4) to (1).
+\cite[Comments on Chapter~6, item~1(b)]{Brezis2011}, \cite[Theorem~I]{Atkinson1951},
+\cite[Chapter~III, Section~3, Propositions~2 and~11, and Section~5, Corollary~1 of
+Theorem~3 and no.~4]{Bourbaki2023Spectral}.
+Davidson states the case $X=Y$ in this form, and Brezis the implications from (1) to (2)
+and from (4) to (1). Atkinson proves the equivalence of (1) and (2) for $X=Y$ a complex
+Banach space, with (1) in the form: $\ker T$ and the annihilator of $TX$ in $X^*$ are
+finite-dimensional and $TX$ is closed. Bourbaki proves that the four conditions are
+equivalent for Hausdorff locally convex spaces, where (1) also asks that $TX$ be closed and
+that $T$ be open onto $TX$, and gives the form in the quotient algebra for Banach spaces.
 \end{theorem}
 
 \begin{proof}
@@ -125,7 +142,10 @@ Davidson proves the case $X=Y$ by the arguments for (1) implies (2) and for (4) 
 Let $X$ and $Y$ be Banach spaces. The set of Fredholm operators is open in $B(X,Y)$, and
 the index is locally constant on it: every Fredholm operator $T$ has a neighbourhood in
 $B(X,Y)$ consisting of Fredholm operators of index $\operatorname{ind}T$
-\cite[Theorem~5.3.5]{Davidson2025}, \cite[Comments on Chapter~6, item~1(a)]{Brezis2011}.
+\cite[Theorem~5.3.5]{Davidson2025}, \cite[Comments on Chapter~6, item~1(a)]{Brezis2011},
+\cite[Theorem~IV]{Atkinson1951},
+\cite[Chapter~III, Section~4, Theorem~1]{Bourbaki2023Spectral}. Atkinson states this for
+$X=Y$ a complex Banach space.
 \end{theorem}
 
 \begin{proof}
@@ -160,7 +180,9 @@ using $\dim(\ker S\oplus Z)=\dim X/V=\dim N$ \cite[proof of Theorem~5.3.5]{David
 Let $X$ and $Y$ be Banach spaces. The index is constant on each connected component of
 the set of Fredholm operators in $B(X,Y)$. In particular, if $t\mapsto T_t$ is a
 norm-continuous map from $[0,1]$ to $B(X,Y)$ and every $T_t$ is Fredholm, then
-$\operatorname{ind}T_0=\operatorname{ind}T_1$ \cite[Corollary~5.3.6]{Davidson2025}.
+$\operatorname{ind}T_0=\operatorname{ind}T_1$ \cite[Corollary~5.3.6]{Davidson2025},
+\cite[Section~4, after Theorem~IV]{Atkinson1951}. Atkinson states the first assertion for
+$X=Y$ a complex Banach space.
 \end{corollary}
 
 \begin{proof}
@@ -174,7 +196,10 @@ subsets; the image of $[0,1]$ under a continuous map is connected.
 \uses{def:fredholm-operator, def:compact-operator}
 Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$. Then $\lambda I-K$
 is a Fredholm operator of index $0$ \cite[Proposition~5.3.4]{Davidson2025},
-\cite[Comments on Chapter~6, item~1]{Brezis2011}.
+\cite[Comments on Chapter~6, item~1]{Brezis2011},
+\cite[Chapter~III, Section~5, Corollary~2 of Theorem~3]{Bourbaki2023Spectral}. Bourbaki's
+statement is more general: an operator between Hausdorff locally convex spaces is Fredholm
+of index $0$ if and only if it differs from an isomorphism by a compact operator.
 \end{proposition}
 
 \begin{proof}
@@ -194,7 +219,10 @@ decomposition of $X$ into the kernel and the range of a power of $\lambda I-K$
 Let $X$, $Y$ and $Z$ be Banach spaces, and let $T\in B(X,Y)$ and $S\in B(Y,Z)$ be
 Fredholm operators. Then $ST$ is a Fredholm operator and
 $\operatorname{ind}(ST)=\operatorname{ind}S+\operatorname{ind}T$
-\cite[Theorem~5.3.11]{Davidson2025}, \cite[Comments on Chapter~6, item~1(d)]{Brezis2011}.
+\cite[Theorem~5.3.11]{Davidson2025}, \cite[Comments on Chapter~6, item~1(d)]{Brezis2011},
+\cite[Theorem~II]{Atkinson1951},
+\cite[Chapter~III, Section~3, no.~3, formula~(2)]{Bourbaki2023Spectral}. Atkinson states
+this for $X=Y=Z$ a complex Banach space.
 \end{theorem}
 
 \begin{proof}
@@ -223,8 +251,10 @@ Davidson computes the index with complements chosen in the spaces
 \uses{def:fredholm-operator, def:compact-operator}
 Let $X$ and $Y$ be Banach spaces, $T\in B(X,Y)$ a Fredholm operator and $K\in B(X,Y)$
 compact. Then $T+K$ is a Fredholm operator and $\operatorname{ind}(T+K)=\operatorname{ind}T$
-\cite[Corollary~5.3.9]{Davidson2025}, \cite[Comments on Chapter~6, item~1(c)]{Brezis2011}.
-Davidson states this for $X=Y$.
+\cite[Corollary~5.3.9]{Davidson2025}, \cite[Comments on Chapter~6, item~1(c)]{Brezis2011},
+\cite[Theorem~III]{Atkinson1951},
+\cite[Chapter~III, Section~5, Theorem~3]{Bourbaki2023Spectral}. Davidson states this for
+$X=Y$, and Atkinson for $X=Y$ a complex Banach space.
 \end{corollary}
 
 \begin{proof}
@@ -250,9 +280,10 @@ state a result, to the files \texttt{ClosedRange.lean}, \texttt{CompactPerturbat
 the directory \texttt{TauCeti/Analysis/Fredholm} and \texttt{Index.lean} (by the Tau Ceti
 contributors) of the directory \texttt{TauCeti/Topology/Algebra/Module/ContinuousLinearMap}
 of Tau Ceti. The header of Mathlib's
-\texttt{Basic.lean} attributes its treatment to Bourbaki's \emph{Th\'eories spectrales},
-Chapter III, Section 3, no. 2. Mathlib's definition additionally requires closed range,
-complemented kernel and openness onto the range. For real or complex Banach spaces these
+\texttt{Basic.lean} attributes its treatment to Bourbaki's \emph{Th\'eories spectrales}
+\cite[Chapter~III, Section~3, no.~2]{Bourbaki2023Spectral}. Mathlib's definition
+additionally requires closed range, complemented kernel and openness onto the range.
+For real or complex Banach spaces these
 follow from Definition~\ref{def:fredholm-operator}, Proposition~\ref{prop:fredholm-closed-range}
 and the open mapping theorem; Tau Ceti proves that the two definitions agree there, and
 the links to results stated with Mathlib's definition rest on this. For

@@ -393,7 +393,10 @@ version:
 
 The roadmap of a sub-area is named after its MSC2020 title (`SetTheory`, or another name
 with `--name`), and the roadmap of an entry after the entry's file name
-(`07-vaught-transforms` → `VaughtTransforms`). A section takes its heading from the
+(`07-vaught-transforms` → `VaughtTransforms`). Where the title of a sub-area would give it
+the name of one of its entries, the table `NAME` of the tool names it instead, by what
+MSC2020 puts under it: 12Jxx is `TopologicalFieldsAndValuations` and 30Fxx
+`RiemannSurfaceTheory`, beside their entries `TopologicalFields` and `RiemannSurfaces`. A section takes its heading from the
 statement's title, or, when the title only attributes the statement (`Becker–Kechris`,
 `Lemma 5.1 of …`), from its label (`Topological realisation (Becker–Kechris)`): such
 headings are to be read, and improved where the label is terse. For example:
@@ -468,9 +471,10 @@ in the written Needs. Its check date must be valid and not in the future;
 its declarations must all occur in the pinned inventory; every extraction shard must
 agree with the source pin; and no declaration may be private, an axiom, or recorded as
 depending on `sorryAx` or on any axiom beyond `propext`, `Classical.choice` and
-`Quot.sound`. The Tau Ceti inventory records no axioms, so for its declarations no axiom
-audit has been made; the report gives each declaration's recorded location and axioms
-(`null` where none are recorded).
+`Quot.sound`. The axioms must be recorded: a declaration whose inventory has no
+`#print axioms` record (`formal/data/mathlib-lean.json`, `formal/data/tauceti-lean.json`)
+is not accepted, from Tau Ceti as from Mathlib. The report gives each supplier
+declaration's recorded location and axioms.
 Partial and related matches do not discharge targets. Invalid covering links remain
 explicit strict-validation problems, even when another link for the statement is valid.
 The checked date and mathematical match remain reviewed repository metadata: this tool

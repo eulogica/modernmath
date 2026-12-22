@@ -35,7 +35,8 @@ nothing the second time.
     its subjects; one that holds no entry links to its page in the tree (menu()).
   * Under the title of every entry comes a dropdown with its primary and secondary
     MSC2020 codes, its place in the tree of ModernMath, and its dependency graph, with
-    links to its place in the dependency graph of its area and in the atlas
+    links to its place in the dependency graph of its area and in the atlas; the
+    introduction of an area that holds entries has the same, for the area
     (msc/tools/pages.py). The theme shows the path from the root to its subject above
     the title, as the menu has it.
   * The line "% map-of-the-encyclopaedia" in index.md becomes the map, drawn by
@@ -51,7 +52,9 @@ nothing the second time.
     bibliographies as plain text, so maths there would appear as raw TeX. Each
     page title gets its maths in Unicode ("S∞"), and the build reads a copy of
     references.bib with the same change, kept in the temporary folder: the LaTeX
-    version uses references.bib as it is.
+    version uses references.bib as it is. In the copy the name of every journal is
+    also marked so that mystmd shows it as written, not in English title case
+    (journals_as_written()).
 
 It fails (and the build with it) if a MyST statement has no LaTeX twin or the
 proofs of an entry do not follow the LaTeX order.
@@ -126,6 +129,8 @@ ABBR = {"definition": "Def.", "theorem": "Thm.", "proposition": "Prop.", "coroll
 LONGEST = 12  # longer lists end with a link to the tag page
 BIBLIOGRAPHY = re.compile(r"^(\s*)- \.\./references/([\w-]+)\.bib$", re.M)
 PLAIN_BIBLIOGRAPHY = Path(tempfile.gettempdir()) / "modernmath-references"
+JOURNAL = re.compile(r"^(\s*journal(?:title)?\s*=\s*)\{", re.M | re.I)
+NOCASE = '<span class="nocase">{}</span>'  # citeproc leaves the case of this text alone
 
 
 def myst_label(label):
@@ -486,8 +491,26 @@ def plain_titles(paths):
     return changed
 
 
+def journals_as_written(bib):
+    """The .bib text with the name of every journal marked so that mystmd shows it as written.
+
+    mystmd writes its bibliographies in the APA style of citation-js, which puts the name
+    of a journal in English title case: "Journal Für Die Reine Und Angewandte Mathematik",
+    "Bulletin de La Société Mathématique de France". Braces in the .bib file do not stop
+    it (citation-js drops them), and a langid field would give the language of the paper,
+    not of the journal. The .bib files write each name as the journal does, so the copies
+    mark every name as text whose case citeproc must not change."""
+    out, i = [], 0
+    for m in JOURNAL.finditer(bib):
+        name, end = site_map.balanced(bib, m.end() - 1)
+        out += [bib[i:m.end()], NOCASE.format(name), "}"]
+        i = end
+    return "".join(out) + bib[i:]
+
+
 def plain_bibliography():
-    """Point the build at copies of the .bib files with their maths in Unicode."""
+    """Point the build at copies of the .bib files with their maths in Unicode and the
+    names of the journals as written."""
     yml = MYST / "myst.yml"
     text = yml.read_text(encoding="utf-8")
     if not BIBLIOGRAPHY.search(text):
@@ -497,8 +520,9 @@ def plain_bibliography():
     def plain(m):
         name = m.group(2)
         copy = PLAIN_BIBLIOGRAPHY / f"{name}.bib"
-        copy.write_text(site_map.untex((ROOT / "references" / f"{name}.bib").read_text(encoding="utf-8"),
-                                       superscripts=False), encoding="utf-8", newline="\n")
+        bib = (ROOT / "references" / f"{name}.bib").read_text(encoding="utf-8")
+        copy.write_text(journals_as_written(site_map.untex(bib, superscripts=False)),
+                        encoding="utf-8", newline="\n")
         return f"{m.group(1)}- {copy}"
     yml.write_text(BIBLIOGRAPHY.sub(plain, text), encoding="utf-8", newline="\n")
     return True
@@ -507,14 +531,6 @@ def plain_bibliography():
 def subject_url(code):
     """The page of a class of MSC2020 in the tree of ModernMath (msc/tools/pages.py)."""
     return f"{SITE}/msc/{code}/"
-
-
-def subject_title(tree, code):
-    """The title of a subject of MSC2020 in the menu: mystmd shows it as plain text, so its
-    maths is written in Unicode, as in the tooltips of the tree ("General theory of
-    C*-algebras"), and TeX's quotation marks become typographic ones."""
-    title = tree.title(code).replace("``", "“").replace("''", "”")
-    return f"{code} {msc_pages.plain(title)}"
 
 
 def menu(text, tree):
@@ -528,11 +544,11 @@ def menu(text, tree):
     pattern, so that a new entry needs no line there.
 
     tree is msc/tools/pages.py's Tree, whose reading of msc/entries.tsv has checked that
-    every entry has one primary code, in the strand of its sub-area."""
+    every entry has one primary code, in the strand of its sub-area. The menu itself is
+    menu() of msc/tools/pages.py, which the LaTeX site shows too (latex/tools/menu.py)."""
     start, end = text.index("  toc:\n"), text.index("  exclude:\n")
     if "        - title:" in text[start:end]:
         return None
-    starts = dict(layout.strands())
 
     def rel(stem):
         return layout.myst_rel(stem)[len("myst/"):]
@@ -540,47 +556,24 @@ def menu(text, tree):
     def quoted(title):
         return json.dumps(title, ensure_ascii=False)
 
-    # The areas, each with its strands (title, entries in the order of part.tex).
-    areas = []
-    for stem in layout.stems():
-        if stem == layout.FRONT:
-            continue
-        if layout.is_intro(stem):
-            areas.append((stem, []))
-        elif stem in starts:
-            areas[-1][1].append((starts[stem], [stem]))
-        elif areas[-1][1]:
-            areas[-1][1][-1][1].append(stem)
-        else:
-            raise SystemExit(f"{stem} comes before the first strand of {layout.part_of(stem)}/part.tex")
-
     # Pages at the top of the folder other than the front page (the guide) stay where
     # myst.yml puts them, after the front page and before the areas.
     pages = re.findall(r"^    - file: ((?!index\.md$)[^/\n]+\.md)$", text[start:end], re.M)
     rows = ["  toc:", "    - file: index.md"] + [f"    - file: {page}" for page in pages]
-    for intro, strands in areas:
+    for intro, subs in msc_pages.menu(tree):
         rows.append(f"    - file: {rel(intro)}")
-        if not strands:
+        if not subs:
             continue  # an area with no entries yet has no children: an empty list would be null
         rows.append("      children:")
-        for title, stems in strands:
-            sub = title.split()[0]
+        for title, subjects in subs:
             rows += [f"        - title: {quoted(title)}", "          children:"]
-            placed = []
-            for code in tree.children.get(sub, []):
-                if tree.node[code]["rank"] != 3:
-                    continue
-                held = [s for s in stems if tree.entries[s]["primary"] == code]
-                rows.append(f"            - title: {quoted(subject_title(tree, code))}")
+            for code, held in subjects:
+                rows.append(f"            - title: {quoted(msc_pages.class_title(tree, code))}")
                 if held:
                     rows.append("              children:")
                     rows += [f"                - file: {rel(s)}" for s in held]
                 else:
                     rows.append(f"              url: {subject_url(code)}")
-                placed += held
-            lost = [s for s in stems if s not in placed]
-            if lost:
-                raise SystemExit(f"Not under a subject of {sub} in the menu: {', '.join(lost)}")
     return text[:start] + "\n".join(rows) + "\n" + text[end:]
 
 
@@ -592,6 +585,36 @@ def grouped_toc(tree):
         return False
     yml.write_text(text, encoding="utf-8", newline="\n")
     return True
+
+
+def below_banner(lines, title):
+    """The line after the title of an area's introduction, or after the area's banner that
+    main() puts under the title (the {image} blocks with the class mm-area-banner), so that
+    the banner comes first, as a chapter opener."""
+    at = title + 1
+    while True:
+        k = at
+        while k < len(lines) and not lines[k].strip():
+            k += 1
+        if k < len(lines) and lines[k].startswith("```{image}"):
+            end = next((m for m in range(k + 1, len(lines)) if lines[m].startswith("```")), None)
+            if end is not None and any("mm-area-banner" in line for line in lines[k:end]):
+                at = end + 1
+                continue
+        return at
+
+
+def place_info(text, info):
+    """The text of a page with info, its dropdown of MSC2020 codes and dependency graph
+    (msc/tools/pages.py), under its title, and under the banner of an area; None if the page
+    has it."""
+    lines, info = text.split("\n"), info.split("\n")
+    if info[0] in lines:
+        return None
+    title = next(i for i, line in enumerate(lines) if line.startswith("# "))
+    at = below_banner(lines, title)
+    lines[at:at] = ["", *info, ""]
+    return "\n".join(lines)
 
 
 def main():
@@ -674,19 +697,22 @@ def main():
 
     # Each entry is a node of the tree (rank 4): under its title, a dropdown with its codes
     # and its dependency graph. The theme shows the path from the root to its subject above
-    # the title (menu()).
+    # the title (menu()). The introduction of an area has the same dropdown, for the area,
+    # once the area holds an entry: before that it has no graph.
     tree = msc_pages.Tree()
-    placed = 0
-    for path in entries:
-        lines = path.read_text(encoding="utf-8").split("\n")
-        info = msc_pages.entry_info_markdown(tree, layout.stem_of_myst(path)).split("\n")
-        if info[0] in lines:
-            continue
-        title = next(i for i, line in enumerate(lines) if line.startswith("# "))
-        lines[title + 1:title + 1] = ["", *info, ""]
-        path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
-        placed += 1
-    print(f"Put the MSC2020 codes and the dependency graph under the titles of {placed} entries")
+    infos = [(path, msc_pages.entry_info_markdown(tree, layout.stem_of_myst(path))) for path in entries]
+    areas = [(path, msc_pages.area_info_markdown(tree, path.parent.name)) for path in intros
+             if depgraph.area_has_graph(path.parent.name)]
+    placed = []
+    for pages in (infos, areas):
+        placed.append(0)
+        for path, info in pages:
+            text = place_info(path.read_text(encoding="utf-8"), info)
+            if text is not None:
+                path.write_text(text, encoding="utf-8", newline="\n")
+                placed[-1] += 1
+    print(f"Put the MSC2020 codes and the dependency graph under the titles of {placed[0]} entries "
+          f"and {placed[1]} areas")
 
     titles = plain_titles([index] + intros + entries)
     if titles:

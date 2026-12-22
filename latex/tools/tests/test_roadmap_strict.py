@@ -37,7 +37,8 @@ class TinyLibrary(roadmap.Library):
         self.sources = {"mathlib": dict(kind="lean", commit=PIN)}
         self.data = {"mathlib": dict(commit=PIN, declarations={
             "Fixture.proved": dict(file="Mathlib/Fixture.lean", line=1, end=2,
-                                   kind="theorem", exported=True),
+                                   kind="theorem", exported=True,
+                                   axioms=["propext", "Classical.choice", "Quot.sound"]),
         })}
         self.source_data_problems = {}
         self.strands = {"03Exx": ("Set theory", [A]),
@@ -925,6 +926,28 @@ class StricterContracts(unittest.TestCase):
         self.link["checked"] = "2999-01-01"
         self.assertEqual(self.lib.supplied("thm:b"), [])
 
+    def test_a_declaration_without_an_axiom_audit_is_rejected(self):
+        # An inventory that records no axioms (#print axioms) is no evidence that the
+        # declaration rests on the standard ones only (formal/roadmap-audit/OBLIGATIONS.md, C1).
+        self.lib.data["mathlib"]["declarations"]["Fixture.proved"].pop("axioms")
+        self.assertEqual(self.lib.supplied("thm:b"), [])
+        self.assertTrue(any("no axiom audit" in p
+                            for p in roadmap.supplier_problems(self.lib, self.link)))
+
+    def test_tau_ceti_declarations_meet_the_axiom_rule_of_mathlib(self):
+        absent = object()
+        cases = ((absent, False), ([], True), (["propext", "Classical.choice", "Quot.sound"], True),
+                 (["sorryAx"], False), (["propext", "TauCeti.extraAxiom"], False))
+        self.lib.sources["tauceti"] = dict(kind="lean", commit=PIN, mathlib=PIN)
+        for axioms, accepted in cases:
+            with self.subTest(axioms=axioms):
+                info = dict(file="TauCeti/Fixture.lean", line=1, end=2, kind="theorem")
+                if axioms is not absent:
+                    info["axioms"] = axioms
+                self.lib.data["tauceti"] = dict(commit=PIN, declarations={"TauCeti.proved": info})
+                link = self.lib.contract(source="tauceti", decls=["TauCeti.proved"])
+                self.assertEqual(self.lib.supplied("thm:b"), [link] if accepted else [])
+
 
 class ReportAndNames(unittest.TestCase):
     setUpClass = classmethod(PolishTrialAndStatuses.setUpClass.__func__)
@@ -1007,6 +1030,25 @@ class ReportAndNames(unittest.TestCase):
             self.assertEqual(status, 2, output)
             self.assertIn("PolishGroupActions", output)
             self.assertEqual(list(Path(tmp).iterdir()), [])
+
+    def test_no_two_roadmaps_of_an_export_of_everything_share_a_name(self):
+        # Tau Ceti's ids are unique over all its roadmaps (roadmap_ids.py), the sub-areas'
+        # included, so the default names of all sub-areas and entries are distinct.
+        subareas = [roadmap.subarea_name(code, title)
+                    for code, (title, _) in self.lib.strands.items()]
+        names = subareas + list(self.lib.name.values())
+        self.assertEqual(sorted(n for n in set(names) if names.count(n) > 1), [])
+        for name in subareas:
+            self.assertRegex(name, r"\A[A-Za-z][A-Za-z0-9]*\Z")
+        self.assertEqual(sorted(set(roadmap.NAME) - set(self.lib.strands)), [])
+
+    def test_a_sub_area_titled_as_its_entry_exports_under_its_name_in_name(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            status, output = self.run_main(["30Fxx", "--out", tmp])
+            self.assertEqual(status, 0, output)
+            self.assertEqual([p.name for p in Path(tmp).iterdir()], ["RiemannSurfaceTheory"])
+            self.assertTrue((Path(tmp) / "RiemannSurfaceTheory" / "RiemannSurfaces"
+                             / "README.md").is_file())
 
     def test_a_name_taken_in_tau_ceti_is_a_problem(self):
         with tempfile.TemporaryDirectory() as tmp:

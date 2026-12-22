@@ -61,6 +61,164 @@ thm:commutative-gelfand-naimark:
       not part of the declaration.
     checked: 2026-11-29
 
+def:banach-algebra:
+  - decl:
+      - NormedRing
+      - NonUnitalNormedRing
+      - NormedAlgebra
+      - NormedSpace
+      - CompleteSpace
+      - StarRing
+      - StarModule
+    match: definition
+    note: >-
+      Mathlib has no single class of Banach algebras. A unital complex Banach
+      algebra is a NormedRing A with NormedAlgebra ℂ A and CompleteSpace A; a
+      non-unital one is a NonUnitalNormedRing A with NormedSpace ℂ A,
+      IsScalarTower ℂ A A, SMulCommClass ℂ A A and CompleteSpace A. Both ring
+      classes ask for ‖ab‖ ≤ ‖a‖ ‖b‖, and NormedAlgebra only for
+      ‖c • a‖ ≤ ‖c‖ ‖a‖; none asks for ‖1‖ = 1, which is NormOneClass A. A
+      Banach *-algebra adds StarRing A, an additive involution with
+      (ab)* = b*a*, and StarModule ℂ A, which makes it conjugate-linear; as in
+      the definition, the involution need not be continuous.
+    checked: 2026-12-21
+
+def:spectrum:
+  - decl: [spectrum, resolventSet, resolvent, spectralRadius]
+    match: definition
+    note: >-
+      spectrum R a and resolventSet R a are defined for an element a of any
+      algebra over a commutative ring R, here ℂ, with algebraMap ℂ A λ - a for
+      λ1 - a. resolvent a λ is the inverse of λ1 - a where it exists and 0
+      elsewhere. spectralRadius ℂ a takes values in [0, ∞] and is the supremum
+      of |λ| over the quasispectrum, which in a unital algebra is the supremum
+      over the spectrum (spectralRadius_eq_of_unital).
+    checked: 2026-12-21
+
+thm:spectrum-compact:
+  - decl:
+      - spectrum.nonempty
+      - spectrum.isCompact
+      - spectrum.subset_closedBall_norm
+      - spectrum.hasDerivAt_resolvent_const_left
+      - isOpen_resolventSet
+      - Units.oneSub
+    match: general
+    note: >-
+      spectrum.isCompact and spectrum.subset_closedBall_norm hold in every
+      normed algebra with summable geometric series (HasSummableGeomSeries,
+      which every complete normed ring has) over a normed field, proper for
+      compactness; the bound |λ| ≤ ‖a‖ needs no assumption on ‖1‖.
+      spectrum.nonempty assumes that the complex Banach algebra is non-trivial,
+      as the theorem does tacitly: the zero algebra has empty spectrum. The
+      resolvent has a complex derivative at each point of the resolvent set,
+      which is open; for a function of a complex variable with values in a
+      Banach space this is analyticity (DifferentiableOn.analyticOnNhd).
+      Units.oneSub t is 1 - t as a unit, with inverse ∑ tⁿ, when ‖t‖ < 1.
+    checked: 2026-12-21
+
+lem:polynomial-spectral-mapping:
+  - decl: spectrum.map_polynomial_aeval
+    match: same
+    note: >-
+      For a complex Banach algebra (a NormedRing A with NormedAlgebra ℂ A and
+      CompleteSpace A) and a polynomial p with complex coefficients: the
+      spectrum of aeval a p, which is p(a), is the image of the spectrum of a
+      under p.
+    checked: 2026-12-21
+
+prop:spectral-radius:
+  - decl:
+      - spectrum.pow_norm_pow_one_div_tendsto_nhds_spectralRadius
+      - spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius
+    match: same
+    note: >-
+      Gelfand's formula, for a complex Banach algebra: ‖aⁿ‖^(1/n) tends to
+      spectralRadius ℂ a, the limit being taken in [0, ∞]; the second
+      declaration states it with the norm as a non-negative real.
+      spectralRadius is the supremum over the quasispectrum, which in a unital
+      algebra is the supremum over the spectrum.
+    checked: 2026-12-21
+
+thm:simple-abelian:
+  - decl: NormedRing.algEquivComplexOfComplete
+    match: general
+    note: >-
+      The Gelfand–Mazur theorem: a complex Banach algebra, not necessarily
+      commutative, whose units are exactly its non-zero elements is isomorphic
+      to ℂ, as a ℂ-algebra, by algebraMap ℂ A. A simple commutative unital ring
+      is a field, so a simple abelian unital Banach algebra satisfies this
+      hypothesis.
+    checked: 2026-12-21
+
+def:gelfand-transform:
+  - decl: [WeakDual.characterSpace, WeakDual.gelfandTransform]
+    match: definition
+    note: >-
+      characterSpace 𝕜 A is the set of non-zero multiplicative elements of the
+      weak dual, with the weak* topology: its elements are continuous by
+      definition, which for a Banach algebra is no restriction
+      (Theorem~\ref{thm:characters}). gelfandTransform 𝕜 A is defined for a
+      unital algebra only, as the algebra homomorphism into
+      C(characterSpace 𝕜 A, 𝕜) sending a to φ ↦ φ(a).
+    checked: 2026-12-21
+
+thm:characters:
+  - decl:
+      - NonUnitalAlgHom.norm_apply_le_self
+      - AlgHom.norm_toStrongDual_toNonUnitalAlgHom
+      - WeakDual.ker_isMaximal
+      - WeakDual.CharacterSpace.ext_ker
+      - Ideal.toCharacterSpace
+      - Ideal.toCharacterSpace_apply_eq_zero_of_mem
+    match: general
+    note: >-
+      Together these give the theorem. An algebra homomorphism φ from a normed
+      algebra with summable geometric series to its field satisfies
+      |φ(a)| ≤ ‖a‖, so it is continuous (an instance in the same file makes it
+      a continuous linear map); its norm is 1 when ‖1‖ = 1 (NormOneClass A),
+      and at most 1 in general. The kernel of a character is a maximal ideal,
+      and a character is determined by its kernel. In a commutative complex
+      Banach algebra, Ideal.toCharacterSpace I is a character that vanishes on
+      the maximal ideal I, so its kernel is I.
+    checked: 2026-12-21
+
+cor:maximal-ideal-space:
+  - decl:
+      - WeakDual.CharacterSpace.norm_toStrongDual_le_one
+      - WeakDual.CharacterSpace.isClosed
+      - WeakDual.instT2Space
+    match: partial
+    note: >-
+      The unital case. The character space of a unital normed algebra with
+      summable geometric series over a proper field lies in the closed unit
+      ball of the dual and is weak* closed; from these Mathlib proves, by the
+      Banach–Alaoglu theorem, that it is compact, in an instance without a name
+      in Mathlib/Analysis/Normed/Algebra/Basic.lean. It is Hausdorff as a
+      subspace of the weak dual. The local compactness of the character space
+      of a non-unital algebra is not part of these declarations.
+    checked: 2026-12-21
+
+thm:gelfand-transform:
+  - decl:
+      - WeakDual.gelfandTransform
+      - WeakDual.CharacterSpace.ext
+      - WeakDual.CharacterSpace.exists_apply_eq_zero
+      - WeakDual.CharacterSpace.mem_spectrum_iff_exists
+      - spectrum.gelfandTransform_eq
+    match: partial
+    note: >-
+      The unital case, for a commutative complex Banach algebra.
+      gelfandTransform is an algebra homomorphism into
+      C(characterSpace ℂ A, ℂ), which is C_0 since the character space is
+      compact (Corollary~\ref{cor:maximal-ideal-space}), and its image separates
+      the characters, since characters that agree everywhere are equal. A
+      non-unit is sent to zero by some character, so σ(a) is the set of values
+      φ(a), and the Gelfand transform of a has spectrum σ(a). Not part of these
+      declarations: the non-unital case, the bound ‖â‖∞ ≤ ‖a‖ and the equality
+      ‖â‖∞ = r(a).
+    checked: 2026-12-21
+
 def:normed-space:
   - decl: [NormedAddCommGroup, NormedSpace]
     match: definition
