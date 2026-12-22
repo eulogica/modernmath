@@ -173,7 +173,11 @@ class MystPageTest(unittest.TestCase):
         made = head_tags.cites_inside(body)
         self.assertIn('<cite class=""><a href="#cite-A" class="hover-link">A</a></cite>', made)
         self.assertIn('<a target="_blank" href="https://doi.org/1">1</a>', made)
-        self.assertIn('<a href="https://doi.org/2" class="hover-link">B</a>', made)  # not in the list: left alone
+        # A work below "Show all": to the list, where the script CITES opens the rest.
+        self.assertIn('<cite><a href="#references" data-work="https://doi.org/2" class="hover-link">B</a></cite>', made)
+        self.assertEqual(head_tags.cites_inside(made), made)
+        alone = '<cite><a href="https://doi.org/2" class="hover-link">B</a></cite>'
+        self.assertEqual(head_tags.cites_inside(alone), alone)  # a page without references
 
 
 if __name__ == "__main__":
