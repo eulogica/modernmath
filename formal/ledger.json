@@ -4821,6 +4821,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CategoryTheory.GlueData.glued",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GlueData.lean",
+  "kind": "def",
+  "line": 162,
+  "labels": [
+   "def:glued-space"
+  ],
+  "sha256": "d38faf93ef09fea462982d82fb67b520c5a70a54cf02f6c201e39d4c855ef2a2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.GlueData.ι",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/GlueData.lean",
+  "kind": "def",
+  "line": 166,
+  "labels": [
+   "def:glued-space"
+  ],
+  "sha256": "a41daf193607379deaa79f6eba8b60fc2d0d279219bd444c223d13a62f75a755",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CategoryTheory.GrothendieckTopology",
   "source": "mathlib",
   "file": "Mathlib/CategoryTheory/Sites/Grothendieck.lean",
@@ -4830,6 +4856,32 @@
    "def:grothendieck-topology"
   ],
   "sha256": "f7662353b86befc7db3aab5ec03bdfbb92d5d120f3f25066a3e4140c8cd97cda",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.Multicoequalizer.desc",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Multiequalizer.lean",
+  "kind": "abbrev",
+  "line": 1113,
+  "labels": [
+   "prop:maps-on-glued-space"
+  ],
+  "sha256": "3c4f4f9c8f27b00e258b34a452f1b9c99e4debb1cebdeeefa7ebb5de67bb26a2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CategoryTheory.Limits.Multicoequalizer.hom_ext",
+  "source": "mathlib",
+  "file": "Mathlib/CategoryTheory/Limits/Shapes/Multiequalizer.lean",
+  "kind": "theorem",
+  "line": 1124,
+  "labels": [
+   "prop:maps-on-glued-space"
+  ],
+  "sha256": "0b2c6dcf050e2067340c46c63280dc7b98d9e971b35dd6367d58ff858ccdc25a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7025,6 +7077,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Dense.continuous_extend",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "thm:extension-by-continuity"
+  ],
+  "sha256": "62d12cb042dfd3e1b872e700a4e9e685d3c6847afe6418e9092758ad76bc4b86",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Dense.exists_countable_dense_subset",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -7034,6 +7099,32 @@
    "prop:separable-sets"
   ],
   "sha256": "dbdd2100524c7f818e86e015237dc7d5769ac551ecd66fb42e6f8c1be4d8c65d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dense.extend_eq_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "thm:extension-by-continuity"
+  ],
+  "sha256": "bc19ca47f93349f58fa140483db7f9842aedf1fe7123251877005485b30c4bfd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dense.extend_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "thm:extension-by-continuity"
+  ],
+  "sha256": "11ab0a41f2bba08d77db724ab3419ceac80ba0ef06580ae3ff02ac17df708df3",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7073,6 +7164,19 @@
    "prop:dense"
   ],
   "sha256": "dc39a47414501d97823eab056172b7f063d500611c8c62123387b3bd9b6a15bb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dense.isDenseEmbedding_val",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "prop:dense-embeddings"
+  ],
+  "sha256": "f599270415b2849a3861bb598c2896bc1982e8191f8d95c3d69de5b49a8b704f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7138,6 +7242,32 @@
    "prop:continuous-composition"
   ],
   "sha256": "6f422a5e10d166862638800ed6f8e6050b576429de73448c32b1c170a36aba07",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DenseRange.equalizer",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 379,
+  "labels": [
+   "prop:closed-conditions-dense"
+  ],
+  "sha256": "22bd31179f00aa0dd0aab3087e3d0b0089e36374dd19ea432734cf4f709be0f8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DenseRange.piMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NhdsWithin.lean",
+  "kind": "theorem",
+  "line": 438,
+  "labels": [
+   "prop:closed-conditions-dense"
+  ],
+  "sha256": "283c6ec308b3b4108c21f304bf2e96ff932ffa0d27563d7c017f066b904720ff",
   "group": 2,
   "review": "Mathlib"
  },
@@ -9015,6 +9145,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Filter.HasBasis.hasBasis_of_isDenseInducing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 386,
+  "labels": [
+   "prop:dense-inducing-neighbourhoods"
+  ],
+  "sha256": "dec51e261af1b553210884054eb8b98a8f90c264eaed349d1c333ac85fea31d8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Filter.HasBasis.iInter_mul_left_eq_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
@@ -9100,7 +9243,8 @@
   "kind": "def",
   "line": 416,
   "labels": [
-   "def:filter-convergence"
+   "def:filter-convergence",
+   "def:relative-limit"
   ],
   "sha256": "bf9d4bd1b94599296bd929aa3e657cd7ec9d743e66aa1ac620a575d49950b80c",
   "group": 2,
@@ -16589,6 +16733,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.Injective.IsLocallyInjective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "lemma",
+  "line": 125,
+  "labels": [
+   "prop:locally-injective-maps"
+  ],
+  "sha256": "7967f0d7f643aa55040d08b52f95484212e7f236e4780b30982f315d4b380044",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.Injective.isSeparatedMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "lemma",
+  "line": 70,
+  "labels": [
+   "prop:separated-maps"
+  ],
+  "sha256": "994ecc2dea386f8e2e899de34a1122f6f9200a3b47050375ae151e2cfc3be777",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.Injective.wellFounded_map_iff",
   "source": "mathlib",
   "file": "Mathlib/Order/WellFounded.lean",
@@ -17720,6 +17890,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Homeomorph.comp_isStrictMap_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 182,
+  "labels": [
+   "prop:strict-map-composition"
+  ],
+  "sha256": "a2d4b59ca221ae16a7f8dd18e67a1e6131f5d787266d224047bf678e9dc09060",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Homeomorph.image_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homeomorph/Defs.lean",
@@ -17824,6 +18007,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Homeomorph.isLocalHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "prop:local-homeomorphisms"
+  ],
+  "sha256": "c5d7e3b92f893913fe6a9e3c37eaebbac1d0391f184ef2c807bb6265559648b1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Homeomorph.isOpen_image",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homeomorph/Defs.lean",
@@ -17859,6 +18055,19 @@
    "prop:quotient-maps"
   ],
   "sha256": "12f88c8d53d53d2a8ea344e9ab58fb90f6e2f6b79e2cf68f659d6fa5408e86c1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homeomorph.isStrictMap_comp_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 174,
+  "labels": [
+   "prop:strict-map-composition"
+  ],
+  "sha256": "7c2d03306e0e6f4457c395bac373407ad52a49ae7776c009a2f9fca476f9da3d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -17976,6 +18185,19 @@
    "prop:homeomorphisms"
   ],
   "sha256": "ead2c7b82201a15780ce2fa2615ade8f8fb8ea599061851becbc7e9338a7a47e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homeomorph.toOpenPartialHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Defs.lean",
+  "kind": "def",
+  "line": 212,
+  "labels": [
+   "prop:partial-homeomorphism-embeddings"
+  ],
+  "sha256": "9555ea30079658f3e5a0a91674491f86f63d0521089df3aae7ae4989c0454448",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19050,6 +19272,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClosedMap.isStrictMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "prop:strict-map-examples"
+  ],
+  "sha256": "8b54b7bb6a3037c63932a915ed90b6e7a31d743f4ca4a3198dbc75a6dd9e2b90",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosedMap.of_comp_surjective",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Basic.lean",
@@ -19416,6 +19651,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsDenseEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "structure",
+  "line": 270,
+  "labels": [
+   "def:dense-embedding"
+  ],
+  "sha256": "7e3f426538b639d4d5ea0a641c6e954b3b2334c7c0c0c03e2e132d1e4f95bf25",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseEmbedding.id",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "lemma",
+  "line": 326,
+  "labels": [
+   "prop:dense-embeddings"
+  ],
+  "sha256": "0261f9a662af8e6fbfa72d9468aa88100c15ce065a471cd44d020431f0e54a0d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseEmbedding.prodMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "prop:dense-embeddings"
+  ],
+  "sha256": "71aa8970f861a27e12d13b368cf88b7a00c38c2391438f5ce77b4dc933fedbe5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseEmbedding.subtype",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "prop:dense-embeddings"
+  ],
+  "sha256": "bc37a8683c26c65122580fc43d8418557db7b509e2812fa253a1790dec6e0412",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseInducing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "structure",
+  "line": 36,
+  "labels": [
+   "def:dense-embedding"
+  ],
+  "sha256": "2081f19587e9463dcf54a87011a8219dadc1e7820a2b39fd7cdc9127478e0387",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseInducing.closure_image_mem_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:dense-inducing-neighbourhoods"
+  ],
+  "sha256": "ad253d82bbb5843a430c128ac1b41f309c12717915f81e0243fd0571ab0b0082",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseInducing.continuous_extend",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 212,
+  "labels": [
+   "cor:extension-dense-inducing"
+  ],
+  "sha256": "2b66fef83e5d26d5659ae720a4f55fe5a15c575a595310e5084f0eb0c6985702",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseInducing.dense_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "prop:dense-embeddings"
+  ],
+  "sha256": "1e62f17143717f06be6c690e08e42f1ff8692b62950d3953ee7b1463ba00d430",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseInducing.extend",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "def",
+  "line": 138,
+  "labels": [
+   "cor:extension-dense-inducing"
+  ],
+  "sha256": "426e68000b8cb576975c78111becb5c9acb923768c2e9bbdb7b69f8dc2194d43",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsDenseInducing.extend_Z_bilin",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
@@ -19425,6 +19777,98 @@
    "thm:bilinear-extension"
   ],
   "sha256": "2badc81a56f0157921de50dabdebbf264ba0d595d69b9d2dfff1542b86fa59f8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseInducing.extend_eq'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "cor:extension-dense-inducing",
+   "thm:extension-by-continuity"
+  ],
+  "sha256": "0cdaefe864f3641abed89bf58dad83789ff02fe91f6b6e93b9cb737dd1e9d3a8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseInducing.extend_eq_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "cor:extension-dense-inducing"
+  ],
+  "sha256": "2d6fa8c95848864462cae9a3e89a93eeaecea1c4d383e6e4d6ac4f59d2ca0308",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseInducing.extend_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "cor:extension-dense-inducing"
+  ],
+  "sha256": "8386b13d82f764b1582fc4bff171d554514bc48fe3f852163aacf49501f5cb75",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseInducing.mk'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "prop:dense-embeddings"
+  ],
+  "sha256": "be6b5a1d7a15e780cfb968878f947ea8dab489d2fb0b0ff1e088901835e86acc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseInducing.nhds_eq_comap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "prop:dense-embeddings"
+  ],
+  "sha256": "71f41a570947cc714dbe45007916b8ee306546fe5a31dd5cfc6c7764bb1f0c17",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseInducing.prodMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "prop:dense-embeddings"
+  ],
+  "sha256": "1bdc579a0118c1ee929c8a6dfe387f43f382c454a37b292ccb9a0a380c0726e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseInducing.separableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:dense-embeddings"
+  ],
+  "sha256": "c4df3a253588e577e3b92e075446af4a7abe8de84a2f0274fd36de180ce50fb0",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19741,6 +20185,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsHomeomorph.isStrictMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "prop:strict-map-examples"
+  ],
+  "sha256": "9783b32453e235f29b291fbff7e71cc06b28231f7dda490ddaef4cc60c15a2e8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsLUB.isSuccLimit_of_notMem",
   "source": "mathlib",
   "file": "Mathlib/Order/SuccPred/Limit.lean",
@@ -19950,6 +20407,228 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsLocalHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "def",
+  "line": 165,
+  "labels": [
+   "def:local-homeomorphism"
+  ],
+  "sha256": "b2483250af8e1c7154c6217fdb80c9982d01325b65405d1641d005a153647e2b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorph.comap_discreteTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:local-homeomorphism-discrete"
+  ],
+  "sha256": "7960f9b75eb38d63656f16c8c35e37910ef465b25633e6e73f5b71ad9659ca48",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorph.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "prop:local-homeomorphism-composition"
+  ],
+  "sha256": "7b950ac34c695e64f05c46b448bb9cde755b92e4c59d64410d615f681cc138f8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorph.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "prop:local-homeomorphisms"
+  ],
+  "sha256": "9c357e92fdbbd6d3106a3ca41c41b9ad8b4526bb9b9d58b40cfe79700486e84c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorph.discreteTopology_iff_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "prop:local-homeomorphism-discrete"
+  ],
+  "sha256": "3f3aec7e48dd6b9081f5b4b6ed048bc2a106bf1e4146daf064f9fae8475390ff",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorph.discreteTopology_range_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:local-homeomorphism-discrete"
+  ],
+  "sha256": "7accee9bc39835b016bf94973a8fc9830a63655fd55c1ad2e54cc4fe0ba68573",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorph.isLocallyInjective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "lemma",
+  "line": 223,
+  "labels": [
+   "prop:locally-injective-maps"
+  ],
+  "sha256": "95e4baaef5848a03652c41edb22c84ad9a8ba08e1df8d349d6d9155e7a5b82cb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorph.isOpenEmbedding_of_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "prop:local-homeomorphism-composition",
+   "prop:local-homeomorphism-sections"
+  ],
+  "sha256": "5fe3b01ca393f1c3525b98607669a394b198da6313fc1eae857e6af2c79fdc33",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorph.isOpenEmbedding_of_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "prop:local-homeomorphisms"
+  ],
+  "sha256": "565cf6fbbe1c769875ce4c687864729fd81ccb500d206bcfebfd78f577489d63",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorph.isOpenMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "prop:local-homeomorphisms"
+  ],
+  "sha256": "5b12f1c6f52de7e3a365497f287931260bd36298e618a841377509fe1df490d7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorph.isTopologicalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "prop:local-homeomorphism-sections"
+  ],
+  "sha256": "6b1ca0754b0b82dcfe8722ab0f3021f8b6a29c58d961b823e63f409fb7a11397",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorph.map_nhds_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "prop:local-homeomorphisms"
+  ],
+  "sha256": "7abe4285aafd2d9f65d2c12a1e4593276fc7f2f22c697df8dd227afe18b56e53",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorph.mk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "def:local-homeomorphism"
+  ],
+  "sha256": "5e4ce3c7d3656097d6f2f57c9e4e65542219e5bdacdbae7a9638e6888302d60b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorph.of_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 226,
+  "labels": [
+   "prop:local-homeomorphism-composition"
+  ],
+  "sha256": "2c0e93371748fbcb0758f60814a3ffbd23de595af039c592c467481e43aded86",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorph.toHomeomorphOfBijective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "def",
+  "line": 254,
+  "labels": [
+   "prop:local-homeomorphisms"
+  ],
+  "sha256": "a2b0b2ed1cb68f24d7400e229a9b900bdca99a795659f82e89d0bec665cf3e35",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorphOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:local-homeomorphism"
+  ],
+  "sha256": "a7c31a5abcdb67c8e99402c57795083105fd0cae0469a7c5bec6e4b7a32ad7a3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocalHomeomorphOn.of_comp_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:local-homeomorphism-composition"
+  ],
+  "sha256": "6b2455d079a41f9d8d311b84d7f4e34f4a39c96a0754e6738eb1ba40b21ff980",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsLocallyClosed",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -19998,6 +20677,71 @@
    "def:locally-closed"
   ],
   "sha256": "c292d85b502968b709f08bfe666f41584ed224fef11ff14e66d5f3db29d16c6d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyInjective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "def",
+  "line": 123,
+  "labels": [
+   "def:locally-injective-map"
+  ],
+  "sha256": "e5cd46668d480464f89cd77f22d6b880f60a7b7ddebbd3bd6765a2164aeb6203",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyInjective.comp_left",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "prop:locally-injective-maps"
+  ],
+  "sha256": "19571370050cc5f3840d35e4cb0d333e6ca2ab31b65414d47370b7b332ff842a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyInjective.comp_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:locally-injective-maps"
+  ],
+  "sha256": "5bbf753c57ef941d4f3410f0b9ce3efe23192250c478e45904125d63d8147127",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyInjective.isOpen_eqLocus",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:coincidence-of-lifts"
+  ],
+  "sha256": "dfe75687423b54fab82aa635865070b03a2cae1c1ece921708928dc885ddd068",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyInjective_iff_isOpenEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "thm:locally-injective-criteria"
+  ],
+  "sha256": "ba0f44195ff1ac372e4480d245608c0a2c58fe7f41d1447fffc61983a05d9ed0",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20613,6 +21357,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOpenMap.isStrictMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "prop:strict-map-examples"
+  ],
+  "sha256": "8c239c0428d017560815cbec71d9cd025e870ca214585574c200e6c9a6788b63",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsOpenMap.of_comp",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Basic.lean",
@@ -21209,6 +21966,71 @@
    "thm:wedderburn-artin"
   ],
   "sha256": "847791409de8df48cfed2e228c98e958f6ad33b66c53d99f9f989a0de63a38b2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSeparatedMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:separated-map"
+  ],
+  "sha256": "9676f6876b2a5ea27fee59aad168528d78363da414e47fa0fefa1024c0f815cd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSeparatedMap.comp_left",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:separated-maps"
+  ],
+  "sha256": "bc063081fbfa621eb6f1109cc4d5e92ee50ce87109ddde6944d3677d9f62da29",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSeparatedMap.comp_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:separated-maps"
+  ],
+  "sha256": "31a744182837d82f723a487f962cca485dbe29b88586d55e0c1db2354d002f1f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSeparatedMap.isClosed_eqLocus",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:coincidence-of-lifts"
+  ],
+  "sha256": "183acdfee87f9d4ff193266f7a7042a6717940c288c2659c709ef2c351d52c65",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSeparatedMap.pullback",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:separated-maps"
+  ],
+  "sha256": "4693bbe49300de12d4a1f685c3660e55358977a781538e06c1c771aad581591b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -26512,6 +27334,370 @@
   "review": "Mathlib"
  },
  {
+  "decl": "OpenPartialHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Defs.lean",
+  "kind": "structure",
+  "line": 52,
+  "labels": [
+   "def:partial-homeomorphism"
+  ],
+  "sha256": "c216cce1dae2dd9f40dcea119257ac5c8f081f4638e7ba44375ff0a33a5cfad2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.continuousAt_iff_continuousAt_comp_left",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Continuity.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:partial-homeomorphism-neighbourhoods"
+  ],
+  "sha256": "5c37f4ddc9ae21ba6d6ff4083acc450bdce0e16fa0f667733458f400caf98c42",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.continuousAt_iff_continuousAt_comp_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Continuity.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:partial-homeomorphism-neighbourhoods"
+  ],
+  "sha256": "f52fd7ec286566d2d093c41df313505325f8912d3baf401dc92716c78b60be43",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.disjointUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Constructions.lean",
+  "kind": "def",
+  "line": 202,
+  "labels": [
+   "prop:partial-homeomorphism-products"
+  ],
+  "sha256": "dafbc12132048775d1a1b3dda989f144713513eedf655b77dff389797ef0f22e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.homeomorphOfImageSubsetSource",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Basic.lean",
+  "kind": "def",
+  "line": 166,
+  "labels": [
+   "prop:partial-homeomorphism-operations"
+  ],
+  "sha256": "dca76d6199d732fa202b70777106fc6d6ef648109634dc9083a465a4b885d562",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.image_mem_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Continuity.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:partial-homeomorphism-neighbourhoods"
+  ],
+  "sha256": "fc071c33478cbf2b85b626a9e233405c81b14a68ed13c3562af76572b7b271af",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.isOpenEmbedding_restrict",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Basic.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "prop:partial-homeomorphism-embeddings"
+  ],
+  "sha256": "8218df7a799bf5d86d2d208b0626fa537814edbf7abaa241799b554dfc2d55b5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.isOpen_image_iff_of_subset_source",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Basic.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:partial-homeomorphism-neighbourhoods"
+  ],
+  "sha256": "8684a3266534d923d13b192edf70501fc8f3b876d29f38332fe4ecdd3b812268",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.map_nhds_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Continuity.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:partial-homeomorphism-neighbourhoods"
+  ],
+  "sha256": "99393ce78a32453cd41a49ca41bc0f856da5efbd2771e7ca6671161f1cb57251",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.ofContinuousOpenRestrict",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Basic.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "prop:partial-homeomorphism-embeddings"
+  ],
+  "sha256": "28cbef0314d366ee37938a3871e7d7da768af9c215a02aebe86de9dcbe66993b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Constructions.lean",
+  "kind": "def",
+  "line": 147,
+  "labels": [
+   "prop:partial-homeomorphism-products"
+  ],
+  "sha256": "2ba4ed6d2929aa31a765f98fd61b2ccf78ed0266ea431f141d32ddbe59008ba8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.preimage_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/IsImage.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:partial-homeomorphism-neighbourhoods"
+  ],
+  "sha256": "d39eb50832c3c76b394cbd0ae443c093f5fc5a77eccfe1d3222e02faba0acf60",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.preimage_frontier",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/IsImage.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:partial-homeomorphism-neighbourhoods"
+  ],
+  "sha256": "168bb3fd8e6859e33abbb6effd50902e2b3e603804a8cf6e6c21f7630e240743",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.preimage_interior",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/IsImage.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "prop:partial-homeomorphism-neighbourhoods"
+  ],
+  "sha256": "6c99f4a3dbc95dd73be7125106bf9d4ec5c65269b63357139462b09c1e906561",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Constructions.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "prop:partial-homeomorphism-products"
+  ],
+  "sha256": "204989925348fce7edab4bee3dd1b8ebd93d829672165ad2ce8c81ea931e433f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.restr",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/IsImage.lean",
+  "kind": "def",
+  "line": 241,
+  "labels": [
+   "def:partial-homeomorphism"
+  ],
+  "sha256": "9928ff958ea3c6bd1e173c74565af491d826f1de091d71eea5faee17262c77da",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.restr_source'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/IsImage.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "prop:partial-homeomorphism-operations"
+  ],
+  "sha256": "45d86236d6eb4d378bdae7bf4c77f17ff536762f2e1dc715d409a77460f06136",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.restr_trans",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Composition.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:partial-homeomorphism-operations"
+  ],
+  "sha256": "59e4ea611926f4f165d356a1ef8b3d83e95baa8d9f29f0c5a4f064a6b259bb29",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.self_trans_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Composition.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:partial-homeomorphism-operations"
+  ],
+  "sha256": "1b6171555699d435d3ae768c1d46a932928ed7b49f05b134713773a94ed3b6d9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Defs.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "def:partial-homeomorphism"
+  ],
+  "sha256": "534a0ded3c550547d23a2a87c8934695c0f5cd132607b2e9d6f17561178327d3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.symm_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Defs.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:partial-homeomorphism-operations"
+  ],
+  "sha256": "4f11c7a787310e4eaf25a4d52be88c529d8a57d3ba27ba6298ecaeb43cee0a20",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.symm_trans_self",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Composition.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "prop:partial-homeomorphism-operations"
+  ],
+  "sha256": "0299f481be2d6e9e4da27096e8c7afd10056f426d06143c98872eb471a58224c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.toHomeomorphOfSourceEqUnivTargetEqUniv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Basic.lean",
+  "kind": "def",
+  "line": 190,
+  "labels": [
+   "prop:partial-homeomorphism-embeddings"
+  ],
+  "sha256": "40619516d308532ef23bbeff314f871c9d94805753b78b988300032e0f339405",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Composition.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:partial-homeomorphism"
+  ],
+  "sha256": "588a34eecb2119621789d85875e98838382ada250a2a1e320ee13e3fe8d80c4b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.trans_assoc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Composition.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:partial-homeomorphism-operations"
+  ],
+  "sha256": "ae5d3c85b89ab1e5df60e42da5f92d84c0740104a726a6ecb41413a1f8a22b1d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.trans_source",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Composition.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:partial-homeomorphism-operations"
+  ],
+  "sha256": "bb8e8310a57da6d4dfaa046b14d28f943d7657e430730cd313def66e1860c811",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.trans_symm_eq_symm_trans_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Composition.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:partial-homeomorphism-operations"
+  ],
+  "sha256": "a6891c8cca7cfe614998ff32ad7cb9c57d9c08e3dfa2d5b7f07e31cf3475b9aa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OpenPartialHomeomorph.trans_target",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Composition.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:partial-homeomorphism-operations"
+  ],
+  "sha256": "e90a55b3aefb6d3d39c44f4a8f53fb9ea683e880129bdccf07228682d3776b43",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "OpenSubgroup.comap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
@@ -31708,6 +32894,19 @@
    "prop:separable-spaces"
   ],
   "sha256": "4b026e38397125dc8a2d75bcab03359c51e3e84ec1ddfe4c4717b1c5be412eef",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PartialHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/PartialHomeomorph/Defs.lean",
+  "kind": "structure",
+  "line": 52,
+  "labels": [
+   "def:partial-homeomorphism"
+  ],
+  "sha256": "81fe1b6d3a5bf00667083657bbde806cc92de80f82c997cd2d3c417526cbda98",
   "group": 2,
   "review": "Mathlib"
  },
@@ -38321,6 +39520,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "T2Space.isSeparatedMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "lemma",
+  "line": 68,
+  "labels": [
+   "prop:separated-maps"
+  ],
+  "sha256": "3b16fcaf0f0c70e4349aad741d8acdc2088423ba32d2a7af5e0bdc5eeba08920",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "T2Space.of_injective_continuous",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -38557,6 +39769,201 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopCat.GlueData",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "structure",
+  "line": 89,
+  "labels": [
+   "def:gluing-data"
+  ],
+  "sha256": "f42dc8e5e6be8b2ac5067bb0c3325cbf051d734ae6cebc3253bba815585146cb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.GlueData.MkCore",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "structure",
+  "line": 277,
+  "labels": [
+   "def:gluing-data"
+  ],
+  "sha256": "63519fb475ab4f452ad1573c0598af906020b945d00ee93e4790cd20bf9102fa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.GlueData.MkCore.t_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "theorem",
+  "line": 293,
+  "labels": [
+   "lem:gluing-relation"
+  ],
+  "sha256": "12742a9366969572dc92150a67531ea88c4dbba13e24bb99472ec72223dfce85",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.GlueData.fromOpenSubsetsGlue",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "def",
+  "line": 368,
+  "labels": [
+   "prop:gluing-open-cover"
+  ],
+  "sha256": "0e2125948cb659f9a1779e3ac45ff425c01b1a0efb2e13530746923a62927502",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.GlueData.fromOpenSubsetsGlue_isOpenEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "theorem",
+  "line": 406,
+  "labels": [
+   "prop:gluing-open-cover"
+  ],
+  "sha256": "9446a02daaf0ae1d37a8e5c41a43665dffd86057912d46790e5faf33d73e9ca8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.GlueData.image_inter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "thm:gluing"
+  ],
+  "sha256": "6c1814c196a4b5a16b5f5d47e02b34c24c911592c39e265234260473ac1c027e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.GlueData.isOpen_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "thm:gluing"
+  ],
+  "sha256": "282662dec691b1de17847a16f407e5f113606a79854f09a6bb2753690793701e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.GlueData.ofOpenSubsets",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "def",
+  "line": 353,
+  "labels": [
+   "prop:gluing-open-cover"
+  ],
+  "sha256": "4e60e5c31a9e8c2ce4091dc154e6b8fa51753f0715714f3a0c060af8fbfe50eb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.GlueData.openCoverGlueHomeo",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "def",
+  "line": 423,
+  "labels": [
+   "prop:gluing-open-cover"
+  ],
+  "sha256": "426d80b7d5a1c04011c0680743036ca7aac9c942d072f7401a54398ddc160159",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.GlueData.range_fromOpenSubsetsGlue",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "theorem",
+  "line": 411,
+  "labels": [
+   "prop:gluing-open-cover"
+  ],
+  "sha256": "317ffd4e0601deefca80a7b92807c3a7001530c272359b3de493dde58c854b4d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.GlueData.rel_equiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "lem:gluing-relation"
+  ],
+  "sha256": "56f19f0b5a5d1721b30ba0477a2ead8eacb64b70de4a06df1a1c8598b382898a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.GlueData.ι_eq_iff_rel",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "thm:gluing"
+  ],
+  "sha256": "758e659a329817c8d87e6f21e1f4f9d3dab9d5d5660473c75e68b56b2da2db57",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.GlueData.ι_fromOpenSubsetsGlue",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "theorem",
+  "line": 372,
+  "labels": [
+   "prop:gluing-open-cover"
+  ],
+  "sha256": "21d9cd1e9245cb4a2f6ed10e37e2d1d9699c28c9d7a5588ee122cafb8f9d9542",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.GlueData.ι_isOpenEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "thm:gluing"
+  ],
+  "sha256": "af5e4bdde3551f0c03e0b518652bbd341fded285724e6aae5c4552f0e368f1af",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopCat.GlueData.ι_jointly_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Gluing.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "thm:gluing"
+  ],
+  "sha256": "1464d0e2dedcfecde1439ed4278663dbd0e5e7e4e0c2ade47aab72ffdebe546f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalAbelianization",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
@@ -38761,6 +40168,175 @@
    "prop:polish-operations"
   ],
   "sha256": "ce9ae531ac55f035abeae0f44a0578e0953db22d99d57c8de5feac715c76e0dc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.denseRange_iff_restrictPreimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocalAtTarget.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "prop:local-on-the-target"
+  ],
+  "sha256": "f992508323f143767bde8927f80ff81fa265d2cd9d4dc05a69b33f2178ee84c7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.isClosedEmbedding_iff_restrictPreimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocalAtTarget.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "prop:local-on-the-target"
+  ],
+  "sha256": "f55362f0834178ae3b14d539ae6d794793e050b48fb93031fe3a4071d272ef23",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.isClosedMap_iff_restrictPreimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocalAtTarget.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:local-on-the-target"
+  ],
+  "sha256": "0bf723374f4d6dd1a2b65e7e9d2016a493a01042495b9e274d2b1aa076eb4b0c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.isClosed_iff_coe_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocalAtTarget.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:local-on-the-target"
+  ],
+  "sha256": "d911961e383cda1610d7d7c07c591afb6543e0c832ffa64003ba2af5fabb473f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.isEmbedding_iff_restrictPreimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocalAtTarget.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:local-on-the-target"
+  ],
+  "sha256": "0f6bcbfb2225cf927db4608e66ddbfa32f3e32724be80f43f7aded95fd42d7b2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.isHomeomorph_iff_restrictPreimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocalAtTarget.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:local-on-the-target"
+  ],
+  "sha256": "9030551aaaf43f68241eef8bf826341c8575efc21d773690297a1b53758978cb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.isInducing_iff_restrictPreimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocalAtTarget.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:local-on-the-target"
+  ],
+  "sha256": "f72ce6effdd48d44dd9cfacf48e3be42adeb44e305b3df270824edb28f2fad86",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.isLocallyClosed_iff_coe_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocalAtTarget.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:local-on-the-target"
+  ],
+  "sha256": "5eb9dd94e39dc8895912a6a73be7420be7d18ccc07473b0c3c1967438f50b126",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.isOpenEmbedding_iff_restrictPreimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocalAtTarget.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "prop:local-on-the-target"
+  ],
+  "sha256": "2865d0d07c2796337d66e5a9e63ef7cc92fca87a2ac89b06274047253feffca5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.isOpenMap_iff_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocalAtTarget.lean",
+  "kind": "lemma",
+  "line": 217,
+  "labels": [
+   "prop:local-on-the-source"
+  ],
+  "sha256": "f324bee4dfd4dfc46e89fe1ba35d854a3c574406fb194e067b38a069706d1e70",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.isOpenMap_iff_restrictPreimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocalAtTarget.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:local-on-the-target"
+  ],
+  "sha256": "3635d12df6efb574cad41e38ade9ac565fac743f0bfefe4ee416c2dfb77220b0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.isOpen_iff_coe_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocalAtTarget.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:local-on-the-target"
+  ],
+  "sha256": "abc665324bef4935b318a1214f12944c9480bdd818bc1a875da2b831c1138cd7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.isTopologicalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/OpenCover.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "prop:local-on-the-source"
+  ],
+  "sha256": "45cf8c6538acb417ac8b43854645f5260cf713df80c2366b2cd36b7eda7dddb3",
   "group": 2,
   "review": "Mathlib"
  },
@@ -39858,6 +41434,136 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsCoherentWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Induced.lean",
+  "kind": "structure",
+  "line": 127,
+  "labels": [
+   "def:coherent-topology"
+  ],
+  "sha256": "b5819a17656439e40391358ae94162948d8fab2821b8c635ec246ff674b52b82",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsCoherentWith.continuous_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Coherent.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "prop:coherent-criteria"
+  ],
+  "sha256": "bcbaafe4f5cac15438ce4a2b44c650a21096fb7869af34356fe7978d3c1c7158",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsCoherentWith.enlarge",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Coherent.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "prop:coherent-examples"
+  ],
+  "sha256": "60db8764546d5396da34c4fe9acb4c62884341ab06b6a0ebeeaa2ce051dd22f4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsCoherentWith.isClosed_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Coherent.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:coherent-criteria"
+  ],
+  "sha256": "9a20dddbdff4cfa16af1cb6aaf58293000b77826ffbd0f87c037b3c127758b7e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsCoherentWith.isOpen_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Coherent.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "def:coherent-topology"
+  ],
+  "sha256": "39176db88300268313cc9dd1563086b4574ace7634bffd27db90299d30841e14",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsCoherentWith.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Coherent.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "prop:coherent-examples"
+  ],
+  "sha256": "25bb82cfc9b08b1539e9d5adc82ff39144354650268d37b360efe1b402a7f633",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsCoherentWith.of_continuous_prop",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Coherent.lean",
+  "kind": "theorem",
+  "line": 57,
+  "labels": [
+   "prop:coherent-criteria"
+  ],
+  "sha256": "e9fff44585646069f8d27ec6af481789589c22fbba619b5cbb2d7241fb66eb67",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsCoherentWith.of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Coherent.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:coherent-criteria"
+  ],
+  "sha256": "f90fde9aeb7ff6d8a0fbbdcb72bff057aa8ea3d13debc33f07a966a39e95097d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsCoherentWith.of_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Coherent.lean",
+  "kind": "lemma",
+  "line": 92,
+  "labels": [
+   "prop:coherent-examples"
+  ],
+  "sha256": "f140ad01d3271455460b7dd87d916de5535e7911e400e511daecd8cee78fc4f9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsCoherentWith.of_seq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Coherent.lean",
+  "kind": "lemma",
+  "line": 79,
+  "labels": [
+   "prop:coherent-examples"
+  ],
+  "sha256": "2f8142ac02cfce38d20e4406b2668b8ba5e299fa6f8b0cba53693816d8dcd429",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsCoinducing",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Induced.lean",
@@ -39867,6 +41573,19 @@
    "def:quotient-map"
   ],
   "sha256": "cc845787c7c01383fd2c5f9e0ea3cafb5e7c0a5000209c92d730d75239b706c6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsCoinducing.isOpen_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Basic.lean",
+  "kind": "lemma",
+  "line": 280,
+  "labels": [
+   "thm:strict-map-criteria"
+  ],
+  "sha256": "1a3889bd9d835b52affaae42a5edb1d39b497cbc809f12783cd02b8cb7b8c028",
   "group": 2,
   "review": "Mathlib"
  },
@@ -39919,6 +41638,32 @@
    "prop:subspaces"
   ],
   "sha256": "d2d618d29ffa3329d9dae3bd080580af8a080df07af1cec70af701b2d4d64cb0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsEmbedding.isStrictMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 146,
+  "labels": [
+   "prop:strict-map-examples"
+  ],
+  "sha256": "43d78d18d1f98ca2fa2fe28437eac449a4879ecddcc5111fcdee87262c904f68",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsEmbedding.isStrictMap_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 135,
+  "labels": [
+   "prop:strict-map-composition"
+  ],
+  "sha256": "9fcc3744d9b6c7b0f6d96e93892bdf43a1077921da3ee9e4f1e51205330c60ff",
   "group": 2,
   "review": "Mathlib"
  },
@@ -40010,6 +41755,19 @@
    "prop:embeddings"
   ],
   "sha256": "4d0ed415203045a2abf6c3d3fd173c9dbf89e9d834272617b84205485543204f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsEmbedding.toPullbackDiag",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "thm:separated-map-criteria"
+  ],
+  "sha256": "e426ff0cbb784752d808b0e71414d085073916fdb477d1b781d720f7dd4ddf6a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -40432,6 +42190,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsOpenEmbedding.isLocalHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:local-homeomorphisms"
+  ],
+  "sha256": "b49deb056d43fac895763ec7014d27ab87f951502460e2c4a28ba29e2371afdd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsOpenEmbedding.separableSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -40454,6 +42225,19 @@
    "prop:sum-topology"
   ],
   "sha256": "5b86b0c2b2d4a12724cf65222b896a01bf2f7d53211ce0ee098c2c9d83577482",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsOpenEmbedding.toOpenPartialHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/OpenPartialHomeomorph/Basic.lean",
+  "kind": "def",
+  "line": 221,
+  "labels": [
+   "prop:partial-homeomorphism-embeddings"
+  ],
+  "sha256": "226f6d9c6a72d3d6624f6f9d75d818aecfd0d0663b17a91a30d740be3872227f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -40536,6 +42320,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsQuotientMap.isStrictMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 129,
+  "labels": [
+   "prop:strict-map-examples"
+  ],
+  "sha256": "6a427ceb8912af2acf7e327847d2c13fc9db58e033f7e12b708e8743a21d3249",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsQuotientMap.isStrictMap_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "prop:strict-map-composition"
+  ],
+  "sha256": "5e7a9ac48040a9243f633f7f15672afc40ba1f15eb0f137dfb65860418c8eead",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsQuotientMap.of_comp",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Basic.lean",
@@ -40607,6 +42417,7 @@
   "kind": "def",
   "line": 50,
   "labels": [
+   "def:strict-map",
    "prop:strict-morphisms"
   ],
   "sha256": "811d93c2a36a106f1df14a36a93b6c76a8e6cd02787785492f5ea4d91c8f7152",
@@ -40620,9 +42431,49 @@
   "kind": "lemma",
   "line": 84,
   "labels": [
-   "prop:strict-morphisms"
+   "prop:strict-morphisms",
+   "thm:strict-map-criteria"
   ],
   "sha256": "b58d590ed68b90d0904417badbaf308bd4ee9cb6c2e75fc86665f09638baef01",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsStrictMap.id",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 117,
+  "labels": [
+   "prop:strict-map-examples"
+  ],
+  "sha256": "2c8d09c2e85e5227c54d1fa0ac2ba3f1a7d13359813ea0bba19b86475ac3e150",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.isEmbedding_iff_isStrictMap_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 159,
+  "labels": [
+   "prop:strict-surjective-injective"
+  ],
+  "sha256": "70bdfd334e54eaec55c2f0cdba76a43c98ea693d8745caf299e6f52ac7d61cd2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.isHomeomorph_iff_isStrictMap_bijective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 168,
+  "labels": [
+   "prop:strict-surjective-injective"
+  ],
+  "sha256": "16800b86962ef1af415ca021370812f97bc47e985fea6bcd5635de66c3ce17a6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -40672,9 +42523,62 @@
   "kind": "theorem",
   "line": 325,
   "labels": [
-   "prop:quotient-maps"
+   "prop:quotient-maps",
+   "thm:strict-map-criteria"
   ],
   "sha256": "06003119bac47a64fff60333b2c331228893c569586146a895467b3cc59a9766",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.isQuotientMap_iff_isStrictMap_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 151,
+  "labels": [
+   "prop:strict-surjective-injective"
+  ],
+  "sha256": "a543c43a3f49a71c27f5506d6b8c12d29602bbc55cccc4fbc42a75ea204df260",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.isStrictMap_iff_isEmbedding_kerLift",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "thm:strict-map-criteria"
+  ],
+  "sha256": "a5795f9c7dc7e861c66d40cfa04107de1d0b2697a4ce5a1caa1f51568e4ff5cd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.isStrictMap_iff_isHomeomorph_quotientKerEquivRange",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:strict-map-criteria"
+  ],
+  "sha256": "0cf036791b73d1e20661450ec615674f2f290d53b633f4f09c50d9485f4dc410",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.isStrictMap_iff_isQuotientMap_rangeFactorization",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "thm:strict-map-criteria"
+  ],
+  "sha256": "7177ef78349aa71d28576f670e680cac3416564b3d53b311b06ec3c272ca5c3b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -45234,6 +47138,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "continuousOn_extendFrom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtendFrom.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "thm:extension-by-continuity"
+  ],
+  "sha256": "92f5abc7f2e63c2560287bc4425e198bc54b4b73c8971ed2a8c946b8b161b8ab",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "continuousOn_iff'",
   "source": "mathlib",
   "file": "Mathlib/Topology/ContinuousOn.lean",
@@ -46119,6 +48036,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "discreteTopology_iff_locallyInjective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "prop:locally-injective-maps"
+  ],
+  "sha256": "0b44df54bb33d25606d8990ad165316386921817ce8e6cfe17377b3d2d03df8a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "discreteTopology_iff_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -46558,6 +48488,19 @@
    "thm:well-ordering"
   ],
   "sha256": "1bfc223fffa66df2a82b01bd681ae2278f1875a3501a10e87c944cfb99ec3b94",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "extendFrom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtendFrom.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "thm:extension-by-continuity"
+  ],
+  "sha256": "9120a13755a63e315abae83f6c936c64125204fd32d1931802020a3ead01de93",
   "group": 2,
   "review": "Mathlib"
  },
@@ -47607,6 +49550,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isClosed_property",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "prop:closed-conditions-dense"
+  ],
+  "sha256": "2cf202e946553a3ad5685052654d030b9667a411982a4afc0b062aa27a13399d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_property2",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 344,
+  "labels": [
+   "prop:closed-conditions-dense"
+  ],
+  "sha256": "875046bc9183fad8e006b55325bfde644b1ec52d0c1dfc591f987128da3e6b0e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_property3",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "prop:closed-conditions-dense"
+  ],
+  "sha256": "917e4ea2c8856eea2137bc5acdc931dede9c8d16dc6d1277e7f426ec2cc43c57",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClosed_sInter",
   "source": "mathlib",
   "file": "Mathlib/Topology/Basic.lean",
@@ -47985,6 +49967,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isLocalHomeomorph_iff_isOpenEmbedding_restrict",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/IsLocalHomeomorph.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:local-homeomorphisms"
+  ],
+  "sha256": "07ea6a07d942eb6c528b14758f4e7887761e5dad704f3a854952298115ce344d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isLocallyClosed_iff_isOpen_coborder",
   "source": "mathlib",
   "file": "Mathlib/Topology/LocallyClosed.lean",
@@ -48007,6 +50002,32 @@
    "prop:locally-closed"
   ],
   "sha256": "650f75afc04fdb490ad859bf9c63e9d1bc9a094dd00afcc06767a91532cd03ae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isLocallyInjective_iff_isOpenMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "thm:locally-injective-criteria"
+  ],
+  "sha256": "1fa3673f815f0941c63a145dc28d3d776b7ec7a0b0a649a0e8d49b5cfad28aba",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isLocallyInjective_iff_isOpen_diagonal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "thm:locally-injective-criteria"
+  ],
+  "sha256": "3fc7c102a2dd8f5263efa724072934ab9d5dbedbbf7600cab38a9cb277c6b677",
   "group": 2,
   "review": "Mathlib"
  },
@@ -48516,6 +50537,45 @@
    "prop:linear-equations-semilinear"
   ],
   "sha256": "1881762805dfd3ba062d94045866e6bb77bc53d6ef91d5624c1e617e0362f355",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isSeparatedMap_iff_isClosedEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:separated-map-criteria"
+  ],
+  "sha256": "46674b47fc2e214a5cc40f8d18efe5cdb0056afb301fc04b43f37448fbb8b897",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isSeparatedMap_iff_isClosedMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:separated-map-criteria"
+  ],
+  "sha256": "abb0dcaac11474a02bf53de41321d954ea98a78c66dfa751df6271ce20856567",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isSeparatedMap_iff_isClosed_diagonal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:separated-map-criteria"
+  ],
+  "sha256": "0ae1181d2b8c89c0ba2fed745072cdac25a6ca0f29b4a8ee99ab14cbd11d5fdd",
   "group": 2,
   "review": "Mathlib"
  },
@@ -49282,7 +51342,8 @@
   "kind": "def",
   "line": 141,
   "labels": [
-   "def:neighbourhood"
+   "def:neighbourhood",
+   "def:relative-limit"
   ],
   "sha256": "158fdac9cdb4b09af6a53b378f12292e0076404401cdc66df696e1a8fc8b1006",
   "group": 2,
@@ -50816,6 +52877,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "t2space_iff_isSeparatedMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/SeparatedMap.lean",
+  "kind": "lemma",
+  "line": 65,
+  "labels": [
+   "prop:separated-maps"
+  ],
+  "sha256": "5441b0cc38519137359223ec7369327d177703a79598d19a64faa9b798af81f7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "t5Space_iff_forall_t4Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -50825,6 +52899,19 @@
    "thm:completely-normal"
   ],
   "sha256": "1bb3300f7c0510357244748660701babfd60f151db49c797b3a0b0d9b7e8fac8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_extendFrom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtendFrom.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "thm:extension-by-continuity"
+  ],
+  "sha256": "e13a9140ef33019da4641a236148500e94235deecfd4c41f67675e6415055e02",
   "group": 2,
   "review": "Mathlib"
  },
