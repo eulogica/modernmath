@@ -87,12 +87,21 @@ def declarations(path):
 
 
 OPEN, CLOSE = "([{⦃⟨", ")]}⦄⟩"
+# A line that starts with a `|` and a space, at the left margin or indented as in
+# Mathlib's style: an alternative of a definition by pattern matching, or a constructor
+# of an `inductive` declared without `where`. An absolute value `|x|` (Mathlib's
+# notation allows no space after its `|`), `|>.` and `||` do not start such a line.
+ALT = re.compile(r"\n[ \t]*\|(?=\s)")
+# The alternatives that follow a `match`, or a `fun` that matches, in the statement
+# itself belong to that term (Lean's parser gives them to it too).
+TERM_ALTS = re.compile(r"match\b|(?:fun|λ)\s*\|(?=\s)")
+WHERE = re.compile(r"where\b")
 
 
 def excerpt(lines, i):
-    """The docstring of the declaration at line i, its statement (up to its `:=` or
-    `where` outside brackets), its last line, its attributes and its first line (that
-    of its docstring or attributes, if any)."""
+    """The docstring of the declaration at line i, its statement (up to its `:=`,
+    `where` or first match alternative outside brackets), its last line, its attributes
+    and its first line (that of its docstring or attributes, if any)."""
     before = "\n".join(lines[:i])
     pos = len(before.rstrip())
 
@@ -134,7 +143,7 @@ def excerpt(lines, i):
         start += 1
     first = before[:start].count("\n") if start < len(before) else i
     text = "\n".join(lines[i:i + 60])
-    depth, k, stop = 0, 0, len(text)
+    depth, k, stop, term_alts = 0, 0, len(text), False
     while k < len(text):
         c = text[k]
         if c in OPEN:
@@ -142,23 +151,25 @@ def excerpt(lines, i):
         elif c in CLOSE:
             depth -= 1
         elif depth == 0:
-            if text.startswith(":=", k) or (text.startswith("\n|", k) and k > 0):
+            if text.startswith(":=", k) or (not term_alts and ALT.match(text, k)):
                 stop = k
                 break
-            m = re.match(r"\bwhere\b", text[k:]) if (k == 0 or not (text[k - 1].isalnum() or text[k - 1] in "_.'")) else None
-            if m:
-                stop = k
-                break
+            if k == 0 or not (text[k - 1].isalnum() or text[k - 1] in "_.'"):
+                if WHERE.match(text, k):
+                    stop = k
+                    break
+                term_alts = term_alts or bool(TERM_ALTS.match(text, k))
         k += 1
     stmt = text[:stop].rstrip()
     last = i + text[:stop].count("\n")
     # The declaration ends before the next line that starts at the left margin (blank
-    # lines followed by an indented line belong to it).
+    # lines followed by an indented line belong to it), unless that line is one of its
+    # match alternatives.
     k = last + 1
     while k < len(lines):
         if not lines[k].strip():
             k += 1
-        elif lines[k][:1].isspace():
+        elif lines[k][:1].isspace() or ALT.match("\n" + lines[k]):
             last, k = k, k + 1
         else:
             break
