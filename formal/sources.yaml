@@ -30,14 +30,17 @@ tauceti:
   about: a library of formal mathematics downstream of Mathlib, written by AI contributors under human-directed roadmaps and incubated by the Lean FRO and the Mathlib Initiative
   kind: lean
   repository: https://github.com/TauCetiProject/TauCeti
-  commit: 860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1
-  date: 2026-12-06
+  # The Tau Ceti commit that TauCetiRoadmap builds against (its lake-manifest.json), so that
+  # ModernMath's roadmaps and Lean code are checked against the same Tau Ceti
+  # (formal/roadmap-audit/TAUCETI-PIN.md).
+  commit: f98bd9c3c208db35fc8f57a4d28b8c152fb83008
+  date: 2026-12-07
   lean: leanprover/lean4:v4.37.0-rc1
   # Tau Ceti tracks Mathlib's master branch; this is the Mathlib commit in the lake-manifest.json
   # of the commit above, which a Lean project importing both must use (LEAN-PLAN.md).
   mathlib: 9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52
   licence: Apache License 2.0
-  licence_url: https://github.com/TauCetiProject/TauCeti/blob/860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1/LICENSE
+  licence_url: https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/LICENSE
   copyright: each file's own notice, in the source file that every declaration links to
   docs: https://taucetiproject.github.io/TauCeti/docs/find/#doc/{decl}
   source: https://github.com/TauCetiProject/TauCeti/blob/{commit}/{file}#L{line}-L{end}

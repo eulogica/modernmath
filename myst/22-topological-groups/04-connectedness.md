@@ -8,7 +8,8 @@ intersection of all open subgroups, refine the picture; for locally compact
 groups the identity component, the quasicomponent and the intersection of all
 open subgroups coincide ({prf:ref}`prop-lc-identity-component`).
 In the entries on topological groups in general a space is *totally
-disconnected* if its connected components are its points
+disconnected* if its connected components are its points, as in
+{prf:ref}`def-totally-disconnected`
 ([](#sec-about-topological-groups)).
 
 :::{prf:proposition}
@@ -40,7 +41,8 @@ $G$ is connected (Chapter III, §2, no. 2 of {cite}`Bourbaki1989`).
 :::{prf:proposition} Identity component
 :label: prop-identity-component
 
-The connected component $c(G)$ of the identity of a topological group $G$ is
+The connected component $c(G)$ of the identity of a topological group $G$
+({prf:ref}`def-connected-component`) is
 a closed normal subgroup, invariant under all automorphisms of $G$, and the
 connected component of $x\in G$ is $xc(G)=c(G)x$
 (Proposition 6.2.2 of {cite}`AussenhoferDikranjanGiordanoBruno2022`; Chapter III, §2, no. 2, Proposition 7 of {cite}`Bourbaki1989`).
@@ -75,8 +77,10 @@ connected by the first statement, and therefore $H=c(G)$
 :label: def-four-components
 
 For a topological group $G$, let $a(G)$ be the set of points joined to $e_G$
-by an arc (a continuous image of $[0,1]$), $Q(G)$ the quasicomponent of
-$e_G$, the intersection of all clopen subsets containing $e_G$, and $o(G)$ the
+by an arc (a continuous image of $[0,1]$), that is, the path component of $e_G$
+({prf:ref}`def-path-connected-space`), $Q(G)$ the quasicomponent of
+$e_G$, the intersection of all clopen subsets containing $e_G$
+({prf:ref}`def-quasi-component`), and $o(G)$ the
 intersection of all open subgroups of $G$. Then $a(G)$ is a normal subgroup,
 $Q(G)$ and $o(G)$ are closed normal subgroups, and
 $$

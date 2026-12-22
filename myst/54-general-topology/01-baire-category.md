@@ -435,7 +435,8 @@ $\bigcap_nV_n$.
 :label: thm-baire-locally-compact
 
 Let $X$ be a Hausdorff space in which every point has a compact neighbourhood (a
-locally compact Hausdorff space). Then $X$ is a Baire space
+locally compact Hausdorff space, see {prf:ref}`def-locally-compact-space`). Then
+$X$ is a Baire space
 (Theorem 8.4 of {cite}`Kechris1995`), and so is every $G_\delta$ subset of $X$.
 :::
 

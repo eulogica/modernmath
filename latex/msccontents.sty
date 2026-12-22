@@ -1,0 +1,40 @@
+% The table of contents of the PDF, in the four levels of the menu of the sites: the areas of
+% MSC2020 (\part), their sub-areas, the subjects that hold entries, and the entries
+% (\section), each with its number and its page. latex/tools/menu.py writes the lines to
+% _msccontents.tex (build.sh runs it before pdflatex). They follow the menu and not the order
+% of the pages: within a sub-area the entries come in the document in an order where each
+% relies on those before it (AGENTS.md), and under their subjects in the contents.
+% Without that file, \tableofcontents is LaTeX's own. The bookmarks follow the pages.
+% Used only by pdfLaTeX, after hyperref: plasTeX does not read it, and postprocess.py writes
+% the menu of the LaTeX site.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{msccontents}[2026/12/22 Contents of ModernMath by the tree of MSC2020]
+\let\msc@tableofcontents\tableofcontents
+\renewcommand\tableofcontents{%
+  \IfFileExists{_msccontents.tex}%
+    {\section*{\contentsname}\begingroup\input{_msccontents}\endgroup}%
+    {\PackageWarning{msccontents}{No _msccontents.tex: run python3 tools/menu.py contents}%
+     \msc@tableofcontents}}
+% \msc@line{indentation}{width of the code or number}{font}{code or number}{title}{label}
+\newcommand\msc@line[6]{%
+  \begingroup
+    \parindent\z@ \rightskip 3.2em plus 6em \parfillskip-3.2em \hyphenpenalty\@M
+    \setlength\@tempdima{#2}%
+    \leftskip#1\relax \advance\leftskip\@tempdima
+    \leavevmode\hskip-\@tempdima
+    {#3\hb@xt@\@tempdima{#4\hfil}#5}\nobreak
+    \if\relax\detokenize{#6}\relax\parfillskip\@flushglue
+    \else\leaders\hbox{$\m@th\mkern\@dotsep mu\hbox{.}\mkern\@dotsep mu$}\hfill
+      \nobreak\hb@xt@2.2em{\hss\pageref*{#6}}\fi
+    \par
+  \endgroup}
+% \mscarea{label}, \mscsubarea{code}{title}, \mscsubject{code}{title}, \mscentry{label}
+% The numbers of the areas go from I to XXXVIII: each title follows its own.
+\newcommand\mscarea[1]{\addpenalty\@secpenalty\addvspace{1.4em}%
+  \sbox\@tempboxa{\bfseries\ref*{#1}\enspace}%
+  \msc@line{0em}{\wd\@tempboxa}{\bfseries}{\ref*{#1}}{\hyperref[#1]{\nameref*{#1}}}{#1}\nobreak}
+\newcommand\mscsubarea[2]{\addpenalty\@secpenalty\addvspace{.5em}%
+  \msc@line{1.5em}{3.6em}{\bfseries}{#1}{#2}{}\nobreak}
+\newcommand\mscsubject[2]{\msc@line{3em}{3.6em}{\itshape}{#1}{#2}{}\nobreak}
+\newcommand\mscentry[1]{\msc@line{4.5em}{2.6em}{}{\ref*{#1}}{\hyperref[#1]{\nameref*{#1}}}{#1}}
+\endinput

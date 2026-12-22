@@ -22,7 +22,7 @@ def:logic-action:
       relational language of any cardinality. A permutation σ acts by
       restriction along σ⁻¹, which is the logic action of the definition; the
       action is continuous, and its orbit equivalence relation is isomorphism.
-    checked: 2026-12-08
+    checked: 2026-12-21
 
 thm:logic-action-universal:
   - decl: TauCeti.RelationalConfiguration.exists_measurableEmbedding_universalCode
@@ -4883,3 +4883,298 @@ thm:multiplication-not-definable:
     note: >-
       The same statement, for every set A of parameters.
     checked: 2026-12-17
+
+def:infinitesimal:
+  - decl: [ArchimedeanClass.FiniteElement, ArchimedeanClass.addValuation, ArchimedeanClass.mk_one]
+    match: definition
+    note: >-
+      Mathlib describes these notions through the Archimedean class mk x of x
+      (ArchimedeanClass.mk, the additive form of MulArchimedeanClass.mk), ordered so that
+      smaller elements have larger classes, with mk 1 = 0. An element x is finite if and
+      only if 0 ≤ mk x, infinitesimal if and only if 0 < mk x, and infinite if and only if
+      mk x < 0; x and y are infinitely close if and only if 0 < mk (x - y).
+      FiniteElement K is the subring of the finite elements, and addValuation is mk seen
+      as an additive valuation.
+    checked: 2026-12-19
+
+prop:finite-elements:
+  - decl: [ArchimedeanClass.addValuation, ArchimedeanClass.mk_mul, ArchimedeanClass.mk_inv, ArchimedeanClass.FiniteElement, ArchimedeanClass.FiniteElement.isUnit_iff_mk_eq_zero, ArchimedeanClass.FiniteElement.not_isUnit_iff_mk_pos, ArchimedeanClass.exists_nat_ge_of_mk_nonneg, ArchimedeanClass.mk_ratCast, ArchimedeanClass.mk_ratCast_nonneg]
+    match: general
+    note: >-
+      In terms of the Archimedean class (see Definition~\ref{def:infinitesimal}), Mathlib
+      proves that mk (x * y) = mk x + mk y, mk x⁻¹ = -mk x and mk (x + y) ≥ min (mk x)
+      (mk y), the axioms of the valuation addValuation; the rules of (2) to (4) follow at
+      once. FiniteElement K is a valuation subring, by an unnamed instance, its units are
+      the x with mk x = 0 and its non-units those with 0 < mk x, the infinitesimals.
+      exists_nat_ge_of_mk_nonneg bounds a finite element by a natural number, and
+      mk_ratCast and mk_ratCast_nonneg give the class of a rational number.
+    checked: 2026-12-19
+
+prop:archimedean-infinitesimals:
+  - decl: [archimedean_iff_nat_lt, ArchimedeanClass.mk_eq_zero_of_archimedean, MulArchimedeanClass.mulArchimedean_of_mk_eq_mk, ArchimedeanClass.mk_inv]
+    match: general
+    note: >-
+      archimedean_iff_nat_lt is the equivalence of (1) and (3) for ordered fields, with
+      Mathlib's definition of Archimedean ordered monoids. mk_eq_zero_of_archimedean says
+      that in an Archimedean ordered ring every nonzero element has class 0, so it is
+      finite and not infinitesimal. mulArchimedean_of_mk_eq_mk, through its additive form
+      archimedean_of_mk_eq_mk, says that an ordered group whose nonzero elements all have
+      the same class is Archimedean; with mk x⁻¹ = -mk x it gives that (2) or (4) implies
+      (1).
+    checked: 2026-12-19
+
+thm:standard-part:
+  - decl: [ArchimedeanClass.stdPart, ArchimedeanClass.mk_sub_stdPart_pos, ArchimedeanClass.mk_sub_pos_iff, ArchimedeanClass.stdPart_eq_sInf, ArchimedeanClass.stdPart_eq_sSup]
+    match: same
+    note: >-
+      Mathlib takes an ordered field K with an embedding f of ordered rings of ℝ into K in
+      place of an inclusion. stdPart x is defined for every x in K, with the value 0 when
+      x is infinite. mk_sub_stdPart_pos says that x - f (stdPart x) is infinitesimal for
+      finite x, and mk_sub_pos_iff that stdPart x is the only real number with this
+      property. The two formulas hold for every x, as Mathlib takes 0 for the infimum and
+      the supremum of a set of real numbers that is empty or unbounded.
+    checked: 2026-12-19
+
+prop:finite-residue-field:
+  - decl: [ArchimedeanClass.FiniteResidueField, ArchimedeanClass.FiniteResidueField.mk, ArchimedeanClass.FiniteResidueField.mk_le_mk, ArchimedeanClass.FiniteResidueField.mk_eq_mk, ArchimedeanClass.FiniteResidueField.ofArchimedean, ArchimedeanClass.FiniteResidueField.ofArchimedean_injective, ArchimedeanClass.ofArchimedean_stdPart]
+    match: general
+    note: >-
+      FiniteResidueField K is the residue field of FiniteElement K; unnamed instances make
+      it a linearly ordered field that is Archimedean. Its map mk from the finite elements
+      is an order-preserving ring homomorphism, mk_le_mk describes the order as in (1),
+      and mk_eq_mk says that two finite elements have the same class if and only if their
+      difference is infinitesimal. For an embedding f of ordered rings of an Archimedean
+      ring into K, ofArchimedean f is the induced embedding into the residue field, which
+      is injective; for f from ℝ, ofArchimedean_stdPart says that it sends stdPart x to the
+      class of x, so it is onto, which gives (2). The uniqueness of the order in (1) is
+      not stated.
+    checked: 2026-12-19
+
+prop:standard-part-rules:
+  - decl: [ArchimedeanClass.stdPart_map_real, ArchimedeanClass.stdPart_eq_zero, ArchimedeanClass.stdPart_monotoneOn, ArchimedeanClass.lt_of_lt_stdPart, ArchimedeanClass.stdPart_le_of_le, ArchimedeanClass.stdPart_nonneg, ArchimedeanClass.stdPart_add, ArchimedeanClass.stdPart_neg, ArchimedeanClass.stdPart_mul, ArchimedeanClass.stdPart_inv, ArchimedeanClass.stdPart_div]
+    match: same
+    note: >-
+      For an embedding f of ordered rings of ℝ into K. stdPart_eq_zero says that
+      stdPart x = 0 if and only if mk x ≠ 0, that is, for finite x, if and only if x is
+      infinitesimal. stdPart_monotoneOn is monotonicity on the finite elements, whose
+      contrapositive is the first assertion of (2). stdPart_neg and stdPart_inv hold for
+      every x, by the convention that stdPart is 0 on infinite elements; stdPart_div asks
+      that x be finite and y not infinitesimal.
+    checked: 2026-12-19
+
+def:hyperreals:
+  - decl: [Hyperreal, Filter.hyperfilter, Filter.hyperfilter_le_cofinite, Filter.Germ, Hyperreal.ofSeq, Hyperreal.ofReal, Hyperreal.ofSeq_le_ofSeq]
+    match: definition
+    note: >-
+      Mathlib defines ℝ* as the germs of real sequences along hyperfilter ℕ, the
+      ultrafilter on ℕ that it chooses to contain the cofinite sets (hyperfilter_le_cofinite),
+      so U is fixed. The germs along a filter are the classes of functions that agree on a
+      set of the filter, the classes of the ultrapower. ofSeq f is the class of f, ofReal
+      is the diagonal embedding, and ofSeq_le_ofSeq is the definition of the order in the
+      entry; the operations and the order come from instances on germs.
+    checked: 2026-12-19
+
+prop:hyperreals-ordered-field:
+  - decl: [Filter.Germ.instField, Filter.Germ.instLinearOrder, Filter.Germ.instIsStrictOrderedRing, Filter.Germ.coe_lt, Hyperreal.ofSeq_lt_ofSeq, Hyperreal.coeRingHom, Hyperreal.coe_eq_coe, Hyperreal.coe_le_coe, Hyperreal.coe_lt_coe]
+    match: same
+    note: >-
+      The instances on germs along an ultrafilter give a field, a linear order and a
+      strictly ordered ring, which ℝ* inherits through unnamed instances; Germ.coe_lt and
+      ofSeq_lt_ofSeq are the description of the strict order in (1). coeRingHom is the
+      diagonal embedding as an order-preserving ring homomorphism, and coe_eq_coe,
+      coe_le_coe and coe_lt_coe say that it is injective and reflects the order.
+    checked: 2026-12-19
+
+prop:omega-epsilon:
+  - decl: [Hyperreal.omega, Hyperreal.coe_lt_omega, Hyperreal.omega_pos, Hyperreal.archimedeanClassMk_omega_neg, Hyperreal.epsilon, Hyperreal.inv_omega, Hyperreal.epsilon_pos, Hyperreal.archimedeanClassMk_epsilon_pos, Hyperreal.epsilon_lt_of_pos]
+    match: partial
+    note: >-
+      Mathlib writes ω for Ω, and defines ε as the class of n ↦ n⁻¹, where 0⁻¹ = 0 in Lean;
+      inv_omega says that ω⁻¹ = ε. The declarations give (1): Ω is larger than every real
+      number and infinite (archimedeanClassMk_omega_neg), and ε is a positive infinitesimal
+      (archimedeanClassMk_epsilon_pos) below every positive real number. Item (2) follows
+      from them; item (3) is not among them.
+    checked: 2026-12-19
+
+prop:hyperreal-limits:
+  - decl: [Hyperreal.tendsto_ofSeq, Hyperreal.tendsto_iff_forall, Hyperreal.stdPart_of_tendsto, Hyperreal.archimedeanClassMk_nonneg_of_tendsto, Nat.hyperfilter_le_atTop, Hyperreal.tendsto_atTop_iff, Hyperreal.stdPart_map]
+    match: general
+    note: >-
+      Mathlib says that a germ x tends to a filter if a sequence of its class does, and
+      tendsto_ofSeq is this for ofSeq f along hyperfilter ℕ. tendsto_iff_forall is the
+      first equivalence of (1), and stdPart_of_tendsto and
+      archimedeanClassMk_nonneg_of_tendsto give that the limit is the standard part of a
+      finite element; the converse follows from tendsto_iff_forall and Theorem~\ref{thm:standard-part}.
+      Nat.hyperfilter_le_atTop gives (2), tendsto_atTop_iff is (3), and stdPart_map gives
+      (4) with stdPart_of_tendsto.
+    checked: 2026-12-19
+
+thm:transfer-principle:
+  - decl: [FirstOrder.Language.Ultraproduct.realize_formula_cast]
+    match: general
+    note: >-
+      The theorem of Łoś for formulas, from which (2) follows as in the entry, applied to
+      constant families. Mathlib states it for its ultraproduct structure on
+      Filter.Product, a type different from the germs that define ℝ*, and lists the
+      transfer principle for ℝ* as still to be done in Mathlib/Analysis/Real/Hyperreal.lean.
+    checked: 2026-12-19
+
+def:lattice:
+  - decl: [Lattice, DistribLattice, BoundedOrder, CompleteLattice, IsCompl, BooleanAlgebra, LatticeHom]
+    match: definition
+    note: >-
+      Mathlib defines a lattice as a partial order with binary suprema and infima, and a
+      distributive lattice by the law (a ⊔ b) ⊓ (a ⊔ c) ≤ a ⊔ b ⊓ c, which is equivalent
+      to the one in the entry. A bounded order has a least and a greatest element, IsCompl
+      says that two elements are complements, and a Boolean algebra is a distributive
+      lattice with a complement operation, which also carries an implication and a
+      difference.
+    checked: 2026-12-19
+
+def:heyting-algebra:
+  - decl: [HeytingAlgebra, GeneralizedHeytingAlgebra, le_himp_iff, himp_bot]
+    match: definition
+    note: >-
+      Mathlib's Heyting algebra is a lattice with a greatest element, an implication himp
+      (written ⇨) with le_himp_iff, a least element and a pseudocomplement compl with
+      himp_bot: a ⇨ ⊥ = aᶜ. The greatest element is part of the structure, whereas the
+      entry derives it in Proposition~\ref{prop:heyting-adjunction}.
+    checked: 2026-12-19
+
+prop:heyting-adjunction:
+  - decl: [le_himp_iff, inf_himp_le, le_compl_iff_disjoint_right, himp_self, himp_eq_top_iff, gc_inf_himp, GaloisConnection.isLUB_l_image, GeneralizedHeytingAlgebra.toDistribLattice]
+    match: general
+    note: >-
+      le_himp_iff and inf_himp_le give (1); the uniqueness of the implication follows from
+      them. himp_self and himp_eq_top_iff are (2). gc_inf_himp says that a ⊓ · is left
+      adjoint to a ⇨ ·, and isLUB_l_image, that a left adjoint preserves least upper
+      bounds, which is (3); toDistribLattice is the distributivity of a Heyting algebra.
+    checked: 2026-12-19
+
+prop:implication-rules:
+  - decl: [le_himp, inf_himp_self, top_himp, himp_top, bot_himp, himp_inf_distrib, sup_himp_distrib, himp_himp, himp_triangle, himp_le_himp]
+    match: same
+    note: >-
+      Each rule is one of the declarations; (a ⇒ b) ∧ b = b in (1) is le_himp written as
+      an equality.
+    checked: 2026-12-19
+
+prop:pseudocomplement-rules:
+  - decl: [inf_compl_self, compl_bot, compl_top, compl_anti, le_compl_compl, compl_compl_compl, compl_sup, compl_sup_compl_le, compl_sup_le_himp, compl_compl_inf_distrib, compl_compl_himp_distrib]
+    match: same
+    note: >-
+      Each rule is one of the declarations; compl_anti says that the pseudocomplement
+      reverses the order.
+    checked: 2026-12-19
+
+prop:heyting-examples:
+  - decl: [BooleanAlgebra.toBiheytingAlgebra, himp_eq, LinearOrder.toBiheytingAlgebra, Pi.instHeytingAlgebra, Prod.instHeytingAlgebra]
+    match: same
+    note: >-
+      In Mathlib a Boolean algebra is a bi-Heyting algebra, with x ⇨ y = y ⊔ xᶜ (himp_eq).
+      LinearOrder.toBiheytingAlgebra makes a bounded linear order a bi-Heyting algebra with
+      the implication and the pseudocomplement of (2). The product of a family is
+      Pi.instHeytingAlgebra, and Prod.instHeytingAlgebra treats two factors.
+    checked: 2026-12-19
+
+thm:boolean-heyting:
+  - decl: [BooleanAlgebra.ofRegular, Heyting.isRegular_of_boolean, sup_compl_eq_top, himp_eq]
+    match: partial
+    note: >-
+      BooleanAlgebra.ofRegular makes a Heyting algebra in which every a ⊔ aᶜ is regular a
+      Boolean algebra with the same pseudocomplement, which gives (1) from (2) or from (3).
+      In a Boolean algebra, isRegular_of_boolean, sup_compl_eq_top and himp_eq give (2),
+      (3) and a ⇒ b = ¬a ∨ b. Mathlib does not state that every complement of a is ¬a in
+      a Heyting algebra.
+    checked: 2026-12-19
+
+def:frame:
+  - decl: [Order.Frame.MinimalAxioms, Order.Frame]
+    match: definition
+    note: >-
+      Order.Frame.MinimalAxioms is the definition of the entry, with the infinite
+      distributive law stated for subsets. Order.Frame, the class that Mathlib uses, is a
+      complete lattice with the structure of a Heyting algebra; the two agree by
+      Theorem~\ref{thm:frame-heyting}.
+    checked: 2026-12-19
+
+thm:frame-heyting:
+  - decl: [inf_sSup_eq, Order.Frame.MinimalAxioms.of, Order.Frame.ofMinimalAxioms, himp_eq_sSup]
+    match: same
+    note: >-
+      A frame of Mathlib (Order.Frame) is a complete Heyting algebra, and the frames of the
+      entry are Order.Frame.MinimalAxioms (Definition~\ref{def:frame}), so the equivalence
+      is stated as two constructions. inf_sSup_eq is the infinite distributive law in a
+      complete Heyting algebra, and MinimalAxioms.of packages it. Conversely,
+      Order.Frame.ofMinimalAxioms makes a complete lattice with that law a Heyting algebra
+      with a ⇨ b = sSup {c | c ⊓ a ≤ b}, and himp_eq_sSup gives this formula for the
+      implication of every complete Heyting algebra.
+    checked: 2026-12-19
+
+cor:finite-distributive-heyting:
+  - decl: [Fintype.toBoundedOrder, Fintype.toCompleteDistribLattice]
+    match: same
+    note: >-
+      A finite nonempty lattice is bounded (toBoundedOrder), and a finite bounded
+      distributive lattice is a complete distributive lattice (toCompleteDistribLattice),
+      which in Mathlib is in particular a frame, hence a complete Heyting algebra.
+    checked: 2026-12-19
+
+thm:open-sets-heyting:
+  - decl: [TopologicalSpace.Opens, TopologicalSpace.Opens.instFrame, TopologicalSpace.Opens.coe_himp, TopologicalSpace.Opens.coe_compl_eq_interior_compl, interior_compl]
+    match: same
+    note: >-
+      Opens X is the lattice of open sets, a frame by instFrame. coe_himp says that U ⇨ V
+      is the interior of U ⇨ V computed among sets, which is (X ∖ U) ∪ V;
+      coe_compl_eq_interior_compl gives ¬U, and interior_compl that the interior of the
+      complement is the complement of the closure. The joins and meets of families are
+      given by the lattice structure of Opens X.
+    checked: 2026-12-19
+
+def:heyting-homomorphism:
+  - decl: [HeytingHom, HeytingHomClass, map_compl]
+    match: definition
+    note: >-
+      A HeytingHom is a lattice homomorphism that preserves ⊥ and ⇨; the class
+      HeytingHomClass has the field map_himp, and map_compl says that such a map
+      preserves the pseudocomplement.
+    checked: 2026-12-19
+
+def:regular-element:
+  - decl: [Heyting.IsRegular, Heyting.Regular]
+    match: definition
+    note: >-
+      IsRegular a says aᶜᶜ = a, and Regular α is the type of the regular elements.
+    checked: 2026-12-19
+
+thm:regular-boolean:
+  - decl: [Heyting.isRegular_bot, Heyting.isRegular_top, Heyting.isRegular_compl, Heyting.IsRegular.inf, Heyting.IsRegular.himp, Heyting.Regular.gi, Heyting.Regular.toRegular, Heyting.Regular.coe_inf, Heyting.Regular.coe_sup, Heyting.Regular.coe_himp, Heyting.Regular.coe_compl, compl_compl_inf_distrib, compl_compl_himp_distrib]
+    match: partial
+    note: >-
+      The first five declarations give (1), except that IsRegular.himp asks that both a
+      and b be regular. gi is the Galois insertion of (2), with toRegular, the map
+      a ↦ aᶜᶜ, as its lower adjoint. Mathlib makes Regular α a Boolean algebra through an
+      unnamed instance, whose operations are those of (3) by coe_inf, coe_sup, coe_himp
+      and coe_compl. With compl_compl_inf_distrib and compl_compl_himp_distrib, toRegular
+      preserves meets and implications, but Mathlib does not state (4) as a homomorphism
+      of Heyting algebras.
+    checked: 2026-12-19
+
+def:lattice-filter:
+  - decl: [Order.PFilter, Order.PFilter.IsPrime]
+    match: definition
+    note: >-
+      A PFilter is a nonempty, downward directed and upward closed subset, which in a
+      lattice is the same as a filter of the entry. A PFilter is prime (IsPrime) if its
+      complement is an ideal, which in a lattice means that it is a prime filter.
+    checked: 2026-12-19
+
+lem:prime-filter:
+  - decl: [DistribLattice.prime_ideal_of_disjoint_filter_ideal, Order.Ideal.IsPrime.toPrimePair, Order.Ideal.PrimePair.F_isPrime]
+    match: general
+    note: >-
+      In a distributive lattice, an ideal I disjoint from a filter F is contained in a prime
+      ideal disjoint from F. Applied to the principal filter of a and the principal ideal of
+      b, it gives a prime ideal that contains b and not a, whose complement is a prime filter
+      by toPrimePair and F_isPrime.
+    checked: 2026-12-19

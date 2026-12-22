@@ -22,19 +22,16 @@ Usage:
       writes SITE/depgraph/; with --vaults, the folder where tools/obsidian/make_vaults.py
       wrote its vaults, also zips the vault of each area into its page's folder and the
       vault of the whole encyclopaedia into SITE/depgraph/, and links them from the
-      pages. If SITE/latex/ holds the LaTeX site, the introduction of each area there
-      gets a link to its graph.
-  python3 latex/tools/depgraph.py --myst-links
-      adds the same link to the introduction of each area in the MyST files; the workflow
-      runs it before `myst build` and restores the files afterwards.
+      pages.
 
-The graph of each entry is embedded in its page, in the dropdown under its title that
-msc/tools/pages.py writes (with graph_url and embed_url from here) for
+The graph of each entry is embedded in its page, and that of each area in its
+introduction, in the dropdown under the title that msc/tools/pages.py writes (with
+graph_url, embed_url, area_url and area_embed_url from here) for
 myst/tools/site_map.py and latex/tools/postprocess.py.
 
 The page keeps its view in the address (#entry=<source file of an entry> or
 #s=<label>), so that entries and statements can link to their place in the graph;
-with ?embed it shows only the graph and its bar, as in the entry pages.
+with ?embed it shows only the graph and its bar, as in these dropdowns.
 """
 import html
 import json
@@ -52,7 +49,6 @@ import site_map  # noqa: E402
 
 SITE_URL = layout.SITE
 REPO_URL = "https://github.com/eulogica/modernmath"
-LINK_TEXT = "its statements and what each rests on, with the links implied by others removed"
 
 
 def slug(part):
@@ -157,80 +153,22 @@ def graph_url(file, label=None, base=SITE_URL):
     statement `label`, or at the entry itself; `base` is the site's root, absolute or
     relative ("..", from the LaTeX site)."""
     where = f"#s={label}" if label else f"#entry={file}"
-    return f"{base}/depgraph/{slug(layout.part_of(file))}/{where}"
+    return f"{area_url(layout.part_of(file), base)}{where}"
 
 
 def embed_url(file, base=SITE_URL):
     """The address of the entry's graph, embedded (graph and bar only)."""
-    return f"{base}/depgraph/{slug(layout.part_of(file))}/?embed#entry={file}"
+    return f"{area_embed_url(layout.part_of(file), base)}#entry={file}"
 
 
-def link_html(href):
-    return (f'<p class="depgraph-link"><a href="{href}">Dependency graph</a> of this area: '
-            f'{html.escape(LINK_TEXT)}.</p>')
+def area_url(part, base=SITE_URL):
+    """The address of the graph of the area in this folder, opened at its entries."""
+    return f"{base}/depgraph/{slug(part)}/"
 
 
-def latex_links(site, src):
-    """Add the link to the introduction of each area on the LaTeX site."""
-    from bs4 import BeautifulSoup
-    done = 0
-    for e in src["entries"]:
-        if not (layout.is_intro(e["file"]) and e["file"] != layout.FRONT and e["label"]
-                and area_has_graph(layout.part_of(e["file"]))):
-            continue
-        page = site / "latex" / (e["label"].replace(":", "-") + ".html")
-        if not page.exists():
-            continue
-        soup = BeautifulSoup(page.read_text(encoding="utf-8"), "html.parser")
-        if soup.select_one("p.depgraph-link"):
-            continue
-        # The section's own heading, in the main text (the page header has an h1 too).
-        heading = soup.select_one("div.main-text h1, div.main-text h2")
-        if heading is None:
-            continue
-        heading.insert_after(BeautifulSoup(
-            link_html(f"../depgraph/{slug(layout.part_of(e['file']))}/"), "html.parser"))
-        page.write_text(str(soup), encoding="utf-8", newline="\n")
-        done += 1
-    return done
-
-
-def below_banner(lines, title):
-    """The line after the title of an area's introduction, or after the area's banner
-    that myst/tools/site_map.py puts under the title (the {image} blocks with the
-    class mm-area-banner), so that the banner comes first, as a chapter opener."""
-    at = title + 1
-    while True:
-        k = at
-        while k < len(lines) and not lines[k].strip():
-            k += 1
-        if k < len(lines) and lines[k].startswith("```{image}"):
-            end = next((m for m in range(k + 1, len(lines)) if lines[m].startswith("```")), None)
-            if end is not None and any("mm-area-banner" in l for l in lines[k:end]):
-                at = end + 1
-                continue
-        return at
-
-
-def myst_links():
-    """Add the link under the title (and banner) of each area's introduction in the MyST files."""
-    done = 0
-    for part, _, _ in layout.PARTS:
-        path = ROOT / layout.myst_rel(f"{part}/00-about")
-        if not path.exists() or not area_has_graph(part):
-            continue
-        lines = path.read_text(encoding="utf-8").split("\n")
-        if any("/depgraph/" in l for l in lines):
-            continue
-        for i, l in enumerate(lines):
-            if l.startswith("# "):
-                url = f"{SITE_URL}/depgraph/{slug(part)}/"
-                at = below_banner(lines, i)
-                lines[at:at] = ["", f"[Dependency graph]({url}) of this area: {LINK_TEXT}."]
-                break
-        path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
-        done += 1
-    print(f"Linked the dependency graph from the introductions of {done} areas (MyST)")
+def area_embed_url(part, base=SITE_URL):
+    """The address of the area's graph, embedded (graph and bar only)."""
+    return f"{area_url(part, base)}?embed"
 
 
 INDEX = """<!DOCTYPE html>
@@ -270,9 +208,6 @@ CC BY-NC-SA 4.0.</p>
 
 
 def main(argv):
-    if argv[:1] == ["--myst-links"]:
-        myst_links()
-        return
     if not argv or argv[0].startswith("-"):
         sys.exit(__doc__)
     site = Path(argv[0]).resolve()
@@ -322,9 +257,6 @@ def main(argv):
     (out / "index.html").write_text(INDEX.format(rows="\n".join(rows), vault=vault_note, repo=REPO_URL,
                                                  commit=commit, short=commit[:7], licence=layout.LICENCE,
                                                  licence_url=layout.LICENCE_URL), encoding="utf-8", newline="\n")
-    if (site / "latex").is_dir():
-        print(f"Linked the dependency graph from the introductions of {latex_links(site, src)} "
-              "areas (LaTeX)")
 
 
 if __name__ == "__main__":

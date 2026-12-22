@@ -110,7 +110,6 @@ jobs:
           npm install -g mystmd
           python3 tools/source_links.py
           python3 tools/site_map.py
-          python3 ../latex/tools/depgraph.py --myst-links
           myst build --html
           git checkout -- .
           mkdir -p "$GITHUB_WORKSPACE/_site"

@@ -1,7 +1,8 @@
 # Reads, with Lean, the Mathlib declarations that formal/links/ links to (see
 # formal/README.md): the axioms they rest on and the dependencies among them (not their
-# code or signatures, which ModernMath does not copy). The result, formal/data/mathlib-lean.json, is uploaded as an artifact
-# to be committed; the site shows it on the tag pages and on the formalisation page.
+# code or signatures, which ModernMath does not copy). The result,
+# formal/data/mathlib-lean.json, is uploaded as an artifact to be committed; the site
+# shows it on the tag pages and on the formalisation page.
 name: Read Mathlib with Lean
 
 on:

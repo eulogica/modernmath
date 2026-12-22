@@ -98,7 +98,10 @@ topological spaces satisfies the hypotheses of
 coseparating object, by Urysohn's lemma. The left adjoint sends a space $X$ to
 the closure $\beta X$ of the image of the canonical map from $X$ to the
 product $\prod_{\mathrm{Top}(X,[0,1])}[0,1]$, which is its Stone–Čech
-compactification (Example 4.6.12 of {cite}`Riehl2016`).
+compactification (Example 4.6.12 of {cite}`Riehl2016`); see
+{prf:ref}`def-stone-cech-compactification` and
+{prf:ref}`prop-stone-cech-cube`. The adjunction is the universal property of
+{prf:ref}`thm-stone-cech-universal`.
 :::
 
 :::{prf:corollary}

@@ -30,7 +30,7 @@ use to point to the code and to draw the proof trees. The site shows them:
 | `sources.yaml` | the libraries (Mathlib, Tau Ceti) and lists used, each pinned to a commit, with its licence; and ModernMath's own library (`modernmath`), read from this repository |
 | `links/<area>.yaml` | for statements of the entries of an area, the declarations that formalise them, checked by hand |
 | `data/<source>.json` | where the linked declarations of Mathlib (`mathlib.json`) and Tau Ceti (`tauceti.json`) are at the pinned commit: file, module and lines, for the links to their source; their kind; Mathlib's `@[wikidata]` and `@[stacks]` tags; and the entries of Mathlib's lists of theorems that name them (`tools/locate.py`). No code, docstring or file notice: those stay in the library |
-| `data/mathlib-lean.json` | what Lean itself says about them: kind, axioms, dependencies (`lean/Extract.lean`) |
+| `data/<source>-lean.json` | what Lean itself says about them (`mathlib-lean.json`, `tauceti-lean.json`): kind, axioms, dependencies (`lean/Extract.lean`) |
 | `vendor/1000-plus/` | the [1000+ theorems](https://1000-plus.github.io) data (public domain), compacted to one JSON file |
 | `tools/` | `formal.py` (read by the site tools), `locate.py`, `check.py`, `suggest.py`, `lean_data.py`, `certify.py`, `ledger.py`, `formalization_yaml.py`, `roadmap.py` (writes the entries as roadmaps for Tau Ceti: LEAN-PLAN.md, "Exporting to Tau Ceti as roadmaps") |
 | `roadmap-audit/` | the audit of `tools/roadmap.py` of 21 December 2026: its report, the reconciliation of its figures, the obligations it leaves to the maintainers, and the findings of the agent that reviewed its repair |
@@ -91,11 +91,12 @@ The rules are those of the encyclopaedia (AGENTS.md, "Rules for content"):
    `python3 tools/check.py`. Commit `links/` and `data/`.
 4. A push that changes `links/` runs the workflow *Read Mathlib with Lean*
    (`.github/workflows/formal.yml`). Download its artifact and commit
-   `data/mathlib-lean.json`.
+   `data/mathlib-lean.json`. For links to Tau Ceti, write `data/tauceti-lean.json` by hand
+   ("Mathlib first, then Tau Ceti").
 
 ## The ledger
 
-`LEDGER.md` lists every declaration of Lean code that ModernMath contains or shows, in
+`LEDGER.md` lists every declaration of Lean code that ModernMath contains or links to, in
 two groups: (1) native to ModernMath and not reviewed by a person; (2) native to
 ModernMath and reviewed by a person, or imported from Mathlib, whose maintainers review
 its code before it is merged, or from Tau Ceti, whose code ModernMath accepts without
@@ -228,7 +229,7 @@ that was taken from Tau Ceti, the link and the imports move to Mathlib, as Tau C
 itself defers to Mathlib. A link to Tau Ceti is written and checked like a link to
 Mathlib, with `source: tauceti`, and counts like one: ModernMath accepts Tau Ceti's code
 and its checks without review, as it accepts Mathlib's, so a link to Tau Ceti with match
-`same` or `general` certifies its result (LEAN-PLAN.md, "Decided"). Its code is read from
+`same` or `general` certifies its result (LEAN-PLAN.md, "Decided"). Its place is read from
 a checkout of Tau Ceti at the commit pinned in `sources.yaml`:
 
     git clone --filter=blob:none https://github.com/TauCetiProject/TauCeti t
@@ -237,6 +238,20 @@ a checkout of Tau Ceti at the commit pinned in `sources.yaml`:
 
 Both sites then link to its documentation and to its source at that commit, as for
 Mathlib.
+What Lean says about the linked declarations (kind, axioms, dependencies:
+`data/tauceti-lean.json`) is read as for Mathlib, by `lean/Extract.lean`, but by hand, since
+Tau Ceti publishes no compiled files and its root module imports nothing. In the Lake
+project `lean/`, which requires Tau Ceti and Mathlib at the pinned commits:
+
+    python3 formal/tools/lean_data.py input tauceti   # lean/decls.txt, lean/ExtractTauCeti.lean
+    cd formal/lean && lake exe cache get
+    lake build $(sed -n 's/^import \(TauCeti\..*\)/\1/p' ExtractTauCeti.lean)
+    lake env lean ExtractTauCeti.lean                 # lean/out.json
+    cd ../.. && python3 formal/tools/lean_data.py output tauceti
+
+Run them again whenever the links to Tau Ceti or its pin change: the roadmap exporter
+accepts a declaration of Tau Ceti, like one of Mathlib, as a supplier only when its axioms
+are recorded and are among `propext`, `Classical.choice` and `Quot.sound`.
 The Lean library imports Tau Ceti at that commit, with Mathlib at the commit of Tau
 Ceti's `lake-manifest.json`, so that both are compiled against the same Mathlib
 (`lean/lakefile.toml`; LEAN-PLAN.md, "Importing Mathlib and Tau Ceti"). LEAN-PLAN.md also
@@ -249,8 +264,8 @@ Another Lean library, for instance the formalisation project behind a blueprint,
 is added to `sources.yaml` with `kind: lean`, its repository, commit, licence and
 the patterns of its documentation and source links. Its links name it in
 `source:`, and `tools/locate.py <checkout> <source>` reads where its declarations are.
-The Lean extraction reads Mathlib only, for now. As for Mathlib, nothing of the library
-is copied into ModernMath; say its licence in `sources.yaml` all the same.
+The Lean extraction reads Mathlib and Tau Ceti only, for now. As for these, nothing of the
+library is copied into ModernMath; say its licence in `sources.yaml` all the same.
 
 ## Credits and licences
 
@@ -285,7 +300,8 @@ Strict mode checks the raw source graph as well as a single graph over the writt
 roadmap directories, and detects cross-area cycles. In both modes the written `*Needs:*`
 paragraphs are compared with the source graph, so that a dependency that rendering
 would omit, including one reached through a remark, is a problem. It accepts a library
-supplier only when its covering link agrees with the pinned declaration inventories; an
+supplier only when its covering link agrees with the pinned declaration inventories, which
+must record the axioms of each declaration (Mathlib's and Tau Ceti's alike); an
 external roadmap reference remains a required target, not a proved supplier. This is
 metadata and dependency validation, not a Lean build.
 

@@ -22,18 +22,23 @@ on it.
 
 If $G$ is discrete, every bounded function on $G$ is right uniformly
 continuous, so $\mathrm{RUC}_b(G)=\ell^\infty(G)$, and $S(G)$ is the
-Stone–Čech compactification $\beta G$.
+Stone–Čech compactification $\beta G$
+({prf:ref}`def-stone-cech-compactification`).
 :::
 
-:::{prf:proposition}
+For groups, Balcar and Franek credit the next result to Ellis
+(p. 1698 of {cite}`BalcarFranek1997`); they prove it for every discrete semigroup.
+
+:::{prf:proposition} Theorem 3.3 of {cite}`BalcarFranek1997`
 :label: prop-extremely-disconnected
 
 If $G$ is discrete, then $M(G)$ is extremely disconnected: the closure of
-every open subset is open.
+every open subset is open ({prf:ref}`def-extremally-disconnected`).
 :::
 
 :::{prf:proof}
-The space $\beta G$ is extremely disconnected, and by
+The space $\beta G$ is extremely disconnected
+({prf:ref}`cor-stone-cech-extremally-disconnected`), and by
 {prf:ref}`prop-minimal-ideals` there is a retraction
 $r\colon\beta G\to M$ onto a minimal subflow $M\cong M(G)$. Let $U\subseteq M$
 be open and $V=r^{-1}(U)$, so that $U\subseteq V$ and $r(V)=U$. Then
@@ -63,7 +68,7 @@ Boolean algebra with all its automorphisms is a minimal system
 {cite}`BalcarBlaszczyk1990`.
 :::
 
-:::{prf:corollary}
+:::{prf:corollary} Balcar–Błaszczyk; Theorem 6.6(2) of {cite}`BalcarFranek1997`
 :label: cor-discrete-cohen
 
 Let $G$ be a countably infinite discrete group. Then $M(G)$ is homeomorphic to

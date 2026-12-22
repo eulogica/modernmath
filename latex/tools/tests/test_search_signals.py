@@ -3,6 +3,7 @@ addresses, the sitemap), and under what title and description.
 
 Run with ``python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'``.
 """
+import importlib.util
 import io
 import re
 import sys
@@ -19,6 +20,7 @@ for folder in ("latex", "myst", "msc"):
     sys.path.insert(0, str(ROOT / folder / "tools"))
 
 import check_site  # noqa: E402
+import depgraph  # noqa: E402
 import head_tags  # noqa: E402
 import layout  # noqa: E402
 import pages  # noqa: E402
@@ -28,9 +30,14 @@ import sitemap  # noqa: E402
 with mock.patch.object(sys, "argv", ["postprocess.py", "unused"]):
     import postprocess  # noqa: E402
 
+# myst/tools/site_map.py has the name of latex/tools/site_map.py, which it imports.
+SPEC = importlib.util.spec_from_file_location("myst_site_map", ROOT / "myst" / "tools" / "site_map.py")
+myst_site_map = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(myst_site_map)
+
 STEM = "22-topological-groups/01-topological-groups"
 LATEX_PAGE = """<html><head><title>T</title></head><body><div class="main-text">
-<h1 id="sec:x">1 Topological groups</h1><p class="source-links">Source</p>
+<h1 id="sec:x">1 Topological groups</h1>
 <p class="fold-note">Proofs</p><p id="opening">A topological group is a group.</p>
 <p id="second">More of the opening.</p>
 <div class="definition_thmwrapper theorem-style-definition">Definition 1.1</div>
@@ -110,7 +117,7 @@ class EntryInfoTest(unittest.TestCase):
 
     def test_the_latex_dropdown(self):
         info = soup_of(pages.entry_info_html(self.tree, STEM)).details
-        self.assertEqual(info["class"], ["mm-entry-info"])
+        self.assertEqual(info["class"], ["mm-entry-info", "mm-fold"])
         self.assertEqual(info.summary.get_text(), "MSC2020 codes and dependency graph")
         hrefs = [a["href"] for a in info.find_all("a")]
         self.assertEqual(hrefs, [pages.url(c) for c in (self.entry["primary"], *self.entry["secondary"])]
@@ -127,15 +134,77 @@ class EntryInfoTest(unittest.TestCase):
         self.assertNotIn("The dependency graph of this entry", info.get_text())
 
 
+class AreaInfoTest(unittest.TestCase):
+    """The same dropdown in the introduction of an area that holds entries: the class of the
+    area, the graph of the area, and the links to it and to the area in the atlas."""
+    PART = "22-topological-groups"
+
+    @classmethod
+    def setUpClass(cls):
+        cls.tree = pages.Tree()
+        cls.graph = "/depgraph/topological-groups/"
+        cls.title = cls.tree.title("22-XX")
+
+    def test_the_myst_dropdown(self):
+        self.assertEqual(pages.area_info_markdown(self.tree, self.PART).split("\n"), [
+            "::::{dropdown} MSC2020 codes and dependency graph",
+            f"[22-XX {pages.markdown(self.title)}](https://modernmath.com/msc/22-XX/)", "",
+            f":::{{iframe}} https://modernmath.com{self.graph}?embed", ":width: 100%",
+            f":title: Dependency graph of {pages.plain(self.title)}", ":::", "",
+            f"Show this area in [its full dependency graph](https://modernmath.com{self.graph}) "
+            "or [in the atlas](https://modernmath.com/atlas/#area=topological-groups).", "::::"])
+
+    def test_the_latex_dropdown(self):
+        info = soup_of(pages.area_info_html(self.tree, self.PART)).details
+        self.assertEqual(info["class"], ["mm-entry-info", "mm-fold"])
+        self.assertEqual(info.summary.get_text(), "MSC2020 codes and dependency graph")
+        self.assertEqual([a["href"] for a in info.find_all("a")],
+                         ["/msc/22-XX/", f"..{self.graph}", "/atlas/#area=topological-groups"])
+        self.assertEqual(info.iframe["src"], f"..{self.graph}?embed")
+
+    def test_the_class_of_every_area_is_in_the_tree(self):
+        for part, _, _ in layout.PARTS:
+            self.assertIn(f"/msc/{part[:2]}-XX/", pages.area_info_markdown(self.tree, part))
+
+    def test_it_comes_under_the_banner_of_the_area_once(self):
+        banner = ["```{image} ../../images/x-banner.svg", ":class: mm-area-banner mm-area-banner-light", "```"]
+        info = pages.area_info_markdown(self.tree, self.PART)
+        for above in ([], [""] + banner, [""] + banner + [""] + banner):
+            text = "\n".join(["(sec-x)=", "# Area", *above, "", "This area is an area."])
+            placed = myst_site_map.place_info(text, info)
+            self.assertEqual(placed, "\n".join(
+                ["(sec-x)=", "# Area", *above, "", info, "", "", "This area is an area."]))
+            self.assertIsNone(myst_site_map.place_info(placed, info))
+
+    def test_only_an_area_that_holds_entries_has_a_graph(self):
+        held = {stem.split("/")[0] for stem in self.tree.entries}
+        for part, _, _ in layout.PARTS:
+            self.assertEqual(depgraph.area_has_graph(part), part in held, part)
+
+
 class LatexPagesTest(unittest.TestCase):
+    def test_the_introduction_of_an_area_has_the_dropdown_under_its_title(self):
+        soup = soup_of(LATEX_PAGE)
+        postprocess.place_area(soup.h1, pages.Tree(), "22-topological-groups")
+        postprocess.name_twin(soup, "22-topological-groups/00-about")
+        order = [" ".join(el.get("class") or [el.get("id", "")])
+                 for el in soup.find("div", class_="main-text").find_all(True, recursive=False)]
+        self.assertEqual(order[:4], ["msc-path mm-crumbs", "sec:x", "mm-entry-info mm-fold", "fold-note"])
+
     def test_an_entry_shows_its_codes_and_graph_folded_under_its_title(self):
         soup = soup_of(LATEX_PAGE)
-        postprocess.place_entry(soup.h1, pages.Tree(), STEM)
+        tree = pages.Tree()
+        postprocess.place_entry(soup.h1, tree, STEM)
         order = [" ".join(el.get("class") or [el.get("id", "")])
-                 for el in soup.h1.find_next_siblings()]
-        self.assertEqual(order, ["msc-path mm-crumbs", "mm-entry-info", "opening", "second",
-                                 "source-links", "fold-note",
+                 for el in soup.find("div", class_="main-text").find_all(True, recursive=False)]
+        self.assertEqual(order, ["msc-path mm-crumbs", "sec:x", "mm-entry-info mm-fold", "opening",
+                                 "second", "fold-note",
                                  "definition_thmwrapper theorem-style-definition"])
+        # The breadcrumb in the words of the menu: the area, then codes and titles.
+        area, sub, subject = tree.path(STEM)[1:-1]
+        self.assertEqual([a.get_text() for a in soup.find("p", class_="mm-crumbs").find_all("a")],
+                         ["ModernMath", "Topological groups, Lie groups", f"{sub} {tree.title(sub)}",
+                          f"{subject} {tree.title(subject)}", "MyST version of this entry"])
 
     def test_an_entry_names_its_myst_page_as_canonical_and_links_to_it_once(self):
         soup = soup_of(LATEX_PAGE)
@@ -154,6 +223,8 @@ class LatexPagesTest(unittest.TestCase):
         postprocess.name_twin(soup, "22-topological-groups/00-about")
         self.assertEqual(soup.find("link", rel="canonical")["href"], layout.SITE + "/topological-groups/")
         self.assertEqual(len(soup.find_all("a", href="/topological-groups/")), 1)
+        self.assertEqual(soup.find("p", class_="mm-crumbs").get_text(),
+                         "ModernMath › Topological groups, Lie groups · MyST version of this page")
 
     def test_so_does_the_page_of_every_area_which_has_only_its_title(self):
         part = '<html><head></head><body><div class="main-text"><h1>7 Area</h1></div></body></html>'

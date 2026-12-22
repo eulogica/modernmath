@@ -52,9 +52,10 @@ FRONT = "00-modernmath"
 # 1,296 tags each); an area whose block fills up is given a second one, as a tuple
 # ("Z3", "ZJ"), and tags.py takes the first block of the tuple that has room. The
 # blocks 0-8 belonged to the nine parts that the areas replaced (2 December 2026); the
-# tags they assigned keep naming their items. Blocks 0-Y and Z0-ZI are already
-# assigned; new areas use an unassigned block under Z (currently ZJ-ZZ). Check
-# PARTS before allocation, and never reuse an assigned or legacy prefix.
+# tags they assigned keep naming their items. Blocks 0-Y and Z0-ZI are assigned. The
+# 17 blocks ZJ-ZZ are for the 15 areas of MSC2020 still without one, each taking the
+# first free block when it is added, and then for second blocks; the areas 00, 01 and
+# 97 get none (AGENTS.md, "Permanent tags"). Never reuse an assigned or legacy prefix.
 PARTS = [
     ("03-mathematical-logic", "Mathematical logic and foundations", "9"),  # 03-XX, tags 9...
     ("05-combinatorics", "Combinatorics", "L"),  # 05-XX, tags L...
