@@ -63,6 +63,11 @@ it opens on:
 * **The last line** links to the entry in the full graph of its area and in the atlas.
   There is no link to the tree of ModernMath.
 
+The introduction of an area, such as
+[functional analysis](https://modernmath.com/functional-analysis/), has the same dropdown
+once the area holds entries: the code of the area, the graph of the area, and links to the
+full graph and to the area in the atlas.
+
 The build writes all of it, so do not write it in the sources. The codes come from the
 entry's line in `msc/entries.tsv`: its stem, its primary code, then its secondary codes.
 To change the codes of an entry, change that line. A new entry needs its line before the

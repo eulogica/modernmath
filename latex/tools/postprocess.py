@@ -17,7 +17,8 @@ Adds, on top of plasTeX + plastexdepgraph:
   * above the title of every entry, the path from the root of the tree of ModernMath to
     the subject of its primary MSC2020 code, and under the title a dropdown with its codes,
     its dependency graph and the links to its place in the dependency graph of its area and
-    in the atlas (msc/tools/pages.py);
+    in the atlas, and under the title of the introduction of an area that holds entries the
+    same dropdown for the area (msc/tools/pages.py);
   * after every statement, the flag of a result and a dropdown with its dependencies and
     links, and then its proof, folded;
   * at the foot of every page a dropdown with the note on the formalisation of the entry,
@@ -839,6 +840,12 @@ def place_entry(heading, tree, stem):
         put(node)
     heading.insert_before(frag(msc_pages.crumbs_html(tree, stem))[0])
     heading.insert_after(frag(msc_pages.entry_info_html(tree, stem))[0])
+
+
+def place_area(heading, tree, part):
+    """Put under the title of an area's introduction the same dropdown, for the area: its
+    class of MSC2020 and its dependency graph."""
+    heading.insert_after(frag(msc_pages.area_info_html(tree, part))[0])
 
 
 def name_twin(soup, stem):
@@ -2100,6 +2107,18 @@ def main():
         place_entry(heading, tree, stem)
         placed += 1
     print(f"place in the tree of ModernMath on the pages of {placed} of {len(tree.entries)} entries")
+
+    # The introduction of each area that holds entries, and so has a graph, has the same
+    # dropdown, for the area.
+    placed = 0
+    for part, _, _ in layout.PARTS:
+        soup = pages.get(page_of_file.get(f"{part}/00-about"))
+        main_text = soup.find("div", class_="main-text") if soup else None
+        heading = main_text.find(["h1", "h2"]) if main_text else None
+        if heading and depgraph.area_has_graph(part):
+            place_area(heading, tree, part)
+            placed += 1
+    print(f"codes and dependency graph in the introductions of {placed} areas")
 
     # The foot of every page, folded: its source, date, copies, licence and references.
     changed = dates.modified()
