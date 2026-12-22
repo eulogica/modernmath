@@ -14,7 +14,7 @@ has 45 sub-areas, 274 roadmaps and 3,101 sections. Its written *Needs* still agr
 the source graph: 8,158 dependencies, none omitted, none to a later layer, and no cycle.
 Tau Ceti's reader finds the same 7,282 edges as ModernMath's. A1, B2 and the counts in
 D1 give the figures of that check. A2, A3 and B1 were unchanged, and the other items were
-not rechecked. B1 has since been closed.
+not rechecked. B1, C1 and C2 have since been closed.
 
 ## A. Layer ordering
 
@@ -120,19 +120,53 @@ the other is named `CompactOperators` again.
 
 ## C. Supplier evidence
 
-**C1. No axiom audit for Tau Ceti declarations.** `formal/inventories/tauceti.json` (62
-declarations) records no axioms. The report gives `axioms: null` for each Tau Ceti
-declaration. The Mathlib inventory (`mathlib-lean.json`) records only `propext`,
-`Classical.choice` and `Quot.sound`, and the exporter now rejects any other axiom.
-*To close:* extract `#print axioms` for the Tau Ceti declarations at the pin and record
-them in the inventory.
+**C1. Axiom audit for Tau Ceti declarations (closed on 21 December 2026).** The Tau Ceti
+inventory, `formal/data/tauceti.json` (this item first called the folder
+`formal/inventories/`), recorded no axioms for its declarations, then 62 and now 81, and the
+exporter took a missing record for an empty one. They now have a Lean shard,
+`formal/data/tauceti-lean.json`, written as `mathlib-lean.json` is: signature, axioms
+(`#print axioms`) and dependencies, read with Lean 4.37.0-rc1 at Tau Ceti `860c6c9`, and again
+at the new pin `f98bd9c3c` (C2) with the same result, by `formal/lean/Extract.lean` through `formal/tools/lean_data.py input tauceti` and
+`output tauceti` ([TAUCETI-PIN.md](TAUCETI-PIN.md)). Lean found all 81. 74 rest on `propext`,
+`Classical.choice` and `Quot.sound`, one on `propext` and `Quot.sound`, one on `Quot.sound`
+and five on none; none on `sorryAx` or another axiom. The exporter now applies one rule to
+Mathlib and Tau Ceti: a covering declaration needs an axiom record, all of whose axioms are
+standard (`test_a_declaration_without_an_axiom_audit_is_rejected`,
+`test_tau_ceti_declarations_meet_the_axiom_rule_of_mathlib`); so the report gives a list of
+axioms, never `null`, for every supplier. The rule found one Mathlib declaration without a
+record: the links write `FirstOrder.Language.Ultraproduct.«structure»`, which Lean prints
+as `...Ultraproduct.structure`, the key of `mathlib-lean.json`. `lean_data.py` now keys both
+shards by the spelling of the links; the Mathlib declarations were read again with Lean
+(at `9a422c5`, outside the workflow), and the new `mathlib-lean.json` differs from the old
+only in that key and the 23 `uses_linked` lists that name it. All 659 covering links to
+Mathlib and 20 to Tau Ceti pass the check, as before. *Still open:* no workflow writes the
+Tau Ceti shard. It must be written again by hand (formal/README.md, "Mathlib first, then
+Tau Ceti") when the links to Tau Ceti or its pin change; until then a new covering link to
+Tau Ceti is not accepted as a supplier.
 
-**C2. Pin difference.** ModernMath pins Tau Ceti `860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1`.
-TauCetiRoadmap `a47988c` builds against Tau Ceti `f98bd9c208db35fc8f57a4d28b8c152fb83008`.
-The Mathlib pins agree (`9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52`). Whether the cited Tau
-Ceti declarations exist unchanged at `f98bd9c` was not checked, because that revision was
-not fetched. `--tauceti-roadmap` prints the difference as a note. *To close:* re-extract
-the Tau Ceti inventory at the pin TauCetiRoadmap uses, or move ModernMath's pin to it.
+**C2. Pin difference (closed on 21 December 2026).** ModernMath pinned Tau Ceti
+`860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1`. TauCetiRoadmap `a47988c` builds against Tau Ceti
+`f98bd9c3c208db35fc8f57a4d28b8c152fb83008` (its `lake-manifest.json`; this item first quoted
+it as `f98bd9c208db…`, without the `3c`, which names no commit), and so does the head of its
+`main` on 21 December 2026, `c1c913c`. The Mathlib pins agree
+(`9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52`), as do the Lean toolchains and all the other
+packages. `860c6c9` is an ancestor of `f98bd9c3c`, 1,290 commits earlier. All 81 Tau Ceti
+declarations of the inventory were read with Lean at both commits: each exists at
+`f98bd9c3c` with the same kind, printed signature and type, and the same proof or body and
+axioms; `formal/tools/locate.py` finds the same code for each, and only
+`TauCeti.RelationalConfiguration.instMulActionPerm` moves, from line 422 to line 430. The
+files of ModernMath's own Lean code that import Tau Ceti compile against `f98bd9c3c`
+([TAUCETI-PIN.md](TAUCETI-PIN.md), with the table). On the maintainer's decision ModernMath
+now pins Tau Ceti `f98bd9c3c` (`formal/sources.yaml`, `formal/lean/lakefile.toml`).
+`locate.py` and the Tau Ceti Lean data were run again at it: the inventory changes only in
+its commit and the lines of `instMulActionPerm`, `tauceti-lean.json` only in its commit. The
+link of `def:logic-action`, which names `instMulActionPerm`, was read again against the
+definition and its check date updated; the ledger and `formal/lean/formalization.yaml` were
+rewritten. With equal pins `--tauceti-roadmap` prints no pin note. *Not done:* ModernMath's
+whole Lean library (`formal/lean`) was not built and `lake comparator` was not run at the
+new pin here. `.github/workflows/certify.yml` does both (`lake build ModernMath`, then
+`lake comparator`) on a pull request or a push to `main` that changes `formal/lean/`, as
+this change does.
 
 **C3. Matches are reviewed metadata.** A `same`, `general` or `definition` link is checked
 for consistency: a covering match, a valid past date, every declaration present in the
@@ -165,8 +199,8 @@ exported signature file is not a formalisation.
 
 **D2. Compilation.** Four files were compiled with `lake env lean`: the 2 above and the
 stubs of PolishGroupActions and DynamicalLengthCartanPairs. The toolchain was Lean
-4.37.0-rc1 with Mathlib `9a422c5` and Tau Ceti `860c6c9`, ModernMath's pins, not Tau Ceti
-`f98bd9c` (C2). All four exit 0 with no errors. The only warnings are
+4.37.0-rc1 with Mathlib `9a422c5` and Tau Ceti `860c6c9`, ModernMath's pins at the time, not
+Tau Ceti `f98bd9c3c`, its pin since (C2). All four exit 0 with no errors. The only warnings are
 "declaration uses `sorry`": 13 in `BairePrinciples`, one per theorem, and 1 in
 `BorelReducibility`. The stubs give none. Compiling shows that the signatures elaborate.
 It says nothing about whether they state the ModernMath results, and nothing is proved.

@@ -148,9 +148,16 @@ def untex(text, superscripts=True):
                   lambda m: _math(m.group(1) or m.group(2), superscripts), text)
 
 
+# \texorpdfstring{as the page shows it}{for the bookmarks of the PDF}, with braces in either.
+ARGUMENT = r"\{((?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*)\}"
+TEXORPDF = re.compile(r"\\texorpdfstring\s*" + ARGUMENT + r"\s*" + ARGUMENT)
+
+
 def plain(tex):
-    """A title as plain text: citations dropped, TeX reduced to letters and symbols."""
-    s = re.sub(r"~?(?:\\protect\s*)?\\cite[pt]?\*?(?:\[[^\]]*\])*\{[^}]*\}", "", tex or "")
+    """A title as plain text: citations dropped, TeX reduced to letters and symbols. Of
+    \\texorpdfstring{$\\ell^1$}{l1} it keeps the first, as the page shows it: ℓ¹."""
+    s = TEXORPDF.sub(r"\1", tex or "")
+    s = re.sub(r"~?(?:\\protect\s*)?\\cite[pt]?\*?(?:\[[^\]]*\])*\{[^}]*\}", "", s)
     s = re.sub(r"\\protect\b\s*", "", s)
     s = re.sub(r"\\([`'^\"~=.]|[vuHcr](?=[{\s]))\s*\{?([A-Za-z])\}?",
                lambda m: unicodedata.normalize("NFC", m.group(2) + ACCENTS[m.group(1)]), s)

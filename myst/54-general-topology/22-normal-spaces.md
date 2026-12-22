@@ -245,7 +245,7 @@ discrete as a subspace.
 
 Consequently, a separable space that contains a closed discrete subspace of cardinality at
 least $2^{\aleph_0}$ is not normal; for $T_1$ spaces this is
-Corollary 2.1.10 of {cite}`Engelking1989`.
+Corollary 2.1.10 of {cite}`Engelking1989`. This goes back to Theorem 1 of {cite}`Jones1937`.
 :::
 
 :::{prf:proof}
