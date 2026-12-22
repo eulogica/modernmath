@@ -12,9 +12,6 @@ Filters, ultrafilters and their images are those of Definitions~\ref{def:ultrafi
 of Proposition~\ref{prop:ultrafilter-images}; compact sets are those of Definition~\ref{def:compact-space}. The number of
 the points of the space is computed in Theorem~\ref{thm:number-of-ultrafilters}.
 
-The statements are formalised in Mathlib, in the files \texttt{Topology/Compactification/StoneCech.lean}, by Reid Barton,
-and \texttt{Topology/Maps/Proper/UniversallyClosed.lean}, by Anatole Dedecker and Etienne Marion.
-
 \begin{definition}[Ultrafilter space]\label{def:ultrafilter-space}
 \uses{def:ultrafilter, def:topological-basis, def:generated-topology, prop:topological-basis, prop:ultrafilter-properties}
 Let $X$ be a set and $\operatorname{Ult}(X)$ the set of the ultrafilters on $X$. For $A\subseteq X$ let
@@ -139,3 +136,8 @@ $(x,u)\in F$. Then $z\in U$ and $z\in X\setminus U$, a contradiction.
 For a continuous map $f$, Definition~\ref{def:proper-map} asks that $f\times\mathrm{id}_Z$ be closed for all topological
 spaces $Z$. By Proposition~\ref{prop:proper-map-ultrafilter-space} one compact Hausdorff space $Z$, which depends only on the set
 $X$, is enough.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files \texttt{Topology/Compactification/StoneCech.lean}, by Reid Barton,
+and \texttt{Topology/Maps/Proper/UniversallyClosed.lean}, by Anatole Dedecker and Etienne Marion.

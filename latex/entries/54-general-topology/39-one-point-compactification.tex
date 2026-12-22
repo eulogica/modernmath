@@ -17,10 +17,6 @@ that this is possible in only one way \cite[Fundamentalsatz~1]{Alexandroff1924}.
 \cite[Definition~19.2]{Willard1970} and \cite[Theorem~3.5.11]{Engelking1989} the space $X$ is a locally compact
 Hausdorff space that is not compact; Engelking calls the new space the Alexandroff compactification.
 
-The statements are formalised in Mathlib, in the files \texttt{Topology/Compactification/OnePoint/Basic.lean}, by
-Yourong Zang and Yury Kudryashov, and \texttt{Topology/Compactification/OnePoint/Sphere.lean}, by Bjørn Kjos-Hanssen
-and Oliver Nash.
-
 \begin{definition}[One-point compactification]\label{def:one-point-compactification}
 \uses{def:topological-space, def:compact-space, prop:compact-sets, prop:open-closed-sets}
 Let $X$ be a topological space and $\infty$ an object that is not a point of $X$. The \emph{one-point compactification}
@@ -258,3 +254,9 @@ $u\mapsto\|u\|$ on $\mathbb{R}^n$ are equivalent (Theorem~\ref{thm:finite-dimens
 Proposition~\ref{prop:one-point-extension} the spaces $V^{+}$ and $H^{+}$ are homeomorphic, and $H^{+}$ is homeomorphic to $S$ by
 (1).
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files \texttt{Topology/Compactification/OnePoint/Basic.lean}, by
+Yourong Zang and Yury Kudryashov, and \texttt{Topology/Compactification/OnePoint/Sphere.lean}, by Bjørn Kjos-Hanssen
+and Oliver Nash.

@@ -17,11 +17,6 @@ Section 5.1 of {cite}`Engelking1989` are moreover Hausdorff spaces, and those of
 regular. Compact spaces are those of [](#sec-compact-spaces). Partitions of unity are in
 [](#sec-partitions-of-unity).
 
-The statements are formalised in Mathlib, in the files `Topology/LocallyFinite.lean` and
-`Topology/Compactness/LocallyFinite.lean`, by Yury Kudryashov,
-`Topology/Compactness/Paracompact.lean`, by Reid Barton and Yury Kudryashov, and
-`Topology/Compactness/SigmaCompact.lean`, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov.
-
 :::{prf:definition} Locally finite family
 :label: def-locally-finite-family
 
@@ -225,3 +220,10 @@ $x$ that are contained in some $U_i$. This is a fundamental system of neighbourh
 $F=X$ is a locally finite open refinement of $(U_i)$. The last assertion follows from
 {prf:ref}`thm-locally-compact-sigma-compact`.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files `Topology/LocallyFinite.lean` and
+`Topology/Compactness/LocallyFinite.lean`, by Yury Kudryashov,
+`Topology/Compactness/Paracompact.lean`, by Reid Barton and Yury Kudryashov, and
+`Topology/Compactness/SigmaCompact.lean`, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov.

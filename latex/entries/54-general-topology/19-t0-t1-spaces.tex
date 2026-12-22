@@ -19,11 +19,6 @@ condition $R_0$ is stated as in Mathlib. For a point $x$ of a topological space,
 $\mathcal{N}(x)$ is its neighbourhood filter (Definition~\ref{def:neighbourhood}), and
 a point is \emph{isolated} if $\{x\}$ is open.
 
-The statements are formalised in Mathlib, in the files
-\texttt{Topology/Inseparable.lean}, by Andrew Yang and Yury Kudryashov,
-\texttt{Topology/NhdsKer.lean}, by Yaël Dillies and Yury Kudryashov, and
-\texttt{Topology/Separation/Basic.lean}, by Johannes Hölzl and Mario Carneiro.
-
 \begin{definition}[Specialisation, inseparable points]\label{def:specialisation}
 \uses{def:neighbourhood, prop:neighbourhood-axioms}
 Let $X$ be a topological space and $x,y\in X$. The point $x$ \emph{specialises to} $y$,
@@ -545,3 +540,10 @@ $y\rightsquigarrow x$ (Proposition~\ref{prop:neighbourhood-kernel}).
 Proposition~\ref{prop:specialisation-maps}. Since $X_0$ is $T_0$, it is $R_0$ if and only
 if it is $T_1$, by Theorem~\ref{thm:t1-criteria}.
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+\texttt{Topology/Inseparable.lean}, by Andrew Yang and Yury Kudryashov,
+\texttt{Topology/NhdsKer.lean}, by Yaël Dillies and Yury Kudryashov, and
+\texttt{Topology/Separation/Basic.lean}, by Johannes Hölzl and Mario Carneiro.

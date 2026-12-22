@@ -16,12 +16,6 @@ second convention, and say so. Products of compact spaces are in
 [](#sec-products-of-compact-spaces), and compact sets in Hausdorff and regular
 spaces in [](#sec-compact-hausdorff-spaces).
 
-The statements are formalised in Mathlib, in the files
-`Topology/Compactness/Compact.lean`, by Johannes Hölzl, Mario Carneiro and Yury
-Kudryashov, `Topology/Compactness/Bases.lean`, by Andrew Yang and Dagur Asgeirsson,
-`Topology/Compactness/NhdsKer.lean`, by Yury Kudryashov, and
-`Topology/Separation/Basic.lean`, by Johannes Hölzl and Mario Carneiro.
-
 :::{prf:definition} Compact set, compact space
 :label: def-compact-space
 
@@ -284,3 +278,11 @@ of the nonempty closed subsets of $S$ has a minimal element $M$ by Zorn's lemma
 $M$, so $\overline{\{x\}}=M$, and likewise $\overline{\{y\}}=M$. Hence $x=y$, because $X$ is a
 $T_0$ space ({prf:ref}`prop-t0-criteria`). So $M=\{x\}$ for a point $x\in S$.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+`Topology/Compactness/Compact.lean`, by Johannes Hölzl, Mario Carneiro and Yury
+Kudryashov, `Topology/Compactness/Bases.lean`, by Andrew Yang and Dagur Asgeirsson,
+`Topology/Compactness/NhdsKer.lean`, by Yury Kudryashov, and
+`Topology/Separation/Basic.lean`, by Johannes Hölzl and Mario Carneiro.
