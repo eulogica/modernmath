@@ -4028,3 +4028,251 @@ prop:ultrametric-topology:
       Mathlib does not state that these spaces are zero-dimensional, and this follows from the first and
       the last declaration.
     checked: 2026-12-22
+
+# Completions of metric spaces, thickenings, covering numbers, Hölder maps.
+
+thm:uniform-extension:
+  - decl: [uniformly_extend_spec, uniformContinuous_uniformly_extend, uniformly_extend_of_ind, uniformly_extend_unique]
+    match: general
+    note: >-
+      Mathlib states the theorem for uniform spaces, for a map with dense range that induces the
+      uniformity of its source, and a T₀ complete uniform space as target. The first declaration
+      describes the extension by limits, which is item (2).
+    checked: 2026-12-22
+
+def:metric-completion:
+  - decl: [UniformSpace.Completion, UniformSpace.Completion.dist_eq, UniformSpace.Completion.denseRange_coe, UniformSpace.Completion.completeSpace]
+    match: definition
+    note: >-
+      Mathlib defines one completion of a uniform space, the space of its minimal Cauchy filters, and
+      the metric on it extends the distance of the pseudometric space. The other declarations are the
+      conditions of the definition.
+    checked: 2026-12-22
+
+prop:completion-extension:
+  - decl: [LipschitzWith.completion_extension, Isometry.completion_extension]
+    match: same
+    note: >-
+      Mathlib states the results for its construction of the completion, and all completions are
+      isometric.
+    checked: 2026-12-22
+
+thm:metric-completion:
+  - decl: [UniformSpace.Completion.coe_isometry, UniformSpace.Completion.denseRange_coe, UniformSpace.Completion.completeSpace, UniformSpace.Completion.extension_unique, AbstractCompletion.compareEquiv, AbstractCompletion.compare_coe, Isometry.completion_extension]
+    match: same
+    note: >-
+      The first three declarations are the existence. For the uniqueness, the fourth one says that a
+      uniformly continuous map on the completion is determined by its values on the space, the next two
+      are the uniform isomorphism between two completions, and the last one says that this map preserves
+      distances.
+    checked: 2026-12-22
+
+prop:completion-maps:
+  - decl: [UniformSpace.Completion.map, UniformSpace.Completion.uniformContinuous_map, UniformSpace.Completion.map_coe, UniformSpace.Completion.map_unique, UniformSpace.Completion.map_comp, UniformSpace.Completion.map_id, LipschitzWith.completion_map, Isometry.completion_map, UniformSpace.Completion.mapEquiv]
+    match: same
+    note: >-
+      The first four declarations are item (1), for uniform spaces, the next two are item (2), and the
+      last three are item (3). The bijectivity in the case of an isometry is that of the map of
+      completions which is induced by a uniform isomorphism.
+    checked: 2026-12-22
+
+prop:completion-map:
+  - decl: [UniformSpace.Completion.isUniformInducing_coe, UniformSpace.Completion.isUniformEmbedding_coe, UniformSpace.Completion.UniformCompletion.completeEquivSelf, UniformSpace.Completion.separableSpace_completion, UniformSpace.Completion.completionSeparationQuotientEquiv, UniformSpace.Completion.uniformContinuous_completionSeparationQuotientEquiv, UniformSpace.Completion.uniformContinuous_completionSeparationQuotientEquiv_symm]
+    match: same
+    note: >-
+      The first three declarations are item (1), the fourth is item (2), and the others are item (3), in
+      the form that a uniform space and its separation quotient have the same completion. That the maps
+      preserve distances follows from the fact that the map from a space to its completion does.
+    checked: 2026-12-22
+
+prop:completion-properties:
+  - decl: [UniformSpace.Completion.separableSpace_completion, isCompact_iff_totallyBounded_isComplete, totallyBounded_closure, IsClosed.isComplete, Metric.diam_closure, DenseRange.preconnectedSpace]
+    match: partial
+    note: >-
+      Mathlib does not state these properties for completions. The first declaration is one direction of
+      item (2), and the others are the results on dense subsets and on complete spaces from which items
+      (1), (3) and (4) follow.
+    checked: 2026-12-22
+
+def:thickening:
+  - decl: [Metric.thickening, Metric.cthickening, Metric.mem_thickening_iff_infDist_lt]
+    match: definition
+    note: >-
+      Mathlib uses extended distances, and the thickenings are defined for all real numbers δ. For
+      negative δ the open thickening is empty and the closed one is the closure of the set.
+    checked: 2026-12-22
+
+prop:thickenings:
+  - decl: [Metric.thickening_eq_biUnion_ball, Metric.thickening_singleton, Metric.cthickening_singleton, Metric.isOpen_thickening, Metric.isClosed_cthickening, Metric.cthickening_zero, Metric.thickening_subset_of_subset, Metric.cthickening_subset_of_subset, Metric.thickening_subset_cthickening, "Metric.cthickening_subset_thickening'", Metric.closure_subset_thickening, Metric.thickening_closure, Metric.cthickening_closure, Metric.closure_thickening_subset_cthickening, Metric.thickening_subset_interior_cthickening, Metric.frontier_thickening_subset, Metric.frontier_cthickening_subset, Metric.frontier_thickening_disjoint, Metric.frontier_cthickening_disjoint, Metric.thickening_iUnion, Metric.cthickening_union, Metric.diam_cthickening_le, Bornology.IsBounded.cthickening, Metric.thickening_thickening_subset, Metric.cthickening_cthickening_subset]
+    match: same
+    note: >-
+      The first six declarations are item (1), the next four are item (2), then three are item (3), six
+      are item (4), two are item (5), two are item (6), and the last two are item (7).
+    checked: 2026-12-22
+
+prop:thickenings-intersections:
+  - decl: [Metric.cthickening_eq_iInter_thickening, Metric.cthickening_eq_iInter_cthickening, "Metric.cthickening_eq_iInter_thickening'", "Metric.cthickening_eq_iInter_cthickening'", Metric.closure_eq_iInter_thickening, Metric.closure_eq_iInter_cthickening, Metric.eventually_notMem_thickening_of_infEDist_pos, Metric.eventually_notMem_cthickening_of_infEDist_pos, IsClopen.of_thickening_subset_self]
+    match: same
+    note: >-
+      The first six declarations are item (1). The next two are item (2) for a point outside the
+      closure, and the last one is item (3).
+    checked: 2026-12-22
+
+thm:compact-thickenings:
+  - decl: [Disjoint.exists_cthickenings, IsCompact.exists_cthickening_subset_open, Metric.hasBasis_nhdsSet_thickening, Metric.hasBasis_nhdsSet_cthickening, Metric.tendsto_nhdsSet, IsCompact.exists_thickening_image_subset, IsCompact.exists_isCompact_cthickening]
+    match: same
+    note: >-
+      The first declaration is item (1), the next three are item (2), and the others are items (3), (4)
+      and (5).
+    checked: 2026-12-22
+
+prop:closed-thickenings:
+  - decl: [Metric.closedBall_subset_cthickening, Metric.cthickening_subset_iUnion_closedBall_of_lt, IsCompact.cthickening_eq_biUnion_closedBall, Metric.cthickening_eq_biUnion_closedBall, IsCompact.cthickening]
+    match: same
+    note: >-
+      The first two declarations are item (1), the third is item (2), and the last two are item (3),
+      where Mathlib states the compactness for compact sets, and a set and its closure have the same
+      thickenings.
+    checked: 2026-12-22
+
+prop:thickened-indicator:
+  - decl: [thickenedIndicator, lipschitzWith_thickenedIndicator, thickenedIndicator_le_one, thickenedIndicator_one_of_mem_closure, thickenedIndicator_zero, thickenedIndicator_mono, thickenedIndicator_subset, thickenedIndicator_tendsto_indicator_closure, tendsto_mulIndicator_thickening_mulIndicator_closure, tendsto_mulIndicator_cthickening_mulIndicator_closure]
+    match: same
+    note: >-
+      Mathlib defines the function with values in the nonnegative real numbers, as a bounded continuous
+      function. The next four declarations are item (1), then two are item (2), and the last three are
+      item (3). The last two are written for multiplicative indicator functions, and the additive
+      statements are generated from them.
+    checked: 2026-12-22
+
+def:positively-separated:
+  - decl: [Metric.AreSeparated]
+    match: definition
+    note: >-
+      Mathlib uses extended distances and a number r different from 0, which may be infinite.
+    checked: 2026-12-22
+
+prop:positively-separated:
+  - decl: [Metric.AreSeparated.disjoint, Metric.AreSeparated.mono, Metric.AreSeparated.finite_iUnion_left_iff]
+    match: same
+    checked: 2026-12-22
+
+def:net-separated:
+  - decl: [Metric.IsCover, Metric.isCover_iff_subset_iUnion_closedBall, Metric.IsSeparated]
+    match: definition
+    note: >-
+      Mathlib calls an ε-net for a set a cover of the set. It uses extended distances, and the second
+      declaration is the condition with closed balls.
+    checked: 2026-12-22
+
+prop:nets:
+  - decl: [Metric.IsCover.refl, Metric.IsCover.anti, Metric.IsCover.mono, Metric.IsCover.mono_radius, Metric.IsSeparated.subset, Metric.IsCover.singleton_of_ediam_le, Metric.IsCover.image_lipschitz, Metric.IsSeparated.image_antilipschitz, Isometry.isCover_image_iff, Metric.exists_finite_isCover_of_totallyBounded, Metric.IsCover.isCompact_closure, Metric.isCompact_closure_iff_exists_finite_isCover, Metric.isCover_iff_subset_cthickening, Metric.isCover_closure]
+    match: same
+    note: >-
+      The first six declarations are item (1), the next two are item (2), then one is item (3) and one
+      is item (4), and pairs of declarations are items (5) and (6).
+    checked: 2026-12-22
+
+prop:maximal-separated-sets:
+  - decl: [Metric.IsCover.of_maximal_isSeparated]
+    match: same
+    checked: 2026-12-22
+
+def:covering-number:
+  - decl: [Metric.coveringNumber, Metric.externalCoveringNumber, Metric.packingNumber]
+    match: definition
+    checked: 2026-12-22
+
+thm:covering-packing:
+  - decl: [Metric.packingNumber_two_mul_le_externalCoveringNumber, Metric.externalCoveringNumber_le_coveringNumber, Metric.coveringNumber_le_packingNumber, Metric.coveringNumber_two_mul_le_externalCoveringNumber]
+    match: same
+    note: >-
+      The first three declarations are the three inequalities, and the last one is the last claim.
+      Mathlib states them for extended pseudometric spaces.
+    checked: 2026-12-22
+
+prop:covering-numbers:
+  - decl: [Metric.externalCoveringNumber_le_encard_self, Metric.coveringNumber_le_encard_self, Metric.packingNumber_le_encard_self, Metric.externalCoveringNumber_eq_zero, Metric.coveringNumber_eq_zero, Metric.packingNumber_eq_zero, Metric.coveringNumber_eq_one_of_ediam_le, Metric.externalCoveringNumber_eq_one_of_ediam_le, Metric.externalCoveringNumber_zero, Metric.coveringNumber_zero, Metric.packingNumber_zero, Metric.coveringNumber_anti, Metric.externalCoveringNumber_anti, Metric.externalCoveringNumber_mono_set, Metric.coveringNumber_subset_le, Isometry.coveringNumber_image]
+    match: same
+    note: >-
+      The first eleven declarations are item (1), and then two are item (2), two are item (3) and one is
+      item (4).
+    checked: 2026-12-22
+
+thm:covering-totally-bounded:
+  - decl: [Metric.exists_finite_isCover_of_totallyBounded, Metric.packingNumber_two_mul_le_externalCoveringNumber, Metric.totallyBounded_iff]
+    match: partial
+    note: >-
+      The first declaration gives the finite nets of a totally bounded set, and the second one the bound
+      for separated sets. Mathlib does not state that a set with finite covering numbers is totally
+      bounded, which follows from the last declaration.
+    checked: 2026-12-22
+
+def:covering-exponent:
+  - decl: [Metric.HasCoveringExponent]
+    match: definition
+    note: >-
+      Mathlib allows the constant to be infinite and the exponent to be any real number.
+    checked: 2026-12-22
+
+prop:covering-exponents:
+  - decl: [Metric.HasCoveringExponent.coveringNumber_lt_top, Metric.HasCoveringExponent.subset]
+    match: same
+    checked: 2026-12-22
+
+def:holder-map:
+  - decl: [HolderWith, HolderOnWith, HolderWith.dist_le, MemHolder]
+    match: definition
+    note: >-
+      Mathlib defines these notions for extended pseudometric spaces, and the exponent may also be 0.
+      The third declaration is the condition with real distances, and the last one is the notion without
+      a given constant.
+    checked: 2026-12-22
+
+prop:holder-maps:
+  - decl: [HolderWith.uniformContinuous, HolderWith.continuous, HolderWith.ediam_image_le, HolderWith.comp, holderWith_one, HolderWith.add, HolderWith.smul]
+    match: same
+    note: >-
+      The first two declarations are item (1), the next three are items (2), (3) and (4), and the last
+      two are item (5).
+    checked: 2026-12-22
+
+prop:holder-exponents:
+  - decl: [HolderWith.interpolate, convex_setOfPred_holderWith, MemHolder.memHolder_of_le_of_le, HolderWith.of_le, MemHolder.of_le]
+    match: same
+    note: >-
+      The first three declarations are item (1), and the last two are item (2). Mathlib states that the
+      set of exponents is a convex set of nonnegative real numbers.
+    checked: 2026-12-22
+
+def:holder-seminorm:
+  - decl: [nnHolderNorm, eHolderNorm]
+    match: definition
+    note: >-
+      Mathlib defines the seminorm of every map, with values in the extended nonnegative real numbers,
+      and the first declaration is its real version, which is 0 for a map that is not Hölder.
+    checked: 2026-12-22
+
+prop:holder-seminorm:
+  - decl: [MemHolder.holderWith, HolderWith.nnholderNorm_le, MemHolder.nnHolderNorm_eq_zero, memHolder_zero, MemHolder.add, MemHolder.smul, MemHolder.nnHolderNorm_add_le, MemHolder.nnHolderNorm_smul]
+    match: same
+    note: >-
+      The first two declarations are item (1), the third is item (2), and the others are item (3).
+    checked: 2026-12-22
+
+def:snowflake:
+  - decl: [Metric.Snowflaking.dist_toSnowflaking_toSnowflaking, Metric.Snowflaking]
+    match: definition
+    note: >-
+      Mathlib defines the snowflake as a copy of the space, and the first declaration is the formula for
+      its distance.
+    checked: 2026-12-22
+
+prop:snowflake:
+  - decl: [Metric.Snowflaking.dist_toSnowflaking_toSnowflaking, Metric.Snowflaking.dist_ofSnowflaking_ofSnowflaking, Metric.Snowflaking.uniformEquiv, Metric.Snowflaking.homeomorph, Metric.Snowflaking.image_toSnowflaking_ball, Metric.Snowflaking.image_toSnowflaking_closedBall, Metric.Snowflaking.isBounded_image_toSnowflaking_iff, Metric.Snowflaking.ediam_image_toSnowflaking]
+    match: same
+    note: >-
+      That the snowflake is a pseudometric space, and a metric space if the given space is one, are
+      instances without names in the same file. The first four declarations are item (2), where the two
+      formulas for the distances are the Hölder conditions, and the others are item (3).
+    checked: 2026-12-22

@@ -322,6 +322,10 @@ stem	primary	secondary	note
 54-general-topology/55-isometries	54E40	54C25 51K05	isometries, dilations and similarities (54E40); isometric embeddings into spaces of bounded functions (54C25); congruent families of points (51K05)
 54-general-topology/56-contracting-maps	54H25	47H10 54E40 54E50	Banach's fixed-point theorem for contractions of complete metric spaces
 54-general-topology/57-ultrametric-spaces	54E35	54F45 26E30	ultrametrics and their balls (54E35); zero-dimensionality (54F45)
+54-general-topology/58-metric-completion	54E50	54E35 54C20	completions of metric spaces (54E50); extension of uniformly continuous maps from dense subsets (54C20)
+54-general-topology/59-thickenings	54E35	54E45	open and closed thickenings of sets in metric spaces (54E35), and of compact sets (54E45)
+54-general-topology/60-covering-numbers	54E35	54E45 41A46	covering and packing numbers of sets in metric spaces (54E35); total boundedness (54E45); epsilon-entropy (41A46)
+54-general-topology/61-holder-maps	54E40	54E35 26A16	Hölder maps between metric spaces (54E40); powers of metrics (54E35)
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	
