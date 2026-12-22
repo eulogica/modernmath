@@ -1323,6 +1323,10 @@
   - Mathlib/Probability
 60Axx:
   - Mathlib/Probability/Independence
+60A05:
+  # Markov categories, the synthetic approach to the foundations of probability; the
+  # folder is also listed under 60A10 (mathlib-review.md).
+  - Mathlib/Probability/Kernel/Category
 60A10:
   - Mathlib/Probability/ConditionalProbability.lean
   - Mathlib/Probability/ConditionalExpectation.lean
