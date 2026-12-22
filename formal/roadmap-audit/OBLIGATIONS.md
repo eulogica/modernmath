@@ -124,8 +124,9 @@ the other is named `CompactOperators` again.
 inventory, `formal/data/tauceti.json` (this item first called the folder
 `formal/inventories/`), recorded no axioms for its declarations, then 62 and now 81, and the
 exporter took a missing record for an empty one. They now have a Lean shard,
-`formal/data/tauceti-lean.json`, written as `mathlib-lean.json` is: signature, axioms
-(`#print axioms`) and dependencies, read with Lean 4.37.0-rc1 at Tau Ceti `860c6c9`, and again
+`formal/data/tauceti-lean.json`, written as `mathlib-lean.json` is: signature (dropped from
+both since: formal/README.md, "Credits and licences"), axioms (`#print axioms`) and
+dependencies, read with Lean 4.37.0-rc1 at Tau Ceti `860c6c9`, and again
 at the new pin `f98bd9c3c` (C2) with the same result, by `formal/lean/Extract.lean` through `formal/tools/lean_data.py input tauceti` and
 `output tauceti` ([TAUCETI-PIN.md](TAUCETI-PIN.md)). Lean found all 81. 74 rest on `propext`,
 `Classical.choice` and `Quot.sound`, one on `propext` and `Quot.sound`, one on `Quot.sound`

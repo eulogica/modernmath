@@ -1,8 +1,8 @@
 # Ledger of ModernMath's Lean code
 
 This file is written by `formal/tools/ledger.py`; do not edit it by hand. It sorts every
-declaration of Lean code that ModernMath contains or shows by provenance and human
-review:
+declaration of Lean code that ModernMath contains or links to by provenance and human
+review (ModernMath copies no code of Mathlib or Tau Ceti: it links to it):
 
 1. **Not reviewed by a person:** native to ModernMath (the library in
    `formal/lean/ModernMath`), with no current review in `formal/reviews.yaml`.
