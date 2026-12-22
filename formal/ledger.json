@@ -1483,6 +1483,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AbstractCompletion.compareEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "def",
+  "line": 279,
+  "labels": [
+   "thm:metric-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.compare_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:metric-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Acc.cutExpand",
   "source": "mathlib",
   "file": "Mathlib/Logic/Hydra.lean",
@@ -2538,6 +2564,19 @@
   "line": 114,
   "labels": [
    "def:borel-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.IsBounded.cthickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "prop:thickenings"
   ],
   "sha256": null,
   "group": 2,
@@ -8658,6 +8697,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.nonemptyCompacts_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 988,
+  "labels": [
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.piMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -10294,6 +10346,7 @@
   "kind": "theorem",
   "line": 741,
   "labels": [
+   "prop:completion-properties",
    "prop:connected-closure",
    "prop:connected-compactifications"
   ],
@@ -11402,6 +11455,19 @@
   "line": 344,
   "labels": [
    "prop:hausdorff-hierarchy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Disjoint.exists_cthickenings",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 419,
+  "labels": [
+   "thm:compact-thickenings"
   ],
   "sha256": null,
   "group": 2,
@@ -21284,6 +21350,201 @@
   "review": "Mathlib"
  },
  {
+  "decl": "GromovHausdorff.GHSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:gromov-hausdorff-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.compactSpace_optimalGHCoupling",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean",
+  "kind": "instance",
+  "line": 502,
+  "labels": [
+   "thm:gromov-hausdorff-realised"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.dist_ghDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "def:gromov-hausdorff-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.ghDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "def",
+  "line": 178,
+  "labels": [
+   "def:gromov-hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.ghDist_eq_hausdorffDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 379,
+  "labels": [
+   "thm:gromov-hausdorff-realised"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.ghDist_le_hausdorffDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "def:gromov-hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.ghDist_le_of_approx_subsets",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 540,
+  "labels": [
+   "prop:gromov-hausdorff-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.hausdorffDist_optimal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "thm:gromov-hausdorff-realised"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.isometry_optimalGHInjl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean",
+  "kind": "theorem",
+  "line": 489,
+  "labels": [
+   "thm:gromov-hausdorff-realised"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.isometry_optimalGHInjr",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean",
+  "kind": "theorem",
+  "line": 497,
+  "labels": [
+   "thm:gromov-hausdorff-realised"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.toGHSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "def:gromov-hausdorff-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.toGHSpace_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 521,
+  "labels": [
+   "prop:hyperspace-gromov-hausdorff"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.toGHSpace_eq_toGHSpace_iff_isometryEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "thm:gromov-hausdorff-realised"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.toGHSpace_lipschitz",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 517,
+  "labels": [
+   "prop:hyperspace-gromov-hausdorff"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.totallyBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 737,
+  "labels": [
+   "thm:gromov-precompactness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "GroupFilterBasis",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/FilterBasis.lean",
@@ -21720,6 +21981,162 @@
   "line": 69,
   "labels": [
    "def:heyting-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HolderOnWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:holder-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HolderWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+  "kind": "def",
+  "line": 50,
+  "labels": [
+   "def:holder-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HolderWith.add",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+  "kind": "lemma",
+  "line": 418,
+  "labels": [
+   "prop:holder-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HolderWith.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+  "kind": "theorem",
+  "line": 260,
+  "labels": [
+   "prop:holder-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HolderWith.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "prop:holder-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HolderWith.dist_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "def:holder-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HolderWith.ediam_image_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "prop:holder-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HolderWith.interpolate",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+  "kind": "lemma",
+  "line": 295,
+  "labels": [
+   "prop:holder-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HolderWith.nnholderNorm_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
+  "kind": "lemma",
+  "line": 250,
+  "labels": [
+   "prop:holder-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HolderWith.of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+  "kind": "lemma",
+  "line": 307,
+  "labels": [
+   "prop:holder-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HolderWith.smul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+  "kind": "lemma",
+  "line": 425,
+  "labels": [
+   "prop:holder-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HolderWith.uniformContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "prop:holder-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -22795,6 +23212,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClopen.of_thickening_subset_self",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "lemma",
+  "line": 682,
+  "labels": [
+   "prop:thickenings-intersections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClopen.pathComponent",
   "source": "mathlib",
   "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
@@ -22958,7 +23388,8 @@
   "kind": "theorem",
   "line": 448,
   "labels": [
-   "prop:complete-subspaces"
+   "prop:complete-subspaces",
+   "prop:completion-properties"
   ],
   "sha256": null,
   "group": 2,
@@ -23656,6 +24087,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCompact.cthickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "prop:closed-thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.cthickening_eq_biUnion_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 553,
+  "labels": [
+   "prop:closed-thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsCompact.diff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -23695,6 +24152,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCompact.exists_cthickening_subset_open",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 427,
+  "labels": [
+   "thm:compact-thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsCompact.exists_finite_cover_smul",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/Minimal.lean",
@@ -23715,6 +24185,19 @@
   "line": 616,
   "labels": [
    "prop:distance-to-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.exists_isCompact_cthickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 433,
+  "labels": [
+   "thm:compact-thickenings"
   ],
   "sha256": null,
   "group": 2,
@@ -23780,6 +24263,19 @@
   "line": 51,
   "labels": [
    "prop:compact-cluster-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.exists_thickening_image_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 696,
+  "labels": [
+   "thm:compact-thickenings"
   ],
   "sha256": null,
   "group": 2,
@@ -24081,6 +24577,19 @@
   "line": 707,
   "labels": [
    "thm:tube-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.nhds_hausdorff_eq_nhds_vietoris",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "thm:hausdorff-vietoris"
   ],
   "sha256": null,
   "group": 2,
@@ -28540,6 +29049,46 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Isometry.completion_extension",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "prop:completion-extension",
+   "thm:metric-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.completion_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.coveringNumber_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 413,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Isometry.ediam_image",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
@@ -28560,6 +29109,19 @@
   "line": 218,
   "labels": [
    "prop:isometric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.isCover_image_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "lemma",
+  "line": 79,
+  "labels": [
+   "prop:nets"
   ],
   "sha256": null,
   "group": 2,
@@ -30007,6 +30569,32 @@
   "line": 229,
   "labels": [
    "prop:lipschitz-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.completion_extension",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "prop:completion-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.completion_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "prop:completion-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -31917,6 +32505,396 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MemHolder",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:holder-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MemHolder.add",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
+  "kind": "lemma",
+  "line": 270,
+  "labels": [
+   "prop:holder-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MemHolder.holderWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
+  "kind": "lemma",
+  "line": 224,
+  "labels": [
+   "prop:holder-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MemHolder.memHolder_of_le_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
+  "kind": "lemma",
+  "line": 191,
+  "labels": [
+   "prop:holder-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MemHolder.nnHolderNorm_add_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
+  "kind": "lemma",
+  "line": 287,
+  "labels": [
+   "prop:holder-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MemHolder.nnHolderNorm_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
+  "kind": "lemma",
+  "line": 259,
+  "labels": [
+   "prop:holder-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MemHolder.nnHolderNorm_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
+  "kind": "lemma",
+  "line": 323,
+  "labels": [
+   "prop:holder-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MemHolder.of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "prop:holder-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MemHolder.smul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
+  "kind": "lemma",
+  "line": 273,
+  "labels": [
+   "prop:holder-seminorm"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.AreSeparated",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/MetricSeparated.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "def:positively-separated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.AreSeparated.disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/MetricSeparated.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "prop:positively-separated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.AreSeparated.finite_iUnion_left_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/MetricSeparated.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:positively-separated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.AreSeparated.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/MetricSeparated.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:positively-separated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.GlueSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 466,
+  "labels": [
+   "def:glued-metric-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.HasCoveringExponent",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringExponent.lean",
+  "kind": "structure",
+  "line": 46,
+  "labels": [
+   "def:covering-exponent"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.HasCoveringExponent.coveringNumber_lt_top",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringExponent.lean",
+  "kind": "lemma",
+  "line": 50,
+  "labels": [
+   "prop:covering-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.HasCoveringExponent.subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringExponent.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "prop:covering-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.InductiveLimit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 582,
+  "labels": [
+   "thm:metric-direct-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.IsCover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "def:net-separated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.IsCover.anti",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "prop:nets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.IsCover.image_lipschitz",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "lemma",
+  "line": 66,
+  "labels": [
+   "prop:nets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.IsCover.isCompact_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "lemma",
+  "line": 172,
+  "labels": [
+   "prop:nets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.IsCover.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "lemma",
+  "line": 59,
+  "labels": [
+   "prop:nets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.IsCover.mono_radius",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "prop:nets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.IsCover.of_maximal_isSeparated",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "lemma",
+  "line": 100,
+  "labels": [
+   "prop:maximal-separated-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.IsCover.refl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "prop:nets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.IsCover.singleton_of_ediam_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "lemma",
+  "line": 86,
+  "labels": [
+   "prop:nets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.IsSeparated",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/MetricSeparated.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:net-separated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.IsSeparated.image_antilipschitz",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/MetricSeparated.lean",
+  "kind": "lemma",
+  "line": 79,
+  "labels": [
+   "prop:nets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.IsSeparated.subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/MetricSeparated.lean",
+  "kind": "lemma",
+  "line": 60,
+  "labels": [
+   "prop:nets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.PiNatEmbed",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
@@ -32060,6 +33038,215 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.Sigma.completeSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 435,
+  "labels": [
+   "thm:metric-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Sigma.dist_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "thm:metric-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Sigma.isOpen_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 381,
+  "labels": [
+   "thm:metric-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Sigma.isometry_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 431,
+  "labels": [
+   "thm:metric-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Sigma.metricSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 410,
+  "labels": [
+   "thm:metric-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Sigma.one_le_dist_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "thm:metric-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Snowflaking",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Snowflaking.lean",
+  "kind": "structure",
+  "line": 65,
+  "labels": [
+   "def:snowflake"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Snowflaking.dist_ofSnowflaking_ofSnowflaking",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Snowflaking.lean",
+  "kind": "theorem",
+  "line": 434,
+  "labels": [
+   "prop:snowflake"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Snowflaking.dist_toSnowflaking_toSnowflaking",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Snowflaking.lean",
+  "kind": "theorem",
+  "line": 403,
+  "labels": [
+   "def:snowflake",
+   "prop:snowflake"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Snowflaking.ediam_image_toSnowflaking",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Snowflaking.lean",
+  "kind": "theorem",
+  "line": 381,
+  "labels": [
+   "prop:snowflake"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Snowflaking.homeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Snowflaking.lean",
+  "kind": "def",
+  "line": 174,
+  "labels": [
+   "prop:snowflake"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Snowflaking.image_toSnowflaking_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Snowflaking.lean",
+  "kind": "theorem",
+  "line": 446,
+  "labels": [
+   "prop:snowflake"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Snowflaking.image_toSnowflaking_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Snowflaking.lean",
+  "kind": "theorem",
+  "line": 469,
+  "labels": [
+   "prop:snowflake"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Snowflaking.isBounded_image_toSnowflaking_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Snowflaking.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "prop:snowflake"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Snowflaking.uniformEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Snowflaking.lean",
+  "kind": "def",
+  "line": 255,
+  "labels": [
+   "prop:snowflake"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Sum.mem_uniformity_iff_glueDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:glued-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.ball",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
@@ -32190,6 +33377,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.closedBall_subset_cthickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 538,
+  "labels": [
+   "prop:closed-thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.closedEBall",
   "source": "mathlib",
   "file": "Mathlib/Topology/EMetricSpace/Defs.lean",
@@ -32210,6 +33410,58 @@
   "line": 76,
   "labels": [
    "prop:metric-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.closure_eq_iInter_cthickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 512,
+  "labels": [
+   "prop:thickenings-intersections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.closure_eq_iInter_thickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 525,
+  "labels": [
+   "prop:thickenings-intersections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.closure_subset_thickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 304,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.closure_thickening_subset_cthickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "prop:thickenings"
   ],
   "sha256": null,
   "group": 2,
@@ -32269,6 +33521,318 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.coveringNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "def",
+  "line": 73,
+  "labels": [
+   "def:covering-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.coveringNumber_anti",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 154,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.coveringNumber_eq_one_of_ediam_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 184,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.coveringNumber_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 104,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.coveringNumber_le_encard_self",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 141,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.coveringNumber_le_packingNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "theorem",
+  "line": 350,
+  "labels": [
+   "thm:covering-packing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.coveringNumber_subset_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 364,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.coveringNumber_two_mul_le_externalCoveringNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "theorem",
+  "line": 357,
+  "labels": [
+   "thm:covering-packing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.coveringNumber_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 173,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.cthickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "def",
+  "line": 182,
+  "labels": [
+   "def:thickening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.cthickening_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 381,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.cthickening_cthickening_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 639,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.cthickening_eq_biUnion_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 567,
+  "labels": [
+   "prop:closed-thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.cthickening_eq_iInter_cthickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 470,
+  "labels": [
+   "prop:thickenings-intersections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.cthickening_eq_iInter_cthickening'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 455,
+  "labels": [
+   "prop:thickenings-intersections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.cthickening_eq_iInter_thickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 486,
+  "labels": [
+   "prop:thickenings-intersections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.cthickening_eq_iInter_thickening'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 476,
+  "labels": [
+   "prop:thickenings-intersections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.cthickening_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.cthickening_subset_iUnion_closedBall_of_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 543,
+  "labels": [
+   "prop:closed-thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.cthickening_subset_of_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 253,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.cthickening_subset_thickening'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.cthickening_union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.cthickening_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.dense_iUnion_range_toInductiveLimit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 619,
+  "labels": [
+   "thm:metric-direct-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.dense_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
@@ -32302,6 +33866,32 @@
   "line": 549,
   "labels": [
    "prop:bounded-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.diam_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+  "kind": "theorem",
+  "line": 657,
+  "labels": [
+   "prop:completion-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.diam_cthickening_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 358,
+  "labels": [
+   "prop:thickenings"
   ],
   "sha256": null,
   "group": 2,
@@ -32399,6 +33989,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.eventually_notMem_cthickening_of_infEDist_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "lemma",
+  "line": 191,
+  "labels": [
+   "prop:thickenings-intersections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.eventually_notMem_thickening_of_infEDist_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "prop:thickenings-intersections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.exists_ball_subset_ball",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
@@ -32412,6 +34028,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.exists_edist_lt_of_hausdorffEDist_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.exists_finite_isCover_of_totallyBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "prop:nets",
+   "thm:covering-totally-bounded"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.exists_subseq_bounded_of_cauchySeq",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Cauchy.lean",
@@ -32419,6 +34062,110 @@
   "line": 155,
   "labels": [
    "prop:cauchy-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.externalCoveringNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "def:covering-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.externalCoveringNumber_anti",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 148,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.externalCoveringNumber_eq_one_of_ediam_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 194,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.externalCoveringNumber_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 95,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.externalCoveringNumber_le_coveringNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 124,
+  "labels": [
+   "thm:covering-packing"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.externalCoveringNumber_le_encard_self",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.externalCoveringNumber_mono_set",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 159,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.externalCoveringNumber_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 165,
+  "labels": [
+   "prop:covering-numbers"
   ],
   "sha256": null,
   "group": 2,
@@ -32458,6 +34205,331 @@
   "line": 82,
   "labels": [
    "prop:metric-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.frontier_cthickening_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 646,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.frontier_cthickening_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 532,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.frontier_thickening_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.frontier_thickening_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.glueDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 70,
+  "labels": [
+   "def:glued-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.glueDist_glued_points",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:glued-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.glueMetricApprox",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 183,
+  "labels": [
+   "prop:glued-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.gluePremetric",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 458,
+  "labels": [
+   "prop:glued-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hasBasis_nhdsSet_cthickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 450,
+  "labels": [
+   "thm:compact-thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hasBasis_nhdsSet_thickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 445,
+  "labels": [
+   "thm:compact-thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "def",
+  "line": 663,
+  "labels": [
+   "def:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffDist_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 785,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffDist_le_diam",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 739,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "def",
+  "line": 261,
+  "labels": [
+   "def:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 395,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_iUnion_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 429,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 333,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_le_of_infEDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_ne_top_of_nonempty_of_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 671,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_prod_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 441,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_self",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_triangle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_zero_iff_closure_eq_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "prop:hausdorff-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -32510,6 +34582,45 @@
   "line": 522,
   "labels": [
    "prop:distance-to-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.infDist_le_infDist_add_hausdorffDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 776,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.infEDist_le_hausdorffEDist_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.infEDist_le_infEDist_add_hausdorffEDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "prop:hausdorff-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -32646,6 +34757,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.isClosed_cthickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.isClosed_eball_top",
   "source": "mathlib",
   "file": "Mathlib/Topology/EMetricSpace/Defs.lean",
@@ -32685,6 +34809,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.isCompact_closure_iff_exists_finite_isCover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "lemma",
+  "line": 179,
+  "labels": [
+   "prop:nets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.isCompact_iff_isClosed_bounded",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
@@ -32705,6 +34842,45 @@
   "line": 325,
   "labels": [
    "thm:heine-borel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.isCover_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "prop:nets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.isCover_iff_subset_cthickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "lemma",
+  "line": 144,
+  "labels": [
+   "prop:nets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.isCover_iff_subset_iUnion_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Cover.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "def:net-separated"
   ],
   "sha256": null,
   "group": 2,
@@ -32750,6 +34926,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.isOpen_thickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.lipschitz_infDist_pt",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
@@ -32784,6 +34973,19 @@
   "line": 578,
   "labels": [
    "prop:distance-to-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.mem_thickening_iff_infDist_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "def:thickening"
   ],
   "sha256": null,
   "group": 2,
@@ -32842,6 +35044,72 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.packingNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "def:covering-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.packingNumber_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 112,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.packingNumber_le_encard_self",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 144,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.packingNumber_two_mul_le_externalCoveringNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "theorem",
+  "line": 326,
+  "labels": [
+   "thm:covering-packing",
+   "thm:covering-totally-bounded"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.packingNumber_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/CoveringNumbers.lean",
+  "kind": "lemma",
+  "line": 180,
+  "labels": [
+   "prop:covering-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.secondCountable_of_almost_dense_set",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
@@ -32849,6 +35117,19 @@
   "line": 238,
   "labels": [
    "thm:separable-metric-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.separableSpaceInductiveLimit_of_separableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 628,
+  "labels": [
+   "thm:metric-direct-limit"
   ],
   "sha256": null,
   "group": 2,
@@ -32894,13 +35175,248 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.tendsto_nhdsSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 662,
+  "labels": [
+   "thm:compact-thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.thickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:thickening"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.thickening_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 377,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.thickening_eq_biUnion_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.thickening_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 334,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.thickening_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.thickening_subset_cthickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.thickening_subset_interior_cthickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 289,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.thickening_subset_of_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.thickening_thickening_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+  "kind": "theorem",
+  "line": 603,
+  "labels": [
+   "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toGlueL",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 474,
+  "labels": [
+   "def:glued-metric-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toGlueL_isometry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 498,
+  "labels": [
+   "prop:glued-metric-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toGlueR",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 478,
+  "labels": [
+   "def:glued-metric-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toGlueR_isometry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 501,
+  "labels": [
+   "prop:glued-metric-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toGlue_commute",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 489,
+  "labels": [
+   "prop:glued-metric-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toInductiveLimit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 590,
+  "labels": [
+   "thm:metric-direct-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toInductiveLimit_commute",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 605,
+  "labels": [
+   "thm:metric-direct-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toInductiveLimit_isometry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 597,
+  "labels": [
+   "thm:metric-direct-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.totallyBounded_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
   "kind": "theorem",
   "line": 89,
   "labels": [
-   "def:totally-bounded"
+   "def:totally-bounded",
+   "thm:covering-totally-bounded"
   ],
   "sha256": null,
   "group": 2,
@@ -45533,6 +48049,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PseudoEMetricSpace.hausdorff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "abbrev",
+  "line": 64,
+  "labels": [
+   "thm:hausdorff-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PseudoMetricSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
@@ -50919,6 +53448,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.Closeds.edist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "def:hausdorff-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Closeds.instCompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "instance",
+  "line": 115,
+  "labels": [
+   "thm:hausdorff-metric-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Closeds.lipschitz_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Closeds.lipschitz_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Closeds.totallyBounded_subsets_of_totallyBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "thm:hausdorff-metric-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.Countable.to_separableSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -51453,6 +54047,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.IsTopologicalBasis.nonemptyCompacts",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 935,
+  "labels": [
+   "prop:vietoris-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.IsTopologicalBasis.open_eq_sUnion'",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -51564,6 +54171,430 @@
   "line": 1094,
   "labels": [
    "prop:basis-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.closure_finite_subsets",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 915,
+  "labels": [
+   "prop:vietoris-sets",
+   "thm:hausdorff-metric-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.compactSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1070,
+  "labels": [
+   "thm:hausdorff-metric-compact",
+   "thm:vietoris-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.completeSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 754,
+  "labels": [
+   "cor:hausdorff-vietoris",
+   "thm:hausdorff-metric-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.connectedSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1168,
+  "labels": [
+   "thm:vietoris-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.continuous_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 983,
+  "labels": [
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.discreteTopology_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1025,
+  "labels": [
+   "thm:vietoris-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "def:hausdorff-metric",
+   "thm:hausdorff-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isClosedEmbedding_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 973,
+  "labels": [
+   "prop:hausdorff-metric-maps",
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isClosedEmbedding_toCloseds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 686,
+  "labels": [
+   "thm:hausdorff-metric-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isClosed_inter_nonempty_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 899,
+  "labels": [
+   "prop:vietoris-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isClosed_setOfPred_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1220,
+  "labels": [
+   "prop:vietoris-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isClosed_subsets_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 895,
+  "labels": [
+   "prop:vietoris-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isClosed_supersets",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 903,
+  "labels": [
+   "prop:vietoris-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isCompact_biUnion_coe_of_isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1064,
+  "labels": [
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isCompact_subsets_of_isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1060,
+  "labels": [
+   "thm:vietoris-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isEmbedding_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 965,
+  "labels": [
+   "cor:hausdorff-vietoris",
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isOpen_biUnion_coe_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 927,
+  "labels": [
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isOpen_setOfPred_disjoint_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 907,
+  "labels": [
+   "prop:vietoris-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isPreconnected_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1134,
+  "labels": [
+   "thm:vietoris-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isometry_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.lipschitz_infDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.lipschitz_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.lipschitz_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.locallyCompactSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1088,
+  "labels": [
+   "thm:vietoris-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.locallyConnectedSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1175,
+  "labels": [
+   "thm:vietoris-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.orderClosedTopology_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1217,
+  "labels": [
+   "prop:vietoris-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.regularSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1042,
+  "labels": [
+   "thm:vietoris-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.secondCountableTopology_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1053,
+  "labels": [
+   "thm:vietoris-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.separableSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1108,
+  "labels": [
+   "cor:hausdorff-vietoris",
+   "thm:hausdorff-metric-compact",
+   "thm:vietoris-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.t2Space_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1035,
+  "labels": [
+   "thm:vietoris-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.topology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "instance",
+  "line": 852,
+  "labels": [
+   "def:vietoris-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.totallyBounded_subsets_of_totallyBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 697,
+  "labels": [
+   "thm:hausdorff-metric-compact"
   ],
   "sha256": null,
   "group": 2,
@@ -52116,6 +55147,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.vietoris",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:vietoris-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.vietoris.continuous_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.vietoris.continuous_range_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.vietoris.continuous_union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.vietoris.isPreconnected_sUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 364,
+  "labels": [
+   "thm:vietoris-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.vietoris.subset_of_specializes",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 327,
+  "labels": [
+   "thm:vietoris-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsClosedEmbedding",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Induced.lean",
@@ -52253,6 +55362,19 @@
   "line": 274,
   "labels": [
    "prop:proper-map-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsClosedEmbedding.nonemptyCompacts_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1017,
+  "labels": [
+   "prop:vietoris-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -52683,6 +55805,19 @@
   "line": 164,
   "labels": [
    "prop:totally-disconnected-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsEmbedding.nonemptyCompacts_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1006,
+  "labels": [
+   "prop:vietoris-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -53348,6 +56483,19 @@
   "line": 172,
   "labels": [
    "prop:locally-path-connected-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsOpenEmbedding.nonemptyCompacts_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1012,
+  "labels": [
+   "prop:vietoris-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -55534,6 +58682,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UniformContinuous.nonemptyCompacts_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 729,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "UniformConvergenceCLM",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean",
@@ -55625,6 +58786,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UniformSpace.Completion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "def",
+  "line": 292,
+  "labels": [
+   "def:metric-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.UniformCompletion.completeEquivSelf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "def",
+  "line": 373,
+  "labels": [
+   "prop:completion-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "UniformSpace.Completion.addGroup",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/GroupCompletion.lean",
@@ -55633,6 +58820,86 @@
   "labels": [
    "thm:raikov-completion",
    "thm:weil-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.coe_isometry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "thm:metric-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.completeSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "instance",
+  "line": 302,
+  "labels": [
+   "def:metric-completion",
+   "thm:metric-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.completionSeparationQuotientEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "def",
+  "line": 530,
+  "labels": [
+   "prop:completion-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.denseRange_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 326,
+  "labels": [
+   "def:metric-completion",
+   "thm:metric-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "def:metric-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.extension_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 461,
+  "labels": [
+   "thm:metric-completion"
   ],
   "sha256": null,
   "group": 2,
@@ -55686,7 +58953,152 @@
   "kind": "theorem",
   "line": 356,
   "labels": [
+   "prop:completion-map",
    "thm:weil-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.isUniformInducing_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "prop:completion-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "def",
+  "line": 478,
+  "labels": [
+   "prop:completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.mapEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "def",
+  "line": 512,
+  "labels": [
+   "prop:completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.map_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 489,
+  "labels": [
+   "prop:completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.map_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 507,
+  "labels": [
+   "prop:completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.map_id",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 497,
+  "labels": [
+   "prop:completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.map_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 492,
+  "labels": [
+   "prop:completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.separableSpace_completion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "instance",
+  "line": 378,
+  "labels": [
+   "prop:completion-map",
+   "prop:completion-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.uniformContinuous_completionSeparationQuotientEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 544,
+  "labels": [
+   "prop:completion-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.uniformContinuous_completionSeparationQuotientEquiv_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 549,
+  "labels": [
+   "prop:completion-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.uniformContinuous_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "theorem",
+  "line": 482,
+  "labels": [
+   "prop:completion-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -60512,6 +63924,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "convex_setOfPred_holderWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+  "kind": "lemma",
+  "line": 322,
+  "labels": [
+   "prop:holder-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "countableInterFilter_residual",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -60989,6 +64414,19 @@
   "line": 55,
   "labels": [
    "prop:finite-product-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eHolderNorm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "def:holder-seminorm"
   ],
   "sha256": null,
   "group": 2,
@@ -62206,6 +65644,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "holderWith_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Holder.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:holder-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "iSup",
   "source": "mathlib",
   "file": "Mathlib/Order/SetNotation.lean",
@@ -63364,6 +66815,7 @@
   "kind": "theorem",
   "line": 723,
   "labels": [
+   "prop:completion-properties",
    "thm:compact-metric-spaces"
   ],
   "sha256": null,
@@ -65164,6 +68616,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "lipschitzWith_thickenedIndicator",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/ThickenedIndicator.lean",
+  "kind": "lemma",
+  "line": 257,
+  "labels": [
+   "prop:thickened-indicator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "littleWedderburn",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/LittleWedderburn.lean",
@@ -65419,6 +68884,19 @@
   "line": 137,
   "labels": [
    "prop:countably-generated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "memHolder_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
+  "kind": "lemma",
+  "line": 130,
+  "labels": [
+   "prop:holder-seminorm"
   ],
   "sha256": null,
   "group": 2,
@@ -66137,6 +69615,19 @@
   "line": 530,
   "labels": [
    "prop:subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nnHolderNorm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HolderNorm.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:holder-seminorm"
   ],
   "sha256": null,
   "group": 2,
@@ -68074,6 +71565,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "tendsto_mulIndicator_cthickening_mulIndicator_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/ThickenedIndicator.lean",
+  "kind": "lemma",
+  "line": 339,
+  "labels": [
+   "prop:thickened-indicator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_mulIndicator_thickening_mulIndicator_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/ThickenedIndicator.lean",
+  "kind": "lemma",
+  "line": 327,
+  "labels": [
+   "prop:thickened-indicator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "tendsto_nhds_iff_seq_tendsto",
   "source": "mathlib",
   "file": "Mathlib/Topology/Sequences.lean",
@@ -68160,6 +71677,97 @@
   "line": 30,
   "labels": [
    "prop:bounded-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "thickenedIndicator",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/ThickenedIndicator.lean",
+  "kind": "def",
+  "line": 160,
+  "labels": [
+   "prop:thickened-indicator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "thickenedIndicator_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/ThickenedIndicator.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "prop:thickened-indicator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "thickenedIndicator_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/ThickenedIndicator.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:thickened-indicator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "thickenedIndicator_one_of_mem_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/ThickenedIndicator.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "prop:thickened-indicator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "thickenedIndicator_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/ThickenedIndicator.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "prop:thickened-indicator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "thickenedIndicator_tendsto_indicator_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/ThickenedIndicator.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "prop:thickened-indicator"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "thickenedIndicator_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/ThickenedIndicator.lean",
+  "kind": "theorem",
+  "line": 207,
+  "labels": [
+   "prop:thickened-indicator"
   ],
   "sha256": null,
   "group": 2,
@@ -68264,6 +71872,19 @@
   "line": 250,
   "labels": [
    "prop:implication-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "totallyBounded_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "lemma",
+  "line": 568,
+  "labels": [
+   "prop:completion-properties"
   ],
   "sha256": null,
   "group": 2,
@@ -68570,6 +72191,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "uniformContinuous_uniformly_extend",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 474,
+  "labels": [
+   "thm:uniform-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "uniformity_eq_of_bilipschitz",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Bilipschitz.lean",
@@ -68590,6 +72224,45 @@
   "line": 888,
   "labels": [
    "def:uniform-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformly_extend_of_ind",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 503,
+  "labels": [
+   "thm:uniform-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformly_extend_spec",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 469,
+  "labels": [
+   "thm:uniform-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformly_extend_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "thm:uniform-extension"
   ],
   "sha256": null,
   "group": 2,

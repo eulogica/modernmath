@@ -32,6 +32,10 @@ Each entry is turned into a roadmap as follows (the table in LEAN-PLAN.md):
     ## Exact supplier contracts; an external roadmap requirement is explicitly marked
     unresolved until that roadmap is included or a covering declaration contract is
     verified;
+  * an entry without a section (its definitions and results are all supplied, or it has
+    none) asks for no Lean code, and is left out: no roadmap is written for it, the
+    report lists it under left_out, and the text of the others links to the entry
+    instead (Library.nothing_to_formalise);
   * ## Scope and ownership, ## Provenance (the entry and each section's statement in
     ModernMath, kept secondary) and ## References (the works the roadmap cites);
   * Suggested.lean is the entry's statement file (formal/lean/ModernMath/Statements), with
@@ -473,6 +477,19 @@ class Library:
             self._plans[stem] = Plan(self, stem)
         return self._plans[stem]
 
+    def nothing_to_formalise(self, stem):
+        """Whether an entry would be a roadmap without a section: Mathlib or Tau Ceti supplies
+        all its definitions and results, or it has none. Nothing can be needed from it: a
+        need of the entry, or of a part of it, is a need of those declarations and of what
+        its prose rests on (held, Library.terminals). A target that only the LaTeX version
+        has is still to be formalised, so that the entry is kept and the checks report it."""
+        cache = self.__dict__.setdefault("_nothing", {})
+        if stem not in cache:
+            cache[stem] = not self.plan(stem).built and not any(
+                st["file"] == stem and self.role(label) == "target"
+                for label, st in self.statements.items())
+        return cache[stem]
+
 
 # --------------------------------------------------------------------------- planning
 
@@ -835,6 +852,12 @@ class Writer:
             return f"{self.text(st['title'])} ({name})" if st.get("title") else name
         if loc[0] == "own":
             return loc[1]
+        if self.lib.nothing_to_formalise(loc[1]):
+            # No roadmap is written for it, so its name would point nowhere.
+            url, label = f"{layout.SITE}/{layout.myst_slug(loc[1])}", self.lib.canon(label)
+            if label != self.lib.entry_label.get(loc[1]):
+                url += f"#{layout.myst_id(label)}"
+            return f"the ModernMath entry [{self.text(self.lib.plan(loc[1]).title)}]({url})"
         name = self.lib.name[loc[1]]
         return f"{name} {loc[2]}" if loc[2] else name
 
@@ -1133,6 +1156,11 @@ def held(lib, plan, label):
         return sorted(plan.built, key=section_key), [it for g in plan.layers for it in g["items"]]
     return (list(getattr(plan, "layer_refs", {}).get(label, [])),
             [it for g in plan.layers for it in g["items"] if it.get("group") == label])
+
+
+def supplied_by(lib, stem):
+    """The labels of the statements of an entry that Mathlib or Tau Ceti supplies."""
+    return [it["label"] for g in lib.plan(stem).layers for it in g["items"] if it["role"] == "supplied"]
 
 
 def reference(b, key):
@@ -1862,12 +1890,19 @@ def run(a, ap):
     analysis = analyse_dependencies(lib, stems) if a.strict else None
     if a.with_dependencies:
         stems = analysis["stems"] if a.strict else closure(lib, stems, a.subarea)
+    # An entry with nothing to formalise is no roadmap: it is reported, not written.
+    left_out = [s for s in stems if lib.nothing_to_formalise(s)]
+    stems = [s for s in stems if s not in left_out]
+    required = [s for s in analysis["stems"] if not lib.nothing_to_formalise(s)] if analysis else None
     exported = set(stems)
     groups = {code: [s for s in entries if s in exported]
               for code, (_, entries) in lib.strands.items()
               if any(s in exported for s in entries)}
     names = {code: a.name if code == a.subarea and a.name
              else subarea_name(code, lib.strands[code][0]) for code in groups}
+    # The directory of the requested sub-area is an export's even if this run writes none.
+    own = a.name or subarea_name(a.subarea, lib.strands[a.subarea][0])
+    directories = {*names.values(), own}
     for code, name in names.items():
         if code not in TOPIC:
             ap.error(f"{code} has no arXiv topic in TOPIC; add one")
@@ -1889,7 +1924,7 @@ def run(a, ap):
             ap.error(f"{flag} {path}: {why}; name it as it is to be written")
     if a.out.exists() and not a.out.is_dir():
         ap.error("--out must be a directory")
-    if a.report and report_conflict(a.report, a.out, names.values()):
+    if a.report and report_conflict(a.report, a.out, directories):
         # Everything that could make the report unwritable, or make it overwrite or remove
         # an export, is refused here, before any export directory is touched.
         ap.error("--report must be a file outside the exported roadmap directories, "
@@ -1911,14 +1946,22 @@ def run(a, ap):
         count = sum(1 for p, _ in ws for g in p.layers for it in g["items"] if it["role"] == "target")
         print(f"Wrote {roots[-1]}: {len(ws)} roadmaps, {count} sections, "
               f"{sum(len(w.supplier) for _, w in ws)} supplied statements.")
+    for stem in left_out:
+        print(f"  left out: {lib.name[stem]} ({stem}): nothing to formalise, "
+              f"{len(supplied_by(lib, stem))} supplied statements")
+    if not roots:
+        print("Nothing to export: no selected entry has a definition or a result to formalise.")
+        if (a.out / own).exists():
+            print(f"  note: {a.out / own} is of an earlier export; it is left as it is")
     suppliers = {label: links for _, w in written for label, links in w.supplier.items()}
+    suppliers.update((label, lib.supplied(label)) for s in left_out for label in supplied_by(lib, s))
     if analysis:
         suppliers.update(analysis["suppliers"])
     declarations = {(link["source"], decl) for links in suppliers.values()
                     for link in links for decl in link["decls"]}
     parsed = {}
     problems = check(roots[0], strict=a.strict, other_roots=roots[1:],
-                     supplier_declarations=declarations, parsed=parsed)
+                     supplier_declarations=declarations, parsed=parsed) if roots else []
     # The Needs paragraphs as written, against the source graph (both modes).
     problems += coverage_problems(lib, [p for p, _ in written], parsed)
     if tauceti is not None:
@@ -1932,7 +1975,7 @@ def run(a, ap):
                 f"{SUPPLIERS[k]} {v} (the contracts here are verified against "
                 f"{lib.sources.get(k, {}).get('commit')})" for k, v in sorted(pins.items()))
                 + ": recheck the supplier declarations and the imports of Suggested.lean there")
-    required_missing = sorted(set(analysis["stems"]) - exported) if analysis else sorted(missing)
+    required_missing = sorted(set(required) - exported) if analysis else sorted(missing)
     if analysis:
         problems += analysis["problems"]
         problems += [f"unresolved dependency: {lib.name[s]} ({s}) is required by the global "
@@ -1949,12 +1992,12 @@ def run(a, ap):
         print("  Use --strict --with-dependencies to export the global entry closure, or add "
               "reviewed covering links backed by the pinned Mathlib/Tau Ceti inventories.")
     n = sum(1 for p, _ in written for g in p.layers for it in g["items"] if it["role"] == "target")
-    counts = dict(roadmaps=len(written), subareas=len(groups), sections=n,
+    counts = dict(roadmaps=len(written), left_out=len(left_out), subareas=len(groups), sections=n,
                   supplied_occurrences=sum(len(w.supplier) for _, w in written),
                   verified_supplier_labels=len(suppliers), unresolved_entries=len(required_missing),
                   problems=len(problems))
     if analysis:
-        counts.update(required_roadmaps=len(analysis["stems"]), source_nodes=len(analysis["graph"]),
+        counts.update(required_roadmaps=len(required), source_nodes=len(analysis["graph"]),
                       source_edges=sum(len(v) for v in analysis["graph"].values()))
         print(f"Strict global validation: {len(written)} exported roadmaps; "
               f"{counts['required_roadmaps']} required roadmaps; {len(suppliers)} verified supplier "
@@ -1969,7 +2012,9 @@ def run(a, ap):
                         axioms=info.get("axioms"))  # a supplier always has its axioms recorded
         report = dict(format=1, mode="strict-global" if a.strict else "partial",
                       valid=not problems, counts=counts, exported=stems,
-                      required=analysis["stems"] if analysis else None,
+                      left_out=[dict(entry=s, name=lib.name[s], supplied=supplied_by(lib, s))
+                                for s in left_out],
+                      required=required,
                       unresolved=required_missing, problems=problems, notes=list(dict.fromkeys(notes)),
                       advisories=[x for p, _ in written for x in p.advisories],
                       suppliers={label: [dict(source=l["source"], match=l["match"], decls=l["decls"],
@@ -1978,7 +2023,7 @@ def run(a, ap):
                                          for l in links] for label, links in sorted(suppliers.items())})
         if tauceti is not None:
             report["tauceti_roadmap"] = dict(head=tauceti["head"], pins=tauceti["pins"])
-        if report_conflict(a.report, a.out, names.values()):
+        if report_conflict(a.report, a.out, directories):
             # The export's directories exist now, so a name that only comes to stand for one
             # of them once it exists (a short name such as SETTHE~1, a link) resolves to it.
             ap.error("--report resolves into the export now that it is written: the export "
