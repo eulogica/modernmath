@@ -2261,3 +2261,263 @@ prop:gluing-open-cover:
       ofOpenSubsets is the gluing data of the open subsets, and fromOpenSubsetsGlue
       the map f. The set U_i ∩ U_j is the inverse image of U_j in U_i.
     checked: 2026-12-22
+
+def:compact-space:
+  - decl: [IsCompact, isCompact_iff_finite_subcover, CompactSpace, NoncompactSpace, TopologicalSpace.IsOpenCover.exists_finite_of_compactSpace]
+    match: definition
+    note: >-
+      IsCompact s is defined with filters, as condition (c) of the next theorem;
+      isCompact_iff_finite_subcover is the definition here. CompactSpace X says
+      that the whole space is a compact set, and NoncompactSpace X that it is not.
+      The last declaration gives the finite subcover of an open cover of a compact
+      space.
+    checked: 2026-12-22
+
+thm:compact-criteria:
+  - decl: [isCompact_iff_finite_subcover, isCompact_iff_finite_subfamily_closed, isCompact_iff_ultrafilter_le_nhds, CompactSpace.nonempty_sInter, compactSpace_of_finite_subfamily_closed, exists_clusterPt_of_compactSpace]
+    match: same
+    note: >-
+      Condition (c) is Mathlib's definition of IsCompact. The first three
+      declarations are its equivalence with (a), (b) and (d); the last three are
+      about compact spaces.
+    checked: 2026-12-22
+
+prop:compact-sets:
+  - decl: [Set.Finite.isCompact, Set.Finite.isCompact_biUnion, IsCompact.inter_right, IsCompact.diff, IsCompact.of_isClosed_subset, IsClosed.isCompact, IsCompact.image_of_continuousOn, IsCompact.image, Function.Surjective.compactSpace, Quotient.compactSpace, isCompact_iff_compactSpace, Topology.IsInducing.isCompact_iff, Topology.IsInducing.isCompact_preimage, Topology.IsClosedEmbedding.isCompact_preimage, Topology.IsClosedEmbedding.compactSpace, IsCompact.finite, isCompact_iff_finite, finite_of_compact_of_discrete, Filter.Tendsto.isCompact_insert_range, IsCompact.nhdsKer_iff]
+    match: same
+    note: >-
+      The declarations follow the order of the items.
+    checked: 2026-12-22
+
+prop:compact-cluster-points:
+  - decl: [IsCompact.exists_mapClusterPt_of_frequently, IsCompact.exists_mapClusterPt, IsCompact.tendsto_nhdsSet_of_mapClusterPt, IsCompact.tendsto_nhds_of_unique_mapClusterPt, Set.Infinite.exists_accPt_cofinite_inf_principal_of_subset_isCompact, Set.Infinite.exists_accPt_of_subset_isCompact]
+    match: same
+    note: >-
+      In (1) the hypothesis is ∃ᶠ i in l, f i ∈ s. The fifth declaration says that
+      x is an accumulation point of the filter of the sets that contain all but
+      finitely many points of S, that is, that every neighbourhood of x contains
+      infinitely many points of S.
+    checked: 2026-12-22
+
+prop:compact-intersections:
+  - decl: ["exists_subset_nhds_of_isCompact'", IsCompact.nonempty_iInter_of_directed_nonempty_isCompact_isClosed, IsCompact.nonempty_iInter_of_sequence_nonempty_isCompact_isClosed, IsCompact.elim_directed_cover]
+    match: same
+    note: >-
+      The first two declarations are (1), the third is (2) and the last is (3).
+    checked: 2026-12-22
+
+thm:alexander-subbase:
+  - decl: [isCompact_generateFrom, compactSpace_generateFrom]
+    match: same
+    note: >-
+      The hypothesis that 𝒮 is a subbase is written T = generateFrom S.
+    checked: 2026-12-22
+
+prop:compact-bases:
+  - decl: [isCompact_generateFrom, eq_finite_iUnion_of_isTopologicalBasis_of_isCompact_open, isCompact_open_iff_eq_finite_iUnion_of_isTopologicalBasis]
+    match: same
+    note: >-
+      A base is a subbase, so (1) is a case of the first declaration, Alexander's
+      theorem. In the other two the base is given as the range of a family of sets.
+    checked: 2026-12-22
+
+prop:minimal-closed-sets:
+  - decl: [IsClosed.exists_minimal_nonempty_closed_subset, IsClosed.exists_closed_singleton]
+    match: same
+    checked: 2026-12-22
+
+thm:tube-lemma:
+  - decl: [generalized_tube_lemma, IsCompact.nhdsSet_prod_eq, IsCompact.eventually_forall_of_forall_eventually]
+    match: same
+    note: >-
+      In the first declaration W is an open set. The second says that the products
+      of neighbourhoods of A and of B form a base of the filter of neighbourhoods
+      of A × B. The last is the case where A is a point, for a condition P x y in
+      place of W.
+    checked: 2026-12-22
+
+thm:tychonoff:
+  - decl: [isCompact_univ_pi, isCompact_pi_infinite, Pi.compactSpace, IsCompact.image]
+    match: same
+    note: >-
+      The first three declarations are (1). For (2), IsCompact.image is applied to
+      the projections.
+    checked: 2026-12-22
+
+prop:compact-sets-in-products:
+  - decl: [IsCompact.prod, Prod.noncompactSpace_iff, Pi.isCompact_iff_of_isClosed, Pi.exists_compact_superset_iff]
+    match: same
+    note: >-
+      Prod.noncompactSpace_iff says when X × Y is not compact: one factor is not
+      compact and the other is not empty.
+    checked: 2026-12-22
+
+prop:compact-sums:
+  - decl: [IsCompact.sigma_exists_finite_sigma_eq, Set.isCompact_sigma]
+    match: same
+    note: >-
+      The first declaration writes a compact set K as the set of the pairs (i, x)
+      with i in a finite set and x in a compact set t i; the second is the
+      converse.
+    checked: 2026-12-22
+
+thm:closed-projection:
+  - decl: [isClosedMap_snd_of_compactSpace, isProperMap_iff_universally_closed, isProperMap_const_iff]
+    match: same
+    note: >-
+      The first declaration is (a) implies (b). For the converse, (b) for the
+      spaces Y in the universe of X says that the map from X to a point is
+      proper, by the second declaration, and then X is compact by the third.
+    checked: 2026-12-22
+
+prop:closed-graph:
+  - decl: [continuous_of_isClosed_graph, continuous_iff_isClosed_graph]
+    match: same
+    checked: 2026-12-22
+
+prop:compact-sets-r1:
+  - decl: [SeparatedNhds.of_isCompact_isCompact_isClosed, IsCompact.mem_closure_iff_exists_inseparable, IsCompact.closure_eq_biUnion_inseparable, IsCompact.closure_eq_biUnion_closure_singleton, IsCompact.closure_subset_of_isOpen, IsCompact.closure, IsCompact.closure_of_subset, exists_isCompact_superset_iff]
+    match: partial
+    note: >-
+      The first declaration is the second assertion of (1); the first assertion of
+      (1), for sets K and L that need not be closed, is not a declaration of
+      Mathlib. The others are (2) and (3).
+    checked: 2026-12-22
+
+thm:compact-sets-hausdorff:
+  - decl: [SeparatedNhds.of_isCompact_isCompact, IsCompact.separation_of_notMem, IsCompact.isClosed, IsCompact.inter, IsCompact.nhdsSet_inter_eq, exists_subset_nhds_of_isCompact]
+    match: same
+    note: >-
+      The second declaration is the case of (1) where one of the sets is a point.
+      IsCompact.nhdsSet_inter_eq states (3) as an equality of neighbourhood filters.
+    checked: 2026-12-22
+
+prop:compact-sets-regular:
+  - decl: [SeparatedNhds.of_isCompact_isClosed, IsCompact.exists_isOpen_closure_subset, "IsCompact.lift'_closure_nhdsSet", IsCompact.closure_eq_nhdsKer]
+    match: same
+    note: >-
+      The third declaration is the second assertion of (2), as an equality of
+      filters.
+    checked: 2026-12-22
+
+thm:compact-normal:
+  - decl: [NormalSpace.of_compactSpace_r1Space]
+    match: same
+    note: >-
+      Mathlib states the result for R₁ spaces; Hausdorff spaces are R₁ spaces.
+    checked: 2026-12-22
+
+thm:compact-to-hausdorff:
+  - decl: [Continuous.isClosedMap, IsCompact.preimage_continuous, Continuous.isClosedEmbedding, Topology.IsQuotientMap.of_surjective_continuous, isHomeomorph_iff_continuous_bijective, Continuous.homeoOfEquivCompactToT2, image_closure_of_isCompact]
+    match: same
+    note: >-
+      The declarations follow the order of the items. Item (3) is the case of
+      Continuous.homeoOfEquivCompactToT2 where the bijection is the identity map.
+    checked: 2026-12-22
+
+prop:compact-decomposition:
+  - decl: [IsCompact.binary_compact_cover, IsCompact.finite_compact_cover]
+    match: same
+    note: >-
+      The first declaration is the case n = 2.
+    checked: 2026-12-22
+
+prop:injective-near-compact:
+  - decl: [Set.InjOn.exists_mem_nhdsSet, Set.InjOn.exists_isOpen_superset]
+    match: same
+    checked: 2026-12-22
+
+prop:dense-compact-interior:
+  - decl: [IsDenseInducing.interior_compact_eq_empty]
+    match: same
+    note: >-
+      IsDenseInducing i says that i is inducing and has dense range.
+    checked: 2026-12-22
+
+def:proper-map:
+  - decl: [IsProperMap, isProperMap_iff_universally_closed, IsProperMap.universally_closed]
+    match: definition
+    note: >-
+      IsProperMap is defined with filters, as condition (c) of the next theorem.
+      By the second declaration it means that f is continuous and that f × id is
+      closed for the spaces Z in the universe of X; by the last one, f × id is
+      then closed for the spaces Z in every universe.
+    checked: 2026-12-22
+
+thm:proper-map-criteria:
+  - decl: [IsProperMap, isProperMap_iff_universally_closed, isProperMap_iff_isClosedMap_and_compact_fibers, isProperMap_iff_ultrafilter, isProperMap_iff_ultrafilter_of_t2]
+    match: same
+    note: >-
+      Condition (c) is Mathlib's definition of IsProperMap. The next three
+      declarations are its equivalence with (a), (b) and (d), and the last is the
+      last assertion.
+    checked: 2026-12-22
+
+prop:proper-map-composition:
+  - decl: [IsProperMap.comp, isProperMap_of_comp_of_surj, isProperMap_of_comp_of_inj, isProperMap_of_comp_of_t2]
+    match: same
+    checked: 2026-12-22
+
+prop:proper-map-examples:
+  - decl: [isProperMap_iff_isClosedMap_of_inj, Topology.IsClosedEmbedding.isProperMap, Homeomorph.isProperMap, IsClosed.isProperMap_subtypeVal, IsProperMap.restrict, IsProperMap.isClosed_range, Continuous.isProperMap, isProperMap_snd_of_compactSpace, isProperMap_const_iff]
+    match: same
+    note: >-
+      The first four declarations are (1), the next two are (2), and the last three
+      are (3), (4) and (5).
+    checked: 2026-12-22
+
+prop:proper-map-products:
+  - decl: [IsProperMap.pi_map, IsProperMap.prodMap]
+    match: same
+    checked: 2026-12-22
+
+prop:proper-map-compact:
+  - decl: [IsProperMap.isCompact_preimage]
+    match: same
+    checked: 2026-12-22
+
+def:countably-compact:
+  - decl: [IsCountablyCompact, isCountablyCompact_iff_countable_open_cover, CountablyCompactSpace]
+    match: definition
+    note: >-
+      IsCountablyCompact is defined with filters, as condition (c) of the next
+      theorem. The second declaration is the definition here, for covers indexed by
+      ℕ.
+    checked: 2026-12-22
+
+thm:countably-compact-criteria:
+  - decl: [isCountablyCompact_iff_countable_open_cover, isCountablyCompact_iff_seq_clusterPt, IsCountablyCompact.exists_accPt_of_infinite, isCountablyCompact_iff_infinite_subset_has_accPt]
+    match: same
+    note: >-
+      Condition (c) is Mathlib's definition of IsCountablyCompact. In the second
+      declaration the points of the sequence are in A from some index on.
+    checked: 2026-12-22
+
+prop:countably-compact-sets:
+  - decl: [IsCompact.isCountablyCompact, Set.Finite.isCountablyCompact_biUnion, IsCountablyCompact.of_isClosed_subset, IsClosed.isCountablyCompact, IsCountablyCompact.image, isCountablyCompact_iff_countablyCompactSpace, Topology.IsInducing.isCountablyCompact_iff]
+    match: same
+    checked: 2026-12-22
+
+def:sequentially-compact:
+  - decl: [IsSeqCompact, SeqCompactSpace]
+    match: definition
+    checked: 2026-12-22
+
+prop:sequentially-compact-sets:
+  - decl: [IsSeqCompact.subseq_of_frequently_in, IsSeqCompact.image, isSeqCompact_iff_seqCompactSpace, Topology.IsInducing.isSeqCompact_iff]
+    match: same
+    checked: 2026-12-22
+
+thm:sequentially-countably-compact:
+  - decl: [IsSeqCompact.isCountablyCompact, isCountablyCompact_iff_isSeqCompact, IsCompact.isSeqCompact]
+    match: same
+    checked: 2026-12-22
+
+thm:compact-countably-compact:
+  - decl: [IsLindelof.isCompact, LindelofSpace.compactSpace, IsCompact.isCountablyCompact, IsCompact.isLindelof, IsCountablyCompact.isCompact, isCountablyCompact_iff_isSeqCompact]
+    match: same
+    note: >-
+      The first four declarations are (1) and the fifth is (2). A second countable
+      space is hereditarily Lindelöf and first countable, so (3) follows from the
+      last two.
+    checked: 2026-12-22

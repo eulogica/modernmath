@@ -4701,6 +4701,35 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
   },
+  "CompactSpace": {
+   "file": "Mathlib/Topology/Defs/Filter.lean",
+   "module": "Mathlib.Topology.Defs.Filter",
+   "line": 301,
+   "end": 303,
+   "start": 298,
+   "kind": "class",
+   "doc": "Type class for compact spaces. Separation is sometimes included in the definition, especially\nin the French literature, but we do not include it here.",
+   "statement": "class CompactSpace : Prop",
+   "code": "/-- Type class for compact spaces. Separation is sometimes included in the definition, especially\nin the French literature, but we do not include it here. -/\n@[wikidata Q381892]\nclass CompactSpace : Prop where\n  /-- In a compact space, `Set.univ` is a compact set. -/\n  isCompact_univ : IsCompact (Set.univ : Set X)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad",
+   "wikidata": [
+    "Q381892"
+   ]
+  },
+  "CompactSpace.nonempty_sInter": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 308,
+   "end": 310,
+   "start": 308,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma CompactSpace.nonempty_sInter [CompactSpace X] {s : Set (Set X)} (hsc : ∀ t ∈ s, IsClosed t)\n    (hs : ∀ t ⊆ s, t.Finite → (⋂₀ t).Nonempty) : (⋂₀ s).Nonempty",
+   "code": "lemma CompactSpace.nonempty_sInter [CompactSpace X] {s : Set (Set X)} (hsc : ∀ t ∈ s, IsClosed t)\n    (hs : ∀ t ⊆ s, t.Finite → (⋂₀ t).Nonempty) : (⋂₀ s).Nonempty := by\n  simpa using isCompact_univ.nonempty_inter_sInter hsc (by simpa using hs)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
   "CompleteLattice": {
    "file": "Mathlib/Order/CompleteLattice/Defs.lean",
    "module": "Mathlib.Order.CompleteLattice.Defs",
@@ -5649,6 +5678,45 @@
    "copyright": "2026 David Loeffler",
    "authors": "David Loeffler"
   },
+  "Continuous.homeoOfEquivCompactToT2": {
+   "file": "Mathlib/Topology/Homeomorph/Lemmas.lean",
+   "module": "Mathlib.Topology.Homeomorph.Lemmas",
+   "line": 479,
+   "end": 482,
+   "start": 474,
+   "kind": "def",
+   "doc": "Continuous equivalences from a compact space to a T2 space are homeomorphisms.\n\nThis is not true when T2 is weakened to T1\n(see `Continuous.homeoOfEquivCompactToT2.t1_counterexample`).",
+   "statement": "def homeoOfEquivCompactToT2 [CompactSpace X] [T2Space Y] {f : X ≃ Y} (hf : Continuous f) : X ≃ₜ Y",
+   "code": "/-- Continuous equivalences from a compact space to a T2 space are homeomorphisms.\n\nThis is not true when T2 is weakened to T1\n(see `Continuous.homeoOfEquivCompactToT2.t1_counterexample`). -/\n@[simps toEquiv]\ndef homeoOfEquivCompactToT2 [CompactSpace X] [T2Space Y] {f : X ≃ Y} (hf : Continuous f) : X ≃ₜ Y :=\n  { f with\n    continuous_toFun := hf\n    continuous_invFun := hf.continuous_symm_of_equiv_compact_to_t2 }",
+   "copyright": "2019 Reid Barton",
+   "authors": "Johannes Hölzl, Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, Reid Barton"
+  },
+  "Continuous.isClosedEmbedding": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 684,
+   "end": 686,
+   "start": 683,
+   "kind": "theorem",
+   "doc": "A continuous injective map from a compact space to a Hausdorff space is a closed embedding.",
+   "statement": "theorem Continuous.isClosedEmbedding [CompactSpace X] [T2Space Y] {f : X → Y} (h : Continuous f)\n    (hf : Function.Injective f) : IsClosedEmbedding f",
+   "code": "/-- A continuous injective map from a compact space to a Hausdorff space is a closed embedding. -/\ntheorem Continuous.isClosedEmbedding [CompactSpace X] [T2Space Y] {f : X → Y} (h : Continuous f)\n    (hf : Function.Injective f) : IsClosedEmbedding f :=\n  .of_continuous_injective_isClosedMap h hf h.isClosedMap",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "Continuous.isClosedMap": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 680,
+   "end": 681,
+   "start": 679,
+   "kind": "theorem",
+   "doc": "A continuous map from a compact space to a Hausdorff space is a closed map.",
+   "statement": "protected theorem Continuous.isClosedMap [CompactSpace X] [T2Space Y] {f : X → Y}\n    (h : Continuous f) : IsClosedMap f",
+   "code": "/-- A continuous map from a compact space to a Hausdorff space is a closed map. -/\nprotected theorem Continuous.isClosedMap [CompactSpace X] [T2Space Y] {f : X → Y}\n    (h : Continuous f) : IsClosedMap f := fun _s hs => (hs.isCompact.image h).isClosed",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
   "Continuous.isClosed_graph": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
    "module": "Mathlib.Topology.Separation.Hausdorff",
@@ -5661,6 +5729,19 @@
    "code": "/-- The graph of a continuous function into a Hausdorff space is closed. -/\ntheorem Continuous.isClosed_graph [T2Space X] {f : Y → X} (hf : Continuous f) : IsClosed f.graph :=\n  isClosed_eq (hf.comp continuous_fst) continuous_snd",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "Continuous.isProperMap": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 302,
+   "end": 303,
+   "start": 301,
+   "kind": "theorem",
+   "doc": "A continuous map from a compact space to a T₂ space is a proper map.",
+   "statement": "theorem Continuous.isProperMap [CompactSpace X] [T2Space Y] (hf : Continuous f) : IsProperMap f",
+   "code": "/-- A continuous map from a compact space to a T₂ space is a proper map. -/\ntheorem Continuous.isProperMap [CompactSpace X] [T2Space Y] (hf : Continuous f) : IsProperMap f :=\n  isProperMap_iff_isClosedMap_and_tendsto_cofinite.2 ⟨hf, hf.isClosedMap, by simp⟩",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
   },
   "Continuous.mabs": {
    "file": "Mathlib/Topology/Algebra/Order/Group.lean",
@@ -6597,6 +6678,19 @@
    "code": "/-- Countable topological spaces are Lindelof. -/\ninstance (priority := 100) Countable.LindelofSpace [Countable X] : LindelofSpace X where\n  isLindelof_univ := countable_univ.isLindelof",
    "copyright": "2023 Josha Dekker",
    "authors": "Josha Dekker"
+  },
+  "CountablyCompactSpace": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 64,
+   "end": 65,
+   "start": 62,
+   "kind": "class",
+   "doc": "A topological space is countably compact if every countably generated proper filter has a\ncluster point.",
+   "statement": "class CountablyCompactSpace (E : Type*) [TopologicalSpace E] : Prop",
+   "code": "/-- A topological space is countably compact if every countably generated proper filter has a\ncluster point. -/\nclass CountablyCompactSpace (E : Type*) [TopologicalSpace E] : Prop where\n  isCountablyCompact_univ : IsCountablyCompact (Set.univ : Set E)",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
   },
   "DFA": {
    "file": "Mathlib/Computability/DFA.lean",
@@ -8940,6 +9034,19 @@
    "code": "theorem Tendsto.comp {f : α → β} {g : β → γ} {x : Filter α} {y : Filter β} {z : Filter γ}\n    (hg : Tendsto g y z) (hf : Tendsto f x y) : Tendsto (g ∘ f) x z := fun _ hs => hf (hg hs)",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Jeremy Avigad"
+  },
+  "Filter.Tendsto.isCompact_insert_range": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 641,
+   "end": 643,
+   "start": 641,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem Tendsto.isCompact_insert_range {f : ℕ → X} {x} (hf : Tendsto f atTop (𝓝 x)) :\n    IsCompact (insert x (range f))",
+   "code": "theorem Tendsto.isCompact_insert_range {f : ℕ → X} {x} (hf : Tendsto f atTop (𝓝 x)) :\n    IsCompact (insert x (range f)) :=\n  Filter.Tendsto.isCompact_insert_range_of_cofinite <| Nat.cofinite_eq_atTop.symm ▸ hf",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
   },
   "Filter.Tendsto.mapClusterPt": {
    "file": "Mathlib/Topology/ClusterPt.lean",
@@ -16637,6 +16744,19 @@
    "copyright": "2024 Damien Thomine",
    "authors": "Damien Thomine, Pietro Monticone"
   },
+  "Function.Surjective.compactSpace": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 973,
+   "end": 977,
+   "start": 973,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma Function.Surjective.compactSpace {f : X → Y} (hf : Continuous f) [CompactSpace X]\n    (hf' : f.Surjective) : CompactSpace Y",
+   "code": "lemma Function.Surjective.compactSpace {f : X → Y} (hf : Continuous f) [CompactSpace X]\n    (hf' : f.Surjective) : CompactSpace Y where\n  isCompact_univ := by\n    rw [← hf'.range_eq]\n    exact isCompact_range hf",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
   "Function.bijOn_fixedPoints_comp": {
    "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
    "module": "Mathlib.Dynamics.FixedPoints.Basic",
@@ -17680,6 +17800,19 @@
    "copyright": "2019 Reid Barton",
    "authors": "Johannes Hölzl, Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, Reid Barton"
   },
+  "Homeomorph.isProperMap": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 264,
+   "end": 265,
+   "start": 263,
+   "kind": "lemma",
+   "doc": "A homeomorphism is proper.",
+   "statement": "@[simp] lemma Homeomorph.isProperMap (e : X ≃ₜ Y) : IsProperMap e",
+   "code": "/-- A homeomorphism is proper. -/\n@[simp] lemma Homeomorph.isProperMap (e : X ≃ₜ Y) : IsProperMap e :=\n  isProperMap_of_isClosedMap_of_inj e.continuous e.injective e.isClosedMap",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
   "Homeomorph.isQuotientMap": {
    "file": "Mathlib/Topology/Homeomorph/Defs.lean",
    "module": "Mathlib.Topology.Homeomorph.Defs",
@@ -18531,6 +18664,32 @@
     "Q320357"
    ]
   },
+  "IsClosed.exists_closed_singleton": {
+   "file": "Mathlib/Topology/Separation/Basic.lean",
+   "module": "Mathlib.Topology.Separation.Basic",
+   "line": 170,
+   "end": 174,
+   "start": 168,
+   "kind": "theorem",
+   "doc": "Given a closed set `S` in a compact T₀ space, there is some `x ∈ S` such that `{x}` is\nclosed.",
+   "statement": "theorem IsClosed.exists_closed_singleton [T0Space X] [CompactSpace X] {S : Set X}\n    (hS : IsClosed S) (hne : S.Nonempty) : ∃ x : X, x ∈ S ∧ IsClosed ({x} : Set X)",
+   "code": "/-- Given a closed set `S` in a compact T₀ space, there is some `x ∈ S` such that `{x}` is\nclosed. -/\ntheorem IsClosed.exists_closed_singleton [T0Space X] [CompactSpace X] {S : Set X}\n    (hS : IsClosed S) (hne : S.Nonempty) : ∃ x : X, x ∈ S ∧ IsClosed ({x} : Set X) := by\n  obtain ⟨V, Vsub, Vne, Vcls, hV⟩ := hS.exists_minimal_nonempty_closed_subset hne\n  rcases minimal_nonempty_closed_eq_singleton Vcls Vne hV with ⟨x, rfl⟩\n  exact ⟨x, Vsub (mem_singleton x), Vcls⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsClosed.exists_minimal_nonempty_closed_subset": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1218,
+   "end": 1255,
+   "start": 1218,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsClosed.exists_minimal_nonempty_closed_subset [CompactSpace X] {S : Set X}\n    (hS : IsClosed S) (hne : S.Nonempty) :\n    ∃ V : Set X, V ⊆ S ∧ V.Nonempty ∧ IsClosed V ∧\n      ∀ V' : Set X, V' ⊆ V → V'.Nonempty → IsClosed V' → V' = V",
+   "code": "theorem IsClosed.exists_minimal_nonempty_closed_subset [CompactSpace X] {S : Set X}\n    (hS : IsClosed S) (hne : S.Nonempty) :\n    ∃ V : Set X, V ⊆ S ∧ V.Nonempty ∧ IsClosed V ∧\n      ∀ V' : Set X, V' ⊆ V → V'.Nonempty → IsClosed V' → V' = V := by\n  let opens := { U : Set X | Sᶜ ⊆ U ∧ IsOpen U ∧ Uᶜ.Nonempty }\n  obtain ⟨U, h⟩ :=\n    zorn_subset opens fun c hc hz => by\n      by_cases hcne : c.Nonempty\n      · obtain ⟨U₀, hU₀⟩ := hcne\n        have : Nonempty { U // U ∈ c } := ⟨⟨U₀, hU₀⟩⟩\n        obtain ⟨U₀compl, -, -⟩ := hc hU₀\n        use ⋃₀ c\n        refine ⟨⟨?_, ?_, ?_⟩, fun U hU _ hx => ⟨U, hU, hx⟩⟩\n        · exact fun _ hx => ⟨U₀, hU₀, U₀compl hx⟩\n        · exact isOpen_sUnion fun _ h => (hc h).2.1\n        · convert_to (⋂ U : { U // U ∈ c }, U.valᶜ).Nonempty\n          · ext\n            simp only [not_exists, not_and, Set.mem_iInter, Subtype.forall,\n              mem_compl_iff, mem_sUnion]\n          apply IsCompact.nonempty_iInter_of_directed_nonempty_isCompact_isClosed\n          · rintro ⟨U, hU⟩ ⟨U', hU'⟩\n            obtain ⟨V, hVc, hVU, hVU'⟩ := hz.directedOn U hU U' hU'\n            exact ⟨⟨V, hVc⟩, Set.compl_subset_compl.mpr hVU, Set.compl_subset_compl.mpr hVU'⟩\n          · exact fun U => (hc U.property).2.2\n          · exact fun U => (hc U.property).2.1.isClosed_compl.isCompact\n          · exact fun U => (hc U.property).2.1.isClosed_compl\n      · use Sᶜ\n        refine ⟨⟨Set.Subset.refl _, isOpen_compl_iff.mpr hS, ?_⟩, fun U Uc => (hcne ⟨U, Uc⟩).elim⟩\n        rw [compl_compl]\n        exact hne\n  obtain ⟨Uc, Uo, Ucne⟩ := h.prop\n  refine ⟨Uᶜ, Set.compl_subset_comm.mp Uc, Ucne, Uo.isClosed_compl, ?_⟩\n  intro V' V'sub V'ne V'cls\n  have : V'ᶜ = U := by\n    refine h.eq_of_ge ⟨?_, isOpen_compl_iff.mpr V'cls, ?_⟩ (subset_compl_comm.2 V'sub)\n    · exact Set.Subset.trans Uc (Set.subset_compl_comm.mp V'sub)\n    · simp only [compl_compl, V'ne]\n  rw [← this, compl_compl]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
   "IsClosed.exists_nat_bool_injection_of_not_countable": {
    "file": "Mathlib/Topology/MetricSpace/Perfect.lean",
    "module": "Mathlib.Topology.MetricSpace.Perfect",
@@ -18596,6 +18755,32 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
   },
+  "IsClosed.isCompact": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 861,
+   "end": 862,
+   "start": 861,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsClosed.isCompact [CompactSpace X] (h : IsClosed s) : IsCompact s",
+   "code": "theorem IsClosed.isCompact [CompactSpace X] (h : IsClosed s) : IsCompact s :=\n  isCompact_univ.of_isClosed_subset h (subset_univ _)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsClosed.isCountablyCompact": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 82,
+   "end": 84,
+   "start": 81,
+   "kind": "theorem",
+   "doc": "A closed subset of a countably compact space is countably compact.",
+   "statement": "theorem IsClosed.isCountablyCompact [CountablyCompactSpace E] (hA : IsClosed A) :\n    IsCountablyCompact A",
+   "code": "/-- A closed subset of a countably compact space is countably compact. -/\ntheorem IsClosed.isCountablyCompact [CountablyCompactSpace E] (hA : IsClosed A) :\n    IsCountablyCompact A :=\n  CountablyCompactSpace.isCountablyCompact_univ.of_isClosed_subset hA (subset_univ _)",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
+  },
   "IsClosed.isGδ": {
    "file": "Mathlib/Topology/Separation/GDelta.lean",
    "module": "Mathlib.Topology.Separation.GDelta",
@@ -18647,6 +18832,19 @@
    "code": "/-- A closed set is nowhere dense iff its interior is empty. -/\nlemma IsClosed.isNowhereDense_iff {s : Set X} (hs : IsClosed s) :\n    IsNowhereDense s ↔ interior s = ∅ := by\n  rw [IsNowhereDense, IsClosed.closure_eq hs]",
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
+  },
+  "IsClosed.isProperMap_subtypeVal": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 278,
+   "end": 279,
+   "start": 277,
+   "kind": "lemma",
+   "doc": "The coercion from a closed subset is proper.",
+   "statement": "lemma IsClosed.isProperMap_subtypeVal {C : Set X} (hC : IsClosed C) : IsProperMap ((↑) : C → X)",
+   "code": "/-- The coercion from a closed subset is proper. -/\nlemma IsClosed.isProperMap_subtypeVal {C : Set X} (hC : IsClosed C) : IsProperMap ((↑) : C → X) :=\n  hC.isClosedEmbedding_subtypeVal.isProperMap",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
   },
   "IsClosed.isSeqClosed": {
    "file": "Mathlib/Topology/Sequences.lean",
@@ -19132,6 +19330,149 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Yury Kudryashov, Yuyang Zhao"
   },
+  "IsCompact": {
+   "file": "Mathlib/Topology/Defs/Filter.lean",
+   "module": "Mathlib.Topology.Defs.Filter",
+   "line": 294,
+   "end": 295,
+   "start": 292,
+   "kind": "def",
+   "doc": "A set `s` is compact if for every nontrivial filter `f` that contains `s`,\nthere exists `a ∈ s` such that every set of `f` meets every neighborhood of `a`.",
+   "statement": "def IsCompact (s : Set X)",
+   "code": "/-- A set `s` is compact if for every nontrivial filter `f` that contains `s`,\nthere exists `a ∈ s` such that every set of `f` meets every neighborhood of `a`. -/\ndef IsCompact (s : Set X) :=\n  ∀ ⦃f⦄ [NeBot f], f ≤ 𝓟 s → ∃ x ∈ s, ClusterPt x f",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
+  },
+  "IsCompact.binary_compact_cover": {
+   "file": "Mathlib/Topology/Separation/Basic.lean",
+   "module": "Mathlib.Topology.Separation.Basic",
+   "line": 1059,
+   "end": 1072,
+   "start": 1058,
+   "kind": "theorem",
+   "doc": "If a compact set is covered by two open sets, then we can cover it by two compact subsets.",
+   "statement": "theorem IsCompact.binary_compact_cover {K U V : Set X}\n    (hK : IsCompact K) (hU : IsOpen U) (hV : IsOpen V) (h2K : K ⊆ U ∪ V) :\n    ∃ K₁ K₂ : Set X, IsCompact K₁ ∧ IsCompact K₂ ∧ K₁ ⊆ U ∧ K₂ ⊆ V ∧ K = K₁ ∪ K₂",
+   "code": "/-- If a compact set is covered by two open sets, then we can cover it by two compact subsets. -/\ntheorem IsCompact.binary_compact_cover {K U V : Set X}\n    (hK : IsCompact K) (hU : IsOpen U) (hV : IsOpen V) (h2K : K ⊆ U ∪ V) :\n    ∃ K₁ K₂ : Set X, IsCompact K₁ ∧ IsCompact K₂ ∧ K₁ ⊆ U ∧ K₂ ⊆ V ∧ K = K₁ ∪ K₂ := by\n  have hK' : IsCompact (closure K) := hK.closure\n  have : SeparatedNhds (closure K \\ U) (closure K \\ V) := by\n    apply SeparatedNhds.of_isCompact_isCompact_isClosed (hK'.diff hU) (hK'.diff hV)\n      (isClosed_closure.sdiff hV)\n    rw [disjoint_iff_inter_eq_empty, sdiff_inter_sdiff, sdiff_eq_empty]\n    exact hK.closure_subset_of_isOpen (hU.union hV) h2K\n  have : SeparatedNhds (K \\ U) (K \\ V) :=\n    this.mono (sdiff_subset_sdiff_left (subset_closure)) (sdiff_subset_sdiff_left (subset_closure))\n  rcases this with ⟨O₁, O₂, h1O₁, h1O₂, h2O₁, h2O₂, hO⟩\n  exact ⟨K \\ O₁, K \\ O₂, hK.diff h1O₁, hK.diff h1O₂, sdiff_subset_comm.mp h2O₁,\n    sdiff_subset_comm.mp h2O₂, by rw [← sdiff_inter, hO.inter_eq, sdiff_empty]⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsCompact.closure": {
+   "file": "Mathlib/Topology/Separation/Basic.lean",
+   "module": "Mathlib.Topology.Separation.Basic",
+   "line": 1035,
+   "end": 1038,
+   "start": 1034,
+   "kind": "theorem",
+   "doc": "The closure of a compact set in an R₁ space is a compact set.",
+   "statement": "protected theorem IsCompact.closure {K : Set X} (hK : IsCompact K) : IsCompact (closure K)",
+   "code": "/-- The closure of a compact set in an R₁ space is a compact set. -/\nprotected theorem IsCompact.closure {K : Set X} (hK : IsCompact K) : IsCompact (closure K) := by\n  refine isCompact_of_finite_subcover fun U hUo hKU ↦ ?_\n  rcases hK.elim_finite_subcover U hUo (subset_closure.trans hKU) with ⟨t, ht⟩\n  exact ⟨t, hK.closure_subset_of_isOpen (isOpen_biUnion fun _ _ ↦ hUo _) ht⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsCompact.closure_eq_biUnion_closure_singleton": {
+   "file": "Mathlib/Topology/Separation/Basic.lean",
+   "module": "Mathlib.Topology.Separation.Basic",
+   "line": 1022,
+   "end": 1025,
+   "start": 1021,
+   "kind": "theorem",
+   "doc": "In an R₁ space, the closure of a compact set is the union of the closures of its points.",
+   "statement": "theorem IsCompact.closure_eq_biUnion_closure_singleton {K : Set X} (hK : IsCompact K) :\n    closure K = ⋃ x ∈ K, closure {x}",
+   "code": "/-- In an R₁ space, the closure of a compact set is the union of the closures of its points. -/\ntheorem IsCompact.closure_eq_biUnion_closure_singleton {K : Set X} (hK : IsCompact K) :\n    closure K = ⋃ x ∈ K, closure {x} := by\n  simp only [hK.closure_eq_biUnion_inseparable, ← specializes_iff_inseparable,\n    specializes_iff_mem_closure, ofPred_mem_eq]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsCompact.closure_eq_biUnion_inseparable": {
+   "file": "Mathlib/Topology/Separation/Basic.lean",
+   "module": "Mathlib.Topology.Separation.Basic",
+   "line": 1017,
+   "end": 1019,
+   "start": 1017,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsCompact.closure_eq_biUnion_inseparable {K : Set X} (hK : IsCompact K) :\n    closure K = ⋃ x ∈ K, {y | Inseparable x y}",
+   "code": "theorem IsCompact.closure_eq_biUnion_inseparable {K : Set X} (hK : IsCompact K) :\n    closure K = ⋃ x ∈ K, {y | Inseparable x y} := by\n  ext; simp [hK.mem_closure_iff_exists_inseparable]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsCompact.closure_eq_nhdsKer": {
+   "file": "Mathlib/Topology/Separation/Regular.lean",
+   "module": "Mathlib.Topology.Separation.Regular",
+   "line": 389,
+   "end": 398,
+   "start": 389,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma IsCompact.closure_eq_nhdsKer [RegularSpace X] {s : Set X} (hs : IsCompact s) :\n    closure s = nhdsKer s",
+   "code": "lemma IsCompact.closure_eq_nhdsKer [RegularSpace X] {s : Set X} (hs : IsCompact s) :\n    closure s = nhdsKer s := by\n  apply subset_antisymm\n  · rw [nhdsKer, ← hs.lift'_closure_nhdsSet]\n    simp +contextual [Filter.lift', Filter.lift, closure_mono, subset_of_mem_nhdsSet]\n  · intro y hy\n    by_contra hy'\n    rw [← _root_.disjoint_nhdsSet_nhds, Filter.disjoint_iff] at hy'\n    obtain ⟨t, hts, t', ht'y, H⟩ := hy'\n    exact Set.disjoint_iff.mp H ⟨hy t hts, mem_of_mem_nhds ht'y⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsCompact.closure_of_subset": {
+   "file": "Mathlib/Topology/Separation/Basic.lean",
+   "module": "Mathlib.Topology.Separation.Basic",
+   "line": 1040,
+   "end": 1042,
+   "start": 1040,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsCompact.closure_of_subset {s K : Set X} (hK : IsCompact K) (h : s ⊆ K) :\n    IsCompact (closure s)",
+   "code": "theorem IsCompact.closure_of_subset {s K : Set X} (hK : IsCompact K) (h : s ⊆ K) :\n    IsCompact (closure s) :=\n  hK.closure.of_isClosed_subset isClosed_closure (closure_mono h)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsCompact.closure_subset_of_isOpen": {
+   "file": "Mathlib/Topology/Separation/Basic.lean",
+   "module": "Mathlib.Topology.Separation.Basic",
+   "line": 1029,
+   "end": 1032,
+   "start": 1027,
+   "kind": "theorem",
+   "doc": "In an R₁ space, if a compact set `K` is contained in an open set `U`,\nthen its closure is also contained in `U`.",
+   "statement": "theorem IsCompact.closure_subset_of_isOpen {K : Set X} (hK : IsCompact K)\n    {U : Set X} (hU : IsOpen U) (hKU : K ⊆ U) : closure K ⊆ U",
+   "code": "/-- In an R₁ space, if a compact set `K` is contained in an open set `U`,\nthen its closure is also contained in `U`. -/\ntheorem IsCompact.closure_subset_of_isOpen {K : Set X} (hK : IsCompact K)\n    {U : Set X} (hU : IsOpen U) (hKU : K ⊆ U) : closure K ⊆ U := by\n  rw [hK.closure_eq_biUnion_inseparable, iUnion₂_subset_iff]\n  exact fun x hx y hxy ↦ (hxy.mem_open_iff hU).1 (hKU hx)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsCompact.diff": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 101,
+   "end": 102,
+   "start": 99,
+   "kind": "theorem",
+   "doc": "The set difference of a compact set and an open set is a compact set.",
+   "statement": "theorem IsCompact.diff (hs : IsCompact s) (ht : IsOpen t) : IsCompact (s \\ t)",
+   "code": "/-- The set difference of a compact set and an open set is a compact set. -/\n@[compactness .]\ntheorem IsCompact.diff (hs : IsCompact s) (ht : IsOpen t) : IsCompact (s \\ t) :=\n  hs.inter_right (isClosed_compl_iff.mpr ht)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.elim_directed_cover": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 188,
+   "end": 198,
+   "start": 186,
+   "kind": "theorem",
+   "doc": "For every open directed cover of a compact set, there exists a single element of the\ncover which itself includes the set.",
+   "statement": "theorem IsCompact.elim_directed_cover {ι : Type v} [hι : Nonempty ι] (hs : IsCompact s)\n    (U : ι → Set X) (hUo : ∀ i, IsOpen (U i)) (hsU : s ⊆ ⋃ i, U i) (hdU : Directed (· ⊆ ·) U) :\n    ∃ i, s ⊆ U i",
+   "code": "/-- For every open directed cover of a compact set, there exists a single element of the\ncover which itself includes the set. -/\ntheorem IsCompact.elim_directed_cover {ι : Type v} [hι : Nonempty ι] (hs : IsCompact s)\n    (U : ι → Set X) (hUo : ∀ i, IsOpen (U i)) (hsU : s ⊆ ⋃ i, U i) (hdU : Directed (· ⊆ ·) U) :\n    ∃ i, s ⊆ U i :=\n  hι.elim fun i₀ =>\n    IsCompact.induction_on hs ⟨i₀, empty_subset _⟩ (fun _ _ hs ⟨i, hi⟩ => ⟨i, hs.trans hi⟩)\n      (fun _ _ ⟨i, hi⟩ ⟨j, hj⟩ =>\n        let ⟨k, hki, hkj⟩ := hdU i j\n        ⟨k, union_subset (Subset.trans hi hki) (Subset.trans hj hkj)⟩)\n      fun _x hx =>\n      let ⟨i, hi⟩ := mem_iUnion.1 (hsU hx)\n      ⟨U i, mem_nhdsWithin_of_mem_nhds (IsOpen.mem_nhds (hUo i) hi), i, Subset.refl _⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.eventually_forall_of_forall_eventually": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 461,
+   "end": 465,
+   "start": 454,
+   "kind": "theorem",
+   "doc": "To show that `∀ y ∈ K, P x y` holds for `x` close enough to `x₀` when `K` is compact,\nit is sufficient to show that for all `y₀ ∈ K` there `P x y` holds for `(x, y)` close enough\nto `(x₀, y₀)`.\n\nProvided for backwards compatibility,\nsee `IsCompact.mem_prod_nhdsSet_of_forall` for a stronger statement.",
+   "statement": "theorem IsCompact.eventually_forall_of_forall_eventually {x₀ : X} {K : Set Y} (hK : IsCompact K)\n    {P : X → Y → Prop} (hP : ∀ y ∈ K, ∀ᶠ z : X × Y in 𝓝 (x₀, y), P z.1 z.2) :\n    ∀ᶠ x in 𝓝 x₀, ∀ y ∈ K, P x y",
+   "code": "/-- To show that `∀ y ∈ K, P x y` holds for `x` close enough to `x₀` when `K` is compact,\nit is sufficient to show that for all `y₀ ∈ K` there `P x y` holds for `(x, y)` close enough\nto `(x₀, y₀)`.\n\nProvided for backwards compatibility,\nsee `IsCompact.mem_prod_nhdsSet_of_forall` for a stronger statement.\n-/\ntheorem IsCompact.eventually_forall_of_forall_eventually {x₀ : X} {K : Set Y} (hK : IsCompact K)\n    {P : X → Y → Prop} (hP : ∀ y ∈ K, ∀ᶠ z : X × Y in 𝓝 (x₀, y), P z.1 z.2) :\n    ∀ᶠ x in 𝓝 x₀, ∀ y ∈ K, P x y := by\n  simp only [nhds_prod_eq, ← eventually_iSup, ← hK.prod_nhdsSet_eq_biSup] at hP\n  exact hP.curry.mono fun _ h ↦ h.self_of_nhdsSet",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
   "IsCompact.exists_finite_cover_smul": {
    "file": "Mathlib/Dynamics/Minimal.lean",
    "module": "Mathlib.Dynamics.Minimal",
@@ -19144,6 +19485,188 @@
    "code": "@[to_additive]\ntheorem IsCompact.exists_finite_cover_smul [IsMinimal G α] [ContinuousConstSMul G α]\n    {K U : Set α} (hK : IsCompact K) (hUo : IsOpen U) (hne : U.Nonempty) :\n    ∃ I : Finset G, K ⊆ ⋃ g ∈ I, g • U :=\n  (hK.elim_finite_subcover (fun g ↦ g • U) fun _ ↦ hUo.smul _) <| calc\n    K ⊆ univ := subset_univ K\n    _ = ⋃ g : G, g • U := (hUo.iUnion_smul G hne).symm",
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov"
+  },
+  "IsCompact.exists_isOpen_closure_subset": {
+   "file": "Mathlib/Topology/Separation/Regular.lean",
+   "module": "Mathlib.Topology.Separation.Regular",
+   "line": 192,
+   "end": 200,
+   "start": 192,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsCompact.exists_isOpen_closure_subset {K U : Set X} (hK : IsCompact K) (hU : U ∈ 𝓝ˢ K) :\n    ∃ V, IsOpen V ∧ K ⊆ V ∧ closure V ⊆ U",
+   "code": "theorem IsCompact.exists_isOpen_closure_subset {K U : Set X} (hK : IsCompact K) (hU : U ∈ 𝓝ˢ K) :\n    ∃ V, IsOpen V ∧ K ⊆ V ∧ closure V ⊆ U := by\n  have hd : Disjoint (𝓝ˢ K) (𝓝ˢ Uᶜ) := by\n    simpa [hK.disjoint_nhdsSet_left, disjoint_nhds_nhdsSet,\n      ← subset_interior_iff_mem_nhdsSet] using! hU\n  rcases ((hasBasis_nhdsSet _).disjoint_iff (hasBasis_nhdsSet _)).1 hd\n    with ⟨V, ⟨hVo, hKV⟩, W, ⟨hW, hUW⟩, hVW⟩\n  refine ⟨V, hVo, hKV, Subset.trans ?_ (compl_subset_comm.1 hUW)⟩\n  exact closure_minimal hVW.subset_compl_right hW.isClosed_compl",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsCompact.exists_mapClusterPt": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 42,
+   "end": 44,
+   "start": 42,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma IsCompact.exists_mapClusterPt {ι : Type*} (hs : IsCompact s) {f : Filter ι} [NeBot f]\n    {u : ι → X} (hf : Filter.map u f ≤ 𝓟 s) :\n    ∃ x ∈ s, MapClusterPt x f u",
+   "code": "lemma IsCompact.exists_mapClusterPt {ι : Type*} (hs : IsCompact s) {f : Filter ι} [NeBot f]\n    {u : ι → X} (hf : Filter.map u f ≤ 𝓟 s) :\n    ∃ x ∈ s, MapClusterPt x f u := hs hf",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.exists_mapClusterPt_of_frequently": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 51,
+   "end": 53,
+   "start": 51,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma IsCompact.exists_mapClusterPt_of_frequently {l : Filter ι} {f : ι → X} (hs : IsCompact s)\n    (hf : ∃ᶠ x in l, f x ∈ s) : ∃ a ∈ s, MapClusterPt a l f",
+   "code": "lemma IsCompact.exists_mapClusterPt_of_frequently {l : Filter ι} {f : ι → X} (hs : IsCompact s)\n    (hf : ∃ᶠ x in l, f x ∈ s) : ∃ a ∈ s, MapClusterPt a l f :=\n  hs.exists_clusterPt_of_frequently hf",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.finite": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1056,
+   "end": 1058,
+   "start": 1056,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsCompact.finite (hs : IsCompact s) (hs' : IsDiscrete s) : s.Finite",
+   "code": "theorem IsCompact.finite (hs : IsCompact s) (hs' : IsDiscrete s) : s.Finite :=\n  finite_coe_iff.mp (@finite_of_compact_of_discrete _ _\n    (isCompact_iff_compactSpace.mp hs) hs'.to_subtype)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.finite_compact_cover": {
+   "file": "Mathlib/Topology/Separation/Basic.lean",
+   "module": "Mathlib.Topology.Separation.Basic",
+   "line": 1075,
+   "end": 1099,
+   "start": 1074,
+   "kind": "theorem",
+   "doc": "For every finite open cover `Uᵢ` of a compact set, there exists a compact cover `Kᵢ ⊆ Uᵢ`.",
+   "statement": "theorem IsCompact.finite_compact_cover {s : Set X} (hs : IsCompact s) {ι : Type*}\n    (t : Finset ι) (U : ι → Set X) (hU : ∀ i ∈ t, IsOpen (U i)) (hsC : s ⊆ ⋃ i ∈ t, U i) :\n    ∃ K : ι → Set X, (∀ i, IsCompact (K i)) ∧ (∀ i, K i ⊆ U i) ∧ s = ⋃ i ∈ t, K i",
+   "code": "/-- For every finite open cover `Uᵢ` of a compact set, there exists a compact cover `Kᵢ ⊆ Uᵢ`. -/\ntheorem IsCompact.finite_compact_cover {s : Set X} (hs : IsCompact s) {ι : Type*}\n    (t : Finset ι) (U : ι → Set X) (hU : ∀ i ∈ t, IsOpen (U i)) (hsC : s ⊆ ⋃ i ∈ t, U i) :\n    ∃ K : ι → Set X, (∀ i, IsCompact (K i)) ∧ (∀ i, K i ⊆ U i) ∧ s = ⋃ i ∈ t, K i := by\n  classical\n  induction t using Finset.induction generalizing U s with\n  | empty =>\n    refine ⟨fun _ => ∅, fun _ => isCompact_empty, fun i => empty_subset _, ?_⟩\n    simpa only [subset_empty_iff, Finset.notMem_empty, iUnion_false, iUnion_empty] using hsC\n  | insert x t hx ih =>\n    simp only [Finset.set_biUnion_insert] at hsC\n    simp only [Finset.forall_mem_insert] at hU\n    have hU' : ∀ i ∈ t, IsOpen (U i) := fun i hi => hU.2 i hi\n    rcases hs.binary_compact_cover hU.1 (isOpen_biUnion hU') hsC with\n      ⟨K₁, K₂, h1K₁, h1K₂, h2K₁, h2K₂, hK⟩\n    rcases ih h1K₂ U hU' h2K₂ with ⟨K, h1K, h2K, h3K⟩\n    refine ⟨update K x K₁, ?_, ?_, ?_⟩\n    · intro i\n      rcases eq_or_ne i x with rfl | hi\n      · simp only [update_self, h1K₁]\n      · simp only [update_of_ne hi, h1K]\n    · intro i\n      rcases eq_or_ne i x with rfl | hi\n      · simp only [update_self, h2K₁]\n      · simp only [update_of_ne hi, h2K]\n    · simp only [Finset.set_biUnion_insert_update _ hx, hK, h3K]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsCompact.image": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 124,
+   "end": 125,
+   "start": 124,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsCompact.image {f : X → Y} (hs : IsCompact s) (hf : Continuous f) : IsCompact (f '' s)",
+   "code": "theorem IsCompact.image {f : X → Y} (hs : IsCompact s) (hf : Continuous f) : IsCompact (f '' s) :=\n  hs.image_of_continuousOn hf.continuousOn",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.image_of_continuousOn": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 110,
+   "end": 122,
+   "start": 109,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsCompact.image_of_continuousOn {f : X → Y} (hs : IsCompact s) (hf : ContinuousOn f s) :\n    IsCompact (f '' s)",
+   "code": "@[compactness .]\ntheorem IsCompact.image_of_continuousOn {f : X → Y} (hs : IsCompact s) (hf : ContinuousOn f s) :\n    IsCompact (f '' s) := by\n  intro l lne ls\n  have : NeBot (l.comap f ⊓ 𝓟 s) :=\n    comap_inf_principal_neBot_of_image_mem lne (le_principal_iff.1 ls)\n  obtain ⟨x, hxs, hx⟩ : ∃ x ∈ s, ClusterPt x (l.comap f ⊓ 𝓟 s) := @hs _ this inf_le_right\n  have := hx.neBot\n  use f x, mem_image_of_mem f hxs\n  have : Tendsto f (𝓝 x ⊓ (comap f l ⊓ 𝓟 s)) (𝓝 (f x) ⊓ l) := by\n    convert (hf x hxs).inf (@tendsto_comap _ _ f l) using 1\n    rw [nhdsWithin]\n    ac_rfl\n  exact this.neBot",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.inter": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 634,
+   "end": 636,
+   "start": 633,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsCompact.inter [T2Space X] {s t : Set X} (hs : IsCompact s) (ht : IsCompact t) :\n    IsCompact (s ∩ t)",
+   "code": "@[compactness .]\ntheorem IsCompact.inter [T2Space X] {s t : Set X} (hs : IsCompact s) (ht : IsCompact t) :\n    IsCompact (s ∩ t) :=\n  hs.inter_right ht.isClosed",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsCompact.inter_right": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 86,
+   "end": 92,
+   "start": 84,
+   "kind": "theorem",
+   "doc": "The intersection of a compact set and a closed set is a compact set.",
+   "statement": "theorem IsCompact.inter_right (hs : IsCompact s) (ht : IsClosed t) : IsCompact (s ∩ t)",
+   "code": "/-- The intersection of a compact set and a closed set is a compact set. -/\n@[compactness .]\ntheorem IsCompact.inter_right (hs : IsCompact s) (ht : IsClosed t) : IsCompact (s ∩ t) := by\n  intro f hnf hstf\n  obtain ⟨x, hsx, hx⟩ : ∃ x ∈ s, ClusterPt x f :=\n    hs (le_trans hstf (le_principal_iff.2 inter_subset_left))\n  have : x ∈ t := ht.mem_of_nhdsWithin_neBot <|\n    hx.mono <| le_trans hstf (le_principal_iff.2 inter_subset_right)\n  exact ⟨x, ⟨hsx, this⟩, hx⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.isClosed": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 599,
+   "end": 602,
+   "start": 597,
+   "kind": "theorem",
+   "doc": "In a `T2Space`, every compact set is closed.",
+   "statement": "theorem IsCompact.isClosed [T2Space X] {s : Set X} (hs : IsCompact s) : IsClosed s",
+   "code": "/-- In a `T2Space`, every compact set is closed. -/\n@[aesop 50% apply, grind ←, closedness .]\ntheorem IsCompact.isClosed [T2Space X] {s : Set X} (hs : IsCompact s) : IsClosed s :=\n  isClosed_iff_forall_filter.2 fun _x _f _ hfs hfx =>\n    let ⟨_y, hy, hfy⟩ := hs.exists_clusterPt hfs\n    mem_of_eq_of_mem (eq_of_nhds_neBot (hfy.mono hfx).neBot).symm hy",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsCompact.isCountablyCompact": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 167,
+   "end": 168,
+   "start": 166,
+   "kind": "theorem",
+   "doc": "A compact set is countably compact.",
+   "statement": "theorem IsCompact.isCountablyCompact (hA : IsCompact A) : IsCountablyCompact A",
+   "code": "/-- A compact set is countably compact. -/\ntheorem IsCompact.isCountablyCompact (hA : IsCompact A) : IsCountablyCompact A :=\n  fun _ _ _ hle => hA hle",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
+  },
+  "IsCompact.isLindelof": {
+   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+   "module": "Mathlib.Topology.Compactness.Lindelof",
+   "line": 520,
+   "end": 521,
+   "start": 519,
+   "kind": "theorem",
+   "doc": "A compact set `s` is Lindelöf.",
+   "statement": "theorem IsCompact.isLindelof (hs : IsCompact s) :\n    IsLindelof s",
+   "code": "/-- A compact set `s` is Lindelöf. -/\ntheorem IsCompact.isLindelof (hs : IsCompact s) :\n    IsLindelof s := by tauto",
+   "copyright": "2023 Josha Dekker",
+   "authors": "Josha Dekker"
+  },
+  "IsCompact.isSeqCompact": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 288,
+   "end": 291,
+   "start": 288,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem IsCompact.isSeqCompact {s : Set X} (hs : IsCompact s) : IsSeqCompact s",
+   "code": "protected theorem IsCompact.isSeqCompact {s : Set X} (hs : IsCompact s) : IsSeqCompact s :=\n  fun _x x_in =>\n  let ⟨a, a_in, ha⟩ := hs (tendsto_principal.mpr (Eventually.of_forall x_in))\n  ⟨a, a_in, MapClusterPt.tendsto_subseq ha⟩",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "IsCompact.lift'_closure_nhdsSet": {
+   "file": "Mathlib/Topology/Separation/Regular.lean",
+   "module": "Mathlib.Topology.Separation.Regular",
+   "line": 202,
+   "end": 206,
+   "start": 202,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsCompact.lift'_closure_nhdsSet {K : Set X} (hK : IsCompact K) :\n    (𝓝ˢ K).lift' closure = 𝓝ˢ K",
+   "code": "theorem IsCompact.lift'_closure_nhdsSet {K : Set X} (hK : IsCompact K) :\n    (𝓝ˢ K).lift' closure = 𝓝ˢ K := by\n  refine le_antisymm (fun U hU ↦ ?_) (le_lift'_closure _)\n  rcases hK.exists_isOpen_closure_subset hU with ⟨V, hVo, hKV, hVU⟩\n  exact mem_of_superset (mem_lift' <| hVo.mem_nhdsSet.2 hKV) hVU",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
   },
   "IsCompact.locallyCompactSpace_of_mem_nhds_of_group": {
    "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
@@ -19158,6 +19681,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "IsCompact.mem_closure_iff_exists_inseparable": {
+   "file": "Mathlib/Topology/Separation/Basic.lean",
+   "module": "Mathlib.Topology.Separation.Basic",
+   "line": 1007,
+   "end": 1015,
+   "start": 1005,
+   "kind": "theorem",
+   "doc": "In an R₁ space, a point belongs to the closure of a compact set `K`\nif and only if it is topologically inseparable from some point of `K`.",
+   "statement": "theorem IsCompact.mem_closure_iff_exists_inseparable {K : Set X} (hK : IsCompact K) :\n    y ∈ closure K ↔ ∃ x ∈ K, Inseparable x y",
+   "code": "/-- In an R₁ space, a point belongs to the closure of a compact set `K`\nif and only if it is topologically inseparable from some point of `K`. -/\ntheorem IsCompact.mem_closure_iff_exists_inseparable {K : Set X} (hK : IsCompact K) :\n    y ∈ closure K ↔ ∃ x ∈ K, Inseparable x y := by\n  refine ⟨fun hy ↦ ?_, fun ⟨x, hxK, hxy⟩ ↦\n    (hxy.mem_closed_iff isClosed_closure).1 <| subset_closure hxK⟩\n  contrapose! hy\n  have : Disjoint (𝓝 y) (𝓝ˢ K) := hK.disjoint_nhdsSet_right.2 fun x hx ↦\n    (disjoint_nhds_nhds_iff_not_inseparable.2 (hy x hx)).symm\n  simpa only [disjoint_iff, notMem_closure_iff_nhdsWithin_eq_bot]\n    using! this.mono_right principal_le_nhdsSet",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
   "IsCompact.mul": {
    "file": "Mathlib/Topology/Algebra/Monoid.lean",
    "module": "Mathlib.Topology.Algebra.Monoid",
@@ -19170,6 +19706,162 @@
    "code": "@[to_additive]\ntheorem IsCompact.mul [TopologicalSpace N] [Mul N] [ContinuousMul N] {s t : Set N}\n    (hs : IsCompact s) (ht : IsCompact t) : IsCompact (s * t) := by\n  rw [← image_mul_prod]\n  exact (hs.prod ht).image continuous_mul",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Mitchell Lee"
+  },
+  "IsCompact.nhdsKer_iff": {
+   "file": "Mathlib/Topology/Compactness/NhdsKer.lean",
+   "module": "Mathlib.Topology.Compactness.NhdsKer",
+   "line": 27,
+   "end": 31,
+   "start": 27,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsCompact.nhdsKer_iff : IsCompact (nhdsKer s) ↔ IsCompact s",
+   "code": "theorem IsCompact.nhdsKer_iff : IsCompact (nhdsKer s) ↔ IsCompact s := by\n  simp only [isCompact_iff_finite_subcover]\n  congr! with ι U hUo\n  simp only [(isOpen_iUnion hUo).nhdsKer_subset,\n    (isOpen_iUnion fun i ↦ isOpen_iUnion fun _ ↦ hUo i).nhdsKer_subset]",
+   "copyright": "2024 Yury Kudryashov",
+   "authors": "Yury Kudryashov"
+  },
+  "IsCompact.nhdsSet_inter_eq": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 204,
+   "end": 211,
+   "start": 200,
+   "kind": "theorem",
+   "doc": "If `s` and `t` are compact sets in a T₂ space, then the set neighborhoods filter of `s ∩ t`\nis the infimum of set neighborhoods filters for `s` and `t`.\n\nFor general sets, only the `≤` inequality holds, see `nhdsSet_inter_le`.",
+   "statement": "theorem IsCompact.nhdsSet_inter_eq [T2Space X] {s t : Set X} (hs : IsCompact s) (ht : IsCompact t) :\n    𝓝ˢ (s ∩ t) = 𝓝ˢ s ⊓ 𝓝ˢ t",
+   "code": "/-- If `s` and `t` are compact sets in a T₂ space, then the set neighborhoods filter of `s ∩ t`\nis the infimum of set neighborhoods filters for `s` and `t`.\n\nFor general sets, only the `≤` inequality holds, see `nhdsSet_inter_le`. -/\ntheorem IsCompact.nhdsSet_inter_eq [T2Space X] {s t : Set X} (hs : IsCompact s) (ht : IsCompact t) :\n    𝓝ˢ (s ∩ t) = 𝓝ˢ s ⊓ 𝓝ˢ t := by\n  refine le_antisymm (nhdsSet_inter_le _ _) ?_\n  simp_rw [hs.nhdsSet_inf_eq_biSup, ht.inf_nhdsSet_eq_biSup, nhdsSet, sSup_image]\n  refine iSup₂_le fun x hxs ↦ iSup₂_le fun y hyt ↦ ?_\n  rcases eq_or_ne x y with (rfl | hne)\n  · exact le_iSup₂_of_le x ⟨hxs, hyt⟩ (inf_idem _).le\n  · exact (disjoint_nhds_nhds.mpr hne).eq_bot ▸ bot_le",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsCompact.nhdsSet_prod_eq": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 707,
+   "end": 710,
+   "start": 703,
+   "kind": "theorem",
+   "doc": "If `s` and `t` are compact sets, then the set neighborhoods filter of `s ×ˢ t`\nis the product of set neighborhoods filters for `s` and `t`.\n\nFor general sets, only the `≤` inequality holds, see `nhdsSet_prod_le`.",
+   "statement": "theorem IsCompact.nhdsSet_prod_eq {t : Set Y} (hs : IsCompact s) (ht : IsCompact t) :\n    𝓝ˢ (s ×ˢ t) = 𝓝ˢ s ×ˢ 𝓝ˢ t",
+   "code": "/-- If `s` and `t` are compact sets, then the set neighborhoods filter of `s ×ˢ t`\nis the product of set neighborhoods filters for `s` and `t`.\n\nFor general sets, only the `≤` inequality holds, see `nhdsSet_prod_le`. -/\ntheorem IsCompact.nhdsSet_prod_eq {t : Set Y} (hs : IsCompact s) (ht : IsCompact t) :\n    𝓝ˢ (s ×ˢ t) = 𝓝ˢ s ×ˢ 𝓝ˢ t := by\n  simp_rw [hs.nhdsSet_prod_eq_biSup, ht.prod_nhdsSet_eq_biSup, nhdsSet, sSup_image, biSup_prod,\n    nhds_prod_eq]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.nonempty_iInter_of_directed_nonempty_isCompact_isClosed": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 314,
+   "end": 325,
+   "start": 312,
+   "kind": "theorem",
+   "doc": "Cantor's intersection theorem for `iInter`:\nthe intersection of a directed family of nonempty compact closed sets is nonempty.",
+   "statement": "theorem IsCompact.nonempty_iInter_of_directed_nonempty_isCompact_isClosed\n    {ι : Type v} [hι : Nonempty ι] (t : ι → Set X) (htd : Directed (· ⊇ ·) t)\n    (htn : ∀ i, (t i).Nonempty) (htc : ∀ i, IsCompact (t i)) (htcl : ∀ i, IsClosed (t i)) :\n    (⋂ i, t i).Nonempty",
+   "code": "/-- Cantor's intersection theorem for `iInter`:\nthe intersection of a directed family of nonempty compact closed sets is nonempty. -/\ntheorem IsCompact.nonempty_iInter_of_directed_nonempty_isCompact_isClosed\n    {ι : Type v} [hι : Nonempty ι] (t : ι → Set X) (htd : Directed (· ⊇ ·) t)\n    (htn : ∀ i, (t i).Nonempty) (htc : ∀ i, IsCompact (t i)) (htcl : ∀ i, IsClosed (t i)) :\n    (⋂ i, t i).Nonempty := by\n  let i₀ := hι.some\n  suffices (t i₀ ∩ ⋂ i, t i).Nonempty by\n    rwa [inter_eq_right.mpr (iInter_subset _ i₀)] at this\n  refine not_disjoint_iff_nonempty_inter.1 fun hst ↦ ?_\n  obtain ⟨i, hi⟩ := (htc i₀).elim_directed_family_closed t htcl hst htd\n  rcases htd i₀ i with ⟨j, hji₀, hji⟩\n  obtain ⟨x, hx⟩ := htn j\n  exact disjoint_left.mp hi (hji₀ hx) (hji hx)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.nonempty_iInter_of_sequence_nonempty_isCompact_isClosed": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 339,
+   "end": 346,
+   "start": 337,
+   "kind": "theorem",
+   "doc": "Cantor's intersection theorem for sequences indexed by `ℕ`:\nthe intersection of a decreasing sequence of nonempty compact closed sets is nonempty.",
+   "statement": "theorem IsCompact.nonempty_iInter_of_sequence_nonempty_isCompact_isClosed (t : ℕ → Set X)\n    (htd : ∀ i, t (i + 1) ⊆ t i) (htn : ∀ i, (t i).Nonempty) (ht0 : IsCompact (t 0))\n    (htcl : ∀ i, IsClosed (t i)) : (⋂ i, t i).Nonempty",
+   "code": "/-- Cantor's intersection theorem for sequences indexed by `ℕ`:\nthe intersection of a decreasing sequence of nonempty compact closed sets is nonempty. -/\ntheorem IsCompact.nonempty_iInter_of_sequence_nonempty_isCompact_isClosed (t : ℕ → Set X)\n    (htd : ∀ i, t (i + 1) ⊆ t i) (htn : ∀ i, (t i).Nonempty) (ht0 : IsCompact (t 0))\n    (htcl : ∀ i, IsClosed (t i)) : (⋂ i, t i).Nonempty :=\n  have tmono : Antitone t := antitone_nat_of_succ_le htd\n  have htd : Directed (· ⊇ ·) t := tmono.directed_ge\n  have : ∀ i, t i ⊆ t 0 := fun i => tmono <| Nat.zero_le i\n  have htc : ∀ i, IsCompact (t i) := fun i => ht0.of_isClosed_subset (htcl i) (this i)\n  IsCompact.nonempty_iInter_of_directed_nonempty_isCompact_isClosed t htd htn htc htcl",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.of_isClosed_subset": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 105,
+   "end": 107,
+   "start": 104,
+   "kind": "theorem",
+   "doc": "A closed subset of a compact set is a compact set.",
+   "statement": "theorem IsCompact.of_isClosed_subset (hs : IsCompact s) (ht : IsClosed t) (h : t ⊆ s) :\n    IsCompact t",
+   "code": "/-- A closed subset of a compact set is a compact set. -/\ntheorem IsCompact.of_isClosed_subset (hs : IsCompact s) (ht : IsClosed t) (h : t ⊆ s) :\n    IsCompact t :=\n  inter_eq_self_of_subset_right h ▸ hs.inter_right ht",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.preimage_continuous": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 605,
+   "end": 607,
+   "start": 604,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsCompact.preimage_continuous [CompactSpace X] [T2Space Y] {f : X → Y} {s : Set Y}\n    (hs : IsCompact s) (hf : Continuous f) : IsCompact (f ⁻¹' s)",
+   "code": "@[compactness .]\ntheorem IsCompact.preimage_continuous [CompactSpace X] [T2Space Y] {f : X → Y} {s : Set Y}\n    (hs : IsCompact s) (hf : Continuous f) : IsCompact (f ⁻¹' s) :=\n  (hs.isClosed.preimage hf).isCompact",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsCompact.prod": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1073,
+   "end": 1083,
+   "start": 1072,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsCompact.prod {t : Set Y} (hs : IsCompact s) (ht : IsCompact t) :\n    IsCompact (s ×ˢ t)",
+   "code": "@[compactness .]\ntheorem IsCompact.prod {t : Set Y} (hs : IsCompact s) (ht : IsCompact t) :\n    IsCompact (s ×ˢ t) := by\n  rw [isCompact_iff_ultrafilter_le_nhds'] at hs ht ⊢\n  intro f hfs\n  obtain ⟨x : X, sx : x ∈ s, hx : map Prod.fst f.toFilter ≤ 𝓝 x⟩ :=\n    hs (f.map Prod.fst) (mem_map.2 <| mem_of_superset hfs fun x => And.left)\n  obtain ⟨y : Y, ty : y ∈ t, hy : map Prod.snd f.toFilter ≤ 𝓝 y⟩ :=\n    ht (f.map Prod.snd) (mem_map.2 <| mem_of_superset hfs fun x => And.right)\n  rw [map_le_iff_le_comap] at hx hy\n  refine ⟨⟨x, y⟩, ⟨sx, ty⟩, ?_⟩\n  rw [nhds_prod_eq]; exact le_inf hx hy",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.separation_of_notMem": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 215,
+   "end": 219,
+   "start": 213,
+   "kind": "lemma",
+   "doc": "In a `T2Space X`, for a compact set `t` and a point `x` outside `t`, there are open sets `U`,\n`V` that separate `t` and `x`.",
+   "statement": "lemma IsCompact.separation_of_notMem {X : Type u_1} [TopologicalSpace X] [T2Space X] {x : X}\n    {t : Set X} (H1 : IsCompact t) (H2 : x ∉ t) :\n    ∃ (U : Set X), ∃ (V : Set X), IsOpen U ∧ IsOpen V ∧ t ⊆ U ∧ x ∈ V ∧ Disjoint U V",
+   "code": "/-- In a `T2Space X`, for a compact set `t` and a point `x` outside `t`, there are open sets `U`,\n`V` that separate `t` and `x`. -/\nlemma IsCompact.separation_of_notMem {X : Type u_1} [TopologicalSpace X] [T2Space X] {x : X}\n    {t : Set X} (H1 : IsCompact t) (H2 : x ∉ t) :\n    ∃ (U : Set X), ∃ (V : Set X), IsOpen U ∧ IsOpen V ∧ t ⊆ U ∧ x ∈ V ∧ Disjoint U V := by\n  simpa [SeparatedNhds] using SeparatedNhds.of_isCompact_isCompact_isClosed H1 isCompact_singleton\n    isClosed_singleton <| disjoint_singleton_right.mpr H2",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "IsCompact.sigma_exists_finite_sigma_eq": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1120,
+   "end": 1132,
+   "start": 1120,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma IsCompact.sigma_exists_finite_sigma_eq {X : ι → Type*} [∀ i, TopologicalSpace (X i)]\n    (u : Set (Σ i, X i)) (hu : IsCompact u) :\n    ∃ (s : Set ι) (t : ∀ i, Set (X i)), s.Finite ∧ (∀ i, IsCompact (t i)) ∧ s.sigma t = u",
+   "code": "lemma IsCompact.sigma_exists_finite_sigma_eq {X : ι → Type*} [∀ i, TopologicalSpace (X i)]\n    (u : Set (Σ i, X i)) (hu : IsCompact u) :\n    ∃ (s : Set ι) (t : ∀ i, Set (X i)), s.Finite ∧ (∀ i, IsCompact (t i)) ∧ s.sigma t = u := by\n  obtain ⟨s, hs⟩ := hu.elim_finite_subcover (fun i : ι ↦ Sigma.mk i '' Sigma.mk i ⁻¹' Set.univ)\n    (fun i ↦ isOpenMap_sigmaMk _ <| isOpen_univ.preimage continuous_sigmaMk)\n    fun x hx ↦ (by simp)\n  use s, fun i ↦ Sigma.mk i ⁻¹' u, s.finite_toSet, fun i ↦ ?_, ?_\n  · exact Topology.IsClosedEmbedding.sigmaMk.isCompact_preimage hu\n  · ext x\n    simp only [Set.mem_sigma_iff, Finset.mem_coe, Set.mem_preimage, and_iff_right_iff_imp]\n    intro hx\n    obtain ⟨i, hi⟩ := Set.mem_iUnion.mp (hs hx)\n    simp_all",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.tendsto_nhdsSet_of_mapClusterPt": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 172,
+   "end": 175,
+   "start": 169,
+   "kind": "lemma",
+   "doc": "If values of `f : Y → X` belong to a compact set `s` eventually along a filter `l`\nand `s'` is the set of `MapClusterPt` for `f` along `l` in `s`,\nthen `f` tends to `𝓝ˢ s'` along `l`.",
+   "statement": "lemma IsCompact.tendsto_nhdsSet_of_mapClusterPt {Y} {l : Filter Y} {s' : Set X} {f : Y → X}\n    (hs : IsCompact s) (hmem : ∀ᶠ x in l, f x ∈ s) (h : ∀ x ∈ s, MapClusterPt x l f → x ∈ s') :\n    Tendsto f l (𝓝ˢ s')",
+   "code": "/-- If values of `f : Y → X` belong to a compact set `s` eventually along a filter `l`\nand `s'` is the set of `MapClusterPt` for `f` along `l` in `s`,\nthen `f` tends to `𝓝ˢ s'` along `l`. -/\nlemma IsCompact.tendsto_nhdsSet_of_mapClusterPt {Y} {l : Filter Y} {s' : Set X} {f : Y → X}\n    (hs : IsCompact s) (hmem : ∀ᶠ x in l, f x ∈ s) (h : ∀ x ∈ s, MapClusterPt x l f → x ∈ s') :\n    Tendsto f l (𝓝ˢ s') :=\n  hs.le_nhdsSet_of_clusterPt (mem_map.2 hmem) h",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "IsCompact.tendsto_nhds_of_unique_mapClusterPt": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 180,
+   "end": 184,
+   "start": 177,
+   "kind": "lemma",
+   "doc": "If values of `f : Y → X` belong to a compact set `s` eventually along a filter `l`\nand `y` is a unique `MapClusterPt` for `f` along `l` in `s`,\nthen `f` tends to `𝓝 y` along `l`.",
+   "statement": "lemma IsCompact.tendsto_nhds_of_unique_mapClusterPt {Y} {l : Filter Y} {y : X} {f : Y → X}\n    (hs : IsCompact s) (hmem : ∀ᶠ x in l, f x ∈ s) (h : ∀ x ∈ s, MapClusterPt x l f → x = y) :\n    Tendsto f l (𝓝 y)",
+   "code": "/-- If values of `f : Y → X` belong to a compact set `s` eventually along a filter `l`\nand `y` is a unique `MapClusterPt` for `f` along `l` in `s`,\nthen `f` tends to `𝓝 y` along `l`. -/\nlemma IsCompact.tendsto_nhds_of_unique_mapClusterPt {Y} {l : Filter Y} {y : X} {f : Y → X}\n    (hs : IsCompact s) (hmem : ∀ᶠ x in l, f x ∈ s) (h : ∀ x ∈ s, MapClusterPt x l f → x = y) :\n    Tendsto f l (𝓝 y) := by\n  rw [← nhdsSet_singleton]\n  exact hs.tendsto_nhdsSet_of_mapClusterPt hmem h",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
   },
   "IsCompactOperator": {
    "file": "Mathlib/Analysis/Normed/Operator/Compact/Basic.lean",
@@ -19277,6 +19969,71 @@
    "code": "/-- Two elements `x` and `y` are complements of each other if `x ⊔ y = ⊤` and `x ⊓ y = ⊥`. -/\nstructure IsCompl [PartialOrder α] [BoundedOrder α] (x y : α) : Prop where\n  /-- If `x` and `y` are to be complementary in an order, they should be disjoint. -/\n  protected disjoint : Disjoint x y\n  /-- If `x` and `y` are to be complementary in an order, they should be codisjoint. -/\n  protected codisjoint : Codisjoint x y",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl"
+  },
+  "IsCountablyCompact": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 59,
+   "end": 60,
+   "start": 57,
+   "kind": "def",
+   "doc": "A set `A` is countably compact if every countably generated proper filter `f` with\n`f ≤ 𝓟 A` has a cluster point in `A`.",
+   "statement": "def IsCountablyCompact (A : Set E) : Prop",
+   "code": "/-- A set `A` is countably compact if every countably generated proper filter `f` with\n`f ≤ 𝓟 A` has a cluster point in `A`. -/\ndef IsCountablyCompact (A : Set E) : Prop :=\n  ∀ ⦃f⦄ [NeBot f] [f.IsCountablyGenerated], f ≤ 𝓟 A → ∃ a ∈ A, ClusterPt a f",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
+  },
+  "IsCountablyCompact.exists_accPt_of_infinite": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 309,
+   "end": 320,
+   "start": 308,
+   "kind": "theorem",
+   "doc": "Every infinite subset of a countably compact set has an accumulation point in the set.",
+   "statement": "theorem IsCountablyCompact.exists_accPt_of_infinite\n    (hA : IsCountablyCompact A) (hBA : B ⊆ A) (hB : B.Infinite) :\n    ∃ a ∈ A, AccPt a (𝓟 B)",
+   "code": "/-- Every infinite subset of a countably compact set has an accumulation point in the set. -/\ntheorem IsCountablyCompact.exists_accPt_of_infinite\n    (hA : IsCountablyCompact A) (hBA : B ⊆ A) (hB : B.Infinite) :\n    ∃ a ∈ A, AccPt a (𝓟 B) := by\n  let f := hB.natEmbedding\n  let x : ℕ → E := (↑) ∘ f\n  have hx_inj : Function.Injective x := Subtype.val_injective.comp f.injective\n  obtain ⟨a, haA, hac⟩ :=\n    IsCountablyCompact.seq_clusterPt hA x (Eventually.of_forall (fun n => hBA (f n).property))\n  refine ⟨a, haA, accPt_iff_clusterPt.2 <| ClusterPt.mono hac <| le_inf ?_ ?_⟩\n  · exact tendsto_principal.mpr <| Nat.cofinite_eq_atTop ▸\n      ((Set.finite_singleton a).preimage hx_inj.injOn).compl_mem_cofinite\n  · exact tendsto_principal.mpr <| Eventually.of_forall fun n => (f n).property",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
+  },
+  "IsCountablyCompact.image": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 182,
+   "end": 189,
+   "start": 181,
+   "kind": "theorem",
+   "doc": "The continuous image of a countably compact set is countably compact.",
+   "statement": "theorem IsCountablyCompact.image (hA : IsCountablyCompact A)\n    {f : E → F} (hf : Continuous f) : IsCountablyCompact (f '' A)",
+   "code": "/-- The continuous image of a countably compact set is countably compact. -/\ntheorem IsCountablyCompact.image (hA : IsCountablyCompact A)\n    {f : E → F} (hf : Continuous f) : IsCountablyCompact (f '' A) := by\n  intro l hl_nebot hl_count hle\n  have : NeBot (l.comap f ⊓ 𝓟 A) :=\n    comap_inf_principal_neBot_of_image_mem hl_nebot (le_principal_iff.mp hle)\n  obtain ⟨x, hxA, hx⟩ := hA (f := l.comap f ⊓ 𝓟 A) inf_le_right\n  have := (hx.mono inf_le_left).neBot\n  exact ⟨f x, mem_image_of_mem f hxA, (hf.continuousAt.inf tendsto_comap).neBot⟩",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
+  },
+  "IsCountablyCompact.isCompact": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 364,
+   "end": 366,
+   "start": 363,
+   "kind": "theorem",
+   "doc": "In a Hereditarily Lindelöf space, a countably compact set is compact.",
+   "statement": "theorem IsCountablyCompact.isCompact [HereditarilyLindelofSpace E]\n    (hA : IsCountablyCompact A) : IsCompact A",
+   "code": "/-- In a Hereditarily Lindelöf space, a countably compact set is compact. -/\ntheorem IsCountablyCompact.isCompact [HereditarilyLindelofSpace E]\n    (hA : IsCountablyCompact A) : IsCompact A :=\n  (HereditarilyLindelofSpace.isLindelof A).isCompact hA",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
+  },
+  "IsCountablyCompact.of_isClosed_subset": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 76,
+   "end": 79,
+   "start": 75,
+   "kind": "theorem",
+   "doc": "A closed subset of a countably compact set is countably compact.",
+   "statement": "theorem IsCountablyCompact.of_isClosed_subset (hA : IsCountablyCompact A) (hB : IsClosed B)\n    (hBA : B ⊆ A) : IsCountablyCompact B",
+   "code": "/-- A closed subset of a countably compact set is countably compact. -/\ntheorem IsCountablyCompact.of_isClosed_subset (hA : IsCountablyCompact A) (hB : IsClosed B)\n    (hBA : B ⊆ A) : IsCountablyCompact B := fun _f _ _ hle ↦\n  let ⟨a, _, hac⟩ := hA (hle.trans (principal_mono.mpr hBA))\n  ⟨a, isClosed_iff_clusterPt.mp hB a (hac.mono hle), hac⟩",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
   },
   "IsCoveringMap": {
    "file": "Mathlib/Topology/Covering/Basic.lean",
@@ -19457,6 +20214,19 @@
    "doc": "",
    "statement": "theorem extend_unique [T2Space γ] {f : α → γ} {g : β → γ} (di : IsDenseInducing i)\n    (hf : ∀ x, g (i x) = f x) (hg : Continuous g) : di.extend f = g",
    "code": "theorem extend_unique [T2Space γ] {f : α → γ} {g : β → γ} (di : IsDenseInducing i)\n    (hf : ∀ x, g (i x) = f x) (hg : Continuous g) : di.extend f = g :=\n  funext fun _ => extend_unique_at di (Eventually.of_forall hf) hg.continuousAt",
+   "copyright": "2019 Reid Barton",
+   "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "IsDenseInducing.interior_compact_eq_empty": {
+   "file": "Mathlib/Topology/DenseEmbedding.lean",
+   "module": "Mathlib.Topology.DenseEmbedding",
+   "line": 81,
+   "end": 88,
+   "start": 79,
+   "kind": "theorem",
+   "doc": "If `i : α → β` is a dense embedding with dense complement of the range, then any compact set in\n`α` has empty interior.",
+   "statement": "theorem interior_compact_eq_empty [T2Space β] (di : IsDenseInducing i) (hd : Dense (range i)ᶜ)\n    {s : Set α} (hs : IsCompact s) : interior s = ∅",
+   "code": "/-- If `i : α → β` is a dense embedding with dense complement of the range, then any compact set in\n`α` has empty interior. -/\ntheorem interior_compact_eq_empty [T2Space β] (di : IsDenseInducing i) (hd : Dense (range i)ᶜ)\n    {s : Set α} (hs : IsCompact s) : interior s = ∅ := by\n  refine eq_empty_iff_forall_notMem.2 fun x hx => ?_\n  rw [mem_interior_iff_mem_nhds] at hx\n  have := di.closure_image_mem_nhds hx\n  rw [(hs.image di.continuous).isClosed.closure_eq] at this\n  rcases hd.inter_nhds_nonempty this with ⟨y, hyi, hys⟩\n  exact hyi (image_subset_range _ _ hys)",
    "copyright": "2019 Reid Barton",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
@@ -19946,6 +20716,19 @@
    "code": "/-- The intersection of a Lindelöf set and a closed set is a Lindelöf set. -/\ntheorem IsLindelof.inter_right (hs : IsLindelof s) (ht : IsClosed t) : IsLindelof (s ∩ t) := by\n  intro f hnf _ hstf\n  rw [← inf_principal, le_inf_iff] at hstf\n  obtain ⟨x, hsx, hx⟩ : ∃ x ∈ s, ClusterPt x f := hs hstf.1\n  have hxt : x ∈ t := ht.mem_of_nhdsWithin_neBot <| hx.mono hstf.2\n  exact ⟨x, ⟨hsx, hxt⟩, hx⟩",
    "copyright": "2023 Josha Dekker",
    "authors": "Josha Dekker"
+  },
+  "IsLindelof.isCompact": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 344,
+   "end": 353,
+   "start": 343,
+   "kind": "theorem",
+   "doc": "A countably compact Lindelöf set is compact.",
+   "statement": "theorem IsLindelof.isCompact (hA : IsCountablyCompact A) (hl : IsLindelof A) :\n    IsCompact A",
+   "code": "/-- A countably compact Lindelöf set is compact. -/\ntheorem IsLindelof.isCompact (hA : IsCountablyCompact A) (hl : IsLindelof A) :\n    IsCompact A := by\n  refine isCompact_of_finite_subcover fun {ι} U hUo hAU => ?_\n  by_cases! h : Nonempty ι\n  · obtain ⟨f, hf⟩ := hl.indexed_countable_subcover U hUo hAU\n    obtain ⟨t, ht⟩ := isCountablyCompact_iff_countable_open_cover.1 hA (U ∘ f)\n      (fun n => hUo (f n)) hf\n    classical\n    exact ⟨t.image f, by simp_all⟩\n  · exact ⟨∅, by simp_all⟩",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
   },
   "IsLindelof.of_isClosed_subset": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -21246,6 +22029,84 @@
    "copyright": "2023 Anatole Dedecker",
    "authors": "Anatole Dedecker, Etienne Marion"
   },
+  "IsProperMap.comp": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 125,
+   "end": 131,
+   "start": 124,
+   "kind": "lemma",
+   "doc": "The composition of two proper maps is proper.",
+   "statement": "lemma IsProperMap.comp (hg : IsProperMap g) (hf : IsProperMap f) :\n    IsProperMap (g ∘ f)",
+   "code": "/-- The composition of two proper maps is proper. -/\nlemma IsProperMap.comp (hg : IsProperMap g) (hf : IsProperMap f) :\n    IsProperMap (g ∘ f) := by\n  refine ⟨by fun_prop, fun ℱ z h ↦ ?_⟩\n  rw [mapClusterPt_comp] at h\n  rcases hg.clusterPt_of_mapClusterPt h with ⟨y, rfl, hy⟩\n  rcases hf.clusterPt_of_mapClusterPt hy with ⟨x, rfl, hx⟩\n  use x, rfl",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
+  "IsProperMap.isClosed_range": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 286,
+   "end": 287,
+   "start": 285,
+   "kind": "lemma",
+   "doc": "The range of a proper map is closed.",
+   "statement": "lemma IsProperMap.isClosed_range (hf : IsProperMap f) : IsClosed (range f)",
+   "code": "/-- The range of a proper map is closed. -/\nlemma IsProperMap.isClosed_range (hf : IsProperMap f) : IsClosed (range f) :=\n  hf.isClosedMap.isClosed_range",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
+  "IsProperMap.isCompact_preimage": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 210,
+   "end": 222,
+   "start": 207,
+   "kind": "lemma",
+   "doc": "The preimage of a compact set by a proper map is again compact. See also\n`isProperMap_iff_isCompact_preimage` which proves that this property completely characterizes\nproper map when the codomain is compactly generated and Hausdorff.",
+   "statement": "lemma IsProperMap.isCompact_preimage (h : IsProperMap f) {K : Set Y} (hK : IsCompact K) :\n    IsCompact (f ⁻¹' K)",
+   "code": "/-- The preimage of a compact set by a proper map is again compact. See also\n`isProperMap_iff_isCompact_preimage` which proves that this property completely characterizes\nproper map when the codomain is compactly generated and Hausdorff. -/\nlemma IsProperMap.isCompact_preimage (h : IsProperMap f) {K : Set Y} (hK : IsCompact K) :\n    IsCompact (f ⁻¹' K) := by\n  rw [isCompact_iff_ultrafilter_le_nhds]\n  -- Let `𝒰 ≤ 𝓟 (f ⁻¹' K)` an ultrafilter.\n  intro 𝒰 h𝒰\n  -- In other words, we have `map f 𝒰 ≤ 𝓟 K`\n  rw [← comap_principal, ← map_le_iff_le_comap, ← Ultrafilter.coe_map] at h𝒰\n  -- Thus, by compactness of `K`, the ultrafilter `map f 𝒰` tends to some `y ∈ K`.\n  rcases hK.ultrafilter_le_nhds _ h𝒰 with ⟨y, hyK, hy⟩\n  -- Then, by properness of `f`, that means that `𝒰` tends to some `x ∈ f ⁻¹' {y} ⊆ f ⁻¹' K`,\n  -- which completes the proof.\n  rcases h.ultrafilter_le_nhds_of_tendsto hy with ⟨x, rfl, hx⟩\n  exact ⟨x, hyK, hx⟩",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
+  "IsProperMap.pi_map": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 186,
+   "end": 205,
+   "start": 185,
+   "kind": "lemma",
+   "doc": "Any product of proper maps is proper.",
+   "statement": "lemma IsProperMap.pi_map {X Y : ι → Type*} [∀ i, TopologicalSpace (X i)]\n    [∀ i, TopologicalSpace (Y i)] {f : (i : ι) → X i → Y i} (h : ∀ i, IsProperMap (f i)) :\n    IsProperMap (fun (x : ∀ i, X i) i ↦ f i (x i))",
+   "code": "/-- Any product of proper maps is proper. -/\nlemma IsProperMap.pi_map {X Y : ι → Type*} [∀ i, TopologicalSpace (X i)]\n    [∀ i, TopologicalSpace (Y i)] {f : (i : ι) → X i → Y i} (h : ∀ i, IsProperMap (f i)) :\n    IsProperMap (fun (x : ∀ i, X i) i ↦ f i (x i)) := by\n  simp_rw [isProperMap_iff_ultrafilter] at h ⊢\n  constructor\n  -- Continuity is clear.\n  · exact continuous_pi fun i ↦ (h i).1.comp (continuous_apply i)\n  -- Let `𝒰 : Ultrafilter (Π i, X i)`, and assume that `Π i, f i` tends to some `y : Π i, Y i`\n  -- along `𝒰`.\n  · intro 𝒰 y hy\n  -- That means that each `f i` tends to `y i` along `map (eval i) 𝒰`.\n    have : ∀ i, Tendsto (f i) (Ultrafilter.map (eval i) 𝒰) (𝓝 (y i)) := by\n      simpa [tendsto_pi_nhds] using! hy\n  -- Thus, by properness of all the `f i`s, we can choose some `x : Π i, X i` such that, for all\n  -- `i`, `f i (x i) = y i` and `map (eval i) 𝒰` tends to  `x i`.\n    choose x hxy hx using fun i ↦ (h i).2 (this i)\n  -- By the properties of the product topology, that means that `𝒰` tends to `x`,\n  -- which completes the proof since `(Π i, f i) x = y`.\n    refine ⟨x, funext hxy, ?_⟩\n    rwa [nhds_pi, le_pi]",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
+  "IsProperMap.prodMap": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 162,
+   "end": 183,
+   "start": 161,
+   "kind": "lemma",
+   "doc": "A binary product of proper maps is proper.",
+   "statement": "lemma IsProperMap.prodMap {g : Z → W} (hf : IsProperMap f) (hg : IsProperMap g) :\n    IsProperMap (Prod.map f g)",
+   "code": "/-- A binary product of proper maps is proper. -/\nlemma IsProperMap.prodMap {g : Z → W} (hf : IsProperMap f) (hg : IsProperMap g) :\n    IsProperMap (Prod.map f g) := by\n  simp_rw [isProperMap_iff_ultrafilter] at hf hg ⊢\n  constructor\n  -- Continuity is clear.\n  · exact hf.1.prodMap hg.1\n  -- Let `𝒰 : Ultrafilter (X × Z)`, and assume that `f × g` tends to some `(y, w) : Y × W`\n  -- along `𝒰`.\n  · intro 𝒰 ⟨y, w⟩ hyw\n  -- That means that `f` tends to `y` along `map fst 𝒰` and `g` tends to `w` along `map snd 𝒰`.\n    simp_rw [nhds_prod_eq, tendsto_prod_iff'] at hyw\n  -- Thus, by properness of `f` and `g`, we get some `x : X` and `z : Z` such that `f x = y`,\n  -- `g z = w`, `map fst 𝒰` tends to  `x`, and `map snd 𝒰` tends to `y`.\n    rcases hf.2 (show Tendsto f (Ultrafilter.map fst 𝒰) (𝓝 y) by simpa using! hyw.1) with\n      ⟨x, hxy, hx⟩\n    rcases hg.2 (show Tendsto g (Ultrafilter.map snd 𝒰) (𝓝 w) by simpa using! hyw.2) with\n      ⟨z, hzw, hz⟩\n  -- By the properties of the product topology, that means that `𝒰` tends to `(x, z)`,\n  -- which completes the proof since `(f × g)(x, z) = (y, w)`.\n    refine ⟨⟨x, z⟩, Prod.ext hxy hzw, ?_⟩\n    rw [nhds_prod_eq, le_prod]\n    exact ⟨hx, hz⟩",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
+  "IsProperMap.restrict": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 282,
+   "end": 283,
+   "start": 281,
+   "kind": "lemma",
+   "doc": "The restriction of a proper map to a closed subset is proper.",
+   "statement": "lemma IsProperMap.restrict {C : Set X} (hf : IsProperMap f) (hC : IsClosed C) :\n    IsProperMap fun x : C ↦ f x",
+   "code": "/-- The restriction of a proper map to a closed subset is proper. -/\nlemma IsProperMap.restrict {C : Set X} (hf : IsProperMap f) (hC : IsClosed C) :\n    IsProperMap fun x : C ↦ f x := hf.comp hC.isProperMap_subtypeVal",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
   "IsProperMap.universally_closed": {
    "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
    "module": "Mathlib.Topology.Maps.Proper.Basic",
@@ -21737,6 +22598,58 @@
    "doc": "The sequential closure of a sequentially closed set is the set itself.",
    "statement": "theorem IsSeqClosed.seqClosure_eq {s : Set X} (hs : IsSeqClosed s) : seqClosure s = s",
    "code": "/-- The sequential closure of a sequentially closed set is the set itself. -/\ntheorem IsSeqClosed.seqClosure_eq {s : Set X} (hs : IsSeqClosed s) : seqClosure s = s :=\n  Subset.antisymm (fun _p ⟨_x, hx, hp⟩ => hs hx hp) subset_seqClosure",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "IsSeqCompact": {
+   "file": "Mathlib/Topology/Defs/Sequences.lean",
+   "module": "Mathlib.Topology.Defs.Sequences",
+   "line": 71,
+   "end": 72,
+   "start": 69,
+   "kind": "def",
+   "doc": "A set `s` is sequentially compact if every sequence taking values in `s` has a\nconverging subsequence.",
+   "statement": "def IsSeqCompact (s : Set X)",
+   "code": "/-- A set `s` is sequentially compact if every sequence taking values in `s` has a\nconverging subsequence. -/\ndef IsSeqCompact (s : Set X) :=\n  ∀ ⦃x : ℕ → X⦄, (∀ n, x n ∈ s) → ∃ a ∈ s, ∃ φ : ℕ → ℕ, StrictMono φ ∧ Tendsto (x ∘ φ) atTop (𝓝 a)",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "IsSeqCompact.image": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 318,
+   "end": 324,
+   "start": 317,
+   "kind": "theorem",
+   "doc": "Sequential compactness of sets is preserved under sequentially continuous functions.",
+   "statement": "theorem IsSeqCompact.image (f_cont : SeqContinuous f) {K : Set X} (K_cpt : IsSeqCompact K) :\n    IsSeqCompact (f '' K)",
+   "code": "/-- Sequential compactness of sets is preserved under sequentially continuous functions. -/\ntheorem IsSeqCompact.image (f_cont : SeqContinuous f) {K : Set X} (K_cpt : IsSeqCompact K) :\n    IsSeqCompact (f '' K) := by\n  intro ys ys_in_fK\n  choose xs xs_in_K fxs_eq_ys using ys_in_fK\n  obtain ⟨a, a_in_K, phi, phi_mono, xs_phi_lim⟩ := K_cpt xs_in_K\n  refine ⟨f a, mem_image_of_mem f a_in_K, phi, phi_mono, ?_⟩\n  exact (f_cont xs_phi_lim).congr fun x ↦ fxs_eq_ys (phi x)",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "IsSeqCompact.isCountablyCompact": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 176,
+   "end": 179,
+   "start": 175,
+   "kind": "theorem",
+   "doc": "A sequentially compact set is countably compact.",
+   "statement": "theorem IsSeqCompact.isCountablyCompact (hA : IsSeqCompact A) :\n    IsCountablyCompact A",
+   "code": "/-- A sequentially compact set is countably compact. -/\ntheorem IsSeqCompact.isCountablyCompact (hA : IsSeqCompact A) :\n    IsCountablyCompact A := IsCountablyCompact.of_seq_clusterPt fun x hx => by\n  obtain ⟨a, ha, φ, hφ, hφa⟩ := hA.subseq_of_frequently_in hx.frequently\n  exact ⟨a, ha, hφa.mapClusterPt.of_comp hφ.tendsto_atTop⟩",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
+  },
+  "IsSeqCompact.subseq_of_frequently_in": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 270,
+   "end": 275,
+   "start": 270,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem IsSeqCompact.subseq_of_frequently_in {s : Set X} (hs : IsSeqCompact s) {x : ℕ → X}\n    (hx : ∃ᶠ n in atTop, x n ∈ s) :\n    ∃ a ∈ s, ∃ φ : ℕ → ℕ, StrictMono φ ∧ Tendsto (x ∘ φ) atTop (𝓝 a)",
+   "code": "theorem IsSeqCompact.subseq_of_frequently_in {s : Set X} (hs : IsSeqCompact s) {x : ℕ → X}\n    (hx : ∃ᶠ n in atTop, x n ∈ s) :\n    ∃ a ∈ s, ∃ φ : ℕ → ℕ, StrictMono φ ∧ Tendsto (x ∘ φ) atTop (𝓝 a) :=\n  let ⟨ψ, hψ, huψ⟩ := extraction_of_frequently_atTop hx\n  let ⟨a, a_in, φ, hφ, h⟩ := hs huψ\n  ⟨a, a_in, ψ ∘ φ, hψ.comp hφ, h⟩",
    "copyright": "2018 Jan-David Salchow",
    "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
   },
@@ -22652,6 +23565,19 @@
    "code": "/-- X is a Lindelöf space iff every open cover has a countable subcover. -/\nclass LindelofSpace (X : Type*) [TopologicalSpace X] : Prop where\n  /-- In a Lindelöf space, `Set.univ` is a Lindelöf set. -/\n  isLindelof_univ : IsLindelof (univ : Set X)",
    "copyright": "2023 Josha Dekker",
    "authors": "Josha Dekker"
+  },
+  "LindelofSpace.compactSpace": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 356,
+   "end": 358,
+   "start": 355,
+   "kind": "theorem",
+   "doc": "A countably compact Lindelöf space is compact.",
+   "statement": "theorem LindelofSpace.compactSpace {X : Type*} [TopologicalSpace X]\n    [LindelofSpace X] [h : CountablyCompactSpace X] : CompactSpace X",
+   "code": "/-- A countably compact Lindelöf space is compact. -/\ntheorem LindelofSpace.compactSpace {X : Type*} [TopologicalSpace X]\n    [LindelofSpace X] [h : CountablyCompactSpace X] : CompactSpace X where\n  isCompact_univ := isLindelof_univ.isCompact h.isCountablyCompact_univ",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
   },
   "LindelofSpace.elim_nhds_subcover": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -25841,6 +26767,19 @@
    "copyright": "2018 Patrick Massot",
    "authors": "Patrick Massot, Johannes Hölzl"
   },
+  "NoncompactSpace": {
+   "file": "Mathlib/Topology/Defs/Filter.lean",
+   "module": "Mathlib.Topology.Defs.Filter",
+   "line": 307,
+   "end": 309,
+   "start": 306,
+   "kind": "class",
+   "doc": "`X` is a noncompact topological space if it is not a compact space.",
+   "statement": "class NoncompactSpace : Prop",
+   "code": "/-- `X` is a noncompact topological space if it is not a compact space. -/\nclass NoncompactSpace : Prop where\n  /-- In a noncompact space, `Set.univ` is not a compact set. -/\n  noncompact_univ : ¬IsCompact (Set.univ : Set X)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
+  },
   "NormalSpace": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
    "module": "Mathlib.Topology.Separation.Regular",
@@ -25866,6 +26805,19 @@
    "code": "instance NormalSpace.instCompletelyRegularSpace [NormalSpace X] [R0Space X] :\n    CompletelyRegularSpace X := by\n  rw [completelyRegularSpace_iff]\n  intro x K hK hx\n  have cx : IsClosed (closure {x}) := isClosed_closure\n  have d : Disjoint (closure {x}) K := by\n    rw [Set.disjoint_iff]\n    intro a ⟨hax, haK⟩\n    exact hx ((specializes_iff_mem_closure.mpr hax).symm.mem_closed hK haK)\n  let ⟨⟨f, cf⟩, hfx, hfK, hficc⟩ := exists_continuous_zero_one_of_isClosed cx hK d\n  let g : X → I := fun x => ⟨f x, hficc x⟩\n  have cg : Continuous g := cf.subtype_mk hficc\n  have hgx : g x = 0 := Subtype.ext (hfx (subset_closure (mem_singleton x)))\n  have hgK : EqOn g 1 K := fun k hk => Subtype.ext (hfK hk)\n  exact ⟨g, cg, hgx, hgK⟩",
    "copyright": "2023 Matias Heikkilä",
    "authors": "Matias Heikkilä"
+  },
+  "NormalSpace.of_compactSpace_r1Space": {
+   "file": "Mathlib/Topology/Separation/Regular.lean",
+   "module": "Mathlib.Topology.Separation.Regular",
+   "line": 606,
+   "end": 608,
+   "start": 606,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance (priority := 100) NormalSpace.of_compactSpace_r1Space [CompactSpace X] [R1Space X] :\n    NormalSpace X",
+   "code": "instance (priority := 100) NormalSpace.of_compactSpace_r1Space [CompactSpace X] [R1Space X] :\n    NormalSpace X where\n  normal _s _t hs ht := .of_isCompact_isCompact_isClosed hs.isCompact ht.isCompact ht",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
   },
   "NormalSpace.of_regularSpace_lindelofSpace": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -33338,6 +34290,32 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
   },
+  "Pi.compactSpace": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1177,
+   "end": 1178,
+   "start": 1177,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance Pi.compactSpace [∀ i, CompactSpace (X i)] : CompactSpace (∀ i, X i)",
+   "code": "instance Pi.compactSpace [∀ i, CompactSpace (X i)] : CompactSpace (∀ i, X i) :=\n  ⟨by rw [← pi_univ univ]; exact isCompact_univ_pi fun i => isCompact_univ⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "Pi.exists_compact_superset_iff": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1189,
+   "end": 1196,
+   "start": 1189,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "protected lemma Pi.exists_compact_superset_iff {s : Set (Π i, X i)} :\n    (∃ K, IsCompact K ∧ s ⊆ K) ↔ ∀ i, ∃ Ki, IsCompact Ki ∧ s ⊆ eval i ⁻¹' Ki",
+   "code": "protected lemma Pi.exists_compact_superset_iff {s : Set (Π i, X i)} :\n    (∃ K, IsCompact K ∧ s ⊆ K) ↔ ∀ i, ∃ Ki, IsCompact Ki ∧ s ⊆ eval i ⁻¹' Ki := by\n  constructor\n  · intro ⟨K, hK, hsK⟩ i\n    exact ⟨eval i '' K, hK.image <| continuous_apply i, hsK.trans <| K.subset_preimage_image _⟩\n  · intro H\n    choose K hK hsK using H\n    exact ⟨pi univ K, isCompact_univ_pi hK, fun _ hx i _ ↦ hsK i hx⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
   "Pi.instHeytingAlgebra": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
@@ -33376,6 +34354,19 @@
    "code": "instance Pi.instTietzeExtension {ι : Type*} {Y : ι → Type v} [∀ i, TopologicalSpace (Y i)]\n    [∀ i, TietzeExtension.{u} (Y i)] : TietzeExtension.{u} (∀ i, Y i) where\n  exists_restrict_eq' s hs f := by\n    obtain ⟨g', hg'⟩ := Classical.skolem.mp <| fun i ↦\n      ContinuousMap.exists_restrict_eq hs (ContinuousMap.piEquiv _ _ |>.symm f i)\n    exact ⟨ContinuousMap.piEquiv _ _ g', by ext x i; congrm($(hg' i) x)⟩",
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov"
+  },
+  "Pi.isCompact_iff_of_isClosed": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1183,
+   "end": 1187,
+   "start": 1183,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma Pi.isCompact_iff_of_isClosed {s : Set (Π i, X i)} (hs : IsClosed s) :\n    IsCompact s ↔ ∀ i, IsCompact (eval i '' s)",
+   "code": "lemma Pi.isCompact_iff_of_isClosed {s : Set (Π i, X i)} (hs : IsClosed s) :\n    IsCompact s ↔ ∀ i, IsCompact (eval i '' s) := by\n  constructor <;> intro H\n  · exact fun i ↦ H.image <| continuous_apply i\n  · exact IsCompact.of_isClosed_subset (isCompact_univ_pi H) hs (subset_pi_eval_image univ s)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
   },
   "Pi.isTopologicalGroup": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -35275,6 +36266,19 @@
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov"
   },
+  "Prod.noncompactSpace_iff": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1144,
+   "end": 1146,
+   "start": 1144,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem Prod.noncompactSpace_iff :\n    NoncompactSpace (X × Y) ↔ NoncompactSpace X ∧ Nonempty Y ∨ Nonempty X ∧ NoncompactSpace Y",
+   "code": "theorem Prod.noncompactSpace_iff :\n    NoncompactSpace (X × Y) ↔ NoncompactSpace X ∧ Nonempty Y ∨ Nonempty X ∧ NoncompactSpace Y := by\n  simp [← Filter.cocompact_neBot_iff, ← Filter.coprod_cocompact, Filter.coprod_neBot_iff]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
   "Prod.t2Space": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
    "module": "Mathlib.Topology.Separation.Hausdorff",
@@ -35365,6 +36369,19 @@
    "code": "@[to_additive] lemma ProperlyDiscontinuousSMul.finite_stabilizer [ProperlyDiscontinuousSMul Γ T]\n    (x : T) : (MulAction.stabilizer Γ x : Set Γ).Finite :=\n  ProperlyDiscontinuousSMul.finite_stabilizer' Γ x",
    "copyright": "2021 Alex Kontorovich, Heather Macbeth",
    "authors": "Alex Kontorovich, Heather Macbeth"
+  },
+  "Quotient.compactSpace": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1215,
+   "end": 1216,
+   "start": 1215,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance Quotient.compactSpace {s : Setoid X} [CompactSpace X] : CompactSpace (Quotient s)",
+   "code": "instance Quotient.compactSpace {s : Setoid X} [CompactSpace X] : CompactSpace (Quotient s) :=\n  Quot.compactSpace",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
   },
   "Quotient.instSequentialSpace": {
    "file": "Mathlib/Topology/Sequences.lean",
@@ -36471,6 +37488,45 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
   },
+  "SeparatedNhds.of_isCompact_isClosed": {
+   "file": "Mathlib/Topology/Separation/Regular.lean",
+   "module": "Mathlib.Topology.Separation.Regular",
+   "line": 294,
+   "end": 297,
+   "start": 292,
+   "kind": "lemma",
+   "doc": "In a regular space, if a compact set and a closed set are disjoint, then they have disjoint\nneighborhoods.",
+   "statement": "lemma SeparatedNhds.of_isCompact_isClosed {s t : Set X}\n    (hs : IsCompact s) (ht : IsClosed t) (hst : Disjoint s t) : SeparatedNhds s t",
+   "code": "/-- In a regular space, if a compact set and a closed set are disjoint, then they have disjoint\nneighborhoods. -/\nlemma SeparatedNhds.of_isCompact_isClosed {s t : Set X}\n    (hs : IsCompact s) (ht : IsClosed t) (hst : Disjoint s t) : SeparatedNhds s t := by\n  simpa only [separatedNhds_iff_disjoint, hs.disjoint_nhdsSet_left, disjoint_nhds_nhdsSet,\n    ht.closure_eq, disjoint_left] using hst",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "SeparatedNhds.of_isCompact_isCompact": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 556,
+   "end": 559,
+   "start": 556,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem SeparatedNhds.of_isCompact_isCompact [T2Space X] {s t : Set X} (hs : IsCompact s)\n    (ht : IsCompact t) (hst : Disjoint s t) : SeparatedNhds s t",
+   "code": "theorem SeparatedNhds.of_isCompact_isCompact [T2Space X] {s t : Set X} (hs : IsCompact s)\n    (ht : IsCompact t) (hst : Disjoint s t) : SeparatedNhds s t := by\n  simp only [SeparatedNhds, prod_subset_compl_diagonal_iff_disjoint.symm] at hst ⊢\n  exact generalized_tube_lemma hs ht isClosed_diagonal.isOpen_compl hst",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "SeparatedNhds.of_isCompact_isCompact_isClosed": {
+   "file": "Mathlib/Topology/Separation/Basic.lean",
+   "module": "Mathlib.Topology.Separation.Basic",
+   "line": 1051,
+   "end": 1056,
+   "start": 1049,
+   "kind": "theorem",
+   "doc": "If `K` and `L` are disjoint compact sets in an R₁ topological space\nand `L` is also closed, then `K` and `L` have disjoint neighborhoods.",
+   "statement": "theorem SeparatedNhds.of_isCompact_isCompact_isClosed {K L : Set X} (hK : IsCompact K)\n    (hL : IsCompact L) (h'L : IsClosed L) (hd : Disjoint K L) : SeparatedNhds K L",
+   "code": "/-- If `K` and `L` are disjoint compact sets in an R₁ topological space\nand `L` is also closed, then `K` and `L` have disjoint neighborhoods. -/\ntheorem SeparatedNhds.of_isCompact_isCompact_isClosed {K L : Set X} (hK : IsCompact K)\n    (hL : IsCompact L) (h'L : IsClosed L) (hd : Disjoint K L) : SeparatedNhds K L := by\n  simp_rw [separatedNhds_iff_disjoint, hK.disjoint_nhdsSet_left, hL.disjoint_nhdsSet_right,\n    disjoint_nhds_nhds_iff_not_inseparable]\n  intro x hx y hy h\n  exact absurd ((h.mem_closed_iff h'L).2 hy) <| disjoint_left.1 hd hx",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
   "SeparatedNhds.preimage": {
    "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
    "module": "Mathlib.Topology.Separation.SeparatedNhds",
@@ -36743,6 +37799,19 @@
    "code": "theorem SeparationQuotient.t2Space_iff : T2Space (SeparationQuotient X) ↔ R1Space X := by\n  simp only [t2Space_iff_disjoint_nhds, Pairwise, surjective_mk.forall₂, ne_eq, mk_eq_mk,\n    r1Space_iff_inseparable_or_disjoint_nhds, ← disjoint_comap_iff surjective_mk, comap_mk_nhds_mk,\n    ← or_iff_not_imp_left]",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "SeqCompactSpace": {
+   "file": "Mathlib/Topology/Defs/Sequences.lean",
+   "module": "Mathlib.Topology.Defs.Sequences",
+   "line": 79,
+   "end": 80,
+   "start": 76,
+   "kind": "class",
+   "doc": "A space `X` is sequentially compact if every sequence in `X` has a\nconverging subsequence.",
+   "statement": "class SeqCompactSpace : Prop",
+   "code": "/-- A space `X` is sequentially compact if every sequence in `X` has a\nconverging subsequence. -/\n@[mk_iff]\nclass SeqCompactSpace : Prop where\n  isSeqCompact_univ : IsSeqCompact (univ : Set X)",
+   "copyright": "2018 Jan-David Salchow",
+   "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
   },
   "SeqContinuous": {
    "file": "Mathlib/Topology/Defs/Sequences.lean",
@@ -37329,6 +38398,45 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
   },
+  "Set.Finite.isCompact": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 506,
+   "end": 507,
+   "start": 506,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "@[simp, compactness .] theorem Set.Finite.isCompact (hs : s.Finite) : IsCompact s",
+   "code": "@[simp, compactness .] theorem Set.Finite.isCompact (hs : s.Finite) : IsCompact s :=\n  biUnion_of_singleton s ▸ hs.isCompact_biUnion fun _ _ => isCompact_singleton",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "Set.Finite.isCompact_biUnion": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 479,
+   "end": 485,
+   "start": 479,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem Set.Finite.isCompact_biUnion {s : Set ι} {f : ι → Set X} (hs : s.Finite)\n    (hf : ∀ i ∈ s, IsCompact (f i)) : IsCompact (⋃ i ∈ s, f i)",
+   "code": "theorem Set.Finite.isCompact_biUnion {s : Set ι} {f : ι → Set X} (hs : s.Finite)\n    (hf : ∀ i ∈ s, IsCompact (f i)) : IsCompact (⋃ i ∈ s, f i) :=\n  isCompact_iff_ultrafilter_le_nhds'.2 fun l hl => by\n    rw [Ultrafilter.finite_biUnion_mem_iff hs] at hl\n    rcases hl with ⟨i, his, hi⟩\n    rcases (hf i his).ultrafilter_le_nhds _ (le_principal_iff.2 hi) with ⟨x, hxi, hlx⟩\n    exact ⟨x, mem_iUnion₂.2 ⟨i, his, hxi⟩, hlx⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "Set.Finite.isCountablyCompact_biUnion": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 391,
+   "end": 395,
+   "start": 390,
+   "kind": "theorem",
+   "doc": "A finite union of countably compact sets is countably compact.",
+   "statement": "theorem Set.Finite.isCountablyCompact_biUnion {s : Set ι} {f : ι → Set E} (hs : s.Finite)\n    (hf : ∀ i ∈ s, IsCountablyCompact (f i)) : IsCountablyCompact (⋃ i ∈ s, f i)",
+   "code": "/-- A finite union of countably compact sets is countably compact. -/\ntheorem Set.Finite.isCountablyCompact_biUnion {s : Set ι} {f : ι → Set E} (hs : s.Finite)\n    (hf : ∀ i ∈ s, IsCountablyCompact (f i)) : IsCountablyCompact (⋃ i ∈ s, f i) := by\n  let s' : Finset ι := hs.toFinset\n  have h1 : (⋃ i ∈ s, f i) = (⋃ i ∈ s', f i) := by simp [s']\n  exact h1 ▸ Finset.isCountablyCompact_biUnion s' (fun i hi => hf i ((hs.mem_toFinset).mp hi))",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
+  },
   "Set.Finite.isGδ": {
    "file": "Mathlib/Topology/Separation/GDelta.lean",
    "module": "Mathlib.Topology.Separation.GDelta",
@@ -37391,6 +38499,58 @@
    "doc": "Points of a finite set can be separated by open sets from each other.",
    "statement": "theorem Set.Finite.t2_separation [T2Space X] {s : Set X} (hs : s.Finite) :\n    ∃ U : X → Set X, (∀ x, x ∈ U x ∧ IsOpen (U x)) ∧ s.PairwiseDisjoint U",
    "code": "/-- Points of a finite set can be separated by open sets from each other. -/\ntheorem Set.Finite.t2_separation [T2Space X] {s : Set X} (hs : s.Finite) :\n    ∃ U : X → Set X, (∀ x, x ∈ U x ∧ IsOpen (U x)) ∧ s.PairwiseDisjoint U :=\n  s.pairwiseDisjoint_nhds.exists_mem_filter_basis hs nhds_basis_opens",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "Set.Infinite.exists_accPt_cofinite_inf_principal_of_subset_isCompact": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 914,
+   "end": 919,
+   "start": 914,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma Set.Infinite.exists_accPt_cofinite_inf_principal_of_subset_isCompact\n    {K : Set X} (hs : s.Infinite) (hK : IsCompact K) (hsub : s ⊆ K) :\n    ∃ x ∈ K, AccPt x (cofinite ⊓ 𝓟 s)",
+   "code": "lemma Set.Infinite.exists_accPt_cofinite_inf_principal_of_subset_isCompact\n    {K : Set X} (hs : s.Infinite) (hK : IsCompact K) (hsub : s ⊆ K) :\n    ∃ x ∈ K, AccPt x (cofinite ⊓ 𝓟 s) :=\n  (@hK _ hs.cofinite_inf_principal_neBot (inf_le_right.trans <| principal_mono.2 hsub)).imp\n    fun x hx ↦ by rwa [accPt_iff_clusterPt, inf_comm, inf_right_comm,\n      (finite_singleton _).cofinite_inf_principal_compl]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "Set.Infinite.exists_accPt_of_subset_isCompact": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 921,
+   "end": 924,
+   "start": 921,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma Set.Infinite.exists_accPt_of_subset_isCompact {K : Set X} (hs : s.Infinite)\n    (hK : IsCompact K) (hsub : s ⊆ K) : ∃ x ∈ K, AccPt x (𝓟 s)",
+   "code": "lemma Set.Infinite.exists_accPt_of_subset_isCompact {K : Set X} (hs : s.Infinite)\n    (hK : IsCompact K) (hsub : s ⊆ K) : ∃ x ∈ K, AccPt x (𝓟 s) :=\n  let ⟨x, hxK, hx⟩ := hs.exists_accPt_cofinite_inf_principal_of_subset_isCompact hK hsub\n  ⟨x, hxK, hx.mono inf_le_right⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "Set.InjOn.exists_isOpen_superset": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 257,
+   "end": 263,
+   "start": 250,
+   "kind": "theorem",
+   "doc": "If a function `f` is\n\n- injective on a compact set `s`;\n- continuous at every point of this set;\n- injective on a neighborhood of each point of this set,\n\nthen it is injective on an open neighborhood of this set.",
+   "statement": "theorem Set.InjOn.exists_isOpen_superset {X Y : Type*} [TopologicalSpace X] [TopologicalSpace Y]\n    [T2Space Y] {f : X → Y} {s : Set X} (inj : InjOn f s) (sc : IsCompact s)\n    (fc : ∀ x ∈ s, ContinuousAt f x) (loc : ∀ x ∈ s, ∃ u ∈ 𝓝 x, InjOn f u) :\n    ∃ t, IsOpen t ∧ s ⊆ t ∧ InjOn f t",
+   "code": "/-- If a function `f` is\n\n- injective on a compact set `s`;\n- continuous at every point of this set;\n- injective on a neighborhood of each point of this set,\n\nthen it is injective on an open neighborhood of this set. -/\ntheorem Set.InjOn.exists_isOpen_superset {X Y : Type*} [TopologicalSpace X] [TopologicalSpace Y]\n    [T2Space Y] {f : X → Y} {s : Set X} (inj : InjOn f s) (sc : IsCompact s)\n    (fc : ∀ x ∈ s, ContinuousAt f x) (loc : ∀ x ∈ s, ∃ u ∈ 𝓝 x, InjOn f u) :\n    ∃ t, IsOpen t ∧ s ⊆ t ∧ InjOn f t :=\n  let ⟨_t, hst, ht⟩ := inj.exists_mem_nhdsSet sc fc loc\n  let ⟨u, huo, hsu, hut⟩ := mem_nhdsSet_iff_exists.1 hst\n  ⟨u, huo, hsu, ht.mono hut⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "Set.InjOn.exists_mem_nhdsSet": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 236,
+   "end": 248,
+   "start": 229,
+   "kind": "theorem",
+   "doc": "If a function `f` is\n\n- injective on a compact set `s`;\n- continuous at every point of this set;\n- injective on a neighborhood of each point of this set,\n\nthen it is injective on a neighborhood of this set.",
+   "statement": "theorem Set.InjOn.exists_mem_nhdsSet {X Y : Type*} [TopologicalSpace X] [TopologicalSpace Y]\n    [T2Space Y] {f : X → Y} {s : Set X} (inj : InjOn f s) (sc : IsCompact s)\n    (fc : ∀ x ∈ s, ContinuousAt f x) (loc : ∀ x ∈ s, ∃ u ∈ 𝓝 x, InjOn f u) :\n    ∃ t ∈ 𝓝ˢ s, InjOn f t",
+   "code": "/-- If a function `f` is\n\n- injective on a compact set `s`;\n- continuous at every point of this set;\n- injective on a neighborhood of each point of this set,\n\nthen it is injective on a neighborhood of this set. -/\ntheorem Set.InjOn.exists_mem_nhdsSet {X Y : Type*} [TopologicalSpace X] [TopologicalSpace Y]\n    [T2Space Y] {f : X → Y} {s : Set X} (inj : InjOn f s) (sc : IsCompact s)\n    (fc : ∀ x ∈ s, ContinuousAt f x) (loc : ∀ x ∈ s, ∃ u ∈ 𝓝 x, InjOn f u) :\n    ∃ t ∈ 𝓝ˢ s, InjOn f t := by\n  have : ∀ x ∈ s ×ˢ s, ∀ᶠ y in 𝓝 x, f y.1 = f y.2 → y.1 = y.2 := fun (x, y) ⟨hx, hy⟩ ↦ by\n    rcases eq_or_ne x y with rfl | hne\n    · rcases loc x hx with ⟨u, hu, hf⟩\n      exact Filter.mem_of_superset (prod_mem_nhds hu hu) <| forall_prod_set.2 hf\n    · suffices ∀ᶠ z in 𝓝 (x, y), f z.1 ≠ f z.2 from this.mono fun _ hne h ↦ absurd h hne\n      refine (fc x hx).prodMap' (fc y hy) <| isClosed_diagonal.isOpen_compl.mem_nhds ?_\n      exact inj.ne hx hy hne\n  rw [← eventually_nhdsSet_iff_forall, sc.nhdsSet_prod_eq sc] at this\n  exact eventually_prod_self_iff.1 this",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
   },
@@ -37705,6 +38865,19 @@
    "code": "/-- In a Hausdorff magma with continuous multiplication, the centralizer of any set is closed. -/\nlemma Set.isClosed_centralizer {M : Type*} (s : Set M) [Mul M] [TopologicalSpace M]\n    [SeparatelyContinuousMul M] [T2Space M] : IsClosed (centralizer s) := by\n  rw [centralizer, ofPred_forall]\n  refine isClosed_sInter ?_\n  rintro - ⟨m, ht, rfl⟩\n  refine isClosed_imp (by simp) <| isClosed_eq ?_ ?_\n  all_goals fun_prop",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "Set.isCompact_sigma": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1114,
+   "end": 1118,
+   "start": 1113,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma Set.isCompact_sigma {X : ι → Type*} [∀ i, TopologicalSpace (X i)] {s : Set ι}\n    {t : ∀ i, Set (X i)} (hs : s.Finite) (ht : ∀ i ∈ s, IsCompact (t i)) :\n    IsCompact (s.sigma t)",
+   "code": "@[compactness .]\nlemma Set.isCompact_sigma {X : ι → Type*} [∀ i, TopologicalSpace (X i)] {s : Set ι}\n    {t : ∀ i, Set (X i)} (hs : s.Finite) (ht : ∀ i ∈ s, IsCompact (t i)) :\n    IsCompact (s.sigma t) := by\n  rw [Set.sigma_eq_biUnion]\n  exact hs.isCompact_biUnion fun i hi ↦ (ht i hi).image continuous_sigmaMk",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
   },
   "Set.termDefinable_empty_withConstants_iff": {
    "file": "Mathlib/ModelTheory/Definability.lean",
@@ -39749,6 +40922,19 @@
    "copyright": "2022 Andrew Yang",
    "authors": "Andrew Yang"
   },
+  "TopologicalSpace.IsOpenCover.exists_finite_of_compactSpace": {
+   "file": "Mathlib/Topology/Sets/OpenCover.lean",
+   "module": "Mathlib.Topology.Sets.OpenCover",
+   "line": 69,
+   "end": 75,
+   "start": 69,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma exists_finite_of_compactSpace (hu : IsOpenCover u) [CompactSpace X] :\n    ∃ (s : Finset ι), IsOpenCover (fun i : s ↦ u i.val)",
+   "code": "lemma exists_finite_of_compactSpace (hu : IsOpenCover u) [CompactSpace X] :\n    ∃ (s : Finset ι), IsOpenCover (fun i : s ↦ u i.val) := by\n  rw [IsOpenCover, eq_top_iff, ← SetLike.coe_subset_coe] at hu\n  obtain ⟨s, hs⟩ := IsCompact.elim_finite_subcover isCompact_univ _ (fun i ↦ (u i).is_open')\n    (by simpa using hu)\n  use s\n  simpa [IsOpenCover, eq_top_iff, ← SetLike.coe_subset_coe, Set.iUnion_subtype] using hs",
+   "copyright": "2025 David Loeffler",
+   "authors": "David Loeffler"
+  },
   "TopologicalSpace.IsOpenCover.isClosedEmbedding_iff_restrictPreimage": {
    "file": "Mathlib/Topology/LocalAtTarget.lean",
    "module": "Mathlib.Topology.LocalAtTarget",
@@ -40844,6 +42030,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "Topology.IsClosedEmbedding.compactSpace": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1068,
+   "end": 1070,
+   "start": 1068,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem Topology.IsClosedEmbedding.compactSpace [h : CompactSpace Y] {f : X → Y}\n    (hf : IsClosedEmbedding f) : CompactSpace X",
+   "code": "protected theorem Topology.IsClosedEmbedding.compactSpace [h : CompactSpace Y] {f : X → Y}\n    (hf : IsClosedEmbedding f) : CompactSpace X :=\n  ⟨by rw [hf.isInducing.isCompact_iff, image_univ]; exact hf.isClosed_range.isCompact⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
   "Topology.IsClosedEmbedding.generalLinearGroup_map": {
    "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
    "module": "Mathlib.Topology.Algebra.Group.Matrix",
@@ -40896,6 +42095,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "Topology.IsClosedEmbedding.isCompact_preimage": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1018,
+   "end": 1020,
+   "start": 1017,
+   "kind": "theorem",
+   "doc": "The preimage of a compact set under a closed embedding is a compact set.",
+   "statement": "theorem Topology.IsClosedEmbedding.isCompact_preimage (hf : IsClosedEmbedding f)\n    {K : Set Y} (hK : IsCompact K) : IsCompact (f ⁻¹' K)",
+   "code": "/-- The preimage of a compact set under a closed embedding is a compact set. -/\ntheorem Topology.IsClosedEmbedding.isCompact_preimage (hf : IsClosedEmbedding f)\n    {K : Set Y} (hK : IsCompact K) : IsCompact (f ⁻¹' K) :=\n  hf.isInducing.isCompact_preimage (hf.isClosed_range) hK",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
   "Topology.IsClosedEmbedding.isLindelof_preimage": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
    "module": "Mathlib.Topology.Compactness.Lindelof",
@@ -40908,6 +42120,19 @@
    "code": "/-- The preimage of a Lindelöf set under a closed embedding is a Lindelöf set. -/\ntheorem Topology.IsClosedEmbedding.isLindelof_preimage {f : X → Y} (hf : IsClosedEmbedding f)\n    {K : Set Y} (hK : IsLindelof K) : IsLindelof (f ⁻¹' K) :=\n  hf.isInducing.isLindelof_preimage (hf.isClosed_range) hK",
    "copyright": "2023 Josha Dekker",
    "authors": "Josha Dekker"
+  },
+  "Topology.IsClosedEmbedding.isProperMap": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 274,
+   "end": 275,
+   "start": 273,
+   "kind": "lemma",
+   "doc": "A closed embedding is proper.",
+   "statement": "lemma Topology.IsClosedEmbedding.isProperMap (hf : IsClosedEmbedding f) : IsProperMap f",
+   "code": "/-- A closed embedding is proper. -/\nlemma Topology.IsClosedEmbedding.isProperMap (hf : IsClosedEmbedding f) : IsProperMap f :=\n  isProperMap_of_isClosedMap_of_inj hf.continuous hf.injective hf.isClosedMap",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
   },
   "Topology.IsClosedEmbedding.normalSpace": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -41494,6 +42719,45 @@
    "copyright": "2021 Andrew Yang",
    "authors": "Andrew Yang, Yury Kudryashov"
   },
+  "Topology.IsInducing.isCompact_iff": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 990,
+   "end": 995,
+   "start": 988,
+   "kind": "theorem",
+   "doc": "If `f : X → Y` is an inducing map, the image `f '' s` of a set `s` is compact\n  if and only if `s` is compact.",
+   "statement": "theorem Topology.IsInducing.isCompact_iff {f : X → Y} (hf : IsInducing f) :\n    IsCompact s ↔ IsCompact (f '' s)",
+   "code": "/-- If `f : X → Y` is an inducing map, the image `f '' s` of a set `s` is compact\n  if and only if `s` is compact. -/\ntheorem Topology.IsInducing.isCompact_iff {f : X → Y} (hf : IsInducing f) :\n    IsCompact s ↔ IsCompact (f '' s) := by\n  refine ⟨fun hs => hs.image hf.continuous, fun hs F F_ne_bot F_le => ?_⟩\n  obtain ⟨_, ⟨x, x_in : x ∈ s, rfl⟩, hx : ClusterPt (f x) (map f F)⟩ :=\n    hs ((map_mono F_le).trans_eq map_principal)\n  exact ⟨x, x_in, hf.mapClusterPt_iff.1 hx⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "Topology.IsInducing.isCompact_preimage": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1003,
+   "end": 1006,
+   "start": 1002,
+   "kind": "theorem",
+   "doc": "The preimage of a compact set under an inducing map is a compact set.",
+   "statement": "theorem Topology.IsInducing.isCompact_preimage (hf : IsInducing f) (hf' : IsClosed (range f))\n    {K : Set Y} (hK : IsCompact K) : IsCompact (f ⁻¹' K)",
+   "code": "/-- The preimage of a compact set under an inducing map is a compact set. -/\ntheorem Topology.IsInducing.isCompact_preimage (hf : IsInducing f) (hf' : IsClosed (range f))\n    {K : Set Y} (hK : IsCompact K) : IsCompact (f ⁻¹' K) := by\n  replace hK := hK.inter_right hf'\n  rwa [hf.isCompact_iff, image_preimage_eq_inter_range]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "Topology.IsInducing.isCountablyCompact_iff": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 193,
+   "end": 198,
+   "start": 191,
+   "kind": "theorem",
+   "doc": "If `f : X → Y` is an inducing map, the image `f '' s` of a set `s` is countably compact if and\nonly if `s` is countably compact.",
+   "statement": "theorem Topology.IsInducing.isCountablyCompact_iff {f : E → F} (hf : IsInducing f) :\n    IsCountablyCompact A ↔ IsCountablyCompact (f '' A)",
+   "code": "/-- If `f : X → Y` is an inducing map, the image `f '' s` of a set `s` is countably compact if and\nonly if `s` is countably compact. -/\ntheorem Topology.IsInducing.isCountablyCompact_iff {f : E → F} (hf : IsInducing f) :\n    IsCountablyCompact A ↔ IsCountablyCompact (f '' A) := by\n  refine ⟨fun hs => hs.image hf.continuous, fun hs F F_ne_bot Fc F_le => ?_⟩\n  obtain ⟨_, ⟨x, x_in : x ∈ A, rfl⟩, hx : ClusterPt (f x) (map f F)⟩ :=\n    hs ((map_mono F_le).trans_eq map_principal)\n  exact ⟨x, x_in, hf.mapClusterPt_iff.1 hx⟩",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
+  },
   "Topology.IsInducing.isEmbedding": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -41545,6 +42809,19 @@
    "code": "/-- The image of a nowhere dense set through an inducing map is nowhere dense. -/\nlemma Topology.IsInducing.isNowhereDense_image [TopologicalSpace Y] {f : X → Y}\n    (hf : Topology.IsInducing f) {s : Set X} (h : IsNowhereDense s) : IsNowhereDense (f '' s) := by\n  rw [isNowhereDense_iff_forall_notMem_nhds, forall_mem_image] at *\n  simp_rw [hf.nhds_eq_comap, hf.closure_eq_preimage_closure_image] at h\n  exact fun x x_mem hx ↦ h x x_mem (preimage_mem_comap hx)",
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
+  },
+  "Topology.IsInducing.isSeqCompact_iff": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 261,
+   "end": 272,
+   "start": 259,
+   "kind": "theorem",
+   "doc": "If `f : X → Y` is an inducing map, the image `f '' s` of a set `s` is sequentially compact\n  if and only if `s` is sequentially compact.",
+   "statement": "theorem Topology.IsInducing.isSeqCompact_iff {f : E → F} (hf : IsInducing f) :\n    IsSeqCompact A ↔ IsSeqCompact (f '' A)",
+   "code": "/-- If `f : X → Y` is an inducing map, the image `f '' s` of a set `s` is sequentially compact\n  if and only if `s` is sequentially compact. -/\ntheorem Topology.IsInducing.isSeqCompact_iff {f : E → F} (hf : IsInducing f) :\n    IsSeqCompact A ↔ IsSeqCompact (f '' A) where\n  mp hA x hx := by\n    choose y hy using hx\n    obtain ⟨a, ha, ⟨φ, hφ⟩⟩ := hA (fun n => (hy n).1)\n    refine ⟨f a, mem_image_of_mem f ha, φ, hφ.1, ?_⟩\n    suffices f ∘ y ∘ φ = x ∘ φ from this ▸ (hf.continuous.tendsto a).comp hφ.2\n    grind\n  mpr hA x hx := by\n    obtain ⟨fa, hfa, ⟨φ, hφ⟩⟩ := hA (fun n => mem_image_of_mem f (hx n))\n    choose a ha using hfa\n    exact ⟨a, ha.1, φ, hφ.1, hf.tendsto_nhds_iff.2 (ha.2 ▸ hφ.2)⟩",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
   },
   "Topology.IsInducing.isTopologicalBasis": {
    "file": "Mathlib/Topology/Bases.lean",
@@ -41935,6 +43212,19 @@
    "code": "theorem of_inverse {g : Y → X} (hf : Continuous f) (hg : Continuous g) (h : LeftInverse g f) :\n    IsQuotientMap g := .of_comp hf hg <| h.comp_eq_id.symm ▸ IsQuotientMap.id",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "Topology.IsQuotientMap.of_surjective_continuous": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 689,
+   "end": 691,
+   "start": 688,
+   "kind": "theorem",
+   "doc": "A continuous surjective map from a compact space to a Hausdorff space is a quotient map.",
+   "statement": "theorem Topology.IsQuotientMap.of_surjective_continuous [CompactSpace X] [T2Space Y] {f : X → Y}\n    (hsurj : Surjective f) (hcont : Continuous f) : IsQuotientMap f",
+   "code": "/-- A continuous surjective map from a compact space to a Hausdorff space is a quotient map. -/\ntheorem Topology.IsQuotientMap.of_surjective_continuous [CompactSpace X] [T2Space Y] {f : X → Y}\n    (hsurj : Surjective f) (hcont : Continuous f) : IsQuotientMap f :=\n  hcont.isClosedMap.isQuotientMap hcont hsurj",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
   },
   "Topology.IsQuotientMap.restrictPreimage_isOpen": {
    "file": "Mathlib/Topology/Constructions.lean",
@@ -46365,6 +47655,32 @@
    "copyright": "2022 Anatole Dedecker",
    "authors": "Anatole Dedecker"
   },
+  "compactSpace_generateFrom": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 833,
+   "end": 836,
+   "start": 828,
+   "kind": "theorem",
+   "doc": "The `CompactSpace` version of **Alexander's subbasis theorem**. If `X` is a topological space with a\nsubbasis `S`, then `X` is compact if for any open cover of `X` all of whose elements belong to `S`,\nthere is a finite subcover.",
+   "statement": "theorem compactSpace_generateFrom [T : TopologicalSpace X] {S : Set (Set X)}\n    (hTS : T = generateFrom S) (h : ∀ P ⊆ S, ⋃₀ P = univ → ∃ Q ⊆ P, Q.Finite ∧ ⋃₀ Q = univ) :\n    CompactSpace X",
+   "code": "/--\nThe `CompactSpace` version of **Alexander's subbasis theorem**. If `X` is a topological space with a\nsubbasis `S`, then `X` is compact if for any open cover of `X` all of whose elements belong to `S`,\nthere is a finite subcover.\n-/\ntheorem compactSpace_generateFrom [T : TopologicalSpace X] {S : Set (Set X)}\n    (hTS : T = generateFrom S) (h : ∀ P ⊆ S, ⋃₀ P = univ → ∃ Q ⊆ P, Q.Finite ∧ ⋃₀ Q = univ) :\n    CompactSpace X :=\n  isCompact_univ_iff.mp <| isCompact_generateFrom hTS <| by simpa",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "compactSpace_of_finite_subfamily_closed": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 811,
+   "end": 815,
+   "start": 811,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem compactSpace_of_finite_subfamily_closed\n    (h : ∀ {ι : Type u} (t : ι → Set X), (∀ i, IsClosed (t i)) → ⋂ i, t i = ∅ →\n      ∃ u : Finset ι, ⋂ i ∈ u, t i = ∅) :\n    CompactSpace X",
+   "code": "theorem compactSpace_of_finite_subfamily_closed\n    (h : ∀ {ι : Type u} (t : ι → Set X), (∀ i, IsClosed (t i)) → ⋂ i, t i = ∅ →\n      ∃ u : Finset ι, ⋂ i ∈ u, t i = ∅) :\n    CompactSpace X where\n  isCompact_univ := isCompact_of_finite_subfamily_closed fun t => by simpa using h t",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
   "compact_covered_by_mul_left_translates": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
    "module": "Mathlib.Topology.Algebra.Group.Basic",
@@ -46976,6 +48292,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
   },
+  "continuous_iff_isClosed_graph": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 362,
+   "end": 364,
+   "start": 361,
+   "kind": "theorem",
+   "doc": "A function into a compact Hausdorff space is continuous if and only if its graph is closed.",
+   "statement": "theorem continuous_iff_isClosed_graph [CompactSpace Y] [T2Space Y] :\n    Continuous f ↔ IsClosed f.graph",
+   "code": "/-- A function into a compact Hausdorff space is continuous if and only if its graph is closed. -/\ntheorem continuous_iff_isClosed_graph [CompactSpace Y] [T2Space Y] :\n    Continuous f ↔ IsClosed f.graph :=\n  ⟨Continuous.isClosed_graph, continuous_of_isClosed_graph⟩",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
   "continuous_iff_le_induced": {
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
@@ -47118,6 +48447,19 @@
    "code": "/-- Every function to the indiscrete topology is continuous -/\n@[fun_prop]\ntheorem continuous_of_indiscreteTopology {β} [TopologicalSpace β] [IndiscreteTopology β]\n    {f : α → β} : Continuous f where\n  isOpen_preimage := by simp [IndiscreteTopology.isOpen_iff]",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "continuous_of_isClosed_graph": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 354,
+   "end": 359,
+   "start": 350,
+   "kind": "theorem",
+   "doc": "A function into a compact space with a closed graph is continuous.\n\nFor the closed graph theorem of functional analysis, about linear maps between Banach spaces, see\n`LinearMap.continuous_of_isClosed_graph`.",
+   "statement": "theorem continuous_of_isClosed_graph [CompactSpace Y] (hf : IsClosed f.graph) : Continuous f",
+   "code": "/-- A function into a compact space with a closed graph is continuous.\n\nFor the closed graph theorem of functional analysis, about linear maps between Banach spaces, see\n`LinearMap.continuous_of_isClosed_graph`. -/\ntheorem continuous_of_isClosed_graph [CompactSpace Y] (hf : IsClosed f.graph) : Continuous f := by\n  rw [continuous_iff_isClosed]\n  intro C hC\n  convert isClosedMap_fst_of_compactSpace _ (hf.inter (isClosed_univ.prod hC))\n  ext\n  simp",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
   },
   "continuous_pi_iff": {
    "file": "Mathlib/Topology/Constructions.lean",
@@ -47665,6 +49007,19 @@
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov"
   },
+  "eq_finite_iUnion_of_isTopologicalBasis_of_isCompact_open": {
+   "file": "Mathlib/Topology/Compactness/Bases.lean",
+   "module": "Mathlib.Topology.Compactness.Bases",
+   "line": 25,
+   "end": 44,
+   "start": 25,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma eq_finite_iUnion_of_isTopologicalBasis_of_isCompact_open (b : ι → Set X)\n    (hb : IsTopologicalBasis (Set.range b)) (U : Set X) (hUc : IsCompact U) (hUo : IsOpen U) :\n    ∃ s : Set ι, s.Finite ∧ U = ⋃ i ∈ s, b i",
+   "code": "lemma eq_finite_iUnion_of_isTopologicalBasis_of_isCompact_open (b : ι → Set X)\n    (hb : IsTopologicalBasis (Set.range b)) (U : Set X) (hUc : IsCompact U) (hUo : IsOpen U) :\n    ∃ s : Set ι, s.Finite ∧ U = ⋃ i ∈ s, b i := by\n  obtain ⟨Y, f, e, hf⟩ := hb.open_eq_iUnion hUo\n  choose f' hf' using hf\n  have : b ∘ f' = f := funext hf'\n  subst this\n  obtain ⟨t, ht⟩ :=\n    hUc.elim_finite_subcover (b ∘ f') (fun i => hb.isOpen (Set.mem_range_self _)) (by rw [e])\n  classical\n  refine ⟨t.image f', Set.toFinite _, le_antisymm ?_ ?_⟩\n  · refine Set.Subset.trans ht ?_\n    simp only [Set.iUnion_subset_iff]\n    intro i hi\n    simpa using subset_iUnion₂ (s := fun i _ => b (f' i)) i hi\n  · apply Set.iUnion₂_subset\n    rintro i hi\n    obtain ⟨j, -, rfl⟩ := Finset.mem_image.mp hi\n    rw [e]\n    exact Set.subset_iUnion (b ∘ f') j",
+   "copyright": "2022 Andrew Yang",
+   "authors": "Andrew Yang, Dagur Asgeirsson"
+  },
   "eq_of_tendsto_nhds": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -47782,6 +49137,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "exists_clusterPt_of_compactSpace": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 798,
+   "end": 800,
+   "start": 798,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem exists_clusterPt_of_compactSpace [CompactSpace X] (f : Filter X) [NeBot f] :\n    ∃ x, ClusterPt x f",
+   "code": "theorem exists_clusterPt_of_compactSpace [CompactSpace X] (f : Filter X) [NeBot f] :\n    ∃ x, ClusterPt x f := by\n  simpa using isCompact_univ (show f ≤ 𝓟 univ by simp)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
   "exists_continuous_zero_one_of_isClosed": {
    "file": "Mathlib/Topology/UrysohnsLemma.lean",
    "module": "Mathlib.Topology.UrysohnsLemma",
@@ -47891,6 +49259,19 @@
    "code": "/-- Shrinking lemma. A point-finite open cover of a closed subset of a normal space can be \"shrunk\"\nto a new open cover so that the closure of each new open set is contained in the corresponding\noriginal open set. -/\ntheorem exists_iUnion_eq_closure_subset (uo : ∀ i, IsOpen (u i)) (uf : ∀ x, { i | x ∈ u i }.Finite)\n    (uU : ⋃ i, u i = univ) :\n    ∃ v : ι → Set X, iUnion v = univ ∧ (∀ i, IsOpen (v i)) ∧ ∀ i, closure (v i) ⊆ u i :=\n  let ⟨v, vU, hv⟩ := exists_subset_iUnion_closure_subset isClosed_univ uo (fun x _ => uf x) uU.ge\n  ⟨v, univ_subset_iff.1 vU, hv⟩",
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov, Reid Barton"
+  },
+  "exists_isCompact_superset_iff": {
+   "file": "Mathlib/Topology/Separation/Basic.lean",
+   "module": "Mathlib.Topology.Separation.Basic",
+   "line": 1045,
+   "end": 1047,
+   "start": 1044,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem exists_isCompact_superset_iff {s : Set X} :\n    (∃ K, IsCompact K ∧ s ⊆ K) ↔ IsCompact (closure s)",
+   "code": "@[simp]\ntheorem exists_isCompact_superset_iff {s : Set X} :\n    (∃ K, IsCompact K ∧ s ⊆ K) ↔ IsCompact (closure s) :=\n  ⟨fun ⟨_K, hK, hsK⟩ => hK.closure_of_subset hsK, fun h => ⟨closure s, h, subset_closure⟩⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
   },
   "exists_isOpen_singleton_of_isOpen_finite": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -48012,6 +49393,32 @@
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov, Reid Barton"
   },
+  "exists_subset_nhds_of_isCompact": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 625,
+   "end": 628,
+   "start": 621,
+   "kind": "theorem",
+   "doc": "If `V : ι → Set X` is a decreasing family of compact sets then any neighborhood of\n`⋂ i, V i` contains some `V i`. This is a version of `exists_subset_nhds_of_isCompact'` where we\ndon't need to assume each `V i` closed because it follows from compactness since `X` is\nassumed to be Hausdorff.",
+   "statement": "theorem exists_subset_nhds_of_isCompact [T2Space X] {ι : Type*} [Nonempty ι] {V : ι → Set X}\n    (hV : Directed (· ⊇ ·) V) (hV_cpct : ∀ i, IsCompact (V i)) {U : Set X}\n    (hU : U ∈ 𝓝ˢ (⋂ i, V i)) : ∃ i, V i ⊆ U",
+   "code": "/-- If `V : ι → Set X` is a decreasing family of compact sets then any neighborhood of\n`⋂ i, V i` contains some `V i`. This is a version of `exists_subset_nhds_of_isCompact'` where we\ndon't need to assume each `V i` closed because it follows from compactness since `X` is\nassumed to be Hausdorff. -/\ntheorem exists_subset_nhds_of_isCompact [T2Space X] {ι : Type*} [Nonempty ι] {V : ι → Set X}\n    (hV : Directed (· ⊇ ·) V) (hV_cpct : ∀ i, IsCompact (V i)) {U : Set X}\n    (hU : U ∈ 𝓝ˢ (⋂ i, V i)) : ∃ i, V i ⊆ U :=\n  exists_subset_nhds_of_isCompact' hV hV_cpct (fun i => (hV_cpct i).isClosed) hU",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "exists_subset_nhds_of_isCompact'": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 532,
+   "end": 548,
+   "start": 529,
+   "kind": "theorem",
+   "doc": "If `V : ι → Set X` is a decreasing family of closed compact sets then any neighborhood of\n`⋂ i, V i` contains some `V i`. We assume each `V i` is compact *and* closed because `X` is\nnot assumed to be Hausdorff. See `exists_subset_nhds_of_isCompact` for a version assuming this.",
+   "statement": "theorem exists_subset_nhds_of_isCompact' [Nonempty ι] {V : ι → Set X}\n    (hV : Directed (· ⊇ ·) V) (hV_cpct : ∀ i, IsCompact (V i)) (hV_closed : ∀ i, IsClosed (V i))\n    {U : Set X} (hU : U ∈ 𝓝ˢ (⋂ i, V i)) : ∃ i, V i ⊆ U",
+   "code": "/-- If `V : ι → Set X` is a decreasing family of closed compact sets then any neighborhood of\n`⋂ i, V i` contains some `V i`. We assume each `V i` is compact *and* closed because `X` is\nnot assumed to be Hausdorff. See `exists_subset_nhds_of_isCompact` for a version assuming this. -/\ntheorem exists_subset_nhds_of_isCompact' [Nonempty ι] {V : ι → Set X}\n    (hV : Directed (· ⊇ ·) V) (hV_cpct : ∀ i, IsCompact (V i)) (hV_closed : ∀ i, IsClosed (V i))\n    {U : Set X} (hU : U ∈ 𝓝ˢ (⋂ i, V i)) : ∃ i, V i ⊆ U := by\n  obtain ⟨W, W_op, hsubW, hWU⟩ := mem_nhdsSet_iff_exists.mp hU\n  suffices ∃ i, V i ⊆ W from this.imp fun i hi => hi.trans hWU\n  by_contra! H\n  replace H : ∀ i, (V i ∩ Wᶜ).Nonempty := fun i => Set.inter_compl_nonempty_iff.mpr (H i)\n  have : (⋂ i, V i ∩ Wᶜ).Nonempty := by\n    refine\n      IsCompact.nonempty_iInter_of_directed_nonempty_isCompact_isClosed _ (fun i j => ?_) H\n        (fun i => (hV_cpct i).inter_right W_op.isClosed_compl) fun i =>\n        (hV_closed i).inter W_op.isClosed_compl\n    rcases hV i j with ⟨k, hki, hkj⟩\n    refine ⟨k, ⟨fun x => ?_, fun x => ?_⟩⟩ <;> simp only [and_imp, mem_inter_iff, mem_compl_iff] <;>\n      tauto\n  have : ¬⋂ i : ι, V i ⊆ W := by simpa [← iInter_inter, inter_compl_nonempty_iff]\n  contradiction",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
   "exists_wellFoundedLT": {
    "file": "Mathlib/SetTheory/Cardinal/Order.lean",
    "module": "Mathlib.SetTheory.Cardinal.Order",
@@ -48037,6 +49444,19 @@
    "code": "/-- Extend a function from a set `A`. The resulting function `g` is such that\nat any `x₀`, if `f` converges to some `y` as `x` tends to `x₀` within `A`,\nthen `g x₀` is defined to be one of these `y`. Else, `g x₀` could be anything. -/\ndef extendFrom (A : Set X) (f : X → Y) : X → Y :=\n  fun x ↦ @limUnder _ _ _ ⟨f x⟩ (𝓝[A] x) f",
    "copyright": "2020 Anatole Dedecker",
    "authors": "Patrick Massot, Anatole Dedecker"
+  },
+  "finite_of_compact_of_discrete": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 911,
+   "end": 912,
+   "start": 910,
+   "kind": "theorem",
+   "doc": "A compact discrete space is finite.",
+   "statement": "theorem finite_of_compact_of_discrete [CompactSpace X] [DiscreteTopology X] : Finite X",
+   "code": "/-- A compact discrete space is finite. -/\ntheorem finite_of_compact_of_discrete [CompactSpace X] [DiscreteTopology X] : Finite X :=\n  Finite.of_finite_univ isCompact_univ.finite_of_discrete",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
   },
   "frontier": {
    "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -48131,6 +49551,19 @@
    "code": "/-- The Gelfand transform as a `StarAlgEquiv` between a commutative unital C⋆-algebra over `ℂ`\nand the continuous functions on its `characterSpace`. -/\n@[simps!]\nnoncomputable def gelfandStarTransform : A ≃⋆ₐ[ℂ] C(characterSpace ℂ A, ℂ) :=\n  StarAlgEquiv.ofBijective\n    (show A →⋆ₐ[ℂ] C(characterSpace ℂ A, ℂ) from\n      { gelfandTransform ℂ A with map_star' := fun x => gelfandTransform_map_star x })\n    (gelfandTransform_bijective A)",
    "copyright": "2022 Jireh Loreaux",
    "authors": "Jireh Loreaux"
+  },
+  "generalized_tube_lemma": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 748,
+   "end": 754,
+   "start": 744,
+   "kind": "theorem",
+   "doc": "If `s` and `t` are compact sets and `n` is an open neighborhood of `s × t`, then there exist\nopen neighborhoods `u ⊇ s` and `v ⊇ t` such that `u × v ⊆ n`.\n\nSee also `IsCompact.nhdsSet_prod_eq`.",
+   "statement": "theorem generalized_tube_lemma (hs : IsCompact s) {t : Set Y} (ht : IsCompact t)\n    {n : Set (X × Y)} (hn : IsOpen n) (hp : s ×ˢ t ⊆ n) :\n    ∃ (u : Set X) (v : Set Y), IsOpen u ∧ IsOpen v ∧ s ⊆ u ∧ t ⊆ v ∧ u ×ˢ v ⊆ n",
+   "code": "/-- If `s` and `t` are compact sets and `n` is an open neighborhood of `s × t`, then there exist\nopen neighborhoods `u ⊇ s` and `v ⊇ t` such that `u × v ⊆ n`.\n\nSee also `IsCompact.nhdsSet_prod_eq`. -/\ntheorem generalized_tube_lemma (hs : IsCompact s) {t : Set Y} (ht : IsCompact t)\n    {n : Set (X × Y)} (hn : IsOpen n) (hp : s ×ˢ t ⊆ n) :\n    ∃ (u : Set X) (v : Set Y), IsOpen u ∧ IsOpen v ∧ s ⊆ u ∧ t ⊆ v ∧ u ×ˢ v ⊆ n := by\n  rw [← hn.mem_nhdsSet, hs.nhdsSet_prod_eq ht,\n    ((hasBasis_nhdsSet _).prod (hasBasis_nhdsSet _)).mem_iff] at hp\n  rcases hp with ⟨⟨u, v⟩, ⟨⟨huo, hsu⟩, hvo, htv⟩, hn⟩\n  exact ⟨u, v, huo, hvo, hsu, htv, hn⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
   },
   "generateFrom_iUnion_isOpen": {
    "file": "Mathlib/Topology/Order.lean",
@@ -48378,6 +49811,19 @@
    "code": "/-- Indexed supremum -/\n@[to_dual /-- Indexed infimum -/]\ndef iSup [SupSet α] (s : ι → α) : α :=\n  sSup (range s)",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Patrick Massot, Yury Kudryashov"
+  },
+  "image_closure_of_isCompact": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 638,
+   "end": 641,
+   "start": 638,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem image_closure_of_isCompact [T2Space Y] {s : Set X} (hs : IsCompact (closure s)) {f : X → Y}\n    (hf : ContinuousOn f (closure s)) : f '' closure s = closure (f '' s)",
+   "code": "theorem image_closure_of_isCompact [T2Space Y] {s : Set X} (hs : IsCompact (closure s)) {f : X → Y}\n    (hf : ContinuousOn f (closure s)) : f '' closure s = closure (f '' s) :=\n  Subset.antisymm hf.image_closure <|\n    closure_minimal (image_mono subset_closure) (hs.image_of_continuousOn hf).isClosed",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro"
   },
   "induced_compose": {
    "file": "Mathlib/Topology/Order.lean",
@@ -48905,6 +50351,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "isClosedMap_snd_of_compactSpace": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 337,
+   "end": 339,
+   "start": 336,
+   "kind": "theorem",
+   "doc": "If `X` is a compact topological space, then `Prod.snd : X × Y → Y` is a closed map.",
+   "statement": "theorem isClosedMap_snd_of_compactSpace [CompactSpace X] :\n    IsClosedMap (Prod.snd : X × Y → Y)",
+   "code": "/-- If `X` is a compact topological space, then `Prod.snd : X × Y → Y` is a closed map. -/\ntheorem isClosedMap_snd_of_compactSpace [CompactSpace X] :\n    IsClosedMap (Prod.snd : X × Y → Y) :=\n  isProperMap_snd_of_compactSpace.isClosedMap",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
   "isClosed_cantorSet": {
    "file": "Mathlib/Topology/Instances/CantorSet.lean",
    "module": "Mathlib.Topology.Instances.CantorSet",
@@ -49282,6 +50741,188 @@
    "copyright": "2024 Jana Göken",
    "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
   },
+  "isCompact_generateFrom": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 556,
+   "end": 571,
+   "start": 551,
+   "kind": "theorem",
+   "doc": "**Alexander's subbasis theorem**. Suppose `X` is a topological space with a subbasis `S` and `s` is\na subset of `X`. Then `s` is compact if for any open cover of `s` with all elements taken from `S`,\nthere is a finite subcover.",
+   "statement": "theorem isCompact_generateFrom [T : TopologicalSpace X]\n    {S : Set (Set X)} (hTS : T = generateFrom S) {s : Set X}\n    (h : ∀ P ⊆ S, s ⊆ ⋃₀ P → ∃ Q ⊆ P, Q.Finite ∧ s ⊆ ⋃₀ Q) :\n    IsCompact s",
+   "code": "/--\n**Alexander's subbasis theorem**. Suppose `X` is a topological space with a subbasis `S` and `s` is\na subset of `X`. Then `s` is compact if for any open cover of `s` with all elements taken from `S`,\nthere is a finite subcover.\n-/\ntheorem isCompact_generateFrom [T : TopologicalSpace X]\n    {S : Set (Set X)} (hTS : T = generateFrom S) {s : Set X}\n    (h : ∀ P ⊆ S, s ⊆ ⋃₀ P → ∃ Q ⊆ P, Q.Finite ∧ s ⊆ ⋃₀ Q) :\n    IsCompact s := by\n  rw [isCompact_iff_ultrafilter_le_nhds', hTS]\n  intro F hsF\n  by_contra hF\n  have hSF : ∀ x ∈ s, ∃ t, x ∈ t ∧ t ∈ S ∧ t ∉ F := by simpa [nhds_generateFrom] using hF\n  choose! U hxU hSU hUF using hSF\n  obtain ⟨Q, hQU, hQ, hsQ⟩ := h (U '' s) (by simpa [Set.subset_def])\n    (fun x hx ↦ Set.mem_sUnion_of_mem (hxU _ hx) (by grind))\n  have : ∀ s ∈ Q, s ∉ F := fun s hsQ ↦ (hQU hsQ).choose_spec.2 ▸ hUF _ (hQU hsQ).choose_spec.1\n  have hQF : ⋂₀ (compl '' Q) ∈ F.sets := by simpa [Filter.biInter_mem hQ, F.compl_mem_iff_notMem]\n  have : ⋃₀ Q ∉ F := by\n    simpa [-Set.sInter_image, ← Set.compl_sUnion, hsQ, F.compl_mem_iff_notMem] using hQF\n  exact this (F.mem_of_superset hsF hsQ)",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "isCompact_iff_compactSpace": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1053,
+   "end": 1054,
+   "start": 1053,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isCompact_iff_compactSpace : IsCompact s ↔ CompactSpace s",
+   "code": "theorem isCompact_iff_compactSpace : IsCompact s ↔ CompactSpace s :=\n  isCompact_iff_isCompact_univ.trans isCompact_univ_iff",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "isCompact_iff_finite": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 518,
+   "end": 519,
+   "start": 518,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isCompact_iff_finite [DiscreteTopology X] : IsCompact s ↔ s.Finite",
+   "code": "theorem isCompact_iff_finite [DiscreteTopology X] : IsCompact s ↔ s.Finite :=\n  ⟨fun h => h.finite_of_discrete, fun h => h.isCompact⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "isCompact_iff_finite_subcover": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 387,
+   "end": 390,
+   "start": 385,
+   "kind": "theorem",
+   "doc": "A set `s` is compact if and only if\nfor every open cover of `s`, there exists a finite subcover.",
+   "statement": "theorem isCompact_iff_finite_subcover :\n    IsCompact s ↔ ∀ {ι : Type u} (U : ι → Set X),\n      (∀ i, IsOpen (U i)) → (s ⊆ ⋃ i, U i) → ∃ t : Finset ι, s ⊆ ⋃ i ∈ t, U i",
+   "code": "/-- A set `s` is compact if and only if\nfor every open cover of `s`, there exists a finite subcover. -/\ntheorem isCompact_iff_finite_subcover :\n    IsCompact s ↔ ∀ {ι : Type u} (U : ι → Set X),\n      (∀ i, IsOpen (U i)) → (s ⊆ ⋃ i, U i) → ∃ t : Finset ι, s ⊆ ⋃ i ∈ t, U i :=\n  ⟨fun hs => hs.elim_finite_subcover, isCompact_of_finite_subcover⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "isCompact_iff_finite_subfamily_closed": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 394,
+   "end": 397,
+   "start": 392,
+   "kind": "theorem",
+   "doc": "A set `s` is compact if and only if for every family of closed sets whose intersection is\ndisjoint from `s`, there exists a finite subfamily whose intersection is disjoint from `s`.",
+   "statement": "theorem isCompact_iff_finite_subfamily_closed :\n    IsCompact s ↔ ∀ {ι : Type u} (t : ι → Set X),\n      (∀ i, IsClosed (t i)) → Disjoint s (⋂ i, t i) → ∃ u : Finset ι, Disjoint s (⋂ i ∈ u, t i)",
+   "code": "/-- A set `s` is compact if and only if for every family of closed sets whose intersection is\ndisjoint from `s`, there exists a finite subfamily whose intersection is disjoint from `s`. -/\ntheorem isCompact_iff_finite_subfamily_closed :\n    IsCompact s ↔ ∀ {ι : Type u} (t : ι → Set X),\n      (∀ i, IsClosed (t i)) → Disjoint s (⋂ i, t i) → ∃ u : Finset ι, Disjoint s (⋂ i ∈ u, t i) :=\n  ⟨fun hs => hs.elim_finite_subfamily_closed, isCompact_of_finite_subfamily_closed⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "isCompact_iff_ultrafilter_le_nhds": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 137,
+   "end": 142,
+   "start": 137,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isCompact_iff_ultrafilter_le_nhds :\n    IsCompact s ↔ ∀ f : Ultrafilter X, ↑f ≤ 𝓟 s → ∃ x ∈ s, ↑f ≤ 𝓝 x",
+   "code": "theorem isCompact_iff_ultrafilter_le_nhds :\n    IsCompact s ↔ ∀ f : Ultrafilter X, ↑f ≤ 𝓟 s → ∃ x ∈ s, ↑f ≤ 𝓝 x := by\n  refine (forall_neBot_le_iff ?_).trans ?_\n  · rintro f g hle ⟨x, hxs, hxf⟩\n    exact ⟨x, hxs, hxf.mono hle⟩\n  · simp only [Ultrafilter.clusterPt_iff]",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "isCompact_open_iff_eq_finite_iUnion_of_isTopologicalBasis": {
+   "file": "Mathlib/Topology/Compactness/Bases.lean",
+   "module": "Mathlib.Topology.Compactness.Bases",
+   "line": 59,
+   "end": 67,
+   "start": 57,
+   "kind": "theorem",
+   "doc": "If `X` has a basis consisting of compact opens, then an open set in `X` is compact open iff\n  it is a finite union of some elements in the basis",
+   "statement": "theorem isCompact_open_iff_eq_finite_iUnion_of_isTopologicalBasis (b : ι → Set X)\n    (hb : IsTopologicalBasis (Set.range b)) (hb' : ∀ i, IsCompact (b i)) (U : Set X) :\n    IsCompact U ∧ IsOpen U ↔ ∃ s : Set ι, s.Finite ∧ U = ⋃ i ∈ s, b i",
+   "code": "/-- If `X` has a basis consisting of compact opens, then an open set in `X` is compact open iff\n  it is a finite union of some elements in the basis -/\ntheorem isCompact_open_iff_eq_finite_iUnion_of_isTopologicalBasis (b : ι → Set X)\n    (hb : IsTopologicalBasis (Set.range b)) (hb' : ∀ i, IsCompact (b i)) (U : Set X) :\n    IsCompact U ∧ IsOpen U ↔ ∃ s : Set ι, s.Finite ∧ U = ⋃ i ∈ s, b i := by\n  constructor\n  · exact fun ⟨h₁, h₂⟩ ↦ eq_finite_iUnion_of_isTopologicalBasis_of_isCompact_open _ hb U h₁ h₂\n  · rintro ⟨s, hs, rfl⟩\n    constructor\n    · exact hs.isCompact_biUnion fun i _ => hb' i\n    · exact isOpen_biUnion fun i _ => hb.isOpen (Set.mem_range_self _)",
+   "copyright": "2022 Andrew Yang",
+   "authors": "Andrew Yang, Dagur Asgeirsson"
+  },
+  "isCompact_pi_infinite": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1163,
+   "end": 1171,
+   "start": 1162,
+   "kind": "theorem",
+   "doc": "**Tychonoff's theorem**: product of compact sets is compact.",
+   "statement": "theorem isCompact_pi_infinite {s : ∀ i, Set (X i)} :\n    (∀ i, IsCompact (s i)) → IsCompact { x : ∀ i, X i | ∀ i, x i ∈ s i }",
+   "code": "/-- **Tychonoff's theorem**: product of compact sets is compact. -/\ntheorem isCompact_pi_infinite {s : ∀ i, Set (X i)} :\n    (∀ i, IsCompact (s i)) → IsCompact { x : ∀ i, X i | ∀ i, x i ∈ s i } := by\n  simp only [isCompact_iff_ultrafilter_le_nhds, nhds_pi, le_pi, le_principal_iff]\n  intro h f hfs\n  have : ∀ i : ι, ∃ x, x ∈ s i ∧ Tendsto (Function.eval i) f (𝓝 x) := by\n    refine fun i => h i (f.map _) (mem_map.2 ?_)\n    exact mem_of_superset hfs fun x hx => hx i\n  choose x hx using this\n  exact ⟨x, fun i => (hx i).left, fun i => (hx i).right⟩",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "isCompact_univ_pi": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 1174,
+   "end": 1175,
+   "start": 1173,
+   "kind": "theorem",
+   "doc": "**Tychonoff's theorem** formulated using `Set.pi`: product of compact sets is compact.",
+   "statement": "theorem isCompact_univ_pi {s : ∀ i, Set (X i)} (h : ∀ i, IsCompact (s i)) :\n    IsCompact (pi univ s)",
+   "code": "/-- **Tychonoff's theorem** formulated using `Set.pi`: product of compact sets is compact. -/\ntheorem isCompact_univ_pi {s : ∀ i, Set (X i)} (h : ∀ i, IsCompact (s i)) :\n    IsCompact (pi univ s) := by simpa [Set.pi] using isCompact_pi_infinite h",
+   "copyright": "2017 Johannes Hölzl",
+   "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "isCountablyCompact_iff_countable_open_cover": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 127,
+   "end": 144,
+   "start": 126,
+   "kind": "theorem",
+   "doc": "A set is countably compact if and only if every countable open cover has a finite subcover.",
+   "statement": "theorem isCountablyCompact_iff_countable_open_cover :\n    IsCountablyCompact A ↔ ∀ (U : ℕ → Set E), (∀ i, IsOpen (U i)) → A ⊆ ⋃ i, U i →\n        ∃ t : Finset ℕ, A ⊆ ⋃ i ∈ t, U i",
+   "code": "/-- A set is countably compact if and only if every countable open cover has a finite subcover. -/\ntheorem isCountablyCompact_iff_countable_open_cover :\n    IsCountablyCompact A ↔ ∀ (U : ℕ → Set E), (∀ i, IsOpen (U i)) → A ⊆ ⋃ i, U i →\n        ∃ t : Finset ℕ, A ⊆ ⋃ i ∈ t, U i where\n  mp hA _ hUo hAU := hA.elim_finite_subcover hUo hAU\n  mpr h := by\n    refine IsCountablyCompact.of_seq_clusterPt fun x hx => ?_\n    by_contra! hac\n    let V : ℕ → Set E := fun n => (closure (x '' Ici n))ᶜ\n    have hVmono : Monotone V := fun _ _ hmn =>\n      compl_subset_compl.2 <| closure_mono <| image_mono <| Ici_subset_Ici.2 hmn\n    simp only [mapClusterPt_atTop_iff_forall_mem_closure, not_forall] at hac\n    have hAV : A ⊆ ⋃ n, V n := fun a haA => mem_iUnion.2 (hac a haA)\n    obtain ⟨t, ht⟩ := h V (fun _ => isClosed_closure.isOpen_compl) hAV\n    obtain ⟨N, hN⟩ := eventually_atTop.mp hx\n    let m := max N (t.sup id)\n    obtain ⟨j, hjt, hjV⟩ := mem_iUnion₂.mp (ht (hN m (le_max_left _ _)))\n    have hxmV : x m ∈ V m := hVmono ((Finset.le_sup hjt).trans (le_max_right _ _)) hjV\n    exact hxmV (subset_closure ⟨m, mem_Ici.mpr le_rfl, rfl⟩)",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
+  },
+  "isCountablyCompact_iff_countablyCompactSpace": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 217,
+   "end": 219,
+   "start": 217,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isCountablyCompact_iff_countablyCompactSpace :\n    IsCountablyCompact A ↔ CountablyCompactSpace A",
+   "code": "theorem isCountablyCompact_iff_countablyCompactSpace :\n    IsCountablyCompact A ↔ CountablyCompactSpace A :=\n  isCountablyCompact_iff_isCountablyCompact_univ.trans isCountablyCompact_univ_iff",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
+  },
+  "isCountablyCompact_iff_infinite_subset_has_accPt": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 324,
+   "end": 341,
+   "start": 322,
+   "kind": "theorem",
+   "doc": "In a `T₁` space, a set is countably compact if and only if every infinite subset has an\naccumulation point in the set.",
+   "statement": "theorem isCountablyCompact_iff_infinite_subset_has_accPt [T1Space E] {A : Set E} :\n    IsCountablyCompact A ↔ ∀ B ⊆ A, B.Infinite → ∃ a ∈ A, AccPt a (𝓟 B)",
+   "code": "/-- In a `T₁` space, a set is countably compact if and only if every infinite subset has an\naccumulation point in the set. -/\ntheorem isCountablyCompact_iff_infinite_subset_has_accPt [T1Space E] {A : Set E} :\n    IsCountablyCompact A ↔ ∀ B ⊆ A, B.Infinite → ∃ a ∈ A, AccPt a (𝓟 B) where\n  mp hA _ hBA hB := hA.exists_accPt_of_infinite hBA hB\n  mpr h := by\n    refine IsCountablyCompact.of_seq_clusterPt fun x hx => ?_\n    rw [← Nat.cofinite_eq_atTop] at hx ⊢\n    by_cases! hfin : (Set.range x).Finite\n    · -- Case 1: Finite range\n      suffices ∃ a ∈ range x ∩ A, MapClusterPt a cofinite x by aesop\n      exact hfin.inter_of_left A |>.isCompact.exists_mapClusterPt_of_frequently <|\n        hx.frequently.mp (by simp)\n    · -- Case 2: Infinite range\n      obtain ⟨a, haA, hacc⟩ := h (Set.range x ∩ A) inter_subset_right <| by\n        rw [eventually_iff, mem_cofinite, compl_ofPred] at hx\n        exact hfin.inter_of_finite_sdiff (hx.image x |>.subset (by grind))\n      refine ⟨a, haA, ?_⟩\n      simp_rw [mapClusterPt_iff_frequently, frequently_cofinite_iff_infinite]\n      exact fun s hs ↦ Infinite.of_accPt (hacc.nhds_inter hs) |>.mono (by grind) |>.of_image x",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
+  },
+  "isCountablyCompact_iff_isSeqCompact": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 304,
+   "end": 306,
+   "start": 303,
+   "kind": "theorem",
+   "doc": "In a first-countable space, a set is countably compact iff it is sequentially compact.",
+   "statement": "theorem isCountablyCompact_iff_isSeqCompact [FirstCountableTopology E] :\n    IsCountablyCompact A ↔ IsSeqCompact A",
+   "code": "/-- In a first-countable space, a set is countably compact iff it is sequentially compact. -/\ntheorem isCountablyCompact_iff_isSeqCompact [FirstCountableTopology E] :\n    IsCountablyCompact A ↔ IsSeqCompact A :=\n  ⟨fun h => h.isSeqCompact, fun h => h.isCountablyCompact⟩",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
+  },
+  "isCountablyCompact_iff_seq_clusterPt": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 88,
+   "end": 95,
+   "start": 86,
+   "kind": "theorem",
+   "doc": "A set is countably compact if and only if every sequence eventually in it has a cluster point\nin it.",
+   "statement": "theorem isCountablyCompact_iff_seq_clusterPt :\n    IsCountablyCompact A ↔\n      ∀ x : ℕ → E, (∀ᶠ n in atTop, x n ∈ A) → ∃ a ∈ A, MapClusterPt a atTop x",
+   "code": "/-- A set is countably compact if and only if every sequence eventually in it has a cluster point\nin it. -/\ntheorem isCountablyCompact_iff_seq_clusterPt :\n    IsCountablyCompact A ↔\n      ∀ x : ℕ → E, (∀ᶠ n in atTop, x n ∈ A) → ∃ a ∈ A, MapClusterPt a atTop x where\n  mp h x hx := h (tendsto_principal.mpr hx)\n  mpr hA f _ _ hle := by\n    obtain ⟨x, hx⟩ := f.exists_seq_tendsto\n    obtain ⟨a, ha, hxa⟩ := hA x (by simpa using hx.mono_right hle)\n    exact ⟨a, ha, hxa.clusterPt.mono hx⟩",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
+  },
   "isEmbedding_graph": {
    "file": "Mathlib/Topology/Constructions/SumProd.lean",
    "module": "Mathlib.Topology.Constructions.SumProd",
@@ -49346,6 +50987,19 @@
    "code": "lemma isGδ_iff_eq_iInter_nat {s : Set X} :\n    IsGδ s ↔ ∃ (f : ℕ → Set X), (∀ n, IsOpen (f n)) ∧ s = ⋂ n, f n := by\n  refine ⟨?_, ?_⟩\n  · rintro ⟨T, hT, T_count, rfl⟩\n    rcases Set.eq_empty_or_nonempty T with rfl | hT\n    · exact ⟨fun _n ↦ univ, fun _n ↦ isOpen_univ, by simp⟩\n    · obtain ⟨f, hf⟩ : ∃ (f : ℕ → Set X), T = range f := Countable.exists_eq_range T_count hT\n      exact ⟨f, by simp_all, by simp [hf]⟩\n  · rintro ⟨f, hf, rfl⟩\n    exact .iInter_of_isOpen hf",
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
+  },
+  "isHomeomorph_iff_continuous_bijective": {
+   "file": "Mathlib/Topology/Homeomorph/Lemmas.lean",
+   "module": "Mathlib.Topology.Homeomorph.Lemmas",
+   "line": 543,
+   "end": 547,
+   "start": 541,
+   "kind": "lemma",
+   "doc": "A map from a compact space to a T2 space is a homeomorphism iff it is continuous and\n  bijective.",
+   "statement": "lemma isHomeomorph_iff_continuous_bijective [CompactSpace X] [T2Space Y] :\n    IsHomeomorph f ↔ Continuous f ∧ Bijective f",
+   "code": "/-- A map from a compact space to a T2 space is a homeomorphism iff it is continuous and\n  bijective. -/\nlemma isHomeomorph_iff_continuous_bijective [CompactSpace X] [T2Space Y] :\n    IsHomeomorph f ↔ Continuous f ∧ Bijective f := by\n  rw [isHomeomorph_iff_continuous_isClosedMap_bijective]\n  refine and_congr_right fun hf ↦ ?_\n  rw [eq_true hf.isClosedMap, true_and]",
+   "copyright": "2019 Reid Barton",
+   "authors": "Johannes Hölzl, Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, Reid Barton"
   },
   "isHomeomorph_iff_continuous_isClosedMap_bijective": {
    "file": "Mathlib/Topology/Homeomorph/Lemmas.lean",
@@ -49997,6 +51651,71 @@
    "copyright": "2025 Dexin Zhang",
    "authors": "Dexin Zhang"
   },
+  "isProperMap_const_iff": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 306,
+   "end": 315,
+   "start": 305,
+   "kind": "theorem",
+   "doc": "A constant map to a T₁ space is proper if and only if its domain is compact.",
+   "statement": "theorem isProperMap_const_iff [T1Space Y] (y : Y) :\n    IsProperMap (fun _ : X ↦ y) ↔ CompactSpace X",
+   "code": "/-- A constant map to a T₁ space is proper if and only if its domain is compact. -/\ntheorem isProperMap_const_iff [T1Space Y] (y : Y) :\n    IsProperMap (fun _ : X ↦ y) ↔ CompactSpace X := by\n  classical\n  rw [isProperMap_iff_isClosedMap_and_compact_fibers]\n  constructor\n  · rintro ⟨-, -, h⟩\n    exact ⟨by simpa using h y⟩\n  · intro H\n    refine ⟨continuous_const, isClosedMap_const, fun y' ↦ ?_⟩\n    simp [preimage_const, mem_singleton_iff, apply_ite, isCompact_univ]",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
+  "isProperMap_iff_isClosedMap_and_compact_fibers": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 225,
+   "end": 249,
+   "start": 224,
+   "kind": "theorem",
+   "doc": "A map is proper if and only if it is closed and its fibers are compact.",
+   "statement": "theorem isProperMap_iff_isClosedMap_and_compact_fibers :\n    IsProperMap f ↔ Continuous f ∧ IsClosedMap f ∧ ∀ y, IsCompact (f ⁻¹' {y})",
+   "code": "/-- A map is proper if and only if it is closed and its fibers are compact. -/\ntheorem isProperMap_iff_isClosedMap_and_compact_fibers :\n    IsProperMap f ↔ Continuous f ∧ IsClosedMap f ∧ ∀ y, IsCompact (f ⁻¹' {y}) := by\n  constructor <;> intro H\n  -- Note: In Bourbaki, the direct implication is proved by going through universally closed maps.\n  -- We could do the same (using a `TFAE` cycle) but proving it directly from\n  -- `IsProperMap.isCompact_preimage` is nice enough already so we don't bother with that.\n  · exact ⟨H.continuous, H.isClosedMap, fun y ↦ H.isCompact_preimage isCompact_singleton⟩\n  · rw [isProperMap_iff_clusterPt]\n  -- Let `ℱ : Filter X` and `y` some cluster point of `map f ℱ`.\n    refine ⟨H.1, fun ℱ y hy ↦ ?_⟩\n  -- That means that the singleton `pure y` meets the \"closure\" of `map f ℱ`, by which we mean\n  -- `Filter.lift' (map f ℱ) closure`. But `f` is closed, so\n  -- `closure (map f ℱ) = map f (closure ℱ)` (see `IsClosedMap.lift'_closure_map_eq`).\n  -- Thus `map f (closure ℱ ⊓ 𝓟 (f ⁻¹' {y})) = map f (closure ℱ) ⊓ 𝓟 {y} ≠ ⊥`, hence\n  -- `closure ℱ ⊓ 𝓟 (f ⁻¹' {y}) ≠ ⊥`.\n    rw [H.2.1.mapClusterPt_iff_lift'_closure H.1] at hy\n  -- Now, applying the compactness of `f ⁻¹' {y}` to the nontrivial filter\n  -- `closure ℱ ⊓ 𝓟 (f ⁻¹' {y})`, we obtain that it has a cluster point `x ∈ f ⁻¹' {y}`.\n    rcases H.2.2 y (f := Filter.lift' ℱ closure ⊓ 𝓟 (f ⁻¹' {y})) inf_le_right with ⟨x, hxy, hx⟩\n    refine ⟨x, hxy, ?_⟩\n  -- In particular `x` is a cluster point of `closure ℱ`. Since cluster points of `closure ℱ`\n  -- are exactly cluster points of `ℱ` (see `clusterPt_lift'_closure_iff`), this completes\n  -- the proof.\n    rw [← clusterPt_lift'_closure_iff]\n    exact hx.mono inf_le_left",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
+  "isProperMap_iff_isClosedMap_of_inj": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 252,
+   "end": 256,
+   "start": 251,
+   "kind": "lemma",
+   "doc": "An injective and continuous function is proper if and only if it is closed.",
+   "statement": "lemma isProperMap_iff_isClosedMap_of_inj (f_cont : Continuous f) (f_inj : f.Injective) :\n    IsProperMap f ↔ IsClosedMap f",
+   "code": "/-- An injective and continuous function is proper if and only if it is closed. -/\nlemma isProperMap_iff_isClosedMap_of_inj (f_cont : Continuous f) (f_inj : f.Injective) :\n    IsProperMap f ↔ IsClosedMap f := by\n  refine ⟨fun h ↦ h.isClosedMap, fun h ↦ ?_⟩\n  rw [isProperMap_iff_isClosedMap_and_compact_fibers]\n  exact ⟨f_cont, h, fun y ↦ (subsingleton_singleton.preimage f_inj).isCompact⟩",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
+  "isProperMap_iff_ultrafilter": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 97,
+   "end": 110,
+   "start": 96,
+   "kind": "lemma",
+   "doc": "Characterization of proper maps by ultrafilters.",
+   "statement": "lemma isProperMap_iff_ultrafilter : IsProperMap f ↔ Continuous f ∧\n    ∀ ⦃𝒰 : Ultrafilter X⦄, ∀ ⦃y : Y⦄, Tendsto f 𝒰 (𝓝 y) → ∃ x, f x = y ∧ 𝒰 ≤ 𝓝 x",
+   "code": "/-- Characterization of proper maps by ultrafilters. -/\nlemma isProperMap_iff_ultrafilter : IsProperMap f ↔ Continuous f ∧\n    ∀ ⦃𝒰 : Ultrafilter X⦄, ∀ ⦃y : Y⦄, Tendsto f 𝒰 (𝓝 y) → ∃ x, f x = y ∧ 𝒰 ≤ 𝓝 x := by\n  -- This is morally trivial since ultrafilters give all the information about cluster points.\n  rw [isProperMap_iff_clusterPt]\n  refine and_congr_right (fun _ ↦ ?_)\n  constructor <;> intro H\n  · intro 𝒰 y (hY : (Ultrafilter.map f 𝒰 : Filter Y) ≤ _)\n    simp_rw [← Ultrafilter.clusterPt_iff] at hY ⊢\n    exact H hY\n  · simp_rw [MapClusterPt, ClusterPt, ← Filter.push_pull', map_neBot_iff, ← exists_ultrafilter_iff,\n      forall_exists_index]\n    intro ℱ y 𝒰 hy\n    rcases H (tendsto_iff_comap.mpr <| hy.trans inf_le_left) with ⟨x, hxy, hx⟩\n    exact ⟨x, hxy, 𝒰, le_inf hx (hy.trans inf_le_right)⟩",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
+  "isProperMap_iff_ultrafilter_of_t2": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 112,
+   "end": 116,
+   "start": 112,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma isProperMap_iff_ultrafilter_of_t2 [T2Space Y] : IsProperMap f ↔ Continuous f ∧\n    ∀ ⦃𝒰 : Ultrafilter X⦄, ∀ ⦃y : Y⦄, Tendsto f 𝒰 (𝓝 y) → ∃ x, 𝒰.toFilter ≤ 𝓝 x",
+   "code": "lemma isProperMap_iff_ultrafilter_of_t2 [T2Space Y] : IsProperMap f ↔ Continuous f ∧\n    ∀ ⦃𝒰 : Ultrafilter X⦄, ∀ ⦃y : Y⦄, Tendsto f 𝒰 (𝓝 y) → ∃ x, 𝒰.toFilter ≤ 𝓝 x :=\n  isProperMap_iff_ultrafilter.trans <| and_congr_right fun hc ↦ forall₃_congr fun _𝒰 _y hy ↦\n    exists_congr fun x ↦ and_iff_right_of_imp fun h ↦\n      tendsto_nhds_unique ((hc.tendsto x).mono_left h) hy",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
   "isProperMap_iff_universally_closed": {
    "file": "Mathlib/Topology/Maps/Proper/UniversallyClosed.lean",
    "module": "Mathlib.Topology.Maps.Proper.UniversallyClosed",
@@ -50007,6 +51726,58 @@
    "doc": "A map `f : X → Y` is proper if and only if it is continuous and **universally closed**, in the\nsense that for any topological space `Z`, the map `Prod.map f id : X × Z → Y × Z` is closed. Note\nthat `Z` lives in the same universe as `X` here, but `IsProperMap.universally_closed` does not\nhave this restriction.\n\nThis is taken as the definition of properness in\n[N. Bourbaki, *General Topology*][bourbaki1966].",
    "statement": "theorem isProperMap_iff_universally_closed {X : Type u} {Y : Type v} [TopologicalSpace X]\n    [TopologicalSpace Y] {f : X → Y} :\n    IsProperMap f ↔ Continuous f ∧ ∀ (Z : Type u) [TopologicalSpace Z],\n      IsClosedMap (Prod.map f id : X × Z → Y × Z)",
    "code": "/-- A map `f : X → Y` is proper if and only if it is continuous and **universally closed**, in the\nsense that for any topological space `Z`, the map `Prod.map f id : X × Z → Y × Z` is closed. Note\nthat `Z` lives in the same universe as `X` here, but `IsProperMap.universally_closed` does not\nhave this restriction.\n\nThis is taken as the definition of properness in\n[N. Bourbaki, *General Topology*][bourbaki1966]. -/\ntheorem isProperMap_iff_universally_closed {X : Type u} {Y : Type v} [TopologicalSpace X]\n    [TopologicalSpace Y] {f : X → Y} :\n    IsProperMap f ↔ Continuous f ∧ ∀ (Z : Type u) [TopologicalSpace Z],\n      IsClosedMap (Prod.map f id : X × Z → Y × Z) := by\n  constructor <;> intro H\n  · exact ⟨H.continuous, fun Z ↦ H.universally_closed _⟩\n  · rw [isProperMap_iff_isClosedMap_ultrafilter]\n    exact ⟨H.1, H.2 _⟩",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
+  "isProperMap_of_comp_of_inj": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 145,
+   "end": 149,
+   "start": 143,
+   "kind": "lemma",
+   "doc": "If the composition of two continuous functions `g ∘ f` is proper and `g` is injective,\nthen `f` is proper.",
+   "statement": "lemma isProperMap_of_comp_of_inj {f : X → Y} {g : Y → Z} (hf : Continuous f) (hg : Continuous g)\n    (hgf : IsProperMap (g ∘ f)) (g_inj : g.Injective) : IsProperMap f",
+   "code": "/-- If the composition of two continuous functions `g ∘ f` is proper and `g` is injective,\nthen `f` is proper. -/\nlemma isProperMap_of_comp_of_inj {f : X → Y} {g : Y → Z} (hf : Continuous f) (hg : Continuous g)\n    (hgf : IsProperMap (g ∘ f)) (g_inj : g.Injective) : IsProperMap f := by\n  refine ⟨hf, fun ℱ y h ↦ ?_⟩\n  rcases hgf.clusterPt_of_mapClusterPt (h.map hg.continuousAt tendsto_map) with ⟨x, hx1, hx2⟩\n  exact ⟨x, g_inj hx1, hx2⟩",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
+  "isProperMap_of_comp_of_surj": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 135,
+   "end": 141,
+   "start": 133,
+   "kind": "lemma",
+   "doc": "If the composition of two continuous functions `g ∘ f` is proper and `f` is surjective,\nthen `g` is proper.",
+   "statement": "lemma isProperMap_of_comp_of_surj (hf : Continuous f)\n    (hg : Continuous g) (hgf : IsProperMap (g ∘ f)) (f_surj : f.Surjective) : IsProperMap g",
+   "code": "/-- If the composition of two continuous functions `g ∘ f` is proper and `f` is surjective,\nthen `g` is proper. -/\nlemma isProperMap_of_comp_of_surj (hf : Continuous f)\n    (hg : Continuous g) (hgf : IsProperMap (g ∘ f)) (f_surj : f.Surjective) : IsProperMap g := by\n  refine ⟨hg, fun ℱ z h ↦ ?_⟩\n  rw [← ℱ.map_comap_of_surjective f_surj, ← mapClusterPt_comp] at h\n  rcases hgf.clusterPt_of_mapClusterPt h with ⟨x, rfl, hx⟩\n  rw [← ℱ.map_comap_of_surjective f_surj]\n  exact ⟨f x, rfl, hx.map hf.continuousAt tendsto_map⟩",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
+  "isProperMap_of_comp_of_t2": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 153,
+   "end": 159,
+   "start": 151,
+   "kind": "lemma",
+   "doc": "If the composition of two continuous functions `f : X → Y` and `g : Y → Z` is proper\nand `Y` is T2, then `f` is proper.",
+   "statement": "lemma isProperMap_of_comp_of_t2 [T2Space Y] (hf : Continuous f) (hg : Continuous g)\n    (hgf : IsProperMap (g ∘ f)) : IsProperMap f",
+   "code": "/-- If the composition of two continuous functions `f : X → Y` and `g : Y → Z` is proper\nand `Y` is T2, then `f` is proper. -/\nlemma isProperMap_of_comp_of_t2 [T2Space Y] (hf : Continuous f) (hg : Continuous g)\n    (hgf : IsProperMap (g ∘ f)) : IsProperMap f := by\n  rw [isProperMap_iff_ultrafilter_of_t2]\n  refine ⟨hf, fun 𝒰 y h ↦ ?_⟩\n  rw [isProperMap_iff_ultrafilter] at hgf\n  rcases hgf.2 ((hg.tendsto y).comp h) with ⟨x, -, hx⟩\n  exact ⟨x, hx⟩",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
+  "isProperMap_snd_of_compactSpace": {
+   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+   "module": "Mathlib.Topology.Maps.Proper.Basic",
+   "line": 327,
+   "end": 329,
+   "start": 326,
+   "kind": "theorem",
+   "doc": "If `X` is a compact topological space, then `Prod.snd : X × Y → Y` is a proper map.",
+   "statement": "theorem isProperMap_snd_of_compactSpace [CompactSpace X] :\n    IsProperMap (Prod.snd : X × Y → Y)",
+   "code": "/-- If `X` is a compact topological space, then `Prod.snd : X × Y → Y` is a proper map. -/\ntheorem isProperMap_snd_of_compactSpace [CompactSpace X] :\n    IsProperMap (Prod.snd : X × Y → Y) :=\n  Homeomorph.punitProd Y |>.isProperMap.comp ((isProperMap_const ()).prodMap isProperMap_id)",
    "copyright": "2023 Anatole Dedecker",
    "authors": "Anatole Dedecker, Etienne Marion"
   },
@@ -50139,6 +51910,19 @@
    "code": "/-- In a sequential space, a set is closed iff it's sequentially closed. -/\ntheorem isSeqClosed_iff_isClosed [SequentialSpace X] {M : Set X} : IsSeqClosed M ↔ IsClosed M :=\n  ⟨IsSeqClosed.isClosed, IsClosed.isSeqClosed⟩",
    "copyright": "2018 Jan-David Salchow",
    "authors": "Jan-David Salchow, Patrick Massot, Yury Kudryashov"
+  },
+  "isSeqCompact_iff_seqCompactSpace": {
+   "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.CountablyCompact",
+   "line": 284,
+   "end": 285,
+   "start": 284,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isSeqCompact_iff_seqCompactSpace : IsSeqCompact A ↔ SeqCompactSpace A",
+   "code": "theorem isSeqCompact_iff_seqCompactSpace : IsSeqCompact A ↔ SeqCompactSpace A :=\n  isSeqCompact_iff_isSeqCompact_univ.trans isSeqCompact_univ_iff",
+   "copyright": "2026 Michał Świętek",
+   "authors": "Michał Świętek, Yongxi Lin"
   },
   "isStationary_iUnion_iff": {
    "file": "Mathlib/SetTheory/Cardinal/Cofinality/Club.lean",
