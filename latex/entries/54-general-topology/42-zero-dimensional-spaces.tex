@@ -12,11 +12,6 @@ zero-dimensional. In \cite[Section~6.2]{Engelking1989} a zero-dimensional space 
 relation with other forms of disconnectedness is discussed in Remark~\ref{rem:kinds-of-disconnectedness}, and
 zero-dimensional Polish spaces are the subject of Theorem~\ref{thm:zero-dimensional}.
 
-The statements are formalised in Mathlib, in the files \texttt{Topology/InductiveDimension/Classes.lean}, by Fernando Chu,
-Andrew Yang and Felix Pernegger, \texttt{Topology/Separation/CompletelyRegular.lean}, by Matias Heikkilä, and
-\texttt{Topology/Separation/DisjointCover.lean}, by David Loeffler. Mathlib defines the zero-dimensional spaces as the spaces
-of small inductive dimension at most $0$.
-
 \begin{definition}[Zero-dimensional space]\label{def:zero-dimensional-space}
 \uses{def:topological-space, def:topological-basis, def:neighbourhood}
 A topological space is \emph{zero-dimensional} if its clopen subsets form a base of its topology, that is, if every
@@ -142,3 +137,10 @@ of the open sets $D_i$, which cover $X$, so it is continuous (Proposition~\ref{p
 
 For example, if $V$ is a normed space, $\varepsilon>0$ and $S$ is the set of the pairs $(v,w)$ with $\|v-w\|<\varepsilon$, the
 proposition gives a map $g=v_1\mathbf{1}_{D_1}+\dots+v_n\mathbf{1}_{D_n}$ with $\|f(x)-g(x)\|<\varepsilon$ for every $x\in X$.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files \texttt{Topology/InductiveDimension/Classes.lean}, by Fernando Chu,
+Andrew Yang and Felix Pernegger, \texttt{Topology/Separation/CompletelyRegular.lean}, by Matias Heikkilä, and
+\texttt{Topology/Separation/DisjointCover.lean}, by David Loeffler. Mathlib defines the zero-dimensional spaces as the spaces
+of small inductive dimension at most $0$.

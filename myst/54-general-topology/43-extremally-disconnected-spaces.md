@@ -12,10 +12,6 @@ No separation axiom is included in the definition, as in Problem 15G of {cite}`W
 space is a Hausdorff space, in Section 6.2 of {cite}`Engelking1989` and in Chapter I, §11, Exercise 21 of {cite}`Bourbaki1989` an
 extremally disconnected space is moreover a Hausdorff space. The proof of Gleason's theorem follows Section 2 of {cite}`Gleason1958`.
 
-The statements are formalised in Mathlib, in the files `Topology/ExtremallyDisconnected.lean` and
-`Topology/Category/CompHaus/Projective.lean`, by Johan Commelin, and
-`Topology/Category/Stonean/Adjunctions.lean`, by Dagur Asgeirsson.
-
 :::{prf:definition} Extremally disconnected space
 :label: def-extremally-disconnected
 
@@ -224,3 +220,9 @@ This follows from {prf:ref}`prop-projective-compact-spaces` and {prf:ref}`thm-gl
 
 Gleason shows moreover that the extremally disconnected space and the map onto a given compact Hausdorff space can be chosen so that the
 map is irreducible, and that the pair is then unique up to homeomorphism (Theorem 3.2 of {cite}`Gleason1958`).
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files `Topology/ExtremallyDisconnected.lean` and
+`Topology/Category/CompHaus/Projective.lean`, by Johan Commelin, and
+`Topology/Category/Stonean/Adjunctions.lean`, by Dagur Asgeirsson.

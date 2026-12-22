@@ -13,11 +13,6 @@ zero-dimensional. In Section 6.2 of {cite}`Engelking1989` a zero-dimensional spa
 relation with other forms of disconnectedness is discussed in {prf:ref}`rem-kinds-of-disconnectedness`, and
 zero-dimensional Polish spaces are the subject of {prf:ref}`thm-zero-dimensional`.
 
-The statements are formalised in Mathlib, in the files `Topology/InductiveDimension/Classes.lean`, by Fernando Chu,
-Andrew Yang and Felix Pernegger, `Topology/Separation/CompletelyRegular.lean`, by Matias Heikkilä, and
-`Topology/Separation/DisjointCover.lean`, by David Loeffler. Mathlib defines the zero-dimensional spaces as the spaces
-of small inductive dimension at most $0$.
-
 :::{prf:definition} Zero-dimensional space
 :label: def-zero-dimensional-space
 
@@ -143,3 +138,10 @@ of the open sets $D_i$, which cover $X$, so it is continuous ({prf:ref}`prop-pas
 
 For example, if $V$ is a normed space, $\varepsilon>0$ and $S$ is the set of the pairs $(v,w)$ with $\|v-w\|<\varepsilon$, the
 proposition gives a map $g=v_1\mathbf{1}_{D_1}+\dots+v_n\mathbf{1}_{D_n}$ with $\|f(x)-g(x)\|<\varepsilon$ for every $x\in X$.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files `Topology/InductiveDimension/Classes.lean`, by Fernando Chu,
+Andrew Yang and Felix Pernegger, `Topology/Separation/CompletelyRegular.lean`, by Matias Heikkilä, and
+`Topology/Separation/DisjointCover.lean`, by David Loeffler. Mathlib defines the zero-dimensional spaces as the spaces
+of small inductive dimension at most $0$.

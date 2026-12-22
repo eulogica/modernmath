@@ -16,11 +16,6 @@ countably compact and sequentially compact spaces are Hausdorff spaces; here no 
 assumed. Cluster points of sequences are in {prf:ref}`def-cluster-point`, and accumulation points
 of sets in {prf:ref}`def-accumulation-point`.
 
-The statements are formalised in Mathlib, in the files
-`Topology/Compactness/CountablyCompact.lean`, by Michał Świętek and Yongxi Lin,
-`Topology/Sequences.lean`, by Jan-David Salchow, Patrick Massot and Yury Kudryashov, and
-`Topology/Compactness/Lindelof.lean`, by Josha Dekker.
-
 :::{prf:definition} Countably compact set, countably compact space
 :label: def-countably-compact
 
@@ -197,3 +192,10 @@ be countably compact and Lindelöf. An open cover of $A$ has a countable subcove
 countable ({prf:ref}`prop-second-countable`). So the first two conditions are equivalent by (2), and the last
 two by {prf:ref}`thm-sequentially-countably-compact`.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+`Topology/Compactness/CountablyCompact.lean`, by Michał Świętek and Yongxi Lin,
+`Topology/Sequences.lean`, by Jan-David Salchow, Patrick Massot and Yury Kudryashov, and
+`Topology/Compactness/Lindelof.lean`, by Josha Dekker.

@@ -26,11 +26,6 @@ Franklin call Fréchet–Urysohn spaces Fréchet spaces
 (Section 1.6 of {cite}`Engelking1989`; Section 2 of {cite}`Franklin1965`); the name used here is
 Mathlib's, and avoids a clash with the Fréchet spaces of functional analysis.
 
-The statements are formalised in Mathlib, in the files
-`Topology/Defs/Sequences.lean` and `Topology/Sequences.lean`, by
-Jan-David Salchow, Patrick Massot and Yury Kudryashov, and, for subsequences, in
-`Topology/Bases.lean`, by Johannes Hölzl and Mario Carneiro.
-
 :::{prf:definition} Sequential closure, sequentially closed set, sequential continuity
 :label: def-sequential-closure
 
@@ -236,3 +231,10 @@ $j_{n_{k+1}}>j_{n_k}$; then $\varphi(k)=j_{n_k}$ is strictly increasing, and
 $(x_{\varphi(k)})$ converges to $x$, since for every neighbourhood $V$ of $x$ all but
 finitely many $x_{j_n}$ lie in $V$ and $n_k\geq k$.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+`Topology/Defs/Sequences.lean` and `Topology/Sequences.lean`, by
+Jan-David Salchow, Patrick Massot and Yury Kudryashov, and, for subsequences, in
+`Topology/Bases.lean`, by Johannes Hölzl and Mario Carneiro.

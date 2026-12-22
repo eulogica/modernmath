@@ -15,12 +15,6 @@ in Section~\ref{sec:regular-spaces} and normal spaces in Section~\ref{sec:normal
 section follows \cite[Chapter~I, \S9]{Bourbaki1989}, \cite[Section~3.1]{Engelking1989} and
 \cite[Chapter~5]{Kelley1975}; the statements on $R_1$ spaces are as in Mathlib.
 
-The statements are formalised in Mathlib, in the files \texttt{Topology/Separation/Basic.lean},
-\texttt{Topology/Separation/Hausdorff.lean} and \texttt{Topology/Separation/Regular.lean}, by
-Johannes Hölzl and Mario Carneiro, \texttt{Topology/DenseEmbedding.lean}, by Johannes Hölzl, Mario
-Carneiro and Patrick Massot, and \texttt{Topology/Homeomorph/Lemmas.lean}, by Johannes Hölzl,
-Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton.
-
 \begin{proposition}[Compact sets in $R_1$ spaces]\label{prop:compact-sets-r1}
 \uses{def:compact-space, def:hausdorff-space, def:specialisation, def:separated-by-neighbourhoods, def:interior-closure}
 Let $X$ be an $R_1$ space and let $K$ and $L$ be compact subsets of $X$.
@@ -235,3 +229,11 @@ closed, so $W\subseteq i(K)\subseteq i(X)$. An open set that does not meet the d
 $Y\setminus i(X)$ is empty, so $W=\emptyset$ and $U=\emptyset$. For the last assertion take for $i$
 the inclusion of $\mathbb{Q}$ in $\mathbb{R}$.
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files \texttt{Topology/Separation/Basic.lean},
+\texttt{Topology/Separation/Hausdorff.lean} and \texttt{Topology/Separation/Regular.lean}, by
+Johannes Hölzl and Mario Carneiro, \texttt{Topology/DenseEmbedding.lean}, by Johannes Hölzl, Mario
+Carneiro and Patrick Massot, and \texttt{Topology/Homeomorph/Lemmas.lean}, by Johannes Hölzl,
+Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton.
