@@ -281,6 +281,7 @@ stem	primary	secondary	note
 54-general-topology/26-local-homeomorphisms	54C10	54C25	open partial homeomorphisms and local homeomorphisms (54C10); open embeddings (54C25)
 54-general-topology/27-separated-maps	54C10	54D10	separated and locally injective maps (54C10); the relative Hausdorff property (54D10)
 54-general-topology/24-dense-embeddings	54C20	54C25	extension by continuity (54C20); dense embeddings (54C25)
+54-general-topology/32-proper-maps	54C10	54D30	proper maps (54C10); their description by compact fibres, and maps from compact spaces (54D30)
 54-general-topology/16-bases-countability	54D70	54D65	bases and subbases, first and second countability (54D70); separable spaces and separable sets (54D65)
 54-general-topology/17-sequential-spaces	54D55	54A20	sequential closure, Fréchet–Urysohn spaces and sequential spaces (54D55); cluster points and subsequences in first countable spaces (54A20)
 54-general-topology/18-lindelof-spaces	54D20		Lindelöf and hereditarily Lindelöf sets and spaces, and Lindelöf's theorem
@@ -289,6 +290,10 @@ stem	primary	secondary	note
 54-general-topology/21-regular-spaces	54D10	54D15	regular and T3 spaces (54D10); completely regular and Tychonoff spaces (54D15)
 54-general-topology/22-normal-spaces	54D15	54A25	normal, completely normal and perfectly normal spaces (54D15); Jones' lemma (54A25)
 54-general-topology/23-urysohn-tietze	54D15	54C20 54C30	Urysohn's lemma and the shrinking lemma (54D15); Tietze's extension theorem (54C20); zero sets of continuous real functions (54C30)
+54-general-topology/29-compact-spaces	54D30	54A20	compact sets and spaces and Alexander's subbase theorem (54D30); cluster points and limits in compact sets (54A20)
+54-general-topology/30-products-of-compact-spaces	54D30	54B10 54C10	Tychonoff's theorem and the tube lemma (54D30); products and sums (54B10); closed projections (54C10)
+54-general-topology/31-compact-hausdorff-spaces	54D30	54D10 54D15	compact sets in Hausdorff and regular spaces (54D30, 54D10); normality of compact Hausdorff spaces (54D15)
+54-general-topology/33-countably-compact-spaces	54D30	54D20 54D55	countably compact and sequentially compact spaces (54D30); their relation to Lindelöf spaces (54D20) and first countable spaces (54D55)
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	

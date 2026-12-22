@@ -5029,6 +5029,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Filter.lean",
+  "kind": "class",
+  "line": 301,
+  "labels": [
+   "def:compact-space"
+  ],
+  "sha256": "40488069a89c5095cb64af53206360e0c918d01d8c93b331fa23cdf36d8b67c5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompactSpace.nonempty_sInter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "lemma",
+  "line": 308,
+  "labels": [
+   "thm:compact-criteria"
+  ],
+  "sha256": "b461e0babe2b6ee1a2cefbb670c6192637fb6fdd1b66588ade6a53200e6bdd9d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CompleteLattice",
   "source": "mathlib",
   "file": "Mathlib/Order/CompleteLattice/Defs.lean",
@@ -5969,6 +5995,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.homeoOfEquivCompactToT2",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homeomorph/Lemmas.lean",
+  "kind": "def",
+  "line": 479,
+  "labels": [
+   "thm:compact-to-hausdorff"
+  ],
+  "sha256": "b81f8f17a443b8b84d66063a0b230a4be821bf3657945ba104d547883596c21e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.isClosedEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 684,
+  "labels": [
+   "thm:compact-to-hausdorff"
+  ],
+  "sha256": "fbfeced0de4076d60f59d18edde36f66d9dd0dcb2b5735e4d710d890d0da375d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.isClosedMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 680,
+  "labels": [
+   "thm:compact-to-hausdorff"
+  ],
+  "sha256": "b252a6e60f124e9212097e55649383e2974a1b8081d5bdea8c5c6fb3c41f1422",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.isClosed_graph",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -5978,6 +6043,19 @@
    "prop:coincidence-set"
   ],
   "sha256": "55dd3eee3d4c34f0b9981167b96a5eb1de09c72dcb2b8612dd109309459a535e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.isProperMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "prop:proper-map-examples"
+  ],
+  "sha256": "30a25fc5ef930817d1c0c4bf8e97487ac4f802ed1b002896d4f5e678bab5d5ef",
   "group": 2,
   "review": "Mathlib"
  },
@@ -6917,6 +6995,19 @@
    "prop:lindelof-spaces"
   ],
   "sha256": "033def7a1327cca2497c9327c439b0ac527b09e0d93f6c4a550123cab4d3f409",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CountablyCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "class",
+  "line": 64,
+  "labels": [
+   "def:countably-compact"
+  ],
+  "sha256": "1df3e2acb308b06cd241e128102738ab350c7485c6b96d4d1741ec6d8799fdb5",
   "group": 2,
   "review": "Mathlib"
  },
@@ -9260,6 +9351,19 @@
    "prop:continuity-at-point"
   ],
   "sha256": "4c2f9b2990f82777e223f6c1b5fc4e95edabd1b6c0370fc10b37206612a8d159",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.Tendsto.isCompact_insert_range",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 641,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "812950e843055237d4528388564978d3ca64b7408e52e6652c30cfd8639efdbb",
   "group": 2,
   "review": "Mathlib"
  },
@@ -17006,6 +17110,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.Surjective.compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "lemma",
+  "line": 973,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "71da9c2efdfbda0b99f6ecdc5e19e07f992d4d24987b6b348d17793c69cc8e95",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.bijOn_fixedPoints_comp",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
@@ -18046,6 +18163,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Homeomorph.isProperMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 264,
+  "labels": [
+   "prop:proper-map-examples"
+  ],
+  "sha256": "fc24089c500a011a5a8e60c4fc1b5a90db0745ca0e0c296aaf0ac0f903ce6a88",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Homeomorph.isQuotientMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homeomorph/Defs.lean",
@@ -18894,6 +19024,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClosed.exists_closed_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:minimal-closed-sets"
+  ],
+  "sha256": "7db8b336376260aca5e37212b9886e885c4bc8858ce97d6065c8a4f9303c803f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.exists_minimal_nonempty_closed_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 1218,
+  "labels": [
+   "prop:minimal-closed-sets"
+  ],
+  "sha256": "418ea64a9e31ec33648d09b33cfa334b978185021d66778cd844031c1a3077f5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosed.exists_nat_bool_injection_of_not_countable",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Perfect.lean",
@@ -18960,6 +19116,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClosed.isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 861,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "d91d5963c799194cee01f1f7199db77b95f5a6bd1c38df7c1e84316f174d394b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.isCountablyCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:countably-compact-sets"
+  ],
+  "sha256": "4e4358a57ef5172e1417249eef7689064ea32966bba43b36872c0e60dcec9a4e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosed.isGδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/GDelta.lean",
@@ -19008,6 +19190,19 @@
    "prop:nowhere-dense"
   ],
   "sha256": "f0bb5d0bf1f812ad3796ffc9d2ddfee0217c5bfbd73d9ea6062aa4a3dae00181",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.isProperMap_subtypeVal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 278,
+  "labels": [
+   "prop:proper-map-examples"
+  ],
+  "sha256": "59800677b7fddf708dbe1f71e63e71f1d06076b47b41d4ed1247ec8d55304328",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19494,6 +19689,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Filter.lean",
+  "kind": "def",
+  "line": 294,
+  "labels": [
+   "def:compact-space"
+  ],
+  "sha256": "e543c17415b5481eddb980a5ae95d3a5e5f834ce1a6ad843ba9f27ce46a32d9f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.binary_compact_cover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 1059,
+  "labels": [
+   "prop:compact-decomposition"
+  ],
+  "sha256": "5b49d2cb4bd70af72e799da8f02b23f6f1200b93e77f3d348a1e756c435e36f0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 1035,
+  "labels": [
+   "prop:compact-sets-r1"
+  ],
+  "sha256": "c757bac226c78e66dd5bb624900ebc2508d6c9ee09da049a1d8978e40f4be56c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.closure_eq_biUnion_closure_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 1022,
+  "labels": [
+   "prop:compact-sets-r1"
+  ],
+  "sha256": "56a813ad0c920f3d479f253f7f69b0112ba42cd48d1dd43e3949c643ebb1446b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.closure_eq_biUnion_inseparable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 1017,
+  "labels": [
+   "prop:compact-sets-r1"
+  ],
+  "sha256": "3067ac204e957dbb16f2b6d601f34c4463537387ddea5980ae1481bc8c681f5f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.closure_eq_nhdsKer",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "lemma",
+  "line": 389,
+  "labels": [
+   "prop:compact-sets-regular"
+  ],
+  "sha256": "737cd9898de9c28f3bc970c6ee0146d9298c5cf868999f02871e1d9fe58f9517",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.closure_of_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 1040,
+  "labels": [
+   "prop:compact-sets-r1"
+  ],
+  "sha256": "ce99e3aad21695d29d2657779d532252543228726594d36a2a3589988a37d053",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.closure_subset_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 1029,
+  "labels": [
+   "prop:compact-sets-r1"
+  ],
+  "sha256": "baac2d8688823551e26e44671cbfc663fe89244321d56c0fecda574e5db43baa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.diff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "970796b0a6dfde5597ccd2ca0aa187165fb5158803803db44b7f2b1fddd211de",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.elim_directed_cover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:compact-intersections"
+  ],
+  "sha256": "72b6235f4c814fb054ee0ef2682455bd567408f4533882ebcbea6b07581dda32",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.eventually_forall_of_forall_eventually",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 461,
+  "labels": [
+   "thm:tube-lemma"
+  ],
+  "sha256": "97ab92ee2fcb34a269908bd92e726955101fa90283416acd1b238305c4c8684b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsCompact.exists_finite_cover_smul",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/Minimal.lean",
@@ -19503,6 +19841,190 @@
    "prop:minimal-action"
   ],
   "sha256": "7cf799552e8499d94717219eac59df5224edea6b0c8ec1e5253861559c630dd8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.exists_isOpen_closure_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:compact-sets-regular"
+  ],
+  "sha256": "46bfc963f03cb6df733041d3daee836fc7ec30ed8a060e78d37786d2a888a644",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.exists_mapClusterPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "lemma",
+  "line": 42,
+  "labels": [
+   "prop:compact-cluster-points"
+  ],
+  "sha256": "49ccde74261b023983ee62f6bd4beb36b824d8036e4b76c6c8edeae59d6a2b03",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.exists_mapClusterPt_of_frequently",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "lemma",
+  "line": 51,
+  "labels": [
+   "prop:compact-cluster-points"
+  ],
+  "sha256": "ad9875c3a1ad5ea282fab25156202e43bffc0326d06be73959a75cfa75132b76",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.finite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 1056,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "83916d4d741e78ebaaf7bcde1ee190dae746fa7c322b46b91b45ab3123144f2a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.finite_compact_cover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 1075,
+  "labels": [
+   "prop:compact-decomposition"
+  ],
+  "sha256": "9d8aa73bcbf3f6f2c0047b8effbfcf71cfb7186be247c1cc5e0b96fc9e7bc93f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:compact-sets",
+   "thm:tychonoff"
+  ],
+  "sha256": "87f66a9a74028b69c602a72337390feb9781a9052510d763594a6210e46e1f6e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.image_of_continuousOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "091904e1ad18f063b464ca19fe486686ccd5e418d3ed82e528ca7c9417d7b926",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.inter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 634,
+  "labels": [
+   "thm:compact-sets-hausdorff"
+  ],
+  "sha256": "f4d93f2567a66df6ae5db901d8a41f7399781e0f41678a3918bf9dfafb0dd7ff",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.inter_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "986ff11bbf52ef3154743f4670d507ea6a1a8a8e48eb278e2119c52224f5642a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 599,
+  "labels": [
+   "thm:compact-sets-hausdorff"
+  ],
+  "sha256": "1f030265bd339f7326c15f4620779f325e03c81bed3f0a2da1f3c990a5558863",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.isCountablyCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:countably-compact-sets",
+   "thm:compact-countably-compact"
+  ],
+  "sha256": "6870f80aaea714d38e4a4af7995fdaa1f9f313685fb019496c028be83dc89a05",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.isLindelof",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Lindelof.lean",
+  "kind": "theorem",
+  "line": 520,
+  "labels": [
+   "thm:compact-countably-compact"
+  ],
+  "sha256": "bccc3d40f6dbd67a119cd495699b09eb898514c8d1998dbec0c84da7acf6dab4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.isSeqCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 288,
+  "labels": [
+   "thm:sequentially-countably-compact"
+  ],
+  "sha256": "ca0009be59a2f8f404d2ace1c4dd6d794e6e6ed80c1ec1c9798cfd849dc8e695",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.lift'_closure_nhdsSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:compact-sets-regular"
+  ],
+  "sha256": "696cf69428b1f93381f81309d2998073d7206bc2bfa97c1b92f6db12577d8c90",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19520,6 +20042,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCompact.mem_closure_iff_exists_inseparable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 1007,
+  "labels": [
+   "prop:compact-sets-r1"
+  ],
+  "sha256": "338f93bbe67c4a5503793e571be987a9747378380885aebe59a4215e508f6c64",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsCompact.mul",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Monoid.lean",
@@ -19529,6 +20064,162 @@
    "prop:compact-sets-in-groups"
   ],
   "sha256": "47ab17a3857d18fc4a77a0641d8f59c5da2a6313e2f922ec320d8be7f9259318",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.nhdsKer_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/NhdsKer.lean",
+  "kind": "theorem",
+  "line": 27,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "2a113a379fed9b4ff3b9601d2ca8187dfbccd2f0b4fd150b57a3f6bac32a7e3a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.nhdsSet_inter_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "thm:compact-sets-hausdorff"
+  ],
+  "sha256": "5e632dcfab3c9b96bafc8646f3fe0b9f1076189b03e313c68ad6be4bae921a38",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.nhdsSet_prod_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 707,
+  "labels": [
+   "thm:tube-lemma"
+  ],
+  "sha256": "24a47ae8465f5f3a5778b13f572107677b7af16dedb39b213caa3f1dde475a8a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.nonempty_iInter_of_directed_nonempty_isCompact_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "prop:compact-intersections"
+  ],
+  "sha256": "62596987a410af67f668d5ab8be04166dc53407d5a87bd53b169a65176bfd091",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.nonempty_iInter_of_sequence_nonempty_isCompact_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 339,
+  "labels": [
+   "prop:compact-intersections"
+  ],
+  "sha256": "adf5f60f76d0ea297ebec4f6976fb5378f8f30b91a1fe151551b02e7dd032033",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.of_isClosed_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "a315f266859c5f63e78bea0f56ed76f71bdeb60a730ab8d4c4af4c87622f1244",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.preimage_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 605,
+  "labels": [
+   "thm:compact-to-hausdorff"
+  ],
+  "sha256": "47a8ff00a918e30038653a682beb8d946918fedd8f23673bec82045e8849106d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 1073,
+  "labels": [
+   "prop:compact-sets-in-products"
+  ],
+  "sha256": "016290f2d00a665399c2c99084e35405a54bf382dd987ad98c0db50ed3765317",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.separation_of_notMem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "lemma",
+  "line": 215,
+  "labels": [
+   "thm:compact-sets-hausdorff"
+  ],
+  "sha256": "d42545e4fe7f873f1cba20f1cd901761317f6723d9a7ae4e2cc54ba049bc94e2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.sigma_exists_finite_sigma_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "lemma",
+  "line": 1120,
+  "labels": [
+   "prop:compact-sums"
+  ],
+  "sha256": "0bd45a95d7d807dc5e3116ec3b36d3b372fbffcedfbae075889c948163d72d32",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.tendsto_nhdsSet_of_mapClusterPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "lemma",
+  "line": 172,
+  "labels": [
+   "prop:compact-cluster-points"
+  ],
+  "sha256": "44fa2838e5ec86f209ced96cbe30c7f355d1203882efbd223ca07980b3c54814",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.tendsto_nhds_of_unique_mapClusterPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "lemma",
+  "line": 180,
+  "labels": [
+   "prop:compact-cluster-points"
+  ],
+  "sha256": "a9935744b383a105a70c24e82317577739bf73aca2cf5005721d5f335bea1ba9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19634,6 +20325,71 @@
    "def:lattice"
   ],
   "sha256": "36ffc98b5ab68bfee796c279e6b2135bda818706e94acbeed8c0443520a356af",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCountablyCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:countably-compact"
+  ],
+  "sha256": "063218eed46856182c35b4aeaf56a5e9dfe0bb03cbb1a6109de99cc18e793e7a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCountablyCompact.exists_accPt_of_infinite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "thm:countably-compact-criteria"
+  ],
+  "sha256": "a583c82bc78413b37991bc0e664faf39485292ada4911e1ea944cde980cf5ad4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCountablyCompact.image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:countably-compact-sets"
+  ],
+  "sha256": "8285066d46312a692d5df1031e30f83ae8a3b4b4c52660c50ba6a2fffb7de6e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCountablyCompact.isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 364,
+  "labels": [
+   "thm:compact-countably-compact"
+  ],
+  "sha256": "b66a31aab539d54398d8f5ed3e5cd0b0564d8bc5ebfcf0980e92a2d556fca22e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCountablyCompact.of_isClosed_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:countably-compact-sets"
+  ],
+  "sha256": "528811fad6a70d4c7403ce4a314b71bb44463465d9269de5de6351911bb18b18",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19817,6 +20573,19 @@
    "cor:extension-dense-inducing"
   ],
   "sha256": "8386b13d82f764b1582fc4bff171d554514bc48fe3f852163aacf49501f5cb75",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseInducing.interior_compact_eq_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DenseEmbedding.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:dense-compact-interior"
+  ],
+  "sha256": "53193868011269f09e61835baa04ea85936ba42439b4b318f5785baceabaff8c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20299,6 +21068,19 @@
    "prop:lindelof-sets"
   ],
   "sha256": "0ae7c829c0c61b6ce75a9dd1211fdf721eeb94aa572778520f30559049e3190f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLindelof.isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 344,
+  "labels": [
+   "thm:compact-countably-compact"
+  ],
+  "sha256": "2cc9f05a7eb7664fc8b01a9dabc0cbf3d5936d2ea6218d8d38fc79aa694178f7",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21585,9 +22367,89 @@
   "kind": "structure",
   "line": 77,
   "labels": [
-   "def:proper-action"
+   "def:proper-action",
+   "def:proper-map",
+   "thm:proper-map-criteria"
   ],
   "sha256": "6fc7dc2d9fa1451dd7ba69212cc34ac2d8e23bb3de8f2f0912d2636456da77f5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsProperMap.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 125,
+  "labels": [
+   "prop:proper-map-composition"
+  ],
+  "sha256": "6f100f717698777ef2b214542262dc473df89856dacaccfd66c903437039ba81",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsProperMap.isClosed_range",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 286,
+  "labels": [
+   "prop:proper-map-examples"
+  ],
+  "sha256": "f62aff842e82e8be0f86491c23d43051b8da589b124a3cda6207ca2c4741a261",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsProperMap.isCompact_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 210,
+  "labels": [
+   "prop:proper-map-compact"
+  ],
+  "sha256": "ff37461223e8b6abc2f229ce9c276e6044c37e84f76db37ec62428f6f457dfbe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsProperMap.pi_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 186,
+  "labels": [
+   "prop:proper-map-products"
+  ],
+  "sha256": "4511287f46da10fd29585c5cb7af07ba85c6181eeda082098df8571cee81bee3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsProperMap.prodMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 162,
+  "labels": [
+   "prop:proper-map-products"
+  ],
+  "sha256": "7ddec47029545afba752e506d829f17da3460bcdea7fa727b24226fdac8fb6cb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsProperMap.restrict",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 282,
+  "labels": [
+   "prop:proper-map-examples"
+  ],
+  "sha256": "32e82b634476c3da2ecc9b011f1273dfdd5242bb4f8d2f94da9dc65f967e672a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -21598,7 +22460,8 @@
   "kind": "theorem",
   "line": 345,
   "labels": [
-   "def:proper-action"
+   "def:proper-action",
+   "def:proper-map"
   ],
   "sha256": "4a5d65151b5a294da33a8d1a1c19a651bf7faacfd835b97f19d3bad5770546cc",
   "group": 2,
@@ -22083,6 +22946,58 @@
    "prop:sequential-closure"
   ],
   "sha256": "9142efc18f224ba852aa3e05dd05d6efa281590c2273e35e0365e5843c4072a5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSeqCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Sequences.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "def:sequentially-compact"
+  ],
+  "sha256": "dea772189b48eec28a0f2724cbc33378fcef3c616638b53980a77bf832406717",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSeqCompact.image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "prop:sequentially-compact-sets"
+  ],
+  "sha256": "935b8186c18120bb0fd8418320225783d42c7b632a1a23aaf0f9f8353fc4753e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSeqCompact.isCountablyCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "thm:sequentially-countably-compact"
+  ],
+  "sha256": "7de12f4ba47a0b4ef84a7ac5ac7ecdd7ad5b29624d39ca1fc922288682f371e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsSeqCompact.subseq_of_frequently_in",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sequences.lean",
+  "kind": "theorem",
+  "line": 270,
+  "labels": [
+   "prop:sequentially-compact-sets"
+  ],
+  "sha256": "cc1bf74fd9d9914194c724a372d46bd099944f66b4e924669e1e59c92876ab23",
   "group": 2,
   "review": "Mathlib"
  },
@@ -23000,6 +23915,19 @@
    "def:lindelof"
   ],
   "sha256": "b79c99cdf28c47b3c456c12a019557fb425ca56cdaabe4574110135a4dcb4fcb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LindelofSpace.compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 356,
+  "labels": [
+   "thm:compact-countably-compact"
+  ],
+  "sha256": "08e934f5f6ca25d24151a62992e1a02d66be7c29b08c5ad78ff505dd90cb5472",
   "group": 2,
   "review": "Mathlib"
  },
@@ -26206,6 +27134,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "NoncompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Filter.lean",
+  "kind": "class",
+  "line": 307,
+  "labels": [
+   "def:compact-space"
+  ],
+  "sha256": "0b080319340ae857de6f87e7bcfdfb40881b273a84a803bcad50bd50818e927d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "NormalSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -26228,6 +27169,19 @@
    "cor:normal-completely-regular"
   ],
   "sha256": "863d60223fecd33a7500434b3f76b82b71c2918406741c993a8b6deafc1f50e0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormalSpace.of_compactSpace_r1Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "instance",
+  "line": 606,
+  "labels": [
+   "thm:compact-normal"
+  ],
+  "sha256": "ddf2053fe0bda9e265411472b11cc2d60fc04dc08500b8bc303b56fe5cad7bf3",
   "group": 2,
   "review": "Mathlib"
  },
@@ -33749,6 +34703,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Pi.compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "instance",
+  "line": 1177,
+  "labels": [
+   "thm:tychonoff"
+  ],
+  "sha256": "ecbe819f1f6dc96c512544e53940b82647aa8de11f44034f933e694244cf8ef6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.exists_compact_superset_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "lemma",
+  "line": 1189,
+  "labels": [
+   "prop:compact-sets-in-products"
+  ],
+  "sha256": "48189ccb989f8807b959148d591203f5b3ef94bbae8937ffd84454aa23c686fc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Pi.instHeytingAlgebra",
   "source": "mathlib",
   "file": "Mathlib/Order/Heyting/Basic.lean",
@@ -33784,6 +34764,19 @@
    "prop:tietze-extension-property"
   ],
   "sha256": "ffbaefd4712281253c8bc390c7c8ff020d5a2b33832dbae044cc939d63454123",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.isCompact_iff_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "lemma",
+  "line": 1183,
+  "labels": [
+   "prop:compact-sets-in-products"
+  ],
+  "sha256": "45fc84c2e7a1a37878750487b10dc0f4ee19f36eec6120e7cbbeebc78cf2f530",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35710,6 +36703,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Prod.noncompactSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 1144,
+  "labels": [
+   "prop:compact-sets-in-products"
+  ],
+  "sha256": "d55312811f793cdcc8a4eae0d2c7027517e23f313a4e9d2cb5ecf4218f6f00ea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Prod.t2Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -35797,6 +36803,19 @@
    "prop:properly-discontinuous-stabilisers"
   ],
   "sha256": "3a8770d6accffc6c5e178e5a034ce210a8ac54a506a893ab405ce1f82e25a271",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quotient.compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "instance",
+  "line": 1215,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "0aa014ad5c9e7840df2553bf90ab0656615635c285cfeb54ced7b3d5680006a4",
   "group": 2,
   "review": "Mathlib"
  },
@@ -36907,6 +37926,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SeparatedNhds.of_isCompact_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "lemma",
+  "line": 294,
+  "labels": [
+   "prop:compact-sets-regular"
+  ],
+  "sha256": "4e21f97a8e4e107a75ab364686d463152fab3afbe37b97ef938d12e17055197e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparatedNhds.of_isCompact_isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 556,
+  "labels": [
+   "thm:compact-sets-hausdorff"
+  ],
+  "sha256": "33caa2edad49a8e2fdcbc6eb6f301b00db6091d0bc4e8b8ba3a47317679f43c1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparatedNhds.of_isCompact_isCompact_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 1051,
+  "labels": [
+   "prop:compact-sets-r1"
+  ],
+  "sha256": "c930a9ed8d8413e6cc1732cdab0df92ad7a649315329613073c1958e43230cd9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SeparatedNhds.preimage",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
@@ -37176,6 +38234,19 @@
    "prop:hausdorff-quotients"
   ],
   "sha256": "e36ddc9e093291722421e864623937b5076052f3d6934d90babc0010664aef80",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeqCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Sequences.lean",
+  "kind": "class",
+  "line": 79,
+  "labels": [
+   "def:sequentially-compact"
+  ],
+  "sha256": "4960e4845e10280615d22abe38fcabe8b7754722a280673fdcc6f32bc35b1d30",
   "group": 2,
   "review": "Mathlib"
  },
@@ -37768,6 +38839,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.Finite.isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "eee33f7fbf53dfcc87479d703db6e8dcc91b85c06d49845cf055297d886ba19d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Finite.isCompact_biUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 479,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "d0e6c8bf66ea7acf6c0903cf7555fb32bfc48754b8970a29c37f9704630efb60",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Finite.isCountablyCompact_biUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "prop:countably-compact-sets"
+  ],
+  "sha256": "5c69ab920d530a7e4b50fc6fb5133874f1e32e3ad3bd6f61b247a1adb6211e02",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.Finite.isGδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/GDelta.lean",
@@ -37829,6 +38939,58 @@
    "prop:hausdorff-finite-sets"
   ],
   "sha256": "189bf4aca40ae27282000cd362387823b33b15f95fec686210fcf244069d9ca5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Infinite.exists_accPt_cofinite_inf_principal_of_subset_isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "lemma",
+  "line": 914,
+  "labels": [
+   "prop:compact-cluster-points"
+  ],
+  "sha256": "287b8c1ee2367b14c0e2a9e1facda1e03ba113dbd6b96d9a2d6a3188eea826ee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Infinite.exists_accPt_of_subset_isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "lemma",
+  "line": 921,
+  "labels": [
+   "prop:compact-cluster-points"
+  ],
+  "sha256": "73ed5014eaf30905b18294ba56c0c9ae83995c6af0b57165fba7d578de135e84",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.InjOn.exists_isOpen_superset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "prop:injective-near-compact"
+  ],
+  "sha256": "7310aa0492b89506fda2659d353a624d1e6c9ddfed5f4c61ffb829648adb9414",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.InjOn.exists_mem_nhdsSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "prop:injective-near-compact"
+  ],
+  "sha256": "475d632eeef53cea0f077e26e8266edf8d0ed4c357ac99fee325d742c6ef1656",
   "group": 2,
   "review": "Mathlib"
  },
@@ -38142,6 +39304,19 @@
    "prop:extension-of-identities"
   ],
   "sha256": "d4aaee19955823392ce745f0e495e04be5633809205105bf61090f4593bc54ba",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.isCompact_sigma",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "lemma",
+  "line": 1114,
+  "labels": [
+   "prop:compact-sums"
+  ],
+  "sha256": "a0973ea90663f77a25ae47ce3ca0223fbad10cf5a2f06391131b0a55d9df6b9c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -40185,6 +41360,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.IsOpenCover.exists_finite_of_compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/OpenCover.lean",
+  "kind": "lemma",
+  "line": 69,
+  "labels": [
+   "def:compact-space"
+  ],
+  "sha256": "554aa247b0581296ed58b4d6cb6c148ffab906e4a2d8f4f01ae0c23365d52544",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.IsOpenCover.isClosedEmbedding_iff_restrictPreimage",
   "source": "mathlib",
   "file": "Mathlib/Topology/LocalAtTarget.lean",
@@ -41278,6 +42466,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsClosedEmbedding.compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 1068,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "eecbce4936466d0fed9f093f1cc271c58d24d115fb48a1cfc72d1c18abd02671",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsClosedEmbedding.generalLinearGroup_map",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
@@ -41330,6 +42531,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsClosedEmbedding.isCompact_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 1018,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "70d62a5ba73f64ce299daf5007c08ede8370353d84d04d4b4cfa28a6d4037d72",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsClosedEmbedding.isLindelof_preimage",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -41339,6 +42553,19 @@
    "prop:lindelof-sets"
   ],
   "sha256": "8e7c27fcfbd9e2844f1d27385dad1893fc56c3f6c2bd239d5b851554ee913b50",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsClosedEmbedding.isProperMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 274,
+  "labels": [
+   "prop:proper-map-examples"
+  ],
+  "sha256": "0fbadd23b407628efee35a045d560416b92569a91363e59b10aa8fc46fa67a46",
   "group": 2,
   "review": "Mathlib"
  },
@@ -41930,6 +43157,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsInducing.isCompact_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 990,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "7947a783c052ad9f9c683d7126773519fafe18e2deb5a6d7974bb1558f54b8ad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.isCompact_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 1003,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "feed8314b8ac889164c873cbebfbe5150fd5a83b4eaf1cbda5652367a428dc28",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.isCountablyCompact_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:countably-compact-sets"
+  ],
+  "sha256": "d004cfc5ecaa46c1d90b35018c057f831f9b8b6a408041ba6f6597b487132491",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsInducing.isEmbedding",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -41978,6 +43244,19 @@
    "prop:nowhere-dense"
   ],
   "sha256": "5de35b718efcc4d92d1024873cb163f31834194adfc9f0f9ce00b2c7fca32dec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.isSeqCompact_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 261,
+  "labels": [
+   "prop:sequentially-compact-sets"
+  ],
+  "sha256": "42aec356b7276b620898da7b4e4d0b23fbee59a2edc81ce2ba024b2b3f3a31b5",
   "group": 2,
   "review": "Mathlib"
  },
@@ -42368,6 +43647,19 @@
    "prop:quotient-criteria"
   ],
   "sha256": "188e00c36128dbe38ec6b2ba77d61e577e643568cc143531b0b5a129652cad4d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsQuotientMap.of_surjective_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 689,
+  "labels": [
+   "thm:compact-to-hausdorff"
+  ],
+  "sha256": "ab6fd31d6f7a09844b848f3043fe89f0b757ae28ee8752f59f3a8542c2f60798",
   "group": 2,
   "review": "Mathlib"
  },
@@ -46837,6 +48129,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "compactSpace_generateFrom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 833,
+  "labels": [
+   "thm:alexander-subbase"
+  ],
+  "sha256": "00d090709f69867ca24d3c758148c7e73e0fbd8e844c691a38374fee80b96e3c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compactSpace_of_finite_subfamily_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 811,
+  "labels": [
+   "thm:compact-criteria"
+  ],
+  "sha256": "0a2beaae6c89210c367f9fa7906f1ddb6535c824bba58fdc66012ea7b711fecd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "compact_covered_by_mul_left_translates",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -47450,6 +48768,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "continuous_iff_isClosed_graph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "theorem",
+  "line": 362,
+  "labels": [
+   "prop:closed-graph"
+  ],
+  "sha256": "e0e1ef3bddcfb331111dffaf84ba43f294893645420ddbbf93aa3e4aece3910d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "continuous_iff_le_induced",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -47589,6 +48920,19 @@
    "prop:continuity-comparison"
   ],
   "sha256": "5c111e5bd8ba3c612542eb0a382d7f2c7dd787139b07ccf6aa6e1289dfcb7139",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuous_of_isClosed_graph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "theorem",
+  "line": 354,
+  "labels": [
+   "prop:closed-graph"
+  ],
+  "sha256": "1a67cd43bc48095b4ea6a0a3949b4368d23df7417214705647d183adabe24aa3",
   "group": 2,
   "review": "Mathlib"
  },
@@ -48140,6 +49484,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "eq_finite_iUnion_of_isTopologicalBasis_of_isCompact_open",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Bases.lean",
+  "kind": "lemma",
+  "line": 25,
+  "labels": [
+   "prop:compact-bases"
+  ],
+  "sha256": "1d3f782de6cfc2c81b5150f5a0a78bdf13439e3ce67b46cd7492f88ac031dc26",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "eq_of_tendsto_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -48257,6 +49614,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_clusterPt_of_compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 798,
+  "labels": [
+   "thm:compact-criteria"
+  ],
+  "sha256": "e9ea1c7f53bf9ce1d1bad94c738dacc33bda311524b24f3ed8e0654c46469fa7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_continuous_zero_one_of_isClosed",
   "source": "mathlib",
   "file": "Mathlib/Topology/UrysohnsLemma.lean",
@@ -48358,6 +49728,19 @@
    "thm:shrinking-lemma"
   ],
   "sha256": "6d52ac22a62f14c309c1530e24ecfe31340e9023c802424051712c12ffd6c5f2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_isCompact_superset_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 1045,
+  "labels": [
+   "prop:compact-sets-r1"
+  ],
+  "sha256": "33c1d2885564a4b200fde483b3166b2229c55d6c0e4292dd490eb5b59358b3fd",
   "group": 2,
   "review": "Mathlib"
  },
@@ -48479,6 +49862,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_subset_nhds_of_isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 625,
+  "labels": [
+   "thm:compact-sets-hausdorff"
+  ],
+  "sha256": "34d20552e408da8379a530369683017fe9d7b951a822791afadbd38ff399134e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_subset_nhds_of_isCompact'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 532,
+  "labels": [
+   "prop:compact-intersections"
+  ],
+  "sha256": "f909914681ff2010f9ca00d687053f7914496d4a6d3be63edd1c995589611f69",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_wellFoundedLT",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Cardinal/Order.lean",
@@ -48501,6 +49910,19 @@
    "thm:extension-by-continuity"
   ],
   "sha256": "9120a13755a63e315abae83f6c936c64125204fd32d1931802020a3ead01de93",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "finite_of_compact_of_discrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 911,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "42e4f16d50bcc41d1190d8148534a836603975237015b98a19fb29bf05092af4",
   "group": 2,
   "review": "Mathlib"
  },
@@ -48592,6 +50014,19 @@
    "thm:commutative-gelfand-naimark"
   ],
   "sha256": "65c5eaf90b9a0c52cdd0925a099ca088c58e1fe37ead9a9da2e87dc362278f1a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "generalized_tube_lemma",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 748,
+  "labels": [
+   "thm:tube-lemma"
+  ],
+  "sha256": "3fdab31bf8e8562daa0a0d5f7a4ae44a95b7577a18b113a966c7b983aaac5130",
   "group": 2,
   "review": "Mathlib"
  },
@@ -48840,6 +50275,19 @@
    "def:supremum-ordinals"
   ],
   "sha256": "9f58652be8b17f013b9caa75ace77d39e3cbde4b1f636463ee66f1a288bac0c5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "image_closure_of_isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 638,
+  "labels": [
+   "thm:compact-to-hausdorff"
+  ],
+  "sha256": "7b902325dac6bd6d524e804eaf36c7836c3ce4e2d4f9ff246f8b1c7c7da17204",
   "group": 2,
   "review": "Mathlib"
  },
@@ -49367,6 +50815,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isClosedMap_snd_of_compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "theorem",
+  "line": 337,
+  "labels": [
+   "thm:closed-projection"
+  ],
+  "sha256": "b95e0c165292fe961e3af315323a1be8262948264f6f4c0ba805e9b1d92e405e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClosed_cantorSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -49746,6 +51207,192 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isCompact_generateFrom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 556,
+  "labels": [
+   "prop:compact-bases",
+   "thm:alexander-subbase"
+  ],
+  "sha256": "13b6e21607d97b0c4b685c2cb37dde7b3c4346f20d9cd326a73d8f1bbf440ba9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_iff_compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 1053,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "686ef4dd88bba3c2309383ac5b9eda1ebd5079e71167666087885a5d6a8d77a9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_iff_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 518,
+  "labels": [
+   "prop:compact-sets"
+  ],
+  "sha256": "9fec689783c5efe8999f998a973aa03def1ba2615344eedddee5956ba5a413bc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_iff_finite_subcover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 387,
+  "labels": [
+   "def:compact-space",
+   "thm:compact-criteria"
+  ],
+  "sha256": "51318bb5e2f3653059839396ea7a3c4bc1d7950e0cc7f5ae150f0fc58110601c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_iff_finite_subfamily_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 394,
+  "labels": [
+   "thm:compact-criteria"
+  ],
+  "sha256": "3102eaec8c5fd917ad7f0d7cdcea837e2357dd1a24d3fa3c3a6b60fd7dd23090",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_iff_ultrafilter_le_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "thm:compact-criteria"
+  ],
+  "sha256": "8da6331dd8d0f9a854a22ed861d2f3ad73eebcef89c526ae2f1e1d9d8831b464",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_open_iff_eq_finite_iUnion_of_isTopologicalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Bases.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "prop:compact-bases"
+  ],
+  "sha256": "ed50f1283614c83b21abc314169f3e5648828a9a2d902b8500fa00eb1e14dba3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_pi_infinite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 1163,
+  "labels": [
+   "thm:tychonoff"
+  ],
+  "sha256": "f2916dff44d40fe94777a5c098d23885616ad7334f420aba1dde9b0a573236ed",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCompact_univ_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 1174,
+  "labels": [
+   "thm:tychonoff"
+  ],
+  "sha256": "8fc3fdffe3ad462606a8bd9d4d80588348cd43f87432b6fc1a1b4c07aa3d74ca",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCountablyCompact_iff_countable_open_cover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "def:countably-compact",
+   "thm:countably-compact-criteria"
+  ],
+  "sha256": "b79bf914dbdd63ce9bf479760c638795ef9fa9653e2a02edbd761eca15cab0dc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCountablyCompact_iff_countablyCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "prop:countably-compact-sets"
+  ],
+  "sha256": "742cb21b57dc01c10837b128798c7aa71a7de4bd64568a677becf92e460ae0a1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCountablyCompact_iff_infinite_subset_has_accPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 324,
+  "labels": [
+   "thm:countably-compact-criteria"
+  ],
+  "sha256": "787ca1a146a80d2bd4daa2a4f02ae2838e1dd77f4ac51880e02f335c90e3e535",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCountablyCompact_iff_isSeqCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 304,
+  "labels": [
+   "thm:compact-countably-compact",
+   "thm:sequentially-countably-compact"
+  ],
+  "sha256": "d103db5452b5f2f6d83fd91940be3d234049f9340b6fc3f3836fc9bdd5550c5a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isCountablyCompact_iff_seq_clusterPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "thm:countably-compact-criteria"
+  ],
+  "sha256": "858a4e8a187d2b972558b5f0d8bfd0918cc5b505f19b2b2c7cab501e77b18485",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isEmbedding_graph",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions/SumProd.lean",
@@ -49807,6 +51454,19 @@
    "def:gdelta"
   ],
   "sha256": "7ba16b07bb64c9d68e060606b8a14db328a452944051948d731559b66feefd0d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isHomeomorph_iff_continuous_bijective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Homeomorph/Lemmas.lean",
+  "kind": "lemma",
+  "line": 543,
+  "labels": [
+   "thm:compact-to-hausdorff"
+  ],
+  "sha256": "be97de65df1971a36d90cd2de7c2afe0f40ad9e042fbd3d42eacaa14b5fd370f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -50463,15 +52123,136 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isProperMap_const_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "theorem",
+  "line": 306,
+  "labels": [
+   "prop:proper-map-examples",
+   "thm:closed-projection"
+  ],
+  "sha256": "5ad858cd31b7240a46c489bf81bf61e4ccebf2e95f37eaeb1e2fd51d2875cb2b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isProperMap_iff_isClosedMap_and_compact_fibers",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "thm:proper-map-criteria"
+  ],
+  "sha256": "1a193ca8918df419e165b9f56701ebb0850aeb65b362b0d3acca226622c4fca0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isProperMap_iff_isClosedMap_of_inj",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 252,
+  "labels": [
+   "prop:proper-map-examples"
+  ],
+  "sha256": "76bb037b6dc055436428817b34846a965e0ef114932e62b0dfb945c9f8c0c42a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isProperMap_iff_ultrafilter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 97,
+  "labels": [
+   "thm:proper-map-criteria"
+  ],
+  "sha256": "717861eece21791f288860ee34328486b800cadf989d8648186b67a3f2ce5c48",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isProperMap_iff_ultrafilter_of_t2",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 112,
+  "labels": [
+   "thm:proper-map-criteria"
+  ],
+  "sha256": "e405418345dc97aacb97656dd2a5ae506b42073779b6593c0f611fbd1136f442",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isProperMap_iff_universally_closed",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Proper/UniversallyClosed.lean",
   "kind": "theorem",
   "line": 98,
   "labels": [
-   "def:proper-action"
+   "def:proper-action",
+   "def:proper-map",
+   "thm:closed-projection",
+   "thm:proper-map-criteria"
   ],
   "sha256": "40329fd65373acd582ce72828d8dc4957c441588722aa41097c95dfe4cf0a4e1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isProperMap_of_comp_of_inj",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 145,
+  "labels": [
+   "prop:proper-map-composition"
+  ],
+  "sha256": "659eb2012a1c0cf912779031a81cde318f8843fecaed4f77644515e599a4ce39",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isProperMap_of_comp_of_surj",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 135,
+  "labels": [
+   "prop:proper-map-composition"
+  ],
+  "sha256": "b5e0d7bf9c415b75eed9d292fc460aec760574b8bb4223ccc5e56137539098e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isProperMap_of_comp_of_t2",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "lemma",
+  "line": 153,
+  "labels": [
+   "prop:proper-map-composition"
+  ],
+  "sha256": "ce6aaee787776f5d1aea73b0b0bec5c47f08c92c00db361a9679b5076cfecc79",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isProperMap_snd_of_compactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
+  "kind": "theorem",
+  "line": 327,
+  "labels": [
+   "prop:proper-map-examples"
+  ],
+  "sha256": "0053a9672b0fc3a36dc18da18e9822d3f09e5f392fe371b56ce5e5838560a61c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -50602,6 +52383,19 @@
    "prop:sequential-spaces"
   ],
   "sha256": "38440b2b7625ba1dea62da1bdf5e6c8f874f8763ef03d6ce3afe76df39077a75",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isSeqCompact_iff_seqCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "prop:sequentially-compact-sets"
+  ],
+  "sha256": "6b3ec3287113c3337f176e148eb63807881ec1557e3460361225a51eb01fd4c0",
   "group": 2,
   "review": "Mathlib"
  },

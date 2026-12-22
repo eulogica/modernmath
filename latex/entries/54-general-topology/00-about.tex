@@ -6,7 +6,8 @@ and cluster points of filters, the comparison of topologies, subspaces, products
 gluing, continuous maps, homeomorphisms and open and closed maps, strict maps, local
 homeomorphisms, separated maps, extension by continuity, bases, the countability
 axioms and separable spaces, sequential spaces, Lindelöf spaces, the separation axioms,
-Urysohn's lemma and Tietze's theorem, Baire
+Urysohn's lemma and Tietze's theorem, compact, countably compact and sequentially
+compact spaces, Tychonoff's theorem, proper maps, Baire
 category and Baire spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -33,18 +34,24 @@ relative to a set and pasting, and initial and final topologies;
 homeomorphisms, open maps and closed maps (Section~\ref{sec:open-closed-maps}),
 with open and closed embeddings; strict maps (Section~\ref{sec:strict-maps}); partial
 and local homeomorphisms (Section~\ref{sec:local-homeomorphisms}); separated and
-locally injective maps (Section~\ref{sec:separated-maps}); and dense embeddings and
-extension by continuity (Section~\ref{sec:dense-embeddings}). \emph{54Dxx Fairly general properties of
+locally injective maps (Section~\ref{sec:separated-maps}); dense embeddings and
+extension by continuity (Section~\ref{sec:dense-embeddings}); and proper maps
+(Section~\ref{sec:proper-maps}). \emph{54Dxx Fairly general properties of
 topological spaces} treats bases, first and second countable spaces and separable
 spaces (Section~\ref{sec:bases-countability}); sequential and Fréchet--Urysohn spaces
 (Section~\ref{sec:sequential-spaces}), with subsequences converging to cluster points;
-Lindelöf spaces (Section~\ref{sec:lindelof-spaces}), with Lindelöf's theorem; and the
+Lindelöf spaces (Section~\ref{sec:lindelof-spaces}), with Lindelöf's theorem; the
 separation axioms: inseparable points, $T_0$ and $T_1$ spaces and the separation
 quotient (Section~\ref{sec:t0-t1-spaces}), Hausdorff spaces
 (Section~\ref{sec:hausdorff-spaces}), regular and completely regular spaces
 (Section~\ref{sec:regular-spaces}), normal, completely normal and perfectly normal
 spaces (Section~\ref{sec:normal-spaces}), and Urysohn's lemma, Tietze's extension
-theorem and the shrinking lemma (Section~\ref{sec:urysohn-tietze}).
+theorem and the shrinking lemma (Section~\ref{sec:urysohn-tietze}); and compactness:
+compact spaces and Alexander's subbase theorem (Section~\ref{sec:compact-spaces}),
+products of compact spaces, with Tychonoff's theorem
+(Section~\ref{sec:products-of-compact-spaces}), compact sets in Hausdorff and regular
+spaces (Section~\ref{sec:compact-hausdorff-spaces}), and countably compact and
+sequentially compact spaces (Section~\ref{sec:countably-compact-spaces}).
 \emph{54Exx Topological spaces with richer structures} treats Baire category (Section~\ref{sec:baire-category}): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; spaces of sequences and trees (Section~\ref{sec:sequence-spaces}): the
@@ -80,6 +87,10 @@ Chapter~4 of \cite{Kelley1975} and Section~1.5 of \cite{Engelking1989}.
 Sections~\ref{sec:strict-maps}, \ref{sec:dense-embeddings} and~\ref{sec:gluing} follow
 Chapter~I of \cite{Bourbaki1989}, and Section~\ref{sec:separated-maps} begins as the
 section on separated maps of \cite{StacksProject}.
+Sections~\ref{sec:compact-spaces}, \ref{sec:products-of-compact-spaces},
+\ref{sec:compact-hausdorff-spaces} and~\ref{sec:proper-maps} follow Chapter~I of
+\cite{Bourbaki1989}, with Chapter~5 of \cite{Kelley1975} and Chapter~3 of
+\cite{Engelking1989}, which Section~\ref{sec:countably-compact-spaces} follows.
 Sections~\ref{sec:baire-category}, \ref{sec:sequence-spaces}, \ref{sec:polish-spaces}
 and~\ref{sec:perfect-sets} set up the spaces and the
 notions of size of descriptive set theory, in the
@@ -100,7 +111,8 @@ with the topology inherited from their targets.
 
 \paragraph{Conventions.} Filters are as in Definition~\ref{def:ultrafilter} and may be
 improper, and of two topologies on one set the finer has more open sets.
-Regular, completely regular and normal spaces need not be $T_1$ spaces.
+Regular, completely regular and normal spaces need not be $T_1$ spaces, and compact,
+countably compact and sequentially compact spaces need not be Hausdorff spaces.
 $\mathbb{N}=\{0,1,2,\dots\}$, and the Baire space
 $\mathbb{N}^{\mathbb{N}}$ carries the product of the discrete topologies. A
 Polish space is a separable, completely metrizable topological space.
