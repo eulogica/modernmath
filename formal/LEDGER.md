@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 22 | 22 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 4543 | 81 | 0 | 4624 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 4635 | 81 | 0 | 4716 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -547,6 +547,7 @@ group.
 | `Continuous.homeoOfEquivCompactToT2` | Mathlib | def | `Mathlib/Topology/Homeomorph/Lemmas.lean`, line 479 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `Continuous.homeoOfEquivCompactToT2.t1_counterexample` | Mathlib | theorem | `Mathlib/Topology/Compactification/OnePoint/Basic.lean`, line 647 | `ex:one-point-cofinite` | Mathlib |  |
 | `Continuous.image_connectedComponent_subset` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 608 | `prop:connected-components` | Mathlib |  |
+| `Continuous.image_pathComponent_subset` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 314 | `prop:path-components` | Mathlib |  |
 | `Continuous.isClosedEmbedding` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 684 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `Continuous.isClosedMap` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 680 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `Continuous.isClosed_graph` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 507 | `prop:coincidence-set` | Mathlib |  |
@@ -638,6 +639,7 @@ group.
 | `DFA.evalFrom_split` | Mathlib | theorem | `Mathlib/Computability/DFA.lean`, line 128 | `prop:automaton-runs` | Mathlib |  |
 | `DFA.pumping_lemma` | Mathlib | theorem | `Mathlib/Computability/DFA.lean`, line 165 | `lem:pumping` | Mathlib |  |
 | `DFA.toNFA_correct` | Mathlib | theorem | `Mathlib/Computability/NFA.lean`, line 347 | `thm:subset-construction` | Mathlib |  |
+| `DeltaGeneratedSpace` | Mathlib | abbrev | `Mathlib/Topology/Compactness/DeltaGeneratedSpace.lean`, line 44 | `def:delta-generated-space` | Mathlib |  |
 | `Dense` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 149 | `def:dense` | Mathlib |  |
 | `Dense.continuous_extend` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 263 | `thm:extension-by-continuity` | Mathlib |  |
 | `Dense.exists_countable_dense_subset` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 672 | `prop:separable-sets` | Mathlib |  |
@@ -706,6 +708,19 @@ group.
 | `DirectLimit.mk_eq_of_forall_lift_mk_eq` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/DirectLimit.lean`, line 88 | `prop:direct-limit-cardinality` | Mathlib |  |
 | `DirectLimit.mk_le_of_aleph0_le` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/DirectLimit.lean`, line 53 | `prop:direct-limit-cardinality` | Mathlib |  |
 | `DirectLimit.mk_le_sum` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/DirectLimit.lean`, line 48 | `prop:direct-limit-cardinality` | Mathlib |  |
+| `DiscreteQuotient` | Mathlib | structure | `Mathlib/Topology/DiscreteQuotient.lean`, line 77 | `def:discrete-quotient` | Mathlib |  |
+| `DiscreteQuotient.comap` | Mathlib | def | `Mathlib/Topology/DiscreteQuotient.lean`, line 178 | `prop:discrete-quotients` | Mathlib |  |
+| `DiscreteQuotient.eq_of_forall_proj_eq` | Mathlib | theorem | `Mathlib/Topology/DiscreteQuotient.lean`, line 329 | `thm:discrete-quotients-compact` | Mathlib |  |
+| `DiscreteQuotient.exists_of_compat` | Mathlib | theorem | `Mathlib/Topology/DiscreteQuotient.lean`, line 342 | `thm:discrete-quotients-compact` | Mathlib |  |
+| `DiscreteQuotient.isClopen_setOfPred_rel` | Mathlib | theorem | `Mathlib/Topology/DiscreteQuotient.lean`, line 143 | `prop:discrete-quotients` | Mathlib |  |
+| `DiscreteQuotient.ofIsClopen` | Mathlib | def | `Mathlib/Topology/DiscreteQuotient.lean`, line 92 | `prop:discrete-quotients` | Mathlib |  |
+| `DiscreteQuotient.ofLE` | Mathlib | def | `Mathlib/Topology/DiscreteQuotient.lean`, line 199 | `prop:discrete-quotients` | Mathlib |  |
+| `DiscreteQuotient.ofLE_comp_ofLE` | Mathlib | theorem | `Mathlib/Topology/DiscreteQuotient.lean`, line 216 | `prop:discrete-quotients` | Mathlib |  |
+| `DiscreteQuotient.ofLE_comp_proj` | Mathlib | theorem | `Mathlib/Topology/DiscreteQuotient.lean`, line 227 | `prop:discrete-quotients` | Mathlib |  |
+| `DiscreteQuotient.proj` | Mathlib | def | `Mathlib/Topology/DiscreteQuotient.lean`, line 112 | `def:discrete-quotient` | Mathlib |  |
+| `DiscreteQuotient.proj_bot_eq` | Mathlib | theorem | `Mathlib/Topology/DiscreteQuotient.lean`, line 247 | `prop:discrete-quotients` | Mathlib |  |
+| `DiscreteQuotient.proj_isLocallyConstant` | Mathlib | theorem | `Mathlib/Topology/DiscreteQuotient.lean`, line 131 | `prop:discrete-quotients` | Mathlib |  |
+| `DiscreteQuotient.proj_isQuotientMap` | Mathlib | theorem | `Mathlib/Topology/DiscreteQuotient.lean`, line 120 | `prop:discrete-quotients` | Mathlib |  |
 | `DiscreteTopology` | Mathlib | class | `Mathlib/Topology/Order.lean`, line 309 | `def:finer-topology` | Mathlib |  |
 | `DiscreteTopology.toT2Space` | Mathlib | instance | `Mathlib/Topology/Separation/Hausdorff.lean`, line 344 | `prop:hausdorff-hierarchy` | Mathlib |  |
 | `Disjoint.hasSeparatingCover_closed_gdelta_right` | Mathlib | theorem | `Mathlib/Topology/Separation/GDelta.lean`, line 69 | `prop:perfectly-normal` | Mathlib |  |
@@ -1555,6 +1570,7 @@ group.
 | `IsClopen.compl` | Mathlib | theorem | `Mathlib/Topology/Clopen.lean`, line 53 | `prop:open-closed-sets` | Mathlib |  |
 | `IsClopen.connectedComponentIn_eq` | Mathlib | lemma | `Mathlib/Topology/Connected/Clopen.lean`, line 390 | `prop:connected-components` | Mathlib |  |
 | `IsClopen.inter` | Mathlib | theorem | `Mathlib/Topology/Clopen.lean`, line 46 | `prop:open-closed-sets` | Mathlib |  |
+| `IsClopen.pathComponent` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 111 | `thm:locally-path-connected-components` | Mathlib |  |
 | `IsClopen.union` | Mathlib | theorem | `Mathlib/Topology/Clopen.lean`, line 43 | `prop:open-closed-sets` | Mathlib |  |
 | `IsClosed` | Mathlib | class | `Mathlib/Topology/Defs/Basic.lean`, line 105 | `def:topological-space` | Mathlib |  |
 | `IsClosed.exists_closed_singleton` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 170 | `prop:minimal-closed-sets` | Mathlib |  |
@@ -1756,6 +1772,23 @@ group.
 | `IsLocallyClosed.locallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 231 | `prop:locally-compact-constructions`, `prop:locally-compact-subspaces` | Mathlib |  |
 | `IsLocallyClosed.preimage` | Mathlib | lemma | `Mathlib/Topology/LocallyClosed.lean`, line 311 | `prop:locally-closed` | Mathlib |  |
 | `IsLocallyClosedAt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 258 | `def:locally-closed` | Mathlib |  |
+| `IsLocallyConstant` | Mathlib | def | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 39 | `def:locally-constant` | Mathlib |  |
+| `IsLocallyConstant.apply_eq_of_isPreconnected` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 142 | `prop:locally-constant-connected` | Mathlib |  |
+| `IsLocallyConstant.comp` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 122 | `prop:locally-constant-maps` | Mathlib |  |
+| `IsLocallyConstant.comp_continuous` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 136 | `prop:locally-constant-maps` | Mathlib |  |
+| `IsLocallyConstant.const` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 119 | `prop:locally-constant-maps` | Mathlib |  |
+| `IsLocallyConstant.continuous` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 108 | `prop:locally-constant-criteria` | Mathlib |  |
+| `IsLocallyConstant.desc` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 192 | `prop:locally-constant-maps` | Mathlib |  |
+| `IsLocallyConstant.iff_continuous` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 112 | `prop:locally-constant-criteria` | Mathlib |  |
+| `IsLocallyConstant.iff_exists_open` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 81 | `def:locally-constant` | Mathlib |  |
+| `IsLocallyConstant.iff_isOpen_fiber` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 105 | `prop:locally-constant-criteria` | Mathlib |  |
+| `IsLocallyConstant.iff_is_const` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 165 | `prop:locally-constant-connected` | Mathlib |  |
+| `IsLocallyConstant.isClopen_fiber` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 78 | `prop:locally-constant-criteria` | Mathlib |  |
+| `IsLocallyConstant.of_constant_on_connected_components` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 197 | `prop:locally-constant-connected` | Mathlib |  |
+| `IsLocallyConstant.of_discrete` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 69 | `prop:locally-constant-maps` | Mathlib |  |
+| `IsLocallyConstant.prodMk` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 127 | `prop:locally-constant-maps` | Mathlib |  |
+| `IsLocallyConstant.range_finite` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 168 | `prop:locally-constant-connected` | Mathlib |  |
+| `IsLocallyConstant.tfae` | Mathlib | theorem | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 45 | `prop:locally-constant-criteria` | Mathlib |  |
 | `IsLocallyInjective` | Mathlib | def | `Mathlib/Topology/SeparatedMap.lean`, line 123 | `def:locally-injective-map` | Mathlib |  |
 | `IsLocallyInjective.comp_left` | Mathlib | theorem | `Mathlib/Topology/SeparatedMap.lean`, line 166 | `prop:locally-injective-maps` | Mathlib |  |
 | `IsLocallyInjective.comp_right` | Mathlib | theorem | `Mathlib/Topology/SeparatedMap.lean`, line 170 | `prop:locally-injective-maps` | Mathlib |  |
@@ -1789,12 +1822,14 @@ group.
 | `IsOpen.inter` | Mathlib | theorem | `Mathlib/Topology/Defs/Basic.lean`, line 97 | `prop:open-closed-sets` | Mathlib |  |
 | `IsOpen.inter_closure` | Mathlib | theorem | `Mathlib/Topology/Neighborhoods.lean`, line 311 | `prop:closure` | Mathlib |  |
 | `IsOpen.isClopenable` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 364 | `prop:clopenable` | Mathlib |  |
+| `IsOpen.isConnected_iff_isPathConnected` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 193 | `thm:locally-path-connected-components` | Mathlib |  |
 | `IsOpen.isGδ` | Mathlib | theorem | `Mathlib/Topology/GDelta/Basic.lean`, line 69 | `prop:gdelta-operations` | Mathlib |  |
 | `IsOpen.isLocallyClosed` | Mathlib | lemma | `Mathlib/Topology/Basic.lean`, line 143 | `prop:locally-closed` | Mathlib |  |
 | `IsOpen.isOpenEmbedding_subtypeVal` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 397 | `prop:open-closed-embeddings` | Mathlib |  |
 | `IsOpen.isOpenMap_subtypeVal` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 401 | `prop:open-closed-maps` | Mathlib |  |
 | `IsOpen.locallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 239 | `prop:locally-compact-constructions` | Mathlib |  |
 | `IsOpen.locallyConnectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 149 | `prop:locally-connected-permanence` | Mathlib |  |
+| `IsOpen.locallyPathConnectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 187 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `IsOpen.mono` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 229 | `prop:finer-topology` | Mathlib |  |
 | `IsOpen.mul_left` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 98 | `prop:translations` | Mathlib |  |
 | `IsOpen.mul_right` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 124 | `prop:translations` | Mathlib |  |
@@ -1827,6 +1862,15 @@ group.
 | `IsOpenQuotientMap.weaklyLocallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 53 | `prop:locally-compact-constructions`, `prop:properly-discontinuous-quotient` | Mathlib |  |
 | `IsOpenUnits` | Mathlib | class | `Mathlib/Topology/Algebra/IsOpenUnits.lean`, line 41 | `def:gelfand-ring` | Mathlib |  |
 | `IsOpenUnits.of_isAdic` | Mathlib | lemma | `Mathlib/Topology/Algebra/IsOpenUnits.lean`, line 65 | `prop:adic-open-units` | Mathlib |  |
+| `IsPathConnected` | Mathlib | def | `Mathlib/Topology/Connected/PathConnected.lean`, line 412 | `def:path-connected-space` | Mathlib |  |
+| `IsPathConnected.exists_path_through_family` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 538 | `prop:path-connected-spaces` | Mathlib |  |
+| `IsPathConnected.image` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 446 | `prop:path-connected-spaces` | Mathlib |  |
+| `IsPathConnected.image'` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 437 | `prop:path-connected-spaces` | Mathlib |  |
+| `IsPathConnected.isConnected` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 734 | `prop:path-connected-spaces` | Mathlib |  |
+| `IsPathConnected.pi` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 706 | `prop:path-connected-spaces` | Mathlib |  |
+| `IsPathConnected.prod` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 670 | `prop:path-connected-spaces` | Mathlib |  |
+| `IsPathConnected.subset_pathComponent` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 499 | `prop:path-components` | Mathlib |  |
+| `IsPathConnected.union` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 523 | `prop:path-connected-spaces` | Mathlib |  |
 | `IsPoly` | Mathlib | inductive | `Mathlib/NumberTheory/Dioph.lean`, line 80 | `def:diophantine-set` | Mathlib |  |
 | `IsPreconnected` | Mathlib | def | `Mathlib/Topology/Connected/Basic.lean`, line 50 | `def:connected-space` | Mathlib |  |
 | `IsPreconnected.closure` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 282 | `prop:connected-closure` | Mathlib |  |
@@ -1929,6 +1973,13 @@ group.
 | `IsUniformGroup.rightUniformSpace_eq` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 731 | `prop:uniform-groups` | Mathlib |  |
 | `IsUniformGroup.uniformContinuous_iff_isOpen_ker` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 573 | `cor:uniform-homomorphisms` | Mathlib |  |
 | `IsWellOrder` | Mathlib | class | `Mathlib/Order/RelClasses.lean`, line 272 | `def:well-order` | Mathlib |  |
+| `Joined` | Mathlib | def | `Mathlib/Topology/Connected/PathConnected.lean`, line 62 | `def:path` | Mathlib |  |
+| `Joined.map` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 86 | `prop:paths` | Mathlib |  |
+| `JoinedIn` | Mathlib | def | `Mathlib/Topology/Connected/PathConnected.lean`, line 175 | `def:path` | Mathlib |  |
+| `JoinedIn.map` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 256 | `prop:paths` | Mathlib |  |
+| `JoinedIn.refl` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 225 | `prop:paths` | Mathlib |  |
+| `JoinedIn.symm` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 229 | `prop:paths` | Mathlib |  |
+| `JoinedIn.trans` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 237 | `prop:paths` | Mathlib |  |
 | `Language` | Mathlib | def | `Mathlib/Computability/Language.lean`, line 67 | `def:formal-language` | Mathlib |  |
 | `Language.IsContextFree` | Mathlib | def | `Mathlib/Computability/ContextFreeGrammar.lean`, line 251 | `def:context-free-grammar` | Mathlib |  |
 | `Language.IsRegular` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 346 | `def:regular-language` | Mathlib |  |
@@ -1998,6 +2049,11 @@ group.
 | `LocallyCompactSpace` | Mathlib | class | `Mathlib/Topology/Defs/Filter.lean`, line 327 | `def:locally-compact-group`, `def:locally-compact-space` | Mathlib |  |
 | `LocallyCompactSpace.of_hasBasis` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 84 | `def:locally-compact-space` | Mathlib |  |
 | `LocallyConnectedSpace` | Mathlib | class | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 34 | `def:locally-connected-space` | Mathlib |  |
+| `LocallyConstant` | Mathlib | structure | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 217 | `def:locally-constant` | Mathlib |  |
+| `LocallyConstant.discreteQuotient` | Mathlib | def | `Mathlib/Topology/DiscreteQuotient.lean`, line 413 | `prop:discrete-quotients` | Mathlib |  |
+| `LocallyConstant.equivClopens` | Mathlib | def | `Mathlib/Topology/LocallyConstant/Basic.lean`, line 521 | `prop:locally-constant-maps` | Mathlib |  |
+| `LocallyConstant.lift` | Mathlib | def | `Mathlib/Topology/DiscreteQuotient.lean`, line 419 | `prop:discrete-quotients` | Mathlib |  |
+| `LocallyConstant.lift_comp_proj` | Mathlib | theorem | `Mathlib/Topology/DiscreteQuotient.lean`, line 423 | `prop:discrete-quotients` | Mathlib |  |
 | `LocallyFinite` | Mathlib | def | `Mathlib/Topology/LocallyFinite.lean`, line 31 | `def:locally-finite-family` | Mathlib |  |
 | `LocallyFinite.closure` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 117 | `prop:locally-finite-families` | Mathlib |  |
 | `LocallyFinite.closure_iUnion` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 124 | `prop:locally-finite-families` | Mathlib |  |
@@ -2013,6 +2069,9 @@ group.
 | `LocallyFinite.prod_left` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 190 | `prop:locally-finite-families` | Mathlib |  |
 | `LocallyFinite.prod_right` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 187 | `prop:locally-finite-families` | Mathlib |  |
 | `LocallyFinite.subset` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 43 | `prop:locally-finite-families` | Mathlib |  |
+| `LocallyPathConnectedSpace` | Mathlib | class | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 64 | `def:locally-path-connected-space` | Mathlib |  |
+| `LocallyPathConnectedSpace.coinduced` | Mathlib | lemma | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 235 | `prop:locally-path-connected-permanence` | Mathlib |  |
+| `LocallyPathConnectedSpace.of_bases` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 75 | `prop:locally-path-connected-criteria` | Mathlib |  |
 | `ManyOneDegree` | Mathlib | def | `Mathlib/Computability/Reduce.lean`, line 306 | `def:many-one-degree` | Mathlib |  |
 | `ManyOneDegree.add_le` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 415 | `thm:many-one-semilattice` | Mathlib |  |
 | `ManyOneDegree.add_of` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 405 | `def:many-one-join`, `thm:many-one-semilattice` | Mathlib |  |
@@ -2812,6 +2871,11 @@ group.
 | `Partrec.turingReducible` | Mathlib | lemma | `Mathlib/Computability/TuringDegree.lean`, line 60 | `thm:turing-degrees-order`, `thm:turing-preorder` | Mathlib |  |
 | `Partrec₂` | Mathlib | def | `Mathlib/Computability/Partrec.lean`, line 236 | `def:partial-recursive` | Mathlib |  |
 | `Partrec₂.comp` | Mathlib | theorem | `Mathlib/Computability/Partrec.lean`, line 450 | `prop:partial-recursive-closure` | Mathlib |  |
+| `Path` | Mathlib | structure | `Mathlib/Topology/Path.lean`, line 60 | `def:path` | Mathlib |  |
+| `Path.map` | Mathlib | def | `Mathlib/Topology/Path.lean`, line 348 | `prop:paths` | Mathlib |  |
+| `Path.symm` | Mathlib | def | `Mathlib/Topology/Path.lean`, line 156 | `def:path` | Mathlib |  |
+| `Path.trans` | Mathlib | def | `Mathlib/Topology/Path.lean`, line 280 | `def:path` | Mathlib |  |
+| `PathConnectedSpace` | Mathlib | class | `Mathlib/Topology/Connected/PathConnected.lean`, line 578 | `def:path-connected-space` | Mathlib |  |
 | `Pell.dvd_of_ysq_dvd` | Mathlib | theorem | `Mathlib/NumberTheory/PellMatiyasevic.lean`, line 423 | `prop:pell-congruences` | Mathlib |  |
 | `Pell.eq_pell` | Mathlib | theorem | `Mathlib/NumberTheory/PellMatiyasevic.lean`, line 294 | `thm:pell-solutions` | Mathlib |  |
 | `Pell.eq_pow_of_pell` | Mathlib | theorem | `Mathlib/NumberTheory/PellMatiyasevic.lean`, line 824 | `thm:power-pell-criterion` | Mathlib |  |
@@ -2866,6 +2930,7 @@ group.
 | `Pi.locallyCompactSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 114 | `prop:locally-compact-constructions`, `prop:locally-compact-permanence` | Mathlib |  |
 | `Pi.locallyCompactSpace_of_finite` | Mathlib | instance | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 103 | `prop:locally-compact-constructions`, `prop:locally-compact-permanence` | Mathlib |  |
 | `Pi.locallyConnectedSpace_iff` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 221 | `thm:products-locally-connected` | Mathlib |  |
+| `Pi.locallyPathConnectedSpace_iff` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 366 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `Pi.t2Space` | Mathlib | instance | `Mathlib/Topology/Separation/Hausdorff.lean`, line 393 | `prop:hausdorff-permanence` | Mathlib |  |
 | `Pi.topologicalSpace` | Mathlib | instance | `Mathlib/Topology/Constructions.lean`, line 64 | `def:product-topology` | Mathlib |  |
 | `Pi.totallyDisconnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 67 | `prop:totally-disconnected-spaces` | Mathlib |  |
@@ -3017,9 +3082,11 @@ group.
 | `Prod.instT0Space` | Mathlib | instance | `Mathlib/Topology/Separation/Basic.lean`, line 233 | `prop:t0-t1-permanence` | Mathlib |  |
 | `Prod.instTietzeExtension` | Mathlib | instance | `Mathlib/Topology/TietzeExtension.lean`, line 128 | `prop:tietze-extension-property` | Mathlib |  |
 | `Prod.locallyConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 172 | `thm:products-locally-connected` | Mathlib |  |
+| `Prod.locallyPathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 315 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `Prod.noncompactSpace_iff` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 1144 | `prop:compact-sets-in-products` | Mathlib |  |
 | `Prod.t2Space` | Mathlib | instance | `Mathlib/Topology/Separation/Hausdorff.lean`, line 363 | `prop:hausdorff-permanence` | Mathlib |  |
 | `Prod.totallyDisconnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 75 | `prop:totally-disconnected-spaces` | Mathlib |  |
+| `Profinite.isoAsLimitConeLift` | Mathlib | def | `Mathlib/Topology/Category/Profinite/AsLimit.lean`, line 83 | `thm:discrete-quotients-compact` | Mathlib |  |
 | `ProfiniteGrp.closedSubgroup_eq_sInf_open` | Mathlib | theorem | `Mathlib/Topology/Algebra/ClopenNhdofOne.lean`, line 68 | `prop:profinite-closed-intersection` | Mathlib |  |
 | `ProfiniteGrp.exist_openNormalSubgroup_sub_open_nhds_of_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/ClopenNhdofOne.lean`, line 51 | `thm:van-dantzig` | Mathlib |  |
 | `ProperSMul` | Mathlib | class | `Mathlib/Topology/Algebra/ProperAction/Basic.lean`, line 55 | `def:proper-action` | Mathlib |  |
@@ -3027,6 +3094,7 @@ group.
 | `ProperlyDiscontinuousSMul.exists_nhds_disjoint_image` | Mathlib | lemma | `Mathlib/Topology/Algebra/ConstMulAction.lean`, line 585 | `prop:properly-discontinuous-stabilisers` | Mathlib |  |
 | `ProperlyDiscontinuousSMul.finite_stabilizer` | Mathlib | lemma | `Mathlib/Topology/Algebra/ConstMulAction.lean`, line 600 | `prop:properly-discontinuous-stabilisers` | Mathlib |  |
 | `Quotient.compactSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/Compact.lean`, line 1215 | `prop:compact-sets` | Mathlib |  |
+| `Quotient.instPathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/PathConnected.lean`, line 633 | `prop:path-connected-spaces` | Mathlib |  |
 | `Quotient.instSequentialSpace` | Mathlib | instance | `Mathlib/Topology/Sequences.lean`, line 248 | `prop:sequential-spaces` | Mathlib |  |
 | `Quotient.lindelofSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/Lindelof.lean`, line 689 | `prop:lindelof-spaces` | Mathlib |  |
 | `QuotientGroup.completeSpace_left'` | Mathlib | instance | `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`, line 725 | `prop:metrizable-quotients-complete` | Mathlib |  |
@@ -3224,12 +3292,14 @@ group.
 | `Set.termDefinable₁_iff_exists_term` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 656 | `def:term-definable-function` | Mathlib |  |
 | `Sigma.instSequentialSpace` | Mathlib | instance | `Mathlib/Topology/Sequences.lean`, line 258 | `prop:sequential-spaces` | Mathlib |  |
 | `Sigma.isConnected_iff` | Mathlib | theorem | `Mathlib/Topology/Connected/Clopen.lean`, line 42 | `prop:connected-sums` | Mathlib |  |
+| `Sigma.locallyPathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 299 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `Sigma.t2Space` | Mathlib | instance | `Mathlib/Topology/Separation/Hausdorff.lean`, line 397 | `prop:hausdorff-permanence` | Mathlib |  |
 | `SigmaCompactSpace` | Mathlib | class | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 142 | `def:sigma-compact` | Mathlib |  |
 | `SigmaCompactSpace.of_countable` | Mathlib | theorem | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 182 | `prop:locally-compact-lindelof` | Mathlib |  |
 | `SigmaCompactSpace_iff_exists_compact_covering` | Mathlib | lemma | `Mathlib/Topology/Compactness/SigmaCompact.lean`, line 156 | `def:sigma-compact` | Mathlib |  |
 | `SimpleGraph.structure` | Mathlib | def | `Mathlib/ModelTheory/Graph.lean`, line 57 | `ex:first-order-structures` | Mathlib |  |
 | `Specializes` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 210 | `def:specialisation` | Mathlib |  |
+| `Specializes.joinedIn` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 246 | `prop:paths` | Mathlib |  |
 | `Specializes.map` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 175 | `prop:specialisation-maps` | Mathlib |  |
 | `Specializes.map_of_continuousAt` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 172 | `prop:specialisation-maps` | Mathlib |  |
 | `Specializes.trans` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 144 | `prop:specialisation-criteria` | Mathlib |  |
@@ -3321,6 +3391,7 @@ group.
 | `Sum.Lex.linearOrder` | Mathlib | instance | `Mathlib/Order/Sum/Order.lean`, line 416 | `def:sum-product-orders` | Mathlib |  |
 | `Sum.instSequentialSpace` | Mathlib | instance | `Mathlib/Topology/Sequences.lean`, line 253 | `prop:sequential-spaces` | Mathlib |  |
 | `Sum.isConnected_iff` | Mathlib | theorem | `Mathlib/Topology/Connected/Clopen.lean`, line 63 | `prop:connected-sums` | Mathlib |  |
+| `Sum.locallyPathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 276 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `T0Space` | Mathlib | class | `Mathlib/Topology/Separation/Basic.lean`, line 74 | `def:t0-t1-spaces` | Mathlib |  |
 | `T0Space.of_open_cover` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 251 | `prop:t0-t1-permanence` | Mathlib |  |
 | `T1Space` | Mathlib | class | `Mathlib/Topology/Separation/Basic.lean`, line 363 | `def:t0-t1-spaces` | Mathlib |  |
@@ -3379,6 +3450,11 @@ group.
 | `TopologicalGroup.IsSES.pushforward` | Mathlib | def | `Mathlib/MeasureTheory/Measure/Haar/Extension.lean`, line 82 | `prop:haar-integral-extension` | Mathlib |  |
 | `TopologicalGroup.IsSES.pushforward_apply_apply` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Haar/Extension.lean`, line 143 | `prop:haar-integral-extension` | Mathlib |  |
 | `TopologicalSpace` | Mathlib | class | `Mathlib/Topology/Defs/Basic.lean`, line 71 | `def:topological-space` | Mathlib |  |
+| `TopologicalSpace.Clopens.countable_iff_secondCountable` | Mathlib | lemma | `Mathlib/Topology/ClopenBox.lean`, line 85 | `prop:countably-many-clopen-sets` | Mathlib |  |
+| `TopologicalSpace.Clopens.countable_prod` | Mathlib | instance | `Mathlib/Topology/ClopenBox.lean`, line 75 | `thm:clopen-boxes` | Mathlib |  |
+| `TopologicalSpace.Clopens.exists_finset_eq_sup_prod` | Mathlib | theorem | `Mathlib/Topology/ClopenBox.lean`, line 58 | `thm:clopen-boxes` | Mathlib |  |
+| `TopologicalSpace.Clopens.exists_prod_subset` | Mathlib | theorem | `Mathlib/Topology/ClopenBox.lean`, line 43 | `thm:clopen-boxes` | Mathlib |  |
+| `TopologicalSpace.Clopens.finite_prod` | Mathlib | instance | `Mathlib/Topology/ClopenBox.lean`, line 79 | `thm:clopen-boxes` | Mathlib |  |
 | `TopologicalSpace.Countable.to_separableSpace` | Mathlib | instance | `Mathlib/Topology/Bases.lean`, line 385 | `prop:separable-spaces` | Mathlib |  |
 | `TopologicalSpace.GenerateOpen` | Mathlib | inductive | `Mathlib/Topology/Order.lean`, line 62 | `def:generated-topology` | Mathlib |  |
 | `TopologicalSpace.IsCompletelyMetrizableSpace` | Mathlib | class | `Mathlib/Topology/Metrizable/CompletelyMetrizable.lean`, line 159 | `def:polish-space` | Mathlib |  |
@@ -3561,6 +3637,7 @@ group.
 | `Topology.IsOpenEmbedding.inr` | Mathlib | lemma | `Mathlib/Topology/Constructions/SumProd.lean`, line 798 | `prop:sum-topology` | Mathlib |  |
 | `Topology.IsOpenEmbedding.isLocalHomeomorph` | Mathlib | theorem | `Mathlib/Topology/IsLocalHomeomorph.lean`, line 186 | `prop:local-homeomorphisms` | Mathlib |  |
 | `Topology.IsOpenEmbedding.locallyConnectedSpace` | Mathlib | lemma | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 140 | `prop:locally-connected-permanence` | Mathlib |  |
+| `Topology.IsOpenEmbedding.locallyPathConnectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 172 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `Topology.IsOpenEmbedding.separableSpace` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 425 | `prop:separable-spaces` | Mathlib |  |
 | `Topology.IsOpenEmbedding.sigmaMk` | Mathlib | lemma | `Mathlib/Topology/Constructions.lean`, line 1292 | `prop:sum-topology` | Mathlib |  |
 | `Topology.IsOpenEmbedding.toOpenPartialHomeomorph` | Mathlib | def | `Mathlib/Topology/OpenPartialHomeomorph/Basic.lean`, line 221 | `prop:partial-homeomorphism-embeddings` | Mathlib |  |
@@ -3572,6 +3649,7 @@ group.
 | `Topology.IsQuotientMap.homeomorph` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Basic.lean`, line 467 | `prop:quotient-maps` | Mathlib |  |
 | `Topology.IsQuotientMap.isStrictMap` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 129 | `prop:strict-map-examples` | Mathlib |  |
 | `Topology.IsQuotientMap.isStrictMap_iff` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 121 | `prop:strict-map-composition` | Mathlib |  |
+| `Topology.IsQuotientMap.locallyPathConnectedSpace` | Mathlib | lemma | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 252 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `Topology.IsQuotientMap.of_comp` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 339 | `prop:quotient-map-composition` | Mathlib |  |
 | `Topology.IsQuotientMap.of_inverse` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 354 | `prop:quotient-criteria` | Mathlib |  |
 | `Topology.IsQuotientMap.of_surjective_continuous` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 689 | `thm:compact-to-hausdorff` | Mathlib |  |
@@ -3894,6 +3972,7 @@ group.
 | `baireSpace_iff_interior_iUnion_eq_empty` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 49 | `prop:baire-space-equivalences` | Mathlib |  |
 | `baire_of_finite` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 71 | `lem:finite-dense-open` | Mathlib |  |
 | `banach_steinhaus` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/BanachSteinhaus.lean`, line 40 | `thm:uniform-boundedness` | Mathlib |  |
+| `biUnion_connectedComponent_pathComponent_eq` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 333 | `prop:path-components` | Mathlib |  |
 | `borel` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean`, line 51 | `def:borel-sets` | Mathlib |  |
 | `bot_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 540 | `prop:implication-rules` | Mathlib |  |
 | `cantorSet` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 57 | `def:cantor-set` | Mathlib |  |
@@ -4289,6 +4368,7 @@ group.
 | `isOpen_iff_ultrafilter` | Mathlib | theorem | `Mathlib/Topology/Ultrafilter.lean`, line 39 | `prop:closure-filters` | Mathlib |  |
 | `isOpen_induced_iff` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 412 | `prop:initial-topologies` | Mathlib |  |
 | `isOpen_interior` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 46 | `prop:interior` | Mathlib |  |
+| `isOpen_isPathConnected_basis` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 165 | `prop:locally-path-connected-criteria` | Mathlib |  |
 | `isOpen_pi_iff` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 1099 | `prop:product-topology` | Mathlib |  |
 | `isOpen_prod_iff` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 448 | `prop:product-topology` | Mathlib |  |
 | `isOpen_resolventSet` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 299 | `thm:spectrum-compact` | Mathlib |  |
@@ -4299,6 +4379,9 @@ group.
 | `isOpen_singleton_of_finite_mem_nhds` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 822 | `prop:t1-spaces` | Mathlib |  |
 | `isOpen_sum_iff` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 776 | `prop:sum-topology` | Mathlib |  |
 | `isOpen_univ` | Mathlib | theorem | `Mathlib/Topology/Defs/Basic.lean`, line 95 | `prop:open-closed-sets` | Mathlib |  |
+| `isPathConnected_iff` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 427 | `def:path-connected-space` | Mathlib |  |
+| `isPathConnected_iff_pathConnectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 612 | `def:path-connected-space` | Mathlib |  |
+| `isPathConnected_pathComponent` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 519 | `prop:path-components` | Mathlib |  |
 | `isPreconnected_closed_iff` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 316 | `prop:connected-criteria`, `prop:connected-subsets` | Mathlib |  |
 | `isPreconnected_iUnion` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 113 | `prop:connected-unions` | Mathlib |  |
 | `isPreconnected_iff_ordConnected` | Mathlib | theorem | `Mathlib/Topology/Order/IntermediateValue.lean`, line 477 | `thm:connected-subsets-line` | Mathlib |  |
@@ -4359,6 +4442,7 @@ group.
 | `locallyConnectedSpace_iff_isTopologicalBasis_isOpen_isPreconnected` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 134 | `prop:locally-connected-criteria` | Mathlib |  |
 | `locallyConnectedSpace_iff_subsets_isOpen_isConnected` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 43 | `prop:locally-connected-criteria` | Mathlib |  |
 | `locallyFinite_of_finite` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 34 | `prop:locally-finite-families` | Mathlib |  |
+| `locallyPathConnectedSpace_iff_isOpen_pathComponentIn` | Mathlib | lemma | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 207 | `prop:locally-path-connected-criteria` | Mathlib |  |
 | `manyOneReducible_refl` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 52 | `prop:many-one-preorder` | Mathlib |  |
 | `manyOneReducible_toNat` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 287 | `prop:many-one-natural-numbers` | Mathlib |  |
 | `mapClusterPt_atTop_iff_forall_mem_closure` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 188 | `prop:map-limits` | Mathlib |  |
@@ -4443,6 +4527,14 @@ group.
 | `paracompact_of_locallyCompact_sigmaCompact` | Mathlib | instance | `Mathlib/Topology/Compactness/Paracompact.lean`, line 285 | `thm:locally-compact-paracompact` | Mathlib |  |
 | `partrec_iff_forall_recursiveIn_singleton` | Mathlib | theorem | `Mathlib/Computability/RecursiveIn.lean`, line 235 | `prop:recursive-in-basic` | Mathlib |  |
 | `partrec_iff_forall_turingReducible` | Mathlib | theorem | `Mathlib/Computability/TuringDegree.lean`, line 69 | `thm:turing-preorder` | Mathlib |  |
+| `pathComponent` | Mathlib | def | `Mathlib/Topology/Connected/PathConnected.lean`, line 291 | `def:path-connected-space` | Mathlib |  |
+| `pathComponentIn` | Mathlib | def | `Mathlib/Topology/Connected/PathConnected.lean`, line 354 | `def:path-connected-space` | Mathlib |  |
+| `pathComponent_congr` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 318 | `prop:path-components` | Mathlib |  |
+| `pathComponent_eq_connectedComponent` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 128 | `thm:locally-path-connected-components` | Mathlib |  |
+| `pathComponent_pi` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 699 | `prop:path-components` | Mathlib |  |
+| `pathComponent_prod` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 663 | `prop:path-components` | Mathlib |  |
+| `pathComponent_subset_component` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 328 | `prop:path-components` | Mathlib |  |
+| `pathConnectedSpace_iff_connectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 125 | `thm:locally-path-connected-components` | Mathlib |  |
 | `perfectSpace_iff_forall_not_isolated` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 279 | `def:perfect-set` | Mathlib |  |
 | `perfectlyNormalSpace_iff_forall_isClosed_preimage_zero` | Mathlib | theorem | `Mathlib/Topology/Separation/PerfectlyNormal.lean`, line 32 | `thm:perfectly-normal-zero-sets` | Mathlib |  |
 | `preCantorSet` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 42 | `def:cantor-set` | Mathlib |  |

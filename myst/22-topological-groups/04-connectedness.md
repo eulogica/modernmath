@@ -77,7 +77,8 @@ connected by the first statement, and therefore $H=c(G)$
 :label: def-four-components
 
 For a topological group $G$, let $a(G)$ be the set of points joined to $e_G$
-by an arc (a continuous image of $[0,1]$), $Q(G)$ the quasicomponent of
+by an arc (a continuous image of $[0,1]$), that is, the path component of $e_G$
+({prf:ref}`def-path-connected-space`), $Q(G)$ the quasicomponent of
 $e_G$, the intersection of all clopen subsets containing $e_G$
 ({prf:ref}`def-quasi-component`), and $o(G)$ the
 intersection of all open subgroups of $G$. Then $a(G)$ is a normal subgroup,
