@@ -18,7 +18,7 @@ Stone–Čech compactifications, spaces of ultrafilters, connected spaces and
 connected components, totally disconnected and locally connected spaces, path-connected
 spaces, locally constant maps, zero-dimensional
 and extremally disconnected spaces, metric spaces, bounded sets, proper, complete and
-compact metric spaces, Baire
+compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, Baire
 category and Baire spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -80,7 +80,9 @@ the [one-point compactification](#sec-one-point-compactification),
 paracompact; [bounded sets and proper spaces](#sec-bounded-sets-proper-spaces);
 [complete metric spaces](#sec-complete-metric-spaces), with Cantor's intersection theorem;
 [totally bounded sets and compact metric spaces](#sec-compact-metric-spaces), with Lebesgue
-numbers; [Baire category](#sec-baire-category): $G_\delta$ sets,
+numbers; [Lipschitz and bi-Lipschitz maps](#sec-lipschitz-maps), with the extension of
+Lipschitz functions; [isometries, dilations and similarities](#sec-isometries);
+[ultrametric spaces](#sec-ultrametric-spaces); [Baire category](#sec-baire-category): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; [spaces of sequences and trees](#sec-sequence-spaces): the
 metric of first differences on products of discrete spaces, retractions onto
@@ -97,10 +99,11 @@ applications* treats [perfect sets](#sec-perfect-sets), with the
 Cantor–Bendixson theorem, the embedding of the Cantor space into nonempty perfect
 complete metric spaces and the ternary Cantor set;
 [Baire category and automatic continuity](#sec-automatic-continuity) for
-Polish groups, with the open mapping theorem for Polish groups; and the
+Polish groups, with the open mapping theorem for Polish groups; the
 [topology of operator images](#sec-operator-image-topology): their absolute Borel
 classes, $Z$-sets, strong universality and absorbing spaces, with universal operator
-images of $\ell^1$ in every additive class.
+images of $\ell^1$ in every additive class; and
+[contractions of metric spaces](#sec-contracting-maps), with Banach's fixed-point theorem.
 
 [](#sec-topological-spaces), [](#sec-filter-convergence),
 [](#sec-comparison-of-topologies) and [](#sec-continuous-maps) follow Chapter I of

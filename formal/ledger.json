@@ -498,9 +498,166 @@
   "kind": "def",
   "line": 39,
   "labels": [
-   "def:invertible-operator"
+   "def:invertible-operator",
+   "def:lipschitz-map"
   ],
   "sha256": "85581e2e3e1493fbc9b69492176654261a7515e193ee41053243fa0b85999057",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AntilipschitzWith.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:antilipschitz-maps"
+  ],
+  "sha256": "0a3a18a22e7e005a742b50d05653a9984dcce3de4346d58a67a64d323e476062",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AntilipschitzWith.ediam_preimage_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:antilipschitz-maps"
+  ],
+  "sha256": "32190eb286d135241a34071912fc758bd733710579d0e48858450e6584b1dafc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AntilipschitzWith.injective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:antilipschitz-maps"
+  ],
+  "sha256": "bfee674769e9713f44d2ba73098e375dd4c1bb58996f2c226b44373924c72683",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AntilipschitzWith.isBounded_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "prop:antilipschitz-maps"
+  ],
+  "sha256": "b8d458855b0276878483e9290f5691a8ca7fa4e2e7ab2f29a23d59de53fbf008",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AntilipschitzWith.isClosedEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:antilipschitz-maps"
+  ],
+  "sha256": "c49899c7741ee70b17a867e6947046a7f8656c9007db056abefcdabc3fed0146",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AntilipschitzWith.isClosed_range",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "prop:antilipschitz-maps"
+  ],
+  "sha256": "548243f67fe148ea0107c7930f295c037bb3fbb435ae7cd70a60042fc92956a8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AntilipschitzWith.isComplete_range",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "prop:antilipschitz-maps"
+  ],
+  "sha256": "297aa46ba77db80f3e460a475cd910ff1a2c8ae53d1e28adcc384049df51072a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AntilipschitzWith.isEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "lemma",
+  "line": 180,
+  "labels": [
+   "prop:antilipschitz-maps"
+  ],
+  "sha256": "8cf7d6de0e84c4a36eb897975804aad8250aa086eff4775ceb7c07617141cf05",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AntilipschitzWith.isInducing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "prop:antilipschitz-maps"
+  ],
+  "sha256": "13eacf3763353e506ae596417339afdf4c90009a0dfce486ff4a9d2f5da54375",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AntilipschitzWith.isUniformInducing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:bi-lipschitz-maps"
+  ],
+  "sha256": "2702cbca3984f87342670afac6e73e099343d7e5797a660d46bec24e31a6f9f8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AntilipschitzWith.properSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "prop:antilipschitz-maps"
+  ],
+  "sha256": "4eadbbd6f12288faf3440d7a7731a3335f8fa4cf03aff1e9017b055541409229",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AntilipschitzWith.to_rightInverse",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:antilipschitz-maps"
+  ],
+  "sha256": "996a3b8baa7b7ef14a86cc551dd973b9ec124f7ca9bba981a63b96c31ff034d5",
   "group": 2,
   "review": "Mathlib"
  },
@@ -6257,6 +6414,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Congruent",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:congruent-families"
+  ],
+  "sha256": "0a34042071e2881720f362e6cc492bab5525c996723049a2cbcc3dcbd19527d1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Congruent.comp_left",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "prop:congruent-families"
+  ],
+  "sha256": "6fe9cd6361123f74ab5f2279e7c7929418e895c7581530b7ee124da68db0de07",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Congruent.index_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "prop:congruent-families"
+  ],
+  "sha256": "081412f835fd432c04e8c245641980ae7177711297fd171fb6743b21d4e200f0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Congruent.refl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
+  "kind": "lemma",
+  "line": 79,
+  "labels": [
+   "prop:congruent-families"
+  ],
+  "sha256": "b01b9b41484e7f41419d9c6ff6194b6ccb2f45253ae8b28acb818d6a64dc0841",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Congruent.similar",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "prop:congruent-families"
+  ],
+  "sha256": "0f5225b2c7ac33a0ec84584d810679387045f1daf444861feea526d89d601dcc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Congruent.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
+  "kind": "lemma",
+  "line": 81,
+  "labels": [
+   "prop:congruent-families"
+  ],
+  "sha256": "76200d3c8fafeb334ab265400bb11168b90790b6ded8c2cd25c0ad4d8507bb68",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Congruent.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
+  "kind": "lemma",
+  "line": 86,
+  "labels": [
+   "prop:congruent-families"
+  ],
+  "sha256": "f313a21e92976cb20f0d3525bbee249b8ff968c905129e8fc56096763b8756ec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ConnectedComponents",
   "source": "mathlib",
   "file": "Mathlib/Topology/Connected/Clopen.lean",
@@ -7872,6 +8120,228 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContractingWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:contracting-map"
+  ],
+  "sha256": "480b74315fe9a514830622bf1dc74e1b03910bc2ab933fe1554e872a75d1f840",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.aposteriori_dist_iterate_fixedPoint_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "theorem",
+  "line": 290,
+  "labels": [
+   "thm:banach-fixed-point"
+  ],
+  "sha256": "113da63d70e536a6ccb073a14d2825f992ef59fd8d848d9214ffd56fe2c568dc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.apriori_dist_iterate_fixedPoint_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "thm:banach-fixed-point"
+  ],
+  "sha256": "1590638fc16e85ce0adfc8e9823739bd6a9fa938c712a828160779719bec6d83",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.dist_fixedPoint_fixedPoint_of_dist_le'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "theorem",
+  "line": 264,
+  "labels": [
+   "prop:contraction-inequalities"
+  ],
+  "sha256": "1175fe6ee3caa9d2b7f4c339d4ba34de4c59c08454cab6677957d7e8227b554c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.dist_inequality",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "prop:contraction-inequalities"
+  ],
+  "sha256": "44a5baba2d10f052ecccf264b8b284cf065fa346f299176a5826c81d143d531b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.dist_le_of_fixedPoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "prop:contraction-inequalities",
+   "prop:fixed-point-dependence"
+  ],
+  "sha256": "c798c556a9c8374995caa0aa8a30554e2ec0f7a7cf63e4ca248b1f111ff496d8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.eq_or_edist_eq_top_of_fixedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:extended-fixed-point"
+  ],
+  "sha256": "172a26ed896bd12012e43618e67fbb00da40867d6779c84385019b3e31490f79",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.exists_fixedPoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "prop:extended-fixed-point"
+  ],
+  "sha256": "db2a6461df759f6f403d453d3730465ec0e6a3f5dc7f7b96c9ff2704b6d829f8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.exists_fixedPoint'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:extended-fixed-point"
+  ],
+  "sha256": "35e8aa80424ebd81d2dcaedb5122ddd4c17cbd928ca6726bf3fce0f28942480f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.fixedPoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "def",
+  "line": 276,
+  "labels": [
+   "thm:banach-fixed-point"
+  ],
+  "sha256": "ff31b633ada81fc7c6a4fd4655195fb7b59d2b3b00ecd661c8dfc485de06abad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.fixedPoint_isFixedPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "thm:banach-fixed-point"
+  ],
+  "sha256": "fa0c1e74cdc73f826120301ca7b08b361edf02671c7afba04da9b50b74a3bef4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.fixedPoint_lipschitz_in_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "prop:fixed-point-dependence"
+  ],
+  "sha256": "2bdc63f46d0397cd34db2fc5a258eca62f96ee8beed38a271cb5c31d7bdd4294",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.fixedPoint_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "thm:banach-fixed-point"
+  ],
+  "sha256": "e4e15f293e04a61fc047506b16b34583f476650156e4ce9e3a6be506225b6017",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.fixedPoint_unique'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "theorem",
+  "line": 259,
+  "labels": [
+   "prop:contraction-inequalities"
+  ],
+  "sha256": "2398c375eb282e74894b9235cfe8e58262447b9d7f913544de7b3fbee77b0919",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.isFixedPt_fixedPoint_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "cor:contracting-iterate"
+  ],
+  "sha256": "392b42df231e8e27fae7661ae2ad80cbd22e8617c0de37f20860bc2f35ced6ee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContractingWith.tendsto_iterate_fixedPoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "thm:banach-fixed-point"
+  ],
+  "sha256": "dc4b3200aebd9bf1f6f28779ff09e3b387c6e13bee663c0197879c29829de7b6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Convex.lipschitzOnWith_of_nnNorm_deriv_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
+  "kind": "theorem",
+  "line": 759,
+  "labels": [
+   "ex:lipschitz-maps"
+  ],
+  "sha256": "d465810332426a9bc9c231f2904c2d37eb72913ed7b8bac0350bbcc61f92bc96",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Countable.LindelofSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -8546,6 +9016,240 @@
    "prop:tree-operations"
   ],
   "sha256": "09227f9121d220fe81a722d38889a851f7cbfc1e67446aacd8c9f30ce99f2107",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dilation",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+  "kind": "structure",
+  "line": 65,
+  "labels": [
+   "def:isometric-map"
+  ],
+  "sha256": "1a6fcd91f92ce200e846867f40335d1fb2ce630e9415400fae995b592acb3d24",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dilation.antilipschitzWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "8ad289259757789f304b9f883bff21c403a0e1736ab3c57342a0af772fbab615",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dilation.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+  "kind": "def",
+  "line": 302,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "35cb2da1f3f09e05fbfa9acb084f5891c6da04b3f0e083509d33b36249c96c9b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dilation.ediam_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+  "kind": "theorem",
+  "line": 403,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "8fe551dd9aa028a17207f68663d3fdab4af7e9e6751ff3bdb4975ee3251210f2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dilation.isClosedEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+  "kind": "lemma",
+  "line": 449,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "9ab8ea2a80748e1cfac5193bffd230d910d42085d5525c3090e86dae9f24b003",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dilation.isEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+  "kind": "theorem",
+  "line": 444,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "7285fecc31f99370978485464211fe6dc13dce32643d29f35a84891ba8409d22",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dilation.isUniformInducing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "3c500e5102ee545203c487b6166699516d4029cb6f22b5a8149ade2149e98b29",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dilation.lipschitzWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "af121b39e1fbb368c97c4ae24b8761362e052b5c49f10eb802cf5a9990465984",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dilation.mapsTo_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+  "kind": "theorem",
+  "line": 478,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "765a88966bd2d98c685eec3ba7f990c43110566de2c0f802e2c5d1d2e0b658da",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dilation.mapsTo_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+  "kind": "theorem",
+  "line": 488,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "ca146c9eca748a7a9972e05be567995c3831a3f6b830f8cf026b7e7009d6be33",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dilation.mapsTo_sphere",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+  "kind": "theorem",
+  "line": 483,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "fa451481a5c46f8162b5e16dd19cbc584bd0a96a0a2037151813dd781af46607",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dilation.ratio",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+  "kind": "def",
+  "line": 135,
+  "labels": [
+   "def:isometric-map"
+  ],
+  "sha256": "ccef80a090ad30a1c4f4e20bdceb02e95b512d7efaf528727aa1c9b114163901",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dilation.ratio_comp'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "ce4fb53491283e234e138d7d7cc163add7874328631f86d9108bdbcc97a6df67",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dilation.ratio_unique_of_dist_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "2af598dc3385f84a085232d6690752f2f1a7046ab7357801cb0fd5afbedf395d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DilationEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/DilationEquiv.lean",
+  "kind": "structure",
+  "line": 46,
+  "labels": [
+   "def:isometric-map"
+  ],
+  "sha256": "86496a51715e81b17d4d04010d4b811d56a08dc744128429912f0c79e8d6682b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DilationEquiv.ratioHom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/DilationEquiv.lean",
+  "kind": "def",
+  "line": 163,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "6c95b14f44f7164ca6d3a339fa0838cb44ee2d63b78ad84cb1140fa9acbd0122",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DilationEquiv.ratio_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/DilationEquiv.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "b11e7deb1944109a6d93670e1427513ab57f7c5c0d42f8bbc0b1a69aeafd5720",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DilationEquiv.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/DilationEquiv.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "prop:dilations"
+  ],
+  "sha256": "080d0fe2585241e945f06b293d7cf6b0453f929447b1ce3fa64a68ae61dabf3d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -25560,6 +26264,189 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsUltrametricDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+  "kind": "class",
+  "line": 50,
+  "labels": [
+   "def:ultrametric-space"
+  ],
+  "sha256": "ebb17ada8718a1265c6219d634e917a7ab9f7fc6457b04ef1ad8db2718d5895c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltrametricDist.ball_eq_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "prop:ultrametric-balls"
+  ],
+  "sha256": "e347432e41f02f6ae94f9042f3e1cf1ae639786e042e84a029d307206e18966a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltrametricDist.ball_eq_or_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "prop:ultrametric-balls"
+  ],
+  "sha256": "c092b38aaf147e45e14ed9f1a0d5b9e623f32c5f28d57e980cd19d2a1e3f8cc4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltrametricDist.ball_subset_trichotomy",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 83,
+  "labels": [
+   "prop:ultrametric-balls"
+  ],
+  "sha256": "d76be4ccb6aef1f72e2537d31edb8fde49eed6996edf1600df203e5c123c65ad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltrametricDist.closedBall_eq_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 100,
+  "labels": [
+   "prop:ultrametric-balls"
+  ],
+  "sha256": "52c21037af7daedbe90911247c0174f29a11cc90c0a38339eeff90a5627f084c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltrametricDist.closedBall_eq_or_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 140,
+  "labels": [
+   "prop:ultrametric-balls"
+  ],
+  "sha256": "51e0f35984e4180da01ba60e468bf98dd36004599e0dd0dc4914640aeef87d11",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltrametricDist.closedBall_subset_trichotomy",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 107,
+  "labels": [
+   "prop:ultrametric-balls"
+  ],
+  "sha256": "879cae42e0e8deffda881870685b062ffdeb960fcc86959a4a63ce45f166e9a4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltrametricDist.dist_eq_max_of_dist_ne_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "prop:strong-triangle-inequality"
+  ],
+  "sha256": "efdc3fd0c4f164a7825f017ebd3140c60b70a98074f031c9a14458f8e563dcb8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltrametricDist.frontier_ball_eq_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 137,
+  "labels": [
+   "prop:ultrametric-balls"
+  ],
+  "sha256": "55143332570b535aab059ff0f3dc809c80f91d6b56d4ac291a7a541448632720",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltrametricDist.frontier_closedBall_eq_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 166,
+  "labels": [
+   "prop:ultrametric-balls"
+  ],
+  "sha256": "95d9b0002954884e26f4a6337ed7ee934e072df47dfb4794cb531dfc0277dc05",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltrametricDist.isClopen_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 135,
+  "labels": [
+   "prop:ultrametric-balls",
+   "prop:ultrametric-topology"
+  ],
+  "sha256": "90aa917ffaba74cb2cdb1b9ba6edaf79e00a4c609c95337b2b92cd438da9679a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltrametricDist.isClopen_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 163,
+  "labels": [
+   "prop:ultrametric-balls"
+  ],
+  "sha256": "2bbfd1a457828006d926df56e5f3a108216ebef63730f23150ea08d208fdece0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltrametricDist.isClopen_sphere",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 173,
+  "labels": [
+   "prop:ultrametric-balls"
+  ],
+  "sha256": "39b9566e556c960c000a6fb4602b1637b177c2d2b76b948ef4be7b7ede7593fc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltrametricDist.subtype",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+  "kind": "instance",
+  "line": 74,
+  "labels": [
+   "prop:ultrametric-products"
+  ],
+  "sha256": "9bda9eac9effc2c04c12c546c6c9bde9c77e863a0c635130cc415619a830ffb5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsUniformAddGroup",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
@@ -25691,6 +26578,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsUniformInducing.cauchy_map_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:bi-lipschitz-maps"
+  ],
+  "sha256": "b80fe9cc32031a463501a679fd1fe83989be8585ab6bdebc5a0b160f9fcbd09a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformInducing.isComplete_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "prop:bi-lipschitz-maps"
+  ],
+  "sha256": "347ff2ec68c8999af10d82d60f3b2e6cd357a3319d9ab4a78a722783e2065427",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsWellOrder",
   "source": "mathlib",
   "file": "Mathlib/Order/RelClasses.lean",
@@ -25700,6 +26613,279 @@
    "def:well-order"
   ],
   "sha256": "b89d1e6de929db033e768a50d374daaa85d8c23600bc12bf2af19a2e22766090",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "def:isometric-map"
+  ],
+  "sha256": "2c6016a6de4ebb481917498f0b3e173339a537de5a293c52a11e40b36bf12b30",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.antilipschitzWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "4895d9fe091d300a63047b9e28766de74fa4f4898b926b53e1acf4121a614f35",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "438660cbdeb6feb49f3d06cc0dea806cd15db417a1d7320ead9f60b2edffb53e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.comp_continuous_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "4195a4f3783abdf40c154b79c122bf18853f44695ff12e1fa96d0a554fd5178f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.ediam_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "f1e7abb8ea022546996fb871a7c4c8582f609e6284dfa7f7ec4cefd16b7e7f0e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.isClosedEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "e04c8e79f90e7d8f98c56c24b7b1bed6d1542c7d47b20b28c698469e32c1f1d5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.isEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "37ecbc7d9b0914220c8d7f49935f3529035bf9309938f6cb098e4894b174683b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.isUniformInducing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "83498f41828e216398c129c25701f28a6828386bd14ec308ac23dcbe407d1030",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.lipschitzWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "c252bb66d835fe8b9430ca5f902598da4c5a2231ffe24a895a35103fb31331e8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.piMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "9d0a9f5657747059f6b73e3ea4e4da2792926ae6ef95c985ffbbb5c48459bd49",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.preimage_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "4f323a018c8464e0ad0206c5e69167808ea34ae6047eac00f9435a9876ec3fa2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.preimage_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 243,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "8a733e993d8161ecd1aa85aa65f4ff51f0e4ff1ff27b41d8cdb3e642cb690444",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.preimage_sphere",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "9d95e1e12e6e8398df326b5bb9d8d0187b6412fd988f0987434b935be108c157",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.right_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "6be1725be4bbfe3987516781c620149ff7900f1d1426e69ce92a38eba3aad2ae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.tendsto_nhds_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "cb89fb0c236a9871661788a1ca35169b86567f747c5442e4535330fe3530cbfc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Isometry.uniformContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:isometric-maps"
+  ],
+  "sha256": "b144a8f90e10d8982fb8fd1b6ee4d63ad52408441887885857a4679618c81408",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsometryEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "structure",
+  "line": 370,
+  "labels": [
+   "def:isometric-map"
+  ],
+  "sha256": "a8bb7bc51a61f66f916c0d5904e4e8c5fdbbafb121478664e8ec7c6e9ad8f3f1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsometryEquiv.mul_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 591,
+  "labels": [
+   "prop:isometry-group"
+  ],
+  "sha256": "e2ef70073fd05c9dd19bace0a0b9cdbb534a6ad0b8c878f5c67159466551882b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsometryEquiv.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "def",
+  "line": 466,
+  "labels": [
+   "prop:isometry-group"
+  ],
+  "sha256": "558e3d7f7a8fda1a39ae54007be6f8228c711b1e1ee0a0c8f38ed611bb71a55c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsometryEquiv.toHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "def",
+  "line": 549,
+  "labels": [
+   "prop:isometry-group"
+  ],
+  "sha256": "3d87667683f05dc71272ae41da245d2b0c722eccd079303644232c45fd204d77",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsometryEquiv.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "def",
+  "line": 457,
+  "labels": [
+   "prop:isometry-group"
+  ],
+  "sha256": "e2d4f0b17f5ff463bfd9dda64775b43889c02cfcbbd2bfbcaad8450ea9f6a9c6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -25791,6 +26977,45 @@
    "prop:paths"
   ],
   "sha256": "b3c751140056b63c23fe89333d3afe95a63420a523eceac7dfe7435b9125f345",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KuratowskiEmbedding.embeddingOfSubset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Kuratowski.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "thm:kuratowski-embedding"
+  ],
+  "sha256": "044a1a0f20047b776b9c3218577b0d51ea6a6fbd679afe5a490f704f53d8d3c8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KuratowskiEmbedding.embeddingOfSubset_isometry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Kuratowski.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:kuratowski-embedding"
+  ],
+  "sha256": "0dac3f762a2b86bf1cf2ebe793990b6e2cd2b9c7225fdbc27782f49a65a09cf4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "KuratowskiEmbedding.exists_isometric_embedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Kuratowski.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "thm:kuratowski-embedding"
+  ],
+  "sha256": "8f771d56db9bb6f90d5afe98c46ecc62547ed3e1e25d444b4f28439c53e31514",
   "group": 2,
   "review": "Mathlib"
  },
@@ -26501,6 +27726,331 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LipschitzOnWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "def:lipschitz-map"
+  ],
+  "sha256": "6865edb0d7a951b024f729f28b82f9a096063e49722ccddd258ae295725a2956",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzOnWith.closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+  "kind": "lemma",
+  "line": 678,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "3a34d47bc65e8bc319a27a71103c579ebcab66be25f513f0d12be0c2c79e5393",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzOnWith.extend_lp_infty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Kuratowski.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "thm:lipschitz-extension"
+  ],
+  "sha256": "53205555b06aced912c142e925ae8998485706124acc0bfcc58debd814ff4067",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzOnWith.extend_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 346,
+  "labels": [
+   "thm:lipschitz-extension"
+  ],
+  "sha256": "2e6df20d479962d727a982824b4ef3c790a14e8bd8ffaab8ca95f4291e535c18",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzOnWith.extend_real",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 310,
+  "labels": [
+   "thm:lipschitz-extension"
+  ],
+  "sha256": "18efe6ed1f77b0c5ab8484c8381ff4e4cf692289c192d88ece182a680615de98",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:lipschitz-map"
+  ],
+  "sha256": "215647b7538648e7e1010f25c5daaa5dc0051a129c654adb194c01e8030fca67",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "cb9c5677104ef49ac4b90b213a8475d2bf432022e0b96011fa53a884ad6b3512",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "55fc369bdf348f297cbafa08cc3efe61dae78fc521adff0752b0fe6c7eb18e93",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.diam_image_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "5783fd77aa65f4b90c7483cc5d2ac6c5ea20b93d690b5535fa4596bdb646ed0f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.dist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "52b9bf40e193e77dc07b1bf8a047f36d1e0ab7ee6c8cc6277c3034094eedac4c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.dist_left",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "3701811b24cb9016d9fad8802e9f9882ea91af05727917625aa2c8d1d3be7e74",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.eval",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "3104c553d90b5361a1f058e1c0180b2bc095754e85d0d3585a5df93efd99a1fd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.iff_le_add_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:lipschitz-functions"
+  ],
+  "sha256": "ec10d3e98d046e007c62a9c2d2ebadd79e3d6c64642fed1dad7b45b721f368ae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.isBounded_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "bc67abd7e7be240286eb813128986ed20e1de694851bc5992ca64e103fe1892a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "e470b35e8090b47e0b78326515ca93c877dc01d7005fb02fcd1e8d043d0f9103",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.locallyLipschitz",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "lemma",
+  "line": 357,
+  "labels": [
+   "prop:locally-lipschitz"
+  ],
+  "sha256": "c6e37b6e4fbcc8f32b3b17564826b5dfad5e204b0d8078c8d8aea8e504564bd9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.mapsTo_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "44a8a973fbd38d53bdd4ab71f370d6adf663b660461902697ccb9392adc28451",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.mapsTo_closedBall",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "3f7eee0a573ecb2f0e997fa0cd8851a934a7d73ff766c8192ff36a695b9abe0f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.max",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "prop:lipschitz-functions"
+  ],
+  "sha256": "614ee513017f9fca50da41d10a42ffec0719aee1a2843cde3a6f40fe0ad9eadc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.min",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:lipschitz-functions"
+  ],
+  "sha256": "5cce5a8cad2354f1513ababf1f004a2a3a69708bcc1a5576c9834ac61cea148a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.prodMk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "abb2bf599e30786c23eb2ebb29cc0e5df1c642c6553d3b44570307d2413c3f20",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.properSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "lemma",
+  "line": 211,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "ad392eadefff3709d22488e45d98f863a1cb4346acc36f2186a96bc8a3945fde",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.to_rightInverse",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "prop:antilipschitz-maps"
+  ],
+  "sha256": "8e682e74de2516c2ccfc0ef90d5d2e261e8f5d0fb27db6b5e983d0e8ce12ba0b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.uniformContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "78b872753b354129188c713e9d811e1d40be23c25071bd9297b693a0a3d3d7cf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LipschitzWith.weaken",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:lipschitz-maps"
+  ],
+  "sha256": "2e2c211ed7fb91b02aa40372dac25219ad4939e26d4f8cf02f4b1ea2c705885e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Lists",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Lists.lean",
@@ -26953,6 +28503,97 @@
    "prop:locally-finite-families"
   ],
   "sha256": "8977819deca884b2eeb055c5da57106522eff19983334cb893e935e79cffb6d5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyLipschitz",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "def",
+  "line": 68,
+  "labels": [
+   "def:lipschitz-map"
+  ],
+  "sha256": "82fb4ca3ecaa2456ff134b9d95434279053b82a64d23ced4bcfad28a4f522a71",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyLipschitz.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "lemma",
+  "line": 377,
+  "labels": [
+   "prop:locally-lipschitz"
+  ],
+  "sha256": "6ff50c470ccff62b647b26fd6f5358263457d84d1714b626fb4fc41f02ff3113",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyLipschitz.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 370,
+  "labels": [
+   "prop:locally-lipschitz"
+  ],
+  "sha256": "9bab0f5563edf845e15d4801b937e3bbe9e4cf07244ddbc7b02bb768c7b5ec46",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyLipschitz.max",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "lemma",
+  "line": 287,
+  "labels": [
+   "prop:locally-lipschitz"
+  ],
+  "sha256": "af097f2a01d9eef59dd57800d18699d45feadf5f0f1cb4d1eec106d86d6cfff7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyLipschitz.min",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "lemma",
+  "line": 282,
+  "labels": [
+   "prop:locally-lipschitz"
+  ],
+  "sha256": "a67dc19234e849367815c0aeabb3ef337a7ebfca6bed84d256d7ac22c00cccd3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyLipschitz.prodMk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "lemma",
+  "line": 388,
+  "labels": [
+   "prop:locally-lipschitz"
+  ],
+  "sha256": "61d446096e467545692a5ab961ad82fa17d6a66f81c58bc39beac5dfb080abfe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyLipschitzOn.exists_lipschitzOnWith_of_compact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/MetricSpace/Lipschitz.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "prop:locally-lipschitz"
+  ],
+  "sha256": "03c5ebb0664d41cf64aeda371f2a455d9ed2448b6c79e1205034f173307ae35a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -28867,7 +30508,8 @@
   "kind": "theorem",
   "line": 553,
   "labels": [
-   "prop:distance-to-set"
+   "prop:distance-to-set",
+   "prop:lipschitz-maps"
   ],
   "sha256": "14670e2e06307c97c76f08d870ec6bc8e46c844d99a46abb84b85ce76bce73b0",
   "group": 2,
@@ -39056,6 +40698,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Pi.instIsUltrametricDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Ultra/Pi.lean",
+  "kind": "instance",
+  "line": 26,
+  "labels": [
+   "prop:ultrametric-products"
+  ],
+  "sha256": "c18ad5d7ab4f9e2e6a73b6e01125affd341efd70801ecbf9528ca382c234b4d8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Pi.instT0Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -44140,6 +45795,84 @@
    "def:sigma-compact"
   ],
   "sha256": "9596dfe7b83994e6cb191c2ec142ddbb94c7e8237e679e2b1aa44007124dfa74",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Similar",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:congruent-families"
+  ],
+  "sha256": "e0b5462be021e0fbf60063f7006179dd4fc9c1724ac925a9c4fd6510898aedd0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Similar.comp_left",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "prop:congruent-families"
+  ],
+  "sha256": "455ff9ea6270ba519aa2ebb18a4c79ab46ad31970636e8f58694418eca2a8032",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Similar.index_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+  "kind": "lemma",
+  "line": 104,
+  "labels": [
+   "prop:congruent-families"
+  ],
+  "sha256": "593a2b41e68046f6dcdf18b5cc80bd37475f740e612a17b2d3c8560140db4f84",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Similar.refl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "prop:congruent-families"
+  ],
+  "sha256": "a5c7b994c95b5254e76e531da282014a0624a3a3383a00003b42a097ec96c385",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Similar.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "prop:congruent-families"
+  ],
+  "sha256": "60bd4b11e216c9ff93ed773fa678eeaf555554dd554f18cc20792a8c78005175",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Similar.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "prop:congruent-families"
+  ],
+  "sha256": "2ae8de4d01d0c6a05e492ec539d2833b7acecb3665f53c57bbf854f4d90d4483",
   "group": 2,
   "review": "Mathlib"
  },
@@ -52879,6 +54612,7 @@
   "kind": "theorem",
   "line": 134,
   "labels": [
+   "prop:ultrametric-topology",
    "prop:zero-dimensional-spaces"
   ],
   "sha256": "c35a8628ec4c46ed9a7e4cde6569100dbe1ff91ed000e272a95f49439a35b31f",
@@ -53083,6 +54817,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "antilipschitzWith_iff_le_mul_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "def:lipschitz-map"
+  ],
+  "sha256": "cb6c387a2bea7233a7a1042a0632313ea8920dfd85129aa48b112a95ed49289d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "archimedean_iff_nat_lt",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Order/Archimedean/Basic.lean",
@@ -53222,6 +54969,19 @@
    "def:borel-sets"
   ],
   "sha256": "fca98a6e102e1f98cd93d6bda0efaf8e9fd8cc1029db9b27ebe1ebbe78a311ae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "bornology_eq_of_bilipschitz",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Bilipschitz.lean",
+  "kind": "lemma",
+  "line": 76,
+  "labels": [
+   "prop:bi-lipschitz-maps"
+  ],
+  "sha256": "0980e260f8e3a99716b5b84cd0736bb634cdc6db114e19fcff7aee7cadff4c21",
   "group": 2,
   "review": "Mathlib"
  },
@@ -54113,6 +55873,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "congruent_iff_dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
+  "kind": "lemma",
+  "line": 152,
+  "labels": [
+   "def:congruent-families"
+  ],
+  "sha256": "20fad74d05837bc8c1ca55a4d3123a2b98ed757edeeeaaad6404514722f37df4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "connectedComponent",
   "source": "mathlib",
   "file": "Mathlib/Topology/Connected/Basic.lean",
@@ -54928,6 +56701,19 @@
    "prop:product-continuity"
   ],
   "sha256": "12d5544c52426625fb624c37fa26d674ad12b8893fcfc2174360136f0fd0188a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuous_prod_of_dense_continuous_lipschitzWith'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 519,
+  "labels": [
+   "prop:lipschitz-joint-continuity"
+  ],
+  "sha256": "49256ba5051e09b7971340c075e9a0214e141b4b20840cfa33745783739aa70e",
   "group": 2,
   "review": "Mathlib"
  },
@@ -57149,6 +58935,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isBounded_iff_of_bilipschitz",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Bilipschitz.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "prop:bi-lipschitz-maps"
+  ],
+  "sha256": "5a27817fc890386109f6f8e6b883675cd75381de6c1a95f64f8d024cac9a8d0a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClopen_connectedComponent",
   "source": "mathlib",
   "file": "Mathlib/Topology/Connected/LocallyConnected.lean",
@@ -59361,6 +61160,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isometry_iff_dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "def:isometric-map"
+  ],
+  "sha256": "ad92fc90917fc3f3e740fe94094fe2f80f281ae6f5040b0ff39332520690abd4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "jacobson_density",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
@@ -59488,6 +61300,19 @@
    "thm:lindelof-criteria"
   ],
   "sha256": "20ce51afb715e8e152d7270f6fbf86396b91aa5c66e97c06a00df143aaf68bb6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lipschitzWith_iff_dist_le_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "def:lipschitz-map"
+  ],
+  "sha256": "572a48de1d900ccbc8cb2b03796cdd91a3d1bd8fd4f9e195381ea09e40d61a3f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -61409,6 +63234,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "similar_iff_exists_dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+  "kind": "lemma",
+  "line": 233,
+  "labels": [
+   "def:congruent-families"
+  ],
+  "sha256": "e5c4b275e97177fa600d8425f21e7ae24154b1b1d63935af392741fa2dbf1279",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "similar_of_dist_mul_eq_dist_mul_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "prop:congruent-families"
+  ],
+  "sha256": "7605aeb2255f869baf57e744139b513e4cd9d08d4fc076cb4960081ccf554e4b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "smul_connectedComponent",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -62460,7 +64311,8 @@
   "kind": "theorem",
   "line": 235,
   "labels": [
-   "def:totally-separated"
+   "def:totally-separated",
+   "prop:ultrametric-topology"
   ],
   "sha256": "59aea160bbff2e67d6a07228fa3618cfe97ca31bc8d6e16395c08e1a8ccda0bb",
   "group": 2,
@@ -62697,6 +64549,19 @@
    "def:uniform-structure"
   ],
   "sha256": "aa9e51a007e04e27040389c9f07aa7cefa50c3e68c78404b47a0f5928c705ae0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformity_eq_of_bilipschitz",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Bilipschitz.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "prop:bi-lipschitz-maps"
+  ],
+  "sha256": "6bd59d340a79cd5319752710c6ae225f6bc02e7adbe62973bb2114bbd9703e3e",
   "group": 2,
   "review": "Mathlib"
  },
