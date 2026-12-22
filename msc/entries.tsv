@@ -189,6 +189,10 @@ stem	primary	secondary	note
 37-dynamical-systems/30-periodic-points	37C25	37B02	
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
+46-functional-analysis/79-locally-convex-spaces	46A03	46A04	
+46-functional-analysis/80-bounded-sets	46A17	46A03 46A50	von Neumann bounded sets, the bornology of a topological vector space
+46-functional-analysis/81-dual-pairs	46A20	46A22 46A55	
+46-functional-analysis/82-barrelled-spaces	46A08	46A32	Montel spaces have no class of their own
 46-functional-analysis/03-extreme-points	46A55	46B20	the Krein–Milman theorem, not the Krein–Milman property (46B22)
 46-functional-analysis/68-choquet-theory	46A55	52A07	
 46-functional-analysis/69-boundary-measures	46A55	28A12 28C15 03E35	

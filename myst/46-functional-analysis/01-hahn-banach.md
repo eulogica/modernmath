@@ -108,8 +108,8 @@ Let $A$ and $B$ be disjoint non-empty convex subsets of a normed space $E$.
 
 (Theorems 1.6 and 1.7, Proposition 11.24 of {cite}`Brezis2011`). For real $E$ the
 real part is not needed. Both statements hold in every locally convex
-topological vector space (Theorem 3.3.6 and Corollary 3.3.9 of {cite}`Davidson2025`).
-Without further hypotheses two disjoint convex sets, even closed ones, need not
+topological vector space (Theorem 3.3.6 and Corollary 3.3.9 of {cite}`Davidson2025`); see also
+{prf:ref}`thm-locally-convex-separation`. Without further hypotheses two disjoint convex sets, even closed ones, need not
 be separable by a closed hyperplane (Section 1.2, Remark 4 of {cite}`Brezis2011`).
 :::
 
