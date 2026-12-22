@@ -36,6 +36,11 @@ $$
 \operatorname{ind}T=\dim\ker T-\dim(Y/TX)
 $$
 (Definition 5.3.1 of {cite}`Davidson2025`; Comments on Chapter 6, item 1 of {cite}`Brezis2011`).
+Bourbaki defines a Fredholm operator between locally convex spaces as one that is
+invertible modulo operators of finite rank, which for Banach spaces is the same
+(Chapter III, Section 3, Definition 1 and Proposition 11 of {cite}`Bourbaki2023Spectral`), and
+gives the index the opposite sign
+(Chapter III, Section 3, no. 3, formula (1) of {cite}`Bourbaki2023Spectral`).
 :::
 
 :::{prf:proposition} Ranges and kernels of Fredholm operators
@@ -43,7 +48,8 @@ $$
 
 Let $X$ and $Y$ be Banach spaces and $T\in B(X,Y)$ a Fredholm operator. Then the range
 of $T$ is closed, and $\ker T$ and the range of $T$ are complemented subspaces of $X$
-and of $Y$ (Proposition 5.3.2 and Lemma 5.2.1 of {cite}`Davidson2025`).
+and of $Y$ (Proposition 5.3.2 and Lemma 5.2.1 of {cite}`Davidson2025`;
+Chapter III, Section 3, Propositions 2 and 11 of {cite}`Bourbaki2023Spectral`).
 :::
 
 :::{prf:proof}
@@ -88,11 +94,15 @@ For $X=Y$, the equivalence of (1) and (4) says that $T$ is Fredholm if and only 
 class in the quotient of $B(X)$ by the ideal of compact operators is invertible.
 Invertibility here is relative to the quotient identity $[I_X]$, also when the
 quotient is the zero algebra, as it is for finite-dimensional $X$
-(Theorem 5.3.8 and its proof of {cite}`Davidson2025`; Comments on Chapter 6, item 1(b) of {cite}`Brezis2011`; Theorem I of {cite}`Atkinson1951`).
+(Theorem 5.3.8 and its proof of {cite}`Davidson2025`; Comments on Chapter 6, item 1(b) of {cite}`Brezis2011`; Theorem I of {cite}`Atkinson1951`;
+Chapter III, Section 3, Propositions 2 and 11, and Section 5, Corollary 1 of
+Theorem 3 and no. 4 of {cite}`Bourbaki2023Spectral`).
 Davidson states the case $X=Y$ in this form, and Brezis the implications from (1) to (2)
 and from (4) to (1). Atkinson proves the equivalence of (1) and (2) for $X=Y$ a complex
 Banach space, with (1) in the form: $\ker T$ and the annihilator of $TX$ in $X^*$ are
-finite-dimensional and $TX$ is closed.
+finite-dimensional and $TX$ is closed. Bourbaki proves that the four conditions are
+equivalent for Hausdorff locally convex spaces, where (1) also asks that $TX$ be closed and
+that $T$ be open onto $TX$, and gives the form in the quotient algebra for Banach spaces.
 :::
 
 :::{prf:proof}
@@ -131,7 +141,9 @@ Let $X$ and $Y$ be Banach spaces. The set of Fredholm operators is open in $B(X,
 the index is locally constant on it: every Fredholm operator $T$ has a neighbourhood in
 $B(X,Y)$ consisting of Fredholm operators of index $\operatorname{ind}T$
 (Theorem 5.3.5 of {cite}`Davidson2025`; Comments on Chapter 6, item 1(a) of {cite}`Brezis2011`;
-Theorem IV of {cite}`Atkinson1951`). Atkinson states this for $X=Y$ a complex Banach space.
+Theorem IV of {cite}`Atkinson1951`;
+Chapter III, Section 4, Theorem 1 of {cite}`Bourbaki2023Spectral`). Atkinson states this for
+$X=Y$ a complex Banach space.
 :::
 
 :::{prf:proof}
@@ -181,7 +193,10 @@ subsets; the image of $[0,1]$ under a continuous map is connected.
 :label: prop-identity-minus-compact-index
 
 Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$. Then $\lambda I-K$
-is a Fredholm operator of index $0$ (Proposition 5.3.4 of {cite}`Davidson2025`; Comments on Chapter 6, item 1 of {cite}`Brezis2011`).
+is a Fredholm operator of index $0$ (Proposition 5.3.4 of {cite}`Davidson2025`; Comments on Chapter 6, item 1 of {cite}`Brezis2011`;
+Chapter III, Section 5, Corollary 2 of Theorem 3 of {cite}`Bourbaki2023Spectral`). Bourbaki's
+statement is more general: an operator between Hausdorff locally convex spaces is Fredholm
+of index $0$ if and only if it differs from an isomorphism by a compact operator.
 :::
 
 :::{prf:proof}
@@ -202,7 +217,9 @@ Let $X$, $Y$ and $Z$ be Banach spaces, and let $T\in B(X,Y)$ and $S\in B(Y,Z)$ b
 Fredholm operators. Then $ST$ is a Fredholm operator and
 $\operatorname{ind}(ST)=\operatorname{ind}S+\operatorname{ind}T$
 (Theorem 5.3.11 of {cite}`Davidson2025`; Comments on Chapter 6, item 1(d) of {cite}`Brezis2011`;
-Theorem II of {cite}`Atkinson1951`). Atkinson states this for $X=Y=Z$ a complex Banach space.
+Theorem II of {cite}`Atkinson1951`;
+Chapter III, Section 3, no. 3, formula (2) of {cite}`Bourbaki2023Spectral`). Atkinson states
+this for $X=Y=Z$ a complex Banach space.
 :::
 
 :::{prf:proof}
@@ -234,8 +251,9 @@ Davidson computes the index with complements chosen in the spaces
 Let $X$ and $Y$ be Banach spaces, $T\in B(X,Y)$ a Fredholm operator and $K\in B(X,Y)$
 compact. Then $T+K$ is a Fredholm operator and $\operatorname{ind}(T+K)=\operatorname{ind}T$
 (Corollary 5.3.9 of {cite}`Davidson2025`; Comments on Chapter 6, item 1(c) of {cite}`Brezis2011`;
-Theorem III of {cite}`Atkinson1951`). Davidson states this for $X=Y$, and Atkinson for $X=Y$ a
-complex Banach space.
+Theorem III of {cite}`Atkinson1951`;
+Chapter III, Section 5, Theorem 3 of {cite}`Bourbaki2023Spectral`). Davidson states this for
+$X=Y$, and Atkinson for $X=Y$ a complex Banach space.
 :::
 
 :::{prf:proof}
@@ -260,9 +278,10 @@ state a result, to the files `ClosedRange.lean`, `CompactPerturbation.lean`,
 the directory `TauCeti/Analysis/Fredholm` and `Index.lean` (by the Tau Ceti
 contributors) of the directory `TauCeti/Topology/Algebra/Module/ContinuousLinearMap`
 of Tau Ceti. The header of Mathlib's
-`Basic.lean` attributes its treatment to Bourbaki's *Théories spectrales*,
-Chapter III, Section 3, no. 2. Mathlib's definition additionally requires closed range,
-complemented kernel and openness onto the range. For real or complex Banach spaces these
+`Basic.lean` attributes its treatment to Bourbaki's *Théories spectrales*
+(Chapter III, Section 3, no. 2 of {cite}`Bourbaki2023Spectral`). Mathlib's definition
+additionally requires closed range, complemented kernel and openness onto the range.
+For real or complex Banach spaces these
 follow from {prf:ref}`def-fredholm-operator`, {prf:ref}`prop-fredholm-closed-range`
 and the open mapping theorem; Tau Ceti proves that the two definitions agree there, and
 the links to results stated with Mathlib's definition rest on this. For
