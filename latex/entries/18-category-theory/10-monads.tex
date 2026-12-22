@@ -107,7 +107,7 @@ characterisations of monadic functors in \cite[Section~4.4]{Borceux1994Vol2}.
 \end{theorem}
 
 \begin{example}\label{ex:monadic-functors}
-\uses{thm:beck-monadicity, ex:adjunctions, prop:monadic-properties, ex:mono-epi-not-iso}
+\uses{thm:beck-monadicity, ex:adjunctions, prop:monadic-properties, ex:mono-epi-not-iso, prop:stone-cech-discrete}
 \begin{enumerate}
 \item The forgetful functors to $\mathbf{Set}$ from monoids, groups, abelian
   groups, rings, modules over a ring, lattices, pointed sets and $G$-sets are
@@ -117,7 +117,8 @@ characterisations of monadic functors in \cite[Section~4.4]{Borceux1994Vol2}.
   \cite[Proposition~4.6.6]{Borceux1994Vol2}; Riehl gives a proof due to
   Par\'e. The induced monad sends a set to the underlying set of the
   Stone--\v{C}ech compactification of the discrete space on it, which is the
-  set of ultrafilters on the set \cite[Example~5.1.4]{Riehl2016}.
+  set of ultrafilters on the set \cite[Example~5.1.4]{Riehl2016}; see also
+  Proposition~\ref{prop:stone-cech-discrete}.
 \item The forgetful functor from topological spaces to sets has a left
   adjoint but is not monadic: a monadic functor reflects isomorphisms, and a
   continuous bijection need not be a homeomorphism

@@ -113,8 +113,8 @@ $g=f\circ r$ is a continuous surjection extending $f$.
 :::{prf:theorem}
 :label: thm-zero-dimensional
 
-A space is *zero-dimensional* if it has a basis of clopen sets. Every
-zero-dimensional Polish space is homeomorphic to a closed subspace of
+A space is zero-dimensional if it has a basis of clopen sets
+({prf:ref}`def-zero-dimensional-space`). Every zero-dimensional Polish space is homeomorphic to a closed subspace of
 $\mathcal{N}$ and to a $G_\delta$ subspace of $2^{\mathbb{N}}$
 (Theorem 7.8 of {cite}`Kechris1995`).
 :::

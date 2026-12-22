@@ -4701,6 +4701,32 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Jeremy Avigad"
   },
+  "CompHaus.projectivePresentation": {
+   "file": "Mathlib/Topology/Category/CompHaus/Projective.lean",
+   "module": "Mathlib.Topology.Category.CompHaus.Projective",
+   "line": 60,
+   "end": 66,
+   "start": 58,
+   "kind": "def",
+   "doc": "For any compact Hausdorff space `X`,\n  the natural map `Ultrafilter X → X` is a projective presentation.",
+   "statement": "def projectivePresentation (X : CompHaus) : ProjectivePresentation X",
+   "code": "/-- For any compact Hausdorff space `X`,\n  the natural map `Ultrafilter X → X` is a projective presentation. -/\ndef projectivePresentation (X : CompHaus) : ProjectivePresentation X where\n  p := of <| Ultrafilter X\n  f := CompHausLike.ofHom _ ⟨_, continuous_ultrafilter_extend id⟩\n  projective := CompHaus.projective_ultrafilter X\n  epi :=\n    ConcreteCategory.epi_of_surjective _ fun x =>\n      ⟨(pure x : Ultrafilter X), congr_fun (ultrafilter_extend_extends (𝟙 X)) x⟩",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin"
+  },
+  "CompHaus.projective_ultrafilter": {
+   "file": "Mathlib/Topology/Category/CompHaus/Projective.lean",
+   "module": "Mathlib.Topology.Category.CompHaus.Projective",
+   "line": 39,
+   "end": 56,
+   "start": 39,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance projective_ultrafilter (X : Type*) : Projective (of <| Ultrafilter X)",
+   "code": "instance projective_ultrafilter (X : Type*) : Projective (of <| Ultrafilter X) where\n  factors {Y Z} f g hg := by\n    rw [epi_iff_surjective] at hg\n    obtain ⟨g', hg'⟩ := hg.hasRightInverse\n    let t : X → Y := g' ∘ f ∘ (pure : X → Ultrafilter X)\n    let h : Ultrafilter X → Y := Ultrafilter.extend t\n    have hh : Continuous h := continuous_ultrafilter_extend _\n    use CompHausLike.ofHom _ ⟨h, hh⟩\n    apply ConcreteCategory.coe_ext\n    have : g.hom ∘ g' = id := hg'.comp_eq_id\n    convert!\n      denseRange_pure.equalizer (g.hom.hom.continuous.comp hh) f.hom.hom.continuous\n        _\n          -- This used to be `rw`, but we need `rw; rfl` after https://github.com/leanprover/lean4/pull/2644\n\n    -- This used to be `rw`, but we need `rw; rfl` after https://github.com/leanprover/lean4/pull/2644\n    rw [comp_assoc, ultrafilter_extend_extends, ← comp_assoc, this, id_comp]\n    rfl",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin"
+  },
   "CompactCoherentification": {
    "file": "Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean",
    "module": "Mathlib.Topology.Compactness.CompactlyCoherentSpace",
@@ -4950,6 +4976,58 @@
    "code": "lemma CompactSpace.nonempty_sInter [CompactSpace X] {s : Set (Set X)} (hsc : ∀ t ∈ s, IsClosed t)\n    (hs : ∀ t ⊆ s, t.Finite → (⋂₀ t).Nonempty) : (⋂₀ s).Nonempty := by\n  simpa using isCompact_univ.nonempty_inter_sInter hsc (by simpa using hs)",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "CompactT2.ExtremallyDisconnected.projective": {
+   "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+   "module": "Mathlib.Topology.ExtremallyDisconnected",
+   "line": 257,
+   "end": 284,
+   "start": 254,
+   "kind": "theorem",
+   "doc": "Theorem 2.5 in [Gleason, *Projective topological spaces*][gleason1958]:\nin the category of compact spaces and continuous maps,\nthe projective spaces are precisely the extremally disconnected spaces.",
+   "statement": "protected theorem CompactT2.ExtremallyDisconnected.projective [ExtremallyDisconnected A]\n    [CompactSpace A] [T2Space A] : CompactT2.Projective A",
+   "code": "/-- Theorem 2.5 in [Gleason, *Projective topological spaces*][gleason1958]:\nin the category of compact spaces and continuous maps,\nthe projective spaces are precisely the extremally disconnected spaces. -/\nprotected theorem CompactT2.ExtremallyDisconnected.projective [ExtremallyDisconnected A]\n    [CompactSpace A] [T2Space A] : CompactT2.Projective A := by\n  -- let $B$ and $C$ be compact; let $f : B \\twoheadrightarrow C$ and $\\phi : A \\to C$ be continuous\n  intro B C _ _ _ _ _ _ φ f φ_cont f_cont f_surj\n  -- let $D := \\{(a, b) : \\phi(a) = f(b)\\}$ with projections $\\pi_1 : D \\to A$ and $\\pi_2 : D \\to B$\n  let D : Set <| A × B := {x | φ x.fst = f x.snd}\n  have D_comp : CompactSpace D := isCompact_iff_compactSpace.mp\n    (isClosed_eq (φ_cont.comp continuous_fst) (f_cont.comp continuous_snd)).isCompact\n  -- apply Lemma 2.4 to get closed $E$ satisfying \"Zorn subset condition\"\n  let X₁ : D → A := Prod.fst ∘ Subtype.val\n  have X₁_cont : Continuous X₁ := continuous_fst.comp continuous_subtypeVal\n  have X₁_surj : X₁.Surjective := fun a => ⟨⟨⟨a, _⟩, (f_surj <| φ a).choose_spec.symm⟩, rfl⟩\n  rcases exists_compact_surjective_zorn_subset X₁_cont X₁_surj with ⟨E, _, E_onto, E_min⟩\n  -- apply Lemma 2.3 to get homeomorphism $\\pi_1|_E : E \\to A$\n  let ρ : E → A := E.domRestrict X₁\n  have ρ_cont : Continuous ρ := X₁_cont.continuousOn.domRestrict\n  have ρ_surj : ρ.Surjective := fun a => by\n    rcases (E_onto ▸ mem_univ a : a ∈ X₁ '' E) with ⟨d, ⟨hd, rfl⟩⟩; exact ⟨⟨d, hd⟩, rfl⟩\n  let ρ' := ExtremallyDisconnected.homeoCompactToT2 ρ_cont ρ_surj E_min\n  -- prove $\\rho := \\pi_2|_E \\circ \\pi_1|_E^{-1}$ satisfies $\\phi = f \\circ \\rho$\n  let X₂ : D → B := Prod.snd ∘ Subtype.val\n  have X₂_cont : Continuous X₂ := continuous_snd.comp continuous_subtypeVal\n  refine ⟨E.domRestrict X₂ ∘ ρ'.symm,\n    ⟨X₂_cont.continuousOn.domRestrict.comp ρ'.symm.continuous, ?_⟩⟩\n  suffices f ∘ E.domRestrict X₂ = φ ∘ ρ' by\n    rw [← comp_assoc, this, comp_assoc, Homeomorph.self_comp_symm, comp_id]\n  ext x\n  exact x.val.mem.symm",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin"
+  },
+  "CompactT2.Projective": {
+   "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+   "module": "Mathlib.Topology.ExtremallyDisconnected",
+   "line": 78,
+   "end": 82,
+   "start": 75,
+   "kind": "def",
+   "doc": "The assertion `CompactT2.Projective` states that given continuous maps\n`f : X → Z` and `g : Y → Z` with `g` surjective between `t_2`, compact topological spaces,\nthere exists a continuous lift `h : X → Y`, such that `f = g ∘ h`.",
+   "statement": "def CompactT2.Projective : Prop",
+   "code": "/-- The assertion `CompactT2.Projective` states that given continuous maps\n`f : X → Z` and `g : Y → Z` with `g` surjective between `t_2`, compact topological spaces,\nthere exists a continuous lift `h : X → Y`, such that `f = g ∘ h`. -/\ndef CompactT2.Projective : Prop :=\n  ∀ {Y Z : Type u} [TopologicalSpace Y] [TopologicalSpace Z],\n    ∀ [CompactSpace Y] [T2Space Y] [CompactSpace Z] [T2Space Z],\n      ∀ {f : X → Z} {g : Y → Z} (_ : Continuous f) (_ : Continuous g) (_ : Surjective g),\n        ∃ h : X → Y, Continuous h ∧ g ∘ h = f",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin"
+  },
+  "CompactT2.Projective.extremallyDisconnected": {
+   "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+   "module": "Mathlib.Topology.ExtremallyDisconnected",
+   "line": 97,
+   "end": 131,
+   "start": 97,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem CompactT2.Projective.extremallyDisconnected [CompactSpace X] [T2Space X]\n    (h : CompactT2.Projective X) : ExtremallyDisconnected X",
+   "code": "protected theorem CompactT2.Projective.extremallyDisconnected [CompactSpace X] [T2Space X]\n    (h : CompactT2.Projective X) : ExtremallyDisconnected X := by\n  refine { open_closure := fun U hU => ?_ }\n  let Z₁ : Set (X × Bool) := Uᶜ ×ˢ {true}\n  let Z₂ : Set (X × Bool) := closure U ×ˢ {false}\n  let Z : Set (X × Bool) := Z₁ ∪ Z₂\n  have hZ₁₂ : Disjoint Z₁ Z₂ := disjoint_left.2 fun x hx₁ hx₂ => by cases hx₁.2.symm.trans hx₂.2\n  have hZ₁ : IsClosed Z₁ := hU.isClosed_compl.prod (T1Space.t1 _)\n  have hZ₂ : IsClosed Z₂ := isClosed_closure.prod (T1Space.t1 false)\n  have hZ : IsClosed Z := hZ₁.union hZ₂\n  let f : Z → X := Prod.fst ∘ Subtype.val\n  have f_cont : Continuous f := continuous_fst.comp continuous_subtypeVal\n  have f_sur : Surjective f := by\n    intro x\n    by_cases hx : x ∈ U\n    · exact ⟨⟨(x, false), Or.inr ⟨subset_closure hx, mem_singleton _⟩⟩, rfl⟩\n    · exact ⟨⟨(x, true), Or.inl ⟨hx, mem_singleton _⟩⟩, rfl⟩\n  have : CompactSpace Z := isCompact_iff_compactSpace.mp hZ.isCompact\n  obtain ⟨g, hg, g_sec⟩ := h continuous_id f_cont f_sur\n  let φ := Subtype.val ∘ g\n  have hφ : Continuous φ := continuous_subtypeVal.comp hg\n  have hφ₁ : ∀ x, (φ x).1 = x := congr_fun g_sec\n  suffices closure U = φ ⁻¹' Z₂ by\n    rw [this, preimage_comp, ← isClosed_compl_iff, ← preimage_compl,\n      ← preimage_subtypeVal_eq_compl Subset.rfl]\n    · exact hZ₁.preimage hφ\n    · rw [hZ₁₂.inter_eq, inter_empty]\n  refine (closure_minimal ?_ <| hZ₂.preimage hφ).antisymm fun x hx => ?_\n  · intro x hx\n    have : φ x ∈ Z₁ ∪ Z₂ := (g x).property\n    rcases this with hφ | hφ\n    · exact ((hφ₁ x ▸ hφ.1) hx).elim\n    · exact hφ\n  · rw [← hφ₁ x]\n    exact hx.1",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin"
+  },
+  "CompactT2.projective_iff_extremallyDisconnected": {
+   "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+   "module": "Mathlib.Topology.ExtremallyDisconnected",
+   "line": 286,
+   "end": 288,
+   "start": 286,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "protected theorem CompactT2.projective_iff_extremallyDisconnected [CompactSpace A] [T2Space A] :\n    Projective A ↔ ExtremallyDisconnected A",
+   "code": "protected theorem CompactT2.projective_iff_extremallyDisconnected [CompactSpace A] [T2Space A] :\n    Projective A ↔ ExtremallyDisconnected A :=\n  ⟨Projective.extremallyDisconnected, fun _ => ExtremallyDisconnected.projective⟩",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin"
   },
   "CompactlyCoherentSpace": {
    "file": "Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean",
@@ -5224,6 +5302,32 @@
    "doc": "",
    "statement": "instance CompletelyRegularSpace.instRegularSpace [CompletelyRegularSpace X] :\n    RegularSpace X",
    "code": "instance CompletelyRegularSpace.instRegularSpace [CompletelyRegularSpace X] :\n    RegularSpace X := by\n  rw [regularSpace_iff]\n  intro s a hs ha\n  obtain ⟨f, cf, hf, hhf⟩ := CompletelyRegularSpace.completely_regular a s hs ha\n  apply disjoint_of_map (f := f)\n  apply Disjoint.mono (cf.tendsto_nhdsSet_nhds hhf) cf.continuousAt\n  exact disjoint_nhds_nhds.mpr (hf.symm ▸ zero_ne_one).symm",
+   "copyright": "2023 Matias Heikkilä",
+   "authors": "Matias Heikkilä"
+  },
+  "CompletelyRegularSpace.of_isTopologicalBasis_clopens": {
+   "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+   "module": "Mathlib.Topology.Separation.CompletelyRegular",
+   "line": 204,
+   "end": 208,
+   "start": 203,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem CompletelyRegularSpace.of_isTopologicalBasis_clopens\n    (h : TopologicalSpace.IsTopologicalBasis {s : Set X | IsClopen s}) :\n    CompletelyRegularSpace X",
+   "code": "@[deprecated instCompletelyRegularSpaceOfZeroDimensionalSpace +typeChanged (since := \"2026-10-08\")]\ntheorem CompletelyRegularSpace.of_isTopologicalBasis_clopens\n    (h : TopologicalSpace.IsTopologicalBasis {s : Set X | IsClopen s}) :\n    CompletelyRegularSpace X := by\n  rw [← zeroDimensionalSpace_iff_isTopologicalBasis_isClopen] at h\n  infer_instance",
+   "copyright": "2023 Matias Heikkilä",
+   "authors": "Matias Heikkilä"
+  },
+  "CompletelyRegularSpace.zeroDimensionalSpace_of_cardinalMk_lt_continuum": {
+   "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+   "module": "Mathlib.Topology.Separation.CompletelyRegular",
+   "line": 210,
+   "end": 227,
+   "start": 210,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem CompletelyRegularSpace.zeroDimensionalSpace_of_cardinalMk_lt_continuum\n    [CompletelyRegularSpace X] (hX : .mk X < 𝔠) : ZeroDimensionalSpace X",
+   "code": "theorem CompletelyRegularSpace.zeroDimensionalSpace_of_cardinalMk_lt_continuum\n    [CompletelyRegularSpace X] (hX : .mk X < 𝔠) : ZeroDimensionalSpace X := by\n  rw [zeroDimensionalSpace_iff_isTopologicalBasis_isClopen]\n  refine isTopologicalBasis_of_isOpen_of_nhds (fun x s ↦ IsClopen.isOpen s) (fun x s hxs hs ↦ ?_)\n  choose f hf using completely_regular_isOpen x s hs hxs\n  obtain ⟨hfc, hf₀, hf₁⟩ := hf\n  let R := Set.range f\n  have hR : lift.{u, 0} (Cardinal.mk R) < lift.{0, u} 𝔠 := by\n    simpa [R] using mk_range_le_lift.trans_lt (lift_strictMono hX)\n  obtain ⟨r, hr⟩ : ∃ r : I, r ∈ Rᶜ := compl_nonempty_of_mk_lt_mk (by simpa using hR)\n  have hr' : ∀ (x : X), f x ≠ r := by simpa [R] using hr\n  have hrclopen : f ⁻¹' Iio r = f ⁻¹' Iic r := by\n    ext; simp [le_iff_lt_or_eq, hr']\n  refine ⟨f ⁻¹' Iio r, ⟨hrclopen ▸ isClosed_Iic.preimage hfc, isOpen_Iio.preimage hfc⟩, ?_, ?_⟩\n  · simp [hf₀, hrclopen]\n  · refine preimage_subset_iff.mpr (fun x ↦ ?_)\n    contrapose; intro hxs\n    simpa [hf₁ hxs] using le_one'",
    "copyright": "2023 Matias Heikkilä",
    "authors": "Matias Heikkilä"
   },
@@ -6042,6 +6146,19 @@
    "copyright": "2019 Reid Barton",
    "authors": "Johannes Hölzl, Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, Reid Barton"
   },
+  "Continuous.homeoOfEquivCompactToT2.t1_counterexample": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 647,
+   "end": 652,
+   "start": 640,
+   "kind": "theorem",
+   "doc": "A concrete counterexample shows that `Continuous.homeoOfEquivCompactToT2`\ncannot be generalized from `T2Space` to `T1Space`.\n\nLet `α = OnePoint ℕ` be the one-point compactification of `ℕ`, and let `β` be the same space\n`OnePoint ℕ` with the cofinite topology.  Then `α` is compact, `β` is T1, and the identity map\n`id : α → β` is a continuous equivalence that is not a homeomorphism.",
+   "statement": "theorem Continuous.homeoOfEquivCompactToT2.t1_counterexample :\n    ∃ (α β : Type) (_ : TopologicalSpace α) (_ : TopologicalSpace β),\n      CompactSpace α ∧ T1Space β ∧ ∃ f : α ≃ β, Continuous f ∧ ¬Continuous f.symm",
+   "code": "/-- A concrete counterexample shows that `Continuous.homeoOfEquivCompactToT2`\ncannot be generalized from `T2Space` to `T1Space`.\n\nLet `α = OnePoint ℕ` be the one-point compactification of `ℕ`, and let `β` be the same space\n`OnePoint ℕ` with the cofinite topology.  Then `α` is compact, `β` is T1, and the identity map\n`id : α → β` is a continuous equivalence that is not a homeomorphism.\n-/\ntheorem Continuous.homeoOfEquivCompactToT2.t1_counterexample :\n    ∃ (α β : Type) (_ : TopologicalSpace α) (_ : TopologicalSpace β),\n      CompactSpace α ∧ T1Space β ∧ ∃ f : α ≃ β, Continuous f ∧ ¬Continuous f.symm :=\n  ⟨OnePoint ℕ, CofiniteTopology (OnePoint ℕ), inferInstance, inferInstance, inferInstance,\n    inferInstance, CofiniteTopology.of, CofiniteTopology.continuous_of,\n    OnePoint.not_continuous_cofiniteTopology_of_symm⟩",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
   "Continuous.isClosedEmbedding": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
    "module": "Mathlib.Topology.Separation.Hausdorff",
@@ -6848,6 +6965,19 @@
    "copyright": "2019 Jan-David Salchow",
    "authors": "Jan-David Salchow, Sébastien Gouëzel, Jean Lo"
   },
+  "ContinuousMap.exists_disjoint_nonempty_clopen_cover_of_mem_nhds_diagonal": {
+   "file": "Mathlib/Topology/Separation/DisjointCover.lean",
+   "module": "Mathlib.Topology.Separation.DisjointCover",
+   "line": 128,
+   "end": 135,
+   "start": 123,
+   "kind": "lemma",
+   "doc": "For any continuous function `f : X → V`, with `X` profinite, and `S` a neighbourhood of the\ndiagonal in `V × V`, there exists a finite cover of `X` by pairwise-disjoint nonempty clopens, on\neach of which `f` varies within `S`.",
+   "statement": "lemma exists_disjoint_nonempty_clopen_cover_of_mem_nhds_diagonal (hS : S ∈ nhdsSet (diagonal V)) :\n    ∃ (n : ℕ) (D : Fin n → Clopens X), (∀ i, D i ≠ ⊥) ∧ (∀ i, ∀ y ∈ D i, ∀ z ∈ D i, (f y, f z) ∈ S)\n    ∧ (univ : Set X) ⊆ ⋃ i, D i ∧ Pairwise (Disjoint on D)",
+   "code": "/--\nFor any continuous function `f : X → V`, with `X` profinite, and `S` a neighbourhood of the\ndiagonal in `V × V`, there exists a finite cover of `X` by pairwise-disjoint nonempty clopens, on\neach of which `f` varies within `S`.\n-/\nlemma exists_disjoint_nonempty_clopen_cover_of_mem_nhds_diagonal (hS : S ∈ nhdsSet (diagonal V)) :\n    ∃ (n : ℕ) (D : Fin n → Clopens X), (∀ i, D i ≠ ⊥) ∧ (∀ i, ∀ y ∈ D i, ∀ z ∈ D i, (f y, f z) ∈ S)\n    ∧ (univ : Set X) ⊆ ⋃ i, D i ∧ Pairwise (Disjoint on D) := by\n  have : (f.prodMap f) ⁻¹' S ∈ nhdsSet (diagonal X) := by\n    rw [mem_nhdsSet_iff_forall] at hS ⊢\n    rintro ⟨x, y⟩ (rfl : x = y)\n    exact (map_continuous _).continuousAt.preimage_mem_nhds (hS _ rfl)\n  exact exists_finite_disjoint_nonempty_clopen_cover_of_mem_nhds_diagonal_of_profinite this",
+   "copyright": "2024 David Loeffler",
+   "authors": "David Loeffler"
+  },
   "ContinuousMap.exists_extension": {
    "file": "Mathlib/Topology/TietzeExtension.lean",
    "module": "Mathlib.Topology.TietzeExtension",
@@ -6860,6 +6990,32 @@
    "code": "/-- **Tietze extension theorem** for `TietzeExtension` spaces. Let `e` be a closed embedding of a\nnonempty topological space `X₁` into a normal topological space `X`. Let `f` be a continuous\nfunction on `X₁` with values in a `TietzeExtension` space `Y`. Then there exists a\ncontinuous function `g : C(X, Y)` such that `g ∘ e = f`. -/\ntheorem ContinuousMap.exists_extension (he : IsClosedEmbedding e) (f : C(X₁, Y)) :\n    ∃ (g : C(X, Y)), g.comp ⟨e, he.continuous⟩ = f := by\n  let e' : X₁ ≃ₜ Set.range e := he.isEmbedding.toHomeomorph\n  obtain ⟨g, hg⟩ := (f.comp e'.symm.toContinuousMap).exists_restrict_eq he.isClosed_range\n  exact ⟨g, by ext x; simpa using! congr($hg ⟨e' x, x, rfl⟩)⟩",
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov"
+  },
+  "ContinuousMap.exists_finite_approximation_of_mem_nhds_diagonal": {
+   "file": "Mathlib/Topology/Separation/DisjointCover.lean",
+   "module": "Mathlib.Topology.Separation.DisjointCover",
+   "line": 141,
+   "end": 155,
+   "start": 137,
+   "kind": "lemma",
+   "doc": "For any continuous function `f : X → V`, with `X` profinite, and `S` a neighbourhood of the\ndiagonal in `V × V`, the function `f` can be `S`-approximated by a function factoring through\n`Fin n`, for some `n`.",
+   "statement": "lemma exists_finite_approximation_of_mem_nhds_diagonal (hS : S ∈ nhdsSet (diagonal V)) :\n    ∃ (n : ℕ) (g : X → Fin n) (h : Fin n → V), Continuous g ∧ ∀ x, (f x, h (g x)) ∈ S",
+   "code": "/--\nFor any continuous function `f : X → V`, with `X` profinite, and `S` a neighbourhood of the\ndiagonal in `V × V`, the function `f` can be `S`-approximated by a function factoring through\n`Fin n`, for some `n`. -/\nlemma exists_finite_approximation_of_mem_nhds_diagonal (hS : S ∈ nhdsSet (diagonal V)) :\n    ∃ (n : ℕ) (g : X → Fin n) (h : Fin n → V), Continuous g ∧ ∀ x, (f x, h (g x)) ∈ S := by\n  obtain ⟨n, E, hEne, hES, hEuniv, hEdis⟩ :=\n    exists_disjoint_nonempty_clopen_cover_of_mem_nhds_diagonal f hS\n  have h_uniq (x) : ∃! i, x ∈ E i := by\n    refine match mem_iUnion.mp (hEuniv <| mem_univ x) with\n      | ⟨i, hi⟩ => ⟨i, hi, fun j hj ↦ hEdis.eq ?_⟩\n    simpa [← Clopens.coe_disjoint, not_disjoint_iff] using! ⟨x, hj, hi⟩\n  choose g hg hg' using h_uniq -- for each `x`, `g x` is the unique `i` such that `x ∈ E i`\n  have h_ex (i) : ∃ x, x ∈ E i := by\n    simpa [← SetLike.coe_set_eq] using! hEne i\n  choose r hr using h_ex -- for each `i`, choose an `r i ∈ E i`\n  refine ⟨n, g, f ∘ r, continuous_discrete_rng.mpr fun j ↦ ?_, fun x ↦ (hES _) _ (hg _) _ (hr _)⟩\n  convert (E j).isOpen\n  exact Set.ext fun x ↦ ⟨fun hj ↦ hj ▸ hg x, fun hx ↦ (hg' _ _ hx).symm⟩",
+   "copyright": "2024 David Loeffler",
+   "authors": "David Loeffler"
+  },
+  "ContinuousMap.exists_finite_sum_const_mulIndicator_approximation_of_mem_nhds_diagonal": {
+   "file": "Mathlib/Topology/Separation/DisjointCover.lean",
+   "module": "Mathlib.Topology.Separation.DisjointCover",
+   "line": 168,
+   "end": 176,
+   "start": 157,
+   "kind": "lemma",
+   "doc": "If `f` is a continuous map from a profinite space to a topological space with a commutative monoid\nstructure, then we can approximate `f` by finite products of indicator functions of clopen sets.\n\n(Note no compatibility is assumed between the monoid structure on `V` and the topology.)",
+   "statement": "lemma exists_finite_sum_const_mulIndicator_approximation_of_mem_nhds_diagonal [CommMonoid V]\n    (hS : S ∈ nhdsSet (diagonal V)) :\n    ∃ (n : ℕ) (U : Fin n → Clopens X) (v : Fin n → V),\n    ∀ x, (f x, ∏ n, mulIndicator (U n) (fun _ ↦ v n) x) ∈ S",
+   "code": "/--\nIf `f` is a continuous map from a profinite space to a topological space with a commutative monoid\nstructure, then we can approximate `f` by finite products of indicator functions of clopen sets.\n\n(Note no compatibility is assumed between the monoid structure on `V` and the topology.)\n-/\n@[to_additive /-- If `f` is a continuous map from a profinite space to a topological space with a\ncommutative additive monoid structure, then we can approximate `f` by finite sums of indicator\nfunctions of clopen sets.\n\n(Note no compatibility is assumed between the monoid structure on `V` and the topology.) -/]\nlemma exists_finite_sum_const_mulIndicator_approximation_of_mem_nhds_diagonal [CommMonoid V]\n    (hS : S ∈ nhdsSet (diagonal V)) :\n    ∃ (n : ℕ) (U : Fin n → Clopens X) (v : Fin n → V),\n    ∀ x, (f x, ∏ n, mulIndicator (U n) (fun _ ↦ v n) x) ∈ S := by\n  obtain ⟨n, g, h, hg, hgh⟩ := exists_finite_approximation_of_mem_nhds_diagonal f hS\n  refine ⟨n, fun i ↦ ⟨_, (isClopen_discrete {i}).preimage hg⟩, h, fun x ↦ ?_⟩\n  convert hgh x\n  exact (Fintype.prod_eq_single _ fun i hi ↦ mulIndicator_of_notMem hi.symm _).trans\n    (mulIndicator_of_mem rfl _)",
+   "copyright": "2024 David Loeffler",
+   "authors": "David Loeffler"
   },
   "ContinuousMap.exists_restrict_eq": {
    "file": "Mathlib/Topology/TietzeExtension.lean",
@@ -9138,6 +9294,45 @@
    "code": "theorem Equivalence.eqvGen_eq (h : Equivalence r) : EqvGen r = r :=\n  funext fun _ ↦ funext fun _ ↦ propext h.eqvGen_iff",
    "copyright": "2018 Johannes Hölzl",
    "authors": "Johannes Hölzl"
+  },
+  "ExtremallyDisconnected": {
+   "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+   "module": "Mathlib.Topology.ExtremallyDisconnected",
+   "line": 45,
+   "end": 47,
+   "start": 43,
+   "kind": "class",
+   "doc": "An extremally disconnected topological space is a space\nin which the closure of every open set is open.",
+   "statement": "class ExtremallyDisconnected : Prop",
+   "code": "/-- An extremally disconnected topological space is a space\nin which the closure of every open set is open. -/\nclass ExtremallyDisconnected : Prop where\n  /-- The closure of every open set is open. -/\n  open_closure : ∀ U : Set X, IsOpen U → IsOpen (closure U)",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin"
+  },
+  "ExtremallyDisconnected.disjoint_closure_of_disjoint_isOpen": {
+   "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+   "module": "Mathlib.Topology.ExtremallyDisconnected",
+   "line": 209,
+   "end": 212,
+   "start": 206,
+   "kind": "lemma",
+   "doc": "Lemma 2.2 in [Gleason, *Projective topological spaces*][gleason1958]:\nin an extremally disconnected space, if $U_1$ and $U_2$ are disjoint open sets,\nthen $\\overline{U_1}$ and $\\overline{U_2}$ are also disjoint.",
+   "statement": "lemma ExtremallyDisconnected.disjoint_closure_of_disjoint_isOpen [ExtremallyDisconnected A]\n    {U₁ U₂ : Set A} (h : Disjoint U₁ U₂) (hU₁ : IsOpen U₁) (hU₂ : IsOpen U₂) :\n    Disjoint (closure U₁) (closure U₂)",
+   "code": "/-- Lemma 2.2 in [Gleason, *Projective topological spaces*][gleason1958]:\nin an extremally disconnected space, if $U_1$ and $U_2$ are disjoint open sets,\nthen $\\overline{U_1}$ and $\\overline{U_2}$ are also disjoint. -/\nlemma ExtremallyDisconnected.disjoint_closure_of_disjoint_isOpen [ExtremallyDisconnected A]\n    {U₁ U₂ : Set A} (h : Disjoint U₁ U₂) (hU₁ : IsOpen U₁) (hU₂ : IsOpen U₂) :\n    Disjoint (closure U₁) (closure U₂) :=\n  (h.closure_right hU₁).closure_left <| open_closure U₂ hU₂",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin"
+  },
+  "ExtremallyDisconnected.homeoCompactToT2": {
+   "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+   "module": "Mathlib.Topology.ExtremallyDisconnected",
+   "line": 248,
+   "end": 252,
+   "start": 245,
+   "kind": "def",
+   "doc": "Lemma 2.3 in [Gleason, *Projective topological spaces*][gleason1958]:\na continuous surjection from a compact Hausdorff space to an extremally disconnected Hausdorff space\nsatisfying the \"Zorn subset condition\" is a homeomorphism.",
+   "statement": "noncomputable def ExtremallyDisconnected.homeoCompactToT2 [ExtremallyDisconnected A] [T2Space A]\n    [T2Space E] [CompactSpace E] {ρ : E → A} (ρ_cont : Continuous ρ) (ρ_surj : ρ.Surjective)\n    (zorn_subset : ∀ E₀ : Set E, E₀ ≠ univ → IsClosed E₀ → ρ '' E₀ ≠ univ) : E ≃ₜ A",
+   "code": "/-- Lemma 2.3 in [Gleason, *Projective topological spaces*][gleason1958]:\na continuous surjection from a compact Hausdorff space to an extremally disconnected Hausdorff space\nsatisfying the \"Zorn subset condition\" is a homeomorphism. -/\nnoncomputable def ExtremallyDisconnected.homeoCompactToT2 [ExtremallyDisconnected A] [T2Space A]\n    [T2Space E] [CompactSpace E] {ρ : E → A} (ρ_cont : Continuous ρ) (ρ_surj : ρ.Surjective)\n    (zorn_subset : ∀ E₀ : Set E, E₀ ≠ univ → IsClosed E₀ → ρ '' E₀ ≠ univ) : E ≃ₜ A :=\n  ρ_cont.homeoOfEquivCompactToT2\n    (f := Equiv.ofBijective ρ ⟨homeoCompactToT2_injective ρ_cont ρ_surj zorn_subset, ρ_surj⟩)",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin"
   },
   "Filter": {
    "file": "Mathlib/Order/Filter/Defs.lean",
@@ -18241,6 +18436,19 @@
    "code": "/-- Multiplication from the right in a topological group as a homeomorphism. -/\n@[to_additive /-- Addition from the right in a topological additive group as a homeomorphism. -/]\nprotected def Homeomorph.mulRight (a : G) : G ≃ₜ G :=\n  { Equiv.mulRight a with }",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "Homeomorph.onePointCongr": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 631,
+   "end": 636,
+   "start": 628,
+   "kind": "def",
+   "doc": "Extend a homeomorphism of topological spaces\nto the homeomorphism of their one point compactifications.",
+   "statement": "def onePointCongr (h : X ≃ₜ Y) : OnePoint X ≃ₜ OnePoint Y",
+   "code": "/-- Extend a homeomorphism of topological spaces\nto the homeomorphism of their one point compactifications. -/\n@[simps]\ndef onePointCongr (h : X ≃ₜ Y) : OnePoint X ≃ₜ OnePoint Y where\n  __ := h.toEquiv.withTopCongr\n  toFun := OnePoint.map h\n  invFun := OnePoint.map h.symm\n  continuous_toFun := continuous_map (map_continuous h) h.map_coclosedCompact.le\n  continuous_invFun := continuous_map (map_continuous h.symm) h.symm.map_coclosedCompact.le",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
   },
   "Homeomorph.paracompactSpace_iff": {
    "file": "Mathlib/Topology/Compactness/Paracompact.lean",
@@ -28626,6 +28834,448 @@
    "copyright": "2019 Minchao Wu",
    "authors": "Minchao Wu, Mario Carneiro"
   },
+  "OnePoint": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 56,
+   "end": 57,
+   "start": 55,
+   "kind": "def",
+   "doc": "The one-point extension of an arbitrary topological space `X`",
+   "statement": "def OnePoint (X : Type*)",
+   "code": "/-- The one-point extension of an arbitrary topological space `X` -/\ndef OnePoint (X : Type*) :=\n  Option X",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.continuousAt_infty": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 360,
+   "end": 363,
+   "start": 360,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem continuousAt_infty {Y : Type*} [TopologicalSpace Y] {f : OnePoint X → Y} :\n    ContinuousAt f ∞ ↔\n      ∀ s ∈ 𝓝 (f ∞), ∃ t : Set X, IsClosed t ∧ IsCompact t ∧ MapsTo (f ∘ (↑)) tᶜ s",
+   "code": "theorem continuousAt_infty {Y : Type*} [TopologicalSpace Y] {f : OnePoint X → Y} :\n    ContinuousAt f ∞ ↔\n      ∀ s ∈ 𝓝 (f ∞), ∃ t : Set X, IsClosed t ∧ IsCompact t ∧ MapsTo (f ∘ (↑)) tᶜ s :=\n  continuousAt_infty'.trans <| by simp only [hasBasis_coclosedCompact.tendsto_left_iff, and_assoc]",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.continuousMapDiscreteEquiv": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 404,
+   "end": 421,
+   "start": 400,
+   "kind": "def",
+   "doc": "Continuous maps out of the one point compactification of an infinite discrete space to a Hausdorff\nspace correspond bijectively to \"convergent\" maps out of the discrete space.",
+   "statement": "noncomputable def continuousMapDiscreteEquiv (Y : Type*) [DiscreteTopology X] [TopologicalSpace Y]\n    [T2Space Y] [Infinite X] :\n    C(OnePoint X, Y) ≃ { f : X → Y // ∃ L, Tendsto (fun x : X ↦ f x) cofinite (𝓝 L) }",
+   "code": "/--\nContinuous maps out of the one point compactification of an infinite discrete space to a Hausdorff\nspace correspond bijectively to \"convergent\" maps out of the discrete space.\n-/\nnoncomputable def continuousMapDiscreteEquiv (Y : Type*) [DiscreteTopology X] [TopologicalSpace Y]\n    [T2Space Y] [Infinite X] :\n    C(OnePoint X, Y) ≃ { f : X → Y // ∃ L, Tendsto (fun x : X ↦ f x) cofinite (𝓝 L) } where\n  toFun f := ⟨(f ·), ⟨f ∞, continuous_iff_from_discrete _ |>.mp (map_continuous f)⟩⟩\n  invFun f :=\n    { toFun := fun x => match x with\n        | ∞ => Classical.choose f.property\n        | some x => f.val x\n      continuous_toFun :=\n        continuous_iff_from_discrete _ |>.mpr <| Classical.choose_spec f.property }\n  left_inv f := by\n    ext x\n    refine OnePoint.rec ?_ ?_ x\n    · refine tendsto_nhds_unique ?_ (continuous_iff_from_discrete _ |>.mp <| map_continuous f)\n      let f' : { f : X → Y // ∃ L, Tendsto (fun x : X ↦ f x) cofinite (𝓝 L) } :=\n        ⟨fun x ↦ f x, ⟨f ∞, continuous_iff_from_discrete f |>.mp <| map_continuous f⟩⟩\n      exact Classical.choose_spec f'.property\n    · simp",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.continuousMapMk": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 378,
+   "end": 383,
+   "start": 374,
+   "kind": "def",
+   "doc": "A constructor for continuous maps out of a one point compactification, given a continuous map from\nthe underlying space and a limit value at infinity.",
+   "statement": "def continuousMapMk {Y : Type*} [TopologicalSpace Y] (f : C(X, Y)) (y : Y)\n    (h : Tendsto f (coclosedCompact X) (𝓝 y)) : C(OnePoint X, Y)",
+   "code": "/--\nA constructor for continuous maps out of a one point compactification, given a continuous map from\nthe underlying space and a limit value at infinity.\n-/\ndef continuousMapMk {Y : Type*} [TopologicalSpace Y] (f : C(X, Y)) (y : Y)\n    (h : Tendsto f (coclosedCompact X) (𝓝 y)) : C(OnePoint X, Y) where\n  toFun x := x.elim y f\n  continuous_toFun := by\n    rw [continuous_iff]\n    refine ⟨h, f.continuous⟩",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.continuousMapNatEquiv": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 440,
+   "end": 444,
+   "start": 436,
+   "kind": "def",
+   "doc": "Continuous maps out of the one point compactification of `ℕ` to a Hausdorff space `Y` correspond\nbijectively to convergent sequences in `Y`.",
+   "statement": "noncomputable def continuousMapNatEquiv (Y : Type*) [TopologicalSpace Y] [T2Space Y] :\n    C(OnePoint ℕ, Y) ≃ { f : ℕ → Y // ∃ L, Tendsto (f ·) atTop (𝓝 L) }",
+   "code": "/--\nContinuous maps out of the one point compactification of `ℕ` to a Hausdorff space `Y` correspond\nbijectively to convergent sequences in `Y`.\n-/\nnoncomputable def continuousMapNatEquiv (Y : Type*) [TopologicalSpace Y] [T2Space Y] :\n    C(OnePoint ℕ, Y) ≃ { f : ℕ → Y // ∃ L, Tendsto (f ·) atTop (𝓝 L) } := by\n  refine (continuousMapDiscreteEquiv ℕ Y).trans {\n    toFun := fun ⟨f, hf⟩ ↦ ⟨f, by rwa [← Nat.cofinite_eq_atTop]⟩\n    invFun := fun ⟨f, hf⟩ ↦ ⟨f, by rwa [Nat.cofinite_eq_atTop]⟩ }",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.continuous_iff": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 369,
+   "end": 372,
+   "start": 369,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma continuous_iff {Y : Type*} [TopologicalSpace Y] (f : OnePoint X → Y) : Continuous f ↔\n    Tendsto (fun x : X ↦ f x) (coclosedCompact X) (𝓝 (f ∞)) ∧ Continuous (fun x : X ↦ f x)",
+   "code": "lemma continuous_iff {Y : Type*} [TopologicalSpace Y] (f : OnePoint X → Y) : Continuous f ↔\n    Tendsto (fun x : X ↦ f x) (coclosedCompact X) (𝓝 (f ∞)) ∧ Continuous (fun x : X ↦ f x) := by\n  simp only [continuous_iff_continuousAt, OnePoint.forall, continuousAt_coe, continuousAt_infty',\n    Function.comp_def]",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.continuous_iff_from_discrete": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 385,
+   "end": 388,
+   "start": 385,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma continuous_iff_from_discrete {Y : Type*} [TopologicalSpace Y]\n    [DiscreteTopology X] (f : OnePoint X → Y) :\n    Continuous f ↔ Tendsto (fun x : X ↦ f x) cofinite (𝓝 (f ∞))",
+   "code": "lemma continuous_iff_from_discrete {Y : Type*} [TopologicalSpace Y]\n    [DiscreteTopology X] (f : OnePoint X → Y) :\n    Continuous f ↔ Tendsto (fun x : X ↦ f x) cofinite (𝓝 (f ∞)) := by\n  simp [continuous_iff, cocompact_eq_cofinite, continuous_of_discreteTopology]",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.continuous_iff_from_nat": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 423,
+   "end": 425,
+   "start": 423,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma continuous_iff_from_nat {Y : Type*} [TopologicalSpace Y] (f : OnePoint ℕ → Y) :\n    Continuous f ↔ Tendsto (fun x : ℕ ↦ f x) atTop (𝓝 (f ∞))",
+   "code": "lemma continuous_iff_from_nat {Y : Type*} [TopologicalSpace Y] (f : OnePoint ℕ → Y) :\n    Continuous f ↔ Tendsto (fun x : ℕ ↦ f x) atTop (𝓝 (f ∞)) := by\n  rw [continuous_iff_from_discrete, Nat.cofinite_eq_atTop]",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.continuous_map": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 484,
+   "end": 487,
+   "start": 484,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem continuous_map [TopologicalSpace Y] {f : X → Y} (hc : Continuous f)\n    (h : Tendsto f (coclosedCompact X) (coclosedCompact Y)) :\n    Continuous (OnePoint.map f)",
+   "code": "theorem continuous_map [TopologicalSpace Y] {f : X → Y} (hc : Continuous f)\n    (h : Tendsto f (coclosedCompact X) (coclosedCompact Y)) :\n    Continuous (OnePoint.map f) :=\n  continuous_map_iff.mpr ⟨hc, h⟩",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.continuous_map_iff": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 477,
+   "end": 482,
+   "start": 477,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem continuous_map_iff [TopologicalSpace Y] {f : X → Y} :\n    Continuous (OnePoint.map f) ↔\n      Continuous f ∧ Tendsto f (coclosedCompact X) (coclosedCompact Y)",
+   "code": "theorem continuous_map_iff [TopologicalSpace Y] {f : X → Y} :\n    Continuous (OnePoint.map f) ↔\n      Continuous f ∧ Tendsto f (coclosedCompact X) (coclosedCompact Y) := by\n  simp_rw [continuous_iff, map_some, ← comap_coe_nhds_infty, tendsto_comap_iff, map_infty,\n    isOpenEmbedding_coe.isInducing.continuous_iff (Y := Y)]\n  exact and_comm",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.denseRange_coe": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 448,
+   "end": 450,
+   "start": 446,
+   "kind": "theorem",
+   "doc": "If `X` is not a compact space, then the natural embedding `X → OnePoint X` has dense range.",
+   "statement": "theorem denseRange_coe [NoncompactSpace X] : DenseRange ((↑) : X → OnePoint X)",
+   "code": "/-- If `X` is not a compact space, then the natural embedding `X → OnePoint X` has dense range.\n-/\ntheorem denseRange_coe [NoncompactSpace X] : DenseRange ((↑) : X → OnePoint X) := by\n  rw [DenseRange, ← compl_infty]\n  exact dense_compl_singleton _",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.equivOfIsEmbeddingOfRangeEq": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 582,
+   "end": 606,
+   "start": 580,
+   "kind": "def",
+   "doc": "If `f` embeds `X` into a compact Hausdorff space `Y`, and has exactly one point outside its\nrange, then `(Y, f)` is the one-point compactification of `X`.",
+   "statement": "noncomputable def equivOfIsEmbeddingOfRangeEq :\n    OnePoint X ≃ₜ Y",
+   "code": "/-- If `f` embeds `X` into a compact Hausdorff space `Y`, and has exactly one point outside its\nrange, then `(Y, f)` is the one-point compactification of `X`. -/\nnoncomputable def equivOfIsEmbeddingOfRangeEq :\n    OnePoint X ≃ₜ Y :=\n  have _i := hf.t2Space\n  have : Tendsto f (coclosedCompact X) (𝓝 y) := by\n    rw [coclosedCompact_eq_cocompact, hasBasis_cocompact.tendsto_left_iff]\n    intro N hN\n    obtain ⟨U, hU₁, hU₂, hU₃⟩ := mem_nhds_iff.mp hN\n    refine ⟨f⁻¹' Uᶜ, ?_, by simpa using (mapsTo_preimage f U).mono_right hU₁⟩\n    rw [hf.isCompact_iff, image_preimage_eq_iff.mpr (by simpa [hy])]\n    exact (isClosed_compl_iff.mpr hU₂).isCompact\n  let e : OnePoint X ≃ Y :=\n    { toFun := fun p ↦ p.elim y f\n      invFun := fun q ↦ if hq : q = y then ∞ else ↑(show q ∈ range f by simpa [hy]).choose\n      left_inv := fun p ↦ by\n        induction p using OnePoint.rec with\n        | infty => simp\n        | coe p =>\n          have hp : f p ≠ y := by simpa [hy] using mem_range_self (f := f) p\n          simpa [hp] using hf.injective (mem_range_self p).choose_spec\n      right_inv := fun q ↦ by\n        rcases eq_or_ne q y with rfl | hq\n        · simp\n        · have hq' : q ∈ range f := by simpa [hy]\n          simpa [hq] using hq'.choose_spec }\n  Continuous.homeoOfEquivCompactToT2 <| (continuous_iff e).mpr ⟨this, hf.continuous⟩",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.equivOfIsEmbeddingOfRangeEq_apply_coe": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 609,
+   "end": 611,
+   "start": 608,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma equivOfIsEmbeddingOfRangeEq_apply_coe (x : X) :\n    equivOfIsEmbeddingOfRangeEq y f hf hy x = f x",
+   "code": "@[simp]\nlemma equivOfIsEmbeddingOfRangeEq_apply_coe (x : X) :\n    equivOfIsEmbeddingOfRangeEq y f hf hy x = f x :=\n  rfl",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.equivOfIsEmbeddingOfRangeEq_apply_infty": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 614,
+   "end": 616,
+   "start": 613,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma equivOfIsEmbeddingOfRangeEq_apply_infty :\n    equivOfIsEmbeddingOfRangeEq y f hf hy ∞ = y",
+   "code": "@[simp]\nlemma equivOfIsEmbeddingOfRangeEq_apply_infty :\n    equivOfIsEmbeddingOfRangeEq y f hf hy ∞ = y :=\n  rfl",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.hasBasis_nhds_infty": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 326,
+   "end": 330,
+   "start": 326,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem hasBasis_nhds_infty :\n    (𝓝 (∞ : OnePoint X)).HasBasis (fun s : Set X => IsClosed s ∧ IsCompact s) fun s =>\n      (↑) '' sᶜ ∪ {∞}",
+   "code": "theorem hasBasis_nhds_infty :\n    (𝓝 (∞ : OnePoint X)).HasBasis (fun s : Set X => IsClosed s ∧ IsCompact s) fun s =>\n      (↑) '' sᶜ ∪ {∞} := by\n  rw [nhds_infty_eq]\n  exact (hasBasis_coclosedCompact.map _).sup_pure _",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.infty": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 69,
+   "end": 69,
+   "start": 68,
+   "kind": "def",
+   "doc": "The point at infinity",
+   "statement": "@[match_pattern] def infty : OnePoint X",
+   "code": "/-- The point at infinity -/\n@[match_pattern] def infty : OnePoint X := none",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.inseparable_coe": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 460,
+   "end": 461,
+   "start": 459,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem inseparable_coe {x y : X} : Inseparable (x : OnePoint X) y ↔ Inseparable x y",
+   "code": "@[simp, norm_cast]\ntheorem inseparable_coe {x y : X} : Inseparable (x : OnePoint X) y ↔ Inseparable x y :=\n  isOpenEmbedding_coe.isInducing.inseparable_iff",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.inseparable_iff": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 472,
+   "end": 475,
+   "start": 472,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem inseparable_iff {x y : OnePoint X} :\n    Inseparable x y ↔ x = ∞ ∧ y = ∞ ∨ ∃ x' : X, x = x' ∧ ∃ y' : X, y = y' ∧ Inseparable x' y'",
+   "code": "theorem inseparable_iff {x y : OnePoint X} :\n    Inseparable x y ↔ x = ∞ ∧ y = ∞ ∨ ∃ x' : X, x = x' ∧ ∃ y' : X, y = y' ∧ Inseparable x' y' := by\n  induction x using OnePoint.rec <;> induction y using OnePoint.rec <;>\n    simp [not_inseparable_infty_coe, not_inseparable_coe_infty, coe_eq_coe, Inseparable.refl]",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.isClosed_iff_of_mem": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 236,
+   "end": 238,
+   "start": 236,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isClosed_iff_of_mem (h : ∞ ∈ s) : IsClosed s ↔ IsClosed ((↑) ⁻¹' s : Set X)",
+   "code": "theorem isClosed_iff_of_mem (h : ∞ ∈ s) : IsClosed s ↔ IsClosed ((↑) ⁻¹' s : Set X) := by\n  have : ∞ ∉ sᶜ := fun H => H h\n  rw [← isOpen_compl_iff, isOpen_iff_of_notMem this, ← isOpen_compl_iff, preimage_compl]",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.isClosed_iff_of_notMem": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 240,
+   "end": 242,
+   "start": 240,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isClosed_iff_of_notMem (h : ∞ ∉ s) :\n    IsClosed s ↔ IsClosed ((↑) ⁻¹' s : Set X) ∧ IsCompact ((↑) ⁻¹' s : Set X)",
+   "code": "theorem isClosed_iff_of_notMem (h : ∞ ∉ s) :\n    IsClosed s ↔ IsClosed ((↑) ⁻¹' s : Set X) ∧ IsCompact ((↑) ⁻¹' s : Set X) := by\n  rw [← isOpen_compl_iff, isOpen_iff_of_mem (mem_compl h), ← preimage_compl, compl_compl]",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.isClosed_image_coe": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 254,
+   "end": 256,
+   "start": 253,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isClosed_image_coe {s : Set X} :\n    IsClosed ((↑) '' s : Set (OnePoint X)) ↔ IsClosed s ∧ IsCompact s",
+   "code": "@[simp]\ntheorem isClosed_image_coe {s : Set X} :\n    IsClosed ((↑) '' s : Set (OnePoint X)) ↔ IsClosed s ∧ IsCompact s := by\n  rw [← isOpen_compl_iff, isOpen_compl_image_coe]",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.isClosed_infty": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 279,
+   "end": 281,
+   "start": 279,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isClosed_infty : IsClosed ({∞} : Set (OnePoint X))",
+   "code": "theorem isClosed_infty : IsClosed ({∞} : Set (OnePoint X)) := by\n  rw [← compl_range_coe, isClosed_compl_iff]\n  exact isOpen_range_coe",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.isDenseEmbedding_coe": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 452,
+   "end": 453,
+   "start": 452,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isDenseEmbedding_coe [NoncompactSpace X] : IsDenseEmbedding ((↑) : X → OnePoint X)",
+   "code": "theorem isDenseEmbedding_coe [NoncompactSpace X] : IsDenseEmbedding ((↑) : X → OnePoint X) :=\n  { isOpenEmbedding_coe with dense := denseRange_coe }",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.isOpenEmbedding_coe": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 273,
+   "end": 274,
+   "start": 273,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isOpenEmbedding_coe : IsOpenEmbedding ((↑) : X → OnePoint X)",
+   "code": "theorem isOpenEmbedding_coe : IsOpenEmbedding ((↑) : X → OnePoint X) :=\n  .of_continuous_injective_isOpenMap continuous_coe coe_injective isOpenMap_coe",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.isOpen_compl_image_coe": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 248,
+   "end": 251,
+   "start": 248,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isOpen_compl_image_coe {s : Set X} :\n    IsOpen ((↑) '' s : Set (OnePoint X))ᶜ ↔ IsClosed s ∧ IsCompact s",
+   "code": "theorem isOpen_compl_image_coe {s : Set X} :\n    IsOpen ((↑) '' s : Set (OnePoint X))ᶜ ↔ IsClosed s ∧ IsCompact s := by\n  rw [isOpen_iff_of_mem, ← preimage_compl, compl_compl, preimage_image_eq _ coe_injective]\n  exact infty_notMem_image_coe",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.isOpen_def": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 221,
+   "end": 223,
+   "start": 221,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isOpen_def :\n    IsOpen s ↔ (∞ ∈ s → IsCompact ((↑) ⁻¹' s : Set X)ᶜ) ∧ IsOpen ((↑) ⁻¹' s : Set X)",
+   "code": "theorem isOpen_def :\n    IsOpen s ↔ (∞ ∈ s → IsCompact ((↑) ⁻¹' s : Set X)ᶜ) ∧ IsOpen ((↑) ⁻¹' s : Set X) :=\n  Iff.rfl",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.isOpen_iff_of_mem": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 229,
+   "end": 231,
+   "start": 229,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isOpen_iff_of_mem (h : ∞ ∈ s) :\n    IsOpen s ↔ IsClosed ((↑) ⁻¹' s : Set X)ᶜ ∧ IsCompact ((↑) ⁻¹' s : Set X)ᶜ",
+   "code": "theorem isOpen_iff_of_mem (h : ∞ ∈ s) :\n    IsOpen s ↔ IsClosed ((↑) ⁻¹' s : Set X)ᶜ ∧ IsCompact ((↑) ⁻¹' s : Set X)ᶜ := by\n  simp only [isOpen_iff_of_mem' h, isClosed_compl_iff, and_comm]",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.isOpen_iff_of_notMem": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 233,
+   "end": 234,
+   "start": 233,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isOpen_iff_of_notMem (h : ∞ ∉ s) : IsOpen s ↔ IsOpen ((↑) ⁻¹' s : Set X)",
+   "code": "theorem isOpen_iff_of_notMem (h : ∞ ∉ s) : IsOpen s ↔ IsOpen ((↑) ⁻¹' s : Set X) := by\n  simp [isOpen_def, h]",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.map": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 174,
+   "end": 175,
+   "start": 172,
+   "kind": "def",
+   "doc": "Extend a map `f : X → Y` to a map `OnePoint X → OnePoint Y`\nby sending infinity to infinity.",
+   "statement": "protected def map (f : X → Y) : OnePoint X → OnePoint Y",
+   "code": "/-- Extend a map `f : X → Y` to a map `OnePoint X → OnePoint Y`\nby sending infinity to infinity. -/\nprotected def map (f : X → Y) : OnePoint X → OnePoint Y :=\n  Option.map f",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.map_comp": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 181,
+   "end": 183,
+   "start": 181,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem map_comp {Z : Type*} (f : Y → Z) (g : X → Y) :\n    OnePoint.map (f ∘ g) = OnePoint.map f ∘ OnePoint.map g",
+   "code": "theorem map_comp {Z : Type*} (f : Y → Z) (g : X → Y) :\n    OnePoint.map (f ∘ g) = OnePoint.map f ∘ OnePoint.map g :=\n  (Option.map_comp_map _ _).symm",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.map_id": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 179,
+   "end": 179,
+   "start": 179,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "@[simp] theorem map_id : OnePoint.map (id : X → X) = id",
+   "code": "@[simp] theorem map_id : OnePoint.map (id : X → X) = id := Option.map_id",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.nhds_infty_eq": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 319,
+   "end": 320,
+   "start": 319,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem nhds_infty_eq : 𝓝 (∞ : OnePoint X) = map (↑) (coclosedCompact X) ⊔ pure ∞",
+   "code": "theorem nhds_infty_eq : 𝓝 (∞ : OnePoint X) = map (↑) (coclosedCompact X) ⊔ pure ∞ := by\n  rw [← nhdsNE_infty_eq, nhdsNE_sup_pure]",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.not_continuous_cofiniteTopology_of_symm": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 551,
+   "end": 557,
+   "start": 549,
+   "kind": "theorem",
+   "doc": "If `X` is an infinite type with discrete topology (e.g., `ℕ`), then the identity map from\n`CofiniteTopology (OnePoint X)` to `OnePoint X` is not continuous.",
+   "statement": "theorem not_continuous_cofiniteTopology_of_symm [Infinite X] [DiscreteTopology X] :\n    ¬Continuous (@CofiniteTopology.of (OnePoint X)).symm",
+   "code": "/-- If `X` is an infinite type with discrete topology (e.g., `ℕ`), then the identity map from\n`CofiniteTopology (OnePoint X)` to `OnePoint X` is not continuous. -/\ntheorem not_continuous_cofiniteTopology_of_symm [Infinite X] [DiscreteTopology X] :\n    ¬Continuous (@CofiniteTopology.of (OnePoint X)).symm := by\n  inhabit X\n  simp only [continuous_iff_continuousAt, ContinuousAt, not_forall]\n  use CofiniteTopology.of ↑(default : X)\n  simpa [nhds_coe_eq, nhds_discrete, CofiniteTopology.nhds_eq, Equiv.symm_apply_eq,\n    Set.compl_def, Set.mem_singleton_iff] using (finite_singleton _).infinite_compl",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
+  "OnePoint.not_inseparable_infty_coe": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Basic",
+   "line": 466,
+   "end": 467,
+   "start": 466,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem not_inseparable_infty_coe {x : X} : ¬Inseparable ∞ (x : OnePoint X)",
+   "code": "theorem not_inseparable_infty_coe {x : X} : ¬Inseparable ∞ (x : OnePoint X) := fun h =>\n  not_specializes_infty_coe h.specializes",
+   "copyright": "2021 Yourong Zang",
+   "authors": "Yourong Zang, Yury Kudryashov"
+  },
   "OpenNormalSubgroup.instSemilatticeInfOpenNormalSubgroup": {
    "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
    "module": "Mathlib.Topology.Algebra.OpenSubgroup",
@@ -35941,6 +36591,19 @@
    "copyright": "2017 Mario Carneiro",
    "authors": "Mario Carneiro"
   },
+  "PreStoneCech": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 230,
+   "end": 231,
+   "start": 228,
+   "kind": "def",
+   "doc": "Auxiliary construction towards the Stone-Čech compactification of a topological space.\nIt should not be used after the Stone-Čech compactification is constructed.",
+   "statement": "def PreStoneCech : Type u",
+   "code": "/-- Auxiliary construction towards the Stone-Čech compactification of a topological space.\nIt should not be used after the Stone-Čech compactification is constructed. -/\ndef PreStoneCech : Type u :=\n  Quot fun F G : Ultrafilter α ↦ ∃ x, (F : Filter α) ≤ 𝓝 x ∧ (G : Filter α) ≤ 𝓝 x",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
   "Preorder.topology": {
    "file": "Mathlib/Topology/Order/Basic.lean",
    "module": "Mathlib.Topology.Order.Basic",
@@ -38827,6 +39490,19 @@
    "copyright": "2021 Aaron Anderson",
    "authors": "Aaron Anderson, Gabin Kolly"
   },
+  "Set.Countable.zeroDimensionalSpace": {
+   "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+   "module": "Mathlib.Topology.Separation.CompletelyRegular",
+   "line": 242,
+   "end": 245,
+   "start": 242,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "protected lemma _root_.Set.Countable.zeroDimensionalSpace [CompletelyRegularSpace X]\n    {s : Set X} (h : s.Countable) : ZeroDimensionalSpace s",
+   "code": "protected lemma _root_.Set.Countable.zeroDimensionalSpace [CompletelyRegularSpace X]\n    {s : Set X} (h : s.Countable) : ZeroDimensionalSpace s :=\n  have := h.to_subtype\n  inferInstance",
+   "copyright": "2023 Matias Heikkilä",
+   "authors": "Matias Heikkilä"
+  },
   "Set.Definable": {
    "file": "Mathlib/ModelTheory/Definability.lean",
    "module": "Mathlib.ModelTheory.Definability",
@@ -40233,6 +40909,45 @@
    "code": "theorem tr_reaches_rev {σ₁ σ₂ f₁ f₂} {tr : σ₁ → σ₂ → Prop} (H : Respects f₁ f₂ tr) {a₁ a₂}\n    (aa : tr a₁ a₂) {b₂} (ab : Reaches f₂ a₂ b₂) :\n    ∃ c₁ c₂, Reaches f₂ b₂ c₂ ∧ tr c₁ c₂ ∧ Reaches f₁ a₁ c₁ := by\n  induction ab with\n  | refl => exact ⟨_, _, ReflTransGen.refl, aa, ReflTransGen.refl⟩\n  | tail _ cd IH =>\n    rcases IH with ⟨e₁, e₂, ce, ee, ae⟩\n    rcases ReflTransGen.cases_head ce with (rfl | ⟨d', cd', de⟩)\n    · have := H ee\n      revert this\n      rcases eg : f₁ e₁ with - | g₁ <;> simp only [and_imp, exists_imp]\n      · intro c0\n        cases cd.symm.trans c0\n      · intro g₂ gg cg\n        rcases TransGen.head'_iff.1 cg with ⟨d', cd', dg⟩\n        cases Option.mem_unique cd cd'\n        exact ⟨_, _, dg, gg, ae.tail eg⟩\n    · cases Option.mem_unique cd cd'\n      exact ⟨_, _, de, ee, ae⟩",
    "copyright": "2025 Mario Carneiro",
    "authors": "Mario Carneiro, Pim Spelier, Daan van Gent"
+  },
+  "StoneCech": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 323,
+   "end": 324,
+   "start": 322,
+   "kind": "def",
+   "doc": "The Stone-Čech compactification of a topological space.",
+   "statement": "def StoneCech : Type u",
+   "code": "/-- The Stone-Čech compactification of a topological space. -/\ndef StoneCech : Type u :=\n  T2Quotient (PreStoneCech α)",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "StoneCech.projective": {
+   "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+   "module": "Mathlib.Topology.ExtremallyDisconnected",
+   "line": 86,
+   "end": 95,
+   "start": 86,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem StoneCech.projective [DiscreteTopology X] : CompactT2.Projective (StoneCech X)",
+   "code": "theorem StoneCech.projective [DiscreteTopology X] : CompactT2.Projective (StoneCech X) := by\n  intro Y Z _tsY _tsZ _csY _t2Y _csZ _csZ f g hf hg g_sur\n  let s : Z → Y := fun z => Classical.choose <| g_sur z\n  have hs : g ∘ s = id := funext fun z => Classical.choose_spec (g_sur z)\n  let t := s ∘ f ∘ stoneCechUnit\n  have ht : Continuous t := continuous_of_discreteTopology\n  let h : StoneCech X → Y := stoneCechExtend ht\n  have hh : Continuous h := continuous_stoneCechExtend ht\n  refine ⟨h, hh, denseRange_stoneCechUnit.equalizer (hg.comp hh) hf ?_⟩\n  rw [comp_assoc, stoneCechExtend_extends ht, ← comp_assoc, hs, id_comp]",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin"
+  },
+  "Stonean.stoneCechObj": {
+   "file": "Mathlib/Topology/Category/Stonean/Adjunctions.lean",
+   "module": "Mathlib.Topology.Category.Stonean.Adjunctions",
+   "line": 30,
+   "end": 35,
+   "start": 29,
+   "kind": "def",
+   "doc": "The object part of the compactification functor from types to Stonean spaces.",
+   "statement": "def stoneCechObj (X : Type u) : Stonean",
+   "code": "/-- The object part of the compactification functor from types to Stonean spaces. -/\ndef stoneCechObj (X : Type u) : Stonean :=\n  letI : TopologicalSpace X := ⊥\n  haveI : DiscreteTopology X := ⟨rfl⟩\n  haveI : ExtremallyDisconnected (StoneCech X) :=\n    CompactT2.Projective.extremallyDisconnected StoneCech.projective\n  of (StoneCech X)",
+   "copyright": "2023 Dagur Asgeirsson",
+   "authors": "Dagur Asgeirsson"
   },
   "StrictMono": {
    "file": "Mathlib/Order/Monotone/Defs.lean",
@@ -41805,6 +42520,32 @@
    "code": "theorem denseRange_iff_restrictPreimage :\n    DenseRange f ↔ ∀ i, DenseRange ((U i).carrier.restrictPreimage f) := by\n  simp_rw [denseRange_iff_closure_range, Set.range_restrictPreimage,\n    ← (U _).is_open'.isOpenEmbedding_subtypeVal.isOpenMap.preimage_closure_eq_closure_preimage\n      continuous_subtypeVal]\n  simp only [Opens.carrier_eq_coe, SetLike.coe_sort_coe, preimage_eq_univ_iff,\n    Subtype.range_coe_subtype, SetLike.mem_coe]\n  rw [← iUnion_subset_iff, ← Set.univ_subset_iff, iff_iff_eq]\n  congr 1\n  exact hU.iSup_set_eq_univ.symm",
    "copyright": "2022 Andrew Yang",
    "authors": "Andrew Yang"
+  },
+  "TopologicalSpace.IsOpenCover.exists_finite_clopen_cover": {
+   "file": "Mathlib/Topology/Separation/DisjointCover.lean",
+   "module": "Mathlib.Topology.Separation.DisjointCover",
+   "line": 41,
+   "end": 53,
+   "start": 40,
+   "kind": "lemma",
+   "doc": "Any open cover of a profinite space can be refined to a finite cover by clopens.",
+   "statement": "lemma exists_finite_clopen_cover (hU : IsOpenCover U) : ∃ (n : ℕ) (V : Fin n → Clopens X),\n    (∀ j, ∃ i, (V j : Set X) ⊆ U i) ∧ univ ⊆ ⋃ j, (V j : Set X)",
+   "code": "/-- Any open cover of a profinite space can be refined to a finite cover by clopens. -/\nlemma exists_finite_clopen_cover (hU : IsOpenCover U) : ∃ (n : ℕ) (V : Fin n → Clopens X),\n    (∀ j, ∃ i, (V j : Set X) ⊆ U i) ∧ univ ⊆ ⋃ j, (V j : Set X) := by\n  -- Choose an index `r x` for each point in `X` such that `∀ x, x ∈ U (r x)`.\n  choose r hr using hU.exists_mem\n  -- Choose a clopen neighbourhood `V x` of each `x` contained in `U (r x)`.\n  choose V hV hVx hVU using fun x ↦ exists_isClopen_mem_of_isOpen (U _).isOpen (hr x)\n  -- Apply compactness to extract a finite subset of the `V`s which covers `X`.\n  obtain ⟨t, ht⟩ : ∃ t, univ ⊆ ⋃ i ∈ t, V i :=\n    isCompact_univ.elim_finite_subcover V (fun x ↦ (hV x).2) (fun x _ ↦ mem_iUnion.mpr ⟨x, hVx x⟩)\n  -- Biject it noncanonically with `Fin n` for some `n`.\n  refine ⟨_, fun j ↦ ⟨_, hV (t.equivFin.symm j)⟩, fun j ↦ ⟨_, hVU _⟩, fun x hx ↦ ?_⟩\n  obtain ⟨m, hm, hm'⟩ := mem_iUnion₂.mp (ht hx)\n  exact Set.mem_iUnion_of_mem (t.equivFin ⟨m, hm⟩) (by simpa)",
+   "copyright": "2024 David Loeffler",
+   "authors": "David Loeffler"
+  },
+  "TopologicalSpace.IsOpenCover.exists_finite_nonempty_disjoint_clopen_cover": {
+   "file": "Mathlib/Topology/Separation/DisjointCover.lean",
+   "module": "Mathlib.Topology.Separation.DisjointCover",
+   "line": 57,
+   "end": 71,
+   "start": 55,
+   "kind": "lemma",
+   "doc": "Any open cover of a profinite space can be refined to a finite cover by pairwise disjoint\nnonempty clopens.",
+   "statement": "lemma exists_finite_nonempty_disjoint_clopen_cover (hU : IsOpenCover U) :\n    ∃ (n : ℕ) (W : Fin n → Clopens X), (∀ j, W j ≠ ⊥ ∧ ∃ i, (W j : Set X) ⊆ U i)\n    ∧ (univ : Set X) ⊆ ⋃ j, ↑(W j) ∧ Pairwise (Disjoint on W)",
+   "code": "/-- Any open cover of a profinite space can be refined to a finite cover by pairwise disjoint\nnonempty clopens. -/\nlemma exists_finite_nonempty_disjoint_clopen_cover (hU : IsOpenCover U) :\n    ∃ (n : ℕ) (W : Fin n → Clopens X), (∀ j, W j ≠ ⊥ ∧ ∃ i, (W j : Set X) ⊆ U i)\n    ∧ (univ : Set X) ⊆ ⋃ j, ↑(W j) ∧ Pairwise (Disjoint on W) := by\n  classical\n  obtain ⟨n, V, hVle, hVun⟩ := hU.exists_finite_clopen_cover\n  obtain ⟨W, hWle, hWun, hWd⟩ := Fintype.exists_disjointed_le V\n  simp only [← SetLike.coe_set_eq, Clopens.coe_finset_sup, Finset.mem_univ, iUnion_true] at hWun\n  let t : Finset (Fin n) := {j | W j ≠ ⊥}\n  refine ⟨#t, fun k ↦ W (t.equivFin.symm k), fun k ↦ ⟨?_, ?_⟩, fun x hx ↦ ?_, ?_⟩\n  · exact (Finset.mem_filter.mp (t.equivFin.symm k).property).2\n  · exact match hVle (t.equivFin.symm k) with | ⟨i, hi⟩ => ⟨i, subset_trans (hWle _) hi⟩\n  · obtain ⟨j, hj⟩ := mem_iUnion.mp <| (hWun ▸ hVun) hx\n    have : W j ≠ ⊥ := by simpa [← SetLike.coe_ne_coe] using ⟨x, hj⟩\n    exact mem_iUnion.mpr ⟨t.equivFin ⟨j, Finset.mem_filter.mpr ⟨Finset.mem_univ _, this⟩⟩, by simpa⟩\n  · exact hWd.comp_of_injective <| Subtype.val_injective.comp t.equivFin.symm.injective",
+   "copyright": "2024 David Loeffler",
+   "authors": "David Loeffler"
   },
   "TopologicalSpace.IsOpenCover.exists_finite_of_compactSpace": {
    "file": "Mathlib/Topology/Sets/OpenCover.lean",
@@ -45579,6 +46320,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Jeremy Avigad, Yury Kudryashov"
   },
+  "Ultrafilter.extend": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 173,
+   "end": 175,
+   "start": 171,
+   "kind": "def",
+   "doc": "The extension of a function `α → γ` to a function `Ultrafilter α → γ`.\n  When `γ` is a compact Hausdorff space it will be continuous.",
+   "statement": "def Ultrafilter.extend (f : α → γ) : Ultrafilter α → γ",
+   "code": "/-- The extension of a function `α → γ` to a function `Ultrafilter α → γ`.\n  When `γ` is a compact Hausdorff space it will be continuous. -/\ndef Ultrafilter.extend (f : α → γ) : Ultrafilter α → γ :=\n  letI : TopologicalSpace α := ⊥\n  isDenseInducing_pure.extend f",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
   "Ultrafilter.finite_biUnion_mem_iff": {
    "file": "Mathlib/Order/Filter/Ultrafilter/Basic.lean",
    "module": "Mathlib.Order.Filter.Ultrafilter.Basic",
@@ -45747,6 +46501,45 @@
    "code": "/-- If `sᶜ ∉ f ↔ s ∈ f`, then `f` is an ultrafilter. The other implication is given by\n`Ultrafilter.compl_notMem_iff`. -/\ndef ofComplNotMemIff (f : Filter α) (h : ∀ s, sᶜ ∉ f ↔ s ∈ f) : Ultrafilter α where\n  toFilter := f\n  neBot' := ⟨fun hf => by simp [hf] at h⟩\n  le_of_le _ _ hgf s hs := (h s).1 fun hsc => compl_notMem hs (hgf hsc)",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Jeremy Avigad, Yury Kudryashov"
+  },
+  "Ultrafilter.t2Space": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 99,
+   "end": 103,
+   "start": 99,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance Ultrafilter.t2Space : T2Space (Ultrafilter α)",
+   "code": "instance Ultrafilter.t2Space : T2Space (Ultrafilter α) :=\n  t2_iff_ultrafilter.mpr fun {x y} f fx fy ↦\n    have hx : x = joinM f := ultrafilter_converges_iff.mp fx\n    have hy : y = joinM f := ultrafilter_converges_iff.mp fy\n    hx.trans hy.symm",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "Ultrafilter.tendsto_pure_self": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 117,
+   "end": 121,
+   "start": 117,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "@[simp] theorem Ultrafilter.tendsto_pure_self (b : Ultrafilter α) : Tendsto pure b (𝓝 b)",
+   "code": "@[simp] theorem Ultrafilter.tendsto_pure_self (b : Ultrafilter α) : Tendsto pure b (𝓝 b) := by\n  rw [Tendsto, ← coe_map, ultrafilter_converges_iff]\n  ext s\n  change s ∈ b ↔ {t | s ∈ t} ∈ map pure b\n  simp_rw [mem_map, preimage_ofPred_eq, mem_pure, ofPred_mem_eq]",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "Ultrafilter.topologicalSpace": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 59,
+   "end": 60,
+   "start": 59,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance Ultrafilter.topologicalSpace : TopologicalSpace (Ultrafilter α)",
+   "code": "instance Ultrafilter.topologicalSpace : TopologicalSpace (Ultrafilter α) :=\n  TopologicalSpace.generateFrom (ultrafilterBasis α)",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
   },
   "Ultrafilter.union_mem_iff": {
    "file": "Mathlib/Order/Filter/Ultrafilter/Defs.lean",
@@ -47857,6 +48650,45 @@
    "copyright": "2024 Violeta Hernández Palacios",
    "authors": "Violeta Hernández Palacios"
   },
+  "ZeroDimensionalSpace": {
+   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Classes",
+   "line": 105,
+   "end": 106,
+   "start": 99,
+   "kind": "abbrev",
+   "doc": "A zero-dimensional topological space is defined as one with small inductive dimension ≤ 0. In\nparticular, our definition of `ZeroDimensionalSpace` allows the empty space even though, strictly\nspeaking, it is (-1)-dimensional.\n\nAn equivalent characterization is that a zero-dimensional space is one with a basis of clopen\nsets.",
+   "statement": "abbrev ZeroDimensionalSpace",
+   "code": "/-- A zero-dimensional topological space is defined as one with small inductive dimension ≤ 0. In\nparticular, our definition of `ZeroDimensionalSpace` allows the empty space even though, strictly\nspeaking, it is (-1)-dimensional.\n\nAn equivalent characterization is that a zero-dimensional space is one with a basis of clopen\nsets. -/\nabbrev ZeroDimensionalSpace :=\n  HasSmallInductiveDimensionLT X 1",
+   "copyright": "2026 Fernando Chu",
+   "authors": "Fernando Chu, Andrew Yang, Felix Pernegger"
+  },
+  "ZeroDimensionalSpace.of_hasBasis": {
+   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Classes",
+   "line": 162,
+   "end": 171,
+   "start": 162,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem ZeroDimensionalSpace.of_hasBasis\n    (H : ∀ x : X, ∃ (ι : Sort*) (p : ι → Prop) (s : ι → Set X),\n      (∀ i, p i → IsClopen (s i)) ∧ (𝓝 x).HasBasis p s) :\n    ZeroDimensionalSpace X",
+   "code": "theorem ZeroDimensionalSpace.of_hasBasis\n    (H : ∀ x : X, ∃ (ι : Sort*) (p : ι → Prop) (s : ι → Set X),\n      (∀ i, p i → IsClopen (s i)) ∧ (𝓝 x).HasBasis p s) :\n    ZeroDimensionalSpace X := by\n  rw [zeroDimensionalSpace_iff_nhds_hasBasis_isClopen]\n  intro x\n  obtain ⟨ι, p, s, hx, hx'⟩ := H x\n  apply hx'.to_hasBasis'\n  · exact fun i hi ↦ ⟨s i, ⟨hx i hi, mem_of_mem_nhds (hx'.mem_of_mem hi)⟩, subset_rfl⟩\n  · exact fun s ⟨hs, hx⟩ ↦ hs.isOpen.mem_nhds hx",
+   "copyright": "2026 Fernando Chu",
+   "authors": "Fernando Chu, Andrew Yang, Felix Pernegger"
+  },
+  "ZeroDimensionalSpace.of_isTopologicalBasis": {
+   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Classes",
+   "line": 134,
+   "end": 137,
+   "start": 134,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem ZeroDimensionalSpace.of_isTopologicalBasis {u : Set (Set X)} (hs : ∀ s ∈ u, IsClopen s)\n    (hu : IsTopologicalBasis u) : ZeroDimensionalSpace X",
+   "code": "theorem ZeroDimensionalSpace.of_isTopologicalBasis {u : Set (Set X)} (hs : ∀ s ∈ u, IsClopen s)\n    (hu : IsTopologicalBasis u) : ZeroDimensionalSpace X := by\n  rw [zeroDimensionalSpace_iff_isTopologicalBasis_isClopen]\n  exact hu.of_isOpen_of_subset (fun _ ↦ IsClopen.isOpen) hs",
+   "copyright": "2026 Fernando Chu",
+   "authors": "Fernando Chu, Andrew Yang, Felix Pernegger"
+  },
   "accPt_iff_nhds": {
    "file": "Mathlib/Topology/ClusterPt.lean",
    "module": "Mathlib.Topology.ClusterPt",
@@ -48903,6 +49735,19 @@
    "copyright": "2023 Matias Heikkilä",
    "authors": "Matias Heikkilä"
   },
+  "completelyRegularSpace_iff_isInducing_stoneCechUnit": {
+   "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+   "module": "Mathlib.Topology.Separation.CompletelyRegular",
+   "line": 191,
+   "end": 194,
+   "start": 191,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma completelyRegularSpace_iff_isInducing_stoneCechUnit :\n    CompletelyRegularSpace X ↔ IsInducing (stoneCechUnit : X → StoneCech X)",
+   "code": "lemma completelyRegularSpace_iff_isInducing_stoneCechUnit :\n    CompletelyRegularSpace X ↔ IsInducing (stoneCechUnit : X → StoneCech X) where\n  mp _ := isInducing_stoneCechUnit\n  mpr hs := hs.completelyRegularSpace",
+   "copyright": "2023 Matias Heikkilä",
+   "authors": "Matias Heikkilä"
+  },
   "completelyRegularSpace_induced": {
    "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
    "module": "Mathlib.Topology.Separation.CompletelyRegular",
@@ -49579,6 +50424,32 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
   },
+  "continuous_stoneCechExtend": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 385,
+   "end": 386,
+   "start": 385,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem continuous_stoneCechExtend : Continuous (stoneCechExtend hg)",
+   "code": "theorem continuous_stoneCechExtend : Continuous (stoneCechExtend hg) :=\n  continuous_coinduced_dom.mpr (continuous_preStoneCechExtend hg)",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "continuous_stoneCechUnit": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 344,
+   "end": 345,
+   "start": 344,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem continuous_stoneCechUnit : Continuous (stoneCechUnit : α → StoneCech α)",
+   "code": "theorem continuous_stoneCechUnit : Continuous (stoneCechUnit : α → StoneCech α) :=\n  (T2Quotient.continuous_mk _).comp continuous_preStoneCechUnit",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
   "continuous_subtypeVal": {
    "file": "Mathlib/Topology/Constructions.lean",
    "module": "Mathlib.Topology.Constructions",
@@ -49631,6 +50502,19 @@
    "copyright": "2022 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel"
   },
+  "continuous_ultrafilter_extend": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 191,
+   "end": 198,
+   "start": 191,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem continuous_ultrafilter_extend (f : α → γ) : Continuous (Ultrafilter.extend f)",
+   "code": "theorem continuous_ultrafilter_extend (f : α → γ) : Continuous (Ultrafilter.extend f) := by\n  have h (b : Ultrafilter α) : ∃ c, Tendsto f (comap pure (𝓝 b)) (𝓝 c) :=\n    -- b.map f is an ultrafilter on γ, which is compact, so it converges to some c in γ.\n    let ⟨c, _, h'⟩ :=\n      isCompact_univ.ultrafilter_le_nhds (b.map f) (by rw [le_principal_iff]; exact univ_mem)\n    ⟨c, le_trans (map_mono (ultrafilter_comap_pure_nhds _)) h'⟩\n  let _ : TopologicalSpace α := ⊥\n  exact isDenseInducing_pure.continuous_extend h",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
   "countableInterFilter_residual": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
    "module": "Mathlib.Topology.GDelta.Basic",
@@ -49682,6 +50566,32 @@
    "code": "-- See note [lower instance priority]\ninstance (priority := 100) countablyGenerated_of_standardBorel [StandardBorelSpace α] :\n    MeasurableSpace.CountablyGenerated α :=\n  letI := upgradeStandardBorel α\n  inferInstance",
    "copyright": "2022 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Felix Weilacher"
+  },
+  "denseRange_pure": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 137,
+   "end": 139,
+   "start": 136,
+   "kind": "theorem",
+   "doc": "The range of `pure : α → Ultrafilter α` is dense in `Ultrafilter α`.",
+   "statement": "theorem denseRange_pure : DenseRange (pure : α → Ultrafilter α)",
+   "code": "/-- The range of `pure : α → Ultrafilter α` is dense in `Ultrafilter α`. -/\ntheorem denseRange_pure : DenseRange (pure : α → Ultrafilter α) :=\n  fun x ↦ mem_closure_iff_ultrafilter.mpr\n    ⟨x.map pure, range_mem_map, ultrafilter_converges_iff.mpr (bind_pure x).symm⟩",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "denseRange_stoneCechUnit": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 349,
+   "end": 353,
+   "start": 347,
+   "kind": "theorem",
+   "doc": "The image of `stoneCechUnit` is dense. (But `stoneCechUnit` need\n  not be an embedding, for example if the original space is not Hausdorff.)",
+   "statement": "theorem denseRange_stoneCechUnit : DenseRange (stoneCechUnit : α → StoneCech α)",
+   "code": "/-- The image of `stoneCechUnit` is dense. (But `stoneCechUnit` need\n  not be an embedding, for example if the original space is not Hausdorff.) -/\ntheorem denseRange_stoneCechUnit : DenseRange (stoneCechUnit : α → StoneCech α) := by\n  unfold stoneCechUnit T2Quotient.mk\n  have : Function.Surjective (T2Quotient.mk : PreStoneCech α → StoneCech α) :=\n    Quot.mk_surjective\n  exact this.denseRange.comp denseRange_preStoneCechUnit continuous_coinduced_rng",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
   },
   "dense_biInter_of_Gδ": {
    "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -50086,6 +50996,19 @@
    "copyright": "2022 Andrew Yang",
    "authors": "Andrew Yang, Dagur Asgeirsson"
   },
+  "eq_if_stoneCechUnit_eq": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 388,
+   "end": 391,
+   "start": 388,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma eq_if_stoneCechUnit_eq {a b : α} {f : α → β} (hcf : Continuous f)\n    (h : stoneCechUnit a = stoneCechUnit b) : f a = f b",
+   "code": "lemma eq_if_stoneCechUnit_eq {a b : α} {f : α → β} (hcf : Continuous f)\n    (h : stoneCechUnit a = stoneCechUnit b) : f a = f b := by\n  rw [← congrFun (stoneCechExtend_extends hcf), ← congrFun (stoneCechExtend_extends hcf)]\n  exact congrArg (stoneCechExtend hcf) h",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
   "eq_of_tendsto_nhds": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -50190,6 +51113,32 @@
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov"
   },
+  "exists_clopen_of_closed_subset_open": {
+   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Classes",
+   "line": 187,
+   "end": 197,
+   "start": 185,
+   "kind": "theorem",
+   "doc": "In a zero-dimensional compact space `X`, if `Z ⊆ U` are subsets with `Z` closed\nand `U` open, there exists a clopen `C` with `Z ⊆ C ⊆ U`.",
+   "statement": "theorem exists_clopen_of_closed_subset_open\n    {Z U : Set X} (hZ : IsClosed Z) (hU : IsOpen U) (hZU : Z ⊆ U) :\n    ∃ C : Set X, IsClopen C ∧ Z ⊆ C ∧ C ⊆ U",
+   "code": "/-- In a zero-dimensional compact space `X`, if `Z ⊆ U` are subsets with `Z` closed\nand `U` open, there exists a clopen `C` with `Z ⊆ C ⊆ U`. -/\ntheorem exists_clopen_of_closed_subset_open\n    {Z U : Set X} (hZ : IsClosed Z) (hU : IsOpen U) (hZU : Z ⊆ U) :\n    ∃ C : Set X, IsClopen C ∧ Z ⊆ C ∧ C ⊆ U := by\n  -- every `z ∈ Z` has clopen neighborhood `V z ⊆ U`\n  choose V hV using fun z : Z ↦ exists_isClopen_mem_of_isOpen hU (hZU z.property)\n  -- the `V z` cover `Z`\n  have V_cover : Z ⊆ ⋃ z, V z := fun z hz ↦ mem_iUnion.mpr ⟨⟨z, hz⟩, (hV ⟨z, hz⟩).2.1⟩\n  -- choose a finite subcover\n  choose I hI using hZ.isCompact.elim_finite_subcover V (fun z ↦ (hV z).1.isOpen) V_cover\n  -- the union of this finite subcover does the job\n  exact ⟨⋃ i ∈ I, V i, I.finite_toSet.isClopen_biUnion (fun i _ ↦ (hV i).1), hI, by simp_all⟩",
+   "copyright": "2026 Fernando Chu",
+   "authors": "Fernando Chu, Andrew Yang, Felix Pernegger"
+  },
+  "exists_clopen_partition_of_clopen_cover": {
+   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Classes",
+   "line": 202,
+   "end": 274,
+   "start": 199,
+   "kind": "theorem",
+   "doc": "Let `X` be a zero-dimensional compact Hausdorff space, `D i ⊆ X` a finite family of clopens,\nand `Z i ⊆ D i` closed. Assume that the `Z i` are pairwise disjoint. Then there exist clopens\n`Z i ⊆ C i ⊆ D i` with the `C i` disjoint, and such that `∪ D i ⊆ ∪ C i`.",
+   "statement": "theorem exists_clopen_partition_of_clopen_cover\n    {I : Type*} [Finite I] {Z D : I → Set X}\n    (Z_closed : ∀ i, IsClosed (Z i)) (D_clopen : ∀ i, IsClopen (D i))\n    (Z_subset_D : ∀ i, Z i ⊆ D i) (Z_disj : univ.PairwiseDisjoint Z) :\n    ∃ C : I → Set X, (∀ i, IsClopen (C i)) ∧ (∀ i, Z i ⊆ C i) ∧ (∀ i, C i ⊆ D i) ∧\n    ⋃ i, D i ⊆ ⋃ i, C i ∧ univ.PairwiseDisjoint C",
+   "code": "/-- Let `X` be a zero-dimensional compact Hausdorff space, `D i ⊆ X` a finite family of clopens,\nand `Z i ⊆ D i` closed. Assume that the `Z i` are pairwise disjoint. Then there exist clopens\n`Z i ⊆ C i ⊆ D i` with the `C i` disjoint, and such that `∪ D i ⊆ ∪ C i`. -/\ntheorem exists_clopen_partition_of_clopen_cover\n    {I : Type*} [Finite I] {Z D : I → Set X}\n    (Z_closed : ∀ i, IsClosed (Z i)) (D_clopen : ∀ i, IsClopen (D i))\n    (Z_subset_D : ∀ i, Z i ⊆ D i) (Z_disj : univ.PairwiseDisjoint Z) :\n    ∃ C : I → Set X, (∀ i, IsClopen (C i)) ∧ (∀ i, Z i ⊆ C i) ∧ (∀ i, C i ⊆ D i) ∧\n    ⋃ i, D i ⊆ ⋃ i, C i ∧ univ.PairwiseDisjoint C := by\n  induction I using Finite.induction_empty_option with\n  | of_equiv e IH =>\n    obtain ⟨C, h1, h2, h3, h4, h5⟩ := IH (Z := Z ∘ e) (D := D ∘ e)\n      (fun i ↦ Z_closed (e i)) (fun i ↦ D_clopen (e i))\n      (fun i ↦ Z_subset_D (e i)) (by simpa [← e.injective.injOn.pairwiseDisjoint_image])\n    refine ⟨C ∘ e.symm, fun i ↦ h1 (e.symm i), fun i ↦ by simpa using h2 (e.symm i),\n      fun i ↦ by simpa using h3 (e.symm i), ?_,\n      by simpa [← e.symm.injective.injOn.pairwiseDisjoint_image]⟩\n    simp only [Function.comp_apply, iUnion_subset_iff] at h4\n    simpa [e.symm.surjective.iUnion_comp C] using fun i ↦ h4 (e.symm i)\n  | h_empty => exact ⟨fun _ ↦ univ, by simp, by simp, by simp, by simp, fun i ↦ PEmpty.elim i⟩\n  | @h_option I _ IH =>\n    -- let `Z'` be the restriction of `Z` along `some : I → Option I`\n    let Z' : I → Set X := fun i ↦ Z (some i)\n    have Z'_closed (i : I) : IsClosed (Z (some i)) := Z_closed (some i)\n    have Z'_disj : univ.PairwiseDisjoint (Z ∘ some) := by\n      rw [← (Option.some_injective _).injOn.pairwiseDisjoint_image]\n      exact PairwiseDisjoint.subset Z_disj (by simp)\n    -- find `Z none ⊆ V ⊆ D none \\ ⋃ Z'` using `exists_clopen_of_closed_subset_open`\n    let U : Set X := D none \\ ⋃ i, Z (some i)\n    have U_open : IsOpen U := IsOpen.sdiff (D_clopen none).2\n      (isClosed_iUnion_of_finite (fun i ↦ Z_closed (some i)))\n    have Z0_subset_U : Z none ⊆ U := by\n      rw [subset_sdiff]\n      simpa using ⟨Z_subset_D none, fun i ↦ (by apply Z_disj; all_goals simp)⟩\n    obtain ⟨V, V_clopen, Z0_subset_V, V_subset_U⟩ :=\n      exists_clopen_of_closed_subset_open (Z_closed none) U_open Z0_subset_U\n    have V_subset_D0 : V ⊆ D none := subset_trans V_subset_U sdiff_subset\n    -- choose `Z' i ⊆ C' i ⊆ D' i = D i.succ \\ V` using the inductive hypothesis\n    let D' : I → Set X := fun i ↦ D (some i) \\ V\n    have D'_clopen (i : I) : IsClopen (D' i) := (D_clopen (some i)).diff V_clopen\n    have Z'_subset_D' (i : I) : Z' i ⊆ D' i := by\n      rw [subset_sdiff]\n      refine ⟨by grind, Disjoint.mono_right V_subset_U ?_⟩\n      exact Disjoint.mono_left (subset_iUnion_of_subset i fun _ h ↦ h) (by grind)\n    obtain ⟨C', C'_clopen, Z'_subset_C', C'_subset_D', C'_cover_D', C'_disj⟩ :=\n      IH Z'_closed D'_clopen Z'_subset_D' Z'_disj\n    -- now choose `C0 = D none \\ ⋃ C' i`\n    let C0 : Set X := D none \\ ⋃ i, C' i\n    have : IsClopen C0 := (D_clopen none).diff (isClopen_iUnion_of_finite C'_clopen)\n    have : Z none ⊆ C0 := by\n      simp only [C0, subset_sdiff]\n      exact ⟨by grind, Disjoint.mono_left Z0_subset_V (by simp; grind)⟩\n    -- patch together to define `C none := C0`, `C (some i) := C' i`\n    -- and verify the needed properties\n    let C : Option I → Set X := fun i ↦ Option.casesOn i C0 C'\n    refine ⟨C, ?_, ?_, ?_, ?_, ?_⟩\n    all_goals try rintro (_ | i); all_goals grind\n    · intro x hx\n      rw [mem_iUnion] at hx ⊢\n      by_cases hx0 : x ∈ C0; { exact ⟨none, hx0⟩ }\n      by_cases hxD : x ∈ D none\n      · have hxC' : x ∈ ⋃ i, C' i := by grind\n        obtain ⟨i, hi⟩ := mem_iUnion.mp hxC'\n        exact ⟨some i, hi⟩\n      · obtain ⟨none | j, hi⟩ := hx; {grind}\n        have hxD' : x ∈ ⋃ i, D' i := mem_iUnion.mpr ⟨j, by grind⟩\n        obtain ⟨k, hk⟩ := mem_iUnion.mp <| C'_cover_D' hxD'\n        exact ⟨some k, hk⟩\n    · rw [Set.pairwiseDisjoint_iff]\n      rintro (_ | i) _ (_ | j) _\n      · simp\n      · simpa [C, C0, Set.not_nonempty_iff_eq_empty, ← Set.disjoint_iff_inter_eq_empty] using\n          Disjoint.mono_right (subset_iUnion C' j) disjoint_sdiff_left\n      · simpa [C, C0, Set.not_nonempty_iff_eq_empty, ← Set.disjoint_iff_inter_eq_empty] using\n          Disjoint.mono_left (subset_iUnion C' i) disjoint_sdiff_right\n      · simpa using (Set.pairwiseDisjoint_iff.mp C'_disj) (by trivial) (by trivial)",
+   "copyright": "2026 Fernando Chu",
+   "authors": "Fernando Chu, Andrew Yang, Felix Pernegger"
+  },
   "exists_closed_nhds_one_inv_eq_mul_subset": {
    "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
    "module": "Mathlib.Topology.Algebra.Group.Pointwise",
@@ -50254,6 +51203,19 @@
    "code": "/-- In a weakly locally compact space,\nevery compact set is contained in the interior of a compact set. -/\ntheorem exists_compact_superset [WeaklyLocallyCompactSpace X] {K : Set X} (hK : IsCompact K) :\n    ∃ K', IsCompact K' ∧ K ⊆ interior K' := by\n  choose s hc hmem using fun x : X ↦ exists_compact_mem_nhds x\n  rcases hK.elim_nhds_subcover _ fun x _ ↦ interior_mem_nhds.2 (hmem x) with ⟨I, -, hIK⟩\n  refine ⟨⋃ x ∈ I, s x, I.isCompact_biUnion fun _ _ ↦ hc _, hIK.trans ?_⟩\n  exact iUnion₂_subset fun x hx ↦ interior_mono <| subset_iUnion₂ (s := fun x _ ↦ s x) x hx",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Yury Kudryashov"
+  },
+  "exists_compact_surjective_zorn_subset": {
+   "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+   "module": "Mathlib.Topology.ExtremallyDisconnected",
+   "line": 143,
+   "end": 176,
+   "start": 139,
+   "kind": "lemma",
+   "doc": "Lemma 2.4 in [Gleason, *Projective topological spaces*][gleason1958]:\na continuous surjection $\\pi$ from a compact space $D$ to a Fréchet space $A$ restricts to\na compact subset $E$ of $D$, such that $\\pi$ maps $E$ onto $A$ and satisfies the\n\"Zorn subset condition\", where $\\pi(E_0) \\ne A$ for any proper closed subset $E_0 \\subsetneq E$.",
+   "statement": "lemma exists_compact_surjective_zorn_subset [T1Space A] [CompactSpace D] {X : D → A}\n    (X_cont : Continuous X) (X_surj : X.Surjective) : ∃ E : Set D, CompactSpace E ∧ X '' E = univ ∧\n    ∀ E₀ : Set E, E₀ ≠ univ → IsClosed E₀ → E.domRestrict X '' E₀ ≠ univ",
+   "code": "/-- Lemma 2.4 in [Gleason, *Projective topological spaces*][gleason1958]:\na continuous surjection $\\pi$ from a compact space $D$ to a Fréchet space $A$ restricts to\na compact subset $E$ of $D$, such that $\\pi$ maps $E$ onto $A$ and satisfies the\n\"Zorn subset condition\", where $\\pi(E_0) \\ne A$ for any proper closed subset $E_0 \\subsetneq E$. -/\nlemma exists_compact_surjective_zorn_subset [T1Space A] [CompactSpace D] {X : D → A}\n    (X_cont : Continuous X) (X_surj : X.Surjective) : ∃ E : Set D, CompactSpace E ∧ X '' E = univ ∧\n    ∀ E₀ : Set E, E₀ ≠ univ → IsClosed E₀ → E.domRestrict X '' E₀ ≠ univ := by\n  -- suffices to apply Zorn's lemma on the subsets of $D$ that are closed and mapped onto $A$\n  let S : Set <| Set D := {E : Set D | IsClosed E ∧ X '' E = univ}\n  suffices ∀ (C : Set <| Set D) (_ : C ⊆ S) (_ : IsChain (· ⊆ ·) C), ∃ s ∈ S, ∀ c ∈ C, s ⊆ c by\n    rcases zorn_superset S this with ⟨E, E_min⟩\n    obtain ⟨E_closed, E_surj⟩ := E_min.prop\n    refine ⟨E, isCompact_iff_compactSpace.mp E_closed.isCompact, E_surj, ?_⟩\n    intro E₀ E₀_min E₀_closed\n    contrapose E₀_min\n    exact eq_univ_of_image_val_eq <|\n      E_min.eq_of_subset ⟨E₀_closed.trans E_closed, image_image_val_eq_domRestrict_image ▸ E₀_min⟩\n        image_val_subset\n  -- suffices to prove intersection of chain is minimal\n  intro C C_sub C_chain\n  -- prove intersection of chain is closed\n  refine ⟨iInter (fun c : C => c), ⟨isClosed_iInter fun ⟨_, h⟩ => (C_sub h).left, ?_⟩,\n    fun c hc _ h => mem_iInter.mp h ⟨c, hc⟩⟩\n  -- prove intersection of chain is mapped onto $A$\n  by_cases hC : Nonempty C\n  · refine eq_univ_of_forall fun a =>\n      (inter_nonempty_iff_exists_left (s := ⋂ c : C, (c : Set D)) (t := X ⁻¹' {a})).mp ?_\n    -- apply Cantor's intersection theorem\n    refine iInter_inter (ι := C) (X ⁻¹' {a}) _ ▸\n      IsCompact.nonempty_iInter_of_directed_nonempty_isCompact_isClosed _\n      ?_ (fun c => ?_) (fun c => IsClosed.isCompact ?_) (fun c => ?_)\n    · replace C_chain : IsChain (· ⊇ ·) C := C_chain.symm\n      exact (directedOn_iff_directed.mp C_chain.directedOn).mono_comp (g := (· ∩ X ⁻¹' {a})) _\n        fun _ _ => inter_subset_inter_left _\n    · rw [← image_inter_nonempty_iff, (C_sub c.mem).right, univ_inter]\n      exact singleton_nonempty a\n    all_goals exact (C_sub c.mem).left.inter <| (T1Space.t1 a).preimage X_cont\n  · rw [@iInter_of_empty _ _ <| not_nonempty_iff.mp hC, image_univ_of_surjective X_surj]",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin"
   },
   "exists_continuousMap_one_of_isCompact_subset_isOpen": {
    "file": "Mathlib/Topology/UrysohnsLemma.lean",
@@ -50416,6 +51378,19 @@
    "code": "/-- Shrinking lemma. A point-finite open cover of a closed subset of a normal space can be \"shrunk\"\nto a new open cover so that the closure of each new open set is contained in the corresponding\noriginal open set. -/\ntheorem exists_iUnion_eq_closure_subset (uo : ∀ i, IsOpen (u i)) (uf : ∀ x, { i | x ∈ u i }.Finite)\n    (uU : ⋃ i, u i = univ) :\n    ∃ v : ι → Set X, iUnion v = univ ∧ (∀ i, IsOpen (v i)) ∧ ∀ i, closure (v i) ⊆ u i :=\n  let ⟨v, vU, hv⟩ := exists_subset_iUnion_closure_subset isClosed_univ uo (fun x _ => uf x) uU.ge\n  ⟨v, univ_subset_iff.1 vU, hv⟩",
    "copyright": "2021 Yury Kudryashov",
    "authors": "Yury Kudryashov, Reid Barton"
+  },
+  "exists_isClopen_mem_of_isOpen": {
+   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Classes",
+   "line": 155,
+   "end": 157,
+   "start": 155,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem exists_isClopen_mem_of_isOpen [ZeroDimensionalSpace X] {x : X} {U : Set X}\n    (hU : IsOpen U) (hx : x ∈ U) : ∃ V : Set X, IsClopen V ∧ x ∈ V ∧ V ⊆ U",
+   "code": "theorem exists_isClopen_mem_of_isOpen [ZeroDimensionalSpace X] {x : X} {U : Set X}\n    (hU : IsOpen U) (hx : x ∈ U) : ∃ V : Set X, IsClopen V ∧ x ∈ V ∧ V ⊆ U :=\n  isTopologicalBasis_isClopen.mem_nhds_iff.1 (hU.mem_nhds hx)",
+   "copyright": "2026 Fernando Chu",
+   "authors": "Fernando Chu, Andrew Yang, Felix Pernegger"
   },
   "exists_isCompact_superset_iff": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -50653,6 +51628,19 @@
    "code": "/-- Extend a function from a set `A`. The resulting function `g` is such that\nat any `x₀`, if `f` converges to some `y` as `x` tends to `x₀` within `A`,\nthen `g x₀` is defined to be one of these `y`. Else, `g x₀` could be anything. -/\ndef extendFrom (A : Set X) (f : X → Y) : X → Y :=\n  fun x ↦ @limUnder _ _ _ ⟨f x⟩ (𝓝[A] x) f",
    "copyright": "2020 Anatole Dedecker",
    "authors": "Patrick Massot, Anatole Dedecker"
+  },
+  "extremallyDisconnected_of_homeo": {
+   "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+   "module": "Mathlib.Topology.ExtremallyDisconnected",
+   "line": 49,
+   "end": 53,
+   "start": 49,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem extremallyDisconnected_of_homeo {X Y : Type*} [TopologicalSpace X] [TopologicalSpace Y]\n    [ExtremallyDisconnected X] (e : X ≃ₜ Y) : ExtremallyDisconnected Y",
+   "code": "theorem extremallyDisconnected_of_homeo {X Y : Type*} [TopologicalSpace X] [TopologicalSpace Y]\n    [ExtremallyDisconnected X] (e : X ≃ₜ Y) : ExtremallyDisconnected Y where\n  open_closure U hU := by\n    rw [e.symm.isInducing.closure_eq_preimage_closure_image, Homeomorph.isOpen_preimage]\n    exact ExtremallyDisconnected.open_closure _ (e.symm.isOpen_image.mpr hU)",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin"
   },
   "finite_of_compact_of_discrete": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -51034,6 +52022,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
   },
+  "image_subset_closure_compl_image_compl_of_isOpen": {
+   "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+   "module": "Mathlib.Topology.ExtremallyDisconnected",
+   "line": 182,
+   "end": 204,
+   "start": 178,
+   "kind": "lemma",
+   "doc": "Lemma 2.1 in [Gleason, *Projective topological spaces*][gleason1958]:\nif $\\rho$ is a continuous surjection from a topological space $E$ to a topological space $A$\nsatisfying the \"Zorn subset condition\", then $\\rho(G)$ is contained in\nthe closure of $A \\setminus \\rho(E \\setminus G)$ for any open set $G$ of $E$.",
+   "statement": "lemma image_subset_closure_compl_image_compl_of_isOpen {ρ : E → A} (ρ_cont : Continuous ρ)\n    (ρ_surj : ρ.Surjective) (zorn_subset : ∀ E₀ : Set E, E₀ ≠ univ → IsClosed E₀ → ρ '' E₀ ≠ univ)\n    {G : Set E} (hG : IsOpen G) : ρ '' G ⊆ closure ((ρ '' Gᶜ)ᶜ)",
+   "code": "/-- Lemma 2.1 in [Gleason, *Projective topological spaces*][gleason1958]:\nif $\\rho$ is a continuous surjection from a topological space $E$ to a topological space $A$\nsatisfying the \"Zorn subset condition\", then $\\rho(G)$ is contained in\nthe closure of $A \\setminus \\rho(E \\setminus G)$ for any open set $G$ of $E$. -/\nlemma image_subset_closure_compl_image_compl_of_isOpen {ρ : E → A} (ρ_cont : Continuous ρ)\n    (ρ_surj : ρ.Surjective) (zorn_subset : ∀ E₀ : Set E, E₀ ≠ univ → IsClosed E₀ → ρ '' E₀ ≠ univ)\n    {G : Set E} (hG : IsOpen G) : ρ '' G ⊆ closure ((ρ '' Gᶜ)ᶜ) := by\n  -- suffices to prove for nonempty $G$\n  by_cases G_empty : G = ∅\n  · simpa only [G_empty, image_empty] using empty_subset _\n  · -- let $a \\in \\rho(G)$\n    intro a ha\n    rw [mem_closure_iff]\n    -- let $N$ be a neighbourhood of $a$\n    intro N N_open hN\n    -- get $x \\in A$ from nonempty open $G \\cap \\rho^{-1}(N)$\n    rcases (G.mem_image ρ a).mp ha with ⟨e, he, rfl⟩\n    have nonempty : (G ∩ ρ ⁻¹' N).Nonempty := ⟨e, mem_inter he <| mem_preimage.mpr hN⟩\n    have is_open : IsOpen <| G ∩ ρ ⁻¹' N := hG.inter <| N_open.preimage ρ_cont\n    have ne_univ : ρ '' (G ∩ ρ ⁻¹' N)ᶜ ≠ univ :=\n      zorn_subset _ (compl_ne_univ.mpr nonempty) is_open.isClosed_compl\n    rcases nonempty_compl.mpr ne_univ with ⟨x, hx⟩\n    -- prove $x \\in N \\cap (A \\setminus \\rho(E \\setminus G))$\n    have hx' : x ∈ (ρ '' Gᶜ)ᶜ := fun h => hx <| image_mono (by simp) h\n    rcases ρ_surj x with ⟨y, rfl⟩\n    have hy : y ∈ G ∩ ρ ⁻¹' N := by simpa using mt (mem_image_of_mem ρ) <| mem_compl hx\n    exact ⟨ρ y, mem_inter (mem_preimage.mp <| mem_of_mem_inter_right hy) hx'⟩",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin"
+  },
   "induced_compose": {
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
@@ -51046,6 +52047,19 @@
    "code": "theorem induced_compose {tγ : TopologicalSpace γ} {f : α → β} {g : β → γ} :\n    (tγ.induced g).induced f = tγ.induced (g ∘ f) :=\n  TopologicalSpace.ext <|\n    funext fun _ => propext\n      ⟨fun ⟨_, ⟨s, hs, h₂⟩, h₁⟩ => h₁ ▸ h₂ ▸ ⟨s, hs, rfl⟩,\n        fun ⟨s, hs, h⟩ => ⟨preimage g s, ⟨s, hs, rfl⟩, h ▸ rfl⟩⟩",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "induced_topology_pure": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 142,
+   "end": 147,
+   "start": 141,
+   "kind": "theorem",
+   "doc": "The map `pure : α → Ultrafilter α` induces on `α` the discrete topology.",
+   "statement": "theorem induced_topology_pure :\n    TopologicalSpace.induced (pure : α → Ultrafilter α) Ultrafilter.topologicalSpace = ⊥",
+   "code": "/-- The map `pure : α → Ultrafilter α` induces on `α` the discrete topology. -/\ntheorem induced_topology_pure :\n    TopologicalSpace.induced (pure : α → Ultrafilter α) Ultrafilter.topologicalSpace = ⊥ := by\n  apply eq_bot_of_singletons_open\n  intro x\n  use { u : Ultrafilter α | {x} ∈ u }, ultrafilter_isOpen_basic _\n  simp",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
   },
   "inducing_iInf_to_pi": {
    "file": "Mathlib/Topology/Constructions.lean",
@@ -51111,6 +52125,19 @@
    "code": "/-- `⊓` distributes over `⨆`. -/\n@[to_dual /-- `⊔` distributes over `⨅`. -/]\ntheorem inf_sSup_eq [Frame α] {s : Set α} {a : α} : a ⊓ sSup s = ⨆ b ∈ s, a ⊓ b :=\n  gc_inf_himp.l_sSup",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Yaël Dillies"
+  },
+  "injective_stoneCechUnit_of_t35Space": {
+   "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+   "module": "Mathlib.Topology.Separation.CompletelyRegular",
+   "line": 284,
+   "end": 289,
+   "start": 284,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma injective_stoneCechUnit_of_t35Space [T35Space X] :\n    Function.Injective (stoneCechUnit : X → StoneCech X)",
+   "code": "lemma injective_stoneCechUnit_of_t35Space [T35Space X] :\n    Function.Injective (stoneCechUnit : X → StoneCech X) := by\n  intro a b hab\n  contrapose hab\n  obtain ⟨f, fc, fab⟩ := separatesPoints_continuous_of_t35Space_Icc hab\n  exact fun q ↦ fab (eq_if_stoneCechUnit_eq fc q)",
+   "copyright": "2023 Matias Heikkilä",
+   "authors": "Matias Heikkilä"
   },
   "inseparableSetoid": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -51215,6 +52242,19 @@
    "code": "@[simp] theorem inseparable_prod {x₁ x₂ : X} {y₁ y₂ : Y} :\n    ((x₁, y₁) ~ᵢ (x₂, y₂)) ↔ (x₁ ~ᵢ x₂) ∧ (y₁ ~ᵢ y₂) := by\n  simp only [Inseparable, nhds_prod_eq, Filter.prod_inj]",
    "copyright": "2021 Andrew Yang",
    "authors": "Andrew Yang, Yury Kudryashov"
+  },
+  "instExtremallyDisconnected": {
+   "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+   "module": "Mathlib.Topology.ExtremallyDisconnected",
+   "line": 294,
+   "end": 312,
+   "start": 293,
+   "kind": "instance",
+   "doc": "The sigma-type of extremally disconnected spaces is extremally disconnected.",
+   "statement": "instance instExtremallyDisconnected {ι : Type*} {X : ι → Type*} [∀ i, TopologicalSpace (X i)]\n    [h₀ : ∀ i, ExtremallyDisconnected (X i)] : ExtremallyDisconnected (Σ i, X i)",
+   "code": "/-- The sigma-type of extremally disconnected spaces is extremally disconnected. -/\ninstance instExtremallyDisconnected {ι : Type*} {X : ι → Type*} [∀ i, TopologicalSpace (X i)]\n    [h₀ : ∀ i, ExtremallyDisconnected (X i)] : ExtremallyDisconnected (Σ i, X i) := by\n  constructor\n  intro s hs\n  rw [isOpen_sigma_iff] at hs ⊢\n  intro i\n  rcases h₀ i with ⟨h₀⟩\n  suffices h : Sigma.mk i ⁻¹' closure s = closure (Sigma.mk i ⁻¹' s) by\n    rw [h]\n    exact h₀ _ (hs i)\n  apply IsOpenMap.preimage_closure_eq_closure_preimage\n  · intro U _\n    rw [isOpen_sigma_iff]\n    intro j\n    by_cases ij : i = j\n    · rwa [← ij, sigma_mk_preimage_image_eq_self]\n    · rw [sigma_mk_preimage_image' ij]\n      exact isOpen_empty\n  · fun_prop",
+   "copyright": "2021 Johan Commelin",
+   "authors": "Johan Commelin"
   },
   "instNormalCommutatorClosure": {
    "file": "Mathlib/Topology/Algebra/Group/TopologicalAbelianization.lean",
@@ -52145,6 +53185,58 @@
    "copyright": "2026 Michał Świętek",
    "authors": "Michał Świętek, Yongxi Lin"
   },
+  "isDenseEmbedding_pure": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 156,
+   "end": 158,
+   "start": 155,
+   "kind": "theorem",
+   "doc": "`pure : α → Ultrafilter α` defines a dense embedding of `α` in `Ultrafilter α`.",
+   "statement": "theorem isDenseEmbedding_pure : @IsDenseEmbedding _ _ ⊥ _ (pure : α → Ultrafilter α)",
+   "code": "/-- `pure : α → Ultrafilter α` defines a dense embedding of `α` in `Ultrafilter α`. -/\ntheorem isDenseEmbedding_pure : @IsDenseEmbedding _ _ ⊥ _ (pure : α → Ultrafilter α) :=\n  letI : TopologicalSpace α := ⊥\n  { isDenseInducing_pure with injective := Ultrafilter.pure_injective }",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "isDenseEmbedding_stoneCechUnit": {
+   "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+   "module": "Mathlib.Topology.Separation.CompletelyRegular",
+   "line": 296,
+   "end": 299,
+   "start": 296,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma isDenseEmbedding_stoneCechUnit [T35Space X] :\n    IsDenseEmbedding (stoneCechUnit : X → StoneCech X)",
+   "code": "lemma isDenseEmbedding_stoneCechUnit [T35Space X] :\n    IsDenseEmbedding (stoneCechUnit : X → StoneCech X) where\n  toIsDenseInducing := isDenseInducing_stoneCechUnit\n  injective := injective_stoneCechUnit_of_t35Space",
+   "copyright": "2023 Matias Heikkilä",
+   "authors": "Matias Heikkilä"
+  },
+  "isDenseInducing_pure": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 150,
+   "end": 152,
+   "start": 149,
+   "kind": "theorem",
+   "doc": "`pure : α → Ultrafilter α` defines a dense inducing of `α` in `Ultrafilter α`.",
+   "statement": "theorem isDenseInducing_pure : @IsDenseInducing _ _ ⊥ _ (pure : α → Ultrafilter α)",
+   "code": "/-- `pure : α → Ultrafilter α` defines a dense inducing of `α` in `Ultrafilter α`. -/\ntheorem isDenseInducing_pure : @IsDenseInducing _ _ ⊥ _ (pure : α → Ultrafilter α) :=\n  letI : TopologicalSpace α := ⊥\n  ⟨⟨induced_topology_pure.symm⟩, denseRange_pure⟩",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "isDenseInducing_stoneCechUnit": {
+   "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+   "module": "Mathlib.Topology.Separation.CompletelyRegular",
+   "line": 186,
+   "end": 189,
+   "start": 186,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma isDenseInducing_stoneCechUnit [CompletelyRegularSpace X] :\n    IsDenseInducing (stoneCechUnit : X → StoneCech X)",
+   "code": "lemma isDenseInducing_stoneCechUnit [CompletelyRegularSpace X] :\n    IsDenseInducing (stoneCechUnit : X → StoneCech X) where\n  toIsInducing := isInducing_stoneCechUnit\n  dense := denseRange_stoneCechUnit",
+   "copyright": "2023 Matias Heikkilä",
+   "authors": "Matias Heikkilä"
+  },
   "isEmbedding_graph": {
    "file": "Mathlib/Topology/Constructions/SumProd.lean",
    "module": "Mathlib.Topology.Constructions.SumProd",
@@ -52183,6 +53275,19 @@
    "code": "lemma isEmbedding_prodMkRight (x : X) : IsEmbedding (Prod.mk x : Y → X × Y) :=\n  .of_comp (.prodMk_right x) continuous_snd .id",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro, Patrick Massot"
+  },
+  "isEmbedding_stoneCechUnit": {
+   "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+   "module": "Mathlib.Topology.Separation.CompletelyRegular",
+   "line": 291,
+   "end": 294,
+   "start": 291,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma isEmbedding_stoneCechUnit [T35Space X] :\n    IsEmbedding (stoneCechUnit : X → StoneCech X)",
+   "code": "lemma isEmbedding_stoneCechUnit [T35Space X] :\n    IsEmbedding (stoneCechUnit : X → StoneCech X) where\n  toIsInducing := isInducing_stoneCechUnit\n  injective := injective_stoneCechUnit_of_t35Space",
+   "copyright": "2023 Matias Heikkilä",
+   "authors": "Matias Heikkilä"
   },
   "isFixedPt_of_tendsto_iterate": {
    "file": "Mathlib/Dynamics/FixedPoints/Topology.lean",
@@ -52274,6 +53379,19 @@
    "code": "/-- A map is a homeomorphism iff it is a quotient map and injective. -/\nlemma isHomeomorph_iff_isQuotientMap_injective {f : X → Y} :\n    IsHomeomorph f ↔ IsQuotientMap f ∧ Injective f := by\n  refine ⟨fun h ↦ ⟨h.isQuotientMap, h.injective⟩,\n    fun h ↦ ⟨h.1.continuous, fun s hs ↦ ?_, h.2, h.1.surjective⟩⟩\n  rwa [← h.1.isOpen_preimage, Set.preimage_image_eq _ h.2]",
    "copyright": "2019 Reid Barton",
    "authors": "Johannes Hölzl, Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, Reid Barton"
+  },
+  "isInducing_stoneCechUnit": {
+   "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+   "module": "Mathlib.Topology.Separation.CompletelyRegular",
+   "line": 169,
+   "end": 184,
+   "start": 169,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma isInducing_stoneCechUnit [CompletelyRegularSpace X] :\n    IsInducing (stoneCechUnit : X → StoneCech X)",
+   "code": "lemma isInducing_stoneCechUnit [CompletelyRegularSpace X] :\n    IsInducing (stoneCechUnit : X → StoneCech X) := by\n  rw [isInducing_iff_nhds]\n  intro x\n  apply le_antisymm\n  · rw [← map_le_iff_le_comap]; exact continuous_stoneCechUnit.continuousAt\n  · simp_rw [le_nhds_iff, ((nhds_basis_opens _).comap _).mem_iff, and_assoc]\n    intro U hxU hU\n    obtain ⟨f, hf, efx, hfU⟩ :=\n      CompletelyRegularSpace.completely_regular_isOpen x U hU hxU\n    conv at hfU => equals Uᶜ ⊆ f ⁻¹' {1} => simp [EqOn, subset_def]\n    rw [← compl_subset_comm, ← preimage_compl, ← stoneCechExtend_extends hf, preimage_comp] at hfU\n    refine ⟨stoneCechExtend hf ⁻¹' {1}ᶜ, ?_,\n      isOpen_compl_singleton.preimage (continuous_stoneCechExtend hf), hfU⟩\n    rw [mem_preimage, stoneCechExtend_stoneCechUnit, efx, mem_compl_iff, mem_singleton_iff]\n    simp",
+   "copyright": "2023 Matias Heikkilä",
+   "authors": "Matias Heikkilä"
   },
   "isLindelof_iUnion": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -52534,6 +53652,19 @@
    "code": "/-- To check that `s` is nowhere dense, it suffices to check that no point of `s`\nis in the interior of `closure s`. -/\nlemma isNowhereDense_iff_disjoint {s : Set X} :\n    IsNowhereDense s ↔ Disjoint s (interior (closure s)) :=\n  ⟨fun H ↦ H ▸ disjoint_empty _, fun H ↦\n    H.closure_left isOpen_interior |>.mono_left interior_subset |>.eq_bot_of_self⟩",
    "copyright": "2019 Sébastien Gouëzel",
    "authors": "Sébastien Gouëzel, Yury Kudryashov"
+  },
+  "isOpenEmbedding_stereographic_symm": {
+   "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+   "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
+   "line": 306,
+   "end": 308,
+   "start": 306,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma isOpenEmbedding_stereographic_symm (hv : ‖v‖ = 1) :\n    Topology.IsOpenEmbedding (stereographic hv).symm",
+   "code": "lemma isOpenEmbedding_stereographic_symm (hv : ‖v‖ = 1) :\n    Topology.IsOpenEmbedding (stereographic hv).symm :=\n  (stereographic hv).symm.isOpenEmbedding (by simp)",
+   "copyright": "2021 Heather Macbeth",
+   "authors": "Heather Macbeth"
   },
   "isOpenMap_eval": {
    "file": "Mathlib/Topology/Bases.lean",
@@ -52912,6 +54043,19 @@
    "copyright": "2023 Anatole Dedecker",
    "authors": "Anatole Dedecker, Etienne Marion"
   },
+  "isProperMap_iff_isClosedMap_ultrafilter": {
+   "file": "Mathlib/Topology/Maps/Proper/UniversallyClosed.lean",
+   "module": "Mathlib.Topology.Maps.Proper.UniversallyClosed",
+   "line": 70,
+   "end": 89,
+   "start": 66,
+   "kind": "theorem",
+   "doc": "A map `f : X → Y` is proper if and only if it is continuous and the map\n`(Prod.map f id : X × Ultrafilter X → Y × Ultrafilter X)` is closed. This is stronger than\n`isProperMap_iff_universally_closed` since it shows that there's only one space to check to get\nproperness, but in most cases it doesn't matter.",
+   "statement": "theorem isProperMap_iff_isClosedMap_ultrafilter {X : Type u} {Y : Type v} [TopologicalSpace X]\n    [TopologicalSpace Y] {f : X → Y} :\n    IsProperMap f ↔ Continuous f ∧ IsClosedMap\n      (Prod.map f id : X × Ultrafilter X → Y × Ultrafilter X)",
+   "code": "/-- A map `f : X → Y` is proper if and only if it is continuous and the map\n`(Prod.map f id : X × Ultrafilter X → Y × Ultrafilter X)` is closed. This is stronger than\n`isProperMap_iff_universally_closed` since it shows that there's only one space to check to get\nproperness, but in most cases it doesn't matter. -/\ntheorem isProperMap_iff_isClosedMap_ultrafilter {X : Type u} {Y : Type v} [TopologicalSpace X]\n    [TopologicalSpace Y] {f : X → Y} :\n    IsProperMap f ↔ Continuous f ∧ IsClosedMap\n      (Prod.map f id : X × Ultrafilter X → Y × Ultrafilter X) := by\n  -- The proof is basically the same as above.\n  constructor <;> intro H\n  · exact ⟨H.continuous, H.universally_closed _⟩\n  · rw [isProperMap_iff_ultrafilter]\n    refine ⟨H.1, fun 𝒰 y hy ↦ ?_⟩\n    let F : Set (X × Ultrafilter X) := closure {xℱ | xℱ.2 = pure xℱ.1}\n    have := H.2 F isClosed_closure\n    have : (y, 𝒰) ∈ Prod.map f id '' F :=\n      this.mem_of_tendsto (hy.prodMk_nhds (Ultrafilter.tendsto_pure_self 𝒰))\n        (Eventually.of_forall fun x ↦ ⟨⟨x, pure x⟩, subset_closure rfl, rfl⟩)\n    rcases this with ⟨⟨x, _⟩, hx, ⟨_, _⟩⟩\n    refine ⟨x, rfl, fun U hU ↦ Ultrafilter.compl_notMem_iff.mp fun hUc ↦ ?_⟩\n    rw [mem_closure_iff_nhds] at hx\n    rcases hx (U ×ˢ {𝒢 | Uᶜ ∈ 𝒢}) (prod_mem_nhds hU ((ultrafilter_isOpen_basic _).mem_nhds hUc))\n      with ⟨⟨y, 𝒢⟩, ⟨⟨hy : y ∈ U, hy' : Uᶜ ∈ 𝒢⟩, rfl : 𝒢 = pure y⟩⟩\n    exact hy' hy",
+   "copyright": "2023 Anatole Dedecker",
+   "authors": "Anatole Dedecker, Etienne Marion"
+  },
   "isProperMap_iff_isCompact_preimage": {
    "file": "Mathlib/Topology/Maps/Proper/CompactlyGenerated.lean",
    "module": "Mathlib.Topology.Maps.Proper.CompactlyGenerated",
@@ -53210,6 +54354,19 @@
    "code": "theorem isStationary_iUnion_iff {ι : Type u} {f : ι → Set α} (hα : cof α ≠ ℵ₀)\n    (hι : lift.{v} #ι < lift.{u} (cof α)) : IsStationary (⋃ i, f i) ↔ ∃ i, IsStationary (f i) := by\n  rw [← sUnion_range, isStationary_sUnion_iff hα]\n  · simp\n  · rw [← lift_lt]\n    exact mk_range_le_lift.trans_lt hι",
    "copyright": "2026 Violeta Hernández Palacios",
    "authors": "Violeta Hernández Palacios"
+  },
+  "isTopologicalBasis_isClopen": {
+   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Classes",
+   "line": 130,
+   "end": 132,
+   "start": 130,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isTopologicalBasis_isClopen [ZeroDimensionalSpace X] :\n    IsTopologicalBasis { s : Set X | IsClopen s }",
+   "code": "theorem isTopologicalBasis_isClopen [ZeroDimensionalSpace X] :\n    IsTopologicalBasis { s : Set X | IsClopen s } :=\n  zeroDimensionalSpace_iff_isTopologicalBasis_isClopen.1 ‹_›",
+   "copyright": "2026 Fernando Chu",
+   "authors": "Fernando Chu, Andrew Yang, Felix Pernegger"
   },
   "isTopologicalBasis_pi": {
    "file": "Mathlib/Topology/Bases.lean",
@@ -53994,6 +55151,19 @@
    "copyright": "2019 Jeremy Avigad",
    "authors": "Jeremy Avigad, Sébastien Gouëzel"
   },
+  "nhds_basis_isClopen": {
+   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Classes",
+   "line": 146,
+   "end": 148,
+   "start": 146,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem nhds_basis_isClopen [ZeroDimensionalSpace X] (x : X) :\n    (𝓝 x).HasBasis (fun s : Set X ↦ IsClopen s ∧ x ∈ s) id",
+   "code": "theorem nhds_basis_isClopen [ZeroDimensionalSpace X] (x : X) :\n    (𝓝 x).HasBasis (fun s : Set X ↦ IsClopen s ∧ x ∈ s) id :=\n  (isTopologicalBasis_isClopen (X := X)).nhds_hasBasis",
+   "copyright": "2026 Fernando Chu",
+   "authors": "Fernando Chu, Andrew Yang, Felix Pernegger"
+  },
   "nhds_basis_opens": {
    "file": "Mathlib/Topology/Neighborhoods.lean",
    "module": "Mathlib.Topology.Neighborhoods",
@@ -54410,6 +55580,32 @@
    "copyright": "2019 Minchao Wu",
    "authors": "Minchao Wu, Mario Carneiro"
   },
+  "onePointEquivSphereOfFinrankEq": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Sphere.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Sphere",
+   "line": 35,
+   "end": 49,
+   "start": 33,
+   "kind": "def",
+   "doc": "A homeomorphism from the one-point compactification of a finite-dimensional real vector space to\nthe sphere.",
+   "statement": "def onePointEquivSphereOfFinrankEq {ι V : Type*} [Fintype ι]\n    [AddCommGroup V] [Module ℝ V] [FiniteDimensional ℝ V]\n    [TopologicalSpace V] [IsTopologicalAddGroup V] [ContinuousSMul ℝ V] [T2Space V]\n    (h : finrank ℝ V + 1 = Fintype.card ι) :\n    OnePoint V ≃ₜ sphere (0 : EuclideanSpace ℝ ι) 1",
+   "code": "/-- A homeomorphism from the one-point compactification of a finite-dimensional real vector space to\nthe sphere. -/\ndef onePointEquivSphereOfFinrankEq {ι V : Type*} [Fintype ι]\n    [AddCommGroup V] [Module ℝ V] [FiniteDimensional ℝ V]\n    [TopologicalSpace V] [IsTopologicalAddGroup V] [ContinuousSMul ℝ V] [T2Space V]\n    (h : finrank ℝ V + 1 = Fintype.card ι) :\n    OnePoint V ≃ₜ sphere (0 : EuclideanSpace ℝ ι) 1 := by\n  classical\n  have : Nonempty ι := Fintype.card_pos_iff.mp <| by lia\n  let v : EuclideanSpace ℝ ι := .single (Classical.arbitrary ι) 1\n  have hv : ‖v‖ = 1 := by simp [v]\n  have hv₀ : v ≠ 0 := fun contra ↦ by simp [contra] at hv\n  have : Fact (finrank ℝ (EuclideanSpace ℝ ι) = finrank ℝ V + 1) := ⟨by simp [h]⟩\n  have hV : finrank ℝ V = finrank ℝ (ℝ ∙ v)ᗮ := (finrank_orthogonal_span_singleton hv₀).symm\n  letI e : V ≃ₜ (ℝ ∙ v)ᗮ :=\n    (FiniteDimensional.nonempty_continuousLinearEquiv_of_finrank_eq hV).some.toHomeomorph\n  exact e.onePointCongr.trans <| onePointHyperplaneHomeoUnitSphere hv",
+   "copyright": "2025 Bjørn Kjos-Hanssen",
+   "authors": "Bjørn Kjos-Hanssen, Oliver Nash"
+  },
+  "onePointHyperplaneHomeoUnitSphere": {
+   "file": "Mathlib/Topology/Compactification/OnePoint/Sphere.lean",
+   "module": "Mathlib.Topology.Compactification.OnePoint.Sphere",
+   "line": 26,
+   "end": 31,
+   "start": 24,
+   "kind": "def",
+   "doc": "A homeomorphism from the one-point compactification of a hyperplane in Euclidean space to the\nsphere.",
+   "statement": "def onePointHyperplaneHomeoUnitSphere\n    {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]\n    {v : E} (hv : ‖v‖ = 1) :\n    OnePoint (ℝ ∙ v)ᗮ ≃ₜ sphere (0 : E) 1",
+   "code": "/-- A homeomorphism from the one-point compactification of a hyperplane in Euclidean space to the\nsphere. -/\ndef onePointHyperplaneHomeoUnitSphere\n    {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]\n    {v : E} (hv : ‖v‖ = 1) :\n    OnePoint (ℝ ∙ v)ᗮ ≃ₜ sphere (0 : E) 1 :=\n  OnePoint.equivOfIsEmbeddingOfRangeEq _ _\n    (isOpenEmbedding_stereographic_symm hv).toIsEmbedding (range_stereographic_symm hv)",
+   "copyright": "2025 Bjørn Kjos-Hanssen",
+   "authors": "Bjørn Kjos-Hanssen, Oliver Nash"
+  },
   "paracompact_of_compact": {
    "file": "Mathlib/Topology/Compactness/Paracompact.lean",
    "module": "Mathlib.Topology.Compactness.Paracompact",
@@ -54513,6 +55709,19 @@
    "code": "theorem preCantorSet_antitone : Antitone preCantorSet := by\n  refine antitone_nat_of_succ_le fun m ↦ ?_\n  induction m with grind [preCantorSet_zero, preCantorSet_succ]",
    "copyright": "2024 Jana Göken",
    "authors": "Artur Szafarczyk, Suraj Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois,"
+  },
+  "preStoneCechUnit": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 245,
+   "end": 246,
+   "start": 244,
+   "kind": "def",
+   "doc": "The natural map from α to its pre-Stone-Čech compactification.",
+   "statement": "def preStoneCechUnit (x : α) : PreStoneCech α",
+   "code": "/-- The natural map from α to its pre-Stone-Čech compactification. -/\ndef preStoneCechUnit (x : α) : PreStoneCech α :=\n  Quot.mk _ (pure x : Ultrafilter α)",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
   },
   "precise_refinement": {
    "file": "Mathlib/Topology/Compactness/Paracompact.lean",
@@ -54643,6 +55852,19 @@
    "code": "theorem r1Space_iff_inseparable_or_disjoint_nhds {X : Type*} [TopologicalSpace X] :\n    R1Space X ↔ ∀ x y : X, Inseparable x y ∨ Disjoint (𝓝 x) (𝓝 y) :=\n  ⟨fun _h x y ↦ (specializes_or_disjoint_nhds x y).imp_left Specializes.inseparable, fun h ↦\n    ⟨fun x y ↦ (h x y).imp_left Inseparable.specializes⟩⟩",
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Mario Carneiro"
+  },
+  "range_stereographic_symm": {
+   "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+   "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
+   "line": 299,
+   "end": 304,
+   "start": 298,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem range_stereographic_symm (hv : ‖v‖ = 1) (hv' : v ∈ sphere 0 1 := by simpa) :\n    Set.range (stereographic hv).symm = {⟨v, hv'⟩}ᶜ",
+   "code": "@[simp]\ntheorem range_stereographic_symm (hv : ‖v‖ = 1) (hv' : v ∈ sphere 0 1 := by simpa) :\n    Set.range (stereographic hv).symm = {⟨v, hv'⟩}ᶜ := by\n  refine le_antisymm ?_ (stereographic hv).symm.target_subset_range\n  rintro x ⟨y, rfl⟩\n  suffices y ∈ (stereographic hv).target from (fun _ ↦ (stereographic hv).map_target) y this\n  simp",
+   "copyright": "2021 Heather Macbeth",
+   "authors": "Heather Macbeth"
   },
   "recursiveIn_empty_iff": {
    "file": "Mathlib/Computability/RecursiveIn.lean",
@@ -55287,6 +56509,84 @@
    "copyright": "2021 Andrew Yang",
    "authors": "Andrew Yang, Yury Kudryashov"
   },
+  "stereoInvFun": {
+   "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+   "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
+   "line": 176,
+   "end": 177,
+   "start": 174,
+   "kind": "def",
+   "doc": "Stereographic projection, reverse direction.  This is a map from the orthogonal complement of a\nunit vector `v` in an inner product space `E` to the unit sphere in `E`.",
+   "statement": "def stereoInvFun (hv : ‖v‖ = 1) (w : (ℝ ∙ v)ᗮ) : sphere (0 : E) 1",
+   "code": "/-- Stereographic projection, reverse direction.  This is a map from the orthogonal complement of a\nunit vector `v` in an inner product space `E` to the unit sphere in `E`. -/\ndef stereoInvFun (hv : ‖v‖ = 1) (w : (ℝ ∙ v)ᗮ) : sphere (0 : E) 1 :=\n  ⟨stereoInvFunAux v (w : E), stereoInvFunAux_mem hv w.property⟩",
+   "copyright": "2021 Heather Macbeth",
+   "authors": "Heather Macbeth"
+  },
+  "stereographic": {
+   "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+   "module": "Mathlib.Geometry.Manifold.Instances.Sphere",
+   "line": 248,
+   "end": 268,
+   "start": 246,
+   "kind": "def",
+   "doc": "Stereographic projection from the unit sphere in `E`, centred at a unit vector `v` in `E`;\nthis is the version as an open partial homeomorphism.",
+   "statement": "def stereographic (hv : ‖v‖ = 1) : OpenPartialHomeomorph (sphere (0 : E) 1) (ℝ ∙ v)ᗮ",
+   "code": "/-- Stereographic projection from the unit sphere in `E`, centred at a unit vector `v` in `E`;\nthis is the version as an open partial homeomorphism. -/\ndef stereographic (hv : ‖v‖ = 1) : OpenPartialHomeomorph (sphere (0 : E) 1) (ℝ ∙ v)ᗮ where\n  toFun := stereoToFun v ∘ (↑)\n  invFun := stereoInvFun hv\n  source := {⟨v, by simp [hv]⟩}ᶜ\n  target := Set.univ\n  map_source' := by simp\n  map_target' {w} _ := fun h => (stereoInvFun_ne_north_pole hv w) (Set.eq_of_mem_singleton h)\n  left_inv' x hx := stereo_left_inv hv fun h => hx (by\n    rw [← h] at hv\n    apply Subtype.ext\n    dsimp\n    exact h)\n  right_inv' w _ := stereo_right_inv hv w\n  open_source := isOpen_compl_singleton\n  open_target := isOpen_univ\n  continuousOn_toFun :=\n    continuousOn_stereoToFun.comp continuous_subtypeVal.continuousOn fun w h => by\n      dsimp\n      exact\n        h ∘ Subtype.ext ∘ Eq.symm ∘ (inner_eq_one_iff_of_norm_eq_one hv (by simp)).mp\n  continuousOn_invFun := (continuous_stereoInvFun hv).continuousOn",
+   "copyright": "2021 Heather Macbeth",
+   "authors": "Heather Macbeth"
+  },
+  "stoneCechExtend": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 371,
+   "end": 372,
+   "start": 368,
+   "kind": "def",
+   "doc": "The extension of a continuous function from `α` to a compact\n  Hausdorff space `β` to the Stone-Čech compactification of `α`.\n  This extension implements the universal property of this compactification.",
+   "statement": "def stoneCechExtend : StoneCech α → β",
+   "code": "/-- The extension of a continuous function from `α` to a compact\n  Hausdorff space `β` to the Stone-Čech compactification of `α`.\n  This extension implements the universal property of this compactification. -/\ndef stoneCechExtend : StoneCech α → β :=\n  T2Quotient.lift (continuous_preStoneCechExtend hg)",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "stoneCechExtend_extends": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 376,
+   "end": 379,
+   "start": 375,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma stoneCechExtend_extends : stoneCechExtend hg ∘ stoneCechUnit = g",
+   "code": "@[simp]\nlemma stoneCechExtend_extends : stoneCechExtend hg ∘ stoneCechUnit = g := by\n  ext x\n  rw [stoneCechExtend, Function.comp_apply, stoneCechUnit, T2Quotient.lift_mk]\n  apply congrFun (preStoneCechExtend_extends hg)",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "stoneCechUnit": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 341,
+   "end": 342,
+   "start": 340,
+   "kind": "def",
+   "doc": "The natural map from α to its Stone-Čech compactification.",
+   "statement": "def stoneCechUnit (x : α) : StoneCech α",
+   "code": "/-- The natural map from α to its Stone-Čech compactification. -/\ndef stoneCechUnit (x : α) : StoneCech α :=\n  T2Quotient.mk (preStoneCechUnit x)",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "stoneCech_hom_ext": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 360,
+   "end": 364,
+   "start": 360,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem stoneCech_hom_ext {g₁ g₂ : StoneCech α → β} (h₁ : Continuous g₁) (h₂ : Continuous g₂)\n    (h : g₁ ∘ stoneCechUnit = g₂ ∘ stoneCechUnit) : g₁ = g₂",
+   "code": "theorem stoneCech_hom_ext {g₁ g₂ : StoneCech α → β} (h₁ : Continuous g₁) (h₂ : Continuous g₂)\n    (h : g₁ ∘ stoneCechUnit = g₂ ∘ stoneCechUnit) : g₁ = g₂ := by\n  apply h₁.ext_on denseRange_stoneCechUnit h₂\n  rintro _ ⟨x, rfl⟩\n  congrm $h x",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
   "subset_closure": {
    "file": "Mathlib/Topology/Closure.lean",
    "module": "Mathlib.Topology.Closure",
@@ -55612,6 +56912,19 @@
    "copyright": "2023 Junyan Xu",
    "authors": "Junyan Xu"
   },
+  "t35Space_iff_isEmbedding_stoneCechUnit": {
+   "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+   "module": "Mathlib.Topology.Separation.CompletelyRegular",
+   "line": 301,
+   "end": 304,
+   "start": 301,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma t35Space_iff_isEmbedding_stoneCechUnit :\n    T35Space X ↔ IsEmbedding (stoneCechUnit : X → StoneCech X)",
+   "code": "lemma t35Space_iff_isEmbedding_stoneCechUnit :\n    T35Space X ↔ IsEmbedding (stoneCechUnit : X → StoneCech X) where\n  mp _ := isEmbedding_stoneCechUnit\n  mpr hs := hs.t35Space",
+   "copyright": "2023 Matias Heikkilä",
+   "authors": "Matias Heikkilä"
+  },
   "t5Space_iff_forall_t4Space": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
    "module": "Mathlib.Topology.Separation.Regular",
@@ -55781,6 +57094,136 @@
    "copyright": "2020 Sébastien Gouëzel",
    "authors": "Anatole Dedecker, Sébastien Gouëzel, Yury Kudryashov, Dylan MacKenzie, Patrick Massot"
   },
+  "ultrafilterBasis": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 54,
+   "end": 55,
+   "start": 53,
+   "kind": "def",
+   "doc": "Basis for the topology on `Ultrafilter α`.",
+   "statement": "def ultrafilterBasis (α : Type u) : Set (Set (Ultrafilter α))",
+   "code": "/-- Basis for the topology on `Ultrafilter α`. -/\ndef ultrafilterBasis (α : Type u) : Set (Set (Ultrafilter α)) :=\n  range fun s : Set α ↦ { u | s ∈ u }",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "ultrafilterBasis_is_basis": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 62,
+   "end": 68,
+   "start": 62,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem ultrafilterBasis_is_basis : TopologicalSpace.IsTopologicalBasis (ultrafilterBasis α)",
+   "code": "theorem ultrafilterBasis_is_basis : TopologicalSpace.IsTopologicalBasis (ultrafilterBasis α) :=\n  ⟨by\n    rintro _ ⟨a, rfl⟩ _ ⟨b, rfl⟩ u ⟨ua, ub⟩\n    refine ⟨_, ⟨a ∩ b, rfl⟩, inter_mem ua ub, fun v hv ↦ ⟨?_, ?_⟩⟩ <;> apply mem_of_superset hv <;>\n      simp,\n    eq_univ_of_univ_subset <| subset_sUnion_of_mem ⟨univ, eq_univ_of_forall fun _ ↦ univ_mem⟩,\n    rfl⟩",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "ultrafilter_comap_pure_nhds": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 123,
+   "end": 130,
+   "start": 123,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem ultrafilter_comap_pure_nhds (b : Ultrafilter α) : comap pure (𝓝 b) ≤ b",
+   "code": "theorem ultrafilter_comap_pure_nhds (b : Ultrafilter α) : comap pure (𝓝 b) ≤ b := by\n  rw [TopologicalSpace.nhds_generateFrom]\n  simp only [comap_iInf, comap_principal]\n  intro s hs\n  rw [← le_principal_iff]\n  refine iInf_le_of_le { u | s ∈ u } ?_\n  refine iInf_le_of_le ⟨hs, ⟨s, rfl⟩⟩ ?_\n  exact principal_mono.2 fun _ ↦ id",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "ultrafilter_compact": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 95,
+   "end": 97,
+   "start": 95,
+   "kind": "instance",
+   "doc": "",
+   "statement": "instance ultrafilter_compact : CompactSpace (Ultrafilter α)",
+   "code": "instance ultrafilter_compact : CompactSpace (Ultrafilter α) :=\n  ⟨isCompact_iff_ultrafilter_le_nhds.mpr fun f _ ↦\n      ⟨joinM f, trivial, ultrafilter_converges_iff.mpr rfl⟩⟩",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "ultrafilter_converges_iff": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 83,
+   "end": 93,
+   "start": 81,
+   "kind": "theorem",
+   "doc": "Every ultrafilter `u` on `Ultrafilter α` converges to a unique\n  point of `Ultrafilter α`, namely `joinM u`.",
+   "statement": "theorem ultrafilter_converges_iff {u : Ultrafilter (Ultrafilter α)} {x : Ultrafilter α} :\n    ↑u ≤ 𝓝 x ↔ x = joinM u",
+   "code": "/-- Every ultrafilter `u` on `Ultrafilter α` converges to a unique\n  point of `Ultrafilter α`, namely `joinM u`. -/\ntheorem ultrafilter_converges_iff {u : Ultrafilter (Ultrafilter α)} {x : Ultrafilter α} :\n    ↑u ≤ 𝓝 x ↔ x = joinM u := by\n  rw [eq_comm, ← Ultrafilter.coe_le_coe]\n  change ↑u ≤ 𝓝 x ↔ ∀ s ∈ x, { v : Ultrafilter α | s ∈ v } ∈ u\n  simp only [TopologicalSpace.nhds_generateFrom, le_iInf_iff, ultrafilterBasis, le_principal_iff,\n    mem_ofPred_eq]\n  constructor\n  · intro h a ha\n    exact h _ ⟨ha, a, rfl⟩\n  · rintro h a ⟨xi, a, rfl⟩\n    exact h _ xi",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "ultrafilter_extend_eq_iff": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 202,
+   "end": 218,
+   "start": 200,
+   "kind": "theorem",
+   "doc": "The value of `Ultrafilter.extend f` on an ultrafilter `b` is the\n  unique limit of the ultrafilter `b.map f` in `γ`.",
+   "statement": "theorem ultrafilter_extend_eq_iff {f : α → γ} {b : Ultrafilter α} {c : γ} :\n    Ultrafilter.extend f b = c ↔ ↑(b.map f) ≤ 𝓝 c",
+   "code": "/-- The value of `Ultrafilter.extend f` on an ultrafilter `b` is the\n  unique limit of the ultrafilter `b.map f` in `γ`. -/\ntheorem ultrafilter_extend_eq_iff {f : α → γ} {b : Ultrafilter α} {c : γ} :\n    Ultrafilter.extend f b = c ↔ ↑(b.map f) ≤ 𝓝 c :=\n  ⟨fun h ↦ by\n     -- Write b as an ultrafilter limit of pure ultrafilters, and use\n     -- the facts that ultrafilter.extend is a continuous extension of f.\n     let b' : Ultrafilter (Ultrafilter α) := b.map pure\n     have t : ↑b' ≤ 𝓝 b := ultrafilter_converges_iff.mpr (bind_pure _).symm\n     rw [← h]\n     have := (continuous_ultrafilter_extend f).tendsto b\n     refine le_trans ?_ (le_trans (map_mono t) this)\n     change _ ≤ map (Ultrafilter.extend f ∘ pure) ↑b\n     rw [ultrafilter_extend_extends]\n     exact le_rfl,\n   fun h ↦\n    let _ : TopologicalSpace α := ⊥\n    isDenseInducing_pure.extend_eq_of_tendsto\n      (le_trans (map_mono (ultrafilter_comap_pure_nhds _)) h)⟩",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "ultrafilter_extend_extends": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 180,
+   "end": 183,
+   "start": 179,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma ultrafilter_extend_extends (f : α → γ) : Ultrafilter.extend f ∘ pure = f",
+   "code": "@[simp]\nlemma ultrafilter_extend_extends (f : α → γ) : Ultrafilter.extend f ∘ pure = f := by\n  let : TopologicalSpace α := ⊥\n  have : DiscreteTopology α := ⟨rfl⟩\n  exact funext (isDenseInducing_pure.extend_eq continuous_of_discreteTopology)",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "ultrafilter_extend_pure": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 186,
+   "end": 187,
+   "start": 185,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma ultrafilter_extend_pure (f : α → γ) (a : α) : Ultrafilter.extend f (pure a) = f a",
+   "code": "@[simp]\nlemma ultrafilter_extend_pure (f : α → γ) (a : α) : Ultrafilter.extend f (pure a) = f a :=\n  congr($(ultrafilter_extend_extends f) a)",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "ultrafilter_isClosed_basic": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 75,
+   "end": 79,
+   "start": 74,
+   "kind": "theorem",
+   "doc": "The basic open sets for the topology on ultrafilters are also closed.",
+   "statement": "theorem ultrafilter_isClosed_basic (s : Set α) : IsClosed { u : Ultrafilter α | s ∈ u }",
+   "code": "/-- The basic open sets for the topology on ultrafilters are also closed. -/\ntheorem ultrafilter_isClosed_basic (s : Set α) : IsClosed { u : Ultrafilter α | s ∈ u } := by\n  rw [← isOpen_compl_iff]\n  convert ultrafilter_isOpen_basic sᶜ using 1\n  ext u\n  exact Ultrafilter.compl_mem_iff_notMem.symm",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
+  "ultrafilter_isOpen_basic": {
+   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+   "module": "Mathlib.Topology.Compactification.StoneCech",
+   "line": 71,
+   "end": 72,
+   "start": 70,
+   "kind": "theorem",
+   "doc": "The basic open sets for the topology on ultrafilters are open.",
+   "statement": "theorem ultrafilter_isOpen_basic (s : Set α) : IsOpen { u : Ultrafilter α | s ∈ u }",
+   "code": "/-- The basic open sets for the topology on ultrafilters are open. -/\ntheorem ultrafilter_isOpen_basic (s : Set α) : IsOpen { u : Ultrafilter α | s ∈ u } :=\n  ultrafilterBasis_is_basis.isOpen ⟨s, rfl⟩",
+   "copyright": "2018 Reid Barton",
+   "authors": "Reid Barton"
+  },
   "uniformContinuous_inv": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
    "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
@@ -55884,6 +57327,32 @@
    "code": "/-- A relation is well-founded iff it doesn't have any infinite descending chain.\n\nSee `RelEmbedding.wellFounded_iff_isEmpty` for a version in terms of relation embeddings. -/\ntheorem wellFounded_iff_isEmpty_descending_chain {α} {r : α → α → Prop} :\n    WellFounded r ↔ IsEmpty { f : ℕ → α // ∀ n, r (f (n + 1)) (f n) } where\n  mp := fun ⟨h⟩ ↦ ⟨fun ⟨f, hf⟩ ↦ (acc_iff_isEmpty_descending_chain.mp (h (f 0))).false ⟨f, rfl, hf⟩⟩\n  mpr h := ⟨fun _ ↦ acc_iff_isEmpty_descending_chain.mpr ⟨fun ⟨f, hf⟩ ↦ h.false ⟨f, hf.2⟩⟩⟩",
    "copyright": "2020 Jeremy Avigad",
    "authors": "Jeremy Avigad, Mario Carneiro"
+  },
+  "zeroDimensionalSpace_iff_isTopologicalBasis_isClopen": {
+   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Classes",
+   "line": 114,
+   "end": 122,
+   "start": 114,
+   "kind": "lemma",
+   "doc": "",
+   "statement": "lemma zeroDimensionalSpace_iff_isTopologicalBasis_isClopen :\n    ZeroDimensionalSpace X ↔ IsTopologicalBasis { s : Set X | IsClopen s }",
+   "code": "lemma zeroDimensionalSpace_iff_isTopologicalBasis_isClopen :\n    ZeroDimensionalSpace X ↔ IsTopologicalBasis { s : Set X | IsClopen s } := by\n  constructor\n  · intro (.succ _ s hs h)\n    refine hs.of_isOpen_of_subset (fun _ hU ↦ hU.isOpen) (fun U hU ↦ ⟨?_, hs.isOpen hU⟩)\n    rw [← closure_subset_iff_isClosed]\n    cases h U hU\n    rwa [isEmpty_coe_sort, (hs.isOpen hU).frontier_eq, sdiff_eq_empty] at ‹_›\n  · exact fun h ↦ .succ 0 _ h fun _ hU ↦ hU.frontier_eq ▸ .zero",
+   "copyright": "2026 Fernando Chu",
+   "authors": "Fernando Chu, Andrew Yang, Felix Pernegger"
+  },
+  "zeroDimensionalSpace_iff_nhds_hasBasis_isClopen": {
+   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Classes",
+   "line": 139,
+   "end": 144,
+   "start": 139,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem zeroDimensionalSpace_iff_nhds_hasBasis_isClopen :\n    ZeroDimensionalSpace X ↔ ∀ x : X, (𝓝 x).HasBasis (fun s ↦ IsClopen s ∧ x ∈ s) id",
+   "code": "theorem zeroDimensionalSpace_iff_nhds_hasBasis_isClopen :\n    ZeroDimensionalSpace X ↔ ∀ x : X, (𝓝 x).HasBasis (fun s ↦ IsClopen s ∧ x ∈ s) id where\n  mp _ _ := isTopologicalBasis_isClopen.nhds_hasBasis\n  mpr H := by\n    rw [zeroDimensionalSpace_iff_isTopologicalBasis_isClopen]\n    exact .of_hasBasis_nhds H",
+   "copyright": "2026 Fernando Chu",
+   "authors": "Fernando Chu, Andrew Yang, Felix Pernegger"
   },
   "zero_mem_cantorSet": {
    "file": "Mathlib/Topology/Instances/CantorSet.lean",

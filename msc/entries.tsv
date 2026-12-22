@@ -299,6 +299,11 @@ stem	primary	secondary	note
 54-general-topology/36-paracompact-spaces	54D20	54D15 54D45	locally finite families and paracompact spaces (54D20); normality (54D15); sigma-compact locally compact spaces (54D45)
 54-general-topology/37-partitions-of-unity	54D20	54C30 54D45	partitions of unity subordinate to open covers (54D20); sums of continuous real functions (54C30); locally compact spaces (54D45)
 54-general-topology/38-compactly-generated-spaces	54D50	54C10 54D55	k-spaces and compactly generated spaces (54D50); proper maps into them (54C10); sequential spaces (54D55)
+54-general-topology/39-one-point-compactification	54D35	54D45	the one-point compactification of a space (54D35); locally compact Hausdorff spaces (54D45)
+54-general-topology/40-ultrafilter-spaces	54D80	54D30 54C10	spaces of ultrafilters (54D80); their compactness (54D30); proper maps (54C10)
+54-general-topology/41-stone-cech-compactification	54D35	54D15 54C45	the Stone--Čech compactification (54D35); completely regular spaces (54D15); extension of bounded functions (54C45)
+54-general-topology/42-zero-dimensional-spaces	54F45	54D30 54D15	zero-dimensional spaces (54F45); compact zero-dimensional spaces (54D30); completely regular spaces (54D15)
+54-general-topology/43-extremally-disconnected-spaces	54G05	54D30 54D35	extremally disconnected spaces (54G05); projective compact Hausdorff spaces (54D30); compactifications of discrete spaces (54D35)
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	
