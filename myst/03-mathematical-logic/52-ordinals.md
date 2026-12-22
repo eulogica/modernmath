@@ -1220,7 +1220,9 @@ it belongs to $\mathcal{F}$ and is equal to $M$.
 According to the historical notes of Chapters 2 and 5 of {cite}`Jech2003`, the theory of
 well-ordered sets was developed by Cantor, who also introduced transfinite induction,
 and the idea of identifying an ordinal with the set of the smaller ordinals is due to
-Zermelo and von Neumann. Zermelo formulated the axiom of choice and proved the
+Zermelo and von Neumann. In 1923 von Neumann took this as the basis of his definition of the ordinals, and
+proved that every well-ordered set is isomorphic to exactly one of them
+(p. 199 and no. 17, p. 207 of {cite}`vonNeumann1923`). Zermelo formulated the axiom of choice and proved the
 well-ordering theorem with it in 1904. Zorn's lemma is the principle of Zorn's paper of
 1935, and Kuratowski had stated a related principle in 1922. Hausdorff proved in his
 book of 1914 that every partially ordered set has a maximal chain. On the basis of the

@@ -354,7 +354,10 @@ is at most the sum. The last inequality is
 1. For every cardinal $\kappa$, $\kappa<2^{\kappa}$; more generally
    $\kappa<\lambda^{\kappa}$ for every cardinal $\lambda>1$.
 
-The inequality $|X|<|\mathcal{P}(X)|$ is Theorem 3.1 of {cite}`Jech2003`.
+The inequality $|X|<|\mathcal{P}(X)|$ is Theorem 3.1 of {cite}`Jech2003`, and
+$\kappa<2^{\kappa}$ is in Theorem 6B(b), p. 132, and p. 146 of {cite}`Enderton1977`. Cantor states
+that every set $L$ is exceeded in cardinality by another one, and proves it for the interval
+$L=[0,1]$ with the set of the functions $L\to\{0,1\}$ (p. 77 of {cite}`Cantor1892`).
 :::
 
 :::{prf:proof}
