@@ -213,7 +213,7 @@ def read_myst(stem):
     subsections ("section", label, title) and the blocks ("block", kind, label, title,
     body), where the prose between statements is a block of kind "text", which starts at
     a deeper heading (### Title, and its label) if there is one. Proofs and figures are
-    left out; the formalisation note that ends an entry is cut off."""
+    left out; the History and the formalisation note that end an entry are cut off."""
     text = (ROOT / layout.myst_rel(stem)).read_text(encoding="utf-8")
     text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)  # the front matter
     lines = text.split("\n")
@@ -232,7 +232,7 @@ def read_myst(stem):
     i = 0
     while i < len(lines):
         line = lines[i]
-        if line.startswith("% formalisation-note"):
+        if line.startswith(("% history", "% formalisation-note")):
             break
         if line.startswith("%"):
             i += 1
@@ -1106,8 +1106,12 @@ class Writer:
                     st = lib.statements.get(it["label"], {})
                     tag = lib.tags.get(it["label"], "")
                     anchor = f"{url}#{layout.myst_id(it['label'])}"
+                    works = site_map.literature(st.get("text", ""))
+                    self.cited += [k for k in dict.fromkeys(k for k, _ in works) if k not in self.cited]
                     out.append(f"| §{it['id']} | [{KIND_NAME[it['kind']]} {st.get('num', '')}]({anchor})"
-                               + (f", tag {tag}" if tag else "") + " |")
+                               + (f", tag {tag}" if tag else "")
+                               + ("; from " + "; ".join(f"{loc} of [{k}]" if loc else f"[{k}]" for k, loc in works)
+                                  if works else "") + " |")
         return "\n".join(out)
 
     def references(self):

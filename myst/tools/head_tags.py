@@ -29,7 +29,9 @@ gives every MyST page:
   front page and the links to the search, the graphs, the atlas and the LaTeX version
   (which are not MyST pages) each opened a new tab. Links to other sites still open in
   a new tab, downloads are left alone, and a click with a modifier key or the middle
-  button keeps its usual meaning.
+  button keeps its usual meaning;
+* citations that lead to the references of the page (cites_inside). mystmd links them to
+  the publisher, but only the references of a page link to the literature (AGENTS.md).
 
 With --rest, run once the whole site is built (after the search is written), it gives
 every other page (the LaTeX version and its tag pages, the search, the dependency
@@ -84,6 +86,29 @@ SAME_TAB = (
     '||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;'
     'e.preventDefault();location.assign(a.href)},true)</script>'
 )
+
+# Leads the citations of a page that the theme writes later, on a link followed inside the
+# site, to its references, as cites_inside does in the page itself.
+CITES = (
+    '<script>["pointerover","focusin","click"].forEach(function(n){document.addEventListener(n,function(e){'
+    'var a=e.target&&e.target.closest&&e.target.closest("cite a[href^=http]"),l,i;if(!a)return;'
+    'l=document.querySelectorAll("#references li[id^=cite-] a[href]");'
+    'for(i=0;i<l.length;i++)if(l[i].href===a.href){a.href="#"+l[i].closest("li").id;'
+    'a.removeAttribute("target");return}},true)})</script>'
+)
+WORK = re.compile(r'<li class="myst-bibliography-item[^>]*\bid="(cite-[^"]+)">(.*?)</li>', re.S)
+CITED = re.compile(r'(<cite\b[^>]*>)<a href="([^"]+)"[^>]*>')
+
+
+def cites_inside(body):
+    """The body of a page, with each citation linked to its work in the references."""
+    place = {}
+    for key, work in WORK.findall(body):
+        for address in re.findall(r'\bhref="([^"]+)"', work):
+            place.setdefault(address, key)
+    return CITED.sub(lambda m: f'{m.group(1)}<a href="#{place[m.group(2)]}" class="hover-link">'
+                     if m.group(2) in place else m.group(0), body)
+
 
 # Keeps HOME_TITLE on the front page when the theme, once loaded, sets the title again.
 KEEP_TITLE = (
@@ -363,7 +388,7 @@ def main():
                  f'<link rel="canonical" href="{url}"/>',
                  '<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>',
                  f'<link rel="license" href="{layout.LICENCE_URL}"/>',
-                 SAME_TAB, SEARCH]
+                 SAME_TAB, CITES, SEARCH]
         if relative in copies:
             copy, changed = copies[relative]
             tags.append(f'<link rel="alternate" type="text/markdown" href="{copy}"/>')
@@ -373,7 +398,7 @@ def main():
             tags.append(KEEP_TITLE)
         if path in entry_stems:
             tags.append(breadcrumb_json(tree, entry_stems[path], path))
-        page.write_text(head + "".join(tags) + rest, encoding="utf-8", newline="\n")
+        page.write_text(head + "".join(tags) + cites_inside(rest), encoding="utf-8", newline="\n")
         done += 1
     print(f"Completed the head of {done} MyST pages "
           f"({len(described)} with a description of their own, {len(cards)} area cards)")

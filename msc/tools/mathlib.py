@@ -19,7 +19,9 @@ in the tree of ModernMath. The list stands between the lines
     % begin mathlib (msc/tools/mathlib.py)
     % end mathlib
 
-of latex/entries/<area>/00-about.tex and myst/<area>/index.md; do not edit it by hand.
+of latex/entries/<area>/00-about.tex and myst/<area>/index.md, after the line
+`% formalisation-note`, so that it shows in the dropdown at the foot of the page, where the
+links to formalisations belong (AGENTS.md); do not edit it by hand.
 The areas of PAGES_ONLY have no such list: their entries link the Mathlib declarations
 that formalise their statements, and the map lists only some of Mathlib there.
 msc/tools/pages.py shows the paths of every area on the page of each class at /msc/<code>/.
@@ -52,6 +54,7 @@ MAP = ROOT / "msc" / "mathlib.yaml"
 SOURCES = ROOT / "formal" / "sources.yaml"
 BEGIN = "% begin mathlib (msc/tools/mathlib.py)"
 END = "% end mathlib"
+NOTE = "% formalisation-note"
 PATH = re.compile(r"Mathlib(/[A-Za-z0-9_.']+)+")
 SCOPE = ("Folder links provide navigation to material whose contents may span several MSC "
          "classes; they do not assign every contained file to one class. More specific "
@@ -262,8 +265,7 @@ def latex_block(area, mapping, classes):
                 f"{tex_title(msc.title(code, classes[code]))}")
     def paths(ps):
         return ", ".join(f"\\href{{{source_url(p)}}}{{\\nolinkurl{{{p}}}}}" for p in ps)
-    lines = [BEGIN, "\\subsection*{Mathlib in this area}", "",
-             INTRO.format(commit=f"\\href{{{repo}/tree/{commit}}}{{\\texttt{{{commit[:7]}}}}}"), "",
+    lines = [BEGIN, "\\textbf{Mathlib in this area.} " + INTRO.format(commit=f"\\href{{{repo}/tree/{commit}}}{{\\texttt{{{commit[:7]}}}}}"), "",
              "{\\sloppy", "\\begin{itemize}"]
     for code, ps, subjects in outline(area, mapping):
         lines.append(f"\\item {cls(code)}" + (f": {paths(ps)}" if ps else ""))
@@ -281,8 +283,7 @@ def myst_block(area, mapping, classes):
         return f"[**{code}**]({layout.SITE}/msc/{code}/) {myst_title(msc.title(code, classes[code]))}"
     def paths(ps):
         return ", ".join(f"[`{p}`]({source_url(p)})" for p in ps)
-    lines = [BEGIN, "## Mathlib in this area", "",
-             INTRO.format(commit=f"[`{commit[:7]}`]({repo}/tree/{commit})"), ""]
+    lines = [BEGIN, "", "**Mathlib in this area.** " + INTRO.format(commit=f"[`{commit[:7]}`]({repo}/tree/{commit})"), ""]
     for code, ps, subjects in outline(area, mapping):
         lines.append(f"* {cls(code)}" + (f": {paths(ps)}" if ps else ""))
         lines += [f"  * {cls(c)}: {paths(sp)}" for c, sp in subjects]
@@ -315,6 +316,9 @@ def targets(mapping, classes):
             text = path.read_text(encoding="utf-8")
             if not BLOCK.search(text):
                 problems.append(f"{rel}: add the lines {BEGIN!r} and {END!r} where the list goes")
+                continue
+            if not re.search(rf"\n{NOTE}\n\s*{re.escape(BEGIN)}", text):
+                problems.append(f"{rel}: the line {NOTE!r} goes just before {BEGIN!r}")
                 continue
             out.append((path, BLOCK.sub(lambda _: block, text)))
     if problems:

@@ -21,9 +21,10 @@ Adds, on top of plasTeX + plastexdepgraph:
     same dropdown for the area (msc/tools/pages.py);
   * after every statement, the flag of a result and a dropdown with its dependencies and
     links, and then its proof, folded;
-  * at the foot of every page a dropdown with the note on the formalisation of the entry,
-    its source files on GitHub (LaTeX and MyST twins), their history and the GitHub editor,
-    its date, copies and licence, and the works it cites (page_foot());
+  * at the foot of every page a dropdown with the History of the entry (after the line \\history),
+    and one with the note on the formalisation of the entry, its source files on GitHub
+    (LaTeX and MyST twins), their history and the GitHub editor, its date, copies and
+    licence, and the works it cites (page_foot());
   * on the page of every entry, of every area and of its introduction, the page in the
     MyST version as the canonical address, with a link to it;
   * extra navigation links and a small stylesheet;
@@ -264,6 +265,7 @@ ENV_RE = re.compile(r"\\begin\{(definition|theorem|proposition|corollary|lemma|c
                     r"example|remark|proof)\}(.*?)\\end\{\1\}", re.S)
 USES_RE = re.compile(r"\\uses\{([^}]*)\}")
 PROVES_RE = re.compile(r"\\proves\{([^}]*)\}")
+ORIGIN_RE = re.compile(r"\\origin\{(?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*\}")
 CITE_RE = re.compile(r"\\cite\[([^\]]*)\]\{([^}]*)\}")
 RESULT_LOCATOR = re.compile(r"\b(Theorems?|Lemmas?|Propositions?|Corollar(?:y|ies)|Facts?|Claims?)\b")
 POINTER_BEFORE = re.compile(r"see also|compare|\bcf\.|fuller|for (?:a|another) (?:different|second)|"
@@ -582,26 +584,50 @@ def file_links(path, line=None):
 
 
 NOTE = "\n% formalisation-note\n"  # before the note on the formalisation, at the end of an entry
+HISTORY = "\n\\history\n"            # before the History of an entry, which that note follows
 
 
-def formalisation_note(stem, main_text):
-    """The paragraphs of the note that ends an entry after the line `% formalisation-note`,
-    on its page; [] for an entry without one. The line is a comment, which plasTeX drops, so
-    they are the last paragraphs of the page, as many as in the source, and the first of
-    them begins with the words of the source: stop when it does not."""
-    _, mark, text = (ROOT / "entries" / f"{stem}.tex").read_text(encoding="utf-8").partition(NOTE)
-    if not mark:
-        return []
+def end_of_page(stem, main_text, text, what):
+    """The elements that end a page, from the paragraph that begins with the first words of
+    text: the source of what an entry has after one of its marks. Stop when no paragraph does."""
     source = [p for p in re.split(r"\n\s*\n", re.sub(r"(?<!\\)%.*", "", text)) if p.strip()]
-    found = main_text.find_all(True, recursive=False)[-len(source):]
+    start = re.sub(r"\\(?:textbf|emph)\{([^{}]*)\}", r"\1", source[0].strip()) if source else ""
 
     def words(s):
         return re.findall(r"[a-z]+", s.lower())
-    first = words(re.split(r"[\\$~]", source[0].strip())[0])[:6]  # those before any TeX
-    if [p.name for p in found] != ["p"] * len(source) or not first \
-            or words(found[0].get_text(" "))[:len(first)] != first:
-        sys.exit(f"{stem}: the note after '% formalisation-note' is not at the end of its page")
-    return found
+    first = words(re.split(r"[\\$~]", start)[0])[:6]   # those before any TeX
+    found = main_text.find_all(True, recursive=False)
+    for i in range(len(found) - 1, -1, -1):
+        if first and found[i].name == "p" and words(found[i].get_text(" "))[:len(first)] == first:
+            return found[i:]
+    sys.exit(f"{stem}: {what} is not at the end of its page")
+
+
+def formalisation_note(stem, main_text):
+    """What ends an entry after the line `% formalisation-note` (paragraphs, and in the
+    introduction of an area the list of msc/tools/mathlib.py), on its page; [] for an entry
+    without one. The line is a comment, which plasTeX drops."""
+    _, mark, text = (ROOT / "entries" / f"{stem}.tex").read_text(encoding="utf-8").partition(NOTE)
+    return end_of_page(stem, main_text, text, "the note after '% formalisation-note'") if mark else []
+
+
+def history(stem, main_text):
+    """The paragraphs of the History of an entry, which follow the line `\\history`, on its
+    page, once the note on the formalisation is out of it; [] for an entry without one."""
+    text = (ROOT / "entries" / f"{stem}.tex").read_text(encoding="utf-8").partition(NOTE)[0]
+    if HISTORY not in text:
+        return []
+    word = next((b for b in reversed(main_text.select("p > b, p > strong"))
+                 if b.get_text().strip() == "History."), None)
+    if word is None:
+        sys.exit(f"{stem}: the word that \\history prints is not on its page")
+    first = word.parent
+    word.extract()   # the title of the dropdown says it
+    rest = first.find_next_siblings()
+    if first.get_text().strip():
+        return [first] + rest
+    first.extract()  # the word stood in a paragraph of its own
+    return rest
 
 
 def cited_works(main_text, works):
@@ -615,12 +641,14 @@ def cited_works(main_text, works):
 
 
 def page_foot(stem, main_text, works, changed):
-    """The dropdown at the foot of the page of a source file, with the content, the order and
-    the words of the one that myst/tools/source_links.py writes in the MyST version: the
-    note on the formalisation, the source, the date, the copies for programs, the licence and
-    the references."""
+    """The dropdowns at the foot of the page of a source file, with the content, the order and
+    the words of those that myst/tools/source_links.py writes in the MyST version: first the
+    History of the entry; then the note on the formalisation, the source, the date, the copies
+    for programs, the licence and the references."""
     tex, twin = layout.tex_rel(stem), layout.myst_rel(stem)
-    note = formalisation_note(stem, main_text)
+    references = cited_works(main_text, works)  # of the whole page, with its note and its History
+    note = [p.extract() for p in formalisation_note(stem, main_text)]
+    past = [p.extract() for p in history(stem, main_text)]
     rows = [f'<p class="source-links"><em>Source of this page:</em> {file_links(tex)}'
             + (f" and {file_links(twin)}" if (ROOT.parent / twin).exists() else "")
             + f'. To propose a change, see <a href="{REPO}/blob/{BRANCH}/CONTRIBUTING.md">how to '
@@ -634,15 +662,21 @@ def page_foot(stem, main_text, works, changed):
     rows.append('<p><em>Licence of the text and the figures:</em> '
                 f'<a rel="license" href="{layout.LICENCE_URL}">{layout.LICENCE}</a>. '
                 '<a href="/guide/#sec-licence">How to reuse them</a>.</p>')
-    title = ("Formalisation, source, licence and references" if note
-             else "Source, licence and references")
-    rows.append(cited_works(main_text, works))  # with the works that the note cites
-    rule, foot = frag('<hr class="mm-rule"/><details class="mm-foot mm-fold">'
-                      f'<summary>{title}</summary><div class="mm-body mm-page-foot">{"".join(rows)}</div>'
-                      '</details>')
+    title = ("Formalisation, source, licence, and references" if note
+             else "Source, licence, and references")
+    rows.append(references)
+    main_text.append(frag('<hr class="mm-rule"/>')[0])
+    if past:
+        fold = frag('<details class="mm-foot mm-fold"><summary>History</summary>'
+                    '<div class="mm-body mm-history"></div></details>')[0]
+        for p in past:
+            fold.div.append(p)
+        main_text.append(fold)
+    foot = frag('<details class="mm-foot mm-fold">'
+                f'<summary>{title}</summary><div class="mm-body mm-page-foot">{"".join(rows)}</div>'
+                '</details>')[0]
     for p in reversed(note):
-        foot.div.insert(0, p.extract())
-    main_text.append(rule)
+        foot.div.insert(0, p)
     main_text.append(foot)
 
 
@@ -685,7 +719,8 @@ def result_cites(text):
 
 def source_dependencies():
     """For each statement label: the labels its statement and its proof declare with
-    \\uses, and the results of other works that they cite."""
+    \\uses, and the results of other works that they rely on (\\source, not \\origin); quoted
+    says that its statement gives where it is from (\\origin)."""
     deps = {}
     for path in [ROOT / "entries" / f"{stem}.tex" for stem in layout.stems(ROOT)]:
         last = None
@@ -703,7 +738,9 @@ def source_dependencies():
                 if target is None:
                     continue
                 where, text = "proof", body
-            d = deps.setdefault(target, {"statement": [], "proof": [], "cites": []})
+            d = deps.setdefault(target, {"statement": [], "proof": [], "cites": [], "quoted": False})
+            d["quoted"] |= "\\origin{" in text
+            text = ORIGIN_RE.sub("", text)
             for u in USES_RE.findall(text):
                 for x in u.split(","):
                     x = x.strip()
@@ -996,6 +1033,7 @@ def main():
                             if u in items and u != label and u not in it["uses"]]
     uses_all = {label: it["uses"] + it["uses_proof"] for label, it in items.items()}
     cites = {label: d["cites"] for label, d in src.items()}
+    quoted = {label for label, d in src.items() if d["quoted"]}
     used_by = {label: [] for label in items}
     in_proof_of = set()
     for label, it in items.items():
@@ -1840,7 +1878,8 @@ def main():
         trees=lambda label: proof_tree_svg(label, items, uses_all, cites, bib, name_of,
                                            tag_prefix="../../latex/tag/", bib_prefix="../../latex/"),
         legend=tree_legend + STATUS_LEGEND, sections=section_of, formal_of=formal_of,
-        status_of=lambda label: STATUS.get(label), too_large=too_large_tree)
+        status_of=lambda label: STATUS.get(label), too_large=too_large_tree,
+        quoted=quoted)
     print("interactive proof tree: %d nodes, %d dependencies, %d main results, in %s" % (count + (out,)))
 
     # The box after every statement on the section pages, as on the MyST site (block() in
@@ -2108,7 +2147,7 @@ def main():
             placed += 1
     print(f"codes and dependency graph in the introductions of {placed} areas")
 
-    # The foot of every page, folded: its source, date, copies, licence and references.
+    # The foot of every page, folded: its History, then its source, date, copies, licence, and references.
     changed = dates.modified()
     feet = 0
     for stem, name in page_of_file.items():
@@ -2116,7 +2155,7 @@ def main():
         if not main_text.find("details", class_="mm-foot"):
             page_foot(stem, main_text, works, changed)
             feet += 1
-    print(f"source, date, licence and references folded at the foot of {feet} pages")
+    print(f"source, date, licence, and references folded at the foot of {feet} pages")
 
     # Each entry, and each area, is also a page of the MyST version.
     print(f"{name_twins(pages, page_of_file)} pages name their page in the MyST version as the canonical one")
