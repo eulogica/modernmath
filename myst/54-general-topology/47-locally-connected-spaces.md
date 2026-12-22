@@ -11,8 +11,6 @@ As in {prf:ref}`def-connected-space`, connected sets are not empty. The connecte
 Problem 6.3.3 of {cite}`Engelking1989`. In Mathlib and in Definition 27.7 of {cite}`Willard1970` they are open, which gives the same spaces
 ({prf:ref}`prop-locally-connected-criteria`).
 
-The statements are formalised in Mathlib, in the file `Topology/Connected/LocallyConnected.lean`, by Anatole Dedecker.
-
 :::{prf:definition} Locally connected space
 :label: def-locally-connected-space
 
@@ -122,3 +120,7 @@ contains $z$. So $X_i$ is locally connected.
    open in $X$. A space of the same kind is in Examples 27.8 of {cite}`Willard1970`.
 
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the file `Topology/Connected/LocallyConnected.lean`, by Anatole Dedecker.

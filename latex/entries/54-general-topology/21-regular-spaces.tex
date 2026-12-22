@@ -16,12 +16,6 @@ $T_{2\frac12}$ are those of Definitions~\ref{def:t0-t1-spaces}
 and~\ref{def:hausdorff-space}. The set $\mathbb{R}$ and its subsets carry the usual
 topology.
 
-The statements are formalised in Mathlib, in the files
-\texttt{Topology/Separation/Regular.lean}, by Johannes Hölzl and Mario Carneiro, and
-\texttt{Topology/Separation/CompletelyRegular.lean}, by Matias Heikkilä; those on
-continuous real functions are in the files on topological algebra and on uniform
-convergence.
-
 \begin{definition}[Regular and $T_3$ spaces]\label{def:regular-space}
 \uses{def:separated-by-neighbourhoods, def:t0-t1-spaces}
 A topological space $X$ is \emph{regular} if $\{x\}$ and $F$ are separated by
@@ -262,3 +256,11 @@ $F=\emptyset$ and there is nothing more to prove.
 (3) This is the case of (4) with one map. The assertions on Tychonoff spaces in (3) and (4)
 follow from Proposition~\ref{prop:t0-t1-permanence}.
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+\texttt{Topology/Separation/Regular.lean}, by Johannes Hölzl and Mario Carneiro, and
+\texttt{Topology/Separation/CompletelyRegular.lean}, by Matias Heikkilä; those on
+continuous real functions are in the files on topological algebra and on uniform
+convergence.

@@ -17,12 +17,6 @@ $T_{2\frac12}$ are those of {prf:ref}`def-t0-t1-spaces`
 and {prf:ref}`def-hausdorff-space`. The set $\mathbb{R}$ and its subsets carry the usual
 topology.
 
-The statements are formalised in Mathlib, in the files
-`Topology/Separation/Regular.lean`, by Johannes Hölzl and Mario Carneiro, and
-`Topology/Separation/CompletelyRegular.lean`, by Matias Heikkilä; those on
-continuous real functions are in the files on topological algebra and on uniform
-convergence.
-
 :::{prf:definition} Regular and $T_3$ spaces
 :label: def-regular-space
 
@@ -262,3 +256,11 @@ $F=\emptyset$ and there is nothing more to prove.
 (3) This is the case of (4) with one map. The assertions on Tychonoff spaces in (3) and (4)
 follow from {prf:ref}`prop-t0-t1-permanence`.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+`Topology/Separation/Regular.lean`, by Johannes Hölzl and Mario Carneiro, and
+`Topology/Separation/CompletelyRegular.lean`, by Matias Heikkilä; those on
+continuous real functions are in the files on topological algebra and on uniform
+convergence.

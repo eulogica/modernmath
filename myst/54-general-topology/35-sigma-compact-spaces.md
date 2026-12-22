@@ -13,10 +13,6 @@ moreover a locally compact Hausdorff space, and in Section 3.8 of {cite}`Engelki
 compact spaces are in [](#sec-locally-compact-spaces) and Lindelöf spaces in
 [](#sec-lindelof-spaces).
 
-The statements are formalised in Mathlib, in the files
-`Topology/Compactness/SigmaCompact.lean`, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov, and
-`Topology/Compactness/Lindelof.lean`, by Josha Dekker.
-
 :::{prf:definition} $\sigma$-compact set, $\sigma$-compact space
 :label: def-sigma-compact
 
@@ -132,3 +128,9 @@ A $\sigma$-compact space is a Lindelöf space by {prf:ref}`prop-sigma-compact-se
 weakly locally compact Lindelöf space. The interiors of the compact subsets of $X$ cover $X$, so countably many
 compact sets cover $X$.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+`Topology/Compactness/SigmaCompact.lean`, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov, and
+`Topology/Compactness/Lindelof.lean`, by Josha Dekker.

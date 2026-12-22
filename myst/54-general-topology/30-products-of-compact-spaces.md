@@ -12,11 +12,6 @@ continuous if its graph is closed ({prf:ref}`prop-closed-graph`).
 Compact spaces are those of [](#sec-compact-spaces); they need not be Hausdorff
 spaces. The section follows Chapter I, §§9–10 of {cite}`Bourbaki1989`, Chapter 5 of {cite}`Kelley1975` and Sections 3.1 and 3.2 of {cite}`Engelking1989`.
 
-The statements are formalised in Mathlib, in the files
-`Topology/Compactness/Compact.lean`, by Johannes Hölzl, Mario Carneiro and Yury
-Kudryashov, and `Topology/Maps/Proper/Basic.lean` and
-`Topology/Maps/Proper/UniversallyClosed.lean`, by Anatole Dedecker and Etienne Marion.
-
 :::{prf:theorem} Tube lemma
 :label: thm-tube-lemma
 
@@ -170,3 +165,10 @@ by {prf:ref}`thm-closed-projection`. So $f$ is continuous
 (2) The graph of a continuous map into a Hausdorff space is closed
 ({prf:ref}`prop-coincidence-set`). The converse is (1).
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+`Topology/Compactness/Compact.lean`, by Johannes Hölzl, Mario Carneiro and Yury
+Kudryashov, and `Topology/Maps/Proper/Basic.lean` and
+`Topology/Maps/Proper/UniversallyClosed.lean`, by Anatole Dedecker and Etienne Marion.
