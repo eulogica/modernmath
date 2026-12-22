@@ -34,6 +34,36 @@
   }
  },
  {
+  "decl": "ModernMath.ONote.coeffNorm",
+  "source": "modernmath",
+  "file": "ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [],
+  "sha256": "8194bda766258d4a34b5a24878bbb9ce5a90cd1c39aa31ea76ee73d56ddf6eb4",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.height",
+  "source": "modernmath",
+  "file": "ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [],
+  "sha256": "f2bdc08598148b220b35324e24dc8327642d75af214fadefebd6142788ec9a37",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
   "decl": "ModernMath.uniform_boundedness",
   "source": "modernmath",
   "file": "ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean",
@@ -128,6 +158,961 @@
    "prop:generically-ergodic-not-smooth"
   ],
   "sha256": "b9ea68eb6ccd5e57551d3876e1feb6a226e38f1a02786106f363b5e6de49277c",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.coeffNorm_zero",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [],
+  "sha256": "b44857253b0a908996aae11aa68d9b652773078aeef14c871814891de302ac1a",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.coeffNorm_oadd",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [],
+  "sha256": "e8bbfd5b12e22a7b7cff7e3ceb0874b29b4ab5804eaec6c40e9ef52e1d93d2f5",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.height_zero",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 68,
+  "labels": [],
+  "sha256": "8aa0d3e568c3a2ec8eb9512bc7d4b3823cf2aea063358a0e3bf47e257484c62c",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.height_oadd",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [],
+  "sha256": "6a3a9af6066e932c2fb2b32ffdf3b173bcb896e1decd0efde6aae63feb8afb91",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.iterate_ge",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [],
+  "sha256": "9e2e14c51919dcc04cc6c8586d0a4f61a5324ec7b0400fb295e35aeb9e068c96",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.iterate_mono",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [],
+  "sha256": "1bc48c497a854cdf79bd713af50dd14ac49ee4f88b1a1aa4b65f0af4adc8f0fa",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.onote_induction",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [],
+  "sha256": "0578688fae73cc435ad12b66bbb94189a3e97112708c1b7f160c389c85804c9b",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.fastGrowing_ge",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [],
+  "sha256": "3ac4f5dcd14fe43dfc99cbc9f824a4c3f58daa6a16dd7c6fe9685ad82234ae3f",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.fastGrowing_le_of_succ",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [],
+  "sha256": "d442a4a01dd8faed385c0e8b19c221a5d23ecfcac2b54e684ebd64d40de6ef6a",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.fastGrowing_lt_of_succ",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [],
+  "sha256": "5b626c54b019b3288a4f8832b39c6ca644d094d658d99d8e679877f62256b333",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.fastGrowing_at_one",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [],
+  "sha256": "0663fc2b4d755243c00e91790433d8f9ac727e7586904242b46cf54904cde7a8",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.lt_oadd_cases",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [],
+  "sha256": "89b01feaf47407decb267ae04968be308c64e838b1efd174b53a578b749e1abb",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.lt_of_lt_omega_opow",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [],
+  "sha256": "23a176d002e9797128d642848f6a4dfd327bab15a22d3fc129e2b96945e71e36",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.lt_omega_opow_of_nfBelow",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [],
+  "sha256": "c75e6a2b3d46eb8ca12397518a66a2bffd52dcf2e9dfbe87ddda159ae75f1334",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.not_lt_zero",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [],
+  "sha256": "920cb64a8513a8e085889dd1ce64e6aef9ced2fe7cf5811a4d950faedfe2e3c6",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.lt_of_lt_omega_opow_succ",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 185,
+  "labels": [],
+  "sha256": "6dec15d98864cc589d22e2857a5a7d0c37043102b7d9f004488a94a6f06ef26f",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.lt_of_lt_omega_opow_limit",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [],
+  "sha256": "aa38ebba561ee72f908faae8f4e71c08f110a979f200763b466d5f2bd77a0617",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.lt_fundamentalSequence",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [],
+  "sha256": "f5c10a2eda4ebfc17af47f93b970fd9e8565479472d76ca35f22db856976519d",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.fastGrowing_lt_fastGrowing",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "thm:fast-growing-domination"
+  ],
+  "sha256": "638ea373648a6de236f2838efdefbdb8f97d801608e544bf413c63caa7129c2d",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.tower",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "def",
+  "line": 343,
+  "labels": [],
+  "sha256": "dc24b492706423784c770df68fe2ca1d3597070a1388906046e4588384417937",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.tower_zero",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [],
+  "sha256": "4056df7d103492150d8be3ca3546c95606900e0504cb7778af681041281471d1",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.tower_succ",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 347,
+  "labels": [],
+  "sha256": "90a349bc004231cc2a39bc62fd9f4ca74c8578b2b5ab1fc8fe7ffe40336533e3",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.nf_tower",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "instance",
+  "line": 350,
+  "labels": [],
+  "sha256": "33e5599990b985b09cf3c2406984d458081c8cbd74cc764dc7602c3615ec6a97",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.repr_tower_succ",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [],
+  "sha256": "59ec7db317d263e68c4a7925f4da14a6dfc6e92c228978d1d6aca5337b463cfe",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.tower_le_tower_succ",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 358,
+  "labels": [],
+  "sha256": "32e5aed467c0538b8f075aeb5618e288f5b3725a0ec3f748712e31aaba6c0d74",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.tower_mono",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 361,
+  "labels": [],
+  "sha256": "dd645648e291afc8814733af4d81335e2610a08f621fc396cca8f68cbba453d8",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.lt_tower_height",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 367,
+  "labels": [],
+  "sha256": "a2b3cb92dda65a6e9e42a56f59148d569294dd5ca882ecfa775e9365ad95e25b",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.tower_height_le",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [],
+  "sha256": "4bc30de4b89c7af7f13e4831986d2a13bdd07e2648f1935731f64eec25ec62f2",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.coeffNorm_tower_le",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 398,
+  "labels": [],
+  "sha256": "aaabf6b3e5f1b945f4f3b0269c774ca82b6fb95046c2c34f9088cd03fbdd48a8",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.fastGrowingε₀_eq",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 403,
+  "labels": [],
+  "sha256": "2392a3ec1bd712d336877bbc3afe0634751ce99ab2a1bfd5d0d59b32eeb3cea9",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.fastGrowing_lt_fastGrowingε₀",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 407,
+  "labels": [
+   "thm:fast-growing-domination"
+  ],
+  "sha256": "0b3da4eb0332370ff5f42f534cef14e97b674ab726f33f44d6cfc8e6604e2736",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.Step",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "def",
+  "line": 418,
+  "labels": [],
+  "sha256": "6d50add6fe214e55bd8b795a00ce7fa593da6667d3ba3d69f89f7a98b6dad1a7",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.Reach",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "def",
+  "line": 422,
+  "labels": [],
+  "sha256": "c9a21e52d67d2d4d1bf637067944e32e90f4d51605c1fdd6f372dfbbab9a2a4a",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.Step.fastGrowing_le",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [],
+  "sha256": "6e3363ee0b6a2c6088186fcda0c336880dd01d075134aa4e9b0d3dbbf658aac6",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.Reach.fastGrowing_le",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 431,
+  "labels": [],
+  "sha256": "4799cd234da9cc56a03d7672b4dfb867fe48d819ca6f9fb185aa6a99a270708e",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.Step.under",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 438,
+  "labels": [],
+  "sha256": "8057e90770d54e3f9bcd58e25b050ed584d48cb7c56183d59d654ac2983e585d",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.Reach.under",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 444,
+  "labels": [],
+  "sha256": "2a570586c85fa1e3ae5c3115b24489aaf608bed03c3c5368fab23823ba4f8309",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.reach_zero",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 451,
+  "labels": [],
+  "sha256": "1d6d52d2d29d82ae7806e06fced888ac7635feeaa2c3a2bbf6ae7dbe9c652aef",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.reach_oadd_pred",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 466,
+  "labels": [],
+  "sha256": "3abc0a6a5ce029b1e9141dd0bb796e13da808d8d264f9e027cf22ad8ba71f0b7",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.reach_oadd_le",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 480,
+  "labels": [],
+  "sha256": "08cbc9a2fcb227c47f40a367bf07b2b6f8e75ca7ed8d2da0d8cca175bd699cdb",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.natPred_one",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 492,
+  "labels": [],
+  "sha256": "fc7fdb3efb05daa68ed316aafab82e6b71d90a56e58bc0cc4943212ecd035215",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.Step.opow",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 495,
+  "labels": [],
+  "sha256": "509e20e190ac0e59051954c54420edcc60cd0da57bea6e11b472eb4e0a346de6",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.Reach.opow",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 503,
+  "labels": [],
+  "sha256": "a44e5266e6aaab1f8cb58763742ce5597aa59f69c93232572dfc3d25917fd4c8",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.le_of_not_lt'",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 511,
+  "labels": [],
+  "sha256": "e8e0698283435399440fb7baabecb98a2e3fe1d7ca314b22f470a5409d3c9eb0",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.reach_of_succ_case",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [],
+  "sha256": "58ba4e3603f8e47946248f38c67427ddcc542cc12a56ff117b78fad65f3fe232",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.reach_of_limit_case",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 531,
+  "labels": [],
+  "sha256": "feaa636d783555a50be054d1f2b8f4572da5516ff78fb84f9e4484a45cc49ca1",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.reach_fundamentalSequence",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 543,
+  "labels": [],
+  "sha256": "9aaa5d66ccdaaa66c23afd25f23de3ce99ecd761366a675cdb1a3085c3435176",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.lt_add_one_onote",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 632,
+  "labels": [],
+  "sha256": "528bdfacb7c673677e99ca391e6d8ca82fbd7cf740375a4f2770ca2d8844c4cb",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.exists_succ",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 636,
+  "labels": [],
+  "sha256": "19d62359717fc80dbda24f7990c40765d4fff123dfe62687336bc4d800af4c3f",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.oadd_zero_le_oadd",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 656,
+  "labels": [],
+  "sha256": "75909ed98257b565d11e446a61a19bd1af944a2c7c21e9bce2633130646885e4",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.oadd_le_oadd_right",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 663,
+  "labels": [],
+  "sha256": "48885f5354c2ddf5dbe0d1025b5c4d06f1a1b20461d9991d2b1c55a8b6ae900f",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.omega_opow_le_oadd",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 667,
+  "labels": [],
+  "sha256": "f113bf1ec28bb96519371656e04c3dacdc90c7449fdddc570dc31dd087b5943c",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.fundamentalSequence_oadd_succ",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 676,
+  "labels": [],
+  "sha256": "e3eaa900024a3ed8d04cb2bb4f125e33b5424ed0fd19309813fb04bb9eb69a1d",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.exists_straddle",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 692,
+  "labels": [],
+  "sha256": "80e3a5944158e3f1c56b5b3ea0b65eed44f406b5b59fced672c8c49b20264958",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.exists_fastGrowing_le",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 769,
+  "labels": [],
+  "sha256": "526178eff66d674b4351a7d84dcf0fa4d35cb1cff184cf7fb442581725889090",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowing",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 781,
+  "labels": [
+   "thm:fast-growing-domination"
+  ],
+  "sha256": "4e9c18c37f4fa55b872201f2a2d24be2590af5658d7bd0c0c06cf3f4647b2d89",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowingε₀",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 799,
+  "labels": [
+   "thm:fast-growing-domination"
+  ],
+  "sha256": "fef5a2f60d44b89509a9d0a02b1bcd208ad177114270e21a312d8464bf79a0ca",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.fundamentalSequence_tower",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 824,
+  "labels": [],
+  "sha256": "ee62056071380d06f0a299ca643e3d86705215b1fff5341a36b2425cd1ac7393",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.height_iterate",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 833,
+  "labels": [],
+  "sha256": "bd4eeb364639539a54f9c2ef2f510391f50ada9fb3841c99a808bdda761ef8a5",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.coeffNorm_iterate",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 839,
+  "labels": [],
+  "sha256": "253d446282b95721268e9d65eaa1c5eb744ed1ed9107eedf3cb9e9f8d1287f81",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.nf_iterate",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "instance",
+  "line": 845,
+  "labels": [],
+  "sha256": "63bcf15e7f7869255e7fd565753c35215e5b83abe161ae8f25b635adeb58d52a",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.coeffNorm_needed_at_ε₀",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 853,
+  "labels": [],
+  "sha256": "4562a00cbb02a65a8e79ea29f5af630f104f43802b7fc2e893d7248bba838622",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.fastGrowing_four_lt",
+  "source": "modernmath",
+  "file": "ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 866,
+  "labels": [
+   "thm:fast-growing-domination"
+  ],
+  "sha256": "fe5cb1ee2543fd72926113e2da6f02ce77bd8e5521beb625a20143282e3916d5",
   "group": 1,
   "review": "",
   "upstream": {
@@ -366,6 +1351,91 @@
    "prop:generically-ergodic-not-smooth"
   ],
   "sha256": "c947c98bff918982aedaccaee851d4abdab9cd4997974e4d996e733eacaaffcf",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.fastGrowing_lt_fastGrowing",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "thm:fast-growing-domination"
+  ],
+  "sha256": "653faeb24034cf9b94468b16e54d15012f01a4ae7e04cbe5424745f3b19fcd8c",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.fastGrowing_lt_fastGrowingε₀",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "thm:fast-growing-domination"
+  ],
+  "sha256": "eda05de4ed2e52e2b4785ad0e83192c20d52d43e8f13bae6f017ea4da7799529",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowing",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "thm:fast-growing-domination"
+  ],
+  "sha256": "9d3ed2ef5f6420cdd5626f7db2863047308689fb899306dbd8e257dc042a940d",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowingε₀",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:fast-growing-domination"
+  ],
+  "sha256": "21f7de85a340055029162163cf3161edf3af1344c24cb8e68cf923fc0fde4328",
+  "group": 1,
+  "review": "",
+  "upstream": {
+   "target": "tauceti",
+   "stage": "candidate"
+  }
+ },
+ {
+  "decl": "ModernMath.ONote.fastGrowing_four_lt",
+  "source": "modernmath",
+  "file": "ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "thm:fast-growing-domination"
+  ],
+  "sha256": "0f6e51f51dd43cbbbc00d3cc05b1506db5807e15c9e7a72e79dbd3367e52b8e2",
   "group": 1,
   "review": "",
   "upstream": {
