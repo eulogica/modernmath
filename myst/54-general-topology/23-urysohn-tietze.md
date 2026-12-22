@@ -198,8 +198,8 @@ sets such that $F\subseteq\bigcup_{i\in I}U_i$ and every $x\in F$ belongs to $U_
 finitely many $i$. Then there are open sets $V_i$ ($i\in I$) with
 $F\subseteq\bigcup_{i\in I}V_i$ and $\overline{V_i}\subseteq U_i$ for every $i$. In
 particular there are closed sets $K_i\subseteq U_i$ with $F\subseteq\bigcup_{i\in I}K_i$.
-For $F=X$ this is Theorem 1.5.18 of {cite}`Engelking1989` and
-Theorem 15.10 of {cite}`Willard1970`.
+For $F=X$ this is Théorème 6 of {cite}`Dieudonne1944`,
+Theorem 1.5.18 of {cite}`Engelking1989` and Theorem 15.10 of {cite}`Willard1970`.
 :::
 
 :::{prf:proof}
