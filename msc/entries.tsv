@@ -312,6 +312,8 @@ stem	primary	secondary	note
 54-general-topology/45-connected-components	54D05	54B15 54D30	connected components and quasi-components (54D05); the space of components (54B15); components of compact Hausdorff spaces (54D30)
 54-general-topology/46-totally-disconnected-spaces	54D05	54F45 54D45	totally disconnected and totally separated spaces (54D05); zero-dimensional spaces (54F45); locally compact spaces (54D45)
 54-general-topology/47-locally-connected-spaces	54D05	54B10 54B15	locally connected spaces (54D05); their products and sums (54B10) and quotients (54B15)
+54-general-topology/48-path-connected-spaces	54D05	54B10 54D55	path-connected and locally path-connected spaces (54D05); their products and sums (54B10); delta-generated spaces are sequential (54D55)
+54-general-topology/49-locally-constant-maps	54D05	54C05 54D30	locally constant maps on connected and totally disconnected spaces (54D05); locally constant maps as continuous maps (54C05); compact spaces and their finite discrete quotients (54D30)
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	

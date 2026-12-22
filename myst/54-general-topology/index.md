@@ -1,5 +1,5 @@
 ---
-description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected and totally disconnected spaces, extremally disconnected spaces, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
+description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected and totally disconnected spaces, locally constant maps, extremally disconnected spaces, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
 ---
 
 (sec-about-general-topology)=
@@ -15,7 +15,8 @@ Urysohn's lemma and Tietze's theorem, compact, countably compact and sequentiall
 compact spaces, Tychonoff's theorem, proper maps, locally compact, $\sigma$-compact and
 paracompact spaces, partitions of unity, compactly generated spaces, the one-point and
 Stone–Čech compactifications, spaces of ultrafilters, connected spaces and
-connected components, totally disconnected and locally connected spaces, zero-dimensional
+connected components, totally disconnected and locally connected spaces, path-connected
+spaces, locally constant maps, zero-dimensional
 and extremally disconnected spaces, Baire
 category and Baire spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
@@ -69,8 +70,10 @@ the [one-point compactification](#sec-one-point-compactification),
 [Stone–Čech compactification](#sec-stone-cech-compactification); and connectedness:
 [connected spaces](#sec-connected-spaces),
 [connected components and quasi-components](#sec-connected-components),
-[totally disconnected spaces](#sec-totally-disconnected-spaces) and
-[locally connected spaces](#sec-locally-connected-spaces).
+[totally disconnected spaces](#sec-totally-disconnected-spaces),
+[locally connected spaces](#sec-locally-connected-spaces),
+[path-connected spaces](#sec-path-connected-spaces), and
+[locally constant maps and discrete quotients](#sec-locally-constant-maps).
 *54Exx Topological spaces with richer structures* treats [Baire category](#sec-baire-category): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; [spaces of sequences and trees](#sec-sequence-spaces): the
@@ -124,7 +127,8 @@ of {cite}`Willard1970` and Chapter I of {cite}`Bourbaki1989`,
 [](#sec-connected-spaces), [](#sec-connected-components),
 [](#sec-totally-disconnected-spaces) and [](#sec-locally-connected-spaces) follow
 Chapter I, §11, of {cite}`Bourbaki1989`, Chapter VII, §7, of {cite}`Hausdorff1914` and
-Chapter 6 of {cite}`Engelking1989`,
+Chapter 6 of {cite}`Engelking1989`, [](#sec-path-connected-spaces) follows
+Section 27 of {cite}`Willard1970`,
 [](#sec-zero-dimensional-spaces) follows Section 6.2 of {cite}`Engelking1989`, and
 [](#sec-extremally-disconnected-spaces) follows {cite}`Gleason1958`.
 [](#sec-baire-category), [](#sec-sequence-spaces), [](#sec-polish-spaces)

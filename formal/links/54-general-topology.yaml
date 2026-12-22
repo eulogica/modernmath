@@ -3349,3 +3349,161 @@ thm:products-locally-connected:
       The first declaration also treats families with an empty product, which is locally connected.
       The second one is the case of two factors.
     checked: 2026-12-22
+
+# Path-connected spaces, locally constant maps and discrete quotients.
+
+def:path:
+  - decl: [Path, Joined, JoinedIn, Path.symm, Path.trans]
+    match: definition
+    note: >-
+      In Mathlib a path from x to y is an element of the type Path x y, whose elements are the
+      continuous maps from the unit interval with the values x at 0 and y at 1. The last two
+      declarations are the reverse and the concatenation of paths.
+    checked: 2026-12-22
+
+prop:paths:
+  - decl: [JoinedIn.refl, JoinedIn.symm, JoinedIn.trans, Path.map, Joined.map, JoinedIn.map, Specializes.joinedIn]
+    match: same
+    note: >-
+      The first three declarations are item (1), and the next three are item (2), where the last one
+      supposes only that the map is continuous on the set. The last declaration is item (3).
+    checked: 2026-12-22
+
+def:path-connected-space:
+  - decl: [PathConnectedSpace, IsPathConnected, isPathConnected_iff, isPathConnected_iff_pathConnectedSpace, pathComponent, pathComponentIn]
+    match: definition
+    note: >-
+      Mathlib calls a set path-connected if it has a point that is joined in the set to all points of
+      the set. The third declaration gives the condition of the definition, and the fourth one says
+      that a set has the property if and only if it has it as a subspace.
+    checked: 2026-12-22
+
+prop:path-components:
+  - decl: [isPathConnected_pathComponent, IsPathConnected.subset_pathComponent, pathComponent_congr, pathComponent_subset_component, biUnion_connectedComponent_pathComponent_eq, Continuous.image_pathComponent_subset, pathComponent_pi, pathComponent_prod]
+    match: same
+    note: >-
+      The first three declarations are item (1), where the third one says that the path components of two
+      points are equal if one of the points belongs to the path component of the other one. The next
+      two are item (2), the sixth is item (3), and the last two are item (4).
+    checked: 2026-12-22
+
+prop:path-connected-spaces:
+  - decl: [IsPathConnected.isConnected, "IsPathConnected.image'", IsPathConnected.image, Quotient.instPathConnectedSpace, IsPathConnected.union, IsPathConnected.pi, IsPathConnected.prod, IsPathConnected.exists_path_through_family]
+    match: partial
+    note: >-
+      The first declaration is item (1), the next three are item (2), the fifth is item (3) and the
+      last one is item (5). The two others say that products of path-connected sets are path-connected.
+      Mathlib does not state the converse in item (4), which follows from item (2).
+    checked: 2026-12-22
+
+def:locally-path-connected-space:
+  - decl: [LocallyPathConnectedSpace]
+    match: definition
+    note: >-
+      Mathlib asks that the path-connected neighbourhoods of every point are a base of its filter of
+      neighbourhoods.
+    checked: 2026-12-22
+
+prop:locally-path-connected-criteria:
+  - decl: [locallyPathConnectedSpace_iff_isOpen_pathComponentIn, isOpen_isPathConnected_basis, LocallyPathConnectedSpace.of_bases]
+    match: same
+    note: >-
+      The first declaration is the equivalence of (a) and (b). The second one says that (a) implies
+      (c), and the last one gives the converse, for bases of the filters of neighbourhoods.
+    checked: 2026-12-22
+
+thm:locally-path-connected-components:
+  - decl: [IsClopen.pathComponent, pathComponent_eq_connectedComponent, pathConnectedSpace_iff_connectedSpace, IsOpen.isConnected_iff_isPathConnected]
+    match: same
+    note: >-
+      The first two declarations are in item (2) and the last two are item (3). Item (1), and that a
+      compact locally path-connected space has only finitely many path components, are instances of
+      Mathlib without a name.
+    checked: 2026-12-22
+
+prop:locally-path-connected-permanence:
+  - decl: [Topology.IsOpenEmbedding.locallyPathConnectedSpace, IsOpen.locallyPathConnectedSpace, LocallyPathConnectedSpace.coinduced, Topology.IsQuotientMap.locallyPathConnectedSpace, Sigma.locallyPathConnectedSpace, Sum.locallyPathConnectedSpace, Pi.locallyPathConnectedSpace_iff, Prod.locallyPathConnectedSpace]
+    match: same
+    note: >-
+      There are two declarations for each of the four items, in this order. The seventh one also treats
+      families with an empty product, which is locally path-connected.
+    checked: 2026-12-22
+
+def:delta-generated-space:
+  - decl: [DeltaGeneratedSpace]
+    match: definition
+    note: >-
+      The file also contains instances without a name which say that delta-generated spaces are locally
+      path-connected and sequential, that is, item (2) of the theorem "Delta-generated spaces".
+    checked: 2026-12-22
+
+def:locally-constant:
+  - decl: [IsLocallyConstant, IsLocallyConstant.iff_exists_open, LocallyConstant]
+    match: definition
+    note: >-
+      Mathlib defines locally constant maps by condition (b) of the proposition "Criteria for locally
+      constant maps". The second declaration is the condition of this definition, and the third one is
+      the type of the locally constant maps.
+    checked: 2026-12-22
+
+prop:locally-constant-criteria:
+  - decl: [IsLocallyConstant.tfae, IsLocallyConstant.iff_isOpen_fiber, IsLocallyConstant.iff_continuous, IsLocallyConstant.isClopen_fiber, IsLocallyConstant.continuous]
+    match: same
+    note: >-
+      Condition (b) is Mathlib's definition of IsLocallyConstant. The fourth declaration says that the
+      sets of the points where the map has a given value are clopen.
+    checked: 2026-12-22
+
+prop:locally-constant-maps:
+  - decl: [IsLocallyConstant.const, IsLocallyConstant.of_discrete, IsLocallyConstant.comp, IsLocallyConstant.desc, IsLocallyConstant.prodMk, IsLocallyConstant.comp_continuous, LocallyConstant.equivClopens]
+    match: same
+    note: >-
+      There are two declarations for each of the items (1) and (2), and one for each of the items (3),
+      (4) and (5). In the last one the set {0,1} is Mathlib's type Fin 2.
+    checked: 2026-12-22
+
+prop:locally-constant-connected:
+  - decl: [IsLocallyConstant.apply_eq_of_isPreconnected, IsLocallyConstant.iff_is_const, IsLocallyConstant.of_constant_on_connected_components, IsLocallyConstant.range_finite]
+    match: same
+    note: >-
+      The first two declarations are item (1), and the last one is item (3). The third one says in item
+      (2) that maps that are constant on the components are locally constant.
+    checked: 2026-12-22
+
+def:discrete-quotient:
+  - decl: [DiscreteQuotient, DiscreteQuotient.proj]
+    match: definition
+    note: >-
+      In Mathlib's order of the discrete quotients the finer one is the smaller one.
+    checked: 2026-12-22
+
+prop:discrete-quotients:
+  - decl: [DiscreteQuotient.isClopen_setOfPred_rel, DiscreteQuotient.proj_isQuotientMap, DiscreteQuotient.proj_isLocallyConstant, LocallyConstant.discreteQuotient, LocallyConstant.lift, LocallyConstant.lift_comp_proj, DiscreteQuotient.ofIsClopen, DiscreteQuotient.ofLE, DiscreteQuotient.ofLE_comp_proj, DiscreteQuotient.ofLE_comp_ofLE, DiscreteQuotient.comap, DiscreteQuotient.proj_bot_eq]
+    match: same
+    note: >-
+      The first three declarations are item (1), the next three are item (2), the seventh is item (3),
+      the next three are in item (4), and the last two are items (5) and (6). That the quotients are
+      discrete, that there is a finest discrete quotient of a locally connected space, that two
+      discrete quotients have an infimum, and item (7) are instances of Mathlib without a name.
+    checked: 2026-12-22
+
+thm:discrete-quotients-compact:
+  - decl: [DiscreteQuotient.exists_of_compat, DiscreteQuotient.eq_of_forall_proj_eq, Profinite.isoAsLimitConeLift]
+    match: same
+    note: >-
+      The first declaration is the surjectivity in item (1), and the second one is the injectivity in
+      item (2). The last one is the homeomorphism, as an isomorphism of the category of the
+      profinite spaces, which are Mathlib's compact Hausdorff totally disconnected spaces.
+    checked: 2026-12-22
+
+thm:clopen-boxes:
+  - decl: [TopologicalSpace.Clopens.exists_prod_subset, TopologicalSpace.Clopens.exists_finset_eq_sup_prod, TopologicalSpace.Clopens.countable_prod, TopologicalSpace.Clopens.finite_prod]
+    match: same
+    note: >-
+      The first two declarations are items (1) and (2), and the last two are item (3).
+    checked: 2026-12-22
+
+prop:countably-many-clopen-sets:
+  - decl: [TopologicalSpace.Clopens.countable_iff_secondCountable]
+    match: same
+    checked: 2026-12-22
