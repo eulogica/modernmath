@@ -367,7 +367,8 @@ inherit that topic. So:
   sub-area and whose overview names the area (46-XX) and the sub-area;
 * each **entry** of the sub-area becomes a sub-roadmap inside it, in the order of
   `part.tex`, and its overview records its MSC2020 subjects, primary and secondary, from
-  `msc/entries.tsv`;
+  `msc/entries.tsv`; an entry with nothing left to formalise is no roadmap and is left out
+  (below);
 * the boundaries of the roadmaps are those of the MSC2020 classes. Where an existing
   roadmap of Tau Ceti covers part of the same ground (for instance its roadmaps on
   C*-algebras, their classification, and Banach spaces), the exported roadmap consumes
@@ -460,8 +461,19 @@ order, each remark staying with the next section of its subsection; a subsection
 without sections (notation, background, remarks or supplied statements) opens the next
 layer under its title in bold, as Tau Ceti reads a layer without sections as unfinished
 work. No statement, need or text is dropped by this. Each such decision is printed as a
-note and recorded in the report under `advisories`; an entry with no section at all
-stays text only and is reported, as is a cycle of sections, which no division removes.
+note and recorded in the report under `advisories`, as is a cycle of sections, which no
+division removes.
+
+An entry with no section at all asks for no Lean code: Mathlib or Tau Ceti supplies all
+its definitions and results, or it has none. No roadmap is written for it. The run prints
+it as left out, and the report lists it under `left_out` with its supplied statements,
+whose contracts stay under `suppliers`. No dependency is lost by this: a section that
+needs such an entry, or a part of it, needs the declarations that supply it and what its
+prose rests on, and cites those; `--strict` follows the same needs and does not count the
+entry as an unresolved requirement. Where the text of another roadmap refers to the
+entry, it links to its page in ModernMath. A selection of such entries only writes
+nothing and is no error. An entry whose unsupplied definition or result is missing from
+the MyST version is not left out, so that `--strict` reports what is missing.
 
 A named external roadmap is a requirement, not evidence that its targets have been
 proved. Only a covering `same`, `general` or `definition` link to Mathlib or Tau Ceti,
@@ -485,9 +497,9 @@ Exit status **0** means the selected mode's checks passed. Status **1** means va
 failed, including local problems in partial mode or unresolved requirements in strict
 mode. Status **2** denotes usage or input/output errors. Draft files remain available
 after validation failure. `--report PATH` writes a JSON report with the mode, counts,
-required and exported entries, unresolved entries, problems, notes, the layer
-`advisories`, and supplier contracts with their pins and declaration evidence. The
-report must be a file outside the exported sub-area directories, neither one of them nor
+required and exported entries, the entries left out, unresolved entries, problems, notes,
+the layer `advisories`, and supplier contracts with their pins and declaration evidence.
+The report must be a file outside the exported sub-area directories, neither one of them nor
 above them, under directories only, so that it cannot overwrite or remove validated
 roadmap files; this is checked before anything is written. On Windows, a path of
 `--report` or `--out` with a name ending in a dot or a space, which Windows writes

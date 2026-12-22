@@ -117,13 +117,12 @@ checks of the audit need the archive's scripts, whose commands its own README gi
 
 ## Open decisions
 
-`OBLIGATIONS.md` lists what the audit leaves to the maintainers. Two of them are settled.
+`OBLIGATIONS.md` lists what the audit leaves to the maintainers. Three of them are settled.
 The sub-areas whose titles named them as one of their roadmaps, RiemannSurfaces and
 TopologicalFields (B1): the table `NAME` of the exporter now names them
 `RiemannSurfaceTheory` (30Fxx) and `TopologicalFieldsAndValuations` (12Jxx). Neither name
 is used in TauCetiRoadmap. And the Tau Ceti pin, `860c6c9` in ModernMath against
 `f98bd9c3c` in TauCetiRoadmap (C2): ModernMath now pins `f98bd9c3c` too
-(`TAUCETI-PIN.md`). The others remain open:
-
-- the names already used in TauCetiRoadmap, such as BanachAlgebras (B2);
-- the entries with no section, fifteen on `main` at `8d716f1` (A1).
+(`TAUCETI-PIN.md`). Third, the entries with no section (A1): the exporter leaves them
+out, and its report lists them under `left_out`. The others remain open, among them the
+names already used in TauCetiRoadmap, such as BanachAlgebras (B2).
