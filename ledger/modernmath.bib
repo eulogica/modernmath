@@ -351,6 +351,15 @@
 % Added on 22 December 2026, at 08:40 (Europe/Rome), for the import of
 % Mathlib's general topology (batch A4, issue 247): Jones1937, Vedenissoff1936 and
 % Davis1961, which have no record in Zotero.
+%
+% Added on 22 December 2026, at 11:00 (Lisbon): 8 works, 7 missing and 1
+% incomplete, from the audit of the classification of Mathlib's modules in
+% #245. Mathlib cites them, by the same keys, in the modules named in their
+% annotations (at its commit 9a422c5b); none is in the encyclopaedia's
+% bibliographies. The keyword gives the area of the module. Their records were
+% compared on 21 December with Crossref, zbMATH Open and the publishers'
+% pages, except where an annotation says otherwise. The other 17 works of the
+% audit's list are not added, because the connector reads their full text.
 
 % ----------------------------------------------------------------- missing
 
@@ -1075,6 +1084,119 @@
 
 % End of the missing works of operator theory.
 
+% Works cited by Mathlib's modules, from the audit of #245.
+
+@incollection{carlen2010,
+  author       = {Carlen, Eric A.},
+  title        = {Trace inequalities and quantum entropy: an introductory course},
+  booktitle    = {Entropy and the Quantum},
+  editor       = {Sims, Robert and Ueltschi, Daniel},
+  series       = {Contemporary Mathematics},
+  volume       = {529},
+  publisher    = {American Mathematical Society},
+  location     = {Providence, RI},
+  date         = {2010},
+  pages        = {73--140},
+  doi          = {10.1090/conm/529/10428},
+  keywords     = {missing, operator-theory},
+  annotation   = {Zbl 1218.81023. Cited by Mathlib in
+                  Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean
+                  and Rpow/Order.lean, for Lemma 2.8. Checked on 22 December
+                  2026: EA8KBV8E and KCHZRBTU, without a file.},
+}
+
+@online{clark_gon,
+  author       = {Clark, Pete L.},
+  title        = {Geometry of Numbers with Applications to Number Theory},
+  url          = {http://alpha.math.uga.edu/~pete/geometryofnumbers.pdf},
+  keywords     = {missing, number-theory},
+  annotation   = {Undated lecture notes. The record is Mathlib's, unverified:
+                  the URL could not be reached on 21 December 2026. Cited by
+                  Mathlib in MeasureTheory/Group/GeometryOfNumbers.lean.
+                  Checked on 22 December 2026: KMN8DS88, DNZ55Z89, 3F3MYM9H
+                  and U9FXETFC, without a file.},
+}
+
+@misc{GoodmanStrauss2000,
+  author       = {Goodman-Strauss, Chaim},
+  title        = {Open Questions in Tiling},
+  date         = {2000},
+  url          = {https://strauss.hosted.uark.edu/papers/survey.pdf},
+  keywords     = {missing, combinatorics},
+  annotation   = {The record is Mathlib's, unverified: the work is not in
+                  zbMATH Open, and the URL refused scripted requests on 21
+                  December 2026 (HTTP 403). Cited by Mathlib in
+                  Combinatorics/Tiling/Tile.lean. Checked on 22 December 2026:
+                  X7FSXM2F and 5FKTAD6C, without a file.},
+}
+
+@book{GrunbaumShephard1987,
+  author       = {Gr{\"{u}}nbaum, Branko and Shephard, G. C.},
+  title        = {Tilings and Patterns},
+  publisher    = {W. H. Freeman and Company},
+  location     = {New York},
+  date         = {1987},
+  pagetotal    = {xii+700},
+  isbn         = {0-7167-1193-1},
+  keywords     = {missing, combinatorics},
+  annotation   = {MR 857454 (not checked on MathSciNet), Zbl 0601.05001. Cited
+                  by Mathlib in Combinatorics/Tiling/Tile.lean. Checked on 22
+                  December 2026: 3ZNU9NXP and IFW5ZITS, without a file.},
+}
+
+@incollection{hyman1973,
+  author       = {Bass, Hyman},
+  title        = {Unitary algebraic {$K$}-theory},
+  booktitle    = {Algebraic {$K$}-Theory {III}: Hermitian {$K$}-Theory and Geometric Applications},
+  editor       = {Bass, Hyman},
+  series       = {Lecture Notes in Mathematics},
+  volume       = {343},
+  publisher    = {Springer},
+  location     = {Berlin},
+  date         = {1973},
+  pages        = {57--265},
+  keywords     = {missing, number-theory},
+  annotation   = {MR 371994 (not checked on MathSciNet), Zbl 0299.18005. Cited
+                  by Mathlib in LinearAlgebra/QuadraticForm/Dual.lean. Checked
+                  on 22 December 2026: DPDR7UJ9 and PPBG7WE6, without a file.},
+}
+
+@book{Janich1984,
+  author       = {J{\"{a}}nich, Klaus},
+  translator   = {Levy, Silvio},
+  title        = {Topology},
+  series       = {Undergraduate Texts in Mathematics},
+  publisher    = {Springer},
+  location     = {New York},
+  date         = {1984},
+  pagetotal    = {ix+192},
+  doi          = {10.1007/978-1-4612-1134-1},
+  keywords     = {missing, manifolds-and-cell-complexes},
+  annotation   = {Zbl 0567.54001. Mathlib's record gives another series and
+                  names the translator as an author. Cited by Mathlib in
+                  Topology/CWComplex/Classical/Subcomplex.lean. Checked on 22
+                  December 2026: 8W8K85MB and HZPTQGK6, without a file.},
+}
+
+@book{kallenberg2017,
+  author       = {Kallenberg, Olav},
+  title        = {Random Measures, Theory and Applications},
+  series       = {Probability Theory and Stochastic Modelling},
+  volume       = {77},
+  publisher    = {Springer},
+  location     = {Cham},
+  date         = {2017},
+  pagetotal    = {xiii+694},
+  isbn         = {978-3-319-41596-3},
+  doi          = {10.1007/978-3-319-41598-7},
+  keywords     = {missing, probability},
+  annotation   = {Zbl 1376.60003. Cited by Mathlib in
+                  Probability/Kernel/RadonNikodym.lean. Checked on 22 December
+                  2026: MFII95T9 and Q7D8AAAS, without a file.},
+}
+
+% End of the missing works of the audit of #245.
+
 % ------------------------------------------------------------ unreadable
 
 % Mathematical logic, entries 35 to 59.
@@ -1082,4 +1204,26 @@
 % End of the unreadable works of mathematical logic.
 
 % ------------------------------------------------------------ incomplete
+
+% Works cited by Mathlib's modules, from the audit of #245.
+
+@book{beals2004,
+  author       = {Beals, Richard},
+  title        = {Analysis},
+  subtitle     = {An Introduction},
+  publisher    = {Cambridge University Press},
+  location     = {Cambridge},
+  date         = {2004},
+  pagetotal    = {vii+261},
+  isbn         = {0-521-60047-2},
+  doi          = {10.1017/CBO9780511755163},
+  keywords     = {incomplete, approximations-and-expansions},
+  annotation   = {Zbl 1067.26001. Cited by Mathlib in
+                  Analysis/SpecialFunctions/Bernstein.lean. Checked on 22
+                  December 2026: 4KJD5VTV, whose PDF MGBUKRZS has only the
+                  table of contents, 4 pages; CR7V9365 and 6ZCURPYL, without a
+                  file.},
+}
+
+% End of the incomplete works of the audit of #245.
 
