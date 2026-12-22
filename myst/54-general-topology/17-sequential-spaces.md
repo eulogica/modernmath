@@ -15,13 +15,16 @@ continuity can be tested on sequences in sequential spaces, a class closed under
 quotients and sums ({prf:ref}`prop-sequential-spaces`). In a first countable
 space every cluster point of a sequence is the limit of a subsequence
 ({prf:ref}`thm-cluster-point-subsequence`). The treatment follows Section 1.6 of
-{cite}`Engelking1989` and Chapter 2 of {cite}`Kelley1975`.
+{cite}`Engelking1989` and Chapter 2 of {cite}`Kelley1975`. By Engelking's account
+(p. 55 of {cite}`Engelking1989`), both classes of spaces long belonged to folklore, and were
+first examined thoroughly by Franklin, in {cite}`Franklin1965` and its sequel.
 
 Sequences are maps $\mathbb{N}\to X$, and their limits and cluster points are taken
 along the filter of sections of $\mathbb{N}$, the cofinite filter
-({prf:ref}`def-filter-convergence` and {prf:ref}`def-cluster-point`). Engelking calls
-Fréchet–Urysohn spaces Fréchet spaces (Section 1.6 of {cite}`Engelking1989`); the name used
-here is Mathlib's, and avoids a clash with the Fréchet spaces of functional analysis.
+({prf:ref}`def-filter-convergence` and {prf:ref}`def-cluster-point`). Engelking and
+Franklin call Fréchet–Urysohn spaces Fréchet spaces
+(Section 1.6 of {cite}`Engelking1989`; Section 2 of {cite}`Franklin1965`); the name used here is
+Mathlib's, and avoids a clash with the Fréchet spaces of functional analysis.
 
 The statements are formalised in Mathlib, in the files
 `Topology/Defs/Sequences.lean` and `Topology/Sequences.lean`, by
@@ -80,14 +83,14 @@ A topological space $X$ is a *Fréchet–Urysohn space* if $\overline{A}\subsete
 [A]_{\mathrm{seq}}$ for every $A\subseteq X$, that is, if every point of the closure of a
 set is the limit of a sequence of points of the set. It is a *sequential space* if
 every sequentially closed subset of $X$ is closed
-(Section 1.6 of {cite}`Engelking1989`).
+(Section 1.6 of {cite}`Engelking1989`; Sections 1 and 2 of {cite}`Franklin1965`).
 :::
 
 :::{prf:theorem} First countable spaces are Fréchet–Urysohn spaces
 :label: thm-first-countable-frechet
 
 Every first countable space is a Fréchet–Urysohn space, and every Fréchet–Urysohn space
-is a sequential space (Theorem 1.6.14 of {cite}`Engelking1989`; Chapter 2, Theorem 8(a) and (b) of {cite}`Kelley1975`).
+is a sequential space (Theorem 1.6.14 of {cite}`Engelking1989`; Chapter 2, Theorem 8(a) and (b) of {cite}`Kelley1975`; Section 2 of {cite}`Franklin1965`).
 :::
 
 :::{prf:proof}
@@ -115,7 +118,8 @@ Let $X$ be a Fréchet–Urysohn space, $A\subseteq X$ and $x\in X$.
    sequence $(x_n)$ that converges to $x$.
 1. If $g\colon Z\to X$ is an inducing map of topological spaces, then $Z$ is a
    Fréchet–Urysohn space. In particular every subspace of a Fréchet–Urysohn space is a
-   Fréchet–Urysohn space (Exercise 2.1.H(b) of {cite}`Engelking1989`).
+   Fréchet–Urysohn space (Exercise 2.1.H(b) of {cite}`Engelking1989`;
+   Proposition 2.1(a) of {cite}`Franklin1965`).
 
 :::
 
@@ -151,12 +155,13 @@ inclusion of a subspace is an embedding, hence inducing ({prf:ref}`prop-embeddin
 1. Let $X$ be a sequential space, $S$ a set and $f\colon X\to S$ a map. Then $S$ with
    the topology coinduced by $f$ is a sequential space. In particular, if
    $f\colon X\to Y$ is a quotient map of topological spaces, then $Y$ is a sequential
-   space (Exercise 2.4.G(a) of {cite}`Engelking1989`), and every quotient space of $X$ is
-   sequential.
+   space (Proposition 1.2 of {cite}`Franklin1965`; Exercise 2.4.G(a) of {cite}`Engelking1989`),
+   and every quotient space of $X$ is sequential.
 1. Let $(\mathcal{T}_i)_{i\in I}$ be a family of topologies on a set $S$, for each of
    which $S$ is a sequential space. Then $S$ is a sequential space for the topology whose
    open sets are the sets open for every $\mathcal{T}_i$.
-1. The sum of a family of sequential spaces is a sequential space.
+1. The sum of a family of sequential spaces is a sequential space
+   (Proposition 1.6 of {cite}`Franklin1965`).
 
 :::
 
