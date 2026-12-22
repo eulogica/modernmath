@@ -478,7 +478,9 @@ Di Nasso, Goldbring and Lupini write that nonstandard analysis was introduced by
 in the 1960s, in an approach based on model theory, and that soon after Luxemburg proposed
 the approach through the ultrapower construction, which is still one of the most common
 ways to present it (Notes and References to Chapter 2,
-pp. 42–43 of {cite}`DiNassoGoldbringLupini2019`). The ordered field ${}^{*}\mathbb{R}$ depends a
+pp. 42–43 of {cite}`DiNassoGoldbringLupini2019`). Robinson dates the idea to the fall of 1960
+(Preface, p. VII of {cite}`RobinsonA1966`), and names his paper of 1961 as the first on the subject
+(Section 3.9, p. 88 of {cite}`RobinsonA1966`). The ordered field ${}^{*}\mathbb{R}$ depends a
 priori on the ultrafilter $\mathcal{U}$; under the continuum hypothesis, the ultrapowers
 $\mathbb{R}^{\mathbb{N}}/\mathcal{U}$ and $\mathbb{R}^{\mathbb{N}}/\mathcal{V}$ are
 isomorphic ordered fields for any two nonprincipal ultrafilters $\mathcal{U}$ and

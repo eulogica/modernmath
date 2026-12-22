@@ -528,8 +528,13 @@ Hodges attributes {prf:ref}`thm-steinitz-classification` to Steinitz, in 1910
 (pp. 168–169 of {cite}`Hodges1993`). According to Marker, Tarski was the first to prove that
 the theories $\mathrm{ACF}_p$ are complete and decidable, by the elimination of
 quantifiers (p. 68 of {cite}`Marker2002`); how decidability follows from completeness is
-explained in Section 2.2 of {cite}`Marker2002`. Weil, in 1946, gave the name of
-Lefschetz to a heuristic principle of algebraic geometry (p. 700 of {cite}`Hodges1993`).
+explained in Section 2.2 of {cite}`Marker2002`. Robinson proved in 1951, without elimination of
+quantifiers, that a first-order sentence about addition and multiplication that is true in
+one algebraically closed field is true in all those of the same characteristic
+(Theorem 5.8.1, p. 59 of {cite}`RobinsonA1951`). Weil, in 1946, gave the name of
+Lefschetz to a heuristic principle of algebraic geometry (p. 700 of {cite}`Hodges1993`): a result
+on finitely many points and varieties that can be proved over the complex numbers remains
+true whenever the characteristic is $0$ (Chapter IX, §1, p. 243 of {cite}`Weil1946`).
 Marker regards the completeness of the theories $\mathrm{ACF}_p$ as a first-order
 version of it (Section 2.2 of {cite}`Marker2002`); Hodges mentions other model-theoretic
 versions, by Barwise and Eklof in 1969 and by Eklof in 1973.

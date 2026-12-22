@@ -349,8 +349,10 @@ contributors under human-directed roadmaps; ModernMath's Lean code imports in th
 same order (formal/README.md, "Mathlib first, then Tau Ceti"). The sites do not
 reproduce the code of Mathlib, Tau Ceti or any other library: they link to it, at the
 pinned commit, from the locations that `formal/tools/locate.py` reads from a checkout of
-the library; run it again after changing links. Only ModernMath's own Lean code is shown
-on the pages. LEAN-PLAN.md plans the next step:
+the library; run it again after changing links. The repository keeps no copy of that code
+or of the libraries' files either: `formal/data/` holds only where the declarations are and
+what Lean says of them, and `formal/tools/check.py` fails if code comes back. Only
+ModernMath's own Lean code is shown on the pages. LEAN-PLAN.md plans the next step:
 Lean code for every definition, and Lean code and certificates for every result, in
 ModernMath's own Lean library. That code is released under the Apache License 2.0,
 Mathlib's licence (`formal/lean/LICENSE`), and is written to Mathlib's standards

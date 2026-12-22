@@ -23,7 +23,7 @@ import formal  # noqa: E402
 LEAN = formal.FORMAL / "lean"
 SOURCES = {"mathlib": "Mathlib", "tauceti": "Tau Ceti"}
 # What Extract.lean writes for each declaration, and all that the data file keeps.
-FIELDS = ("lean_kind", "signature", "axioms", "uses_linked", "uses")
+FIELDS = ("lean_kind", "axioms", "uses_linked", "uses")
 
 
 def linked(source):

@@ -519,7 +519,9 @@ for sentences.
 Let $L$ be a first-order language, $T$ a universal $L$-theory, $N$ a model of $T$ and
 $M$ an $L$-structure. If there is an embedding $M\to N$, then $M$ is a model of $T$. In
 particular every substructure of $N$ is a model of $T$. See
-Corollary 2.4.2(b) of {cite}`Hodges1993`.
+Corollary 2.4.2(b) of {cite}`Hodges1993`. For a language with finitely many relation symbols
+and no function symbols this is a part of Theorem 1.2, p. 578 of {cite}`Tarski1954Models`,
+which characterises the classes of models of universal theories in such a language.
 :::
 
 :::{prf:proof}
@@ -883,4 +885,6 @@ variables have no names, so that formulas are counted up to renaming of bound
 variables. {prf:ref}`lem-unique-readability` is formalised only for terms and
 formulas. The converse directions of {prf:ref}`lem-homomorphisms-atomic-formulas` and
 {prf:ref}`rem-prenex-empty-structure` are not in Mathlib, and the renaming of bound
-variables has no counterpart there.
+variables has no counterpart there. As the reference for `Syntax.lean` and
+`Semantics.lean` Mathlib names the work of Han and van Doorn
+(Section 2 of {cite}`HanVanDoorn2019`).

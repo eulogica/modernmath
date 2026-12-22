@@ -21,7 +21,10 @@ first examined thoroughly by Franklin, in {cite}`Franklin1965` and its sequel.
 
 Sequences are maps $\mathbb{N}\to X$, and their limits and cluster points are taken
 along the filter of sections of $\mathbb{N}$, the cofinite filter
-({prf:ref}`def-filter-convergence` and {prf:ref}`def-cluster-point`). Engelking and
+({prf:ref}`def-filter-convergence` and {prf:ref}`def-cluster-point`). A subsequence of
+$(x_n)$ is a sequence $(x_{\varphi(k)})$ with $\varphi\colon\mathbb{N}\to\mathbb{N}$
+strictly increasing; Kelley asks only that the indices tend to infinity
+(Chapter 2, p. 63 of {cite}`Kelley1975`). Engelking and
 Franklin call Fréchet–Urysohn spaces Fréchet spaces
 (Section 1.6 of {cite}`Engelking1989`; Section 2 of {cite}`Franklin1965`); the name used here is
 Mathlib's, and avoids a clash with the Fréchet spaces of functional analysis.
@@ -85,7 +88,9 @@ every sequentially closed subset of $X$ is closed
 :label: thm-first-countable-frechet
 
 Every first countable space is a Fréchet–Urysohn space, and every Fréchet–Urysohn space
-is a sequential space (Theorem 1.6.14 of {cite}`Engelking1989`; Chapter 2, Theorem 8(a) and (b) of {cite}`Kelley1975`; Section 2 of {cite}`Franklin1965`).
+is a sequential space (Theorem 1.6.14 of {cite}`Engelking1989`; Section 2 of
+{cite}`Franklin1965`); for first countable spaces, see also Chapter 2, Theorem 8(a) and
+(b) of {cite}`Kelley1975`.
 :::
 
 :::{prf:proof}

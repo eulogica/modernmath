@@ -779,7 +779,8 @@ of a function defined by Ackermann in 1928 as an early example of a computable
 function that is not primitive recursive, and ascribes to Péter the sequence of
 functions $A(m,\cdot)$ (Section 8.6 and Exercise 8.6.4 of {cite}`Avigad2023`). Soare gives
 the equations of {prf:ref}`def-ackermann-function` as a simplification due to
-Hermes (Section 17.2.3 of {cite}`Soare2016`).
+Hermes (Section 17.2.3 of {cite}`Soare2016`); they are the definition in
+§13, p. 84 of {cite}`Hermes1969`.
 
 :::{prf:proposition}
 :label: prop-ackermann-function-basic
@@ -847,8 +848,8 @@ f(x_1,\dots,x_n)<A(c,\max(x_1,\dots,x_n))
 \quad\text{for all } x_1,\dots,x_n\in\mathbb{N},
 $$
 where the maximum is $0$ if $n=0$. With the sum of the variables in place of their
-maximum, which is the same for $n\leq1$, this is reported by Soare as a theorem of Hermes
-(Section 17.2.3 of {cite}`Soare2016`).
+maximum, which is the same for $n\leq1$, this is a lemma of Hermes
+(§13, Lemma, p. 84 of {cite}`Hermes1969`; Section 17.2.3 of {cite}`Soare2016`).
 :::
 
 :::{prf:proof}
@@ -955,7 +956,9 @@ Odifreddi uses this function, with another pairing function, to show that the
 recursive functions are obtained without primitive recursion from addition,
 multiplication, the projections and the characteristic function of equality, by
 composition and search for a least number, a theorem that he attributes to Gödel and
-Kleene (Theorem I.1.8 of {cite}`Odifreddi1989`). With $\beta$, statements about finite
+Kleene (Theorem I.1.8 of {cite}`Odifreddi1989`). Kaye, with a third pairing function, proves
+a version of {prf:ref}`thm-goedel-beta` within Peano arithmetic
+(Section 5.2, pp. 58–63 of {cite}`Kaye1991`). With $\beta$, statements about finite
 sequences of numbers can be expressed by formulas of the arithmetic of addition and
 multiplication.
 
@@ -968,4 +971,5 @@ The statements of this entry are formalised in Mathlib, in the files
 `Mathlib/Logic/Godel/GodelBetaFunction.lean` (by Shogo Saito, adapted for
 Mathlib by Hunter Monroe), with the pairing function in
 `Mathlib/Data/Nat/Pairing.lean` (by Leonardo de Moura and Mario Carneiro).
-Mathlib proves {prf:ref}`thm-ackermann-domination` for functions of one variable.
+Mathlib proves {prf:ref}`thm-ackermann-domination` for functions of one variable. Carneiro describes
+the design of this development in {cite}`Carneiro2019`.
