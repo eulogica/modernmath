@@ -1,5 +1,5 @@
 ---
-description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact spaces, proper maps, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
+description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact and paracompact spaces, partitions of unity, proper maps, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
 ---
 
 (sec-about-general-topology)=
@@ -12,7 +12,8 @@ gluing, continuous maps, homeomorphisms and open and closed maps, strict maps, l
 homeomorphisms, separated maps, extension by continuity, bases, the countability
 axioms and separable spaces, sequential spaces, Lindelöf spaces, the separation axioms,
 Urysohn's lemma and Tietze's theorem, compact, countably compact and sequentially
-compact spaces, Tychonoff's theorem, proper maps, Baire
+compact spaces, Tychonoff's theorem, proper maps, locally compact, $\sigma$-compact and
+paracompact spaces, partitions of unity, compactly generated spaces, Baire
 category and Baire spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -53,8 +54,13 @@ Lindelöf's theorem; the separation axioms:
 [Urysohn's lemma, Tietze's extension theorem and the shrinking lemma](#sec-urysohn-tietze);
 and compactness: [compact spaces and Alexander's subbase theorem](#sec-compact-spaces),
 [products of compact spaces](#sec-products-of-compact-spaces), with Tychonoff's theorem,
-[compact sets in Hausdorff and regular spaces](#sec-compact-hausdorff-spaces), and
-[countably compact and sequentially compact spaces](#sec-countably-compact-spaces).
+[compact sets in Hausdorff and regular spaces](#sec-compact-hausdorff-spaces),
+[countably compact and sequentially compact spaces](#sec-countably-compact-spaces),
+[locally compact spaces](#sec-locally-compact-spaces),
+[$\sigma$-compact spaces and exhaustions by compact sets](#sec-sigma-compact-spaces),
+[locally finite families and paracompact spaces](#sec-paracompact-spaces),
+[partitions of unity](#sec-partitions-of-unity), and
+[compactly generated spaces and $k$-spaces](#sec-compactly-generated-spaces).
 *54Exx Topological spaces with richer structures* treats [Baire category](#sec-baire-category): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; [spaces of sequences and trees](#sec-sequence-spaces): the
@@ -94,6 +100,10 @@ maps of {cite}`StacksProject`.
 [](#sec-compact-hausdorff-spaces) and [](#sec-proper-maps) follow Chapter I of
 {cite}`Bourbaki1989`, with Chapter 5 of {cite}`Kelley1975` and Chapter 3 of
 {cite}`Engelking1989`, which [](#sec-countably-compact-spaces) follows.
+[](#sec-locally-compact-spaces), [](#sec-sigma-compact-spaces),
+[](#sec-paracompact-spaces), [](#sec-partitions-of-unity)
+and [](#sec-compactly-generated-spaces) follow these books, with Sections 18, 20 and 43 of
+{cite}`Willard1970`; [](#sec-paracompact-spaces) begins with {cite}`Dieudonne1944`.
 [](#sec-baire-category), [](#sec-sequence-spaces), [](#sec-polish-spaces)
 and [](#sec-perfect-sets) set up the spaces and the
 notions of size of descriptive set theory, in the
@@ -114,7 +124,8 @@ foundations, seen with the topology inherited from their targets.
 **Conventions.** Filters are as in {prf:ref}`def-ultrafilter` and may be
 improper, and of two topologies on one set the finer has more open sets.
 Regular, completely regular and normal spaces need not be $T_1$ spaces, and compact,
-countably compact and sequentially compact spaces need not be Hausdorff spaces.
+countably compact, sequentially compact, locally compact and paracompact spaces need not
+be Hausdorff spaces.
 $\mathbb{N}=\{0,1,2,\dots\}$, and the Baire space
 $\mathbb{N}^{\mathbb{N}}$ carries the product of the discrete topologies. A
 Polish space is a separable, completely metrizable topological space.
