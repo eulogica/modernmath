@@ -36,6 +36,10 @@ $$
 \operatorname{ind}T=\dim\ker T-\dim(Y/TX)
 $$
 (Definition 5.3.1 of {cite}`Davidson2025`; Comments on Chapter 6, item 1 of {cite}`Brezis2011`).
+For $X=Y$ a complex Banach space, Atkinson studies these operators, with this index, under
+the name “generalised Fredholm operators” (Section 3 of {cite}`Atkinson1951`). According to
+Bourbaki, the notion took shape around 1950 in works of Atkinson, Gohberg, Mikhlin and Yood
+(Historical note, p. V.525 of {cite}`Bourbaki2023Spectral`).
 Bourbaki defines a Fredholm operator between locally convex spaces as one that is
 invertible modulo operators of finite rank, which for Banach spaces is the same
 (Chapter III, Section 3, Definition 1 and Proposition 11 of {cite}`Bourbaki2023Spectral`), and
