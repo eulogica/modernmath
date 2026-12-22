@@ -71,6 +71,23 @@ class LatexMenuTest(unittest.TestCase):
                     found |= {n["p"]: n["t"] for n in subject.get("k", [])}
         self.assertEqual(found, {self.page[s]: e["title"] for s, e in self.tree.entries.items()})
 
+    def test_the_titles_are_those_of_the_myst_pages(self):
+        for e in self.entries:
+            if layout.is_intro(e["file"]) or e["file"] == layout.FRONT:
+                continue
+            text = (ROOT / layout.myst_rel(e["file"])).read_text(encoding="utf-8")
+            title = re.search(r"^# (.+)$", text, re.M).group(1)
+            with self.subTest(e["file"]):
+                self.assertEqual(self.tree.entries[e["file"]]["title"], site_map.plain(title))
+
+    def test_a_title_with_two_readings_keeps_that_of_the_page(self):
+        for tex, title in {
+                r"\texorpdfstring{$\sigma$}{σ}-compact spaces": "σ-compact spaces",
+                r"Copies of \texorpdfstring{$\ell^1$}{l1}": "Copies of ℓ¹",
+                r"\texorpdfstring{$E_1$}{E1} and \texorpdfstring{$x_{\mathrm{a}}$}{\textup{x}}": "E₁ and xₐ",
+        }.items():
+            self.assertEqual(site_map.plain(tex), title)
+
     def test_a_page_has_the_areas_and_its_own_branch(self):
         page = BeautifulSoup('<html><head></head><body><nav class="toc"><form></form><ul class="sub-toc-0">'
                              '<li>Contents of plasTeX</li></ul></nav></body></html>', "html.parser")
