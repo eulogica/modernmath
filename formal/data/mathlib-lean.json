@@ -99609,6 +99609,58 @@
     "DistribLattice"
    ]
   },
+  "Filter.isCountablyGenerated_iff_exists_antitone_basis": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "Filter",
+    "Iff",
+    "Filter.IsCountablyGenerated",
+    "Exists",
+    "Nat",
+    "Set",
+    "Filter.HasAntitoneBasis",
+    "Nat.instPreorder",
+    "Filter.exists_antitone_basis",
+    "Exists.casesOn",
+    "Eq.mpr",
+    "iInf",
+    "Filter.instInfSet",
+    "Filter.principal",
+    "id",
+    "Eq",
+    "congrArg",
+    "Filter.HasBasis.eq_iInf",
+    "Filter.HasAntitoneBasis.toHasBasis",
+    "Filter.isCountablyGenerated_seq",
+    "instCountableNat"
+   ],
+   "uses_linked": [
+    "CompleteLattice",
+    "BoundedOrder",
+    "Lattice",
+    "Filter",
+    "Filter.principal",
+    "DistribLattice",
+    "BooleanAlgebra",
+    "BooleanAlgebra.toBiheytingAlgebra",
+    "sup_compl_eq_top",
+    "himp_eq",
+    "IsCompl",
+    "GeneralizedHeytingAlgebra",
+    "HeytingAlgebra",
+    "Filter.le_generate_iff",
+    "Filter.generate",
+    "iSup",
+    "Filter.HasBasis",
+    "Filter.exists_antitone_basis",
+    "Set.countable_iff_exists_surjective"
+   ]
+  },
   "Filter.le_def": {
    "axioms": [
     "propext",
