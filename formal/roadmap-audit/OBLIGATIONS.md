@@ -14,13 +14,13 @@ has 45 sub-areas, 274 roadmaps and 3,101 sections. Its written *Needs* still agr
 the source graph: 8,158 dependencies, none omitted, none to a later layer, and no cycle.
 Tau Ceti's reader finds the same 7,282 edges as ModernMath's. A1, B2 and the counts in
 D1 give the figures of that check. A2, A3 and B1 were unchanged, and the other items were
-not rechecked. B1, C1 and C2 have since been closed.
+not rechecked. A1, B1, C1 and C2 have since been closed.
 
 ## A. Layer ordering
 
-**A1. Fifteen entries have no section at all (advisory `unbuilt`).** Every statement of
-these entries is either supplied by Mathlib or Tau Ceti, or prose, so their roadmaps are
-text only:
+**A1. Fifteen entries have no section at all (advisory `unbuilt`; closed on 22 December
+2026).** Every statement of these entries is either supplied by Mathlib or Tau Ceti, or
+prose, so their roadmaps are text only:
 
 | Entry | Layer 1 size (characters) | Tau Ceti `check_sections` |
 | --- | ---: | --- |
@@ -49,6 +49,17 @@ the Polish trial. *To close:* decide whether a roadmap with nothing to formalise
 exported at all (or filed under `Completed/`), or what its sections are. This is a
 policy decision for the maintainers; the exporter reports it and does not invent
 sections.
+
+*Closed:* the maintainers decided that a roadmap with nothing to formalise is not
+exported. The exporter leaves such an entry out, prints it, and lists it in the report
+under `left_out` with its supplied statements (LEAN-PLAN.md, "Exporting to Tau Ceti as
+roadmaps"). On `main` at `483bc9c` there are 35 of them, 34 supplied in full and one of
+prose only (06-groups-and-actions). The whole-corpus export goes from 313 roadmaps to
+278, and from 50 sub-areas to 46: 37Cxx, 54Axx, 54Bxx and 54Cxx have nothing to
+formalise. Its 3,216 sections, their *Needs* and the 7,790 edges that Tau Ceti's reader
+finds are the same as before. `check_sections.py`, which found 11 UNSECTIONED layers,
+finds none. The text of four roadmaps referred to entries left out, and now links to
+their pages.
 
 **A2. Seven groups of subsections need each other (advisory `divided`).** No section
 needs itself (no section cycle anywhere in the corpus), so each group was divided into
