@@ -5029,6 +5029,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CompHaus.projectivePresentation",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Category/CompHaus/Projective.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "prop:projective-compact-spaces"
+  ],
+  "sha256": "e83d4539580bb4d8cad9ea2eaffa5fb36e4204683962cc1e594131ef2120b209",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompHaus.projective_ultrafilter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Category/CompHaus/Projective.lean",
+  "kind": "instance",
+  "line": 39,
+  "labels": [
+   "prop:projective-compact-spaces"
+  ],
+  "sha256": "8c5e0d4218902e2fe2112a663e1a86b4b317d85ca93a897d6fd4ce2b5ad86955",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CompactCoherentification",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean",
@@ -5272,6 +5298,58 @@
    "thm:compact-criteria"
   ],
   "sha256": "b461e0babe2b6ee1a2cefbb670c6192637fb6fdd1b66588ade6a53200e6bdd9d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompactT2.ExtremallyDisconnected.projective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "thm:gleason-projective"
+  ],
+  "sha256": "dce2aff798d9e505ff747892a1ef6590317e83e13a7feaa7076b83aefa7116bd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompactT2.Projective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:projective-compact-space"
+  ],
+  "sha256": "f386781a13a518e6e49ed941a87420b4585984bfb106d0594d5d42bc7c3e2d0d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompactT2.Projective.extremallyDisconnected",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+  "kind": "theorem",
+  "line": 97,
+  "labels": [
+   "thm:gleason-projective"
+  ],
+  "sha256": "1ba332c229fe7a8d36b38c46b70cba9aabef21de7bdece8e435c7b79dc1f7e59",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompactT2.projective_iff_extremallyDisconnected",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "thm:gleason-projective"
+  ],
+  "sha256": "719b8dfd4406d31ba4f88b34efed00fa89246eb68417a9bcd4fab5106bb88963",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5549,6 +5627,32 @@
    "prop:completely-regular"
   ],
   "sha256": "39101ce60e5ffa829c52d0109e29a681d8b1f86d559ec75e57dbe170a9384b39",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompletelyRegularSpace.of_isTopologicalBasis_clopens",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "theorem",
+  "line": 204,
+  "labels": [
+   "prop:zero-dimensional-spaces"
+  ],
+  "sha256": "d41836ce1790838f8b0b2e6993034157ee00f6981102c3fdf15a38ead8d058d7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompletelyRegularSpace.zeroDimensionalSpace_of_cardinalMk_lt_continuum",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "prop:small-completely-regular"
+  ],
+  "sha256": "2859e221043df4342bd7e0b12ecbda0d52a57fd55deff0ec3ab9e3d65ea8380c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -6355,6 +6459,19 @@
    "thm:compact-to-hausdorff"
   ],
   "sha256": "b81f8f17a443b8b84d66063a0b230a4be821bf3657945ba104d547883596c21e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.homeoOfEquivCompactToT2.t1_counterexample",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 647,
+  "labels": [
+   "ex:one-point-cofinite"
+  ],
+  "sha256": "9f50f47749ab3fc3aea5c1aa308ef0e92b88a5118be81ec6f44f62fb41c82d91",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7167,6 +7284,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousMap.exists_disjoint_nonempty_clopen_cover_of_mem_nhds_diagonal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/DisjointCover.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "prop:locally-constant-approximation"
+  ],
+  "sha256": "95d2f3de5d13c79f569b40eab2871793e541a6e032ab03665b27172699c3c777",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousMap.exists_extension",
   "source": "mathlib",
   "file": "Mathlib/Topology/TietzeExtension.lean",
@@ -7176,6 +7306,32 @@
    "prop:tietze-extension-property"
   ],
   "sha256": "8ed8318e760c55fbe5285e5b16e6519c0c21b1f4588058a2c785cb26f4994118",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.exists_finite_approximation_of_mem_nhds_diagonal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/DisjointCover.lean",
+  "kind": "lemma",
+  "line": 141,
+  "labels": [
+   "prop:locally-constant-approximation"
+  ],
+  "sha256": "9ccb4ce4c9ffd090828957611dde804ec783b8fde84f495a70a10f55c567c519",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.exists_finite_sum_const_mulIndicator_approximation_of_mem_nhds_diagonal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/DisjointCover.lean",
+  "kind": "lemma",
+  "line": 168,
+  "labels": [
+   "prop:locally-constant-approximation"
+  ],
+  "sha256": "5eae3329f2499c2cc974e486ad54641bff7c10899aec3aa2f9b57a0d494b9f2a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -9453,6 +9609,45 @@
    "prop:relation-closures"
   ],
   "sha256": "589f51ce40517a979b193611d305bb9f5dcca6ba26eb964300df398599f0af99",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ExtremallyDisconnected",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+  "kind": "class",
+  "line": 45,
+  "labels": [
+   "def:extremally-disconnected"
+  ],
+  "sha256": "e10480cf5152ce937e765297ca05d41b24b5695f8c53438b6b6e5841d2ac7e2c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ExtremallyDisconnected.disjoint_closure_of_disjoint_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+  "kind": "lemma",
+  "line": 209,
+  "labels": [
+   "prop:extremally-disconnected-criteria"
+  ],
+  "sha256": "a8b0434f9ef3c00e89fd700f5278fcaf4b7ddb4b4291c6138d785a48798d036a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ExtremallyDisconnected.homeoCompactToT2",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+  "kind": "def",
+  "line": 248,
+  "labels": [
+   "lem:irreducible-homeomorphism"
+  ],
+  "sha256": "06f7c981f250d67720c31e099228f8e07eb0e1bbe8b634069b4e5a1906341fb1",
   "group": 2,
   "review": "Mathlib"
  },
@@ -18601,6 +18796,19 @@
    "prop:translations"
   ],
   "sha256": "5e0712c2d2caac5993cd0518dc603da0bd1806c8d8945d8dec91095afa5ea6fd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homeomorph.onePointCongr",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "def",
+  "line": 631,
+  "labels": [
+   "prop:one-point-extension"
+  ],
+  "sha256": "98370bffc58a103a8b1bc064cd4e8f9b4dba187560dcb39638c78f5e1e8d6ae4",
   "group": 2,
   "review": "Mathlib"
  },
@@ -29009,6 +29217,448 @@
   "review": "Mathlib"
  },
  {
+  "decl": "OnePoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:one-point-compactification"
+  ],
+  "sha256": "88f3492a992312a56bbbc22883e5a22ec1a8996a365c6037991fce51c7805cdf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.continuousAt_infty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 360,
+  "labels": [
+   "prop:one-point-maps"
+  ],
+  "sha256": "6b9c962dc4c19d89c0d7d6f334a78a4260261270acbb7557a6625a226e94ee6e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.continuousMapDiscreteEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "def",
+  "line": 404,
+  "labels": [
+   "prop:one-point-maps"
+  ],
+  "sha256": "bb715a8805c01a505e343b95f89c12a40f6fb2faf720a887b7676f6176976a55",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.continuousMapMk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "def",
+  "line": 378,
+  "labels": [
+   "prop:one-point-maps"
+  ],
+  "sha256": "ffd9535d8b2b6755e8d0c1d941984790c3cae72395c8eebc650eb1cf20e941fa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.continuousMapNatEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "def",
+  "line": 440,
+  "labels": [
+   "prop:one-point-maps"
+  ],
+  "sha256": "e979c39f26356bea5c6daee1c3e7d4be872941ec2b34cebd4dcc093a76e817aa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.continuous_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "lemma",
+  "line": 369,
+  "labels": [
+   "prop:one-point-maps"
+  ],
+  "sha256": "4d56b784177bfbaad97d1c011b4b9db93a95b034341683183958ff76370d5392",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.continuous_iff_from_discrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "lemma",
+  "line": 385,
+  "labels": [
+   "prop:one-point-maps"
+  ],
+  "sha256": "a222cfdbd6c17c71f83cb9bd6503edc19304cf6d147715978ccd8e38fcba8b03",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.continuous_iff_from_nat",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "lemma",
+  "line": 423,
+  "labels": [
+   "prop:one-point-maps"
+  ],
+  "sha256": "ae9efa5bdf7d0eb15723be76d6cd35cf57d35e64e2b51de9439f31652fa54cae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.continuous_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 484,
+  "labels": [
+   "prop:one-point-extension"
+  ],
+  "sha256": "78b6f153cc48996e1b8972d3f6e4a0d9b1b15235a9786c68db4cc95c6cf29fde",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.continuous_map_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 477,
+  "labels": [
+   "prop:one-point-extension"
+  ],
+  "sha256": "656f3c2925dc7976e5c11ddf6fbe89920d0070ab028d60e0e12620f34532b2c8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.denseRange_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 448,
+  "labels": [
+   "thm:one-point-compactification"
+  ],
+  "sha256": "caa15dc9827fa7afa75734fb52677ca9e23a5662028919b4826f474bb30babdf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.equivOfIsEmbeddingOfRangeEq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "def",
+  "line": 582,
+  "labels": [
+   "thm:one-point-uniqueness"
+  ],
+  "sha256": "41519cffbb4e9f1e07d1988ed2f9d374fb637586ef4a6777608c5d01917e06b6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.equivOfIsEmbeddingOfRangeEq_apply_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "lemma",
+  "line": 609,
+  "labels": [
+   "thm:one-point-uniqueness"
+  ],
+  "sha256": "9d1645d010631990a8ad7cbee7a2afd0df813d61b9ed63a8d642273d29dcc1e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.equivOfIsEmbeddingOfRangeEq_apply_infty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "lemma",
+  "line": 614,
+  "labels": [
+   "thm:one-point-uniqueness"
+  ],
+  "sha256": "e6a4e1acf7dca9ea46da92416c29abda4eb5ecc5ac753a800f282e7072af0458",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.hasBasis_nhds_infty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 326,
+  "labels": [
+   "thm:one-point-compactification"
+  ],
+  "sha256": "7119cff850a4932ef022c9ce3ba01f47161b1306c207b1538dbe926dd3660a1b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.infty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "def:one-point-compactification"
+  ],
+  "sha256": "3bb8dfe975eb37ce4781fe21a5072747751cc91710a6d98863f2d3b284287549",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.inseparable_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 460,
+  "labels": [
+   "prop:one-point-separation"
+  ],
+  "sha256": "525888a5077287b5024e3ddd4648149b8087f13a9df0a626f2281e4e3346025d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.inseparable_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 472,
+  "labels": [
+   "prop:one-point-separation"
+  ],
+  "sha256": "02905868e28e93eac3b1a531aa2b4e59444d47b2796384eff3b5e2a256204db5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.isClosed_iff_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "thm:one-point-compactification"
+  ],
+  "sha256": "1fc699cb9f5d66f7bfb5af68ef6a12f7654630151ab05ad4112aacefd5f753c1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.isClosed_iff_of_notMem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "thm:one-point-compactification"
+  ],
+  "sha256": "8a2adb21dda18416e7b29b5dccd516f79f03496638ca7ec750867dad0430714e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.isClosed_image_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "thm:one-point-compactification"
+  ],
+  "sha256": "cb4860c74412154a3537ccbe63251707177b25bb13d6b23a4dcd7ab0811cb6f1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.isClosed_infty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "thm:one-point-compactification"
+  ],
+  "sha256": "8f65fbb2fea64a2b9df9444acb7cc24bdadfe495ebcf64b5d34177f6cd799df0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.isDenseEmbedding_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 452,
+  "labels": [
+   "thm:one-point-compactification"
+  ],
+  "sha256": "2068ebe096869ee7e42fadb1b2209888e7a38f1c9ea414397d79a49794e05b15",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.isOpenEmbedding_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "thm:one-point-compactification"
+  ],
+  "sha256": "f3255e39db57de242715733e61c4d2c1af490bf2efdfff17ffa02f315e66b924",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.isOpen_compl_image_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 248,
+  "labels": [
+   "thm:one-point-compactification"
+  ],
+  "sha256": "3ef8dcc4e4021b7f3b5e05d43afae36118301d0bd19760e5fb8d4df307ed1037",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.isOpen_def",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "def:one-point-compactification"
+  ],
+  "sha256": "0a5f0f4d3a9f305f7436f16a6c33716c047a8823f6ee00dcbdb377d58d22da34",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.isOpen_iff_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "def:one-point-compactification"
+  ],
+  "sha256": "ab8d7e2cb4854b9e47801b32725bb9d33136b55fed21f73573147f992b74ec54",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.isOpen_iff_of_notMem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 233,
+  "labels": [
+   "def:one-point-compactification"
+  ],
+  "sha256": "3f65ea50426e83b803936b9a89fb3a1b34329fa3b43cf314ce22918784215e8a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "def",
+  "line": 174,
+  "labels": [
+   "prop:one-point-extension"
+  ],
+  "sha256": "68cf785285856c5b6d0488592cc66f71a4f3bb1a6c3d306270f40c0b474aae18",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.map_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:one-point-extension"
+  ],
+  "sha256": "bbe23d431751fe6e16dfb03a88650850f16ab45d9bd2b20e2eb0409a7470b026",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.map_id",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "prop:one-point-extension"
+  ],
+  "sha256": "54f1fb0c5e15e72964639b0231e560ff0f7e069e23e941cc305691a6fd61c045",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.nhds_infty_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "thm:one-point-compactification"
+  ],
+  "sha256": "68050d614d3dbd89be1bc589c1a78c71e6ea29fd528803e95b5b92fe10400663",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.not_continuous_cofiniteTopology_of_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 551,
+  "labels": [
+   "ex:one-point-cofinite"
+  ],
+  "sha256": "43078e5158afb71a093d09b584d15218e831196004404b2bfed80fc13e7134e7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OnePoint.not_inseparable_infty_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Basic.lean",
+  "kind": "theorem",
+  "line": 466,
+  "labels": [
+   "prop:one-point-separation"
+  ],
+  "sha256": "87d5ce2b35bec39bdd6f9e55aea293215d377422cac721faef2cc2c006683b4a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "OpenNormalSubgroup.instSemilatticeInfOpenNormalSubgroup",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/OpenSubgroup.lean",
@@ -36362,6 +37012,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PreStoneCech",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "def",
+  "line": 230,
+  "labels": [
+   "def:stone-cech-compactification"
+  ],
+  "sha256": "b2b60133a59fdfb24e72d33563ca375cbaede5e5fc31dfdd9fbf498e68f802e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Preorder.topology",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/Basic.lean",
@@ -39273,6 +39936,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.Countable.zeroDimensionalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "lemma",
+  "line": 242,
+  "labels": [
+   "prop:small-completely-regular"
+  ],
+  "sha256": "0a24957ec3d947a8ee1f5abf77e513f7d8eba320e8e0719a64f8237b94ddff09",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.Definable",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Definability.lean",
@@ -40681,6 +41357,45 @@
    "thm:simulation-transition-systems"
   ],
   "sha256": "4d43b91dcdbc2659962a4e43a79f7c0072a6a6c8822388d7252d452a8e0cef7b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StoneCech",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "def",
+  "line": 323,
+  "labels": [
+   "def:stone-cech-compactification"
+  ],
+  "sha256": "110c3b10e15514c9c414c8d424a23c7b4b66072d14b568f148b13f127f21a445",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StoneCech.projective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:projective-compact-spaces"
+  ],
+  "sha256": "dc4dfd23ff82b5d0b88c0f9465f199ac6c8f461c1fb784d84e362cf994d55dfe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Stonean.stoneCechObj",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Category/Stonean/Adjunctions.lean",
+  "kind": "def",
+  "line": 30,
+  "labels": [
+   "cor:stone-cech-extremally-disconnected"
+  ],
+  "sha256": "ce7ac12b0da5d592219e1e9c2c440bde42bb6dc98ef4d703edc4f3e967aa94a1",
   "group": 2,
   "review": "Mathlib"
  },
@@ -42248,6 +42963,32 @@
    "prop:local-on-the-target"
   ],
   "sha256": "f992508323f143767bde8927f80ff81fa265d2cd9d4dc05a69b33f2178ee84c7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.exists_finite_clopen_cover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/DisjointCover.lean",
+  "kind": "lemma",
+  "line": 41,
+  "labels": [
+   "thm:clopen-partitions"
+  ],
+  "sha256": "b4100c792d8d5cd1dcbca0a51b5292c812b60c543fa5040f0ce488a6b587b2a2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.exists_finite_nonempty_disjoint_clopen_cover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/DisjointCover.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "thm:clopen-partitions"
+  ],
+  "sha256": "98a9a35b970ea6e9fa4fc1222bac3986b598c117d504d3b186645c6f1b2ce4f9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -46041,6 +46782,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Ultrafilter.extend",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "def",
+  "line": 173,
+  "labels": [
+   "thm:ultrafilter-extension"
+  ],
+  "sha256": "78555af892b3e11be20036f0547ff393478f9012f9e0e887a893b2b0e5e2e225",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ultrafilter.finite_biUnion_mem_iff",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Ultrafilter/Basic.lean",
@@ -46207,6 +46961,45 @@
    "prop:ultrafilter-properties"
   ],
   "sha256": "a523b22813c5cdbdf9a2b3da0eaab53e74f9d65153921c90df63f8fe2d553628",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ultrafilter.t2Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "instance",
+  "line": 99,
+  "labels": [
+   "thm:ultrafilter-space-compact"
+  ],
+  "sha256": "0330ef7342d6a18efb531c87b79e7c5709d52f6b981de6ffeac6ef48be3756de",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ultrafilter.tendsto_pure_self",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "prop:ultrafilter-space"
+  ],
+  "sha256": "59b586500b623e5d8298e56b51829580c1bd13883a9dc5ced7a2b44148859f86",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Ultrafilter.topologicalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "instance",
+  "line": 59,
+  "labels": [
+   "def:ultrafilter-space"
+  ],
+  "sha256": "e0471d54d431a3a719c096906b1efdb8f5dde1e2854121e965cb7b61b19bfd59",
   "group": 2,
   "review": "Mathlib"
  },
@@ -48344,6 +49137,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ZeroDimensionalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+  "kind": "abbrev",
+  "line": 105,
+  "labels": [
+   "def:zero-dimensional-space"
+  ],
+  "sha256": "8a01dc606c75744119bdef4d34b928e6bdf6181242e6094c718758cadc639b24",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZeroDimensionalSpace.of_hasBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "prop:zero-dimensional-spaces"
+  ],
+  "sha256": "ff14be8e2267c753063f7a0d030345728a80586539f08dec343111f04a3260a9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZeroDimensionalSpace.of_isTopologicalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:zero-dimensional-spaces"
+  ],
+  "sha256": "c35a8628ec4c46ed9a7e4cde6569100dbe1ff91ed000e272a95f49439a35b31f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "accPt_iff_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/ClusterPt.lean",
@@ -49388,6 +50220,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "completelyRegularSpace_iff_isInducing_stoneCechUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "lemma",
+  "line": 191,
+  "labels": [
+   "thm:stone-cech-embedding"
+  ],
+  "sha256": "47c9ebd2d60b9d7f3d4db122cf85b73d6b4f3bcb2695bd668846ea49b6f2f81d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "completelyRegularSpace_induced",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
@@ -50064,6 +50909,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "continuous_stoneCechExtend",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 385,
+  "labels": [
+   "thm:stone-cech-universal"
+  ],
+  "sha256": "30cdfd08b6ee85e5f0a0608f074a62353409a158b0485f34ccbce0fe3192e363",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuous_stoneCechUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 344,
+  "labels": [
+   "thm:stone-cech-universal"
+  ],
+  "sha256": "d6ddba009afc158839d08e16ee224b4652e87cf96de241056f7a2bf2b75c5aa4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "continuous_subtypeVal",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -50116,6 +50987,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "continuous_ultrafilter_extend",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "thm:ultrafilter-extension"
+  ],
+  "sha256": "c0d4c7751183d0ceb98218c19ed6597164393d054651c69b9901216099823e45",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "countableInterFilter_residual",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -50164,6 +51048,32 @@
    "prop:countably-generated"
   ],
   "sha256": "ee31932223dcbfee42b3bafcf0280dbfa914c19de8051e44a4cfbdc67cebb66a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "denseRange_pure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 137,
+  "labels": [
+   "prop:ultrafilter-space"
+  ],
+  "sha256": "72ec67e91b26bf5994d00bd2dde9f706fbcee7162b8526d1cd8bbaa7bd3f2e4e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "denseRange_stoneCechUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "thm:stone-cech-universal"
+  ],
+  "sha256": "06764bab41ebe8c7bada4b6c1c6b313156d5f124d52bbf5b37f41cbba23c8225",
   "group": 2,
   "review": "Mathlib"
  },
@@ -50572,6 +51482,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "eq_if_stoneCechUnit_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "lemma",
+  "line": 388,
+  "labels": [
+   "thm:stone-cech-universal"
+  ],
+  "sha256": "ad19987363053d97cacbb88fd7fa14cdff6107c3eca467a32d4ffc1b6f5e685b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "eq_of_tendsto_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -50676,6 +51599,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_clopen_of_closed_subset_open",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "thm:clopen-partitions"
+  ],
+  "sha256": "434d80bf76b022eb4abd9109a54dbacb499543b2f12e83be3ac91ded53bd3639",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_clopen_partition_of_clopen_cover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:clopen-partitions"
+  ],
+  "sha256": "2ac57611f6de46b277c07d47f4251c0a7598b0d578fdfeeaa4e878054662decf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_closed_nhds_one_inv_eq_mul_subset",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
@@ -50737,6 +51686,19 @@
    "prop:compact-neighbourhoods"
   ],
   "sha256": "050b05cc300e7ab57c3e91c5ab3f633ea46a65563302acff9dce9e098fdd2c54",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_compact_surjective_zorn_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "lem:irreducible-restriction"
+  ],
+  "sha256": "ae807a566f5ff14806c206c422ea9e12fc2c53223811e4ed6e2ee0babacd8884",
   "group": 2,
   "review": "Mathlib"
  },
@@ -50894,6 +51856,19 @@
    "thm:shrinking-lemma"
   ],
   "sha256": "6d52ac22a62f14c309c1530e24ecfe31340e9023c802424051712c12ffd6c5f2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_isClopen_mem_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:zero-dimensional-spaces"
+  ],
+  "sha256": "4a150eb6ef14a5e9e15a21ae87f012a337c379a20268a5af9188c04049b3b6cd",
   "group": 2,
   "review": "Mathlib"
  },
@@ -51128,6 +52103,19 @@
    "thm:extension-by-continuity"
   ],
   "sha256": "9120a13755a63e315abae83f6c936c64125204fd32d1931802020a3ead01de93",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "extremallyDisconnected_of_homeo",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "prop:extremally-disconnected-spaces"
+  ],
+  "sha256": "377dfac56b0c8ee9fbebeb9a3a922ecc1470a91197f84d055f51bf3bb1657833",
   "group": 2,
   "review": "Mathlib"
  },
@@ -51510,6 +52498,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "image_subset_closure_compl_image_compl_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+  "kind": "lemma",
+  "line": 182,
+  "labels": [
+   "lem:irreducible-open-image"
+  ],
+  "sha256": "199b1d5675be341c02f27f9d28453553e3b41d4e27f8ed052f15d1a6ce02f795",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "induced_compose",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -51519,6 +52520,19 @@
    "prop:initial-topologies"
   ],
   "sha256": "55238d0cc8ea329501d66a6b51e00da19d57d648ee500e1a27f2a33fef9f3a95",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "induced_topology_pure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:ultrafilter-space"
+  ],
+  "sha256": "df9cdb2ce5c82a09726ec988f13c2866580e0e878cf58a08b81fa5f5b0a2a9cb",
   "group": 2,
   "review": "Mathlib"
  },
@@ -51584,6 +52598,19 @@
    "thm:frame-heyting"
   ],
   "sha256": "3881cf1b1a78e4e6d2f9ee1b50fc38b1e57da1b119ded95fe97c0bc56e5769b7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "injective_stoneCechUnit_of_t35Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "lemma",
+  "line": 284,
+  "labels": [
+   "thm:stone-cech-embedding"
+  ],
+  "sha256": "fc4f5c9c58e0f1953acba6e4993a8530a57a5f669dfd61add5d5af1d84682620",
   "group": 2,
   "review": "Mathlib"
  },
@@ -51690,6 +52717,19 @@
    "prop:specialisation-maps"
   ],
   "sha256": "f1a1f4dc4e99e7c199eec4a065fa2f2ee489850ce24806ec6185a2c2d00e665a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "instExtremallyDisconnected",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
+  "kind": "instance",
+  "line": 294,
+  "labels": [
+   "prop:extremally-disconnected-spaces"
+  ],
+  "sha256": "037bfb1162c9c14b63e2d2a997bea6c8e331ed8e5e2ce617443315ad75b58173",
   "group": 2,
   "review": "Mathlib"
  },
@@ -52624,6 +53664,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isDenseEmbedding_pure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:ultrafilter-space"
+  ],
+  "sha256": "052b6ecec0fa96e8b237be4115e88334ac79a14ae60b4eace6c3d42689a89435",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isDenseEmbedding_stoneCechUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "lemma",
+  "line": 296,
+  "labels": [
+   "thm:stone-cech-embedding"
+  ],
+  "sha256": "efd55d676000b54cb76c31c4fb672be444abeeed8a0c8ed5132c2a39ad8a464e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isDenseInducing_pure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "prop:ultrafilter-space"
+  ],
+  "sha256": "57b1e3c765a60c0a19c6fda30fc88a0facae06eec6f8ba378a211c04f8827f8c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isDenseInducing_stoneCechUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "lemma",
+  "line": 186,
+  "labels": [
+   "thm:stone-cech-embedding"
+  ],
+  "sha256": "41d1c4ac024fd82f73013037772a1eeff9529227868334d9b7bda6ee1cbe0bb6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isEmbedding_graph",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions/SumProd.lean",
@@ -52659,6 +53751,19 @@
    "prop:product-sections"
   ],
   "sha256": "a14240a3986caef98e19c3c58f0fd1c78130a2efb95e42e46914a388904cc005",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isEmbedding_stoneCechUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "lemma",
+  "line": 291,
+  "labels": [
+   "thm:stone-cech-embedding"
+  ],
+  "sha256": "2a9561e6d8dbb9087a11a6ef5f7ed87959970d51f0b76d2a7409b858a599a53f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -52750,6 +53855,19 @@
    "prop:quotient-map-composition"
   ],
   "sha256": "9818f085b4a8ba45cade9784358db094ed6f3fa2b21e474fbc39f7fd55991c0c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isInducing_stoneCechUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "lemma",
+  "line": 169,
+  "labels": [
+   "thm:stone-cech-embedding"
+  ],
+  "sha256": "5b569051672b518e63190adf8b68c049588e13ebaff357875b38e93854639f0e",
   "group": 2,
   "review": "Mathlib"
  },
@@ -53011,6 +54129,19 @@
    "prop:nowhere-dense"
   ],
   "sha256": "4081cf6913239314b1fd6abf129d39432300eeaaa92b706771bdb68c41b233df",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isOpenEmbedding_stereographic_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+  "kind": "lemma",
+  "line": 306,
+  "labels": [
+   "thm:one-point-sphere"
+  ],
+  "sha256": "3cb9fa0b22e73d9ae8e322a8428e39edc8caa3760e5f624fe28af908865a5a5b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -53394,6 +54525,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isProperMap_iff_isClosedMap_ultrafilter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Maps/Proper/UniversallyClosed.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:proper-map-ultrafilter-space"
+  ],
+  "sha256": "bbece8644c94651e8dcc0fef7cffa3bad9c9e15a01abbdcacdcf08645741529b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isProperMap_iff_isCompact_preimage",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Proper/CompactlyGenerated.lean",
@@ -53692,6 +54836,19 @@
    "prop:stationary-basics"
   ],
   "sha256": "f762f836bd63b86965a0bf954568087e2e7581d4a57da4b1b4e52fb816343790",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isTopologicalBasis_isClopen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:zero-dimensional-spaces"
+  ],
+  "sha256": "8accaecac36536acf90dd485e07721890a45706cface1e24f029278742f2a490",
   "group": 2,
   "review": "Mathlib"
  },
@@ -54479,6 +55636,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "nhds_basis_isClopen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:zero-dimensional-spaces"
+  ],
+  "sha256": "4eb969e9da7e9c82b7077a9fae9d8f839b57d422aeace5d7d6912b6f721bc3e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "nhds_basis_opens",
   "source": "mathlib",
   "file": "Mathlib/Topology/Neighborhoods.lean",
@@ -54896,6 +56066,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "onePointEquivSphereOfFinrankEq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Sphere.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "thm:one-point-sphere"
+  ],
+  "sha256": "b7b9947089526e7566962b37e412196acfd2215da0323bc7e5b7d5bd8729f8a9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "onePointHyperplaneHomeoUnitSphere",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/OnePoint/Sphere.lean",
+  "kind": "def",
+  "line": 26,
+  "labels": [
+   "thm:one-point-sphere"
+  ],
+  "sha256": "df592479f939ba97c971bbd0172ad436aa1a226e028919257b46776d891a2362",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "paracompact_of_compact",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Paracompact.lean",
@@ -54996,6 +56192,19 @@
    "prop:cantor-set-basic"
   ],
   "sha256": "208070160f31d0a27758ab510560ce765213b2161a354cdba11b57b1c166f543",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "preStoneCechUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "def",
+  "line": 245,
+  "labels": [
+   "def:stone-cech-compactification"
+  ],
+  "sha256": "e77230099abe2fdbb072ade4cfd38b9abd2d79d3df5aaa2c5a9f893d337ffb0c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -55126,6 +56335,19 @@
    "def:hausdorff-space"
   ],
   "sha256": "dab2db4b268efee737e97e31dc0a28b55a116b61c0e796fa1932ab5f42d4a5f0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "range_stereographic_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "thm:one-point-sphere"
+  ],
+  "sha256": "3d6fa3d13cd2b7aefbff02babaf6a252bf095e64ee310315cc2febdb95ea5d6f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -55771,6 +56993,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "stereoInvFun",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+  "kind": "def",
+  "line": 176,
+  "labels": [
+   "thm:one-point-sphere"
+  ],
+  "sha256": "dadcfe9eecd2ab542c45d2ecc6e28f291b8460cd78b088ec39e93578ed32d856",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stereographic",
+  "source": "mathlib",
+  "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
+  "kind": "def",
+  "line": 248,
+  "labels": [
+   "thm:one-point-sphere"
+  ],
+  "sha256": "91022aefb6f0883704754cd889f73fbc7ffecb61072548603fc362d7c2b5f12e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stoneCechExtend",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "def",
+  "line": 371,
+  "labels": [
+   "thm:stone-cech-universal"
+  ],
+  "sha256": "71634f2c9c3000dab841f3dc89739cd6ca2d94fb604f54ea2c8d8415a49a3480",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stoneCechExtend_extends",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "lemma",
+  "line": 376,
+  "labels": [
+   "thm:stone-cech-universal"
+  ],
+  "sha256": "4d7cd200fa9e9fdb9514107e198baccf6bcef3bbc494fde1adac4b0f04dca5e1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stoneCechUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "def",
+  "line": 341,
+  "labels": [
+   "def:stone-cech-compactification"
+  ],
+  "sha256": "91ce588bb4216270535f3b9057cda8e06e0bdb5e7305cb0096044616e9c2bfd0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stoneCech_hom_ext",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 360,
+  "labels": [
+   "thm:stone-cech-universal"
+  ],
+  "sha256": "d9ab504efff7dbb3791faf13247da99a4312765c87078be66e11e34cca1a5fcb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "subset_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Closure.lean",
@@ -56097,6 +57397,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "t35Space_iff_isEmbedding_stoneCechUnit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "lemma",
+  "line": 301,
+  "labels": [
+   "thm:stone-cech-embedding"
+  ],
+  "sha256": "62d9a9a11397dd7792ac80a332117fb290a3bdbe18075661fcf3a2ddf0322283",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "t5Space_iff_forall_t4Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -56266,6 +57579,136 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ultrafilterBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:ultrafilter-space"
+  ],
+  "sha256": "9167afe3edb7350333b472da36caf41c573ba327bb760abfd5a8779bc8719c2b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ultrafilterBasis_is_basis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "def:ultrafilter-space"
+  ],
+  "sha256": "e619f8f3372ef41f513ac4d0dbbf419cb49eaa542143402de09b802123f5b740",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ultrafilter_comap_pure_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 123,
+  "labels": [
+   "prop:ultrafilter-space"
+  ],
+  "sha256": "fbeccf2e093342e6c1246f914adfb9521fa2b4160fbddeb2abd0a7b3e7d1645a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ultrafilter_compact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "instance",
+  "line": 95,
+  "labels": [
+   "thm:ultrafilter-space-compact"
+  ],
+  "sha256": "7460ebc1c4f1f35f73b6e7f776c5b4b67072e88422f6af58ea4656666d1754b1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ultrafilter_converges_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:ultrafilter-space-compact"
+  ],
+  "sha256": "48f06902d1ec078ea7926ba083604b6b011f7d35ef8707d589fd63b8f375e731",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ultrafilter_extend_eq_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:ultrafilter-extension"
+  ],
+  "sha256": "c9715767d0718c488f56596d15af578f23226c0dc14311126e707b64cc94a5f7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ultrafilter_extend_extends",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "lemma",
+  "line": 180,
+  "labels": [
+   "thm:ultrafilter-extension"
+  ],
+  "sha256": "35160b12b2a7f0b7cf16ac76551e46a8b04ebd523b00ad490a493c1b2cebc6af",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ultrafilter_extend_pure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "lemma",
+  "line": 186,
+  "labels": [
+   "thm:ultrafilter-extension"
+  ],
+  "sha256": "98772893538d4cebedd4e54145695e212786f4d9752e46127a67a49ce1699f80",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ultrafilter_isClosed_basic",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:ultrafilter-space"
+  ],
+  "sha256": "0f15f85d93947271e80215889d8ed3a45cdd1f714337826c10e9de9e755cf777",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ultrafilter_isOpen_basic",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactification/StoneCech.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:ultrafilter-space"
+  ],
+  "sha256": "718ac3455e9d3528a48f1c4f0289b119b36cbdcb70f2e82ee5842fb00e3bab70",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "uniformContinuous_inv",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
@@ -56366,6 +57809,32 @@
    "prop:accessible-points"
   ],
   "sha256": "fcef462b8e7687b024bfb0bfe09f926c4c2a7286b1cac28ce5556d5bfdb3e95a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "zeroDimensionalSpace_iff_isTopologicalBasis_isClopen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+  "kind": "lemma",
+  "line": 114,
+  "labels": [
+   "def:zero-dimensional-space"
+  ],
+  "sha256": "9aebac6dddc91a390f9a7ccc2febbcb1d98774a622677513396790929bf664c4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "zeroDimensionalSpace_iff_nhds_hasBasis_isClopen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "def:zero-dimensional-space"
+  ],
+  "sha256": "e3f515bb66d06612aba24bb5021a8642ee0f0768802d016c75dc1f5fa0bd071b",
   "group": 2,
   "review": "Mathlib"
  },

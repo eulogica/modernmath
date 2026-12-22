@@ -125,7 +125,8 @@ characterisations of monadic functors in (Section 4.4 of {cite}`Borceux1994Vol2`
    monadic (Corollary 5.5.6 of {cite}`Riehl2016`; Proposition 4.6.6 of {cite}`Borceux1994Vol2`); Riehl gives a proof due to
    Paré. The induced monad sends a set to the underlying set of the
    Stone–Čech compactification of the discrete space on it, which is the
-   set of ultrafilters on the set (Example 5.1.4 of {cite}`Riehl2016`).
+   set of ultrafilters on the set (Example 5.1.4 of {cite}`Riehl2016`); see also
+   {prf:ref}`prop-stone-cech-discrete`.
 1. The forgetful functor from topological spaces to sets has a left
    adjoint but is not monadic: a monadic functor reflects isomorphisms, and a
    continuous bijection need not be a homeomorphism

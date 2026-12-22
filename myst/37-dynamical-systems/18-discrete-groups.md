@@ -22,7 +22,8 @@ on it.
 
 If $G$ is discrete, every bounded function on $G$ is right uniformly
 continuous, so $\mathrm{RUC}_b(G)=\ell^\infty(G)$, and $S(G)$ is the
-Stone–Čech compactification $\beta G$.
+Stone–Čech compactification $\beta G$
+({prf:ref}`def-stone-cech-compactification`).
 :::
 
 For groups, Balcar and Franek credit the next result to Ellis
@@ -32,11 +33,12 @@ For groups, Balcar and Franek credit the next result to Ellis
 :label: prop-extremely-disconnected
 
 If $G$ is discrete, then $M(G)$ is extremely disconnected: the closure of
-every open subset is open.
+every open subset is open ({prf:ref}`def-extremally-disconnected`).
 :::
 
 :::{prf:proof}
-The space $\beta G$ is extremely disconnected, and by
+The space $\beta G$ is extremely disconnected
+({prf:ref}`cor-stone-cech-extremally-disconnected`), and by
 {prf:ref}`prop-minimal-ideals` there is a retraction
 $r\colon\beta G\to M$ onto a minimal subflow $M\cong M(G)$. Let $U\subseteq M$
 be open and $V=r^{-1}(U)$, so that $U\subseteq V$ and $r(V)=U$. Then
