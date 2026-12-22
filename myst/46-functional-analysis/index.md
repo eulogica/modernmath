@@ -20,6 +20,12 @@ structures* treats [the Hahn–Banach theorem in its analytic and geometric
 forms](#sec-hahn-banach),
 [the uniform boundedness principle, the open mapping and closed graph theorems,
 and complemented subspaces](#sec-baire-principles),
+[seminorms and locally convex spaces](#sec-locally-convex-spaces),
+[bounded sets in topological vector spaces](#sec-bounded-sets),
+[the duality of locally convex spaces, with the separation theorems, polars and the
+bipolar theorem](#sec-dual-pairs),
+[barrelled spaces, the Banach–Steinhaus theorem and the topologies on spaces of
+operators](#sec-barrelled-spaces),
 [the Krein–Milman theorem](#sec-extreme-points),
 [Choquet's theory of integral representations and simplices](#sec-choquet-theory),
 [the boundary measures of function spaces without constants](#sec-boundary-measures), and
@@ -171,7 +177,9 @@ commutative C\*-algebras.
 
 **Conventions.** In the entries on Banach spaces, from
 [](#sec-hahn-banach) to [](#sec-hilbert-spaces), the scalar field
-$\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$. Brezis works over $\mathbb{R}$
+$\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$. In the entries on locally convex spaces, from
+[](#sec-locally-convex-spaces) to [](#sec-barrelled-spaces), a topological vector
+space need not be Hausdorff. Brezis works over $\mathbb{R}$
 and explains the changes needed for complex scalars in a separate section
 (Section 11.4 of {cite}`Brezis2011`); Albiac and Kalton assume that all Banach
 spaces are real unless stated otherwise, and note that almost all their

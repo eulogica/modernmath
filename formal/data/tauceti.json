@@ -3,6 +3,22 @@
  "commit": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
  "note": "Where the declarations linked in formal/links/ are in the source of Tau Ceti at this commit, for the links to them; ModernMath copies none of their code.",
  "declarations": {
+  "AbsConvex.bipolar_eq_closure": {
+   "file": "TauCeti/Analysis/LocallyConvex/Bipolar.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.Bipolar",
+   "line": 85,
+   "end": 92,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "AbsConvex.exists_mem_polar_norm_apply_gt_one": {
+   "file": "TauCeti/Analysis/LocallyConvex/Bipolar.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.Bipolar",
+   "line": 61,
+   "end": 81,
+   "start": 58,
+   "kind": "theorem"
+  },
   "BaireMeasurableSet.eventually_eventually_left_iff_mem_residual": {
    "file": "TauCeti/Topology/Baire/KuratowskiUlam.lean",
    "module": "TauCeti.Topology.Baire.KuratowskiUlam",
@@ -195,6 +211,22 @@
    "start": 223,
    "kind": "theorem"
   },
+  "MontelSpace.of_isClosedEmbedding": {
+   "file": "TauCeti/Analysis/LocallyConvex/Montel.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.Montel",
+   "line": 42,
+   "end": 47,
+   "start": 41,
+   "kind": "theorem"
+  },
+  "MontelSpace.pi": {
+   "file": "TauCeti/Analysis/LocallyConvex/Montel.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.Montel",
+   "line": 50,
+   "end": 59,
+   "start": 49,
+   "kind": "instance"
+  },
   "Path.index_eq": {
    "file": "TauCeti/Analysis/Fredholm/ContinuousFamily.lean",
    "module": "TauCeti.Analysis.Fredholm.ContinuousFamily",
@@ -202,6 +234,14 @@
    "end": 97,
    "start": 92,
    "kind": "theorem"
+  },
+  "SeminormFamily.frechetSeminorm": {
+   "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.SeminormMetric",
+   "line": 62,
+   "end": 76,
+   "start": 59,
+   "kind": "def"
   },
   "Set.Countable.exists_polishSpace_forall_isClopen": {
    "file": "TauCeti/MeasureTheory/Constructions/Polish/BooleanSubalgebra.lean",
@@ -403,6 +443,14 @@
    "start": 143,
    "kind": "theorem"
   },
+  "StrongDual.bipolar_eq_closedAbsConvexHull": {
+   "file": "TauCeti/Analysis/LocallyConvex/Bipolar.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.Bipolar",
+   "line": 101,
+   "end": 110,
+   "start": 99,
+   "kind": "theorem"
+  },
   "TauCeti.CalkinAlgebra.isUnit_mk_iff": {
    "file": "TauCeti/Analysis/Fredholm/Calkin.lean",
    "module": "TauCeti.Analysis.Fredholm.Calkin",
@@ -579,6 +627,22 @@
    "start": 84,
    "kind": "def"
   },
+  "TauCeti.exists_tendsto_sum_smul_of_tendsto_weak": {
+   "file": "TauCeti/Analysis/LocallyConvex/Mazur.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.Mazur",
+   "line": 97,
+   "end": 105,
+   "start": 93,
+   "kind": "theorem"
+  },
+  "TauCeti.instSeparatingDualOfLocallyConvexSpace": {
+   "file": "TauCeti/Analysis/LocallyConvex/Separation.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.Separation",
+   "line": 63,
+   "end": 67,
+   "start": 61,
+   "kind": "instance"
+  },
   "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one": {
    "file": "TauCeti/Analysis/Fredholm/CompactPerturbation.lean",
    "module": "TauCeti.Analysis.Fredholm.CompactPerturbation",
@@ -650,6 +714,30 @@
    "end": 77,
    "start": 73,
    "kind": "def"
+  },
+  "WithSeminorms.hasBasis_frechetSeminorm_lt": {
+   "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.SeminormMetric",
+   "line": 146,
+   "end": 162,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "WithSeminorms.toNormedAddCommGroup": {
+   "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.SeminormMetric",
+   "line": 220,
+   "end": 224,
+   "start": 217,
+   "kind": "abbrev"
+  },
+  "WithSeminorms.uniformity_eq_frechetSeminorm": {
+   "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.SeminormMetric",
+   "line": 179,
+   "end": 188,
+   "start": 176,
+   "kind": "theorem"
   }
  }
 }
