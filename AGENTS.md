@@ -228,11 +228,11 @@ workflow runs `msc/tools/pages.py`, which writes a page for every class at
 cross-reference graph at /msc/. The root's page is the home page, which lists the
 areas (`% areas-of-modernmath` in `myst/index.md`), and an entry's page is the entry
 itself: the build writes its place in the tree on both sites, so do not write it in
-the sources. Every entry opens for a reader who comes from a search: the path in
-the tree is a compact breadcrumb (the build writes it on the LaTeX site; the theme of
-the MyST site has its own), and right under the title (on the LaTeX site, under the
-breadcrumb) the build puts a folded dropdown, "MSC2020 codes and dependency graph". It is
-the same on every entry and in both versions, and holds, in this order:
+the sources. Every entry opens for a reader who comes from a search: above the title, the
+path in the tree is a compact breadcrumb (the build writes it on the LaTeX site; the theme
+of the MyST site has its own), and right under the title the build puts a folded dropdown,
+"MSC2020 codes and dependency graph". It is the same on every entry and in both versions,
+and holds, in this order:
 
 * the entry's MSC2020 codes, one to a line: the primary code first, then the secondary
   codes in the order of its line in `msc/entries.tsv`. Each is the code and the title
@@ -252,10 +252,24 @@ nowhere else. `entry_info_markdown` and `entry_info_html` in `msc/tools/pages.py
 it: on the MyST site a `{dropdown}` with an `{iframe}`, which `myst/tools/site_map.py`
 puts under the `# title` (a backslash at the end of a line breaks it), and on the LaTeX
 site a `<details class="mm-entry-info">` with `<br>` between the codes, which
-`place_entry` in `latex/tools/postprocess.py` puts under the breadcrumb. `EntryInfoTest`
+`place_entry` in `latex/tools/postprocess.py` puts under the title. `EntryInfoTest`
 in `latex/tools/tests/test_search_signals.py` checks both. Write none of it in the
 sources: to change the codes of an entry, change its line in `msc/entries.tsv`; to change
 the dropdown, change `pages.py` and the test, for both versions at once.
+
+**The menu** is the same tree in both versions, in four levels: the areas (each opens its
+introduction), their sub-areas (`46Bxx Normed linear spaces ...`), under each of them every
+subject of MSC2020 in it (`46B20 Geometry and structure of normed linear spaces`), and under
+each subject the entries whose primary code it is, by the titles of their pages; a subject
+that holds no entry links to its page at `/msc/<code>/`. `menu()` in `msc/tools/pages.py`
+builds it from `part.tex` and `msc/entries.tsv`; `myst/tools/site_map.py` writes it into the
+table of contents of `myst.yml`, and `latex/tools/menu.py` into the navigation of the LaTeX
+site and into the table of contents of the PDF, which lists only the subjects that hold
+entries. There are thousands of tag pages, so no page of the LaTeX site carries the whole
+menu: each has the areas and the branch of its own entry, and `js/menu.js` (from
+`latex/tools/menu.js`) completes it. `test_menu.py` and `test_latex_menu.py` in
+`latex/tools/tests` check that the versions agree. To change the menu, change `menu()`, for
+both versions at once.
 
 The opening, everything before the first statement, is written in both sources. The best
 ones have a brief definition, one concrete example, the list "This entry contains" with a
@@ -264,10 +278,13 @@ subsection instead of its statements), and the context of the entry. Keep that l
 step with the statements.
 Where an entry is formalised, the note that says where (the files of Mathlib or another
 library, their authors, what is not formalised) is not in the opening: it ends the entry,
-in both sources, after a line `% formalisation-note`. On the MyST site
-`myst/tools/source_links.py` puts it, folded, in the dropdown at the foot of the page,
-with the source links, the date and the licence, and the references open and close with it; in the LaTeX version it is the last
-paragraph of the entry.
+in both sources, after a line `% formalisation-note`. On both sites the build puts it, folded,
+in the dropdown at the foot of the page ("Formalisation, source, licence and references"),
+with the source links, the date, the copies for programs and the licence, and the references
+of the page open and close with it: `myst/tools/source_links.py` on the MyST site, where the
+theme writes the references, and `page_foot()` in `latex/tools/postprocess.py` on the LaTeX
+site, which lists the works that the page cites. The two write the same rows in the same
+words: change both at once. In the PDF the note is the last paragraph of the entry.
 See `msc/README.md`, which also
 gives the licence of MSC2020 (CC BY-NC-SA 4.0).
 
@@ -458,7 +475,9 @@ way upstream").
   and ModernMath's own Lean code, its certificate, and the links to its tag, proof tree,
   dependency graph and atlas. The folded part stays in the HTML, so that programs read
   it, but readers see it only when they open it. On the LaTeX site `postprocess.py`
-  adds the same block. Its style is in `myst/encyclopaedia.css`.
+  adds the same block, with the same flag above the fold. Its style is in
+  `myst/encyclopaedia.css` and, with that of the other dropdowns of the LaTeX site
+  (`mm-fold`), in `CSS` in `postprocess.py`.
 * Every proof is shown folded under its statement, on both sites and on every
   page (click "Proof" to open it; the LaTeX site also has a button that opens all
   the proofs of a page). The PDF shows the proofs where the sources put them.
