@@ -360,6 +360,30 @@
 % compared on 21 December with Crossref, zbMATH Open and the publishers'
 % pages, except where an annotation says otherwise. The other 17 works of the
 % audit's list are not added, because the connector reads their full text.
+%
+% Checked again on 22 December 2026, at 14:35 (Lisbon), all the 48 works
+% listed, by title, by author and by file name: 41 are left, 33 missing, 4
+% unreadable and 4 incomplete. Removed because the connector now reads their
+% full text, with every page, and each file was opened to compare its title
+% and pages with the entry: Enderton1977 (GVCGGW3N, PDF PZ4DNGIF, 294 pages),
+% Hermes1969 (VWSCSKUD, PDF 8U475R2V, 270 pages, the second edition), Kaye1991
+% (DMXGVWN4, PDF KIASYV7D, 303 pages), BarHillelPerlesShamir1961 (KMZLA58W,
+% PDF XW5D63D8, 30 pages), Malcev1936 (3KIQKLLE, PDF AWYTRHXY, 14 pages),
+% carlen2010 (in the whole volume, KUQ3BZWW, PDF HVLG7EME, 216 pages; the
+% chapter starts on page 84 of the PDF) and kallenberg2017 (PDF L6Z587TL, 702
+% pages, which is on the wrong record, VF34X4UN, that of Gruenbaum and
+% Shephard).
+%
+% They would source: Enderton, the ordinals and cardinals of entries 52 to 55;
+% Hermes, def:ackermann-function and thm:ackermann-domination (entry 45);
+% Kaye, thm:goedel-beta (entry 45); Bar-Hillel, Perles and Shamir, lem:pumping
+% (entry 44); Mal'tsev, thm:compactness-first-order (entry 37). These
+% attributions are still to be checked in the texts.
+%
+% Now with a file that the connector cannot read: Cantor1892, vonNeumann1923,
+% FrayneMorelScott1962 (scans) and Janich1984 (a DjVu file). Huntington1905
+% goes from missing to incomplete. The entries keep their place in this file;
+% the keyword gives the status.
 
 % ----------------------------------------------------------------- missing
 
@@ -509,38 +533,6 @@
                 without a file.},
 }
 
-@book{Enderton1977,
-  author     = {Enderton, Herbert B.},
-  title      = {Elements of Set Theory},
-  publisher  = {Academic Press},
-  location   = {New York},
-  date       = {1977},
-  keywords   = {missing, mathematical-logic},
-  annotation = {Zotero, checked on 17 December 2026: 2BBDS4F9, MSQ2YQT6 and
-                DU7ZFHKC, all without a file. A textbook of ordinals and
-                cardinals, for entries 52 to 55. Data checked on zbMATH (Zbl
-                0383.03034).
-                Checked on 22 December 2026: MSQ2YQT6 and TKSSLSWV, both
-                without a file.},
-}
-
-@book{Hermes1969,
-  author     = {Hermes, Hans},
-  title      = {Enumerability, Decidability, Computability},
-  subtitle   = {An introduction to the theory of recursive functions},
-  edition    = {2},
-  publisher  = {Springer},
-  location   = {Berlin},
-  date       = {1969},
-  keywords   = {missing, mathematical-logic},
-  annotation = {No record in Zotero on 17 December 2026. According to Soare,
-                the source of the equations of the Ackermann function and of a
-                bound by it (def:ackermann-function and
-                thm:ackermann-domination in entry 45). Data checked on zbMATH
-                (Zbl 0179.01801).
-                Checked on 22 December 2026: K9KM5NFX, without a file.},
-}
-
 @book{Hessenberg1906,
   author     = {Hessenberg, Gerhard},
   title      = {{G}rundbegriffe der {M}engenlehre},
@@ -574,22 +566,6 @@
                 layer, 537 pages) are another book: the second edition, of
                 2001, by Hopcroft, Motwani and Ullman. The edition of 1979 is
                 still missing.},
-}
-
-@book{Kaye1991,
-  author     = {Kaye, Richard},
-  title      = {Models of {P}eano Arithmetic},
-  series     = {Oxford Logic Guides},
-  number     = {15},
-  publisher  = {Clarendon Press},
-  location   = {Oxford},
-  date       = {1991},
-  keywords   = {missing, mathematical-logic},
-  annotation = {No record of this book in Zotero on 17 December 2026. Named by
-                Mathlib as its reference for the beta function of G{\"{o}}del
-                (thm:goedel-beta in entry 45). Data checked on zbMATH (Zbl
-                0744.03037).
-                Checked on 22 December 2026: 5DK249YZ, without a file.},
 }
 
 @book{Luxemburg1973,
@@ -695,21 +671,6 @@
                 Checked on 22 December 2026: 72SX9ZCS, without a file.},
 }
 
-@article{BarHillelPerlesShamir1961,
-  author       = {Bar-Hillel, Y. and Perles, M. and Shamir, E.},
-  title        = {On formal properties of simple phrase structure grammars},
-  journaltitle = {Zeitschrift f{\"{u}}r Phonetik, Sprachwissenschaft und
-                  Kommunikationsforschung},
-  volume       = {14},
-  pages        = {143--172},
-  date         = {1961},
-  keywords     = {missing, mathematical-logic},
-  annotation   = {No record in Zotero on 17 December 2026. According to Downey,
-                  the source of the pumping lemma (lem:pumping in entry 44).
-                  Data checked on zbMATH (Zbl 0106.34501).
-                  Checked on 22 December 2026: JPLFV5MX, without a file.},
-}
-
 @article{Bloch1953,
   author       = {Bloch, G{\'{e}}rard},
   title        = {Sur les ensembles stationnaires de nombres ordinaux et les
@@ -733,12 +694,16 @@
   volume       = {1},
   pages        = {75--78},
   date         = {1892},
-  keywords     = {missing, mathematical-logic},
+  keywords     = {unreadable, mathematical-logic},
   annotation   = {No record in Zotero on 17 December 2026. Probably the
                   original source of the inequality between a cardinal and the
                   cardinal of its power set (thm:cantor-cardinality in entry
                   53). Data checked on zbMATH (Zbl 24.0066.02).
-                  Checked on 22 December 2026: MAFCIP5R, without a file.},
+                  Checked on 22 December 2026: MAFCIP5R, without a file.
+                  Checked again on 22 December 2026, at 14:35 (Lisbon):
+                  6FL4GNSN has the PDF 2ZZ5DEBC, a scan of the whole of volume
+                  1 (301 pages) in which only the cover sheet has text; the
+                  paper is on its pages 84 to 87.},
 }
 
 @inproceedings{Carneiro2019,
@@ -801,12 +766,16 @@
   pages        = {195--228},
   date         = {1962},
   doi          = {10.4064/fm-51-3-195-228},
-  keywords     = {missing, mathematical-logic},
+  keywords     = {unreadable, mathematical-logic},
   annotation   = {No record in Zotero on 17 December 2026. Early systematic
                   work on reduced products and ultraproducts (def:ultraproduct
                   in entry 37). A correction is in volume 53 (1963), page 117.
                   Data checked on zbMATH (Zbl 0108.00501) and Crossref.
-                  Checked on 22 December 2026: XZVA66WW, without a file.},
+                  Checked on 22 December 2026: XZVA66WW, without a file.
+                  Checked again on 22 December 2026, at 14:35 (Lisbon):
+                  QI5UF8XR has the complete paper as the PDF 47G2WTP7 (18
+                  pages, most with two pages of the journal), a scan without a
+                  text layer.},
 }
 
 @inproceedings{HanVanDoorn2019,
@@ -837,14 +806,18 @@
   volume       = {6},
   pages        = {151--184},
   date         = {1905},
-  keywords     = {missing, mathematical-logic},
+  keywords     = {incomplete, mathematical-logic},
   annotation   = {No record in Zotero on 17 December 2026. To check the
                   attribution of the method of back and forth to Huntington
                   (rem:categoricity-history in entry 41). Hodges cites a work
                   of 1904, which could not be identified; this one is the
                   nearest on zbMATH. The second part is in volume 7 (1905),
                   pages 15 to 43. Data checked on zbMATH (Zbl 36.0098.04).
-                  Checked on 22 December 2026: 64PD78KP, without a file.},
+                  Checked on 22 December 2026: 64PD78KP, without a file.
+                  Checked again on 22 December 2026, at 14:35 (Lisbon):
+                  8SU5PATS has the PDF Z6P7KJR4, readable, but it is only the
+                  second part (volume 7, pp. 15--43); the first part, listed
+                  here, is missing.},
 }
 
 @incollection{Los1955,
@@ -862,22 +835,6 @@
                 theorem of {\L}o{\'{s}} on ultraproducts (thm:los in entry 37).
                 Data checked on zbMATH (Zbl 0068.24401).
                 Checked on 22 December 2026: J9BYTGBF, without a file.},
-}
-
-@article{Malcev1936,
-  author       = {Mal'tsev, A. I.},
-  title        = {Untersuchungen aus dem {G}ebiete der mathematischen {L}ogik},
-  journaltitle = {Recueil Math{\'{e}}matique (Matematicheskii Sbornik),
-                  Nouvelle S{\'{e}}rie},
-  volume       = {1},
-  pages        = {323--336},
-  date         = {1936},
-  keywords     = {missing, mathematical-logic},
-  annotation   = {No record in Zotero on 17 December 2026. According to Hodges,
-                  the original source of the compactness theorem for arbitrary
-                  theories (thm:compactness-first-order in entry 37). Data
-                  checked on zbMATH (Zbl 0014.38501).
-                  Checked on 22 December 2026: 4Q4NCK6Z, without a file.},
 }
 
 @article{Matiyasevich1970,
@@ -912,7 +869,11 @@
                   (Zbl 17.0044.02) and Crossref.
                   Checked on 22 December 2026: M5FBX38Y, with the PDF PYMTIFWF,
                   readable but incomplete: it has pp. 180--196 only, so pp.
-                  197--202 are missing.},
+                  197--202 are missing.
+                  Checked again on 22 December 2026, at 14:35 (Lisbon):
+                  L922XPF2 has the PDF ML2PRVDG, with pp. 180--196 only, as
+                  PYMTIFWF. JSTOR gives the rest as a separate item, in volume
+                  7, number 3.},
 }
 
 @inproceedings{Presburger1930,
@@ -1041,12 +1002,15 @@
   volume       = {1},
   pages        = {199--208},
   date         = {1923},
-  keywords     = {missing, mathematical-logic},
+  keywords     = {unreadable, mathematical-logic},
   annotation   = {No record in Zotero on 17 December 2026. The original source
                   of ordinals as the sets of the smaller ordinals (def:ordinal
                   in entry 52 and def:von-neumann-ordinal-set in entry 57).
                   Data checked on zbMATH (Zbl 49.0139.02).
-                  Checked on 22 December 2026: 37FJ5Z5D, without a file.},
+                  Checked on 22 December 2026: 37FJ5Z5D, without a file.
+                  Checked again on 22 December 2026, at 14:35 (Lisbon):
+                  HKSWER9E has the complete paper as the PDF QKLNGTZS (10
+                  pages), a scan without a text layer.},
 }
 
 % End of the missing works of mathematical logic.
@@ -1086,25 +1050,6 @@
 
 % Works cited by Mathlib's modules, from the audit of #245.
 
-@incollection{carlen2010,
-  author       = {Carlen, Eric A.},
-  title        = {Trace inequalities and quantum entropy: an introductory course},
-  booktitle    = {Entropy and the Quantum},
-  editor       = {Sims, Robert and Ueltschi, Daniel},
-  series       = {Contemporary Mathematics},
-  volume       = {529},
-  publisher    = {American Mathematical Society},
-  location     = {Providence, RI},
-  date         = {2010},
-  pages        = {73--140},
-  doi          = {10.1090/conm/529/10428},
-  keywords     = {missing, operator-theory},
-  annotation   = {Zbl 1218.81023. Cited by Mathlib in
-                  Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/IntegralRepresentation.lean
-                  and Rpow/Order.lean, for Lemma 2.8. Checked on 22 December
-                  2026: EA8KBV8E and KCHZRBTU, without a file.},
-}
-
 @online{clark_gon,
   author       = {Clark, Pete L.},
   title        = {Geometry of Numbers with Applications to Number Theory},
@@ -1141,7 +1086,11 @@
   keywords     = {missing, combinatorics},
   annotation   = {MR 857454 (not checked on MathSciNet), Zbl 0601.05001. Cited
                   by Mathlib in Combinatorics/Tiling/Tile.lean. Checked on 22
-                  December 2026: 3ZNU9NXP and IFW5ZITS, without a file.},
+                  December 2026: 3ZNU9NXP and IFW5ZITS, without a file.
+                  Checked again on 22 December 2026, at 14:35 (Lisbon):
+                  VF34X4UN has a PDF named after this book, L6Z587TL, but it
+                  is Kallenberg (2017), Random Measures. The book is still
+                  missing.},
 }
 
 @incollection{hyman1973,
@@ -1171,28 +1120,14 @@
   date         = {1984},
   pagetotal    = {ix+192},
   doi          = {10.1007/978-1-4612-1134-1},
-  keywords     = {missing, manifolds-and-cell-complexes},
+  keywords     = {unreadable, manifolds-and-cell-complexes},
   annotation   = {Zbl 0567.54001. Mathlib's record gives another series and
                   names the translator as an author. Cited by Mathlib in
                   Topology/CWComplex/Classical/Subcomplex.lean. Checked on 22
-                  December 2026: 8W8K85MB and HZPTQGK6, without a file.},
-}
-
-@book{kallenberg2017,
-  author       = {Kallenberg, Olav},
-  title        = {Random Measures, Theory and Applications},
-  series       = {Probability Theory and Stochastic Modelling},
-  volume       = {77},
-  publisher    = {Springer},
-  location     = {Cham},
-  date         = {2017},
-  pagetotal    = {xiii+694},
-  isbn         = {978-3-319-41596-3},
-  doi          = {10.1007/978-3-319-41598-7},
-  keywords     = {missing, probability},
-  annotation   = {Zbl 1376.60003. Cited by Mathlib in
-                  Probability/Kernel/RadonNikodym.lean. Checked on 22 December
-                  2026: MFII95T9 and Q7D8AAAS, without a file.},
+                  December 2026: 8W8K85MB and HZPTQGK6, without a file.
+                  Checked again on 22 December 2026, at 14:35 (Lisbon):
+                  BJMCBYZI has the complete book, but only as the DjVu file
+                  ZYAIZIND (204 pages, with a text layer).},
 }
 
 % End of the missing works of the audit of #245.
