@@ -7,8 +7,9 @@ areas_markdown() and areas_html()). The nodes of rank 4 are the entries, whose p
 are the entries themselves: the same two scripts write under each entry's title a
 dropdown with its MSC2020 codes, its dependency graph and the links to its place in the
 dependency graph of its area and in the atlas (entry_info_markdown() and
-entry_info_html()), and the LaTeX site its breadcrumb above it (crumbs_html()). This
-script writes, into SITE/msc/:
+entry_info_html()), and the LaTeX site its breadcrumb above it (crumbs_html()). The
+introduction of an area that holds entries has the same dropdown, for the area
+(area_info_markdown() and area_info_html()). This script writes, into SITE/msc/:
 
   * one page for every class of MSC2020, at /msc/<code>/ (46-XX, 46Bxx, 46B20, and
     the hyphen classes such as 46-01, which cross-references can point to): its
@@ -509,7 +510,8 @@ def areas_html():
 
 # The summary of the dropdown under the title of every entry (entry_info_markdown and
 # entry_info_html): its codes, its dependency graph and the links to its place in the
-# dependency graph of its area and in the atlas.
+# dependency graph of its area and in the atlas. The introduction of an area has the same
+# (area_info_markdown and area_info_html).
 INFO = "MSC2020 codes and dependency graph"
 # CommonMark lets any ASCII punctuation be escaped; these are the ones that would
 # otherwise start markup in a title of MSC2020.
@@ -541,6 +543,12 @@ def shown(graph, atlas):
             f"or {atlas('in the atlas')}.")
 
 
+def area_shown(graph, atlas):
+    """The same line for an area: the links to its whole graph and to its place in the
+    atlas."""
+    return f"Show this area in {graph('its full dependency graph')} or {atlas('in the atlas')}."
+
+
 def markdown(s):
     """A title of MSC2020 in MyST markdown: its maths as $...$, the rest escaped."""
     out = []
@@ -553,17 +561,50 @@ def markdown(s):
     return "".join(out)
 
 
+def code_markdown(t, code):
+    return f"[{code} {markdown(t.title(code))}]({SITE_URL}{url(code)})"
+
+
+def code_html(t, code):
+    return f'<a href="{url(code)}">{esc(code)} {tex(t.title(code))}</a>'
+
+
+def info_markdown(codes, graph, title, links):
+    """The dropdown of a MyST page: codes, one to a line, the graph at the address graph,
+    and the line of links."""
+    # A backslash at the end of a line breaks it (a hard line break of CommonMark).
+    return "\n".join([f"::::{{dropdown}} {INFO}", "\\\n".join(codes), "",
+                      f":::{{iframe}} {graph}", ":width: 100%",
+                      f":title: Dependency graph of {title}", ":::", "",
+                      links, "::::"])
+
+
+def info_html(codes, graph, title, links):
+    """The same dropdown, for a LaTeX page."""
+    return (f'<details class="mm-entry-info"><summary>{INFO}</summary><p>{"<br>".join(codes)}</p>'
+            f'<iframe src="{esc(graph)}" loading="lazy" title="Dependency graph of {esc(title)}" '
+            'style="width:100%;height:32rem;border:1px solid #d6dbe0;border-radius:6px"></iframe>'
+            f'<p>{links}</p></details>')
+
+
 def entry_info_markdown(t, stem):
     """The dropdown under the title of an entry's MyST page: its codes, its dependency
     graph, and the links to its place in the graph of its area and in the atlas."""
-    codes = classified(t, stem, lambda c: f"[{c} {markdown(t.title(c))}]({SITE_URL}{url(c)})")
-    links = shown(lambda text: f"[{text}]({depgraph.graph_url(stem)})",
-                  lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})")
-    # A backslash at the end of a line breaks it (a hard line break of CommonMark).
-    return "\n".join([f"::::{{dropdown}} {INFO}", "\\\n".join(codes), "",
-                      f":::{{iframe}} {depgraph.embed_url(stem)}", ":width: 100%",
-                      f":title: Dependency graph of {t.entries[stem]['title']}", ":::", "",
-                      links, "::::"])
+    return info_markdown(classified(t, stem, lambda c: code_markdown(t, c)),
+                         depgraph.embed_url(stem), t.entries[stem]["title"],
+                         shown(lambda text: f"[{text}]({depgraph.graph_url(stem)})",
+                               lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})"))
+
+
+def area_info_markdown(t, part):
+    """The dropdown of the introduction of the area in the folder part, on its MyST page:
+    its class of MSC2020, its dependency graph, and the links to the whole graph and to its
+    place in the atlas. Only an area that holds entries has a graph
+    (depgraph.area_has_graph)."""
+    code = depgraph.area_code(part)
+    return info_markdown([code_markdown(t, code)], depgraph.area_embed_url(part), plain(t.title(code)),
+                         area_shown(lambda text: f"[{text}]({depgraph.area_url(part)})",
+                                    lambda text: f"[{text}]({SITE_URL}/atlas/#area={depgraph.slug(part)})"))
 
 
 def crumbs_html(t, stem):
@@ -577,15 +618,18 @@ def crumbs_html(t, stem):
 
 def entry_info_html(t, stem):
     """The same dropdown, for under the breadcrumb of an entry's LaTeX page."""
-    codes = "<br>".join(classified(
-        t, stem, lambda c: f'<a href="{url(c)}">{esc(c)} {tex(t.title(c))}</a>'))
-    links = shown(lambda text: f'<a href="{esc(depgraph.graph_url(stem, base=".."))}">{text}</a>',
-                  lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>')
-    return (f'<details class="mm-entry-info"><summary>{INFO}</summary><p>{codes}</p>'
-            f'<iframe src="{esc(depgraph.embed_url(stem, base=".."))}" loading="lazy" '
-            f'title="Dependency graph of {esc(t.entries[stem]["title"])}" '
-            'style="width:100%;height:32rem;border:1px solid #d6dbe0;border-radius:6px"></iframe>'
-            f'<p>{links}</p></details>')
+    return info_html(classified(t, stem, lambda c: code_html(t, c)),
+                     depgraph.embed_url(stem, base=".."), t.entries[stem]["title"],
+                     shown(lambda text: f'<a href="{esc(depgraph.graph_url(stem, base=".."))}">{text}</a>',
+                           lambda text: f'<a href="/atlas/#entry={esc(stem)}">{text}</a>'))
+
+
+def area_info_html(t, part):
+    """The dropdown of the introduction of an area, for its LaTeX page."""
+    code = depgraph.area_code(part)
+    return info_html([code_html(t, code)], depgraph.area_embed_url(part, base=".."), plain(t.title(code)),
+                     area_shown(lambda text: f'<a href="{esc(depgraph.area_url(part, base=".."))}">{text}</a>',
+                                lambda text: f'<a href="/atlas/#area={esc(depgraph.slug(part))}">{text}</a>'))
 
 
 # ---------------------------------------------------------------------------- writing

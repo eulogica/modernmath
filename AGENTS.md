@@ -252,10 +252,20 @@ nowhere else. `entry_info_markdown` and `entry_info_html` in `msc/tools/pages.py
 it: on the MyST site a `{dropdown}` with an `{iframe}`, which `myst/tools/site_map.py`
 puts under the `# title` (a backslash at the end of a line breaks it), and on the LaTeX
 site a `<details class="mm-entry-info">` with `<br>` between the codes, which
-`place_entry` in `latex/tools/postprocess.py` puts under the breadcrumb. `EntryInfoTest`
-in `latex/tools/tests/test_search_signals.py` checks both. Write none of it in the
-sources: to change the codes of an entry, change its line in `msc/entries.tsv`; to change
-the dropdown, change `pages.py` and the test, for both versions at once.
+`place_entry` in `latex/tools/postprocess.py` puts under the breadcrumb.
+
+The introduction of an area has the same dropdown, for the area: the code and title of
+its class (`46-XX`), the graph of the area, opened at its entries
+(`/depgraph/<area>/?embed`), and the line "Show this area in its full dependency graph or
+in the atlas.", to `/depgraph/<area>/` and `/atlas/#area=<area>`. It comes under the
+area's banner on the MyST site and under the title on the LaTeX site. An area that holds
+no entries yet has no graph and no dropdown; it gets both with its first entry.
+`area_info_markdown` and `area_info_html` write it, for the same two scripts.
+
+`EntryInfoTest` and `AreaInfoTest` in `latex/tools/tests/test_search_signals.py` check
+both dropdowns in both versions. Write none of this in the sources: to change the codes
+of an entry, change its line in `msc/entries.tsv`; to change the dropdowns, change
+`pages.py` and the tests, for both versions at once.
 
 The opening, everything before the first statement, is written in both sources. The best
 ones have a brief definition, one concrete example, the list "This entry contains" with a
@@ -651,9 +661,9 @@ way upstream").
 * The dependency graph of each area (`/depgraph/<area>/`) is written by
   `latex/tools/depgraph.py` from the same `\uses` lists as the proof trees, with the
   links implied by others removed; the same step zips the Obsidian vaults of
-  `tools/obsidian/make_vaults.py` for download. At build time, too, the link to the
-  graph goes under the title of each area's introduction, and the graph of each entry
-  is folded under its title, with its codes, in both versions; the links block of each
+  `tools/obsidian/make_vaults.py` for download. At build time, too, the graph of each
+  entry, and that of each area in its introduction, is folded under the title, with the
+  MSC2020 codes, in both versions; the links block of each
   statement links to its place in the graph (`#s=<label>`), and the menus of both
   sites link to `/depgraph/`. Nothing in them is edited by hand.
 * The atlas (`/atlas/`) is written by `latex/tools/atlas.py` from the same data: the

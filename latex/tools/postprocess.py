@@ -717,6 +717,13 @@ def place_entry(heading, tree, stem):
         heading.insert_after(node)
 
 
+def place_area(heading, tree, part):
+    """Put under the title of an area's introduction the same dropdown, for the area: its
+    class of MSC2020 and its dependency graph."""
+    for node in reversed(frag(msc_pages.area_info_html(tree, part))):
+        heading.insert_after(node)
+
+
 def name_twin(soup, stem):
     """Name the page of stem in the MyST version, which has the same text, as the canonical
     one, so that search engines show one of the two and not both, and link to it where the
@@ -1961,6 +1968,18 @@ def main():
         place_entry(heading, tree, stem)
         placed += 1
     print(f"place in the tree of ModernMath on the pages of {placed} of {len(tree.entries)} entries")
+
+    # The introduction of each area that holds entries, and so has a graph, has the same
+    # dropdown, for the area.
+    placed = 0
+    for part, _, _ in layout.PARTS:
+        soup = pages.get(page_of_file.get(f"{part}/00-about"))
+        main_text = soup.find("div", class_="main-text") if soup else None
+        heading = main_text.find(["h1", "h2"]) if main_text else None
+        if heading and depgraph.area_has_graph(part):
+            place_area(heading, tree, part)
+            placed += 1
+    print(f"codes and dependency graph in the introductions of {placed} areas")
 
     # Each entry, and each area, is also a page of the MyST version.
     print(f"{name_twins(pages, page_of_file)} pages name their page in the MyST version as the canonical one")

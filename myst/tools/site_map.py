@@ -35,7 +35,8 @@ nothing the second time.
     its subjects; one that holds no entry links to its page in the tree (menu()).
   * Under the title of every entry comes a dropdown with its primary and secondary
     MSC2020 codes, its place in the tree of ModernMath, and its dependency graph, with
-    links to its place in the dependency graph of its area and in the atlas
+    links to its place in the dependency graph of its area and in the atlas; the
+    introduction of an area that holds entries has the same, for the area
     (msc/tools/pages.py). The theme shows the path from the root to its subject above
     the title, as the menu has it.
   * The line "% map-of-the-encyclopaedia" in index.md becomes the map, drawn by
@@ -617,6 +618,36 @@ def grouped_toc(tree):
     return True
 
 
+def below_banner(lines, title):
+    """The line after the title of an area's introduction, or after the area's banner that
+    main() puts under the title (the {image} blocks with the class mm-area-banner), so that
+    the banner comes first, as a chapter opener."""
+    at = title + 1
+    while True:
+        k = at
+        while k < len(lines) and not lines[k].strip():
+            k += 1
+        if k < len(lines) and lines[k].startswith("```{image}"):
+            end = next((m for m in range(k + 1, len(lines)) if lines[m].startswith("```")), None)
+            if end is not None and any("mm-area-banner" in line for line in lines[k:end]):
+                at = end + 1
+                continue
+        return at
+
+
+def place_info(text, info):
+    """The text of a page with info, its dropdown of MSC2020 codes and dependency graph
+    (msc/tools/pages.py), under its title, and under the banner of an area; None if the page
+    has it."""
+    lines, info = text.split("\n"), info.split("\n")
+    if info[0] in lines:
+        return None
+    title = next(i for i, line in enumerate(lines) if line.startswith("# "))
+    at = below_banner(lines, title)
+    lines[at:at] = ["", *info, ""]
+    return "\n".join(lines)
+
+
 def main():
     # The titles printed below have maths in Unicode. A redirected stdout on Windows
     # encodes in the code page (cp1252), which lacks those letters; Linux uses UTF-8.
@@ -697,19 +728,22 @@ def main():
 
     # Each entry is a node of the tree (rank 4): under its title, a dropdown with its codes
     # and its dependency graph. The theme shows the path from the root to its subject above
-    # the title (menu()).
+    # the title (menu()). The introduction of an area has the same dropdown, for the area,
+    # once the area holds an entry: before that it has no graph.
     tree = msc_pages.Tree()
-    placed = 0
-    for path in entries:
-        lines = path.read_text(encoding="utf-8").split("\n")
-        info = msc_pages.entry_info_markdown(tree, layout.stem_of_myst(path)).split("\n")
-        if info[0] in lines:
-            continue
-        title = next(i for i, line in enumerate(lines) if line.startswith("# "))
-        lines[title + 1:title + 1] = ["", *info, ""]
-        path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
-        placed += 1
-    print(f"Put the MSC2020 codes and the dependency graph under the titles of {placed} entries")
+    infos = [(path, msc_pages.entry_info_markdown(tree, layout.stem_of_myst(path))) for path in entries]
+    areas = [(path, msc_pages.area_info_markdown(tree, path.parent.name)) for path in intros
+             if depgraph.area_has_graph(path.parent.name)]
+    placed = []
+    for pages in (infos, areas):
+        placed.append(0)
+        for path, info in pages:
+            text = place_info(path.read_text(encoding="utf-8"), info)
+            if text is not None:
+                path.write_text(text, encoding="utf-8", newline="\n")
+                placed[-1] += 1
+    print(f"Put the MSC2020 codes and the dependency graph under the titles of {placed[0]} entries "
+          f"and {placed[1]} areas")
 
     titles = plain_titles([index] + intros + entries)
     if titles:
