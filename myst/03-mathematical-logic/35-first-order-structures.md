@@ -438,6 +438,14 @@ is a homomorphism, an embedding or an isomorphism of $L'$-structures is one of t
 reducts, since every symbol of $L$ is interpreted in the reduct by the interpretation of
 a symbol of $L'$.
 
+If $\psi\colon L'\to L''$ is a second language map, the *composite*
+$\psi\circ\varphi\colon L\to L''$, which sends every symbol $s$ of $L$ to
+$\psi(\varphi(s))$, is a language map. The reduct of an $L''$-structure along
+$\psi\circ\varphi$ is the reduct along $\varphi$ of its reduct along $\psi$. An
+*equivalence* of $L$ and $L'$ is a language map $L\to L'$ that is bijective on the
+function symbols and on the relation symbols. Its inverse is then a language map
+$L'\to L$.
+
 The *sum* $L\sqcup L'$ is the language whose symbols are those of the disjoint union
 of the two languages, with their arities. The two inclusions are injective language maps.
 If $M$ is at the same time an $L$-structure and an $L'$-structure, with the same
@@ -450,7 +458,8 @@ map $g\colon A\to M$ determines the expansion $(M,g)$ of $M$ to an $L(A)$-struct
 which the constant $a$ is interpreted by $g(a)$, and every expansion of $M$ to $L(A)$ is
 of this form. If $A\subseteq M$ and $g$ is the inclusion, this expansion is written $M_A$:
 in $M_A$ every constant $a\in A$ denotes the element $a$. The elements of $A$ are then
-called *parameters*.
+called *parameters*. A language map $\varphi\colon L\to L'$ extends to the language
+map $L(A)\to L'(A)$ that sends every constant $a\in A$ to itself.
 
 See Sections 1.2 and 1.4 of {cite}`Hodges1993` and, for sublanguages and parameters,
 (Section 1.1 of {cite}`TentZiegler2012`).

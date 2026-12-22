@@ -800,16 +800,18 @@ prop:finitely-generated-structures:
     checked: 2026-12-17
 
 def:language-expansion:
-  - decl: [FirstOrder.Language.LHom, FirstOrder.Language.LHom.Injective, FirstOrder.Language.LHom.reduct, FirstOrder.Language.LHom.IsExpansionOn, FirstOrder.Language.sum, FirstOrder.Language.LHom.sumInl, FirstOrder.Language.LHom.sumInr, FirstOrder.Language.sumStructure, FirstOrder.Language.constantsOn, FirstOrder.Language.withConstants, FirstOrder.Language.lhomWithConstants, FirstOrder.Language.constantsOn.structure, FirstOrder.Language.withConstantsStructure]
+  - decl: [FirstOrder.Language.LHom, FirstOrder.Language.LHom.comp, FirstOrder.Language.LEquiv, FirstOrder.Language.LHom.Injective, FirstOrder.Language.LHom.reduct, FirstOrder.Language.LHom.IsExpansionOn, FirstOrder.Language.sum, FirstOrder.Language.LHom.sumInl, FirstOrder.Language.LHom.sumInr, FirstOrder.Language.sumStructure, FirstOrder.Language.constantsOn, FirstOrder.Language.withConstants, FirstOrder.Language.lhomWithConstants, FirstOrder.Language.constantsOn.structure, FirstOrder.Language.withConstantsStructure, FirstOrder.Language.LHom.addConstants]
     match: definition
     note: >-
-      LHom L L', written L →ᴸ L', is a language map; reduct is the reduct along it; given
-      structures for both languages on the same type, IsExpansionOn says that the second is an
-      expansion of the first. sum is the sum of two languages, with sumStructure the combined
+      LHom L L', written L →ᴸ L', is a language map, comp is the composition, and LEquiv L L'
+      is an equivalence, given by the two language maps inverse to each other; reduct is the
+      reduct along a language map; given structures for both languages on the same type,
+      IsExpansionOn says that the second is an expansion of the first. sum is the sum of two languages, with sumStructure the combined
       structure. withConstants L A, written L[[A]], is L(A), defined as the sum of L and a
       language with a constant for each element of A; withConstantsStructure, with
       constantsOn.structure g, is the expansion (M,g) of the entry.
-    checked: 2026-12-17
+      LHom.addConstants extends a language map from L and L' to L(A) and L'(A).
+    checked: 2026-12-22
 
 prop:language-expansion-basic:
   - decl: [FirstOrder.Language.LHom.defaultExpansion, FirstOrder.Language.LHom.Injective.isExpansionOn_default, FirstOrder.Language.LHom.substructureReduct, FirstOrder.Language.card_sum, FirstOrder.Language.card_withConstants, FirstOrder.Language.Substructure.withConstants, FirstOrder.Language.Substructure.subset_closure_withConstants, FirstOrder.Language.Substructure.closure_withConstants_eq, FirstOrder.Language.Embedding.liftWithConstants]
@@ -865,7 +867,7 @@ lem:unique-readability:
     checked: 2026-12-17
 
 def:first-order-formula:
-  - decl: [FirstOrder.Language.BoundedFormula, FirstOrder.Language.Formula, FirstOrder.Language.Sentence, FirstOrder.Language.BoundedFormula.freeVarFinset, FirstOrder.Language.BoundedFormula.not, FirstOrder.Language.BoundedFormula.ex, FirstOrder.Language.BoundedFormula.iff, FirstOrder.Language.BoundedFormula.iInf, FirstOrder.Language.BoundedFormula.iSup, FirstOrder.Language.Term.subst, FirstOrder.Language.BoundedFormula.subst]
+  - decl: [FirstOrder.Language.BoundedFormula, FirstOrder.Language.Formula, FirstOrder.Language.Sentence, FirstOrder.Language.BoundedFormula.freeVarFinset, FirstOrder.Language.BoundedFormula.not, FirstOrder.Language.BoundedFormula.ex, FirstOrder.Language.BoundedFormula.iff, FirstOrder.Language.BoundedFormula.iInf, FirstOrder.Language.BoundedFormula.iSup, FirstOrder.Language.Term.subst, FirstOrder.Language.BoundedFormula.subst, FirstOrder.Language.Term.relabel, FirstOrder.Language.BoundedFormula.relabel, FirstOrder.Language.Formula.relabel]
     match: definition
     note: >-
       BoundedFormula α n is the inductive type of formulas with free variables indexed by
@@ -874,8 +876,18 @@ def:first-order-formula:
       correspond to those of the entry up to renaming of bound variables. Formula α is
       BoundedFormula α 0 and Sentence is Formula Empty. The connectives not, ex and iff,
       and ⊤, ⊓ and ⊔, are defined by the same abbreviations as in the entry; iInf and iSup
-      are the finite conjunctions and disjunctions.
-    checked: 2026-12-17
+      are the finite conjunctions and disjunctions. subst is the substitution of terms for the
+      free variables, and relabel is the case in which variables are substituted for them;
+      BoundedFormula.relabel may turn a free variable into one of the variables of Fin n.
+    checked: 2026-12-22
+  - decl: [FirstOrder.Language.BoundedFormula.mapTermRel, FirstOrder.Language.BoundedFormula.castLE, FirstOrder.Language.BoundedFormula.liftAt]
+    match: related
+    note: >-
+      Tools for formulas whose bound variables have no names, without a counterpart in the
+      entry: mapTermRel is the recursion by which relabel, liftAt and similar functions are
+      defined, castLE views a formula with variables in Fin m as one with variables in Fin n
+      for m ≤ n, and liftAt shifts the variables of Fin n from a given index on.
+    checked: 2026-12-22
 
 def:satisfaction:
   - decl: [FirstOrder.Language.Term.realize, FirstOrder.Language.BoundedFormula.Realize, FirstOrder.Language.Formula.Realize, FirstOrder.Language.Sentence.Realize]
@@ -1920,15 +1932,16 @@ thm:fraisse-linear-orders:
 # 43 Model theory of algebraically closed fields
 
 def:language-of-rings:
-  - decl: [FirstOrder.Language.ring, FirstOrder.ringFunc, FirstOrder.Ring.card_ring, FirstOrder.Ring.CompatibleRing, FirstOrder.Ring.compatibleRingOfRing]
+  - decl: [FirstOrder.Language.ring, FirstOrder.ringFunc, FirstOrder.Ring.addFunc, FirstOrder.Ring.mulFunc, FirstOrder.Ring.negFunc, FirstOrder.Ring.zeroFunc, FirstOrder.Ring.oneFunc, FirstOrder.Ring.card_ring, FirstOrder.Ring.CompatibleRing, FirstOrder.Ring.compatibleRingOfRing]
     match: definition
     note: >-
       Language.ring has the function symbols add and mul (binary), neg (unary),
       zero and one, given by the inductive type ringFunc, and no relation symbols;
+      addFunc, mulFunc, negFunc, zeroFunc and oneFunc are these five symbols;
       card_ring says that it has five symbols. CompatibleRing R is a structure for
       this language on R whose symbols are interpreted by the operations of R, and
       compatibleRingOfRing is the structure attached to a ring.
-    checked: 2026-12-17
+    checked: 2026-12-22
 
 prop:ring-terms:
   - decl: [FirstOrder.Ring.languageEquivEquivRingEquiv, FirstOrder.Ring.termOfFreeCommRing, FirstOrder.Ring.realize_termOfFreeCommRing]
@@ -1943,27 +1956,32 @@ prop:ring-terms:
     checked: 2026-12-17
 
 def:theory-acf:
-  - decl: [FirstOrder.Language.Theory.field, FirstOrder.Field.FieldAxiom, FirstOrder.Language.Theory.fieldOfChar, FirstOrder.Field.eqZero, FirstOrder.Field.genericMonicPolyHasRoot, FirstOrder.Language.Theory.ACF]
+  - decl: [FirstOrder.Language.Theory.field, FirstOrder.Field.FieldAxiom, FirstOrder.Field.FieldAxiom.toSentence, FirstOrder.Language.Theory.fieldOfChar, FirstOrder.Field.eqZero, FirstOrder.Field.genericMonicPoly, FirstOrder.Field.genericMonicPolyHasRoot, FirstOrder.Language.Theory.ACF]
     match: definition
     note: >-
       Theory.ACF p is the union of Theory.fieldOfChar p and the sentences
       genericMonicPolyHasRoot n for n > 0, for every natural number p. For p = 0
       and p prime it is the theory ACF_p of the entry, up to the choice of the
-      axioms for fields: Theory.field has the nine axioms of FieldAxiom, which do
+      axioms for fields: Theory.field has the nine axioms of FieldAxiom, with the sentences
+      FieldAxiom.toSentence, which do
       not include the commutativity of the addition (it follows from the others)
-      and say that there are two different elements instead of 0 ≠ 1. For p not 0
+      and say that there are two different elements instead of 0 ≠ 1.
+      genericMonicPoly n is the polynomial x^n + y_{n-1}x^{n-1} + ... + y_0 with
+      variables as coefficients, whose root genericMonicPolyHasRoot n asks for. For p not 0
       and not prime, fieldOfChar p contains ⊥. The theory ACF of the entry, without
       a fixed characteristic, has no name in Mathlib; it is the union of
       Theory.field and the sentences genericMonicPolyHasRoot n for n > 0.
-    checked: 2026-12-17
+    checked: 2026-12-22
 
 prop:models-of-acf:
-  - decl: [FirstOrder.Field.FieldAxiom.realize_toSentence_iff_toProp, FirstOrder.Field.fieldOfModelField, FirstOrder.Field.realize_genericMonicPolyHasRoot, FirstOrder.Field.charP_iff_model_fieldOfChar, FirstOrder.Field.modelField_of_modelACF, FirstOrder.Field.fieldOfModelACF, FirstOrder.Field.isAlgClosed_of_model_ACF, FirstOrder.Field.charP_of_model_fieldOfChar, FirstOrder.Field.model_fieldOfChar_of_charP, FirstOrder.Field.ACF_isSatisfiable]
+  - decl: [FirstOrder.Field.FieldAxiom.toProp, FirstOrder.Field.FieldAxiom.realize_toSentence_iff_toProp, FirstOrder.Ring.compatibleRingOfRingStructure, FirstOrder.Field.fieldOfModelField, FirstOrder.Field.compatibleRingOfModelField, FirstOrder.Field.realize_genericMonicPolyHasRoot, FirstOrder.Field.charP_iff_model_fieldOfChar, FirstOrder.Field.modelField_of_modelACF, FirstOrder.Field.fieldOfModelACF, FirstOrder.Field.isAlgClosed_of_model_ACF, FirstOrder.Field.charP_of_model_fieldOfChar, FirstOrder.Field.model_fieldOfChar_of_charP, FirstOrder.Field.ACF_isSatisfiable]
     match: same
     note: >-
       (1) fieldOfModelField makes a model of Theory.field a field, and
       realize_toSentence_iff_toProp says that each axiom holds in a ring if and
-      only if the corresponding statement is true. (2) is
+      only if the corresponding statement toProp is true. The operations of the field
+      are the interpretations of the symbols (compatibleRingOfRingStructure for a
+      structure, compatibleRingOfModelField for a model). (2) is
       realize_genericMonicPolyHasRoot. (3) A model of ACF p is a field
       (modelField_of_modelACF, fieldOfModelACF), algebraically closed
       (isAlgClosed_of_model_ACF) and of characteristic p
@@ -1972,7 +1990,7 @@ prop:models-of-acf:
       algebraically closed field satisfies the remaining axioms; this converse is
       an unnamed instance in Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean.
       (4) is ACF_isSatisfiable.
-    checked: 2026-12-17
+    checked: 2026-12-22
 
 prop:acf-transcendence-cardinality:
   - decl: [IsAlgClosed.cardinal_le_max_transcendence_basis, IsAlgClosed.cardinal_le_max_transcendence_basis', IsAlgClosed.cardinal_eq_cardinal_transcendence_basis_of_aleph0_lt, IsAlgClosed.cardinal_eq_cardinal_transcendence_basis_of_aleph0_lt']
@@ -2135,14 +2153,15 @@ def:regular-language:
     checked: 2026-12-17
 
 prop:regular-language-closure:
-  - decl: [Language.IsRegular_compl, Language.IsRegular.add, Language.IsRegular.inf, DFA.accepts_comap]
+  - decl: [Language.IsRegular_compl, DFA.union, Language.IsRegular.add, DFA.inter, Language.IsRegular.inf, DFA.accepts_comap]
     match: same
     note: >-
       Item (1) is IsRegular_compl and item (2) is IsRegular.add and IsRegular.inf,
-      with the automata Mᶜ, DFA.union and DFA.inter. For (3), DFA.accepts_comap
+      with the automata Mᶜ, DFA.union and DFA.inter; the last two have the pairs of
+      states as states. For (3), DFA.accepts_comap
       says that the automaton M.comap f, with the same states as M, accepts the
       preimage of the language of M under the letterwise action of f.
-    checked: 2026-12-17
+    checked: 2026-12-22
 
 def:nondeterministic-automaton:
   - decl: [NFA, NFA.Path, NFA.evalFrom, NFA.mem_evalFrom_iff_nonempty_path, NFA.accepts, NFA.accepts_iff_exists_path]
@@ -2178,15 +2197,16 @@ prop:nondeterministic-runs:
     checked: 2026-12-17
 
 thm:subset-construction:
-  - decl: [NFA.toDFA, NFA.toDFA_correct, εNFA.toNFA, εNFA.toNFA_correct, DFA.toNFA_correct, NFA.toεNFA_correct, Language.isRegular_iff]
+  - decl: [NFA.toDFA, NFA.toDFA_correct, εNFA.toNFA, εNFA.toNFA_correct, DFA.toNFA, DFA.toNFA_correct, NFA.toεNFA, NFA.toεNFA_correct, Language.isRegular_iff]
     match: same
     note: >-
       Item (1) is toDFA_correct, item (2) is εNFA.toNFA_correct and item (3) the two
-      statements DFA.toNFA_correct and NFA.toεNFA_correct. Item (4) is the
+      statements DFA.toNFA_correct and NFA.toεNFA_correct, for the automata
+      DFA.toNFA and NFA.toεNFA with the same states. Item (4) is the
       combination of the four with Language.isRegular_iff, since the first
       construction passes from the states σ to the finite type Set σ and the
       others keep the states; Mathlib does not state it separately.
-    checked: 2026-12-17
+    checked: 2026-12-22
 
 cor:pumping-nondeterministic:
   - decl: [εNFA.pumping_lemma, NFA.pumping_lemma]
@@ -2284,12 +2304,12 @@ prop:context-free-derivations:
     checked: 2026-12-17
 
 thm:context-free-reversal:
-  - decl: [ContextFreeGrammar.reverse, ContextFreeGrammar.language_reverse, Language.isContextFree_reverse]
+  - decl: [ContextFreeGrammar.reverse, ContextFreeGrammar.language_reverse, Language.IsContextFree.reverse, Language.isContextFree_reverse]
     match: same
     note: >-
       language_reverse is the first assertion and isContextFree_reverse the
-      equivalence.
-    checked: 2026-12-17
+      equivalence, of which IsContextFree.reverse is one direction.
+    checked: 2026-12-22
 
 # 45 Primitive recursive functions
 
@@ -2494,21 +2514,23 @@ thm:goedel-beta:
 # 46 Partial recursive functions
 
 def:partial-recursive:
-  - decl: [Nat.Partrec, Partrec, Partrec₂, Nat.Partrec', Nat.Partrec'.part_iff]
+  - decl: [Nat.rfind, Nat.Partrec, Partrec, Partrec₂, Nat.Partrec', Nat.Partrec'.part_iff]
     match: definition
     note: >-
       Nat.Partrec is the class of partial recursive functions of one variable,
       with several variables coded by the pairing function: it contains 0,
       successor and the two components, and it is closed under pairing,
       composition, primitive recursion and the search for the least n with
-      f (a, n) = 0, all earlier values being defined. Partrec f, for a partial
+      f (a, n) = 0, all earlier values being defined. Nat.rfind is this search,
+      for a partial function with Boolean values in place of the condition
+      f (a, n) = 0. Partrec f, for a partial
       function f between encoded types, says that the corresponding function on
       codes is in Nat.Partrec. The functions of n variables of the entry are the
       functions on the product, or on vectors of length n. Nat.Partrec' is a
       class of functions of n variables with search applied to total functions
       only, and Nat.Partrec'.part_iff says that it gives the same functions;
       this is a proposition of the entry.
-    checked: 2026-12-17
+    checked: 2026-12-22
 
 def:computable-function:
   - decl: [Computable, Computable₂]
@@ -2520,7 +2542,7 @@ def:computable-function:
     checked: 2026-12-17
 
 prop:partial-recursive-closure:
-  - decl: [Primrec.to_comp, Partrec.none, Partrec.nat_iff, Partrec.bind_decode₂_iff, Partrec.comp, Partrec₂.comp, Partrec.bind, Partrec.map, Computable.comp, Computable₂.comp, Computable.fst, Computable.snd, Computable.pair, Partrec.nat_rec, Computable.nat_rec, Computable.cond, Computable.nat_casesOn, Computable.nat_strong_rec, Partrec.rfind, Partrec.rfindOpt, PFun.fix, Partrec.fix]
+  - decl: [Primrec.to_comp, Partrec.none, Partrec.nat_iff, Partrec.bind_decode₂_iff, Partrec.comp, Partrec₂.comp, Partrec.bind, Partrec.map, Computable.comp, Computable₂.comp, Computable.fst, Computable.snd, Computable.pair, Partrec.nat_rec, Computable.nat_rec, Computable.cond, Computable.nat_casesOn, Computable.nat_strong_rec, Partrec.rfind, Nat.rfindOpt, Partrec.rfindOpt, PFun.fix, Partrec.fix]
     match: same
     note: >-
       Item (1) is Primrec.to_comp, Partrec.none and Partrec.bind_decode₂_iff.
@@ -2531,9 +2553,10 @@ prop:partial-recursive-closure:
       Partrec.nat_rec and Computable.nat_rec, item (4) is Computable.cond or
       Computable.nat_casesOn, item (5) is Computable.nat_strong_rec, item (6) is
       Partrec.rfind, with a Boolean condition in place of g = 0, item (7) is
-      Partrec.rfindOpt and item (8) is Partrec.fix, where PFun.fix is the
+      Partrec.rfindOpt, where Nat.rfindOpt f is the first value of the sequence f
+      that is defined, and item (8) is Partrec.fix, where PFun.fix is the
       iteration until a value in the first summand.
-    checked: 2026-12-17
+    checked: 2026-12-22
 
 def:recursive-index:
   - decl: [Nat.Partrec.Code, Nat.Partrec.Code.encodeCode, Nat.Partrec.Code.ofNatCode, Nat.Partrec.Code.eval, Nat.Partrec.Code.eval_prec_zero, Nat.Partrec.Code.eval_prec_succ]
@@ -2785,6 +2808,19 @@ prop:stack-to-program-machine:
       for other stacks it is the case of tr_respects in StateTransition.tr_eval_dom
       and StateTransition.tr_eval. tr_supports is the finiteness.
     checked: 2026-12-17
+
+def:turing-computable-words:
+  - decl: [Turing.TM2Outputs, Turing.TM2Computable, Turing.idComputable]
+    match: related
+    note: >-
+      For stack machines and total functions only. TM2Computable ea eb f consists of a stack machine
+      with finitely many labels, states and stacks and a proof that, started with the word ea a on its input
+      stack, it stops with the word eb (f a) on its output stack, where ea and eb encode the arguments and
+      the values as words. The output stack may differ from the input stack, and the machine
+      has to stop in its initial state, neither of which is in the entry. TM2Outputs is the
+      condition for one word, and idComputable shows that the identity function is computable. Turing
+      machines and program machines have no such definition in Mathlib.
+    checked: 2026-12-22
 
 thm:turing-model-equivalence:
   - decl: [Turing.TM1to0.tr_eval, Turing.TM0to1.tr_respects, Turing.TM2to1.tr_eval_dom, Turing.TM2to1.tr_eval]
@@ -3917,12 +3953,13 @@ thm:infinite-cardinal-square:
     checked: 2026-12-17
 
 thm:cardinal-absorption:
-  - decl: [Cardinal.add_eq_max, "Cardinal.add_eq_max'", Cardinal.mul_eq_max_of_aleph0_le_left, Cardinal.mul_eq_max_of_aleph0_le_right, Cardinal.add_le_of_le, Cardinal.mul_le_of_le, Cardinal.add_lt_of_lt, Cardinal.mul_lt_of_lt, Cardinal.mk_iUnion_le, Cardinal.mk_biUnion_le_of_le, Cardinal.sum_eq_iSup_of_mk_le_iSup]
+  - decl: [Cardinal.add_eq_max, "Cardinal.add_eq_max'", Cardinal.mul_eq_max, Cardinal.mul_eq_max_of_aleph0_le_left, Cardinal.mul_eq_max_of_aleph0_le_right, Cardinal.add_le_of_le, Cardinal.mul_le_of_le, Cardinal.add_lt_of_lt, Cardinal.mul_lt_of_lt, Cardinal.mk_iUnion_le, Cardinal.mk_biUnion_le_of_le, Cardinal.sum_eq_iSup_of_mk_le_iSup]
     match: same
     note: >-
-      (3) is mk_iUnion_le together with mul_le_of_le; mk_biUnion_le_of_le is the form for a family indexed by the
+      The first five declarations are (1), where mul_eq_max is the case of two infinite cardinals. (3) is
+      mk_iUnion_le together with mul_le_of_le; mk_biUnion_le_of_le is the form for a family indexed by the
       ordinals below a given one.
-    checked: 2026-12-17
+    checked: 2026-12-22
 
 prop:cardinal-cancellation:
   - decl: [Cardinal.add_eq_left_iff, Cardinal.mul_eq_left_iff, Cardinal.add_le_add_iff_of_lt_aleph0, Cardinal.add_right_inj_of_lt_aleph0, Cardinal.natCast_mul_le_natCast_mul, Cardinal.natCast_mul_inj, Cardinal.add_lt_add, Cardinal.eq_of_add_eq_of_aleph0_le, Cardinal.ciSup_add_ciSup, Cardinal.ciSup_mul_ciSup]
@@ -4148,13 +4185,14 @@ prop:club-basics:
     checked: 2026-12-17
 
 prop:club-enumeration:
-  - decl: [Order.enum, Order.type_eq_of_isCofinal, Order.enum_eq_iff, Order.enum_anti, Order.isNormal_enum_iff_isClub, Order.IsNormal.isClub_range, Order.isNormal_iff_isClub_range]
+  - decl: [IsRegularCardinalOrder, Order.enum, Order.type_eq_of_isCofinal, Order.enum_eq_iff, Order.enum_anti, Order.isNormal_enum_iff_dirSupClosed, Order.isNormal_enum_iff_isClub, Order.IsNormal.isClub_range, Order.isNormal_iff_isClub_range]
     match: general
     note: >-
       Stated for a well-order whose order type is the initial ordinal of its cofinality, the class
       IsRegularCardinalOrder. Besides the regular cardinals this covers the type of all ordinals and the type of
-      all cardinals of a universe.
-    checked: 2026-12-17
+      all cardinals of a universe. isNormal_enum_iff_dirSupClosed is (2) with the clubs described as
+      the cofinal sets that contain the suprema of their nonempty subsets.
+    checked: 2026-12-22
 
 thm:club-intersection:
   - decl: [IsClub.iInter, IsClub.sInter, IsClub.inter, IsClub.iInter_of_countable, IsClub.diag]
@@ -4403,14 +4441,14 @@ def:transfinite-iteration:
     checked: 2026-12-17
 
 thm:fixed-points-iteration:
-  - decl: [OrdinalApprox.lfpApprox_zero, OrdinalApprox.lfpApprox_mono_right, OrdinalApprox.lfpApprox_of_isSuccLimit, OrdinalApprox.lfpApprox_add_one, OrdinalApprox.lfpApprox_mono_left, OrdinalApprox.lfpApprox_mono_mid, OrdinalApprox.lfpApprox_eq_of_mem_fixedPoints, OrdinalApprox.lfpApprox_mem_fixedPoints_of_eq, OrdinalApprox.exists_lfpApprox_eq_lfpApprox, OrdinalApprox.lfpApprox_ord_mem_fixedPoint, OrdinalApprox.lfpApprox_le_of_mem_fixedPoints, OrdinalApprox.nextFixed_eq_iSup_lfpApprox, OrdinalApprox.lfpApprox_ord_eq_lfp, OrdinalApprox.gfpApprox_ord_eq_gfp]
+  - decl: [OrdinalApprox.lfpApprox_zero, OrdinalApprox.lfpApprox_mono_right, OrdinalApprox.lfpApprox_of_isSuccLimit, OrdinalApprox.lfpApprox_add_one, OrdinalApprox.lfpApprox_mono_left, OrdinalApprox.lfpApprox_mono_mid, OrdinalApprox.lfpApprox_eq_of_mem_fixedPoints, OrdinalApprox.lfpApprox_mem_fixedPoints_of_eq, OrdinalApprox.exists_lfpApprox_eq_lfpApprox, OrdinalApprox.lfpApprox_ord_mem_fixedPoint, OrdinalApprox.lfpApprox_le_of_mem_fixedPoints, OrdinalApprox.nextFixed_eq_iSup_lfpApprox, OrdinalApprox.lfpApprox_ord_eq_lfp, OrdinalApprox.gfpApprox_ord_eq_gfp, OrdinalApprox.lfp_mem_range_lfpApprox, OrdinalApprox.gfp_mem_range_gfpApprox]
     match: same
     note: >-
       The first four declarations are (1), the next two are (2), the next two are (3), the next
-      four are (4) and the last two are (5). The ordinal κ of the entry is ord (succ #α). The
+      four are (4) and the last four are (5), the last two without naming the ordinal. The ordinal κ of the entry is ord (succ #α). The
       declarations with gfpApprox in place of lfpApprox are the statements for the downward
       iterates.
-    checked: 2026-12-17
+    checked: 2026-12-22
   - decl: [OrderHom.lfp, OrderHom.isLeast_lfp, OrderHom.isGreatest_gfp]
     match: related
     note: >-
@@ -4522,13 +4560,13 @@ def:kuratowski-pair:
     checked: 2026-12-17
 
 prop:kuratowski-pairs:
-  - decl: [ZFSet.pair_inj, ZFSet.mem_prod, ZFSet.mem_funs, ZFSet.map, ZFSet.map_isFunc]
+  - decl: [ZFSet.pair_inj, ZFSet.mem_prod, ZFSet.funs, ZFSet.mem_funs, ZFSet.map, ZFSet.map_isFunc]
     match: same
     note: >-
       ZFSet.funs x y is the set of the functions from x to y, and ZFSet.map F x the function in (3).
       The instance ZFSet.Definable that Mathlib requires of F exists for every F by
       Classical.allZFSetDefinable.
-    checked: 2026-12-17
+    checked: 2026-12-22
 
 prop:hereditary-classes:
   - decl: [ZFSet.Hereditarily, ZFSet.hereditarily_iff, ZFSet.inductionOn]
@@ -4581,7 +4619,7 @@ def:zfc-set-model:
     checked: 2026-12-17
 
 thm:zfc-axioms-model:
-  - decl: [ZFSet.ext, ZFSet.coeEquiv, Cardinal.small_iff_lift_mk_lt_univ, ZFSet.mem_sep, ZFSet.mem_image, ZFSet.notMem_empty, ZFSet.mem_pair, ZFSet.mem_sUnion, ZFSet.mem_powerset, ZFSet.omega_zero, ZFSet.omega_succ, ZFSet.regularity, ZFSet.choice, ZFSet.choice_isFunc, ZFSet.choice_cmem]
+  - decl: [ZFSet.ext, ZFSet.coeEquiv, Cardinal.small_iff_lift_mk_lt_univ, ZFSet.mem_sep, ZFSet.mem_image, ZFSet.notMem_empty, ZFSet.mem_pair, ZFSet.mem_sUnion, ZFSet.mem_powerset, ZFSet.omega, ZFSet.omega_zero, ZFSet.omega_succ, ZFSet.regularity, ZFSet.choice, ZFSet.choice_isFunc, ZFSet.choice_cmem]
     match: related
     note: >-
       The analogue in Lean's type theory: all items, in the order of the statements, for the model ZFSet
@@ -4591,7 +4629,7 @@ thm:zfc-axioms-model:
       smallness by a cardinal bound. In (4) the instance ZFSet.Definable is supplied for every function by
       Classical.allZFSetDefinable. In (8) the value of the choice function is expressed with the function
       values ZFClass.fval for classes.
-    checked: 2026-12-18
+    checked: 2026-12-22
 
 rem:zfset-mathlib:
   - decl: Cardinal.IsInaccessible.univ
@@ -4601,6 +4639,13 @@ rem:zfset-mathlib:
       universe, is inaccessible in Lean's foundations. This does not formalise the conditional
       set-theoretic interpretation of the pre-set quotient or the Grothendieck-universe characterisation.
     checked: 2026-12-18
+  - decl: [ZFSet.Definable, Classical.allZFSetDefinable]
+    match: related
+    note: >-
+      ZFSet.Definable n F consists of a function on pre-sets that induces the function F of n variables on
+      ZFSet, and allZFSetDefinable provides one for every F by choice. The name does not refer to
+      definability by a formula.
+    checked: 2026-12-22
 
 def:class-of-sets:
   - decl: [ZFClass, ZFClass.CMem, ZFClass.cmem_univ, ZFClass.sUnion, ZFClass.sInter, ZFClass.powerset]

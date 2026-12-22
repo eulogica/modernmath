@@ -787,7 +787,10 @@ The subset $A$ in (3) and the function $F$ in (4) of Theorem~\ref{thm:zfc-axioms
 are arbitrary, whereas the first-order schemata of separation and replacement of
 ZFC concern only subsets and functions defined by formulas with parameters. Thus
 (3) and (4) are external closure properties, and Mathlib proves them in this form for
-\texttt{ZFSet}.
+\texttt{ZFSet}. The class \texttt{ZFSet.Definable}, which appears in Mathlib's statement
+of (4), says that a function of sets is induced by a function of pre-sets. By the axiom
+of choice this holds for every function (\texttt{Classical.allZFSetDefinable}), so it is
+no restriction on $F$; in particular it does not mean that $F$ is defined by a formula.
 
 These properties are strictly stronger than first-order satisfaction: if an inaccessible
 cardinal exists, then $V_\delta\models\mathrm{ZFC}$ does not imply that $\delta$ is

@@ -2395,6 +2395,14 @@
    "start": 178,
    "kind": "theorem"
   },
+  "Cardinal.mul_eq_max": {
+   "file": "Mathlib/SetTheory/Cardinal/Arithmetic.lean",
+   "module": "Mathlib.SetTheory.Cardinal.Arithmetic",
+   "line": 71,
+   "end": 76,
+   "start": 69,
+   "kind": "theorem"
+  },
   "Cardinal.mul_eq_max_of_aleph0_le_left": {
    "file": "Mathlib/SetTheory/Cardinal/Arithmetic.lean",
    "module": "Mathlib.SetTheory.Cardinal.Arithmetic",
@@ -3285,6 +3293,14 @@
    "end": 780,
    "start": 770,
    "kind": "theorem"
+  },
+  "Classical.allZFSetDefinable": {
+   "file": "Mathlib/SetTheory/ZFC/Basic.lean",
+   "module": "Mathlib.SetTheory.ZFC.Basic",
+   "line": 154,
+   "end": 155,
+   "start": 152,
+   "kind": "def"
   },
   "ClusterPt": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -5314,6 +5330,14 @@
    "start": 62,
    "kind": "class"
   },
+  "CovBy": {
+   "file": "Mathlib/Order/Defs/PartialOrder.lean",
+   "module": "Mathlib.Order.Defs.PartialOrder",
+   "line": 160,
+   "end": 161,
+   "start": 157,
+   "kind": "def"
+  },
   "DFA": {
    "file": "Mathlib/Computability/DFA.lean",
    "module": "Mathlib.Computability.DFA",
@@ -5386,6 +5410,14 @@
    "start": 128,
    "kind": "theorem"
   },
+  "DFA.inter": {
+   "file": "Mathlib/Computability/DFA.lean",
+   "module": "Mathlib.Computability.DFA",
+   "line": 319,
+   "end": 322,
+   "start": 317,
+   "kind": "def"
+  },
   "DFA.pumping_lemma": {
    "file": "Mathlib/Computability/DFA.lean",
    "module": "Mathlib.Computability.DFA",
@@ -5394,6 +5426,14 @@
    "start": 165,
    "kind": "theorem"
   },
+  "DFA.toNFA": {
+   "file": "Mathlib/Computability/NFA.lean",
+   "module": "Mathlib.Computability.NFA",
+   "line": 330,
+   "end": 333,
+   "start": 328,
+   "kind": "def"
+  },
   "DFA.toNFA_correct": {
    "file": "Mathlib/Computability/NFA.lean",
    "module": "Mathlib.Computability.NFA",
@@ -5401,6 +5441,14 @@
    "end": 353,
    "start": 346,
    "kind": "theorem"
+  },
+  "DFA.union": {
+   "file": "Mathlib/Computability/DFA.lean",
+   "module": "Mathlib.Computability.DFA",
+   "line": 289,
+   "end": 292,
+   "start": 287,
+   "kind": "def"
   },
   "DeltaGeneratedSpace": {
    "file": "Mathlib/Topology/Compactness/DeltaGeneratedSpace.lean",
@@ -7483,6 +7531,22 @@
    "start": 83,
    "kind": "theorem"
   },
+  "FirstOrder.Field.FieldAxiom.toProp": {
+   "file": "Mathlib/ModelTheory/Algebra/Field/Basic.lean",
+   "module": "Mathlib.ModelTheory.Algebra.Field.Basic",
+   "line": 67,
+   "end": 77,
+   "start": 65,
+   "kind": "def"
+  },
+  "FirstOrder.Field.FieldAxiom.toSentence": {
+   "file": "Mathlib/ModelTheory/Algebra/Field/Basic.lean",
+   "module": "Mathlib.ModelTheory.Algebra.Field.Basic",
+   "line": 54,
+   "end": 63,
+   "start": 52,
+   "kind": "def"
+  },
   "FirstOrder.Field.charP_iff_model_fieldOfChar": {
    "file": "Mathlib/ModelTheory/Algebra/Field/CharP.lean",
    "module": "Mathlib.ModelTheory.Algebra.Field.CharP",
@@ -7498,6 +7562,14 @@
    "end": 92,
    "start": 90,
    "kind": "theorem"
+  },
+  "FirstOrder.Field.compatibleRingOfModelField": {
+   "file": "Mathlib/ModelTheory/Algebra/Field/Basic.lean",
+   "module": "Mathlib.ModelTheory.Algebra.Field.Basic",
+   "line": 139,
+   "end": 141,
+   "start": 133,
+   "kind": "abbrev"
   },
   "FirstOrder.Field.eqZero": {
    "file": "Mathlib/ModelTheory/Algebra/Field/CharP.lean",
@@ -7530,6 +7602,14 @@
    "end": 219,
    "start": 181,
    "kind": "theorem"
+  },
+  "FirstOrder.Field.genericMonicPoly": {
+   "file": "Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean",
+   "module": "Mathlib.ModelTheory.Algebra.Field.IsAlgClosed",
+   "line": 61,
+   "end": 62,
+   "start": 57,
+   "kind": "def"
   },
   "FirstOrder.Field.genericMonicPolyHasRoot": {
    "file": "Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean",
@@ -7691,6 +7771,14 @@
    "start": 291,
    "kind": "theorem"
   },
+  "FirstOrder.Language.BoundedFormula.castLE": {
+   "file": "Mathlib/ModelTheory/Syntax.lean",
+   "module": "Mathlib.ModelTheory.Syntax",
+   "line": 412,
+   "end": 418,
+   "start": 410,
+   "kind": "def"
+  },
   "FirstOrder.Language.BoundedFormula.constantsVarsEquiv": {
    "file": "Mathlib/ModelTheory/Syntax.lean",
    "module": "Mathlib.ModelTheory.Syntax",
@@ -7787,6 +7875,14 @@
    "start": 236,
    "kind": "lemma"
   },
+  "FirstOrder.Language.BoundedFormula.liftAt": {
+   "file": "Mathlib/ModelTheory/Syntax.lean",
+   "module": "Mathlib.ModelTheory.Syntax",
+   "line": 488,
+   "end": 491,
+   "start": 487,
+   "kind": "def"
+  },
   "FirstOrder.Language.BoundedFormula.listEncode": {
    "file": "Mathlib/ModelTheory/Encoding.lean",
    "module": "Mathlib.ModelTheory.Encoding",
@@ -7802,6 +7898,14 @@
    "end": 289,
    "start": 287,
    "kind": "theorem"
+  },
+  "FirstOrder.Language.BoundedFormula.mapTermRel": {
+   "file": "Mathlib/ModelTheory/Syntax.lean",
+   "module": "Mathlib.ModelTheory.Syntax",
+   "line": 477,
+   "end": 485,
+   "start": 476,
+   "kind": "def"
   },
   "FirstOrder.Language.BoundedFormula.not": {
    "file": "Mathlib/ModelTheory/Syntax.lean",
@@ -7930,6 +8034,14 @@
    "end": 271,
    "start": 270,
    "kind": "theorem"
+  },
+  "FirstOrder.Language.BoundedFormula.relabel": {
+   "file": "Mathlib/ModelTheory/Syntax.lean",
+   "module": "Mathlib.ModelTheory.Syntax",
+   "line": 548,
+   "end": 550,
+   "start": 547,
+   "kind": "def"
   },
   "FirstOrder.Language.BoundedFormula.subst": {
    "file": "Mathlib/ModelTheory/Syntax.lean",
@@ -8699,6 +8811,14 @@
    "start": 845,
    "kind": "theorem"
   },
+  "FirstOrder.Language.Formula.relabel": {
+   "file": "Mathlib/ModelTheory/Syntax.lean",
+   "module": "Mathlib.ModelTheory.Syntax",
+   "line": 751,
+   "end": 752,
+   "start": 750,
+   "kind": "def"
+  },
   "FirstOrder.Language.Functions.term": {
    "file": "Mathlib/ModelTheory/Syntax.lean",
    "module": "Mathlib.ModelTheory.Syntax",
@@ -8931,6 +9051,14 @@
    "start": 101,
    "kind": "def"
   },
+  "FirstOrder.Language.LEquiv": {
+   "file": "Mathlib/ModelTheory/LanguageMap.lean",
+   "module": "Mathlib.ModelTheory.LanguageMap",
+   "line": 279,
+   "end": 285,
+   "start": 278,
+   "kind": "structure"
+  },
   "FirstOrder.Language.LHom": {
    "file": "Mathlib/ModelTheory/LanguageMap.lean",
    "module": "Mathlib.ModelTheory.LanguageMap",
@@ -8962,6 +9090,22 @@
    "end": 205,
    "start": 197,
    "kind": "class"
+  },
+  "FirstOrder.Language.LHom.addConstants": {
+   "file": "Mathlib/ModelTheory/LanguageMap.lean",
+   "module": "Mathlib.ModelTheory.LanguageMap",
+   "line": 409,
+   "end": 410,
+   "start": 408,
+   "kind": "def"
+  },
+  "FirstOrder.Language.LHom.comp": {
+   "file": "Mathlib/ModelTheory/LanguageMap.lean",
+   "module": "Mathlib.ModelTheory.LanguageMap",
+   "line": 112,
+   "end": 113,
+   "start": 110,
+   "kind": "def"
   },
   "FirstOrder.Language.LHom.defaultExpansion": {
    "file": "Mathlib/ModelTheory/LanguageMap.lean",
@@ -9962,6 +10106,14 @@
    "end": 126,
    "start": 121,
    "kind": "theorem"
+  },
+  "FirstOrder.Language.Term.relabel": {
+   "file": "Mathlib/ModelTheory/Syntax.lean",
+   "module": "Mathlib.ModelTheory.Syntax",
+   "line": 117,
+   "end": 119,
+   "start": 115,
+   "kind": "def"
   },
   "FirstOrder.Language.Term.subst": {
    "file": "Mathlib/ModelTheory/Syntax.lean",
@@ -11520,6 +11672,14 @@
    "start": 156,
    "kind": "class"
   },
+  "FirstOrder.Ring.addFunc": {
+   "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
+   "module": "Mathlib.ModelTheory.Algebra.Ring.Basic",
+   "line": 79,
+   "end": 79,
+   "start": 77,
+   "kind": "abbrev"
+  },
   "FirstOrder.Ring.card_ring": {
    "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
    "module": "Mathlib.ModelTheory.Algebra.Ring.Basic",
@@ -11536,6 +11696,14 @@
    "start": 207,
    "kind": "def"
   },
+  "FirstOrder.Ring.compatibleRingOfRingStructure": {
+   "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
+   "module": "Mathlib.ModelTheory.Algebra.Ring.Basic",
+   "line": 304,
+   "end": 319,
+   "start": 297,
+   "kind": "abbrev"
+  },
   "FirstOrder.Ring.languageEquivEquivRingEquiv": {
    "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
    "module": "Mathlib.ModelTheory.Algebra.Ring.Basic",
@@ -11544,6 +11712,14 @@
    "start": 238,
    "kind": "def"
   },
+  "FirstOrder.Ring.mulFunc": {
+   "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
+   "module": "Mathlib.ModelTheory.Algebra.Ring.Basic",
+   "line": 83,
+   "end": 83,
+   "start": 81,
+   "kind": "abbrev"
+  },
   "FirstOrder.Ring.mvPolynomial_zeroLocus_definable": {
    "file": "Mathlib/ModelTheory/Algebra/Ring/Definability.lean",
    "module": "Mathlib.ModelTheory.Algebra.Ring.Definability",
@@ -11551,6 +11727,22 @@
    "end": 45,
    "start": 30,
    "kind": "theorem"
+  },
+  "FirstOrder.Ring.negFunc": {
+   "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
+   "module": "Mathlib.ModelTheory.Algebra.Ring.Basic",
+   "line": 87,
+   "end": 87,
+   "start": 85,
+   "kind": "abbrev"
+  },
+  "FirstOrder.Ring.oneFunc": {
+   "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
+   "module": "Mathlib.ModelTheory.Algebra.Ring.Basic",
+   "line": 95,
+   "end": 95,
+   "start": 93,
+   "kind": "abbrev"
   },
   "FirstOrder.Ring.realize_termOfFreeCommRing": {
    "file": "Mathlib/ModelTheory/Algebra/Ring/FreeCommRing.lean",
@@ -11567,6 +11759,14 @@
    "end": 56,
    "start": 54,
    "kind": "def"
+  },
+  "FirstOrder.Ring.zeroFunc": {
+   "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
+   "module": "Mathlib.ModelTheory.Algebra.Ring.Basic",
+   "line": 91,
+   "end": 91,
+   "start": 89,
+   "kind": "abbrev"
   },
   "FirstOrder.genericPolyMapSurjOnOfInjOn": {
    "file": "Mathlib/FieldTheory/AxGrothendieck.lean",
@@ -15923,6 +16123,14 @@
    "start": 226,
    "kind": "lemma"
   },
+  "IsRegularCardinalOrder": {
+   "file": "Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean",
+   "module": "Mathlib.SetTheory.Cardinal.Cofinality.Enum",
+   "line": 49,
+   "end": 50,
+   "start": 43,
+   "kind": "class"
+  },
   "IsRightUniformGroup": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
    "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
@@ -16297,6 +16505,14 @@
    "end": 330,
    "start": 324,
    "kind": "theorem"
+  },
+  "IsStronglyAtomic": {
+   "file": "Mathlib/Order/Atoms.lean",
+   "module": "Mathlib.Order.Atoms",
+   "line": 321,
+   "end": 322,
+   "start": 318,
+   "kind": "class"
   },
   "IsTopologicalGroup": {
    "file": "Mathlib/Topology/Algebra/Group/Defs.lean",
@@ -16900,6 +17116,14 @@
    "end": 252,
    "start": 250,
    "kind": "def"
+  },
+  "Language.IsContextFree.reverse": {
+   "file": "Mathlib/Computability/ContextFreeGrammar.lean",
+   "module": "Mathlib.Computability.ContextFreeGrammar",
+   "line": 354,
+   "end": 357,
+   "start": 353,
+   "kind": "theorem"
   },
   "Language.IsRegular": {
    "file": "Mathlib/Computability/DFA.lean",
@@ -19822,6 +20046,14 @@
    "start": 310,
    "kind": "theorem"
   },
+  "NFA.toεNFA": {
+   "file": "Mathlib/Computability/EpsilonNFA.lean",
+   "module": "Mathlib.Computability.EpsilonNFA",
+   "line": 327,
+   "end": 330,
+   "start": 325,
+   "kind": "def"
+  },
   "NFA.toεNFA_correct": {
    "file": "Mathlib/Computability/EpsilonNFA.lean",
    "module": "Mathlib.Computability.EpsilonNFA",
@@ -20443,6 +20675,22 @@
    "end": 55,
    "start": 47,
    "kind": "theorem"
+  },
+  "Nat.rfind": {
+   "file": "Mathlib/Computability/Partrec.lean",
+   "module": "Mathlib.Computability.Partrec",
+   "line": 87,
+   "end": 88,
+   "start": 85,
+   "kind": "def"
+  },
+  "Nat.rfindOpt": {
+   "file": "Mathlib/Computability/Partrec.lean",
+   "module": "Mathlib.Computability.Partrec",
+   "line": 131,
+   "end": 132,
+   "start": 128,
+   "kind": "def"
   },
   "Nat.unbeta": {
    "file": "Mathlib/Logic/Godel/GodelBetaFunction.lean",
@@ -22101,6 +22349,14 @@
    "end": 101,
    "start": 70,
    "kind": "lemma"
+  },
+  "Order.isNormal_enum_iff_dirSupClosed": {
+   "file": "Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean",
+   "module": "Mathlib.SetTheory.Cardinal.Cofinality.Enum",
+   "line": 155,
+   "end": 157,
+   "start": 152,
+   "kind": "theorem"
   },
   "Order.isNormal_enum_iff_isClub": {
    "file": "Mathlib/SetTheory/Cardinal/Cofinality/Club.lean",
@@ -24747,6 +25003,14 @@
    "start": 326,
    "kind": "theorem"
   },
+  "OrdinalApprox.gfp_mem_range_gfpApprox": {
+   "file": "Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean",
+   "module": "Mathlib.SetTheory.Ordinal.FixedPointApproximants",
+   "line": 332,
+   "end": 333,
+   "start": 331,
+   "kind": "theorem"
+  },
   "OrdinalApprox.lfpApprox": {
    "file": "Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean",
    "module": "Mathlib.SetTheory.Ordinal.FixedPointApproximants",
@@ -24841,6 +25105,14 @@
    "line": 87,
    "end": 89,
    "start": 87,
+   "kind": "theorem"
+  },
+  "OrdinalApprox.lfp_mem_range_lfpApprox": {
+   "file": "Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean",
+   "module": "Mathlib.SetTheory.Ordinal.FixedPointApproximants",
+   "line": 225,
+   "end": 227,
+   "start": 224,
    "kind": "theorem"
   },
   "OrdinalApprox.nextFixed_eq_iSup_lfpApprox": {
@@ -29065,6 +29337,65 @@
    "start": 98,
    "kind": "lemma"
   },
+  "SimpleGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
+   "line": 93,
+   "end": 97,
+   "start": 87,
+   "kind": "structure",
+   "wikidata": [
+    "Q141488"
+   ]
+  },
+  "SimpleGraph.Connected": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 359,
+   "end": 361,
+   "start": 353,
+   "kind": "structure"
+  },
+  "SimpleGraph.LocallyFinite": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
+   "line": 383,
+   "end": 384,
+   "start": 382,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.Walk": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Walk.Basic",
+   "line": 55,
+   "end": 58,
+   "start": 47,
+   "kind": "inductive"
+  },
+  "SimpleGraph.Walk.IsPath": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Paths",
+   "line": 73,
+   "end": 74,
+   "start": 71,
+   "kind": "structure"
+  },
+  "SimpleGraph.nonempty_ends_of_infinite": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Ends.Properties",
+   "line": 48,
+   "end": 50,
+   "start": 47,
+   "kind": "lemma"
+  },
+  "SimpleGraph.nonempty_hom_of_forall_finite_subgraph_hom": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finsubgraph",
+   "line": 157,
+   "end": 191,
+   "start": 155,
+   "kind": "theorem"
+  },
   "SimpleGraph.structure": {
    "file": "Mathlib/ModelTheory/Graph.lean",
    "module": "Mathlib.ModelTheory.Graph",
@@ -32635,6 +32966,14 @@
    "start": 158,
    "kind": "def"
   },
+  "Turing.TM2Computable": {
+   "file": "Mathlib/Computability/TuringMachine/Computable.lean",
+   "module": "Mathlib.Computability.TuringMachine.Computable",
+   "line": 151,
+   "end": 157,
+   "start": 150,
+   "kind": "structure"
+  },
   "Turing.TM2ComputableInPolyTime": {
    "file": "Mathlib/Computability/TuringMachine/Computable.lean",
    "module": "Mathlib.Computability.TuringMachine.Computable",
@@ -32650,6 +32989,14 @@
    "end": 170,
    "start": 159,
    "kind": "structure"
+  },
+  "Turing.TM2Outputs": {
+   "file": "Mathlib/Computability/TuringMachine/Computable.lean",
+   "module": "Mathlib.Computability.TuringMachine.Computable",
+   "line": 126,
+   "end": 127,
+   "start": 125,
+   "kind": "def"
   },
   "Turing.TM2OutputsInTime": {
    "file": "Mathlib/Computability/TuringMachine/Computable.lean",
@@ -32841,6 +33188,14 @@
    "line": 118,
    "end": 123,
    "start": 117,
+   "kind": "def"
+  },
+  "Turing.idComputable": {
+   "file": "Mathlib/Computability/TuringMachine/Computable.lean",
+   "module": "Mathlib.Computability.TuringMachine.Computable",
+   "line": 260,
+   "end": 262,
+   "start": 259,
    "kind": "def"
   },
   "Turing.idComputableInPolyTime": {
@@ -34053,6 +34408,14 @@
    "start": 48,
    "kind": "def"
   },
+  "ZFSet.Definable": {
+   "file": "Mathlib/SetTheory/ZFC/Basic.lean",
+   "module": "Mathlib.SetTheory.ZFC.Basic",
+   "line": 71,
+   "end": 75,
+   "start": 68,
+   "kind": "class"
+  },
   "ZFSet.Hereditarily": {
    "file": "Mathlib/SetTheory/ZFC/Basic.lean",
    "module": "Mathlib.SetTheory.ZFC.Basic",
@@ -34220,6 +34583,14 @@
    "end": 189,
    "start": 189,
    "kind": "lemma"
+  },
+  "ZFSet.funs": {
+   "file": "Mathlib/SetTheory/ZFC/Basic.lean",
+   "module": "Mathlib.SetTheory.ZFC.Basic",
+   "line": 708,
+   "end": 709,
+   "start": 707,
+   "kind": "def"
   },
   "ZFSet.hereditarily_iff": {
    "file": "Mathlib/SetTheory/ZFC/Basic.lean",
@@ -34468,6 +34839,14 @@
    "end": 238,
    "start": 236,
    "kind": "theorem"
+  },
+  "ZFSet.omega": {
+   "file": "Mathlib/SetTheory/ZFC/Basic.lean",
+   "module": "Mathlib.SetTheory.ZFC.Basic",
+   "line": 340,
+   "end": 341,
+   "start": 339,
+   "kind": "def"
   },
   "ZFSet.omega_succ": {
    "file": "Mathlib/SetTheory/ZFC/Basic.lean",
@@ -36904,12 +37283,44 @@
    "start": 208,
    "kind": "theorem"
   },
+  "exists_orderEmbedding_covby_of_forall_covby_finite": {
+   "file": "Mathlib/Order/KonigLemma.lean",
+   "module": "Mathlib.Order.KonigLemma",
+   "line": 72,
+   "end": 75,
+   "start": 71,
+   "kind": "theorem"
+  },
+  "exists_orderEmbedding_covby_of_forall_covby_finite_of_bot": {
+   "file": "Mathlib/Order/KonigLemma.lean",
+   "module": "Mathlib.Order.KonigLemma",
+   "line": 78,
+   "end": 80,
+   "start": 77,
+   "kind": "theorem"
+  },
   "exists_perfect_nonempty_of_isClosed_of_not_countable": {
    "file": "Mathlib/Topology/Perfect.lean",
    "module": "Mathlib.Topology.Perfect",
    "line": 259,
    "end": 269,
    "start": 258,
+   "kind": "theorem"
+  },
+  "exists_seq_covby_of_forall_covby_finite": {
+   "file": "Mathlib/Order/KonigLemma.lean",
+   "module": "Mathlib.Order.KonigLemma",
+   "line": 64,
+   "end": 69,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "exists_seq_forall_proj_of_forall_finite": {
+   "file": "Mathlib/Order/KonigLemma.lean",
+   "module": "Mathlib.Order.KonigLemma",
+   "line": 108,
+   "end": 153,
+   "start": 95,
    "kind": "theorem"
   },
   "exists_subset_iUnion_closed_subset": {

@@ -5295,6 +5295,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Cardinal.mul_eq_max",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Cardinal/Arithmetic.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:cardinal-absorption"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Cardinal.mul_eq_max_of_aleph0_le_left",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Cardinal/Arithmetic.lean",
@@ -6618,6 +6631,19 @@
   "labels": [
    "prop:quasi-complete",
    "prop:tvs-totally-bounded-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Classical.allZFSetDefinable",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/ZFC/Basic.lean",
+  "kind": "def",
+  "line": 154,
+  "labels": [
+   "rem:zfset-mathlib"
   ],
   "sha256": null,
   "group": 2,
@@ -9846,6 +9872,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CovBy",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Defs/PartialOrder.lean",
+  "kind": "def",
+  "line": 160,
+  "labels": [
+   "thm:koenig-ordered-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "DFA",
   "source": "mathlib",
   "file": "Mathlib/Computability/DFA.lean",
@@ -9963,6 +10002,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "DFA.inter",
+  "source": "mathlib",
+  "file": "Mathlib/Computability/DFA.lean",
+  "kind": "def",
+  "line": 319,
+  "labels": [
+   "prop:regular-language-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "DFA.pumping_lemma",
   "source": "mathlib",
   "file": "Mathlib/Computability/DFA.lean",
@@ -9976,6 +10028,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "DFA.toNFA",
+  "source": "mathlib",
+  "file": "Mathlib/Computability/NFA.lean",
+  "kind": "def",
+  "line": 330,
+  "labels": [
+   "thm:subset-construction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "DFA.toNFA_correct",
   "source": "mathlib",
   "file": "Mathlib/Computability/NFA.lean",
@@ -9983,6 +10048,19 @@
   "line": 347,
   "labels": [
    "thm:subset-construction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DFA.union",
+  "source": "mathlib",
+  "file": "Mathlib/Computability/DFA.lean",
+  "kind": "def",
+  "line": 289,
+  "labels": [
+   "prop:regular-language-closure"
   ],
   "sha256": null,
   "group": 2,
@@ -13350,6 +13428,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FirstOrder.Field.FieldAxiom.toProp",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Algebra/Field/Basic.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "prop:models-of-acf"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FirstOrder.Field.FieldAxiom.toSentence",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Algebra/Field/Basic.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:theory-acf"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FirstOrder.Field.charP_iff_model_fieldOfChar",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Algebra/Field/CharP.lean",
@@ -13368,6 +13472,19 @@
   "file": "Mathlib/ModelTheory/Algebra/Field/CharP.lean",
   "kind": "theorem",
   "line": 90,
+  "labels": [
+   "prop:models-of-acf"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FirstOrder.Field.compatibleRingOfModelField",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Algebra/Field/Basic.lean",
+  "kind": "abbrev",
+  "line": 139,
   "labels": [
    "prop:models-of-acf"
   ],
@@ -13422,6 +13539,19 @@
   "line": 181,
   "labels": [
    "thm:lefschetz-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FirstOrder.Field.genericMonicPoly",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:theory-acf"
   ],
   "sha256": null,
   "group": 2,
@@ -13689,6 +13819,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FirstOrder.Language.BoundedFormula.castLE",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Syntax.lean",
+  "kind": "def",
+  "line": 412,
+  "labels": [
+   "def:first-order-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FirstOrder.Language.BoundedFormula.constantsVarsEquiv",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Syntax.lean",
@@ -13845,6 +13988,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FirstOrder.Language.BoundedFormula.liftAt",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Syntax.lean",
+  "kind": "def",
+  "line": 488,
+  "labels": [
+   "def:first-order-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FirstOrder.Language.BoundedFormula.listEncode",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Encoding.lean",
@@ -13865,6 +14021,19 @@
   "line": 287,
   "labels": [
    "lem:unique-readability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormula.mapTermRel",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Syntax.lean",
+  "kind": "def",
+  "line": 477,
+  "labels": [
+   "def:first-order-formula"
   ],
   "sha256": null,
   "group": 2,
@@ -14074,6 +14243,19 @@
   "line": 271,
   "labels": [
    "prop:satisfaction-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FirstOrder.Language.BoundedFormula.relabel",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Syntax.lean",
+  "kind": "def",
+  "line": 548,
+  "labels": [
+   "def:first-order-formula"
   ],
   "sha256": null,
   "group": 2,
@@ -15334,6 +15516,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FirstOrder.Language.Formula.relabel",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Syntax.lean",
+  "kind": "def",
+  "line": 751,
+  "labels": [
+   "def:first-order-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FirstOrder.Language.Functions.term",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Syntax.lean",
@@ -15715,6 +15910,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FirstOrder.Language.LEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/LanguageMap.lean",
+  "kind": "structure",
+  "line": 279,
+  "labels": [
+   "def:language-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FirstOrder.Language.LHom",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/LanguageMap.lean",
@@ -15759,6 +15967,32 @@
   "file": "Mathlib/ModelTheory/LanguageMap.lean",
   "kind": "class",
   "line": 199,
+  "labels": [
+   "def:language-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FirstOrder.Language.LHom.addConstants",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/LanguageMap.lean",
+  "kind": "def",
+  "line": 409,
+  "labels": [
+   "def:language-expansion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FirstOrder.Language.LHom.comp",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/LanguageMap.lean",
+  "kind": "def",
+  "line": 112,
   "labels": [
    "def:language-expansion"
   ],
@@ -17388,6 +17622,19 @@
   "line": 122,
   "labels": [
    "prop:term-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FirstOrder.Language.Term.relabel",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Syntax.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "def:first-order-formula"
   ],
   "sha256": null,
   "group": 2,
@@ -19919,6 +20166,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FirstOrder.Ring.addFunc",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
+  "kind": "abbrev",
+  "line": 79,
+  "labels": [
+   "def:language-of-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FirstOrder.Ring.card_ring",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
@@ -19945,6 +20205,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FirstOrder.Ring.compatibleRingOfRingStructure",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
+  "kind": "abbrev",
+  "line": 304,
+  "labels": [
+   "prop:models-of-acf"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FirstOrder.Ring.languageEquivEquivRingEquiv",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
@@ -19958,6 +20231,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "FirstOrder.Ring.mulFunc",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
+  "kind": "abbrev",
+  "line": 83,
+  "labels": [
+   "def:language-of-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "FirstOrder.Ring.mvPolynomial_zeroLocus_definable",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Algebra/Ring/Definability.lean",
@@ -19965,6 +20251,32 @@
   "line": 30,
   "labels": [
    "prop:polynomial-zero-sets-definable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FirstOrder.Ring.negFunc",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
+  "kind": "abbrev",
+  "line": 87,
+  "labels": [
+   "def:language-of-rings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FirstOrder.Ring.oneFunc",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
+  "kind": "abbrev",
+  "line": 95,
+  "labels": [
+   "def:language-of-rings"
   ],
   "sha256": null,
   "group": 2,
@@ -19991,6 +20303,19 @@
   "line": 55,
   "labels": [
    "prop:ring-terms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FirstOrder.Ring.zeroFunc",
+  "source": "mathlib",
+  "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
+  "kind": "abbrev",
+  "line": 91,
+  "labels": [
+   "def:language-of-rings"
   ],
   "sha256": null,
   "group": 2,
@@ -26987,6 +27312,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsRegularCardinalOrder",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean",
+  "kind": "class",
+  "line": 49,
+  "labels": [
+   "prop:club-enumeration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsRightUniformGroup",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
@@ -27580,6 +27918,19 @@
   "line": 324,
   "labels": [
    "prop:stationary-basics"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsStronglyAtomic",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Atoms.lean",
+  "kind": "class",
+  "line": 321,
+  "labels": [
+   "thm:koenig-ordered-sets"
   ],
   "sha256": null,
   "group": 2,
@@ -28560,6 +28911,19 @@
   "line": 251,
   "labels": [
    "def:context-free-grammar"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Language.IsContextFree.reverse",
+  "source": "mathlib",
+  "file": "Mathlib/Computability/ContextFreeGrammar.lean",
+  "kind": "theorem",
+  "line": 354,
+  "labels": [
+   "thm:context-free-reversal"
   ],
   "sha256": null,
   "group": 2,
@@ -33233,6 +33597,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "NFA.toεNFA",
+  "source": "mathlib",
+  "file": "Mathlib/Computability/EpsilonNFA.lean",
+  "kind": "def",
+  "line": 327,
+  "labels": [
+   "thm:subset-construction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "NFA.toεNFA_correct",
   "source": "mathlib",
   "file": "Mathlib/Computability/EpsilonNFA.lean",
@@ -34226,6 +34603,32 @@
   "line": 48,
   "labels": [
    "prop:pairing-function-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.rfind",
+  "source": "mathlib",
+  "file": "Mathlib/Computability/Partrec.lean",
+  "kind": "def",
+  "line": 87,
+  "labels": [
+   "def:partial-recursive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.rfindOpt",
+  "source": "mathlib",
+  "file": "Mathlib/Computability/Partrec.lean",
+  "kind": "def",
+  "line": 131,
+  "labels": [
+   "prop:partial-recursive-closure"
   ],
   "sha256": null,
   "group": 2,
@@ -36916,6 +37319,19 @@
   "line": 70,
   "labels": [
    "lem:one-point-extension-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Order.isNormal_enum_iff_dirSupClosed",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "prop:club-enumeration"
   ],
   "sha256": null,
   "group": 2,
@@ -41237,6 +41653,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "OrdinalApprox.gfp_mem_range_gfpApprox",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "thm:fixed-points-iteration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "OrdinalApprox.lfpApprox",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean",
@@ -41385,6 +41814,19 @@
   "file": "Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean",
   "kind": "theorem",
   "line": 87,
+  "labels": [
+   "thm:fixed-points-iteration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrdinalApprox.lfp_mem_range_lfpApprox",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean",
+  "kind": "theorem",
+  "line": 225,
   "labels": [
    "thm:fixed-points-iteration"
   ],
@@ -48256,6 +48698,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+  "kind": "structure",
+  "line": 93,
+  "labels": [
+   "def:locally-finite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Connected",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "structure",
+  "line": 359,
+  "labels": [
+   "def:locally-finite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.LocallyFinite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+  "kind": "abbrev",
+  "line": 383,
+  "labels": [
+   "def:locally-finite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean",
+  "kind": "inductive",
+  "line": 55,
+  "labels": [
+   "def:locally-finite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.IsPath",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+  "kind": "structure",
+  "line": 73,
+  "labels": [
+   "def:locally-finite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.nonempty_ends_of_infinite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean",
+  "kind": "lemma",
+  "line": 48,
+  "labels": [
+   "thm:koenig-infinity-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.nonempty_hom_of_forall_finite_subgraph_hom",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:countable-graph-colouring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.structure",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Graph.lean",
@@ -54056,6 +54589,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Turing.TM2Computable",
+  "source": "mathlib",
+  "file": "Mathlib/Computability/TuringMachine/Computable.lean",
+  "kind": "structure",
+  "line": 151,
+  "labels": [
+   "def:turing-computable-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Turing.TM2ComputableInPolyTime",
   "source": "mathlib",
   "file": "Mathlib/Computability/TuringMachine/Computable.lean",
@@ -54076,6 +54622,19 @@
   "line": 161,
   "labels": [
    "def:polynomial-time-computable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Turing.TM2Outputs",
+  "source": "mathlib",
+  "file": "Mathlib/Computability/TuringMachine/Computable.lean",
+  "kind": "def",
+  "line": 126,
+  "labels": [
+   "def:turing-computable-words"
   ],
   "sha256": null,
   "group": 2,
@@ -54392,6 +54951,19 @@
   "line": 118,
   "labels": [
    "def:polynomial-time-computable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Turing.idComputable",
+  "source": "mathlib",
+  "file": "Mathlib/Computability/TuringMachine/Computable.lean",
+  "kind": "def",
+  "line": 260,
+  "labels": [
+   "def:turing-computable-words"
   ],
   "sha256": null,
   "group": 2,
@@ -56374,6 +56946,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ZFSet.Definable",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/ZFC/Basic.lean",
+  "kind": "class",
+  "line": 71,
+  "labels": [
+   "rem:zfset-mathlib"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ZFSet.Hereditarily",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/ZFC/Basic.lean",
@@ -56644,6 +57229,19 @@
   "line": 189,
   "labels": [
    "thm:zfc-axioms-model"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZFSet.funs",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/ZFC/Basic.lean",
+  "kind": "def",
+  "line": 708,
+  "labels": [
+   "prop:kuratowski-pairs"
   ],
   "sha256": null,
   "group": 2,
@@ -57051,6 +57649,19 @@
   "file": "Mathlib/SetTheory/ZFC/Basic.lean",
   "kind": "theorem",
   "line": 237,
+  "labels": [
+   "thm:zfc-axioms-model"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZFSet.omega",
+  "source": "mathlib",
+  "file": "Mathlib/SetTheory/ZFC/Basic.lean",
+  "kind": "def",
+  "line": 340,
   "labels": [
    "thm:zfc-axioms-model"
   ],
@@ -60957,6 +61568,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_orderEmbedding_covby_of_forall_covby_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Order/KonigLemma.lean",
+  "kind": "theorem",
+  "line": 72,
+  "labels": [
+   "thm:koenig-ordered-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_orderEmbedding_covby_of_forall_covby_finite_of_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Order/KonigLemma.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "thm:koenig-ordered-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_perfect_nonempty_of_isClosed_of_not_countable",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
@@ -60964,6 +61601,32 @@
   "line": 259,
   "labels": [
    "cor:perfect-subset-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_seq_covby_of_forall_covby_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Order/KonigLemma.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "thm:koenig-ordered-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_seq_forall_proj_of_forall_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Order/KonigLemma.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "cor:koenig-inverse-sequences"
   ],
   "sha256": null,
   "group": 2,
