@@ -7246,6 +7246,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.nonemptyCompacts_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 988,
+  "labels": [
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.piMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -19534,6 +19547,201 @@
   "review": "Mathlib"
  },
  {
+  "decl": "GromovHausdorff.GHSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:gromov-hausdorff-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.compactSpace_optimalGHCoupling",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean",
+  "kind": "instance",
+  "line": 502,
+  "labels": [
+   "thm:gromov-hausdorff-realised"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.dist_ghDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "def:gromov-hausdorff-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.ghDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "def",
+  "line": 178,
+  "labels": [
+   "def:gromov-hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.ghDist_eq_hausdorffDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 379,
+  "labels": [
+   "thm:gromov-hausdorff-realised"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.ghDist_le_hausdorffDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "def:gromov-hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.ghDist_le_of_approx_subsets",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 540,
+  "labels": [
+   "prop:gromov-hausdorff-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.hausdorffDist_optimal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 240,
+  "labels": [
+   "thm:gromov-hausdorff-realised"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.isometry_optimalGHInjl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean",
+  "kind": "theorem",
+  "line": 489,
+  "labels": [
+   "thm:gromov-hausdorff-realised"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.isometry_optimalGHInjr",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean",
+  "kind": "theorem",
+  "line": 497,
+  "labels": [
+   "thm:gromov-hausdorff-realised"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.toGHSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "def:gromov-hausdorff-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.toGHSpace_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 521,
+  "labels": [
+   "prop:hyperspace-gromov-hausdorff"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.toGHSpace_eq_toGHSpace_iff_isometryEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "thm:gromov-hausdorff-realised"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.toGHSpace_lipschitz",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 517,
+  "labels": [
+   "prop:hyperspace-gromov-hausdorff"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "GromovHausdorff.totallyBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/GromovHausdorff.lean",
+  "kind": "theorem",
+  "line": 737,
+  "labels": [
+   "thm:gromov-precompactness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "GroupFilterBasis",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/FilterBasis.lean",
@@ -22553,6 +22761,19 @@
   "line": 707,
   "labels": [
    "thm:tube-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.nhds_hausdorff_eq_nhds_vietoris",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "thm:hausdorff-vietoris"
   ],
   "sha256": null,
   "group": 2,
@@ -30218,6 +30439,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.GlueSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 466,
+  "labels": [
+   "def:glued-metric-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.HasCoveringExponent",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/CoveringExponent.lean",
@@ -30251,6 +30485,19 @@
   "line": 67,
   "labels": [
    "prop:covering-exponents"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.InductiveLimit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 582,
+  "labels": [
+   "thm:metric-direct-limit"
   ],
   "sha256": null,
   "group": 2,
@@ -30556,6 +30803,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.Sigma.completeSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 435,
+  "labels": [
+   "thm:metric-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Sigma.dist_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "thm:metric-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Sigma.isOpen_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 381,
+  "labels": [
+   "thm:metric-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Sigma.isometry_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 431,
+  "labels": [
+   "thm:metric-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Sigma.metricSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 410,
+  "labels": [
+   "thm:metric-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Sigma.one_le_dist_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 340,
+  "labels": [
+   "thm:metric-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.Snowflaking",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Snowflaking.lean",
@@ -30668,6 +30993,19 @@
   "line": 255,
   "labels": [
    "prop:snowflake"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.Sum.mem_uniformity_iff_glueDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:glued-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -31247,6 +31585,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.dense_iUnion_range_toInductiveLimit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 619,
+  "labels": [
+   "thm:metric-direct-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.dense_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
@@ -31436,6 +31787,19 @@
   "line": 631,
   "labels": [
    "prop:metric-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.exists_edist_lt_of_hausdorffEDist_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "prop:hausdorff-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -31664,6 +32028,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.glueDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 70,
+  "labels": [
+   "def:glued-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.glueDist_glued_points",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:glued-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.glueMetricApprox",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 183,
+  "labels": [
+   "prop:glued-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.gluePremetric",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 458,
+  "labels": [
+   "prop:glued-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.hasBasis_nhdsSet_cthickening",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
@@ -31684,6 +32100,201 @@
   "line": 445,
   "labels": [
    "thm:compact-thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "def",
+  "line": 663,
+  "labels": [
+   "def:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffDist_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 785,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffDist_le_diam",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 739,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "def",
+  "line": 261,
+  "labels": [
+   "def:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 395,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 277,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_iUnion_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 429,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 333,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_le_of_infEDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_ne_top_of_nonempty_of_bounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 671,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_prod_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 441,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_self",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_triangle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.hausdorffEDist_zero_iff_closure_eq_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "prop:hausdorff-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -31736,6 +32347,45 @@
   "line": 522,
   "labels": [
    "prop:distance-to-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.infDist_le_infDist_add_hausdorffDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 776,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.infEDist_le_hausdorffEDist_of_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "prop:hausdorff-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.infEDist_le_infEDist_add_hausdorffEDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "prop:hausdorff-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -32238,6 +32888,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.separableSpaceInductiveLimit_of_separableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 628,
+  "labels": [
+   "thm:metric-direct-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.sphere",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
@@ -32401,6 +33064,110 @@
   "line": 603,
   "labels": [
    "prop:thickenings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toGlueL",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 474,
+  "labels": [
+   "def:glued-metric-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toGlueL_isometry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 498,
+  "labels": [
+   "prop:glued-metric-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toGlueR",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 478,
+  "labels": [
+   "def:glued-metric-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toGlueR_isometry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 501,
+  "labels": [
+   "prop:glued-metric-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toGlue_commute",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 489,
+  "labels": [
+   "prop:glued-metric-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toInductiveLimit",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "def",
+  "line": 590,
+  "labels": [
+   "thm:metric-direct-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toInductiveLimit_commute",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 605,
+  "labels": [
+   "thm:metric-direct-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Metric.toInductiveLimit_isometry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
+  "kind": "theorem",
+  "line": 597,
+  "labels": [
+   "thm:metric-direct-limit"
   ],
   "sha256": null,
   "group": 2,
@@ -44800,6 +45567,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PseudoEMetricSpace.hausdorff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "abbrev",
+  "line": 64,
+  "labels": [
+   "thm:hausdorff-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PseudoMetricSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
@@ -49730,6 +50510,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.Closeds.edist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "def:hausdorff-metric"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Closeds.instCompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "instance",
+  "line": 115,
+  "labels": [
+   "thm:hausdorff-metric-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Closeds.lipschitz_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Closeds.lipschitz_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 211,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Closeds.totallyBounded_subsets_of_totallyBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "thm:hausdorff-metric-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.Countable.to_separableSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -50264,6 +51109,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.IsTopologicalBasis.nonemptyCompacts",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 935,
+  "labels": [
+   "prop:vietoris-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.IsTopologicalBasis.open_eq_sUnion'",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -50375,6 +51233,430 @@
   "line": 1094,
   "labels": [
    "prop:basis-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.closure_finite_subsets",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 915,
+  "labels": [
+   "prop:vietoris-sets",
+   "thm:hausdorff-metric-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.compactSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1070,
+  "labels": [
+   "thm:hausdorff-metric-compact",
+   "thm:vietoris-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.completeSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 754,
+  "labels": [
+   "cor:hausdorff-vietoris",
+   "thm:hausdorff-metric-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.connectedSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1168,
+  "labels": [
+   "thm:vietoris-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.continuous_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 983,
+  "labels": [
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.discreteTopology_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1025,
+  "labels": [
+   "thm:vietoris-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "def:hausdorff-metric",
+   "thm:hausdorff-vietoris"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isClosedEmbedding_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 973,
+  "labels": [
+   "prop:hausdorff-metric-maps",
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isClosedEmbedding_toCloseds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 686,
+  "labels": [
+   "thm:hausdorff-metric-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isClosed_inter_nonempty_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 899,
+  "labels": [
+   "prop:vietoris-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isClosed_setOfPred_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1220,
+  "labels": [
+   "prop:vietoris-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isClosed_subsets_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 895,
+  "labels": [
+   "prop:vietoris-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isClosed_supersets",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 903,
+  "labels": [
+   "prop:vietoris-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isCompact_biUnion_coe_of_isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1064,
+  "labels": [
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isCompact_subsets_of_isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1060,
+  "labels": [
+   "thm:vietoris-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isEmbedding_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 965,
+  "labels": [
+   "cor:hausdorff-vietoris",
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isOpen_biUnion_coe_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 927,
+  "labels": [
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isOpen_setOfPred_disjoint_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 907,
+  "labels": [
+   "prop:vietoris-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isPreconnected_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1134,
+  "labels": [
+   "thm:vietoris-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.isometry_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.lipschitz_infDist",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.lipschitz_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 278,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.lipschitz_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "prop:hausdorff-metric-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.locallyCompactSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1088,
+  "labels": [
+   "thm:vietoris-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.locallyConnectedSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1175,
+  "labels": [
+   "thm:vietoris-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.orderClosedTopology_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1217,
+  "labels": [
+   "prop:vietoris-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.regularSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1042,
+  "labels": [
+   "thm:vietoris-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.secondCountableTopology_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1053,
+  "labels": [
+   "thm:vietoris-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.separableSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1108,
+  "labels": [
+   "cor:hausdorff-vietoris",
+   "thm:hausdorff-metric-compact",
+   "thm:vietoris-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.t2Space_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1035,
+  "labels": [
+   "thm:vietoris-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.topology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "instance",
+  "line": 852,
+  "labels": [
+   "def:vietoris-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NonemptyCompacts.totallyBounded_subsets_of_totallyBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 697,
+  "labels": [
+   "thm:hausdorff-metric-compact"
   ],
   "sha256": null,
   "group": 2,
@@ -50927,6 +52209,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.vietoris",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:vietoris-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.vietoris.continuous_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.vietoris.continuous_range_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.vietoris.continuous_union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.vietoris.isPreconnected_sUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 364,
+  "labels": [
+   "thm:vietoris-connected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.vietoris.subset_of_specializes",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 327,
+  "labels": [
+   "thm:vietoris-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsClosedEmbedding",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Induced.lean",
@@ -51064,6 +52424,19 @@
   "line": 274,
   "labels": [
    "prop:proper-map-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsClosedEmbedding.nonemptyCompacts_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1017,
+  "labels": [
+   "prop:vietoris-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -51494,6 +52867,19 @@
   "line": 164,
   "labels": [
    "prop:totally-disconnected-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsEmbedding.nonemptyCompacts_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1006,
+  "labels": [
+   "prop:vietoris-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -52159,6 +53545,19 @@
   "line": 172,
   "labels": [
    "prop:locally-path-connected-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsOpenEmbedding.nonemptyCompacts_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
+  "kind": "theorem",
+  "line": 1012,
+  "labels": [
+   "prop:vietoris-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -54243,6 +55642,19 @@
   "labels": [
    "cor:uniform-homomorphisms",
    "def:uniform-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformContinuous.nonemptyCompacts_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Closeds.lean",
+  "kind": "theorem",
+  "line": 729,
+  "labels": [
+   "prop:hausdorff-metric-maps"
   ],
   "sha256": null,
   "group": 2,

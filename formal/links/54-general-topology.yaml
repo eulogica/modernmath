@@ -4276,3 +4276,217 @@ prop:snowflake:
       instances without names in the same file. The first four declarations are item (2), where the two
       formulas for the distances are the Hölder conditions, and the others are item (3).
     checked: 2026-12-22
+
+# Hausdorff distance, Vietoris topology, gluing of metric spaces, Gromov-Hausdorff distance.
+
+def:hausdorff-distance:
+  - decl: [Metric.hausdorffEDist, Metric.hausdorffDist]
+    match: definition
+    note: >-
+      Mathlib defines the distance for all subsets of an extended pseudometric space, with values in
+      [0,∞]. The second declaration is the real number that belongs to it, which is 0 if the distance is
+      infinite.
+    checked: 2026-12-22
+
+prop:hausdorff-distance:
+  - decl: [Metric.hausdorffEDist_le_of_infEDist, Metric.infEDist_le_hausdorffEDist_of_mem, Metric.exists_edist_lt_of_hausdorffEDist_lt, Metric.hausdorffEDist_self, Metric.hausdorffEDist_comm, Metric.hausdorffEDist_triangle, Metric.hausdorffEDist_zero_iff_closure_eq_closure, Metric.hausdorffEDist_closure, Metric.hausdorffDist_le_diam, Metric.hausdorffEDist_ne_top_of_nonempty_of_bounded, Metric.infEDist_le_infEDist_add_hausdorffEDist, Metric.hausdorffEDist_image, Metric.hausdorffEDist_singleton, Metric.hausdorffEDist_iUnion_le, Metric.hausdorffEDist_prod_le]
+    match: same
+    note: >-
+      The first three declarations are item (1), the next three are item (2), then two are item (3), two
+      are item (4), one is item (5), two are item (6) and two are item (7).
+    checked: 2026-12-22
+
+def:hausdorff-metric:
+  - decl: [TopologicalSpace.Closeds.edist_eq, TopologicalSpace.NonemptyCompacts.dist_eq]
+    match: definition
+    note: >-
+      Mathlib has an extended metric on the set of all closed subsets and a metric on the set of
+      nonempty compact subsets. The declarations say that both are the Hausdorff distance.
+    checked: 2026-12-22
+
+prop:hausdorff-metric-maps:
+  - decl: [TopologicalSpace.NonemptyCompacts.isometry_singleton, TopologicalSpace.NonemptyCompacts.isClosedEmbedding_singleton, Metric.infDist_le_infDist_add_hausdorffDist, TopologicalSpace.NonemptyCompacts.lipschitz_infDist, TopologicalSpace.Closeds.lipschitz_sup, TopologicalSpace.NonemptyCompacts.lipschitz_sup, TopologicalSpace.Closeds.lipschitz_prod, TopologicalSpace.NonemptyCompacts.lipschitz_prod, UniformContinuous.nonemptyCompacts_map, Metric.hausdorffDist_image]
+    match: same
+    note: >-
+      Two declarations each are the items (1) to (5). Where there are two versions, the first one is for
+      all closed subsets, with the extended Hausdorff distance, and the second one is for nonempty
+      compact subsets.
+    checked: 2026-12-22
+
+thm:hausdorff-metric-complete:
+  - decl: [TopologicalSpace.Closeds.instCompleteSpace, TopologicalSpace.NonemptyCompacts.isClosedEmbedding_toCloseds, TopologicalSpace.NonemptyCompacts.completeSpace_iff]
+    match: general
+    note: >-
+      Mathlib states item (1) for the space of all closed subsets with the extended Hausdorff distance.
+      The nonempty bounded closed sets are a closed subset of it, because a set at finite distance from
+      a nonempty bounded set is nonempty and bounded. The second declaration is the first part of item
+      (2), and the last one contains the rest.
+    checked: 2026-12-22
+
+thm:hausdorff-metric-compact:
+  - decl: [TopologicalSpace.NonemptyCompacts.closure_finite_subsets, TopologicalSpace.NonemptyCompacts.separableSpace_iff, TopologicalSpace.Closeds.totallyBounded_subsets_of_totallyBounded, TopologicalSpace.NonemptyCompacts.totallyBounded_subsets_of_totallyBounded, TopologicalSpace.NonemptyCompacts.compactSpace_iff]
+    match: same
+    note: >-
+      The first two declarations are item (1), the next two are item (2), and the last one is item (3).
+      Mathlib states the total boundedness for the closed, or nonempty compact, subsets of a totally
+      bounded set, and for closed subsets it includes the empty set.
+    checked: 2026-12-22
+
+def:vietoris-topology:
+  - decl: [TopologicalSpace.vietoris, TopologicalSpace.NonemptyCompacts.topology]
+    match: definition
+    note: >-
+      Mathlib defines the topology on the set of all subsets of the space, and the set of nonempty
+      compact subsets carries the subspace topology.
+    checked: 2026-12-22
+
+prop:vietoris-sets:
+  - decl: [TopologicalSpace.IsTopologicalBasis.nonemptyCompacts, TopologicalSpace.NonemptyCompacts.isClosed_subsets_of_isClosed, TopologicalSpace.NonemptyCompacts.isClosed_inter_nonempty_of_isClosed, TopologicalSpace.NonemptyCompacts.isClosed_supersets, TopologicalSpace.NonemptyCompacts.closure_finite_subsets, TopologicalSpace.NonemptyCompacts.isClosed_setOfPred_mem, TopologicalSpace.NonemptyCompacts.orderClosedTopology_iff, TopologicalSpace.NonemptyCompacts.isOpen_setOfPred_disjoint_coe]
+    match: same
+    note: >-
+      The first declaration is item (1), the next three are item (2), one is item (3), and the last
+      three are item (4). An order-closed topology is one for which the relation ≤, here the inclusion,
+      is closed.
+    checked: 2026-12-22
+
+prop:vietoris-maps:
+  - decl: [TopologicalSpace.NonemptyCompacts.isEmbedding_singleton, TopologicalSpace.NonemptyCompacts.isClosedEmbedding_singleton, Continuous.nonemptyCompacts_map, Topology.IsEmbedding.nonemptyCompacts_map, Topology.IsOpenEmbedding.nonemptyCompacts_map, Topology.IsClosedEmbedding.nonemptyCompacts_map, TopologicalSpace.vietoris.continuous_union, TopologicalSpace.NonemptyCompacts.continuous_prod, TopologicalSpace.vietoris.continuous_range_of_finite, TopologicalSpace.vietoris.continuous_iff, TopologicalSpace.NonemptyCompacts.isCompact_biUnion_coe_of_isCompact, TopologicalSpace.NonemptyCompacts.isOpen_biUnion_coe_of_isOpen]
+    match: same
+    note: >-
+      The first two declarations are item (1), the next four are item (2), then two are item (3), one is
+      item (4), one is item (5) and two are item (6). The union, the map of item (4) and the criterion
+      of item (5) are stated for the Vietoris topology on the set of all subsets.
+    checked: 2026-12-22
+
+thm:vietoris-compact:
+  - decl: [TopologicalSpace.NonemptyCompacts.compactSpace_iff, TopologicalSpace.NonemptyCompacts.isCompact_subsets_of_isCompact, TopologicalSpace.NonemptyCompacts.locallyCompactSpace_iff]
+    match: same
+    note: >-
+      The second declaration says that the nonempty compact subsets of a compact set form a compact set,
+      which is a case of the first step of the proof.
+    checked: 2026-12-22
+
+thm:vietoris-separation:
+  - decl: [TopologicalSpace.NonemptyCompacts.t2Space_iff, TopologicalSpace.NonemptyCompacts.regularSpace_iff, TopologicalSpace.NonemptyCompacts.discreteTopology_iff, TopologicalSpace.vietoris.subset_of_specializes, TopologicalSpace.NonemptyCompacts.secondCountableTopology_iff, TopologicalSpace.NonemptyCompacts.separableSpace_iff]
+    match: same
+    note: >-
+      The first three declarations are the first part of item (1). The fourth one implies that two
+      subsets of a T₁ space that have the same neighbourhoods for the Vietoris topology are equal, and
+      the last two are item (2).
+    checked: 2026-12-22
+
+thm:hausdorff-vietoris:
+  - decl: [IsCompact.nhds_hausdorff_eq_nhds_vietoris, PseudoEMetricSpace.hausdorff, TopologicalSpace.NonemptyCompacts.dist_eq]
+    match: general
+    note: >-
+      Mathlib states that a compact set has the same neighbourhoods for the Vietoris topology and for
+      the topology of the Hausdorff uniform structure, in the set of all subsets of a uniform space. The
+      second declaration says that this uniform structure comes from the Hausdorff distance if the space
+      is an extended pseudometric space.
+    checked: 2026-12-22
+
+cor:hausdorff-vietoris:
+  - decl: [TopologicalSpace.NonemptyCompacts.completeSpace_iff, TopologicalSpace.NonemptyCompacts.separableSpace_iff, TopologicalSpace.NonemptyCompacts.isEmbedding_singleton]
+    match: partial
+    note: >-
+      Mathlib does not state the result for metrizable spaces. It gives the metric for a given metric of
+      the space, and the declarations are the completeness, the separability and the embedding of the
+      space that are used in the proof.
+    checked: 2026-12-22
+
+thm:vietoris-connected:
+  - decl: [TopologicalSpace.vietoris.isPreconnected_sUnion, TopologicalSpace.NonemptyCompacts.connectedSpace_iff, TopologicalSpace.NonemptyCompacts.isPreconnected_Icc, TopologicalSpace.NonemptyCompacts.locallyConnectedSpace_iff]
+    match: same
+    note: >-
+      The declarations are the items (1) to (4) in this order. The first one is stated for sets of
+      arbitrary subsets.
+    checked: 2026-12-22
+
+def:glued-distance:
+  - decl: [Metric.glueDist]
+    match: definition
+    note: >-
+      Mathlib defines the distance for all maps and all real numbers ε, and the condition is an
+      assumption of the results.
+    checked: 2026-12-22
+
+prop:glued-distance:
+  - decl: [Metric.glueMetricApprox, Metric.gluePremetric, Metric.glueDist_glued_points, Metric.Sum.mem_uniformity_iff_glueDist]
+    match: same
+    note: >-
+      The first declaration is the metric for ε > 0, and the second one is the pseudometric for ε = 0,
+      where Mathlib assumes that Z is a metric space and that both maps are isometric. This is no
+      restriction, because Z can be replaced by its image in the product of the two spaces. The last
+      declaration says that the metric gives the uniform structure of the sum.
+    checked: 2026-12-22
+
+def:glued-metric-space:
+  - decl: [Metric.GlueSpace, Metric.toGlueL, Metric.toGlueR]
+    match: definition
+    checked: 2026-12-22
+
+prop:glued-metric-space:
+  - decl: [Metric.toGlueL_isometry, Metric.toGlueR_isometry, Metric.toGlue_commute]
+    match: same
+    checked: 2026-12-22
+
+thm:metric-sums:
+  - decl: [Metric.Sigma.metricSpace, Metric.Sigma.dist_ne, Metric.Sigma.isOpen_iff, Metric.Sigma.isometry_mk, Metric.Sigma.one_le_dist_of_ne, Metric.Sigma.completeSpace]
+    match: same
+    note: >-
+      The first five declarations are item (1), and the last one is item (2). In Mathlib the points of
+      the spaces are chosen by the axiom of choice, and some of the spaces may be empty.
+    checked: 2026-12-22
+
+thm:metric-direct-limit:
+  - decl: [Metric.InductiveLimit, Metric.toInductiveLimit, Metric.toInductiveLimit_isometry, Metric.toInductiveLimit_commute, Metric.dense_iUnion_range_toInductiveLimit, Metric.separableSpaceInductiveLimit_of_separableSpace]
+    match: same
+    note: >-
+      Mathlib states that the union of the images is dense. It is the whole space by the construction,
+      which is a quotient of the disjoint union.
+    checked: 2026-12-22
+
+def:gromov-hausdorff-distance:
+  - decl: [GromovHausdorff.ghDist, GromovHausdorff.ghDist_le_hausdorffDist]
+    match: definition
+    note: >-
+      Mathlib defines the distance as an infimum over isometric maps to the space of bounded sequences
+      of real numbers. The second declaration and the theorem on the infimum say that it is the infimum
+      over isometric maps to all metric spaces.
+    checked: 2026-12-22
+
+thm:gromov-hausdorff-realised:
+  - decl: [GromovHausdorff.hausdorffDist_optimal, GromovHausdorff.isometry_optimalGHInjl, GromovHausdorff.isometry_optimalGHInjr, GromovHausdorff.compactSpace_optimalGHCoupling, GromovHausdorff.ghDist_eq_hausdorffDist, GromovHausdorff.toGHSpace_eq_toGHSpace_iff_isometryEquiv]
+    match: same
+    note: >-
+      The first four declarations are item (1), and the fifth one is item (2). The last one is item (3)
+      together with the fact that the distance is a metric on the set of isometry classes, which is an
+      instance without a name in the same file.
+    checked: 2026-12-22
+
+prop:gromov-hausdorff-approximation:
+  - decl: [GromovHausdorff.ghDist_le_of_approx_subsets]
+    match: same
+    checked: 2026-12-22
+
+def:gromov-hausdorff-space:
+  - decl: [GromovHausdorff.GHSpace, GromovHausdorff.toGHSpace, GromovHausdorff.dist_ghDist]
+    match: definition
+    note: >-
+      Mathlib defines the space as the set of nonempty compact subsets of the space of bounded sequences
+      of real numbers up to isometry.
+    checked: 2026-12-22
+
+prop:hyperspace-gromov-hausdorff:
+  - decl: [GromovHausdorff.toGHSpace_lipschitz, GromovHausdorff.toGHSpace_continuous]
+    match: same
+    checked: 2026-12-22
+
+thm:gromov-precompactness:
+  - decl: [GromovHausdorff.totallyBounded]
+    match: same
+    note: >-
+      Mathlib assumes the condition on the balls for a sequence of radii that converges to 0. The
+      compactness of the closure follows from the completeness of the space, which is an instance
+      without a name in the same file.
+    checked: 2026-12-22
