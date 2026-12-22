@@ -82,6 +82,18 @@ sources:
     the works it comes from.
   license: CC BY 4.0
   author_endorsement: n/a
+- title: Ordinal notations and fundamental sequences
+  contributors:
+  - name: LogicArtificialis
+    role: editor
+  id: https://modernmath.com/mathematical-logic/ordinal-notations/
+  type: encyclopaedia entry
+  location: thm:fast-growing-domination (tag 93KG)
+  relationship: formalizes
+  note: An entry of ModernMath, whose own Lean library this is; each statement of the entry cites
+    the works it comes from.
+  license: CC BY 4.0
+  author_endorsement: n/a
 - title: The uniform boundedness principle and the open mapping theorem
   contributors:
   - name: LogicArtificialis
@@ -101,13 +113,16 @@ classification:
   - math.FA
   - math.LO
   msc2020:
+  - 03D20
+  - "03E10"
   - "03E15"
+  - 03F15
   - 46A08
   - 46A30
   - 54H05
 status:
-  scope: ModernMath's own Lean code for 2 entries of ModernMath, with 2 definitions and 14 statements
-    in statement files, of which 6 are proved in proof files and checked by lake comparator and
+  scope: ModernMath's own Lean code for 3 entries of ModernMath, with 4 definitions and 19 statements
+    in statement files, of which 11 are proved in proof files and checked by lake comparator and
     8 are stated with sorry. Other statements of ModernMath are linked to declarations of Mathlib
     or Tau Ceti that formalise them (formal/links/); that code is not part of this library.
   sorry_count: 0
@@ -129,6 +144,66 @@ status:
       label: prop:generically-ergodic-not-smooth
       tag: "9300"
       page: https://modernmath.com/latex/tag/9300.html
+  - declaration: ModernMath.ONote.fastGrowing_lt_fastGrowing
+    file: ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator/03-mathematical-logic/58-ordinal-notations.json
+    modernmath:
+      label: thm:fast-growing-domination
+      tag: 93KG
+      page: https://modernmath.com/latex/tag/93KG.html
+  - declaration: ModernMath.ONote.fastGrowing_lt_fastGrowingε₀
+    file: ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator/03-mathematical-logic/58-ordinal-notations.json
+    modernmath:
+      label: thm:fast-growing-domination
+      tag: 93KG
+      page: https://modernmath.com/latex/tag/93KG.html
+  - declaration: ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowing
+    file: ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator/03-mathematical-logic/58-ordinal-notations.json
+    modernmath:
+      label: thm:fast-growing-domination
+      tag: 93KG
+      page: https://modernmath.com/latex/tag/93KG.html
+  - declaration: ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowingε₀
+    file: ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator/03-mathematical-logic/58-ordinal-notations.json
+    modernmath:
+      label: thm:fast-growing-domination
+      tag: 93KG
+      page: https://modernmath.com/latex/tag/93KG.html
+  - declaration: ModernMath.ONote.fastGrowing_four_lt
+    file: ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator/03-mathematical-logic/58-ordinal-notations.json
+    modernmath:
+      label: thm:fast-growing-domination
+      tag: 93KG
+      page: https://modernmath.com/latex/tag/93KG.html
   - declaration: ModernMath.uniform_boundedness
     file: ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean
     sorry_count: 0
@@ -201,6 +276,44 @@ alignment:
     module: ModernMath/Statements/MathematicalLogic/BorelReducibility.lean
     status: proved
     note: proved in ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean; lake comparator
+      checks it against the statement file
+  - source: None
+    lean: ModernMath.ONote.coeffNorm
+    module: ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean
+    status: defined
+  - source: None
+    lean: ModernMath.ONote.height
+    module: ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean
+    status: defined
+  - source: thm:fast-growing-domination (tag 93KG)
+    lean: ModernMath.ONote.fastGrowing_lt_fastGrowing
+    module: ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean
+    status: proved
+    note: proved in ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean; lake comparator
+      checks it against the statement file
+  - source: thm:fast-growing-domination (tag 93KG)
+    lean: ModernMath.ONote.fastGrowing_lt_fastGrowingε₀
+    module: ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean
+    status: proved
+    note: proved in ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean; lake comparator
+      checks it against the statement file
+  - source: thm:fast-growing-domination (tag 93KG)
+    lean: ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowing
+    module: ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean
+    status: proved
+    note: proved in ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean; lake comparator
+      checks it against the statement file
+  - source: thm:fast-growing-domination (tag 93KG)
+    lean: ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowingε₀
+    module: ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean
+    status: proved
+    note: proved in ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean; lake comparator
+      checks it against the statement file
+  - source: thm:fast-growing-domination (tag 93KG)
+    lean: ModernMath.ONote.fastGrowing_four_lt
+    module: ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean
+    status: proved
+    note: proved in ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean; lake comparator
       checks it against the statement file
   - source: def:complemented-subspace (tag 501A)
     lean: ModernMath.IsComplementedSubspace

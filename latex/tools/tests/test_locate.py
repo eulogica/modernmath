@@ -3,6 +3,10 @@ declaration its namespace and tell whether it is exported (in a file of the modu
 system, inside a `public section`). An `end` closes what Lean closes: the block of a
 `mutual`, an anonymous or `meta` section, or one scope for each component of its name.
 
+Also of where it ends a declaration's statement and its code, which the ledger hashes
+and the sites show: the statement ends at its `:=`, its `where` or its first match
+alternative, and the code at the next line that starts at the left margin.
+
   python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'
 """
 import sys
@@ -111,6 +115,114 @@ end Tactic
 def after := 0
 """)
         self.assertEqual(found, {"Tactic.helper": True, "after": True})
+
+
+def excerpts(body):
+    """full name -> (statement, code), for a file with this body; the code runs from the
+    docstring to the declaration's last line, as formal/tools/ledger.py takes it."""
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "Test.lean"
+        path.write_text(body, encoding="utf-8")
+        lines, decls = locate.declarations(path)
+    out = {}
+    for full, _, i, _ in decls:
+        _, stmt, last, _, first = locate.excerpt(lines, i)
+        out[full] = stmt, "\n".join(lines[first:last + 1]).rstrip()
+    return out
+
+
+class Extents(unittest.TestCase):
+    def test_indented_alternatives(self):
+        # Mathlib's style indents the alternatives of a definition by pattern matching:
+        # the statement ends before the first, and the code after the last, not at the
+        # next `:=` (that of `height`) nor at the `end` of the namespace.
+        found = excerpts("""\
+namespace ModernMath.ONote
+
+/-- The largest coefficient of a notation. -/
+def coeffNorm : ONote → ℕ
+  | ONote.zero => 0
+  | ONote.oadd e n a => max (n : ℕ) (max (coeffNorm e) (coeffNorm a))
+
+/-- The height of a notation. -/
+def height : ONote → ℕ
+  | ONote.zero => 0
+  | ONote.oadd e _ a => max (height e + 1) (height a)
+
+theorem height_zero : height ONote.zero = 0 := rfl
+
+end ModernMath.ONote
+""")
+        self.assertEqual(found["ModernMath.ONote.coeffNorm"], (
+            "def coeffNorm : ONote → ℕ", """\
+/-- The largest coefficient of a notation. -/
+def coeffNorm : ONote → ℕ
+  | ONote.zero => 0
+  | ONote.oadd e n a => max (n : ℕ) (max (coeffNorm e) (coeffNorm a))"""))
+        self.assertEqual(found["ModernMath.ONote.height"][0], "def height : ONote → ℕ")
+        self.assertTrue(found["ModernMath.ONote.height"][1].endswith(
+            "  | ONote.oadd e _ a => max (height e + 1) (height a)"))
+        self.assertEqual(found["ModernMath.ONote.height_zero"][1],
+                         "theorem height_zero : height ONote.zero = 0 := rfl")
+
+    def test_alternatives_at_the_margin_and_constructors(self):
+        # Alternatives at the left margin belong to the code too; so do the constructors
+        # of an `inductive` without `where`, and its `deriving` clause.
+        found = excerpts("""\
+def pred : ℕ → ℕ
+| 0 => 0
+| n + 1 => n
+
+inductive Tree : Type
+  | leaf : Tree
+  | node : Tree → Tree → Tree
+  deriving DecidableEq
+
+def size : Tree → ℕ := fun _ => 0
+""")
+        self.assertEqual(found["pred"], ("def pred : ℕ → ℕ", "def pred : ℕ → ℕ\n| 0 => 0\n| n + 1 => n"))
+        self.assertEqual(found["Tree"], ("inductive Tree : Type", """\
+inductive Tree : Type
+  | leaf : Tree
+  | node : Tree → Tree → Tree
+  deriving DecidableEq"""))
+
+    def test_bars_that_are_not_alternatives(self):
+        # In a statement, a line may start with an absolute value `|x|`, and a `match` may
+        # have alternatives of its own; after the `:=`, the proof may match as it likes.
+        found = excerpts("""\
+theorem abs_sub_le (a b c : ℤ) :
+    |a - c| ≤ |a - b| + |b - c| := by
+  exact abs_sub_le a b c
+
+theorem shape_eq (n : ℕ) : Shape n = match n with
+    | 0 => Unit
+    | _ + 1 => Bool := by
+  cases n <;> rfl
+
+theorem zero_le' : ∀ n : ℕ, 0 ≤ n := fun
+  | 0 => le_rfl
+  | n + 1 => Nat.zero_le _
+
+theorem two_le (n : ℕ) (h : 2 ≤ n) : 1 ≤ n := by
+  induction h with
+  | refl => decide
+  | step _ ih => exact ih.trans (Nat.le_succ _)
+
+def last := 0
+""")
+        self.assertEqual(found["abs_sub_le"][0],
+                         "theorem abs_sub_le (a b c : ℤ) :\n    |a - c| ≤ |a - b| + |b - c|")
+        self.assertEqual(found["shape_eq"][0], """\
+theorem shape_eq (n : ℕ) : Shape n = match n with
+    | 0 => Unit
+    | _ + 1 => Bool""")
+        self.assertEqual(found["zero_le'"][0], "theorem zero_le' : ∀ n : ℕ, 0 ≤ n")
+        self.assertTrue(found["zero_le'"][1].endswith("  | n + 1 => Nat.zero_le _"))
+        self.assertEqual(found["two_le"][0], "theorem two_le (n : ℕ) (h : 2 ≤ n) : 1 ≤ n")
+        self.assertTrue(found["two_le"][1].endswith("  | step _ ih => exact ih.trans (Nat.le_succ _)"))
+        for name in ("abs_sub_le", "shape_eq", "zero_le'", "two_le"):
+            self.assertNotIn("def last", found[name][1], name)
 
 
 if __name__ == "__main__":

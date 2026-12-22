@@ -3,6 +3,30 @@
  "commit": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
  "note": "Where the declarations linked in formal/links/ are in the source of Mathlib at this commit, for the links to them; ModernMath copies none of their code.",
  "declarations": {
+  "AbsConvex": {
+   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.AbsConvex",
+   "line": 54,
+   "end": 54,
+   "start": 53,
+   "kind": "def"
+  },
+  "Absorbent": {
+   "file": "Mathlib/Topology/Bornology/Absorbs.lean",
+   "module": "Mathlib.Topology.Bornology.Absorbs",
+   "line": 59,
+   "end": 60,
+   "start": 58,
+   "kind": "def"
+  },
+  "Absorbs": {
+   "file": "Mathlib/Topology/Bornology/Absorbs.lean",
+   "module": "Mathlib.Topology.Bornology.Absorbs",
+   "line": 55,
+   "end": 56,
+   "start": 53,
+   "kind": "def"
+  },
   "AbstractCompletion.compareEquiv": {
    "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
    "module": "Mathlib.Topology.UniformSpace.AbstractCompletion",
@@ -526,6 +550,14 @@
     "Q1150180"
    ]
   },
+  "BaireSpace.instBarrelledSpace": {
+   "file": "Mathlib/Analysis/LocallyConvex/Barrelled.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Barrelled",
+   "line": 122,
+   "end": 151,
+   "start": 120,
+   "kind": "instance"
+  },
   "BaireSpace.of_completelyPseudoMetrizable": {
    "file": "Mathlib/Topology/Baire/CompleteMetrizable.lean",
    "module": "Mathlib.Topology.Baire.CompleteMetrizable",
@@ -561,6 +593,86 @@
    "wikidata": [
     "Q1052678"
    ]
+  },
+  "Balanced": {
+   "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Basic",
+   "line": 68,
+   "end": 69,
+   "start": 67,
+   "kind": "def"
+  },
+  "Balanced.add": {
+   "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Basic",
+   "line": 160,
+   "end": 161,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "Balanced.closure": {
+   "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Basic",
+   "line": 129,
+   "end": 131,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "Balanced.image": {
+   "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Basic",
+   "line": 169,
+   "end": 172,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "Balanced.interior": {
+   "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Basic",
+   "line": 270,
+   "end": 273,
+   "start": 269,
+   "kind": "theorem"
+  },
+  "Balanced.mulActionHom_preimage": {
+   "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Basic",
+   "line": 120,
+   "end": 123,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "Balanced.neg_mem_iff": {
+   "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Basic",
+   "line": 153,
+   "end": 155,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "Balanced.smul": {
+   "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Basic",
+   "line": 137,
+   "end": 138,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "Balanced.zero_mem": {
+   "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.BalancedCoreHull",
+   "line": 151,
+   "end": 153,
+   "start": 151,
+   "kind": "lemma"
+  },
+  "BarrelledSpace": {
+   "file": "Mathlib/Analysis/LocallyConvex/Barrelled.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Barrelled",
+   "line": 90,
+   "end": 93,
+   "start": 85,
+   "kind": "class"
   },
   "BddAbove": {
    "file": "Mathlib/Order/Bounds/Defs.lean",
@@ -629,6 +741,73 @@
    "start": 164,
    "kind": "theorem"
   },
+  "Bornology.IsVonNBounded": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 60,
+   "end": 61,
+   "start": 58,
+   "kind": "def",
+   "wikidata": [
+    "Q17003677"
+   ]
+  },
+  "Bornology.IsVonNBounded.add": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 123,
+   "end": 126,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "Bornology.IsVonNBounded.closure": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 267,
+   "end": 273,
+   "start": 266,
+   "kind": "theorem"
+  },
+  "Bornology.IsVonNBounded.image": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 194,
+   "end": 200,
+   "start": 193,
+   "kind": "theorem"
+  },
+  "Bornology.IsVonNBounded.neg": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 135,
+   "end": 137,
+   "start": 135,
+   "kind": "theorem"
+  },
+  "Bornology.IsVonNBounded.smul_tendsto_zero": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 206,
+   "end": 211,
+   "start": 206,
+   "kind": "theorem"
+  },
+  "Bornology.IsVonNBounded.subset": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 80,
+   "end": 81,
+   "start": 79,
+   "kind": "theorem"
+  },
+  "Bornology.IsVonNBounded.union": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 89,
+   "end": 90,
+   "start": 88,
+   "kind": "theorem"
+  },
   "Bornology.isBounded_pi_of_nonempty": {
    "file": "Mathlib/Topology/Bornology/Constructions.lean",
    "module": "Mathlib.Topology.Bornology.Constructions",
@@ -643,6 +822,30 @@
    "line": 155,
    "end": 156,
    "start": 154,
+   "kind": "theorem"
+  },
+  "Bornology.isVonNBounded_iUnion": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 103,
+   "end": 105,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "Bornology.isVonNBounded_iff": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 70,
+   "end": 71,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "Bornology.isVonNBounded_iff_smul_tendsto_zero": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 239,
+   "end": 243,
+   "start": 235,
    "kind": "theorem"
   },
   "BoundedContinuousFunction.exists_norm_eq_domRestrict_eq_of_closed": {
@@ -2368,7 +2571,7 @@
    "file": "Mathlib/SetTheory/Cardinal/Basic.lean",
    "module": "Mathlib.SetTheory.Cardinal.Basic",
    "line": 371,
-   "end": 379,
+   "end": 375,
    "start": 371,
    "kind": "lemma"
   },
@@ -2616,7 +2819,7 @@
    "file": "Mathlib/SetTheory/Cardinal/Aleph.lean",
    "module": "Mathlib.SetTheory.Cardinal.Aleph",
    "line": 614,
-   "end": 618,
+   "end": 616,
    "start": 614,
    "kind": "theorem"
   },
@@ -3099,6 +3302,14 @@
    "start": 251,
    "kind": "theorem"
   },
+  "CauchySeq.totallyBounded_range": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 771,
+   "end": 780,
+   "start": 770,
+   "kind": "theorem"
+  },
   "ClusterPt": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
    "module": "Mathlib.Topology.Defs.Filter",
@@ -3234,6 +3445,14 @@
    "end": 261,
    "start": 259,
    "kind": "instance"
+  },
+  "CompactConvergenceCLM": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/CompactConvergenceCLM.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.CompactConvergenceCLM",
+   "line": 54,
+   "end": 55,
+   "start": 53,
+   "kind": "abbrev"
   },
   "CompactExhaustion": {
    "file": "Mathlib/Topology/Compactness/SigmaCompact.lean",
@@ -3778,7 +3997,7 @@
    "file": "Mathlib/Computability/Halting.lean",
    "module": "Mathlib.Computability.Halting",
    "line": 64,
-   "end": 70,
+   "end": 65,
    "start": 63,
    "kind": "theorem"
   },
@@ -3786,7 +4005,7 @@
    "file": "Mathlib/Computability/Halting.lean",
    "module": "Mathlib.Computability.Halting",
    "line": 67,
-   "end": 70,
+   "end": 68,
    "start": 67,
    "kind": "theorem"
   },
@@ -3810,7 +4029,7 @@
    "file": "Mathlib/Computability/RE.lean",
    "module": "Mathlib.Computability.RE",
    "line": 204,
-   "end": 213,
+   "end": 206,
    "start": 204,
    "kind": "theorem"
   },
@@ -4510,6 +4729,14 @@
    "start": 437,
    "kind": "def"
   },
+  "ContinuousLinearEquiv.toCompactConvergenceCLM": {
+   "file": "Mathlib/Analysis/LocallyConvex/Montel.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Montel",
+   "line": 104,
+   "end": 122,
+   "start": 100,
+   "kind": "def"
+  },
   "ContinuousLinearMap.HasLeftInverse": {
    "file": "Mathlib/Analysis/Normed/Module/ContinuousInverse.lean",
    "module": "Mathlib.Analysis.Normed.Module.ContinuousInverse",
@@ -4805,6 +5032,14 @@
    "start": 169,
    "kind": "def"
   },
+  "ContinuousLinearMap.topologicalSpace": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/ContinuousLinearMap.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap",
+   "line": 71,
+   "end": 73,
+   "start": 69,
+   "kind": "instance"
+  },
   "ContinuousMap.exists_disjoint_nonempty_clopen_cover_of_mem_nhds_diagonal": {
    "file": "Mathlib/Topology/Separation/DisjointCover.lean",
    "module": "Mathlib.Topology.Separation.DisjointCover",
@@ -4916,6 +5151,14 @@
    "end": 892,
    "start": 884,
    "kind": "theorem"
+  },
+  "ContinuousSMul": {
+   "file": "Mathlib/Topology/Algebra/MulAction.lean",
+   "module": "Mathlib.Topology.Algebra.MulAction",
+   "line": 43,
+   "end": 46,
+   "start": 40,
+   "kind": "class"
   },
   "ContinuousWithinAt": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -5077,6 +5320,14 @@
    "line": 759,
    "end": 762,
    "start": 756,
+   "kind": "theorem"
+  },
+  "Convex.toWeakSpace_closure": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakSpace.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakSpace",
+   "line": 40,
+   "end": 57,
+   "start": 33,
    "kind": "theorem"
   },
   "Countable.LindelofSpace": {
@@ -5726,7 +5977,7 @@
    "file": "Mathlib/NumberTheory/Dioph.lean",
    "module": "Mathlib.NumberTheory.Dioph",
    "line": 366,
-   "end": 403,
+   "end": 382,
    "start": 366,
    "kind": "theorem"
   },
@@ -5830,7 +6081,7 @@
    "file": "Mathlib/NumberTheory/Dioph.lean",
    "module": "Mathlib.NumberTheory.Dioph",
    "line": 339,
-   "end": 357,
+   "end": 353,
    "start": 338,
    "kind": "theorem"
   },
@@ -7260,7 +7511,7 @@
    "file": "Mathlib/ModelTheory/Algebra/Field/Basic.lean",
    "module": "Mathlib.ModelTheory.Algebra.Field.Basic",
    "line": 41,
-   "end": 81,
+   "end": 50,
    "start": 38,
    "kind": "inductive"
   },
@@ -7380,7 +7631,7 @@
    "file": "Mathlib/ModelTheory/Syntax.lean",
    "module": "Mathlib.ModelTheory.Syntax",
    "line": 309,
-   "end": 321,
+   "end": 316,
    "start": 307,
    "kind": "inductive"
   },
@@ -7388,7 +7639,7 @@
    "file": "Mathlib/ModelTheory/Complexity.lean",
    "module": "Mathlib.ModelTheory.Complexity",
    "line": 49,
-   "end": 55,
+   "end": 52,
    "start": 47,
    "kind": "inductive"
   },
@@ -7404,7 +7655,7 @@
    "file": "Mathlib/ModelTheory/Complexity.lean",
    "module": "Mathlib.ModelTheory.Complexity",
    "line": 342,
-   "end": 347,
+   "end": 344,
    "start": 340,
    "kind": "inductive"
   },
@@ -7420,7 +7671,7 @@
    "file": "Mathlib/ModelTheory/Complexity.lean",
    "module": "Mathlib.ModelTheory.Complexity",
    "line": 118,
-   "end": 124,
+   "end": 121,
    "start": 116,
    "kind": "inductive"
   },
@@ -7428,7 +7679,7 @@
    "file": "Mathlib/ModelTheory/Complexity.lean",
    "module": "Mathlib.ModelTheory.Complexity",
    "line": 71,
-   "end": 77,
+   "end": 74,
    "start": 69,
    "kind": "inductive"
   },
@@ -7444,7 +7695,7 @@
    "file": "Mathlib/ModelTheory/Complexity.lean",
    "module": "Mathlib.ModelTheory.Complexity",
    "line": 330,
-   "end": 335,
+   "end": 332,
    "start": 328,
    "kind": "inductive"
   },
@@ -7460,7 +7711,7 @@
    "file": "Mathlib/ModelTheory/Semantics.lean",
    "module": "Mathlib.ModelTheory.Semantics",
    "line": 247,
-   "end": 259,
+   "end": 252,
    "start": 245,
    "kind": "def"
   },
@@ -7508,7 +7759,7 @@
    "file": "Mathlib/ModelTheory/Syntax.lean",
    "module": "Mathlib.ModelTheory.Syntax",
    "line": 403,
-   "end": 410,
+   "end": 408,
    "start": 401,
    "kind": "def"
   },
@@ -7580,7 +7831,7 @@
    "file": "Mathlib/ModelTheory/Encoding.lean",
    "module": "Mathlib.ModelTheory.Encoding",
    "line": 162,
-   "end": 180,
+   "end": 169,
    "start": 161,
    "kind": "def"
   },
@@ -7748,7 +7999,7 @@
    "file": "Mathlib/ModelTheory/Complexity.lean",
    "module": "Mathlib.ModelTheory.Complexity",
    "line": 203,
-   "end": 213,
+   "end": 208,
    "start": 201,
    "kind": "def"
   },
@@ -8772,7 +9023,7 @@
    "file": "Mathlib/ModelTheory/Syntax.lean",
    "module": "Mathlib.ModelTheory.Syntax",
    "line": 274,
-   "end": 283,
+   "end": 276,
    "start": 272,
    "kind": "def"
   },
@@ -9676,7 +9927,7 @@
    "file": "Mathlib/ModelTheory/Syntax.lean",
    "module": "Mathlib.ModelTheory.Syntax",
    "line": 79,
-   "end": 98,
+   "end": 81,
    "start": 77,
    "kind": "inductive"
   },
@@ -9708,7 +9959,7 @@
    "file": "Mathlib/ModelTheory/Encoding.lean",
    "module": "Mathlib.ModelTheory.Encoding",
    "line": 56,
-   "end": 92,
+   "end": 59,
    "start": 55,
    "kind": "def"
   },
@@ -9724,7 +9975,7 @@
    "file": "Mathlib/ModelTheory/Semantics.lean",
    "module": "Mathlib.ModelTheory.Semantics",
    "line": 69,
-   "end": 74,
+   "end": 71,
    "start": 68,
    "kind": "def"
   },
@@ -9756,7 +10007,7 @@
    "file": "Mathlib/ModelTheory/Syntax.lean",
    "module": "Mathlib.ModelTheory.Syntax",
    "line": 247,
-   "end": 261,
+   "end": 249,
    "start": 245,
    "kind": "def"
   },
@@ -9764,7 +10015,7 @@
    "file": "Mathlib/ModelTheory/Syntax.lean",
    "module": "Mathlib.ModelTheory.Syntax",
    "line": 104,
-   "end": 124,
+   "end": 106,
    "start": 102,
    "kind": "def"
   },
@@ -11369,7 +11620,7 @@
    "file": "Mathlib/ModelTheory/Arithmetic/Presburger/Basic.lean",
    "module": "Mathlib.ModelTheory.Arithmetic.Presburger.Basic",
    "line": 36,
-   "end": 46,
+   "end": 40,
    "start": 35,
    "kind": "inductive"
   },
@@ -11385,7 +11636,7 @@
    "file": "Mathlib/ModelTheory/Algebra/Ring/Basic.lean",
    "module": "Mathlib.ModelTheory.Algebra.Ring.Basic",
    "line": 50,
-   "end": 62,
+   "end": 56,
    "start": 48,
    "kind": "inductive"
   },
@@ -11725,7 +11976,7 @@
    "file": "Mathlib/Logic/Function/Basic.lean",
    "module": "Mathlib.Logic.Function.Basic",
    "line": 380,
-   "end": 397,
+   "end": 382,
    "start": 378,
    "kind": "theorem"
   },
@@ -13912,6 +14163,14 @@
    "start": 35,
    "kind": "lemma"
   },
+  "IsCompact.isVonNBounded": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 446,
+   "end": 451,
+   "start": 446,
+   "kind": "theorem"
+  },
   "IsCompact.lift'_closure_nhdsSet": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
    "module": "Mathlib.Topology.Separation.Regular",
@@ -15164,6 +15423,14 @@
    "start": 309,
    "kind": "lemma"
   },
+  "IsNormableSpace": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 300,
+   "end": 301,
+   "start": 292,
+   "kind": "class"
+  },
   "IsNowhereDense": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
    "module": "Mathlib.Topology.GDelta.Basic",
@@ -15732,7 +15999,7 @@
    "file": "Mathlib/NumberTheory/Dioph.lean",
    "module": "Mathlib.NumberTheory.Dioph",
    "line": 80,
-   "end": 87,
+   "end": 84,
    "start": 76,
    "kind": "inductive"
   },
@@ -17353,6 +17620,46 @@
    "start": 370,
    "kind": "def"
   },
+  "LinearMap.IsWeak.continuous_iff": {
+   "file": "Mathlib/Topology/Algebra/Module/IsWeak.lean",
+   "module": "Mathlib.Topology.Algebra.Module.IsWeak",
+   "line": 102,
+   "end": 104,
+   "start": 102,
+   "kind": "lemma"
+  },
+  "LinearMap.IsWeak.tendsto_iff_forall_eval_tendsto": {
+   "file": "Mathlib/Topology/Algebra/Module/IsWeak.lean",
+   "module": "Mathlib.Topology.Algebra.Module.IsWeak",
+   "line": 118,
+   "end": 121,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "LinearMap.SeparatingLeft": {
+   "file": "Mathlib/LinearAlgebra/SesquilinearForm/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.SesquilinearForm.Basic",
+   "line": 527,
+   "end": 528,
+   "start": 524,
+   "kind": "def"
+  },
+  "LinearMap.SeparatingRight": {
+   "file": "Mathlib/LinearAlgebra/SesquilinearForm/Basic.lean",
+   "module": "Mathlib.LinearAlgebra.SesquilinearForm.Basic",
+   "line": 542,
+   "end": 543,
+   "start": 539,
+   "kind": "def"
+  },
+  "LinearMap.clmOfExistsBoundedImage": {
+   "file": "Mathlib/Analysis/LocallyConvex/ContinuousOfBounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.ContinuousOfBounded",
+   "line": 43,
+   "end": 65,
+   "start": 41,
+   "kind": "def"
+  },
   "LinearMap.continuous_of_finiteDimensional": {
    "file": "Mathlib/Topology/Algebra/Module/FiniteDimension.lean",
    "module": "Mathlib.Topology.Algebra.Module.FiniteDimension",
@@ -17375,6 +17682,38 @@
      "Closed graph theorem"
     ]
    ]
+  },
+  "LinearMap.continuous_of_locally_bounded": {
+   "file": "Mathlib/Analysis/LocallyConvex/ContinuousOfBounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.ContinuousOfBounded",
+   "line": 125,
+   "end": 127,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "LinearMap.dualEmbedding_injective_of_separatingRight": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakDual.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakDual",
+   "line": 89,
+   "end": 92,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "LinearMap.dualEmbedding_surjective": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakDual.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakDual",
+   "line": 184,
+   "end": 190,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "LinearMap.hasBasis_weakBilin": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakDual.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakDual",
+   "line": 221,
+   "end": 223,
+   "start": 221,
+   "kind": "theorem"
   },
   "LinearMap.index": {
    "file": "Mathlib/Algebra/Module/LinearMap/Index.lean",
@@ -17399,6 +17738,126 @@
    "end": 81,
    "start": 78,
    "kind": "lemma"
+  },
+  "LinearMap.mem_span_iff_bound": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakDual.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakDual",
+   "line": 161,
+   "end": 178,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "LinearMap.polar": {
+   "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Polar",
+   "line": 55,
+   "end": 56,
+   "start": 53,
+   "kind": "def"
+  },
+  "LinearMap.polar_AbsConvex": {
+   "file": "Mathlib/Analysis/Normed/Module/Dual.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Dual",
+   "line": 151,
+   "end": 155,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "LinearMap.polar_antitone": {
+   "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Polar",
+   "line": 101,
+   "end": 102,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "LinearMap.polar_empty": {
+   "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Polar",
+   "line": 105,
+   "end": 106,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "LinearMap.polar_iUnion": {
+   "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Polar",
+   "line": 94,
+   "end": 95,
+   "start": 93,
+   "kind": "theorem"
+  },
+  "LinearMap.polar_isClosed": {
+   "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Polar",
+   "line": 68,
+   "end": 72,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "LinearMap.polar_subMulAction": {
+   "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Polar",
+   "line": 157,
+   "end": 167,
+   "start": 157,
+   "kind": "theorem"
+  },
+  "LinearMap.polar_univ": {
+   "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Polar",
+   "line": 145,
+   "end": 155,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "LinearMap.polar_zero": {
+   "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Polar",
+   "line": 116,
+   "end": 118,
+   "start": 116,
+   "kind": "theorem"
+  },
+  "LinearMap.rightDualEquiv": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakDual.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakDual",
+   "line": 194,
+   "end": 196,
+   "start": 192,
+   "kind": "def"
+  },
+  "LinearMap.subset_bipolar": {
+   "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Polar",
+   "line": 120,
+   "end": 122,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "LinearMap.tripolar_eq_polar": {
+   "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Polar",
+   "line": 125,
+   "end": 126,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "LinearMap.weakBilin_withSeminorms": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakDual.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakDual",
+   "line": 215,
+   "end": 219,
+   "start": 215,
+   "kind": "theorem"
+  },
+  "LinearMap.zero_mem_polar": {
+   "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Polar",
+   "line": 75,
+   "end": 76,
+   "start": 74,
+   "kind": "theorem"
   },
   "LinearOrder.toBiheytingAlgebra": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
@@ -17540,7 +17999,7 @@
    "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
    "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
    "line": 269,
-   "end": 276,
+   "end": 271,
    "start": 268,
    "kind": "theorem"
   },
@@ -17652,7 +18111,7 @@
    "file": "Mathlib/SetTheory/Lists.lean",
    "module": "Mathlib.SetTheory.Lists",
    "line": 404,
-   "end": 408,
+   "end": 405,
    "start": 404,
    "kind": "theorem"
   },
@@ -17708,7 +18167,7 @@
    "file": "Mathlib/SetTheory/Lists.lean",
    "module": "Mathlib.SetTheory.Lists",
    "line": 263,
-   "end": 268,
+   "end": 265,
    "start": 261,
    "kind": "def"
   },
@@ -17783,6 +18242,25 @@
    "end": 423,
    "start": 422,
    "kind": "theorem"
+  },
+  "LocallyConvexSpace": {
+   "file": "Mathlib/Topology/Algebra/Module/LocallyConvex.lean",
+   "module": "Mathlib.Topology.Algebra.Module.LocallyConvex",
+   "line": 50,
+   "end": 52,
+   "start": 47,
+   "kind": "class",
+   "wikidata": [
+    "Q1572357"
+   ]
+  },
+  "LocallyConvexSpace.toPolynormableSpace": {
+   "file": "Mathlib/Analysis/LocallyConvex/AbsConvexOpen.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.AbsConvexOpen",
+   "line": 136,
+   "end": 137,
+   "start": 135,
+   "kind": "instance"
   },
   "LocallyFinite": {
    "file": "Mathlib/Topology/LocallyFinite.lean",
@@ -17984,6 +18462,22 @@
    "start": 75,
    "kind": "theorem"
   },
+  "LowerSemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 292,
+   "end": 293,
+   "start": 289,
+   "kind": "abbrev"
+  },
+  "LowerSemicontinuous.isClosed_preimage": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 237,
+   "end": 239,
+   "start": 237,
+   "kind": "theorem"
+  },
   "ManyOneDegree": {
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
@@ -18124,7 +18618,7 @@
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
    "line": 56,
-   "end": 63,
+   "end": 60,
    "start": 55,
    "kind": "theorem"
   },
@@ -19720,7 +20214,7 @@
    "file": "Mathlib/Topology/MetricSpace/Gluing.lean",
    "module": "Mathlib.Topology.MetricSpace.Gluing",
    "line": 70,
-   "end": 88,
+   "end": 74,
    "start": 69,
    "kind": "def"
   },
@@ -20489,6 +20983,22 @@
    "start": 238,
    "kind": "def"
   },
+  "Module.Dual.exists_continuous_extension_of_le_seminorm": {
+   "file": "Mathlib/Analysis/LocallyConvex/HahnBanach.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.HahnBanach",
+   "line": 82,
+   "end": 87,
+   "start": 80,
+   "kind": "theorem"
+  },
+  "Module.Dual.exists_extension_of_le_seminorm": {
+   "file": "Mathlib/Analysis/LocallyConvex/HahnBanach.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.HahnBanach",
+   "line": 50,
+   "end": 64,
+   "start": 50,
+   "kind": "theorem"
+  },
   "Module.End.HasEigenvalue": {
    "file": "Mathlib/LinearAlgebra/Eigenspace/Basic.lean",
    "module": "Mathlib.LinearAlgebra.Eigenspace.Basic",
@@ -20582,6 +21092,22 @@
    "line": 565,
    "end": 567,
    "start": 564,
+   "kind": "theorem"
+  },
+  "MontelSpace": {
+   "file": "Mathlib/Analysis/LocallyConvex/Montel.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Montel",
+   "line": 46,
+   "end": 48,
+   "start": 41,
+   "kind": "class"
+  },
+  "MontelSpace.finiteDimensional_of_normedSpace": {
+   "file": "Mathlib/Analysis/LocallyConvex/Montel.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Montel",
+   "line": 69,
+   "end": 72,
+   "start": 69,
    "kind": "theorem"
   },
   "MulAction.IsMinimal": {
@@ -20724,7 +21250,7 @@
    "file": "Mathlib/Computability/NFA.lean",
    "module": "Mathlib.Computability.NFA",
    "line": 268,
-   "end": 295,
+   "end": 271,
    "start": 260,
    "kind": "inductive"
   },
@@ -20924,7 +21450,7 @@
    "file": "Mathlib/Computability/Partrec.lean",
    "module": "Mathlib.Computability.Partrec",
    "line": 157,
-   "end": 172,
+   "end": 167,
    "start": 156,
    "kind": "inductive"
   },
@@ -20932,7 +21458,7 @@
    "file": "Mathlib/Computability/PartrecBasis.lean",
    "module": "Mathlib.Computability.PartrecBasis",
    "line": 32,
-   "end": 57,
+   "end": 38,
    "start": 31,
    "kind": "inductive"
   },
@@ -20948,7 +21474,7 @@
    "file": "Mathlib/Computability/PartrecCode.lean",
    "module": "Mathlib.Computability.PartrecCode",
    "line": 74,
-   "end": 91,
+   "end": 82,
    "start": 71,
    "kind": "inductive"
   },
@@ -20980,7 +21506,7 @@
    "file": "Mathlib/Computability/PartrecCode.lean",
    "module": "Mathlib.Computability.PartrecCode",
    "line": 115,
-   "end": 146,
+   "end": 123,
    "start": 114,
    "kind": "def"
   },
@@ -20988,7 +21514,7 @@
    "file": "Mathlib/Computability/PartrecCode.lean",
    "module": "Mathlib.Computability.PartrecCode",
    "line": 458,
-   "end": 478,
+   "end": 472,
    "start": 444,
    "kind": "def"
   },
@@ -21036,7 +21562,7 @@
    "file": "Mathlib/Computability/PartrecCode.lean",
    "module": "Mathlib.Computability.PartrecCode",
    "line": 565,
-   "end": 646,
+   "end": 599,
    "start": 561,
    "kind": "def"
   },
@@ -21044,7 +21570,7 @@
    "file": "Mathlib/Computability/PartrecCode.lean",
    "module": "Mathlib.Computability.PartrecCode",
    "line": 601,
-   "end": 646,
+   "end": 606,
    "start": 601,
    "kind": "theorem"
   },
@@ -21178,7 +21704,7 @@
    "file": "Mathlib/Computability/Primrec/Basic.lean",
    "module": "Mathlib.Computability.Primrec.Basic",
    "line": 57,
-   "end": 72,
+   "end": 67,
    "start": 56,
    "kind": "inductive"
   },
@@ -21186,7 +21712,7 @@
    "file": "Mathlib/Computability/Primrec/List.lean",
    "module": "Mathlib.Computability.Primrec.List",
    "line": 617,
-   "end": 647,
+   "end": 627,
    "start": 612,
    "kind": "inductive"
   },
@@ -21210,7 +21736,7 @@
    "file": "Mathlib/Computability/Primrec/List.lean",
    "module": "Mathlib.Computability.Primrec.List",
    "line": 653,
-   "end": 658,
+   "end": 655,
    "start": 653,
    "kind": "theorem"
   },
@@ -21669,6 +22195,14 @@
    "start": 86,
    "kind": "def"
   },
+  "NormedSpace.isVonNBounded_iff": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 516,
+   "end": 523,
+   "start": 516,
+   "kind": "theorem"
+  },
   "NormedSpace.norm_le_dual_bound": {
    "file": "Mathlib/Analysis/Normed/Module/DoubleDual.lean",
    "module": "Mathlib.Analysis.Normed.Module.DoubleDual",
@@ -21677,11 +22211,19 @@
    "start": 95,
    "kind": "theorem"
   },
+  "NormedSpace.toLocallyConvexSpace'": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 1131,
+   "end": 1133,
+   "start": 1129,
+   "kind": "theorem"
+  },
   "ONote": {
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 41,
-   "end": 52,
+   "end": 44,
    "start": 37,
    "kind": "inductive"
   },
@@ -21689,7 +22231,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 967,
-   "end": 976,
+   "end": 972,
    "start": 961,
    "kind": "def"
   },
@@ -21713,7 +22255,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 180,
-   "end": 188,
+   "end": 182,
    "start": 179,
    "kind": "inductive"
   },
@@ -21729,7 +22271,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 341,
-   "end": 347,
+   "end": 343,
    "start": 339,
    "kind": "def"
   },
@@ -21737,7 +22279,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 375,
-   "end": 380,
+   "end": 377,
    "start": 374,
    "kind": "def"
   },
@@ -21753,7 +22295,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 420,
-   "end": 447,
+   "end": 423,
    "start": 420,
    "kind": "instance"
   },
@@ -21761,7 +22303,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 155,
-   "end": 174,
+   "end": 160,
    "start": 151,
    "kind": "def"
   },
@@ -21881,7 +22423,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 925,
-   "end": 947,
+   "end": 938,
    "start": 920,
    "kind": "def"
   },
@@ -21897,7 +22439,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 508,
-   "end": 515,
+   "end": 512,
    "start": 507,
    "kind": "def"
   },
@@ -21905,7 +22447,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 602,
-   "end": 626,
+   "end": 605,
    "start": 601,
    "kind": "def"
   },
@@ -21921,7 +22463,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 541,
-   "end": 572,
+   "end": 543,
    "start": 541,
    "kind": "instance"
   },
@@ -21929,7 +22471,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 349,
-   "end": 362,
+   "end": 353,
    "start": 349,
    "kind": "theorem"
   },
@@ -22001,7 +22543,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 125,
-   "end": 130,
+   "end": 127,
    "start": 124,
    "kind": "def"
   },
@@ -22025,7 +22567,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 608,
-   "end": 626,
+   "end": 611,
    "start": 607,
    "kind": "def"
   },
@@ -22041,7 +22583,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 70,
-   "end": 73,
+   "end": 72,
    "start": 69,
    "kind": "def"
   },
@@ -22113,7 +22655,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 597,
-   "end": 626,
+   "end": 599,
    "start": 596,
    "kind": "def"
   },
@@ -22153,7 +22695,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 390,
-   "end": 403,
+   "end": 400,
    "start": 389,
    "kind": "def"
   },
@@ -22161,7 +22703,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
    "module": "Mathlib.SetTheory.Ordinal.Notation",
    "line": 468,
-   "end": 505,
+   "end": 469,
    "start": 468,
    "kind": "instance"
   },
@@ -22201,7 +22743,7 @@
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
    "line": 172,
-   "end": 178,
+   "end": 174,
    "start": 172,
    "kind": "theorem"
   },
@@ -22249,7 +22791,7 @@
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
    "line": 93,
-   "end": 99,
+   "end": 95,
    "start": 93,
    "kind": "theorem"
   },
@@ -22257,7 +22799,7 @@
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
    "line": 87,
-   "end": 99,
+   "end": 91,
    "start": 86,
    "kind": "theorem"
   },
@@ -23982,7 +24524,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Arithmetic.lean",
    "module": "Mathlib.SetTheory.Ordinal.Arithmetic",
    "line": 689,
-   "end": 700,
+   "end": 693,
    "start": 689,
    "kind": "theorem"
   },
@@ -25057,7 +25599,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Arithmetic.lean",
    "module": "Mathlib.SetTheory.Ordinal.Arithmetic",
    "line": 821,
-   "end": 830,
+   "end": 823,
    "start": 820,
    "kind": "theorem"
   },
@@ -25081,7 +25623,7 @@
    "file": "Mathlib/SetTheory/Ordinal/Exponential.lean",
    "module": "Mathlib.SetTheory.Ordinal.Exponential",
    "line": 530,
-   "end": 537,
+   "end": 532,
    "start": 529,
    "kind": "theorem"
   },
@@ -25873,7 +26415,7 @@
    "file": "Mathlib/SetTheory/ZFC/PSet.lean",
    "module": "Mathlib.SetTheory.ZFC.PSet",
    "line": 66,
-   "end": 75,
+   "end": 67,
    "start": 64,
    "kind": "def"
   },
@@ -25881,7 +26423,7 @@
    "file": "Mathlib/SetTheory/ZFC/PSet.lean",
    "module": "Mathlib.SetTheory.ZFC.PSet",
    "line": 81,
-   "end": 85,
+   "end": 82,
    "start": 80,
    "kind": "theorem"
   },
@@ -25913,7 +26455,7 @@
    "file": "Mathlib/SetTheory/ZFC/PSet.lean",
    "module": "Mathlib.SetTheory.ZFC.PSet",
    "line": 201,
-   "end": 208,
+   "end": 202,
    "start": 201,
    "kind": "theorem"
   },
@@ -25921,7 +26463,7 @@
    "file": "Mathlib/SetTheory/ZFC/PSet.lean",
    "module": "Mathlib.SetTheory.ZFC.PSet",
    "line": 184,
-   "end": 199,
+   "end": 191,
    "start": 184,
    "kind": "theorem"
   },
@@ -25929,7 +26471,7 @@
    "file": "Mathlib/SetTheory/ZFC/PSet.lean",
    "module": "Mathlib.SetTheory.ZFC.PSet",
    "line": 69,
-   "end": 75,
+   "end": 72,
    "start": 69,
    "kind": "theorem"
   },
@@ -26316,7 +26858,7 @@
    "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
    "module": "Mathlib.NumberTheory.PellMatiyasevic",
    "line": 95,
-   "end": 101,
+   "end": 97,
    "start": 93,
    "kind": "def"
   },
@@ -26372,7 +26914,7 @@
    "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
    "module": "Mathlib.NumberTheory.PellMatiyasevic",
    "line": 221,
-   "end": 228,
+   "end": 225,
    "start": 221,
    "kind": "theorem"
   },
@@ -26436,7 +26978,7 @@
    "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
    "module": "Mathlib.NumberTheory.PellMatiyasevic",
    "line": 712,
-   "end": 811,
+   "end": 722,
    "start": 712,
    "kind": "theorem"
   },
@@ -26484,7 +27026,7 @@
    "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
    "module": "Mathlib.NumberTheory.PellMatiyasevic",
    "line": 362,
-   "end": 388,
+   "end": 365,
    "start": 362,
    "kind": "theorem"
   },
@@ -26492,7 +27034,7 @@
    "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
    "module": "Mathlib.NumberTheory.PellMatiyasevic",
    "line": 459,
-   "end": 480,
+   "end": 465,
    "start": 459,
    "kind": "theorem"
   },
@@ -26500,7 +27042,7 @@
    "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
    "module": "Mathlib.NumberTheory.PellMatiyasevic",
    "line": 467,
-   "end": 480,
+   "end": 473,
    "start": 467,
    "kind": "theorem"
   },
@@ -26703,6 +27245,14 @@
    "end": 245,
    "start": 219,
    "kind": "theorem"
+  },
+  "Pi.locallyConvexSpace": {
+   "file": "Mathlib/Topology/Algebra/Module/LocallyConvex.lean",
+   "module": "Mathlib.Topology.Algebra.Module.LocallyConvex",
+   "line": 215,
+   "end": 218,
+   "start": 215,
+   "kind": "instance"
   },
   "Pi.locallyPathConnectedSpace_iff": {
    "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
@@ -27068,9 +27618,33 @@
    "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
    "module": "Mathlib.Topology.MetricSpace.PiNat",
    "line": 198,
-   "end": 204,
+   "end": 200,
    "start": 194,
    "kind": "def"
+  },
+  "PointwiseConvergenceCLM": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM",
+   "line": 59,
+   "end": 59,
+   "start": 54,
+   "kind": "abbrev"
+  },
+  "PointwiseConvergenceCLM.equivWeakDual": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM",
+   "line": 163,
+   "end": 167,
+   "start": 161,
+   "kind": "def"
+  },
+  "PointwiseConvergenceCLM.withSeminorms": {
+   "file": "Mathlib/Analysis/LocallyConvex/PointwiseConvergence.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.PointwiseConvergence",
+   "line": 65,
+   "end": 68,
+   "start": 65,
+   "kind": "lemma"
   },
   "PolishSpace": {
    "file": "Mathlib/Topology/MetricSpace/Polish.lean",
@@ -27167,6 +27741,30 @@
    "end": 93,
    "start": 92,
    "kind": "def"
+  },
+  "PolynormableSpace": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 309,
+   "end": 310,
+   "start": 304,
+   "kind": "class"
+  },
+  "PolynormableSpace.banach_steinhaus": {
+   "file": "Mathlib/Analysis/LocallyConvex/Barrelled.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Barrelled",
+   "line": 192,
+   "end": 198,
+   "start": 190,
+   "kind": "theorem"
+  },
+  "PolynormableSpace.withSeminorms": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 320,
+   "end": 322,
+   "start": 320,
+   "kind": "theorem"
   },
   "PreStoneCech": {
    "file": "Mathlib/Topology/Compactification/StoneCech.lean",
@@ -27748,7 +28346,7 @@
    "file": "Mathlib/Computability/Primrec/Basic.lean",
    "module": "Mathlib.Computability.Primrec.Basic",
    "line": 638,
-   "end": 651,
+   "end": 640,
    "start": 638,
    "kind": "theorem"
   },
@@ -27756,7 +28354,7 @@
    "file": "Mathlib/Computability/Primrec/Basic.lean",
    "module": "Mathlib.Computability.Primrec.Basic",
    "line": 421,
-   "end": 427,
+   "end": 423,
    "start": 421,
    "kind": "theorem"
   },
@@ -27764,7 +28362,7 @@
    "file": "Mathlib/Computability/RE.lean",
    "module": "Mathlib.Computability.RE",
    "line": 152,
-   "end": 161,
+   "end": 154,
    "start": 152,
    "kind": "lemma"
   },
@@ -27772,7 +28370,7 @@
    "file": "Mathlib/Computability/Primrec/Basic.lean",
    "module": "Mathlib.Computability.Primrec.Basic",
    "line": 634,
-   "end": 651,
+   "end": 636,
    "start": 634,
    "kind": "theorem"
   },
@@ -27780,7 +28378,7 @@
    "file": "Mathlib/Computability/Primrec/Basic.lean",
    "module": "Mathlib.Computability.Primrec.Basic",
    "line": 642,
-   "end": 651,
+   "end": 644,
    "start": 642,
    "kind": "theorem"
   },
@@ -28091,6 +28689,14 @@
    "start": 28,
    "kind": "abbrev"
   },
+  "QuasiCompleteSpace": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 569,
+   "end": 573,
+   "start": 567,
+   "kind": "class"
+  },
   "Quotient.compactSpace": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
    "module": "Mathlib.Topology.Compactness.Compact",
@@ -28267,6 +28873,38 @@
    "start": 134,
    "kind": "theorem"
   },
+  "RCLike.geometric_hahn_banach_closed_compact": {
+   "file": "Mathlib/Analysis/LocallyConvex/Separation.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Separation",
+   "line": 347,
+   "end": 351,
+   "start": 347,
+   "kind": "theorem"
+  },
+  "RCLike.geometric_hahn_banach_compact_closed": {
+   "file": "Mathlib/Analysis/LocallyConvex/Separation.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Separation",
+   "line": 339,
+   "end": 345,
+   "start": 339,
+   "kind": "theorem"
+  },
+  "RCLike.geometric_hahn_banach_open": {
+   "file": "Mathlib/Analysis/LocallyConvex/Separation.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Separation",
+   "line": 270,
+   "end": 276,
+   "start": 270,
+   "kind": "theorem"
+  },
+  "RCLike.iInter_halfSpaces_eq'": {
+   "file": "Mathlib/Analysis/LocallyConvex/Separation.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Separation",
+   "line": 383,
+   "end": 389,
+   "start": 383,
+   "kind": "theorem"
+  },
   "REPred": {
    "file": "Mathlib/Computability/RE.lean",
    "module": "Mathlib.Computability.RE",
@@ -28367,7 +29005,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 48,
-   "end": 61,
+   "end": 54,
    "start": 39,
    "kind": "inductive"
   },
@@ -28375,7 +29013,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 145,
-   "end": 155,
+   "end": 151,
    "start": 143,
    "kind": "def"
   },
@@ -28383,7 +29021,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 326,
-   "end": 371,
+   "end": 332,
    "start": 324,
    "kind": "def"
   },
@@ -28391,7 +29029,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 132,
-   "end": 155,
+   "end": 138,
    "start": 131,
    "kind": "def"
   },
@@ -28399,7 +29037,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 99,
-   "end": 108,
+   "end": 105,
    "start": 94,
    "kind": "def"
   },
@@ -28407,7 +29045,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 360,
-   "end": 371,
+   "end": 369,
    "start": 358,
    "kind": "theorem"
   },
@@ -28415,7 +29053,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 123,
-   "end": 129,
+   "end": 126,
    "start": 122,
    "kind": "theorem"
   },
@@ -28423,7 +29061,7 @@
    "file": "Mathlib/Computability/RegularExpressions.lean",
    "module": "Mathlib.Computability.RegularExpressions",
    "line": 179,
-   "end": 185,
+   "end": 181,
    "start": 177,
    "kind": "def"
   },
@@ -28471,7 +29109,7 @@
    "file": "Mathlib/Order/RelIso/Basic.lean",
    "module": "Mathlib.Order.RelIso.Basic",
    "line": 389,
-   "end": 398,
+   "end": 390,
    "start": 389,
    "kind": "theorem"
   },
@@ -28503,7 +29141,7 @@
    "file": "Mathlib/Logic/Relation.lean",
    "module": "Mathlib.Logic.Relation",
    "line": 390,
-   "end": 400,
+   "end": 392,
    "start": 388,
    "kind": "inductive"
   },
@@ -28511,7 +29149,7 @@
    "file": "Mathlib/Logic/Relation.lean",
    "module": "Mathlib.Logic.Relation",
    "line": 382,
-   "end": 400,
+   "end": 384,
    "start": 380,
    "kind": "inductive"
   },
@@ -28607,7 +29245,7 @@
    "file": "Mathlib/Logic/Relation.lean",
    "module": "Mathlib.Logic.Relation",
    "line": 842,
-   "end": 849,
+   "end": 846,
    "start": 842,
    "kind": "lemma"
   },
@@ -28755,6 +29393,150 @@
    "start": 109,
    "kind": "theorem"
   },
+  "Seminorm": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 50,
+   "end": 54,
+   "start": 48,
+   "kind": "structure"
+  },
+  "Seminorm.absorbent_ball_zero": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 939,
+   "end": 942,
+   "start": 938,
+   "kind": "theorem"
+  },
+  "Seminorm.absorbent_closedBall_zero": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 945,
+   "end": 946,
+   "start": 944,
+   "kind": "theorem"
+  },
+  "Seminorm.balanced_ball_zero": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 789,
+   "end": 794,
+   "start": 788,
+   "kind": "theorem"
+  },
+  "Seminorm.balanced_closedBall_zero": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 797,
+   "end": 802,
+   "start": 796,
+   "kind": "theorem"
+  },
+  "Seminorm.ball": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 605,
+   "end": 606,
+   "start": 603,
+   "kind": "def"
+  },
+  "Seminorm.ball_finset_sup_eq_iInter": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 804,
+   "end": 808,
+   "start": 804,
+   "kind": "theorem"
+  },
+  "Seminorm.bound_of_continuous": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 1017,
+   "end": 1039,
+   "start": 1013,
+   "kind": "lemma"
+  },
+  "Seminorm.closedBall": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 610,
+   "end": 611,
+   "start": 608,
+   "kind": "def"
+  },
+  "Seminorm.closedBall_zero_eq": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 634,
+   "end": 635,
+   "start": 634,
+   "kind": "theorem"
+  },
+  "Seminorm.continuous": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 1144,
+   "end": 1147,
+   "start": 1144,
+   "kind": "theorem"
+  },
+  "Seminorm.continuous_of_continuousAt_zero": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 1104,
+   "end": 1108,
+   "start": 1104,
+   "kind": "theorem"
+  },
+  "Seminorm.continuous_of_le": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 1167,
+   "end": 1172,
+   "start": 1167,
+   "kind": "theorem"
+  },
+  "Seminorm.convex_ball": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 1017,
+   "end": 1018,
+   "start": 1016,
+   "kind": "theorem"
+  },
+  "Seminorm.convex_closedBall": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 1021,
+   "end": 1023,
+   "start": 1020,
+   "kind": "theorem"
+  },
+  "Seminorm.finset_sup_apply": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 339,
+   "end": 346,
+   "start": 339,
+   "kind": "theorem"
+  },
+  "Seminorm.gauge_ball": {
+   "file": "Mathlib/Analysis/Convex/Gauge.lean",
+   "module": "Mathlib.Analysis.Convex.Gauge",
+   "line": 538,
+   "end": 558,
+   "start": 536,
+   "kind": "theorem"
+  },
+  "Seminorm.norm_sub_map_le_sub": {
+   "file": "Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean",
+   "module": "Mathlib.Analysis.Normed.Module.Seminorm.Basic",
+   "line": 391,
+   "end": 392,
+   "start": 391,
+   "kind": "theorem"
+  },
   "SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
    "module": "Mathlib.Topology.Algebra.Group.Basic",
@@ -28874,6 +29656,14 @@
    "end": 164,
    "start": 163,
    "kind": "theorem"
+  },
+  "SeparatingDual": {
+   "file": "Mathlib/Analysis/LocallyConvex/SeparatingDual.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.SeparatingDual",
+   "line": 46,
+   "end": 49,
+   "start": 43,
+   "kind": "class"
   },
   "SeparationQuotient": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -29459,6 +30249,14 @@
    "start": 93,
    "kind": "theorem"
   },
+  "Set.Finite.isVonNBounded": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 289,
+   "end": 291,
+   "start": 288,
+   "kind": "theorem"
+  },
   "Set.Finite.t2_separation": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
    "module": "Mathlib.Topology.Separation.Hausdorff",
@@ -29962,7 +30760,7 @@
    "file": "Mathlib/Computability/StateTransition.lean",
    "module": "Mathlib.Computability.StateTransition",
    "line": 230,
-   "end": 242,
+   "end": 232,
    "start": 229,
    "kind": "def"
   },
@@ -30157,6 +30955,30 @@
    "end": 260,
    "start": 257,
    "kind": "theorem"
+  },
+  "StrongDual": {
+   "file": "Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic",
+   "line": 98,
+   "end": 99,
+   "start": 95,
+   "kind": "abbrev"
+  },
+  "StrongDual.exists_extension": {
+   "file": "Mathlib/Analysis/LocallyConvex/HahnBanach.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.HahnBanach",
+   "line": 91,
+   "end": 97,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "StrongDual.polar": {
+   "file": "Mathlib/Analysis/LocallyConvex/Polar.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Polar",
+   "line": 194,
+   "end": 196,
+   "start": 191,
+   "kind": "def"
   },
   "Subfield.cardinalMk_closure": {
    "file": "Mathlib/SetTheory/Cardinal/Subfield.lean",
@@ -31166,7 +31988,7 @@
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
    "line": 62,
-   "end": 74,
+   "end": 66,
    "start": 61,
    "kind": "inductive"
   },
@@ -31966,7 +32788,7 @@
    "file": "Mathlib/Topology/Basic.lean",
    "module": "Mathlib.Topology.Basic",
    "line": 61,
-   "end": 67,
+   "end": 63,
    "start": 60,
    "kind": "theorem"
   },
@@ -33253,6 +34075,14 @@
    "start": 562,
    "kind": "theorem"
   },
+  "TotallyBounded.convexHull": {
+   "file": "Mathlib/Analysis/Convex/TotallyBounded.lean",
+   "module": "Mathlib.Analysis.Convex.TotallyBounded",
+   "line": 36,
+   "end": 47,
+   "start": 36,
+   "kind": "lemma"
+  },
   "TotallyBounded.image": {
    "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
    "module": "Mathlib.Topology.UniformSpace.Cauchy",
@@ -33277,6 +34107,14 @@
    "start": 750,
    "kind": "theorem"
   },
+  "TotallyBounded.isCompact_of_isComplete": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 747,
+   "end": 748,
+   "start": 747,
+   "kind": "theorem"
+  },
   "TotallyBounded.isSeparable": {
    "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
    "module": "Mathlib.Topology.UniformSpace.Cauchy",
@@ -33285,6 +34123,14 @@
    "start": 982,
    "kind": "lemma"
   },
+  "TotallyBounded.isVonNBounded": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 421,
+   "end": 441,
+   "start": 421,
+   "kind": "theorem"
+  },
   "TotallyBounded.subset": {
    "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
    "module": "Mathlib.Topology.UniformSpace.Cauchy",
@@ -33292,6 +34138,14 @@
    "end": 543,
    "start": 540,
    "kind": "theorem"
+  },
+  "TotallyBounded.union": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 639,
+   "end": 641,
+   "start": 638,
+   "kind": "lemma"
   },
   "TotallyDisconnectedSpace": {
    "file": "Mathlib/Topology/Connected/TotallyDisconnected.lean",
@@ -33369,7 +34223,7 @@
    "file": "Mathlib/Computability/TuringMachine/ToPartrec.lean",
    "module": "Mathlib.Computability.TuringMachine.ToPartrec",
    "line": 300,
-   "end": 345,
+   "end": 340,
    "start": 299,
    "kind": "def"
   },
@@ -33377,7 +34231,7 @@
    "file": "Mathlib/Computability/TuringMachine/ToPartrec.lean",
    "module": "Mathlib.Computability.TuringMachine.ToPartrec",
    "line": 462,
-   "end": 495,
+   "end": 464,
    "start": 451,
    "kind": "def"
   },
@@ -33425,7 +34279,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 220,
-   "end": 237,
+   "end": 221,
    "start": 217,
    "kind": "def"
   },
@@ -33441,7 +34295,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 223,
-   "end": 237,
+   "end": 234,
    "start": 223,
    "kind": "theorem"
   },
@@ -33449,7 +34303,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 116,
-   "end": 121,
+   "end": 118,
    "start": 114,
    "kind": "inductive"
   },
@@ -33497,7 +34351,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 984,
-   "end": 1009,
+   "end": 991,
    "start": 983,
    "kind": "def"
   },
@@ -33505,7 +34359,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 994,
-   "end": 1009,
+   "end": 995,
    "start": 993,
    "kind": "def"
   },
@@ -33529,7 +34383,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 310,
-   "end": 320,
+   "end": 316,
    "start": 298,
    "kind": "inductive"
   },
@@ -33553,7 +34407,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 347,
-   "end": 371,
+   "end": 349,
    "start": 346,
    "kind": "def"
   },
@@ -33561,7 +34415,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 338,
-   "end": 371,
+   "end": 344,
    "start": 337,
    "kind": "def"
   },
@@ -33569,7 +34423,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 515,
-   "end": 538,
+   "end": 517,
    "start": 514,
    "kind": "def"
   },
@@ -33577,7 +34431,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 520,
-   "end": 538,
+   "end": 521,
    "start": 519,
    "kind": "def"
   },
@@ -33625,7 +34479,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 751,
-   "end": 776,
+   "end": 753,
    "start": 750,
    "kind": "def"
   },
@@ -33633,7 +34487,7 @@
    "file": "Mathlib/Computability/TuringMachine/PostTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
    "line": 756,
-   "end": 776,
+   "end": 757,
    "start": 755,
    "kind": "def"
   },
@@ -33673,7 +34527,7 @@
    "file": "Mathlib/Computability/TuringMachine/StackTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.StackTuringMachine",
    "line": 125,
-   "end": 137,
+   "end": 132,
    "start": 119,
    "kind": "inductive"
   },
@@ -33697,7 +34551,7 @@
    "file": "Mathlib/Computability/TuringMachine/StackTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.StackTuringMachine",
    "line": 169,
-   "end": 178,
+   "end": 171,
    "start": 168,
    "kind": "def"
   },
@@ -33705,7 +34559,7 @@
    "file": "Mathlib/Computability/TuringMachine/StackTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.StackTuringMachine",
    "line": 159,
-   "end": 178,
+   "end": 166,
    "start": 158,
    "kind": "def"
   },
@@ -33737,7 +34591,7 @@
    "file": "Mathlib/Computability/TuringMachine/StackTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.StackTuringMachine",
    "line": 632,
-   "end": 650,
+   "end": 635,
    "start": 631,
    "kind": "inductive"
   },
@@ -33745,7 +34599,7 @@
    "file": "Mathlib/Computability/TuringMachine/StackTuringMachine.lean",
    "module": "Mathlib.Computability.TuringMachine.StackTuringMachine",
    "line": 624,
-   "end": 650,
+   "end": 629,
    "start": 622,
    "kind": "def"
   },
@@ -33809,7 +34663,7 @@
    "file": "Mathlib/Computability/TuringMachine/Tape.lean",
    "module": "Mathlib.Computability.TuringMachine.Tape",
    "line": 438,
-   "end": 445,
+   "end": 440,
    "start": 436,
    "kind": "def"
   },
@@ -33817,7 +34671,7 @@
    "file": "Mathlib/Computability/TuringMachine/Tape.lean",
    "module": "Mathlib.Computability.TuringMachine.Tape",
    "line": 501,
-   "end": 508,
+   "end": 504,
    "start": 499,
    "kind": "def"
   },
@@ -33833,7 +34687,7 @@
    "file": "Mathlib/Computability/TuringMachine/Config.lean",
    "module": "Mathlib.Computability.TuringMachine.Config",
    "line": 76,
-   "end": 88,
+   "end": 84,
    "start": 74,
    "kind": "inductive"
   },
@@ -33865,7 +34719,7 @@
    "file": "Mathlib/Computability/TuringMachine/Config.lean",
    "module": "Mathlib.Computability.TuringMachine.Config",
    "line": 112,
-   "end": 129,
+   "end": 123,
    "start": 86,
    "kind": "def"
   },
@@ -34269,6 +35123,46 @@
    "start": 729,
    "kind": "theorem"
   },
+  "UniformConvergenceCLM": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.UniformConvergenceCLM",
+   "line": 84,
+   "end": 84,
+   "start": 77,
+   "kind": "def"
+  },
+  "UniformConvergenceCLM.locallyConvexSpace": {
+   "file": "Mathlib/Analysis/LocallyConvex/StrongTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.StrongTopology",
+   "line": 46,
+   "end": 53,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "UniformConvergenceCLM.t2Space": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.UniformConvergenceCLM",
+   "line": 218,
+   "end": 223,
+   "start": 218,
+   "kind": "theorem"
+  },
+  "UniformConvergenceCLM.tendsto_iff_tendstoUniformlyOn": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.UniformConvergenceCLM",
+   "line": 355,
+   "end": 360,
+   "start": 355,
+   "kind": "theorem"
+  },
+  "UniformConvergenceCLM.topologicalSpace_mono": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.UniformConvergenceCLM",
+   "line": 408,
+   "end": 413,
+   "start": 408,
+   "kind": "theorem"
+  },
   "UniformEquiv.inv": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
    "module": "Mathlib.Topology.Algebra.IsUniformGroup.Basic",
@@ -34648,6 +35542,30 @@
    "start": 127,
    "kind": "instance"
   },
+  "WeakBilin": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.WeakBilin",
+   "line": 66,
+   "end": 67,
+   "start": 64,
+   "kind": "def"
+  },
+  "WeakBilin.locallyConvexSpace": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakDual.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakDual",
+   "line": 232,
+   "end": 234,
+   "start": 232,
+   "kind": "instance"
+  },
+  "WeakDual": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.WeakDual",
+   "line": 56,
+   "end": 58,
+   "start": 54,
+   "kind": "def"
+  },
   "WeakDual.CharacterSpace.exists_apply_eq_zero": {
    "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.GelfandDuality",
@@ -34720,6 +35638,14 @@
    "start": 210,
    "kind": "instance"
   },
+  "WeakDual.isClosed_closedBall": {
+   "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
+   "module": "Mathlib.Analysis.Normed.Module.WeakDual",
+   "line": 252,
+   "end": 254,
+   "start": 251,
+   "kind": "theorem"
+  },
   "WeakDual.isCompact_closedBall": {
    "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
    "module": "Mathlib.Analysis.Normed.Module.WeakDual",
@@ -34728,6 +35654,21 @@
    "start": 269,
    "kind": "theorem"
   },
+  "WeakDual.isCompact_polar": {
+   "file": "Mathlib/Analysis/Normed/Module/WeakDual.lean",
+   "module": "Mathlib.Analysis.Normed.Module.WeakDual",
+   "line": 315,
+   "end": 317,
+   "start": 313,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q537618",
+     "Banach–Alaoglu theorem"
+    ]
+   ]
+  },
   "WeakDual.ker_isMaximal": {
    "file": "Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean",
    "module": "Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace",
@@ -34735,6 +35676,14 @@
    "end": 205,
    "start": 203,
    "kind": "instance"
+  },
+  "WeakSpace": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.WeakDual",
+   "line": 232,
+   "end": 234,
+   "start": 230,
+   "kind": "def"
   },
   "WeaklyLocallyCompactSpace": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -34958,6 +35907,134 @@
    "line": 158,
    "end": 160,
    "start": 158,
+   "kind": "theorem"
+  },
+  "WithSeminorms": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 288,
+   "end": 289,
+   "start": 287,
+   "kind": "structure"
+  },
+  "WithSeminorms.T1_of_separating": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 429,
+   "end": 437,
+   "start": 428,
+   "kind": "theorem"
+  },
+  "WithSeminorms.banach_steinhaus": {
+   "file": "Mathlib/Analysis/LocallyConvex/Barrelled.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Barrelled",
+   "line": 164,
+   "end": 179,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "WithSeminorms.continuousSMul": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 339,
+   "end": 341,
+   "start": 339,
+   "kind": "theorem"
+  },
+  "WithSeminorms.continuous_finsetSup_seminorm": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 544,
+   "end": 547,
+   "start": 544,
+   "kind": "theorem"
+  },
+  "WithSeminorms.continuous_iff_continuous_comp": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 800,
+   "end": 803,
+   "start": 800,
+   "kind": "theorem"
+  },
+  "WithSeminorms.continuous_of_isBounded": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 805,
+   "end": 813,
+   "start": 805,
+   "kind": "theorem"
+  },
+  "WithSeminorms.continuous_seminorm": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 538,
+   "end": 542,
+   "start": 538,
+   "kind": "theorem"
+  },
+  "WithSeminorms.firstCountableTopology": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 1307,
+   "end": 1316,
+   "start": 1305,
+   "kind": "theorem"
+  },
+  "WithSeminorms.hasBasis": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 349,
+   "end": 352,
+   "start": 349,
+   "kind": "theorem"
+  },
+  "WithSeminorms.isTopologicalAddGroup": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 324,
+   "end": 326,
+   "start": 324,
+   "kind": "theorem"
+  },
+  "WithSeminorms.isVonNBounded_iff_seminorm_bounded": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 683,
+   "end": 701,
+   "start": 683,
+   "kind": "theorem"
+  },
+  "WithSeminorms.separating_iff_T1": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 450,
+   "end": 454,
+   "start": 449,
+   "kind": "theorem"
+  },
+  "WithSeminorms.tendsto_nhds": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 472,
+   "end": 477,
+   "start": 471,
+   "kind": "theorem"
+  },
+  "WithSeminorms.toLocallyConvexSpace": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 1105,
+   "end": 1115,
+   "start": 1105,
+   "kind": "theorem"
+  },
+  "WithSeminorms.topologicalSpace_eq_iInf": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 532,
+   "end": 536,
+   "start": 530,
    "kind": "theorem"
   },
   "ZFClass": {
@@ -35720,6 +36797,22 @@
    "start": 134,
    "kind": "theorem"
   },
+  "absConvexHull": {
+   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.AbsConvex",
+   "line": 80,
+   "end": 81,
+   "start": 78,
+   "kind": "def"
+  },
+  "absConvexHull_eq_convexHull_balancedHull": {
+   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.AbsConvex",
+   "line": 215,
+   "end": 221,
+   "start": 215,
+   "kind": "theorem"
+  },
   "abs_dist_sub_le": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
@@ -35727,6 +36820,22 @@
    "end": 248,
    "start": 246,
    "kind": "theorem"
+  },
+  "absorbent_nhds_zero": {
+   "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Basic",
+   "line": 255,
+   "end": 256,
+   "start": 254,
+   "kind": "theorem"
+  },
+  "absorbs_iff_norm": {
+   "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Basic",
+   "line": 71,
+   "end": 72,
+   "start": 71,
+   "kind": "lemma"
   },
   "accPt_iff_nhds": {
    "file": "Mathlib/Topology/ClusterPt.lean",
@@ -35756,7 +36865,7 @@
    "file": "Mathlib/Computability/Ackermann.lean",
    "module": "Mathlib.Computability.Ackermann",
    "line": 66,
-   "end": 72,
+   "end": 69,
    "start": 58,
    "kind": "def"
   },
@@ -35772,7 +36881,7 @@
    "file": "Mathlib/Computability/Ackermann.lean",
    "module": "Mathlib.Computability.Ackermann",
    "line": 236,
-   "end": 252,
+   "end": 244,
    "start": 236,
    "kind": "theorem"
   },
@@ -35804,7 +36913,7 @@
    "file": "Mathlib/Computability/Ackermann.lean",
    "module": "Mathlib.Computability.Ackermann",
    "line": 125,
-   "end": 136,
+   "end": 133,
    "start": 125,
    "kind": "theorem"
   },
@@ -35909,6 +37018,70 @@
    "line": 71,
    "end": 72,
    "start": 70,
+   "kind": "theorem"
+  },
+  "balancedCore": {
+   "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.BalancedCoreHull",
+   "line": 69,
+   "end": 70,
+   "start": 68,
+   "kind": "def"
+  },
+  "balancedCore_eq_iInter": {
+   "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.BalancedCoreHull",
+   "line": 249,
+   "end": 252,
+   "start": 249,
+   "kind": "theorem"
+  },
+  "balancedCore_mem_nhds_zero": {
+   "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.BalancedCoreHull",
+   "line": 298,
+   "end": 316,
+   "start": 298,
+   "kind": "theorem"
+  },
+  "balancedCore_nonempty_iff": {
+   "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.BalancedCoreHull",
+   "line": 145,
+   "end": 149,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "balancedHull": {
+   "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.BalancedCoreHull",
+   "line": 78,
+   "end": 79,
+   "start": 77,
+   "kind": "def"
+  },
+  "balancedHull_eq_iUnion": {
+   "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.BalancedCoreHull",
+   "line": 156,
+   "end": 166,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "balanced_iInter": {
+   "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Basic",
+   "line": 113,
+   "end": 114,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "balanced_iUnion": {
+   "file": "Mathlib/Analysis/LocallyConvex/Basic.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Basic",
+   "line": 100,
+   "end": 101,
+   "start": 100,
    "kind": "theorem"
   },
   "ball_pi'": {
@@ -36065,6 +37238,22 @@
    "start": 429,
    "kind": "theorem"
   },
+  "closedAbsConvexHull": {
+   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.AbsConvex",
+   "line": 156,
+   "end": 157,
+   "start": 153,
+   "kind": "def"
+  },
+  "closedAbsConvexHull_eq_closure_absConvexHull": {
+   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.AbsConvex",
+   "line": 197,
+   "end": 201,
+   "start": 197,
+   "kind": "theorem"
+  },
   "closedBall_pi'": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Pi.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Pi",
@@ -36072,6 +37261,14 @@
    "end": 151,
    "start": 147,
    "kind": "lemma"
+  },
+  "closedConvexHull_eq_closure_convexHull": {
+   "file": "Mathlib/Analysis/Convex/Topology.lean",
+   "module": "Mathlib.Analysis.Convex.Topology",
+   "line": 351,
+   "end": 355,
+   "start": 351,
+   "kind": "theorem"
   },
   "closed_nhdsSet_basis": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -36675,6 +37872,14 @@
    "start": 838,
    "kind": "theorem"
   },
+  "continuousLinearMapOfTendsto": {
+   "file": "Mathlib/Analysis/LocallyConvex/Barrelled.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Barrelled",
+   "line": 208,
+   "end": 226,
+   "start": 202,
+   "kind": "def"
+  },
   "continuousOn_closure_inter_setOf": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
    "module": "Mathlib.Topology.Separation.Regular",
@@ -36833,6 +38038,14 @@
    "line": 69,
    "end": 70,
    "start": 68,
+   "kind": "theorem"
+  },
+  "continuous_gauge": {
+   "file": "Mathlib/Analysis/Convex/Gauge.lean",
+   "module": "Mathlib.Analysis.Convex.Gauge",
+   "line": 482,
+   "end": 483,
+   "start": 478,
    "kind": "theorem"
   },
   "continuous_iInf_rng": {
@@ -37107,6 +38320,14 @@
    "start": 191,
    "kind": "theorem"
   },
+  "convexHull_union_neg_eq_absConvexHull": {
+   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.AbsConvex",
+   "line": 323,
+   "end": 330,
+   "start": 322,
+   "kind": "theorem"
+  },
   "convex_setOfPred_holderWith": {
    "file": "Mathlib/Topology/MetricSpace/Holder.lean",
    "module": "Mathlib.Topology.MetricSpace.Holder",
@@ -37367,7 +38588,7 @@
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
    "line": 258,
-   "end": 270,
+   "end": 263,
    "start": 258,
    "kind": "theorem"
   },
@@ -37923,6 +39144,70 @@
    "line": 545,
    "end": 546,
    "start": 545,
+   "kind": "theorem"
+  },
+  "gauge": {
+   "file": "Mathlib/Analysis/Convex/Gauge.lean",
+   "module": "Mathlib.Analysis.Convex.Gauge",
+   "line": 56,
+   "end": 57,
+   "start": 54,
+   "kind": "def"
+  },
+  "gaugeSeminorm": {
+   "file": "Mathlib/Analysis/Convex/Gauge.lean",
+   "module": "Mathlib.Analysis.Convex.Gauge",
+   "line": 520,
+   "end": 521,
+   "start": 518,
+   "kind": "def"
+  },
+  "gaugeSeminormFamily": {
+   "file": "Mathlib/Analysis/LocallyConvex/AbsConvexOpen.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.AbsConvexOpen",
+   "line": 95,
+   "end": 96,
+   "start": 94,
+   "kind": "def"
+  },
+  "gauge_add_le": {
+   "file": "Mathlib/Analysis/Convex/Gauge.lean",
+   "module": "Mathlib.Analysis.Convex.Gauge",
+   "line": 203,
+   "end": 214,
+   "start": 202,
+   "kind": "theorem"
+  },
+  "gauge_le_one_iff_mem_closure": {
+   "file": "Mathlib/Analysis/Convex/Gauge.lean",
+   "module": "Mathlib.Analysis.Convex.Gauge",
+   "line": 501,
+   "end": 505,
+   "start": 501,
+   "kind": "theorem"
+  },
+  "gauge_le_one_of_mem": {
+   "file": "Mathlib/Analysis/Convex/Gauge.lean",
+   "module": "Mathlib.Analysis.Convex.Gauge",
+   "line": 199,
+   "end": 200,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "gauge_lt_one_iff_mem_interior": {
+   "file": "Mathlib/Analysis/Convex/Gauge.lean",
+   "module": "Mathlib.Analysis.Convex.Gauge",
+   "line": 497,
+   "end": 499,
+   "start": 497,
+   "kind": "theorem"
+  },
+  "gauge_smul_of_nonneg": {
+   "file": "Mathlib/Analysis/Convex/Gauge.lean",
+   "module": "Mathlib.Analysis.Convex.Gauge",
+   "line": 265,
+   "end": 287,
+   "start": 265,
    "kind": "theorem"
   },
   "gc_inf_himp": {
@@ -38761,6 +40046,14 @@
    "end": 137,
    "start": 135,
    "kind": "lemma"
+  },
+  "isCompact_closure_of_totallyBounded_quasiComplete": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 582,
+   "end": 587,
+   "start": 581,
+   "kind": "theorem"
   },
   "isCompact_generateFrom": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -39999,6 +41292,14 @@
    "start": 43,
    "kind": "theorem"
   },
+  "locallyConvexSpace_iff_zero": {
+   "file": "Mathlib/Topology/Algebra/Module/LocallyConvex.lean",
+   "module": "Mathlib.Topology.Algebra.Module.LocallyConvex",
+   "line": 94,
+   "end": 97,
+   "start": 94,
+   "kind": "theorem"
+  },
   "locallyFinite_of_finite": {
    "file": "Mathlib/Topology/LocallyFinite.lean",
    "module": "Mathlib.Topology.LocallyFinite",
@@ -40014,6 +41315,14 @@
    "end": 213,
    "start": 206,
    "kind": "lemma"
+  },
+  "lowerSemicontinuous_iff_isClosed_preimage": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 232,
+   "end": 235,
+   "start": 232,
+   "kind": "theorem"
   },
   "manyOneReducible_refl": {
    "file": "Mathlib/Computability/Reduce.lean",
@@ -40239,6 +41548,14 @@
    "start": 190,
    "kind": "theorem"
   },
+  "mem_span_of_iInf_ker_le_ker": {
+   "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+   "module": "Mathlib.LinearAlgebra.Dual.Lemmas",
+   "line": 401,
+   "end": 421,
+   "start": 398,
+   "kind": "theorem"
+  },
   "metricSpacePi": {
    "file": "Mathlib/Topology/MetricSpace/Basic.lean",
    "module": "Mathlib.Topology.MetricSpace.Basic",
@@ -40394,12 +41711,36 @@
    "start": 76,
    "kind": "lemma"
   },
+  "nhds_basis_balanced": {
+   "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.BalancedCoreHull",
+   "line": 320,
+   "end": 324,
+   "start": 320,
+   "kind": "theorem"
+  },
+  "nhds_basis_closed_balanced": {
+   "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.BalancedCoreHull",
+   "line": 335,
+   "end": 340,
+   "start": 333,
+   "kind": "theorem"
+  },
   "nhds_basis_isClopen": {
    "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
    "module": "Mathlib.Topology.InductiveDimension.Classes",
    "line": 146,
    "end": 148,
    "start": 146,
+   "kind": "theorem"
+  },
+  "nhds_basis_open_balanced": {
+   "file": "Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.BalancedCoreHull",
+   "line": 328,
+   "end": 331,
+   "start": 326,
    "kind": "theorem"
   },
   "nhds_basis_opens": {
@@ -40416,6 +41757,30 @@
    "line": 346,
    "end": 347,
    "start": 345,
+   "kind": "theorem"
+  },
+  "nhds_hasBasis_absConvex": {
+   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.AbsConvex",
+   "line": 247,
+   "end": 255,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "nhds_hasBasis_absConvex_closed": {
+   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.AbsConvex",
+   "line": 261,
+   "end": 268,
+   "start": 259,
+   "kind": "theorem"
+  },
+  "nhds_hasBasis_absConvex_open": {
+   "file": "Mathlib/Analysis/LocallyConvex/AbsConvex.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.AbsConvex",
+   "line": 274,
+   "end": 279,
+   "start": 272,
    "kind": "theorem"
   },
   "nhds_iInf": {
@@ -40513,6 +41878,14 @@
    "end": 353,
    "start": 350,
    "kind": "lemma"
+  },
+  "norm_withSeminorms": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 586,
+   "end": 589,
+   "start": 585,
+   "kind": "theorem"
   },
   "normalSpace_iff_forall_isClosed_nhdsSet_inter_eq": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -40806,7 +42179,7 @@
    "file": "Mathlib/Topology/Instances/CantorSet.lean",
    "module": "Mathlib.Topology.Instances.CantorSet",
    "line": 42,
-   "end": 46,
+   "end": 44,
    "start": 36,
    "kind": "def"
   },
@@ -41131,6 +42504,14 @@
    "line": 84,
    "end": 85,
    "start": 82,
+   "kind": "theorem"
+  },
+  "setOfPred_gauge_lt_one_subset_self": {
+   "file": "Mathlib/Analysis/Convex/Gauge.lean",
+   "module": "Mathlib.Analysis.Convex.Gauge",
+   "line": 188,
+   "end": 191,
+   "start": 188,
    "kind": "theorem"
   },
   "sigmaCompactSpace_of_locallyCompact_secondCountable": {
@@ -41838,6 +43219,22 @@
    "start": 1014,
    "kind": "theorem"
   },
+  "toWeakSpace": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.WeakDual",
+   "line": 259,
+   "end": 259,
+   "start": 257,
+   "kind": "def"
+  },
+  "toWeakSpaceCLM": {
+   "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean",
+   "module": "Mathlib.Topology.Algebra.Module.Spaces.WeakDual",
+   "line": 323,
+   "end": 324,
+   "start": 321,
+   "kind": "def"
+  },
   "to_compactlyCoherentSpace": {
    "file": "Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean",
    "module": "Mathlib.Topology.Compactness.CompactlyGeneratedSpace",
@@ -42110,6 +43507,30 @@
    "start": 48,
    "kind": "theorem"
   },
+  "withSeminorms_iff_mem_nhds_isVonNBounded": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 722,
+   "end": 774,
+   "start": 720,
+   "kind": "theorem"
+  },
+  "withSeminorms_pi": {
+   "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
+   "line": 1280,
+   "end": 1285,
+   "start": 1280,
+   "kind": "theorem"
+  },
+  "with_gaugeSeminormFamily": {
+   "file": "Mathlib/Analysis/LocallyConvex/AbsConvexOpen.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.AbsConvexOpen",
+   "line": 112,
+   "end": 133,
+   "start": 111,
+   "kind": "theorem"
+  },
   "zeroDimensionalSpace_iff_isTopologicalBasis_isClopen": {
    "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
    "module": "Mathlib.Topology.InductiveDimension.Classes",
@@ -42178,7 +43599,7 @@
    "file": "Mathlib/Computability/EpsilonNFA.lean",
    "module": "Mathlib.Computability.EpsilonNFA",
    "line": 189,
-   "end": 197,
+   "end": 192,
    "start": 186,
    "kind": "inductive"
   },
