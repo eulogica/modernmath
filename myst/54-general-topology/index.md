@@ -17,11 +17,12 @@ spaces, the one-point and Stone–Čech compactifications, spaces of ultrafilter
 and connected components, totally disconnected and locally connected spaces, path-connected
 spaces, locally constant maps, zero-dimensional and extremally disconnected spaces, metric
 spaces, bounded sets, proper, complete and compact metric spaces, Lipschitz maps, isometries,
-contractions, ultrametric spaces, Baire category and Baire spaces, spaces of sequences and
-trees, Polish spaces, the classification of compact metrizable spaces by Borel reducibility,
-perfect sets and the Cantor set, Baire category and automatic continuity for Polish groups, and
-the topology of operator images. Permanent tags assigned in this area begin with J; items that
-already had a tag keep it.
+contractions, ultrametric spaces, completions, thickenings, covering numbers, Hölder maps, the
+Hausdorff distance and the Vietoris topology, gluing of metric spaces, the Gromov–Hausdorff
+distance, Baire category and Baire spaces, spaces of sequences and trees, Polish spaces, the
+classification of compact metrizable spaces by Borel reducibility, perfect sets and the Cantor
+set, Baire category and automatic continuity for Polish groups, and the topology of operator
+images. Permanent tags assigned in this area begin with J; items that already had a tag keep it.
 
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
 the [front page](#sec-modernmath) shows these groups, and the
@@ -33,10 +34,11 @@ closures by ultrafilters; and the [comparison of topologies](#sec-comparison-of-
 generated topologies and the complete lattice of the topologies on a set. *54Bxx Basic
 constructions in general topology* treats [subspaces and embeddings](#sec-subspaces), with
 locally closed sets; [products and sums](#sec-products-and-sums);
-[quotient spaces and quotient maps](#sec-quotient-spaces), with open quotient maps; and
-[coherent topologies, open covers and gluing](#sec-gluing). *54Cxx Maps and general types of
-topological spaces defined by maps* treats [continuous maps](#sec-continuous-maps): the criteria
-for continuity, continuity relative to a set and pasting, and initial and final topologies;
+[quotient spaces and quotient maps](#sec-quotient-spaces), with open quotient maps;
+[coherent topologies, open covers and gluing](#sec-gluing); and the Vietoris topology on spaces
+of compact sets ([](#sec-vietoris-topology)). *54Cxx Maps and general types of topological
+spaces defined by maps* treats [continuous maps](#sec-continuous-maps): the criteria for
+continuity, continuity relative to a set and pasting, and initial and final topologies;
 [homeomorphisms, open maps and closed maps](#sec-open-closed-maps), with open and closed
 embeddings; [strict maps](#sec-strict-maps);
 [partial and local homeomorphisms](#sec-local-homeomorphisms);
@@ -77,6 +79,11 @@ with Cantor's intersection theorem; totally bounded sets and compact metric spac
 ([](#sec-compact-metric-spaces)), with Lebesgue numbers; Lipschitz and bi-Lipschitz maps
 ([](#sec-lipschitz-maps)), with the extension of Lipschitz functions; isometries, dilations and
 similarities ([](#sec-isometries)); ultrametric spaces ([](#sec-ultrametric-spaces));
+completions of metric spaces ([](#sec-metric-completion)); thickenings of sets
+([](#sec-thickenings)); covering and packing numbers ([](#sec-covering-numbers)); Hölder maps
+and snowflakes ([](#sec-holder-maps)); the Hausdorff distance of sets
+([](#sec-hausdorff-distance)); gluings, sums and direct limits of metric spaces
+([](#sec-gluing-metric-spaces)); the Gromov–Hausdorff distance ([](#sec-gromov-hausdorff));
 [Baire category](#sec-baire-category): $G_\delta$ sets, nowhere dense, meagre and comeagre sets,
 and Baire spaces, with the second Baire theorem;
 [spaces of sequences and trees](#sec-sequence-spaces): the metric of first differences on
@@ -171,6 +178,14 @@ topology of operator images, which Banakh, Dobrowolski and Plichko studied in 20
 {cite:p}`LupiniOperatorImages2026`, and the complexity of homeomorphism of compact metrizable
 spaces, which Zielinski determined in 2016 {cite:p}`Zielinski2016`.
 
+In the theory of metric spaces Hausdorff also introduced, in 1914, the completion and a distance
+for the sets of a space {cite:p}`Hausdorff1914`, and Vietoris defined in 1922 a topology on sets
+of closed subsets {cite:p}`Vietoris1922`, which Michael studied in general in 1951
+{cite:p}`Michael1951`. The survey of Kolmogorov and Tikhomirov of 1959 presents the theory of
+covering numbers {cite:p}`KolmogorovTikhomirov1959`. A distance between compact metric spaces
+was defined by Edwards in 1975 {cite:p}`Edwards1975` and, in another form, by Gromov in 1981
+{cite:p}`Gromov1981`.
+
 The entries on spaces, maps and constructions follow mainly Bourbaki (Chapter I of
 {cite}`Bourbaki1989`) and Engelking (Sections 1.1–1.6 and 2.1–2.4 of {cite}`Engelking1989`).
 Those on countability, separation, compactness and compactifications also use Kelley (Chapters
@@ -180,7 +195,9 @@ Those on countability, separation, compactness and compactifications also use Ke
 connectedness follow Bourbaki (Chapter I, §11 of {cite}`Bourbaki1989`), Hausdorff (Chapter VII,
 §7 of {cite}`Hausdorff1914`), Willard (Section 27 of {cite}`Willard1970`) and Engelking (Chapter
 6 of {cite}`Engelking1989`), whose Section 6.2 is also the source for zero-dimensional spaces.
-[](#sec-metric-spaces), [](#sec-bounded-sets-proper-spaces), [](#sec-complete-metric-spaces) and
-[](#sec-compact-metric-spaces) follow Chapter 4 of Engelking's book. The meaning of an
-isomorphism of topological groups is as in Becker and Kechris (Section 1.2 of
-{cite}`BeckerKechris1996`). Each entry gives its own history.
+[](#sec-metric-spaces), [](#sec-bounded-sets-proper-spaces), [](#sec-complete-metric-spaces),
+[](#sec-compact-metric-spaces) and [](#sec-metric-completion) follow Chapter 4 of Engelking's
+book, and [](#sec-gluing-metric-spaces) and [](#sec-gromov-hausdorff) follow Chapter I.5 of the
+book of Bridson and Haefliger {cite:p}`BridsonHaefliger1999`. The meaning of an isomorphism of
+topological groups is as in Becker and Kechris (Section 1.2 of {cite}`BeckerKechris1996`). Each
+entry gives its own history.

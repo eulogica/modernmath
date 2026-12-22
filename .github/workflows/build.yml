@@ -113,7 +113,26 @@ jobs:
           npm install -g mystmd
           python3 tools/source_links.py
           python3 tools/site_map.py
-          myst build --html
+          # mystmd renders the pages from a server of its own on localhost, which the runners
+          # give two addresses. Node drops an address that has not answered within 250 ms, and
+          # rendering a long entry keeps it busy for longer than that, so now and then it
+          # dropped the server and the build stopped ("No site configuration found"): it gets
+          # a minute instead. A build that fails all the same is repeated from nothing, twice
+          # at most, so a real error still fails here. So does a site without our style sheet,
+          # which the theme leaves out without a word when it cannot read it.
+          build() {
+            rm -rf _build
+            NODE_OPTIONS=--network-family-autoselection-attempt-timeout=60000 myst build --html &&
+              grep -qF "$(head -n 1 encyclopaedia.css)" _build/html/myst-theme.css
+          }
+          for attempt in 1 2 3; do
+            if build; then break; fi
+            if [ "$attempt" = 3 ]; then
+              echo "::error::mystmd did not build the site in three attempts"
+              exit 1
+            fi
+            echo "::warning::mystmd did not build the site (attempt $attempt of 3): once more, from nothing"
+          done
           git checkout -- .
           mkdir -p "$GITHUB_WORKSPACE/_site"
           cp -r _build/html/. "$GITHUB_WORKSPACE/_site/"

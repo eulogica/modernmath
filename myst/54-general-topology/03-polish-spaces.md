@@ -37,7 +37,8 @@ The following spaces are Polish.
 :::{prf:proposition}
 :label: prop-polish-operations
 
-1. The completion of a separable metric space is Polish.
+1. The completion of a separable metric space
+   ({prf:ref}`def-metric-completion`) is Polish.
 1. A closed subspace of a Polish space is Polish.
 1. The product of a sequence of Polish spaces is Polish, and so is the
    sum of a sequence of Polish spaces.

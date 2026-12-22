@@ -126,6 +126,13 @@ img.mm-area-banner-dark { display: none; }
 .dark img.mm-area-banner-light { display: none; }
 .dark img.mm-area-banner-dark { display: block; }
 
+/* The dependency graph in the dropdown under the title of an entry or an area
+   (msc/tools/pages.py). The theme makes the frame 60% as high as it is wide: on a phone
+   that leaves room for the bar of the graph and little else. */
+@media (max-width: 640px) {
+  div:has(> iframe[src*="/depgraph/"]) { min-height: 24rem; }
+}
+
 /* The foot of every page is folded (tools/source_links.py): the note on the formalisation
    of the entry, its source, date, copies for programs and licence. The references, which
    the theme writes after the page, open and close with it; they stay in the page for

@@ -314,7 +314,8 @@ and holds, in this order:
   "03D10 Turing machines and related notions".
 * the entry's dependency graph: the graph of its area, opened at the entry
   (`/depgraph/<area>/?embed#entry=<stem>`) and embedded at the width of the page,
-  with no caption.
+  with no caption. It is 32rem high on the LaTeX site; on the MyST site its height is 60%
+  of its width, and at least 24rem on a phone (`myst/encyclopaedia.css`).
 * one line of links: "Show this entry in the full dependency graph of its area or in
   the atlas.", to `/depgraph/<area>/#entry=<stem>` and `/atlas/#entry=<stem>`.
 
