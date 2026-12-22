@@ -24,9 +24,6 @@ point its neighbourhoods; the two readings give the same fundamental systems up 
 passing to interiors. Mathlib's separable sets are not the separable subspaces
 ({prf:ref}`def-separable`).
 
-The statements are formalised in Mathlib, in the file `Topology/Bases.lean`, by
-Johannes Hölzl and Mario Carneiro.
-
 :::{prf:definition} Base of a topology
 :label: def-topological-basis
 
@@ -387,3 +384,8 @@ these are second countable by the first statement of (3).
 (4) This follows from {prf:ref}`prop-basis-constructions`, as the image of a
 countable base is countable.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the file `Topology/Bases.lean`, by
+Johannes Hölzl and Mario Carneiro.

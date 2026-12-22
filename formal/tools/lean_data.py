@@ -1,5 +1,5 @@
-"""The two ends of the Lean extraction (formal/lean/Extract.lean), for Mathlib (run by
-.github/workflows/formal.yml) or for Tau Ceti (run by hand, formal/README.md):
+"""The two ends of the Lean extraction (formal/lean/Extract.lean), for Mathlib or for Tau
+Ceti, each run by a job of .github/workflows/formal.yml:
 
     python3 formal/tools/lean_data.py input [SOURCE]   # write formal/lean/decls.txt
     python3 formal/tools/lean_data.py output [SOURCE]  # formal/lean/out.json -> formal/data/SOURCE-lean.json
@@ -23,7 +23,7 @@ import formal  # noqa: E402
 LEAN = formal.FORMAL / "lean"
 SOURCES = {"mathlib": "Mathlib", "tauceti": "Tau Ceti"}
 # What Extract.lean writes for each declaration, and all that the data file keeps.
-FIELDS = ("lean_kind", "signature", "axioms", "uses_linked", "uses")
+FIELDS = ("lean_kind", "axioms", "uses_linked", "uses")
 
 
 def linked(source):

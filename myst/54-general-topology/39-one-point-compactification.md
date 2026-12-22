@@ -18,10 +18,6 @@ that this is possible in only one way (Fundamentalsatz 1 of {cite}`Alexandroff19
 Definition 19.2 of {cite}`Willard1970` and Theorem 3.5.11 of {cite}`Engelking1989` the space $X$ is a locally compact
 Hausdorff space that is not compact; Engelking calls the new space the Alexandroff compactification.
 
-The statements are formalised in Mathlib, in the files `Topology/Compactification/OnePoint/Basic.lean`, by
-Yourong Zang and Yury Kudryashov, and `Topology/Compactification/OnePoint/Sphere.lean`, by Bjørn Kjos-Hanssen
-and Oliver Nash.
-
 :::{prf:definition} One-point compactification
 :label: def-one-point-compactification
 
@@ -262,3 +258,9 @@ $u\mapsto\|u\|$ on $\mathbb{R}^n$ are equivalent ({prf:ref}`thm-finite-dimension
 {prf:ref}`prop-one-point-extension` the spaces $V^{+}$ and $H^{+}$ are homeomorphic, and $H^{+}$ is homeomorphic to $S$ by
 (1).
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files `Topology/Compactification/OnePoint/Basic.lean`, by
+Yourong Zang and Yury Kudryashov, and `Topology/Compactification/OnePoint/Sphere.lean`, by Bjørn Kjos-Hanssen
+and Oliver Nash.

@@ -12,13 +12,13 @@ $\mathbb{C}$.
 This entry contains bounded sets and bounded linear maps
 ({prf:ref}`def-von-neumann-bounded`), with the comparison of the definitions in the
 literature ({prf:ref}`lem-bounded-scalars`); their stability under the usual operations
-({prf:ref}`prop-bounded-sets` and {prf:ref}`prop-bounded-closure`) and the sequential
-criterion ({prf:ref}`prop-bounded-sequences`); bounded sets in spaces defined by
+({prf:ref}`prop-tvs-bounded-sets` and {prf:ref}`prop-bounded-closure`) and the sequential
+criterion ({prf:ref}`prop-tvs-bounded-sequences`); bounded sets in spaces defined by
 seminorms ({prf:ref}`prop-bounded-seminorms`) and Kolmogorov's normability
 criterion ({prf:ref}`thm-kolmogorov-normability`); the relation between continuity and
 boundedness of linear maps ({prf:ref}`prop-bounded-continuity`); and totally
 bounded sets and quasi-complete spaces ({prf:ref}`def-quasi-complete` and
-{prf:ref}`prop-quasi-complete` and {prf:ref}`prop-totally-bounded-sets`), in which
+{prf:ref}`prop-quasi-complete` and {prf:ref}`prop-tvs-totally-bounded-sets`), in which
 closures of totally bounded sets and closed convex hulls of compact sets are compact
 ({prf:ref}`thm-quasi-complete-compact` and
 {prf:ref}`cor-closed-convex-hull-compact`). Its statements are formalised in Mathlib,
@@ -60,7 +60,7 @@ and $|c|\geq r$. Then $|c_0/c|\leq1$, so $c_0W=c(c_0/c)W\subseteq cW\subseteq cV
 :::
 
 :::{prf:proposition} Operations on bounded sets
-:label: prop-bounded-sets
+:label: prop-tvs-bounded-sets
 
 Let $E$ and $G$ be topological vector spaces over $\mathbb{F}$.
 
@@ -105,7 +105,7 @@ $cW\subseteq cV$ (proof of Proposition 2.7(b) of {cite}`Osborne2014`).
 :::
 
 :::{prf:proposition} Sequential criterion
-:label: prop-bounded-sequences
+:label: prop-tvs-bounded-sequences
 
 For a subset $B$ of a topological vector space $E$ over $\mathbb{F}$ the following are
 equivalent:
@@ -191,7 +191,7 @@ functionals (Theorem 1.18 of {cite}`Rudin1991`) and (3) for metrizable spaces
 :::
 
 :::{prf:proof}
-(1) is {prf:ref}`prop-bounded-sets`(4). (2) Let $W$ be a neighbourhood of $0$ in $G$.
+(1) is {prf:ref}`prop-tvs-bounded-sets`(4). (2) Let $W$ be a neighbourhood of $0$ in $G$.
 By {prf:ref}`lem-bounded-scalars` there is $c\neq0$ with $T(V)\subseteq cW$, so the
 neighbourhood $c^{-1}V$ of $0$ satisfies $T(c^{-1}V)\subseteq W$. Thus $T$ is continuous at
 $0$, and since $T(x+y)=T(x)+T(y)$ and translations are homeomorphisms, $T$ is continuous.
@@ -200,9 +200,9 @@ $G$ with $T^{-1}(W)$ not a neighbourhood of $0$. Let $V_1\supseteq V_2\supseteq\
 base of neighbourhoods of $0$ in $E$. The neighbourhood $n^{-1}V_n$ of $0$ is not contained in
 $T^{-1}(W)$, so there is $y_n\in n^{-1}V_n$ with $T(y_n)\notin W$. Then $z_n=ny_n\in V_n$, so
 $z_n\to0$, and $\{0\}\cup\{z_n:n\geq1\}$ is compact, hence bounded
-({prf:ref}`prop-bounded-sets`(3)). Since $T$ is bounded,
+({prf:ref}`prop-tvs-bounded-sets`(3)). Since $T$ is bounded,
 $\{T(z_n)\}$ is bounded, so $n^{-1}T(z_n)=T(y_n)\to0$ by
-{prf:ref}`prop-bounded-sequences`, contradicting $T(y_n)\notin W$ for all $n$. As in
+{prf:ref}`prop-tvs-bounded-sequences`, contradicting $T(y_n)\notin W$ for all $n$. As in
 (2), $T$ is then continuous.
 :::
 
@@ -252,7 +252,7 @@ neighbourhood of $0$, which contains such a $U$ (remarks after Definition 4.23 o
 :::
 
 :::{prf:proposition} Totally bounded sets
-:label: prop-totally-bounded-sets
+:label: prop-tvs-totally-bounded-sets
 
 Let $E$ be a Hausdorff locally convex space over $\mathbb{F}$.
 
@@ -271,7 +271,7 @@ Let $U$ be a neighbourhood of $0$, and choose a balanced neighbourhood $W$ of $0
 $W+W\subseteq U$ ({prf:ref}`prop-balanced-neighbourhoods`). (1) If $K$ is compact,
 finitely many of the open sets $x+\operatorname{int}W$, $x\in K$, cover $K$. If $(x_n)$ is
 Cauchy, there is $N$ with $x_n\in x_N+U$ for $n\geq N$, and $F=\{x_1,\dots,x_N\}$ will do.
-(2) Let $A\subseteq F+W$ with $F$ finite. By {prf:ref}`prop-bounded-sets`(1) and
+(2) Let $A\subseteq F+W$ with $F$ finite. By {prf:ref}`prop-tvs-bounded-sets`(1) and
 {prf:ref}`lem-bounded-scalars` there is $r\geq1$ with $F\subseteq cW$ for $|c|\geq r$; as
 $W$ is balanced, $W\subseteq cW$ for these $c$, so $A\subseteq cW+cW\subseteq cU$. (3) Let
 $A\subseteq F+W$ with $F\subseteq A$ finite. If $x$ lies in the closure of $A$, the
@@ -297,9 +297,9 @@ Corollary 4.29 of {cite}`Osborne2014`.
 
 :::{prf:proof}
 Let $A$ be totally bounded. Its closure is totally bounded and so bounded
-({prf:ref}`prop-totally-bounded-sets`(3) and (2)); being closed and bounded, it is
+({prf:ref}`prop-tvs-totally-bounded-sets`(3) and (2)); being closed and bounded, it is
 complete, and a complete totally bounded set is compact
-({prf:ref}`prop-totally-bounded-sets`(4)) (proof of Corollary 4.29 of {cite}`Osborne2014`).
+({prf:ref}`prop-tvs-totally-bounded-sets`(4)) (proof of Corollary 4.29 of {cite}`Osborne2014`).
 :::
 
 :::{prf:corollary} Closed convex hulls of compact sets
@@ -314,7 +314,7 @@ totally bounded set, which contains its closed convex hull, is compact
 
 :::{prf:proof}
 A compact set is totally bounded, and so is its convex hull
-({prf:ref}`prop-totally-bounded-sets`(1) and (3)); its closure is compact by
+({prf:ref}`prop-tvs-totally-bounded-sets`(1) and (3)); its closure is compact by
 {prf:ref}`thm-quasi-complete-compact`. The closure of a convex set is convex, so it is the
 smallest closed convex set containing the compact set (proof of Corollary 4.29 of {cite}`Osborne2014`).
 :::

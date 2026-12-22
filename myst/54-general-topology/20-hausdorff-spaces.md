@@ -15,13 +15,6 @@ The section follows Chapter I, §8 of {cite}`Bourbaki1989` and
 Section 13 of {cite}`Willard1970`; the condition $R_1$ is stated as in Mathlib. Inseparable
 points and $T_0$, $T_1$ and $R_0$ spaces are those of [](#sec-t0-t1-spaces).
 
-The statements are formalised in Mathlib, in the files
-`Topology/Separation/SeparatedNhds.lean`,
-`Topology/Separation/Basic.lean` and
-`Topology/Separation/Hausdorff.lean`, by Johannes Hölzl and Mario Carneiro, with
-the definition of $T_{2\frac12}$ spaces in `Topology/Separation/Regular.lean`, by
-the same authors.
-
 :::{prf:definition} Separation by neighbourhoods
 :label: def-separated-by-neighbourhoods
 
@@ -359,3 +352,12 @@ $X/E(f)$ is a Hausdorff space by {prf:ref}`prop-hausdorff-permanence`. Hence
 $x\equiv x'$ implies $f(x)=f(x')$, and $\bar f$ exists and is continuous by
 {prf:ref}`prop-quotient-universal`. It is unique because $\pi$ is surjective.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+`Topology/Separation/SeparatedNhds.lean`,
+`Topology/Separation/Basic.lean` and
+`Topology/Separation/Hausdorff.lean`, by Johannes Hölzl and Mario Carneiro, with
+the definition of $T_{2\frac12}$ spaces in `Topology/Separation/Regular.lean`, by
+the same authors.

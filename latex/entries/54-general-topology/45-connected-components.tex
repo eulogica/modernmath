@@ -11,13 +11,6 @@ of a quotient space (Definition~\ref{def:space-of-components}), which quotient m
 
 Connected sets are not empty, as in Definition~\ref{def:connected-space}, so the empty space has no components.
 
-The statements are formalised in Mathlib, in the files \texttt{Topology/Connected/Basic.lean} and
-\texttt{Topology/Connected/Clopen.lean}, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov,
-\texttt{Topology/Connected/TotallyDisconnected.lean}, by Kenny Lau, Patrick Massot and Yury Kudryashov,
-\texttt{Topology/Connected/CardComponents.lean}, by Christian Merten, \texttt{Topology/Homeomorph/Lemmas.lean}, by Johannes Hölzl,
-Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton, and \texttt{Topology/Separation/Regular.lean}, by Johannes Hölzl
-and Mario Carneiro.
-
 \begin{definition}[Connected component]\label{def:connected-component}
 \uses{def:connected-space, def:subspace}
 Let $X$ be a topological space and $x\in X$. The \emph{connected component} $C(x)$ of $x$ is the union of the connected subsets of
@@ -246,3 +239,12 @@ $X_i=f^{-1}(D_i)$ form a partition of $X$ into clopen sets. The map $X_i\to D_i$
 (Proposition~\ref{prop:open-closed-maps}) and has finite fibres, so $X_i$ has only finitely many components by (1). The assertion follows from
 Proposition~\ref{prop:components-clopen-partitions}(1).
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files \texttt{Topology/Connected/Basic.lean} and
+\texttt{Topology/Connected/Clopen.lean}, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov,
+\texttt{Topology/Connected/TotallyDisconnected.lean}, by Kenny Lau, Patrick Massot and Yury Kudryashov,
+\texttt{Topology/Connected/CardComponents.lean}, by Christian Merten, \texttt{Topology/Homeomorph/Lemmas.lean}, by Johannes Hölzl,
+Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton, and \texttt{Topology/Separation/Regular.lean}, by Johannes Hölzl
+and Mario Carneiro.

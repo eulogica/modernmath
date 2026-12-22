@@ -15,12 +15,6 @@ As in {cite}`Willard1970` and {cite}`Kelley1975`, normal spaces need not be $T_1
 {prf:ref}`def-separated-by-neighbourhoods`, and $G_\delta$ sets in
 {prf:ref}`def-gdelta`.
 
-The statements are formalised in Mathlib, in the files
-`Topology/Separation/SeparatedNhds.lean`,
-`Topology/Separation/Regular.lean` and `Topology/Separation/GDelta.lean`, by
-Johannes Hölzl and Mario Carneiro, and `Topology/Separation/NotNormal.lean`, by Yury
-Kudryashov and Tian Chen.
-
 :::{prf:definition} Normal and $T_4$ spaces
 :label: def-normal-space
 
@@ -261,3 +255,11 @@ gives $2^{|S|}\leq2^{|D|}$, and $|S|<2^{|S|}$ by {prf:ref}`thm-cantor-cardinalit
 
 (2) Take $D$ countable in (1); then $2^{|D|}\leq2^{\aleph_0}$. The last assertion follows.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+`Topology/Separation/SeparatedNhds.lean`,
+`Topology/Separation/Regular.lean` and `Topology/Separation/GDelta.lean`, by
+Johannes Hölzl and Mario Carneiro, and `Topology/Separation/NotNormal.lean`, by Yury
+Kudryashov and Tian Chen.

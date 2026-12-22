@@ -213,8 +213,8 @@ class Context:
 
     def lean_code(self, label):
         """The Lean code of ModernMath's own declarations linked to a statement, folded,
-        each with its full statement as Lean prints it and its credit, as on the LaTeX
-        site. The code of Mathlib and Tau Ceti is not reproduced: lean_row() points to it."""
+        each with its credit, as on the LaTeX site. The code of Mathlib and Tau Ceti is not
+        copied: lean_row() points to it."""
         parts = []
         for l in FORMAL.links.get(label, []):
             src = FORMAL.sources[l["source"]]
@@ -225,15 +225,11 @@ class Context:
                 code = formal.code_of(info)
                 if not info.get("file") or not code:
                     continue
-                texts = [code] + ([info["signature"]] if info.get("signature") else [])
-                fence = "`" * max([3] + [len(r) + 1 for x in texts for r in re.findall(r"`+", x)])
+                fence = "`" * max([3] + [len(r) + 1 for r in re.findall(r"`+", code)])
                 flags = formal.flags_markdown(FORMAL.flags(l["source"], d))
                 flags = flags.replace(src["name"], f"{src['name']}, native", 1)
                 parts += ["", f"**`{d}`** ({formal.MATCHES[l['match']]}; {flags})", "", f"{fence}lean"] \
                     + code.split("\n") + [fence]
-                if info.get("signature"):
-                    parts += ["", "Its full statement, as Lean prints it, with the variables in force:",
-                              "", f"{fence}lean"] + info["signature"].split("\n") + [fence]
                 owner = "; ".join(x for x in (
                     f"Copyright (c) {info['copyright']}" if info.get("copyright") else "",
                     f"authors: {info['authors']}" if info.get("authors") else "") if x)

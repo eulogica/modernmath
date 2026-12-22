@@ -17,12 +17,6 @@ every point has a compact neighbourhood, and in Chapter I, §9, no. 7 of {cite}`
 Section 3.3 of {cite}`Engelking1989` it is moreover a Hausdorff space. Compact sets are those of
 [](#sec-compact-spaces). Locally compact groups are in [](#sec-locally-compact-groups).
 
-The statements are formalised in Mathlib, in the files
-`Topology/Compactness/LocallyCompact.lean`, by Johannes Hölzl, Mario Carneiro and Yury
-Kudryashov, `Topology/Separation/Basic.lean` and `Topology/Separation/Regular.lean`, by
-Johannes Hölzl and Mario Carneiro, `Topology/UrysohnsLemma.lean`, by Yury Kudryashov, and
-`Topology/ShrinkingLemma.lean`, by Yury Kudryashov and Reid Barton.
-
 :::{prf:definition} Locally compact space, weakly locally compact space
 :label: def-locally-compact-space
 
@@ -215,3 +209,11 @@ $\overline{W_x}$ with $x\in E$ and $i(x)=i$, so it is compact and contained in $
 
 Without local compactness, the closures $\overline{V_i}$ can still be chosen inside the $U_i$ if $X$ is a normal space
 and $K$ is closed ({prf:ref}`thm-shrinking-lemma`).
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+`Topology/Compactness/LocallyCompact.lean`, by Johannes Hölzl, Mario Carneiro and Yury
+Kudryashov, `Topology/Separation/Basic.lean` and `Topology/Separation/Regular.lean`, by
+Johannes Hölzl and Mario Carneiro, `Topology/UrysohnsLemma.lean`, by Yury Kudryashov, and
+`Topology/ShrinkingLemma.lean`, by Yury Kudryashov and Reid Barton.

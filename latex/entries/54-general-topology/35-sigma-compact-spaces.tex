@@ -12,10 +12,6 @@ moreover a locally compact Hausdorff space, and in \cite[Section~3.8]{Engelking1
 compact spaces are in Section~\ref{sec:locally-compact-spaces} and Lindelöf spaces in
 Section~\ref{sec:lindelof-spaces}.
 
-The statements are formalised in Mathlib, in the files
-\texttt{Topology/Compactness/SigmaCompact.lean}, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov, and
-\texttt{Topology/Compactness/Lindelof.lean}, by Josha Dekker.
-
 \begin{definition}[$\sigma$-compact set, $\sigma$-compact space]\label{def:sigma-compact}
 \uses{def:compact-space}
 Let $X$ be a topological space. A set $A\subseteq X$ is \emph{$\sigma$-compact} if there is a sequence
@@ -131,3 +127,9 @@ A $\sigma$-compact space is a Lindelöf space by Proposition~\ref{prop:sigma-com
 weakly locally compact Lindelöf space. The interiors of the compact subsets of $X$ cover $X$, so countably many
 compact sets cover $X$.
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+\texttt{Topology/Compactness/SigmaCompact.lean}, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov, and
+\texttt{Topology/Compactness/Lindelof.lean}, by Josha Dekker.

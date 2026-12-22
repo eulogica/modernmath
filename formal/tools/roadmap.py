@@ -1286,11 +1286,9 @@ def supplier_problems(lib, link):
             # (#print axioms, formal/lean/Extract.lean) nothing shows that the declaration
             # rests only on the standard ones.
             problems.append(f"{decl} has no axiom audit (#print axioms) in the pinned inventory")
-        elif not ((isinstance(info.get("file"), str) and info["file"]
-                   and type(info.get("line")) is int and info["line"] > 0)
-                  or (isinstance(info.get("signature"), str) and info["signature"]
-                      and isinstance(info.get("lean_kind"), str) and info["lean_kind"])):
-            problems.append(f"{decl} has neither a source location nor an extracted Lean signature")
+        elif not (isinstance(info.get("file"), str) and info["file"]
+                  and type(info.get("line")) is int and info["line"] > 0):
+            problems.append(f"{decl} has no source location in the pinned inventory")
         elif info.get("exported") is False:
             problems.append(f"{decl} is private to its file")
         elif "sorryAx" in info.get("axioms", []) or info.get("lean_kind", info.get("kind")) == "axiom":

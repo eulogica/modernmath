@@ -11,10 +11,6 @@ No separation axiom is included in the definition, as in \cite[Problem~15G]{Will
 space is a Hausdorff space, in \cite[Section~6.2]{Engelking1989} and in \cite[Chapter~I, \S11, Exercise~21]{Bourbaki1989} an
 extremally disconnected space is moreover a Hausdorff space. The proof of Gleason's theorem follows \cite[Section~2]{Gleason1958}.
 
-The statements are formalised in Mathlib, in the files \texttt{Topology/ExtremallyDisconnected.lean} and
-\texttt{Topology/Category/CompHaus/Projective.lean}, by Johan Commelin, and
-\texttt{Topology/Category/Stonean/Adjunctions.lean}, by Dagur Asgeirsson.
-
 \begin{definition}[Extremally disconnected space]\label{def:extremally-disconnected}
 \uses{def:topological-space, def:interior-closure}
 A topological space $X$ is \emph{extremally disconnected} if the closure of every open subset of $X$ is open
@@ -221,3 +217,9 @@ This follows from Proposition~\ref{prop:projective-compact-spaces} and Theorem~\
 
 Gleason shows moreover that the extremally disconnected space and the map onto a given compact Hausdorff space can be chosen so that the
 map is irreducible, and that the pair is then unique up to homeomorphism \cite[Theorem~3.2]{Gleason1958}.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files \texttt{Topology/ExtremallyDisconnected.lean} and
+\texttt{Topology/Category/CompHaus/Projective.lean}, by Johan Commelin, and
+\texttt{Topology/Category/Stonean/Adjunctions.lean}, by Dagur Asgeirsson.

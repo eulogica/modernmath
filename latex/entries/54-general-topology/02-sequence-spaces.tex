@@ -89,7 +89,7 @@ is contained in $U_i$.
 \end{proof}
 
 \begin{definition}[Metric of first differences]\label{def:first-difference-metric}
-\uses{def:cylinder}
+\uses{def:cylinder, def:metric-space}
 The \emph{metric of first differences} on $X$ is
 \[
 d(x,y)=2^{-\Delta(x,y)}\quad(x\neq y),\qquad d(x,x)=0.
@@ -99,7 +99,7 @@ which differs from $d$ by a factor $1/2$.
 \end{definition}
 
 \begin{proposition}\label{prop:first-difference-metric}
-\uses{def:first-difference-metric, prop:cylinders}
+\uses{def:first-difference-metric, prop:cylinders, def:ultrametric-space}
 \begin{enumerate}
 \item The function $d$ is a metric on $X$ with values in $[0,1]$, and it is an
   ultrametric: $d(x,z)\leq\max(d(x,y),d(y,z))$ for all $x,y,z\in X$.
@@ -184,6 +184,7 @@ to $r$ as a map into $X$), $d(r(x),r(y))\leq d(x,y)$.
 \end{proof}
 
 \begin{definition}[Metric on a countable product]\label{def:countable-product-metric}
+\uses{def:metric-space}
 Let $I$ be a countable set with an injection $e\colon I\to\mathbb{N}$, and let
 $(Y_i,d_i)_{i\in I}$ be metric spaces. The \emph{product metric} on $\prod_{i\in
 I}Y_i$, for $e$, is

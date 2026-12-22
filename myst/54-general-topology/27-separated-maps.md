@@ -14,10 +14,6 @@ The topology of $Y$ plays no part in these notions, so $Y$ is only a set in this
 topological spaces $X$ and $Z$ and maps $f\colon X\to Y$ and $g\colon Z\to Y$, the subspace
 $\{(x,z):f(x)=g(z)\}$ of $X\times Z$ is written $X\times_YZ$.
 
-The statements are formalised in Mathlib, in the file `Topology/SeparatedMap.lean`, by
-Junyan Xu; that on local homeomorphisms is in `Topology/IsLocalHomeomorph.lean`, by
-Thomas Browning.
-
 :::{prf:definition} Separated map
 :label: def-separated-map
 
@@ -173,3 +169,9 @@ inverse image of the diagonal of $X$, which is closed in $X\times_YX$ if $f$ is 
 ({prf:ref}`thm-separated-map-criteria`) and open if $f$ is locally injective
 ({prf:ref}`thm-locally-injective-criteria`).
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the file `Topology/SeparatedMap.lean`, by
+Junyan Xu; that on local homeomorphisms is in `Topology/IsLocalHomeomorph.lean`, by
+Thomas Browning.

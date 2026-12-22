@@ -15,9 +15,6 @@ continuous maps with compact fibres that are defined on Hausdorff spaces
 spaces are those of [](#sec-compact-spaces), and proper actions of topological groups are in
 [](#sec-properly-discontinuous-actions).
 
-The statements are formalised in Mathlib, in the files `Topology/Maps/Proper/Basic.lean` and
-`Topology/Maps/Proper/UniversallyClosed.lean`, by Anatole Dedecker and Etienne Marion.
-
 :::{prf:definition} Proper map
 :label: def-proper-map
 
@@ -188,3 +185,8 @@ contains $K$, so it converges to a point $y\in K$ ({prf:ref}`thm-compact-criteri
 {prf:ref}`thm-proper-map-criteria`, $\mathcal{U}$ converges to a point $x$ with $f(x)=y$, and
 $x\in f^{-1}(K)$. So $f^{-1}(K)$ is compact by {prf:ref}`thm-compact-criteria`.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files `Topology/Maps/Proper/Basic.lean` and
+`Topology/Maps/Proper/UniversallyClosed.lean`, by Anatole Dedecker and Etienne Marion.

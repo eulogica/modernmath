@@ -314,6 +314,14 @@ stem	primary	secondary	note
 54-general-topology/47-locally-connected-spaces	54D05	54B10 54B15	locally connected spaces (54D05); their products and sums (54B10) and quotients (54B15)
 54-general-topology/48-path-connected-spaces	54D05	54B10 54D55	path-connected and locally path-connected spaces (54D05); their products and sums (54B10); delta-generated spaces are sequential (54D55)
 54-general-topology/49-locally-constant-maps	54D05	54C05 54D30	locally constant maps on connected and totally disconnected spaces (54D05); locally constant maps as continuous maps (54C05); compact spaces and their finite discrete quotients (54D30)
+54-general-topology/50-metric-spaces	54E35	54E15 54D65 54D20	pseudometrics, metrics and their topologies (54E35); the uniformity of a pseudometric (54E15); separable metric spaces (54D65); paracompactness of metric spaces (54D20)
+54-general-topology/51-bounded-sets-proper-spaces	54E45	54E35 54D30	proper metric spaces, whose closed bounded sets are compact (54E45); bounded sets and diameters (54E35); extreme values of continuous functions on compact sets (54D30)
+54-general-topology/52-complete-metric-spaces	54E50	54E35	complete metric spaces (54E50); Cauchy sequences (54E35)
+54-general-topology/53-compact-metric-spaces	54E45	54E35 54E50 54D30	totally bounded and compact sets in metric spaces (54E45)
+54-general-topology/54-lipschitz-maps	54E40	54C20 26A16 51F30	Lipschitz and bi-Lipschitz maps between metric spaces (54E40); extension of Lipschitz functions (54C20)
+54-general-topology/55-isometries	54E40	54C25 51K05	isometries, dilations and similarities (54E40); isometric embeddings into spaces of bounded functions (54C25); congruent families of points (51K05)
+54-general-topology/56-contracting-maps	54H25	47H10 54E40 54E50	Banach's fixed-point theorem for contractions of complete metric spaces
+54-general-topology/57-ultrametric-spaces	54E35	54F45 26E30	ultrametrics and their balls (54E35); zero-dimensionality (54F45)
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	

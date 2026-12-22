@@ -11,13 +11,13 @@ $\mathbb{C}$.
 This entry contains bounded sets and bounded linear maps
 (Definition~\ref{def:von-neumann-bounded}), with the comparison of the definitions in the
 literature (Lemma~\ref{lem:bounded-scalars}); their stability under the usual operations
-(Propositions~\ref{prop:bounded-sets} and~\ref{prop:bounded-closure}) and the sequential
-criterion (Proposition~\ref{prop:bounded-sequences}); bounded sets in spaces defined by
+(Propositions~\ref{prop:tvs-bounded-sets} and~\ref{prop:bounded-closure}) and the sequential
+criterion (Proposition~\ref{prop:tvs-bounded-sequences}); bounded sets in spaces defined by
 seminorms (Proposition~\ref{prop:bounded-seminorms}) and Kolmogorov's normability
 criterion (Theorem~\ref{thm:kolmogorov-normability}); the relation between continuity and
 boundedness of linear maps (Proposition~\ref{prop:bounded-continuity}); and totally
 bounded sets and quasi-complete spaces (Definition~\ref{def:quasi-complete} and
-Propositions~\ref{prop:quasi-complete} and~\ref{prop:totally-bounded-sets}), in which
+Propositions~\ref{prop:quasi-complete} and~\ref{prop:tvs-totally-bounded-sets}), in which
 closures of totally bounded sets and closed convex hulls of compact sets are compact
 (Theorem~\ref{thm:quasi-complete-compact} and
 Corollary~\ref{cor:closed-convex-hull-compact}). Its statements are formalised in Mathlib,
@@ -58,7 +58,7 @@ and $|c|\geq r$. Then $|c_0/c|\leq1$, so $c_0W=c(c_0/c)W\subseteq cW\subseteq cV
 \cite[proof of Proposition~2.7(a)]{Osborne2014}.
 \end{proof}
 
-\begin{proposition}[Operations on bounded sets]\label{prop:bounded-sets}
+\begin{proposition}[Operations on bounded sets]\label{prop:tvs-bounded-sets}
 \uses{def:von-neumann-bounded, lem:bounded-scalars, prop:balanced-sets}
 Let $E$ and $G$ be topological vector spaces over $\mathbb{F}$.
 \begin{enumerate}
@@ -104,7 +104,7 @@ $x\mapsto cx$ is a homeomorphism, $cW$ is closed, so the closure of $B$ lies in
 $cW\subseteq cV$ \cite[proof of Proposition~2.7(b)]{Osborne2014}.
 \end{proof}
 
-\begin{proposition}[Sequential criterion]\label{prop:bounded-sequences}
+\begin{proposition}[Sequential criterion]\label{prop:tvs-bounded-sequences}
 \uses{def:von-neumann-bounded, lem:bounded-scalars, prop:balanced-neighbourhoods}
 For a subset $B$ of a topological vector space $E$ over $\mathbb{F}$ the following are
 equivalent:
@@ -176,7 +176,7 @@ a norm \cite[proof of Theorem~1.39]{Rudin1991}.
 \end{proof}
 
 \begin{proposition}[Continuity and boundedness of linear maps]\label{prop:bounded-continuity}
-\uses{def:von-neumann-bounded, prop:bounded-sets, prop:bounded-sequences, lem:bounded-scalars}
+\uses{def:von-neumann-bounded, prop:tvs-bounded-sets, prop:tvs-bounded-sequences, lem:bounded-scalars}
 Let $T\colon E\to G$ be a linear map between topological vector spaces over $\mathbb{F}$.
 \begin{enumerate}
 \item If $T$ is continuous, it is bounded.
@@ -191,8 +191,8 @@ functionals \cite[Theorem~1.18]{Rudin1991} and (3) for metrizable spaces
 \end{proposition}
 
 \begin{proof}
-\uses{prop:bounded-sets, prop:bounded-sequences, lem:bounded-scalars}
-(1) is Proposition~\ref{prop:bounded-sets}(4). (2) Let $W$ be a neighbourhood of $0$ in $G$.
+\uses{prop:tvs-bounded-sets, prop:tvs-bounded-sequences, lem:bounded-scalars}
+(1) is Proposition~\ref{prop:tvs-bounded-sets}(4). (2) Let $W$ be a neighbourhood of $0$ in $G$.
 By Lemma~\ref{lem:bounded-scalars} there is $c\neq0$ with $T(V)\subseteq cW$, so the
 neighbourhood $c^{-1}V$ of $0$ satisfies $T(c^{-1}V)\subseteq W$. Thus $T$ is continuous at
 $0$, and since $T(x+y)=T(x)+T(y)$ and translations are homeomorphisms, $T$ is continuous.
@@ -201,9 +201,9 @@ $G$ with $T^{-1}(W)$ not a neighbourhood of $0$. Let $V_1\supseteq V_2\supseteq\
 base of neighbourhoods of $0$ in $E$. The neighbourhood $n^{-1}V_n$ of $0$ is not contained in
 $T^{-1}(W)$, so there is $y_n\in n^{-1}V_n$ with $T(y_n)\notin W$. Then $z_n=ny_n\in V_n$, so
 $z_n\to0$, and $\{0\}\cup\{z_n:n\geq1\}$ is compact, hence bounded
-(Proposition~\ref{prop:bounded-sets}(3)). Since $T$ is bounded,
+(Proposition~\ref{prop:tvs-bounded-sets}(3)). Since $T$ is bounded,
 $\{T(z_n)\}$ is bounded, so $n^{-1}T(z_n)=T(y_n)\to0$ by
-Proposition~\ref{prop:bounded-sequences}, contradicting $T(y_n)\notin W$ for all $n$. As in
+Proposition~\ref{prop:tvs-bounded-sequences}, contradicting $T(y_n)\notin W$ for all $n$. As in
 (2), $T$ is then continuous.
 \end{proof}
 
@@ -252,7 +252,7 @@ neighbourhood of $0$, which contains such a $U$ \cite[remarks after
 Definition~4.23]{Osborne2014}.
 \end{proof}
 
-\begin{proposition}[Totally bounded sets]\label{prop:totally-bounded-sets}
+\begin{proposition}[Totally bounded sets]\label{prop:tvs-totally-bounded-sets}
 \uses{def:quasi-complete, def:locally-convex-space, def:von-neumann-bounded}
 Let $E$ be a Hausdorff locally convex space over $\mathbb{F}$.
 \begin{enumerate}
@@ -267,12 +267,12 @@ Let $E$ be a Hausdorff locally convex space over $\mathbb{F}$.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:bounded-sets, prop:locally-convex-bases, prop:balanced-neighbourhoods, lem:bounded-scalars}
+\uses{prop:tvs-bounded-sets, prop:locally-convex-bases, prop:balanced-neighbourhoods, lem:bounded-scalars}
 Let $U$ be a neighbourhood of $0$, and choose a balanced neighbourhood $W$ of $0$ with
 $W+W\subseteq U$ (Proposition~\ref{prop:balanced-neighbourhoods}). (1) If $K$ is compact,
 finitely many of the open sets $x+\operatorname{int}W$, $x\in K$, cover $K$. If $(x_n)$ is
 Cauchy, there is $N$ with $x_n\in x_N+U$ for $n\geq N$, and $F=\{x_1,\dots,x_N\}$ will do.
-(2) Let $A\subseteq F+W$ with $F$ finite. By Proposition~\ref{prop:bounded-sets}(1) and
+(2) Let $A\subseteq F+W$ with $F$ finite. By Proposition~\ref{prop:tvs-bounded-sets}(1) and
 Lemma~\ref{lem:bounded-scalars} there is $r\geq1$ with $F\subseteq cW$ for $|c|\geq r$; as
 $W$ is balanced, $W\subseteq cW$ for these $c$, so $A\subseteq cW+cW\subseteq cU$. (3) Let
 $A\subseteq F+W$ with $F\subseteq A$ finite. If $x$ lies in the closure of $A$, the
@@ -289,23 +289,23 @@ Theorem~4.28 of \cite{Osborne2014}.
 \end{proof}
 
 \begin{theorem}[Compactness in quasi-complete spaces]\label{thm:quasi-complete-compact}
-\uses{def:quasi-complete, prop:totally-bounded-sets}
+\uses{def:quasi-complete, prop:tvs-totally-bounded-sets}
 In a Hausdorff quasi-complete locally convex space over $\mathbb{F}$, the closure of a
 totally bounded set is compact \cite[Chapter~III, \S1, no.~6]{Bourbaki1987TVS}. Osborne gives the argument in the proof of
 Corollary~4.29 of \cite{Osborne2014}.
 \end{theorem}
 
 \begin{proof}
-\uses{prop:totally-bounded-sets}
+\uses{prop:tvs-totally-bounded-sets}
 Let $A$ be totally bounded. Its closure is totally bounded and so bounded
-(Proposition~\ref{prop:totally-bounded-sets}(3) and~(2)); being closed and bounded, it is
+(Proposition~\ref{prop:tvs-totally-bounded-sets}(3) and~(2)); being closed and bounded, it is
 complete, and a complete totally bounded set is compact
-(Proposition~\ref{prop:totally-bounded-sets}(4)) \cite[proof of
+(Proposition~\ref{prop:tvs-totally-bounded-sets}(4)) \cite[proof of
 Corollary~4.29]{Osborne2014}.
 \end{proof}
 
 \begin{corollary}[Closed convex hulls of compact sets]\label{cor:closed-convex-hull-compact}
-\uses{thm:quasi-complete-compact, prop:totally-bounded-sets}
+\uses{thm:quasi-complete-compact, prop:tvs-totally-bounded-sets}
 In a Hausdorff quasi-complete locally convex space over $\mathbb{F}$, the closed convex hull
 of a compact set, that is, the closure of its convex hull, is compact
 \cite[Corollary~4.29]{Osborne2014}. Bourbaki proves that the closed absolutely convex hull of a
@@ -314,9 +314,9 @@ totally bounded set, which contains its closed convex hull, is compact
 \end{corollary}
 
 \begin{proof}
-\uses{thm:quasi-complete-compact, prop:totally-bounded-sets}
+\uses{thm:quasi-complete-compact, prop:tvs-totally-bounded-sets}
 A compact set is totally bounded, and so is its convex hull
-(Proposition~\ref{prop:totally-bounded-sets}(1) and~(3)); its closure is compact by
+(Proposition~\ref{prop:tvs-totally-bounded-sets}(1) and~(3)); its closure is compact by
 Theorem~\ref{thm:quasi-complete-compact}. The closure of a convex set is convex, so it is the
 smallest closed convex set containing the compact set \cite[proof of
 Corollary~4.29]{Osborne2014}.

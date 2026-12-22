@@ -16,11 +16,6 @@ definition here. The spaces of \cite{Dieudonne1944}, \cite[Chapter~I, \S9, no.~1
 regular. Compact spaces are those of Section~\ref{sec:compact-spaces}. Partitions of unity are in
 Section~\ref{sec:partitions-of-unity}.
 
-The statements are formalised in Mathlib, in the files \texttt{Topology/LocallyFinite.lean} and
-\texttt{Topology/Compactness/LocallyFinite.lean}, by Yury Kudryashov,
-\texttt{Topology/Compactness/Paracompact.lean}, by Reid Barton and Yury Kudryashov, and
-\texttt{Topology/Compactness/SigmaCompact.lean}, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov.
-
 \begin{definition}[Locally finite family]\label{def:locally-finite-family}
 \uses{def:topological-space, def:neighbourhood}
 Let $X$ be a topological space. A family $(A_i)_{i\in I}$ of subsets of $X$ is \emph{locally finite} if every
@@ -225,3 +220,10 @@ $x$ that are contained in some $U_i$. This is a fundamental system of neighbourh
 $F=X$ is a locally finite open refinement of $(U_i)$. The last assertion follows from
 Theorem~\ref{thm:locally-compact-sigma-compact}.
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files \texttt{Topology/LocallyFinite.lean} and
+\texttt{Topology/Compactness/LocallyFinite.lean}, by Yury Kudryashov,
+\texttt{Topology/Compactness/Paracompact.lean}, by Reid Barton and Yury Kudryashov, and
+\texttt{Topology/Compactness/SigmaCompact.lean}, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov.

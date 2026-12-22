@@ -12,10 +12,6 @@ the $T_3$ spaces ({prf:ref}`def-regular-space` and
 {prf:ref}`prop-regular-hierarchy`); the regular spaces of {cite}`Bourbaki1989` are the
 $T_3$ spaces of this section.
 
-The statements are formalised in Mathlib, in the files
-`Topology/DenseEmbedding.lean`, by Johannes Hölzl, Mario Carneiro and Patrick
-Massot, and `Topology/ExtendFrom.lean`, by Patrick Massot and Anatole Dedecker.
-
 :::{prf:definition} Dense inducing map, dense embedding
 :label: def-dense-embedding
 
@@ -197,3 +193,9 @@ limit at every $y\in Y$ relative to $A$. By {prf:ref}`thm-extension-by-continuit
 a continuous map $g\colon Y\to Z$ that extends $h$, so $g\circ i=f$, and $g(y)$ is the only
 limit of $h$ at $y$ relative to $A$.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+`Topology/DenseEmbedding.lean`, by Johannes Hölzl, Mario Carneiro and Patrick
+Massot, and `Topology/ExtendFrom.lean`, by Patrick Massot and Anatole Dedecker.

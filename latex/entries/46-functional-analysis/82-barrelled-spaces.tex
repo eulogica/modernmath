@@ -114,7 +114,7 @@ $x\in U$ and $T\in\mathcal{T}$.
 \end{proof}
 
 \begin{corollary}[Pointwise limits of continuous linear maps]\label{cor:barrelled-pointwise-limit}
-\uses{thm:barrelled-banach-steinhaus, prop:bounded-sets, prop:balanced-neighbourhoods}
+\uses{thm:barrelled-banach-steinhaus, prop:tvs-bounded-sets, prop:balanced-neighbourhoods}
 Let $E$ be a barrelled space and $G$ a Hausdorff locally convex space over $\mathbb{F}$, and let
 $(T_n)$ be a sequence in $L(E,G)$ such that $T(x)=\lim_nT_n(x)$ exists for every $x\in E$. Then
 $T$ is linear and continuous. Osborne proves the linearity \cite[Proposition~4.19]{Osborne2014},
@@ -125,11 +125,11 @@ together with the uniform convergence of $(T_n)$ to $T$ on totally bounded subse
 \end{corollary}
 
 \begin{proof}
-\uses{thm:barrelled-banach-steinhaus, prop:bounded-sets, prop:balanced-neighbourhoods}
+\uses{thm:barrelled-banach-steinhaus, prop:tvs-bounded-sets, prop:balanced-neighbourhoods}
 Limits in $G$ are unique, and addition and scalar multiplication are continuous, so
 $T(ax+by)=\lim_n(aT_n(x)+bT_n(y))=aT(x)+bT(y)$ \cite[proof of Proposition~4.19]{Osborne2014}.
 For each $x$, the set $\{T(x)\}\cup\{T_n(x):n\geq1\}$ is compact, hence bounded
-(Proposition~\ref{prop:bounded-sets}(3)), so $\{T_n\}$ is pointwise bounded and, by
+(Proposition~\ref{prop:tvs-bounded-sets}(3)), so $\{T_n\}$ is pointwise bounded and, by
 Theorem~\ref{thm:barrelled-banach-steinhaus}, equicontinuous. Let $V$ be a closed neighbourhood
 of $0$ in $G$ (Proposition~\ref{prop:balanced-neighbourhoods}) and $U$ a neighbourhood of $0$ in
 $E$ with $T_n(U)\subseteq V$ for all $n$. Then $T(U)\subseteq V$, as $V$ is closed, so $T$ is
@@ -159,7 +159,7 @@ of pointwise (simple), compact and bounded convergence and the strong dual
 \end{definition}
 
 \begin{proposition}[Topologies of uniform convergence]\label{prop:s-topology}
-\uses{def:s-topology, prop:bounded-seminorms, prop:bounded-sets, thm:locally-convex-seminorms, prop:seminorm-topology, prop:seminorm-hausdorff, prop:weak-topology}
+\uses{def:s-topology, prop:bounded-seminorms, prop:tvs-bounded-sets, thm:locally-convex-seminorms, prop:seminorm-topology, prop:seminorm-hausdorff, prop:weak-topology}
 Let $E$ be a topological vector space and $G$ a locally convex space over $\mathbb{F}$, and let
 $\mathfrak{S}$ be as in Definition~\ref{def:s-topology}.
 \begin{enumerate}
@@ -185,9 +185,9 @@ subspace of $E$ \cite[Chapter~III, \S3, no.~2, Proposition~3]{Bourbaki1987TVS}, 
 \end{proposition}
 
 \begin{proof}
-\uses{prop:bounded-seminorms, prop:bounded-sets, thm:locally-convex-seminorms, prop:seminorm-topology, prop:seminorm-hausdorff, prop:weak-topology}
+\uses{prop:bounded-seminorms, prop:tvs-bounded-sets, thm:locally-convex-seminorms, prop:seminorm-topology, prop:seminorm-hausdorff, prop:weak-topology}
 (1) If $T\in L(E,G)$ and $A\in\mathfrak{S}$, then $T(A)$ is bounded
-(Proposition~\ref{prop:bounded-sets}(4)), so $p_{A,q}(T)<\infty$ by
+(Proposition~\ref{prop:tvs-bounded-sets}(4)), so $p_{A,q}(T)<\infty$ by
 Proposition~\ref{prop:bounded-seminorms} and Theorem~\ref{thm:locally-convex-seminorms}; and
 $p_{A,q}$ is a seminorm. By Theorem~\ref{thm:locally-convex-seminorms} and
 Proposition~\ref{prop:seminorm-topology}(1), every neighbourhood $V$ of $0$ in $G$ contains some
@@ -231,7 +231,7 @@ and a closed bounded set is a closed subset of such a ball.
 \end{proof}
 
 \begin{proposition}[Subspaces and products]\label{prop:heine-borel-permanence}
-\uses{def:montel-space, prop:bounded-sets, prop:bounded-closure}
+\uses{def:montel-space, prop:tvs-bounded-sets, prop:bounded-closure}
 Let $E$ be a topological vector space over $\mathbb{F}$.
 \begin{enumerate}
 \item If $E$ has the Heine--Borel property, so does every closed linear subspace of $E$ with the
@@ -245,17 +245,17 @@ proof of~(2).
 \end{proposition}
 
 \begin{proof}
-\uses{prop:bounded-sets, prop:bounded-closure}
+\uses{prop:tvs-bounded-sets, prop:bounded-closure}
 (1) If $M$ is a closed subspace and $B\subseteq M$ is closed and bounded in $M$, it is closed in
-$E$, and bounded in $E$ by Proposition~\ref{prop:bounded-sets}(4) applied to the inclusion; so it
+$E$, and bounded in $E$ by Proposition~\ref{prop:tvs-bounded-sets}(4) applied to the inclusion; so it
 is compact. (2) Let $B$ be a closed bounded subset of $\prod_iE_i$. Each projection $\pi_i(B)$ is
-bounded (Proposition~\ref{prop:bounded-sets}(4)), so its closure $K_i$ is closed and bounded
+bounded (Proposition~\ref{prop:tvs-bounded-sets}(4)), so its closure $K_i$ is closed and bounded
 (Proposition~\ref{prop:bounded-closure}), hence compact. Then $B$ is a closed subset of
 $\prod_iK_i$, which is compact by Tychonoff's theorem, so $B$ is compact.
 \end{proof}
 
 \begin{proposition}[Compact and bounded convergence]\label{prop:montel-compact-convergence}
-\uses{def:montel-space, def:s-topology, prop:s-topology, prop:bounded-sets, prop:bounded-closure}
+\uses{def:montel-space, def:s-topology, prop:s-topology, prop:tvs-bounded-sets, prop:bounded-closure}
 Let $E$ be a Hausdorff topological vector space over $\mathbb{F}$ with the Heine--Borel
 property and $G$ a locally convex space over $\mathbb{F}$. On $L(E,G)$ the topologies of compact
 convergence and of bounded convergence coincide. Tr\`eves proves this for Montel spaces $E$,
@@ -266,8 +266,8 @@ $E$ is compact.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:s-topology, prop:bounded-sets, prop:bounded-closure}
-Compact sets are bounded (Proposition~\ref{prop:bounded-sets}(3)), so the topology of compact
+\uses{prop:s-topology, prop:tvs-bounded-sets, prop:bounded-closure}
+Compact sets are bounded (Proposition~\ref{prop:tvs-bounded-sets}(3)), so the topology of compact
 convergence is coarser, by Proposition~\ref{prop:s-topology}(4). Conversely, a bounded set $A$
 lies in its closure $\bar A$, which is closed and bounded (Proposition~\ref{prop:bounded-closure})
 and so compact; and $N(\bar A,V)\subseteq N(A,V)$. So every basic neighbourhood of $0$ for bounded

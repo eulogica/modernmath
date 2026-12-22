@@ -607,7 +607,7 @@ lem:bounded-scalars:
       with B ⊆ c • V for all c of norm at least r. (2) and (3) are not stated.
     checked: 2026-12-21
 
-prop:bounded-sets:
+prop:tvs-bounded-sets:
   - decl: [Bornology.IsVonNBounded.subset, Bornology.IsVonNBounded.union, Bornology.isVonNBounded_iUnion, Set.Finite.isVonNBounded, Bornology.IsVonNBounded.add, Bornology.IsVonNBounded.neg, IsCompact.isVonNBounded, Bornology.IsVonNBounded.image]
     match: same
     note: >-
@@ -624,7 +624,7 @@ prop:bounded-closure:
       vector spaces; the statement holds without the Hausdorff property.
     checked: 2026-12-21
 
-prop:bounded-sequences:
+prop:tvs-bounded-sequences:
   - decl: [Bornology.IsVonNBounded.smul_tendsto_zero, Bornology.isVonNBounded_iff_smul_tendsto_zero]
     match: general
     note: >-
@@ -686,7 +686,7 @@ prop:quasi-complete:
       (2) is not stated.
     checked: 2026-12-21
 
-prop:totally-bounded-sets:
+prop:tvs-totally-bounded-sets:
   - decl: [IsCompact.totallyBounded, CauchySeq.totallyBounded_range, TotallyBounded.isVonNBounded, TotallyBounded.closure, TotallyBounded.subset, TotallyBounded.union, TotallyBounded.convexHull, TotallyBounded.isCompact_of_isComplete]
     match: general
     note: >-

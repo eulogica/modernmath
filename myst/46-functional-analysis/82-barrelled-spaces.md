@@ -131,7 +131,7 @@ together with the uniform convergence of $(T_n)$ to $T$ on totally bounded subse
 Limits in $G$ are unique, and addition and scalar multiplication are continuous, so
 $T(ax+by)=\lim_n(aT_n(x)+bT_n(y))=aT(x)+bT(y)$ (proof of Proposition 4.19 of {cite}`Osborne2014`).
 For each $x$, the set $\{T(x)\}\cup\{T_n(x):n\geq1\}$ is compact, hence bounded
-({prf:ref}`prop-bounded-sets`(3)), so $\{T_n\}$ is pointwise bounded and, by
+({prf:ref}`prop-tvs-bounded-sets`(3)), so $\{T_n\}$ is pointwise bounded and, by
 {prf:ref}`thm-barrelled-banach-steinhaus`, equicontinuous. Let $V$ be a closed neighbourhood
 of $0$ in $G$ ({prf:ref}`prop-balanced-neighbourhoods`) and $U$ a neighbourhood of $0$ in
 $E$ with $T_n(U)\subseteq V$ for all $n$. Then $T(U)\subseteq V$, as $V$ is closed, so $T$ is
@@ -189,7 +189,7 @@ subspace of $E$ (Chapter III, §3, no. 2, Proposition 3 of {cite}`Bourbaki1987TV
 
 :::{prf:proof}
 (1) If $T\in L(E,G)$ and $A\in\mathfrak{S}$, then $T(A)$ is bounded
-({prf:ref}`prop-bounded-sets`(4)), so $p_{A,q}(T)<\infty$ by
+({prf:ref}`prop-tvs-bounded-sets`(4)), so $p_{A,q}(T)<\infty$ by
 {prf:ref}`prop-bounded-seminorms` and {prf:ref}`thm-locally-convex-seminorms`; and
 $p_{A,q}$ is a seminorm. By {prf:ref}`thm-locally-convex-seminorms` and
 {prf:ref}`prop-seminorm-topology`(1), every neighbourhood $V$ of $0$ in $G$ contains some
@@ -250,9 +250,9 @@ proof of (2).
 
 :::{prf:proof}
 (1) If $M$ is a closed subspace and $B\subseteq M$ is closed and bounded in $M$, it is closed in
-$E$, and bounded in $E$ by {prf:ref}`prop-bounded-sets`(4) applied to the inclusion; so it
+$E$, and bounded in $E$ by {prf:ref}`prop-tvs-bounded-sets`(4) applied to the inclusion; so it
 is compact. (2) Let $B$ be a closed bounded subset of $\prod_iE_i$. Each projection $\pi_i(B)$ is
-bounded ({prf:ref}`prop-bounded-sets`(4)), so its closure $K_i$ is closed and bounded
+bounded ({prf:ref}`prop-tvs-bounded-sets`(4)), so its closure $K_i$ is closed and bounded
 ({prf:ref}`prop-bounded-closure`), hence compact. Then $B$ is a closed subset of
 $\prod_iK_i$, which is compact by Tychonoff's theorem, so $B$ is compact.
 :::
@@ -270,7 +270,7 @@ $E$ is compact.
 :::
 
 :::{prf:proof}
-Compact sets are bounded ({prf:ref}`prop-bounded-sets`(3)), so the topology of compact
+Compact sets are bounded ({prf:ref}`prop-tvs-bounded-sets`(3)), so the topology of compact
 convergence is coarser, by {prf:ref}`prop-s-topology`(4). Conversely, a bounded set $A$
 lies in its closure $\bar A$, which is closed and bounded ({prf:ref}`prop-bounded-closure`)
 and so compact; and $N(\bar A,V)\subseteq N(A,V)$. So every basic neighbourhood of $0$ for bounded
