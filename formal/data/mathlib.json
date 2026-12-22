@@ -7196,6 +7196,14 @@
    "start": 99,
    "kind": "theorem"
   },
+  "Filter.isCountablyGenerated_iff_exists_antitone_basis": {
+   "file": "Mathlib/Order/Filter/CountablyGenerated.lean",
+   "module": "Mathlib.Order.Filter.CountablyGenerated",
+   "line": 198,
+   "end": 205,
+   "start": 198,
+   "kind": "theorem"
+  },
   "Filter.le_def": {
    "file": "Mathlib/Order/Filter/Defs.lean",
    "module": "Mathlib.Order.Filter.Defs",

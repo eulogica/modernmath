@@ -114,7 +114,7 @@ and [](#sec-open-closed-maps) follow the same chapter together with Sections 1.4
 and 2.1–2.4 of {cite}`Engelking1989`.
 [](#sec-bases-countability), [](#sec-sequential-spaces)
 and [](#sec-lindelof-spaces) follow Chapters 1 and 2 of {cite}`Kelley1975` and
-Sections 1.1–1.6 and 2.1–2.3 of {cite}`Engelking1989`.
+Sections 1.1–1.6 and 2.1–2.4 of {cite}`Engelking1989`.
 [](#sec-t0-t1-spaces), [](#sec-hausdorff-spaces), [](#sec-regular-spaces),
 [](#sec-normal-spaces) and [](#sec-urysohn-tietze) follow Sections 13–15 of
 {cite}`Willard1970`, with Chapter I of {cite}`Bourbaki1989`, Chapter 4 of
@@ -165,6 +165,9 @@ improper, and of two topologies on one set the finer has more open sets.
 Regular, completely regular and normal spaces need not be $T_1$ spaces, and compact,
 countably compact, sequentially compact, locally compact and paracompact spaces need not
 be Hausdorff spaces.
+Lindelöf spaces need not be regular spaces. Countable sets are finite or equinumerous
+with $\mathbb{N}$ ({prf:ref}`def-cardinality`), and sequences are indexed by
+$\mathbb{N}$.
 $\mathbb{N}=\{0,1,2,\dots\}$, and the Baire space
 $\mathbb{N}^{\mathbb{N}}$ carries the product of the discrete topologies. A
 Polish space is a separable, completely metrizable topological space.
