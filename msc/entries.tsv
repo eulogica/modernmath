@@ -274,8 +274,13 @@ stem	primary	secondary	note
 54-general-topology/12-subspaces	54B05		subspaces, embeddings and locally closed sets
 54-general-topology/13-products-and-sums	54B10		product and sum topologies, their open sets, closures and maps
 54-general-topology/14-quotient-spaces	54B15		quotient spaces, quotient maps and open quotient maps
+54-general-topology/28-gluing	54B17	54B15 54C10	gluing along open sets and coherent topologies (54B17); the glued space as a quotient (54B15); properties of maps local on the target (54C10)
 54-general-topology/11-continuous-maps	54C05	54A10	continuity, relative continuity and pasting (54C05); induced, coinduced, initial and final topologies (54A10)
 54-general-topology/15-open-closed-maps	54C10	54C05	open and closed maps, open and closed embeddings (54C10); homeomorphisms (54C05)
+54-general-topology/25-strict-maps	54C10	54B15	strict maps (54C10); the quotient by the fibres of a map (54B15)
+54-general-topology/26-local-homeomorphisms	54C10	54C25	open partial homeomorphisms and local homeomorphisms (54C10); open embeddings (54C25)
+54-general-topology/27-separated-maps	54C10	54D10	separated and locally injective maps (54C10); the relative Hausdorff property (54D10)
+54-general-topology/24-dense-embeddings	54C20	54C25	extension by continuity (54C20); dense embeddings (54C25)
 54-general-topology/16-bases-countability	54D70	54D65	bases and subbases, first and second countability (54D70); separable spaces and separable sets (54D65)
 54-general-topology/17-sequential-spaces	54D55	54A20	sequential closure, Fréchet–Urysohn spaces and sequential spaces (54D55); cluster points and subsequences in first countable spaces (54A20)
 54-general-topology/18-lindelof-spaces	54D20		Lindelöf and hereditarily Lindelöf sets and spaces, and Lindelöf's theorem

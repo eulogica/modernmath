@@ -1919,3 +1919,345 @@ thm:shrinking-lemma:
       The last two declarations are the case where the closed set is the whole
       space.
     checked: 2026-12-22
+
+def:dense-embedding:
+  - decl: [IsDenseInducing, IsDenseEmbedding]
+    match: definition
+    note: >-
+      IsDenseInducing i says that i is inducing and has dense range, and
+      IsDenseEmbedding that it is moreover injective.
+    checked: 2026-12-22
+
+prop:dense-embeddings:
+  - decl: [Dense.isDenseEmbedding_val, IsDenseEmbedding.id, "IsDenseInducing.mk'", IsDenseInducing.nhds_eq_comap, IsDenseInducing.dense_image, IsDenseInducing.prodMap, IsDenseEmbedding.prodMap, IsDenseInducing.separableSpace, IsDenseEmbedding.subtype]
+    match: same
+    note: >-
+      The declarations follow the order of the items. IsDenseInducing.mk' and
+      IsDenseInducing.nhds_eq_comap are the two directions of (2). In (6) the
+      subset A is given by a predicate, and the map is subtypeEmb.
+    checked: 2026-12-22
+
+prop:dense-inducing-neighbourhoods:
+  - decl: [IsDenseInducing.closure_image_mem_nhds, Filter.HasBasis.hasBasis_of_isDenseInducing]
+    match: same
+    note: >-
+      The second declaration is stated for a filter basis of 𝓝 x, a family of
+      sets indexed by the elements of a type with a given property.
+    checked: 2026-12-22
+
+prop:closed-conditions-dense:
+  - decl: [isClosed_property, isClosed_property2, isClosed_property3, DenseRange.piMap, DenseRange.equalizer]
+    match: same
+    note: >-
+      The closed set is given by a predicate. isClosed_property2 and
+      isClosed_property3 are the cases n = 2 and n = 3 of (2); the general case
+      is isClosed_property for the product map, which has dense range by
+      DenseRange.piMap. DenseRange.equalizer is (3).
+    checked: 2026-12-22
+
+def:relative-limit:
+  - decl: [Filter.Tendsto, nhdsWithin]
+    match: definition
+    note: >-
+      In Mathlib f is defined on the whole space, and y is a limit of f at x
+      relative to A if Tendsto f (𝓝[A] x) (𝓝 y), where 𝓝[A] x is nhdsWithin x A.
+    checked: 2026-12-22
+
+thm:extension-by-continuity:
+  - decl: [extendFrom, tendsto_extendFrom, continuousOn_extendFrom, Dense.continuous_extend, "IsDenseInducing.extend_eq'", Dense.extend_unique, Dense.extend_eq_of_tendsto]
+    match: same
+    note: >-
+      In (1), extendFrom A f takes at each point one limit of f relative to A;
+      tendsto_extendFrom says that it is a limit, and continuousOn_extendFrom
+      that it is continuous on B. In (2) the extension is Dense.extend, which is
+      IsDenseInducing.extend for the inclusion of A. That the condition is
+      necessary is the definition of continuity.
+    checked: 2026-12-22
+
+cor:extension-dense-inducing:
+  - decl: [IsDenseInducing.extend, IsDenseInducing.continuous_extend, "IsDenseInducing.extend_eq'", IsDenseInducing.extend_unique, IsDenseInducing.extend_eq_of_tendsto]
+    match: same
+    note: >-
+      The condition on y and z is Tendsto f (comap i (𝓝 y)) (𝓝 z). The extension
+      is di.extend f; IsDenseInducing.continuousAt_extend is the version at one
+      point.
+    checked: 2026-12-22
+
+def:strict-map:
+  - decl: [Topology.IsStrictMap]
+    match: definition
+    note: >-
+      IsStrictMap f says that Set.rangeFactorization f, the map from X onto the
+      range of f, is a quotient map.
+    checked: 2026-12-22
+
+thm:strict-map-criteria:
+  - decl: [Topology.IsStrictMap.continuous, Topology.isStrictMap_iff_isHomeomorph_quotientKerEquivRange, Topology.isStrictMap_iff_isEmbedding_kerLift, Topology.isStrictMap_iff_isQuotientMap_rangeFactorization, Topology.IsCoinducing.isOpen_preimage, Topology.isQuotientMap_iff_isClosed]
+    match: same
+    note: >-
+      The second and third declarations are the equivalence of (a) with (b) and
+      with (c). Conditions (d) and (e) are the criteria for quotient maps in the
+      last two declarations, applied to the map from X onto the range of f, whose
+      inverse images are the sets U with f⁻¹(f(U)) = U.
+    checked: 2026-12-22
+
+prop:strict-map-examples:
+  - decl: [IsOpenMap.isStrictMap, IsClosedMap.isStrictMap, Topology.IsQuotientMap.isStrictMap, Topology.IsEmbedding.isStrictMap, IsHomeomorph.isStrictMap, Topology.IsStrictMap.id]
+    match: same
+    note: >-
+      The declarations follow the order of the statement.
+    checked: 2026-12-22
+
+prop:strict-surjective-injective:
+  - decl: [Topology.isQuotientMap_iff_isStrictMap_surjective, Topology.isEmbedding_iff_isStrictMap_injective, Topology.isHomeomorph_iff_isStrictMap_bijective]
+    match: same
+    note: >-
+      The declarations are the three items.
+    checked: 2026-12-22
+
+prop:strict-map-composition:
+  - decl: [Topology.IsQuotientMap.isStrictMap_iff, Topology.IsEmbedding.isStrictMap_iff, Homeomorph.isStrictMap_comp_iff, Homeomorph.comp_isStrictMap_iff]
+    match: same
+    note: >-
+      The first two declarations are the two items, the last two the case of
+      homeomorphisms.
+    checked: 2026-12-22
+
+def:partial-homeomorphism:
+  - decl: [PartialHomeomorph, OpenPartialHomeomorph, OpenPartialHomeomorph.symm, OpenPartialHomeomorph.restr, OpenPartialHomeomorph.trans]
+    match: definition
+    note: >-
+      In Mathlib a partial homeomorphism is given by two maps X → Y and Y → X
+      defined everywhere, together with the source and the target; their values
+      outside the source and the target have no meaning. The equivalence relation
+      OpenPartialHomeomorph.EqOnSource identifies those that agree on their
+      common source, and its classes are the open partial homeomorphisms of the
+      text (up to the case where X or Y is empty). restr s restricts to the
+      interior of s, and the composite of e and e' is e.trans e'.
+    checked: 2026-12-22
+
+prop:partial-homeomorphism-operations:
+  - decl: [OpenPartialHomeomorph.homeomorphOfImageSubsetSource, OpenPartialHomeomorph.symm_symm, OpenPartialHomeomorph.trans_symm_eq_symm_trans_symm, OpenPartialHomeomorph.trans_assoc, OpenPartialHomeomorph.self_trans_symm, OpenPartialHomeomorph.symm_trans_self, OpenPartialHomeomorph.restr_trans, OpenPartialHomeomorph.trans_source, OpenPartialHomeomorph.trans_target, OpenPartialHomeomorph.restr_source']
+    match: same
+    note: >-
+      Assertion (2) is part of the definitions of symm, restr and trans. The two
+      identities on e⁻¹ ∘ e and e ∘ e⁻¹ hold up to EqOnSource, with
+      OpenPartialHomeomorph.ofSet for the identity of an open set.
+    checked: 2026-12-22
+
+prop:partial-homeomorphism-neighbourhoods:
+  - decl: [OpenPartialHomeomorph.isOpen_image_iff_of_subset_source, OpenPartialHomeomorph.map_nhds_eq, OpenPartialHomeomorph.image_mem_nhds, OpenPartialHomeomorph.preimage_interior, OpenPartialHomeomorph.preimage_closure, OpenPartialHomeomorph.preimage_frontier, OpenPartialHomeomorph.continuousAt_iff_continuousAt_comp_right, OpenPartialHomeomorph.continuousAt_iff_continuousAt_comp_left]
+    match: same
+    note: >-
+      The declarations follow the order of the items. (2) is map_nhds_eq, which
+      says that the image under e of the filter 𝓝 x is 𝓝 (e x).
+    checked: 2026-12-22
+
+prop:partial-homeomorphism-embeddings:
+  - decl: [OpenPartialHomeomorph.isOpenEmbedding_restrict, OpenPartialHomeomorph.ofContinuousOpenRestrict, Topology.IsOpenEmbedding.toOpenPartialHomeomorph, Homeomorph.toOpenPartialHomeomorph, OpenPartialHomeomorph.toHomeomorphOfSourceEqUnivTargetEqUniv]
+    match: same
+    note: >-
+      The last four declarations are constructions: of an open partial
+      homeomorphism from a map that is injective, continuous and open on an open
+      set, from an open embedding and from a homeomorphism, and of a homeomorphism
+      from an open partial homeomorphism defined everywhere.
+    checked: 2026-12-22
+
+prop:partial-homeomorphism-products:
+  - decl: [OpenPartialHomeomorph.prod, OpenPartialHomeomorph.pi, OpenPartialHomeomorph.disjointUnion]
+    match: same
+    note: >-
+      The declarations are constructions, whose fields contain the assertions.
+      disjointUnion is the case of OpenPartialHomeomorph.piecewise with disjoint
+      sources and targets.
+    checked: 2026-12-22
+
+def:local-homeomorphism:
+  - decl: [IsLocalHomeomorph, IsLocalHomeomorphOn, IsLocalHomeomorph.mk]
+    match: definition
+    note: >-
+      IsLocalHomeomorph f asks that every point be in the source of an open partial
+      homeomorphism whose map X → Y is f. IsLocalHomeomorph.mk shows that it is
+      enough that f agree with it on the source.
+    checked: 2026-12-22
+
+prop:local-homeomorphisms:
+  - decl: [isLocalHomeomorph_iff_isOpenEmbedding_restrict, IsLocalHomeomorph.continuous, IsLocalHomeomorph.isOpenMap, IsLocalHomeomorph.map_nhds_eq, Topology.IsOpenEmbedding.isLocalHomeomorph, Homeomorph.isLocalHomeomorph, IsLocalHomeomorph.isOpenEmbedding_of_injective, IsLocalHomeomorph.toHomeomorphOfBijective]
+    match: same
+    note: >-
+      The declarations follow the order of the items. The last assertion of (2) is
+      map_nhds_eq, which says that the image under f of the filter 𝓝 x is
+      𝓝 (f x).
+    checked: 2026-12-22
+
+prop:local-homeomorphism-composition:
+  - decl: [IsLocalHomeomorph.comp, IsLocalHomeomorph.of_comp, IsLocalHomeomorphOn.of_comp_right, IsLocalHomeomorph.isOpenEmbedding_of_comp]
+    match: same
+    note: >-
+      The declarations are the four items. IsLocalHomeomorphOn.of_comp_right is
+      stated on a set s, and gives that g is a local homeomorphism on the image
+      of s.
+    checked: 2026-12-22
+
+prop:local-homeomorphism-discrete:
+  - decl: [IsLocalHomeomorph.discreteTopology_range_iff, IsLocalHomeomorph.comap_discreteTopology, IsLocalHomeomorph.discreteTopology_iff_of_surjective]
+    match: same
+    note: >-
+      The declarations follow the order of the statement.
+    checked: 2026-12-22
+
+prop:local-homeomorphism-sections:
+  - decl: [IsLocalHomeomorph.isOpenEmbedding_of_comp, IsLocalHomeomorph.isTopologicalBasis]
+    match: same
+    note: >-
+      (1) is the first declaration for the section s in place of f and f in place
+      of g, since the composite is the inclusion of V.
+    checked: 2026-12-22
+
+def:separated-map:
+  - decl: [IsSeparatedMap]
+    match: definition
+    note: >-
+      The disjoint neighbourhoods are open sets; isSeparatedMap_iff_nhds is the
+      form of the text.
+    checked: 2026-12-22
+
+thm:separated-map-criteria:
+  - decl: [Topology.IsEmbedding.toPullbackDiag, isSeparatedMap_iff_isClosed_diagonal, isSeparatedMap_iff_isClosedMap, isSeparatedMap_iff_isClosedEmbedding]
+    match: same
+    note: >-
+      toPullbackDiag f is the map δ, and Function.pullbackDiagonal f its image.
+      The last three declarations are the equivalence of (a) with (b), (c) and (d).
+    checked: 2026-12-22
+
+prop:separated-maps:
+  - decl: [T2Space.isSeparatedMap, Function.Injective.isSeparatedMap, t2space_iff_isSeparatedMap, IsSeparatedMap.comp_left, IsSeparatedMap.comp_right, IsSeparatedMap.pullback]
+    match: same
+    note: >-
+      The declarations follow the order of the items.
+    checked: 2026-12-22
+
+def:locally-injective-map:
+  - decl: [IsLocallyInjective]
+    match: definition
+    note: >-
+      The neighbourhood is an open set; isLocallyInjective_iff_nhds is the form of
+      the text.
+    checked: 2026-12-22
+
+thm:locally-injective-criteria:
+  - decl: [isLocallyInjective_iff_isOpen_diagonal, isLocallyInjective_iff_isOpenMap, IsLocallyInjective_iff_isOpenEmbedding]
+    match: same
+    note: >-
+      The declarations are the equivalence of (a) with (b), (c) and (d).
+    checked: 2026-12-22
+
+prop:locally-injective-maps:
+  - decl: [Function.Injective.IsLocallyInjective, discreteTopology_iff_locallyInjective, IsLocallyInjective.comp_left, IsLocallyInjective.comp_right, IsLocalHomeomorph.isLocallyInjective]
+    match: same
+    note: >-
+      The declarations follow the order of the items.
+    checked: 2026-12-22
+
+prop:coincidence-of-lifts:
+  - decl: [IsSeparatedMap.isClosed_eqLocus, IsLocallyInjective.isOpen_eqLocus]
+    match: same
+    note: >-
+      The declarations are the two items.
+    checked: 2026-12-22
+
+def:coherent-topology:
+  - decl: [Topology.IsCoherentWith, Topology.IsCoherentWith.isOpen_iff]
+    match: definition
+    note: >-
+      The definition asks that U be open if its traces on the members of S are; the
+      second declaration is the equivalence.
+    checked: 2026-12-22
+
+prop:coherent-criteria:
+  - decl: [Topology.IsCoherentWith.isClosed_iff, Topology.IsCoherentWith.of_isClosed, Topology.IsCoherentWith.continuous_iff, Topology.IsCoherentWith.of_continuous_prop]
+    match: same
+    note: >-
+      The first two declarations are the equivalence of (a) and (b), the last two
+      that of (a) and (c). of_continuous_prop asks for (c) only for maps to Prop,
+      which is the space {0, 1} of the proof.
+    checked: 2026-12-22
+
+prop:coherent-examples:
+  - decl: [Topology.IsCoherentWith.of_nhds, Topology.IsCoherentWith.enlarge, Topology.IsCoherentWith.mono, Topology.IsCoherentWith.of_seq]
+    match: same
+    note: >-
+      The declarations follow the order of the items; mono is the case in which S
+      is contained in T.
+    checked: 2026-12-22
+
+prop:local-on-the-target:
+  - decl: [TopologicalSpace.IsOpenCover.isOpen_iff_coe_preimage, TopologicalSpace.IsOpenCover.isClosed_iff_coe_preimage, TopologicalSpace.IsOpenCover.isLocallyClosed_iff_coe_preimage, TopologicalSpace.IsOpenCover.isOpenMap_iff_restrictPreimage, TopologicalSpace.IsOpenCover.isClosedMap_iff_restrictPreimage, TopologicalSpace.IsOpenCover.denseRange_iff_restrictPreimage, TopologicalSpace.IsOpenCover.isInducing_iff_restrictPreimage, TopologicalSpace.IsOpenCover.isEmbedding_iff_restrictPreimage, TopologicalSpace.IsOpenCover.isOpenEmbedding_iff_restrictPreimage, TopologicalSpace.IsOpenCover.isClosedEmbedding_iff_restrictPreimage, TopologicalSpace.IsOpenCover.isHomeomorph_iff_restrictPreimage]
+    match: same
+    note: >-
+      The declarations follow the order of the items. An open cover is a family of
+      open sets whose supremum is the whole space (TopologicalSpace.IsOpenCover),
+      and Set.restrictPreimage is the map f_i.
+    checked: 2026-12-22
+
+prop:local-on-the-source:
+  - decl: [TopologicalSpace.IsOpenCover.isOpenMap_iff_comp, TopologicalSpace.IsOpenCover.isTopologicalBasis]
+    match: same
+    note: >-
+      The declarations are the two items. The second takes the images in X of the
+      sets of the bases of the subspaces.
+    checked: 2026-12-22
+
+def:gluing-data:
+  - decl: [TopCat.GlueData.MkCore, TopCat.GlueData]
+    match: definition
+    note: >-
+      MkCore contains the data of the text. The more general structure
+      TopCat.GlueData has spaces V (i, j) with open embeddings in the spaces U i in
+      place of open subsets, and states the cocycle condition with fibre products;
+      TopCat.GlueData.mk' makes one from an MkCore.
+    checked: 2026-12-22
+
+lem:gluing-relation:
+  - decl: [TopCat.GlueData.MkCore.t_inv, TopCat.GlueData.rel_equiv]
+    match: general
+    note: >-
+      The declarations are the two items. The second is stated for the more general
+      TopCat.GlueData, whose relation TopCat.GlueData.Rel is that of the text in the
+      case of open subsets.
+    checked: 2026-12-22
+
+def:glued-space:
+  - decl: [CategoryTheory.GlueData.glued, CategoryTheory.GlueData.ι]
+    match: definition
+    note: >-
+      glued is the multicoequaliser of the gluing data in the category of
+      topological spaces, a quotient of their sum, and ι i is the map φ_i.
+    checked: 2026-12-22
+
+thm:gluing:
+  - decl: [TopCat.GlueData.isOpen_iff, TopCat.GlueData.ι_jointly_surjective, TopCat.GlueData.ι_eq_iff_rel, TopCat.GlueData.image_inter, TopCat.GlueData.ι_isOpenEmbedding]
+    match: general
+    note: >-
+      The declarations follow the order of the items. They are stated for gluing
+      along spaces with open embeddings in the spaces U i, which includes the case
+      of open subsets.
+    checked: 2026-12-22
+
+prop:maps-on-glued-space:
+  - decl: [CategoryTheory.Limits.Multicoequalizer.desc, CategoryTheory.Limits.Multicoequalizer.hom_ext]
+    match: general
+    note: >-
+      The universal property of multicoequalisers in any category, for the
+      multicoequaliser that defines the glued space: desc is the map f, a morphism
+      of topological spaces, and hom_ext its uniqueness among the continuous maps.
+      That f is unique among all maps is TopCat.GlueData.ι_jointly_surjective.
+    checked: 2026-12-22
+
+prop:gluing-open-cover:
+  - decl: [TopCat.GlueData.ofOpenSubsets, TopCat.GlueData.fromOpenSubsetsGlue, TopCat.GlueData.ι_fromOpenSubsetsGlue, TopCat.GlueData.fromOpenSubsetsGlue_isOpenEmbedding, TopCat.GlueData.range_fromOpenSubsetsGlue, TopCat.GlueData.openCoverGlueHomeo]
+    match: same
+    note: >-
+      ofOpenSubsets is the gluing data of the open subsets, and fromOpenSubsetsGlue
+      the map f. The set U_i ∩ U_j is the inverse image of U_j in U_i.
+    checked: 2026-12-22
