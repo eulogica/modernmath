@@ -573,8 +573,15 @@ a nonempty model of $T$.
 
 According to Hodges, the theorem was proved for countable first-order theories by Gödel,
 in 1930, and for arbitrary ones by Mal'tsev, in 1936 and 1941, and independently by
-Henkin, in 1949 (p. 318 of {cite}`Hodges1993`). The proof by ultraproducts is an exercise in
-Exercise 2.5.20 of {cite}`Marker2002`. The name refers to a topological space: the theorem
+Henkin, in 1949 (p. 318 of {cite}`Hodges1993`). In the paper of 1936 Mal'tsev states the theorem
+for arbitrary sets of propositional formulas (§1, p. 324 of {cite}`Malcev1936`), and derives from
+it that every infinite model of a set of first-order sentences has a proper extension that is
+again a model (§6, pp. 332–335 of {cite}`Malcev1936`). The proof by ultraproducts is given by
+Frayne, Morel and Scott, for structures with one ternary relation
+(Theorem 2.10, p. 216 of {cite}`FrayneMorelScott1962`), and is an exercise in
+Exercise 2.5.20 of {cite}`Marker2002`. They call the ultraproducts prime reduced products, and
+attribute their first definition, in a different formulation, to Łoś
+(pp. 195 and 199 of {cite}`FrayneMorelScott1962`). The name of the theorem refers to a topological space: the theorem
 says that the space of the complete types of a theory is compact, see
 [](#sec-types) and p. 281 of {cite}`Hodges1993`.
 :::

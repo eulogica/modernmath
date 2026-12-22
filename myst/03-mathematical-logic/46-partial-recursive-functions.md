@@ -796,4 +796,5 @@ The statements of this entry are formalised in Mathlib, in the files
 function, `Mathlib/Computability/Ackermann.lean` (by Violeta Hernández
 Palacios). The normal form of {prf:ref}`thm-kleene-normal-form` and the version
 with several parameters of the $s$-$m$-$n$ theorem,
-{prf:ref}`cor-smn-parameters`, are not stated there.
+{prf:ref}`cor-smn-parameters`, are not stated there. Carneiro describes
+the design of this development in {cite}`Carneiro2019`.

@@ -702,4 +702,5 @@ Mario Carneiro). Not in Mathlib are {prf:ref}`thm-enumerable-characterisation`,
 {prf:ref}`cor-enumerable-image` and {prf:ref}`prop-halting-complete`
 and {prf:ref}`prop-many-one-computable-degrees`, and parts of
 {prf:ref}`prop-computable-set-closure`, {prf:ref}`prop-enumerable-set-closure`
-and {prf:ref}`prop-many-one-preserves`.
+and {prf:ref}`prop-many-one-preserves`. Carneiro describes
+the design of this development in {cite}`Carneiro2019`.
