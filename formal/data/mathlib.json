@@ -83,6 +83,102 @@
    "start": 36,
    "kind": "def"
   },
+  "AntilipschitzWith.comp": {
+   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
+   "line": 126,
+   "end": 131,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "AntilipschitzWith.ediam_preimage_le": {
+   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
+   "line": 115,
+   "end": 117,
+   "start": 115,
+   "kind": "theorem"
+  },
+  "AntilipschitzWith.injective": {
+   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
+   "line": 106,
+   "end": 108,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "AntilipschitzWith.isBounded_preimage": {
+   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
+   "line": 228,
+   "end": 231,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "AntilipschitzWith.isClosedEmbedding": {
+   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
+   "line": 193,
+   "end": 196,
+   "start": 193,
+   "kind": "theorem"
+  },
+  "AntilipschitzWith.isClosed_range": {
+   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
+   "line": 188,
+   "end": 191,
+   "start": 188,
+   "kind": "theorem"
+  },
+  "AntilipschitzWith.isComplete_range": {
+   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
+   "line": 184,
+   "end": 186,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "AntilipschitzWith.isEmbedding": {
+   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
+   "line": 180,
+   "end": 182,
+   "start": 180,
+   "kind": "lemma"
+  },
+  "AntilipschitzWith.isInducing": {
+   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
+   "line": 177,
+   "end": 178,
+   "start": 177,
+   "kind": "theorem"
+  },
+  "AntilipschitzWith.isUniformInducing": {
+   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
+   "line": 164,
+   "end": 166,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "AntilipschitzWith.properSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
+   "line": 237,
+   "end": 246,
+   "start": 236,
+   "kind": "theorem"
+  },
+  "AntilipschitzWith.to_rightInverse": {
+   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
+   "line": 150,
+   "end": 154,
+   "start": 150,
+   "kind": "theorem"
+  },
   "ArchimedeanClass.FiniteElement": {
    "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
    "module": "Mathlib.Algebra.Order.Ring.StandardPart",
@@ -492,6 +588,38 @@
    "wikidata": [
     "Q91578938"
    ]
+  },
+  "Bornology.IsBounded.isCompact_closure": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 333,
+   "end": 335,
+   "start": 332,
+   "kind": "theorem"
+  },
+  "Bornology.IsBounded.subset": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 164,
+   "end": 165,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "Bornology.isBounded_pi_of_nonempty": {
+   "file": "Mathlib/Topology/Bornology/Constructions.lean",
+   "module": "Mathlib.Topology.Bornology.Constructions",
+   "line": 110,
+   "end": 112,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "Bornology.isBounded_union": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 155,
+   "end": 156,
+   "start": 154,
+   "kind": "theorem"
   },
   "BoundedContinuousFunction.exists_norm_eq_domRestrict_eq_of_closed": {
    "file": "Mathlib/Topology/TietzeExtension.lean",
@@ -2931,6 +3059,22 @@
     "001P"
    ]
   },
+  "CauchySeq": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 185,
+   "end": 186,
+   "start": 182,
+   "kind": "def"
+  },
+  "CauchySeq.isBounded_range": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 251,
+   "end": 252,
+   "start": 251,
+   "kind": "theorem"
+  },
   "ClusterPt": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
    "module": "Mathlib.Topology.Defs.Filter",
@@ -3125,6 +3269,14 @@
    "wikidata": [
     "Q381892"
    ]
+  },
+  "CompactSpace.lebesgue_number_lemma": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 688,
+   "end": 699,
+   "start": 685,
+   "kind": "lemma"
   },
   "CompactSpace.nonempty_sInter": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -3685,6 +3837,62 @@
    "start": 482,
    "kind": "theorem"
   },
+  "Congruent": {
+   "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
+   "module": "Mathlib.Topology.MetricSpace.Congruence",
+   "line": 42,
+   "end": 43,
+   "start": 40,
+   "kind": "def"
+  },
+  "Congruent.comp_left": {
+   "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
+   "module": "Mathlib.Topology.MetricSpace.Congruence",
+   "line": 105,
+   "end": 106,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "Congruent.index_map": {
+   "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
+   "module": "Mathlib.Topology.MetricSpace.Congruence",
+   "line": 90,
+   "end": 91,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "Congruent.refl": {
+   "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
+   "module": "Mathlib.Topology.MetricSpace.Congruence",
+   "line": 79,
+   "end": 79,
+   "start": 79,
+   "kind": "lemma"
+  },
+  "Congruent.similar": {
+   "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+   "module": "Mathlib.Topology.MetricSpace.Similarity",
+   "line": 67,
+   "end": 68,
+   "start": 67,
+   "kind": "lemma"
+  },
+  "Congruent.symm": {
+   "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
+   "module": "Mathlib.Topology.MetricSpace.Congruence",
+   "line": 81,
+   "end": 81,
+   "start": 81,
+   "kind": "lemma"
+  },
+  "Congruent.trans": {
+   "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
+   "module": "Mathlib.Topology.MetricSpace.Congruence",
+   "line": 86,
+   "end": 87,
+   "start": 86,
+   "kind": "lemma"
+  },
   "ConnectedComponents": {
    "file": "Mathlib/Topology/Connected/Clopen.lean",
    "module": "Mathlib.Topology.Connected.Clopen",
@@ -3996,6 +4204,14 @@
    "line": 236,
    "end": 238,
    "start": 235,
+   "kind": "theorem"
+  },
+  "Continuous.exists_forall_le_of_isBounded": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 662,
+   "end": 670,
+   "start": 656,
    "kind": "theorem"
   },
   "Continuous.exists_lift_sigma": {
@@ -4685,6 +4901,152 @@
    "start": 242,
    "kind": "theorem"
   },
+  "ContractingWith": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 42,
+   "end": 43,
+   "start": 41,
+   "kind": "def"
+  },
+  "ContractingWith.aposteriori_dist_iterate_fixedPoint_le": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 290,
+   "end": 293,
+   "start": 289,
+   "kind": "theorem"
+  },
+  "ContractingWith.apriori_dist_iterate_fixedPoint_le": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 295,
+   "end": 300,
+   "start": 295,
+   "kind": "theorem"
+  },
+  "ContractingWith.dist_fixedPoint_fixedPoint_of_dist_le'": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 264,
+   "end": 270,
+   "start": 262,
+   "kind": "theorem"
+  },
+  "ContractingWith.dist_inequality": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 249,
+   "end": 254,
+   "start": 249,
+   "kind": "theorem"
+  },
+  "ContractingWith.dist_le_of_fixedPoint": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 256,
+   "end": 257,
+   "start": 256,
+   "kind": "theorem"
+  },
+  "ContractingWith.eq_or_edist_eq_top_of_fixedPoints": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 76,
+   "end": 79,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "ContractingWith.exists_fixedPoint": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 97,
+   "end": 106,
+   "start": 90,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q220680",
+     "Banach fixed-point theorem"
+    ]
+   ],
+   "wikidata": [
+    "Q220680"
+   ]
+  },
+  "ContractingWith.exists_fixedPoint'": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 154,
+   "end": 165,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "ContractingWith.fixedPoint": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 276,
+   "end": 277,
+   "start": 275,
+   "kind": "def"
+  },
+  "ContractingWith.fixedPoint_isFixedPt": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 280,
+   "end": 281,
+   "start": 279,
+   "kind": "theorem"
+  },
+  "ContractingWith.fixedPoint_lipschitz_in_map": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 308,
+   "end": 310,
+   "start": 308,
+   "kind": "theorem"
+  },
+  "ContractingWith.fixedPoint_unique": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 283,
+   "end": 284,
+   "start": 283,
+   "kind": "theorem"
+  },
+  "ContractingWith.fixedPoint_unique'": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 259,
+   "end": 260,
+   "start": 259,
+   "kind": "theorem"
+  },
+  "ContractingWith.isFixedPt_fixedPoint_iterate": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 318,
+   "end": 325,
+   "start": 316,
+   "kind": "theorem"
+  },
+  "ContractingWith.tendsto_iterate_fixedPoint": {
+   "file": "Mathlib/Topology/MetricSpace/Contracting.lean",
+   "module": "Mathlib.Topology.MetricSpace.Contracting",
+   "line": 302,
+   "end": 306,
+   "start": 302,
+   "kind": "theorem"
+  },
+  "Convex.lipschitzOnWith_of_nnNorm_deriv_le": {
+   "file": "Mathlib/Analysis/Calculus/MeanValue.lean",
+   "module": "Mathlib.Analysis.Calculus.MeanValue",
+   "line": 759,
+   "end": 762,
+   "start": 756,
+   "kind": "theorem"
+  },
   "Countable.LindelofSpace": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
    "module": "Mathlib.Topology.Compactness.Lindelof",
@@ -5104,6 +5466,150 @@
    "start": 28,
    "kind": "def"
   },
+  "Dilation": {
+   "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+   "module": "Mathlib.Topology.MetricSpace.Dilation",
+   "line": 65,
+   "end": 70,
+   "start": 64,
+   "kind": "structure"
+  },
+  "Dilation.antilipschitzWith": {
+   "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+   "module": "Mathlib.Topology.MetricSpace.Dilation",
+   "line": 268,
+   "end": 271,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "Dilation.comp": {
+   "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+   "module": "Mathlib.Topology.MetricSpace.Dilation",
+   "line": 302,
+   "end": 305,
+   "start": 301,
+   "kind": "def"
+  },
+  "Dilation.ediam_image": {
+   "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+   "module": "Mathlib.Topology.MetricSpace.Dilation",
+   "line": 403,
+   "end": 407,
+   "start": 402,
+   "kind": "theorem"
+  },
+  "Dilation.isClosedEmbedding": {
+   "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+   "module": "Mathlib.Topology.MetricSpace.Dilation",
+   "line": 449,
+   "end": 451,
+   "start": 448,
+   "kind": "lemma"
+  },
+  "Dilation.isEmbedding": {
+   "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+   "module": "Mathlib.Topology.MetricSpace.Dilation",
+   "line": 444,
+   "end": 446,
+   "start": 443,
+   "kind": "theorem"
+  },
+  "Dilation.isUniformInducing": {
+   "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+   "module": "Mathlib.Topology.MetricSpace.Dilation",
+   "line": 391,
+   "end": 392,
+   "start": 390,
+   "kind": "theorem"
+  },
+  "Dilation.lipschitzWith": {
+   "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+   "module": "Mathlib.Topology.MetricSpace.Dilation",
+   "line": 263,
+   "end": 263,
+   "start": 263,
+   "kind": "theorem"
+  },
+  "Dilation.mapsTo_ball": {
+   "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+   "module": "Mathlib.Topology.MetricSpace.Dilation",
+   "line": 478,
+   "end": 480,
+   "start": 477,
+   "kind": "theorem"
+  },
+  "Dilation.mapsTo_closedBall": {
+   "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+   "module": "Mathlib.Topology.MetricSpace.Dilation",
+   "line": 488,
+   "end": 490,
+   "start": 487,
+   "kind": "theorem"
+  },
+  "Dilation.mapsTo_sphere": {
+   "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+   "module": "Mathlib.Topology.MetricSpace.Dilation",
+   "line": 483,
+   "end": 485,
+   "start": 482,
+   "kind": "theorem"
+  },
+  "Dilation.ratio": {
+   "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+   "module": "Mathlib.Topology.MetricSpace.Dilation",
+   "line": 135,
+   "end": 136,
+   "start": 133,
+   "kind": "def"
+  },
+  "Dilation.ratio_comp'": {
+   "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+   "module": "Mathlib.Topology.MetricSpace.Dilation",
+   "line": 323,
+   "end": 329,
+   "start": 318,
+   "kind": "theorem"
+  },
+  "Dilation.ratio_unique_of_dist_ne_zero": {
+   "file": "Mathlib/Topology/MetricSpace/Dilation.lean",
+   "module": "Mathlib.Topology.MetricSpace.Dilation",
+   "line": 198,
+   "end": 202,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "DilationEquiv": {
+   "file": "Mathlib/Topology/MetricSpace/DilationEquiv.lean",
+   "module": "Mathlib.Topology.MetricSpace.DilationEquiv",
+   "line": 46,
+   "end": 63,
+   "start": 44,
+   "kind": "structure"
+  },
+  "DilationEquiv.ratioHom": {
+   "file": "Mathlib/Topology/MetricSpace/DilationEquiv.lean",
+   "module": "Mathlib.Topology.MetricSpace.DilationEquiv",
+   "line": 163,
+   "end": 166,
+   "start": 162,
+   "kind": "def"
+  },
+  "DilationEquiv.ratio_symm": {
+   "file": "Mathlib/Topology/MetricSpace/DilationEquiv.lean",
+   "module": "Mathlib.Topology.MetricSpace.DilationEquiv",
+   "line": 142,
+   "end": 143,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "DilationEquiv.symm": {
+   "file": "Mathlib/Topology/MetricSpace/DilationEquiv.lean",
+   "module": "Mathlib.Topology.MetricSpace.DilationEquiv",
+   "line": 75,
+   "end": 81,
+   "start": 74,
+   "kind": "def"
+  },
   "Dioph": {
    "file": "Mathlib/NumberTheory/Dioph.lean",
    "module": "Mathlib.NumberTheory.Dioph",
@@ -5456,6 +5962,14 @@
    "start": 307,
    "kind": "class"
   },
+  "DiscreteTopology.of_forall_le_dist": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 980,
+   "end": 982,
+   "start": 978,
+   "kind": "lemma"
+  },
   "DiscreteTopology.toT2Space": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
    "module": "Mathlib.Topology.Separation.Hausdorff",
@@ -5463,6 +5977,14 @@
    "end": 346,
    "start": 343,
    "kind": "instance"
+  },
+  "Disjoint.exists_thickenings": {
+   "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+   "module": "Mathlib.Topology.MetricSpace.Thickening",
+   "line": 402,
+   "end": 417,
+   "start": 402,
+   "kind": "theorem"
   },
   "Disjoint.hasSeparatingCover_closed_gdelta_right": {
    "file": "Mathlib/Topology/Separation/GDelta.lean",
@@ -5999,6 +6521,14 @@
    "start": 181,
    "kind": "lemma"
   },
+  "EMetricSpace": {
+   "file": "Mathlib/Topology/EMetricSpace/Defs.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Defs",
+   "line": 798,
+   "end": 799,
+   "start": 783,
+   "kind": "class"
+  },
   "ENat.card": {
    "file": "Mathlib/SetTheory/Cardinal/Finite.lean",
    "module": "Mathlib.SetTheory.Cardinal.Finite",
@@ -6287,6 +6817,14 @@
    "start": 413,
    "kind": "def"
   },
+  "Filter.Tendsto.cauchySeq": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 201,
+   "end": 203,
+   "start": 201,
+   "kind": "theorem"
+  },
   "Filter.Tendsto.comp": {
    "file": "Mathlib/Order/Filter/Tendsto.lean",
    "module": "Mathlib.Order.Filter.Tendsto",
@@ -6294,6 +6832,14 @@
    "end": 126,
    "start": 125,
    "kind": "theorem"
+  },
+  "Filter.Tendsto.dist": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Constructions",
+   "line": 259,
+   "end": 262,
+   "start": 259,
+   "kind": "lemma"
   },
   "Filter.Tendsto.isCompact_insert_range": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -6557,6 +7103,14 @@
      "Heine–Borel theorem"
     ]
    ]
+  },
+  "FiniteDimensional.proper_rclike": {
+   "file": "Mathlib/Analysis/RCLike/Lemmas.lean",
+   "module": "Mathlib.Analysis.RCLike.Lemmas",
+   "line": 72,
+   "end": 76,
+   "start": 68,
+   "kind": "theorem"
   },
   "Finsets": {
    "file": "Mathlib/SetTheory/Lists.lean",
@@ -12340,6 +12894,14 @@
    "start": 168,
    "kind": "theorem"
   },
+  "IsClosed.exists_infDist_eq_dist": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDistance",
+   "line": 621,
+   "end": 629,
+   "start": 621,
+   "kind": "theorem"
+  },
   "IsClosed.exists_minimal_nonempty_closed_subset": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
    "module": "Mathlib.Topology.Compactness.Compact",
@@ -12394,6 +12956,14 @@
    "line": 861,
    "end": 862,
    "start": 861,
+   "kind": "theorem"
+  },
+  "IsClosed.isComplete": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 448,
+   "end": 451,
+   "start": 448,
    "kind": "theorem"
   },
   "IsClosed.isCountablyCompact": {
@@ -12855,6 +13425,37 @@
    "start": 79,
    "kind": "theorem"
   },
+  "IsCompact.exists_infDist_eq_dist": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDistance",
+   "line": 616,
+   "end": 619,
+   "start": 616,
+   "kind": "theorem"
+  },
+  "IsCompact.exists_isMaxOn": {
+   "file": "Mathlib/Topology/Order/Compact.lean",
+   "module": "Mathlib.Topology.Order.Compact",
+   "line": 273,
+   "end": 275,
+   "start": 272,
+   "kind": "theorem"
+  },
+  "IsCompact.exists_isMinOn": {
+   "file": "Mathlib/Topology/Order/Compact.lean",
+   "module": "Mathlib.Topology.Order.Compact",
+   "line": 255,
+   "end": 259,
+   "start": 254,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q752375",
+     "Extreme value theorem"
+    ]
+   ]
+  },
   "IsCompact.exists_isOpen_closure_subset": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
    "module": "Mathlib.Topology.Separation.Regular",
@@ -12878,6 +13479,14 @@
    "end": 53,
    "start": 51,
    "kind": "lemma"
+  },
+  "IsCompact.exists_thickening_subset_open": {
+   "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
+   "module": "Mathlib.Topology.MetricSpace.Thickening",
+   "line": 440,
+   "end": 443,
+   "start": 440,
+   "kind": "theorem"
   },
   "IsCompact.finite": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -12927,6 +13536,14 @@
    "start": 84,
    "kind": "theorem"
   },
+  "IsCompact.isBounded": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 197,
+   "end": 199,
+   "start": 195,
+   "kind": "theorem"
+  },
   "IsCompact.isClosed": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
    "module": "Mathlib.Topology.Separation.Hausdorff",
@@ -12941,6 +13558,14 @@
    "line": 1167,
    "end": 1173,
    "start": 1165,
+   "kind": "theorem"
+  },
+  "IsCompact.isComplete": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 739,
+   "end": 740,
+   "start": 739,
    "kind": "theorem"
   },
   "IsCompact.isCountablyCompact": {
@@ -13103,6 +13728,14 @@
    "start": 177,
    "kind": "lemma"
   },
+  "IsCompact.totallyBounded": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 736,
+   "end": 737,
+   "start": 736,
+   "kind": "theorem"
+  },
   "IsCompactOperator": {
    "file": "Mathlib/Analysis/Normed/Operator/Compact/Basic.lean",
    "module": "Mathlib.Analysis.Normed.Operator.Compact.Basic",
@@ -13169,6 +13802,38 @@
    "end": 316,
    "start": 311,
    "kind": "structure"
+  },
+  "IsComplete": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 35,
+   "end": 36,
+   "start": 33,
+   "kind": "def"
+  },
+  "IsComplete.isClosed": {
+   "file": "Mathlib/Topology/UniformSpace/CompleteSeparated.lean",
+   "module": "Mathlib.Topology.UniformSpace.CompleteSeparated",
+   "line": 29,
+   "end": 35,
+   "start": 28,
+   "kind": "theorem"
+  },
+  "IsComplete.nonempty_iInter_of_nonempty_biInter": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 558,
+   "end": 578,
+   "start": 556,
+   "kind": "theorem"
+  },
+  "IsComplete.union": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 339,
+   "end": 344,
+   "start": 339,
+   "kind": "theorem"
   },
   "IsConnected": {
    "file": "Mathlib/Topology/Connected/Basic.lean",
@@ -15478,6 +16143,118 @@
    "start": 216,
    "kind": "alias"
   },
+  "IsUltrametricDist": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Basic",
+   "line": 50,
+   "end": 51,
+   "start": 48,
+   "kind": "class"
+  },
+  "IsUltrametricDist.ball_eq_of_mem": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Basic",
+   "line": 77,
+   "end": 81,
+   "start": 77,
+   "kind": "lemma"
+  },
+  "IsUltrametricDist.ball_eq_or_disjoint": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Basic",
+   "line": 93,
+   "end": 98,
+   "start": 93,
+   "kind": "lemma"
+  },
+  "IsUltrametricDist.ball_subset_trichotomy": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Basic",
+   "line": 83,
+   "end": 91,
+   "start": 83,
+   "kind": "lemma"
+  },
+  "IsUltrametricDist.closedBall_eq_of_mem": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Basic",
+   "line": 100,
+   "end": 105,
+   "start": 100,
+   "kind": "lemma"
+  },
+  "IsUltrametricDist.closedBall_eq_or_disjoint": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Basic",
+   "line": 140,
+   "end": 146,
+   "start": 140,
+   "kind": "lemma"
+  },
+  "IsUltrametricDist.closedBall_subset_trichotomy": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Basic",
+   "line": 107,
+   "end": 117,
+   "start": 107,
+   "kind": "lemma"
+  },
+  "IsUltrametricDist.dist_eq_max_of_dist_ne_dist": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Basic",
+   "line": 63,
+   "end": 72,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "IsUltrametricDist.frontier_ball_eq_empty": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Basic",
+   "line": 137,
+   "end": 138,
+   "start": 137,
+   "kind": "lemma"
+  },
+  "IsUltrametricDist.frontier_closedBall_eq_empty": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Basic",
+   "line": 166,
+   "end": 167,
+   "start": 166,
+   "kind": "lemma"
+  },
+  "IsUltrametricDist.isClopen_ball": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Basic",
+   "line": 135,
+   "end": 135,
+   "start": 135,
+   "kind": "lemma"
+  },
+  "IsUltrametricDist.isClopen_closedBall": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Basic",
+   "line": 163,
+   "end": 164,
+   "start": 163,
+   "kind": "lemma"
+  },
+  "IsUltrametricDist.isClopen_sphere": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Basic",
+   "line": 173,
+   "end": 174,
+   "start": 173,
+   "kind": "lemma"
+  },
+  "IsUltrametricDist.subtype": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Basic",
+   "line": 74,
+   "end": 75,
+   "start": 74,
+   "kind": "instance"
+  },
   "IsUniformAddGroup": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
    "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
@@ -15558,6 +16335,22 @@
    "start": 569,
    "kind": "theorem"
   },
+  "IsUniformInducing.cauchy_map_iff": {
+   "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformEmbedding",
+   "line": 73,
+   "end": 75,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "IsUniformInducing.isComplete_iff": {
+   "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformEmbedding",
+   "line": 271,
+   "end": 272,
+   "start": 269,
+   "kind": "theorem"
+  },
   "IsWellOrder": {
    "file": "Mathlib/Order/RelClasses.lean",
    "module": "Mathlib.Order.RelClasses",
@@ -15568,6 +16361,174 @@
    "wikidata": [
     "Q659746"
    ]
+  },
+  "Isometry": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 39,
+   "end": 40,
+   "start": 37,
+   "kind": "def"
+  },
+  "Isometry.antilipschitzWith": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 87,
+   "end": 88,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "Isometry.comp": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 130,
+   "end": 131,
+   "start": 129,
+   "kind": "theorem"
+  },
+  "Isometry.comp_continuous_iff": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 195,
+   "end": 197,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "Isometry.ediam_image": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 168,
+   "end": 169,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "Isometry.isClosedEmbedding": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 218,
+   "end": 220,
+   "start": 217,
+   "kind": "theorem"
+  },
+  "Isometry.isEmbedding": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 215,
+   "end": 215,
+   "start": 214,
+   "kind": "theorem"
+  },
+  "Isometry.isUniformInducing": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 142,
+   "end": 143,
+   "start": 141,
+   "kind": "theorem"
+  },
+  "Isometry.lipschitzWith": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 82,
+   "end": 83,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "Isometry.piMap": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 104,
+   "end": 107,
+   "start": 104,
+   "kind": "theorem"
+  },
+  "Isometry.preimage_ball": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 247,
+   "end": 249,
+   "start": 247,
+   "kind": "theorem"
+  },
+  "Isometry.preimage_closedBall": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 243,
+   "end": 245,
+   "start": 243,
+   "kind": "theorem"
+  },
+  "Isometry.preimage_sphere": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 251,
+   "end": 253,
+   "start": 251,
+   "kind": "theorem"
+  },
+  "Isometry.right_inv": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 154,
+   "end": 155,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "Isometry.tendsto_nhds_iff": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 145,
+   "end": 147,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "Isometry.uniformContinuous": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 138,
+   "end": 139,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "IsometryEquiv": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 370,
+   "end": 372,
+   "start": 369,
+   "kind": "structure"
+  },
+  "IsometryEquiv.mul_apply": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 591,
+   "end": 591,
+   "start": 591,
+   "kind": "theorem"
+  },
+  "IsometryEquiv.symm": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 466,
+   "end": 468,
+   "start": 465,
+   "kind": "def"
+  },
+  "IsometryEquiv.toHomeomorph": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 549,
+   "end": 552,
+   "start": 547,
+   "kind": "def"
+  },
+  "IsometryEquiv.trans": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 457,
+   "end": 459,
+   "start": 456,
+   "kind": "def"
   },
   "Joined": {
    "file": "Mathlib/Topology/Connected/PathConnected.lean",
@@ -15623,6 +16584,30 @@
    "line": 237,
    "end": 241,
    "start": 237,
+   "kind": "theorem"
+  },
+  "KuratowskiEmbedding.embeddingOfSubset": {
+   "file": "Mathlib/Topology/MetricSpace/Kuratowski.lean",
+   "module": "Mathlib.Topology.MetricSpace.Kuratowski",
+   "line": 39,
+   "end": 44,
+   "start": 36,
+   "kind": "def"
+  },
+  "KuratowskiEmbedding.embeddingOfSubset_isometry": {
+   "file": "Mathlib/Topology/MetricSpace/Kuratowski.lean",
+   "module": "Mathlib.Topology.MetricSpace.Kuratowski",
+   "line": 59,
+   "end": 81,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "KuratowskiEmbedding.exists_isometric_embedding": {
+   "file": "Mathlib/Topology/MetricSpace/Kuratowski.lean",
+   "module": "Mathlib.Topology.MetricSpace.Kuratowski",
+   "line": 84,
+   "end": 95,
+   "start": 83,
    "kind": "theorem"
   },
   "Language": {
@@ -16071,6 +17056,206 @@
    "start": 789,
    "kind": "abbrev"
   },
+  "LipschitzOnWith": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 63,
+   "end": 64,
+   "start": 61,
+   "kind": "def"
+  },
+  "LipschitzOnWith.closure": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 678,
+   "end": 683,
+   "start": 678,
+   "kind": "lemma"
+  },
+  "LipschitzOnWith.extend_lp_infty": {
+   "file": "Mathlib/Topology/MetricSpace/Kuratowski.lean",
+   "module": "Mathlib.Topology.MetricSpace.Kuratowski",
+   "line": 129,
+   "end": 153,
+   "start": 120,
+   "kind": "theorem"
+  },
+  "LipschitzOnWith.extend_pi": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 346,
+   "end": 357,
+   "start": 343,
+   "kind": "theorem"
+  },
+  "LipschitzOnWith.extend_real": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 310,
+   "end": 341,
+   "start": 308,
+   "kind": "theorem"
+  },
+  "LipschitzWith": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 59,
+   "end": 59,
+   "start": 57,
+   "kind": "def"
+  },
+  "LipschitzWith.comp": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 229,
+   "end": 234,
+   "start": 228,
+   "kind": "theorem"
+  },
+  "LipschitzWith.continuous": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 191,
+   "end": 192,
+   "start": 190,
+   "kind": "theorem"
+  },
+  "LipschitzWith.diam_image_le": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 138,
+   "end": 142,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "LipschitzWith.dist": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 150,
+   "end": 152,
+   "start": 150,
+   "kind": "theorem"
+  },
+  "LipschitzWith.dist_left": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 144,
+   "end": 145,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "LipschitzWith.eval": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 220,
+   "end": 222,
+   "start": 220,
+   "kind": "theorem"
+  },
+  "LipschitzWith.iff_le_add_mul": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 94,
+   "end": 96,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "LipschitzWith.isBounded_image": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 134,
+   "end": 136,
+   "start": 133,
+   "kind": "theorem"
+  },
+  "LipschitzWith.iterate": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 269,
+   "end": 276,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "LipschitzWith.locallyLipschitz": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 357,
+   "end": 359,
+   "start": 356,
+   "kind": "lemma"
+  },
+  "LipschitzWith.mapsTo_ball": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 114,
+   "end": 116,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "LipschitzWith.mapsTo_closedBall": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 106,
+   "end": 108,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "LipschitzWith.max": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 183,
+   "end": 185,
+   "start": 183,
+   "kind": "theorem"
+  },
+  "LipschitzWith.min": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 187,
+   "end": 189,
+   "start": 187,
+   "kind": "theorem"
+  },
+  "LipschitzWith.prodMk": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 247,
+   "end": 251,
+   "start": 246,
+   "kind": "theorem"
+  },
+  "LipschitzWith.properSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 211,
+   "end": 215,
+   "start": 210,
+   "kind": "lemma"
+  },
+  "LipschitzWith.to_rightInverse": {
+   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
+   "line": 267,
+   "end": 269,
+   "start": 267,
+   "kind": "theorem"
+  },
+  "LipschitzWith.uniformContinuous": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 186,
+   "end": 188,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "LipschitzWith.weaken": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 170,
+   "end": 171,
+   "start": 170,
+   "kind": "theorem"
+  },
   "Lists": {
    "file": "Mathlib/SetTheory/Lists.lean",
    "module": "Mathlib.SetTheory.Lists",
@@ -16350,6 +17535,62 @@
    "end": 45,
    "start": 43,
    "kind": "theorem"
+  },
+  "LocallyLipschitz": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 68,
+   "end": 68,
+   "start": 66,
+   "kind": "def"
+  },
+  "LocallyLipschitz.comp": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 377,
+   "end": 385,
+   "start": 376,
+   "kind": "lemma"
+  },
+  "LocallyLipschitz.continuous": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 370,
+   "end": 374,
+   "start": 368,
+   "kind": "theorem"
+  },
+  "LocallyLipschitz.max": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 287,
+   "end": 289,
+   "start": 286,
+   "kind": "lemma"
+  },
+  "LocallyLipschitz.min": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 282,
+   "end": 284,
+   "start": 281,
+   "kind": "lemma"
+  },
+  "LocallyLipschitz.prodMk": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 388,
+   "end": 394,
+   "start": 387,
+   "kind": "lemma"
+  },
+  "LocallyLipschitzOn.exists_lipschitzOnWith_of_compact": {
+   "file": "Mathlib/Topology/Algebra/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.Algebra.MetricSpace.Lipschitz",
+   "line": 62,
+   "end": 119,
+   "start": 61,
+   "kind": "lemma"
   },
   "LocallyPathConnectedSpace": {
    "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
@@ -17111,6 +18352,582 @@
    "end": 1098,
    "start": 1091,
    "kind": "def"
+  },
+  "Metric.ball": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 394,
+   "end": 395,
+   "start": 392,
+   "kind": "def",
+   "wikidata": [
+    "Q838611"
+   ]
+  },
+  "Metric.ball_disjoint_ball": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 519,
+   "end": 520,
+   "start": 519,
+   "kind": "theorem"
+  },
+  "Metric.ball_subset_ball'": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 564,
+   "end": 568,
+   "start": 564,
+   "kind": "theorem"
+  },
+  "Metric.cauchySeq_iff": {
+   "file": "Mathlib/Topology/MetricSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.MetricSpace.Cauchy",
+   "line": 62,
+   "end": 64,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "Metric.cauchySeq_iff'": {
+   "file": "Mathlib/Topology/MetricSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.MetricSpace.Cauchy",
+   "line": 67,
+   "end": 69,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "Metric.cauchy_iff": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Basic",
+   "line": 158,
+   "end": 160,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "Metric.closedBall": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 445,
+   "end": 446,
+   "start": 444,
+   "kind": "def"
+  },
+  "Metric.closedBall_disjoint_closedBall": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 522,
+   "end": 525,
+   "start": 522,
+   "kind": "theorem"
+  },
+  "Metric.closedBall_eq_bInter_ball": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 561,
+   "end": 562,
+   "start": 561,
+   "kind": "theorem"
+  },
+  "Metric.closedBall_subset_closedBall'": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 574,
+   "end": 579,
+   "start": 574,
+   "kind": "theorem"
+  },
+  "Metric.closedEBall": {
+   "file": "Mathlib/Topology/EMetricSpace/Defs.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Defs",
+   "line": 536,
+   "end": 537,
+   "start": 535,
+   "kind": "def"
+  },
+  "Metric.closure_ball_subset_closedBall": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Lemmas.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Lemmas",
+   "line": 76,
+   "end": 77,
+   "start": 76,
+   "kind": "lemma"
+  },
+  "Metric.complete_of_cauchySeq_tendsto": {
+   "file": "Mathlib/Topology/MetricSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.MetricSpace.Cauchy",
+   "line": 52,
+   "end": 54,
+   "start": 51,
+   "kind": "theorem"
+  },
+  "Metric.complete_of_convergent_controlled_sequences": {
+   "file": "Mathlib/Topology/MetricSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.MetricSpace.Cauchy",
+   "line": 44,
+   "end": 49,
+   "start": 39,
+   "kind": "theorem"
+  },
+  "Metric.continuousAt_iff": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 904,
+   "end": 906,
+   "start": 904,
+   "kind": "theorem"
+  },
+  "Metric.continuous_infDist_pt": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDistance",
+   "line": 562,
+   "end": 563,
+   "start": 560,
+   "kind": "theorem"
+  },
+  "Metric.dense_iff": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 1289,
+   "end": 1291,
+   "start": 1289,
+   "kind": "theorem"
+  },
+  "Metric.diam": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 415,
+   "end": 416,
+   "start": 413,
+   "kind": "def"
+  },
+  "Metric.diam_closedBall": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 549,
+   "end": 550,
+   "start": 548,
+   "kind": "theorem"
+  },
+  "Metric.disjoint_ball_infDist": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDistance",
+   "line": 531,
+   "end": 532,
+   "start": 531,
+   "kind": "theorem"
+  },
+  "Metric.eball": {
+   "file": "Mathlib/Topology/EMetricSpace/Defs.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Defs",
+   "line": 64,
+   "end": 65,
+   "start": 63,
+   "kind": "def"
+  },
+  "Metric.ediam": {
+   "file": "Mathlib/Topology/EMetricSpace/Diam.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Diam",
+   "line": 33,
+   "end": 34,
+   "start": 32,
+   "kind": "def"
+  },
+  "Metric.ediam_closure": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 650,
+   "end": 654,
+   "start": 649,
+   "kind": "theorem"
+  },
+  "Metric.ediam_mono": {
+   "file": "Mathlib/Topology/EMetricSpace/Diam.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Diam",
+   "line": 92,
+   "end": 93,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "Metric.ediam_union_le_add_edist": {
+   "file": "Mathlib/Topology/EMetricSpace/Diam.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Diam",
+   "line": 97,
+   "end": 117,
+   "start": 95,
+   "kind": "theorem"
+  },
+  "Metric.edistLtTopSetoid": {
+   "file": "Mathlib/Topology/EMetricSpace/Defs.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Defs",
+   "line": 609,
+   "end": 614,
+   "start": 607,
+   "kind": "def"
+  },
+  "Metric.exists_ball_subset_ball": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 631,
+   "end": 632,
+   "start": 631,
+   "kind": "theorem"
+  },
+  "Metric.exists_subseq_bounded_of_cauchySeq": {
+   "file": "Mathlib/Topology/MetricSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.MetricSpace.Cauchy",
+   "line": 155,
+   "end": 164,
+   "start": 155,
+   "kind": "lemma"
+  },
+  "Metric.finite_approx_of_totallyBounded": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Basic",
+   "line": 113,
+   "end": 117,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "Metric.frontier_ball_subset_sphere": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Lemmas.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Lemmas",
+   "line": 79,
+   "end": 80,
+   "start": 79,
+   "kind": "lemma"
+  },
+  "Metric.frontier_closedBall_subset_sphere": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Lemmas.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Lemmas",
+   "line": 82,
+   "end": 83,
+   "start": 82,
+   "kind": "lemma"
+  },
+  "Metric.iUnion_ball_nat": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 437,
+   "end": 438,
+   "start": 436,
+   "kind": "theorem"
+  },
+  "Metric.infDist": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDistance",
+   "line": 466,
+   "end": 467,
+   "start": 465,
+   "kind": "def"
+  },
+  "Metric.infDist_closure": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDistance",
+   "line": 568,
+   "end": 569,
+   "start": 567,
+   "kind": "theorem"
+  },
+  "Metric.infDist_le_infDist_add_dist": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDistance",
+   "line": 522,
+   "end": 526,
+   "start": 520,
+   "kind": "theorem"
+  },
+  "Metric.inseparable_iff": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Basic",
+   "line": 190,
+   "end": 191,
+   "start": 190,
+   "kind": "theorem"
+  },
+  "Metric.instParacompactSpace": {
+   "file": "Mathlib/Topology/EMetricSpace/Paracompact.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Paracompact",
+   "line": 43,
+   "end": 165,
+   "start": 41,
+   "kind": "instance"
+  },
+  "Metric.isBounded_closure_iff": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 131,
+   "end": 132,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "Metric.isBounded_iff": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 650,
+   "end": 653,
+   "start": 650,
+   "kind": "theorem"
+  },
+  "Metric.isBounded_iff_ediam_ne_top": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 485,
+   "end": 488,
+   "start": 484,
+   "kind": "theorem"
+  },
+  "Metric.isBounded_iff_subset_ball": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 114,
+   "end": 115,
+   "start": 114,
+   "kind": "theorem"
+  },
+  "Metric.isBounded_iff_subset_closedBall": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 97,
+   "end": 99,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "Metric.isBounded_range_of_tendsto": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 263,
+   "end": 265,
+   "start": 263,
+   "kind": "theorem"
+  },
+  "Metric.isClosedEmbedding_of_pairwise_le_dist": {
+   "file": "Mathlib/Topology/MetricSpace/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Basic",
+   "line": 62,
+   "end": 65,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "Metric.isClosed_closedBall": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Lemmas.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Lemmas",
+   "line": 64,
+   "end": 64,
+   "start": 64,
+   "kind": "lemma"
+  },
+  "Metric.isClosed_eball_top": {
+   "file": "Mathlib/Topology/EMetricSpace/Defs.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Defs",
+   "line": 727,
+   "end": 730,
+   "start": 727,
+   "kind": "theorem"
+  },
+  "Metric.isClosed_of_pairwise_le_dist": {
+   "file": "Mathlib/Topology/MetricSpace/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Basic",
+   "line": 58,
+   "end": 60,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "Metric.isClosed_sphere": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Lemmas.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Lemmas",
+   "line": 66,
+   "end": 66,
+   "start": 66,
+   "kind": "lemma"
+  },
+  "Metric.isCompact_iff_isClosed_bounded": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 340,
+   "end": 342,
+   "start": 337,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q253214",
+     "Heine–Borel theorem"
+    ]
+   ],
+   "wikidata": [
+    "Q253214"
+   ]
+  },
+  "Metric.isCompact_of_isClosed_isBounded": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 325,
+   "end": 330,
+   "start": 324,
+   "kind": "theorem"
+  },
+  "Metric.isOpen_ball": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 869,
+   "end": 870,
+   "start": 869,
+   "kind": "theorem"
+  },
+  "Metric.isOpen_eball": {
+   "file": "Mathlib/Topology/EMetricSpace/Defs.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Defs",
+   "line": 189,
+   "end": 194,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "Metric.isOpen_iff": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 866,
+   "end": 867,
+   "start": 866,
+   "kind": "theorem"
+  },
+  "Metric.lipschitz_infDist_pt": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDistance",
+   "line": 553,
+   "end": 554,
+   "start": 552,
+   "kind": "theorem"
+  },
+  "Metric.mem_closure_iff": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 1273,
+   "end": 1274,
+   "start": 1272,
+   "kind": "theorem"
+  },
+  "Metric.mem_closure_iff_infDist_zero": {
+   "file": "Mathlib/Topology/MetricSpace/HausdorffDistance.lean",
+   "module": "Mathlib.Topology.MetricSpace.HausdorffDistance",
+   "line": 578,
+   "end": 579,
+   "start": 577,
+   "kind": "theorem"
+  },
+  "Metric.nhds_basis_ball": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 805,
+   "end": 806,
+   "start": 805,
+   "kind": "theorem"
+  },
+  "Metric.nhds_basis_ball_inv_nat_succ": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 842,
+   "end": 844,
+   "start": 842,
+   "kind": "theorem"
+  },
+  "Metric.nhds_basis_closedBall": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 839,
+   "end": 840,
+   "start": 839,
+   "kind": "theorem"
+  },
+  "Metric.nonempty_iInter_of_nonempty_biInter": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 582,
+   "end": 585,
+   "start": 580,
+   "kind": "theorem"
+  },
+  "Metric.secondCountable_of_almost_dense_set": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Basic",
+   "line": 238,
+   "end": 245,
+   "start": 236,
+   "kind": "theorem"
+  },
+  "Metric.sphere": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 456,
+   "end": 456,
+   "start": 455,
+   "kind": "def"
+  },
+  "Metric.t4Space": {
+   "file": "Mathlib/Topology/EMetricSpace/Paracompact.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Paracompact",
+   "line": 167,
+   "end": 167,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "Metric.tendsto_nhds": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 921,
+   "end": 923,
+   "start": 921,
+   "kind": "theorem"
+  },
+  "Metric.totallyBounded_iff": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Basic",
+   "line": 89,
+   "end": 91,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "Metric.uniformContinuous_iff": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 787,
+   "end": 789,
+   "start": 787,
+   "kind": "theorem"
+  },
+  "Metric.uniformity_basis_dist": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 690,
+   "end": 693,
+   "start": 690,
+   "kind": "theorem"
+  },
+  "MetricSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Defs",
+   "line": 71,
+   "end": 72,
+   "start": 55,
+   "kind": "class",
+   "wikidata": [
+    "Q180953"
+   ]
+  },
+  "MetricSpace.induced": {
+   "file": "Mathlib/Topology/MetricSpace/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Basic",
+   "line": 96,
+   "end": 99,
+   "start": 94,
+   "kind": "abbrev"
+  },
+  "MetricSpace.ofT0PseudoMetricSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Basic",
+   "line": 48,
+   "end": 51,
+   "start": 47,
+   "kind": "abbrev"
   },
   "Minimal": {
    "file": "Mathlib/Order/Defs/Unbundled.lean",
@@ -23247,6 +25064,14 @@
    "start": 1177,
    "kind": "instance"
   },
+  "Pi.complete": {
+   "file": "Mathlib/Topology/UniformSpace/Pi.lean",
+   "module": "Mathlib.Topology.UniformSpace.Pi",
+   "line": 108,
+   "end": 114,
+   "start": 108,
+   "kind": "instance"
+  },
   "Pi.exists_compact_superset_iff": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
    "module": "Mathlib.Topology.Compactness.Compact",
@@ -23261,6 +25086,14 @@
    "line": 741,
    "end": 743,
    "start": 741,
+   "kind": "instance"
+  },
+  "Pi.instIsUltrametricDist": {
+   "file": "Mathlib/Topology/MetricSpace/Ultra/Pi.lean",
+   "module": "Mathlib.Topology.MetricSpace.Ultra.Pi",
+   "line": 26,
+   "end": 32,
+   "start": 26,
    "kind": "instance"
   },
   "Pi.instT0Space": {
@@ -23430,6 +25263,30 @@
    "end": 955,
    "start": 944,
    "kind": "def"
+  },
+  "PiLp.antilipschitzWith_ofLp": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 672,
+   "end": 674,
+   "start": 672,
+   "kind": "theorem"
+  },
+  "PiLp.dist_eq_sum": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 326,
+   "end": 329,
+   "start": 326,
+   "kind": "theorem"
+  },
+  "PiLp.lipschitzWith_ofLp": {
+   "file": "Mathlib/Analysis/Normed/Lp/PiLp.lean",
+   "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+   "line": 664,
+   "end": 666,
+   "start": 664,
+   "kind": "lemma"
   },
   "PiNat.completeSpace": {
    "file": "Mathlib/Topology/MetricSpace/PiNat.lean",
@@ -24599,6 +26456,30 @@
    "start": 52,
    "kind": "class"
   },
+  "ProperSpace": {
+   "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
+   "module": "Mathlib.Topology.MetricSpace.ProperSpace",
+   "line": 39,
+   "end": 40,
+   "start": 38,
+   "kind": "class"
+  },
+  "ProperSpace.of_isClosed": {
+   "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
+   "module": "Mathlib.Topology.MetricSpace.ProperSpace",
+   "line": 140,
+   "end": 145,
+   "start": 138,
+   "kind": "lemma"
+  },
+  "ProperSpace.of_seq_closedBall": {
+   "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
+   "module": "Mathlib.Topology.MetricSpace.ProperSpace",
+   "line": 84,
+   "end": 89,
+   "start": 82,
+   "kind": "theorem"
+  },
   "ProperlyDiscontinuousSMul": {
    "file": "Mathlib/Topology/Algebra/ConstMulAction.lean",
    "module": "Mathlib.Topology.Algebra.ConstMulAction",
@@ -24622,6 +26503,33 @@
    "end": 602,
    "start": 600,
    "kind": "lemma"
+  },
+  "PseudoEMetricSpace": {
+   "file": "Mathlib/Topology/EMetricSpace/Defs.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Defs",
+   "line": 122,
+   "end": 127,
+   "start": 106,
+   "kind": "class"
+  },
+  "PseudoMetricSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 140,
+   "end": 152,
+   "start": 123,
+   "kind": "class",
+   "wikidata": [
+    "Q1397059"
+   ]
+  },
+  "PseudoMetricSpace.induced": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Constructions",
+   "line": 29,
+   "end": 41,
+   "start": 28,
+   "kind": "abbrev"
   },
   "Quotient.compactSpace": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -24806,6 +26714,38 @@
    "end": 161,
    "start": 158,
    "kind": "def"
+  },
+  "Real.ball_eq_Ioo": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 1181,
+   "end": 1184,
+   "start": 1181,
+   "kind": "theorem"
+  },
+  "Real.closedBall_eq_Icc": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 1189,
+   "end": 1192,
+   "start": 1189,
+   "kind": "theorem"
+  },
+  "Real.dist_eq": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 1164,
+   "end": 1164,
+   "start": 1164,
+   "kind": "theorem"
+  },
+  "Real.instCompleteSpace": {
+   "file": "Mathlib/Topology/UniformSpace/Real.lean",
+   "module": "Mathlib.Topology.UniformSpace.Real",
+   "line": 27,
+   "end": 35,
+   "start": 27,
+   "kind": "instance"
   },
   "Real.instTietzeExtension": {
    "file": "Mathlib/Topology/TietzeExtension.lean",
@@ -25391,6 +27331,14 @@
    "start": 746,
    "kind": "theorem"
   },
+  "SeparationQuotient.dist_mk": {
+   "file": "Mathlib/Topology/MetricSpace/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Basic",
+   "line": 207,
+   "end": 209,
+   "start": 207,
+   "kind": "theorem"
+  },
   "SeparationQuotient.image_mk_closure": {
    "file": "Mathlib/Topology/Inseparable.lean",
    "module": "Mathlib.Topology.Inseparable",
@@ -25398,6 +27346,14 @@
    "end": 692,
    "start": 690,
    "kind": "theorem"
+  },
+  "SeparationQuotient.instMetricSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Basic",
+   "line": 211,
+   "end": 213,
+   "start": 211,
+   "kind": "instance"
   },
   "SeparationQuotient.instT0Space": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -26255,6 +28211,54 @@
    "start": 154,
    "kind": "lemma"
   },
+  "Similar": {
+   "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+   "module": "Mathlib.Topology.MetricSpace.Similarity",
+   "line": 43,
+   "end": 44,
+   "start": 41,
+   "kind": "def"
+  },
+  "Similar.comp_left": {
+   "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+   "module": "Mathlib.Topology.MetricSpace.Similarity",
+   "line": 128,
+   "end": 130,
+   "start": 128,
+   "kind": "lemma"
+  },
+  "Similar.index_map": {
+   "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+   "module": "Mathlib.Topology.MetricSpace.Similarity",
+   "line": 104,
+   "end": 107,
+   "start": 103,
+   "kind": "lemma"
+  },
+  "Similar.refl": {
+   "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+   "module": "Mathlib.Topology.MetricSpace.Similarity",
+   "line": 87,
+   "end": 88,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "Similar.symm": {
+   "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+   "module": "Mathlib.Topology.MetricSpace.Similarity",
+   "line": 90,
+   "end": 94,
+   "start": 90,
+   "kind": "lemma"
+  },
+  "Similar.trans": {
+   "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+   "module": "Mathlib.Topology.MetricSpace.Similarity",
+   "line": 98,
+   "end": 101,
+   "start": 98,
+   "kind": "lemma"
+  },
   "SimpleGraph.structure": {
    "file": "Mathlib/ModelTheory/Graph.lean",
    "module": "Mathlib.ModelTheory.Graph",
@@ -26925,12 +28929,28 @@
    "start": 509,
    "kind": "theorem"
   },
+  "Subtype.dist_eq": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Constructions",
+   "line": 66,
+   "end": 66,
+   "start": 66,
+   "kind": "lemma"
+  },
   "Subtype.instFrechetUrysohnSpace": {
    "file": "Mathlib/Topology/Sequences.lean",
    "module": "Mathlib.Topology.Sequences",
    "line": 168,
    "end": 170,
    "start": 167,
+   "kind": "instance"
+  },
+  "Subtype.pseudoMetricSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Constructions",
+   "line": 63,
+   "end": 64,
+   "start": 63,
    "kind": "instance"
   },
   "Subtype.t0Space": {
@@ -27758,6 +29778,22 @@
    "start": 570,
    "kind": "lemma"
   },
+  "TopologicalSpace.IsSeparable.secondCountableTopology": {
+   "file": "Mathlib/Topology/Metrizable/Basic.lean",
+   "module": "Mathlib.Topology.Metrizable.Basic",
+   "line": 154,
+   "end": 164,
+   "start": 154,
+   "kind": "theorem"
+  },
+  "TopologicalSpace.IsSeparable.separableSpace": {
+   "file": "Mathlib/Topology/Metrizable/Basic.lean",
+   "module": "Mathlib.Topology.Metrizable.Basic",
+   "line": 205,
+   "end": 210,
+   "start": 201,
+   "kind": "theorem"
+  },
   "TopologicalSpace.IsSeparable.univ_pi": {
    "file": "Mathlib/Topology/Bases.lean",
    "module": "Mathlib.Topology.Bases",
@@ -28553,6 +30589,14 @@
    "start": 146,
    "kind": "structure"
   },
+  "Topology.IsEmbedding.comapMetricSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Basic",
+   "line": 109,
+   "end": 111,
+   "start": 107,
+   "kind": "abbrev"
+  },
   "Topology.IsEmbedding.comp": {
    "file": "Mathlib/Topology/Maps/Basic.lean",
    "module": "Mathlib.Topology.Maps.Basic",
@@ -28688,6 +30732,14 @@
    "end": 139,
    "start": 136,
    "kind": "lemma"
+  },
+  "Topology.IsInducing.comapPseudoMetricSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Constructions",
+   "line": 47,
+   "end": 49,
+   "start": 43,
+   "kind": "def"
   },
   "Topology.IsInducing.comp": {
    "file": "Mathlib/Topology/Maps/Basic.lean",
@@ -29248,6 +31300,62 @@
    "end": 55,
    "start": 53,
    "kind": "lemma"
+  },
+  "TotallyBounded": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 484,
+   "end": 485,
+   "start": 482,
+   "kind": "def"
+  },
+  "TotallyBounded.closure": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 563,
+   "end": 565,
+   "start": 562,
+   "kind": "theorem"
+  },
+  "TotallyBounded.image": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 666,
+   "end": 669,
+   "start": 665,
+   "kind": "theorem"
+  },
+  "TotallyBounded.isBounded": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 189,
+   "end": 193,
+   "start": 188,
+   "kind": "theorem"
+  },
+  "TotallyBounded.isCompact_of_isClosed": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 750,
+   "end": 751,
+   "start": 750,
+   "kind": "theorem"
+  },
+  "TotallyBounded.isSeparable": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 984,
+   "end": 989,
+   "start": 982,
+   "kind": "lemma"
+  },
+  "TotallyBounded.subset": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 540,
+   "end": 543,
+   "start": 540,
+   "kind": "theorem"
   },
   "TotallyDisconnectedSpace": {
    "file": "Mathlib/Topology/Connected/TotallyDisconnected.lean",
@@ -30201,6 +32309,14 @@
    "start": 702,
    "kind": "theorem"
   },
+  "UniformContinuous.comp_cauchySeq": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 254,
+   "end": 256,
+   "start": 254,
+   "kind": "theorem"
+  },
   "UniformContinuous.continuous": {
    "file": "Mathlib/Topology/UniformSpace/Basic.lean",
    "module": "Mathlib.Topology.UniformSpace.Basic",
@@ -30267,6 +32383,14 @@
    "end": 358,
    "start": 356,
    "kind": "theorem"
+  },
+  "UniformSpace.secondCountable_of_separable": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 926,
+   "end": 947,
+   "start": 923,
+   "kind": "instance"
   },
   "UniformSpace.toCompletelyRegularSpace": {
    "file": "Mathlib/Topology/UniformSpace/Uniformizable.lean",
@@ -31500,6 +33624,14 @@
    "start": 134,
    "kind": "theorem"
   },
+  "abs_dist_sub_le": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 246,
+   "end": 248,
+   "start": 246,
+   "kind": "theorem"
+  },
   "accPt_iff_nhds": {
    "file": "Mathlib/Topology/ClusterPt.lean",
    "module": "Mathlib.Topology.ClusterPt",
@@ -31612,6 +33744,14 @@
    "start": 156,
    "kind": "theorem"
   },
+  "antilipschitzWith_iff_le_mul_dist": {
+   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
+   "line": 70,
+   "end": 73,
+   "start": 70,
+   "kind": "theorem"
+  },
   "archimedean_iff_nat_lt": {
    "file": "Mathlib/Algebra/Order/Archimedean/Basic.lean",
    "module": "Mathlib.Algebra.Order.Archimedean.Basic",
@@ -31675,6 +33815,14 @@
    "start": 70,
    "kind": "theorem"
   },
+  "ball_pi'": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Pi.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Pi",
+   "line": 136,
+   "end": 138,
+   "start": 134,
+   "kind": "lemma"
+  },
   "banach_steinhaus": {
    "file": "Mathlib/Analysis/Normed/Operator/BanachSteinhaus.lean",
    "module": "Mathlib.Analysis.Normed.Operator.BanachSteinhaus",
@@ -31709,6 +33857,14 @@
     "Q91578938"
    ]
   },
+  "bornology_eq_of_bilipschitz": {
+   "file": "Mathlib/Topology/MetricSpace/Bilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bilipschitz",
+   "line": 76,
+   "end": 78,
+   "start": 74,
+   "kind": "lemma"
+  },
   "bot_himp": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
@@ -31716,6 +33872,14 @@
    "end": 541,
    "start": 539,
    "kind": "theorem"
+  },
+  "boundedComponent.pseudoMetricSpace": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 1122,
+   "end": 1128,
+   "start": 1121,
+   "kind": "abbrev"
   },
   "cantorSet": {
    "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -31780,6 +33944,38 @@
    "end": 253,
    "start": 252,
    "kind": "theorem"
+  },
+  "cauchySeq_iff_le_tendsto_0": {
+   "file": "Mathlib/Topology/MetricSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.MetricSpace.Cauchy",
+   "line": 125,
+   "end": 153,
+   "start": 123,
+   "kind": "theorem"
+  },
+  "cauchySeq_of_summable_dist": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Real.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Real",
+   "line": 37,
+   "end": 38,
+   "start": 37,
+   "kind": "theorem"
+  },
+  "cauchySeq_tendsto_of_complete": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 430,
+   "end": 432,
+   "start": 429,
+   "kind": "theorem"
+  },
+  "closedBall_pi'": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Pi.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Pi",
+   "line": 149,
+   "end": 151,
+   "start": 147,
+   "kind": "lemma"
   },
   "closed_nhdsSet_basis": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -32151,6 +34347,30 @@
    "start": 640,
    "kind": "theorem"
   },
+  "completeSpace_coe_iff_isComplete": {
+   "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformEmbedding",
+   "line": 317,
+   "end": 319,
+   "start": 317,
+   "kind": "theorem"
+  },
+  "completeSpace_prod_of_nonempty": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 406,
+   "end": 408,
+   "start": 406,
+   "kind": "lemma"
+  },
+  "complete_of_proper": {
+   "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
+   "module": "Mathlib.Topology.MetricSpace.ProperSpace",
+   "line": 104,
+   "end": 115,
+   "start": 103,
+   "kind": "instance"
+  },
   "completelyNormalSpace_iff_forall_isOpen_normalSpace": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
    "module": "Mathlib.Topology.Separation.Regular",
@@ -32198,6 +34418,14 @@
    "end": 393,
    "start": 386,
    "kind": "theorem"
+  },
+  "congruent_iff_dist_eq": {
+   "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
+   "module": "Mathlib.Topology.MetricSpace.Congruence",
+   "line": 152,
+   "end": 155,
+   "start": 151,
+   "kind": "lemma"
   },
   "connectedComponent": {
    "file": "Mathlib/Topology/Connected/Basic.lean",
@@ -32479,6 +34707,14 @@
    "start": 337,
    "kind": "theorem"
   },
+  "continuous_dist": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Constructions",
+   "line": 252,
+   "end": 252,
+   "start": 251,
+   "kind": "lemma"
+  },
   "continuous_finprod": {
    "file": "Mathlib/Topology/Algebra/Monoid.lean",
    "module": "Mathlib.Topology.Algebra.Monoid",
@@ -32550,6 +34786,14 @@
    "end": 156,
    "start": 154,
    "kind": "theorem"
+  },
+  "continuous_iff_continuous_dist": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Constructions",
+   "line": 264,
+   "end": 268,
+   "start": 264,
+   "kind": "lemma"
   },
   "continuous_iff_image_closure_subset_closure_image": {
    "file": "Mathlib/Topology/Continuous.lean",
@@ -32685,6 +34929,14 @@
    "line": 64,
    "end": 66,
    "start": 63,
+   "kind": "theorem"
+  },
+  "continuous_prod_of_dense_continuous_lipschitzWith'": {
+   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
+   "line": 519,
+   "end": 525,
+   "start": 519,
    "kind": "theorem"
   },
   "continuous_sigma_iff": {
@@ -33021,6 +35273,38 @@
    "line": 514,
    "end": 516,
    "start": 513,
+   "kind": "lemma"
+  },
+  "dist_dist_dist_le": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 1241,
+   "end": 1243,
+   "start": 1241,
+   "kind": "theorem"
+  },
+  "dist_le_range_sum_dist": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Basic",
+   "line": 46,
+   "end": 48,
+   "start": 45,
+   "kind": "theorem"
+  },
+  "dist_le_tsum_dist_of_tendsto": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Real.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Real",
+   "line": 53,
+   "end": 56,
+   "start": 53,
+   "kind": "theorem"
+  },
+  "dist_pi_def": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Pi.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Pi",
+   "line": 55,
+   "end": 55,
+   "start": 55,
    "kind": "lemma"
   },
   "eq_borel_upgradeStandardBorel": {
@@ -34054,6 +36338,14 @@
    "start": 94,
    "kind": "theorem"
   },
+  "isBounded_iff_of_bilipschitz": {
+   "file": "Mathlib/Topology/MetricSpace/Bilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bilipschitz",
+   "line": 98,
+   "end": 100,
+   "start": 81,
+   "kind": "lemma"
+  },
   "isClopen_connectedComponent": {
    "file": "Mathlib/Topology/Connected/LocallyConnected.lean",
    "module": "Mathlib.Topology.Connected.LocallyConnected",
@@ -34388,6 +36680,22 @@
    "line": 394,
    "end": 397,
    "start": 392,
+   "kind": "theorem"
+  },
+  "isCompact_iff_isSeqCompact": {
+   "file": "Mathlib/Topology/Sequences.lean",
+   "module": "Mathlib.Topology.Sequences",
+   "line": 415,
+   "end": 416,
+   "start": 413,
+   "kind": "theorem"
+  },
+  "isCompact_iff_totallyBounded_isComplete": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 723,
+   "end": 734,
+   "start": 723,
    "kind": "theorem"
   },
   "isCompact_iff_ultrafilter_le_nhds": {
@@ -35117,6 +37425,14 @@
    "start": 305,
    "kind": "theorem"
   },
+  "isProperMap_dist": {
+   "file": "Mathlib/Topology/MetricSpace/ProperSpace/Lemmas.lean",
+   "module": "Mathlib.Topology.MetricSpace.ProperSpace.Lemmas",
+   "line": 65,
+   "end": 67,
+   "start": 64,
+   "kind": "lemma"
+  },
   "isProperMap_iff_isClosedMap_and_compact_fibers": {
    "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
    "module": "Mathlib.Topology.Maps.Proper.Basic",
@@ -35389,6 +37705,14 @@
    "start": 707,
    "kind": "theorem"
   },
+  "isometry_iff_dist_eq": {
+   "file": "Mathlib/Topology/MetricSpace/Isometry.lean",
+   "module": "Mathlib.Topology.MetricSpace.Isometry",
+   "line": 51,
+   "end": 53,
+   "start": 50,
+   "kind": "theorem"
+  },
   "jacobson_density": {
    "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
    "module": "Mathlib.RingTheory.SimpleModule.Basic",
@@ -35452,12 +37776,36 @@
    "start": 672,
    "kind": "theorem"
   },
+  "le_nhds_of_cauchy_adhp": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 140,
+   "end": 146,
+   "start": 138,
+   "kind": "theorem"
+  },
+  "lebesgue_number_lemma_of_metric": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Lemmas.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Lemmas",
+   "line": 123,
+   "end": 127,
+   "start": 123,
+   "kind": "theorem"
+  },
   "lindelofSpace_of_countable_subfamily_closed": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
    "module": "Mathlib.Topology.Compactness.Lindelof",
    "line": 510,
    "end": 514,
    "start": 510,
+   "kind": "theorem"
+  },
+  "lipschitzWith_iff_dist_le_mul": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 44,
+   "end": 47,
+   "start": 44,
    "kind": "theorem"
   },
   "littleWedderburn": {
@@ -35474,6 +37822,14 @@
      "Wedderburn's little theorem"
     ]
    ]
+  },
+  "locallyCompact_of_proper": {
+   "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
+   "module": "Mathlib.Topology.MetricSpace.ProperSpace",
+   "line": 98,
+   "end": 100,
+   "start": 97,
+   "kind": "instance"
   },
   "locallyConnectedSpace_iff_connectedComponentIn_open": {
    "file": "Mathlib/Topology/Connected/LocallyConnected.lean",
@@ -35746,6 +38102,14 @@
    "end": 194,
    "start": 190,
    "kind": "theorem"
+  },
+  "metricSpacePi": {
+   "file": "Mathlib/Topology/MetricSpace/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Basic",
+   "line": 159,
+   "end": 159,
+   "start": 158,
+   "kind": "instance"
   },
   "minimal_nonempty_closed_eq_singleton": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -36286,6 +38650,14 @@
    "start": 30,
    "kind": "theorem"
   },
+  "pi_properSpace": {
+   "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
+   "module": "Mathlib.Topology.MetricSpace.ProperSpace",
+   "line": 132,
+   "end": 136,
+   "start": 131,
+   "kind": "instance"
+  },
   "preCantorSet": {
    "file": "Mathlib/Topology/Instances/CantorSet.lean",
    "module": "Mathlib.Topology.Instances.CantorSet",
@@ -36366,6 +38738,22 @@
    "start": 146,
    "kind": "theorem"
   },
+  "properSpace_iff_isProperMap_dist": {
+   "file": "Mathlib/Topology/MetricSpace/ProperSpace/Lemmas.lean",
+   "module": "Mathlib.Topology.MetricSpace.ProperSpace.Lemmas",
+   "line": 70,
+   "end": 74,
+   "start": 70,
+   "kind": "lemma"
+  },
+  "proper_of_compact": {
+   "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
+   "module": "Mathlib.Topology.MetricSpace.ProperSpace",
+   "line": 93,
+   "end": 94,
+   "start": 91,
+   "kind": "instance"
+  },
   "properlyDiscontinuousSL2ZRange": {
    "file": "Mathlib/NumberTheory/ModularForms/ProperlyDiscontinuous.lean",
    "module": "Mathlib.NumberTheory.ModularForms.ProperlyDiscontinuous",
@@ -36389,6 +38777,14 @@
    "end": 99,
    "start": 87,
    "kind": "theorem"
+  },
+  "pseudoMetricSpacePi": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Pi.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Pi",
+   "line": 34,
+   "end": 49,
+   "start": 33,
+   "kind": "instance"
   },
   "pure_le_nhds": {
    "file": "Mathlib/Topology/Neighborhoods.lean",
@@ -36537,6 +38933,14 @@
    "start": 118,
    "kind": "theorem"
   },
+  "secondCountable_of_proper": {
+   "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
+   "module": "Mathlib.Topology.MetricSpace.ProperSpace",
+   "line": 66,
+   "end": 73,
+   "start": 65,
+   "kind": "instance"
+  },
   "self_mem_nhdsWithin": {
    "file": "Mathlib/Topology/NhdsWithin.lean",
    "module": "Mathlib.Topology.NhdsWithin",
@@ -36592,6 +38996,22 @@
    "end": 192,
    "start": 186,
    "kind": "instance"
+  },
+  "similar_iff_exists_dist_eq": {
+   "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+   "module": "Mathlib.Topology.MetricSpace.Similarity",
+   "line": 233,
+   "end": 238,
+   "start": 232,
+   "kind": "lemma"
+  },
+  "similar_of_dist_mul_eq_dist_mul_eq": {
+   "file": "Mathlib/Topology/MetricSpace/Similarity.lean",
+   "module": "Mathlib.Topology.MetricSpace.Similarity",
+   "line": 329,
+   "end": 340,
+   "start": 327,
+   "kind": "theorem"
   },
   "smul_connectedComponent": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -37092,12 +39512,28 @@
    "start": 46,
    "kind": "theorem"
   },
+  "tendsto_iff_dist_tendsto_zero": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 1249,
+   "end": 1251,
+   "start": 1249,
+   "kind": "theorem"
+  },
   "tendsto_nhds_iff_seq_tendsto": {
    "file": "Mathlib/Topology/Sequences.lean",
    "module": "Mathlib.Topology.Sequences",
    "line": 119,
    "end": 128,
    "start": 113,
+   "kind": "theorem"
+  },
+  "tendsto_nhds_of_cauchySeq_of_subseq": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 277,
+   "end": 280,
+   "start": 276,
    "kind": "theorem"
   },
   "tendsto_nhds_unique": {
@@ -37123,6 +39559,36 @@
    "end": 194,
    "start": 191,
    "kind": "theorem"
+  },
+  "tendsto_subseq_of_bounded": {
+   "file": "Mathlib/Topology/MetricSpace/Sequences.lean",
+   "module": "Mathlib.Topology.MetricSpace.Sequences",
+   "line": 39,
+   "end": 41,
+   "start": 37,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q468391",
+     "Bolzano–Weierstrass theorem"
+    ]
+   ]
+  },
+  "tendsto_subseq_of_frequently_bounded": {
+   "file": "Mathlib/Topology/MetricSpace/Sequences.lean",
+   "module": "Mathlib.Topology.MetricSpace.Sequences",
+   "line": 30,
+   "end": 35,
+   "start": 27,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q468391",
+     "Bolzano–Weierstrass theorem"
+    ]
+   ]
   },
   "toNat": {
    "file": "Mathlib/Computability/Reduce.lean",
@@ -37171,6 +39637,14 @@
    "end": 251,
    "start": 248,
    "kind": "theorem"
+  },
+  "totallyBounded_union": {
+   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+   "module": "Mathlib.Topology.UniformSpace.Cauchy",
+   "line": 633,
+   "end": 636,
+   "start": 630,
+   "kind": "lemma"
   },
   "totallyDisconnectedSpace_iff_connectedComponent_singleton": {
    "file": "Mathlib/Topology/Connected/TotallyDisconnected.lean",
@@ -37300,6 +39774,14 @@
    "start": 70,
    "kind": "theorem"
   },
+  "uniformContinuous_dist": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Constructions",
+   "line": 238,
+   "end": 245,
+   "start": 238,
+   "kind": "lemma"
+  },
   "uniformContinuous_inv": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
    "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
@@ -37339,6 +39821,14 @@
    "end": 994,
    "start": 991,
    "kind": "theorem"
+  },
+  "uniformity_eq_of_bilipschitz": {
+   "file": "Mathlib/Topology/MetricSpace/Bilipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bilipschitz",
+   "line": 61,
+   "end": 63,
+   "start": 44,
+   "kind": "lemma"
   },
   "uniformity_prod": {
    "file": "Mathlib/Topology/UniformSpace/Basic.lean",
