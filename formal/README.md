@@ -317,4 +317,5 @@ written drafts remain available when validation returns 1. Regression tests are 
 The exporter was audited on 21 December 2026 ([roadmap-audit/](roadmap-audit/README.md)).
 The decisions that the audit leaves to the maintainers are in
 [roadmap-audit/OBLIGATIONS.md](roadmap-audit/OBLIGATIONS.md). They include the names that
-Tau Ceti already uses, and the entries with no section.
+Tau Ceti already uses. An entry with nothing left to formalise is left out of the export,
+and the report lists it under `left_out`.
