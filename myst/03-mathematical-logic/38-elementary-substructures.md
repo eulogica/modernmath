@@ -312,7 +312,9 @@ $L(M)$-structure that expands $M$ and in which every constant $a\in M$ is interp
 by the element $a$. The *elementary diagram* of $M$ is the $L(M)$-theory
 $\mathrm{Th}(M_M)$ of all $L(M)$-sentences that hold in $M_M$
 (Definition 2.3.2 of {cite}`Marker2002`). In p. 56 of {cite}`Hodges1993` only the elements of a
-set that generates $M$ are named.
+set that generates $M$ are named. Compare Robinson's complete diagram
+(6.6.4, p. 74 of {cite}`RobinsonA1951`), which consists only of the atomic sentences that hold in
+$M$ and the negations of those that do not.
 :::
 
 :::{prf:lemma} Elementary diagram lemma

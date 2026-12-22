@@ -292,12 +292,13 @@ Let $W$ and $W'$ be well-ordered sets, and for $w\in W$ let $W_{<w}=\{v\in W:v<w
 
 1. There is exactly one function $F$ with domain $W$ such that $F(w)=\{F(v):v<w\}$ for every
    $w\in W$. It is given by $F(w)=\operatorname{otp}(W_{<w})$, and its image is
-   $\operatorname{otp}(W)$ (Theorem 2.12, proof of {cite}`Jech2003`).
+   $\operatorname{otp}(W)$ (Theorem 2.12, proof of {cite}`Jech2003`). This image is von Neumann's
+   definition of the ordinal of $W$ (nos. 1, 2 and 5, pp. 200–202 of {cite}`vonNeumann1923`).
 1. A set is a von Neumann ordinal if and only if it is the order type of some
-   well-ordered set.
+   well-ordered set (Corollary 7H and Theorem 7L, pp. 187–191 of {cite}`Enderton1977`).
 1. $\operatorname{otp}(W)=\operatorname{otp}(W')$ if and only if $W$ and $W'$ are isomorphic,
    and $\operatorname{otp}(W)\in\operatorname{otp}(W')$ if and only if $W$ is isomorphic to
-   $W'_{<w}$ for some $w\in W'$.
+   $W'_{<w}$ for some $w\in W'$ (nos. 14 and 15, p. 206 of {cite}`vonNeumann1923`).
 1. $|\operatorname{otp}(W)|=|W|$ and $\operatorname{rank}(\operatorname{otp}(W))=
   \operatorname{otp}(W)$.
 :::

@@ -551,4 +551,6 @@ The statements of this entry are formalised in Mathlib, in the files
 and Floris van Doorn), `Mathlib/ModelTheory/Substructures.lean` (by Aaron
 Anderson and Gabin Kolly), and `Mathlib/ModelTheory/Bundled.lean`,
 `Mathlib/ModelTheory/FinitelyGenerated.lean` and
-`Mathlib/ModelTheory/Quotients.lean` (by Aaron Anderson).
+`Mathlib/ModelTheory/Quotients.lean` (by Aaron Anderson). As the reference for
+`Basic.lean` Mathlib names the work of Han and van Doorn, who set up languages and
+structures in this way (Section 2 of {cite}`HanVanDoorn2019`).
