@@ -1134,6 +1134,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "BoundedContinuousFunction.exists_norm_eq_domRestrict_eq_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/TietzeExtension.lean",
+  "kind": "theorem",
+  "line": 283,
+  "labels": [
+   "thm:tietze-extension"
+  ],
+  "sha256": "ba365f0099ccdde3d82d5cf0ac773ebb028a8507736714aa3202b8122795319b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BoundedOrder",
   "source": "mathlib",
   "file": "Mathlib/Order/BoundedOrder/Basic.lean",
@@ -5059,6 +5072,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CompletelyNormalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "class",
+  "line": 666,
+  "labels": [
+   "def:completely-normal"
+  ],
+  "sha256": "4d3c8beec03d3456646e8d705175958594335598fc47b11202c85c27b829ea5a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompletelyNormalSpace.of_regularSpace_secondCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "instance",
+  "line": 742,
+  "labels": [
+   "thm:regular-lindelof-normal"
+  ],
+  "sha256": "b1d1f0ce2830180f8c95158a93c10b5200e81e71711ab621b0a0f22001707c7b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompletelyRegularSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "class",
+  "line": 69,
+  "labels": [
+   "def:completely-regular"
+  ],
+  "sha256": "d6eb0739d7457c0479cb1a69a4a5f4caa8c206b701f1dbd7918a23396cc33c73",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompletelyRegularSpace.instRegularSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "instance",
+  "line": 85,
+  "labels": [
+   "prop:completely-regular"
+  ],
+  "sha256": "39101ce60e5ffa829c52d0109e29a681d8b1f86d559ec75e57dbe170a9384b39",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Complex.isAlgClosed",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Complex/Polynomial/Basic.lean",
@@ -5800,6 +5865,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.div'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Group/Defs.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "lem:continuous-real-functions"
+  ],
+  "sha256": "3f20266e919005088a545310734cf260e13c3b1f58ce96829393d35c0eae5d23",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.div₀",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/GroupWithZero.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "lem:continuous-real-functions"
+  ],
+  "sha256": "57bdbc536584a6d6101ab63c2d288e0958548728557bd7e9a1f495e4ac788dec",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.ext_on",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 517,
+  "labels": [
+   "prop:coincidence-set"
+  ],
+  "sha256": "ae28152959a39459df3875ba6679b6a94fcbb7efea9941835f33041f68ce926a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.generalLinearGroup_map",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Matrix.lean",
@@ -5813,6 +5917,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.isClosed_graph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 507,
+  "labels": [
+   "prop:coincidence-set"
+  ],
+  "sha256": "55dd3eee3d4c34f0b9981167b96a5eb1de09c72dcb2b8612dd109309459a535e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.mabs",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Order/Group.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "lem:continuous-real-functions"
+  ],
+  "sha256": "7a49010347aaaab80ddaf0317dfff5e7d2636e41b80c451cbfe347e31b8675f6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.max",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/OrderClosed.lean",
+  "kind": "theorem",
+  "line": 699,
+  "labels": [
+   "lem:continuous-real-functions"
+  ],
+  "sha256": "c0b7bc2e5ea4a812825ab9cae1ae7ab2cdc34abf42e92c80909c74476476ee70",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.measurableEmbedding",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -5822,6 +5965,19 @@
    "thm:lusin-souslin"
   ],
   "sha256": "ab0a8127b6a8d5588bf51c04417a3681cdba0842c8ab409a0e0ab1e0bc799fdc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.mul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Algebra/Monoid/Defs.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "lem:continuous-real-functions"
+  ],
+  "sha256": "e99687304b167572641f8f3e853892dcb037c45ecf6e7071da84dfef0ebe0bfe",
   "group": 2,
   "review": "Mathlib"
  },
@@ -5978,6 +6134,32 @@
    "prop:relative-continuity"
   ],
   "sha256": "3dc00a37e0873c0614fb73cb99b3565285b19841e31c16ea8cbfe3ac1526f3b8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAt.eventuallyEq_nhds_iff_eventuallyEq_nhdsNE",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 665,
+  "labels": [
+   "prop:coincidence-set"
+  ],
+  "sha256": "a1ed89e9cd20fca9c106088ae1319a135ecfd1548c3b838654ff08c02ebdf209",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAt.ne_iff_eventually_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 645,
+  "labels": [
+   "prop:coincidence-set"
+  ],
+  "sha256": "726e7a64734255f8f2f6803fcd338aa76d46894fd8e39c54ee7d2f4e2d9f1e1a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -6504,6 +6686,46 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousMap.exists_extension",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/TietzeExtension.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:tietze-extension-property"
+  ],
+  "sha256": "8ed8318e760c55fbe5285e5b16e6519c0c21b1f4588058a2c785cb26f4994118",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.exists_restrict_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/TietzeExtension.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:tietze-extension"
+  ],
+  "sha256": "0fcb2343387b08cd2d54e7149d04b616f1ed009a5544d1805b9c49e4a2bc63f3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.exists_restrict_eq_forall_mem_of_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/TietzeExtension.lean",
+  "kind": "theorem",
+  "line": 507,
+  "labels": [
+   "prop:tietze-extension-property",
+   "thm:tietze-extension"
+  ],
+  "sha256": "d7cae5c6481dac017dfc4c74dc4cf327b8fff9768647a95c031531e82119f46a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousMulEquiv",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/ContinuousMonoidHom.lean",
@@ -6816,6 +7038,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Dense.infinite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 718,
+  "labels": [
+   "prop:t1-spaces"
+  ],
+  "sha256": "3607c31a16f9d5b15f7c037d88956c0e99dea64b9d9fa963364a02f612fdbe60",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Dense.inter_of_Gδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -6864,6 +7099,19 @@
    "prop:product-closure"
   ],
   "sha256": "81fbf7834c8a49c7f2d240f3b1bae8c8f0921927a8697fe540342d7c9019399f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dense.sdiff_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 710,
+  "labels": [
+   "prop:t1-spaces"
+  ],
+  "sha256": "ac7fb17d76239b31d6affc0dddc3cb75fea2b936322b42db501813f9a844b926",
   "group": 2,
   "review": "Mathlib"
  },
@@ -7567,6 +7815,32 @@
    "def:finer-topology"
   ],
   "sha256": "ebc4d2f9613dd0b727885c20236ffa2b7bddc94c473889db11322657689a4d7b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteTopology.toT2Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "instance",
+  "line": 344,
+  "labels": [
+   "prop:hausdorff-hierarchy"
+  ],
+  "sha256": "f85765b6880bade9065f981c7a870e349ebc1ff22d8ab075883b16ceaf2dec4d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Disjoint.hasSeparatingCover_closed_gdelta_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:perfectly-normal"
+  ],
+  "sha256": "64e5b20d538aa0efd131f915117810cd45cbded7d7cd0459538bcdd77494f115",
   "group": 2,
   "review": "Mathlib"
  },
@@ -8767,6 +9041,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Filter.HasBasis.specializes_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:specialisation-criteria"
+  ],
+  "sha256": "3c8669c4acad8fdbfaaaebfc3d6248dc5f69e2e2a6921188fe3bab828cdacbbc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Filter.HasBasis.tendsto_right_iff",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Bases/Basic.lean",
@@ -9156,6 +9443,19 @@
    "prop:extending-finite-injections"
   ],
   "sha256": "145c1e5814e08e7a9ba0223a0fbbf77bca8bac2cd9a3df7783864d03feb3dec3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finite.instDiscreteTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "instance",
+  "line": 840,
+  "labels": [
+   "prop:t1-spaces"
+  ],
+  "sha256": "4283720a698c7e594fa3e60fdd18f8638a15c17cf2a7b6043941a64a4d50f6b0",
   "group": 2,
   "review": "Mathlib"
  },
@@ -16458,6 +16758,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.LeftInverse.isClosedEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 552,
+  "labels": [
+   "prop:coincidence-set"
+  ],
+  "sha256": "436d4a605789ca2ab9702da613b5904bdb438b6929007f3b12de6c84cc2e250e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.LeftInverse.isClosed_range",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 546,
+  "labels": [
+   "prop:coincidence-set"
+  ],
+  "sha256": "545e4f045edb955f3e0ee17d4626b192ab2bccd090651fbbf9c257625be933eb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.Semiconj.mapsTo_fixedPoints",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
@@ -17078,6 +17404,19 @@
    "def:countably-generated"
   ],
   "sha256": "b036180ed01b4b7f30ecaa49fbf717d6d2c53725a1e25798d824dc4dac18c1e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasSeparatingCover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "lem:separating-sequences"
+  ],
+  "sha256": "f41516ef3bcb9b75dfd8cc9c91316333819ee9115bcd0e425566c5237fc3cb84",
   "group": 2,
   "review": "Mathlib"
  },
@@ -18099,6 +18438,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Inseparable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Filter.lean",
+  "kind": "def",
+  "line": 224,
+  "labels": [
+   "def:specialisation"
+  ],
+  "sha256": "0e5e944a3e68109fdd30b0c4197d202488452bd6c5c8af183a1176f84fb09d40",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Inseparable.map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 551,
+  "labels": [
+   "prop:specialisation-maps"
+  ],
+  "sha256": "eb170de89124f960c0edf26cc4bf6dcc0ce53f23a7771761b4ca23d11ca3fa7b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsAlgClosed.cardinal_eq_cardinal_transcendence_basis_of_aleph0_lt",
   "source": "mathlib",
   "file": "Mathlib/FieldTheory/IsAlgClosed/Classification.lean",
@@ -18360,6 +18725,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClosed.isClosed_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 498,
+  "labels": [
+   "prop:coincidence-set"
+  ],
+  "sha256": "03a7a872ed7d2e02e10ee68fdc4a62959fd8d683b1ba1ce5f147b89d0d78c1e6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosed.isGδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/GDelta.lean",
@@ -18438,6 +18816,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClosed.mk_lt_continuum",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/NotNormal.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "thm:jones-lemma"
+  ],
+  "sha256": "f0f5feecd1d8a43e87251f32775e178442a27e1a8bcece6f6ed73022dfd34e40",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.mk_lt_two_pow_mk_dense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/NotNormal.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "thm:jones-lemma"
+  ],
+  "sha256": "8392975548fc9f3316fc23b3aaf8a63a6f527aaf84df55879ff9f0e99677448e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosed.mono",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -18477,6 +18881,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClosed.not_normal_of_continuum_le_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/NotNormal.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "thm:jones-lemma"
+  ],
+  "sha256": "a329862aef5eec05175cbdfc1eef9704ee2a3674efe3d246a6f6c0c2800f3416",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosed.polishSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
@@ -18503,6 +18920,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClosed.stableUnderSpecialization",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "lemma",
+  "line": 264,
+  "labels": [
+   "prop:stable-under-specialisation"
+  ],
+  "sha256": "1119e93b96cd0c8446d4af99e56fb93f98f0c5aa371bf2e06ee44f9e35e062ee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClosed.trans",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -18512,6 +18942,32 @@
    "prop:subspaces"
   ],
   "sha256": "221be6ba9b80fe7a15cee605f3174d97d7cea2d20678261215e68b03b3a4d678",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.two_pow_mk_le_two_pow_mk_dense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/NotNormal.lean",
+  "kind": "theorem",
+  "line": 33,
+  "labels": [
+   "thm:jones-lemma"
+  ],
+  "sha256": "292b9b3828bf13f7f00416e0bbf5d894e61afa71ff502f48b4101df5caefec90",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.two_pow_mk_lt_continuum",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/NotNormal.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "thm:jones-lemma"
+  ],
+  "sha256": "dcb7b72322d6ddd796078ffa37ec85adffb8ffe4c07cf47c130a1cb9c6c31b86",
   "group": 2,
   "review": "Mathlib"
  },
@@ -20001,6 +20457,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOpen.nhdsKer_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NhdsKer.lean",
+  "kind": "lemma",
+  "line": 49,
+  "labels": [
+   "prop:neighbourhood-kernel"
+  ],
+  "sha256": "9db00e86125882ef07f6bcbe4a4106c4fb99ccf296d16903a31ccb6087b463db",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsOpen.perfect_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
@@ -20049,6 +20518,19 @@
    "prop:product-topology"
   ],
   "sha256": "3db87a2b97020cd6f3f3624a21aba3b82addc699cd82d5e85d9e1734d3ad67d3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.stableUnderGeneralization",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "lemma",
+  "line": 268,
+  "labels": [
+   "prop:stable-under-specialisation"
+  ],
+  "sha256": "2f3bad00b92e7f7a416c46810db1fc8a8d5c1617b72588cff2e83aeba9281668",
   "group": 2,
   "review": "Mathlib"
  },
@@ -23760,6 +24242,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "NNReal.instTietzeExtension",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/TietzeExtension.lean",
+  "kind": "instance",
+  "line": 526,
+  "labels": [
+   "prop:tietze-extension-property"
+  ],
+  "sha256": "12a448ca40b30385f3a21452ccf0f65fd85be22d3f7c029c61fd46c19803df3a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "NONote",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
@@ -24885,6 +25380,45 @@
    "def:banach-algebra"
   ],
   "sha256": "70210189dff822b5db442f2c09dc9f18681c5df242f3db94257381f9abb2a54f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "class",
+  "line": 512,
+  "labels": [
+   "def:normal-space"
+  ],
+  "sha256": "f93e3b22ce4603bfa0c7c35f5a040c10c9ed00b5f59dcd07ad5ab69b88772d48",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormalSpace.instCompletelyRegularSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "instance",
+  "line": 94,
+  "labels": [
+   "cor:normal-completely-regular"
+  ],
+  "sha256": "863d60223fecd33a7500434b3f76b82b71c2918406741c993a8b6deafc1f50e0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormalSpace.of_regularSpace_lindelofSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "instance",
+  "line": 613,
+  "labels": [
+   "thm:regular-lindelof-normal"
+  ],
+  "sha256": "cbd6208420fec363fbe62fbe5a6d577aedeadc1c19bc2283f2f5268ab18c0241",
   "group": 2,
   "review": "Mathlib"
  },
@@ -31995,9 +32529,23 @@
   "kind": "class",
   "line": 65,
   "labels": [
+   "def:perfectly-normal",
    "prop:closed-gdelta"
   ],
   "sha256": "f70579858ca2619bd12476f2fcb2b7d4f93f3401ac1f9dca4e1281edd876b4db",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PerfectlyNormalSpace.toCompletelyNormalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "instance",
+  "line": 97,
+  "labels": [
+   "prop:perfectly-normal"
+  ],
+  "sha256": "997b4e03967f650fb3d0f761cb6e46e38c6de94c4dad5484b1cb777e88f6fa00",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32011,6 +32559,32 @@
    "prop:heyting-examples"
   ],
   "sha256": "4aa7989e73139433a81454fbfb928a049371fd5ba15e9248e72a3b457cad3087",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.instT0Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "instance",
+  "line": 236,
+  "labels": [
+   "prop:t0-t1-permanence"
+  ],
+  "sha256": "5ad974767363f1a73ad4fdf107c95463c2774cdaea813028a381eb389541a420",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.instTietzeExtension",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/TietzeExtension.lean",
+  "kind": "instance",
+  "line": 121,
+  "labels": [
+   "prop:tietze-extension-property"
+  ],
+  "sha256": "ffbaefd4712281253c8bc390c7c8ff020d5a2b33832dbae044cc939d63454123",
   "group": 2,
   "review": "Mathlib"
  },
@@ -32050,6 +32624,19 @@
    "prop:locally-compact-permanence"
   ],
   "sha256": "c6e3e618e27f739f4d5998082555b99226c5aca3c911856ea1ec389da377ed6a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.t2Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "instance",
+  "line": 393,
+  "labels": [
+   "prop:hausdorff-permanence"
+  ],
+  "sha256": "e3cab27910c947f4c312921fe2d9c95be9ca818e527eb84c8a945fbc3f376bdc",
   "group": 2,
   "review": "Mathlib"
  },
@@ -33898,6 +34485,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Prod.instT0Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "instance",
+  "line": 233,
+  "labels": [
+   "prop:t0-t1-permanence"
+  ],
+  "sha256": "8e08b55b223adfa833832cee77f0fecc3c6354351fe58b491687cd5d3aee2078",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prod.instTietzeExtension",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/TietzeExtension.lean",
+  "kind": "instance",
+  "line": 128,
+  "labels": [
+   "prop:tietze-extension-property"
+  ],
+  "sha256": "e82f13ec452102f62794e953ed44c252bad02f4713e6ed21d9f8dfe2d798d2b7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prod.t2Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "instance",
+  "line": 363,
+  "labels": [
+   "prop:hausdorff-permanence"
+  ],
+  "sha256": "50305e086439d7d8334181326b163117355b3e5b6bf64ddbd0073ed13902796a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ProfiniteGrp.closedSubgroup_eq_sInf_open",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/ClopenNhdofOne.lean",
@@ -34171,6 +34797,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "R0Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "class",
+  "line": 279,
+  "labels": [
+   "def:t0-t1-spaces"
+  ],
+  "sha256": "3dd5522aa4b6927241727d7b51e673f5f86b4fe1aa74994838fc84988e838039",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "R0Space.closure_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "lemma",
+  "line": 325,
+  "labels": [
+   "prop:r0-spaces"
+  ],
+  "sha256": "89b8f260dcc71e1e16c5b0e05814283b01fd438d84ef239ebee75d8e21e7a3e5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "R1Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "class",
+  "line": 949,
+  "labels": [
+   "def:hausdorff-space"
+  ],
+  "sha256": "523d3d0a36bc8982ff00bc64505208ccd45e58ba4b8d3dbe0aa0400d71d4c4b9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "R1Space.iInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 1125,
+  "labels": [
+   "prop:hausdorff-permanence"
+  ],
+  "sha256": "dae3a16a9e5a7843f8a45936c8ad50d2c2741689a2c966eaba415bb5c9fc65ed",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "R1Space.t2Space_iff_t0Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:hausdorff-criteria"
+  ],
+  "sha256": "129b75ced5588e79074e112128d845975cf08b019ddc01777d4f8342555e2db1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "REPred",
   "source": "mathlib",
   "file": "Mathlib/Computability/RE.lean",
@@ -34180,6 +34871,19 @@
    "def:enumerable-set"
   ],
   "sha256": "a39a65880ebd68cbc1fb4c03abeca2588af87a168e43f43ce2a9b0a4cfa74aab",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Real.instTietzeExtension",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/TietzeExtension.lean",
+  "kind": "instance",
+  "line": 518,
+  "labels": [
+   "prop:tietze-extension-property"
+  ],
+  "sha256": "bdb85a9069a4593669fe33d2d5641cb52a868cc8960d31a7508820f27427e396",
   "group": 2,
   "review": "Mathlib"
  },
@@ -34375,6 +35079,45 @@
    "prop:regular-expression-derivative"
   ],
   "sha256": "a97965e71708c2f8c8382242d378d3d49a5905f7117a8f664c136fe5447b930f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RegularSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "class",
+  "line": 79,
+  "labels": [
+   "def:regular-space"
+  ],
+  "sha256": "9714fc3fa79e71af611057fdd26e3cfd6483729dad7817ec5ab202e6b6e30357",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RegularSpace.of_hasBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "thm:regular-criteria"
+  ],
+  "sha256": "0a1a23b1ec5c153f78f595cfbcacec3683d4ac404cfe4e2772eb581becced8ad",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "RegularSpace.t3Space_iff_t0Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 459,
+  "labels": [
+   "prop:regular-hierarchy"
+  ],
+  "sha256": "cbc35050ed792d25b24a12f6c9f344a67b6fef5a0bb2a271836e3b056a0b6f44",
   "group": 2,
   "review": "Mathlib"
  },
@@ -34870,6 +35613,370 @@
    "prop:one-compact-neighbourhood"
   ],
   "sha256": "115129da2667cc52cb2c6464f6c4225ea46fbbabae683efb3ff9dbb460ec1bfe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparatedNhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "def:separated-by-neighbourhoods"
+  ],
+  "sha256": "927dbbf2698dded93930bec6962e734edd96bd2f510f23ed7f96a44381a33b58",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparatedNhds.disjoint_closure_left",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:separated-by-neighbourhoods"
+  ],
+  "sha256": "dd05900a43cfbc2131eba87eb27bc51ce64f8a49d800c38fdb3d9e2d3a7467e3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparatedNhds.disjoint_closure_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:separated-by-neighbourhoods"
+  ],
+  "sha256": "3a5f3a819ff4232f7f2963aed78798c9b4720275af5a2ef6093c355f6f4a7083",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparatedNhds.isClosed_union_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
+  "kind": "lemma",
+  "line": 192,
+  "labels": [
+   "prop:separated-by-neighbourhoods"
+  ],
+  "sha256": "07afad505d7e21eb037f08532828f0cda9a11cf0473f47699d27301443d7f38a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparatedNhds.isOpen_union_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
+  "kind": "lemma",
+  "line": 175,
+  "labels": [
+   "prop:separated-by-neighbourhoods"
+  ],
+  "sha256": "345152324ae06aa76450b77498fd605b45098874e1e089cb7b81d842b4e2fabe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparatedNhds.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "prop:separated-by-neighbourhoods"
+  ],
+  "sha256": "acb304b323b1b99fa37365d063772867e0fd3d70d13acb47836f033d875e2c6f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparatedNhds.of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 586,
+  "labels": [
+   "prop:hausdorff-finite-sets"
+  ],
+  "sha256": "f2ab72082a3ad947f6fc3e9338c3a5ba5ff1f586b9e67d8b0c3934b66606b181",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparatedNhds.preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:separated-by-neighbourhoods"
+  ],
+  "sha256": "45b5ddbe0f4619d6a6da3aff2265634541080482b6daf0d26be9d5b15f6ddbc2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparatedNhds.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "prop:separated-by-neighbourhoods"
+  ],
+  "sha256": "4f5b8187ce99a5c7017c4f9bdf6e359ed814653782dbe5a5790299cb80de0332",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparatedNhds.union_left",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:separated-by-neighbourhoods"
+  ],
+  "sha256": "175348818ab07dd0f6ea3bd9901d728db787e40b16173a7f84e8d137a5c8f720",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparatedNhds.union_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "prop:separated-by-neighbourhoods"
+  ],
+  "sha256": "197d55a9c6f2eadf82a7528ab34b5553c8771ca5e2f6ed0c167b8c8484d4ad54",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Filter.lean",
+  "kind": "def",
+  "line": 249,
+  "labels": [
+   "def:separation-quotient"
+  ],
+  "sha256": "58234a593ad69c80811577ba1595b08fce9cf5f1402d52a643ccbd2d1091dc52",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.continuous_lift_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 747,
+  "labels": [
+   "thm:separation-quotient"
+  ],
+  "sha256": "6aafbe1baac9eba654c5f7095afefc4ca3351b5114a5b1161f6adefda6798f18",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.image_mk_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 690,
+  "labels": [
+   "thm:separation-quotient"
+  ],
+  "sha256": "705c28dc9d6068e68076b6c3be1a49053400951e0d885fda8f0b5d1c2ade284f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.instT0Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "instance",
+  "line": 149,
+  "labels": [
+   "thm:separation-quotient"
+  ],
+  "sha256": "1c882b4fc834706b2f788bbff612b34d347a5e6eb2f6294f7bfdbfee7cd70e91",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.isClosedMap_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 659,
+  "labels": [
+   "thm:separation-quotient"
+  ],
+  "sha256": "0ab95b9eb8a2f2ad6e38c87a1878e1763182ee6a7bbf9d5a44ce2a672cad7660",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.isInducing_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 655,
+  "labels": [
+   "thm:separation-quotient"
+  ],
+  "sha256": "9b396fef48f710d79772f22fcb461f9497ff554173e94fd25b791cd3be3b0912",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.isOpenQuotientMap_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 647,
+  "labels": [
+   "thm:separation-quotient"
+  ],
+  "sha256": "8ccc651acff68f3f4be37c09ee55d7e669a0164abf0538a5e525afb3ba2ee847",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.lift",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "def",
+  "line": 708,
+  "labels": [
+   "thm:separation-quotient"
+  ],
+  "sha256": "48586659c57fd30c526abeea57983285516cc629af95438ba26f2125821978de",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.lift_comp_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 716,
+  "labels": [
+   "thm:separation-quotient"
+  ],
+  "sha256": "26988965951aaf397d2d2baf966ecb128e119c82e7becd0f9736ed6b64f6698e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.map_mk_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 672,
+  "labels": [
+   "thm:separation-quotient"
+  ],
+  "sha256": "06844e39f3cf0d4739aa6aacb4370bdd5553f614bc372b8633623043ceefdec5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.preimage_image_mk_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 650,
+  "labels": [
+   "thm:separation-quotient"
+  ],
+  "sha256": "c9be0d8539c7cc9bae7cc7b7470afac5e77c23979e95922adabe447606922857",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.preimage_image_mk_open",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 639,
+  "labels": [
+   "thm:separation-quotient"
+  ],
+  "sha256": "cd0d0c7013a92ac96a99b6bed28376add448ea7b9a3e2ed6055cfd51e4960259",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.preimage_mk_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 681,
+  "labels": [
+   "thm:separation-quotient"
+  ],
+  "sha256": "48c5ab40ff554b90f9b9e3840e95490cdbb4c45ed6959a17c9c536afb221a7f0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.preimage_mk_frontier",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 687,
+  "labels": [
+   "thm:separation-quotient"
+  ],
+  "sha256": "0cde1031c6986e60a6bf98aa3e986f8fb19be46d2b9d39f5a2f24ebe3425c686",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.preimage_mk_interior",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 684,
+  "labels": [
+   "thm:separation-quotient"
+  ],
+  "sha256": "ef4db9a1cba1c1b061094297cb58de04f84ffdc8d84a78090929845826660616",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.t1Space_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 856,
+  "labels": [
+   "prop:r0-spaces"
+  ],
+  "sha256": "76cd71a3a882ea44280bfe56dd9964b5743464e6e1fc9456edcb854880550c38",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.t2Space_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:hausdorff-quotients"
+  ],
+  "sha256": "e36ddc9e093291722421e864623937b5076052f3d6934d90babc0010664aef80",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35410,6 +36517,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.EqOn.closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 512,
+  "labels": [
+   "prop:coincidence-set"
+  ],
+  "sha256": "e084222d47faf1739d1aac325c348eef1b5e5fef5b490920d00edfa0f21fb22e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.Finite.dense_sInter",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -35419,6 +36539,19 @@
    "lem:finite-dense-open"
   ],
   "sha256": "b507ea134b3a405a17f5f0d12fa1dc0ed659b8220fec86722c87267bc5fc92ce",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Finite.isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "lemma",
+  "line": 411,
+  "labels": [
+   "prop:t1-spaces"
+  ],
+  "sha256": "eaf37af5fbc7a76e4765dcf4250d2db7c2dc5858b987bb3e50148209bad52e8c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35484,6 +36617,19 @@
    "prop:open-closed-sets"
   ],
   "sha256": "f9ce5955f8f5f4b969f5ce496215dbbc4db65a70df66a7c008e48b811a81dbbb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Finite.t2_separation",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:hausdorff-finite-sets"
+  ],
+  "sha256": "189bf4aca40ae27282000cd362387823b33b15f95fec686210fcf244069d9ca5",
   "group": 2,
   "review": "Mathlib"
  },
@@ -35840,6 +36986,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Sigma.t2Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "instance",
+  "line": 397,
+  "labels": [
+   "prop:hausdorff-permanence"
+  ],
+  "sha256": "1db34f50c0207737570b56435b67ac9117ca2a2035f71821412b2a6fa25dd95a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.structure",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Graph.lean",
@@ -35849,6 +37008,110 @@
    "ex:first-order-structures"
   ],
   "sha256": "0cde7652bac45e58af50bc2cf150fded1761e1f18185763653e51f78fa07eb9c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Specializes",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Filter.lean",
+  "kind": "def",
+  "line": 210,
+  "labels": [
+   "def:specialisation"
+  ],
+  "sha256": "d37ddc214a46a174d3dcd0e70b30545764cb2be42133bc443223e1f4ea6ce189",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Specializes.map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "prop:specialisation-maps"
+  ],
+  "sha256": "0658c3143a6e0be25b8101637c05507bdf49eeee2b0ad764e5470917f53379f5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Specializes.map_of_continuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "prop:specialisation-maps"
+  ],
+  "sha256": "3476bb2bb7b5b57cf191ce6a6a333aeaf6f9aaa86be664a1595ba360de111e13",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Specializes.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 144,
+  "labels": [
+   "prop:specialisation-criteria"
+  ],
+  "sha256": "b35b74a18e96b25e0723048f57e2781198e76287dfbd388bb346b85af408804c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StableUnderGeneralization",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "def",
+  "line": 258,
+  "labels": [
+   "def:specialisation"
+  ],
+  "sha256": "d0adc5d7d23a0e95083dae6584af02467a5057d1b910ed998a89bc5c0956a783",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StableUnderGeneralization.preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "lemma",
+  "line": 355,
+  "labels": [
+   "prop:stable-under-specialisation"
+  ],
+  "sha256": "43138fde3b5028efd58400360248106ad4979fd8ef5117775a2a36237fe9056b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StableUnderSpecialization",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "def",
+  "line": 253,
+  "labels": [
+   "def:specialisation"
+  ],
+  "sha256": "26622ff98e7b6cf622e3ff97070128ecb8c05600df72afd42e7d6ece0e6f8ca8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StableUnderSpecialization.preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "lemma",
+  "line": 350,
+  "labels": [
+   "prop:stable-under-specialisation"
+  ],
+  "sha256": "eaf0f5520ee0fd4cb0bd292d325f7d9da6f630538bd6588faca92adb7f913ba9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -36784,6 +38047,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subtype.t0Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "instance",
+  "line": 226,
+  "labels": [
+   "prop:t0-t1-permanence"
+  ],
+  "sha256": "121c6284192ebc2ef961c8536ae19950fcd3e35b326989a0b91f623c625085ee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subtype.t1Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "instance",
+  "line": 565,
+  "labels": [
+   "prop:t0-t1-permanence"
+  ],
+  "sha256": "577dd70c5ed6214a712ce42a24b0a1385d836b2f2f38df88b0f013fe2b3b747d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subtype.t3Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "instance",
+  "line": 479,
+  "labels": [
+   "prop:regular-permanence"
+  ],
+  "sha256": "d5630d7f79bbcef3df293b8609a83f74f6140bea3d73186c3f2f6e906da19e06",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SuccOrder.accPt_principal",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/SuccPred.lean",
@@ -36845,6 +38147,412 @@
    "prop:sequential-spaces"
   ],
   "sha256": "522f5cc283202dc6847854269ddf36ca7e670d3f51b2d5814f3ff13b53357d2a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T0Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "class",
+  "line": 74,
+  "labels": [
+   "def:t0-t1-spaces"
+  ],
+  "sha256": "084842fc89f4f422f98621b68869adbb5305f8ee3287f61363f401666118a076",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T0Space.of_open_cover",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "prop:t0-t1-permanence"
+  ],
+  "sha256": "80989354165a1517375af2f6dbf2978c6fca75a2095cd7847df5662807a9b21b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T1Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "class",
+  "line": 363,
+  "labels": [
+   "def:t0-t1-spaces"
+  ],
+  "sha256": "eebd4f15654b0eeb0c1d8dfed2513a3d08d88807e6a60de2bbc016d4e800f99b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T25Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "class",
+  "line": 407,
+  "labels": [
+   "def:hausdorff-space"
+  ],
+  "sha256": "a055f065bedb92af6eeb03e3fc4546890880215f7aaee1b25161e4fd937e00f0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T25Space.of_injective_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 434,
+  "labels": [
+   "prop:hausdorff-permanence"
+  ],
+  "sha256": "65c773f0307e6dcb78ea841a04e4b5552ce056e08d0770b520e3afea485041e6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T25Space.t2Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "instance",
+  "line": 418,
+  "labels": [
+   "prop:hausdorff-hierarchy",
+   "prop:regular-hierarchy"
+  ],
+  "sha256": "4a9c18e687bdbb651bf71bfe11e423122a8ad480ae62d68bb606dbbf7474475c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T2Quotient",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "def",
+  "line": 416,
+  "labels": [
+   "def:hausdorff-quotient"
+  ],
+  "sha256": "68a408739367b88f68470fac5fa7de1e7853c4ede03d648c61079702bda1d622",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T2Quotient.continuous_lift",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "lemma",
+  "line": 471,
+  "labels": [
+   "thm:hausdorff-quotient"
+  ],
+  "sha256": "8f7e5254c3a46478f9dcf0db1a4101f1dac7396f251421f832170939dec9350d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T2Quotient.lift",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "def",
+  "line": 467,
+  "labels": [
+   "thm:hausdorff-quotient"
+  ],
+  "sha256": "948ca20a8bedd5df989bf550fce15552418c4879d34b9b2f9905803943e26142",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T2Quotient.lift_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "lemma",
+  "line": 476,
+  "labels": [
+   "thm:hausdorff-quotient"
+  ],
+  "sha256": "03d6dfc2856d312e20bcf0728cfb8c84090c2641940576d5505f3c00160d7ed4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T2Quotient.mk_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "lemma",
+  "line": 427,
+  "labels": [
+   "def:hausdorff-quotient"
+  ],
+  "sha256": "28b73ddb35c65a2987d1326f2a7d472f01343177459ca0c837b34b57bf8b8473",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T2Quotient.unique_lift",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "lemma",
+  "line": 480,
+  "labels": [
+   "thm:hausdorff-quotient"
+  ],
+  "sha256": "9c63934e5a6a782c9e40ac172d133acf5caedb187d56a5fcb07328c2cad9f8c7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T2Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "class",
+  "line": 83,
+  "labels": [
+   "def:hausdorff-space"
+  ],
+  "sha256": "70fb689e417bc4e9441954c0e94fbfaf6d6bff7498af8ad1d43fcc149894ed4f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T2Space.of_injective_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 368,
+  "labels": [
+   "prop:hausdorff-permanence"
+  ],
+  "sha256": "701a37d0fe091e2cdbe2f9e058c4cc31b75521deb77d393c78337fdf0abe4c1c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T2Space.r1Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "instance",
+  "line": 119,
+  "labels": [
+   "prop:hausdorff-hierarchy",
+   "thm:hausdorff-criteria"
+  ],
+  "sha256": "bd76c4ad40e6f4cd6fc635130a0b021f20e5b3100a1f1e6c0e680c26ec467656",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T2Space.t1Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "instance",
+  "line": 114,
+  "labels": [
+   "prop:hausdorff-hierarchy",
+   "prop:regular-hierarchy"
+  ],
+  "sha256": "40d3fe911cbe7dda8eec3ba83c4e642a310dc863a286a4129579a1626546c57b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T35Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "class",
+  "line": 249,
+  "labels": [
+   "def:completely-regular"
+  ],
+  "sha256": "e13612d3f2c0a3f9bc99e5402a53fac31322151ec59aa16b940741deb35a56b4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T35Space.instT3space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "instance",
+  "line": 251,
+  "labels": [
+   "prop:completely-regular"
+  ],
+  "sha256": "ce7f2e74f430ba1486b5059a3fe68082e77318906f70a013d3bc7b35db998b88",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T3Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "class",
+  "line": 455,
+  "labels": [
+   "def:regular-space"
+  ],
+  "sha256": "6c1cf835a6db081e47848678ae8e6c01929c3faa878be7e83edfbedd53db4c04",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T3Space.t25Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "instance",
+  "line": 463,
+  "labels": [
+   "prop:regular-hierarchy"
+  ],
+  "sha256": "a5d8c7f0f3d5e87dda4a6e8fd1a1e3f5681450d42489d9410d061e3548b72f5a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T4Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "class",
+  "line": 628,
+  "labels": [
+   "def:normal-space"
+  ],
+  "sha256": "88e2c5539b42a3f72eac0516b22c06aac7306ae6cc550d8e5b2fd015656b20cc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T4Space.instT35Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "instance",
+  "line": 253,
+  "labels": [
+   "cor:normal-completely-regular"
+  ],
+  "sha256": "9cb2c574a6c28c10645307f4bbff0e47ead3eb9b212f0438c28b249335534815",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T4Space.t3Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "instance",
+  "line": 633,
+  "labels": [
+   "prop:normal-permanence"
+  ],
+  "sha256": "12ebe55890692e535f8c1ce5a270ed844a0f222f10c703f9ea5d26752fcf2d54",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T5Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "class",
+  "line": 747,
+  "labels": [
+   "def:completely-normal"
+  ],
+  "sha256": "b5521153758dc5dc7377b4bcfc06b7912c2790bf339ec9eb01966ae8e5426ca6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T5Space.toT4Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "instance",
+  "line": 759,
+  "labels": [
+   "thm:completely-normal"
+  ],
+  "sha256": "cf2fdd21e18825e24ad119341f9a8d8e026887033829556d7af6161441bd88ce",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T6Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "class",
+  "line": 130,
+  "labels": [
+   "def:perfectly-normal"
+  ],
+  "sha256": "bad48e5b404da38712b84c752e661a90560355ad094693e4fcdaf19626f74e31",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "T6Space.toT5Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "instance",
+  "line": 134,
+  "labels": [
+   "prop:perfectly-normal"
+  ],
+  "sha256": "c17905eca4e13af58065480a5d9b1cc2ebdf8f19f8e2bf2e336a0ac379dca12c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TendstoUniformly.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformApproximation.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "lem:continuous-real-functions"
+  ],
+  "sha256": "dbedae90d272ff4a457ce24acd171639118e674bc9730c3b34af495b6f7345cf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TietzeExtension",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/TietzeExtension.lean",
+  "kind": "class",
+  "line": 56,
+  "labels": [
+   "def:tietze-extension-property"
+  ],
+  "sha256": "5244627d55292ef2ccb9531ff6515bd3b8f58c128b4e89b99c6b4983a44e9349",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TietzeExtension.of_homeo",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/TietzeExtension.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:tietze-extension-property"
+  ],
+  "sha256": "4d72f2d0e5503714b3638fc527eb84d787ce997888b81b97d8b8ed6379be37cd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TietzeExtension.of_retract",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/TietzeExtension.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:tietze-extension-property"
+  ],
+  "sha256": "2e590c3a90f6aa1791814866e9ffd92b07789a24c80b979184b010275575f7c9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -37201,6 +38909,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.IsTopologicalBasis.exists_closure_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "prop:regular-bases"
+  ],
+  "sha256": "874dc43e417d254ead982736216d1cce05feae341cf4032539479412ff7104d4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.IsTopologicalBasis.exists_countable",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -37223,6 +38944,19 @@
    "prop:topological-basis"
   ],
   "sha256": "0c5ff70b6de6bca873507635808471367c1f9922213301b0843047ce6f405df4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.inseparable_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 124,
+  "labels": [
+   "prop:inseparable-points"
+  ],
+  "sha256": "e9b44ef6dca6240e8323f01b003a4b5804259c1c1753e8d3c1f758705af56c0d",
   "group": 2,
   "review": "Mathlib"
  },
@@ -37275,6 +39009,32 @@
    "prop:topological-basis"
   ],
   "sha256": "984c67e8b2d45353145e2e57d5715a0377e1939b805e25c07f4a891d0c11db80",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.open_eq_sUnion_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "prop:regular-bases"
+  ],
+  "sha256": "e6e145000f1289bb9fa9a470a80ae3ae372121879cbcf59fe8e5da381d2be880",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsTopologicalBasis.open_eq_sUnion_of_closure_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "prop:regular-bases"
+  ],
+  "sha256": "a1e0a1d7a28b48a0fe801594a2c880c2321f1393f4b4cd57ef48d9817d4bb60c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -38007,6 +39767,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsClosedEmbedding.normalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 594,
+  "labels": [
+   "prop:normal-permanence"
+  ],
+  "sha256": "77c180d233d6dd5844ef9f9b251bcc0410bd1310348353e3cea25cd797dd9f78",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsClosedEmbedding.polishSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
@@ -38042,6 +39815,19 @@
    "prop:special-linear-groups"
   ],
   "sha256": "194f28f13f707093084a1aca6f4a51424d63047e8116302a99f0f5532698bf3c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsClosedEmbedding.t4Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 638,
+  "labels": [
+   "prop:normal-permanence"
+  ],
+  "sha256": "45a1f6381316ce649acf42c95254383e587f695b1e27d36fe93dab6fa1f06ba8",
   "group": 2,
   "review": "Mathlib"
  },
@@ -38189,6 +39975,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsEmbedding.t35Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "lemma",
+  "line": 255,
+  "labels": [
+   "prop:completely-regular"
+  ],
+  "sha256": "2b60c0c90d20692c85641a2f7f63271df25ae268cef6485f729dbdf98a4d1066",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsEmbedding.t6Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "prop:perfectly-normal"
+  ],
+  "sha256": "853fbb058fe9bed0fa15d3afe4abd6710d8ef17bcc6d524f23ba7239e8924d94",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsEmbedding.toHomeomorph",
   "source": "mathlib",
   "file": "Mathlib/Topology/Homeomorph/Lemmas.lean",
@@ -38255,6 +40067,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsInducing.completelyNormalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 681,
+  "labels": [
+   "thm:completely-normal"
+  ],
+  "sha256": "f8685cd2f959b53e9f1bf313a7907d0efb38b162d32e7e3acc14d6e626244251",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.completelyRegularSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "lemma",
+  "line": 110,
+  "labels": [
+   "prop:completely-regular"
+  ],
+  "sha256": "7e12da5dbada7c013c2523bdb84c2aca812f163691a4966cbfcf58e8c3256c26",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsInducing.continuous",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Basic.lean",
@@ -38304,6 +40142,45 @@
    "prop:frechet-urysohn"
   ],
   "sha256": "3cef1912986599be867a37a7e65de7466564d81c00d5a2caf586fe70636cc5c2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.injective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:t0-spaces"
+  ],
+  "sha256": "45ccbbb075ded48000f5c71dbf4fbe06c63e1ce01a86ca0d6346b1f2d987b45a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.inseparable_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 493,
+  "labels": [
+   "prop:specialisation-maps"
+  ],
+  "sha256": "0f6873bd4031b129d67aaece82325085a68c9b73b2238b931e014bfe3af078e3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.isEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:t0-spaces"
+  ],
+  "sha256": "629bb1bbdab506e3238e68937aa363eecfcca6fc3c591c874eb72471038ba210",
   "group": 2,
   "review": "Mathlib"
  },
@@ -38386,6 +40263,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsInducing.perfectlyNormalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/GDelta.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:perfectly-normal"
+  ],
+  "sha256": "f3e66553f0ddfe4169916f1584881a962102fc547a92518e7fec3ef6b24a51c9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsInducing.piMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -38408,6 +40298,58 @@
    "prop:product-subspaces"
   ],
   "sha256": "a4484df54d2c3b2541a032175e2e4bc41cbde57962cfed6b2c551dea4e608787",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.r0Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "prop:t0-t1-permanence"
+  ],
+  "sha256": "66e6ac5c2a86b85ae2ca78178b25c94a4cda6bc419ffe4602591edc080b4cb95",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.r1Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 1106,
+  "labels": [
+   "prop:hausdorff-permanence"
+  ],
+  "sha256": "8f8eee62044a078a1aa3743627b030422596a22a302ef082670ed2009a209a83",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.regularSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 251,
+  "labels": [
+   "prop:regular-permanence"
+  ],
+  "sha256": "442db6e66a01f8c0cd9863fe4d720819dff1ffe0f5e25aecc477f8146787ee9d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsInducing.specializes_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "prop:specialisation-maps"
+  ],
+  "sha256": "17416c7233eaf1b4934a03ef3fffb62d4af8aa69d7284d5f8f3f58c38d201f1b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -40284,6 +42226,19 @@
    "thm:groups-completely-regular"
   ],
   "sha256": "8663d8a5b9bfbbeb37eea28ee2a17c96060bc2625286e7925960383f57c491db",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Unique.instTietzeExtension",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/TietzeExtension.lean",
+  "kind": "instance",
+  "line": 136,
+  "labels": [
+   "prop:tietze-extension-property"
+  ],
+  "sha256": "c7f122c46b995b02cc9616b350a18da183584d526a4880b18b84b5811ae8f46c",
   "group": 2,
   "review": "Mathlib"
  },
@@ -42640,6 +44595,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "closed_nhdsSet_basis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 540,
+  "labels": [
+   "prop:normal-criteria"
+  ],
+  "sha256": "c80b7de7ec088de1927525fb2a0ac4c1f024a71bf0f6ca76676ef6372b4f3a78",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -43110,6 +45078,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "completelyNormalSpace_iff_forall_isOpen_normalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 702,
+  "labels": [
+   "thm:completely-normal"
+  ],
+  "sha256": "591e6ae057c953178ea97510e6a3573c9a358843f8ef168dfd295c25ed9282b1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "completelyNormalSpace_iff_forall_normalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 732,
+  "labels": [
+   "thm:completely-normal"
+  ],
+  "sha256": "00e1d0a7526b56ea4d28dd13d4daf740b309e47aabd4366a94716babc8b5a099",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "completelyRegularSpace_iInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "lemma",
+  "line": 130,
+  "labels": [
+   "prop:completely-regular"
+  ],
+  "sha256": "fe4877cadc8541ad9e6d450ca1ce3edf62782d1e5e63af25f5cb69f202b022a1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "completelyRegularSpace_induced",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "lemma",
+  "line": 125,
+  "labels": [
+   "prop:completely-regular"
+  ],
+  "sha256": "8fe39cf9491bff15837e2f398fe05ef325ad8c4de7cc5978d96f62509ef0d1f6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "computable₂_ack",
   "source": "mathlib",
   "file": "Mathlib/Computability/Ackermann.lean",
@@ -43175,6 +45195,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "continuousAt_of_tendsto_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 813,
+  "labels": [
+   "prop:t1-spaces"
+  ],
+  "sha256": "eef6ae610bf7af13695881326b4f5a93a20f3e40db6a2b0b677b11a7d6d38543",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "continuousAt_pi",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -43184,6 +45217,19 @@
    "prop:product-continuity"
   ],
   "sha256": "3533f0c0df6e4308d825a58186ab0e29eb2fba3ebbd1a327cad0b76870ac00b0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuousOn_closure_inter_setOf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "lemma",
+  "line": 301,
+  "labels": [
+   "prop:regular-continuity"
+  ],
+  "sha256": "650b2d4d054efa2ce03501e7684c3fe02133375eedf87e45caba4f8ba122a53b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -43314,6 +45360,19 @@
    "prop:final-topologies"
   ],
   "sha256": "9b7ad9a0d6c80250da419b67fe3d46c031667b6bfd52a797b91e4dad0beb50e5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuous_congr_of_inseparable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 807,
+  "labels": [
+   "prop:inseparable-points"
+  ],
+  "sha256": "e45de23a0cf220840666e3bceb185e3bd7aeb197842f3b165b3e453cff6fd429",
   "group": 2,
   "review": "Mathlib"
  },
@@ -43704,6 +45763,19 @@
    "prop:continuity-comparison"
   ],
   "sha256": "3a96b62b328869fb5921161e3289a09af1270c3a94074fd88bc53100950844b0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuous_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Group/FunctionSeries.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "lem:continuous-real-functions"
+  ],
+  "sha256": "22944fc92e0808b6e271f47ab04d05a71d696728aa836821190c4dae4aef16dc",
   "group": 2,
   "review": "Mathlib"
  },
@@ -44138,6 +46210,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "eq_of_tendsto_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 725,
+  "labels": [
+   "prop:t1-spaces"
+  ],
+  "sha256": "c9adc2872f624683253dfa85e4ff3880f313ae9bdba943ab25b79f79494b8e5c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "eq_open_union_countable",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -44216,6 +46301,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_bounded_mem_Icc_of_closed_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UrysohnsBounded.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:urysohn-lemma"
+  ],
+  "sha256": "26263d83badee6d2fd1db95138afb9d7769649afada32724aa78de3412eedce1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_closed_nhds_one_inv_eq_mul_subset",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
@@ -44225,6 +46323,19 @@
    "thm:identity-neighbourhoods"
   ],
   "sha256": "99bb6394338983438b85133b0432d1486fcb5a41b367f8038344d79f6ecc1ea3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_continuous_zero_one_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UrysohnsLemma.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "thm:urysohn-lemma"
+  ],
+  "sha256": "f5d1b15ba056d94bb8b5ed7755e16389d259f512b06ca44966d85fb2db5b94f7",
   "group": 2,
   "review": "Mathlib"
  },
@@ -44295,6 +46406,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_iUnion_eq_closed_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ShrinkingLemma.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "thm:shrinking-lemma"
+  ],
+  "sha256": "25786003f8da3645bf173f571a2178ce30b5599a0074e95735f66369da4ba5ac",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_iUnion_eq_closure_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ShrinkingLemma.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "thm:shrinking-lemma"
+  ],
+  "sha256": "6d52ac22a62f14c309c1530e24ecfe31340e9023c802424051712c12ffd6c5f2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_isOpen_singleton_of_isOpen_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:t0-spaces"
+  ],
+  "sha256": "8ed884185be12cb58520e7c199b110ab31166122ca98069eadff8753a0e5f9c5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_isStationary_preimage_singleton",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Cardinal/Cofinality/Club.lean",
@@ -44347,6 +46497,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_open_singleton_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 208,
+  "labels": [
+   "prop:t0-spaces"
+  ],
+  "sha256": "c73f8e5afcb5155b7a2081265118de39e73e5985108404b2be7f679e67c309b6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_perfect_nonempty_of_isClosed_of_not_countable",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
@@ -44356,6 +46519,32 @@
    "cor:perfect-subset-closed"
   ],
   "sha256": "73197a2b06c41a63a64a9b418325036091826e053dc74c1d2fd3a54d1fd9535b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_subset_iUnion_closed_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ShrinkingLemma.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "thm:shrinking-lemma"
+  ],
+  "sha256": "d4549c505f9e8b0dcf94fbe686c6ccd2aca1b7d0dd5372852e532765ac0486e4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_subset_iUnion_closure_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ShrinkingLemma.lean",
+  "kind": "theorem",
+  "line": 217,
+  "labels": [
+   "thm:shrinking-lemma"
+  ],
+  "sha256": "15e1de2125c1311e34a49729a5370486d8e27b1508ca931a808ad94c35a98582",
   "group": 2,
   "review": "Mathlib"
  },
@@ -44529,6 +46718,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "hasBasis_nhds_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "thm:regular-criteria"
+  ],
+  "sha256": "8a946784697b4b325f887b58158503aadaf1cd2485087e716cf2beaf5df8cccd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "hasCardinalLT_iUnion",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Cardinal/HasCardinalLT.lean",
@@ -44538,6 +46740,19 @@
    "prop:regular-singular-cardinals"
   ],
   "sha256": "0e11564e8c33b9de654c4819cfdb2d787f33b3f5a044ef7930221803dae9f2b5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasSeparatingCovers_iff_separatedNhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "lem:separating-sequences"
+  ],
+  "sha256": "ea38b9a6b62c67308193faa9000baba9a194bacdfeb8161dad67151a1867578b",
   "group": 2,
   "review": "Mathlib"
  },
@@ -44760,6 +46975,112 @@
    "thm:frame-heyting"
   ],
   "sha256": "3881cf1b1a78e4e6d2f9ee1b50fc38b1e57da1b119ded95fe97c0bc56e5769b7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inseparableSetoid",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Filter.lean",
+  "kind": "def",
+  "line": 244,
+  "labels": [
+   "def:separation-quotient",
+   "prop:inseparable-points"
+  ],
+  "sha256": "f965a137b16b26b0b2f5c4f4d8a48c873d6b7826f68d18b3b25ffb0fc55d36ff",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inseparable_iff_closure_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 486,
+  "labels": [
+   "prop:inseparable-points",
+   "prop:t0-criteria"
+  ],
+  "sha256": "2099b3f248d80f55e96a17909211d2cbfaa1ab73373a0961fb6a4c944d62b154",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inseparable_iff_forall_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 478,
+  "labels": [
+   "prop:inseparable-points"
+  ],
+  "sha256": "462f9849bbbea6fc10d017fe952e0f4738064cde62f7aecee9839a24cc8f86f3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inseparable_iff_forall_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 470,
+  "labels": [
+   "prop:inseparable-points"
+  ],
+  "sha256": "0f666af8f9c9ee1dafba016c5dd49c6501571ce4530e568f9c63974f06085b31",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inseparable_iff_mem_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 482,
+  "labels": [
+   "prop:inseparable-points"
+  ],
+  "sha256": "b14913d183a642fad5a1e4341519258e7c73609a61ebf1903fcc53ce2d52af93",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inseparable_iff_specializes_and",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 460,
+  "labels": [
+   "prop:inseparable-points"
+  ],
+  "sha256": "8992b71d35048dee21332becfbedc8d32347ae933fd14fdc684f53fac6c9e65e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inseparable_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 508,
+  "labels": [
+   "prop:specialisation-maps"
+  ],
+  "sha256": "98d7ec95c5d5682d0842b7e899a4df38146c1cd1669c6c1e4101768425df0c73",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inseparable_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 499,
+  "labels": [
+   "prop:specialisation-maps"
+  ],
+  "sha256": "f1a1f4dc4e99e7c199eec4a065fa2f2ee489850ce24806ec6185a2c2d00e665a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -45168,6 +47489,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isClosed_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 491,
+  "labels": [
+   "prop:coincidence-set"
+  ],
+  "sha256": "4d38fa0acfb81417679451f9a928ca7577d41590598a37424643fd9bf32cb003",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClosed_fixedPoints",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/FixedPoints/Topology.lean",
@@ -45295,6 +47629,19 @@
    "prop:cluster-points"
   ],
   "sha256": "b42cdb9c7a8f30bcff4ff3963fe034d6449965aa12dc0a478f1cce69838f9144",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_setOfPred_inseparable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 999,
+  "labels": [
+   "prop:unique-limits"
+  ],
+  "sha256": "504d853b236691b9c6db0523e62bd6d29eb7bba04bd14b93836a13566a0e387f",
   "group": 2,
   "review": "Mathlib"
  },
@@ -46043,6 +48390,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isOpen_singleton_of_finite_mem_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 822,
+  "labels": [
+   "prop:t1-spaces"
+  ],
+  "sha256": "a7a80d859f8ff406210842fd614398b296efca0712cf7419fca40464afdb8d8d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isOpen_sum_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions/SumProd.lean",
@@ -46604,6 +48964,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mem_nhdsKer_iff_specializes",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NhdsKer.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:neighbourhood-kernel"
+  ],
+  "sha256": "71cacf7020c5da4e6ef7208439232d8db04d0d4486e866aac3c01ae90f699c2f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mem_nhdsSet_iff_exists",
   "source": "mathlib",
   "file": "Mathlib/Topology/NhdsSet.lean",
@@ -46721,6 +49094,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "minimal_nonempty_closed_eq_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "prop:t0-spaces"
+  ],
+  "sha256": "79f735c6f71500276c3d0b28af2257f4189b2bef8056eaccd9b46a0cd6b776e9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "minimal_nonempty_open_eq_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:t0-spaces"
+  ],
+  "sha256": "99a8e09a3d83d541530acfbdf7131b84b8537c0fa79c82b959b513a9b0ea727b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mul_kstar_le_self",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Order/Kleene.lean",
@@ -46747,6 +49146,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "nhdsKer",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Filter.lean",
+  "kind": "def",
+  "line": 177,
+  "labels": [
+   "def:neighbourhood-kernel"
+  ],
+  "sha256": "67267deab43d7c026a86554ac8d3f4ce2dcba4c6e9daac3dca70ba587f82eb05",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhdsKer_def",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NhdsKer.lean",
+  "kind": "lemma",
+  "line": 36,
+  "labels": [
+   "prop:neighbourhood-kernel"
+  ],
+  "sha256": "30517dee74c9f9152346a6d7ad475d898fb75fbf0a9501f2bcb75e7ad530a6ea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhdsKer_eq_of_t1Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/AlexandrovDiscrete.lean",
+  "kind": "lemma",
+  "line": 25,
+  "labels": [
+   "thm:t1-criteria"
+  ],
+  "sha256": "851f25abcc6286f1c39544d3884c1864482085a59906a8b05bfa8e2126569358",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhdsKer_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NhdsKer.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:neighbourhood-kernel"
+  ],
+  "sha256": "8405f67535b597b214cd3f6d671a9ac10f86362e0034f4c5be85cd608c4d3c03",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhdsKer_nhdsKer",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NhdsKer.lean",
+  "kind": "lemma",
+  "line": 114,
+  "labels": [
+   "prop:neighbourhood-kernel"
+  ],
+  "sha256": "7920b32c6031400004840ddfae919ff6d69f15aaff6372724db98212c8eda89a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhdsKer_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NhdsKer.lean",
+  "kind": "lemma",
+  "line": 136,
+  "labels": [
+   "prop:neighbourhood-kernel"
+  ],
+  "sha256": "09d6359ab32b80562fb3442ff99221ed3ebc9f7a989aab9cb9468856a4861eb9",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhdsKer_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NhdsKer.lean",
+  "kind": "lemma",
+  "line": 121,
+  "labels": [
+   "prop:neighbourhood-kernel"
+  ],
+  "sha256": "0d6791d224e3e6abb5e3929be2c3c99d392f858fdbe986d6bb59e3f59934f996",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhdsKer_subset_nhdsKer_iff_nhdsSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NhdsKer.lean",
+  "kind": "lemma",
+  "line": 84,
+  "labels": [
+   "prop:neighbourhood-kernel"
+  ],
+  "sha256": "95e35bc326068ea567ef7b9212f667b983f48e80e16872dcd9fd95ea538f3a52",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "nhdsSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -46756,6 +49259,19 @@
    "def:neighbourhood"
   ],
   "sha256": "21f927bc0497ce10c169204df0880867558daf3786f152ee9737651d9247bc5a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhdsSet_nhdsKer",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NhdsKer.lean",
+  "kind": "lemma",
+  "line": 110,
+  "labels": [
+   "prop:neighbourhood-kernel"
+  ],
+  "sha256": "7c0ee18d88333cff0dffa061df2ab2ea40e2793ccf978a7e53d6f67719209ce9",
   "group": 2,
   "review": "Mathlib"
  },
@@ -46965,6 +49481,32 @@
    "prop:meagre"
   ],
   "sha256": "2bb2057fb4b2979346aff669b31ae26ead0ffe8c6f13851e0baba39f0abf34a2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "normalSpace_iff_forall_isClosed_nhdsSet_inter_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 568,
+  "labels": [
+   "prop:normal-criteria"
+  ],
+  "sha256": "531b84e433db13085cd3e923f66d3cb19ddc1f9765a0fe7e8e24da58fce6197d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "normal_exists_closure_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 524,
+  "labels": [
+   "prop:normal-criteria"
+  ],
+  "sha256": "31b6a964c869320605d79e80cdaede64b45d8995a6ee5da1882e11cfc58bfdbd",
   "group": 2,
   "review": "Mathlib"
  },
@@ -47216,6 +49758,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "perfectlyNormalSpace_iff_forall_isClosed_preimage_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/PerfectlyNormal.lean",
+  "kind": "theorem",
+  "line": 32,
+  "labels": [
+   "thm:perfectly-normal-zero-sets"
+  ],
+  "sha256": "7b82805ccc4abc8abb54bf23639389e64fefa4372710803a83b9f235dd61b18f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "preCantorSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -47333,6 +49888,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "r1Space_iff_inseparable_or_disjoint_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 969,
+  "labels": [
+   "def:hausdorff-space"
+  ],
+  "sha256": "dab2db4b268efee737e97e31dc0a28b55a116b61c0e796fa1932ab5f42d4a5f0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "recursiveIn_empty_iff",
   "source": "mathlib",
   "file": "Mathlib/Computability/RecursiveIn.lean",
@@ -47342,6 +49910,58 @@
    "prop:recursive-in-basic"
   ],
   "sha256": "03ee87ce107ac4e9b410f2cdfacdfc33d95fcb2eab0d37eb5475a1fdf83d6cfd",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "regularSpace_generateFrom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "thm:regular-criteria"
+  ],
+  "sha256": "91f1ac0dd03e6ca415ce663a6872c79dc3b8f80b12f40ca2f121bef5f863992c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "regularSpace_iInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "prop:regular-permanence"
+  ],
+  "sha256": "2a5eab44661a264469fb91023820408d5446bf1f66ff99c47efa9b1406e02d3e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "regularSpace_induced",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "prop:regular-permanence"
+  ],
+  "sha256": "0f27f0f6cb9cc0fea0a3558ef35a250755b1b08afb0596ceeea7065a11181bb3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "regularSpace_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "thm:regular-criteria"
+  ],
+  "sha256": "cd891233c833bbdba5726873f313dc8195b65129c3f1a856a954b0188a8c6c62",
   "group": 2,
   "review": "Mathlib"
  },
@@ -47451,6 +50071,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "separatedNhds_iff_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:separated-by-neighbourhoods"
+  ],
+  "sha256": "0e431d8e7775427b2c8f045b3898c46090a0990e02a6a4e4ff3d2ae21b1da30e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "separatesPoints_continuous_of_t35Space_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/CompletelyRegular.lean",
+  "kind": "lemma",
+  "line": 277,
+  "labels": [
+   "prop:completely-regular"
+  ],
+  "sha256": "9cef6ce741f7cb9d9e3f461d555b5318302dcd5079c1783808920dc708537304",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "seqClosure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Sequences.lean",
@@ -47512,6 +50158,97 @@
    "prop:invariant-under-power-preimage"
   ],
   "sha256": "47b66ad44f7eb39ad307a8d99f3b31365bfdea78a5aa830eb555cd8a8554ab34",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "specializationOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "def",
+  "line": 146,
+  "labels": [
+   "prop:t0-criteria"
+  ],
+  "sha256": "03aaef19c32900c773261b58af5ab16c90416981b764acc19bbab8610e2a9ec2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "specializes_iff_inseparable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "prop:r0-spaces"
+  ],
+  "sha256": "6dcc162fd9246cca28f6609469566767a7f60d01a0ab8d0e1c872842ec37ba14",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "specializes_iff_nhdsKer_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NhdsKer.lean",
+  "kind": "lemma",
+  "line": 91,
+  "labels": [
+   "prop:neighbourhood-kernel"
+  ],
+  "sha256": "2f442f62c6ffb743912b8bdd9011397fdfc968899ff806fe973b9c1ebc09b66a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "specializes_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "prop:specialisation-maps"
+  ],
+  "sha256": "377c0f60ce5a46ea10469d5b353bfc9bb8e86774308b1a4c007e7424eca1ac6c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "specializes_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:specialisation-maps"
+  ],
+  "sha256": "ecbb6eb2306ed3b70ee0ba2ea44e8280ac384eefb3015fcbdb5ba5d664e9c1e8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "specializes_refl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:specialisation-criteria"
+  ],
+  "sha256": "44e863844013e31d7e33fcbff6a80862305fc13cfed9048097afd8a9dff974db",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "specializes_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "prop:specialisation-criteria"
+  ],
+  "sha256": "bf2d8da6129b5e6b70a0906c9866d864205eef5654890909e20913635e705436",
   "group": 2,
   "review": "Mathlib"
  },
@@ -47662,6 +50399,110 @@
   "review": "Mathlib"
  },
  {
+  "decl": "stableUnderGeneralization_iff_exists_sInter_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "lemma",
+  "line": 342,
+  "labels": [
+   "prop:stable-under-specialisation"
+  ],
+  "sha256": "9398f2da06edb7ae28de3aa8e3f2aada9fb229bd001790f2a3b579f85be6869f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stableUnderGeneralization_sInter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "lemma",
+  "line": 302,
+  "labels": [
+   "prop:stable-under-specialisation"
+  ],
+  "sha256": "36bfdd3d01999d2ea2a80f6df3fdcdaf38eff25372db65e38779d2e61441225d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stableUnderGeneralization_sUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "lemma",
+  "line": 298,
+  "labels": [
+   "prop:stable-under-specialisation"
+  ],
+  "sha256": "94a1ddce49cd5f0a2bce2fb83822b59bfc1483d46be6b66b134ce28856e1ff60",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stableUnderSpecialization_compl_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "lemma",
+  "line": 273,
+  "labels": [
+   "prop:stable-under-specialisation"
+  ],
+  "sha256": "a77589d1bb7f78b59a07393f176291115815303e65cafed616bd153312942930",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stableUnderSpecialization_iff_Union_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "lemma",
+  "line": 326,
+  "labels": [
+   "prop:stable-under-specialisation"
+  ],
+  "sha256": "7c1d646d6d67849cae6d33d5fb7f12a62cc448b61a063da98043621447fb7abc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stableUnderSpecialization_iff_exists_sUnion_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "lemma",
+  "line": 333,
+  "labels": [
+   "prop:stable-under-specialisation"
+  ],
+  "sha256": "87f9a84dfc952c3cb0b033c1140ef1606010667f9085e3eeebf8b33a578e6cd2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stableUnderSpecialization_sInter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "lemma",
+  "line": 294,
+  "labels": [
+   "prop:stable-under-specialisation"
+  ],
+  "sha256": "14c0111c93ddd65fcbc69cc3acf52a778aa6c597ffddcd4f31d5c29e324fffe2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stableUnderSpecialization_sUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "lemma",
+  "line": 290,
+  "labels": [
+   "prop:stable-under-specialisation"
+  ],
+  "sha256": "f501873d034abebcfbc8120fdde482b73a34d89af855112c88b4abbcfcc23318",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "subset_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Closure.lean",
@@ -47688,6 +50529,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "subset_nhdsKer",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NhdsKer.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "prop:neighbourhood-kernel"
+  ],
+  "sha256": "7203bed1dc08ba62653bb6579fd8a1a53d912c4c5f1291a96dd762c8ed4ffa1f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "subset_seqClosure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Sequences.lean",
@@ -47697,6 +50551,32 @@
    "prop:sequential-closure"
   ],
   "sha256": "58ee3d8c94ae395522613389f76a00375cfa87a4b30c483a0861b955cce41062",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "subtype_inseparable_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 496,
+  "labels": [
+   "prop:specialisation-maps"
+  ],
+  "sha256": "ee24737d4871eb7b647230337446df5c6dd55571c8243c28a96a8acba95a79ae",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "subtype_specializes_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Inseparable.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:specialisation-maps"
+  ],
+  "sha256": "2cda011e2729c03f342624895fb49c30e04dc6252d09867456a116fad9b42e87",
   "group": 2,
   "review": "Mathlib"
  },
@@ -47727,6 +50607,163 @@
   "review": "Mathlib"
  },
  {
+  "decl": "t0Space_iff_exists_isOpen_xor_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "def:t0-t1-spaces",
+   "prop:t0-criteria"
+  ],
+  "sha256": "dbe26f0ff6905ed5863d6d48dc09a719ff92b4b6187c10e5970cbae5719e7f70",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t0Space_iff_inseparable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:t0-criteria"
+  ],
+  "sha256": "fad6f4db06c616bcee4ba63f48b9860154e38f07b888965e1035ca182bb85669",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t0Space_iff_nhds_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:t0-criteria"
+  ],
+  "sha256": "1d2f93090c77424e0b178668d5e12033956f50b06b663f5a6296d5d73bf7c360",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t0Space_iff_or_notMem_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:t0-criteria"
+  ],
+  "sha256": "766aa7fe466b73466e163fbfd1554283b84d1df4617939649f07435f5de13b12",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t0Space_of_injective_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:t0-t1-permanence"
+  ],
+  "sha256": "bf3733b72040dab1e094911fa1e13838911cca7754a97e0084ff30f1e4188df0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t1Space_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 524,
+  "labels": [
+   "prop:t0-t1-permanence"
+  ],
+  "sha256": "5906124e081395aeeabb62bd6ff70a12aedf8bd923efe48102cab92d8745c628",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t1Space_iff_t0Space_and_r0Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 492,
+  "labels": [
+   "thm:t1-criteria"
+  ],
+  "sha256": "683d28bacac621cd1eb4958550c0ae930aa7186a691eca1ce67393e904817abe",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t1Space_of_injective_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 554,
+  "labels": [
+   "prop:t0-t1-permanence"
+  ],
+  "sha256": "9603100f4c6c2f1b774a27547fc3e23583bee04d65e733cefffb7c78827c2c6e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t1Space_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 427,
+  "labels": [
+   "thm:t1-criteria"
+  ],
+  "sha256": "adf7069890d1d8b46afb67348e22a94d0c5a052e283c428172655b6f89318058",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t2Setoid",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "def",
+  "line": 412,
+  "labels": [
+   "def:hausdorff-quotient"
+  ],
+  "sha256": "6e459be64b455fd84ab98ea516d9d5791e1ad96df4e99776ca7f4fe3eb379805",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t2Space_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 721,
+  "labels": [
+   "prop:hausdorff-permanence"
+  ],
+  "sha256": "04a1123fa002d8532a2a085e392af2a6446cced3defaa03307c03cbb5e205108",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t2Space_iff_of_isOpenQuotientMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:hausdorff-quotients"
+  ],
+  "sha256": "de89410df6809f4a3b557b159b6271a2e99839859e55bad4b5dde5d0e3a41047",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "t2Space_of_properlyDiscontinuousSMul_of_t2Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/ConstMulAction.lean",
@@ -47740,6 +50777,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "t2_iff_isClosed_diagonal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "thm:hausdorff-criteria"
+  ],
+  "sha256": "84598a8fca814adf6127de826aae40d1d1d0a5507dc71ab82e22267421bcd74b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t2_iff_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 138,
+  "labels": [
+   "thm:hausdorff-criteria"
+  ],
+  "sha256": "779223af996e6faac3d97d3eb294153873061571e404ca58932a53f7c293d9c7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t2_iff_ultrafilter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "thm:hausdorff-criteria"
+  ],
+  "sha256": "fd1a18e0660729aaabbaadedc81b6ee59639eb9bffb587ec3dd72ff94209d353",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "t5Space_iff_forall_t4Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Regular.lean",
+  "kind": "theorem",
+  "line": 786,
+  "labels": [
+   "thm:completely-normal"
+  ],
+  "sha256": "1bb3300f7c0510357244748660701babfd60f151db49c797b3a0b0d9b7e8fac8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "tendsto_nhds_iff_seq_tendsto",
   "source": "mathlib",
   "file": "Mathlib/Topology/Sequences.lean",
@@ -47749,6 +50838,45 @@
    "prop:frechet-urysohn"
   ],
   "sha256": "5ae1a5f6e239bf25180bb2a2c3e5ab20be0f936cf58b33613778994719ad47fb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_nhds_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "prop:unique-limits"
+  ],
+  "sha256": "eeda89e6622a252c66f65ab9befaaee992de961ea38c02b29879f764937c85e1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_nhds_unique_inseparable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 988,
+  "labels": [
+   "prop:unique-limits"
+  ],
+  "sha256": "08501538c7fcbf3eea0226f856eda77d0c903100be3981814fe7b60a2dbcac36",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_nhds_unique_of_frequently_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:unique-limits"
+  ],
+  "sha256": "19d1299560bfb311b8779c88e79272ae3399fcfce8ef48cfe8de7b35f4ce784b",
   "group": 2,
   "review": "Mathlib"
  },

@@ -1,5 +1,5 @@
 ---
-description: "General topology, including topological spaces, filters, subspaces, products and quotients, continuous and open maps, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
+description: "General topology, including topological spaces, filters, subspaces, products and quotients, continuous and open maps, separation axioms, Urysohn's lemma and Tietze's theorem, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
 ---
 
 (sec-about-general-topology)=
@@ -9,7 +9,8 @@ This area of [ModernMath](#sec-modernmath) is the area 54-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat topological spaces, limits
 and cluster points of filters, the comparison of topologies, subspaces, products, sums and quotient spaces,
 continuous maps, homeomorphisms and open and closed maps, bases, the countability
-axioms and separable spaces, sequential spaces, Lindelöf spaces, Baire
+axioms and separable spaces, sequential spaces, Lindelöf spaces, the separation axioms,
+Urysohn's lemma and Tietze's theorem, Baire
 category and Baire spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -36,8 +37,14 @@ and final topologies; and
 closed embeddings. *54Dxx Fairly general properties of topological spaces* treats
 [bases, first and second countable spaces and separable spaces](#sec-bases-countability);
 [sequential and Fréchet–Urysohn spaces](#sec-sequential-spaces), with subsequences
-converging to cluster points; and [Lindelöf spaces](#sec-lindelof-spaces), with
-Lindelöf's theorem. *54Exx Topological spaces with richer structures* treats [Baire category](#sec-baire-category): $G_\delta$ sets,
+converging to cluster points; [Lindelöf spaces](#sec-lindelof-spaces), with
+Lindelöf's theorem; and the separation axioms:
+[inseparable points, $T_0$ and $T_1$ spaces and the separation quotient](#sec-t0-t1-spaces),
+[Hausdorff spaces](#sec-hausdorff-spaces),
+[regular and completely regular spaces](#sec-regular-spaces),
+[normal, completely normal and perfectly normal spaces](#sec-normal-spaces), and
+[Urysohn's lemma, Tietze's extension theorem and the shrinking lemma](#sec-urysohn-tietze).
+*54Exx Topological spaces with richer structures* treats [Baire category](#sec-baire-category): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; [spaces of sequences and trees](#sec-sequence-spaces): the
 metric of first differences on products of discrete spaces, retractions onto
@@ -65,6 +72,10 @@ and 2.1–2.4 of {cite}`Engelking1989`.
 [](#sec-bases-countability), [](#sec-sequential-spaces)
 and [](#sec-lindelof-spaces) follow Chapters 1 and 2 of {cite}`Kelley1975` and
 Sections 1.1–1.6 and 2.1–2.3 of {cite}`Engelking1989`.
+[](#sec-t0-t1-spaces), [](#sec-hausdorff-spaces), [](#sec-regular-spaces),
+[](#sec-normal-spaces) and [](#sec-urysohn-tietze) follow Sections 13–15 of
+{cite}`Willard1970`, with Chapter I of {cite}`Bourbaki1989`, Chapter 4 of
+{cite}`Kelley1975` and Section 1.5 of {cite}`Engelking1989`.
 [](#sec-baire-category), [](#sec-sequence-spaces), [](#sec-polish-spaces)
 and [](#sec-perfect-sets) set up the spaces and the
 notions of size of descriptive set theory, in the
@@ -84,6 +95,7 @@ foundations, seen with the topology inherited from their targets.
 
 **Conventions.** Filters are as in {prf:ref}`def-ultrafilter` and may be
 improper, and of two topologies on one set the finer has more open sets.
+Regular, completely regular and normal spaces need not be $T_1$ spaces.
 $\mathbb{N}=\{0,1,2,\dots\}$, and the Baire space
 $\mathbb{N}^{\mathbb{N}}$ carries the product of the discrete topologies. A
 Polish space is a separable, completely metrizable topological space.

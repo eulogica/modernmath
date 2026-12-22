@@ -279,6 +279,11 @@ stem	primary	secondary	note
 54-general-topology/16-bases-countability	54D70	54D65	bases and subbases, first and second countability (54D70); separable spaces and separable sets (54D65)
 54-general-topology/17-sequential-spaces	54D55	54A20	sequential closure, Fréchet–Urysohn spaces and sequential spaces (54D55); cluster points and subsequences in first countable spaces (54A20)
 54-general-topology/18-lindelof-spaces	54D20		Lindelöf and hereditarily Lindelöf sets and spaces, and Lindelöf's theorem
+54-general-topology/19-t0-t1-spaces	54D10	54B15	specialisation and inseparable points, T0, R0 and T1 spaces (54D10); the separation quotient (54B15)
+54-general-topology/20-hausdorff-spaces	54D10	54A20 54B15	Hausdorff, preregular and Urysohn spaces (54D10); uniqueness of limits (54A20); Hausdorff quotients (54B15)
+54-general-topology/21-regular-spaces	54D10	54D15	regular and T3 spaces (54D10); completely regular and Tychonoff spaces (54D15)
+54-general-topology/22-normal-spaces	54D15	54A25	normal, completely normal and perfectly normal spaces (54D15); Jones' lemma (54A25)
+54-general-topology/23-urysohn-tietze	54D15	54C20 54C30	Urysohn's lemma and the shrinking lemma (54D15); Tietze's extension theorem (54C20); zero sets of continuous real functions (54C30)
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	
