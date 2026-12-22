@@ -6737,6 +6737,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.image_pathComponent_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 314,
+  "labels": [
+   "prop:path-components"
+  ],
+  "sha256": "3ee9eacbc7f3945df4f1e7bab9a228c3036a0f4778bbf9cb0fb055213618dfea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.isClosedEmbedding",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -7923,6 +7936,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "DeltaGeneratedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/DeltaGeneratedSpace.lean",
+  "kind": "abbrev",
+  "line": 44,
+  "labels": [
+   "def:delta-generated-space"
+  ],
+  "sha256": "93958b249576c7f5bdbb77da1c719c1d261d01aee751c42e9853efe9d6771d1c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Dense",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -8805,6 +8831,175 @@
    "prop:direct-limit-cardinality"
   ],
   "sha256": "159cfdbd679d12e4b544480f1209026c01e2cfdd37ef483ad47d8a2605d8d536",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteQuotient",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "structure",
+  "line": 77,
+  "labels": [
+   "def:discrete-quotient"
+  ],
+  "sha256": "fe72594a60e6ec8dd84a55b60e89ac809445e2ad4954970b690f40cf3a7639b1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteQuotient.comap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "def",
+  "line": 178,
+  "labels": [
+   "prop:discrete-quotients"
+  ],
+  "sha256": "3e65e3d38755712bcdde01eb13b1e4b8bc35592cf45c6847749063014af38a8a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteQuotient.eq_of_forall_proj_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "thm:discrete-quotients-compact"
+  ],
+  "sha256": "20b8fde92a3c7766b5c0bca8b902d11e52f25134601ed3d26d6dbd5a38813f73",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteQuotient.exists_of_compat",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "theorem",
+  "line": 342,
+  "labels": [
+   "thm:discrete-quotients-compact"
+  ],
+  "sha256": "307d443c8b767881c90190752a7f5851f638d6c0b50f800dba9e3a46a7c52746",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteQuotient.isClopen_setOfPred_rel",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:discrete-quotients"
+  ],
+  "sha256": "a56e3b14e8474f61dcd1c0ce74b67565187c69cbcec8ce9573946142a28cc852",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteQuotient.ofIsClopen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "prop:discrete-quotients"
+  ],
+  "sha256": "7b44dc3b95f417c760422a86ce0bd133f3bf473a320b770e2ec411c99ecb0772",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteQuotient.ofLE",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "def",
+  "line": 199,
+  "labels": [
+   "prop:discrete-quotients"
+  ],
+  "sha256": "1c0a5d5904c9b6aefb603c497f7f794007b9871effcbbbd5deddd84050118db4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteQuotient.ofLE_comp_ofLE",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "theorem",
+  "line": 216,
+  "labels": [
+   "prop:discrete-quotients"
+  ],
+  "sha256": "e128b5307ee0f5614dd874566ccb2e2c07036f68adc28261b459f1a3beaf6a26",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteQuotient.ofLE_comp_proj",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "prop:discrete-quotients"
+  ],
+  "sha256": "a29d6f7eca9aca988942d00d2fc044b24114b1f4b54a91d1b93554433576fa5a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteQuotient.proj",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "def",
+  "line": 112,
+  "labels": [
+   "def:discrete-quotient"
+  ],
+  "sha256": "7d8bfa2e8b936ca06cff0b525378d328910d47a7d4205a34f62f33c25abc9507",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteQuotient.proj_bot_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "prop:discrete-quotients"
+  ],
+  "sha256": "7e7ec4d8111353f8538841e376cc3907b26c04006abbdc75a190363f5de49ad4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteQuotient.proj_isLocallyConstant",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "prop:discrete-quotients"
+  ],
+  "sha256": "e17cb95a351c9792746113f29e0068c809d2b188a0224d24235812bae2deaf6e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteQuotient.proj_isQuotientMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "theorem",
+  "line": 120,
+  "labels": [
+   "prop:discrete-quotients"
+  ],
+  "sha256": "2379cac2a32f5ca2cc63c7a3a9429bf762b27ac8499f301f0450e4cec7398419",
   "group": 2,
   "review": "Mathlib"
  },
@@ -19897,6 +20092,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsClopen.pathComponent",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "thm:locally-path-connected-components"
+  ],
+  "sha256": "619acd117d709ba77270b8d87aa003d162c1e1b1c8f93824c17be0677c4d0114",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsClopen.union",
   "source": "mathlib",
   "file": "Mathlib/Topology/Clopen.lean",
@@ -22520,6 +22728,227 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsLocallyConstant",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "def:locally-constant"
+  ],
+  "sha256": "9b2af46ae716ec6bf0ddf48cef926782ae2e0fa8e33d271b8e3ca5c51393700b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.apply_eq_of_isPreconnected",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:locally-constant-connected"
+  ],
+  "sha256": "72202e6dee3d7c4a8fa705e46af5dd896c69211b669e339da037b7c3ae543fac",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "prop:locally-constant-maps"
+  ],
+  "sha256": "fb6f8cbfb32f570f497471a49385b790814497a523508d2b61c5ac009228f783",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.comp_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "prop:locally-constant-maps"
+  ],
+  "sha256": "57c3d58db74c9ab44490010ff97aada2f476092c7a654f07af0a1100a0f7fae2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.const",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:locally-constant-maps"
+  ],
+  "sha256": "0be89bb6506352ed4adef5b2584fbf3bac5fc3a9c93ba278c401b580a24c75a1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "prop:locally-constant-criteria"
+  ],
+  "sha256": "2bb59eb4acdc60a4ef31097985efb3217fbe3f2300de05c58406f930d39cb990",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.desc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:locally-constant-maps"
+  ],
+  "sha256": "1d28324c2de139f72854ca7d1ae93704e1afac59aeb09d39b7b3a356ff3a0fc7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.iff_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:locally-constant-criteria"
+  ],
+  "sha256": "6f2996e25edb5db4eb585c4f41149e06f2320255d40830838c8c4fa413ad65ea",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.iff_exists_open",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "def:locally-constant"
+  ],
+  "sha256": "5f062ed1f0c2147c565d41f66eeaa75be0c6519278dd865fa05f8071215dc7ee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.iff_isOpen_fiber",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:locally-constant-criteria"
+  ],
+  "sha256": "06286b3b58b1c2bbb76a7e31e89aec5514da206be8d2b0b9adcabc73eac31ea7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.iff_is_const",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "prop:locally-constant-connected"
+  ],
+  "sha256": "bc0e5a5f2c30744bbd1491cbebd95305af29d608a6adf445176498095a0c2400",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.isClopen_fiber",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:locally-constant-criteria"
+  ],
+  "sha256": "b0cccc019267b2d54729277e752a117193735374230fb3d6d1974f337cb061e6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.of_constant_on_connected_components",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:locally-constant-connected"
+  ],
+  "sha256": "393f420ed2aeb2f147e4489eac2a759b74d4b896ab505047c5bb7546b8c1ced6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.of_discrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:locally-constant-maps"
+  ],
+  "sha256": "30a7ebce5ffaa9d0c3266d62bacd89a5a09e62bfb7bda83662622e730066248b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.prodMk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 127,
+  "labels": [
+   "prop:locally-constant-maps"
+  ],
+  "sha256": "66bd4a91fef7700a521598b55b5fb4d76c65efd05c89bcfe791e15e8d5778b0c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.range_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "prop:locally-constant-connected"
+  ],
+  "sha256": "fd2372e1809b43f081ec05ee1cd4fcb557d301099191cc9ab600a987ea26012b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLocallyConstant.tfae",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "theorem",
+  "line": 45,
+  "labels": [
+   "prop:locally-constant-criteria"
+  ],
+  "sha256": "4e176674d552b3625187b59ced22752eef6d0e906039ae7fb5c1402fecb4a448",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsLocallyInjective",
   "source": "mathlib",
   "file": "Mathlib/Topology/SeparatedMap.lean",
@@ -22949,6 +23378,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOpen.isConnected_iff_isPathConnected",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:locally-path-connected-components"
+  ],
+  "sha256": "46d8d209f33c6e09bf39e539a0dfaca8feed731ba2691a84c715a22e61c2f321",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsOpen.isGδ",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -23023,6 +23465,19 @@
    "prop:locally-connected-permanence"
   ],
   "sha256": "75ccab3327a4c97b20372287d63a1a459418770cf4411fc18142a71f65dd4869",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.locallyPathConnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:locally-path-connected-permanence"
+  ],
+  "sha256": "32516d070547eb74ecfcc9ebb96a4dd3c1e3c47636d4ede0d05b4beca5d66638",
   "group": 2,
   "review": "Mathlib"
  },
@@ -23441,6 +23896,123 @@
    "prop:adic-open-units"
   ],
   "sha256": "12b67e001a510c5b70afacd549102df8d586081e36179f62caa4029598f5ce25",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPathConnected",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "def",
+  "line": 412,
+  "labels": [
+   "def:path-connected-space"
+  ],
+  "sha256": "ef1e60c1d6780122351dae7e30e30b0cd03b149bc27eca5ffa3bb209c949a7a6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPathConnected.exists_path_through_family",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 538,
+  "labels": [
+   "prop:path-connected-spaces"
+  ],
+  "sha256": "c0d17ad60a1bacfe3047dffb386014e67389f0a602db32f3e638fe83299ecead",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPathConnected.image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 446,
+  "labels": [
+   "prop:path-connected-spaces"
+  ],
+  "sha256": "e6f7dab3cf98e89a333ebbcd5ff19d5727ad3d6b6bbc3c889b43febe07dd410b",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPathConnected.image'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 437,
+  "labels": [
+   "prop:path-connected-spaces"
+  ],
+  "sha256": "8ee3ac0257663e675d2e49da43ef0dd9ecc67cc9e744990ff1b61a5514a7ed8c",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPathConnected.isConnected",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 734,
+  "labels": [
+   "prop:path-connected-spaces"
+  ],
+  "sha256": "b36b2d82d60ddc2d638c3a944aa6c2304f048b8e0bbc1db0e49938bfe60387cc",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPathConnected.pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 706,
+  "labels": [
+   "prop:path-connected-spaces"
+  ],
+  "sha256": "8bfb5c3a1dbbbe2a29b0bd8634dbafc0ee8fb1f5da36c1c4c9089e8664d759a8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPathConnected.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 670,
+  "labels": [
+   "prop:path-connected-spaces"
+  ],
+  "sha256": "050f9d912e1e58400e800c302201e88b338111eba37d03a5fa949fa439177ada",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPathConnected.subset_pathComponent",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 499,
+  "labels": [
+   "prop:path-components"
+  ],
+  "sha256": "ebaf79dbbfb07f409d34df78a2ce3be2fe113834ab428fbe637bfb1904f06005",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPathConnected.union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 523,
+  "labels": [
+   "prop:path-connected-spaces"
+  ],
+  "sha256": "7123c6f3ef164c776fb5174a01f4f30ff9b78a0e2205c94568097ca0dc472513",
   "group": 2,
   "review": "Mathlib"
  },
@@ -24780,6 +25352,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Joined",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:path"
+  ],
+  "sha256": "b46272423349c0d9f61036c8f1bb1bf3840800f2f3d319736b976022ba9aa8df",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Joined.map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 86,
+  "labels": [
+   "prop:paths"
+  ],
+  "sha256": "bc7d94aad73e4a25efa6c028ed8989a9be2659d933241261981898577a7bcc02",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "JoinedIn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "def",
+  "line": 175,
+  "labels": [
+   "def:path"
+  ],
+  "sha256": "d7ead30664e5c2cbe76fe9e842b06a81b94bd7bfc02c482f8c3b2f7c595eb1b7",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "JoinedIn.map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "prop:paths"
+  ],
+  "sha256": "4b7674ecb449074dd2352215d8a8e8e500b40bc7ad25379acd0b5cad241fc8d1",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "JoinedIn.refl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:paths"
+  ],
+  "sha256": "87a5649d73294de84a80ff3f8e9b20a76d9ec4355e9ba95bf15abad0cf8e8cb8",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "JoinedIn.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:paths"
+  ],
+  "sha256": "e9e0b2ceae3bb07068be8431197ff6b2a7a34880a4ce21d531bae14df5f273e6",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "JoinedIn.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "prop:paths"
+  ],
+  "sha256": "b3c751140056b63c23fe89333d3afe95a63420a523eceac7dfe7435b9125f345",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Language",
   "source": "mathlib",
   "file": "Mathlib/Computability/Language.lean",
@@ -25682,6 +26345,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LocallyConstant",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "structure",
+  "line": 217,
+  "labels": [
+   "def:locally-constant"
+  ],
+  "sha256": "3411876c3ad10620c34812fb40ac2f4cd0202d49aef50f2b3b84e351c1151c79",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyConstant.discreteQuotient",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "def",
+  "line": 413,
+  "labels": [
+   "prop:discrete-quotients"
+  ],
+  "sha256": "1eb4bbc3317952c31bc738eeeea6f1807764d1e3d6bb77ef384f81545a92dbee",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyConstant.equivClopens",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyConstant/Basic.lean",
+  "kind": "def",
+  "line": 521,
+  "labels": [
+   "prop:locally-constant-maps"
+  ],
+  "sha256": "9eda3389c87197b3242dc925cb331b807c80d0587a49cb20ae4ebd40e6b8294d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyConstant.lift",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "def",
+  "line": 419,
+  "labels": [
+   "prop:discrete-quotients"
+  ],
+  "sha256": "65fb46450eed04f69b7c8e8526c2a9738207c2a44fa9048b64a8a50f439fa6ac",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyConstant.lift_comp_proj",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/DiscreteQuotient.lean",
+  "kind": "theorem",
+  "line": 423,
+  "labels": [
+   "prop:discrete-quotients"
+  ],
+  "sha256": "0f2067b0cf36da027a648535c53ddeeff061cb5039a5d607efb85b7aef0406a0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LocallyFinite",
   "source": "mathlib",
   "file": "Mathlib/Topology/LocallyFinite.lean",
@@ -25873,6 +26601,45 @@
    "prop:locally-finite-families"
   ],
   "sha256": "8977819deca884b2eeb055c5da57106522eff19983334cb893e935e79cffb6d5",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyPathConnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "class",
+  "line": 64,
+  "labels": [
+   "def:locally-path-connected-space"
+  ],
+  "sha256": "647f8f372474486796d1e10792fc71ecf06538029dd1d9076edd5efedaf1adb3",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyPathConnectedSpace.coinduced",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "lemma",
+  "line": 235,
+  "labels": [
+   "prop:locally-path-connected-permanence"
+  ],
+  "sha256": "1506d1661c35f3d42cd4247395e7fa6a09215f3287891e63c51c8d97117be297",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyPathConnectedSpace.of_bases",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:locally-path-connected-criteria"
+  ],
+  "sha256": "d7930559987081917921cf84dbcdba9acb499f8d82a14f4cca4cf36956fee3cc",
   "group": 2,
   "review": "Mathlib"
  },
@@ -36333,6 +37100,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Path",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Path.lean",
+  "kind": "structure",
+  "line": 60,
+  "labels": [
+   "def:path"
+  ],
+  "sha256": "8487842e4044d39989aaf7fff0ce216887e00f4cba179f2c026ec7aff087bddb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Path.lean",
+  "kind": "def",
+  "line": 348,
+  "labels": [
+   "prop:paths"
+  ],
+  "sha256": "b7a892c3872c3c4325ef98df7b1ccc58c4b41ab54dad4fe20d04312c67ea9d4d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Path.lean",
+  "kind": "def",
+  "line": 156,
+  "labels": [
+   "def:path"
+  ],
+  "sha256": "eb7a138eb2ad672f4b34ebd48cda1d712244a3f802a8f37ac2f55efcf3bbc655",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Path.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Path.lean",
+  "kind": "def",
+  "line": 280,
+  "labels": [
+   "def:path"
+  ],
+  "sha256": "a8f2022d057ae64aeeac2371be3f999bbd4e11016e5b351eebb4955cb8a76ddf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PathConnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "class",
+  "line": 578,
+  "labels": [
+   "def:path-connected-space"
+  ],
+  "sha256": "35e213d2e042640dfec2e635c55427400ce90bbc8877481f436629dc9ea6e9a2",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Pell.dvd_of_ysq_dvd",
   "source": "mathlib",
   "file": "Mathlib/NumberTheory/PellMatiyasevic.lean",
@@ -37037,6 +37869,19 @@
    "thm:products-locally-connected"
   ],
   "sha256": "29be0d24cfe756da8f98169c8d9be73a2530cb9ab4a61ac5ebf8e952b05fd92a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.locallyPathConnectedSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "prop:locally-path-connected-permanence"
+  ],
+  "sha256": "621a3101359d6162bca25c8ad7f0a3299bea5d54934af68c16d31686cdf2a1a6",
   "group": 2,
   "review": "Mathlib"
  },
@@ -39028,6 +39873,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Prod.locallyPathConnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "instance",
+  "line": 315,
+  "labels": [
+   "prop:locally-path-connected-permanence"
+  ],
+  "sha256": "6dacd4aacd58421dd041b26a2d4a02c8545fa684d7781628337211392ea86851",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Prod.noncompactSpace_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Compact.lean",
@@ -39063,6 +39921,19 @@
    "prop:totally-disconnected-spaces"
   ],
   "sha256": "3af04d87e422a6152c94f98640d30014ff6775202f8fe1b0c64bcda1ceb14225",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Profinite.isoAsLimitConeLift",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Category/Profinite/AsLimit.lean",
+  "kind": "def",
+  "line": 83,
+  "labels": [
+   "thm:discrete-quotients-compact"
+  ],
+  "sha256": "b7089f8a3fc71ac9d7f3c9d4aa2836aa6fa9d06e04f8f7e58fc19050ee5c38bf",
   "group": 2,
   "review": "Mathlib"
  },
@@ -39154,6 +40025,19 @@
    "prop:compact-sets"
   ],
   "sha256": "0aa014ad5c9e7840df2553bf90ab0656615635c285cfeb54ced7b3d5680006a4",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Quotient.instPathConnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "instance",
+  "line": 633,
+  "labels": [
+   "prop:path-connected-spaces"
+  ],
+  "sha256": "aac57b4b859d8fc7adbf1945538ebbb84a68eeae16f68f1bbcbb0bd883490500",
   "group": 2,
   "review": "Mathlib"
  },
@@ -41724,6 +42608,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Sigma.locallyPathConnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "instance",
+  "line": 299,
+  "labels": [
+   "prop:locally-path-connected-permanence"
+  ],
+  "sha256": "fac4430f637d41cdb545f8db6018cc24fb24d71c1cb68a142c92fb3639e2b6fb",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Sigma.t2Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -41798,6 +42695,19 @@
    "def:specialisation"
   ],
   "sha256": "d37ddc214a46a174d3dcd0e70b30545764cb2be42133bc443223e1f4ea6ce189",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Specializes.joinedIn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 246,
+  "labels": [
+   "prop:paths"
+  ],
+  "sha256": "c0f8c74e4002cf97dc74ca2ff1c5d6b9688942b49303b85e7df6f4abb6f87626",
   "group": 2,
   "review": "Mathlib"
  },
@@ -42993,6 +43903,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Sum.locallyPathConnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "instance",
+  "line": 276,
+  "labels": [
+   "prop:locally-path-connected-permanence"
+  ],
+  "sha256": "6dd972a870a28291417bda55a40945ca8579962410673e8cb2c7561ab1ce133d",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "T0Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -43746,6 +44669,71 @@
    "def:topological-space"
   ],
   "sha256": "7b42b8d87fae74a5b7d60dd5ce3a65c8e1e3bfca0f67a494ade1b668d81dc998",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Clopens.countable_iff_secondCountable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ClopenBox.lean",
+  "kind": "lemma",
+  "line": 85,
+  "labels": [
+   "prop:countably-many-clopen-sets"
+  ],
+  "sha256": "e2393701816e488533c820ae8a806e80d8133a72ad82ac112f31d3bb81e025aa",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Clopens.countable_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ClopenBox.lean",
+  "kind": "instance",
+  "line": 75,
+  "labels": [
+   "thm:clopen-boxes"
+  ],
+  "sha256": "2274c5fe9bffa6dd44a7eb6b3bdf10cd15e25f9a0d0142dd1edebbf3b4d3c274",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Clopens.exists_finset_eq_sup_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ClopenBox.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:clopen-boxes"
+  ],
+  "sha256": "201086004345188dc19c98eaf286631aae00379a361e69d16b89ddf23b823a5a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Clopens.exists_prod_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ClopenBox.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "thm:clopen-boxes"
+  ],
+  "sha256": "10b6d3522d1dfd377ede7e95c83b8dafb899ee0a95117396f5668ecee85de20f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.Clopens.finite_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ClopenBox.lean",
+  "kind": "instance",
+  "line": 79,
+  "labels": [
+   "thm:clopen-boxes"
+  ],
+  "sha256": "329ed7b75a11d9c0dd1c58189dfcc78779c45278b7e4f2c091f167bd5df866fc",
   "group": 2,
   "review": "Mathlib"
  },
@@ -46120,6 +47108,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsOpenEmbedding.locallyPathConnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "prop:locally-path-connected-permanence"
+  ],
+  "sha256": "8fab09346e97a4cebc3de6f0e3e2a3cd4856acc5acdecbc9ba7759cc8a129b89",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsOpenEmbedding.separableSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -46259,6 +47260,19 @@
    "prop:strict-map-composition"
   ],
   "sha256": "5e7a9ac48040a9243f633f7f15672afc40ba1f15eb0f137dfb65860418c8eead",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsQuotientMap.locallyPathConnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "lemma",
+  "line": 252,
+  "labels": [
+   "prop:locally-path-connected-permanence"
+  ],
+  "sha256": "027a5fc958e6e0d22353d7826ff01ba61f2ffda77ba906d3e6b0b25f1249888a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -50490,6 +51504,19 @@
    "thm:uniform-boundedness"
   ],
   "sha256": "402f292a1ae944ae46cf129bc67429888d807a2041fad9e6ce2298fe0ceccf3e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "biUnion_connectedComponent_pathComponent_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 333,
+  "labels": [
+   "prop:path-components"
+  ],
+  "sha256": "534b05a18cff06cd9e339c34958b73c04bb87152e5f9ea7dbb0f1206b0c76597",
   "group": 2,
   "review": "Mathlib"
  },
@@ -55646,6 +56673,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isOpen_isPathConnected_basis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "prop:locally-path-connected-criteria"
+  ],
+  "sha256": "cec5d33eded437367b45b36be60d51622340dd295f9dbb0cf64ea9b23297c65a",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isOpen_pi_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -55772,6 +56812,45 @@
    "prop:open-closed-sets"
   ],
   "sha256": "ca796a7aa276a92a71d6b8518f3d47419448b62c690184d83b94349800d2be0f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isPathConnected_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 427,
+  "labels": [
+   "def:path-connected-space"
+  ],
+  "sha256": "e37a26ad6801447f5a49c8531baf18af4cdc5e59edcad1104cf1e367b3256965",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isPathConnected_iff_pathConnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 612,
+  "labels": [
+   "def:path-connected-space"
+  ],
+  "sha256": "09420509d3287370d7e88783db4cd00d72cf3c59f2a5910b8f93c4d71bd6515e",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isPathConnected_pathComponent",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 519,
+  "labels": [
+   "prop:path-components"
+  ],
+  "sha256": "1310687f306fc308576ade38efeabdcf7c6893dfed4e99a0be09cb27f8cd0b92",
   "group": 2,
   "review": "Mathlib"
  },
@@ -56560,6 +57639,19 @@
    "prop:locally-finite-families"
   ],
   "sha256": "8fbf86931c22f34ddaad28c462cc89bedb75a3ea0f2e9d16f043dfcd312d4768",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "locallyPathConnectedSpace_iff_isOpen_pathComponentIn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "lemma",
+  "line": 207,
+  "labels": [
+   "prop:locally-path-connected-criteria"
+  ],
+  "sha256": "ae834222825d291e8e0ed495efbc678c4fc17b86c25ff38772357faea7b47a3a",
   "group": 2,
   "review": "Mathlib"
  },
@@ -57654,6 +58746,110 @@
    "thm:turing-preorder"
   ],
   "sha256": "4da3d4d27bd8471c24aba5630094db36ec78f9319e82ea0223e12fb4885a781f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "pathComponent",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "def",
+  "line": 291,
+  "labels": [
+   "def:path-connected-space"
+  ],
+  "sha256": "1072c464b85dd3c6aa45914e445d926e7b0b770f44a4900e618c963365731da0",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "pathComponentIn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "def",
+  "line": 354,
+  "labels": [
+   "def:path-connected-space"
+  ],
+  "sha256": "df033a386e4b3a266d2aa5dce75578b1ba9bf1d1846da4582bda28de6ebd360f",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "pathComponent_congr",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "prop:path-components"
+  ],
+  "sha256": "6c303620e25dfc625099f0333afa45509c4b307f00fa76821e1c272c59968f87",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "pathComponent_eq_connectedComponent",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:locally-path-connected-components"
+  ],
+  "sha256": "eb81bb285b3d6148ab23fba8f2d5e6072ebe3b3e20b6901292180f7413ae6495",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "pathComponent_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 699,
+  "labels": [
+   "prop:path-components"
+  ],
+  "sha256": "526bd3712d264800bc1573519bf82240681b9652fd4e263e52c938151601aeaf",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "pathComponent_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 663,
+  "labels": [
+   "prop:path-components"
+  ],
+  "sha256": "7493196323a8cdb61b50f8b218417fc6a4b02c03b0295ef077f73533954c8013",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "pathComponent_subset_component",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/PathConnected.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "prop:path-components"
+  ],
+  "sha256": "36fad3808120475a8b750e91bd0da26bf75a08618873db6bf5e9486dd84fdd80",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "pathConnectedSpace_iff_connectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/LocallyPathConnected.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:locally-path-connected-components"
+  ],
+  "sha256": "286a70f5f648cd95801f2755db9ce1bb37be868717b5069aab30217649ccee93",
   "group": 2,
   "review": "Mathlib"
  },
