@@ -9750,6 +9750,19 @@
    "copyright": "2017 Johannes Hölzl",
    "authors": "Johannes Hölzl, Jeremy Avigad"
   },
+  "Filter.isCountablyGenerated_iff_exists_antitone_basis": {
+   "file": "Mathlib/Order/Filter/CountablyGenerated.lean",
+   "module": "Mathlib.Order.Filter.CountablyGenerated",
+   "line": 198,
+   "end": 205,
+   "start": 198,
+   "kind": "theorem",
+   "doc": "",
+   "statement": "theorem isCountablyGenerated_iff_exists_antitone_basis {f : Filter α} :\n    IsCountablyGenerated f ↔ ∃ x : ℕ → Set α, f.HasAntitoneBasis x",
+   "code": "theorem isCountablyGenerated_iff_exists_antitone_basis {f : Filter α} :\n    IsCountablyGenerated f ↔ ∃ x : ℕ → Set α, f.HasAntitoneBasis x := by\n  constructor\n  · intro h\n    exact f.exists_antitone_basis\n  · rintro ⟨x, h⟩\n    rw [h.toHasBasis.eq_iInf]\n    exact isCountablyGenerated_seq x",
+   "copyright": "2019 Gabriel Ebner",
+   "authors": "Gabriel Ebner, Yury Kudryashov, Patrick Massot"
+  },
   "Filter.le_def": {
    "file": "Mathlib/Order/Filter/Defs.lean",
    "module": "Mathlib.Order.Filter.Defs",

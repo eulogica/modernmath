@@ -10072,6 +10072,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Filter.isCountablyGenerated_iff_exists_antitone_basis",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Filter/CountablyGenerated.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:first-countable"
+  ],
+  "sha256": "b924cab0218a079ed79e4f67cff992c23a4a4ca8deb8d14b38002bc4b8b5fb89",
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Filter.le_def",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Defs.lean",

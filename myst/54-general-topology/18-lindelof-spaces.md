@@ -4,23 +4,27 @@
 A set in a topological space is Lindelöf if every cover of it by open sets has a
 countable subcover, and a space is Lindelöf, or hereditarily Lindelöf, if the space, or
 every subset of it, is Lindelöf ({prf:ref}`def-lindelof`). Lindelöf sets can be
-described by closed sets and by filters with the countable intersection property
+described by closed sets and by filters closed under countable intersections
 ({prf:ref}`thm-lindelof-criteria`); they are closed under countable unions, closed
 subsets and continuous images ({prf:ref}`prop-lindelof-sets`
 and {prf:ref}`prop-lindelof-spaces`). Lindelöf's theorem says that second countable spaces
-are hereditarily Lindelöf ({prf:ref}`thm-second-countable-lindelof`), and the
-hereditarily Lindelöf spaces are those in which every family of open sets has a
-countable subfamily with the same union ({prf:ref}`prop-hereditarily-lindelof`).
+are hereditarily Lindelöf ({prf:ref}`thm-second-countable-lindelof`), and in a
+hereditarily Lindelöf space every family of open sets has a countable subfamily with
+the same union ({prf:ref}`prop-hereditarily-lindelof`).
 The treatment follows Chapter 1 of {cite}`Kelley1975`.
 
-No separation axiom is assumed, as in (Chapter 1, p. 50 of {cite}`Kelley1975`) and in
+No separation axiom is assumed, as in Chapter 1, p. 50 of {cite}`Kelley1975` and in
 Mathlib; Engelking defines Lindelöf spaces among the regular spaces
 (Section 3.8 of {cite}`Engelking1989`), so his results on them are not used here. A cover of
 a set $A\subseteq X$ is a family of sets whose union contains $A$, and a subcover is a
 subfamily that is still a cover; covers by open subsets of $X$ are called open covers of
-$A$. A filter $\mathcal{F}$ has the *countable intersection property* if the
+$A$. A filter $\mathcal{F}$ is *closed under countable intersections* if the
 intersection of every countable family of sets of $\mathcal{F}$ belongs to
-$\mathcal{F}$. Countable sets are those of {prf:ref}`def-cardinality`.
+$\mathcal{F}$, as for Mathlib's `CountableInterFilter`. For a proper filter this is
+stronger than Engelking's countable intersection property, by which every countable
+family of sets of $\mathcal{F}$ has nonempty intersection
+(Section 3.8 of {cite}`Engelking1989`). Countable sets are those of
+{prf:ref}`def-cardinality`.
 
 The statements are formalised in Mathlib, in the file
 `Topology/Compactness/Lindelof.lean`, by Josha Dekker, and, for second countable
@@ -48,8 +52,9 @@ Let $X$ be a topological space and $A\subseteq X$. The following are equivalent:
 - (b) for every family $(F_i)_{i\in I}$ of closed subsets of $X$ with
    $A\cap\bigcap_{i\in I}F_i=\emptyset$ there is a countable set $J\subseteq I$ with
    $A\cap\bigcap_{i\in J}F_i=\emptyset$;
-- (c) every proper filter on $X$ that contains $A$ and has the countable
-   intersection property has a cluster point in $A$.
+- (c) every proper filter $\mathcal{F}$ on $X$ that contains $A$ and is closed under
+   countable intersections (the intersection of every countable family of sets of
+   $\mathcal{F}$ belongs to $\mathcal{F}$) has a cluster point in $A$.
 
 In particular, $X$ is a Lindelöf space if and only if every family of closed subsets of
 $X$ with empty intersection has a countable subfamily with empty intersection.
@@ -60,20 +65,20 @@ $X$ with empty intersection has a countable subfamily with empty intersection.
 $U_i=X\setminus F_i$ is open ({prf:ref}`prop-open-closed-sets`), and
 $A\cap\bigcap_{i\in J}F_i=\emptyset$ if and only if $A\subseteq\bigcup_{i\in J}U_i$.
 
-(a) implies (c). Let $\mathcal{F}$ be a proper filter that contains $A$, has the
-countable intersection property and has no cluster point in $A$. By
+(a) implies (c). Let $\mathcal{F}$ be a proper filter that contains $A$, is closed
+under countable intersections and has no cluster point in $A$. By
 {prf:ref}`prop-cluster-points`, every $x\in A$ has an open neighbourhood $U_x$
 that is disjoint from some $M_x\in\mathcal{F}$. The sets $U_x$ cover $A$, so countably
 many of them, $U_{x_0},U_{x_1},\dots$, cover $A$. The set
-$M=A\cap\bigcap_nM_{x_n}$ belongs to $\mathcal{F}$, by the countable intersection
-property, and it is empty, since a point of $M$ lies in $A$, hence in some $U_{x_n}$,
-which is disjoint from $M_{x_n}$. This contradicts the properness of $\mathcal{F}$.
+$M=A\cap\bigcap_nM_{x_n}$ belongs to $\mathcal{F}$, which is closed under
+countable intersections, and it is empty, since a point of $M$ lies in $A$, hence in some
+$U_{x_n}$, which is disjoint from $M_{x_n}$. This contradicts the properness of $\mathcal{F}$.
 
 (c) implies (a). Let $(U_i)_{i\in I}$ be an open cover of $A$ without countable
 subcover. Let $\mathcal{F}$ be the set of the subsets of $X$ that contain
 $A\setminus\bigcup_{i\in J}U_i$ for some countable $J\subseteq I$. It is a filter that
 contains $A$ (take $J=\emptyset$), it is proper because no countable subfamily covers
-$A$, and it has the countable intersection property, because a countable union of
+$A$, and it is closed under countable intersections, because a countable union of
 countable sets is countable ({prf:ref}`prop-countable-sets`) and
 $\bigcap_n(A\setminus\bigcup_{i\in J_n}U_i)=A\setminus\bigcup_{i\in\bigcup_nJ_n}U_i$. Let
 $x\in A$ be a cluster point of $\mathcal{F}$, and $i$ an index with $x\in U_i$. Then
