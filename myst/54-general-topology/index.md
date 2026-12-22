@@ -18,7 +18,8 @@ Stone–Čech compactifications, spaces of ultrafilters, connected spaces and
 connected components, totally disconnected and locally connected spaces, path-connected
 spaces, locally constant maps, zero-dimensional
 and extremally disconnected spaces, metric spaces, bounded sets, proper, complete and
-compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, Baire
+compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, completions,
+thickenings, covering numbers, Hölder maps, Baire
 category and Baire spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -82,7 +83,11 @@ paracompact; [bounded sets and proper spaces](#sec-bounded-sets-proper-spaces);
 [totally bounded sets and compact metric spaces](#sec-compact-metric-spaces), with Lebesgue
 numbers; [Lipschitz and bi-Lipschitz maps](#sec-lipschitz-maps), with the extension of
 Lipschitz functions; [isometries, dilations and similarities](#sec-isometries);
-[ultrametric spaces](#sec-ultrametric-spaces); [Baire category](#sec-baire-category): $G_\delta$ sets,
+[ultrametric spaces](#sec-ultrametric-spaces);
+[completions of metric spaces](#sec-metric-completion);
+[thickenings of sets](#sec-thickenings);
+[covering and packing numbers](#sec-covering-numbers);
+[Hölder maps and snowflakes](#sec-holder-maps); [Baire category](#sec-baire-category): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; [spaces of sequences and trees](#sec-sequence-spaces): the
 metric of first differences on products of discrete spaces, retractions onto
@@ -141,8 +146,9 @@ Section 27 of {cite}`Willard1970`,
 [](#sec-zero-dimensional-spaces) follows Section 6.2 of {cite}`Engelking1989`, and
 [](#sec-extremally-disconnected-spaces) follows {cite}`Gleason1958`.
 [](#sec-metric-spaces), [](#sec-bounded-sets-proper-spaces),
-[](#sec-complete-metric-spaces) and [](#sec-compact-metric-spaces) follow Chapter 4 of
-{cite}`Engelking1989`.
+[](#sec-complete-metric-spaces), [](#sec-compact-metric-spaces)
+and [](#sec-metric-completion) follow Chapter 4 of {cite}`Engelking1989`, and
+[](#sec-covering-numbers) follows §1 of {cite}`KolmogorovTikhomirov1959`.
 [](#sec-baire-category), [](#sec-sequence-spaces), [](#sec-polish-spaces)
 and [](#sec-perfect-sets) set up the spaces and the
 notions of size of descriptive set theory, in the
