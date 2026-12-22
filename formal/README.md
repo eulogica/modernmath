@@ -91,9 +91,9 @@ The rules are those of the encyclopaedia (AGENTS.md, "Rules for content"):
    `sources.yaml`; the comment at the top of `locate.py` says how to get it) and
    `python3 tools/check.py`. Commit `links/` and `data/`.
 4. A push that changes `links/` runs the workflow *Read Mathlib with Lean*
-   (`.github/workflows/formal.yml`). Download its artifact and commit
-   `data/mathlib-lean.json`. For links to Tau Ceti, write `data/tauceti-lean.json` by hand
-   ("Mathlib first, then Tau Ceti").
+   (`.github/workflows/formal.yml`), which reads the linked Tau Ceti declarations as well.
+   Download its artifact `mathlib-lean` and commit `data/mathlib-lean.json`; for links to
+   Tau Ceti, download `tauceti-lean` and commit `data/tauceti-lean.json`.
 
 ## The ledger
 
@@ -239,8 +239,11 @@ a checkout of Tau Ceti at the commit pinned in `sources.yaml`:
 
 Both sites then show its code, folded under the statement, with Tau Ceti's notice.
 What Lean says about the linked declarations (signature, axioms, dependencies:
-`data/tauceti-lean.json`) is read as for Mathlib, by `lean/Extract.lean`, but by hand, since
-Tau Ceti publishes no compiled files and its root module imports nothing. In the Lake
+`data/tauceti-lean.json`) is read as for Mathlib, by `lean/Extract.lean`, in a job of its own
+of the same workflow (`extract-tauceti` in `.github/workflows/formal.yml`). Tau Ceti
+publishes no compiled files and its root module imports nothing, so the job compiles and
+imports the modules that `data/tauceti.json` gives for the linked declarations: run
+`tools/locate.py` first, or it stops. To do the same on your own machine, in the Lake
 project `lean/`, which requires Tau Ceti and Mathlib at the pinned commits:
 
     python3 formal/tools/lean_data.py input tauceti   # lean/decls.txt, lean/ExtractTauCeti.lean
@@ -249,7 +252,7 @@ project `lean/`, which requires Tau Ceti and Mathlib at the pinned commits:
     lake env lean ExtractTauCeti.lean                 # lean/out.json
     cd ../.. && python3 formal/tools/lean_data.py output tauceti
 
-Run them again whenever the links to Tau Ceti or its pin change: the roadmap exporter
+Commit the new file whenever the links to Tau Ceti or its pin change: the roadmap exporter
 accepts a declaration of Tau Ceti, like one of Mathlib, as a supplier only when its axioms
 are recorded and are among `propext`, `Classical.choice` and `Quot.sound`.
 The Lean library imports Tau Ceti at that commit, with Mathlib at the commit of Tau

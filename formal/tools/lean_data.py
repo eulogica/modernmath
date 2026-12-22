@@ -1,5 +1,5 @@
-"""The two ends of the Lean extraction (formal/lean/Extract.lean), for Mathlib (run by
-.github/workflows/formal.yml) or for Tau Ceti (run by hand, formal/README.md):
+"""The two ends of the Lean extraction (formal/lean/Extract.lean), for Mathlib or for Tau
+Ceti, each run by a job of .github/workflows/formal.yml:
 
     python3 formal/tools/lean_data.py input [SOURCE]   # write formal/lean/decls.txt
     python3 formal/tools/lean_data.py output [SOURCE]  # formal/lean/out.json -> formal/data/SOURCE-lean.json
