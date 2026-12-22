@@ -7102,6 +7102,15 @@ J0JJ thm:gromov-hausdorff-space
 J0JK prop:hyperspace-gromov-hausdorff
 J0JL thm:gromov-precompactness
 J0JM ex:gromov-hausdorff
+L001 sec:koenig-infinity-lemma
+L002 def:locally-finite-graph
+L003 thm:koenig-ordered-sets
+L004 thm:koenig-infinity-lemma
+L005 ex:koenig-hypotheses
+L006 cor:koenig-inverse-sequences
+L007 cor:koenig-finite-sets
+L008 prop:koenig-trees
+L009 prop:countable-graph-colouring
 J0JN sec:derived-sets
 J0JO def:derived-set
 J0JP prop:derived-sets

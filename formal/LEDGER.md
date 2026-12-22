@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 5565 | 92 | 0 | 5657 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 5616 | 92 | 0 | 5708 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -446,6 +446,7 @@ group.
 | `Cardinal.mk_union_of_disjoint` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Basic.lean`, line 801 | `prop:cardinality-set-operations` | Mathlib |  |
 | `Cardinal.mul_def` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Defs.lean`, line 276 | `def:cardinal-operations` | Mathlib |  |
 | `Cardinal.mul_eq_left_iff` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Arithmetic.lean`, line 178 | `prop:cardinal-cancellation` | Mathlib |  |
+| `Cardinal.mul_eq_max` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Arithmetic.lean`, line 71 | `thm:cardinal-absorption` | Mathlib |  |
 | `Cardinal.mul_eq_max_of_aleph0_le_left` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Arithmetic.lean`, line 122 | `thm:cardinal-absorption` | Mathlib |  |
 | `Cardinal.mul_eq_max_of_aleph0_le_right` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Arithmetic.lean`, line 135 | `thm:cardinal-absorption` | Mathlib |  |
 | `Cardinal.mul_eq_self` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Arithmetic.lean`, line 42 | `thm:infinite-cardinal-square` | Mathlib |  |
@@ -548,6 +549,7 @@ group.
 | `CauchySeq` | Mathlib | def | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 185 | `def:cauchy-sequence` | Mathlib |  |
 | `CauchySeq.isBounded_range` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 251 | `prop:cauchy-sequences` | Mathlib |  |
 | `CauchySeq.totallyBounded_range` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 771 | `prop:quasi-complete`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
+| `Classical.allZFSetDefinable` | Mathlib | def | `Mathlib/SetTheory/ZFC/Basic.lean`, line 154 | `rem:zfset-mathlib` | Mathlib |  |
 | `ClusterPt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 279 | `def:cluster-point` | Mathlib |  |
 | `ClusterPt.exists_seq_tendsto` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 751 | `thm:cluster-point-subsequence` | Mathlib |  |
 | `ClusterPt.mono` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 113 | `prop:cluster-points` | Mathlib |  |
@@ -799,6 +801,7 @@ group.
 | `Convex.toWeakSpace_closure` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WeakSpace.lean`, line 40 | `thm:locally-convex-mazur`, `thm:mazur` | Mathlib |  |
 | `Countable.LindelofSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/Lindelof.lean`, line 669 | `prop:lindelof-spaces` | Mathlib |  |
 | `CountablyCompactSpace` | Mathlib | class | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 64 | `def:countably-compact` | Mathlib |  |
+| `CovBy` | Mathlib | def | `Mathlib/Order/Defs/PartialOrder.lean`, line 160 | `thm:koenig-ordered-sets` | Mathlib |  |
 | `DFA` | Mathlib | structure | `Mathlib/Computability/DFA.lean`, line 59 | `def:finite-automaton` | Mathlib |  |
 | `DFA.accepts` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 124 | `def:finite-automaton` | Mathlib |  |
 | `DFA.acceptsFrom` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 118 | `def:finite-automaton` | Mathlib |  |
@@ -808,8 +811,11 @@ group.
 | `DFA.evalFrom_of_append` | Mathlib | theorem | `Mathlib/Computability/DFA.lean`, line 111 | `prop:automaton-runs` | Mathlib |  |
 | `DFA.evalFrom_of_pow` | Mathlib | theorem | `Mathlib/Computability/DFA.lean`, line 150 | `prop:automaton-runs` | Mathlib |  |
 | `DFA.evalFrom_split` | Mathlib | theorem | `Mathlib/Computability/DFA.lean`, line 128 | `prop:automaton-runs` | Mathlib |  |
+| `DFA.inter` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 319 | `prop:regular-language-closure` | Mathlib |  |
 | `DFA.pumping_lemma` | Mathlib | theorem | `Mathlib/Computability/DFA.lean`, line 165 | `lem:pumping` | Mathlib |  |
+| `DFA.toNFA` | Mathlib | def | `Mathlib/Computability/NFA.lean`, line 330 | `thm:subset-construction` | Mathlib |  |
 | `DFA.toNFA_correct` | Mathlib | theorem | `Mathlib/Computability/NFA.lean`, line 347 | `thm:subset-construction` | Mathlib |  |
+| `DFA.union` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 289 | `prop:regular-language-closure` | Mathlib |  |
 | `DeltaGeneratedSpace` | Mathlib | abbrev | `Mathlib/Topology/Compactness/DeltaGeneratedSpace.lean`, line 44 | `def:delta-generated-space` | Mathlib |  |
 | `Dense` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 149 | `def:dense` | Mathlib |  |
 | `Dense.continuous_extend` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 263 | `thm:extension-by-continuity` | Mathlib |  |
@@ -1073,12 +1079,16 @@ group.
 | `FirstOrder.Field.ACF_zero_realize_iff_infinite_ACF_prime_realize` | Mathlib | theorem | `Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean`, line 224 | `thm:lefschetz-principle` | Mathlib |  |
 | `FirstOrder.Field.FieldAxiom` | Mathlib | inductive | `Mathlib/ModelTheory/Algebra/Field/Basic.lean`, line 41 | `def:theory-acf` | Mathlib |  |
 | `FirstOrder.Field.FieldAxiom.realize_toSentence_iff_toProp` | Mathlib | theorem | `Mathlib/ModelTheory/Algebra/Field/Basic.lean`, line 83 | `prop:models-of-acf` | Mathlib |  |
+| `FirstOrder.Field.FieldAxiom.toProp` | Mathlib | def | `Mathlib/ModelTheory/Algebra/Field/Basic.lean`, line 67 | `prop:models-of-acf` | Mathlib |  |
+| `FirstOrder.Field.FieldAxiom.toSentence` | Mathlib | def | `Mathlib/ModelTheory/Algebra/Field/Basic.lean`, line 54 | `def:theory-acf` | Mathlib |  |
 | `FirstOrder.Field.charP_iff_model_fieldOfChar` | Mathlib | theorem | `Mathlib/ModelTheory/Algebra/Field/CharP.lean`, line 67 | `prop:models-of-acf` | Mathlib |  |
 | `FirstOrder.Field.charP_of_model_fieldOfChar` | Mathlib | theorem | `Mathlib/ModelTheory/Algebra/Field/CharP.lean`, line 90 | `prop:models-of-acf` | Mathlib |  |
+| `FirstOrder.Field.compatibleRingOfModelField` | Mathlib | abbrev | `Mathlib/ModelTheory/Algebra/Field/Basic.lean`, line 139 | `prop:models-of-acf` | Mathlib |  |
 | `FirstOrder.Field.eqZero` | Mathlib | def | `Mathlib/ModelTheory/Algebra/Field/CharP.lean`, line 37 | `def:theory-acf` | Mathlib |  |
 | `FirstOrder.Field.fieldOfModelACF` | Mathlib | def | `Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean`, line 110 | `prop:models-of-acf` | Mathlib |  |
 | `FirstOrder.Field.fieldOfModelField` | Mathlib | abbrev | `Mathlib/ModelTheory/Algebra/Field/Basic.lean`, line 104 | `prop:models-of-acf` | Mathlib |  |
 | `FirstOrder.Field.finite_ACF_prime_not_realize_of_ACF_zero_realize` | Mathlib | theorem | `Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean`, line 181 | `thm:lefschetz-principle` | Mathlib |  |
+| `FirstOrder.Field.genericMonicPoly` | Mathlib | def | `Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean`, line 61 | `def:theory-acf` | Mathlib |  |
 | `FirstOrder.Field.genericMonicPolyHasRoot` | Mathlib | def | `Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean`, line 71 | `def:theory-acf` | Mathlib |  |
 | `FirstOrder.Field.isAlgClosed_of_model_ACF` | Mathlib | theorem | `Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean`, line 116 | `prop:models-of-acf` | Mathlib |  |
 | `FirstOrder.Field.modelField_of_modelACF` | Mathlib | theorem | `Mathlib/ModelTheory/Algebra/Field/IsAlgClosed.lean`, line 102 | `prop:models-of-acf` | Mathlib |  |
@@ -1099,6 +1109,7 @@ group.
 | `FirstOrder.Language.BoundedFormula.Realize` | Mathlib | def | `Mathlib/ModelTheory/Semantics.lean`, line 247 | `def:satisfaction` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.all_iff_not_ex_not` | Mathlib | theorem | `Mathlib/ModelTheory/Equivalence.lean`, line 226 | `prop:equivalence-modulo-theory` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.card_le` | Mathlib | theorem | `Mathlib/ModelTheory/Encoding.lean`, line 291 | `thm:number-of-formulas` | Mathlib |  |
+| `FirstOrder.Language.BoundedFormula.castLE` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 412 | `def:first-order-formula` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.constantsVarsEquiv` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 603 | `prop:satisfaction-expansion` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.ex` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 383 | `def:first-order-formula` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.ex_iff_not_all_not` | Mathlib | theorem | `Mathlib/ModelTheory/Equivalence.lean`, line 229 | `prop:equivalence-modulo-theory` | Mathlib |  |
@@ -1111,8 +1122,10 @@ group.
 | `FirstOrder.Language.BoundedFormula.imp_iff_not_sup` | Mathlib | theorem | `Mathlib/ModelTheory/Equivalence.lean`, line 217 | `prop:equivalence-modulo-theory` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.inf_iff_not_sup_not` | Mathlib | theorem | `Mathlib/ModelTheory/Equivalence.lean`, line 223 | `prop:equivalence-modulo-theory` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.inf_not_iff_bot` | Mathlib | lemma | `Mathlib/ModelTheory/Equivalence.lean`, line 236 | `prop:equivalence-modulo-theory` | Mathlib |  |
+| `FirstOrder.Language.BoundedFormula.liftAt` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 488 | `def:first-order-formula` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.listEncode` | Mathlib | def | `Mathlib/ModelTheory/Encoding.lean`, line 162 | `lem:unique-readability` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.listEncode_sigma_injective` | Mathlib | theorem | `Mathlib/ModelTheory/Encoding.lean`, line 287 | `lem:unique-readability` | Mathlib |  |
+| `FirstOrder.Language.BoundedFormula.mapTermRel` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 477 | `def:first-order-formula` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.not` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 378 | `def:first-order-formula` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.realize_alls` | Mathlib | theorem | `Mathlib/ModelTheory/Semantics.lean`, line 799 | `prop:satisfaction-basic` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.realize_constantsVarsEquiv` | Mathlib | theorem | `Mathlib/ModelTheory/Semantics.lean`, line 474 | `prop:satisfaction-expansion` | Mathlib |  |
@@ -1129,6 +1142,7 @@ group.
 | `FirstOrder.Language.BoundedFormula.realize_sup` | Mathlib | theorem | `Mathlib/ModelTheory/Semantics.lean`, line 321 | `prop:satisfaction-basic` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.realize_toPrenex` | Mathlib | theorem | `Mathlib/ModelTheory/Complexity.lean`, line 261 | `thm:prenex-normal-form` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.realize_top` | Mathlib | theorem | `Mathlib/ModelTheory/Semantics.lean`, line 271 | `prop:satisfaction-basic` | Mathlib |  |
+| `FirstOrder.Language.BoundedFormula.relabel` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 548 | `def:first-order-formula` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.subst` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 598 | `def:first-order-formula` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.sup_iff_not_inf_not` | Mathlib | theorem | `Mathlib/ModelTheory/Equivalence.lean`, line 220 | `prop:equivalence-modulo-theory` | Mathlib |  |
 | `FirstOrder.Language.BoundedFormula.sup_not_iff_top` | Mathlib | lemma | `Mathlib/ModelTheory/Equivalence.lean`, line 240 | `prop:equivalence-modulo-theory` | Mathlib |  |
@@ -1225,6 +1239,7 @@ group.
 | `FirstOrder.Language.Formula.realize_equivSentence_symm` | Mathlib | theorem | `Mathlib/ModelTheory/Semantics.lean`, line 687 | `prop:satisfaction-expansion` | Mathlib |  |
 | `FirstOrder.Language.Formula.realize_iAlls` | Mathlib | theorem | `Mathlib/ModelTheory/Semantics.lean`, line 822 | `prop:satisfaction-basic` | Mathlib |  |
 | `FirstOrder.Language.Formula.realize_iExs` | Mathlib | theorem | `Mathlib/ModelTheory/Semantics.lean`, line 846 | `prop:satisfaction-basic` | Mathlib |  |
+| `FirstOrder.Language.Formula.relabel` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 751 | `def:first-order-formula` | Mathlib |  |
 | `FirstOrder.Language.Functions.term` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 179 | `def:first-order-term` | Mathlib |  |
 | `FirstOrder.Language.Hereditary` | Mathlib | def | `Mathlib/ModelTheory/Fraisse.lean`, line 98 | `def:amalgamation-class` | Mathlib |  |
 | `FirstOrder.Language.Hereditary.is_equiv_invariant_of_fg` | Mathlib | theorem | `Mathlib/ModelTheory/Fraisse.lean`, line 144 | `def:amalgamation-class`, `thm:countable-age` | Mathlib |  |
@@ -1254,10 +1269,13 @@ group.
 | `FirstOrder.Language.IsUltrahomogeneous.amalgamation_age` | Mathlib | theorem | `Mathlib/ModelTheory/Fraisse.lean`, line 329 | `thm:fraisse-necessity` | Mathlib |  |
 | `FirstOrder.Language.IsUltrahomogeneous.extend_embedding` | Mathlib | theorem | `Mathlib/ModelTheory/Fraisse.lean`, line 286 | `prop:ultrahomogeneous-extension` | Mathlib |  |
 | `FirstOrder.Language.JointEmbedding` | Mathlib | def | `Mathlib/ModelTheory/Fraisse.lean`, line 103 | `def:amalgamation-class` | Mathlib |  |
+| `FirstOrder.Language.LEquiv` | Mathlib | structure | `Mathlib/ModelTheory/LanguageMap.lean`, line 279 | `def:language-expansion` | Mathlib |  |
 | `FirstOrder.Language.LHom` | Mathlib | structure | `Mathlib/ModelTheory/LanguageMap.lean`, line 49 | `def:language-expansion` | Mathlib |  |
 | `FirstOrder.Language.LHom.Injective` | Mathlib | structure | `Mathlib/ModelTheory/LanguageMap.lean`, line 179 | `def:language-expansion` | Mathlib |  |
 | `FirstOrder.Language.LHom.Injective.isExpansionOn_default` | Mathlib | theorem | `Mathlib/ModelTheory/LanguageMap.lean`, line 262 | `prop:language-expansion-basic` | Mathlib |  |
 | `FirstOrder.Language.LHom.IsExpansionOn` | Mathlib | class | `Mathlib/ModelTheory/LanguageMap.lean`, line 199 | `def:language-expansion` | Mathlib |  |
+| `FirstOrder.Language.LHom.addConstants` | Mathlib | def | `Mathlib/ModelTheory/LanguageMap.lean`, line 409 | `def:language-expansion` | Mathlib |  |
+| `FirstOrder.Language.LHom.comp` | Mathlib | def | `Mathlib/ModelTheory/LanguageMap.lean`, line 112 | `def:language-expansion` | Mathlib |  |
 | `FirstOrder.Language.LHom.defaultExpansion` | Mathlib | def | `Mathlib/ModelTheory/LanguageMap.lean`, line 186 | `prop:language-expansion-basic` | Mathlib |  |
 | `FirstOrder.Language.LHom.onFormula` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 673 | `prop:satisfaction-expansion` | Mathlib |  |
 | `FirstOrder.Language.LHom.onTerm` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 274 | `prop:satisfaction-expansion` | Mathlib |  |
@@ -1383,6 +1401,7 @@ group.
 | `FirstOrder.Language.Term.realize_mem` | Mathlib | theorem | `Mathlib/ModelTheory/Substructures.lean`, line 137 | `prop:term-values` | Mathlib |  |
 | `FirstOrder.Language.Term.realize_restrictVar'` | Mathlib | theorem | `Mathlib/ModelTheory/Semantics.lean`, line 148 | `prop:term-values` | Mathlib |  |
 | `FirstOrder.Language.Term.realize_subst` | Mathlib | theorem | `Mathlib/ModelTheory/Semantics.lean`, line 122 | `prop:term-values` | Mathlib |  |
+| `FirstOrder.Language.Term.relabel` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 117 | `def:first-order-formula` | Mathlib |  |
 | `FirstOrder.Language.Term.subst` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 247 | `def:first-order-formula` | Mathlib |  |
 | `FirstOrder.Language.Term.varFinset` | Mathlib | def | `Mathlib/ModelTheory/Syntax.lean`, line 104 | `def:first-order-term` | Mathlib |  |
 | `FirstOrder.Language.Theory` | Mathlib | abbrev | `Mathlib/ModelTheory/Syntax.lean`, line 328 | `def:first-order-theory` | Mathlib |  |
@@ -1575,12 +1594,18 @@ group.
 | `FirstOrder.Language.withConstants` | Mathlib | def | `Mathlib/ModelTheory/LanguageMap.lean`, line 381 | `def:language-expansion` | Mathlib |  |
 | `FirstOrder.Language.withConstantsStructure` | Mathlib | instance | `Mathlib/ModelTheory/LanguageMap.lean`, line 454 | `def:language-expansion` | Mathlib |  |
 | `FirstOrder.Ring.CompatibleRing` | Mathlib | class | `Mathlib/ModelTheory/Algebra/Ring/Basic.lean`, line 156 | `def:language-of-rings` | Mathlib |  |
+| `FirstOrder.Ring.addFunc` | Mathlib | abbrev | `Mathlib/ModelTheory/Algebra/Ring/Basic.lean`, line 79 | `def:language-of-rings` | Mathlib |  |
 | `FirstOrder.Ring.card_ring` | Mathlib | theorem | `Mathlib/ModelTheory/Algebra/Ring/Basic.lean`, line 141 | `def:language-of-rings` | Mathlib |  |
 | `FirstOrder.Ring.compatibleRingOfRing` | Mathlib | def | `Mathlib/ModelTheory/Algebra/Ring/Basic.lean`, line 223 | `def:language-of-rings` | Mathlib |  |
+| `FirstOrder.Ring.compatibleRingOfRingStructure` | Mathlib | abbrev | `Mathlib/ModelTheory/Algebra/Ring/Basic.lean`, line 304 | `prop:models-of-acf` | Mathlib |  |
 | `FirstOrder.Ring.languageEquivEquivRingEquiv` | Mathlib | def | `Mathlib/ModelTheory/Algebra/Ring/Basic.lean`, line 239 | `prop:ring-terms` | Mathlib |  |
+| `FirstOrder.Ring.mulFunc` | Mathlib | abbrev | `Mathlib/ModelTheory/Algebra/Ring/Basic.lean`, line 83 | `def:language-of-rings` | Mathlib |  |
 | `FirstOrder.Ring.mvPolynomial_zeroLocus_definable` | Mathlib | theorem | `Mathlib/ModelTheory/Algebra/Ring/Definability.lean`, line 30 | `prop:polynomial-zero-sets-definable` | Mathlib |  |
+| `FirstOrder.Ring.negFunc` | Mathlib | abbrev | `Mathlib/ModelTheory/Algebra/Ring/Basic.lean`, line 87 | `def:language-of-rings` | Mathlib |  |
+| `FirstOrder.Ring.oneFunc` | Mathlib | abbrev | `Mathlib/ModelTheory/Algebra/Ring/Basic.lean`, line 95 | `def:language-of-rings` | Mathlib |  |
 | `FirstOrder.Ring.realize_termOfFreeCommRing` | Mathlib | theorem | `Mathlib/ModelTheory/Algebra/Ring/FreeCommRing.lean`, line 62 | `prop:ring-terms` | Mathlib |  |
 | `FirstOrder.Ring.termOfFreeCommRing` | Mathlib | def | `Mathlib/ModelTheory/Algebra/Ring/FreeCommRing.lean`, line 55 | `prop:ring-terms` | Mathlib |  |
+| `FirstOrder.Ring.zeroFunc` | Mathlib | abbrev | `Mathlib/ModelTheory/Algebra/Ring/Basic.lean`, line 91 | `def:language-of-rings` | Mathlib |  |
 | `FirstOrder.genericPolyMapSurjOnOfInjOn` | Mathlib | def | `Mathlib/FieldTheory/AxGrothendieck.lean`, line 94 | `lem:ax-grothendieck-sentences` | Mathlib |  |
 | `FirstOrder.presburgerFunc` | Mathlib | inductive | `Mathlib/ModelTheory/Arithmetic/Presburger/Basic.lean`, line 36 | `def:presburger-arithmetic` | Mathlib |  |
 | `FirstOrder.realize_genericPolyMapSurjOnOfInjOn` | Mathlib | theorem | `Mathlib/FieldTheory/AxGrothendieck.lean`, line 141 | `lem:ax-grothendieck-sentences` | Mathlib |  |
@@ -2179,6 +2204,7 @@ group.
 | `IsProperSemilinearSet` | Mathlib | def | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 286 | `prop:proper-decomposition` | Mathlib |  |
 | `IsProperSemilinearSet.isSemilinearSet` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 295 | `prop:proper-decomposition` | Mathlib |  |
 | `IsQuotientCoveringMap.isCoveringMap` | Mathlib | lemma | `Mathlib/Topology/Covering/Quotient.lean`, line 226 | `prop:discrete-subgroup-covering`, `thm:properly-discontinuous-covering` | Mathlib |  |
+| `IsRegularCardinalOrder` | Mathlib | class | `Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean`, line 49 | `prop:club-enumeration` | Mathlib |  |
 | `IsRightUniformGroup` | Mathlib | class | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 81 | `def:group-uniformities` | Mathlib |  |
 | `IsRightUniformGroup.completeSpace_of_weaklyLocallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`, line 114 | `prop:locally-compact-complete` | Mathlib |  |
 | `IsSemilinearSet` | Mathlib | def | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 109 | `def:semilinear-set` | Mathlib |  |
@@ -2226,6 +2252,7 @@ group.
 | `IsStationary.isCofinal` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 311 | `prop:stationary-basics` | Mathlib |  |
 | `IsStationary.mono` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 297 | `prop:stationary-basics` | Mathlib |  |
 | `IsStationary.of_not_isCofinal_compl` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 324 | `prop:stationary-basics` | Mathlib |  |
+| `IsStronglyAtomic` | Mathlib | class | `Mathlib/Order/Atoms.lean`, line 321 | `thm:koenig-ordered-sets` | Mathlib |  |
 | `IsTopologicalGroup` | Mathlib | class | `Mathlib/Topology/Algebra/Group/Defs.lean`, line 110 | `def:topological-group` | Mathlib |  |
 | `IsTopologicalGroup.completeSpace_rightUniformSpace_iff_leftUniformSpace` | Mathlib | lemma | `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`, line 374 | `def:raikov-weil-complete` | Mathlib |  |
 | `IsTopologicalGroup.continuous_conj` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 195 | `prop:translations`, `thm:identity-neighbourhoods` | Mathlib |  |
@@ -2305,6 +2332,7 @@ group.
 | `KuratowskiEmbedding.exists_isometric_embedding` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Kuratowski.lean`, line 84 | `thm:kuratowski-embedding` | Mathlib |  |
 | `Language` | Mathlib | def | `Mathlib/Computability/Language.lean`, line 67 | `def:formal-language` | Mathlib |  |
 | `Language.IsContextFree` | Mathlib | def | `Mathlib/Computability/ContextFreeGrammar.lean`, line 251 | `def:context-free-grammar` | Mathlib |  |
+| `Language.IsContextFree.reverse` | Mathlib | theorem | `Mathlib/Computability/ContextFreeGrammar.lean`, line 354 | `thm:context-free-reversal` | Mathlib |  |
 | `Language.IsRegular` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 346 | `def:regular-language` | Mathlib |  |
 | `Language.IsRegular.add` | Mathlib | theorem | `Mathlib/Computability/DFA.lean`, line 381 | `prop:regular-language-closure` | Mathlib |  |
 | `Language.IsRegular.inf` | Mathlib | theorem | `Mathlib/Computability/DFA.lean`, line 388 | `prop:regular-language-closure` | Mathlib |  |
@@ -2813,6 +2841,7 @@ group.
 | `NFA.reverse` | Mathlib | def | `Mathlib/Computability/NFA.lean`, line 363 | `prop:regular-reversal` | Mathlib |  |
 | `NFA.toDFA` | Mathlib | def | `Mathlib/Computability/NFA.lean`, line 305 | `thm:subset-construction` | Mathlib |  |
 | `NFA.toDFA_correct` | Mathlib | theorem | `Mathlib/Computability/NFA.lean`, line 311 | `thm:subset-construction` | Mathlib |  |
+| `NFA.toεNFA` | Mathlib | def | `Mathlib/Computability/EpsilonNFA.lean`, line 327 | `thm:subset-construction` | Mathlib |  |
 | `NFA.toεNFA_correct` | Mathlib | theorem | `Mathlib/Computability/EpsilonNFA.lean`, line 350 | `thm:subset-construction` | Mathlib |  |
 | `NNReal.instTietzeExtension` | Mathlib | instance | `Mathlib/Topology/TietzeExtension.lean`, line 526 | `prop:tietze-extension-property` | Mathlib |  |
 | `NONote` | Mathlib | def | `Mathlib/SetTheory/Ordinal/Notation.lean`, line 1130 | `def:ordinal-notation` | Mathlib |  |
@@ -2889,6 +2918,8 @@ group.
 | `Nat.pair_lt_pair_left` | Mathlib | theorem | `Mathlib/Data/Nat/Pairing.lean`, line 112 | `prop:pairing-function-basic` | Mathlib |  |
 | `Nat.pair_lt_pair_right` | Mathlib | theorem | `Mathlib/Data/Nat/Pairing.lean`, line 126 | `prop:pairing-function-basic` | Mathlib |  |
 | `Nat.pair_unpair` | Mathlib | theorem | `Mathlib/Data/Nat/Pairing.lean`, line 48 | `prop:pairing-function-basic` | Mathlib |  |
+| `Nat.rfind` | Mathlib | def | `Mathlib/Computability/Partrec.lean`, line 87 | `def:partial-recursive` | Mathlib |  |
+| `Nat.rfindOpt` | Mathlib | def | `Mathlib/Computability/Partrec.lean`, line 131 | `prop:partial-recursive-closure` | Mathlib |  |
 | `Nat.unbeta` | Mathlib | def | `Mathlib/Logic/Godel/GodelBetaFunction.lean`, line 95 | `thm:goedel-beta` | Mathlib |  |
 | `Nat.unpair` | Mathlib | def | `Mathlib/Data/Nat/Pairing.lean`, line 43 | `def:pairing-function` | Mathlib |  |
 | `Nat.unpair_add_le` | Mathlib | theorem | `Mathlib/Data/Nat/Pairing.lean`, line 155 | `prop:pairing-function-basic` | Mathlib |  |
@@ -3095,6 +3126,7 @@ group.
 | `Order.enum_eq_iff` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean`, line 127 | `prop:club-enumeration` | Mathlib |  |
 | `Order.exists_between_finsets` | Mathlib | theorem | `Mathlib/Order/CountableDenseLinearOrder.lean`, line 45 | `lem:point-between-finite-sets` | Mathlib |  |
 | `Order.exists_orderEmbedding_insert` | Mathlib | lemma | `Mathlib/Order/CountableDenseLinearOrder.lean`, line 70 | `lem:one-point-extension-orders` | Mathlib |  |
+| `Order.isNormal_enum_iff_dirSupClosed` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean`, line 155 | `prop:club-enumeration` | Mathlib |  |
 | `Order.isNormal_enum_iff_isClub` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 256 | `prop:club-enumeration` | Mathlib |  |
 | `Order.isNormal_iff_dirSupClosed_range` | Mathlib | theorem | `Mathlib/Order/IsNormal.lean`, line 293 | `prop:enumerating-function`, `thm:normal-function-fixed-points` | Mathlib |  |
 | `Order.isNormal_iff_isClub_range` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 230 | `prop:club-enumeration` | Mathlib |  |
@@ -3424,6 +3456,7 @@ group.
 | `OrdinalApprox.exists_lfpApprox_eq_lfpApprox` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean`, line 182 | `thm:fixed-points-iteration` | Mathlib |  |
 | `OrdinalApprox.gfpApprox` | Mathlib | def | `Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean`, line 255 | `def:transfinite-iteration` | Mathlib |  |
 | `OrdinalApprox.gfpApprox_ord_eq_gfp` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean`, line 328 | `thm:fixed-points-iteration` | Mathlib |  |
+| `OrdinalApprox.gfp_mem_range_gfpApprox` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean`, line 332 | `thm:fixed-points-iteration` | Mathlib |  |
 | `OrdinalApprox.lfpApprox` | Mathlib | def | `Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean`, line 77 | `def:transfinite-iteration` | Mathlib |  |
 | `OrdinalApprox.lfpApprox_add_one` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean`, line 100 | `thm:fixed-points-iteration` | Mathlib |  |
 | `OrdinalApprox.lfpApprox_eq_of_mem_fixedPoints` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean`, line 129 | `thm:fixed-points-iteration` | Mathlib |  |
@@ -3436,6 +3469,7 @@ group.
 | `OrdinalApprox.lfpApprox_ord_eq_lfp` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean`, line 213 | `thm:fixed-points-iteration` | Mathlib |  |
 | `OrdinalApprox.lfpApprox_ord_mem_fixedPoint` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean`, line 194 | `thm:fixed-points-iteration` | Mathlib |  |
 | `OrdinalApprox.lfpApprox_zero` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean`, line 87 | `thm:fixed-points-iteration` | Mathlib |  |
+| `OrdinalApprox.lfp_mem_range_lfpApprox` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean`, line 225 | `thm:fixed-points-iteration` | Mathlib |  |
 | `OrdinalApprox.nextFixed_eq_iSup_lfpApprox` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/FixedPointApproximants.lean`, line 241 | `thm:fixed-points-iteration` | Mathlib |  |
 | `PFun.fix` | Mathlib | def | `Mathlib/Data/PFun.lean`, line 257 | `prop:partial-recursive-closure` | Mathlib |  |
 | `PSet` | Mathlib | structure | `Mathlib/SetTheory/ZFC/PSet.lean`, line 45 | `def:pre-set` | Mathlib |  |
@@ -3972,6 +4006,13 @@ group.
 | `Similar.refl` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Similarity.lean`, line 87 | `prop:congruent-families` | Mathlib |  |
 | `Similar.symm` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Similarity.lean`, line 90 | `prop:congruent-families` | Mathlib |  |
 | `Similar.trans` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Similarity.lean`, line 98 | `prop:congruent-families` | Mathlib |  |
+| `SimpleGraph` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 93 | `def:locally-finite-graph` | Mathlib |  |
+| `SimpleGraph.Connected` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 359 | `def:locally-finite-graph` | Mathlib |  |
+| `SimpleGraph.LocallyFinite` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 383 | `def:locally-finite-graph` | Mathlib |  |
+| `SimpleGraph.Walk` | Mathlib | inductive | `Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean`, line 55 | `def:locally-finite-graph` | Mathlib |  |
+| `SimpleGraph.Walk.IsPath` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Paths.lean`, line 73 | `def:locally-finite-graph` | Mathlib |  |
+| `SimpleGraph.nonempty_ends_of_infinite` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean`, line 48 | `thm:koenig-infinity-lemma` | Mathlib |  |
+| `SimpleGraph.nonempty_hom_of_forall_finite_subgraph_hom` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean`, line 157 | `prop:countable-graph-colouring` | Mathlib |  |
 | `SimpleGraph.structure` | Mathlib | def | `Mathlib/ModelTheory/Graph.lean`, line 57 | `ex:first-order-structures` | Mathlib |  |
 | `Specializes` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 210 | `def:specialisation` | Mathlib |  |
 | `Specializes.joinedIn` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 246 | `prop:paths` | Mathlib |  |
@@ -4514,8 +4555,10 @@ group.
 | `Turing.TM2.init` | Mathlib | def | `Mathlib/Computability/TuringMachine/StackTuringMachine.lean`, line 283 | `def:stack-machine` | Mathlib |  |
 | `Turing.TM2.step` | Mathlib | def | `Mathlib/Computability/TuringMachine/StackTuringMachine.lean`, line 169 | `def:stack-machine` | Mathlib |  |
 | `Turing.TM2.stepAux` | Mathlib | def | `Mathlib/Computability/TuringMachine/StackTuringMachine.lean`, line 159 | `def:stack-machine` | Mathlib |  |
+| `Turing.TM2Computable` | Mathlib | structure | `Mathlib/Computability/TuringMachine/Computable.lean`, line 151 | `def:turing-computable-words` | Mathlib |  |
 | `Turing.TM2ComputableInPolyTime` | Mathlib | structure | `Mathlib/Computability/TuringMachine/Computable.lean`, line 174 | `def:polynomial-time-computable` | Mathlib |  |
 | `Turing.TM2ComputableInTime` | Mathlib | structure | `Mathlib/Computability/TuringMachine/Computable.lean`, line 161 | `def:polynomial-time-computable` | Mathlib |  |
+| `Turing.TM2Outputs` | Mathlib | def | `Mathlib/Computability/TuringMachine/Computable.lean`, line 126 | `def:turing-computable-words` | Mathlib |  |
 | `Turing.TM2OutputsInTime` | Mathlib | def | `Mathlib/Computability/TuringMachine/Computable.lean`, line 130 | `def:polynomial-time-computable` | Mathlib |  |
 | `Turing.TM2to1.TrCfg` | Mathlib | inductive | `Mathlib/Computability/TuringMachine/StackTuringMachine.lean`, line 632 | `prop:stack-to-program-machine` | Mathlib |  |
 | `Turing.TM2to1.tr` | Mathlib | def | `Mathlib/Computability/TuringMachine/StackTuringMachine.lean`, line 624 | `prop:stack-to-program-machine` | Mathlib |  |
@@ -4540,6 +4583,7 @@ group.
 | `Turing.ToPartrec.Code.tail_eval` | Mathlib | theorem | `Mathlib/Computability/TuringMachine/Config.lean`, line 137 | `def:sequence-functions` | Mathlib |  |
 | `Turing.ToPartrec.Code.zero'_eval` | Mathlib | theorem | `Mathlib/Computability/TuringMachine/Config.lean`, line 129 | `def:sequence-functions` | Mathlib |  |
 | `Turing.haltList` | Mathlib | def | `Mathlib/Computability/TuringMachine/Computable.lean`, line 118 | `def:polynomial-time-computable` | Mathlib |  |
+| `Turing.idComputable` | Mathlib | def | `Mathlib/Computability/TuringMachine/Computable.lean`, line 260 | `def:turing-computable-words` | Mathlib |  |
 | `Turing.idComputableInPolyTime` | Mathlib | def | `Mathlib/Computability/TuringMachine/Computable.lean`, line 216 | `prop:polynomial-time-functions` | Mathlib |  |
 | `Turing.initList` | Mathlib | def | `Mathlib/Computability/TuringMachine/Computable.lean`, line 110 | `def:polynomial-time-computable` | Mathlib |  |
 | `TuringDegree` | Mathlib | abbrev | `Mathlib/Computability/TuringDegree.lean`, line 100 | `def:turing-degree` | Mathlib |  |
@@ -4715,6 +4759,7 @@ group.
 | `ZFClass.sUnion` | Mathlib | def | `Mathlib/SetTheory/ZFC/Class.lean`, line 88 | `def:class-of-sets` | Mathlib |  |
 | `ZFClass.univ_notCMem_univ` | Mathlib | lemma | `Mathlib/SetTheory/ZFC/Class.lean`, line 72 | `thm:classes-over-v-kappa` | Mathlib |  |
 | `ZFSet` | Mathlib | def | `Mathlib/SetTheory/ZFC/Basic.lean`, line 51 | `def:zfc-set-model` | Mathlib |  |
+| `ZFSet.Definable` | Mathlib | class | `Mathlib/SetTheory/ZFC/Basic.lean`, line 71 | `rem:zfset-mathlib` | Mathlib |  |
 | `ZFSet.Hereditarily` | Mathlib | def | `Mathlib/SetTheory/ZFC/Basic.lean`, line 748 | `prop:hereditary-classes` | Mathlib |  |
 | `ZFSet.IsFunc` | Mathlib | def | `Mathlib/SetTheory/ZFC/Basic.lean`, line 704 | `def:kuratowski-pair` | Mathlib |  |
 | `ZFSet.IsOrdinal` | Mathlib | structure | `Mathlib/SetTheory/ZFC/Ordinal.lean`, line 112 | `def:ordinal`, `def:von-neumann-ordinal-set` | Mathlib |  |
@@ -4736,6 +4781,7 @@ group.
 | `ZFSet.eq` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/Basic.lean`, line 164 | `def:zfc-set-model` | Mathlib |  |
 | `ZFSet.exists_mem_vonNeumann` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/VonNeumann.lean`, line 84 | `thm:von-neumann-hierarchy` | Mathlib |  |
 | `ZFSet.ext` | Mathlib | lemma | `Mathlib/SetTheory/ZFC/Basic.lean`, line 189 | `thm:zfc-axioms-model` | Mathlib |  |
+| `ZFSet.funs` | Mathlib | def | `Mathlib/SetTheory/ZFC/Basic.lean`, line 708 | `prop:kuratowski-pairs` | Mathlib |  |
 | `ZFSet.hereditarily_iff` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/Basic.lean`, line 756 | `prop:hereditary-classes` | Mathlib |  |
 | `ZFSet.iUnion_vonNeumann` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/VonNeumann.lean`, line 131 | `thm:von-neumann-hierarchy` | Mathlib |  |
 | `ZFSet.inductionOn` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/Basic.lean`, line 559 | `prop:hereditary-classes`, `thm:membership-induction` | Mathlib |  |
@@ -4767,6 +4813,7 @@ group.
 | `ZFSet.mk` | Mathlib | def | `Mathlib/SetTheory/ZFC/Basic.lean`, line 57 | `def:zfc-set-model` | Mathlib |  |
 | `ZFSet.mk_mem_iff` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/Basic.lean`, line 186 | `def:zfc-set-model` | Mathlib |  |
 | `ZFSet.notMem_empty` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/Basic.lean`, line 237 | `thm:zfc-axioms-model` | Mathlib |  |
+| `ZFSet.omega` | Mathlib | def | `Mathlib/SetTheory/ZFC/Basic.lean`, line 340 | `thm:zfc-axioms-model` | Mathlib |  |
 | `ZFSet.omega_succ` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/Basic.lean`, line 348 | `thm:zfc-axioms-model` | Mathlib |  |
 | `ZFSet.omega_zero` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/Basic.lean`, line 344 | `thm:zfc-axioms-model` | Mathlib |  |
 | `ZFSet.pair` | Mathlib | def | `Mathlib/SetTheory/ZFC/Basic.lean`, line 659 | `def:kuratowski-pair` | Mathlib |  |
@@ -5089,8 +5136,12 @@ group.
 | `exists_open_between_and_isCompact_closure` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 380 | `prop:compact-neighbourhoods` | Mathlib |  |
 | `exists_open_nhds_one_mul_subset` | Mathlib | theorem | `Mathlib/Topology/Algebra/Monoid.lean`, line 590 | `thm:identity-neighbourhoods` | Mathlib |  |
 | `exists_open_singleton_of_finite` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 208 | `prop:t0-spaces` | Mathlib |  |
+| `exists_orderEmbedding_covby_of_forall_covby_finite` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 72 | `thm:koenig-ordered-sets` | Mathlib |  |
+| `exists_orderEmbedding_covby_of_forall_covby_finite_of_bot` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 78 | `thm:koenig-ordered-sets` | Mathlib |  |
 | `exists_perfect_nonempty_of_isClosed_of_not_countable` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 259 | `cor:perfect-subset-closed` | Mathlib |  |
 | `exists_retractionCantorSet` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean`, line 74 | `thm:hausdorff-alexandroff` | Mathlib |  |
+| `exists_seq_covby_of_forall_covby_finite` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 64 | `thm:koenig-ordered-sets` | Mathlib |  |
+| `exists_seq_forall_proj_of_forall_finite` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 108 | `cor:koenig-inverse-sequences` | Mathlib |  |
 | `exists_subset_iUnion_closed_subset` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 235 | `thm:shrinking-lemma` | Mathlib |  |
 | `exists_subset_iUnion_closure_subset` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 217 | `thm:shrinking-lemma` | Mathlib |  |
 | `exists_subset_iUnion_closure_subset_t2space` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 340 | `thm:shrinking-locally-compact` | Mathlib |  |
