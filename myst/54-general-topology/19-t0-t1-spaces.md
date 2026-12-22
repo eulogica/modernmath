@@ -267,7 +267,8 @@ Let $X$ be a topological space.
    two distinct points of $X$ some open set contains exactly one of them
    (Definition 13.1 of {cite}`Willard1970`; Chapter I, §1, Exercise 2(b) of {cite}`Bourbaki1989`; Tag 004X of {cite}`StacksProject`).
 1. The space $X$ is an *$R_0$ space* if $x\rightsquigarrow y$ implies
-   $y\rightsquigarrow x$ for all $x,y\in X$.
+   $y\rightsquigarrow x$ for all $x,y\in X$. Davis defines these spaces by equivalent
+   conditions (Theorem 2, p. 888 of {cite}`Davis1961`).
 1. The space $X$ is a *$T_1$ space* if $\{x\}$ is closed for every $x\in X$
    (Chapter 1, Problem D of {cite}`Kelley1975`). Willard asks instead that of two distinct
    points each has a neighbourhood that does not contain the other

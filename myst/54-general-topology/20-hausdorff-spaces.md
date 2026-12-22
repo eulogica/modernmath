@@ -76,7 +76,9 @@ Let $X$ be a topological space.
    distinct points of $X$ have disjoint neighbourhoods
    (Chapter I, §8, no. 1, Definition 1 of {cite}`Bourbaki1989`; Definition 13.5 of {cite}`Willard1970`).
 1. The space $X$ is an *$R_1$ space*, or *preregular*, if every two points of
-   $X$ that are not inseparable have disjoint neighbourhoods.
+   $X$ that are not inseparable have disjoint neighbourhoods. Davis asks, equivalently,
+   that the closures of two points have disjoint neighbourhoods if they do not coincide
+   (pp. 889–890 of {cite}`Davis1961`).
 1. The space $X$ is a *$T_{2\frac12}$ space*, or a *Urysohn space*, if every
    two distinct points of $X$ have neighbourhoods $U$ and $V$ with
    $\overline{U}\cap\overline{V}=\emptyset$ (Section 5, p. 267 of {cite}`Urysohn1925`; Problem 14F of {cite}`Willard1970`).
