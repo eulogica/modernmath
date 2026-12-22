@@ -152,7 +152,9 @@ codes, each as the code and the title of its class linked to the page of the cla
 with no caption; then links to its place in the dependency graph of its area and in the
 atlas, and none to the tree at `/msc/` (`entry_info_markdown` and `entry_info_html` in
 `tools/pages.py`, called by `myst/tools/site_map.py` and `latex/tools/postprocess.py`;
-AGENTS.md, "The tree of ModernMath", gives the full specification). The path from the root is a
+AGENTS.md, "The tree of ModernMath", gives the full specification). The introduction of an
+area that holds entries has the same dropdown for the area, with its class, such as `46-XX`
+(`area_info_markdown` and `area_info_html`). The path from the root is a
 breadcrumb at the top of the page: on the LaTeX site down to the subject of the primary
 code (`crumbs_html`), on the MyST site the theme's own, down to the subject as in the
 menu (`menu()` in `myst/tools/site_map.py`).
