@@ -1,0 +1,82 @@
+{
+ "label": "thm:fast-growing-domination",
+ "tag": "93KG",
+ "entry": "03-mathematical-logic/58-ordinal-notations",
+ "coverage": "full",
+ "certified": [
+  {
+   "decl": "ModernMath.ONote.fastGrowing_lt_fastGrowing",
+   "statement": "(α : ONote) [α.NF] {n : ℕ} (hn : max 2 (coeffNorm α) ≤ n) (β : ONote) [β.NF] (hαβ : α < β) : α.fastGrowing n < β.fastGrowing n",
+   "statement_sha256": "a6f3e8007d247f2439523df12e56a1721bbcfe2ca82b52873f938b3b60af51bc",
+   "reviewed": null
+  },
+  {
+   "decl": "ModernMath.ONote.fastGrowing_lt_fastGrowingε₀",
+   "statement": "(α : ONote) [α.NF] {n : ℕ} (hn : max 2 (max (coeffNorm α) (height α + 1)) ≤ n) : α.fastGrowing n < fastGrowingε₀ n",
+   "statement_sha256": "d36efb2d380b86a038bb0fd9584ac683372744030ef1b3a5b0a20fcac5a5f2df",
+   "reviewed": null
+  },
+  {
+   "decl": "ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowing",
+   "statement": "(α : ONote) [α.NF] : IsLeast {n₀ | ∀ n ≥ n₀, ∀ β : ONote, β.NF → α < β → α.fastGrowing n < β.fastGrowing n} (max 2 (coeffNorm α))",
+   "statement_sha256": "9aa73e19430a7d3e02631f08723322305afc47d209141c12d8cbb4f430c36350",
+   "reviewed": null
+  },
+  {
+   "decl": "ModernMath.ONote.isLeast_fastGrowing_lt_fastGrowingε₀",
+   "statement": "(α : ONote) [α.NF] : IsLeast {n₀ | ∀ n ≥ n₀, (∀ β : ONote, β.NF → α < β → α.fastGrowing n < β.fastGrowing n) ∧ α.fastGrowing n < fastGrowingε₀ n} (max 2 (max (coeffNorm α) (height α + 1)))",
+   "statement_sha256": "1af617bdb0f659dfb08d9ed0fc7b2e9fc6e6e6563cb3df11ea12374acb3c70bb",
+   "reviewed": null
+  },
+  {
+   "decl": "ModernMath.ONote.fastGrowing_four_lt",
+   "statement": ": max 2 (coeffNorm 4) = 4 ∧ max 2 (max (coeffNorm 4) (height 4 + 1)) = 4 ∧ (4 : ONote) < ONote.omega + 1 ∧ ∀ n ≥ 3, fastGrowing 4 n < (ONote.omega + 1).fastGrowing n ∧ fastGrowing 4 n < fastGrowingε₀ n",
+   "statement_sha256": "413e8d2f4b5c176e380e6d9d13d1a483e1e528e74f45691ee7415c5f4c400f8a",
+   "reviewed": null
+  }
+ ],
+ "not_yet_proved": [],
+ "statement_file": "formal/lean/ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean",
+ "proof_file": "formal/lean/ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean",
+ "axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ],
+ "checks": {
+  "tool": "lake comparator --paranoid",
+  "sandboxed": true,
+  "steps": {
+   "resolve_dependencies": "success",
+   "export_solution": "success",
+   "export_challenge": "success",
+   "compare_statements": "success",
+   "check_axioms": "success",
+   "build_solution": "success",
+   "build_challenge": "success"
+  },
+  "kernels": {
+   "nanoda": "success",
+   "lean4lean": "success",
+   "con-ron": "success",
+   "con-leche": "success",
+   "Lean paranoid": "success",
+   "Lean default": "success"
+  },
+  "judgement": "accepted"
+ },
+ "reviewed": false,
+ "sources": {
+  "formal/lean/ModernMath/Statements/MathematicalLogic/OrdinalNotations.lean": "653c6b3dff23c61889aa9a07470ce1de9f24391056d16aa1b5329b4de0c3dee5",
+  "formal/lean/ModernMath/Proofs/MathematicalLogic/OrdinalNotations.lean": "05e257571c1e216430340d608634065ad09fa1eee6033ca4fb8b41c75a5ee0b5",
+  "formal/lean/comparator/03-mathematical-logic/58-ordinal-notations.json": "03977d2e9cd3a7769f86435b3091a8d9948342927ae3c69abe80b0093b35ab30",
+  "formal/lean/ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean": "f646db96054c67760663bbef4c527eb95eb6b8a47449dcc0b2443ff528bb5d9f",
+  "formal/lean/ModernMath/Defs/MathematicalLogic/BorelReducibility.lean": "e2c5a304863484ffebf560870bdfc8a2e6cfbe57df758df1beba630674a6e7aa",
+  "formal/lean/ModernMath/Defs/MathematicalLogic/OrdinalNotations.lean": "c02d9541c002e2fb0478bef0c2d86e4d29e3cb3b1be1e1b462796c9f81ce2696"
+ },
+ "toolchain": "leanprover/lean4:v4.37.0-rc1",
+ "mathlib": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+ "modernmath": "8df95b3814a1124c6e5e7dbc7c8f769b7540982e",
+ "run": "https://github.com/eulogica/modernmath/actions/runs/51169262893",
+ "issued": "2026-12-22T21:11:56Z"
+}
