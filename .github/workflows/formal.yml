@@ -2,6 +2,8 @@
 # formal/README.md): their signatures, the axioms they rest on and the dependencies
 # among them. The result, formal/data/mathlib-lean.json, is uploaded as an artifact
 # to be committed; the site shows it on the tag pages and on the formalisation page.
+# A second job does the same for the linked Tau Ceti declarations, in
+# formal/data/tauceti-lean.json (artifact tauceti-lean).
 name: Read Mathlib with Lean
 
 on:
@@ -11,6 +13,9 @@ on:
       - "formal/lean/**"
       - "formal/links/**"
       - "formal/sources.yaml"
+      # Names the Tau Ceti modules to compile and import (tools/locate.py).
+      - "formal/data/tauceti.json"
+      - "formal/tools/lean_data.py"
       - ".github/workflows/formal.yml"
 
 jobs:
@@ -57,4 +62,59 @@ jobs:
           name: mathlib-lean
           path: |
             formal/data/mathlib-lean.json
+            formal/lean/lake-manifest.json
+
+  # A job of its own, so that a failure in one library does not hold back the data of the
+  # other. Tau Ceti publishes no compiled files: the modules that hold the linked
+  # declarations are compiled here, with their imports.
+  extract-tauceti:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan, the Lean version manager
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: List the linked declarations and their modules
+        run: |
+          pip install pyyaml
+          python3 formal/tools/lean_data.py input tauceti
+
+      - name: Get Mathlib, with its compiled files, and Tau Ceti at the pinned commits
+        working-directory: formal/lean
+        run: |
+          lake update
+          lake exe cache get
+
+      - name: Compile the Tau Ceti modules
+        working-directory: formal/lean
+        run: lake build $(sed -n 's/^import \(TauCeti\..*\)/\1/p' ExtractTauCeti.lean)
+
+      - name: Read the declarations
+        working-directory: formal/lean
+        run: lake env lean ExtractTauCeti.lean
+
+      - name: Write formal/data/tauceti-lean.json
+        id: write
+        run: python3 formal/tools/lean_data.py output tauceti
+
+      # The step above writes the file and then fails if a declaration is missing, so the
+      # file is kept then too; but not when that step never ran and the file is the old one.
+      - name: Print the data (the same file as in the artifact)
+        if: ${{ !cancelled() && steps.write.outcome != 'skipped' }}
+        run: |
+          echo '-----BEGIN TAUCETI-LEAN-----'
+          cat formal/data/tauceti-lean.json
+          echo '-----END TAUCETI-LEAN-----'
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() && steps.write.outcome != 'skipped' }}
+        with:
+          name: tauceti-lean
+          path: |
+            formal/data/tauceti-lean.json
             formal/lean/lake-manifest.json
