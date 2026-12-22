@@ -1,0 +1,123 @@
+\section{Locally connected spaces}\label{sec:locally-connected-spaces}
+
+A space is locally connected if every point has arbitrarily small connected neighbourhoods (Definition~\ref{def:locally-connected-space}).
+Equivalently, the components of its open subsets are open (Proposition~\ref{prop:locally-connected-criteria}). So a locally connected space is the
+sum of its components (Proposition~\ref{prop:locally-connected-components}). Local connectedness passes to open subspaces and to quotients
+(Proposition~\ref{prop:locally-connected-permanence}), and to products in which only finitely many factors are not connected
+(Theorem~\ref{thm:products-locally-connected}).
+
+As in Definition~\ref{def:connected-space}, connected sets are not empty. The connected neighbourhoods of the definition need not be open, as in
+\cite[Problem~6.3.3]{Engelking1989}. In Mathlib and in \cite[Definition~27.7]{Willard1970} they are open, which gives the same spaces
+(Proposition~\ref{prop:locally-connected-criteria}).
+
+The statements are formalised in Mathlib, in the file \texttt{Topology/Connected/LocallyConnected.lean}, by Anatole Dedecker.
+
+\begin{definition}[Locally connected space]\label{def:locally-connected-space}
+\uses{def:connected-space, def:neighbourhood}
+A topological space $X$ is \emph{locally connected} if for every $x\in X$ every neighbourhood of $x$ contains a connected neighbourhood of $x$
+\cite[Chapter~I, \S11, no.~6, Definition~4]{Bourbaki1989}.
+\end{definition}
+
+\begin{proposition}[Criteria for local connectedness]\label{prop:locally-connected-criteria}
+\uses{def:locally-connected-space, def:connected-component, def:connected-space, def:topological-basis, def:neighbourhood}
+For a topological space $X$ the following conditions are equivalent.
+\begin{enumerate}
+\item[(a)] $X$ is locally connected.
+\item[(b)] The connected components of every open subset of $X$ are open in $X$.
+\item[(c)] The connected open subsets of $X$ form a base of the topology of $X$.
+\item[(d)] For every $x\in X$ every neighbourhood of $x$ contains a connected open set that contains $x$.
+\end{enumerate}
+See \cite[Chapter~I, \S11, no.~6, Proposition~11]{Bourbaki1989} and \cite[Theorem~27.9]{Willard1970}.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:connected-components, prop:topological-basis, prop:neighbourhoods}
+(a) implies (b). Let $C$ be a component of an open set $U$ and $x\in C$. There is a connected neighbourhood $V$ of $x$ in $X$ with $V\subseteq U$, and
+$V\subseteq C$ (Proposition~\ref{prop:connected-components}(1)). So $C$ is a neighbourhood of each of its points, and it is open
+(Proposition~\ref{prop:neighbourhoods}).
+
+(b) implies (d). A neighbourhood of $x$ contains an open set $U$ with $x\in U$. The component of $x$ in $U$ is open and connected.
+
+(d) implies (a), because an open set that contains $x$ is a neighbourhood of $x$. The conditions (c) and (d) are equivalent
+(Proposition~\ref{prop:topological-basis}).
+\end{proof}
+
+\begin{proposition}[Components of locally connected spaces]\label{prop:locally-connected-components}
+\uses{def:locally-connected-space, def:connected-component, def:quasi-component, def:space-of-components, def:sum-topology, def:compact-space, def:finer-topology}
+Let $X$ be a locally connected space.
+\begin{enumerate}
+\item The connected components of $X$ are clopen, and they are the quasi-components of $X$ \cite[Problem~6.3.3]{Engelking1989}. So $X$ is the sum of
+  its components \cite[Chapter~I, \S11, no.~6]{Bourbaki1989}, and $\operatorname{Comp}(X)$ is discrete.
+\item If $X$ is compact, it has only finitely many components \cite[Corollary~27.11]{Willard1970}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:locally-connected-criteria, prop:connected-components, prop:quasi-components, prop:space-of-components, prop:sum-topology, def:compact-space}
+(1) The components are open (Proposition~\ref{prop:locally-connected-criteria}) and closed (Proposition~\ref{prop:connected-components}). The quasi-component of $x$ is
+contained in the clopen set $C(x)$, and it contains $C(x)$ (Proposition~\ref{prop:quasi-components}). A subset of $X$ is open if and only if its intersection with every
+component is open, because the components are open and cover $X$. So $X$ is the sum of its components (Proposition~\ref{prop:sum-topology}). The last assertion is
+contained in Proposition~\ref{prop:space-of-components}(2).
+
+(2) The components form an open cover of $X$, and no proper subfamily covers $X$, because they are disjoint and not empty.
+\end{proof}
+
+\begin{proposition}[Permanence of local connectedness]\label{prop:locally-connected-permanence}
+\uses{def:locally-connected-space, def:open-closed-embedding, def:quotient-map, def:quotient-space, def:sum-topology, def:subspace}
+\begin{enumerate}
+\item Open subspaces of locally connected spaces are locally connected. More generally, if there is an open embedding of $X$ into a locally connected space, $X$ is
+  locally connected \cite[Problem~6.3.4]{Engelking1989}.
+\item If $f\colon X\to Y$ is a quotient map, or only a coinducing map, and $X$ is locally connected, then $Y$ is locally connected. In particular quotient spaces of
+  locally connected spaces are locally connected \cite[Chapter~I, \S11, no.~6, Proposition~12]{Bourbaki1989}.
+\item The sum of a family of topological spaces is locally connected if and only if every space of the family is locally connected
+  \cite[Problem~6.3.4]{Engelking1989}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:locally-connected-criteria, prop:connected-components, prop:sum-topology, prop:subspaces, thm:connected-image, def:quotient-map, def:connected-component}
+(1) Let $U$ be an open subspace of a locally connected space. An open subset $W$ of $U$ is open in the whole space, so its components are open there, and so in $U$
+(Propositions~\ref{prop:subspaces} and~\ref{prop:locally-connected-criteria}). An open embedding is a homeomorphism onto an open subspace.
+
+(2) Let $U\subseteq Y$ be open and $C$ a component of $U$. We show that $f^{-1}(C)$ is open in $X$; then $C$ is open in $Y$, because $f$ is coinducing. Let
+$x\in f^{-1}(C)$, and let $K$ be the component of $x$ in the open set $f^{-1}(U)$. It is open (Proposition~\ref{prop:locally-connected-criteria}), and $f(K)$ is a
+connected subset of $U$ (Theorem~\ref{thm:connected-image}) that contains $f(x)\in C$. So $f(K)\subseteq C$ (Proposition~\ref{prop:connected-components}(1)), and
+$K\subseteq f^{-1}(C)$. So $Y$ satisfies condition (b) of Proposition~\ref{prop:locally-connected-criteria}.
+
+(3) The summands are open subspaces of the sum (Proposition~\ref{prop:sum-topology}), so (1) gives one half of the assertion. For the other half let $x$ be a point of the
+sum and $U$ a neighbourhood of $x$. The point $x$ belongs to one summand, which is open, and which contains a connected neighbourhood of $x$ that is contained in $U$.
+\end{proof}
+
+\begin{theorem}[Products of locally connected spaces]\label{thm:products-locally-connected}
+\uses{def:locally-connected-space, def:connected-space, def:product-topology}
+Let $(X_i)_{i\in I}$ be a family of nonempty topological spaces. The product $\prod_{i\in I}X_i$ is locally connected if and only if every $X_i$ is locally connected and $X_i$ is
+connected for all but finitely many $i\in I$ \cite[Chapter~I, \S11, no.~6, Proposition~13]{Bourbaki1989}. See also \cite[Theorem~27.13]{Willard1970}.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:product-topology, thm:products-connected-spaces, thm:connected-image, prop:product-sections, prop:locally-connected-criteria, prop:product-continuity}
+Let $X=\prod_{i\in I}X_i$. Suppose that every $X_i$ is locally connected and that $X_i$ is connected for every $i$ outside a finite set $J$. Let $x\in X$ and let $U$ be a
+neighbourhood of $x$. There are a finite set $K\subseteq I$ and open sets $U_i\subseteq X_i$ for $i\in K$ with $x_i\in U_i$ such that $U$ contains the set of the points $y$ with
+$y_i\in U_i$ for all $i\in K$ (Proposition~\ref{prop:product-topology}). For $i\in J\setminus K$ let $U_i=X_i$. For $i\in J\cup K$ choose a connected open set $V_i$ with
+$x_i\in V_i\subseteq U_i$ (Proposition~\ref{prop:locally-connected-criteria}), and for the other $i$ let $V_i=X_i$. The set $\prod_{i\in I}V_i$ is an open set that contains $x$, it is
+contained in $U$, and it is connected (Theorem~\ref{thm:products-connected-spaces}). So $X$ is locally connected.
+
+Conversely let $X$ be locally connected. Since the $X_i$ are not empty, there is a point $x\in X$, and it has a connected neighbourhood $V$. The projection of $V$ to $X_i$ is $X_i$ for all but
+finitely many $i$ (Proposition~\ref{prop:product-topology}), and it is connected (Theorem~\ref{thm:connected-image}). So $X_i$ is connected for all but finitely many $i$. Let $i\in I$, let
+$z\in X_i$, and let $W$ be a neighbourhood of $z$. There is a point $x\in X$ with $x_i=z$. The inverse image of $W$ under the projection $X\to X_i$ is a neighbourhood of $x$
+(Proposition~\ref{prop:product-continuity}), so it contains a connected open set $V$ with $x\in V$. The image of $V$ in $X_i$ is open (Proposition~\ref{prop:product-sections}), connected, contained in $W$, and
+contains $z$. So $X_i$ is locally connected.
+\end{proof}
+
+\begin{example}[Locally connected spaces]\label{ex:locally-connected}
+\uses{def:locally-connected-space, def:connected-space, thm:connected-subsets-line, thm:products-locally-connected, prop:locally-connected-components, def:finer-topology}
+\begin{enumerate}
+\item Discrete spaces, $\mathbb{R}^n$ and all open subsets of $\mathbb{R}^n$ are locally connected (Theorems~\ref{thm:connected-subsets-line}
+  and~\ref{thm:products-locally-connected}).
+\item A totally disconnected space is locally connected if and only if it is discrete, because its components are its points
+  (Proposition~\ref{prop:locally-connected-components}). So $\mathbb{Q}$ is not locally connected.
+\item Let $X\subseteq\mathbb{R}^2$ be the union of $[0,1]\times\{0\}$, $\{0\}\times[0,1]$ and the segments $\{1/n\}\times[0,1]$ with $n\ge1$. The space $X$ is connected and
+  compact, but it is not locally connected: the set $\{(s,t)\in X:t>0\}$ is open, its component that contains $(0,1)$ is $\{0\}\times(0,1]$, and this set is not
+  open in $X$. A space of the same kind is in \cite[Examples~27.8]{Willard1970}.
+\end{enumerate}
+\end{example}

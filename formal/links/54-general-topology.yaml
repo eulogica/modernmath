@@ -3059,3 +3059,293 @@ cor:stone-cech-extremally-disconnected:
       category of extremally disconnected compact Hausdorff spaces, which contains the first
       assertion. The second one follows from CompHaus.projectivePresentation.
     checked: 2026-12-22
+
+# Connected spaces, connected components, totally disconnected and locally connected spaces.
+
+def:connected-space:
+  - decl: [IsPreconnected, IsConnected, PreconnectedSpace, ConnectedSpace, isPreconnected_iff_preconnectedSpace, isConnected_iff_connectedSpace]
+    match: definition
+    note: >-
+      Mathlib defines preconnected sets by the condition of item (1) of the proposition "Connected
+      subsets", with open sets of the whole space, and a space is preconnected if the set of all its
+      points is. The last two declarations say that a set has the property if and only if it has it as a
+      subspace.
+    checked: 2026-12-22
+
+prop:connected-criteria:
+  - decl: [preconnectedSpace_iff_clopen, connectedSpace_iff_clopen, isClopen_iff, isPreconnected_closed_iff, isClopen_iff_frontier_eq_empty, frontier_eq_empty_iff, PreconnectedSpace.constant, preconnectedSpace_of_forall_constant]
+    match: same
+    note: >-
+      The first three declarations are the equivalence of (1) and (3), and the fourth, for the
+      whole space, that of (1) and (2). The next two give (4), the seventh is (5), and the last
+      one says that (6) implies (1), with Mathlib's type Bool in the place of {0,1}.
+    checked: 2026-12-22
+
+prop:connected-subsets:
+  - decl: [isPreconnected_closed_iff, isPreconnected_iff_subset_of_disjoint, isPreconnected_iff_subset_of_disjoint_closed, IsPreconnected.subset_or_subset, IsPreconnected.subset_isClopen]
+    match: same
+    note: >-
+      For open sets item (1) is Mathlib's definition of IsPreconnected, and the first declaration
+      is the case of closed sets. The next three are item (2), where IsPreconnected.subset_or_subset
+      supposes that the open sets are disjoint, and the last one is item (3).
+    checked: 2026-12-22
+
+thm:connected-image:
+  - decl: [IsPreconnected.image, IsConnected.image, Function.Surjective.connectedSpace, Topology.IsInducing.isPreconnected_image, IsPreconnected.preimage_of_isOpenMap, IsPreconnected.preimage_of_isClosedMap, IsConnected.preimage_of_isOpenMap, IsConnected.preimage_of_isClosedMap]
+    match: same
+    note: >-
+      The first three declarations are item (1), the fourth is item (2) and the last four are
+      item (3). That quotient spaces of connected spaces are connected is an instance of Mathlib
+      without a name.
+    checked: 2026-12-22
+
+prop:connected-closure:
+  - decl: [IsPreconnected.subset_closure, IsConnected.subset_closure, IsPreconnected.closure, IsConnected.closure, DenseRange.preconnectedSpace]
+    match: same
+    checked: 2026-12-22
+
+prop:connected-unions:
+  - decl: [isPreconnected_sUnion, isPreconnected_iUnion, IsPreconnected.union', isPreconnected_of_forall_pair, IsPreconnected.sUnion_directed, IsPreconnected.iUnion_of_reflTransGen, IsPreconnected.iUnion_of_chain]
+    match: same
+    note: >-
+      The first three declarations are item (1), and then there is one for each of the items (2)
+      and (3) and two for item (4), where the finite sequences are written with the reflexive
+      transitive closure of a relation and the second one treats sequences of sets indexed by an
+      order like that of ℕ. There are also declarations for connected sets, with IsConnected in the
+      place of IsPreconnected.
+    checked: 2026-12-22
+
+thm:products-connected-spaces:
+  - decl: [isPreconnected_univ_pi, isConnected_univ_pi, IsPreconnected.prod, IsConnected.prod]
+    match: same
+    note: >-
+      The last two declarations are the case of two factors. That a product of connected spaces is
+      connected is also an instance of Mathlib without a name.
+    checked: 2026-12-22
+
+prop:connected-sums:
+  - decl: [Sigma.isConnected_iff, Sum.isConnected_iff, Continuous.exists_lift_sigma]
+    match: same
+    note: >-
+      The first declaration is item (1), the second one its case of two spaces, and the third is
+      item (2).
+    checked: 2026-12-22
+
+prop:connected-chains:
+  - decl: [PreconnectedSpace.induction₂, IsPreconnected.transGen_of_iUnion]
+    match: partial
+    note: >-
+      The first declaration is item (1). The second one is the half of item (2) in which the space
+      is preconnected; the finite sequences are written with the transitive closure of a relation.
+      Mathlib does not state the other half.
+    checked: 2026-12-22
+
+prop:connected-fibres:
+  - decl: [Topology.IsCoinducing.isConnected_preimage_of_isClosed]
+    match: same
+    note: >-
+      Mathlib supposes that the map is coinducing; it is surjective because its fibres are
+      connected and so not empty.
+    checked: 2026-12-22
+
+thm:connected-subsets-line:
+  - decl: [isPreconnected_iff_ordConnected]
+    match: general
+    note: >-
+      Mathlib proves this for every densely ordered conditionally complete linear order with the
+      order topology. The condition OrdConnected is that S contains [a,b] for all a and b in S.
+    checked: 2026-12-22
+
+prop:connected-t1:
+  - decl: [PreconnectedSpace.trivial_of_discrete, ConnectedSpace.neBot_nhdsWithin_compl_of_nontrivial_of_t1space, IsPreconnected.infinite_of_nontrivial, PreconnectedSpace.infinite]
+    match: partial
+    note: >-
+      The first declaration is item (1) and the other three are item (2); the second one says that
+      the filter of the punctured neighbourhoods of every point is proper, that is, that no set {x}
+      is open. Mathlib does not state item (3), but it has the result from which it follows, for completely
+      regular spaces with fewer than 2^ℵ₀ points
+      (CompletelyRegularSpace.zeroDimensionalSpace_of_cardinalMk_lt_continuum).
+    checked: 2026-12-22
+
+prop:connected-compactifications:
+  - decl: [DenseRange.preconnectedSpace, OnePoint.denseRange_coe, denseRange_stoneCechUnit]
+    match: partial
+    note: >-
+      Item (1) is an instance of Mathlib without a name. The declarations give the half of item (2)
+      in which X is connected; Mathlib does not state the converse.
+    checked: 2026-12-22
+
+def:connected-component:
+  - decl: [connectedComponent, connectedComponentIn]
+    match: definition
+    note: >-
+      Mathlib takes the union of the preconnected sets that contain x, which are connected.
+      The second declaration is the component of x in a subset, as a set of points of X.
+    checked: 2026-12-22
+
+prop:connected-components:
+  - decl: [isConnected_connectedComponent, IsPreconnected.subset_connectedComponent, connectedComponent_eq, connectedComponent_disjoint, isClosed_connectedComponent, connectedSpace_iff_connectedComponent, preconnectedSpace_iff_connectedComponent, Continuous.image_connectedComponent_subset, connectedComponentIn_mono, IsClopen.biUnion_connectedComponent_eq, IsClopen.connectedComponentIn_eq]
+    match: same
+    note: >-
+      The first four declarations are item (1), the fifth is item (2), the next two are item (3),
+      the eighth is item (4), the ninth is item (5) and the last two are item (6).
+    checked: 2026-12-22
+
+prop:components-products:
+  - decl: [connectedComponent_pi, connectedComponent_prod]
+    match: same
+    note: >-
+      The second declaration is the case of two factors.
+    checked: 2026-12-22
+
+prop:quasi-components:
+  - decl: [connectedComponent_subset_iInter_isClopen]
+    match: partial
+    note: >-
+      The declaration is item (2). Mathlib has no name for the quasi-components, and it does not
+      state items (1) and (3).
+    checked: 2026-12-22
+
+thm:quasi-components-compact:
+  - decl: [connectedComponent_eq_iInter_isClopen]
+    match: same
+    checked: 2026-12-22
+
+def:space-of-components:
+  - decl: [ConnectedComponents, ConnectedComponents.mk, connectedComponentSetoid]
+    match: definition
+    checked: 2026-12-22
+
+prop:space-of-components:
+  - decl: [ConnectedComponents.isQuotientMap_coe, connectedComponents_preimage_singleton, ConnectedComponents.discreteTopology_iff, Continuous.connectedComponentsMap, Continuous.connectedComponentsMap_mk, Continuous.connectedComponentsMap_continuous]
+    match: same
+    note: >-
+      The first two declarations are item (1), the third is item (2) and the last three are item
+      (4). The assertion on preconnected spaces in item (1), the discreteness for finitely many
+      components in item (2), and item (3) are instances of Mathlib without a name.
+    checked: 2026-12-22
+
+prop:components-quotient-maps:
+  - decl: [Topology.IsCoinducing.preimage_connectedComponent, Topology.IsCoinducing.image_connectedComponent, Topology.IsCoinducing.connectedComponentsHomeomorph]
+    match: same
+    note: >-
+      Mathlib supposes that the map is coinducing; it is surjective because its fibres are
+      connected and so not empty.
+    checked: 2026-12-22
+
+prop:components-clopen-partitions:
+  - decl: [ConnectedComponents.equivOfIsClopen, ConnectedComponents.equivOfIsClopenOfIsConnected, ConnectedComponents.exists_fun_isClopen_of_infinite]
+    match: same
+    note: >-
+      The first two declarations are item (1), as bijections between the sets of components, and the
+      third one is item (2).
+    checked: 2026-12-22
+
+prop:components-open-closed-maps:
+  - decl: [IsOpenMap.enatCard_connectedComponents_le_encard_preimage_singleton, IsOpenMap.finite_connectedComponents_of_finite_preimage_singleton]
+    match: same
+    note: >-
+      The first declaration is item (1) and the second one is item (2).
+    checked: 2026-12-22
+
+def:totally-disconnected:
+  - decl: [IsTotallyDisconnected, TotallyDisconnectedSpace, totallyDisconnectedSpace_iff_connectedComponent_singleton, totallyDisconnectedSpace_subtype_iff]
+    match: definition
+    note: >-
+      Mathlib asks that the preconnected subsets have at most one point. The third declaration is
+      the condition on the components, and the last one says that a set is totally disconnected if
+      and only if it is so as a subspace.
+    checked: 2026-12-22
+
+def:totally-separated:
+  - decl: [IsTotallySeparated, TotallySeparatedSpace, totallySeparatedSpace_iff_exists_isClopen]
+    match: definition
+    note: >-
+      Mathlib defines the property for sets, with two disjoint open sets that cover the set. For
+      spaces this is the condition with clopen sets, by the last declaration.
+    checked: 2026-12-22
+
+prop:totally-disconnected-spaces:
+  - decl: [TotallyDisconnectedSpace.t1Space, isTotallyDisconnected_of_image, Topology.IsEmbedding.isTotallyDisconnected_image, Subtype.totallyDisconnectedSpace, Pi.totallyDisconnectedSpace, Prod.totallyDisconnectedSpace, TotallyDisconnectedSpace.eq_of_continuous]
+    match: same
+    note: >-
+      The first declaration is item (1), the next three are item (2), then two are the products of
+      item (3), and the last one is item (4). The sums of item (3) are instances of Mathlib without
+      a name.
+    checked: 2026-12-22
+
+prop:totally-separated-spaces:
+  - decl: [IsTotallySeparated.isTotallyDisconnected, TotallySeparatedSpace.t2Space, totallySeparatedSpace_of_t0_of_basis_clopen, CompletelyRegularSpace.zeroDimensionalSpace_of_cardinalMk_lt_continuum]
+    match: same
+    note: >-
+      The first two declarations are item (1) and the last two are in item (2). The assertion on
+      discrete spaces and item (3) are instances of Mathlib without a name.
+    checked: 2026-12-22
+
+thm:space-of-components:
+  - decl: [ConnectedComponents.totallyDisconnectedSpace, Continuous.connectedComponentsLift, Continuous.connectedComponentsLift_continuous, Continuous.connectedComponentsLift_comp_coe, Continuous.connectedComponentsLift_unique, ConnectedComponents.t2]
+    match: same
+    note: >-
+      The first declaration is item (1), the next four are item (2) and the last one is the Hausdorff
+      property in item (3). That the space is compact is an instance of Mathlib without a name.
+    checked: 2026-12-22
+
+thm:locally-compact-totally-disconnected:
+  - decl: [totallyDisconnectedSpace_iff_totallySeparatedSpace]
+    match: partial
+    note: >-
+      The declaration is the equivalence of (b) and (c). That (c) implies (a) is an instance of
+      Mathlib without a name, and so is the converse. Mathlib supposes that every point has a
+      compact neighbourhood; for Hausdorff spaces this is local compactness.
+    checked: 2026-12-22
+
+prop:totally-disconnected-line:
+  - decl: [isTotallyDisconnected_iff_lt]
+    match: partial
+    note: >-
+      Mathlib proves the first assertion for every densely ordered conditionally complete linear
+      order with the order topology. It does not state that S is zero-dimensional.
+    checked: 2026-12-22
+
+def:locally-connected-space:
+  - decl: [LocallyConnectedSpace, locallyConnectedSpace_iff_connected_subsets, locallyConnectedSpace_iff_connected_basis]
+    match: definition
+    note: >-
+      Mathlib asks that every point have a fundamental system of connected open neighbourhoods. The
+      other two declarations are the condition of the definition, with preconnected neighbourhoods,
+      which contain the point and so are connected.
+    checked: 2026-12-22
+
+prop:locally-connected-criteria:
+  - decl: [locallyConnectedSpace_iff_connected_subsets, locallyConnectedSpace_iff_connectedComponentIn_open, locallyConnectedSpace_iff_isTopologicalBasis_isOpen_isPreconnected, locallyConnectedSpace_iff_subsets_isOpen_isConnected]
+    match: same
+    note: >-
+      The declarations are, in this order, the equivalences of Mathlib's definition with (a), (b),
+      (c) and (d). In the third one the base consists of the preconnected open sets, so it also
+      contains the empty set.
+    checked: 2026-12-22
+
+prop:locally-connected-components:
+  - decl: [isClopen_connectedComponent]
+    match: partial
+    note: >-
+      The declaration is in item (1). That the space of components is discrete, and finite if X is
+      compact, are instances of Mathlib without a name. Mathlib does not state the assertion on
+      quasi-components, for which it has no name.
+    checked: 2026-12-22
+
+prop:locally-connected-permanence:
+  - decl: [Topology.IsOpenEmbedding.locallyConnectedSpace, IsOpen.locallyConnectedSpace, Topology.IsCoinducing.locallyConnectedSpace]
+    match: partial
+    note: >-
+      The first two declarations are item (1) and the third is item (2). Mathlib does not state item
+      (3).
+    checked: 2026-12-22
+
+thm:products-locally-connected:
+  - decl: [Pi.locallyConnectedSpace_iff, Prod.locallyConnectedSpace]
+    match: same
+    note: >-
+      The first declaration also treats families with an empty product, which is locally connected.
+      The second one is the case of two factors.
+    checked: 2026-12-22
