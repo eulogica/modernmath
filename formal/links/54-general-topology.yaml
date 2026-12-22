@@ -3739,7 +3739,7 @@ thm:complete-criteria:
       The first two declarations are the equivalence of (a) and (c), because Mathlib defines complete
       spaces by Cauchy filters, which the last declaration describes with distances. The third one says
       that a space is complete if every sequence converges that satisfies given bounds for the distances
-      of its terms; for the bounds 2^{-N} it contains that (b) implies (a).
+      of its terms; for the bounds 2⁻ᴺ it contains that (b) implies (a).
     checked: 2026-12-22
 
 thm:cantor-intersection:
