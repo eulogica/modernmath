@@ -11,10 +11,6 @@ cocycle condition, and the $X_i$ are then open subspaces of the resulting space
 
 An open cover of a space $X$ is a family of open subsets of $X$ whose union is $X$.
 
-The statements are formalised in Mathlib, in the files \texttt{Topology/Coherent.lean}, by Yury
-Kudryashov, \texttt{Topology/LocalAtTarget.lean} and \texttt{Topology/Gluing.lean}, by Andrew
-Yang, and \texttt{Topology/Sets/OpenCover.lean}, by David Loeffler.
-
 \begin{definition}[Coherent topology]\label{def:coherent-topology}
 \uses{def:topological-space, def:subspace}
 Let $X$ be a topological space and $\mathcal{S}$ a set of subsets of $X$. The topology of $X$ is
@@ -279,3 +275,9 @@ injective and open, hence an open embedding (Proposition~\ref{prop:open-closed-e
 is $\bigcup_iU_i$. A surjective embedding is a homeomorphism
 (Proposition~\ref{prop:homeomorphism-criteria}).
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files \texttt{Topology/Coherent.lean}, by Yury
+Kudryashov, \texttt{Topology/LocalAtTarget.lean} and \texttt{Topology/Gluing.lean}, by Andrew
+Yang, and \texttt{Topology/Sets/OpenCover.lean}, by David Loeffler.

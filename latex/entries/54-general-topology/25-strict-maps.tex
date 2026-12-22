@@ -13,9 +13,6 @@ For a map $f\colon X\to Y$, the relation $f(x)=f(x')$ on $X$ is written $E(f)$, 
 Section~\ref{sec:quotient-spaces}, and $\bar f\colon X/E(f)\to f(X)$ is the bijection that
 sends the class of $x$ to $f(x)$.
 
-The statements are formalised in Mathlib, in the file
-\texttt{Topology/Maps/Strict/Basic.lean}, by Ziyan Wei and Anatole Dedecker.
-
 \begin{definition}[Strict map]\label{def:strict-map}
 \uses{def:quotient-map, def:subspace}
 Let $X$ and $Y$ be topological spaces. A map $f\colon X\to Y$ is \emph{strict} if the map
@@ -138,3 +135,8 @@ bijective. If it were strict, it would be a homeomorphism, and the image $B$ of 
 $[0,\frac12)$ of $[0,1)$ would be open. But
 $\pi^{-1}(B)=\bigcup_{n\in\mathbb{Z}}[n,n+\frac12)$ is not open in $\mathbb{R}$.
 \end{example}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the file
+\texttt{Topology/Maps/Strict/Basic.lean}, by Ziyan Wei and Anatole Dedecker.

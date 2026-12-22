@@ -16,10 +16,6 @@ follow Mathlib in distinguishing the two names. According to p. 114 of {cite}`Es
 $k$-spaces seems to be one of Gale, of 1950, which attributes the notion and its name to Hurewicz. Coherent topologies are in
 [](#sec-gluing), and proper maps in [](#sec-proper-maps).
 
-The statements are formalised in Mathlib, in the files `Topology/Compactness/CompactlyCoherentSpace.lean`, by Floris van Doorn and
-Hannah Scholz, `Topology/Compactness/CompactlyGeneratedSpace.lean`, by Dagur Asgeirsson and Etienne Marion, and
-`Topology/Maps/Proper/CompactlyGenerated.lean`, by Anatole Dedecker and Etienne Marion.
-
 :::{prf:definition} Compactly coherent space
 :label: def-compactly-coherent-space
 
@@ -187,3 +183,9 @@ $kX$. By (1) this means that $f\colon X\to Y$ is continuous on every compact sub
 continuous map from the subspace $K$ of $X$ to the subspace $f(K)$ of $Y$, which is also a subspace of $kY$ by (1). So $f\colon X\to kY$ is continuous on every compact
 subset of $X$. By the first assertion, applied to $kY$, the map $f\colon kX\to kY$ is continuous.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files `Topology/Compactness/CompactlyCoherentSpace.lean`, by Floris van Doorn and
+Hannah Scholz, `Topology/Compactness/CompactlyGeneratedSpace.lean`, by Dagur Asgeirsson and Etienne Marion, and
+`Topology/Maps/Proper/CompactlyGenerated.lean`, by Anatole Dedecker and Etienne Marion.

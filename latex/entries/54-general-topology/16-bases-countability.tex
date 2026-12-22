@@ -23,12 +23,6 @@ point its neighbourhoods; the two readings give the same fundamental systems up 
 passing to interiors. Mathlib's separable sets are not the separable subspaces
 (Definition~\ref{def:separable}).
 
-The statements are formalised in Mathlib, in the file \texttt{Topology/Bases.lean}, by
-Johannes Hölzl and Mario Carneiro. The decreasing fundamental systems of
-Proposition~\ref{prop:first-countable} are in the file
-\texttt{Order/Filter/CountablyGenerated.lean}, by Gabriel Ebner, Yury Kudryashov and
-Patrick Massot.
-
 \begin{definition}[Base of a topology]\label{def:topological-basis}
 \uses{def:topological-space}
 Let $X$ be a topological space. A \emph{base} of the topology of $X$ is a set
@@ -391,3 +385,11 @@ these are second countable by the first statement of (3).
 (4) This follows from Proposition~\ref{prop:basis-constructions}, as the image of a
 countable base is countable.
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the file \texttt{Topology/Bases.lean}, by
+Johannes Hölzl and Mario Carneiro. The decreasing fundamental systems of
+Proposition~\ref{prop:first-countable} are in the file
+\texttt{Order/Filter/CountablyGenerated.lean}, by Gabriel Ebner, Yury Kudryashov and
+Patrick Massot.

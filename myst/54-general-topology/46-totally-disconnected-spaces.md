@@ -12,10 +12,6 @@ The names are those of Mathlib. A totally disconnected space in the sense of Cha
 Section 6.2 of {cite}`Engelking1989`, where the totally separated spaces are called *totally disconnected*. See also
 {prf:ref}`rem-kinds-of-disconnectedness`.
 
-The statements are formalised in Mathlib, in the files `Topology/Connected/TotallyDisconnected.lean`, by Kenny Lau, Patrick Massot and Yury
-Kudryashov, `Topology/Separation/Regular.lean` and `Topology/Separation/Connected.lean`, by Johannes Hölzl and Mario Carneiro,
-`Topology/Order/IntermediateValue.lean`, by Yury Kudryashov, Alistair Tucker and Wen Yang, and other files.
-
 :::{prf:definition} Totally disconnected space
 :label: def-totally-disconnected
 
@@ -172,3 +168,9 @@ This contradicts the fact that $D$ is open.
 The Knaster–Kuratowski fan without its vertex is a subspace of the plane that is totally disconnected but not totally separated
 (Problem 6.3.23 of {cite}`Engelking1989`).
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files `Topology/Connected/TotallyDisconnected.lean`, by Kenny Lau, Patrick Massot and Yury
+Kudryashov, `Topology/Separation/Regular.lean` and `Topology/Separation/Connected.lean`, by Johannes Hölzl and Mario Carneiro,
+`Topology/Order/IntermediateValue.lean`, by Yury Kudryashov, Alistair Tucker and Wen Yang, and other files.

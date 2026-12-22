@@ -25,10 +25,6 @@ family of sets of $\mathcal{F}$ has nonempty intersection
 \cite[Section~3.8]{Engelking1989}. Countable sets are those of
 Definition~\ref{def:cardinality}.
 
-The statements are formalised in Mathlib, in the file
-\texttt{Topology/Compactness/Lindelof.lean}, by Josha Dekker, and, for second countable
-spaces, in \texttt{Topology/Bases.lean}, by Johannes Hölzl and Mario Carneiro.
-
 \begin{definition}[Lindelöf set, Lindelöf space, hereditarily Lindelöf space]\label{def:lindelof}
 \uses{def:topological-space, def:cardinality}
 Let $X$ be a topological space. A set $A\subseteq X$ is \emph{Lindelöf} if every open
@@ -220,3 +216,9 @@ it, so some countable subfamily covers $U$, that is, has union $U$. The statemen
 closed sets follows by passing to complements, which are open
 (Proposition~\ref{prop:open-closed-sets}).
 \end{proof}
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the file
+\texttt{Topology/Compactness/Lindelof.lean}, by Josha Dekker, and, for second countable
+spaces, in \texttt{Topology/Bases.lean}, by Johannes Hölzl and Mario Carneiro.

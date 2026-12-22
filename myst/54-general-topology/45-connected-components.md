@@ -12,13 +12,6 @@ of a quotient space ({prf:ref}`def-space-of-components`), which quotient maps wi
 
 Connected sets are not empty, as in {prf:ref}`def-connected-space`, so the empty space has no components.
 
-The statements are formalised in Mathlib, in the files `Topology/Connected/Basic.lean` and
-`Topology/Connected/Clopen.lean`, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov,
-`Topology/Connected/TotallyDisconnected.lean`, by Kenny Lau, Patrick Massot and Yury Kudryashov,
-`Topology/Connected/CardComponents.lean`, by Christian Merten, `Topology/Homeomorph/Lemmas.lean`, by Johannes Hölzl,
-Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton, and `Topology/Separation/Regular.lean`, by Johannes Hölzl
-and Mario Carneiro.
-
 :::{prf:definition} Connected component
 :label: def-connected-component
 
@@ -251,3 +244,12 @@ $X_i=f^{-1}(D_i)$ form a partition of $X$ into clopen sets. The map $X_i\to D_i$
 ({prf:ref}`prop-open-closed-maps`) and has finite fibres, so $X_i$ has only finitely many components by (1). The assertion follows from
 {prf:ref}`prop-components-clopen-partitions`(1).
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files `Topology/Connected/Basic.lean` and
+`Topology/Connected/Clopen.lean`, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov,
+`Topology/Connected/TotallyDisconnected.lean`, by Kenny Lau, Patrick Massot and Yury Kudryashov,
+`Topology/Connected/CardComponents.lean`, by Christian Merten, `Topology/Homeomorph/Lemmas.lean`, by Johannes Hölzl,
+Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton, and `Topology/Separation/Regular.lean`, by Johannes Hölzl
+and Mario Carneiro.

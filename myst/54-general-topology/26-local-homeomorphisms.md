@@ -10,10 +10,6 @@ with an open partial homeomorphism. Local homeomorphisms are continuous and open
 images of their sections over open sets form a base of the topology of their domain
 ({prf:ref}`prop-local-homeomorphism-sections`).
 
-The statements are formalised in Mathlib, in the files of the folder
-`Topology/OpenPartialHomeomorph`, by Sébastien Gouëzel, and in
-`Topology/IsLocalHomeomorph.lean`, by Thomas Browning.
-
 :::{prf:definition} Partial homeomorphism
 :label: def-partial-homeomorphism
 
@@ -310,3 +306,9 @@ $U\cap W$ onto an open set $V$ of $Y$. The map $s=e^{-1}\colon V\to X$ is a sect
 $V$ with $x\in s(V)=U\cap W\subseteq W$. By {prf:ref}`prop-topological-basis` the sets
 $s(V)$ form a base.
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files of the folder
+`Topology/OpenPartialHomeomorph`, by Sébastien Gouëzel, and in
+`Topology/IsLocalHomeomorph.lean`, by Thomas Browning.

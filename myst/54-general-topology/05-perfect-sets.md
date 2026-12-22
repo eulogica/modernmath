@@ -41,7 +41,7 @@ $\{y\in\beta^{\mathbb{N}}:y|n=s\}$, for $s\in\beta^{<\mathbb{N}}$ of length $n$,
 are open. With $2=\{0,1\}$, $2^{\mathbb{N}}$ is the Cantor space
 ({prf:ref}`ex-polish-spaces`). The *diameter* of a subset $A$ of a metric
 space $(X,d)$ is $\operatorname{diam}(A)=\sup\{d(x,y):x,y\in A\}\in[0,\infty]$, with
-$\operatorname{diam}(\emptyset)=0$.
+$\operatorname{diam}(\emptyset)=0$ ({prf:ref}`def-bounded-set`).
 
 :::{prf:definition} Accumulation point, isolated point
 :label: def-accumulation-point

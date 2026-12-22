@@ -13,8 +13,6 @@ Locally finite families and paracompact spaces are in [](#sec-paracompact-spaces
 $f\colon X\to\mathbb{R}$ is the closure $\operatorname{supp}(f)$ of the set where $f$ is not zero
 ({prf:ref}`def-function-support`).
 
-The statements are formalised in Mathlib, in the file `Topology/PartitionOfUnity.lean`, by Yury Kudryashov.
-
 :::{prf:definition} Partition of unity
 :label: def-partition-of-unity
 
@@ -114,3 +112,7 @@ sum $h/\max(h,1)$ is $\leq1$ on $X$, and it is equal to $1$ on $K$, because $h\g
 
 If $(U_i)_{i\in I}$ is an arbitrary family of open sets that covers $K$, the theorem applies to a finite subfamily that covers $K$; for
 the other indices one takes $f_i=0$.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the file `Topology/PartitionOfUnity.lean`, by Yury Kudryashov.

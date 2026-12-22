@@ -12,10 +12,6 @@ is called preconnected. In Section 6.1 of {cite}`Engelking1989`, Chapter I, §11
 Section 26 of {cite}`Willard1970` the empty space is connected, so the connected spaces of these books are the preconnected spaces
 of this entry. The propositions about preconnected sets also hold for connected sets when the sets in question are not empty.
 
-The statements are formalised in Mathlib, in the files `Topology/Connected/Basic.lean` and
-`Topology/Connected/Clopen.lean`, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov, and
-`Topology/Order/IntermediateValue.lean`, by Yury Kudryashov, Alistair Tucker and Wen Yang.
-
 :::{prf:definition} Connected space
 :label: def-connected-space
 
@@ -342,3 +338,9 @@ $f\colon X\to\{0,1\}$ be a continuous map to the discrete space $\{0,1\}$. This 
 continuous map $g\colon\beta X\to\{0,1\}$ ({prf:ref}`thm-stone-cech-universal`). The map $g$ is constant, and so is $f$. So $X$ is
 connected ({prf:ref}`prop-connected-criteria`).
 :::
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files `Topology/Connected/Basic.lean` and
+`Topology/Connected/Clopen.lean`, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov, and
+`Topology/Order/IntermediateValue.lean`, by Yury Kudryashov, Alistair Tucker and Wen Yang.
