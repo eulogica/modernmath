@@ -16,20 +16,26 @@ on it.
 \end{remark}
 
 \begin{example}\label{ex:discrete-ambit}
-\uses{def:samuel}
+\uses{def:samuel, def:stone-cech-compactification}
 If $G$ is discrete, every bounded function on $G$ is right uniformly
 continuous, so $\mathrm{RUC}_b(G)=\ell^\infty(G)$, and $S(G)$ is the
-Stone--Čech compactification $\beta G$.
+Stone--Čech compactification $\beta G$
+(Definition~\ref{def:stone-cech-compactification}).
 \end{example}
 
-\begin{proposition}\label{prop:extremely-disconnected}
-\uses{ex:discrete-ambit, prop:minimal-ideals}
+For groups, Balcar and Franek credit the next result to Ellis
+\cite[p.~1698]{BalcarFranek1997}; they prove it for every discrete semigroup.
+
+\begin{proposition}[{\cite[Theorem~3.3]{BalcarFranek1997}}]\label{prop:extremely-disconnected}
+\uses{ex:discrete-ambit, prop:minimal-ideals, def:extremally-disconnected}
 If $G$ is discrete, then $M(G)$ is extremely disconnected: the closure of
-every open subset is open.
+every open subset is open (Definition~\ref{def:extremally-disconnected}).
 \end{proposition}
 
 \begin{proof}
-The space $\beta G$ is extremely disconnected, and by
+\uses{ex:discrete-ambit, prop:minimal-ideals, cor:stone-cech-extremally-disconnected}
+The space $\beta G$ is extremely disconnected
+(Corollary~\ref{cor:stone-cech-extremally-disconnected}), and by
 Proposition~\ref{prop:minimal-ideals} there is a retraction
 $r\colon\beta G\to M$ onto a minimal subflow $M\cong M(G)$. Let $U\subseteq M$
 be open and $V=r^{-1}(U)$, so that $U\subseteq V$ and $r(V)=U$. Then
@@ -56,7 +62,7 @@ Boolean algebra with all its automorphisms is a minimal system
 \cite{BalcarBlaszczyk1990}.
 \end{remark}
 
-\begin{corollary}\label{cor:discrete-cohen}
+\begin{corollary}[Balcar--Błaszczyk; {\cite[Theorem~6.6(2)]{BalcarFranek1997}}]\label{cor:discrete-cohen}
 \uses{thm:balcar-blaszczyk, prop:extremely-disconnected, thm:veech}
 Let $G$ be a countably infinite discrete group. Then $M(G)$ is homeomorphic to
 the Stone space of the completion of a free Boolean algebra; equivalently, to

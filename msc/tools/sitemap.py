@@ -1,4 +1,5 @@
-"""Add public topic hubs to the MyST sitemap after both versions are built."""
+"""Add public topic hubs to the MyST sitemap after both versions are built, and the date when
+the text of each entry last changed (latex/tools/dates.py)."""
 
 import argparse
 import re
@@ -7,18 +8,15 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 
-from pages import SITE_URL, Tree, msc, url
+from pages import SITE_URL, SUBJECT_HUBS, Tree, msc, url
+
+import dates  # latex/tools/dates.py: pages.py has put its folder on the path
+import layout
 
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)"')
 
-# MSC destinations advertised by ModernMath's subject-domain redirects.
-SUBJECT_HUBS = {
-    "03B38", "03B70", "03Cxx", "03Dxx", "03E15", "03Exx", "03Fxx", "03G30", "03Gxx",
-    "05-XX", "05D10", "05Exx", "06Axx", "08-XX", "08Axx", "13-XX", "14-XX", "18Gxx",
-    "20Cxx", "20F65", "22Axx", "26-XX", "28-XX", "37Axx", "46Lxx", "47-XX", "51F30",
-    "51M10", "53C20", "55-XX", "58B34", "68Q15", "68Q19", "68T05", "90C25", "92C20",
-}
+ROBOTS = re.compile(r'<meta\b(?=[^>]*\bname="robots")[^>]*\bnoindex\b', re.I)
 
 
 def hub_paths(tree):
@@ -26,15 +24,23 @@ def hub_paths(tree):
     missing = SUBJECT_HUBS - tree.node.keys()
     if missing:
         raise ValueError(f"Unknown MSC2020 subject hubs: {', '.join(sorted(missing))}")
-    for code, node in tree.node.items():
+    for code in tree.node:
         if code == msc.ROOT or code in tree.entries:
             continue
-        if (node["rank"] == 1 or code in SUBJECT_HUBS
-                or tree.entries_under(code) or tree.secondary_of(code)):
+        if tree.is_hub(code):
             yield url(code)
 
 
-def update(site, paths):
+def changes():
+    """The date when the text of each entry, introduction and the guide last changed, by path."""
+    changed = dates.modified()
+    pages = {f"/{layout.myst_slug(stem)}": layout.myst_rel(stem) for stem in layout.stems()
+             if stem != layout.FRONT}
+    pages["/guide/"] = "myst/guide.md"
+    return {path: changed[source] for path, source in pages.items() if source in changed}
+
+
+def update(site, paths, changed=None):
     sitemap = site / "sitemap.xml"
     xml = ET.parse(sitemap)
     root = xml.getroot()
@@ -61,13 +67,22 @@ def update(site, paths):
         head = page.read_text(encoding="utf-8").partition("</head>")[0]
         if list(map(unescape, CANONICAL.findall(head))) != [location]:
             raise ValueError(f"Sitemap destination has a different canonical URL: {location}")
+        if ROBOTS.search(head):
+            raise ValueError(f"Sitemap destination is marked noindex: {location}")
+    for item in root.iter(f"{{{NS}}}url"):
+        day = (changed or {}).get(item.find(f"{{{NS}}}loc").text.removeprefix(SITE_URL))
+        if day:
+            found = item.find(f"{{{NS}}}lastmod")
+            (ET.SubElement(item, f"{{{NS}}}lastmod") if found is None else found).text = day
     ET.register_namespace("", NS)
     ET.indent(xml, space="  ")
-    xml.write(sitemap, encoding="utf-8", xml_declaration=True)
-    print(f"Wrote {len(urls)} canonical URLs to {sitemap}")
+    with open(sitemap, "wb") as f:  # a binary file, so that ElementTree writes "\n" as it is
+        xml.write(f, encoding="utf-8", xml_declaration=True)
+    dated = sum(1 for _ in root.iter(f"{{{NS}}}lastmod"))
+    print(f"Wrote {len(urls)} canonical URLs to {sitemap}, {dated} with the date of their last change")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("site", type=Path)
-    update(parser.parse_args().site, hub_paths(Tree()))
+    update(parser.parse_args().site, hub_paths(Tree()), changes())

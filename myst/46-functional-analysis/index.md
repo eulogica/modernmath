@@ -20,9 +20,11 @@ structures* treats [the Hahn–Banach theorem in its analytic and geometric
 forms](#sec-hahn-banach),
 [the uniform boundedness principle, the open mapping and closed graph theorems,
 and complemented subspaces](#sec-baire-principles),
-[the Krein–Milman theorem](#sec-extreme-points), and
-[Choquet's theory of integral representations and simplices](#sec-choquet-theory). *46Bxx Normed linear spaces
-and Banach spaces; Banach lattices* introduces
+[the Krein–Milman theorem](#sec-extreme-points),
+[Choquet's theory of integral representations and simplices](#sec-choquet-theory),
+[the boundary measures of function spaces without constants](#sec-boundary-measures), and
+[simplicial function spaces and their dilations](#sec-simplicial-function-spaces).
+*46Bxx Normed linear spaces and Banach spaces; Banach lattices* introduces
 [normed spaces, bounded operators, quotients and direct sums](#sec-normed-spaces),
 [the classical sequence and function spaces](#sec-classical-spaces) and
 [finite-dimensional spaces and Riesz's lemma](#sec-finite-dimension). It
@@ -41,15 +43,27 @@ Maurey](#sec-subspace-structure); and finally classes of Banach spaces:
 [uniformly convex and uniformly smooth spaces and the Milman–Pettis
 theorem](#sec-uniform-convexity),
 [superreflexivity and Enflo's renorming theorem](#sec-superreflexivity),
+[Rademacher type and cotype and $K$-convexity, with $K$-convexity under finite cotype of a space
+and of its dual from a preprint of OpenAI and polynomial bounds for the norm of the Rademacher
+projection from a preprint of Lupini](#sec-type-cotype-k-convexity),
 [weakly compactly generated and weakly Lindelöf determined spaces and the
 Amir–Lindenstrauss theorem](#sec-wcg-wld),
 [Asplund spaces and the Radon–Nikodým property](#sec-asplund-rnp),
 [the standard Borel space of separable Banach spaces](#sec-banach-descriptive),
 with the complexity of isomorphism and of linear isometry,
+[ideal Schauder bases, the Borel classes of their critical ideals and the covering widths that
+decide the P-property, from a preprint of Lupini](#sec-ideal-schauder-bases),
+[the trichotomy for the Borel classes of critical ideals, from the same
+preprint](#sec-borel-complexity-critical-ideals),
 [ordered Banach spaces, normal cones, the sequential Dini property and Lipschitz
-decompositions](#sec-ordered-banach-spaces), and
-[Banach lattices, Kakutani's representation theorem, order continuous norms and
-$p$-convexity](#sec-banach-lattices).
+decompositions](#sec-ordered-banach-spaces),
+[Banach lattices, Kakutani's representation theorem, order continuous norms,
+$p$-convexity and eigenvectors of positive contractions](#sec-banach-lattices),
+[free Banach lattices, their norms for classes defined by homogeneous
+inequalities, and nonisomorphic spaces with isomorphic free
+lattices](#sec-free-banach-lattices), and
+[projective and semiprojective Banach lattices, which are defined by liftings of lattice
+homomorphisms](#sec-projective-banach-lattices).
 *46Cxx Inner product spaces and their generalizations, Hilbert spaces* treats
 [Hilbert spaces](#sec-hilbert-spaces). *46Exx Linear function spaces
 and their duals* treats [reproducing kernel Hilbert spaces and their kernels](#sec-reproducing-kernels). *46Gxx Measures, integration,
@@ -79,6 +93,8 @@ classification](#sec-type-classification), [tensor products](#sec-von-neumann-te
 approximation theorem](#sec-traces-von-neumann) and [examples of factors, among
 them the hyperfinite factor of type II$_1$](#sec-factors). The entries then
 treat [compact operators](#sec-compact-operators),
+[symmetric operator ideals, with Lipschitz embeddings of their unit balls into Hilbert space
+from a preprint of Lupini](#sec-symmetric-operator-ideals),
 [AF algebras](#sec-af-algebras),
 [multiplier algebras and extensions](#sec-multipliers),
 [completely positive maps](#sec-completely-positive),
@@ -97,10 +113,12 @@ derivation length and automorphism length of separable unital C*-algebras
 ([](#sec-derivation-automorphism-length)) and their dependence on the
 primitive ideal space ([](#sec-lengths-primitive-ideal-space)), from
 preprints of LogicArtificialis. Cartan pairs and Renault's
-twisted groupoid model ([](#sec-cartan-pairs)) lead to the dynamical
-length of a Cartan pair, which compares the cohomological lengths of its Weyl
-groupoid with these lengths ([](#sec-dynamical-length-cartan-pairs)), from
-a preprint of LogicArtificialis. Fell algebras,
+twisted groupoid model ([](#sec-cartan-pairs)) lead to the relative
+lengths of a Cartan pair, which grade its derivations and automorphisms that
+preserve the diagonal ([](#sec-relative-lengths-cartan-pairs)), and to its
+dynamical length, which compares the cohomological lengths of its Weyl groupoid with
+these lengths ([](#sec-dynamical-length-cartan-pairs)), from preprints of
+LogicArtificialis. Fell algebras,
 subhomogeneous and scattered C*-algebras and the standard diagonals of AF algebras
 ([](#sec-fell-algebras)) lead to the dynamical spectra of AF algebras,
 which already contain every dynamical length of a separable unital C*-algebra,

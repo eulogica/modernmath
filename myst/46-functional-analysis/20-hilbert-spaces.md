@@ -58,24 +58,6 @@ over $\mathbb{F}$ is spanned by the elementary tensors $v\otimes w$, and for eve
 bilinear map $\beta$ from $V\times W$ to a vector space $U$ there is a unique
 linear map $L\colon V\otimes W\to U$ with $L(v\otimes w)=\beta(v,w)$.
 
-The statements of this entry are formalised in Mathlib, most of them completely,
-in the files `Defs.lean`, `Basic.lean`, `Continuous.lean`,
-`Orthogonal.lean`, `Orthonormal.lean`, `Subspace.lean`,
-`Convex.lean`, `LinearMap.lean` and `Completion.lean` (by
-Zhouhang Zhou, Sébastien Gouëzel and Frédéric Dupuis) of the folder
-`Mathlib/Analysis/InnerProductSpace`, and in its files
-`Projection/Minimal.lean`, `Projection/Basic.lean`,
-`Projection/Submodule.lean`, `Projection/Reflection.lean` and
-`Projection/FiniteDimensional.lean` (by Zhouhang Zhou, Frédéric Dupuis
-and Heather Macbeth), `Dual.lean` (by Frédéric Dupuis),
-`l2Space.lean` and `OfNorm.lean` (by Heather Macbeth),
-`GramSchmidtOrtho.lean` (by Jiale Miao, Kevin Buzzard and Alexander
-Bentkamp), `ProdL2.lean` (by Moritz Doll), `PiL2.lean` (by Joseph
-Myers, Sébastien Gouëzel and Heather Macbeth), `TensorProduct.lean` (by
-Monica Omar) and `LaxMilgram.lean` (by Daniel Roca González). Mathlib
-often allows a semi-inner product, or an incomplete space where this entry
-assumes a Hilbert space; the links of the statements say so.
-
 :::{prf:definition} Inner products and Hilbert spaces
 :label: def-hilbert-space
 
@@ -1159,3 +1141,23 @@ item 1, Theorem 5.15 of {cite}`Brezis2011`; Theorem 12.4.4 of {cite}`AlbiacKalto
 every Banach space not isomorphic to a Hilbert space has uncomplemented closed
 subspaces.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, most of them completely,
+in the files `Defs.lean`, `Basic.lean`, `Continuous.lean`,
+`Orthogonal.lean`, `Orthonormal.lean`, `Subspace.lean`,
+`Convex.lean`, `LinearMap.lean` and `Completion.lean` (by
+Zhouhang Zhou, Sébastien Gouëzel and Frédéric Dupuis) of the folder
+`Mathlib/Analysis/InnerProductSpace`, and in its files
+`Projection/Minimal.lean`, `Projection/Basic.lean`,
+`Projection/Submodule.lean`, `Projection/Reflection.lean` and
+`Projection/FiniteDimensional.lean` (by Zhouhang Zhou, Frédéric Dupuis
+and Heather Macbeth), `Dual.lean` (by Frédéric Dupuis),
+`l2Space.lean` and `OfNorm.lean` (by Heather Macbeth),
+`GramSchmidtOrtho.lean` (by Jiale Miao, Kevin Buzzard and Alexander
+Bentkamp), `ProdL2.lean` (by Moritz Doll), `PiL2.lean` (by Joseph
+Myers, Sébastien Gouëzel and Heather Macbeth), `TensorProduct.lean` (by
+Monica Omar) and `LaxMilgram.lean` (by Daniel Roca González). Mathlib
+often allows a semi-inner product, or an incomplete space where this entry
+assumes a Hilbert space; the links of the statements say so.

@@ -1,0 +1,287 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# The self-report of ModernMath's Lean library, in the format formalization.yaml (v0.4) of
+# the Mathlib Initiative: https://github.com/mathlib-initiative/formalization.yaml
+#
+# The fields above the marker line are written by hand. Everything below it is written
+# from the repository by formal/tools/formalization_yaml.py, which the build runs with
+# --check (formal/README.md, "The self-report").
+
+version: "v0.4"
+
+project:
+  name: "ModernMath's Lean library"
+  description: >-
+    The Lean code of ModernMath (https://modernmath.com), a reference work on modern
+    mathematics. For each entry that it formalises, the library has a definition file,
+    which defines the notions of the entry that it needs in the terms of Mathlib and Tau
+    Ceti; a statement file, which states the results of the entry with sorry in place of
+    their proofs, and which is the file that a person reads against the entry; and a proof
+    file, which proves them. lake comparator checks that each theorem of the proof file
+    proves exactly its statement in the statement file, using only the axioms propext,
+    Quot.sound and Classical.choice, and that Lean's kernel and the other checkers bundled
+    with Lean accept it; each result whose Lean statements pass gets a signed certificate
+    (formal/README.md, "Certificates"). The principal results are those listed under
+    status.main_results.
+  authors: ["Martino Lupini"]
+  license: "Apache-2.0"
+
+automation:
+  methods:
+    - method: agent
+      models: ["Claude (Anthropic)"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Claude Code sessions on claude.ai, working in this repository under its shared
+        brief, AGENTS.md; the commits that wrote the Lean library carry the links of their
+        sessions. lake comparator, in the workflow .github/workflows/certify.yml, checks
+        every proof.
+  notes: >-
+    Each Lean file names its author in its header and says, in its module docstring, that
+    it was written with the assistance of an AI model, which it names (LEAN-PLAN.md,
+    "Decided"). The statement files are what a person reads against the entries; the proof
+    files may be written with any help, including AI tools, and are trusted only through
+    the checks of lake comparator (LEAN-PLAN.md, "What a certificate is").
+
+fidelity:
+  divergences: >-
+    The Lean statements state the results of the entries in the terms of Mathlib and Tau
+    Ceti. Where a statement differs from its entry, for instance in greater generality (a
+    nontrivially normed field in place of the real or complex numbers) or by using a notion
+    of Mathlib or Tau Ceti in place of the entry's definition, the module docstring of its
+    statement file or definition file says so. A notion that Mathlib defines is used as
+    Mathlib defines it, or the library states a Lean theorem that the two definitions agree
+    (LEAN-PLAN.md, "Definitions").
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: >-
+    Every proof is checked by machine (lake comparator, with Lean's kernel, nanoda,
+    lean4lean and the other checkers bundled with Lean), so a review concerns the
+    statements: a person reads a Lean statement against the statement of ModernMath that it
+    formalises, and records the review in formal/reviews.yaml, which only the person who
+    made it may do. The ledger (formal/LEDGER.md) and the certificates say which statements
+    have a review. The build fails while the status here is unchecked and
+    formal/reviews.yaml records a review of ModernMath's own code.
+
+acknowledgements: >-
+  Mathlib and Tau Ceti, on which the library builds; and lake comparator, with the kernels
+  and checkers bundled with Lean, which check every proof.
+
+# ---- Written by formal/tools/formalization_yaml.py from here on: do not edit below this line. ----
+sources:
+- title: Borel reducibility
+  contributors:
+  - name: LogicArtificialis
+    role: editor
+  id: https://modernmath.com/mathematical-logic/borel-reducibility/
+  type: encyclopaedia entry
+  location: prop:generically-ergodic-not-smooth (tag 9300)
+  relationship: formalizes
+  note: An entry of ModernMath, whose own Lean library this is; each statement of the entry cites
+    the works it comes from.
+  license: CC BY 4.0
+  author_endorsement: n/a
+- title: The uniform boundedness principle and the open mapping theorem
+  contributors:
+  - name: LogicArtificialis
+    role: editor
+  id: https://modernmath.com/functional-analysis/baire-principles/
+  type: encyclopaedia entry
+  location: thm:uniform-boundedness (tag 5014), cor:banach-steinhaus (tag 5015), thm:open-mapping
+    (tag 5017), cor:inverse-mapping (tag 5018), thm:closed-graph (tag 5019), prop:complemented-projections
+    (tag 501B), cor:weakly-bounded (tag 5016)
+  relationship: formalizes
+  note: An entry of ModernMath, whose own Lean library this is; each statement of the entry cites
+    the works it comes from.
+  license: CC BY 4.0
+  author_endorsement: n/a
+classification:
+  arxiv:
+  - math.FA
+  - math.LO
+  msc2020:
+  - "03E15"
+  - 46A08
+  - 46A30
+  - 54H05
+status:
+  scope: ModernMath's own Lean code for 2 entries of ModernMath, with 2 definitions and 14 statements
+    in statement files, of which 6 are proved in proof files and checked by lake comparator and
+    8 are stated with sorry. Other statements of ModernMath are linked to declarations of Mathlib
+    or Tau Ceti that formalise them (formal/links/); that code is not part of this library.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: ModernMath.not_isSmooth_of_isGenericallyErgodic
+    file: ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator/03-mathematical-logic/09-borel-reducibility.json
+    modernmath:
+      label: prop:generically-ergodic-not-smooth
+      tag: "9300"
+      page: https://modernmath.com/latex/tag/9300.html
+  - declaration: ModernMath.uniform_boundedness
+    file: ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator/46-functional-analysis/02-baire-principles.json
+    modernmath:
+      label: thm:uniform-boundedness
+      tag: "5014"
+      page: https://modernmath.com/latex/tag/5014.html
+  - declaration: ModernMath.open_mapping
+    file: ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator/46-functional-analysis/02-baire-principles.json
+    modernmath:
+      label: thm:open-mapping
+      tag: "5017"
+      page: https://modernmath.com/latex/tag/5017.html
+  - declaration: ModernMath.inverse_mapping
+    file: ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator/46-functional-analysis/02-baire-principles.json
+    modernmath:
+      label: cor:inverse-mapping
+      tag: "5018"
+      page: https://modernmath.com/latex/tag/5018.html
+  - declaration: ModernMath.closed_graph
+    file: ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator/46-functional-analysis/02-baire-principles.json
+    modernmath:
+      label: thm:closed-graph
+      tag: "5019"
+      page: https://modernmath.com/latex/tag/5019.html
+  - declaration: ModernMath.closed_graph_of_tendsto_zero
+    file: ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator/46-functional-analysis/02-baire-principles.json
+    modernmath:
+      label: thm:closed-graph
+      tag: "5019"
+      page: https://modernmath.com/latex/tag/5019.html
+alignment:
+  namespace: ModernMath
+  statements:
+  - source: def:generically-ergodic (tag 1027)
+    lean: ModernMath.IsGenericallyErgodic
+    module: ModernMath/Defs/MathematicalLogic/BorelReducibility.lean
+    status: defined
+  - source: prop:generically-ergodic-not-smooth (tag 9300)
+    lean: ModernMath.not_isSmooth_of_isGenericallyErgodic
+    module: ModernMath/Statements/MathematicalLogic/BorelReducibility.lean
+    status: proved
+    note: proved in ModernMath/Proofs/MathematicalLogic/BorelReducibility.lean; lake comparator
+      checks it against the statement file
+  - source: def:complemented-subspace (tag 501A)
+    lean: ModernMath.IsComplementedSubspace
+    module: ModernMath/Defs/FunctionalAnalysis/BairePrinciples.lean
+    status: defined
+  - source: thm:uniform-boundedness (tag 5014)
+    lean: ModernMath.uniform_boundedness
+    module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
+    status: proved
+    note: proved in ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean; lake comparator
+      checks it against the statement file
+  - source: thm:uniform-boundedness (tag 5014)
+    lean: ModernMath.uniform_boundedness_isMeagre
+    module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
+    status: in-progress
+    note: stated in Lean, with sorry in the statement file; not yet proved
+  - source: cor:banach-steinhaus (tag 5015)
+    lean: ModernMath.banach_steinhaus_limit
+    module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
+    status: in-progress
+    note: stated in Lean, with sorry in the statement file; not yet proved
+  - source: thm:open-mapping (tag 5017)
+    lean: ModernMath.open_mapping
+    module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
+    status: proved
+    note: proved in ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean; lake comparator
+      checks it against the statement file
+  - source: cor:inverse-mapping (tag 5018)
+    lean: ModernMath.inverse_mapping
+    module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
+    status: proved
+    note: proved in ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean; lake comparator
+      checks it against the statement file
+  - source: cor:inverse-mapping (tag 5018)
+    lean: ModernMath.quotient_ker_equiv
+    module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
+    status: in-progress
+    note: stated in Lean, with sorry in the statement file; not yet proved
+  - source: cor:inverse-mapping (tag 5018)
+    lean: ModernMath.norm_le_of_bounded_linearEquiv
+    module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
+    status: in-progress
+    note: stated in Lean, with sorry in the statement file; not yet proved
+  - source: thm:closed-graph (tag 5019)
+    lean: ModernMath.closed_graph
+    module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
+    status: proved
+    note: proved in ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean; lake comparator
+      checks it against the statement file
+  - source: thm:closed-graph (tag 5019)
+    lean: ModernMath.closed_graph_of_tendsto_zero
+    module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
+    status: proved
+    note: proved in ModernMath/Proofs/FunctionalAnalysis/BairePrinciples.lean; lake comparator
+      checks it against the statement file
+  - source: prop:complemented-projections (tag 501B)
+    lean: ModernMath.isComplementedSubspace_iff
+    module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
+    status: in-progress
+    note: stated in Lean, with sorry in the statement file; not yet proved
+  - source: prop:complemented-projections (tag 501B)
+    lean: ModernMath.complement_of_idempotent
+    module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
+    status: in-progress
+    note: stated in Lean, with sorry in the statement file; not yet proved
+  - source: cor:weakly-bounded (tag 5016)
+    lean: ModernMath.isBounded_iff_forall_dual
+    module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
+    status: in-progress
+    note: stated in Lean, with sorry in the statement file; not yet proved
+  - source: cor:weakly-bounded (tag 5016)
+    lean: ModernMath.isBounded_iff_forall_apply
+    module: ModernMath/Statements/FunctionalAnalysis/BairePrinciples.lean
+    status: in-progress
+    note: stated in Lean, with sorry in the statement file; not yet proved
+related_formalizations:
+- id: https://github.com/leanprover-community/mathlib4
+  relationship: builds-on
+  note: Mathlib, imported at commit 9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52
+  revision: 9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52
+- id: https://github.com/TauCetiProject/TauCeti
+  relationship: builds-on
+  note: Tau Ceti, imported at commit f98bd9c3c208db35fc8f57a4d28b8c152fb83008
+  revision: f98bd9c3c208db35fc8f57a4d28b8c152fb83008

@@ -1,8 +1,11 @@
 // Map of the encyclopaedia: its parts and what each rests on; for each part, its
-// entries by strand; and for each strand, a map of its results. Both versions use this module on their front page: the MyST version through
-// the anywidget directive (myst/tools/site_map.py writes it into index.md at build
-// time), the LaTeX version through a module script (latex/tools/postprocess.py). The
-// data come from latex/tools/site_map.py.
+// entries by strand; and for each strand, a map of its results. Both versions use this
+// module on their front page: the MyST version through the anywidget directive
+// (myst/tools/site_map.py writes it into index.md at build time), the LaTeX version
+// through a module script (latex/tools/postprocess.py). The data come from
+// latex/tools/site_map.py: the LaTeX version passes them to the widget, and for the MyST
+// version myst/tools/site_map.py writes them in the next line, at build time.
+const DATA = null;
 
 const CSS = `
 .em{--bg:#fff;--paper:#f7f7f3;--ink:#18212b;--soft:#4f5b66;--faint:#8a949c;--rule:#d9dde0;
@@ -163,7 +166,7 @@ function add(map, key, value) {
 
 export default {
   render({ model, el: host }) {
-    const D = model.get("data");
+    const D = model.get("data") ?? DATA;
     const measure = measurer();
     const root = document.createElement("div");
     root.className = "em";

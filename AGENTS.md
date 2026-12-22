@@ -79,10 +79,12 @@ has no strand yet, add one, in order. If its area has no folder yet, add the are
 its folders, `part.tex`, an introduction in both versions (as the other areas'
 introductions: what its entries treat, the entries by sub-area, its relations to
 other areas and its conventions), a line in
-`layout.PARTS` with the next free tag block, and its `\input` line in
-`latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`, both in the order of
-MSC2020. Add the entry's line to `msc/entries.tsv`. `python3 msc/tools/msc.py
-check` fails when an entry is not in the area and sub-area of its primary code.
+`layout.PARTS` with the first free tag block (the first of `ZJ`-`ZZ` that `PARTS`
+does not give yet; the areas 00, 01 and 97 get none: see "Permanent tags"), and
+its `\input` line in `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`,
+both in the order of MSC2020. Add the entry's line to `msc/entries.tsv`.
+`python3 msc/tools/msc.py check` fails when an entry is not in the area and
+sub-area of its primary code.
 
 A result belongs to one entry, the one whose subject it is; other entries cite it
 by its label instead of stating it again. Before adding a definition or theorem,
@@ -180,6 +182,31 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    ModernMath: the MSC2020 codes, not Tau Ceti's list of roadmaps, decide where an
    entry lies.
 
+## Entries that readers find
+
+[CONTRIBUTING.md](CONTRIBUTING.md), "Writing entries that readers find", gives the rules
+that every new or changed entry follows so that search engines, AI assistants and the
+search of the site lead readers to it. Read it before writing. In short:
+
+* **An entry stays under 2 MB as a page**, the part that Google reads: a MyST file under
+  250 KB, split by topic before 330 KB (`wc -c myst/<area>/<entry>.md`; the page is about
+  six times the file). Never add to an entry that is over the limit: put the new material
+  in an entry of its own topic. On 18 December 2026 no entry is over it, and five are
+  close to it: 51, 54, 56, 58 and 73 of `46-functional-analysis` (54 and 73 are the two
+  halves of a split entry: see `legacy/split-pages.tsv`).
+* The title is the usual name of the topic; the first sentence says what the topic is and
+  makes sense alone, in plain text of at most 300 characters, or the front matter has a
+  `description`; named results carry their name, on one line.
+* Addresses and labels are permanent: a moved or renamed file gets a line in
+  `legacy/moved-pages.tsv`; when an entry is split, the part that keeps its title keeps
+  its file, the labels keep their names, and one row per moved fragment in `legacy/split-pages.tsv` sends
+  links to the verified new entry. Check both rendered versions and their legacy aliases.
+* What tells search engines about a page (title, description, canonical address, dates,
+  sitemap, `noindex`, Markdown copy, licence) is written by the build, and tested in
+  `latex/tools/tests/test_search_signals.py` and `test_copies.py`. Change the tools, never
+  the pages, and do not mark a class of MSC2020 `noindex`: readers arrive from search at
+  classes without entries too.
+
 ## The tree of ModernMath (`msc/`)
 
 ModernMath is organised as a tree: its root (rank 0) is the home page, and the
@@ -200,16 +227,85 @@ workflow runs `msc/tools/pages.py`, which writes a page for every class at
 /msc/<code>/ (its children, its cross-references) and the interactive tree and
 cross-reference graph at /msc/. The root's page is the home page, which lists the
 areas (`% areas-of-modernmath` in `myst/index.md`), and an entry's page is the entry
-itself: the build writes its place in the tree under its title, on both sites, so
-do not write it in the sources. An entry listed in `OPENING_FIRST` in
-`latex/tools/layout.py` opens for a reader who comes from a search: the path in
-the tree is a compact breadcrumb (the build writes it on the LaTeX site; the theme of
-the MyST site has its own), and the build puts the dependency graph and the other codes
-after the opening of the entry. The opening, everything before the first
-statement, is written in both sources: a brief definition, one concrete example, the
-list "This entry contains" with a reference to each statement and what it says, and
-the context of the entry. Keep that list in step with the statements. See `msc/README.md`, which also
+itself: the build writes its place in the tree on both sites, so do not write it in
+the sources. Every entry opens for a reader who comes from a search: above the title, the
+path in the tree is a compact breadcrumb (the build writes it on the LaTeX site; the theme
+of the MyST site has its own), and right under the title the build puts a folded dropdown,
+"MSC2020 codes and dependency graph". It is the same on every entry and in both versions,
+and holds, in this order:
+
+* the entry's MSC2020 codes, one to a line: the primary code first, then the secondary
+  codes in the order of its line in `msc/entries.tsv`. Each is the code and the title
+  of its class in MSC2020, linked to the page of the class at `/msc/<code>/`. No word
+  gives their role ("primary", "secondary") and nothing separates them: the first line
+  is the primary code. The page of partial recursive functions shows
+  "03D20 Recursive functions and relations, subrecursive hierarchies", and under it
+  "03D10 Turing machines and related notions".
+* the entry's dependency graph: the graph of its area, opened at the entry
+  (`/depgraph/<area>/?embed#entry=<stem>`) and embedded at the width of the page,
+  with no caption.
+* one line of links: "Show this entry in the full dependency graph of its area or in
+  the atlas.", to `/depgraph/<area>/#entry=<stem>` and `/atlas/#entry=<stem>`.
+
+It has no link to the tree of ModernMath (`/msc/#entry=`), and the page gives the codes
+nowhere else. `entry_info_markdown` and `entry_info_html` in `msc/tools/pages.py` write
+it: on the MyST site a `{dropdown}` with an `{iframe}`, which `myst/tools/site_map.py`
+puts under the `# title` (a backslash at the end of a line breaks it), and on the LaTeX
+site a `<details class="mm-entry-info">` with `<br>` between the codes, which
+`place_entry` in `latex/tools/postprocess.py` puts under the title.
+
+The introduction of an area has the same dropdown, for the area: the code and title of
+its class (`46-XX`), the graph of the area, opened at its entries
+(`/depgraph/<area>/?embed`), and the line "Show this area in its full dependency graph or
+in the atlas.", to `/depgraph/<area>/` and `/atlas/#area=<area>`. It comes under the
+title on both sites, on the MyST site below the area's banner. An area that holds
+no entries yet has no graph and no dropdown; it gets both with its first entry.
+`area_info_markdown` and `area_info_html` write it, for the same two scripts.
+
+`EntryInfoTest` and `AreaInfoTest` in `latex/tools/tests/test_search_signals.py` check
+both dropdowns in both versions. Write none of this in the sources: to change the codes
+of an entry, change its line in `msc/entries.tsv`; to change the dropdowns, change
+`pages.py` and the tests, for both versions at once.
+
+**The menu** is the same tree in both versions, in four levels: the areas (each opens its
+introduction), their sub-areas (`46Bxx Normed linear spaces ...`), under each of them every
+subject of MSC2020 in it (`46B20 Geometry and structure of normed linear spaces`), and under
+each subject the entries whose primary code it is, by the titles of their pages; a subject
+that holds no entry links to its page at `/msc/<code>/`. `menu()` in `msc/tools/pages.py`
+builds it from `part.tex` and `msc/entries.tsv`; `myst/tools/site_map.py` writes it into the
+table of contents of `myst.yml`, and `latex/tools/menu.py` into the navigation of the LaTeX
+site and into the table of contents of the PDF, which lists only the subjects that hold
+entries. There are thousands of tag pages, so no page of the LaTeX site carries the whole
+menu: each has the areas and the branch of its own entry, and `js/menu.js` (from
+`latex/tools/menu.js`) completes it. `test_menu.py` and `test_latex_menu.py` in
+`latex/tools/tests` check that the versions agree. To change the menu, change `menu()`, for
+both versions at once.
+
+The opening, everything before the first statement, is written in both sources. The best
+ones have a brief definition, one concrete example, the list "This entry contains" with a
+reference to each statement and what it says (in a long entry, a reference to each
+subsection instead of its statements), and the context of the entry. Keep that list in
+step with the statements.
+Where an entry is formalised, the note that says where (the files of Mathlib or another
+library, their authors, what is not formalised) is not in the opening: it ends the entry,
+in both sources, after a line `% formalisation-note`. On both sites the build puts it, folded,
+in the dropdown at the foot of the page ("Formalisation, source, licence and references"),
+with the source links, the date, the copies for programs and the licence, and the references
+of the page open and close with it: `myst/tools/source_links.py` on the MyST site, where the
+theme writes the references, and `page_foot()` in `latex/tools/postprocess.py` on the LaTeX
+site, which lists the works that the page cites. The two write the same rows in the same
+words: change both at once. In the PDF the note is the last paragraph of the entry.
+See `msc/README.md`, which also
 gives the licence of MSC2020 (CC BY-NC-SA 4.0).
+
+Search engines are told which pages to show. The sitemap lists the classes that hold an
+entry, the areas and the subject hubs (`Tree.is_hub` and `SUBJECT_HUBS` in
+`msc/tools/pages.py`); the pages of the other classes are left out of it, but not marked
+`noindex`, since readers arrive from search results at some of them. On the LaTeX site,
+the page of an entry, of an area or of its introduction names its page in the MyST version
+as the canonical one and links to it. The tag page of a statement with a name has that name in
+its title; the other tag pages (unnamed statements, sections, equations, items, figures
+and tables) are marked `noindex`, and stay permanent addresses to cite.
 
 A class whose subject readers look for can have a
 reading guide in `msc/guides.yaml`: what the subject is and the entries to start with,
@@ -242,18 +338,19 @@ with no source, hence no flag.
 
 Statements can be linked to the declarations that formalise them in Mathlib (or
 another Lean library), in `formal/links/<area>.yaml`; the site shows the links,
-reproduces the declarations with credit and marks formalised statements in the
-proof trees. `formal/README.md` explains the files and the steps. The rules for
+points to the declarations (their documentation and their source at the pinned commit)
+and marks formalised statements in the proof trees. `formal/README.md` explains the files and the steps. The rules for
 content apply: link a declaration only after reading it, at the pinned commit,
 against the statement, and say in the link's note how the two differ. Links
 belong to the area of their statement's entry. Run `python3 formal/tools/check.py` after
 changing them. Link to Mathlib when it formalises the statement, and otherwise to
 Tau Ceti (`source: tauceti`), a library downstream of Mathlib written by AI
 contributors under human-directed roadmaps; ModernMath's Lean code imports in the
-same order (formal/README.md, "Mathlib first, then Tau Ceti"). Both sites show the
-full code of each linked declaration, read by `formal/tools/locate.py` from a
-checkout of the library at the pinned commit, with its credit; run it again after
-changing links. LEAN-PLAN.md plans the next step:
+same order (formal/README.md, "Mathlib first, then Tau Ceti"). The sites do not
+reproduce the code of Mathlib, Tau Ceti or any other library: they link to it, at the
+pinned commit, from the locations that `formal/tools/locate.py` reads from a checkout of
+the library; run it again after changing links. Only ModernMath's own Lean code is shown
+on the pages. LEAN-PLAN.md plans the next step:
 Lean code for every definition, and Lean code and certificates for every result, in
 ModernMath's own Lean library. That code is released under the Apache License 2.0,
 Mathlib's licence (`formal/lean/LICENSE`), and is written to Mathlib's standards
@@ -265,7 +362,10 @@ it can be submitted to Mathlib.
 or from Mathlib or Tau Ceti, whose code ModernMath accepts without review (LEAN-PLAN.md,
 "Decided"). Run `python3 formal/tools/ledger.py`
 after changing the Lean library or the links, and commit the result: the build fails
-when the ledger is out of date. A review is recorded in `formal/reviews.yaml` only by
+when the ledger is out of date. Likewise run `python3 formal/tools/formalization_yaml.py`
+after changing the Lean library or its comparator configurations: it writes the generated part
+of `formal/lean/formalization.yaml`, the library's self-report in the format of the Mathlib
+Initiative (formal/README.md, "The self-report"), which the build also checks. A review is recorded in `formal/reviews.yaml` only by
 the person who made it; never add, change or remove a record yourself, and never move
 code into the second group by any other means (formal/README.md, "The ledger").
 `formal/upstream.yaml` records how far ModernMath's own code has gone towards Mathlib or
@@ -302,8 +402,24 @@ way upstream").
   (add with `\newtheorem` if needed), `remark`, `example`, `proof`.
 * **Permanent tags** (`latex/tags`). Each label gets a four-character tag such
   as `000I`, assigned automatically by `latex/tools/tags.py assign` (run by
-  `build.sh`). The first character of a new tag is the block of the label's area
-  (`H…` for Functional analysis); tags assigned before 2 December 2026 begin with
+  `build.sh`). A new tag begins with the block of the label's area
+  (`H…` for Functional analysis): one character, or two under Z (`Z0…` to `ZZ…`,
+  1,296 tags each), the blocks of `layout.PARTS`; an area whose block is full gets a
+  second one there. A block, once given, is never given to another area, and the
+  blocks `0`-`8` to none: `tags.py check` fails on an area registered twice, on a
+  block that is malformed, reserved or given to two areas, and on tags in a block
+  that no area owns (as when an area is given a new block). Only the 17 blocks
+  `ZJ`-`ZZ` are free, for the 18 areas of MSC2020 that have none, so they are given
+  by this rule. The areas 00 (General and overarching topics), 01 (History and
+  biography) and 97 (Mathematics education) get no block and no folder: an entry is
+  placed by its mathematics, so its primary code is never in these three areas,
+  though one of their codes can be a secondary code, and what concerns ModernMath as
+  a whole belongs in the front matter. Each of the other 15 (08, 19, 45, 70, 74, 76,
+  78, 80, 81, 82, 83, 85, 86, 92 and 93) gets the first free block, in the order
+  `ZJ`, `ZK`, ..., when the area is added with its first entry or its introduction,
+  and not before. The last two blocks are then left for areas whose block fills
+  up. Tags assigned before
+  2 December 2026 begin with
   the block of the former part (`2…` for Polish groups) and keep it when their
   item moves. Topological dynamics keeps its tags from before the merge, and
   `legacy/<part>.tsv` records the old tags of the other former wikis. The file is **append-only**: never edit, reorder, reuse or
@@ -314,7 +430,15 @@ way upstream").
   gives one tag to two labels or two tags to one label. The lines of the work not
   yet merged are the ones to change, since no published page uses them yet: drop
   them and run `tags.py assign` again, which gives their labels the next free tags
-  in the same order.
+  in the same order. The build runs `tags.py check --base` with the base of the
+  pull request (on `main`, the commit before the push): it fails unless `latex/tags`
+  begins with the lines of the base, unchanged and in order, and each tag added
+  since lies in the block of its label's area. To resolve a conflict in
+  `latex/tags`, take the base's file (`git checkout origin/main -- latex/tags`) and
+  run `tags.py assign`; run `tags.py check --base origin/main` before pushing.
+  `tags.py check` also fails unless each area of `layout.PARTS` has its `\input`
+  line in `latex/modernmath.tex` and its `toc` entry in `myst/myst.yml`, once each
+  and in the same order.
 * **One `\label` per item.** plasTeX keeps only the last label of an item, so a
   `\uses` of another one is lost and the dependency drops out of the proof
   trees. `tags.py check` fails on an item with two labels.
@@ -338,7 +462,9 @@ way upstream").
   `legacy/moved-pages.tsv`, so that it forwards to the new one.
 * Statements are `:::{prf:theorem} Title` blocks (also `prf:definition`,
   `prf:proposition`, `prf:corollary`, `prf:lemma`, `prf:remark`,
-  `prf:example`, `prf:proof`) with a `:label:` line. Labels use the LaTeX label
+  `prf:example`, `prf:proof`) with a `:label:` line. Keep the title on one line,
+  else the label is read as text, and give a block inside a `:::` block a backtick fence,
+  else it ends the outer block. Labels use the LaTeX label
   with `-` instead of `:` (`thm-ellis`).
 * Cross-references: ``{prf:ref}`thm-ellis` `` for statements, `[](#sec-umf)`
   for sections. Citations: ``{cite}`Ellis1960` ``.
@@ -353,9 +479,15 @@ way upstream").
 * Do not write lists of dependencies or links to proofs by hand either. The
   same step labels every proof `proof-<label>` (from its LaTeX twin: the proofs
   of an entry come in the same order in both versions) and adds after every
-  statement a short block of links, from the `\uses` lists: what the statement
-  and its proof use, what uses it, its tag and its proof tree. On the LaTeX site
-  `postprocess.py` adds the same block. Its style is in `myst/encyclopaedia.css`.
+  statement a short block, from the `\uses` lists: the flag of the result, and
+  folded under it (a dropdown titled "Dependencies and links", or "Dependencies, links
+  and Lean"), what the statement and its proof use, what uses it, its formalisations
+  and ModernMath's own Lean code, its certificate, and the links to its tag, proof tree,
+  dependency graph and atlas. The folded part stays in the HTML, so that programs read
+  it, but readers see it only when they open it. On the LaTeX site `postprocess.py`
+  adds the same block, with the same flag above the fold. Its style is in
+  `myst/encyclopaedia.css` and, with that of the other dropdowns of the LaTeX site
+  (`mm-fold`), in `CSS` in `postprocess.py`.
 * Every proof is shown folded under its statement, on both sites and on every
   page (click "Proof" to open it; the LaTeX site also has a button that opens all
   the proofs of a page). The PDF shows the proofs where the sources put them.
@@ -374,7 +506,9 @@ way upstream").
   read copies of the `.bib` files with their maths in Unicode. `postprocess.py`
   does the same for browser-tab titles and tooltips on the LaTeX site. Never
   put Unicode maths in the `.bib` files themselves: pdflatex rejects characters
-  such as 𝕊 or ∞.
+  such as 𝕊 or ∞. In the copies the name of every journal is also marked so that
+  mystmd shows it as written, not in English title case ("Journal für die reine
+  und angewandte Mathematik"): write each name as the journal does.
 * The front page of both versions shows the map of ModernMath, drawn by
   `myst/widgets/encyclopaedia-map.mjs`: the areas, the entries of each by
   sub-area, and for each sub-area a map of its results. Its data come from the
@@ -382,7 +516,12 @@ way upstream").
   first entry of each of its strands, one per sub-area, in a `% strand:` line, and
   an entry belongs to the strand of the entry before it. In
   `myst/index.md` the line `% map-of-the-encyclopaedia` marks where the map
-  goes; on the LaTeX site `postprocess.py` puts it under the title.
+  goes, and `myst/tools/site_map.py` writes the data into the line
+  `const DATA = null;` of the widget at build time; on the LaTeX site
+  `postprocess.py` puts the map under the title, with its data in the page. Never
+  write large data into the body of a directive, on one line or on many: mystmd parses the
+  body as Markdown first, in a time that grows much faster than its length (with 1 MB
+  of data in `index.md` the build took 51 minutes).
 * The same files build with two engines:
   * Sphinx (older engine, configured in `myst/conf.py`):
     `cd myst && ./build.sh` → `_site/myst/index.html`.
@@ -392,7 +531,11 @@ way upstream").
     names start with a digit (the `pattern:` lines of `toc:` in `myst.yml`, and a
     `:glob:` toctree in each area's `index.md`), so a new entry needs no change
     there; at build time `myst/tools/site_map.py` replaces the patterns by the
-    entries grouped by sub-area, in the order of `part.tex`. mystmd warns about the toctree directives; that warning is expected
+    menu of the site, the tree of ModernMath below each area: its sub-areas (the strands
+    of `part.tex`), under each sub-area every subject of MSC2020 in it, and under each
+    subject the entries whose primary code it is (`msc/entries.tsv`), in the order of
+    `part.tex`; a subject that holds no entry links to its page at /msc/<code>/
+    (`menu()`, tested in `latex/tools/tests/test_menu.py`). mystmd warns about the toctree directives; that warning is expected
     while both engines are used.
 
 ## Figures (both versions)
@@ -473,13 +616,25 @@ way upstream").
   script that opens links to modernmath.com in the same tab (links to other sites,
   downloads and clicks with a modifier key keep their behaviour); `myst/encyclopaedia.css`
   hides mystmd's "external link" icon on these links. A page's own
-  `description` in its front matter is used wherever it is given. Once the whole
+  `description` in its front matter is used wherever it is given; an entry without one
+  gets the first sentence of its opening, as plain text. When that sentence cannot be
+  written without TeX or refers to a statement by its number, the build says so in its
+  log, and the entry needs a `description` of its own. Once the whole
   site is built, `head_tags.py --rest` gives the other pages (the LaTeX version and
   its tag pages, the search, the graphs, the atlas, the proof trees and `/msc/`) the
   same link previews: the card of the page's area where it has one (from the source
   file of a LaTeX page or tag page, the code of a class, or the graph's area),
   otherwise the social card, and as description a tag page's "How to cite" line, the
   page's own description or the subtitle, always in Unicode, never TeX.
+* mystmd writes each formula four times (MathML and the HTML of KaTeX, in the page and again
+  in the data of the theme). `myst/tools/light_pages.py`, which runs after `head_tags.py`,
+  rewrites the pages of more than 2 MB so that each formula is there as MathML only, drops
+  the drawing of icons that the style sheet hides, and adds a script that draws a formula
+  with KaTeX when it comes near the screen: readers see the page as before. `KATEX` in that
+  script must be the version that mystmd uses. It may change attributes and the inside of
+  formulas, but never add or remove an element of the theme, which takes over the elements
+  it finds. The build warns of an entry whose content is still over 2 MB ("Entries that
+  readers find").
 * The editor's mark, monogram, seal and emblem are not figures either: they are
   images in `images/logicartificialis/`, taken from <https://logicartificialis.org>
   and resized, with no number, label or tag. The monogram is under the editor's
@@ -516,16 +671,18 @@ way upstream").
   open a pull request; the build workflow in `.github/workflows/build.yml` must
   pass before merging.
 * Besides building, the workflow fails if a label has no tag or an item has two
-  labels (`latex/tools/tags.py check`); if a MyST statement has no LaTeX twin or
+  labels, if `latex/tags` changes, moves or drops a line of the base, or if the tag
+  blocks or the registration of the areas are wrong (`latex/tools/tags.py check
+  --base`); if a MyST statement has no LaTeX twin or
   the proofs of an entry are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
   title or a stray `\label` in a MyST file (`latex/tools/check_site.py`).
 * The dependency graph of each area (`/depgraph/<area>/`) is written by
   `latex/tools/depgraph.py` from the same `\uses` lists as the proof trees, with the
   links implied by others removed; the same step zips the Obsidian vaults of
-  `tools/obsidian/make_vaults.py` for download. At build time, too, the link to the
-  graph goes under the title of each area's introduction, and the graph of each entry
-  is folded under the head of its page, in both versions; the links block of each
+  `tools/obsidian/make_vaults.py` for download. At build time, too, the graph of each
+  entry, and that of each area in its introduction, is folded under the title, with the
+  MSC2020 codes, in both versions; the links block of each
   statement links to its place in the graph (`#s=<label>`), and the menus of both
   sites link to `/depgraph/`. Nothing in them is edited by hand.
 * The atlas (`/atlas/`) is written by `latex/tools/atlas.py` from the same data: the
@@ -551,5 +708,20 @@ way upstream").
   front page (`myst/widgets/search-box.mjs`, where `% search-of-modernmath` stands in
   `myst/index.md`). Each result links to every view that shows it. Nothing in it is
   edited by hand: a new view loads `/search/search.js` and calls `MMSearch.attach` on
-  its search box (the head of `search.js` gives the options).
+  its search box (the head of `search.js` gives the options). Ctrl K and the search
+  button of the MyST site open the same search (`head_tags.py` adds the script to every
+  MyST page); a query that finds nothing is tried again with its typing errors corrected.
+* `latex/tools/copies.py` publishes each entry as Markdown at the address of its page with
+  `.md` for the last `/`, and the data of all statements at `/data/statements.json`. The
+  guide describes both for their readers ("Copies for programs"): a change of the form of
+  the data needs a new `FORMAT` there and a change of the guide. The build fails on a
+  reference to nothing or a statement without a text in the MyST files.
+* The text, the figures and the data are under CC BY 4.0 (`LICENSE`), the programs and the
+  Lean code under the Apache License 2.0 (`LICENSE-APACHE`); the README says what neither
+  covers. Copy code from elsewhere only if its licence allows it, with its notice. `layout.LICENCE` and `layout.LICENCE_URL` name it for the pages, the copies
+  and the data, `project.license` in `myst/myst.yml` for the theme. Do not bring in text or
+  figures from works whose licence does not allow it.
+* `latex/tools/dates.py` reads from the history when the text of each entry last changed
+  (moves, front matter and spacing do not count), for the foot and the head of the page,
+  the sitemap and the copies. The workflow checks out the whole history for it.
 * Do not commit build output (`_site/`, `*.aux`, `modernmath.pdf`, ...).

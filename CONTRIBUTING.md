@@ -10,6 +10,11 @@ Before writing, read [AGENTS.md](AGENTS.md). It is the shared brief for human
 and AI contributors. It explains the rules for attributions and references,
 labels and permanent tags, and how to keep the two versions in sync.
 
+By proposing a change you agree that your contribution is published under the licence of
+what it changes: [CC BY 4.0](LICENSE) for the text, the figures and the data, the
+[Apache License 2.0](LICENSE-APACHE) for the programs and the Lean code. Propose only what you may
+publish under it; the [README](README.md) says what each licence covers.
+
 ## Where each page comes from
 
 Every page links to its sources:
@@ -35,6 +40,40 @@ of one kind and follow the same rules: an entry treats one topic, and the theore
 of a preprint go into the entries of their topics, with adapted proofs (AGENTS.md,
 "Results from preprints").
 
+### The dropdown under the title of an entry
+
+Right under the title of every entry, on both sites, the build puts a folded dropdown,
+**MSC2020 codes and dependency graph**. On the page of
+[partial recursive functions](https://modernmath.com/mathematical-logic/partial-recursive-functions/)
+it opens on:
+
+> [03D20 Recursive functions and relations, subrecursive hierarchies](https://modernmath.com/msc/03D20/)\
+> [03D10 Turing machines and related notions](https://modernmath.com/msc/03D10/)
+>
+> *(the dependency graph of the entry)*
+>
+> Show this entry in [the full dependency graph of its area](https://modernmath.com/depgraph/mathematical-logic/#entry=03-mathematical-logic/46-partial-recursive-functions)
+> or [in the atlas](https://modernmath.com/atlas/#entry=03-mathematical-logic/46-partial-recursive-functions).
+
+* **The codes** come one to a line, the primary code first, then the secondary codes, each
+  with the title of its class in MSC2020 and a link to the page of the class. No word says
+  which is primary and nothing separates them.
+* **The graph** is the dependency graph of the entry's area, opened at the entry, with no
+  caption.
+* **The last line** links to the entry in the full graph of its area and in the atlas.
+  There is no link to the tree of ModernMath.
+
+The introduction of an area, such as
+[functional analysis](https://modernmath.com/functional-analysis/), has the same dropdown
+once the area holds entries: the code of the area, the graph of the area, and links to the
+full graph and to the area in the atlas.
+
+The build writes all of it, so do not write it in the sources. The codes come from the
+entry's line in `msc/entries.tsv`: its stem, its primary code, then its secondary codes.
+To change the codes of an entry, change that line. A new entry needs its line before the
+build passes. [AGENTS.md](AGENTS.md) ("The tree of ModernMath") gives the full
+specification and the programs that write the dropdown.
+
 ## Proposing a change
 
 ### Small corrections, in the browser
@@ -55,6 +94,7 @@ git clone https://github.com/eulogica/modernmath.git
 cd modernmath
 git switch -c my-change          # one branch per topic
 # edit latex/entries/<area>/, myst/<area>/ and references/*.bib
+# (and, for a new entry, add its line to msc/entries.tsv)
 (cd latex && ./build.sh)         # LaTeX site and PDF; also assigns new permanent tags
 (cd myst && ./build.sh)          # quick check of the MyST files with Sphinx
 git add -A && git commit -m "Describe the change"
@@ -72,10 +112,48 @@ delete its existing lines.
   Its log shows any LaTeX error, any missing tag, and the MyST build.
 * The editor reviews the pull request. Discussion happens in its comments, and
   line-by-line suggestions can be accepted with one click.
-* Once merged, the change is live on the website within a few minutes.
+* Once merged, the change is live on the website when the site has been rebuilt, usually
+  within two hours.
 
 To suggest a new entry or report an error without writing it yourself, open an
 issue.
+
+## Writing entries that readers find
+
+Most readers arrive from a search engine, more and more of them through an AI assistant,
+and often in the middle of ModernMath. These rules, for new entries and for changes to
+old ones, help them find the right page and understand it.
+
+* **Keep every entry under 2 MB.** Google reads only the first 2 MB of a page: what comes
+  after cannot be found by a search. The page of a long entry is about six times as large
+  as its MyST file, because of the formulas and the links under each statement. Keep the MyST file
+  under 250 KB, and split the entry by topic before it reaches 330 KB. The build warns, with
+  the size, when the page of an entry passes 2 MB.
+* **Give the entry the title a reader would search for**: the usual name of its topic, in
+  words rather than symbols, and different from the titles of other entries.
+* **Open with what the topic is.** The first paragraph says it in plain words, with a brief
+  definition, so that it makes sense to someone who has read nothing else; an example and
+  the list of what the entry contains follow. Put the most important results early.
+* **Make the first sentence one that can stand alone.** Search engines show it under the
+  title, up to about 300 characters. If it needs formulas that plain text cannot write, or
+  refers to a numbered statement, add a `description` to the front matter of the MyST file.
+* **Name the results that have a name** ("Hopkins–Levitzki theorem"), in the usual
+  spelling, on one line. The search of the site puts names first, and only the tag pages of
+  named statements are shown to search engines.
+* **Link with words that say where the link goes**: "[compact operators](...)", not "here".
+  Link to the entry of a notion where the notion first appears.
+* **Describe every figure** in its alternative text: what it shows, not that it is a figure.
+* **Keep addresses and labels.** Other sites link to them. If a file has to be moved or
+  renamed, add its old address to `legacy/moved-pages.tsv`. To split an entry, keep its
+  file, title and labels for one part, give the other part a new file, and add the two
+  pages and each verified moved fragment to `legacy/split-pages.tsv` (old page,
+  destination page, exact fragment). Compare the published HTML from both versions;
+  unknown fragments stay on the original page. Test actual navigation before merging.
+
+The rest is written by the build, so do not add it by hand: the dropdown of MSC2020 codes
+and dependency graph under the title, descriptions taken from the opening, dates of the
+last change, the sitemap, the Markdown copies, the data of the
+statements, and the licence.
 
 ## Comparing revisions
 

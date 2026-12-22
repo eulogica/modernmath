@@ -1,3 +1,7 @@
+---
+description: "The separable Banach spaces form a standard Borel space, in which the tools of Borel complexity measure the complexity of classes of Banach spaces and of the isomorphism relation."
+---
+
 (sec-banach-descriptive)=
 # The standard Borel space of separable Banach spaces
 

@@ -57,24 +57,6 @@ over $\mathbb{F}$ is spanned by the elementary tensors $v\otimes w$, and for eve
 bilinear map $\beta$ from $V\times W$ to a vector space $U$ there is a unique
 linear map $L\colon V\otimes W\to U$ with $L(v\otimes w)=\beta(v,w)$.
 
-The statements of this entry are formalised in Mathlib, most of them completely,
-in the files \texttt{Defs.lean}, \texttt{Basic.lean}, \texttt{Continuous.lean},
-\texttt{Orthogonal.lean}, \texttt{Orthonormal.lean}, \texttt{Subspace.lean},
-\texttt{Convex.lean}, \texttt{LinearMap.lean} and \texttt{Completion.lean} (by
-Zhouhang Zhou, Sébastien Gouëzel and Frédéric Dupuis) of the folder
-\texttt{Mathlib/Analysis/InnerProductSpace}, and in its files
-\texttt{Projection/Minimal.lean}, \texttt{Projection/Basic.lean},
-\texttt{Projection/Submodule.lean}, \texttt{Projection/Reflection.lean} and
-\texttt{Projection/FiniteDimensional.lean} (by Zhouhang Zhou, Frédéric Dupuis
-and Heather Macbeth), \texttt{Dual.lean} (by Frédéric Dupuis),
-\texttt{l2Space.lean} and \texttt{OfNorm.lean} (by Heather Macbeth),
-\texttt{GramSchmidtOrtho.lean} (by Jiale Miao, Kevin Buzzard and Alexander
-Bentkamp), \texttt{ProdL2.lean} (by Moritz Doll), \texttt{PiL2.lean} (by Joseph
-Myers, Sébastien Gouëzel and Heather Macbeth), \texttt{TensorProduct.lean} (by
-Monica Omar) and \texttt{LaxMilgram.lean} (by Daniel Roca González). Mathlib
-often allows a semi-inner product, or an incomplete space where this entry
-assumes a Hilbert space; the links of the statements say so.
-
 \begin{definition}[Inner products and Hilbert spaces]\label{def:hilbert-space}
 A \emph{semi-inner product} on a vector space $V$ over $\mathbb{F}$ is a map
 $\langle\cdot,\cdot\rangle\colon V\times V\to\mathbb{F}$, linear in the first
@@ -1187,3 +1169,23 @@ item~1, Theorem~5.15]{Brezis2011}, \cite[Theorem~12.4.4]{AlbiacKalton2006}; so
 every Banach space not isomorphic to a Hilbert space has uncomplemented closed
 subspaces.
 \end{remark}
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, most of them completely,
+in the files \texttt{Defs.lean}, \texttt{Basic.lean}, \texttt{Continuous.lean},
+\texttt{Orthogonal.lean}, \texttt{Orthonormal.lean}, \texttt{Subspace.lean},
+\texttt{Convex.lean}, \texttt{LinearMap.lean} and \texttt{Completion.lean} (by
+Zhouhang Zhou, Sébastien Gouëzel and Frédéric Dupuis) of the folder
+\texttt{Mathlib/Analysis/InnerProductSpace}, and in its files
+\texttt{Projection/Minimal.lean}, \texttt{Projection/Basic.lean},
+\texttt{Projection/Submodule.lean}, \texttt{Projection/Reflection.lean} and
+\texttt{Projection/FiniteDimensional.lean} (by Zhouhang Zhou, Frédéric Dupuis
+and Heather Macbeth), \texttt{Dual.lean} (by Frédéric Dupuis),
+\texttt{l2Space.lean} and \texttt{OfNorm.lean} (by Heather Macbeth),
+\texttt{GramSchmidtOrtho.lean} (by Jiale Miao, Kevin Buzzard and Alexander
+Bentkamp), \texttt{ProdL2.lean} (by Moritz Doll), \texttt{PiL2.lean} (by Joseph
+Myers, Sébastien Gouëzel and Heather Macbeth), \texttt{TensorProduct.lean} (by
+Monica Omar) and \texttt{LaxMilgram.lean} (by Daniel Roca González). Mathlib
+often allows a semi-inner product, or an incomplete space where this entry
+assumes a Hilbert space; the links of the statements say so.

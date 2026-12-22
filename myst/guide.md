@@ -1,11 +1,12 @@
 ---
-description: How to read ModernMath (its two versions, permanent tags, the flags of the results, dependency graphs, proof trees and the atlas) and what each of its areas treats.
+description: How to read ModernMath (its two versions, permanent tags, the flags of the results, dependency graphs, proof trees and the atlas), how its entries are written and reviewed, its copies for programs, and what each of its areas treats.
 ---
 
 (sec-guide)=
 # Guide to ModernMath
 
-This guide explains how to read ModernMath and what each of its areas treats. The
+This guide explains how to read ModernMath, how its entries are written and reviewed,
+how they may be reused, where programs find copies of them, and what each of its areas treats. The
 [front page](index.md) shows the same areas on a map, with their entries by
 sub-area.
 
@@ -17,10 +18,12 @@ a reference to a definition or theorem shows a preview of it, and the
 [PDF](https://modernmath.com/latex/modernmath.pdf) of the whole work. Every
 definition, theorem and remark has a permanent *tag*, a four-character identifier
 that never changes and is never reused: cite results by tag, not by number. On both
-sites, each statement is followed by links to what it uses, to what uses it, to its
-tag and to its proof tree. The [search](https://modernmath.com/search/), also in a
+sites, each statement is followed by its flag and a folded box (click
+"Dependencies and links" to open it) with links to what it uses, to what uses it, to
+the Lean declarations that formalise it, to its tag and to its proof tree. The [search](https://modernmath.com/search/), also in a
 box or the menu of every page, finds statements, entries, areas and classes of
-MSC2020; on this site, Ctrl K or Command K also searches the words of the pages.
+MSC2020. Ctrl K or Command K opens it on every page; on this site, it also leads to a
+search of the words of the pages.
 
 Every theorem, proposition, lemma and corollary carries a flag for the evidence
 there is for it: *certified* (full green) when a declaration of a formal library
@@ -42,15 +45,81 @@ encyclopaedia, with the
 [atlas](https://modernmath.com/atlas/), which draws every statement on one map, with
 what is formalised at the centre.
 
+(sec-how-written)=
+## How the entries are written and reviewed
+
+The editor of ModernMath is LogicArtificialis. The seed entries were drafted with
+AI assistance from the cited literature and still await expert review. Each entry
+names the works that its statements and proofs come from, as a rule with the number of
+the theorem or the section, so that they can be compared with their sources; where the
+two differ, trust the source. The flag of a result says what evidence there is for the
+result itself, not that its wording here has been reviewed.
+
+The foot of each page gives the date when its text last changed, with links to its
+source file and its history. Corrections are welcome:
+[how to contribute](https://github.com/eulogica/modernmath/blob/main/CONTRIBUTING.md)
+explains how to propose one.
+
+(sec-licence)=
+## Reuse and licence
+
+The text, the figures and the data of ModernMath are under the Creative Commons
+Attribution licence, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): anyone may
+copy, share and adapt them, for any purpose, with credit. Name ModernMath and its editor,
+LogicArtificialis, link to the entry, or to the tag of the statement, and to the licence,
+and say whether you changed anything. For example: "Dual spaces and adjoint operators",
+ModernMath, edited by LogicArtificialis,
+<https://modernmath.com/functional-analysis/duality/>, CC BY 4.0.
+
+The licence does not cover Lean code, the classes of MSC2020, passages quoted from other
+works, or the logos and artwork. Lean code and MSC2020 have licences of their own:
+[the list](https://github.com/eulogica/modernmath/blob/main/README.md#licence) names them.
+
+(sec-copies-for-programs)=
+## Copies for programs
+
+Everything here can also be read by programs, such as search engines and AI assistants,
+without going through the web pages.
+
+* **Each entry as Markdown.** Replace the last `/` of the address of an entry by `.md`:
+  <https://modernmath.com/functional-analysis/duality.md> is the entry at
+  <https://modernmath.com/functional-analysis/duality/>. The maths is in TeX between
+  dollar signs, each statement opens with its number, name, tag and flag, and the works
+  cited are at the end. The introduction of an area
+  (<https://modernmath.com/functional-analysis.md>) lists the copies of its entries, and
+  this guide is at <https://modernmath.com/guide.md>. These addresses are as permanent as
+  those of the pages.
+* **All statements as data.** <https://modernmath.com/data/statements.json> is one JSON
+  object. `format` is the number of its form, now 1, which changes when a field is
+  renamed or removed, `licence` and `credit` say how it may be reused, `commit` is the
+  version of the sources, and `entries` and `statements` are lists.
+
+  An entry has its `id`, which is the path of its source file without the extension,
+  `number`, `title`, `area` (such as `46-XX`), `url`, `markdown`, the address of its
+  copy, and `modified`, the date when its text last changed.
+
+  A statement has its `label`, `tag`, `kind` (such as `theorem`), `number`, `name`,
+  `entry` (the `id` of its entry), `url`, `tag_url`, `flag` (`certified`, `published`
+  or `preprint`), `main` (whether it is a theorem that no other result uses), `uses` and
+  `proof_uses` (the labels of what its statement and its proof rest on), `cites` (the
+  keys of the works it cites) and `text`, the statement in Markdown. What a statement
+  does not have is `null`: definitions, examples and remarks have no flag.
+
+To cite a statement, give its tag: numbers change when entries are added, tags never do.
+
 ## The areas
 
 The entries of ModernMath lie in twelve areas of MSC2020, which come in the
 order of MSC2020. Each area opens with an introduction that describes its
-entries, fixes its conventions and states how its entries were written and
-checked.
+entries and fixes its conventions.
 
-[Mathematical logic and foundations](#sec-about-mathematical-logic) holds the
-entries on descriptive set theory, which measures how hard it is to describe a
+[Mathematical logic and foundations](#sec-about-mathematical-logic) holds
+entries on model theory (first-order structures and formulas, the compactness and
+Löwenheim–Skolem theorems, types, Fraïssé limits, algebraically closed fields), on
+computability (automata, recursive functions, Turing machines, enumerable sets and degrees,
+Diophantine sets), on ordinals, cardinals and the sets of Zermelo and Fraenkel, and
+on ordinal notations and Presburger arithmetic. Its largest group of entries is on
+descriptive set theory, which measures how hard it is to describe a
 set or to classify a family of objects. They start from the actions of Polish
 groups, standard Borel spaces and analytic sets, rank sets by the Borel
 hierarchy and compare them by Wadge reducibility. They then compare
@@ -175,10 +244,13 @@ dynamical spectra of AF and scattered algebras, and the spectral ranks and the r
 classification of preliminary algebras, and the Borel complexity of the
 classification of separable operator algebras.
 
-[Operator theory](#sec-about-operator-theory) treats operators on
-Hilbert spaces: the adjoint of a bounded operator, self-adjoint, normal, positive and
-unitary operators and their spectra, and partially defined operators with their
-adjoints and closures.
+[Operator theory](#sec-about-operator-theory) treats bounded operators between
+Banach spaces: invertible operators, left and right inverses and the spectrum of an
+operator; Fredholm operators, with Atkinson's theorem and the stability of the index under
+small and compact perturbations; and compact operators, with the Fredholm alternative
+and the spectrum of a compact operator. It also treats operators on Hilbert spaces: the
+adjoint of a bounded operator, self-adjoint, normal, positive and unitary operators and
+their spectra, and partially defined operators with their adjoints and closures.
 
 [General topology](#sec-about-general-topology) treats Polish spaces, with the
 Baire category theorem, the classification of compact metrizable spaces by
@@ -192,3 +264,39 @@ structures and of C\*-algebras such as the AF algebras and the Cuntz algebras.
 The entries on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
+
+Thirty-three other areas of MSC2020 open with an introduction that lists the folders
+and files of Mathlib on their subjects, by sub-area and subject:
+[Combinatorics](#sec-about-combinatorics), [Number
+theory](#sec-about-number-theory), [Commutative
+algebra](#sec-about-commutative-algebra), [Algebraic
+geometry](#sec-about-algebraic-geometry), [Linear and multilinear algebra; matrix
+theory](#sec-about-linear-algebra), [Nonassociative rings and
+algebras](#sec-about-nonassociative-rings), [Real
+functions](#sec-about-real-functions), [Measure and
+integration](#sec-about-measure-and-integration), [Potential
+theory](#sec-about-potential-theory), [Several complex variables and analytic
+spaces](#sec-about-several-complex-variables), [Special
+functions](#sec-about-special-functions), [Ordinary differential
+equations](#sec-about-ordinary-differential-equations), [Partial differential
+equations](#sec-about-partial-differential-equations), [Difference and functional
+equations](#sec-about-difference-and-functional-equations), [Sequences, series,
+summability](#sec-about-sequences-series-summability), [Approximations and
+expansions](#sec-about-approximations-and-expansions), [Harmonic analysis on
+Euclidean spaces](#sec-about-harmonic-analysis), [Abstract harmonic
+analysis](#sec-about-abstract-harmonic-analysis), [Integral transforms, operational
+calculus](#sec-about-integral-transforms), [Calculus of variations and optimal
+control; optimization](#sec-about-calculus-of-variations),
+[Geometry](#sec-about-geometry), [Convex and discrete
+geometry](#sec-about-convex-and-discrete-geometry), [Differential
+geometry](#sec-about-differential-geometry), [Algebraic
+topology](#sec-about-algebraic-topology), [Manifolds and cell
+complexes](#sec-about-manifolds-and-cell-complexes), [Global analysis, analysis on
+manifolds](#sec-about-global-analysis), [Probability theory and stochastic
+processes](#sec-about-probability), [Statistics](#sec-about-statistics), [Numerical
+analysis](#sec-about-numerical-analysis), [Computer
+science](#sec-about-computer-science), [Operations research, mathematical
+programming](#sec-about-operations-research), [Game theory, economics, finance, and
+other social and behavioral sciences](#sec-about-game-theory-economics) and
+[Information and communication theory,
+circuits](#sec-about-information-and-communication-theory).

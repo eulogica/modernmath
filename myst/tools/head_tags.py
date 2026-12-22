@@ -14,9 +14,15 @@ gives every MyST page:
   description;
 * twitter:card (summary_large_image), og:type, og:site_name, og:url, og:description
   (the page's `description` if it has one, otherwise the subtitle of ModernMath), and
-  <meta name="description"> where the page has a description;
+  <meta name="description"> where the page has a description. An entry without a
+  `description` in its front matter gets the first sentence of its opening (opening_of);
+* on the front page, its title in the browser tab, with a script that keeps it: the theme
+  has no title for that page alone and puts back the name of the site;
 * <link rel="canonical">, and <link rel="apple-touch-icon"> to /apple-touch-icon.png,
   copied here from images/modernmath/apple-touch-icon.png;
+* for an entry, the introduction of an area and the guide, the date when its text last
+  changed (article:modified_time, from latex/tools/dates.py) and a link to its Markdown
+  copy (rel="alternate"), which latex/tools/copies.py writes later;
 * BreadcrumbList structured data for entries, using their displayed MSC2020 path;
 * a small script that opens links to other pages of modernmath.com in the same tab.
   mystmd opens every full address in a new tab, and so the top menu, the cards of the
@@ -36,12 +42,16 @@ the social card), og:url, a canonical link where the page has none, and the
 home-screen icon. Pages that forward to another address, pages that already have
 Open Graph tags and the "Page not found" page are left alone.
 
+Every MyST page also loads the search of ModernMath, /search/search.js, which the search
+button of the theme and Ctrl K open.
+
 Usage (from myst/, as in .github/workflows/build.yml):
     python3 tools/head_tags.py SITE
     python3 tools/head_tags.py --rest SITE      (from the repository's root folder)
 """
 
 import html
+import json
 import re
 import shutil
 import sys
@@ -53,12 +63,14 @@ MYST = Path(__file__).resolve().parents[1]
 REPO = MYST.parent
 sys.path.insert(0, str(REPO / "latex" / "tools"))
 sys.path.insert(0, str(REPO / "msc" / "tools"))
+import dates  # noqa: E402  (latex/tools/dates.py)
 import layout  # noqa: E402  (latex/tools/layout.py)
 from pages import Tree, breadcrumb_json  # noqa: E402  (msc/tools/pages.py)
-from site_map import untex  # noqa: E402  (latex/tools/site_map.py)
+from site_map import SYMBOLS, WRAPPERS, untex  # noqa: E402  (latex/tools/site_map.py)
 
 AREAS = {folder[3:]: (folder[:2], title) for folder, title, _ in layout.PARTS}
 ORIGIN = "https://modernmath.com"
+HOME_TITLE = "ModernMath · Mathematics Encyclopaedia"
 SUBTITLE = "A living, hypertextual encyclopaedia of modern mathematics."
 CARD_ALT = ("The emblem of ModernMath, a navy serif M entwined with a green leafy stem, "
             "beside its name and subtitle.")
@@ -73,6 +85,55 @@ SAME_TAB = (
     'e.preventDefault();location.assign(a.href)},true)</script>'
 )
 
+# Keeps HOME_TITLE on the front page when the theme, once loaded, sets the title again.
+KEEP_TITLE = (
+    '<script>(function(){var t=' + json.dumps(HOME_TITLE, ensure_ascii=False) + ';'
+    'function keep(){if(location.pathname==="/"&&document.title!==t)document.title=t}'
+    'new MutationObserver(keep).observe(document.head,'
+    '{childList:true,subtree:true,characterData:true})})()</script>'
+)
+
+# The search of ModernMath (latex/tools/search.js), behind Ctrl K and the search button.
+SEARCH = '<script id="mm-search-script" src="/search/search.js" defer></script>'
+
+LONGEST = 300   # characters of a description taken from an opening
+ENOUGH = 120    # a first sentence shorter than this is followed by the next, if it fits
+REFERENCE = r"(?:\{[\w:]+\}`[^`]*`|\[[^\]]*\]\(#[^)]*\))"
+# A parenthesis with a reference, such as ({prf:ref}`thm-x`) or (see [](#sec-y)): dropped.
+ASIDE = re.compile(r"\s*\((?:[^()]|\([^()]*\))*?" + REFERENCE + r"(?:[^()]|\([^()]*\))*\)")
+COMMANDS = set(SYMBOLS) | set(WRAPPERS.split("|")) | {"mathbb", "mathcal"}
+
+
+def sentence_of(text):
+    """A sentence of a MyST page as plain text, with its maths in Unicode; None if it
+    refers to a statement or has maths that Unicode does not write."""
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", ASIDE.sub("", text))
+    if re.search(REFERENCE, text) or set(re.findall(r"\\([A-Za-z]+)", text)) - COMMANDS:
+        return None
+    text = untex(text)
+    text = re.sub(r"(?<![\w*])(\*\*?)(?=\S)([^*]+?)(?<=\S)\1(?![\w*])", r"\2", text)
+    text = re.sub(r"\\([^\w\s])", r"\1", text)
+    return None if TEX.search(text) or "`" in text else text
+
+
+def opening_of(text):
+    """A description of an entry from the first sentences of its opening, as plain text:
+    the first one, and those after it while they are few words. None if the first sentence
+    cannot be written as plain text: such an entry needs a `description` of its own."""
+    lines = re.split(r"^# .*$", text, maxsplit=1, flags=re.M)[-1].strip()
+    first = next((p for p in re.split(r"\n\s*\n", lines)
+                  if p.strip() and not re.match(r"[(%:`|#!+-]|\*By ", p.strip())), "")
+    found = ""
+    for part in re.split(r"(?<=[.?!])(?<!\b[A-Z]\.)\s+(?=[A-Z$])", " ".join(first.split())):
+        sentence = sentence_of(part)
+        if sentence is None or found and (len(found) >= ENOUGH
+                                          or len(found) + len(sentence) >= LONGEST):
+            break
+        found = f"{found} {sentence}".strip()
+    if len(found) > LONGEST:
+        found = re.sub(r"[\s,;:(–—-]+\S*$", "", found[:LONGEST - 1]) + "…"
+    return found or None
+
 
 def page_of(source):
     """The built page of a MyST file: numbers dropped, as with `folders: true`."""
@@ -82,27 +143,50 @@ def page_of(source):
     return Path(*parts, "index.html")
 
 
+def copied():
+    """The MyST pages with a Markdown copy, by their built page: the address of the copy
+    and the date when the text last changed, if it is known."""
+    changed = dates.modified()
+    sources = {layout.myst_rel(stem): layout.markdown_rel(stem) for stem in layout.stems()
+               if stem != layout.FRONT}
+    sources["myst/guide.md"] = "guide.md"
+    return {page_of(Path(source).relative_to("myst")): (f"{ORIGIN}/{copy}", changed.get(source))
+            for source, copy in sources.items()}
+
+
 def descriptions():
-    """The `description` of each MyST file that has one, by its built page."""
+    """The `description` of each MyST file that has one, by its built page; for an entry
+    that has none, one made from its opening."""
     found = {}
+    entries = {Path(layout.myst_rel(stem)).relative_to("myst") for stem in layout.stems()
+               if not layout.is_intro(stem) and stem != layout.FRONT}
     for source in MYST.rglob("*.md"):
         relative = source.relative_to(MYST)
         if relative.parts[0] in ("_build", "tools", "widgets"):
             continue
         text = source.read_text(encoding="utf-8")
-        if not text.startswith("---\n"):
-            continue
-        end = text.find("\n---", 4)
-        if end < 0:
-            continue
-        front = yaml.safe_load(text[4:end]) or {}
+        end = text.find("\n---", 4) if text.startswith("---\n") else -1
+        front = yaml.safe_load(text[4:end]) or {} if end >= 0 else {}
         if isinstance(front, dict) and isinstance(front.get("description"), str):
             found[page_of(relative)] = " ".join(front["description"].split())
+        elif relative in entries:
+            opening = opening_of(text)
+            if opening:
+                found[page_of(relative)] = opening
+            else:
+                print(f"{source}: no description, and none can be made from its opening")
     return found
 
 
 def meta(attribute, name, content):
     return f'<meta {attribute}="{name}" content="{html.escape(content, quote=True)}"/>'
+
+
+def strip_meta(head, attribute, name):
+    """Remove existing instances of a generated meta tag, including mystmd's."""
+    pattern = (rf'<meta\b(?=[^>]*\s{attribute}\s*=\s*["\']'
+               rf'{re.escape(name)}["\'])[^>]*>')
+    return re.sub(pattern, "", head, flags=re.I)
 
 
 def absolute(url):
@@ -210,7 +294,7 @@ def other_pages(site):
             tags.append(f'<link rel="canonical" href="{url}"/>')
         if "apple-touch-icon" not in head:
             tags.append('<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>')
-        page.write_text(head + "".join(tags) + tail, encoding="utf-8")
+        page.write_text(head + "".join(tags) + tail, encoding="utf-8", newline="\n")
         done += 1
     print(f"Completed the head of {done} other pages (link previews)")
 
@@ -227,6 +311,7 @@ def main():
     shutil.copy(REPO / "images" / "modernmath" / "apple-touch-icon.png",
                 site / "apple-touch-icon.png")
     described = descriptions()
+    copies = copied()
     cards = area_cards(site)
     tree = Tree()
     entry_stems = {entry["url"].rstrip("/") + "/": stem for stem, entry in tree.entries.items()}
@@ -242,7 +327,7 @@ def main():
         path = url.removeprefix(ORIGIN)
         if relative == Path("index.html"):
             head = re.sub(r"<title>[^<]*</title>",
-                          "<title>ModernMath · Mathematics Encyclopaedia</title>", head, count=1)
+                          f"<title>{HOME_TITLE}</title>", head, count=1)
         # Full addresses for the picture mystmd chose; the social card where it chose none.
         head = re.sub(r'(<meta (?:property="og:image"|name="image") content=")(/[^"]*)"',
                       lambda m: f'{m.group(1)}{ORIGIN}{m.group(2)}"', head)
@@ -265,11 +350,11 @@ def main():
                      meta("property", "og:image:alt", alt)]
         description = described.get(relative)
         if description:
-            description_tag = meta("name", "description", description)
-            head, replaced = re.subn(r'<meta name="description"[^>]*>',
-                                     lambda _: description_tag, head, count=1)
-            if not replaced:
-                tags.append(description_tag)
+            head = strip_meta(head, "name", "description")
+            tags.append(meta("name", "description", description))
+        # Newer versions of mystmd already emit og:description from front matter.
+        # Keep exactly one, with the same authoritative description as above.
+        head = strip_meta(head, "property", "og:description")
         tags += [meta("property", "og:description", description or SUBTITLE),
                  meta("property", "og:type", "website"),
                  meta("property", "og:site_name", "ModernMath"),
@@ -277,10 +362,18 @@ def main():
                  meta("name", "twitter:card", "summary_large_image"),
                  f'<link rel="canonical" href="{url}"/>',
                  '<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>',
-                 SAME_TAB]
+                 f'<link rel="license" href="{layout.LICENCE_URL}"/>',
+                 SAME_TAB, SEARCH]
+        if relative in copies:
+            copy, changed = copies[relative]
+            tags.append(f'<link rel="alternate" type="text/markdown" href="{copy}"/>')
+            if changed:
+                tags.append(meta("property", "article:modified_time", changed))
+        if relative == Path("index.html"):
+            tags.append(KEEP_TITLE)
         if path in entry_stems:
             tags.append(breadcrumb_json(tree, entry_stems[path], path))
-        page.write_text(head + "".join(tags) + rest, encoding="utf-8")
+        page.write_text(head + "".join(tags) + rest, encoding="utf-8", newline="\n")
         done += 1
     print(f"Completed the head of {done} MyST pages "
           f"({len(described)} with a description of their own, {len(cards)} area cards)")

@@ -61,250 +61,321 @@ thm:commutative-gelfand-naimark:
       not part of the declaration.
     checked: 2026-11-29
 
-def:reproducing-kernel-hilbert-space:
-  - decl: [RKHS, RKHS.eval, RKHS.continuous_eval_const]
+def:banach-algebra:
+  - decl:
+      - NormedRing
+      - NonUnitalNormedRing
+      - NormedAlgebra
+      - NormedSpace
+      - CompleteSpace
+      - StarRing
+      - StarModule
     match: definition
     note: >-
-      The class RKHS 𝕜 H X V, for inner product spaces H and V over an RCLike field 𝕜 (ℝ or ℂ),
-      asks for an injective continuous linear map coeCLM : H →L[𝕜] (X → V), through which an
-      element of H is coerced to a function (an instance of FunLike). The space X → V carries the
-      product topology, so the continuity of coeCLM amounts to the continuity of every evaluation;
-      RKHS.eval H x, the composition of coeCLM with the projection at x, is the evaluation
-      ev_x, continuous by RKHS.continuous_eval_const. The class does not ask H or V to be
-      complete; the kernel functions and the kernel, and so the statements of this entry that
-      involve them, assume CompleteSpace H and CompleteSpace V, which makes them Hilbert spaces
-      as here.
-    checked: 2026-12-17
+      Mathlib has no single class of Banach algebras. A unital complex Banach
+      algebra is a NormedRing A with NormedAlgebra ℂ A and CompleteSpace A; a
+      non-unital one is a NonUnitalNormedRing A with NormedSpace ℂ A,
+      IsScalarTower ℂ A A, SMulCommClass ℂ A A and CompleteSpace A. Both ring
+      classes ask for ‖ab‖ ≤ ‖a‖ ‖b‖, and NormedAlgebra only for
+      ‖c • a‖ ≤ ‖c‖ ‖a‖; none asks for ‖1‖ = 1, which is NormOneClass A. A
+      Banach *-algebra adds StarRing A, an additive involution with
+      (ab)* = b*a*, and StarModule ℂ A, which makes it conjugate-linear; as in
+      the definition, the involution need not be continuous.
+    checked: 2026-12-21
 
-def:rkhs-kernel:
-  - decl: [RKHS.kerFun, RKHS.kernel, RKHS.kernel_apply, RKHS.kerFun_eq_adjoint_eval]
+def:spectrum:
+  - decl: [spectrum, resolventSet, resolvent, spectralRadius]
     match: definition
     note: >-
-      For complete H and V, RKHS.kerFun H x : V →L[𝕜] H is the adjoint
-      (ContinuousLinearMap.adjoint) of RKHS.eval H x, which is k_x here
-      (kerFun_eq_adjoint_eval). RKHS.kernel H is a Matrix X X (V →L[𝕜] V), that is, a function
-      of two variables in X with values in B(V), whose entry at (x, y) is
-      (kerFun H x)† ∘L kerFun H y (kernel_apply), which is K_H(x,y) here. Mathlib does not
-      single out the scalar case; the identification of k_x with a vector of H when V = 𝕜 is
-      not formalised.
-    checked: 2026-12-17
+      spectrum R a and resolventSet R a are defined for an element a of any
+      algebra over a commutative ring R, here ℂ, with algebraMap ℂ A λ - a for
+      λ1 - a. resolvent a λ is the inverse of λ1 - a where it exists and 0
+      elsewhere. spectralRadius ℂ a takes values in [0, ∞] and is the supremum
+      of |λ| over the quasispectrum, which in a unital algebra is the supremum
+      over the spectrum (spectralRadius_eq_of_unital).
+    checked: 2026-12-21
 
-prop:rkhs-reproducing:
-  - decl: [RKHS.kerFun_inner, RKHS.inner_kerFun, RKHS.adjoint_kerFun, RKHS.kerFun_apply, RKHS.kernel_inner]
-    match: same
-    note: >-
-      Mathlib's inner product ⟪x, y⟫ is conjugate linear in x and linear in y, so it is the
-      ⟨y, x⟩ of this entry. kerFun_inner, ⟪kerFun H x v, f⟫ = ⟪v, f x⟫, is the first identity of
-      item (1), and inner_kerFun is its complex conjugate; adjoint_kerFun is the second identity
-      of item (1). kerFun_apply, kerFun H y v x = kernel H x y v, is item (2). kernel_inner,
-      ⟪kernel H x y v, w⟫ = ⟪kerFun H y v, kerFun H x w⟫, is the complex conjugate of item (3).
-      For complete H and V.
-    checked: 2026-12-17
-
-prop:rkhs-kernel-norms:
-  - decl: [RKHS.norm_kernel_eq_norm_kerFun_sq, RKHS.norm_kerFun_eq_sqrt_norm_kernel, RKHS.norm_kerFun_sub_kerFun_sq, RKHS.norm_kerFun_sub_kerFun, RKHS.norm_kernel_le, RKHS.norm_kernel_sq_le, RKHS.norm_apply_le]
-    match: same
-    note: >-
-      Items (1) to (4) in order, items (1) to (3) each in two forms (with squares and with square
-      roots); the norms of B(V) and B(V, H) are operator norms. For complete H and V.
-    checked: 2026-12-17
-
-prop:rkhs-uniform-convergence:
-  - decl: [RKHS.tendstoUniformlyOn_of_norm_kerFun_le, RKHS.tendstoUniformly_of_norm_kerFun_le]
+thm:spectrum-compact:
+  - decl:
+      - spectrum.nonempty
+      - spectrum.isCompact
+      - spectrum.subset_closedBall_norm
+      - spectrum.hasDerivAt_resolvent_const_left
+      - isOpen_resolventSet
+      - Units.oneSub
     match: general
     note: >-
-      Mathlib states the result for convergence along any filter (Tendsto F l (𝓝 f)), which
-      covers nets, and for any real C; uniform convergence on S is TendstoUniformlyOn, and the
-      second declaration is the case S = X with TendstoUniformly. The equivalent form of the
-      hypothesis through K_H(x,x) is norm_kerFun_eq_sqrt_norm_kernel
-      (Proposition~\ref{prop:rkhs-kernel-norms}(1)). For complete H and V.
-    checked: 2026-12-17
+      spectrum.isCompact and spectrum.subset_closedBall_norm hold in every
+      normed algebra with summable geometric series (HasSummableGeomSeries,
+      which every complete normed ring has) over a normed field, proper for
+      compactness; the bound |λ| ≤ ‖a‖ needs no assumption on ‖1‖.
+      spectrum.nonempty assumes that the complex Banach algebra is non-trivial,
+      as the theorem does tacitly: the zero algebra has empty spectrum. The
+      resolvent has a complex derivative at each point of the resolvent set,
+      which is open; for a function of a complex variable with values in a
+      Banach space this is analyticity (DifferentiableOn.analyticOnNhd).
+      Units.oneSub t is 1 - t as a unit, with inverse ∑ tⁿ, when ‖t‖ < 1.
+    checked: 2026-12-21
 
-thm:rkhs-continuous-kernel:
-  - decl: [RKHS.continuous_kernel_tfae, RKHS.continuous_kernel_iff_continuous_kerFun, RKHS.continuous_eval_iff_continuous_kerFun, RKHS.continuous_kernel_iff_continuous_eval, RKHS.continuous_of_continuous_kernel]
+lem:polynomial-spectral-mapping:
+  - decl: spectrum.map_polynomial_aeval
     match: same
     note: >-
-      For a TopologicalSpace X and complete H and V. continuous_kernel_tfae says that the
-      continuity of p ↦ kernel H p.1 p.2 on X × X, of kerFun H and of x ↦ eval H x are
-      equivalent, the spaces of continuous linear maps carrying their norm topologies; the three
-      iff declarations are pairs of these, and continuous_of_continuous_kernel gives the
-      continuity of every f ∈ H from the continuity of the kernel.
-    checked: 2026-12-17
+      For a complex Banach algebra (a NormedRing A with NormedAlgebra ℂ A and
+      CompleteSpace A) and a polynomial p with complex coefficients: the
+      spectrum of aeval a p, which is p(a), is the image of the spectrum of a
+      under p.
+    checked: 2026-12-21
 
-prop:rkhs-kernel-functions-dense:
-  - decl: [RKHS.apply_eq_zero_of_mem_orthogonal_span_kerFun, RKHS.kerFun_dense]
+prop:spectral-radius:
+  - decl:
+      - spectrum.pow_norm_pow_one_div_tendsto_nhds_spectralRadius
+      - spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius
     match: same
     note: >-
-      Item (1) is apply_eq_zero_of_mem_orthogonal_span_kerFun, for a family x : ι → X; its
-      hypothesis, that f lies in the orthogonal complement of the span of the elements
-      kerFun H (x i) v, says that f is orthogonal to each of them. Item (2) is kerFun_dense: the
-      topological closure of the span of the elements kerFun H x v is ⊤, the whole space. For
-      complete H and V.
-    checked: 2026-12-17
+      Gelfand's formula, for a complex Banach algebra: ‖aⁿ‖^(1/n) tends to
+      spectralRadius ℂ a, the limit being taken in [0, ∞]; the second
+      declaration states it with the norm as a non-negative real.
+      spectralRadius is the supremum over the quasispectrum, which in a unital
+      algebra is the supremum over the spectrum.
+    checked: 2026-12-21
 
-thm:representer:
-  - decl: RKHS.mem_topologicalClosure_span_kerFun
-    match: same
+thm:simple-abelian:
+  - decl: NormedRing.algEquivComplexOfComplete
+    match: general
     note: >-
-      For data points x : ι → X, a function L : (ι → V) → ℝ and Ω : ℝ → ℝ with
-      StrictMonoOn Ω (Set.Ici 0); the hypothesis is the minimality of f for
-      p ↦ L (p ∘ x) + Ω ‖p‖, and the conclusion is that f lies in the topologicalClosure of the
-      span of the elements kerFun H (x i) v. The docstring calls it the representer theorem, in
-      a generalised vector-valued form. For complete H and V.
-    checked: 2026-12-17
+      The Gelfand–Mazur theorem: a complex Banach algebra, not necessarily
+      commutative, whose units are exactly its non-zero elements is isomorphic
+      to ℂ, as a ℂ-algebra, by algebraMap ℂ A. A simple commutative unital ring
+      is a field, so a simple abelian unital Banach algebra satisfies this
+      hypothesis.
+    checked: 2026-12-21
 
-def:positive-semidefinite-kernel:
-  - decl: [Matrix.IsHermitian, Matrix.PosSemidef, RKHS.posSemidef_iff_re_sum_kernel']
+def:gelfand-transform:
+  - decl: [WeakDual.characterSpace, WeakDual.gelfandTransform]
     match: definition
     note: >-
-      Mathlib writes a kernel as a matrix K : Matrix X X (V →L[𝕜] V). Matrix.IsHermitian K says
-      that the conjugate transpose of K is K, that is, the adjoint of K x y is K y x.
-      Matrix.PosSemidef K, defined for matrices over a star ring with a partial order, asks that
-      K be Hermitian and that every sum of star (T i) * K i j * T j over a finitely supported
-      family T : X →₀ (V →L[𝕜] V) be nonnegative for the order of positive operators
-      (ContinuousLinearMap.instLoewnerPartialOrder): this is item (1) of
-      Proposition~\ref{prop:positive-semidefinite-kernel-forms}. posSemidef_iff_re_sum_kernel'
-      shows that it is equivalent to the definition here: K is Hermitian and the real part of
-      the sum of ⟪K x' x w, w'⟫ over the pairs of points of a finitely supported family
-      X →₀ V is nonnegative. Mathlib's ⟪K x' x w, w'⟫ is ⟨w', K(x',x)w⟩ here, with the same real
-      part as ⟨K(x',x)w, w'⟩, and for a Hermitian K the sum is real, so that a nonnegative real
-      part is a nonnegative sum as here; a finitely supported family has one vector at each of finitely many
-      distinct points, to which the families here reduce by adding the vectors at a repeated
-      point. For complete V.
-    checked: 2026-12-17
+      characterSpace 𝕜 A is the set of non-zero multiplicative elements of the
+      weak dual, with the weak* topology: its elements are continuous by
+      definition, which for a Banach algebra is no restriction
+      (Theorem~\ref{thm:characters}). gelfandTransform 𝕜 A is defined for a
+      unital algebra only, as the algebra homomorphism into
+      C(characterSpace 𝕜 A, 𝕜) sending a to φ ↦ φ(a).
+    checked: 2026-12-21
 
-prop:positive-semidefinite-kernel-forms:
-  - decl: [RKHS.posSemidef_tfae, RKHS.posSemidef_iff_re_sum_kernel, RKHS.posSemidef_iff_re_sum_kernel', Matrix.PosSemidef]
-    match: same
+thm:characters:
+  - decl:
+      - NonUnitalAlgHom.norm_apply_le_self
+      - AlgHom.norm_toStrongDual_toNonUnitalAlgHom
+      - WeakDual.ker_isMaximal
+      - WeakDual.CharacterSpace.ext_ker
+      - Ideal.toCharacterSpace
+      - Ideal.toCharacterSpace_apply_eq_zero_of_mem
+    match: general
     note: >-
-      For a matrix K : Matrix X X (V →L[𝕜] V) with V complete, posSemidef_tfae says that the
-      following are equivalent: K.PosSemidef, which is item (1), the order being that of
-      positive operators (IsPositive: symmetric, with re ⟪A u, u⟫ ≥ 0); K Hermitian with a
-      nonnegative real part of the sum of conj z * w * ⟪K x' x v, v'⟫ over the pairs of points
-      ((x, v), z) and ((x', v'), w) of the graph of a finitely supported f : X × V →₀ 𝕜, which is
-      item (3); and K Hermitian with a nonnegative real part of the sum of ⟪K x' x w, w'⟫ over
-      the pairs of points of a finitely supported family X →₀ V, which is item (2), the sum
-      being real for a Hermitian K (posSemidef_iff_re_sum_kernel and posSemidef_iff_re_sum_kernel' are two of these
-      equivalences). Mathlib's ⟪x, y⟫ is ⟨y, x⟩ here, and its families are finitely supported,
-      so indexed by distinct points or pairs, to which the families here reduce by grouping
-      terms. The statement here assumes K Hermitian, which Mathlib adds to items (2) and (3) and
-      which Matrix.PosSemidef contains.
-    checked: 2026-12-17
+      Together these give the theorem. An algebra homomorphism φ from a normed
+      algebra with summable geometric series to its field satisfies
+      |φ(a)| ≤ ‖a‖, so it is continuous (an instance in the same file makes it
+      a continuous linear map); its norm is 1 when ‖1‖ = 1 (NormOneClass A),
+      and at most 1 in general. The kernel of a character is a maximal ideal,
+      and a character is determined by its kernel. In a commutative complex
+      Banach algebra, Ideal.toCharacterSpace I is a character that vanishes on
+      the maximal ideal I, so its kernel is I.
+    checked: 2026-12-21
 
-thm:rkhs-kernel:
-  - decl: [RKHS.isHermitian_kernel, RKHS.posSemidef_kernel, RKHS.posSemidef_iff_re_sum_kernel']
-    match: same
+cor:maximal-ideal-space:
+  - decl:
+      - WeakDual.CharacterSpace.norm_toStrongDual_le_one
+      - WeakDual.CharacterSpace.isClosed
+      - WeakDual.instT2Space
+    match: partial
     note: >-
-      posSemidef_kernel says that kernel H is Matrix.PosSemidef, which is positive
-      semidefiniteness in the sense of Definition~\ref{def:positive-semidefinite-kernel} by
-      posSemidef_iff_re_sum_kernel'; isHermitian_kernel is its Hermitian part. For complete H
-      and V.
-    checked: 2026-12-17
+      The unital case. The character space of a unital normed algebra with
+      summable geometric series over a proper field lies in the closed unit
+      ball of the dual and is weak* closed; from these Mathlib proves, by the
+      Banach–Alaoglu theorem, that it is compact, in an instance without a name
+      in Mathlib/Analysis/Normed/Algebra/Basic.lean. It is Hausdorff as a
+      subspace of the weak dual. The local compactness of the character space
+      of a non-unital algebra is not part of these declarations.
+    checked: 2026-12-21
 
-prop:rkhs-same-kernel:
-  - decl: [RKHS.equiv, RKHS.coe_equiv, RKHS.equiv_kerFun, RKHS.ext]
-    match: same
+thm:gelfand-transform:
+  - decl:
+      - WeakDual.gelfandTransform
+      - WeakDual.CharacterSpace.ext
+      - WeakDual.CharacterSpace.exists_apply_eq_zero
+      - WeakDual.CharacterSpace.mem_spectrum_iff_exists
+      - spectrum.gelfandTransform_eq
+    match: partial
     note: >-
-      For reproducing kernel Hilbert spaces H and H' with complete H, H' and V, and
-      h : kernel H = kernel H', RKHS.equiv h is a linear isometric equivalence H ≃ₗᵢ[𝕜] H';
-      coe_equiv says that it preserves functions and equiv_kerFun that it maps kerFun H x v to
-      kerFun H' x v. Its uniqueness follows from RKHS.ext, the injectivity of the coercion to
-      functions. Mathlib builds the isometry through the space RKHS.OfKernel (kernel H), not by
-      the argument of the proof here.
-    checked: 2026-12-17
+      The unital case, for a commutative complex Banach algebra.
+      gelfandTransform is an algebra homomorphism into
+      C(characterSpace ℂ A, ℂ), which is C_0 since the character space is
+      compact (Corollary~\ref{cor:maximal-ideal-space}), and its image separates
+      the characters, since characters that agree everywhere are equal. A
+      non-unit is sent to zero by some character, so σ(a) is the set of values
+      φ(a), and the Gelfand transform of a has spectrum σ(a). Not part of these
+      declarations: the non-unital case, the bound ‖â‖∞ ≤ ‖a‖ and the equality
+      ‖â‖∞ = r(a).
+    checked: 2026-12-21
 
-thm:moore-aronszajn:
-  - decl: [RKHS.OfKernel, RKHS.OfKernel.instRKHS, RKHS.OfKernel.kernel_ofKernel, RKHS.equiv, RKHS.coe_equiv, RKHS.kerFun_apply, RKHS.kerFun_dense, RKHS.kernel_inner]
-    match: same
-    note: >-
-      For a matrix K : Matrix X X (V →L[𝕜] V) with V complete and an instance Fact K.PosSemidef
-      (positive semidefinite in Mathlib's sense, which is the sense here by
-      posSemidef_iff_re_sum_kernel'), RKHS.OfKernel K is the completion of the space
-      X × V →₀ 𝕜 of finitely supported scalar functions on X × V with the semi-inner product
-      given by K; OfKernel.instRKHS makes it a reproducing kernel Hilbert space on X with values
-      in V, and kernel_ofKernel says that its kernel is K. The construction differs from that of the proof here, which completes the
-      span of the functions K(·, x)v. The uniqueness is RKHS.equiv with coe_equiv
-      (Proposition~\ref{prop:rkhs-same-kernel}); the description of the kernel functions, their
-      density and their inner products are kerFun_apply, kerFun_dense and kernel_inner, whose
-      ⟪x, y⟫ is ⟨y, x⟩ here.
-    checked: 2026-12-17
-
-prop:rkhs-closed-subspace:
-  - decl: [RKHS.instRKHSSubmodule, RKHS.kerFun_submodule, RKHS.kernel_submodule, RKHS.kernel_orthogonal, Submodule.isClosed_orthogonal]
-    match: same
-    note: >-
-      For a submodule M of H with CompleteSpace M, which for complete H says that M is closed,
-      and complete H and V. Items (1) to (4) in order. In kerFun_submodule the projection is
-      orthogonalProjectionOnto, with values in M; in kernel_submodule it is starProjection, the
-      same projection as an operator on H. kernel_orthogonal is the identity of item (4), and
-      Submodule.isClosed_orthogonal says that M^⊥ is closed.
-    checked: 2026-12-17
-
-def:rank-one-kernel:
-  - decl: [RKHS.outerKernel, RKHS.outerKernel_apply, InnerProductSpace.rankOne]
+def:normed-space:
+  - decl: [NormedAddCommGroup, NormedSpace]
     match: definition
     note: >-
-      RKHS.outerKernel 𝕜 φ has the entry rankOne 𝕜 (φ x) (φ y) at (x, y), the operator
-      v ↦ ⟪φ y, v⟫ • φ x, which is v ↦ ⟨v, φ(y)⟩φ(x) in the convention of this entry. Mathlib
-      calls K_φ the outer kernel of φ. Completeness of V is not needed.
-    checked: 2026-12-17
+      A normed space is a normed additive commutative group with a NormedSpace
+      structure over a normed field, which asks only ‖c • x‖ ≤ ‖c‖ ‖x‖ (equality
+      follows); a Banach space is one that is also a CompleteSpace.
+    checked: 2026-12-21
 
-prop:rank-one-kernel:
-  - decl: [RKHS.posSemidef_outerKernel, RKHS.kernel_span_singleton, RKHS.posSemidef_norm_sq_smul_kernel_sub_outerKernel, RKHS.OfKernel.kernel_ofKernel, RKHS.equiv, RKHS.coe_equiv]
-    match: same
+prop:bounded-operators:
+  - decl:
+      - SemilinearMapClass.bound_of_continuous
+      - IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap
+      - ContinuousLinearMap.lipschitz
+    match: partial
     note: >-
-      Item (1) is posSemidef_outerKernel. Item (2) is kernel_span_singleton,
-      kernel (𝕜 ∙ f) = (‖f‖⁻¹)^2 • outerKernel 𝕜 f, which also holds for f = 0 with Mathlib's
-      convention 0⁻¹ = 0; that 𝕜 ∙ f is complete is an instance. Item (3) is
-      posSemidef_norm_sq_smul_kernel_sub_outerKernel, stated for the space RKHS.OfKernel K,
-      whose kernel is K (kernel_ofKernel); for any H it follows through RKHS.equiv, which maps H
-      onto OfKernel (kernel H) preserving norms and, by coe_equiv, functions. Positive
-      semidefiniteness is Matrix.PosSemidef, which is the sense here
-      (Proposition~\ref{prop:positive-semidefinite-kernel-forms}). For complete H and V.
-    checked: 2026-12-17
+      For linear maps between normed spaces over a nontrivially normed field:
+      continuity is equivalent to a bound ‖Tx‖ ≤ M ‖x‖ (IsBoundedLinearMap), and
+      a continuous linear map is Lipschitz with constant ‖T‖. That continuity at
+      0 implies continuity is not part of these declarations.
+    checked: 2026-12-21
 
-def:rkhs-sum:
-  - decl: [RKHS.Add'.generator, RKHS.Add'.generator_apply, RKHS.Add'.sumSpace, RKHS.Add'.mk_eq]
+def:operator-norm:
+  - decl: ContinuousLinearMap.opNorm
     match: definition
     note: >-
-      generator H H' is the continuous linear map (f, g) ↦ ⇑f + ⇑g from WithLp 2 (H × H'), the
-      Hilbert sum H ⊕₂ H', to X → V (generator_apply), which is Γ here; sumSpace H H', written
-      H + H' with a notation scoped to RKHS.Add', is the quotient of WithLp 2 (H × H') by its
-      kernel, with the quotient norm, and mk_eq says that the class of (f, g) is the function
-      generator H H' (f, g). The kernel of generator is closed by an unnamed instance of the
-      same file.
-    checked: 2026-12-17
+      Defined as the infimum of the bounds c ≥ 0 with ‖f x‖ ≤ c ‖x‖, which is
+      the supremum of ‖f x‖ over the unit ball; for continuous semilinear maps
+      between seminormed spaces. The dual space is StrongDual.
+    checked: 2026-12-21
 
-thm:rkhs-sum:
-  - decl: [Submodule.quotientEquivOrthogonal, Submodule.instQuotientInnerProductSpace, RKHS.Add'.projection, RKHS.Add'.range_projection, RKHS.Add'.mk_projection, RKHS.Add'.exists_eq_add_and_norm_sq_eq_add, RKHS.Add'.norm_sq_le, RKHS.Add'.kerFun_mem_orthogonal, RKHS.Add'.kerFun_apply_eq_mk, RKHS.Add'.projection_kerFun, RKHS.Add'.norm_sq_kerFun_add, RKHS.Add'.kernel_sum_eq_sum_of_kernel]
+prop:operator-space-complete:
+  - decl: ContinuousLinearMap.instCompleteSpace
+    match: general
+    note: >-
+      Continuous linear maps from a sequential topological vector space, such as
+      a normed space, to a complete uniform additive group form a complete
+      space; for normed spaces the topology is that of the operator norm.
+    checked: 2026-12-21
+
+def:compact-operator:
+  - decl: [IsCompactOperator, isCompactOperator_iff_isCompact_closure_image_ball]
+    match: definition
+    note: >-
+      IsCompactOperator f says that f maps a neighbourhood of 0 into a compact
+      set; for linear maps between normed spaces this is equivalent to the
+      closure of the image of a ball being compact.
+    checked: 2026-12-21
+
+prop:compact-operators:
+  - decl: [compactOperator, isClosed_setOfPred_isCompactOperator]
+    match: partial
+    note: >-
+      The compact operators form a closed submodule of the operators. That
+      operators of finite rank are compact is not stated in Mathlib; Tau Ceti
+      states it (next link).
+    checked: 2026-12-21
+  - decl: LinearMap.HasFiniteRange.isCompactOperator
+    source: tauceti
+    match: partial
+    note: >-
+      A continuous linear map of finite rank (with finitely generated range) is
+      compact, for maps into a topological vector space over a locally compact
+      nontrivially normed field such as ℝ or ℂ. That the compact operators form
+      a closed subspace is in the Mathlib link.
+    checked: 2026-12-21
+
+cor:inverse-mapping:
+  - decl: [LinearEquiv.continuous_symm, ContinuousLinearEquiv.ofBijective]
+    match: partial
+    note: >-
+      Part (1), for Banach spaces over any nontrivially normed field: the
+      inverse of a continuous linear bijection is continuous.
+    checked: 2026-12-21
+
+def:complemented-subspace:
+  - decl: [Submodule.ClosedComplemented, Submodule.IsTopCompl]
+    match: definition
+    note: >-
+      ClosedComplemented p asks for a continuous projection onto p; IsTopCompl p
+      q says that q is an algebraic complement of p with continuous projections,
+      which for Banach spaces means that p and q are closed
+      (Submodule.isTopCompl_iff_isCompl_isClosed).
+    checked: 2026-12-21
+
+prop:complemented-projections:
+  - decl:
+      - Submodule.closedComplemented_iff_isClosed_exists_isClosed_isCompl
+      - Submodule.isTopCompl_iff_isCompl_isClosed
+      - ContinuousLinearMap.IsIdempotentElem.isTopCompl
+      - Submodule.prodEquivOfIsTopCompl
+      - Submodule.quotientEquivOfIsTopCompl
     match: same
     note: >-
-      Item (1): quotientEquivOrthogonal is the linear isometry of the quotient by a complete
-      subspace N onto N^⊥, from which instQuotientInnerProductSpace transports the inner product
-      of the quotient, whose norm is the quotient norm; an unnamed instance of
-      Reproducing/Operations.lean makes H + H' a reproducing kernel Hilbert space, for complete H
-      and H'; projection H H' is the linear isometry Π, with range N^⊥ (range_projection), and
-      mk_projection says that QΠ is the identity. Item (2) is exists_eq_add_and_norm_sq_eq_add
-      with norm_sq_le, for complete H and H' (V need not be complete); that Π f gives f₁ and f₂
-      follows from mk_projection, mk_eq and the norm of WithLp 2 (H × H'), as in the proof of
-      exists_eq_add_and_norm_sq_eq_add. Item (3) is kerFun_mem_orthogonal, kerFun_apply_eq_mk,
-      projection_kerFun and norm_sq_kerFun_add, and item (4) is kernel_sum_eq_sum_of_kernel, for
-      complete H, H' and V.
-    checked: 2026-12-17
+      For Banach spaces over a complete nontrivially normed field; the
+      isomorphisms with the product and with the quotient are for topological
+      complements.
+    checked: 2026-12-21
 
-cor:rkhs-kernel-sum:
-  - decl: [Matrix.PosSemidef.add, RKHS.Add'.OfKernelAddEquiv, RKHS.coe_equiv, RKHS.Add'.exists_eq_add_and_norm_sq_eq_add, RKHS.Add'.norm_sq_le, RKHS.Add'.mk_eq, RKHS.Add'.generator_apply]
+prop:finite-complemented:
+  - decl: [Submodule.ClosedComplemented.of_finiteDimensional, Submodule.ClosedComplemented.of_finiteDimensional_quotient]
+    match: general
+    note: >-
+      Finite-dimensional subspaces of locally convex (polynormable) spaces over
+      ℝ or ℂ, and closed subspaces of finite codimension of topological vector
+      spaces over a complete nontrivially normed field.
+    checked: 2026-12-21
+
+thm:finite-dimensional-norms:
+  - decl:
+      - FiniteDimensional.completeSpace
+      - Submodule.isClosed_of_finiteDimensional
+      - LinearEquiv.toContinuousLinearEquiv
+      - LinearMap.continuous_of_finiteDimensional
+    match: general
+    note: >-
+      For Hausdorff topological vector spaces over a complete nontrivially
+      normed field: every linear map from a finite-dimensional space is
+      continuous, so linear equivalences are homeomorphisms (equivalence of
+      norms), finite-dimensional spaces are complete and their subspaces closed.
+    checked: 2026-12-21
+
+lem:riesz-lemma:
+  - decl: [riesz_lemma, riesz_lemma_of_lt_one]
+    match: partial
+    note: >-
+      riesz_lemma_of_lt_one is the lemma over ℝ or ℂ, with a unit vector;
+      riesz_lemma holds over any normed field. The case ε = 0 for
+      finite-dimensional subspaces is not stated.
+    checked: 2026-12-21
+
+thm:riesz-compact-ball:
+  - decl: [FiniteDimensional.of_isCompact_closedBall₀, FiniteDimensional.proper]
     match: same
     note: >-
-      Matrix.PosSemidef.add gives the positive semidefiniteness of K + K' (a scoped instance of
-      Reproducing/Operations.lean records it). OfKernelAddEquiv K K' is a linear isometric
-      equivalence of RKHS.OfKernel (K + K') onto OfKernel K + OfKernel K'; it is defined as
-      RKHS.equiv for the equality of kernels given by kernel_ofKernel and
-      kernel_sum_eq_sum_of_kernel, so it preserves functions by coe_equiv. The description of the
-      elements and of the norm then follows from exists_eq_add_and_norm_sq_eq_add and
-      norm_sq_le, and, for the functions f₁ + f₂ to be elements, from mk_eq and generator_apply:
-      the class of (f₁, f₂) is the function f₁ + f₂. For complete V.
-    checked: 2026-12-17
+      Over a complete nontrivially normed field, a normed space with a compact
+      closed ball of positive radius is finite-dimensional. Conversely a
+      finite-dimensional normed space is proper when the scalar field is locally
+      compact, in particular over ℝ or ℂ.
+    checked: 2026-12-21
+
+cor:norming-functionals:
+  - decl: [exists_dual_vector, exists_dual_vector'', NormedSpace.norm_le_dual_bound]
+    match: partial
+    note: >-
+      Over ℝ or ℂ, exists_dual_vector'' gives a norming functional of norm at most
+      1 for every x, including x = 0; exists_dual_vector gives norm exactly 1 when
+      x is nonzero. These imply the norm formula and separation of points.
+      Nonattainment of functional norms is not stated by this bundle.
+    checked: 2026-12-21
+
+def:bidual:
+  - decl: NormedSpace.inclusionInDoubleDualLi
+    match: definition
+    note: >-
+      The canonical map into the bidual as a linear isometry, over ℝ or ℂ.
+    checked: 2026-12-21
 
 def:hilbert-space:
   - decl: [PreInnerProductSpace.Core, InnerProductSpace.Core, InnerProductSpace, HilbertSpace]
@@ -731,4 +802,249 @@ ex:uniformly-convex-spaces:
       ‖x‖ ≤ 1 and ‖y‖ ≤ 1, is exists_forall_closed_ball_dist_add_le_two_sub, and
       with δ/4 in place of its δ it gives the condition of the definition, which
       has strict inequalities and bounds ‖(x + y)/2‖.
+    checked: 2026-12-17
+
+def:reproducing-kernel-hilbert-space:
+  - decl: [RKHS, RKHS.eval, RKHS.continuous_eval_const]
+    match: definition
+    note: >-
+      The class RKHS 𝕜 H X V, for inner product spaces H and V over an RCLike field 𝕜 (ℝ or ℂ),
+      asks for an injective continuous linear map coeCLM : H →L[𝕜] (X → V), through which an
+      element of H is coerced to a function (an instance of FunLike). The space X → V carries the
+      product topology, so the continuity of coeCLM amounts to the continuity of every evaluation;
+      RKHS.eval H x, the composition of coeCLM with the projection at x, is the evaluation
+      ev_x, continuous by RKHS.continuous_eval_const. The class does not ask H or V to be
+      complete; the kernel functions and the kernel, and so the statements of this entry that
+      involve them, assume CompleteSpace H and CompleteSpace V, which makes them Hilbert spaces
+      as here.
+    checked: 2026-12-17
+
+def:rkhs-kernel:
+  - decl: [RKHS.kerFun, RKHS.kernel, RKHS.kernel_apply, RKHS.kerFun_eq_adjoint_eval]
+    match: definition
+    note: >-
+      For complete H and V, RKHS.kerFun H x : V →L[𝕜] H is the adjoint
+      (ContinuousLinearMap.adjoint) of RKHS.eval H x, which is k_x here
+      (kerFun_eq_adjoint_eval). RKHS.kernel H is a Matrix X X (V →L[𝕜] V), that is, a function
+      of two variables in X with values in B(V), whose entry at (x, y) is
+      (kerFun H x)† ∘L kerFun H y (kernel_apply), which is K_H(x,y) here. Mathlib does not
+      single out the scalar case; the identification of k_x with a vector of H when V = 𝕜 is
+      not formalised.
+    checked: 2026-12-17
+
+prop:rkhs-reproducing:
+  - decl: [RKHS.kerFun_inner, RKHS.inner_kerFun, RKHS.adjoint_kerFun, RKHS.kerFun_apply, RKHS.kernel_inner]
+    match: same
+    note: >-
+      Mathlib's inner product ⟪x, y⟫ is conjugate linear in x and linear in y, so it is the
+      ⟨y, x⟩ of this entry. kerFun_inner, ⟪kerFun H x v, f⟫ = ⟪v, f x⟫, is the first identity of
+      item (1), and inner_kerFun is its complex conjugate; adjoint_kerFun is the second identity
+      of item (1). kerFun_apply, kerFun H y v x = kernel H x y v, is item (2). kernel_inner,
+      ⟪kernel H x y v, w⟫ = ⟪kerFun H y v, kerFun H x w⟫, is the complex conjugate of item (3).
+      For complete H and V.
+    checked: 2026-12-17
+
+prop:rkhs-kernel-norms:
+  - decl: [RKHS.norm_kernel_eq_norm_kerFun_sq, RKHS.norm_kerFun_eq_sqrt_norm_kernel, RKHS.norm_kerFun_sub_kerFun_sq, RKHS.norm_kerFun_sub_kerFun, RKHS.norm_kernel_le, RKHS.norm_kernel_sq_le, RKHS.norm_apply_le]
+    match: same
+    note: >-
+      Items (1) to (4) in order, items (1) to (3) each in two forms (with squares and with square
+      roots); the norms of B(V) and B(V, H) are operator norms. For complete H and V.
+    checked: 2026-12-17
+
+prop:rkhs-uniform-convergence:
+  - decl: [RKHS.tendstoUniformlyOn_of_norm_kerFun_le, RKHS.tendstoUniformly_of_norm_kerFun_le]
+    match: general
+    note: >-
+      Mathlib states the result for convergence along any filter (Tendsto F l (𝓝 f)), which
+      covers nets, and for any real C; uniform convergence on S is TendstoUniformlyOn, and the
+      second declaration is the case S = X with TendstoUniformly. The equivalent form of the
+      hypothesis through K_H(x,x) is norm_kerFun_eq_sqrt_norm_kernel
+      (Proposition~\ref{prop:rkhs-kernel-norms}(1)). For complete H and V.
+    checked: 2026-12-17
+
+thm:rkhs-continuous-kernel:
+  - decl: [RKHS.continuous_kernel_tfae, RKHS.continuous_kernel_iff_continuous_kerFun, RKHS.continuous_eval_iff_continuous_kerFun, RKHS.continuous_kernel_iff_continuous_eval, RKHS.continuous_of_continuous_kernel]
+    match: same
+    note: >-
+      For a TopologicalSpace X and complete H and V. continuous_kernel_tfae says that the
+      continuity of p ↦ kernel H p.1 p.2 on X × X, of kerFun H and of x ↦ eval H x are
+      equivalent, the spaces of continuous linear maps carrying their norm topologies; the three
+      iff declarations are pairs of these, and continuous_of_continuous_kernel gives the
+      continuity of every f ∈ H from the continuity of the kernel.
+    checked: 2026-12-17
+
+prop:rkhs-kernel-functions-dense:
+  - decl: [RKHS.apply_eq_zero_of_mem_orthogonal_span_kerFun, RKHS.kerFun_dense]
+    match: same
+    note: >-
+      Item (1) is apply_eq_zero_of_mem_orthogonal_span_kerFun, for a family x : ι → X; its
+      hypothesis, that f lies in the orthogonal complement of the span of the elements
+      kerFun H (x i) v, says that f is orthogonal to each of them. Item (2) is kerFun_dense: the
+      topological closure of the span of the elements kerFun H x v is ⊤, the whole space. For
+      complete H and V.
+    checked: 2026-12-17
+
+thm:representer:
+  - decl: RKHS.mem_topologicalClosure_span_kerFun
+    match: same
+    note: >-
+      For data points x : ι → X, a function L : (ι → V) → ℝ and Ω : ℝ → ℝ with
+      StrictMonoOn Ω (Set.Ici 0); the hypothesis is the minimality of f for
+      p ↦ L (p ∘ x) + Ω ‖p‖, and the conclusion is that f lies in the topologicalClosure of the
+      span of the elements kerFun H (x i) v. The docstring calls it the representer theorem, in
+      a generalised vector-valued form. For complete H and V.
+    checked: 2026-12-17
+
+def:positive-semidefinite-kernel:
+  - decl: [Matrix.IsHermitian, Matrix.PosSemidef, RKHS.posSemidef_iff_re_sum_kernel']
+    match: definition
+    note: >-
+      Mathlib writes a kernel as a matrix K : Matrix X X (V →L[𝕜] V). Matrix.IsHermitian K says
+      that the conjugate transpose of K is K, that is, the adjoint of K x y is K y x.
+      Matrix.PosSemidef K, defined for matrices over a star ring with a partial order, asks that
+      K be Hermitian and that every sum of star (T i) * K i j * T j over a finitely supported
+      family T : X →₀ (V →L[𝕜] V) be nonnegative for the order of positive operators
+      (ContinuousLinearMap.instLoewnerPartialOrder): this is item (1) of
+      Proposition~\ref{prop:positive-semidefinite-kernel-forms}. posSemidef_iff_re_sum_kernel'
+      shows that it is equivalent to the definition here: K is Hermitian and the real part of
+      the sum of ⟪K x' x w, w'⟫ over the pairs of points of a finitely supported family
+      X →₀ V is nonnegative. Mathlib's ⟪K x' x w, w'⟫ is ⟨w', K(x',x)w⟩ here, with the same real
+      part as ⟨K(x',x)w, w'⟩, and for a Hermitian K the sum is real, so that a nonnegative real
+      part is a nonnegative sum as here; a finitely supported family has one vector at each of finitely many
+      distinct points, to which the families here reduce by adding the vectors at a repeated
+      point. For complete V.
+    checked: 2026-12-17
+
+prop:positive-semidefinite-kernel-forms:
+  - decl: [RKHS.posSemidef_tfae, RKHS.posSemidef_iff_re_sum_kernel, RKHS.posSemidef_iff_re_sum_kernel', Matrix.PosSemidef]
+    match: same
+    note: >-
+      For a matrix K : Matrix X X (V →L[𝕜] V) with V complete, posSemidef_tfae says that the
+      following are equivalent: K.PosSemidef, which is item (1), the order being that of
+      positive operators (IsPositive: symmetric, with re ⟪A u, u⟫ ≥ 0); K Hermitian with a
+      nonnegative real part of the sum of conj z * w * ⟪K x' x v, v'⟫ over the pairs of points
+      ((x, v), z) and ((x', v'), w) of the graph of a finitely supported f : X × V →₀ 𝕜, which is
+      item (3); and K Hermitian with a nonnegative real part of the sum of ⟪K x' x w, w'⟫ over
+      the pairs of points of a finitely supported family X →₀ V, which is item (2), the sum
+      being real for a Hermitian K (posSemidef_iff_re_sum_kernel and posSemidef_iff_re_sum_kernel' are two of these
+      equivalences). Mathlib's ⟪x, y⟫ is ⟨y, x⟩ here, and its families are finitely supported,
+      so indexed by distinct points or pairs, to which the families here reduce by grouping
+      terms. The statement here assumes K Hermitian, which Mathlib adds to items (2) and (3) and
+      which Matrix.PosSemidef contains.
+    checked: 2026-12-17
+
+thm:rkhs-kernel:
+  - decl: [RKHS.isHermitian_kernel, RKHS.posSemidef_kernel, RKHS.posSemidef_iff_re_sum_kernel']
+    match: same
+    note: >-
+      posSemidef_kernel says that kernel H is Matrix.PosSemidef, which is positive
+      semidefiniteness in the sense of Definition~\ref{def:positive-semidefinite-kernel} by
+      posSemidef_iff_re_sum_kernel'; isHermitian_kernel is its Hermitian part. For complete H
+      and V.
+    checked: 2026-12-17
+
+prop:rkhs-same-kernel:
+  - decl: [RKHS.equiv, RKHS.coe_equiv, RKHS.equiv_kerFun, RKHS.ext]
+    match: same
+    note: >-
+      For reproducing kernel Hilbert spaces H and H' with complete H, H' and V, and
+      h : kernel H = kernel H', RKHS.equiv h is a linear isometric equivalence H ≃ₗᵢ[𝕜] H';
+      coe_equiv says that it preserves functions and equiv_kerFun that it maps kerFun H x v to
+      kerFun H' x v. Its uniqueness follows from RKHS.ext, the injectivity of the coercion to
+      functions. Mathlib builds the isometry through the space RKHS.OfKernel (kernel H), not by
+      the argument of the proof here.
+    checked: 2026-12-17
+
+thm:moore-aronszajn:
+  - decl: [RKHS.OfKernel, RKHS.OfKernel.instRKHS, RKHS.OfKernel.kernel_ofKernel, RKHS.equiv, RKHS.coe_equiv, RKHS.kerFun_apply, RKHS.kerFun_dense, RKHS.kernel_inner]
+    match: same
+    note: >-
+      For a matrix K : Matrix X X (V →L[𝕜] V) with V complete and an instance Fact K.PosSemidef
+      (positive semidefinite in Mathlib's sense, which is the sense here by
+      posSemidef_iff_re_sum_kernel'), RKHS.OfKernel K is the completion of the space
+      X × V →₀ 𝕜 of finitely supported scalar functions on X × V with the semi-inner product
+      given by K; OfKernel.instRKHS makes it a reproducing kernel Hilbert space on X with values
+      in V, and kernel_ofKernel says that its kernel is K. The construction differs from that of the proof here, which completes the
+      span of the functions K(·, x)v. The uniqueness is RKHS.equiv with coe_equiv
+      (Proposition~\ref{prop:rkhs-same-kernel}); the description of the kernel functions, their
+      density and their inner products are kerFun_apply, kerFun_dense and kernel_inner, whose
+      ⟪x, y⟫ is ⟨y, x⟩ here.
+    checked: 2026-12-17
+
+prop:rkhs-closed-subspace:
+  - decl: [RKHS.instRKHSSubmodule, RKHS.kerFun_submodule, RKHS.kernel_submodule, RKHS.kernel_orthogonal, Submodule.isClosed_orthogonal]
+    match: same
+    note: >-
+      For a submodule M of H with CompleteSpace M, which for complete H says that M is closed,
+      and complete H and V. Items (1) to (4) in order. In kerFun_submodule the projection is
+      orthogonalProjectionOnto, with values in M; in kernel_submodule it is starProjection, the
+      same projection as an operator on H. kernel_orthogonal is the identity of item (4), and
+      Submodule.isClosed_orthogonal says that M^⊥ is closed.
+    checked: 2026-12-17
+
+def:rank-one-kernel:
+  - decl: [RKHS.outerKernel, RKHS.outerKernel_apply, InnerProductSpace.rankOne]
+    match: definition
+    note: >-
+      RKHS.outerKernel 𝕜 φ has the entry rankOne 𝕜 (φ x) (φ y) at (x, y), the operator
+      v ↦ ⟪φ y, v⟫ • φ x, which is v ↦ ⟨v, φ(y)⟩φ(x) in the convention of this entry. Mathlib
+      calls K_φ the outer kernel of φ. Completeness of V is not needed.
+    checked: 2026-12-17
+
+prop:rank-one-kernel:
+  - decl: [RKHS.posSemidef_outerKernel, RKHS.kernel_span_singleton, RKHS.posSemidef_norm_sq_smul_kernel_sub_outerKernel, RKHS.OfKernel.kernel_ofKernel, RKHS.equiv, RKHS.coe_equiv]
+    match: same
+    note: >-
+      Item (1) is posSemidef_outerKernel. Item (2) is kernel_span_singleton,
+      kernel (𝕜 ∙ f) = (‖f‖⁻¹)^2 • outerKernel 𝕜 f, which also holds for f = 0 with Mathlib's
+      convention 0⁻¹ = 0; that 𝕜 ∙ f is complete is an instance. Item (3) is
+      posSemidef_norm_sq_smul_kernel_sub_outerKernel, stated for the space RKHS.OfKernel K,
+      whose kernel is K (kernel_ofKernel); for any H it follows through RKHS.equiv, which maps H
+      onto OfKernel (kernel H) preserving norms and, by coe_equiv, functions. Positive
+      semidefiniteness is Matrix.PosSemidef, which is the sense here
+      (Proposition~\ref{prop:positive-semidefinite-kernel-forms}). For complete H and V.
+    checked: 2026-12-17
+
+def:rkhs-sum:
+  - decl: [RKHS.Add'.generator, RKHS.Add'.generator_apply, RKHS.Add'.sumSpace, RKHS.Add'.mk_eq]
+    match: definition
+    note: >-
+      generator H H' is the continuous linear map (f, g) ↦ ⇑f + ⇑g from WithLp 2 (H × H'), the
+      Hilbert sum H ⊕₂ H', to X → V (generator_apply), which is Γ here; sumSpace H H', written
+      H + H' with a notation scoped to RKHS.Add', is the quotient of WithLp 2 (H × H') by its
+      kernel, with the quotient norm, and mk_eq says that the class of (f, g) is the function
+      generator H H' (f, g). The kernel of generator is closed by an unnamed instance of the
+      same file.
+    checked: 2026-12-17
+
+thm:rkhs-sum:
+  - decl: [Submodule.quotientEquivOrthogonal, Submodule.instQuotientInnerProductSpace, RKHS.Add'.projection, RKHS.Add'.range_projection, RKHS.Add'.mk_projection, RKHS.Add'.exists_eq_add_and_norm_sq_eq_add, RKHS.Add'.norm_sq_le, RKHS.Add'.kerFun_mem_orthogonal, RKHS.Add'.kerFun_apply_eq_mk, RKHS.Add'.projection_kerFun, RKHS.Add'.norm_sq_kerFun_add, RKHS.Add'.kernel_sum_eq_sum_of_kernel]
+    match: same
+    note: >-
+      Item (1): quotientEquivOrthogonal is the linear isometry of the quotient by a complete
+      subspace N onto N^⊥, from which instQuotientInnerProductSpace transports the inner product
+      of the quotient, whose norm is the quotient norm; an unnamed instance of
+      Reproducing/Operations.lean makes H + H' a reproducing kernel Hilbert space, for complete H
+      and H'; projection H H' is the linear isometry Π, with range N^⊥ (range_projection), and
+      mk_projection says that QΠ is the identity. Item (2) is exists_eq_add_and_norm_sq_eq_add
+      with norm_sq_le, for complete H and H' (V need not be complete); that Π f gives f₁ and f₂
+      follows from mk_projection, mk_eq and the norm of WithLp 2 (H × H'), as in the proof of
+      exists_eq_add_and_norm_sq_eq_add. Item (3) is kerFun_mem_orthogonal, kerFun_apply_eq_mk,
+      projection_kerFun and norm_sq_kerFun_add, and item (4) is kernel_sum_eq_sum_of_kernel, for
+      complete H, H' and V.
+    checked: 2026-12-17
+
+cor:rkhs-kernel-sum:
+  - decl: [Matrix.PosSemidef.add, RKHS.Add'.OfKernelAddEquiv, RKHS.coe_equiv, RKHS.Add'.exists_eq_add_and_norm_sq_eq_add, RKHS.Add'.norm_sq_le, RKHS.Add'.mk_eq, RKHS.Add'.generator_apply]
+    match: same
+    note: >-
+      Matrix.PosSemidef.add gives the positive semidefiniteness of K + K' (a scoped instance of
+      Reproducing/Operations.lean records it). OfKernelAddEquiv K K' is a linear isometric
+      equivalence of RKHS.OfKernel (K + K') onto OfKernel K + OfKernel K'; it is defined as
+      RKHS.equiv for the equality of kernels given by kernel_ofKernel and
+      kernel_sum_eq_sum_of_kernel, so it preserves functions by coe_equiv. The description of the
+      elements and of the norm then follows from exists_eq_add_and_norm_sq_eq_add and
+      norm_sq_le, and, for the functions f₁ + f₂ to be elements, from mk_eq and generator_apply:
+      the class of (f₁, f₂) is the function f₁ + f₂. For complete V.
     checked: 2026-12-17

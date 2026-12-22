@@ -11,14 +11,7 @@ are Weil complete. For metrizable groups the Raikov completion is the
 completion of {prf:ref}`prop-completion`, and Weil completeness passes
 to quotients by closed normal subgroups. Continuous $\mathbb{Z}$-bilinear maps
 on products of dense subgroups of abelian groups, with values in a complete
-Hausdorff abelian group, extend to the whole groups. The completion of a
-group whose left and right uniformities coincide, the extension of
-homomorphisms to it, the extension of bilinear maps and the completeness of
-quotients are formalised in Mathlib, in the files
-`Mathlib/Topology/Algebra/GroupCompletion.lean` and
-`Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean` (Patrick Massot
-and Johannes Hölzl) and `Mathlib/Topology/Algebra/Group/Quotient.lean`
-(Johannes Hölzl, Mario Carneiro, Patrick Massot and Yury Kudryashov).
+Hausdorff abelian group, extend to the whole groups.
 
 :::{prf:definition} Cauchy nets
 :label: def-cauchy-nets
@@ -336,3 +329,14 @@ $\mathbb{Z}$ with the topology of the subgroups $n\mathbb{Z}$, $n\geq1$, is
 isomorphic to $\prod_p\mathbb{J}_p$
 (Exercise 7.3.10 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
 :::
+
+% formalisation-note
+
+The completion of a
+group whose left and right uniformities coincide, the extension of
+homomorphisms to it, the extension of bilinear maps and the completeness of
+quotients are formalised in Mathlib, in the files
+`Mathlib/Topology/Algebra/GroupCompletion.lean` and
+`Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean` (Patrick Massot
+and Johannes Hölzl) and `Mathlib/Topology/Algebra/Group/Quotient.lean`
+(Johannes Hölzl, Mario Carneiro, Patrick Massot and Yury Kudryashov).

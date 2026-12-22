@@ -216,64 +216,252 @@
 % U3MKNLFW, FFZDTRJX) still have no file in any record.
 % Added the same day: BalcarFranek1997, the source of prop:extremely-disconnected
 % and cor:discrete-cohen, whose published text is not in Zotero.
+%
+% Checked on 18 December 2026, at 20:30 (Europe/Rome), through the connector:
+% records with readable full text were added to the Zotero collection
+% modernmath-pr201-sources-2026-12-18. Removed because Zotero now has their
+% readable full text: Wainer1970 (XGXHA6US, PDF 33BJEZ5B), Mostowski1949
+% (8C54AVSX, PDF 3KSTBWXQ, the scan of IMPAN with an OCR text layer), Wang1957
+% (SE36QRKC, PDF 2T8CVBBK), Zermelo1908 (43MJ7WH3, PDF N8IA9Q2V),
+% vonNeumann1925 (V5KHA875, PDF DQBVZXWN) and LoebWainer1970 (VCBUGUCN, with
+% its PDF; its second part and the correction of 1971 are in Zotero too). Their
+% attributions on von Neumann's axiom, Mostowski's collapse and Wainer's comparison
+% of his functions are now in rem:zfc-sets-history and thm:fast-growing-domination.
+% EilenbergSchuetzenberger1969 and Mirimanoff1917 now have records without a file.
+%
+% Added on 20 December 2026, for the import of Mathlib's functional analysis
+% (batch A, issue 240): Bourbaki2023Spectral, the reference of Mathlib's file
+% on Fredholm operators (Fredholm/Basic.lean), which has no record in Zotero.
+%
+% Added on 21 December 2026, for the import of Mathlib's general topology
+% (batch A3, issue 247): Franklin1965, where sequential spaces were first studied
+% in depth, which has no record in Zotero.
 
-% Added on 21 December 2026 with the import of Hilbert spaces and their
-% operators from Mathlib (area 46, batch 1: the entries 46/20 Hilbert spaces,
-% 46/71 Reproducing kernel Hilbert spaces, 47/01 Operators on Hilbert spaces
-% and 47/02 Unbounded operators): the originals and textbooks those entries
-% would cite. Their new results are proved in full and linked to Mathlib, and
-% cite no new work. The session that added these entries had no Zotero
-% connector, so none of these works was searched for in Zotero: each entry is
-% removed as soon as a search finds its readable full text there. Every record
-% was checked on zbMATH or Crossref, as its annotation says (keyword
-% banach-spaces; c-star-algebras for KadisonRingrose1983).
+%
+% Checked on 22 December 2026, at 07:38 (Europe/Rome), through the connector.
+% Removed because Zotero now has their readable full text: BalcarFranek1997
+% (VSC9AZS9, PDF 5R27X3KV, and ZZGQ6HSD, PDF 5D3S4VX4, each 28 of 28 pages) and
+% Franklin1965 (NB7KWBV3, PDF 365UKW4N, the publisher's scan with an OCR text
+% layer, 5 of 5 double pages; the other file of that record, 3P67ZJTT, is
+% BalcarFranek1997). Their attributions are now in the entries: Theorems 3.3 and
+% 6.6(2) of Balcar and Franek in prop:extremely-disconnected and
+% cor:discrete-cohen, and Franklin's in def:sequential-space,
+% thm:first-countable-frechet, prop:frechet-urysohn and prop:sequential-spaces.
+%
+% Checked on 22 December 2026, at 06:10 (Lisbon), all the works listed: every
+% record of each in Zotero, and every file, opened to compare its title, its
+% pages and its text with the entry. Removed because the connector reads their
+% full text: BalcarFranek1997 (VSC9AZS9, PDF 5R27X3KV, 28 pages), Fabian1997
+% (4F2QB4X4, PDF 9STZ6QJZ, 193 pages), EilenbergSchuetzenberger1969 (7XNKQQPV,
+% PDF NKWRWDDH, 19 pages), Mirimanoff1917 (EDVEWDFQ, PDF CG3UCNCT, 17 pages),
+% Jarden1982 (UP8IM2CV, PDF RM7MBNMI, 5 pages), RonquilloRivera2018 (MBVQLN8R,
+% PDF N9H2KFJ5, 126 pages).
+%
+% Removed the same day because Zotero has their full text, read through the
+% local interface of Zotero on the editor's computer, every page indexed:
+% Cutland1980 (9IRWGNBG, PDF EJANPLXC, 272 pages), Davis1958 (2NEL5RPL, PDF
+% VQ7FEB72, 237 pages), Minsky1967 (3CZPKSRY, PDF I2BXAW94, 334 pages),
+% Tarski1951Decision (VUELR5QB, PDF KNKPU63W, 70 pages), Ackermann1928
+% (3BZDTG2E, PDF 8RKE8XHX, 16 pages), Arden1961 (5GI39GTF, PDF NRUJFAZY, 19
+% pages), BarwiseEklof1969 (FWWIIDKT, PDF C48TX6NJ, 17 pages),
+% BialynickiBirulaRosenlicht1962 (5KRVHWPQ, PDF M5KRSV7J, 5 pages),
+% Birkhoff1935 (JL3U3ZPC, PDF D79WT38Y, 23 pages), Brzozowski1964 (KCPE6ETV,
+% PDF XTBZDZME, 14 pages), BuraliForti1897 (76WXK6BR, PDF 8AD8I82M, 11 pages),
+% Cantor1895 (XV3GI4B6, PDF C8EAL93P, 32 pages), Cantor1897 (EZD8PD27, PDF
+% ZLVN3G2V, 40 pages), Chomsky1959 (NSZYF3AI, PDF KU2WQUKQ, 31 pages),
+% ChurchRosser1936 (PEGCRGRU, PDF TUZAE629, 12 pages), Davis1973 (NPC77CHU, PDF
+% 35GNZVC5, 38 pages), DavisPutnamRobinson1961 (CYQNY55R, PDF ESIT3X6N, 13
+% pages), DershowitzManna1979 (HA2UX4JY, PDF XIVGMQ8F, 12 pages), Echenique2005
+% (4AJM38CF, PDF QKJSREJ7, 4 pages), Eklof1973 (ADAKTI27, PDF U836J7CV, 8
+% pages), GinsburgSpanier1964 (6DJEZ9WP, PDF S7XIVHDH, 37 pages),
+% GinsburgSpanier1966 (ZA3GGDCZ, PDF 6F67M4GE, 15 pages), Goedel1931 (UD4643QY,
+% PDF TXJ46GVU, 26 pages), GrothendieckEGAIV3 (9T2TD4AR, PDF G4DDPUSD, 244
+% pages), Haase2018 (4WPM49DN, PDF 6CYTRYDZ, 16 pages), Hartogs1915 (VNVRUWF5,
+% PDF W4Y8986I, 6 pages), Hausdorff1908 (QJUDYT6K, PDF 5NDKLMTE, 71 pages),
+% Henkin1949 (43KVGJPU, PDF ZN3G3333, 9 pages), Huet1980 (YBYD6YCH, PDF
+% IMNXSAC5, 25 pages), KetonenSolovay1981 (8AV97P47, PDF L5Q44Y4N, 49 pages),
+% KirbyParis1982 (XVM2BA26, PDF I5FIERUU, 9 pages), Kleene1936 (WPFSLUSG, PDF
+% PTIN68NU, 16 pages), Kleene1938 (RYJNYTVQ, PDF K6DEZIZN, 7 pages), Kleene1943
+% (FZVX62XP, PDF JL5RUK2W, 34 pages), Kleene1956 (QA6Z4G3A, PDF 4FZ7ENNX, 40
+% pages), KleenePost1954 (3CFQ88TB, PDF EB5JDPKJ, 30 pages), Koenig1905
+% (J84YGEYN, PDF JJEESDE8, 4 pages), Loewenheim1915 (DX7ZCEQY, PDF MTW8J4W3, 24
+% pages), Miller1976 (2SBQ6RQX, PDF 5UWKE32D, 22 pages), Myhill1955 (MQCGTWJZ,
+% PDF VPWCBR3I, 12 pages), Nerode1958 (QX2MVLDV, PDF SQ5GZ97P, 5 pages),
+% Newman1942 (AV4IQ36M, PDF R9TDP6T4, 22 pages), Parikh1966 (6Z5P3ZE5, PDF
+% 39UQ77XT, 12 pages), Peter1934 (9EJ3NLZ7, PDF CST6935S, 21 pages),
+% Pospisil1937 (FG94FFFA, PDF GG66BDKQ, 3 pages), Post1936 (3WXT8ZR5, PDF
+% N4RURZVU, 4 pages), Post1944 (UNZUVWXP, PDF UG43U96P, 33 pages),
+% RabinScott1959 (73TZQTZI, PDF Z3NZJJEG, 12 pages), Rice1953 (XEGPI99D, PDF
+% 85GA4ID3, 10 pages), RobinsonJ1952 (ZBDHGIJX, PDF SCMRR6PX, 14 pages),
+% RobinsonR1947 (PZ8C6UCQ, PDF LYGJEQEL, 18 pages), SchmidtD1976 (G7DVQA5C, PDF
+% 66M2JCT4, 7 pages), Schwichtenberg1971 (HNPPX4JC, PDF DMFLD8FI, 14 pages),
+% Shannon1956 (TNMD5NM5, PDF 4HVPWYYH, 10 pages), Steinitz1910 (BGMT5P24, PDF
+% JVQR26ZP, 143 pages), Stone1936 (BAR37F3R, PDF RGIFS5W3, 76 pages),
+% Tarski1955 (ZDBNSW5T, PDF P9QMJPRS, 29 pages), Turing1936 (BRWQZG3N, PDF
+% MTA448C6, 36 pages), Turing1939 (QZBHN5BW, PDF QL6I9IZK, 68 pages),
+% Veblen1908 (BYF3LG6T, PDF AJRMXRMB, 14 pages), Werner1997 (IBFZS58L, PDF
+% PFJDAAC9, 17 pages), Zermelo1904 (6DYZ4CPQ, PDF SR5UYSUA, 3 pages), Zorn1935
+% (4TVYKCYW, PDF AZEMAMI9, 4 pages); and Goedel1930 (CFJGGBKG, PDF
+% X2QNDGQP, 12 pages; it was on the record of Fodor1956, 4Y3B6H7P, and was
+% moved the same day).
+% These records were added on 21 and 22 December, after the last
+% synchronisation of that computer (21 December, 12:45 UTC). It synchronised
+% again on 22 December at 07:32 (Lisbon), and the connector then read the text
+% of each, with every page.
+%
+% The PDF of GrothendieckEGAIV3 has pp. 5--248, with Proposition (10.4.11) on
+% p. 103. The PDFs found on the records of Fodor1956 and Franklin1965 were other
+% papers, since taken off them; that of HopcroftUllman1979 is another edition,
+% and that of Peirce1885 stops at p. 196: see their entries.
+%
+% Later on 22 December 2026, searchable PDFs of the seventeen unreadable works
+% were made from their DjVu files and scans, with a text layer by OCR, and
+% attached in Zotero beside the originals. Removed because Zotero has indexed
+% every page of them, and the connector read each after the synchronisation of
+% 07:32: Borel1898 (6J7WE4YL, PDF BAJRJTPD, 145
+% pages), Hausdorff1914 (LNXGCYPD, PDF TU4KEJK8, 243 pages), HrbacekJech1999
+% (C4APG9FV, PDF 8RKSQGGT, 308 pages), Sierpinski1958 (T56XP8QI, PDF V3QEAL85,
+% 488 pages), Los1954 (TQ4XVGTD, PDF LRIZ98QT, 3 pages), Rado1964 (986BES6P,
+% PDF CFTV3M9T, 6 pages), SierpinskiTarski1930 (EAEJPFJ9, PDF 5ERKNTEU, 5
+% pages), Tarski1930Mesure (7N8TQGH4, PDF IY753T78, 5 pages), Enderton2001
+% (ESCZKSPD, PDF 2Y3N2IN3, 326 pages), Hodges1997 (GGYKEELJ, PDF S9JUZE3K, 325
+% pages), Kleene1952 (B2UCUSQY, PDF PABG8M4P, 560 pages), Kunen2009 (F2TDT4KX,
+% PDF 4MKI49ME, 262 pages), Kunen2011 (5ZNWS583, PDF PVAXA2CK, 412 pages),
+% Rogers1967 (LK666S67, PDF 6P2BE3N9, 504 pages), Sipser2006 (SRH3VGHB, PDF
+% MKCJQBAW, 410 pages), Soare1987 (53BL34FN, PDF 4YIQ4KXP, 455 pages),
+% Takeuti1987 (ITFZJRDA, PDF 5NGWVERZ, 500 pages).
+%
+% The OCR text is good for prose and poor for formulas: check a formula against
+% the image of the page. The PDFs of Hausdorff1914, Los1954, Rado1964,
+% SierpinskiTarski1930 and Tarski1930Mesure have two pages of the original on
+% each page. The file of Sierpinski1958 is the second edition (1965) and that
+% of Sipser2006 the first (1997); their entries said that these would do.
+% Sierpinski's record is dated 1958, and the record of Enderton2001 is dated
+% 1972, but its file is the second edition (2001).
+%
+% Checked again on 22 December 2026, at 07:45 (Lisbon), all the works still
+% listed, by title, by author and by file name. Removed because the connector
+% now reads its full text: Franklin1965 (NB7KWBV3, PDF 365UKW4N, 5 pages, each
+% with two pages of the journal, 106 to 115; the paper is pp. 107--115), a copy
+% with an OCR text layer attached at 07:37. The older PDF on that record,
+% 3P67ZJTT, was Balcar and Franek (1997), a duplicate of the PDF on VSC9AZS9,
+% and is now in the bin of Zotero. Entry 54/17 now credits Franklin's paper. No
+% other work listed has gained a full text since the check of 06:10.
+%
+% Added on 22 December 2026, at 08:40 (Europe/Rome), for the import of
+% Mathlib's general topology (batch A4, issue 247): Jones1937, Vedenissoff1936 and
+% Davis1961, which have no record in Zotero.
+%
+% Added on 22 December 2026, at 11:00 (Lisbon): 8 works, 7 missing and 1
+% incomplete, from the audit of the classification of Mathlib's modules in
+% #245. Mathlib cites them, by the same keys, in the modules named in their
+% annotations (at its commit 9a422c5b); none is in the encyclopaedia's
+% bibliographies. The keyword gives the area of the module. Their records were
+% compared on 21 December with Crossref, zbMATH Open and the publishers'
+% pages, except where an annotation says otherwise. The other 17 works of the
+% audit's list are not added, because the connector reads their full text.
+%
+% Added on 22 December 2026, at 13:33 (Europe/Rome), for the import of Mathlib's general
+% topology (batch A5b, issue 247): Gale1950, which has no record in Zotero.
+%
+% Checked again on 22 December 2026, at 15:31 (Lisbon), all the 49 works
+% listed, by title, by author and by file name, counting only records and
+% files that are not in the bin of Zotero: 27 are left, 24 missing and 3
+% incomplete. Removed because the connector now reads their full text, with
+% every page, and each file was opened to compare its title and pages with the
+% entry: Jones1937 (JQJWNIRF, PDF 3KU3586J, 7 pages); Davis1961 (NDAVAW7J, PDF
+% AT646HAL, 10 pages); Enderton1977 (GVCGGW3N, PDF PZ4DNGIF, 294 pages);
+% Hermes1969 (VWSCSKUD, PDF 8U475R2V, 270 pages); Kaye1991 (DMXGVWN4, PDF
+% KIASYV7D, 303 pages); RobinsonA1951 (VPY7A4LB, PDF T3FIZX39, 199 pages);
+% RobinsonA1966 (CHAM7ERP, PDF SZN53AAU, 299 pages); Weil1946 (HWE764N4, PDF
+% 546FS3W3, 303 pages); BarHillelPerlesShamir1961 (KMZLA58W, PDF XW5D63D8, 30
+% pages); Cantor1892 (6FL4GNSN, PDF YRXNHJEB, 4 pages); Carneiro2019
+% (MCC73CLK, PDF HXK6RNK6, 17 pages); FrayneMorelScott1962 (QI5UF8XR, PDF
+% ZABQ7GFX, 18 pages); HanVanDoorn2019 (Z687BUQP, PDF LRNXFMAB, 19 pages);
+% Malcev1936 (3KIQKLLE, PDF AWYTRHXY, 14 pages); Tarski1954Models (48M7MKJH,
+% PDF ICH9X7B7, 10 pages; GC2DXRPS, PDF IJGTY57U, 7 pages; RVBEF3AG, PDF
+% 6DRXGYAC, 9 pages); vonNeumann1923 (HKSWER9E, PDF 23CUI45M, 10 pages);
+% Bourbaki2023Spectral (GL24VWJI, PDF P49GULE5, 579 pages);
+% GrunbaumShephard1987 (H6BTBPEZ, PDF E3K7BX5U, 357 pages); Janich1984
+% (BJMCBYZI, PDF WJMWY7TS, 204 pages); kallenberg2017 (MFII95T9, PDF L6Z587TL,
+% 702 pages); beals2004 (4KJD5VTV, PDF WMZF3MQX, 273 pages); carlen2010
+% (KUQ3BZWW, PDF HVLG7EME, 216 pages).
+%
+% Notes on these files. Hermes1969 is the second edition. carlen2010 is in the
+% whole volume; the chapter starts on page 84 of the PDF. The PDF of
+% kallenberg2017 is named after Gruenbaum and Shephard, but it is Kallenberg's
+% book. The PDF of Cantor1892 has only the paper (pp. 75--78). Those of
+% Cantor1892, vonNeumann1923, FrayneMorelScott1962, Janich1984, RobinsonA1966,
+% Weil1946 and GrunbaumShephard1987 were made on this day from scans or DjVu
+% files: their text is good for prose and poor for formulas, so check a
+% formula against the image of the page. Those of FrayneMorelScott1962 (most
+% pages) and GrunbaumShephard1987 have two pages of the original on each page.
+%
+% The annotations of the removed entries, in the history of this file, name
+% the statements that the works could source. These attributions are still to
+% be checked in the texts. Huntington1905 goes from missing to incomplete.
+%
+% Added on 22 December 2026 (Europe/Rome), for the import of Mathlib's general
+% topology (batch A6, issue 247): Stone1937 and Tychonoff1930, which have no
+% record in Zotero.
+%
+% Added on 22 December 2026 (Europe/Rome), for the import of Mathlib's general
+% topology (batch A7, issue 247): KnasterKuratowski1921 and Sierpinski1921,
+% which have no record in Zotero.
+
+% Added on 22 December 2026, for the import of Mathlib's functional analysis
+% (batch 1, Hilbert spaces and their operators: the entries 46/20 Hilbert
+% spaces, 46/79 Reproducing kernel Hilbert spaces, 47/04 Operators on Hilbert
+% spaces and 47/05 Unbounded operators on Hilbert spaces): 24 works, the
+% originals and textbooks those entries would cite. Their new results are
+% proved in full and linked to Mathlib, and cite no new work. The session that
+% added them had no Zotero connector, so none was searched for in Zotero: each
+% is removed as soon as a search finds its readable full text there. Every
+% record was checked on zbMATH Open or Crossref on 21 December 2026, as its
+% annotation says (keyword banach-spaces; c-star-algebras for
+% KadisonRingrose1983).
 
 % ----------------------------------------------------------------- missing
 
+% General topology (import of Mathlib's Topology, issue 247).
 
-
-@article{BalcarFranek1997,
-  author       = {Balcar, Bohuslav and Franek, Franti{\v{s}}ek},
-  title        = {Structural properties of universal minimal dynamical systems
-                  for discrete semigroups},
-  journaltitle = {Transactions of the American Mathematical Society},
-  volume       = {349},
-  number       = {5},
-  pages        = {1697--1724},
-  date         = {1997},
-  doi          = {10.1090/S0002-9947-97-01868-0},
-  keywords     = {missing, topological-dynamics},
-  annotation   = {Zotero: VSC9AZS9, a record made from the DOI on 14 December
-                  2026, without a file (the publisher refuses scripted
-                  downloads, and the editor decided not to attach it). The
-                  sources of the two results of 37/18 that have no flag: that
-                  the universal minimal flow of a discrete group is extremally
-                  disconnected (prop:extremely-disconnected; Theorem 3.3 there,
-                  for discrete semigroups, credited for groups to Ellis), and
-                  that for a countable group it is the Stone space of a Cohen
-                  algebra (cor:discrete-cohen; Theorem 6.6(2), credited to
-                  Balcar and B{\l}aszczyk). Locators read in the authors'
-                  preprint of 3 June 1996, not in the published version.},
+@article{Gale1950,
+  author       = {Gale, David},
+  title        = {Compact sets of functions and function rings},
+  journaltitle = {Proceedings of the American Mathematical Society},
+  volume       = {1},
+  number       = {3},
+  pages        = {303--308},
+  date         = {1950},
+  doi          = {10.1090/S0002-9939-1950-0036503-X},
+  keywords     = {missing, general-topology},
+  annotation   = {No record in Zotero on 22 December 2026. The article is free
+                  at the American Mathematical Society, but the site asks for a
+                  browser check that an automated session does not pass, so a
+                  person has to download it. Escardo, Lawson and Simpson
+                  (2004), p. 114, name it as apparently the first reference in
+                  print to k-spaces, a notion that it attributes to Hurewicz;
+                  it would be the source of def:compactly-coherent-space in
+                  54/38. DOI checked at doi.org.},
 }
 
-@book{Fabian1997,
-  author     = {Fabian, Mari{\'a}n J.},
-  title      = {G{\^a}teaux Differentiability of Convex Functions and Topology},
-  subtitle   = {Weak Asplund Spaces},
-  series     = {Canadian Mathematical Society Series of Monographs and Advanced
-                Texts},
-  publisher  = {Wiley},
-  location   = {New York},
-  date       = {1997},
-  isbn       = {978-0-471-16822-5},
-  keywords   = {missing, banach-spaces},
-  annotation = {Zotero: 4F2QB4X4, into which the fourteen duplicate records
-                (BEMEA43Z and others) were merged on 6 December 2026; no file,
-                and no attachment found by title or author. Projectional
-                resolutions of the identity and weakly Lindel{\"o}f determined
-                spaces.
-                Checked on 11 December 2026: 4F2QB4X4 and N78UIFSN, neither
-                with a file; at 05:00, also ZRB9AX4K, without a file.},
+@article{Vedenissoff1936,
+  author       = {Vedenissoff, N.},
+  title        = {Sur les fonctions continues dans les espaces topologiques},
+  journaltitle = {Fundamenta Mathematicae},
+  volume       = {27},
+  pages        = {234--238},
+  date         = {1936},
+  doi          = {10.4064/fm-27-1-234-238},
+  keywords     = {missing, general-topology},
+  annotation   = {No record in Zotero on 22 December 2026. The publisher's site
+                  (IMPAN) has a free scan behind a browser check that an
+                  automated session does not pass, so a person has to download
+                  it. Engelking (1989), Theorem 1.5.19 and p. 47, credits it,
+                  with a second paper of 1940 (Compositio Mathematica 7,
+                  194-200), with the characterisation of perfectly normal spaces
+                  by zero sets, thm:perfectly-normal-zero-sets in 54/23. Data
+                  checked on Crossref.},
 }
 
 @article{Grothendieck1957Dual,
@@ -291,7 +479,9 @@
                   predual (thm:second-dual, thm:predual-unique).
                 Checked on 11 December 2026: PM36WZJ4, without a file;
                 5G6KG3JI is no longer in the library; at 05:00, also
-                PFLWWZSD, without a file.},
+                PFLWWZSD, without a file.
+                  Checked on 22 December 2026: YBGXKRPK, CJYHQL7L, ET3UCY7A,
+                  BPYXJILE, CQM9M3HL and NTT8LDAX, all without a file.},
 }
 
 
@@ -307,20 +497,11 @@
                   commutative C*-algebra with no normal functionals
                   (thm:w-star-monotone), now cited from Pedersen 3.9.7.
                 Checked on 11 December 2026: Y3B9ZGGL, Q955KFFM and KBB7XCR7,
-                none with a file; at 05:00, also DWRYCA9N, without a file.},
+                none with a file; at 05:00, also DWRYCA9N, without a file.
+                  Checked on 22 December 2026: Q955KFFM, UD5NMCXL, 5FTCRA2N,
+                  EVRUWHPT, ELRDZJ7S, L9TYA85F and WUPZWRA5, all without a
+                  file.},
 }
-
-
-
-
-
-
-
-
-
-
-
-
 
 @article{ZellerMeier1968,
   author       = {Zeller-Meier, G.},
@@ -338,8 +519,451 @@
                   (thm:amenable-crossed-product).
                 Checked on 11 December 2026: W3NS4SI5, LBTX5TXH, IY2MYPCQ,
                 QWNJT8JZ and LWH8MWTD, none with a file; at 05:00, also
-                TCJVEMWJ, without a file.},
+                TCJVEMWJ, without a file.
+                  Checked on 22 December 2026: FFZDTRJX, DGZMZZP4, U3MKNLFW,
+                  BNR7UJFH, I3HB7PLN, 9VMHB7QR and RXU49ZAT, all without a
+                  file.},
 }
+
+@article{Stone1937,
+  author       = {Stone, M. H.},
+  title        = {Applications of the theory of {B}oolean rings to general
+                  topology},
+  journaltitle = {Transactions of the American Mathematical Society},
+  volume       = {41},
+  number       = {3},
+  pages        = {375--481},
+  date         = {1937},
+  doi          = {10.1090/S0002-9947-1937-1501905-7},
+  keywords     = {missing, general-topology},
+  annotation   = {No record in Zotero on 22 December 2026. The article is free
+                  at the American Mathematical Society, but the site asks for a
+                  browser check that an automated session does not pass, so a
+                  person has to download it. Engelking (1989), historical and
+                  bibliographic notes to Section 3.6, says that the
+                  Cech-Stone compactification was introduced by Cech and by
+                  M. H. Stone in 1937; the article would be a second original
+                  source of def:stone-cech-compactification and
+                  thm:stone-cech-universal in 54/41. DOI checked at Crossref.},
+}
+
+@article{Tychonoff1930,
+  author       = {Tychonoff, A.},
+  title        = {{\"U}ber die topologische Erweiterung von R{\"a}umen},
+  journaltitle = {Mathematische Annalen},
+  volume       = {102},
+  number       = {1},
+  pages        = {544--561},
+  date         = {1930},
+  doi          = {10.1007/BF01782364},
+  keywords     = {missing, general-topology},
+  annotation   = {No record in Zotero on 22 December 2026. The Goettingen
+                  digital library, which has other volumes of the journal,
+                  does not offer volume 102, and EuDML gives only the record.
+                  Springer asks for access; the University of Bologna's proxy
+                  asked for a sign-in that an automated session does not make.
+                  Cech (1937), pp. 823 and 831, credits to this article the
+                  existence of the compactification of a completely regular
+                  space to which all bounded continuous functions extend; it
+                  would be the original source of thm:stone-cech-embedding(3)
+                  and prop:stone-cech-cube in 54/41. DOI checked at Crossref.},
+}
+
+@article{KnasterKuratowski1921,
+  author       = {Knaster, B. and Kuratowski, C.},
+  title        = {Sur les ensembles connexes},
+  journaltitle = {Fundamenta Mathematicae},
+  volume       = {2},
+  pages        = {206--255},
+  date         = {1921},
+  doi          = {10.4064/fm-2-1-206-255},
+  keywords     = {missing, general-topology},
+  annotation   = {No record in Zotero on 22 December 2026. The article is free
+                  at the Institute of Mathematics of the Polish Academy of
+                  Sciences and in its digital library, but both sites ask for a
+                  browser check that an automated session does not pass, so a
+                  person has to download it. Engelking (1989), historical and
+                  bibliographic notes to Section 6.1, says that it contains his
+                  Theorems 6.1.7 and 6.1.9; Problem 6.3.23 credits to it the
+                  space that is totally disconnected but not totally separated.
+                  It would be an original source of prop:connected-subsets and
+                  prop:connected-unions in 54/44 and of ex:erdos-space in
+                  54/46. DOI checked at Crossref.},
+}
+
+@article{Sierpinski1921,
+  author       = {Sierpi{\'n}ski, Wac{\l}aw},
+  title        = {Sur les ensembles connexes et non connexes},
+  journaltitle = {Fundamenta Mathematicae},
+  volume       = {2},
+  pages        = {81--95},
+  date         = {1921},
+  doi          = {10.4064/fm-2-1-81-95},
+  keywords     = {missing, general-topology},
+  annotation   = {No record in Zotero on 22 December 2026. The article is free
+                  at the Institute of Mathematics of the Polish Academy of
+                  Sciences and in its digital library, but both sites ask for a
+                  browser check that an automated session does not pass, so a
+                  person has to download it. Engelking (1989), historical and
+                  bibliographic notes to Section 6.2, says that the totally
+                  separated spaces, which he calls totally disconnected, were
+                  introduced in it; it would be the original source of
+                  def:totally-separated in 54/46. DOI checked at Crossref.},
+}
+
+% Mathematical logic, entries 35 to 59: checked on 17 December 2026, by searching
+% for the records of each work and reading their files through the connector.
+
+% missing: books
+
+@book{ChangKeisler1990,
+  author     = {Chang, C. C. and Keisler, H. Jerome},
+  title      = {Model Theory},
+  edition    = {3},
+  series     = {Studies in Logic and the Foundations of Mathematics},
+  number     = {73},
+  publisher  = {North-Holland},
+  location   = {Amsterdam},
+  date       = {1990},
+  keywords   = {missing, mathematical-logic},
+  annotation = {Zotero, checked on 17 December 2026: 37JA5PNA, 2JED5GNX and
+                NU9ZVCLC, records dated 1977 without a file. The standard
+                reference for ultraproducts and compactness (entry 37), types
+                (entry 40) and categoricity (entry 41). Data checked on zbMATH
+                (Zbl 0697.03022).
+                Checked on 22 December 2026: 37JA5PNA, BXHZG87X, 2JED5GNX,
+                TI6GB2AW, DNCH663W, NU9ZVCLC, PX5A9XN9 and UFY5RIBF, all
+                without a file.},
+}
+
+@book{Hessenberg1906,
+  author     = {Hessenberg, Gerhard},
+  title      = {{G}rundbegriffe der {M}engenlehre},
+  publisher  = {Vandenhoeck \& Ruprecht},
+  location   = {G{\"{o}}ttingen},
+  date       = {1906},
+  keywords   = {missing, mathematical-logic},
+  annotation = {No record in Zotero on 17 December 2026. According to Jech, the
+                first proof that the square of an infinite cardinal is the
+                cardinal itself (thm:infinite-cardinal-square in entry 54).
+                Jech refers to page 593, hence probably to a printing in a
+                journal, whose data have not been verified; either printing
+                would serve. Data checked on zbMATH (Zbl 37.0067.03).
+                Checked on 22 December 2026: LQ3J97LX, without a file.},
+}
+
+@book{HopcroftUllman1979,
+  author     = {Hopcroft, John E. and Ullman, Jeffrey D.},
+  title      = {Introduction to Automata Theory, Languages, and Computation},
+  series     = {Addison-Wesley Series in Computer Science},
+  publisher  = {Addison-Wesley},
+  location   = {Reading, MA},
+  date       = {1979},
+  keywords   = {incomplete, mathematical-logic},
+  annotation = {No record in Zotero on 17 December 2026. The standard reference
+                for the whole of entry 44 (automata, regular languages,
+                context-free grammars). Data checked on zbMATH (Zbl
+                0426.68001).
+                Checked on 22 December 2026: 5E6YR97N, whose PDFs DMKL7LGB (a
+                scan without text) and E7GX7RCR (the same scan with an OCR text
+                layer, 537 pages) are another book: the second edition, of
+                2001, by Hopcroft, Motwani and Ullman. The edition of 1979 is
+                still missing.},
+}
+
+@book{Luxemburg1973,
+  author     = {Luxemburg, W. A. J.},
+  title      = {Non-standard analysis},
+  publisher  = {Mathematics Department, California Institute of Technology},
+  location   = {Pasadena},
+  date       = {1973},
+  keywords   = {missing, mathematical-logic},
+  annotation = {Zotero, checked on 19 December 2026: R6SR4CWB and 5MKBL229,
+                both without a file. Lecture notes that present nonstandard
+                analysis through the ultrapower construction
+                (rem:hyperreals-history in entry 60). Data from the Zotero
+                records (MR 0491162) and from the bibliography of
+                DiNassoGoldbringLupini2019; not found on zbMATH.
+                Checked on 22 December 2026: 5MKBL229, 4WKHUVWB and R6SR4CWB,
+                all without a file.},
+}
+
+@book{Schroeder1895,
+  author     = {Schr{\"{o}}der, Ernst},
+  title      = {Vorlesungen {\"{u}}ber die {A}lgebra der {L}ogik},
+  subtitle   = {{III}. {B}and, {A}lgebra und {L}ogik der {R}elative, {E}rste
+                {A}bteilung},
+  publisher  = {B. G. Teubner},
+  location   = {Leipzig},
+  date       = {1895},
+  keywords   = {missing, mathematical-logic},
+  annotation = {No record in Zotero on 17 December 2026. Hodges (page 82) names
+                Schr{\"{o}}der, 1895, as the first to study the sets definable
+                in a structure; that this volume is the work meant is to be
+                confirmed (def:definable-set in entry 39). Data checked on
+                zbMATH (Zbl 26.0074.01).
+                Checked on 22 December 2026: H22FSEYN, without a file.},
+}
+
+% missing: papers
+
+@incollection{Aczel1978,
+  author     = {Aczel, Peter},
+  title      = {The type theoretic interpretation of constructive set theory},
+  booktitle  = {Logic Colloquium '77},
+  series     = {Studies in Logic and the Foundations of Mathematics},
+  number     = {96},
+  publisher  = {North-Holland},
+  location   = {Amsterdam},
+  pages      = {56--66},
+  date       = {1978},
+  keywords   = {missing, mathematical-logic},
+  annotation = {No record of this paper (the third paper of the series, of
+                1986, is AI33XLC3) in Zotero on 17 December 2026. Possible
+                source of sets as well-founded trees over a universe of types
+                (def:pre-set and rem:zfset-mathlib in entry 57), which the
+                entry does not attribute. Data checked on zbMATH (Zbl
+                0481.03035).
+                Checked on 22 December 2026: 72SX9ZCS, without a file.},
+}
+
+@article{Bloch1953,
+  author       = {Bloch, G{\'{e}}rard},
+  title        = {Sur les ensembles stationnaires de nombres ordinaux et les
+                  suites distingu{\'{e}}es de fonctions r{\'{e}}gressives},
+  journaltitle = {Comptes Rendus de l'Acad{\'{e}}mie des Sciences, Paris},
+  volume       = {236},
+  pages        = {265--268},
+  date         = {1953},
+  keywords     = {missing, mathematical-logic},
+  annotation   = {No record in Zotero on 17 December 2026. According to Jech,
+                  the original definition of stationary sets
+                  (def:club-stationary in entry 55). Data checked on zbMATH
+                  (Zbl 0050.05501).
+                  Checked on 22 December 2026: FG4SCHL8, without a file.},
+}
+
+@article{CousotCousot1979,
+  author       = {Cousot, Patrick and Cousot, Radhia},
+  title        = {Constructive versions of {T}arski's fixed point theorems},
+  journaltitle = {Pacific Journal of Mathematics},
+  volume       = {82},
+  pages        = {43--57},
+  date         = {1979},
+  doi          = {10.2140/pjm.1979.82.43},
+  keywords     = {missing, mathematical-logic},
+  annotation   = {No record in Zotero on 17 December 2026. Named by Mathlib as
+                  a reference for fixed points by transfinite iteration
+                  (thm:fixed-points-iteration in entry 56). Data checked on
+                  Crossref.
+                  Checked on 22 December 2026: SLZKB88P, without a file.},
+}
+
+@article{Fodor1956,
+  author       = {Fodor, G{\'{e}}za},
+  title        = {Eine {B}emerkung zur {T}heorie der regressiven {F}unktionen},
+  journaltitle = {Acta Scientiarum Mathematicarum (Szeged)},
+  volume       = {17},
+  pages        = {139--142},
+  date         = {1956},
+  keywords     = {missing, mathematical-logic},
+  annotation   = {No record in Zotero on 17 December 2026. The original source
+                  of the theorem of Fodor on regressive functions (thm:fodor in
+                  entry 55), now attributed through Jech. Data checked on
+                  zbMATH (Zbl 0072.04302).
+                  Checked on 22 December 2026: 4Y3B6H7P, without a file. The
+                  PDF X2QNDGQP that was on it is G{\"{o}}del's paper of 1930,
+                  and was moved to the record of that paper.},
+}
+
+@article{Huntington1905,
+  author       = {Huntington, Edward V.},
+  title        = {The continuum as a type of order},
+  subtitle     = {An exposition of the modern theory},
+  series       = {2},
+  journaltitle = {Annals of Mathematics},
+  volume       = {6},
+  pages        = {151--184},
+  date         = {1905},
+  keywords     = {incomplete, mathematical-logic},
+  annotation   = {No record in Zotero on 17 December 2026. To check the
+                  attribution of the method of back and forth to Huntington
+                  (rem:categoricity-history in entry 41). Hodges cites a work
+                  of 1904, which could not be identified; this one is the
+                  nearest on zbMATH. The second part is in volume 7 (1905),
+                  pages 15 to 43. Data checked on zbMATH (Zbl 36.0098.04).
+                  Checked on 22 December 2026: 64PD78KP, without a file.
+                  Checked again on 22 December 2026, at 15:31 (Lisbon):
+                  8SU5PATS has the PDF Z6P7KJR4, readable, but it is only the
+                  second part (volume 7, pp. 15--43); the first part, listed
+                  here, is missing.},
+}
+
+@incollection{Los1955,
+  author     = {{\L}o{\'{s}}, Jerzy},
+  title      = {Quelques remarques, th{\'{e}}or{\`{e}}mes et probl{\`{e}}mes
+                sur les classes d{\'{e}}finissables d'alg{\`{e}}bres},
+  booktitle  = {Mathematical Interpretation of Formal Systems},
+  publisher  = {North-Holland},
+  location   = {Amsterdam},
+  pages      = {98--113},
+  date       = {1955},
+  keywords   = {missing, mathematical-logic},
+  annotation = {Zotero, checked on 17 December 2026: PU6AAWBY, FTYJE8HC and
+                FWL8E6MF, all without a file. The original source of the
+                theorem of {\L}o{\'{s}} on ultraproducts (thm:los in entry 37).
+                Data checked on zbMATH (Zbl 0068.24401).
+                Checked on 22 December 2026: J9BYTGBF, without a file.},
+}
+
+@article{Matiyasevich1970,
+  author       = {Matiyasevich, Yu. V.},
+  title        = {Enumerable sets are {D}iophantine},
+  journaltitle = {Doklady Akademii Nauk SSSR},
+  volume       = {191},
+  pages        = {279--282},
+  date         = {1970},
+  keywords     = {missing, mathematical-logic},
+  annotation   = {No record in Zotero on 17 December 2026. The first
+                  publication of the theorem that enumerable sets are
+                  Diophantine (entry 50), in Russian. The English translation,
+                  in Soviet Mathematics. Doklady 11 (1970), pages 354 to 358,
+                  would serve as well. Data checked on zbMATH (Zbl 0212.33401).
+                  Checked on 22 December 2026: JWFXC5LY, without a file.},
+}
+
+@article{Peirce1885,
+  author       = {Peirce, C. S.},
+  title        = {On the algebra of logic},
+  subtitle     = {A contribution to the philosophy of notation},
+  journaltitle = {American Journal of Mathematics},
+  volume       = {7},
+  pages        = {180--202},
+  date         = {1885},
+  doi          = {10.2307/2369451},
+  keywords     = {incomplete, mathematical-logic},
+  annotation   = {No record in Zotero on 17 December 2026. Hodges traces the
+                  reduction to prenex form back to this paper
+                  (thm:prenex-normal-form in entry 36). Data checked on zbMATH
+                  (Zbl 17.0044.02) and Crossref.
+                  Checked on 22 December 2026: M5FBX38Y, with the PDF PYMTIFWF,
+                  readable but incomplete: it has pp. 180--196 only, so pp.
+                  197--202 are missing.
+                  Checked again on 22 December 2026, at 15:31 (Lisbon):
+                  L922XPF2 has the PDF ML2PRVDG, with pp. 180--196 only, as
+                  PYMTIFWF. JSTOR gives the rest as a separate item, in volume
+                  7, number 3.},
+}
+
+@inproceedings{Presburger1930,
+  author     = {Presburger, M.},
+  title      = {{\"{U}}ber die {V}ollst{\"{a}}ndigkeit eines gewissen {S}ystems
+                der {A}rithmetik ganzer {Z}ahlen, in welchem die {A}ddition als
+                einzige {O}peration hervortritt},
+  booktitle  = {Comptes Rendus du Congr{\`{e}}s des Math{\'{e}}maticiens des
+                Pays Slaves},
+  pages      = {92--101},
+  date       = {1930},
+  keywords   = {missing, mathematical-logic},
+  annotation = {No record in Zotero on 17 December 2026. The original source of
+                the arithmetic of addition (def:presburger-arithmetic in entry
+                59). A supplement is on page 395. The English translation of
+                1991 (Zbl 0741.03027, doi 10.1080/014453409108837187) would
+                serve as well. Data checked on zbMATH (Zbl 56.0825.04).
+                Checked on 22 December 2026: PP4VV9EA, without a file.},
+}
+
+@article{Skolem1920,
+  author       = {Skolem, Thoralf},
+  title        = {Logisch-kombinatorische {U}ntersuchungen {\"{u}}ber die
+                  {E}rf{\"{u}}llbarkeit oder {B}eweisbarkeit mathematischer
+                  {S}{\"{a}}tze nebst einem {T}heoreme {\"{u}}ber dichte
+                  {M}engen},
+  number       = {4},
+  journaltitle = {Skrifter utgit av Videnskapsselskapet i Kristiania, I.
+                  Matematisk-naturvidenskabelig Klasse},
+  pagetotal    = {36},
+  date         = {1920},
+  keywords     = {missing, mathematical-logic},
+  annotation   = {No record in Zotero on 17 December 2026. Probably the source
+                  of the proof by Skolem functions
+                  (thm:downward-lowenheim-skolem in entry 38); which paper of
+                  Skolem is the right one is to be confirmed from the text.
+                  Data checked on zbMATH (Zbl 48.1121.01).
+                  Checked on 22 December 2026: GEQYP9U9, without a file.},
+}
+
+@article{Skolem1923,
+  author       = {Skolem, Thoralf},
+  title        = {Einige {B}emerkungen zur axiomatischen {B}egr{\"{u}}ndung der
+                  {M}engenlehre},
+  journaltitle = {5. Kongress der Skandinavischen Mathematiker, Helsingfors
+                  1922},
+  pages        = {217--232},
+  date         = {1923},
+  keywords     = {missing, mathematical-logic},
+  annotation   = {No record in Zotero on 17 December 2026. The proof of the
+                  theorem of L{\"{o}}wenheim and Skolem without the axiom of
+                  choice, and countable models of set theory (entry 38). Data
+                  checked on zbMATH (Zbl 49.0138.02).
+                  Checked on 22 December 2026: MJD2B8H2, without a file.},
+}
+
+@article{Tarski1935,
+  author       = {Tarski, Alfred},
+  title        = {Der {W}ahrheitsbegriff in den formalisierten {S}prachen},
+  journaltitle = {Studia Philosophica},
+  volume       = {1},
+  pages        = {261--405},
+  date         = {1935},
+  keywords     = {missing, mathematical-logic},
+  annotation   = {No record in Zotero on 17 December 2026. The original source
+                  of the recursive definition of satisfaction (def:satisfaction
+                  in entry 36). Data checked on zbMATH (Zbl 0013.28903).
+                  Checked on 22 December 2026: KE4IV8Q9, without a file.},
+}
+
+@article{TarskiVaught1957,
+  author       = {Tarski, Alfred and Vaught, Robert L.},
+  title        = {Arithmetical extensions of relational systems},
+  journaltitle = {Compositio Mathematica},
+  volume       = {13},
+  pages        = {82--102},
+  date         = {1957},
+  keywords     = {missing, mathematical-logic},
+  annotation   = {No record in Zotero on 17 December 2026. The original source
+                  of elementary extensions and of the test of Tarski and Vaught
+                  (thm:tarski-vaught in entry 38). Data checked on zbMATH (Zbl
+                  0091.01201).
+                  Checked on 22 December 2026: UKLF659T, without a file.},
+}
+
+@article{Vaught1954,
+  author       = {Vaught, Robert L.},
+  title        = {Applications of the {L}{\"{o}}wenheim-{S}kolem-{T}arski
+                  theorem to problems of completeness and decidability},
+  journaltitle = {Koninklijke Nederlandse Akademie van Wetenschappen,
+                  Proceedings, Series A},
+  volume       = {57},
+  pages        = {467--472},
+  date         = {1954},
+  keywords     = {missing, mathematical-logic},
+  annotation   = {No record in Zotero on 17 December 2026. An original source
+                  of the completeness test for categorical theories
+                  (thm:vaught-test in entry 41). Data checked on zbMATH (Zbl
+                  0056.24802).
+                  Checked on 22 December 2026: N3UD5FWM, without a file.},
+}
+
+% End of the missing works of mathematical logic.
+
+% Operator theory: checked on 20 and 21 December 2026, by searching Zotero for
+% the title and the author.
+
+% End of the missing works of operator theory.
+
+% Functional analysis and operator theory: Hilbert spaces and their operators
+% (import of Mathlib's functional analysis, batch 1). Not searched for in Zotero.
 
 @article{JordanvonNeumann1935,
   author       = {Jordan, P. and von Neumann, J.},
@@ -412,7 +1036,7 @@
   annotation   = {Zotero: not searched (no Zotero connector in the session that
                   added this entry). Data checked on zbMATH (Zbl 0037.20701) and
                   Crossref. The theory of reproducing kernels: the Moore--Aronszajn
-                  theorem (thm:moore-aronszajn in 46/71), sums and restrictions of
+                  theorem (thm:moore-aronszajn in 46/79), sums and restrictions of
                   kernels (thm:rkhs-sum, cor:rkhs-kernel-sum,
                   prop:rkhs-closed-subspace), the bound by rank-one kernels
                   (prop:rank-one-kernel).},
@@ -431,7 +1055,7 @@
   keywords   = {missing, banach-spaces},
   annotation = {Zotero: not searched (no Zotero connector in the session that
                 added this entry). Data checked on zbMATH (Zbl 0013.11605, JFM
-                61.0433.06). The existence part of thm:moore-aronszajn in 46/71,
+                61.0433.06). The existence part of thm:moore-aronszajn in 46/79,
                 which Mathlib's Reproducing.lean calls essentially Moore's
                 theorem.},
 }
@@ -449,7 +1073,7 @@
   annotation = {Zotero: not searched (no Zotero connector in the session that
                 added this entry). Data checked on zbMATH (Zbl 1364.46004) and
                 Crossref. Mathlib's reference for Reproducing.lean; the textbook
-                source of every statement of 46/71 (definitions, reproducing
+                source of every statement of 46/79 (definitions, reproducing
                 property, kernels, Moore--Aronszajn, subspaces and sums,
                 representer theorem), whose results now rest on their formal
                 links alone.},
@@ -469,7 +1093,7 @@
   annotation = {Zotero: not searched (no Zotero connector in the session that
                 added this entry). Data checked on zbMATH (Zbl 0434.47001) and
                 Crossref. Mathlib's reference for LinearPMap.lean; the textbook
-                source of 47/02 (closed and closable operators, closure, cores,
+                source of 47/05 (closed and closable operators, closure, cores,
                 the adjoint of a densely defined operator, symmetric and
                 self-adjoint operators).},
 }
@@ -485,8 +1109,8 @@
   keywords   = {missing, banach-spaces},
   annotation = {Zotero: not searched (no Zotero connector in the session that
                 added this entry). Data checked on zbMATH (Zbl 0459.46001).
-                A textbook source for unbounded operators (47/02), and for
-                Hilbert spaces and bounded operators (46/20 and 47/01).},
+                A textbook source for unbounded operators (47/05), and for
+                Hilbert spaces and bounded operators (46/20 and 47/04).},
 }
 
 @book{Schmudgen2012,
@@ -502,7 +1126,7 @@
   annotation = {Zotero: not searched (no Zotero connector in the session that
                 added this entry). Data checked on zbMATH (Zbl 1257.47001) and
                 Crossref. The modern textbook on partially defined operators, a
-                source for 47/02.},
+                source for 47/05.},
 }
 
 @article{vonNeumann1930,
@@ -520,7 +1144,7 @@
                   and zbMATH (JFM 55.0824.02, which dates it 1929). The adjoint of
                   a densely defined operator and its closedness, the original of
                   thm:unbounded-adjoint-closed and def:unbounded-self-adjoint in
-                  47/02.},
+                  47/05.},
 }
 
 @article{vonNeumann1932Ergodic,
@@ -537,7 +1161,7 @@
   annotation   = {Zotero: not searched (no Zotero connector in the session that
                   added this entry). Data checked on zbMATH (Zbl 0004.31004) and
                   Crossref. The original of the mean ergodic theorem
-                  (thm:mean-ergodic-hilbert in 47/01).},
+                  (thm:mean-ergodic-hilbert in 47/04).},
 }
 
 @article{HellingerToeplitz1910,
@@ -553,10 +1177,10 @@
   annotation   = {Zotero: not searched (no Zotero connector in the session that
                   added this entry). Data checked on zbMATH (JFM 41.0381.01) and
                   Crossref. The original of the Hellinger--Toeplitz theorem
-                  (thm:hellinger-toeplitz in 47/01).},
+                  (thm:hellinger-toeplitz in 47/04).},
 }
 
-@article{Riesz1907,
+@article{Riesz1907Geometrie,
   author       = {Riesz, F.},
   title        = {Sur une esp{\`e}ce de g{\'e}om{\'e}trie analytique des
                   syst{\`e}mes de fonctions sommables},
@@ -585,7 +1209,7 @@
   keywords     = {missing, banach-spaces},
   annotation   = {Zotero: not searched (no Zotero connector in the session that
                   added this entry). Data checked on zbMATH (JFM 38.0423.01). See
-                  Riesz1907.},
+                  Riesz1907Geometrie.},
 }
 
 @article{Schmidt1907,
@@ -617,7 +1241,7 @@
   annotation = {Zotero: not searched (no Zotero connector in the session that
                 added this entry). Data checked on zbMATH (Zbl 1387.46001) and
                 Crossref. Mathlib's reference for Dual.lean (the Riesz--Fr{\'e}chet
-                theorem); a textbook source for 46/20 and 47/01.},
+                theorem); a textbook source for 46/20 and 47/04.},
 }
 
 @book{Axler2024,
@@ -634,7 +1258,7 @@
                 added this entry). Data checked on zbMATH (Zbl 1531.15001) and
                 Crossref; open access. Mathlib's reference for Adjoint.lean and
                 SingularValues.lean: the finite-dimensional spectral theorem and
-                singular values in 47/01.},
+                singular values in 47/04.},
 }
 
 @book{KadisonRingrose1983,
@@ -649,7 +1273,7 @@
   keywords   = {missing, c-star-algebras},
   annotation = {Zotero: not searched (no Zotero connector in the session that
                 added this entry). Data checked on zbMATH (Zbl 0518.46046).
-                A textbook source for 47/01 (adjoints, self-adjoint, normal,
+                A textbook source for 47/04 (adjoints, self-adjoint, normal,
                 positive and unitary operators), and for the C*-algebra entries
                 of later batches.},
 }
@@ -665,8 +1289,8 @@
   keywords   = {missing, banach-spaces},
   annotation = {Zotero: not searched (no Zotero connector in the session that
                 added this entry). Data checked on zbMATH (Zbl 0867.46001).
-                A textbook source for bounded operators on Hilbert spaces (47/01)
-                and unbounded operators (47/02), and for topological vector
+                A textbook source for bounded operators on Hilbert spaces (47/04)
+                and unbounded operators (47/05), and for topological vector
                 spaces and distributions in later batches.},
 }
 
@@ -707,7 +1331,7 @@
   annotation = {Zotero: not searched (no Zotero connector in the session that
                 added this entry). Data checked on zbMATH (Zbl 0992.68088) and
                 Crossref. Mathlib's Reproducing.lean credits the representer
-                theorem in the form of thm:representer (46/71) to this paper;
+                theorem in the form of thm:representer (46/79) to this paper;
                 the entry uses the name only.},
 }
 
@@ -726,7 +1350,7 @@
                   0201.39702) gives the title as "Some results on Tchebycheffian
                   spline functions and stochastic processes", to be settled from
                   the paper. A source for the representer theorem, thm:representer
-                  in 46/71, in its form for spline functions.},
+                  in 46/79, in its form for spline functions.},
 }
 
 @article{MicchelliPontil2005,
@@ -742,7 +1366,7 @@
   annotation   = {Zotero: not searched (no Zotero connector in the session that
                   added this entry). Data checked on zbMATH (Zbl 1092.93045) and
                   Crossref. Reproducing kernel Hilbert spaces of vector-valued
-                  functions with operator-valued kernels, the setting of 46/71.},
+                  functions with operator-valued kernels, the setting of 46/79.},
 }
 
 @article{CarmeliDeVitoToigo2006,
@@ -760,46 +1384,66 @@
                   added this entry). Data checked on Crossref. Continuity of the
                   functions of a vector-valued reproducing kernel Hilbert space
                   and of its kernel, a source for thm:rkhs-continuous-kernel and
-                  prop:rkhs-uniform-convergence in 46/71.},
+                  prop:rkhs-uniform-convergence in 46/79.},
 }
+
+% End of the missing works of Hilbert spaces and their operators.
+
+% Works cited by Mathlib's modules, from the audit of #245.
+
+@online{clark_gon,
+  author       = {Clark, Pete L.},
+  title        = {Geometry of Numbers with Applications to Number Theory},
+  url          = {http://alpha.math.uga.edu/~pete/geometryofnumbers.pdf},
+  keywords     = {missing, number-theory},
+  annotation   = {Undated lecture notes. The record is Mathlib's, unverified:
+                  the URL could not be reached on 21 December 2026. Cited by
+                  Mathlib in MeasureTheory/Group/GeometryOfNumbers.lean.
+                  Checked on 22 December 2026: KMN8DS88, DNZ55Z89, 3F3MYM9H
+                  and U9FXETFC, without a file.},
+}
+
+@misc{GoodmanStrauss2000,
+  author       = {Goodman-Strauss, Chaim},
+  title        = {Open Questions in Tiling},
+  date         = {2000},
+  url          = {https://strauss.hosted.uark.edu/papers/survey.pdf},
+  keywords     = {missing, combinatorics},
+  annotation   = {The record is Mathlib's, unverified: the work is not in
+                  zbMATH Open, and the URL refused scripted requests on 21
+                  December 2026 (HTTP 403). Cited by Mathlib in
+                  Combinatorics/Tiling/Tile.lean. Checked on 22 December 2026:
+                  X7FSXM2F and 5FKTAD6C, without a file.},
+}
+
+@incollection{hyman1973,
+  author       = {Bass, Hyman},
+  title        = {Unitary algebraic {$K$}-theory},
+  booktitle    = {Algebraic {$K$}-Theory {III}: Hermitian {$K$}-Theory and Geometric Applications},
+  editor       = {Bass, Hyman},
+  series       = {Lecture Notes in Mathematics},
+  volume       = {343},
+  publisher    = {Springer},
+  location     = {Berlin},
+  date         = {1973},
+  pages        = {57--265},
+  keywords     = {missing, number-theory},
+  annotation   = {MR 371994 (not checked on MathSciNet), Zbl 0299.18005. Cited
+                  by Mathlib in LinearAlgebra/QuadraticForm/Dual.lean. Checked
+                  on 22 December 2026: DPDR7UJ9 and PPBG7WE6, without a file.},
+}
+
+% End of the missing works of the audit of #245.
 
 % ------------------------------------------------------------ unreadable
 
-@article{Jarden1982,
-  author       = {Jarden, Moshe},
-  title        = {Torsion-free profinite groups with open free subgroups},
-  journaltitle = {Archiv der Mathematik},
-  volume       = {39},
-  number       = {6},
-  pages        = {496--500},
-  date         = {1982},
-  doi          = {10.1007/BF01899653},
-  keywords     = {unreadable, topological-algebra},
-  annotation   = {Zotero: UP8IM2CV, with the PDF 6FFM76BW, which Zotero has not
-                  indexed (checked through the connector on 15 December 2026).
-                  Lupini's preprint on free profinite groups
-                  (LupiniNonindicable2026) cites its page 497, with Ribes and
-                  Zalesskii, Corollary 7.7.6, for the criterion that a profinite
-                  group is projective if and only if its Sylow subgroups are free
-                  pro-p groups (thm:projective-sylow-free), which is cited from
-                  Ribes and Zalesskii alone.},
-}
+% Mathematical logic, entries 35 to 59.
 
-
+% End of the unreadable works of mathematical logic.
 
 % ------------------------------------------------------------ incomplete
 
-@thesis{RonquilloRivera2018,
-  author      = {Ronquillo Rivera, Javier},
-  title       = {Extremely amenable groups and {B}anach representations},
-  type        = {phdthesis},
-  institution = {Ohio University},
-  date        = {2018},
-  keywords    = {missing, topological-dynamics},
-  annotation  = {No record in Zotero on 14 December 2026. Record from the
-                 bibliography of the Zenodo preprint LupiniLp2026; not yet
-                 checked against MathSciNet or the OhioLINK record. Section 2.7
-                 there, as that preprint says, proves that the additive group of
-                 L^p([0,1]) for 0<p<1 is minimally almost periodic and records
-                 that its extreme amenability was open (sec:wlp in 37/19).},
-}
+% Works cited by Mathlib's modules, from the audit of #245.
+
+% End of the incomplete works of the audit of #245.
+

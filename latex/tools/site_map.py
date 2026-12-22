@@ -94,12 +94,13 @@ def optional_arg(text, i):
     return ""
 
 
-SYMBOLS = {"infty": "∞", "omega": "ω", "alpha": "α", "beta": "β", "gamma": "γ", "delta": "δ",
+SYMBOLS = {"infty": "∞", "ell": "ℓ", "omega": "ω", "alpha": "α", "beta": "β", "gamma": "γ", "delta": "δ",
            "varepsilon": "ε", "epsilon": "ε", "lambda": "λ", "Lambda": "Λ", "mu": "μ", "pi": "π",
            "sigma": "σ", "tau": "τ", "varphi": "φ", "phi": "φ", "Phi": "Φ", "ast": "*",
            "times": "×", "otimes": "⊗", "rtimes": "⋊", "le": "≤", "leq": "≤", "ge": "≥",
            "geq": "≥", "to": "→", "colon": ":", "ldots": "…", "cdots": "⋯", "lt": "<", "gt": ">",
-           "cong": "≅", "subseteq": "⊆", "in": "∈"}
+           "cong": "≅", "subseteq": "⊆", "in": "∈", "nu": "ν", "rho": "ρ", "Omega": "Ω",
+           "sim": "∼", "dashv": "⊣", "Gamma": "Γ", "dots": "…"}
 BLACKBOARD = {"Z": "ℤ", "N": "ℕ", "Q": "ℚ", "R": "ℝ", "C": "ℂ", "T": "𝕋", "S": "𝕊"}
 SCRIPT = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "𝒜ℬ𝒞𝒟ℰℱ𝒢ℋℐ𝒥𝒦ℒℳ𝒩𝒪𝒫𝒬ℛ𝒮𝒯𝒰𝒱𝒲𝒳𝒴𝒵"))
 WRAPPERS = r"mathrm|operatorname|mathcal|mathfrak|mathbf|mathsf|mathit|text|textup|textrm|" \
@@ -126,10 +127,12 @@ def _superscript(t, unicode=True):
 
 
 def _math(t, superscripts=True):
+    t = re.sub(r"(\\[A-Za-z]+)(?=\\)", r"\1 ", t)   # \rtimes\mathrm{Sym}: \rtimes ends there
     t = re.sub(r"\\mathbb\{(\w)\}", lambda k: BLACKBOARD.get(k.group(1), k.group(1)), t)
     t = re.sub(r"\\mathcal\{(\w)\}", lambda k: SCRIPT.get(k.group(1), k.group(1)), t)
     t = re.sub(r"\\(?:%s)\s*\{([^{}]*)\}" % WRAPPERS, r"\1", t)
     t = re.sub(r"\\([A-Za-z]+)", lambda k: SYMBOLS.get(k.group(1), k.group(1)), t)
+    t = re.sub(r"_(\d)", lambda k: _subscript(k.group(1)), t)   # first, for L_{\omega_1\omega}
     t = re.sub(r"_\{([^{}]*)\}|_(\S)", lambda k: _subscript(k.group(1) or k.group(2)), t)
     t = re.sub(r"\^\{([^{}]*)\}|\^(\S)",
                lambda k: _superscript(k.group(1) or k.group(2), superscripts), t)
@@ -145,9 +148,16 @@ def untex(text, superscripts=True):
                   lambda m: _math(m.group(1) or m.group(2), superscripts), text)
 
 
+# \texorpdfstring{as the page shows it}{for the bookmarks of the PDF}, with braces in either.
+ARGUMENT = r"\{((?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*)\}"
+TEXORPDF = re.compile(r"\\texorpdfstring\s*" + ARGUMENT + r"\s*" + ARGUMENT)
+
+
 def plain(tex):
-    """A title as plain text: citations dropped, TeX reduced to letters and symbols."""
-    s = re.sub(r"~?(?:\\protect\s*)?\\cite[pt]?\*?(?:\[[^\]]*\])*\{[^}]*\}", "", tex or "")
+    """A title as plain text: citations dropped, TeX reduced to letters and symbols. Of
+    \\texorpdfstring{$\\ell^1$}{l1} it keeps the first, as the page shows it: ℓ¹."""
+    s = TEXORPDF.sub(r"\1", tex or "")
+    s = re.sub(r"~?(?:\\protect\s*)?\\cite[pt]?\*?(?:\[[^\]]*\])*\{[^}]*\}", "", s)
     s = re.sub(r"\\protect\b\s*", "", s)
     s = re.sub(r"\\([`'^\"~=.]|[vuHcr](?=[{\s]))\s*\{?([A-Za-z])\}?",
                lambda m: unicodedata.normalize("NFC", m.group(2) + ACCENTS[m.group(1)]), s)
@@ -170,7 +180,7 @@ def read(latex_dir):
     raw = []  # (label, where, uses) before aliases are resolved
     section = 0
     for stem in files:
-        text = (latex_dir / "entries" / f"{stem}.tex").read_text()
+        text = (latex_dir / "entries" / f"{stem}.tex").read_text(encoding="utf-8")
         text = re.sub(r"(?<!\\)%.*", "", text)
         # Figures are numbered within their section, as \\numberwithin{figure}{section}.
         for k, fm in enumerate(FIGURE.finditer(text), 1):
@@ -370,7 +380,7 @@ def map_data(src, version):
 
     def href(e, label=None):
         if version == "myst":
-            return myst_slug(e["file"]) + (f"#{label.replace(':', '-', 1)}" if label else "")
+            return myst_slug(e["file"]) + (f"#{layout.myst_id(label)}" if label else "")
         page = e["label"].replace(":", "-") + ".html"
         return page + (f"#{label}" if label else "")
 
@@ -426,3 +436,10 @@ def map_data(src, version):
                 nodes=nodes, edges=induced(results, pred), edgesWithDefs=induced(with_defs, pred),
                 proofTree="proof-tree/" if version == "myst" else "../proof-tree/",
                 version=version)
+
+
+def links_summary(lean):
+    """The title of the folded box after each statement, on both sites
+    (myst/tools/site_map.py and postprocess.py): what the statement and its proof use,
+    what uses it, its formalisations (lean) and the links to its other views."""
+    return "Dependencies, links and Lean" if lean else "Dependencies and links"

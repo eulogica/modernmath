@@ -1,285 +1,386 @@
 # Formalisations of statements of the area Operator theory (47-XX)
 # (see formal/README.md).
 
-def:partially-defined-operator:
-  - decl: [LinearPMap, LinearPMap.ext_iff, LinearPMap.graph, LinearPMap.mem_graph_iff, LinearPMap.ker, LinearPMap.ker_eq_bot, LinearPMap.le, LinearMap.toPMap, LinearPMap.domRestrict]
+# 01-invertible-operators
+
+def:invertible-operator:
+  - decl: [ContinuousLinearMap.IsInvertible, AntilipschitzWith]
     match: definition
     note: >-
-      LinearPMap σ E F, written E →ₛₗ.[σ] F, and E →ₗ.[R] F when σ is the
-      identity of R, is the structure of a submodule domain of E and a
-      (semi)linear map toFun from the subtype domain to F, for modules over
-      rings; here the scalars are ℝ or ℂ and the maps are linear. A value f x is
-      taken at an element x of the subtype f.domain, that is, a point of E with a
-      proof that it lies in the domain. Two LinearPMaps are equal when they have
-      the same domain and agree on it (LinearPMap.ext_iff). The graph, defined
-      for linear maps, is the submodule of E × F that is the image of the graph of
-      toFun under the inclusion of f.domain × F; mem_graph_iff unfolds it. The range is
-      LinearMap.range f.toFun; ker f is a submodule of E contained in the domain,
-      and ker_eq_bot says that it is ⊥ if and only if f is injective. Extension is
-      the instance LinearPMap.le: f ≤ g if f.domain ≤ g.domain and f x = g y
-      whenever x and y are the same point of E; it is the order written ⊆ here.
-      LinearMap.toPMap f p is the restriction of a linear map f to a submodule p,
-      and domRestrict f S, with domain S ⊓ f.domain, is the restriction T|_D. An
-      everywhere defined operator is a LinearPMap with domain ⊤. Mathlib has no
-      name for densely defined operators: they are those with
-      Dense (f.domain : Set E).
-    checked: 2026-12-17
+      IsInvertible f says that f is the forward map of a continuous linear
+      equivalence. Mathlib expresses boundedness below as the existence of K : ℝ≥0
+      with AntilipschitzWith K f, that is, ‖x - y‖ ≤ K ‖f x - f y‖. For a linear
+      map this is equivalent to the existence of c > 0 with c ‖x‖ ≤ ‖f x‖ for
+      every x; one may take c = (1 + K)⁻¹, including for the zero space.
+    checked: 2026-12-21
 
-prop:partially-defined-graph:
-  - decl: [LinearPMap.graph_map_fst_eq_domain, LinearPMap.graph_map_snd_eq_range, LinearPMap.graph_fst_eq_zero_snd, Submodule.toLinearPMap, Submodule.existsUnique_from_graph, Submodule.toLinearPMap_domain, Submodule.toLinearPMap_graph_eq, Submodule.toLinearPMap_range, LinearPMap.le_graph_iff, LinearPMap.eq_of_eq_graph]
+prop:invertibility-criteria:
+  - decl: ContinuousLinearEquiv.ofBijective
+    match: partial
+    note: >-
+      The implication from (2) to (1), between Banach spaces over any
+      nontrivially normed field: a continuous linear map with trivial kernel and
+      full range is a continuous linear equivalence. Condition (3) and the lower
+      bounds are not stated by this declaration.
+    checked: 2026-12-21
+
+prop:closed-range-bounded-below:
+  - decl: ContinuousLinearMap.isClosed_range_iff_antilipschitz_of_injective
     match: same
     note: >-
-      For modules over a ring. Item (1): the graph is a Submodule by its
-      definition, graph_map_fst_eq_domain and graph_map_snd_eq_range give its two
-      projections, and graph_fst_eq_zero_snd the last assertion. Item (2):
-      Submodule.toLinearPMap g is defined for every submodule g of E × F, with
-      domain the first projection of g (toLinearPMap_domain). When x ∈ g and
-      x.1 = 0 imply x.2 = 0, toLinearPMap_graph_eq says that its graph is g,
-      existsUnique_from_graph that each point a of the domain has exactly one b
-      with (a, b) ∈ g, and toLinearPMap_range gives the range; when g is not a
-      graph, toLinearPMap g is the zero map on the projection of g, a
-      conventional value. The necessity of the condition is
-      graph_fst_eq_zero_snd and the uniqueness is eq_of_eq_graph. Item (3) is
-      le_graph_iff and eq_of_eq_graph.
-    checked: 2026-12-17
+      For injective operators between Banach spaces over any nontrivially
+      normed field; bounded below is AntilipschitzWith.
+    checked: 2026-12-21
 
-prop:extension-order:
-  - decl: [LinearPMap.semilatticeInf, LinearPMap.orderBot, LinearPMap.eqLocus, LinearPMap.eq_of_le_of_domain_eq, LinearPMap.sup, LinearPMap.domain_sup, LinearPMap.sup_apply, LinearPMap.left_le_sup, LinearPMap.right_le_sup, LinearPMap.sup_le, LinearPMap.sSup, LinearPMap.mem_domain_sSup_iff, LinearPMap.sSup_apply, LinearPMap.le_sSup, LinearPMap.sSup_le]
+prop:neumann-series:
+  - decl: [Units.oneSub, geom_series_eq_inverse, tsum_geometric_le_of_norm_lt_one, Units.ofNearby]
+    match: partial
+    note: >-
+      For an element t of norm less than 1 in a complete normed ring such as B(X),
+      1 - t is a unit with inverse the geometric series (Units.oneSub and
+      geom_series_eq_inverse). The bound in tsum_geometric_le_of_norm_lt_one is
+      ‖1‖ - 1 + (1 - ‖t‖)⁻¹; since ‖I_X‖ ≤ 1 this gives the stated bound even when
+      X is the zero space. Units.ofNearby gives the reciprocal-radius perturbation
+      statement for endomorphisms; its strict inequality is false for the zero algebra,
+      since Lean's real inverse is totalised. The product criterion for operators
+      between arbitrary X and Y is not stated by this declaration bundle.
+    checked: 2026-12-21
+
+prop:invertible-operators-open:
+  - decl: [ContinuousLinearMap.isOpen_setOfPred_isInvertible, NormedRing.inverse_continuousAt]
     match: same
     note: >-
-      Items (1) and (2) are the instances semilatticeInf, whose antisymmetry is
-      eq_of_le_of_domain_eq and whose inf f g is the restriction of f to eqLocus f
-      g, the submodule of the points where f and g are both defined and agree,
-      and orderBot, whose ⊥ is the zero map on the submodule ⊥. Item (3):
-      f.sup g h takes a proof h that f and g agree where both are defined; its
-      domain is f.domain ⊔ g.domain (domain_sup), sup_apply gives its values,
-      and left_le_sup, right_le_sup and sup_le say that it is the least upper
-      bound. Its map is chosen with Classical.choose, which does not matter, as
-      it is unique; the uniqueness of a common extension with this domain
-      follows from sup_le and eq_of_le_of_domain_eq. Item (4):
-      LinearPMap.sSup c hc takes a proof hc that the set c is DirectedOn (· ≤ ·);
-      its domain is the supremum of the domains, which for nonempty c is their
-      union (mem_domain_sSup_iff), sSup_apply gives its values, and le_sSup and
-      sSup_le say that it is the least upper bound. Mathlib states (4) for a set
-      of LinearPMaps rather than an indexed family, and allows the empty set.
-      Mathlib uses sSup, which bounds every chain, in its proof of the
-      Hahn–Banach theorem (compare Theorem~\ref{thm:hahn-banach-sublinear}).
-    checked: 2026-12-17
+      Openness for operators from a Banach space to a normed space over any
+      nontrivially normed field. Continuity of inversion is stated for the
+      function Ring.inverse of a complete normed ring, such as B(X), which is
+      the inverse on the units: it is continuous at every unit.
+    checked: 2026-12-21
 
-def:partially-defined-inverse:
-  - decl: [LinearPMap.inverse, LinearPMap.inverse_domain, LinearPMap.inverse_graph, LinearPMap.inverse_range, LinearPMap.inverse_apply_eq]
+def:one-sided-inverse:
+  - decl: [ContinuousLinearMap.HasLeftInverse, ContinuousLinearMap.HasRightInverse]
     match: definition
     note: >-
-      LinearPMap.inverse f is defined for every f, as Submodule.toLinearPMap of
-      the image of f.graph under the swap E × F → F × E; its domain is always
-      the range of f (inverse_domain). For injective f, stated as f.ker = ⊥,
-      inverse_graph, inverse_range and inverse_apply_eq give the description
-      here. When f is not injective, the swapped graph is not a graph and the
-      inverse is the zero map on the range of f, a conventional value; here the
-      inverse is defined only for injective operators.
-    checked: 2026-12-17
+      Mathlib defines the properties of having a continuous linear left or
+      right inverse, for continuous linear maps between topological modules.
+    checked: 2026-12-21
 
-def:closed-operator:
-  - decl: [LinearPMap.IsClosed, LinearPMap.IsClosable, LinearPMap.closure, LinearPMap.closure_def, LinearPMap.closure_def', LinearPMap.IsClosable.existsUnique, LinearPMap.IsClosable.graph_closure_eq_closure_graph]
+prop:one-sided-inverses:
+  - decl:
+      - ContinuousLinearMap.HasLeftInverse.injective
+      - ContinuousLinearMap.HasLeftInverse.isClosed_range
+      - ContinuousLinearMap.HasRightInverse.surjective
+      - ContinuousLinearMap.HasLeftInverse.of_isInvertible
+      - ContinuousLinearMap.HasRightInverse.of_isInvertible
+      - ContinuousLinearMap.HasLeftInverse.comp
+      - ContinuousLinearMap.HasRightInverse.comp
+      - ContinuousLinearMap.HasLeftInverse.of_comp
+      - ContinuousLinearMap.HasRightInverse.of_comp
+      - ContinuousLinearMap.HasLeftInverse.of_injective_of_finiteDimensional
+      - ContinuousLinearMap.HasRightInverse.of_surjective_of_finiteDimensional
+    match: same
+    note: >-
+      For continuous linear maps between topological modules. The closedness of
+      the range in part (1) is stated over a ring, for a T₁ codomain that is a
+      topological additive group; part (5) is stated over a complete
+      nontrivially normed field, for topological vector spaces with a Hausdorff
+      codomain. The estimate ‖x‖ ≤ ‖S‖ ‖Tx‖ of part (1) is the definition of the
+      operator norm applied to x = STx.
+    checked: 2026-12-21
+
+thm:right-inverse-complemented-kernel:
+  - decl: ContinuousLinearMap.closedComplemented_ker_of_rightInverse
+    match: partial
+    note: >-
+      The forward implication, for continuous linear maps between topological
+      modules over a ring with continuous subtraction in the domain: if T has a
+      continuous linear right inverse, then ker T is complemented. The converse
+      is not stated.
+    checked: 2026-12-21
+
+thm:left-inverse-complemented-range:
+  - decl:
+      - ContinuousLinearMap.HasLeftInverse.isClosed_range
+      - ContinuousLinearMap.HasLeftInverse.closedComplemented_range
+      - ContinuousLinearMap.HasLeftInverse.of_injective_of_isClosed_range_of_closedComplement_range
+    match: same
+    note: >-
+      A complemented subspace is Submodule.ClosedComplemented, the existence of
+      a continuous projection onto it. The converse is stated for Banach spaces
+      over any nontrivially normed field.
+    checked: 2026-12-21
+
+def:operator-spectrum:
+  - decl: [spectrum, resolventSet, Module.End.HasEigenvalue]
     match: definition
     note: >-
-      For modules E and F over a commutative ring R, with topologies, and for
-      IsClosable also a topology on R for which addition and scalar
-      multiplication are continuous; E × F has the product topology, which for
-      normed spaces is the topology used here. IsClosed f says that the graph is
-      closed. IsClosable f says that f.graph.topologicalClosure = f'.graph for
-      some f', which is unique by IsClosable.existsUnique. Mathlib defines
-      f.closure for every f, with Classical.choice: if f is closable, it is the f'
-      chosen from the proof of existence (closure_def), and the choice does not
-      matter, as f' is unique; otherwise f.closure is f itself (closure_def', a
-      conventional value), so that f ≤ f.closure holds for every f
-      (LinearPMap.le_closure). Here the closure is defined only for closable
-      operators. graph_closure_eq_closure_graph says that the graph of the
-      closure is the closure of the graph. The description of closedness by
-      sequences and the remark on the closed graph theorem are not part of the
-      declarations.
-    checked: 2026-12-17
+      spectrum 𝕜 T and resolventSet 𝕜 T are defined for an element of any
+      algebra, here B(X) over 𝕜; eigenvalues are defined for linear
+      endomorphisms, so an operator is viewed as a linear map.
+    checked: 2026-12-21
 
-prop:closure:
-  - decl: [Submodule.topologicalClosure, Submodule.toLinearPMap_graph_eq, LinearPMap.graph_fst_eq_zero_snd, mem_closure_iff_seq_limit, LinearPMap.IsClosed.isClosable, IsClosed.submodule_topologicalClosure_eq, LinearPMap.IsClosable.graph_closure_eq_closure_graph, LinearPMap.eq_of_eq_graph, LinearPMap.le_closure, LinearPMap.IsClosable.closure_isClosed, LinearPMap.IsClosable.closureIsClosable, LinearPMap.IsClosable.leIsClosable, LinearPMap.IsClosable.closure_mono, LinearPMap.isClosable_iff_exists_closed_extension]
+prop:operator-spectrum-compact:
+  - decl: [spectrum.isClosed, spectrum.subset_closedBall_norm, spectrum.isCompact]
     match: general
     note: >-
-      For topological modules over a topological commutative ring. Item (1) is
-      not stated in Mathlib; it follows at once from
-      Submodule.toLinearPMap_graph_eq and LinearPMap.graph_fst_eq_zero_snd,
-      applied to the closure of the graph, a submodule
-      (Submodule.topologicalClosure), as in the proof of
-      IsClosable.leIsClosable; the form with sequences is the description of the
-      closure in a metric space (mem_closure_iff_seq_limit, for Fréchet–Urysohn
-      spaces, which metric spaces are). Item (2) is IsClosed.isClosable, and the closure
-      of a closed f is f by IsClosed.submodule_topologicalClosure_eq,
-      graph_closure_eq_closure_graph and eq_of_eq_graph. Item (3) is le_closure
-      and IsClosable.closure_isClosed (with closureIsClosable); the minimality,
-      which the module docstring of the file states for LinearPMap.closure but
-      no theorem does,
-      follows from IsClosable.closure_mono applied to a closed extension, whose
-      closure is itself by (2). Item (4) is IsClosable.leIsClosable and
-      IsClosable.closure_mono, and item (5) is
-      isClosable_iff_exists_closed_extension.
-    checked: 2026-12-17
+      For normed algebras with summable geometric series over a normed field;
+      complete normed algebras have this property. Compactness additionally
+      assumes that the field is proper, as ℝ and ℂ are. The bound by the norm has
+      no norm-one or nontriviality assumption on the algebra, so it includes B(X)
+      when X is the zero space.
+    checked: 2026-12-21
 
-def:core:
-  - decl: [LinearPMap.HasCore, LinearPMap.hasCore_def]
+# 02-fredholm-operators
+
+def:fredholm-operator:
+  - decl: [ContinuousLinearMap.IsFredholm, LinearMap.index]
     match: definition
     note: >-
-      HasCore f S says that S ≤ f.domain and (f.domRestrict S).closure = f, for
-      every f, not only closed ones. When f.domRestrict S is closable this is the
-      definition here, and f is then closed. When it is not, Mathlib's closure
-      takes the conventional value f.domRestrict S, and HasCore f S holds exactly
-      when S = f.domain. The formulation with dense graphs is not in Mathlib.
-    checked: 2026-12-17
-
-prop:closure-core:
-  - decl: LinearPMap.closureHasCore
-    match: same
-    note: >-
-      closureHasCore f says that f.domain is a core of f.closure, in the sense of
-      LinearPMap.HasCore, for every f; for closable f this is the statement
-      here, and for f not closable it holds because f.closure is then f.
-    checked: 2026-12-17
-
-prop:inverse-closed:
-  - decl: [LinearPMap.inverse_closed_iff, LinearPMap.inverse_isClosable_iff, LinearPMap.inverse_closure, LinearPMap.closure_inverse_graph]
-    match: same
-    note: >-
-      For topological modules over a topological commutative ring (item (1)
-      needs only topologies). Injectivity of f is stated as f.ker = ⊥, and that of
-      its closure as f.closure.ker = ⊥. Item (1) is inverse_closed_iff; item (2)
-      is inverse_isClosable_iff and inverse_closure, and closure_inverse_graph
-      gives the graph of the inverse of the closure as the closure of the graph
-      of the inverse.
-    checked: 2026-12-17
-
-def:formal-adjoint:
-  - decl: [LinearPMap.IsFormalAdjoint, LinearPMap.IsFormalAdjoint.symm]
+      IsFredholm is defined for continuous linear maps between topological
+      vector spaces over a nontrivially normed field. Besides a
+      finite-dimensional kernel and a range of finite codimension
+      (Submodule.CoFG), it requires strictness (openness onto the range), closed
+      range and complemented kernel. For real or complex Banach spaces these
+      follow from Proposition~\ref{prop:fredholm-closed-range} and the open
+      mapping theorem; Mathlib does not prove this, Tau Ceti does (next link).
+      LinearMap.index is the dimension of the kernel minus that of the cokernel,
+      with a junk value when either is infinite-dimensional.
+    checked: 2026-12-21
+  - decl: [TauCeti.isFredholm_iff_finite_ker_coker, ContinuousLinearMap.index]
+    source: tauceti
     match: definition
     note: >-
-      For inner product spaces over an RCLike field 𝕜, that is ℝ or ℂ.
-      IsFormalAdjoint T S says that ⟪T x, y⟫ = ⟪x, S y⟫ for x in T.domain and y in
-      S.domain. Mathlib's inner product ⟪a, b⟫ is conjugate linear in a and
-      linear in b, so it is ⟨b, a⟩ here, and the condition reads
-      ⟨y, Tx⟩ = ⟨Sy, x⟩, the complex conjugate of ⟨Tx, y⟩ = ⟨x, Sy⟩: it is the
-      definition here. IsFormalAdjoint.symm is the symmetry of the relation.
-    checked: 2026-12-17
+      Between Banach spaces over ℝ or ℂ (more generally over an
+      IsRCLikeNormedField), Mathlib's IsFredholm holds exactly when the kernel and
+      the cokernel F ⧸ range T are finite-dimensional, which is the definition
+      here. ContinuousLinearMap.index is Mathlib's LinearMap.index of the
+      underlying linear map.
+    checked: 2026-12-21
 
-def:unbounded-adjoint:
-  - decl: [LinearPMap.adjoint, LinearPMap.adjointDomain, LinearPMap.mem_adjoint_domain_iff, LinearPMap.adjoint_apply_of_dense, LinearPMap.adjoint_apply_eq, LinearPMap.adjoint_apply_of_not_dense]
-    match: definition
+prop:fredholm-closed-range:
+  - decl: ContinuousLinearMap.IsFredholm.closedComplemented_range
+    match: partial
     note: >-
-      Mathlib defines the adjoint T†, with the notation † scoped in LinearPMap,
-      for every T : E →ₗ.[𝕜] F, with E complete and F any inner product space.
-      Its domain adjointDomain is the set of y for which x ↦ ⟪y, T x⟫, that is
-      x ↦ ⟨Tx, y⟩ in the convention here, is continuous on T.domain, whether T
-      is densely defined or not; here the domain is defined by the existence of
-      z, and the two agree for densely defined T by
-      Proposition~\ref{prop:unbounded-adjoint}(1). When T.domain is dense, T† y
-      is the vector that represents, by the Riesz–Fréchet theorem, the
-      continuous extension of this functional to E (adjoint_apply_of_dense); it
-      is the unique x₀ with ⟪x₀, x⟫ = ⟪y, T x⟫, that is ⟨Tx, y⟩ = ⟨x, x₀⟩, for all
-      x in T.domain (adjoint_apply_eq), so T† is the adjoint defined here. When
-      T.domain is not dense, T† is the zero map on adjointDomain
-      (adjoint_apply_of_not_dense), a conventional value; here the adjoint is
-      defined only for densely defined operators.
-    checked: 2026-12-17
+      With Mathlib's definition of a Fredholm operator, which includes a closed
+      range and a complemented kernel, over a complete nontrivially normed field:
+      the range is complemented.
+    checked: 2026-12-21
+  - decl: [ContinuousLinearMap.isClosed_range_of_finite_coker, ContinuousLinearMap.IsFredholm.of_finite_ker_coker]
+    source: tauceti
+    match: partial
+    note: >-
+      An operator between Banach spaces over a complete nontrivially normed field
+      whose range has finite codimension has closed range. Over ℝ or ℂ (an
+      IsRCLikeNormedField), a Fredholm operator in the sense of
+      Definition~\ref{def:fredholm-operator} satisfies Mathlib's IsFredholm, which
+      includes a complemented kernel; the complemented range is in the Mathlib
+      link.
+    checked: 2026-12-21
 
-prop:unbounded-adjoint:
-  - decl: [LinearPMap.mem_adjoint_domain_iff, LinearPMap.mem_adjoint_domain_of_exists, LinearPMap.adjoint_apply_eq, LinearPMap.adjoint_isFormalAdjoint, LinearPMap.IsFormalAdjoint.symm, LinearPMap.IsFormalAdjoint.le_adjoint]
+prop:invertible-fredholm:
+  - decl:
+      - ContinuousLinearMap.IsInvertible.isFredholm
+      - ContinuousLinearMap.isInvertible_iff_isFredholm_and_bijective
+      - LinearMap.index_of_bijective
     match: same
     note: >-
-      For T with dense domain, E complete and F any inner product space (here K
-      is complete as well); Mathlib's ⟪a, b⟫ is ⟨b, a⟩ here
-      (Definition~\ref{def:formal-adjoint}). Item (1): in Mathlib the domain of
-      T† is defined by the continuity condition (mem_adjoint_domain_iff); that it
-      is the domain defined here, by the existence of z, is
-      mem_adjoint_domain_of_exists in one direction and adjoint_isFormalAdjoint,
-      with z = T† y, in the other, and adjoint_apply_eq says that the values
-      agree. Item (2): adjoint_isFormalAdjoint says T†.IsFormalAdjoint T, that is
-      ⟪T† y, x⟫ = ⟪y, T x⟫, and IsFormalAdjoint.symm gives the other half. Item
-      (3) is IsFormalAdjoint.le_adjoint.
-    checked: 2026-12-17
+      With Mathlib's definition of a Fredholm operator; the index of a bijective
+      linear map is 0.
+    checked: 2026-12-21
 
-thm:unbounded-adjoint-closed:
-  - decl: [Submodule.adjoint, Submodule.mem_adjoint_iff, LinearPMap.adjoint_graph_eq_graph_adjoint, LinearPMap.graph_adjoint_toLinearPMap_eq_adjoint, LinearPMap.adjoint_isClosed]
+thm:fredholm-characterisations:
+  - decl: ContinuousLinearMap.isFredholm_tfae
+    match: partial
+    note: >-
+      The equivalence of (1), (2) and (3) between Hausdorff topological vector
+      spaces over a complete nontrivially normed field, with Mathlib's definition
+      of a Fredholm operator and quasi-inverses modulo linear maps with
+      noetherian range, which over a field are the maps of finite rank; a fourth
+      condition is a Fredholm package. The characterisation (4) by compact
+      operators is not stated in Mathlib; Tau Ceti states it (next link).
+    checked: 2026-12-21
+  - decl: [TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one, TauCeti.CalkinAlgebra.isUnit_mk_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (1) and (4) between Banach spaces over ℝ or ℂ (an
+      IsRCLikeNormedField), with Mathlib's definition of a Fredholm operator, and
+      its form for X = Y: T is Fredholm if and only if its class in
+      TauCeti.CalkinAlgebra, the quotient of B(X) by the compact operators, is a
+      unit. This includes the zero quotient algebra, in which every element is a
+      unit. Conditions (2) and (3) are in the Mathlib link.
+    checked: 2026-12-21
+
+thm:fredholm-open:
+  - decl: [ContinuousLinearMap.isOpen_setOfPred_isFredholm, ContinuousLinearMap.IsFredholm.eventually_nhds_index_eq]
     match: same
     note: >-
-      For a submodule g of E × F, Submodule.adjoint g is the submodule of F × E
-      obtained by mapping g into WithLp 2 (F × E), the space F × E with the inner
-      product ⟪(y, z), (y', z')⟫ = ⟪y, y'⟫ + ⟪z, z'⟫, by (a, b) ↦ (b, −a), which is
-      V here, taking the orthogonal complement there and carrying it back to
-      F × E; mem_adjoint_iff says that (y, z) ∈ g.adjoint if and only if
-      ⟪b, y⟫ − ⟪a, z⟫ = 0 for all (a, b) ∈ g, that is ⟨y, b⟩ = ⟨z, a⟩ in the
-      convention here. For densely defined T with E complete (F need not be
-      complete), adjoint_graph_eq_graph_adjoint says that T†.graph =
-      T.graph.adjoint, the displayed identity,
-      graph_adjoint_toLinearPMap_eq_adjoint that T† is the partially defined
-      operator with this graph, and adjoint_isClosed that T† is closed.
-    checked: 2026-12-17
+      For operators from a Banach space to a normed space over a complete
+      nontrivially normed field, with Mathlib's definition of a Fredholm
+      operator, which for real or complex Banach spaces is the one here
+      (TauCeti.isFredholm_iff_finite_ker_coker, linked to
+      Definition~\ref{def:fredholm-operator}). Local constancy is stated as
+      eventual equality in the neighbourhood filter.
+    checked: 2026-12-21
 
-def:unbounded-self-adjoint:
-  - decl: [IsSelfAdjoint, LinearPMap.instStar, LinearPMap.isSelfAdjoint_def, IsSelfAdjoint.dense_domain, LinearPMap.IsFormalAdjoint]
-    match: definition
-    note: >-
-      For complete E, Mathlib gives E →ₗ.[𝕜] E the star operation A ↦ A†
-      (instStar), so that IsSelfAdjoint A, defined for any star operation as
-      star A = A, means A† = A (isSelfAdjoint_def), with the adjoint defined for
-      every A. As A† is the zero map when A.domain is not dense, A† = A forces
-      A.domain to be dense (IsSelfAdjoint.dense_domain), so IsSelfAdjoint A is
-      self-adjointness as defined here, where densely defined operators only are
-      considered. Mathlib has no name for symmetric partially defined operators:
-      that T is symmetric is T.IsFormalAdjoint T, for T with dense domain. For
-      everywhere defined linear maps the corresponding notion is
-      LinearMap.IsSymmetric.
-    checked: 2026-12-17
-
-prop:symmetric-operators:
-  - decl: [LinearPMap.IsFormalAdjoint.le_adjoint, LinearPMap.adjoint_isFormalAdjoint, LinearPMap.adjoint_isClosed, LinearPMap.isClosable_iff_exists_closed_extension, LinearPMap.IsClosable.closure_mono, LinearPMap.IsClosed.isClosable, IsClosed.submodule_topologicalClosure_eq, LinearPMap.IsClosable.graph_closure_eq_closure_graph, LinearPMap.eq_of_eq_graph, LinearPMap.isSelfAdjoint_def]
+cor:index-homotopy:
+  - decl: ContinuousLinearMap.index_continuousOn_isFredholm
     match: general
     note: >-
-      Symmetry of T is T.IsFormalAdjoint T, for T with dense domain and E
-      complete. No item is a single declaration; each follows at once from those
-      named. Item (1): IsFormalAdjoint.le_adjoint with S = T gives T ≤ T†, and
-      conversely adjoint_isFormalAdjoint, on T.domain ≤ T†.domain, gives
-      symmetry. Item (2): adjoint_isClosed and
-      isClosable_iff_exists_closed_extension give closability, and
-      IsClosable.closure_mono gives T.closure ≤ T†.closure, which is T†: the
-      closure of the closed operator T† is T† by IsClosed.isClosable,
-      IsClosed.submodule_topologicalClosure_eq,
-      IsClosable.graph_closure_eq_closure_graph and eq_of_eq_graph, as in
-      Proposition~\ref{prop:closure}(2). Item (3) follows from (1), as
-      IsSelfAdjoint T is T† = T (isSelfAdjoint_def).
-    checked: 2026-12-17
-
-prop:unbounded-adjoint-bounded:
-  - decl: [ContinuousLinearMap.toPMap_adjoint_eq_adjoint_toPMap_of_dense, LinearPMap.isSelfAdjoint_def, ContinuousLinearMap.isSelfAdjoint_iff', ContinuousLinearMap.isSelfAdjoint_iff_isSymmetric]
-    match: general
-    note: >-
-      For complete E and F. Item (1) is toPMap_adjoint_eq_adjoint_toPMap_of_dense:
-      for A : E →L[𝕜] F and a dense submodule p, (A.toPMap p)† = A†.toPMap ⊤, where
-      A† on the right is ContinuousLinearMap.adjoint, the Hilbert space adjoint
-      (Definition~\ref{def:hilbert-adjoint}), and toPMap ⊤ regards it as a
-      LinearPMap with domain the whole space. Item (2) follows at once: with
-      p = ⊤, IsSelfAdjoint (A.toPMap ⊤), which is (A.toPMap ⊤)† = A.toPMap ⊤
-      (LinearPMap.isSelfAdjoint_def), holds if and only if A† = A, which is
-      IsSelfAdjoint A for the continuous linear map (isSelfAdjoint_iff'), and
-      isSelfAdjoint_iff_isSymmetric is the equivalence with symmetry, stated
-      with LinearMap.IsSymmetric, that is ⟪A x, y⟫ = ⟪x, A y⟫ for all x and y;
-      as Mathlib's ⟪a, b⟫ is ⟨b, a⟩ here, this reads ⟨y, Ax⟩ = ⟨Ay, x⟩, the
-      complex conjugate of ⟨Ax, y⟩ = ⟨x, Ay⟩, which is symmetry here.
-    checked: 2026-12-17
-
-prop:self-adjoint-closed:
-  - decl: [IsSelfAdjoint.isClosed, IsSelfAdjoint.dense_domain]
+      For operators from a Banach space to a normed space over a complete
+      nontrivially normed field, with Mathlib's definition of a Fredholm
+      operator: the index is continuous, that is locally constant, on the set of
+      Fredholm operators. The corollary follows at once, since a continuous map
+      to ℤ is constant on every connected subset, in particular on each
+      connected component and on the image of a path.
+    checked: 2026-12-21
+  - decl: [ContinuousOn.index_eq_of_isPreconnected, Path.index_eq]
+    source: tauceti
     match: same
     note: >-
-      For complete E, every A : E →ₗ.[𝕜] E with A† = A is closed. Mathlib's
-      self-adjointness does not assume a dense domain, and its proof first
-      derives one with IsSelfAdjoint.dense_domain.
-    checked: 2026-12-17
+      For operators from a Banach space to a normed space over a complete
+      nontrivially normed field, with Mathlib's definition of a Fredholm
+      operator: two members of a family of Fredholm operators that is continuous
+      on a preconnected set of parameters have equal index, which for the
+      identity family on a connected component is the first assertion; and the
+      endpoints of a norm-continuous path of Fredholm operators have equal index.
+    checked: 2026-12-21
+
+prop:identity-minus-compact-index:
+  - decl: [TauCeti.isFredholm_one_sub, ContinuousLinearMap.index_one_sub_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The case λ = 1, for Banach spaces over ℝ or ℂ (an IsRCLikeNormedField),
+      with Mathlib's definition of a Fredholm operator: I - K is Fredholm of
+      index 0. The general case follows from λI - K = λ(I - λ⁻¹K), since λ⁻¹K is
+      compact and a non-zero multiple of a Fredholm operator is Fredholm with the
+      same kernel and range.
+    checked: 2026-12-21
+
+thm:index-product:
+  - decl: [ContinuousLinearMap.IsFredholm.comp, ContinuousLinearMap.IsFredholm.index_comp, LinearMap.index_comp]
+    match: same
+    note: >-
+      For topological vector spaces over a complete nontrivially normed field,
+      using Mathlib's stronger Fredholm predicate and the equivalence of
+      conventions explained in the definition link. The additional algebraic
+      declaration LinearMap.index_comp gives the index identity under precisely
+      finite-dimensional kernel and cokernel hypotheses, independently of the
+      analytic Fredholm predicate.
+    checked: 2026-12-21
+
+cor:compact-perturbation:
+  - decl: ContinuousLinearMap.IsFredholm.add_hasFiniteRange
+    match: partial
+    note: >-
+      For Hausdorff topological vector spaces over a complete nontrivially
+      normed field: the case of a perturbation of finite rank, for the Fredholm
+      property only. Compact perturbations and the index are not stated in
+      Mathlib; Tau Ceti states them (next link).
+    checked: 2026-12-21
+  - decl: [ContinuousLinearMap.IsFredholm.add_of_isCompactOperator, ContinuousLinearMap.index_add_of_isCompactOperator]
+    source: tauceti
+    match: same
+    note: >-
+      Between Banach spaces over ℝ or ℂ (an IsRCLikeNormedField), with Mathlib's
+      definition of a Fredholm operator, which there is the one here
+      (TauCeti.isFredholm_iff_finite_ker_coker): T + C is Fredholm and has the
+      index of T for every compact C.
+    checked: 2026-12-21
+
+# 03-compact-operators
+
+prop:compact-operator-ideal:
+  - decl: [IsCompactOperator.comp_clm, IsCompactOperator.clm_comp, isClosed_setOfPred_isCompactOperator]
+    match: same
+    note: >-
+      For maps between topological modules; IsCompactOperator f says that f
+      maps a neighbourhood of 0 into a compact set, which for operators between
+      normed spaces is equivalent to the definition here.
+    checked: 2026-12-21
+
+prop:compact-identity:
+  - decl: [isCompactOperator_id_iff_finiteDimensional, IsCompactOperator.clm_comp]
+    match: same
+    note: >-
+      For Hausdorff topological vector spaces over a complete locally compact
+      nontrivially normed field. The consequence follows by composing a compact
+      invertible operator with its inverse (IsCompactOperator.clm_comp).
+    checked: 2026-12-21
+
+prop:compact-restriction:
+  - decl: IsCompactOperator.restrict
+    match: same
+    note: >-
+      For a compact linear endomorphism and a closed invariant submodule.
+    checked: 2026-12-21
+
+lem:key-lemma:
+  - decl: IsCompactOperator.exists_succ_eq_of_ascending_chain
+    source: tauceti
+    match: partial
+    note: >-
+      For a compact operator K on a seminormed space over a nontrivially normed
+      field: an increasing chain of subspaces V_n, each closed in V_(n+1), with
+      (K - μ_n)V_(n+1) ⊆ V_n and |μ_n| ≥ ε for all n and some ε > 0, is not
+      strictly increasing. So the scalars of a strictly increasing chain are not
+      bounded away from 0. The lemma follows by applying this to a subsequence
+      of the chain along which |α_i| ≥ ε.
+    checked: 2026-12-21
+
+thm:riesz-compact:
+  - decl:
+      - IsCompactOperator.finiteDimensional_ker_one_sub
+      - IsCompactOperator.isClosed_range_one_sub
+      - IsCompactOperator.finiteDimensional_quotient_range_one_sub
+    source: tauceti
+    match: partial
+    note: >-
+      The case λ = 1, for compact operators on normed spaces, complete or not:
+      ker(I - K) is finite-dimensional over a complete nontrivially normed field
+      (on any Hausdorff topological vector space), the range of I - K is closed
+      over any nontrivially normed field, and it has finite codimension over a
+      complete one. The general case follows, since λI - K = λ(I - λ⁻¹K) has the
+      kernel and the range of I - λ⁻¹K, and λ⁻¹K is compact.
+    checked: 2026-12-21
+
+thm:fredholm-alternative:
+  - decl: IsCompactOperator.hasEigenvalue_or_mem_resolventSet
+    match: general
+    note: >-
+      For compact operators on a Banach space over any nontrivially normed
+      field: for μ ≠ 0, either μ is an eigenvalue of T or μ lies in the
+      resolvent set of T.
+    checked: 2026-12-21
+
+cor:compact-bounded-below:
+  - decl: IsCompactOperator.antilipschitz_of_not_hasEigenvalue
+    match: general
+    note: >-
+      For compact operators on a normed space, complete or not, over any
+      nontrivially normed field; T - μ • 1 is antilipschitz, that is, bounded
+      below.
+    checked: 2026-12-21
+
+thm:compact-operator-spectrum:
+  - decl: IsCompactOperator.hasEigenvalue_iff_mem_spectrum
+    match: partial
+    note: >-
+      Part (2), for compact operators on a Banach space over any nontrivially
+      normed field: for μ ≠ 0, μ is an eigenvalue of T if and only if it lies in
+      the spectrum of T. Parts (1) and (3) are not stated in Mathlib; Tau Ceti
+      states them (next link).
+    checked: 2026-12-21
+  - decl: [IsCompactOperator.zero_mem_spectrum, IsCompactOperator.finite_spectrum_norm_ge]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts (1) and (3): 0 lies in the spectrum of a compact operator on an
+      infinite-dimensional normed space, complete or not, over a complete
+      nontrivially normed field; and on a Banach space over any nontrivially
+      normed field the points of the spectrum of norm at least ε are finitely
+      many, for every ε > 0. Part (2) is in the Mathlib link.
+    checked: 2026-12-21
 
 lem:operator-norm-inner:
   - decl: ContinuousLinearMap.opNorm_le_of_re_inner_le
@@ -681,7 +782,7 @@ thm:simultaneous-diagonalisation:
       dimension.
     checked: 2026-12-17
 
-def:singular-values:
+def:finite-dimensional-singular-values:
   - decl: LinearMap.singularValues
     match: definition
     note: >-
@@ -731,4 +832,284 @@ thm:mean-ergodic-hilbert:
       the orthogonal projection orthogonalProjectionOnto of x onto eqLocus f 1, the
       subspace of fixed points, as an element of that subspace. The docstring names
       it the von Neumann mean ergodic theorem.
+    checked: 2026-12-17
+
+def:partially-defined-operator:
+  - decl: [LinearPMap, LinearPMap.ext_iff, LinearPMap.graph, LinearPMap.mem_graph_iff, LinearPMap.ker, LinearPMap.ker_eq_bot, LinearPMap.le, LinearMap.toPMap, LinearPMap.domRestrict]
+    match: definition
+    note: >-
+      LinearPMap σ E F, written E →ₛₗ.[σ] F, and E →ₗ.[R] F when σ is the
+      identity of R, is the structure of a submodule domain of E and a
+      (semi)linear map toFun from the subtype domain to F, for modules over
+      rings; here the scalars are ℝ or ℂ and the maps are linear. A value f x is
+      taken at an element x of the subtype f.domain, that is, a point of E with a
+      proof that it lies in the domain. Two LinearPMaps are equal when they have
+      the same domain and agree on it (LinearPMap.ext_iff). The graph, defined
+      for linear maps, is the submodule of E × F that is the image of the graph of
+      toFun under the inclusion of f.domain × F; mem_graph_iff unfolds it. The range is
+      LinearMap.range f.toFun; ker f is a submodule of E contained in the domain,
+      and ker_eq_bot says that it is ⊥ if and only if f is injective. Extension is
+      the instance LinearPMap.le: f ≤ g if f.domain ≤ g.domain and f x = g y
+      whenever x and y are the same point of E; it is the order written ⊆ here.
+      LinearMap.toPMap f p is the restriction of a linear map f to a submodule p,
+      and domRestrict f S, with domain S ⊓ f.domain, is the restriction T|_D. An
+      everywhere defined operator is a LinearPMap with domain ⊤. Mathlib has no
+      name for densely defined operators: they are those with
+      Dense (f.domain : Set E).
+    checked: 2026-12-17
+
+prop:partially-defined-graph:
+  - decl: [LinearPMap.graph_map_fst_eq_domain, LinearPMap.graph_map_snd_eq_range, LinearPMap.graph_fst_eq_zero_snd, Submodule.toLinearPMap, Submodule.existsUnique_from_graph, Submodule.toLinearPMap_domain, Submodule.toLinearPMap_graph_eq, Submodule.toLinearPMap_range, LinearPMap.le_graph_iff, LinearPMap.eq_of_eq_graph]
+    match: same
+    note: >-
+      For modules over a ring. Item (1): the graph is a Submodule by its
+      definition, graph_map_fst_eq_domain and graph_map_snd_eq_range give its two
+      projections, and graph_fst_eq_zero_snd the last assertion. Item (2):
+      Submodule.toLinearPMap g is defined for every submodule g of E × F, with
+      domain the first projection of g (toLinearPMap_domain). When x ∈ g and
+      x.1 = 0 imply x.2 = 0, toLinearPMap_graph_eq says that its graph is g,
+      existsUnique_from_graph that each point a of the domain has exactly one b
+      with (a, b) ∈ g, and toLinearPMap_range gives the range; when g is not a
+      graph, toLinearPMap g is the zero map on the projection of g, a
+      conventional value. The necessity of the condition is
+      graph_fst_eq_zero_snd and the uniqueness is eq_of_eq_graph. Item (3) is
+      le_graph_iff and eq_of_eq_graph.
+    checked: 2026-12-17
+
+prop:extension-order:
+  - decl: [LinearPMap.semilatticeInf, LinearPMap.orderBot, LinearPMap.eqLocus, LinearPMap.eq_of_le_of_domain_eq, LinearPMap.sup, LinearPMap.domain_sup, LinearPMap.sup_apply, LinearPMap.left_le_sup, LinearPMap.right_le_sup, LinearPMap.sup_le, LinearPMap.sSup, LinearPMap.mem_domain_sSup_iff, LinearPMap.sSup_apply, LinearPMap.le_sSup, LinearPMap.sSup_le]
+    match: same
+    note: >-
+      Items (1) and (2) are the instances semilatticeInf, whose antisymmetry is
+      eq_of_le_of_domain_eq and whose inf f g is the restriction of f to eqLocus f
+      g, the submodule of the points where f and g are both defined and agree,
+      and orderBot, whose ⊥ is the zero map on the submodule ⊥. Item (3):
+      f.sup g h takes a proof h that f and g agree where both are defined; its
+      domain is f.domain ⊔ g.domain (domain_sup), sup_apply gives its values,
+      and left_le_sup, right_le_sup and sup_le say that it is the least upper
+      bound. Its map is chosen with Classical.choose, which does not matter, as
+      it is unique; the uniqueness of a common extension with this domain
+      follows from sup_le and eq_of_le_of_domain_eq. Item (4):
+      LinearPMap.sSup c hc takes a proof hc that the set c is DirectedOn (· ≤ ·);
+      its domain is the supremum of the domains, which for nonempty c is their
+      union (mem_domain_sSup_iff), sSup_apply gives its values, and le_sSup and
+      sSup_le say that it is the least upper bound. Mathlib states (4) for a set
+      of LinearPMaps rather than an indexed family, and allows the empty set.
+      Mathlib uses sSup, which bounds every chain, in its proof of the
+      Hahn–Banach theorem (compare Theorem~\ref{thm:hahn-banach-sublinear}).
+    checked: 2026-12-17
+
+def:partially-defined-inverse:
+  - decl: [LinearPMap.inverse, LinearPMap.inverse_domain, LinearPMap.inverse_graph, LinearPMap.inverse_range, LinearPMap.inverse_apply_eq]
+    match: definition
+    note: >-
+      LinearPMap.inverse f is defined for every f, as Submodule.toLinearPMap of
+      the image of f.graph under the swap E × F → F × E; its domain is always
+      the range of f (inverse_domain). For injective f, stated as f.ker = ⊥,
+      inverse_graph, inverse_range and inverse_apply_eq give the description
+      here. When f is not injective, the swapped graph is not a graph and the
+      inverse is the zero map on the range of f, a conventional value; here the
+      inverse is defined only for injective operators.
+    checked: 2026-12-17
+
+def:closed-operator:
+  - decl: [LinearPMap.IsClosed, LinearPMap.IsClosable, LinearPMap.closure, LinearPMap.closure_def, LinearPMap.closure_def', LinearPMap.IsClosable.existsUnique, LinearPMap.IsClosable.graph_closure_eq_closure_graph]
+    match: definition
+    note: >-
+      For modules E and F over a commutative ring R, with topologies, and for
+      IsClosable also a topology on R for which addition and scalar
+      multiplication are continuous; E × F has the product topology, which for
+      normed spaces is the topology used here. IsClosed f says that the graph is
+      closed. IsClosable f says that f.graph.topologicalClosure = f'.graph for
+      some f', which is unique by IsClosable.existsUnique. Mathlib defines
+      f.closure for every f, with Classical.choice: if f is closable, it is the f'
+      chosen from the proof of existence (closure_def), and the choice does not
+      matter, as f' is unique; otherwise f.closure is f itself (closure_def', a
+      conventional value), so that f ≤ f.closure holds for every f
+      (LinearPMap.le_closure). Here the closure is defined only for closable
+      operators. graph_closure_eq_closure_graph says that the graph of the
+      closure is the closure of the graph. The description of closedness by
+      sequences and the remark on the closed graph theorem are not part of the
+      declarations.
+    checked: 2026-12-17
+
+prop:operator-closure:
+  - decl: [Submodule.topologicalClosure, Submodule.toLinearPMap_graph_eq, LinearPMap.graph_fst_eq_zero_snd, mem_closure_iff_seq_limit, LinearPMap.IsClosed.isClosable, IsClosed.submodule_topologicalClosure_eq, LinearPMap.IsClosable.graph_closure_eq_closure_graph, LinearPMap.eq_of_eq_graph, LinearPMap.le_closure, LinearPMap.IsClosable.closure_isClosed, LinearPMap.IsClosable.closureIsClosable, LinearPMap.IsClosable.leIsClosable, LinearPMap.IsClosable.closure_mono, LinearPMap.isClosable_iff_exists_closed_extension]
+    match: general
+    note: >-
+      For topological modules over a topological commutative ring. Item (1) is
+      not stated in Mathlib; it follows at once from
+      Submodule.toLinearPMap_graph_eq and LinearPMap.graph_fst_eq_zero_snd,
+      applied to the closure of the graph, a submodule
+      (Submodule.topologicalClosure), as in the proof of
+      IsClosable.leIsClosable; the form with sequences is the description of the
+      closure in a metric space (mem_closure_iff_seq_limit, for Fréchet–Urysohn
+      spaces, which metric spaces are). Item (2) is IsClosed.isClosable, and the closure
+      of a closed f is f by IsClosed.submodule_topologicalClosure_eq,
+      graph_closure_eq_closure_graph and eq_of_eq_graph. Item (3) is le_closure
+      and IsClosable.closure_isClosed (with closureIsClosable); the minimality,
+      which the module docstring of the file states for LinearPMap.closure but
+      no theorem does,
+      follows from IsClosable.closure_mono applied to a closed extension, whose
+      closure is itself by (2). Item (4) is IsClosable.leIsClosable and
+      IsClosable.closure_mono, and item (5) is
+      isClosable_iff_exists_closed_extension.
+    checked: 2026-12-17
+
+def:core:
+  - decl: [LinearPMap.HasCore, LinearPMap.hasCore_def]
+    match: definition
+    note: >-
+      HasCore f S says that S ≤ f.domain and (f.domRestrict S).closure = f, for
+      every f, not only closed ones. When f.domRestrict S is closable this is the
+      definition here, and f is then closed. When it is not, Mathlib's closure
+      takes the conventional value f.domRestrict S, and HasCore f S holds exactly
+      when S = f.domain. The formulation with dense graphs is not in Mathlib.
+    checked: 2026-12-17
+
+prop:closure-core:
+  - decl: LinearPMap.closureHasCore
+    match: same
+    note: >-
+      closureHasCore f says that f.domain is a core of f.closure, in the sense of
+      LinearPMap.HasCore, for every f; for closable f this is the statement
+      here, and for f not closable it holds because f.closure is then f.
+    checked: 2026-12-17
+
+prop:inverse-closed:
+  - decl: [LinearPMap.inverse_closed_iff, LinearPMap.inverse_isClosable_iff, LinearPMap.inverse_closure, LinearPMap.closure_inverse_graph]
+    match: same
+    note: >-
+      For topological modules over a topological commutative ring (item (1)
+      needs only topologies). Injectivity of f is stated as f.ker = ⊥, and that of
+      its closure as f.closure.ker = ⊥. Item (1) is inverse_closed_iff; item (2)
+      is inverse_isClosable_iff and inverse_closure, and closure_inverse_graph
+      gives the graph of the inverse of the closure as the closure of the graph
+      of the inverse.
+    checked: 2026-12-17
+
+def:formal-adjoint:
+  - decl: [LinearPMap.IsFormalAdjoint, LinearPMap.IsFormalAdjoint.symm]
+    match: definition
+    note: >-
+      For inner product spaces over an RCLike field 𝕜, that is ℝ or ℂ.
+      IsFormalAdjoint T S says that ⟪T x, y⟫ = ⟪x, S y⟫ for x in T.domain and y in
+      S.domain. Mathlib's inner product ⟪a, b⟫ is conjugate linear in a and
+      linear in b, so it is ⟨b, a⟩ here, and the condition reads
+      ⟨y, Tx⟩ = ⟨Sy, x⟩, the complex conjugate of ⟨Tx, y⟩ = ⟨x, Sy⟩: it is the
+      definition here. IsFormalAdjoint.symm is the symmetry of the relation.
+    checked: 2026-12-17
+
+def:unbounded-adjoint:
+  - decl: [LinearPMap.adjoint, LinearPMap.adjointDomain, LinearPMap.mem_adjoint_domain_iff, LinearPMap.adjoint_apply_of_dense, LinearPMap.adjoint_apply_eq, LinearPMap.adjoint_apply_of_not_dense]
+    match: definition
+    note: >-
+      Mathlib defines the adjoint T†, with the notation † scoped in LinearPMap,
+      for every T : E →ₗ.[𝕜] F, with E complete and F any inner product space.
+      Its domain adjointDomain is the set of y for which x ↦ ⟪y, T x⟫, that is
+      x ↦ ⟨Tx, y⟩ in the convention here, is continuous on T.domain, whether T
+      is densely defined or not; here the domain is defined by the existence of
+      z, and the two agree for densely defined T by
+      Proposition~\ref{prop:unbounded-adjoint}(1). When T.domain is dense, T† y
+      is the vector that represents, by the Riesz–Fréchet theorem, the
+      continuous extension of this functional to E (adjoint_apply_of_dense); it
+      is the unique x₀ with ⟪x₀, x⟫ = ⟪y, T x⟫, that is ⟨Tx, y⟩ = ⟨x, x₀⟩, for all
+      x in T.domain (adjoint_apply_eq), so T† is the adjoint defined here. When
+      T.domain is not dense, T† is the zero map on adjointDomain
+      (adjoint_apply_of_not_dense), a conventional value; here the adjoint is
+      defined only for densely defined operators.
+    checked: 2026-12-17
+
+prop:unbounded-adjoint:
+  - decl: [LinearPMap.mem_adjoint_domain_iff, LinearPMap.mem_adjoint_domain_of_exists, LinearPMap.adjoint_apply_eq, LinearPMap.adjoint_isFormalAdjoint, LinearPMap.IsFormalAdjoint.symm, LinearPMap.IsFormalAdjoint.le_adjoint]
+    match: same
+    note: >-
+      For T with dense domain, E complete and F any inner product space (here K
+      is complete as well); Mathlib's ⟪a, b⟫ is ⟨b, a⟩ here
+      (Definition~\ref{def:formal-adjoint}). Item (1): in Mathlib the domain of
+      T† is defined by the continuity condition (mem_adjoint_domain_iff); that it
+      is the domain defined here, by the existence of z, is
+      mem_adjoint_domain_of_exists in one direction and adjoint_isFormalAdjoint,
+      with z = T† y, in the other, and adjoint_apply_eq says that the values
+      agree. Item (2): adjoint_isFormalAdjoint says T†.IsFormalAdjoint T, that is
+      ⟪T† y, x⟫ = ⟪y, T x⟫, and IsFormalAdjoint.symm gives the other half. Item
+      (3) is IsFormalAdjoint.le_adjoint.
+    checked: 2026-12-17
+
+thm:unbounded-adjoint-closed:
+  - decl: [Submodule.adjoint, Submodule.mem_adjoint_iff, LinearPMap.adjoint_graph_eq_graph_adjoint, LinearPMap.graph_adjoint_toLinearPMap_eq_adjoint, LinearPMap.adjoint_isClosed]
+    match: same
+    note: >-
+      For a submodule g of E × F, Submodule.adjoint g is the submodule of F × E
+      obtained by mapping g into WithLp 2 (F × E), the space F × E with the inner
+      product ⟪(y, z), (y', z')⟫ = ⟪y, y'⟫ + ⟪z, z'⟫, by (a, b) ↦ (b, −a), which is
+      V here, taking the orthogonal complement there and carrying it back to
+      F × E; mem_adjoint_iff says that (y, z) ∈ g.adjoint if and only if
+      ⟪b, y⟫ − ⟪a, z⟫ = 0 for all (a, b) ∈ g, that is ⟨y, b⟩ = ⟨z, a⟩ in the
+      convention here. For densely defined T with E complete (F need not be
+      complete), adjoint_graph_eq_graph_adjoint says that T†.graph =
+      T.graph.adjoint, the displayed identity,
+      graph_adjoint_toLinearPMap_eq_adjoint that T† is the partially defined
+      operator with this graph, and adjoint_isClosed that T† is closed.
+    checked: 2026-12-17
+
+def:unbounded-self-adjoint:
+  - decl: [IsSelfAdjoint, LinearPMap.instStar, LinearPMap.isSelfAdjoint_def, IsSelfAdjoint.dense_domain, LinearPMap.IsFormalAdjoint]
+    match: definition
+    note: >-
+      For complete E, Mathlib gives E →ₗ.[𝕜] E the star operation A ↦ A†
+      (instStar), so that IsSelfAdjoint A, defined for any star operation as
+      star A = A, means A† = A (isSelfAdjoint_def), with the adjoint defined for
+      every A. As A† is the zero map when A.domain is not dense, A† = A forces
+      A.domain to be dense (IsSelfAdjoint.dense_domain), so IsSelfAdjoint A is
+      self-adjointness as defined here, where densely defined operators only are
+      considered. Mathlib has no name for symmetric partially defined operators:
+      that T is symmetric is T.IsFormalAdjoint T, for T with dense domain. For
+      everywhere defined linear maps the corresponding notion is
+      LinearMap.IsSymmetric.
+    checked: 2026-12-17
+
+prop:symmetric-operators:
+  - decl: [LinearPMap.IsFormalAdjoint.le_adjoint, LinearPMap.adjoint_isFormalAdjoint, LinearPMap.adjoint_isClosed, LinearPMap.isClosable_iff_exists_closed_extension, LinearPMap.IsClosable.closure_mono, LinearPMap.IsClosed.isClosable, IsClosed.submodule_topologicalClosure_eq, LinearPMap.IsClosable.graph_closure_eq_closure_graph, LinearPMap.eq_of_eq_graph, LinearPMap.isSelfAdjoint_def]
+    match: general
+    note: >-
+      Symmetry of T is T.IsFormalAdjoint T, for T with dense domain and E
+      complete. No item is a single declaration; each follows at once from those
+      named. Item (1): IsFormalAdjoint.le_adjoint with S = T gives T ≤ T†, and
+      conversely adjoint_isFormalAdjoint, on T.domain ≤ T†.domain, gives
+      symmetry. Item (2): adjoint_isClosed and
+      isClosable_iff_exists_closed_extension give closability, and
+      IsClosable.closure_mono gives T.closure ≤ T†.closure, which is T†: the
+      closure of the closed operator T† is T† by IsClosed.isClosable,
+      IsClosed.submodule_topologicalClosure_eq,
+      IsClosable.graph_closure_eq_closure_graph and eq_of_eq_graph, as in
+      Proposition~\ref{prop:operator-closure}(2). Item (3) follows from (1), as
+      IsSelfAdjoint T is T† = T (isSelfAdjoint_def).
+    checked: 2026-12-17
+
+prop:unbounded-adjoint-bounded:
+  - decl: [ContinuousLinearMap.toPMap_adjoint_eq_adjoint_toPMap_of_dense, LinearPMap.isSelfAdjoint_def, ContinuousLinearMap.isSelfAdjoint_iff', ContinuousLinearMap.isSelfAdjoint_iff_isSymmetric]
+    match: general
+    note: >-
+      For complete E and F. Item (1) is toPMap_adjoint_eq_adjoint_toPMap_of_dense:
+      for A : E →L[𝕜] F and a dense submodule p, (A.toPMap p)† = A†.toPMap ⊤, where
+      A† on the right is ContinuousLinearMap.adjoint, the Hilbert space adjoint
+      (Definition~\ref{def:hilbert-adjoint}), and toPMap ⊤ regards it as a
+      LinearPMap with domain the whole space. Item (2) follows at once: with
+      p = ⊤, IsSelfAdjoint (A.toPMap ⊤), which is (A.toPMap ⊤)† = A.toPMap ⊤
+      (LinearPMap.isSelfAdjoint_def), holds if and only if A† = A, which is
+      IsSelfAdjoint A for the continuous linear map (isSelfAdjoint_iff'), and
+      isSelfAdjoint_iff_isSymmetric is the equivalence with symmetry, stated
+      with LinearMap.IsSymmetric, that is ⟪A x, y⟫ = ⟪x, A y⟫ for all x and y;
+      as Mathlib's ⟪a, b⟫ is ⟨b, a⟩ here, this reads ⟨y, Ax⟩ = ⟨Ay, x⟩, the
+      complex conjugate of ⟨Ax, y⟩ = ⟨x, Ay⟩, which is symmetry here.
+    checked: 2026-12-17
+
+prop:self-adjoint-closed:
+  - decl: [IsSelfAdjoint.isClosed, IsSelfAdjoint.dense_domain]
+    match: same
+    note: >-
+      For complete E, every A : E →ₗ.[𝕜] E with A† = A is closed. Mathlib's
+      self-adjointness does not assume a dense domain, and its proof first
+      derives one with IsSelfAdjoint.dense_domain.
     checked: 2026-12-17

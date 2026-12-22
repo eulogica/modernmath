@@ -10,6 +10,8 @@ name: Build and deploy ModernMath
 #                      Obsidian vaults of tools/obsidian/make_vaults.py to download
 #   /atlas/            every statement on one map, by how much of what it rests on
 #                      remains to be formalised (latex/tools/atlas.py), and its data
+#   /<area>/<entry>.md each entry as Markdown, and /data/statements.json, the data of all
+#                      statements (latex/tools/copies.py)
 #   /<part>/latex/...  pages forwarding the addresses of the former wikis
 # The Sphinx build of the MyST files is still run as a check but not published.
 
@@ -39,6 +41,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The whole history: the dates of the entries come from it (latex/tools/dates.py).
+          fetch-depth: 0
 
       - name: Install TeX Live and Graphviz
         run: |
@@ -56,13 +61,22 @@ jobs:
           pip install plastex plastexdepgraph beautifulsoup4 pyyaml \
             sphinx myst-parser sphinx-proof sphinx-book-theme sphinxcontrib-bibtex sphinx-tippy
 
-      - name: Check that every LaTeX label has a permanent tag
-        run: python3 latex/tools/tags.py check
+      - name: Check the permanent tags and the registration of the areas
+        # latex/tags is append-only: it must begin with its lines at the base of the pull
+        # request, or of main before the push; a run by hand compares it with main.
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          case "$BASE" in
+            "" | 0000000000000000000000000000000000000000) BASE=$(git merge-base HEAD origin/main) ;;
+          esac
+          python3 latex/tools/tags.py check --base "$BASE"
 
       - name: Check the links to formalisations
         run: |
           python3 formal/tools/check.py
           python3 formal/tools/ledger.py --check
+          python3 formal/tools/formalization_yaml.py --check
 
       - name: Get the certificates of the Lean proofs (branch formal-data)
         # Written by certify.yml; both sites show them, the atlas counts them, and a result
@@ -82,7 +96,9 @@ jobs:
         run: python3 latex/tools/roadmap_ready.py || true
 
       - name: Check the MSC2020 data of the tree of ModernMath
-        run: python3 msc/tools/msc.py check
+        run: |
+          python3 msc/tools/msc.py check
+          python3 msc/tools/mathlib.py check
 
       - uses: actions/setup-node@v4
         with:
@@ -94,7 +110,6 @@ jobs:
           npm install -g mystmd
           python3 tools/source_links.py
           python3 tools/site_map.py
-          python3 ../latex/tools/depgraph.py --myst-links
           myst build --html
           git checkout -- .
           mkdir -p "$GITHUB_WORKSPACE/_site"
@@ -126,6 +141,9 @@ jobs:
           # Link previews, canonical addresses, the home-screen icon and same-tab links
           # within modernmath.com on every MyST page (see tools/head_tags.py).
           python3 tools/head_tags.py "$GITHUB_WORKSPACE/_site"
+          # The entries of more than 2 MB, with each formula once and not four times, so that
+          # search engines read them whole (see tools/light_pages.py).
+          python3 tools/light_pages.py "$GITHUB_WORKSPACE/_site"
           rm -rf _build
 
       - name: Build LaTeX version (website and PDF) at /latex/
@@ -147,6 +165,9 @@ jobs:
 
       - name: Write the search of ModernMath at /search/
         run: python3 latex/tools/search.py _site
+
+      - name: Write the Markdown copies of the entries and the data of the statements
+        run: python3 latex/tools/copies.py _site
 
       - name: Test the search (its index and text come from one build; ranking as before)
         run: |

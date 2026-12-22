@@ -43,18 +43,6 @@ are open. With $2=\{0,1\}$, $2^{\mathbb{N}}$ is the Cantor space
 space $(X,d)$ is $\operatorname{diam}(A)=\sup\{d(x,y):x,y\in A\}\in[0,\infty]$, with
 $\operatorname{diam}(\emptyset)=0$.
 
-The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/Topology/Perfect.lean`,
-`Mathlib/Topology/MetricSpace/Perfect.lean` and
-`Mathlib/Topology/MetricSpace/CantorScheme.lean` (by Felix Weilacher) and
-`Mathlib/Topology/Instances/CantorSet.lean` (by Artur Szafarczyk, Suraj
-Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois, Tomáš Jakl, Lorenzo
-Zanichelli, Alina Yan, Emilie Uthaiwat, Jana Göken and Filippo A. E. Nuccio), with
-accumulation points in `Mathlib/Topology/Defs/Filter.lean` and
-`Mathlib/Topology/ClusterPt.lean` (by Johannes Hölzl, Mario Carneiro and
-Jeremy Avigad) and ternary expansions in
-`Mathlib/Analysis/Real/OfDigits.lean` (by Vasilii Nesterov).
-
 :::{prf:definition} Accumulation point, isolated point
 :label: def-accumulation-point
 
@@ -519,3 +507,17 @@ topology is the coarsest topology for which the coordinate maps to $2$ are
 continuous, and the map and its inverse carry the coordinates
 $x\mapsto x(p(m,k))$ and $(x_m)_m\mapsto x_m(k)$ to each other.
 :::
+
+% formalisation-note
+
+The statements of this entry are formalised in Mathlib, in the files
+`Mathlib/Topology/Perfect.lean`,
+`Mathlib/Topology/MetricSpace/Perfect.lean` and
+`Mathlib/Topology/MetricSpace/CantorScheme.lean` (by Felix Weilacher) and
+`Mathlib/Topology/Instances/CantorSet.lean` (by Artur Szafarczyk, Suraj
+Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois, Tomáš Jakl, Lorenzo
+Zanichelli, Alina Yan, Emilie Uthaiwat, Jana Göken and Filippo A. E. Nuccio), with
+accumulation points in `Mathlib/Topology/Defs/Filter.lean` and
+`Mathlib/Topology/ClusterPt.lean` (by Johannes Hölzl, Mario Carneiro and
+Jeremy Avigad) and ternary expansions in
+`Mathlib/Analysis/Real/OfDigits.lean` (by Vasilii Nesterov).

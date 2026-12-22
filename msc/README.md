@@ -66,6 +66,60 @@ The output (default `msc/_build/`, not committed):
 * `msc-crossref.json`: the nodes and edges of the cross-reference graph (tree edges
   have type `tree`).
 
+## Links to Mathlib
+
+`mathlib.yaml` lists folders and files of Mathlib under MSC2020 classes, at the
+commit in `formal/sources.yaml`. Each exact path belongs under the most specific
+class that fits its main topic. Repeating the same path under that class and an
+MSC ancestor is rejected. Links from other classes can record different
+mathematical viewpoints, such as real elementary functions and classical special
+functions.
+
+A folder link provides navigation to material whose contents may span several
+classes. It does not recursively assign every file to that MSC code. A folder and
+a more specific descendant may therefore both be listed. The class pages collect
+the explicitly listed links of their MSC descendants; they do not expand
+directories into files. Folder containment alone cannot establish whether a
+classification is useful or misleading.
+
+The map covers the 33 areas that were added with it, whose introductions carry the
+generated list, and two areas that ModernMath already had, 46-XX and 47-XX, on the
+class pages only (`PAGES_ONLY` in `tools/mathlib.py`). In these two areas it lists
+only the twelve modules of `Analysis/SpecialFunctions/ContinuousFunctionalCalculus`,
+under both 46H30 and 47A60. Their introductions therefore carry no list, which would
+understate Mathlib there, and `check` fails if one gains the lines of the list; their
+class pages say that the map is partial. Their entries link the Mathlib declarations
+that formalise their statements (`formal/links/`). That is a different level from
+the module links of the map, which do not repeat them: an entry that links, say,
+`CFC.sqrt` leaves its module in the map. Mathlib material whose main subject lies in
+another area is not recorded here, so a missing link is not a claim that Mathlib
+lacks the subject.
+
+```sh
+python3 msc/tools/mathlib.py check [CHECKOUT]
+python3 msc/tools/mathlib.py audit
+python3 msc/tools/mathlib.py audit --json
+python3 msc/tools/mathlib.py write
+```
+
+`check` validates the YAML structure, MSC codes, canonical paths, exact repeated
+paths under MSC ancestors and generated introductions. With `CHECKOUT`, it also
+checks the pinned Git commit, and that each path is a file (`.lean`) or folder
+that Git tracks at that commit, spelt exactly as in the repository: the paths
+are read with `git ls-tree`, so a case-insensitive file system or an untracked
+file cannot hide a broken link. It does not verify mathematical suitability.
+`audit` reports exact sharing and strict directory containment, with the
+relationship between the two MSC classes, for human review. Its overlaps are
+informational and do not make a valid map fail. The JSON report counts
+code/path placements separately from distinct paths; each overlap record
+describes a pair of placements. `write` regenerates both versions
+of the area introductions, except those of `PAGES_ONLY`.
+
+For every proposed classification, compare MSC2020's title and cross-references
+with the module documentation at the pinned Mathlib commit. Retain a shared link
+when it serves a distinct supported subject; narrow a mixed directory when its
+placement would suggest specialist coverage that its contents do not support.
+
 ## On the site
 
 `tools/pages.py SITE`, run by the workflow after the two versions are built, writes
@@ -90,11 +144,24 @@ The root's page is the home page of ModernMath: the line `% areas-of-modernmath`
 and `latex/tools/postprocess.py` puts the same list under "The tree of ModernMath" on
 the front page of the LaTeX site.
 
-An entry's page is the entry itself, on both sites. Under its title, the build writes
-its place in the tree: the path from the root to the subject of its primary code,
-each class linked to its page at `/msc/<code>/`, then its secondary codes, and a link
-to the entry in the interactive page (`place_markdown` and `place_html` in
-`tools/pages.py`, called by `myst/tools/site_map.py` and `latex/tools/postprocess.py`).
+An entry's page is the entry itself, on both sites. Under its title, the build writes a
+folded dropdown, "MSC2020 codes and dependency graph": its place in the tree, that is its
+codes from `entries.tsv`, one to a line, the primary code first and then the secondary
+codes, each as the code and the title of its class linked to the page of the class at
+`/msc/<code>/`, with no word for its role and no separator; then its dependency graph,
+with no caption; then links to its place in the dependency graph of its area and in the
+atlas, and none to the tree at `/msc/` (`entry_info_markdown` and `entry_info_html` in
+`tools/pages.py`, called by `myst/tools/site_map.py` and `latex/tools/postprocess.py`;
+AGENTS.md, "The tree of ModernMath", gives the full specification). The introduction of an
+area that holds entries has the same dropdown for the area, with its class, such as `46-XX`
+(`area_info_markdown` and `area_info_html`). The path from the root is a
+breadcrumb at the top of the page: on the LaTeX site down to the subject of the primary
+code (`crumbs_html`), on the MyST site the theme's own, down to the subject as in the
+menu (`menu()` in `myst/tools/site_map.py`).
+
+The sitemap (`tools/sitemap.py`) lists the classes that hold an entry, the areas and
+`SUBJECT_HUBS` (`tools/pages.py`). The pages of the other classes only repeat MSC2020 and
+are left out of it, but search engines may show them.
 
 ## Updating
 
