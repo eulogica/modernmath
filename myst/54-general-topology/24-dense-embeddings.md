@@ -1,7 +1,7 @@
 (sec-dense-embeddings)=
 # Dense embeddings and extension by continuity
 
-This section treats the embeddings of a space onto a dense subspace of another space and
+This page treats the embeddings of a space onto a dense subspace of another space and
 the extension of maps from a dense subspace to the whole space. A map from a dense subset
 $A$ of $X$ to a $T_3$ space extends to a continuous map on $X$ if and only if it has a limit
 relative to $A$ at every point of $X$, and the extension is then unique

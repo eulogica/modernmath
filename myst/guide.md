@@ -1,18 +1,18 @@
 ---
-description: How to read ModernMath (its two versions, permanent tags, the flags of the results, dependency graphs, proof trees and the atlas), how its entries are written and reviewed, its copies for programs, and what each of its areas treats.
+description: How to read ModernMath (its two versions, permanent tags, the flags of the results, dependency graphs, proof trees and the atlas), how its pages are written and reviewed, its copies for programs, and what each of its areas treats.
 ---
 
 (sec-guide)=
 # Guide to ModernMath
 
-This guide explains how to read ModernMath, how its entries are written and reviewed,
+This guide explains how to read ModernMath, how its pages are written and reviewed,
 how they may be reused, where programs find copies of them, and what each of its areas treats. The
-[front page](index.md) shows the same areas on a map, with their entries by
+[front page](index.md) shows the same areas on a map, with their pages by
 sub-area.
 
 ## How to read ModernMath
 
-ModernMath has two versions with the same entries: this site, where hovering over
+ModernMath has two versions with the same pages: this site, where hovering over
 a reference to a definition or theorem shows a preview of it, and the
 [LaTeX version](https://modernmath.com/latex/), with a
 [PDF](https://modernmath.com/latex/modernmath.pdf) of the whole work. Every
@@ -21,9 +21,15 @@ that never changes and is never reused: cite results by tag, not by number. On b
 sites, each statement is followed by its flag and a folded box (click
 "Dependencies and links" to open it) with links to what it uses, to what uses it, to
 the Lean declarations that formalise it, to its tag and to its proof tree. The [search](https://modernmath.com/search/), also in a
-box or the menu of every page, finds statements, entries, areas and classes of
+box or the menu of every page, finds statements, pages, areas and classes of
 MSC2020. Ctrl K or Command K opens it on every page; on this site, it also leads to a
 search of the words of the pages.
+
+Each page has a *label*, such as 18A05.1: the code of its primary subject in MSC2020
+and its number among the pages with that code. The statements and figures of a
+page are numbered within it, so that Definition 18A05.1.1 is the first statement on Page 18A05.1.
+The introduction of an area has the code of the area as its label, as in Page 18-XX. Labels,
+and the numbers within them, can change when pages are added; tags do not.
 
 Every theorem, proposition, lemma and corollary carries a flag for the evidence
 there is for it: *certified* (full green) when a declaration of a formal library
@@ -38,7 +44,7 @@ without cycles, the *dependency graph* of ModernMath. The *proof tree* of a
 statement is everything it rests on in this graph, in whatever area, together with
 the results of other works that these statements cite with a precise locator. Three
 views draw them: the [dependency graph of each area](https://modernmath.com/depgraph/),
-which each entry also shows folded under its title; the
+which each page also shows folded under its title; the
 [interactive proof tree](https://modernmath.com/proof-tree/) of the whole
 encyclopaedia, with the
 [proof trees of the main results](https://modernmath.com/proof-tree/main/); and the
@@ -46,13 +52,13 @@ encyclopaedia, with the
 what is formalised at the centre.
 
 (sec-how-written)=
-## How the entries are written and reviewed
+## How the pages are written and reviewed
 
-The editor of ModernMath is LogicArtificialis. The seed entries were drafted with
-AI assistance from the literature and still await expert review. The text of an entry names
+The editor of ModernMath is LogicArtificialis. The seed pages were drafted with
+AI assistance from the literature and still await expert review. The text of a page names
 people only in the names of mathematical objects. Where its notions and results come from is
 told at its foot, under "History", which credits their authors and cites their works, as a rule
-with the number of the theorem or the section, so that the entry can be compared with its
+with the number of the theorem or the section, so that the page can be compared with its
 sources; where the two differ, trust the source. The works are listed below it, under "Source,
 licence, and references". The flag of a result says what evidence there is for the result
 itself, not that its wording here has been reviewed.
@@ -68,7 +74,7 @@ explains how to propose one.
 The text, the figures and the data of ModernMath are under the Creative Commons
 Attribution licence, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): anyone may
 copy, share and adapt them, for any purpose, with credit. Name ModernMath and its editor,
-LogicArtificialis, link to the entry, or to the tag of the statement, and to the licence,
+LogicArtificialis, link to the page, or to the tag of the statement, and to the licence,
 and say whether you changed anything. For example: "Dual spaces and adjoint operators",
 ModernMath, edited by LogicArtificialis,
 <https://modernmath.com/functional-analysis/duality/>, CC BY 4.0.
@@ -83,44 +89,46 @@ works, or the logos and artwork. Lean code and MSC2020 have licences of their ow
 Everything here can also be read by programs, such as search engines and AI assistants,
 without going through the web pages.
 
-* **Each entry as Markdown.** Replace the last `/` of the address of an entry by `.md`:
-  <https://modernmath.com/functional-analysis/duality.md> is the entry at
+* **Each page as Markdown.** Replace the last `/` of the address of a page by `.md`:
+  <https://modernmath.com/functional-analysis/duality.md> is the page at
   <https://modernmath.com/functional-analysis/duality/>. The maths is in TeX between
   dollar signs, each statement opens with its number, name, tag and flag, and the works
   cited are at the end. The introduction of an area
-  (<https://modernmath.com/functional-analysis.md>) lists the copies of its entries, and
+  (<https://modernmath.com/functional-analysis.md>) lists the copies of its pages, and
   this guide is at <https://modernmath.com/guide.md>. These addresses are as permanent as
-  those of the pages.
+  those of the pages themselves.
 * **All statements as data.** <https://modernmath.com/data/statements.json> is one JSON
-  object. `format` is the number of its form, now 1, which changes when a field is
-  renamed or removed, `licence` and `credit` say how it may be reused, `commit` is the
-  version of the sources, and `entries` and `statements` are lists.
+  object. `format` is the number of its form, now 2, which changes when a field is renamed
+  or removed or has values of another type, `licence` and `credit` say how it may be reused,
+  `commit` is the version of the sources, and `entries` (the pages) and `statements` are
+  lists.
 
-  An entry has its `id`, which is the path of its source file without the extension,
-  `number`, `title`, `area` (such as `46-XX`), `url`, `markdown`, the address of its
-  copy, and `modified`, the date when its text last changed.
+  A page has its `id`, which is the path of its source file without the extension, `number`,
+  which is its label (such as `18A05.1`), `title`, `area` (such as `46-XX`), `url`,
+  `markdown`, the address of its copy, and `modified`, the date when its text last changed.
 
-  A statement has its `label`, `tag`, `kind` (such as `theorem`), `number`, `name`,
-  `entry` (the `id` of its entry), `url`, `tag_url`, `flag` (`certified`, `published`
-  or `preprint`), `main` (whether it is a theorem that no other result uses), `uses` and
-  `proof_uses` (the labels of what its statement and its proof rest on), `cites` (the
-  keys of the works it cites) and `text`, the statement in Markdown. What a statement
-  does not have is `null`: definitions, examples and remarks have no flag.
+  A statement has its `label`, `tag`, `kind` (such as `theorem`), `number` (such as
+  `18A05.1.3`), `name`, `entry` (the `id` of its page), `url`, `tag_url`, `flag`
+  (`certified`, `published` or `preprint`), `main` (whether it is a theorem that no other
+  result uses), `uses` and `proof_uses` (the labels of what its statement and its proof rest
+  on), `cites` (the keys of the works it cites) and `text`, the statement in Markdown. What
+  a statement does not have is `null`: definitions, examples and remarks have no flag.
 
-To cite a statement, give its tag: numbers change when entries are added, tags never do.
+To cite a statement, give its tag: labels and numbers change when pages are added, tags
+never do.
 
 ## The areas
 
-The entries of ModernMath lie in twelve areas of MSC2020, which come in the
+The pages of ModernMath lie in twelve areas of MSC2020, which come in the
 order of MSC2020. Each area opens with an introduction that describes its
-entries and fixes its conventions.
+pages and fixes its conventions.
 
 [Mathematical logic and foundations](#sec-about-mathematical-logic) holds
-entries on model theory (first-order structures and formulas, the compactness and
+pages on model theory (first-order structures and formulas, the compactness and
 Löwenheim–Skolem theorems, types, Fraïssé limits, algebraically closed fields), on
 computability (automata, recursive functions, Turing machines, enumerable sets and degrees,
 Diophantine sets), on ordinals, cardinals and the sets of Zermelo and Fraenkel, and
-on ordinal notations and Presburger arithmetic. Its largest group of entries is on
+on ordinal notations and Presburger arithmetic. Its largest group of pages is on
 descriptive set theory, which measures how hard it is to describe a
 set or to classify a family of objects. They start from the actions of Polish
 groups, standard Borel spaces and analytic sets, rank sets by the Borel
@@ -130,7 +138,7 @@ that define them, most of which are orbit equivalence relations of Polish
 group actions: the Silver and Glimm–Effros dichotomies, countable Borel
 equivalence relations, the way the classes of Polish groups are reflected in
 their orbit equivalence relations, classification by countable structures,
-turbulence and a scale of benchmark relations. The last entries determine
+turbulence and a scale of benchmark relations. The last pages determine
 which Borel classes Polish subgroups (the subgroups usually called
 Polishable) and operator ranges can have, and each of them ends with the proofs of
 its results, reproduced from the paper in which they appear.
@@ -211,7 +219,7 @@ Hjorth and Kechris it is Borel bireducible with the universal countable Borel
 equivalence relation.
 
 [Dynamical systems and ergodic theory](#sec-about-dynamical-systems) holds the
-entries on the classification of measure-preserving actions, and on topological
+pages on the classification of measure-preserving actions, and on topological
 dynamics, which studies continuous actions of topological groups on compact
 spaces. They centre on the universal minimal
 flow of a topological group, the minimal flow that maps onto every other: its
@@ -220,7 +228,7 @@ universal minimal flow is a point, and their sources in concentration of
 measure and, through the Kechris–Pestov–Todorcevic correspondence, in
 structural Ramsey theory; and the computation of universal minimal flows for
 homeomorphism groups, automorphism groups of countable structures, and groups
-from analysis and operator algebras. A last entry measures topological conjugacy
+from analysis and operator algebras. A last page measures topological conjugacy
 of subshifts by Borel reducibility.
 
 [Functional analysis](#sec-about-functional-analysis) treats Banach spaces,
@@ -267,7 +275,7 @@ Each area can be read on its own, and their subjects meet. Many of the groups
 whose universal minimal flows are computed in Dynamical systems and ergodic
 theory are Polish groups, among them automorphism groups of countable
 structures and of C\*-algebras such as the AF algebras and the Cuntz algebras.
-The entries on descriptive set theory rely on those on Polish groups for these
+The pages on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
 

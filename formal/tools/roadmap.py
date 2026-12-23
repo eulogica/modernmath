@@ -857,7 +857,7 @@ class Writer:
             url, label = f"{layout.SITE}/{layout.myst_slug(loc[1])}", self.lib.canon(label)
             if label != self.lib.entry_label.get(loc[1]):
                 url += f"#{layout.myst_id(label)}"
-            return f"the ModernMath entry [{self.text(self.lib.plan(loc[1]).title)}]({url})"
+            return f"the ModernMath page [{self.text(self.lib.plan(loc[1]).title)}]({url})"
         name = self.lib.name[loc[1]]
         return f"{name} {loc[2]}" if loc[2] else name
 
@@ -971,10 +971,10 @@ class Writer:
         md = re.sub(r"\{prf:ref\}`([^`<]*?)`", statement, md)
         md = re.sub(r"\{prf:ref\}`[^`<]*<([^>]+)>`", statement, md)
         md = re.sub(r"\[([^\]]*)\]\(#((?:sec|tab)-[^)]+)\)", section, md)
-        md = re.sub(r"\[([^\]]*)\]\(#fig-[^)]+\)", r"\1 (a figure of the ModernMath entry)", md)
+        md = re.sub(r"\[([^\]]*)\]\(#fig-[^)]+\)", r"\1 (a figure of the ModernMath page)", md)
         md = re.sub(r"\{cite(:[a-z]+)?\}`([^`]+)`", cite, md)
         md = re.sub(r"\{eq\}`([^`]+)`", eq, md)
-        md = re.sub(r"\{numref\}`[^`]+`", "the figure of the ModernMath entry", md)
+        md = re.sub(r"\{numref\}`[^`]+`", "the figure of the ModernMath page", md)
         md = re.sub(r"\$\$\s*\((eq-[^)]+)\)", "$$", md)
         return md
 
@@ -1119,7 +1119,7 @@ class Writer:
         lib, plan = self.lib, self.plan
         url = f"{layout.SITE}/{layout.myst_slug(plan.stem)}"
         out = ["## Provenance", "",
-               f"This roadmap is written from the ModernMath entry [{self.text(plan.title)}]({url}) "
+               f"This roadmap is written from the ModernMath page [{self.text(plan.title)}]({url}) "
                f"(`latex/entries/{plan.stem}.tex` in <{layout.REPO}>), which proves its statements; "
                f"its text is under {layout.LICENCE} and its Lean code under the Apache License 2.0. "
                "The proofs there are a guide, not part of the specification.", "",
@@ -1246,7 +1246,7 @@ def suggested(lib, plan, root):
         doc += ["", f"The statements are those of `{path.relative_to(ROOT).as_posix()}` in ModernMath",
                 f"(<{layout.REPO}>), with the ModernMath definitions they use written in place."]
     else:
-        doc += ["", "The ModernMath entry has no Lean statements yet, so no signatures are suggested."]
+        doc += ["", "The ModernMath page has no Lean statements yet, so no signatures are suggested."]
     doc += ["-/"]
     return "\n".join(head + [f"import {m}" for m in imports] + [""] + doc
                      + ([""] + [text] if text else [])).rstrip() + "\n"

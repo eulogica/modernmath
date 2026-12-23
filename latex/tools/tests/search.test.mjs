@@ -254,7 +254,7 @@ test("no text is read until it is asked for", async () => {
   assert.deepEqual(requests.map((r) => r.name), ["index-v2.json"]);
 });
 
-test("names, tags, labels, numbers, entries, areas and codes: found first, with or without the text", async () => {
+test("names, tags, labels, numbers, pages, areas and codes: found first, with or without the text", async () => {
   const area = INDEX.areas[3], entry = INDEX.entries.find((e) => !e[8]);
   const queries = {
     "1041": "thm:cc-polish-subgroup-classification", "thm:cc-polish-subgroup-classification": "thm:cc-polish-subgroup-classification", [numbered("thm:cc-polish-subgroup-classification")]: "thm:cc-polish-subgroup-classification",
@@ -273,6 +273,25 @@ test("names, tags, labels, numbers, entries, areas and codes: found first, with 
     // The text only adds results: those found without it keep their scores and order.
     assert.deepEqual(seen(after.filter((r) => !r.via)), before[q], q);
   }
+});
+
+test("the label of a page finds the page, then its statements, and no other page", async () => {
+  const { S } = boot(deployed(INDEX, TEXT));
+  await S.load();
+  const [stem, label, title] = INDEX.entries.find((e) => e[1] === "18A05.1");
+  assert.equal(title, "Categories, objects and morphisms");
+  for (const q of ["18A05.1", "18a05.1", "Page 18A05.1"]) {
+    const [first, ...others] = S.find(q);
+    assert.deepEqual([first.type, first.id, first.name], ["e", stem, label], q);
+    if (!q.startsWith("Page")) assert.ok(others.length > 0, q);
+    for (const r of others) assert.ok(r.type === "s" && r.name.includes(" 18A05.1."), `${q}: ${r.name}`);
+  }
+  // 54H05.1 is not the beginning of 54H05.10, nor Theorem 18A40.1.3 of Theorem 18A40.1.30.
+  const [first] = S.find("Theorem 18A40.1.3");
+  assert.deepEqual([first.type, first.name], ["s", "Theorem 18A40.1.3"]);
+  const many = INDEX.entries.find((e) => String(e[1]).endsWith(".10"));
+  const one = many[1].slice(0, -1);
+  assert.ok(S.find(one).every((r) => r.type !== "e" || r.name === one), one);
 });
 
 test("the weights of a word found in a title, a name, a text or a proof are those of before", async () => {
@@ -373,7 +392,7 @@ test("typing errors and questions find what they mean, and say so", async () => 
 test("a query that finds something is never changed, and nonsense finds nothing", async () => {
   const { S } = boot(deployed(INDEX, TEXT));
   await S.loadText();
-  for (const q of ["compact group", "Theorem 32.47", "hopkins levitzki", "banach", "exact pointclasses"]) assert.equal(S.find(q).query, undefined, q);
+  for (const q of ["compact group", "Theorem 18A40.1.3", "hopkins levitzki", "banach", "exact pointclasses"]) assert.equal(S.find(q).query, undefined, q);
   for (const q of ["qqxyzzyqq", "9999999", "the", ""]) assert.equal(S.find(q).query, undefined, q);
   assert.equal(S.find("qqxyzzyqq").length, 0);
 });

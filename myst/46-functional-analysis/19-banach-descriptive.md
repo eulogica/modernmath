@@ -9,7 +9,7 @@ The separable Banach spaces do not form a set, but by {prf:ref}`thm-banach-mazur
 are represented, up to isometry, by the closed subspaces of $C(2^{\mathbb{N}})$. This
 representation carries a natural standard Borel structure, which makes it possible to measure
 the complexity of classes of Banach spaces and of the isomorphism relation with the tools of the
-entries on Borel complexity, in the area Mathematical logic and foundations
+pages on Borel complexity, in the area Mathematical logic and foundations
 ([](#sec-about-mathematical-logic)). At the end, analytic families of injective operators are
 studied ([](#sec-bd-operator-parameters)).
 
@@ -80,7 +80,7 @@ Lipschitz isomorphism and up to (complemented) biembeddability.
 
 In particular, isomorphism of separable Banach spaces is not Borel, and it is at
 least as complicated as isomorphism of countable structures, compare
-{prf:ref}`thm-complete-analytic`. The entries on Borel complexity study a related
+{prf:ref}`thm-complete-analytic`. The pages on Borel complexity study a related
 coding, of the Fréchet and Banach subspaces of a Polish group
 ([](#sec-operator-ranges)).
 

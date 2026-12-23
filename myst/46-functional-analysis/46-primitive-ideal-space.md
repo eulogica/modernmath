@@ -5,9 +5,9 @@ The kernels of the irreducible representations of a C*-algebra form a topologica
 primitive ideal space, whose open sets correspond to the closed ideals of the algebra. The space
 is in general not Hausdorff, but it carries enough of the structure of the algebra to determine
 its centre, by the Dauns–Hofmann theorem, and much of the behaviour of its derivations
-([](#sec-derivations-automorphisms) and [](#sec-lengths-primitive-ideal-space)). This section
+([](#sec-derivations-automorphisms) and [](#sec-lengths-primitive-ideal-space)). This page
 collects the definitions and the facts about this space and about the classes of C*-algebras
-defined by their irreducible representations that the following entries use.
+defined by their irreducible representations that the following pages use.
 
 :::{prf:definition} Primitive ideals
 :label: def-primitive-ideal-space

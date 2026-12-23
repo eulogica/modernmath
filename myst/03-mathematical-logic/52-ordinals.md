@@ -6,7 +6,7 @@ least element. Of two well-ordered sets one is always isomorphic to an initial
 segment of the other, and in one way only. The ordinals are chosen representatives of
 the well-ordered sets: an ordinal is the set of all smaller ordinals, every
 well-ordered set is isomorphic to exactly one ordinal, and definitions and proofs run
-along the ordinals by transfinite recursion and induction. This entry sets out
+along the ordinals by transfinite recursion and induction. This page sets out
 well-ordered sets and their comparison ({prf:ref}`def-well-order`,
 {prf:ref}`prop-well-order-rigidity`, {prf:ref}`thm-comparison-well-orders`
 and {prf:ref}`cor-embedded-well-orders`); ordinals, order types and suprema
@@ -34,7 +34,7 @@ choice: the well-ordering theorem, Zorn's lemma and the existence of maximal cha
 {prf:ref}`thm-zorn-lemma`, {prf:ref}`cor-maximal-chain` and
 {prf:ref}`rem-ordinals-history`).
 
-The entry is set in Zermelo–Fraenkel set theory with the axiom of choice, and the
+The page is set in Zermelo–Fraenkel set theory with the axiom of choice, and the
 axiom of choice is used only from {prf:ref}`thm-well-ordering` on. A
 *class* is a collection $\{x:\varphi(x)\}$ of sets defined by a formula of set
 theory with parameters; a class contained in a set is a set, and the image of a set
@@ -1246,7 +1246,7 @@ $\mathrm{Ord}$ the third part of {prf:ref}`prop-enumerating-function` is stated 
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the following files of the
+The statements on this page are formalised in Mathlib, in the following files of the
 directory `Mathlib/SetTheory/Ordinal`: `Basic.lean` and
 `Univ.lean` (by Mario Carneiro and Floris van Doorn), `Arithmetic.lean`,
 `Exponential.lean` and `Family.lean` (by Mario Carneiro, Floris van
@@ -1258,5 +1258,5 @@ Palacios), Zorn's lemma is in `Mathlib/Order/Zorn.lean` (by Johannes Hölzl) and
 the well-ordering theorem in `Mathlib/SetTheory/Cardinal/Order.lean` (by
 Johannes Hölzl, Mario Carneiro and Floris van Doorn). In Mathlib an ordinal is an
 isomorphism class of well-ordered types of a fixed universe; such a class corresponds
-to the ordinal, in the sense of this entry, to which its members are isomorphic, and
+to the ordinal, in the sense of this page, to which its members are isomorphic, and
 the subsets of the type of ordinals play the part of the classes of ordinals.

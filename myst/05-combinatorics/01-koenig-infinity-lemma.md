@@ -10,7 +10,7 @@ passing from the finite to the infinite: an infinite object is found as soon as 
 approximations of every size exist and each of them can be extended in only finitely many
 ways.
 
-This entry contains the following statements.
+This page contains the following statements.
 
 * {prf:ref}`def-locally-finite-graph`: graphs, paths, rays and locally finite
   graphs.
@@ -34,7 +34,7 @@ after the other.
 :::{prf:definition} Graph, path, ray, locally finite graph
 :label: def-locally-finite-graph
 
-In this entry a *graph* $G$ consists of a set $V$, whose elements are the
+On this page a *graph* $G$ consists of a set $V$, whose elements are the
 *vertices* of $G$, and of a set of subsets of $V$ with exactly two elements, the
 *edges* of $G$. Two vertices $v$ and $w$ are *neighbours*, or *adjacent*,
 if $\{v,w\}$ is an edge. The graph is *infinite* if $V$ is infinite, and it is

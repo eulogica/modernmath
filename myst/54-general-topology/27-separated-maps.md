@@ -10,7 +10,7 @@ the space of the pairs of points with the same image ({prf:ref}`thm-separated-ma
 and {prf:ref}`thm-locally-injective-criteria`). It follows that the set on which two lifts of the
 same map coincide is closed, or open ({prf:ref}`prop-coincidence-of-lifts`).
 
-The topology of $Y$ plays no part in these notions, so $Y$ is only a set in this section. For
+The topology of $Y$ plays no part in these notions, so $Y$ is only a set on this page. For
 topological spaces $X$ and $Z$ and maps $f\colon X\to Y$ and $g\colon Z\to Y$, the subspace
 $\{(x,z):f(x)=g(z)\}$ of $X\times Z$ is written $X\times_YZ$.
 

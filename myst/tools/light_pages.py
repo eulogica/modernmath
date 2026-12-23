@@ -163,7 +163,7 @@ def main():
             # GitHub shows a line that begins so as a warning of the build.
             print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else ''}/{path.parent.relative_to(site).as_posix()}/: the content is still "
                   f"{content / 1e6:.2f} MB, of which search engines read the first 2: split this "
-                  "entry by topic (CONTRIBUTING.md)")
+                  "page by topic (CONTRIBUTING.md)")
     print(f"Lightened {done} long MyST pages: {before / 1e6:.0f} MB to {after / 1e6:.0f} MB")
 
 

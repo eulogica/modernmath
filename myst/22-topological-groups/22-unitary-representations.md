@@ -19,9 +19,9 @@ operator topology ({prf:ref}`def-unitary-representation`). For example, integers
 $k_1,\dots,k_n$ give the unitary representation
 $z\mapsto\operatorname{diag}(z^{k_1},\dots,z^{k_n})$ of the circle group on
 $\mathbb{C}^n$. The strong operator topology on $U(H)$ is discussed among the
-examples in the entry on Polish groups ([](#sec-polish-groups)).
+examples on the page about Polish groups ([](#sec-polish-groups)).
 
-This entry contains:
+This page contains:
 
 - {prf:ref}`def-unitary-representation`: unitary representations, irreducibility and
   equivalence;
@@ -35,7 +35,7 @@ A unitary representation of a locally compact group is the same thing as a
 nondegenerate representation of its group C*-algebra. The dual of the group, the
 set of its irreducible unitary representations up to equivalence, is therefore the
 spectrum of a C*-algebra, and it carries the topology of that spectrum, which can be
-described through weak containment. This entry fixes these notions and collects the
+described through weak containment. This page fixes these notions and collects the
 facts on restriction, induction and products of groups that are used for Moore
 groups in [](#sec-moore-groups) and [](#sec-ranks-moore-groups).
 

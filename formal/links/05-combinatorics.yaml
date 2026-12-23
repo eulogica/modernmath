@@ -37,7 +37,7 @@ cor:koenig-inverse-sequences:
     match: same
     note: >-
       Stated for a family of maps π from α j to α i for all i ≤ j that is compatible with composition; it is
-      determined by the maps from α (i + 1) to α i, which are the maps p_i of the entry.
+      determined by the maps from α (i + 1) to α i, which are the maps p_i of the page.
     checked: 2026-12-22
 
 prop:countable-graph-colouring:

@@ -3,7 +3,7 @@
 
 The axiom of regularity says that membership is a well-founded relation. So sets can be
 studied by induction along $\in$, and every set is obtained from the empty set by iterating
-the power set operation transfinitely. The first part of the entry develops this picture. It
+the power set operation transfinitely. The first part of the page develops this picture. It
 contains induction on sets ({prf:ref}`thm-membership-induction`), transitive sets
 ({prf:ref}`prop-transitive-sets`), the rank of a set and the cumulative hierarchy of the
 sets $V_\alpha$ ({prf:ref}`def-von-neumann-hierarchy`, {prf:ref}`prop-rank-rules`,
@@ -23,7 +23,7 @@ $M_\kappa$ ({prf:ref}`def-zfc-set-model`), which is isomorphic to $V_\kappa$
 ({prf:ref}`thm-pre-set-collapse` and {prf:ref}`cor-model-collapse`) and satisfies the
 axioms of Zermelo–Fraenkel set theory with choice ({prf:ref}`thm-zfc-axioms-model` and
 {prf:ref}`cor-inaccessible-zfc`). The same construction gives a model of set theory in Lean's
-type theory ({prf:ref}`rem-zfset-mathlib`). The entry ends with the
+type theory ({prf:ref}`rem-zfset-mathlib`). The page ends with the
 classes over $V_\kappa$ ({prf:ref}`thm-classes-over-v-kappa`) and with a finite variant of
 the construction, the hereditarily finite lists with atoms
 ({prf:ref}`prop-hereditarily-finite-lists` and {prf:ref}`prop-lists-v-omega`).
@@ -778,7 +778,7 @@ $\omega\in V_\delta$ to $V_\delta$ taking $j$ to $\alpha_j$ has a range of rank
 $\delta$, which does not belong to $V_\delta$.
 
 If ZFC is consistent, the existence of an inaccessible cardinal cannot be proved in ZFC. So the existence of $\kappa$ is an additional
-assumption in this part of the entry. If $\kappa$ is the least inaccessible cardinal, then
+assumption in this part of the page. If $\kappa$ is the least inaccessible cardinal, then
 $V_\kappa$ is a model of ZFC in which there is no inaccessible cardinal.
 
 :::
@@ -1014,7 +1014,7 @@ not mean that $F$ is defined by a formula. In Mathlib an ordinal is an
 isomorphism class of well-ordered types ({prf:ref}`prop-ordinals-order-types`), and the
 hereditarily finite lists serve to decide the equivalence and the membership of finite sets.
 
-Many of the statements of this entry have counterparts in Mathlib, in the files
+Many of the statements on this page have counterparts in Mathlib, in the files
 `Mathlib/SetTheory/ZFC/PSet.lean`, `Basic.lean` and `Class.lean` and
 `Mathlib/SetTheory/Lists.lean` (by Mario Carneiro), `Rank.lean` and `Cardinal.lean` (by Dexin
 Zhang), `Ordinal.lean` and `VonNeumann.lean` (by Violeta Hernández Palacios).

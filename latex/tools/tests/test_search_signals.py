@@ -82,19 +82,20 @@ class ClassPagesTest(unittest.TestCase):
 
 
 class EntryInfoTest(unittest.TestCase):
-    """The dropdown under the title of an entry: its codes, its dependency graph, and its
+    """The dropdown under the title of a page: its label, its codes, its dependency graph, and its
     place in the graph of its area and in the atlas, but no link to the tree of ModernMath."""
 
     @classmethod
     def setUpClass(cls):
         cls.tree = pages.Tree()
         cls.entry = cls.tree.entries[STEM]
+        cls.label = layout.page_labels()[STEM]
         cls.graph = "/depgraph/topological-groups/"
 
     def test_the_myst_dropdown(self):
         block = pages.entry_info_markdown(self.tree, STEM)
         lines = block.split("\n")
-        self.assertEqual(lines[0], "::::{dropdown} MSC2020 codes and dependency graph")
+        self.assertEqual(lines[0], f"::::{{dropdown}} Page {self.label} · MSC2020 codes and dependency graph")
         self.assertEqual(lines[-1], "::::")
         # The codes one to a line, the primary one first, with no word for their role, and
         # no caption over the graph.
@@ -107,7 +108,7 @@ class EntryInfoTest(unittest.TestCase):
                          ["", f":::{{iframe}} https://modernmath.com{self.graph}?embed#entry={STEM}"])
         for gone in ("(primary)", "(secondary)", "; ["):
             self.assertNotIn(gone, block)
-        self.assertNotIn("The dependency graph of this entry", block)
+        self.assertNotIn("The dependency graph of this page", block)
         for code in (self.entry["primary"], *self.entry["secondary"]):
             self.assertIn(f"(https://modernmath.com/msc/{code}/)", block)
         self.assertIn(f":::{{iframe}} https://modernmath.com{self.graph}?embed#entry={STEM}", lines)
@@ -131,7 +132,7 @@ class EntryInfoTest(unittest.TestCase):
         self.assertNotIn("(primary)", info.get_text())
         self.assertNotIn(";", codes.get_text())
         self.assertEqual(codes.find_next_sibling().name, "iframe")
-        self.assertNotIn("The dependency graph of this entry", info.get_text())
+        self.assertNotIn("The dependency graph of this page", info.get_text())
 
 
 class AreaInfoTest(unittest.TestCase):
@@ -147,7 +148,7 @@ class AreaInfoTest(unittest.TestCase):
 
     def test_the_myst_dropdown(self):
         self.assertEqual(pages.area_info_markdown(self.tree, self.PART).split("\n"), [
-            "::::{dropdown} MSC2020 codes and dependency graph",
+            "::::{dropdown} Page 22-XX · MSC2020 codes and dependency graph",
             f"[22-XX {pages.markdown(self.title)}](https://modernmath.com/msc/22-XX/)", "",
             f":::{{iframe}} https://modernmath.com{self.graph}?embed", ":width: 100%",
             f":title: Dependency graph of {pages.plain(self.title)}", ":::", "",
@@ -204,7 +205,7 @@ class LatexPagesTest(unittest.TestCase):
         area, sub, subject = tree.path(STEM)[1:-1]
         self.assertEqual([a.get_text() for a in soup.find("p", class_="mm-crumbs").find_all("a")],
                          ["ModernMath", "Topological groups, Lie groups", f"{sub} {tree.title(sub)}",
-                          f"{subject} {tree.title(subject)}", "MyST version of this entry"])
+                          f"{subject} {tree.title(subject)}", "MyST version of this page"])
 
     def test_an_entry_names_its_myst_page_as_canonical_and_links_to_it_once(self):
         soup = soup_of(LATEX_PAGE)

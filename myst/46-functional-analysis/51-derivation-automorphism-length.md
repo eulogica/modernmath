@@ -7,7 +7,7 @@ description: "The derivation length and the automorphism length of a separable u
 
 Whether every derivation of a C*-algebra is inner, and whether the inner
 derivations and the inner automorphisms form closed sets, are the classical
-questions of [](#sec-derivations-automorphisms). This section
+questions of [](#sec-derivations-automorphisms). This page
 grades the answers by two countable (possibly fractional) ordinals, the
 derivation length and the automorphism length of a separable unital
 C*-algebra. They are the phantom lengths, in the sense of the theory of groups
@@ -6691,7 +6691,7 @@ Lemma 3.8 of {cite}`KechrisMacdonald2016`.
 The definition of the automorphism length is taken from a joint work in preparation by the same
 three authors {cite:p}`BergfalkLupiniPanagiotopoulos2026`. The derivation length, the dichotomy
 of {prf:ref}`thm-dal-main` and the equality of the two lengths are due to LogicArtificialis, in
-a preprint of 2026 that this section follows {cite:p}`LupiniDerivationLength2026`. The cocycle
+a preprint of 2026 that this page follows {cite:p}`LupiniDerivationLength2026`. The cocycle
 argument for {prf:ref}`prop-dal-from-derivation-to-automorphism` was suggested by Gogić. The
 preprint leaves out the proofs of {prf:ref}`prop-dal-phantom-derivations` and
 {prf:ref}`cor-dal-primitive-small-derivations` and the deduction of {prf:ref}`thm-dal-main` from
@@ -6703,7 +6703,7 @@ Proposition 2.10 of {cite}`LupiniNormalizer2026`); for the comparison of lengths
 Borel-definable maps and of the two kinds of length see also Lemma 2.5 and Corollary 2.4 of
 {cite}`LupiniNormalizer2026`. {prf:ref}`cor-dal-type-i-zero` is from a third (Remark 2.3 of
 {cite}`LupiniScattered2026`), which also has {prf:ref}`lem-dal-open-denominator-closure` (Lemma
-4.5 of {cite}`LupiniScattered2026`) and the scalar arguments of this section in the case of
+4.5 of {cite}`LupiniScattered2026`) and the scalar arguments of this page in the case of
 countable compact spaces (Lemmas 4.1 and 5.2, Theorems 4.2, 4.3 and 4.6, Corollary 4.4 of
 {cite}`LupiniScattered2026`). The dynamical length is defined in a fourth (Definition 1.1 of
 {cite}`LupiniPrimitive2026`). The erratum and these preprints are posted on Zenodo and have not

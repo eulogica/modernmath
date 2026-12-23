@@ -108,7 +108,7 @@ and $E_1$ to quasi-isometry ({prf:ref}`thm-qo-continuous`). Hence isomorphism is
 strictly Borel reducible to quasi-isometry, and quasi-isometry
 is not Borel reducible to the orbit equivalence relation of a Borel action of a Polish
 group ({prf:ref}`thm-qo-main`). The groups, spaces and theorems
-of geometric group theory on which the proofs rest are those of the entries on trees,
+of geometric group theory on which the proofs rest are those of the pages on trees,
 small cancellation, quasi-isometries and hyperbolic groups of this area
 ([](#sec-about-group-theory)), and these subsections fix their own
 conventions in [](#sec-qo-background).
@@ -1968,7 +1968,7 @@ preprints of 2026 that are deposited on Zenodo and have not been refereed. The f
 is followed in [](#sec-qo-main-results) to [](#sec-qo-consequences). The second
 {cite:p}`LupiniQIKsigma2026`, read in its second version, of 28 November 2026, contains
 {prf:ref}`thm-qk-universal` and {prf:ref}`thm-qk-vi` and {prf:ref}`cor-qk-answers`, and is
-followed in the rest of the entry. A second proof of the theorem on selection (Section 6 of
+followed in the rest of the page. A second proof of the theorem on selection (Section 6 of
 {cite}`LupiniQIKsigma2026`), for which the tools of [](#sec-qk-prelim) are also used, and
 Sections 7 and 8 of the preprint, on the Borel degree of virtual isomorphism and its relation to
 the summable ideal, are not used here.

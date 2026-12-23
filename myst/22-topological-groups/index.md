@@ -6,7 +6,7 @@ description: "Topological and Polish groups, locally compact groups, Pontryagin 
 # Topological groups, Lie groups
 
 This area of [ModernMath](#sec-modernmath) is the area 22-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat topological groups: their
+Mathematics Subject Classification. Its pages treat topological groups: their
 general theory, without assuming them metrizable; Polish groups, the
 topological groups whose topology is separable and completely metrizable, and
 their main classes; locally compact groups, Pontryagin duality and
@@ -15,7 +15,7 @@ compact groups and Moore groups; topological groupoids and their
 cohomology; and the properly discontinuous actions of discrete groups. Permanent tags assigned in this area
 begin with F; items that already had a tag keep it.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
 the [front page](#sec-modernmath) shows these groups, and the
 [tree of ModernMath](https://modernmath.com/msc/22-XX/) shows the area with its sub-areas and
 subjects. *22Axx Topological and differentiable algebraic systems* covers
@@ -84,7 +84,7 @@ derivation and automorphism lengths of the area
 of their group C*-algebras, defined in the same area
 ([](#sec-spectral-ranks)).
 
-**Conventions.** The entries on topological groups in general, from
+**Conventions.** The pages on topological groups in general, from
 [](#sec-topological-groups) to [](#sec-groups-of-units) and from
 [](#sec-pontryagin-duality) to [](#sec-van-dantzig), and
 [](#sec-properly-discontinuous-actions)
@@ -103,11 +103,11 @@ groups of [](#sec-categories-abelian-groups) the morphisms are the continuous
 homomorphisms, and a Polish subgroup is as in
 {prf:ref}`def-cc-polish-subgroup`; elsewhere these subgroups are called
 Polishable. Exact, left exact and right exact functors between quasi-abelian
-categories are as in {prf:ref}`def-exact-functors`; the entries on category theory also use
+categories are as in {prf:ref}`def-exact-functors`; the pages on category theory also use
 *left exact* for functors that preserve finite limits
 ({prf:ref}`def-preserve-reflect-create`).
 
-In the entries on Polish groups, from [](#sec-polish-groups) to [](#sec-abelian) and
+On the pages about Polish groups, from [](#sec-polish-groups) to [](#sec-abelian) and
 [](#sec-locally-compact), $\mathbb{N}=\{0,1,2,\dots\}$, and $\mathbb{N}^{\mathbb{N}}$ is the
 Baire space. A Polish space is a separable, completely metrizable topological space. The
 identity of a group $G$ is $1_G$. An isomorphism of topological groups is an algebraic
@@ -117,12 +117,12 @@ if $d(hg,kg)=d(h,k)$, and two-sided invariant if it is both. For a closed subgro
 $G/H$ is the space of left cosets $gH$; elsewhere right cosets are used, and the results hold
 for either. We write *non-Archimedean*, *TSI* and *CLI*; elsewhere *cli* is also written.
 
-The entries on groupoids, [](#sec-topological-groupoids) and
+The pages on groupoids, [](#sec-topological-groupoids) and
 [](#sec-cohomological-length-groupoids), write $s$ and $r$ for the source and range maps, let
 the transformation groupoid of a left action have the arrows $(x,h)$ from $x$ to $hx$, and use
 the sign $b\circ r-b\circ s$ for coboundaries in degree one; elsewhere the source map is also
 written $d$, and right actions are used. Phantom lengths are as in
-{prf:ref}`def-la-phantom-length`. The entry on exactness,
+{prf:ref}`def-la-phantom-length`. The page on exactness,
 [](#sec-exactness-amenability-groupoids), writes the transformation groupoid of a left action as
 the set of pairs $(y,g)$ with $p(y)=r(g)$, from $g^{-1}y$ to $y$ ({prf:ref}`def-gex-amenable`).
 
@@ -176,7 +176,7 @@ C*-algebras {cite:p}`Renault1980`. The results on the cohomological length of gr
 refereed. Discontinuous groups were studied by Poincaré in 1882, as groups of motions of the
 half-plane {cite:p}`Poincare1882`.
 
-The entries on topological groups in general follow the book of Außenhofer, Dikranjan and
+The pages on topological groups in general follow the book of Außenhofer, Dikranjan and
 Giordano Bruno {cite:p}`AussenhoferDikranjanGiordanoBruno2022` and the treatise of Bourbaki
 {cite:p}`Bourbaki1989`. The left and right uniformities are as in Chapter III, §3, no. 1 of
 {cite}`Bourbaki1989`, and the two notions of completeness as in Chapter 7 of
@@ -184,7 +184,7 @@ Giordano Bruno {cite:p}`AussenhoferDikranjanGiordanoBruno2022` and the treatise 
 complete ones. Totally disconnected spaces are defined as by Bourbaki (Chapter I, §11, no. 5 of
 {cite}`Bourbaki1989`) and by Engler and Prestel (Section 5.1 of {cite}`EnglerPrestel2005`);
 Außenhofer, Dikranjan and Giordano Bruno call them hereditarily disconnected. The exact functors
-are those of Section 2.3 of {cite}`Lupini2024Heart`. The entries on Polish groups follow the
+are those of Section 2.3 of {cite}`Lupini2024Heart`. The pages on Polish groups follow the
 books of Becker and Kechris (Section 1.2 of {cite}`BeckerKechris1996`) and of Gao
 {cite:p}`Gao2009`. Gao works with right cosets (Section 2.2 of {cite}`Gao2009`) and writes cli
 (Definition 2.2.5 of {cite}`Gao2009`); the abbreviations TSI and CLI are used as by Gao and Xuan

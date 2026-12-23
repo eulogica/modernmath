@@ -22,7 +22,7 @@ left to the reader.
   * context: a definition or result that leans on text outside it ("Then", "as above",
     "Under these hypotheses", "With the notation" not followed by a reference, ...), so
     that it is not unambiguous on its own. A statement may adopt the notation of a
-    place it names ("With the notation of Section~\\ref{...}").
+    place it names ("With the notation of Page~\\ref{...}").
   * gap: a result (theorem, proposition, lemma, corollary) with no proof, no citation
     in its header or statement, and no link to a formal library.
   * sourced: a result with no proof that cites the literature or is linked to a formal
@@ -250,16 +250,16 @@ def main():
     n_st = {}
     for s in src["statements"]:
         n_st[s["file"]] = n_st.get(s["file"], 0) + 1
-    print("Readiness of the entries for Tau Ceti roadmaps (AGENTS.md rule 7). Columns: findings by check;")
+    print("Readiness of the pages for Tau Ceti roadmaps (AGENTS.md rule 7). Columns: findings by check;")
     print("'sourced' results are not faults: in a roadmap they become targets or come from suppliers.\n")
-    head = f'{"entry":52} {"stmts":>5} ' + " ".join(f"{c:>11}" for c in CHECKS)
+    head = f'{"page":52} {"stmts":>5} ' + " ".join(f"{c:>11}" for c in CHECKS)
     totals = {c: 0 for c in CHECKS}
     area = None
     for stem in stems:
         a_name = stem.split("/")[0]
         if a_name != area:
             area = a_name
-            print("\n" + head.replace("entry", a_name, 1))
+            print("\n" + head.replace("page", a_name, 1))
         c = counts.get(stem, {k: 0 for k in CHECKS})
         for k in CHECKS:
             totals[k] += c[k]
@@ -267,10 +267,10 @@ def main():
         if a.details:
             for f in found.get(stem, []):
                 print(f'    {f["check"]:12} {f["label"] or "":45} {f["detail"]}')
-    print("\n" + f'{"all entries":52} {sum(n_st.get(s, 0) for s in stems):5} '
+    print("\n" + f'{"all pages":52} {sum(n_st.get(s, 0) for s in stems):5} '
           + " ".join(f"{totals[k]:11}" for k in CHECKS))
     clean = [s for s in stems if not any(counts.get(s, {}).get(k) for k in CHECKS if k != "sourced")]
-    print(f"\n{len(clean)} of {len(stems)} entries have no finding other than sourced results.")
+    print(f"\n{len(clean)} of {len(stems)} pages have no finding other than sourced results.")
 
 
 if __name__ == "__main__":

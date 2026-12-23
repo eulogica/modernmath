@@ -11,7 +11,7 @@ cluster points to limits: a point is a cluster point of a filter if and only if
 some ultrafilter finer than the filter converges to it
 ({prf:ref}`prop-cluster-points`).
 
-This entry contains the criteria for convergence
+This page contains the criteria for convergence
 ({prf:ref}`prop-filter-convergence`), the characterisations of cluster
 points ({prf:ref}`prop-cluster-points`), the description of closures,
 closed sets and open sets by filters and ultrafilters
@@ -251,7 +251,7 @@ limit along a finer filter ({prf:ref}`prop-map-limits`).
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib. In the folder
+The statements on this page are formalised in Mathlib. In the folder
 `Mathlib/Topology` they are in the files `Defs/Filter.lean`,
 `Neighborhoods.lean`, `ClusterPt.lean` and `Ultrafilter.lean`
 (by Johannes Hölzl, Mario Carneiro and Jeremy Avigad), and in the folder

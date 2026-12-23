@@ -47,7 +47,7 @@
   g.node text { font-size:12px; fill:var(--ink); pointer-events:none; }
   g.node text.small { font-size:10.5px; fill:var(--soft); }
   .zoom { position:absolute; right:.6rem; bottom:.6rem; display:flex; gap:.3rem; }
-  /* Embedded in an entry page (?embed): the graph and the bar only. */
+  /* Embedded in a page of ModernMath (?embed): the graph and the bar only. */
   body.embed header, body.embed aside, body.embed #q { display:none; }
   body.embed { display:flex; flex-direction:column; height:100vh; }
   body.embed main { grid-template-columns: 1fr; flex:1; height:auto; min-height:0; }
@@ -66,7 +66,7 @@
 </header>
 <div class="bar">
   <div class="crumbs" id="crumbs"></div>
-  <input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, entries, areas and classes of MSC2020">
+  <input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, pages, areas and classes of MSC2020">
   <label><input type="checkbox" id="defs"> definitions</label>
   <label><input type="checkbox" id="rems"> remarks and examples</label>
   <label><input type="checkbox" id="implied"> implied links</label>
@@ -103,20 +103,20 @@ $("atlas").href = `../../atlas/#area=${DATA.slug}`;
 $("vaults").innerHTML = (DATA.vault ? ` · <a href="${DATA.vault}">Obsidian vault of the area</a>` : "") +
   (DATA.vaultAll ? ` · <a href="${DATA.vaultAll}">of the whole encyclopaedia</a>` : "");
 $("source").innerHTML = `Built on every change from the <code>\\uses</code> lists of the LaTeX sources, at commit <code>${DATA.commit}</code>: ` +
-  `${DATA.nodes.length} statements in ${DATA.entries.length} entries, ${DATA.edges.length} declared links, ` +
+  `${DATA.nodes.length} statements on ${DATA.entries.length} pages, ${DATA.edges.length} declared links, ` +
   `${DATA.reduced.length} after removing the links implied by others. Arrows point from a statement to the statements that use it.`;
 
 const EMBED = new URLSearchParams(location.search).has("embed");
 if (EMBED) document.body.classList.add("embed");
-// The view is kept in the address: #entry=<entry> (its source file, as
-// 46-functional-analysis/02-baire-principles, or its number) or #s=<label>, so
+// The view is kept in the address: #entry=<page> (its source file, as
+// 46-functional-analysis/02-baire-principles, or its label, as 46B99.1) or #s=<label>, so
 // that a view can be linked to and the back button works.
 function fromHash() {
   const p = new URLSearchParams(location.hash.slice(1));
   const s = p.get("s");
   if (s && node[s]) return { view: "focus", entry: node[s].entry, focus: s };
   const e = p.get("entry");
-  const en = e && DATA.entries.find(x => x.stem === e || String(x.n) === e);
+  const en = e && DATA.entries.find(x => x.stem === e || x.page === e);
   if (en) return { view: "entry", entry: en.n, focus: null };
   return { view: "overview", entry: null, focus: null };
 }
@@ -197,7 +197,7 @@ function wrap(t, n) {
 function overview() {
   const nodes = [], edges = [];
   for (const e of DATA.entries) {
-    const [a, b] = wrap(`§${e.n} ${e.title}`, 26);
+    const [a, b] = wrap(`${e.page} ${e.title}`, 26);
     nodes.push({ id: "E" + e.n, type: "entry", l1: a, l2: b, w: 182, h: 40 });
   }
   const shown = new Set(nodes.map(n => n.id));
@@ -214,7 +214,7 @@ function entryView(en) {
   const keep = new Set(DATA.nodes.filter(n => n.entry === en && shownKind(n.kind)).map(n => n.id));
   const nodes = [...keep].map(id => nodeBox(node[id]));
   const edges = reduce(induced(keep)).map(e => [...e]);
-  // Inputs from other entries of the area and from other areas, grouped.
+  // Inputs from other pages of the area and from other areas, grouped.
   const inp = {}, outp = {};
   for (const id of keep) {
     for (const u of pred[id] || []) { const e = node[u].entry; if (e !== en) (inp["E" + e] ||= new Set()).add(id); }
@@ -223,14 +223,14 @@ function entryView(en) {
   }
   for (const [g, ids] of Object.entries(inp)) {
     const isE = g[0] === "E", e = isE ? entry[+g.slice(1)] : null;
-    const l1 = isE ? `§${e.n} ${e.title.length > 28 ? e.title.slice(0, 27) + "…" : e.title}` : g.slice(1);
-    nodes.push({ id: g, type: isE ? "group" : "area", l1, l2: isE ? "used by this entry" : "other area", w: 6.6 * l1.length + 26, h: 38 });
+    const l1 = isE ? `${e.page} ${e.title.length > 28 ? e.title.slice(0, 27) + "…" : e.title}` : g.slice(1);
+    nodes.push({ id: g, type: isE ? "group" : "area", l1, l2: isE ? "used by this page" : "other area", w: 6.6 * l1.length + 26, h: 38 });
     for (const id of ids) edges.push([g, id, "x"]);
   }
   for (const [g, ids] of Object.entries(outp)) {
     const e = entry[+g.slice(1)];
-    const l1 = `§${e.n} ${e.title.length > 28 ? e.title.slice(0, 27) + "…" : e.title}`;
-    nodes.push({ id: g, type: "group", l1, l2: "uses this entry", w: 6.6 * l1.length + 26, h: 38 });
+    const l1 = `${e.page} ${e.title.length > 28 ? e.title.slice(0, 27) + "…" : e.title}`;
+    nodes.push({ id: g, type: "group", l1, l2: "uses this page", w: 6.6 * l1.length + 26, h: 38 });
     for (const id of ids) edges.push([id, g, "x"]);
   }
   return { nodes, edges, rank: "BT" };
@@ -311,7 +311,7 @@ function draw() {
     el("rect", { width: nd.width, height: nd.height, rx: n.type === "stmt" ? 6 : 10, fill, stroke: isFocus ? css("--hi") : stroke, "stroke-width": isFocus ? 3 : isMain ? 2.4 : sw }, grp);
     el("text", { x: nd.width / 2, y: 16, "text-anchor": "middle", "font-weight": isMain || n.type === "entry" ? 600 : 400 }, grp).textContent = n.l1;
     if (n.type === "stmt") el("title", {}, grp).textContent = `${KNAME[node[id].kind]} ${node[id].num}${node[id].title ? ": " + node[id].title : ""} (${id})`;
-    if (n.type === "entry") { const e = entry[+id.slice(1)]; el("title", {}, grp).textContent = `§${e.n} ${e.title}: ${DATA.nodes.filter(m => m.entry === e.n).length} statements`; }
+    if (n.type === "entry") { const e = entry[+id.slice(1)]; el("title", {}, grp).textContent = `Page ${e.page}, ${e.title}: ${DATA.nodes.filter(m => m.entry === e.n).length} statements`; }
     el("text", { x: nd.width / 2, y: 31, "text-anchor": "middle", class: "small" }, grp).textContent = n.l2;
     grp.addEventListener("click", () => clickNode(n));
     grp.addEventListener("keydown", (ev) => { if (ev.key === "Enter") clickNode(n); });
@@ -344,12 +344,12 @@ function crumbs() {
     const b = document.createElement(here ? "span" : "button"); b.textContent = txt; if (here) b.className = "here"; else b.onclick = fn; c.appendChild(b);
   };
   add("Overview", () => { state = { view: "overview" }; draw(); }, state.view === "overview");
-  if (state.entry != null && state.view !== "overview") add(`§${state.entry}`, () => { state = { view: "entry", entry: state.entry }; draw(); }, state.view === "entry");
+  if (state.entry != null && state.view !== "overview") add(`Page ${entry[state.entry].page}`, () => { state = { view: "entry", entry: state.entry }; draw(); }, state.view === "entry");
   if (state.view === "focus") add(`${KABBR[node[state.focus].kind]} ${node[state.focus].num}`, null, true);
 }
+const place = Object.fromEntries(DATA.nodes.map((n, i) => [n.id, i]));   // in document order
 function byNum(ids) {
-  const key = (id) => node[id].num.split(".").map(Number);
-  return [...ids].sort((a, b) => { const x = key(a), y = key(b); return x[0] - y[0] || x[1] - y[1]; });
+  return [...ids].sort((a, b) => place[a] - place[b]);
 }
 function link(id) {
   const n = node[id];
@@ -373,15 +373,15 @@ function otherAreas() {
 function side() {
   const s = $("side");
   if (state.view === "overview") {
-    s.innerHTML = `<h2>Overview</h2><p class="note">Each box is an entry of the area; an arrow from one entry to another means that a statement or proof of the second uses a statement of the first, and its thickness grows with the number of such links. Arrows implied by others are removed: ${DATA.entryEdges.length} arrows remain of ${DATA.entryEdgesAll}. Links to other areas are counted below. Click an entry to open it.</p>
+    s.innerHTML = `<h2>Overview</h2><p class="note">Each box is a page of the area; an arrow from one page to another means that a statement or proof of the second uses a statement of the first, and its thickness grows with the number of such links. Arrows implied by others are removed: ${DATA.entryEdges.length} arrows remain of ${DATA.entryEdgesAll}. Links to other areas are counted below. Click a page to open it.</p>
       ${legend()}
       <h3>Links to other areas</h3><ul>${otherAreas()}</ul>
       <h3>Main results of the area</h3><ul>${byNum(DATA.nodes.filter(n => n.main).map(n => n.id)).map(id => `<li>${link(id)}</li>`).join("")}</ul>`;
   } else if (state.view === "entry") {
     const e = entry[state.entry];
     const ns = DATA.nodes.filter(n => n.entry === e.n);
-    s.innerHTML = `<h2>§${e.n} ${esc(e.title)}</h2><p class="note">${ns.length} statements. Arrows inside the entry are reduced; grey boxes group what the entry uses from other entries and areas, and the entries that use it. Click a statement to see what it rests on in this area.</p>
-      <p><a href="${e.href}">Read the entry</a> · <a href="../../atlas/#entry=${encodeURI(e.stem)}" target="_top">in the atlas</a> · <a href="${e.src}" target="_blank" rel="noopener">source</a></p>${legend()}
+    s.innerHTML = `<h2>Page ${e.page}: ${esc(e.title)}</h2><p class="note">${ns.length} statements. Arrows inside the page are reduced; grey boxes group what the page uses from other pages and areas, and the pages that use it. Click a statement to see what it rests on in this area.</p>
+      <p><a href="${e.href}">Read the page</a> · <a href="../../atlas/#entry=${encodeURI(e.stem)}" target="_top">in the atlas</a> · <a href="${e.src}" target="_blank" rel="noopener">source</a></p>${legend()}
       <h3>Main results</h3><ul>${ns.filter(n => n.main).map(n => `<li>${link(n.id)}</li>`).join("") || "<li class=note>none</li>"}</ul>`;
   } else {
     const n = node[state.focus];
@@ -396,7 +396,7 @@ function side() {
     }
     s.innerHTML = `<h2>${KNAME[n.kind]} ${n.num}${n.title ? ": " + esc(n.title) : ""}</h2>
       <p><span class="pill">${esc(n.id)}</span>${n.tag ? `<span class="pill">tag ${n.tag}</span>` : ""}${n.main ? `<span class="pill">main result</span>` : ""}</p>
-      <p class="note">${n.flag ? "Flag: " + FLAG[n.flag] + ". " : ""}In <button class="lk" data-entry="${n.entry}">§${n.entry} ${esc(entry[n.entry].title)}</button>.</p>
+      <p class="note">${n.flag ? "Flag: " + FLAG[n.flag] + ". " : ""}On <button class="lk" data-entry="${n.entry}">Page ${entry[n.entry].page}, ${esc(entry[n.entry].title)}</button>.</p>
       <p><a href="${n.href}">Read it</a>${n.tag ? ` · ${tagLink.outerHTML}` : ""} · <a href="../../atlas/#s=${encodeURIComponent(n.id)}" target="_top">in the atlas</a> · <a href="${n.src}" target="_blank" rel="noopener">source</a></p>
       <p class="note">${$("dir").value !== "up" ? `It rests on ${nd} statement${nd === 1 ? "" : "s"} of the area` : ""}${$("dir").value === "both" ? "; " : ""}${$("dir").value !== "down" ? `${nu} statement${nu === 1 ? " rests" : "s rest"} on it` : ""}${+$("depth").value ? ` (within ${$("depth").value} step${$("depth").value === "1" ? "" : "s"})` : ""}.</p>
       <p class="note">This graph follows what the statement rests on within the area, and groups by area what comes from other areas. Its <a href="../../proof-tree/#tree=${encodeURIComponent(n.id)}" target="_top">proof tree</a> is all that it rests on, in every area and to every depth, with the results of other works that it and what it rests on cite.</p>
@@ -436,7 +436,7 @@ $("zin").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(1.25, r
 $("zout").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(0.8, r.width / 2, r.height / 2); };
 
 // ---------- search and controls ----------
-// The search of ModernMath (/search/search.js): a statement or an entry of this area opens
+// The search of ModernMath (/search/search.js): a statement or a page of this area opens
 // here; anything else opens in its own view, the dependency graph of its area first.
 if (window.MMSearch) MMSearch.attach($("q"), { here: "graph", target: EMBED ? "_top" : "", onPick: (r) => {
   const e = r.type === "e" && DATA.entries.find(x => x.stem === r.id);
@@ -448,7 +448,7 @@ if (window.MMSearch) MMSearch.attach($("q"), { here: "graph", target: EMBED ? "_
 else $("q").addEventListener("input", () => {
   const q = $("q").value.trim().toLowerCase();
   if (!q) { side(); return; }
-  const hits = DATA.nodes.filter(n => n.num === q || n.id.toLowerCase().includes(q) || (n.title || "").toLowerCase().includes(q) || (n.tag || "").toLowerCase() === q).slice(0, 12);
+  const hits = DATA.nodes.filter(n => n.num.toLowerCase() === q || n.id.toLowerCase().includes(q) || (n.title || "").toLowerCase().includes(q) || (n.tag || "").toLowerCase() === q).slice(0, 12);
   $("side").innerHTML = `<h2>Search</h2><div id="matches">${hits.map(n => link(n.id)).join("") || "<p class=note>No statement found.</p>"}</div>`;
   for (const b of $("side").querySelectorAll("[data-go]")) b.onclick = () => { $("q").value = ""; state = { view: "focus", entry: node[b.dataset.go].entry, focus: b.dataset.go }; draw(); };
 });

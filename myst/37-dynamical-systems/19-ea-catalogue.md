@@ -3,7 +3,7 @@
 
 Extremely amenable groups arise from concentration of measure, from structural
 Ramsey theory, and as stabilisers inside groups whose universal minimal flow
-is metrizable. This section collects the main examples. Isometry groups of Banach
+is metrizable. This page collects the main examples. Isometry groups of Banach
 spaces carry the strong operator topology.
 
 :::{prf:theorem} Isometries of the Urysohn space

@@ -11,7 +11,7 @@ Polish space this decomposition is unique, the Cantor–Bendixson theorem
 ({prf:ref}`thm-cantor-bendixson` and {prf:ref}`rem-cantor-bendixson-history`).
 Together they show that an uncountable closed subset of a Polish space contains a
 copy of $2^{\mathbb{N}}$ and so has the cardinality of the continuum
-({prf:ref}`cor-uncountable-polish`). This entry sets out accumulation and
+({prf:ref}`cor-uncountable-polish`). This page sets out accumulation and
 isolated points ({prf:ref}`def-accumulation-point`), preperfect and perfect
 sets and perfect spaces ({prf:ref}`def-preperfect`
 and {prf:ref}`def-perfect-set`, {prf:ref}`prop-preperfect-basic`
@@ -28,7 +28,7 @@ the Cantor space is to its own countable power
 space is a continuous image of the Cantor space, by the
 Hausdorff–Alexandroff theorem ({prf:ref}`thm-hausdorff-alexandroff`).
 
-In this entry no separation axiom is assumed unless it is stated. A set is
+On this page no separation axiom is assumed unless it is stated. A set is
 *countable* if it is finite or countably infinite. For a subset $A$ of a
 topological space, $\overline{A}$ is its closure, and a *neighbourhood* of a
 point $x$ is a set that contains an open set containing $x$. For a set $\beta$,
@@ -606,7 +606,7 @@ space.
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/Topology/Perfect.lean`,
 `Mathlib/Topology/MetricSpace/Perfect.lean` and
 `Mathlib/Topology/MetricSpace/CantorScheme.lean` (by Felix Weilacher) and

@@ -14,7 +14,7 @@ need not be Hausdorff, and the scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\ma
 write $L(E,G)$ for the space of continuous linear maps between topological vector spaces $E$
 and $G$ over $\mathbb{F}$.
 
-This entry contains barrels and barrelled spaces ({prf:ref}`def-barrelled-space` and
+This page contains barrels and barrelled spaces ({prf:ref}`def-barrelled-space` and
 {prf:ref}`prop-barrels`); the theorem that Baire spaces are barrelled
 ({prf:ref}`thm-baire-barrelled`); the Banach–Steinhaus theorem for barrelled spaces
 ({prf:ref}`thm-barrelled-banach-steinhaus`) and the continuity of pointwise limits
@@ -250,7 +250,7 @@ the members of a family of sets are presented in this generality in the treatise
 
 Montel studied normal families of holomorphic functions, in which every sequence has a
 subsequence that converges or diverges uniformly, in a paper of 1912 {cite:p}`Montel1912`. The
-theorem of Montel, in the language of this section, says that the Fréchet space of the
+theorem of Montel, in the language of this page, says that the Fréchet space of the
 holomorphic functions on an open subset of the plane has the Heine–Borel property, and Montel
 spaces are named after it (Chapter IV, Supplement, (2) of {cite}`RobertsonRobertson1973`;
 Theorem 14.6 of {cite}`Treves1967`). {prf:ref}`prop-heine-borel-normed` is Riesz's theorem of
@@ -268,7 +268,7 @@ uniform on totally bounded sets (Chapter III, §4, no. 2 of {cite}`Bourbaki1987T
 
 % formalisation-note
 
-The formalisation links in this entry point to Mathlib, including the files
+The formalisation links on this page point to Mathlib, including the files
 `Barrelled.lean` and `StrongTopology.lean` (by Anatole Dedecker) and
 `Montel.lean` (by Moritz Doll) of the directory `Mathlib/Analysis/LocallyConvex`,
 and `UniformConvergenceCLM.lean` and `ContinuousLinearMap.lean` (by Anatole

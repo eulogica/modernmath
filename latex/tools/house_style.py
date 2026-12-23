@@ -273,7 +273,7 @@ def main(argv):
     stems = [s for s in layout.stems() if s != layout.FRONT]
     unknown = [a for a in argv if a not in stems]
     if unknown:
-        sys.exit("no such entry: " + ", ".join(unknown))
+        sys.exit("no such page: " + ", ".join(unknown))
     bad, pending = collections.Counter(), collections.Counter()
     for stem in argv or stems:
         for rule, rel, line, words in check(stem, names):
@@ -281,10 +281,10 @@ def main(argv):
             if stem not in PENDING:
                 print(f"{rel}:{line}: {rule}: {words}")
     if pending:
-        print(f"{sum(pending.values())} findings in {len(PENDING)} pending entries, not counted")
+        print(f"{sum(pending.values())} findings in {len(PENDING)} pending pages, not counted")
     if bad:
         sys.exit("AGENTS.md, \"People, works and links\": " + ", ".join(f"{n} {r}" for r, n in bad.most_common()))
-    print(f"People, works and links: {len(argv or stems)} entries in line")
+    print(f"People, works and links: {len(argv or stems)} pages in line")
 
 
 if __name__ == "__main__":

@@ -7,7 +7,7 @@ it is comeagre. In a Baire space no nonempty open set is meagre, so a property
 that holds on a comeagre set holds at some point: this is the source of the
 existence proofs by category. Completely metrizable spaces
 ({prf:ref}`thm-baire-category`) and locally compact Hausdorff spaces
-({prf:ref}`thm-baire-locally-compact`) are Baire spaces. This entry sets out
+({prf:ref}`thm-baire-locally-compact`) are Baire spaces. This page sets out
 the $G_\delta$ sets ({prf:ref}`def-gdelta`), the nowhere dense, meagre and
 comeagre sets ({prf:ref}`def-nowhere-dense` and
 {prf:ref}`prop-nowhere-dense`, {prf:ref}`prop-meagre` and {prf:ref}`prop-comeagre`)
@@ -22,7 +22,7 @@ property are defined with the Vaught transforms
 ({prf:ref}`def-baire-property`), where the sets with the Baire property are
 shown to form a $\sigma$-algebra ({prf:ref}`prop-baire-property`).
 
-In this entry no separation axiom is assumed unless it is stated. A family is
+On this page no separation axiom is assumed unless it is stated. A family is
 *countable* if its index set is finite or countably infinite. For a subset
 $A$ of a topological space $X$, $\overline{A}$ is its closure and
 $\operatorname{int}(A)$ its interior, and $A$ is *dense* if
@@ -491,7 +491,7 @@ The text follows Kechris's book on descriptive set theory (Sections 3 and 8 of
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/Topology/GDelta/Basic.lean` (by Sébastien Gouëzel and Yury
 Kudryashov), `Mathlib/Topology/GDelta/MetrizableSpace.lean` (Gouëzel,
 Kudryashov and Aaron Liu), `Mathlib/Topology/Separation/GDelta.lean`

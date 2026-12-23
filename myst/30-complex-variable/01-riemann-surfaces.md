@@ -3,7 +3,7 @@
 
 A Riemann surface is a connected complex manifold of dimension one, and
 Riemann surfaces are classified up to conformal equivalence, the biholomorphic
-bijections. Compact Riemann surfaces have concrete moduli. This entry
+bijections. Compact Riemann surfaces have concrete moduli. This page
 measures the complexity of the classification of all Riemann surfaces: countable
 subsets of $\mathbb{C}$ serve as complete invariants, conformal equivalence is
 Borel, and it is Borel bireducible with the universal countable Borel
@@ -75,7 +75,7 @@ is consistent with the axioms of set theory that countable sets of complex numbe
 the domains by a definition in the language of set theory, do not classify them either (Section
 5.A of {cite}`HjorthKechris2000`).
 
-Hjorth and Kechris answered the question in 2000, in the paper from which this entry is taken
+Hjorth and Kechris answered the question in 2000, in the paper from which this page is taken
 {cite:p}`HjorthKechris2000`. Their answer is that countable sets are enough, for all Riemann
 surfaces. The proof goes through the universal covering surface and a theorem of Kechris on
 Borel actions of locally compact groups, and gives no invariants with a geometric meaning. They

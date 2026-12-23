@@ -6,12 +6,12 @@ description: "Operator theory: invertible operators, left and right inverses, th
 # Operator theory
 
 This area of [ModernMath](#sec-modernmath) is the area 47-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat bounded linear operators between
+Mathematics Subject Classification. Its pages treat bounded linear operators between
 Banach spaces: invertibility and one-sided inverses, Fredholm operators and their index,
 and compact operators with the Fredholm alternative. Permanent tags assigned in this area
 begin with K.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/47-XX/) shows the area
 with its sub-areas and subjects. *47Axx General theory of linear operators* treats
@@ -30,7 +30,7 @@ The area rests on the basic theory of Banach spaces in the area
 [spectrum of an element of a Banach algebra](#sec-banach-algebras) is, for the algebra of
 operators on a complex Banach space, the spectrum of an operator treated here, and the
 [compact operators on a Hilbert space as a C\*-algebra](#sec-compact-operators) are treated
-in their own entry.
+on their own page.
 
 **Conventions.** The scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$,
 and every statement of the area is asserted for both fields; the proofs
@@ -64,10 +64,10 @@ The index comes from the singular integral equations that Fritz Noether treated 
 {cite:p}`NoetherF1920`. The general theory of Fredholm operators was formed around 1950, and
 Atkinson's paper of 1951 is one of its sources {cite:p}`Atkinson1951`. The historical note in
 Bourbaki's volume on spectral theory describes this development (Historical note, pp.
-V.517–V.525 of {cite}`Bourbaki2023Spectral`), and the histories of the three entries give the
+V.517–V.525 of {cite}`Bourbaki2023Spectral`), and the histories of the three pages give the
 details.
 
-The entries follow the books of Brezis {cite:p}`Brezis2011` and Davidson {cite:p}`Davidson2025`.
+The pages follow the books of Brezis {cite:p}`Brezis2011` and Davidson {cite:p}`Davidson2025`.
 Brezis works with real scalars. Davidson allows both fields, and takes complex scalars for the
 spectrum.
 
