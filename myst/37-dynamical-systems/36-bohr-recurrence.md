@@ -1,0 +1,153 @@
+(sec-bohr-recurrence)=
+# Bohr recurrence and topological recurrence
+
+A set of positive integers is topologically recurrent if in every minimal system each nonempty open set meets its translate by some element of the set, and it is Bohr recurrent if this holds for the rotations of compact abelian groups. For example,
+the set of the positive multiples of a fixed positive integer is topologically recurrent, and the set of the odd numbers is not even Bohr recurrent, because the rotation of a group with two elements separates the odd numbers from $0$. Every topologically recurrent set is Bohr recurrent, and whether the converse holds
+is a question that has equivalent forms for graphs, for difference sets of integers, and, in one direction, for topological groups with a dense cyclic subgroup.
+
+This page contains the following statements.
+
+- {prf:ref}`def-syndetic-set`: syndetic sets of integers.
+- {prf:ref}`def-recurrent-set`: topologically recurrent and Bohr recurrent sets.
+- {prf:ref}`thm-topological-recurrence`: topological recurrence, chromatic numbers, and difference sets.
+- {prf:ref}`prop-bohr-recurrence`: Bohr recurrence and simultaneous approximation.
+- {prf:ref}`thm-bohr-topological-recurrence`: equivalent forms of the question whether Bohr recurrent sets are topologically recurrent.
+- {prf:ref}`thm-monothetic-criteria`: minimal almost periodicity and extreme amenability of monothetic groups in terms of sets of integers.
+- {prf:ref}`cor-glasner-katznelson`: a minimally almost periodic monothetic group that is not extremely amenable gives a Bohr recurrent set that is not topologically recurrent.
+
+As in the whole area, topological groups and compact spaces are Hausdorff, and flows are nonempty. A $\mathbb{Z}$-flow is a nonempty compact space $X$ with a homeomorphism $T\colon X\to X$. For $t\in\mathbb{R}$ let $\|t\|$ be the distance from $t$ to the nearest integer. For sets $A$ and $B$ of integers, $A+B$ and $A-B$ are the sets of the sums and of the differences of
+an element of $A$ and an element of $B$. Bohr neighbourhoods of $0$ in $\mathbb{Z}$ are described in {prf:ref}`ex-bohr-integers`.
+
+## Recurrent sets of integers
+
+:::{prf:definition} Syndetic set
+:label: def-syndetic-set
+
+A set $S\subseteq\mathbb{Z}$ is *syndetic*, or *relatively dense*, if there is a finite set $F\subseteq\mathbb{Z}$ with $S+F=\mathbb{Z}$.
+:::
+
+This means that $S$ is unbounded in both directions and that the distances between consecutive elements of $S$ are bounded.
+
+:::{prf:definition} Recurrent sets
+:label: def-recurrent-set
+
+Let $\Lambda$ be a set of positive integers. It is *topologically recurrent* if for every minimal $\mathbb{Z}$-flow $(X,T)$ and every nonempty open set $U\subseteq X$ there is $\lambda\in\Lambda$ with $U\cap T^{-\lambda}U\neq\emptyset$. It is *Bohr recurrent* if for every compact abelian group $K$, written additively, for every $b\in K$, and for every neighbourhood $V$
+of $0$ in $K$ there is $\lambda\in\Lambda$ with $\lambda b\in V$.
+:::
+
+For a set $\Lambda$ of positive integers let $\mathbb{Z}_\Lambda$ be the graph whose vertices are the integers and in which $m$ and $n$ are adjacent if $|m-n|\in\Lambda$.
+
+:::{prf:theorem} Topological recurrence
+:label: thm-topological-recurrence
+
+Let $\Lambda$ be a set of positive integers. The following are equivalent:
+
+- (a) $\Lambda$ is topologically recurrent;
+- (b) the graph with vertex set $\mathbb{Z}$ in which $m$ and $n$ are adjacent if $|m-n|\in\Lambda$ has infinite chromatic number;
+- (c) $(S-S)\cap\Lambda\neq\emptyset$ for every syndetic set $S\subseteq\mathbb{Z}$.
+:::
+
+:::{prf:proof}
+We show that if one of the conditions fails, the preceding one in cyclic order fails as well.
+
+*If (b) fails, (a) fails.* Let $c\colon\mathbb{Z}\to\{1,\dots,k\}$ be a colouring of $\mathbb{Z}_\Lambda$. Let $T$ be the homeomorphism of the compact space $\{1,\dots,k\}^{\mathbb{Z}}$ with $(T\omega)(n)=\omega(n+1)$. The set of the $\omega$ with $\omega(n)\neq\omega(n+\lambda)$ for all $n\in\mathbb{Z}$ and $\lambda\in\Lambda$ is closed, it is mapped onto itself by $T$,
+and it contains $c$. So it contains a minimal $\mathbb{Z}$-flow $X$ ({prf:ref}`prop-minimal-subflow`). Choose $i$ such that the open set $U=\{\omega\in X:\omega(0)=i\}$ is not empty. If $\omega\in U\cap T^{-\lambda}U$ with $\lambda\in\Lambda$, then $\omega(0)=i=\omega(\lambda)$, which is impossible.
+
+*If (a) fails, (c) fails.* Let $(X,T)$ be a minimal $\mathbb{Z}$-flow and $U\subseteq X$ a nonempty open set with $U\cap T^{-\lambda}U=\emptyset$ for every $\lambda\in\Lambda$. Let $x\in X$ and $S=\{n\in\mathbb{Z}:T^nx\in U\}$. By minimality the sets $T^{-j}U$ with $j\in\mathbb{Z}$ cover $X$, so $X=\bigcup_{j\in F}T^{-j}U$ with a finite set $F$. For $n\in\mathbb{Z}$ there is $j\in F$
+with $T^{n+j}x\in U$, that is, $n+j\in S$. So $S$ is syndetic. If $m$ and $m+\lambda$ are in $S$ with $\lambda\in\Lambda$, then $T^mx\in U\cap T^{-\lambda}U$, which is impossible. So $(S-S)\cap\Lambda=\emptyset$.
+
+*If (c) fails, (b) fails.* Let $S+F=\mathbb{Z}$ with a finite set $F$, and $(S-S)\cap\Lambda=\emptyset$. For $n\in\mathbb{Z}$ choose $c(n)\in F$ with $n-c(n)\in S$. If $c(n)=c(n+\lambda)=j$ with $\lambda\in\Lambda$, then $\lambda=(n+\lambda-j)-(n-j)\in S-S$, which is impossible. So $c$ is a colouring with finitely many colours.
+:::
+
+:::{prf:proposition} Bohr recurrence
+:label: prop-bohr-recurrence
+
+Let $\Lambda$ be a set of positive integers.
+
+1. The following are equivalent: (a) $\Lambda$ is Bohr recurrent; (b) $\Lambda$ meets every Bohr neighbourhood of $0$ in $\mathbb{Z}$; (c) for all $k\geq1$, $\alpha_1,\dots,\alpha_k\in\mathbb{R}$, and $\varepsilon>0$ there is $\lambda\in\Lambda$ with $\|\lambda\alpha_i\|<\varepsilon$ for $i=1,\dots,k$.
+2. If $\Lambda$ is topologically recurrent, it is Bohr recurrent.
+:::
+
+:::{prf:proof}
+(i) The conditions (b) and (c) are equivalent by {prf:ref}`ex-bohr-integers`. If (a) holds, apply the definition to the point $(\alpha_1,\dots,\alpha_k)$ of the group $(\mathbb{R}/\mathbb{Z})^k$ to get (c). Suppose that (b) holds, and let $K$, $b$, and $V$ be as in the definition. The homomorphism $\mathbb{Z}\to K$, $n\mapsto nb$, is the composition of the map
+$\mathbb{Z}\to b\mathbb{Z}$ to the Bohr compactification with a continuous homomorphism. So $\{n\in\mathbb{Z}:nb\in V\}$ is a Bohr neighbourhood of $0$, and it meets $\Lambda$.
+
+(ii) Let $K$, $b$, and $V$ be as in the definition of Bohr recurrence, and let $H$ be the closure of $\{nb:n\in\mathbb{Z}\}$. The group $H$ with $Tx=x+b$ is a minimal $\mathbb{Z}$-flow, since the closure of the orbit of $x$ is $x+H=H$. Let $U$ be an open neighbourhood of $0$ in $H$ with $U-U\subseteq V$. There are $\lambda\in\Lambda$ and $x\in U$ with $x+\lambda b\in U$, and then $\lambda b\in U-U\subseteq V$.
+:::
+
+:::{prf:theorem} Equivalent forms of a question of recurrence
+:label: thm-bohr-topological-recurrence
+
+The following are equivalent:
+
+- (a) every Bohr recurrent set of positive integers is topologically recurrent;
+- (b) for every syndetic set $S\subseteq\mathbb{Z}$ the set $S-S$ is a Bohr neighbourhood of $0$ in $\mathbb{Z}$;
+- (c) if $\Lambda$ is a set of positive integers and the graph with vertex set $\mathbb{Z}$ in which $m$ and $n$ are adjacent if $|m-n|\in\Lambda$ has a finite chromatic number, then there are $k\geq1$, $\alpha_1,\dots,\alpha_k\in\mathbb{R}$, and $\varepsilon>0$ such that every $\lambda\in\Lambda$ satisfies
+  $\|\lambda\alpha_i\|\geq\varepsilon$ for some $i$.
+:::
+
+:::{prf:proof}
+The conditions (a) and (c) are equivalent by {prf:ref}`thm-topological-recurrence` and {prf:ref}`prop-bohr-recurrence`(i).
+
+Suppose that (b) holds. Let $\Lambda$ be Bohr recurrent and $S$ syndetic. Then $\Lambda$ meets the Bohr neighbourhood $S-S$ of $0$, by {prf:ref}`prop-bohr-recurrence`(i). So $\Lambda$ is topologically recurrent by {prf:ref}`thm-topological-recurrence`.
+
+Suppose that (b) fails for the syndetic set $S$, and let $\Lambda$ be the set of the positive integers that are not in $S-S$. Let $B$ be the set of the $n\in\mathbb{Z}$ with $\|n\alpha_i\|<\varepsilon$ for $i=1,\dots,k$, where $\alpha_1,\dots,\alpha_k\in\mathbb{R}$ and $\varepsilon>0$. Since $S-S$ is not a Bohr neighbourhood of $0$, there is $n\in B$ that is not in $S-S$. Then
+$n\neq0$, and $|n|$ is in $B$ and not in $S-S$, since $B=-B$ and $S-S=-(S-S)$. So $|n|\in B\cap\Lambda$. Hence $\Lambda$ is Bohr recurrent. But $(S-S)\cap\Lambda=\emptyset$, so $\Lambda$ is not topologically recurrent by {prf:ref}`thm-topological-recurrence`. So (a) fails.
+:::
+
+## Monothetic groups
+
+A topological group is *monothetic* if it has a dense cyclic subgroup. Since it is Hausdorff, it is then abelian.
+
+:::{prf:theorem} Sets of integers and monothetic groups
+:label: thm-monothetic-criteria
+
+Let $G$ be a topological group and $g\in G$ an element that generates a dense subgroup of $G$.
+
+1. The group $G$ is minimally almost periodic if and only if for every Bohr neighbourhood $B$ of $0$ in $\mathbb{Z}$ the set $\{g^n:n\in B\}$ is dense in $G$.
+2. The group $G$ is extremely amenable if and only if for every syndetic set $S\subseteq\mathbb{Z}$ the set $\{g^n:n\in S-S\}$ is dense in $G$.
+:::
+
+:::{prf:proof}
+(i) Suppose that the sets $\{g^n:n\in B\}$ are dense, and let $\chi\colon G\to\mathbb{T}$ be a continuous homomorphism, where $\mathbb{T}=\mathbb{R}/\mathbb{Z}$. For $\varepsilon>0$ the set $B=\{n:\|n\chi(g)\|<\varepsilon\}$ is a Bohr neighbourhood of $0$. So $\chi$ maps a dense set, and hence $G$, into the closed set $\{t:\|t\|\leq\varepsilon\}$. Since $\varepsilon$ is arbitrary, $\chi$ is trivial,
+and $G$ is minimally almost periodic by {prf:ref}`prop-minimally-almost-periodic-criteria`(iii).
+
+Conversely, let $G$ be minimally almost periodic. By {prf:ref}`ex-bohr-integers` it suffices to consider $B=\{n:\|n\alpha_i\|<\varepsilon\text{ for }i=1,\dots,k\}$. Let $K=\mathbb{T}^k$ and $\alpha=(\alpha_1,\dots,\alpha_k)\in K$. Let $\Gamma$ be the closure of the subgroup $\{(g^n,n\alpha):n\in\mathbb{Z}\}$ of $G\times K$. Since $K$ is compact, the projection $G\times K\to G$ maps closed sets to closed
+sets, by {prf:ref}`thm-tube-lemma`. So the image of $\Gamma$ is closed. It contains the powers of $g$, so it is $G$. Let $N=\{t\in K:(e,t)\in\Gamma\}$, a closed subgroup of $K$, since $\Gamma$ is a closed subgroup of $G\times K$ ({prf:ref}`prop-closures-in-groups`). For $h\in G$ the elements $t\in K$ with $(h,t)\in\Gamma$ form a coset $\varphi(h)$ of $N$. The map $\varphi\colon G\to K/N$ is a homomorphism. It is continuous, because for a closed set $C\subseteq K/N$ with inverse image $C'$ in $K$
+the set $\varphi^{-1}(C)$ is the projection of $\Gamma\cap(G\times C')$. Since $K/N$ is a compact group ({prf:ref}`prop-quotient-groups`), $\varphi$ is trivial by {prf:ref}`prop-minimally-almost-periodic-criteria`(ii). So $(h,0)\in\Gamma$ for every $h\in G$. Hence for every neighbourhood $W$ of $h$ there is $n\in\mathbb{Z}$ with $g^n\in W$ and $\|n\alpha_i\|<\varepsilon$ for all $i$.
+
+(ii) Suppose that $G$ is not extremely amenable. Then there is a $G$-flow without fixed points, and it contains a minimal flow $X$. We have $gx\neq x$ for every $x\in X$, because the stabiliser of $x$ is a closed subgroup and is not $G$. Let $x\in X$, and let $V$ be an open neighbourhood of $x$ whose closure $\overline V$ satisfies $g\overline V\cap\overline V=\emptyset$. Let $S=\{n\in\mathbb{Z}:g^nx\in V\}$. A closed subset of $X$ that is
+invariant under $g$ and $g^{-1}$ is invariant under $G$. So the sets $g^{-j}V$ with $j\in\mathbb{Z}$ cover $X$, finitely many of them cover $X$, and $S$ is syndetic. For $n\in S-S$ we have $g^n\overline V\cap\overline V\neq\emptyset$. The set of the $h\in G$ with $h\overline V\cap\overline V=\emptyset$ is open by {prf:ref}`thm-tube-lemma`, and it contains $g$. So $g$ is not in the closure of $\{g^n:n\in S-S\}$.
+
+Conversely, let $G$ be extremely amenable and $S+F=\mathbb{Z}$ with a finite set $F$. Let $h\in G$, and let $V$ be a symmetric neighbourhood of $e$. We show that $h$ is in the closure of $\{g^n:n\in S-S\}$, and for this it suffices to find $m,n\in S$ with $h\in VVg^{m-n}$. By {prf:ref}`lem-continuous-pseudonorm` there are a continuous pseudonorm $v$ on $G$ and $\delta>0$ such that $u\in V$ if $v(u)<\delta$. The function
+
+$$
+f(x)=\max\bigl(0,\,1-\delta^{-1}\inf_{n\in S}v(xg^{-n})\bigr)
+$$
+
+on $G$ satisfies $|f(ux)-f(x)|\leq\delta^{-1}v(u)$ for $u,x\in G$. So it is right uniformly continuous. It has the value $1$ at $g^n$ for $n\in S$, and if $f(x)>0$ then $x\in Vg^n$ for some $n\in S$. For every $j\in\mathbb{Z}$ there is $k\in F$ with $j-k\in S$. So the function $\sum_{k\in F}f(g^{-k}x)$ of $x$ is at least $1$ at the powers of $g$, and hence at all points of $G$. Since $G$ is
+extremely amenable, there is a fixed point $\varphi$ in the greatest ambit $S(G)$ ({prf:ref}`def-samuel`). With $f^{h'}(x)=f(h'x)$ we have $\varphi(f^{h'})=(h'\varphi)(f)=\varphi(f)$ for all $h'\in G$. So $|F|\varphi(f)=\sum_{k\in F}\varphi(f^{g^{-k}})\geq1$, and $\varphi(f)>0$. The set of the $\psi\in S(G)$ with $\psi(f)>0$ and $\psi(f^h)>0$ is open and contains $\varphi$. Since
+$G$ is dense in $S(G)$, there is $x\in G$ with $f(x)>0$ and $f(hx)>0$. So $x\in Vg^n$ and $hx\in Vg^m$ with $m,n\in S$, and $h=(hx)x^{-1}\in Vg^{m-n}V^{-1}=VVg^{m-n}$, since $G$ is abelian and $V$ is symmetric.
+:::
+
+:::{prf:corollary} Monothetic groups and Bohr recurrence
+:label: cor-glasner-katznelson
+
+Suppose that there is a topological group with a dense cyclic subgroup that is minimally almost periodic and not extremely amenable. Then there is a syndetic set $S\subseteq\mathbb{Z}$ such that $S-S$ is not a Bohr neighbourhood of $0$ in $\mathbb{Z}$, and there is a Bohr recurrent set of positive integers that is not topologically recurrent.
+:::
+
+:::{prf:proof}
+Let $g$ generate a dense subgroup of the group. By {prf:ref}`thm-monothetic-criteria`(ii) there is a syndetic set $S$ such that $\{g^n:n\in S-S\}$ is not dense. By part (i) of the theorem $S-S$ is not a Bohr neighbourhood of $0$. The second assertion follows from {prf:ref}`thm-bohr-topological-recurrence`.
+:::
+
+% history
+
+Glasner constructed in 1998 an infinite monothetic Polish group that is extremely amenable, and asked whether there is a monothetic group that is minimally almost periodic and not extremely amenable {cite:p}`Glasner1998`. Pestov repeated the question in 2007 as the first in a list of open problems on the dynamics of large groups, and showed that a positive answer gives a syndetic set $S$ of integers for which $S-S$ is
+not a Bohr neighbourhood of $0$, and traced the question whether such sets exist to works of Bogoliuboff, Følner, Cotlar and Ricabarra, Veech, and Ellis and Keynes (pp. 439–440 of {cite}`Pestov2007`). {prf:ref}`thm-monothetic-criteria` contains this argument, which is partly a sketch in Pestov's text, together with the converse implications. Pestov also attributes an example of an extremely amenable monothetic group to unpublished work of Furstenberg and Weiss.
+
+There are minimally almost periodic group topologies on $\mathbb{Z}$ for which $\mathbb{Z}$ is a $k_\omega$-group. So Glasner's question has a positive answer if every abelian $k_\omega$-group acts freely on some compact space, which was the fifth of Pestov's problems (p. 440 of {cite}`Pestov2007`). But some nontrivial abelian $k_\omega$-groups are extremely amenable, by
+{prf:ref}`thm-abelian-k-omega-ea`, which is from a manuscript of Codenotti, Geiß, and Lupini of December 2026 {cite:p}`CodenottiGeissLupini2026`. So this condition is not satisfied.
+
+Katznelson studied the chromatic numbers of the graphs $\mathbb{Z}_\Lambda$ in a paper of 2001, in answer to a question of Erdős of 1987. The paper proves that they are infinite exactly for topologically recurrent sets, and asks whether Bohr recurrent sets are topologically recurrent {cite:p}`Katznelson2001`. This is condition (a) of {prf:ref}`thm-bohr-topological-recurrence`, and condition (b) is the question of the works that Pestov names.
+
+In December 2026 Alweiss posted a preprint that announces a negative answer to this question, with a construction of a Bohr recurrent set whose graph has a finite chromatic number {cite:p}`Alweiss2026`. According to the provenance statement of the preprint, its text was generated by artificial intelligence and has been checked only by such systems. It has not been refereed, and no result on this page depends on it.
