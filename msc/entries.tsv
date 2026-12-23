@@ -362,6 +362,7 @@ stem	primary	secondary	note
 54-general-topology/92-priestley-spaces	54F05	06D50 06E15 54D30	compact spaces with a partial order separated by clopen upper sets (54F05, 54D30); representation and duality of bounded distributive lattices (06D50, 06E15)
 54-general-topology/97-alexandrov-discrete-spaces	54F05	54D10 06A06	topologies determined by a preorder (54F05, 06A06); separation properties and specialisation (54D10)
 54-general-topology/42-zero-dimensional-spaces	54F45	54D30 54D15	zero-dimensional spaces (54F45); compact zero-dimensional spaces (54D30); completely regular spaces (54D15)
+54-general-topology/100-small-inductive-dimension	54F45	54F50 54D05	the small inductive dimension (54F45); spaces of dimension at most one, such as the line and the circle (54F50); connected spaces have positive dimension (54D05)
 54-general-topology/43-extremally-disconnected-spaces	54G05	54D30 54D35	extremally disconnected spaces (54G05); projective compact Hausdorff spaces (54D30); compactifications of discrete spaces (54D35)
 54-general-topology/44-connected-spaces	54D05	54D10 54D35	connected spaces (54D05); connected spaces with separation axioms (54D10); connected compactifications (54D35)
 54-general-topology/45-connected-components	54D05	54B15 54D30	connected components and quasi-components (54D05); the space of components (54B15); components of compact Hausdorff spaces (54D30)
@@ -372,6 +373,7 @@ stem	primary	secondary	note
 54-general-topology/94-irreducible-spaces	54D10	54D05 14A15	spaces in which nonempty open sets meet, far from Hausdorff spaces (54D10); irreducible sets are connected (54D05); irreducible components, as for schemes (14A15)
 54-general-topology/95-sober-spaces	54D10	06D22 14A15	sober spaces and their relation to T_0, T_1, and Hausdorff spaces (54D10); the lattice of the open sets (06D22); generic points and Jacobson spaces, as for schemes (14A15)
 54-general-topology/96-noetherian-spaces	54D30	54F45 14A05	spaces all of whose subsets are compact (54D30); Krull dimension and codimension of topological spaces (54F45); Noetherian spaces of algebraic geometry (14A05)
+54-general-topology/98-constructible-sets	54D30	14A15	compactness of the intersections of compact open sets, and sets whose intersections with them are compact (54D30); constructible sets, as for schemes (14A15)
 54-general-topology/50-metric-spaces	54E35	54E15 54D65 54D20	pseudometrics, metrics and their topologies (54E35); the uniformity of a pseudometric (54E15); separable metric spaces (54D65); paracompactness of metric spaces (54D20)
 54-general-topology/51-bounded-sets-proper-spaces	54E45	54E35 54D30	proper metric spaces, whose closed bounded sets are compact (54E45); bounded sets and diameters (54E35); extreme values of continuous functions on compact sets (54D30)
 54-general-topology/52-complete-metric-spaces	54E50	54E35	complete metric spaces (54E50); Cauchy sequences (54E35)
@@ -380,6 +382,7 @@ stem	primary	secondary	note
 54-general-topology/55-isometries	54E40	54C25 51K05	isometries, dilations and similarities (54E40); isometric embeddings into spaces of bounded functions (54C25); congruent families of points (51K05)
 54-general-topology/56-contracting-maps	54H25	47H10 54E40 54E50	Banach's fixed-point theorem for contractions of complete metric spaces
 54-general-topology/93-topological-lattices	54H12	06B30 54F05 54D30	topological lattices and semilattices (54H12, 06B30); closed orders (54F05); compact topological semilattices (54D30)
+54-general-topology/99-spectral-spaces	54H10	54D30 06D50 14A15	the spaces of prime ideals of commutative rings (54H10); their compact constructible topology (54D30); the representation of distributive lattices by topological spaces (06D50); the underlying spaces of affine schemes (14A15)
 54-general-topology/57-ultrametric-spaces	54E35	54F45 26E30	ultrametrics and their balls (54E35); zero-dimensionality (54F45)
 54-general-topology/58-metric-completion	54E50	54E35 54C20	completions of metric spaces (54E50); extension of uniformly continuous maps from dense subsets (54C20)
 54-general-topology/59-thickenings	54E35	54E45	open and closed thickenings of sets in metric spaces (54E35), and of compact sets (54E45)

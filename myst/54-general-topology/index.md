@@ -1,5 +1,5 @@
 ---
-description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact, and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected, and totally disconnected spaces, locally constant maps, irreducible, sober, and Noetherian spaces, linearly ordered spaces, closed orders, monotone maps, the Scott and Lawson topologies, Priestley spaces, Alexandrov-discrete spaces, topological lattices, extremally disconnected spaces, metric spaces, complete and compact metric spaces, uniform spaces and their completions, uniform convergence, equicontinuity and compact sets of continuous maps, the compact-open topology, the Stone–Weierstrass theorem, ideals of continuous functions, semicontinuous functions, set-valued maps and continuous selections, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
+description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact, and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected, and totally disconnected spaces, locally constant maps, irreducible, sober, and Noetherian spaces, constructible sets, linearly ordered spaces, closed orders, monotone maps, the Scott and Lawson topologies, Priestley spaces, Alexandrov-discrete spaces, topological lattices, spectral spaces, extremally disconnected spaces, the small inductive dimension, metric spaces, complete and compact metric spaces, uniform spaces and their completions, uniform convergence, equicontinuity and compact sets of continuous maps, the compact-open topology, the Stone–Weierstrass theorem, ideals of continuous functions, semicontinuous functions, set-valued maps and continuous selections, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
 ---
 
 (sec-about-general-topology)=
@@ -16,8 +16,8 @@ compact spaces, Tychonoff's theorem, proper maps, locally compact, $\sigma$-comp
 paracompact spaces, partitions of unity, compactly generated spaces, the one-point and
 Stone–Čech compactifications, spaces of ultrafilters, connected spaces and
 connected components, totally disconnected and locally connected spaces, path-connected
-spaces, locally constant maps, irreducible, sober, and Noetherian spaces, linearly ordered spaces, closed orders, monotone maps, the Scott and Lawson topologies, Priestley spaces, Alexandrov-discrete spaces, topological lattices, zero-dimensional
-and extremally disconnected spaces, scattered spaces, metric spaces, bounded sets, proper, complete, and
+spaces, locally constant maps, irreducible, sober, and Noetherian spaces, constructible sets, linearly ordered spaces, closed orders, monotone maps, the Scott and Lawson topologies, Priestley spaces, Alexandrov-discrete spaces, topological lattices, spectral spaces, zero-dimensional
+and extremally disconnected spaces, the small inductive dimension, scattered spaces, metric spaces, bounded sets, proper, complete, and
 compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, completions,
 thickenings, covering numbers, Hölder maps, the Hausdorff distance and the Vietoris
 topology, gluing of metric spaces, the Gromov–Hausdorff distance, metrizable spaces, uniform spaces
@@ -91,8 +91,9 @@ compactness: [compact spaces and Alexander's subbase theorem](#sec-compact-space
 [locally constant maps and discrete quotients](#sec-locally-constant-maps); and spaces that are
 usually not Hausdorff spaces:
 [irreducible spaces and irreducible components](#sec-irreducible-spaces),
-[sober spaces and Jacobson spaces](#sec-sober-spaces), and
-[Noetherian spaces and the Krull dimension](#sec-noetherian-spaces).
+[sober spaces and Jacobson spaces](#sec-sober-spaces),
+[Noetherian spaces and the Krull dimension](#sec-noetherian-spaces), and
+[quasi-separated spaces and constructible sets](#sec-constructible-sets).
 *54Exx Topological spaces with richer structures* treats
 [metric and pseudometric spaces](#sec-metric-spaces), with Stone's theorem that they are
 paracompact; [bounded sets and proper spaces](#sec-bounded-sets-proper-spaces);
@@ -130,9 +131,10 @@ intermediate value theorem, [monotone maps and limits](#sec-monotone-maps), the
 [upper and lower topologies of preordered sets](#sec-topologies-preordered-sets), the
 [Scott and Lawson topologies](#sec-scott-lawson-topologies),
 [Priestley spaces and the representation of distributive lattices](#sec-priestley-spaces),
-[Alexandrov-discrete spaces](#sec-alexandrov-discrete-spaces), which correspond to preordered sets, and
+[Alexandrov-discrete spaces](#sec-alexandrov-discrete-spaces), which correspond to preordered sets,
 [zero-dimensional spaces](#sec-zero-dimensional-spaces), with the
-partitions of compact ones into clopen sets. *54Gxx Peculiar topological spaces* treats
+partitions of compact ones into clopen sets, and the
+[small inductive dimension](#sec-small-inductive-dimension). *54Gxx Peculiar topological spaces* treats
 [extremally disconnected spaces](#sec-extremally-disconnected-spaces), which among the
 compact Hausdorff spaces are the projective ones, and
 [scattered spaces with the Cantor–Bendixson derivatives](#sec-cantor-bendixson). *54Hxx Connections of general topology with other structures,
@@ -144,8 +146,9 @@ Polish groups, with the open mapping theorem for Polish groups; the
 [topology of operator images](#sec-operator-image-topology): their absolute Borel classes,
 $Z$-sets, strong universality, and absorbing spaces, with universal operator images of $\ell^1$
 in every additive class; contractions of metric spaces ([](#sec-contracting-maps)), with
-Banach's fixed-point theorem; and [topological lattices](#sec-topological-lattices), with the
-completeness of the compact Hausdorff ones.
+Banach's fixed-point theorem; [topological lattices](#sec-topological-lattices), with the
+completeness of the compact Hausdorff ones; and [spectral spaces](#sec-spectral-spaces), which
+correspond to bounded distributive lattices and to Priestley spaces.
 
 The pages on convergence and compactness use the
 [filters and ultrafilters](#sec-ultraproducts-compactness) of the area Mathematical logic and
@@ -168,7 +171,7 @@ improper, and of two topologies on one set the finer has more open sets.
 Regular, completely regular, and normal spaces need not be $T_1$ spaces, and compact,
 countably compact, sequentially compact, locally compact, and paracompact spaces need not
 be Hausdorff spaces. Uniform spaces need not be Hausdorff spaces, either.
-The Krull dimension of the empty space is $-\infty$.
+The Krull dimension of the empty space is $-\infty$, and its small inductive dimension is $-1$.
 Lindelöf spaces need not be regular spaces. Countable sets are finite or equinumerous
 with $\mathbb{N}$ ({prf:ref}`def-cardinality`), and sequences are indexed by
 $\mathbb{N}$.
@@ -248,12 +251,17 @@ book of 1914 (Chapter VII, p. 214 of {cite}`Hausdorff1914`). Topological spaces 
 were studied by Nachbin, in notes of 1948 and a thesis of 1950 {cite:p}`Nachbin1965`. Baire introduced semicontinuous
 functions in 1899, for real functions of several real variables (§§5–7, pp. 6–7 of
 {cite}`Baire1899`), and Michael proved the theorem on continuous selections of set-valued maps in
-1956 (Theorem 3.2'' of {cite}`Michael1956`). Priestley represented distributive lattices by ordered
+1956 (Theorem 3.2'' of {cite}`Michael1956`). The small inductive dimension was defined by Urysohn
+in 1922 and by Menger in 1923 (notes to Section 1.1 of {cite}`Engelking1978`). Stone represented
+distributive lattices by the compact open sets of certain $T_0$ spaces in 1937 (Theorem 15 of
+{cite}`Stone1937Lattices`). Priestley represented them by ordered
 topological spaces in 1970 {cite:p}`Priestley1970`, and Scott defined his topology in a
 paper of 1972 on continuous lattices {cite:p}`Scott1972`. For algebraic varieties with the Zariski
 topology, Serre considered irreducible spaces and the descending chain condition for closed sets in
 1955 (no. 30 of {cite}`Serre1955`), and Grothendieck treated irreducible and Noetherian spaces and
-generic points in 1960 (Chapitre 0, §2 of {cite}`EGAI`).
+generic points in 1960 (Chapitre 0, §2 of {cite}`EGAI`) and constructible sets in 1961 (Chapitre 0,
+§9 of {cite}`EGAIII1`). In 1969 Hochster showed that the spectral spaces are the spaces of prime
+ideals of commutative rings (Theorem 6 of {cite}`Hochster1969`).
 
 The pages on spaces, maps, and constructions follow mainly Bourbaki (Chapter I of
 {cite}`Bourbaki1989`) and Engelking (Sections 1.1–1.6 and 2.1–2.4 of {cite}`Engelking1989`).
@@ -280,9 +288,11 @@ X of {cite}`Bourbaki1989b`), Kelley (Chapter 7 of {cite}`Kelley1975`), and Engel
 {cite:p}`Conway1985`, those on linearly ordered spaces follow Munkres (Sections 14, 16, 24, and 27
 of {cite}`Munkres2000`), Engelking, and Bourbaki, those on topologies defined by an order and
 on topological lattices follow Gierz, Hofmann, Keimel, Lawson, Mislove, and Scott
-{cite:p}`GierzEtAl2003`, those on irreducible, sober, and
-Noetherian spaces follow Grothendieck {cite:p}`EGAI`, the Stacks Project, and Goubault-Larrecq
-{cite:p}`GoubaultLarrecq2013`, the one on set-valued maps follows Aliprantis
+{cite:p}`GierzEtAl2003`, those on irreducible, sober,
+Noetherian, and spectral spaces and on constructible sets follow Grothendieck {cite:p}`EGAI`,
+{cite:p}`EGAIII1`, Hochster {cite:p}`Hochster1969`, the Stacks Project, and Goubault-Larrecq
+{cite:p}`GoubaultLarrecq2013`, the one on the small inductive dimension follows another book of
+Engelking (Section 1.1 of {cite}`Engelking1978`), the one on set-valued maps follows Aliprantis
 and Border (Chapter 17 of {cite}`AliprantisBorder2006`), and
 [](#sec-non-archimedean-uniformities) follows papers of van Rooij
 {cite:p}`vanRooij1970` and Windisch {cite:p}`Windisch2021`. Each page gives its own history.
