@@ -11,7 +11,7 @@ compact spaces, Tychonoff's theorem, proper maps, locally compact, $\sigma$-comp
 paracompact spaces, partitions of unity, compactly generated spaces, the one-point and
 Stone--Čech compactifications, spaces of ultrafilters, connected spaces and
 connected components, totally disconnected and locally connected spaces, path-connected
-spaces, locally constant maps, linearly ordered spaces, closed orders, monotone maps, the Scott and Lawson topologies, Priestley spaces, topological lattices, zero-dimensional
+spaces, locally constant maps, irreducible, sober, and Noetherian spaces, linearly ordered spaces, closed orders, monotone maps, the Scott and Lawson topologies, Priestley spaces, Alexandrov-discrete spaces, topological lattices, zero-dimensional
 and extremally disconnected spaces, scattered spaces, metric spaces, bounded sets, proper, complete, and
 compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, completions,
 thickenings, covering numbers, Hölder maps, the Hausdorff distance and the Vietoris
@@ -87,7 +87,10 @@ paracompact spaces (Page~\ref{sec:paracompact-spaces}), partitions of unity
 (Page~\ref{sec:totally-disconnected-spaces}), locally connected spaces
 (Page~\ref{sec:locally-connected-spaces}), path-connected spaces
 (Page~\ref{sec:path-connected-spaces}), and locally constant maps and discrete
-quotients (Page~\ref{sec:locally-constant-maps}).
+quotients (Page~\ref{sec:locally-constant-maps}); and spaces that are usually not Hausdorff
+spaces: irreducible spaces and irreducible components (Page~\ref{sec:irreducible-spaces}),
+sober spaces and Jacobson spaces (Page~\ref{sec:sober-spaces}), and Noetherian spaces and the
+Krull dimension (Page~\ref{sec:noetherian-spaces}).
 \emph{54Exx Topological spaces with richer structures} treats metric and pseudometric
 spaces (Page~\ref{sec:metric-spaces}), with Stone's theorem that they are
 paracompact; bounded sets and proper spaces
@@ -127,7 +130,8 @@ spaces} treats linearly ordered spaces and their subspaces (Page~\ref{sec:order-
 (Page~\ref{sec:monotone-maps}), the upper and lower topologies of preordered sets
 (Page~\ref{sec:topologies-preordered-sets}), the Scott and Lawson topologies
 (Page~\ref{sec:scott-lawson-topologies}), Priestley spaces and the representation of distributive lattices
-(Page~\ref{sec:priestley-spaces}), and zero-dimensional spaces (Page~\ref{sec:zero-dimensional-spaces}), with
+(Page~\ref{sec:priestley-spaces}), Alexandrov-discrete spaces, which correspond to preordered sets
+(Page~\ref{sec:alexandrov-discrete-spaces}), and zero-dimensional spaces (Page~\ref{sec:zero-dimensional-spaces}), with
 the partitions of compact ones into clopen sets. \emph{54Gxx Peculiar topological spaces}
 treats extremally disconnected spaces (Page~\ref{sec:extremally-disconnected-spaces}),
 which among the compact Hausdorff spaces are the projective ones, and scattered spaces with
@@ -168,6 +172,7 @@ improper, and of two topologies on one set the finer has more open sets.
 Regular, completely regular, and normal spaces need not be $T_1$ spaces, and compact,
 countably compact, sequentially compact, locally compact, and paracompact spaces need not
 be Hausdorff spaces. Uniform spaces need not be Hausdorff spaces, either.
+The Krull dimension of the empty space is $-\infty$.
 Lindelöf spaces need not be regular spaces. Countable sets are finite or equinumerous
 with $\mathbb{N}$ (Definition~\ref{def:cardinality}), and sequences are indexed by
 $\mathbb{N}$.
@@ -218,6 +223,8 @@ order were studied by Nachbin, in notes of 1948 and a thesis of 1950 \cite{Nachb
 Baire introduced semicontinuous functions in 1899, for real functions of several real variables \cite[\S\S5--7, pp.~6--7]{Baire1899}, and Michael proved the theorem on continuous selections
 of set-valued maps in 1956 \cite[Theorem~3.2'']{Michael1956}.
 Priestley represented distributive lattices by ordered topological spaces in 1970 \cite{Priestley1970}, and Scott defined his topology in a paper of 1972 on continuous lattices \cite{Scott1972}.
+For algebraic varieties with the Zariski topology, Serre considered irreducible spaces and the descending chain condition for closed sets in 1955 \cite[no.~30]{Serre1955}, and Grothendieck treated
+irreducible and Noetherian spaces and generic points in 1960 \cite[Chapitre~0, \S2]{EGAI}.
 
 The pages on spaces, maps, and constructions follow mainly Bourbaki \cite[Chapter~I]{Bourbaki1989} and Engelking \cite[Sections~1.1--1.6 and~2.1--2.4]{Engelking1989}. Those on
 countability, separation, compactness, and compactifications also use Kelley \cite[Chapters~1, 2, 4, and~5]{Kelley1975}, Willard \cite[Sections~13--15, 18--20, and~43]{Willard1970}, and
@@ -231,5 +238,5 @@ and Page~\ref{sec:derived-sets} follows Section~1.3 of Engelking's. Page~\ref{se
 and~\ref{sec:gromov-hausdorff} follow Chapter~I.5 of the book of Bridson and Haefliger \cite{BridsonHaefliger1999}. The meaning of an isomorphism of topological groups is as in Becker and Kechris
 \cite[Section~1.2]{BeckerKechris1996}. The pages on uniform spaces follow Bourbaki \cite[Chapter~II]{Bourbaki1989}, Kelley \cite[Chapter~6]{Kelley1975}, and
 Engelking \cite[Chapter~8]{Engelking1989}, those on uniform convergence and spaces of maps follow Bourbaki \cite[Chapter~X]{Bourbaki1989b},
-Kelley \cite[Chapter~7]{Kelley1975}, and Engelking \cite[Section~3.4]{Engelking1989}, those on algebras of continuous functions also use Conway \cite{Conway1985}, those on linearly ordered spaces follow Munkres \cite[Sections~14, 16, 24, and~27]{Munkres2000}, Engelking, and Bourbaki, those on topologies defined by an order and on topological lattices follow Gierz, Hofmann, Keimel, Lawson, Mislove, and Scott \cite{GierzEtAl2003}, the one on set-valued maps follows Aliprantis and Border \cite[Chapter~17]{AliprantisBorder2006}, and Page~\ref{sec:non-archimedean-uniformities} follows papers of van Rooij \cite{vanRooij1970} and
+Kelley \cite[Chapter~7]{Kelley1975}, and Engelking \cite[Section~3.4]{Engelking1989}, those on algebras of continuous functions also use Conway \cite{Conway1985}, those on linearly ordered spaces follow Munkres \cite[Sections~14, 16, 24, and~27]{Munkres2000}, Engelking, and Bourbaki, those on topologies defined by an order and on topological lattices follow Gierz, Hofmann, Keimel, Lawson, Mislove, and Scott \cite{GierzEtAl2003}, those on irreducible, sober, and Noetherian spaces follow Grothendieck \cite{EGAI}, the Stacks Project, and Goubault-Larrecq \cite{GoubaultLarrecq2013}, the one on set-valued maps follows Aliprantis and Border \cite[Chapter~17]{AliprantisBorder2006}, and Page~\ref{sec:non-archimedean-uniformities} follows papers of van Rooij \cite{vanRooij1970} and
 Windisch \cite{Windisch2021}. Each page gives its own history.
