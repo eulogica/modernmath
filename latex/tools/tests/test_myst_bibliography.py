@@ -1,7 +1,7 @@
 """Tests of the copies of the .bib files that the MyST build reads (myst/tools/site_map.py):
 the name of every journal is marked so that mystmd shows it as written, not in English
 title case, a family name such as "von Neumann" is put in braces so that mystmd cites it
-whole, and nothing else changes.
+whole, the maths of the titles is written in Unicode, and nothing else changes.
 
 Run with ``python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'``.
 """
@@ -82,6 +82,21 @@ class NamesInFullTest(unittest.TestCase):
                     for name in re.split(r"\s+and\s+", people):
                         # A small first letter, or a small word in "John von Neumann".
                         self.assertNotRegex(name, r"^(?!others$)[a-z]|^[^,]* [a-z][^,]*$")
+
+
+class MathsInTitlesTest(unittest.TestCase):
+    def test_every_command_in_the_title_of_a_work_has_its_symbol(self):
+        """A command that untex() does not know shows by its name: "φ(x)cdotφ(y)"."""
+        tools = myst_site_map.site_map
+        known = {*tools.SYMBOLS, *tools.WRAPPERS.split("|"), "mathbb", "mathcal", "lim"}
+        for path in layout.bibliographies():
+            bib = path.read_text(encoding="utf-8")
+            for m in re.finditer(r"^\s*(?:book)?title\s*=\s*\{", bib, re.I | re.M):
+                title, _ = tools.balanced(bib, m.end() - 1)
+                for maths in re.findall(r"\$([^$]+)\$", title):
+                    with self.subTest(title):
+                        self.assertLessEqual(set(re.findall(r"\\([A-Za-z]+)", maths)), known,
+                                             "add the symbol to SYMBOLS in latex/tools/site_map.py")
 
 
 if __name__ == "__main__":
