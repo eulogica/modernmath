@@ -42,8 +42,9 @@ $n$ to the set of the partitions of $n$. In particular, there are only finitely 
 
 \begin{proof}
 \uses{thm:number-of-compositions}
-If we write the parts of a partition of $n$ in some order, then we get a composition of $n$. So the map is surjective. By
-Theorem~\ref{thm:number-of-compositions} there are only finitely many compositions of $n$.
+If we write the parts of a partition of $n$ in some order, then we get a composition of $n$. So the map is surjective. There are only
+finitely many compositions of $n$. For $n\geq1$ this is Theorem~\ref{thm:number-of-compositions}, and for $n=0$ the empty sequence is the
+only composition.
 \end{proof}
 
 So $p(n)\leq2^{n-1}$ for $n\geq1$.
@@ -63,19 +64,19 @@ For the generating functions we need sums and products of infinitely many formal
 
 \begin{definition}[Infinite sums and products of formal power series]\label{def:infinite-product-power-series}
 \origin{\cite[Section~1.1]{Stanley2012}}
-Let $R$ be a commutative ring with $1$, and let $(g_i)_{i\in I}$ be a family of formal power series in $R[[x]]$ with constant term $0$.
-Suppose that for every $n\geq0$ the set $I_n$ of all $i\in I$ for which $g_i$ has a nonzero coefficient in some degree $\leq n$ is finite.
+Let $R$ be a commutative ring with $1$, and let $(g_i)_{i\in I}$ be a family of formal power series in $R[[x]]$. Suppose that for every
+$n\geq0$ the set $I_n$ of all $i\in I$ for which $g_i$ has a nonzero coefficient in some degree $\leq n$ is finite.
 \begin{enumerate}
 \item The \emph{sum} $\sum_{i\in I}g_i$ is the formal power series whose coefficient of $x^n$ is the sum of the coefficients of $x^n$ in
   the series $g_i$ with $i\in I_n$.
-\item The \emph{product} $\prod_{i\in I}(1+g_i)$ is the formal power series whose coefficient of $x^n$ is the coefficient of $x^n$ in the
-  finite product $\prod_{i\in I_n}(1+g_i)$.
+\item Suppose that all series $g_i$ have the constant term $0$. The \emph{product} $\prod_{i\in I}(1+g_i)$ is the formal power series
+  whose coefficient of $x^n$ is the coefficient of $x^n$ in the finite product $\prod_{i\in I_n}(1+g_i)$.
 \end{enumerate}
 \end{definition}
 
-If $J$ is a finite subset of $I$ that contains $I_n$, then the products over $J$ and over $I_n$ have the same coefficients up to the
-degree $n$, because the series $g_i$ with $i\in J\setminus I_n$ contain only powers of $x$ with exponents greater than $n$. So we can
-compute with infinite sums and products as with finite ones: their terms can be put in any order and into groups, and
+If $J$ is a finite subset of $I$ that contains $I_n$, then the sums over $J$ and over $I_n$ have the same coefficients up to the degree
+$n$, and so do the products, because the series $g_i$ with $i\in J\setminus I_n$ contain only powers of $x$ with exponents greater than
+$n$. So we can compute with infinite sums and products as with finite ones: their terms can be put in any order and into groups, and
 $\prod_i(1+g_i)\cdot\prod_i(1+h_i)=\prod_i(1+g_i)(1+h_i)$. A series $1+g$ with constant term $1$ has the inverse $\sum_{j\geq0}(-g)^j$. So
 $\prod_i(1+g_i)^{-1}$ is the inverse of $\prod_i(1+g_i)$.
 
