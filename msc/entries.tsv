@@ -66,6 +66,13 @@ stem	primary	secondary	note
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
 03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	
 03-mathematical-logic/60-hyperreal-numbers	03H05	26E35 12J15	
+05-combinatorics/25-double-counting	05A19		
+05-combinatorics/26-inclusion-exclusion	05A19	05A15 28A25	the numbers of elements of unions (05A15); integrals and measures of unions (28A25)
+05-combinatorics/27-derangements	05A05	05A15	the numbers of derangements (05A15)
+05-combinatorics/28-stirling-numbers	05A18	11B73 05A05	Bell and Stirling numbers (11B73); permutations with a given number of cycles (05A05)
+05-combinatorics/29-bell-numbers	05A18	11B73 05A15	Bell and Stirling numbers (11B73); the exponential generating function (05A15)
+05-combinatorics/30-catalan-numbers	05A15	05A10 05C05	the formula with binomial coefficients (05A10); binary trees (05C05)
+05-combinatorics/31-schroeder-numbers	05A15		
 05-combinatorics/01-koenig-infinity-lemma	05C63	05C15 03E05 06A07	rays in infinite, locally finite graphs (05C63); colourings of countable graphs (05C15); trees of finite sequences (03E05); the version for ordered sets (06A07)
 05-combinatorics/02-hindman-theorem	05D10	11B75 54D80 22A15	finite sums of integers (11B75); proof by idempotent ultrafilters (54D80, 22A15)
 05-combinatorics/03-hales-jewett-theorem	05D10	11B25 91A46	van der Waerden's theorem on arithmetic progressions (11B25); noughts and crosses in many dimensions (91A46)
