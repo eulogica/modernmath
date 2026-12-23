@@ -32,7 +32,9 @@ $G$ that is a tree.
 :::
 
 A graph is a forest if and only if its components are trees, because all the vertices of a cycle belong to the
-same component. Every subgraph of a forest is a forest. The graph with one vertex is a tree.
+same component. Every subgraph of a forest is a forest. The graph with one vertex is a tree. The trees of
+{prf:ref}`def-serre-graph` are the same as the trees of this page, except that every edge appears there
+with both orientations: loops and multiple edges are circuits, so these trees have none.
 
 :::{prf:proposition} Characterisations of forests
 :label: prop-forest-characterisations

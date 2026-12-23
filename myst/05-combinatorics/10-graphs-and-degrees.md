@@ -39,7 +39,9 @@ different vertices are adjacent if and only if they are not adjacent in $G$.
 
 The edges have no direction, no edge joins a vertex to itself, and two vertices are joined by at most one edge.
 Such graphs are also called simple graphs. The graphs of {prf:ref}`def-serre-graph`, which are used for
-groups acting on trees, may have loops and multiple edges.
+groups acting on trees, may have loops and multiple edges, and each of their edges comes with its two
+orientations. Every graph $G$ as above gives a graph of that kind with the same vertices: its edges are the
+pairs $(v,w)$ of adjacent vertices, with origin $v$ and terminus $w$.
 
 :::{prf:definition} Subgraph
 :label: def-subgraph
