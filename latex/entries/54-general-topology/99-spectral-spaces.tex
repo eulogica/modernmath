@@ -31,7 +31,7 @@ Let $X$ and $Y$ be topological spaces. A map $f\colon X\to Y$ is \emph{spectral}
 \end{definition}
 
 \begin{proposition}[Spectral maps]\label{prop:spectral-maps}
-\uses{def:spectral-map, def:retrocompact-set, def:proper-map}
+\uses{def:spectral-map, def:retrocompact-set, def:proper-map, def:subspace}
 \origin{\cite[Tags~005A and~005B]{StacksProject}}
 \begin{enumerate}
 \item The identity map of a topological space is spectral. If $f\colon X\to Y$ and $g\colon Y\to Z$ are spectral maps between topological spaces, then $g\circ f$ is spectral.
@@ -92,7 +92,7 @@ Let $X$ be a topological space.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:compact-criteria, prop:generated-topology, prop:generic-points, prop:irreducible-criteria, prop:constructible-topology, prop:compact-sets, prop:specialisation-criteria, prop:sober-criteria}
+\uses{thm:compact-criteria, prop:generated-topology, prop:generic-points, prop:irreducible-criteria, prop:constructible-topology, prop:compact-sets, prop:specialisation-criteria, prop:sober-criteria, def:irreducible-space, def:generic-point}
 (1) By Theorem~\ref{thm:compact-criteria} it suffices to show that every ultrafilter $\mathcal{U}$ on $X$ converges in $X_{\mathrm{c}}$. Let $Z$ be the intersection of all closed subsets of $X$ that belong to $\mathcal{U}$. We claim that a compact open set $U\subseteq X$ belongs to $\mathcal{U}$ if and only if it meets $Z$. If $U\notin\mathcal{U}$, then $X\setminus U$ is a closed set
 in $\mathcal{U}$, and so $Z\cap U=\emptyset$. Let $U\in\mathcal{U}$. The intersections of $U$ with finitely many closed sets in $\mathcal{U}$ belong to $\mathcal{U}$, so they are not empty. As $U$ is compact, the intersection $U\cap Z$ of all these sets is not empty.
 
@@ -233,9 +233,9 @@ Let $S=\{0,1\}$ be the Sierpi\'nski space, whose open sets are $\emptyset$, $\{1
 \end{proposition}
 
 \begin{proof}
-\uses{prop:basis-constructions, thm:tychonoff, prop:t0-t1-permanence, thm:spectral-criterion, prop:product-topology, ex:spectral-spaces, thm:spectral-subspaces, thm:spectral-map-criteria, prop:topological-basis, prop:generated-topology, prop:embeddings}
+\uses{prop:basis-constructions, thm:tychonoff, prop:t0-t1-permanence, thm:spectral-criterion, prop:product-topology, ex:spectral-spaces, thm:spectral-subspaces, thm:spectral-map-criteria, prop:topological-basis, prop:generated-topology, prop:embeddings, prop:compact-bases}
 (1) Let $\mathcal{B}$ be the set of all products $\prod_{i\in I}U_i$ such that $U_i\subseteq X_i$ is compact and open for every $i$ and $U_i=X_i$ for all but finitely many $i$. These sets form a base of $X$ (Proposition~\ref{prop:basis-constructions}(2)), and they are compact by Tychonoff's theorem (Theorem~\ref{thm:tychonoff}). So $X$ is a prespectral $T_0$ space, and every compact open subset
-of $X$ is a finite union of sets of $\mathcal{B}$. If $U_i\subseteq X_i$ is compact and open, then its inverse image under the projection belongs to $\mathcal{B}$. So the projections are spectral.
+of $X$ is a finite union of sets of $\mathcal{B}$ (Proposition~\ref{prop:compact-bases}(2)). If $U_i\subseteq X_i$ is compact and open, then its inverse image under the projection belongs to $\mathcal{B}$. So the projections are spectral.
 
 Let $\mathcal{T}$ be the product of the constructible topologies of the spaces $X_i$. The sets in $\mathcal{B}$ are clopen for $\mathcal{T}$, and so are the compact open subsets of $X$ and their complements. Hence $\mathcal{T}$ is finer than the constructible topology of $X$. Conversely, let $U_i\subseteq X_i$ be compact and open. The inverse images of $U_i$ and $X_i\setminus U_i$ under the projection $X\to X_i$
 are open in $X_{\mathrm{c}}$, because the first one belongs to $\mathcal{B}$ and the second one is its complement. So the projections are continuous from $X_{\mathrm{c}}$ to $(X_i)_{\mathrm{c}}$, and the constructible topology of $X$ is finer than $\mathcal{T}$. The two topologies are therefore equal. By Theorem~\ref{thm:spectral-criterion} and Tychonoff's theorem $X_{\mathrm{c}}$ is compact, and $X$ is spectral.
@@ -257,12 +257,12 @@ So for every set $M$ the constructions in (1) and (2) define inverse bijections 
 \end{theorem}
 
 \begin{proof}
-\uses{thm:spectral-criterion, prop:specialisation-criteria, prop:stable-under-specialisation, thm:spectral-closure, prop:spectral-constructible-sets, prop:priestley-clopen, prop:compact-sets, prop:topological-basis, thm:spectral-map-criteria, prop:constructible-topology, prop:prespectral-spaces}
+\uses{thm:spectral-criterion, prop:specialisation-criteria, prop:stable-under-specialisation, thm:spectral-closure, prop:spectral-constructible-sets, prop:priestley-clopen, prop:compact-sets, prop:topological-basis, thm:spectral-map-criteria, prop:constructible-topology, prop:prespectral-spaces, prop:compact-bases}
 (1) The relation $\le$ is a partial order, because $X$ is a $T_0$ space. A subset of $X$ is an upper set if and only if it is stable under generalisation. The space $X_{\mathrm{c}}$ is compact by Theorem~\ref{thm:spectral-criterion}. Let $x\not\le y$. Then $y$ does not specialise to $x$, and so there is a compact open set $U$ of $X$ with $x\in U$ and $y\notin U$ (Proposition~\ref{prop:specialisation-criteria}(2)). It is
 an upper set and clopen in $X_{\mathrm{c}}$. Hence $X_{\mathrm{c}}$ is a Priestley space. By Theorem~\ref{thm:spectral-closure}(2) its open upper sets are the open subsets of $X$. So its clopen upper sets are the sets that are open in $X$ and closed in $X_{\mathrm{c}}$, and these are the compact open subsets of $X$ by Proposition~\ref{prop:spectral-constructible-sets}(3).
 
 (2) Unions and intersections of upper sets are upper sets, so the open upper sets form a topology $\mathcal{T}$, which is coarser than the topology of $P$. Clopen upper sets are compact in $P$, hence compact for $\mathcal{T}$. By Proposition~\ref{prop:priestley-clopen}(2) they form a base of $\mathcal{T}$. So $\mathcal{T}$ is prespectral, and a set that is compact and open for $\mathcal{T}$ is a finite union of clopen upper
-sets, and hence a clopen upper set. For $x,y\in P$ we have $y\rightsquigarrow x$ with respect to $\mathcal{T}$ if and only if every clopen upper set that contains $x$ contains $y$. This holds if and only if $x\le y$, because $P$ is totally order-disconnected. In particular $\mathcal{T}$ is a $T_0$ topology.
+sets (Proposition~\ref{prop:compact-bases}(2)), and hence a clopen upper set. For $x,y\in P$ we have $y\rightsquigarrow x$ with respect to $\mathcal{T}$ if and only if every clopen upper set that contains $x$ contains $y$. This holds if and only if $x\le y$, because $P$ is totally order-disconnected. In particular $\mathcal{T}$ is a $T_0$ topology.
 
 The constructible topology of $\mathcal{T}$ is generated by the clopen upper sets of $P$ and their complements. It is coarser than the topology of $P$, and by Proposition~\ref{prop:priestley-clopen}(3) it is also finer. So it is the topology of $P$, which is compact. By Theorem~\ref{thm:spectral-criterion} the topology $\mathcal{T}$ is spectral.
 

@@ -69,7 +69,7 @@ Let $X$ be a topological space.
 (3) The compact open subsets of an open subspace $U$ of $X$ are the compact open subsets of $X$ that are contained in $U$. This gives the first claim. For the second one let $V$ and $W$ be compact open subsets of $X$. For every $i\in I$ the sets $V\cap U_i$ and $W\cap U_i$ are compact open subsets of $U_i$, and so
 $V\cap W\cap U_i$ is compact. The compact set $V$ is covered by finitely many of the sets $U_i$. So $V\cap W$ is a finite union of compact sets.
 
-(4) Every $B=B\cap B$ in $\mathcal{B}$ is compact. A compact open set is a union of sets of $\mathcal{B}$, and hence the union of finitely many of them. So the intersection of two compact open sets is a finite union of sets $B\cap C$ with $B,C\in\mathcal{B}$, and it is compact.
+(4) Every $B=B\cap B$ in $\mathcal{B}$ is compact. A compact open set is the union of finitely many sets of $\mathcal{B}$ ({prf:ref}`prop-compact-bases`(2)). So the intersection of two compact open sets is a finite union of sets $B\cap C$ with $B,C\in\mathcal{B}$, and it is compact.
 :::
 
 :::{prf:definition} Prespectral space
@@ -102,9 +102,9 @@ Let $X$ be a topological space.
 (3) Every open subset of a Noetherian space is compact by {prf:ref}`thm-noetherian-criteria`. Let $X$ be a Hausdorff space. If $X$ is prespectral, then it is locally compact by (2), and it is zero-dimensional because compact open sets are clopen ({prf:ref}`thm-compact-sets-hausdorff`). Conversely, suppose that $X$ is locally compact and
 zero-dimensional, and let $U$ be an open neighbourhood of a point $x$. There are a compact neighbourhood $K\subseteq U$ of $x$ and a clopen set $D$ with $x\in D\subseteq K$. Then $D$ is a closed subset of a compact set, and so it is compact and open.
 
-(4) If $U\subseteq X$ is open, the compact open subsets of $X$ that are contained in $U$ form a base of the subspace $U$. Now let $X$ be the union of a family of prespectral open subspaces. The compact open subsets of these subspaces are compact and open in $X$, and they form a base of $X$.
+(4) If $U\subseteq X$ is open, the compact open subsets of $X$ that are contained in $U$ form a base of the subspace $U$. Now let $X$ be the union of a family of prespectral open subspaces. The compact open subsets of these subspaces are compact and open in $X$, and they form a base of $X$ ({prf:ref}`prop-local-on-the-source`(2)).
 
-(5) Closed sets are retrocompact by {prf:ref}`prop-retrocompact-sets`(1). The sets $A\cap U$ with $U\subseteq X$ compact and open are compact, and they form a base of the subspace $A$. So a compact open subset of $A$ is a finite union of such sets, and it has the form $A\cap U$ too, because finite unions of compact open sets are compact and open.
+(5) Closed sets are retrocompact by {prf:ref}`prop-retrocompact-sets`(1). The sets $A\cap U$ with $U\subseteq X$ compact and open are compact, and they form a base of the subspace $A$. So a compact open subset of $A$ is a finite union of such sets ({prf:ref}`prop-compact-bases`(2)), and it has the form $A\cap U$ too, because finite unions of compact open sets are compact and open.
 
 (6) The set $f^{-1}(V)$ is the union of a family $(U_i)_{i\in I}$ of compact open sets. The open sets $f(U_i)$ cover $V$, because $V\subseteq f(X)$. So $V=\bigcup_{i\in J}f(U_i)$ for a finite set $J\subseteq I$, and $V$ is the image of $\bigcup_{i\in J}U_i$. If $f$ is surjective, the images of the compact open subsets of $X$ are compact and open, and they form a base
 of $Y$ ({prf:ref}`prop-basis-constructions`(4)).
@@ -157,7 +157,7 @@ where the intersection for $J=\emptyset$ is $X$. Hence $X\setminus A\in\mathcal{
 
 (4) The first claim follows from (3) and the definition. The second one follows from the first, because a set is constructible if and only if its complement is.
 
-(5) In this case $\mathcal{R}$ is the set of the compact open subsets of $X$ ({prf:ref}`prop-quasi-separated-spaces`(1)). So the first claim is (2). For the second one let $U$ and $V$ be compact and open. There are $B_1,\dots,B_m,C_1,\dots,C_n\in\mathcal{B}$ with $U=B_1\cup\dots\cup B_m$ and $V=C_1\cup\dots\cup C_n$, and $U\setminus V$ is the
+(5) In this case $\mathcal{R}$ is the set of the compact open subsets of $X$ ({prf:ref}`prop-quasi-separated-spaces`(1)). So the first claim is (2). For the second one let $U$ and $V$ be compact and open. By {prf:ref}`prop-compact-bases`(2) there are $B_1,\dots,B_m,C_1,\dots,C_n\in\mathcal{B}$ with $U=B_1\cup\dots\cup B_m$ and $V=C_1\cup\dots\cup C_n$, and $U\setminus V$ is the
 union of the sets $B_k\setminus(C_1\cup\dots\cup C_n)$.
 :::
 
