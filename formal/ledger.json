@@ -1942,6 +1942,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AlexandrovDiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "class",
+  "line": 36,
+  "labels": [
+   "def:alexandrov-discrete-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlexandrovDiscrete.toFirstCountable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "instance",
+  "line": 204,
+  "labels": [
+   "prop:alexandrov-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AlexandrovDiscrete.toLocallyCompactSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "instance",
+  "line": 207,
+  "labels": [
+   "prop:alexandrov-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AlgHom.norm_toStrongDual_toNonUnitalAlgHom",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
@@ -14892,6 +14931,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "DiscreteTopology.toAlexandrovDiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "instance",
+  "line": 54,
+  "labels": [
+   "prop:alexandrov-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "DiscreteTopology.toT2Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -17101,6 +17153,19 @@
   "line": 840,
   "labels": [
    "prop:t1-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finite.toAlexandrovDiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "instance",
+  "line": 57,
+  "labels": [
+   "prop:alexandrov-constructions"
   ],
   "sha256": null,
   "group": 2,
@@ -28642,6 +28707,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IndiscreteTopology.toAlexandrovDiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "instance",
+  "line": 51,
+  "labels": [
+   "prop:alexandrov-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Infinite.natEmbedding",
   "source": "mathlib",
   "file": "Mathlib/Data/Fintype/EquivFin.lean",
@@ -29281,6 +29359,19 @@
   "line": 551,
   "labels": [
    "prop:specialisation-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IrreducibleSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "class",
+  "line": 170,
+  "labels": [
+   "def:irreducible-space"
   ],
   "sha256": null,
   "group": 2,
@@ -32099,6 +32190,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsGenericPoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:generic-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGenericPoint.eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:generic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGenericPoint.image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "prop:generic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGenericPoint.inseparable",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "prop:generic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGenericPoint.isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "prop:generic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGenericPoint.isIrreducible",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:generic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGenericPoint.mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "prop:generic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGenericPoint.mem_closed_set_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:generic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsGenericPoint.mem_open_set_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:generic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsGreatest.csSup_eq",
   "source": "mathlib",
   "file": "Mathlib/Order/ConditionallyCompletePartialOrder/Basic.lean",
@@ -32457,6 +32665,58 @@
   "line": 109,
   "labels": [
    "prop:strict-map-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsHomeomorph.topologicalKrullDim_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/KrullDimension.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "prop:krull-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIrreducible",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:irreducible-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIrreducible.image",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "theorem",
+  "line": 223,
+  "labels": [
+   "prop:irreducible-images"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsIrreducible.isConnected",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Connected/Basic.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "prop:irreducible-criteria"
   ],
   "sha256": null,
   "group": 2,
@@ -34679,6 +34939,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsPreirreducible",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:irreducible-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPreirreducible.preimage_of_dense_isPreirreducible_fiber",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "lemma",
+  "line": 408,
+  "labels": [
+   "prop:irreducible-images"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsPreirreducible.subset_irreducible",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "theorem",
+  "line": 379,
+  "labels": [
+   "prop:irreducible-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsProperLinearSet",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean",
@@ -36834,6 +37133,71 @@
   "line": 457,
   "labels": [
    "prop:isometry-group"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "JacobsonSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/JacobsonSpace.lean",
+  "kind": "class",
+  "line": 70,
+  "labels": [
+   "def:jacobson-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "JacobsonSpace.closure_inter_closedPoints_eq_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/JacobsonSpace.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:jacobson-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "JacobsonSpace.discreteTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/JacobsonSpace.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "prop:jacobson-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "JacobsonSpace.of_isClosedEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/JacobsonSpace.lean",
+  "kind": "lemma",
+  "line": 141,
+  "labels": [
+   "prop:jacobson-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "JacobsonSpace.of_isOpenEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/JacobsonSpace.lean",
+  "kind": "lemma",
+  "line": 133,
+  "labels": [
+   "prop:jacobson-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -56350,6 +56714,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Pi.instAlexandrovDiscreteOfFinite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "instance",
+  "line": 229,
+  "labels": [
+   "prop:alexandrov-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Pi.instHeytingAlgebra",
   "source": "mathlib",
   "file": "Mathlib/Order/Heyting/Basic.lean",
@@ -57490,6 +57867,19 @@
   "line": 32,
   "labels": [
    "prop:connected-t1"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PreirreducibleSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "class",
+  "line": 163,
+  "labels": [
+   "def:irreducible-space"
   ],
   "sha256": null,
   "group": 2,
@@ -59140,6 +59530,19 @@
   "line": 569,
   "labels": [
    "def:quasi-complete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuasiSober",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "class",
+  "line": 108,
+  "labels": [
+   "def:sober-space"
   ],
   "sha256": null,
   "group": 2,
@@ -67954,6 +68357,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Specialization.isOpen_toEquiv_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Specialization.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "thm:alexandrov-preorders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Specializes",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -71529,6 +71945,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.IrreducibleCloseds.orderIsoOfIsOpenEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sets/Closeds.lean",
+  "kind": "def",
+  "line": 517,
+  "labels": [
+   "prop:irreducible-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.IsCompletelyMetrizableSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
@@ -71902,6 +72331,32 @@
   "line": 64,
   "labels": [
    "prop:local-on-the-source"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.jacobsonSpace_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/JacobsonSpace.lean",
+  "kind": "lemma",
+  "line": 169,
+  "labels": [
+   "prop:jacobson-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.IsOpenCover.quasiSober_iff_forall",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "lemma",
+  "line": 213,
+  "labels": [
+   "prop:sober-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -72334,6 +72789,110 @@
   "line": 149,
   "labels": [
    "prop:metrizable-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NoetherianSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NoetherianSpace.lean",
+  "kind": "abbrev",
+  "line": 51,
+  "labels": [
+   "def:noetherian-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NoetherianSpace.discrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NoetherianSpace.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "cor:noetherian-hausdorff"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NoetherianSpace.exists_finite_set_isClosed_irreducible",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NoetherianSpace.lean",
+  "kind": "theorem",
+  "line": 176,
+  "labels": [
+   "thm:noetherian-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NoetherianSpace.exists_isOpen_nonempty_subset_irreducibleComponent",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NoetherianSpace.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "thm:noetherian-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NoetherianSpace.finite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NoetherianSpace.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "cor:noetherian-hausdorff"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NoetherianSpace.finite_coheight_one_of_closure_ne_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/KrullDimension.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:codimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NoetherianSpace.finite_irreducibleComponents",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NoetherianSpace.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:noetherian-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.NoetherianSpace.iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NoetherianSpace.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:noetherian-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -73532,6 +74091,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.noetherianSpace_of_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NoetherianSpace.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:noetherian-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalSpace.noetherianSpace_tfae",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NoetherianSpace.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "thm:noetherian-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.ofClosed",
   "source": "mathlib",
   "file": "Mathlib/Topology/Basic.lean",
@@ -73981,6 +74566,32 @@
   "line": 83,
   "labels": [
    "prop:polish-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsClosedEmbedding.preimage_closedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/JacobsonSpace.lean",
+  "kind": "lemma",
+  "line": 50,
+  "labels": [
+   "prop:jacobson-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsClosedEmbedding.quasiSober",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "lemma",
+  "line": 180,
+  "labels": [
+   "prop:sober-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -74561,6 +75172,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsInducing.alexandrovDiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "prop:alexandrov-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsInducing.closure_eq_preimage_closure_image",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Basic.lean",
@@ -74900,6 +75524,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsInducing.noetherianSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/NoetherianSpace.lean",
+  "kind": "theorem",
+  "line": 70,
+  "labels": [
+   "prop:noetherian-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsInducing.of_comp_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Basic.lean",
@@ -75030,6 +75667,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsInducing.topologicalKrullDim_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/KrullDimension.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "prop:krull-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsLawson.isTopologicalBasis",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/LawsonTopology.lean",
@@ -75089,6 +75739,19 @@
   "line": 98,
   "labels": [
    "prop:baire-subspaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsOpenEmbedding.coheight_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/KrullDimension.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "prop:codimension"
   ],
   "sha256": null,
   "group": 2,
@@ -75180,6 +75843,32 @@
   "line": 1012,
   "labels": [
    "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsOpenEmbedding.preimage_closedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/JacobsonSpace.lean",
+  "kind": "lemma",
+  "line": 125,
+  "labels": [
+   "prop:jacobson-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsOpenEmbedding.quasiSober",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "prop:sober-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -75845,6 +76534,19 @@
   "line": 266,
   "labels": [
    "prop:topologies-given-specialisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.toAlexandrovDiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "instance",
+  "line": 243,
+  "labels": [
+   "thm:alexandrov-preorders"
   ],
   "sha256": null,
   "group": 2,
@@ -82521,6 +83223,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "alexDiscEquivPreord",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Category/AlexDisc.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "thm:alexandrov-preorders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alexandrovDiscrete_coinduced",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "lemma",
+  "line": 199,
+  "labels": [
+   "prop:alexandrov-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alexandrovDiscrete_iSup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "lemma",
+  "line": 134,
+  "labels": [
+   "prop:alexandrov-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alexandrovDiscrete_iff_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "thm:alexandrov-discrete-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "alexandrovDiscrete_iff_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "lemma",
+  "line": 188,
+  "labels": [
+   "thm:alexandrov-discrete-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "antilipschitzWith_iff_le_mul_dist",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
@@ -83186,6 +83953,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "closedPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/JacobsonSpace.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "def:jacobson-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "closed_nhdsSet_basis",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Regular.lean",
@@ -83368,6 +84148,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "closure_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "thm:alexandrov-discrete-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "closure_indiscrete",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -83440,6 +84233,19 @@
   "line": 77,
   "labels": [
    "lem:locally-closed-boundary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "closure_sUnion_irreducibleComponents_sdiff_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "theorem",
+  "line": 361,
+  "labels": [
+   "prop:finitely-many-components"
   ],
   "sha256": null,
   "group": 2,
@@ -86640,6 +87446,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_mem_irreducibleComponents_subset_of_isIrreducible",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "lemma",
+  "line": 124,
+  "labels": [
+   "thm:irreducible-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_mem_nhdsSet_isCompact_mapsTo",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
@@ -87271,6 +88090,58 @@
   "line": 1017,
   "labels": [
    "prop:lattice-of-topologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "genericPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "def",
+  "line": 287,
+  "labels": [
+   "prop:generic-points-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "genericPoints.closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "lemma",
+  "line": 334,
+  "labels": [
+   "prop:generic-points-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "genericPoints.component_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "lemma",
+  "line": 322,
+  "labels": [
+   "prop:generic-points-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "genericPoints.equiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "def",
+  "line": 331,
+  "labels": [
+   "prop:generic-points-components"
   ],
   "sha256": null,
   "group": 2,
@@ -88127,6 +88998,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "interior_iInter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "thm:alexandrov-discrete-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "interior_iUnion_eq_empty_of_isClosed_nat",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -88264,6 +89148,58 @@
   "line": 74,
   "labels": [
    "thm:intermediate-value-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "irreducibleComponents",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "def",
+  "line": 103,
+  "labels": [
+   "def:irreducible-component"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "irreducibleComponentsEquivOfIsPreirreducibleFiber",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "def",
+  "line": 500,
+  "labels": [
+   "prop:irreducible-components-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "irreducibleComponents_eq_maximals_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "thm:irreducible-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "irreducibleSetEquivPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "def",
+  "line": 159,
+  "labels": [
+   "prop:sober-criteria"
   ],
   "sha256": null,
   "group": 2,
@@ -88662,6 +89598,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isClosed_of_mem_irreducibleComponents",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:irreducible-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClosed_of_spaced_out",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Separation.lean",
@@ -88826,6 +89775,19 @@
   "line": 1265,
   "labels": [
    "prop:sum-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_singleton_of_isLocallyClosed_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/JacobsonSpace.lean",
+  "kind": "lemma",
+  "line": 119,
+  "labels": [
+   "prop:jacobson-criteria"
   ],
   "sha256": null,
   "group": 2,
@@ -89440,6 +90402,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isGenericPoint_iff_specializes",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "prop:generic-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isGreatest_mapClusterPt_limsup",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/LiminfLimsup.lean",
@@ -89538,6 +90513,71 @@
   "line": 169,
   "labels": [
    "thm:stone-cech-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isIrreducible_iff_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:irreducible-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isIrreducible_iff_irreducibleSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "theorem",
+  "line": 250,
+  "labels": [
+   "def:irreducible-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isIrreducible_iff_sInter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "theorem",
+  "line": 279,
+  "labels": [
+   "prop:irreducible-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isIrreducible_iff_sUnion_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "prop:irreducible-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isIrreducible_iff_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 712,
+  "labels": [
+   "prop:irreducible-hausdorff"
   ],
   "sha256": null,
   "group": 2,
@@ -90027,6 +91067,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isOpen_iff_forall_specializes",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "lemma",
+  "line": 183,
+  "labels": [
+   "thm:alexandrov-discrete-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isOpen_iff_mem_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Neighborhoods.lean",
@@ -90099,6 +91152,19 @@
   "line": 591,
   "labels": [
    "prop:comparison-continuous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isOpen_nhdsKer",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+  "kind": "lemma",
+  "line": 145,
+  "labels": [
+   "thm:alexandrov-discrete-criteria"
   ],
   "sha256": null,
   "group": 2,
@@ -90387,6 +91453,45 @@
   "line": 457,
   "labels": [
    "thm:products-connected-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isPreirreducible_iff_forall_mem_subset_closure_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+  "kind": "theorem",
+  "line": 693,
+  "labels": [
+   "prop:irreducible-hausdorff"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isPreirreducible_iff_isClosed_union_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "theorem",
+  "line": 296,
+  "labels": [
+   "prop:irreducible-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isPreirreducible_iff_subset_closure_inter_open",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "prop:irreducible-criteria"
   ],
   "sha256": null,
   "group": 2,
@@ -90912,6 +92017,19 @@
   "line": 51,
   "labels": [
    "def:isometric-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "jacobsonSpace_iff_locallyClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/JacobsonSpace.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "prop:jacobson-criteria"
   ],
   "sha256": null,
   "group": 2,
@@ -91998,6 +93116,19 @@
   "line": 85,
   "labels": [
    "prop:neighbourhood-axioms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mem_of_subset_sUnion_irreducibleComponents",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "theorem",
+  "line": 352,
+  "labels": [
+   "prop:finitely-many-components"
   ],
   "sha256": null,
   "group": 2,
@@ -93411,6 +94542,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "preimage_mem_irreducibleComponents",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "lemma",
+  "line": 468,
+  "labels": [
+   "prop:irreducible-components-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "preirreducibleSpace_iff_open_dense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "theorem",
+  "line": 342,
+  "labels": [
+   "prop:irreducible-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "preperfect_iff_eq_relDerivedSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/DerivedSet.lean",
@@ -93849,6 +95006,19 @@
   "line": 524,
   "labels": [
    "prop:upper-topology-suprema"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sUnion_irreducibleComponents",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Irreducible.lean",
+  "kind": "theorem",
+  "line": 348,
+  "labels": [
+   "thm:irreducible-components"
   ],
   "sha256": null,
   "group": 2,
@@ -95375,6 +96545,45 @@
   "line": 471,
   "labels": [
    "ex:uniformities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "topologicalKrullDim",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/KrullDimension.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "def:krull-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "topologicalKrullDim_subspace_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/KrullDimension.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "prop:krull-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "topologicalKrullDim_zero_of_discreteTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/KrullDimension.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:krull-dimension-zero"
   ],
   "sha256": null,
   "group": 2,
