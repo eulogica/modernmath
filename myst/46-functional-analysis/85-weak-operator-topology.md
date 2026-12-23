@@ -67,11 +67,13 @@ The weak operator topology is the topology induced by the map
 $\Phi\colon L(E,F)\to\mathbb{F}^{E\times F^*}$, $\Phi(A)=(y(Ax))_{(x,y)}$: its open sets are the
 preimages of the open sets of the product. So a net converges if and only if its image under $\Phi$
 does, that is, coordinate by coordinate, and a map $g$ into $L(E,F)$ is continuous (at $z_0$) if and
-only if $\Phi\circ g$ is, that is, if and only if its coordinates are. This proves (2) and the first
-form of (1); the second form is the description of convergence in the weak topology of $F$
+only if $\Phi\circ g$ is, that is, if and only if its coordinates are
+({prf:ref}`prop-initial-topologies`(2) and {prf:ref}`prop-product-continuity`(1)). This proves (2)
+and the first form of (1); the second form is the description of convergence in the weak topology of $F$
 ({prf:ref}`prop-weak-topology`(2)). (3) If $\Phi(A)=\Phi(B)$ and $F^*$ separates the points of
 $F$, then $Ax=Bx$ for every $x\in E$, so $\Phi$ is injective, and a homeomorphism onto its image. A
-product of copies of $\mathbb{F}$ is regular and Hausdorff, and so are its subspaces. If $F$ is a
+product of copies of $\mathbb{F}$ is regular and Hausdorff, and so are its subspaces
+({prf:ref}`prop-regular-permanence` and {prf:ref}`prop-hausdorff-permanence`). If $F$ is a
 Hausdorff locally convex space, then $F^*$ separates its points
 ({prf:ref}`cor-separating-dual`).
 :::

@@ -1,8 +1,10 @@
 """Regression tests for the MyST metadata writer and MSC breadcrumbs."""
+import io
 import json
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from html.parser import HTMLParser
 from pathlib import Path
 from unittest.mock import patch
@@ -101,8 +103,19 @@ class SEOHeadTagsTest(unittest.TestCase):
                 self.assertEqual(home.meta("property", "og:description"), [head_tags.SUBTITLE])
                 self.assertEqual(home.breadcrumbs, [])
                 before = [p.read_bytes() for p in (front, article)]
-                head_tags.main()
+                with redirect_stdout(io.StringIO()) as log:
+                    head_tags.main()
                 self.assertEqual([p.read_bytes() for p in (front, article)], before)
+                self.assertNotIn("Bibliography", log.getvalue())
+                # A page whose list of works keeps the name of the theme is reported.
+                works = site / "works/index.html"
+                works.parent.mkdir()
+                works.write_text(header + '</head><body><section id="references"><header class="'
+                                 'myst-bibliography-header">References<a href="#references" title="Link '
+                                 'to References">¶</a></header></section></body></html>', encoding="utf-8")
+                with redirect_stdout(io.StringIO()) as log:
+                    head_tags.main()
+                self.assertIn('not called "Bibliography" on 1 MyST pages', log.getvalue())
 
 
 if __name__ == "__main__":

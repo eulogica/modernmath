@@ -134,7 +134,7 @@ img.mm-area-banner-dark { display: none; }
 }
 
 /* The foot of every page is folded (tools/source_links.py): the note on the formalisation
-   of the entry, its source, date, copies for programs and licence. The references, which
-   the theme writes after the page, open and close with it; they stay in the page for
-   programs, and show when a citation link points into them. */
+   of the entry, its source, date, copies for programs and licence. The Bibliography, which
+   the theme writes after the page (in the section "references"), opens and closes with it; it
+   stays in the page for programs, and shows when a citation link points into it. */
 html:has(details:not([open]) .mm-page-foot) section#references:not(:has(:target)) { display: none; }
