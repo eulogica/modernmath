@@ -5005,7 +5005,7 @@ thm:uniformisable-spaces:
     note: >-
       The second and the third declaration are the two directions. The proof in Mathlib does not use
       pseudometrics: it applies the method of Urysohn's lemma to entourages, and it embeds a completely
-      regular space into its Stone--Čech compactification.
+      regular space into its Stone–Čech compactification.
     checked: 2026-12-23
 
 thm:compact-uniformity:
