@@ -930,6 +930,38 @@
    "start": 40,
    "kind": "def"
   },
+  "Behrend.bound_aux": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Behrend",
+   "line": 268,
+   "end": 272,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "Behrend.card_sphere_le_rothNumberNat": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Behrend",
+   "line": 214,
+   "end": 227,
+   "start": 214,
+   "kind": "theorem"
+  },
+  "Behrend.roth_lower_bound": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Behrend",
+   "line": 483,
+   "end": 489,
+   "start": 483,
+   "kind": "theorem"
+  },
+  "Behrend.sphere": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Behrend",
+   "line": 112,
+   "end": 112,
+   "start": 110,
+   "kind": "def"
+  },
   "BooleanAlgebra": {
    "file": "Mathlib/Order/BooleanAlgebra/Defs.lean",
    "module": "Mathlib.Order.BooleanAlgebra.Defs",
@@ -9808,6 +9840,38 @@
    "start": 82,
    "kind": "theorem"
   },
+  "Fin.addRothNumber_eq_rothNumberNat": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 447,
+   "end": 449,
+   "start": 447,
+   "kind": "lemma"
+  },
+  "Fin.addRothNumber_le_rothNumberNat": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 451,
+   "end": 459,
+   "start": 451,
+   "kind": "lemma"
+  },
+  "Fin.isAddFreimanIso_Iic": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 438,
+   "end": 452,
+   "start": 434,
+   "kind": "lemma"
+  },
+  "Fin.isAddFreimanIso_Iio": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 458,
+   "end": 468,
+   "start": 454,
+   "kind": "lemma"
+  },
   "Finite.instDiscreteTopology": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -10174,6 +10238,22 @@
    "start": 398,
    "kind": "lemma"
   },
+  "Finset.card_le_card_mul_left": {
+   "file": "Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Pointwise.Finset.Basic",
+   "line": 1162,
+   "end": 1163,
+   "start": 1161,
+   "kind": "theorem"
+  },
+  "Finset.card_le_card_mul_right": {
+   "file": "Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Pointwise.Finset.Basic",
+   "line": 1195,
+   "end": 1196,
+   "start": 1194,
+   "kind": "theorem"
+  },
   "Finset.card_le_card_shatterer": {
    "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
    "module": "Mathlib.Combinatorics.SetFamily.Shatter",
@@ -10188,6 +10268,14 @@
    "line": 84,
    "end": 89,
    "start": 84,
+   "kind": "theorem"
+  },
+  "Finset.card_mul_le": {
+   "file": "Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Pointwise.Finset.Basic",
+   "line": 348,
+   "end": 349,
+   "start": 347,
    "kind": "theorem"
   },
   "Finset.card_shatterer_le_sum_vcDim": {
@@ -10395,6 +10483,62 @@
    "end": 52,
    "start": 49,
    "kind": "def"
+  },
+  "Finset.mul": {
+   "file": "Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Pointwise.Finset.Basic",
+   "line": 323,
+   "end": 324,
+   "start": 318,
+   "kind": "def"
+  },
+  "Finset.mulETransformLeft": {
+   "file": "Mathlib/Combinatorics/Additive/ETransform.lean",
+   "module": "Mathlib.Combinatorics.Additive.ETransform",
+   "line": 114,
+   "end": 115,
+   "start": 110,
+   "kind": "def"
+  },
+  "Finset.mulETransformLeft.card": {
+   "file": "Mathlib/Combinatorics/Additive/ETransform.lean",
+   "module": "Mathlib.Combinatorics.Additive.ETransform",
+   "line": 143,
+   "end": 145,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "Finset.mulETransformLeft.fst_mul_snd_subset": {
+   "file": "Mathlib/Combinatorics/Additive/ETransform.lean",
+   "module": "Mathlib.Combinatorics.Additive.ETransform",
+   "line": 131,
+   "end": 134,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "Finset.mulETransformRight": {
+   "file": "Mathlib/Combinatorics/Additive/ETransform.lean",
+   "module": "Mathlib.Combinatorics.Additive.ETransform",
+   "line": 121,
+   "end": 122,
+   "start": 117,
+   "kind": "def"
+  },
+  "Finset.mulETransformRight.card": {
+   "file": "Mathlib/Combinatorics/Additive/ETransform.lean",
+   "module": "Mathlib.Combinatorics.Additive.ETransform",
+   "line": 148,
+   "end": 150,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "Finset.mulETransformRight.fst_mul_snd_subset": {
+   "file": "Mathlib/Combinatorics/Additive/ETransform.lean",
+   "module": "Mathlib.Combinatorics.Additive.ETransform",
+   "line": 137,
+   "end": 140,
+   "start": 136,
+   "kind": "theorem"
   },
   "Finset.nonMemberSubfamily": {
    "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
@@ -17365,6 +17509,38 @@
    "start": 551,
    "kind": "theorem"
   },
+  "Int.erdos_ginzburg_ziv": {
+   "file": "Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean",
+   "module": "Mathlib.Combinatorics.Additive.ErdosGinzburgZiv",
+   "line": 109,
+   "end": 176,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "Int.erdos_ginzburg_ziv_multiset": {
+   "file": "Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean",
+   "module": "Mathlib.Combinatorics.Additive.ErdosGinzburgZiv",
+   "line": 190,
+   "end": 193,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "IsAddFreimanHom": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 81,
+   "end": 87,
+   "start": 79,
+   "kind": "structure"
+  },
+  "IsAddFreimanIso": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 101,
+   "end": 107,
+   "start": 99,
+   "kind": "structure"
+  },
   "IsAlgClosed.cardinal_eq_cardinal_transcendence_basis_of_aleph0_lt": {
    "file": "Mathlib/FieldTheory/IsAlgClosed/Classification.lean",
    "module": "Mathlib.FieldTheory.IsAlgClosed.Classification",
@@ -18822,6 +18998,30 @@
    "start": 275,
    "kind": "theorem"
   },
+  "IsCorner": {
+   "file": "Mathlib/Combinatorics/Additive/Corner/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.Corner.Defs",
+   "line": 40,
+   "end": 44,
+   "start": 34,
+   "kind": "structure"
+  },
+  "IsCornerFree": {
+   "file": "Mathlib/Combinatorics/Additive/Corner/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.Corner.Defs",
+   "line": 47,
+   "end": 47,
+   "start": 46,
+   "kind": "def"
+  },
+  "IsCornerFree.of_image": {
+   "file": "Mathlib/Combinatorics/Additive/Corner/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.Corner.Defs",
+   "line": 82,
+   "end": 85,
+   "start": 81,
+   "kind": "lemma"
+  },
   "IsCountablyCompact": {
    "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
    "module": "Mathlib.Topology.Compactness.CountablyCompact",
@@ -19957,6 +20157,134 @@
    "line": 310,
    "end": 312,
    "start": 309,
+   "kind": "lemma"
+  },
+  "IsMulFreimanHom.comp": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 234,
+   "end": 242,
+   "start": 234,
+   "kind": "lemma"
+  },
+  "IsMulFreimanHom.div": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 368,
+   "end": 374,
+   "start": 368,
+   "kind": "lemma"
+  },
+  "IsMulFreimanHom.inv": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 363,
+   "end": 366,
+   "start": 362,
+   "kind": "lemma"
+  },
+  "IsMulFreimanHom.mono": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 343,
+   "end": 344,
+   "start": 342,
+   "kind": "lemma"
+  },
+  "IsMulFreimanHom.mul": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 300,
+   "end": 305,
+   "start": 300,
+   "kind": "lemma"
+  },
+  "IsMulFreimanHom.mulRothNumber_mono": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 340,
+   "end": 349,
+   "start": 338,
+   "kind": "lemma"
+  },
+  "IsMulFreimanHom.prodMap": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 411,
+   "end": 413,
+   "start": 410,
+   "kind": "lemma"
+  },
+  "IsMulFreimanHom.subset": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 254,
+   "end": 257,
+   "start": 254,
+   "kind": "lemma"
+  },
+  "IsMulFreimanHom.threeGPFree": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 139,
+   "end": 141,
+   "start": 136,
+   "kind": "lemma"
+  },
+  "IsMulFreimanIso.comp": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 244,
+   "end": 252,
+   "start": 244,
+   "kind": "lemma"
+  },
+  "IsMulFreimanIso.mono": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 352,
+   "end": 355,
+   "start": 351,
+   "kind": "lemma"
+  },
+  "IsMulFreimanIso.mulRothNumber_congr": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 353,
+   "end": 364,
+   "start": 351,
+   "kind": "lemma"
+  },
+  "IsMulFreimanIso.prodMap": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 416,
+   "end": 420,
+   "start": 415,
+   "kind": "lemma"
+  },
+  "IsMulFreimanIso.subset": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 262,
+   "end": 266,
+   "start": 262,
+   "kind": "lemma"
+  },
+  "IsMulFreimanIso.symm": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 147,
+   "end": 154,
+   "start": 138,
+   "kind": "lemma"
+  },
+  "IsMulFreimanIso.threeGPFree_congr": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 146,
+   "end": 148,
+   "start": 143,
    "kind": "lemma"
   },
   "IsNormableSpace": {
@@ -27526,6 +27854,46 @@
    "start": 99,
    "kind": "lemma"
   },
+  "Monoid.le_minOrder_iff_forall_subgroup": {
+   "file": "Mathlib/GroupTheory/Order/Min.lean",
+   "module": "Mathlib.GroupTheory.Order.Min",
+   "line": 56,
+   "end": 64,
+   "start": 55,
+   "kind": "lemma"
+  },
+  "Monoid.minOrder": {
+   "file": "Mathlib/GroupTheory/Order/Min.lean",
+   "module": "Mathlib.GroupTheory.Order.Min",
+   "line": 38,
+   "end": 38,
+   "start": 33,
+   "kind": "def"
+  },
+  "Monoid.minOrder_eq_top": {
+   "file": "Mathlib/GroupTheory/Order/Min.lean",
+   "module": "Mathlib.GroupTheory.Order.Min",
+   "line": 71,
+   "end": 72,
+   "start": 70,
+   "kind": "lemma"
+  },
+  "Monoid.minOrder_eq_top_iff": {
+   "file": "Mathlib/GroupTheory/Order/Min.lean",
+   "module": "Mathlib.GroupTheory.Order.Min",
+   "line": 80,
+   "end": 81,
+   "start": 79,
+   "kind": "lemma"
+  },
+  "Monoid.minOrder_le_natCard": {
+   "file": "Mathlib/GroupTheory/Order/Min.lean",
+   "module": "Mathlib.GroupTheory.Order.Min",
+   "line": 67,
+   "end": 68,
+   "start": 66,
+   "kind": "lemma"
+  },
   "MonoidAlgebra.Submodule.exists_isCompl": {
    "file": "Mathlib/RepresentationTheory/Maschke.lean",
    "module": "Mathlib.RepresentationTheory.Maschke",
@@ -27859,6 +28227,22 @@
    "end": 514,
    "start": 504,
    "kind": "theorem"
+  },
+  "MulEquivClass.isMulFreimanIso": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 315,
+   "end": 319,
+   "start": 315,
+   "kind": "lemma"
+  },
+  "MulHomClass.isMulFreimanHom": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 307,
+   "end": 313,
+   "start": 307,
+   "kind": "lemma"
   },
   "Multiset.IsDershowitzMannaLT": {
    "file": "Mathlib/Data/Multiset/DershowitzManna.lean",
@@ -38495,6 +38879,14 @@
    "start": 1113,
    "kind": "lemma"
   },
+  "Set.mul": {
+   "file": "Mathlib/Algebra/Group/Pointwise/Set/Basic.lean",
+   "module": "Mathlib.Algebra.Group.Pointwise.Set.Basic",
+   "line": 304,
+   "end": 305,
+   "start": 299,
+   "kind": "def"
+  },
   "Set.separableSpace": {
    "file": "Mathlib/Topology/Order/Separable.lean",
    "module": "Mathlib.Topology.Order.Separable",
@@ -39575,6 +39967,62 @@
    "end": 155,
    "start": 153,
    "kind": "def"
+  },
+  "SimpleGraph.TripartiteFromTriangles.ExplicitDisjoint": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Tripartite",
+   "line": 127,
+   "end": 130,
+   "start": 126,
+   "kind": "class"
+  },
+  "SimpleGraph.TripartiteFromTriangles.NoAccidental": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Tripartite",
+   "line": 137,
+   "end": 139,
+   "start": 132,
+   "kind": "class"
+  },
+  "SimpleGraph.TripartiteFromTriangles.card_triangles": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Tripartite",
+   "line": 231,
+   "end": 232,
+   "start": 231,
+   "kind": "lemma"
+  },
+  "SimpleGraph.TripartiteFromTriangles.farFromTriangleFree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Tripartite",
+   "line": 234,
+   "end": 239,
+   "start": 234,
+   "kind": "lemma"
+  },
+  "SimpleGraph.TripartiteFromTriangles.graph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Tripartite",
+   "line": 71,
+   "end": 74,
+   "start": 69,
+   "kind": "def"
+  },
+  "SimpleGraph.TripartiteFromTriangles.is3Clique_iff": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Tripartite",
+   "line": 179,
+   "end": 191,
+   "start": 179,
+   "kind": "lemma"
+  },
+  "SimpleGraph.TripartiteFromTriangles.locallyLinear": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Tripartite",
+   "line": 246,
+   "end": 253,
+   "start": 246,
+   "kind": "lemma"
   },
   "SimpleGraph.Walk": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean",
@@ -43101,6 +43549,38 @@
    "line": 146,
    "end": 148,
    "start": 146,
+   "kind": "theorem"
+  },
+  "ThreeGPFree": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 73,
+   "end": 73,
+   "start": 67,
+   "kind": "def"
+  },
+  "ThreeGPFree.mono": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 84,
+   "end": 85,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "ThreeGPFree.mulRothNumber_eq": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 287,
+   "end": 289,
+   "start": 286,
+   "kind": "theorem"
+  },
+  "ThreeGPFree.prod": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 99,
+   "end": 101,
+   "start": 98,
    "kind": "theorem"
   },
   "TietzeExtension": {
@@ -49918,6 +50398,53 @@
    "start": 115,
    "kind": "theorem"
   },
+  "ZMod.cauchy_davenport": {
+   "file": "Mathlib/Combinatorics/Additive/CauchyDavenport.lean",
+   "module": "Mathlib.Combinatorics.Additive.CauchyDavenport",
+   "line": 198,
+   "end": 201,
+   "start": 196,
+   "kind": "lemma"
+  },
+  "ZMod.erdos_ginzburg_ziv": {
+   "file": "Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean",
+   "module": "Mathlib.Combinatorics.Additive.ErdosGinzburgZiv",
+   "line": 182,
+   "end": 184,
+   "start": 178,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q716171",
+     "Erdős–Ginzburg–Ziv theorem"
+    ]
+   ]
+  },
+  "ZMod.erdos_ginzburg_ziv_multiset": {
+   "file": "Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean",
+   "module": "Mathlib.Combinatorics.Additive.ErdosGinzburgZiv",
+   "line": 199,
+   "end": 202,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "ZMod.minOrder": {
+   "file": "Mathlib/GroupTheory/Order/Min.lean",
+   "module": "Mathlib.GroupTheory.Order.Min",
+   "line": 91,
+   "end": 104,
+   "start": 90,
+   "kind": "lemma"
+  },
+  "ZMod.minOrder_of_prime": {
+   "file": "Mathlib/GroupTheory/Order/Min.lean",
+   "module": "Mathlib.GroupTheory.Order.Min",
+   "line": 107,
+   "end": 108,
+   "start": 106,
+   "kind": "lemma"
+  },
   "ZeroAtInftyContinuousMap": {
    "file": "Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean",
    "module": "Mathlib.Topology.ContinuousMap.ZeroAtInfty",
@@ -50172,6 +50699,22 @@
    "line": 87,
    "end": 90,
    "start": 86,
+   "kind": "theorem"
+  },
+  "addRothNumber_Ico": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 439,
+   "end": 445,
+   "start": 439,
+   "kind": "theorem"
+  },
+  "add_eq_univ_of_one_le_schirelmannDensity_add_schnirelmannDensity": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 297,
+   "end": 323,
+   "start": 292,
    "kind": "theorem"
   },
   "add_lt_ack": {
@@ -50549,6 +51092,30 @@
    "line": 108,
    "end": 111,
    "start": 108,
+   "kind": "lemma"
+  },
+  "cauchy_davenport_minOrder_mul": {
+   "file": "Mathlib/Combinatorics/Additive/CauchyDavenport.lean",
+   "module": "Mathlib.Combinatorics.Additive.CauchyDavenport",
+   "line": 116,
+   "end": 180,
+   "start": 110,
+   "kind": "lemma"
+  },
+  "cauchy_davenport_mul_of_linearOrder_isCancelMul": {
+   "file": "Mathlib/Combinatorics/Additive/CauchyDavenport.lean",
+   "module": "Mathlib.Combinatorics.Additive.CauchyDavenport",
+   "line": 210,
+   "end": 223,
+   "start": 205,
+   "kind": "lemma"
+  },
+  "cauchy_davenport_of_isMulTorsionFree": {
+   "file": "Mathlib/Combinatorics/Additive/CauchyDavenport.lean",
+   "module": "Mathlib.Combinatorics.Additive.CauchyDavenport",
+   "line": 189,
+   "end": 192,
+   "start": 184,
    "kind": "lemma"
   },
   "cauchy_iInf_uniformSpace'": {
@@ -51840,6 +52407,37 @@
    "end": 325,
    "start": 320,
    "kind": "lemma"
+  },
+  "cornersTheoremBound": {
+   "file": "Mathlib/Combinatorics/Additive/Corner/Roth.lean",
+   "module": "Mathlib.Combinatorics.Additive.Corner.Roth",
+   "line": 74,
+   "end": 74,
+   "start": 70,
+   "kind": "def"
+  },
+  "corners_theorem": {
+   "file": "Mathlib/Combinatorics/Additive/Corner/Roth.lean",
+   "module": "Mathlib.Combinatorics.Additive.Corner.Roth",
+   "line": 79,
+   "end": 94,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "corners_theorem_nat": {
+   "file": "Mathlib/Combinatorics/Additive/Corner/Roth.lean",
+   "module": "Mathlib.Combinatorics.Additive.Corner.Roth",
+   "line": 100,
+   "end": 128,
+   "start": 96,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q5171652",
+     "Corners theorem"
+    ]
+   ]
   },
   "countableInterFilter_residual": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -54351,6 +54949,14 @@
    "start": 482,
    "kind": "theorem"
   },
+  "isCornerFree_image": {
+   "file": "Mathlib/Combinatorics/Additive/Corner/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.Corner.Defs",
+   "line": 98,
+   "end": 103,
+   "start": 98,
+   "kind": "lemma"
+  },
   "isCountablyCompact_iff_countable_open_cover": {
    "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
    "module": "Mathlib.Topology.Compactness.CountablyCompact",
@@ -54742,6 +55348,14 @@
    "end": 107,
    "start": 99,
    "kind": "theorem"
+  },
+  "isMulFreimanHom_const": {
+   "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
+   "module": "Mathlib.Combinatorics.Additive.FreimanHom",
+   "line": 269,
+   "end": 271,
+   "start": 268,
+   "kind": "lemma"
   },
   "isNowhereDense_empty": {
    "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -55486,6 +56100,14 @@
    "start": 672,
    "kind": "theorem"
   },
+  "le_mulRothNumber_product": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 314,
+   "end": 321,
+   "start": 313,
+   "kind": "theorem"
+  },
   "le_nhds_iff_adhp_of_cauchy": {
    "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
    "module": "Mathlib.Topology.UniformSpace.Cauchy",
@@ -56147,6 +56769,38 @@
    "line": 186,
    "end": 188,
    "start": 186,
+   "kind": "theorem"
+  },
+  "mulRothNumber": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 263,
+   "end": 268,
+   "start": 258,
+   "kind": "def"
+  },
+  "mulRothNumber_le": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 271,
+   "end": 271,
+   "start": 270,
+   "kind": "theorem"
+  },
+  "mulRothNumber_spec": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 274,
+   "end": 277,
+   "start": 273,
+   "kind": "theorem"
+  },
+  "mulRothNumber_union_le": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 302,
+   "end": 311,
+   "start": 301,
    "kind": "theorem"
   },
   "mulTSupport": {
@@ -57234,6 +57888,54 @@
    "start": 118,
    "kind": "theorem"
   },
+  "rothNumberNat": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 407,
+   "end": 408,
+   "start": 400,
+   "kind": "def"
+  },
+  "rothNumberNat_add_le": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 429,
+   "end": 433,
+   "start": 426,
+   "kind": "theorem"
+  },
+  "rothNumberNat_isLittleO_id": {
+   "file": "Mathlib/Combinatorics/Additive/Corner/Roth.lean",
+   "module": "Mathlib.Combinatorics.Additive.Corner.Roth",
+   "line": 189,
+   "end": 195,
+   "start": 186,
+   "kind": "theorem"
+  },
+  "rothNumberNat_le": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 413,
+   "end": 414,
+   "start": 413,
+   "kind": "theorem"
+  },
+  "roth_3ap_theorem": {
+   "file": "Mathlib/Combinatorics/Additive/Corner/Roth.lean",
+   "module": "Mathlib.Combinatorics.Additive.Corner.Roth",
+   "line": 133,
+   "end": 153,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "roth_3ap_theorem_nat": {
+   "file": "Mathlib/Combinatorics/Additive/Corner/Roth.lean",
+   "module": "Mathlib.Combinatorics.Additive.Corner.Roth",
+   "line": 158,
+   "end": 182,
+   "start": 155,
+   "kind": "theorem"
+  },
   "sInfHom.continuous": {
    "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
    "module": "Mathlib.Topology.Order.LowerUpperTopology",
@@ -57248,6 +57950,118 @@
    "line": 524,
    "end": 525,
    "start": 524,
+   "kind": "lemma"
+  },
+  "schnirelmannDensity": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 55,
+   "end": 56,
+   "start": 53,
+   "kind": "def"
+  },
+  "schnirelmannDensity_congr'": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 159,
+   "end": 161,
+   "start": 159,
+   "kind": "lemma"
+  },
+  "schnirelmannDensity_eq_one_iff": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 119,
+   "end": 131,
+   "start": 118,
+   "kind": "lemma"
+  },
+  "schnirelmannDensity_eq_zero_of_one_notMem": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 110,
+   "end": 111,
+   "start": 109,
+   "kind": "lemma"
+  },
+  "schnirelmannDensity_finite": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 211,
+   "end": 212,
+   "start": 210,
+   "kind": "lemma"
+  },
+  "schnirelmannDensity_le_of_notMem": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 97,
+   "end": 107,
+   "start": 94,
+   "kind": "lemma"
+  },
+  "schnirelmannDensity_le_of_subset": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 114,
+   "end": 116,
+   "start": 113,
+   "kind": "lemma"
+  },
+  "schnirelmannDensity_le_one": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 90,
+   "end": 92,
+   "start": 90,
+   "kind": "lemma"
+  },
+  "schnirelmannDensity_mul_le_card_filter": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 73,
+   "end": 77,
+   "start": 69,
+   "kind": "lemma"
+  },
+  "schnirelmannDensity_nonneg": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 62,
+   "end": 63,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "schnirelmannDensity_setOfPred_Odd": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 282,
+   "end": 285,
+   "start": 282,
+   "kind": "lemma"
+  },
+  "schnirelmannDensity_setOfPred_even": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 217,
+   "end": 218,
+   "start": 217,
+   "kind": "lemma"
+  },
+  "schnirelmannDensity_setOfPred_modeq_one": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 272,
+   "end": 277,
+   "start": 272,
+   "kind": "lemma"
+  },
+  "schnirelmannDensity_setOfPred_prime": {
+   "file": "Mathlib/Combinatorics/Schnirelmann.lean",
+   "module": "Mathlib.Combinatorics.Schnirelmann",
+   "line": 223,
+   "end": 224,
+   "start": 223,
    "kind": "lemma"
   },
   "secondCountable_of_proper": {
@@ -58129,6 +58943,54 @@
    "end": 209,
    "start": 207,
    "kind": "theorem"
+  },
+  "threeAPFree_frontier": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Behrend",
+   "line": 61,
+   "end": 73,
+   "start": 58,
+   "kind": "lemma"
+  },
+  "threeAPFree_sphere": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Behrend",
+   "line": 75,
+   "end": 81,
+   "start": 75,
+   "kind": "lemma"
+  },
+  "threeGPFree_empty": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 88,
+   "end": 88,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "threeGPFree_pi": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 104,
+   "end": 107,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "threeGPFree_singleton": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 95,
+   "end": 96,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "threeGPFree_smul_set": {
+   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
+   "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+   "line": 195,
+   "end": 199,
+   "start": 195,
+   "kind": "lemma"
   },
   "toNat": {
    "file": "Mathlib/Computability/Reduce.lean",

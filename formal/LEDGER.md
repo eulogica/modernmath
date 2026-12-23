@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 7266 | 93 | 0 | 7359 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 7372 | 93 | 0 | 7465 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -242,6 +242,10 @@ group.
 | `Balanced.zero_mem` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean`, line 151 | `prop:balanced-sets` | Mathlib |  |
 | `BarrelledSpace` | Mathlib | class | `Mathlib/Analysis/LocallyConvex/Barrelled.lean`, line 90 | `def:barrelled-space` | Mathlib |  |
 | `BddAbove` | Mathlib | def | `Mathlib/Order/Bounds/Defs.lean`, line 42 | `def:chain-partial-order`, `def:supremum-ordinals` | Mathlib |  |
+| `Behrend.bound_aux` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 268 | `prop:lattice-points-on-spheres` | Mathlib |  |
+| `Behrend.card_sphere_le_rothNumberNat` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 214 | `prop:lattice-points-on-spheres` | Mathlib |  |
+| `Behrend.roth_lower_bound` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 483 | `thm:behrend` | Mathlib |  |
+| `Behrend.sphere` | Mathlib | def | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 112 | `prop:lattice-points-on-spheres` | Mathlib |  |
 | `BooleanAlgebra` | Mathlib | class | `Mathlib/Order/BooleanAlgebra/Defs.lean`, line 101 | `def:lattice` | Mathlib |  |
 | `BooleanAlgebra.ofRegular` | Mathlib | abbrev | `Mathlib/Order/Heyting/Regular.lean`, line 82 | `thm:boolean-heyting` | Mathlib |  |
 | `BooleanAlgebra.toBiheytingAlgebra` | Mathlib | instance | `Mathlib/Order/BooleanAlgebra/Basic.lean`, line 446 | `prop:heyting-examples` | Mathlib |  |
@@ -1328,6 +1332,10 @@ group.
 | `Filter.self_mem_codiscreteWithin` | Mathlib | theorem | `Mathlib/Topology/DiscreteSubset.lean`, line 293 | `prop:codiscrete-sets` | Mathlib |  |
 | `Fin.Embedding.exists_embedding_disjoint_range_of_add_le_ENat_card` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Embedding.lean`, line 44 | `prop:extending-finite-injections` | Mathlib |  |
 | `Fin.Embedding.restrictSurjective_of_le_ENatCard` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Embedding.lean`, line 82 | `prop:extending-finite-injections` | Mathlib |  |
+| `Fin.addRothNumber_eq_rothNumberNat` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 447 | `prop:roth-number-residue-classes` | Mathlib |  |
+| `Fin.addRothNumber_le_rothNumberNat` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 451 | `prop:roth-number-residue-classes` | Mathlib |  |
+| `Fin.isAddFreimanIso_Iic` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 438 | `prop:freiman-no-wraparound` | Mathlib |  |
+| `Fin.isAddFreimanIso_Iio` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 458 | `prop:freiman-no-wraparound` | Mathlib |  |
 | `Finite.instDiscreteTopology` | Mathlib | instance | `Mathlib/Topology/Separation/Basic.lean`, line 840 | `prop:t1-spaces` | Mathlib |  |
 | `Finite.toSecondCountableTopology` | Mathlib | instance | `Mathlib/Topology/Bases.lean`, line 801 | `prop:second-countable` | Mathlib |  |
 | `Finite.to_wellFoundedLT` | Mathlib | instance | `Mathlib/Data/Fintype/Card.lean`, line 450 | `prop:finite-ordinals` | Mathlib |  |
@@ -1372,8 +1380,11 @@ group.
 | `Finset.all_card_le_biUnion_card_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 116 | `thm:hall-selection` | Mathlib |  |
 | `Finset.card_biUnion_le_of_intersecting` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Kleitman.lean`, line 39 | `thm:union-intersecting-families` | Mathlib |  |
 | `Finset.card_le_card_diffs` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 399 | `cor:marica-schonheim` | Mathlib |  |
+| `Finset.card_le_card_mul_left` | Mathlib | theorem | `Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean`, line 1162 | `prop:sumset-size` | Mathlib |  |
+| `Finset.card_le_card_mul_right` | Mathlib | theorem | `Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean`, line 1195 | `prop:sumset-size` | Mathlib |  |
 | `Finset.card_le_card_shatterer` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 114 | `thm:number-shattered-sets`, `thm:sauer-shelah` | Mathlib |  |
 | `Finset.card_memberSubfamily_add_card_nonMemberSubfamily` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 84 | `prop:down-compression` | Mathlib |  |
+| `Finset.card_mul_le` | Mathlib | theorem | `Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean`, line 348 | `prop:sumset-size` | Mathlib |  |
 | `Finset.card_shatterer_le_sum_vcDim` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 197 | `thm:sauer-shelah` | Mathlib |  |
 | `Finset.card_truncatedInf_union_add_card_truncatedInf_sups` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 324 | `prop:truncated-infimum` | Mathlib |  |
 | `Finset.card_truncatedSup_union_add_card_truncatedSup_infs` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 310 | `prop:truncated-infimum` | Mathlib |  |
@@ -1398,6 +1409,13 @@ group.
 | `Finset.mem_shadow_iterate_iff_exists_sdiff` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 131 | `prop:shadow-properties` | Mathlib |  |
 | `Finset.mem_upShadow_iterate_iff_exists_sdiff` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 248 | `prop:shadow-properties` | Mathlib |  |
 | `Finset.memberSubfamily` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 51 | `def:down-compression` | Mathlib |  |
+| `Finset.mul` | Mathlib | def | `Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean`, line 323 | `def:sumset` | Mathlib |  |
+| `Finset.mulETransformLeft` | Mathlib | def | `Mathlib/Combinatorics/Additive/ETransform.lean`, line 114 | `lem:sumset-transform` | Mathlib |  |
+| `Finset.mulETransformLeft.card` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/ETransform.lean`, line 143 | `lem:sumset-transform` | Mathlib |  |
+| `Finset.mulETransformLeft.fst_mul_snd_subset` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/ETransform.lean`, line 131 | `lem:sumset-transform` | Mathlib |  |
+| `Finset.mulETransformRight` | Mathlib | def | `Mathlib/Combinatorics/Additive/ETransform.lean`, line 121 | `lem:sumset-transform` | Mathlib |  |
+| `Finset.mulETransformRight.card` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/ETransform.lean`, line 148 | `lem:sumset-transform` | Mathlib |  |
+| `Finset.mulETransformRight.fst_mul_snd_subset` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/ETransform.lean`, line 137 | `lem:sumset-transform` | Mathlib |  |
 | `Finset.nonMemberSubfamily` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 47 | `def:down-compression` | Mathlib |  |
 | `Finset.orderIsoColex` | Mathlib | def | `Mathlib/Combinatorics/Colex.lean`, line 542 | `prop:colex-binary` | Mathlib |  |
 | `Finset.rado_selection` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 67 | `thm:rado-selection` | Mathlib |  |
@@ -2261,6 +2279,10 @@ group.
 | `InnerProductSpaceable.to_uniformConvexSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/OfNorm.lean`, line 235 | `ex:uniformly-convex-spaces` | Mathlib |  |
 | `Inseparable` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 224 | `def:specialisation` | Mathlib |  |
 | `Inseparable.map` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 551 | `prop:specialisation-maps` | Mathlib |  |
+| `Int.erdos_ginzburg_ziv` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean`, line 109 | `thm:erdos-ginzburg-ziv` | Mathlib |  |
+| `Int.erdos_ginzburg_ziv_multiset` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean`, line 190 | `thm:erdos-ginzburg-ziv` | Mathlib |  |
+| `IsAddFreimanHom` | Mathlib | structure | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 81 | `def:freiman-homomorphism` | Mathlib |  |
+| `IsAddFreimanIso` | Mathlib | structure | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 101 | `def:freiman-homomorphism` | Mathlib |  |
 | `IsAlgClosed.cardinal_eq_cardinal_transcendence_basis_of_aleph0_lt` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Classification.lean`, line 123 | `prop:acf-transcendence-cardinality` | Mathlib |  |
 | `IsAlgClosed.cardinal_eq_cardinal_transcendence_basis_of_aleph0_lt'` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Classification.lean`, line 150 | `prop:acf-transcendence-cardinality` | Mathlib |  |
 | `IsAlgClosed.cardinal_le_max_transcendence_basis` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Classification.lean`, line 93 | `prop:acf-transcendence-cardinality` | Mathlib |  |
@@ -2439,6 +2461,9 @@ group.
 | `IsConnected.preimage_of_isOpenMap` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 375 | `thm:connected-image` | Mathlib |  |
 | `IsConnected.prod` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 453 | `thm:products-connected-spaces` | Mathlib |  |
 | `IsConnected.subset_closure` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 277 | `prop:connected-closure` | Mathlib |  |
+| `IsCorner` | Mathlib | structure | `Mathlib/Combinatorics/Additive/Corner/Defs.lean`, line 40 | `def:corner` | Mathlib |  |
+| `IsCornerFree` | Mathlib | def | `Mathlib/Combinatorics/Additive/Corner/Defs.lean`, line 47 | `def:corner` | Mathlib |  |
+| `IsCornerFree.of_image` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Corner/Defs.lean`, line 82 | `prop:corner-free-freiman` | Mathlib |  |
 | `IsCountablyCompact` | Mathlib | def | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 59 | `def:countably-compact` | Mathlib |  |
 | `IsCountablyCompact.exists_accPt_of_infinite` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 309 | `thm:countably-compact-criteria` | Mathlib |  |
 | `IsCountablyCompact.image` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 182 | `prop:countably-compact-sets` | Mathlib |  |
@@ -2580,6 +2605,22 @@ group.
 | `IsMeagre.mono` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 302 | `prop:meagre` | Mathlib |  |
 | `IsMeagre.preimage_of_isOpenMap` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 196 | `prop:meagre` | Mathlib |  |
 | `IsMeagre.union` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 310 | `prop:meagre` | Mathlib |  |
+| `IsMulFreimanHom.comp` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 234 | `prop:freiman-homomorphism` | Mathlib |  |
+| `IsMulFreimanHom.div` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 368 | `prop:freiman-homomorphism` | Mathlib |  |
+| `IsMulFreimanHom.inv` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 363 | `prop:freiman-homomorphism` | Mathlib |  |
+| `IsMulFreimanHom.mono` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 343 | `prop:freiman-order` | Mathlib |  |
+| `IsMulFreimanHom.mul` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 300 | `prop:freiman-homomorphism` | Mathlib |  |
+| `IsMulFreimanHom.mulRothNumber_mono` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 340 | `prop:roth-number` | Mathlib |  |
+| `IsMulFreimanHom.prodMap` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 411 | `prop:freiman-homomorphism` | Mathlib |  |
+| `IsMulFreimanHom.subset` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 254 | `prop:freiman-homomorphism` | Mathlib |  |
+| `IsMulFreimanHom.threeGPFree` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 139 | `prop:progression-free-freiman` | Mathlib |  |
+| `IsMulFreimanIso.comp` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 244 | `prop:freiman-homomorphism` | Mathlib |  |
+| `IsMulFreimanIso.mono` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 352 | `prop:freiman-order` | Mathlib |  |
+| `IsMulFreimanIso.mulRothNumber_congr` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 353 | `prop:roth-number` | Mathlib |  |
+| `IsMulFreimanIso.prodMap` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 416 | `prop:freiman-homomorphism` | Mathlib |  |
+| `IsMulFreimanIso.subset` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 262 | `prop:freiman-homomorphism` | Mathlib |  |
+| `IsMulFreimanIso.symm` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 147 | `prop:freiman-homomorphism` | Mathlib |  |
+| `IsMulFreimanIso.threeGPFree_congr` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 146 | `prop:progression-free-freiman` | Mathlib |  |
 | `IsNormableSpace` | Mathlib | class | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 300 | `def:seminorm-topology` | Mathlib |  |
 | `IsNowhereDense` | Mathlib | def | `Mathlib/Topology/GDelta/Basic.lean`, line 204 | `def:nowhere-dense` | Mathlib |  |
 | `IsNowhereDense.biUnion` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 225 | `prop:nowhere-dense` | Mathlib |  |
@@ -3516,6 +3557,11 @@ group.
 | `Module.End.HasEigenvalue` | Mathlib | abbrev | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 443 | `def:operator-spectrum` | Mathlib |  |
 | `Module.End.invtSubmodule.inf_mem` | Mathlib | lemma | `Mathlib/Algebra/Module/Submodule/Invariant.lean`, line 96 | `prop:invariant-subspaces` | Mathlib |  |
 | `Module.End.isFinitelySemisimple_iff` | Mathlib | lemma | `Mathlib/LinearAlgebra/Semisimple.lean`, line 101 | `prop:invariant-subspaces` | Mathlib |  |
+| `Monoid.le_minOrder_iff_forall_subgroup` | Mathlib | lemma | `Mathlib/GroupTheory/Order/Min.lean`, line 56 | `prop:minimal-order` | Mathlib |  |
+| `Monoid.minOrder` | Mathlib | def | `Mathlib/GroupTheory/Order/Min.lean`, line 38 | `def:minimal-order` | Mathlib |  |
+| `Monoid.minOrder_eq_top` | Mathlib | lemma | `Mathlib/GroupTheory/Order/Min.lean`, line 71 | `prop:minimal-order` | Mathlib |  |
+| `Monoid.minOrder_eq_top_iff` | Mathlib | lemma | `Mathlib/GroupTheory/Order/Min.lean`, line 80 | `prop:minimal-order` | Mathlib |  |
+| `Monoid.minOrder_le_natCard` | Mathlib | lemma | `Mathlib/GroupTheory/Order/Min.lean`, line 67 | `prop:minimal-order` | Mathlib |  |
 | `MonoidAlgebra.Submodule.exists_isCompl` | Mathlib | theorem | `Mathlib/RepresentationTheory/Maschke.lean`, line 163 | `thm:maschke` | Mathlib |  |
 | `MonoidHom.isOpenMap_of_sigmaCompact` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/OpenMapping.lean`, line 114 | `thm:open-mapping-locally-compact` | Mathlib |  |
 | `MonoidHom.isOpenQuotientMap_iff_isQuotientMap` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Neighborhood.lean`, line 196 | `prop:quotient-homomorphisms-open` | Mathlib |  |
@@ -3556,6 +3602,8 @@ group.
 | `MulAction.pow_smul_eq_iff_period_dvd` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 584 | `prop:action-period` | Mathlib |  |
 | `MulAction.zpow_smul_eq_iff_period_dvd` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 589 | `prop:action-period` | Mathlib |  |
 | `MulArchimedeanClass.mulArchimedean_of_mk_eq_mk` | Mathlib | theorem | `Mathlib/Algebra/Order/Archimedean/Class.lean`, line 505 | `prop:archimedean-infinitesimals` | Mathlib |  |
+| `MulEquivClass.isMulFreimanIso` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 315 | `prop:freiman-homomorphism` | Mathlib |  |
+| `MulHomClass.isMulFreimanHom` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 307 | `prop:freiman-homomorphism` | Mathlib |  |
 | `Multiset.IsDershowitzMannaLT` | Mathlib | def | `Mathlib/Data/Multiset/DershowitzManna.lean`, line 46 | `cor:multiset-ordering` | Mathlib |  |
 | `Multiset.IsDershowitzMannaLT.trans` | Mathlib | lemma | `Mathlib/Data/Multiset/DershowitzManna.lean`, line 54 | `cor:multiset-ordering` | Mathlib |  |
 | `Multiset.wellFounded_isDershowitzMannaLT` | Mathlib | theorem | `Mathlib/Data/Multiset/DershowitzManna.lean`, line 165 | `cor:multiset-ordering` | Mathlib |  |
@@ -4878,6 +4926,7 @@ group.
 | `Set.empty_definable_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 78 | `prop:definable-parameters` | Mathlib |  |
 | `Set.isClosed_centralizer` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 34 | `prop:extension-of-identities` | Mathlib |  |
 | `Set.isCompact_sigma` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 1114 | `prop:compact-sums` | Mathlib |  |
+| `Set.mul` | Mathlib | def | `Mathlib/Algebra/Group/Pointwise/Set/Basic.lean`, line 304 | `def:sumset` | Mathlib |  |
 | `Set.separableSpace` | Mathlib | instance | `Mathlib/Topology/Order/Separable.lean`, line 129 | `thm:order-topology-countability` | Mathlib |  |
 | `Set.termDefinable_empty_withConstants_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 615 | `prop:term-definable-functions` | Mathlib |  |
 | `Set.termDefinable₁_iff_exists_term` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 656 | `def:term-definable-function` | Mathlib |  |
@@ -5012,6 +5061,13 @@ group.
 | `SimpleGraph.Subgraph.IsPerfectMatching.symmDiff_isCycles` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 438 | `prop:two-perfect-matchings` | Mathlib |  |
 | `SimpleGraph.Subgraph.IsPerfectMatching.symmDiff_of_isAlternating` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 599 | `prop:matching-exchange` | Mathlib |  |
 | `SimpleGraph.Subgraph.IsSpanning` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Subgraph.lean`, line 154 | `def:subgraph` | Mathlib |  |
+| `SimpleGraph.TripartiteFromTriangles.ExplicitDisjoint` | Mathlib | class | `Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean`, line 127 | `prop:triangle-index-graph` | Mathlib |  |
+| `SimpleGraph.TripartiteFromTriangles.NoAccidental` | Mathlib | class | `Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean`, line 137 | `prop:triangle-index-graph` | Mathlib |  |
+| `SimpleGraph.TripartiteFromTriangles.card_triangles` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean`, line 231 | `prop:triangle-index-graph` | Mathlib |  |
+| `SimpleGraph.TripartiteFromTriangles.farFromTriangleFree` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean`, line 234 | `prop:triangle-index-graph` | Mathlib |  |
+| `SimpleGraph.TripartiteFromTriangles.graph` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean`, line 71 | `def:triangle-index-graph` | Mathlib |  |
+| `SimpleGraph.TripartiteFromTriangles.is3Clique_iff` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean`, line 179 | `prop:triangle-index-graph` | Mathlib |  |
+| `SimpleGraph.TripartiteFromTriangles.locallyLinear` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Triangle/Tripartite.lean`, line 246 | `prop:triangle-index-graph` | Mathlib |  |
 | `SimpleGraph.Walk` | Mathlib | inductive | `Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean`, line 55 | `def:graph-walk` | Mathlib |  |
 | `SimpleGraph.Walk.IsCircuit.isCycle_cycleBypass` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Paths.lean`, line 1067 | `prop:finding-cycles` | Mathlib |  |
 | `SimpleGraph.Walk.IsCycle` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Paths.lean`, line 83 | `def:graph-cycle` | Mathlib |  |
@@ -5448,6 +5504,10 @@ group.
 | `TensorProduct.inner_tmul` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 69 | `prop:tensor-product-inner-product` | Mathlib |  |
 | `TensorProduct.instInnerProductSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 144 | `prop:tensor-product-inner-product` | Mathlib |  |
 | `TensorProduct.norm_tmul` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 146 | `prop:tensor-product-inner-product` | Mathlib |  |
+| `ThreeGPFree` | Mathlib | def | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 73 | `def:progression-free` | Mathlib |  |
+| `ThreeGPFree.mono` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 84 | `prop:progression-free` | Mathlib |  |
+| `ThreeGPFree.mulRothNumber_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 287 | `prop:roth-number` | Mathlib |  |
+| `ThreeGPFree.prod` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 99 | `prop:progression-free` | Mathlib |  |
 | `TietzeExtension` | Mathlib | class | `Mathlib/Topology/TietzeExtension.lean`, line 56 | `def:tietze-extension-property` | Mathlib |  |
 | `TietzeExtension.of_homeo` | Mathlib | theorem | `Mathlib/Topology/TietzeExtension.lean`, line 153 | `prop:tietze-extension-property` | Mathlib |  |
 | `TietzeExtension.of_retract` | Mathlib | theorem | `Mathlib/Topology/TietzeExtension.lean`, line 141 | `prop:tietze-extension-property` | Mathlib |  |
@@ -6297,6 +6357,11 @@ group.
 | `ZFSet.vonNeumann_of_isSuccPrelimit` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/VonNeumann.lean`, line 127 | `thm:von-neumann-hierarchy` | Mathlib |  |
 | `ZFSet.vonNeumann_subset_vonNeumann_iff` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/VonNeumann.lean`, line 98 | `thm:von-neumann-hierarchy` | Mathlib |  |
 | `ZFSet.vonNeumann_zero` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/VonNeumann.lean`, line 116 | `thm:von-neumann-hierarchy` | Mathlib |  |
+| `ZMod.cauchy_davenport` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CauchyDavenport.lean`, line 198 | `thm:cauchy-davenport` | Mathlib |  |
+| `ZMod.erdos_ginzburg_ziv` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean`, line 182 | `lem:erdos-ginzburg-ziv-prime`, `thm:erdos-ginzburg-ziv` | Mathlib |  |
+| `ZMod.erdos_ginzburg_ziv_multiset` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean`, line 199 | `lem:erdos-ginzburg-ziv-prime` | Mathlib |  |
+| `ZMod.minOrder` | Mathlib | lemma | `Mathlib/GroupTheory/Order/Min.lean`, line 91 | `prop:minimal-order` | Mathlib |  |
+| `ZMod.minOrder_of_prime` | Mathlib | lemma | `Mathlib/GroupTheory/Order/Min.lean`, line 107 | `prop:minimal-order` | Mathlib |  |
 | `ZeroAtInftyContinuousMap` | Mathlib | structure | `Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean`, line 45 | `def:vanishing-at-infinity` | Mathlib |  |
 | `ZeroAtInftyContinuousMap.ContinuousMap.liftZeroAtInfty` | Mathlib | def | `Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean`, line 140 | `prop:vanishing-at-infinity` | Mathlib |  |
 | `ZeroAtInftyContinuousMap.comp` | Mathlib | def | `Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean`, line 601 | `prop:vanishing-at-infinity` | Mathlib |  |
@@ -6329,6 +6394,8 @@ group.
 | `ack_succ_right_le_ack_succ_left` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 223 | `prop:ackermann-function-basic` | Mathlib |  |
 | `ack_three` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 93 | `prop:ackermann-function-basic` | Mathlib |  |
 | `ack_two` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 87 | `prop:ackermann-function-basic` | Mathlib |  |
+| `addRothNumber_Ico` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 439 | `prop:roth-number-integers` | Mathlib |  |
+| `add_eq_univ_of_one_le_schirelmannDensity_add_schnirelmannDensity` | Mathlib | theorem | `Mathlib/Combinatorics/Schnirelmann.lean`, line 297 | `thm:schnirelmann-density-sum-one` | Mathlib |  |
 | `add_lt_ack` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 156 | `prop:ackermann-function-basic` | Mathlib |  |
 | `antilipschitzWith_iff_le_mul_dist` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 70 | `def:lipschitz-map` | Mathlib |  |
 | `archimedean_iff_nat_lt` | Mathlib | theorem | `Mathlib/Algebra/Order/Archimedean/Basic.lean`, line 312 | `prop:archimedean-infinitesimals` | Mathlib |  |
@@ -6374,6 +6441,9 @@ group.
 | `cauchySeq_tendsto_of_complete` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 430 | `def:cauchy-sequence`, `thm:complete-criteria`, `thm:sequential-completeness` | Mathlib |  |
 | `cauchySeq_tendsto_of_isComplete` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 435 | `thm:complete-uniform-criteria` | Mathlib |  |
 | `cauchy_comap_uniformSpace` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 108 | `prop:cauchy-filters` | Mathlib |  |
+| `cauchy_davenport_minOrder_mul` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CauchyDavenport.lean`, line 116 | `cor:cauchy-davenport-torsion-free`, `thm:cauchy-davenport-groups` | Mathlib |  |
+| `cauchy_davenport_mul_of_linearOrder_isCancelMul` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CauchyDavenport.lean`, line 210 | `prop:cauchy-davenport-ordered` | Mathlib |  |
+| `cauchy_davenport_of_isMulTorsionFree` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CauchyDavenport.lean`, line 189 | `cor:cauchy-davenport-torsion-free` | Mathlib |  |
 | `cauchy_iInf_uniformSpace'` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 103 | `prop:cauchy-filters` | Mathlib |  |
 | `cauchy_nhds` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 77 | `prop:cauchy-filters` | Mathlib |  |
 | `cauchy_pi_iff'` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Pi.lean`, line 99 | `prop:cauchy-filters` | Mathlib |  |
@@ -6534,6 +6604,9 @@ group.
 | `continuous_ultrafilter_extend` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 191 | `thm:ultrafilter-extension` | Mathlib |  |
 | `convexHull_union_neg_eq_absConvexHull` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/AbsConvex.lean`, line 323 | `prop:balanced-hulls` | Mathlib |  |
 | `convex_setOfPred_holderWith` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Holder.lean`, line 322 | `prop:holder-exponents` | Mathlib |  |
+| `cornersTheoremBound` | Mathlib | def | `Mathlib/Combinatorics/Additive/Corner/Roth.lean`, line 74 | `thm:corners-groups` | Mathlib |  |
+| `corners_theorem` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/Corner/Roth.lean`, line 79 | `thm:corners-groups` | Mathlib |  |
+| `corners_theorem_nat` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/Corner/Roth.lean`, line 100 | `thm:corners` | Mathlib |  |
 | `countableInterFilter_residual` | Mathlib | instance | `Mathlib/Topology/GDelta/Basic.lean`, line 176 | `prop:comeagre` | Mathlib |  |
 | `countable_cover_nhds` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 585 | `prop:lindelof-spaces` | Mathlib |  |
 | `countable_ofPred_isolated_subtype` | Mathlib | theorem | `Mathlib/Topology/Order/Separable.lean`, line 90 | `thm:order-topology-countability` | Mathlib |  |
@@ -6839,6 +6912,7 @@ group.
 | `isConnected_connectedComponent` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 541 | `prop:connected-components` | Mathlib |  |
 | `isConnected_iff_connectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 808 | `def:connected-space` | Mathlib |  |
 | `isConnected_univ_pi` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 483 | `thm:products-connected-spaces` | Mathlib |  |
+| `isCornerFree_image` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Corner/Defs.lean`, line 98 | `prop:corner-free-freiman` | Mathlib |  |
 | `isCountablyCompact_iff_countable_open_cover` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 127 | `def:countably-compact`, `thm:countably-compact-criteria` | Mathlib |  |
 | `isCountablyCompact_iff_countablyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 217 | `prop:countably-compact-sets` | Mathlib |  |
 | `isCountablyCompact_iff_infinite_subset_has_accPt` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 324 | `thm:countably-compact-criteria` | Mathlib |  |
@@ -6888,6 +6962,7 @@ group.
 | `isMeagre_iff_countable_union_isNowhereDense` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 329 | `def:baire-property`, `prop:comeagre` | Mathlib |  |
 | `isMeagre_iff_eq_countable_union_isNowhereDense` | Mathlib | theorem | `Mathlib/Topology/GDelta/Basic.lean`, line 343 | `prop:meagre` | Mathlib |  |
 | `isMinimal_iff_isClosed_smul_invariant` | Mathlib | theorem | `Mathlib/Dynamics/Minimal.lean`, line 100 | `prop:minimal-action` | Mathlib |  |
+| `isMulFreimanHom_const` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 269 | `prop:freiman-homomorphism` | Mathlib |  |
 | `isNowhereDense_empty` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 208 | `prop:nowhere-dense` | Mathlib |  |
 | `isNowhereDense_iff_disjoint` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 267 | `prop:nowhere-dense` | Mathlib |  |
 | `isNowhereDense_iff_forall_notMem_nhds` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 274 | `prop:nowhere-dense` | Mathlib |  |
@@ -6980,6 +7055,7 @@ group.
 | `le_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 206 | `prop:implication-rules` | Mathlib |  |
 | `le_himp_iff` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 193 | `def:heyting-algebra`, `prop:heyting-adjunction` | Mathlib |  |
 | `le_iff_nhds` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 672 | `prop:finer-topology` | Mathlib |  |
+| `le_mulRothNumber_product` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 314 | `prop:roth-number` | Mathlib |  |
 | `le_nhds_iff_adhp_of_cauchy` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 148 | `prop:cauchy-filters` | Mathlib |  |
 | `le_nhds_of_cauchy_adhp` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 140 | `prop:cauchy-sequences` | Mathlib |  |
 | `le_of_tendsto_of_tendsto` | Mathlib | theorem | `Mathlib/Topology/Order/OrderClosed.lean`, line 453 | `prop:closed-order-criteria` | Mathlib |  |
@@ -7062,6 +7138,10 @@ group.
 | `metricSpacePi` | Mathlib | instance | `Mathlib/Topology/MetricSpace/Basic.lean`, line 159 | `prop:finite-product-metric` | Mathlib |  |
 | `minimal_nonempty_closed_eq_singleton` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 163 | `prop:t0-spaces` | Mathlib |  |
 | `minimal_nonempty_open_eq_singleton` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 186 | `prop:t0-spaces` | Mathlib |  |
+| `mulRothNumber` | Mathlib | def | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 263 | `def:roth-number` | Mathlib |  |
+| `mulRothNumber_le` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 271 | `prop:roth-number` | Mathlib |  |
+| `mulRothNumber_spec` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 274 | `prop:roth-number` | Mathlib |  |
+| `mulRothNumber_union_le` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 302 | `prop:roth-number` | Mathlib |  |
 | `mulTSupport` | Mathlib | def | `Mathlib/Topology/Algebra/Support.lean`, line 49 | `def:function-support` | Mathlib |  |
 | `mul_kstar_le_self` | Mathlib | theorem | `Mathlib/Algebra/Order/Kleene.lean`, line 181 | `prop:language-operations` | Mathlib |  |
 | `nhds` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 131 | `def:neighbourhood` | Mathlib |  |
@@ -7196,8 +7276,28 @@ group.
 | `resolventSet` | Mathlib | def | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 64 | `def:operator-spectrum`, `def:spectrum` | Mathlib |  |
 | `riesz_lemma` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/RieszLemma.lean`, line 44 | `lem:riesz-lemma` | Mathlib |  |
 | `riesz_lemma_of_lt_one` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/RieszLemma.lean`, line 124 | `lem:riesz-lemma` | Mathlib |  |
+| `rothNumberNat` | Mathlib | def | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 407 | `def:roth-number`, `prop:roth-number-integers` | Mathlib |  |
+| `rothNumberNat_add_le` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 429 | `prop:roth-number-integers` | Mathlib |  |
+| `rothNumberNat_isLittleO_id` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/Corner/Roth.lean`, line 189 | `cor:roth-number-density` | Mathlib |  |
+| `rothNumberNat_le` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 413 | `prop:roth-number-integers` | Mathlib |  |
+| `roth_3ap_theorem` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/Corner/Roth.lean`, line 133 | `thm:roth-groups` | Mathlib |  |
+| `roth_3ap_theorem_nat` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/Corner/Roth.lean`, line 158 | `thm:roth` | Mathlib |  |
 | `sInfHom.continuous` | Mathlib | lemma | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 505 | `prop:upper-topology-suprema` | Mathlib |  |
 | `sSupHom.continuous` | Mathlib | lemma | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 524 | `prop:upper-topology-suprema` | Mathlib |  |
+| `schnirelmannDensity` | Mathlib | def | `Mathlib/Combinatorics/Schnirelmann.lean`, line 55 | `def:schnirelmann-density` | Mathlib |  |
+| `schnirelmannDensity_congr'` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 159 | `prop:schnirelmann-density` | Mathlib |  |
+| `schnirelmannDensity_eq_one_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 119 | `prop:schnirelmann-density` | Mathlib |  |
+| `schnirelmannDensity_eq_zero_of_one_notMem` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 110 | `prop:schnirelmann-density` | Mathlib |  |
+| `schnirelmannDensity_finite` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 211 | `prop:schnirelmann-density-examples` | Mathlib |  |
+| `schnirelmannDensity_le_of_notMem` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 97 | `prop:schnirelmann-density` | Mathlib |  |
+| `schnirelmannDensity_le_of_subset` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 114 | `prop:schnirelmann-density` | Mathlib |  |
+| `schnirelmannDensity_le_one` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 90 | `prop:schnirelmann-density` | Mathlib |  |
+| `schnirelmannDensity_mul_le_card_filter` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 73 | `prop:schnirelmann-density` | Mathlib |  |
+| `schnirelmannDensity_nonneg` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 62 | `prop:schnirelmann-density` | Mathlib |  |
+| `schnirelmannDensity_setOfPred_Odd` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 282 | `prop:schnirelmann-density-examples` | Mathlib |  |
+| `schnirelmannDensity_setOfPred_even` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 217 | `prop:schnirelmann-density-examples` | Mathlib |  |
+| `schnirelmannDensity_setOfPred_modeq_one` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 272 | `prop:schnirelmann-density-examples` | Mathlib |  |
+| `schnirelmannDensity_setOfPred_prime` | Mathlib | lemma | `Mathlib/Combinatorics/Schnirelmann.lean`, line 223 | `prop:schnirelmann-density-examples` | Mathlib |  |
 | `secondCountable_of_proper` | Mathlib | instance | `Mathlib/Topology/MetricSpace/ProperSpace.lean`, line 66 | `prop:proper-metric-spaces` | Mathlib |  |
 | `self_mem_nhdsWithin` | Mathlib | theorem | `Mathlib/Topology/NhdsWithin.lean`, line 149 | `prop:neighbourhood-axioms` | Mathlib |  |
 | `separatedNhds_iff_disjoint` | Mathlib | theorem | `Mathlib/Topology/Separation/SeparatedNhds.lean`, line 50 | `prop:separated-by-neighbourhoods` | Mathlib |  |
@@ -7305,6 +7405,12 @@ group.
 | `thickenedIndicator_subset` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 224 | `prop:thickened-indicator` | Mathlib |  |
 | `thickenedIndicator_tendsto_indicator_closure` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 244 | `prop:thickened-indicator` | Mathlib |  |
 | `thickenedIndicator_zero` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 207 | `prop:thickened-indicator` | Mathlib |  |
+| `threeAPFree_frontier` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 61 | `lem:sphere-progression-free` | Mathlib |  |
+| `threeAPFree_sphere` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 75 | `lem:sphere-progression-free` | Mathlib |  |
+| `threeGPFree_empty` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 88 | `prop:progression-free` | Mathlib |  |
+| `threeGPFree_pi` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 104 | `prop:progression-free` | Mathlib |  |
+| `threeGPFree_singleton` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 95 | `prop:progression-free` | Mathlib |  |
+| `threeGPFree_smul_set` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 195 | `prop:progression-free` | Mathlib |  |
 | `toNat` | Mathlib | def | `Mathlib/Computability/Reduce.lean`, line 276 | `prop:many-one-natural-numbers` | Mathlib |  |
 | `toNat_manyOneEquiv` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 297 | `prop:many-one-natural-numbers` | Mathlib |  |
 | `toNat_manyOneReducible` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 282 | `prop:many-one-natural-numbers` | Mathlib |  |

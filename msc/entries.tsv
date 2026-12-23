@@ -97,6 +97,13 @@ stem	primary	secondary	note
 06-order/05-lattice-ordered-groups	06F15	06F20	
 06-order/06-ordered-rings	06F25	13J25	
 06-order/07-lattice-ordered-rings	06F25	16W80	
+11-number-theory/01-cauchy-davenport-theorem	11B13	11P70 20D60	sums of sets modulo a prime number (11P70) and products of sets in finite groups (20D60)
+11-number-theory/02-erdos-ginzburg-ziv-theorem	11B50	11B13	it is proved with the theorem on sumsets (11B13)
+11-number-theory/03-schnirelmann-density	11B05	11B13	additive bases (11B13)
+11-number-theory/04-freiman-homomorphisms	11B30	11B13	the structure of sums of sets (11B13)
+11-number-theory/05-progression-free-sets	11B25	11B30	Freiman homomorphisms (11B30)
+11-number-theory/06-corners-and-roth-theorem	11B25	05C35 11B30	the proof with the triangle removal lemma (05C35); Freiman homomorphisms (11B30)
+11-number-theory/07-behrend-construction	11B25	05C35	a bound for the triangle removal lemma (05C35)
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
