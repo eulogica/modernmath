@@ -1228,3 +1228,352 @@ thm:tutte:
       u is larger than the number of elements of u. The theorem says that there is a perfect matching if
       and only if there is no Tutte violator.
     checked: 2026-12-23
+
+# Batch 5 of the import of combinatorics from Mathlib (issue 313).
+
+# 19 Turán's theorem
+
+def:extremal-number:
+  - decl: [SimpleGraph.Free, SimpleGraph.IsExtremal, SimpleGraph.extremalNumber]
+    match: definition
+    note: >-
+      IsExtremal is defined for every property of graphs, and the extremal graphs for H are those for the
+      property H.Free. The extremal number is a supremum of a finite set of natural numbers, so it is 0 if
+      there is no H-free graph.
+    checked: 2026-12-23
+
+prop:extremal-number:
+  - decl: [SimpleGraph.exists_isExtremal_iff_exists, SimpleGraph.card_edgeFinset_le_extremalNumber, SimpleGraph.IsContained.of_extremalNumber_lt_card_edgeFinset, SimpleGraph.IsContained.extremalNumber_le, SimpleGraph.extremalNumber_congr_right, SimpleGraph.extremalNumber_le_choose_two, SimpleGraph.card_edgeFinset_deleteIncidenceSet_le_extremalNumber]
+    match: same
+    note: >-
+      The first declaration says that there is an extremal graph for a property if and only if some graph
+      has the property. The next two declarations are (2), the following two are (3), and then come (4)
+      and (5). In the last one the edges at v are deleted, but v is kept.
+    checked: 2026-12-23
+
+def:turan-graph:
+  - decl: [SimpleGraph.turanGraph, SimpleGraph.turanNumber]
+    match: definition
+    note: >-
+      The parameters are in the order n, r. For r = 0 the graph is the complete graph.
+    checked: 2026-12-23
+
+prop:turan-graph:
+  - decl: [SimpleGraph.turanGraph_eq_top, SimpleGraph.turanGraph_cliqueFree]
+    match: partial
+    note: >-
+      The declarations are (4) and the second assertion of (3). The sizes of the parts and the uniqueness
+      are not stated separately. They are contained in the proof of Turán's theorem.
+    checked: 2026-12-23
+
+prop:turan-number:
+  - decl: [SimpleGraph.turanNumber_eq, SimpleGraph.mul_turanNumber_le, SimpleGraph.turanNumber_two, SimpleGraph.turanNumber_three]
+    match: partial
+    note: >-
+      The declarations are (1), (2), and (3), with integer division in (1) and (3). When equality holds in
+      (2) is not stated.
+    checked: 2026-12-23
+
+lem:vertex-duplication:
+  - decl: [SimpleGraph.replaceVertex, SimpleGraph.card_edgeFinset_replaceVertex_of_not_adj, SimpleGraph.CliqueFree.replaceVertex]
+    match: same
+    note: >-
+      G.replaceVertex s t is the graph in which the vertex t is replaced by a copy of s. The last
+      declaration needs no assumption on s and t.
+    checked: 2026-12-23
+
+prop:extremal-graphs-multipartite:
+  - decl: [SimpleGraph.IsTuranMaximal, SimpleGraph.IsTuranMaximal.degree_eq_of_not_adj, SimpleGraph.IsTuranMaximal.not_adj_trans, SimpleGraph.IsTuranMaximal.equivalence_not_adj, SimpleGraph.IsTuranMaximal.isEquipartition, SimpleGraph.IsTuranMaximal.card_parts]
+    match: same
+    note: >-
+      IsTuranMaximal r says that the graph has the largest number of edges among the graphs with the same
+      vertices and without a clique with r + 1 elements. The last three declarations are (3). The number
+      of nonempty parts is the minimum of r and the number of vertices.
+    checked: 2026-12-23
+
+thm:turan:
+  - decl: [SimpleGraph.extremalNumber_top, SimpleGraph.card_edgeFinset_eq_extremalNumber_top_iff_nonempty_iso_turanGraph, SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph]
+    match: same
+    note: >-
+      The complete graph ⊤ has a finite set α of vertices, so its number of elements is r + 1. The last
+      declaration is the theorem in terms of IsTuranMaximal.
+    checked: 2026-12-23
+
+cor:turan-bound:
+  - decl: [SimpleGraph.CliqueFree.card_edgeFinset_le, SimpleGraph.mul_turanNumber_le]
+    match: partial
+    note: >-
+      The two declarations together give the bound. When equality holds is not stated.
+    checked: 2026-12-23
+
+cor:mantel:
+  - decl: [SimpleGraph.CliqueFree.card_edgeFinset_le, SimpleGraph.turanNumber_two, SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph]
+    match: partial
+    note: >-
+      The case r = 2 of Turán's theorem is not stated separately. The first two declarations give the
+      bound, and the last one gives the graphs for which equality holds.
+    checked: 2026-12-23
+
+# 20 The Andrásfai-Erdős-Sós theorem
+
+def:maximal-clique-free-graph:
+  - decl: SimpleGraph.CliqueFree
+    match: definition
+    note: >-
+      There is no name for these graphs, and the declaration only says that a graph has no clique with n
+      elements. The graphs are those with Maximal (fun H ↦ H.CliqueFree m) G, which means that no graph
+      with the same vertices and with more edges is without a clique with m elements.
+    checked: 2026-12-23
+
+def:five-wheel-like:
+  - decl: SimpleGraph.IsFiveWheelLike
+    match: definition
+    note: >-
+      The cliques s and t have r elements there, so the number r of Mathlib is r - 1 here. The sets s and
+      t are the sets Q₁ and Q₂.
+    checked: 2026-12-23
+
+prop:five-wheel-like-existence:
+  - decl: [SimpleGraph.exists_isFiveWheelLike_of_maximal_cliqueFree_not_isCompleteMultipartite, SimpleGraph.IsFiveWheelLike.card_inter_lt_of_cliqueFree]
+    match: same
+    note: >-
+      The number r of Mathlib is r - 1 here. A graph is called complete multipartite if non-adjacency is
+      transitive. The second declaration gives k ≤ r - 2.
+    checked: 2026-12-23
+
+prop:five-wheel-like-colouring:
+  - decl: [SimpleGraph.IsFiveWheelLike.not_colorable_succ, SimpleGraph.colorable_iff_isCompleteMultipartite_of_maximal_cliqueFree]
+    match: same
+    note: >-
+      In the first declaration the number r of Mathlib is r - 1 here.
+    checked: 2026-12-23
+
+prop:five-wheel-like-degree:
+  - decl: SimpleGraph.IsFiveWheelLike.minDegree_le_of_cliqueFree_fiveWheelLikeFree_succ
+    match: same
+    note: >-
+      The number r of Mathlib is r - 1 here. The bound is stated with integer division, which is
+      equivalent because the minimum degree is an integer.
+    checked: 2026-12-23
+
+thm:andrasfai-erdos-sos:
+  - decl: SimpleGraph.colorable_of_cliqueFree_lt_minDegree
+    match: same
+    note: >-
+      The hypothesis is stated with integer division, which is equivalent because the minimum degree is an
+      integer. The theorem also holds for r ≤ 1, where 3 * r - 4 is 0.
+    checked: 2026-12-23
+
+# 21 The Erdős-Stone theorem
+
+prop:extremal-number-monotone:
+  - decl: SimpleGraph.antitoneOn_extremalNumber_div_choose_two
+    match: same
+    note: >-
+      The declaration says that the function is antitone on the set of the integers n ≥ 2.
+    checked: 2026-12-23
+
+def:turan-density:
+  - decl: [SimpleGraph.turanDensity, SimpleGraph.tendsto_turanDensity]
+    match: definition
+    note: >-
+      The second declaration says that the limit exists.
+    checked: 2026-12-23
+
+prop:turan-density:
+  - decl: [SimpleGraph.isGLB_turanDensity, SimpleGraph.turanDensity_le_extremalNumber_div_choose_two, SimpleGraph.turanDensity_nonneg, SimpleGraph.turanDensity_le_one, SimpleGraph.eventually_isContained_of_card_edgeFinset, SimpleGraph.isEquivalent_extremalNumber]
+    match: partial
+    note: >-
+      The first two declarations are (1), the next two are (2), and the last two are (4) and (5). The
+      assertion (3) is not stated.
+    checked: 2026-12-23
+
+def:complete-equipartite-graph:
+  - decl: [SimpleGraph.completeEquipartiteGraph, SimpleGraph.CompleteEquipartiteSubgraph, SimpleGraph.completeEquipartiteGraph_isContained_iff]
+    match: definition
+    note: >-
+      The vertices are the pairs in Fin r × Fin t. The last two declarations describe the copies of this
+      graph in a graph G by r pairwise disjoint sets of t vertices.
+    checked: 2026-12-23
+
+prop:complete-equipartite-graph:
+  - decl: [SimpleGraph.completeEquipartiteGraph.turanGraph, SimpleGraph.degree_completeEquipartiteGraph, SimpleGraph.card_edgeFinset_completeEquipartiteGraph, SimpleGraph.completeEquipartiteGraph_colorable, SimpleGraph.Colorable.of_hom, SimpleGraph.isContained_completeEquipartiteGraph_of_colorable]
+    match: same
+    note: >-
+      The first three declarations are (1), and the others are (2). The fourth and the fifth one together
+      say that the graphs isomorphic to a subgraph of K_r(t) are r-colourable. The last one is the other
+      direction, under the weaker assumption that no colour class has more than t elements.
+    checked: 2026-12-23
+
+thm:erdos-stone-minimum-degree:
+  - decl: SimpleGraph.eventually_completeEquipartiteGraph_isContained_of_minDegree
+    match: same
+    note: >-
+      The vertices of G are the elements of Fin n. The numbers r and t may be 0.
+    checked: 2026-12-23
+
+# 22 The Zarankiewicz problem
+
+def:zarankiewicz-number:
+  - decl: SimpleGraph.zarankiewicz
+    match: definition
+    note: >-
+      The parts of the bipartite graphs are Fin m and Fin n. Both positions of the complete bipartite
+      graph are forbidden.
+    checked: 2026-12-23
+
+prop:zarankiewicz-number:
+  - decl: [SimpleGraph.zarankiewicz_le_extremalNumber, SimpleGraph.two_mul_extremalNumber_le_zarankiewicz_symm]
+    match: same
+    note: >-
+      The first declaration is (1) and the second inequality of (2).
+    checked: 2026-12-23
+
+# 23 Szemerédi's regularity lemma
+
+def:edge-density:
+  - decl: [SimpleGraph.interedges, SimpleGraph.edgeDensity]
+    match: definition
+    note: >-
+      The edge density is a rational number. Both notions are defined more generally for relations in the
+      same file.
+    checked: 2026-12-23
+
+prop:edge-density:
+  - decl: [SimpleGraph.edgeDensity_comm, SimpleGraph.edgeDensity_nonneg, SimpleGraph.edgeDensity_le_one, Rel.card_interedges_finpartition, Rel.abs_edgeDensity_sub_edgeDensity_le_two_mul]
+    match: same
+    note: >-
+      The first three declarations are (1). The fourth one is the first equality of (2), from which the
+      formula for the density follows by division. The last one is (3), for every δ ≥ 0. The last two are
+      stated for relations.
+    checked: 2026-12-23
+
+def:uniform-pair:
+  - decl: SimpleGraph.IsUniform
+    match: definition
+    note: >-
+      The definition makes sense for every ε, but there are uniform pairs only for ε > 0.
+    checked: 2026-12-23
+
+prop:uniform-pair:
+  - decl: [SimpleGraph.IsUniform.symm, SimpleGraph.IsUniform.mono, SimpleGraph.isUniform_one, SimpleGraph.isUniform_singleton]
+    match: same
+    note: >-
+      The declarations are the four assertions. For (3) one also needs the second declaration.
+    checked: 2026-12-23
+
+def:uniform-partition:
+  - decl: [Finpartition.IsEquipartition, Finpartition.IsUniform]
+    match: definition
+    note: >-
+      Partitions of finite sets are given by the type Finpartition. The second definition is for a
+      partition of a finite set of vertices of a graph.
+    checked: 2026-12-23
+
+prop:uniform-partition:
+  - decl: [Finpartition.IsEquipartition.card_parts_eq_average, Finpartition.IsEquipartition.card_large_parts_eq_mod, Finpartition.exists_equipartition_card_eq, Finpartition.IsUniform.mono, Finpartition.isUniform_one, Finpartition.bot_isUniform, Finpartition.bot_isEquipartition]
+    match: same
+    note: >-
+      The first three declarations are (1). The second one says that the number of parts with more than ⌊n
+      / k⌋ elements is the remainder of the division of n by k. The next one is (2), which one also needs
+      for (3), and the last two are (4). The partition into sets with one element is ⊥.
+    checked: 2026-12-23
+
+lem:equitable-refinement:
+  - decl: [Finpartition.equitabilise, Finpartition.card_eq_of_mem_parts_equitabilise, Finpartition.card_filter_equitabilise_small, Finpartition.card_filter_equitabilise_big, Finpartition.card_parts_equitabilise_subset_le]
+    match: same
+    note: >-
+      The first declaration is the partition Q, and the others give its properties.
+    checked: 2026-12-23
+
+def:partition-energy:
+  - decl: Finpartition.energy
+    match: definition
+    note: >-
+      The energy is a rational number. The sum is over the ordered pairs of different parts.
+    checked: 2026-12-23
+
+prop:partition-energy:
+  - decl: [Finpartition.energy_nonneg, Finpartition.energy_le_one]
+    match: same
+    note: >-
+      The two declarations are the two inequalities.
+    checked: 2026-12-23
+
+lem:mean-of-squares:
+  - decl: SzemerediRegularity.add_div_le_sum_sq_div_card
+    match: general
+    note: >-
+      The square of the mean may be replaced by a smaller number d, and the difference of the means by a
+      smaller number x ≥ 0.
+    checked: 2026-12-23
+
+prop:energy-increment:
+  - decl: [SzemerediRegularity.increment, SzemerediRegularity.card_increment, SzemerediRegularity.increment_isEquipartition, SzemerediRegularity.energy_increment]
+    match: same
+    note: >-
+      The first declaration is the partition Q. The others say that it has k * 4 ^ k parts, that it is an
+      equipartition, and that its energy is as large as asserted.
+    checked: 2026-12-23
+
+thm:szemeredi-regularity:
+  - decl: [szemeredi_regularity, SzemerediRegularity.bound, SzemerediRegularity.initialBound, SzemerediRegularity.stepBound]
+    match: same
+    note: >-
+      The number M of the theorem is bound ε l, the number k₀ is initialBound ε l, and the map k ↦ k * 4 ^
+      k is stepBound.
+    checked: 2026-12-23
+
+# 24 The triangle removal lemma
+
+thm:triangle-counting:
+  - decl: [SimpleGraph.triangle_counting', SimpleGraph.triangle_counting]
+    match: same
+    note: >-
+      The first declaration counts the triples. The second one counts the triangles if the three sets are
+      pairwise disjoint.
+    checked: 2026-12-23
+
+def:locally-linear-graph:
+  - decl: [SimpleGraph.EdgeDisjointTriangles, SimpleGraph.LocallyLinear]
+    match: definition
+    note: >-
+      The definitions are the same as here.
+    checked: 2026-12-23
+
+prop:locally-linear-graph:
+  - decl: [SimpleGraph.EdgeDisjointTriangles.card_edgeFinset_le, SimpleGraph.LocallyLinear.card_edgeFinset]
+    match: same
+    note: >-
+      The two declarations are the two assertions.
+    checked: 2026-12-23
+
+def:far-from-triangle-free:
+  - decl: SimpleGraph.FarFromTriangleFree
+    match: definition
+    note: >-
+      The definition uses the notion DeleteFar for the property of having no clique with three elements.
+    checked: 2026-12-23
+
+prop:far-from-triangle-free:
+  - decl: [SimpleGraph.FarFromTriangleFree.mono, SimpleGraph.FarFromTriangleFree.cliqueFinset_nonempty, SimpleGraph.FarFromTriangleFree.lt_half, SimpleGraph.farFromTriangleFree_of_disjoint_triangles]
+    match: same
+    note: >-
+      The declarations are the four assertions.
+    checked: 2026-12-23
+
+lem:reduced-graph:
+  - decl: [SimpleGraph.regularityReduced, SimpleGraph.regularityReduced_edges_card_aux]
+    match: same
+    note: >-
+      The reduced graph is regularityReduced P (ε / 8) (ε / 4). In the second declaration both sides of
+      the inequality are multiplied by 2.
+    checked: 2026-12-23
+
+thm:triangle-removal:
+  - decl: [SimpleGraph.triangle_removal, SimpleGraph.FarFromTriangleFree.le_card_cliqueFinset, SimpleGraph.triangleRemovalBound, SimpleGraph.triangleRemovalBound_pos]
+    match: same
+    note: >-
+      The first two declarations are the two formulations. The number δ is triangleRemovalBound ε, and the
+      last declaration says that it is positive.
+    checked: 2026-12-23
