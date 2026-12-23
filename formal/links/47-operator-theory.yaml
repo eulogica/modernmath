@@ -1109,3 +1109,94 @@ prop:self-adjoint-closed:
       self-adjointness does not assume a dense domain, and its proof first
       derives one with IsSelfAdjoint.dense_domain.
     checked: 2026-12-17
+
+def:hilbert-tensor-product:
+  - decl: [TensorProduct.instInnerProductSpace, TensorProduct.inner_tmul]
+    match: partial
+    note: >-
+      Mathlib works with the algebraic tensor product E ⊗[𝕜] F, which it does not
+      complete. These declarations are its inner product, and Mathlib's completion
+      of an inner product space is that of
+      Proposition~\ref{prop:hilbert-completion}; the completion of a tensor
+      product has no name of its own.
+    checked: 2026-12-23
+
+prop:elementary-tensors:
+  - decl: [TensorProduct.norm_tmul, TensorProduct.mkL, TensorProduct.continuous_tmul, TensorProduct.ext_iff_inner_left, TensorProduct.ext_iff_inner_right]
+    match: partial
+    note: >-
+      Mathlib works with the algebraic tensor product E ⊗[𝕜] F, which it does not
+      complete. The bilinear map (x, y) ↦ x ⊗ₜ y is continuous (mkL and
+      continuous_tmul), and an element is determined by its inner products with
+      the elementary tensors (ext_iff_inner_left and ext_iff_inner_right). The
+      estimate of (1), the statements on sets with dense linear spans, and (4) are
+      not stated.
+    checked: 2026-12-23
+
+prop:tensor-canonical-unitaries:
+  - decl: [TensorProduct.commIsometry, TensorProduct.lidIsometry, TensorProduct.ridIsometry, TensorProduct.assocIsometry]
+    match: partial
+    note: >-
+      Mathlib works with the algebraic tensor product E ⊗[𝕜] F, which it does not
+      complete. These are the linear isometric equivalences between algebraic
+      tensor products whose extensions to the completions are the unitary
+      operators of the statement.
+    checked: 2026-12-23
+
+prop:tensor-orthonormal-basis:
+  - decl: [Orthonormal.tmul, Orthonormal.basisTensorProduct, OrthonormalBasis.tensorProduct, OrthonormalBasis.tensorProduct_apply, OrthonormalBasis.tensorProduct_repr_tmul_apply]
+    match: partial
+    note: >-
+      The products of the members of two orthonormal families are orthonormal
+      (Orthonormal.tmul), and for finite orthonormal bases they form an
+      orthonormal basis (OrthonormalBasis.tensorProduct), with the coordinates of
+      (1). Mathlib works with the algebraic tensor product E ⊗[𝕜] F, which it does
+      not complete. The case of infinite orthonormal bases of Hilbert spaces is
+      not stated.
+    checked: 2026-12-23
+
+thm:tensor-product-operators:
+  - decl: [TensorProduct.mapL, TensorProduct.mapL_tmul, TensorProduct.norm_mapL_le, ContinuousLinearMap.rTensor, ContinuousLinearMap.lTensor, ContinuousLinearMap.norm_rTensor_le, ContinuousLinearMap.norm_lTensor_le]
+    match: partial
+    note: >-
+      Mathlib works with the algebraic tensor product E ⊗[𝕜] F, which it does not
+      complete. mapL f g is the bounded operator x ⊗ y ↦ f x ⊗ g y between
+      algebraic tensor products of inner product spaces, with ‖mapL f g‖ ≤ ‖f‖ ‖g‖
+      (norm_mapL_le); it is made of the operators f ⊗ I (rTensor) and I ⊗ g
+      (lTensor). The equality of the norms is not stated.
+    checked: 2026-12-23
+
+prop:tensor-operator-rules:
+  - decl: [TensorProduct.mapL_add_left, TensorProduct.mapL_add_right, TensorProduct.mapL_smul_left, TensorProduct.mapL_smul_right, TensorProduct.mapL_comp, TensorProduct.mapL_id_id, TensorProduct.mapL_pow, ContinuousLinearMap.lTensor_comp_rTensor, ContinuousLinearMap.rTensor_comp_lTensor, TensorProduct.adjoint_mapL, TensorProduct.adjoint_map, TensorProduct.congrL, TensorProduct.symm_congrL]
+    match: partial
+    note: >-
+      Mathlib works with the algebraic tensor product E ⊗[𝕜] F, which it does not
+      complete. Items (1) to (4) for the operators mapL between algebraic tensor
+      products, except that S ⊗ T vanishes only if S or T does. The formula for
+      the adjoint (adjoint_mapL) supposes that the algebraic tensor products are
+      complete; adjoint_map is the case of finite-dimensional spaces. Item (4) is
+      congrL, for continuous linear equivalences, with symm_congrL. Item (5) is
+      not stated.
+    checked: 2026-12-23
+
+prop:tensor-operator-classes:
+  - decl: [TensorProduct.inner_map_map, TensorProduct.mapIsometry, TensorProduct.congrIsometry, TensorProduct.mapInclIsometry, LinearIsometry.lTensor, LinearIsometry.rTensor]
+    match: partial
+    note: >-
+      Mathlib works with the algebraic tensor product E ⊗[𝕜] F, which it does not
+      complete. Item (1) for linear isometries (mapIsometry) and linear isometric
+      equivalences (congrIsometry) between algebraic tensor products, and the
+      isometry of (3) for two submodules (mapInclIsometry). Item (2) and the
+      projection of (3) are not stated.
+    checked: 2026-12-23
+
+cor:kronecker-product:
+  - decl: TensorProduct.toMatrix_map
+    match: general
+    note: >-
+      For linear maps between modules with finite bases over a commutative ring R,
+      the matrix of TensorProduct.map f g in the bases bM.tensorProduct bN and
+      bM'.tensorProduct bN' is the Kronecker product ⊗ₖ of the matrices of f and
+      g. Orthonormal bases are not needed. In finite dimension the algebraic
+      tensor product is the Hilbert tensor product.
+    checked: 2026-12-23

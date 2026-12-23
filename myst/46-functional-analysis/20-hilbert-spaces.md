@@ -1165,8 +1165,8 @@ closed convex sets, and the proof of {prf:ref}`thm-lax-milgram` is the direct ar
 book adds (Section 5.3 of {cite}`Brezis2011`). The tensor product of two Hilbert spaces is the
 subject of the second chapter of a paper of Murray and von Neumann of 1936, where it is called
 the direct product (Chapter II of {cite}`MurrayvonNeumann1936`). The inner product of
-{prf:ref}`prop-tensor-product-inner-product` is the one on the algebraic tensor product, which
-is not completed here.
+{prf:ref}`prop-tensor-product-inner-product` is the one on the algebraic tensor product, whose
+completion is the subject of [](#sec-tensor-products-operators).
 
 The text follows the books of Davidson {cite:p}`Davidson2025` and Brezis {cite:p}`Brezis2011`.
 Inner product spaces that need not be complete, Hilbert sums, and orthogonal families of

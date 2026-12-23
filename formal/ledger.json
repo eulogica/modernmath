@@ -7813,6 +7813,188 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ClosedSubmodule.inner_real_eq_re_inner",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "lemma",
+  "line": 81,
+  "labels": [
+   "prop:underlying-real-hilbert-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosedSubmodule.involutive_mulI",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "lemma",
+  "line": 142,
+  "labels": [
+   "prop:symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosedSubmodule.mem_symplComp_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "lemma",
+  "line": 102,
+  "labels": [
+   "def:symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosedSubmodule.mulI",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "abbrev",
+  "line": 92,
+  "labels": [
+   "prop:symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosedSubmodule.mulI_inf",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "lemma",
+  "line": 153,
+  "labels": [
+   "prop:symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosedSubmodule.mulI_mulI_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosedSubmodule.mulI_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "prop:symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosedSubmodule.mulI_orthogonal_eq_symplComp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "lemma",
+  "line": 115,
+  "labels": [
+   "prop:symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosedSubmodule.mulI_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "lemma",
+  "line": 149,
+  "labels": [
+   "prop:symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosedSubmodule.mulI_symplComp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "lemma",
+  "line": 126,
+  "labels": [
+   "prop:symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosedSubmodule.symplComp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "abbrev",
+  "line": 97,
+  "labels": [
+   "def:symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosedSubmodule.symplComp_inf",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "lemma",
+  "line": 164,
+  "labels": [
+   "prop:symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosedSubmodule.symplComp_sup",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "lemma",
+  "line": 158,
+  "labels": [
+   "prop:symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ClosedSubmodule.symplComp_symplComp_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "lemma",
+  "line": 146,
+  "labels": [
+   "prop:symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ClusterPt",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -8868,6 +9050,45 @@
   "line": 56,
   "labels": [
    "thm:lefschetz-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.isometryOfOrthonormal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 887,
+  "labels": [
+   "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.isometryOfOrthonormal_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 903,
+  "labels": [
+   "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Complex.orthonormalBasisOneI",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 860,
+  "labels": [
+   "ex:finite-orthonormal-bases"
   ],
   "sha256": null,
   "group": 2,
@@ -11282,6 +11503,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.WOTofCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "def",
+  "line": 434,
+  "labels": [
+   "prop:wot-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.abs",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
@@ -11942,6 +12176,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.lTensor",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 559,
+  "labels": [
+   "thm:tensor-product-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.lTensor_comp_rTensor",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 702,
+  "labels": [
+   "prop:tensor-operator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.le_def",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
@@ -12060,6 +12320,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.norm_lTensor_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 591,
+  "labels": [
+   "thm:tensor-product-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.norm_map_iff_adjoint_comp_self",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
@@ -12093,6 +12366,19 @@
   "line": 508,
   "labels": [
    "prop:hilbert-positive-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.norm_rTensor_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 531,
+  "labels": [
+   "thm:tensor-product-operators"
   ],
   "sha256": null,
   "group": 2,
@@ -12158,6 +12444,32 @@
   "line": 199,
   "labels": [
    "prop:hilbert-adjoint"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.rTensor",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 493,
+  "labels": [
+   "thm:tensor-product-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMap.rTensor_comp_lTensor",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 705,
+  "labels": [
+   "prop:tensor-operator-rules"
   ],
   "sha256": null,
   "group": 2,
@@ -12269,13 +12581,329 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMapWOT",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "structure",
+  "line": 57,
+  "labels": [
+   "def:operator-topologies",
+   "def:weak-operator-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "def",
+  "line": 464,
+  "labels": [
+   "prop:wot-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.continuousAt_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 63,
+  "labels": [
+   "prop:wot-hilbert"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.continuous_dual_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 330,
+  "labels": [
+   "def:weak-operator-topology",
+   "prop:wot-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMapWOT.continuous_iff",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean",
   "kind": "lemma",
   "line": 71,
   "labels": [
-   "prop:adjoint-wot-continuous"
+   "def:operator-topologies",
+   "prop:adjoint-wot-continuous",
+   "prop:wot-hilbert"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.continuous_ofCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 428,
+  "labels": [
+   "prop:wot-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.continuous_of_dual_apply_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 334,
+  "labels": [
+   "prop:wot-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.continuous_postcomp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 499,
+  "labels": [
+   "prop:wot-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.continuous_precomp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 486,
+  "labels": [
+   "prop:wot-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.ext_dual",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 229,
+  "labels": [
+   "prop:wot-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.ext_inner",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 38,
+  "labels": [
+   "prop:wot-hilbert"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.hasBasis_seminorms",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 410,
+  "labels": [
+   "prop:wot-seminorms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.inducingFn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "def",
+  "line": 311,
+  "labels": [
+   "def:weak-operator-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.instContinuousSMul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "instance",
+  "line": 370,
+  "labels": [
+   "prop:wot-seminorms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.instIsTopologicalAddGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "instance",
+  "line": 375,
+  "labels": [
+   "prop:wot-seminorms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.instLocallyConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "instance",
+  "line": 414,
+  "labels": [
+   "prop:wot-seminorms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.instT3Space",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "instance",
+  "line": 359,
+  "labels": [
+   "prop:wot-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.instTopologicalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "instance",
+  "line": 323,
+  "labels": [
+   "def:weak-operator-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.isEmbedding_inducingFn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 342,
+  "labels": [
+   "prop:wot-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.isInducing_inducingFn",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 339,
+  "labels": [
+   "prop:wot-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.le_nhds_iff_forall_dual_apply_le_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 355,
+  "labels": [
+   "prop:wot-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.postcompCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "def",
+  "line": 525,
+  "labels": [
+   "prop:wot-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.precompCLM",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "def",
+  "line": 517,
+  "labels": [
+   "prop:wot-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.seminorm",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "def",
+  "line": 392,
+  "labels": [
+   "prop:wot-seminorms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.seminormFamily",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "def",
+  "line": 402,
+  "labels": [
+   "prop:wot-seminorms"
   ],
   "sha256": null,
   "group": 2,
@@ -12288,7 +12916,48 @@
   "kind": "lemma",
   "line": 83,
   "labels": [
-   "prop:adjoint-wot-continuous"
+   "prop:adjoint-wot-continuous",
+   "prop:wot-hilbert"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.tendsto_iff_forall_dual_apply_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 350,
+  "labels": [
+   "prop:wot-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.tendsto_iff_forall_inner_apply_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 47,
+  "labels": [
+   "def:operator-topologies",
+   "prop:wot-hilbert"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousLinearMapWOT.withSeminorms",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+  "kind": "lemma",
+  "line": 405,
+  "labels": [
+   "prop:wot-seminorms"
   ],
   "sha256": null,
   "group": 2,
@@ -15204,6 +15873,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "DirectSum.IsInternal.collectedOrthonormalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 999,
+  "labels": [
+   "prop:orthonormal-basis-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirectSum.IsInternal.isometryL2OfOrthogonalFamily",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 264,
+  "labels": [
+   "prop:orthonormal-basis-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirectSum.IsInternal.subordinateOrthonormalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 1093,
+  "labels": [
+   "prop:orthonormal-basis-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "DirectedOn",
   "source": "mathlib",
   "file": "Mathlib/Order/Directed.lean",
@@ -17077,6 +17785,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "EuclideanSpace.basisFun",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 789,
+  "labels": [
+   "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanSpace.dist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanSpace.norm_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "EuclideanSpace.orthonormal_single",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ExtremallyDisconnected",
   "source": "mathlib",
   "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
@@ -18053,6 +18813,19 @@
   "line": 474,
   "labels": [
    "thm:riesz-compact-ball"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "FiniteDimensional.orthonormalBasisSingleton",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 1284,
+  "labels": [
+   "ex:finite-orthonormal-bases"
   ],
   "sha256": null,
   "group": 2,
@@ -31783,6 +32556,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "InnerProductSpace.symm_toEuclideanLin_rankOne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 1273,
+  "labels": [
+   "prop:rank-one-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "InnerProductSpace.toDual",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Dual.lean",
@@ -31831,6 +32617,19 @@
   "line": 178,
   "labels": [
    "thm:riesz-frechet"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "InnerProductSpace.toMatrix_rankOne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 1260,
+  "labels": [
+   "prop:rank-one-matrix"
   ],
   "sha256": null,
   "group": 2,
@@ -41241,6 +42040,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearIsometry.extend",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 1161,
+  "labels": [
+   "prop:extension-of-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIsometry.extend_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 1209,
+  "labels": [
+   "prop:extension-of-isometries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearIsometry.inner_map_map",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
@@ -41249,6 +42074,32 @@
   "labels": [
    "prop:orthogonal-family",
    "prop:polarization"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIsometry.lTensor",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 248,
+  "labels": [
+   "prop:tensor-operator-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIsometry.rTensor",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 253,
+  "labels": [
+   "prop:tensor-operator-classes"
   ],
   "sha256": null,
   "group": 2,
@@ -41341,6 +42192,19 @@
   "line": 912,
   "labels": [
    "prop:unitary-conjugation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearIsometryEquiv.toMatrix_mem_unitaryGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 962,
+  "labels": [
+   "prop:matrices-of-isometries"
   ],
   "sha256": null,
   "group": 2,
@@ -42240,6 +43104,19 @@
   "line": 179,
   "labels": [
    "prop:quadratic-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LinearMap.isometryOfOrthonormal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthonormal.lean",
+  "kind": "def",
+  "line": 334,
+  "labels": [
+   "prop:matrices-of-isometries"
   ],
   "sha256": null,
   "group": 2,
@@ -45318,6 +46195,58 @@
   "line": 129,
   "labels": [
    "prop:special-linear-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.mem_unitaryGroup_iff",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "def:unitary-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.mem_unitaryGroup_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "def:unitary-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.orthogonalGroup",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
+  "kind": "abbrev",
+  "line": 319,
+  "labels": [
+   "def:unitary-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Matrix.unitaryGroup",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
+  "kind": "abbrev",
+  "line": 105,
+  "labels": [
+   "def:unitary-matrix"
   ],
   "sha256": null,
   "group": 2,
@@ -49307,6 +50236,19 @@
   "line": 240,
   "labels": [
    "def:chain-partial-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Module.Basis.toOrthonormalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 587,
+  "labels": [
+   "prop:finite-orthonormal-bases"
   ],
   "sha256": null,
   "group": 2,
@@ -59454,6 +60396,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Orthonormal.basisTensorProduct",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 839,
+  "labels": [
+   "prop:tensor-orthonormal-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Orthonormal.exists_hilbertBasis_extension",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
@@ -59461,6 +60416,32 @@
   "line": 628,
   "labels": [
    "thm:orthonormal-basis-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Orthonormal.exists_orthonormalBasis_extension",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 1018,
+  "labels": [
+   "prop:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Orthonormal.exists_orthonormalBasis_extension_of_card_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 1031,
+  "labels": [
+   "prop:finite-orthonormal-bases"
   ],
   "sha256": null,
   "group": 2,
@@ -59525,6 +60506,7 @@
   "kind": "theorem",
   "line": 830,
   "labels": [
+   "prop:tensor-orthonormal-basis",
    "prop:tensor-product-inner-product"
   ],
   "sha256": null,
@@ -59539,6 +60521,318 @@
   "line": 460,
   "labels": [
    "thm:orthonormal-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "structure",
+  "line": 373,
+  "labels": [
+   "prop:orthonormal-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.det_to_matrix_orthonormalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 955,
+  "labels": [
+   "prop:orthonormal-change-of-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.det_to_matrix_orthonormalBasis_real",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 979,
+  "labels": [
+   "prop:orthonormal-change-of-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.equiv",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 822,
+  "labels": [
+   "prop:orthonormal-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.equiv_apply_basis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "lemma",
+  "line": 831,
+  "labels": [
+   "prop:orthonormal-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.map",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 568,
+  "labels": [
+   "prop:orthonormal-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.mk",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 699,
+  "labels": [
+   "prop:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.mkOfOrthogonalEqBot",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 737,
+  "labels": [
+   "prop:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.norm_le_card_mul_iSup_norm_inner",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "lemma",
+  "line": 527,
+  "labels": [
+   "prop:orthonormal-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.orthogonalProjectionOnto_apply_eq_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 542,
+  "labels": [
+   "prop:projection-orthonormal-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/ProdL2.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "prop:orthonormal-basis-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.repr_apply_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 423,
+  "labels": [
+   "prop:orthonormal-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.starProjection_eq_sum_rankOne",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 559,
+  "labels": [
+   "prop:projection-orthonormal-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.sum_inner_mul_inner",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 493,
+  "labels": [
+   "prop:orthonormal-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.sum_rankOne_eq_id",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "lemma",
+  "line": 564,
+  "labels": [
+   "prop:projection-orthonormal-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.sum_repr'",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 486,
+  "labels": [
+   "prop:orthonormal-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.sum_sq_norm_inner_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "lemma",
+  "line": 501,
+  "labels": [
+   "prop:orthonormal-coordinates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.tensorProduct",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 849,
+  "labels": [
+   "prop:tensor-orthonormal-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.tensorProduct_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 856,
+  "labels": [
+   "prop:tensor-orthonormal-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.tensorProduct_repr_tmul_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 865,
+  "labels": [
+   "prop:tensor-orthonormal-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.toBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 465,
+  "labels": [
+   "prop:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.toMatrix_orthonormalBasis_conjTranspose_mul_self",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 924,
+  "labels": [
+   "prop:orthonormal-change-of-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.toMatrix_orthonormalBasis_mem_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 974,
+  "labels": [
+   "prop:orthonormal-change-of-basis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrthonormalBasis.toMatrix_orthonormalBasis_mem_unitary",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 947,
+  "labels": [
+   "prop:orthonormal-change-of-basis"
   ],
   "sha256": null,
   "group": 2,
@@ -60971,6 +62265,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Pi.orthonormalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 657,
+  "labels": [
+   "prop:orthonormal-basis-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Pi.t2Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -61640,7 +62947,9 @@
   "kind": "abbrev",
   "line": 59,
   "labels": [
-   "def:s-topology"
+   "def:operator-topologies",
+   "def:s-topology",
+   "def:weak-operator-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -73015,6 +74324,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "StandardSubspace",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "structure",
+  "line": 178,
+  "labels": [
+   "def:standard-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StandardSubspace.involutive_symplComp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "lemma",
+  "line": 221,
+  "labels": [
+   "prop:standard-symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StandardSubspace.mulI",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "def",
+  "line": 204,
+  "labels": [
+   "prop:standard-symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StandardSubspace.symplComp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "def",
+  "line": 210,
+  "labels": [
+   "prop:standard-symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StandardSubspace.symplComp_symplComp_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+  "kind": "theorem",
+  "line": 218,
+  "labels": [
+   "prop:standard-symplectic-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "StarModule",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Star/Basic.lean",
@@ -74062,6 +75436,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Submodule.finrank_add_finrank_orthogonal",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:orthonormal-basis-direct-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Submodule.inf_orthogonal_eq_bot",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Orthogonal.lean",
@@ -74334,7 +75721,8 @@
   "kind": "def",
   "line": 88,
   "labels": [
-   "prop:orthogonal-decomposition"
+   "prop:orthogonal-decomposition",
+   "prop:orthonormal-basis-direct-sum"
   ],
   "sha256": null,
   "group": 2,
@@ -75836,12 +77224,143 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TensorProduct.adjoint_map",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 726,
+  "labels": [
+   "prop:tensor-operator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.adjoint_mapL",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 708,
+  "labels": [
+   "prop:tensor-operator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.assocIsometry",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 456,
+  "labels": [
+   "prop:tensor-canonical-unitaries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.commIsometry",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 355,
+  "labels": [
+   "prop:tensor-canonical-unitaries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.congrIsometry",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 277,
+  "labels": [
+   "prop:tensor-operator-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.congrL",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 741,
+  "labels": [
+   "prop:tensor-operator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.continuous_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 216,
+  "labels": [
+   "prop:elementary-tensors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.ext_iff_inner_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 186,
+  "labels": [
+   "prop:elementary-tensors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.ext_iff_inner_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:elementary-tensors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.inner_map_map",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 72,
+  "labels": [
+   "prop:tensor-operator-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TensorProduct.inner_tmul",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
   "kind": "theorem",
   "line": 69,
   "labels": [
+   "def:hilbert-tensor-product",
    "prop:tensor-product-inner-product"
   ],
   "sha256": null,
@@ -75855,7 +77374,190 @@
   "kind": "instance",
   "line": 144,
   "labels": [
+   "def:hilbert-tensor-product",
    "prop:tensor-product-inner-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.lidIsometry",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 385,
+  "labels": [
+   "prop:tensor-canonical-unitaries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.mapInclIsometry",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 336,
+  "labels": [
+   "prop:tensor-operator-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.mapIsometry",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 223,
+  "labels": [
+   "prop:tensor-operator-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.mapL",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 625,
+  "labels": [
+   "thm:tensor-product-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.mapL_add_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 646,
+  "labels": [
+   "prop:tensor-operator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.mapL_add_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 649,
+  "labels": [
+   "prop:tensor-operator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.mapL_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 671,
+  "labels": [
+   "prop:tensor-operator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.mapL_id_id",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 641,
+  "labels": [
+   "prop:tensor-operator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.mapL_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 677,
+  "labels": [
+   "prop:tensor-operator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.mapL_smul_left",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 652,
+  "labels": [
+   "prop:tensor-operator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.mapL_smul_right",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 655,
+  "labels": [
+   "prop:tensor-operator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.mapL_tmul",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "lemma",
+  "line": 636,
+  "labels": [
+   "thm:tensor-product-operators"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.mkL",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 209,
+  "labels": [
+   "prop:elementary-tensors"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.norm_mapL_le",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 628,
+  "labels": [
+   "thm:tensor-product-operators"
   ],
   "sha256": null,
   "group": 2,
@@ -75868,7 +77570,47 @@
   "kind": "theorem",
   "line": 146,
   "labels": [
+   "prop:elementary-tensors",
    "prop:tensor-product-inner-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.ridIsometry",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "def",
+  "line": 413,
+  "labels": [
+   "prop:tensor-canonical-unitaries"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.symm_congrL",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+  "kind": "theorem",
+  "line": 756,
+  "labels": [
+   "prop:tensor-operator-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TensorProduct.toMatrix_map",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/TensorProduct/Matrix.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "cor:kronecker-product"
   ],
   "sha256": null,
   "group": 2,
@@ -88519,6 +90261,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "basisOfOrthonormalOfCardEqFinrank",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/Orthonormal.lean",
+  "kind": "def",
+  "line": 281,
+  "labels": [
+   "prop:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "biUnion_connectedComponent_pathComponent_eq",
   "source": "mathlib",
   "file": "Mathlib/Topology/Connected/PathConnected.lean",
@@ -92957,6 +94712,7 @@
   "kind": "theorem",
   "line": 1054,
   "labels": [
+   "prop:finite-orthonormal-bases",
    "thm:orthonormal-basis-existence"
   ],
   "sha256": null,
@@ -93179,6 +94935,19 @@
   "line": 911,
   "labels": [
    "prop:compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "finrank_euclideanSpace_fin",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "ex:finite-orthonormal-bases"
   ],
   "sha256": null,
   "group": 2,
@@ -94039,6 +95808,32 @@
   "line": 84,
   "labels": [
    "prop:quadratic-form"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inner_matrix_col_col",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 1245,
+  "labels": [
+   "prop:rows-columns-inner-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "inner_matrix_row_row",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 1239,
+  "labels": [
+   "prop:rows-columns-inner-products"
   ],
   "sha256": null,
   "group": 2,
@@ -99852,6 +101647,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "orthonormalBasis_one_dim",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "theorem",
+  "line": 1066,
+  "labels": [
+   "ex:finite-orthonormal-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "paracompact_of_compact",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Paracompact.lean",
@@ -101594,6 +103402,19 @@
   "line": 290,
   "labels": [
    "prop:stable-under-specialisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "stdOrthonormalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+  "kind": "def",
+  "line": 1060,
+  "labels": [
+   "prop:finite-orthonormal-bases"
   ],
   "sha256": null,
   "group": 2,

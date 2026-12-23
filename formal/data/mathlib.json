@@ -4021,6 +4021,118 @@
    "start": 152,
    "kind": "def"
   },
+  "ClosedSubmodule.inner_real_eq_re_inner": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 81,
+   "end": 81,
+   "start": 81,
+   "kind": "lemma"
+  },
+  "ClosedSubmodule.involutive_mulI": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 142,
+   "end": 143,
+   "start": 142,
+   "kind": "lemma"
+  },
+  "ClosedSubmodule.mem_symplComp_iff": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 102,
+   "end": 113,
+   "start": 102,
+   "kind": "lemma"
+  },
+  "ClosedSubmodule.mulI": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 92,
+   "end": 92,
+   "start": 91,
+   "kind": "abbrev"
+  },
+  "ClosedSubmodule.mulI_inf": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 153,
+   "end": 155,
+   "start": 153,
+   "kind": "lemma"
+  },
+  "ClosedSubmodule.mulI_mulI_eq": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 131,
+   "end": 140,
+   "start": 130,
+   "kind": "lemma"
+  },
+  "ClosedSubmodule.mulI_orthogonal": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 122,
+   "end": 123,
+   "start": 122,
+   "kind": "lemma"
+  },
+  "ClosedSubmodule.mulI_orthogonal_eq_symplComp": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 115,
+   "end": 119,
+   "start": 115,
+   "kind": "lemma"
+  },
+  "ClosedSubmodule.mulI_sup": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 149,
+   "end": 151,
+   "start": 149,
+   "kind": "lemma"
+  },
+  "ClosedSubmodule.mulI_symplComp": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 126,
+   "end": 128,
+   "start": 125,
+   "kind": "lemma"
+  },
+  "ClosedSubmodule.symplComp": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 97,
+   "end": 97,
+   "start": 94,
+   "kind": "abbrev"
+  },
+  "ClosedSubmodule.symplComp_inf": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 164,
+   "end": 167,
+   "start": 163,
+   "kind": "lemma"
+  },
+  "ClosedSubmodule.symplComp_sup": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 158,
+   "end": 161,
+   "start": 157,
+   "kind": "lemma"
+  },
+  "ClosedSubmodule.symplComp_symplComp_eq": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 146,
+   "end": 147,
+   "start": 145,
+   "kind": "lemma"
+  },
   "ClusterPt": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
    "module": "Mathlib.Topology.Defs.Filter",
@@ -4705,6 +4817,30 @@
    "wikidata": [
     "Q192760"
    ]
+  },
+  "Complex.isometryOfOrthonormal": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 887,
+   "end": 888,
+   "start": 886,
+   "kind": "def"
+  },
+  "Complex.isometryOfOrthonormal_apply": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 903,
+   "end": 905,
+   "start": 903,
+   "kind": "theorem"
+  },
+  "Complex.orthonormalBasisOneI": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 860,
+   "end": 864,
+   "start": 859,
+   "kind": "def"
   },
   "Composition": {
    "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
@@ -6205,6 +6341,14 @@
    "start": 436,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.WOTofCLM": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 434,
+   "end": 436,
+   "start": 433,
+   "kind": "def"
+  },
   "ContinuousLinearMap.abs": {
    "file": "Mathlib/Analysis/InnerProductSpace/Abs.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Abs",
@@ -6615,6 +6759,22 @@
    "start": 228,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.lTensor": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 559,
+   "end": 560,
+   "start": 557,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.lTensor_comp_rTensor": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 702,
+   "end": 703,
+   "start": 702,
+   "kind": "lemma"
+  },
   "ContinuousLinearMap.le_def": {
    "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Positive",
@@ -6687,6 +6847,14 @@
    "start": 120,
    "kind": "theorem"
   },
+  "ContinuousLinearMap.norm_lTensor_le": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 591,
+   "end": 594,
+   "start": 591,
+   "kind": "theorem"
+  },
   "ContinuousLinearMap.norm_map_iff_adjoint_comp_self": {
    "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Adjoint",
@@ -6709,6 +6877,14 @@
    "line": 508,
    "end": 514,
    "start": 508,
+   "kind": "theorem"
+  },
+  "ContinuousLinearMap.norm_rTensor_le": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 531,
+   "end": 532,
+   "start": 531,
    "kind": "theorem"
   },
   "ContinuousLinearMap.opNorm": {
@@ -6750,6 +6926,22 @@
    "end": 201,
    "start": 199,
    "kind": "theorem"
+  },
+  "ContinuousLinearMap.rTensor": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 493,
+   "end": 516,
+   "start": 491,
+   "kind": "def"
+  },
+  "ContinuousLinearMap.rTensor_comp_lTensor": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 705,
+   "end": 706,
+   "start": 705,
+   "kind": "lemma"
   },
   "ContinuousLinearMap.rayleighQuotient": {
    "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
@@ -6815,6 +7007,38 @@
    "start": 69,
    "kind": "instance"
   },
+  "ContinuousLinearMapWOT": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 57,
+   "end": 63,
+   "start": 55,
+   "kind": "structure"
+  },
+  "ContinuousLinearMapWOT.comp": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 464,
+   "end": 465,
+   "start": 462,
+   "kind": "def"
+  },
+  "ContinuousLinearMapWOT.continuousAt_iff": {
+   "file": "Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.WeakOperatorTopology",
+   "line": 63,
+   "end": 65,
+   "start": 63,
+   "kind": "lemma"
+  },
+  "ContinuousLinearMapWOT.continuous_dual_apply": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 330,
+   "end": 331,
+   "start": 330,
+   "kind": "lemma"
+  },
   "ContinuousLinearMapWOT.continuous_iff": {
    "file": "Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.WeakOperatorTopology",
@@ -6823,12 +7047,196 @@
    "start": 71,
    "kind": "lemma"
   },
+  "ContinuousLinearMapWOT.continuous_ofCLM": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 428,
+   "end": 431,
+   "start": 425,
+   "kind": "lemma"
+  },
+  "ContinuousLinearMapWOT.continuous_of_dual_apply_continuous": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 334,
+   "end": 336,
+   "start": 333,
+   "kind": "lemma"
+  },
+  "ContinuousLinearMapWOT.continuous_postcomp": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 499,
+   "end": 512,
+   "start": 493,
+   "kind": "lemma"
+  },
+  "ContinuousLinearMapWOT.continuous_precomp": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 486,
+   "end": 488,
+   "start": 485,
+   "kind": "lemma"
+  },
+  "ContinuousLinearMapWOT.ext_dual": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 229,
+   "end": 233,
+   "start": 225,
+   "kind": "lemma"
+  },
+  "ContinuousLinearMapWOT.ext_inner": {
+   "file": "Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.WeakOperatorTopology",
+   "line": 38,
+   "end": 40,
+   "start": 37,
+   "kind": "lemma"
+  },
+  "ContinuousLinearMapWOT.hasBasis_seminorms": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 410,
+   "end": 412,
+   "start": 410,
+   "kind": "lemma"
+  },
+  "ContinuousLinearMapWOT.inducingFn": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 311,
+   "end": 314,
+   "start": 308,
+   "kind": "def"
+  },
+  "ContinuousLinearMapWOT.instContinuousSMul": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 370,
+   "end": 373,
+   "start": 370,
+   "kind": "instance"
+  },
+  "ContinuousLinearMapWOT.instIsTopologicalAddGroup": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 375,
+   "end": 377,
+   "start": 375,
+   "kind": "instance"
+  },
+  "ContinuousLinearMapWOT.instLocallyConvexSpace": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 414,
+   "end": 417,
+   "start": 414,
+   "kind": "instance"
+  },
+  "ContinuousLinearMapWOT.instT3Space": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 359,
+   "end": 360,
+   "start": 359,
+   "kind": "instance"
+  },
+  "ContinuousLinearMapWOT.instTopologicalSpace": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 323,
+   "end": 324,
+   "start": 321,
+   "kind": "instance"
+  },
+  "ContinuousLinearMapWOT.isEmbedding_inducingFn": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 342,
+   "end": 345,
+   "start": 341,
+   "kind": "lemma"
+  },
+  "ContinuousLinearMapWOT.isInducing_inducingFn": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 339,
+   "end": 339,
+   "start": 338,
+   "kind": "lemma"
+  },
+  "ContinuousLinearMapWOT.le_nhds_iff_forall_dual_apply_le_nhds": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 355,
+   "end": 357,
+   "start": 355,
+   "kind": "lemma"
+  },
+  "ContinuousLinearMapWOT.postcompCLM": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 525,
+   "end": 529,
+   "start": 522,
+   "kind": "def"
+  },
+  "ContinuousLinearMapWOT.precompCLM": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 517,
+   "end": 520,
+   "start": 514,
+   "kind": "def"
+  },
+  "ContinuousLinearMapWOT.seminorm": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 392,
+   "end": 397,
+   "start": 390,
+   "kind": "def"
+  },
+  "ContinuousLinearMapWOT.seminormFamily": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 402,
+   "end": 403,
+   "start": 400,
+   "kind": "def"
+  },
   "ContinuousLinearMapWOT.star_apply": {
    "file": "Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.WeakOperatorTopology",
    "line": 83,
    "end": 83,
    "start": 83,
+   "kind": "lemma"
+  },
+  "ContinuousLinearMapWOT.tendsto_iff_forall_dual_apply_tendsto": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 350,
+   "end": 353,
+   "start": 348,
+   "kind": "lemma"
+  },
+  "ContinuousLinearMapWOT.tendsto_iff_forall_inner_apply_tendsto": {
+   "file": "Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.WeakOperatorTopology",
+   "line": 47,
+   "end": 52,
+   "start": 45,
+   "kind": "lemma"
+  },
+  "ContinuousLinearMapWOT.withSeminorms": {
+   "file": "Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.WeakOperatorTopology",
+   "line": 405,
+   "end": 408,
+   "start": 405,
    "kind": "lemma"
   },
   "ContinuousMap.abs_mem_subalgebra_closure": {
@@ -8638,6 +9046,30 @@
    "start": 46,
    "kind": "theorem"
   },
+  "DirectSum.IsInternal.collectedOrthonormalBasis": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 999,
+   "end": 1005,
+   "start": 996,
+   "kind": "def"
+  },
+  "DirectSum.IsInternal.isometryL2OfOrthogonalFamily": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 264,
+   "end": 279,
+   "start": 262,
+   "kind": "def"
+  },
+  "DirectSum.IsInternal.subordinateOrthonormalBasis": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 1093,
+   "end": 1097,
+   "start": 1091,
+   "kind": "def"
+  },
   "DirectedOn": {
    "file": "Mathlib/Order/Directed.lean",
    "module": "Mathlib.Order.Directed",
@@ -9800,6 +10232,41 @@
     "Q17295"
    ]
   },
+  "EuclideanSpace.basisFun": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 789,
+   "end": 790,
+   "start": 788,
+   "kind": "def"
+  },
+  "EuclideanSpace.dist_eq": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 179,
+   "end": 181,
+   "start": 178,
+   "kind": "theorem",
+   "wikidata": [
+    "Q847073"
+   ]
+  },
+  "EuclideanSpace.norm_eq": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 160,
+   "end": 162,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "EuclideanSpace.orthonormal_single": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 332,
+   "end": 337,
+   "start": 331,
+   "kind": "theorem"
+  },
   "ExtremallyDisconnected": {
    "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
    "module": "Mathlib.Topology.ExtremallyDisconnected",
@@ -10399,6 +10866,14 @@
    "end": 477,
    "start": 472,
    "kind": "theorem"
+  },
+  "FiniteDimensional.orthonormalBasisSingleton": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 1284,
+   "end": 1285,
+   "start": 1282,
+   "kind": "def"
   },
   "FiniteDimensional.proper": {
    "file": "Mathlib/Analysis/Normed/Module/FiniteDimension.lean",
@@ -18922,6 +19397,14 @@
    "start": 147,
    "kind": "theorem"
   },
+  "InnerProductSpace.symm_toEuclideanLin_rankOne": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 1273,
+   "end": 1276,
+   "start": 1273,
+   "kind": "theorem"
+  },
   "InnerProductSpace.toDual": {
    "file": "Mathlib/Analysis/InnerProductSpace/Dual.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.Dual",
@@ -18959,6 +19442,14 @@
    "line": 178,
    "end": 180,
    "start": 177,
+   "kind": "theorem"
+  },
+  "InnerProductSpace.toMatrix_rankOne": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 1260,
+   "end": 1270,
+   "start": 1260,
    "kind": "theorem"
   },
   "InnerProductSpace.toUniformConvexSpace": {
@@ -24829,6 +25320,22 @@
    "start": 45,
    "kind": "structure"
   },
+  "LinearIsometry.extend": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 1161,
+   "end": 1207,
+   "start": 1157,
+   "kind": "def"
+  },
+  "LinearIsometry.extend_apply": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 1209,
+   "end": 1211,
+   "start": 1209,
+   "kind": "theorem"
+  },
   "LinearIsometry.inner_map_map": {
    "file": "Mathlib/Analysis/InnerProductSpace/LinearMap.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.LinearMap",
@@ -24836,6 +25343,22 @@
    "end": 112,
    "start": 109,
    "kind": "theorem"
+  },
+  "LinearIsometry.lTensor": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 248,
+   "end": 249,
+   "start": 247,
+   "kind": "def"
+  },
+  "LinearIsometry.rTensor": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 253,
+   "end": 254,
+   "start": 252,
+   "kind": "def"
   },
   "LinearIsometryEquiv": {
    "file": "Mathlib/Analysis/Normed/Operator/LinearIsometry.lean",
@@ -24891,6 +25414,14 @@
    "line": 912,
    "end": 913,
    "start": 912,
+   "kind": "theorem"
+  },
+  "LinearIsometryEquiv.toMatrix_mem_unitaryGroup": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 962,
+   "end": 965,
+   "start": 962,
    "kind": "theorem"
   },
   "LinearMap.IsPositive": {
@@ -25458,6 +25989,14 @@
    "end": 193,
    "start": 177,
    "kind": "theorem"
+  },
+  "LinearMap.isometryOfOrthonormal": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Orthonormal.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Orthonormal",
+   "line": 334,
+   "end": 339,
+   "start": 333,
+   "kind": "def"
   },
   "LinearMap.le_def": {
    "file": "Mathlib/Analysis/InnerProductSpace/Positive.lean",
@@ -27341,6 +27880,38 @@
    "end": 132,
    "start": 128,
    "kind": "instance"
+  },
+  "Matrix.mem_unitaryGroup_iff": {
+   "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
+   "module": "Mathlib.LinearAlgebra.UnitaryGroup",
+   "line": 117,
+   "end": 119,
+   "start": 117,
+   "kind": "theorem"
+  },
+  "Matrix.mem_unitaryGroup_iff'": {
+   "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
+   "module": "Mathlib.LinearAlgebra.UnitaryGroup",
+   "line": 121,
+   "end": 123,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "Matrix.orthogonalGroup": {
+   "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
+   "module": "Mathlib.LinearAlgebra.UnitaryGroup",
+   "line": 319,
+   "end": 319,
+   "start": 317,
+   "kind": "abbrev"
+  },
+  "Matrix.unitaryGroup": {
+   "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
+   "module": "Mathlib.LinearAlgebra.UnitaryGroup",
+   "line": 105,
+   "end": 106,
+   "start": 102,
+   "kind": "abbrev"
   },
   "Measurable": {
    "file": "Mathlib/MeasureTheory/MeasurableSpace/Defs.lean",
@@ -29821,6 +30392,14 @@
    "line": 240,
    "end": 240,
    "start": 238,
+   "kind": "def"
+  },
+  "Module.Basis.toOrthonormalBasis": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 587,
+   "end": 599,
+   "start": 586,
    "kind": "def"
   },
   "Module.Dual.exists_continuous_extension_of_le_seminorm": {
@@ -36093,12 +36672,36 @@
    "start": 50,
    "kind": "def"
   },
+  "Orthonormal.basisTensorProduct": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 839,
+   "end": 843,
+   "start": 838,
+   "kind": "theorem"
+  },
   "Orthonormal.exists_hilbertBasis_extension": {
    "file": "Mathlib/Analysis/InnerProductSpace/l2Space.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.l2Space",
    "line": 628,
    "end": 635,
    "start": 627,
+   "kind": "theorem"
+  },
+  "Orthonormal.exists_orthonormalBasis_extension": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 1018,
+   "end": 1029,
+   "start": 1016,
+   "kind": "theorem"
+  },
+  "Orthonormal.exists_orthonormalBasis_extension_of_card_eq": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 1031,
+   "end": 1049,
+   "start": 1031,
    "kind": "theorem"
   },
   "Orthonormal.inner_products_summable": {
@@ -36147,6 +36750,198 @@
    "line": 460,
    "end": 463,
    "start": 459,
+   "kind": "theorem"
+  },
+  "OrthonormalBasis": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 373,
+   "end": 375,
+   "start": 371,
+   "kind": "structure"
+  },
+  "OrthonormalBasis.det_to_matrix_orthonormalBasis": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 955,
+   "end": 959,
+   "start": 952,
+   "kind": "theorem"
+  },
+  "OrthonormalBasis.det_to_matrix_orthonormalBasis_real": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 979,
+   "end": 982,
+   "start": 978,
+   "kind": "theorem"
+  },
+  "OrthonormalBasis.equiv": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 822,
+   "end": 823,
+   "start": 820,
+   "kind": "def"
+  },
+  "OrthonormalBasis.equiv_apply_basis": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 831,
+   "end": 836,
+   "start": 830,
+   "kind": "lemma"
+  },
+  "OrthonormalBasis.map": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 568,
+   "end": 570,
+   "start": 567,
+   "kind": "def"
+  },
+  "OrthonormalBasis.mk": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 699,
+   "end": 701,
+   "start": 698,
+   "kind": "def"
+  },
+  "OrthonormalBasis.mkOfOrthogonalEqBot": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 737,
+   "end": 745,
+   "start": 735,
+   "kind": "def"
+  },
+  "OrthonormalBasis.norm_le_card_mul_iSup_norm_inner": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 527,
+   "end": 540,
+   "start": 527,
+   "kind": "lemma"
+  },
+  "OrthonormalBasis.orthogonalProjectionOnto_apply_eq_sum": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 542,
+   "end": 546,
+   "start": 542,
+   "kind": "theorem"
+  },
+  "OrthonormalBasis.prod": {
+   "file": "Mathlib/Analysis/InnerProductSpace/ProdL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.ProdL2",
+   "line": 57,
+   "end": 69,
+   "start": 56,
+   "kind": "def"
+  },
+  "OrthonormalBasis.repr_apply_apply": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 423,
+   "end": 427,
+   "start": 423,
+   "kind": "theorem"
+  },
+  "OrthonormalBasis.starProjection_eq_sum_rankOne": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 559,
+   "end": 562,
+   "start": 559,
+   "kind": "theorem"
+  },
+  "OrthonormalBasis.sum_inner_mul_inner": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 493,
+   "end": 499,
+   "start": 493,
+   "kind": "theorem"
+  },
+  "OrthonormalBasis.sum_rankOne_eq_id": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 564,
+   "end": 565,
+   "start": 564,
+   "kind": "lemma"
+  },
+  "OrthonormalBasis.sum_repr'": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 486,
+   "end": 488,
+   "start": 486,
+   "kind": "theorem"
+  },
+  "OrthonormalBasis.sum_sq_norm_inner_right": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 501,
+   "end": 507,
+   "start": 501,
+   "kind": "lemma"
+  },
+  "OrthonormalBasis.tensorProduct": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 849,
+   "end": 853,
+   "start": 848,
+   "kind": "def"
+  },
+  "OrthonormalBasis.tensorProduct_apply": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 856,
+   "end": 858,
+   "start": 855,
+   "kind": "lemma"
+  },
+  "OrthonormalBasis.tensorProduct_repr_tmul_apply": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 865,
+   "end": 868,
+   "start": 864,
+   "kind": "lemma"
+  },
+  "OrthonormalBasis.toBasis": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 465,
+   "end": 466,
+   "start": 464,
+   "kind": "def"
+  },
+  "OrthonormalBasis.toMatrix_orthonormalBasis_conjTranspose_mul_self": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 924,
+   "end": 932,
+   "start": 921,
+   "kind": "theorem"
+  },
+  "OrthonormalBasis.toMatrix_orthonormalBasis_mem_orthogonal": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 974,
+   "end": 976,
+   "start": 973,
+   "kind": "theorem"
+  },
+  "OrthonormalBasis.toMatrix_orthonormalBasis_mem_unitary": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 947,
+   "end": 950,
+   "start": 946,
    "kind": "theorem"
   },
   "PFun.fix": {
@@ -37039,6 +37834,14 @@
    "end": 767,
    "start": 765,
    "kind": "instance"
+  },
+  "Pi.orthonormalBasis": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 657,
+   "end": 663,
+   "start": 655,
+   "kind": "def"
   },
   "Pi.t2Space": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -44474,6 +45277,46 @@
    "start": 148,
    "kind": "instance"
   },
+  "StandardSubspace": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 178,
+   "end": 184,
+   "start": 175,
+   "kind": "structure"
+  },
+  "StandardSubspace.involutive_symplComp": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 221,
+   "end": 223,
+   "start": 221,
+   "kind": "lemma"
+  },
+  "StandardSubspace.mulI": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 204,
+   "end": 207,
+   "start": 202,
+   "kind": "def"
+  },
+  "StandardSubspace.symplComp": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 210,
+   "end": 215,
+   "start": 209,
+   "kind": "def"
+  },
+  "StandardSubspace.symplComp_symplComp_eq": {
+   "file": "Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.StandardSubspace",
+   "line": 218,
+   "end": 219,
+   "start": 217,
+   "kind": "theorem"
+  },
   "StarModule": {
    "file": "Mathlib/Algebra/Star/Basic.lean",
    "module": "Mathlib.Algebra.Star.Basic",
@@ -45115,6 +45958,14 @@
    "line": 237,
    "end": 241,
    "start": 232,
+   "kind": "theorem"
+  },
+  "Submodule.finrank_add_finrank_orthogonal": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional",
+   "line": 110,
+   "end": 114,
+   "start": 108,
    "kind": "theorem"
   },
   "Submodule.inf_orthogonal_eq_bot": {
@@ -46206,6 +47057,86 @@
    "start": 164,
    "kind": "theorem"
   },
+  "TensorProduct.adjoint_map": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 726,
+   "end": 729,
+   "start": 726,
+   "kind": "theorem"
+  },
+  "TensorProduct.adjoint_mapL": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 708,
+   "end": 712,
+   "start": 708,
+   "kind": "theorem"
+  },
+  "TensorProduct.assocIsometry": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 456,
+   "end": 457,
+   "start": 455,
+   "kind": "def"
+  },
+  "TensorProduct.commIsometry": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 355,
+   "end": 356,
+   "start": 354,
+   "kind": "def"
+  },
+  "TensorProduct.congrIsometry": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 277,
+   "end": 280,
+   "start": 274,
+   "kind": "def"
+  },
+  "TensorProduct.congrL": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 741,
+   "end": 744,
+   "start": 739,
+   "kind": "def"
+  },
+  "TensorProduct.continuous_tmul": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 216,
+   "end": 217,
+   "start": 216,
+   "kind": "lemma"
+  },
+  "TensorProduct.ext_iff_inner_left": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 186,
+   "end": 189,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "TensorProduct.ext_iff_inner_right": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 181,
+   "end": 183,
+   "start": 180,
+   "kind": "theorem"
+  },
+  "TensorProduct.inner_map_map": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 72,
+   "end": 75,
+   "start": 72,
+   "kind": "lemma"
+  },
   "TensorProduct.inner_tmul": {
    "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
@@ -46222,12 +47153,148 @@
    "start": 144,
    "kind": "instance"
   },
+  "TensorProduct.lidIsometry": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 385,
+   "end": 386,
+   "start": 384,
+   "kind": "def"
+  },
+  "TensorProduct.mapInclIsometry": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 336,
+   "end": 338,
+   "start": 335,
+   "kind": "def"
+  },
+  "TensorProduct.mapIsometry": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 223,
+   "end": 225,
+   "start": 221,
+   "kind": "def"
+  },
+  "TensorProduct.mapL": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 625,
+   "end": 626,
+   "start": 623,
+   "kind": "def"
+  },
+  "TensorProduct.mapL_add_left": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 646,
+   "end": 647,
+   "start": 646,
+   "kind": "lemma"
+  },
+  "TensorProduct.mapL_add_right": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 649,
+   "end": 650,
+   "start": 649,
+   "kind": "lemma"
+  },
+  "TensorProduct.mapL_comp": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 671,
+   "end": 672,
+   "start": 671,
+   "kind": "lemma"
+  },
+  "TensorProduct.mapL_id_id": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 641,
+   "end": 641,
+   "start": 641,
+   "kind": "lemma"
+  },
+  "TensorProduct.mapL_pow": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 677,
+   "end": 678,
+   "start": 677,
+   "kind": "lemma"
+  },
+  "TensorProduct.mapL_smul_left": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 652,
+   "end": 653,
+   "start": 652,
+   "kind": "lemma"
+  },
+  "TensorProduct.mapL_smul_right": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 655,
+   "end": 656,
+   "start": 655,
+   "kind": "lemma"
+  },
+  "TensorProduct.mapL_tmul": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 636,
+   "end": 637,
+   "start": 636,
+   "kind": "lemma"
+  },
+  "TensorProduct.mkL": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 209,
+   "end": 209,
+   "start": 207,
+   "kind": "def"
+  },
+  "TensorProduct.norm_mapL_le": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 628,
+   "end": 630,
+   "start": 628,
+   "kind": "theorem"
+  },
   "TensorProduct.norm_tmul": {
    "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
    "line": 146,
    "end": 148,
    "start": 146,
+   "kind": "theorem"
+  },
+  "TensorProduct.ridIsometry": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 413,
+   "end": 414,
+   "start": 412,
+   "kind": "def"
+  },
+  "TensorProduct.symm_congrL": {
+   "file": "Mathlib/Analysis/InnerProductSpace/TensorProduct.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.TensorProduct",
+   "line": 756,
+   "end": 758,
+   "start": 755,
+   "kind": "theorem"
+  },
+  "TensorProduct.toMatrix_map": {
+   "file": "Mathlib/LinearAlgebra/TensorProduct/Matrix.lean",
+   "module": "Mathlib.LinearAlgebra.TensorProduct.Matrix",
+   "line": 42,
+   "end": 48,
+   "start": 40,
    "kind": "theorem"
   },
   "ThreeGPFree": {
@@ -54018,6 +55085,14 @@
     ]
    ]
   },
+  "basisOfOrthonormalOfCardEqFinrank": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Orthonormal.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Orthonormal",
+   "line": 281,
+   "end": 283,
+   "start": 280,
+   "kind": "def"
+  },
   "biUnion_connectedComponent_pathComponent_eq": {
    "file": "Mathlib/Topology/Connected/PathConnected.lean",
    "module": "Mathlib.Topology.Connected.PathConnected",
@@ -56945,6 +58020,14 @@
    "start": 910,
    "kind": "theorem"
   },
+  "finrank_euclideanSpace_fin": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 228,
+   "end": 229,
+   "start": 228,
+   "kind": "theorem"
+  },
   "fkg": {
    "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
    "module": "Mathlib.Combinatorics.SetFamily.FourFunctions",
@@ -57495,6 +58578,22 @@
    "line": 84,
    "end": 92,
    "start": 82,
+   "kind": "theorem"
+  },
+  "inner_matrix_col_col": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 1245,
+   "end": 1248,
+   "start": 1244,
+   "kind": "theorem"
+  },
+  "inner_matrix_row_row": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 1239,
+   "end": 1242,
+   "start": 1238,
    "kind": "theorem"
   },
   "inner_mul_inner_self_le": {
@@ -61115,6 +62214,14 @@
    "start": 537,
    "kind": "instance"
   },
+  "orthonormalBasis_one_dim": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 1066,
+   "end": 1073,
+   "start": 1065,
+   "kind": "theorem"
+  },
   "paracompact_of_compact": {
    "file": "Mathlib/Topology/Compactness/Paracompact.lean",
    "module": "Mathlib.Topology.Compactness.Paracompact",
@@ -62192,6 +63299,14 @@
    "end": 292,
    "start": 290,
    "kind": "lemma"
+  },
+  "stdOrthonormalBasis": {
+   "file": "Mathlib/Analysis/InnerProductSpace/PiL2.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+   "line": 1060,
+   "end": 1063,
+   "start": 1059,
+   "kind": "def"
   },
   "stereoInvFun": {
    "file": "Mathlib/Geometry/Manifold/Instances/Sphere.lean",
