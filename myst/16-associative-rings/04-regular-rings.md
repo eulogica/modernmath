@@ -6,7 +6,7 @@ element has an inner inverse. They lie between the semisimple rings and the J-se
 ({prf:ref}`prop-semisimple-regular` and {prf:ref}`prop-regular-j-semisimple`), and their
 one-sided ideals are as simple as possible without a chain condition: the finitely generated
 ones are direct summands. They coordinatise complemented modular lattices
-([](#sec-principal-right-ideals)). This section collects characterisations by idempotents and
+([](#sec-principal-right-ideals)). This page collects characterisations by idempotents and
 by flatness, and the constructions that preserve regularity. It is written for right ideals and
 right modules; since the defining condition $a=axa$ is left-right symmetric, the left-hand
 versions hold as well.

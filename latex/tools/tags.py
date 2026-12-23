@@ -149,7 +149,7 @@ def new_tag_errors(old_pairs, pairs, where):
         stem = where.get(label)
         part = layout.part_of(stem) if stem else None
         if stem is None:
-            errors.append(f"latex/tags: the new tag {tag} names {label}, which no entry "
+            errors.append(f"latex/tags: the new tag {tag} names {label}, which no page "
                           "defines; drop its line")
         elif part and part not in layout.BLOCK:
             errors.append(f"latex/tags: the new tag {tag} of {label} is in {part}, which has no "

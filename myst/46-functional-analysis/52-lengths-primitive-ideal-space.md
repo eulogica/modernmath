@@ -1861,7 +1861,7 @@ see also Theorem 1, p. 49 of {cite}`Sproston1981`.
 
 The invariance of the lengths under homeomorphisms of the primitive ideal space, the scalar
 models and the characterisations of the values are due to LogicArtificialis, in a preprint of
-2026 that this section follows {cite:p}`LupiniPrimitive2026`. It rests on an earlier preprint of
+2026 that this page follows {cite:p}`LupiniPrimitive2026`. It rests on an earlier preprint of
 the same year {cite:p}`LupiniDerivationLength2026`. There the phantom length is defined
 (Definition 2.2 and Subsections 2.2, 2.3, 2.4 and 2.5 of {cite}`LupiniDerivationLength2026`),
 with the derivation length (Lemma 6.2 and Definition 6.3 of {cite}`LupiniDerivationLength2026`)

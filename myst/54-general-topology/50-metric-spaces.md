@@ -2,7 +2,7 @@
 # Metric spaces
 
 A pseudometric assigns to any two points of a set a distance in $[0,\infty)$ ({prf:ref}`def-metric-space`), and it defines a topology, whose open sets are the unions of open
-balls ({prf:ref}`def-metric-topology`). This entry treats balls, convergence and continuity ({prf:ref}`prop-metric-balls` and {prf:ref}`prop-metric-convergence`), the distance
+balls ({prf:ref}`def-metric-topology`). This page treats balls, convergence and continuity ({prf:ref}`prop-metric-balls` and {prf:ref}`prop-metric-convergence`), the distance
 to a set ({prf:ref}`prop-distance-to-set`), and the pseudometrics on subsets, separation quotients, finite products and sums. Pseudometric spaces are perfectly normal
 ({prf:ref}`thm-metric-perfectly-normal`) and paracompact ({prf:ref}`thm-stone-paracompact`), and for them separability, second countability and the Lindelöf property are
 equivalent ({prf:ref}`thm-separable-metric-spaces`).

@@ -5,7 +5,7 @@ The primitive recursive functions are the functions of natural numbers obtained 
 zero, the successor function and the projections by composition and by recursion on
 one variable. They are total, they contain the usual functions of elementary
 arithmetic, and they are the functions computed by programs whose loops are repeated
-a number of times that is known before the loop starts. This entry defines them
+a number of times that is known before the loop starts. This page defines them
 ({prf:ref}`def-primitive-recursive`) and proves their closure properties: the
 arithmetical functions, definition by cases, bounded quantifiers and bounded search
 ({prf:ref}`prop-primitive-recursive-closure`). A pairing function
@@ -28,7 +28,7 @@ $\beta$ of Gödel codes finite sequences with addition, multiplication and divis
 with remainder only ({prf:ref}`def-goedel-beta-function` and
 {prf:ref}`thm-goedel-beta`).
 
-In this entry $\mathbb{N}=\{0,1,2,\dots\}$, and $\bar x$ stands for a tuple
+On this page $\mathbb{N}=\{0,1,2,\dots\}$, and $\bar x$ stands for a tuple
 $(x_1,\dots,x_n)$, with $n\geq0$. For $n\in\mathbb{N}$ a function
 $f\colon\mathbb{N}^n\to\mathbb{N}$ is a function of $n$ variables; a function of $0$
 variables is a constant. A relation of $n$ variables on $\mathbb{N}$ is a subset
@@ -1004,7 +1004,7 @@ and a version of {prf:ref}`prop-recursion-along-measure` for finite sets, are tr
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/Computability/Primrec/Basic.lean` and `Mathlib/Computability/Primrec/List.lean` (by
 Mario Carneiro), `Mathlib/Computability/Ackermann.lean` (by Violeta Hernández Palacios) and
 `Mathlib/Logic/Godel/GodelBetaFunction.lean` (by Shogo Saito, adapted for Mathlib by Hunter

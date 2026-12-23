@@ -16,7 +16,7 @@ of Laurent polynomials $\sum_kr_kx^k$ over $R$, where $k$ ranges over finitely m
 integers. If $G=\{1,x\}$ has order two, then $(1+x)(1-x)=1-x^2=0$, so $\mathbb{Z}G$ has
 zero divisors although $\mathbb{Z}$ has none.
 
-This entry contains:
+This page contains:
 
 - {prf:ref}`def-group-ring`: group rings and their trivial units;
 - {prf:ref}`ex-group-ring-zero-divisors`: zero divisors and a non-trivial unit for a

@@ -150,7 +150,7 @@ Unconditional bases seem to appear for the first time in a paper of Karlin of 19
 name of absolute bases {cite:p}`Karlin1948`. Karlin showed that $C[0,1]$ has none, and that a
 space with an unconditional basis is reflexive when its bidual is separable; see Section 3.1 and
 Proposition 3.5.4 of {cite}`AlbiacKalton2006` and p. 518 of {cite}`James1950`. The present name
-is that of James, whose paper of 1950 contains most of the results of this section. It proves
+is that of James, whose paper of 1950 contains most of the results of this page. It proves
 {prf:ref}`thm-james-bases` (Theorem 1 of {cite}`James1950`) and the criterion of
 {prf:ref}`thm-james-unconditional` by the subspaces $c_0$ and $\ell^1$ (Theorem 2 of
 {cite}`James1950`), from which it obtains Karlin's theorem again (Corollary 1 of

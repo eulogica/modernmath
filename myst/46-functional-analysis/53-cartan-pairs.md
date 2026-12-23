@@ -11,7 +11,7 @@ of a groupoid, such as its cohomology ([](#sec-topological-groupoids)), off a C*
 diagonal. [](#sec-dynamical-length-cartan-pairs) compares, in this way, the cohomological
 lengths of the Weyl groupoid ([](#sec-cohomological-length-groupoids)) with the derivation and
 automorphism lengths of the algebra ([](#sec-derivation-automorphism-length)). The second part
-of this section treats the unitary normalisers of a maximal abelian subalgebra, metric
+of this page treats the unitary normalisers of a maximal abelian subalgebra, metric
 normality, local closure and normaliser correction ([](#sec-cp-normaliser-correction)).
 
 Groupoids, their unit space $G^{(0)}$, range and source maps $r$ and $s$, and the

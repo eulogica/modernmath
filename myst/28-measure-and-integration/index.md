@@ -9,7 +9,7 @@ This area of [ModernMath](#sec-modernmath) is the area 28-XX of MSC2020, the
 Mathematics Subject Classification. Permanent tags assigned in this area begin
 with S.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/28-XX/) shows the area
 with its sub-areas and subjects. The folders and files of Mathlib on these

@@ -11,7 +11,7 @@ length, the Pedersen rank and the Fell rank of [](#sec-spectral-ranks) measure h
 of the irreducible representations drops in the limit. For C*-algebras in general these
 invariants take arbitrarily large countable values; for Moore groups the structure theory of
 [](#sec-moore-groups) confines them below $\omega^2$ and ties them together. The results of this
-section determine exactly which pairs of Fell and Pedersen ranks occur: they are the pairs
+page determine exactly which pairs of Fell and Pedersen ranks occur: they are the pairs
 $(\omega m+1,\beta)$ with $m\geq0$ an integer and $\omega m+(m+1)\leq\beta<\omega^2$. Every pair
 is realised by a finite product of finite groups, $SU(2)$, infinite dihedral groups and
 semidirect products $\mathbb C^d\rtimes F$ with $F$ finite.

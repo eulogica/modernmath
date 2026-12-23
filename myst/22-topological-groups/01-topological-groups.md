@@ -16,7 +16,7 @@ is continuous; and $z^{-1}=\overline{z}$, so inversion is an isometry. The
 additive groups $\mathbb{R}^n$ and the general linear groups are further examples
 ({prf:ref}`ex-topological-groups`).
 
-This entry contains:
+This page contains:
 
 - {prf:ref}`def-topological-group`: group topologies, topological groups and their
   isomorphisms;
@@ -34,8 +34,8 @@ topology is determined by the neighbourhoods of the identity, and three
 conditions on a filter characterise the filters that arise in this way. Groups
 in which the identity has a basis of normal subgroups, such as the profinite
 and $p$-adic topologies, are the first examples beyond the classical groups of
-analysis. Topological groups are not assumed to be Hausdorff in this entry
-and in the other entries on topological groups in general
+analysis. Topological groups are not assumed to be Hausdorff on this page
+and on the other pages about topological groups in general
 ([](#sec-about-topological-groups)); separation is the subject of
 [](#sec-separation).
 

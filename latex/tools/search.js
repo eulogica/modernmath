@@ -4,7 +4,7 @@
  * (/search/index-v2.json) and the search page (/search/). Every view loads this script:
  * the MyST and LaTeX sites, the proof tree, the dependency graphs, the tree of
  * ModernMath (/msc/) and the atlas. It finds statements by title, tag, label, kind and
- * number, and by the words of their text and of their proofs; entries by title, number
+ * number, and by the words of their text and of their proofs; pages by title, label
  * and MSC2020 codes; areas; and the classes of MSC2020 by code and title. Every word of
  * the query must begin a word of the title or of the name of a result, or of the text of
  * a statement or of its proof, which weigh less; a statement found by its text shows the
@@ -60,7 +60,7 @@
 
   /* The words of a text, as the search compares them: no accents, lower case, Greek
      letters and a few symbols spelt out ("σ" and "\sigma" are "sigma"), maths letters as
-     plain letters ("ℝ" is "r"), and numbers such as 5.2 kept whole. */
+     plain letters ("ℝ" is "r"), and numbers such as 18A05.1.3 kept whole. */
   function words(s) {
     s = String(s || "").replace(WRAPPERS, " ").replace(/[ℓ∞∂ℵ∇]/g, (c) => SPECIAL[c]);
     s = s.normalize("NFKD").replace(/[̀-ͯ]/g, "");
@@ -86,25 +86,25 @@
         k: words(title), x: words(code).concat(["area"], words(slug)), w: 5, order: i });
     });
     d.entries.forEach((e, i) => {
-      const [stem, n, title, area, primary, secondary, , , intro] = e;
+      const [stem, label, title, area, primary, secondary, , , intro] = e;
       if (intro) return;
       const ar = d.areas[area];
-      out.push({ type: "e", d, i, id: stem, n, title, name: `§${n}`, sub: [ar ? ar[1] : "", primary].filter(Boolean).join(" · "),
-        k: words(title), x: ["entry", String(n)].concat(words(primary), words(secondary)), w: 4, order: 1000 + n });
+      out.push({ type: "e", d, i, id: stem, num: String(label).toLowerCase(), title, name: String(label), sub: [ar ? ar[1] : "", primary].filter(Boolean).join(" · "),
+        k: words(title), x: ["page", String(label).toLowerCase()].concat(words(primary), words(secondary)), w: 4, order: 1000 + i });
     });
     d.statements.forEach((s, i) => {
       const [label, kind, num, title, tag, entry, flag, main] = s;
       const e = d.entries[entry] || [];
-      out.push({ type: "s", d, i, id: label, title, name: `${KIND[kind] || kind} ${num}`, kind, num, tag: tag.toLowerCase(),
+      out.push({ type: "s", d, i, id: label, title, name: `${KIND[kind] || kind} ${num}`, kind, num: num.toLowerCase(), tag: tag.toLowerCase(),
         label: label.toLowerCase(), flag, main,
-        sub: e.length ? (e[8] ? (d.areas[e[3]] ? `Introduction to ${d.areas[e[3]][1]}` : "About ModernMath") : `§${e[1]} ${e[2]}`) : "",
-        k: words(title), x: [kind, ABBR[kind] || "", num, tag.toLowerCase()].concat(words(label)),
+        sub: e.length ? (e[8] ? (d.areas[e[3]] ? `Introduction to ${d.areas[e[3]][1]}` : "About ModernMath") : `Page ${e[1]}: ${e[2]}`) : "",
+        k: words(title), x: [kind, ABBR[kind] || "", num.toLowerCase(), tag.toLowerCase()].concat(words(label)),
         w: 3 + (main ? 0.5 : 0) + (title ? 0.3 : 0), order: 10000 + i });
     });
     d.classes.forEach((c, i) => {
       const [code, title, rank, count] = c;
       out.push({ type: "c", d, i, id: code, title, name: code, code: code.toLowerCase(), count, rank,
-        sub: (rank <= 3 ? `${RANK[rank]} of MSC2020` : "Class of MSC2020") + (count ? ` · ${count} entr${count === 1 ? "y" : "ies"} under it` : ""),
+        sub: (rank <= 3 ? `${RANK[rank]} of MSC2020` : "Class of MSC2020") + (count ? ` · ${count} page${count === 1 ? "" : "s"} under it` : ""),
         k: words(title), x: [code.toLowerCase()].concat(words(code)), w: count ? 2.5 : rank <= 3 ? 0.5 : 0, order: 100000 + i });
     });
     return out;
@@ -229,13 +229,19 @@
   /* How well one word of the query matches the words of a result: a whole word of the
      title 3, the beginning of one 2; a whole word of the name 2, the beginning of one 1.
      A single letter matches only a whole word, and a number only a whole number (5.2 is
-     not 5.21), though it can begin an MSC2020 code or a tag (46 begins 46B20). */
+     not 5.21), though it can begin an MSC2020 code or a tag (46 begins 46B20). The label of
+     a page begins the numbers of its statements (18A05.1 begins 18A05.1.3) and no other
+     label (18A05.10). */
+  function begins(t, w) {
+    if (!w.startsWith(t)) return false;
+    if (!/[a-z]/.test(t)) return /[a-z]/.test(w);
+    return t.includes(".") ? w[t.length] === "." : t.length > 1;
+  }
   function grade(t, list, whole, part) {
     let best = 0;
-    const letters = /[a-z]/.test(t);
     for (const w of list) {
       if (w === t) return whole;
-      if (best < part && w.startsWith(t) && (letters ? t.length > 1 : /[a-z]/.test(w))) best = part;
+      if (best < part && begins(t, w)) best = part;
     }
     return best;
   }
@@ -442,7 +448,7 @@
     }
     const ls = links(r);
     const main = primary(r, opts.here);
-    const type = r.type === "a" ? "Area" : r.type === "e" ? "Entry" : r.type === "c" ? "MSC2020" : "";
+    const type = r.type === "a" ? "Area" : r.type === "e" ? "Page" : r.type === "c" ? "MSC2020" : "";
     const flag = r.flag ? `<span class="mm-s-flag mm-s-${r.flag}" title="${esc(FLAG[r.flag])}"></span>` : "";
     const title = r.type === "e" || r.type === "a" || !r.title ? "" : ` <span class="${r.type === "s" ? "mm-s-title" : ""}">${esc(r.title)}</span>`;
     const name = r.type === "a" ? esc(r.title) : r.type === "e" ? `${esc(r.name)} ${esc(r.title)}` : `<b>${esc(r.name)}</b>${title}`;
@@ -573,7 +579,7 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
         (all.length > results.length ? `All ${all.length} results for “${esc(q)}”` : "Open the search page") + " →</a>";
       pop.innerHTML = results.length
         ? `${instead}<ul>${results.map((r, i) => `<li class="mm-s-item" role="option" id="${id}-${i}" data-i="${i}">${html(r, Object.assign({ query: all.query || q }, opts))}</li>`).join("")}</ul>${more}`
-        : `<div class="mm-s-note">${TEXT || textFailed ? `Nothing in ModernMath matches “${esc(q)}”. The search finds statements by title, tag, label, number or text, entries, areas and classes of MSC2020.` : "Reading the text of the statements…"}</div>${more}`;
+        : `<div class="mm-s-note">${TEXT || textFailed ? `Nothing in ModernMath matches “${esc(q)}”. The search finds statements by title, tag, label, number or text, pages, areas and classes of MSC2020.` : "Reading the text of the statements…"}</div>${more}`;
       open();
       mark(results.length ? 0 : -1);
     }
@@ -641,7 +647,7 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
       dialog.className = "mm-s-dialog";
       dialog.setAttribute("aria-label", "Search ModernMath");
       dialog.innerHTML = `<form class="mm-s-form" action="${esc(BASE)}" role="search"><input type="search" name="q" ` +
-        `placeholder="A title, a tag, Theorem 5.2, an entry, an area, 46B20…" aria-label="Search ModernMath: statements, entries, areas and classes of MSC2020">` +
+        `placeholder="A title, a tag, Theorem 18A40.1.3, a page, an area, 46B20…" aria-label="Search ModernMath: statements, pages, areas and classes of MSC2020">` +
         `<button type="button" class="mm-s-close">Close</button></form><div class="mm-s-into"></div>` +
         (themeButton() ? `<button type="button" class="mm-s-words">Search the words of the pages instead</button>` : "");
       document.body.appendChild(dialog);

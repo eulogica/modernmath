@@ -901,7 +901,7 @@ back to ordered groups in 1942, now without commutativity {cite:p}`Levi1942`; th
 roots in {prf:ref}`prop-bi-order-properties` is attributed to that paper (Chapter III, Corollary
 5 and Proposition 9 of {cite}`Fuchs1963`).
 
-Most of the theory of this section dates from the years 1947 to 1954. Fuchs attributes the first
+Most of the theory of this page dates from the years 1947 to 1954. Fuchs attributes the first
 statement of {prf:ref}`thm-central-series` to Šimbireva {cite:p}`Simbireva1947` and B. H.
 Neumann {cite:p}`Neumann1949`, and the second, for the lower central series, to Neumann, who
 also treated the upper central series, as in {prf:ref}`cor-nilpotent-bi-orderable`. That powers

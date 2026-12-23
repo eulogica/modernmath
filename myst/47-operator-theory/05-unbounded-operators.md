@@ -21,16 +21,16 @@ one $T$ has an adjoint $T^*$, the largest formal adjoint of $T$
 ({prf:ref}`def-formal-adjoint` and {prf:ref}`def-unbounded-adjoint` and
 {prf:ref}`prop-unbounded-adjoint`). The graph of $T^*$ is an orthogonal
 complement, so $T^*$ is closed ({prf:ref}`thm-unbounded-adjoint-closed`). The
-entry then treats symmetric and self-adjoint operators
+page then treats symmetric and self-adjoint operators
 ({prf:ref}`def-unbounded-self-adjoint` and
 {prf:ref}`prop-symmetric-operators`). For the restriction of a bounded
 operator to a dense subspace the adjoint is the Hilbert space adjoint of the
-bounded operator, and a bounded operator is self-adjoint in the sense of this entry
+bounded operator, and a bounded operator is self-adjoint in the sense of this page
 exactly when it is self-adjoint as a bounded operator
 ({prf:ref}`prop-unbounded-adjoint-bounded`); self-adjoint operators are
 closed ({prf:ref}`prop-self-adjoint-closed`).
 
-In this entry the scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, and
+On this page the scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, and
 inner products are linear in the first variable and conjugate linear in the second
 ({prf:ref}`def-hilbert-space`). An *operator*, as everywhere in this
 area, is a bounded linear map defined on the whole space, and $B(H,K)$ is the space
@@ -495,7 +495,7 @@ self-adjoint here, a notion that it credits to E. Schmidt (Definitions 6, 7 and 
 pioneering works on unbounded symmetric and self-adjoint operators (Section 3.6 of
 {cite}`Schmudgen2012`).
 
-The method of graphs, on which this entry rests, is due to von Neumann, in a paper of 1932 on
+The method of graphs, on which this page rests, is due to von Neumann, in a paper of 1932 on
 adjoint operators {cite:p}`vonNeumann1932Adjungierte`; see the notes of Rudin (Appendix B of
 {cite}`Rudin1991`) and Schmüdgen (Section 3.6 of {cite}`Schmudgen2012`). In particular the
 adjoint is found from the orthogonal complement of a graph, as in
@@ -511,7 +511,7 @@ of {cite}`Weidmann1980`); Schmüdgen calls it symmetric in both cases (Definitio
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/LinearAlgebra/LinearPMap.lean` (by Yury Kudryashov and Moritz
 Doll), `Mathlib/Topology/Algebra/Module/LinearPMap.lean` and
 `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean` (by Moritz Doll), with

@@ -574,7 +574,7 @@ $\mathbb{C}^n$ (Theorem 2.2.11 of {cite}`Marker2002`).
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib (by Chris Hughes), in the files
+The statements on this page are formalised in Mathlib (by Chris Hughes), in the files
 `Ring/Basic.lean`, `Ring/FreeCommRing.lean`, `Field/Basic.lean`, `Field/CharP.lean` and
 `Field/IsAlgClosed.lean` of the folder `Mathlib/ModelTheory/Algebra`, and in the files
 `AxGrothendieck.lean` and `IsAlgClosed/Classification.lean` of the folder `Mathlib/FieldTheory`.
