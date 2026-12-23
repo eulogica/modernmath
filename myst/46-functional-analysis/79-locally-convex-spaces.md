@@ -499,7 +499,7 @@ countable base, and their Minkowski functionals define the topology, as in the p
 {prf:ref}`thm-locally-convex-seminorms` (Corollary 3.34 and proof of Theorem 3.35 of {cite}`Osborne2014`).
 :::
 
-:::{prf:definition} Fr\'echet spaces
+:::{prf:definition} Fréchet spaces
 :label: def-frechet-space
 
 A *Fréchet space* is a Hausdorff locally convex space over $\mathbb{F}$ that is
