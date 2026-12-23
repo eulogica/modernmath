@@ -2846,23 +2846,58 @@ B_{\mathbb T}:=B^1(R;\mathbb T)
 \end{lemma}
 
 \begin{proof}
-Every cocycle is zero (respectively one) on units and is determined on
-inverse arrows by its value on the chosen orientation. Since the nonunit
-arrows form a discrete component of $R$, the values on the chosen arrows can
-be prescribed arbitrarily, which gives the two identifications. The first
-space has the product topology, because a compact subset of $R$ meets only
-finitely many nonunit arrows.
-Let $f\in C(X,F)$ and let $h$ be its restriction to $Y$. The function $\widetilde h$ on $X$ that is $h$ on $Y$
-and $h(r_i(s_m))$ at $(m,i)$ is continuous. Subtracting it from $f$, or dividing $f$ by it, gives a
-continuous function on $X$ that is zero, or one, on $Y$, so its values at the isolated points $(m,i)$ tend
-to zero, or to one. Hence the coboundary of $f$ is, written additively,
+\uses{prop:afs-boundary-cartan-model, def:afs-boundary-ranges, def:groupoid-cohomology, def:la-cohomological-length}
+Let $0_F$ be the identity of $F$, so that $0_{\mathbb R}=0$ and $0_{\mathbb T}=1$. By the construction
+of $R$ in the proof of Proposition~\ref{prop:afs-boundary-cartan-model}, the space $X$ of units is clopen in $R$ and its complement is
+discrete. This complement consists of the arrows $\gamma_m$ from $(m,1)$ to $(m,0)$ and their inverses.
+
+\emph{Cocycles.} The products of composable nonunit arrows are the units
+$\gamma_m\gamma_m^{-1}=(m,0)$ and $\gamma_m^{-1}\gamma_m=(m,1)$. So a function $c\colon R\to F$ is a
+homomorphism if and only if it is $0_F$ on $X$ and $c(\gamma_m^{-1})$ is the inverse of $c(\gamma_m)$ in $F$ for
+every $m$, and the values $c(\gamma_m)$ can be prescribed arbitrarily. Every such $c$ is continuous,
+since it is constant on the clopen set $X$ and the complement of $X$ is open and discrete. Hence
+$c\mapsto(c(\gamma_m))_m$ is an isomorphism of $Z^1(R;F)$ onto $F^{\mathbb N}$, and for $F=\mathbb R$ the
+bounded cocycles correspond to the bounded sequences. A compact subset of $R$ contains only
+finitely many nonunit arrows, because they form a closed discrete set, and all cocycles agree on $X$;
+moreover every $\{\gamma_m\}$ is compact. So uniform convergence on compact sets is convergence at
+every $\gamma_m$, and the compact-open topology becomes the product topology.
+
+\emph{Continuous functions on $X$.} For $h\in C(Y,F)$ let $\widetilde h$ be the function on $X$ that is $h$ on
+$Y$ and $h(r_i(s_m))$ at $(m,i)$. It is continuous: if $h$ maps a neighbourhood $U$ of $y\in Y$ into an open
+set $V$, then $\widetilde h$ maps the neighbourhood $U\cup\{(m,i):r_i(s_m)\in U\}$ of $y$ in $X$ into $V$. Let
+$f\in C(X,F)$, let $h$ be its restriction to $Y$, and let $e=f-\widetilde h$ if $F=\mathbb R$ and
+$e=f\,\widetilde h^{-1}$ if $F=\mathbb T$. Then $e$ is continuous and equal to $0_F$ on $Y$. For every open
+neighbourhood $V$ of $0_F$ the set $\{x\in X:e(x)\notin V\}$ is compact and consists of isolated points of
+$X$, so it is finite. Hence $e(m,i)\to0_F$ as $m\to\infty$, for $i=0,1$.
+
+\emph{Coboundaries.} The value at $\gamma_m$ of the coboundary of $f$ is
 \[
-f(m,0)-f(m,1)=h(r_0(s_m))-h(r_1(s_m))+c_m,\qquad c_m\to0.
+\begin{aligned}
+f(m,0)-f(m,1)&=h(r_0(s_m))-h(r_1(s_m))+\bigl(e(m,0)-e(m,1)\bigr)&&\text{if }F=\mathbb R,\\
+f(m,0)f(m,1)^{-1}&=h(r_0(s_m))\,h(r_1(s_m))^{-1}\cdot e(m,0)e(m,1)^{-1}&&\text{if }F=\mathbb T.
+\end{aligned}
 \]
-This gives the inclusions from left to right. Conversely the sequences in $E_F(\mathcal H_F)$ are the coboundaries of
-the functions $\widetilde h$, and every null sequence in these formulas is a coboundary: assign
-its values to $(m,0)$ and zero, or one, to $(m,1)$ and to $Y$.
+The first part is the value at $s_m$ of the element $h\circ r_0-h\circ r_1$ of $\mathcal H_{\mathbb R}$, or
+$(h\circ r_0)(h\circ r_1)^{-1}$ of $\mathcal H_{\mathbb T}$, and the second part tends to $0_F$. This gives the
+inclusions from left to right in \eqref{eq:afs-cartan-sequence-coboundaries}. Conversely, let $h\in C(Y,F)$ and
+$c\in c_0(\mathbb N,F)$. The function $k$ on $X$ with $k(m,0)=c_m$, $k(m,1)=0_F$, and $k=0_F$ on $Y$ is
+continuous, since $c_m\to0_F$. By the same formulas, with $\widetilde h+k$, or $\widetilde h\,k$, in place of $f$,
+the coboundary of this function is $E_{\mathbb R}(h\circ r_0-h\circ r_1)+c$, or
+$E_{\mathbb T}((h\circ r_0)(h\circ r_1)^{-1})\,c$. This gives the other two inclusions.
 \end{proof}
+
+\begin{remark}[Two topologies on the coboundaries]\label{rem:afs-coboundary-topologies}
+\uses{lem:afs-boundary-cocycle-sequences, def:la-cohomological-length, prop:closed-subgroups}
+The equalities \eqref{eq:afs-cartan-sequence-coboundaries} are equalities of subgroups of
+$F^{\mathbb N}$. The Polish topology of $B_F$ is the quotient topology of the coboundary map
+$C(X,F)\to B_F$ (Definition~\ref{def:la-cohomological-length}), where $C(X,F)$ has the uniform topology. It
+is strictly finer than the topology that $B_F$ inherits from the product $F^{\mathbb N}$. It is finer
+because the coboundary map is continuous into $F^{\mathbb N}$. If the two agreed, $B_F$ would be closed
+in $F^{\mathbb N}$ (Proposition~\ref{prop:closed-subgroups}), hence equal to $F^{\mathbb N}$, since it
+contains the dense subgroup $c_0(\mathbb N,F)$. But if $(s_{m_k})$ is a convergent subsequence of
+$(s_m)$, then $(z_{m_k})$ converges for every $z\in B_F$, by \eqref{eq:afs-cartan-sequence-coboundaries},
+so $B_F\neq F^{\mathbb N}$.
+\end{remark}
 
 
 \begin{lemma}\label{lem:afs-boundary-cocycle-first-stage}
