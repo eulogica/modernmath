@@ -211,9 +211,11 @@ The extension of Lipschitz functions was found in 1934. McShane proved
 {cite}`McShane1934`), and Whitney gave the same construction in a footnote to the paper on the
 extension of differentiable functions (p. 63 of {cite}`Whitney1934`). Both used the formula with
 the supremum; the one with the infimum was used by Czipszer and Gehér in 1955
-({cite}`CzipszerGeher1955`; {cite}`Gutev2024`). In the same year 1934 Kirszbraun showed that
-Lipschitz maps from a subset of a Euclidean space to a Euclidean space extend with the same
-constant {cite:p}`Kirszbraun1934`. For the Euclidean metric this does not follow from
+({cite}`CzipszerGeher1955`; {cite}`Gutev2024`). McShane's paper treats in the same way the
+functions with a concave modulus of continuity that tends to $0$ at $0$, and so the Hölder
+functions (Theorem 2 and Corollary 1 of {cite}`McShane1934`). In the same year 1934 Kirszbraun
+showed that Lipschitz maps from a subset of a Euclidean space to a Euclidean space extend with
+the same constant {cite:p}`Kirszbraun1934`. For the Euclidean metric this does not follow from
 {prf:ref}`thm-lipschitz-extension`(2), which concerns the maximum metric.
 
 The definition and the extension theorem follow the first chapter of the book of Benyamini and

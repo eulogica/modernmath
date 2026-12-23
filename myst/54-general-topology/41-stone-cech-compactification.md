@@ -139,14 +139,18 @@ $\operatorname{Ult}(X)$ ({prf:ref}`prop-closed-conditions-dense`). So $q_X=h^{-1
 % history
 
 Tychonoff proved in 1930 that the completely regular Hausdorff spaces are exactly the subspaces
-of compact Hausdorff spaces, by embedding such a space in a cube, a product of intervals
-{cite:p}`Tychonoff1930`. The compactification $\beta X$ was introduced in 1937 in two papers.
-Čech embedded $X$ in the cube with one factor for every continuous function from $X$ to $[0,1]$,
-as in {prf:ref}`prop-stone-cech-cube`, characterised the closure of $X$ by the extension of
-bounded continuous functions, and showed that the space is determined by this property (Chapter
-II, pp. 831–832 of {cite}`Cech1937`). M. H. Stone obtained the same space from the ring of the
-bounded continuous functions on $X$, in a long paper that applies the theory of Boolean rings to
-topology {cite:p}`Stone1937`.
+of compact Hausdorff spaces, by embedding such a space in a cube, a product of intervals (Satz
+II, p. 545 of {cite}`Tychonoff1930`). The compactification $\beta X$ was introduced in 1937 in
+two papers. Čech embedded $X$ in the cube with one factor for every continuous function from $X$
+to $[0,1]$, as in {prf:ref}`prop-stone-cech-cube`, characterised the closure of $X$ by the
+extension of bounded continuous functions, and showed that the space is determined by this
+property (Chapter II, pp. 831–832 of {cite}`Cech1937`). M. H. Stone, in a long paper that
+applies the theory of Boolean rings to topology, obtained a compact space whose points
+correspond to the maximal ideals of the ring of the bounded continuous real functions on $X$, as
+a quotient of the space of the prime ideals of a Boolean ring of subsets of $X$ (Theorem 78 of
+{cite}`Stone1937`). Stone proved that every function of the ring extends to this space (Theorem
+79 of {cite}`Stone1937`), and that the space maps continuously onto every other compactification
+of $X$ (Theorem 88 of {cite}`Stone1937`).
 
 Čech credited the proof of the existence of $\beta X$ to Tychonoff (pp. 823 and 831 of
 {cite}`Cech1937`). Herrlich and Strecker remark that this is too generous: Tychonoff kept the

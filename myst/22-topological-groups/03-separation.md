@@ -136,7 +136,7 @@ not mention the invariance of the metric constructed there from a chain of neigh
 groups, as the abelian groups of {prf:ref}`rem-birkhoff-kakutani-pseudonorm` do
 ({cite}`Kac1953`; Theorem 3.4.22 of {cite}`ArhangelskiiTkachenko2008`). That the product of
 uncountably many infinite cyclic groups in {prf:ref}`ex-hausdorff-linear-topologies` is not
-normal was found by A. H. Stone in 1948 ({cite}`StoneAH1948`; Problem 1.7.A of
+normal was found by A. H. Stone in 1948 (Theorem 3 of {cite}`StoneAH1948`; Problem 1.7.A of
 {cite}`ArhangelskiiTkachenko2008`).
 
 The text follows the book of Außenhofer, Dikranjan and Giordano Bruno

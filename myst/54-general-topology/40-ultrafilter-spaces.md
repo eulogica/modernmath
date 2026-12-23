@@ -140,10 +140,11 @@ $X$, is enough.
 
 The space of the ultrafilters on a set was found in 1937 from two sides. Stone made the set of
 the prime ideals of a Boolean ring into a topological space, which is a totally disconnected
-locally compact Hausdorff space, and compact if the ring has a unit {cite:p}`Stone1937`. The
-prime ideals of the ring of all subsets of $X$ are the complements of the ultrafilters on $X$,
-so this construction contains {prf:ref}`thm-ultrafilter-space-compact`. In the same year Čech
-studied the largest compactification of a completely regular space, described in
+locally compact Hausdorff space, and compact if the ring has a unit (Theorem 1 of
+{cite}`Stone1937`). The prime ideals of the ring of all subsets of $X$ are the complements of
+the ultrafilters on $X$, so this construction contains
+{prf:ref}`thm-ultrafilter-space-compact`. In the same year Čech studied the largest
+compactification of a completely regular space, described in
 [](#sec-stone-cech-compactification). For the space of the integers with the discrete topology
 Čech wrote that a point of the compactification outside the space can hardly be given
 effectively, and left open how many points there are p. 823 of {cite}`Cech1937`. Pospíšil

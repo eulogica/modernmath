@@ -203,8 +203,8 @@ by this property; as a second application of regularity the note treats double l
 
 Extensions from a dense subspace also occur in the theory of compactifications, where a space is
 embedded as a dense subspace of a compact Hausdorff space. Čech {cite:p}`Cech1937` and Stone
-{cite:p}`Stone1937` constructed in 1937 the compactification to which every bounded continuous
-real function extends ([](#sec-stone-cech-compactification)).
+(Theorems 78 and 79 of {cite}`Stone1937`) constructed in 1937 the compactification to which
+every bounded continuous real function extends ([](#sec-stone-cech-compactification)).
 
 The text follows Bourbaki for the limits relative to a subset (Chapter I, §7, no. 5 of
 {cite}`Bourbaki1989`) and for {prf:ref}`thm-extension-by-continuity` (Chapter I, §8, no. 5,

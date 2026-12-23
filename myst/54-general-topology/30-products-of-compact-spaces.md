@@ -161,13 +161,13 @@ by {prf:ref}`thm-closed-projection`. So $f$ is continuous
 % history
 
 In 1930 Tychonoff defined the product topology on an arbitrary power of the interval $[0,1]$ and
-showed that these cubes are compact {cite:p}`Tychonoff1930`. The theorem for all products of
-compact spaces is stated in Tychonoff's paper of 1935 on fixed points, with the remark that the
-proof for intervals applies word for word {cite:p}`Tychonoff1935Fixpunkt`. Čech stated and
-proved it in 1937 without crediting Tychonoff for it {cite:p}`Cech1937`. Herrlich and Strecker
-discuss the credit for the theorem and compare the two proofs, which both construct the
-coordinates of a complete accumulation point of an infinite set by transfinite induction (pp.
-265–267 of {cite}`HerrlichStrecker1997`).
+showed that these cubes are compact (pp. 546 and 548–550 of {cite}`Tychonoff1930`). The theorem
+for all products of compact spaces is stated in Tychonoff's paper of 1935 on fixed points, with
+the remark that the proof for intervals applies word for word (p. 772 of
+{cite}`Tychonoff1935Fixpunkt`). Čech stated and proved it in 1937 without crediting Tychonoff
+for it {cite:p}`Cech1937`. Herrlich and Strecker discuss the credit for the theorem and compare
+the two proofs, which both construct the coordinates of a complete accumulation point of an
+infinite set by transfinite induction (pp. 265–267 of {cite}`HerrlichStrecker1997`).
 
 Shorter proofs came with the new descriptions of compactness. In 1939 Alexander deduced the
 theorem from the lemma that is now the subbase theorem {cite:p}`Alexander1939`

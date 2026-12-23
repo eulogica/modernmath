@@ -122,10 +122,11 @@ single cogenerator, which is a coseparating object. Freyd remarked that the firs
 a smallness condition that relates the functor and both categories, while in the second the
 condition is always satisfied.
 
-The Stone–Čech compactification was constructed by Stone {cite:p}`Stone1937` and by Čech
-{cite:p}`Cech1937`. The deduction in {prf:ref}`ex-stone-cech`, with the lemma of Urysohn and the
-theorem of Tychonoff as the only topological facts, is the first application of the special
-theorem in the book of Freyd (Chapter 3, Exercise M of {cite}`Freyd1964`).
+The Stone–Čech compactification was constructed by Stone (Theorems 78 and 79 of
+{cite}`Stone1937`) and by Čech {cite:p}`Cech1937`. The deduction in {prf:ref}`ex-stone-cech`,
+with the lemma of Urysohn and the theorem of Tychonoff as the only topological facts, is the
+first application of the special theorem in the book of Freyd (Chapter 3, Exercise M of
+{cite}`Freyd1964`).
 
 The text follows Sections 4.5 and 4.6 of the book of Riehl {cite:p}`Riehl2016`. The proof of the
 general theorem through an initial object of a category of arrows is from there.
