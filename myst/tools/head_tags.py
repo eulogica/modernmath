@@ -32,7 +32,9 @@ gives every MyST page:
   button keeps its usual meaning;
 * citations that lead to the references of the page (cites_inside). mystmd links them to
   the publisher, but only the references of a page link to the literature (AGENTS.md). A
-  citation of a work below the "Show all" button of a long list opens the list (CITES).
+  citation of a work below the "Show all" button of a long list opens the list (CITES);
+* the name of that list, "Bibliography" (AGENTS.md), which the theme calls "References", the
+  name of the dropdown that holds it (rename_bibliography).
 
 With --rest, run once the whole site is built (after the search is written), it gives
 every other page (the LaTeX version and its tag pages, the search, the dependency
@@ -55,6 +57,7 @@ Usage (from myst/, as in .github/workflows/build.yml):
 
 import html
 import json
+import os
 import re
 import shutil
 import sys
@@ -124,6 +127,36 @@ def cites_inside(body):
     return CITED.sub(lambda m: f'{m.group(1)}<a href="#{place[m.group(2)]}" class="hover-link">'
                      if m.group(2) in place else
                      f'{m.group(1)}<a href="#references" data-work="{m.group(2)}" class="hover-link">', body)
+
+
+# The heading of the list of works, in a page and in the script of the theme.
+HEADING = re.compile(r'(<header class="myst-bibliography-header\b[^>]*>)References(<a\b[^>]*>)')
+HEADING_SCRIPT = re.compile(r'(\bmyst-bibliography-header\b[^`"\']*(?P<q>[`"\']),children:\[(?P=q))(?:References|Bibliography)'
+                            r'((?P=q),.{0,120}?\btitle:(?P=q)Link to )(?:References|Bibliography)(?=(?P=q))', re.S)
+
+
+def rename_bibliography(site):
+    """Call the list of works "Bibliography" in the scripts of the theme; whether they had it.
+
+    The theme writes the heading twice: in the page, and again in the browser, from its script.
+    React draws a page anew when the two differ, so main() renames the heading in the pages only
+    when it is renamed here. The anchor #references stays, since links lead to it."""
+    renamed = {}
+    for script in sorted((site / "_assets").glob("*.js")):
+        text = script.read_text(encoding="utf-8")
+        if "myst-bibliography-header" in text:
+            renamed[script], count = HEADING_SCRIPT.subn(r"\g<1>Bibliography\g<3>Bibliography", text)
+            if not count:
+                return False
+    for script, text in renamed.items():
+        script.write_text(text, encoding="utf-8", newline="\n")
+    return bool(renamed)
+
+
+def bibliography_heading(body):
+    """The body of a page, with its list of works under the heading "Bibliography"."""
+    return HEADING.sub(lambda m: f'{m.group(1)}Bibliography'
+                       f'{m.group(2).replace("Link to References", "Link to Bibliography")}', body)
 
 
 # Keeps HOME_TITLE on the front page when the theme, once loaded, sets the title again.
@@ -356,7 +389,8 @@ def main():
     cards = area_cards(site)
     tree = Tree()
     entry_stems = {entry["url"].rstrip("/") + "/": stem for stem, entry in tree.entries.items()}
-    done = 0
+    renamed = rename_bibliography(site)
+    done = old_name = 0
     for page in sorted(site.rglob("*.html")):
         text = page.read_text(encoding="utf-8")
         head_end = text.find("</head>")
@@ -414,8 +448,17 @@ def main():
             tags.append(KEEP_TITLE)
         if path in entry_stems:
             tags.append(breadcrumb_json(tree, entry_stems[path], path))
-        page.write_text(head + "".join(tags) + cites_inside(rest), encoding="utf-8", newline="\n")
+        rest = cites_inside(rest)
+        if renamed:
+            rest = bibliography_heading(rest)
+        old_name += 'id="references"' in rest and ">Bibliography<" not in rest
+        page.write_text(head + "".join(tags) + rest, encoding="utf-8", newline="\n")
         done += 1
+    if old_name:
+        # GitHub shows a line that begins so as a warning of the build.
+        print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else ''}The list of works is not "
+              f'called "Bibliography" on {old_name} MyST pages: the theme no longer writes its '
+              "heading as head_tags.py expects (HEADING, HEADING_SCRIPT)")
     print(f"Completed the head of {done} MyST pages "
           f"({len(described)} with a description of their own, {len(cards)} area cards)")
 

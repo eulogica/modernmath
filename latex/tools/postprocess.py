@@ -659,22 +659,22 @@ def history(stem, main_text):
 
 
 def cited_works(main_text, works):
-    """The references of a page: the works that it cites, in the order of their numbers, each
+    """The Bibliography of a page: the works that it cites, in the order of their numbers, each
     as the bibliography gives it. works: key -> (its place in the bibliography, its address
     there, its number, its text)."""
     keys = {a["href"].split("#", 1)[1] for a in main_text.select("span.cite a[href*='#']")}
     rows = "".join(f'<dt><a href="{html.escape(href)}">{number}</a></dt><dd>{text}</dd>'
                    for _, href, number, text in sorted(works[k] for k in keys if k in works))
-    return f'<h2>References</h2><dl class="mm-references">{rows}</dl>' if rows else ""
+    return f'<h2>Bibliography</h2><dl class="mm-references">{rows}</dl>' if rows else ""
 
 
 def page_foot(stem, main_text, works, changed):
     """The dropdowns at the foot of the page of a source file, with the content, the order and
     the words of those that myst/tools/source_links.py writes in the MyST version: first the
-    History of the entry; then the note on the formalisation, the source, the date, the copies
-    for programs, the licence and the references."""
+    History of the entry; then "References", with the note on the formalisation, the source, the
+    date, the copies for programs, the licence, and the Bibliography."""
     tex, twin = layout.tex_rel(stem), layout.myst_rel(stem)
-    references = cited_works(main_text, works)  # of the whole page, with its note and its History
+    bibliography = cited_works(main_text, works)  # of the whole page, with its note and its History
     note = [p.extract() for p in formalisation_note(stem, main_text)]
     past = [p.extract() for p in history(stem, main_text)]
     rows = [f'<p class="source-links"><em>Source of this page:</em> {file_links(tex)}'
@@ -690,9 +690,7 @@ def page_foot(stem, main_text, works, changed):
     rows.append('<p><em>Licence of the text and the figures:</em> '
                 f'<a rel="license" href="{layout.LICENCE_URL}">{layout.LICENCE}</a>. '
                 '<a href="/guide/#sec-licence">How to reuse them</a>.</p>')
-    title = ("Formalisation, source, licence, and references" if note
-             else "Source, licence, and references")
-    rows.append(references)
+    rows.append(bibliography)
     main_text.append(frag('<hr class="mm-rule"/>')[0])
     if past:
         fold = frag('<details class="mm-foot mm-fold"><summary>History</summary>'
@@ -701,7 +699,7 @@ def page_foot(stem, main_text, works, changed):
             fold.div.append(p)
         main_text.append(fold)
     foot = frag('<details class="mm-foot mm-fold">'
-                f'<summary>{title}</summary><div class="mm-body mm-page-foot">{"".join(rows)}</div>'
+                f'<summary>References</summary><div class="mm-body mm-page-foot">{"".join(rows)}</div>'
                 '</details>')[0]
     for p in reversed(note):
         foot.div.insert(0, p)
@@ -2176,7 +2174,7 @@ def main():
             placed += 1
     print(f"codes and dependency graph in the introductions of {placed} areas")
 
-    # The foot of every page, folded: its History, then its source, date, copies, licence, and references.
+    # The foot of every page, folded: its History, then its References (page_foot).
     changed = dates.modified()
     feet = 0
     for stem, name in page_of_file.items():
@@ -2184,7 +2182,7 @@ def main():
         if not main_text.find("details", class_="mm-foot"):
             page_foot(stem, main_text, works, changed)
             feet += 1
-    print(f"source, date, licence, and references folded at the foot of {feet} pages")
+    print(f"References folded at the foot of {feet} pages")
 
     # Each entry, and each area, is also a page of the MyST version.
     print(f"{name_twins(pages, page_of_file)} pages name their page in the MyST version as the canonical one")
