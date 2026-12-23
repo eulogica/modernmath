@@ -1,5 +1,5 @@
 ---
-description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact, and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected, and totally disconnected spaces, locally constant maps, extremally disconnected spaces, metric spaces, complete and compact metric spaces, uniform spaces and their completions, uniform convergence, equicontinuity and compact sets of continuous maps, the compact-open topology, the Stone–Weierstrass theorem, ideals of continuous functions, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
+description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact, and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected, and totally disconnected spaces, locally constant maps, linearly ordered spaces, closed orders, monotone maps, extremally disconnected spaces, metric spaces, complete and compact metric spaces, uniform spaces and their completions, uniform convergence, equicontinuity and compact sets of continuous maps, the compact-open topology, the Stone–Weierstrass theorem, ideals of continuous functions, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
 ---
 
 (sec-about-general-topology)=
@@ -16,7 +16,7 @@ compact spaces, Tychonoff's theorem, proper maps, locally compact, $\sigma$-comp
 paracompact spaces, partitions of unity, compactly generated spaces, the one-point and
 Stone–Čech compactifications, spaces of ultrafilters, connected spaces and
 connected components, totally disconnected and locally connected spaces, path-connected
-spaces, locally constant maps, zero-dimensional
+spaces, locally constant maps, linearly ordered spaces, closed orders, monotone maps, zero-dimensional
 and extremally disconnected spaces, scattered spaces, metric spaces, bounded sets, proper, complete, and
 compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, completions,
 thickenings, covering numbers, Hölder maps, the Hausdorff distance and the Vietoris
@@ -117,7 +117,11 @@ their closed sets, metrics on countable products, and trees and their bodies;
 theorem; [completely metrizable spaces](#sec-completely-metrizable-spaces); and the
 [classification of compact metrizable spaces](#sec-compact-metrizable-classification),
 where homeomorphism is a complete orbit equivalence relation. *54Fxx Special properties of
-topological spaces* treats [zero-dimensional spaces](#sec-zero-dimensional-spaces), with the
+topological spaces* treats [linearly ordered spaces and their subspaces](#sec-order-topology),
+[topological spaces with a closed order](#sec-closed-orders),
+[compactness and connectedness of linearly ordered spaces](#sec-complete-linear-orders), with the
+intermediate value theorem, [monotone maps and limits](#sec-monotone-maps), and
+[zero-dimensional spaces](#sec-zero-dimensional-spaces), with the
 partitions of compact ones into clopen sets. *54Gxx Peculiar topological spaces* treats
 [extremally disconnected spaces](#sec-extremally-disconnected-spaces), which among the
 compact Hausdorff spaces are the projective ones, and
@@ -227,7 +231,9 @@ of {cite}`Bourbaki1989b`). Fox defined the compact-open topology in 1945 ({cite}
 to Section 3.4 of {cite}`Engelking1989`). In 1937 Stone extended Weierstrass's theorem of 1885 on
 the approximation of functions by polynomials {cite:p}`Weierstrass1885` to compact Hausdorff
 spaces, and determined the closed ideals of their rings of continuous functions (Theorems 82 and
-85 of {cite}`Stone1937`).
+85 of {cite}`Stone1937`). Linearly ordered sets are examples of topological spaces in Hausdorff's
+book of 1914 (Chapter VII, p. 214 of {cite}`Hausdorff1914`). Topological spaces with a closed order
+were studied by Nachbin, in notes of 1948 and a thesis of 1950 {cite:p}`Nachbin1965`.
 
 The pages on spaces, maps, and constructions follow mainly Bourbaki (Chapter I of
 {cite}`Bourbaki1989`) and Engelking (Sections 1.1–1.6 and 2.1–2.4 of {cite}`Engelking1989`).
@@ -251,6 +257,7 @@ an isomorphism of topological groups is as in Becker and Kechris (Section 1.2 of
 {cite}`Engelking1989`), those on uniform convergence and spaces of maps follow Bourbaki (Chapter
 X of {cite}`Bourbaki1989b`), Kelley (Chapter 7 of {cite}`Kelley1975`), and Engelking (Section
 3.4 of {cite}`Engelking1989`), those on algebras of continuous functions also use Conway
-{cite:p}`Conway1985`, and
+{cite:p}`Conway1985`, those on linearly ordered spaces follow Munkres (Sections 14, 16, 24, and 27
+of {cite}`Munkres2000`), Engelking, and Bourbaki, and
 [](#sec-non-archimedean-uniformities) follows papers of van Rooij
 {cite:p}`vanRooij1970` and Windisch {cite:p}`Windisch2021`. Each page gives its own history.
