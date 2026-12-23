@@ -16,7 +16,7 @@ A topological space $X$ is \emph{preirreducible} if $U\cap V\neq\emptyset$ for a
 Every subset with exactly one point is irreducible.
 
 \begin{proposition}[Criteria for irreducible sets]\label{prop:irreducible-criteria}
-\uses{def:irreducible-space, def:connected-space}
+\uses{def:irreducible-space, def:connected-space, def:dense}
 \origin{\cite[Chapitre~0, 2.1.1]{EGAI}; \cite[Proposition~1.15]{GortzWedhorn2020}}
 Let $X$ be a topological space and $A\subseteq X$. The following are equivalent:
 \begin{enumerate}
@@ -50,7 +50,7 @@ The last claim is (f) for the open subset $A$ of $A$.
 \end{proof}
 
 \begin{proposition}[Closure and open subsets of irreducible sets]\label{prop:irreducible-closure}
-\uses{def:irreducible-space}
+\uses{def:irreducible-space, def:interior-closure}
 \origin{\cite[Lemma~1.17 and equation~(1.5.1)]{GortzWedhorn2020}}
 Let $X$ be a topological space.
 \begin{enumerate}
@@ -73,7 +73,7 @@ is not empty. So $B$ is irreducible. The set $U\cap A$ is dense in $A$ by Propos
 \end{proof}
 
 \begin{proposition}[Images, products, and inverse images]\label{prop:irreducible-images}
-\uses{def:irreducible-space, def:continuous-map, def:open-closed-map, def:product-topology}
+\uses{def:irreducible-space, def:continuous-map, def:open-closed-map, def:product-topology, def:dense}
 \origin{\cite[Tags~0379 and~004Z]{StacksProject}; \cite[Proposition~8.4.7]{GoubaultLarrecq2013}}
 \begin{enumerate}
 \item Let $f\colon X\to Y$ be a continuous map between topological spaces. If $A\subseteq X$ is irreducible, then $f(A)$ is irreducible.
@@ -118,7 +118,7 @@ subsets of the irreducible space $U_j$, so they have a common point, and $i\sim 
 \end{proof}
 
 \begin{proposition}[Irreducible sets in Hausdorff spaces]\label{prop:irreducible-hausdorff}
-\uses{def:irreducible-space, def:hausdorff-space, def:specialisation}
+\uses{def:irreducible-space, def:hausdorff-space, def:specialisation, def:interior-closure, def:continuous-map}
 Let $X$ be a topological space and $A$ a nonempty subset of $X$.
 \begin{enumerate}
 \item If $X$ is an $R_1$ space, then $A$ is irreducible if and only if any two points of $A$ are inseparable, and if and only if $A\subseteq\overline{\{x\}}$ for every $x\in A$.
@@ -182,7 +182,7 @@ $F'$ that contains $F$. It belongs to $\mathcal{F}$, so $F=F'$.
 \end{proof}
 
 \begin{proposition}[Finitely many irreducible components]\label{prop:finitely-many-components}
-\uses{def:irreducible-component}
+\uses{def:irreducible-component, def:interior-closure}
 \origin{\cite[Tag~0052]{StacksProject}}
 Let $X$ be a topological space and $Z$ an irreducible component of $X$.
 \begin{enumerate}
