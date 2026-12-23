@@ -5065,3 +5065,166 @@ thm:zero-dimensional-uniformisable:
       Mathlib states that the topology of a non-Archimedean uniformity has a basis of open and closed
       sets. The converse is not stated.
     checked: 2026-12-23
+
+# Uniform convergence, uniformities on spaces of maps, equicontinuity and the Arzelà-Ascoli theorem.
+
+def:uniform-convergence:
+  - decl: [TendstoUniformlyOn, TendstoUniformly, TendstoLocallyUniformlyOn, TendstoLocallyUniformly, UniformCauchySeqOn, TendstoUniformlyOnFilter]
+    match: definition
+    note: >-
+      Mathlib has no name for pointwise convergence on a set. The last declaration is a common form of
+      these notions, for a filter on the set where the maps are defined.
+    checked: 2026-12-23
+
+prop:uniform-convergence:
+  - decl: [TendstoUniformlyOn.tendsto_at, TendstoUniformlyOn.tendstoLocallyUniformlyOn, TendstoLocallyUniformlyOn.tendsto_at, TendstoUniformlyOn.mono, TendstoUniformlyOnFilter.mono_left, TendstoUniformlyOn.comp, UniformContinuous.comp_tendstoUniformlyOn, TendstoLocallyUniformlyOn.comp, UniformContinuous.comp_tendstoLocallyUniformlyOn, TendstoUniformlyOn.uniformCauchySeqOn, UniformCauchySeqOn.tendstoUniformlyOn_of_tendsto, UniformCauchySeqOn.cauchy_map]
+    match: partial
+    note: >-
+      The first three declarations are item (1), the next two are item (2) without the union, then four
+      are item (3), two are item (4), and the last one gives the pointwise limits of item (5), which
+      follows with item (4).
+    checked: 2026-12-23
+
+thm:uniform-limits:
+  - decl: [continuousAt_of_locally_uniform_approx_of_continuousAt, TendstoLocallyUniformly.continuous, TendstoUniformly.continuous, TendstoUniformly.uniformContinuous, TendstoUniformly.tendsto_of_eventually_tendsto]
+    match: partial
+    note: >-
+      The first three declarations are item (1), the next one is item (2), and the last one is the first
+      claim of item (3). The first declaration is stated for a map that has locally uniform
+      approximations by maps that are continuous at the point. The existence of the limit in item (3) is
+      not stated.
+    checked: 2026-12-23
+
+prop:locally-uniform-convergence:
+  - decl: [TendstoLocallyUniformly.tendsto_comp, tendstoLocallyUniformlyOn_of_forall_exists_nhds, tendstoLocallyUniformlyOn_iff_tendstoUniformlyOn_of_compact, tendstoLocallyUniformlyOn_iff_forall_isCompact, tendstoLocallyUniformlyOn_tfae]
+    match: same
+    note: >-
+      The first three declarations are the items (1), (2) and (3), and the last two are item (4).
+    checked: 2026-12-23
+
+thm:dini:
+  - decl: [Monotone.tendstoLocallyUniformly_of_forall_tendsto, Antitone.tendstoLocallyUniformly_of_forall_tendsto, Monotone.tendstoUniformly_of_forall_tendsto, Antitone.tendstoUniformly_of_forall_tendsto, Monotone.tendstoUniformlyOn_of_forall_tendsto]
+    match: general
+    note: >-
+      Mathlib considers functions with values in a normed lattice ordered group. The third and the
+      fourth declaration are for compact spaces, and the last one is for increasing families on a
+      compact set. The claim on series is the case of the partial sums.
+    checked: 2026-12-23
+
+def:s-convergence:
+  - decl: [UniformFun, UniformOnFun, UniformFun.gen, UniformFun.uniformSpace, UniformOnFun.uniformSpace, UniformOnFun.gen]
+    match: definition
+    note: >-
+      Mathlib writes α →ᵤ β and α →ᵤ[𝔖] β for copies of the set of all maps that carry these
+      uniformities. Pointwise convergence is the product uniformity of Mathlib, and the uniformity of
+      compact convergence on the continuous maps is the uniformity of the type C(X, Y).
+    checked: 2026-12-23
+
+prop:s-convergence:
+  - decl: [UniformFun.isBasis_gen, UniformFun.hasBasis_uniformity, UniformOnFun.hasBasis_uniformity_of_basis, UniformOnFun.hasBasis_uniformity_of_covering_of_basis, UniformFun.tendsto_iff_tendstoUniformly, UniformOnFun.tendsto_iff_tendstoUniformlyOn, UniformOnFun.mono, UniformOnFun.uniformContinuous_ofUniformFun, UniformOnFun.uniformEquivUniformFun, UniformOnFun.uniformContinuous_eval_of_mem_sUnion, UniformOnFun.t2Space_of_covering, UniformOnFun.isUniformEmbedding_toFun_finite]
+    match: partial
+    note: >-
+      The first four declarations are item (1) for a directed set 𝔖, the next two are item (2), then
+      three are item (3), two are item (4) and one is item (5). In item (3) Mathlib assumes that 𝔖 is
+      contained in 𝔖', and does not treat finite unions.
+    checked: 2026-12-23
+
+prop:uniform-metric:
+  - decl: [UniformFun.edist_def, UniformFun.dist_def, UniformFun.isometry_ofFun_continuousMap, UniformOnFun.isCountablyGenerated_uniformity]
+    match: partial
+    note: >-
+      The first three declarations correspond to item (1). Mathlib uses the supremum of the distances,
+      which may be infinite, in the place of the minimum with 1, and it has distances with finite values
+      if Y is bounded or X is compact. The last declaration says that the uniformity of item (2) has a
+      countable fundamental system of entourages.
+    checked: 2026-12-23
+
+prop:s-convergence-maps:
+  - decl: [UniformOnFun.iInf_eq, UniformOnFun.comap_eq, UniformOnFun.postcomp_uniformContinuous, UniformOnFun.postcomp_isUniformInducing, UniformOnFun.postcomp_isUniformEmbedding, UniformOnFun.uniformEquivPiComm, UniformOnFun.precomp_uniformContinuous]
+    match: partial
+    note: >-
+      The first two declarations are item (1), which Mathlib states for an infimum of uniformities and
+      for an inverse image, the next three are item (2), then one is item (3) and one is item (4). In
+      item (4) Mathlib assumes that the images of the sets belong to 𝔖.
+    checked: 2026-12-23
+
+thm:function-space-complete:
+  - decl: [UniformOnFun.isClosed_setOfPred_continuous, UniformFun.isClosed_setOfPred_continuous]
+    match: partial
+    note: >-
+      These declarations are the first claim of item (3) and its case of uniform convergence. Item (1)
+      is an instance without a name in the file UniformConvergenceTopology.lean. Item (2) is not stated.
+    checked: 2026-12-23
+
+prop:evaluation-continuity:
+  - decl: [UniformOnFun.continuousAt_eval₂, UniformOnFun.continuousOn_eval₂]
+    match: same
+    checked: 2026-12-23
+
+def:equicontinuous:
+  - decl: [EquicontinuousAt, Equicontinuous, EquicontinuousOn, UniformEquicontinuous, Set.EquicontinuousAt, Set.Equicontinuous, Set.EquicontinuousOn, Set.UniformEquicontinuous]
+    match: definition
+    note: >-
+      Mathlib defines these notions for families of maps, and the last four declarations are the ones
+      for sets of maps. Equicontinuity on a set A is written with the neighbourhoods within A, which is
+      the same as the equicontinuity of the restrictions to A.
+    checked: 2026-12-23
+
+prop:equicontinuity:
+  - decl: [EquicontinuousAt.continuousAt, UniformEquicontinuous.equicontinuous, UniformEquicontinuous.uniformContinuous, equicontinuousAt_finite, uniformEquicontinuous_finite, Set.EquicontinuousAt.mono, Set.UniformEquicontinuous.mono, equicontinuousAt_iff_pair, equicontinuousAt_iInf_rng, IsUniformInducing.equicontinuousAt_iff, uniformEquicontinuous_iInf_rng, IsUniformInducing.uniformEquicontinuous_iff]
+    match: partial
+    note: >-
+      The first five declarations are item (1), the next two are item (2) without the unions, then one
+      is item (3), and the last four are item (4), which Mathlib states for an infimum of uniformities
+      and for a uniformly inducing map. Item (5) is not stated.
+    checked: 2026-12-23
+
+thm:equicontinuity-evaluation:
+  - decl: [equicontinuousAt_iff_continuousAt, equicontinuous_iff_continuous, uniformEquicontinuous_iff_uniformContinuous, CompactSpace.uniformEquicontinuous_of_equicontinuous]
+    match: same
+    note: >-
+      The first two declarations are item (1), and the other ones are the items (2) and (3).
+    checked: 2026-12-23
+
+prop:equicontinuous-homomorphisms:
+  - decl: [uniformEquicontinuous_of_equicontinuousAt_one, equicontinuous_of_equicontinuousAt_one]
+    match: partial
+    note: >-
+      Mathlib states the first declaration for uniform groups, that is, for groups whose left and right
+      uniformities agree. In the second one the group G is any topological group, and the conclusion is
+      equicontinuity.
+    checked: 2026-12-23
+
+thm:equicontinuous-closure:
+  - decl: [Set.EquicontinuousAt.closure, Set.Equicontinuous.closure, Set.UniformEquicontinuous.closure, Filter.Tendsto.continuousAt_of_equicontinuousAt, Filter.Tendsto.continuous_of_equicontinuous, Filter.Tendsto.uniformContinuous_of_uniformEquicontinuous]
+    match: same
+    note: >-
+      The first three declarations are item (1), and the other ones are item (2).
+    checked: 2026-12-23
+
+thm:equicontinuous-convergence:
+  - decl: [EquicontinuousOn.comap_uniformOnFun_eq, EquicontinuousOn.isUniformInducing_uniformOnFun_iff_pi, EquicontinuousOn.tendsto_uniformOnFun_iff_pi, Equicontinuous.isClosed_setOfPred_tendsto, EquicontinuousAt.tendsto_of_mem_closure]
+    match: partial
+    note: >-
+      The first three declarations are item (1), and the last two are the first claim of item (4). The
+      items (2), (3) and (5) are not stated in this form.
+    checked: 2026-12-23
+
+ex:equicontinuous:
+  - decl: [Metric.uniformEquicontinuous_of_continuity_modulus, LipschitzWith.uniformEquicontinuous, NormedSpace.equicontinuous_tfae]
+    match: partial
+    note: >-
+      The first two declarations are the first claims of item (1), and the last one is the first claim
+      of item (3). Item (2) is not stated.
+    checked: 2026-12-23
+
+thm:arzela-ascoli:
+  - decl: ["ArzelaAscoli.compactSpace_of_closed_inducing'", ArzelaAscoli.compactSpace_of_isClosedEmbedding, ArzelaAscoli.isCompact_closure_of_isClosedEmbedding, ArzelaAscoli.isCompact_of_equicontinuous, BoundedContinuousFunction.arzela_ascoli, BoundedContinuousFunction.arzela_ascoli₁, BoundedContinuousFunction.arzela_ascoli₂]
+    match: partial
+    note: >-
+      Mathlib states that the conditions are sufficient. The first three declarations are for families
+      of maps whose image is closed in the space of all maps with the topology of 𝔖-convergence, the
+      fourth one is for sets of continuous maps with compact convergence, and the last three are for
+      bounded continuous maps from a compact space to a metric space with uniform convergence. The
+      necessity of the conditions is not stated.
+    checked: 2026-12-23
