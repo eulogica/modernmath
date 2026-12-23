@@ -250,10 +250,11 @@ The topology of $E$ is defined by a sequence of seminorms $(p_n)_{n\in\mathbb{N}
 $d(v,w)=\sum_n2^{-n}\min(1,p_n(v-w))$ defines the topology of $E$ (Theorem~\ref{thm:locally-convex-metrizable}). It is translation-invariant, so its Cauchy sequences are determined by the neighbourhoods of $0$, and
 $E$ is complete for it, as it is complete for some translation-invariant metric that defines its topology. Let $V_n=\{v\in E:p_n(v)<2^{-n}\}$. This is an open convex set with $-V_n=V_n$ and $0\in V_n$.
 
-We construct continuous maps $f_n\colon X\to E$ with $n\in\mathbb{N}$ such that for all $n$ and all $x\in X$
+We construct continuous maps $f_n\colon X\to E$ for $n\in\mathbb{N}$ such that for all $n\in\mathbb{N}$ and $x\in X$ we have
 \[
 f_n(x)\in F(x)+V_n\qquad\text{and}\qquad f_{n+1}(x)\in f_n(x)+V_n.
 \]
+
 The map $x\mapsto F(x)+V_0$ has an open graph (Proposition~\ref{prop:open-lower-sections}(3)), so it has open lower sections, and its values are nonempty convex sets. Let $f_0$ be a continuous selection of it
 (Theorem~\ref{thm:selection-open-lower-sections}). Let $f_n$ be given, and let
 \[
