@@ -67,7 +67,7 @@ Let $X$ be a topological space and $U\subseteq X$.
 \end{proof}
 
 \begin{proposition}[Restriction and gluing]\label{prop:locally-finite-support-restriction}
-\uses{def:locally-finite-support, prop:locally-finite-support-operations, def:sheaf-on-space, def:presheaf}
+\uses{def:locally-finite-support, prop:locally-finite-support-operations, def:sheaf-on-space, def:presheaf, def:po-group}
 \source{\cite[Section~9]{McMullen2026}}
 Let $X$ be a topological space, $V\subseteq U\subseteq X$, and $M$ an abelian group. For $D\in L_U(X,M)$ let $D|_V\colon X\to M$ be the function that is equal to $D$ on $V$ and to $0$ on $X\setminus V$.
 \begin{enumerate}
@@ -84,7 +84,7 @@ So the groups $L_U(X,M)$, for the open subsets $U$ of $X$, with the restriction 
 \end{proof}
 
 \begin{proposition}[Point functions]\label{prop:locally-finite-support-points}
-\uses{def:locally-finite-support, prop:locally-finite-support-operations}
+\uses{def:locally-finite-support, prop:locally-finite-support-operations, def:compact-space}
 Let $X$ be a topological space, $U\subseteq X$, and $M$ an abelian group. For $x\in X$ and $m\in M$ let $m[x]\colon X\to M$ be the function with the value $m$ at $x$ and the value $0$ at all other points. We write $[x]$ for $1[x]\colon X\to\mathbb{Z}$.
 \begin{enumerate}
 \item If $x\in U$, then $m[x]\in L_U(X,M)$. If $D\in L_U(X,M)$ and $S(D)$ is finite, then $D=\sum_{x\in S(D)}D(x)[x]$.
@@ -103,7 +103,7 @@ Let $X$ be a topological space, $U\subseteq X$, and $M$ an abelian group. For $x
 \end{proof}
 
 \begin{proposition}[Truncation]\label{prop:locally-finite-support-truncation}
-\uses{def:locally-finite-support, prop:locally-finite-support-operations}
+\uses{def:locally-finite-support, prop:locally-finite-support-operations, def:po-group}
 Let $X$ be a topological space, $U\subseteq X$, $M$ a totally ordered abelian group, and $m\in M$ with $m\ge0$. For $D\in L_U(X,M)$ let $D\wedge m$ be the function $x\mapsto\min(D(x),m)$.
 \begin{enumerate}
 \item We have $D\wedge m\in L_U(X,M)$ and $D\wedge m\le D$. If $D\ge0$, then $D\wedge m\ge0$. If $m>0$, then $S(D\wedge m)=S(D)$.
@@ -118,7 +118,7 @@ Since $\min(0,m)=0$, Proposition~\ref{prop:locally-finite-support-operations}(1)
 For $M=\mathbb{Z}$ and $D\ge0$ the function $D\wedge1$ is the characteristic function of $S(D)$. If $D$ describes the zeros of a holomorphic function with their orders, then $D\wedge1$ describes the zeros without their orders.
 
 \begin{definition}[Pushforward]\label{def:locally-finite-pushforward}
-\uses{def:locally-finite-support, prop:locally-finite-support, def:compact-space}
+\uses{def:locally-finite-support, prop:locally-finite-support, def:compact-space, def:neighbourhood}
 \source{\cite[Tag~02R3]{StacksProject}}
 Let $f\colon X\to Y$ be a map between topological spaces. We say that $f$ has \emph{property} (P) if every point of $Y$ has a neighbourhood $V$ such that $f^{-1}(V)$ is contained in a compact subset of $X$.
 
@@ -130,7 +130,7 @@ The sum is over the points $x\in f^{-1}(y)$ with $D(x)\ne0$. There are only fini
 \end{definition}
 
 \begin{proposition}[Maps with property (P)]\label{prop:locally-finite-pushforward-maps}
-\uses{def:locally-finite-pushforward, def:spectral-map, def:prespectral-space, def:proper-map, def:locally-compact-space}
+\uses{def:locally-finite-pushforward, def:spectral-map, def:prespectral-space, def:proper-map, def:locally-compact-space, def:compact-space}
 Let $X$, $Y$, and $Z$ be topological spaces.
 \begin{enumerate}
 \item Every spectral map to a prespectral space, every proper map to a weakly locally compact space, and every map from a compact space has property (P).
@@ -150,7 +150,7 @@ and this union is compact by Proposition~\ref{prop:compact-sets}(1).
 \end{proof}
 
 \begin{theorem}[Pushforward of functions with locally finite support]\label{thm:locally-finite-pushforward}
-\uses{def:locally-finite-pushforward, prop:locally-finite-pushforward-maps, def:locally-finite-support}
+\uses{def:locally-finite-pushforward, prop:locally-finite-pushforward-maps, def:locally-finite-support, def:compact-space}
 \source{\cite[Tags~02R3 and~02R5]{StacksProject}}
 Let $f\colon X\to Y$ be a map between topological spaces with property (P), $R$ a ring, and $w\colon X\to R$ a function.
 \begin{enumerate}

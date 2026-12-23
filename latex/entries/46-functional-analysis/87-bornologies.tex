@@ -61,7 +61,7 @@ uniqueness. Conversely, if $\mathcal{B}_0$ has the three properties, then the se
 \end{proof}
 
 \begin{example}[Standard bornologies]\label{ex:bornologies}
-\uses{def:bornology, prop:bornology-bases, prop:cobounded-filter, def:bounded-set, prop:bounded-sets, def:metric-topology, def:compact-space, prop:compact-sets, prop:compact-sets-r1, def:von-neumann-bounded, prop:tvs-bounded-sets, prop:bounded-seminorms}
+\uses{def:bornology, prop:bornology-bases, prop:cobounded-filter, def:bounded-set, prop:bounded-sets, def:metric-topology, def:compact-space, prop:compact-sets, prop:compact-sets-r1, def:von-neumann-bounded, prop:tvs-bounded-sets, prop:bounded-seminorms, def:metric-space, def:interior-closure, def:topological-vector-space, def:normed-space}
 \origin{\cite[Section~1:3]{HogbeNlend1977}; \cite[Section~1.1]{Protasov2018}}
 \begin{enumerate}
 \item On every set $X$ the finite subsets form the finest bornology, and all subsets form the coarsest one. The cobounded filter of the first is the cofinite filter.
@@ -80,7 +80,7 @@ Let $X$ and $Y$ be bornological sets. A map $u\colon X\to Y$ is \emph{bornologou
 Such maps are also called bounded. This word is not used here for maps between bornological sets, because a map to a pseudometric space is called bounded if its whole image is bounded (Definition~\ref{def:bounded-set}). A linear map between topological vector spaces is bounded in the sense of Definition~\ref{def:von-neumann-bounded} if and only if it is bornologous for the von Neumann bornologies.
 
 \begin{proposition}[Bornologous maps]\label{prop:bornologous-maps}
-\uses{def:bornologous-map, prop:cobounded-filter, ex:bornologies, def:filter-convergence, def:lipschitz-map, def:topological-vector-space}
+\uses{def:bornologous-map, prop:cobounded-filter, ex:bornologies, def:filter-convergence, def:lipschitz-map, def:topological-vector-space, def:metric-space, def:continuous-map, def:compact-space}
 \origin{\cite[Section~1:2.1]{HogbeNlend1977}}
 Let $X$, $Y$, and $Z$ be bornological sets and $u\colon X\to Y$ a map.
 \begin{enumerate}
@@ -134,7 +134,7 @@ Let $X$ be a bornological set and $Y\subseteq X$. The \emph{induced bornology} o
 \end{definition}
 
 \begin{proposition}[Bounded sets in subspaces and products]\label{prop:bornological-products}
-\uses{def:product-bornology, def:bornology, ex:bornologies}
+\uses{def:product-bornology, def:bornology, ex:bornologies, def:metric-space}
 \origin{\cite[Section~2:2, Proposition~1, and Section~2:3, Proposition~1]{HogbeNlend1977}}
 \begin{enumerate}
 \item Let $Y$ be a subset of a bornological set $X$, with the induced bornology. A subset of $Y$ is bounded in $Y$ if and only if it is bounded in $X$. In particular the bornological set $Y$ is bounded if and only if $Y$ is a bounded subset of $X$. If $\mathcal{B}_0$ is a base of the bornology of $X$, then the sets $B\cap Y$ with $B\in\mathcal{B}_0$ form a base of the induced bornology.
@@ -154,7 +154,7 @@ Let $X$ be a bornological set and $Y\subseteq X$. The \emph{induced bornology} o
 \end{proof}
 
 \begin{proposition}[Characteristic functions of a bornology]\label{prop:bornology-characteristic-function}
-\uses{def:bornology, def:interior-closure, def:normal-space}
+\uses{def:bornology, def:interior-closure, def:normal-space, def:continuous-map}
 \origin{\cite[Theorem~13.2]{Hu1949}}
 Let $X$ be a topological space with a bornology. We consider the following conditions.
 \begin{enumerate}
@@ -217,7 +217,7 @@ The metric bornology of a metric space has a countable base by Example~\ref{ex:b
 \end{proof}
 
 \begin{corollary}[Compatible proper metrics]\label{cor:compatible-proper-metric}
-\uses{def:metrizable-space, def:proper-metric-space, ex:bornologies, def:locally-compact-space, def:sigma-compact}
+\uses{def:metrizable-space, def:proper-metric-space, ex:bornologies, def:locally-compact-space, def:sigma-compact, def:compact-space}
 Let $X$ be a metrizable topological space. The following are equivalent.
 \begin{enumerate}
 \item There is a compatible metric on $X$ for which $X$ is a proper metric space.
@@ -245,12 +245,12 @@ By Proposition~\ref{prop:bounded-seminorms} the product bornology is the von Neu
 \end{example}
 
 \begin{definition}[Order bornology]\label{def:order-bornology}
-\uses{def:bornology}
+\uses{def:bornology, def:chain-partial-order, def:lattice}
 Let $X$ be a nonempty partially ordered set in which every two elements have an upper bound and a lower bound, for example a nonempty lattice. The subsets of $X$ that have an upper bound and a lower bound form a bornology on $X$, the \emph{order bornology}. The intervals $[a,b]=\{x\in X:a\le x\le b\}$ with $a,b\in X$ and $a\le b$ form a base of it.
 \end{definition}
 
 \begin{proposition}[Order bornologies]\label{prop:order-bornology}
-\uses{def:order-bornology, def:product-bornology, prop:cobounded-filter, ex:bornologies, def:filter-convergence}
+\uses{def:order-bornology, def:product-bornology, prop:cobounded-filter, ex:bornologies, def:filter-convergence, def:chain-partial-order}
 \begin{enumerate}
 \item Let $X$ be a nonempty totally ordered set with the order bornology. A set $A\subseteq X$ is cobounded if and only if there are $a,b\in X$ such that $A$ contains all $x\in X$ with $x<a$ and all $x\in X$ with $x>b$.
 \item If the totally ordered set $X$ has neither a greatest nor a least element, its cobounded filter is the intersection of the filters of sections of $X$ and of $X$ with the reverse order. If $X$ has a least element but no greatest element, its cobounded filter is the filter of sections of $X$.
@@ -280,7 +280,7 @@ Let $G$ be a group. A \emph{group bornology} on $G$ is a bornology on $G$ for wh
 For subsets $A$ and $B$ of a group we write $AB=\{ab:a\in A,\ b\in B\}$ and $A^{-1}=\{a^{-1}:a\in A\}$.
 
 \begin{proposition}[Bornological groups]\label{prop:bornological-groups}
-\uses{def:bornological-group, ex:bornologies, def:metric-space, def:topological-group, def:topological-vector-space, def:bornology}
+\uses{def:bornological-group, ex:bornologies, def:metric-space, def:topological-group, def:topological-vector-space, def:bornology, def:compact-space, def:normed-space}
 \origin{\cite[Section~1.2]{Protasov2018}}
 Let $G$ be a group.
 \begin{enumerate}
