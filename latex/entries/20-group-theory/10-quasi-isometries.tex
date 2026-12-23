@@ -59,14 +59,6 @@ point $x_0\in X$, the map $\gamma\mapsto\gamma\cdot x_0$ is a quasi-isometry fro
 $\Gamma$, with a word metric, to $X$.
 \end{theorem}
 
-\begin{theorem}[Hall's selection theorem]\label{thm:hall-selection}
-\source{\cite[Theorem~4.3]{Whyte1999}}
-Let $A$ and $B$ be sets and let $\alpha$ assign to each $a\in A$ a finite subset
-$\alpha(a)$ of $B$. There is an injective map $f\colon A\to B$ with $f(a)\in\alpha(a)$
-for every $a\in A$ if and only if
-$|S|\leq\bigl|\bigcup_{s\in S}\alpha(s)\bigr|$ for every finite subset $S$ of $A$.
-\end{theorem}
-
 \begin{theorem}[Bi-Lipschitz equivalence of nonamenable groups]\label{thm:whyte-bilipschitz}
 \uses{def:word-metric, prop:word-metrics-equivalent, def:amenable-group, thm:hall-selection}
 \source{\cite[proof of Theorem~5.2]{Whyte1999}; \cite[Theorems~1.1 and~7.1]{Whyte1999};
@@ -74,7 +66,8 @@ $|S|\leq\bigl|\bigcup_{s\in S}\alpha(s)\bigr|$ for every finite subset $S$ of $A
 Quasi-isometric finitely generated nonamenable groups are bi-Lipschitz equivalent. More precisely, if $f$ is a quasi-isometry
 between finitely generated nonamenable groups with word metrics, then there is a
 bi-Lipschitz bijection at bounded distance from $f$. The injection at bounded distance from $f$ on
-which the proof rests is obtained from Hall's selection theorem.
+which the proof rests is obtained from Hall's selection theorem
+(Theorem~\ref{thm:hall-selection}).
 \end{theorem}
 
 \history
@@ -98,7 +91,6 @@ degree zero for nonamenable spaces; Theorem~\ref{thm:whyte-bilipschitz} is a con
 \cite[Theorem~1.1]{Whyte1999}. Without the hypothesis of nonamenability it fails: Dymarz found in 2010
 finitely generated groups that are quasi-isometric but not bi-Lipschitz equivalent \cite{Dymarz2010}.
 
-Hall's selection theorem is due to Philip Hall for finite families of sets, in 1935 \cite{Hall1935}, and to
-Marshall Hall for infinite families of finite sets, in 1948 \cite{Hall1948}. The definitions follow the book of
-Bridson and Haefliger \cite{BridsonHaefliger1999}, and the last two theorems the paper of Whyte
+The history of Hall's selection theorem is told in Section~\ref{sec:hall-marriage-theorem}. The definitions follow the book of
+Bridson and Haefliger \cite{BridsonHaefliger1999}, and the last theorem the paper of Whyte
 \cite{Whyte1999}.
