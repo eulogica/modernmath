@@ -1,19 +1,25 @@
 ---
-description: "Number theory, the area 11-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Number theory, the area 11-XX of MSC2020 in ModernMath, with the Cauchy–Davenport theorem, the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density, Freiman homomorphisms, sets without arithmetic progressions, Roth's theorem, the corners theorem, and Behrend's construction."
 ---
 
 (sec-about-number-theory)=
 # Number theory
 
 This area of [ModernMath](#sec-modernmath) is the area 11-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with M.
+Mathematics Subject Classification. Its pages treat, in the sub-area 11Bxx Sequences and sets, sums of sets with
+the [Cauchy–Davenport theorem](#sec-cauchy-davenport-theorem), sums that are equal to zero with the
+[Erdős–Ginzburg–Ziv theorem](#sec-erdos-ginzburg-ziv-theorem), the [Schnirelmann density](#sec-schnirelmann-density) and
+additive bases, [Freiman homomorphisms](#sec-freiman-homomorphisms), and
+[sets without arithmetic progressions](#sec-progression-free-sets) with three terms, with
+[Roth's theorem and the corners theorem](#sec-corners-and-roth-theorem) and with
+[Behrend's construction](#sec-behrend-construction). Permanent tags assigned in this area begin with M.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/11-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects. Two theorems on sums and progressions in the colour classes of the natural
+numbers, [Hindman's theorem](#sec-hindman-theorem) and [van der Waerden's theorem](#sec-hales-jewett-theorem), are treated in the
+area of combinatorics, and so is the [triangle removal lemma](#sec-triangle-removal-lemma), which is used for Roth's theorem.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +27,20 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+The theorem on sums of residue classes modulo a prime number is due to Cauchy, who proved it in 1813, on the way to a simple
+proof of a theorem of Lagrange {cite:p}`Cauchy1813`. It is told on the page about the [Cauchy–Davenport theorem](#sec-cauchy-davenport-theorem) how it was
+found again. Schnirelmann introduced his density of a set of natural numbers in 1930 {cite:p}`Youschkevitch2008`. His paper on
+additive properties of numbers appeared in Russian in that year and in German in 1933 {cite:p}`Schnirelmann1933`.
+
+Erdős and Turán asked in 1936 how many of the numbers $1,\dots,n$ can be chosen without three terms of an arithmetic progression
+{cite:p}`ErdosTuran1936`. Salem and Spencer in 1942 {cite:p}`SalemSpencer1942` and Behrend in 1946 {cite:p}`Behrend1946` found large sets of
+this kind, and Roth proved in 1953 that such a set has a small proportion of the numbers (Section 2.4 of {cite}`Zhao2023`). More is said on
+the pages about [these sets](#sec-progression-free-sets), [Roth's theorem](#sec-corners-and-roth-theorem), and
+[Behrend's construction](#sec-behrend-construction). Erdős, Ginzburg, and Ziv proved their theorem in 1961
+{cite:p}`ErdosGinzburgZiv1961`.
 
 % formalisation-note
 

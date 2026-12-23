@@ -119,7 +119,7 @@ never do.
 
 ## The areas
 
-The pages of ModernMath lie in twelve areas of MSC2020, which come in the
+The pages of ModernMath lie in fifteen areas of MSC2020, which come in the
 order of MSC2020. Each area opens with an introduction that describes its
 pages and fixes its conventions.
 
@@ -154,6 +154,12 @@ groups and rings with an order compatible with their operations: partially
 ordered, bi-ordered, and lattice-ordered groups, with Hölder's theorem on
 Archimedean groups and Hahn's embedding theorem, and ordered and
 lattice-ordered rings.
+
+[Number theory](#sec-about-number-theory) treats sums of sets of numbers, with the
+Cauchy–Davenport theorem and the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density of a set of natural
+numbers, Freiman homomorphisms, and sets without arithmetic progressions with three terms, with Roth's
+theorem and Behrend's construction. Its introduction also lists the folders and files of Mathlib on the
+subjects of the area.
 
 [Field theory and polynomials](#sec-about-field-theory) treats fields with an
 order or a topology: ordered fields, real closed fields, and topological
@@ -273,6 +279,11 @@ Baire category theorem, the classification of compact metrizable spaces by
 Borel reducibility, and Baire category and automatic continuity for Polish
 groups.
 
+[Algebraic topology](#sec-about-algebraic-topology) treats the Borsuk–Ulam theorem and its
+version for free actions of finite groups, equivariant CW complexes, infinite loop spaces
+and their maps to finite complexes, and homotopy groups, with the contractibility of the
+unitary group of a Hilbert space.
+
 Each area can be read on its own, and their subjects meet. Many of the groups
 whose universal minimal flows are computed in Dynamical systems and ergodic
 theory are Polish groups, among them automorphism groups of countable
@@ -281,9 +292,9 @@ The pages on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
 
-Thirty-two other areas of MSC2020 open with an introduction that lists the folders
+Thirty other areas of MSC2020 open with an introduction that lists the folders
 and files of Mathlib on their subjects, by sub-area and subject:
-[Number theory](#sec-about-number-theory), [Commutative
+[Commutative
 algebra](#sec-about-commutative-algebra), [Algebraic
 geometry](#sec-about-algebraic-geometry), [Linear and multilinear algebra; matrix
 theory](#sec-about-linear-algebra), [Nonassociative rings and
@@ -304,8 +315,7 @@ calculus](#sec-about-integral-transforms), [Calculus of variations and optimal
 control; optimization](#sec-about-calculus-of-variations),
 [Geometry](#sec-about-geometry), [Convex and discrete
 geometry](#sec-about-convex-and-discrete-geometry), [Differential
-geometry](#sec-about-differential-geometry), [Algebraic
-topology](#sec-about-algebraic-topology), [Manifolds and cell
+geometry](#sec-about-differential-geometry), [Manifolds and cell
 complexes](#sec-about-manifolds-and-cell-complexes), [Global analysis, analysis on
 manifolds](#sec-about-global-analysis), [Probability theory and stochastic
 processes](#sec-about-probability), [Statistics](#sec-about-statistics), [Numerical
