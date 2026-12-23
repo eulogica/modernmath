@@ -248,7 +248,7 @@ these rules in both versions, and the build fails when a page breaks one.
 5. **The History** ends the page: in the LaTeX version after a line `\history`, in the MyST
    version after a line `% history`, just before the note on the formalisation if there is one.
    The build shows it, folded, in a dropdown "History" at the foot of the page, right before
-   "Source, licence, and references". Every page has one, and so has the introduction of every
+   the dropdown "References" (rule 6). Every page has one, and so has the introduction of every
    area that holds pages. It is running text in one to about six paragraphs, without
    headings, lists, displays, labels or statements, and it
    * outlines where the notions and the main results of the page come from, in the order of
@@ -258,8 +258,8 @@ these rules in both versions, and the build fails when a page breaks one.
      follows, and names the main contributors to the topic;
    * cites the works, with locators where they help the reader: every work of an `\origin` or
      `\source` line of the page is cited in it, so that the reader finds it in the
-     references, and an original work that is not yet in the bibliography is added (rule 2
-     of "Rules for content");
+     Bibliography of the page, and an original work that is not yet in `references/*.bib` is
+     added (rule 2 of "Rules for content");
    * says what the page follows, where the definitions or the terminology of the literature
      differ, and which results come from preprints that have not been refereed;
    * points to statements of ModernMath by their references, as the text does.
@@ -268,17 +268,23 @@ these rules in both versions, and the build fails when a page breaks one.
    notion could not be established, the History says what is known, or leaves it out: never
    "folklore" or "well known" for want of a source.
 6. **Every link of a page goes to another page of modernmath.com**, but for two kinds:
-   * links to the literature stand in the list "References", in the dropdown "Source, licence,
-     and references". A citation, in the History or in the note on the formalisation, leads to
-     that list: never write the address of a paper on a page;
+   * links to the literature stand in the list "Bibliography", in the dropdown "References" at
+     the foot of the page. A citation, in the History or in the note on the formalisation,
+     leads to that list: never write the address of a paper on a page;
    * links to formalisations (Mathlib and other libraries) stand in the dropdown "Dependencies
-     and links" of a statement, from `formal/links/`, and in the dropdown at the foot of the
-     page, from the note on the formalisation. The list "Mathlib in this area" of the
+     and links" of a statement, from `formal/links/`, and in the dropdown "References" at the
+     foot of the page, from the note on the formalisation. The list "Mathlib in this area" of the
      introductions is written there too (`msc/tools/mathlib.py`).
 
    The links that the build adds to every page (the source on GitHub, the licence) are in the
-   same dropdown at the foot. The front matter and the guide, which are about ModernMath and
+   same dropdown "References". The front matter and the guide, which are about ModernMath and
    not about mathematics, may link to the editor's site, the repository and the licence.
+
+   **The names are fixed.** The dropdown that ends a page is called "References" on every page,
+   with or without a note on the formalisation, and the list of the works that the page cites,
+   at its end, is called "Bibliography". The build writes both names: never write either
+   heading in the source of a page, and use the two words in this sense when you write about a
+   page.
 
 ## Pages that readers find
 
@@ -391,14 +397,16 @@ step with the statements.
 Where a page is formalised, the note that says where (the files of Mathlib or another
 library, their authors, what is not formalised) is not in the opening: it ends the page,
 in both sources, after a line `% formalisation-note`, which follows the History. On both sites
-the build puts it, folded, in the dropdown at the foot of the page, which is then called
-"Formalisation, source, licence, and references" (without a note, "Source, licence, and
-references"), with the source links, the date, the copies for programs and the licence, and the
-references of the page open and close with it: `myst/tools/source_links.py` on the MyST site,
-where the theme writes the references, and `page_foot()` in `latex/tools/postprocess.py` on the
-LaTeX site, which lists the works that the page cites. The same two programs write the dropdown
+the build puts it, folded, first in the dropdown "References" at the foot of the page. After it
+come the source links, the date, the copies for programs, the licence, and the list
+"Bibliography" of the works that the page cites. The dropdown is written by
+`myst/tools/source_links.py` on the MyST site and by `page_foot()` in
+`latex/tools/postprocess.py` on the LaTeX site. The same two programs write the dropdown
 "History" right before it, from the History of the page ("People, works and links"). The two
-write the same rows in the same words: change both at once. In the PDF, which has no dropdowns,
+write the same rows in the same words: change both at once. On the MyST site the theme writes the
+list of works, after the page and under the heading "References": `myst/encyclopaedia.css` makes
+it open and close with the dropdown, and `myst/tools/head_tags.py` changes its heading to
+"Bibliography", in the pages and in the script of the theme. In the PDF, which has no dropdowns,
 the History and then the note are the last paragraphs of the page. See `msc/README.md`, which
 also gives the licence of MSC2020 (CC BY-NC-SA 4.0).
 

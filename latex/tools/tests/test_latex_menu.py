@@ -156,14 +156,15 @@ class FootTest(unittest.TestCase):
     def test_the_foot_of_an_entry(self):
         main = self.foot("Text.")
         foot = main.find_all(True, recursive=False)[-1]
-        self.assertEqual((foot.name, foot.summary.get_text()), ("details", "Source, licence, and references"))
+        self.assertEqual((foot.name, foot.summary.get_text()), ("details", "References"))
         self.assertEqual([d.summary.get_text() for d in main.find_all("details", recursive=False)],
-                         ["Source, licence, and references"])  # no History without \history
+                         ["References"])  # no History without \history
         self.assertFalse(foot.has_attr("open"))
         self.assertEqual([em.get_text() for em in foot.select("p > em")],
                          ["Source of this page:", "Last changed:", "For programs:",
                           "Licence of the text and the figures:"])
         self.assertIn("17 December 2026", foot.get_text())
+        self.assertEqual([h.get_text() for h in foot.find_all("h2")], ["Bibliography"])
         self.assertEqual([dd.get_text() for dd in foot.find_all("dd")], ["First.", "Second."])
         self.assertEqual([a["href"] for a in foot.select("dt a")], ["bib.html#A", "bib.html#B"])
 
@@ -171,7 +172,7 @@ class FootTest(unittest.TestCase):
         source = "\\section{T}\n\nText.\n\n% formalisation-note\n\nIt is formalised in Mathlib.\n"
         main = self.foot("Text.", "It is formalised in Mathlib.", source=source)
         foot = main.find("details", class_="mm-foot")
-        self.assertEqual(foot.summary.get_text(), "Formalisation, source, licence, and references")
+        self.assertEqual(foot.summary.get_text(), "References")
         self.assertEqual(foot.div.find(True)["id"], "1")
         self.assertIsNotNone(main.find(id="0", recursive=False))
         with self.assertRaises(SystemExit):  # the page does not end with the note
@@ -197,8 +198,7 @@ class FootTest(unittest.TestCase):
                                  ["h1", "p", "hr", "details", "details"])
                 past, foot = main.find_all("details", recursive=False)
                 self.assertEqual((past.summary.get_text(), foot.summary.get_text()),
-                                 ("History", "Formalisation, source, licence, and references" if note
-                                  else "Source, licence, and references"))
+                                 ("History", "References"))
                 self.assertEqual([p.get_text().strip() for p in past.div.find_all("p")],
                                  ["Found by A [1].", "Then by B."])
                 self.assertEqual([dd.get_text() for dd in foot.find_all("dd")], ["First."])

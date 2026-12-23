@@ -340,7 +340,14 @@ point is proved there for Hausdorff spaces (Chapter VII, §7, Theorem VI of
 already in Riesz (Satz III, p. 321 of {cite}`Riesz1907`).
 
 Knaster and Kuratowski devoted a long paper to connected sets in 1921
-{cite:p}`KnasterKuratowski1921`. The theorem on products was proved for finitely many factors by
+{cite:p}`KnasterKuratowski1921`. They call two sets separated if neither of them meets the closure
+of the other, and prove that a connected set contained in the union of two separated sets is
+contained in one of them (Théorème III, p. 209 of {cite}`KnasterKuratowski1921`), which gives
+{prf:ref}`prop-connected-subsets`(2). They also prove that the union of a family of connected sets
+is connected if one of the sets is not separated from any of the others (Corollaire V, p. 210 of
+{cite}`KnasterKuratowski1921`), which contains {prf:ref}`prop-connected-unions`(1).
+
+The theorem on products was proved for finitely many factors by
 van Dantzig in 1930 {cite:p}`VanDantzig1930`. Continuous maps with connected fibres were first
 studied by R. L. Moore in 1925, in the form of decompositions of continua {cite:p}`MooreRL1925`,
 and as a class of maps by Whyburn in 1934 {cite:p}`Whyburn1934`. These credits are given by

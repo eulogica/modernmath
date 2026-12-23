@@ -51,7 +51,7 @@ continuous, and it is not constant.
 
 \begin{proposition}[Connected subsets]\label{prop:connected-subsets}
 \uses{def:connected-space, def:topological-space}
-\source{\cite[Corollary~6.1.8]{Engelking1989}}
+\source{\cite[Corollary~6.1.8]{Engelking1989}; \cite[Théorème~III, p.~209]{KnasterKuratowski1921}}
 Let $S$ be a subset of a topological space $X$.
 \begin{enumerate}
 \item $S$ is preconnected if and only if for all open sets $U,V\subseteq X$ with $S\subseteq U\cup V$ that meet $S$ the set
@@ -147,6 +147,7 @@ Theorem~\ref{thm:connected-image}.
 \source{\cite[Corollary~6.1.10]{Engelking1989};
   see also \cite[Chapter~I, \S11, no.~1, Proposition~2]{Bourbaki1989};
   \cite[Chapter~VII, \S7, Theorem~I]{Hausdorff1914};
+  see also \cite[Corollaire~V, p.~210]{KnasterKuratowski1921};
   see also \cite[Satz~III, p.~321]{Riesz1907};
   \cite[Chapter~I, \S11, no.~1, Corollary to Proposition~2]{Bourbaki1989}}
 Let $X$ be a topological space and $(S_i)_{i\in I}$ a family of preconnected subsets of $X$.
@@ -367,6 +368,14 @@ least two points has no isolated point is proved there for Hausdorff spaces
 are connected is already in Riesz \cite[Satz~III, p.~321]{Riesz1907}.
 
 Knaster and Kuratowski devoted a long paper to connected sets in 1921 \cite{KnasterKuratowski1921}.
+They call two sets separated if neither of them meets the closure of the other, and prove that a
+connected set contained in the union of two separated sets is contained in one of them
+\cite[Théorème~III, p.~209]{KnasterKuratowski1921}, which gives
+Proposition~\ref{prop:connected-subsets}(2). They also prove that the union of a family of connected
+sets is connected if one of the sets is not separated from any of the others
+\cite[Corollaire~V, p.~210]{KnasterKuratowski1921}, which contains
+Proposition~\ref{prop:connected-unions}(1).
+
 The theorem on products was proved for finitely many factors by van Dantzig in 1930
 \cite{VanDantzig1930}. Continuous maps with connected fibres were first studied by R. L. Moore in
 1925, in the form of decompositions of continua \cite{MooreRL1925}, and as a class of maps by Whyburn

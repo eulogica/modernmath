@@ -181,7 +181,14 @@ For $p=2$ and $X=S^m$ with $ax=-x$ this is {prf:ref}`cor-borsuk-ulam`(ii). The t
 
 % history
 
-Borsuk published the theorem on maps from spheres to Euclidean spaces in 1933 {cite:p}`Borsuk1933`. Dold gave in 1983 a short proof for free actions of all finite groups {cite:p}`Dold1983`, and remarked that the domain can be any
+Borsuk presented the classical theorem, without proofs, at the International Congress of Mathematicians in Zürich in 1932, and published it with proofs
+in 1933 (p. 177 of {cite}`Borsuk1933`). The paper shows first that a continuous map $f\colon S^n\to S^n$ with $f(-x)=-f(x)$ for all $x$ is essential: every
+map in its component of the space of continuous maps $S^n\to S^n$ is surjective. The statements (ii) and (iii) of {prf:ref}`cor-borsuk-ulam` are
+deduced from this (Sätze I–III, p. 178 of {cite}`Borsuk1933`), and the deduction of (ii) contains (i) for $m=n+1$, to which the general case reduces by
+restriction to a sphere of dimension $n+1$ (p. 188 of {cite}`Borsuk1933`). Borsuk says that (ii) had been conjectured by Ulam (p. 178 of {cite}`Borsuk1933`), and
+that (iii) is also in a treatise of Lusternik and Schnirelmann of 1930, with a different proof (p. 190 of {cite}`Borsuk1933`).
+
+Dold gave in 1983 a short proof for free actions of all finite groups {cite:p}`Dold1983`, and remarked that the domain can be any
 $n$-connected space with a free action, and that the range can be any paracompact space of dimension at most $n$ with a free action. The text follows Dold's argument, with cellular chains in the place of fixed point indices. The facts on cellular
 chains are taken from the book of tom Dieck {cite:p}`tomDieck2008`, which also contains several equivalent forms of the classical theorem.
 

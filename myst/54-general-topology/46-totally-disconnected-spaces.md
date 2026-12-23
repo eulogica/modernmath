@@ -174,16 +174,20 @@ The Knaster–Kuratowski fan without its vertex is a subspace of the plane that 
 Hausdorff's book of 1914 (Chapter VIII, §9 of {cite}`Hausdorff1914`) contains the first of the
 two notions: a set is called *punkthaft* there if all its components are points. Hausdorff also
 observed that the components of a compact set in a metric space form a set of this kind, a case
-of {prf:ref}`thm-space-of-components`. The second notion is due to Sierpiński, who asked in 1921
-whether any two points of a set without connected subsets of more than one point can be
-separated by a decomposition of the set into two disjoint sets closed in it, and answered in the
-negative with a subset of the plane {cite:p}`Sierpinski1921`. The same paper contains the first
-totally separated space that is not zero-dimensional. In the same volume Knaster and Kuratowski
-constructed a connected subset of the plane that contains no connected subset with more than one
-point once a certain point is removed {cite:p}`KnasterKuratowski1921`; this is the fan of
-{prf:ref}`ex-erdos-space`. The space of the rational points of Hilbert space is studied in a
-paper of 1940 in which Erdős showed that it has dimension $1$ (Theorem, p. 734 of
-{cite}`Erdos1940`).
+of {prf:ref}`thm-space-of-components`. The second notion is due to Sierpiński, who considered in
+1921, without giving them a name, the subsets of Euclidean spaces any two points of which can be
+separated by a decomposition of the set into two disjoint sets closed in it, and asked whether
+every set without connected subsets of more than one point is of this kind (p. 81 of
+{cite}`Sierpinski1921`). The answer is negative, by the example of a subset of the plane (p. 88 of
+{cite}`Sierpinski1921`). The same paper contains the first totally separated space that is not
+zero-dimensional (pp. 84 and 88 of {cite}`Sierpinski1921`; p. 370 of {cite}`Engelking1989`). In the
+same volume Knaster and Kuratowski constructed a connected subset of the plane that contains no
+connected subset with more than one point once a certain point is removed (§5, pp. 241–244 of
+{cite}`KnasterKuratowski1921`); this is the fan of {prf:ref}`ex-erdos-space`. They do not discuss
+whether the points that remain can be separated; that this is not always possible is part of a
+problem in Engelking's book (Problem 6.3.23 of {cite}`Engelking1989`). The space of the rational
+points of Hilbert space is studied in a paper of 1940 in which Erdős showed that it has dimension
+$1$ (Theorem, p. 734 of {cite}`Erdos1940`).
 
 That all these notions agree in compact metric spaces was proved by Menger {cite:p}`Menger1923`
 and Urysohn {cite:p}`Urysohn1925Cantoriennes`, in papers on the theory of dimension. Vedenissoff
