@@ -857,7 +857,7 @@ Hodges traces the reduction to prenex form in {prf:ref}`thm-prenex-normal-form`
 to this paper (p. 84 of {cite}`Hodges1993`). In combining premises, Peirce used distinct
 indices for different premises and brought the quantifiers to the front
 (p. 196 of {cite}`Peirce1885`). He kept the quantifiers of each premise in
-their original order and explained why an existential and a universal quantifier
+their original order and noted that an existential and a universal quantifier
 cannot in general be interchanged (p. 197 of {cite}`Peirce1885Continued`).
 These systems went beyond the first-order formulas
 considered here. Hilbert treated first-order logic as a system of its own in lectures of 1917

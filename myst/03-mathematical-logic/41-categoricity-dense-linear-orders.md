@@ -370,7 +370,8 @@ Hodges attributes the back-and-forth argument to Huntington and Hausdorff
 Cantor, he alternated between the two enumerations, skipping points already
 paired (§45, p. 178 of {cite}`Huntington1905`). His rule for finding the
 next partner assumes that the first $n$ points of one enumeration are paired
-with the first $n$ of the other. The earlier choices need not have this property.
+with the first $n$ of the other. The earlier choices need not have this property, as
+Plotkin showed by an example in 1993 (§3 of {cite}`Plotkin1993`).
 The proof of {prf:ref}`thm-cantor-dense-orders` uses all the pairs already chosen
 to determine the interval in which the next partner must lie. Hausdorff also
 used the method in his treatise of 1914 {cite:p}`Hausdorff1914`.
