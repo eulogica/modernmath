@@ -1962,7 +1962,7 @@ $\epsilon/2$. Before that tail the increments agree, proving the estimate.
 ### First phantom subspace recognition
 
 If $N$ is a separable Banach space continuously and densely included
-as a linear subspace of a separable Fr'{e}chet space $X$, we
+as a linear subspace of a separable Fréchet space $X$, we
 write
 
 $$
