@@ -46,7 +46,8 @@ that is, $(yx)z=y(xz)$.
 \end{proposition}
 
 \begin{proof}
-\source{\cite[Theorem~3.2]{Uspenskij2000}}
+\uses{cor:compact-subsemigroup-idempotent}
+\source{see also \cite[Theorem~3.2]{Uspenskij2000}}
 (1) A left ideal is invariant under left multiplication by $G$. Conversely, if
 $Y$ is a subflow, $x\in Y$ and $y=\lim g_i$ with $g_i\in G$, then
 $yx=\lim g_ix\in Y$, by continuity of $\rho_x$. Every left ideal contains a
@@ -54,9 +55,8 @@ left ideal $S(G)x=\rho_x(S(G))$, which is closed, so minimal left ideals are
 closed and are the minimal subflows. They are isomorphic to $M(G)$ by
 Corollary~\ref{cor:umf-in-ambit}.
 
-(2) A minimal left ideal $M$ is a closed subsemigroup, and every compact right
-topological semigroup contains an idempotent, by the Ellis--Numakura lemma, which is given here
-without proof. Let $u\in M$ be an idempotent. Then
+(2) A minimal left ideal $M$ is a closed subsemigroup, so it contains an idempotent, by the
+Ellis--Numakura lemma (Corollary~\ref{cor:compact-subsemigroup-idempotent}). Let $u\in M$ be an idempotent. Then
 $S(G)u$ is a left ideal contained in $M$, so $M=S(G)u$, and $pu=p$ for every
 $p=qu\in M$. The map $p\mapsto pu$ is continuous, and it is a $G$-map by
 associativity.

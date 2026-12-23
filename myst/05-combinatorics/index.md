@@ -1,5 +1,5 @@
 ---
-description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with Kőnig's infinity lemma for graphs, ordered sets, trees and sequences of finite sets."
+description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem and Hall's marriage theorem."
 ---
 
 (sec-about-combinatorics)=
@@ -8,14 +8,20 @@ description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with Kőni
 This area of [ModernMath](#sec-modernmath) is the area 05-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat, in the sub-area 05Cxx Graph theory,
 [Kőnig's infinity lemma](#sec-koenig-infinity-lemma) for graphs, ordered
-sets, trees and sequences of finite sets. Permanent tags assigned in this area begin with L.
+sets, trees and sequences of finite sets; and, in the sub-area 05Dxx Extremal combinatorics,
+[Hindman's theorem](#sec-hindman-theorem) on finite sums and products,
+the [Hales–Jewett theorem](#sec-hales-jewett-theorem) with van der Waerden's theorem on arithmetic
+progressions, and [Hall's marriage theorem](#sec-hall-marriage-theorem) with Rado's selection
+principle and the De Bruijn–Erdős theorem on colourings of infinite graphs. Permanent tags assigned in this area begin with L.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/05-XX/) shows the area
 with its sub-areas and subjects. Trees on which groups act are treated in
 [groups acting on trees](#sec-groups-acting-on-trees), in the area of group theory, and trees of
-finite sequences in [sequence spaces](#sec-sequence-spaces), in the area of general topology.
+finite sequences in [sequence spaces](#sec-sequence-spaces), in the area of general topology. The
+[semigroups of ultrafilters](#sec-ultrafilter-semigroups) that are used for Hindman's theorem are
+treated in the area of topological groups.
 
 ```{toctree}
 :maxdepth: 1
@@ -26,12 +32,21 @@ finite sequences in [sequence spaces](#sec-sequence-spaces), in the area of gene
 
 % history
 
-The page of this area is on infinite graphs. Dénes Kőnig introduced them in 1916, in a paper on
-graphs and their applications to determinants and to set theory {cite:p}`Koenig1916`. The
-infinity lemma, which passes from the finite to the infinite, appeared in a paper of 1926
-{cite:p}`Koenig1926` and is the subject of one of 1927, which applies it to covering theorems,
-to the colouring of infinite maps, to lines of descent and to games such as chess
-{cite:p}`Koenig1927`. Its history is told in [](#sec-koenig-infinity-lemma).
+Infinite graphs were introduced by Dénes Kőnig in 1916, in a paper on graphs and their
+applications to determinants and to set theory {cite:p}`Koenig1916`. The infinity lemma, which
+passes from the finite to the infinite, appeared in a paper of 1926 {cite:p}`Koenig1926` and is
+the subject of one of 1927, which applies it to covering theorems, to the colouring of infinite
+maps, to lines of descent and to games such as chess {cite:p}`Koenig1927`. Its history is told in
+[](#sec-koenig-infinity-lemma).
+
+Hall's marriage theorem was found by Philip Hall in 1935 for finitely many sets
+{cite:p}`Hall1935`. In 1927 van der Waerden proved his theorem on arithmetic progressions
+{cite:p}`VanDerWaerden1927`, which Hales and Jewett derived in 1963 from a theorem on words
+{cite:p}`HalesJewett1963`. Hindman's theorem on finite sums is from 1974 {cite:p}`Hindman1974`.
+The histories of these theorems are told on the pages about
+[Hall's marriage theorem](#sec-hall-marriage-theorem),
+[the Hales–Jewett theorem](#sec-hales-jewett-theorem) and
+[Hindman's theorem](#sec-hindman-theorem).
 
 % formalisation-note
 

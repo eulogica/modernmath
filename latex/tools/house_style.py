@@ -160,7 +160,7 @@ class Names:
         self.names = names
         z = "\u200b*"
         name = "(?:" + "|".join(z.join(map(re.escape, n)) for n in sorted(names, key=len, reverse=True)) + ")" + z
-        self.chain = re.compile(rf"(?<![\w-])(?:{name})(?:(?:\s*--?-?\s*|\s*[,/]\s+|\s*,?\s+and\s+)(?:{name}))*(?![\w])")
+        self.chain = re.compile(rf"(?<![\w-])(?:{name})(?:(?:\s*(?:--?-?|–)\s*|\s*[,/]\s+|\s*,?\s+and\s+)(?:{name}))*(?![\w])")
 
     def credits(self, text):
         for m in self.chain.finditer(text):

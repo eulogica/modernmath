@@ -3686,6 +3686,148 @@
    "start": 103,
    "kind": "theorem"
   },
+  "Combinatorics.Line": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 175,
+   "end": 181,
+   "start": 164,
+   "kind": "structure"
+  },
+  "Combinatorics.Line.IsMono": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 205,
+   "end": 206,
+   "start": 204,
+   "kind": "def"
+  },
+  "Combinatorics.Line.coe_injective": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 195,
+   "end": 202,
+   "start": 194,
+   "kind": "lemma"
+  },
+  "Combinatorics.Line.exists_mono_in_high_dimension": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 448,
+   "end": 453,
+   "start": 445,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1032886",
+     "Hales–Jewett theorem"
+    ]
+   ]
+  },
+  "Combinatorics.Line.horizontal": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 294,
+   "end": 296,
+   "start": 293,
+   "kind": "def"
+  },
+  "Combinatorics.Line.prod": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 299,
+   "end": 301,
+   "start": 298,
+   "kind": "def"
+  },
+  "Combinatorics.Line.toFun": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 187,
+   "end": 187,
+   "start": 186,
+   "kind": "def"
+  },
+  "Combinatorics.Line.toSubspace": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 223,
+   "end": 225,
+   "start": 222,
+   "kind": "def"
+  },
+  "Combinatorics.Line.vertical": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 289,
+   "end": 291,
+   "start": 288,
+   "kind": "def"
+  },
+  "Combinatorics.Subspace": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 91,
+   "end": 97,
+   "start": 79,
+   "kind": "structure"
+  },
+  "Combinatorics.Subspace.IsMono": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 139,
+   "end": 139,
+   "start": 137,
+   "kind": "def"
+  },
+  "Combinatorics.Subspace.coe_injective": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 113,
+   "end": 131,
+   "start": 112,
+   "kind": "lemma"
+  },
+  "Combinatorics.Subspace.exists_mono_in_high_dimension": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 492,
+   "end": 500,
+   "start": 489,
+   "kind": "theorem"
+  },
+  "Combinatorics.Subspace.exists_mono_in_high_dimension_fin": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 504,
+   "end": 512,
+   "start": 502,
+   "kind": "theorem"
+  },
+  "Combinatorics.Subspace.toFun": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 106,
+   "end": 106,
+   "start": 105,
+   "kind": "def"
+  },
+  "Combinatorics.exists_mono_homothetic_copy": {
+   "file": "Mathlib/Combinatorics/HalesJewett.lean",
+   "module": "Mathlib.Combinatorics.HalesJewett",
+   "line": 459,
+   "end": 485,
+   "start": 457,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q764287",
+     "Van der Waerden's theorem"
+    ]
+   ]
+  },
   "CompHaus.projectivePresentation": {
    "file": "Mathlib/Topology/Category/CompHaus/Projective.lean",
    "module": "Mathlib.Topology.Category.CompHaus.Projective",
@@ -8010,6 +8152,45 @@
    "start": 68,
    "kind": "theorem"
   },
+  "Finset.all_card_le_biUnion_card_iff_existsInjective'": {
+   "file": "Mathlib/Combinatorics/Hall/Finite.lean",
+   "module": "Mathlib.Combinatorics.Hall.Finite",
+   "line": 242,
+   "end": 254,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "Finset.all_card_le_biUnion_card_iff_exists_injective": {
+   "file": "Mathlib/Combinatorics/Hall/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hall.Basic",
+   "line": 116,
+   "end": 152,
+   "start": 106,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q536640",
+     "Hall's marriage theorem"
+    ]
+   ]
+  },
+  "Finset.rado_selection": {
+   "file": "Mathlib/Combinatorics/Compactness.lean",
+   "module": "Mathlib.Combinatorics.Compactness",
+   "line": 67,
+   "end": 82,
+   "start": 60,
+   "kind": "theorem"
+  },
+  "Finset.rado_selection_subtype": {
+   "file": "Mathlib/Combinatorics/Compactness.lean",
+   "module": "Mathlib.Combinatorics.Compactness",
+   "line": 91,
+   "end": 98,
+   "start": 84,
+   "kind": "theorem"
+  },
   "Finsets": {
    "file": "Mathlib/SetTheory/Lists.lean",
    "module": "Mathlib.SetTheory.Lists",
@@ -8017,6 +8198,22 @@
    "end": 414,
    "start": 412,
    "kind": "def"
+  },
+  "Fintype.all_card_le_filter_rel_iff_exists_injective": {
+   "file": "Mathlib/Combinatorics/Hall/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hall.Basic",
+   "line": 198,
+   "end": 209,
+   "start": 191,
+   "kind": "theorem"
+  },
+  "Fintype.all_card_le_rel_image_card_iff_exists_injective": {
+   "file": "Mathlib/Combinatorics/Hall/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hall.Basic",
+   "line": 176,
+   "end": 189,
+   "start": 166,
+   "kind": "theorem"
   },
   "Fintype.toBoundedOrder": {
    "file": "Mathlib/Data/Fintype/Order.lean",
@@ -13406,6 +13603,101 @@
    "end": 74,
    "start": 66,
    "kind": "class"
+  },
+  "Hindman.FP": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 97,
+   "end": 100,
+   "start": 94,
+   "kind": "inductive"
+  },
+  "Hindman.FP.finsetProd": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 239,
+   "end": 254,
+   "start": 238,
+   "kind": "theorem"
+  },
+  "Hindman.FP.mul": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 106,
+   "end": 120,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "Hindman.FP.mul_two": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 227,
+   "end": 236,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "Hindman.FP.singleton": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 221,
+   "end": 224,
+   "start": 220,
+   "kind": "theorem"
+  },
+  "Hindman.FP_drop_subset_FP": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 212,
+   "end": 218,
+   "start": 211,
+   "kind": "theorem"
+  },
+  "Hindman.FP_partition_regular": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 193,
+   "end": 198,
+   "start": 189,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1566341",
+     "Hindman's theorem"
+    ]
+   ]
+  },
+  "Hindman.FS": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 89,
+   "end": 92,
+   "start": 87,
+   "kind": "inductive"
+  },
+  "Hindman.exists_FP_of_finite_cover": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 204,
+   "end": 209,
+   "start": 200,
+   "kind": "theorem"
+  },
+  "Hindman.exists_FP_of_large": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 153,
+   "end": 187,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "Hindman.exists_idempotent_ultrafilter_le_FP": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 123,
+   "end": 150,
+   "start": 122,
+   "kind": "theorem"
   },
   "HolderOnWith": {
    "file": "Mathlib/Topology/MetricSpace/Holder.lean",
@@ -31904,6 +32196,22 @@
    "start": 288,
    "kind": "theorem"
   },
+  "Set.Finite.rado_selection": {
+   "file": "Mathlib/Combinatorics/Compactness.lean",
+   "module": "Mathlib.Combinatorics.Compactness",
+   "line": 107,
+   "end": 113,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "Set.Finite.rado_selection_subtype": {
+   "file": "Mathlib/Combinatorics/Compactness.lean",
+   "module": "Mathlib.Combinatorics.Compactness",
+   "line": 122,
+   "end": 129,
+   "start": 115,
+   "kind": "theorem"
+  },
   "Set.Finite.t2_separation": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
    "module": "Mathlib.Topology.Separation.Hausdorff",
@@ -32339,6 +32647,22 @@
    "start": 382,
    "kind": "abbrev"
   },
+  "SimpleGraph.Subgraph.IsMatching": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Matching.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Matching",
+   "line": 67,
+   "end": 67,
+   "start": 63,
+   "kind": "def"
+  },
+  "SimpleGraph.Subgraph.IsPerfectMatching": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Matching.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Matching",
+   "line": 236,
+   "end": 236,
+   "start": 232,
+   "kind": "def"
+  },
   "SimpleGraph.Walk": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Walk.Basic",
@@ -32354,6 +32678,29 @@
    "end": 74,
    "start": 71,
    "kind": "structure"
+  },
+  "SimpleGraph.exists_isMatching_of_forall_ncard_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Hall.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Hall",
+   "line": 64,
+   "end": 83,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "SimpleGraph.exists_isPerfectMatching_of_forall_ncard_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Hall.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Hall",
+   "line": 120,
+   "end": 134,
+   "start": 118,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q536640",
+     "Hall's marriage theorem"
+    ]
+   ]
   },
   "SimpleGraph.nonempty_ends_of_infinite": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean",
@@ -37100,6 +37447,14 @@
    "start": 107,
    "kind": "theorem"
   },
+  "Ultrafilter.continuous_mul_left": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 80,
+   "end": 83,
+   "start": 78,
+   "kind": "theorem"
+  },
   "Ultrafilter.eq_pure_of_finite": {
    "file": "Mathlib/Order/Filter/Ultrafilter/Basic.lean",
    "module": "Mathlib.Order.Filter.Ultrafilter.Basic",
@@ -37122,6 +37477,14 @@
    "line": 171,
    "end": 172,
    "start": 171,
+   "kind": "theorem"
+  },
+  "Ultrafilter.eventually_mul": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 62,
+   "end": 64,
+   "start": 58,
    "kind": "theorem"
   },
   "Ultrafilter.exists_le": {
@@ -37220,6 +37583,14 @@
    "start": 237,
    "kind": "theorem"
   },
+  "Ultrafilter.mul": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 54,
+   "end": 54,
+   "start": 51,
+   "kind": "def"
+  },
   "Ultrafilter.ofComapInfPrincipal": {
    "file": "Mathlib/Order/Filter/Ultrafilter/Defs.lean",
    "module": "Mathlib.Order.Filter.Ultrafilter.Defs",
@@ -37250,6 +37621,14 @@
    "line": 129,
    "end": 132,
    "start": 127,
+   "kind": "def"
+  },
+  "Ultrafilter.semigroup": {
+   "file": "Mathlib/Combinatorics/Hindman.lean",
+   "module": "Mathlib.Combinatorics.Hindman",
+   "line": 70,
+   "end": 74,
+   "start": 66,
    "kind": "def"
   },
   "Ultrafilter.t2Space": {
@@ -41654,6 +42033,22 @@
    "start": 242,
    "kind": "theorem"
   },
+  "exists_idempotent_in_compact_subsemigroup": {
+   "file": "Mathlib/Topology/Algebra/Semigroup.lean",
+   "module": "Mathlib.Topology.Algebra.Semigroup",
+   "line": 81,
+   "end": 94,
+   "start": 75,
+   "kind": "theorem"
+  },
+  "exists_idempotent_of_compact_t2_of_continuous_mul_left": {
+   "file": "Mathlib/Topology/Algebra/Semigroup.lean",
+   "module": "Mathlib.Topology.Algebra.Semigroup",
+   "line": 28,
+   "end": 73,
+   "start": 23,
+   "kind": "theorem"
+  },
   "exists_isClopen_mem_of_isOpen": {
    "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
    "module": "Mathlib.Topology.InductiveDimension.Classes",
@@ -42065,6 +42460,14 @@
      "Hahn embedding theorem"
     ]
    ]
+  },
+  "hallMatchingsOn": {
+   "file": "Mathlib/Combinatorics/Hall/Basic.lean",
+   "module": "Mathlib.Combinatorics.Hall.Basic",
+   "line": 59,
+   "end": 60,
+   "start": 58,
+   "kind": "def"
   },
   "hasBasis_nhds_closure": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
