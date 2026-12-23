@@ -1932,7 +1932,7 @@ C(G^{(0)},\mathbb{R})/I_{\mathbb{R}}\longrightarrow Z^1(G;\mathbb{R})
 $$
 
 is bounded below. Its range is closed for the uniform topology, which is the compact-open
-topology because $G$ is compact. Hence $\ell^1(G;\mathbb{R})=0$ , and
+topology because $G$ is compact. Hence $\ell^1(G;\mathbb{R})=0$, and
 {prf:ref}`thm-la-gcl-closed-range` gives $\ell^1(G;\mathbb{T})=0$.
 
 Conversely, suppose that $G$ is noncompact. Apply {prf:ref}`lem-dlc-diagonal-slow-functions` to obtain $f_n\in C(G^{(0)},[0,1])$ and $\gamma_n\in G$ such that
@@ -2876,8 +2876,7 @@ and $\operatorname{out}(A|D)=0$ says the same of the derivations vanishing on $D
 give $\ell_{\operatorname{aut}}(A|D)=\ell^1_{\mathrm b}(G;\mathbb{R})=\ell_{\operatorname{aut}}(A)$
 and $\ell^D_{\operatorname{Aut}}(A)=\ell^1(G;\mathbb{T})=\ell_{\operatorname{Aut}}(A|D)
 =\ell_{\operatorname{Aut}}(A)$. The relative first dichotomy for Cartan inclusions
-(
-{prf:ref}`thm-dlc-relative-first-dichotomy`) identifies the vanishing of
+({prf:ref}`thm-dlc-relative-first-dichotomy`) identifies the vanishing of
 $\operatorname{out}(A|D)$ with the bounds by $\tfrac12$. If
 $\operatorname{out}(A|D)\neq0$ the pair has the diagonal APE property
 ({prf:ref}`prop-dlc-relative-outer-diagonal-ape`), and the diagonal APE property forces
@@ -3277,7 +3276,7 @@ compactness.
 Suppose that $\operatorname{Prim}(A_\Sigma)$ is finite Hausdorff. It is discrete,
 and the corresponding complementary ideals give a finite central direct-sum
 decomposition of $A_\Sigma$ into simple unital algebras. Every derivation of a simple unital
-C*-algebra is inner ( Sakai's theorem), which, applied summandwise, gives $\ell_{\mathrm{aut}
+C*-algebra is inner (Sakai's theorem), which, applied summandwise, gives $\ell_{\mathrm{aut}
 }(A_\Sigma)=0$. If $G$ is noncompact, zero dynamical length is excluded, so
 {prf:ref}`cor-dlc-five-exact-absolute-small-fibres` gives the basic-half
 dynamical length.

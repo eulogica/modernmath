@@ -74,7 +74,7 @@ isomorphic to its hyperplanes, which answers the hyperplane problem in the
 negative. The
 companion question, whether every infinite-dimensional space is isomorphic to its
 square, is answered in the negative by the James space
-( {prf:ref}`ex-james-space`).
+({prf:ref}`ex-james-space`).
 :::
 
 :::{prf:theorem} Gowers's dichotomy

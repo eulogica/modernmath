@@ -166,7 +166,7 @@ $f(X)$ agreeing with $f$, which is $f$, is a homeomorphism
 
 Let $X$ and $Y$ be topological spaces. An embedding $f\colon X\to Y$ is an
 *open embedding* if $f(X)$ is open in $Y$, and a *closed embedding* if $f(X)$ is closed
-in $Y$. These are the embeddings that are open maps, or closed maps ( {prf:ref}`prop-open-closed-embeddings`).
+in $Y$. These are the embeddings that are open maps, or closed maps ({prf:ref}`prop-open-closed-embeddings`).
 :::
 
 :::{prf:proposition} Open and closed embeddings

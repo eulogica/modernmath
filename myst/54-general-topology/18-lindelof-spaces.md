@@ -43,7 +43,7 @@ Let $X$ be a topological space and $A\subseteq X$. The following are equivalent:
    $A\cap\bigcap_{i\in I}F_i=\emptyset$ there is a countable set $J\subseteq I$ with
    $A\cap\bigcap_{i\in J}F_i=\emptyset$;
 - (c) every proper filter $\mathcal{F}$ on $X$ that contains $A$ and is closed under
-  countable intersections ( the
+  countable intersections (the
    intersection of every countable family of sets of
    $\mathcal{F}$ belongs to $\mathcal{F}$) has a cluster point in $A$.
 

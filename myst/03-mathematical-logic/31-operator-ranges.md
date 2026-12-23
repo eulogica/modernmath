@@ -3857,7 +3857,7 @@ $$ (eq-cc-schauder-cauchy)
 {prf:ref}`cor-cc-coefficient-spaces` holds also for coefficient spaces of arbitrary sequences of
 nonzero vectors. For a Schauder basis, $\boldsymbol\Pi^0_3$-completeness of $A_X$ does not imply
 that the equivalence relation $E_{c_0}$ of {prf:ref}`def-ellp` is Borel reducible to the coset
-relation of $A_X$ ( {prf:ref}`thm-cc-ding-ii`).
+relation of $A_X$ ({prf:ref}`thm-cc-ding-ii`).
 
 :::{prf:remark} Coefficient images of filter bases
 :label: rem-cc-filter-coefficient-images

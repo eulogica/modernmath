@@ -2952,7 +2952,7 @@ probability measure on the left-translation flow.
 
 Throughout this section $A$ is a stable UCT Kirchberg algebra. We identify the quotient of
 [](#sec-st-definable-kk) in terms of total $K$-theory and then describe its phantom kernel. The
-universal coefficient theorem ( UCT) gives the degree-zero exact sequence
+universal coefficient theorem (UCT) gives the degree-zero exact sequence
 
 $$
 \begin{split}

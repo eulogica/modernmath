@@ -110,7 +110,7 @@ $1+1/2-\varepsilon$ and $1+1/2$, and for a positive countable limit $\lambda$ th
 $D(\boldsymbol{\Pi}^0_{\lambda+1})$ corresponds to $\lambda+1/2+\varepsilon$. For every
 $\xi\in\omega_1^{\mathrm{Ph}}$, the coset relation $E_H^G$ of a Polish subgroup $H$ of $G$ is
 potentially $\Gamma_\xi$ ({prf:ref}`def-cc-potential-complexity`) exactly when
-$\ell_{\boldsymbol\Delta}(G/H)\leq\xi$ ( compare {prf:ref}`thm-cc-potential-coset`).
+$\ell_{\boldsymbol\Delta}(G/H)\leq\xi$ (compare {prf:ref}`thm-cc-potential-coset`).
 
 (sec-cc-complexity-solecki)=
 ## Complexity of Solecki subgroups
@@ -1419,8 +1419,7 @@ and {prf:ref}`cor-cc-solecki-rank-borel`.
 :::
 
 Coset bijections need not preserve the individual Solecki subgroups
-({prf:ref}`ex-cc-solecki-coset-swap`); under a compatibility condition the stages correspond (
-Corollaries {prf:ref}`cor-cc-solecki-nonnormal` and {prf:ref}`cor-cc-solecki-isomorphism`).
+({prf:ref}`ex-cc-solecki-coset-swap`); under a compatibility condition the stages correspond (Corollaries {prf:ref}`cor-cc-solecki-nonnormal` and {prf:ref}`cor-cc-solecki-isomorphism`).
 
 The next theorem gives the same list under a hypothesis on the coset relation. Recall that an
 equivalence relation on a standard Borel space is *classifiable by countable structures* if it
@@ -2703,7 +2702,7 @@ remaining successor additive class in a Hilbert target.
 
 Rounding the Borel index up to an ordinal recovers the Solecki rank:
 $\operatorname{rank}_{\mathrm{Sol}}(H,G)=\min\{\alpha<\omega_1:\ell_{\boldsymbol\Delta}(G/H)\leq\alpha\}$
-( see the discussion after {prf:ref}`thm-cc-complexity`). Read through the table, the converse
+(see the discussion after {prf:ref}`thm-cc-complexity`). Read through the table, the converse
 assertion therefore says that for every countable ordinal $\rho$ each class listed for $\rho$ in
 {prf:ref}`thm-cc-solecki-rank-classes` is the complexity class of a nonopen Polish subgroup of
 Solecki rank $\rho$ of some Polish group, and that all of them except

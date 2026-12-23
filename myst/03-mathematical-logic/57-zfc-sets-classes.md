@@ -23,7 +23,7 @@ $M_\kappa$ ({prf:ref}`def-zfc-set-model`), which is isomorphic to $V_\kappa$
 ({prf:ref}`thm-pre-set-collapse` and {prf:ref}`cor-model-collapse`) and satisfies the
 axioms of Zermelo–Fraenkel set theory with choice ({prf:ref}`thm-zfc-axioms-model` and
 {prf:ref}`cor-inaccessible-zfc`). The same construction gives a model of set theory in Lean's
-type theory ( {prf:ref}`rem-zfset-mathlib`). The entry ends with the
+type theory ({prf:ref}`rem-zfset-mathlib`). The entry ends with the
 classes over $V_\kappa$ ({prf:ref}`thm-classes-over-v-kappa`) and with a finite variant of
 the construction, the hereditarily finite lists with atoms
 ({prf:ref}`prop-hereditarily-finite-lists` and {prf:ref}`prop-lists-v-omega`).

@@ -185,7 +185,7 @@ Let $X$ be an infinite-dimensional Banach space and $K\in B(X)$ compact. Then
    spectrum is an eigenvalue;
 1. for every $r>0$ the set $\{\lambda\in\sigma(K):|\lambda|\geq r\}$ is finite, so
    $\sigma(K)\setminus\{0\}$ is either finite or the set of terms of a sequence
-   converging to $0$..
+   converging to $0$.
 :::
 
 :::{prf:proof}

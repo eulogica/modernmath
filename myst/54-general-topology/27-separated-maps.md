@@ -21,7 +21,7 @@ Let $X$ be a topological space and $Y$ a set. A map $f\colon X\to Y$ is *separat
 two distinct points $x,x'\in X$ with $f(x)=f(x')$ have disjoint neighbourhoods in $X$. Elsewhere a
 continuous map between topological spaces is called separated if the diagonal map
 $x\mapsto(x,x)$ from $X$ to the subspace $\{(x,x'):f(x)=f(x')\}$ of $X\times X$ is closed, which is equivalent
-( {prf:ref}`thm-separated-map-criteria`).
+({prf:ref}`thm-separated-map-criteria`).
 :::
 
 :::{prf:theorem} Characterisations of separated maps

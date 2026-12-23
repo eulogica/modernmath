@@ -33,7 +33,7 @@ on $E$ is *lower semicontinuous* if $\{x\in E:p(x)\leq t\}$ is closed for every
 $t\in\mathbb{R}$. The space $E$ is *barrelled* if every lower semicontinuous seminorm on
 $E$ is continuous. Equivalently, every barrel in $E$ is
 a neighbourhood of $0$
-( {prf:ref}`prop-barrels`(3)).
+({prf:ref}`prop-barrels`(3)).
 :::
 
 :::{prf:proposition} Barrels and lower semicontinuous seminorms

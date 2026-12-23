@@ -31,7 +31,7 @@ linear groups. It then turns to [Polish groups and their metrics](#sec-polish-gr
 [universal Polish groups](#sec-universal), and takes up the main classes of Polish groups in
 turn: [non-Archimedean groups](#sec-non-archimedean), [TSI groups](#sec-tsi),
 [CLI groups](#sec-cli) and [abelian groups](#sec-abelian). It ends with
-[topological groupoids and their continuous cohomology](#sec-topological-groupoids) , the
+[topological groupoids and their continuous cohomology](#sec-topological-groupoids), the
 [cohomological length of groupoids](#sec-cohomological-length-groupoids), and the equivalence of
 [exactness and amenability at infinity](#sec-exactness-amenability-groupoids) for étale
 groupoids. *22Bxx Locally compact abelian groups (LCA groups)* treats
