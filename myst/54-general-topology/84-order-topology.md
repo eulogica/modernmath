@@ -184,11 +184,11 @@ Let $a\in A$ and $b\in B$. We may assume that $a<b$, because the other case is t
 and $R_b\subseteq[b,\to)$, the sets $L_a$ and $R_b$ are disjoint. If there were a point $x\in R_a\cap R_b$, then $a<b\le x$, and $b\in R_a$ because $R_a$ is
 convex. This is not possible. In the same way $L_a\cap L_b=\emptyset$. Suppose finally that there is $x\in R_a\cap L_b$. Then $a<x<b$, because
 $b\notin R_a$ and $a\notin L_b$. So $R_a$ and $L_b$ have more than one point.
-\begin{itemize}
-\item If $R_a=[a,c)$ with $c\in A$ and $(a,c)\cap B=\emptyset$, then $x<c<b$. So $c\in L_b$, because $L_b$ is convex. This is not possible, because
-$L_b\cap A=\emptyset$. In the same way it is not possible that $L_b=(c,b]$ with $c\in B$ and $(c,b)\cap A=\emptyset$.
-\item Otherwise $R_a=[a,k_K)$ and $L_b=(k_{K'},b]$ with classes $K$ and $K'$ that contain $x$. So $K=K'$ and $x<k_K<x$, which is not possible.
-\end{itemize}
+
+- If $R_a=[a,c)$ with $c\in A$ and $(a,c)\cap B=\emptyset$, then $x<c<b$. So $c\in L_b$, because $L_b$ is convex. This is not possible, because
+  $L_b\cap A=\emptyset$. In the same way it is not possible that $L_b=(c,b]$ with $c\in B$ and $(c,b)\cap A=\emptyset$.
+- Otherwise $R_a=[a,k_K)$ and $L_b=(k_{K'},b]$ with classes $K$ and $K'$ that contain $x$. So $K=K'$ and $x<k_K<x$, which is not possible.
+
 So $A$ and $B$ are separated by neighbourhoods, and $X$ is completely normal. It is a $T_1$ space by
 {prf:ref}`prop-order-topology-separation`. The last claim is {prf:ref}`thm-completely-normal`.
 :::
@@ -253,7 +253,7 @@ point, as an example of his topological spaces (Chapter VII, p. 214 of {cite}`Ha
 Engelking credits Birkhoff's book on lattice theory of 1940 with the normality of linearly ordered
 spaces and Bourbaki with their hereditary normality (Problems 1.7.4(d) and 2.7.5(c) of
 {cite}`Engelking1989`). He credits Alexandroff and Urysohn with the two arrows space (Exercise
-3.10.C of {cite}`Engelking1989`). \v{C}ech asked whether the subspaces of a separable linearly
+3.10.C of {cite}`Engelking1989`). Čech asked whether the subspaces of a separable linearly
 ordered space are separable, and he asked the same for sets of larger cardinality in place of
 countable sets. Skula proved this in 1965 (Theorem 7 of {cite}`Skula1965`).
 
