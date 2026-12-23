@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fail if raw TeX shows anywhere on the built site.
+"""Fail if raw TeX or an unresolved reference shows anywhere on the built site.
 
 Readers should never see TeX source. Maths is typeset by KaTeX on the MyST site (its
 longest pages hold MathML, see myst/tools/light_pages.py) and by MathJax on the LaTeX site, and the places that show text as it is (browser-tab
@@ -17,6 +17,9 @@ proof trees, and lists any TeX left where readers see it:
 It catches, for instance, maths in a MyST page title, a stray \\label left in a
 MyST file, or a bibliography entry whose maths the citation renderer prints as TeX.
 
+It also lists each "??" in the text, which plasTeX writes for a \\ref to a label that does
+not exist or whose heading has no number.
+
 Usage: python3 latex/tools/check_site.py SITE    (the folder the workflow publishes)
 """
 import re
@@ -27,6 +30,8 @@ from bs4 import BeautifulSoup
 
 # A command (\label, \mathbb), \( \) or \[ \], $...$, or a braced sub- or superscript.
 TEX = re.compile(r"\\[A-Za-z]{2,}|\\[()\[\]]|\$(?!\s)[^$]+?(?<!\s)\$|[_^]\{")
+# What plasTeX writes for a reference that it cannot resolve.
+UNRESOLVED = re.compile(r"\?\?")
 # Maths that MathJax typesets on the LaTeX site.
 MATHJAX = re.compile(r"\\\(.*?\\\)|\\\[.*?\\\]|\$\$.*?\$\$|"
                      r"\\begin\{([a-z]+\*?)\}.*?\\end\{\1\}", re.S)
@@ -57,10 +62,11 @@ def problems(path):
         el.decompose()
     for node in soup.find_all(string=True):
         text = MATHJAX.sub(" ", str(node)) if mathjax else str(node)
-        m = TEX.search(text)
-        if m:
-            found.append("text: …" + text[max(0, m.start() - 50):m.end() + 40].strip()
-                         .replace("\n", " ") + "…")
+        for what, pattern in (("text", TEX), ("unresolved reference", UNRESOLVED)):
+            m = pattern.search(text)
+            if m:
+                found.append(f"{what}: …" + text[max(0, m.start() - 50):m.end() + 40].strip()
+                             .replace("\n", " ") + "…")
     return found
 
 
@@ -75,15 +81,18 @@ def main():
         for problem in problems(path):
             report.append(f"{rel}: {problem}")
     if report:
-        print(f"Raw TeX on {len({r.split(':')[0] for r in report})} of {len(pages)} pages:")
+        print(f"Raw TeX or unresolved references on {len({r.split(':')[0] for r in report})} "
+              f"of {len(pages)} pages:")
         for line in report[:LONGEST]:
             print("  " + line)
         if len(report) > LONGEST:
             print(f"  … and {len(report) - LONGEST} more")
         print("Write maths in titles and references.bib as TeX; see AGENTS.md for where "
-              "the build turns it into Unicode.")
+              "the build turns it into Unicode. An unresolved reference is a \\ref to a label "
+              "that does not exist or whose heading has no number (--sec-num-depth in "
+              "latex/build.sh).")
         sys.exit(1)
-    print(f"No raw TeX on the {len(pages)} pages of {site}")
+    print(f"No raw TeX and no unresolved reference on the {len(pages)} pages of {site}")
 
 
 if __name__ == "__main__":

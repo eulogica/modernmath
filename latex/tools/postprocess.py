@@ -1078,7 +1078,7 @@ def main():
     def name_of(label):
         it = items[label]
         if it["kind"] in HEADINGS:
-            # Sections of a page have no number on the site: "Section: Direct products".
+            # "Section 18A05.1.2: Functors"; a \paragraph has no number: "Section: Functors".
             return " ".join(filter(None, (it["kind"], it["num"]))) + f": {it['title']}"
         if it["kind"] == "Equation":
             return f"Equation ({it['num']})" if it["num"] else "Equation"
