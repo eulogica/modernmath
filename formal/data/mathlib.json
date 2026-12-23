@@ -235,6 +235,14 @@
    "start": 63,
    "kind": "theorem"
   },
+  "AddDissociated.randomisation": {
+   "file": "Mathlib/Combinatorics/Additive/Randomisation.lean",
+   "module": "Mathlib.Combinatorics.Additive.Randomisation",
+   "line": 33,
+   "end": 57,
+   "start": 32,
+   "kind": "lemma"
+  },
   "AddMonoidHom.continuous_extension": {
    "file": "Mathlib/Topology/Algebra/GroupCompletion.lean",
    "module": "Mathlib.Topology.Algebra.GroupCompletion",
@@ -7491,6 +7499,46 @@
    "start": 157,
    "kind": "def"
   },
+  "CovBySMul": {
+   "file": "Mathlib/Combinatorics/Additive/CovBySMul.lean",
+   "module": "Mathlib.Combinatorics.Additive.CovBySMul",
+   "line": 38,
+   "end": 38,
+   "start": 34,
+   "kind": "def"
+  },
+  "CovBySMul.mono": {
+   "file": "Mathlib/Combinatorics/Additive/CovBySMul.lean",
+   "module": "Mathlib.Combinatorics.Additive.CovBySMul",
+   "line": 53,
+   "end": 54,
+   "start": 52,
+   "kind": "lemma"
+  },
+  "CovBySMul.of_subset": {
+   "file": "Mathlib/Combinatorics/Additive/CovBySMul.lean",
+   "module": "Mathlib.Combinatorics.Additive.CovBySMul",
+   "line": 44,
+   "end": 44,
+   "start": 43,
+   "kind": "lemma"
+  },
+  "CovBySMul.subset": {
+   "file": "Mathlib/Combinatorics/Additive/CovBySMul.lean",
+   "module": "Mathlib.Combinatorics.Additive.CovBySMul",
+   "line": 80,
+   "end": 81,
+   "start": 79,
+   "kind": "lemma"
+  },
+  "CovBySMul.trans": {
+   "file": "Mathlib/Combinatorics/Additive/CovBySMul.lean",
+   "module": "Mathlib.Combinatorics.Additive.CovBySMul",
+   "line": 56,
+   "end": 69,
+   "start": 56,
+   "kind": "lemma"
+  },
   "DFA": {
    "file": "Mathlib/Computability/DFA.lean",
    "module": "Mathlib.Computability.DFA",
@@ -10230,6 +10278,38 @@
    "start": 37,
    "kind": "theorem"
   },
+  "Finset.card_choose_two_lt_card_subsetSum_of_nonneg": {
+   "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+   "module": "Mathlib.Combinatorics.Additive.SubsetSum",
+   "line": 106,
+   "end": 113,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "Finset.card_div_mul_le_card_div_mul_card_mul": {
+   "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+   "module": "Mathlib.Combinatorics.Additive.PluenneckeRuzsa",
+   "line": 210,
+   "end": 213,
+   "start": 208,
+   "kind": "theorem"
+  },
+  "Finset.card_inter_smul": {
+   "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+   "module": "Mathlib.Combinatorics.Additive.Convolution",
+   "line": 49,
+   "end": 50,
+   "start": 48,
+   "kind": "lemma"
+  },
+  "Finset.card_inv_mul_of_doubling_lt_three_halves": {
+   "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+   "module": "Mathlib.Combinatorics.Additive.VerySmallDoubling",
+   "line": 289,
+   "end": 292,
+   "start": 289,
+   "kind": "lemma"
+  },
   "Finset.card_le_card_diffs": {
    "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
    "module": "Mathlib.Combinatorics.SetFamily.FourFunctions",
@@ -10270,6 +10350,14 @@
    "start": 84,
    "kind": "theorem"
   },
+  "Finset.card_mul_finset_lt_two": {
+   "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+   "module": "Mathlib.Combinatorics.Additive.VerySmallDoubling",
+   "line": 723,
+   "end": 786,
+   "start": 720,
+   "kind": "theorem"
+  },
   "Finset.card_mul_le": {
    "file": "Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean",
    "module": "Mathlib.Algebra.Group.Pointwise.Finset.Basic",
@@ -10285,6 +10373,30 @@
    "end": 201,
    "start": 196,
    "kind": "lemma"
+  },
+  "Finset.card_smul_inter_smul": {
+   "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+   "module": "Mathlib.Combinatorics.Additive.Convolution",
+   "line": 39,
+   "end": 46,
+   "start": 38,
+   "kind": "lemma"
+  },
+  "Finset.card_sq_le_card_mul_mulEnergy": {
+   "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+   "module": "Mathlib.Combinatorics.Additive.Energy",
+   "line": 140,
+   "end": 150,
+   "start": 139,
+   "kind": "lemma"
+  },
+  "Finset.card_succ_choose_two_lt_card_subsetSum_of_pos": {
+   "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+   "module": "Mathlib.Combinatorics.Additive.SubsetSum",
+   "line": 95,
+   "end": 104,
+   "start": 94,
+   "kind": "theorem"
   },
   "Finset.card_truncatedInf_union_add_card_truncatedInf_sups": {
    "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
@@ -10309,6 +10421,118 @@
    "end": 301,
    "start": 300,
    "kind": "lemma"
+  },
+  "Finset.convolution": {
+   "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+   "module": "Mathlib.Combinatorics.Additive.Convolution",
+   "line": 36,
+   "end": 36,
+   "start": 30,
+   "kind": "def"
+  },
+  "Finset.convolution_inv": {
+   "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+   "module": "Mathlib.Combinatorics.Additive.Convolution",
+   "line": 100,
+   "end": 102,
+   "start": 99,
+   "kind": "lemma"
+  },
+  "Finset.convolution_le_card_left": {
+   "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+   "module": "Mathlib.Combinatorics.Additive.Convolution",
+   "line": 90,
+   "end": 92,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "Finset.convolution_le_card_right": {
+   "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+   "module": "Mathlib.Combinatorics.Additive.Convolution",
+   "line": 95,
+   "end": 97,
+   "start": 94,
+   "kind": "lemma"
+  },
+  "Finset.convolution_op_smul_eq_convolution_mul_inv": {
+   "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+   "module": "Mathlib.Combinatorics.Additive.Convolution",
+   "line": 118,
+   "end": 122,
+   "start": 117,
+   "kind": "lemma"
+  },
+  "Finset.convolution_pos": {
+   "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+   "module": "Mathlib.Combinatorics.Additive.Convolution",
+   "line": 77,
+   "end": 78,
+   "start": 76,
+   "kind": "lemma"
+  },
+  "Finset.convolution_univ": {
+   "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+   "module": "Mathlib.Combinatorics.Additive.Convolution",
+   "line": 131,
+   "end": 132,
+   "start": 130,
+   "kind": "lemma"
+  },
+  "Finset.divConst": {
+   "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+   "module": "Mathlib.Combinatorics.Additive.DoublingConst",
+   "line": 46,
+   "end": 46,
+   "start": 39,
+   "kind": "def"
+  },
+  "Finset.divConst_le_card": {
+   "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+   "module": "Mathlib.Combinatorics.Additive.DoublingConst",
+   "line": 139,
+   "end": 143,
+   "start": 138,
+   "kind": "lemma"
+  },
+  "Finset.divConst_le_inv_dens": {
+   "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+   "module": "Mathlib.Combinatorics.Additive.DoublingConst",
+   "line": 155,
+   "end": 156,
+   "start": 153,
+   "kind": "lemma"
+  },
+  "Finset.divConst_le_mulConst_sq": {
+   "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+   "module": "Mathlib.Combinatorics.Additive.DoublingConst",
+   "line": 191,
+   "end": 198,
+   "start": 184,
+   "kind": "lemma"
+  },
+  "Finset.doubling_lt_golden_ratio": {
+   "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+   "module": "Mathlib.Combinatorics.Additive.VerySmallDoubling",
+   "line": 378,
+   "end": 500,
+   "start": 376,
+   "kind": "theorem"
+  },
+  "Finset.doubling_lt_three_halves": {
+   "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+   "module": "Mathlib.Combinatorics.Additive.VerySmallDoubling",
+   "line": 324,
+   "end": 335,
+   "start": 316,
+   "kind": "theorem"
+  },
+  "Finset.doubling_lt_two": {
+   "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+   "module": "Mathlib.Combinatorics.Additive.VerySmallDoubling",
+   "line": 790,
+   "end": 793,
+   "start": 788,
+   "kind": "theorem"
   },
   "Finset.dualFamily": {
    "file": "Mathlib/Combinatorics/SetFamily/DualVC.lean",
@@ -10341,6 +10565,14 @@
    "start": 106,
    "kind": "theorem"
   },
+  "Finset.exists_subset_mulSpan_card_le_of_forall_mulDissociated": {
+   "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+   "module": "Mathlib.Combinatorics.Additive.Dissociation",
+   "line": 139,
+   "end": 165,
+   "start": 129,
+   "kind": "lemma"
+  },
   "Finset.falling": {
    "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
    "module": "Mathlib.Combinatorics.SetFamily.LYM",
@@ -10355,6 +10587,30 @@
    "line": 507,
    "end": 509,
    "start": 505,
+   "kind": "lemma"
+  },
+  "Finset.invMulSubgroup": {
+   "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+   "module": "Mathlib.Combinatorics.Additive.VerySmallDoubling",
+   "line": 155,
+   "end": 195,
+   "start": 152,
+   "kind": "def"
+  },
+  "Finset.invMulSubgroup_eq_inv_mul": {
+   "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+   "module": "Mathlib.Combinatorics.Additive.VerySmallDoubling",
+   "line": 197,
+   "end": 197,
+   "start": 197,
+   "kind": "lemma"
+  },
+  "Finset.invMulSubgroup_eq_mul_inv": {
+   "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+   "module": "Mathlib.Combinatorics.Additive.VerySmallDoubling",
+   "line": 199,
+   "end": 202,
+   "start": 199,
    "kind": "lemma"
   },
   "Finset.isLowerSet_shatterer": {
@@ -10418,6 +10674,22 @@
    "line": 338,
    "end": 341,
    "start": 336,
+   "kind": "lemma"
+  },
+  "Finset.le_card_mul_mul_mulEnergy": {
+   "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+   "module": "Mathlib.Combinatorics.Additive.Energy",
+   "line": 152,
+   "end": 157,
+   "start": 152,
+   "kind": "lemma"
+  },
+  "Finset.le_mulEnergy": {
+   "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+   "module": "Mathlib.Combinatorics.Additive.Energy",
+   "line": 87,
+   "end": 89,
+   "start": 87,
    "kind": "lemma"
   },
   "Finset.le_truncatedSup": {
@@ -10492,6 +10764,54 @@
    "start": 318,
    "kind": "def"
   },
+  "Finset.mulConst": {
+   "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+   "module": "Mathlib.Combinatorics.Additive.DoublingConst",
+   "line": 37,
+   "end": 37,
+   "start": 30,
+   "kind": "def"
+  },
+  "Finset.mulConst_inv_left": {
+   "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+   "module": "Mathlib.Combinatorics.Additive.DoublingConst",
+   "line": 208,
+   "end": 209,
+   "start": 207,
+   "kind": "lemma"
+  },
+  "Finset.mulConst_inv_right": {
+   "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+   "module": "Mathlib.Combinatorics.Additive.DoublingConst",
+   "line": 107,
+   "end": 108,
+   "start": 106,
+   "kind": "lemma"
+  },
+  "Finset.mulConst_le_card": {
+   "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+   "module": "Mathlib.Combinatorics.Additive.DoublingConst",
+   "line": 132,
+   "end": 136,
+   "start": 131,
+   "kind": "lemma"
+  },
+  "Finset.mulConst_le_divConst_sq": {
+   "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+   "module": "Mathlib.Combinatorics.Additive.DoublingConst",
+   "line": 222,
+   "end": 229,
+   "start": 215,
+   "kind": "lemma"
+  },
+  "Finset.mulConst_le_inv_dens": {
+   "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+   "module": "Mathlib.Combinatorics.Additive.DoublingConst",
+   "line": 150,
+   "end": 151,
+   "start": 148,
+   "kind": "lemma"
+  },
   "Finset.mulETransformLeft": {
    "file": "Mathlib/Combinatorics/Additive/ETransform.lean",
    "module": "Mathlib.Combinatorics.Additive.ETransform",
@@ -10540,6 +10860,78 @@
    "start": 136,
    "kind": "theorem"
   },
+  "Finset.mulEnergy": {
+   "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+   "module": "Mathlib.Combinatorics.Additive.Energy",
+   "line": 56,
+   "end": 57,
+   "start": 47,
+   "kind": "def"
+  },
+  "Finset.mulEnergy_comm": {
+   "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+   "module": "Mathlib.Combinatorics.Additive.Energy",
+   "line": 167,
+   "end": 169,
+   "start": 167,
+   "kind": "lemma"
+  },
+  "Finset.mulEnergy_eq_sum_sq'": {
+   "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+   "module": "Mathlib.Combinatorics.Additive.Energy",
+   "line": 125,
+   "end": 132,
+   "start": 125,
+   "kind": "lemma"
+  },
+  "Finset.mulEnergy_eq_zero_iff": {
+   "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+   "module": "Mathlib.Combinatorics.Additive.Energy",
+   "line": 111,
+   "end": 112,
+   "start": 111,
+   "kind": "lemma"
+  },
+  "Finset.mulEnergy_mono": {
+   "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+   "module": "Mathlib.Combinatorics.Additive.Energy",
+   "line": 78,
+   "end": 79,
+   "start": 77,
+   "kind": "lemma"
+  },
+  "Finset.mulEnergy_univ_left": {
+   "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+   "module": "Mathlib.Combinatorics.Additive.Energy",
+   "line": 178,
+   "end": 192,
+   "start": 177,
+   "kind": "lemma"
+  },
+  "Finset.mulEnergy_univ_right": {
+   "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+   "module": "Mathlib.Combinatorics.Additive.Energy",
+   "line": 195,
+   "end": 196,
+   "start": 194,
+   "kind": "lemma"
+  },
+  "Finset.mulSpan": {
+   "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+   "module": "Mathlib.Combinatorics.Additive.Dissociation",
+   "line": 109,
+   "end": 110,
+   "start": 99,
+   "kind": "def"
+  },
+  "Finset.mul_inv_eq_inv_mul_of_doubling_lt_two": {
+   "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+   "module": "Mathlib.Combinatorics.Additive.VerySmallDoubling",
+   "line": 139,
+   "end": 142,
+   "start": 138,
+   "kind": "lemma"
+  },
   "Finset.nonMemberSubfamily": {
    "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
    "module": "Mathlib.Combinatorics.SetFamily.Compression.Down",
@@ -10548,6 +10940,38 @@
    "start": 46,
    "kind": "def"
   },
+  "Finset.one_le_divConst": {
+   "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+   "module": "Mathlib.Combinatorics.Additive.DoublingConst",
+   "line": 124,
+   "end": 126,
+   "start": 123,
+   "kind": "lemma"
+  },
+  "Finset.one_le_mulConst": {
+   "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+   "module": "Mathlib.Combinatorics.Additive.DoublingConst",
+   "line": 115,
+   "end": 118,
+   "start": 114,
+   "kind": "lemma"
+  },
+  "Finset.op_smul_convolution_eq_convolution_smul": {
+   "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+   "module": "Mathlib.Combinatorics.Additive.Convolution",
+   "line": 105,
+   "end": 109,
+   "start": 104,
+   "kind": "lemma"
+  },
+  "Finset.op_smul_stabilizer_of_no_doubling": {
+   "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+   "module": "Mathlib.Combinatorics.Additive.VerySmallDoubling",
+   "line": 81,
+   "end": 82,
+   "start": 79,
+   "kind": "lemma"
+  },
   "Finset.orderIsoColex": {
    "file": "Mathlib/Combinatorics/Colex.lean",
    "module": "Mathlib.Combinatorics.Colex",
@@ -10555,6 +10979,46 @@
    "end": 547,
    "start": 541,
    "kind": "def"
+  },
+  "Finset.pluennecke_petridis_inequality_mul": {
+   "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+   "module": "Mathlib.Combinatorics.Additive.PluenneckeRuzsa",
+   "line": 122,
+   "end": 153,
+   "start": 121,
+   "kind": "theorem"
+  },
+  "Finset.pluennecke_ruzsa_inequality_pow_div": {
+   "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+   "module": "Mathlib.Combinatorics.Additive.PluenneckeRuzsa",
+   "line": 268,
+   "end": 270,
+   "start": 266,
+   "kind": "theorem"
+  },
+  "Finset.pluennecke_ruzsa_inequality_pow_div_pow_div": {
+   "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+   "module": "Mathlib.Combinatorics.Additive.PluenneckeRuzsa",
+   "line": 255,
+   "end": 258,
+   "start": 253,
+   "kind": "theorem"
+  },
+  "Finset.pluennecke_ruzsa_inequality_pow_div_pow_mul": {
+   "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+   "module": "Mathlib.Combinatorics.Additive.PluenneckeRuzsa",
+   "line": 236,
+   "end": 251,
+   "start": 232,
+   "kind": "theorem"
+  },
+  "Finset.pluennecke_ruzsa_inequality_pow_mul": {
+   "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+   "module": "Mathlib.Combinatorics.Additive.PluenneckeRuzsa",
+   "line": 262,
+   "end": 264,
+   "start": 260,
+   "kind": "theorem"
   },
   "Finset.rado_selection": {
    "file": "Mathlib/Combinatorics/Compactness.lean",
@@ -10570,6 +11034,78 @@
    "line": 91,
    "end": 98,
    "start": 84,
+   "kind": "theorem"
+  },
+  "Finset.ruzsa_covering_mul": {
+   "file": "Mathlib/Combinatorics/Additive/RuzsaCovering.lean",
+   "module": "Mathlib.Combinatorics.Additive.RuzsaCovering",
+   "line": 35,
+   "end": 57,
+   "start": 33,
+   "kind": "theorem"
+  },
+  "Finset.ruzsa_triangle_inequality_div_div_div": {
+   "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+   "module": "Mathlib.Combinatorics.Additive.PluenneckeRuzsa",
+   "line": 54,
+   "end": 65,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "Finset.ruzsa_triangle_inequality_div_mul_div": {
+   "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+   "module": "Mathlib.Combinatorics.Additive.PluenneckeRuzsa",
+   "line": 203,
+   "end": 206,
+   "start": 201,
+   "kind": "theorem"
+  },
+  "Finset.ruzsa_triangle_inequality_invMul_invMul_invMul": {
+   "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+   "module": "Mathlib.Combinatorics.Additive.PluenneckeRuzsa",
+   "line": 75,
+   "end": 79,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "Finset.ruzsa_triangle_inequality_invMul_mul_mul": {
+   "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+   "module": "Mathlib.Combinatorics.Additive.PluenneckeRuzsa",
+   "line": 96,
+   "end": 98,
+   "start": 94,
+   "kind": "theorem"
+  },
+  "Finset.ruzsa_triangle_inequality_mulInv_mulInv_mulInv": {
+   "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+   "module": "Mathlib.Combinatorics.Additive.PluenneckeRuzsa",
+   "line": 69,
+   "end": 71,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "Finset.ruzsa_triangle_inequality_mulInv_mul_mul": {
+   "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+   "module": "Mathlib.Combinatorics.Additive.PluenneckeRuzsa",
+   "line": 90,
+   "end": 92,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "Finset.ruzsa_triangle_inequality_mul_div_div": {
+   "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+   "module": "Mathlib.Combinatorics.Additive.PluenneckeRuzsa",
+   "line": 196,
+   "end": 199,
+   "start": 194,
+   "kind": "theorem"
+  },
+  "Finset.ruzsa_triangle_inequality_mul_mul_mul": {
+   "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+   "module": "Mathlib.Combinatorics.Additive.PluenneckeRuzsa",
+   "line": 178,
+   "end": 192,
+   "start": 176,
    "kind": "theorem"
   },
   "Finset.shadow": {
@@ -10660,6 +11196,86 @@
    "start": 115,
    "kind": "def"
   },
+  "Finset.small_alternating_pow_of_small_tripling": {
+   "file": "Mathlib/Combinatorics/Additive/SmallTripling.lean",
+   "module": "Mathlib.Combinatorics.Additive.SmallTripling",
+   "line": 138,
+   "end": 165,
+   "start": 125,
+   "kind": "lemma"
+  },
+  "Finset.small_pow_of_small_tripling": {
+   "file": "Mathlib/Combinatorics/Additive/SmallTripling.lean",
+   "module": "Mathlib.Combinatorics.Additive.SmallTripling",
+   "line": 178,
+   "end": 185,
+   "start": 167,
+   "kind": "lemma"
+  },
+  "Finset.smul_convolution_eq_convolution_inv_mul": {
+   "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+   "module": "Mathlib.Combinatorics.Additive.Convolution",
+   "line": 112,
+   "end": 115,
+   "start": 111,
+   "kind": "lemma"
+  },
+  "Finset.smul_inv_mul_eq_inv_mul_opSMul": {
+   "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+   "module": "Mathlib.Combinatorics.Additive.VerySmallDoubling",
+   "line": 294,
+   "end": 313,
+   "start": 294,
+   "kind": "lemma"
+  },
+  "Finset.smul_inv_mul_opSMul_eq_mul_of_doubling_lt_three_halves": {
+   "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+   "module": "Mathlib.Combinatorics.Additive.VerySmallDoubling",
+   "line": 285,
+   "end": 287,
+   "start": 285,
+   "kind": "lemma"
+  },
+  "Finset.smul_stabilizer_of_no_doubling": {
+   "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+   "module": "Mathlib.Combinatorics.Additive.VerySmallDoubling",
+   "line": 76,
+   "end": 77,
+   "start": 74,
+   "kind": "lemma"
+  },
+  "Finset.subsetSum": {
+   "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+   "module": "Mathlib.Combinatorics.Additive.SubsetSum",
+   "line": 37,
+   "end": 37,
+   "start": 35,
+   "kind": "def"
+  },
+  "Finset.subsetSum_erase_zero": {
+   "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+   "module": "Mathlib.Combinatorics.Additive.SubsetSum",
+   "line": 53,
+   "end": 57,
+   "start": 53,
+   "kind": "lemma"
+  },
+  "Finset.subsetSum_mono": {
+   "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+   "module": "Mathlib.Combinatorics.Additive.SubsetSum",
+   "line": 50,
+   "end": 51,
+   "start": 49,
+   "kind": "lemma"
+  },
+  "Finset.subset_subsetSum": {
+   "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+   "module": "Mathlib.Combinatorics.Additive.SubsetSum",
+   "line": 46,
+   "end": 47,
+   "start": 46,
+   "kind": "lemma"
+  },
   "Finset.truncatedInf": {
    "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
    "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
@@ -10700,6 +11316,14 @@
    "start": 155,
    "kind": "lemma"
   },
+  "Finset.univ_convolution": {
+   "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+   "module": "Mathlib.Combinatorics.Additive.Convolution",
+   "line": 127,
+   "end": 128,
+   "start": 126,
+   "kind": "lemma"
+  },
   "Finset.upShadow": {
    "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
    "module": "Mathlib.Combinatorics.SetFamily.Shadow",
@@ -10723,6 +11347,14 @@
    "end": 199,
    "start": 196,
    "kind": "theorem"
+  },
+  "Finset.vadd_finset_subsetSum_subset_subsetSum_insert": {
+   "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+   "module": "Mathlib.Combinatorics.Additive.SubsetSum",
+   "line": 59,
+   "end": 63,
+   "start": 59,
+   "kind": "lemma"
   },
   "Finset.vcDim": {
    "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
@@ -10754,6 +11386,14 @@
    "line": 188,
    "end": 188,
    "start": 188,
+   "kind": "lemma"
+  },
+  "Finset.zero_mem_subsetSum": {
+   "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+   "module": "Mathlib.Combinatorics.Additive.SubsetSum",
+   "line": 42,
+   "end": 42,
+   "start": 41,
    "kind": "lemma"
   },
   "Finsets": {
@@ -17627,6 +18267,78 @@
      "Sperner's theorem"
     ]
    ]
+  },
+  "IsApproximateSubgroup": {
+   "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+   "module": "Mathlib.Combinatorics.Additive.ApproximateSubgroup",
+   "line": 64,
+   "end": 67,
+   "start": 57,
+   "kind": "structure"
+  },
+  "IsApproximateSubgroup.card_pow_le": {
+   "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+   "module": "Mathlib.Combinatorics.Additive.ApproximateSubgroup",
+   "line": 87,
+   "end": 98,
+   "start": 86,
+   "kind": "lemma"
+  },
+  "IsApproximateSubgroup.image": {
+   "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+   "module": "Mathlib.Combinatorics.Additive.ApproximateSubgroup",
+   "line": 105,
+   "end": 117,
+   "start": 104,
+   "kind": "lemma"
+  },
+  "IsApproximateSubgroup.mono": {
+   "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+   "module": "Mathlib.Combinatorics.Additive.ApproximateSubgroup",
+   "line": 81,
+   "end": 84,
+   "start": 80,
+   "kind": "lemma"
+  },
+  "IsApproximateSubgroup.of_small_tripling": {
+   "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+   "module": "Mathlib.Combinatorics.Additive.ApproximateSubgroup",
+   "line": 128,
+   "end": 138,
+   "start": 127,
+   "kind": "lemma"
+  },
+  "IsApproximateSubgroup.one_le": {
+   "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+   "module": "Mathlib.Combinatorics.Additive.ApproximateSubgroup",
+   "line": 74,
+   "end": 78,
+   "start": 73,
+   "kind": "lemma"
+  },
+  "IsApproximateSubgroup.pow_inter_pow": {
+   "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+   "module": "Mathlib.Combinatorics.Additive.ApproximateSubgroup",
+   "line": 170,
+   "end": 180,
+   "start": 169,
+   "kind": "lemma"
+  },
+  "IsApproximateSubgroup.pow_inter_pow_covBySMul_sq_inter_sq": {
+   "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+   "module": "Mathlib.Combinatorics.Additive.ApproximateSubgroup",
+   "line": 142,
+   "end": 166,
+   "start": 141,
+   "kind": "lemma"
+  },
+  "IsApproximateSubgroup.subgroup": {
+   "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+   "module": "Mathlib.Combinatorics.Additive.ApproximateSubgroup",
+   "line": 120,
+   "end": 124,
+   "start": 119,
+   "kind": "lemma"
   },
   "IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap": {
    "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
@@ -28227,6 +28939,30 @@
    "end": 514,
    "start": 504,
    "kind": "theorem"
+  },
+  "MulDissociated": {
+   "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+   "module": "Mathlib.Combinatorics.Additive.Dissociation",
+   "line": 48,
+   "end": 48,
+   "start": 40,
+   "kind": "def"
+  },
+  "MulDissociated.subset": {
+   "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+   "module": "Mathlib.Combinatorics.Additive.Dissociation",
+   "line": 55,
+   "end": 56,
+   "start": 55,
+   "kind": "lemma"
+  },
+  "MulEquiv.mulDissociated_preimage": {
+   "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+   "module": "Mathlib.Combinatorics.Additive.Dissociation",
+   "line": 83,
+   "end": 86,
+   "start": 83,
+   "kind": "lemma"
   },
   "MulEquivClass.isMulFreimanIso": {
    "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
@@ -38886,6 +39622,14 @@
    "end": 305,
    "start": 299,
    "kind": "def"
+  },
+  "Set.ruzsa_covering_mul": {
+   "file": "Mathlib/Combinatorics/Additive/RuzsaCovering.lean",
+   "module": "Mathlib.Combinatorics.Additive.RuzsaCovering",
+   "line": 66,
+   "end": 73,
+   "start": 64,
+   "kind": "lemma"
   },
   "Set.separableSpace": {
    "file": "Mathlib/Topology/Order/Separable.lean",
@@ -52487,6 +53231,14 @@
    "start": 130,
    "kind": "instance"
   },
+  "covBySMul_zero": {
+   "file": "Mathlib/Combinatorics/Additive/CovBySMul.lean",
+   "module": "Mathlib.Combinatorics.Additive.CovBySMul",
+   "line": 50,
+   "end": 50,
+   "start": 49,
+   "kind": "lemma"
+  },
   "denseRange_pure": {
    "file": "Mathlib/Topology/Compactification/StoneCech.lean",
    "module": "Mathlib.Topology.Compactification.StoneCech",
@@ -54397,6 +55149,14 @@
    "end": 79,
    "start": 72,
    "kind": "theorem"
+  },
+  "isApproximateSubgroup_one": {
+   "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+   "module": "Mathlib.Combinatorics.Additive.ApproximateSubgroup",
+   "line": 188,
+   "end": 216,
+   "start": 185,
+   "kind": "lemma"
   },
   "isBounded_iff_of_bilipschitz": {
    "file": "Mathlib/Topology/MetricSpace/Bilipschitz.lean",
@@ -56771,6 +57531,30 @@
    "start": 186,
    "kind": "theorem"
   },
+  "mulDissociated_empty": {
+   "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+   "module": "Mathlib.Combinatorics.Additive.Dissociation",
+   "line": 58,
+   "end": 59,
+   "start": 58,
+   "kind": "lemma"
+  },
+  "mulDissociated_inv": {
+   "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+   "module": "Mathlib.Combinatorics.Additive.Dissociation",
+   "line": 89,
+   "end": 90,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "mulDissociated_singleton": {
+   "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+   "module": "Mathlib.Combinatorics.Additive.Dissociation",
+   "line": 62,
+   "end": 64,
+   "start": 61,
+   "kind": "lemma"
+  },
   "mulRothNumber": {
    "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
    "module": "Mathlib.Combinatorics.Additive.AP.Three.Defs",
@@ -57268,6 +58052,14 @@
    "end": 294,
    "start": 293,
    "kind": "theorem"
+  },
+  "not_mulDissociated_iff_exists_disjoint": {
+   "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+   "module": "Mathlib.Combinatorics.Additive.Dissociation",
+   "line": 73,
+   "end": 81,
+   "start": 72,
+   "kind": "lemma"
   },
   "not_nat_primrec_ack_self": {
    "file": "Mathlib/Computability/Ackermann.lean",

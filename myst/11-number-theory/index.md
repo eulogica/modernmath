@@ -1,5 +1,5 @@
 ---
-description: "Number theory, the area 11-XX of MSC2020 in ModernMath, with the Cauchy–Davenport theorem, the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density, Freiman homomorphisms, sets without arithmetic progressions, Roth's theorem, the corners theorem, and Behrend's construction."
+description: "Number theory, the area 11-XX of MSC2020 in ModernMath, with the Cauchy–Davenport theorem, the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density, Freiman homomorphisms, sets without arithmetic progressions, Roth's theorem, the corners theorem, Behrend's construction, the Plünnecke–Ruzsa inequality, approximate groups, additive energy, subset sums, and sets of very small doubling."
 ---
 
 (sec-about-number-theory)=
@@ -12,7 +12,10 @@ the [Cauchy–Davenport theorem](#sec-cauchy-davenport-theorem), sums that are e
 additive bases, [Freiman homomorphisms](#sec-freiman-homomorphisms), and
 [sets without arithmetic progressions](#sec-progression-free-sets) with three terms, with
 [Roth's theorem and the corners theorem](#sec-corners-and-roth-theorem) and with
-[Behrend's construction](#sec-behrend-construction). Permanent tags assigned in this area begin with M.
+[Behrend's construction](#sec-behrend-construction). They also treat sets with few sums or products: the
+[Plünnecke–Ruzsa inequality](#sec-plunnecke-ruzsa-inequality), [small tripling and approximate groups](#sec-approximate-groups),
+the [additive energy](#sec-additive-energy), [subset sums and dissociated sets](#sec-subset-sums), and
+[sets of very small doubling](#sec-very-small-doubling). Permanent tags assigned in this area begin with M.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
@@ -41,6 +44,10 @@ this kind, and Roth proved in 1953 that such a set has a small proportion of the
 the pages about [these sets](#sec-progression-free-sets), [Roth's theorem](#sec-corners-and-roth-theorem), and
 [Behrend's construction](#sec-behrend-construction). Erdős, Ginzburg, and Ziv proved their theorem in 1961
 {cite:p}`ErdosGinzburgZiv1961`.
+
+Plünnecke bounded the sizes of sums of several copies of a set in 1970, and Ruzsa extended the bounds to differences in 1989. Petridis found
+a short proof in 2012 (Remark 7.3.2 of {cite}`Zhao2023`). Tao carried many of these results over to groups that are not abelian and introduced approximate
+groups in 2008 {cite:p}`Tao2008`.
 
 % formalisation-note
 
