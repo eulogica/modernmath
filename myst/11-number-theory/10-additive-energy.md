@@ -168,7 +168,6 @@ arithmetic progressions (Section 7.13 of {cite}`Zhao2023`).
 
 % formalisation-note
 
-The results of this page are formalised in Mathlib by Yaël Dillies and Ella Yu, in the file
-`Mathlib/Combinatorics/Additive/Energy.lean`, and by Yaël Dillies, Strahinja Gvozdić, and Bhavik Mehta, in the file
-`Mathlib/Combinatorics/Additive/Convolution.lean`. {prf:ref}`prop-additive-energy-upper-bound` and
-{prf:ref}`ex-large-energy-large-doubling` are not in these files.
+The results of this page are formalised in Mathlib, in the folder `Mathlib/Combinatorics/Additive`: by Yaël Dillies and Ella Yu
+in the file `Energy.lean`, and by Yaël Dillies, Strahinja Gvozdić, and Bhavik Mehta in the file `Convolution.lean`.
+{prf:ref}`prop-additive-energy-upper-bound` and {prf:ref}`ex-large-energy-large-doubling` are not in these files.

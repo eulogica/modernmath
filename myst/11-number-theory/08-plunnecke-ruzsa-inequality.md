@@ -186,8 +186,8 @@ version of the proof in 1989 and extended the inequality from sums to difference
 breakthrough (Remark 7.3.2 of {cite}`Zhao2023`). Petridis writes that Ruzsa rediscovered the theorem of Plünnecke, and that he combined it with
 his triangle inequality. He also writes that Tao had found a purely combinatorial proof with slightly worse bounds before
 (Section 1 of {cite}`Petridis2012`). We have not seen the papers of Plünnecke and Ruzsa. {prf:ref}`lem-plunnecke-petridis`, which is due to
-Petridis, holds in all groups. He uses it also for results on product sets in groups that are not abelian (Theorems 1.6
-and 1.7 of {cite}`Petridis2012`). Tao
+Petridis, holds in all groups. He uses it also for results on product sets in groups that are not abelian
+(Theorems 1.6 and 1.7 of {cite}`Petridis2012`). Tao
 gives another proof of it, which rests on the inequality of {prf:ref}`lem-hamidoune-connectivity` (1) (Theorem 4.1 of {cite}`Tao2013`).
 
 Tao says that the triangle inequality was first established by Ruzsa in the commutative case, and that the argument extends easily to all
@@ -202,6 +202,6 @@ A subgroup $H$ satisfies $HH=H$. Tointon explains that a set of small doubling h
 
 % formalisation-note
 
-The results of this page are formalised in Mathlib by Yaël Dillies and George Shakan, in the file
-`Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, and by Yaël Dillies in the file
-`Mathlib/Combinatorics/Additive/DoublingConst.lean`. The proof of {prf:ref}`thm-plunnecke-ruzsa` in Mathlib also follows Petridis.
+The results of this page are formalised in Mathlib, in the folder `Mathlib/Combinatorics/Additive`: by Yaël Dillies and
+George Shakan in the file `PluenneckeRuzsa.lean`, and by Yaël Dillies in the file `DoublingConst.lean`. The proof of
+{prf:ref}`thm-plunnecke-ruzsa` in Mathlib also follows Petridis.

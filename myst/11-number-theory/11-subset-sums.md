@@ -227,6 +227,5 @@ in {prf:ref}`lem-dissociated-randomisation` is known to us only from Mathlib.
 
 % formalisation-note
 
-The results of this page are formalised in Mathlib by Yaël Dillies, in the files `Mathlib/Combinatorics/Additive/Dissociation.lean` and
-`Mathlib/Combinatorics/Additive/Randomisation.lean`, and by Aviv Bar Natan, in the file
-`Mathlib/Combinatorics/Additive/SubsetSum.lean`.
+The results of this page are formalised in Mathlib, in the folder `Mathlib/Combinatorics/Additive`: by Yaël Dillies in the files
+`Dissociation.lean` and `Randomisation.lean`, and by Aviv Bar Natan in the file `SubsetSum.lean`.

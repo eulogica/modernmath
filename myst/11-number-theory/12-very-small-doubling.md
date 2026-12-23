@@ -228,6 +228,6 @@ appear. A theorem of Breuillard, Green, and Tao describes them in terms of nilpo
 
 % formalisation-note
 
-The results of this page are formalised in Mathlib by Yaël Dillies, Patrick Luo, and Bhavik Mehta, in the file
-`Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`. {prf:ref}`lem-hamidoune-connectivity` and the first part of
+The results of this page are formalised in Mathlib by Yaël Dillies, Patrick Luo, and Bhavik Mehta, in the file `VerySmallDoubling.lean`
+of the folder `Mathlib/Combinatorics/Additive`. {prf:ref}`lem-hamidoune-connectivity` and the first part of
 {prf:ref}`lem-very-small-doubling` are auxiliary statements in this file.

@@ -237,6 +237,6 @@ Mathlib states in the documentation that the intersection of two approximate sub
 
 % formalisation-note
 
-The results of this page are formalised in Mathlib by Yaël Dillies and Bhavik Mehta, in the files
-`Mathlib/Combinatorics/Additive/SmallTripling.lean`, `Mathlib/Combinatorics/Additive/RuzsaCovering.lean`,
-`Mathlib/Combinatorics/Additive/CovBySMul.lean`, and `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`.
+The results of this page are formalised in Mathlib by Yaël Dillies and Bhavik Mehta, in the folder
+`Mathlib/Combinatorics/Additive`, in the files `SmallTripling.lean`, `RuzsaCovering.lean`, `CovBySMul.lean`, and
+`ApproximateSubgroup.lean`.
