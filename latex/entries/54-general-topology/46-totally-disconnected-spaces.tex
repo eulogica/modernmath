@@ -20,7 +20,7 @@ $x$ is $\{x\}$. A subset of a topological space is \emph{totally disconnected} i
 
 \begin{definition}[Totally separated space]\label{def:totally-separated}
 \uses{def:topological-space, def:quasi-component}
-\source{\cite[Section~6.2, p.~369]{Engelking1989}}
+\source{\cite[Section~6.2, p.~369]{Engelking1989}; \cite[p.~81]{Sierpinski1921}}
 A topological space $X$ is \emph{totally separated} if for all distinct $x,y\in X$ there is a clopen set $D$ with $x\in D$ and $y\notin D$, that is, if
 the quasi-component of every point $x$ is $\{x\}$.
 \end{definition}
@@ -161,7 +161,7 @@ $S\cap(c,d)=S\cap[c,d]$ is clopen in $S$, and it contains $x$ and is contained i
 \begin{example}[Spaces that separate the three notions]\label{ex:erdos-space}
 \uses{def:zero-dimensional-space, def:totally-separated, def:totally-disconnected}
 \source{\cite[Example~6.2.19]{Engelking1989}; \cite[Theorem, p.~734]{Erdos1940};
-  \cite[Problem~6.3.23]{Engelking1989}}
+  \cite[Problem~6.3.23]{Engelking1989}; see also \cite[\S5, pp.~241--244]{KnasterKuratowski1921}}
 Let $E$ be the set of the sequences $x=(x_n)_{n\in\mathbb{N}}$ of rational numbers with $\|x\|^2=\sum_nx_n^2<\infty$, a subspace of the Hilbert space $\ell^2$. The
 space $E$, called \emph{Erdős space}, is totally separated but not zero-dimensional; its dimension is $1$. If $x\neq y$, say
 $x_n<y_n$, there is an irrational number $t$ with $x_n<t<y_n$, and the set of the $z\in E$ with $z_n<t$ is clopen, contains $x$, and does not contain $y$. Suppose that
@@ -179,11 +179,14 @@ The Knaster--Kuratowski fan without its vertex is a subspace of the plane that i
 
 Hausdorff's book of 1914 \cite[Chapter~VIII, \S9]{Hausdorff1914} contains the first of the two notions: a set is called \emph{punkthaft} there
 if all its components are points. Hausdorff also observed that the components of a compact set in a metric space form a set of this kind, a case of
-Theorem~\ref{thm:space-of-components}. The second notion is due to Sierpi\'nski, who asked in 1921 whether any two points of a set without connected
-subsets of more than one point can be separated by a decomposition of the set into two disjoint sets closed in it, and answered in the negative with a
-subset of the plane \cite{Sierpinski1921}. The same paper contains the first totally separated space that is not zero-dimensional. In the same volume
+Theorem~\ref{thm:space-of-components}. The second notion is due to Sierpi\'nski, who considered in 1921, without giving them a name, the subsets of
+Euclidean spaces any two points of which can be separated by a decomposition of the set into two disjoint sets closed in it, and asked whether every
+set without connected subsets of more than one point is of this kind \cite[p.~81]{Sierpinski1921}. The answer is negative, by the example of a subset of
+the plane \cite[p.~88]{Sierpinski1921}. The same paper contains the first totally separated space that is not zero-dimensional
+\cite[pp.~84 and~88]{Sierpinski1921}, \cite[p.~370]{Engelking1989}. In the same volume
 Knaster and Kuratowski constructed a connected subset of the plane that contains no connected subset with more than one point once a certain point is
-removed \cite{KnasterKuratowski1921}; this is the fan of Example~\ref{ex:erdos-space}. The space of the
+removed \cite[\S5, pp.~241--244]{KnasterKuratowski1921}; this is the fan of Example~\ref{ex:erdos-space}. They do not discuss whether the points that
+remain can be separated; that this is not always possible is part of a problem in Engelking's book \cite[Problem~6.3.23]{Engelking1989}. The space of the
 rational points of Hilbert space is studied in a paper of 1940 in which Erd\H{o}s showed that it has dimension $1$ \cite[Theorem, p.~734]{Erdos1940}.
 
 That all these notions agree in compact metric spaces was proved by Menger \cite{Menger1923} and Urysohn \cite{Urysohn1925Cantoriennes}, in papers on the
