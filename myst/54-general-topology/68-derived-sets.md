@@ -9,7 +9,7 @@ No separation axiom is assumed unless it is stated. The iteration of the derived
 :::{prf:definition} Derived set
 :label: def-derived-set
 
-Let $X$ be a topological space and $A\subseteq X$. The *derived set* $A'$ of $A$ is the set of all accumulation points of $A$ in $X$ ({prf:ref}`def-accumulation-point`) (Section 1.3, p. 24 of {cite}`Engelking1989`). The set $A\cap A'$ is the *relative derived set* of $A$.
+Let $X$ be a topological space and $A\subseteq X$. The *derived set* $A'$ of $A$ is the set of all accumulation points of $A$ in $X$ ({prf:ref}`def-accumulation-point`). The set $A\cap A'$ is the *relative derived set* of $A$.
 :::
 
 The points of $A\cap A'$ are the limit points of the subspace $A$, and the points of $A\setminus A'$ are its isolated points.
@@ -19,8 +19,9 @@ The points of $A\cap A'$ are the limit points of the subspace $A$, and the point
 
 Let $X$ be a topological space and $A,B\subseteq X$.
 
-1. A point $x\in X$ belongs to $A'$ if and only if $x\in\overline{A\setminus\{x\}}$. Moreover $\overline{A}=A\cup A'$. So $A$ is closed if and only if $A'\subseteq A$.
-1. If $A\subseteq B$, then $A'\subseteq B'$. Moreover $(A\cup B)'=A'\cup B'$ (Theorem 1.3.4 of {cite}`Engelking1989`).
+1. A point $x\in X$ belongs to $A'$ if and only if $x\in\overline{A\setminus\{x\}}$. Moreover
+   $\overline{A}=A\cup A'$. So $A$ is closed if and only if $A'\subseteq A$.
+1. If $A\subseteq B$, then $A'\subseteq B'$. Moreover $(A\cup B)'=A'\cup B'$.
 1. $A$ is preperfect if and only if $A\subseteq A'$, and perfect if and only if $A=A'$.
 1. If $f\colon X\to Y$ is an injective continuous map, then $f(A')\subseteq f(A)'$.
 
@@ -42,8 +43,9 @@ Let $X$ be a topological space and $A,B\subseteq X$.
 
 Let $X$ be a $T_1$ space and $A,B\subseteq X$.
 
-1. A point $x\in X$ belongs to $A'$ if and only if every neighbourhood of $x$ contains infinitely many points of $A$. In particular the derived set of a finite set is empty.
-1. The set $A'$ is closed. So $(A')'\subseteq A'$, and $(\overline{A})'=A'$ (Exercise 1.5.B of {cite}`Engelking1989`).
+1. A point $x\in X$ belongs to $A'$ if and only if every neighbourhood of $x$ contains infinitely
+   many points of $A$. In particular the derived set of a finite set is empty.
+1. The set $A'$ is closed. So $(A')'\subseteq A'$, and $(\overline{A})'=A'$.
 1. Let $S\subseteq A\cup B$ be a preconnected set that meets $A'$ and $B'$. Then $S$ meets $A'\cap B'$.
 
 :::
@@ -173,6 +175,27 @@ the criterion of {prf:ref}`prop-closed-discrete-subsets`(1).
 1. Let $X=\{a,b\}$ be an indiscrete space with two points and $A=\{a\}$. Then $A'=\{b\}$ and $(A')'=\{a\}$. So in {prf:ref}`prop-derived-sets-t1`(2) the $T_1$ axiom cannot be omitted.
 
 :::
+
+% history
+
+Cantor introduced the derived set of a set of real numbers in 1872, in a paper on the uniqueness
+of the representation of a function by a trigonometric series {cite:p}`Cantor1872`, and found
+its basic properties (notes to Section 1.3 of {cite}`Engelking1989`). The sets that are equal to
+their derived set were called perfect in 1883 {cite:p}`Cantor1883`. How the study of derived
+sets led to the Cantor–Bendixson theorem is told in [](#sec-perfect-sets).
+
+Riesz took the limit points of sets as the basic notion of a theory of abstract spaces, in 1907
+{cite:p}`Riesz1907` and in an address of 1908 {cite:p}`Riesz1909`. Hausdorff carried the notions
+over to topological spaces in the book of 1914. A set is called closed there if it contains its
+limit points, dense in itself if it consists of limit points of itself, and perfect if both
+hold, as in {prf:ref}`prop-derived-sets`. The opposite of a set dense in itself is an isolated
+set, which contains none of its limit points; these are the discrete subsets of
+{prf:ref}`def-discrete-subset` (Chapter VII, §3 of {cite}`Hausdorff1914`). The spaces of
+Hausdorff satisfy the Hausdorff axiom, and so derived sets are closed there. The last example of
+{prf:ref}`ex-discrete-subsets` shows that this may fail without a separation axiom.
+
+The statements on derived sets are in Engelking's book (Section 1.3 of {cite}`Engelking1989`),
+where they are partly exercises.
 
 % formalisation-note
 

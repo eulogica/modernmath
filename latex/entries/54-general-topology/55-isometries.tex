@@ -8,10 +8,12 @@ The topology of the group of isometries of a Polish metric space is treated in t
 
 \begin{definition}[Isometry, dilation, similarity]\label{def:isometric-map}
 \uses{def:metric-space}
+\source{\cite[Chapter~I.1, Definitions~1.1]{BridsonHaefliger1999};
+  \cite[Section~4.1, p.~253]{Engelking1989}}
 Let $X$ and $Y$ be pseudometric spaces and $f\colon X\to Y$ a map.
 \begin{enumerate}
-\item The map $f$ is \emph{isometric} if $d(f(x),f(x'))=d(x,x')$ for all $x,x'\in X$. It is an \emph{isometry} if it is isometric and bijective \cite[Chapter~I.1, Definitions~1.1]{BridsonHaefliger1999}, and $X$ and $Y$ are \emph{isometric} if there is an isometry
-$X\to Y$. In \cite[Section~4.1, p.~253]{Engelking1989} the isometric maps of metric spaces are called isometries, and the isometries are called isometries onto.
+\item The map $f$ is \emph{isometric} if $d(f(x),f(x'))=d(x,x')$ for all $x,x'\in X$. It is an \emph{isometry} if it is isometric and bijective, and $X$ and $Y$ are \emph{isometric} if there is an isometry
+$X\to Y$. Elsewhere the isometric maps are called isometries, and the isometries are called isometries onto.
 \item The map $f$ is a \emph{dilation} of \emph{ratio} $r$, for a real number $r>0$, if $d(f(x),f(x'))=r\,d(x,x')$ for all $x,x'\in X$. A \emph{similarity} is a bijective dilation.
 \end{enumerate}
 \end{definition}
@@ -41,8 +43,8 @@ Let $X$, $Y$ and $Z$ be pseudometric spaces and $f\colon X\to Y$ an isometric ma
 
 \begin{proposition}[Isometry groups]\label{prop:isometry-group}
 \uses{def:isometric-map, def:homeomorphism}
-Every isometry $X\to Y$ of pseudometric spaces is a homeomorphism, and its inverse is an isometry. The isometries of a pseudometric space $X$ onto itself form a group under composition, which is denoted by $\operatorname{Isom}(X)$
-\cite[Chapter~I.1, Definitions~1.1]{BridsonHaefliger1999}.
+\source{\cite[Chapter~I.1, Definitions~1.1]{BridsonHaefliger1999}}
+Every isometry $X\to Y$ of pseudometric spaces is a homeomorphism, and its inverse is an isometry. The isometries of a pseudometric space $X$ onto itself form a group under composition, which is denoted by $\operatorname{Isom}(X)$.
 \end{proposition}
 
 \begin{proof}
@@ -52,10 +54,11 @@ By Proposition~\ref{prop:isometric-maps}(2) the inverse of an isometry and the c
 
 \begin{theorem}[Kuratowski embedding]\label{thm:kuratowski-embedding}
 \uses{def:isometric-map, def:dense, def:separable}
+\source{\cite[Lemma~1.1(i)]{BenyaminiLindenstrauss2000}}
 Let $X$ be a pseudometric space, $x_0\in X$ and $(a_i)_{i\in I}$ a family of points whose set is dense in $X$. For $x\in X$ let $\Phi(x)$ be the function $i\mapsto d(x,a_i)-d(x_0,a_i)$ on $I$. Then $\Phi$ is an isometric map from $X$ to the metric
 space $\ell^\infty(I)$ of bounded functions $u\colon I\to\mathbb{R}$, with $d(u,v)=\sup_{i\in I}|u(i)-v(i)|$.
 
-So every metric space $X$ is isometric to a subset of $\ell^\infty(X)$, which is contained in \cite[Lemma~1.1(i)]{BenyaminiLindenstrauss2000}, and every separable metric space is isometric to a subset of $\ell^\infty(\mathbb{N})$.
+So every metric space $X$ is isometric to a subset of $\ell^\infty(X)$, and every separable metric space is isometric to a subset of $\ell^\infty(\mathbb{N})$.
 \end{theorem}
 
 \begin{proof}
@@ -128,6 +131,22 @@ that every dilation $\mathbb{R}\to\mathbb{R}$ is a similarity.
 $i\in I$. For if the families are congruent, then $v_i=v_j$ holds if and only if $w_i=w_j$, so the map $\varphi$ is well defined.
 \end{enumerate}
 \end{example}
+
+\history
+
+Fréchet showed in 1910 that every
+separable metric space is isometric to a subset of the space of bounded sequences
+\cite[pp.~161--162]{Frechet1910}. In 1935 Kuratowski used the distances to all points of the space, and proved that every
+bounded metric space is isometric to a subset of the normed space of real functions on it
+\cite{Kuratowski1935}. In Theorem~\ref{thm:kuratowski-embedding} the distances to a fixed point are subtracted, so that the
+functions are bounded also when the space is not. The corresponding result for separable Banach spaces and linear maps
+is Theorem~\ref{thm:banach-mazur-universal}.
+
+The definitions follow Bridson and Haefliger \cite[Chapter~I.1]{BridsonHaefliger1999}. Engelking calls the isometric
+maps of metric spaces isometries, and the isometries of this section isometries onto
+\cite[Section~4.1, p.~253]{Engelking1989}. For metric spaces the embedding is in the book of Benyamini and
+Lindenstrauss \cite[Lemma~1.1(i)]{BenyaminiLindenstrauss2000}. Congruent and similar families are treated as in
+Mathlib.
 
 % formalisation-note
 

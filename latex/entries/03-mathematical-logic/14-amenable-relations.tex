@@ -10,44 +10,45 @@ hyperfinite (Theorem~\ref{thm:e-infinity-not-hyperfinite}).
 
 \begin{definition}[Amenable groups]\label{def:amenable-group}
 \uses{def:countable-er}
+\source{\cite[Definition~7.4.1]{Gao2009}}
 A \emph{finitely additive probability measure} on a set $X$ is a map
 $\mu$ from the subsets of $X$ to $[0,1]$ with $\mu(\emptyset)=0$, $\mu(X)=1$ and
 $\mu(A\cup B)=\mu(A)+\mu(B)$ for disjoint $A,B$. A countable group $G$ is
 \emph{amenable} if there is such a measure on $G$ that is left invariant:
-$\mu(gA)=\mu(A)$ for all $g\in G$ and $A\subseteq G$
-\cite[Definition~7.4.1]{Gao2009}.
+$\mu(gA)=\mu(A)$ for all $g\in G$ and $A\subseteq G$.
 \end{definition}
 
-\begin{definition}[Reiter and Følner conditions]\label{def:folner}
+\begin{definition}[The Reiter condition and the Følner condition]\label{def:folner}
 \uses{def:amenable-group}
+\source{\cite[Definition~7.4.2]{Gao2009}}
 A countable group $G$ satisfies the \emph{Reiter condition} if for all
 $\varepsilon>0$ and $g_1,\dots,g_n\in G$ there is $f\colon G\to\mathbb{R}_{\geq0}$
 with $\sum_{g\in G}f(g)=1$ and $\sum_{g\in G}|f(g)-f(g_i^{-1}g)|<\varepsilon$ for
 $1\leq i\leq n$. It satisfies the \emph{Følner condition} if for all
 $\varepsilon>0$ and $g_1,\dots,g_n\in G$ there is a finite set $F\subseteq G$ with
-$|g_iF\mathbin{\triangle}F|<\varepsilon|F|$ for $1\leq i\leq n$
-\cite[Definition~7.4.2]{Gao2009}.
+$|g_iF\mathbin{\triangle}F|<\varepsilon|F|$ for $1\leq i\leq n$.
 \end{definition}
 
 \begin{theorem}\label{thm:reiter-folner-amenable}
 \uses{def:folner}
+\source{\cite[Theorem~7.4.3]{Gao2009}; \cite[Section~7.4]{Gao2009}}
 A countable group that satisfies the Reiter condition satisfies the Følner
 condition, and a countable group that satisfies the Følner condition is
-amenable \cite[Theorem~7.4.3]{Gao2009}. Gao notes that, for countable groups,
-both conditions are in fact equivalent to amenability
-\cite[Section~7.4]{Gao2009}.
+amenable. For countable groups,
+both conditions are in fact equivalent to amenability.
 \end{theorem}
 
 \begin{example}\label{ex:amenable-groups}
 \uses{def:amenable-group, def:folner}
+\source{\cite[Exercises~7.4.1, 7.4.3 and~7.4.4]{Gao2009}}
 Finite groups are amenable, the groups $\mathbb{Z}^n$ satisfy the Reiter
-condition, and the Reiter condition passes to products of two groups
-\cite[Exercises~7.4.1, 7.4.3 and~7.4.4]{Gao2009}.
+condition, and the Reiter condition passes to products of two groups.
 \end{example}
 
 \begin{proposition}\label{prop:f2-not-amenable}
 \uses{def:amenable-group}
-The free group $F_2$ is not amenable \cite[Proposition~7.4.4]{Gao2009}.
+\source{\cite[Proposition~7.4.4]{Gao2009}}
+The free group $F_2$ is not amenable.
 \end{proposition}
 
 \begin{proof}
@@ -62,42 +63,46 @@ them sum to at most $1$, a contradiction.
 
 \begin{definition}[Amenable equivalence relations]\label{def:amenable-er}
 \uses{def:countable-er}
+\source{\cite[Definition~7.4.5]{Gao2009}}
 Let $X$ be a standard Borel space, $\mu$ a Borel probability measure on $X$ and
 $E$ a countable Borel equivalence relation on $X$. Then $E$ is
 \emph{$\mu$-amenable} if there are Borel functions $\varphi_n\colon E\to\mathbb{R}_{\geq0}$
 such that $\sum_{y\mathrel{E}x}\varphi_n(x,y)=1$ for all $x\in X$ and $n$, and
 there is an $E$-invariant Borel set $A$ with $\mu(A)=1$ such that
 $\sum_{y\mathrel{E}x}|\varphi_n(x,y)-\varphi_n(x',y)|\to0$ as $n\to\infty$ for all
-$(x,x')\in E\cap(A\times A)$ \cite[Definition~7.4.5]{Gao2009}.
+$(x,x')\in E\cap(A\times A)$.
 \end{definition}
 
 \begin{proposition}\label{prop:reiter-amenable-er}
 \uses{def:amenable-er, def:folner}
+\source{\cite[Proposition~7.4.6]{Gao2009}}
 Let $G$ be a countable group that satisfies the Reiter condition, $X$ a Borel
 $G$-space and $\mu$ a Borel probability measure on $X$. Then $E^X_G$ is
-$\mu$-amenable \cite[Proposition~7.4.6]{Gao2009}.
+$\mu$-amenable.
 \end{proposition}
 
 \begin{theorem}\label{thm:amenable-er-group}
 \uses{def:amenable-er, def:amenable-group}
+\source{\cite[Definition~7.4.7 and Theorem~7.4.8]{Gao2009}}
 Let $G$ be a countable group acting freely on a standard Borel space $X$ by a
 Borel action, and let $\mu$ be a $G$-invariant Borel probability measure on $X$,
 that is, $\mu(g\cdot S)=\mu(S)$ for all $g\in G$ and Borel $S\subseteq X$. If
-$E^X_G$ is $\mu$-amenable, then $G$ is amenable
-\cite[Definition~7.4.7 and Theorem~7.4.8]{Gao2009}.
+$E^X_G$ is $\mu$-amenable, then $G$ is amenable.
 \end{theorem}
 
 \begin{lemma}\label{lem:free-part-full}
 \uses{def:e-infinity}
+\source{\cite[Lemma~7.4.9]{Gao2009}; \cite[Exercise~7.4.5]{Gao2009}}
 Let $G$ be a countably infinite group acting by shift on $2^G$, and $\mu$ the
 product measure on $2^G$ that gives each coordinate the values $0$ and $1$ with
 probability $1/2$. The free part of the action, the set of points with trivial
-stabiliser, has $\mu$-measure $1$ \cite[Lemma~7.4.9]{Gao2009}, and $\mu$ is
-$G$-invariant \cite[Exercise~7.4.5]{Gao2009}.
+stabiliser, has $\mu$-measure $1$, and $\mu$ is
+$G$-invariant.
 \end{lemma}
 
 \begin{remark}\label{rem:e-infinity-proof}
 \uses{thm:amenable-er-group, lem:free-part-full, prop:f2-not-amenable, prop:reiter-amenable-er, thm:djk, thm:e-infinity-not-hyperfinite}
+\source{\cite[proof of Theorem~7.4.10]{Gao2009}}
 These results prove Theorem~\ref{thm:e-infinity-not-hyperfinite}. If $E_\infty$
 were hyperfinite, so would be its restriction $E$ to the free part $F$ of
 $2^{F_2}$. By Theorem~\ref{thm:djk}, $E$ would be the orbit equivalence
@@ -106,5 +111,32 @@ condition, so $E$ would be $\mu$-amenable for the product measure $\mu$ of
 Lemma~\ref{lem:free-part-full} (Proposition~\ref{prop:reiter-amenable-er}).
 Since $F_2$ acts freely on $F$ and $\mu$ is invariant with $\mu(F)=1$,
 Theorem~\ref{thm:amenable-er-group} would make $F_2$ amenable, contradicting
-Proposition~\ref{prop:f2-not-amenable} \cite[proof of Theorem~7.4.10]{Gao2009}.
+Proposition~\ref{prop:f2-not-amenable}.
 \end{remark}
+
+\history
+
+Von Neumann defined amenable groups in 1929, under the name measurable groups, in order to explain why a
+finitely additive measure on all subsets, invariant under motions, exists on the line and in the plane but not
+in space. The paper traces the paradoxical decomposition of the sphere found by Hausdorff to a free group of
+two generators inside the group of rotations \cite{vonNeumann1929}. This is the origin of
+Proposition~\ref{prop:f2-not-amenable}. The word amenable was coined by Day in 1949, and the theory was worked
+out in a paper of 1950 \cite{Day1950}. Følner gave the condition with finite sets in 1955 \cite{Folner1955}.
+Reiter had used the condition with functions for abelian groups since 1952, and proved in 1965 that it is
+equivalent to amenability \cite{Reiter1965}. These dates are taken from the historical survey in a paper by
+Bühler and Kaimanovich \cite[Section~1]{BuhlerKaimanovich2021}.
+
+Zimmer extended amenability to ergodic actions and to equivalence relations with a measure
+\cite{Zimmer1977}, by a fixed point property for cocycles. Connes, Feldman and Weiss proved in 1981 that a
+countable Borel equivalence relation that is $\mu$-amenable is hyperfinite after removal of a set of measure
+zero \cite{ConnesFeldmanWeiss1981}. A definition by families of probability measures on the classes that are
+asymptotically invariant, as in Definition~\ref{def:amenable-er}, was studied by Kaimanovich in 1997
+\cite{Kaimanovich1997}.
+
+Kechris brought amenability into the descriptive theory of equivalence relations in 1991, in order to answer
+a question of Slaman and Steel on Turing degrees \cite{Kechris1991}. Jackson, Kechris and Louveau replaced the
+notion in 2002 by one that involves only Borel functions \cite[Section~2.4]{JacksonKechrisLouveau2002}. Whether
+every amenable relation in this sense is hyperfinite was left open there. Their paper also contains
+Theorem~\ref{thm:amenable-er-group} \cite[Proposition~2.5]{JacksonKechrisLouveau2002}. The text follows
+Section~7.4 of Gao's book \cite{Gao2009}, which chooses the definitions so that the proof that $E_\infty$ is
+not hyperfinite is complete.

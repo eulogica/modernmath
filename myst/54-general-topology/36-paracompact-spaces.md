@@ -11,18 +11,15 @@ paracompact if every open cover has a locally finite open refinement
 spaces ({prf:ref}`thm-locally-compact-paracompact`); paracompact Hausdorff spaces are normal
 ({prf:ref}`thm-paracompact-normal`).
 
-Paracompact spaces were introduced by Dieudonné ({cite}`Dieudonne1944`). No separation axiom is part of the
-definition here. The spaces of {cite}`Dieudonne1944`, Chapter I, §9, no. 10 of {cite}`Bourbaki1989` and
-Section 5.1 of {cite}`Engelking1989` are moreover Hausdorff spaces, and those of Chapter 5 of {cite}`Kelley1975` are
-regular. Compact spaces are those of [](#sec-compact-spaces). Partitions of unity are in
-[](#sec-partitions-of-unity).
+No separation axiom is part of the definition of a paracompact space here. Elsewhere paracompact
+spaces are often required to be Hausdorff spaces, or regular spaces. Compact spaces are those of
+[](#sec-compact-spaces). Partitions of unity are in [](#sec-partitions-of-unity).
 
 :::{prf:definition} Locally finite family
 :label: def-locally-finite-family
 
 Let $X$ be a topological space. A family $(A_i)_{i\in I}$ of subsets of $X$ is *locally finite* if every
-$x\in X$ has a neighbourhood $V$ such that $V\cap A_i\neq\emptyset$ for only finitely many $i\in I$
-(Chapter I, §1, no. 5, Definition 8 of {cite}`Bourbaki1989`).
+$x\in X$ has a neighbourhood $V$ such that $V\cap A_i\neq\emptyset$ for only finitely many $i\in I$.
 :::
 
 :::{prf:proposition} Locally finite families
@@ -34,10 +31,9 @@ Let $X$ and $Y$ be topological spaces and $(A_i)_{i\in I}$ a locally finite fami
    locally finite.
 1. If $B_i\subseteq A_i$ for every $i\in I$, the family $(B_i)_{i\in I}$ is locally finite. If
    $g\colon J\to I$ is an injective map, the family $(A_{g(j)})_{j\in J}$ is locally finite.
-1. The family $(\overline{A_i})_{i\in I}$ is locally finite (Theorem 1.1.13 of {cite}`Engelking1989`), and
-   $\overline{\bigcup_{i\in I}A_i}=\bigcup_{i\in I}\overline{A_i}$ (Theorem 1.1.11 of {cite}`Engelking1989`). In
-   particular, if every $A_i$ is closed, then $\bigcup_{i\in I}A_i$ is closed
-   (Chapter I, §1, no. 5, Proposition 4 of {cite}`Bourbaki1989`).
+1. The family $(\overline{A_i})_{i\in I}$ is locally finite, and
+   $\overline{\bigcup_{i\in I}A_i}=\bigcup_{i\in I}\overline{A_i}$. In
+   particular, if every $A_i$ is closed, then $\bigcup_{i\in I}A_i$ is closed.
 1. If $f\colon Y\to X$ is continuous, the family $(f^{-1}(A_i))_{i\in I}$ is locally finite. For every family
    $(C_i)_{i\in I}$ of subsets of $Y$, the family $(A_i\times C_i)_{i\in I}$ of subsets of $X\times Y$ is locally
    finite.
@@ -65,8 +61,7 @@ inverse images of the $A_i$ under the projection of $X\times Y$ to $X$, which is
 
 Let $X$ and $Y$ be topological spaces, $(A_i)_{i\in I}$ a locally finite family of closed subsets of $X$ and
 $f\colon X\to Y$ a map that is continuous on $A_i$ for every $i\in I$. Then $f$ is continuous on
-$\bigcup_{i\in I}A_i$. In particular $f$ is continuous if $\bigcup_{i\in I}A_i=X$
-(Chapter I, §3, no. 2, Proposition 4 of {cite}`Bourbaki1989`; Proposition 2.1.13 of {cite}`Engelking1989`).
+$\bigcup_{i\in I}A_i$. In particular $f$ is continuous if $\bigcup_{i\in I}A_i=X$.
 :::
 
 :::{prf:proof}
@@ -85,7 +80,7 @@ Let $X$ be a topological space and $(A_i)_{i\in I}$ a locally finite family of s
 1. If $K\subseteq X$ is compact, then $A_i\cap K\neq\emptyset$ for only finitely many $i\in I$. In particular, if
    $X$ is a compact space, only finitely many of the sets $A_i$ are nonempty.
 1. If $X$ is a Lindelöf space, for example a $\sigma$-compact space, only countably many of the sets $A_i$ are
-   nonempty (Lemma 5.1.24 of {cite}`Engelking1989`).
+   nonempty.
 
 :::
 
@@ -101,8 +96,7 @@ space by {prf:ref}`prop-sigma-compact-sets`.
 A topological space $X$ is *paracompact* if for every family $(U_i)_{i\in I}$ of open sets with
 $\bigcup_{i\in I}U_i=X$ there is a locally finite family $(V_j)_{j\in J}$ of open sets with
 $\bigcup_{j\in J}V_j=X$ such that every $V_j$ is contained in some $U_i$. The family $(V_j)$ is a *locally finite
-open refinement* of $(U_i)$. For Hausdorff spaces this is the definition of no. 1 of {cite}`Dieudonne1944` and
-Chapter I, §9, no. 10, Definition 6 of {cite}`Bourbaki1989`.
+open refinement* of $(U_i)$.
 :::
 
 :::{prf:proposition} Precise refinements
@@ -110,8 +104,7 @@ Chapter I, §9, no. 10, Definition 6 of {cite}`Bourbaki1989`.
 
 Let $X$ be a paracompact space, $F\subseteq X$ a closed set and $(U_i)_{i\in I}$ a family of open sets with
 $F\subseteq\bigcup_{i\in I}U_i$. Then there is a locally finite family $(V_i)_{i\in I}$ of open sets, with the same
-index set, such that $V_i\subseteq U_i$ for every $i\in I$ and $F\subseteq\bigcup_{i\in I}V_i$. For Hausdorff spaces and
-$F=X$ this is contained in Remark 5.1.7 of {cite}`Engelking1989`.
+index set, such that $V_i\subseteq U_i$ for every $i\in I$ and $F\subseteq\bigcup_{i\in I}V_i$.
 :::
 
 :::{prf:proof}
@@ -126,11 +119,11 @@ family $(V_i)_{i\in I}$ is locally finite.
 :::{prf:proposition} Permanence of paracompactness
 :label: prop-paracompact-permanence
 
-1. Every compact space is paracompact (no. 4 of {cite}`Dieudonne1944`; Theorem 5.1.1 of {cite}`Engelking1989`).
+1. Every compact space is paracompact.
 1. If $Y$ is a paracompact space and $e\colon X\to Y$ is a closed embedding, then $X$ is paracompact. In particular
-   every closed subspace of a paracompact space is paracompact (Théorème 2 of {cite}`Dieudonne1944`; Chapter I, §9, no. 10, Proposition 16 of {cite}`Bourbaki1989`), and every space homeomorphic to a paracompact space is
+   every closed subspace of a paracompact space is paracompact, and every space homeomorphic to a paracompact space is
    paracompact.
-1. The product of a compact space and a paracompact space is paracompact (Théorème 5 of {cite}`Dieudonne1944`; Chapter I, §9, no. 10, Proposition 17 of {cite}`Bourbaki1989`).
+1. The product of a compact space and a paracompact space is paracompact.
 
 :::
 
@@ -159,7 +152,7 @@ sets is a locally finite open refinement of $\mathcal{U}$.
 :::{prf:theorem} Paracompact Hausdorff spaces are normal
 :label: thm-paracompact-normal
 
-Every paracompact Hausdorff space is normal (Théorème 1 of {cite}`Dieudonne1944`; Theorem 5.1.5 of {cite}`Engelking1989`), and
+Every paracompact Hausdorff space is normal, and
 therefore a $T_4$ space. More generally, every paracompact $R_1$ space is normal.
 :::
 
@@ -192,8 +185,8 @@ Let $X$ be a weakly locally compact $\sigma$-compact Hausdorff space.
 1. Let $F\subseteq X$ be a closed set, and for every $x\in F$ let $\mathcal{B}_x$ be a fundamental system of
    neighbourhoods of $x$. Then there are a family $(x_j)_{j\in J}$ of points of $F$ and sets $B_j\in\mathcal{B}_{x_j}$ such
    that the family $(B_j)_{j\in J}$ is locally finite and $F\subseteq\bigcup_{j\in J}B_j$.
-1. The space $X$ is paracompact (Théorème 3 of {cite}`Dieudonne1944`). In particular every locally compact Hausdorff space
-   that is second countable is paracompact (Théorème 3, Corollaire of {cite}`Dieudonne1944`).
+1. The space $X$ is paracompact. In particular every locally compact Hausdorff space
+   that is second countable is paracompact.
 
 :::
 
@@ -220,6 +213,34 @@ $x$ that are contained in some $U_i$. This is a fundamental system of neighbourh
 $F=X$ is a locally finite open refinement of $(U_i)$. The last assertion follows from
 {prf:ref}`thm-locally-compact-sigma-compact`.
 :::
+
+% history
+
+Dieudonné introduced paracompact spaces in 1944, as a generalisation of compact spaces that
+contains most spaces in use {cite:p}`Dieudonne1944`. A paracompact space was there a Hausdorff
+space in which every open cover has a locally finite open refinement. Locally finite covers had
+been used by Weil in 1937, for locally compact spaces and with a more restrictive definition (p.
+34 of {cite}`Weil1937`; no. 1 of {cite}`Dieudonne1944`). The paper contains the main results of
+this section: paracompact spaces are normal, closed subspaces of paracompact spaces are
+paracompact, and so are products of a compact and a paracompact space and locally compact spaces
+that are countable unions of compact sets. It also shows that metrisable spaces with a countable
+base are paracompact, and it ends with a list of questions.
+
+Two of these questions were answered soon. Sorgenfrey showed in 1947 that the product of two
+paracompact spaces need not be paracompact {cite:p}`Sorgenfrey1947`. A. H. Stone proved in 1948
+that every metrisable space is paracompact, and that for Hausdorff spaces paracompactness agrees
+with full normality, which Tukey had defined in 1940 by means of open covers and had proved for
+metrisable spaces ({cite}`StoneAH1948`; {cite}`Tukey1940`). In 1953 Michael characterised
+paracompact spaces among the regular spaces by conditions that look weaker, such as the
+existence of locally finite refinements by arbitrary sets {cite:p}`Michael1953Paracompact`. For
+these results see also p. 313 of {cite}`Engelking1989`.
+
+The text follows Dieudonné's paper, and Bourbaki (Chapter I, §9, no. 10 of {cite}`Bourbaki1989`)
+and Engelking (Section 5.1 of {cite}`Engelking1989`) for locally finite families and precise
+refinements. In these three works paracompact spaces are Hausdorff spaces, and in Kelley's book
+they are regular spaces (Chapter 5 of {cite}`Kelley1975`). {prf:ref}`thm-paracompact-normal` is
+proved here for all paracompact $R_1$ spaces; for Hausdorff spaces it is Dieudonné's first
+theorem.
 
 % formalisation-note
 

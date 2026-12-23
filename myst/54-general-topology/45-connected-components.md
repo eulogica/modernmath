@@ -16,9 +16,8 @@ Connected sets are not empty, as in {prf:ref}`def-connected-space`, so the empty
 :label: def-connected-component
 
 Let $X$ be a topological space and $x\in X$. The *connected component* $C(x)$ of $x$ is the union of the connected subsets of
-$X$ that contain $x$ (Chapter VII, §7 of {cite}`Hausdorff1914`). The *connected components* of $X$ are the sets $C(x)$ with $x\in X$.
-The connected components of a subset $S$ of $X$ are those of the subspace $S$. See also
-Chapter I, §11, no. 5, Definition 3 of {cite}`Bourbaki1989`.
+$X$ that contain $x$. The *connected components* of $X$ are the sets $C(x)$ with $x\in X$.
+The connected components of a subset $S$ of $X$ are those of the subspace $S$.
 :::
 
 :::{prf:proposition} Connected components
@@ -27,9 +26,8 @@ Chapter I, §11, no. 5, Definition 3 of {cite}`Bourbaki1989`.
 Let $X$ be a topological space.
 
 1. For $x\in X$ the set $C(x)$ is connected and contains every connected set that contains $x$. The connected components of $X$
-   form a partition of $X$ (Chapter VII, §7 of {cite}`Hausdorff1914`).
-1. The connected components of $X$ are closed (Chapter VII, §7, Theorem V of {cite}`Hausdorff1914`). See also
-   Chapter I, §11, no. 5, Proposition 9 of {cite}`Bourbaki1989`.
+   form a partition of $X$.
+1. The connected components of $X$ are closed.
 1. $X$ is connected if and only if $C(x)=X$ for some $x\in X$. It is preconnected if and only if $C(x)=X$ for every $x\in X$.
 1. If $f\colon X\to Y$ is a continuous map to a topological space $Y$, then $f(C(x))\subseteq C(f(x))$ for every $x\in X$.
 1. If $x\in S\subseteq T\subseteq X$, the component of $x$ in $S$ is contained in the component of $x$ in $T$.
@@ -61,8 +59,7 @@ So $D$ is the union of the sets $C(x)$ with $x\in D$, and $C(x)$ is contained in
 :label: prop-components-products
 
 Let $(X_i)_{i\in I}$ be a family of topological spaces. The connected component of a point $(x_i)_{i\in I}$ of $\prod_{i\in I}X_i$ is
-$\prod_{i\in I}C(x_i)$ (Theorem 6.1.21 of {cite}`Engelking1989`). See also
-Chapter I, §11, no. 5, Proposition 10 of {cite}`Bourbaki1989`.
+$\prod_{i\in I}C(x_i)$.
 :::
 
 :::{prf:proof}
@@ -75,7 +72,7 @@ component. The projection to $X_i$ is continuous ({prf:ref}`prop-product-continu
 :label: def-quasi-component
 
 Let $X$ be a topological space and $x\in X$. The *quasi-component* $Q(x)$ of $x$ is the intersection of the clopen subsets of $X$ that
-contain $x$ (Chapter VII, §7 of {cite}`Hausdorff1914`). The *quasi-components* of $X$ are the sets $Q(x)$ with $x\in X$.
+contain $x$. The *quasi-components* of $X$ are the sets $Q(x)$ with $x\in X$.
 :::
 
 :::{prf:proposition} Quasi-components
@@ -87,8 +84,6 @@ Let $X$ be a topological space.
 1. For every $x\in X$ we have $C(x)\subseteq Q(x)$.
 1. If $Q(x)$ is open, $C(x)=Q(x)$. If $X$ has only finitely many quasi-components, or only finitely many components, its components are
    its quasi-components, and they are clopen.
-
-See Chapter VII, §7 of {cite}`Hausdorff1914` and Theorem 6.1.22 of {cite}`Engelking1989`.
 :::
 
 :::{prf:proof}
@@ -107,8 +102,7 @@ is closed, so all of them are open. By (2) there are at most as many quasi-compo
 :::{prf:theorem} Components of compact Hausdorff spaces
 :label: thm-quasi-components-compact
 
-In a compact Hausdorff space the connected component of every point is its quasi-component (Theorem I of {cite}`ShuraBura1941`). See also
-Theorem 6.1.23 of {cite}`Engelking1989` and Chapter II, §4, no. 4, Proposition 6 of {cite}`Bourbaki1989`.
+In a compact Hausdorff space the connected component of every point is its quasi-component.
 :::
 
 :::{prf:proof}
@@ -127,8 +121,8 @@ is $D\setminus V$. It contains $x$, so $Q(x)\subseteq D\cap U$, and $B\subseteq 
 :label: cor-clopen-neighbourhoods-components
 
 Let $C$ be a connected component of a compact Hausdorff space $X$ and $U$ an open set that contains $C$. There is a clopen set $D$ with
-$C\subseteq D\subseteq U$. See Chapter II, §4, no. 4, Corollary to Proposition 6 of {cite}`Bourbaki1989`, for compact components of locally
-compact spaces.
+$C\subseteq D\subseteq U$. The same is true for every compact component of a locally
+compact Hausdorff space, which is not proved here.
 :::
 
 :::{prf:proof}
@@ -143,16 +137,14 @@ contained in $U$ ({prf:ref}`prop-compact-intersections`).
 Let $X$ be the subspace of $\mathbb{R}^2$ that consists of the segments $\{1/n\}\times[0,1]$ with $n\ge1$ and the points $p=(0,0)$ and
 $q=(0,1)$. The connected components of $X$ are the segments, $\{p\}$ and $\{q\}$, because each segment is connected and clopen in $X$, and the
 remaining set $\{p,q\}$ is discrete. A clopen set $D$ that contains $p$ contains the points $(1/n,0)$ for all large $n$, so it contains the
-segments through these points, and $q\in D$ because $D$ is closed. So $Q(p)=\{p,q\}$, while $C(p)=\{p\}$. Hausdorff gave an example of the same
-kind, with the boundaries of a sequence of rectangles and two lines (Chapter VII, §7 of {cite}`Hausdorff1914`). See also
-Example 6.1.24 of {cite}`Engelking1989`.
+segments through these points, and $q\in D$ because $D$ is closed. So $Q(p)=\{p,q\}$, while $C(p)=\{p\}$.
 :::
 
 :::{prf:definition} Space of components
 :label: def-space-of-components
 
 Let $X$ be a topological space. The *space of components* $\operatorname{Comp}(X)$ of $X$ is the quotient space of $X$ by the equivalence
-relation whose classes are the connected components of $X$. See Chapter I, §11, no. 5 of {cite}`Bourbaki1989`.
+relation whose classes are the connected components of $X$.
 :::
 
 :::{prf:proposition} Space of components
@@ -187,8 +179,7 @@ exactly one way through $\pi_X$, and the factor is continuous ({prf:ref}`prop-qu
 :label: prop-components-quotient-maps
 
 Let $f\colon X\to Y$ be a quotient map such that $f^{-1}(\{y\})$ is connected for every $y\in Y$. For every $x\in X$ we have
-$f^{-1}(C(f(x)))=C(x)$ and $f(C(x))=C(f(x))$. The map $\operatorname{Comp}(f)$ is a homeomorphism. For the bijection between the sets of
-components see Tag 0377 of {cite}`StacksProject`.
+$f^{-1}(C(f(x)))=C(x)$ and $f(C(x))=C(f(x))$. The map $\operatorname{Comp}(f)$ is a homeomorphism.
 :::
 
 :::{prf:proof}
@@ -227,9 +218,10 @@ These two sets and $U_2,\dots,U_n$ form a partition into $n+1$ sets.
 
 Let $f\colon X\to Y$ be an open and closed map between topological spaces.
 
-1. If $Y$ is connected and $f^{-1}(\{y\})$ is finite with $n$ elements for some $y\in Y$, then $X$ has at most $n$ components. See
-   Tag 07VB of {cite}`StacksProject`, for continuous maps.
-1. If $f$ is continuous, all its fibres are finite and $Y$ has only finitely many components, then $X$ has only finitely many components.
+1. If $Y$ is connected and $f^{-1}(\{y\})$ is finite with $n$ elements for some $y\in Y$, then $X$
+   has at most $n$ components.
+1. If $f$ is continuous, all its fibres are finite and $Y$ has only finitely many components, then
+   $X$ has only finitely many components.
 
 :::
 
@@ -244,6 +236,41 @@ $X_i=f^{-1}(D_i)$ form a partition of $X$ into clopen sets. The map $X_i\to D_i$
 ({prf:ref}`prop-open-closed-maps`) and has finite fibres, so $X_i$ has only finitely many components by (1). The assertion follows from
 {prf:ref}`prop-components-clopen-partitions`(1).
 :::
+
+% history
+
+Before connectedness had its present form, Schoenflies split isolated connected parts off closed
+sets of the plane, in a paper of 1904 that extends to the plane Cantor's decomposition of a
+closed set into a countable and a perfect part {cite:p}`Schoenflies1904`. The components of an
+arbitrary set in a topological space were defined by Hausdorff in 1914, as the largest connected
+subsets, in the section of the book that also gives the general definition of connectedness
+(Chapter VII, §7 of {cite}`Hausdorff1914`). Hausdorff proved there that every point lies in
+exactly one component and that the components are closed in the set
+({prf:ref}`prop-connected-components`). As in that section, connected sets are not empty here.
+
+The quasi-components come from the same section. Hausdorff showed that they contain the
+components, that the two agree when there are finitely many of them
+({prf:ref}`prop-quasi-components`), and that they differ for the set formed by the boundaries of
+a sequence of rectangles and two lines, an example of the kind of {prf:ref}`ex-quasi-component`.
+The two agree in compact metric spaces, again by a theorem of Hausdorff, and Shura-Bura extended
+this to all compact Hausdorff spaces in 1941 (Theorem I of {cite}`ShuraBura1941`), which is
+{prf:ref}`thm-quasi-components-compact`.
+
+Hausdorff also made the components of a compact set in a metric space into the points of a
+compact metric space (Chapter VIII, §6 of {cite}`Hausdorff1914`). The space of components of
+{prf:ref}`def-space-of-components`, a quotient space, is that of Bourbaki (Chapter I, §11, no. 5
+of {cite}`Bourbaki1989`). Quotient maps with connected fibres, as in
+{prf:ref}`prop-components-quotient-maps`, were studied on continua by R. L. Moore in 1925, in
+terms of decompositions {cite:p}`MooreRL1925`, and Whyburn called them monotone in 1934
+{cite:p}`Whyburn1934`.
+
+The text follows Hausdorff {cite:p}`Hausdorff1914`, Bourbaki (Chapter I, §11, no. 5, and Chapter
+II, §4, no. 4 of {cite}`Bourbaki1989`), where the statement on compact components of locally
+compact spaces is proved, and Section 6.1 of Engelking's book {cite:p}`Engelking1989`, which
+contains the theorem on the components of a product ({prf:ref}`prop-components-products`). The
+statements on quotient maps and on maps that are open and closed come from the Stacks Project
+(Tag 0377 and Tag 07VB of {cite}`StacksProject`), where the first gives the bijection between
+the sets of components, and the second is stated for continuous maps.
 
 % formalisation-note
 

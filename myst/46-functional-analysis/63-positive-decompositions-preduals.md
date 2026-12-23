@@ -1,17 +1,15 @@
 (sec-positive-decompositions-preduals)=
 # Positive decompositions in preduals
 
-Every self-adjoint normal functional on a von Neumann algebra is a difference of two
-positive ones. This entry determines when the two can be chosen as Lipschitz functions of the
-given functional, for the norm of the predual: exactly when the algebra is subhomogeneous,
-that is, a finite direct sum of matrix algebras over abelian von Neumann algebras. In
-particular, the self-adjoint trace-class operators on an infinite-dimensional Hilbert space
-cannot be written as differences of positive ones in a Lipschitz way. Everything rests
-on one estimate for matrices, which shows that the least Lipschitz constant of a majorant
-([](#sec-lipschitz-decompositions)) on the self-adjoint $n\times n$ matrices with the
-trace norm tends to infinity with $n$. The results are from a preprint of Lupini posted on
-Zenodo {cite}`LupiniPreduals2026`, which has not been refereed; they are proved here by its
-arguments, with the infinite-dimensional cases deduced from the estimate for matrices.
+Every self-adjoint normal functional on a von Neumann algebra is a difference of two positive
+ones. This entry determines when the two can be chosen as Lipschitz functions of the given
+functional, for the norm of the predual: exactly when the algebra is subhomogeneous, that is, a
+finite direct sum of matrix algebras over abelian von Neumann algebras. In particular, the
+self-adjoint trace-class operators on an infinite-dimensional Hilbert space cannot be written as
+differences of positive ones in a Lipschitz way. Everything rests on one estimate for matrices,
+which shows that the least Lipschitz constant of a majorant ([](#sec-lipschitz-decompositions))
+on the self-adjoint $n\times n$ matrices with the trace norm tends to infinity with $n$. The
+infinite-dimensional cases are deduced from the estimate for matrices.
 
 (sec-trace-norm-majorants)=
 ## Self-adjoint matrices with the trace norm
@@ -23,8 +21,7 @@ For $n\geq1$ let $\mathcal{T}_n$ be the real Banach space of the self-adjoint ma
 $M_n$ with the trace norm $\|A\|_1=\operatorname{Tr}|A|$, ordered by the cone of the positive
 matrices, and let $c_n=\lambda(\mathcal{T}_n)$ be its majorant constant
 ({prf:ref}`def-lipschitz-decomposition`): the infimum of the Lipschitz constants of the
-maps $q\colon\mathcal{T}_n\to\mathcal{T}_n$ with $q(A)\geq A$ and $q(A)\geq-A$ for every $A$
-(Section 1 of {cite}`LupiniPreduals2026`).
+maps $q\colon\mathcal{T}_n\to\mathcal{T}_n$ with $q(A)\geq A$ and $q(A)\geq-A$ for every $A$.
 :::
 
 :::{prf:proposition}
@@ -32,8 +29,7 @@ maps $q\colon\mathcal{T}_n\to\mathcal{T}_n$ with $q(A)\geq A$ and $q(A)\geq-A$ f
 
 For every $n\geq1$ we have $1\leq c_n\leq n$ and $c_n\leq c_{n+1}$, and there is a majorant
 $q$ on $\mathcal{T}_n$ with $q(0)=0$ and Lipschitz constant $c_n$. Moreover $c_1=1$, and
-$c_n>1$ for $n\geq2$ (Corollary 5.1, Proposition 5.2 and
-Corollary 5.4 of {cite}`LupiniPreduals2026`).
+$c_n>1$ for $n\geq2$.
 :::
 
 :::{prf:proof}
@@ -102,7 +98,7 @@ $$
  \|HQ(A)-Q(A)H\|_1\leq T\|HA-AH\|_1
 $$
 
-for all $A,H\in\mathcal{T}_N$ (Lemmas 2.1 and 3.1 and Theorem 5.5 of {cite}`LupiniPreduals2026`).
+for all $A,H\in\mathcal{T}_N$.
 :::
 
 :::{prf:proof}
@@ -126,8 +122,8 @@ $$
 $$
 
 If $A$ is diagonal, it commutes with the diagonal unitary matrices, so $Q(A)$ commutes with them
-and is diagonal. For the last inequality we pass to commutators, as Davies does for the map
-$A\mapsto|A|$ in Theorem 13 of {cite}`Davies1988`. Let $A,H\in\mathcal{T}_N$ and $U_t=e^{itH}$ for $t\in\mathbb{R}$. Then
+and is diagonal. For the last inequality we pass to commutators. Let $A,H\in\mathcal{T}_N$ and
+$U_t=e^{itH}$ for $t\in\mathbb{R}$. Then
 
 $$
  \|U_tQ(A)U_t^*-Q(A)\|_1=\|Q(U_tAU_t^*)-Q(A)\|_1\leq T\|U_tAU_t^*-A\|_1.
@@ -148,13 +144,12 @@ $$
 $$
 
 If $N\geq F(T)$, then no majorant on $\mathcal{T}_N$ has Lipschitz constant at most $T$. Hence
-$c_n\to\infty$ as $n\to\infty$ (Theorem 5.5 of {cite}`LupiniPreduals2026`).
+$c_n\to\infty$ as $n\to\infty$.
 :::
 
 :::{prf:proof}
 Suppose that $N\geq F(T)$ and that there is such a majorant, and let $Q$ be as in
-{prf:ref}`lem-equivariant-majorant`. The matrices $A$ and $H$ below are of the form that Davies
-used for the majorant $A\mapsto|A|$ in Lemma 10 and Theorem 12 of {cite}`Davies1988`. Let $a_i=r^{-i}$ for
+{prf:ref}`lem-equivariant-majorant`. Let $a_i=r^{-i}$ for
 $1\leq i\leq k$, and let
 $A\in\mathcal{T}_N$ be the diagonal matrix with diagonal entries
 $a_1,\dots,a_k,-a_1,\dots,-a_k,0,\dots,0$. Then $Q(A)$ is diagonal; let
@@ -230,8 +225,7 @@ a contradiction. So $c_N>T$ for $N\geq F(T)$, because $c_N$ is attained
 :label: cor-majorant-constants-rates
 
 There are constants $c,C>0$ such that $c\log\log n\leq c_n\leq C\log n$ for all sufficiently large
-$n$; every $c<1/\pi$ is possible in the first inequality
-(Corollary 5.6 of {cite}`LupiniPreduals2026`).
+$n$; every $c<1/\pi$ is possible in the first inequality.
 :::
 
 :::{prf:proof}
@@ -243,15 +237,15 @@ $$
 
 Let $0<c<1/\pi$ and $T=c\log\log n$. If $n$ is large enough, then $T\geq1$ and
 $\log\log F(T)\leq\log\log n$, so $c_n>T$. For the second inequality, $A\mapsto|A|$ is a majorant,
-and Davies proved that there is a constant $C$ with
+and there is a constant $C$ with
 $\||A|-|B|\|_1\leq C\log n\,\|A-B\|_1$ for all self-adjoint $n\times n$ matrices $A$ and $B$ and all
-$n\geq2$ (Theorem 14 of {cite}`Davies1988`).
+$n\geq2$; this estimate is used here without proof.
 :::
 
-For the majorant $A\mapsto|A|$ the order $\log n$ is the right one
-(Theorems 13 and 14 of {cite}`Davies1988`), but this does not bound $c_n$ from below. Lupini
-asks for the order of growth of $c_n$, and in particular whether $c_n\geq a\log n$ for some $a>0$ and
-all sufficiently large $n$ (Question 5.7 of {cite}`LupiniPreduals2026`).
+For the majorant $A\mapsto|A|$ the order $\log n$ is the right one, but this does not bound
+$c_n$ from below. The estimates of {prf:ref}`cor-majorant-constants-rates` leave open the order
+of growth of $c_n$, and in particular whether $c_n\geq a\log n$ for some $a>0$ and all
+sufficiently large $n$.
 
 (sec-ordered-preduals)=
 ## The predual as an ordered Banach space
@@ -279,7 +273,7 @@ $(M_n)_{*,\mathrm{sa}}=\mathcal{T}_n$.
 Let $M$ be a von Neumann algebra with a C*-subalgebra isomorphic to $M_n$, where $n\geq1$. There are
 positive linear contractions $\iota\colon\mathcal{T}_n\to M_{*,\mathrm{sa}}$ and
 $P\colon M_{*,\mathrm{sa}}\to\mathcal{T}_n$ with $P\iota(A)=A$ for every $A\in\mathcal{T}_n$. Hence
-$c_n\leq\lambda(M_{*,\mathrm{sa}})$ (proof of Corollary 4.6 of {cite}`LupiniPreduals2026`).
+$c_n\leq\lambda(M_{*,\mathrm{sa}})$.
 :::
 
 :::{prf:proof}
@@ -320,15 +314,12 @@ $$
  \varphi_A(B)=\int_\Omega\operatorname{Tr}(A(\omega)B(\omega))\,d\nu(\omega),
  \qquad B\in L^\infty(\Omega,\nu;M_k).
 $$
-
-This is Lemma 4.8 of {cite}`LupiniPreduals2026`.
 :::
 
 :::{prf:proof}
 By {prf:ref}`thm-abelian-vn-structure`, $Z\cong L^\infty(\Omega,\nu)$ for a localizable measure
 space, and then $M_k(Z)\cong L^\infty(\Omega,\nu;M_k)$. Since $(\Omega,\nu)$ is localizable,
-$L^\infty(\Omega,\nu)$ is the dual of $L^1(\Omega,\nu)$
-(Theorem 2.3 of {cite}`BlecherGoldsteinLabuschagne2022`), so by {prf:ref}`thm-predual-unique` the normal
+$L^\infty(\Omega,\nu)$ is the dual of $L^1(\Omega,\nu)$, so by {prf:ref}`thm-predual-unique` the normal
 functionals on $L^\infty(\Omega,\nu)$ are the integrals against integrable functions.
 
 Let $\varphi$ be a normal functional on $L^\infty(\Omega,\nu;M_k)$, and let $\varepsilon_{ij}$ be the
@@ -367,14 +358,11 @@ Let $M$ be a von Neumann algebra and $n\geq1$. The following are equivalent.
 2. $M$ is isomorphic to $\bigoplus_{k=1}^nM_k(Z_k)$ for some abelian von Neumann algebras $Z_k$,
    possibly zero.
 3. No C*-subalgebra of $M$ is isomorphic to $M_{n+1}$.
-
-See Proposition 2.1 and Lemma 2.2 of {cite}`ShulmanUuye2019` and III.1.5.14 of {cite}`Blackadar2006`.
 :::
 
 :::{prf:proof}
-(1) implies (2) by Lemma 2.2 of {cite}`ShulmanUuye2019`, and (2) implies (1) because $M_k(Z_k)$ is
-$k$-subhomogeneous and a direct sum of $n$-subhomogeneous algebras is $n$-subhomogeneous
-(Proposition 2.1 of {cite}`ShulmanUuye2019`). If $Z$ is abelian and nonzero, then $M_k(Z)$ is of
+That (1) implies (2) is used here without proof, and (2) implies (1) because $M_k(Z_k)$ is
+$k$-subhomogeneous and a direct sum of $n$-subhomogeneous algebras is $n$-subhomogeneous. If $Z$ is abelian and nonzero, then $M_k(Z)$ is of
 type I$_k$ ({prf:ref}`def-vn-types`), and every von Neumann algebra of type I$_k$ is of this form
 ({prf:ref}`thm-type-i-structure`). So (2) and (3) are equivalent by
 {prf:ref}`prop-type-i-bounded`.
@@ -394,7 +382,7 @@ Let $M$ be a nonzero von Neumann algebra. The following are equivalent.
 
 If they hold and $d$ is the least integer such that $M$ is $d$-subhomogeneous, then the majorant
 constant $\lambda(M_{*,\mathrm{sa}})$ is equal to $c_d$, and it is the Lipschitz constant of a majorant
-$q$ with $q(0)=0$ (Theorem 1.2, Proposition 4.7 and Theorem 5.3 of {cite}`LupiniPreduals2026`).
+$q$ with $q(0)=0$.
 :::
 
 :::{prf:proof}
@@ -447,8 +435,7 @@ constant of $q$ is $c_d$.
 Let $H$ be an infinite-dimensional Hilbert space, and let $X$ be the real Banach space of the
 self-adjoint trace-class operators on $H$, with the trace norm and the cone $C$ of the positive
 operators. The cone $C$ is closed, pointed, generating and normal, but there are no Lipschitz maps
-$p,n\colon X\to C$, and not even uniformly continuous ones, with $A=p(A)-n(A)$ for every $A\in X$
-(Theorems 1.1 and 1.2 and Corollary 4.2 of {cite}`LupiniPreduals2026`).
+$p,n\colon X\to C$, and not even uniformly continuous ones, with $A=p(A)-n(A)$ for every $A\in X$.
 :::
 
 :::{prf:proof}
@@ -457,21 +444,17 @@ identity representation is irreducible; see {prf:ref}`def-ordered-predual`. The 
 generating because $A=A_+-A_-$, where $A_+$ and $A_-$ are of trace class.
 :::
 
-The Lipschitz decomposition problem asks whether every Banach space ordered by a closed generating cone
-has the Lipschitz decomposition property
-(Problem 1.1 of {cite}`Messerschmidt2019`); see also
-Question 1.8 of {cite}`LaustsenMesserschmidtWortel2024`.
-{prf:ref}`cor-trace-class-decompositions` answers it in the negative, as Messerschmidt had conjectured
-in Conjecture 1.6 of {cite}`Messerschmidt2018`. By
-{prf:ref}`thm-klee-ando` continuous and positively homogeneous choices of $p$ and $n$ always exist.
-For $1<s<\infty$ the map $A\mapsto|A|$ is Lipschitz on the self-adjoint part of the Schatten class of
-exponent $s$ (Theorem 8 of {cite}`Davies1988`), which therefore has the Lipschitz decomposition property.
+So a Banach space ordered by a closed generating cone need not have the Lipschitz decomposition
+property, even if the cone is normal. By {prf:ref}`thm-klee-ando` continuous and positively
+homogeneous choices of $p$ and $n$ always exist. For $1<s<\infty$ the map $A\mapsto|A|$ is
+Lipschitz on the self-adjoint part of the Schatten class of exponent $s$, a fact given here
+without proof, so this space has the Lipschitz decomposition property.
 
 :::{prf:corollary}
 :label: cor-abelian-majorant-constant
 
 A nonzero von Neumann algebra $M$ is abelian if and only if the majorant constant of
-$M_{*,\mathrm{sa}}$ is $1$ (Corollary 5.4 of {cite}`LupiniPreduals2026`).
+$M_{*,\mathrm{sa}}$ is $1$.
 :::
 
 :::{prf:proof}
@@ -485,8 +468,7 @@ $c_1=1$ and $c_d>1$ for $d\geq2$ ({prf:ref}`prop-trace-norm-majorant-constants`)
 
 Let $M$ be a von Neumann algebra that is not subhomogeneous, let $C$ be the cone of
 $M_{*,\mathrm{sa}}$, and let $U\subseteq M_{*,\mathrm{sa}}$ be a non-empty open set. There are no
-Lipschitz maps $p,n\colon U\to C$ with $\varphi=p(\varphi)-n(\varphi)$ for every $\varphi\in U$
-(Section 6 of {cite}`LupiniPreduals2026`).
+Lipschitz maps $p,n\colon U\to C$ with $\varphi=p(\varphi)-n(\varphi)$ for every $\varphi\in U$.
 :::
 
 :::{prf:proof}
@@ -501,8 +483,7 @@ Let $A$ be a nonzero C*-algebra, and let $A^*_{\mathrm{sa}}$ be the real Banach 
 self-adjoint bounded functionals on $A$, ordered by the cone of the positive functionals. Then
 $A^*_{\mathrm{sa}}$ has the Lipschitz decomposition property if and only if $A$ is subhomogeneous. In
 this case its majorant constant is $c_d$, where $d$ is the largest dimension of an irreducible
-representation of $A$, and it is attained; it is $1$ if and only if $A$ is commutative
-(Corollaries 4.9 and 5.4 of {cite}`LupiniPreduals2026`).
+representation of $A$, and it is attained; it is $1$ if and only if $A$ is commutative.
 :::
 
 :::{prf:proof}
@@ -510,9 +491,8 @@ By {prf:ref}`thm-second-dual` restriction to $A$ is an isometric isomorphism of 
 von Neumann algebra $A^{**}$ onto $A^*$. A normal functional on $A^{**}$ is self-adjoint, or positive,
 if and only if its restriction to $A$ is, since the unit ball of $A_+$ is $\sigma$-weakly dense in
 that of $(A^{**})_+$ by Kaplansky's density theorem ({prf:ref}`thm-kaplansky-density`). So
-$A^*_{\mathrm{sa}}$ and $(A^{**})_{*,\mathrm{sa}}$ are isomorphic as ordered Banach spaces. By
-Proposition 2.1 of {cite}`ShulmanUuye2019`, for every $n$ the C*-algebra $A$ is $n$-subhomogeneous if and
-only if $A^{**}$ is, and the $1$-subhomogeneous C*-algebras are the
+$A^*_{\mathrm{sa}}$ and $(A^{**})_{*,\mathrm{sa}}$ are isomorphic as ordered Banach spaces. For every $n$ the C*-algebra $A$ is $n$-subhomogeneous if and
+only if $A^{**}$ is, which is used here without proof, and the $1$-subhomogeneous C*-algebras are the
 commutative ones. The statement follows from {prf:ref}`thm-predual-decompositions` and
 {prf:ref}`prop-trace-norm-majorant-constants`.
 :::
@@ -523,3 +503,33 @@ predual of $L^\infty(\Omega,\nu;M_n)$ has the majorant constant $c_n$ for every 
 $(\Omega,\nu)$ with $L^\infty(\Omega,\nu)\neq0$. The norm is
 essential: in the self-adjoint part of a unital C*-algebra, with its own norm and the cone of the
 positive elements, $x\mapsto\|x\|1$ is a majorant with Lipschitz constant $1$.
+
+% history
+
+Davies studied the map $A\mapsto|A|$ on the Schatten classes in 1988, and proved that it is
+Lipschitz for the exponents $1<s<\infty$ (Theorem 8 of {cite}`Davies1988`), and that for the
+trace norm of $n\times n$ matrices the best Lipschitz constant has the order of $\log n$
+(Theorems 13 and 14 of {cite}`Davies1988`), with a lower bound that comes from explicit matrices
+(Lemma 10 and Theorem 12 of {cite}`Davies1988`).
+
+Andô proved in 1962 that a closed generating cone gives decompositions of bounded norm
+{cite:p}`Ando1962`. In a paper of 2018 on continuous choices of such decompositions,
+Messerschmidt conjectured that they cannot always be chosen Lipschitz (Conjecture 1.6 of
+{cite}`Messerschmidt2018`), and a second paper, of 2019, states this as the Lipschitz
+decomposition problem (Problem 1.1 of {cite}`Messerschmidt2019`). In 2024 Laustsen,
+Messerschmidt and Wortel showed that a Banach space can be the sum of two closed subspaces
+without a Lipschitz choice of the summands, and mentioned the problem again (Question 1.8 of
+{cite}`LaustsenMesserschmidtWortel2024`).
+
+The trace-class operators answer the problem in the negative. This result and the others of the
+section are due to Lupini, in a preprint of 2026 posted on Zenodo, which has not been refereed
+{cite:p}`LupiniPreduals2026`. The proofs given here are those of the preprint, and the matrices
+in the proof of {prf:ref}`thm-majorant-constants-growth` are of the form used by Davies. The
+infinite-dimensional cases are deduced here from the estimate for matrices. The preprint asks
+for the order of growth of $c_n$, and whether $c_n\geq a\log n$ for some $a>0$ and all large $n$
+(Question 5.7 of {cite}`LupiniPreduals2026`).
+
+The description of the subhomogeneous von Neumann algebras follows a paper of Shulman and Uuye
+of 2019 (Proposition 2.1 and Lemma 2.2 of {cite}`ShulmanUuye2019`) and Blackadar's book
+(III.1.5.14 of {cite}`Blackadar2006`). The functions on localizable measure spaces are as in
+Theorem 2.3 of {cite}`BlecherGoldsteinLabuschagne2022`.

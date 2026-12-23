@@ -21,8 +21,7 @@ A *C\*-algebra* is a Banach $*$-algebra $A$ such that
 $\|a^*a\|=\|a\|^2$ for all $a\in A$. An element $a$ of $A$ is
 *self-adjoint* if $a^*=a$, *normal* if $a^*a=aa^*$, and, when $A$
 has a unit $1$, *unitary* if $u^*u=uu^*=1$; a self-adjoint element $a$
-is *positive* if $\sigma(a)\subseteq[0,\infty)$
-(Section I.1 of {cite}`Davidson1996`). The involution of a C*-algebra is
+is *positive* if $\sigma(a)\subseteq[0,\infty)$. The involution of a C*-algebra is
 isometric, and the unit, if there is one, satisfies $1^*=1$ and $\|1\|=1$.
 We write $A_{\mathrm{sa}}$ for the self-adjoint elements of $A$ and $A_+$ for
 the positive ones.
@@ -31,7 +30,7 @@ the positive ones.
 :::{prf:example}
 :label: ex-cstar-algebras
 
-The following are C*-algebras (Examples I.1.1 and I.1.2 of {cite}`Davidson1996`).
+The following are C*-algebras.
 
 1. The algebra $B(H)$ of all bounded operators on a Hilbert space $H$,
    with the operator norm and the adjoint, since $\|T^*T\|=\|T\|^2$; in
@@ -55,19 +54,18 @@ $\widetilde{A}$ as a maximal ideal of codimension one: $\widetilde{A}=A\oplus\ma
 with the product $(a,\lambda)(b,\mu)=(ab+\lambda b+\mu a,\lambda\mu)$, the
 involution $(a,\lambda)^*=(a^*,\bar\lambda)$ and the norm
 $\|(a,\lambda)\|=\sup\{\|ab+\lambda b\| : \|b\|\leq1\}$ of the operator of
-left multiplication on $A$ (Proposition I.1.3 of {cite}`Davidson1996`; Proposition 1.1.3 of {cite}`Pedersen2018`).
+left multiplication on $A$.
 :::
 
 For an element $a$ of a C*-algebra $A$ without unit, the spectrum
-$\sigma(a)$ is computed in $\widetilde{A}$; it always contains $0$
-(1.1.4 of {cite}`Pedersen2018`). When $A$ is unital we set $\widetilde{A}=A$.
+$\sigma(a)$ is computed in $\widetilde{A}$; it always contains $0$. When $A$ is unital we set $\widetilde{A}=A$.
 
 :::{prf:proposition}
 :label: prop-normal-norm
 
 Let $A$ be a C*-algebra. If $a\in A$ is self-adjoint, then
 $\|a^{2^n}\|=\|a\|^{2^n}$ for every $n$, and hence $\|a\|=r(a)$. More
-generally $\|a\|=r(a)$ for every normal element $a$ (1.1.4 of {cite}`Pedersen2018`; Corollary I.3.4 of {cite}`Davidson1996`).
+generally $\|a\|=r(a)$ for every normal element $a$.
 :::
 
 :::{prf:proof}
@@ -96,5 +94,33 @@ one norm making it a C*-algebra.
 :::{prf:proof}
 Since $a^*a$ is self-adjoint, $\|a\|^2=\|a^*a\|=r(a^*a)$ by
 {prf:ref}`prop-normal-norm`, and the spectral radius depends only on
-the algebra. Davidson proposes this as an exercise (Exercise I.6 of {cite}`Davidson1996`).
+the algebra.
 :::
+
+% history
+
+Algebras of operators on a Hilbert space that are closed under the adjoint were first studied by
+von Neumann, in 1929, for topologies weaker than that of the norm
+{cite:p}`vonNeumann1929Algebra`. The abstract notion for the norm topology was introduced by
+Gelfand and Neumark in 1943 {cite:p}`GelfandNeumark1943`. Their normed $*$-rings are complete
+complex algebras with unit and an involution that satisfy $\|x^*x\|=\|x^*\|\,\|x\|$ and
+$\|x^*\|=\|x\|$ and in which $1+x^*x$ is always invertible. They noted that the first two
+conditions may be replaced by $\|x^*x\|=\|x\|^2$, and conjectured that the last two follow from
+the rest. How this was settled is told in the History of [](#sec-positivity); the book of Doran
+and Belfi treats the characterisations of C*-algebras by different systems of axioms
+{cite:p}`DoranBelfi1986`. The same paper shows that an isomorphism of such algebras preserves
+the norm (Corollary 6 of {cite}`GelfandNeumark1943`), which is the content of
+{prf:ref}`cor-unique-norm`. The step from the identity $\|x^2\|=\|x\|^2$ to the equality of the
+norm with the spectral radius had been made by Gelfand in 1941, for commutative algebras (Satz
+16, Folgerung 3 of {cite}`Gelfand1941`).
+
+The name C*-algebra is due to Segal, who gave it in 1947 to the norm-closed self-adjoint
+algebras of operators on a Hilbert space {cite:p}`Segal1947`. The abstract algebras were called
+B*-algebras, after Rickart {cite:p}`Rickart1946, Kaplansky1949Normed`. The use of the one name
+C*-algebra for both became general only after the appearance of Dixmier's book in 1964 (II.1.1.2
+of {cite}`Blackadar2006`), of which {cite:p}`Dixmier1977` is the English translation.
+
+The definitions and the examples follow the first section of Davidson's book
+{cite:p}`Davidson1996`; the unitisation and the equality of norm and spectral radius are also in
+Pedersen's book {cite:p}`Pedersen2018`. {prf:ref}`cor-unique-norm` is an exercise in the former
+(Exercise I.6 of {cite}`Davidson1996`).

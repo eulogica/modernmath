@@ -38,12 +38,11 @@ except that abelian groups may be written additively. An order on a group $G$
 is a strict total order $<$ of its elements; it is a *bi-order* if $g<h$
 implies $fg<fh$ and $gf<hf$ for all $f,g,h\in G$. The *positive cone* of an
 order is the set of elements greater than $1$, without the identity. For a
-partial order $\leq$ we write $G^+=\{g\in G : g\geq1\}$, with the identity,
-as Glass and Fuchs do {cite}`Glass1999,Fuchs1963`. Rings are not assumed to be
-commutative or to have an identity; Fuchs does not assume them to be
-associative either (Chapter VI, Section 1 of {cite}`Fuchs1963`), and the
-statements quoted from him hold in that generality. Fields are commutative;
-Fuchs uses *field* for a division ring, which we call a division ring.
+partial order $\leq$ we write $G^+=\{g\in G : g\geq1\}$, with the identity. Rings are not assumed to be
+commutative or to have an identity; in [](#sec-ordered-rings) and [](#sec-l-rings)
+they are not assumed to be
+associative either, unless a statement says so. Fields are commutative;
+elsewhere *field* is also used for what is called a division ring here.
 
 ```{toctree}
 :maxdepth: 1
@@ -51,3 +50,32 @@ Fuchs uses *field* for a division ring, which we call a division ring.
 
 [0-9]*
 ```
+
+% history
+
+The oldest results of this area concern magnitudes, which can be compared and added. Hölder's
+axioms of 1901 lead to the additive group of the real numbers {cite:p}`Hoelder1901`, and Hahn
+determined in 1907 the systems of magnitudes that do not satisfy the axiom of Archimedes
+{cite:p}`Hahn1907`. Hilbert had used ordered systems of numbers, commutative or not, in the
+foundations of geometry {cite:p}`Hilbert1899`. Lattice orders on abelian groups go back to
+Dedekind, who in 1897 studied groups with an operation that behaves like the greatest common
+divisor {cite:p}`Dedekind1897`.
+
+Partially ordered groups became a subject of their own around 1940. Lorenzen's theory of ideals
+of 1939 {cite:p}`Lorenzen1939` and Clifford's paper on partially ordered abelian groups
+{cite:p}`Clifford1940` came from divisibility; the partially ordered spaces of Riesz
+{cite:p}`Riesz1940` and Kantorovich {cite:p}`Kantorovich1937` came from functional analysis. In
+1942 Birkhoff gave the general theory of lattice-ordered groups {cite:p}`Birkhoff1942`. Ordered
+groups that need not be commutative were studied in the same decade by Levi {cite:p}`Levi1942`,
+Šimbireva {cite:p}`Simbireva1947`, Iwasawa {cite:p}`Iwasawa1948` and B. H. Neumann
+{cite:p}`Neumann1949`. In 1963 Holland represented the lattice-ordered groups by permutations of
+chains {cite:p}`Holland1963`. The orders of fields had been treated by Artin and Schreier in
+1927 {cite:p}`ArtinSchreier1927`, and lattice-ordered rings by Birkhoff and Pierce in 1956
+{cite:p}`BirkhoffPierce1956`.
+
+Fuchs collected the subject in a book of 1963 {cite:p}`Fuchs1963`, which also records who proved
+what, and on which most entries of this area rest. The entries on groups follow the later books
+of Glass {cite:p}`Glass1999`, on partially ordered groups, and of Clay and Rolfsen
+{cite:p}`ClayRolfsen2016`, on ordered groups and their role in topology, as well. The set $G^+$
+is defined as in the books of Fuchs and Glass. Fuchs does not assume rings to be associative
+(Chapter VI, Section 1 of {cite}`Fuchs1963`), and uses the word field for a division ring.

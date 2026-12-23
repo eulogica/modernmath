@@ -10,15 +10,6 @@ bi-Lipschitz bijection of a Banach space that is Gâteaux differentiable everywh
 is $\boldsymbol{\Pi}^0_3$; and in a separable Hilbert space every
 $\boldsymbol{\Pi}^0_3$ set of real numbers is the trace of such a set on a line.
 
-Ives proved that the derivative is injective with closed range, and that the inverse map has a
-derivative in the directions of the range {cite}`Ives1998`. The example given here of a bi-Lipschitz
-bijection that is Gâteaux differentiable everywhere and whose derivative at one point is not onto,
-and the way of composing maps that produces it, are also due to Ives {cite}`Ives1998`; Ives and Preiss
-developed them further {cite}`IvesPreiss2000`. The theorem on functions of one real
-variable quoted below is Zahorski's. The other results, among them those on Borel complexity and
-on maps that depend on a real parameter, are from a preprint of Lupini posted on Zenodo
-{cite}`LupiniLineTraces2026`, which has not been refereed; they are proved here by its arguments.
-
 (sec-range-of-derivative)=
 ## The range of the derivative
 
@@ -37,7 +28,7 @@ $$
 
 in the norm of $Y$, when they exist. The map $F$ is *Gâteaux differentiable* at $x$ if
 there is an operator $DF(x)\in B(X,Y)$, its *Gâteaux derivative*, such that
-$F'(x;u)=DF(x)u$ for every $u\in X$ (p. 344 of {cite}`IvesPreiss2000`). It is of *class $C^1$*
+$F'(x;u)=DF(x)u$ for every $u\in X$. It is of *class $C^1$*
 on $W$ if it is Gâteaux differentiable at every point of $W$ and $x\mapsto DF(x)$ is
 continuous from $W$ to $B(X,Y)$ with the operator norm. In that case
 $F(x+h)=F(x)+DF(x)h+o(\|h\|)$ for $x\in W$, by the mean value inequality, so that
@@ -48,7 +39,7 @@ bijection $g\colon X\to Y$ is *bi-Lipschitz* if it is $L$-bi-Lipschitz for some 
 ({prf:ref}`def-quasi-isometry`), that is, if $g$ and $g^{-1}$ are Lipschitz.
 :::
 
-:::{prf:theorem} Ives
+:::{prf:theorem} The range of the derivative
 :label: thm-bilipschitz-derivative-range
 
 Let $g\colon X\to Y$ be a bi-Lipschitz bijection between real Banach spaces that is Gâteaux
@@ -58,7 +49,6 @@ differentiable at $y\in X$, and let $f=g^{-1}$.
    injective and its range is closed.
 2. If $v\in X$ and $u=Dg(y)v$, then $f'(g(y);u)$ exists and is equal to $v$.
 
-This is contained in Theorem 3.2.1 of {cite}`Ives1998`.
 :::
 
 :::{prf:proof}
@@ -85,8 +75,7 @@ equivalent:
 2. $f'(g(y);u)$ exists;
 3. $u$ belongs to the range of $Dg(y)$.
 
-If they hold, then $f'(g(y);u)$ is the unique $v\in E$ with $Dg(y)v=u$
-(Proposition 2.1 of {cite}`LupiniLineTraces2026`).
+If they hold, then $f'(g(y);u)$ is the unique $v\in E$ with $Dg(y)v=u$.
 :::
 
 :::{prf:proof}
@@ -107,7 +96,7 @@ so $u=Dg(y)v$.
 Let $g$ be a bi-Lipschitz bijection of a real Banach space $E$ onto itself that is Gâteaux
 differentiable at every point. Let $C_g$ be the set of the $y\in E$ such that $Dg(y)$ is not
 onto, and for $u\in E$ let $R_u(g)$ be the set of the $y\in E$ such that $u$ belongs to the
-range of $Dg(y)$ (Section 1 of {cite}`LupiniLineTraces2026`).
+range of $Dg(y)$.
 :::
 
 :::{prf:proposition}
@@ -124,8 +113,7 @@ $$
 $$
 
 is $\boldsymbol{\Pi}^0_3$ in $\mathbb{R}$; and if $g$ is Gâteaux differentiable at every point,
-then $R_u(g)$ is $\boldsymbol{\Pi}^0_3$ in $E$
-(Proposition 2.2 of {cite}`LupiniLineTraces2026`).
+then $R_u(g)$ is $\boldsymbol{\Pi}^0_3$ in $E$.
 :::
 
 :::{prf:proof}
@@ -152,17 +140,14 @@ under the continuous maps $g\circ\ell$ and $g$, so they are $\boldsymbol{\Pi}^0_
 
 For Lipschitz functions $\mathbb{R}\to\mathbb{R}$ the sets of the points of
 non-differentiability are the $\boldsymbol{\Sigma}^0_3$ sets of Lebesgue measure zero. That they
-are $\boldsymbol{\Sigma}^0_3$ is easy to see, and they are null by Lebesgue's theorem
-(p. 128 of {cite}`FowlerPreiss2009`). That every such set occurs is a theorem of Zahorski
-(Theorem 3 of {cite}`Zahorski1946`), for which Fowler and Preiss gave a simpler proof
-(Theorem 2 of {cite}`FowlerPreiss2009`). Adding a linear function $x\mapsto cx$, with $c$ large,
+are $\boldsymbol{\Sigma}^0_3$ is easy to see, and they are null by Lebesgue's theorem. That every such set occurs is Zahorski's theorem, which is given here without proof. Adding a linear function $x\mapsto cx$, with $c$ large,
 makes the function an increasing bi-Lipschitz bijection of $\mathbb{R}$ with the same points of
-non-differentiability; see the remark after Theorem 3 of {cite}`Zahorski1946`. At the image of such a
+non-differentiability. At the image of such a
 point the inverse map is not differentiable either, by
 {prf:ref}`prop-inverse-directional-derivative` applied to the inverse map. Compare
 {prf:ref}`thm-pi03-line-traces`, where the map itself is differentiable everywhere, and the set
 of the parameters on a line at which its inverse has no derivative in a fixed direction $u$ need not
-be null: there $u$ need not be tangent to the line. See Section 1 of {cite}`LupiniLineTraces2026`.
+be null: there $u$ need not be tangent to the line.
 :::
 
 (sec-stopped-cycles)=
@@ -200,7 +185,7 @@ $$
 $$
 
 Let $p=(i,j,k)$ be a triple of distinct indices. It also denotes the cycle
-$i\mapsto j\mapsto k\mapsto i$. For $r>0$ let, as in Lemma 3.3.4 of {cite}`Ives1998`,
+$i\mapsto j\mapsto k\mapsto i$. For $r>0$ let
 
 $$
  T_{p,r}(v)=R_{k,i}\bigl(a(\|v\|/r)\bigr)\,R_{i,j}\bigl(a(\|v\|/r)\bigr)v
@@ -208,15 +193,14 @@ $$
 $$
 
 and let $T_{p,0}$ be the identity. Let $p_n=(1,2n,2n+1)$ for
-$n\geq1$. For a sequence $\mathbf{r}=(r_n)_{n\geq1}$ in $[0,\infty)$ let, as in
-Section 3.1 of {cite}`LupiniLineTraces2026`,
+$n\geq1$. For a sequence $\mathbf{r}=(r_n)_{n\geq1}$ in $[0,\infty)$ let
 
 $$
  P^{\mathbf{r}}_N=T_{p_N,r_N}\circ\cdots\circ T_{p_1,r_1}\qquad(N\geq1).
 $$
 :::
 
-:::{prf:lemma} Ives
+:::{prf:lemma} Properties of radial three-cycles
 :label: lem-radial-three-cycles
 
 Let $p=(i,j,k)$ be a triple of distinct indices and $r>0$. The map $T=T_{p,r}$ is a bijection of $H$
@@ -227,9 +211,6 @@ such that
 3. $T$ is the permutation of the coordinates by $p$ on the ball $\|v\|\leq r/2$;
 4. $T$ and $T^{-1}$ are of class $C^1$, with Lipschitz constants at most $144$.
 
-This is Lemma 3.3.4 of {cite}`Ives1998`, where $T$ is shown to be Fréchet differentiable away from $0$,
-in place of the class $C^1$ in (4); for the class $C^1$ of $T$ and $T^{-1}$ see
-Section 3.1 of {cite}`LupiniLineTraces2026`.
 :::
 
 :::{prf:proof}
@@ -251,7 +232,7 @@ $$
 
 which has norm at most $6\|h\|$. So $V$ has Lipschitz constant at most $6$. The same holds for the
 factor with $R_{k,i}$ and for the inverses, so the Lipschitz constants of $T$ and $T^{-1}$ are at
-most $36$. The constant $144$ is the one of Ives; its value plays no role.
+most $36$, and so at most $144$. The value of the constant plays no role.
 :::
 
 :::{prf:lemma}
@@ -259,8 +240,6 @@ most $36$. The constant $144$ is the one of Ives; its value plays no role.
 
 Let $\mathbf{r}=(r_n)_{n\geq1}$ be a sequence in $[0,\infty)$ with $r_{n+1}\leq r_n/3$ for every $n$.
 Then the maps $P^{\mathbf{r}}_N$ and their inverses have Lipschitz constant at most $144$, for every $N$.
-This is in Section 3.1 of {cite}`LupiniLineTraces2026`; for $r_n=3^{-n}$ it is due to Ives
-(Example 1, pp. 74–76 of {cite}`Ives1998`), and it is an application of Lemma 3 of {cite}`IvesPreiss2000`.
 :::
 
 :::{prf:proof}
@@ -286,7 +265,7 @@ $$
  \qquad(N\geq1),
 $$
 
-and the same holds for the inverses (Lemma 3.1 of {cite}`LupiniLineTraces2026`).
+and the same holds for the inverses.
 :::
 
 :::{prf:proof}
@@ -309,8 +288,7 @@ and those applied after it preserve distances, so the value changes by at most $
 
 Let $C\subseteq\mathbb{R}$ be closed. There is a function $\theta\colon\mathbb{R}\to[0,1]$ of class
 $C^1$ with $\operatorname{Lip}(\theta)\leq1$ whose set of zeros is $C$. For every $z\in C$ we have
-$\theta(z+h)=o(|h|)$ as $h\to0$. This is an elementary construction, recalled in
-Section 3.2 of {cite}`LupiniLineTraces2026`.
+$\theta(z+h)=o(|h|)$ as $h\to0$.
 :::
 
 :::{prf:proof}
@@ -345,8 +323,7 @@ The limit exists by (1) and (2) of {prf:ref}`lem-radial-three-cycles`: the facto
 and the $n$-th one fixes the vectors of norm at least $\delta3^{-n}$; so for every $v$ the
 sequence is eventually constant. We also write $q(v,z)=q_z(v)$. For $j\geq0$ let $U_j\in B(H)$ be
 the permutation of the coordinates by the cycle
-$p_j\circ\cdots\circ p_1=(1,2,\dots,2j+1)$; so $U_0$ is the identity
-(Section 3.2 of {cite}`LupiniLineTraces2026`).
+$p_j\circ\cdots\circ p_1=(1,2,\dots,2j+1)$; so $U_0$ is the identity.
 :::
 
 :::{prf:proposition}
@@ -366,8 +343,6 @@ In the situation of {prf:ref}`def-stopped-cycles`, the following hold.
    $H\oplus_2\mathbb{R}$, and $Dq(0,z)(v,d)=L_zv$, where $L_z=U_{n-1}$ if $z\in B$ and $n$ is the least
    index with $z\in C_n$, and $L_z=S$ if $z\notin B$. So $L_z$ is an isometry, with range $H$ if
    $z\in B$ and $e_1^\perp$ if $z\notin B$.
-
-This is Proposition 3.2 of {cite}`LupiniLineTraces2026`.
 :::
 
 :::{prf:proof}
@@ -378,8 +353,7 @@ $\sum_n\operatorname{Lip}(r_n)\leq\delta\sum_nn3^{-n}=3\delta/4$.
 
 For (1) and (2), fix $z$. If $\|v\|\geq\delta3^{-N}$, then $q_z(v)=P_N(v)$, where $P_N$ is the
 product of the first $N$ factors, and $P_N^{-1}(v)$ does not depend on $N$ as long as this
-inequality holds. So the limits of $P_N$ and of $P_N^{-1}$ exist and are inverse to each other; compare
-Lemma 4 of {cite}`IvesPreiss2000`.
+inequality holds. So the limits of $P_N$ and of $P_N^{-1}$ exist and are inverse to each other.
 The Lipschitz bounds pass to the limit from {prf:ref}`lem-three-cycle-products`, and
 {prf:ref}`lem-radius-dependence` gives (2) with the constant $10\cdot3\delta/4\leq8\delta$.
 
@@ -406,9 +380,8 @@ vectors of norm $|t|\,\|v\|$, and $q_{z+td}(tv)=tU_{n-1}v$.
 Suppose now that $z\notin B$, so that $r_n(z)>0$ for every $n$. If $v$ is in the span of
 $e_1,\dots,e_{2N}$, then for small $|t|$ the first $N$ factors of $q_{z+td}$ map $tv$ to
 $tU_Nv=tSv$. This vector is in the span of $e_2,\dots,e_{2N+1}$, so by (2) of
-{prf:ref}`lem-radial-three-cycles` it is fixed by all the later factors, whatever their radii are;
-so $q_{z+td}(tv)=tSv$. This is the argument of Example 1, pp. 74–76 of {cite}`Ives1998`. For a general
-$v$ and a finitely supported $v'$ we have, by (1),
+{prf:ref}`lem-radial-three-cycles` it is fixed by all the later factors, whatever their radii
+are; so $q_{z+td}(tv)=tSv$. For a general $v$ and a finitely supported $v'$ we have, by (1),
 
 $$
  \Bigl\|\frac{q_{z+td}(tv)}t-Sv\Bigr\|
@@ -419,13 +392,11 @@ and the last term is $0$ for small $|t|$. Since $\|v-v'\|$ can be made arbitrari
 side tends to $0$. In both cases $q(0,z)=0$, and the limit $L_zv$ is linear and bounded in $(v,d)$.
 :::
 
-:::{prf:example} Ives, Ives–Preiss
+:::{prf:example} The shift as a derivative
 :label: ex-shift-derivative
 
 Let $C_n=\varnothing$ for every $n$ and $\delta=1$. Then $r_n(z)=3^{-n}$, and $q_z$ does not depend
-on $z$. We write $q_*\colon H\to H$ for this map, which was constructed by Ives
-(Example 1, pp. 74–76 of {cite}`Ives1998`); Ives and Preiss give a similar one
-(Example 1, pp. 350–351 of {cite}`IvesPreiss2000`). It is a bi-Lipschitz bijection
+on $z$. We write $q_*\colon H\to H$ for this map. It is a bi-Lipschitz bijection
 that preserves the norm and is of class $C^1$ on $H\setminus\{0\}$, where its derivative is
 invertible. At $0$ it is Gâteaux differentiable, and $Dq_*(0)=S$ is not onto. By
 {prf:ref}`prop-inverse-directional-derivative`, the inverse map is not Gâteaux
@@ -439,7 +410,7 @@ The set of the points at which the derivative is not onto can also contain a cub
 sequence of positive numbers with $c_j\to0$, there is a bi-Lipschitz bijection $g$ of $\ell^2$ whose
 restriction to the cube $\{x\in\ell^2:|x_j|\leq c_j\text{ for all }j\}$ is affine, with values in a
 hyperplane, and such that at every point of the cube the Gâteaux derivative of $g$ exists and is
-not onto (Example 4 of {cite}`IvesPreiss2000`).
+not onto.
 :::
 
 (sec-line-traces)=
@@ -470,7 +441,7 @@ $$
 with $\|y\|^2=\sum_{m\geq0}\|x_m\|^2+\rho^2+\sigma^2+z^2<\infty$. Let
 $h(t)=\sqrt{1+t^2}-1$ for $t\in\mathbb{R}$, so that $h(0)=0$, $\operatorname{Lip}(h)\leq1$, and
 $h'(t)=t/\sqrt{1+t^2}$ is a bijection of $\mathbb{R}$ onto $(-1,1)$. With the map $q_*$ of
-{prf:ref}`ex-shift-derivative`, let, as in Section 4 of {cite}`LupiniLineTraces2026`,
+{prf:ref}`ex-shift-derivative`, let
 
 $$
  g(y)=\bigl(q_*(x_0)+h(\rho)e_1,\
@@ -500,8 +471,6 @@ the derivative of $w\mapsto q_{m,w}(x_m)$ at $w=z$; these exist by
 $$
  C_g=\{y\in E:x_0=0\}\cup\bigcup_{m\geq1}\{y\in E:x_m=0,\ z\notin B_m\}.
 $$
-
-This is Proposition 4.1 of {cite}`LupiniLineTraces2026`.
 :::
 
 :::{prf:proof}
@@ -521,14 +490,15 @@ $\delta_mh(\sigma)e_1$ to $x_m$. This one is Lipschitz, because $\operatorname{L
 $\sum_m\delta_m^2<\infty$, and so is its inverse, which subtracts the same terms. So $g$ is a
 bi-Lipschitz bijection.
 
-Fix $y$ and the direction $(v_0,(v_m)_{m\geq1},\alpha,\beta,\gamma)$. The component with the index $0$
-of the difference quotient of $g_0$ converges to $L_0v_0$ by {prf:ref}`ex-shift-derivative`. By (3)
-and (4) of {prf:ref}`prop-stopped-cycles`, for $m\geq1$ the $m$-th component converges to $L_mv_m+\gamma k_m$ as $t\to0$, where $k_m=0$ if $x_m=0$; and its norm is at most
-$144\,\|v_m\|+8\delta_m|\gamma|$ for every $t\neq0$. These bounds are square summable in $m$ and do not
-depend on $t$, so the difference quotients converge in the norm of $E$; a similar argument for sums of
-functions of a real variable is in Proposition 9 of {cite}`FowlerPreiss2009`. Adding the derivatives of the
-terms with $h$ gives the formula. Since $\|L_m\|\leq144$ and $\|k_m\|\leq8\delta_m$, it defines a bounded
-operator. So $g$ is Gâteaux differentiable at $y$, with this derivative.
+Fix $y$ and the direction $(v_0,(v_m)_{m\geq1},\alpha,\beta,\gamma)$. The component with the
+index $0$ of the difference quotient of $g_0$ converges to $L_0v_0$ by
+{prf:ref}`ex-shift-derivative`. By (3) and (4) of {prf:ref}`prop-stopped-cycles`, for $m\geq1$
+the $m$-th component converges to $L_mv_m+\gamma k_m$ as $t\to0$, where $k_m=0$ if $x_m=0$; and
+its norm is at most $144\,\|v_m\|+8\delta_m|\gamma|$ for every $t\neq0$. These bounds are square
+summable in $m$ and do not depend on $t$, so the difference quotients converge in the norm of
+$E$. Adding the derivatives of the terms with $h$ gives the formula. Since $\|L_m\|\leq144$ and
+$\|k_m\|\leq8\delta_m$, it defines a bounded operator. So $g$ is Gâteaux differentiable at $y$,
+with this derivative.
 
 If $L_m$ is not onto for some $m\geq0$, take $w\in H$ outside the range of $L_m$. The vector of $E$ whose
 $m$-th component is $w$ and whose other components are $0$ is not in the range of $Dg(y)$, because
@@ -539,7 +509,7 @@ only if $x_0\neq0$ ({prf:ref}`ex-shift-derivative`), and for $m\geq1$ the operat
 $x_m=0$ and $z\notin B_m$. This gives the formula for $C_g$.
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Traces on lines
 :label: thm-pi03-line-traces
 
 There are a real Hilbert space $E$, separable and infinite-dimensional, and a nonempty open set
@@ -553,7 +523,7 @@ $\ell_u\colon\mathbb{R}\to E$ for $u\in\Omega$, such that for every $u\in\Omega$
 3. for $z\in\mathbb{R}$, the vector $u$ belongs to the range of $Dg(\ell_u(z))$ if and only if $z\in A$.
 
 Consequently, the inverse $f=g^{-1}$ has a derivative at $g(\ell_u(z))$ in the direction $u$ if and only
-if $z\in A$. This is Theorem 1.1 of {cite}`LupiniLineTraces2026`.
+if $z\in A$.
 :::
 
 :::{prf:proof}
@@ -599,14 +569,14 @@ only if $z\in B_m$ for every $m$, that is, $z\in A$. The last assertion follows 
 By {prf:ref}`prop-directional-derivative-pi03`, the $\boldsymbol{\Pi}^0_3$ sets are the only ones that
 can occur in this theorem.
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Completeness for $\boldsymbol{\Pi}^0_3$
 :label: cor-derivative-range-complete
 
 Let $E$ and $\Omega$ be as in {prf:ref}`thm-pi03-line-traces`. There is a bi-Lipschitz bijection $g$ of $E$
 onto itself, Gâteaux differentiable at every point, such that $R_u(g)$ is
 $\boldsymbol{\Pi}^0_3$-complete for every $u\in\Omega$. Moreover, for every $u\in\Omega$ there is an injective
 affine map $\ell_u\colon\mathbb{R}\to E$ with values in $C_g$ such that $\ell_u^{-1}(R_u(g))$ is
-$\boldsymbol{\Pi}^0_3$-complete. This is Corollary 5.2 of {cite}`LupiniLineTraces2026`.
+$\boldsymbol{\Pi}^0_3$-complete.
 :::
 
 :::{prf:proof}
@@ -617,7 +587,7 @@ $2^{\mathbb{N}\times\mathbb{N}}$ onto the Cantor set in $\mathbb{R}$. The set $P
 countable unions of compact sets, and $J$ is injective, so $J(P)$ is $\boldsymbol{\Pi}^0_3$ in $\mathbb{R}$. If
 $K$ is a $\boldsymbol{\Pi}^0_3$ subset of a zero-dimensional Polish space and $F$ is a continuous reduction
 of $K$ to $P$, then $J\circ F$ is a continuous reduction of $K$ to $J(P)$. So $J(P)$ is
-$\boldsymbol{\Pi}^0_3$-complete (Lemma 5.1 of {cite}`LupiniLineTraces2026`).
+$\boldsymbol{\Pi}^0_3$-complete.
 
 Apply {prf:ref}`thm-pi03-line-traces` to $A=J(P)$. For $u\in\Omega$ we have
 $\ell_u^{-1}(R_u(g))=J(P)$. Since $\ell_u$ is continuous, it reduces $J(P)$ to $R_u(g)$, which is
@@ -634,6 +604,42 @@ preimage under $\ell_u$ is $\mathbb{Q}$, which is not a $G_\delta$ set in $\math
 category theorem ({prf:ref}`thm-baire-category`). On the other hand, for
 every $A$ the set $C_g$ of the map of {prf:ref}`def-line-trace-map` is contained in
 $\bigcup_{m\geq0}\{y\in E:x_m=0\}$, a countable union of closed linear subspaces of infinite codimension,
-and so in a $\boldsymbol{\Sigma}^0_2$ set that does not depend on $A$
-(Section 5 of {cite}`LupiniLineTraces2026`).
+and so in a $\boldsymbol{\Sigma}^0_2$ set that does not depend on $A$.
 :::
+
+% history
+
+The derivatives in the directions of a space of infinitely many variables are named after
+Gateaux, whose manuscripts on functionals were published by Lévy after Gateaux's death, the last
+of them in 1922 {cite:p}`Gateaux1922`. The definition used here is the one in the paper of Ives
+and Preiss (p. 344 of {cite}`IvesPreiss2000`).
+
+For functions of one real variable the points of non-differentiability were described by
+Zahorski in 1946 (Theorem 3 of {cite}`Zahorski1946`): every $\boldsymbol{\Sigma}^0_3$ set of
+measure zero is the set of the points at which some Lipschitz function is not differentiable.
+The remark after that theorem passes to increasing functions by adding a linear one, as in
+{prf:ref}`rem-nondifferentiability-sets`. Fowler and Preiss gave a simpler proof in 2009, by a
+topological argument in place of a geometric construction {cite:p}`FowlerPreiss2009`. The
+argument for the difference quotients in the proof of {prf:ref}`prop-line-trace-map` is similar
+to theirs for sums of functions of a real variable (Proposition 9 of {cite}`FowlerPreiss2009`).
+
+Bi-Lipschitz bijections between Banach spaces of infinite dimension were studied by Ives in a
+thesis of 1998 {cite:p}`Ives1998`. It contains {prf:ref}`thm-bilipschitz-derivative-range`
+(Theorem 3.2.1 of {cite}`Ives1998`), the radial three-cycles with the constant $144$ (Lemma
+3.3.4 of {cite}`Ives1998`), where they are shown to be Fréchet differentiable away from the
+origin, and the map $q_*$ of {prf:ref}`ex-shift-derivative`, a bijection of $\ell^2$ whose
+derivative at one point is the unilateral shift (Example 1, pp. 74–76 of {cite}`Ives1998`). In
+2000 Ives and Preiss took this example as their starting point {cite:p}`IvesPreiss2000`. They
+describe a similar map (Example 1, pp. 350–351 of {cite}`IvesPreiss2000`), isolate what makes
+such infinite compositions bi-Lipschitz, namely that each factor distorts distances on a part of
+the space of its own (Lemmas 3 and 4 of {cite}`IvesPreiss2000`), and construct a bijection that
+maps a cube of $\ell^2$ affinely into a hyperplane ({prf:ref}`rem-derivative-cube`).
+
+The other results are due to Lupini and come from a preprint of 2026, posted on Zenodo, which
+has not been refereed {cite:p}`LupiniLineTraces2026`. They are the equivalence of
+{prf:ref}`prop-inverse-directional-derivative`, the bound $\boldsymbol{\Pi}^0_3$ of
+{prf:ref}`prop-directional-derivative-pi03`, the maps that depend on a real parameter (Sections
+3.1 and 3.2 of {cite}`LupiniLineTraces2026`), {prf:ref}`thm-pi03-line-traces` (Theorem 1.1 of
+{cite}`LupiniLineTraces2026`) and its corollary (Corollary 5.2 of {cite}`LupiniLineTraces2026`).
+The preprint also notes that the three-cycles are of class $C^1$. The proofs given here are
+those of the preprint.

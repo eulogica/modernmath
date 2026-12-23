@@ -5,68 +5,69 @@ by countable structures. Actions of $S_\infty$ cannot be turbulent, and a
 turbulent orbit equivalence relation is not Borel reducible to any orbit
 equivalence relation of $S_\infty$. The translation actions of the classical
 sequence spaces are turbulent, and so are the translation actions of all the
-nonclosed ranges of operators between separable Fr\'echet spaces; this last result
-is from a preprint of Lupini posted on Zenodo \cite{LupiniOperatorImages2026}, which
-has not been refereed, and is proved here by its arguments.
+nonclosed ranges of operators between separable Fr\'echet spaces on their closures
+(Corollary~\ref{cor:cc-translation-dichotomy}).
 
 \begin{definition}[Local orbits]\label{def:local-orbit}
 \uses{def:g-space}
+\source{\cite[Definition~10.2.1]{Gao2009}}
 Let $X$ be a Polish $G$-space, $U\subseteq X$ open, $x\in U$, and
 $V\subseteq G$ an open neighbourhood of the identity. The \emph{local
 $U$-$V$-orbit} $O(x,U,V)$ of $x$ is the set of $y\in U$ for which there are
 $x=x_0,x_1,\dots,x_l=y$ in $U$ and $g_0,\dots,g_{l-1}\in V$ with
-$x_{i+1}=g_i\cdot x_i$ for all $i<l$ \cite[Definition~10.2.1]{Gao2009}.
+$x_{i+1}=g_i\cdot x_i$ for all $i<l$.
 \end{definition}
 
 \begin{definition}[Turbulent actions]\label{def:turbulent}
 \uses{def:local-orbit}
+\source{\cite[Definition~10.3.1]{Gao2009}; \cite[Definition~3.13]{Hjorth2000};
+  \cite[Definition~10.3.2]{Gao2009}}
 The action of a Polish group $G$ on a nonempty Polish $G$-space $X$ is
 \emph{turbulent} if every orbit is dense, every orbit is meagre, and every local
-orbit $O(x,U,V)$ is somewhere dense \cite[Definition~10.3.1]{Gao2009}; see
-\cite[Definition~3.13]{Hjorth2000} for Hjorth's original formulation. The empty
+orbit $O(x,U,V)$ is somewhere dense. The empty
 space, which satisfies these conditions vacuously, is excluded: Hjorth's
 turbulence theorem fails for it. The action is
-\emph{generically turbulent} if it is turbulent on a comeagre subset of $X$
-\cite[Definition~10.3.2]{Gao2009}.
+\emph{generically turbulent} if it is turbulent on a comeagre subset of $X$.
 \end{definition}
 
 \begin{theorem}[Hjorth's turbulence theorem]\label{thm:hjorth-turbulence}
 \uses{def:turbulent, def:classifiable}
+\source{\cite[Corollary~3.19]{Hjorth2000}; \cite[Corollary~10.4.3]{Gao2009}}
 Let $G$ be a Polish group and $X$ a turbulent Polish $G$-space. Then
 $E^X_G\not\leq_BE^Y_{S_\infty}$ for every Polish $S_\infty$-space $Y$. In
-particular, $E^X_G$ does not admit classification by countable structures
-\cite[Corollary~3.19]{Hjorth2000}, \cite[Corollary~10.4.3]{Gao2009}.
+particular, $E^X_G$ does not admit classification by countable structures.
 \end{theorem}
 
 \begin{definition}[Translation relations of sequence spaces]\label{def:ellp}
 \uses{def:orbits, ex:polish-groups, def:cc-polish-subgroup}
+\source{\cite[Definition~8.2.3]{Gao2009}; \cite[Sections~8.2 and~8.4]{Gao2009}}
 For $1\leq p<\infty$, $\ell^p$ is the set of $x\in\mathbb{R}^{\mathbb{N}}$
 with $\sum_n|x_n|^p<\infty$, and $c_0$ the set of sequences converging to
 $0$. They are Polish subgroups of $\mathbb{R}^{\mathbb{N}}$
 (Definition~\ref{def:cc-polish-subgroup}): their Banach space topologies are
-Polish group topologies generating their Borel structure; in the terminology
-of \cite[Definition~8.2.3]{Gao2009} they are \emph{Polishable}. The coset
+Polish group topologies generating their Borel structure. Such subgroups are also
+called \emph{Polishable}. The coset
 equivalence relations $x\mathrel{E_{\ell^p}}y\iff x-y\in\ell^p$ and
 $x\mathrel{E_{c_0}}y\iff x-y\in c_0$ on $\mathbb{R}^{\mathbb{N}}$ are the
-orbit equivalence relations of the translation actions of these Polish groups
-\cite[Sections~8.2 and~8.4]{Gao2009}.
+orbit equivalence relations of the translation actions of these Polish groups.
 \end{definition}
 
 \begin{theorem}\label{thm:translation-turbulent}
 \uses{def:turbulent, def:ellp}
+\source{\cite[Theorem~10.5.2]{Gao2009}}
 Let $G\subseteq\mathbb{R}^{\mathbb{N}}$ be a Polish subgroup that is
 \emph{strongly dense}: $G\neq\mathbb{R}^{\mathbb{N}}$, but every finite
 sequence $(x_0,\dots,x_{n-1})$ of reals is the beginning of some element of
 $G$. Then the translation action of $G$ on $\mathbb{R}^{\mathbb{N}}$ is
-turbulent \cite[Theorem~10.5.2]{Gao2009}.
+turbulent.
 \end{theorem}
 
 \begin{corollary}\label{cor:ellp-not-classifiable}
 \uses{thm:translation-turbulent, thm:hjorth-turbulence, thm:topological-realisation}
+\source{\cite[Corollary~10.5.3]{Gao2009}}
 For $1\leq p<\infty$, neither $E_{\ell^p}$ nor $E_{c_0}$ is Borel reducible to
 an orbit equivalence relation of a Borel action of $S_\infty$; in particular
-they do not admit classification by countable structures
-\cite[Corollary~10.5.3]{Gao2009}.
+they do not admit classification by countable structures.
 \end{corollary}
 
 \begin{proof}
@@ -78,8 +79,9 @@ isomorphic to a Polish $S_\infty$-space
 Theorem~\ref{thm:hjorth-turbulence} applies.
 \end{proof}
 
-\begin{corollary}[The closed-range dichotomy {\cite[Corollary~8.4]{LupiniOperatorImages2026}}]\label{cor:cc-translation-dichotomy}
+\begin{corollary}[The closed-range dichotomy]\label{cor:cc-translation-dichotomy}
 \uses{def:turbulent, def:smooth, def:classifiable, def:cc-frechet-banach}
+\origin{\cite[Corollary~8.4]{LupiniOperatorImages2026}}
 Let $T\colon X\to Y$ be an injective operator between separable real or complex
 Fr\'echet spaces, $N=T(X)$, $Z=\overline N$, and $E^Y_N$ the coset equivalence relation
 of $N$ on $Y$. The following are equivalent: (i) $N$ is closed in $Y$; (ii) $E^Y_N$ is
@@ -109,14 +111,49 @@ $O_0$ is open; then $z\mapsto y_0+z+d_{j(z)}$ reduces $E^Z_N$ to the restriction
 $E^Y_N$ to $U$, as the added vectors lie in $N$.
 \end{proof}
 
-\begin{theorem}[Dougherty--Hjorth \cite{DoughertyHjorth1999}]\label{thm:dougherty-hjorth}
+\begin{theorem}[Strict increase of the $\ell^p$ relations]\label{thm:dougherty-hjorth}
 \uses{def:ellp}
-For $1\leq p<q<\infty$, $E_{\ell^p}<_BE_{\ell^q}$
-\cite{DoughertyHjorth1999}, \cite[Theorem~8.4.3]{Gao2009}.
+\origin{\cite{DoughertyHjorth1999}}
+\source{\cite[Theorem~8.4.3]{Gao2009}}
+For $1\leq p<q<\infty$, $E_{\ell^p}<_BE_{\ell^q}$.
 \end{theorem}
 
 \begin{proposition}\label{prop:e0-below-ellp}
 \uses{def:ellp, def:e0}
-$E_0\leq_BE_{\ell^p}$ for every $1\leq p<\infty$
-\cite[Lemma~8.4.1]{Gao2009}.
+\source{\cite[Lemma~8.4.1]{Gao2009}}
+$E_0\leq_BE_{\ell^p}$ for every $1\leq p<\infty$.
 \end{proposition}
+
+\history
+
+The book of Becker and Kechris, which appeared in 1996, asks whether every orbit equivalence relation of a
+Polish group is Borel reducible to one of $S_\infty$ \cite[Problem~3.5.4]{BeckerKechris1996}. Hjorth had
+found a counterexample in the spring of 1995, by an argument on ideals of subsets of $\mathbb{N}$, and then
+developed the theory of turbulence. Manuscripts circulated for some years, and the book of 2000 is the first
+publication \cite[Sections~3.2 and~3.4.2]{Hjorth2000}. Hjorth remarks there that Friedman had an earlier
+proof, announced in the paper with Stanley of 1989 \cite{FriedmanStanley1989}, that the coset equivalence
+relation of the density ideal does not admit classification by countable structures. It appeared in 2000
+\cite{Friedman2000}. Hjorth also proved a converse: when an orbit equivalence relation cannot be reduced
+to isomorphism of countable structures, in a sense wider than that of Borel reducibility, a turbulent
+action embeds into the action. For some classes of Polish groups, such as the abelian ones, Borel
+reductions suffice \cite[Theorem~0.14 and Chapter~9]{Hjorth2000}.
+
+The third condition of Hjorth's definition asks that, for all $x$ and $y$, the closure of every local orbit of
+$x$ meet the orbit of $y$ \cite[Definition~3.13]{Hjorth2000}. The condition that every local orbit is
+somewhere dense is that of Kechris's survey of the theory \cite[Definition~7.1]{Kechris2002} and of Gao
+\cite[Definition~10.3.1]{Gao2009}. Theorem~\ref{thm:translation-turbulent} is due to Hjorth, who speaks of
+super dense subgroups \cite[Proposition~3.25]{Hjorth2000}.
+
+Dougherty and Hjorth proved Theorem~\ref{thm:dougherty-hjorth} in 1999; the reduction is built from variants
+of the Koch snowflake curve \cite{DoughertyHjorth1999}. Hjorth and Kechris asked whether finitely many
+turbulent orbit equivalence relations suffice to detect all the others by Borel reductions. Farah showed in
+2001 that no family of fewer than continuum many does \cite{Farah2001Basis1}.
+
+Kechris observed that the translation action of a dense proper subspace of a separable Fr\'echet space is
+turbulent when the subspace carries a finer Polish vector space topology with the same Borel sets
+\cite[Section~10, Example~(iii)]{Kechris2002}. Corollary~\ref{cor:cc-translation-dichotomy}, which
+characterises the closed ranges of operators, is from a preprint of Lupini of 2026, posted on Zenodo, which
+has not been refereed \cite[Corollary~8.4]{LupiniOperatorImages2026}, and is proved here by its arguments.
+For the rest the text follows Hjorth's book \cite{Hjorth2000} and Sections~8.2, 8.4 and~10.2 to~10.5 of
+Gao's book \cite{Gao2009}, where the Polish subgroups of Definition~\ref{def:ellp} are called Polishable
+\cite[Definition~8.2.3]{Gao2009}.

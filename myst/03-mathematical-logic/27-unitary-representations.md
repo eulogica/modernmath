@@ -15,34 +15,29 @@ space $H$, a Polish group ({prf:ref}`ex-polish-groups`). For a countable group
 $G$, $\mathrm{Rep}(G,U_\infty)$ is the set of homomorphisms $\rho\colon G\to U_\infty$,
 a closed subset of the product $U_\infty^G$, and $U_\infty$ acts on it by
 $(T\cdot\rho)(g)=T\circ\rho(g)\circ T^{-1}$. Two representations in the same orbit
-are *unitarily equivalent* (Definition 5.1 of {cite}`Hjorth2000`). This makes
-$\mathrm{Rep}(G,U_\infty)$ a Polish $U_\infty$-space
-(Lemma 5.2 of {cite}`Hjorth2000`). A representation $\rho$ is *irreducible* if
+are *unitarily equivalent*. This makes
+$\mathrm{Rep}(G,U_\infty)$ a Polish $U_\infty$-space. A representation $\rho$ is *irreducible* if
 no closed subspace of $H$ other than $0$ and $H$ is invariant under all the
-operators $\rho(g)$ (Definition 5.4 of {cite}`Hjorth2000`).
+operators $\rho(g)$.
 :::
 
 :::{prf:lemma}
 :label: lem-free-group-representations
 
-Let $F_\infty$ be the free group on countably many generators
-(Notation 5.5 of {cite}`Hjorth2000`).
+Let $F_\infty$ be the free group on countably many generators.
 
-1. Comeagre many $\rho\in\mathrm{Rep}(F_\infty,U_\infty)$ are irreducible
-   (Lemma 5.6 of {cite}`Hjorth2000`).
-1. Every orbit of $\mathrm{Rep}(F_\infty,U_\infty)$ is meagre
-   (Lemma 5.7 of {cite}`Hjorth2000`).
+1. Comeagre many $\rho\in\mathrm{Rep}(F_\infty,U_\infty)$ are irreducible.
+1. Every orbit of $\mathrm{Rep}(F_\infty,U_\infty)$ is meagre.
 1. Some $\rho\in\mathrm{Rep}(F_\infty,U_\infty)$ has a dense orbit and, for all
    $\tau$ in its orbit, all open $U\ni\tau$ and all open neighbourhoods $V$ of the
-   identity in $U_\infty$, the local orbit $O(\tau,U,V)$ is somewhere dense
-   (Lemma 5.8 of {cite}`Hjorth2000`).
+   identity in $U_\infty$, the local orbit $O(\tau,U,V)$ is somewhere dense.
 :::
 
-:::{prf:theorem} Hjorth
+:::{prf:theorem} Irreducible representations of the free group
 :label: thm-irreducible-representations
 
 Unitary equivalence of irreducible representations of $F_\infty$ does not admit
-classification by countable structures (Theorem 5.9 of {cite}`Hjorth2000`).
+classification by countable structures.
 :::
 
 :::{prf:proof}
@@ -51,19 +46,47 @@ contain an invariant dense $G_\delta$ set $C_0$. By (2) and (3), condition (5) o
 {prf:ref}`thm-generic-turbulence-equivalences` holds, so some invariant dense
 $G_\delta$ set $C_1$ is a turbulent Polish $U_\infty$-space. Then $C_0\cap C_1$ is an
 invariant dense $G_\delta$ set, a turbulent Polish $U_\infty$-space consisting of
-irreducible representations, and {prf:ref}`thm-hjorth-turbulence` applies
-(proof of Theorem 5.9 of {cite}`Hjorth2000`).
+irreducible representations, and {prf:ref}`thm-hjorth-turbulence` applies.
 :::
 
 :::{prf:remark}
 :label: rem-representations-abelian-by-finite
 
-Hjorth states the general theorem, proved in his paper on the subject, that the
+More generally, the
 irreducible representations of a countable group $G$, up to unitary equivalence,
 admit classification by countable structures if and only if $G$ is
-abelian-by-finite, and proves in his book only the case of $F_\infty$
-(Theorem 1.6 of {cite}`Hjorth2000`). For $G=\mathbb{Z}$ and all representations,
+abelian-by-finite. Only the case of $F_\infty$ is proved here. For $G=\mathbb{Z}$ and all representations,
 unitary equivalence is conjugacy of unitary operators, which is not classifiable
-by countable structures by the theorem of Kechris and Sofronidis
-({prf:ref}`thm-unitary-conjugacy-turbulent`) (Section 1.1 of {cite}`Hjorth2000`).
+by countable structures
+({prf:ref}`thm-unitary-conjugacy-turbulent`).
 :::
+
+% history
+
+Hjorth calls the representation theory of infinite groups the area in which the division into
+smooth and non-smooth classification problems received perhaps its first clear formulation
+(Section 1.1 of {cite}`Hjorth2000`). The quotient Borel structure on the set of irreducible
+representations up to unitary equivalence is named after Mackey, who studied it in 1957
+{cite:p}`Mackey1957`. Theorems of Glimm of 1961 on $C^*$-algebras {cite:p}`Glimm1961` and of
+Thoma of 1968 on discrete groups {cite:p}`Thoma1968` together show that unitary equivalence of
+the irreducible representations of a countable group is smooth exactly when the group is
+abelian-by-finite; Thomas states them in this form (Theorem 1.1 of {cite}`Thomas2015`).
+
+Building on Thoma's work, Hjorth proved that for all other countable groups classification by
+countable structures fails too, since the unitary group acts turbulently on an invariant set of
+irreducible representations. This is the general theorem of
+{prf:ref}`rem-representations-abelian-by-finite`. The proof was in a typed note of 1997, and the
+book of 2000 states the theorem and proves it for the free group $F_\infty$ (Theorems 1.6 and
+5.9 of {cite}`Hjorth2000`). Conjugacy of unitary operators, the case of all representations of
+$\mathbb{Z}$, was treated by Kechris and Sofronidis {cite:p}`KechrisSofronidis2001`.
+
+Later work passed from groups to $C^*$-algebras. Kerr, Li and Pichot gave in 2010 criteria for
+the turbulence of spaces of representations of a separable $C^*$-algebra, and extended Hjorth's
+argument to the irreducible representations of every such algebra that is not of type I (Theorem
+2.8 of {cite}`KerrLiPichot2010`). Farah proved independently that equivalence of pure states of
+a separable $C^*$-algebra is either smooth or not classifiable by countable structures
+{cite:p}`Farah2012`. Thomas compared the irreducible representations of different groups, and
+proved that for any two countable amenable groups that are not abelian-by-finite the relations
+of unitary equivalence have the same Borel complexity {cite:p}`Thomas2015`.
+
+The text follows the fifth chapter of Hjorth's book.

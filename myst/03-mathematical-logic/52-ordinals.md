@@ -42,7 +42,7 @@ under a class function is a set (the axioms of separation and replacement). Gree
 letters $\alpha,\beta,\gamma,\dots$ denote ordinals, and $\mathrm{Ord}$ is the class
 of all ordinals. In a product $\alpha\beta$ the factor $\beta$ is the number of times
 that $\alpha$ is repeated, so that $\omega2=\omega+\omega$ and $2\omega=\omega$. The
-ordinal $0$ is neither a successor nor a limit; in {cite}`Jech2003` it is counted as a
+ordinal $0$ is neither a successor nor a limit; elsewhere it is sometimes counted as a
 limit ordinal. The natural number $n$ is identified with the ordinal
 $\{0,1,\dots,n-1\}$, and $\mathbb{N}$ with $\omega$.
 
@@ -53,7 +53,7 @@ A *linear order* on a set $W$ is a binary relation $<$ on $W$ such that $x<x$
 for no $x$, such that $x<y$ and $y<z$ imply $x<z$, and such that $x<y$ or $x=y$ or
 $y<x$ for all $x,y\in W$; $x\leq y$ means $x<y$ or $x=y$. It is a
 *well-order*, and $W$, or $(W,<)$, is a *well-ordered set*, if every
-nonempty subset of $W$ has a least element (Definition 2.3 of {cite}`Jech2003`). A subset
+nonempty subset of $W$ has a least element. A subset
 of a linearly ordered set carries the restricted order; a subset of a well-ordered set
 is well-ordered.
 
@@ -72,13 +72,12 @@ segment of $W$.
 Let $W$ and $V$ be well-ordered sets.
 
 1. If $f\colon W\to W$ is strictly increasing, then $x\leq f(x)$ for every
-   $x\in W$ (Lemma 2.4 of {cite}`Jech2003`).
+   $x\in W$.
 1. Every proper initial segment of $W$ is equal to $W_{<x}$ for exactly one
    $x\in W$.
 1. If $f$ and $g$ are isomorphisms from $W$ onto initial segments of $V$, then
    $f=g$.
-1. $W$ is not isomorphic to $W_{<x}$ for any $x\in W$
-   (Lemma 2.7 of {cite}`Jech2003`).
+1. $W$ is not isomorphic to $W_{<x}$ for any $x\in W$.
 1. If $x,y\in W$ and $W_{<x}\cong W_{<y}$, then $x=y$.
 :::
 
@@ -104,7 +103,7 @@ $W_{<x}$ would be isomorphic to its proper initial segment $(W_{<x})_{<y}$, agai
 :label: thm-comparison-well-orders
 
 Let $W$ and $V$ be well-ordered sets. Exactly one of the following three statements
-holds (Theorem 2.8 of {cite}`Jech2003`): $W\cong V$; $W\cong V_{<y}$ for some $y\in V$;
+holds: $W\cong V$; $W\cong V_{<y}$ for some $y\in V$;
 $V\cong W_{<x}$ for some $x\in W$. The isomorphism and the element $x$ or $y$ in the
 statement that holds are unique.
 :::
@@ -160,8 +159,7 @@ inclusion map of a subset.
 :label: def-ordinal
 
 A set $x$ is *transitive* if every element of $x$ is a subset of $x$. An
-*ordinal* is a transitive set that is well-ordered by the relation $\in$
-(Definitions 2.9 and 2.10 of {cite}`Jech2003`). The class of all ordinals is denoted by
+*ordinal* is a transitive set that is well-ordered by the relation $\in$. The class of all ordinals is denoted by
 $\mathrm{Ord}$. For ordinals $\alpha$ and $\beta$, $\alpha<\beta$ means
 $\alpha\in\beta$, and $\alpha\leq\beta$ means $\alpha<\beta$ or $\alpha=\beta$.
 
@@ -229,7 +227,7 @@ $\alpha=\beta_{<\alpha}$, which is not isomorphic to $\beta$ by
    ordinals is well-ordered by $<$.
 1. Every well-ordered set $W$ is isomorphic to exactly one ordinal
    $\operatorname{otp}(W)$, and by exactly one isomorphism, which is
-   $x\mapsto\operatorname{otp}(W_{<x})$ (Theorem 2.12 of {cite}`Jech2003`).
+   $x\mapsto\operatorname{otp}(W_{<x})$.
 :::
 
 :::{prf:proof}
@@ -328,7 +326,7 @@ inclusions $A\subseteq W$ and $A\subseteq\alpha$.
 :::{prf:theorem} The ordinals do not form a set
 :label: thm-burali-forti
 
-The class $\mathrm{Ord}$ is not a set (Chapter 2 of {cite}`Jech2003`). Consequently, if $X$
+The class $\mathrm{Ord}$ is not a set. Consequently, if $X$
 is a set, then no function defined on $X$ has every ordinal among its values, and no
 injective class function on $\mathrm{Ord}$ takes all its values in $X$.
 :::
@@ -449,12 +447,10 @@ infinite.
    ordinal.
 1. Let $C$ be a class of ordinals such that $0\in C$, such that $\alpha\in C$
    implies $\alpha+1\in C$, and such that a limit ordinal $\lambda$ belongs to $C$
-   whenever $\xi\in C$ for every $\xi<\lambda$. The class $C$ contains every ordinal
-   (Theorem 2.14 of {cite}`Jech2003`).
+   whenever $\xi\in C$ for every $\xi<\lambda$. The class $C$ contains every ordinal.
 1. Let $G$ be a class function defined on the class of all sets. There is exactly
    one class function $F$ on $\mathrm{Ord}$ with $F(\alpha)=G(F|\alpha)$ for every
-   ordinal $\alpha$, where $F|\alpha$ is the restriction of $F$ to $\alpha$
-   (Theorem 2.15 of {cite}`Jech2003`).
+   ordinal $\alpha$, where $F|\alpha$ is the restriction of $F$ to $\alpha$.
 1. Let $a$ be a set and let $S$ and $L$ be class functions of two variables. There
    is exactly one class function $F$ on $\mathrm{Ord}$ with $F(0)=a$,
    $F(\alpha+1)=S(\alpha,F(\alpha))$ for every ordinal $\alpha$, and
@@ -522,9 +518,8 @@ ordinal $\gamma$.
 :::{prf:remark} The base zero
 :label: rem-ordinal-power-zero
 
-The definitions of the sum and of the product are
-(Definitions 2.18 and 2.19 of {cite}`Jech2003`). In Definition 2.20 of {cite}`Jech2003` the
-value $\alpha^\lambda$ at a limit ordinal is the limit of $\alpha^\xi$ for
+Often the
+value $\alpha^\lambda$ at a limit ordinal is defined as the limit of $\alpha^\xi$ for
 $\xi\to\lambda$, the supremum over all $\xi<\lambda$. For $\alpha\geq1$ this is the
 same, because $\alpha^0=1$ is at most $\alpha^1=\alpha$. For $\alpha=0$ the supremum
 over all $\xi<\lambda$ would be $1$. With the supremum over $0<\xi<\lambda$ one has
@@ -539,8 +534,7 @@ $\alpha^{\beta\gamma}=(\alpha^\beta)^\gamma$ hold for all bases.
 A class function $F\colon\mathrm{Ord}\to\mathrm{Ord}$ is *strictly increasing* if
 $\alpha<\beta$ implies $F(\alpha)<F(\beta)$, and *continuous* if
 $F(\lambda)=\sup_{\xi<\lambda}F(\xi)$ for every limit ordinal $\lambda$. It is
-*normal* if it is strictly increasing and continuous
-(Definition 2.17 of {cite}`Jech2003`). The same words are used for a function
+*normal* if it is strictly increasing and continuous. The same words are used for a function
 $F\colon\delta\to\mathrm{Ord}$ on an ordinal $\delta$, with the conditions required for
 all $\alpha<\beta<\delta$ and all limit ordinals $\lambda<\delta$.
 :::
@@ -652,9 +646,6 @@ Let $\alpha$, $\beta$ and $\gamma$ be ordinals.
    $\beta\leq\gamma$, then $\alpha^\beta\leq\alpha^\gamma$. If $\alpha\leq\beta$, then
    $\alpha^\gamma\leq\beta^\gamma$.
 
-In {cite}`Jech2003` the associative laws are Lemma 2.21, the strict inequalities
-are in Lemma 2.25, and the other laws of (4) and (7) and the weak inequalities are
-Exercises 2.8 and 2.10.
 :::
 
 :::{prf:proof}
@@ -764,12 +755,10 @@ the suprema over $0<\xi<\lambda$ term by term.
 Let $\alpha$ and $\beta$ be ordinals.
 
 1. If $\alpha\leq\beta$, there is exactly one ordinal $\gamma$ with
-   $\alpha+\gamma=\beta$. It is the *difference* $\beta-\alpha$
-   (Lemma 2.25 of {cite}`Jech2003`).
+   $\alpha+\gamma=\beta$. It is the *difference* $\beta-\alpha$.
 1. If $\beta\geq1$, there is exactly one pair $(\gamma,\rho)$ of ordinals with
    $\alpha=\beta\gamma+\rho$ and $\rho<\beta$. The ordinal $\gamma$ is the
-   *quotient* and $\rho$ the *remainder* of $\alpha$ on division by $\beta$
-   (Lemma 2.25 of {cite}`Jech2003`).
+   *quotient* and $\rho$ the *remainder* of $\alpha$ on division by $\beta$.
 1. If $\beta\geq2$ and $\alpha\geq1$, there is exactly one triple
    $(\gamma,\delta,\rho)$ of ordinals with $\alpha=\beta^\gamma\delta+\rho$,
    $1\leq\delta<\beta$ and $\rho<\beta^\gamma$. The ordinal $\gamma$ is the greatest
@@ -937,7 +926,7 @@ $\alpha<\omega^\gamma=\omega^\gamma1$ for some $\gamma<\beta$.
 
 By {prf:ref}`prop-omega-arithmetic`(2), $1+\omega=\omega<\omega+1$ and
 $2\omega=\omega<\omega+\omega=\omega2$, so neither the sum nor the product is
-commutative (Chapter 2 of {cite}`Jech2003`). The product is not distributive over sums on
+commutative. The product is not distributive over sums on
 the left: $(1+1)\omega=\omega$, while $1\omega+1\omega=\omega2$. The power of a product
 is not the product of the powers:
 $(\omega2)^2=\omega(2\omega)2=\omega\omega2=\omega^22<\omega^24=\omega^22^2$. The weak
@@ -998,8 +987,7 @@ Let $V$ and $W$ be linearly ordered sets. The *sum* $V\oplus W$ is the disjoint
 union of $V$ and $W$, in which the elements of $V$ and those of $W$ are ordered as
 before and every element of $V$ is smaller than every element of $W$. The
 *product* $V\otimes W$ is the set $V\times W$ ordered by the last difference:
-$(v,w)<(v',w')$ if and only if $w<w'$, or $w=w'$ and $v<v'$
-(Definitions 2.22 and 2.23 of {cite}`Jech2003`).
+$(v,w)<(v',w')$ if and only if $w<w'$, or $w=w'$ and $v<v'$.
 :::
 
 :::{prf:proposition} Order types of sums and products
@@ -1009,9 +997,8 @@ Let $V$ and $W$ be well-ordered sets. The linearly ordered sets $V\oplus W$ and
 $V\otimes W$ are well-ordered, and
 $$
 \operatorname{otp}(V\oplus W)=\operatorname{otp}(V)+\operatorname{otp}(W),\qquad
-\operatorname{otp}(V\otimes W)=\operatorname{otp}(V)\cdot\operatorname{otp}(W)
+\operatorname{otp}(V\otimes W)=\operatorname{otp}(V)\cdot\operatorname{otp}(W).
 $$
-(Lemma 2.24 of {cite}`Jech2003`).
 :::
 
 :::{prf:proof}
@@ -1116,14 +1103,11 @@ $\sup X$ and so is a nonempty set. By {prf:ref}`prop-normal-function-basic`(4),
 $\sup X=F_C(\sup Y)\in C$.
 :::
 
-For the subsets of a regular uncountable cardinal in place of $\mathrm{Ord}$ the third
-part is stated in Chapter 8 of {cite}`Jech2003`, after Lemma 8.2.
-
 :::{prf:theorem} Well-ordering theorem
 :label: thm-well-ordering
 
 For every set $X$ there is a relation $<$ on $X$ such that $(X,<)$ is a well-ordered
-set (Theorem 5.1 of {cite}`Jech2003`). Consequently every set is the image of an ordinal
+set. Consequently every set is the image of an ordinal
 under a bijection.
 :::
 
@@ -1170,7 +1154,6 @@ partially ordered by inclusion.
    for every nonempty chain $\mathcal{C}$ of $\mathcal{F}$ with respect to inclusion.
    Every element of $\mathcal{F}$ contains a minimal element of $\mathcal{F}$.
 
-The existence of a maximal element in the first part is Theorem 5.4 of {cite}`Jech2003`.
 :::
 
 :::{prf:proof}
@@ -1214,22 +1197,52 @@ maximal element $M$ of $\mathcal{F}$. A chain of $P$ that contains $M$ contains 
 it belongs to $\mathcal{F}$ and is equal to $M$.
 :::
 
-:::{prf:remark} History and the axiom of choice
+:::{prf:remark} Equivalents of the axiom of choice
 :label: rem-ordinals-history
 
-According to the historical notes of Chapters 2 and 5 of {cite}`Jech2003`, the theory of
-well-ordered sets was developed by Cantor, who also introduced transfinite induction,
-and the idea of identifying an ordinal with the set of the smaller ordinals is due to
-Zermelo and von Neumann. In 1923 von Neumann took this as the basis of his definition of the ordinals, and
-proved that every well-ordered set is isomorphic to exactly one of them
-(p. 199 and no. 17, p. 207 of {cite}`vonNeumann1923`). Zermelo formulated the axiom of choice and proved the
-well-ordering theorem with it in 1904. Zorn's lemma is the principle of Zorn's paper of
-1935, and Kuratowski had stated a related principle in 1922. Hausdorff proved in his
-book of 1914 that every partially ordered set has a maximal chain. On the basis of the
+On the basis of the
 other axioms of set theory each of the statements of {prf:ref}`thm-well-ordering` and
-{prf:ref}`thm-zorn-lemma` is equivalent to the axiom of choice
-(remark after Theorem 5.1 and Exercise 5.5 of {cite}`Jech2003`).
+{prf:ref}`thm-zorn-lemma` is equivalent to the axiom of choice.
 :::
+
+% history
+
+Cantor introduced the transfinite ordinals in 1883 as new numbers, generated by two principles:
+every number has a successor, and every sequence of numbers without a last element is followed
+by a next number {cite:p}`Cantor1883`. Each of them expresses the type of order of the
+well-ordered set of its predecessors. The theory of well-ordered sets, which includes
+transfinite induction, is due to Cantor (p. 26 of {cite}`Jech2003`). It was presented in full in
+1897: Cantor defined the ordinals as the order types of well-ordered sets, compared two
+well-ordered sets by means of their initial segments, and treated sums and products of ordinals
+and the powers of $\omega$ {cite:p}`Cantor1897`. In the same year Burali-Forti derived a
+contradiction from the comparability of the order types of the “perfectly ordered” classes, a
+wider notion than that of a well-ordered set {cite:p}`BuraliForti1897`. The argument that the
+ordinals do not form a set ({prf:ref}`thm-burali-forti`) is named after Burali-Forti; Cantor
+described it in a letter to Dedekind in 1899.
+
+Jacobsthal determined in 1907 the ordinals that commute with a given one under addition,
+multiplication or exponentiation {cite:p}`Jacobsthal1907`, and in 1909 founded the arithmetic of
+ordinals on transfinite recursion alone, without reference to ordered sets
+{cite:p}`Jacobsthal1909`. Veblen studied the continuous increasing functions of ordinals, which
+are now called normal functions {cite:p}`Veblen1908`. The identification of an ordinal with the
+set of the smaller ordinals is due to Zermelo and von Neumann (p. 26 of {cite}`Jech2003`). It
+was published by von Neumann in 1923, in order to avoid the notion of an order type, which von
+Neumann found vague, with the proof that every well-ordered set is isomorphic to exactly one
+ordinal (p. 199 and no. 17, p. 207 of {cite}`vonNeumann1923`).
+
+Cantor regarded it as a law of thought that every set can be well-ordered. Zermelo proved it in
+1904 from the axiom of choice, which was formulated there for this purpose
+{cite:p}`Zermelo1904`. Principles that yield maximal elements directly came later. Hausdorff
+proved in the book of 1914 that every partially ordered set has a maximal chain (pp. 140–141 of
+{cite}`Hausdorff1914`), and Kuratowski stated a related principle in 1922
+{cite:p}`Kuratowski1922`. Zorn's paper of 1935 applied such a principle, for sets of sets that
+are closed under unions of chains, to prove theorems of algebra {cite:p}`Zorn1935`.
+
+The text follows Chapters 2 and 5 of Jech's book {cite:p}`Jech2003`, in which $0$ counts as a
+limit ordinal and the power $0^\lambda$ is defined as described in
+{prf:ref}`rem-ordinal-power-zero`. For subsets of a regular uncountable cardinal in place of
+$\mathrm{Ord}$ the third part of {prf:ref}`prop-enumerating-function` is stated in Chapter 8 of
+{cite}`Jech2003`, after Lemma 8.2.
 
 % formalisation-note
 

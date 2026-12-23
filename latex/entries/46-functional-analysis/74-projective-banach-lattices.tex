@@ -4,15 +4,12 @@ Let $J$ be a closed ideal of a Banach lattice $E$, and let $T\colon A\to E/J$ be
 homomorphism. Is there a lattice homomorphism $S\colon A\to E$ such that $T$ is the composition
 of $S$ and the quotient map, and how small can its norm be? A Banach lattice $A$ is
 $1^+$-projective if there is always a lift $S$ whose norm is arbitrarily close to the norm of
-$T$. De Pagter and Wickstead introduced this property and proved it for free Banach lattices and
-for finite-dimensional Banach lattices \cite{DePagterWickstead2015}. Avil\'es,
-Mart\'inez-Cervantes and Rodr\'iguez Abell\'an characterised the $1^+$-projective spaces $C(K)$
-and showed that for $A=\ell^p$ with $1<p<\infty$ there is no constant $\lambda$ such that a lift
-with $\|S\|\leq\lambda\|T\|$ always exists \cite{AvilesMartinezCervantesRodriguezAbellan2020}.
-Kania and Niwi\'nski introduced semiprojective Banach lattices \cite{KaniaNiwinski2026}. Here
-$E$ is separable, $J$ is the closure of the union of an increasing sequence of closed ideals
-$I_n$, and only a lift to one of the quotients $E/I_n$ is required. Their definition is modelled
-on semiprojective $C^*$-algebras.
+$T$. Free Banach lattices and finite-dimensional Banach lattices have this property. For
+$A=\ell^p$ with $1<p<\infty$ there is no constant $\lambda$ such that a lift with
+$\|S\|\leq\lambda\|T\|$ always exists. In the definition of semiprojective Banach lattices $E$ is
+separable, $J$ is the closure of the union of an increasing sequence of closed ideals $I_n$, and
+only a lift to one of the quotients $E/I_n$ is required. This definition is modelled on
+semiprojective $C^*$-algebras.
 
 We show that the semiprojective Banach lattices are those that have the lifting property of
 $1^+$-projective Banach lattices with respect to separable Banach lattices $E$
@@ -21,10 +18,7 @@ semiprojective if and only if it is $1^+$-projective
 (Corollary~\ref{cor:separable-semiprojective}). It follows that $\ell^1$-sums of arbitrary
 families of semiprojective Banach lattices are semiprojective (Theorem~\ref{thm:ell-one-sums}),
 while the direct sum of $\ell^1$ and $\mathbb{R}$ with the maximum norm is not
-(Theorem~\ref{thm:maximum-sums}). These results are from the preprint
-\cite{LupiniSemiprojectivity2026} of Lupini. The second version of the preprint
-\cite{KaniaNiwinski2026} contains special cases of the result on $\ell^1$-sums and a more
-general form of the result on maximum norms. Neither preprint has been refereed.
+(Theorem~\ref{thm:maximum-sums}).
 
 All vector spaces are real, $\mathbb{N}=\{1,2,\dots\}$, and $e_\gamma$ is the element of
 $c_0(\Gamma)$ or $\ell^p(\Gamma)$ with the coordinate $1$ at $\gamma$ and $0$ elsewhere. Lattice
@@ -47,6 +41,8 @@ following definitions could also be formulated with quotients $E/J$.
 
 \begin{definition}[Projective Banach lattices]\label{def:projective-banach-lattice}
 \uses{def:lattice-quotient-map}
+\source{\cite[Definition~1.1]{AvilesMartinezCervantesRodriguezAbellan2020};
+  \cite[Definition~2.2]{KaniaNiwinski2026}; \cite[Definition~10.1]{DePagterWickstead2015}}
 Let $\lambda>1$. A Banach lattice $A$ is \emph{$\lambda$-projective} if for every lattice
 quotient map $q\colon E\to F$ and every lattice homomorphism $T\colon A\to F$ there is a lattice
 homomorphism $S\colon A\to E$ with $qS=T$ and $\|S\|\leq\lambda\|T\|$. A lattice homomorphism
@@ -55,21 +51,19 @@ $S\colon A\to E$ with $qS=T$ is called a \emph{lift} of $T$ along $q$. The Banac
 separable. It is \emph{$1^+$-projective} if it is $\lambda$-projective for every $\lambda>1$,
 and \emph{$\infty$-projective} if it is $\lambda$-projective for some $\lambda>1$. The terms
 \emph{$1^+$-projective for separable Banach lattices} and \emph{$\infty$-projective for
-separable Banach lattices} are defined in the same way. See
-\cite[Definition~1.1]{AvilesMartinezCervantesRodriguezAbellan2020} and
-\cite[Definition~2.2]{KaniaNiwinski2026}. The $1^+$-projective Banach lattices are called
-projective in \cite[Definition~10.1]{DePagterWickstead2015}.
+separable Banach lattices} are defined in the same way. Elsewhere the $1^+$-projective Banach
+lattices are also called projective.
 \end{definition}
 
 For example, $\mathbb{R}$ is $1^+$-projective. If $T\colon\mathbb{R}\to F$ is a lattice
 homomorphism and $\lambda>1$, then $u=T1\geq0$, there is an $x\in E$ with $qx=u$ and
 $\|x\|\leq\lambda\|u\|$, and $S1=x^+$ defines a lift. One cannot take $\lambda=1$ here, because
 the infimum that defines the norm of a quotient $E/J$ need not be attained. All
-finite-dimensional Banach lattices are $1^+$-projective
-\cite[Theorem~11.1]{DePagterWickstead2015}.
+finite-dimensional Banach lattices are $1^+$-projective.
 
 \begin{lemma}\label{lem:separable-quotient}
 \uses{def:lattice-quotient-map, def:projective-banach-lattice}
+\source{\cite[Lemma~3.1 and Proposition~3.2]{KaniaNiwinski2026}}
 \begin{enumerate}
 \item Let $q\colon E\to F$ be a contractive lattice homomorphism between Banach lattices such
 that the image of the open unit ball of $E$ is dense in the open unit ball of $F$. Then $q$ is a
@@ -80,7 +74,6 @@ restricts to a lattice quotient map of $E_0$ onto $F_0$.
 \item Let $\lambda>1$. A separable Banach lattice is $\lambda$-projective if and only if it is
 $\lambda$-projective for separable Banach lattices.
 \end{enumerate}
-See \cite[Lemma~3.1 and Proposition~3.2]{KaniaNiwinski2026}.
 \end{lemma}
 
 \begin{proof}
@@ -103,13 +96,13 @@ Then $T$ has a lift $A\to E_0$ of norm at most $\lambda\|T\|$.
 
 \begin{lemma}\label{lem:projective-retract}
 \uses{def:projective-banach-lattice}
+\source{\cite[Corollary~10.7]{DePagterWickstead2015}}
 Let $A$ and $P$ be Banach lattices, let $i\colon A\to P$ and $r\colon P\to A$ be lattice
 homomorphisms with $ri=\mathrm{id}_A$, and let $\lambda>1$. If $P$ is $\lambda$-projective, then
 for every lattice quotient map $q\colon E\to F$ and every lattice homomorphism $T\colon A\to F$
 there is a lattice homomorphism $S\colon A\to E$ with $qS=T$ and
 $\|S\|\leq\lambda\|i\|\,\|r\|\,\|T\|$. If $P$ is $\lambda$-projective for separable Banach
-lattices, the same is true whenever $E$ is separable. See
-\cite[Corollary~10.7]{DePagterWickstead2015}.
+lattices, the same is true whenever $E$ is separable.
 \end{lemma}
 
 \begin{proof}
@@ -119,8 +112,9 @@ Let $S'\colon P\to E$ be a lift of $Tr$ with $\|S'\|\leq\lambda\|Tr\|$ and $S=S'
 In particular, if $A$ is $\infty$-projective, then so is $A$ with any equivalent lattice norm.
 This is not true for $1^+$-projective Banach lattices (Corollary~\ref{cor:ell-one-maximum-sum}).
 
-\begin{proposition}[De Pagter--Wickstead]\label{prop:free-projective}
+\begin{proposition}[Projectivity of free Banach lattices]\label{prop:free-projective}
 \uses{def:projective-banach-lattice, def:free-banach-lattice, def:lattice-quotient-map}
+\source{\cite[Propositions~6.8 and~10.2 and Corollary~10.4]{DePagterWickstead2015}}
 \begin{enumerate}
 \item The free Banach lattice $\mathrm{FBL}^{(1)}[\ell^1(\Gamma)]$ is $1^+$-projective for every
 non-empty set $\Gamma$.
@@ -129,7 +123,6 @@ a lattice quotient map of $\mathrm{FBL}^{(1)}[\ell^1(\Gamma)]$ onto $A$.
 \item If $A$ is an $\infty$-projective Banach lattice, then the lattice homomorphisms
 $A\to\mathbb{R}$ separate the points of $A$.
 \end{enumerate}
-See \cite[Propositions~6.8 and~10.2 and Corollary~10.4]{DePagterWickstead2015}.
 \end{proposition}
 
 \begin{proof}
@@ -157,27 +150,27 @@ $Sx$ has a nonzero value at some point. The composition of $S$ and the evaluatio
 is a lattice homomorphism $A\to\mathbb{R}$ that does not vanish at $x$.
 \end{proof}
 
-De Pagter and Wickstead define the free Banach lattice over a set $\Gamma$. It is
-$\mathrm{FBL}^{(1)}[\ell^1(\Gamma)]$, since the maps of $\Gamma$ into the closed unit ball of a
-Banach lattice correspond to the contractions on $\ell^1(\Gamma)$.
+The free Banach lattice over a set $\Gamma$ is $\mathrm{FBL}^{(1)}[\ell^1(\Gamma)]$, since the
+maps of $\Gamma$ into the closed unit ball of a Banach lattice correspond to the contractions on
+$\ell^1(\Gamma)$.
 
 \begin{definition}\label{def:absolute-neighbourhood-retract}
+\source{\cite[Definition~3.1]{AvilesMartinezCervantesRodriguezAbellan2020}}
 A compact Hausdorff space $K$ is an \emph{absolute neighbourhood retract} if for every compact
 Hausdorff space $L$ that contains $K$ as a subspace there are an open set $U\subseteq L$ with
-$K\subseteq U$ and a continuous map $r\colon U\to K$ with $r(t)=t$ for all $t\in K$
-\cite[Definition~3.1]{AvilesMartinezCervantesRodriguezAbellan2020}.
+$K\subseteq U$ and a continuous map $r\colon U\to K$ with $r(t)=t$ for all $t\in K$.
 \end{definition}
 
-\begin{theorem}[De Pagter--Wickstead; Avil\'es et al.]\label{thm:projective-continuous-functions}
+\begin{theorem}[Projective lattices of continuous functions]\label{thm:projective-continuous-functions}
 \uses{def:projective-banach-lattice, def:absolute-neighbourhood-retract, ex:banach-lattices}
+\source{\cite[Proposition~11.7]{DePagterWickstead2015};
+  \cite[Theorem~1.4]{AvilesMartinezCervantesRodriguezAbellan2020}}
 For a non-empty compact Hausdorff space $K$ the following are equivalent.
 \begin{enumerate}
 \item $C(K)$ is $1^+$-projective.
 \item $C(K)$ is $\infty$-projective.
 \item $K$ is an absolute neighbourhood retract.
 \end{enumerate}
-That (1) implies (3) is \cite[Proposition~11.7]{DePagterWickstead2015}, and that (3) implies (1)
-is \cite[Theorem~1.4]{AvilesMartinezCervantesRodriguezAbellan2020}.
 \end{theorem}
 
 \begin{proof}
@@ -225,6 +218,7 @@ a continuous map $r\colon W\to K$ with $r(t)=t$ for $t\in K$.
 
 \begin{example}\label{ex:convergent-sequences-not-projective}
 \uses{thm:projective-continuous-functions, def:vector-lattice-ideal, ex:quotient-continuous-functions, def:absolute-neighbourhood-retract}
+\source{\cite[Corollaries~11.5 and~11.6]{DePagterWickstead2015}}
 By Tietze's extension theorem $[0,1]$ is an absolute neighbourhood retract, so $C([0,1])$ is
 $1^+$-projective. The space $c$ of convergent sequences is isometrically lattice isomorphic to
 $C(K)$, where $K=\{0\}\cup\{\frac1n:n\in\mathbb{N}\}$. It is not $\infty$-projective. Otherwise
@@ -233,12 +227,12 @@ $r(t)=t$ for $t\in K$. It would be constant on an interval $[0,\delta]\subseteq 
 $\delta>0$, because the connected subsets of $K$ have at most one point, and this is impossible.
 On the other hand, $c$ is isometrically lattice isomorphic to the quotient of $C([0,1])$ by the
 closed ideal of the functions that vanish on $K$. So quotients of $1^+$-projective Banach
-lattices by closed ideals need not be $\infty$-projective. See \cite[Corollaries~11.5
-and~11.6]{DePagterWickstead2015}.
+lattices by closed ideals need not be $\infty$-projective.
 \end{example}
 
-\begin{proposition}[Avil\'es--Mart\'inez-Cervantes--Rodr\'iguez Abell\'an]\label{prop:ell-one-subsequence}
+\begin{proposition}[Subsequences with a lower $\ell^1$-estimate]\label{prop:ell-one-subsequence}
 \uses{def:projective-banach-lattice, ex:sequence-spaces}
+\source{\cite[Theorem~1.2]{AvilesMartinezCervantesRodriguezAbellan2020}}
 Let $\lambda>1$, and let $A$ be a Banach lattice that is $\lambda$-projective for separable
 Banach lattices. Let $T\colon A\to c_0$ be a lattice homomorphism, and let $x_1,x_2,\dots$ be
 pairwise disjoint elements of $A_+$ such that the $n$-th coordinate of $Tx_n$ is at least $1$
@@ -246,14 +240,11 @@ for every $n$. Then there are $n_1<n_2<\cdots$ with
 \[
  \Bigl\|\sum_{i=1}^Na_ix_{n_i}\Bigr\|\geq\frac{1}{2\lambda\|T\|}\sum_{i=1}^N|a_i|\qquad(N\in\mathbb{N},\ a_1,\dots,a_N\in\mathbb{R}).
 \]
-This is a version of \cite[Theorem~1.2]{AvilesMartinezCervantesRodriguezAbellan2020}, which
-concerns $\infty$-projective Banach lattices and bounded sequences $(x_n)$ with $Tx_n=e_n$ that
-need not be disjoint.
 \end{proposition}
 
 \begin{proof}
 \uses{lem:separable-quotient, prop:vector-lattice-rules}
-For disjoint sequences there is a direct argument. We construct a lattice quotient map
+We construct a lattice quotient map
 $q\colon E\to c_0$. A sequence $(n_1,k_1),\dots,(n_N,k_N)$ in $\mathbb{N}\times\mathbb{N}$ is
 called \emph{admissible} if $n_i<n_{i+1}$ and $k_i\leq n_{i+1}$ for $1\leq i<N$. For a function
 $f\colon\mathbb{N}\times\mathbb{N}\to\mathbb{R}$ let $\|f\|$ be the supremum of the sums
@@ -285,10 +276,10 @@ disjoint, and the sequence of the pairs $(n_i,k(n_i))$ with $i\leq N$ is admissi
 
 \begin{corollary}\label{cor:sequence-lattices-not-projective}
 \uses{def:projective-banach-lattice, ex:sequence-spaces}
+\source{\cite[Theorem~1.2]{AvilesMartinezCervantesRodriguezAbellan2020};
+  see also \cite[Corollary~5.2]{KaniaNiwinski2026}}
 Let $\Gamma$ be an infinite set and $1<p<\infty$. The Banach lattices $c_0(\Gamma)$ and
-$\ell^p(\Gamma)$ are not $\infty$-projective, not even for separable Banach lattices. See
-\cite[Theorem~1.2]{AvilesMartinezCervantesRodriguezAbellan2020}, and
-\cite[Corollary~5.2]{KaniaNiwinski2026} for a related result.
+$\ell^p(\Gamma)$ are not $\infty$-projective, not even for separable Banach lattices.
 \end{corollary}
 
 \begin{proof}
@@ -301,15 +292,15 @@ $N^{1/p}$ in $\ell^p(\Gamma)$.
 
 \begin{example}\label{ex:sublattices-not-projective}
 \uses{cor:sequence-lattices-not-projective, ex:convergent-sequences-not-projective, thm:kakutani-am, prop:positive-operators}
+\source{\cite[p.~140]{DePagterWickstead2015}}
 \emph{Closed vector sublattices of $1^+$-projective Banach lattices need not be
 $\infty$-projective.} For $n\in\mathbb{N}$ let $b_n\in C([0,1])$ be a function with values in
 $[0,1]$ that vanishes outside $(\frac1{n+1},\frac1n)$ and has the value $1$ at some point. Then
 $a\mapsto\sum_na_nb_n$ is an isometric lattice homomorphism of $c_0$ into $C([0,1])$. The space
 $C([0,1])$ is $1^+$-projective, and $c_0$ is not $\infty$-projective.
 
-De Pagter and Wickstead illustrate this statement by the space $c$ and the map of $c$ into
-$C([0,1])$ whose values are affine on the intervals $[\frac1{n+1},\frac1n]$
-\cite[p.~140]{DePagterWickstead2015}. This map is not a lattice homomorphism, since the maximum
+The space $c$ does not give an example in $C([0,1])$. The map of $c$ into $C([0,1])$ whose values
+are affine on the intervals $[\frac1{n+1},\frac1n]$ is not a lattice homomorphism, since the maximum
 of two affine functions need not be affine. In fact $c$ is not lattice isomorphic to a closed
 vector sublattice of $C([0,1])$. Otherwise there would be a lattice homomorphism
 $S\colon c\to C([0,1])$ and a $\delta>0$ with $\|Sx\|\geq\delta\|x\|$ for all $x\in c$. Let $w$
@@ -327,6 +318,7 @@ are infinitely many such $n$.
 
 \begin{definition}[Semiprojective, $\ell$-open and $\ell$-closed Banach lattices]\label{def:semiprojective-banach-lattice}
 \uses{def:lattice-quotient-map, prop:lattice-quotients, prop:lattice-norm}
+\source{\cite[Definition~2.1]{KaniaNiwinski2026}; \cite[Definition~7.1]{KaniaNiwinski2026}}
 Let $A$ be a Banach lattice.
 \begin{enumerate}
 \item $A$ is \emph{semiprojective} if the following holds. Let $B$ be a separable Banach
@@ -334,26 +326,27 @@ lattice, $I_1\subseteq I_2\subseteq\cdots$ closed ideals of $B$, $I$ the closure
 $\bigcup_nI_n$, and $\pi_n\colon B/I_n\to B/I$ the canonical map. For every contractive lattice
 homomorphism $T\colon A\to B/I$ there is an $n\in\mathbb{N}$ such that for every $\varepsilon>0$
 there is a lattice homomorphism $S\colon A\to B/I_n$ with $\pi_nS=T$ and
-$\|S\|\leq1+\varepsilon$ \cite[Definition~2.1]{KaniaNiwinski2026}.
+$\|S\|\leq1+\varepsilon$.
 \item Let $q\colon E\to F$ be a lattice quotient map. A contractive lattice homomorphism
 $T\colon A\to F$ is \emph{$1^+$-liftable} along $q$ if for every $\varepsilon>0$ there is a
 lattice homomorphism $S\colon A\to E$ with $qS=T$ and $\|S\|\leq1+\varepsilon$. The Banach
 lattice $A$ is \emph{$\ell$-open} if for every lattice quotient map $q\colon E\to F$ with $E$
 separable the set of the $1^+$-liftable maps is open in the set of all contractive lattice
 homomorphisms $A\to F$, with the topology of pointwise convergence in the norm of $F$. It is
-\emph{$\ell$-closed} if these sets are closed \cite[Definition~7.1]{KaniaNiwinski2026}.
+\emph{$\ell$-closed} if these sets are closed.
 \end{enumerate}
 \end{definition}
 
-In (1) the number $n$ must not depend on $\varepsilon$, and $A$ need not be separable. The
-corresponding notions for $C^*$-algebras are older. For a compact metrisable space $K$ the
+In (1) the number $n$ must not depend on $\varepsilon$, and $A$ need not be separable. There are
+corresponding notions for $C^*$-algebras. For a compact metrisable space $K$ the
 $C^*$-algebra of the continuous complex functions on $K$ is semiprojective if and only if it is
 $\ell$-open, and if and only if $K$ is an absolute neighbourhood retract of covering dimension
-at most $1$ \cite[Theorem~5.3]{OyetunbiTikuisis2026}. Every $\ell$-open $C^*$-algebra is
-$\ell$-closed \cite[Corollary~3.12]{OyetunbiTikuisis2026}.
+at most $1$. Every $\ell$-open $C^*$-algebra is $\ell$-closed.
 
-\begin{theorem}[Lupini]\label{thm:semiprojective-characterisation}
+\begin{theorem}[Characterisation of semiprojective Banach lattices]\label{thm:semiprojective-characterisation}
 \uses{def:semiprojective-banach-lattice, def:projective-banach-lattice}
+\source{\cite[Theorem~1.1]{LupiniSemiprojectivity2026};
+  \cite[Theorem~7.2]{KaniaNiwinski2026}}
 For a Banach lattice $A$ the following are equivalent.
 \begin{enumerate}
 \item $A$ is semiprojective.
@@ -364,9 +357,7 @@ Definition~\ref{def:semiprojective-banach-lattice}(1). For every contractive lat
 homomorphism $T\colon A\to B/I$ and every $\varepsilon>0$ there are an $n\in\mathbb{N}$ and a
 lattice homomorphism $S\colon A\to B/I_n$ with $\pi_nS=T$ and $\|S\|\leq1+\varepsilon$.
 \end{enumerate}
-If these conditions hold, then $A$ is $\ell$-closed. See
-\cite[Theorem~1.1]{LupiniSemiprojectivity2026}. The equivalence of (2) and (3) is also
-\cite[Theorem~7.2]{KaniaNiwinski2026}.
+If these conditions hold, then $A$ is $\ell$-closed.
 \end{theorem}
 
 \begin{proof}
@@ -401,18 +392,17 @@ $1\in Z$, and $T$ is $1^+$-liftable. By multiplication with positive numbers we 
 The proof that (4) implies (2) uses the following construction. A lattice quotient map $E\to F$
 with $E$ separable is represented by a sequence $(I_n)$ as in
 Definition~\ref{def:semiprojective-banach-lattice}(1), such that lifts to $B/I_n$ give lifts to
-$E$ without an increase of the norm. Kania and Niwi\'nski use a lattice of continuous functions
-$[0,1]\to E$ for this purpose. The norm of the lift to $E$ obtained in this way depends on $n$
-\cite[Proposition~3.3]{KaniaNiwinski2026}.
+$E$ without an increase of the norm. One can also use a lattice of continuous functions
+$[0,1]\to E$ for this purpose, but the norm of the lift to $E$ obtained in this way depends on $n$.
 
 \begin{lemma}\label{lem:lattice-multipliers}
 \uses{def:vector-lattice-ideal, def:regular-operator, prop:principal-ideals, thm:kakutani-am}
+\source{\cite[Lemma~2.2]{KaltonSaab1985}}
 Let $E$ be a Banach lattice, $h\in E_+$ with $h\neq0$, and $H$ the closure of $E_h$. Identify
 $E_h$ with a space $C(K)$ such that $h$ is the constant function $1$
 (Proposition~\ref{prop:principal-ideals} and Theorem~\ref{thm:kakutani-am}). For every
 $w\in C(K)$ with $0\leq w\leq1$ the map $f\mapsto wf$ of $C(K)$ extends uniquely to a continuous
-map $M_w\colon H\to H$. It is a lattice homomorphism, and $|M_wx|\leq|x|$ for all $x\in H$. See
-\cite[Lemma~2.2]{KaltonSaab1985}.
+map $M_w\colon H\to H$. It is a lattice homomorphism, and $|M_wx|\leq|x|$ for all $x\in H$.
 \end{lemma}
 
 \begin{proof}
@@ -422,11 +412,12 @@ $f\mapsto wf$ extends to a linear contraction $M_w$ of $H$. The lattice operatio
 continuous and $E_+$ is closed, so $M_w|x|=|M_wx|\leq|x|$ for all $x\in H$.
 \end{proof}
 
-\begin{lemma}[Lupini]\label{lem:ideal-cutoffs}
+\begin{lemma}[Cut-off maps for an ideal]\label{lem:ideal-cutoffs}
 \uses{def:vector-lattice-ideal, def:regular-operator}
+\source{\cite[Lemma~2.1]{LupiniSemiprojectivity2026}}
 Let $J$ be a closed ideal of a separable Banach lattice $E$. There are lattice homomorphisms
 $M_n\colon E\to E$, $n\in\mathbb{N}$, such that $|M_nx|\leq|x|$ and $x-M_nx\in J$ for all
-$x\in E$, and $\|M_nx\|\to0$ for all $x\in J$. See \cite[Lemma~2.1]{LupiniSemiprojectivity2026}.
+$x\in E$, and $\|M_nx\|\to0$ for all $x\in J$.
 \end{lemma}
 
 \begin{proof}
@@ -443,13 +434,13 @@ $t(1-nt)^+\leq\frac1{4n}$, so $0\leq M_nj\leq\frac1{4n}v$. Hence $\|M_nx\|\to0$ 
 $x\in J_j$, and for all $x\in J$, because the maps $M_n$ are contractions.
 \end{proof}
 
-\begin{proposition}[Lupini]\label{prop:quotient-tower}
+\begin{proposition}[Quotient maps and increasing sequences of ideals]\label{prop:quotient-tower}
 \uses{def:lattice-quotient-map, def:semiprojective-banach-lattice}
+\source{\cite[Proposition~2.2]{LupiniSemiprojectivity2026}}
 Let $q\colon E\to F$ be a lattice quotient map with $E$ separable. There are $B$, $I_n$, $I$ and
 $\pi_n$ as in Definition~\ref{def:semiprojective-banach-lattice}(1), an isometric lattice
 isomorphism $V$ of $F$ onto $B/I$, and for every $n$ a contractive lattice homomorphism
-$p_n\colon B/I_n\to E$ with $Vqp_n=\pi_n$. See
-\cite[Proposition~2.2]{LupiniSemiprojectivity2026}.
+$p_n\colon B/I_n\to E$ with $Vqp_n=\pi_n$.
 \end{proposition}
 
 \begin{proof}
@@ -473,10 +464,10 @@ lattice homomorphism that vanishes on $I_n$, so it induces a contractive lattice
 $p_n\colon B/I_n\to E$. For $b=Dx+z\in B$ we have $Vqp_n(b+I_n)=V(qx)=b+I=\pi_n(b+I_n)$.
 \end{proof}
 
-\begin{corollary}[Lupini]\label{cor:separable-semiprojective}
+\begin{corollary}[Separable semiprojective Banach lattices]\label{cor:separable-semiprojective}
 \uses{def:semiprojective-banach-lattice, def:projective-banach-lattice}
-A separable Banach lattice is semiprojective if and only if it is $1^+$-projective
-\cite[Corollary~1.2]{LupiniSemiprojectivity2026}.
+\source{\cite[Corollary~1.2]{LupiniSemiprojectivity2026}}
+A separable Banach lattice is semiprojective if and only if it is $1^+$-projective.
 \end{corollary}
 
 \begin{proof}
@@ -485,21 +476,15 @@ This follows from Theorem~\ref{thm:semiprojective-characterisation} and
 Lemma~\ref{lem:separable-quotient}(3).
 \end{proof}
 
-Kania and Niwi\'nski asked in the first version of \cite{KaniaNiwinski2026} whether
-semiprojective Banach lattices are the same as $\ell$-open ones (Question~5.1), and whether
-separable semiprojective Banach lattices are $1^+$-projective (Question~5.2, and Question~8.1 in
-the second version). Theorem~\ref{thm:semiprojective-characterisation} and
-Corollary~\ref{cor:separable-semiprojective} give positive answers.
-
-The first version of \cite{Niwinski2026} contains another definition of semiprojectivity, for
-separable Banach lattices $A$ (Definition~6.2 there). The Banach lattice $B$ is arbitrary, and
-$n$ may depend on $\varepsilon$. By Theorem~\ref{thm:semiprojective-characterisation}(4) and
+For separable Banach lattices $A$ there is another definition of semiprojectivity. The Banach
+lattice $B$ is arbitrary, and $n$ may depend on $\varepsilon$. By
+Theorem~\ref{thm:semiprojective-characterisation}(4) and
 Corollary~\ref{cor:separable-semiprojective} this definition is equivalent to the one used here,
-since $1^+$-projective Banach lattices have lifts to $B$ itself
-\cite[Remark~3.2]{LupiniSemiprojectivity2026}.
+since $1^+$-projective Banach lattices have lifts to $B$ itself.
 
-\begin{corollary}[Kania--Niwi\'nski]\label{cor:semiprojective-examples}
+\begin{corollary}[Semiprojectivity of classical Banach lattices]\label{cor:semiprojective-examples}
 \uses{def:semiprojective-banach-lattice, def:absolute-neighbourhood-retract, ex:banach-lattices, ex:sequence-spaces}
+\source{\cite[Theorem~6.3 and Corollaries~3.6, 5.2 and~5.7]{KaniaNiwinski2026}}
 \begin{enumerate}
 \item Let $K$ be a non-empty compact metrisable space. Then $C(K)$ is semiprojective if and only
 if $K$ is an absolute neighbourhood retract.
@@ -509,7 +494,6 @@ are not semiprojective.
 $A\to\mathbb{R}$ separate the points of $A$. So $L^p([0,1])$ is not semiprojective for
 $1\leq p<\infty$.
 \end{enumerate}
-See \cite[Theorem~6.3 and Corollaries~3.6, 5.2 and~5.7]{KaniaNiwinski2026}.
 \end{corollary}
 
 \begin{proof}
@@ -544,10 +528,10 @@ elements. So one needs lifts with disjoint ranges.
 
 \begin{lemma}\label{lem:disjoint-representatives}
 \uses{def:vector-lattice-ideal, def:banach-lattice}
+\source{\cite[Theorem~9.2]{DePagterWickstead2015}}
 Let $J$ be a closed ideal of a Banach lattice $E$, and let $h_1,h_2,\dots\in E_+$ satisfy
 $h_i\wedge h_l\in J$ for $i\neq l$. Then there are pairwise disjoint elements $c_1,c_2,\dots$ of
-$E$ with $0\leq c_i\leq h_i$ and $h_i-c_i\in J$ for all $i$. This is a form of
-\cite[Theorem~9.2]{DePagterWickstead2015}.
+$E$ with $0\leq c_i\leq h_i$ and $h_i-c_i\in J$ for all $i$.
 \end{lemma}
 
 \begin{proof}
@@ -565,19 +549,18 @@ $l\neq i$.
 
 It follows that every sequence $(y_i)$ of pairwise disjoint elements of $E/J$ can be lifted to a
 sequence of pairwise disjoint elements of $E$. If $x_i\in E$ is mapped to $y_i$, one can apply
-the lemma to $h_i=|x_i|$ and take $(x_i^+\wedge c_i)-(x_i^-\wedge c_i)$ as a lift of $y_i$. De
-Pagter and Wickstead construct the lifts one after the other.
+the lemma to $h_i=|x_i|$ and take $(x_i^+\wedge c_i)-(x_i^-\wedge c_i)$ as a lift of $y_i$.
 
-\begin{lemma}[Lupini]\label{lem:disjoint-ranges}
+\begin{lemma}[Lifts with disjoint ranges]\label{lem:disjoint-ranges}
 \uses{def:regular-operator, def:lattice-quotient-map, def:am-space}
+\source{\cite[Lemma~4.1]{LupiniSemiprojectivity2026};
+  see also \cite[the proof of Theorem~11.11]{DePagterWickstead2015}}
 Let $q\colon E\to F$ be a lattice quotient map, and let $S_i\colon A_i\to E$, $i\in\mathbb{N}$,
 be lattice homomorphisms on Banach lattices $A_i$ such that $qS_ix\perp qS_ly$ for $i\neq l$,
 $x\in A_i$ and $y\in A_l$. Suppose that $E$ is separable, or that $(A_i)_+$ has a quasi-interior
 point for every $i$. Then there are lattice homomorphisms $R_i\colon A_i\to E$ with $qR_i=qS_i$
 and $|R_ix|\leq|S_ix|$ for all $x\in A_i$, such that $R_ix\perp R_ly$ for $i\neq l$, $x\in A_i$
-and $y\in A_l$. In particular $\|R_i\|\leq\|S_i\|$. For separable $E$ this is
-\cite[Lemma~4.1]{LupiniSemiprojectivity2026}; compare the proof of
-\cite[Theorem~11.11]{DePagterWickstead2015}.
+and $y\in A_l$. In particular $\|R_i\|\leq\|S_i\|$.
 \end{lemma}
 
 \begin{proof}
@@ -601,15 +584,15 @@ $E_{c_i}$ and $E_{c_l}$ are disjoint, and so are the elements of their closures.
 
 \begin{theorem}\label{thm:ell-one-sums}
 \uses{def:projective-banach-lattice, def:semiprojective-banach-lattice, def:lattice-direct-sums, def:am-space}
+\source{\cite[Theorem~11.11]{DePagterWickstead2015};
+  \cite[Theorem~4.2]{LupiniSemiprojectivity2026}}
 Let $(A_\gamma)_{\gamma\in\Gamma}$ be a non-empty family of Banach lattices and
 $A=(\bigoplus_{\gamma\in\Gamma}A_\gamma)_{\ell^1}$.
 \begin{enumerate}
-\item (De Pagter--Wickstead) If $\Gamma$ is countable, every $A_\gamma$ is $1^+$-projective and
+\item If $\Gamma$ is countable, every $A_\gamma$ is $1^+$-projective and
 every cone $(A_\gamma)_+$ has a quasi-interior point, then $A$ is $1^+$-projective.
-\item (Lupini) $A$ is semiprojective if and only if every $A_\gamma$ is semiprojective.
+\item $A$ is semiprojective if and only if every $A_\gamma$ is semiprojective.
 \end{enumerate}
-See \cite[Theorem~11.11]{DePagterWickstead2015} and
-\cite[Theorem~4.2]{LupiniSemiprojectivity2026}.
 \end{theorem}
 
 \begin{proof}
@@ -641,24 +624,17 @@ of $A_\gamma$. So $A_\gamma$ is semiprojective by Lemma~\ref{lem:projective-retr
 Theorem~\ref{thm:semiprojective-characterisation}.
 \end{proof}
 
-Kania and Niwi\'nski proved (2) if $\Gamma$ is finite, and if all $A_\gamma$ are
-$1^+$-projective for separable Banach lattices \cite[Theorems~4.4 and~4.5]{KaniaNiwinski2026}.
-In the first version of \cite{KaniaNiwinski2026} they asked whether semiprojectivity passes to
-finite direct sums with the $\ell^1$-norm or with the maximum norm (Question~5.14), and in the
-second version whether countable $\ell^1$-sums of semiprojective Banach lattices are
-semiprojective \cite[Question~8.2]{KaniaNiwinski2026}. Part (2) answers the questions on
-$\ell^1$-sums, and Theorem~\ref{thm:maximum-sums} the one on the maximum norm. The
-quasi-interior points cannot be omitted in (1). If $\Gamma$ is uncountable, then
-$\mathbb{R}\oplus_1\mathrm{FBL}^{(1)}[\ell^1(\Gamma)]$ is not $1^+$-projective
-\cite[Example~11.12]{DePagterWickstead2015}, but it is semiprojective by (2) and
-Proposition~\ref{prop:free-projective}(1).
+The quasi-interior points cannot be omitted in (1). If $\Gamma$ is uncountable, then
+$\mathbb{R}\oplus_1\mathrm{FBL}^{(1)}[\ell^1(\Gamma)]$ is not $1^+$-projective, but it is
+semiprojective by (2) and Proposition~\ref{prop:free-projective}(1).
 
 \begin{corollary}\label{cor:ell-one-index-set}
 \uses{def:projective-banach-lattice, def:semiprojective-banach-lattice, ex:sequence-spaces}
+\source{\cite[Corollary~10.5 and Theorem~11.11]{DePagterWickstead2015};
+  \cite[Corollary~4.7]{KaniaNiwinski2026}}
 Let $\Gamma$ be a non-empty set. The Banach lattice $\ell^1(\Gamma)$ is semiprojective. It is
 $1^+$-projective if $\Gamma$ is countable, and it is not $\infty$-projective if $\Gamma$ is
-uncountable. See \cite[Corollary~10.5 and Theorem~11.11]{DePagterWickstead2015} and
-\cite[Corollary~4.7]{KaniaNiwinski2026}.
+uncountable.
 \end{corollary}
 
 \begin{proof}
@@ -693,8 +669,10 @@ so is their disjoint union $K\sqcup L$. So $C(K)\oplus_\infty C(L)$ is $1^+$-pro
 $C(K)$ and $C(L)$ are $1^+$-projective (Theorem~\ref{thm:projective-continuous-functions}). This
 is not true for arbitrary Banach lattices.
 
-\begin{theorem}[Lupini; Kania--Niwi\'nski]\label{thm:maximum-sums}
+\begin{theorem}[Sums with the maximum norm]\label{thm:maximum-sums}
 \uses{def:semiprojective-banach-lattice, def:projective-banach-lattice, def:lattice-direct-sums, ex:sequence-spaces, def:regular-operator}
+\source{\cite[Theorem~6.9]{KaniaNiwinski2026};
+  \cite[Theorem~5.2, Proposition~5.4 and Corollary~5.5]{LupiniSemiprojectivity2026}}
 Let $A$ and $A'$ be Banach lattices. Suppose that there are a nonzero lattice homomorphism
 $\varphi\colon A\to\mathbb{R}$, a contractive lattice homomorphism $\varrho\colon A'\to c_0$ and
 elements $x_1,x_2,\dots\in A'_+$ with $\|x_k\|\leq1$ such that the $k$-th coordinate of
@@ -704,10 +682,6 @@ precisely, there are $B$, $I_n$, $I$ and $\pi_n$ as in
 Definition~\ref{def:semiprojective-banach-lattice}(1) and a contractive lattice homomorphism
 $T\colon A\oplus_\infty A'\to B/I$ such that $\|S\|\geq2$ for every $n$ and every positive
 linear map $S\colon A\oplus_\infty A'\to B/I_n$ with $\pi_nS=T$.
-
-That $A\oplus_\infty A'$ is not semiprojective is \cite[Theorem~6.9]{KaniaNiwinski2026}. For
-$A=\mathbb{R}$ and $A'=\ell^1$ see \cite[Theorem~5.2, Proposition~5.4 and
-Corollary~5.5]{LupiniSemiprojectivity2026}.
 \end{theorem}
 
 \begin{proof}
@@ -761,18 +735,17 @@ $1^+$-liftable. So $A\oplus_\infty A'$ is not $\ell$-closed.
 
 The number $2$ in this proof cannot be replaced by a larger one. If $w$ is the constant sequence
 $1$, then $(x,y)\mapsto(\varphi(x)w,\varrho y)$ is a lift of $T$ to $B$ of norm at most $2$. For
-$X=\ell^1\oplus_\infty\mathbb{R}$ Lupini uses the Banach lattice $\ell^1\times c$ with the norm
+$X=\ell^1\oplus_\infty\mathbb{R}$ one can also use the Banach lattice $\ell^1\times c$ with the norm
 $\max\{\|x\|,\sup_k(|x_k|+|u_k|)\}$ instead of $B$. With this choice $T$ is the identity map of
-$X$ \cite[Theorem~5.2]{LupiniSemiprojectivity2026}.
+$X$.
 
-\begin{corollary}[Lupini; Kania--Niwi\'nski]\label{cor:ell-one-maximum-sum}
+\begin{corollary}[The sum of $\ell^1$ and $\mathbb{R}$ with the maximum norm]\label{cor:ell-one-maximum-sum}
 \uses{def:semiprojective-banach-lattice, def:projective-banach-lattice, def:lattice-direct-sums, ex:sequence-spaces}
+\source{\cite[Theorem~5.2, Proposition~5.4 and Corollary~5.5]{LupiniSemiprojectivity2026};
+  \cite[Corollary~6.11]{KaniaNiwinski2026}}
 The Banach lattice $\ell^1\oplus_\infty\mathbb{R}$ is neither semiprojective nor $\ell$-closed.
 It is $\lambda$-projective if and only if $\lambda>2$. The Banach lattice
-$\ell^1\oplus_1\mathbb{R}$, which has an equivalent norm, is $1^+$-projective. See
-\cite[Theorem~5.2, Proposition~5.4 and Corollary~5.5]{LupiniSemiprojectivity2026} and
-\cite[Corollary~6.11]{KaniaNiwinski2026}. The preprint \cite{LupiniSemiprojectivity2026} leaves
-the case $\lambda=2$ open.
+$\ell^1\oplus_1\mathbb{R}$, which has an equivalent norm, is $1^+$-projective.
 \end{corollary}
 
 \begin{proof}
@@ -809,8 +782,10 @@ $(e_k,1)$ has norm $1$, we obtain
 For $k\to\infty$ it follows that $\|S\|\geq2+\sum_l2^{-l}u_l>2$.
 \end{proof}
 
-\begin{corollary}[Lupini; Kania--Niwi\'nski]\label{cor:semiprojective-extensions}
+\begin{corollary}[Extensions of projective Banach lattices]\label{cor:semiprojective-extensions}
 \uses{def:semiprojective-banach-lattice, def:projective-banach-lattice, def:lattice-direct-sums, def:vector-lattice-ideal, prop:lattice-quotients, def:am-space}
+\source{\cite[Corollary~5.3]{LupiniSemiprojectivity2026};
+  \cite[Corollary~6.11]{KaniaNiwinski2026}}
 There are a Banach lattice $X$ that is not semiprojective and a closed ideal $J$ of $X$ with the
 following properties.
 \begin{enumerate}
@@ -819,8 +794,6 @@ following properties.
 map $X\to X/J$ is the identity.
 \item $X$ is isometrically lattice isomorphic to $J\oplus_\infty(X/J)$.
 \end{enumerate}
-See \cite[Corollary~5.3]{LupiniSemiprojectivity2026} and
-\cite[Corollary~6.11]{KaniaNiwinski2026}.
 \end{corollary}
 
 \begin{proof}
@@ -831,15 +804,93 @@ are separable, so their positive cones have quasi-interior points
 (Proposition~\ref{prop:principal-ideals}(4)). The map $a\mapsto(0,a)$ has the property in (2).
 \end{proof}
 
-Corollary~\ref{cor:semiprojective-extensions} gives a negative answer to a question of Kania and
-Niwi\'nski, who asked whether $X$ is semiprojective if $J$ and $X/J$ are semiprojective
-(Question~5.18 in the first version of \cite{KaniaNiwinski2026}). It also gives a negative
-answer to the question of Buskes whether $A\oplus_\infty A'$ is $1^+$-projective if $A$ and $A'$
-are $1^+$-projective and $A_+$ and $A'_+$ have quasi-interior points
-\cite[Question~12.13]{DePagterWickstead2015}. By Corollary~\ref{cor:ell-one-maximum-sum} there
-is a $1^+$-projective Banach lattice with an equivalent lattice norm for which it is
-$\infty$-projective and not $1^+$-projective. Avil\'es, Mart\'inez-Cervantes and Rodr\'iguez
-Abell\'an asked for such an example \cite[Section~4,
-Problem~1]{AvilesMartinezCervantesRodriguezAbellan2020}. The corollary does not answer the
-question whether every $\infty$-projective Banach lattice is lattice isomorphic to a
-$1^+$-projective one \cite[Question~12.21]{DePagterWickstead2015}.
+By Corollary~\ref{cor:semiprojective-extensions}, $X$ need not be semiprojective if $J$ and $X/J$
+are semiprojective, and $A\oplus_\infty A'$ need not be $1^+$-projective if $A$ and $A'$ are
+$1^+$-projective and $A_+$ and $A'_+$ have quasi-interior points. By
+Corollary~\ref{cor:ell-one-maximum-sum} there is a $1^+$-projective Banach lattice with an
+equivalent lattice norm for which it is $\infty$-projective and not $1^+$-projective. The corollary
+does not decide whether every $\infty$-projective Banach lattice is lattice isomorphic to a
+$1^+$-projective one.
+
+\history
+
+Projective objects were studied for lattice-ordered groups and vector lattices before Banach
+lattices. Weinberg asked in 1963 which abelian lattice-ordered groups are projective
+\cite{Weinberg1963}, Topping studied projective vector lattices in 1965 \cite{Topping1965}, and
+Baker characterised those with $n$ generators in 1968 as the quotients of the free vector lattice
+by principal ideals \cite{Baker1968}. The account of de Pagter and Wickstead
+\cite{DePagterWickstead2015} points out that a statement of Topping on lifting countable disjoint
+families is false for vector lattices. For Banach lattices they prove that such lifts exist,
+constructing them one after the other \cite[Theorem~9.2]{DePagterWickstead2015};
+Lemma~\ref{lem:disjoint-representatives} is a form of this result.
+
+De Pagter and Wickstead introduced projective Banach lattices, here called $1^+$-projective, in a paper
+of 2015 \cite[Definition~10.1]{DePagterWickstead2015}. They proved the property for free Banach
+lattices and for finite-dimensional Banach lattices
+\cite[Propositions~6.8 and~10.2, Corollaries~10.4 and~10.7, Theorem~11.1]{DePagterWickstead2015}
+and part (1) of Theorem~\ref{thm:ell-one-sums} \cite[Theorem~11.11 and
+Example~11.12]{DePagterWickstead2015}, and showed that $K$ is an absolute neighbourhood retract if
+$C(K)$ is $1^+$-projective
+\cite[Proposition~11.7]{DePagterWickstead2015}. Absolute neighbourhood retracts had been defined
+by Borsuk for compact metric spaces in 1932 \cite{Borsuk1932}. Avil\'es, Mart\'inez-Cervantes and
+Rodr\'iguez Abell\'an proved the converse in 2020
+\cite[Theorem~1.4]{AvilesMartinezCervantesRodriguezAbellan2020}; the constant $\lambda$ in the
+definition is also from their paper
+\cite[Definition~1.1]{AvilesMartinezCervantesRodriguezAbellan2020}. They also proved a theorem on
+bounded sequences $(x_n)$ with $Tx_n=e_n$ that need not be disjoint, from which it follows that
+$\ell^p$ is not $\infty$-projective for $1<p<\infty$
+\cite[Theorem~1.2]{AvilesMartinezCervantesRodriguezAbellan2020};
+Proposition~\ref{prop:ell-one-subsequence} is a version for disjoint sequences with a direct
+proof. In connection with Example~\ref{ex:sublattices-not-projective}, de Pagter and Wickstead
+illustrate the statement on sublattices by the space $c$ and the map into $C([0,1])$ that is
+discussed there
+\cite[p.~140]{DePagterWickstead2015}.
+
+Semiprojectivity comes from the theory of $C^*$-algebras, where Effros and Kaminker
+\cite{EffrosKaminker1986} and Blackadar \cite{Blackadar1985} used notions of this name to extend shape
+theory from spaces to $C^*$-algebras. S{\o}rensen and Thiel characterised the compact metrisable
+spaces $K$ for which the $C^*$-algebra of continuous functions is semiprojective
+\cite{SorensenThiel2012}. The $\ell$-open and $\ell$-closed $C^*$-algebras were defined by
+Blackadar in 2016 \cite{Blackadar2016}; Oyetunbi and Tikuisis proved the conjectures of Blackadar
+that $\ell$-open $C^*$-algebras are $\ell$-closed and that for commutative unital $C^*$-algebras
+$\ell$-openness is the same as semiprojectivity
+\cite[Corollary~3.12 and Theorem~5.3]{OyetunbiTikuisis2026}. Kania and Niwi\'nski introduced
+semiprojective, $\ell$-open and $\ell$-closed Banach lattices in a preprint of 2026
+\cite[Definitions~2.1 and~7.1]{KaniaNiwinski2026}, with the examples of
+Corollary~\ref{cor:semiprojective-examples}. The definition for separable Banach lattices in which
+$n$ may depend on $\varepsilon$ is in the first version of a preprint of Niwi\'nski
+\cite[Definition~6.2]{Niwinski2026}; Lupini compares it with the
+other one \cite[Remark~3.2]{LupiniSemiprojectivity2026}.
+
+The first version of the preprint of Kania and Niwi\'nski asked whether semiprojective Banach
+lattices are the same as $\ell$-open ones (Question~5.1), whether separable semiprojective Banach
+lattices are $1^+$-projective (Question~5.2, and Question~8.1 in the second version), whether
+semiprojectivity passes to finite sums with the $\ell^1$-norm or the maximum norm (Question~5.14),
+and whether $X$ is semiprojective if $J$ and $X/J$ are (Question~5.18); the second version asks
+about countable $\ell^1$-sums
+\cite[Question~8.2]{KaniaNiwinski2026}. A preprint of Lupini of 2026, posted on Zenodo, answers these
+questions \cite{LupiniSemiprojectivity2026}. Theorem~\ref{thm:semiprojective-characterisation},
+Corollary~\ref{cor:separable-semiprojective} and part (2) of Theorem~\ref{thm:ell-one-sums} are
+from it, and so are Proposition~\ref{prop:quotient-tower} and, for separable $E$,
+Lemma~\ref{lem:disjoint-ranges}, whose proof is close to that of
+\cite[Theorem~11.11]{DePagterWickstead2015}; for Lemma~\ref{lem:lattice-multipliers} see Kalton
+and Saab \cite[Lemma~2.2]{KaltonSaab1985}. The second version of the preprint of Kania and
+Niwi\'nski contains the equivalence of (2) and (3) in
+Theorem~\ref{thm:semiprojective-characterisation} \cite[Theorem~7.2]{KaniaNiwinski2026}, the
+result on $\ell^1$-sums for finite families and for summands that are $1^+$-projective for
+separable Banach lattices
+\cite[Theorems~4.4 and~4.5]{KaniaNiwinski2026}, and the statement that $A\oplus_\infty A'$ in
+Theorem~\ref{thm:maximum-sums} is not semiprojective \cite[Theorem~6.9]{KaniaNiwinski2026}, which
+the preprint of Lupini has for $\ell^1\oplus_\infty\mathbb{R}$
+\cite[Theorem~5.2, Proposition~5.4 and Corollary~5.5]{LupiniSemiprojectivity2026}. In place of the
+construction of Proposition~\ref{prop:quotient-tower} it uses continuous functions $[0,1]\to E$
+\cite[Proposition~3.3]{KaniaNiwinski2026}. None of these preprints has been refereed.
+
+Corollary~\ref{cor:semiprojective-extensions} answers a question of Buskes on sums with the
+maximum norm
+\cite[Question~12.13]{DePagterWickstead2015}, and Corollary~\ref{cor:ell-one-maximum-sum} gives an
+example that Avil\'es, Mart\'inez-Cervantes and Rodr\'iguez Abell\'an had asked for
+\cite[Section~4, Problem~1]{AvilesMartinezCervantesRodriguezAbellan2020}. The preprint of Lupini
+leaves the case $\lambda=2$ of the corollary open. The question whether every $\infty$-projective
+Banach lattice is lattice isomorphic to a $1^+$-projective one is due to de Pagter and Wickstead
+\cite[Question~12.21]{DePagterWickstead2015}.

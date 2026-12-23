@@ -25,9 +25,8 @@ if $f(A)$ is dense in $B$. The morphism $f$ is strict if and only if the
 induced injective homomorphism $A/\ker(f)\to B$ is a homeomorphism onto a
 closed subgroup of $B$; a monomorphism is strict if and only if it is a closed
 map, and an epimorphism is strict if and only if it is open. Both categories
-are quasi-abelian (Section 1, Definition 1.1 and
-Proposition 1.2 of {cite}`HoffmannSpitzweck2007`). Moskowitz and Armacost call the
-strict morphisms of $\mathbf{LCAb}$ proper (Section 1 of {cite}`HoffmannSpitzweck2007`).
+are quasi-abelian. The
+strict morphisms of $\mathbf{LCAb}$ are elsewhere also called proper.
 :::
 
 :::{prf:example}
@@ -35,9 +34,8 @@ strict morphisms of $\mathbf{LCAb}$ proper (Section 1 of {cite}`HoffmannSpitzwec
 
 The inclusion of $\mathbb{Q}$, with the discrete topology, in $\mathbb{R}$ is
 monic and epic, but not an isomorphism, in $\mathbf{TAb}$ and in
-$\mathbf{LCAb}$ (Section 1 of {cite}`HoffmannSpitzweck2007`), and also in
-$\mathbf{PAb}$ and in $\mathbf{LCPAb}$
-(Section 1 of {cite}`CasarosaCodenottiLupini2026`), since $\mathbb{Q}$ is a
+$\mathbf{LCAb}$, and also in
+$\mathbf{PAb}$ and in $\mathbf{LCPAb}$, since $\mathbb{Q}$ is a
 countable discrete group. So none of these four categories is abelian.
 :::
 
@@ -72,12 +70,9 @@ The category $\mathbf{PAb}$ is quasi-abelian and has all countable limits.
 1. A morphism $\varphi\colon X\to Y$ is strict if and only if $\varphi(X)$
    is closed in $Y$; it is then open as a map onto $\varphi(X)$.
 
-The first assertion and items (1) and (2) are proved for the Polish modules
-over a Polish ring, here the ring $\mathbb{Z}$ (Lemma 6.2 of {cite}`Lupini2024Heart`),
-and (3) is observed in the introduction of the same paper
-(Section 1 of {cite}`Lupini2024Heart`). The forgetful functor from $\mathbf{PAb}$ to
-the category of abelian groups is not finitely cocontinuous
-(Section 1 of {cite}`Lupini2024Heart`).
+The first assertion and items (1) and (2) hold more generally for the Polish modules
+over a Polish ring; here the ring is $\mathbb{Z}$. The forgetful functor from $\mathbf{PAb}$ to
+the category of abelian groups is not finitely cocontinuous.
 :::
 
 :::{prf:proof}
@@ -113,19 +108,17 @@ Each of the following full subcategories of $\mathbf{PAb}$ is thick
    groups, that is, $\lim_{n\to\infty}n!x=0$ for every $x$;
 1. for a prime $p$, the locally compact abelian Polish groups that are
    topological $p$-groups, that is, $\lim_{n\to\infty}p^nx=0$ for every $x$;
-1. the locally compact abelian Polish groups of finite ranks in the sense of
-   Hoffmann and Spitzweck (Definition 2.6 of {cite}`HoffmannSpitzweck2007`);
+1. the locally compact abelian Polish groups of finite ranks, that is, the groups $A$ for which the
+   real vector spaces $\mathrm{Hom}(A,\mathbb{R})$ and $\mathrm{Hom}(\mathbb{R},A)$ of continuous
+   homomorphisms are finite-dimensional and, for every prime $p$, the endomorphism $x\mapsto px$ of
+   $A$ is strict with finite kernel and cokernel;
 1. the pro-Lie abelian Polish groups, the abelian Polish groups that are
    limits of inverse sequences of Lie groups.
 
-Items (1)–(9) are the items (1), (2), (3), (7), (8), (9), (10), (11) and (12)
-of a theorem of Lupini, for the ring $\mathbb{Z}$, with his definitions
-(Section 6.3 and Theorem 6.18 of {cite}`Lupini2024Heart`); item (10) is due to
-Casarosa, Codenotti and Lupini
-(Section 1 and Theorem 3.17 of {cite}`CasarosaCodenottiLupini2026`). The pro-Lie abelian Polish
+The pro-Lie abelian Polish
 groups that are topological $p$-groups, and those that are inverse limits of
 countable torsion groups, form thick subcategories of the category of pro-Lie
-abelian Polish groups (Sections 4.1 and 4.9 of {cite}`CasarosaCodenottiLupini2026`).
+abelian Polish groups.
 :::
 
 :::{prf:remark}
@@ -137,7 +130,7 @@ that an extension of non-Archimedean Polish groups is non-Archimedean is also
 in {prf:ref}`prop-non-archimedean-closure`. The pro-Lie abelian Polish
 groups contain the locally compact and the non-Archimedean abelian Polish
 groups, and form the smallest class of abelian Polish groups that contains
-both and is closed under extensions (Section 1 of {cite}`CasarosaCodenottiLupini2026`).
+both and is closed under extensions.
 :::
 
 :::{prf:theorem} Pontryagin duality as an equivalence
@@ -147,19 +140,16 @@ The assignments $G\mapsto\widehat G$ and $f\mapsto\hat f$, where
 $\hat f(\chi)=\chi\circ f$, form a contravariant functor from $\mathbf{LCAb}$
 to itself, and the maps $\omega_G\colon G\to\widehat{\widehat G}$ of
 {prf:ref}`thm-pontryagin-van-kampen` form a natural isomorphism from the
-identity functor of $\mathbf{LCAb}$ to the double dual functor
-(Corollary 13.1.3, Lemma 13.3.7, Proposition 13.4.6, Section 13.4.3 and
-Theorem 13.4.17 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). Hence:
+identity functor of $\mathbf{LCAb}$ to the double dual functor. Hence:
 
 1. duality is an equivalence of the opposite category of $\mathbf{LCAb}$
    with $\mathbf{LCAb}$, which is its own quasi-inverse;
 1. it carries every short exact sequence $0\to A\to B\to C\to0$ of
    $\mathbf{LCAb}$ to a short exact sequence
    $0\to\widehat C\to\widehat B\to\widehat A\to0$, and strict morphisms to
-   strict morphisms (Section 1 of {cite}`HoffmannSpitzweck2007`); a morphism $f$ has
+   strict morphisms; a morphism $f$ has
    dense image if and only if $\hat f$ is injective, so duality exchanges
-   epimorphisms and monomorphisms
-   (Corollary 13.4.16 of {cite}`AussenhoferDikranjanGiordanoBruno2022`);
+   epimorphisms and monomorphisms;
 1. it restricts to an equivalence of the opposite category of
    $\mathbf{LCPAb}$ with $\mathbf{LCPAb}$, which exchanges the compact
    metrizable abelian groups with the countable discrete abelian groups.
@@ -233,9 +223,8 @@ non-Archimedean abelian Polish groups, which is thick in $\mathbf{PAb}$
 ({prf:ref}`thm-thick-subcategories-pab`), and $\mathbf{D}$ is a full
 subcategory of it; so the projective and injective objects of the latter that
 lie in $\mathbf{D}$ are projective and injective in $\mathbf{D}$. The countable
-free abelian groups are projective there
-(Theorem 4.17 of {cite}`CasarosaCodenottiLupini2026`), and the countable divisible
-groups are injective there (Lemma 3.60 of {cite}`CasarosaCodenottiLupini2026`).
+free abelian groups are projective there, and the countable divisible
+groups are injective there.
 Every countable abelian group is a quotient of the free abelian group on its
 elements, which is countable, so $\mathbf{D}$ has enough projectives. An
 equivalence of $\mathbf{D}$ with the opposite of $\mathbf{C}$ exchanges
@@ -252,51 +241,79 @@ denote products of $\alpha$, $\beta$ or $\gamma$ copies.
 
 1. In the category of pro-Lie abelian Polish groups, the projective objects
    are the groups isomorphic to
-   $\mathbb{Z}^\alpha\oplus(\mathbb{Z}^{(\omega)})^\beta\oplus\mathbb{R}^\gamma$
-   (Theorem 3.56 of {cite}`CasarosaCodenottiLupini2026`), and the injective objects
+   $\mathbb{Z}^\alpha\oplus(\mathbb{Z}^{(\omega)})^\beta\oplus\mathbb{R}^\gamma$, and the injective objects
    are the groups isomorphic to $\mathbb{R}^\alpha\oplus\mathbb{T}^\beta$,
-   equivalently the path-connected ones
-   (Theorem 3.62 of {cite}`CasarosaCodenottiLupini2026`). This category has enough
+   equivalently the path-connected ones. This category has enough
    projectives and homological dimension $1$, but not enough injectives: no
    nonzero countable discrete divisible group is a closed subgroup of an
-   injective object
-   (Theorems 3.47 and 3.57 and Corollary 3.64 of {cite}`CasarosaCodenottiLupini2026`).
+   injective object.
 1. In the category of non-Archimedean abelian Polish groups, the projective
    objects are the groups isomorphic to
    $\mathbb{Z}^\alpha\oplus(\mathbb{Z}^{(\omega)})^\beta$, equivalently the
    groups $A$ with $\mathrm{Ext}(A,\mathbb{Z})=0$ and
-   $\mathrm{Ext}(A,\mathbb{Z}^{(\omega)})=0$
-   (Theorem 4.17 of {cite}`CasarosaCodenottiLupini2026`); the injective objects are
+   $\mathrm{Ext}(A,\mathbb{Z}^{(\omega)})=0$; the injective objects are
    the divisible groups with a basis of neighbourhoods of $0$ consisting of
    divisible subgroups, equivalently the products of countable divisible
-   groups (Theorem 4.18 of {cite}`CasarosaCodenottiLupini2026`). This category has
-   enough projectives and enough injectives, and homological dimension $1$
-   (Corollary 4.20 of {cite}`CasarosaCodenottiLupini2026`).
+   groups. This category has
+   enough projectives and enough injectives, and homological dimension $1$.
 1. The categories of pro-Lie abelian Polish groups that are topological
    $p$-groups, for a prime $p$, and of those that are inverse limits of
    countable torsion groups, have enough injectives and homological dimension
-   $1$ (Corollaries 4.7 and 4.13 of {cite}`CasarosaCodenottiLupini2026`).
+   $1$.
 
 Here $\mathrm{Ext}(A,B)$ is the group of isomorphism classes of extensions of
 $A$ by $B$; for objects of a thick subcategory it is the same whether it is
-computed there or in $\mathbf{PAb}$
-(remarks after Corollary 2.17, and Section 3.1 of {cite}`CasarosaCodenottiLupini2026`).
+computed there or in $\mathbf{PAb}$.
 :::
 
 :::{prf:remark}
 :label: rem-locally-compact-projectives
 
-By contrast, as Casarosa, Codenotti and Lupini record, the category of locally
+By contrast, the category of locally
 compact abelian groups does not have
-enough injective or projective objects: Moskowitz determined its injective and
-projective objects; Fulp and Griffith showed that the second $\mathrm{Ext}$
-groups vanish; and a preprint of Lupini, not read for this entry, shows that
-$\mathbf{LCPAb}$ has homological dimension $1$ and that its left heart has no
-nonzero injective objects (Section 1 of {cite}`CasarosaCodenottiLupini2026`). The functor
+enough injective or projective objects. Its second $\mathrm{Ext}$
+groups vanish,
+$\mathbf{LCPAb}$ has homological dimension $1$, and the left heart of
+$\mathbf{LCPAb}$ has no
+nonzero injective objects. The functor
 $\mathrm{Hom}$ on the category of pro-Lie abelian Polish groups has a total
-right derived functor on bounded derived categories
-(Corollary 3.58 of {cite}`CasarosaCodenottiLupini2026`), and Hoffmann and Spitzweck
-construct a derived functor of $\mathrm{Hom}$ from the bounded derived category
-of locally compact abelian groups to that of Hausdorff abelian groups
-(Introduction and Section 4 of {cite}`HoffmannSpitzweck2007`).
+right derived functor on bounded derived categories, and there is a derived functor of $\mathrm{Hom}$ from the bounded derived category
+of locally compact abelian groups to that of Hausdorff abelian groups.
 :::
+
+% history
+
+Moskowitz began the systematic homological algebra of locally compact abelian groups in a paper
+of 1967 {cite:p}`Moskowitz1967`. The category is not abelian, and only the homomorphisms that
+are open onto their images were admitted in exact sequences there. Moskowitz called them proper,
+as Armacost did later {cite:p}`Armacost1981`; on $\mathbf{LCAb}$ they are the strict morphisms
+of {prf:ref}`prop-hausdorff-abelian-quasi-abelian`. The paper showed that duality carries proper
+exact sequences to proper exact sequences, and determined the injective and the projective
+objects, of which there are not enough. In 1971 Fulp and Griffith studied the groups
+$\mathrm{Ext}$ of locally compact abelian groups by means of extensions and proved that
+$\mathrm{Ext}^2$ vanishes {cite:p}`FulpGriffith1971`.
+
+The derived categories of such categories became available with the theory of quasi-abelian
+categories of Schneiders {cite:p}`Schneiders1999`. Hoffmann and Spitzweck showed in 2007 that
+the Hausdorff and the locally compact abelian groups form quasi-abelian categories, and
+constructed the derived functor of $\mathrm{Hom}$ of {prf:ref}`rem-locally-compact-projectives`
+{cite:p}`HoffmannSpitzweck2007`. The groups of finite ranks of
+{prf:ref}`thm-thick-subcategories-pab` are theirs.
+
+Lupini treated the category of abelian Polish groups in 2024, together with many of its thick
+subcategories, in order to describe their left hearts {cite:p}`Lupini2024Heart`.
+{prf:ref}`prop-polish-abelian-quasi-abelian` comes from this paper, where the first assertion
+and items (1) and (2) are proved for the Polish modules over a Polish ring and (3) is observed
+in the introduction. Items (1)–(9) of {prf:ref}`thm-thick-subcategories-pab` are the items (1),
+(2), (3), (7), (8), (9), (10), (11) and (12) of Theorem 6.18 of {cite}`Lupini2024Heart` for the
+ring $\mathbb{Z}$. Item (10) is due to Casarosa, Codenotti and Lupini
+{cite:p}`CasarosaCodenottiLupini2026`, whose paper on the pro-Lie abelian Polish groups also
+contains {prf:ref}`thm-projectives-injectives-pab`. Its introduction records the results on
+locally compact groups that are recalled in {prf:ref}`rem-locally-compact-projectives`; those on
+$\mathbf{LCPAb}$ and its left heart are attributed there to a further work of Lupini (Section 1
+of {cite}`CasarosaCodenottiLupini2026`).
+
+The equivalence of {prf:ref}`thm-pontryagin-duality-equivalence` restates the duality theorem of
+Pontryagin and van Kampen, whose history is told in [](#sec-pontryagin-duality); the functorial
+statements are taken from the book of Außenhofer, Dikranjan and Giordano Bruno
+{cite:p}`AussenhoferDikranjanGiordanoBruno2022`.

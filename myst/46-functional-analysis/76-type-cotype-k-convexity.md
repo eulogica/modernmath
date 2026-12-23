@@ -7,32 +7,25 @@ norm of their norms, and cotype $q$ when it bounds their $\ell^q$ norm
 ({prf:ref}`def-rademacher-type-cotype`). The Rademacher projection keeps the first-order
 Walsh coefficients of a function on a sign cube with values in a Banach space $X$, and $X$ is
 $K$-convex when the norms of these projections have a finite supremum $K(X)$
-({prf:ref}`def-rademacher-projection`). Pisier proved that a Banach space is $K$-convex if
-and only if it does not contain the spaces $\ell_1^n$ uniformly, and that this holds if and only
+({prf:ref}`def-rademacher-projection`). A Banach space is $K$-convex if
+and only if it does not contain the spaces $\ell_1^n$ uniformly, and this holds if and only
 if the noise semigroup of the infinite sign cube, tensored with the identity of the space, is a
-holomorphic semigroup (Theorem 2.1 and Remark 2.3 of {cite}`Pisier1982`).
+holomorphic semigroup. These two characterisations are not proved here.
 
 This entry gives polynomial bounds for $K(X)$. If the normalised Walsh transform of the
 $s$-dimensional cube has norm at most $1/2$ on $L_2(X)$, then $K(X)$ is at most
-$9000s\log(6000s^2)$ ({prf:ref}`thm-walsh-k-convexity`). Consequently $K(X)$ is bounded by a polynomial in the
-type-$p$ constant of $X$ for each $p>1$ ({prf:ref}`cor-type-k-convexity`), and, when $X$
-has the approximation property, by a polynomial in the product of the cotype constants of $X$
-and of $X^*$ ({prf:ref}`thm-cotype-k-convexity`). The analytic part turns a uniform bound for
-the inverses of $I+T_t$, where $(T_t)$ is the noise semigroup, into a bound for $K(X)$: a
-sector bound for the semigroup, a coordinatewise convexification and a harmonic-measure estimate
-for the first coefficient of a polynomial. That uniform bound comes from Pisier's
-commuting-projection calculation ({prf:ref}`lem-pisier-commuting-projections`) or from
-Maurey's estimate in terms of type ({prf:ref}`prop-maurey-inverse`). The cotype part
-finds a Fourier coefficient indexed by a binary matrix of rank at least two, deduces that the
-Walsh norms of finite-rank operators decay at a uniform rate, and passes this decay to $X$
-through a compact operator and the approximation property.
-
-These results are from the preprint {cite}`LupiniKConvexity2026` of Lupini. That finite cotype of
-$X$ and of $X^*$ makes a space with the approximation property $K$-convex, with a bound for
-$K(X)$ that depends only on the exponents and the cotype constants, is from the preprint
-{cite}`OpenAI2026` of OpenAI; the moment lifts, the growth of Walsh norms and the compact
-factorisation used below are from that preprint, and Lupini's preprint makes its coefficient
-estimate effective. Neither preprint has been refereed.
+$9000s\log(6000s^2)$ ({prf:ref}`thm-walsh-k-convexity`). Consequently $K(X)$ is bounded by a
+polynomial in the type-$p$ constant of $X$ for each $p>1$ ({prf:ref}`cor-type-k-convexity`),
+and, when $X$ has the approximation property, by a polynomial in the product of the cotype
+constants of $X$ and of $X^*$ ({prf:ref}`thm-cotype-k-convexity`). The analytic part turns a
+uniform bound for the inverses of $I+T_t$, where $(T_t)$ is the noise semigroup, into a bound
+for $K(X)$: a sector bound for the semigroup, a coordinatewise convexification and a
+harmonic-measure estimate for the first coefficient of a polynomial. That uniform bound comes
+from a calculation with commuting projections ({prf:ref}`lem-pisier-commuting-projections`) or
+from an estimate in terms of type ({prf:ref}`prop-maurey-inverse`). The cotype part finds a
+Fourier coefficient indexed by a binary matrix of rank at least two, deduces that the Walsh
+norms of finite-rank operators decay at a uniform rate, and passes this decay to $X$ through a
+compact operator and the approximation property.
 
 In this entry Banach spaces are real unless they are called complex, and operators are bounded
 linear maps. Logarithms without a base are natural. We write $[N]=\{1,\dots,N\}$, $\mathbb{F}_2$
@@ -57,7 +50,7 @@ $\|(x_i)\|=(\sum_{i=1}^m\|x_i\|^2)^{1/2}$; these are Banach spaces when $X$ is. 
 $T_\Omega\colon L_2(\Omega;G)\to L_2(\Omega;F)$, $(T_\Omega f)(\omega)=Tf(\omega)$. The
 *sign cube* is $\Omega_m=\{-1,1\}^m$ with the uniform probability; its coordinates
 $\varepsilon_1,\dots,\varepsilon_m$ are *independent uniform signs*, and expectations over
-several sign vectors are over their product. See Section 2 of {cite}`OpenAI2026`.
+several sign vectors are over their product.
 :::
 
 :::{prf:lemma} Duality of finite $L_p$ spaces
@@ -69,8 +62,7 @@ Then $\theta\mapsto\Lambda_\theta$ is an isometric isomorphism of $L_2(\Omega;Y^
 $L_2(\Omega;Y)^*$ and of $L_\infty(\Omega;Y^*)$ onto $L_1(\Omega;Y)^*$, and the norm of
 $\Lambda_\theta$ as a functional on $L_\infty(\Omega;Y)$ is $\|\theta\|_{L_1}$. Likewise
 $(y_i^*)\mapsto((y_i)\mapsto\sum_iy_i^*(y_i))$ is an isometric isomorphism of $\ell_2^m(Y^*)$
-onto $\ell_2^m(Y)^*$. These identifications are used without proof in
-Section 2 of {cite}`OpenAI2026`.
+onto $\ell_2^m(Y)^*$.
 :::
 
 :::{prf:proof}
@@ -109,8 +101,7 @@ $$
 $$
 
 for all $n\geq1$ and $x_1,\dots,x_n\in X$, the expectations being over independent uniform signs;
-$X$ has *type $p$* if $T_p(X)<\infty$ and *cotype $q$* if $C_q(X)<\infty$
-(Section 2 of {cite}`Maurey2003`). For an integer $m\geq1$, the *cotype constant of length
+$X$ has *type $p$* if $T_p(X)<\infty$ and *cotype $q$* if $C_q(X)<\infty$. For an integer $m\geq1$, the *cotype constant of length
 $m$*, $c_m(X)$, is the least constant such that
 
 $$
@@ -118,8 +109,7 @@ $$
 c_m(X)\Bigl(\mathbb{E}\Bigl\|\sum_{i=1}^m\varepsilon_ix_i\Bigr\|^2\Bigr)^{1/2}
 $$
 
-for all $x_1,\dots,x_m\in X$ (Section 4.1 of {cite}`LupiniKConvexity2026`),
-Section 2.2 of {cite}`OpenAI2026`.
+for all $x_1,\dots,x_m\in X$.
 :::
 
 :::{prf:lemma}
@@ -133,8 +123,6 @@ $1\leq p\leq2\leq q<\infty$ and $m\geq1$. Then:
 3. $T_p(L_2(\Omega;X))\leq T_p(X)$, $c_m(L_2(\Omega;X))\leq c_m(X)$ and
    $c_m(L_2(\Omega;X)^*)\leq c_m(X^*)$.
 
-See Section 4.1 and proofs of Corollary 1.2 and Lemma A.2 of {cite}`LupiniKConvexity2026`
-and Section 2.2 of {cite}`OpenAI2026`; for (3), compare Section 2 of {cite}`Maurey2003`.
 :::
 
 :::{prf:proof}
@@ -173,8 +161,7 @@ in a vector space, $\widehat f(A)=\mathbb{E}_\varepsilon\chi_A(\varepsilon)f(\va
 Banach space $X$, the *Rademacher projection* on $L_2(\Omega_N;X)$ is
 $P_1^{(N)}f=\sum_{j=1}^N\widehat f(\{j\})\chi_{\{j\}}$, and
 $K(X)=\sup_{N\geq1}\|P_1^{(N)}\|\in[0,\infty]$. The space $X$ is *$K$-convex* if
-$K(X)<\infty$ (Definition 8 of {cite}`Maurey2003`), Section 1 of {cite}`LupiniKConvexity2026`,
-Section 1 of {cite}`OpenAI2026`.
+$K(X)<\infty$.
 :::
 
 :::{prf:definition} Walsh norms
@@ -189,11 +176,10 @@ $$
 (W_n^Tx)(v)=\mathbb{E}_{u\in V_n}(-1)^{u\cdot v}\,Tx(u),
 $$
 
-and $w_n(T)=\|W_n^T\|$. For a Banach space $X$ we write $W_n=W_n^{I_X}$ and $w_n(X)=w_n(I_X)$
-(Sections 1 and 4.1 of {cite}`LupiniKConvexity2026`), Section 2.1 of {cite}`OpenAI2026`.
+and $w_n(T)=\|W_n^T\|$. For a Banach space $X$ we write $W_n=W_n^{I_X}$ and $w_n(X)=w_n(I_X)$.
 :::
 
-:::{prf:lemma} OpenAI; Lupini
+:::{prf:lemma} Properties of the Walsh norms
 :label: lem-walsh-norms-basic
 
 Let $T,S\colon G\to F$, $A\colon G_0\to G$ and $C\colon F\to F_0$ be operators between Banach
@@ -208,9 +194,6 @@ spaces, $X$ a Banach space, $\Omega$ a finite probability space and $n,j\geq0$. 
    $y\in L_2(V_n;F^*)$ of norm at most one, where $x_u=x(u)$ and $y_v=y(v)$;
 6. if $T$ has finite rank, there is $D_T<\infty$ such that $w_n(T)\leq D_T2^{-n/2}$ for all
    $n\geq0$.
-
-See Lemma 2.1, Section 2.1 and equation (2.1) of {cite}`OpenAI2026` and
-Sections 1, 2.1 and 4.1 and equation (4.3) of {cite}`LupiniKConvexity2026`.
 :::
 
 :::{prf:proof}
@@ -268,7 +251,7 @@ $$
 $$
 
 The complexification of an operator $S$ between real Banach spaces is
-$S_{\mathbb{C}}(x+iy)=Sx+iSy$ (Section 2.1 of {cite}`LupiniKConvexity2026`).
+$S_{\mathbb{C}}(x+iy)=Sx+iSy$.
 :::
 
 :::{prf:lemma}
@@ -279,8 +262,7 @@ $\|x+i0\|=\|x\|$, and $\max\{\|x\|,\|y\|\}\leq\|x+iy\|\leq\|x\|+\|y\|$. For an o
 $S\colon X\to Y$, $\|S_{\mathbb{C}}\|=\|S\|$. For a finite probability space $\Omega$, the map
 $f+ig\mapsto(\omega\mapsto f(\omega)+ig(\omega))$ is an isometric isomorphism of
 $L_2(\Omega;X)_{\mathbb{C}}$ onto $L_2(\Omega;X_{\mathbb{C}})$, under which
-$(S_\Omega)_{\mathbb{C}}$ becomes $(S_{\mathbb{C}})_\Omega$. See
-Section 2.1 of {cite}`LupiniKConvexity2026`.
+$(S_\Omega)_{\mathbb{C}}$ becomes $(S_{\mathbb{C}})_\Omega$.
 :::
 
 :::{prf:proof}
@@ -324,7 +306,7 @@ $$
 \kappa(X)=\sup_{N\geq1,\,t\geq0}\Bigl\|\sum_{k=0}^N\frac1{1+e^{-tk}}\,\Pi_k\Bigr\|,
 $$
 
-the norms being taken on $L_2(\Omega_N;X)$ (Sections 2.1 to 2.3 of {cite}`LupiniKConvexity2026`).
+the norms being taken on $L_2(\Omega_N;X)$.
 :::
 
 :::{prf:lemma}
@@ -346,8 +328,6 @@ $L_2(\Omega_N;Z)$.
 5. For $t\geq0$, $I+T_t^{(N)}$ is invertible with inverse $\sum_k(1+e^{-tk})^{-1}\Pi_k$, and
    $\sup_{t\geq0}\|(I+T_t^{(N)})^{-1}\|\geq1$ if $Z\neq0$. In particular, for a real Banach space $X$,
    $\kappa(X)=\sup_{N\geq1,\,t\geq0}\|(I+T_t^{(N)})^{-1}\|$, and $\kappa(X)\geq1$ if $X\neq0$.
-
-See Sections 2.1 to 2.3 of {cite}`LupiniKConvexity2026`.
 :::
 
 :::{prf:proof}
@@ -377,7 +357,7 @@ $\chi_{\{1\}}z$ is sent to $(1+e^{-t})^{-1}\chi_{\{1\}}z$, whose norm tends to $
 as $t\to\infty$.
 :::
 
-:::{prf:lemma} Pisier
+:::{prf:lemma} Powers of $I-T_t$
 :label: lem-pisier-commuting-projections
 
 Let $X$ be a real Banach space, $B\geq1$ and $\alpha<1$. Suppose that for all $N,n\geq1$ and all
@@ -388,7 +368,7 @@ $$
 $$
 
 Then $\|(I-T_t^{(N)})^n\|\leq Bb^n$ on $Y_N$ for all $N\geq1$, $t\geq0$ and $n\geq0$, where
-$b=(2+2^{\alpha+1})/3$. See Lemme 5 and its proof, pp. VII.4–VII.6 of {cite}`Pisier1981`.
+$b=(2+2^{\alpha+1})/3$.
 :::
 
 :::{prf:proof}
@@ -428,14 +408,13 @@ $$
 which is the claim.
 :::
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} A sector bound for the noise semigroup
 :label: lem-noise-sector
 
 Let $X$ be a nonzero real Banach space with $\kappa=\kappa(X)<\infty$, and put $C=\pi\kappa$ and
 $\phi=\frac12\arctan(1/(2C))$. Then $\phi\geq1/(8C)$, and $\|T_z^{(N)}\|\leq30C^2$ on
 $L_2(\Omega_N;X_{\mathbb{C}})$ for every $N\geq1$ and every complex $z\neq0$ with
-$|\arg z|\leq\phi$. See Lemma 2.1 of {cite}`LupiniKConvexity2026`; compare
-Section 3 of {cite}`Hinrichs1999`.
+$|\arg z|\leq\phi$.
 :::
 
 :::{prf:proof}
@@ -486,14 +465,14 @@ most $2\pi/|z|$, which contributes at most $4eC$. So $\|T_z\|\leq16C^2+4eC\leq30
 $C\geq\pi$. Finally $\phi=\theta/2\geq1/(8C)$.
 :::
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} Noise operators with several complex parameters
 :label: lem-noise-rectangle
 
 Let $Z$ be a complex Banach space, $M\geq1$ and $0<\phi<\pi/2$, and suppose that
 $\|T_z^{(N)}\|\leq M$ on $L_2(\Omega_N;Z)$ for every $N\geq1$ and every $z\neq0$ with
 $|\arg z|\leq\phi$. Let $0<a\leq\min\{\phi,\pi/4\}$ and $\delta=e^{-1}\sin a$. Then
 $\|\mathcal{P}_N(\rho_1,\dots,\rho_N)\|\leq M^2$ for every $N\geq1$ and all complex
-$\rho_1,\dots,\rho_N$ with $|\rho_j|\leq\delta$. See Lemma 2.2 of {cite}`LupiniKConvexity2026`.
+$\rho_1,\dots,\rho_N$ with $|\rho_j|\leq\delta$.
 :::
 
 :::{prf:proof}
@@ -526,17 +505,16 @@ $$
 a convex combination of vertex operators.
 :::
 
-:::{prf:lemma} Maurey
+:::{prf:lemma} The first coefficient of a polynomial
 :label: lem-derivative-logarithm
 
 Let $Z$ be a complex Banach space, let $B\geq1$, and let $F$ be a polynomial with coefficients
 $c_0,\dots,c_d$ in $Z$, that is, $F(z)=\sum_{k=0}^dc_kz^k$. Suppose that $\|F(z)\|\leq B$ for $|z|\leq1$ and that $\|F(x)\|\leq1$ for
-$-1\leq x\leq1$. Then $\|c_1\|\leq2e\max\{1,\log B\}$
-(Lemma 14 and proof of Theorem 13 of {cite}`Maurey2003`).
+$-1\leq x\leq1$. Then $\|c_1\|\leq2e\max\{1,\log B\}$.
 :::
 
 :::{prf:proof}
-We give the harmonic-measure argument of Lemma 2.3 of {cite}`LupiniKConvexity2026`.
+The proof bounds $\log|F|$ by a multiple of a harmonic function on a half disc.
 Let $\psi\in Z^*$ have norm at most one and $f=\psi\circ F$, a scalar polynomial with the same
 two bounds. Let $D^+=\{z:|z|<1,\ \operatorname{Im}z>0\}$. For $z$ in the closure of $D^+$
 other than $\pm1$, $\zeta=(1+z)/(1-z)$ has nonnegative real and imaginary parts, so
@@ -559,11 +537,11 @@ $|\psi(c_1)|\leq e/r=2eL$. {prf:ref}`cor-norming-functionals` gives the bound fo
 $\|c_1\|$.
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} $K$-convexity from the inverses of $I+T_t$
 :label: prop-k-convexity-from-resolvents
 
 Let $X$ be a nonzero real Banach space with $\kappa=\kappa(X)<\infty$. Then
-$K(X)\leq64e^2\pi\kappa\log(30\pi^2\kappa^2)$. See Proposition 2.4 of {cite}`LupiniKConvexity2026`.
+$K(X)\leq64e^2\pi\kappa\log(30\pi^2\kappa^2)$.
 :::
 
 :::{prf:proof}
@@ -580,13 +558,11 @@ $\|P_1^{(N)}\|\leq64e^2C\log(30C^2)$. The norm on $L_2(\Omega_N;X)$ is the same 
 {prf:ref}`lem-complexification`; take the supremum over $N$.
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} $K$-convexity from one Walsh norm
 :label: thm-walsh-k-convexity
 
 Let $X$ be a real Banach space and $s\geq2$ an integer with $w_s(X)\leq1/2$. Then
-$K(X)\leq9000s\log(6000s^2)$. See Theorem 1.1 of {cite}`LupiniKConvexity2026`. Compare
-Theorem 3.10, p. 136 of {cite}`Hinrichs1999`, which, applied to the identity of $X$, bounds $K(X)$
-by a constant depending only on $s$ (Section 1 of {cite}`LupiniKConvexity2026`).
+$K(X)\leq9000s\log(6000s^2)$.
 :::
 
 :::{prf:proof}
@@ -603,7 +579,7 @@ $C=\pi\kappa(X)<14s$. {prf:ref}`prop-k-convexity-from-resolvents`, written as
 $K(X)\leq64e^2C\log(30C^2)$, gives $K(X)\leq896e^2s\log(5880s^2)\leq9000s\log(6000s^2)$.
 :::
 
-:::{prf:remark} Hinrichs
+:::{prf:remark} Failure for operators
 :label: rem-walsh-operators
 
 {prf:ref}`thm-walsh-k-convexity` has no analogue for operators. Let $\ell_\infty^m$ be
@@ -612,20 +588,17 @@ $x_k\in\ell_\infty^{2^k}$ and $\|(x_k)\|=(\sum_k\|x_k\|^2)^{1/2}<\infty$. For $0
 $D_\alpha$ be the diagonal operator $(x_k)\mapsto(k^{-\alpha}x_k)$ on $Z$. Then
 $w_n(D_\alpha)=n^{-\alpha}$ for $n\geq1$, which tends to $0$, while
 the norm of $(D_\alpha)_{\Omega_n}P_1^{(n)}$ on $L_2(\Omega_n;Z)$ is bounded above and below by
-constant multiples of $n^{1/2-\alpha}$ (Example 4.4, p. 139 of {cite}`Hinrichs1999`), where $w_n(T)$
-is written $2^{-n/2}w_{2^n}(T)$ and $(D_\alpha)_{\Omega_n}P_1^{(n)}$ is written $[R_n,D_\alpha]$.
+constant multiples of $n^{1/2-\alpha}$.
 The proof of {prf:ref}`lem-noise-rectangle` composes two partial noise operators on the same
-space, which has no counterpart for an operator between two spaces
-(Remark 2.7 of {cite}`LupiniKConvexity2026`).
+space, which has no counterpart for an operator between two spaces.
 :::
 
-:::{prf:proposition} Maurey
+:::{prf:proposition} Convex combinations of commuting projections
 :label: prop-maurey-inverse
 
 Let $Y$ be a nonzero Banach space with $T_p(Y)<\infty$ for some $1<p\leq2$, let $q=p/(p-1)$, and
 let $M=\sum_\alpha c_\alpha P_\alpha$ be a finite convex combination of commuting contractive
-projections $P_\alpha$ on $Y$. Then $\|y+My\|\geq(4T_p(Y))^{-q}\|y\|$ for every $y\in Y$. See
-Remark 10 of {cite}`Maurey2003`.
+projections $P_\alpha$ on $Y$. Then $\|y+My\|\geq(4T_p(Y))^{-q}\|y\|$ for every $y\in Y$.
 :::
 
 :::{prf:proof}
@@ -656,7 +629,7 @@ $\eta>1/4$ and $n=\lfloor1/(2\eta)\rfloor$ otherwise). Then $n/2\leq Tn^{1/p}$, 
 and $\eta>1/(4n)\geq1/(4(2T)^q)\geq(4T)^{-q}$, as $q\geq2$.
 :::
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} $K$-convexity from type
 :label: cor-type-k-convexity
 
 Let $X$ be a nonzero real Banach space, $1<p\leq2$, $p'=p/(p-1)$, and suppose $T=T_p(X)<\infty$.
@@ -665,8 +638,6 @@ Let $Q=(4T)^{p'}$ and $C_p=64e^2\pi4^{p'}[\log(30\pi^24^{2p'})+2p']$. Then
 $$
 K(X)\leq64e^2\pi Q\log(30\pi^2Q^2)\leq C_pT^{p'}(1+\log T).
 $$
-
-See Corollary 1.2 of {cite}`LupiniKConvexity2026`.
 :::
 
 :::{prf:proof}
@@ -679,7 +650,7 @@ increases with $\kappa$. Since $T\geq1$ by {prf:ref}`lem-type-cotype-basic`,
 $\log(30\pi^2Q^2)=\log(30\pi^24^{2p'})+2p'\log T\leq[\log(30\pi^24^{2p'})+2p'](1+\log T)$.
 :::
 
-:::{prf:theorem} Hinrichs
+:::{prf:theorem} Walsh norms and type
 :label: thm-hinrichs-walsh-type
 
 Let $T\colon X\to Y$ be an operator between Banach spaces and $n\geq1$, and let $t_n(T)$ be the
@@ -691,16 +662,14 @@ t_n(T)\Bigl(\sum_{i=1}^n\|x_i\|^2\Bigr)^{1/2}
 $$
 
 for all $x_1,\dots,x_n\in X$. Then
-$w_n(T)\leq n^{-1/2}t_n(T)$. See Theorem 3.1, p. 235, and pp. 232 and 234 of {cite}`Hinrichs1996`, where
-$w_n(T)$ is written $\omega_{2^n}(T)$ and $n^{-1/2}t_n(T)$ is written $\lambda_n(T)$.
+$w_n(T)\leq n^{-1/2}t_n(T)$.
 :::
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} One Walsh norm under type
 :label: cor-type-walsh-scale
 
 Let $X$ be a nonzero real Banach space, $1<p\leq2$, $p'=p/(p-1)$, $T_p(X)<\infty$, and
-$s=\lceil(2T_p(X))^{p'}\rceil$. Then $w_s(X)\leq1/2$ and $K(X)\leq9000s\log(6000s^2)$. See
-Remark 2.5 of {cite}`LupiniKConvexity2026`.
+$s=\lceil(2T_p(X))^{p'}\rceil$. Then $w_s(X)\leq1/2$ and $K(X)\leq9000s\log(6000s^2)$.
 :::
 
 :::{prf:proof}
@@ -735,7 +704,7 @@ $$
 \leq T_p^G(X)\Bigl(\sum_{i=1}^n\|x_i\|^p\Bigr)^{1/p}
 $$
 
-for all $n\geq1$ and $x_1,\dots,x_n\in X$ (Remark 2.6 of {cite}`LupiniKConvexity2026`).
+for all $n\geq1$ and $x_1,\dots,x_n\in X$.
 :::
 
 :::{prf:proposition} Gaussian and Rademacher type constants
@@ -746,8 +715,6 @@ For every Banach space $X$ and $1<p\leq2$,
 $$
 T_p^G(X)\leq T_p(X)\leq\sqrt{\pi/2}\,T_p^G(X).
 $$
-
-These comparisons are standard; see Remark 2.6 of {cite}`LupiniKConvexity2026`.
 :::
 
 :::{prf:proof}
@@ -808,11 +775,10 @@ $p\in\mathbb{F}_2^m$, $|p|$ is its number of nonzero coordinates and $e_i$ is th
 vector, and for a real function $f$ on $\{-1,1\}^m$, $\widehat f(p)=\mathbb{E}_\sigma f(\sigma)
 \prod_i\sigma_i^{p_i}$. A function $h$ on $\{-1,1\}^k$ or $\{-1,1\}^{m\times m}$ is
 *globally odd* if $h(-x)=-h(x)$ for all $x$, and its *odd part* is
-$\operatorname{Odd}h(x)=\frac12(h(x)-h(-x))$ (Section 3 of {cite}`LupiniKConvexity2026`),
-Section 3 of {cite}`OpenAI2026`.
+$\operatorname{Odd}h(x)=\frac12(h(x)-h(-x))$.
 :::
 
-:::{prf:lemma} Lupini; OpenAI
+:::{prf:lemma} A Fourier coefficient of rank at least two
 :label: lem-rank-two-coefficient
 
 Let $m$ be an integer such that $d=\lceil2\log_2m\rceil$ satisfies $4\leq d<m$, let $a,b>0$,
@@ -827,9 +793,7 @@ $$
 $$
 
 for all sign matrices $S$ and all $i,j$. Then $|\widehat\Psi(P)|>4\cdot2^{-m^2}$ for some binary
-matrix $P$ of rank at least two. See Lemma 3.1 of {cite}`LupiniKConvexity2026`; the same statement
-with an unspecified positive lower bound depending only on $m$, $a$ and $b$, and the argument
-adapted here, are Lemma 3.1 of {cite}`OpenAI2026`.
+matrix $P$ of rank at least two.
 :::
 
 :::{prf:proof}
@@ -916,13 +880,12 @@ $20D(A+B)\leq\frac92E(A+B)$, which contradicts $D=(d+1)E\geq5E$.
 
 ## Moment lifts and the growth of Walsh norms
 
-:::{prf:lemma} OpenAI; Lupini
+:::{prf:lemma} Kahane's inequality for two moments
 :label: lem-moment-comparison
 
 Let $z_1,\dots,z_m$ be vectors of a Banach space and $S=\sum_{i=1}^m\varepsilon_iz_i$ on
-$\Omega_m$. Then $\|S\|_{L_2}\leq24\|S\|_{L_1}$. See Lemma 2.2 of {cite}`OpenAI2026` and
-Lemma A.1 of {cite}`LupiniKConvexity2026`. This is the case of the first two moments of Kahane's
-inequality, with an explicit constant; compare Section 2 of {cite}`Maurey2003`.
+$\Omega_m$. Then $\|S\|_{L_2}\leq24\|S\|_{L_1}$. This is the case of the first two moments of Kahane's
+inequality, with an explicit constant.
 :::
 
 :::{prf:proof}
@@ -960,8 +923,7 @@ so $\|S\|_{L_2}<24M$.
 
 Let $U\colon\mathcal{A}\to\mathcal{B}$ be an operator between real Banach spaces with a bounded
 linear right inverse, and let $D>0$ satisfy $\|U^*b^*\|\geq D^{-1}\|b^*\|$ for every
-$b^*\in\mathcal{B}^*$. Then $\inf\{\|a\|:Ua=b\}\leq D\|b\|$ for every $b\in\mathcal{B}$. See
-equation (2.8) of {cite}`OpenAI2026` and Appendix A, equation (A.1) of {cite}`LupiniKConvexity2026`.
+$b^*\in\mathcal{B}^*$. Then $\inf\{\|a\|:Ua=b\}\leq D\|b\|$ for every $b\in\mathcal{B}$.
 :::
 
 :::{prf:proof}
@@ -973,7 +935,7 @@ $|(U^*\psi)(a)|=|\psi(Ua)|\leq\mathfrak{p}(Ua)\leq\|a\|$. Hence $\|\psi\|\leq D$
 $\mathfrak{p}(b_0)=\psi(b_0)\leq D\|b_0\|$.
 :::
 
-:::{prf:lemma} OpenAI; Lupini
+:::{prf:lemma} Moment lifts
 :label: lem-moment-lifts
 
 Let $m\geq1$, $D_g,D_f\geq1$, and let $G$ and $F$ be real Banach spaces with $c_m(G^*)\leq D_g$
@@ -983,8 +945,6 @@ and $c_m(F)\leq D_f$. Put $a=(48D_g\sqrt m)^{-1}$ and $b=(48D_f\sqrt m)^{-1}$.
    $\mathbb{E}_\varepsilon\varepsilon_iP_\varepsilon=ax_i$ for every $i$.
 2. For $y_1,\dots,y_m\in B_{F^*}$ there are $Z_\delta\in B_{F^*}$, $\delta\in\Omega_m$, with
    $\mathbb{E}_\delta\delta_jZ_\delta=by_j$ for every $j$.
-
-See Lemma 2.3 of {cite}`OpenAI2026` and Lemma A.2 of {cite}`LupiniKConvexity2026`.
 :::
 
 :::{prf:proof}
@@ -1012,18 +972,16 @@ $\mathbb{E}_\delta\delta_jZ_\delta(w)=\Lambda_Z(\delta_jw)=by_j(w)$.
 Let $n\geq1$. A *frame* of length $r$ in $V_n$ is a linearly independent tuple
 $U=(u_1,\dots,u_r)$ in $V_n$. For $H\in\mathrm{GL}(n,\mathbb{F}_2)$ let $H^{-t}$ be the inverse
 of its transpose, $HU=(Hu_1,\dots,Hu_r)$ and $H^{-t}U=(H^{-t}u_1,\dots,H^{-t}u_r)$; then
-$Hu\cdot H^{-t}v=u\cdot v$ for $u,v\in V_n$ (Section 4.1 of {cite}`OpenAI2026`),
-Appendix A.2 of {cite}`LupiniKConvexity2026`.
+$Hu\cdot H^{-t}v=u\cdot v$ for $u,v\in V_n$.
 :::
 
-:::{prf:lemma} OpenAI; Lupini
+:::{prf:lemma} Pairs of frames
 :label: lem-binary-frames
 
 Let $r,s\geq0$ and $n\geq1$. If $(U,V)$ and $(U',V')$ are pairs of frames in $V_n$ of lengths
 $r$ and $s$ with $u_i\cdot v_j=u_i'\cdot v_j'$ for all $i,j$, there is
 $H\in\mathrm{GL}(n,\mathbb{F}_2)$ with $Hu_i=u_i'$ and $H^{-t}v_j=v_j'$ for all $i,j$. If
 $n\geq r+s$, every $r\times s$ matrix over $\mathbb{F}_2$ is the matrix $(u_i\cdot v_j)$ of some such pair.
-See Lemma 4.1 of {cite}`OpenAI2026` and Lemma A.3 of {cite}`LupiniKConvexity2026`.
 :::
 
 :::{prf:proof}
@@ -1041,15 +999,14 @@ $\pi'H=\pi$. For existence, given an $r\times s$ matrix $D$ over $\mathbb{F}_2$,
 $v_j=(D_{:,j},e_j)$ in $\mathbb{F}_2^r\times\mathbb{F}_2^s$, extended by zeros to $V_n$.
 :::
 
-:::{prf:lemma} OpenAI; Lupini
+:::{prf:lemma} Growth of the Walsh norms
 :label: lem-walsh-growth
 
 Let $m\geq1$ and $D_g,D_f\geq1$, put $a=(48D_g\sqrt m)^{-1}$ and $b=(48D_f\sqrt m)^{-1}$, and
 suppose that $d=\lceil2\log_2m\rceil$ satisfies $4\leq d<m$ and $\min\{ma,mb\}\geq80d(d+1)^2$.
 Let $G$ and $F$ be real Banach spaces with $c_m(G^*)\leq D_g$ and $c_m(F)\leq D_f$, let
 $T\colon G\to F$ be a nonzero operator, and let $n>4m$ be an integer with
-$w_{n-2m}(T)\leq2w_n(T)$. Then $w_{2(n-2m)}(T)\geq2^{-m^2-1}w_n(T)$. See
-Lemma 4.2 of {cite}`OpenAI2026` and, for the constant, Lemma A.4 of {cite}`LupiniKConvexity2026`.
+$w_{n-2m}(T)\leq2w_n(T)$. Then $w_{2(n-2m)}(T)\geq2^{-m^2-1}w_n(T)$.
 :::
 
 :::{prf:proof}
@@ -1193,14 +1150,13 @@ $w_{2n'}(T)\geq w_{kn'}(T)=w_{kn'}(\widetilde T)\geq|\widehat h(P)|\geq2^{-m^2}\
 2^{-m^2-1}w_n(T)$.
 :::
 
-:::{prf:lemma} OpenAI; Lupini
+:::{prf:lemma} Halving of the Walsh norms
 :label: lem-finite-rank-half-drop
 
 Let $m$, $D_g$, $D_f$, $a$ and $b$ satisfy the hypotheses of {prf:ref}`lem-walsh-growth`, let
 $K_0>m^2+1$ be an integer and $n_0=4m(K_0+2)+2$. Let $G$ and $F$ be real Banach spaces with
 $c_m(G^*)\leq D_g$ and $c_m(F)\leq D_f$, and $T\colon G\to F$ an operator of finite rank. Then
-$w_n(T)\leq\frac12w_{n-2m}(T)$ for every $n\geq n_0$. See Theorem 4.3 of {cite}`OpenAI2026` and
-Lemma A.5 of {cite}`LupiniKConvexity2026`.
+$w_n(T)\leq\frac12w_{n-2m}(T)$ for every $n\geq n_0$.
 :::
 
 :::{prf:proof}
@@ -1217,15 +1173,14 @@ $w_{n_i}(T)\geq c_1^iw_n(T)$, hence $0<w_n(T)\leq c_1^{-i}D_T2^{-(3/2)^in/2}$, w
 as $i\to\infty$.
 :::
 
-:::{prf:proposition} Lupini; OpenAI
+:::{prf:proposition} Uniform decay of the Walsh norms
 :label: prop-finite-rank-walsh-decay
 
 Let $m$, $D_g$, $D_f$, $a$ and $b$ satisfy the hypotheses of {prf:ref}`lem-walsh-growth`, let
 $n_0=4m(m^2+4)+2$, and let $\rho_N=1$ for $N<n_0$ and
 $\rho_N=2^{-\lfloor(N-n_0)/(2m)\rfloor}$ for $N\geq n_0$. Let $G$ and $F$ be real Banach spaces with
 $c_m(G^*)\leq D_g$ and $c_m(F)\leq D_f$, and let $T\colon G\to F$ be an operator-norm limit of
-operators of finite rank. Then $w_N(T)\leq\rho_N\|T\|$ for every $N\geq0$. See
-Proposition 4.1 of {cite}`LupiniKConvexity2026` and Theorem 4.3 of {cite}`OpenAI2026`.
+operators of finite rank. Then $w_N(T)\leq\rho_N\|T\|$ for every $N\geq0$.
 :::
 
 :::{prf:proof}
@@ -1239,14 +1194,13 @@ of finite rank, {prf:ref}`lem-walsh-norms-basic`(4) gives $w_N(T)=\lim_lw_N(T_l)
 
 ## Compact operators and the approximation property
 
-:::{prf:lemma} OpenAI; Lupini
+:::{prf:lemma} Factorisation through a compact operator
 :label: lem-compact-domain
 
 Let $m\geq1$, $\Delta\geq1$, and let $X$ be a real Banach space with $c_m(X^*)\leq\Delta$. For every
 nonzero finite-dimensional subspace $E$ of $X$ there are a Banach space $G$, an injective
 compact operator $J\colon G\to X$ and an operator $\iota\colon E\to G$ with $\|\iota\|\leq1$,
-$J\iota x=x$ for $x\in E$, $\|J\|\leq2$ and $c_m(G^*)\leq12\Delta$. See
-Lemma 5.1 of {cite}`OpenAI2026` and Lemma A.6 of {cite}`LupiniKConvexity2026`.
+$J\iota x=x$ for $x\in E$, $\|J\|\leq2$ and $c_m(G^*)\leq12\Delta$.
 :::
 
 :::{prf:proof}
@@ -1297,15 +1251,12 @@ and the supremum over $\sum_i\|g_i\|^2\leq1$ is $(\sum_i\|\theta_i\|^2)^{1/2}$ b
 {prf:ref}`lem-finite-sum-duality`. Hence $c_m(G^*)\leq12\Delta$.
 :::
 
-:::{prf:lemma} Lupini; OpenAI
+:::{prf:lemma} One Walsh norm under cotype
 :label: lem-cotype-walsh-scale
 
 Let $2\leq q,r<\infty$ and $t=\max\{q,r\}$. Let $X$ be a nonzero real Banach space with the
 approximation property such that $H=C_q(X)C_r(X^*)<\infty$, and let $m\geq16$ be an integer with
-$m^{1/t}\geq2211840H(\log_2m)^3$. Then $w_s(X)\leq1/2$ for $s=4m^3+20m+2$. See
-Proposition 4.2 and Remark 5.1 of {cite}`LupiniKConvexity2026`. The passage from operators of finite
-rank to $X$ through a compact operator and the approximation property is
-Section 5 of {cite}`OpenAI2026`.
+$m^{1/t}\geq2211840H(\log_2m)^3$. Then $w_s(X)\leq1/2$ for $s=4m^3+20m+2$.
 :::
 
 :::{prf:proof}
@@ -1332,13 +1283,13 @@ $\|z\|_{L_2}\leq\|x\|_{L_2}$ and $W_Nx=W_N^Jz$, so $\|W_Nx\|\leq2\rho_N\|x\|$. H
 $w_N(X)\leq2\rho_N$. For $N=s=n_0+4m$, where $n_0=4m(m^2+4)+2$, $\rho_s=1/4$.
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} A polynomial scale under cotype
 :label: prop-cotype-walsh-scale
 
 Let $2\leq q,r<\infty$, $t=\max\{q,r\}$, $B_t=2211840(6t/(e\log2))^3$ and $D_t=48B_t^{6t}$. Let
 $X$ be a nonzero real Banach space with the approximation property such that
 $H=C_q(X)C_r(X^*)<\infty$, and let $m=\lceil(\max\{16,B_tH\})^{2t}\rceil$ and $s=4m^3+20m+2$.
-Then $w_s(X)\leq1/2$ and $s\leq D_tH^{6t}$. See Proposition 4.2 of {cite}`LupiniKConvexity2026`.
+Then $w_s(X)\leq1/2$ and $s\leq D_tH^{6t}$.
 :::
 
 :::{prf:proof}
@@ -1351,24 +1302,21 @@ $w_s(X)\leq1/2$. Finally $s\leq6m^3$ as $m\geq4$, and $m\leq(B_tH)^{2t}+1\leq2(B
 $s\leq48B_t^{6t}H^{6t}$.
 :::
 
-:::{prf:theorem} Pisier
+:::{prf:theorem} Cotype of $X$ and $X^*$ with restricted exponents
 :label: thm-pisier-cotype
 
 Let $2\leq q,r<\infty$ with $1/q+1/r>1/2$, and let $X$ be a real Banach space with a Schauder
 basis or, more generally, with a family $(E_i)_{i\in I}$ of finite-dimensional subspaces, directed
 by inclusion, whose union is dense, and bounded linear projections $P_i$ of $X$ onto $E_i$ with
 $\sup_i\|P_i\|<\infty$. If $C_q(X)<\infty$ and $C_r(X^*)<\infty$, then $X$
-is $K$-convex (Theorem 1 and Remark 2(ii), p. VII.1 of {cite}`Pisier1981`).
+is $K$-convex.
 :::
 
-Pisier conjectured that the restriction $1/q+1/r>1/2$ can be removed
-(Remark 2(iii), p. VII.1 of {cite}`Pisier1981`), and indicated that his method gives the theorem for
-spaces with the bounded approximation property (p. VII.9 of {cite}`Pisier1981`).
-{prf:ref}`thm-cotype-k-convexity` removes the restriction for every space with the
-approximation property (Section 1.1 of {cite}`OpenAI2026`); these include the spaces with a Schauder
-basis ([](#sec-schauder-bases)).
+{prf:ref}`thm-pisier-cotype` is given here without proof. The restriction $1/q+1/r>1/2$ can be
+removed: {prf:ref}`thm-cotype-k-convexity` does this for every space with the approximation
+property; these include the spaces with a Schauder basis ([](#sec-schauder-bases)).
 
-:::{prf:theorem} Lupini; OpenAI
+:::{prf:theorem} $K$-convexity from cotype of $X$ and $X^*$
 :label: thm-cotype-k-convexity
 
 Let $2\leq q,r<\infty$, $t=\max\{q,r\}$, $B_t=2211840(6t/(e\log2))^3$, $D_t=48B_t^{6t}$ and
@@ -1379,10 +1327,8 @@ $$
 K(X)\leq A_tH^{6t}(1+\log H)\leq A_tH^{6t+1};
 $$
 
-in particular $X$ is $K$-convex. That $X$ is $K$-convex, with $K(X)$ bounded by a constant
-depending only on $q$, $r$, $C_q(X)$ and $C_r(X^*)$, is
-Theorem 1.1 and Corollary 1.2 of {cite}`OpenAI2026`; the bound is
-Theorem 1.3 of {cite}`LupiniKConvexity2026`.
+in particular $X$ is $K$-convex, with $K(X)$ bounded by a constant
+depending only on $q$, $r$, $C_q(X)$ and $C_r(X^*)$.
 :::
 
 :::{prf:proof}
@@ -1396,13 +1342,12 @@ $$
 and $1+\log H\leq H$ since $H\geq1$.
 :::
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} A smaller exponent
 :label: cor-cotype-k-convexity-improved
 
 Let $2\leq q,r<\infty$ and $t=\max\{q,r\}$. There is a constant $A_t'$ depending only on $t$ such
 that every nonzero real Banach space $X$ with the approximation property and
-$H=C_q(X)C_r(X^*)<\infty$ satisfies $K(X)\leq A_t'H^{3t}(\log(2H))^{9t+1}$. See
-Remark 5.1 of {cite}`LupiniKConvexity2026`.
+$H=C_q(X)C_r(X^*)<\infty$ satisfies $K(X)\leq A_t'H^{3t}(\log(2H))^{9t+1}$.
 :::
 
 :::{prf:proof}
@@ -1421,3 +1366,48 @@ $\log(6000s^2)\leq c_t+6t\log H+18t\log L_H\leq(c_t/\log2+24t)L_H$ with
 $c_t=\log(6000\cdot48^2C_t^{6t})$, and {prf:ref}`thm-walsh-k-convexity` gives the claim with
 $A_t'=9000\cdot48C_t^{3t}(c_t/\log2+24t)$.
 :::
+
+% history
+
+Orlicz showed in 1933 that the terms of an unconditionally convergent series in $L^p$ have norms
+that are summable to the power $\max\{p,2\}$ {cite:p}`Orlicz1933`, which is a statement on
+cotype. The general notions arose in the early 1970s, in work of Rosenthal and Maurey on the
+factorisation of operators through $L^p$ and of Hoffmann-Jørgensen on sums of independent random
+vectors {cite:p}`HoffmannJorgensen1974`; the story is told in Section 1 of {cite}`Maurey2003`.
+Beck, Giesy and James had studied before that the spaces that do not contain $\ell_1^n$
+uniformly. Pisier proved in 1973 that they are the spaces of type $p$ for some $p>1$
+{cite:p}`Pisier1973`.
+
+Maurey and Pisier introduced $K$-convexity in 1976, because type $p$ of a $K$-convex space
+amounts to cotype $p/(p-1)$ of its dual, and conjectured that every space of type $p>1$ is
+$K$-convex {cite:p}`MaureyPisier1976`. Pisier proved the conjecture in a paper of 1982, with the
+characterisation by a holomorphic semigroup that is quoted at the beginning (Theorem 2.1 and
+Remark 2.3 of {cite}`Pisier1982`). {prf:ref}`lem-pisier-commuting-projections` and
+{prf:ref}`thm-pisier-cotype` come from a seminar lecture of Pisier of 1981 {cite:p}`Pisier1981`.
+For $q=r=2$ Pisier had shown before that a space with the approximation property is even
+isomorphic to a Hilbert space {cite:p}`Pisier1980Factorisation`. The lecture conjectures that
+the restriction $1/q+1/r>1/2$ can be removed (Remark 2(iii), p. VII.1 of {cite}`Pisier1981`) and
+indicates that its method gives the theorem for spaces with the bounded approximation property
+(p. VII.9 of {cite}`Pisier1981`). Hinrichs compared type and $K$-convexity of operators with
+Walsh norms in 1996 and 1999. {prf:ref}`thm-hinrichs-walsh-type` is in the first paper, where
+$w_n(T)$ is written $\omega_{2^n}(T)$ and $n^{-1/2}t_n(T)$ is written $\lambda_n(T)$
+{cite:p}`Hinrichs1996`. In the second one $w_n(T)$ is $2^{-n/2}w_{2^n}(T)$, and $K(X)$ is
+bounded, under the hypothesis of {prf:ref}`thm-walsh-k-convexity`, by a constant that depends
+only on $s$ (Theorem 3.10, p. 136 of {cite}`Hinrichs1999`).
+
+The restriction in the theorem of Pisier was removed, for spaces with the approximation
+property, in a preprint of OpenAI of 2026, with a bound for $K(X)$ that depends only on the
+exponents and the cotype constants (Theorem 1.1 and Corollary 1.2 of {cite}`OpenAI2026`). The
+moment lifts, the growth of Walsh norms and the factorisation through a compact operator are
+from this preprint. Its version of {prf:ref}`lem-rank-two-coefficient` has an unspecified
+positive lower bound depending only on $m$, $a$ and $b$, and the proof given here adapts its
+argument (Lemma 3.1 of {cite}`OpenAI2026`). A preprint of Lupini of the same year makes this
+coefficient estimate effective (Lemma 3.1 of {cite}`LupiniKConvexity2026`) and proves the
+polynomial bounds for $K(X)$ in {prf:ref}`thm-walsh-k-convexity` and
+{prf:ref}`thm-cotype-k-convexity` and in {prf:ref}`cor-type-k-convexity` (Theorems 1.1 and 1.3
+and Corollary 1.2 of {cite}`LupiniKConvexity2026`). Neither preprint has been refereed.
+
+The text follows these two preprints. {prf:ref}`prop-maurey-inverse` is due to Maurey (Remark 10
+of {cite}`Maurey2003`), as is {prf:ref}`lem-derivative-logarithm`, which Maurey proves by the
+three lines theorem (Lemma 14 and proof of Theorem 13 of {cite}`Maurey2003`); the proof by
+harmonic measure is Lemma 2.3 of {cite}`LupiniKConvexity2026`.

@@ -1,8 +1,8 @@
 (sec-group-completions)=
 # Completeness and completions
 
-A topological group is complete in the sense of Raikov when every net that is
-Cauchy on both sides converges, and complete in the sense of Weil when every
+A topological group is Raikov complete when every net that is
+Cauchy on both sides converges, and Weil complete when every
 net that is Cauchy on one side converges. Every Hausdorff group is a dense
 subgroup of a Raikov complete group, unique up to isomorphism, its Raikov
 completion; a Weil completion exists only under a condition on the inversion,
@@ -20,14 +20,11 @@ A net $(g_\alpha)_{\alpha\in A}$ in a topological group $G$ is *left
 Cauchy* (respectively, *right Cauchy*) if for every
 $U\in\mathcal{V}(e_G)$ there is $\alpha_0$ with $g_\alpha^{-1}g_\beta\in U$
 (respectively, $g_\beta g_\alpha^{-1}\in U$) for all $\alpha,\beta>\alpha_0$,
-and *Cauchy* if it is both
-(Definitions 7.1.1 and 7.1.25 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+and *Cauchy* if it is both.
 These are the Cauchy nets for the left, the right and the two-sided
 uniformity of {prf:ref}`def-group-uniformities`. If $(g_\alpha)$ is
-left Cauchy, then $(g_\alpha^{-1})$ is right Cauchy
-(Remark 7.1.28(a) of {cite}`AussenhoferDikranjanGiordanoBruno2022`), and
-continuous homomorphisms preserve Cauchy, left Cauchy and right Cauchy nets
-(Exercise 7.3.1(b) of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+left Cauchy, then $(g_\alpha^{-1})$ is right Cauchy, and
+continuous homomorphisms preserve Cauchy, left Cauchy and right Cauchy nets.
 :::
 
 :::{prf:definition} Raikov and Weil completeness
@@ -35,13 +32,11 @@ continuous homomorphisms preserve Cauchy, left Cauchy and right Cauchy nets
 
 A topological group $G$ is *complete*, or *Raikov complete*, if every
 Cauchy net in $G$ converges, and *Weil complete* if every left Cauchy net,
-or equivalently every right Cauchy net, converges
-(Definitions 7.1.5 and 7.1.27, Remark 7.1.28(a) of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+or equivalently every right Cauchy net, converges.
 Every Weil complete group is Raikov complete, and for abelian groups the two
-notions coincide (Section 7.1.3 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
-Bourbaki calls a group complete when its left and right uniformities are
-complete, that is, when it is Weil complete
-(Chapter III, §3, no. 3, Definition 2 of {cite}`Bourbaki1989`).
+notions coincide.
+Elsewhere a group is called complete when its left and right uniformities are
+complete, that is, when it is Weil complete.
 :::
 
 :::{prf:proposition}
@@ -49,21 +44,18 @@ complete, that is, when it is Weil complete
 
 Let $G$ be a topological group.
 
-1. $G$ is complete if and only if its Hausdorff reflection is complete
-   (Proposition 7.1.7(b) of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+1. $G$ is complete if and only if its Hausdorff reflection is complete.
 1. If $G$ is complete and Hausdorff, a subgroup of $G$ is complete if and
-   only if it is closed (Proposition 7.1.8 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+   only if it is closed.
 1. A product of topological groups is complete if and only if each factor
-   is (Proposition 7.1.9 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+   is.
 1. A metrizable group is complete if and only if every Cauchy sequence
-   converges (Lemma 7.1.13 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+   converges.
 
-The same statements (i)–(iii) hold for Weil completeness
-(Exercise 7.3.5 of {cite}`AussenhoferDikranjanGiordanoBruno2022`; Chapter III, §3, no. 3 of {cite}`Bourbaki1989`). If $K$ is a closed normal
+The same statements (i)–(iii) hold for Weil completeness. If $K$ is a closed normal
 subgroup of a Hausdorff group $G$ and $K$ and $G/K$ are Weil complete, so is
-$G$ (Chapter III, §3, Exercise 9 of {cite}`Bourbaki1989`); but a quotient of a
-Weil complete group by a closed normal subgroup need not be Weil complete
-(Chapter III, §3, no. 3 of {cite}`Bourbaki1989`).
+$G$; but a quotient of a
+Weil complete group by a closed normal subgroup need not be Weil complete.
 :::
 
 :::{prf:proposition} Quotients of metrizable groups
@@ -71,8 +63,7 @@ Weil complete group by a closed normal subgroup need not be Weil complete
 
 Let $G$ be a metrizable topological group and $H$ a closed normal subgroup of
 $G$. Then the quotient group $G/H$ is metrizable, and if $G$ is Weil
-complete, then so is $G/H$
-(Chapter IX, §3, no. 1, Proposition 4 of {cite}`Bourbaki1989b`). Without
+complete, then so is $G/H$. Without
 metrizability the second assertion fails: a quotient of a Weil complete group
 by a closed normal subgroup need not be Weil complete
 ({prf:ref}`prop-completeness-permanence`).
@@ -123,8 +114,7 @@ or that $H$ is closed.
 If some neighbourhood of the identity of a topological group $G$ is complete
 for the left or for the right uniformity, then $G$ is Weil complete. In
 particular every locally compact group is Weil complete, and every locally
-compact subgroup of a Hausdorff group is closed
-(Chapter III, §3, no. 3, Proposition 4 and Corollaries 1 and 2 of {cite}`Bourbaki1989`; Proposition 8.2.6 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+compact subgroup of a Hausdorff group is closed.
 :::
 
 :::{prf:proof}
@@ -136,13 +126,11 @@ isomorphisms of the left uniformity
 complete, and the left Cauchy net $(g_\beta)_{\beta\geq\alpha_0}$ converges in
 it. If $U$ is complete for the right uniformity, then $U^{-1}$ is complete for
 the left one, because the inversion is an isomorphism of the right uniformity
-onto the left one ({prf:ref}`prop-uniformities-properties`)
-(Chapter III, §3, no. 3, Proposition 4 of {cite}`Bourbaki1989`). If $G$ is
+onto the left one ({prf:ref}`prop-uniformities-properties`). If $G$ is
 locally compact and $U$ has compact closure, then directly a subnet of
 $(g_\beta)_{\beta\geq\alpha_0}$ converges in the compact set
 $g_{\alpha_0}\overline{U}$, and a left Cauchy net with a convergent subnet
-converges (Proposition 8.2.6 and
-Lemma 7.1.26 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). Finally, a locally
+converges. Finally, a locally
 compact subgroup of a Hausdorff group is Weil complete, hence complete, and
 therefore closed by {prf:ref}`prop-complete-absolutely-closed`.
 :::
@@ -152,7 +140,7 @@ therefore closed by {prf:ref}`prop-complete-absolutely-closed`.
 
 A Hausdorff group $G$ is complete if and only if for every topological
 embedding $j$ of $G$ into a Hausdorff group $H$ the subgroup $j(G)$ is closed
-in $H$ (Proposition 7.1.22 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+in $H$.
 :::
 
 :::{prf:definition} Raikov completion
@@ -160,8 +148,7 @@ in $H$ (Proposition 7.1.22 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
 
 A *completion*, or *Raikov completion*, of a Hausdorff group $G$ is
 a complete Hausdorff group $\widetilde G$ together with a topological
-embedding $\iota\colon G\to\widetilde G$ whose image is dense
-(Section 7.1.2 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+embedding $\iota\colon G\to\widetilde G$ whose image is dense.
 :::
 
 :::{prf:theorem} Existence and uniqueness of the Raikov completion
@@ -173,12 +160,10 @@ uniquely to a continuous homomorphism $\widetilde f\colon\widetilde G\to H$
 with $f=\widetilde f\circ\iota$. Consequently the completion is unique up to
 topological isomorphism, continuous homomorphisms of Hausdorff groups extend
 to their completions, and the completion of a product is the product of the
-completions (Theorems 7.1.10 and 7.1.18, Corollaries 7.1.19
-and 7.1.20 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). In Bourbaki's terms,
+completions. In other words,
 every Hausdorff group is isomorphic to a dense subgroup of a group complete
-for its two-sided uniformity (Chapter III, §3, Exercise 6 of {cite}`Bourbaki1989`). The completion
-of a metrizable group is metrizable
-(Proposition 7.1.16 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+for its two-sided uniformity. The completion
+of a metrizable group is metrizable.
 :::
 
 :::{prf:proof}
@@ -189,10 +174,8 @@ identity for a group topology in which the constant nets form a dense copy of
 $G$ and every Cauchy net converges. Its Hausdorff reflection, the quotient by
 the null nets, is complete and contains $G$ as a dense subgroup. A continuous
 homomorphism into a complete Hausdorff group carries a net converging to
-$g\in\widetilde G$ to a Cauchy net, whose limit defines $\widetilde f(g)$
-(proofs of Theorems 7.1.10 and 7.1.18 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
-The completion can also be built from the minimal Cauchy filters on $G$
-(Theorem 7.2.10 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+$g\in\widetilde G$ to a Cauchy net, whose limit defines $\widetilde f(g)$.
+The completion can also be built from the minimal Cauchy filters on $G$.
 :::
 
 :::{prf:theorem} Weil completion
@@ -202,16 +185,13 @@ A Hausdorff group $G$ is isomorphic to a dense subgroup of a Weil complete
 group if and only if the image under $x\mapsto x^{-1}$ of every Cauchy filter
 for the right uniformity of $G$ is a Cauchy filter for the right uniformity;
 the Weil complete group, the *Weil completion* of $G$, is then unique up
-to isomorphism (Chapter III, §3, no. 4, Theorem 1 of {cite}`Bourbaki1989`), and
+to isomorphism, and
 it is the Raikov completion of $G$, since in $G$ the left and right Cauchy
-nets then coincide (Section 7.1.3 and
-Exercise 7.3.3 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). The closures of the
+nets then coincide. The closures of the
 neighbourhoods of the identity of $G$ form a basis of neighbourhoods of the
-identity of its Weil completion
-(Chapter III, §3, no. 4, Proposition 7 of {cite}`Bourbaki1989`). The condition
+identity of its Weil completion. The condition
 holds when the left and right uniformities of $G$ coincide, in particular when
-$G$ is commutative, and the completion of a commutative group is commutative
-(Chapter III, §3, no. 5, Theorem 2 and its proof of {cite}`Bourbaki1989`).
+$G$ is commutative, and the completion of a commutative group is commutative.
 :::
 
 :::{prf:proof}
@@ -220,8 +200,7 @@ its right uniformity, because the product of two Cauchy filters is a Cauchy
 filter base; the condition is exactly what is needed to extend the inversion.
 The extended operations make the completion a group by the principle of
 extension of identities, and the group is complete; uniqueness follows from
-the extension of continuous homomorphisms into complete Hausdorff groups
-(Chapter III, §3, no. 4 of {cite}`Bourbaki1989`).
+the extension of continuous homomorphisms into complete Hausdorff groups.
 :::
 
 :::{prf:example} Symmetric groups
@@ -232,8 +211,7 @@ with the topology of pointwise convergence on the discrete space $X$. Then
 $S(X)$ is Raikov complete, but it is not Weil complete and has no Weil
 completion: for distinct $x_1,x_2,\dots\in X$, the cycles $f_n$ sending
 $x_i$ to $x_{i+1}$ for $i<n$ and $x_n$ to $x_1$ form a left Cauchy sequence
-converging pointwise to a map of $X$ onto $X\setminus\{x_1\}$
-(Proposition 7.1.29 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). For
+converging pointwise to a map of $X$ onto $X\setminus\{x_1\}$. For
 $X=\mathbb{N}$ this is the Polish group $S_\infty$, which has no compatible
 complete left-invariant metric; see also {prf:ref}`ex-s-infinity`.
 :::
@@ -247,8 +225,7 @@ subgroup of $F$, and let $f\colon A\times B\to G$ be a $\mathbb{Z}$-bilinear
 map, that is, $f(x+x',y)=f(x,y)+f(x',y)$ and $f(x,y+y')=f(x,y)+f(x,y')$, which
 is continuous for the topology induced by $E\times F$ on $A\times B$. Then $f$
 extends to a continuous $\mathbb{Z}$-bilinear map $g\colon E\times F\to G$,
-and $g$ is the only continuous map from $E\times F$ to $G$ that extends $f$
-(Chapter III, §6, no. 5, Theorem 1 of {cite}`Bourbaki1989`). The proof below does
+and $g$ is the only continuous map from $E\times F$ to $G$ that extends $f$. The proof below does
 not use that $E$ and $F$ are complete or Hausdorff.
 :::
 
@@ -321,14 +298,43 @@ Let $G$ be a Hausdorff group with a basis $\{N_i:i\in I\}$ of neighbourhoods
 of the identity consisting of open normal subgroups. Then the completion of
 $G$ is topologically isomorphic to the inverse limit of the discrete groups
 $G/N_i$ ({prf:ref}`def-inverse-limit`), and it is compact if and only
-if every $N_i$ has finite index
-(Proposition 7.2.11 of {cite}`AussenhoferDikranjanGiordanoBruno2022`; Chapter III, §7, no. 3, Corollary 2 to Proposition 2 of {cite}`Bourbaki1989`).
+if every $N_i$ has finite index.
 For a prime $p$, the completion of $\mathbb{Z}$ with its $p$-adic topology is
 the group $\mathbb{J}_p$ of $p$-adic integers, and the completion of
 $\mathbb{Z}$ with the topology of the subgroups $n\mathbb{Z}$, $n\geq1$, is
-isomorphic to $\prod_p\mathbb{J}_p$
-(Exercise 7.3.10 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+isomorphic to $\prod_p\mathbb{J}_p$.
 :::
+
+% history
+
+Van Dantzig developed a theory of completion for topological groups with a countable basis in
+1932, by means of fundamental sequences, which are Cauchy on one side {cite:p}`VanDantzig1932`.
+That memoir finds the condition under which a group can be completed: if $x_i\to1$ and $(y_i)$
+is fundamental, then $y_ix_iy_i^{-1}\to1$. It also shows that locally compact groups are
+complete, and that a complete group is closed in every larger group. Weil introduced uniform
+spaces and their completions in 1937, and took up there the problem of completing a topological
+group {cite:p}`Weil1937`. Dieudonné observed in 1944 that the group of homeomorphisms of $[0,1]$
+is not isomorphic to a subgroup of a group that is complete for a one-sided uniformity
+({cite}`Dieudonne1944Completion`; Section 2 of {cite}`Klee1952`).
+
+That every Hausdorff group has a completion for the two-sided uniformity was proved by Raikov in
+1946 {cite:p}`Raikov1946`. Raikov also showed that the groups complete in this sense are those
+that are closed in every larger group, as in {prf:ref}`prop-complete-absolutely-closed` (Section
+3.9 of {cite}`ArhangelskiiTkachenko2008`). The construction was described again, with some
+changes, by Graev in 1950 {cite:p}`Graev1950`. The names Raikov complete and Weil complete
+distinguish the two notions.
+
+The two completions of $\mathbb{Z}$ in {prf:ref}`prop-linear-completion` are older than the
+general theory. The $p$-adic numbers are due to Hensel. Prüfer studied in 1925 the solutions of
+infinite systems of congruences for all moduli, and decomposed the ring of their fractions into
+fields of $p$-adic numbers {cite:p}`Pruefer1925`.
+
+The text follows the book of Außenhofer, Dikranjan and Giordano Bruno (Chapter 7 of
+{cite}`AussenhoferDikranjanGiordanoBruno2022`), which contains the example of the symmetric
+groups, and Chapter III of Bourbaki {cite:p}`Bourbaki1989`. Bourbaki calls a group complete when
+it is Weil complete here. The Weil completion and the extension of bilinear maps are taken from
+Bourbaki, and so are the quotients of metrizable groups (Chapter IX, §3 of
+{cite}`Bourbaki1989b`).
 
 % formalisation-note
 

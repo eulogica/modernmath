@@ -14,6 +14,7 @@ the points of the space is computed in Theorem~\ref{thm:number-of-ultrafilters}.
 
 \begin{definition}[Ultrafilter space]\label{def:ultrafilter-space}
 \uses{def:ultrafilter, def:topological-basis, def:generated-topology, prop:topological-basis, prop:ultrafilter-properties}
+\source{\cite[Chapter~I, \S9, Exercises~25 and~26]{Bourbaki1989}}
 Let $X$ be a set and $\operatorname{Ult}(X)$ the set of the ultrafilters on $X$. For $A\subseteq X$ let
 \[
 \widehat{A}=\{u\in\operatorname{Ult}(X):A\in u\}.
@@ -21,12 +22,13 @@ Let $X$ be a set and $\operatorname{Ult}(X)$ the set of the ultrafilters on $X$.
 Since $\widehat{A}\cap\widehat{B}=\widehat{A\cap B}$ for all $A,B\subseteq X$ (Proposition~\ref{prop:ultrafilter-properties})
 and $\widehat{X}=\operatorname{Ult}(X)$, the sets $\widehat{A}$ form a base of the topology that they generate
 (Proposition~\ref{prop:topological-basis}). The set $\operatorname{Ult}(X)$ with this topology is the \emph{ultrafilter
-space} of $X$ \cite[Chapter~I, \S9, Exercises~25 and~26]{Bourbaki1989}. For $x\in X$ let $\pi_X(x)$ be the principal
+space} of $X$. For $x\in X$ let $\pi_X(x)$ be the principal
 ultrafilter at $x$; this defines a map $\pi_X\colon X\to\operatorname{Ult}(X)$.
 \end{definition}
 
 \begin{proposition}[Basic properties of ultrafilter spaces]\label{prop:ultrafilter-space}
 \uses{def:ultrafilter-space, def:topological-space, def:dense-embedding, def:filter-convergence, def:interior-closure, def:finer-topology, def:neighbourhood, def:ultrafilter, def:dense}
+\source{\cite[Chapter~I, \S9, Exercises~25(c) and~26]{Bourbaki1989}}
 Let $X$ be a set.
 \begin{enumerate}
 \item For all $A,B\subseteq X$ we have $\widehat{A\cap B}=\widehat{A}\cap\widehat{B}$,
@@ -37,7 +39,6 @@ Let $X$ be a set.
 \item Let $u\in\operatorname{Ult}(X)$. The map $\pi_X$ has limit $u$ along the ultrafilter $u$, and a set $A\subseteq X$ belongs
   to $u$ if and only if $\pi_X^{-1}(N)\subseteq A$ for some neighbourhood $N$ of $u$.
 \end{enumerate}
-For the first assertion of (2) see \cite[Chapter~I, \S9, Exercises~25(c) and~26]{Bourbaki1989}.
 \end{proposition}
 
 \begin{proof}
@@ -60,13 +61,13 @@ with $\pi_X^{-1}(N)\subseteq A$, there is $B\in u$ with $\widehat{B}\subseteq N$
 
 \begin{theorem}[Ultrafilter spaces are compact Hausdorff spaces]\label{thm:ultrafilter-space-compact}
 \uses{def:ultrafilter-space, def:filter-convergence, def:compact-space, def:hausdorff-space, def:ultrafilter}
+\source{\cite[Chapter~I, \S9, Exercise~26]{Bourbaki1989}}
 Let $X$ be a set. Every ultrafilter $\mathcal{U}$ on the space $\operatorname{Ult}(X)$ converges to exactly one point, the
 ultrafilter
 \[
 \{A\subseteq X:\widehat{A}\in\mathcal{U}\}.
 \]
-In particular $\operatorname{Ult}(X)$ is a compact Hausdorff space
-\cite[Chapter~I, \S9, Exercise~26]{Bourbaki1989}.
+In particular $\operatorname{Ult}(X)$ is a compact Hausdorff space.
 \end{theorem}
 
 \begin{proof}
@@ -83,10 +84,10 @@ assertion follows from Theorems~\ref{thm:compact-criteria} and~\ref{thm:hausdorf
 
 \begin{theorem}[Extension of maps to ultrafilter spaces]\label{thm:ultrafilter-extension}
 \uses{def:ultrafilter-space, def:filter-convergence, def:compact-space, def:hausdorff-space, def:continuous-map, def:ultrafilter}
+\source{see also \cite[Chapter~I, \S9, Exercises~25(d) and~26]{Bourbaki1989}}
 Let $X$ be a set, $Y$ a compact Hausdorff space and $f\colon X\to Y$ a map. For every ultrafilter $u$ on $X$ the map $f$ has
 exactly one limit $\widehat{f}(u)$ along $u$. The map $\widehat{f}\colon\operatorname{Ult}(X)\to Y$ is continuous, it satisfies
-$\widehat{f}\circ\pi_X=f$, and it is the only continuous map with this property. See also
-\cite[Chapter~I, \S9, Exercises~25(d) and~26]{Bourbaki1989}.
+$\widehat{f}\circ\pi_X=f$, and it is the only continuous map with this property.
 \end{theorem}
 
 \begin{proof}
@@ -136,6 +137,30 @@ $(x,u)\in F$. Then $z\in U$ and $z\in X\setminus U$, a contradiction.
 For a continuous map $f$, Definition~\ref{def:proper-map} asks that $f\times\mathrm{id}_Z$ be closed for all topological
 spaces $Z$. By Proposition~\ref{prop:proper-map-ultrafilter-space} one compact Hausdorff space $Z$, which depends only on the set
 $X$, is enough.
+
+\history
+
+The space of the ultrafilters on a set was found in 1937 from two sides. Stone made the set of the
+prime ideals of a Boolean ring into a topological space, which is a totally disconnected locally
+compact Hausdorff space, and compact if the ring has a unit \cite{Stone1937}. The prime ideals of the
+ring of all subsets of $X$ are the complements of the ultrafilters on $X$, so this construction
+contains Theorem~\ref{thm:ultrafilter-space-compact}. In the same year Čech studied the largest
+compactification of a completely regular space, described in
+Section~\ref{sec:stone-cech-compactification}. For the space of the integers with the discrete
+topology Čech wrote that a point of the compactification outside the space can hardly be given
+effectively, and left open how many points there are \cite[p.~823]{Cech1937}. Pospíšil answered the
+question in the same year, for all infinite discrete spaces \cite{Pospisil1937}
+(Theorem~\ref{thm:number-of-ultrafilters}). A copy of the space for $X=\mathbb{N}$, as the closure of
+a sequence in a cube, occurs already in a paper of Tychonoff of 1935 \cite{Tychonoff1935},
+\cite[p.~179]{Engelking1989}.
+
+Filters and ultrafilters are the subject of two notes of Cartan of 1937. The second characterises
+compact spaces by the convergence of ultrafilters \cite{Cartan1937Ultrafilters}. In 1948 Samuel based
+the theory of compactifications of uniform spaces on ultrafilters \cite{Samuel1948Ultrafilters}.
+
+The text follows two exercises of Bourbaki \cite[Chapter~I, \S9, Exercises~25 and~26]{Bourbaki1989},
+in which the name ultrafilter space is used. There the points of the space of a general $X$ are
+maximal filters with a base of closed sets, and for discrete $X$ these are the ultrafilters on $X$.
 
 % formalisation-note
 

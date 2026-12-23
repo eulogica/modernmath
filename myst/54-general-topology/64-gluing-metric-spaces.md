@@ -44,7 +44,7 @@ If $\varepsilon>0$, two different points have a positive distance. For $0<r\le\v
 :label: def-glued-metric-space
 
 Let $X$, $Y$ and $Z$ be metric spaces, where $Z$ is not empty, and let $\Phi\colon Z\to X$ and $\Psi\colon Z\to Y$ be isometric maps. The *gluing* $X\sqcup_ZY$ of $X$ and $Y$ along $Z$ is the metric space that belongs to the pseudometric space $(X\sqcup Y,d_0)$ by {prf:ref}`prop-metric-identification`, that is, the quotient
-of $X\sqcup Y$ in which points at distance $0$ are identified. Let $j_X\colon X\to X\sqcup_ZY$ and $j_Y\colon Y\to X\sqcup_ZY$ be the canonical maps. If $\Phi(Z)$ and $\Psi(Z)$ are closed, this is the gluing of Chapter I.5, Definition 5.23 and Lemma 5.24 of {cite}`BridsonHaefliger1999`.
+of $X\sqcup Y$ in which points at distance $0$ are identified. Let $j_X\colon X\to X\sqcup_ZY$ and $j_Y\colon Y\to X\sqcup_ZY$ be the canonical maps.
 :::
 
 :::{prf:proposition} Gluing of metric spaces
@@ -69,7 +69,6 @@ In the situation of {prf:ref}`def-glued-metric-space` the following hold.
 1. If $X$ and $Y$ are complete, then $X\sqcup_ZY$ is complete.
 1. If $X$ and $Y$ are proper, then $X\sqcup_ZY$ is proper.
 
-For closed sets $\Phi(Z)$ and $\Psi(Z)$ (1) and (3) are contained in Chapter I.5, Definition 5.23 and Lemma 5.24 of {cite}`BridsonHaefliger1999`, and (2) is Chapter I.5, Exercise 5.25(1) of {cite}`BridsonHaefliger1999`.
 :::
 
 :::{prf:proof}
@@ -93,7 +92,7 @@ $$
 1. This is a metric on the disjoint union $\bigsqcup_{i\in I}X_i$, and its topology is the sum topology. The canonical maps $X_i\to\bigsqcup_{i\in I}X_i$ are isometric, and points of different spaces have distance at least $1$.
 1. If every $X_i$ is complete, then $\bigsqcup_{i\in I}X_i$ is complete.
 
-In particular the sum of a family of metrizable spaces is metrizable (Theorem 4.2.1 of {cite}`Engelking1989`).
+In particular the sum of a family of metrizable spaces is metrizable.
 :::
 
 :::{prf:proof}
@@ -121,16 +120,17 @@ $g_{n+1}\circ f_n=g_n$.
 (2) If $D_n$ is a countable dense subset of $X_n$ for every $n$, then $\bigcup_{n\in\mathbb{N}}g_n(D_n)$ is countable and dense in $X_\infty$.
 :::
 
-The space $X_\infty$ is unique up to isometry: if $X'$ and $g'_n$ have the same properties, then $g_n(x)\mapsto g'_n(x)$ defines an isometry $X_\infty\to X'$, because the distance of $g_n(x)$ and $g_k(y)$ is that of $f_{n,m}(x)$ and $f_{k,m}(y)$ in $X_m$ for large $m$. It is called the *direct limit* of the sequence. A sequence
-of gluings gives such isometric maps; see Chapter I.5, 5.26 of {cite}`BridsonHaefliger1999`.
+The space $X_\infty$ is unique up to isometry: if $X'$ and $g'_n$ have the same properties, then
+$g_n(x)\mapsto g'_n(x)$ defines an isometry $X_\infty\to X'$, because the distance of $g_n(x)$
+and $g_k(y)$ is that of $f_{n,m}(x)$ and $f_{k,m}(y)$ in $X_m$ for large $m$. It is called the
+*direct limit* of the sequence. A sequence of gluings gives such isometric maps.
 
 :::{prf:example}
 :label: ex-gluing-metric-spaces
 
 1. The gluing of two copies of $[0,\infty)$ along their subspaces $\{0\}$ is isometric to $\mathbb{R}$.
 1. The gluing of two copies of $\mathbb{R}$ along $\mathbb{Q}$ is isometric to $\mathbb{R}$. So the two points $\sqrt2$ of the two copies are identified, although $\sqrt2\notin\mathbb{Q}$, and the condition in {prf:ref}`prop-gluing-closed-sets`(1) cannot be omitted.
-1. Let $J_1=[0,1]$, and let $J_{n+1}$ be the gluing of $J_n$ and $[0,1]$ along the point $0$. The direct limit of the spaces $J_n$ consists of countably many copies of $[0,1]$ with the common point $0$. Points $s$ and $t$ of two different copies have distance $s+t$. It is the hedgehog of spininess $\aleph_0$ of
-   Example 4.1.5 of {cite}`Engelking1989`.
+1. Let $J_1=[0,1]$, and let $J_{n+1}$ be the gluing of $J_n$ and $[0,1]$ along the point $0$. The direct limit of the spaces $J_n$ consists of countably many copies of $[0,1]$ with the common point $0$. Points $s$ and $t$ of two different copies have distance $s+t$. It is called the *hedgehog of spininess $\aleph_0$*.
 1. The direct limit of the intervals $[0,1-2^{-n}]$ with the inclusion maps is $[0,1)$. So a direct limit of compact metric spaces need not be complete.
 
 :::
@@ -144,6 +144,22 @@ of gluings gives such isometric maps; see Chapter I.5, 5.26 of {cite}`BridsonHae
 
 (4) The inclusions of the intervals in $[0,1)$ have the properties of the maps $g_n$ in {prf:ref}`thm-metric-direct-limit`.
 :::
+
+% history
+
+Two older constructions are special cases. Engelking credits Urysohn, in 1927, with the
+discovery of the hedgehogs, in which intervals are glued at one point ({cite}`Urysohn1927`;
+Example 4.1.5 and the notes to Section 4.1 of {cite}`Engelking1989`), and gives a metric on the
+disjoint union of metric spaces of diameter at most $1$ (Theorem 4.2.1 of
+{cite}`Engelking1989`). In 1981 Gromov compared two metric spaces by all metrics on their
+disjoint union that extend the given ones (§6, p. 63 of {cite}`Gromov1981`). Those of
+{prf:ref}`def-glued-distance` are examples.
+
+The gluing of metric spaces along isometric closed subspaces is presented by Bridson and
+Haefliger as a basic construction of metric geometry (Chapter I.5, Definition 5.23, Lemma 5.24
+and Exercise 5.25(1) of {cite}`BridsonHaefliger1999`), together with sequences of gluings
+(Chapter I.5, 5.26 of {cite}`BridsonHaefliger1999`). Here the subspaces need not be closed, and
+the distances on $Z$ need only agree up to $2\varepsilon$, as in Mathlib.
 
 % formalisation-note
 

@@ -6,18 +6,19 @@ sum of its components (Proposition~\ref{prop:locally-connected-components}). Loc
 (Proposition~\ref{prop:locally-connected-permanence}), and to products in which only finitely many factors are not connected
 (Theorem~\ref{thm:products-locally-connected}).
 
-As in Definition~\ref{def:connected-space}, connected sets are not empty. The connected neighbourhoods of the definition need not be open, as in
-\cite[Problem~6.3.3]{Engelking1989}. In Mathlib and in \cite[Definition~27.7]{Willard1970} they are open, which gives the same spaces
-(Proposition~\ref{prop:locally-connected-criteria}).
+As in Definition~\ref{def:connected-space}, connected sets are not empty. The connected neighbourhoods of the definition need not be open.
+The requirement that they are open, which is also in use, gives the same spaces (Proposition~\ref{prop:locally-connected-criteria}).
 
 \begin{definition}[Locally connected space]\label{def:locally-connected-space}
 \uses{def:connected-space, def:neighbourhood}
-A topological space $X$ is \emph{locally connected} if for every $x\in X$ every neighbourhood of $x$ contains a connected neighbourhood of $x$
-\cite[Chapter~I, \S11, no.~6, Definition~4]{Bourbaki1989}.
+\source{\cite[Chapter~I, \S11, no.~6, Definition~4]{Bourbaki1989}}
+A topological space $X$ is \emph{locally connected} if for every $x\in X$ every neighbourhood of $x$ contains a connected neighbourhood of $x$.
 \end{definition}
 
 \begin{proposition}[Criteria for local connectedness]\label{prop:locally-connected-criteria}
 \uses{def:locally-connected-space, def:connected-component, def:connected-space, def:topological-basis, def:neighbourhood}
+\source{\cite[Chapter~I, \S11, no.~6, Proposition~11]{Bourbaki1989};
+  \cite[Theorem~27.9]{Willard1970}}
 For a topological space $X$ the following conditions are equivalent.
 \begin{enumerate}
 \item[(a)] $X$ is locally connected.
@@ -25,7 +26,6 @@ For a topological space $X$ the following conditions are equivalent.
 \item[(c)] The connected open subsets of $X$ form a base of the topology of $X$.
 \item[(d)] For every $x\in X$ every neighbourhood of $x$ contains a connected open set that contains $x$.
 \end{enumerate}
-See \cite[Chapter~I, \S11, no.~6, Proposition~11]{Bourbaki1989} and \cite[Theorem~27.9]{Willard1970}.
 \end{proposition}
 
 \begin{proof}
@@ -42,11 +42,13 @@ $V\subseteq C$ (Proposition~\ref{prop:connected-components}(1)). So $C$ is a nei
 
 \begin{proposition}[Components of locally connected spaces]\label{prop:locally-connected-components}
 \uses{def:locally-connected-space, def:connected-component, def:quasi-component, def:space-of-components, def:sum-topology, def:compact-space, def:finer-topology}
+\source{\cite[Problem~6.3.3]{Engelking1989}; \cite[Chapter~I, \S11, no.~6]{Bourbaki1989};
+  \cite[Corollary~27.11]{Willard1970}}
 Let $X$ be a locally connected space.
 \begin{enumerate}
-\item The connected components of $X$ are clopen, and they are the quasi-components of $X$ \cite[Problem~6.3.3]{Engelking1989}. So $X$ is the sum of
-  its components \cite[Chapter~I, \S11, no.~6]{Bourbaki1989}, and $\operatorname{Comp}(X)$ is discrete.
-\item If $X$ is compact, it has only finitely many components \cite[Corollary~27.11]{Willard1970}.
+\item The connected components of $X$ are clopen, and they are the quasi-components of $X$. So $X$ is the sum of
+  its components, and $\operatorname{Comp}(X)$ is discrete.
+\item If $X$ is compact, it has only finitely many components.
 \end{enumerate}
 \end{proposition}
 
@@ -62,13 +64,14 @@ contained in Proposition~\ref{prop:space-of-components}(2).
 
 \begin{proposition}[Permanence of local connectedness]\label{prop:locally-connected-permanence}
 \uses{def:locally-connected-space, def:open-closed-embedding, def:quotient-map, def:quotient-space, def:sum-topology, def:subspace}
+\source{\cite[Problem~6.3.4]{Engelking1989};
+  \cite[Chapter~I, \S11, no.~6, Proposition~12]{Bourbaki1989}}
 \begin{enumerate}
 \item Open subspaces of locally connected spaces are locally connected. More generally, if there is an open embedding of $X$ into a locally connected space, $X$ is
-  locally connected \cite[Problem~6.3.4]{Engelking1989}.
+  locally connected.
 \item If $f\colon X\to Y$ is a quotient map, or only a coinducing map, and $X$ is locally connected, then $Y$ is locally connected. In particular quotient spaces of
-  locally connected spaces are locally connected \cite[Chapter~I, \S11, no.~6, Proposition~12]{Bourbaki1989}.
-\item The sum of a family of topological spaces is locally connected if and only if every space of the family is locally connected
-  \cite[Problem~6.3.4]{Engelking1989}.
+  locally connected spaces are locally connected.
+\item The sum of a family of topological spaces is locally connected if and only if every space of the family is locally connected.
 \end{enumerate}
 \end{proposition}
 
@@ -88,8 +91,10 @@ sum and $U$ a neighbourhood of $x$. The point $x$ belongs to one summand, which 
 
 \begin{theorem}[Products of locally connected spaces]\label{thm:products-locally-connected}
 \uses{def:locally-connected-space, def:connected-space, def:product-topology}
+\source{\cite[Chapter~I, \S11, no.~6, Proposition~13]{Bourbaki1989};
+  see also \cite[Theorem~27.13]{Willard1970}}
 Let $(X_i)_{i\in I}$ be a family of nonempty topological spaces. The product $\prod_{i\in I}X_i$ is locally connected if and only if every $X_i$ is locally connected and $X_i$ is
-connected for all but finitely many $i\in I$ \cite[Chapter~I, \S11, no.~6, Proposition~13]{Bourbaki1989}. See also \cite[Theorem~27.13]{Willard1970}.
+connected for all but finitely many $i\in I$.
 \end{theorem}
 
 \begin{proof}
@@ -109,6 +114,7 @@ contains $z$. So $X_i$ is locally connected.
 
 \begin{example}[Locally connected spaces]\label{ex:locally-connected}
 \uses{def:locally-connected-space, def:connected-space, thm:connected-subsets-line, thm:products-locally-connected, prop:locally-connected-components, def:finer-topology}
+\source{\cite[Examples~27.8]{Willard1970}}
 \begin{enumerate}
 \item Discrete spaces, $\mathbb{R}^n$ and all open subsets of $\mathbb{R}^n$ are locally connected (Theorems~\ref{thm:connected-subsets-line}
   and~\ref{thm:products-locally-connected}).
@@ -116,10 +122,27 @@ contains $z$. So $X_i$ is locally connected.
   (Proposition~\ref{prop:locally-connected-components}). So $\mathbb{Q}$ is not locally connected.
 \item Let $X\subseteq\mathbb{R}^2$ be the union of $[0,1]\times\{0\}$, $\{0\}\times[0,1]$ and the segments $\{1/n\}\times[0,1]$ with $n\ge1$. The space $X$ is connected and
   compact, but it is not locally connected: the set $\{(s,t)\in X:t>0\}$ is open, its component that contains $(0,1)$ is $\{0\}\times(0,1]$, and this set is not
-  open in $X$. A space of the same kind is in \cite[Examples~27.8]{Willard1970}.
+  open in $X$.
 \end{enumerate}
 \end{example}
 
+\history
+
+Local connectedness was found as the property that singles out the continuous images of a segment. In 1914 Hahn announced that a set in the
+plane is such an image if and only if it is bounded, closed, connected and ``connected im kleinen'': for every point $P$ of the set and every
+$\varepsilon>0$ there is $\eta>0$ such that each point of the set at distance less than $\eta$ from $P$ lies together with $P$ in a closed connected
+part of the set within distance $\varepsilon$ of $P$ \cite{Hahn1914}. Mazurkiewicz had obtained a theorem of this kind independently, in papers in Polish
+from 1913 on \cite{Mazurkiewicz1913}, and gave a systematic account in French in 1920 \cite{Mazurkiewicz1920}. The result is the Hahn--Mazurkiewicz theorem.
+
+In 1921 Hahn proved that a metric space is locally connected if and only if the components of its open subsets are open \cite{Hahn1921}. This is
+condition (b) of Proposition~\ref{prop:locally-connected-criteria}, from which most of the other statements of this entry follow. The definition for all
+topological spaces is given here as in Bourbaki \cite[Chapter~I, \S11, no.~6]{Bourbaki1989}, and the theorems on quotients and on products are also
+taken from there.
+
+The text follows Bourbaki, Section~27 of Willard's book \cite{Willard1970} and Problems~6.3.3 and~6.3.4 of Engelking's \cite{Engelking1989}. Engelking's
+connected neighbourhoods need not be open, and those of Willard are \cite[Definition~27.7]{Willard1970}. The third space of
+Example~\ref{ex:locally-connected} is of the same kind as one in \cite[Examples~27.8]{Willard1970}.
+
 % formalisation-note
 
-The statements are formalised in Mathlib, in the file \texttt{Topology/Connected/LocallyConnected.lean}, by Anatole Dedecker.
+In Mathlib the connected neighbourhoods of the definition are open. The statements are formalised in Mathlib, in the file \texttt{Topology/Connected/LocallyConnected.lean}, by Anatole Dedecker.

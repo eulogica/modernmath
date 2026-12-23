@@ -14,8 +14,6 @@ surjections, and continuous surjections with a continuous section, are quotient 
 ({prf:ref}`prop-quotient-criteria`). Finally, the open quotient maps, the
 continuous open surjections, are stable under products
 ({prf:ref}`def-open-quotient-map` and {prf:ref}`prop-open-quotient-maps`).
-The treatment follows Chapter I, §2, no. 4, §3, no. 4–6, and §5, no. 2–3 of
-{cite}`Bourbaki1989` and Section 2.4 of {cite}`Engelking1989`.
 
 For an equivalence relation $R$ on a set $X$, $X/R$ is the set of its classes and
 $\pi\colon X\to X/R$ the canonical map; a set $A\subseteq X$ is *saturated* if it is
@@ -31,8 +29,7 @@ Let $X$ be a topological space and $R$ an equivalence relation on $X$. The
 *quotient topology* on $X/R$ is the finest topology on $X/R$ for which the
 canonical map $\pi\colon X\to X/R$ is continuous, the topology coinduced by $\pi$: its
 open sets are the sets $A\subseteq X/R$ such that $\pi^{-1}(A)$ is open in $X$. The set
-$X/R$ with this topology is the *quotient space* of $X$ by $R$
-(Chapter I, §2, no. 4, Example 1, and §3, no. 4, Definition 3 of {cite}`Bourbaki1989`; Section 2.4 of {cite}`Engelking1989`).
+$X/R$ with this topology is the *quotient space* of $X$ by $R$.
 :::
 
 :::{prf:definition} Coinducing map, quotient map
@@ -41,10 +38,9 @@ $X/R$ with this topology is the *quotient space* of $X$ by $R$
 Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a map. The map $f$ is
 *coinducing* if the topology of $Y$ is the topology coinduced by $f$, that is, if
 a set $V\subseteq Y$ is open exactly when $f^{-1}(V)$ is open in $X$. It is a
-*quotient map* if it is coinducing and surjective. Engelking defines a quotient
-mapping as a continuous surjection that is the composite of the canonical map onto a
-quotient space and a homeomorphism, and proves the equivalence with this definition
-(Section 2.4 and Proposition 2.4.3 of {cite}`Engelking1989`).
+*quotient map* if it is coinducing and surjective. Equivalently, a quotient
+map is a continuous surjection that is the composite of the canonical map onto a
+quotient space and a homeomorphism (see also {prf:ref}`prop-quotient-maps`).
 :::
 
 :::{prf:proposition} Quotient maps
@@ -56,12 +52,9 @@ equivalent:
 
 - (a) $f$ is a quotient map;
 - (b) a set $F\subseteq Y$ is closed if and only if $f^{-1}(F)$ is closed in $X$;
-- (c) $\bar f$ is a homeomorphism of the quotient space $X/E(f)$ onto $Y$.
-
-(Proposition 2.4.3 of {cite}`Engelking1989`). Moreover, a quotient map is continuous, every
+- (c) $\bar f$ is a homeomorphism of the quotient space $X/E(f)$ onto $Y$.Moreover, a quotient map is continuous, every
 homeomorphism is a quotient map, and for every equivalence relation $R$ on $X$ the
-canonical map $\pi\colon X\to X/R$ is a quotient map
-(Chapter I, §3, no. 4 of {cite}`Bourbaki1989`).
+canonical map $\pi\colon X\to X/R$ is a quotient map.
 :::
 
 :::{prf:proof}
@@ -90,11 +83,10 @@ Let $X$, $Y$ and $Z$ be topological spaces.
    constant on the classes of $R$, the map $\bar g\colon X/R\to Z$ with
    $g=\bar g\circ\pi$ is continuous. So $\bar g\mapsto\bar g\circ\pi$ is a bijection from
    the continuous maps $X/R\to Z$ onto the continuous maps $X\to Z$ that are constant on
-   the classes of $R$ (Chapter I, §3, no. 4, Proposition 6 of {cite}`Bourbaki1989`; Proposition 2.4.2 of {cite}`Engelking1989`).
+   the classes of $R$.
 1. Let $R$ and $S$ be equivalence relations on $X$ and $Y$ and $f\colon X\to Y$ a
    continuous map such that $f(x)$ and $f(x')$ are equivalent for $S$ whenever $x$ and
-   $x'$ are equivalent for $R$. Then the map $X/R\to Y/S$ induced by $f$ is continuous
-   (Chapter I, §3, no. 4, Corollary to Proposition 6 of {cite}`Bourbaki1989`).
+   $x'$ are equivalent for $R$. Then the map $X/R\to Y/S$ induced by $f$ is continuous.
 
 :::
 
@@ -113,12 +105,10 @@ so $h$ is continuous by the first part.
 Let $X$, $Y$ and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$
 maps.
 
-1. If $f$ and $g$ are quotient maps, so is $g\circ f$
-   (Corollary 2.4.4 of {cite}`Engelking1989`).
+1. If $f$ and $g$ are quotient maps, so is $g\circ f$.
 1. If $f$ and $g$ are continuous and $g\circ f$ is a quotient map, then $g$ is a
-   quotient map (Corollary 2.4.5 of {cite}`Engelking1989`).
-1. The map $f$ is a homeomorphism if and only if it is an injective quotient map
-   (Corollary 2.4.7 of {cite}`Engelking1989`).
+   quotient map.
+1. The map $f$ is a homeomorphism if and only if it is an injective quotient map.
 
 :::
 
@@ -127,8 +117,7 @@ In the first part $g\circ f$ is surjective, and for $W\subseteq Z$ the set
 $(g\circ f)^{-1}(W)=f^{-1}(g^{-1}(W))$ is open if and only if $g^{-1}(W)$ is open, that
 is, if and only if $W$ is open. In the second, $g$ is surjective because $g\circ f$ is;
 if $g^{-1}(W)$ is open, so is $f^{-1}(g^{-1}(W))$, hence $W$ is open, and conversely
-$g^{-1}(W)$ is open for open $W$ as $g$ is continuous
-(proof of Corollary 2.4.5 of {cite}`Engelking1989`). In the third, a homeomorphism is an
+$g^{-1}(W)$ is open for open $W$ as $g$ is continuous. In the third, a homeomorphism is an
 injective quotient map ({prf:ref}`prop-quotient-maps`); conversely, an injective
 quotient map is a bijection whose inverse images of open sets are open exactly for the
 open sets, which is a bijection mapping the open sets onto the open sets
@@ -140,23 +129,19 @@ open sets, which is a bijection mapping the open sets onto the open sets
 
 Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a continuous surjection.
 
-1. If $f$ is open or closed, it is a quotient map
-   (Corollary 2.4.8 of {cite}`Engelking1989`).
+1. If $f$ is open or closed, it is a quotient map.
 1. If there is a continuous map $s\colon Y\to X$ with $f\circ s=\mathrm{id}_Y$, then
-   the bijection $X/E(f)\to Y$ associated with $f$ is a homeomorphism
-   (Chapter I, §3, no. 5, Proposition 9 of {cite}`Bourbaki1989`); so $f$ is a quotient
+   the bijection $X/E(f)\to Y$ associated with $f$ is a homeomorphism; so $f$ is a quotient
    map.
 1. If $f$ is a quotient map and $U\subseteq Y$ is open, the map from the subspace
-   $f^{-1}(U)$ onto the subspace $U$ that agrees with $f$ is a quotient map
-   (Proposition 2.4.15 of {cite}`Engelking1989`; Chapter I, §3, no. 6, Corollary 1 to Proposition 10 of {cite}`Bourbaki1989`).
+   $f^{-1}(U)$ onto the subspace $U$ that agrees with $f$ is a quotient map.
 
 :::
 
 :::{prf:proof}
 In the first part, let $V\subseteq Y$ with $f^{-1}(V)$ open, or closed; then
 $V=f(f^{-1}(V))$, as $f$ is surjective, is open if $f$ is open, and closed if $f$ is
-closed; so $f$ is a quotient map by {prf:ref}`prop-quotient-maps`
-(proof of Corollary 2.4.8 of {cite}`Engelking1989`). In the second, if $f^{-1}(V)$ is open,
+closed; so $f$ is a quotient map by {prf:ref}`prop-quotient-maps`. In the second, if $f^{-1}(V)$ is open,
 then $V=s^{-1}(f^{-1}(V))$ is open, as $s$ is continuous
 ({prf:ref}`thm-continuity-criteria`); so $f$ is a quotient map, and the bijection
 $X/E(f)\to Y$ is a homeomorphism by {prf:ref}`prop-quotient-maps`. In the third, let $V\subseteq U$ with
@@ -171,7 +156,7 @@ hence in $U$; the map is surjective because $f$ is, and continuous.
 Let $X$ and $Y$ be topological spaces. A map $f\colon X\to Y$ is an
 *open quotient map* if it is surjective, continuous and open. An equivalence relation $R$ on $X$ is
 *open* if the canonical map $\pi\colon X\to X/R$ is open, that is, if $\pi$ is an
-open quotient map (Chapter I, §5, no. 2, Definition 2 of {cite}`Bourbaki1989`; Section 2.4 of {cite}`Engelking1989`).
+open quotient map.
 :::
 
 :::{prf:proposition} Open quotient maps
@@ -185,8 +170,7 @@ Let $X$, $Y$ and $Z$ be topological spaces.
    topological spaces, the product map $(x_i)_{i\in I}\mapsto(f_i(x_i))_{i\in I}$ from
    $\prod_iX_i$ to $\prod_iY_i$ is an open quotient map; so is
    $(x,z)\mapsto(f(x),h(z))$ for open quotient maps $f\colon X\to Y$ and
-   $h\colon Z\to W$ of topological spaces
-   (Chapter I, §5, no. 3, Proposition 8 and Corollary of {cite}`Bourbaki1989`).
+   $h\colon Z\to W$ of topological spaces.
 
 :::
 
@@ -198,14 +182,42 @@ second part the product map is surjective and continuous
 ({prf:ref}`prop-product-continuity`). The image of an elementary set
 $\prod_iU_i$ is $\prod_if_i(U_i)$, an elementary set, since every $f_i(U_i)$ is open and
 $f_i(X_i)=Y_i$; the image of a union is the union of the images, so the product map is
-open ({prf:ref}`prop-product-topology`)
-(Chapter I, §5, no. 3, proof of Proposition 8 of {cite}`Bourbaki1989`). Consequently, if
+open ({prf:ref}`prop-product-topology`). Consequently, if
 every $R_i$ is an open equivalence relation on $X_i$ and $R$ is the relation on
 $\prod_iX_i$ under which $x$ and $y$ are equivalent when $x_i$ and $y_i$ are for every
 $i$, the canonical bijection of $(\prod_iX_i)/R$ onto $\prod_i(X_i/R_i)$ is a
-homeomorphism ({prf:ref}`prop-quotient-maps`)
-(Chapter I, §5, no. 3, Corollary to Proposition 8 of {cite}`Bourbaki1989`; Proposition 2.4.19 of {cite}`Engelking1989`).
+homeomorphism ({prf:ref}`prop-quotient-maps`).
 :::
+
+% history
+
+Quotient spaces were first formed from decompositions of a space into closed sets. In 1925 R. L.
+Moore studied the decompositions of the plane into continua {cite:p}`MooreRL1925`, and
+Alexandroff those of a general space; Alexandroff's paper appeared in full in 1927
+{cite:p}`Alexandroff1927`. A neighbourhood of a point of the decomposition space is there given
+by an open set of the original space, and consists of the classes that this set contains. Both
+authors assumed that the decomposition is upper semicontinuous, which in Alexandroff's terms
+means that the map onto the decomposition space is continuous. Alexandroff showed that a map
+that is continuous and closed identifies its image with the decomposition space of its fibres,
+and that every continuous map from a compact Hausdorff space to a Hausdorff space is of this
+kind; compare {prf:ref}`prop-quotient-criteria`.
+
+Baer and Levi defined quotient spaces and quotient maps in general in 1932: when the topology of
+the image is the finest possible, a continuous map is determined by its fibres, up to a
+homeomorphism {cite:p}`BaerLevi1932`. The first systematic accounts are those of Bourbaki, in
+the editions of 1940 {cite:p}`Bourbaki1940` and 1951 (notes to Section 2.4 of
+{cite}`Engelking1989`). {prf:ref}`prop-open-quotient-maps` has no counterpart for all quotient
+maps, since the product of two quotient maps need not be a quotient map. In 1948 J. H. C.
+Whitehead proved that the product of a quotient map with the identity of a locally compact
+Hausdorff space is a quotient map {cite:p}`Whitehead1948`, and in 1968 Michael showed that among
+Hausdorff spaces only the locally compact ones have this property for all quotient maps
+{cite:p}`Michael1968`.
+
+The text follows Bourbaki (Chapter I, §2, no. 4, §3, no. 4–6, and §5, no. 2–3 of
+{cite}`Bourbaki1989`) and Engelking (Section 2.4 of {cite}`Engelking1989`). Engelking defines a
+quotient map as the composite of the canonical map onto a quotient space and a homeomorphism,
+and proves the equivalence with {prf:ref}`def-quotient-map` (Proposition 2.4.3 of
+{cite}`Engelking1989`).
 
 % formalisation-note
 

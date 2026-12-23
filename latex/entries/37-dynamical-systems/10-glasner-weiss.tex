@@ -23,15 +23,35 @@ $\mathrm{LO}(G)$; see also Definition~\ref{def:space-of-orders}.
 \illustrates{def:lo}
 \end{figure}
 
-\begin{theorem}[Glasner--Weiss \cite{GlasnerWeiss2002}]\label{thm:glasner-weiss}
+\begin{theorem}[Universality of the flow of linear orders]\label{thm:glasner-weiss}
 \uses{def:lo, def:umf}
+\origin{\cite{GlasnerWeiss2002}}
 The universal minimal flow of $S_\infty$ is $\mathrm{LO}(\mathbb{N})$.
 \end{theorem}
 
 \begin{remark}\label{rem:glasner-weiss}
 \uses{thm:glasner-weiss}
-Glasner and Weiss also showed that this flow is uniquely ergodic
-\cite{GlasnerWeiss2002}. A short modern proof derives the theorem from
+\source{\cite{GlasnerWeiss2002}}
+This flow is uniquely ergodic. A short proof derives the theorem from
 extreme amenability of $\mathrm{Aut}(\mathbb{Q},<)$; see
 Example~\ref{ex:lo-coprecompact}.
 \end{remark}
+
+\history
+
+Pestov proved in 1998 that $S_\infty$ is not extremely amenable, and in fact that it acts effectively on its universal
+minimal flow \cite[Theorem~6.5]{Pestov1998}. This settled in the negative the second part of a question of
+Furstenberg, whose first part concerned the unitary group \cite[Remark~2.4.3]{Pestov2006}.
+Pestov and Kechris then asked for explicit minimal flows of $S_\infty$.
+
+Glasner and Weiss answered in 2002 with a description of the universal minimal flow itself
+\cite{GlasnerWeiss2002}. They present it as a symbolic system on pairs of distinct integers, show
+that it is the space of linear orders, describe all its symbolic factors, and prove that it is uniquely
+ergodic \cite[Theorem~8.1]{GlasnerWeiss2002}; hence every minimal $S_\infty$-flow is uniquely ergodic. Glasner gave
+a short account of the result at the Prague symposium of 2001 \cite{Glasner2002Orders}.
+
+The shorter proof from the extreme amenability of $\mathrm{Aut}(\mathbb{Q},<)$ is due to Pestov
+\cite{PestovRemarks2002}, and is repeated in the monograph of 2006 \cite[Section~6.3]{Pestov2006}, where it
+is remarked that it applies to the permutation group of any infinite set. It is one of the models for the
+theory of Kechris, Pestov and Todorcevic \cite{KPT2005}, which computes the universal minimal flows of
+many automorphism groups as spaces of linear orders (Section~\ref{sec:kpt}).

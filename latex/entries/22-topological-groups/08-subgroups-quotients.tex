@@ -10,102 +10,127 @@ Polishable, of the entries on Borel complexity (Section~\ref{sec:polish-subgroup
 
 \begin{proposition}\label{prop:closed-subgroups}
 \uses{def:polish-group, thm:gdelta-polish, thm:baire-category}
+\source{\cite[Proposition~2.2.1]{Gao2009}; \cite[Proposition~1.2.1]{BeckerKechris1996};
+  \cite[Exercise~9.6]{Kechris1995}}
 Let $G$ be a Polish group and $H$ a subgroup of $G$ with the relative
 topology. Then $H$ is Polish if and only if $H$ is $G_\delta$ in $G$, if and
-only if $H$ is closed in $G$ \cite[Proposition~2.2.1]{Gao2009},
-\cite[Proposition~1.2.1]{BeckerKechris1996}, \cite[Exercise~9.6]{Kechris1995}.
+only if $H$ is closed in $G$.
 \end{proposition}
 
 \begin{proof}
+\source{\cite[Proposition~1.2.1]{BeckerKechris1996}}
 A subspace of a Polish space is Polish if and only if it is $G_\delta$
 (Theorem~\ref{thm:gdelta-polish}). If $H$ is $G_\delta$, replace $G$ by the
 closure of $H$, a closed subgroup and so a Polish group, in which $H$ is a
 dense $G_\delta$. Then every coset of $H$ is a dense $G_\delta$, so by the
 Baire category theorem (Theorem~\ref{thm:baire-category}) any two cosets
-meet, and $H$ is the whole closure \cite[Proposition~1.2.1]{BeckerKechris1996}.
+meet, and $H$ is the whole closure.
 \end{proof}
 
 \begin{corollary}\label{cor:complete-metric}
 \uses{prop:closed-subgroups, prop:completion}
+\source{\cite[Corollary~2.2.2]{Gao2009}; \cite[Corollary~1.2.2]{BeckerKechris1996}}
 Let $G$ be a Polish group and $d$ a compatible left-invariant metric on $G$.
-Then $D(h,k)=d(h,k)+d(h^{-1},k^{-1})$ is a compatible complete metric on $G$
-\cite[Corollary~2.2.2]{Gao2009}, \cite[Corollary~1.2.2]{BeckerKechris1996}.
+Then $D(h,k)=d(h,k)+d(h^{-1},k^{-1})$ is a compatible complete metric on $G$.
 \end{corollary}
 
 \begin{proof}
+\source{\cite[Corollary~2.2.2]{Gao2009}}
 By Proposition~\ref{prop:completion} the completion of $(G,D)$ is a Polish
 group containing $G$ as a dense subgroup, which is Polish and so closed by
-Proposition~\ref{prop:closed-subgroups}; hence $G$ is the whole completion
-\cite[Corollary~2.2.2]{Gao2009}.
+Proposition~\ref{prop:closed-subgroups}; hence $G$ is the whole completion.
 \end{proof}
 
 \begin{example}\label{ex:rationals}
 \uses{prop:closed-subgroups}
+\source{\cite[Example~2.2.4]{Gao2009}}
 The additive group of $\mathbb{Q}$ with its usual topology is not Polish, since
-it is a subgroup of $\mathbb{R}$ that is not closed
-\cite[Example~2.2.4]{Gao2009}.
+it is a subgroup of $\mathbb{R}$ that is not closed.
 \end{example}
 
-\begin{theorem}[Sierpiński]\label{thm:sierpinski}
+\begin{theorem}[Open images of Polish spaces]\label{thm:sierpinski}
 \uses{def:polish-group}
+\source{\cite[Theorem~2.2.9]{Gao2009}}
 Let $X$ be a Polish space, $Y$ a metrizable space and $\pi\colon X\to Y$ a
-continuous open surjection. Then $Y$ is Polish \cite[Theorem~2.2.9]{Gao2009}.
+continuous open surjection. Then $Y$ is Polish.
 \end{theorem}
 
 \begin{theorem}\label{thm:quotients}
 \uses{prop:closed-subgroups, thm:sierpinski}
+\source{\cite[Theorem~2.2.10]{Gao2009}; \cite[Proposition~1.2.3]{BeckerKechris1996}}
 Let $G$ be a Polish group and $H$ a closed subgroup of $G$. Then the space $G/H$
 of cosets of $H$, with the quotient topology, is a Polish space, and the
 projection $G\to G/H$ is continuous and open. If $H$ is normal, then $G/H$ is a
-Polish group \cite[Theorem~2.2.10]{Gao2009},
-\cite[Proposition~1.2.3]{BeckerKechris1996}.
+Polish group.
 \end{theorem}
 
 \begin{proof}
+\source{\cite[Section~1.2]{BeckerKechris1996}}
 If $d$ is a compatible right-invariant metric on $G$, then
-$d^*(gH,kH)=\inf\{d(u,v):u\in gH,\ v\in kH\}$ is a compatible metric on $G/H$
-\cite[Section~1.2]{BeckerKechris1996}. Thus $G/H$ is metrizable, and it is the
+$d^*(gH,kH)=\inf\{d(u,v):u\in gH,\ v\in kH\}$ is a compatible metric on $G/H$. Thus $G/H$ is metrizable, and it is the
 image of $G$ by a continuous open map, so it is Polish by
 Theorem~\ref{thm:sierpinski}.
 \end{proof}
 
-\begin{theorem}[Dixmier]\label{thm:dixmier}
+\begin{theorem}[Borel selectors for cosets]\label{thm:dixmier}
 \uses{thm:quotients}
+\source{\cite[Theorem~1.2.4]{BeckerKechris1996}}
 Let $G$ be a Polish group and $H$ a closed subgroup. There is a Borel map
 $s\colon G/H\to G$ such that $s(gH)\in gH$ for every $g\in G$; in particular,
-there is a Borel set that meets every coset of $H$ in exactly one point
-\cite[Theorem~1.2.4]{BeckerKechris1996}.
+there is a Borel set that meets every coset of $H$ in exactly one point.
 \end{theorem}
 
 \begin{proposition}\label{prop:index}
 \uses{thm:quotients}
+\source{\cite[Section~1.2]{BeckerKechris1996}; \cite[Exercise~2.2.6]{Gao2009}}
 Let $G$ be a Polish group and $H$ a closed subgroup. Then the index of $H$ in $G$
 is either countable or $2^{\aleph_0}$, and it is countable if and only if $H$
 is clopen. An open subgroup of $G$ is clopen, and has countable index. A meagre
-subgroup of $G$ has index $2^{\aleph_0}$
-\cite[Section~1.2]{BeckerKechris1996}, \cite[Exercise~2.2.6]{Gao2009}.
-Becker and Kechris credit the argument for meagre subgroups to Solecki.
+subgroup of $G$ has index $2^{\aleph_0}$.
 \end{proposition}
 
 \begin{proposition}\label{prop:continuous-image}
 \uses{thm:quotients}
+\source{\cite[Section~1.2]{BeckerKechris1996}}
 Let $\varphi\colon G\to H$ be a continuous homomorphism of Polish groups. Then
 the induced map $G/\ker\varphi\to H$ is a continuous injection of the Polish
 group $G/\ker\varphi$ into $H$, and its range $\varphi(G)$ is a Borel subgroup of
-$H$ \cite[Section~1.2]{BeckerKechris1996}.
+$H$.
 \end{proposition}
 
 \begin{proposition}\label{prop:extension-dense}
 \uses{cor:complete-metric}
+\source{\cite[Section~1.2]{BeckerKechris1996}}
 Let $G$ and $H$ be Polish groups and $S$ a dense subgroup of $G$. Every
 continuous homomorphism from $S$ to $H$ extends uniquely to a continuous
-homomorphism from $G$ to $H$ \cite[Section~1.2]{BeckerKechris1996}.
+homomorphism from $G$ to $H$.
 \end{proposition}
 
 \begin{proof}
+\source{\cite[Section~1.2]{BeckerKechris1996}}
 Let $d$ be a compatible left-invariant metric on $H$ and $D$ the complete metric
 of Corollary~\ref{cor:complete-metric}. If $s_n\in S$ converge to $g\in G$,
 the left-invariance of a metric on $G$ shows that $\varphi(s_n)$ is
-$D$-Cauchy, and one puts $\varphi(g)=\lim_n\varphi(s_n)$
-\cite[Section~1.2]{BeckerKechris1996}.
+$D$-Cauchy, and one puts $\varphi(g)=\lim_n\varphi(s_n)$.
 \end{proof}
+
+\history
+
+The theorem on open images is older than the theory of Polish groups. Sierpiński proved in 1930, for
+subsets of Euclidean spaces, that the image of a $G_\delta$ set under a continuous open map is again a
+$G_\delta$ set \cite{Sierpinski1930}. Hausdorff proved the general form in 1934: a metrizable space that
+is the image of a completely metrizable space under a continuous open map is completely metrizable
+\cite{Hausdorff1934}. The form for Polish spaces in Theorem~\ref{thm:sierpinski} is called Sierpiński's
+theorem \cite[Theorem~8.19]{Kechris1995}.
+
+Mazur and Sternbach proved in 1933 that a linear subspace of a Banach space that is a $G_\delta$ set is
+closed \cite{MazurSternbach1933}. Klee used essentially the same argument for subgroups of topological
+groups in 1952 \cite[(2.1) and~(2.2)]{Klee1952}, and it gives
+Proposition~\ref{prop:closed-subgroups}. Becker and Kechris
+credit to Dixmier the Borel selector for the cosets of a closed subgroup, Theorem~\ref{thm:dixmier}, and to
+Solecki the argument that a meagre subgroup has index $2^{\aleph_0}$
+\cite[Section~1.2]{BeckerKechris1996}. That argument finds a Cantor set whose points lie in different
+cosets of the subgroup.
+
+The text follows Section~1.2 of the book of Becker and Kechris \cite{BeckerKechris1996} and Section~2.2 of
+that of Gao \cite{Gao2009}.

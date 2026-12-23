@@ -39,8 +39,9 @@ If $\varepsilon>0$, two different points have a positive distance. For $0<r\le\v
 
 \begin{definition}[Gluing of metric spaces]\label{def:glued-metric-space}
 \uses{def:glued-distance, prop:glued-distance, prop:metric-identification, def:isometric-map}
+\source{\cite[Chapter~I.5, Definition~5.23 and Lemma~5.24]{BridsonHaefliger1999}}
 Let $X$, $Y$ and $Z$ be metric spaces, where $Z$ is not empty, and let $\Phi\colon Z\to X$ and $\Psi\colon Z\to Y$ be isometric maps. The \emph{gluing} $X\sqcup_ZY$ of $X$ and $Y$ along $Z$ is the metric space that belongs to the pseudometric space $(X\sqcup Y,d_0)$ by Proposition~\ref{prop:metric-identification}, that is, the quotient
-of $X\sqcup Y$ in which points at distance $0$ are identified. Let $j_X\colon X\to X\sqcup_ZY$ and $j_Y\colon Y\to X\sqcup_ZY$ be the canonical maps. If $\Phi(Z)$ and $\Psi(Z)$ are closed, this is the gluing of \cite[Chapter~I.5, Definition~5.23 and Lemma~5.24]{BridsonHaefliger1999}.
+of $X\sqcup Y$ in which points at distance $0$ are identified. Let $j_X\colon X\to X\sqcup_ZY$ and $j_Y\colon Y\to X\sqcup_ZY$ be the canonical maps.
 \end{definition}
 
 \begin{proposition}[Gluing of metric spaces]\label{prop:glued-metric-space}
@@ -58,13 +59,14 @@ $d(f(x),g(y))\le d(f(x),f(\Phi(p)))+d(g(\Psi(p)),g(y))\le d(x,\Phi(p))+d(\Psi(p)
 
 \begin{proposition}[Gluing along closed sets]\label{prop:gluing-closed-sets}
 \uses{def:glued-metric-space, def:cauchy-sequence, def:proper-metric-space}
+\source{\cite[Chapter~I.5, Definition~5.23 and Lemma~5.24]{BridsonHaefliger1999};
+  \cite[Chapter~I.5, Exercise~5.25(1)]{BridsonHaefliger1999}}
 In the situation of Definition~\ref{def:glued-metric-space} the following hold.
 \begin{enumerate}
 \item If $\Phi(Z)$ is closed in $X$ or $\Psi(Z)$ is closed in $Y$, then $x\in X$ and $y\in Y$ satisfy $j_X(x)=j_Y(y)$ if and only if there is $p\in Z$ with $x=\Phi(p)$ and $y=\Psi(p)$.
 \item If $X$ and $Y$ are complete, then $X\sqcup_ZY$ is complete.
 \item If $X$ and $Y$ are proper, then $X\sqcup_ZY$ is proper.
 \end{enumerate}
-For closed sets $\Phi(Z)$ and $\Psi(Z)$ \textup{(1)} and \textup{(3)} are contained in \cite[Chapter~I.5, Definition~5.23 and Lemma~5.24]{BridsonHaefliger1999}, and \textup{(2)} is \cite[Chapter~I.5, Exercise~5.25(1)]{BridsonHaefliger1999}.
 \end{proposition}
 
 \begin{proof}
@@ -80,6 +82,7 @@ so is their union $B$.
 
 \begin{theorem}[Sums of metric spaces]\label{thm:metric-sums}
 \uses{def:metric-space, def:metric-topology, def:sum-topology, def:isometric-map, def:cauchy-sequence}
+\source{\cite[Theorem~4.2.1]{Engelking1989}}
 Let $(X_i)_{i\in I}$ be a family of nonempty metric spaces and choose $a_i\in X_i$ for every $i\in I$. For $x\in X_i$ and $y\in X_j$ let $d(x,y)$ be the distance in $X_i$ if $i=j$, and
 \[
 d(x,y)=d(x,a_i)+1+d(a_j,y)\qquad\text{if }i\ne j.
@@ -88,7 +91,7 @@ d(x,y)=d(x,a_i)+1+d(a_j,y)\qquad\text{if }i\ne j.
 \item This is a metric on the disjoint union $\bigsqcup_{i\in I}X_i$, and its topology is the sum topology. The canonical maps $X_i\to\bigsqcup_{i\in I}X_i$ are isometric, and points of different spaces have distance at least $1$.
 \item If every $X_i$ is complete, then $\bigsqcup_{i\in I}X_i$ is complete.
 \end{enumerate}
-In particular the sum of a family of metrizable spaces is metrizable \cite[Theorem~4.2.1]{Engelking1989}.
+In particular the sum of a family of metrizable spaces is metrizable.
 \end{theorem}
 
 \begin{proof}
@@ -117,15 +120,15 @@ $g_{n+1}\circ f_n=g_n$.
 \end{proof}
 
 The space $X_\infty$ is unique up to isometry: if $X'$ and $g'_n$ have the same properties, then $g_n(x)\mapsto g'_n(x)$ defines an isometry $X_\infty\to X'$, because the distance of $g_n(x)$ and $g_k(y)$ is that of $f_{n,m}(x)$ and $f_{k,m}(y)$ in $X_m$ for large $m$. It is called the \emph{direct limit} of the sequence. A sequence
-of gluings gives such isometric maps; see \cite[Chapter~I.5, 5.26]{BridsonHaefliger1999}.
+of gluings gives such isometric maps.
 
 \begin{example}\label{ex:gluing-metric-spaces}
 \uses{def:glued-metric-space, prop:gluing-closed-sets, thm:metric-direct-limit}
+\source{\cite[Example~4.1.5]{Engelking1989}}
 \begin{enumerate}
 \item The gluing of two copies of $[0,\infty)$ along their subspaces $\{0\}$ is isometric to $\mathbb{R}$.
 \item The gluing of two copies of $\mathbb{R}$ along $\mathbb{Q}$ is isometric to $\mathbb{R}$. So the two points $\sqrt2$ of the two copies are identified, although $\sqrt2\notin\mathbb{Q}$, and the condition in Proposition~\ref{prop:gluing-closed-sets}(1) cannot be omitted.
-\item Let $J_1=[0,1]$, and let $J_{n+1}$ be the gluing of $J_n$ and $[0,1]$ along the point $0$. The direct limit of the spaces $J_n$ consists of countably many copies of $[0,1]$ with the common point $0$. Points $s$ and $t$ of two different copies have distance $s+t$. It is the hedgehog of spininess $\aleph_0$ of
-\cite[Example~4.1.5]{Engelking1989}.
+\item Let $J_1=[0,1]$, and let $J_{n+1}$ be the gluing of $J_n$ and $[0,1]$ along the point $0$. The direct limit of the spaces $J_n$ consists of countably many copies of $[0,1]$ with the common point $0$. Points $s$ and $t$ of two different copies have distance $s+t$. It is called the \emph{hedgehog of spininess $\aleph_0$}.
 \item The direct limit of the intervals $[0,1-2^{-n}]$ with the inclusion maps is $[0,1)$. So a direct limit of compact metric spaces need not be complete.
 \end{enumerate}
 \end{example}
@@ -140,6 +143,17 @@ of gluings gives such isometric maps; see \cite[Chapter~I.5, 5.26]{BridsonHaefli
 
 (4) The inclusions of the intervals in $[0,1)$ have the properties of the maps $g_n$ in Theorem~\ref{thm:metric-direct-limit}.
 \end{proof}
+
+\history
+
+Two older constructions are special cases. Engelking credits Urysohn, in 1927, with the discovery of the hedgehogs, in which intervals are glued at one point
+\cite{Urysohn1927}, \cite[Example~4.1.5 and the notes to Section~4.1]{Engelking1989}, and gives a metric on the disjoint union of metric spaces of diameter at most $1$
+\cite[Theorem~4.2.1]{Engelking1989}. In 1981 Gromov compared two metric spaces by all metrics on their disjoint union that extend the given ones
+\cite[\S6, p.~63]{Gromov1981}. Those of Definition~\ref{def:glued-distance} are examples.
+
+The gluing of metric spaces along isometric closed subspaces is presented by Bridson and Haefliger as a basic construction of metric geometry
+\cite[Chapter~I.5, Definition~5.23, Lemma~5.24 and Exercise~5.25(1)]{BridsonHaefliger1999}, together with sequences of gluings
+\cite[Chapter~I.5, 5.26]{BridsonHaefliger1999}. Here the subspaces need not be closed, and the distances on $Z$ need only agree up to $2\varepsilon$, as in Mathlib.
 
 % formalisation-note
 

@@ -9,25 +9,25 @@ the subject of the next entries, and the lattice-ordered groups of
 Section~\ref{sec:l-groups}.
 
 \begin{definition}[Partially ordered group]\label{def:po-group}
+\source{\cite[Sections~1.1 and~1.2]{Glass1999}; \cite[Section~1.2]{Glass1999};
+  \cite[Section~1.1]{Glass1999}}
 A \emph{partially ordered group} is a group $G$ with a partial order $\leq$
 such that $f\leq g$ implies $hf\leq hg$ and $fh\leq gh$ for all
 $f,g,h\in G$; if only $fh\leq gh$ is required, $G$ is a \emph{right partially
-ordered group} \cite[Sections~1.1 and~1.2]{Glass1999}. A partially ordered
+ordered group}. A partially ordered
 group is \emph{directed} if every two elements have an upper and a lower
 bound, \emph{lattice-ordered}, or an \emph{$\ell$-group}, if every two
 elements $g,h$ have a least upper bound $g\vee h$ and a greatest lower bound
-$g\wedge h$, and \emph{totally ordered} if every two elements are comparable
-\cite[Section~1.2]{Glass1999}. The set $G^+=\{g\in G : g\geq1\}$ is the
-\emph{positive cone} of $G$, which Glass calls the set of positive elements of
-$G$ \cite[Section~1.1]{Glass1999}.
+$g\wedge h$, and \emph{totally ordered} if every two elements are comparable. The set $G^+=\{g\in G : g\geq1\}$ is the
+\emph{positive cone} of $G$, also called the set of positive elements of $G$.
 \end{definition}
 
 \begin{theorem}[Positive cones]\label{thm:po-positive-cone}
 \uses{def:po-group}
+\source{\cite[Chapter~II, Theorem~2]{Fuchs1963}}
 A subset $P$ of a group $G$ is the positive cone of a partial order making $G$
 a partially ordered group if and only if $P\cap P^{-1}=\{1\}$, $PP\subseteq P$
-and $xPx^{-1}\subseteq P$ for all $x\in G$
-\cite[Chapter~II, Theorem~2]{Fuchs1963}. The order is then given by $f\leq g$
+and $xPx^{-1}\subseteq P$ for all $x\in G$. The order is then given by $f\leq g$
 if and only if $f^{-1}g\in P$.
 \end{theorem}
 
@@ -43,32 +43,35 @@ $gf^{-1}\in P$.
 
 \begin{proposition}\label{prop:directed}
 \uses{def:po-group}
-A partially ordered group $G$ is directed if and only if $G^+$ generates $G$
-\cite[Lemma~2.1.8]{Glass1999}; it is totally ordered if and only if
-$G=G^+\cup(G^+)^{-1}$ \cite[Chapter~II, Proposition~3]{Fuchs1963}. Fuchs
-attributes the first statement to Clifford
-\cite[Chapter~II, Proposition~1]{Fuchs1963}.
+\source{\cite[Lemma~2.1.8]{Glass1999}; \cite[Chapter~II, Proposition~3]{Fuchs1963};
+  \cite[Chapter~II, Proposition~1]{Fuchs1963}}
+A partially ordered group $G$ is directed if and only if $G^+$ generates $G$; it is totally ordered if and only if
+$G=G^+\cup(G^+)^{-1}$.
 \end{proposition}
 
 \begin{proof}
+\source{\cite[Lemma~2.1.8]{Glass1999}}
 If $G$ is directed and $g\in G$, let $h$ be an upper bound of $g$ and $1$;
 then $h$ and $hg^{-1}$ lie in $G^+$ and $g=(hg^{-1})^{-1}h$. Conversely, since $G^+$ is a normal
 subsemigroup, every element of the subgroup it generates has the form
 $g=fh^{-1}$ with $f,h\in G^+$, and then $f=gh\geq g$ and $f\geq1$, so every element
 has an upper bound in common with $1$; translating, every two elements have an
-upper bound, and similarly a lower bound \cite[Lemma~2.1.8]{Glass1999}.
+upper bound, and similarly a lower bound.
 \end{proof}
 
 \begin{lemma}\label{lem:po-inverse}
 \uses{def:po-group}
+\source{\cite[Lemmas~2.3.1 and~2.3.2]{Glass1999}}
 In a partially ordered group, $g\leq h$ if and only if $h^{-1}\leq g^{-1}$. If
 $g\vee h$ exists, then so does $g^{-1}\wedge h^{-1}$, and
 $g^{-1}\wedge h^{-1}=(g\vee h)^{-1}$; dually, $g^{-1}\vee h^{-1}=(g\wedge
-h)^{-1}$ whenever $g\wedge h$ exists \cite[Lemmas~2.3.1 and~2.3.2]{Glass1999}.
+h)^{-1}$ whenever $g\wedge h$ exists.
 \end{lemma}
 
 \begin{example}\label{ex:po-groups}
 \uses{def:po-group}
+\source{\cite[Example~1.3.13]{Glass1999};
+  \cite[Chapter~II, Section~3, Example~7]{Fuchs1963}; \cite[Example~1.3.19]{Glass1999}}
 \begin{enumerate}
 \item The additive groups $\mathbb{Z}$, $\mathbb{Q}$ and $\mathbb{R}$ are
 totally ordered groups under their usual orders.
@@ -76,39 +79,71 @@ totally ordered groups under their usual orders.
 coordinatewise (the \emph{cardinal order}), is a partially ordered group, and
 it is directed or lattice-ordered if all the factors are. The group of all
 real sequences is lattice-ordered in this way, and so are its subgroups of the
-bounded, the convergent and the eventually zero sequences
-\cite[Example~1.3.13]{Glass1999}.
+bounded, the convergent and the eventually zero sequences.
 \item The additive group of all polynomial functions on $[0,1]$ with real
 coefficients, with the functions that are non-negative on $[0,1]$ as positive
-cone, is directed but not lattice-ordered
-\cite[Chapter~II, Section~3, Example~7]{Fuchs1963}.
+cone, is directed but not lattice-ordered.
 \item For a partially ordered set $(\Omega,\leq)$, the group $A(\Omega)$ of
 order-preserving permutations of $\Omega$, ordered by $f\leq g$ if $f$ lies
 below $g$ at every point, is a partially ordered group; it is lattice-ordered
-when $\Omega$ is totally ordered \cite[Example~1.3.19]{Glass1999}.
+when $\Omega$ is totally ordered.
 \end{enumerate}
 \end{example}
 
 \begin{definition}[O-groups and O*-groups]\label{def:o-group}
 \uses{def:po-group}
+\source{\cite[Chapter~III, Sections~2 and~4]{Fuchs1963}}
 A group is an \emph{O-group} if it admits a total order making it a partially
 ordered group, and an \emph{O*-group} if every partial order making it a
-partially ordered group can be extended to such a total order
-\cite[Chapter~III, Sections~2 and~4]{Fuchs1963}. In the language of
+partially ordered group can be extended to such a total order. In the language of
 Section~\ref{sec:bi-orderable}, the O-groups are the bi-orderable groups.
 \end{definition}
 
 \begin{theorem}\label{thm:abelian-o-star}
 \uses{def:o-group}
-An abelian group is an O*-group if and only if it is torsion-free
-\cite[Chapter~III, Corollary~13]{Fuchs1963}. Fuchs attributes this theorem to
-Lorenzen, Šimbireva and Everett \cite[Chapter~III, Corollary~13]{Fuchs1963}.
+\source{\cite[Chapter~III, Corollary~13]{Fuchs1963}}
+An abelian group is an O*-group if and only if it is torsion-free.
 \end{theorem}
 
 \begin{remark}\label{rem:positive-cone-conventions}
 \uses{def:po-group, thm:po-positive-cone}
+\source{\cite[Section~1.4]{ClayRolfsen2016}; \cite[Section~1.1]{Glass1999}}
 For a total order the positive cone of Definition~\ref{def:po-group} contains
 the identity, whereas the positive cone of an order in the later sections does
-not, as in \cite[Section~1.4]{ClayRolfsen2016}; the two differ by $\{1\}$.
-Glass warns of the same ambiguity \cite[Section~1.1]{Glass1999}.
+not; the two differ by $\{1\}$.
 \end{remark}
+
+\history
+
+Total orders on groups were studied before partial ones. H\"older gave axioms for the measurement of
+magnitudes in 1901 \cite{Hoelder1901}, and Hahn determined in 1907 the totally ordered abelian
+groups in general, without the axiom of Archimedes \cite{Hahn1907}. Partial orders entered in two
+ways. One is divisibility: Levi, who took up axioms of Dedekind, studied in 1913 the groups, abelian
+ones above all, in which a greatest common divisor can be defined \cite{Levi1913}, and Lorenzen based
+the theory of ideals in 1939 on commutative semigroups with cancellation and their groups of
+quotients \cite{Lorenzen1939}. The other is functional analysis: the partially ordered linear spaces of
+Kantorovich, of 1937, are defined by conditions on their positive elements \cite{Kantorovich1937}.
+
+In 1940 Clifford studied partially ordered abelian groups for their own sake, under the assumption that
+every two elements have an upper bound, and remarked that their theory is contained in Lorenzen's
+\cite{Clifford1940}. Birkhoff's paper of 1942 on lattice-ordered groups admits groups that are not
+commutative, and determines which semigroups are positive cones \cite{Birkhoff1942}; see also
+\cite[Chapter~II, Theorem~4]{Fuchs1963}. Fuchs attributes the first statement of
+Proposition~\ref{prop:directed} to Clifford, and to Birkhoff most examples of the list, from which the
+polynomial functions in Example~\ref{ex:po-groups} are taken
+\cite[Chapter~II, Sections~2 and~3]{Fuchs1963}.
+
+That a partial order on a set extends to a total order was proved by Szpilrajn in 1930
+\cite{Szpilrajn1930}. For groups the total order must be invariant as well.
+Theorem~\ref{thm:abelian-o-star} on abelian groups is attributed by Fuchs
+\cite[Chapter~III, Corollary~13]{Fuchs1963} to Lorenzen \cite{Lorenzen1939}, to \v{S}imbireva
+\cite{Simbireva1947}, whose paper of 1947 treats partially ordered groups in general, and to Everett
+\cite{Everett1950}, whose note takes up a paper of Fuchs on the extension of partial orders
+\cite{Fuchs1950}. In the same year Ohnishi characterised the groups in which every partial order
+extends to a total one \cite{Ohnishi1950}; Fuchs derives the abelian case from this criterion.
+
+The text follows the books of Fuchs \cite{Fuchs1963} and Glass \cite{Glass1999}. The names O-group and
+O*-group are taken from Fuchs \cite[Chapter~III, Sections~2 and~4]{Fuchs1963}. The positive cone
+of Fuchs contains the identity, as it does here; that of Clay and Rolfsen \cite[Section~1.4]{ClayRolfsen2016}
+does not. Glass, who calls $G^+$ the set of positive elements, warns of the ambiguity
+\cite[Section~1.1]{Glass1999}.

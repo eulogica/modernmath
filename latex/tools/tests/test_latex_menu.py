@@ -8,6 +8,7 @@ import importlib.util
 import json
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -141,16 +142,23 @@ class FootTest(unittest.TestCase):
     CITED = ('<p id="{}">{} <span class="cite">[<a href="bib.html#B">2</a>, '
              '<a href="bib.html#A">1</a>]</span></p>')
 
-    def foot(self, stem, *paragraphs):
+    def foot(self, *paragraphs, source="\\section{T}\n\nText.\n"):
+        """The page of an entry with this source and these paragraphs, which cite A and B."""
         text = "".join(self.CITED.format(i, p) for i, p in enumerate(paragraphs))
         main = BeautifulSoup(f'<div class="main-text"><h1>1 T</h1>{text}</div>', "html.parser").div
-        postprocess.page_foot(stem, main, self.WORKS, {layout.myst_rel(stem): "2026-12-17"})
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(postprocess, "ROOT", Path(tmp)):
+            entry = Path(tmp) / "entries" / f"{STEM}.tex"
+            entry.parent.mkdir(parents=True)
+            entry.write_text(source, encoding="utf-8")
+            postprocess.page_foot(STEM, main, self.WORKS, {layout.myst_rel(STEM): "2026-12-17"})
         return main
 
     def test_the_foot_of_an_entry(self):
-        main = self.foot(STEM, "Text.")
+        main = self.foot("Text.")
         foot = main.find_all(True, recursive=False)[-1]
-        self.assertEqual((foot.name, foot.summary.get_text()), ("details", "Source, licence and references"))
+        self.assertEqual((foot.name, foot.summary.get_text()), ("details", "Source, licence, and references"))
+        self.assertEqual([d.summary.get_text() for d in main.find_all("details", recursive=False)],
+                         ["Source, licence, and references"])  # no History without \history
         self.assertFalse(foot.has_attr("open"))
         self.assertEqual([em.get_text() for em in foot.select("p > em")],
                          ["Source of this page:", "Last changed:", "For programs:",
@@ -160,14 +168,40 @@ class FootTest(unittest.TestCase):
         self.assertEqual([a["href"] for a in foot.select("dt a")], ["bib.html#A", "bib.html#B"])
 
     def test_the_note_on_the_formalisation_goes_first(self):
-        stem = "03-mathematical-logic/35-first-order-structures"
-        main = self.foot(stem, "Text.", "The statements of this entry are formalised in Mathlib.")
+        source = "\\section{T}\n\nText.\n\n% formalisation-note\n\nIt is formalised in Mathlib.\n"
+        main = self.foot("Text.", "It is formalised in Mathlib.", source=source)
         foot = main.find("details", class_="mm-foot")
-        self.assertEqual(foot.summary.get_text(), "Formalisation, source, licence and references")
+        self.assertEqual(foot.summary.get_text(), "Formalisation, source, licence, and references")
         self.assertEqual(foot.div.find(True)["id"], "1")
         self.assertIsNotNone(main.find(id="0", recursive=False))
         with self.assertRaises(SystemExit):  # the page does not end with the note
-            self.foot(stem, "Text.", "Something else.")
+            self.foot("Text.", "Something else.", source=source)
+
+    def test_the_history_has_a_dropdown_of_its_own_right_before(self):
+        """Its two paragraphs, out of the text and without the word that \\history prints; the
+        references count the works that it cites."""
+        with tempfile.TemporaryDirectory() as tmp:
+            entry = Path(tmp) / "entries" / f"{STEM}.tex"
+            entry.parent.mkdir(parents=True)
+            for note in ("", "\n% formalisation-note\n\nIt is formalised in \\texttt{A.lean}.\n"):
+                entry.write_text("\\section{T}\n\nText.\n\n\\history\n\nFound by A.\n\nThen by B.\n" + note,
+                                 encoding="utf-8")
+                word = '<b class="bfseries">History.</b>' + ("</p><p>" if note else " ")  # alone or not
+                body = (f'<h1>1 T</h1><p>Text.</p><p>{word}Found by A <span class="cite">'
+                        '[<a href="bib.html#A">1</a>]</span>.</p><p>Then by B.</p>'
+                        + ("<p>It is formalised in <tt>A.lean</tt>.</p>" if note else ""))
+                main = BeautifulSoup(f'<div class="main-text">{body}</div>', "html.parser").div
+                with mock.patch.object(postprocess, "ROOT", Path(tmp)):
+                    postprocess.page_foot(STEM, main, self.WORKS, {})
+                self.assertEqual([e.name for e in main.find_all(True, recursive=False)],
+                                 ["h1", "p", "hr", "details", "details"])
+                past, foot = main.find_all("details", recursive=False)
+                self.assertEqual((past.summary.get_text(), foot.summary.get_text()),
+                                 ("History", "Formalisation, source, licence, and references" if note
+                                  else "Source, licence, and references"))
+                self.assertEqual([p.get_text().strip() for p in past.div.find_all("p")],
+                                 ["Found by A [1].", "Then by B."])
+                self.assertEqual([dd.get_text() for dd in foot.find_all("dd")], ["First."])
 
 
 if __name__ == "__main__":

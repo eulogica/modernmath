@@ -9,11 +9,7 @@ Section~\ref{sec:dual-pairs} are examples.
 In this entry and in the three that follow it
 (Sections~\ref{sec:bounded-sets}, \ref{sec:dual-pairs}
 and~\ref{sec:barrelled-spaces}) a \emph{topological vector space} need not be
-Hausdorff, as in Section~2.1 of \cite{Osborne2014}; the Hausdorff property is
-assumed where it is needed. Rudin requires the points of a topological vector space to
-be closed (Section~1.6 of \cite{Rudin1991}), and the locally convex spaces of
-Davidson are Hausdorff by definition (Definition~3.1.2 of \cite{Davidson2025}); a
-result credited to them is credited for the spaces they treat. The scalar field
+Hausdorff; the Hausdorff property is assumed where it is needed. The scalar field
 $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, and the \emph{dual} $E^*$ of a
 topological vector space $E$ is the space of continuous linear functionals on $E$.
 
@@ -38,15 +34,14 @@ continuity of seminorms and linear maps in these terms
 (Propositions~\ref{prop:seminorm-hausdorff} and~\ref{prop:seminorm-continuity});
 metrizable locally convex spaces (Theorem~\ref{thm:locally-convex-metrizable}) and
 Fr\'echet spaces (Definition~\ref{def:frechet-space}); and examples
-(Example~\ref{ex:locally-convex-spaces}). Its statements are formalised in Mathlib,
-in the files named in the formalisation note at the end of the entry.
+(Example~\ref{ex:locally-convex-spaces}).
 
 \begin{definition}[Topological vector spaces]\label{def:topological-vector-space}
 \uses{}
+\source{\cite[Section~2.1]{Osborne2014}}
 A \emph{topological vector space} over $\mathbb{F}$ is a vector space $E$ over
 $\mathbb{F}$ with a topology for which addition $E\times E\to E$ and scalar
-multiplication $\mathbb{F}\times E\to E$ are continuous
-\cite[Section~2.1]{Osborne2014}. Translations $x\mapsto x+a$ and dilations $x\mapsto
+multiplication $\mathbb{F}\times E\to E$ are continuous. Translations $x\mapsto x+a$ and dilations $x\mapsto
 cx$ with $c\neq0$ are then homeomorphisms of $E$, so the topology of $E$ is determined by
 the neighbourhoods of $0$, and a set $U$ is a neighbourhood of $x$ if and only if
 $U-x$ is a neighbourhood of $0$. A complex topological vector space is a real
@@ -55,16 +50,18 @@ topological vector space by restriction of scalars.
 
 \begin{definition}[Balanced, absorbent and absolutely convex sets]\label{def:balanced-absorbent}
 \uses{}
+\source{\cite[Definition~2.4 and Section~3.1]{Osborne2014}}
 Let $E$ be a vector space over $\mathbb{F}$ and let $A,B\subseteq E$. The set $A$ is
 \emph{balanced} if $aA\subseteq A$ for every $a\in\mathbb{F}$ with $|a|\leq1$. The set
 $A$ \emph{absorbs} $B$ if there is $r>0$ with $B\subseteq cA$ for every
 $c\in\mathbb{F}$ with $|c|\geq r$, and $A$ is \emph{absorbent} if it absorbs $\{x\}$
 for every $x\in E$. The set $A$ is \emph{absolutely convex} if it is convex and
-balanced \cite[Definition~2.4 and Section~3.1]{Osborne2014}.
+balanced.
 \end{definition}
 
 \begin{proposition}[Operations on balanced sets]\label{prop:balanced-sets}
 \uses{def:balanced-absorbent, def:topological-vector-space}
+\source{\cite[Proposition~2.5(a)--(c), the remark after Definition~2.4 and the remark after Proposition~2.7]{Osborne2014}}
 Let $E$ and $F$ be vector spaces over $\mathbb{F}$.
 \begin{enumerate}
 \item Intersections and unions of balanced subsets of $E$ are balanced. If
@@ -77,13 +74,11 @@ Let $E$ and $F$ be vector spaces over $\mathbb{F}$.
   $A$ is balanced.
 \item Every neighbourhood of $0$ in a topological vector space is absorbent.
 \end{enumerate}
-Osborne proves the assertions on intersections, on the origin, on closures and
-interiors and on neighbourhoods \cite[Proposition~2.5(a)--(c), the remark after
-Definition~2.4 and the remark after Proposition~2.7]{Osborne2014}.
 \end{proposition}
 
 \begin{proof}
 \uses{def:balanced-absorbent, def:topological-vector-space}
+\source{\cite[proof of Proposition~2.5]{Osborne2014}}
 (1) If every $A_i$ is balanced and $|a|\leq1$, then $a\bigcap_iA_i\subseteq\bigcap_iaA_i
 \subseteq\bigcap_iA_i$, and similarly for unions. For sums, $a(A+B)=aA+aB\subseteq A+B$;
 for multiples, $a(cA)=c(aA)\subseteq cA$; and $aT(A)=T(aA)\subseteq T(A)$, while
@@ -95,12 +90,14 @@ interior of $A$ is an open subset of $aA\subseteq A$, hence lies in the interior
 if $a=0$, then $a$ times the interior is $\{0\}$, which lies in the interior by
 hypothesis. (4) Let $U$ be a neighbourhood of $0$ and $x\in E$. Since $t\mapsto tx$ is
 continuous at $t=0$, there is $\delta>0$ with $tx\in U$ for $|t|\leq\delta$. For
-$|c|\geq\delta^{-1}$ we get $c^{-1}x\in U$, that is $x\in cU$
-\cite[proof of Proposition~2.5]{Osborne2014}.
+$|c|\geq\delta^{-1}$ we get $c^{-1}x\in U$, that is $x\in cU$.
 \end{proof}
 
 \begin{definition}[Balanced hulls and cores]\label{def:balanced-hull}
 \uses{def:balanced-absorbent, prop:balanced-sets}
+\source{\cite[Chapter~I, \S1, no.~5]{Bourbaki1987TVS};
+  \cite[Chapter~II, \S2, nos~3 and~6]{Bourbaki1987TVS};
+  \cite[Chapter~II, \S8, no.~2]{Bourbaki1987TVS}}
 Let $E$ be a vector space over $\mathbb{F}$ and $A\subseteq E$. By
 Proposition~\ref{prop:balanced-sets}(1), there are a smallest balanced set containing
 $A$, the \emph{balanced hull} $\operatorname{bal}(A)$, and a largest balanced set
@@ -109,16 +106,16 @@ balanced subsets of $A$. The intersection of all absolutely convex sets containi
 is the \emph{absolutely convex hull} $\operatorname{absconv}(A)$, the smallest
 absolutely convex set containing $A$. If $E$ is a topological vector space, the
 intersection of all closed absolutely convex sets containing $A$ is the \emph{closed
-absolutely convex hull} of $A$. Bourbaki calls these sets the balanced envelope, the
-balanced core, the balanced convex envelope and the balanced closed convex envelope; he
-defines the first two for vector spaces over valued division rings
-\cite[Chapter~I, \S1, no.~5]{Bourbaki1987TVS}, and the last two for real spaces
-\cite[Chapter~II, \S2, nos~3 and~6]{Bourbaki1987TVS} and for complex spaces
-\cite[Chapter~II, \S8, no.~2]{Bourbaki1987TVS}.
+absolutely convex hull} of $A$. The balanced hull is
+also called the balanced envelope, and the two absolutely convex hulls the balanced convex
+envelope and the balanced closed convex envelope.
 \end{definition}
 
 \begin{proposition}[Balanced hulls and cores]\label{prop:balanced-hulls}
 \uses{def:balanced-hull, prop:balanced-sets}
+\source{\cite[Chapter~I, \S1, no.~5]{Bourbaki1987TVS};
+  \cite[Chapter~II, \S2, nos~3 and~6]{Bourbaki1987TVS};
+  \cite[Chapter~II, \S8, no.~2]{Bourbaki1987TVS}}
 Let $E$ be a vector space over $\mathbb{F}$ and $A\subseteq E$.
 \begin{enumerate}
 \item $\operatorname{bal}(A)=\bigcup_{|a|\leq1}aA$.
@@ -129,13 +126,11 @@ Let $E$ be a vector space over $\mathbb{F}$ and $A\subseteq E$.
 \item If $E$ is a topological vector space, the closed absolutely convex hull of $A$ is
   the closure of $\operatorname{absconv}(A)$.
 \end{enumerate}
-Bourbaki notes (1) and (2) \cite[Chapter~I, \S1, no.~5]{Bourbaki1987TVS}, (3) and (4) for real
-spaces \cite[Chapter~II, \S2, nos~3 and~6]{Bourbaki1987TVS}, and (4) for complex spaces
-\cite[Chapter~II, \S8, no.~2]{Bourbaki1987TVS}.
 \end{proposition}
 
 \begin{proof}
 \uses{prop:balanced-sets}
+\source{\cite[Proposition~2.13]{Osborne2014}}
 (1) The union $U=\bigcup_{|a|\leq1}aA$ contains $A$ and is balanced, since $b(aA)=(ba)A$
 with $|ba|\leq1$ when $|a|,|b|\leq1$; every balanced set containing $A$ contains each
 $aA$. (2) If $0\notin A$, no non-empty balanced set lies in $A$, by
@@ -151,22 +146,23 @@ $\operatorname{bal}(A)$. So $C$ is absolutely convex and contains $A$; and every
 absolutely convex set containing $A$ contains $\operatorname{bal}(A)$, hence $C$. If
 $\mathbb{F}=\mathbb{R}$, then $\operatorname{bal}(A)=\bigcup_{-1\leq a\leq1}aA$, and
 $ax=\frac{1+a}2x+\frac{1-a}2(-x)$ lies in the convex hull of $A\cup(-A)$; so the two convex
-hulls agree. (4) The closure of an absolutely convex set is convex
-\cite[Proposition~2.13]{Osborne2014} and balanced
+hulls agree. (4) The closure of an absolutely convex set is convex and balanced
 (Proposition~\ref{prop:balanced-sets}(3)), so the closure of $\operatorname{absconv}(A)$
 is a closed absolutely convex set containing $A$; and it lies in every such set.
 \end{proof}
 
 \begin{proposition}[Balanced neighbourhoods of the origin]\label{prop:balanced-neighbourhoods}
 \uses{def:topological-vector-space, def:balanced-hull, prop:balanced-sets}
+\source{\cite[Proposition~2.5(d) and~(e)]{Osborne2014}}
 Let $E$ be a topological vector space over $\mathbb{F}$. The balanced core of a
 neighbourhood of $0$ is a neighbourhood of $0$. Hence the balanced neighbourhoods of $0$
 form a base of neighbourhoods of $0$, and so do the open balanced neighbourhoods and the
-closed balanced neighbourhoods of $0$ \cite[Proposition~2.5(d) and~(e)]{Osborne2014}.
+closed balanced neighbourhoods of $0$.
 \end{proposition}
 
 \begin{proof}
 \uses{prop:balanced-sets, def:balanced-hull}
+\source{\cite[proof of Proposition~2.5]{Osborne2014}}
 Let $U$ be a neighbourhood of $0$. Scalar multiplication is continuous at $(0,0)$, so
 there are an open neighbourhood $W$ of $0$ and $\delta>0$ with $cW\subseteq U$ whenever
 $|c|<\delta$. The set $B=\bigcup_{0<|c|<\delta}cW$ is open, as a union of open sets,
@@ -178,19 +174,20 @@ with $V+V\subseteq U$, by continuity of addition at $(0,0)$. If $x$ lies in the 
 $V$, the neighbourhood $x-V$ of $x$ meets $V$, so $x\in V+V\subseteq U$. Thus the closure
 of $V$ lies in $U$. If $B'\subseteq V$ is a balanced neighbourhood of $0$, its closure is
 a closed balanced neighbourhood of $0$ (Proposition~\ref{prop:balanced-sets}(3)) contained
-in $U$ \cite[proof of Proposition~2.5]{Osborne2014}.
+in $U$.
 \end{proof}
 
 \begin{definition}[Locally convex spaces]\label{def:locally-convex-space}
 \uses{def:topological-vector-space}
+\source{\cite[Section~2.1]{Osborne2014}}
 A topological vector space $E$ over $\mathbb{F}$ is \emph{locally convex} if every
-point of $E$ has a base of neighbourhoods consisting of convex sets
-\cite[Section~2.1]{Osborne2014}. A \emph{locally convex space} is a locally convex
+point of $E$ has a base of neighbourhoods consisting of convex sets. A \emph{locally convex space} is a locally convex
 topological vector space.
 \end{definition}
 
 \begin{proposition}[Neighbourhood bases of locally convex spaces]\label{prop:locally-convex-bases}
 \uses{def:locally-convex-space, def:balanced-absorbent, prop:balanced-sets, prop:balanced-neighbourhoods}
+\source{\cite[Proposition~3.1]{Osborne2014}}
 Let $E$ be a topological vector space over $\mathbb{F}$.
 \begin{enumerate}
 \item $E$ is locally convex if and only if $0$ has a base of convex neighbourhoods.
@@ -198,16 +195,15 @@ Let $E$ be a topological vector space over $\mathbb{F}$.
   of neighbourhoods of $0$, and so do the open absolutely convex neighbourhoods and the
   closed absolutely convex neighbourhoods of $0$.
 \end{enumerate}
-\cite[Proposition~3.1]{Osborne2014}.
 \end{proposition}
 
 \begin{proof}
 \uses{def:topological-vector-space, prop:balanced-sets, prop:balanced-hulls, prop:balanced-neighbourhoods}
+\source{\cite[Proposition~2.13]{Osborne2014}; \cite[proof of Proposition~3.1]{Osborne2014}}
 (1) Translations are homeomorphisms that preserve convexity
 (Definition~\ref{def:topological-vector-space}), so a base of convex neighbourhoods of
 $0$ translates to one at every point. (2) Let $U$ be a neighbourhood of $0$ and $C\subseteq
-U$ a convex neighbourhood of $0$. Its interior is convex
-\cite[Proposition~2.13]{Osborne2014} and contains $0$. By
+U$ a convex neighbourhood of $0$. Its interior is convex and contains $0$. By
 Proposition~\ref{prop:balanced-neighbourhoods} there is an open balanced set $W$ with
 $0\in W$ contained in the interior of $C$. The convex hull $V$ of $W$ lies in the
 interior of $C$, is a neighbourhood of $0$, and is balanced, as in the proof of
@@ -216,25 +212,25 @@ Proposition~\ref{prop:balanced-sets}(3), balanced, and it contains $W$. So the o
 absolutely convex neighbourhoods of $0$ form a base. The closure of an open
 absolutely convex neighbourhood $V'$ of $0$ is closed, convex and balanced; choosing
 $V'$ inside a closed neighbourhood of $0$ contained in $U$, as in the proof of
-Proposition~\ref{prop:balanced-neighbourhoods}, its closure lies in $U$
-\cite[proof of Proposition~3.1]{Osborne2014}.
+Proposition~\ref{prop:balanced-neighbourhoods}, its closure lies in $U$.
 \end{proof}
 
 \begin{definition}[Seminorms]\label{def:seminorm}
 \uses{}
+\source{\cite[Definition~1.33]{Rudin1991}; \cite[Definition~3.5]{Osborne2014}}
 Let $E$ be a vector space over $\mathbb{F}$. A \emph{seminorm} on $E$ is a function
 $p\colon E\to\mathbb{R}$ with $p(x+y)\leq p(x)+p(y)$ and $p(ax)=|a|\,p(x)$ for all
-$x,y\in E$ and $a\in\mathbb{F}$ \cite[Definition~1.33]{Rudin1991},
-\cite[Definition~3.5]{Osborne2014}. For $x\in E$ and $r\in\mathbb{R}$, the
+$x,y\in E$ and $a\in\mathbb{F}$. For $x\in E$ and $r\in\mathbb{R}$, the
 \emph{open ball} and \emph{closed ball} of $p$ are $B_p(x,r)=\{y\in E:p(y-x)<r\}$ and
 $\bar B_p(x,r)=\{y\in E:p(y-x)\leq r\}$. A family $(p_i)_{i\in I}$ of seminorms on $E$ is
-\emph{separating} if for every $x\neq0$ there is $i\in I$ with $p_i(x)\neq0$
-\cite[Definition~1.33]{Rudin1991}. For a finite set $F\subseteq I$, we write
+\emph{separating} if for every $x\neq0$ there is $i\in I$ with $p_i(x)\neq0$. For a finite set $F\subseteq I$, we write
 $p_F(x)=\max_{i\in F}p_i(x)$, with $p_\emptyset=0$.
 \end{definition}
 
 \begin{proposition}[Basic properties of seminorms]\label{prop:seminorm-properties}
 \uses{def:seminorm, def:balanced-absorbent}
+\source{\cite[Theorem~1.34]{Rudin1991};
+  \cite[Chapter~II, \S1, proofs of 1.6 and~1.4]{Schaefer1966}}
 Let $p$ be a seminorm on a vector space $E$ over $\mathbb{F}$.
 \begin{enumerate}
 \item $p(0)=0$, $p\geq0$, and $|p(x)-p(y)|\leq p(x-y)$ for all $x,y\in E$.
@@ -242,13 +238,11 @@ Let $p$ be a seminorm on a vector space $E$ over $\mathbb{F}$.
 \item If $(p_i)_{i\in I}$ is a family of seminorms on $E$ and $F\subseteq I$ is finite,
   then $p_F$ is a seminorm, and $B_{p_F}(x,r)=\bigcap_{i\in F}B_{p_i}(x,r)$ for $r>0$.
 \end{enumerate}
-Rudin proves (1), and (2) for $r=1$ \cite[Theorem~1.34]{Rudin1991}. Schaefer notes the inequality $|p(x)-p(y)|\leq p(x-y)$ and that
-$B_p(0,1)$ is absolutely convex and absorbent
-\cite[Chapter~II, \S1, proofs of 1.6 and~1.4]{Schaefer1966}.
 \end{proposition}
 
 \begin{proof}
 \uses{def:seminorm}
+\source{\cite[proof of Theorem~1.34]{Rudin1991}}
 (1) $p(0)=p(0\cdot0)=0$. Subadditivity gives $p(x)\leq p(x-y)+p(y)$, and since
 $p(x-y)=p(y-x)$, also $p(y)\leq p(x-y)+p(x)$; so $|p(x)-p(y)|\leq p(x-y)$, and $y=0$ gives
 $p(x)\geq0$. (2) If $p(x),p(y)<r$ and $0\leq t\leq1$, then $p(tx+(1-t)y)\leq
@@ -256,22 +250,24 @@ tp(x)+(1-t)p(y)<r$; if $|a|\leq1$, then $p(ax)\leq p(x)<r$. If $x\in E$ and $|c|
 then $c\neq0$ and $p(c^{-1}x)<r$, so $x\in cB_p(0,r)$. (3) The maximum of finitely many
 subadditive, absolutely homogeneous functions has both properties, and the maximum of
 the empty family is $0$; and $p_F(y-x)<r$ if and only if $p_i(y-x)<r$ for every $i\in F$,
-as $r>0$ \cite[proof of Theorem~1.34]{Rudin1991}.
+as $r>0$.
 \end{proof}
 
 \begin{definition}[Minkowski functionals]\label{def:minkowski-functional}
 \uses{def:balanced-absorbent}
+\source{\cite[Definition~1.33]{Rudin1991}; \cite[Section~3.2]{Osborne2014}}
 Let $E$ be a vector space over $\mathbb{F}$ and let $A\subseteq E$ be absorbent. The
 \emph{Minkowski functional} (or \emph{gauge}) of $A$ is
 \[
 g_A(x)=\inf\{t>0:x\in tA\}\qquad(x\in E),
 \]
-a real number for every $x$, because $A$ is absorbent \cite[Definition~1.33]{Rudin1991},
-\cite[Section~3.2]{Osborne2014}.
+a real number for every $x$, because $A$ is absorbent.
 \end{definition}
 
 \begin{proposition}[Minkowski functionals]\label{prop:minkowski-functionals}
 \uses{def:minkowski-functional, def:seminorm, prop:seminorm-properties}
+\source{\cite[Theorems~1.34(e) and~1.35]{Rudin1991}; \cite[Theorem~3.7]{Osborne2014};
+  \cite[Chapter~II, \S1, 1.4]{Schaefer1966}; \cite[Chapter~II, \S1, 1.5]{Schaefer1966}}
 Let $E$ be a vector space over $\mathbb{F}$ and let $A\subseteq E$ be convex and
 absorbent.
 \begin{enumerate}
@@ -281,12 +277,11 @@ absorbent.
 \item If $A$ is moreover balanced, then $g_A$ is a seminorm.
 \item If $p$ is a seminorm on $E$, then $p$ is the Minkowski functional of $B_p(0,1)$.
 \end{enumerate}
-\cite[Theorems~1.34(e) and~1.35]{Rudin1991}, \cite[Theorem~3.7]{Osborne2014}. Schaefer proves (3) and~(4) \cite[Chapter~II, \S1, 1.4]{Schaefer1966}, and states (2) for
-balanced $A$ \cite[Chapter~II, \S1, 1.5]{Schaefer1966}.
 \end{proposition}
 
 \begin{proof}
 \uses{prop:seminorm-properties}
+\source{\cite[proofs of Theorems~1.34 and~1.35]{Rudin1991}}
 Since $A$ is absorbent, $0\in A$, and by convexity $sA\subseteq tA$ for $0<s\leq t$. (1)
 Let $\varepsilon>0$, $s=g_A(x)+\varepsilon$ and $t=g_A(y)+\varepsilon$. Then $x\in sA$ and
 $y\in tA$, so
@@ -298,20 +293,20 @@ and $g_A(x+y)\leq g_A(x)+g_A(y)+2\varepsilon$. Homogeneity for $t>0$ follows fro
 $g_A(x)<1$, then $x\in tA\subseteq A$ for some $t<1$; if $x\in A$, then $g_A(x)\leq1$.
 (3) If $A$ is balanced and $|a|=1$, then $aA=A$, so $g_A(ax)=g_A(x)$; with (1) this gives
 $g_A(ax)=|a|g_A(x)$ for all $a$. (4) For $t>0$, $x\in tB_p(0,1)$ if and only if $p(x)<t$; so
-$g_{B_p(0,1)}(x)=\inf\{t>0:t>p(x)\}=p(x)$, as $p(x)\geq0$
-\cite[proofs of Theorems~1.34 and~1.35]{Rudin1991}.
+$g_{B_p(0,1)}(x)=\inf\{t>0:t>p(x)\}=p(x)$, as $p(x)\geq0$.
 \end{proof}
 
 \begin{proposition}[Continuity of Minkowski functionals]\label{prop:minkowski-functional-continuity}
 \uses{prop:minkowski-functionals, def:topological-vector-space, prop:balanced-sets}
+\source{\cite[Theorem~3.7]{Osborne2014}}
 Let $E$ be a topological vector space over $\mathbb{F}$ and let $A\subseteq E$ be a
 convex neighbourhood of $0$. Then $g_A$ is continuous, the interior of $A$ is
-$\{x:g_A(x)<1\}$, and the closure of $A$ is $\{x:g_A(x)\leq1\}$. Osborne proves the
-continuity \cite[Theorem~3.7]{Osborne2014}.
+$\{x:g_A(x)<1\}$, and the closure of $A$ is $\{x:g_A(x)\leq1\}$.
 \end{proposition}
 
 \begin{proof}
 \uses{prop:minkowski-functionals, prop:balanced-sets}
+\source{\cite[proof of Proposition~3.6]{Osborne2014}}
 The set $A$ is absorbent by Proposition~\ref{prop:balanced-sets}(4). For $\varepsilon>0$,
 the set $\varepsilon(A\cap(-A))$ is a neighbourhood of $0$ on which
 $g_A\leq\varepsilon$ and $g_A(-\,\cdot\,)\leq\varepsilon$. If $x-x_0$ lies in it, then by
@@ -324,11 +319,13 @@ of $A$. Conversely, if $x$ lies in the interior of $A$, then $(1+\delta)x\in A$ 
 $\delta>0$, by continuity of $t\mapsto tx$, so $g_A(x)\leq(1+\delta)^{-1}<1$. The set
 $\{g_A\leq1\}$ is closed and contains $A$, so it contains the closure of $A$; if
 $g_A(x)\leq1$, then $tx\in\{g_A<1\}\subseteq A$ for $0<t<1$, and $tx\to x$ as $t\to1$, so
-$x$ lies in the closure of $A$ \cite[proof of Proposition~3.6]{Osborne2014}.
+$x$ lies in the closure of $A$.
 \end{proof}
 
 \begin{definition}[Topology defined by a family of seminorms]\label{def:seminorm-topology}
 \uses{def:seminorm, def:topological-vector-space}
+\source{\cite[Definition~3.32 and the remarks after Corollary~3.34]{Osborne2014};
+  \cite[Definition~3.1.2 and Theorem~3.1.3(1)]{Davidson2025}}
 Let $(p_i)_{i\in I}$ be a family of seminorms on a vector space $E$ over $\mathbb{F}$.
 The \emph{topology defined by} $(p_i)_{i\in I}$ is the topology in which a set $U$ is open
 if and only if for every $x\in U$ there are a finite set $F\subseteq I$ and $r>0$ with
@@ -336,13 +333,13 @@ $B_{p_F}(x,r)\subseteq U$. The topology of a topological vector space $E$ is
 \emph{defined by} the family if it is this topology. A topological vector space is
 \emph{polynormable} if its topology is defined by some family of seminorms, and
 \emph{normable} if it is defined by a single seminorm; neither notion requires the
-space to be Hausdorff \cite[Definition~3.32 and the remarks after
-Corollary~3.34]{Osborne2014}, \cite[Definition~3.1.2 and Theorem~3.1.3(1)]{Davidson2025}.
-Davidson considers separating families only.
+space to be Hausdorff.
 \end{definition}
 
 \begin{proposition}[Topologies defined by seminorms]\label{prop:seminorm-topology}
 \uses{def:seminorm-topology, prop:seminorm-properties, def:locally-convex-space}
+\source{\cite[Theorem~3.2, Definition~3.32 and the remarks after Corollary~3.34]{Osborne2014};
+  \cite[Theorem~3.1.3 and Examples~3.1.4(1)]{Davidson2025}}
 Let $E$ be a vector space over $\mathbb{F}$ with the topology defined by a family
 $(p_i)_{i\in I}$ of seminorms.
 \begin{enumerate}
@@ -356,13 +353,11 @@ $(p_i)_{i\in I}$ of seminorms.
 \item $E$ is locally convex.
 \item If $E$ is a normed space, its norm topology is defined by the norm.
 \end{enumerate}
-Osborne proves (1), (2), (3) and (5) \cite[Theorem~3.2, Definition~3.32 and the
-remarks after Corollary~3.34]{Osborne2014}, and Davidson proves (1), (2), (3) and (6)
-for separating families \cite[Theorem~3.1.3 and Examples~3.1.4(1)]{Davidson2025}.
 \end{proposition}
 
 \begin{proof}
 \uses{prop:seminorm-properties}
+\source{\cite[proof of Theorem~3.1.3]{Davidson2025}}
 By Proposition~\ref{prop:seminorm-properties}(3) the sets $B_{p_F}(x,r)$ are the finite
 intersections of balls of the $p_i$, and $B_{p_F}(x,r)\cap B_{p_G}(x,s)\supseteq
 B_{p_{F\cup G}}(x,\min(r,s))$; so they form a base of neighbourhoods of $x$, and the
@@ -377,23 +372,23 @@ if it contains a ball of $p_i$ about each of its points; the coarsest topology c
 these topologies has the finite intersections of such balls as a base at each point, which
 are the sets $B_{p_F}(x,r)$ up to shrinking. (5) The balls $B_{p_F}(x,r)$ are convex by
 Proposition~\ref{prop:seminorm-properties}(2) and (3). (6) The balls of the norm are the
-open balls of the metric
-\cite[proof of Theorem~3.1.3]{Davidson2025}.
+open balls of the metric.
 \end{proof}
 
 \begin{theorem}[Locally convex spaces and seminorms]\label{thm:locally-convex-seminorms}
 \uses{def:locally-convex-space, def:seminorm-topology, prop:locally-convex-bases, prop:minkowski-functionals, prop:minkowski-functional-continuity, prop:seminorm-topology}
+\source{\cite[Proposition~3.33 and Corollary~3.34]{Osborne2014};
+  \cite[Theorem~1.36 and Remark~1.38(b)]{Rudin1991}}
 A topological vector space $E$ over $\mathbb{F}$ is locally convex if and only if it is
 polynormable. More precisely, if $E$ is locally convex, then for every open absolutely
 convex neighbourhood $U$ of $0$ the Minkowski functional $g_U$ is a continuous seminorm
 with $B_{g_U}(0,1)=U$, and the topology of $E$ is defined by the family of these
-seminorms, and also by the family of all continuous seminorms on $E$
-\cite[Proposition~3.33 and Corollary~3.34]{Osborne2014}, \cite[Theorem~1.36 and
-Remark~1.38(b)]{Rudin1991}. Rudin treats spaces whose points are closed.
+seminorms, and also by the family of all continuous seminorms on $E$.
 \end{theorem}
 
 \begin{proof}
 \uses{prop:locally-convex-bases, prop:minkowski-functionals, prop:minkowski-functional-continuity, prop:seminorm-topology}
+\source{\cite[proof of Proposition~3.33]{Osborne2014}}
 A polynormable space is locally convex by Proposition~\ref{prop:seminorm-topology}(5).
 Let $E$ be locally convex and $U$ an open absolutely convex neighbourhood of $0$. By
 Propositions~\ref{prop:minkowski-functionals}(3)
@@ -404,29 +399,30 @@ neighbourhood of $0$ contains some $U=B_{g_U}(0,1)$, by
 Proposition~\ref{prop:locally-convex-bases}(2). The two topologies are invariant under
 translation and have the same neighbourhoods of $0$, so they coincide. The family of all
 continuous seminorms contains these and consists of continuous functions, so it defines
-the same topology \cite[proof of Proposition~3.33]{Osborne2014}.
+the same topology.
 \end{proof}
 
 \begin{proposition}[Hausdorff topologies defined by seminorms]\label{prop:seminorm-hausdorff}
 \uses{def:seminorm-topology, prop:seminorm-topology}
+\source{\cite[Theorem~3.2]{Osborne2014}; \cite[Theorems~1.12 and~1.37]{Rudin1991}}
 Let $E$ be a vector space over $\mathbb{F}$ with the topology defined by a family
 $(p_i)_{i\in I}$ of seminorms. The following are equivalent: the family is separating;
-the points of $E$ are closed; $E$ is Hausdorff \cite[Theorem~3.2]{Osborne2014},
-\cite[Theorems~1.12 and~1.37]{Rudin1991}.
+the points of $E$ are closed; $E$ is Hausdorff.
 \end{proposition}
 
 \begin{proof}
 \uses{prop:seminorm-topology}
+\source{\cite[proof of Theorem~3.1.3(2)]{Davidson2025}}
 If the family is separating and $x\neq y$, choose $i$ with $r=p_i(x-y)>0$; the balls
 $B_{p_i}(x,r/2)$ and $B_{p_i}(y,r/2)$ are disjoint, by the triangle inequality. So $E$ is
 Hausdorff, and its points are closed. If the points are closed and $x\neq0$, the
 complement of $\{x\}$ is a neighbourhood of $0$, so it contains some $B_{p_F}(0,r)$; then
-$p_F(x)\geq r>0$, and $p_i(x)>0$ for some $i\in F$
-\cite[proof of Theorem~3.1.3(2)]{Davidson2025}.
+$p_F(x)\geq r>0$, and $p_i(x)>0$ for some $i\in F$.
 \end{proof}
 
 \begin{proposition}[Continuous seminorms and linear maps]\label{prop:seminorm-continuity}
 \uses{def:seminorm-topology, prop:seminorm-topology, prop:seminorm-properties}
+\source{\cite[Proposition~3.6]{Osborne2014}; \cite[Proposition~3.1.6]{Davidson2025}}
 Let $E$ and $G$ be topological vector spaces over $\mathbb{F}$.
 \begin{enumerate}
 \item A seminorm $q$ on $E$ is continuous if and only if it is continuous at $0$, if and
@@ -441,8 +437,6 @@ Let $E$ and $G$ be topological vector spaces over $\mathbb{F}$.
   $q_j\circ T$ is continuous, if and only if for every $j\in J$ there are a finite set
   $F\subseteq I$ and $C\geq0$ with $q_j\circ T\leq Cp_F$.
 \end{enumerate}
-\cite[Proposition~3.6]{Osborne2014}, \cite[Proposition~3.1.6]{Davidson2025}. Osborne
-states (1) for gauges on real spaces, and Davidson states (4) for linear functionals.
 \end{proposition}
 
 \begin{proof}
@@ -465,6 +459,7 @@ $q_j\circ T$ by (3).
 
 \begin{theorem}[Metrizable locally convex spaces]\label{thm:locally-convex-metrizable}
 \uses{thm:locally-convex-seminorms, prop:seminorm-topology, prop:seminorm-hausdorff}
+\source{\cite[Theorem~3.35]{Osborne2014}; \cite[Remark~1.38(c)]{Rudin1991}}
 Let $E$ be a Hausdorff locally convex space over $\mathbb{F}$. The following are
 equivalent:
 \begin{enumerate}
@@ -476,14 +471,12 @@ equivalent:
 If the topology of $E$ is defined by seminorms $(p_n)_{n\in\mathbb{N}}$, then
 $d(x,y)=\sum_n2^{-n}\min(1,p_n(x-y))$ is such a metric. If the topology of a topological
 vector space, Hausdorff or not, is defined by a countable family of seminorms, it is first
-countable. Osborne proves the equivalence \cite[Theorem~3.35]{Osborne2014}, with the
-metric $\sum_n2^{-n}p_n/(1+p_n)$ for an increasing sequence of seminorms; Rudin uses
-$\max_nc_np_n/(1+p_n)$ for a sequence $c_n\to0$ of positive numbers
-\cite[Remark~1.38(c)]{Rudin1991}.
+countable.
 \end{theorem}
 
 \begin{proof}
 \uses{prop:locally-convex-bases, thm:locally-convex-seminorms, prop:seminorm-topology, prop:seminorm-hausdorff}
+\source{\cite[Corollary~3.34 and proof of Theorem~3.35]{Osborne2014}}
 (4) implies (3): the function $\varphi(t)=\min(1,t)$ is non-decreasing and subadditive on
 $[0,\infty)$, so $d$ is a translation-invariant pseudometric, and a metric because the
 family is separating (Proposition~\ref{prop:seminorm-hausdorff}). If
@@ -496,32 +489,66 @@ at $0$, hence first countability. (3) implies (2) and (2) implies (1) are clear.
 implies (4): if $(V_n)$ is a countable base at $0$, the absolutely convex open
 neighbourhoods inside the $V_n$ given by Proposition~\ref{prop:locally-convex-bases} form a
 countable base, and their Minkowski functionals define the topology, as in the proof of
-Theorem~\ref{thm:locally-convex-seminorms} \cite[Corollary~3.34 and proof of
-Theorem~3.35]{Osborne2014}.
+Theorem~\ref{thm:locally-convex-seminorms}.
 \end{proof}
 
 \begin{definition}[Fr\'echet spaces]\label{def:frechet-space}
 \uses{def:locally-convex-space, thm:locally-convex-metrizable}
+\source{\cite[Corollary~3.36 and Definition~3.37]{Osborne2014};
+  \cite[Section~1.8(f)]{Rudin1991}}
 A \emph{Fr\'echet space} is a Hausdorff locally convex space over $\mathbb{F}$ that is
 metrizable and complete, that is, whose topology is defined by a complete
 translation-invariant metric, equivalently by a countable separating family of
-seminorms with respect to which it is complete
-\cite[Corollary~3.36 and Definition~3.37]{Osborne2014}, \cite[Section~1.8(f)]{Rudin1991}.
+seminorms with respect to which it is complete.
 Every Banach space is a Fr\'echet space.
 \end{definition}
 
 \begin{example}[Locally convex spaces]\label{ex:locally-convex-spaces}
 \uses{prop:seminorm-topology, prop:seminorm-hausdorff, def:locally-convex-space}
+\source{\cite[Examples~3.1.4(1)]{Davidson2025}}
 \begin{enumerate}
 \item The topology of a normed space is defined by its norm, so a normed space is a
-  Hausdorff locally convex space, and it is normable
-  \cite[Examples~3.1.4(1)]{Davidson2025}.
+  Hausdorff locally convex space, and it is normable.
 \item For a set $S$, the product topology on $\mathbb{F}^S$ is the topology of pointwise
   convergence, which is defined by the separating family of seminorms $x\mapsto|x(s)|$,
   $s\in S$. So $\mathbb{F}^S$ is a Hausdorff locally convex space, metrizable if $S$ is
   countable.
 \end{enumerate}
 \end{example}
+
+\history
+
+Banach's book of 1932 treats, besides the normed spaces, complete vector spaces with an invariant
+metric \cite[Chapter~III]{Banach1932}. Two years later Kolmogorov considered a vector space with a
+topology for which addition and multiplication by scalars are continuous, and proved that such a
+space is regular as soon as its points are closed \cite{Kolmogorov1934}. Von Neumann started in 1935
+from a system of neighbourhoods of the origin, and called the space convex if $U+U\subseteq2U$ for
+these neighbourhoods \cite{vonNeumann1935Complete}; the notion of a locally convex space is traced
+to this paper \cite[Chapter~II, introduction]{Schaefer1966}. Wehausen showed in 1938 that the
+definitions of Kolmogorov and von Neumann agree \cite{Wehausen1938}. Tychonoff's fixed point theorem
+for compact convex sets in locally convex spaces is from 1935 \cite{Tychonoff1935Fixpunkt}.
+
+The functional of Definition~\ref{def:minkowski-functional} has its origin in Minkowski's geometry of
+numbers. The book of 1896 studies distance functions on the space of $n$ dimensions that are
+compatible with translations and with positive multiples, among them those that satisfy the triangle
+inequality, together with the surface of the points at distance $1$ from the origin
+\cite{Minkowski1896}.
+
+Mazur and Orlicz gave in 1948 a systematic account of the complete metrizable spaces whose topology
+is defined by an increasing sequence of seminorms, as spaces of type $(B_0)$ \cite{MazurOrlicz1948}.
+Dieudonn\'e and Schwartz studied them at about the same time as spaces $(\mathcal{F})$
+\cite{DieudonneSchwartz1949}. They are the spaces of Definition~\ref{def:frechet-space}. The metric
+of Mazur and Orlicz is $\sum_n2^{-n}p_n/(1+p_n)$, which is also that of Osborne
+\cite[Theorem~3.35]{Osborne2014}; Rudin uses $\max_nc_np_n/(1+p_n)$ for a sequence $c_n\to0$ of
+positive numbers \cite[Remark~1.38(c)]{Rudin1991}.
+
+The text follows the books of Osborne \cite{Osborne2014} and Rudin \cite{Rudin1991}, and for the
+topology defined by seminorms also that of Davidson \cite[Section~3.1]{Davidson2025}. Rudin requires the
+points of a topological vector space to be closed \cite[Section~1.6]{Rudin1991}, and Davidson's
+locally convex spaces are Hausdorff by definition \cite[Definition~3.1.2]{Davidson2025}, so that some
+statements are proved there under these hypotheses. The hulls and the core of
+Definition~\ref{def:balanced-hull} are the envelopes and the core of Bourbaki
+\cite{Bourbaki1987TVS}.
 
 % formalisation-note
 

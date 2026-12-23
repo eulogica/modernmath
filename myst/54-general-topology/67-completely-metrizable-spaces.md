@@ -8,7 +8,7 @@ A complete metric and an incomplete metric can have the same topology. The prope
 :::{prf:definition} Completely pseudometrizable space
 :label: def-completely-pseudometrizable
 
-A topological space $X$ is *completely pseudometrizable* if there is a compatible pseudometric on $X$ for which $X$ is complete. It is completely metrizable ({prf:ref}`def-polish-space`) if there is such a metric (Section 4.3, p. 268 of {cite}`Engelking1989`).
+A topological space $X$ is *completely pseudometrizable* if there is a compatible pseudometric on $X$ for which $X$ is complete. It is completely metrizable ({prf:ref}`def-polish-space`) if there is such a metric.
 :::
 
 :::{prf:proposition} Completely pseudometrizable spaces
@@ -31,9 +31,11 @@ second property holds if and only if $X$ is complete for $d$.
 :::{prf:proposition} Permanence of complete metrizability
 :label: prop-completely-metrizable-permanence
 
-1. If there is a closed embedding of $X$ into a completely metrizable space, then $X$ is completely metrizable. In particular closed subspaces of completely metrizable spaces are completely metrizable (Theorem 4.3.11 of {cite}`Engelking1989`).
-1. The product of a countable family of completely metrizable spaces is completely metrizable (Theorem 4.3.12 of {cite}`Engelking1989`).
-1. The sum of a family of completely metrizable spaces is completely metrizable (Section 4.3, p. 270 of {cite}`Engelking1989`).
+1. If there is a closed embedding of $X$ into a completely metrizable space, then $X$ is
+   completely metrizable. In particular closed subspaces of completely metrizable spaces are
+   completely metrizable.
+1. The product of a countable family of completely metrizable spaces is completely metrizable.
+1. The sum of a family of completely metrizable spaces is completely metrizable.
 
 The same is true for completely pseudometrizable spaces.
 :::
@@ -71,10 +73,12 @@ $(x_n)$ converges to $x$ for $d'$.
 :label: lem-gdelta-closed-embedding
 
 Let $X$ be a metric space, $(U_i)_{i\in I}$ a family of open subsets of $X$ and $G=\bigcap_{i\in I}U_i$. For $x\in G$ let $h_i(x)=1/d(x,X\setminus U_i)$ if $U_i\ne X$, and $h_i(x)=0$ if $U_i=X$. The map
+
 $$
 G\to X\times[0,\infty)^I,\qquad x\mapsto\bigl(x,(h_i(x))_{i\in I}\bigr)
 $$
-is a closed embedding. For a sequence of open sets this is contained in the proof of Lemma 4.3.22 of {cite}`Engelking1989`.
+
+is a closed embedding.
 :::
 
 :::{prf:proof}
@@ -101,6 +105,30 @@ The set is the intersection of the countably many dense open sets $\mathbb{R}\se
 1. Locally compact metrizable spaces are completely metrizable. Let $X$ be such a space and $\widehat{X}$ its completion for a compatible metric ({prf:ref}`def-metric-completion`). The set $X$ is locally closed in $\widehat{X}$ by {prf:ref}`prop-locally-compact-subspaces`, that is, open in its closure $\widehat{X}$. So {prf:ref}`prop-complete-metric-open-set` applies.
 
 :::
+
+% history
+
+Fréchet defined complete metric spaces in 1906 {cite:p}`Frechet1906`, and Hausdorff developed
+their theory in 1914, with the completion of a metric space {cite:p}`Hausdorff1914`. The
+histories of these two notions are in [](#sec-complete-metric-spaces) and
+[](#sec-metric-completion). That completeness belongs to the metric, while the existence of a
+complete metric belongs to the topology, became important when it was asked which subspaces of a
+complete space are homeomorphic to a complete space. Alexandroff gave the answer for separable
+spaces in 1924: they are the $G_\delta$ subsets {cite:p}`Alexandroff1924Premiere`. Hausdorff
+extended it to all metric spaces, with a simpler proof, in the same year
+{cite:p}`Hausdorff1924`. This is {prf:ref}`thm-gdelta-polish`, whose history is told in
+[](#sec-polish-spaces). Čech showed in 1937 that a metrizable space is completely metrizable if
+and only if it is a $G_\delta$ subset of its largest compactification ({cite}`Cech1937`; Theorem
+4.3.26 of {cite}`Engelking1989`).
+
+The idea of {prf:ref}`lem-gdelta-closed-embedding`, to embed a $G_\delta$ set as a closed
+subspace of a product by means of the distances to the complements of the open sets, is in
+Kuratowski's book on topology of 1933 (Lemma 4.3.22 and notes to Section 4.3 of
+{cite}`Engelking1989`). The example of the rational numbers rests on the category theorem of
+Baire, whose history is in [](#sec-baire-category).
+
+The text follows Section 4.3 of Engelking's book {cite:p}`Engelking1989`, which treats metrics;
+the statements on pseudometrics are obtained from those with the separation quotient.
 
 % formalisation-note
 

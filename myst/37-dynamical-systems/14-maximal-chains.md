@@ -1,7 +1,7 @@
 (sec-maximal-chains)=
 # The flow of maximal chains
 
-Uspenskij attached to every flow a second flow: the space of maximal chains of
+Every flow has a second flow attached to it: the space of maximal chains of
 closed sets. It shows that the action of a group on its universal minimal flow
 is never highly transitive, and for several homeomorphism groups it is the
 universal minimal flow itself.
@@ -38,7 +38,7 @@ Let $X$ be a nonempty compact space.
    contains $X$, and it has a least element, which is a singleton
    $\{r(c)\}$. The point $r(c)$ is the *root* of $c$.
 2. $\Phi(X)$ is a closed subset of $\mathrm{Exp}(\mathrm{Exp}(X))$, hence
-   compact (Proposition 2.1 of {cite}`Uspenskij2000`).
+   compact.
 3. If $X$ is a $G$-flow, then $\Phi(X)$ is a subflow of
    $\mathrm{Exp}(\mathrm{Exp}(X))$, and the root map $r\colon\Phi(X)\to X$ is a
    surjective $G$-map.
@@ -52,8 +52,9 @@ and a maximal chain is closed. The set $X$, which belongs to $\mathrm{Exp}(X)$
 because it is nonempty, is comparable with every member of $c$, so $X\in c$. The intersection $F_0$ of all members of $c$ is nonempty by
 compactness and comparable with every member, so $F_0\in c$. If $x\in F_0$,
 then $\{x\}$ is contained in every member of $c$, so $\{x\}\in c$ and
-$F_0=\{x\}$. Statement (2) is due to Uspenskij; see also
-Section 1 of {cite}`GlasnerWeiss2003`.
+$F_0=\{x\}$.
+
+(2) This statement is given here without proof.
 
 (3) Homeomorphisms of $X$ preserve inclusion, so $\Phi(X)$ is invariant, and
 $r(gc)=gr(c)$. If $c_i\to c$ and $U$ is a neighbourhood of $r(c)$, then
@@ -63,7 +64,7 @@ $x\in X$, Zorn's lemma extends the chain $\{\{x\},X\}$ to a maximal chain,
 whose root is $x$.
 :::
 
-:::{prf:theorem} {cite:t}`Uspenskij2000`
+:::{prf:theorem} No $G$-map to the maximal chains
 :label: thm-uspenskij-chains
 
 Let $X$ be a $G$-flow with at least three points on which $G$ acts
@@ -92,7 +93,7 @@ and $gF$ are not comparable, a contradiction.
 (a) A maximal chain $c$ of closed subsets of $X$: it contains $X$, and its least member is the singleton of its root $r(c)$ ({prf:ref}`prop-maximal-chains`). (b) The contradiction in the proof of {prf:ref}`thm-uspenskij-chains`: if $F$ belongs to the chain $f(x)$, with $y\in F\setminus\{x\}$ and $z\notin F$, and $g$ fixes $x$ and swaps $y$ and $z$, then $gF$ also belongs to $f(x)$, but neither of $F$ and $gF$ contains the other.
 :::
 
-:::{prf:corollary} {cite:t}`Uspenskij2000`
+:::{prf:corollary} Uspenskij's theorem
 :label: cor-not-3-transitive
 
 If $M(G)$ has at least three points, then $G$ does not act $3$-transitively on
@@ -105,19 +106,16 @@ contains a minimal subflow, and $M(G)$ maps onto it, which contradicts
 {prf:ref}`thm-uspenskij-chains` if the action is $3$-transitive.
 :::
 
-:::{prf:remark} Uspenskij's formulation
+:::{prf:remark} Chains fixed by a stabiliser
 :label: rem-uspenskij-proof
 
-Uspenskij proves {prf:ref}`cor-not-3-transitive`, which is Theorem 1.1
-of {cite}`Uspenskij2000`, by the argument above, phrased with the stabiliser
+The argument for {prf:ref}`cor-not-3-transitive` can also be phrased with the stabiliser
 $H$ of a point $p\in M(G)$: every $G$-flow receives a $G$-map from $M(G)$, so
 it has an $H$-fixed point, and in particular some maximal chain in $M(G)$ is
-fixed by $H$ (Proposition 2.2 of {cite}`Uspenskij2000`).
-{prf:ref}`thm-uspenskij-chains` is the formulation of the argument in
-{cite}`GutmanTsankovZucker2021`. The corollary cannot be improved to
+fixed by $H$. The corollary cannot be improved to
 $2$-transitivity: $\mathrm{Homeo}_+(\mathbb{S}^1)$ acts $2$-transitively on
 its universal minimal flow $\mathbb{S}^1$, and the stabiliser of a point fixes
-exactly two maximal chains (Example 2.3 of {cite}`Uspenskij2000`).
+exactly two maximal chains.
 :::
 
 :::{prf:remark}
@@ -125,8 +123,7 @@ exactly two maximal chains (Example 2.3 of {cite}`Uspenskij2000`).
 
 Consequently, if $X$ is a compact manifold of dimension greater than one, the
 Hilbert cube or the Cantor set, the universal minimal flow of
-$\mathrm{Homeo}(X)$ is not the natural action on $X$
-{cite}`Uspenskij2000,GlasnerWeiss2003`. This is the result recalled in
+$\mathrm{Homeo}(X)$ is not the natural action on $X$. This is the result recalled in
 {prf:ref}`rem-uspenskij`.
 :::
 
@@ -137,7 +134,31 @@ If $X$ is connected and has more than one point, the connected maximal chains
 form a nonempty, closed,
 invariant subset of $\Phi(X)$, so $\Phi(X)$ is not minimal. For the interval,
 the circle and the Lelek fan, the universal minimal flow of the homeomorphism
-group can be realised inside this subspace {cite}`GutmanTsankovZucker2021`; see
+group can be realised inside this subspace; see
 [](#sec-continua). For zero-dimensional spaces, $\Phi(X)$ itself can
 be the universal minimal flow; see [](#sec-zero-dim).
 :::
+
+% history
+
+Vietoris defined in 1922 a topology on the set of closed subsets of a compact space, which
+became the second-order space of the original one {cite:p}`Vietoris1922`. Uspenskij iterated the
+construction in a paper of 2000 to obtain the space of maximal chains {cite:p}`Uspenskij2000`.
+The reason was a question of Pestov, who had identified the universal minimal flow of the
+homeomorphism group of the circle with the circle and had asked for the Hilbert cube
+{cite:p}`Pestov1998`. {prf:ref}`cor-not-3-transitive` is the main theorem of the paper (Theorem
+1.1 of {cite}`Uspenskij2000`). Its proof is the one described in {prf:ref}`rem-uspenskij-proof`,
+and the example of the circle is given there (Proposition 2.2 and Example 2.3 of
+{cite}`Uspenskij2000`). {prf:ref}`thm-uspenskij-chains` separates the argument from the
+universal minimal flow. This formulation is that of Gutman, Tsankov and Zucker
+{cite:p}`GutmanTsankovZucker2021`.
+
+Glasner and Weiss showed in 2003 that for the Cantor set the space of maximal chains is itself
+the universal minimal flow of the homeomorphism group {cite:p}`GlasnerWeiss2003`. The first
+section of that paper contains the facts about maximal chains collected in
+{prf:ref}`prop-maximal-chains`, with a reference to Uspenskij for part (2). The description of
+the flow for the Hilbert cube and for manifolds of dimension at least two remained open; Pestov
+repeated the question in the monograph of 2006 (Section 6.4 of {cite}`Pestov2006`). Gutman,
+Tsankov and Zucker proved in 2021 that these flows are not metrizable.
+{prf:ref}`rem-connected-chains` on connected chains follows the introduction of their paper
+{cite:p}`GutmanTsankovZucker2021`.

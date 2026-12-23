@@ -64,6 +64,14 @@ Clear.
 ```{image} a.jpg
 :alt: A picture
 ```
+
+% history
+
+Duals are due to someone {cite:p}`Brezis2011`.
+
+% formalisation-note
+
+It is formalised.
 """
 
 
@@ -117,6 +125,10 @@ class MarkdownCopy(unittest.TestCase):
                      "[the guide](https://modernmath.com/guide/#sec-guide)"):
             self.assertIn(link, self.text)
         self.assertEqual(self.made.unknown, [])
+
+    def test_the_history_and_the_note_have_headings(self):
+        self.assertIn("\n\n## History\n\nDuals are due to someone [Brezis2011].\n\n## Formalisation\n\n"
+                      "It is formalised.\n\n## Works cited\n", self.text)
 
     def test_equations_and_citations(self):
         self.assertIn("By (4) and [Brezis2011, Davidson2025]", self.text)

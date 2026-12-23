@@ -9,7 +9,7 @@ subsequence ({prf:ref}`thm-totally-bounded-criteria`). For sets in pseudometric 
 :label: def-totally-bounded
 
 Let $X$ be a pseudometric space. A set $A\subseteq X$ is *totally bounded* if for every $\varepsilon>0$ there is a finite set $F\subseteq X$ with $A\subseteq\bigcup_{x\in F}B(x,\varepsilon)$. The space $X$ is *totally bounded* if the set $X$ is totally
-bounded (Section 4.3, p. 266 of {cite}`Engelking1989`; p. 311 of {cite}`Hausdorff1914`).
+bounded.
 :::
 
 :::{prf:proposition} Totally bounded sets
@@ -18,9 +18,9 @@ bounded (Section 4.3, p. 266 of {cite}`Engelking1989`; p. 311 of {cite}`Hausdorf
 Let $X$ be a pseudometric space and $A\subseteq X$.
 
 1. If $A$ is totally bounded, then for every $\varepsilon>0$ there is a finite set $F\subseteq A$ with $A\subseteq\bigcup_{x\in F}B(x,\varepsilon)$. So $A$ is a totally bounded set if and only if the subspace $A$ is totally bounded.
-1. Subsets (Theorem 4.3.2 of {cite}`Engelking1989`), closures and finite unions of totally bounded sets are totally bounded.
-1. Compact sets are totally bounded (Theorem 4.3.27 of {cite}`Engelking1989`). Totally bounded sets are bounded and separable.
-1. If $f\colon X\to Y$ is a uniformly continuous map to a pseudometric space $Y$ and $A$ is totally bounded, then $f(A)$ is totally bounded (Exercise 4.3.A(b) of {cite}`Engelking1989`).
+1. Subsets, closures and finite unions of totally bounded sets are totally bounded.
+1. Compact sets are totally bounded. Totally bounded sets are bounded and separable.
+1. If $f\colon X\to Y$ is a uniformly continuous map to a pseudometric space $Y$ and $A$ is totally bounded, then $f(A)$ is totally bounded.
 1. Let $(X_i)_{i\in I}$ be a finite nonempty family of pseudometric spaces, and let $A_i\subseteq X_i$ be nonempty for every $i\in I$. The set $\prod_{i\in I}A_i$ is totally bounded in $\prod_{i\in I}X_i$ if and only if every $A_i$ is totally bounded.
 1. If $X$ is proper, $A$ is totally bounded if and only if it is bounded.
 
@@ -54,7 +54,6 @@ Let $X$ be a pseudometric space. For a set $A\subseteq X$ the following are equi
 - (c) every sequence in $A$ has a subsequence that is a Cauchy sequence;
 - (d) for every $\varepsilon>0$, every set $B\subseteq A$ with $d(b,b')\ge\varepsilon$ for all distinct $b,b'\in B$ is finite.
 
-For metric spaces the equivalence of (a), (b) and (c) is Exercise 4.3.A(a) of {cite}`Engelking1989`, and that of (a) and (d) is Theorem I, p. 311 of {cite}`Hausdorff1914`.
 :::
 
 :::{prf:proof}
@@ -81,8 +80,7 @@ Let $X$ be a pseudometric space. For a set $A\subseteq X$ the following are equi
 - (c) $A$ is sequentially compact;
 - (d) $A$ is complete and totally bounded.
 
-In particular every compact pseudometric space is complete, totally bounded and second countable. For metric spaces the equivalence of (a), (b) and (c) is Theorem 4.1.17 of {cite}`Engelking1989`, and that of (a) and
-(d) is contained in Theorems 4.3.27–4.3.29 of {cite}`Engelking1989`.
+In particular every compact pseudometric space is complete, totally bounded and second countable.
 :::
 
 :::{prf:proof}
@@ -101,7 +99,6 @@ A compact pseudometric space is separable by (d) and {prf:ref}`prop-totally-boun
 :label: cor-compact-closure-complete
 
 Let $X$ be a complete pseudometric space and $A\subseteq X$. Then $\overline{A}$ is compact if and only if $A$ is totally bounded. If $X$ is a metric space, $A$ is compact if and only if it is closed and totally bounded.
-For metric spaces the first claim is Corollary 4.3.30 of {cite}`Engelking1989`, because $\overline{A}$ is a completion of $A$.
 :::
 
 :::{prf:proof}
@@ -113,7 +110,7 @@ metric space and $A$ is compact, then $A$ is complete, hence closed ({prf:ref}`p
 :label: thm-lebesgue-number
 
 Let $X$ be a pseudometric space, $K\subseteq X$ a compact set and $(U_i)_{i\in I}$ a family of open subsets of $X$ with $K\subseteq\bigcup_{i\in I}U_i$. There is $\varepsilon>0$ such that for every $x\in K$ there is $i\in I$ with $B(x,\varepsilon)\subseteq U_i$. In particular every set
-$A\subseteq X$ that meets $K$ and has a diameter less than $\varepsilon$ is contained in some $U_i$. For compact metric spaces $X=K$ this is Theorem 4.3.31 of {cite}`Engelking1989`.
+$A\subseteq X$ that meets $K$ and has a diameter less than $\varepsilon$ is contained in some $U_i$.
 :::
 
 :::{prf:proof}
@@ -126,10 +123,38 @@ $A\subseteq B(y,\varepsilon)$.
 :label: ex-compact-metric-spaces
 
 1. The interval $(0,1)$ with the metric $|x-y|$ is bounded in the proper space $\mathbb{R}$, so it is totally bounded. It is not complete, and it is not compact.
-1. An infinite set with the discrete metric is complete and bounded, but it is not totally bounded, because it is not covered by finitely many balls of radius $1$ (Examples 4.3.1 and 4.3.7 of {cite}`Engelking1989`).
+1. An infinite set with the discrete metric is complete and bounded, but it is not totally bounded, because it is not covered by finitely many balls of radius $1$.
 1. The space $\mathbb{R}$ with the metric $\min(1,|x-y|)$ is complete and bounded, but it is not totally bounded, because it contains the infinite set $\mathbb{Z}$, whose points have pairwise distance $1$.
 
 :::
+
+% history
+
+Compact sets were introduced by Fréchet in 1906, as those in which every infinite subset has a
+limit point {cite:p}`Frechet1906`. In a second paper, of 1910, Fréchet examined them in metric
+spaces {cite:p}`Frechet1910Abstraits`, and according to Engelking proved there the results which
+show that a metrizable space is compact if and only if it is complete and totally bounded for
+some metric, without having a name for the second property (notes to Section 4.3 of
+{cite}`Engelking1989`).
+
+Totally bounded sets were defined by Hausdorff in 1914, together with the criterion (d) of
+{prf:ref}`thm-totally-bounded-criteria` (Theorem I, p. 311 of {cite}`Hausdorff1914`). Hausdorff
+showed that compact sets are totally bounded, and that in a complete space the two properties
+agree (pp. 312 and 316 of {cite}`Hausdorff1914`). This is the first claim of
+{prf:ref}`cor-compact-closure-complete`, because compactness is understood there by limit points
+in the whole space. The equivalences of {prf:ref}`thm-compact-metric-spaces` have the same date:
+Engelking credits Gross, in a paper of 1914, with that of compactness and countable compactness
+for metric spaces, and Hausdorff with that of countable and sequential compactness (notes to
+Section 4.1 of {cite}`Engelking1989`). In 1937 Weil extended the theory of complete and totally
+bounded spaces to uniform spaces ({cite}`Weil1937`; notes to Section 8.3 of
+{cite}`Engelking1989`).
+
+{prf:ref}`thm-lebesgue-number` goes back to a paper of Lebesgue of 1921 on the invariance of
+dimension {cite:p}`Lebesgue1921`. It is stated there in a dual form, for closed sets (notes to
+Section 4.3 of {cite}`Engelking1989`).
+
+The text follows Engelking (Section 4.3 of {cite}`Engelking1989`), whose statements for metric
+spaces are extended to pseudometric spaces.
 
 % formalisation-note
 

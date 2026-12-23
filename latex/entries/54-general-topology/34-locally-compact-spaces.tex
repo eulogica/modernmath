@@ -10,31 +10,29 @@ support to separate compact sets from closed sets (Theorem~\ref{thm:urysohn-loca
 compactness passes to locally closed subspaces and to images under open maps
 (Proposition~\ref{prop:locally-compact-constructions}).
 
-The names of the two notions are those of Mathlib, and locally compact spaces are those of
-\cite[Section~18]{Willard1970}. In \cite[Chapter~5]{Kelley1975} a locally compact space is a space in which
-every point has a compact neighbourhood, and in \cite[Chapter~I, \S9, no.~7]{Bourbaki1989} and
-\cite[Section~3.3]{Engelking1989} it is moreover a Hausdorff space. Compact sets are those of
+Elsewhere a locally compact space is often a space in which every point has a compact neighbourhood, and
+often it is moreover required to be a Hausdorff space. Compact sets are those of
 Section~\ref{sec:compact-spaces}. Locally compact groups are in Section~\ref{sec:locally-compact-groups}.
 
 \begin{definition}[Locally compact space, weakly locally compact space]\label{def:locally-compact-space}
 \uses{def:topological-space, def:neighbourhood, def:compact-space}
+\source{\cite[Chapter~5, p.~146]{Kelley1975}; \cite[Definition~18.1]{Willard1970}}
 Let $X$ be a topological space. The space $X$ is \emph{weakly locally compact} if every point of $X$ has
-a compact neighbourhood \cite[Chapter~5, p.~146]{Kelley1975}. It is \emph{locally compact} if, for every
+a compact neighbourhood. It is \emph{locally compact} if, for every
 point $x\in X$, every neighbourhood of $x$ contains a compact neighbourhood of $x$, that is, if the
-compact neighbourhoods of $x$ form a fundamental system of neighbourhoods of $x$
-\cite[Definition~18.1]{Willard1970}.
+compact neighbourhoods of $x$ form a fundamental system of neighbourhoods of $x$.
 \end{definition}
 
 \begin{proposition}[Local compactness in $R_1$ spaces]\label{prop:locally-compact-r1}
 \uses{def:locally-compact-space, def:compact-space, def:hausdorff-space, def:regular-space, def:neighbourhood}
+\source{\cite[Chapter~I, \S9, no.~7, Proposition~9 and Corollary]{Bourbaki1989};
+  \cite[Theorem~18.2]{Willard1970}; \cite[Chapter~5, Theorem~17]{Kelley1975}}
 \begin{enumerate}
 \item Every locally compact space is weakly locally compact, and every compact space is weakly locally
   compact.
 \item Let $X$ be a weakly locally compact $R_1$ space, for example a weakly locally compact Hausdorff
   space. Then every neighbourhood of a point $x\in X$ contains a closed compact neighbourhood of $x$. In
-  particular $X$ is locally compact and regular. For Hausdorff spaces this is
-  \cite[Chapter~I, \S9, no.~7, Proposition~9 and Corollary]{Bourbaki1989},
-  \cite[Theorem~18.2]{Willard1970} and \cite[Chapter~5, Theorem~17]{Kelley1975}.
+  particular $X$ is locally compact and regular.
 \end{enumerate}
 \end{proposition}
 
@@ -56,15 +54,15 @@ Theorem~\ref{thm:regular-criteria}.
 
 \begin{proposition}[Neighbourhoods of compact sets]\label{prop:compact-neighbourhoods}
 \uses{def:locally-compact-space, def:compact-space, def:interior-closure, def:hausdorff-space}
+\source{\cite[Chapter~I, \S9, no.~7, Proposition~10]{Bourbaki1989};
+  \cite[Theorem~3.3.2]{Engelking1989}}
 Let $X$ be a topological space, $K\subseteq X$ a compact set and $U\subseteq X$ an open set with
 $K\subseteq U$.
 \begin{enumerate}
 \item If $X$ is weakly locally compact, there is a compact set $L\subseteq X$ whose interior contains $K$.
-\item If $X$ is locally compact, there is a compact set $L\subseteq U$ whose interior contains $K$. For
-  Hausdorff spaces this is \cite[Chapter~I, \S9, no.~7, Proposition~10]{Bourbaki1989}.
+\item If $X$ is locally compact, there is a compact set $L\subseteq U$ whose interior contains $K$.
 \item If $X$ is a weakly locally compact $R_1$ space, there is an open set $V$ such that
-  $K\subseteq V\subseteq\overline{V}\subseteq U$ and $\overline{V}$ is compact. For Hausdorff spaces this is
-  \cite[Theorem~3.3.2]{Engelking1989}.
+  $K\subseteq V\subseteq\overline{V}\subseteq U$ and $\overline{V}$ is compact.
 \end{enumerate}
 \end{proposition}
 
@@ -82,20 +80,20 @@ open set $U$ contains the compact set $L$.
 
 \begin{proposition}[Constructions of locally compact spaces]\label{prop:locally-compact-constructions}
 \uses{def:locally-compact-space, def:compact-space, def:locally-closed, def:embedding, def:subspace, def:product-topology, def:open-quotient-map}
+\source{\cite[Chapter~I, \S9, no.~7, Proposition~13]{Bourbaki1989};
+  \cite[Theorem~3.3.8]{Engelking1989}; \cite[Chapter~5, p.~146]{Kelley1975};
+  \cite[Theorem~18.6]{Willard1970}; \cite[Theorem~18.5]{Willard1970};
+  \cite[Chapter~5, p.~147]{Kelley1975}}
 \begin{enumerate}
 \item Let $X$ be a locally compact space, $Y$ a topological space and $f\colon Y\to X$ an inducing map
   whose image is locally closed in $X$. Then $Y$ is locally compact. In particular every locally closed
-  subspace of $X$ is locally compact, and so is every open and every closed subspace. For Hausdorff spaces
-  this is \cite[Chapter~I, \S9, no.~7, Proposition~13]{Bourbaki1989} and
-  \cite[Theorem~3.3.8]{Engelking1989}.
-\item Every closed subspace of a weakly locally compact space is weakly locally compact
-  \cite[Chapter~5, p.~146]{Kelley1975}.
+  subspace of $X$ is locally compact, and so is every open and every closed subspace.
+\item Every closed subspace of a weakly locally compact space is weakly locally compact.
 \item If $(X_i)_{i\in I}$ is a finite family of locally compact spaces, or an arbitrary family of spaces that
-  are compact and locally compact, then $\prod_{i\in I}X_i$ is locally compact. This is contained in
-  \cite[Theorem~18.6]{Willard1970}. The product of a finite family of weakly locally compact spaces is weakly
-  locally compact.
+  are compact and locally compact, then $\prod_{i\in I}X_i$ is locally compact. The product of a finite
+  family of weakly locally compact spaces is weakly locally compact.
 \item Let $f\colon X\to Y$ be an open quotient map of topological spaces. If $X$ is locally compact, or
-  weakly locally compact, so is $Y$ \cite[Theorem~18.5]{Willard1970}, \cite[Chapter~5, p.~147]{Kelley1975}.
+  weakly locally compact, so is $Y$.
 \end{enumerate}
 \end{proposition}
 
@@ -126,10 +124,11 @@ contained in $V$, and it is a neighbourhood of $y$, because $f$ is open
 
 \begin{proposition}[Locally compact subspaces of Hausdorff spaces]\label{prop:locally-compact-subspaces}
 \uses{def:locally-compact-space, def:hausdorff-space, def:locally-closed, def:subspace}
+\source{\cite[Chapter~I, \S9, no.~7, Proposition~12]{Bourbaki1989};
+  \cite[Theorem~18.4]{Willard1970}; \cite[Corollary~3.3.10]{Engelking1989}}
 Let $X$ be a Hausdorff space and $A\subseteq X$. If the subspace $A$ is locally compact, then $A$ is locally
-closed in $X$ \cite[Chapter~I, \S9, no.~7, Proposition~12]{Bourbaki1989},
-\cite[Theorem~18.4]{Willard1970}. So a subspace of a locally compact Hausdorff space is locally compact if and
-only if it is locally closed \cite[Corollary~3.3.10]{Engelking1989}.
+closed in $X$. So a subspace of a locally compact Hausdorff space is locally compact if and
+only if it is locally closed.
 \end{proposition}
 
 \begin{proof}
@@ -150,16 +149,17 @@ $\operatorname{supp}(f)$ is compact.
 
 \begin{theorem}[Urysohn's lemma for locally compact spaces]\label{thm:urysohn-locally-compact}
 \uses{def:locally-compact-space, def:compact-space, def:regular-space, def:continuous-map, def:function-support, def:gdelta, def:completely-regular, def:hausdorff-space}
+\source{see also \cite[Chapter~5, Theorem~18]{Kelley1975};
+  see also \cite[Corollary~3.3.3]{Engelking1989}; \cite[Theorem~3.3.1]{Engelking1989}}
 Let $X$ be a locally compact regular space, for example a locally compact Hausdorff space, let
 $K\subseteq X$ be a compact set and $F\subseteq X$ a closed set with $K\cap F=\emptyset$.
 \begin{enumerate}
 \item There is a continuous function $f\colon X\to[0,1]$ with compact support such that $f(x)=1$ for every
-  $x\in K$ and $\operatorname{supp}(f)\cap F=\emptyset$; in particular $f(x)=0$ for every $x\in F$. See also
-  \cite[Chapter~5, Theorem~18]{Kelley1975} and \cite[Corollary~3.3.3]{Engelking1989}.
+  $x\in K$ and $\operatorname{supp}(f)\cap F=\emptyset$; in particular $f(x)=0$ for every $x\in F$.
 \item If $K$ is a $G_\delta$ set, there is a continuous function $f\colon X\to[0,1]$ with compact support such
   that $K=f^{-1}(\{1\})$ and $f(x)=0$ for every $x\in F$.
 \item The space $X$ is completely regular. In particular every locally compact Hausdorff space is a Tychonoff
-  space \cite[Theorem~3.3.1]{Engelking1989}.
+  space.
 \end{enumerate}
 \end{theorem}
 
@@ -211,9 +211,31 @@ $\overline{W_x}$ with $x\in E$ and $i(x)=i$, so it is compact and contained in $
 Without local compactness, the closures $\overline{V_i}$ can still be chosen inside the $U_i$ if $X$ is a normal space
 and $K$ is closed (Theorem~\ref{thm:shrinking-lemma}).
 
+\history
+
+Locally compact spaces were introduced by Alexandroff in a note of 1923 \cite{Alexandroff1923Local},
+soon after the compact ones. The note announced that these spaces are the open subspaces of compact
+spaces; the proof appeared in the paper of 1924 on their metrisation, which also adds one point to
+such a space to make it compact \cite{Alexandroff1924}, \cite[pp.~155 and~171]{Engelking1989}. In the
+same year Tietze studied conditions under which ideal elements can be added to a space so that
+infinite sets have limit points, in connection with the covering theorem of Borel \cite{Tietze1924}.
+The compactification by one point is the subject of Section~\ref{sec:one-point-compactification}.
+
+Alexandroff worked with Hausdorff spaces, where the two conditions of
+Definition~\ref{def:locally-compact-space} are equivalent. For other spaces the books differ. In
+Kelley's book a space is locally compact if every point has a compact neighbourhood
+\cite[Chapter~5]{Kelley1975}, Bourbaki and Engelking require moreover a Hausdorff space
+\cite[Chapter~I, \S9, no.~7]{Bourbaki1989}, \cite[Section~3.3]{Engelking1989}, and Willard asks for a
+fundamental system of compact neighbourhoods at every point \cite[Section~18]{Willard1970}. The text
+follows Willard in the name, and uses all four books for the results.
+Propositions~\ref{prop:locally-compact-r1} and~\ref{prop:compact-neighbourhoods} are stated there for
+Hausdorff spaces, or for regular ones, and are proved here for $R_1$ spaces.
+Theorem~\ref{thm:urysohn-locally-compact} is deduced from Urysohn's lemma for normal spaces, whose
+history is in Section~\ref{sec:urysohn-tietze}.
+
 % formalisation-note
 
-The statements are formalised in Mathlib, in the files
+The names of the two notions of local compactness are those of Mathlib. The statements are formalised in Mathlib, in the files
 \texttt{Topology/Compactness/LocallyCompact.lean}, by Johannes Hölzl, Mario Carneiro and Yury
 Kudryashov, \texttt{Topology/Separation/Basic.lean} and \texttt{Topology/Separation/Regular.lean}, by
 Johannes Hölzl and Mario Carneiro, \texttt{Topology/UrysohnsLemma.lean}, by Yury Kudryashov, and

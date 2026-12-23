@@ -3,40 +3,35 @@
 A Cartan subalgebra of a C*-algebra is a maximal abelian subalgebra whose
 normalisers generate the algebra and onto which there is a faithful conditional
 expectation. The definition is modelled on Cartan subalgebras of von Neumann
-algebras, whose theory, due to Vershik and to Feldman and Moore, identifies them
-with twisted measured equivalence relations \cite[p.~29 and
-Definition~2.1]{Renault2008}. Kumjian introduced C*-diagonals as the C*-algebraic
-counterpart, and Renault showed that every Cartan subalgebra of a separable
+algebras, which correspond to twisted measured equivalence relations. Every Cartan subalgebra of a separable
 C*-algebra arises from a twist over a topologically principal étale groupoid,
-the Weyl groupoid, which it determines up to isomorphism \cite[Section~1 and
-Theorem~5.9]{Renault2008}. Cartan pairs thus let one read dynamical invariants
+the Weyl groupoid, which it determines up to isomorphism (Theorem~\ref{thm:renault-cartan}). Cartan pairs thus let one read dynamical invariants
 of a groupoid, such as its cohomology (Section~\ref{sec:topological-groupoids}),
 off a C*-algebra and its diagonal. Section~\ref{sec:dynamical-length-cartan-pairs}
 compares, in this way, the cohomological lengths of the Weyl groupoid
 (Section~\ref{sec:cohomological-length-groupoids}) with the derivation and
 automorphism lengths of the algebra
-(Section~\ref{sec:derivation-automorphism-length}). The results on unitary normalisers,
+(Section~\ref{sec:derivation-automorphism-length}). The second part of this section treats the unitary normalisers of a maximal abelian subalgebra,
 metric normality, local closure and normaliser correction
-(Section~\ref{sec:cp-normaliser-correction}) are from a preprint of LogicArtificialis
-posted on Zenodo \cite{LupiniNormalizer2026}; the preprint has not been refereed, and
-its results are proved below by its arguments.
+(Section~\ref{sec:cp-normaliser-correction}).
 
 Groupoids, their unit space $G^{(0)}$, range and source maps $r$ and $s$, and the
 notions of étale, effective and topologically principal groupoids are as in
 Section~\ref{sec:topological-groupoids}. A \emph{bisection} of an étale groupoid
 is an open set on which $r$ and $s$ are injective. A groupoid is
-\emph{principal} if every isotropy group is trivial
-\cite[Definition~3.5]{Renault2008}.
+\emph{principal} if every isotropy group is trivial.
 
 \begin{definition}[Conditional expectation]\label{def:conditional-expectation}
 \uses{def:cstar-algebra}
+\source{\cite[p.~87]{FrankKirchberg1998}}
 A \emph{conditional expectation} of a C*-algebra $A$ onto a C*-subalgebra $B$ is
-a projection of norm one of $A$ onto $B$ \cite[p.~87]{FrankKirchberg1998}. It is
+a projection of norm one of $A$ onto $B$. It is
 \emph{faithful} if $E(a^*a)=0$ implies $a=0$.
 \end{definition}
 
 \begin{definition}[Twist]\label{def:twist}
 \uses{def:topological-groupoid, def:conditional-expectation}
+\source{\cite[Section~4]{Renault2008}; \cite[Proposition~4.3]{Renault2008}}
 Let $G$ be a locally compact Hausdorff étale groupoid. A \emph{twist} over $G$ is
 a central groupoid extension
 \[
@@ -49,85 +44,86 @@ sections are the functions $f\colon\Sigma\to\mathbb{C}$ with
 $f(z\sigma)=f(\sigma)z$ for $z\in\mathbb{T}$; twists over $G$ correspond to Fell
 line bundles over $G$. The compactly supported continuous sections form a
 $*$-algebra under convolution, whose completion for the reduced norm is the
-\emph{reduced C*-algebra} $C^*_{\mathrm{r}}(G;\Sigma)$ of the twist
-\cite[Section~4]{Renault2008}. For the trivial twist $\Sigma=\mathbb{T}\times G$
+\emph{reduced C*-algebra} $C^*_{\mathrm{r}}(G;\Sigma)$ of the twist. For the trivial twist $\Sigma=\mathbb{T}\times G$
 it is the reduced groupoid C*-algebra $C^*_{\mathrm{r}}(G)$. If $G$ is second
 countable, restriction of sections to the unit space extends to a faithful
 conditional expectation of $C^*_{\mathrm{r}}(G;\Sigma)$ onto $C_0(G^{(0)})$, which
-is the only one if $G$ is topologically principal
-\cite[Proposition~4.3]{Renault2008}.
+is the only one if $G$ is topologically principal.
 \end{definition}
 
 \begin{definition}[Normaliser]\label{def:normaliser}
 \uses{def:cstar-algebra}
+\source{\cite[Definition~4.5]{Renault2008}}
 Let $B$ be a C*-subalgebra of a C*-algebra $A$. Its \emph{normaliser} is
 \[
 N(B)=\{n\in A:nBn^*\subseteq B\ \text{and}\ n^*Bn\subseteq B\},
 \]
-and $B$ is \emph{regular} if $N(B)$ generates $A$ as a C*-algebra
-\cite[Definition~4.5]{Renault2008}.
+and $B$ is \emph{regular} if $N(B)$ generates $A$ as a C*-algebra.
 \end{definition}
 
 \begin{definition}[Cartan subalgebra]\label{def:cartan-subalgebra}
 \uses{def:normaliser, def:conditional-expectation}
+\source{\cite[Definition~5.1]{Renault2008}}
 An abelian C*-subalgebra $B$ of a C*-algebra $A$ is a \emph{Cartan subalgebra} if
 \begin{enumerate}
 \item $B$ contains an approximate unit of $A$;
 \item $B$ is maximal abelian;
 \item $B$ is regular;
 \item there is a faithful conditional expectation of $A$ onto $B$
-\end{enumerate}
-\cite[Definition~5.1]{Renault2008}. The pair $(A,B)$ is then a \emph{Cartan pair}.
+\end{enumerate}. The pair $(A,B)$ is then a \emph{Cartan pair}.
 When $A$ is unital, condition (1) says that $B$ contains the unit of $A$.
 \end{definition}
 
 \begin{definition}[Weyl groupoid and Weyl twist]\label{def:weyl-groupoid}
 \uses{def:cartan-subalgebra, def:twist}
+\source{\cite[Proposition~4.7]{Renault2008}; \cite[Definition~4.11]{Renault2008};
+  \cite[Section~4, Proposition~4.14 and the paragraph before it]{Renault2008}}
 Let $B$ be an abelian C*-subalgebra of a C*-algebra $A$ that contains an
 approximate unit of $A$, and write $B=C_0(X)$. For $n\in N(B)$ the open sets
 $\operatorname{dom}(n)=\{x\in X:n^*n(x)>0\}$ and
 $\operatorname{ran}(n)=\{x\in X:nn^*(x)>0\}$ carry a unique homeomorphism
 $\alpha_n\colon\operatorname{dom}(n)\to\operatorname{ran}(n)$ with
-$n^*bn(x)=b(\alpha_n(x))\,n^*n(x)$ for all $b\in B$ and $x\in\operatorname{dom}(n)$
-\cite[Proposition~4.7]{Renault2008}. These homeomorphisms form a pseudogroup on
+$n^*bn(x)=b(\alpha_n(x))\,n^*n(x)$ for all $b\in B$ and $x\in\operatorname{dom}(n)$. These homeomorphisms form a pseudogroup on
 $X$, the \emph{Weyl pseudogroup}, and the \emph{Weyl groupoid} $G(B)$ is its
-groupoid of germs \cite[Definition~4.11]{Renault2008}. The \emph{Weyl twist}
+groupoid of germs. The \emph{Weyl twist}
 $\Sigma(B)$ is the groupoid of classes $[x,n,y]$ of triples with $n\in N(B)$,
 $n^*n(y)>0$ and $x=\alpha_n(y)$, where $(x,n,y)\sim(x',n',y')$ if $y=y'$ and
 $nb=n'b'$ for some $b,b'\in B$ with $b(y),b'(y)>0$; if $B$ is maximal abelian,
-$\mathbb{T}\times X\to\Sigma(B)\to G(B)$ is an extension
-\cite[Section~4, Proposition~4.14 and the paragraph before it]{Renault2008}.
+$\mathbb{T}\times X\to\Sigma(B)\to G(B)$ is an extension.
 \end{definition}
 
-\begin{theorem}[Kumjian, Renault]\label{thm:renault-cartan}
+\begin{theorem}[Cartan subalgebras and twisted groupoids]\label{thm:renault-cartan}
 \uses{def:weyl-groupoid, prop:effective-topologically-principal, def:twist}
+\source{\cite[Theorem~5.2]{Renault2008}; \cite[Theorem~5.9]{Renault2008}}
 Let $\Sigma$ be a twist over a second countable, locally compact Hausdorff,
 topologically principal étale groupoid $G$. Then $C_0(G^{(0)})$ is a Cartan
-subalgebra of $C^*_{\mathrm{r}}(G;\Sigma)$ \cite[Theorem~5.2]{Renault2008}.
+subalgebra of $C^*_{\mathrm{r}}(G;\Sigma)$.
 Conversely, let $B$ be a Cartan subalgebra of a separable C*-algebra $A$. Then
 there are a twist $\Sigma$ over a second countable, locally compact Hausdorff,
 topologically principal étale groupoid $G$ and an isomorphism of
 $C^*_{\mathrm{r}}(G;\Sigma)$ onto $A$ carrying $C_0(G^{(0)})$ onto $B$; the twist
 is unique up to isomorphism, and it is isomorphic to the Weyl twist
-$\Sigma(B)\to G(B)$ \cite[Theorem~5.9]{Renault2008}. In particular the Weyl
+$\Sigma(B)\to G(B)$. In particular the Weyl
 groupoid of a Cartan pair is effective
 (Proposition~\ref{prop:effective-topologically-principal}).
 \end{theorem}
 
-\begin{proposition}[Kumjian, Renault]\label{prop:cstar-diagonal}
+\begin{proposition}[Unique extension property and principal groupoids]\label{prop:cstar-diagonal}
 \uses{thm:renault-cartan}
+\source{\cite[Section~1 and Proposition~5.11]{Renault2008}}
 A Cartan subalgebra $B$ of $A$ has the \emph{unique extension property} if every
 pure state of $B$ extends uniquely to a state of $A$; a Cartan subalgebra with
-this property is a \emph{C*-diagonal}, in the sense of Kumjian. A Cartan
+this property is a \emph{C*-diagonal}. A Cartan
 subalgebra has the unique extension property if and only if its Weyl groupoid
-is principal \cite[Section~1 and Proposition~5.11]{Renault2008}.
+is principal.
 \end{proposition}
 
 \begin{example}[Matrices]\label{ex:cartan-matrices}
 \uses{def:cartan-subalgebra, def:normaliser, def:conditional-expectation}
+\source{\cite[Section~2]{Renault2008}}
 The subalgebra $D_n$ of diagonal matrices in $M_n$ is the basic example of a
 maximal abelian subalgebra, and every maximal abelian subalgebra of $M_n$ is
-conjugate to it by a unitary \cite[Section~2]{Renault2008}. It is a Cartan
+conjugate to it by a unitary. It is a Cartan
 subalgebra: it contains the unit, the matrix units $e_{ij}$ normalise it and
 span $M_n$, and the map that replaces the off-diagonal entries of a matrix by
 zero is a faithful conditional expectation onto $D_n$.
@@ -135,8 +131,9 @@ zero is a faithful conditional expectation onto $D_n$.
 
 \begin{example}[Crossed products]\label{ex:cartan-crossed-products}
 \uses{thm:renault-cartan, prop:cstar-diagonal}
-Let a discrete group $\Gamma$ act on a commutative C*-algebra $B=C_0(X)$. By a
-theorem of Zeller-Meier, $B$ is maximal abelian in the reduced crossed product
+\source{\cite[Section~6.1]{Renault2008}}
+Let a discrete group $\Gamma$ act on a commutative C*-algebra $B=C_0(X)$. Then
+$B$ is maximal abelian in the reduced crossed product
 exactly when the action is \emph{topologically free}, that is, when for every
 $s\neq e$ the set of points of $X$ fixed by $s$ has empty interior; this amounts
 to the transformation groupoid $\Gamma\times X$ being topologically principal,
@@ -144,24 +141,22 @@ and the groupoid is principal exactly when the action is free. Two-sided
 Bernoulli shifts are topologically free actions that are not free, and give
 Cartan subalgebras without the unique extension property; and the C*-algebra of
 a minimal homeomorphism of the Cantor set may contain uncountably many Cartan
-subalgebras, all C*-diagonals, no two of them conjugate
-\cite[Section~6.1]{Renault2008}.
+subalgebras, all C*-diagonals, no two of them conjugate.
 \end{example}
 
 \begin{example}[AF algebras]\label{ex:cartan-af}
 \uses{thm:renault-cartan, def:af-algebra, def:twist}
-An AF algebra has privileged Cartan subalgebras, obtained by the diagonalisation
-method of Strătilă and Voiculescu; their twist is trivial and their Weyl
+\source{\cite[Section~6.2]{Renault2008}}
+An AF algebra has privileged Cartan subalgebras, obtained by diagonalising one after the other the terms
+of an increasing sequence of finite-dimensional subalgebras with dense union; their twist is trivial and their Weyl
 groupoids are the AF equivalence relations. They are conjugate under an
 automorphism of the ambient algebra, but an AF algebra may contain other Cartan
-subalgebras, some without the unique extension property
-\cite[Section~6.2]{Renault2008}.
+subalgebras, some without the unique extension property.
 \end{example}
 
 \subsection{Normalisers, metric normality and normaliser correction}\label{sec:cp-normaliser-correction}
 
-The results of this subsection, from a preprint of LogicArtificialis
-\cite{LupiniNormalizer2026}, measure how a maximal abelian subalgebra sits among the
+This subsection measures how a maximal abelian subalgebra sits among the
 symmetries of the ambient algebra. Its unitary normalisers fall into sheets at
 mutual distance $2$; the commutator with the subalgebra controls the distance to it
 (metric normality); and an automorphism preserving a Cartan subalgebra that is
@@ -171,6 +166,7 @@ of Section~\ref{sec:relative-lengths-cartan-pairs}.
 
 \begin{definition}[Relative symmetry groups]\label{def:cp-relative-groups}
 \uses{def:la-dynamical-length, def:normaliser, def:masa}
+\source{\cite[Section~3.1]{LupiniNormalizer2026}}
 Let $A$ be a unital C*-algebra and $B$ a unital C*-subalgebra of $A$. Write $U(A)$ for
 the unitary group of $A$, $\operatorname{Ad}(u)=u(\cdot)u^*$ for $u\in U(A)$, and give the
 automorphism group $\operatorname{Aut}(A)$ both the point-norm topology and the
@@ -201,7 +197,7 @@ $\operatorname{ad}(k)=[k,\cdot\,]$, put
 Write $\operatorname{Ph}^1\operatorname{Aut}(A)$ for the closure of $\operatorname{Inn}(A)$
 in $\operatorname{Aut}(A)$ for the uniform metric. When $B$ contains the centre $ZA$ of
 $A$, the \emph{Weyl group} of the inclusion is
-$\mathcal W(A|B)=U(A|B)/U(B)$ \cite[Section~3.1]{LupiniNormalizer2026}.
+$\mathcal W(A|B)=U(A|B)/U(B)$.
 \end{definition}
 
 Since $\operatorname{Inn}(A)$ is normal in $\operatorname{Aut}(A)$, the product
@@ -212,7 +208,7 @@ to limits of automorphisms together with their inverses; likewise $U(A|B)$ is cl
 in $U(A)$. The kernel of $\operatorname{Ad}\colon U(A|B)\to\operatorname{Aut}(A|B)$ is
 $U(ZA)$, and $\operatorname{Inn}(A|B)\cong U(A|B)/U(ZA)$ is a Polish subgroup of
 $\operatorname{Aut}(A|B)$ when $A$ is separable. A commutative C*-algebra has no
-nonzero bounded derivations \cite{SingerWermer1955,Thomas1988}, so for abelian $B$ one has
+nonzero bounded derivations, so for abelian $B$ one has
 $\operatorname{aut}(A|B)=\{\delta\in\operatorname{aut}(A):\delta|_B=0\}$.
 
 \subsubsection{Unitary normalisers of a maximal abelian subalgebra}\label{sec:cp-normaliser-sheets}
@@ -224,7 +220,8 @@ $d\in D$. As $D$
 is maximal abelian, the kernel of this action of $U(A|D)$ is $U(D)$.
 
 
-\begin{lemma}[{\cite[Lemma~3.1]{LupiniNormalizer2026}}]\label{lem:cp-normalizer-state}
+\begin{lemma}\label{lem:cp-normalizer-state}
+\origin{\cite[Lemma~3.1]{LupiniNormalizer2026}}
 Let $A$ be a separable unital C*-algebra, let $D\subseteq A$ be a unital C*-subalgebra, let $\chi $ be a character of $D$,
 and let $\omega $ be a state of $A$ extending $\chi $. Then 
 \begin{equation*}
@@ -241,8 +238,9 @@ If $\chi(d)=0$, Cauchy--Schwarz gives
 and similarly $\omega(ad)=0$. Apply this to $d-\chi(d)1$.
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~3.2]{LupiniNormalizer2026}}]\label{thm:cp-normalizer-gap}
+\begin{theorem}\label{thm:cp-normalizer-gap}
 \uses{def:masa, def:cp-relative-groups}
+\origin{\cite[Theorem~3.2]{LupiniNormalizer2026}}
 Let $A$ be a separable unital C*-algebra, let $D\subseteq A$ be a masa, and let $u\in U(A|D)\setminus U(D)$. There is a
 character $\chi $ of $D$ such that 
 \begin{equation}
@@ -274,7 +272,8 @@ Lemma~\ref{lem:cp-normalizer-state} gives
 D$, and all the stated consequences follow.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~3.3]{LupiniNormalizer2026}}]\label{lem:cp-normalizer-zero-two}
+\begin{lemma}\label{lem:cp-normalizer-zero-two}
+\origin{\cite[Lemma~3.3]{LupiniNormalizer2026}}
 If $X$ is compact Hausdorff and $\beta \in 
 \mathrm{Aut}(C(X))$, then $\Vert \beta -\mathrm{id}\Vert \in \{0,2\}$.
 \end{lemma}
@@ -287,13 +286,18 @@ with $\varphi \neq \mathrm{id}_{X}$, and choose $x_{0}$ with $y_{0}=\varphi
 (f)(y_{0})-f(y_{0})|=2 $.
 \end{proof}
 
-\begin{remark}[{\cite[Remark~3.4]{LupiniNormalizer2026}}]\label{rem:cp-zero-two-kadison-ringrose}
+\begin{remark}\label{rem:cp-zero-two-kadison-ringrose}
 \uses{lem:cp-normalizer-zero-two}
-The zero--two law is also a consequence of \cite[Theorem~7]{KadisonRingrose1967}.
+\origin{\cite[Remark~3.4]{LupiniNormalizer2026}}
+\source{\cite[Theorem~7]{KadisonRingrose1967}}
+The zero--two law is also a consequence of Theorem~\ref{thm:kadison-ringrose-log}: if
+$\Vert\beta-\mathrm{id}\Vert<2$, then $\beta$ is the exponential of a bounded derivation of $C(X)$, and
+such a derivation is zero.
 \end{remark}
 
-\begin{corollary}[{\cite[Corollary~3.5]{LupiniNormalizer2026}}]\label{cor:cp-normalizer-sheets}
+\begin{corollary}\label{cor:cp-normalizer-sheets}
 \uses{def:cp-relative-groups}
+\origin{\cite[Corollary~3.5]{LupiniNormalizer2026}}
 Let $A$ be a separable unital C*-algebra, and
 let $D\subseteq A$ be a masa. Equip $U(A)/U(D)$ with the quotient metric
 $\delta([u],[v])=\inf_{d\in U(D)}\Vert u-vd\Vert$, and write
@@ -354,28 +358,33 @@ its distance from $D$ is less than $1$, so Theorem~\ref{thm:cp-normalizer-gap}
 gives $u\in U(D)$.
 \end{proof}
 
-\begin{remark}[{\cite[Remark~3.6]{LupiniNormalizer2026}}]\label{rem:cp-normalizer-relations}
+\begin{remark}\label{rem:cp-normalizer-relations}
 \uses{thm:cp-normalizer-gap}
-The canonical partial homeomorphism
-attached to a normaliser has been considered by Kumjian and is recalled in 
-\cite[Proposition~4.7]{Renault2008}; Renault identifies the kernel
-of this action with $D$ when $D$ is a masa in \cite[Proposition~4.12]{Renault2008}. These results provide the qualitative background for
-the action used above and for part~\textup{(b)}, but they do not contain the
+\origin{\cite[Remark~3.6]{LupiniNormalizer2026}}
+\source{\cite[Proposition~4.7]{Renault2008}; \cite[Proposition~4.12]{Renault2008}}
+The homeomorphism $\varphi_u$ attached to a unitary normaliser $u$ is the partial homeomorphism
+$\alpha_u$ of Definition~\ref{def:weyl-groupoid}. That $\varphi_u$ is the identity only for $u\in D$, as
+$D$ is a masa, is the qualitative background for
+the action used above and for part~\textup{(b)}; it does not give the
 norm estimate \eqref{eq:cp-normalizer-gap} or the sharp separation constants in
 parts \textup{(a)} and~\textup{(c)}.
 \end{remark}
 
-\begin{remark}[{\cite[Remark~3.7]{LupiniNormalizer2026}}]\label{rem:cp-normaliser-von-neumann}
-There is also a von Neumann-algebraic antecedent to the above results. For a
-faithful normal conditional expectation $E\colon M\rightarrow N$,
-Argerami--Stojanoff identify the connected components of the normaliser of $E $ and prove that the associated Weyl quotient is discrete \cite[Proposition~2.6]{ArgeramiStojanoff1999}.
+\begin{remark}\label{rem:cp-normaliser-von-neumann}
+\origin{\cite[Remark~3.7]{LupiniNormalizer2026}}
+\source{\cite[Proposition~2.6]{ArgeramiStojanoff1999}}
+There is also a von Neumann-algebraic analogue of the above results. For a
+faithful normal conditional expectation $E\colon M\rightarrow N$ of von Neumann algebras, the connected components of the
+normaliser of $E$ in the unitary group of $M$ form a discrete group, the Weyl group of $E$.
 \end{remark}
 
-\begin{remark}[{\cite[Remark~3.8]{LupiniNormalizer2026}}]\label{rem:cp-normaliser-finite-factors}
+\begin{remark}\label{rem:cp-normaliser-finite-factors}
 \uses{thm:cp-normalizer-gap}
+\origin{\cite[Remark~3.8]{LupiniNormalizer2026}}
+\source{\cite{SinclairSmith2001,PopaSinclairSmith2004}}
 Theorem~\ref{thm:cp-normalizer-gap} can be compared with analogous results in
 the context of finite factors, in which case the operator norm is replaced
-with the $2$-norm \cite{SinclairSmith2001,PopaSinclairSmith2004}.
+with the $2$-norm.
 \end{remark}
 
 
@@ -385,18 +394,16 @@ For a unital inclusion $B\subseteq A$ of C*-algebras and $a\in A$, put
 $\mathcal D_B(a)=\overline{\operatorname{co}}\{vav^*:v\in U(B)\}$. When $B=A$ this is the
 Dixmier set of $a$, and $A$ has the Dixmier property if $\mathcal D_A(a)$ meets the
 centre for every $a$; Dixmier's approximation theorem gives it for von Neumann
-algebras \cite{Dixmier1949,HaagerupZsido1984,ArchboldRobertTikuisis2017}. For a
-unital abelian C*-subalgebra $B$, Archbold, Bunce and Gregson showed that every pure
+algebras. For a
+unital abelian C*-subalgebra $B$, every pure
 state of $B$ extends uniquely to a state of $A$ if and only if $\mathcal D_B(a)\cap B$
-is nonempty for every $a\in A$ \cite[Corollary~2.7]{ArchboldBunceGregson1982}; see
-also \cite[Theorem~3.7]{DonsigPitts2008}. These conditions force $B$ to be a masa: if
+is nonempty for every $a\in A$. These conditions force $B$ to be a masa: if
 $a\in B'\cap A$, then $\mathcal D_B(a)=\{a\}$, so $a\in B$. There is then a unique
-conditional expectation $E$ of $A$ onto $B$, and $\{E(a)\}=\mathcal D_B(a)\cap B$
-\cite[Theorem~3.7]{DonsigPitts2008}. Unique extension and unique expectation properties of
-general inclusions are studied in \cite{PittsZarikian2015}.
+conditional expectation $E$ of $A$ onto $B$, and $\{E(a)\}=\mathcal D_B(a)\cap B$ for every $a\in A$.
 
 
-\begin{definition}[{\cite[Definition~3.10]{LupiniNormalizer2026}}]\label{def:cp-uep}
+\begin{definition}\label{def:cp-uep}
+\origin{\cite[Definition~3.10]{LupiniNormalizer2026}}
 Let $A$ be a unital C*-algebra, and let $B\subseteq A$ be a
 unital abelian C*-subalgebra. Then $B$ has the \emph{unique extension property in $A$} if:
 
@@ -406,7 +413,8 @@ unital abelian C*-subalgebra. Then $B$ has the \emph{unique extension property i
 \end{enumerate}
 \end{definition}
 
-\begin{definition}[{\cite[Definition~4.1]{LupiniNormalizer2026}}]\label{def:cp-metric-normality}
+\begin{definition}\label{def:cp-metric-normality}
+\origin{\cite[Definition~4.1]{LupiniNormalizer2026}}
 Let $A$ be a unital C*-algebra, let $B\subseteq A$ be a masa, and let $C>0$. We say that $B$ satisfies \emph{metric normality with constant $C$} if\begin{equation}
 \mathrm{dist}(a,B)\;\leq \;C\;\sup_{u\in U(B)}\Vert ua-au\Vert \qquad (a\in
 A).  \label{eq:cp-finite-metric-normality}
@@ -414,8 +422,9 @@ A).  \label{eq:cp-finite-metric-normality}
 normality with constant $C$ for some $C>0$.
 \end{definition}
 
-\begin{proposition}[{\cite[Proposition~4.2]{LupiniNormalizer2026}}]\label{prop:cp-metric-normality-closed-range}
+\begin{proposition}\label{prop:cp-metric-normality-closed-range}
 \uses{def:cp-metric-normality}
+\origin{\cite[Proposition~4.2]{LupiniNormalizer2026}}
 Let $A$ be a unital C*-algebra
 and let $B\subseteq A$ be a masa. Then $\mathcal{B}^{1}(B,A)=\{\mathrm{ad}(a)|_{B}:a\in A\}$, and 
 \begin{equation*}
@@ -482,8 +491,9 @@ y\right\vert \}$ and, taking $u=\mathrm{diag}(1,-1)$, $n\left( a\right)
 =2\max \{\left\vert x\right\vert ,\left\vert y\right\vert \}$; hence $C=1/2$.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~4.3]{LupiniNormalizer2026}}]\label{cor:cp-metric-normality-skew}
+\begin{corollary}\label{cor:cp-metric-normality-skew}
 \uses{def:cp-metric-normality}
+\origin{\cite[Corollary~4.3]{LupiniNormalizer2026}}
 Let $A$ be a unital C*-algebra and let $B\subseteq A$ be a masa satisfying metric normality with constant $C$. Then
 the bounded real-linear map 
 \begin{equation*}
@@ -506,15 +516,16 @@ k\right) |_{B}=0$ if and only if $k\in B$, so that $\ker \left( S\right)
 \end{equation*}whence $\mathrm{dist}(k,iB_{\mathrm{sa}})=\mathrm{dist}(k,B)$. Now \eqref{eq:cp-finite-metric-normality} gives \eqref{eq:cp-metric-normality-skew-estimate}. The induced map on $iA_{\mathrm{sa}}/iB_{\mathrm{sa}}$ is therefore bounded below, and hence has closed range.
 \end{proof}
 
-\begin{remark}[{\cite[Remark~4.4]{LupiniNormalizer2026}}]\label{rem:cp-metric-normality-johnson}
+\begin{remark}\label{rem:cp-metric-normality-johnson}
 \uses{prop:cp-metric-normality-closed-range}
+\origin{\cite[Remark~4.4]{LupiniNormalizer2026}}
+\source{\cite[Section~8, p.~85]{Johnson1972}; see also \cite[Corollary~5]{HadwinShen2014}}
 The equivalence with (4) accounts in a uniform way for the sources of metric
-normality used below. As $B$ is abelian, it is amenable, so Johnson's
-theorem \cite[Section~8, p.~85]{Johnson1972} gives $H^{1}\left( B,X\right) =0$ for
+normality used below. As $B$ is abelian, it is amenable, so
+$H^{1}\left( B,X\right) =0$ for
 every \emph{dual} Banach $B$-bimodule $X$. When $A$ is a von Neumann algebra
-this applies to $X=A$ and yields $\mathcal{B}^{1}(B,A)=\mathcal{Z}^{1}(B,A)$, so that every masa in a von Neumann algebra satisfies metric normality;
-compare \cite[Corollary~5]{HadwinShen2014}. For a general
-C*-algebra $A$, one can instead apply Johnson's theorem to the canonical
+this applies to $X=A$ and yields $\mathcal{B}^{1}(B,A)=\mathcal{Z}^{1}(B,A)$, so that every masa in a von Neumann algebra satisfies metric normality. For a general
+C*-algebra $A$, one can instead take for $X$ the canonical
 dual $B$-bimodule $A^{\ast\ast}$. Thus every derivation $B\rightarrow A$ is
 of the form $\mathrm{ad}\left( x\right) |_{B}$ for some $x\in A^{\ast\ast}$,
 and 
@@ -526,8 +537,9 @@ normality is precisely the assertion that this seminorm is a norm,
 equivalently that the quotient is Hausdorff.
 \end{remark}
 
-\begin{lemma}[{\cite[Lemma~4.6]{LupiniNormalizer2026}}]\label{lem:cp-uep-estimate}
+\begin{lemma}\label{lem:cp-uep-estimate}
 \uses{def:cp-uep, def:cp-metric-normality}
+\origin{\cite[Lemma~4.6]{LupiniNormalizer2026}}
 Suppose that $A$ is a unital C*-algebra and $B\subseteq A$ is a masa with the unique extension property. Then:
 
 \begin{enumerate}
@@ -542,8 +554,8 @@ U(B)\}\qquad (a\in A),
 \end{lemma}
 
 \begin{proof}
-The averaging formula is \cite[Corollary~2.7]{ArchboldBunceGregson1982}; see
-also \cite[Theorem~3.7]{DonsigPitts2008}. Hence 
+\source{\cite[Corollary~2.7]{ArchboldBunceGregson1982}; \cite[Theorem~3.7]{DonsigPitts2008}}
+The averaging formula in (1) is recalled at the beginning of this subsection; it is given here without proof. Hence  
 \begin{equation*}
 \mathrm{dist}(a,B)\leq \Vert a-E(a)\Vert \leq \sup_{v\in U(B)}\Vert
 va-av\Vert
@@ -551,8 +563,9 @@ va-av\Vert
 combinations of $vav^{\ast }$.
 \end{proof}
 
-\begin{theorem}[Unitisations of dual C*-algebras {\cite[Theorem~4.7]{LupiniNormalizer2026}}]\label{thm:cp-compact-sum-uep}
+\begin{theorem}[Unitisations of dual C*-algebras]\label{thm:cp-compact-sum-uep}
 \uses{def:masa, def:cp-uep, def:cp-metric-normality}
+\origin{\cite[Theorem~4.7]{LupiniNormalizer2026}}
 Let $\Lambda$ be a nonempty set and, for every $\alpha\in\Lambda$, let $H_{\alpha}$ be a nonzero Hilbert space. Put 
 \begin{equation*}
 J=\bigoplus_{\alpha\in\Lambda}K(H_{\alpha}),\qquad A=\widetilde{J},
@@ -630,26 +643,26 @@ Since $e_{F}x\rightarrow x$ in norm, $\varphi$ annihilates $J$. Thus $\varphi $ 
 proves the unique extension property. The final assertion follows from Lemma~\ref{lem:cp-uep-estimate}(2).
 \end{proof}
 
-\begin{remark}[{\cite[Remark~4.5]{LupiniNormalizer2026}}]\label{rem:cp-metric-normality-sources}
+\begin{remark}\label{rem:cp-metric-normality-sources}
 \uses{lem:cp-uep-estimate, lem:cp-effective-distance-estimate, thm:cp-compact-sum-uep}
+\origin{\cite[Remark~4.5]{LupiniNormalizer2026}}
+\source{\cite[Corollary~5, p.~534]{HadwinShen2014}; \cite[Question~2, p.~551]{HadwinShen2014};
+  \cite[p.~530]{HadwinShen2014}; \cite[Theorem~4.4 and Corollary~4.6]{Somerset1993}}
 The unique extension property and the Cartan hypothesis both give metric
 normality with constant $1$, by Lemma~\ref{lem:cp-uep-estimate} and Lemma~\ref{lem:cp-effective-distance-estimate} respectively. The previous remark gives
 metric normality, with no control on the constant, whenever $A$ is a von
-Neumann algebra; in that case the constant may be taken to be at most $1$ 
-\cite[Corollary~5, p.~534]{HadwinShen2014}.
+Neumann algebra; in that case the constant may be taken to be at most $1$.
 
 A general structural characterisation of masas satisfying metric normality
-with \emph{some} finite constant appears to be open. In particular,
-Hadwin--Shen ask for which unital C*-algebras \emph{every} masa is metric
-normal \cite[Question~2, p.~551]{HadwinShen2014}. In the general
-form of their definition \cite[p.~530]{HadwinShen2014} the supremum
+with \emph{some} finite constant appears to be open. In particular, no description is known of the unital C*-algebras in which \emph{every} masa is metrically
+normal. In the general
+form of the definition the supremum
 in \eqref{eq:cp-finite-metric-normality} is taken over the unitaries of the
 relative commutant of $B$ in $A$, which is $B$ itself when $B$ is a masa.
 Taking instead $B=ZA $, so that the distance is measured to
 the centre and the supremum is taken over $U(A)$, one recovers the constant
-treated by Somerset, who showed that it is finite if and only if the
-primitive spectrum of $A$ has finite connecting order \cite[Theorem~4.4 and
-Corollary~4.6]{Somerset1993}. Theorem~\ref{thm:cp-compact-sum-uep}
+of Theorem~\ref{thm:somerset-orc}, which is finite if and only if the
+primitive spectrum of $A$ has finite connecting order. Theorem~\ref{thm:cp-compact-sum-uep}
 gives a further infinite-dimensional class in which every masa is metrically
 normal.
 \end{remark}
@@ -662,8 +675,9 @@ the ambient algebra is at most $\tfrac32$, through the following property of the
 inclusion.
 
 
-\begin{definition}[{\cite[Definition~3.9]{LupiniNormalizer2026}}]\label{def:cp-local-closure}
+\begin{definition}\label{def:cp-local-closure}
 \uses{def:la-dynamical-length}
+\origin{\cite[Definition~3.9]{LupiniNormalizer2026}}
 Let $A$ be a unital C*-algebra, and let $B\subseteq A$ be a unital C*-subalgebra. We say that $B$ satisfies the \emph{local closure property in $A$} if:
 
 \begin{enumerate}
@@ -675,7 +689,8 @@ to the uniform topology.
 \end{enumerate}
 \end{definition}
 
-\begin{lemma}[{\cite[Lemma~3.11]{LupiniNormalizer2026}}]\label{lem:cp-rectify}
+\begin{lemma}\label{lem:cp-rectify}
+\origin{\cite[Lemma~3.11]{LupiniNormalizer2026}}
 Let $D\subseteq A$ be a C*-subalgebra with $1\in D$, let 
 $c\in U(A)$ and let $0<t\leq 1/8$. If $\mathrm{dist}(c,D)<t$, then there is $d\in U(D)$ with $\Vert c-d\Vert \leq 4t$.
 \end{lemma}
@@ -694,8 +709,9 @@ $dd^{\ast }=x(x^{\ast }x)^{-1}x^{\ast }=1$, so $d\in U(D)$. Writing $x=d\,(x^{\a
 \end{equation*}using $1-\sqrt{1-s}\leq s$ and $\sqrt{1+s}-1\leq s/2$ for $s\in \lbrack 0,1]$. Therefore $\Vert c-d\Vert \leq t+s=(3+t)t\leq 4t$.
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~3.12]{LupiniNormalizer2026}}]\label{thm:cp-local-closure-characterization}
+\begin{theorem}\label{thm:cp-local-closure-characterization}
 \uses{def:cp-uep, def:cp-local-closure, def:la-dynamical-length}
+\origin{\cite[Theorem~3.12]{LupiniNormalizer2026}}
 Suppose that $A$ is a separable
 unital C*-algebra and that $D\subseteq A$ is a masa with the unique
 extension property in $A$. The following are equivalent:
@@ -720,10 +736,11 @@ Moreover, if $\varepsilon $ witnesses \textup{(LC)}, then one may take $\eta
 \end{theorem}
 
 \begin{proof}
-\uses{lem:cp-uep-estimate, lem:cp-rectify}
+\uses{lem:cp-uep-estimate, lem:cp-rectify, lem:dal-phantom-automorphism-1}
+\source{\cite[Corollary~2.7]{ArchboldBunceGregson1982}; \cite[Section~2.2]{Gao2009};
+  \cite[Lemma~7.2]{LupiniDerivationLength2026v3}}
 (1)$\Rightarrow $(2). This is the only implication that uses the inclusion. Its input from the
-unique extension property is the Archbold--Bunce--Gregson averaging theorem
-\cite[Corollary~2.7]{ArchboldBunceGregson1982}, through the estimate with constant
+unique extension property is the Archbold--Bunce--Gregson averaging theorem, through the estimate with constant
 one of Lemma~\ref{lem:cp-uep-estimate}.
 
 Let $\varepsilon $ witness \textup{(LC)}, put $\eta :=\varepsilon /3$, and
@@ -750,8 +767,7 @@ v_{j}^{\ast }v_{k}-d_{jk}\Vert \;\leq \;8s_{jk}\;\longrightarrow \;0.
 \end{equation*}
 
 The quotient metric on $U\left( A\right) /U\left( D\right) $ is complete,
-being the quotient of a complete bi-invariant metric by a closed subgroup 
-\cite[Section~2.2]{Gao2009}. Therefore $[v_{k}]\rightarrow
+being the quotient of a complete bi-invariant metric by a closed subgroup. Therefore $[v_{k}]\rightarrow
 \lbrack v]$ for some $v\in U(A)$; choosing near-optimal coset
 representatives we obtain $e_{k}\in U(D)$ with 
 \begin{equation*}
@@ -801,11 +817,12 @@ topology of $\mathrm{Inn}(A)$, so the criterion is exactly (2).
 \end{equation*}and\begin{equation*}
 \mathrm{Ph}^{1}\mathrm{Out}\left( A\right) =\frac{\mathrm{Ph}^{1}\mathrm{Aut}\left( A\right) }{\mathrm{Inn}\left( A\right) }\text{;}
 \end{equation*}
-see \cite[Lemma~7.2]{LupiniDerivationLength2026v3}.
+see Lemma~\ref{lem:dal-phantom-automorphism-1}.
 \end{proof}
 
-\begin{remark}[{\cite[Remark~3.13]{LupiniNormalizer2026}}]\label{rem:cp-local-closure-intrinsic}
+\begin{remark}\label{rem:cp-local-closure-intrinsic}
 \uses{thm:cp-local-closure-characterization}
+\origin{\cite[Remark~3.13]{LupiniNormalizer2026}}
 Conditions (2), (3), and (4) in Theorem \ref{thm:cp-local-closure-characterization} are intrinsic to $A$. Consequently,
 among masas with the unique extension property, the local closure property
 does not depend on the choice of the masa.
@@ -816,12 +833,12 @@ does not depend on the choice of the masa.
 
 A masa $B$ of a unital C*-algebra $A$ is regular in the sense of
 Definition~\ref{def:normaliser} exactly when $N(A|B)$ has dense linear span in $A$, since
-$N(A|B)$ is a $*$-semigroup containing $B$ \cite[Definition~4.5(ii)]{Renault2008},
-\cite[Definition~3.8 and Remark~3.9]{BrownFullerPittsReznikoff2024}.
+$N(A|B)$ is a $*$-semigroup that contains $B$.
 
 
-\begin{definition}[{\cite[Definition~4.10]{LupiniNormalizer2026}}]\label{def:cp-invariant-expectation}
+\begin{definition}\label{def:cp-invariant-expectation}
 \uses{def:normaliser, def:conditional-expectation}
+\origin{\cite[Definition~4.10]{LupiniNormalizer2026}}
 Let $A$ be a unital C*-algebra and let $B\subseteq A$ be a masa. A conditional expectation $E:A\rightarrow B$ is
 said to be \emph{invariant} if 
 \begin{equation}
@@ -830,20 +847,23 @@ E(xax^{\ast })=xE(a)x^{\ast }\qquad (a\in A,\ x\in N(A|B)).
 \end{equation}
 \end{definition}
 
-\begin{remark}[{\cite[Remark~4.11]{LupiniNormalizer2026}}]\label{rem:cp-invariant-expectation-literature}
-The terminology follows
-Brown--Fuller--Pitts--Reznikoff: if $\mathcal{S}\subseteq N(A|B)$ is a
+\begin{remark}\label{rem:cp-invariant-expectation-literature}
+\origin{\cite[Remark~4.11]{LupiniNormalizer2026}}
+\source{\cite[Definition~3.13]{BrownFullerPittsReznikoff2024};
+  \cite[Example~3.8 and the discussion following Notation~3.9]{BrownFullerPittsReznikoff2025};
+  \cite[Definition~2.5 and Theorem~2.7]{CrytserNagy2017};
+  \cite[Definition~2.1]{ArgeramiStojanoff1999}}
+If $\mathcal{S}\subseteq N(A|B)$ is a
 generating $\ast $-semigroup, a conditional expectation satisfying \eqref{eq:cp-invariant-expectation} for every $x\in \mathcal{S}$ is called an $\mathcal{S}$-invariant conditional expectation; when $\mathcal{S}=N(A|B)$,
-it is called simply an invariant conditional expectation \cite[Definition~3.13]{BrownFullerPittsReznikoff2024}. The same terminology is used in their
-sequel \cite[Example~3.8 and the discussion following Notation~3.9]{BrownFullerPittsReznikoff2025}. The covariance identity itself appeared earlier
-under the terminology that the expectation is \emph{normalised by a
-normaliser}, or by a family of normalisers \cite[Definition~2.5 and
-Theorem~2.7]{CrytserNagy2017}. For unitary normalisers, the same
-identity also defines the normaliser of a conditional expectation \cite[Definition~2.1]{ArgeramiStojanoff1999}.
+it is called simply an invariant conditional expectation. The covariance identity is also expressed
+by saying that the expectation is \emph{normalised by a
+normaliser}, or by a family of normalisers. For unitary normalisers, the same
+identity also defines the normaliser of a conditional expectation.
 \end{remark}
 
-\begin{lemma}[{\cite[Lemma~4.12]{LupiniNormalizer2026}}]\label{lem:cp-regular-expected-invariant}
+\begin{lemma}\label{lem:cp-regular-expected-invariant}
 \uses{def:cp-invariant-expectation, def:normaliser}
+\origin{\cite[Lemma~4.12]{LupiniNormalizer2026}}
 Let $A$ be a unital C*-algebra and
 let $B\subseteq A$ be a regular masa. If $B$ is the range of a conditional
 expectation $E:A\rightarrow B$, then $E$ is the unique conditional
@@ -851,31 +871,33 @@ expectation from $A$ onto $B$ and is invariant.
 \end{lemma}
 
 \begin{proof}
-The uniqueness of $E$ follows from \cite[Theorem~3.5 and Remark~3.8]{Pitts2017}. The normaliser-covariance identity \eqref{eq:cp-invariant-expectation} follows from \cite[Proposition~3.14 and the
-discussion preceding it]{Pitts2017}: the numbered proposition is
-stated for the pseudo-expectation, and the observation recorded just before
-it is that, when the pseudo-expectation is an honest conditional expectation
-onto $B$, the identity there becomes $E(v^{\ast }xv)=v^{\ast }E(x)v$. Both
-conclusions are also stated together in \cite[Examples~3.15(ii)(b)]{BrownFullerPittsReznikoff2024}.
+\source{\cite[Theorem~3.5 and Remark~3.8]{Pitts2017};
+  \cite[Proposition~3.14 and the discussion preceding it]{Pitts2017};
+  \cite[Examples~3.15(ii)(b)]{BrownFullerPittsReznikoff2024}}
+A pseudo-expectation is a unital completely positive map from $A$ to the injective envelope of $B$ that is the
+identity on $B$. As $B$ is a regular masa, there is exactly one pseudo-expectation; a conditional expectation
+onto $B$ is a pseudo-expectation, so $E$ is unique. The pseudo-expectation is covariant for the partial
+automorphisms given by the normalisers, and when the pseudo-expectation is an honest conditional expectation
+onto $B$, this covariance becomes $E(v^{\ast }xv)=v^{\ast }E(x)v$ for $v\in N(A|B)$, which is
+\eqref{eq:cp-invariant-expectation} for $v^{\ast}$. The uniqueness and the covariance of the
+pseudo-expectation are given here without proof.
 \end{proof}
 
 
-Regularity alone does not give a conditional expectation \cite[Example~1.2]{Pitts2017},
+Regularity alone does not give a conditional expectation,
 so it does not give an invariant one; but by
 Lemma~\ref{lem:cp-regular-expected-invariant} a conditional expectation onto a regular
 masa is unique and invariant. In particular the faithful conditional expectation onto
 a Cartan subalgebra (Definition~\ref{def:cartan-subalgebra}) is unique and invariant;
-in the Weyl groupoid model it is restriction to the unit space
-\cite[Proposition~4.7, Corollary~5.6(ii) and Theorem~5.9]{Renault2008}. Regular masas
-with a conditional expectation that is not faithful occur in
-\cite[Corollary~2.9, Theorem~3.1 and Remark~3.2]{ExelPittsZarikian2023} and
-\cite[Examples~3.15(ii)(c)]{BrownFullerPittsReznikoff2024}.
+in the Weyl groupoid model it is restriction to the unit space. There are also regular masas
+with a conditional expectation that is not faithful.
 
-Kumjian's definition of a C*-diagonal uses free normalisers.
+The next definition of a C*-diagonal uses free normalisers.
 
 
-\begin{definition}[{\cite[Definition~4.14]{LupiniNormalizer2026}}]\label{def:cp-kumjian-diagonal}
+\begin{definition}\label{def:cp-kumjian-diagonal}
 \uses{def:cp-relative-groups, def:conditional-expectation}
+\origin{\cite[Definition~4.14]{LupiniNormalizer2026}}
 Let $A$ be a unital C*-algebra and $D\subseteq A$ a
 unital abelian C*-subalgebra. The subalgebra $D$ is a \emph{C*-diagonal} in $A$ if:
 
@@ -888,21 +910,26 @@ unital abelian C*-subalgebra. The subalgebra $D$ is a \emph{C*-diagonal} in $A$ 
 \end{enumerate}
 \end{definition}
 
-\begin{remark}[{\cite[Remark~4.15]{LupiniNormalizer2026}}]\label{rem:cp-kumjian-terminology}
-The terminology \emph{C*-diagonal} and the original definition are due to
-Kumjian \cite[Definition~3$^{\circ}$]{Kumjian1986}.
+\begin{remark}\label{rem:cp-kumjian-terminology}
+\origin{\cite[Remark~4.15]{LupiniNormalizer2026}}
+\source{\cite[Definition~3$^{\circ}$]{Kumjian1986}}
+A normaliser $n\in N(A|D)$ is free exactly when $(n^{\ast}n)(nn^{\ast})=0$. This means that the
+domain and the range of the partial homeomorphism $\alpha_n$ of Definition~\ref{def:weyl-groupoid} are
+disjoint. Indeed, $n$ is the limit of $n(n^{\ast}n)^{1/k}$ and of $(nn^{\ast})^{1/k}n$ for
+$k\to\infty$.
 \end{remark}
 
 
 By Proposition~\ref{prop:cstar-diagonal}, a Cartan subalgebra of a separable unital
 C*-algebra satisfies Definition~\ref{def:cp-kumjian-diagonal} if and only if it has the
-unique extension property; see also \cite[Proposition~4.16]{LupiniNormalizer2026}.
+unique extension property.
 
 \subsubsection{Normaliser correction}\label{sec:cp-normaliser-correction-property}
 
 
-\begin{definition}[{\cite[Definition~4.17]{LupiniNormalizer2026}}]\label{def:cp-normalizer-correction}
+\begin{definition}\label{def:cp-normalizer-correction}
 \uses{def:cp-relative-groups}
+\origin{\cite[Definition~4.17]{LupiniNormalizer2026}}
 Let $A$ be a unital C*-algebra, and let $B\subseteq A$ be a unital C*-subalgebra. We say that $B$ has the \emph{normaliser-correction property in $A$} if:
 
 \begin{enumerate}
@@ -914,8 +941,9 @@ whenever $u\in U(A)$ and $\beta \in \mathrm{Aut}(A|B)$ satisfy
 \end{enumerate}
 \end{definition}
 
-\begin{theorem}[{\cite[Theorem~4.18]{LupiniNormalizer2026}}]\label{thm:cp-nc-characterization}
+\begin{theorem}\label{thm:cp-nc-characterization}
 \uses{def:cp-normalizer-correction, def:cp-relative-groups}
+\origin{\cite[Theorem~4.18]{LupiniNormalizer2026}}
 Let $A$ be a separable unital C*-algebra and
 let $B\subseteq A$ be a unital C*-subalgebra. Then the following are
 equivalent:
@@ -928,6 +956,7 @@ equivalent:
 \end{theorem}
 
 \begin{proof}
+\source{\cite[Theorem~2.1, the implication from (2) to (1)]{Effros1965}}
 (1)$\Rightarrow $(2). We first record the local factorisation furnished by 
 \textup{(NC)}. Given $\varepsilon >0$, choose a corresponding $\delta >0$.
 If $\gamma \in \mathrm{Aut}(A\Vert B)$ and $\Vert \gamma -\mathrm{id}_{A}\Vert <\delta $, write $\gamma =\mathrm{Ad}(u)\circ \beta $ with $u\in
@@ -1011,7 +1040,7 @@ Thus $X$ is Polish.
 The Polish group $U(A)$ acts continuously and transitively on $X$ by 
 \begin{equation*}
 v\cdot (\alpha \mathrm{Aut}(A|B)):=(\mathrm{Ad}(v)\circ \alpha )\mathrm{Aut}(A|B).
-\end{equation*}The Effros Open Mapping Theorem \cite[Theorem~2.1, the implication from (2) to (1)]{Effros1965} therefore shows that the orbit
+\end{equation*}The Effros Open Mapping Theorem therefore shows that the orbit
 map $p$ is open, its hypothesis being automatic here since the single orbit $X$ is Polish. Given $\varepsilon >0$, the set 
 \begin{equation*}
 p(\{v\in U(A):\Vert v-1\Vert <\varepsilon \})
@@ -1029,8 +1058,9 @@ preceding factorisation to $\gamma =\mathrm{Ad}(u)\circ \beta $. Then
 1-v^{\ast }\Vert <\varepsilon $. This concludes the proof that (NC) holds.
 \end{proof}
 
-\begin{proposition}[Dimension-free finite-dimensional normaliser correction {\cite[Proposition~4.19]{LupiniNormalizer2026}}]\label{prop:cp-finite-dimensional-nc}
+\begin{proposition}[Dimension-free finite-dimensional normaliser correction]\label{prop:cp-finite-dimensional-nc}
 \uses{def:cp-normalizer-correction}
+\origin{\cite[Proposition~4.19]{LupiniNormalizer2026}}
 Let $A$ be a unital C*-algebra and let $B\subseteq A$ be a unital finite-dimensional abelian C*-subalgebra. Then $B$
 satisfies \textup{(NC)}. More precisely, if $0<\delta <1$, $u\in U(A)$ and $\beta \in\mathrm{Aut}(A|B)$ satisfy 
 \begin{equation*}
@@ -1058,8 +1088,9 @@ invertible, $x^{\ast }x\in B^{\prime }\cap A$, and the polar unitary $v:=x(x^{\a
 \end{equation*}Thus $vBv^{\ast }=\gamma (B)=uBu^{\ast }$, and $w:=v^{\ast }u$ belongs to $U(A|B)$ with $\Vert u-w\Vert =\Vert v-1\Vert <2\delta $.
 \end{proof}
 
-\begin{proposition}[{\cite[Proposition~4.20]{LupiniNormalizer2026}}]\label{prop:cp-split-homogeneous-nc}
+\begin{proposition}\label{prop:cp-split-homogeneous-nc}
 \uses{def:cp-normalizer-correction}
+\origin{\cite[Proposition~4.20]{LupiniNormalizer2026}}
 Let $A$ be a unital C*-algebra and let $B\subseteq A$ be a unital C*-subalgebra. Suppose that there are mutually
 orthogonal projections $p_{1},\ldots ,p_{m}\in B$ with sum $1$ such that 
 \begin{equation*}
@@ -1082,25 +1113,29 @@ m).
 is within $\varepsilon $ of $u$.
 \end{proof}
 
-\begin{remark}[{\cite[Remark~4.21]{LupiniNormalizer2026}}]\label{rem:cp-nc-elementary}
+\begin{remark}\label{rem:cp-nc-elementary}
 \uses{prop:cp-finite-dimensional-nc, prop:cp-split-homogeneous-nc}
+\origin{\cite[Remark~4.21]{LupiniNormalizer2026}}
 Propositions~\ref{prop:cp-finite-dimensional-nc} and \ref{prop:cp-split-homogeneous-nc} are elementary and do not require $B$ to be a
 masa or a Cartan subalgebra. For Cartan inclusions, the effective-groupoid
 theorem below gives a uniform result without a global labelling of the
 sheets, properness, or bounds on orbit size or isotropy.
 \end{remark}
 
-\begin{remark}[{\cite[Remark~4.8]{LupiniNormalizer2026}}]\label{rem:cp-nc-finite-factors}
+\begin{remark}\label{rem:cp-nc-finite-factors}
 \uses{def:cp-normalizer-correction}
-In the finite-factor perturbation literature the conclusion analogous to
+\origin{\cite[Remark~4.8]{LupiniNormalizer2026}}
+\source{\cite{SinclairSmith2001,PopaSinclairSmith2004}}
+For masas of finite factors, the conclusion analogous to
 that in Definition \ref{def:cp-normalizer-correction}, where the operator norm
 is replaced by the $2$-norm, is described by saying that a unitary which
 \textquotedblleft almost normalises\textquotedblright\ a masa is close to a
-normalising unitary \cite{SinclairSmith2001,PopaSinclairSmith2004}.
+normalising unitary.
 \end{remark}
 
-\begin{lemma}[{\cite[Lemma~4.22]{LupiniNormalizer2026}}]\label{lem:cp-effective-distance-estimate}
+\begin{lemma}\label{lem:cp-effective-distance-estimate}
 \uses{def:twist, def:cp-metric-normality}
+\origin{\cite[Lemma~4.22]{LupiniNormalizer2026}}
 Let $G$ be a second-countable
 locally compact Hausdorff effective \'{e}tale groupoid with compact unit
 space $X$, let $\Sigma $ be a twist over $G$, and put 
@@ -1120,11 +1155,12 @@ E(f)=f|_{X}\qquad \bigl(f\in C_{c}(G,L)\bigr).
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Lemma~3.1]{BrownClarkFarthingSims2014}}
 Let 
 \begin{equation*}
 X_0:=\{x\in X:G_x^x=\{x\}\}.
 \end{equation*}
-Effectiveness implies that $X_0$ is dense in $X$; this is also \cite[Lemma~3.1]{BrownClarkFarthingSims2014}. For completeness, choose a countable
+Effectiveness implies that $X_0$ is dense in $X$. To see this, choose a countable
 cover of $G\setminus X$ by open bisections $(U_j)_{j\geq 1}$. For each $j$,
 the set 
 \begin{equation*}
@@ -1179,8 +1215,9 @@ semicontinuity of the norm then gives
 Taking the supremum over $x\in X_0$ and using \eqref{eq:cp-free-regular-faithful} proves \eqref{eq:cp-effective-distance-estimate}.
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~4.23]{LupiniNormalizer2026}}]\label{thm:cp-effective-twist-nc}
+\begin{theorem}\label{thm:cp-effective-twist-nc}
 \uses{def:twist, def:cp-normalizer-correction, def:cp-relative-groups}
+\origin{\cite[Theorem~4.23]{LupiniNormalizer2026}}
 Let $G$ be a second-countable locally compact
 Hausdorff effective \'{e}tale groupoid with compact unit space $X$, let $\Sigma $ be a twist over $G$, and put 
 \begin{equation*}
@@ -1196,12 +1233,13 @@ A=C_{r}^{\ast }(G;\Sigma ),\qquad D=C(X).
 
 \begin{proof}
 \uses{lem:cp-effective-distance-estimate}
+\source{\cite{Kumjian1986,Renault2008}}
 Let $L\rightarrow G$ be the line bundle associated with $\Sigma $, and use
 the canonical contractive coefficient map 
 \begin{equation*}
 j:C_{r}^{\ast }(G;\Sigma )\longrightarrow C_{0}(G,L),\qquad a\longmapsto 
-\widehat{a};
-\end{equation*}see \cite{Kumjian1986,Renault2008}. Put 
+\widehat{a}.
+\end{equation*}Put  
 \begin{equation*}
 \rho :=\Vert \mathrm{Ad}(u)\circ \beta -\mathrm{id}_{A}\Vert <\delta .
 \end{equation*}Multiplication on the right by $u$ gives 
@@ -1320,8 +1358,9 @@ invertible. Its polar unitary $z:=d|d|^{-1}$ belongs to $U(D)$. If $\eta
 \end{equation*}
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~4.24]{LupiniNormalizer2026}}]\label{cor:cp-cartan-nc}
+\begin{corollary}\label{cor:cp-cartan-nc}
 \uses{def:cartan-subalgebra, def:cp-metric-normality, def:cp-normalizer-correction}
+\origin{\cite[Corollary~4.24]{LupiniNormalizer2026}}
 Suppose that $A$ is a separable unital C*-algebra and
 that $B\subseteq A$ is a Cartan subalgebra. Then:
 
@@ -1333,16 +1372,19 @@ that $B\subseteq A$ is a Cartan subalgebra. Then:
 \end{corollary}
 
 \begin{proof}
-\uses{lem:cp-effective-distance-estimate, thm:cp-effective-twist-nc}
-Renault's reconstruction theorem \cite[Theorem~5.9]{Renault2008}
-represents every separable unital Cartan pair as the pair associated with a
+\uses{lem:cp-effective-distance-estimate, thm:cp-effective-twist-nc, prop:effective-topologically-principal, thm:renault-cartan}
+\source{\cite[Theorem~5.9]{Renault2008}; \cite[Proposition~3.6(i)]{Renault2008}}
+By Theorem~\ref{thm:renault-cartan},
+every separable unital Cartan pair is the pair associated with a
 twist over a second-countable locally compact Hausdorff \emph{topologically
-principal} \'{e}tale groupoid $G$; such a groupoid is effective by \cite[Proposition~3.6(i)]{Renault2008}, and its unit space $G^{(0)}$ is
+principal} \'{e}tale groupoid $G$; such a groupoid is effective by Proposition~\ref{prop:effective-topologically-principal}, and its unit space $G^{(0)}$ is
 compact because $C_{0}(G^{(0)})\cong B$ is unital. Lemma~\ref{lem:cp-effective-distance-estimate} gives (1), and Theorem~\ref{thm:cp-effective-twist-nc} gives (2).
 \end{proof}
 
-\begin{example}[{\cite[Example~4.25]{LupiniNormalizer2026}}]\label{ex:cp-nc-without-uep}
+\begin{example}\label{ex:cp-nc-without-uep}
 \uses{thm:cp-effective-twist-nc, prop:cstar-diagonal}
+\origin{\cite[Example~4.25]{LupiniNormalizer2026}}
+\source{\cite[Proposition~5.11]{Renault2008}}
 Let an irrational rotation define a free action $\mathbb{Z}\curvearrowright 
 \mathbb{T}$, and let $\mathbb{Z}/2\mathbb{Z}\curvearrowright \mathbb{T}$ act
 by reflection $z\mapsto \overline{z}$. Form the product of the two
@@ -1358,80 +1400,87 @@ reflection-fixed circles and has order two on those circles. Thus
 maximal abelian subalgebra of $C_{r}^{\ast }(G)$ and has the
 normaliser-correction property by Theorem~\ref{thm:cp-effective-twist-nc}, but
 it does not satisfy \textup{(UEP)}, since its Weyl groupoid $G$ is not
-principal; see \cite[Proposition~5.11]{Renault2008} and Proposition \ref{prop:cstar-diagonal}.
+principal; see Proposition \ref{prop:cstar-diagonal}.
 \end{example}
 
-\begin{remark}[{\cite[Remark~4.26]{LupiniNormalizer2026}}]\label{rem:cp-kadison-kastler}
+\begin{remark}\label{rem:cp-kadison-kastler}
 \uses{thm:cp-effective-twist-nc}
+\origin{\cite[Remark~4.26]{LupiniNormalizer2026}}
+\source{\cite[Definition~A, p.~39]{KadisonKastler1972};
+  \cite{KadisonKastler1972,Christensen1977Perturbation};
+  \cite{Christensen1980,PhillipsRaeburn1981};
+  \cite{ChristensenSinclairSmithWhite2010,ChristensenSinclairSmithWhiteWinter2012};
+  \cite{CameronChristensenSinclairSmithWhiteWiggins2017}}
 For C*-subalgebras $C_{1},C_{2}$ of a fixed C*-algebra,
 their \emph{Kadison--Kastler distance }$d_{\mathrm{KK}}$ is the Hausdorff
-distance between their closed unit balls. This metric was introduced by
-Kadison--Kastler \cite[Definition~A, p.~39]{KadisonKastler1972}. In the context of
+distance between their closed unit balls. In the context of
 Theorem~\ref{thm:cp-effective-twist-nc}, put $\gamma =\mathrm{Ad}(u)\circ \beta 
 $ and $\rho =\Vert \gamma -\mathrm{id}_{A}\Vert $ as in the theorem. Since $\gamma (D)=uDu^{\ast }$ and $\Vert \gamma ^{-1}-\mathrm{id}_{A}\Vert =\rho $, the hypothesis implies the two-sided estimate 
 \begin{equation*}
 d_{\mathrm{KK}}(D,uDu^{\ast })\leq \rho .
 \end{equation*}Thus Theorem \ref{thm:cp-effective-twist-nc} lies naturally beside the uniform
-perturbation theory of operator algebras initiated in \cite{KadisonKastler1972,Christensen1977Perturbation}. For foundational
-near-inclusion and continuous-trace results, see \cite{Christensen1980,PhillipsRaeburn1981}; for the stability of
-C*-algebraic invariants and the spatial isomorphism theorem for close
-separable nuclear C*-algebras, see \cite{ChristensenSinclairSmithWhite2010,ChristensenSinclairSmithWhiteWinter2012}; and for
-perturbations of type~$\mathrm{II}_{1}$ factors and their Cartan masas, see 
-\cite{CameronChristensenSinclairSmithWhiteWiggins2017}. The conclusion here retains substantially
+perturbation theory of operator algebras, which asks when two C*-subalgebras at small distance
+$d_{\mathrm{KK}}$ are conjugate by a unitary close to $1$. The conclusion here retains substantially
 more of the Cartan structure.
 \end{remark}
 
-\begin{remark}[{\cite[Remark~4.27]{LupiniNormalizer2026}}]\label{rem:cp-normaliser-supports}
-For exact normalisers of a Cartan subalgebra, Renault's support theorem
-identifies the associated partial homeomorphisms with open bisections \cite[Propositions~4.8 and~4.13]{Renault2008}. The converse direction was
-established in \cite[Theorem~3.1]{ArmstrongBrownClarkCourtneyLinMcCormickRamagge2023}: for Hausdorff \'{e}tale groupoids, the property that normalisers in every reduced twisted
+\begin{remark}\label{rem:cp-normaliser-supports}
+\origin{\cite[Remark~4.27]{LupiniNormalizer2026}}
+\source{\cite[Propositions~4.8 and~4.13]{Renault2008};
+  \cite[Theorem~3.1]{ArmstrongBrownClarkCourtneyLinMcCormickRamagge2023}}
+For exact normalisers of a Cartan subalgebra, the supports in the Weyl groupoid
+identify the associated partial homeomorphisms with open bisections. There is a converse:
+for Hausdorff \'{e}tale groupoids, the property that normalisers in every reduced twisted
 groupoid C*-algebra have open-bisection support is equivalent to
 effectiveness.
 \end{remark}
 
-\begin{remark}[{\cite[Remark~4.28]{LupiniNormalizer2026}}]\label{rem:cp-nc-perturbative}
+\begin{remark}\label{rem:cp-nc-perturbative}
 \uses{thm:cp-effective-twist-nc}
+\origin{\cite[Remark~4.28]{LupiniNormalizer2026}}
+\source{\cite[Theorem~5.3, pp.~259--260]{Christensen1980};
+  \cite[Proposition~6.6, p.~264]{Christensen1980}; \cite{SinclairSmith2001,PopaSinclairSmith2004};
+  \cite[Theorem~4.22, p.~69]{PhillipsRaeburn1981}; \cite{ChristensenSinclairSmithWhiteWinter2012};
+  \cite[Theorem~4.3, p.~256]{Christensen1980};
+  \cite[Theorem~2.1]{CameronChristensenSinclairSmithWhiteWiggins2017}; \cite{WhiteWillett2020};
+  see also \cite{BaudierBragaFarahKhukhroVignatiWillett2022}}
 Theorem~\ref{thm:cp-effective-twist-nc} is perturbative: it extracts a full
 bisection and a unitary normaliser from a uniform approximate intertwining
-relation. The relevant finite-dimensional near-inclusion result is
-Christensen's partial-isometry theorem \cite[Theorem~5.3, pp.~259--260]{Christensen1980}; its AF finite-subspace extension is \cite[Proposition~6.6, p.~264]{Christensen1980}, whose implementer is a
-partial isometry. The closest quantitative predecessor for general masas
-located in the literature is the type~$\mathrm{II}_{1}$ work of
-Sinclair--Smith and Popa--Sinclair--Smith \cite{SinclairSmith2001,PopaSinclairSmith2004}, which controls $2$-norm
-distance to the normaliser from uniform closeness of masas in $2$-norm.
+relation. A finite-dimensional C*-algebra that is nearly included in another C*-algebra is carried into it by conjugation, and this extends to finite subspaces of AF algebras; in both cases the implementer is a
+partial isometry. For general masas of type~$\mathrm{II}_{1}$ factors, uniform closeness of masas in $2$-norm controls the $2$-norm
+distance to the normaliser.
 
-There are two closer operator-norm comparisons. First, the continuous-trace
-theorem of Phillips--Raeburn and the separable nuclear theorem of
-Christensen--Sinclair--Smith--White--Winter implement spatial conjugacy in
-the generated von Neumann algebra \cite[Theorem~4.22, p.~69]{PhillipsRaeburn1981} and \cite{ChristensenSinclairSmithWhiteWinter2012}.
-They do not place a uniformly small implementing unitary in the original
-C*-algebra. Second, Christensen's injective von Neumann near-inclusion
-theorem does give a small unitary in the generated von Neumann algebra \cite[Theorem~4.3, p.~256]{Christensen1980}, and it has been used to
-transport Cartan masas between close type~$\mathrm{II}_{1}$ factors \cite[Theorem~2.1]{CameronChristensenSinclairSmithWhiteWiggins2017}. Passing to a von Neumann envelope,
+There are two closer operator-norm comparisons. First, spatial conjugacy in the generated von Neumann algebra holds for any two close C*-algebras, provided that they
+have continuous trace or are separable nuclear C*-algebras.
+This does not place a uniformly small implementing unitary in the original
+C*-algebra. Second, for near inclusions of injective von Neumann algebras there
+is a small unitary in the generated von Neumann algebra, which can be used to
+transport Cartan masas between close type~$\mathrm{II}_{1}$ factors. Passing to a von Neumann envelope,
 however, loses the conclusion that the correction belongs to $C_{r}^{\ast
 }(G;\Sigma )$ and has full-bisection support. A third operator-norm
 comparison comes from uniform Roe algebras, which are the reduced
 C*-algebras of the principal, hence effective, coarse groupoids of
 bounded-geometry metric spaces. For an infinite such space $X$, the unit
 space is the compact space $\beta X$, but the groupoid is not second
-countable. White--Willett established uniqueness theorems for Roe Cartan
-subalgebras of uniform Roe algebras, up to an automorphism, and up to a
-unitary under stronger geometric hypotheses on the underlying space \cite{WhiteWillett2020}; see also the rigidity theorem of \cite{BaudierBragaFarahKhukhroVignatiWillett2022}. Those arguments pass through von Neumann techniques
+countable. Under geometric hypotheses on $X$, Roe Cartan
+subalgebras of uniform Roe algebras are unique up to an automorphism, and up to a
+unitary under stronger hypotheses. The proofs pass through von Neumann techniques
 and truncations of exact normalisers, and do not contain a uniform estimate
 turning an approximate relative intertwiner into an exact normaliser. Since
-second countability fails in this infinite coarse setting, Theorem~\ref{thm:cp-effective-twist-nc} does not apply to them; conversely, the geometric
-hypotheses of \cite{WhiteWillett2020} are not available for arbitrary
+second countability fails in this infinite coarse setting, Theorem~\ref{thm:cp-effective-twist-nc} does not apply to them; conversely, these geometric
+hypotheses are not available for arbitrary
 Cartan pairs.
 \end{remark}
 
-\begin{remark}[{\cite[Remark~4.29]{LupiniNormalizer2026}}]\label{rem:cp-nc-finite-index}
-Results of Ino--Watatani and Dickson give small unitary conjugacy inside a
-fixed ambient C*-algebra for close intermediate subalgebras of certain
-finite-index inclusions \cite{InoWatatani2014,Dickson2014}.
+\begin{remark}\label{rem:cp-nc-finite-index}
+\origin{\cite[Remark~4.29]{LupiniNormalizer2026}}
+\source{\cite{InoWatatani2014,Dickson2014}; \cite{EleftherakisLeveneTodorov2016}}
+Close intermediate subalgebras of certain finite-index inclusions are conjugate by a small unitary
+of the fixed ambient C*-algebra.
 Those finite-index hypotheses are not available for arbitrary Cartan pairs.
 There is also a linear-space analogue in the hyperreflexivity theory of
 ternary masa-bimodules: one controls distance to a weak-* closed bimodule in 
-$\mathcal{B}(H)$ \cite{EleftherakisLeveneTodorov2016}. Such a result neither
+$\mathcal{B}(H)$. Such a result neither
 produces a unitary nor keeps the correcting operator in the original reduced
 C*-algebra.
 \end{remark}
@@ -1440,12 +1489,12 @@ C*-algebra.
 \subsubsection{Derivations preserving a masa}\label{sec:cp-derivations}
 
 Metric normality makes the derivations preserving a masa, together with the inner
-derivations, a closed subspace; this is an elementary closed-range consequence of the
-notion of Hadwin and Shen \cite[p.~530]{HadwinShen2014}.
+derivations, a closed subspace; this is an elementary closed-range argument.
 
 
-\begin{theorem}[{\cite[Theorem~4.30]{LupiniNormalizer2026}}]\label{thm:cp-derivation-closed}
+\begin{theorem}\label{thm:cp-derivation-closed}
 \uses{def:cp-relative-groups, def:cp-metric-normality}
+\origin{\cite[Theorem~4.30]{LupiniNormalizer2026}}
 Suppose $A$ is a separable unital C*-algebra,
 and that $B$ is a masa in $A$ that satisfies metric normality. Then 
 \begin{equation*}
@@ -1483,8 +1532,9 @@ and belongs to $\mathrm{aut}(A|B)$. The displayed space is therefore the
 inverse image of a closed subspace under the continuous map $R$.
 \end{proof}
 
-\begin{corollary}[{\cite[Corollary~4.31]{LupiniNormalizer2026}}]\label{cor:cp-derivations-closed-cartan}
+\begin{corollary}\label{cor:cp-derivations-closed-cartan}
 \uses{def:cp-relative-groups, def:cp-uep}
+\origin{\cite[Corollary~4.31]{LupiniNormalizer2026}}
 Suppose that $A$ is a separable unital C*-algebra and that $B\subseteq A$ is
 either a Cartan subalgebra or a masa with the unique extension property.
 Then 
@@ -1500,3 +1550,79 @@ In either case $B$ satisfies metric normality with constant one, by
 Corollary~\ref{cor:cp-cartan-nc}(1) or Lemma~\ref{lem:cp-uep-estimate}(2). The
 conclusion thus follows from Theorem~\ref{thm:cp-derivation-closed}.
 \end{proof}
+
+\history
+
+Averages over the unitary group go back to Dixmier's approximation theorem of 1949 \cite{Dixmier1949}. The property
+named after Dixmier was studied for C*-algebras by Haagerup and Zsid\'o, who proved it for simple unital algebras with at
+most one tracial state \cite{HaagerupZsido1984}, and by Archbold, Robert and Tikuisis
+\cite{ArchboldRobertTikuisis2017}. Conditional expectations of operator algebras were studied by Umegaki in 1954
+\cite{Umegaki1954}, and projections of norm one by Tomiyama in 1957 \cite{Tomiyama1957}; the definition given here is that
+of Frank and Kirchberg \cite[p.~87]{FrankKirchberg1998}.
+
+Vershik introduced Cartan subalgebras of von Neumann algebras in 1971 \cite{Vershik1971}, and Feldman and Moore showed in
+1977 that they correspond to twisted measured equivalence relations \cite{FeldmanMoore1977II}; see
+\cite[p.~29 and Definition~2.1]{Renault2008}. For C*-algebras, Zeller-Meier had found in 1968 when a commutative algebra
+is maximal abelian in its reduced crossed product by a discrete group \cite[Proposition~4.14]{ZellerMeier1968}, and
+the diagonalisation of AF algebras is a method of Str\u{a}til\u{a} and Voiculescu
+\cite{StratilaVoiculescu1975}. Kumjian introduced the normaliser, regular subalgebras and C*-diagonals in 1986 and showed
+that the diagonals of separable C*-algebras correspond to the twists over principal groupoids \cite{Kumjian1986}. The
+original definition \cite[Definition~3$^{\circ}$]{Kumjian1986} uses free normalisers, as
+Definition~\ref{def:cp-kumjian-diagonal} does, and is equivalent to the later ones \cite[p.~359]{Pitts2017}. Renault
+extended the theory in 2008 to topologically principal groupoids, with the definition of Cartan subalgebra that is used here,
+and proved Theorem~\ref{thm:renault-cartan} \cite[Theorems~5.2 and~5.9]{Renault2008}. Principal groupoids are defined there in
+\cite[Definition~3.5]{Renault2008}, regular subalgebras in \cite[Definition~4.5(ii)]{Renault2008}, and the
+expectation onto a Cartan subalgebra is identified by means of
+\cite[Proposition~4.7, Corollary~5.6(ii) and Theorem~5.9]{Renault2008}. The remark that the algebra of a minimal
+homeomorphism of the Cantor set may have uncountably many Cartan subalgebras, no two of them conjugate, is credited to Putnam in
+\cite[Section~6.1]{Renault2008}. Regular subalgebras are defined by the dense span of their normalisers in
+\cite[Definition~3.8 and Remark~3.9]{BrownFullerPittsReznikoff2024}.
+
+The unique extension of pure states was introduced as a property of subalgebras by Anderson in 1979 \cite{Anderson1979}.
+Archbold, Bunce and Gregson characterised it in 1982 by averages over the unitary group
+\cite[Corollary~2.7]{ArchboldBunceGregson1982}; see also \cite[Theorem~3.7]{DonsigPitts2008}. Pitts and Zarikian
+studied unique extensions and unique expectations for general inclusions \cite{PittsZarikian2015}. Pseudo-expectations
+of regular inclusions were studied by Pitts, who proved that a regular maximal abelian subalgebra has only one
+\cite[Theorem~3.5 and Remark~3.8]{Pitts2017}, that it is covariant
+\cite[Proposition~3.14 and the discussion preceding it]{Pitts2017}, and that regularity alone gives no conditional
+expectation \cite[Example~1.2]{Pitts2017}. Examples of expectations that are not faithful are in
+\cite[Corollary~2.9, Theorem~3.1 and Remark~3.2]{ExelPittsZarikian2023} and in
+\cite[Examples~3.15(ii)(c)]{BrownFullerPittsReznikoff2024}. The name invariant conditional expectation is that
+of Brown, Fuller, Pitts and Reznikoff \cite[Definition~3.13]{BrownFullerPittsReznikoff2024},
+\cite[Example~3.8 and the discussion following Notation~3.9]{BrownFullerPittsReznikoff2025}; Crytser and Nagy say that
+the expectation is normalised \cite[Definition~2.5 and Theorem~2.7]{CrytserNagy2017}. The Weyl group of an expectation of von
+Neumann algebras is due to Argerami and Stojanoff \cite[Definition~2.1 and Proposition~2.6]{ArgeramiStojanoff1999}.
+
+The unitary normalisers, local closure, normaliser correction and the results on them are due to
+LogicArtificialis. They come from a preprint of 2026, posted on Zenodo, which has not been refereed
+\cite{LupiniNormalizer2026}; the comparison of the two definitions of a C*-diagonal is also in
+\cite[Proposition~4.16]{LupiniNormalizer2026}. The proofs use \cite[Theorem~2.1]{Effros1965}, \cite[Section~2.2]{Gao2009} and
+\cite[Lemma~7.2]{LupiniDerivationLength2026v3}. That the units with trivial isotropy are dense in an effective groupoid is also
+\cite[Lemma~3.1]{BrownClarkFarthingSims2014}. Metric normality was defined by Hadwin and Shen in 2014
+\cite[p.~530]{HadwinShen2014}. They proved it for the maximal abelian subalgebras of a von Neumann algebra, with constant at most
+$1$ \cite[Corollary~5]{HadwinShen2014}, and asked in which unital C*-algebras every maximal abelian subalgebra has it
+\cite[Question~2, p.~551]{HadwinShen2014}. The corresponding constant for the centre is that of Somerset
+\cite[Theorem~4.4 and Corollary~4.6]{Somerset1993}. The argument by amenability in
+Remark~\ref{rem:cp-metric-normality-johnson} rests on a theorem of Johnson of 1972
+\cite[Section~8, p.~85]{Johnson1972}. That a commutative C*-algebra has no nonzero bounded derivation follows from the theorem
+of Singer and Wermer of 1955 \cite{SingerWermer1955}, in which Thomas removed the assumption of boundedness in
+1988 \cite{Thomas1988}. For the zero--two law see also \cite[Theorem~7]{KadisonRingrose1967}.
+
+Kadison and Kastler defined the distance between operator algebras in 1972
+\cite[Definition~A, p.~39]{KadisonKastler1972} and conjectured that close algebras are unitarily conjugate. This question
+was taken up by Christensen \cite{Christensen1977Perturbation}, whose paper of 1980 treats near inclusions of injective von
+Neumann algebras \cite[Theorem~4.3, p.~256]{Christensen1980}, of finite-dimensional C*-algebras
+\cite[Theorem~5.3, pp.~259--260]{Christensen1980} and of finite subspaces of AF algebras
+\cite[Proposition~6.6, p.~264]{Christensen1980}. Phillips and Raeburn answered it for continuous trace in 1981
+\cite[Theorem~4.22, p.~69]{PhillipsRaeburn1981}, and Christensen, Sinclair, Smith, White and Winter for separable nuclear
+C*-algebras in 2012 \cite{ChristensenSinclairSmithWhiteWinter2012}; for the stability of invariants see
+\cite{ChristensenSinclairSmithWhite2010}, and for Cartan subalgebras of factors of type~$\mathrm{II}_1$ see
+\cite[Theorem~2.1]{CameronChristensenSinclairSmithWhiteWiggins2017}. The estimates in the $2$-norm are due to Sinclair and
+Smith \cite{SinclairSmith2001} and to Popa, Sinclair and Smith \cite{PopaSinclairSmith2004}. White and Willett proved the
+uniqueness of Roe Cartan subalgebras in 2020 \cite{WhiteWillett2020}; for the rigidity of uniform Roe algebras see
+\cite{BaudierBragaFarahKhukhroVignatiWillett2022}. Intermediate subalgebras of finite index were compared by Ino and
+Watatani \cite{InoWatatani2014} and by Dickson \cite{Dickson2014}, and the hyperreflexivity of masa-bimodules is in
+\cite{EleftherakisLeveneTodorov2016}. The supports of normalisers were described by Renault
+\cite[Propositions~4.8 and~4.13]{Renault2008}; that this characterises effective groupoids was proved in 2023 by Armstrong,
+Brown, Clark, Courtney, Lin, McCormick and Ramagge
+\cite[Theorem~3.1]{ArmstrongBrownClarkCourtneyLinMcCormickRamagge2023}.

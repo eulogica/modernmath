@@ -7,7 +7,7 @@ of these two dimensions. Fredholm operators are the operators that are invertibl
 finite-dimensional obstructions, and the index is stable under small and under compact
 perturbations. The unilateral shift $S$ on $\ell^p$, $1\leq p<\infty$, is injective with
 a range of codimension one, so it is Fredholm of index $-1$, and the backward shift is
-Fredholm of index $1$ (Example 5.3.3(2) of {cite}`Davidson2025`).
+Fredholm of index $1$.
 
 This entry contains the definition of Fredholm operators and of the index
 ({prf:ref}`def-fredholm-operator`); the closedness and complementation of their
@@ -32,19 +32,13 @@ finite-dimensional.
 Let $X$ and $Y$ be Banach spaces. An operator $T\in B(X,Y)$ is a *Fredholm
 operator* if $\ker T$ is finite-dimensional and the range $TX$ has finite codimension in
 $Y$. The *index* of a Fredholm operator $T$ is the integer
+
 $$
-\operatorname{ind}T=\dim\ker T-\dim(Y/TX)
+\operatorname{ind}T=\dim\ker T-\dim(Y/TX).
 $$
-(Definition 5.3.1 of {cite}`Davidson2025`; Comments on Chapter 6, item 1 of {cite}`Brezis2011`).
-For $X=Y$ a complex Banach space, Atkinson studies these operators, with this index, under
-the name “generalised Fredholm operators” (Section 3 of {cite}`Atkinson1951`). According to
-Bourbaki, the notion took shape around 1950 in works of Atkinson, Gohberg, Mikhlin and Yood
-(Historical note, p. V.525 of {cite}`Bourbaki2023Spectral`).
-Bourbaki defines a Fredholm operator between locally convex spaces as one that is
-invertible modulo operators of finite rank, which for Banach spaces is the same
-(Chapter III, Section 3, Definition 1 and Proposition 11 of {cite}`Bourbaki2023Spectral`), and
-gives the index the opposite sign
-(Chapter III, Section 3, no. 3, formula (1) of {cite}`Bourbaki2023Spectral`).
+
+Between locally convex spaces an operator is called a Fredholm operator if it is
+invertible modulo operators of finite rank, which for Banach spaces is the same. The index is sometimes defined with the opposite sign.
 :::
 
 :::{prf:proposition} Ranges and kernels of Fredholm operators
@@ -52,8 +46,7 @@ gives the index the opposite sign
 
 Let $X$ and $Y$ be Banach spaces and $T\in B(X,Y)$ a Fredholm operator. Then the range
 of $T$ is closed, and $\ker T$ and the range of $T$ are complemented subspaces of $X$
-and of $Y$ (Proposition 5.3.2 and Lemma 5.2.1 of {cite}`Davidson2025`;
-Chapter III, Section 3, Propositions 2 and 11 of {cite}`Bourbaki2023Spectral`).
+and of $Y$.
 :::
 
 :::{prf:proof}
@@ -63,7 +56,7 @@ $S(x+\ker T,a)=Tx+\sum_ia_iy_i$, is a bounded linear bijection from a Banach spa
 ({prf:ref}`prop-quotient-space` and {prf:ref}`prop-direct-sums-banach`, with
 {prf:ref}`thm-finite-dimensional-norms` for $\mathbb{F}^m$), hence an isomorphism by
 {prf:ref}`cor-inverse-mapping`(1). So $TX=S\big((X/\ker T)\oplus\{0\}\big)$ is
-closed (proof of Proposition 5.3.2 of {cite}`Davidson2025`). The kernel, which is
+closed. The kernel, which is
 finite-dimensional, and the range, which is closed and of finite codimension, are
 complemented by {prf:ref}`prop-finite-complemented`.
 :::
@@ -73,7 +66,7 @@ complemented by {prf:ref}`prop-finite-complemented`.
 
 Let $X$ and $Y$ be Banach spaces. Every invertible operator in $B(X,Y)$ is Fredholm of
 index $0$, and an operator in $B(X,Y)$ is invertible if and only if it is a Fredholm
-operator that is injective and surjective (Example 5.3.3(1) and Theorem 2.4.7 of {cite}`Davidson2025`).
+operator that is injective and surjective.
 :::
 
 :::{prf:proof}
@@ -82,7 +75,7 @@ $0$. A bijective operator is invertible by
 {prf:ref}`prop-invertibility-criteria`.
 :::
 
-:::{prf:theorem} Atkinson
+:::{prf:theorem} Atkinson's theorem
 :label: thm-fredholm-characterisations
 
 Let $X$ and $Y$ be Banach spaces and $T\in B(X,Y)$. The following are equivalent:
@@ -97,16 +90,10 @@ Let $X$ and $Y$ be Banach spaces and $T\in B(X,Y)$. The following are equivalent
 For $X=Y$, the equivalence of (1) and (4) says that $T$ is Fredholm if and only if its
 class in the quotient of $B(X)$ by the ideal of compact operators is invertible.
 Invertibility here is relative to the quotient identity $[I_X]$, also when the
-quotient is the zero algebra, as it is for finite-dimensional $X$
-(Theorem 5.3.8 and its proof of {cite}`Davidson2025`; Comments on Chapter 6, item 1(b) of {cite}`Brezis2011`; Theorem I of {cite}`Atkinson1951`;
-Chapter III, Section 3, Propositions 2 and 11, and Section 5, Corollary 1 of
-Theorem 3 and no. 4 of {cite}`Bourbaki2023Spectral`).
-Davidson states the case $X=Y$ in this form, and Brezis the implications from (1) to (2)
-and from (4) to (1). Atkinson proves the equivalence of (1) and (2) for $X=Y$ a complex
-Banach space, with (1) in the form: $\ker T$ and the annihilator of $TX$ in $X^*$ are
-finite-dimensional and $TX$ is closed. Bourbaki proves that the four conditions are
-equivalent for Hausdorff locally convex spaces, where (1) also asks that $TX$ be closed and
-that $T$ be open onto $TX$, and gives the form in the quotient algebra for Banach spaces.
+quotient is the zero algebra, as it is for finite-dimensional $X$.
+The four conditions are also
+equivalent for Hausdorff locally convex spaces, when (1) also asks that $TX$ be closed and
+that $T$ be open onto $TX$; this is not proved here.
 :::
 
 :::{prf:proof}
@@ -133,9 +120,6 @@ which is the range of $I_Y-L$ and has finite codimension, by
 (3) implies (1). Since $T$ is injective on $X_1$, the quotient map $X\to X/X_1$ is
 injective on $\ker T$, so $\dim\ker T\leq\dim X/X_1$. The range of $T$ contains
 $Y_1=T(X_1)$, so it has finite codimension.
-
-Davidson proves the case $X=Y$ by the arguments for (1) implies (2) and for (4) implies
-(1) (proof of Theorem 5.3.8 of {cite}`Davidson2025`).
 :::
 
 :::{prf:theorem} The Fredholm operators form an open set
@@ -143,11 +127,7 @@ Davidson proves the case $X=Y$ by the arguments for (1) implies (2) and for (4) 
 
 Let $X$ and $Y$ be Banach spaces. The set of Fredholm operators is open in $B(X,Y)$, and
 the index is locally constant on it: every Fredholm operator $T$ has a neighbourhood in
-$B(X,Y)$ consisting of Fredholm operators of index $\operatorname{ind}T$
-(Theorem 5.3.5 of {cite}`Davidson2025`; Comments on Chapter 6, item 1(a) of {cite}`Brezis2011`;
-Theorem IV of {cite}`Atkinson1951`;
-Chapter III, Section 4, Theorem 1 of {cite}`Bourbaki2023Spectral`). Atkinson states this for
-$X=Y$ a complex Banach space.
+$B(X,Y)$ consisting of Fredholm operators of index $\operatorname{ind}T$.
 :::
 
 :::{prf:proof}
@@ -173,7 +153,7 @@ $$
 \operatorname{ind}S=\dim\ker S-\dim W+\dim Z=\dim(X/V)-\dim W=\dim N-\dim(Y/TX)
 =\operatorname{ind}T,
 $$
-using $\dim(\ker S\oplus Z)=\dim X/V=\dim N$ (proof of Theorem 5.3.5 of {cite}`Davidson2025`).
+using $\dim(\ker S\oplus Z)=\dim X/V=\dim N$.
 :::
 
 :::{prf:corollary} Homotopy invariance of the index
@@ -182,9 +162,7 @@ using $\dim(\ker S\oplus Z)=\dim X/V=\dim N$ (proof of Theorem 5.3.5 of {cite}`D
 Let $X$ and $Y$ be Banach spaces. The index is constant on each connected component of
 the set of Fredholm operators in $B(X,Y)$. In particular, if $t\mapsto T_t$ is a
 norm-continuous map from $[0,1]$ to $B(X,Y)$ and every $T_t$ is Fredholm, then
-$\operatorname{ind}T_0=\operatorname{ind}T_1$ (Corollary 5.3.6 of {cite}`Davidson2025`;
-Section 4, after Theorem IV of {cite}`Atkinson1951`). Atkinson states the first assertion for
-$X=Y$ a complex Banach space.
+$\operatorname{ind}T_0=\operatorname{ind}T_1$.
 :::
 
 :::{prf:proof}
@@ -197,10 +175,8 @@ subsets; the image of $[0,1]$ under a continuous map is connected.
 :label: prop-identity-minus-compact-index
 
 Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$. Then $\lambda I-K$
-is a Fredholm operator of index $0$ (Proposition 5.3.4 of {cite}`Davidson2025`; Comments on Chapter 6, item 1 of {cite}`Brezis2011`;
-Chapter III, Section 5, Corollary 2 of Theorem 3 of {cite}`Bourbaki2023Spectral`). Bourbaki's
-statement is more general: an operator between Hausdorff locally convex spaces is Fredholm
-of index $0$ if and only if it differs from an isomorphism by a compact operator.
+is a Fredholm operator of index $0$. More generally, an operator between Hausdorff locally convex spaces is Fredholm
+of index $0$ if and only if it differs from an isomorphism by a compact operator; this is not proved here.
 :::
 
 :::{prf:proof}
@@ -208,10 +184,9 @@ For $t\in[0,1]$ the operator $tK$ is compact, so $\lambda I-tK$ is Fredholm by
 {prf:ref}`thm-riesz-compact`. The map $t\mapsto\lambda I-tK$ is norm-continuous, so
 by {prf:ref}`cor-index-homotopy` the index of $\lambda I-K$ equals that of the
 invertible operator $\lambda I$, which is $0$ by
-{prf:ref}`prop-invertible-fredholm`. Davidson deduces the statement instead from the
-equality $\dim\ker(\lambda I-K)=\dim X/(\lambda I-K)X$, which he obtains from a
-decomposition of $X$ into the kernel and the range of a power of $\lambda I-K$
-(Theorem 5.2.5 and proof of Proposition 5.3.4 of {cite}`Davidson2025`).
+{prf:ref}`prop-invertible-fredholm`. The statement also follows from the
+equality $\dim\ker(\lambda I-K)=\dim X/(\lambda I-K)X$, which can be obtained from a
+decomposition of $X$ into the kernel and the range of a power of $\lambda I-K$.
 :::
 
 :::{prf:theorem} Index of a product
@@ -219,11 +194,7 @@ decomposition of $X$ into the kernel and the range of a power of $\lambda I-K$
 
 Let $X$, $Y$ and $Z$ be Banach spaces, and let $T\in B(X,Y)$ and $S\in B(Y,Z)$ be
 Fredholm operators. Then $ST$ is a Fredholm operator and
-$\operatorname{ind}(ST)=\operatorname{ind}S+\operatorname{ind}T$
-(Theorem 5.3.11 of {cite}`Davidson2025`; Comments on Chapter 6, item 1(d) of {cite}`Brezis2011`;
-Theorem II of {cite}`Atkinson1951`;
-Chapter III, Section 3, no. 3, formula (2) of {cite}`Bourbaki2023Spectral`). Atkinson states
-this for $X=Y=Z$ a complex Banach space.
+$\operatorname{ind}(ST)=\operatorname{ind}S+\operatorname{ind}T$.
 :::
 
 :::{prf:proof}
@@ -238,6 +209,7 @@ from $Y/(R+N)$ onto $SY/STX$, so
 $\dim Z/STX=\dim Z/SY+\dim Y/(R+N)$. Moreover
 $\dim N=\dim(N\cap R)+\dim(R+N)/R$ and
 $\dim Y/R=\dim Y/(R+N)+\dim(R+N)/R$. Combining these identities,
+
 $$
 \begin{aligned}
 \operatorname{ind}(ST)&=\dim\ker T+\dim(N\cap R)-\dim Z/SY-\dim Y/(R+N)\\
@@ -245,19 +217,13 @@ $$
 =\operatorname{ind}T+\operatorname{ind}S.
 \end{aligned}
 $$
-Davidson computes the index with complements chosen in the spaces
-(proof of Theorem 5.3.11 of {cite}`Davidson2025`).
 :::
 
 :::{prf:corollary} Compact perturbations
 :label: cor-compact-perturbation
 
 Let $X$ and $Y$ be Banach spaces, $T\in B(X,Y)$ a Fredholm operator and $K\in B(X,Y)$
-compact. Then $T+K$ is a Fredholm operator and $\operatorname{ind}(T+K)=\operatorname{ind}T$
-(Corollary 5.3.9 of {cite}`Davidson2025`; Comments on Chapter 6, item 1(c) of {cite}`Brezis2011`;
-Theorem III of {cite}`Atkinson1951`;
-Chapter III, Section 5, Theorem 3 of {cite}`Bourbaki2023Spectral`). Davidson states this for
-$X=Y$, and Atkinson for $X=Y$ a complex Banach space.
+compact. Then $T+K$ is a Fredholm operator and $\operatorname{ind}(T+K)=\operatorname{ind}T$.
 :::
 
 :::{prf:proof}
@@ -267,9 +233,43 @@ $I_X-S(T+tK)=(I_X-ST)-tSK$ and $I_Y-(T+tK)S=(I_Y-TS)-tKS$ are compact by
 {prf:ref}`prop-compact-operator-ideal` and {prf:ref}`prop-compact-operators`, so
 $T+tK$ is Fredholm by {prf:ref}`thm-fredholm-characterisations`. The path
 $t\mapsto T+tK$ is norm-continuous, and {prf:ref}`cor-index-homotopy` gives
-$\operatorname{ind}(T+K)=\operatorname{ind}T$
-(proof of Corollary 5.3.9 of {cite}`Davidson2025`).
+$\operatorname{ind}(T+K)=\operatorname{ind}T$.
 :::
+
+% history
+
+The operators are named after Fredholm, who studied integral equations of the second kind in
+1903 {cite:p}`Fredholm1903`. F. Riesz treated such equations in 1916 through compact operators
+{cite:p}`Riesz1916`, and there the index is zero ([](#sec-compact-operator-theory)). A non-zero
+index appears in 1920 in a paper of Fritz Noether on singular integral equations. The
+homogeneous equation and its transpose can have different numbers of independent solutions
+there, and the difference is determined by a winding number {cite:p}`NoetherF1920`.
+
+Nikolskii characterised in 1943 the Fredholm operators of index zero ({cite}`Nikolskii1943`;
+Section 1 of {cite}`Atkinson1951`). In the same year Dieudonné proved that the index is constant
+under perturbations of small norm {cite:p}`Dieudonne1943`, and the quotient by the compact
+operators had been studied by Calkin in 1941 for Hilbert spaces {cite:p}`Calkin1941`. According
+to Bourbaki the general notion took shape around 1950 in works of Atkinson
+{cite:p}`Atkinson1951`, Gohberg {cite:p}`Gohberg1951`, Mikhlin {cite:p}`Mikhlin1947` and Yood
+{cite:p}`Yood1951` on compact perturbations (Historical note, pp. V.523–V.525 of
+{cite}`Bourbaki2023Spectral`).
+
+Atkinson's paper, submitted in 1948 and published in 1951, treats operators from a complex
+Banach space to itself, called generalised Fredholm operators, with the index of this entry. It
+proves the equivalence of (1) and (2) in {prf:ref}`thm-fredholm-characterisations`, where (1)
+asks that $TX$ be closed and that $\ker T$ and the annihilator of $TX$ in $X^*$ be
+finite-dimensional. For these operators it also proves {prf:ref}`thm-fredholm-open` and
+{prf:ref}`thm-index-product` and {prf:ref}`cor-index-homotopy` and
+{prf:ref}`cor-compact-perturbation`.
+
+The text follows Section 5.3 of the book of Davidson {cite:p}`Davidson2025`, where
+{prf:ref}`thm-fredholm-characterisations` and {prf:ref}`cor-compact-perturbation` are stated for
+$X=Y$, the index of a product is computed with chosen complements, and the shifts are an example
+(Example 5.3.3(2) of {cite}`Davidson2025`). Brezis lists the main properties without proof; of
+{prf:ref}`thm-fredholm-characterisations` the list has the implications from (1) to (2) and from
+(4) to (1) (Comments on Chapter 6 of {cite}`Brezis2011`). Bourbaki works with Hausdorff locally
+convex spaces, takes invertibility modulo operators of finite rank as the definition, and gives
+the index the opposite sign (Chapter III, Section 3 of {cite}`Bourbaki2023Spectral`).
 
 % formalisation-note
 
@@ -282,8 +282,7 @@ state a result, to the files `ClosedRange.lean`, `CompactPerturbation.lean`,
 the directory `TauCeti/Analysis/Fredholm` and `Index.lean` (by the Tau Ceti
 contributors) of the directory `TauCeti/Topology/Algebra/Module/ContinuousLinearMap`
 of Tau Ceti. The header of Mathlib's
-`Basic.lean` attributes its treatment to Bourbaki's *Théories spectrales*
-(Chapter III, Section 3, no. 2 of {cite}`Bourbaki2023Spectral`). Mathlib's definition
+`Basic.lean` attributes its treatment to Bourbaki's *Théories spectrales*. Mathlib's definition
 additionally requires closed range, complemented kernel and openness onto the range.
 For real or complex Banach spaces these
 follow from {prf:ref}`def-fredholm-operator`, {prf:ref}`prop-fredholm-closed-range`

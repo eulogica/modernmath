@@ -20,7 +20,7 @@ $\|y\|_q$, and every element of $(\ell^p)^*$ is of this form for a unique $y$;
 so $(\ell^p)^*\cong\ell^q$ isometrically. In the same way $(c_0)^*\cong\ell^1$
 isometrically, and $(c)^*\cong\ell^1\oplus\mathbb{F}$, where the pair $(u,\lambda)$
 corresponds to $x\mapsto\sum_ku_kx_k+\lambda\lim_kx_k$ and has norm
-$\|u\|_1+|\lambda|$ (Theorem 2.2.4 and Example 2.2.6 of {cite}`Davidson2025`; Propositions 11.18, 11.19 and 11.20 of {cite}`Brezis2011`).
+$\|u\|_1+|\lambda|$.
 :::
 
 :::{prf:proof}
@@ -29,9 +29,9 @@ on $x=\sum_{j\leq N}|y_j|^{q-2}\overline{y_j}e_j$ gives
 $\sum_{j\leq N}|y_j|^q\leq\|\varphi\|(\sum_{j\leq N}|y_j|^q)^{1/p}$, so
 $\|y\|_q\leq\|\varphi\|$. The reverse inequality is Hölder's inequality, and
 $\varphi$ agrees with the functional defined by $y$ on the dense subspace of
-finitely supported sequences (proof of Theorem 2.2.4 of {cite}`Davidson2025`; proof of Proposition 11.18 of {cite}`Brezis2011`). For $p=1$ and $c_0$ the same
+finitely supported sequences. For $p=1$ and $c_0$ the same
 argument works with $|y_j|\leq\|\varphi\|$, respectively with the test vectors
-$\sum_{j\leq n}(\overline{y_j}/|y_j|)e_j$ (Example 2.2.6 of {cite}`Davidson2025`).
+$\sum_{j\leq n}(\overline{y_j}/|y_j|)e_j$.
 :::
 
 :::{prf:theorem} Duals of $L^p$-spaces
@@ -40,11 +40,7 @@ $\sum_{j\leq n}(\overline{y_j}/|y_j|)e_j$ (Example 2.2.6 of {cite}`Davidson2025`
 Let $(\Omega,\mu)$ be a measure space, $1\leq p<\infty$ and $1/p+1/q=1$. If
 $p>1$, or if $p=1$ and $\mu$ is $\sigma$-finite, then every $\varphi\in(L^p)^*$
 is of the form $f\mapsto\int uf\,d\mu$ for a unique $u\in L^q$, and
-$\|u\|_q=\|\varphi\|$; so $(L^p)^*\cong L^q$
-(Theorems 4.11 and 4.14 of {cite}`Brezis2011`; Remarks 2.2.5 of {cite}`Davidson2025`).
-Brezis proves these statements for $\sigma$-finite measures
-(Chapter 4, introduction of {cite}`Brezis2011`); Davidson states the case $p>1$ for
-arbitrary measures (Remarks 2.2.5 of {cite}`Davidson2025`).
+$\|u\|_q=\|\varphi\|$; so $(L^p)^*\cong L^q$.
 :::
 
 :::{prf:remark}
@@ -53,10 +49,10 @@ arbitrary measures (Remarks 2.2.5 of {cite}`Davidson2025`).
 The dual of $L^\infty$ is in general larger than $L^1$. For Lebesgue measure on
 $\mathbb{R}^N$, a Hahn–Banach extension to $L^\infty$ of the evaluation
 functional $f\mapsto f(0)$ on $C_c(\mathbb{R}^N)$ is not given by any function in
-$L^1$ (Section 4.3, part C of {cite}`Brezis2011`). Brezis notes that, since
+$L^1$. Since
 $L^\infty(\Omega;\mathbb{C})$ is a commutative C\*-algebra, Gelfand's theorem
 identifies it with $C(K;\mathbb{C})$ for a compact space $K$, and hence its dual
-with a space of Radon measures on $K$ (Section 4.3, Remark 7 of {cite}`Brezis2011`);
+with a space of Radon measures on $K$;
 compare [](#sec-commutative).
 :::
 
@@ -67,20 +63,18 @@ Let $K$ be a compact Hausdorff space. Then $C(K)^*$ is isometrically isomorphic
 to the space $M(K)$ of regular Borel measures on $K$ (signed measures for real
 scalars, complex measures for complex scalars) with the total variation norm
 $\|\mu\|=|\mu|(K)$, the duality being $\langle f,\mu\rangle=\int_Kf\,d\mu$. If
-$K$ is metrizable, every finite Borel measure on $K$ is regular
-(Theorem 4.1.1 of {cite}`AlbiacKalton2006`; Remarks 2.2.5 of {cite}`Davidson2025`).
+$K$ is metrizable, every finite Borel measure on $K$ is regular.
 For a locally compact Hausdorff space $X$, $C_0(X)^*$ is the space of complex
-Radon measures on $X$ (Remarks 2.2.5 of {cite}`Davidson2025`).
+Radon measures on $X$.
 :::
 
 :::{prf:definition} Adjoint operator
 :label: def-adjoint
 
-The *adjoint* of $T\in B(X,Y)$ is $T^*\in B(Y^*,X^*)$, $T^*g=g\circ T$
-(Definition 4.1.1 and Example 2.6.21 of {cite}`Davidson2025`). For operators on a
+The *adjoint* of $T\in B(X,Y)$ is $T^*\in B(Y^*,X^*)$, $T^*g=g\circ T$. For operators on a
 Hilbert space this is the Banach space adjoint, which differs from the Hilbert
 space adjoint by conjugate-linear identifications (compare
-{prf:ref}`thm-riesz-frechet`) (Section 4.2 of {cite}`Davidson2025`).
+{prf:ref}`thm-riesz-frechet`).
 :::
 
 :::{prf:proposition}
@@ -90,9 +84,7 @@ Let $X$, $Y$ and $Z$ be Banach spaces, $T\in B(X,Y)$ and $S\in B(Y,Z)$. The map
 $T\mapsto T^*$ is linear, $I_X^*=I_{X^*}$, $(ST)^*=T^*S^*$, $T^{**}$ restricts
 to $T$ on $X\subseteq X^{**}$, and $\|T^*\|=\|T\|$. Moreover
 $\ker T^*=(\operatorname{ran}T)^\perp$ and
-$\ker T=(\operatorname{ran}T^*)_\perp$ (Theorem 4.1.2 and
-Lemma 4.1.7 of {cite}`Davidson2025`; Section 2.6, Remark 16, and
-Corollary 2.18 of {cite}`Brezis2011`).
+$\ker T=(\operatorname{ran}T^*)_\perp$.
 :::
 
 :::{prf:proof}
@@ -101,8 +93,7 @@ this to $T^*$ and using $T^{**}|_X=T$ and the isometry $X\subseteq X^{**}$ gives
 $\|T\|\leq\|T^{**}\|\leq\|T^*\|$. A functional $g$ annihilates
 $\operatorname{ran}T$ if and only if $T^*g=0$; and $x$ is annihilated by
 $\operatorname{ran}T^*$ if and only if $g(Tx)=0$ for all $g\in Y^*$, that is,
-$Tx=0$ by {prf:ref}`cor-norming-functionals` (proofs of
-Theorem 4.1.2 and Lemma 4.1.7 of {cite}`Davidson2025`).
+$Tx=0$ by {prf:ref}`cor-norming-functionals`.
 :::
 
 :::{prf:theorem} Closed range theorem
@@ -113,7 +104,41 @@ equivalent: $\operatorname{ran}T$ is closed; $\operatorname{ran}T^*$ is
 closed; $\operatorname{ran}T=(\ker T^*)_\perp$;
 $\operatorname{ran}T^*=(\ker T)^\perp$. Moreover $T$ is surjective if and only if
 there is $C$ with $\|g\|\leq C\|T^*g\|$ for all $g\in Y^*$, if and only if $T^*$
-is injective with closed range (Theorems 2.19 and 2.20 of {cite}`Brezis2011`).
-Brezis proves these statements for closed densely defined unbounded operators,
-of which bounded operators are a special case (Section 2.6 of {cite}`Brezis2011`).
+is injective with closed range.
 :::
+
+% history
+
+The first duals to be found were those of spaces of functions and sequences. Fréchet and Riesz
+described in 1907 the continuous linear functionals on $L^2$ ({cite}`Frechet1907`;
+{cite}`Riesz1907Geometry`). Landau proved in the same year that, for $p>1$, a series
+$\sum_ja_jx_j$ which converges for every $x$ in $\ell^p$ has coefficients in $\ell^q$
+{cite:p}`Landau1907`. Riesz determined the dual of $L^p$ for $p>1$ on an interval in 1910
+{cite:p}`Riesz1910`, and Steinhaus treated the case $p=1$ in 1919 {cite:p}`Steinhaus1919`.
+Banach collected these results in the book of 1932, with the duals of $c$ and $\ell^1$ (Chapter
+IV, § 4 of {cite}`Banach1932`). The functionals on the space of bounded measurable functions
+were described by Fichtenholz and Kantorovitch in 1934 with the help of integrals against
+finitely additive set functions {cite:p}`FichtenholzKantorovitch1934`.
+
+Riesz proved in 1909 that every continuous linear functional on $C[0,1]$ is a Stieltjes integral
+{cite:p}`Riesz1909Operations`. Radon extended this in 1913 to closed bounded sets in Euclidean
+spaces, where the Stieltjes integral becomes an integral against a countably additive set
+function {cite:p}`Radon1913`. Markoff studied positive functionals on normal spaces in 1938
+{cite:p}`Markoff1938`, and Kakutani gave the theorem for compact Hausdorff spaces in 1941
+{cite:p}`Kakutani1941M`. It is therefore also called the Riesz–Markov–Kakutani theorem.
+
+Banach introduced the adjoint of an operator between arbitrary Banach spaces in 1929
+{cite:p}`Banach1929II`. In the same paper are the theorems that relate the solvability of an
+equation $Tx=y$ to that of the adjoint equation. Riesz had proved some of them for $L^p$ in
+1910, and for $\ell^p$ in the book of 1913 ({cite}`Riesz1910`; {cite}`Riesz1913`). The closed
+range theorem is contained in the first section of Chapter X of Banach's book
+{cite:p}`Banach1932`. Hausdorff gave another account of the theory in 1932, in which an operator
+is called normally solvable when its range consists of the vectors annihilated by the kernel of
+the adjoint, and proved that this happens exactly when the range is closed
+{cite:p}`Hausdorff1932`.
+
+The text follows the books of Davidson {cite:p}`Davidson2025` and Brezis {cite:p}`Brezis2011`,
+and for the functionals on $C(K)$ also the book of Albiac and Kalton {cite:p}`AlbiacKalton2006`.
+Brezis proves the statements on the duals of $L^p$ for $\sigma$-finite measures, while Davidson
+states the case $p>1$ for arbitrary measures. The closed range theorem is proved by Brezis for
+closed densely defined operators, which need not be bounded.

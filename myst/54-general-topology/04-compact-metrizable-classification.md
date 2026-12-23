@@ -19,15 +19,14 @@ All spaces in this entry are nonempty. Every compact metrizable space is homeomo
 to a compact subset of the Hilbert cube $Q=[0,1]^{\mathbb{N}}$
 ({prf:ref}`thm-hilbert-cube`), and the space $K(Q)$ of nonempty compact subsets of
 $Q$, with the Vietoris topology ({prf:ref}`prop-homeomorphism-compact`), is compact
-metrizable (Section 1.1 of {cite}`Gao2009`); so homeomorphism of compact metrizable
+metrizable; so homeomorphism of compact metrizable
 spaces is an equivalence relation on $K(Q)$. For a countable relational language
 $L$, a *compact metrizable $L$-structure* is a compact metrizable space $M$
 with a closed relation $R^M\subseteq M^n$ for each $n$-ary symbol $R$ of $L$; it is a
 *compact metric structure* if a compatible metric is fixed. Two such
 structures are *homeomorphically isomorphic* if a homeomorphism carries the
 relations of one onto those of the other; for compact metric structures one also
-considers isometric and bi-Lipschitz isomorphism
-(Section 1 of {cite}`RosendalZielinski2018`).
+considers isometric and bi-Lipschitz isomorphism.
 :::
 
 :::{prf:example} Closed orientable surfaces
@@ -35,26 +34,17 @@ considers isometric and bi-Lipschitz isomorphism
 
 A closed orientable surface is classified up to homeomorphism by its genus, a
 natural number computed from a finite triangulation; so homeomorphism of closed
-orientable surfaces is Borel bireducible with $\mathrm{id}(\mathbb{N})$
-(Example 15.1.1 of {cite}`Gao2009`).
+orientable surfaces is Borel bireducible with $\mathrm{id}(\mathbb{N})$.
 :::
 
-:::{prf:theorem} Rosendal–Zielinski
+:::{prf:theorem} Homeomorphic isomorphism of compact metrizable structures
 :label: thm-zielinski
 
 For every countable relational language $L$, homeomorphic isomorphism of compact
 metrizable $L$-structures is Borel bireducible with the universal orbit equivalence
-relation $E_{\mathrm{orb}}$ ({prf:ref}`thm-universal-orbit-er`)
-(Proposition 2.1 of {cite}`RosendalZielinski2018`). The case of the empty language is
+relation $E_{\mathrm{orb}}$ ({prf:ref}`thm-universal-orbit-er`). The case of the empty language is
 homeomorphism of compact metrizable spaces
-({prf:ref}`thm-zielinski-compact-homeomorphism`). In that case the reduction to an
-orbit equivalence relation of a Polish group action is a theorem of Kechris and
-Solecki, reproved by Farah, Toms and Törnquist
-(Theorem 1.4 of {cite}`FarahTomsTornquist2014`); the reduction of $E_{\mathrm{orb}}$
-to homeomorphism is Zielinski's, building on Sabok's work on Choquet simplices
-(Theorem 1 and Section 1 of {cite}`Zielinski2016`; Section 1 and proof of Proposition 2.1 of {cite}`RosendalZielinski2018`). This
-settles an open problem, posed for instance by Gao and Kechris
-(Section 1 of {cite}`Zielinski2016`).
+({prf:ref}`thm-zielinski-compact-homeomorphism`).
 :::
 
 :::{prf:corollary}
@@ -63,12 +53,12 @@ settles an open problem, posed for instance by Gao and Kechris
 The map $K\mapsto C(K)$ is a Borel reduction of homeomorphism of compact metrizable
 spaces to isomorphism of separable unital commutative C*-algebras, and the map taking
 $K$ to its simplex of Borel probability measures is a Borel reduction of the same
-relation to affine homeomorphism of metrizable Choquet simplices (Section 1 of {cite}`RosendalZielinski2018`).
+relation to affine homeomorphism of metrizable Choquet simplices.
 Both relations are Borel reducible to orbit equivalence relations of Polish group
 actions ({prf:ref}`thm-separable-cstar-orbit` and {prf:ref}`thm-nuclear-turbulent`),
 so both are Borel bireducible with $E_{\mathrm{orb}}$
-({prf:ref}`thm-zielinski-compact-homeomorphism`). Compare Sabok's theorem for
-simple separable C*-algebras ({prf:ref}`thm-sabok`) and Gelfand duality
+({prf:ref}`thm-zielinski-compact-homeomorphism`). Compare{prf:ref}`thm-sabok` on
+simple separable C*-algebras, and Gelfand duality
 ({prf:ref}`thm-commutative-gelfand-naimark`).
 :::
 
@@ -77,24 +67,53 @@ simple separable C*-algebras ({prf:ref}`thm-sabok`) and Gelfand duality
 
 Let $L$ be a countable relational language.
 
-1. Isometric isomorphism of compact metric $L$-structures is smooth
-   (Theorem 1.3 of {cite}`RosendalZielinski2018`), by a modification of Gromov's proof
-   for compact metric spaces ({prf:ref}`thm-gromov-compact`).
+1. Isometric isomorphism of compact metric $L$-structures is smooth; the case of the empty
+   language is{prf:ref}`thm-gromov-compact`.
 1. Bi-Lipschitz isomorphism of compact metric $L$-structures is Borel
-   bireducible with the complete $K_\sigma$ equivalence relation
-   (Theorem 1.4 of {cite}`RosendalZielinski2018`) ({prf:ref}`thm-rosendal`); for
-   compact metric spaces, the case of the empty language, this is due to Rosendal
-   (Section 1 of {cite}`RosendalZielinski2018`).
+   bireducible with the complete $K_\sigma$ equivalence relation ({prf:ref}`thm-rosendal`); the case of the empty language is bi-Lipschitz homeomorphism of compact metric spaces.
 :::
 
 :::{prf:remark} Locally compact and Roelcke precompact groups
 :label: rem-compact-structures-groups
 
-Rosendal and Zielinski apply compact metrizable structures to Polish groups with
+Compact metrizable structures apply to Polish groups with
 canonical compactifications. Topological isomorphism of locally compact Polish
 groups, and of Roelcke precompact Polish groups, is Borel reducible to
-$E_{\mathrm{orb}}$ (Theorem 1.5 of {cite}`RosendalZielinski2018`); for the
+$E_{\mathrm{orb}}$; for the
 non-Archimedean groups in these classes it is classifiable by countable
-structures, as Kechris, Nies and Tent also proved
-(Proposition 1.6 of {cite}`RosendalZielinski2018`).
+structures.
 :::
+
+% history
+
+The classification of closed surfaces is older than the notion of a topological space. Brahana
+gave a complete combinatorial account of the reduction of a polygon with identified sides to a
+normal form in 1921 {cite:p}`Brahana1921`, and Radó proved in 1925 that every surface with a
+countable basis can be triangulated {cite:p}`Rado1925`. For compact metrizable spaces in
+general, and for metric spaces, the difficulty of the classification is measured by Borel
+reductions; the history of the metric side is in [](#sec-polish-metric-spaces).
+
+Kechris and Solecki showed that homeomorphism of compact metrizable spaces is reducible to an
+orbit equivalence relation of a Polish group action, by means of $Z$-sets in the Hilbert cube
+(Exercise 4.21 of {cite}`Hjorth2000`). Farah, Toms and Törnquist proved this again in their work
+on nuclear C*-algebras (Theorem 1.4 of {cite}`FarahTomsTornquist2014`). Whether every such
+relation is in turn reducible to homeomorphism of compact metrizable spaces was asked, among
+others, by Gao and Kechris (Problem 10.3 of {cite}`GaoKechris2003`). Sabok proved in 2016 that
+affine homeomorphism of metrizable Choquet simplices is of this maximal complexity
+{cite:p}`Sabok2016`, and in the same year Zielinski deduced the answer for compact spaces, by
+coding a closed relation on a compact space in the topology of another one
+{cite:p}`Zielinski2016`.
+
+The structures of {prf:ref}`def-compact-metrizable-structure` are from the paper of Rosendal and
+Zielinski of 2018, which began with a question of Caprace on the isomorphism of totally
+disconnected locally compact groups (Section 1 of {cite}`RosendalZielinski2018`). They proved
+{prf:ref}`thm-zielinski` for all languages, gave a direct proof of the reduction in the other
+direction that does not use Sabok's construction, and recovered Sabok's theorem from it. In
+{prf:ref}`thm-compact-metric-structures`, the first part is a modification of Gromov's proof for
+compact metric spaces {cite:p}`Gromov1999`; the second extends a theorem that Rosendal proved
+for compact metric spaces in 2005 {cite:p}`Rosendal2005`. The last statement of
+{prf:ref}`rem-compact-structures-groups` was proved independently, by other means, by Kechris,
+Nies and Tent, who also showed that the bound is attained {cite:p}`KechrisNiesTent2018`.
+
+The text follows the papers of Zielinski and of Rosendal and Zielinski, and Gao's book
+{cite:p}`Gao2009` for the coding of the spaces and the example of surfaces.

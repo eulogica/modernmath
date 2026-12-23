@@ -10,8 +10,7 @@ Most results are stated for pseudometrics, and those for metrics follow with the
 :::{prf:definition} Metrizable space, pseudometrizable space
 :label: def-metrizable-space
 
-Let $X$ be a topological space. A pseudometric or metric on $X$ is *compatible* with the topology of $X$ if its topology ({prf:ref}`def-metric-topology`) is the topology of $X$. The space $X$ is *pseudometrizable* if there is a compatible pseudometric on $X$
-(Chapter 4, p. 124 of {cite}`Kelley1975`), and *metrizable* if there is a compatible metric on $X$ (Section 4.1, p. 249 of {cite}`Engelking1989`).
+Let $X$ be a topological space. A pseudometric or metric on $X$ is *compatible* with the topology of $X$ if its topology ({prf:ref}`def-metric-topology`) is the topology of $X$. The space $X$ is *pseudometrizable* if there is a compatible pseudometric on $X$, and *metrizable* if there is a compatible metric on $X$.
 :::
 
 :::{prf:proposition} Properties of pseudometrizable spaces
@@ -19,10 +18,14 @@ Let $X$ be a topological space. A pseudometric or metric on $X$ is *compatible* 
 
 Let $X$ be a topological space.
 
-1. $X$ is metrizable if and only if it is a pseudometrizable $T_0$ space, and then every compatible pseudometric on $X$ is a metric (Chapter 4, p. 124 of {cite}`Kelley1975`). In particular metrizable spaces are Hausdorff spaces.
+1. $X$ is metrizable if and only if it is a pseudometrizable $T_0$ space, and then every
+   compatible pseudometric on $X$ is a metric. In particular metrizable spaces are Hausdorff
+   spaces.
 1. $X$ is pseudometrizable if and only if its separation quotient is metrizable.
 1. If $X$ is pseudometrizable, it is first countable, regular, perfectly normal and paracompact.
-1. If $X$ is pseudometrizable, a subset of $X$ is compact if and only if it is sequentially compact. In particular $X$ is a compact space if and only if every sequence in $X$ has a convergent subsequence.
+1. If $X$ is pseudometrizable, a subset of $X$ is compact if and only if it is sequentially
+   compact. In particular $X$ is a compact space if and only if every sequence in $X$ has a
+   convergent subsequence.
 
 :::
 
@@ -43,10 +46,14 @@ neighbourhoods ({prf:ref}`prop-metric-balls`(2) and (3)).
 
 Let $X$ be a topological space.
 
-1. If there is an inducing map from $X$ to a pseudometrizable space, then $X$ is pseudometrizable. If there is an embedding of $X$ into a metrizable space, then $X$ is metrizable. In particular subspaces of pseudometrizable spaces, or of metrizable spaces, are pseudometrizable, or
-   metrizable (Section 4.2, p. 258 of {cite}`Engelking1989`).
-1. The product of a countable family of pseudometrizable spaces is pseudometrizable (Chapter 4, Theorem 14 of {cite}`Kelley1975`), and the product of a countable family of metrizable spaces is metrizable (Theorem 4.2.2 of {cite}`Engelking1989`).
-1. The sum of a family of pseudometrizable spaces is pseudometrizable, and the sum of a family of metrizable spaces is metrizable (Theorem 4.2.1 of {cite}`Engelking1989`).
+1. If there is an inducing map from $X$ to a pseudometrizable space, then $X$ is
+   pseudometrizable. If there is an embedding of $X$ into a metrizable space, then $X$ is
+   metrizable. In particular subspaces of pseudometrizable spaces, or of metrizable spaces,
+   are pseudometrizable, or metrizable.
+1. The product of a countable family of pseudometrizable spaces is pseudometrizable, and the
+   product of a countable family of metrizable spaces is metrizable.
+1. The sum of a family of pseudometrizable spaces is pseudometrizable, and the sum of a family of
+   metrizable spaces is metrizable.
 
 :::
 
@@ -73,7 +80,6 @@ over all $n\ge1$ and all finite sequences $x_0,\dots,x_n$ in $X$ with $x_0=x$ an
 1. The map $d$ is a pseudometric on $X$, and $d(x,y)\le r(x,y)$ for all $x,y\in X$.
 1. Suppose that $r(w,z)\le2\max\bigl(r(w,x),r(x,y),r(y,z)\bigr)$ for all $w,x,y,z\in X$. Then $r(x,y)\le2d(x,y)$ for all $x,y\in X$.
 
-This is contained in the proof of Chapter 6, Lemma 12 of {cite}`Kelley1975`.
 :::
 
 :::{prf:proof}
@@ -90,9 +96,13 @@ $r(x_m,x_{m+1})=a_m\le S$. The assumption gives $r(x_0,x_n)\le2S$.
 
 Let $X$ be a set.
 
-1. A uniformity on $X$ is the uniformity of a pseudometric ({prf:ref}`prop-metric-balls`(5)) if and only if it has a countable fundamental system of entourages, that is, a sequence of entourages $V_1,V_2,\dots$ such that every entourage contains some $V_n$ (Chapter 6, Theorem 13 of {cite}`Kelley1975`). If moreover the
-   topology of the uniformity is $T_0$, every such pseudometric is a metric (Theorem 8.1.21 of {cite}`Engelking1989`).
-1. A topology on $X$ is pseudometrizable if and only if it is the topology of a uniformity on $X$ with a countable fundamental system of entourages. It is metrizable if and only if moreover it is a $T_0$ topology.
+1. A uniformity on $X$ is the uniformity of a pseudometric ({prf:ref}`prop-metric-balls`(5))
+   if and only if it has a countable fundamental system of entourages, that is, a sequence
+   of entourages $V_1,V_2,\dots$ such that every entourage contains some $V_n$. If moreover
+   the topology of the uniformity is $T_0$, every such pseudometric is a metric.
+1. A topology on $X$ is pseudometrizable if and only if it is the topology of a uniformity on $X$
+   with a countable fundamental system of entourages. It is metrizable if and only if moreover it
+   is a $T_0$ topology.
 
 :::
 
@@ -113,7 +123,7 @@ for all $n$, and the uniformity of $d$ is the given one. If the topology is $T_0
 (2) The topology of a pseudometric is the topology of its uniformity ({prf:ref}`prop-metric-balls`(5)). So the first claim follows from (1), and the second one from {prf:ref}`prop-metrizable-spaces`(1).
 :::
 
-According to Chapter 6, Note 14 of {cite}`Kelley1975`, part (2) goes back to Alexandroff and Urysohn, a uniform form of the result was first proved by Chittenden, whose proof was simplified by A. H. Frink and by Aronszajn, and part (1) appears in this form first in Weil's monograph on uniform spaces. The same construction gives left-invariant metrics on
+The same construction gives left-invariant metrics on
 topological groups ({prf:ref}`thm-birkhoff-kakutani`).
 
 :::{prf:proposition} Separable subsets of pseudometrizable spaces
@@ -121,11 +131,14 @@ topological groups ({prf:ref}`thm-birkhoff-kakutani`).
 
 Let $X$ be a pseudometrizable space and $A\subseteq X$.
 
-1. The following are equivalent: the set $A$ is separable; $A$ has a countable subset that is dense in $A$; the subspace $A$ is second countable; the subspace $A$ is a Lindelöf space. In particular $X$ is separable if and only if it is second countable, and if and only if it is a Lindelöf
-   space (Corollary 4.1.16 of {cite}`Engelking1989`).
+1. The following are equivalent: the set $A$ is separable; $A$ has a countable subset that
+   is dense in $A$; the subspace $A$ is second countable; the subspace $A$ is a Lindelöf
+   space. In particular $X$ is separable if and only if it is second countable, and if and
+   only if it is a Lindelöf space.
 1. If $A$ is compact, or $\sigma$-compact, then $A$ is separable.
 1. If $f\colon Y\to X$ is an inducing map and $A$ is separable, then $f^{-1}(A)$ is separable.
-1. If $A$ is separable and $f$ is a continuous map of the subspace $A$ to a topological space $Y$, then $f(A)$ is separable.
+1. If $A$ is separable and $f$ is a continuous map of the subspace $A$ to a topological space $Y$,
+   then $f(A)$ is separable.
 
 :::
 
@@ -146,10 +159,12 @@ The *Hilbert cube* is the product $[0,1]^{\mathbb{N}}$. Let $\ell^\infty$ be the
 
 Let $X$ be a second countable topological space.
 
-1. $X$ is pseudometrizable if and only if it is regular. In this case there are inducing maps $X\to[0,1]^{\mathbb{N}}$ and $X\to\ell^\infty$.
-1. $X$ is metrizable if and only if it is a $T_3$ space (Theorem 4.2.9 of {cite}`Engelking1989`; Theorem 1.1 of {cite}`Kechris1995`). In this case there are embeddings $X\to[0,1]^{\mathbb{N}}$ and $X\to\ell^\infty$.
+1. $X$ is pseudometrizable if and only if it is regular. In this case there are inducing maps
+   $X\to[0,1]^{\mathbb{N}}$ and $X\to\ell^\infty$.
+1. $X$ is metrizable if and only if it is a $T_3$ space. In this case there are embeddings
+   $X\to[0,1]^{\mathbb{N}}$ and $X\to\ell^\infty$.
 
-Urysohn proved that a second countable Hausdorff space is metrizable if and only if it is normal (p. 310 of {cite}`Urysohn1925a`). Tychonoff showed that every regular second countable Hausdorff space is normal, and so it is enough to assume regularity ({cite}`Tychonoff1926`).
+As every regular second countable Hausdorff space is normal, a second countable Hausdorff space is metrizable if and only if it is normal.
 :::
 
 :::{prf:proof}
@@ -172,8 +187,8 @@ The spaces $[0,1]^{\mathbb{N}}$ and $\ell^\infty$ are metrizable, so $X$ is pseu
    - (c) there is a countable set of continuous functions $X\to[0,1]$ such that for any two different points $x,y\in X$ one of them has different values at $x$ and $y$;
    - (d) $X$ is homeomorphic to a closed subspace of the Hilbert cube.
 
-   The equivalence of (a) and (b) is due to Urysohn (p. 275 of {cite}`Urysohn1924`); see Theorem 4.2.8 of {cite}`Engelking1989`.
-1. Let $f\colon X\to Y$ be a continuous surjective map of a compact metrizable space $X$ onto a Hausdorff space $Y$. Then $Y$ is compact and metrizable (Satz VI, p. 562 of {cite}`Alexandroff1927`).
+1. Let $f\colon X\to Y$ be a continuous surjective map of a compact metrizable space $X$ onto a
+   Hausdorff space $Y$. Then $Y$ is compact and metrizable.
 
 :::
 
@@ -191,14 +206,66 @@ The nonempty spaces in (2) are the continuous images of the Cantor space in Haus
 :::{prf:example}
 :label: ex-metrizable-spaces
 
-1. A discrete space is metrizable, with $d(x,y)=1$ for $x\ne y$. An indiscrete space is pseudometrizable, with $d=0$. It is metrizable only if it has at most one point.
-1. The spaces $[0,\infty]$ and $[-\infty,\infty]$ are metrizable, because they are homeomorphic to $[0,1]$.
-1. If $I$ is uncountable, the compact Hausdorff space $\{0,1\}^I$ is not metrizable. In fact it is not first countable. A neighbourhood of a point $x$ contains all points $y$ with $y_i=x_i$ for all $i$ in a certain finite set. So for a sequence of neighbourhoods of $x$ there is a countable set $J\subseteq I$ such that all points $y$
-   with $y_i=x_i$ for $i\in J$ belong to every neighbourhood of the sequence. If $j\in I\setminus J$, the neighbourhood $\{y:y_j=x_j\}$ of $x$ contains none of them.
-1. The *Sorgenfrey line* is the set $\mathbb{R}$ with the topology that has the intervals $[a,b)$ as a base. It is first countable, and the rational numbers are dense in it. It is not second countable: if $\mathcal{B}$ is a base, for every $x\in\mathbb{R}$ there is $U_x\in\mathcal{B}$ with $x\in U_x\subseteq[x,x+1)$, and $U_x\ne U_y$ for $x\ne y$
-   because $x=\min U_x$. So by {prf:ref}`prop-separable-pseudometrizable`(1) it is not pseudometrizable (Examples 1.2.2 and 1.3.9 of {cite}`Engelking1989`).
+1. A discrete space is metrizable, with $d(x,y)=1$ for $x\ne y$. An indiscrete space is
+   pseudometrizable, with $d=0$. It is metrizable only if it has at most one point.
+1. The spaces $[0,\infty]$ and $[-\infty,\infty]$ are metrizable, because they are homeomorphic to
+   $[0,1]$.
+1. If $I$ is uncountable, the compact Hausdorff space $\{0,1\}^I$ is not metrizable. In fact it is
+   not first countable. A neighbourhood of a point $x$ contains all points $y$ with $y_i=x_i$ for
+   all $i$ in a certain finite set. So for a sequence of neighbourhoods of $x$ there is a
+   countable set $J\subseteq I$ such that all points $y$
+   with $y_i=x_i$ for $i\in J$ belong to every neighbourhood of the sequence. If
+   $j\in I\setminus J$, the neighbourhood $\{y:y_j=x_j\}$ of $x$ contains none of them.
+1. The *Sorgenfrey line* is the set $\mathbb{R}$ with the topology that has the intervals
+   $[a,b)$ as a base. It is first countable, and the rational numbers are dense in it. It is
+   not second countable: if $\mathcal{B}$ is a base, for every $x\in\mathbb{R}$ there is
+   $U_x\in\mathcal{B}$ with $x\in U_x\subseteq[x,x+1)$, and $U_x\ne U_y$ for $x\ne y$
+   because $x=\min U_x$. So by {prf:ref}`prop-separable-pseudometrizable`(1) it is not
+   pseudometrizable.
 
 :::
+
+% history
+
+In 1906 Fréchet introduced the spaces in which the distance of two points is defined
+{cite:p}`Frechet1906`, and Hausdorff treated them in 1914 as a special case of the topological
+spaces defined there {cite:p}`Hausdorff1914`. When a topology comes from a metric is a question
+of the years that followed. Chittenden showed in 1917 that for the existence of a metric it is
+enough to have a function of two points that satisfies a weaker condition in the place of the
+triangle inequality {cite:p}`Chittenden1917`; for a long time this theorem was the usual first
+step in proofs of metrisation theorems (pp. 335–336 of {cite}`Engelking1989`). In 1919
+Chittenden and Pitcher gave a topological characterisation of the compact metrizable spaces
+{cite:p}`ChittendenPitcher1919`, and in 1923 Alexandroff and Urysohn gave a necessary and
+sufficient condition for metrizability in a note in the *Comptes Rendus* (notes to Section 8.1
+of {cite}`Engelking1989`).
+
+Urysohn found much simpler conditions for spaces with a countable base. The first, of 1924, is
+that a compact Hausdorff space is metrizable if and only if it is second countable, the
+equivalence of (a) and (b) in {prf:ref}`thm-compact-metrizable` (p. 275 of {cite}`Urysohn1924`).
+The theorem that every normal second countable space is metrizable was presented by Urysohn in
+Moscow and in Göttingen in 1924. It appeared in 1925, after Urysohn's death, in a paper of which
+Alexandroff wrote all but the first section {cite:p}`Urysohn1925a`. The paper ends with the
+question whether regularity is enough. Tychonoff answered it by showing that every regular space
+with a countable base is normal {cite:p}`Tychonoff1926`, and this gives the form of
+{prf:ref}`thm-urysohn-metrization`. Alexandroff proved in 1927 that the Hausdorff continuous
+images of compact metric spaces are compact and metrizable (Satz VI, p. 562 of
+{cite}`Alexandroff1927`).
+
+{prf:ref}`thm-metrizable-uniformity` joins this development to the uniform spaces, which Weil
+introduced in 1937 {cite:p}`Weil1937`. According to Kelley, its second part goes back to the
+note of Alexandroff and Urysohn; the uniform form was first proved by Chittenden, with proofs
+simplified by A. H. Frink {cite:p}`Frink1937` and by Aronszajn; and the first part appears in
+the present form first in Weil's monograph (Chapter 6, Note 14 of {cite}`Kelley1975`). Birkhoff
+{cite:p}`Birkhoff1936` and Kakutani {cite:p}`Kakutani1936` proved the corresponding theorem for
+topological groups in 1936, and its history is in [](#sec-polish-groups).
+
+The text follows Kelley (Chapters 4 and 6 of {cite}`Kelley1975`) for pseudometrics and
+uniformities, with the construction of {prf:ref}`lem-chain-pseudometric`, and Engelking (Chapter
+4 of {cite}`Engelking1989`) for the operations on metrizable spaces. For Urysohn's theorem see
+also the book of Kechris (Theorem 1.1 of {cite}`Kechris1995`). The line with the half-open
+intervals of {prf:ref}`ex-metrizable-spaces` is described by Alexandroff and Urysohn in a memoir
+of 1929 {cite:p}`AlexandroffUrysohn1929`, and became well known as a counterexample after a
+paper of Sorgenfrey of 1947 ({cite}`Sorgenfrey1947`; p. 23 of {cite}`Engelking1989`).
 
 % formalisation-note
 

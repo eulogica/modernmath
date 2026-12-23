@@ -23,6 +23,16 @@
 % \illustrates{label,...}, inside a figure: the statements whose proofs it
 % illustrates. It prints nothing; on both websites their links name the figure.
 \newcommand{\illustrates}[1]{}
+% The literature of a statement or a proof prints nothing where it is given: the text of an
+% entry names no works, and the reader finds them in its History and in the references.
+% \origin{\cite[Theorem~2.1]{Key}; ...}, in a statement: where the statement itself is from.
+% \source{\cite[Lemma~3.2]{Key}; ...}, in a statement or a proof: the results of other works
+% that it relies on, which its proof tree shows.
+\newcommand{\origin}[1]{}
+\newcommand{\source}[1]{}
+% \history, on a line of its own: the History of the entry follows, up to its end or to the
+% note on its formalisation. On both websites it is a dropdown at the foot of the page.
+\newcommand{\history}{\par\medskip\noindent\textbf{History.} \nopagebreak}
 % \emblem[height]{file}{alt text}: an image on the front page (Section~\ref{sec:modernmath})
 % (the editor's emblems, 4.5cm high).
 \newcommand{\emblem}[3][4.5cm]{\includegraphics[height=#1,alt={#3}]{#2}}

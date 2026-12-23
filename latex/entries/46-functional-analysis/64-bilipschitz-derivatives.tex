@@ -9,19 +9,11 @@ bi-Lipschitz bijection of a Banach space that is G\^ateaux differentiable everyw
 is $\boldsymbol{\Pi}^0_3$; and in a separable Hilbert space every
 $\boldsymbol{\Pi}^0_3$ set of real numbers is the trace of such a set on a line.
 
-Ives proved that the derivative is injective with closed range, and that the inverse map has a
-derivative in the directions of the range \cite{Ives1998}. The example given here of a bi-Lipschitz
-bijection that is G\^ateaux differentiable everywhere and whose derivative at one point is not onto,
-and the way of composing maps that produces it, are also due to Ives \cite{Ives1998}; Ives and Preiss
-developed them further \cite{IvesPreiss2000}. The theorem on functions of one real
-variable quoted below is Zahorski's. The other results, among them those on Borel complexity and
-on maps that depend on a real parameter, are from a preprint of Lupini posted on Zenodo
-\cite{LupiniLineTraces2026}, which has not been refereed; they are proved here by its arguments.
-
 \subsection{The range of the derivative}\label{sec:range-of-derivative}
 
 \begin{definition}[Directional and G\^ateaux derivatives]\label{def:gateaux-derivative}
 \uses{def:operator-norm, def:quasi-isometry}
+\source{\cite[p.~344]{IvesPreiss2000}}
 Let $X$ and $Y$ be real Banach spaces, $W\subseteq X$ an open set, $F\colon W\to Y$ a map,
 $x\in W$ and $u\in X$. The \emph{directional derivative} of $F$ at $x$ in the direction $u$,
 and the \emph{one-sided directional derivative}, are the limits
@@ -32,7 +24,7 @@ and the \emph{one-sided directional derivative}, are the limits
 \]
 in the norm of $Y$, when they exist. The map $F$ is \emph{G\^ateaux differentiable} at $x$ if
 there is an operator $DF(x)\in B(X,Y)$, its \emph{G\^ateaux derivative}, such that
-$F'(x;u)=DF(x)u$ for every $u\in X$ \cite[p.~344]{IvesPreiss2000}. It is of \emph{class $C^1$}
+$F'(x;u)=DF(x)u$ for every $u\in X$. It is of \emph{class $C^1$}
 on $W$ if it is G\^ateaux differentiable at every point of $W$ and $x\mapsto DF(x)$ is
 continuous from $W$ to $B(X,Y)$ with the operator norm. In that case
 $F(x+h)=F(x)+DF(x)h+o(\|h\|)$ for $x\in W$, by the mean value inequality, so that
@@ -43,8 +35,9 @@ bijection $g\colon X\to Y$ is \emph{bi-Lipschitz} if it is $L$-bi-Lipschitz for 
 (Definition~\ref{def:quasi-isometry}), that is, if $g$ and $g^{-1}$ are Lipschitz.
 \end{definition}
 
-\begin{theorem}[Ives]\label{thm:bilipschitz-derivative-range}
+\begin{theorem}[The range of the derivative]\label{thm:bilipschitz-derivative-range}
 \uses{def:gateaux-derivative}
+\source{\cite[Theorem~3.2.1]{Ives1998}}
 Let $g\colon X\to Y$ be a bi-Lipschitz bijection between real Banach spaces that is G\^ateaux
 differentiable at $y\in X$, and let $f=g^{-1}$.
 \begin{enumerate}
@@ -52,7 +45,6 @@ differentiable at $y\in X$, and let $f=g^{-1}$.
   injective and its range is closed.
 \item If $v\in X$ and $u=Dg(y)v$, then $f'(g(y);u)$ exists and is equal to $v$.
 \end{enumerate}
-This is contained in \cite[Theorem~3.2.1]{Ives1998}.
 \end{theorem}
 
 \begin{proof}
@@ -71,6 +63,7 @@ this fails for the Hilbert space $\ell^2$.
 
 \begin{proposition}\label{prop:inverse-directional-derivative}
 \uses{def:gateaux-derivative}
+\source{\cite[Proposition~2.1]{LupiniLineTraces2026}}
 Let $g$ be a bi-Lipschitz bijection of a real Banach space $E$ onto itself that is G\^ateaux
 differentiable at $y\in E$, and let $f=g^{-1}$. For every $u\in E$ the following are
 equivalent:
@@ -79,8 +72,7 @@ equivalent:
 \item $f'(g(y);u)$ exists;
 \item $u$ belongs to the range of $Dg(y)$.
 \end{enumerate}
-If they hold, then $f'(g(y);u)$ is the unique $v\in E$ with $Dg(y)v=u$
-\cite[Proposition~2.1]{LupiniLineTraces2026}.
+If they hold, then $f'(g(y);u)$ is the unique $v\in E$ with $Dg(y)v=u$.
 \end{proposition}
 
 \begin{proof}
@@ -96,14 +88,16 @@ so $u=Dg(y)v$.
 
 \begin{definition}\label{def:derivative-range-sets}
 \uses{def:gateaux-derivative}
+\source{\cite[Section~1]{LupiniLineTraces2026}}
 Let $g$ be a bi-Lipschitz bijection of a real Banach space $E$ onto itself that is G\^ateaux
 differentiable at every point. Let $C_g$ be the set of the $y\in E$ such that $Dg(y)$ is not
 onto, and for $u\in E$ let $R_u(g)$ be the set of the $y\in E$ such that $u$ belongs to the
-range of $Dg(y)$ \cite[Section~1]{LupiniLineTraces2026}.
+range of $Dg(y)$.
 \end{definition}
 
 \begin{proposition}\label{prop:directional-derivative-pi03}
 \uses{def:gateaux-derivative, def:derivative-range-sets, def:borel-hierarchy}
+\source{\cite[Proposition~2.2]{LupiniLineTraces2026}}
 Let $F\colon X\to Y$ be a continuous map between real Banach spaces and $u\in X$. The set of
 the $x\in X$ at which $F'_+(x;u)$ exists is $\boldsymbol{\Pi}^0_3$ in $X$. Consequently, if
 $g$ is a bi-Lipschitz bijection of a real Banach space $E$ onto itself, $u\in E$, and
@@ -113,8 +107,7 @@ every point of $\ell(\mathbb{R})$, then
  \{z\in\mathbb{R}:u\text{ belongs to the range of }Dg(\ell(z))\}
 \]
 is $\boldsymbol{\Pi}^0_3$ in $\mathbb{R}$; and if $g$ is G\^ateaux differentiable at every point,
-then $R_u(g)$ is $\boldsymbol{\Pi}^0_3$ in $E$
-\cite[Proposition~2.2]{LupiniLineTraces2026}.
+then $R_u(g)$ is $\boldsymbol{\Pi}^0_3$ in $E$.
 \end{proposition}
 
 \begin{proof}
@@ -137,19 +130,20 @@ Proposition~\ref{prop:hierarchy-closure}.
 
 \begin{remark}[Functions of one real variable]\label{rem:nondifferentiability-sets}
 \uses{def:gateaux-derivative, def:borel-hierarchy, prop:inverse-directional-derivative}
+\source{\cite[p.~128]{FowlerPreiss2009}; \cite[Theorem~3]{Zahorski1946};
+  \cite[Theorem~2]{FowlerPreiss2009}; \cite[Section~1]{LupiniLineTraces2026}}
 For Lipschitz functions $\mathbb{R}\to\mathbb{R}$ the sets of the points of
 non-differentiability are the $\boldsymbol{\Sigma}^0_3$ sets of Lebesgue measure zero. That they
-are $\boldsymbol{\Sigma}^0_3$ is easy to see, and they are null by Lebesgue's theorem
-\cite[p.~128]{FowlerPreiss2009}. That every such set occurs is a theorem of Zahorski
-\cite[Theorem~3]{Zahorski1946}, for which Fowler and Preiss gave a simpler proof
-\cite[Theorem~2]{FowlerPreiss2009}. Adding a linear function $x\mapsto cx$, with $c$ large,
+are $\boldsymbol{\Sigma}^0_3$ is easy to see, and they are null by Lebesgue's theorem. That every
+such set occurs is Zahorski's theorem, which is given here without proof. Adding a linear function
+$x\mapsto cx$, with $c$ large,
 makes the function an increasing bi-Lipschitz bijection of $\mathbb{R}$ with the same points of
-non-differentiability; see the remark after \cite[Theorem~3]{Zahorski1946}. At the image of such a
+non-differentiability. At the image of such a
 point the inverse map is not differentiable either, by
 Proposition~\ref{prop:inverse-directional-derivative} applied to the inverse map. Compare
 Theorem~\ref{thm:pi03-line-traces}, where the map itself is differentiable everywhere, and the set
 of the parameters on a line at which its inverse has no derivative in a fixed direction $u$ need not
-be null: there $u$ need not be tangent to the line. See \cite[Section~1]{LupiniLineTraces2026}.
+be null: there $u$ need not be tangent to the line.
 \end{remark}
 
 \subsection{Rotations that stop at a given scale}\label{sec:stopped-cycles}
@@ -169,6 +163,7 @@ by $p$.
 
 \begin{definition}[Radial three-cycles]\label{def:radial-three-cycles}
 \uses{def:coordinate-permutations}
+\source{\cite[Lemma~3.3.4]{Ives1998}; \cite[Section~3.1]{LupiniLineTraces2026}}
 Let $H$ be as in Definition~\ref{def:coordinate-permutations}.
 For distinct indices $i,j$ and an angle $\alpha$ let $R_{i,j}(\alpha)\in B(H)$ be the rotation
 that maps $(v_i,v_j)$ to
@@ -182,21 +177,21 @@ Let
  \end{cases}
 \]
 Let $p=(i,j,k)$ be a triple of distinct indices. It also denotes the cycle
-$i\mapsto j\mapsto k\mapsto i$. For $r>0$ let, as in \cite[Lemma~3.3.4]{Ives1998},
+$i\mapsto j\mapsto k\mapsto i$. For $r>0$ let
 \[
  T_{p,r}(v)=R_{k,i}\bigl(a(\|v\|/r)\bigr)\,R_{i,j}\bigl(a(\|v\|/r)\bigr)v
  \qquad(v\in H),
 \]
 and let $T_{p,0}$ be the identity. Let $p_n=(1,2n,2n+1)$ for
-$n\geq1$. For a sequence $\mathbf{r}=(r_n)_{n\geq1}$ in $[0,\infty)$ let, as in
-\cite[Section~3.1]{LupiniLineTraces2026},
+$n\geq1$. For a sequence $\mathbf{r}=(r_n)_{n\geq1}$ in $[0,\infty)$ let
 \[
  P^{\mathbf{r}}_N=T_{p_N,r_N}\circ\cdots\circ T_{p_1,r_1}\qquad(N\geq1).
 \]
 \end{definition}
 
-\begin{lemma}[Ives]\label{lem:radial-three-cycles}
+\begin{lemma}[Properties of radial three-cycles]\label{lem:radial-three-cycles}
 \uses{def:radial-three-cycles, def:coordinate-permutations, def:gateaux-derivative}
+\source{\cite[Lemma~3.3.4]{Ives1998}; \cite[Section~3.1]{LupiniLineTraces2026}}
 Let $p=(i,j,k)$ be a triple of distinct indices and $r>0$. The map $T=T_{p,r}$ is a bijection of $H$
 such that
 \begin{enumerate}
@@ -205,9 +200,6 @@ such that
 \item $T$ is the permutation of the coordinates by $p$ on the ball $\|v\|\leq r/2$;
 \item $T$ and $T^{-1}$ are of class $C^1$, with Lipschitz constants at most $144$.
 \end{enumerate}
-This is \cite[Lemma~3.3.4]{Ives1998}, where $T$ is shown to be Fr\'echet differentiable away from $0$,
-in place of the class $C^1$ in (4); for the class $C^1$ of $T$ and $T^{-1}$ see
-\cite[Section~3.1]{LupiniLineTraces2026}.
 \end{lemma}
 
 \begin{proof}
@@ -228,15 +220,15 @@ of class $C^1$, and for $0<\|v\|<r$ its derivative is
 \]
 which has norm at most $6\|h\|$. So $V$ has Lipschitz constant at most $6$. The same holds for the
 factor with $R_{k,i}$ and for the inverses, so the Lipschitz constants of $T$ and $T^{-1}$ are at
-most $36$. The constant $144$ is the one of Ives; its value plays no role.
+most $36$, and so at most $144$. The value of the constant plays no role.
 \end{proof}
 
 \begin{lemma}\label{lem:three-cycle-products}
 \uses{def:radial-three-cycles, def:gateaux-derivative}
+\source{\cite[Section~3.1]{LupiniLineTraces2026}; \cite[Example~1, pp.~74--76]{Ives1998};
+  \cite[Lemma~3]{IvesPreiss2000}}
 Let $\mathbf{r}=(r_n)_{n\geq1}$ be a sequence in $[0,\infty)$ with $r_{n+1}\leq r_n/3$ for every $n$.
 Then the maps $P^{\mathbf{r}}_N$ and their inverses have Lipschitz constant at most $144$, for every $N$.
-This is in \cite[Section~3.1]{LupiniLineTraces2026}; for $r_n=3^{-n}$ it is due to Ives
-\cite[Example~1, pp.~74--76]{Ives1998}, and it is an application of \cite[Lemma~3]{IvesPreiss2000}.
 \end{lemma}
 
 \begin{proof}
@@ -253,6 +245,7 @@ for the inverses is the same.
 
 \begin{lemma}\label{lem:radius-dependence}
 \uses{def:radial-three-cycles, def:coordinate-permutations}
+\source{\cite[Lemma~3.1]{LupiniLineTraces2026}}
 Let $p$ be a triple of distinct indices, $r,s\geq0$ and $v\in H$. Then
 $\|T_{p,r}(v)-T_{p,s}(v)\|\leq10|r-s|$, and the same holds for the inverses. If $\mathbf{r}$ and
 $\mathbf{s}$ are sequences in $[0,\infty)$, then
@@ -260,7 +253,7 @@ $\mathbf{s}$ are sequences in $[0,\infty)$, then
  \|P^{\mathbf{r}}_N(v)-P^{\mathbf{s}}_N(v)\|\leq10\sum_{n=1}^N|r_n-s_n|
  \qquad(N\geq1),
 \]
-and the same holds for the inverses \cite[Lemma~3.1]{LupiniLineTraces2026}.
+and the same holds for the inverses.
 \end{lemma}
 
 \begin{proof}
@@ -281,10 +274,10 @@ and those applied after it preserve distances, so the value changes by at most $
 
 \begin{lemma}\label{lem:c1-zero-set}
 \uses{def:gateaux-derivative}
+\source{\cite[Section~3.2]{LupiniLineTraces2026}}
 Let $C\subseteq\mathbb{R}$ be closed. There is a function $\theta\colon\mathbb{R}\to[0,1]$ of class
 $C^1$ with $\operatorname{Lip}(\theta)\leq1$ whose set of zeros is $C$. For every $z\in C$ we have
-$\theta(z+h)=o(|h|)$ as $h\to0$. This is an elementary construction, recalled in
-\cite[Section~3.2]{LupiniLineTraces2026}.
+$\theta(z+h)=o(|h|)$ as $h\to0$.
 \end{lemma}
 
 \begin{proof}
@@ -302,6 +295,7 @@ $\theta\geq0$, its derivative vanishes at its zeros, which is the last assertion
 
 \begin{definition}[Cycles stopped at a $\boldsymbol{\Sigma}^0_2$ set]\label{def:stopped-cycles}
 \uses{def:radial-three-cycles, def:coordinate-permutations, lem:radial-three-cycles, lem:c1-zero-set, def:borel-hierarchy}
+\source{\cite[Section~3.2]{LupiniLineTraces2026}}
 Let $(C_n)_{n\geq1}$ be an increasing sequence of closed subsets of $\mathbb{R}$, let
 $B=\bigcup_nC_n$, a $\boldsymbol{\Sigma}^0_2$ set, and let $\delta>0$. Choose functions $\theta_n$ as in Lemma~\ref{lem:c1-zero-set}
 with the sets of zeros $C_n$, where $\theta_n=1$ if $C_n=\varnothing$, and for
@@ -315,12 +309,12 @@ The limit exists by (1) and (2) of Lemma~\ref{lem:radial-three-cycles}: the fact
 and the $n$-th one fixes the vectors of norm at least $\delta3^{-n}$; so for every $v$ the
 sequence is eventually constant. We also write $q(v,z)=q_z(v)$. For $j\geq0$ let $U_j\in B(H)$ be
 the permutation of the coordinates by the cycle
-$p_j\circ\cdots\circ p_1=(1,2,\dots,2j+1)$; so $U_0$ is the identity
-\cite[Section~3.2]{LupiniLineTraces2026}.
+$p_j\circ\cdots\circ p_1=(1,2,\dots,2j+1)$; so $U_0$ is the identity.
 \end{definition}
 
 \begin{proposition}\label{prop:stopped-cycles}
 \uses{def:stopped-cycles, def:coordinate-permutations, def:gateaux-derivative, prop:direct-sums-banach}
+\source{\cite[Proposition~3.2]{LupiniLineTraces2026}}
 In the situation of Definition~\ref{def:stopped-cycles}, the following hold.
 \begin{enumerate}
 \item For every $z$ the map $q_z$ is a bijection of $H$ that preserves the norm, and
@@ -336,11 +330,11 @@ In the situation of Definition~\ref{def:stopped-cycles}, the following hold.
   index with $z\in C_n$, and $L_z=S$ if $z\notin B$. So $L_z$ is an isometry, with range $H$ if
   $z\in B$ and $e_1^\perp$ if $z\notin B$.
 \end{enumerate}
-This is \cite[Proposition~3.2]{LupiniLineTraces2026}.
 \end{proposition}
 
 \begin{proof}
 \uses{def:stopped-cycles, def:gateaux-derivative, lem:radial-three-cycles, lem:three-cycle-products, lem:radius-dependence, lem:c1-zero-set}
+\source{see also \cite[Lemma~4]{IvesPreiss2000}; \cite[Example~1, pp.~74--76]{Ives1998}}
 We have $0\leq r_{n+1}\leq r_n/3$. A product of $n$ functions with values in $[0,1]$ and Lipschitz
 constants at most $1$ has Lipschitz constant at most $n$, so
 $\operatorname{Lip}(r_n)\leq\delta n3^{-n}$ and
@@ -348,8 +342,7 @@ $\sum_n\operatorname{Lip}(r_n)\leq\delta\sum_nn3^{-n}=3\delta/4$.
 
 For (1) and (2), fix $z$. If $\|v\|\geq\delta3^{-N}$, then $q_z(v)=P_N(v)$, where $P_N$ is the
 product of the first $N$ factors, and $P_N^{-1}(v)$ does not depend on $N$ as long as this
-inequality holds. So the limits of $P_N$ and of $P_N^{-1}$ exist and are inverse to each other; compare
-\cite[Lemma~4]{IvesPreiss2000}.
+inequality holds. So the limits of $P_N$ and of $P_N^{-1}$ exist and are inverse to each other.
 The Lipschitz bounds pass to the limit from Lemma~\ref{lem:three-cycle-products}, and
 Lemma~\ref{lem:radius-dependence} gives (2) with the constant $10\cdot3\delta/4\leq8\delta$.
 
@@ -375,7 +368,7 @@ Suppose now that $z\notin B$, so that $r_n(z)>0$ for every $n$. If $v$ is in the
 $e_1,\dots,e_{2N}$, then for small $|t|$ the first $N$ factors of $q_{z+td}$ map $tv$ to
 $tU_Nv=tSv$. This vector is in the span of $e_2,\dots,e_{2N+1}$, so by (2) of
 Lemma~\ref{lem:radial-three-cycles} it is fixed by all the later factors, whatever their radii are;
-so $q_{z+td}(tv)=tSv$. This is the argument of \cite[Example~1, pp.~74--76]{Ives1998}. For a general
+so $q_{z+td}(tv)=tSv$. For a general
 $v$ and a finitely supported $v'$ we have, by (1),
 \[
  \Bigl\|\frac{q_{z+td}(tv)}t-Sv\Bigr\|
@@ -385,12 +378,12 @@ and the last term is $0$ for small $|t|$. Since $\|v-v'\|$ can be made arbitrari
 side tends to $0$. In both cases $q(0,z)=0$, and the limit $L_zv$ is linear and bounded in $(v,d)$.
 \end{proof}
 
-\begin{example}[Ives, Ives--Preiss]\label{ex:shift-derivative}
+\begin{example}[The shift as a derivative]\label{ex:shift-derivative}
 \uses{def:stopped-cycles, def:coordinate-permutations, prop:stopped-cycles, def:gateaux-derivative, prop:inverse-directional-derivative}
+\source{\cite[Example~1, pp.~74--76]{Ives1998};
+  \cite[Example~1, pp.~350--351]{IvesPreiss2000}}
 Let $C_n=\varnothing$ for every $n$ and $\delta=1$. Then $r_n(z)=3^{-n}$, and $q_z$ does not depend
-on $z$. We write $q_*\colon H\to H$ for this map, which was constructed by Ives
-\cite[Example~1, pp.~74--76]{Ives1998}; Ives and Preiss give a similar one
-\cite[Example~1, pp.~350--351]{IvesPreiss2000}. It is a bi-Lipschitz bijection
+on $z$. We write $q_*\colon H\to H$ for this map. It is a bi-Lipschitz bijection
 that preserves the norm and is of class $C^1$ on $H\setminus\{0\}$, where its derivative is
 invertible. At $0$ it is G\^ateaux differentiable, and $Dq_*(0)=S$ is not onto. By
 Proposition~\ref{prop:inverse-directional-derivative}, the inverse map is not G\^ateaux
@@ -399,11 +392,12 @@ differentiable at $0$: it has a derivative at $0$ in the direction $u$ if and on
 
 \begin{remark}[Cubes]\label{rem:derivative-cube}
 \uses{def:gateaux-derivative}
+\source{\cite[Example~4]{IvesPreiss2000}}
 The set of the points at which the derivative is not onto can also contain a cube. If $(c_j)$ is a
 sequence of positive numbers with $c_j\to0$, there is a bi-Lipschitz bijection $g$ of $\ell^2$ whose
 restriction to the cube $\{x\in\ell^2:|x_j|\leq c_j\text{ for all }j\}$ is affine, with values in a
 hyperplane, and such that at every point of the cube the G\^ateaux derivative of $g$ exists and is
-not onto \cite[Example~4]{IvesPreiss2000}.
+not onto.
 \end{remark}
 
 \subsection{Traces on lines}\label{sec:line-traces}
@@ -413,6 +407,7 @@ now put together in one Hilbert space.
 
 \begin{definition}\label{def:line-trace-map}
 \uses{def:stopped-cycles, def:coordinate-permutations, ex:shift-derivative, def:borel-hierarchy, def:hilbert-space}
+\source{\cite[Section~4]{LupiniLineTraces2026}}
 Let $A\subseteq\mathbb{R}$ be a $\boldsymbol{\Pi}^0_3$ set, and write
 \[
  A=\bigcap_{m\geq1}B_m,\qquad B_m=\bigcup_{n\geq1}C_{m,n},
@@ -428,7 +423,7 @@ the Hilbert space of the families
 with $\|y\|^2=\sum_{m\geq0}\|x_m\|^2+\rho^2+\sigma^2+z^2<\infty$. Let
 $h(t)=\sqrt{1+t^2}-1$ for $t\in\mathbb{R}$, so that $h(0)=0$, $\operatorname{Lip}(h)\leq1$, and
 $h'(t)=t/\sqrt{1+t^2}$ is a bijection of $\mathbb{R}$ onto $(-1,1)$. With the map $q_*$ of
-Example~\ref{ex:shift-derivative}, let, as in \cite[Section~4]{LupiniLineTraces2026},
+Example~\ref{ex:shift-derivative}, let
 \[
  g(y)=\bigl(q_*(x_0)+h(\rho)e_1,\
  (q_{m,z}(x_m)+\delta_mh(\sigma)e_1)_{m\geq1},\ \rho,\sigma,z\bigr)
@@ -439,6 +434,7 @@ The space $E$ does not depend on $A$.
 
 \begin{proposition}\label{prop:line-trace-map}
 \uses{def:line-trace-map, def:coordinate-permutations, def:derivative-range-sets, def:gateaux-derivative, prop:stopped-cycles}
+\source{\cite[Proposition~4.1]{LupiniLineTraces2026}}
 The map $g$ of Definition~\ref{def:line-trace-map} is a bi-Lipschitz bijection of $E$ onto itself
 and is G\^ateaux differentiable at every point. At $y=(x_0,(x_m)_{m\geq1},\rho,\sigma,z)$ its
 derivative maps $(v_0,(v_m)_{m\geq1},\alpha,\beta,\gamma)$ to
@@ -452,11 +448,11 @@ Proposition~\ref{prop:stopped-cycles}. Moreover
 \[
  C_g=\{y\in E:x_0=0\}\cup\bigcup_{m\geq1}\{y\in E:x_m=0,\ z\notin B_m\}.
 \]
-This is \cite[Proposition~4.1]{LupiniLineTraces2026}.
 \end{proposition}
 
 \begin{proof}
 \uses{def:line-trace-map, def:coordinate-permutations, def:derivative-range-sets, prop:stopped-cycles, ex:shift-derivative}
+\source{\cite[Proposition~9]{FowlerPreiss2009}}
 Let $g_0$ be the map defined by the same formula without the terms that contain $h$. It maps $E$ into
 $E$, because $q_*$ and the maps $q_{m,z}$ preserve the norm. By (1) and (2) of
 Proposition~\ref{prop:stopped-cycles},
@@ -475,8 +471,7 @@ Fix $y$ and the direction $(v_0,(v_m)_{m\geq1},\alpha,\beta,\gamma)$. The compon
 of the difference quotient of $g_0$ converges to $L_0v_0$ by Example~\ref{ex:shift-derivative}. By (3)
 and (4) of Proposition~\ref{prop:stopped-cycles}, for $m\geq1$ the $m$-th component converges to $L_mv_m+\gamma k_m$ as $t\to0$, where $k_m=0$ if $x_m=0$; and its norm is at most
 $144\,\|v_m\|+8\delta_m|\gamma|$ for every $t\neq0$. These bounds are square summable in $m$ and do not
-depend on $t$, so the difference quotients converge in the norm of $E$; a similar argument for sums of
-functions of a real variable is in \cite[Proposition~9]{FowlerPreiss2009}. Adding the derivatives of the
+depend on $t$, so the difference quotients converge in the norm of $E$. Adding the derivatives of the
 terms with $h$ gives the formula. Since $\|L_m\|\leq144$ and $\|k_m\|\leq8\delta_m$, it defines a bounded
 operator. So $g$ is G\^ateaux differentiable at $y$, with this derivative.
 
@@ -489,8 +484,9 @@ only if $x_0\neq0$ (Example~\ref{ex:shift-derivative}), and for $m\geq1$ the ope
 $x_m=0$ and $z\notin B_m$. This gives the formula for $C_g$.
 \end{proof}
 
-\begin{theorem}[Lupini]\label{thm:pi03-line-traces}
+\begin{theorem}[Traces on lines]\label{thm:pi03-line-traces}
 \uses{def:gateaux-derivative, def:derivative-range-sets, def:borel-hierarchy, def:hilbert-space}
+\source{\cite[Theorem~1.1]{LupiniLineTraces2026}}
 There are a real Hilbert space $E$, separable and infinite-dimensional, and a nonempty open set
 $\Omega\subseteq E$, invariant under multiplication by positive numbers, for which the following
 holds. Let $A\subseteq\mathbb{R}$ be a $\boldsymbol{\Pi}^0_3$ set. There are a bi-Lipschitz bijection
@@ -502,7 +498,7 @@ $\ell_u\colon\mathbb{R}\to E$ for $u\in\Omega$, such that for every $u\in\Omega$
 \item for $z\in\mathbb{R}$, the vector $u$ belongs to the range of $Dg(\ell_u(z))$ if and only if $z\in A$.
 \end{enumerate}
 Consequently, the inverse $f=g^{-1}$ has a derivative at $g(\ell_u(z))$ in the direction $u$ if and only
-if $z\in A$. This is \cite[Theorem~1.1]{LupiniLineTraces2026}.
+if $z\in A$.
 \end{theorem}
 
 \begin{proof}
@@ -543,17 +539,19 @@ Proposition~\ref{prop:inverse-directional-derivative}.
 By Proposition~\ref{prop:directional-derivative-pi03}, the $\boldsymbol{\Pi}^0_3$ sets are the only ones that
 can occur in this theorem.
 
-\begin{corollary}[Lupini]\label{cor:derivative-range-complete}
+\begin{corollary}[Completeness for $\boldsymbol{\Pi}^0_3$]\label{cor:derivative-range-complete}
 \uses{thm:pi03-line-traces, def:gateaux-derivative, def:derivative-range-sets, def:borel-hierarchy, def:complete-set}
+\source{\cite[Corollary~5.2]{LupiniLineTraces2026}}
 Let $E$ and $\Omega$ be as in Theorem~\ref{thm:pi03-line-traces}. There is a bi-Lipschitz bijection $g$ of $E$
 onto itself, G\^ateaux differentiable at every point, such that $R_u(g)$ is
 $\boldsymbol{\Pi}^0_3$-complete for every $u\in\Omega$. Moreover, for every $u\in\Omega$ there is an injective
 affine map $\ell_u\colon\mathbb{R}\to E$ with values in $C_g$ such that $\ell_u^{-1}(R_u(g))$ is
-$\boldsymbol{\Pi}^0_3$-complete. This is \cite[Corollary~5.2]{LupiniLineTraces2026}.
+$\boldsymbol{\Pi}^0_3$-complete.
 \end{corollary}
 
 \begin{proof}
 \uses{thm:pi03-line-traces, prop:directional-derivative-pi03, def:complete-set, ex:complete-sets, prop:hierarchy-closure}
+\source{\cite[Lemma~5.1]{LupiniLineTraces2026}}
 Let $P\subseteq2^{\mathbb{N}\times\mathbb{N}}$ be the $\boldsymbol{\Pi}^0_3$-complete set of the matrices every row
 of which is eventually $0$ (Example~\ref{ex:complete-sets}). Enumerate $\mathbb{N}\times\mathbb{N}$ as
 $(c_j)_{j\geq1}$ and let $J(x)=\sum_{j\geq1}2x(c_j)3^{-j}$. This is a homeomorphism of
@@ -561,7 +559,7 @@ $2^{\mathbb{N}\times\mathbb{N}}$ onto the Cantor set in $\mathbb{R}$. The set $P
 countable unions of compact sets, and $J$ is injective, so $J(P)$ is $\boldsymbol{\Pi}^0_3$ in $\mathbb{R}$. If
 $K$ is a $\boldsymbol{\Pi}^0_3$ subset of a zero-dimensional Polish space and $F$ is a continuous reduction
 of $K$ to $P$, then $J\circ F$ is a continuous reduction of $K$ to $J(P)$. So $J(P)$ is
-$\boldsymbol{\Pi}^0_3$-complete \cite[Lemma~5.1]{LupiniLineTraces2026}.
+$\boldsymbol{\Pi}^0_3$-complete.
 
 Apply Theorem~\ref{thm:pi03-line-traces} to $A=J(P)$. For $u\in\Omega$ we have
 $\ell_u^{-1}(R_u(g))=J(P)$. Since $\ell_u$ is continuous, it reduces $J(P)$ to $R_u(g)$, which is
@@ -571,12 +569,49 @@ Proposition~\ref{prop:directional-derivative-pi03}.
 
 \begin{remark}\label{rem:derivative-range-carrier}
 \uses{def:line-trace-map, prop:line-trace-map, thm:pi03-line-traces, def:derivative-range-sets, def:borel-hierarchy, prop:hierarchy-closure, thm:baire-category}
+\source{\cite[Section~5]{LupiniLineTraces2026}}
 Let $g$, $\Omega$ and $\ell_u$ be as in Theorem~\ref{thm:pi03-line-traces}, for $A=\mathbb{Q}$. Then the set
 $R_u(g)\cap C_g$ is not $\boldsymbol{\Pi}^0_2$, for every $u\in\Omega$, because its
 preimage under $\ell_u$ is $\mathbb{Q}$, which is not a $G_\delta$ set in $\mathbb{R}$ by the Baire
 category theorem (Theorem~\ref{thm:baire-category}). On the other hand, for
 every $A$ the set $C_g$ of the map of Definition~\ref{def:line-trace-map} is contained in
 $\bigcup_{m\geq0}\{y\in E:x_m=0\}$, a countable union of closed linear subspaces of infinite codimension,
-and so in a $\boldsymbol{\Sigma}^0_2$ set that does not depend on $A$
-\cite[Section~5]{LupiniLineTraces2026}.
+and so in a $\boldsymbol{\Sigma}^0_2$ set that does not depend on $A$.
 \end{remark}
+
+\history
+
+The derivatives in the directions of a space of infinitely many variables are named after Gateaux,
+whose manuscripts on functionals were published by L\'evy after Gateaux's death, the last of them
+in 1922 \cite{Gateaux1922}. The definition used here is the one in the paper of Ives and Preiss
+\cite[p.~344]{IvesPreiss2000}.
+
+For functions of one real variable the points of non-differentiability were described by Zahorski in
+1946 \cite[Theorem~3]{Zahorski1946}: every $\boldsymbol{\Sigma}^0_3$ set of measure zero is the set of the
+points at which some Lipschitz function is not differentiable. The remark after that theorem passes to
+increasing functions by adding a linear one, as in Remark~\ref{rem:nondifferentiability-sets}. Fowler and Preiss
+gave a simpler proof in 2009, by a topological argument in place of a geometric construction
+\cite{FowlerPreiss2009}. The argument for the difference quotients in the proof of
+Proposition~\ref{prop:line-trace-map} is similar to theirs for sums of functions of a real variable
+\cite[Proposition~9]{FowlerPreiss2009}.
+
+Bi-Lipschitz bijections between Banach spaces of infinite dimension were studied by Ives in a thesis of
+1998 \cite{Ives1998}. It contains Theorem~\ref{thm:bilipschitz-derivative-range}
+\cite[Theorem~3.2.1]{Ives1998}, the radial three-cycles with the constant $144$
+\cite[Lemma~3.3.4]{Ives1998}, where they are shown to be Fr\'echet differentiable away from the origin,
+and the map $q_*$ of Example~\ref{ex:shift-derivative}, a bijection of $\ell^2$ whose derivative at one
+point is the unilateral shift \cite[Example~1, pp.~74--76]{Ives1998}. In 2000 Ives and Preiss took this
+example as their starting point \cite{IvesPreiss2000}. They describe a similar map
+\cite[Example~1, pp.~350--351]{IvesPreiss2000}, isolate what makes such infinite compositions
+bi-Lipschitz, namely that each factor distorts distances on a part of the space of its own
+\cite[Lemmas~3 and~4]{IvesPreiss2000}, and construct a bijection that maps a cube of $\ell^2$ affinely
+into a hyperplane (Remark~\ref{rem:derivative-cube}).
+
+The other results are due to Lupini and come from a preprint of 2026, posted on Zenodo, which has not
+been refereed \cite{LupiniLineTraces2026}. They are the equivalence of
+Proposition~\ref{prop:inverse-directional-derivative}, the bound $\boldsymbol{\Pi}^0_3$ of
+Proposition~\ref{prop:directional-derivative-pi03}, the maps that depend on a real parameter
+\cite[Sections~3.1 and~3.2]{LupiniLineTraces2026}, Theorem~\ref{thm:pi03-line-traces}
+\cite[Theorem~1.1]{LupiniLineTraces2026} and its corollary \cite[Corollary~5.2]{LupiniLineTraces2026}.
+The preprint also notes that the three-cycles are of class $C^1$. The proofs given here are those of the
+preprint.

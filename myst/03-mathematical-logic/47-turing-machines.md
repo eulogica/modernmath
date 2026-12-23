@@ -152,7 +152,7 @@ a configuration $(q,T)$ with $\mu(q,T(0))\uparrow$ is terminal. The machine halt
 $w$ over $\Gamma$ if it halts from $(q_0,T_w)$; $M(w)$ is then the right part of the
 tape of $\operatorname{eval}(q_0,T_w)$, and otherwise $M(w)\uparrow$. A finite Turing
 machine is given by the finite set of the quadruples $(q,a,\alpha,q')$ with
-$\mu(q,a)=(q',\alpha)$ (Definition 3.2.1 of {cite}`Downey2024`; Definition I.4.1 of {cite}`Odifreddi1989`).
+$\mu(q,a)=(q',\alpha)$.
 :::
 
 :::{prf:proposition}
@@ -223,9 +223,6 @@ terminal. The machine halts on a word $w$ over $\Gamma$ if it halts from
 $(\ell_0,v_0,T_w)$; $P(w)$ is then the right part of the tape of
 $\operatorname{eval}(\ell_0,v_0,T_w)$, and otherwise $P(w)\uparrow$.
 :::
-
-Compare the programmable Turing machines of Definition 3.2.3 of {cite}`Downey2024`, which
-are finite lists of instructions without a variable.
 
 :::{prf:definition} Stack machine
 :label: def-stack-machine
@@ -349,8 +346,7 @@ tape, $P(w)\simeq M(w)$ by {prf:ref}`thm-simulation-transition-systems`(3).
 :::
 
 The next proposition replaces the letters of a finite alphabet by blocks of letters $0$ and
-$1$. That two letters are enough to compute every recursive function is attributed to
-Shannon in Section I.4, p. 51 of {cite}`Odifreddi1989`.
+$1$. So two letters are enough to compute every recursive function.
 
 :::{prf:proposition}
 :label: prop-two-letter-alphabet
@@ -638,8 +634,7 @@ function $\beta(x_1,\dots,x_n)\mapsto\beta(f(x_1,\dots,x_n))$ with the set of in
 $D=\{\beta(v):v\in\mathbb{N}^n\}$ is computed by a finite Turing machine.
 :::
 
-The definitions in Definition 3.2.2 of {cite}`Downey2024` and
-Definition I.4.2 of {cite}`Odifreddi1989` write the number $x$ as a block of $x$ letters $1$
+Elsewhere the number $x$ is often written as a block of $x$ letters $1$
 instead.
 
 The proof that partial recursive functions are Turing computable goes through a class of
@@ -808,8 +803,6 @@ following are equivalent:
 1. the partial function $\beta(x_1,\dots,x_n)\mapsto\beta(f(x_1,\dots,x_n))$ is computed by
    a finite stack machine.
 
-For total functions, the equivalence of (1) and (2) is
-Theorem I.4.3 and Proposition I.7.9 of {cite}`Odifreddi1989`, attributed there to Turing.
 :::
 
 :::{prf:proof}
@@ -862,10 +855,6 @@ $y$. So $f(\bar x)$ is the least $y$ with $b(y)=B(t(\bar x),\bar x)$. So $f$ is
 partial recursive.
 :::
 
-The equivalence of (1) and (2) for partial functions is the aim of
-Section 3.3.7 of {cite}`Downey2024`; one direction is Exercise 3.3.6 there, and the other is
-contained in the normal form theorem (Theorem 3.3.8 of {cite}`Downey2024`).
-
 :::{prf:definition} Encoding
 :label: def-encoding-words
 
@@ -915,11 +904,9 @@ The function $f$ is *computable in polynomial time* if it is computable in time 
 polynomial $t(n)=c_0+c_1n+\dots+c_rn^r$ with coefficients $c_j\in\mathbb{N}$.
 :::
 
-Compare Definition 1.3 of {cite}`AroraBarak2009`, where the running time is defined for functions
-from $\{0,1\}^*$ to itself and for Turing machines with several tapes; that the classes do not
-depend on the kind of machine, up to polynomial factors in the time, is discussed in
-Section 1.3.1 of that book, and {prf:ref}`prop-polynomial-time-functions`(3) is an
-instance.
+Elsewhere the running time is often defined for functions from $\{0,1\}^*$ to itself and for
+Turing machines with several tapes. Up to polynomial factors in the time, the classes do not
+depend on the kind of machine; {prf:ref}`prop-polynomial-time-functions`(3) is an instance.
 
 :::{prf:proposition}
 :label: prop-polynomial-time-functions
@@ -928,8 +915,7 @@ Let $e_X$, $e_Y$ and $e_Z$ be encodings of sets $X$, $Y$ and $Z$ over finite alp
 
 1. The identity $X\to X$ is computable in polynomial time, and in fact in time $1$.
 1. If $f\colon X\to Y$ and $g\colon Y\to Z$ are computable in polynomial time, so is
-   $g\circ f\colon X\to Z$. For functions from $\{0,1\}^*$ to itself and Turing machines with
-   several tapes this is in the proof of Theorem 2.8 of {cite}`AroraBarak2009`.
+   $g\circ f\colon X\to Z$.
 1. Let $A$ be a finite set. A function $F\colon A^*\to A^*$ is computable in polynomial time,
    with respect to the identity of $A^*$ as the encoding on both sides, if and only if there are
    a finite Turing machine $M$ that computes $F$ and a polynomial $p$ with coefficients in
@@ -985,6 +971,51 @@ for every command $L$, $R$ or $\mathrm{write}_f$ that is executed and one step f
 command, $\mathrm{goto}_l$ or $\mathrm{halt}$. The number of these steps is bounded by a
 constant.
 :::
+
+% history
+
+Turing described the machines that are now called Turing machines in 1936, to say what it means
+that the digits of a real number can be calculated by finite means. The same paper constructs a
+universal machine, which imitates every other machine whose table it is given, and derives from
+it that Hilbert's decision problem for first-order logic is unsolvable {cite:p}`Turing1936`.
+Independently, Post described in the same year a worker who marks boxes in an infinite row
+according to a finite list of directions {cite:p}`Post1936`. In 1937 Turing proved that the
+functions computed by these machines are the general recursive functions, and also the functions
+definable in the $\lambda$-calculus of Church {cite:p}`Turing1937`; for total functions this is
+the equivalence of (1) and (2) in {prf:ref}`thm-turing-computes-partial-recursive`. The machines
+of {prf:ref}`def-turing-machine` have the form that Post gave them in 1947, in the proof that a
+problem of Thue on words is unsolvable {cite:p}`Post1947`: the tape has no ends, a step either
+writes or moves, and the machine halts where no instruction applies.
+
+Shannon showed in 1956 that two letters suffice, as in {prf:ref}`prop-two-letter-alphabet`, and
+that two states suffice as well if the alphabet may be large ({cite}`Shannon1956`; Section I.4,
+p. 51 of {cite}`Odifreddi1989`). In the following years machines were described that are easier
+to program. Wang replaced the table by a list of instructions with jumps in 1957
+{cite:p}`Wang1957`; the program machines and the stack machines of this section develop this
+idea. Shepherdson and Sturgis studied machines whose memory consists of registers for natural
+numbers {cite:p}`ShepherdsonSturgis1963`.
+
+The time that a computation takes became an object of the theory in 1965. Hartmanis and Stearns
+classified the functions by the number of steps that a Turing machine with several tapes needs
+{cite:p}`HartmanisStearns1965`, and Cobham and Edmonds proposed to take computation in
+polynomial time as the mathematical form of what can be computed in practice
+({cite}`Cobham1965`; {cite}`Edmonds1965`).
+
+For the definitions compare the books of Downey {cite:p}`Downey2024` and Odifreddi
+{cite:p}`Odifreddi1989`. The programs of Downey's programmable Turing machines are finite lists
+of instructions without a variable (Definition 3.2.3 of {cite}`Downey2024`). Both authors write
+the number $x$ as a block of $x$ letters $1$, where the text uses binary words (Definition 3.2.2
+of {cite}`Downey2024`; Definition I.4.2 of {cite}`Odifreddi1989`). Odifreddi proves the
+equivalence of (1) and (2) in {prf:ref}`thm-turing-computes-partial-recursive` for total
+functions and attributes it to Turing (Theorem I.4.3 and Proposition I.7.9 of
+{cite}`Odifreddi1989`). For partial functions it is the aim of Section 3.3.7 of
+{cite}`Downey2024`; one direction is Exercise 3.3.6 there, and the other is contained in the
+normal form theorem (Theorem 3.3.8 of {cite}`Downey2024`). Arora and Barak define the running
+time for functions from $\{0,1\}^*$ to itself and for Turing machines with several tapes
+(Definition 1.3 of {cite}`AroraBarak2009`), and discuss why the model matters only up to
+polynomial factors (Section 1.3.1 of {cite}`AroraBarak2009`). That the functions computable in
+polynomial time are closed under composition ({prf:ref}`prop-polynomial-time-functions`(2)) is
+contained for these machines in the proof of Theorem 2.8 of {cite}`AroraBarak2009`.
 
 % formalisation-note
 
