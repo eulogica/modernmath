@@ -7,7 +7,7 @@ splitting builds a copy of the Cantor space $2^{\mathbb{N}}$ inside every nonemp
 perfect set ({prf:ref}`thm-perfect-cantor`). In the other direction, every
 closed subset of a second countable space is the union of a countable set and a
 perfect set ({prf:ref}`thm-cantor-bendixson-second-countable`), and in a
-Polish space this decomposition is unique, the theorem of Cantor and Bendixson
+Polish space this decomposition is unique, the Cantor–Bendixson theorem
 ({prf:ref}`thm-cantor-bendixson` and {prf:ref}`rem-cantor-bendixson-history`).
 Together they show that an uncountable closed subset of a Polish space contains a
 copy of $2^{\mathbb{N}}$ and so has the cardinality of the continuum
@@ -25,8 +25,8 @@ ternary Cantor set, which is homeomorphic to the Cantor space
 {prf:ref}`thm-cantor-set-ternary` and {prf:ref}`thm-cantor-set-homeomorphic`), as
 the Cantor space is to its own countable power
 ({prf:ref}`prop-cantor-space-power`). Every nonempty compact metrizable
-space is a continuous image of the Cantor space, by the theorem of Hausdorff and
-Alexandroff ({prf:ref}`thm-hausdorff-alexandroff`).
+space is a continuous image of the Cantor space, by the
+Hausdorff–Alexandroff theorem ({prf:ref}`thm-hausdorff-alexandroff`).
 
 In this entry no separation axiom is assumed unless it is stated. A set is
 *countable* if it is finite or countably infinite. For a subset $A$ of a
@@ -50,11 +50,10 @@ $\operatorname{diam}(\emptyset)=0$ ({prf:ref}`def-bounded-set`).
 
 Let $X$ be a topological space, $C\subseteq X$ and $x\in X$. The point $x$ is an
 *accumulation point* of $C$ if every neighbourhood of $x$ contains a point of
-$C$ different from $x$. The point $x$ is *isolated* in $X$ if $\{x\}$ is open
-(Exercise 4.20 of {cite}`Kechris1995`). A point of $X$ that is not isolated is a
+$C$ different from $x$. The point $x$ is *isolated* in $X$ if $\{x\}$ is open. A point of $X$ that is not isolated is a
 *limit point* of $X$; thus $x$ is a limit point of $X$ if and only if it is an
 accumulation point of $X$, that is, every neighbourhood of $x$ contains a point
-different from $x$ (Section 6.A of {cite}`Kechris1995`).
+different from $x$.
 :::
 
 :::{prf:definition} Preperfect set
@@ -72,8 +71,7 @@ preperfect.
 :label: def-perfect-set
 
 A subset $C$ of a topological space $X$ is *perfect* if it is closed and
-preperfect, that is, closed and without isolated points in the relative topology
-(Section 6.A of {cite}`Kechris1995`). The space $X$ is *perfect* if $X$ is a
+preperfect, that is, closed and without isolated points in the relative topology. The space $X$ is *perfect* if $X$ is a
 perfect subset of itself, that is, if no point of $X$ is isolated. The empty set
 is perfect: a perfect set is not required to be nonempty.
 :::
@@ -209,8 +207,7 @@ $a\in\beta$, are the *children* of $A_s$. The scheme is
    $x\in\beta^{\mathbb{N}}$.
 
 A disjoint antitone $2$-scheme is a *Cantor scheme*, and a disjoint antitone
-$\mathbb{N}$-scheme a *Lusin scheme*
-(Definitions 6.1 and 7.5 of {cite}`Kechris1995`).
+$\mathbb{N}$-scheme a *Lusin scheme*.
 :::
 
 :::{prf:definition} Induced map of a scheme
@@ -226,7 +223,7 @@ $f(x)\in\bigcap_nA_{x|n}$, chosen once and for all. Thus $f(x)\in A_{x|n}$ for a
 $x\in D$ and $n\in\mathbb{N}$. When $(X,d)$ is a metric space and the scheme has
 vanishing diameter, $\bigcap_nA_{x|n}=\{f(x)\}$ for every $x\in D$, since the
 intersection has diameter at most $\operatorname{diam}(A_{x|n})$ for every $n$; in
-this case $f$ is the associated map (Section 7.C of {cite}`Kechris1995`).
+this case $f$ is the associated map.
 :::
 
 :::{prf:proposition}
@@ -264,8 +261,8 @@ $u\in\overline{A_{x|n+1}}\subseteq A_{x|n}$. Hence $u\in\bigcap_nA_{x|n}$ and
 $x\in D$.
 :::
 
-{prf:ref}`prop-induced-map`(2) and (3) together give, for Lusin schemes,
-Proposition 7.6(i) of {cite}`Kechris1995`; here the injectivity needs only that
+By {prf:ref}`prop-induced-map`(2) and (3) the induced map of a Lusin scheme of vanishing
+diameter is continuous and injective; the injectivity needs only that
 the scheme is disjoint.
 
 :::{prf:theorem}
@@ -276,8 +273,7 @@ set. There is a continuous injection $f\colon2^{\mathbb{N}}\to X$ with
 $f(2^{\mathbb{N}})\subseteq C$, and every continuous injection
 $f\colon2^{\mathbb{N}}\to X$ is a homeomorphism of $2^{\mathbb{N}}$ onto the closed
 set $f(2^{\mathbb{N}})$. In particular, every nonempty perfect Polish space
-contains a homeomorphic copy of $2^{\mathbb{N}}$
-(Theorem 6.2 of {cite}`Kechris1995`).
+contains a homeomorphic copy of $2^{\mathbb{N}}$.
 :::
 
 :::{prf:proof}
@@ -294,10 +290,9 @@ diameter, as $\operatorname{diam}(C_{x|n})\leq2^{-n}$ for $n\geq1$. By
 {prf:ref}`prop-induced-map`(2) and (3) its induced map
 $f\colon2^{\mathbb{N}}\to X$ is a continuous injection, with
 $f(x)\in C_{x|0}=C$ for every $x$.
-The space $2^{\mathbb{N}}$ is compact (Section 4.B of {cite}`Kechris1995`) and $X$ is
+The space $2^{\mathbb{N}}$ is compact and $X$ is
 Hausdorff, so a continuous injection $f\colon2^{\mathbb{N}}\to X$ is a
-homeomorphism onto its image, which is compact and hence closed
-(Proposition 4.1 of {cite}`Kechris1995`). The last assertion is the case $C=X$.
+homeomorphism onto its image, which is compact and hence closed. The last assertion is the case $C=X$.
 :::
 
 :::{prf:theorem} Cantor–Bendixson theorem in second countable spaces
@@ -309,7 +304,7 @@ perfect set $D$ with $F=V\cup D$.
 :::
 
 :::{prf:proof}
-The argument is that of the proof of (Theorem 6.4 of {cite}`Kechris1995`). Let
+Let
 $(U_n)_{n\in\mathbb{N}}$ be a countable basis of $X$, let $W$ be the union of the
 sets $U_n$ for which $U_n\cap F$ is countable, and put $V=W\cap F$ and
 $D=F\setminus W$. Then $V$ is a countable union of countable sets, hence
@@ -339,12 +334,11 @@ otherwise $F=V$ would be countable.
 
 Let $X$ be a Polish space. There are a perfect set $P\subseteq X$ and a countable
 open set $C\subseteq X$ with $X=P\cup C$ and $P\cap C=\emptyset$, and they are
-unique (Theorem 6.4 of {cite}`Kechris1995`).
+unique.
 :::
 
 :::{prf:proof}
-A separable metrizable space is second countable
-(Section 1.B of {cite}`Kechris1995`), so
+A separable metrizable space is second countable, so
 {prf:ref}`thm-cantor-bendixson-second-countable`, applied to $F=X$, gives a
 countable set $V$ and a perfect set $D$ with $X=V\cup D$. Put $P=D$ and
 $C=X\setminus D$: then $C$ is open, as $D$ is closed, and countable, as
@@ -367,15 +361,11 @@ $C=X\setminus P=X\setminus P_1=C_1$.
 :::{prf:remark}
 :label: rem-cantor-bendixson-history
 
-In a letter to Cantor, Bendixson stated that if $P$ is a set of points of a
+For derived sets the theorem takes the following form. If $P$ is a set of points of a
 Euclidean space whose derived set $P'$ (the set of accumulation points of $P$) is
-uncountable, then $P'$ can be written in exactly one way as $P'=R\cup S$, where
-$S$ is perfect, $R$ is countable, and some iterated derived set $R^{(\Gamma)}$, for
-an ordinal $\Gamma$ of Cantor's first or second number class, is empty. He proved
-it for sets of real numbers, saying that the general case is entirely analogous,
-and he reported that Cantor had already found the decomposition of $P'$ into a
-perfect set and a countable set, but not that some countable iterate of the
-derived set of $R$ is empty (p. 419 of {cite}`Bendixson1883`).
+uncountable, then $P'$ can be written in exactly one way as the union $P'=R\cup S$ of
+disjoint sets, where
+$S$ is perfect and $R$ is countable.
 :::
 
 :::{prf:corollary}
@@ -384,11 +374,11 @@ derived set of $R$ is empty (p. 419 of {cite}`Bendixson1883`).
 Let $X$ be a Polish space and $F\subseteq X$ an uncountable closed set. Then $F$
 contains a homeomorphic copy of $2^{\mathbb{N}}$. In particular, every uncountable
 Polish space contains a homeomorphic copy of $2^{\mathbb{N}}$, and so has
-cardinality $2^{\aleph_0}$ (Corollary 6.5 of {cite}`Kechris1995`).
+cardinality $2^{\aleph_0}$.
 :::
 
 :::{prf:proof}
-The space $X$ is second countable (Section 1.B of {cite}`Kechris1995`), so $F$ contains
+The space $X$ is second countable, so $F$ contains
 a nonempty perfect set $D$ by {prf:ref}`cor-perfect-subset-closed`. By
 {prf:ref}`thm-perfect-cantor` there is a continuous injection
 $f\colon2^{\mathbb{N}}\to X$ with $f(2^{\mathbb{N}})\subseteq D\subseteq F$, and $f$
@@ -427,7 +417,7 @@ $C_{n+1}\subseteq C_n$, applying the two maps gives $C_{n+2}\subseteq C_{n+1}$.
 The maps $x\mapsto x/3$ and $x\mapsto(2+x)/3$ are homeomorphisms of $\mathbb{R}$,
 so they send closed sets to closed sets, and $C_n$ is closed by induction.
 (2) $C$ is an intersection of closed subsets of $[0,1]$, so it is closed and
-bounded, hence compact (Section 4.A of {cite}`Kechris1995`).
+bounded, hence compact.
 (3) If $x\in C$, then $x/3\in[0,1]=C_0$ and $x/3\in C_{n+1}$ for every $n$, so
 $x/3\in C$, and likewise $(2+x)/3\in C$. Conversely, let $y\in C$. If
 $y\leq1/3$, then for every $n$ the point $y$ of
@@ -445,8 +435,7 @@ $1/4=(3/4)/3$ and $3/4=(2+1/4)/3$) for every $n$.
 For a sequence $a=(a_i)_{i\in\mathbb{N}}$ of digits $a_i\in\{0,1,2\}$, put
 $\langle a\rangle=\sum_{i=0}^{\infty}a_i3^{-(i+1)}$. A real number $x$ belongs to
 the Cantor set $C$ if and only if $x=\langle a\rangle$ for a sequence $a$ of digits
-in $\{0,2\}$, and this sequence is unique. Compare Exercise 3.4 of
-{cite}`Kechris1995`, where the Cantor set is defined by these expansions.
+in $\{0,2\}$, and this sequence is unique. Elsewhere the Cantor set is defined by these expansions.
 :::
 
 :::{prf:proof}
@@ -479,7 +468,7 @@ so $\langle a\rangle\neq\langle b\rangle$.
 
 The map $h\colon2^{\mathbb{N}}\to C$,
 $h(y)=\sum_{i=0}^{\infty}2y(i)3^{-(i+1)}$, is a homeomorphism of the Cantor space
-onto the Cantor set (Exercise 3.4 of {cite}`Kechris1995`).
+onto the Cantor set.
 :::
 
 :::{prf:proof}
@@ -487,17 +476,15 @@ The map $y\mapsto(2y(i))_{i\in\mathbb{N}}$ is a bijection of $2^{\mathbb{N}}$ on
 the set of sequences of digits in $\{0,2\}$, so $h$ is a bijection of
 $2^{\mathbb{N}}$ onto $C$ by {prf:ref}`thm-cantor-set-ternary`. If $y|n=z|n$,
 then $|h(y)-h(z)|\leq\sum_{i\geq n}2\cdot3^{-(i+1)}=3^{-n}$, so $h$ is continuous.
-As $2^{\mathbb{N}}$ is compact (Section 4.B of {cite}`Kechris1995`) and $C$ is
-Hausdorff, the continuous bijection $h$ is a homeomorphism
-(Proposition 4.1 of {cite}`Kechris1995`).
+As $2^{\mathbb{N}}$ is compact and $C$ is
+Hausdorff, the continuous bijection $h$ is a homeomorphism.
 :::
 
 :::{prf:proposition}
 :label: prop-cantor-space-power
 
 The Cantor space $2^{\mathbb{N}}$ is homeomorphic to the product
-$(2^{\mathbb{N}})^{\mathbb{N}}$ of countably many copies of itself
-(proof of Theorem 4.18 of {cite}`Kechris1995`).
+$(2^{\mathbb{N}})^{\mathbb{N}}$ of countably many copies of itself.
 :::
 
 :::{prf:proof}
@@ -517,8 +504,7 @@ The map $\varphi\colon2^{\mathbb{N}}\to[0,1]$,
 $\varphi(x)=\sum_{i=0}^{\infty}x(i)2^{-(i+1)}$, is continuous and surjective. The
 map $(2^{\mathbb{N}})^{\mathbb{N}}\to[0,1]^{\mathbb{N}}$,
 $(x_m)_m\mapsto(\varphi(x_m))_m$, is continuous and surjective too. So the Hilbert
-cube $[0,1]^{\mathbb{N}}$ is a continuous image of $2^{\mathbb{N}}$
-(proof of Theorem 4.18 of {cite}`Kechris1995`).
+cube $[0,1]^{\mathbb{N}}$ is a continuous image of $2^{\mathbb{N}}$.
 :::
 
 :::{prf:proof}
@@ -534,7 +520,7 @@ gives the last claim.
 :label: thm-hausdorff-alexandroff
 
 Every nonempty compact metrizable space is a continuous image of the Cantor space
-$2^{\mathbb{N}}$ (Satz VII, p. 563 of {cite}`Alexandroff1927`; Theorem 4.18 of {cite}`Kechris1995`).
+$2^{\mathbb{N}}$.
 :::
 
 :::{prf:proof}
@@ -551,7 +537,7 @@ $x\mapsto g(r(x))$ is continuous, and its image is $g(F)=X$.
 :label: cor-images-of-cantor-space
 
 A nonempty Hausdorff space is a continuous image of $2^{\mathbb{N}}$ if and only if
-it is compact and metrizable (p. 567 of {cite}`Alexandroff1927`).
+it is compact and metrizable.
 :::
 
 :::{prf:proof}
@@ -560,6 +546,63 @@ Compact metrizable spaces are continuous images of $2^{\mathbb{N}}$ by
 metrizable, and so is every Hausdorff space that is a continuous image of it, by
 {prf:ref}`thm-compact-metrizable`(2).
 :::
+
+% history
+
+Cantor was led to derived sets in 1872 by the uniqueness problem for trigonometric series
+{cite:p}`Cantor1872`. In 1883, in the fifth part of the study of linear sets of points, Cantor
+defined perfect sets as the sets that are equal to their derived set, and gave in a note the set
+of {prf:ref}`def-cantor-set`, described by the ternary expansions of
+{prf:ref}`thm-cantor-set-ternary`, as a perfect set that is dense in no interval
+{cite:p}`Cantor1883`. Nowhere dense sets of a similar construction had appeared in a paper of
+Smith on Riemann's integral {cite:p}`Smith1875`.
+
+In the same work of 1883 Cantor asserted that an uncountable derived set $P'$ is the union, in
+exactly one way, of a perfect set $S$ and a set $R$ some iterated derived set of which, of
+finite or countable order, is empty. Bendixson answered with a letter, printed in the same year
+{cite:p}`Bendixson1883`. It gives an example in which no iterated derived set of $R$ is empty,
+and proves the corrected theorem: $R$ is countable, and some iterated derived set of $R$, of
+finite or countable order, is disjoint from $R$. The proof is written out for sets of real
+numbers; the case of Euclidean spaces is said to be analogous. Bendixson reports that Cantor had
+already found the decomposition into a perfect set and a countable set, as in
+{prf:ref}`rem-cantor-bendixson-history`, but not yet the statement on the derived sets of $R$.
+In the sixth part of the study, printed in 1884, Cantor took the correction into account and
+proved that every nonempty perfect set of real numbers has the power of the continuum, so that
+an infinite closed set of real numbers is either countable or of that power
+{cite:p}`Cantor1884`; a paper in *Acta Mathematica* is devoted to the same result
+{cite:p}`Cantor1884Acta`.
+
+Lindelöf proved the decomposition in 1905 without transfinite numbers, by means of the
+condensation points of a set, all neighbourhoods of which contain uncountably many of its points
+{cite:p}`Lindelof1905`. The proof of {prf:ref}`thm-cantor-bendixson-second-countable` is of this
+kind. Hausdorff carried the theorem on the power of perfect sets over to complete metric spaces
+in 1914. Its proof builds inside the given set a set of points indexed by the sequences of two
+digits, by repeated splitting into two closed sets, as in {prf:ref}`thm-perfect-cantor`.
+Hausdorff called such sets dyadic, showed that any two of them are homeomorphic, with Cantor's
+set as an example, and showed that every compact perfect subset of a metric space all of whose
+components are points is dyadic (Chapter VIII, Section 9 of {cite}`Hausdorff1914`). Brouwer had
+studied the structure of perfect sets in 1910 {cite:p}`Brouwer1910Perfekte`; Engelking credits
+Brouwer with this characterisation of the Cantor set (Exercise 6.2.A(c) of
+{cite}`Engelking1989`).
+
+The question which uncountable sets contain a nonempty perfect set was pursued beyond the closed
+sets. Young proved in 1903 that an uncountable $G_\delta$ set on the line has the power of the
+continuum {cite:p}`Young1903`, and in 1916 Hausdorff {cite:p}`Hausdorff1916` and Alexandroff
+{cite:p}`Alexandroff1916` treated all Borel sets.
+
+{prf:ref}`thm-hausdorff-alexandroff` dates from 1927, when both Hausdorff, in the second edition
+of the book {cite:p}`Hausdorff1927`, and Alexandroff published proofs
+{cite:p}`DreherSamuel2014`. Alexandroff showed that every compact metrizable space is a
+continuous image of a bounded, closed and nowhere dense set of real numbers (Satz VII, p. 563 of
+{cite}`Alexandroff1927`), and concluded that the compact metrizable spaces are exactly the
+Hausdorff continuous images of Cantor's set, as in {prf:ref}`cor-images-of-cantor-space` (p. 567
+of {cite}`Alexandroff1927`). The proof given here, which passes through the Hilbert cube, is the
+one in the book of Kechris (Theorem 4.18 of {cite}`Kechris1995`).
+
+The text follows Kechris {cite:p}`Kechris1995`, whose Cantor schemes and Lusin schemes are the
+families of sets of {prf:ref}`def-scheme`. There the decomposition is proved for Polish spaces;
+{prf:ref}`thm-cantor-bendixson-second-countable` gives its existence in every second countable
+space.
 
 % formalisation-note
 

@@ -9,6 +9,8 @@ As in Definitions~\ref{def:neighbourhood} and~\ref{def:distance-to-set}, a neigh
 
 \begin{definition}[Thickening]\label{def:thickening}
 \uses{def:distance-to-set}
+\source{\cite[Section~4.1, p.~249]{Engelking1989};
+  \cite[Chapter~I.5, Definition~5.30]{BridsonHaefliger1999}}
 Let $X$ be a pseudometric space and $A\subseteq X$ a nonempty set. For $\delta>0$ the \emph{open $\delta$-thickening} of $A$ is
 \[
 B(A,\delta)=\{x\in X:d(x,A)<\delta\},
@@ -17,8 +19,7 @@ and for $\delta\ge0$ the \emph{closed $\delta$-thickening} of $A$ is
 \[
 B[A,\delta]=\{x\in X:d(x,A)\le\delta\}.
 \]
-The thickenings of the empty set are empty. The set $B(A,\delta)$ is called the $\delta$-ball about $A$ in \cite[Section~4.1, p.~249]{Engelking1989}, and the $\delta$-neighbourhood of $A$ in
-\cite[Chapter~I.5, Definition~5.30]{BridsonHaefliger1999}.
+The thickenings of the empty set are empty. The set $B(A,\delta)$ is also called the \emph{$\delta$-ball about $A$} or the \emph{$\delta$-neighbourhood of $A$}.
 \end{definition}
 
 \begin{proposition}[Thickenings]\label{prop:thickenings}
@@ -82,11 +83,11 @@ $\varepsilon\in S$. For $\delta=0$ we have $B[A,0]=\overline{A}$ (Proposition~\r
 
 \begin{theorem}[Thickenings of compact sets]\label{thm:compact-thickenings}
 \uses{def:thickening, def:compact-space, def:neighbourhood, def:continuous-map, def:filter-convergence, def:locally-compact-space}
+\source{\cite[Corollary~4.1.14]{Engelking1989}}
 Let $X$ be a pseudometric space and $K\subseteq X$ a compact set.
 \begin{enumerate}
 \item If $F\subseteq X$ is closed and disjoint from $K$, there is $\delta>0$ such that $B[K,\delta]$ and $B[F,\delta]$ are disjoint.
-\item If $U\subseteq X$ is open and $K\subseteq U$, there is $\delta>0$ with $B[K,\delta]\subseteq U$. So the sets $B(K,\delta)$ with $\delta>0$ form a fundamental system of neighbourhoods of $K$, and so do the sets $B[K,\delta]$ with $\delta>0$
-\cite[Corollary~4.1.14]{Engelking1989}.
+\item If $U\subseteq X$ is open and $K\subseteq U$, there is $\delta>0$ with $B[K,\delta]\subseteq U$. So the sets $B(K,\delta)$ with $\delta>0$ form a fundamental system of neighbourhoods of $K$, and so do the sets $B[K,\delta]$ with $\delta>0$.
 \item Let $K$ be nonempty, and let $f\colon I\to X$ be a map of a set $I$ with a filter $\mathcal{F}$. Then $f^{-1}(U)\in\mathcal{F}$ for every neighbourhood $U$ of $K$ if and only if $i\mapsto d(f(i),K)$ converges to $0$ along $\mathcal{F}$.
 \item Let $Y$ be a pseudometric space, $f\colon X\to Y$ a map that is continuous at every point of $K$, and $U\subseteq Y$ an open set with $f(K)\subseteq U$. Then there are $\varepsilon>0$ and a neighbourhood $V$ of $K$ with
 $B(f(V),\varepsilon)\subseteq U$.
@@ -132,13 +133,14 @@ closed and bounded (Proposition~\ref{prop:thickenings}), so it is compact (Theor
 
 \begin{proposition}[Thickened indicator functions]\label{prop:thickened-indicator}
 \uses{def:thickening, def:lipschitz-map}
+\source{\cite[Section~1, p.~8, (1.1)]{Billingsley1999}}
 Let $X$ be a pseudometric space, $A\subseteq X$ a nonempty set and $\delta>0$. The function
 \[
 \varphi_{A,\delta}\colon X\to[0,1],\qquad\varphi_{A,\delta}(x)=\max\Bigl(0,1-\frac{d(x,A)}{\delta}\Bigr),
 \]
 has the following properties.
 \begin{enumerate}
-\item It is $\frac1\delta$-Lipschitz. It is equal to $1$ on $\overline{A}$ and equal to $0$ outside $B(A,\delta)$. So $1_{\overline{A}}\le\varphi_{A,\delta}\le1_{B(A,\delta)}$ for the indicator functions \cite[Section~1, p.~8, (1.1)]{Billingsley1999}.
+\item It is $\frac1\delta$-Lipschitz. It is equal to $1$ on $\overline{A}$ and equal to $0$ outside $B(A,\delta)$. So $1_{\overline{A}}\le\varphi_{A,\delta}\le1_{B(A,\delta)}$ for the indicator functions.
 \item If $\emptyset\ne A\subseteq A'$ and $\delta\le\delta'$, then $\varphi_{A,\delta}\le\varphi_{A',\delta'}$.
 \item If $(\delta_n)$ is a sequence of positive real numbers with $\delta_n\to0$, then $\varphi_{A,\delta_n}(x)\to1_{\overline{A}}(x)$ for every $x\in X$. The indicator functions of $B(A,\delta_n)$ and of $B[A,\delta_n]$ converge to $1_{\overline{A}}$ in the same way.
 \end{enumerate}
@@ -187,6 +189,19 @@ Proposition~\ref{prop:closed-thickenings}(2).
 separated, and none of the thickenings of the line is contained in the complement of the hyperbola.
 \end{enumerate}
 \end{example}
+
+\history
+
+The thickenings of a set measure how far another set is from it. In this way they lie behind the distance that Hausdorff defined in 1914 for the sets of a metric space
+\cite[Chapter~VIII, \S6, p.~293]{Hausdorff1914}: two sets are close if each of them lies in a small thickening of the other
+(Section~\ref{sec:hausdorff-distance}). Bridson and Haefliger define the distance by the open thickenings, which they call
+neighbourhoods \cite[Chapter~I.5, Definition~5.30]{BridsonHaefliger1999}.
+
+Engelking calls the open thickening of a set a ball about the set, and proves that every neighbourhood of a compact set contains one
+\cite[Section~4.1, p.~249, and Corollary~4.1.14]{Engelking1989}. The functions of Proposition~\ref{prop:thickened-indicator} are used in
+probability theory, where Billingsley shows with them that a probability measure on a metric space is determined by the integrals of the bounded
+uniformly continuous functions \cite[Section~1, p.~8]{Billingsley1999}. The word thickening, the statements on
+intersections and the positively separated sets follow Mathlib.
 
 % formalisation-note
 

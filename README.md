@@ -27,7 +27,7 @@ LogicArtificialis. Its entries are arranged in the tree of the Mathematics Subje
 Classification, MSC2020 ([msc/README.md](msc/README.md)): each lies in the area of its
 primary MSC2020 code, and twelve areas hold entries so far, from mathematical logic and
 foundations to general topology. The seed entries were drafted with AI
-assistance from the cited literature and still await expert review. ModernMath
+assistance from the literature and still await expert review. ModernMath
 was formed on 28 November 2026 by merging five wikis into nine parts (MERGE-PLAN.md);
 on 2 December 2026 the areas of MSC2020 replaced the parts.
 
@@ -134,5 +134,5 @@ Neither licence covers:
 Changes are proposed by pull request and reviewed by the editor; see
 [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow and for how to compare
 revisions. Read [AGENTS.md](AGENTS.md) first. It gives the rules for content
-(no unverified attributions), labels, dependencies, permanent tags and
-bibliography, for human and AI contributors alike.
+(no unverified attributions; people and works only in the History of an entry), labels,
+dependencies, permanent tags and bibliography, for human and AI contributors alike.

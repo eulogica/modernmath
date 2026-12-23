@@ -1,20 +1,26 @@
 (sec-fixed-torus-conjugacy)=
 # Conjugacy of minimal homeomorphisms of the infinite torus
 
-*By LogicArtificialis.*
-
-How complicated is it to decide whether two minimal homeomorphisms of a prescribed compact space are topologically conjugate? A conjugacy is determined by the image of one point, because that point has dense orbit. On the infinite torus, deciding whether such an image exists already has the universal degree for orbit equivalence relations of Polish group actions. Vejnar suggested this phase space in 2024 (slide 14 of {cite}`vejnarHowComplexTopological2024`) and asked explicitly for its degree (Question 1.2 of {cite}`vejnarClassificationComplexityChaotic2026`). The result and the fixed-torus construction below are due to LogicArtificialis (Theorem 1.1 of {cite}`LogicArtificialisFixedTorus2026`).
+How complicated is it to decide whether two minimal homeomorphisms of a prescribed compact space
+are topologically conjugate? A conjugacy is determined by the image of one point, because that
+point has dense orbit. On the infinite torus, deciding whether such an image exists already has
+the universal degree for orbit equivalence relations of Polish group actions.
 
 Let $\mathbb T=\mathbb R/\mathbb Z$ and give $A=\mathbb T^{\mathbb N}$ the product topology. A homeomorphism $T$ of $A$ is minimal when each of its orbits is dense ({prf:ref}`def-minimal`). Two such maps $T$ and $U$ are conjugate if a homeomorphism $h$ of $A$ satisfies $hT=Uh$. We write $E_{\min}(A)$ for this equivalence relation, and $E_{\mathrm{orb}}$ for the universal Polish group orbit relation of {prf:ref}`thm-universal-orbit-er`, up to Borel bireducibility ({prf:ref}`def-borel-reduction`).
 
-We encode a compact metric space inside one fibre of a torus quotient. Regular points of the quotient have unique lifts. In an exceptional fibre, a further circle map records the encoded space as the set where particular intervals have length zero. Repeating the quotient along an orbit makes these fibres intrinsic to the dynamics. In the other direction, a homeomorphism of the compacta has to lift through the entire construction. Finite permutations of increasingly fine samples produce the required lift. Dai, Deng, Shi, Wu and Yang use equal-measure partitions and finite permutations to obtain universality for minimal systems on variable spaces (Theorem 1.1 and Lemma 3.6 of {cite}`daiBorelComplexityConjugacy2026`). Peng gives a reduction from equality modulo $c_0$ on the two-torus (Theorems 6.9 and 6.10 of {cite}`pengAnticlassificationTheoremMinimal2025`).
+We encode a compact metric space inside one fibre of a torus quotient. Regular points of the
+quotient have unique lifts. In an exceptional fibre, a further circle map records the encoded
+space as the set where particular intervals have length zero. Repeating the quotient along an
+orbit makes these fibres intrinsic to the dynamics. In the other direction, a homeomorphism of
+the compacta has to lift through the entire construction. Finite permutations of increasingly
+fine samples produce the required lift.
 
 Throughout, $D=[0,1]^{\mathbb N}$ is equipped with the product Lebesgue measure and the metric $d(v,w)=\sum_{n\ge1}2^{-n}|v_n-w_n|$. Its Vietoris hyperspace of non-empty compact subsets, denoted by $\mathcal K(D)$, parametrises all non-empty compact metric spaces up to homeomorphism. For $j\geq1$ let $V_j$ index the grid of points whose first $j$ coordinates belong to $\{0,2^{-j},\ldots,1\}$ and whose remaining coordinates equal $1/2$. Write its nodes as $v_{j,i}$, $i\in V_j$. These grids are nested.
 
 :::{prf:lemma} Matching finite samples
 :label: lem-fixed-torus-grid-matching
 
-Put $\iota(x)=(0,x_1,x_2,\ldots)$ in $D$. Every homeomorphism $\iota(K)\to\iota(L)$, with $K,L\in\mathcal K(D)$, extends to a measure-preserving homeomorphism $H$ of $D$ (Section 2 of {cite}`LogicArtificialisFixedTorus2026`). For any such extension there are permutations $p_j$ of $V_j$ satisfying
+Put $\iota(x)=(0,x_1,x_2,\ldots)$ in $D$. Every homeomorphism $\iota(K)\to\iota(L)$, with $K,L\in\mathcal K(D)$, extends to a measure-preserving homeomorphism $H$ of $D$. For any such extension there are permutations $p_j$ of $V_j$ satisfying
 $$
 \max_{i\in V_j}d(Hv_{j,i},v_{j,p_j(i)})\longrightarrow0.
 $$
@@ -23,7 +29,11 @@ $$
 
 :::{prf:proof}
 
-The face $\{0\}\times [0,1]^{\mathbb N}$ is null. It is also a $Z$-set, since the identity of the cube can be approximated uniformly by maps missing the face, by moving the first coordinate off zero. Every closed subset of this face is a null $Z$-set, so the extension theorem of Oxtoby and Prasad applies to the given homeomorphism (Theorem 4 of {cite}`oxtobyHomeomorphicMeasuresHilbert1978`).
+The face $\{0\}\times [0,1]^{\mathbb N}$ is null. It is also a $Z$-set, since the identity of
+the cube can be approximated uniformly by maps missing the face, by moving the first coordinate
+off zero. Every closed subset of this face is a null $Z$-set. A homeomorphism between two null
+$Z$-sets of $D$ extends to a measure-preserving homeomorphism of $D$; this is given here without
+proof, and it applies to the given homeomorphism.
 
 Divide each of the first $j$ unit intervals into $2^j+1$ Borel intervals of equal length, assigning endpoints to one of the neighbours. Associate the interval numbered $r$, starting at zero, with the grid coordinate $r2^{-j}$. Their products, with arbitrary tail coordinates, form a partition $(B_{j,i})_{i\in V_j}$ into cells of equal measure. Put $\varepsilon_j=\max_i\sup_{x\in B_{j,i}}d(x,v_{j,i})$. The mesh of the first $j$ coordinate partitions and the total metric weight of the tail both tend to zero, so $\varepsilon_j\to0$.
 
@@ -42,7 +52,7 @@ One can also prescribe a translation $R_\beta$ of a finite or countably
 infinite torus $K$ and an angle $\alpha\in\mathbb T$ provided that
 $(x,z)\mapsto (x+\alpha,z+\beta)$ is minimal on $\mathbb T\times K$.
 Then $M=\mathbb T\times Y$ can be chosen so that $P$ fixes the first coordinate, $S$ induces $x\mapsto x+\alpha$ there,
-and $S\times R_\beta$ is both minimal and uniformly rigid (Section 3 of {cite}`LogicArtificialisFixedTorus2026`).
+and $S\times R_\beta$ is both minimal and uniformly rigid.
 
 :::
 
@@ -81,8 +91,8 @@ put $H_\phi(x,y)=(x,\phi(x)y)$. Let $\mathcal C$ be the closure of
 $\{H_\phi^{-1}RH_\phi:\phi\in C(\mathbb T,G)\}$ in $\operatorname{Homeo}(M)$.
 It is a non-empty Baire space, since it is closed in a Polish group.
 Every member covers $x\mapsto x+\alpha$ and commutes with $P$.
-We give the elementary circle version of the minimal skew-product
-construction of Glasner and Weiss (Theorem 1 of {cite}`GlasnerWeiss1979MinimalSkewProducts`), retaining the auxiliary
+We give an elementary version, over the circle, of the general
+construction of minimal skew products, retaining the auxiliary
 rotation throughout.
 
 For a non-empty open set $U\subset M\times K$, let $\mathcal E_U$ consist
@@ -148,7 +158,7 @@ Suppose $L:U\to V$ is an affine surjection between full-dimensional
 compact convex polytopes of dimensions $m\geq d$ in their affine
 hulls. For each $\epsilon>0$ there is a homeomorphism
 $\Psi:U\to V\times I^{m-d}$ with
-$\|\pi_V\Psi-L\|_\infty<\epsilon$ (Section 4 of {cite}`LogicArtificialisFixedTorus2026`).
+$\|\pi_V\Psi-L\|_\infty<\epsilon$.
 
 :::
 
@@ -196,7 +206,7 @@ $$
 \sup_{k,l,t,z} d_C\!\left(g_{j,k,l}(t)z,\,
  A_0\big((1-t)\nu_{j,k}(z)+t\nu_{j+1,l}(z)\big)\right)\longrightarrow0 .
 $$
-All paths at level $j$ act on a common finite initial cube. The paths at level one can be preceded by finite-coordinate isotopies from the identity to each $g_{1,k}$ (Section 4 of {cite}`LogicArtificialisFixedTorus2026`).
+All paths at level $j$ act on a common finite initial cube. The paths at level one can be preceded by finite-coordinate isotopies from the identity to each $g_{1,k}$.
 
 :::
 
@@ -344,7 +354,7 @@ We next collapse a Hilbert cube inside a torus. The regular part of the quotient
 
 Let $P=\prod_j\operatorname{Sym}(V_j)$ act continuously on a compact metric space $M$ with a free orbit $O=Pu$, and put $V=\mathbb T^{\mathbb N}$. There is a continuous surjection $q:M\times V\to M\times V$ preserving the first coordinate. Its only non-singleton fibres lie over $O\times\{0\}$. Their union identifies with $P\times\mathcal P(D)$ over $p\mapsto(pu,0)$. For every neighbourhood $U$ of $O$, the map $q$ is a uniform limit of homeomorphisms preserving the $M$ coordinate agreeing with $q$ over $M\setminus U$.
 
-Suppose $H$ is a homeomorphism of $D$ and $p=(p_j)\in P$ satisfies $\max_i d(Hv_{j,i},v_{j,p_j(i)})\to0$. Then $(x,v)\mapsto(px,v)$ lifts through $q$ to a homeomorphism of $M\times V$ whose restriction to the exceptional fibres is $(k,\mu)\mapsto(pk,H_*\mu)$, where $H_*$ denotes pushforward of probability measures (Section 5 of {cite}`LogicArtificialisFixedTorus2026`).
+Suppose $H$ is a homeomorphism of $D$ and $p=(p_j)\in P$ satisfies $\max_i d(Hv_{j,i},v_{j,p_j(i)})\to0$. Then $(x,v)\mapsto(px,v)$ lifts through $q$ to a homeomorphism of $M\times V$ whose restriction to the exceptional fibres is $(k,\mu)\mapsto(pk,H_*\mu)$, where $H_*$ denotes pushforward of probability measures.
 
 :::
 
@@ -444,7 +454,7 @@ Such a model has an extension $(X,T)\to(B,R)$ with $X$ homeomorphic to
 $B$. The system is minimal. The fibres are its forward-asymptotic
 classes. For two models $q_1,q_2$, their extensions are conjugate if
 and only if, for some $p\in P$ and $c\in L$, there is a homeomorphism
-$H$ between the single-site domains satisfying $q_2H=A_{p,c}q_1$ (Section 6 of {cite}`LogicArtificialisFixedTorus2026`).
+$H$ between the single-site domains satisfying $q_2H=A_{p,c}q_1$.
 
 :::
 
@@ -477,8 +487,7 @@ homeomorphisms are arbitrarily close to the forgetful map in the
 metric of $X_F$. This proves that every finite-stage bonding map is a
 near-homeomorphism. In particular every finite stage is homeomorphic
 to $B$. Exhaust $\mathbb Z$ by increasing finite sets. Their inverse
-limit is $X=X_{\mathbb Z}$. Brown's inverse-limit theorem
-(Theorem 4 of {cite}`brownApplicationsApproximationTheorem1960`) gives $X\cong B$.
+limit is $X=X_{\mathbb Z}$. Brown's inverse-limit theorem gives $X\cong B$.
 
 Let $\pi:X\to B$ be projection. Then
 $$
@@ -525,25 +534,28 @@ corresponding formula for $H^{-1}$ supplies its inverse.
 :::{prf:lemma} A Borel choice of the torus phase space
 :label: lem-fixed-torus-borel-family
 
-Suppose that the quotients in {prf:ref}`prop-fixed-torus-orbit-repetition` are indexed by a standard Borel space. If their evaluation maps are Borel jointly in the parameter and the point, the resulting minimal systems can be represented by a Borel map into the homeomorphism group of a fixed infinite torus (Section 6 of {cite}`LogicArtificialisFixedTorus2026`).
+Suppose that the quotients in {prf:ref}`prop-fixed-torus-orbit-repetition` are indexed by a standard Borel space. If their evaluation maps are Borel jointly in the parameter and the point, the resulting minimal systems can be represented by a Borel map into the homeomorphism group of a fixed infinite torus.
 
 :::
 
 :::{prf:proof}
 
-For a parameter $a$ let $Q^a$ be its vertical coordinate map and let $X^a$ be the closed space of compatible lifts at all integer times defined in the preceding proof. The incidence condition is a countable conjunction of Borel equalities. Its sections are compact, and intersecting them with an open subset gives $\sigma$-compact sections. The Arsenin–Kunugui theorem (Theorem 18.18 of {cite}`Kechris1995`) therefore makes $a\mapsto X^a$ Borel for the Vietoris Borel structure. Embed their common compact ambient space in
-a Hilbert cube face $Q_0\times\{0\}\subset Q_0\times[0,1]$.
-All the $X^a$ are $Z$-sets there. By the extension theorem for null $Z$-sets (Theorem 4 of {cite}`oxtobyHomeomorphicMeasuresHilbert1978`), their copies form part of one
-$\operatorname{Homeo}(Q_0\times[0,1])$-orbit in the hyperspace.
-The stabiliser of a fixed copy is closed. The orbit map from the
-corresponding standard Borel coset space is injective and Borel,
-and has Borel inverse on its image by the Lusin–Souslin theorem ({prf:ref}`thm-lusin-souslin` and (Corollary 15.2 of {cite}`Kechris1995`)). A Borel coset section (Theorem 12.17 of {cite}`Kechris1995`) thus
-provides a Borel choice of homeomorphisms onto $X^a$. Transporting the
-displayed shift by these homeomorphisms gives a Borel family in the
-homeomorphism group of a fixed torus. Indeed the shift and its inverse
-are restrictions of fixed ambient homeomorphisms on the common
-fibre-product ambient space. Transported evaluation at each member of
-a fixed countable dense set is consequently Borel for both maps, and these evaluations generate the indicated Borel structure.
+For a parameter $a$ let $Q^a$ be its vertical coordinate map and let $X^a$ be the closed space
+of compatible lifts at all integer times defined in the preceding proof. The incidence condition
+is a countable conjunction of Borel equalities. Its sections are compact, and intersecting them
+with an open subset gives $\sigma$-compact sections. The Arsenin–Kunugui theorem therefore makes
+$a\mapsto X^a$ Borel for the Vietoris Borel structure. Embed their common compact ambient space
+in a Hilbert cube face $Q_0\times\{0\}\subset Q_0\times[0,1]$. All the $X^a$ are $Z$-sets there.
+By the extension theorem for null $Z$-sets, their copies form part of one
+$\operatorname{Homeo}(Q_0\times[0,1])$-orbit in the hyperspace. The stabiliser of a fixed copy
+is closed. The orbit map from the corresponding standard Borel coset space is injective and
+Borel, and has Borel inverse on its image by the Lusin–Souslin theorem
+({prf:ref}`thm-lusin-souslin`). A Borel coset section thus provides a Borel choice of
+homeomorphisms onto $X^a$. Transporting the displayed shift by these homeomorphisms gives a
+Borel family in the homeomorphism group of a fixed torus. Indeed the shift and its inverse are
+restrictions of fixed ambient homeomorphisms on the common fibre-product ambient space.
+Transported evaluation at each member of a fixed countable dense set is consequently Borel for
+both maps, and these evaluations generate the indicated Borel structure.
 
 :::
 
@@ -557,7 +569,7 @@ $$
 K\cong L\quad\Longleftrightarrow\quad
     T_K\text{ and }T_L\text{ are topologically conjugate}.
 $$
-Consequently $E_{\min}(A)\sim_B E_{\mathrm{orb}}$ (Theorem 1.1 of {cite}`LogicArtificialisFixedTorus2026`).
+Consequently $E_{\min}(A)\sim_B E_{\mathrm{orb}}$.
 
 :::
 
@@ -660,14 +672,20 @@ gives continuity of the inverse. This lifts $(\bar p,\mathrm{id})$
 for the single-site composites, so the global extensions are
 conjugate by the coordinatewise construction.
 
-By {prf:ref}`thm-zielinski-compact-homeomorphism` of Zielinski, homeomorphism on $\mathcal K(D)$ has the universal Polish group orbit degree (Theorem 1 of {cite}`Zielinski2016`). The reduction just constructed therefore gives $E_{\mathrm{orb}}\le_B E_{\min}(A)$. For the reverse inequality, equip $\operatorname{Homeo}(A)$ with the uniform topology on maps and inverses. Minimality is a $G_\delta$ condition: for each member $U$ of a countable open basis, finitely many integer translates of $U$ must cover $A$, and this condition is open by compactness. The conjugation action on this invariant Polish subspace has orbit relation $E_{\min}(A)$.
+By {prf:ref}`thm-zielinski-compact-homeomorphism`, homeomorphism on $\mathcal K(D)$ has the
+universal Polish group orbit degree. The reduction just constructed therefore gives
+$E_{\mathrm{orb}}\le_B E_{\min}(A)$. For the reverse inequality, equip $\operatorname{Homeo}(A)$
+with the uniform topology on maps and inverses. Minimality is a $G_\delta$ condition: for each
+member $U$ of a countable open basis, finitely many integer translates of $U$ must cover $A$,
+and this condition is open by compactness. The conjugation action on this invariant Polish
+subspace has orbit relation $E_{\min}(A)$.
 
 :::
 
 :::{prf:corollary} Equality modulo null sequences
 :label: cor-fixed-torus-null-sequences
 
-Equality modulo null sequences on $\mathbb R^{\mathbb N}$ is Borel reducible to conjugacy of minimal homeomorphisms of $\mathbb T^{\mathbb N}$ (Section 1 of {cite}`LogicArtificialisFixedTorus2026`).
+Equality modulo null sequences on $\mathbb R^{\mathbb N}$ is Borel reducible to conjugacy of minimal homeomorphisms of $\mathbb T^{\mathbb N}$.
 
 :::
 
@@ -676,3 +694,41 @@ Equality modulo null sequences on $\mathbb R^{\mathbb N}$ is Borel reducible to 
 The Banach space $c_0$ of real null sequences, with the supremum norm, is an abelian Polish group. Its addition action on $\mathbb R^{\mathbb N}$ with the product topology is continuous. Its orbits are exactly the classes for equality modulo null sequences. Apply {prf:ref}`thm-fixed-torus-conjugacy`.
 
 :::
+
+% history
+
+Rotations of the circle, and the homeomorphisms of the circle with a dense orbit, were
+classified by Poincaré by means of the rotation number, as Vejnar and Peng recall
+{cite:p}`vejnarClassificationComplexityChaotic2026, pengAnticlassificationTheoremMinimal2025`.
+For minimal homeomorphisms of other compact spaces no comparable classification is to be
+expected. Li and Peng proved that conjugacy of all minimal systems on compact metric spaces
+cannot be classified by countable structures, and they record a conjecture of Sabok, that this
+relation has the universal degree of Polish group actions (Section 1 of
+{cite}`daiBorelComplexityConjugacy2026`). The conjecture concerns systems whose phase spaces
+vary. A preprint of Dai, Deng, Shi, Wu and Yang of December 2026 proves it, by means of
+equal-measure partitions, Hall's theorem and finite permutations (Theorem 1.1 and Lemma 3.6 of
+{cite}`daiBorelComplexityConjugacy2026`).
+
+The question for a fixed space is due to Vejnar, who had proved with Bruin that conjugacy of all
+homeomorphisms of the Hilbert cube has the universal degree {cite:p}`BruinVejnar2023`. In a
+seminar talk of 2024 Vejnar suggested the infinite torus as phase space for minimal systems
+(slide 14 of {cite}`vejnarHowComplexTopological2024`), and then asked for the degree of
+conjugacy of its minimal homeomorphisms (Question 1.2 of
+{cite}`vejnarClassificationComplexityChaotic2026`). {prf:ref}`thm-fixed-torus-conjugacy` answers
+this question. The theorem, with the construction on the fixed torus, is due to
+LogicArtificialis, in a research manuscript of 11 December 2026 that has not been refereed
+{cite:p}`LogicArtificialisFixedTorus2026`. For the torus of dimension two, Peng had shown in a
+preprint of 2025 that equality modulo $c_0$ reduces to conjugacy of minimal homeomorphisms, so
+that they cannot be classified by countable structures (Theorems 6.9 and 6.10 of
+{cite}`pengAnticlassificationTheoremMinimal2025`); {prf:ref}`cor-fixed-torus-null-sequences` is
+the analogue for the infinite torus.
+
+The proof reduces from the homeomorphism relation of compact metric spaces, whose universality
+was proved by Zielinski in 2016 (Theorem 1 of {cite}`Zielinski2016`). The extension theorem for
+null $Z$-sets of the Hilbert cube is due to Oxtoby and Prasad (Theorem 4 of
+{cite}`oxtobyHomeomorphicMeasuresHilbert1978`), and the theorem on inverse limits to Brown
+(Theorem 4 of {cite}`brownApplicationsApproximationTheorem1960`). The method of
+{prf:ref}`lem-fixed-torus-symmetries`, which finds minimal skew products by the Baire category
+theorem, is that of Glasner and Weiss (Theorem 1 of
+{cite}`GlasnerWeiss1979MinimalSkewProducts`). The facts on Borel sets with compact sections and
+on Borel selectors are quoted from the book of Kechris {cite:p}`Kechris1995`.

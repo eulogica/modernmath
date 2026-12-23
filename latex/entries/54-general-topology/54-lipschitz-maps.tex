@@ -8,9 +8,10 @@ Quasi-isometries, for which the estimates need only hold up to an additive const
 
 \begin{definition}[Lipschitz map]\label{def:lipschitz-map}
 \uses{def:metric-space, def:metric-topology, def:neighbourhood, prop:induced-pseudometric}
+\source{\cite[Chapter~1, Section~1, p.~11]{BenyaminiLindenstrauss2000}}
 Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map and $K\ge0$ a real number.
 \begin{enumerate}
-\item The map $f$ is \emph{$K$-Lipschitz} if $d(f(x),f(x'))\le K\,d(x,x')$ for all $x,x'\in X$, and it is \emph{Lipschitz} if it is $K$-Lipschitz for some $K$ \cite[Chapter~1, Section~1, p.~11]{BenyaminiLindenstrauss2000}.
+\item The map $f$ is \emph{$K$-Lipschitz} if $d(f(x),f(x'))\le K\,d(x,x')$ for all $x,x'\in X$, and it is \emph{Lipschitz} if it is $K$-Lipschitz for some $K$.
 \item For $A\subseteq X$, the map $f$ is \emph{$K$-Lipschitz on $A$} if its restriction to $A$ is $K$-Lipschitz. It is \emph{locally Lipschitz} if every point of $X$ has a neighbourhood on which $f$ is Lipschitz.
 \item The map $f$ is \emph{$K$-antilipschitz} if $d(x,x')\le K\,d(f(x),f(x'))$ for all $x,x'\in X$, and it is \emph{antilipschitz} if it is $K$-antilipschitz for some $K$.
 \end{enumerate}
@@ -68,6 +69,7 @@ $\min(f,g)=-\max(-f,-g)$.
 
 \begin{theorem}[Extension of Lipschitz functions]\label{thm:lipschitz-extension}
 \uses{def:lipschitz-map}
+\source{\cite[Lemma~1.1(ii)]{BenyaminiLindenstrauss2000}}
 Let $X$ be a pseudometric space, $A\subseteq X$ a nonempty subset and $K\ge0$.
 \begin{enumerate}
 \item Let $f\colon A\to\mathbb{R}$ be $K$-Lipschitz. The formulas
@@ -78,7 +80,6 @@ define $K$-Lipschitz functions $g,h\colon X\to\mathbb{R}$ that extend $f$. Every
 \item Let $I$ be a nonempty set and $\ell^\infty(I)$ the metric space of the bounded functions $u\colon I\to\mathbb{R}$, with $d(u,v)=\sup_{i\in I}|u(i)-v(i)|$. Every $K$-Lipschitz map $A\to\ell^\infty(I)$ extends to a $K$-Lipschitz map
 $X\to\ell^\infty(I)$. In particular every $K$-Lipschitz map from $A$ to $\mathbb{R}^n$ with the maximum metric extends to a $K$-Lipschitz map $X\to\mathbb{R}^n$.
 \end{enumerate}
-For metric spaces, the existence of the extensions in \textup{(1)} and \textup{(2)} is contained in \cite[Lemma~1.1(ii)]{BenyaminiLindenstrauss2000}, with the same formula for $g$.
 \end{theorem}
 
 \begin{proof}
@@ -194,6 +195,26 @@ Proposition~\ref{prop:locally-lipschitz}(3) it is not locally Lipschitz.
 \item The Euclidean metric and the maximum metric on $\mathbb{R}^n$ satisfy the inequalities of Proposition~\ref{prop:bi-lipschitz-maps}(3) with $L=\sqrt{n}$ (Proposition~\ref{prop:finite-product-metric}(2)).
 \end{enumerate}
 \end{example}
+
+\history
+
+Lipschitz maps take their name from a condition in the theory of differential equations. In 1868 Lipschitz proved
+the existence and uniqueness of the solutions of a system of ordinary differential equations whose right-hand side
+satisfies it in the unknown functions \cite{Lipschitz1868}. The method, by polygons, was that of Euler and
+Cauchy; the course that Moigno published in 1844 after Cauchy's lectures had assumed a bounded and continuous derivative
+\cite[Section~5]{BufetovZavolokin2025}.
+
+The extension of Lipschitz functions was found in 1934. McShane proved Theorem~\ref{thm:lipschitz-extension}(1) for
+subsets of an arbitrary metric space \cite[Theorem~1]{McShane1934}, and Whitney gave the same construction in a
+footnote to the paper on the extension of differentiable functions \cite[p.~63]{Whitney1934}. Both used the formula with the
+supremum; the one with the infimum was used by Czipszer and Gehér in 1955 \cite{CzipszerGeher1955},
+\cite{Gutev2024}. In the same year 1934 Kirszbraun showed that Lipschitz maps from a subset of a Euclidean space to a
+Euclidean space extend with the same constant \cite{Kirszbraun1934}. For the Euclidean metric this does not
+follow from Theorem~\ref{thm:lipschitz-extension}(2), which concerns the maximum metric.
+
+The definition and the extension theorem follow the first chapter of the book of Benyamini and Lindenstrauss
+\cite{BenyaminiLindenstrauss2000}, whose Lemma~1.1 contains the existence of the extensions for metric spaces. The
+results on locally Lipschitz, antilipschitz and bi-Lipschitz maps are arranged as in Mathlib.
 
 % formalisation-note
 

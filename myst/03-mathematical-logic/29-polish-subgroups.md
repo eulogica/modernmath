@@ -1,20 +1,13 @@
 (sec-polish-subgroups)=
 # Polish subgroups
 
-A continuous homomorphism between Polish groups can have a range that is far
-from closed. Its range nevertheless carries a natural Polish group topology,
-inherited from the quotient by the kernel, and is a Borel subset of the
-target. These ranges are the Polish subgroups of this section. The
-terminology is that of Lupini's paper {cite}`LupiniPolishSubgroupsArXiv2026`,
-which is adopted throughout the encyclopaedia; in most of the literature these
-subgroups are called Polishable. Solecki's canonical approximation of a Polish
-subgroup by a decreasing transfinite sequence of Polish subgroups connects its
-intrinsic topology with its Borel complexity, which is the subject of
-[](#sec-complexity-classes). The results of this section and of the next two come from the second arXiv
-version of the paper, an amended edition of the article {cite}`LupiniJEMS2026`
-that incorporates, with proofs, the corrections of its Corrigendum
-{cite}`LupiniCorrigendum2026`. This version has not been refereed. Each result
-is proved under its statement, by the argument of the paper.
+A continuous homomorphism between Polish groups can have a range that is far from closed. Its
+range nevertheless carries a natural Polish group topology, inherited from the quotient by the
+kernel, and is a Borel subset of the target. These ranges are the Polish subgroups of this
+section; they are also called Polishable subgroups. The canonical approximation of a Polish
+subgroup by a decreasing transfinite sequence of Polish subgroups, its Solecki subgroups,
+connects its intrinsic topology with its Borel complexity, which is the subject of
+[](#sec-complexity-classes).
 
 :::{prf:definition} Polish subgroups
 :label: def-cc-polish-subgroup
@@ -32,10 +25,8 @@ x\mathrel{E_H^G}y\iff x^{-1}y\in H.
 $$
 
 It is the orbit equivalence relation of the action $h\cdot x=xh^{-1}$ of $H$
-on $G$, which makes $G$ a Polish $H$-space (Section 2 of {cite}`LupiniPolishSubgroupsArXiv2026`); see also
-Section 2.2 of {cite}`BeckerKechris1996`. Polish subgroups are usually called
-*Polishable subgroups* (Section 1.6 of {cite}`BeckerKechris1996`),
-Section 1.2 of {cite}`FarahSolecki2006`; the term used here is that of {cite}`LupiniPolishSubgroupsArXiv2026`.
+on $G$, which makes $G$ a Polish $H$-space. Polish subgroups are usually called
+*Polishable subgroups*; the shorter term is used here.
 :::
 
 :::{prf:proposition} Ranges of continuous homomorphisms
@@ -46,7 +37,7 @@ subgroup of $G$ if and only if there are a Polish group $K$ and a continuous
 homomorphism $\varphi\colon K\to G$ with $\varphi(K)=H$. A Polish group
 topology on $H$ whose open sets are Borel in $G$ is unique, generates the
 Borel structure that $H$ inherits from $G$, and makes the inclusion map
-$H\to G$ continuous (Section 2 of {cite}`LupiniPolishSubgroupsArXiv2026`).
+$H\to G$ continuous.
 :::
 
 :::{prf:proof}
@@ -62,15 +53,14 @@ between Polish groups, and hence continuous
 ({prf:ref}`thm-automatic-continuity`); this proves one implication, with
 $K=(H,\tau)$. If $\tau'$ is another such topology, the identity maps between
 $(H,\tau)$ and $(H,\tau')$ are Borel homomorphisms, hence continuous, and so
-$\tau=\tau'$ (Theorem 9.10 of {cite}`Kechris1995`).
+$\tau=\tau'$.
 
 Conversely, let $\varphi\colon K\to G$ be a continuous homomorphism with range
 $H$. Its kernel $N$ is a closed normal subgroup of $K$, so $K/N$ is a Polish
-group ({prf:ref}`thm-quotients`) (Theorem 2.2.10 of {cite}`Gao2009`), and $\varphi$ induces a continuous
+group ({prf:ref}`thm-quotients`), and $\varphi$ induces a continuous
 injective homomorphism $\tilde\varphi\colon K/N\to G$ with range $H$. By
 {prf:ref}`thm-lusin-souslin`, $H$ is Borel in $G$ and $\tilde\varphi$ maps
-the Borel sets of $K/N$ onto Borel subsets of $G$; see also the proof of
-Theorem 2.3.3 of {cite}`Gao2009`. Transporting the topology of $K/N$ along
+the Borel sets of $K/N$ onto Borel subsets of $G$. Transporting the topology of $K/N$ along
 $\tilde\varphi$ gives a Polish group topology on $H$ whose open sets are Borel
 in $G$.
 :::
@@ -97,38 +87,32 @@ Let $G$ be a Polish group.
 (sec-cc-polishable)=
 ## The intrinsic topology
 
-A *Polish space* is a second countable topological space whose topology
-is induced by a complete metric. A *Polish group* is a group in the
-category of Polish spaces, namely a Polish space that is endowed with a
-continuous group operation such that the function that maps each element to
-its inverse is also continuous (in fact, the latter requirement holds
-automatically; see the remark after Corollary 9.15 of {cite}`Kechris1995`). A subgroup $H$ of a Polish group $G$ is called a *Polish
-subgroup* if it is Borel and there exists a Polish group topology on $H$
-whose open sets are Borel in $G$. If such a topology on $H$
-exists, it is unique by Theorem 9.10 of {cite}`Kechris1995`. In the
-following, we will regard $H$ as a Polish group with respect to its unique
-Polish group topology, which is in general finer than the subspace topology
-induced from $G$. Equivalently, $H$ is a Polish subgroup of $G$ if and
-only if there exists a Polish group $\tilde{H}$ and a continuous group
-homomorphism $\varphi :\tilde{H}\rightarrow G$ with image equal to $H$.
-Noticing that one can assume without loss of generality that $\varphi$ is
-an injection, the equivalence of the two definitions follows from Theorem 9.10 of {cite}`Kechris1995` and the fact that if $f:X\rightarrow Y$
-is an injective Borel function between standard Borel spaces, then for
-every Borel $A\subseteq X$, $f(A)$ is
-a Borel subset of $Y$ and $f|_{A}$ is a Borel isomorphism between $A$ and $f(A)$ (Corollary 15.2 of {cite}`Kechris1995`). If $G$ is a Polish group
-and $H$ is a Polish subgroup of $G$, then $G$ is a *Polish* $H$
-*-space* with respect to the action $h\cdot x=xh^{-1}$ of $H$ on $G$ (Section 2.2 of {cite}`BeckerKechris1996`). Its orbit relation is $E_H^G$, defined by $x^{-1}y\in H$. Recall that a Polish group $G$ is
-*non-Archimedean* if it admits a basis of neighbourhoods of the identity
-consisting of open subgroups; see Theorem 2.4.1 of {cite}`Gao2009`
-for equivalent characterisations.
+A *Polish space* is a second countable topological space whose topology is induced by a complete
+metric. A *Polish group* is a group in the category of Polish spaces, namely a Polish space that
+is endowed with a continuous group operation such that the function that maps each element to
+its inverse is also continuous (in fact, the latter requirement holds automatically). A subgroup
+$H$ of a Polish group $G$ is called a *Polish subgroup* if it is Borel and there exists a Polish
+group topology on $H$ whose open sets are Borel in $G$. If such a topology on $H$ exists, it is
+unique ({prf:ref}`prop-cc-polish-subgroup-ranges`). In the following, we will regard $H$ as a
+Polish group with respect to its unique Polish group topology, which is in general finer than
+the subspace topology induced from $G$. Equivalently, $H$ is a Polish subgroup of $G$ if and
+only if there exists a Polish group $\tilde{H}$ and a continuous group homomorphism
+$\varphi :\tilde{H}\rightarrow G$ with image equal to $H$. Noticing that one can assume without
+loss of generality that $\varphi$ is an injection, the equivalence of the two definitions
+follows from the continuity of Borel homomorphisms between Polish groups and the fact that if
+$f:X\rightarrow Y$ is an injective Borel function between standard Borel spaces, then for every
+Borel $A\subseteq X$, $f(A)$ is a Borel subset of $Y$ and $f|_{A}$ is a Borel isomorphism
+between $A$ and $f(A)$. If $G$ is a Polish group and $H$ is a Polish subgroup of $G$, then $G$
+is a *Polish* $H$ *-space* with respect to the action $h\cdot x=xh^{-1}$ of $H$ on $G$. Its
+orbit relation is $E_H^G$, defined by $x^{-1}y\in H$. Recall that a Polish group $G$ is
+*non-Archimedean* if it admits a basis of neighbourhoods of the identity consisting of open
+subgroups.
 
 :::{prf:remark} Terminology
 :label: rem-cc-terminology
 
 The subgroups called *Polish subgroups* here are usually called
-*Polishable subgroups* in the descriptive set theory literature;
-see Section 1.6 of {cite}`BeckerKechris1996` and
-Section 1.2 of {cite}`FarahSolecki2006`. We always equip such a subgroup
+*Polishable subgroups* in descriptive set theory. We always equip such a subgroup
 with its unique Polish group topology compatible with the inherited
 Borel structure. This topology can be strictly finer than the subspace
 topology. Likewise, our terms *Fréchet subspace* and
@@ -137,7 +121,7 @@ topology, which need not be the topology inherited from the containing
 space. The inclusion map is continuous in each case.
 :::
 
-:::{prf:lemma} Lemma 2.1 of {cite}`LupiniPolishSubgroupsArXiv2026`
+:::{prf:lemma}
 :label: lem-cc-intersection-polishable
 
 Suppose that $G$ is a Polish group.
@@ -198,7 +182,7 @@ a $\boldsymbol{\Pi}^0_\xi$ set with a $\boldsymbol{\Sigma}^0_\xi$ set. For
 $\Gamma$ one of $\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$ and
 $D(\boldsymbol{\Pi}^0_\xi)$, a set $A\subseteq X$ has *complexity class*
 $\Gamma$ if $A\in\Gamma(X)$ and $X\setminus A\notin\Gamma(X)$, that is, if it
-belongs to $\Gamma$ and not to the dual class (Subsection 1.1 of {cite}`LupiniPolishSubgroupsArXiv2026`). A proper open subgroup of a
+belongs to $\Gamma$ and not to the dual class. A proper open subgroup of a
 Polish group is clopen, so the classification of
 [](#sec-complexity-classes) concerns nonopen subgroups.
 :::
@@ -212,56 +196,53 @@ $\boldsymbol{\Pi}^0_\xi$ or $D(\boldsymbol{\Pi}^0_\xi)$ of
 {prf:ref}`def-cc-complexity-class`. An equivalence relation $E$ on a
 Polish space $X$ is *potentially* $\Gamma$ if there is a Polish topology
 on $X$, with the same Borel sets as the given one, in which $E$ belongs to
-$\Gamma(X\times X)$. The notion is due to Louveau
-(Definition 1, p. 152 of {cite}`Louveau1994`); see also p. 65 of {cite}`HKL1998`.
+$\Gamma(X\times X)$.
 :::
 
-This section shows that the complexity of a Polish subgroup $H$ of a
-Polish group $G$ coincides with the potential complexity of its coset
-equivalence relation $E_H^G$
-({prf:ref}`thm-cc-polishable-complexity`). This is the device
-through which Borel reductions between coset relations transfer
-complexity bounds in [](#sec-cc-coset-maps). The equivalence
-holds for every Borel subgroup ({prf:ref}`prop-cc-criterion`),
-with one argument at all levels: category quantifiers applied to
-the sections of a single Borel relation. We also show that the duals
-of the difference classes do not occur as exact classes of Polish
-subgroups ({prf:ref}`lem-cc-difference`), give an example separating
-$\boldsymbol\Sigma^0_2$ from $D(\boldsymbol\Pi^0_2)$, and recall the
-collapse of Farah and Solecki above limit levels.
+This section shows that the complexity of a Polish subgroup $H$ of a Polish group $G$ coincides
+with the potential complexity of its coset equivalence relation $E_H^G$
+({prf:ref}`thm-cc-polishable-complexity`). This is the device through which Borel reductions
+between coset relations transfer complexity bounds in [](#sec-cc-coset-maps). The equivalence
+holds for every Borel subgroup ({prf:ref}`prop-cc-criterion`), with one argument at all levels:
+category quantifiers applied to the sections of a single Borel relation. We also show that the
+duals of the difference classes do not occur as exact classes of Polish subgroups
+({prf:ref}`lem-cc-difference`), give an example separating $\boldsymbol\Sigma^0_2$ from
+$D(\boldsymbol\Pi^0_2)$, and recall the collapse of the classes above limit levels.
 
 A *complexity class* $\Gamma$ is a function $X\mapsto \Gamma \left(
-X\right)$ that assigns to each Polish space $X$ a collection $\Gamma \left(
-X\right)$ of Borel subsets, such that if $X,Y$ are Polish spaces and $f:X\rightarrow Y$ is a continuous function, then $f^{-1}(A)\in \Gamma \left(
-X\right)$ for every $A\in \Gamma \left( Y\right)$. For a complexity class $\Gamma$, we let $D\left( \Gamma \right)$ be the complexity class
-consisting of *differences* between sets in $\Gamma$. For the
-Borel classes considered here, $D(\boldsymbol\Pi^0_\alpha)
-=D(\boldsymbol\Sigma^0_\alpha)$, denoted by
-$D_2(\boldsymbol\Sigma^0_\alpha)$ in
-Section 22.E of {cite}`Kechris1995`. We let $\check{\Gamma}$ be the *dual* complexity
-class of $\Gamma$, such that $\check{\Gamma}\left( X\right)$ comprises the
-*complements* of the elements of $\Gamma \left( X\right)$. We say that
-$\Gamma$ is self-dual if $\Gamma =\check{\Gamma}$. If $\Gamma$ is a
-complexity class that is not self-dual, then we say that $\Gamma$ is the
-complexity class of $A\subseteq X$ if $A\in \Gamma \left( X\right)$ and $A\notin \check{\Gamma}\left( X\right)$. We will be mainly interested in the
-complexity classes $\boldsymbol{\Sigma }_{\alpha }^{0}$, $\boldsymbol{\Pi }
-_{\alpha }^{0}$, $\boldsymbol{\Delta }_{\alpha }^{0}$, and $D(\boldsymbol{
-\Pi }_{\alpha }^{0})$ for $1\leq\alpha<\omega _1$; see Section 11.B of {cite}`Kechris1995`.
+X\right)$ that assigns to
+each Polish space $X$ a collection $\Gamma \left(
+X\right)$ of Borel subsets, such that if $X,Y$
+are Polish spaces and $f:X\rightarrow Y$ is a continuous function, then
+$f^{-1}(A)\in \Gamma \left(
+X\right)$ for every $A\in \Gamma \left( Y\right)$. For a complexity
+class $\Gamma$, we let $D\left( \Gamma \right)$ be the complexity class consisting of
+*differences* between sets in $\Gamma$. For the Borel classes considered here,
+$D(\boldsymbol\Pi^0_\alpha)
+=D(\boldsymbol\Sigma^0_\alpha)$, also denoted by
+$D_2(\boldsymbol\Sigma^0_\alpha)$. We let $\check{\Gamma}$ be the *dual* complexity class of
+$\Gamma$, such that $\check{\Gamma}\left( X\right)$ comprises the *complements* of the elements
+of $\Gamma \left( X\right)$. We say that $\Gamma$ is self-dual if $\Gamma =\check{\Gamma}$. If
+$\Gamma$ is a complexity class that is not self-dual, then we say that $\Gamma$ is the
+complexity class of $A\subseteq X$ if $A\in \Gamma \left( X\right)$ and
+$A\notin \check{\Gamma}\left( X\right)$. We will be mainly interested in the complexity classes
+$\boldsymbol{\Sigma }_{\alpha }^{0}$, $\boldsymbol{\Pi }
+_{\alpha }^{0}$,
+$\boldsymbol{\Delta }_{\alpha }^{0}$, and $D(\boldsymbol{
+\Pi }_{\alpha }^{0})$ for
+$1\leq\alpha<\omega _1$.
 
-If $X$ is a standard Borel space and $E$ is an equivalence relation on $X$,
-then $E$ has potential complexity $\Gamma$ if there exists a Polish
-topology $\tau$ on $X$ that induces the Borel structure of $X$ such that $E\in \Gamma \left( \tau \times \tau \right)$ (Definition 1, p. 152 of {cite}`Louveau1994`). This is equivalent to the assertion that there
-exists a Borel equivalence relation $F$ on a Polish space $Y$ such that
-$F\in\Gamma(Y\times Y)$ and $E\leq_B F$. Indeed, one implication
-uses the identity map. Conversely, choose a Polish realisation of
-the standard Borel space $X$ and a Borel reduction $f:X\to Y$.
-Refine the topology on $X$, preserving its Borel sets, to make the
-inverse images under $f$ of a countable open basis of $Y$ open
-(Theorem 13.11 of {cite}`Kechris1995`). Then $f$ is continuous,
-and $E=(f\times f)^{-1}(F)$ belongs to $\Gamma$.
-Compare Lemma 12.5.4 of {cite}`Gao2009` for orbit relations.
+If $X$ is a standard Borel space and $E$ is an equivalence relation on $X$, then $E$ has
+potential complexity $\Gamma$ if there exists a Polish topology $\tau$ on $X$ that induces the
+Borel structure of $X$ such that $E\in \Gamma \left( \tau \times \tau \right)$. This is
+equivalent to the assertion that there exists a Borel equivalence relation $F$ on a Polish space
+$Y$ such that $F\in\Gamma(Y\times Y)$ and $E\leq_B F$. Indeed, one implication uses the identity
+map. Conversely, choose a Polish realisation of the standard Borel space $X$ and a Borel
+reduction $f:X\to Y$. Refine the topology on $X$, preserving its Borel sets, to make the inverse
+images under $f$ of a countable open basis of $Y$ open. Then $f$ is continuous, and
+$E=(f\times f)^{-1}(F)$ belongs to $\Gamma$.
 
-:::{prf:proposition} Proposition 3.1 of {cite}`LupiniPolishSubgroupsArXiv2026`
+:::{prf:proposition}
 :label: prop-cc-criterion
 
 Let $K$ be a Borel subgroup of a Polish group $P$, let
@@ -283,7 +264,7 @@ Conversely, by the equivalence just recalled there are a Polish
 space $Y$, an equivalence relation $F\in\Gamma(Y\times Y)$, and a
 Borel reduction $f\colon P\to Y$ of $E_K^P$ to $F$. There is a
 comeager $G_\delta$ set $C\subseteq P$ such that the restriction of
-$f$ to $C$ is continuous (Theorem 8.38 of {cite}`Kechris1995`).
+$f$ to $C$ is continuous.
 Then $E_K^P\cap(C\times C)$ is the inverse image of $F$ under the
 continuous map $C\times C\to Y\times Y$ induced by $f$, so it is
 relatively $\Gamma$ in $C\times C$, and there is
@@ -312,8 +293,7 @@ $$
 $$ (eq-cc-section-dichotomy)
 
 The nonmeager-section quantifier preserves additive classes, and the
-comeager-section quantifier preserves multiplicative classes
-(Exercises 22.22–22.23 of {cite}`Kechris1995`). By
+comeager-section quantifier preserves multiplicative classes. By
 {eq}`eq-cc-section-dichotomy`, $K\in\boldsymbol\Sigma^0_\alpha(P)$ if
 $\Gamma=\boldsymbol\Sigma^0_\alpha$, and
 $K\in\boldsymbol\Pi^0_\alpha(P)$ if $\Gamma=\boldsymbol\Pi^0_\alpha$.
@@ -330,13 +310,10 @@ since $A_h$ is meager; thus $h\notin Q^*\setminus R^*$. Therefore
 $K=Q^*\setminus R^*\in D(\boldsymbol\Pi^0_\alpha)(P)$.
 :::
 
-For $\alpha\geq3$ and Polish subgroups, {prf:ref}`prop-cc-criterion`
-is due to Hjorth, Kechris, and Louveau
-(Propositions 5.1–5.2 of {cite}`HKL1998`).
 For Polish subgroups, membership in the dual of a difference class
 reduces to membership in one of the two classes involved.
 
-:::{prf:lemma} Lemma 3.2 of {cite}`LupiniPolishSubgroupsArXiv2026`
+:::{prf:lemma}
 :label: lem-cc-difference
 
 Suppose that $G$ is a Polish group, and $H$ is a
@@ -356,7 +333,7 @@ $A^{\Delta H}$ and $B^{\ast H}$ are contained in $H$, we have that either $H=A^{
 For Polish subgroups, {prf:ref}`prop-cc-criterion` takes the
 following form.
 
-:::{prf:theorem} Theorem 3.3 of {cite}`LupiniPolishSubgroupsArXiv2026`
+:::{prf:theorem}
 :label: thm-cc-polishable-complexity
 
 Let $G$ be a Polish group, let $H$ be a Polish subgroup of $G$, and
@@ -409,10 +386,7 @@ $\Gamma\in\{\boldsymbol{\Sigma}^0_\xi,\boldsymbol{\Pi}^0_\xi,
 D(\boldsymbol{\Pi}^0_\xi)\}$, the coset relation $E_H^G$ is potentially
 $\Gamma$ if and only if $H\in\Gamma(G)$. In particular, $E_H^G$ is potentially
 closed exactly when $H$ is closed. The equivalence holds for every Borel
-subgroup $H$ of $G$, with no normality assumption
-(Proposition 3.1 of {cite}`LupiniPolishSubgroupsArXiv2026`); for Polish subgroups and
-$\xi\geq3$ it is due to Hjorth, Kechris and Louveau
-(Propositions 5.1–5.2 of {cite}`HKL1998`).
+subgroup $H$ of $G$, with no normality assumption.
 :::
 
 :::{prf:proof}
@@ -425,7 +399,7 @@ A $G_\delta$ Polish subgroup is closed ({prf:ref}`thm-farah-solecki`), so
 $E_H^G$ is even potentially $\boldsymbol{\Pi}^0_2$ only when $H$ is closed
 ({prf:ref}`thm-cc-polishable-complexity`(1)).
 
-:::{prf:example} Example 3.4 of {cite}`LupiniPolishSubgroupsArXiv2026`
+:::{prf:example}
 :label: ex-cc-bv
 
 There is a Polish subgroup $H\leq\mathbb R^{\mathbb N}$ with
@@ -495,9 +469,9 @@ $\boldsymbol{\Sigma}^0_2$, and
 :::{prf:definition} Solecki subgroups and Solecki rank
 :label: def-cc-solecki-subgroups
 
-Let $H$ be a Polish subgroup of a Polish group $G$. Solecki showed that $G$ has
+Let $H$ be a Polish subgroup of a Polish group $G$. Then $G$ has
 a smallest $\boldsymbol{\Pi}^0_3$ subgroup containing $H$, denoted
-$s_1^H(G)$ (Lemma 2.3 of {cite}`Solecki1999`); explicitly,
+$s_1^H(G)$; explicitly,
 
 $$
 s_1^H(G)=\bigcap_V\bigcup_{z_0,z_1\in H}\bigl(z_0\overline{V}^{\,G}\cap\overline{V}^{\,G}z_1\bigr),
@@ -516,32 +490,27 @@ $$
 
 for nonzero limits $\lambda$, where each $s_\alpha^H(G)$ carries its own
 Polish group topology. Each is a Polish subgroup of $G$ containing $H$ as a
-dense subgroup, and the sequence reaches $H$ at a countable stage
-(Theorem 2.1 of {cite}`Solecki1999`); the least such stage is the *Solecki
-rank* of $H$ in $G$, written $\operatorname{rank}_{\mathrm{Sol}}(H,G)$
-(Section 4 of {cite}`LupiniPolishSubgroupsArXiv2026`). The Solecki subgroups were also
-studied in {cite}`Solecki2009,FarahSolecki2006`.
+dense subgroup, and the sequence reaches $H$ at a countable stage; the least such stage is the *Solecki
+rank* of $H$ in $G$, written $\operatorname{rank}_{\mathrm{Sol}}(H,G)$.
 Compare {prf:ref}`rem-solecki-subfunctors`.
 :::
 
 Suppose that $G$ is a Polish group, and $H$ is a Polish subgroup of $G$.
 Then $H$ admits a canonical approximation by Polish subgroups indexed by
-countable ordinals. As these were originally described by Solecki in {cite}`Solecki1999`, we call them *Solecki subgroups* of $G$
-associated with $H$. They have also been considered in {cite}`Solecki2009,FarahSolecki2006`.
+countable ordinals, the *Solecki subgroups* of $G$
+associated with $H$.
 
-Solecki's (Lemma 2.3 of {cite}`Solecki1999`) implies that $G$ has a
-smallest $\boldsymbol{\Pi }_{3}^{0}$ subgroup containing $H$, which we
-denote by $s_{1}^{H}(G)$. This can be explicitly described as the subgroup
-of $G$ defined by
+The group $G$ has a smallest $\boldsymbol{\Pi }_{3}^{0}$ subgroup containing $H$, which we
+denote by $s_{1}^{H}(G)$. This can be explicitly described as the subgroup of $G$ defined by
 
 $$
 \bigcap_{V}\bigcup_{z_{0},z_{1}\in H}(z_{0}\overline{V}^{G}\cap \overline{V}
 ^{G}z_{1})
 $$
 
-where $V$ ranges among the open neighbourhoods of the identity in $H$, and $\overline{V}^{G}$ is the closure of $V$ inside of $G$. It is proved in Lemma 2.3 of {cite}`Solecki1999` that $s_{1}^{H}(G)$ satisfies the following
-properties—see also Lemma 4.5 of {cite}`Tsankov2006` and
-Section 3 of {cite}`FarahSolecki2006`:
+where $V$ ranges among the open neighbourhoods of the identity in $H$, and $\overline{V}^{G}$ is
+the closure of $V$ inside of $G$. The group $s_{1}^{H}(G)$ has the following properties, which
+are given here without proof:
 
 - $s_{1}^{H}\left( G\right)$ is a Polish subgroup of $G$;
 - $H$ is dense in $s_{1}^{H}(G)$;
@@ -551,10 +520,10 @@ Section 3 of {cite}`FarahSolecki2006`:
 - if $A\subseteq G$ is $\boldsymbol{\Pi }_{3}^{0}$ and contains $H$,
   then $A\cap s_{1}^{H}(G)$ is comeager in the Polish group topology of $s_{1}^{H}(G)$.
 
-We now recall some results concerning the possible complexity classes of
-Polish subgroups. The following proposition is a reformulation of Corollary 3.4 of {cite}`FarahSolecki2006`.
+The following proposition restricts the possible complexity classes of
+Polish subgroups. It is given here without proof.
 
-:::{prf:proposition} Farah–Solecki, Corollary 3.4 of {cite}`FarahSolecki2006`
+:::{prf:proposition} Collapse above limit levels
 :label: prop-cc-fs-reduce
 
 Suppose that $G$ is a Polish group, and $H$ is
@@ -563,7 +532,7 @@ limit ordinal, and $H$ is $\boldsymbol{\Pi }_{1+\lambda +1}^{0}$ in $G$,
 then $H$ is $\boldsymbol{\Pi }_{1+\lambda }^{0}$ in $G$.
 :::
 
-:::{prf:lemma} Lemma 4.1 of {cite}`LupiniPolishSubgroupsArXiv2026`
+:::{prf:lemma}
 :label: lem-cc-non-archimedean-solecki
 
 Suppose that $G$ is a Polish group, and
@@ -580,10 +549,9 @@ it is open, since a subgroup with nonempty interior is open. Therefore, the seco
 first one.
 :::
 
-A similar argument as in the proof of Lemma 2.3 of {cite}`Solecki1999`
-gives the following.
+The next lemma recognises $s_1^N(G)$ among the Polish subgroups that contain $N$.
 
-:::{prf:lemma} Lemma 4.2 of {cite}`LupiniPolishSubgroupsArXiv2026`
+:::{prf:lemma}
 :label: lem-cc-characterize-solecki
 
 Suppose that $G$ is a Polish group, and
@@ -632,14 +600,14 @@ The sequence of *Solecki subgroups* $s_{\alpha }^{H}(G)$ for $\alpha
 - $s_{\lambda }^{H}(G)=\bigcap_{\beta <\lambda }s_{\beta }^{H}(G)$ for a
   limit ordinal $\lambda <\omega _{1}$.
 
-At a countable limit stage the preceding Solecki subgroups form a decreasing
-family, so {prf:ref}`lem-cc-intersection-polishable` applies. One can
-therefore prove by induction on $\alpha <\omega _{1}$ that $s_{\alpha }^{H}(G)$ is a
-Polish subgroup of $G$, and $H$ is dense in $s_{\alpha }^{H}(G)$.
-Furthermore, by {prf:ref}`lem-cc-non-archimedean-solecki`, if $H$ is
-non-Archimedean, then $s_{\alpha }^{H}(G)$ is non-Archimedean for every $1\leq \alpha <\omega _{1}$. It is proved in Theorem 2.1 of {cite}`Solecki1999` that there exists $\alpha <\omega _{1}$ such that $s_{\alpha }^{H}(G)=H$. We call the least countable ordinal $\alpha$ such
-that $s_{\alpha }^{H}(G)=H$ the *Solecki rank* of $H$ in $G$, and
-denote it by
+At a countable limit stage the preceding Solecki subgroups form a decreasing family, so
+{prf:ref}`lem-cc-intersection-polishable` applies. One can therefore prove by induction on
+$\alpha <\omega _{1}$ that $s_{\alpha }^{H}(G)$ is a Polish subgroup of $G$, and $H$ is dense in
+$s_{\alpha }^{H}(G)$. Furthermore, by {prf:ref}`lem-cc-non-archimedean-solecki`, if $H$ is
+non-Archimedean, then $s_{\alpha }^{H}(G)$ is non-Archimedean for every
+$1\leq \alpha <\omega _{1}$. There exists $\alpha <\omega _{1}$ such that
+$s_{\alpha }^{H}(G)=H$; this is given here without proof. We call the least countable ordinal
+$\alpha$ such that $s_{\alpha }^{H}(G)=H$ the *Solecki rank* of $H$ in $G$, and denote it by
 
 $$
  \operatorname{rank}_{\mathrm{Sol}}(H,G)
@@ -649,13 +617,13 @@ $$
 Since $s_0^H(G)=\overline H^{\,G}$, the rank is zero exactly when $H$
 is closed in $G$.
 
-One can define the Polish groups $s_{\alpha }^{H}(G)$ solely in terms of $H$
-endowed with the subspace topology inherited from $G$. Indeed, $s_{0}^{H}(G)$
-can be seen as the completion of $H$ with respect to a suitable metric that
-induces the subspace topology inherited from $G$; see Section 2.1 of {cite}`Solecki1999`. Using {prf:ref}`lem-cc-characterize-solecki` one can
-describe the Solecki subgroups of products, as follows.
+One can define the Polish groups $s_{\alpha }^{H}(G)$ solely in terms of $H$ endowed with the
+subspace topology inherited from $G$. Indeed, $s_{0}^{H}(G)$ can be seen as the completion of
+$H$ with respect to a suitable metric that induces the subspace topology inherited from $G$.
+Using {prf:ref}`lem-cc-characterize-solecki` one can describe the Solecki subgroups of products,
+as follows.
 
-:::{prf:lemma} Lemma 4.3 of {cite}`LupiniPolishSubgroupsArXiv2026`
+:::{prf:lemma}
 :label: lem-cc-characterize-solecki-product
 
 Suppose that, for every $n\in
@@ -710,27 +678,73 @@ follows from {prf:ref}`lem-cc-characterize-solecki`.
 
 Let $H$ be a Polish subgroup of a Polish group $G$ and let $\alpha<\omega_1$.
 Then $s_\alpha^H(G)$ is the smallest
-$\boldsymbol{\Pi}^0_{1+\alpha+1}$ subgroup of $G$ containing $H$
-(Theorem 5.4 of {cite}`LupiniPolishSubgroupsArXiv2026`).
+$\boldsymbol{\Pi}^0_{1+\alpha+1}$ subgroup of $G$ containing $H$.
 :::
 
 :::{prf:proof}
 This is {prf:ref}`thm-cc-characterize-solecki`.
 :::
 
-:::{prf:theorem} Farah–Solecki
+:::{prf:theorem} Polish subgroups just above a limit level
 :label: thm-farah-solecki
 
 Let $H$ be a Polish subgroup of a Polish group $G$, and let $\lambda<\omega_1$
 be zero or a limit ordinal. If $H\in\boldsymbol{\Pi}^0_{1+\lambda+1}(G)$, then
-$H\in\boldsymbol{\Pi}^0_{1+\lambda}(G)$ (Corollary 3.4 of {cite}`FarahSolecki2006`).
+$H\in\boldsymbol{\Pi}^0_{1+\lambda}(G)$.
 In particular, a $G_\delta$ Polish subgroup is closed.
 :::
 
-:::{prf:theorem} Hjorth {cite}`Hjorth2006`
+:::{prf:theorem} Polish subgroups of unbounded complexity
 :label: thm-hjorth-unbounded
 
 Every uncountable abelian Polish group has Polish subgroups of unbounded
 Borel complexity: for every $\xi<\omega_1$ it has a Polish subgroup that is
-not $\boldsymbol{\Pi}^0_\xi$ {cite}`Hjorth2006`.
+not $\boldsymbol{\Pi}^0_\xi$.
 :::
+
+% history
+
+The subject began with linear spaces. In 1933 Mazur and Sternbach studied the Borel classes of
+linear subspaces of Banach spaces {cite:p}`MazurSternbach1933`. Saint Raymond introduced in 1976
+what are here the Polish linear subspaces of Fréchet spaces, with a transfinite sequence of
+canonical approximations, and constructed such subspaces arbitrarily high in the Borel hierarchy
+{cite:p}`SaintRaymond1976`. The general notion of a Polishable group is in the work of Kechris
+and Louveau, published in 1997 {cite:p}`KechrisLouveau1997`, and in the book of Becker and
+Kechris (Section 1.6 of {cite}`BeckerKechris1996`); Farah and Solecki credit it to the former
+(Section 1.2 of {cite}`FarahSolecki2006`).
+
+Solecki extended the canonical approximation from linear spaces to all Polish subgroups, in a
+paper of 1999 from which {prf:ref}`def-cc-solecki-subgroups` comes (Theorem 2.1 and Lemma 2.3 of
+{cite}`Solecki1999`). Farah and Solecki studied its length under the name of Polishable rank,
+compared it with the least multiplicative class of the subgroup (Theorem 3.1 of
+{cite}`FarahSolecki2006`), and derived {prf:ref}`prop-cc-fs-reduce` and with it
+{prf:ref}`thm-farah-solecki` (Corollary 3.4 of {cite}`FarahSolecki2006`). For the first Solecki
+subgroup see also Tsankov's paper of the same year (Lemma 4.5 of {cite}`Tsankov2006`).
+{prf:ref}`thm-hjorth-unbounded` is Hjorth's partial answer to a question of Farah and Solecki,
+whether every uncountable Polish group has Polish subgroups that are arbitrarily complicated
+{cite:p}`Hjorth2006`. Solecki proved in 2009 that an abelian Borel subgroup is a Polish subgroup
+unless $E_1$ embeds in its coset relation {cite:p}`Solecki2009`.
+
+Potential classes were introduced by Louveau {cite:p}`Louveau1994`. Hjorth, Kechris and Louveau
+showed in 1998 that, from the third level of the hierarchy on, the potential class of the coset
+relation of a Polish subgroup is the class of the subgroup (Propositions 5.1–5.2 of
+{cite}`HKL1998`).
+
+Lupini determined in an article published in 2026 which classes occur for Polish subgroups
+{cite:p}`LupiniJEMS2026`. {prf:ref}`lem-cc-intersection-polishable`,
+{prf:ref}`lem-cc-difference`, {prf:ref}`lem-cc-non-archimedean-solecki`,
+{prf:ref}`lem-cc-characterize-solecki` and {prf:ref}`lem-cc-characterize-solecki-product` and
+{prf:ref}`thm-cc-solecki-minimality` are in the published article, as are parts (1) and (3) of
+{prf:ref}`thm-cc-polishable-complexity`, the latter without the class $\boldsymbol\Sigma^0_2$.
+The article states the last assertion of {prf:ref}`lem-cc-intersection-polishable` without the
+hypothesis of directedness, which was added in the second arXiv version. The criterion printed
+in the article for a coset relation to be potentially $\boldsymbol\Sigma^0_2$ was
+$H\in D(\boldsymbol\Pi^0_2)(G)$, which is wrong by {prf:ref}`ex-cc-bv`. The correct criterion,
+part (2), and the example are from the Corrigendum {cite:p}`LupiniCorrigendum2026`.
+{prf:ref}`prop-cc-criterion`, for arbitrary Borel subgroups and all levels, is from the second
+arXiv version of 2026 {cite:p}`LupiniPolishSubgroupsArXiv2026`, a corrected and extended form of
+the article. The Corrigendum and this version have not been refereed.
+
+The text follows the second arXiv version, which speaks of Polish subgroups where most authors,
+and the published article, speak of Polishable subgroups. General facts on Polish groups are
+taken from the books of Kechris {cite:p}`Kechris1995` and Gao {cite:p}`Gao2009`.

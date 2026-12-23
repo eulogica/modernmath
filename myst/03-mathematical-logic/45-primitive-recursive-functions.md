@@ -5,8 +5,7 @@ The primitive recursive functions are the functions of natural numbers obtained 
 zero, the successor function and the projections by composition and by recursion on
 one variable. They are total, they contain the usual functions of elementary
 arithmetic, and they are the functions computed by programs whose loops are repeated
-a number of times that is known before the loop starts
-(Section 2.5 of {cite}`SchwichtenbergWainer2012`). This entry defines them
+a number of times that is known before the loop starts. This entry defines them
 ({prf:ref}`def-primitive-recursive`) and proves their closure properties: the
 arithmetical functions, definition by cases, bounded quantifiers and bounded search
 ({prf:ref}`prop-primitive-recursive-closure`). A pairing function
@@ -69,10 +68,9 @@ x_1,\dots,x_n\rangle=\langle x_1,\langle x_2,\dots,x_n\rangle\rangle$ for $n\geq
 The code of the empty tuple is $\langle\rangle=0$.
 :::
 
-The pairing function lists the pairs $(m,n)$ by increasing values of $\max(m,n)$. The
-pairing function of Cantor, which lists them by increasing values of $m+n$, is another
-common choice (Section I.1, p. 27 of {cite}`Odifreddi1989`); the choice does not matter for
-the theory.
+The pairing function lists the pairs $(m,n)$ by increasing values of $\max(m,n)$. The Cantor
+pairing function, which lists them by increasing values of $m+n$, is another common choice; the
+choice does not matter for the theory.
 
 :::{prf:proposition}
 :label: prop-pairing-function-basic
@@ -131,7 +129,7 @@ unless $m=n=0$, that is, unless $z=0$. Finally $\langle0,0\rangle=0$.
 
 The class of *primitive recursive functions* is the smallest class $\mathcal{C}$
 of functions $\mathbb{N}^n\to\mathbb{N}$, $n\in\mathbb{N}$, with the following
-properties (Definition I.1.6 of {cite}`Odifreddi1989`).
+properties.
 
 1. $\mathcal{C}$ contains the function of $0$ variables with value $0$, the
    successor function $x\mapsto x+1$ and the projections $(x_1,\dots,x_n)\mapsto x_i$,
@@ -171,7 +169,7 @@ are $\mathbb{N}$ with the coding $\ulcorner n\urcorner=n$, these notions are the
 defined first.
 :::
 
-An encoded set is countable. In Odifreddi's definition the functions have at least one
+An encoded set is countable. Elsewhere the functions have at least one
 variable and the recursion is on the last variable; by
 {prf:ref}`prop-primitive-recursive-closure`(1) this gives the same functions of
 one or more variables.
@@ -371,8 +369,8 @@ $\langle x_1,\dots,x_n\rangle$ is a primitive recursive function of $\bar x$ by
 
 The class $\mathcal{U}$ is the form in which the definitions of primitive recursive
 functions are easiest to code by numbers: compare
-{prf:ref}`def-recursive-index`. A related description, with iteration in place
-of primitive recursion, is Proposition I.5.10 of {cite}`Odifreddi1989`.
+{prf:ref}`def-recursive-index`. There is a related description, with iteration in place
+of primitive recursion.
 
 :::{prf:proposition} Encoded sets
 :label: prop-primitive-recursive-encoded
@@ -698,9 +696,7 @@ and {prf:ref}`prop-primitive-recursive-encoded`(4), and so is $f(n,x)=h(x,v(n,x)
 :::
 
 The number $n$ itself is available to $h$, as the length of the sequence
-$(f(0,x),\dots,f(n-1,x))$. Odifreddi attributes the closure of the primitive recursive
-functions under this kind of recursion to Skolem and Péter
-(Proposition I.7.1 of {cite}`Odifreddi1989`); see also Section 8.4 of {cite}`Avigad2023`.
+$(f(0,x),\dots,f(n-1,x))$.
 
 :::{prf:proposition} Recursion along a measure
 :label: prop-recursion-along-measure
@@ -760,7 +756,7 @@ $f$ is primitive recursive by
 {prf:ref}`prop-finite-sequences-primitive-recursive`(2).
 :::
 
-A version with finite sets in place of sequences is Theorem 8.4.2 of {cite}`Avigad2023`.
+There is also a version with finite sets in place of sequences.
 
 :::{prf:definition} Ackermann function
 :label: def-ackermann-function
@@ -774,13 +770,7 @@ given $m$, by recursion on $n$: the value $A(m+1,n)$ is obtained by applying $n+
 times the function $A(m,\cdot)$ to the number $1$.
 :::
 
-Several functions of this kind go under this name. Avigad describes them as variations
-of a function defined by Ackermann in 1928 as an early example of a computable
-function that is not primitive recursive, and ascribes to Péter the sequence of
-functions $A(m,\cdot)$ (Section 8.6 and Exercise 8.6.4 of {cite}`Avigad2023`). Soare gives
-the equations of {prf:ref}`def-ackermann-function` as a simplification due to
-Hermes (Section 17.2.3 of {cite}`Soare2016`); they are the definition in
-§13, p. 84 of {cite}`Hermes1969`.
+Several functions of this kind go under this name.
 
 :::{prf:proposition}
 :label: prop-ackermann-function-basic
@@ -843,13 +833,13 @@ $$
 Let $A$ be the Ackermann function, let $n\in\mathbb{N}$ and let
 $f\colon\mathbb{N}^n\to\mathbb{N}$ be primitive recursive. There is a $c\in\mathbb{N}$
 such that
+
 $$
 f(x_1,\dots,x_n)<A(c,\max(x_1,\dots,x_n))
 \quad\text{for all } x_1,\dots,x_n\in\mathbb{N},
 $$
-where the maximum is $0$ if $n=0$. With the sum of the variables in place of their
-maximum, which is the same for $n\leq1$, this is a lemma of Hermes
-(§13, Lemma, p. 84 of {cite}`Hermes1969`; Section 17.2.3 of {cite}`Soare2016`).
+
+where the maximum is $0$ if $n=0$.
 :::
 
 :::{prf:proof}
@@ -891,13 +881,15 @@ $$
 by {prf:ref}`prop-ackermann-function-basic`(1),(5).
 :::
 
+The Ackermann function is increasing in its second argument. So the theorem also holds
+with the sum of the variables in place of their maximum, which is the same for $n\leq1$.
+
 :::{prf:theorem} Growth of the Ackermann function
 :label: thm-ackermann-not-primitive-recursive
 
 Let $A$ be the Ackermann function. The function $n\mapsto A(n,n)$ from $\mathbb{N}$ to
 $\mathbb{N}$ is not primitive recursive, and the function
-$A\colon\mathbb{N}^2\to\mathbb{N}$ is not primitive recursive
-(Section 17.2.3 of {cite}`Soare2016`).
+$A\colon\mathbb{N}^2\to\mathbb{N}$ is not primitive recursive.
 :::
 
 :::{prf:proof}
@@ -926,7 +918,7 @@ from addition, multiplication and the order by a formula with bounded quantifier
 :label: thm-goedel-beta
 
 Let $k\in\mathbb{N}$ and $a_0,\dots,a_{k-1}\in\mathbb{N}$. There is a $z\in\mathbb{N}$
-such that $\beta(z,i)=a_i$ for all $i<k$ (Theorem I.1.8, proof of {cite}`Odifreddi1989`).
+such that $\beta(z,i)=a_i$ for all $i<k$.
 :::
 
 :::{prf:proof}
@@ -952,24 +944,70 @@ $(z)_0=c$ and $(z)_1=d$. So $\beta(z,i)$ is the remainder of $c$ divided by $m_i
 which is $a_i$.
 :::
 
-Odifreddi uses this function, with another pairing function, to show that the
-recursive functions are obtained without primitive recursion from addition,
-multiplication, the projections and the characteristic function of equality, by
-composition and search for a least number, a theorem that he attributes to Gödel and
-Kleene (Theorem I.1.8 of {cite}`Odifreddi1989`). Kaye, with a third pairing function, proves
-a version of {prf:ref}`thm-goedel-beta` within Peano arithmetic
-(Section 5.2, pp. 58–63 of {cite}`Kaye1991`). With $\beta$, statements about finite
-sequences of numbers can be expressed by formulas of the arithmetic of addition and
-multiplication.
+This function can be used, also with another pairing function, to show that the recursive
+functions are obtained without primitive recursion from addition, multiplication, the
+projections and the characteristic function of equality, by composition and search for a least
+number. With $\beta$, statements about finite sequences of numbers can be expressed by formulas
+of the arithmetic of addition and multiplication.
+
+% history
+
+Dedekind based the definition of functions by recursion on a proof in 1888, in a work on the
+axioms of the natural numbers ({cite}`Dedekind1888`; Section I.1, pp. 22–23 of
+{cite}`Odifreddi1989`). Recursive definitions of the sum and the product were used before
+Dedekind by Grassmann and by Peirce (Section 1.1 of {cite}`DeanNaibo2025`). Skolem developed
+elementary arithmetic from recursive definitions in 1923 {cite:p}`Skolem1923Arithmetik`. That
+paper contains the closure of the primitive recursive relations under logical operations and
+bounded quantifiers, which is part of {prf:ref}`prop-primitive-recursive-closure` (pp. 227–229
+of {cite}`Kleene1952`). Gödel defined the class of functions nearly in the present form in 1931,
+and called them recursive {cite:p}`Goedel1931`. The name primitive recursive was introduced by
+Péter (Section 1.4 of {cite}`DeanNaibo2025`).
+
+Course-of-values recursion is attributed to Skolem and to Péter ({cite}`Peter1934`; Proposition
+I.7.1 of {cite}`Odifreddi1989`). The description of the class by iteration, with functions that
+code pairs, is attributed to R. M. Robinson and to Bernays ({cite}`Robinson1947`; Proposition
+I.5.10 of {cite}`Odifreddi1989`). Meyer and Ritchie proved in 1967 that the primitive recursive
+functions are the functions computed by programs in which the number of repetitions of a loop is
+known before the loop starts ({cite}`MeyerRitchie1967`; Proposition I.5.8 of
+{cite}`Odifreddi1989`; Section 2.5 of {cite}`SchwichtenbergWainer2012`).
+
+The question whether every function defined by recursion is primitive recursive arose from a
+lecture of Hilbert on the continuum problem, printed in 1926 ({cite}`Hilbert1926`; p. 271 of
+{cite}`Kleene1952`). Ackermann answered it in the negative in 1928. The function of Ackermann's
+paper has three variables, is defined by recursion on two of them at once, and grows faster than
+every primitive recursive function {cite:p}`Ackermann1928`. Examples of this kind are also
+credited to a paper of Sudan of 1927 ({cite}`Sudan1927`; Exercise II.2.2 of
+{cite}`Odifreddi1989`). Péter simplified the proof in 1935 with a function of two variables that
+satisfies the last two equations of {prf:ref}`def-ackermann-function` and has the value $2n+1$
+at $(0,n)$ {cite:p}`Peter1935`. The value $n+1$ is in a paper of R. M. Robinson of 1948
+{cite:p}`Robinson1948`. Hermes used the same function, and proved
+{prf:ref}`thm-ackermann-domination` with the sum of the variables in place of their maximum (§
+13, Lemma, p. 84 of {cite}`Hermes1969`; Section 17.2.3 of {cite}`Soare2016`). The sequence of
+functions $A(m,\cdot)$ is ascribed to Péter in Section 8.6 and Exercise 8.6.4 of
+{cite}`Avigad2023`.
+
+{prf:ref}`thm-goedel-beta` is a lemma in the paper of Gödel of 1931. Gödel used it to prove that
+every primitive recursive relation can be defined from addition and multiplication (Satz VII of
+{cite}`Goedel1931`). The function $\beta$ is in Gödel's lectures of 1934 at Princeton, with
+three variables, since the numbers $(z)_0$ and $(z)_1$ are given separately (§ 48 of
+{cite}`Kleene1952`). The theorem that the recursive functions can be obtained without primitive
+recursion is attributed to Gödel and Kleene (Theorem I.1.8 of {cite}`Odifreddi1989`). Kaye
+proves a version of {prf:ref}`thm-goedel-beta` within Peano arithmetic, with a third pairing
+function (Section 5.2, pp. 58–63 of {cite}`Kaye1991`).
+
+The text follows Odifreddi for the definition of the class and for $\beta$. In that book the
+functions have at least one variable, the recursion is on the last variable, and pairs are
+listed by increasing values of $m+n$, an order that is ascribed there to Cantor (Section I.1, p.
+27 of {cite}`Odifreddi1989`). Stronger forms of recursion, among them course-of-values recursion
+and a version of {prf:ref}`prop-recursion-along-measure` for finite sets, are treated by Avigad
+(Section 8.4 of {cite}`Avigad2023`; Theorem 8.4.2 of {cite}`Avigad2023`).
 
 % formalisation-note
 
 The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/Computability/Primrec/Basic.lean` and
-`Mathlib/Computability/Primrec/List.lean` (by Mario Carneiro),
-`Mathlib/Computability/Ackermann.lean` (by Violeta Hernández Palacios) and
-`Mathlib/Logic/Godel/GodelBetaFunction.lean` (by Shogo Saito, adapted for
-Mathlib by Hunter Monroe), with the pairing function in
-`Mathlib/Data/Nat/Pairing.lean` (by Leonardo de Moura and Mario Carneiro).
-Mathlib proves {prf:ref}`thm-ackermann-domination` for functions of one variable. Carneiro describes
-the design of this development in {cite}`Carneiro2019`.
+`Mathlib/Computability/Primrec/Basic.lean` and `Mathlib/Computability/Primrec/List.lean` (by
+Mario Carneiro), `Mathlib/Computability/Ackermann.lean` (by Violeta Hernández Palacios) and
+`Mathlib/Logic/Godel/GodelBetaFunction.lean` (by Shogo Saito, adapted for Mathlib by Hunter
+Monroe), with the pairing function in `Mathlib/Data/Nat/Pairing.lean` (by Leonardo de Moura and
+Mario Carneiro). Mathlib proves {prf:ref}`thm-ackermann-domination` for functions of one
+variable. Carneiro describes the design of this development in {cite}`Carneiro2019`.

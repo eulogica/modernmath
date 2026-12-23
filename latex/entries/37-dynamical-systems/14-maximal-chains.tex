@@ -1,6 +1,6 @@
 \section{The flow of maximal chains}\label{sec:maximal-chains}
 
-Uspenskij attached to every flow a second flow: the space of maximal chains of
+Every flow has a second flow attached to it: the space of maximal chains of
 closed sets. It shows that the action of a group on its universal minimal flow
 is never highly transitive, and for several homeomorphism groups it is the
 universal minimal flow itself.
@@ -28,13 +28,14 @@ connected.
 
 \begin{proposition}\label{prop:maximal-chains}
 \uses{def:maximal-chain, def:hyperspace}
+\source{\cite[Proposition~2.1]{Uspenskij2000}}
 Let $X$ be a nonempty compact space.
 \begin{enumerate}
 \item Every maximal chain $c$ is a closed subset of $\mathrm{Exp}(X)$. It
   contains $X$, and it has a least element, which is a singleton
   $\{r(c)\}$. The point $r(c)$ is the \emph{root} of $c$.
 \item $\Phi(X)$ is a closed subset of $\mathrm{Exp}(\mathrm{Exp}(X))$, hence
-  compact \cite[Proposition~2.1]{Uspenskij2000}.
+  compact.
 \item If $X$ is a $G$-flow, then $\Phi(X)$ is a subflow of
   $\mathrm{Exp}(\mathrm{Exp}(X))$, and the root map $r\colon\Phi(X)\to X$ is a
   surjective $G$-map.
@@ -42,14 +43,16 @@ Let $X$ be a nonempty compact space.
 \end{proposition}
 
 \begin{proof}
+\source{for (2), \cite[Proposition~2.1]{Uspenskij2000}; see also \cite[Section~1]{GlasnerWeiss2003}}
 (1) The relation $A\subseteq B$ is closed in
 $\mathrm{Exp}(X)\times\mathrm{Exp}(X)$, so the closure of a chain is a chain,
 and a maximal chain is closed. The set $X$, which belongs to $\mathrm{Exp}(X)$
 because it is nonempty, is comparable with every member of $c$, so $X\in c$. The intersection $F_0$ of all members of $c$ is nonempty by
 compactness and comparable with every member, so $F_0\in c$. If $x\in F_0$,
 then $\{x\}$ is contained in every member of $c$, so $\{x\}\in c$ and
-$F_0=\{x\}$. Statement (2) is due to Uspenskij; see also
-\cite[Section~1]{GlasnerWeiss2003}.
+$F_0=\{x\}$.
+
+(2) This statement is given here without proof.
 
 (3) Homeomorphisms of $X$ preserve inclusion, so $\Phi(X)$ is invariant, and
 $r(gc)=gr(c)$. If $c_i\to c$ and $U$ is a neighbourhood of $r(c)$, then
@@ -59,8 +62,9 @@ $x\in X$, Zorn's lemma extends the chain $\{\{x\},X\}$ to a maximal chain,
 whose root is $x$.
 \end{proof}
 
-\begin{theorem}[Uspenskij \cite{Uspenskij2000}]\label{thm:uspenskij-chains}
+\begin{theorem}[No $G$-map to the maximal chains]\label{thm:uspenskij-chains}
 \uses{prop:maximal-chains}
+\origin{\cite{Uspenskij2000}}
 Let $X$ be a $G$-flow with at least three points on which $G$ acts
 $3$-transitively, that is, transitively on triples of distinct points. Then
 there is no $G$-map $X\to\Phi(X)$.
@@ -85,8 +89,9 @@ and $gF$ are not comparable, a contradiction.
 \illustrates{prop:maximal-chains, thm:uspenskij-chains}
 \end{figure}
 
-\begin{corollary}[Uspenskij \cite{Uspenskij2000}]\label{cor:not-3-transitive}
+\begin{corollary}[Uspenskij's theorem]\label{cor:not-3-transitive}
 \uses{thm:uspenskij-chains, def:umf, prop:minimal-subflow, thm:ellis}
+\origin{\cite{Uspenskij2000}}
 If $M(G)$ has at least three points, then $G$ does not act $3$-transitively on
 $M(G)$.
 \end{corollary}
@@ -98,36 +103,59 @@ contains a minimal subflow, and $M(G)$ maps onto it, which contradicts
 Theorem~\ref{thm:uspenskij-chains} if the action is $3$-transitive.
 \end{proof}
 
-\begin{remark}[Uspenskij's formulation]\label{rem:uspenskij-proof}
+\begin{remark}[Chains fixed by a stabiliser]\label{rem:uspenskij-proof}
 \uses{thm:uspenskij-chains, cor:not-3-transitive, thm:pestov-circle}
-Uspenskij proves Corollary~\ref{cor:not-3-transitive}, which is Theorem~1.1
-of \cite{Uspenskij2000}, by the argument above, phrased with the stabiliser
+\source{\cite{Uspenskij2000}; \cite[Proposition~2.2]{Uspenskij2000};
+  \cite{GutmanTsankovZucker2021}; \cite[Example~2.3]{Uspenskij2000}}
+The argument for Corollary~\ref{cor:not-3-transitive} can also be phrased with the stabiliser
 $H$ of a point $p\in M(G)$: every $G$-flow receives a $G$-map from $M(G)$, so
 it has an $H$-fixed point, and in particular some maximal chain in $M(G)$ is
-fixed by $H$ \cite[Proposition~2.2]{Uspenskij2000}.
-Theorem~\ref{thm:uspenskij-chains} is the formulation of the argument in
-\cite{GutmanTsankovZucker2021}. The corollary cannot be improved to
+fixed by $H$.
+The corollary cannot be improved to
 $2$-transitivity: $\mathrm{Homeo}_+(\mathbb{S}^1)$ acts $2$-transitively on
 its universal minimal flow $\mathbb{S}^1$, and the stabiliser of a point fixes
-exactly two maximal chains \cite[Example~2.3]{Uspenskij2000}.
+exactly two maximal chains.
 \end{remark}
 
 \begin{remark}\label{rem:not-natural-action}
 \uses{cor:not-3-transitive, rem:uspenskij}
+\source{\cite{Uspenskij2000,GlasnerWeiss2003}}
 Consequently, if $X$ is a compact manifold of dimension greater than one, the
 Hilbert cube or the Cantor set, the universal minimal flow of
-$\mathrm{Homeo}(X)$ is not the natural action on $X$
-\cite{Uspenskij2000,GlasnerWeiss2003}. This is the result recalled in
+$\mathrm{Homeo}(X)$ is not the natural action on $X$. This is the result recalled in
 Remark~\ref{rem:uspenskij}.
 \end{remark}
 
 \begin{remark}[Connected chains]\label{rem:connected-chains}
 \uses{prop:maximal-chains}
+\source{\cite{GutmanTsankovZucker2021}}
 If $X$ is connected and has more than one point, the connected maximal chains
 form a nonempty, closed,
 invariant subset of $\Phi(X)$, so $\Phi(X)$ is not minimal. For the interval,
 the circle and the Lelek fan, the universal minimal flow of the homeomorphism
-group can be realised inside this subspace \cite{GutmanTsankovZucker2021}; see
+group can be realised inside this subspace; see
 Section~\ref{sec:continua}. For zero-dimensional spaces, $\Phi(X)$ itself can
 be the universal minimal flow; see Section~\ref{sec:zero-dim}.
 \end{remark}
+
+\history
+
+Vietoris defined in 1922 a topology on the set of closed subsets of a compact space, which became the
+second-order space of the original one \cite{Vietoris1922}. Uspenskij iterated the construction in a paper of
+2000 to obtain the space of maximal chains \cite{Uspenskij2000}. The reason was a question
+of Pestov, who had identified the universal minimal flow of the homeomorphism group of the circle with
+the circle and had asked for the Hilbert cube \cite{Pestov1998}. Corollary~\ref{cor:not-3-transitive} is
+the main theorem of the paper \cite[Theorem~1.1]{Uspenskij2000}. Its proof is the one described in
+Remark~\ref{rem:uspenskij-proof}, and the example of the circle is given there
+\cite[Proposition~2.2 and Example~2.3]{Uspenskij2000}. Theorem~\ref{thm:uspenskij-chains} separates the
+argument from the universal minimal flow. This formulation is that of Gutman, Tsankov and Zucker
+\cite{GutmanTsankovZucker2021}.
+
+Glasner and Weiss showed in 2003 that for the Cantor set the space of maximal chains is itself the universal
+minimal flow of the homeomorphism group \cite{GlasnerWeiss2003}. The first section of that paper contains
+the facts about maximal chains collected in Proposition~\ref{prop:maximal-chains}, with a reference to
+Uspenskij for part~(2). The description of the flow for the Hilbert cube and for manifolds of dimension at least two
+remained open; Pestov repeated the question in the monograph of 2006
+\cite[Section~6.4]{Pestov2006}. Gutman, Tsankov and Zucker proved in 2021 that these
+flows are not metrizable. Remark~\ref{rem:connected-chains} on connected chains follows the introduction of their paper
+\cite{GutmanTsankovZucker2021}.

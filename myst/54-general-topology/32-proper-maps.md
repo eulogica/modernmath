@@ -2,17 +2,16 @@
 # Proper maps
 
 A continuous map $f\colon X\to Y$ is proper if all its products $f\times\mathrm{id}_Z$ with
-identity maps are closed ({prf:ref}`def-proper-map`). By a theorem of Bourbaki this holds if
+identity maps are closed ({prf:ref}`def-proper-map`). This holds if
 and only if $f$ is closed and its fibres are compact, and also if and only if the limits of
 ultrafilters can be lifted along $f$ ({prf:ref}`thm-proper-map-criteria`). A space is compact
 if and only if its map to a point is proper, and every continuous map from a compact space to a
 Hausdorff space is proper ({prf:ref}`prop-proper-map-examples`). The inverse image of a
 compact set under a proper map is compact ({prf:ref}`prop-proper-map-compact`).
 
-The section follows Chapter I, §10 of {cite}`Bourbaki1989`. Engelking's perfect maps are the closed
-continuous maps with compact fibres that are defined on Hausdorff spaces
-(Section 3.7 of {cite}`Engelking1989`), that is, the proper maps defined on Hausdorff spaces. Compact
-spaces are those of [](#sec-compact-spaces), and proper actions of topological groups are in
+The closed continuous maps with compact fibres that are defined on Hausdorff spaces, that is,
+the proper maps defined on Hausdorff spaces, are also called perfect maps. Compact spaces are
+those of [](#sec-compact-spaces), and proper actions of topological groups are in
 [](#sec-properly-discontinuous-actions).
 
 :::{prf:definition} Proper map
@@ -20,7 +19,7 @@ spaces are those of [](#sec-compact-spaces), and proper actions of topological g
 
 Let $X$ and $Y$ be topological spaces. A map $f\colon X\to Y$ is *proper* if it is continuous
 and the map $f\times\mathrm{id}_Z\colon X\times Z\to Y\times Z$, $(x,z)\mapsto(f(x),z)$, is closed for
-every topological space $Z$ (Chapter I, §10, no. 1, Definition 1 of {cite}`Bourbaki1989`).
+every topological space $Z$.
 :::
 
 :::{prf:theorem} Characterisations of proper maps
@@ -34,11 +33,9 @@ equivalent:
 - (c) for every filter $\mathcal{F}$ on $X$ and every cluster point $y$ of $f_*(\mathcal{F})$
    there is a cluster point $x$ of $\mathcal{F}$ with $f(x)=y$;
 - (d) for every ultrafilter $\mathcal{U}$ on $X$ and every limit $y$ of $f_*(\mathcal{U})$ there
-   is a limit $x$ of $\mathcal{U}$ with $f(x)=y$.
-
-This is Chapter I, §10, no. 2, Theorem 1 of {cite}`Bourbaki1989`. If $Y$ is a Hausdorff space, $f$ is
+   is a limit $x$ of $\mathcal{U}$ with $f(x)=y$. If $Y$ is a Hausdorff space, $f$ is
 proper if and only if every ultrafilter $\mathcal{U}$ on $X$ for which $f_*(\mathcal{U})$ converges is
-itself convergent (Chapter I, §10, no. 2, Remark of {cite}`Bourbaki1989`).
+itself convergent.
 :::
 
 :::{prf:proof}
@@ -89,8 +86,6 @@ Let $f\colon X\to Y$ and $g\colon Y\to Z$ be continuous maps of topological spac
 1. If $g\circ f$ is proper and $f$ is surjective, then $g$ is proper.
 1. If $g\circ f$ is proper and $g$ is injective, then $f$ is proper.
 1. If $g\circ f$ is proper and $Y$ is a Hausdorff space, then $f$ is proper.
-
-This is Chapter I, §10, no. 1, Proposition 5 of {cite}`Bourbaki1989`.
 :::
 
 :::{prf:proof}
@@ -112,19 +107,15 @@ space, then $f(x)=y$ as well, because $f(x)$ and $y$ are limits of $f_*(\mathcal
 Let $X$ and $Y$ be topological spaces.
 
 1. A continuous injective map $f\colon X\to Y$ is proper if and only if it is closed, that is, if and
-   only if it is a closed embedding (Chapter I, §10, no. 1, Proposition 2 of {cite}`Bourbaki1989`). In
+   only if it is a closed embedding. In
    particular homeomorphisms and the inclusions of closed subspaces are proper.
 1. If $f\colon X\to Y$ is proper and $A\subseteq X$ is closed, then the restriction
-   $f|_A\colon A\to Y$ is proper
-   (Chapter I, §10, no. 1, Corollary 1 to Proposition 5 of {cite}`Bourbaki1989`), and $f(X)$ is closed in $Y$.
-1. If $X$ is a compact space and $Y$ is a Hausdorff space, every continuous map $X\to Y$ is proper
-   (Chapter I, §10, no. 2, Corollary 2 to Theorem 1 of {cite}`Bourbaki1989`).
-1. If $X$ is a compact space, the projection $X\times Y\to Y$ is proper
-   (Chapter I, §10, no. 2, Corollary 5 to Theorem 1 of {cite}`Bourbaki1989`).
+   $f|_A\colon A\to Y$ is proper, and $f(X)$ is closed in $Y$.
+1. If $X$ is a compact space and $Y$ is a Hausdorff space, every continuous map $X\to Y$ is proper.
+1. If $X$ is a compact space, the projection $X\times Y\to Y$ is proper.
 1. Let $Y$ be a $T_1$ space and $y\in Y$. The constant map $X\to Y$ with value $y$ is proper if and
    only if $X$ is a compact space. In particular $X$ is a compact space if and only if the map from $X$
-   to a space with one point is proper
-   (Chapter I, §10, no. 2, Corollary 1 to Theorem 1 of {cite}`Bourbaki1989`).
+   to a space with one point is proper.
 
 :::
 
@@ -151,8 +142,7 @@ map is closed and continuous. Its fibres are $\emptyset$ and $X$, and
 :label: prop-proper-map-products
 
 Let $(f_i\colon X_i\to Y_i)_{i\in I}$ be a family of proper maps. Then the product map
-$(x_i)_{i\in I}\mapsto(f_i(x_i))_{i\in I}$ from $\prod_{i\in I}X_i$ to $\prod_{i\in I}Y_i$ is proper
-(Chapter I, §10, no. 2, Corollary 3 to Theorem 1 of {cite}`Bourbaki1989`). In particular, if $f\colon X\to Y$
+$(x_i)_{i\in I}\mapsto(f_i(x_i))_{i\in I}$ from $\prod_{i\in I}X_i$ to $\prod_{i\in I}Y_i$ is proper. In particular, if $f\colon X\to Y$
 and $g\colon Z\to W$ are proper, so is the map $(x,z)\mapsto(f(x),g(z))$ from $X\times Z$ to $Y\times W$.
 :::
 
@@ -174,8 +164,7 @@ For the maps from compact spaces to a point this is Tychonoff's theorem
 :::{prf:proposition} Inverse images of compact sets
 :label: prop-proper-map-compact
 
-Let $f\colon X\to Y$ be a proper map and $K\subseteq Y$ a compact set. Then $f^{-1}(K)$ is compact
-(Chapter I, §10, no. 2, Proposition 6 of {cite}`Bourbaki1989`). In particular, if $Y$ is a compact space, so
+Let $f\colon X\to Y$ be a proper map and $K\subseteq Y$ a compact set. Then $f^{-1}(K)$ is compact. In particular, if $Y$ is a compact space, so
 is $X$.
 :::
 
@@ -185,6 +174,27 @@ contains $K$, so it converges to a point $y\in K$ ({prf:ref}`thm-compact-criteri
 {prf:ref}`thm-proper-map-criteria`, $\mathcal{U}$ converges to a point $x$ with $f(x)=y$, and
 $x\in f^{-1}(K)$. So $f^{-1}(K)$ is compact by {prf:ref}`thm-compact-criteria`.
 :::
+
+% history
+
+Proper maps were introduced several times. According to Engelking, Vaĭnšteĭn was the first, in
+1947, for metric spaces. Independently, Leray, in the paper of 1950 on the spectral sequence of
+a continuous map {cite:p}`Leray1950`, and Bourbaki, in 1951, studied these maps between locally
+compact spaces, and defined them by the condition that the inverse images of compact sets are
+compact (notes to Section 3.7 of {cite}`Engelking1989`); compare
+{prf:ref}`prop-proper-map-compact`.
+
+{prf:ref}`def-proper-map`, by the products with identity maps, and the equivalence of the
+conditions of {prf:ref}`thm-proper-map-criteria` date from the third edition of Bourbaki's first
+chapter, of 1961 {cite:p}`Bourbaki1961`. That products of proper maps are proper was proved by
+Frolík in 1960 {cite:p}`Frolik1960` and by Bourbaki in 1961 (notes to Section 3.7 of
+{cite}`Engelking1989`). For the maps to a point this is Tychonoff's theorem, and the proof in
+the text, by ultrafilters, is an extension of the proof of that theorem.
+
+The text follows Bourbaki (Chapter I, §10 of {cite}`Bourbaki1989`), where no separation axiom is
+assumed. Engelking treats these maps under the name of perfect maps, and defines them as the
+closed continuous maps with compact fibres on Hausdorff spaces (Section 3.7 of
+{cite}`Engelking1989`).
 
 % formalisation-note
 

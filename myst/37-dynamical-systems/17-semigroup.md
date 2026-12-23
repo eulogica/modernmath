@@ -4,8 +4,7 @@
 The universal property of the greatest ambit turns it into a compact
 semigroup. Minimal flows inside it are minimal ideals, and comparing it with
 the enveloping semigroup of the universal minimal flow leads to Ellis's
-problem and to a conjecture of Pestov. Some sources, such as
-{cite}`BartosovaZucker2019`, work with right actions; their semigroups are then
+problem and to Pestov's conjecture. If one works with right actions instead, the semigroups are
 left topological rather than right topological.
 
 :::{prf:definition} Right topological semigroups
@@ -15,7 +14,7 @@ A *compact right topological semigroup* is a semigroup $S$ with a compact
 topology in which, for every $q\in S$, the map $p\mapsto pq$ is continuous. An
 element $u\in S$ is an *idempotent* if $uu=u$. A *left ideal* is a
 nonempty set $I\subseteq S$ with $SI\subseteq I$. Terminology varies: such
-semigroups are called left topological in {cite}`Uspenskij2000`.
+semigroups are also called left topological.
 :::
 
 :::{prf:proposition}
@@ -24,8 +23,7 @@ semigroups are called left topological in {cite}`Uspenskij2000`.
 For $x\in S(G)$, let $\rho_x\colon(S(G),1)\to(\overline{Gx},x)$ be the morphism
 of ambits given by {prf:ref}`prop-greatest-ambit`, and put
 $yx=\rho_x(y)$. This makes $S(G)$ a compact right topological semigroup with
-identity $1$, in which left multiplication by $g\in G$ is the action of $g$
-(Theorem 3.1 of {cite}`Uspenskij2000`).
+identity $1$, in which left multiplication by $g\in G$ is the action of $g$.
 :::
 
 :::{prf:proof}
@@ -57,9 +55,8 @@ left ideal $S(G)x=\rho_x(S(G))$, which is closed, so minimal left ideals are
 closed and are the minimal subflows. They are isomorphic to $M(G)$ by
 {prf:ref}`cor-umf-in-ambit`.
 
-(2) A minimal left ideal $M$ is a closed subsemigroup, so it contains an idempotent, by
-a theorem of Ellis ({prf:ref}`cor-compact-subsemigroup-idempotent`); see also
-Theorem 3.2 of {cite}`Uspenskij2000`. Let $u\in M$ be an idempotent. Then
+(2) A minimal left ideal $M$ is a closed subsemigroup, so it contains an idempotent, by the
+Ellis–Numakura lemma ({prf:ref}`cor-compact-subsemigroup-idempotent`). Let $u\in M$ be an idempotent. Then
 $S(G)u$ is a left ideal contained in $M$, so $M=S(G)u$, and $pu=p$ for every
 $p=qu\in M$. The map $p\mapsto pu$ is continuous, and it is a $G$-map by
 associativity.
@@ -90,48 +87,46 @@ $S(G)\to E(M(G))$.
 
 Ellis's problem ({prf:ref}`rem-ellis-problem`) asks whether the canonical
 map $S(G)\to E(M(G))$ is always an isomorphism. For a nontrivial extremely
-amenable group it is not, since $E(M(G))$ is a point while $S(G)$ is not
-{cite}`Pestov1998`.
+amenable group it is not, since $E(M(G))$ is a point while $S(G)$ is not.
 :::
 
-:::{prf:theorem} {cite:t}`Glasner1998`
+:::{prf:theorem} Monothetic groups and the integers
 :label: thm-glasner-monothetic
 
 1. There is an infinite monothetic Polish group (one with a dense cyclic
-   subgroup) that is extremely amenable. This answers a question of Mitchell.
+   subgroup) that is extremely amenable.
 2. For $\mathbb{Z}$ with the discrete topology, the greatest ambit
    $\beta\mathbb{Z}$ is not isomorphic to $E(M(\mathbb{Z}))$.
 
 :::
 
-:::{prf:conjecture} Pestov
+:::{prf:conjecture} Pestov's conjecture
 :label: conj-pestov
 
 For a topological group $G$, the canonical map $S(G)\to E(M(G))$ is an
 isomorphism if and only if $G$ is precompact, that is, isomorphic to a
-subgroup of a compact group (page 4163 of {cite}`Pestov1998`).
+subgroup of a compact group.
 :::
 
 :::{prf:remark}
 :label: rem-pestov-conjecture
 
 If $G$ is precompact, $S(G)$, $M(G)$ and $E(M(G))$ are all isomorphic to the
-completion of $G$, which is a compact group {cite}`BartosovaZucker2019`; compare
+completion of $G$, which is a compact group; compare
 {prf:ref}`ex-umf-compact`. So the conjecture concerns non-precompact
-groups. Pestov showed that the canonical map is an isomorphism if and only if
+groups. The canonical map is an isomorphism if and only if
 the retractions of $S(G)$ onto a fixed minimal subflow, as in
-{prf:ref}`prop-minimal-ideals`, separate the points of $S(G)$
-{cite}`BartosovaZucker2019`.
+{prf:ref}`prop-minimal-ideals`, separate the points of $S(G)$.
 :::
 
-:::{prf:theorem} {cite:t}`GTWZ2021`
+:::{prf:theorem} Infinite discrete groups
 :label: thm-gtwz
 
 Pestov's conjecture holds for discrete groups: if $G$ is an infinite discrete
 group, then $\beta G$ is not isomorphic to $E(M(G))$.
 :::
 
-:::{prf:theorem} {cite:t}`BartosovaZucker2019`
+:::{prf:theorem} Automorphism groups of homogeneous structures
 :label: thm-bartosova-zucker
 
 Let $G$ be $S_\infty$, the automorphism group of a random $K_n$-free graph, or
@@ -142,9 +137,33 @@ isomorphic to $E(M(G))$.
 :::{prf:remark}
 :label: rem-bartosova-zucker
 
-The proof uses the explicit universal minimal flows of
+The proof of {prf:ref}`thm-bartosova-zucker` uses the explicit universal minimal flows of
 [](#sec-kpt-umf) and only works when $M(G)$ is metrizable. The
-methods of {cite}`GTWZ2021` are of a different kind: they rely on a
+proof of {prf:ref}`thm-gtwz` is of a different kind: it relies on a
 disjointness property that groups with metrizable universal minimal flow
-never have {cite}`BartosovaZucker2019`.
+never have.
 :::
+
+% history
+
+Ellis introduced the enveloping semigroup of a flow in 1960 {cite:p}`Ellis1960Semigroup`. The
+existence of idempotents in compact semigroups goes back to papers of Numakura of 1952
+{cite:p}`Numakura1952` and of Ellis of 1958 {cite:p}`Ellis1958`. The semigroup structure of the
+greatest ambit is developed for discrete groups in the lectures of Ellis of 1969
+{cite:p}`Ellis1969`. For topological groups the text follows the appendix of a paper of
+Uspenskij, who derives the uniqueness of the universal minimal flow from it (Theorems 3.1 and
+3.2 of {cite}`Uspenskij2000`). Uspenskij calls the semigroups of {prf:ref}`def-rt-semigroup`
+left topological; Bartošová and Zucker work with right actions {cite:p}`BartosovaZucker2019`.
+
+Pestov finds Ellis's problem in Chapter 7 of the same lectures; other authors only attribute it
+to Ellis. Pestov settled it in the negative with extremely amenable groups, gave examples of
+other kinds, and stated {prf:ref}`conj-pestov` at the end of the paper, which appeared in 1998
+{cite:p}`Pestov1998`. In the same year Glasner published {prf:ref}`thm-glasner-monothetic`,
+whose first part answers a question of Mitchell {cite:p}`Glasner1998`. The second part is
+connected with a conjecture that Furstenberg had made in the first study of disjointness of
+flows (Section 1 of {cite}`GTWZ2021`).
+
+Bartošová and Zucker recall the criterion by retractions, which they attribute to Pestov, and
+proved {prf:ref}`thm-bartosova-zucker` in 2019 {cite:p}`BartosovaZucker2019`. For infinite
+discrete groups the conjecture was confirmed by Glasner, Tsankov, Weiss and Zucker, who show
+that the Bernoulli flow of such a group is disjoint from every minimal flow {cite:p}`GTWZ2021`.

@@ -11,12 +11,12 @@ Section~\ref{sec:states}).
 
 \begin{definition}[C*-algebra]\label{def:cstar-algebra}
 \uses{def:banach-algebra, def:spectrum}
+\source{\cite[Section~I.1]{Davidson1996}}
 A \emph{C*-algebra} is a Banach $*$-algebra $A$ such that
 $\|a^*a\|=\|a\|^2$ for all $a\in A$. An element $a$ of $A$ is
 \emph{self-adjoint} if $a^*=a$, \emph{normal} if $a^*a=aa^*$, and, when $A$
 has a unit $1$, \emph{unitary} if $u^*u=uu^*=1$; a self-adjoint element $a$
-is \emph{positive} if $\sigma(a)\subseteq[0,\infty)$
-\cite[Section~I.1]{Davidson1996}. The involution of a C*-algebra is
+is \emph{positive} if $\sigma(a)\subseteq[0,\infty)$. The involution of a C*-algebra is
 isometric, and the unit, if there is one, satisfies $1^*=1$ and $\|1\|=1$.
 We write $A_{\mathrm{sa}}$ for the self-adjoint elements of $A$ and $A_+$ for
 the positive ones.
@@ -24,7 +24,8 @@ the positive ones.
 
 \begin{example}\label{ex:cstar-algebras}
 \uses{def:cstar-algebra}
-The following are C*-algebras \cite[Examples~I.1.1 and~I.1.2]{Davidson1996}.
+\source{\cite[Examples~I.1.1 and~I.1.2]{Davidson1996}}
+The following are C*-algebras.
 \begin{enumerate}
 \item The algebra $B(H)$ of all bounded operators on a Hilbert space $H$,
   with the operator norm and the adjoint, since $\|T^*T\|=\|T\|^2$; in
@@ -43,25 +44,24 @@ The following are C*-algebras \cite[Examples~I.1.1 and~I.1.2]{Davidson1996}.
 
 \begin{proposition}[Unitisation]\label{prop:unitisation}
 \uses{def:cstar-algebra}
+\source{\cite[Proposition~I.1.3]{Davidson1996}; \cite[Proposition~1.1.3]{Pedersen2018}}
 Every C*-algebra $A$ without unit is contained in a unital C*-algebra
 $\widetilde{A}$ as a maximal ideal of codimension one: $\widetilde{A}=A\oplus\mathbb{C}$
 with the product $(a,\lambda)(b,\mu)=(ab+\lambda b+\mu a,\lambda\mu)$, the
 involution $(a,\lambda)^*=(a^*,\bar\lambda)$ and the norm
 $\|(a,\lambda)\|=\sup\{\|ab+\lambda b\| : \|b\|\leq1\}$ of the operator of
-left multiplication on $A$ \cite[Proposition~I.1.3]{Davidson1996},
-\cite[Proposition~1.1.3]{Pedersen2018}.
+left multiplication on $A$.
 \end{proposition}
 
 For an element $a$ of a C*-algebra $A$ without unit, the spectrum
-$\sigma(a)$ is computed in $\widetilde{A}$; it always contains $0$
-\cite[1.1.4]{Pedersen2018}. When $A$ is unital we set $\widetilde{A}=A$.
+$\sigma(a)$ is computed in $\widetilde{A}$; it always contains $0$. When $A$ is unital we set $\widetilde{A}=A$.
 
 \begin{proposition}\label{prop:normal-norm}
 \uses{def:cstar-algebra, thm:spectrum-compact, prop:spectral-radius, prop:unitisation}
+\source{\cite[1.1.4]{Pedersen2018}; \cite[Corollary~I.3.4]{Davidson1996}}
 Let $A$ be a C*-algebra. If $a\in A$ is self-adjoint, then
 $\|a^{2^n}\|=\|a\|^{2^n}$ for every $n$, and hence $\|a\|=r(a)$. More
-generally $\|a\|=r(a)$ for every normal element $a$ \cite[1.1.4]{Pedersen2018},
-\cite[Corollary~I.3.4]{Davidson1996}.
+generally $\|a\|=r(a)$ for every normal element $a$.
 \end{proposition}
 
 \begin{proof}
@@ -87,7 +87,35 @@ one norm making it a C*-algebra.
 \end{corollary}
 
 \begin{proof}
+\source{\cite[Exercise~I.6]{Davidson1996}}
 Since $a^*a$ is self-adjoint, $\|a\|^2=\|a^*a\|=r(a^*a)$ by
 Proposition~\ref{prop:normal-norm}, and the spectral radius depends only on
-the algebra. Davidson proposes this as an exercise \cite[Exercise~I.6]{Davidson1996}.
+the algebra.
 \end{proof}
+
+\history
+
+Algebras of operators on a Hilbert space that are closed under the adjoint were first studied by von
+Neumann, in 1929, for topologies weaker than that of the norm \cite{vonNeumann1929Algebra}. The
+abstract notion for the norm topology was introduced by Gelfand and Neumark in 1943
+\cite{GelfandNeumark1943}. Their normed $*$-rings are complete complex algebras with unit and an
+involution that satisfy $\|x^*x\|=\|x^*\|\,\|x\|$ and $\|x^*\|=\|x\|$ and in which $1+x^*x$ is
+always invertible. They noted that the first two conditions may be replaced by $\|x^*x\|=\|x\|^2$,
+and conjectured that the last two follow from the rest. How this was settled is told in the History
+of Section~\ref{sec:positivity}; the book of Doran and Belfi treats the characterisations of
+C*-algebras by different systems of axioms \cite{DoranBelfi1986}. The same paper shows that an
+isomorphism of such algebras preserves the norm \cite[Corollary~6]{GelfandNeumark1943}, which is the
+content of Corollary~\ref{cor:unique-norm}. The step from the identity $\|x^2\|=\|x\|^2$ to the
+equality of the norm with the spectral radius had been made by Gelfand in 1941, for commutative
+algebras \cite[Satz~16, Folgerung~3]{Gelfand1941}.
+
+The name C*-algebra is due to Segal, who gave it in 1947 to the norm-closed self-adjoint algebras of
+operators on a Hilbert space \cite{Segal1947}. The abstract algebras were called B*-algebras, after
+Rickart \cite{Rickart1946,Kaplansky1949Normed}. The use of the one name C*-algebra for both became
+general only after the appearance of Dixmier's book in 1964 \cite[II.1.1.2]{Blackadar2006}, of which
+\cite{Dixmier1977} is the English translation.
+
+The definitions and the examples follow the first section of Davidson's book \cite{Davidson1996};
+the unitisation and the equality of norm and spectral radius are also in Pedersen's book
+\cite{Pedersen2018}. Corollary~\ref{cor:unique-norm} is an exercise in the former
+\cite[Exercise~I.6]{Davidson1996}.

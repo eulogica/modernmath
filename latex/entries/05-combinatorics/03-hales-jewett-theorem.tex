@@ -25,13 +25,10 @@ This entry contains the following statements.
 \item Remark~\ref{rem:noughts-and-crosses}: noughts and crosses in many dimensions.
 \end{itemize}
 
-Hales and Jewett proved the theorem in \cite{HalesJewett1963} and applied it to games in which the
-players try to occupy all points of a line. Their proof is by induction on the number of letters and,
-for a fixed alphabet, on the number of colours. The proof below is also by induction on the number of
-letters. For a fixed alphabet it constructs more and more lines that meet in one word and, apart
-from this word, have pairwise different colours. The number of colours is finite, so this must
-come to an end, and it ends with a line of one colour. The version for subspaces is due to Graham and
-Rothschild, as reported in \cite[Section~3.1]{GeherSagdeevToth2024}. Hindman's theorem
+The theorem is proved by induction on the number of letters. For a fixed alphabet the proof constructs
+more and more lines that meet in one word and, apart from this word, have pairwise different colours. The
+number of colours is finite, so this must come to an end, and it ends with a line of one colour. The version for
+subspaces follows from the theorem for lines over an alphabet of words. Hindman's theorem
 (Section~\ref{sec:hindman-theorem}) is another theorem on finite colourings of semigroups.
 
 In this entry a \emph{colouring} of a set $X$ with a set $K$ of colours is a map $c\colon X\to K$, and a
@@ -41,6 +38,7 @@ length $n$ over the alphabet $A$. If $I$ and $I'$ are disjoint, $A^{I\cup I'}$ i
 $A^I\times A^{I'}$; in particular $A^{m+n}$ is identified with $A^m\times A^n$.
 
 \begin{definition}[Combinatorial lines and subspaces]\label{def:combinatorial-line}
+\origin{\cite[Sections~1 and~2]{DodosKanellopoulosTyros2014}}
 Let $A$, $I$ and $J$ be sets with $A\cap J=\emptyset$. A \emph{variable word} over $A$, with places $I$ and
 variables $J$, is a map $w\colon I\to A\cup J$ such that every $j\in J$ is equal to $w(i)$ for at least one
 $i\in I$. For $x\in A^J$ let $w(x)\in A^I$ be the element that is obtained when $x_j$ is written in
@@ -55,8 +53,7 @@ x_j&\text{if }w(i)=j\in J.
 The set $\{w(x):x\in A^J\}$ is a \emph{combinatorial subspace} of $A^I$. If $J$ has $m$ elements, it is
 a subspace of \emph{dimension} $m$. If there is only one variable, $J=\{v\}$, we write $w(a)$ for the
 element of $A^I$ that is obtained when $a\in A$ is written in the places of $v$, and
-$\{w(a):a\in A\}$ is a \emph{combinatorial line} of $A^I$. See
-\cite[Sections~1 and~2]{DodosKanellopoulosTyros2014} for words of finite length.
+$\{w(a):a\in A\}$ is a \emph{combinatorial line} of $A^I$.
 \end{definition}
 
 \begin{example}[Lines]\label{ex:combinatorial-lines}
@@ -72,11 +69,11 @@ $\{11,22,33\}$. The other diagonal $\{13,22,31\}$ is not a combinatorial line.
 
 \begin{proposition}[Basic properties of variable words]\label{prop:combinatorial-lines}
 \uses{def:combinatorial-line}
+\origin{\cite[Section~2]{DodosKanellopoulosTyros2014}}
 Let $A$, $I$ and $J$ be sets with $A\cap J=\emptyset$, and let $w$ be a variable word over $A$ with places $I$
 and variables $J$.
 \begin{enumerate}
-\item The map $x\mapsto w(x)$ from $A^J$ to $A^I$ is injective
-  \cite[Section~2]{DodosKanellopoulosTyros2014}.
+\item The map $x\mapsto w(x)$ from $A^J$ to $A^I$ is injective.
 \item Suppose that $A$ has at least two elements. If $w'$ is a variable word over $A$ with places $I$ and
   variables $J$, and $w'(x)=w(x)$ for every $x\in A^J$, then $w'=w$. If there is only one variable, this
   holds already if $\{w'(a):a\in A\}=\{w(a):a\in A\}$.
@@ -111,10 +108,9 @@ $u(i)\in A^J$, and $x_j$ if $u(i)=v$. This is the component of $\widehat{u}(x)$.
 
 \begin{theorem}[Hales--Jewett theorem]\label{thm:hales-jewett}
 \uses{def:combinatorial-line}
+\origin{\cite[proof of Theorem~1]{HalesJewett1963}; \cite[Corollary~14.8 and Exercise~14.2.1]{HindmanStrauss2012}}
 Let $A$ be a finite set and $r\geq1$. There is $n\geq1$ such that for every $N\geq n$ and every colouring of
-$A^N$ with $r$ colours there is a monochromatic combinatorial line of $A^N$
-\cite[proof of Theorem~1]{HalesJewett1963}, \cite[Corollary~14.8 and
-Exercise~14.2.1]{HindmanStrauss2012}.
+$A^N$ with $r$ colours there is a monochromatic combinatorial line of $A^N$.
 \end{theorem}
 
 \begin{proof}
@@ -162,9 +158,10 @@ $s+1$ variable words are focused at $(u(z),f)$ for $c$.
 
 \begin{theorem}[Multidimensional Hales--Jewett theorem]\label{thm:hales-jewett-multidimensional}
 \uses{def:combinatorial-line}
+\origin{\cite[Theorem~4.2]{Promel2013}}
 Let $A$ be a finite set, $m\geq1$ and $r\geq1$. There is $n\geq1$ such that for every $N\geq n$ and every
 colouring of $A^N$ with $r$ colours there is a monochromatic combinatorial subspace of $A^N$ of dimension
-$m$ \cite[Theorem~7]{GeherSagdeevToth2024}.
+$m$.
 \end{theorem}
 
 \begin{proof}
@@ -179,9 +176,10 @@ $N\geq m$, and it is monochromatic.
 \end{proof}
 
 \begin{corollary}[Homothetic copies of a finite set]\label{cor:homothetic-copies}
+\origin{\cite[Corollary to Theorem~1, p.~225]{HalesJewett1963}}
 Let $H$ be a commutative semigroup, written additively, $S\subseteq H$ a nonempty finite set, and
 $c$ a colouring of $H$ with finitely many colours. There are $b\in H$ and an integer $d\geq1$ such that the
-set $\{b+ds:s\in S\}$ is monochromatic \cite[Corollary to Theorem~1, p.~225]{HalesJewett1963}.
+set $\{b+ds:s\in S\}$ is monochromatic.
 \end{corollary}
 
 \begin{proof}
@@ -193,14 +191,13 @@ in the other places. The sum of $s_0$ and of the letters of $w(s)$ is $b+ds$, fo
 \end{proof}
 
 \begin{theorem}[Van der Waerden's theorem]\label{thm:van-der-waerden}
+\origin{\cite[Section~2]{HalesJewett1963}; \cite[Corollary to Theorem~1, p.~225]{HalesJewett1963}; \cite[Theorem~5.4]{HindmanStrauss2012}}
 \begin{enumerate}
 \item For all integers $k,r\geq1$ there is $N\geq1$ such that for every colouring of $\{1,\dots,N\}$ with
   $r$ colours there are integers $b,d\geq1$ for which the arithmetic progression
-  $b,b+d,\dots,b+(k-1)d$ lies in $\{1,\dots,N\}$ and is monochromatic
-  \cite[Section~2]{HalesJewett1963}.
+  $b,b+d,\dots,b+(k-1)d$ lies in $\{1,\dots,N\}$ and is monochromatic.
 \item If the set of the positive integers is the union of finitely many sets $A_1,\dots,A_r$, one of them
-  contains arithmetic progressions of every finite length
-  \cite[Corollary to Theorem~1, p.~225]{HalesJewett1963}, \cite[Theorem~5.4]{HindmanStrauss2012}.
+  contains arithmetic progressions of every finite length.
 \end{enumerate}
 \end{theorem}
 
@@ -220,9 +217,6 @@ $k$. Some $i$ is equal to $i(k)$ for infinitely many $k$. A progression of lengt
 every smaller length, so $A_i$ contains arithmetic progressions of every finite length.
 \end{proof}
 
-The second part answers, for two sets, a question that was proposed at Göttingen in 1927; van der Waerden
-answered it by proving the first part \cite[Section~2]{HalesJewett1963}.
-
 \begin{example}[No infinite progression]\label{ex:no-infinite-progression}
 \uses{thm:van-der-waerden}
 In the second part of Theorem~\ref{thm:van-der-waerden} the length cannot be infinite. For
@@ -234,15 +228,33 @@ consecutive integers greater than $b$. So the progression meets both classes.
 
 \begin{remark}[Noughts and crosses]\label{rem:noughts-and-crosses}
 \uses{thm:hales-jewett, def:combinatorial-line}
-Hales and Jewett consider the game in which two players in turn choose points of $\{1,\dots,k\}^n$ that have
+\source{\cite[Theorem~4]{HalesJewett1963}; \cite[Lemma~4]{HalesJewett1963}}
+Consider the game in which two players in turn choose points of $\{1,\dots,k\}^n$ that have
 not been chosen before, and a player wins by choosing all $k$ points of a straight line. For $k=3$ and $n=2$
 this is noughts and crosses, also called tic-tac-toe. Every combinatorial line is a straight line, so by
 Theorem~\ref{thm:hales-jewett}, with two colours, the game cannot end in a draw if $n$ is large enough for
-the given $k$. It follows that the first player can force a win \cite[Theorem~4]{HalesJewett1963}: one of the
+the given $k$. It follows that the first player can force a win: one of the
 players can, and if it were the second one, the first player could begin with an arbitrary move and then
-follow the strategy of the second player, since an additional point is never a disadvantage
-\cite[Lemma~4]{HalesJewett1963}.
+follow the strategy of the second player, since an additional point is never a disadvantage.
 \end{remark}
+
+\history
+
+In 1927 van der Waerden proved the theorem on arithmetic progressions \cite{VanDerWaerden1927}. The question had been
+proposed in Göttingen, for a division of the positive integers into two sets, and van der Waerden answered it by
+proving the statement on finite intervals, as Hales and Jewett report \cite[Section~2]{HalesJewett1963}.
+
+Hales and Jewett found the theorem on words in 1963, in a paper on games in which the players try to occupy all points of
+a line \cite{HalesJewett1963}. They derived from it Corollary~\ref{cor:homothetic-copies}, the theorem of van der Waerden
+and the results of Remark~\ref{rem:noughts-and-crosses} on noughts and crosses. Their proof is by induction on the number
+of letters and, for a fixed alphabet, on the number of colours. Hindman and Strauss deduce the theorem from the algebra
+of the ultrafilters on the semigroup of all words \cite[Corollary~14.8]{HindmanStrauss2012}.
+
+Combinatorial subspaces are also called parameter sets. They are due to Graham and Rothschild, whose theorem of 1971
+colours the subspaces of a given dimension in place of the words \cite{GrahamRothschild1971}, as Prömel reports
+\cite[Section~3.1 and Theorem~5.1]{Promel2013}. Theorem~\ref{thm:hales-jewett-multidimensional} is stated as in the book of
+Prömel \cite[Theorem~4.2]{Promel2013}, and the terminology for words is that of Dodos, Kanellopoulos and Tyros
+\cite[Sections~1 and~2]{DodosKanellopoulosTyros2014}.
 
 % formalisation-note
 

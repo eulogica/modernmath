@@ -10,7 +10,7 @@ particular every lattice-ordered group is right-orderable.
 
 Throughout, $G$ is a lattice-ordered group ({prf:ref}`def-po-group`),
 and for $g\in G$ we write $g^+=g\vee1$, $g^-=g^{-1}\vee1$ and
-$|g|=g\vee g^{-1}$ (Section 2.3 of {cite}`Glass1999`).
+$|g|=g\vee g^{-1}$.
 
 :::{prf:example}
 :label: ex-l-groups
@@ -18,56 +18,50 @@ $|g|=g\vee g^{-1}$ (Section 2.3 of {cite}`Glass1999`).
 Every totally ordered group is lattice-ordered, with $g\vee h=\max(g,h)$. The
 group of real sequences and the group $A(\Omega)$ of order-preserving
 permutations of a totally ordered set, with the orders of
-{prf:ref}`ex-po-groups`, are lattice-ordered
-(Examples 1.3.13 and 1.3.19 of {cite}`Glass1999`).
+{prf:ref}`ex-po-groups`, are lattice-ordered.
 :::
 
 :::{prf:lemma}
 :label: lem-l-group-powers
 
-If $g^n\geq1$ for some $n>0$, then $g\geq1$
-(Lemma 2.1.2 of {cite}`Glass1999`). Hence every lattice-ordered group is
-torsion-free (Corollary 2.1.3 of {cite}`Glass1999`).
+If $g^n\geq1$ for some $n>0$, then $g\geq1$. Hence every lattice-ordered group is
+torsion-free.
 :::
 
 :::{prf:proof}
 By induction, $(g\wedge1)^n=g^n\wedge g^{n-1}\wedge\dots\wedge g\wedge1$. If
 $g^n\geq1$, this equals $g^{n-1}\wedge\dots\wedge1=(g\wedge1)^{n-1}$, so
-$g\wedge1=1$ and $g\geq1$ (Lemma 2.1.2 of {cite}`Glass1999`). If $g^n=1$, the same
+$g\wedge1=1$ and $g\geq1$. If $g^n=1$, the same
 applies to $g$ and to $g^{-1}$, so $g=1$.
 :::
 
 :::{prf:lemma}
 :label: lem-disjoint-commute
 
-If $g\wedge h=1$, then $g$ and $h$ commute and $g\vee h=gh$
-(Lemma 2.3.4 of {cite}`Glass1999`).
+If $g\wedge h=1$, then $g$ and $h$ commute and $g\vee h=gh$.
 :::
 
 :::{prf:proof}
 By {prf:ref}`lem-po-inverse`,
 $gh=g(g\wedge h)^{-1}h=g(g^{-1}\vee h^{-1})h=h\vee g$, and similarly
-$hg=g\vee h$ (Lemma 2.3.4 of {cite}`Glass1999`).
+$hg=g\vee h$.
 :::
 
 :::{prf:lemma}
 :label: lem-l-group-distributive
 
-The lattice of a lattice-ordered group is distributive
-(Lemma 2.3.5 of {cite}`Glass1999`). More generally, if the supremum of a family
+The lattice of a lattice-ordered group is distributive. More generally, if the supremum of a family
 $(g_i)_{i\in I}$ exists, then for every $f$ the supremum of $(fg_i)$ is
 $f\bigvee_ig_i$, the supremum of $(f\wedge g_i)$ is $f\wedge\bigvee_ig_i$,
-and the infimum of $(g_i^{-1})$ is $(\bigvee_ig_i)^{-1}$; and dually
-(Lemma 2.3.6 of {cite}`Glass1999`).
+and the infimum of $(g_i^{-1})$ is $(\bigvee_ig_i)^{-1}$; and dually.
 :::
 
 :::{prf:proposition} Positive and negative parts
 :label: prop-positive-negative-parts
 
-For all $f,g\in G$ and $n>0$ (Lemma 2.3.8 of {cite}`Glass1999`):
+For all $f,g\in G$ and $n>0$:
 
-1. $|g|=g^+g^-\geq1$, and $|g|=1$ if and only if $g=1$
-   (Corollary 2.3.9 of {cite}`Glass1999`);
+1. $|g|=g^+g^-\geq1$, and $|g|=1$ if and only if $g=1$;
 1. $g^+\wedge g^-=1$ and $g=g^+(g^-)^{-1}$;
 1. $(fg)^+\leq f^+g^+$;
 1. $(g^+)^n=(g^n)^+$, $(g^-)^n=(g^n)^-$ and $|g|^n=|g^n|$;
@@ -78,9 +72,7 @@ For all $f,g\in G$ and $n>0$ (Lemma 2.3.8 of {cite}`Glass1999`):
 :label: lem-riesz
 
 If $g_1,\dots,g_n\geq1$ and $1\leq f\leq g_1\cdots g_n$, then
-$f=f_1\cdots f_n$ for some $f_j$ with $1\leq f_j\leq g_j$
-(Lemma 2.3.10 of {cite}`Glass1999`), which Glass calls the Riesz interpolation
-property.
+$f=f_1\cdots f_n$ for some $f_j$ with $1\leq f_j\leq g_j$.
 Compare {prf:ref}`rem-unit-regular-k0`.
 :::
 
@@ -88,8 +80,7 @@ Compare {prf:ref}`rem-unit-regular-k0`.
 :label: lem-l-group-conjugate
 
 In a lattice-ordered group, if $g^n=h^n$ for some $n>0$, then $g$ and $h$ are
-conjugate (Lemma 2.1.7 of {cite}`Glass1999`). They need not be equal
-(Section 2.1 of {cite}`Glass1999`), unlike in a bi-ordered group (compare
+conjugate. They need not be equal, unlike in a bi-ordered group (compare
 {prf:ref}`prop-bi-order-properties`).
 :::
 
@@ -98,20 +89,46 @@ conjugate (Lemma 2.1.7 of {cite}`Glass1999`). They need not be equal
 
 Every lattice-ordered group $G$ is isomorphic, as a lattice-ordered group, to
 a sublattice subgroup of $A(\Omega)$ for some totally ordered set $\Omega$ of
-cardinality at most that of $G$ (Theorem 7.A of {cite}`Glass1999`). Glass
-attributes the theorem to Holland (1963).
+cardinality at most that of $G$.
 :::
 
 :::{prf:corollary}
 :label: cor-l-group-right-orderable
 
 Every lattice-ordered group can be embedded, as a partially ordered group, in
-a right-ordered group, and so it is right-orderable
-(Corollary 7.1.7 of {cite}`Glass1999`). By Holland's theorem it suffices to embed
+a right-ordered group, and so it is right-orderable. By Holland's theorem it suffices to embed
 $A(\Omega)$: every well-order of $\Omega$ gives a right order of $A(\Omega)$,
 in which two elements are compared at the first point where they differ, and
 these right orders embed $A(\Omega)$, as a partially ordered group, in a
 cardinal product of right-ordered groups, which embeds in a right-ordered
-group (Example 1.3.20 and Section 7.1 of {cite}`Glass1999`). Not every
-right-orderable group admits a lattice order (Section 2.4 of {cite}`Glass1999`).
+group. Not every
+right-orderable group admits a lattice order.
 :::
+
+% history
+
+Dedekind met abelian lattice-ordered groups in 1897, in a study of how numbers are decomposed by
+forming greatest common divisors, and carried the results over to the elements of an arbitrary
+abelian group in which, beside the multiplication, there is a second operation with the
+properties of the greatest common divisor {cite:p}`Dedekind1897`. The next examples came from
+functional analysis. In a lecture of 1928 Riesz ordered the bounded linear functionals on a
+space of continuous functions, and decomposed them by means of least upper bounds and of
+functionals that are disjoint, in the sense that their minimum is zero {cite:p}`Riesz1930`. The
+property of {prf:ref}`lem-riesz` bears the name of Riesz, who took up the subject again in 1940
+{cite:p}`Riesz1940`. Fuchs attributes it, in the more general form that two factorisations of an
+element have a common refinement, to Riesz, Birkhoff and Lorenzen (Chapter V, Theorem 1 of
+{cite}`Fuchs1963`; {cite}`Lorenzen1949`).
+
+The general theory of lattice-ordered groups, without commutativity, is the work of Birkhoff
+{cite:p}`Birkhoff1942`, to whose paper of 1942 Fuchs attributes it (Chapter V of
+{cite}`Fuchs1963`). The positive and negative parts of an element, which Riesz had used in a
+special case, are defined there in general, and the abbreviation $\ell$-group is Birkhoff's too.
+Holland proved {prf:ref}`thm-holland` in 1963, in a paper on the groups $A(\Omega)$
+{cite:p}`Holland1963`.
+
+The text follows Sections 2.1, 2.3 and 7.1 of the book of Glass {cite:p}`Glass1999`, where the
+elements $g^+$, $g^-$ and $|g|$ are defined as here (Section 2.3 of {cite}`Glass1999`). Fuchs
+writes $g^-$ for $g\wedge1$, which is the inverse of the element denoted by $g^-$ here (Chapter
+V, Section 4 of {cite}`Fuchs1963`). Glass calls the property of {prf:ref}`lem-riesz` the Riesz
+interpolation property (Lemma 2.3.10 of {cite}`Glass1999`), and calls {prf:ref}`thm-holland` the
+Cayley–Holland theorem.

@@ -7,11 +7,9 @@ nevertheless determined up to one cardinal parameter.
 
 \begin{remark}[Size]\label{rem:umf-size}
 \uses{thm:veech}
-If $G$ is locally compact and not compact, then $M(G)$ is not metrizable
-\cite{GlasnerWeiss2003,GiordanoPestov2007}; compare
-Remark~\ref{rem:lc-metrizable}. For infinite discrete groups this is due to
-Ellis, and Kechris, Pestov and Todorcevic extended it to locally compact
-groups that are not compact \cite{GlasnerGutman2012}. By Theorem~\ref{thm:veech}, $G$ acts freely
+\source{\cite{GlasnerWeiss2003,GiordanoPestov2007}; \cite{GlasnerGutman2012}}
+If $G$ is locally compact and not compact, then $M(G)$ is not metrizable; compare
+Remark~\ref{rem:lc-metrizable}. By Theorem~\ref{thm:veech}, $G$ acts freely
 on it.
 \end{remark}
 
@@ -23,11 +21,9 @@ Stone--Čech compactification $\beta G$
 (Definition~\ref{def:stone-cech-compactification}).
 \end{example}
 
-For groups, Balcar and Franek credit the next result to Ellis
-\cite[p.~1698]{BalcarFranek1997}; they prove it for every discrete semigroup.
-
-\begin{proposition}[{\cite[Theorem~3.3]{BalcarFranek1997}}]\label{prop:extremely-disconnected}
+\begin{proposition}\label{prop:extremely-disconnected}
 \uses{ex:discrete-ambit, prop:minimal-ideals, def:extremally-disconnected}
+\origin{\cite[Theorem~3.3]{BalcarFranek1997}}
 If $G$ is discrete, then $M(G)$ is extremely disconnected: the closure of
 every open subset is open (Definition~\ref{def:extremally-disconnected}).
 \end{proposition}
@@ -45,7 +41,8 @@ $M$. Hence $\overline{U}=\overline{V}\cap M$, which is open in $M$ because
 $\overline{V}$ is open in $\beta G$.
 \end{proof}
 
-\begin{theorem}[Balcar--Błaszczyk \cite{BalcarBlaszczyk1990}]\label{thm:balcar-blaszczyk}
+\begin{theorem}[Minimal actions of countable groups on Boolean algebras]\label{thm:balcar-blaszczyk}
+\origin{\cite{BalcarBlaszczyk1990}}
 Let $B$ be an infinite Boolean algebra and $H$ a countable group of
 automorphisms of $B$ such that $(B,H)$ is \emph{minimal}: for every nonzero
 $u\in B$ there are $h_1,\dots,h_n\in H$ with $h_1(u)\vee\dots\vee h_n(u)=1$.
@@ -56,14 +53,15 @@ order-dense subset of $B\setminus\{0\}$.
 
 \begin{remark}\label{rem:balcar-blaszczyk}
 \uses{thm:balcar-blaszczyk}
+\source{\cite{BalcarBlaszczyk1990}}
 Minimality of $(B,H)$ means that the dual action of $H$ on the Stone space of
 $B$ is minimal. The countability of $H$ cannot be dropped: a homogeneous
-Boolean algebra with all its automorphisms is a minimal system
-\cite{BalcarBlaszczyk1990}.
+Boolean algebra with all its automorphisms is a minimal system.
 \end{remark}
 
-\begin{corollary}[Balcar--Błaszczyk; {\cite[Theorem~6.6(2)]{BalcarFranek1997}}]\label{cor:discrete-cohen}
+\begin{corollary}[Countable discrete groups]\label{cor:discrete-cohen}
 \uses{thm:balcar-blaszczyk, prop:extremely-disconnected, thm:veech}
+\origin{\cite[Theorem~6.6(2)]{BalcarFranek1997}}
 Let $G$ be a countably infinite discrete group. Then $M(G)$ is homeomorphic to
 the Stone space of the completion of a free Boolean algebra; equivalently, to
 the Gleason cover (absolute) of a Cantor cube $\{0,1\}^\kappa$.
@@ -84,10 +82,34 @@ cover of $\{0,1\}^\kappa$.
 
 \begin{example}[The integers]\label{ex:umf-integers}
 \uses{cor:discrete-cohen, prop:minimal-ideals}
-For $G=\mathbb{Z}$, the cardinal is the continuum. Balcar and Błaszczyk show
-that every minimal subflow of $\beta\mathbb{Z}$, with the action extending
-the shift, is homeomorphic to the Gleason cover of $\{0,1\}^{\mathfrak{c}}$
-\cite{BalcarBlaszczyk1990}. By Proposition~\ref{prop:minimal-ideals}, so is
+\source{\cite{BalcarBlaszczyk1990}; see also \cite{BartosovaKwiatkowska2019}}
+For $G=\mathbb{Z}$, the cardinal is the continuum: every minimal subflow of $\beta\mathbb{Z}$, with the
+action extending the shift, is homeomorphic to the Gleason cover of $\{0,1\}^{\mathfrak{c}}$.
+By Proposition~\ref{prop:minimal-ideals}, so is
 $M(\mathbb{Z})$: it is the Stone space of the Boolean algebra of regular open
-subsets of $\{0,1\}^{\mathfrak{c}}$; see also \cite{BartosovaKwiatkowska2019}.
+subsets of $\{0,1\}^{\mathfrak{c}}$.
 \end{example}
+
+\history
+
+Ellis studied the universal minimal flows of discrete groups from 1960, as minimal subsets of the
+Stone--\v{C}ech compactification \cite{Ellis1960,Ellis1969}. That they are not metrizable for infinite groups is
+credited to Ellis by Glasner and Gutman, who attribute the extension to locally compact groups that are not
+compact to Kechris, Pestov and Todorcevic \cite{GlasnerGutman2012}; it is proved in the second appendix of the paper of the latter
+\cite{KPT2005}. The fact is also recalled in \cite{GlasnerWeiss2003,GiordanoPestov2007}.
+
+Balcar and Franek credit Proposition~\ref{prop:extremely-disconnected} for groups to Ellis as well
+\cite[p.~1698]{BalcarFranek1997}, with a reference to van Douwen, who studied the flow for abelian groups
+\cite{VanDouwen1990}. They prove it for every discrete semigroup \cite[Theorem~3.3]{BalcarFranek1997}.
+
+Theorem~\ref{thm:balcar-blaszczyk} is due to Balcar and B{\l}aszczyk, in 1990. They deduced from it the description
+of the minimal subflows of $\beta\mathbb{Z}$ in Example~\ref{ex:umf-integers} \cite{BalcarBlaszczyk1990}, which Barto\v{s}ov\'a
+and Kwiatkowska recall in the form given there \cite{BartosovaKwiatkowska2019}. Corollary~\ref{cor:discrete-cohen}, for
+all countable groups, is stated by Balcar and Franek, who treat countable semigroups in the same theorem
+\cite[Theorem~6.6]{BalcarFranek1997}. That the cardinal $\kappa$ is the continuum was proved by Turek
+in 1991 for countable abelian groups \cite{Turek1991}, and by Glasner, Tsankov, Weiss and Zucker in 2021 for all
+countable infinite groups \cite[Corollary~1.3]{GTWZ2021}.
+
+In 1994 Turek gave a direct proof of a related theorem of Bandlow: a minimal flow of an $\omega$-bounded
+group has the same Boolean algebra of regular open sets as a Cantor cube \cite{Turek1994}. In 1995 Turek described
+the universal minimal flow of the group of real numbers \cite{Turek1995}.

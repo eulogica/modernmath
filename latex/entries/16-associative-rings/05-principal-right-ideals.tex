@@ -6,107 +6,136 @@ says that every complemented modular lattice with a homogeneous basis of at
 least four elements arises in this way from a regular ring, which it
 determines. This generalises the classical theorem that the lattice of
 linear subspaces of a projective space of dimension at least three is the
-lattice of right ideals of a matrix ring over a division ring
-\cite[pp.~vi--vii]{VonNeumann1960}. When the lattice is a continuous
+lattice of right ideals of a matrix ring over a division ring. When the lattice is a continuous
 geometry, its regular ring carries a rank function, the ring-theoretic
 counterpart of the dimension function of the geometry.
 
 \begin{definition}[Complemented modular lattice]\label{def:complemented-modular}
+\source{\cite[Part~I, Axioms~IV and~V]{VonNeumann1960};
+  \cite[Part~I, Definition~3.1]{VonNeumann1960};
+  \cite[Part~I, Definition~2.1]{VonNeumann1960};
+  \cite[Part~II, Definitions~3.1 and~3.2]{VonNeumann1960}}
 Let $L$ be a lattice with least element $0$ and greatest element $1$. It is
 \emph{modular} if $a\leq c$ implies $(a\vee b)\wedge c=a\vee(b\wedge c)$
 for every $b$, and \emph{complemented} if every $a$ has a
-\emph{complement} $x$, with $a\vee x=1$ and $a\wedge x=0$; von Neumann
-calls complements \emph{inverses} \cite[Part~I, Axioms~IV and~V]{VonNeumann1960}.
-Elements are \emph{perspective} if they have a common complement
-\cite[Part~I, Definition~3.1]{VonNeumann1960}. A family $(a_i)_{i\in I}$
+\emph{complement} $x$, with $a\vee x=1$ and $a\wedge x=0$; complements are also
+called \emph{inverses}.
+Elements are \emph{perspective} if they have a common complement. A family $(a_i)_{i\in I}$
 is \emph{independent} if $\bigvee_{i\in J}a_i\wedge\bigvee_{i\in K}a_i=0$
-for all disjoint $J,K\subseteq I$ \cite[Part~I,
-Definition~2.1]{VonNeumann1960}. A complemented modular lattice has
+for all disjoint $J,K\subseteq I$. A complemented modular lattice has
 \emph{order} $n$ if it has $n$ independent, pairwise perspective elements
-with join $1$, a \emph{homogeneous basis} of order $n$ \cite[Part~II,
-Definitions~3.1 and~3.2]{VonNeumann1960}.
+with join $1$, a \emph{homogeneous basis} of order $n$.
 \end{definition}
 
 \begin{theorem}\label{thm:principal-right-ideal-lattice}
 \uses{def:von-neumann-regular, def:complemented-modular, thm:regular-characterisations}
+\source{\cite[Part~II, Theorem~2.1]{VonNeumann1960};
+  \cite[Part~II, Theorem~2.4]{VonNeumann1960};
+  \cite[Part~II, Lemma~2.2 and its Corollary~2]{VonNeumann1960};
+  \cite[Part~II, Lemma~2.6 and Theorems~2.8 and~2.10]{VonNeumann1960}}
 Let $R$ be a ring. Two right ideals $I$ and $J$ satisfy $I\cap J=0$ and
 $I+J=R$ if and only if $I=eR$ and $J=(1-e)R$ for an idempotent $e$, which
-is then unique \cite[Part~II, Theorem~2.1]{VonNeumann1960}. If $R$ is von
+is then unique. If $R$ is von
 Neumann regular, then:
 \begin{enumerate}
 \item the principal right ideals of $R$, ordered by inclusion, form a
   complemented modular lattice $L(R_R)$, in which the meet is the
-  intersection, the join is the sum, $0$ is the zero ideal and $1$ is $R$
-  \cite[Part~II, Theorem~2.4]{VonNeumann1960};
+  intersection, the join is the sum, $0$ is the zero ideal and $1$ is $R$;
 \item $I\mapsto\{y\in R:yI=0\}$ is an anti-isomorphism of $L(R_R)$ onto the
-  lattice of principal left ideals \cite[Part~II, Lemma~2.2 and its
-  Corollary~2]{VonNeumann1960};
+  lattice of principal left ideals;
 \item the principal right ideals that are two-sided ideals are the ideals
   $eR$ with $e$ a central idempotent; they are the elements of $L(R_R)$
-  with a unique complement, and they form a Boolean algebra
-  \cite[Part~II, Lemma~2.6 and Theorems~2.8 and~2.10]{VonNeumann1960}.
+  with a unique complement, and they form a Boolean algebra.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
+\source{\cite[Part~II, Theorem~2.1]{VonNeumann1960};
+  \cite[Part~II, Theorem~2.3 and Lemma~2.4]{VonNeumann1960};
+  \cite[Part~II, proof of Theorem~2.4]{VonNeumann1960}}
 If $I\cap J=0$ and $I+J=R$, write $1=x+y$ with $x\in I$ and $y\in J$. For
 $z\in I$ we have $yz=z-xz\in I\cap J=0$, so $z=xz$; hence $I=xR$, $x^2=x$,
-and similarly $J=yR=(1-x)R$. The converse is clear \cite[Part~II,
-Theorem~2.1]{VonNeumann1960}. In a regular ring the sum and the
-intersection of two principal right ideals are principal \cite[Part~II,
-Theorem~2.3 and Lemma~2.4]{VonNeumann1960}, every principal right ideal
+and similarly $J=yR=(1-x)R$. The converse is clear. In a regular ring the sum and the
+intersection of two principal right ideals are principal, every principal right ideal
 $eR$ has the complement $(1-e)R$, and modularity holds for submodules of
 any module: if $I\subseteq K$ and $x=y+z\in(I+J)\cap K$ with $y\in I$ and
-$z\in J$, then $z=x-y\in J\cap K$, so $x\in I+(J\cap K)$ \cite[Part~II,
-proof of Theorem~2.4]{VonNeumann1960}.
+$z\in J$, then $z=x-y\in J\cap K$, so $x\in I+(J\cap K)$.
 \end{proof}
 
 \begin{theorem}[Von Neumann's coordinatisation theorem]\label{thm:coordinatisation}
 \uses{def:complemented-modular, thm:principal-right-ideal-lattice, prop:regular-closure}
+\source{\cite[Part~II, Theorem~3.3]{VonNeumann1960};
+  \cite[Part~II, Theorem~14.1]{VonNeumann1960}}
 \begin{enumerate}
 \item Let $R$ be von Neumann regular and $n\geq1$. Then $L(R_R)$ has order
   $n$ if and only if $R$ is isomorphic to a matrix ring $M_n(S)$ over a von
-  Neumann regular ring $S$ \cite[Part~II, Theorem~3.3]{VonNeumann1960}.
+  Neumann regular ring $S$.
 \item Every complemented modular lattice of order $n\geq4$ is isomorphic to
-  $L(R_R)$ for a von Neumann regular ring $R$, unique up to isomorphism
-  \cite[Part~II, Theorem~14.1]{VonNeumann1960}.
+  $L(R_R)$ for a von Neumann regular ring $R$, unique up to isomorphism.
 \end{enumerate}
 \end{theorem}
 
 \begin{remark}\label{rem:coordinatisation}
 \uses{thm:coordinatisation}
-Von Neumann constructs the ring in (2) as a matrix ring $M_n(S)$, where $S$
+\source{\cite[Part~II, Theorem~14.1]{VonNeumann1960};
+  \cite[pp.~vii and~287]{VonNeumann1960}; \cite[p.~vii]{VonNeumann1960};
+  \cite[Section~1]{Goodearl1995}}
+The ring in (2) is constructed as a matrix ring $M_n(S)$, where $S$
 is a ring of ``$L$-numbers'' defined from a homogeneous basis together with
 elements that realise the perspectivities between its members (a
-``normalised frame''); the properties of regular rings and this proof are
-the main content of Part~II of his notes \cite[Part~II,
-Theorem~14.1]{VonNeumann1960}, \cite[pp.~vii and~287]{VonNeumann1960}.
-Halperin notes that the coordinatisation
+``normalised frame'').
+The coordinatisation
 needs neither the completeness of the lattice nor the continuity of its
-operations nor irreducibility \cite[p.~vii]{VonNeumann1960}. Goodearl
-recalls the theorem as the source of the close connection between regular
-rings and direct sum decompositions \cite[Section~1]{Goodearl1995}.
+operations nor irreducibility. The theorem shows the close connection between regular
+rings and direct sum decompositions.
 \end{remark}
 
 \begin{definition}[Rank functions]\label{def:rank-function}
 \uses{def:von-neumann-regular}
+\source{\cite[Section~4]{Ara2009}; \cite[p.~vii]{VonNeumann1960};
+  \cite[Part~II, Definition~18.1]{VonNeumann1960}; \cite[Part~II, p.~231]{VonNeumann1960}}
 A \emph{pseudo-rank function} on a von Neumann regular ring $R$ is a
 function $N\colon R\to[0,1]$ with $N(1)=1$, with $N(xy)\leq N(x)$ and
 $N(xy)\leq N(y)$ for all $x,y$, and with $N(e+f)=N(e)+N(f)$ for orthogonal
 idempotents $e,f$; it is a \emph{rank function} if moreover $N(x)>0$ for
-every $x\neq0$ \cite[Section~4]{Ara2009}, following Goodearl's book on
-regular rings. According to Halperin, von Neumann called regular rings
-with a rank function \emph{rank rings}, and those complete in the metric
-$(x,y)\mapsto N(x-y)$ \emph{continuous rings} \cite[p.~vii]{VonNeumann1960};
-von Neumann's own definition of rank rings lists conditions of this kind
-\cite[Part~II, Definition~18.1]{VonNeumann1960}. The regular ring of a
+every $x\neq0$. Regular rings
+with a rank function are called \emph{rank rings}, and those complete in the metric
+$(x,y)\mapsto N(x-y)$ \emph{continuous rings}. The regular ring of a
 continuous geometry, or of a finite-dimensional projective geometry, has a
-rank function \cite[Part~II, p.~231]{VonNeumann1960}.
+rank function.
 \end{definition}
 
 \begin{example}\label{ex:rank-functions}
 \uses{def:rank-function}
+\source{\cite[Section~4]{Ara2009}}
 For a field $K$, the matrix algebra $M_n(K)$ has a unique rank function
 $N_n$, and $N((x_n)_n)=\sum_{n\geq1}2^{-n}N_n(x_n)$ is a rank function on
-the product $\prod_{n\geq1}M_n(K)$ \cite[Section~4]{Ara2009}.
+the product $\prod_{n\geq1}M_n(K)$.
 \end{example}
+
+\history
+
+That a projective space of dimension at least three has homogeneous coordinates in a division ring is a
+theorem of Hilbert and of Veblen and Young, whose \emph{Projective geometry} of 1910 constructs the coordinates
+\cite{VeblenYoung1910}. In the 1930s Menger and Birkhoff described projective geometries by axioms on the
+lattice of their linear subspaces. In the fall of 1935 von Neumann dropped the chain condition from these axioms and
+arrived at the continuous geometries, whose dimension function can take all values between $0$ and $1$
+\cite{VonNeumann1936Geometry}. The model was the lattice of projections in the rings of operators that von Neumann had studied
+with Murray \cite[pp.~v--vi]{VonNeumann1960}.
+
+As a continuous geometry has no points, coordinates had to be attached to all its elements at once. For this von Neumann
+restated the classical theorem in terms of the right ideals of a matrix ring over a division ring, and
+replaced the division ring by a regular ring and the right ideals by the principal ones
+\cite[pp.~vi--vii]{VonNeumann1960}. Von Neumann summarised the results on regular rings, among them
+Theorem~\ref{thm:principal-right-ideal-lattice}, in a note of 1936 \cite{VonNeumann1936}, and the coordinatisation
+theorem in one of 1937 \cite{VonNeumann1937}. The rank functions, with the rank rings and the continuous rings, followed in the same year
+\cite{VonNeumann1937Rings}. The proofs were given in lectures at Princeton in 1936--37, which were published in 1960
+with a foreword by Halperin \cite{VonNeumann1960}. The properties of regular rings and the proof of the
+coordinatisation theorem are the main content of their Part~II, and it is Halperin who remarks that
+completeness, continuity and irreducibility are not used.
+
+Pseudo-rank functions were introduced by Goodearl, whose book on regular rings has the definition given here
+\cite[Chapter~16]{Goodearl1979}; von Neumann's definition of rank rings lists conditions of this kind.
+Goodearl's later survey starts from the coordinatisation theorem to explain the part that direct sum decompositions play in the theory
+\cite[Section~1]{Goodearl1995}. The text follows Part~II of von Neumann's lectures
+\cite{VonNeumann1960}, and Ara's survey \cite{Ara2009} for the rank functions.

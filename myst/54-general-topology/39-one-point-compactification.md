@@ -10,20 +10,18 @@ adding one point ({prf:ref}`thm-one-point-uniqueness`). Continuity at the added 
 function outside large compact sets ({prf:ref}`prop-one-point-maps`), and the one-point compactification of a
 finite-dimensional normed space is a sphere ({prf:ref}`thm-one-point-sphere`).
 
-Compact sets and weakly locally compact spaces are those of {prf:ref}`def-compact-space`
-and {prf:ref}`def-locally-compact-space`; neither notion includes a separation axiom. As in Chapter 5 of {cite}`Kelley1975`,
-the one-point compactification is defined for all topological spaces, compact ones included. Alexandroff proved that a
-locally compact Hausdorff space that is not compact becomes a compact Hausdorff space by the addition of one point, and
-that this is possible in only one way (Fundamentalsatz 1 of {cite}`Alexandroff1924`). In
-Definition 19.2 of {cite}`Willard1970` and Theorem 3.5.11 of {cite}`Engelking1989` the space $X$ is a locally compact
-Hausdorff space that is not compact; Engelking calls the new space the Alexandroff compactification.
+Compact sets and weakly locally compact spaces are those of {prf:ref}`def-compact-space` and
+{prf:ref}`def-locally-compact-space`; neither notion includes a separation axiom. The one-point
+compactification is defined here for all topological spaces, compact ones included. Elsewhere
+$X$ is often required to be a locally compact Hausdorff space that is not compact. The one-point
+compactification is also called the Alexandroff compactification.
 
 :::{prf:definition} One-point compactification
 :label: def-one-point-compactification
 
 Let $X$ be a topological space and $\infty$ an object that is not a point of $X$. The *one-point compactification*
 of $X$ is the set $X^{+}=X\cup\{\infty\}$ with the topology whose open sets are the open subsets of $X$ and the sets
-$X^{+}\setminus K$, where $K\subseteq X$ is closed and compact in $X$ (Chapter 5, p. 150 of {cite}`Kelley1975`). The point
+$X^{+}\setminus K$, where $K\subseteq X$ is closed and compact in $X$. The point
 $\infty$ is the *point at infinity* of $X^{+}$.
 
 These sets are the open sets of a topology. The sets $\emptyset$ and $X^{+}=X^{+}\setminus\emptyset$ are among them. Let
@@ -40,8 +38,7 @@ compact in $X$ ({prf:ref}`prop-compact-sets`).
 
 Let $X$ be a topological space.
 
-1. The space $X^{+}$ is compact, the inclusion $X\to X^{+}$ is an open embedding, and $\{\infty\}$ is closed in $X^{+}$
-   (Chapter 5, Theorem 21 of {cite}`Kelley1975`).
+1. The space $X^{+}$ is compact, the inclusion $X\to X^{+}$ is an open embedding, and $\{\infty\}$ is closed in $X^{+}$.
 1. A set $A\subseteq X$ is closed in $X^{+}$ if and only if it is closed and compact in $X$. A set $A\subseteq X^{+}$
    with $\infty\in A$ is closed in $X^{+}$ if and only if $A\cap X$ is closed in $X$.
 1. The sets $X^{+}\setminus K$, where $K$ is a closed compact subset of $X$, form a fundamental system of
@@ -74,14 +71,15 @@ compact space.
 
 Let $X$ be a topological space.
 
-1. The point $\infty$ is not inseparable from any point of $X$, and two points of $X$ are inseparable in $X^{+}$ if and
+1. The point $\infty$ is not inseparable from any point of $X$, and two points of $X$ are
+   inseparable in $X^{+}$ if and
    only if they are inseparable in $X$.
-1. The space $X^{+}$ is a $T_0$ space if and only if $X$ is a $T_0$ space, and it is a $T_1$ space if and only if $X$ is
+1. The space $X^{+}$ is a $T_0$ space if and only if $X$ is a $T_0$ space, and it is a $T_1$ space
+   if and only if $X$ is
    a $T_1$ space.
 1. If $X$ is a weakly locally compact $R_1$ space, then $X^{+}$ is normal.
-1. The space $X^{+}$ is a Hausdorff space if and only if $X$ is a weakly locally compact Hausdorff space
-   (Chapter 5, Theorem 21 of {cite}`Kelley1975`); see also Section 2 of {cite}`Alexandroff1924`. In this case $X^{+}$ is a $T_4$
-   space.
+1. The space $X^{+}$ is a Hausdorff space if and only if $X$ is a weakly locally compact
+   Hausdorff space. In this case $X^{+}$ is a $T_4$ space.
 
 :::
 
@@ -151,12 +149,13 @@ $y$ at $\infty$.
 For a map $f\colon X\to Y$ of topological spaces let $f^{+}\colon X^{+}\to Y^{+}$ be the map with $f^{+}(x)=f(x)$ for
 $x\in X$ and $f^{+}(\infty)=\infty$.
 
-1. The map $f^{+}$ is continuous if and only if $f$ is continuous and $f^{-1}(K)$ is compact for every closed compact set
+1. The map $f^{+}$ is continuous if and only if $f$ is continuous and $f^{-1}(K)$ is compact for
+   every closed compact set
    $K\subseteq Y$.
-1. If $f$ is proper, $f^{+}$ is continuous. If $Y$ is a locally compact Hausdorff space, $f$ is proper if and only if
-   $f^{+}$ is continuous. For locally compact Hausdorff spaces $X$ and $Y$ this is
-   Chapter I, §10, no. 3, Corollary to Proposition 7 of {cite}`Bourbaki1989`.
-1. We have $(\mathrm{id}_X)^{+}=\mathrm{id}_{X^{+}}$ and $(g\circ f)^{+}=g^{+}\circ f^{+}$ for every map $g\colon Y\to Z$ of
+1. If $f$ is proper, $f^{+}$ is continuous. If $Y$ is a locally compact Hausdorff space, $f$
+   is proper if and only if $f^{+}$ is continuous.
+1. We have $(\mathrm{id}_X)^{+}=\mathrm{id}_{X^{+}}$ and $(g\circ f)^{+}=g^{+}\circ f^{+}$ for
+   every map $g\colon Y\to Z$ of
    topological spaces. If $f$ is a homeomorphism, so is $f^{+}$.
 
 :::
@@ -185,8 +184,7 @@ $j(X)=Y\setminus\{y\}$. Then the map $X^{+}\to Y$ that agrees with $j$ on $X$ an
 
 Consequently, for a weakly locally compact Hausdorff space $X$, the space $X^{+}$ is a compact Hausdorff space that contains
 $X$ as a subspace whose complement is one point, and if $Y$ is another such space, there is exactly one homeomorphism
-$X^{+}\to Y$ that fixes every point of $X$ (Chapter I, §9, no. 8, Theorem 4 of {cite}`Bourbaki1989`). For spaces $X$ that are
-not compact this is Fundamentalsatz 1 of {cite}`Alexandroff1924`; see also Theorem 3.5.11 of {cite}`Engelking1989`.
+$X^{+}\to Y$ that fixes every point of $X$.
 :::
 
 :::{prf:proof}
@@ -225,12 +223,14 @@ not homeomorphic to $X^{+}$.
    \sigma\colon H\to S,\qquad \sigma(h)=\frac{2h+(\|h\|^2-1)v}{\|h\|^2+1},
    $$
 
-   is an embedding with image $S\setminus\{v\}$; its inverse is the *stereographic projection*
-   $s\mapsto(s-\langle s,v\rangle v)/(1-\langle s,v\rangle)$. The map $H^{+}\to S$ that agrees with $\sigma$ on $H$ and sends
-   $\infty$ to $v$ is a homeomorphism. For $\dim E=3$ this is Chapter I, §9, no. 8, Example of {cite}`Bourbaki1989`.
+   is an embedding with image $S\setminus\{v\}$; its inverse is the *stereographic
+   projection* $s\mapsto(s-\langle s,v\rangle v)/(1-\langle s,v\rangle)$. The map
+   $H^{+}\to S$ that agrees with $\sigma$ on $H$ and sends $\infty$ to $v$ is a
+   homeomorphism.
 1. Let $V$ be a real normed space of finite dimension $n$. Then $V^{+}$ is homeomorphic to the sphere
-   $\{x\in\mathbb{R}^{n+1}:x_1^2+\dots+x_{n+1}^2=1\}$. In particular this sphere is the one-point compactification of the
-   Euclidean space $\mathbb{R}^n$ (Example 3.5.14 of {cite}`Engelking1989`).
+   $\{x\in\mathbb{R}^{n+1}:x_1^2+\dots+x_{n+1}^2=1\}$. In particular this sphere is the one-point
+   compactification of the
+   Euclidean space $\mathbb{R}^n$.
 
 :::
 
@@ -258,6 +258,31 @@ $u\mapsto\|u\|$ on $\mathbb{R}^n$ are equivalent ({prf:ref}`thm-finite-dimension
 {prf:ref}`prop-one-point-extension` the spaces $V^{+}$ and $H^{+}$ are homeomorphic, and $H^{+}$ is homeomorphic to $S$ by
 (1).
 :::
+
+% history
+
+Compactifications were first studied in the theory of conformal maps: in 1913 Carathéodory
+analysed the boundary of a simply connected plane domain by adding ideal elements, the prime
+ends ({cite}`Caratheodory1913`; p. 171 of {cite}`Engelking1989`).
+
+The theorem on locally compact spaces is due to Alexandroff. The paper, submitted in 1923 and
+published in 1924, defines a space to be locally compact if every point has a neighbourhood with
+compact closure, and shows that such a Hausdorff space, if it is not compact, becomes a compact
+Hausdorff space by the addition of a single point, in only one way (Fundamentalsatz 1 of
+{cite}`Alexandroff1924`). It follows that the locally compact Hausdorff spaces are the open
+subspaces of the compact ones. Alexandroff used the theorem to deduce the metrisability of
+locally compact spaces with a countable base from Urysohn's theorem on compact spaces. In 1924
+Tietze studied more generally the introduction of ideal elements that turn a space into one in
+which the covering theorem of Borel holds {cite:p}`Tietze1924`.
+
+The text follows Kelley, whose definition applies to every topological space (Chapter 5, Theorem
+21 of {cite}`Kelley1975`). In Willard's and Engelking's books $X$ is a locally compact Hausdorff
+space that is not compact (Definition 19.2 of {cite}`Willard1970`; Theorem 3.5.11 of
+{cite}`Engelking1989`), and Engelking calls the new space the Alexandroff compactification. The
+uniqueness is also in Bourbaki (Chapter I, §9, no. 8, Theorem 4 of {cite}`Bourbaki1989`), and so
+are the continuity of the extension of a proper map between locally compact Hausdorff spaces
+(Chapter I, §10, no. 3, Corollary to Proposition 7 of {cite}`Bourbaki1989`) and the example of
+the sphere in three-dimensional space (Chapter I, §9, no. 8, Example of {cite}`Bourbaki1989`).
 
 % formalisation-note
 

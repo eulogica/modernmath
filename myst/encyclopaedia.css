@@ -13,6 +13,9 @@ a.link[href^="https://modernmath.com/"] > .link-icon { display: none !important;
 .myst-primary-sidebar-toc a[href^="https://modernmath.com/"] > svg { display: none !important; }
 .myst-primary-sidebar-toc a[href^="https://modernmath.com/msc/"] { opacity: 0.6; }
 
+/* Citations look alike, whether they lead to the references of the page or not. */
+.article cite a { font-weight: inherit; }
+
 /* The links after each statement, written by tools/site_map.py at build time. */
 .dep-links {
   font-size: 0.86rem;

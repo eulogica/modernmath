@@ -22,22 +22,18 @@ This entry contains barrels and barrelled spaces ({prf:ref}`def-barrelled-space`
 of operators ({prf:ref}`def-s-topology` and {prf:ref}`prop-s-topology`); and the
 Heine–Borel property and Montel spaces ({prf:ref}`def-montel-space` and
 {prf:ref}`prop-heine-borel-normed`, {prf:ref}`prop-heine-borel-permanence`
-and {prf:ref}`prop-montel-compact-convergence`). Its statements are formalised in Mathlib and in Tau
-Ceti, in the files named in the formalisation note at the end of the entry.
+and {prf:ref}`prop-montel-compact-convergence`).
 
 :::{prf:definition} Barrels and barrelled spaces
 :label: def-barrelled-space
 
 Let $E$ be a topological vector space over $\mathbb{F}$. A *barrel* in $E$ is a closed,
-absolutely convex, absorbent subset of $E$ (Definition 4.1(i) of {cite}`Osborne2014`). A seminorm $p$
+absolutely convex, absorbent subset of $E$. A seminorm $p$
 on $E$ is *lower semicontinuous* if $\{x\in E:p(x)\leq t\}$ is closed for every
 $t\in\mathbb{R}$. The space $E$ is *barrelled* if every lower semicontinuous seminorm on
-$E$ is continuous. Osborne calls a Hausdorff locally convex space barrelled when every barrel is
-a neighbourhood of $0$ (Definition 4.1(ii) of {cite}`Osborne2014`); the two definitions agree
-(compare {prf:ref}`prop-barrels`(3)). Bourbaki defines barrels in this way, and calls a
-locally convex space barrelled when every barrel is a neighbourhood of $0$, or equivalently
-every lower semicontinuous seminorm is continuous
-(Chapter III, §4, no. 1, Definitions 1 and 2 of {cite}`Bourbaki1987TVS`).
+$E$ is continuous. Equivalently, every barrel in $E$ is
+a neighbourhood of $0$
+({prf:ref}`prop-barrels`(3)).
 :::
 
 :::{prf:proposition} Barrels and lower semicontinuous seminorms
@@ -50,20 +46,12 @@ Let $E$ be a topological vector space over $\mathbb{F}$.
    $B=\{x:g_B(x)\leq1\}$.
 1. $E$ is barrelled if and only if every barrel in $E$ is a neighbourhood of $0$.
 
-For locally convex spaces, Köthe proves (1) and (2) (§21, no. 2, proof of (3) of {cite}`Koethe1969`),
-and (3) follows from §21, no. 2, (2) and (3) of {cite}`Koethe1969`, where barrelled spaces are
-defined by barrels. For locally convex spaces, Bourbaki proves (1), (3), and that every barrel is
-$\{x:p(x)\leq1\}$ for some lower semicontinuous seminorm $p$
-(Chapter III, §4, no. 1, Proposition 1 and its corollary of {cite}`Bourbaki1987TVS`). For every topological vector space, Trèves proves that $g_B$ is the unique
-seminorm whose closed unit ball is $B$, and that it is continuous if and only if $B$ is a
-neighbourhood of $0$ (Proposition 7.5 of {cite}`Treves1967`).
 :::
 
 :::{prf:proof}
 (1) The set is closed by lower semicontinuity. It is absolutely convex by the argument for
 balls in {prf:ref}`prop-seminorm-properties`(2), and absorbent because it contains the
-absorbent set $B_p(0,1)$. (2) By {prf:ref}`prop-minkowski-functionals`(2) and (3)
-(Theorem 1.35(c) and (d) of {cite}`Rudin1991`), $g_B$ is a seminorm and $B\subseteq\{g_B\leq1\}$. If $g_B(x)\leq1$ and $t>1$, then $x\in tB$, so $t^{-1}x\in
+absorbent set $B_p(0,1)$. (2) By {prf:ref}`prop-minkowski-functionals`(2) and (3), $g_B$ is a seminorm and $B\subseteq\{g_B\leq1\}$. If $g_B(x)\leq1$ and $t>1$, then $x\in tB$, so $t^{-1}x\in
 B$; letting $t\to1$ and using that $B$ is closed gives $x\in B$. Hence $\{g_B\leq t\}=tB$ is
 closed for $t>0$, so is $\{g_B\leq0\}=\bigcap_{t>0}tB$, and $\{g_B\leq t\}=\emptyset$ for $t<0$.
 (3) If $E$ is barrelled and $B$ is a barrel, then $g_B$ is continuous, so $B$ contains the open
@@ -76,11 +64,7 @@ neighbourhood of $0$, and $p$ is continuous by {prf:ref}`prop-seminorm-continuit
 :label: thm-baire-barrelled
 
 A topological vector space over $\mathbb{F}$ that is a Baire space is barrelled. In particular,
-Fréchet spaces, and so Banach spaces, are barrelled. Osborne proves that a Hausdorff locally
-convex space of the second category is barrelled, and that Fréchet spaces are barrelled
-(Theorem 4.5 of {cite}`Osborne2014`). Bourbaki proves both statements for locally convex spaces
-(Chapter III, §4, no. 1, Proposition 2 and its corollary of {cite}`Bourbaki1987TVS`). Meise and Vogt prove that Fréchet spaces are
-barrelled (Proposition 23.23 of {cite}`MeiseVogt1997`).
+Fréchet spaces, and so Banach spaces, are barrelled.
 :::
 
 :::{prf:proof}
@@ -98,10 +82,7 @@ Let $E$ be a barrelled space and $G$ a locally convex space over $\mathbb{F}$, a
 $\mathcal{T}\subseteq L(E,G)$ be *pointwise bounded*, that is, $\{T(x):T\in\mathcal{T}\}$
 is bounded for every $x\in E$. Then $\mathcal{T}$ is *equicontinuous*: for every
 neighbourhood $V$ of $0$ in $G$ there is a neighbourhood $U$ of $0$ in $E$ with $T(U)\subseteq V$
-for every $T\in\mathcal{T}$. Osborne proves this for Hausdorff spaces
-(Proposition 4.14(a) and Theorem 4.16(d) of {cite}`Osborne2014`). Bourbaki proves it for locally convex $E$
-(Chapter III, §4, no. 2, Theorem 1 of {cite}`Bourbaki1987TVS`). Meise and Vogt prove it for Hausdorff
-locally convex $E$ and $G$ (Proposition 23.27 of {cite}`MeiseVogt1997`).
+for every $T\in\mathcal{T}$.
 :::
 
 :::{prf:proof}
@@ -120,16 +101,12 @@ $x\in U$ and $T\in\mathcal{T}$.
 
 Let $E$ be a barrelled space and $G$ a Hausdorff locally convex space over $\mathbb{F}$, and let
 $(T_n)$ be a sequence in $L(E,G)$ such that $T(x)=\lim_nT_n(x)$ exists for every $x\in E$. Then
-$T$ is linear and continuous. Osborne proves the linearity (Proposition 4.19 of {cite}`Osborne2014`),
-and Rudin proves the continuity when the topology of $E$ is defined by a complete
-translation-invariant metric (Theorem 2.8 of {cite}`Rudin1991`). Bourbaki proves it for locally convex $E$,
-together with the uniform convergence of $(T_n)$ to $T$ on totally bounded subsets of $E$
-(Chapter III, §4, no. 2, Corollary 2 to Theorem 1 of {cite}`Bourbaki1987TVS`).
+$T$ is linear and continuous.
 :::
 
 :::{prf:proof}
 Limits in $G$ are unique, and addition and scalar multiplication are continuous, so
-$T(ax+by)=\lim_n(aT_n(x)+bT_n(y))=aT(x)+bT(y)$ (proof of Proposition 4.19 of {cite}`Osborne2014`).
+$T(ax+by)=\lim_n(aT_n(x)+bT_n(y))=aT(x)+bT(y)$.
 For each $x$, the set $\{T(x)\}\cup\{T_n(x):n\geq1\}$ is compact, hence bounded
 ({prf:ref}`prop-tvs-bounded-sets`(3)), so $\{T_n\}$ is pointwise bounded and, by
 {prf:ref}`thm-barrelled-banach-steinhaus`, equicontinuous. Let $V$ be a closed neighbourhood
@@ -149,15 +126,9 @@ for every $T_0\in\mathcal{O}$ there are $A\in\mathfrak{S}$ and $V$ with
 $T_0+N(A,V)\subseteq\mathcal{O}$. For the families of finite subsets, of compact subsets and of
 bounded subsets of $E$ it is the topology of *pointwise*, of *compact* and of
 *bounded convergence*; the space $E^*$ with the topology of bounded convergence is the
-*strong dual* of $E$. Osborne defines the topologies of bounded and of pointwise
-convergence in this way for locally convex spaces $E$ and $G$, and notes that on $E^*$ the
-topology of bounded convergence is the strong topology (Section 3.6 of {cite}`Osborne2014`). Bourbaki defines this topology, the
-$\mathfrak{S}$-topology, for every family $\mathfrak{S}$ of subsets of a set and every topological
-vector space $G$, through the uniform structure of $\mathfrak{S}$-convergence, and notes that when
-$\mathfrak{S}$ is closed under finite unions the sets $N(A,V)$ form a base of neighbourhoods of $0$
-(Chapter III, §3, no. 1, Remark 2 of {cite}`Bourbaki1987TVS`); for locally convex $E$ and $G$ he names the topologies
-of pointwise (simple), compact and bounded convergence and the strong dual
-(Chapter III, §3, no. 1, Examples 1 to 4 of {cite}`Bourbaki1987TVS`).
+*strong dual* of $E$. The topology of uniform convergence on
+$\mathfrak{S}$ is also called the $\mathfrak{S}$-topology, and pointwise convergence is also
+called simple convergence.
 :::
 
 :::{prf:proposition} Topologies of uniform convergence
@@ -179,12 +150,6 @@ $\mathfrak{S}$ be as in {prf:ref}`def-s-topology`.
    $\mathfrak{S}$ is coarser than that on $\mathfrak{S}'$.
 1. On $E^*=L(E,\mathbb{F})$ the topology of pointwise convergence is the weak\* topology.
 
-Osborne shows, for locally convex $E$ and $G$, that the topologies of bounded and of pointwise
-convergence are locally convex (Section 3.6 of {cite}`Osborne2014`). For locally convex $E$ and $G$,
-Bourbaki proves (1) (Chapter III, §3, no. 1, corollary to Proposition 1, and formula (1) of {cite}`Bourbaki1987TVS`),
-and (3) under the weaker hypothesis that the union of the members of $\mathfrak{S}$ spans a dense
-subspace of $E$ (Chapter III, §3, no. 2, Proposition 3 of {cite}`Bourbaki1987TVS`), and notes (5)
-(Chapter III, §3, no. 1, Example 4 of {cite}`Bourbaki1987TVS`).
 :::
 
 :::{prf:proof}
@@ -212,17 +177,15 @@ $p_{A,q}$ are $c\max_{x\in A}|f(x)|$, which define the weak\* topology by
 :label: def-montel-space
 
 A topological vector space over $\mathbb{F}$ has the *Heine–Borel property* if every
-closed bounded subset of it is compact (Section 1.8(i) of {cite}`Rudin1991`). A *Montel space*
-is a Hausdorff barrelled locally convex space with the Heine–Borel property
-(Definition 5.19 of {cite}`Osborne2014`).
+closed bounded subset of it is compact. A *Montel space*
+is a Hausdorff barrelled locally convex space with the Heine–Borel property.
 :::
 
 :::{prf:proposition} Normed spaces with the Heine–Borel property
 :label: prop-heine-borel-normed
 
 A normed space over $\mathbb{F}$ has the Heine–Borel property if and only if it is
-finite-dimensional. Rudin proves that a locally bounded space with the Heine–Borel property,
-for instance a normed one, is finite-dimensional (Theorem 1.23 of {cite}`Rudin1991`).
+finite-dimensional.
 :::
 
 :::{prf:proof}
@@ -243,9 +206,6 @@ Let $E$ be a topological vector space over $\mathbb{F}$.
 1. A product of Hausdorff topological vector spaces with the Heine–Borel property, with the
    product topology, has the Heine–Borel property.
 
-Köthe proves that products of Montel spaces are Montel spaces
-(§27, no. 2, (4) of {cite}`Koethe1969`); the part of his proof that concerns bounded sets is the
-proof of (2).
 :::
 
 :::{prf:proof}
@@ -262,11 +222,7 @@ $\prod_iK_i$, which is compact by Tychonoff's theorem, so $B$ is compact.
 
 Let $E$ be a Hausdorff topological vector space over $\mathbb{F}$ with the Heine–Borel
 property and $G$ a locally convex space over $\mathbb{F}$. On $L(E,G)$ the topologies of compact
-convergence and of bounded convergence coincide. Trèves proves this for Montel spaces $E$,
-which he takes to be Hausdorff, locally convex and barrelled
-(Definition 34.2 of {cite}`Treves1967`), and every topological vector space $G$
-(Proposition 34.5 of {cite}`Treves1967`); his proof uses only that the closure of a bounded subset of
-$E$ is compact.
+convergence and of bounded convergence coincide.
 :::
 
 :::{prf:proof}
@@ -276,6 +232,41 @@ lies in its closure $\bar A$, which is closed and bounded ({prf:ref}`prop-bounde
 and so compact; and $N(\bar A,V)\subseteq N(A,V)$. So every basic neighbourhood of $0$ for bounded
 convergence contains one for compact convergence.
 :::
+
+% history
+
+The uniform boundedness principle was proved for Banach spaces in the 1920s; its history is in
+[](#sec-baire-principles). Banach and Steinhaus, whose names it now often carries, treated it in
+a paper of 1927 {cite:p}`BanachSteinhaus1927`. Bourbaki introduced the barrelled spaces in 1950
+{cite:p}`Bourbaki1950`. They are the locally convex spaces to which the theorem extends, and
+include the Fréchet spaces, whose duality Dieudonné and Schwartz had studied in 1949
+{cite:p}`DieudonneSchwartz1949`. Köthe traces the investigation of barrelled spaces, and of the
+related bornological spaces, to Mackey and Bourbaki (Chapter 6, introduction of
+{cite}`Koethe1969`).
+
+Topologies on spaces of operators weaker than that of the norm were studied by von Neumann in
+1929, on Hilbert space {cite:p}`vonNeumann1929Algebra`. Arens considered topologies on sets of
+continuous maps in 1946 {cite:p}`Arens1946Topology`. The topologies of uniform convergence on
+the members of a family of sets are presented in this generality in the treatise of Bourbaki
+(Chapter III, §3 of {cite}`Bourbaki1987TVS`).
+
+Montel studied normal families of holomorphic functions, in which every sequence has a
+subsequence that converges or diverges uniformly, in a paper of 1912 {cite:p}`Montel1912`. The
+theorem of Montel, in the language of this section, says that the Fréchet space of the
+holomorphic functions on an open subset of the plane has the Heine–Borel property, and Montel
+spaces are named after it (Chapter IV, Supplement, (2) of {cite}`RobertsonRobertson1973`;
+Theorem 14.6 of {cite}`Treves1967`). {prf:ref}`prop-heine-borel-normed` is Riesz's theorem of
+1916 on the compactness of the unit ball {cite:p}`Riesz1916`. Rudin proves more generally that a
+topological vector space with the Heine–Borel property in which $0$ has a bounded neighbourhood
+is finite-dimensional (Theorem 1.23 of {cite}`Rudin1991`).
+
+The text follows the books of Osborne {cite:p}`Osborne2014` and Bourbaki
+{cite:p}`Bourbaki1987TVS` for barrelled spaces and topologies on spaces of operators, with
+statements also from those of Köthe {cite:p}`Koethe1969`, Meise and Vogt
+{cite:p}`MeiseVogt1997`, Trèves {cite:p}`Treves1967` and Rudin {cite:p}`Rudin1991`. Most of
+these authors assume that the spaces are locally convex or Hausdorff where the statements here
+do not. Bourbaki adds to {prf:ref}`cor-barrelled-pointwise-limit` that the convergence is
+uniform on totally bounded sets (Chapter III, §4, no. 2 of {cite}`Bourbaki1987TVS`).
 
 % formalisation-note
 

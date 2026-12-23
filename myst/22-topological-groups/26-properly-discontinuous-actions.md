@@ -30,7 +30,7 @@ continuous. The action is *proper* if the map
 $$
 G\times X\to X\times X,\qquad(g,x)\mapsto(x,gx),
 $$
-is proper (Chapter III, §4, no. 1, Definition 1 of {cite}`Bourbaki1989`).
+is proper.
 :::
 
 :::{prf:definition} Properly discontinuous actions
@@ -52,16 +52,14 @@ $\gamma K\cap L\subseteq\gamma(K\cup L)\cap(K\cup L)$.
 
 Let a group $\Gamma$ act by homeomorphisms on a locally compact space $X$. The
 action is properly discontinuous if and only if it is proper for the discrete
-topology of $\Gamma$ (Chapter III, §4, no. 5, Theorem 1 and the Remark
-after it of {cite}`Bourbaki1989`).
+topology of $\Gamma$.
 :::
 
 :::{prf:proof}
 Let $\theta\colon\Gamma\times X\to X\times X$ be the map
 $(\gamma,x)\mapsto(x,\gamma x)$. A continuous map of a Hausdorff space, such as
 $\Gamma\times X$, into a locally compact space is
-proper if and only if the inverse image of every compact set is compact
-(Chapter I, §10, no. 3, Proposition 7 of {cite}`Bourbaki1989`). For compact subsets
+proper if and only if the inverse image of every compact set is compact. For compact subsets
 $K$ and $L$ of $X$,
 $$
 \theta^{-1}(K\times L)=\bigcup_{\gamma\in F}\{\gamma\}\times(K\cap\gamma^{-1}L),
@@ -73,12 +71,11 @@ compact sets. Every compact subset $C$ of $X\times X$ is contained in such a
 product $K\times L$, and $\theta^{-1}(C)$ is closed in $\theta^{-1}(K\times L)$.
 :::
 
-The usage of the name varies. Tom Dieck records it for the proper actions of
-discrete groups (Section I.3 of {cite}`tomDieck1987`), which are the same when $X$ is
-locally compact, by {prf:ref}`prop-properly-discontinuous-proper`. Hatcher
-records it for the actions for which every point has a neighbourhood $U$ such that
-$\gamma U$ meets $U$ for only finitely many $\gamma$
-(Section 1.3 of {cite}`Hatcher2002`); on a locally compact space the actions of
+The usage of the name varies. It is often used for the proper actions of
+discrete groups, which are the same when $X$ is
+locally compact, by {prf:ref}`prop-properly-discontinuous-proper`. It is
+also used for the actions for which every point has a neighbourhood $U$ such that
+$\gamma U$ meets $U$ for only finitely many $\gamma$; on a locally compact space the actions of
 {prf:ref}`def-properly-discontinuous-action` have this property.
 
 :::{prf:proposition} Stabilisers and small neighbourhoods
@@ -87,8 +84,7 @@ $\gamma U$ meets $U$ for only finitely many $\gamma$
 Let a group $\Gamma$ act properly discontinuously on a topological space $X$.
 Then the stabiliser $\Gamma_x$ of every $x\in X$ is finite. If $X$ is locally
 compact, every $x\in X$ has a neighbourhood $U$ such that
-$\gamma U\cap U=\varnothing$ for every $\gamma\in\Gamma\setminus\Gamma_x$
-(Proposition I.3.23 of {cite}`tomDieck1987`; Chapter III, §4, no. 4, Proposition 8 of {cite}`Bourbaki1989`).
+$\gamma U\cap U=\varnothing$ for every $\gamma\in\Gamma\setminus\Gamma_x$.
 :::
 
 :::{prf:proof}
@@ -114,9 +110,7 @@ $\Gamma\backslash X$ the quotient topology.
    surjective. If $X$ has a countable basis of open sets, so does
    $\Gamma\backslash X$.
 1. If $X$ is locally compact and the action is properly discontinuous, then
-   $\Gamma\backslash X$ is Hausdorff and locally compact
-   (Chapter III, §4, no. 2, Proposition 3 and no. 5,
-   Proposition 9 of {cite}`Bourbaki1989`).
+   $\Gamma\backslash X$ is Hausdorff and locally compact.
 :::
 
 :::{prf:proof}
@@ -169,9 +163,7 @@ Let $G$ be a Hausdorff topological group and $\Gamma$ a discrete subgroup of
 $G$. Then $\Gamma\cap K$ is finite for every compact subset $K$ of $G$, and
 $\Gamma$ acts properly discontinuously on $G$ by left translations,
 $(\gamma,x)\mapsto\gamma x$, and by right translations,
-$(\gamma,x)\mapsto x\gamma^{-1}$. For the corresponding statement on the proper
-actions of closed subgroups, see
-Chapter III, §4, no. 1, Example 1 of {cite}`Bourbaki1989`.
+$(\gamma,x)\mapsto x\gamma^{-1}$.
 :::
 
 :::{prf:proof}
@@ -189,8 +181,7 @@ images of $L\times K$.
 Let $G$ be a locally compact group, $K$ a compact subgroup and $\Gamma$ a
 subgroup of $G$. Then $\Gamma$ is discrete if and only if $\Gamma$ acts properly
 discontinuously on the space $G/K$ by left translations. One implication is a
-case of a result of Bourbaki: the closed subgroups of $G$ act properly on $G/K$
-(Chapter III, §4, no. 1, Example 1 and §4, Exercise 3 of {cite}`Bourbaki1989`).
+case of a more general fact: the closed subgroups of $G$ act properly on $G/K$.
 :::
 
 :::{prf:proof}
@@ -224,10 +215,8 @@ $$
 gz=\frac{az+b}{cz+d},\qquad g=\begin{pmatrix}a&b\\c&d\end{pmatrix}.
 $$
 Every discrete subgroup of $\mathrm{SL}_2(\mathbb{R})$ acts properly
-discontinuously on $\mathbb{H}$; compare
-Chapter III, §4, no. 5, Example of {cite}`Bourbaki1989`. In particular, so do
-$\mathrm{SL}_2(\mathbb{Z})$, for which compare
-Proposition 2.1.1 of {cite}`DiamondShurman2005`, and every subgroup of
+discontinuously on $\mathbb{H}$. In particular, so do
+$\mathrm{SL}_2(\mathbb{Z})$ and every subgroup of
 $\mathrm{SL}_2(\mathbb{R})$ commensurable with it.
 :::
 
@@ -269,7 +258,7 @@ $\Gamma\backslash\mathbb{H}$ is Hausdorff and locally compact, by
 A continuous map $p\colon Y\to Z$ of topological spaces is a *covering map*
 if every point of $Z$ has an open neighbourhood $W$ such that $p^{-1}(W)$ is the
 union of a family, possibly empty, of pairwise disjoint open subsets of $Y$, each
-of which $p$ maps homeomorphically onto $W$ (Section 1.3 of {cite}`Hatcher2002`).
+of which $p$ maps homeomorphically onto $W$.
 :::
 
 :::{prf:theorem} Free properly discontinuous actions
@@ -278,8 +267,7 @@ of which $p$ maps homeomorphically onto $W$ (Section 1.3 of {cite}`Hatcher2002`)
 Let a group $\Gamma$ act freely and properly discontinuously on a locally compact
 space $X$. Then every point of $X$ has an open neighbourhood $U$ whose translates
 $\gamma U$, for $\gamma\in\Gamma$, are pairwise disjoint, and the projection
-$X\to\Gamma\backslash X$ is a covering map
-(Corollary I.3.24 of {cite}`tomDieck1987`; Section 1.3, Exercise 23 of {cite}`Hatcher2002`).
+$X\to\Gamma\backslash X$ is a covering map.
 :::
 
 :::{prf:proof}
@@ -321,6 +309,43 @@ $\mathbb{R}/\mathbb{Z}$ is a covering map, and so is that of
 $\mathrm{SL}_n(\mathbb{R})$ onto
 $\mathrm{SL}_n(\mathbb{R})/\mathrm{SL}_n(\mathbb{Z})$
 ({prf:ref}`ex-matrix-groups`).
+
+% history
+
+In 1881 and 1882 Poincaré divided the groups of linear substitutions $z\mapsto(az+b)/(cz+d)$ of
+a complex variable into continuous ones and discontinuous ones, which contain no substitutions
+arbitrarily close to the identity. The discontinuous groups of substitutions with real
+coefficients were called Fuchsian. In the memoir of 1882 they appear as groups of motions of the
+half-plane, in the sense of non-Euclidean geometry {cite:p}`Poincare1882`. These are the groups
+of {prf:ref}`prop-discrete-subgroups-half-plane`.
+
+Free actions came from the study of the spaces of constant curvature. In 1893 Killing reduced
+the determination of the manifolds that are now called Clifford–Klein space forms to that of the
+discontinuous groups of motions without fixed points of Euclidean, hyperbolic and spherical
+space {cite:p}`Killing1893`. Hopf gave a new account of this in 1925, by means of the universal
+covering space of a manifold and the group of its covering transformations {cite:p}`Hopf1925`.
+The relation between free actions and covering maps used there is the subject of
+{prf:ref}`thm-properly-discontinuous-covering`.
+
+Proper actions of topological groups, which contain the properly discontinuous ones as the case
+of a discrete group, were defined by Bourbaki, in the edition of 1960 of the chapter on
+topological groups {cite:p}`Bourbaki1960Topologie`, and in a stronger form by Palais in 1961,
+for the proof that slices exist for actions of Lie groups that are not compact
+{cite:p}`Palais1961`.
+
+The text follows Section 4 of Chapter III of the treatise of Bourbaki {cite:p}`Bourbaki1989`, in
+the case of discrete groups. That section also shows that a closed subgroup of a topological
+group acts properly on the group by translations (Chapter III, §4, no. 1, Example 1 of
+{cite}`Bourbaki1989`). For the stabilisers and for free actions see also the book of tom Dieck
+(Section I.3 of {cite}`tomDieck1987`), for covering maps the book of Hatcher (Section 1.3 of
+{cite}`Hatcher2002`), and for the action of the modular group on the half-plane (Proposition
+2.1.1 of {cite}`DiamondShurman2005`).
+
+The sources use the name in different senses. Tom Dieck records it for the proper actions of
+discrete groups (Section I.3 of {cite}`tomDieck1987`). Hatcher records it for the actions for
+which every point has a neighbourhood that meets only finitely many of its translates (Section
+1.3 of {cite}`Hatcher2002`). Kapovich compared the definitions in use, in particular for spaces
+that are not locally compact {cite:p}`Kapovich2024`.
 
 % formalisation-note
 

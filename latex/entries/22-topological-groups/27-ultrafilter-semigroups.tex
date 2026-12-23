@@ -27,20 +27,17 @@ This entry contains the following statements.
   is not commutative.
 \end{itemize}
 
-Theorem~\ref{thm:compact-semigroup-idempotent} was proved for semigroups in which the product
-is jointly continuous by Numakura and by Wallace; the first proof that uses continuity in one
-factor only seems to be that of Ellis \cite[Section~2.6]{HindmanStrauss2012}. The entry follows
-\cite[Chapters~2 and~4]{HindmanStrauss2012}, where the ultrafilter space of a set $S$ is written
-$\beta S$. Another convention for the product exchanges the roles of the two factors, and then
-multiplication by a fixed ultrafilter on the left is continuous. A \emph{semigroup} is a set with
-an associative operation. Compact semigroups in which the product is continuous in the left factor
+A \emph{semigroup} is a set with an associative operation. Another convention for the product of
+ultrafilters exchanges the roles of the two factors, and then multiplication by a fixed ultrafilter on the
+left is continuous. Theorem~\ref{thm:compact-semigroup-idempotent} and its corollary are also called the
+Ellis--Numakura lemma. Compact semigroups in which the product is continuous in the left factor
 are also used in topological dynamics (Section~\ref{sec:semigroup}).
 
 \begin{theorem}[Idempotents in compact semigroups]\label{thm:compact-semigroup-idempotent}
 \uses{def:rt-semigroup, def:compact-space, def:hausdorff-space, def:continuous-map}
+\origin{\cite[Lemma~1]{Ellis1958}; \cite[Theorem~2.5]{HindmanStrauss2012}}
 Let $S$ be a nonempty semigroup with a compact Hausdorff topology in which the map
-$p\mapsto pq$ is continuous for every $q\in S$. Then $S$ contains an idempotent
-\cite[Lemma~1]{Ellis1958}, \cite[Theorem~2.5]{HindmanStrauss2012}.
+$p\mapsto pq$ is continuous for every $q\in S$. Then $S$ contains an idempotent.
 \end{theorem}
 
 \begin{proof}
@@ -79,6 +76,7 @@ So Theorem~\ref{thm:compact-semigroup-idempotent} applies to $T$.
 
 \begin{definition}[Product of ultrafilters]\label{def:ultrafilter-product}
 \uses{def:ultrafilter}
+\origin{\cite[Theorem~4.12]{HindmanStrauss2012}}
 Let $S$ be a semigroup. For $x\in S$ and $A\subseteq S$ let
 \[
 x^{-1}A=\{y\in S:xy\in A\};
@@ -86,29 +84,28 @@ x^{-1}A=\{y\in S:xy\in A\};
 the element $x$ need not have an inverse. The \emph{product} of two ultrafilters $p$ and $q$ on $S$
 is
 \[
-p\cdot q=\bigl\{A\subseteq S:\{x\in S:x^{-1}A\in q\}\in p\bigr\}
+p\cdot q=\bigl\{A\subseteq S:\{x\in S:x^{-1}A\in q\}\in p\bigr\}.
 \]
-\cite[Theorem~4.12]{HindmanStrauss2012}. If the operation of $S$ is written as an addition, we write
+If the operation of $S$ is written as an addition, we write
 $-x+A$ for $x^{-1}A$ and $p+q$ for the product, which is then called the \emph{sum} of $p$ and $q$.
 \end{definition}
 
 \begin{proposition}[The semigroup of ultrafilters]\label{prop:ultrafilter-semigroup}
 \uses{def:ultrafilter-product, def:ultrafilter, def:ultrafilter-space, def:rt-semigroup, def:continuous-map, def:compact-space, def:hausdorff-space}
+\origin{\cite[Theorem~4.4]{HindmanStrauss2012}; \cite[Theorem~4.1]{HindmanStrauss2012}}
 Let $S$ be a semigroup.
 \begin{enumerate}
 \item Let $p$ and $q$ be ultrafilters on $S$. Then $p\cdot q$ is an ultrafilter on $S$. A property of
   the elements of $S$ holds for $p\cdot q$-almost all elements if and only if, for $p$-almost all $x$, it
   holds for $xy$ for $q$-almost all $y$.
-\item The product of ultrafilters is associative. So $\operatorname{Ult}(S)$ is a semigroup
-  \cite[Theorem~4.4]{HindmanStrauss2012}.
+\item The product of ultrafilters is associative. So $\operatorname{Ult}(S)$ is a semigroup.
 \item For every ultrafilter $q$ on $S$ the map $p\mapsto p\cdot q$ from $\operatorname{Ult}(S)$ to itself is
-  continuous \cite[Theorem~4.1]{HindmanStrauss2012}. So $\operatorname{Ult}(S)$ is a compact right
+  continuous. So $\operatorname{Ult}(S)$ is a compact right
   topological semigroup, and its topology is Hausdorff.
 \item Let $x\in S$ and let $q$ be an ultrafilter on $S$. The product $\pi_S(x)\cdot q$ of the principal
   ultrafilter at $x$ with $q$ is the image of $q$ under the map $y\mapsto xy$. In particular
   $\pi_S(x)\cdot\pi_S(y)=\pi_S(xy)$ for all $x,y\in S$, and the map $q\mapsto\pi_S(x)\cdot q$ from
-  $\operatorname{Ult}(S)$ to itself is continuous for every $x\in S$
-  \cite[Theorem~4.1]{HindmanStrauss2012}.
+  $\operatorname{Ult}(S)$ to itself is continuous for every $x\in S$.
 \end{enumerate}
 \end{proposition}
 
@@ -143,10 +140,11 @@ $\widehat{A}$ under $q\mapsto\pi_S(x)\cdot q$ is the open set $\widehat{x^{-1}A}
 
 \begin{proposition}[Uniqueness of the product]\label{prop:ultrafilter-product-unique}
 \uses{def:ultrafilter-product, def:ultrafilter-space, def:continuous-map}
+\origin{\cite[Theorem~4.1]{HindmanStrauss2012}}
 Let $S$ be a semigroup, and let $*$ be a binary operation on $\operatorname{Ult}(S)$ such that
 $\pi_S(x)*\pi_S(y)=\pi_S(xy)$ for all $x,y\in S$, the map $p\mapsto p*q$ is continuous for every
 $q\in\operatorname{Ult}(S)$, and the map $q\mapsto\pi_S(x)*q$ is continuous for every $x\in S$. Then
-$p*q=p\cdot q$ for all $p,q\in\operatorname{Ult}(S)$ \cite[Theorem~4.1]{HindmanStrauss2012}.
+$p*q=p\cdot q$ for all $p,q\in\operatorname{Ult}(S)$.
 \end{proposition}
 
 \begin{proof}
@@ -161,13 +159,14 @@ $q\in\operatorname{Ult}(S)$, to the maps $p\mapsto p*q$ and $p\mapsto p\cdot q$.
 
 \begin{corollary}[Idempotent ultrafilters]\label{cor:idempotent-ultrafilter}
 \uses{def:ultrafilter-product, def:ultrafilter-space}
+\origin{\cite[Section~4.1, after Definition~4.13]{HindmanStrauss2012}}
 Let $S$ be a semigroup. An ultrafilter $p$ on $S$ is \emph{idempotent} if $p\cdot p=p$.
 \begin{enumerate}
 \item Let $T\subseteq\operatorname{Ult}(S)$ be a nonempty closed set such that $p\cdot q\in T$ for all
   $p,q\in T$. Then $T$ contains an idempotent ultrafilter. In particular there is an idempotent
   ultrafilter on $S$ if $S$ is nonempty.
 \item An ultrafilter $p$ on $S$ is idempotent if and only if $\{x\in S:x^{-1}A\in p\}\in p$ for every
-  $A\in p$ \cite[Section~4.1, after Definition~4.13]{HindmanStrauss2012}.
+  $A\in p$.
 \end{enumerate}
 \end{corollary}
 
@@ -203,6 +202,23 @@ Let $S$ be the semigroup of the positive integers with addition.
   $Y$, so it belongs to $q$, and hence $A\in p+q$. In the same way $B\in q+p$. So $p+q\neq q+p$.
 \end{enumerate}
 \end{example}
+
+\history
+
+Idempotents in compact semigroups were first found for semigroups whose product is continuous as a map of two
+variables, by Numakura in 1952 \cite{Numakura1952} and by Wallace. The first proof that uses continuity in
+one factor only seems to be that of Ellis, in a paper of 1958 on distal transformation groups
+\cite[Lemma~1]{Ellis1958}. This is the account that Hindman and Strauss give in the notes to the second
+chapter of their book \cite[Section~2.6]{HindmanStrauss2012}.
+
+The space of ultrafilters on a set $S$ is the Stone--Čech compactification of the discrete space $S$, and is
+often written $\beta S$. Hindman and Strauss report that Day was the first to extend the operation of a
+semigroup $S$ to $\beta S$, implicitly, with methods of Arens, and that Civin and Yood seem to have been the first
+to state it. They regarded $\beta S$ as a subspace of the dual of a space of functions. For groups, the extension
+to $\beta S$ as a space of ultrafilters is in the lectures of Ellis on topological dynamics of 1969
+\cite[Chapter~8]{Ellis1969}, \cite[Section~4.6]{HindmanStrauss2012}.
+
+The text follows the book of Hindman and Strauss \cite[Chapters~2 and~4]{HindmanStrauss2012}.
 
 % formalisation-note
 

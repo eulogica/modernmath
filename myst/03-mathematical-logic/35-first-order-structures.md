@@ -26,14 +26,12 @@ language, in particular the addition of constants for the elements of a structur
 ({prf:ref}`def-structure-congruence` and
 {prf:ref}`prop-quotient-structure`).
 
-For a set $M$ and $n\in\mathbb{N}$, $M^n$ is the set of $n$-tuples
-$\bar a=(a_1,\dots,a_n)$ of elements of $M$; the set $M^0$ has one element, the empty
-tuple, also when $M$ is empty. For a map $h\colon M\to N$ and $\bar a\in M^n$,
-$h(\bar a)=(h(a_1),\dots,h(a_n))\in N^n$. Structures may be empty, as in the book of
-Hodges {cite}`Hodges1993`; Marker {cite}`Marker2002` and Tent and Ziegler
-{cite}`TentZiegler2012` require them to be nonempty. Relation symbols of arity $0$ are
-allowed, which these books exclude. A structure and its underlying set are denoted by
-the same letter.
+For a set $M$ and $n\in\mathbb{N}$, $M^n$ is the set of $n$-tuples $\bar a=(a_1,\dots,a_n)$ of
+elements of $M$; the set $M^0$ has one element, the empty tuple, also when $M$ is empty. For a
+map $h\colon M\to N$ and $\bar a\in M^n$, $h(\bar a)=(h(a_1),\dots,h(a_n))\in N^n$. Structures
+may be empty; elsewhere they are often required to be nonempty. Relation symbols of arity $0$
+are allowed; elsewhere they are often excluded. A structure and its underlying set are denoted
+by the same letter.
 
 :::{prf:definition} First-order language
 :label: def-first-order-language
@@ -47,10 +45,9 @@ in particular it has no constants. A language without relation symbols is
 *algebraic*. The language without symbols is the *empty language*. The
 cardinality $|L|$ of $L$ is the cardinality of the set of all symbols of $L$.
 
-In Section 1.1 of {cite}`Hodges1993` a language in this sense is called a signature and the
-constants are listed separately, and in Section 1.2 of {cite}`Hodges1993` $|L|$ is the
-maximum of $\aleph_0$ and the number of symbols. See also
-Definition 1.1.1 of {cite}`TentZiegler2012`.
+Elsewhere a language in this sense is also called a signature, the
+constants are listed separately from the function symbols, or $|L|$ denotes the
+maximum of $\aleph_0$ and the number of symbols.
 :::
 
 :::{prf:definition} Structure
@@ -64,7 +61,7 @@ relation symbol $R$ of $L$ of arity $n$. The maps $f^M$ and the sets $R^M$ are t
 $R^M$ holds of $\bar a$, if $\bar a\in R^M$. The interpretation of a constant $c$ is
 identified with its value at the empty tuple, an element $c^M\in M$. The underlying set
 may be empty; it is nonempty as soon as $L$ has a constant. The cardinality $|M|$ of $M$
-is the cardinality of the underlying set (Section 1.1 of {cite}`Hodges1993`).
+is the cardinality of the underlying set.
 :::
 
 :::{prf:example} Sets, graphs, ordered sets, groups
@@ -104,9 +101,6 @@ $h\colon M\to N$ be a map between the underlying sets.
 1. The map $h$ is an *isomorphism* if it is a surjective embedding. If there is
    an isomorphism $M\to N$, the structures $M$ and $N$ are *isomorphic*, written
    $M\cong N$. An *automorphism* of $M$ is an isomorphism $M\to M$.
-
-See Section 1.2 of {cite}`Hodges1993` and Definitions 1.1.3
-and 1.1.4 of {cite}`TentZiegler2012`.
 :::
 
 :::{prf:proposition} Basic properties of homomorphisms
@@ -123,7 +117,6 @@ Let $L$ be a first-order language and let $M$, $N$ and $P$ be $L$-structures.
 1. If $L$ has no relation symbols, every injective homomorphism $M\to N$ is an
    embedding and every bijective homomorphism $M\to N$ is an isomorphism.
 
-For (1) and (2) see Theorem 1.2.1 of {cite}`Hodges1993`.
 :::
 
 :::{prf:proof}
@@ -198,8 +191,7 @@ $$
 f^S(\bar a)=f^M(\bar a)\qquad\text{and}\qquad R^S=R^M\cap S^n .
 $$
 This is the only $L$-structure on $S$ for which the inclusion map $S\to M$ is an
-embedding, and a subset of $M$ that is not closed carries no such structure
-(Lemma 1.2.2 of {cite}`Hodges1993`). If $S$ is a substructure of $M$, one writes $S\leq M$,
+embedding, and a subset of $M$ that is not closed carries no such structure. If $S$ is a substructure of $M$, one writes $S\leq M$,
 and $M$ is called an *extension* of $S$. The empty set is a substructure of $M$ if
 and only if $L$ has no constants.
 :::
@@ -278,7 +270,7 @@ $h\colon M\to N$ be a homomorphism.
 
 1. If $g\colon M\to N$ is a homomorphism, then $\{x\in M:g(x)=h(x)\}$ is a
    substructure of $M$. Hence two homomorphisms $M\to N$ that agree on a set $A\subseteq M$
-   agree on $\langle A\rangle$ (Lemma 1.1.7 of {cite}`TentZiegler2012`).
+   agree on $\langle A\rangle$.
 1. If $S\leq M$, the restriction of $h$ to $S$ is a homomorphism $S\to N$. If
    $T\leq N$ and $h(M)\subseteq T$, then $h$ is a homomorphism $M\to T$. If $h$ is an
    embedding, so are these maps.
@@ -317,8 +309,7 @@ $$
 |\langle A\rangle|\leq\max(|A|,|F|,\aleph_0)\leq\max(|A|,|L|,\aleph_0).
 $$
 In particular $\langle A\rangle$ is countable if $A$ is countable and $L$ has only
-countably many function symbols. See Theorem 1.2.3 of {cite}`Hodges1993` and
-Corollary 1.2.7 of {cite}`TentZiegler2012`.
+countably many function symbols.
 :::
 
 :::{prf:proof}
@@ -356,7 +347,7 @@ of itself. A substructure $S$ of $M$ is finitely generated as a substructure of 
 only if it is finitely generated as a structure: the sets $A$ in question are subsets of
 $S$, and the substructures of $S$ are the substructures of $M$ contained in $S$, so $A$
 generates the same substructure in $S$ and in $M$. The same holds for countably
-generated substructures. See Section 1.2 of {cite}`Hodges1993`.
+generated substructures.
 :::
 
 :::{prf:proposition} Finite generation
@@ -460,9 +451,6 @@ of this form. If $A\subseteq M$ and $g$ is the inclusion, this expansion is writ
 in $M_A$ every constant $a\in A$ denotes the element $a$. The elements of $A$ are then
 called *parameters*. A language map $\varphi\colon L\to L'$ extends to the language
 map $L(A)\to L'(A)$ that sends every constant $a\in A$ to itself.
-
-See Sections 1.2 and 1.4 of {cite}`Hodges1993` and, for sublanguages and parameters,
-(Section 1.1 of {cite}`TentZiegler2012`).
 :::
 
 :::{prf:proposition} Expansions and parameters
@@ -552,14 +540,42 @@ is equivalent to $R^M(\bar a)$. The map $\pi$ is surjective by the definition of
 quotient set.
 :::
 
+% history
+
+Hodges, on whose historical notes this account rests, dates the study of structures from
+Schröder, after a long prehistory (p. 21 of {cite}`Hodges1993`). The third volume of Schröder's
+lectures on the algebra of logic, of 1895, is devoted to relations on a domain of elements
+{cite:p}`Schroeder1895`. For sets with operations Birkhoff gave a general definition in 1935
+{cite:p}`Birkhoff1935`. An abstract algebra is there a set with a class of operations, which may
+take infinitely many arguments and need not be defined everywhere. The paper shows that the
+subalgebras of an algebra form a lattice, and that, when the operations have finitely many
+arguments, the congruences form a sublattice of the lattice of all equivalence relations on the
+algebra (Theorems 2 and 24 of {cite}`Birkhoff1935`). {prf:ref}`def-structure-congruence` extends
+these congruences to languages with relation symbols.
+
+Languages with an arbitrary set of symbols occur in a paper of Mal'cev of 1936, which treats
+systems of first-order sentences of any cardinality {cite:p}`Malcev1936`. Constants that name
+the elements of a structure became a standard tool through the work of Robinson on the
+metamathematics of algebra, which began with a thesis of 1949, published in 1951
+{cite:p}`RobinsonA1951`; for this use of constants see p. 22 of {cite}`Hodges1993`. In 1957
+Tarski and Vaught worked with relational systems, which consist of a nonempty set and a sequence
+of relations of finite rank on it. Operations and distinguished elements are treated as
+relations, and the subsystems are the substructures (Section 1 of {cite}`TarskiVaught1957`).
+
+The text follows the first chapter of the book of Hodges {cite:p}`Hodges1993`, where structures
+may be empty, as here. There a language is called a signature, the constants are listed
+separately, and $|L|$ is the maximum of $\aleph_0$ and the number of symbols. Marker
+{cite:p}`Marker2002` and Tent and Ziegler {cite:p}`TentZiegler2012` require structures to be
+nonempty, and none of the three books admits relation symbols of arity $0$. The behaviour of
+substructures under homomorphisms and the bound for generated substructures are also in the
+first chapter of Tent and Ziegler (Lemma 1.1.7 and Corollary 1.2.7 of {cite}`TentZiegler2012`).
+
 % formalisation-note
 
 The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/ModelTheory/Basic.lean` and
-`Mathlib/ModelTheory/LanguageMap.lean` (by Aaron Anderson, Jesse Michael Han
-and Floris van Doorn), `Mathlib/ModelTheory/Substructures.lean` (by Aaron
+`Mathlib/ModelTheory/Basic.lean` and `Mathlib/ModelTheory/LanguageMap.lean` (by Aaron Anderson,
+Jesse Michael Han and Floris van Doorn), `Mathlib/ModelTheory/Substructures.lean` (by Aaron
 Anderson and Gabin Kolly), and `Mathlib/ModelTheory/Bundled.lean`,
-`Mathlib/ModelTheory/FinitelyGenerated.lean` and
-`Mathlib/ModelTheory/Quotients.lean` (by Aaron Anderson). As the reference for
-`Basic.lean` Mathlib names the work of Han and van Doorn, who set up languages and
-structures in this way (Section 2 of {cite}`HanVanDoorn2019`).
+`Mathlib/ModelTheory/FinitelyGenerated.lean` and `Mathlib/ModelTheory/Quotients.lean` (by Aaron
+Anderson). As the reference for `Basic.lean` Mathlib names the work of Han and van Doorn, who
+set up languages and structures in this way (Section 2 of {cite}`HanVanDoorn2019`).

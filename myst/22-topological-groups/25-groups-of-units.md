@@ -6,7 +6,7 @@ instance of a topological ring, form a topological group for the topology in
 which two units are close when both the units and their inverses are close. This
 topology can be finer than the induced one, and the group of ideles, the units
 of the ring of adeles, is the classical example; the two agree when inversion is
-continuous for the induced topology, as in topological division rings and in the rings that Bourbaki calls Gelfand
+continuous for the induced topology, as in topological division rings and in Gelfand
 rings, whose group of units is moreover open. Applied to matrix rings, the
 construction gives the topological groups $\mathrm{GL}_n(R)$, and with them
 $\mathrm{SL}_n(R)$, for every commutative topological ring $R$.
@@ -25,8 +25,7 @@ $$
 j\colon M^\times\to M\times M,\qquad j(u)=(u,u^{-1}),
 $$
 where $M\times M$ has the product topology. Groups of units carry this topology,
-unless another one is mentioned. Cassels defines it for commutative topological
-rings (Section 16 of {cite}`Cassels1967`).
+unless another one is mentioned.
 :::
 
 :::{prf:proposition} Continuous maps into groups of units
@@ -62,8 +61,7 @@ it is a homeomorphism onto its image.
 :label: prop-units-topological-group
 
 Let $M$ be a topological monoid. With the unit topology, $M^\times$ is a
-topological group, and the inclusion of $M^\times$ in $M$ is continuous; for
-commutative topological rings, see Section 16 of {cite}`Cassels1967`. If $M$ is Hausdorff (respectively, discrete),
+topological group, and the inclusion of $M^\times$ in $M$ is continuous. If $M$ is Hausdorff (respectively, discrete),
 then so is $M^\times$.
 :::
 
@@ -110,16 +108,13 @@ Let $\mathbb{A}$ be the ring of the families $(x_p)_p$, indexed by the primes,
 with $x_p\in\mathbb{Q}_p$ for every $p$ and $x_p\in\mathbb{J}_p$ for all but
 finitely many $p$, where $\mathbb{J}_p$ is the ring of $p$-adic integers. It is a
 topological ring for the topology in which the subring
-$O=\prod_p\mathbb{J}_p$ is open and carries the product topology
-(Sections 13 and 14 of {cite}`Cassels1967`). For a prime $q$ let $a(q)\in\mathbb{A}$
+$O=\prod_p\mathbb{J}_p$ is open and carries the product topology. For a prime $q$ let $a(q)\in\mathbb{A}$
 have the component $q$ at the prime $q$ and $1$ at all the others. Then
 $a(q)\in\mathbb{A}^\times$, and $a(q)$ converges to $1$ in $\mathbb{A}$ as
-$q\to\infty$, but not in $\mathbb{A}^\times$ with the unit topology
-(Section 16, footnote of {cite}`Cassels1967`). So inversion is not continuous on
+$q\to\infty$, but not in $\mathbb{A}^\times$ with the unit topology. So inversion is not continuous on
 $\mathbb{A}^\times$ for the topology induced by $\mathbb{A}$. The elements of
 $\mathbb{A}$ are the *finite adeles* of $\mathbb{Q}$, and $\mathbb{A}^\times$,
-with the unit topology, is the group of its *finite ideles*; Cassels works with
-all the adeles of $\mathbb{Q}$, which have one more factor, $\mathbb{R}$.
+with the unit topology, is the group of its *finite ideles*; the adeles of $\mathbb{Q}$ have one more factor, $\mathbb{R}$.
 :::
 
 :::{prf:proof}
@@ -201,7 +196,7 @@ $S$.
 
 A topological ring $A$ is a *Gelfand ring* if $A^\times$ is open in $A$ and
 the topology that $A$ induces on $A^\times$ is compatible with its group
-structure (Chapter III, §6, Exercise 11 of {cite}`Bourbaki1989`). Since the
+structure. Since the
 multiplication of $A^\times$ is always continuous for the induced topology, the
 second condition says that $u\mapsto u^{-1}$ is continuous for it, or that the
 induced topology is the unit topology
@@ -212,8 +207,7 @@ induced topology is the unit topology
 :label: prop-open-units-criterion
 
 Let $A$ be a topological ring. If $A^\times$ contains a non-empty open subset of
-$A$, for instance a neighbourhood of $1$, then $A^\times$ is open in $A$
-(Theorem 11.8 of {cite}`Warner1993`; Chapter III, §6, Exercise 8 a) of {cite}`Bourbaki1989`).
+$A$, for instance a neighbourhood of $1$, then $A^\times$ is open in $A$.
 :::
 
 :::{prf:proof}
@@ -228,14 +222,12 @@ $v\in vu^{-1}U\subseteq A^\times$.
 
 The following topological rings $A$ are Gelfand rings.
 
-1. Hausdorff topological division rings
-   (Chapter III, §6, Exercise 11 of {cite}`Bourbaki1989`), and discrete rings.
+1. Hausdorff topological division rings, and discrete rings.
 1. Rings whose topology is given by a complete norm, that is, by a complete
    metric $(x,y)\mapsto N(x-y)$, where the function $N$ with values in $[0,\infty)$
    vanishes only at $0$ and satisfies $N(-x)=N(x)$, $N(x+y)\leq N(x)+N(y)$ and
-   $N(xy)\leq N(x)N(y)$ (Definition 1.2 and Theorem 11.12 of {cite}`Warner1993`).
-1. Locally compact Hausdorff rings in which $A^\times$ is open
-   (Theorem 11.11 of {cite}`Warner1993`).
+   $N(xy)\leq N(x)N(y)$.
+1. Locally compact Hausdorff rings in which $A^\times$ is open.
 1. Products of finitely many Gelfand rings.
 :::
 
@@ -245,7 +237,8 @@ $K^\times=K\setminus\{0\}$ is open, and inversion is continuous by definition.
 For discrete rings there is nothing to prove. Let $A=\prod_iA_i$ be a finite
 product of Gelfand rings. Then $A^\times=\prod_iA_i^\times$ is open in $A$, and
 the topology that $A$ induces on it is the product of those of the groups
-$A_i^\times$, so inversion is continuous. For (ii) and (iii) see the works cited.
+$A_i^\times$, so inversion is continuous. Statements (ii) and (iii) are given here without
+proof.
 :::
 
 :::{prf:proposition} Adic topologies
@@ -349,8 +342,7 @@ $\mathrm{SL}_n(R')$.
 :::{prf:proposition} Matrix rings over Gelfand rings
 :label: prop-matrix-gelfand
 
-Let $A$ be a Gelfand ring and $n\geq1$. Then $\mathrm{M}_n(A)$ is a Gelfand ring
-(Chapter III, §6, Exercise 11 b) of {cite}`Bourbaki1989`); that is,
+Let $A$ be a Gelfand ring and $n\geq1$. Then $\mathrm{M}_n(A)$ is a Gelfand ring; that is,
 $\mathrm{GL}_n(A)$ is open in $\mathrm{M}_n(A)$, and its topology is the one
 induced by $\mathrm{M}_n(A)$.
 :::
@@ -398,7 +390,7 @@ $\mathrm{GL}_n(R)$ and $\mathrm{SL}_n(R)$. For instance, for a prime $p$ the gro
 $\mathrm{GL}_n(\mathbb{J}_p)$ is compact, and it is open in
 $\mathrm{GL}_n(\mathbb{Q}_p)$, by
 {prf:ref}`prop-units-products`(ii), since $\mathrm{M}_n(\mathbb{J}_p)$ is
-open in $\mathrm{M}_n(\mathbb{Q}_p)$ (Section 3.1 of {cite}`PlatonovRapinchuk1994`).
+open in $\mathrm{M}_n(\mathbb{Q}_p)$.
 
 (iii) The ring $\mathbb{Z}$, with the discrete topology, is a subspace of
 $\mathbb{R}$, so
@@ -407,6 +399,39 @@ of $\mathrm{GL}_n(\mathbb{R})$ and $\mathrm{SL}_n(\mathbb{R})$, by
 {prf:ref}`prop-general-linear-groups`(ii)
 and {prf:ref}`prop-special-linear-groups`(iii).
 :::
+
+% history
+
+The group of ideles, the example that explains the unit topology, was introduced by Chevalley in
+1936 as a group of ideal elements, in order to describe the abelian extensions of infinite
+degree of a number field {cite:p}`Chevalley1936`. The name idele is used in the paper of 1940 on
+class field theory {cite:p}`Chevalley1940`. Artin and Whaples defined in 1945 the additive
+counterpart, the ring of valuation vectors, now called adeles {cite:p}`ArtinWhaples1945`. In the
+thesis of Tate of 1950 the group of ideles has a topology of its own, as a restricted direct
+product, which is finer than the topology of a subspace of the ring {cite:p}`Tate1967`. Cassels
+obtains the same topology from the injection $x\mapsto(x,x^{-1})$, defined for the units of
+every commutative topological ring, and remarks that the inversion need not be continuous for
+the induced topology (Section 16 of {cite}`Cassels1967`). The example of the elements $a(q)$ is
+from a footnote there. Cassels works with all the adeles of a global field, and not only with
+the finite ones.
+
+Rings with a complete norm are the subject of the memoir of Gelfand of 1941
+{cite:p}`Gelfand1941`. Bourbaki uses the name Gelfand ring for a topological ring in which the
+group of units is open and is a topological group for the induced topology (Chapter III, §6,
+Exercise 11 of {cite}`Bourbaki1989`); the statement on matrix rings is part of the same
+exercise.
+
+The continuity of the inversion in a locally compact division ring was first proved by Otobe in
+1944, and Kaplansky extended the result to more general rings in 1947 {cite:p}`Kaplansky1947`.
+The statement on locally compact rings in {prf:ref}`prop-gelfand-ring-examples` follows from a
+theorem of Ellis of 1957: a group with a locally compact topology for which the multiplication
+is continuous in each variable is a topological group {cite:p}`Ellis1957`. This account of the
+matter is that of Warner {cite:p}`Warner1993`, whose book is also the source for complete norms
+and for the criterion for open groups of units.
+
+The unit topology is defined here for all topological monoids. The examples on groups of
+matrices over the $p$-adic integers follow the book of Platonov and Rapinchuk (Section 3.1 of
+{cite}`PlatonovRapinchuk1994`).
 
 % formalisation-note
 

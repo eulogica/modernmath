@@ -26,21 +26,17 @@ This entry contains the following statements.
   idempotent ultrafilter contains the multiples of every integer, and the sum of ultrafilters
   is not commutative.
 
-{prf:ref}`thm-compact-semigroup-idempotent` was proved for semigroups in which the product
-is jointly continuous by Numakura and by Wallace; the first proof that uses continuity in one
-factor only seems to be that of Ellis (Section 2.6 of {cite}`HindmanStrauss2012`). The entry follows
-Chapters 2 and 4 of {cite}`HindmanStrauss2012`, where the ultrafilter space of a set $S$ is written
-$\beta S$. Another convention for the product exchanges the roles of the two factors, and then
-multiplication by a fixed ultrafilter on the left is continuous. A *semigroup* is a set with
-an associative operation. Compact semigroups in which the product is continuous in the left factor
+A *semigroup* is a set with an associative operation. Another convention for the product of
+ultrafilters exchanges the roles of the two factors, and then multiplication by a fixed ultrafilter on the
+left is continuous. {prf:ref}`thm-compact-semigroup-idempotent` and its corollary are also called the
+Ellis–Numakura lemma. Compact semigroups in which the product is continuous in the left factor
 are also used in [topological dynamics](#sec-semigroup).
 
 :::{prf:theorem} Idempotents in compact semigroups
 :label: thm-compact-semigroup-idempotent
 
 Let $S$ be a nonempty semigroup with a compact Hausdorff topology in which the map
-$p\mapsto pq$ is continuous for every $q\in S$. Then $S$ contains an idempotent
-(Lemma 1 of {cite}`Ellis1958`, Theorem 2.5 of {cite}`HindmanStrauss2012`).
+$p\mapsto pq$ is continuous for every $q\in S$. Then $S$ contains an idempotent.
 :::
 
 :::{prf:proof}
@@ -89,10 +85,10 @@ the element $x$ need not have an inverse. The *product* of two ultrafilters $p$ 
 is
 
 $$
-p\cdot q=\bigl\{A\subseteq S:\{x\in S:x^{-1}A\in q\}\in p\bigr\}
+p\cdot q=\bigl\{A\subseteq S:\{x\in S:x^{-1}A\in q\}\in p\bigr\}.
 $$
 
-(Theorem 4.12 of {cite}`HindmanStrauss2012`). If the operation of $S$ is written as an addition, we write
+If the operation of $S$ is written as an addition, we write
 $-x+A$ for $x^{-1}A$ and $p+q$ for the product, which is then called the *sum* of $p$ and $q$.
 :::
 
@@ -104,16 +100,14 @@ Let $S$ be a semigroup.
 1. Let $p$ and $q$ be ultrafilters on $S$. Then $p\cdot q$ is an ultrafilter on $S$. A property of
    the elements of $S$ holds for $p\cdot q$-almost all elements if and only if, for $p$-almost all $x$, it
    holds for $xy$ for $q$-almost all $y$.
-1. The product of ultrafilters is associative. So $\operatorname{Ult}(S)$ is a semigroup
-   (Theorem 4.4 of {cite}`HindmanStrauss2012`).
+1. The product of ultrafilters is associative. So $\operatorname{Ult}(S)$ is a semigroup.
 1. For every ultrafilter $q$ on $S$ the map $p\mapsto p\cdot q$ from $\operatorname{Ult}(S)$ to itself is
-   continuous (Theorem 4.1 of {cite}`HindmanStrauss2012`). So $\operatorname{Ult}(S)$ is a compact right
+   continuous. So $\operatorname{Ult}(S)$ is a compact right
    topological semigroup, and its topology is Hausdorff.
 1. Let $x\in S$ and let $q$ be an ultrafilter on $S$. The product $\pi_S(x)\cdot q$ of the principal
    ultrafilter at $x$ with $q$ is the image of $q$ under the map $y\mapsto xy$. In particular
    $\pi_S(x)\cdot\pi_S(y)=\pi_S(xy)$ for all $x,y\in S$, and the map $q\mapsto\pi_S(x)\cdot q$ from
-   $\operatorname{Ult}(S)$ to itself is continuous for every $x\in S$
-   (Theorem 4.1 of {cite}`HindmanStrauss2012`).
+   $\operatorname{Ult}(S)$ to itself is continuous for every $x\in S$.
 :::
 
 :::{prf:proof}
@@ -150,7 +144,7 @@ $\widehat{A}$ under $q\mapsto\pi_S(x)\cdot q$ is the open set $\widehat{x^{-1}A}
 Let $S$ be a semigroup, and let $*$ be a binary operation on $\operatorname{Ult}(S)$ such that
 $\pi_S(x)*\pi_S(y)=\pi_S(xy)$ for all $x,y\in S$, the map $p\mapsto p*q$ is continuous for every
 $q\in\operatorname{Ult}(S)$, and the map $q\mapsto\pi_S(x)*q$ is continuous for every $x\in S$. Then
-$p*q=p\cdot q$ for all $p,q\in\operatorname{Ult}(S)$ (Theorem 4.1 of {cite}`HindmanStrauss2012`).
+$p*q=p\cdot q$ for all $p,q\in\operatorname{Ult}(S)$.
 :::
 
 :::{prf:proof}
@@ -171,7 +165,7 @@ Let $S$ be a semigroup. An ultrafilter $p$ on $S$ is *idempotent* if $p\cdot p=p
    $p,q\in T$. Then $T$ contains an idempotent ultrafilter. In particular there is an idempotent
    ultrafilter on $S$ if $S$ is nonempty.
 1. An ultrafilter $p$ on $S$ is idempotent if and only if $\{x\in S:x^{-1}A\in p\}\in p$ for every
-   $A\in p$ (Section 4.1, after Definition 4.13 of {cite}`HindmanStrauss2012`).
+   $A\in p$.
 :::
 
 :::{prf:proof}
@@ -205,6 +199,23 @@ Let $S$ be the semigroup of the positive integers with addition.
    $A\cap B=\emptyset$. For every $x\in X$ the set $-x+A$ contains all but finitely many elements of
    $Y$, so it belongs to $q$, and hence $A\in p+q$. In the same way $B\in q+p$. So $p+q\neq q+p$.
 :::
+
+% history
+
+Idempotents in compact semigroups were first found for semigroups whose product is continuous as a map of two
+variables, by Numakura in 1952 {cite:p}`Numakura1952` and by Wallace. The first proof that uses continuity in
+one factor only seems to be that of Ellis, in a paper of 1958 on distal transformation groups
+(Lemma 1 of {cite}`Ellis1958`). This is the account that Hindman and Strauss give in the notes to the second
+chapter of their book (Section 2.6 of {cite}`HindmanStrauss2012`).
+
+The space of ultrafilters on a set $S$ is the Stone–Čech compactification of the discrete space $S$, and is
+often written $\beta S$. Hindman and Strauss report that Day was the first to extend the operation of a
+semigroup $S$ to $\beta S$, implicitly, with methods of Arens, and that Civin and Yood seem to have been the first
+to state it. They regarded $\beta S$ as a subspace of the dual of a space of functions. For groups, the extension
+to $\beta S$ as a space of ultrafilters is in the lectures of Ellis on topological dynamics of 1969
+(Chapter 8 of {cite}`Ellis1969`, Section 4.6 of {cite}`HindmanStrauss2012`).
+
+The text follows the book of Hindman and Strauss (Chapters 2 and 4 of {cite}`HindmanStrauss2012`).
 
 % formalisation-note
 

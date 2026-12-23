@@ -4,26 +4,30 @@ A metric is an ultrametric if it satisfies the strong triangle inequality $d(x,z
 a centre of it, and all balls of positive radius are open and closed (Proposition~\ref{prop:ultrametric-balls}). So ultrametric spaces are zero-dimensional and totally separated (Proposition~\ref{prop:ultrametric-topology}). Examples are the spaces of sequences with the metric
 of first differences and the fields with a non-Archimedean absolute value (Example~\ref{ex:ultrametric-spaces}).
 
-A nonempty metrizable space has an ultrametric that defines its topology if and only if its large inductive dimension is $0$; this result is \cite[Exercise~7.3.F]{Engelking1989}, where it is attributed to Hausdorff and to de Groot. Ultrametric groups and vector spaces are not
+A nonempty metrizable space has an ultrametric that defines its topology if and only if its large inductive dimension is $0$; this result is not proved here. Ultrametric groups and vector spaces are not
 treated here.
 
 \begin{definition}[Ultrametric]\label{def:ultrametric-space}
 \uses{def:metric-space}
+\source{\cite[p.~434]{Krasner1944}; \cite[Chapter~2, Section~1.1, p.~70]{Robert2000};
+  \cite[Exercise~7.3.F]{Engelking1989}}
 A pseudometric $d$ on a set $X$ satisfies the \emph{strong triangle inequality} if
 \[
 d(x,z)\le\max\bigl(d(x,y),d(y,z)\bigr)\qquad\text{for all }x,y,z\in X.
 \]
-An \emph{ultrametric} is a metric that satisfies the strong triangle inequality, and an \emph{ultrametric space} is a set with an ultrametric \cite[p.~434]{Krasner1944}, \cite[Chapter~2, Section~1.1, p.~70]{Robert2000}. In \cite[Exercise~7.3.F]{Engelking1989} ultrametrics are also
+An \emph{ultrametric} is a metric that satisfies the strong triangle inequality, and an \emph{ultrametric space} is a set with an ultrametric. Ultrametrics are also
 called non-Archimedean metrics.
 \end{definition}
 
 \begin{proposition}[Strong triangle inequality]\label{prop:strong-triangle-inequality}
 \uses{def:ultrametric-space, def:cauchy-sequence}
+\source{\cite[Chapter~2, Section~1.1, Lemma~2]{Robert2000};
+  \cite[Chapter~2, Section~1.1, Lemma~4]{Robert2000}}
 Let $X$ be a pseudometric space with the strong triangle inequality.
 \begin{enumerate}
 \item If $n\ge1$ and $x_0,\dots,x_n\in X$, then $d(x_0,x_n)\le\max_{0\le i<n}d(x_i,x_{i+1})$.
-\item Let $x,y,z\in X$. If $d(x,y)\ne d(y,z)$, then $d(x,z)=\max(d(x,y),d(y,z))$ \cite[Chapter~2, Section~1.1, Lemma~2]{Robert2000}. So at least two of the three distances between $x$, $y$ and $z$ are equal, and the third one is not larger than these two.
-\item A sequence $(x_n)$ in $X$ is a Cauchy sequence if and only if $d(x_n,x_{n+1})\to0$ \cite[Chapter~2, Section~1.1, Lemma~4]{Robert2000}.
+\item Let $x,y,z\in X$. If $d(x,y)\ne d(y,z)$, then $d(x,z)=\max(d(x,y),d(y,z))$. So at least two of the three distances between $x$, $y$ and $z$ are equal, and the third one is not larger than these two.
+\item A sequence $(x_n)$ in $X$ is a Cauchy sequence if and only if $d(x_n,x_{n+1})\to0$.
 \end{enumerate}
 \end{proposition}
 
@@ -47,13 +51,14 @@ The first claim is clear. Let $x,y,z\in\prod_{i\in I}X_i$. For every $i\in I$ we
 
 \begin{proposition}[Balls]\label{prop:ultrametric-balls}
 \uses{def:ultrametric-space, def:metric-topology, def:interior-closure}
+\source{\cite[p.~434]{Krasner1944};
+  see also \cite[Chapter~2, Section~1.1, Lemmas~1 and~3]{Robert2000}}
 Let $X$ be a pseudometric space with the strong triangle inequality, $x,y\in X$ and $r,s\in\mathbb{R}$.
 \begin{enumerate}
 \item If $y\in B(x,r)$, then $B(y,r)=B(x,r)$. If $y\in B[x,r]$, then $B[y,r]=B[x,r]$.
 \item If $B(x,r)$ and $B(y,s)$ have a common point, one of them is contained in the other, and the same holds for $B[x,r]$ and $B[y,s]$. In particular two open balls of the same radius are equal or disjoint, and so are two closed balls of the same radius.
 \item The ball $B(x,r)$ is open and closed, and if $r\ne0$, then $B[x,r]$ and $S(x,r)$ are open and closed. So the boundaries of these sets are empty.
 \end{enumerate}
-For ultrametric spaces, \textup{(1)} and \textup{(2)} are stated in \cite[p.~434]{Krasner1944}; see also \cite[Chapter~2, Section~1.1, Lemmas~1 and~3]{Robert2000} for the three statements.
 \end{proposition}
 
 \begin{proof}
@@ -68,7 +73,8 @@ disjoint by (2) and (1). So $B(x,r)$ is closed, and $S(x,r)=B[x,r]\setminus B(x,
 
 \begin{proposition}[Topology of ultrametric spaces]\label{prop:ultrametric-topology}
 \uses{def:ultrametric-space, def:zero-dimensional-space, def:totally-separated, def:totally-disconnected}
-A pseudometric space with the strong triangle inequality is zero-dimensional; for ultrametric spaces this is contained in \cite[Exercise~7.3.F]{Engelking1989}. An ultrametric space is totally separated, and so it is totally disconnected.
+\source{\cite[Exercise~7.3.F]{Engelking1989}}
+A pseudometric space with the strong triangle inequality is zero-dimensional. An ultrametric space is totally separated, and so it is totally disconnected.
 \end{proposition}
 
 \begin{proof}
@@ -86,6 +92,25 @@ points of an ultrametric space and $r=d(x,y)$, then $x\in B(x,r)$ and $y\notin B
 \item The usual metric on $\mathbb{R}$ is not an ultrametric, because $|0-2|>\max(|0-1|,|1-2|)$.
 \end{enumerate}
 \end{example}
+
+\history
+
+Particular ultrametrics were known long before the general notion. The fields of $p$-adic numbers go back to the
+work of Hensel in the 1890s \cite{Hensel1899}, and Kürschák defined absolute values on arbitrary fields in 1913
+\cite{Kuerschak1913}. In 1914 Hausdorff made the sequences of elements of a set into a metric space, with the
+reciprocal of the first index at which two sequences differ as their distance \cite[p.~288]{Hausdorff1914}.
+
+The name ultrametric space was introduced by Krasner in 1944. The note states the properties of balls: two balls are
+disjoint or one contains the other, and every point of a ball is a centre of it. Krasner remarks that
+the only spaces of this kind considered until then seem to be fields and algebras with a valuation
+\cite[pp.~433--435]{Krasner1944}.
+
+The spaces whose topology is defined by an ultrametric were determined in terms of dimension. That they are the metrizable
+spaces of large inductive dimension $0$, apart from the empty space, is credited by Engelking to Hausdorff, in a paper of
+1934 \cite{Hausdorff1934}, and to de Groot \cite{deGroot1956}, \cite[Exercise~7.3.F]{Engelking1989}.
+
+The statements on triangles, Cauchy sequences and balls are also in Robert's book on $p$-adic analysis
+\cite[Chapter~2, Section~1.1]{Robert2000}.
 
 % formalisation-note
 

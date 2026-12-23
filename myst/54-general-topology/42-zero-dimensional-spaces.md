@@ -8,16 +8,16 @@ zero-dimensional space clopen sets separate disjoint closed sets, and every open
 clopen sets ({prf:ref}`thm-clopen-partitions`). So continuous maps on such a space are approximated by locally constant
 maps with finitely many values ({prf:ref}`prop-locally-constant-approximation`).
 
-The definition is that of Definition 29.4 of {cite}`Willard1970`. It includes no separation axiom, and the empty space is
-zero-dimensional. In Section 6.2 of {cite}`Engelking1989` a zero-dimensional space is moreover a nonempty $T_1$ space. The
-relation with other forms of disconnectedness is discussed in {prf:ref}`rem-kinds-of-disconnectedness`, and
+The definition includes no separation axiom, and the empty space is zero-dimensional. With some
+definitions a zero-dimensional space is moreover a nonempty $T_1$ space. The relation with other
+forms of disconnectedness is discussed in {prf:ref}`rem-kinds-of-disconnectedness`, and
 zero-dimensional Polish spaces are the subject of {prf:ref}`thm-zero-dimensional`.
 
 :::{prf:definition} Zero-dimensional space
 :label: def-zero-dimensional-space
 
 A topological space is *zero-dimensional* if its clopen subsets form a base of its topology, that is, if every
-neighbourhood of every point $x$ contains a clopen set that contains $x$ (Definition 29.4 of {cite}`Willard1970`).
+neighbourhood of every point $x$ contains a clopen set that contains $x$.
 :::
 
 :::{prf:proposition} Zero-dimensional spaces
@@ -29,10 +29,10 @@ Let $X$ be a topological space.
    neighbourhoods that consists of clopen sets, then $X$ is zero-dimensional.
 1. Discrete spaces, indiscrete spaces and the ultrafilter spaces of all sets are zero-dimensional.
 1. If there is an inducing map from $X$ to a zero-dimensional space, $X$ is zero-dimensional; in particular subspaces of
-   zero-dimensional spaces are zero-dimensional (Theorem 6.2.11 of {cite}`Engelking1989`). Products and sums of zero-dimensional
-   spaces are zero-dimensional (Theorems 6.2.13 and 6.2.14 of {cite}`Engelking1989`).
+   zero-dimensional spaces are zero-dimensional. Products and sums of zero-dimensional
+   spaces are zero-dimensional.
 1. If $X$ is zero-dimensional, it is completely regular. In particular every zero-dimensional $T_0$ space is a Tychonoff
-   space (Section 6.2 of {cite}`Engelking1989`).
+   space.
 
 :::
 
@@ -60,7 +60,7 @@ $X\setminus C$ or $X$, and it is $0$ at $x$ and $1$ on $F$.
 :label: prop-small-completely-regular
 
 1. Every completely regular space of cardinality less than $2^{\aleph_0}$ is zero-dimensional.
-1. Every countable regular space is zero-dimensional (Corollary 6.2.8 of {cite}`Engelking1989`).
+1. Every countable regular space is zero-dimensional.
 
 :::
 
@@ -89,8 +89,6 @@ Let $X$ be a compact zero-dimensional space.
    $Z_i\subseteq C_i\subseteq D_i$ for every $i$ and $C_1\cup\dots\cup C_n=D_1\cup\dots\cup D_n$.
 1. For every open cover $(U_i)_{i\in I}$ of $X$ there is a partition of $X$ into finitely many nonempty clopen sets each of
    which is contained in some $U_i$.
-
-See also Theorems 6.2.5 and 6.2.7 of {cite}`Engelking1989`.
 :::
 
 :::{prf:proof}
@@ -138,6 +136,34 @@ of the open sets $D_i$, which cover $X$, so it is continuous ({prf:ref}`prop-pas
 
 For example, if $V$ is a normed space, $\varepsilon>0$ and $S$ is the set of the pairs $(v,w)$ with $\|v-w\|<\varepsilon$, the
 proposition gives a map $g=v_1\mathbf{1}_{D_1}+\dots+v_n\mathbf{1}_{D_n}$ with $\|f(x)-g(x)\|<\varepsilon$ for every $x\in X$.
+
+% history
+
+The first space to be described as having dimension zero was the space of sequences of natural
+numbers, introduced by Baire in 1909 {cite:p}`Baire1909`. In 1910 Fréchet compared the
+dimensions of abstract sets by means of embeddings, and identified Baire's space of dimension
+zero among the types below the line {cite:p}`Frechet1910`. Zero-dimensional spaces in general
+were defined by Sierpiński in 1921, before the beginnings of dimension theory, in the paper on
+connected and disconnected sets that also compares them with the totally separated spaces
+({cite}`Sierpinski1921`; notes to Section 6.2 of {cite}`Engelking1989`). In the dimension theory
+of Menger {cite:p}`Menger1923` and Urysohn {cite:p}`Urysohn1925Cantoriennes` they became the
+spaces of dimension zero. Alexandroff and Urysohn devoted a paper to them in 1928, in which the
+space of irrational numbers is characterised among the separable completely metrizable ones as
+the only nonempty one in which no nonempty open set is compact ({cite}`AlexandroffUrysohn1928`;
+Exercise 6.2.A of {cite}`Engelking1989`).
+
+There is a second definition of dimension zero, by the separation of disjoint closed sets, which
+Čech used; the spaces that satisfy it are now called strongly zero-dimensional. Vedenissoff
+showed in 1939 that the two definitions are equivalent for compact Hausdorff spaces
+{cite:p}`Vedenissoff1939`; this is the content of {prf:ref}`thm-clopen-partitions`. Engelking
+credits Vedenissoff also with the extension of this result to Lindelöf spaces, and with the
+theorem that every zero-dimensional $T_1$ space is a subspace of a power of the discrete space
+with two points (Theorems 6.2.7 and 6.2.16 of {cite}`Engelking1989`).
+
+The definition is that of Willard (Definition 29.4 of {cite}`Willard1970`). Engelking requires
+in addition that the space be nonempty and that its points be closed. The text follows Engelking
+for the permanence properties and for the countable spaces (Section 6.2 of
+{cite}`Engelking1989`).
 
 % formalisation-note
 

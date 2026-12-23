@@ -7,17 +7,19 @@ No separation axiom is assumed unless it is stated. The iteration of the derived
 
 \begin{definition}[Derived set]\label{def:derived-set}
 \uses{def:accumulation-point}
-Let $X$ be a topological space and $A\subseteq X$. The \emph{derived set} $A'$ of $A$ is the set of all accumulation points of $A$ in $X$ (Definition~\ref{def:accumulation-point}) \cite[Section~1.3, p.~24]{Engelking1989}. The set $A\cap A'$ is the \emph{relative derived set} of $A$.
+\source{\cite[Section~1.3, p.~24]{Engelking1989}}
+Let $X$ be a topological space and $A\subseteq X$. The \emph{derived set} $A'$ of $A$ is the set of all accumulation points of $A$ in $X$ (Definition~\ref{def:accumulation-point}). The set $A\cap A'$ is the \emph{relative derived set} of $A$.
 \end{definition}
 
 The points of $A\cap A'$ are the limit points of the subspace $A$, and the points of $A\setminus A'$ are its isolated points.
 
 \begin{proposition}[Properties of derived sets]\label{prop:derived-sets}
 \uses{def:derived-set, def:interior-closure, def:preperfect, def:perfect-set, def:continuous-map}
+\source{\cite[Theorem~1.3.4]{Engelking1989}}
 Let $X$ be a topological space and $A,B\subseteq X$.
 \begin{enumerate}
 \item A point $x\in X$ belongs to $A'$ if and only if $x\in\overline{A\setminus\{x\}}$. Moreover $\overline{A}=A\cup A'$. So $A$ is closed if and only if $A'\subseteq A$.
-\item If $A\subseteq B$, then $A'\subseteq B'$. Moreover $(A\cup B)'=A'\cup B'$ \cite[Theorem~1.3.4]{Engelking1989}.
+\item If $A\subseteq B$, then $A'\subseteq B'$. Moreover $(A\cup B)'=A'\cup B'$.
 \item $A$ is preperfect if and only if $A\subseteq A'$, and perfect if and only if $A=A'$.
 \item If $f\colon X\to Y$ is an injective continuous map, then $f(A')\subseteq f(A)'$.
 \end{enumerate}
@@ -37,10 +39,11 @@ Proposition~\ref{prop:closure}(2).
 
 \begin{proposition}[Derived sets in $T_1$ spaces]\label{prop:derived-sets-t1}
 \uses{def:derived-set, def:t0-t1-spaces, def:connected-space, def:neighbourhood, def:interior-closure}
+\source{\cite[Exercise~1.5.B]{Engelking1989}}
 Let $X$ be a $T_1$ space and $A,B\subseteq X$.
 \begin{enumerate}
 \item A point $x\in X$ belongs to $A'$ if and only if every neighbourhood of $x$ contains infinitely many points of $A$. In particular the derived set of a finite set is empty.
-\item The set $A'$ is closed. So $(A')'\subseteq A'$, and $(\overline{A})'=A'$ \cite[Exercise~1.5.B]{Engelking1989}.
+\item The set $A'$ is closed. So $(A')'\subseteq A'$, and $(\overline{A})'=A'$.
 \item Let $S\subseteq A\cup B$ be a preconnected set that meets $A'$ and $B'$. Then $S$ meets $A'\cap B'$.
 \end{enumerate}
 \end{proposition}
@@ -171,6 +174,23 @@ the criterion of Proposition~\ref{prop:closed-discrete-subsets}(1).
 \item Let $X=\{a,b\}$ be an indiscrete space with two points and $A=\{a\}$. Then $A'=\{b\}$ and $(A')'=\{a\}$. So in Proposition~\ref{prop:derived-sets-t1}(2) the $T_1$ axiom cannot be omitted.
 \end{enumerate}
 \end{example}
+
+\history
+
+Cantor introduced the derived set of a set of real numbers in 1872, in a paper on the uniqueness of the
+representation of a function by a trigonometric series \cite{Cantor1872}, and found its basic properties
+\cite[notes to Section~1.3]{Engelking1989}. The sets that are equal to their derived set were called perfect in 1883 \cite{Cantor1883}. How the
+study of derived sets led to the Cantor--Bendixson theorem is told in Section~\ref{sec:perfect-sets}.
+
+Riesz took the limit points of sets as the basic notion of a theory of abstract spaces, in 1907 \cite{Riesz1907} and in an address of 1908
+\cite{Riesz1909}. Hausdorff carried the notions over to
+topological spaces in the book of 1914. A set is called closed there if it contains its limit points, dense in itself if it consists of limit points of
+itself, and perfect if both hold, as in Proposition~\ref{prop:derived-sets}. The opposite of a set dense in itself is an isolated set, which contains
+none of its limit points; these are the discrete subsets of Definition~\ref{def:discrete-subset}
+\cite[Chapter~VII, \S3]{Hausdorff1914}. The spaces of Hausdorff satisfy the Hausdorff axiom, and so derived sets are closed there. The
+last example of Example~\ref{ex:discrete-subsets} shows that this may fail without a separation axiom.
+
+The statements on derived sets are in Engelking's book \cite[Section~1.3]{Engelking1989}, where they are partly exercises.
 
 % formalisation-note
 

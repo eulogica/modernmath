@@ -27,13 +27,6 @@ This entry contains the following statements.
 * {prf:ref}`lem-sums-binary`: sequences whose terms use disjoint sets of binary digits.
 * {prf:ref}`cor-finite-unions`: the version for finite unions of finite sets.
 
-Graham and Rothschild asked whether the statement on the positive integers holds, and Hindman
-proved it by a combinatorial argument (Section 1 and Theorem 3.1 of {cite}`Hindman1974`). The proof by
-idempotent ultrafilters is due to Galvin and Glazer. Around 1970 Galvin had seen that it would be
-enough to find an ultrafilter that is almost invariant under translations, and in 1975 Glazer
-recognised that these ultrafilters are the idempotent ones. They did not publish the proof, which
-first appeared in a survey by Comfort (Section 5.6 of {cite}`HindmanStrauss2012`).
-
 :::{prf:definition} Finite products and finite sums
 :label: def-finite-products
 
@@ -48,10 +41,10 @@ be the product of the terms with indices in $F$, in increasing order of the indi
 *finite products* of $a$ is
 
 $$
-\operatorname{FP}(a)=\{a_F:F\subset\mathbb{N}\text{ finite and nonempty}\}
+\operatorname{FP}(a)=\{a_F:F\subset\mathbb{N}\text{ finite and nonempty}\}.
 $$
 
-(Definition 5.1 of {cite}`HindmanStrauss2012`). If the operation of $S$ is written as an addition,
+If the operation of $S$ is written as an addition,
 $a_F=a_{n_1}+\dots+a_{n_k}$, and the set is written $\operatorname{FS}(a)$ and called the set of the
 *finite sums* of $a$. For $m\in\mathbb{N}$ let $a^{(m)}=(a_{m+n})_{n\in\mathbb{N}}$ be the
 sequence that is left when the first $m$ terms are removed.
@@ -86,7 +79,7 @@ $\min H>\max F$, and $bc=a_{F\cup H}$ by (1).
 :label: lem-idempotent-finite-products
 
 Let $a$ be a sequence in a semigroup $S$. There is an idempotent ultrafilter $p$ on $S$ with
-$\operatorname{FP}(a)\in p$ (Lemma 5.11 of {cite}`HindmanStrauss2012`).
+$\operatorname{FP}(a)\in p$.
 :::
 
 :::{prf:proof}
@@ -111,8 +104,7 @@ $\operatorname{FP}(a)=\operatorname{FP}(a^{(0)})$ belongs to it.
 :label: thm-idempotent-finite-products
 
 Let $S$ be a semigroup and $A\subseteq S$. There is an idempotent ultrafilter $p$ on $S$ with $A\in p$
-if and only if there is a sequence $a$ in $S$ with $\operatorname{FP}(a)\subseteq A$
-(Theorem 5.12 of {cite}`HindmanStrauss2012`).
+if and only if there is a sequence $a$ in $S$ with $\operatorname{FP}(a)\subseteq A$.
 :::
 
 :::{prf:proof}
@@ -136,16 +128,12 @@ $a_H\in A_{\min H}\subseteq A_{n+1}\subseteq a_n^{-1}A_n$, so $a_F=a_na_H\in A_n
 $\operatorname{FP}(a)\subseteq A$.
 :::
 
-According to Section 5.6 of {cite}`HindmanStrauss2012`, {prf:ref}`thm-idempotent-finite-products` is an
-unpublished result of Galvin.
-
 :::{prf:theorem} Hindman's theorem for sets of finite products
 :label: thm-hindman-partition-regular
 
 Let $S$ be a semigroup, $a$ a sequence in $S$ and $A_1,\dots,A_r$ subsets of $S$ with
 $\operatorname{FP}(a)\subseteq A_1\cup\dots\cup A_r$. Then there are $i\in\{1,\dots,r\}$ and a sequence
-$b$ in $S$ with $\operatorname{FP}(b)\subseteq A_i\cap\operatorname{FP}(a)$
-(Corollary 5.15 of {cite}`HindmanStrauss2012`).
+$b$ in $S$ with $\operatorname{FP}(b)\subseteq A_i\cap\operatorname{FP}(a)$.
 :::
 
 :::{prf:proof}
@@ -155,15 +143,11 @@ $\operatorname{FP}(a)$, so one of them belongs to $p$ ({prf:ref}`prop-ultrafilte
 By {prf:ref}`thm-idempotent-finite-products` it contains $\operatorname{FP}(b)$ for some sequence $b$.
 :::
 
-By Corollary 5.15 of {cite}`HindmanStrauss2012` the sequence $b$ can even be chosen in such a way that
-$b_n=a_{F_n}$ for nonempty finite sets $F_n$ with $\max F_n<\min F_{n+1}$ for all $n$.
-
 :::{prf:theorem} Hindman's theorem for semigroups
 :label: thm-hindman-semigroups
 
 Let $S$ be a nonempty semigroup and $S=A_1\cup\dots\cup A_r$. Then there are $i\in\{1,\dots,r\}$ and a
-sequence $a$ in $S$ with $\operatorname{FP}(a)\subseteq A_i$
-(Corollary 5.9 of {cite}`HindmanStrauss2012`).
+sequence $a$ in $S$ with $\operatorname{FP}(a)\subseteq A_i$.
 :::
 
 :::{prf:proof}
@@ -177,10 +161,9 @@ If $S$ contains an idempotent $e$, the constant sequence $a$ with all terms equa
 $\operatorname{FP}(a)=\{e\}$, and {prf:ref}`thm-hindman-semigroups` says nothing. This is the case for
 every group and, by {prf:ref}`thm-compact-semigroup-idempotent`, for every nonempty finite semigroup.
 The theorem says more if the terms of the sequence have to be pairwise different. This can be achieved
-if $S$ is infinite and left cancellative, or infinite and right cancellative
-(Section 1, Theorem 1.2 of {cite}`GolanTsaban2013`). It can be achieved in every infinite semigroup if
-finitely many of the products may be left out (Theorem 2.3 of {cite}`GolanTsaban2013`), but not in general
-without such exceptions (Example 2.1 of {cite}`GolanTsaban2013`).
+if $S$ is infinite and left cancellative, or infinite and right cancellative. It can be achieved in every infinite semigroup if
+finitely many of the products may be left out, but not in general
+without such exceptions.
 :::
 
 :::{prf:corollary} Hindman's theorem
@@ -188,8 +171,7 @@ without such exceptions (Example 2.1 of {cite}`GolanTsaban2013`).
 
 Let the set of the positive integers be the union of finitely many sets $A_1,\dots,A_r$. Then there
 are $i\in\{1,\dots,r\}$ and a sequence $(a_n)_{n\in\mathbb{N}}$ of positive integers such that
-$\sum_{n\in F}a_n\in A_i$ for every nonempty finite set $F\subset\mathbb{N}$
-(Theorem 3.1 of {cite}`Hindman1974`, Corollary 5.10 of {cite}`HindmanStrauss2012`).
+$\sum_{n\in F}a_n\in A_i$ for every nonempty finite set $F\subset\mathbb{N}$.
 :::
 
 :::{prf:proof}
@@ -203,8 +185,7 @@ By the next lemma the sequence can also be chosen strictly increasing.
 
 For every sequence $a$ of positive integers there is a sequence $b$ of positive integers with
 $\operatorname{FS}(b)\subseteq\operatorname{FS}(a)$ such that, for all $n,s\in\mathbb{N}$ with
-$2^s\leq b_n$, the number $2^{s+1}$ divides $b_{n+1}$. In particular $b$ is strictly increasing
-(Lemma 2.2 of {cite}`Hindman1974`).
+$2^s\leq b_n$, the number $2^{s+1}$ divides $b_{n+1}$. In particular $b$ is strictly increasing.
 :::
 
 :::{prf:proof}
@@ -228,8 +209,7 @@ different terms of the sequence are added.
 Let the set of the nonempty finite subsets of $\mathbb{N}$ be the union of finitely many sets
 $\mathcal{C}_1,\dots,\mathcal{C}_r$. Then there are $i\in\{1,\dots,r\}$ and nonempty finite sets
 $F_n\subset\mathbb{N}$, for $n\in\mathbb{N}$, with $\max F_n<\min F_{n+1}$ for all $n$, such that
-$\bigcup_{n\in H}F_n\in\mathcal{C}_i$ for every nonempty finite set $H\subset\mathbb{N}$
-(Corollary 3.3 of {cite}`Hindman1974`).
+$\bigcup_{n\in H}F_n\in\mathcal{C}_i$ for every nonempty finite set $H\subset\mathbb{N}$.
 :::
 
 :::{prf:proof}
@@ -243,6 +223,26 @@ the sets $F_n$ are pairwise disjoint. For every nonempty finite set $H\subset\ma
 $\sigma\bigl(\bigcup_{n\in H}F_n\bigr)=\sum_{n\in H}a_n\in\sigma(\mathcal{C}_i)$, so
 $\bigcup_{n\in H}F_n\in\mathcal{C}_i$.
 :::
+
+% history
+
+Graham and Rothschild asked in 1971 whether the statement on the positive integers holds
+{cite:p}`GrahamRothschild1971`. Hindman proved it in 1974 by a combinatorial argument
+(Section 1 and Theorem 3.1 of {cite}`Hindman1974`). The same paper contains {prf:ref}`lem-sums-binary` and the version for
+finite unions, {prf:ref}`cor-finite-unions`.
+
+The proof by idempotent ultrafilters is due to Galvin and Glazer. Around 1970, when the statement was still a
+conjecture, Galvin had the idea to use an ultrafilter that is almost invariant under translations, and in 1975
+Glazer recognised that these ultrafilters are the idempotent ones. They did not publish the proof, which first
+appeared in a survey by Comfort of 1977 {cite:p}`Comfort1977`. {prf:ref}`thm-idempotent-finite-products` is also an
+unpublished result of Galvin. This account is from the notes of Hindman and Strauss
+(Section 5.6 of {cite}`HindmanStrauss2012`), whose book the text follows. They prove moreover that the sequence $b$ of
+{prf:ref}`thm-hindman-partition-regular` can be chosen such that $b_n=a_{F_n}$ for nonempty finite sets
+$F_n$ with $\max F_n<\min F_{n+1}$ for all $n$ (Corollary 5.15 of {cite}`HindmanStrauss2012`).
+
+Golan and Tsaban studied in 2013 what remains of the theorem in an arbitrary infinite semigroup when the terms of the
+sequence have to be pairwise different. {prf:ref}`rem-hindman-idempotents` reports results from their paper
+{cite:p}`GolanTsaban2013`.
 
 % formalisation-note
 

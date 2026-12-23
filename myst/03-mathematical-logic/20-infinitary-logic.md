@@ -15,45 +15,32 @@ structures, in which properties of isomorphism classes become topological.
 Let $L$ be a countable relational language. The formulas of $L_{\omega_1\omega}$
 are built from the atomic formulas of $L$ by negation, quantification over a
 single variable, and conjunctions $\bigwedge\Phi$ and disjunctions
-$\bigvee\Phi$ of countable sets $\Phi$ of formulas
-(Definition 11.2.1 of {cite}`Gao2009`); satisfaction is defined as for first-order
+$\bigvee\Phi$ of countable sets $\Phi$ of formulas; satisfaction is defined as for first-order
 logic, with $\bigwedge\Phi$ true when every member of $\Phi$ is and $\bigvee\Phi$
-true when some member is Section 11.2 of {cite}`Gao2009`. For a formula
+true when some member is. For a formula
 $\varphi(x_1,\dots,x_n)$ and $a\in\mathbb{N}^n$,
 $\mathrm{Mod}(\varphi,a)=\{M\in\mathrm{Mod}(L) : M\models\varphi[a]\}$, and for a
-sentence $\varphi$, $\mathrm{Mod}(\varphi)=\{M\in\mathrm{Mod}(L) : M\models\varphi\}$
-(Definition 11.3.1 of {cite}`Gao2009`). These sets are Borel
-(Lemma 11.3.3 of {cite}`Gao2009`).
+sentence $\varphi$, $\mathrm{Mod}(\varphi)=\{M\in\mathrm{Mod}(L) : M\models\varphi\}$. These sets are Borel.
 :::
 
 :::{prf:definition} Invariant Borel classes
 :label: def-invariant-borel-class
 
 An *invariant Borel class* of countable $L$-structures is an
-$S_\infty$-invariant Borel subset of $\mathrm{Mod}(L)$
-(Definition 11.3.4 of {cite}`Gao2009`). For an $L_{\omega_1\omega}$ sentence
+$S_\infty$-invariant Borel subset of $\mathrm{Mod}(L)$. For an $L_{\omega_1\omega}$ sentence
 $\varphi$, $\cong_\varphi$ denotes isomorphism on $\mathrm{Mod}(\varphi)$,
-the orbit equivalence relation of the restriction of the logic action
-(Notation 11.3.7 of {cite}`Gao2009`).
+the orbit equivalence relation of the restriction of the logic action.
 :::
 
-:::{prf:theorem} Lopez-Escobar
+:::{prf:theorem} Lopez-Escobar theorem
 :label: thm-invariant-borel-classes
 
 A set $C\subseteq\mathrm{Mod}(L)$ is an invariant Borel class if and only if
-$C=\mathrm{Mod}(\varphi)$ for some $L_{\omega_1\omega}$ sentence $\varphi$
-(Theorem 11.3.6 of {cite}`Gao2009`). The proof expresses the Vaught transforms of
-Borel subsets of $\mathrm{Mod}(L)$ by $L_{\omega_1\omega}$ formulas
-(Lemma 11.3.5 of {cite}`Gao2009`). Scott had shown, in unpublished work, that the
-theorem would follow from an interpolation theorem for $L_{\omega_1\omega}$;
-Lopez-Escobar proved the interpolation theorem and, modifying Scott's argument,
-the analogue for invariant Borel functions
-(Section 5 and Theorem 5.3 of {cite}`LopezEscobar1965`). Vaught gave a proof by
-means of the Vaught transforms, which also matches the invariant
+$C=\mathrm{Mod}(\varphi)$ for some $L_{\omega_1\omega}$ sentence $\varphi$. The proof expresses the Vaught transforms of
+Borel subsets of $\mathrm{Mod}(L)$ by $L_{\omega_1\omega}$ formulas. It also matches the invariant
 $\boldsymbol{\Sigma}^0_\alpha$ and $\boldsymbol{\Pi}^0_\alpha$ classes with the
-levels of a natural hierarchy of $L_{\omega_1\omega}$ sentences, and observes
-that it yields the first proof of the interpolation theorem from the first
-separation theorem (Theorem 3.2, Corollary 3.3 and Section 3 of {cite}`Vaught1974`).
+levels of a natural hierarchy of $L_{\omega_1\omega}$ sentences. The theorem has an
+analogue for invariant Borel functions.
 :::
 
 :::{prf:theorem}
@@ -61,11 +48,11 @@ separation theorem (Theorem 3.2, Corollary 3.3 and Section 3 of {cite}`Vaught197
 
 For every Borel $S_\infty$-space $X$ there are a countable relational language
 $L$ and an $L_{\omega_1\omega}$ sentence $\varphi$ such that $E^X_{S_\infty}$ is
-Borel isomorphic to $\cong_\varphi$ (Theorem 11.3.8 of {cite}`Gao2009`). If moreover
+Borel isomorphic to $\cong_\varphi$. If moreover
 $G$ is a Polish group, $Y$ a Borel $G$-space, $\cong_\varphi$ is Borel and
 $E^Y_G\leq_B{\cong_\varphi}$, then there is an $L_{\omega_1\omega}$ sentence
 $\sigma$ with $\mathrm{Mod}(\sigma)\subseteq\mathrm{Mod}(\varphi)$ and
-$E^Y_G\sim_B{\cong_\sigma}$ (Theorem 11.3.9 of {cite}`Gao2009`).
+$E^Y_G\sim_B{\cong_\sigma}$.
 :::
 
 :::{prf:remark}
@@ -78,7 +65,7 @@ $\cong_\varphi$ has countably many or perfectly many classes for every
 $L_{\omega_1\omega}$ sentence $\varphi$. The first is a special case of the
 second, and by {prf:ref}`thm-s-infinity-spaces-sentences` the second is
 equivalent to the topological Vaught conjecture for $S_\infty$
-({prf:ref}`def-tvc`) (Section 11.3 of {cite}`Gao2009`).
+({prf:ref}`def-tvc`).
 :::
 
 :::{prf:definition} Fragments and their topologies
@@ -86,16 +73,14 @@ equivalent to the topological Vaught conjecture for $S_\infty$
 
 A *fragment* is a set $F$ of $L_{\omega_1\omega}$ formulas that contains the
 first-order formulas and is closed under subformulas, negation, finite
-conjunctions and disjunctions, quantification and change of variables
-(Definition 11.2.3 of {cite}`Gao2009`). The *$F$-theory* $\mathrm{Th}_F(M)$ of
-$M$ is the set of sentences of $F$ true in $M$ (Definition 11.2.4 of {cite}`Gao2009`),
+conjunctions and disjunctions, quantification and change of variables. The *$F$-theory* $\mathrm{Th}_F(M)$ of
+$M$ is the set of sentences of $F$ true in $M$,
 and a theory $T$ is *$\omega$-categorical* if any two of its countable
-models are isomorphic (Definition 11.4.3 of {cite}`Gao2009`). The topology $t_F$ on
+models are isomorphic. The topology $t_F$ on
 $\mathrm{Mod}(L)$ is generated by the sets $\mathrm{Mod}(\varphi,a)$ with
-$\varphi\in F$ and $a$ a finite tuple from $\mathbb{N}$
-(Definition 11.3.1 of {cite}`Gao2009`). The canonical topology of $\mathrm{Mod}(L)$
+$\varphi\in F$ and $a$ a finite tuple from $\mathbb{N}$. The canonical topology of $\mathrm{Mod}(L)$
 is the topology generated in the same way by the atomic and negated atomic
-formulas (Section 11.3 of {cite}`Gao2009`), so $t_F$ is finer than it.
+formulas, so $t_F$ is finer than it.
 :::
 
 :::{prf:theorem}
@@ -104,13 +89,11 @@ formulas (Section 11.3 of {cite}`Gao2009`), so $t_F$ is finer than it.
 Let $F$ be a countable fragment of $L_{\omega_1\omega}$.
 
 1. The sets $\mathrm{Mod}(\varphi,a)$, $\varphi\in F$, form a clopen base of
-   $t_F$, and $(\mathrm{Mod}(L),t_F)$ is a Polish $S_\infty$-space
-   (Theorem 11.4.1 of {cite}`Gao2009`).
+   $t_F$, and $(\mathrm{Mod}(L),t_F)$ is a Polish $S_\infty$-space.
 1. For $M,N\in\mathrm{Mod}(L)$, $\mathrm{Th}_F(M)=\mathrm{Th}_F(N)$ if and
-   only if the isomorphism classes of $M$ and $N$ have the same closure in $t_F$
-   (Theorem 11.4.2 of {cite}`Gao2009`).
+   only if the isomorphism classes of $M$ and $N$ have the same closure in $t_F$.
 1. The isomorphism class of $M$ is closed in $t_F$ if and only if
-   $\mathrm{Th}_F(M)$ is $\omega$-categorical (Corollary 11.4.4 of {cite}`Gao2009`).
+   $\mathrm{Th}_F(M)$ is $\omega$-categorical.
 :::
 
 :::{prf:definition} Atomic models
@@ -122,24 +105,22 @@ $F$-type $\Phi$ of $T$ is *principal* if it is contained in a complete
 $F$-type of $T$ containing a formula $\varphi$ such that
 $\forall\bar x\,(\varphi\to\psi)$ holds in every model of $T$ for every
 $\psi\in\Phi$; and $M$ is *$F$-atomic* if every $F$-type of $T$ realised
-in $M$ is principal (Definitions 11.5.1, 11.5.2 and 11.5.5 of {cite}`Gao2009`). Two
-$F$-atomic models of the same complete $F$-theory are isomorphic
-(Theorem 11.5.6 of {cite}`Gao2009`).
+in $M$ is principal. Two
+$F$-atomic models of the same complete $F$-theory are isomorphic.
 :::
 
-:::{prf:theorem} Miller–Suzuki
+:::{prf:theorem} Atomic models and $G_\delta$ isomorphism classes
 :label: thm-miller-suzuki
 
 Let $F$ be a countable fragment of $L_{\omega_1\omega}$ and $M\in\mathrm{Mod}(L)$.
 Then $M$ is $F$-atomic if and only if its isomorphism class is $G_\delta$ in
-$t_F$ (Theorem 11.5.7 of {cite}`Gao2009`).
+$t_F$.
 :::
 
 :::{prf:theorem}
 :label: thm-smooth-isomorphism
 
-Let $\varphi$ be an $L_{\omega_1\omega}$ sentence. The following are equivalent
-(Theorem 11.5.8 of {cite}`Gao2009`).
+Let $\varphi$ be an $L_{\omega_1\omega}$ sentence. The following are equivalent.
 
 1. $\cong_\varphi$ is smooth.
 1. There is a countable fragment $F$ containing $\varphi$ such that
@@ -151,12 +132,48 @@ Let $\varphi$ be an $L_{\omega_1\omega}$ sentence. The following are equivalent
 :::{prf:remark}
 :label: rem-smooth-isomorphism-statement
 
-In Gao's statement of {prf:ref}`thm-smooth-isomorphism`, condition (3)
-has $\mathrm{Mod}(L)$, a misprint for $\mathrm{Mod}(\varphi)$: his proof
-concerns the models of $\varphi$, through {prf:ref}`thm-miller-suzuki`
-applied to the topology $t_F$ on $\mathrm{Mod}(\varphi)$
-(proof of Theorem 11.5.8 of {cite}`Gao2009`). With $\mathrm{Mod}(L)$, condition (3)
+Condition (3) of {prf:ref}`thm-smooth-isomorphism`
+concerns only the models of $\varphi$, through {prf:ref}`thm-miller-suzuki`
+applied to the topology $t_F$ on $\mathrm{Mod}(\varphi)$. With $\mathrm{Mod}(L)$ in place of $\mathrm{Mod}(\varphi)$, condition (3)
 would make isomorphism on all of $\mathrm{Mod}(L)$ smooth, by the same proof,
 and this fails for the language of graphs
 ({prf:ref}`thm-complete-analytic`) even when $\cong_\varphi$ is smooth.
 :::
+
+% history
+
+Languages with infinitely long expressions entered the literature in 1958, with a paper of Scott
+and Tarski on sentential calculus {cite:p}`ScottTarski1958`. Karp's book of 1964 treats the
+infinitary predicate languages, and proves completeness for $L_{\omega_1\omega}$
+{cite:p}`Karp1964`. In the following year Scott published the theorem that every countable
+structure is determined up to isomorphism by one sentence of $L_{\omega_1\omega}$
+{cite:p}`Scott1965`, which is the subject of [](#sec-scott-analysis).
+
+{prf:ref}`thm-invariant-borel-classes` comes from the same years. Scott had shown, in
+unpublished work, that it would follow from an interpolation theorem for $L_{\omega_1\omega}$.
+Lopez-Escobar proved the interpolation theorem in 1965 and, modifying Scott's argument, the
+analogue of {prf:ref}`thm-invariant-borel-classes` for invariant Borel functions (Section 5 and
+Theorem 5.3 of {cite}`LopezEscobar1965`). Vaught gave a proof by means of the Vaught transforms
+in 1974, which matches the levels of the Borel hierarchy with those of a hierarchy of sentences
+(Theorem 3.2, Corollary 3.3 and Section 3 of {cite}`Vaught1974`); it also gave the first proof
+of the interpolation theorem from the first separation theorem, as Vaught observes there.
+
+Suzuki studied the orbits of the countable models of complete theories in 1970
+{cite:p}`Suzuki1970`, and D. E. Miller studied invariant Borel classes in the topologies given
+by countable fragments in 1978 {cite:p}`Miller1978`. Hjorth and Kechris credit
+{prf:ref}`thm-miller-suzuki` to both, and part (3) of {prf:ref}`thm-fragment-topology` to
+Miller. In 1996 they deduced from these results the characterisation of smooth isomorphism
+relations in {prf:ref}`thm-smooth-isomorphism` (Proposition 4.2 of {cite}`HjorthKechris1996`),
+with the remark that it is implicit in earlier work. That every Borel action of $S_\infty$ is,
+up to Borel isomorphism, isomorphism on the models of an $L_{\omega_1\omega}$ sentence was
+proved by Becker and Kechris {cite:p}`BeckerKechris1996`.
+
+Vaught asked in 1961 whether a complete first-order theory in a countable language can be shown,
+without the continuum hypothesis, to have either countably many or continuum many countable
+models {cite:p}`Vaught1961`. Miller proposed the topological form of the conjecture; its history
+is told in the book of Becker and Kechris (Sections 6.1 and 6.2 of {cite}`BeckerKechris1996`).
+
+The text follows Chapter 11 of Gao's book {cite:p}`Gao2009`. In the statement of Theorem 11.5.8
+of {cite}`Gao2009`, condition (3) has $\mathrm{Mod}(L)$, a misprint for $\mathrm{Mod}(\varphi)$:
+the proof concerns the models of $\varphi$, as {prf:ref}`rem-smooth-isomorphism-statement`
+explains.

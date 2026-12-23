@@ -6,7 +6,8 @@ A complete metric and an incomplete metric can have the same topology. The prope
 
 \begin{definition}[Completely pseudometrizable space]\label{def:completely-pseudometrizable}
 \uses{def:metrizable-space, def:cauchy-sequence, def:polish-space, def:metric-space}
-A topological space $X$ is \emph{completely pseudometrizable} if there is a compatible pseudometric on $X$ for which $X$ is complete. It is completely metrizable (Definition~\ref{def:polish-space}) if there is such a metric \cite[Section~4.3, p.~268]{Engelking1989}.
+\source{\cite[Section~4.3, p.~268]{Engelking1989}}
+A topological space $X$ is \emph{completely pseudometrizable} if there is a compatible pseudometric on $X$ for which $X$ is complete. It is completely metrizable (Definition~\ref{def:polish-space}) if there is such a metric.
 \end{definition}
 
 \begin{proposition}[Completely pseudometrizable spaces]\label{prop:completely-pseudometrizable}
@@ -28,10 +29,12 @@ second property holds if and only if $X$ is complete for $d$.
 
 \begin{proposition}[Permanence of complete metrizability]\label{prop:completely-metrizable-permanence}
 \uses{def:completely-pseudometrizable, def:open-closed-embedding, def:product-topology, def:sum-topology}
+\source{\cite[Theorem~4.3.11]{Engelking1989}; \cite[Theorem~4.3.12]{Engelking1989};
+  \cite[Section~4.3, p.~270]{Engelking1989}}
 \begin{enumerate}
-\item If there is a closed embedding of $X$ into a completely metrizable space, then $X$ is completely metrizable. In particular closed subspaces of completely metrizable spaces are completely metrizable \cite[Theorem~4.3.11]{Engelking1989}.
-\item The product of a countable family of completely metrizable spaces is completely metrizable \cite[Theorem~4.3.12]{Engelking1989}.
-\item The sum of a family of completely metrizable spaces is completely metrizable \cite[Section~4.3, p.~270]{Engelking1989}.
+\item If there is a closed embedding of $X$ into a completely metrizable space, then $X$ is completely metrizable. In particular closed subspaces of completely metrizable spaces are completely metrizable.
+\item The product of a countable family of completely metrizable spaces is completely metrizable.
+\item The sum of a family of completely metrizable spaces is completely metrizable.
 \end{enumerate}
 The same is true for completely pseudometrizable spaces.
 \end{proposition}
@@ -68,11 +71,12 @@ $(x_n)$ converges to $x$ for $d'$.
 
 \begin{lemma}[$G_\delta$ sets as closed subspaces]\label{lem:gdelta-closed-embedding}
 \uses{def:distance-to-set, def:open-closed-embedding, def:product-topology, def:metric-space, def:subspace}
+\source{\cite[Lemma~4.3.22]{Engelking1989}}
 Let $X$ be a metric space, $(U_i)_{i\in I}$ a family of open subsets of $X$ and $G=\bigcap_{i\in I}U_i$. For $x\in G$ let $h_i(x)=1/d(x,X\setminus U_i)$ if $U_i\ne X$, and $h_i(x)=0$ if $U_i=X$. The map
 \[
 G\to X\times[0,\infty)^I,\qquad x\mapsto\bigl(x,(h_i(x))_{i\in I}\bigr)
 \]
-is a closed embedding. For a sequence of open sets this is contained in the proof of \cite[Lemma~4.3.22]{Engelking1989}.
+is a closed embedding.
 \end{lemma}
 
 \begin{proof}
@@ -100,6 +104,24 @@ The set is the intersection of the countably many dense open sets $\mathbb{R}\se
 \item Locally compact metrizable spaces are completely metrizable. Let $X$ be such a space and $\widehat{X}$ its completion for a compatible metric (Definition~\ref{def:metric-completion}). The set $X$ is locally closed in $\widehat{X}$ by Proposition~\ref{prop:locally-compact-subspaces}, that is, open in its closure $\widehat{X}$. So Proposition~\ref{prop:complete-metric-open-set} applies.
 \end{enumerate}
 \end{example}
+
+\history
+
+Fréchet defined complete metric spaces in 1906 \cite{Frechet1906}, and Hausdorff developed their theory in 1914, with the completion of a
+metric space \cite{Hausdorff1914}. The histories of these two notions are in Sections~\ref{sec:complete-metric-spaces}
+and~\ref{sec:metric-completion}. That completeness belongs to the metric, while the existence of a complete metric belongs to the topology, became
+important when it was asked which subspaces of a complete space are homeomorphic to a complete space. Alexandroff gave the answer
+for separable spaces in 1924: they are the $G_\delta$ subsets \cite{Alexandroff1924Premiere}. Hausdorff extended it to all metric spaces, with a simpler
+proof, in the same year \cite{Hausdorff1924}. This is Theorem~\ref{thm:gdelta-polish}, whose history is told in Section~\ref{sec:polish-spaces}.
+\v{C}ech showed in 1937 that a metrizable space is completely metrizable if and only if it is a $G_\delta$ subset of its largest
+compactification \cite{Cech1937}, \cite[Theorem~4.3.26]{Engelking1989}.
+
+The idea of Lemma~\ref{lem:gdelta-closed-embedding}, to embed a $G_\delta$ set as a closed subspace of a product by means of the distances to the
+complements of the open sets, is in Kuratowski's book on topology of 1933 \cite[Lemma~4.3.22 and notes to Section~4.3]{Engelking1989}. The example of the
+rational numbers rests on the category theorem of Baire, whose history is in Section~\ref{sec:baire-category}.
+
+The text follows Section~4.3 of Engelking's book \cite{Engelking1989}, which treats metrics; the statements on pseudometrics are obtained from
+those with the separation quotient.
 
 % formalisation-note
 

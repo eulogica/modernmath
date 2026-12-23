@@ -25,13 +25,10 @@ This entry contains the following statements.
 * {prf:ref}`ex-no-infinite-progression`: there need not be an infinite progression.
 * {prf:ref}`rem-noughts-and-crosses`: noughts and crosses in many dimensions.
 
-Hales and Jewett proved the theorem in {cite}`HalesJewett1963` and applied it to games in which the
-players try to occupy all points of a line. Their proof is by induction on the number of letters and,
-for a fixed alphabet, on the number of colours. The proof below is also by induction on the number of
-letters. For a fixed alphabet it constructs more and more lines that meet in one word and, apart
-from this word, have pairwise different colours. The number of colours is finite, so this must
-come to an end, and it ends with a line of one colour. The version for subspaces is due to Graham and
-Rothschild, as reported in Section 3.1 of {cite}`GeherSagdeevToth2024`. [Hindman's theorem](#sec-hindman-theorem) is another theorem on finite colourings of semigroups.
+The theorem is proved by induction on the number of letters. For a fixed alphabet the proof constructs
+more and more lines that meet in one word and, apart from this word, have pairwise different colours. The
+number of colours is finite, so this must come to an end, and it ends with a line of one colour. The version for
+subspaces follows from the theorem for lines over an alphabet of words. [Hindman's theorem](#sec-hindman-theorem) is another theorem on finite colourings of semigroups.
 
 In this entry a *colouring* of a set $X$ with a set $K$ of colours is a map $c\colon X\to K$, and a
 set $Y\subseteq X$ is *monochromatic* for $c$ if $c$ is constant on $Y$. For sets $A$ and $I$ the
@@ -58,8 +55,7 @@ $$
 The set $\{w(x):x\in A^J\}$ is a *combinatorial subspace* of $A^I$. If $J$ has $m$ elements, it is
 a subspace of *dimension* $m$. If there is only one variable, $J=\{v\}$, we write $w(a)$ for the
 element of $A^I$ that is obtained when $a\in A$ is written in the places of $v$, and
-$\{w(a):a\in A\}$ is a *combinatorial line* of $A^I$. See
-Sections 1 and 2 of {cite}`DodosKanellopoulosTyros2014` for words of finite length.
+$\{w(a):a\in A\}$ is a *combinatorial line* of $A^I$.
 :::
 
 :::{prf:example} Lines
@@ -80,8 +76,7 @@ $\{11,22,33\}$. The other diagonal $\{13,22,31\}$ is not a combinatorial line.
 Let $A$, $I$ and $J$ be sets with $A\cap J=\emptyset$, and let $w$ be a variable word over $A$ with places $I$
 and variables $J$.
 
-1. The map $x\mapsto w(x)$ from $A^J$ to $A^I$ is injective
-   (Section 2 of {cite}`DodosKanellopoulosTyros2014`).
+1. The map $x\mapsto w(x)$ from $A^J$ to $A^I$ is injective.
 1. Suppose that $A$ has at least two elements. If $w'$ is a variable word over $A$ with places $I$ and
    variables $J$, and $w'(x)=w(x)$ for every $x\in A^J$, then $w'=w$. If there is only one variable, this
    holds already if $\{w'(a):a\in A\}=\{w(a):a\in A\}$.
@@ -117,9 +112,7 @@ $u(i)\in A^J$, and $x_j$ if $u(i)=v$. This is the component of $\widehat{u}(x)$.
 :label: thm-hales-jewett
 
 Let $A$ be a finite set and $r\geq1$. There is $n\geq1$ such that for every $N\geq n$ and every colouring of
-$A^N$ with $r$ colours there is a monochromatic combinatorial line of $A^N$
-(proof of Theorem 1 of {cite}`HalesJewett1963`, Corollary 14.8 and
-Exercise 14.2.1 of {cite}`HindmanStrauss2012`).
+$A^N$ with $r$ colours there is a monochromatic combinatorial line of $A^N$.
 :::
 
 :::{prf:proof}
@@ -171,7 +164,7 @@ $s+1$ variable words are focused at $(u(z),f)$ for $c$.
 
 Let $A$ be a finite set, $m\geq1$ and $r\geq1$. There is $n\geq1$ such that for every $N\geq n$ and every
 colouring of $A^N$ with $r$ colours there is a monochromatic combinatorial subspace of $A^N$ of dimension
-$m$ (Theorem 7 of {cite}`GeherSagdeevToth2024`).
+$m$.
 :::
 
 :::{prf:proof}
@@ -189,7 +182,7 @@ $N\geq m$, and it is monochromatic.
 
 Let $H$ be a commutative semigroup, written additively, $S\subseteq H$ a nonempty finite set, and
 $c$ a colouring of $H$ with finitely many colours. There are $b\in H$ and an integer $d\geq1$ such that the
-set $\{b+ds:s\in S\}$ is monochromatic (Corollary to Theorem 1, p. 225 of {cite}`HalesJewett1963`).
+set $\{b+ds:s\in S\}$ is monochromatic.
 :::
 
 :::{prf:proof}
@@ -204,11 +197,9 @@ in the other places. The sum of $s_0$ and of the letters of $w(s)$ is $b+ds$, fo
 
 1. For all integers $k,r\geq1$ there is $N\geq1$ such that for every colouring of $\{1,\dots,N\}$ with
    $r$ colours there are integers $b,d\geq1$ for which the arithmetic progression
-   $b,b+d,\dots,b+(k-1)d$ lies in $\{1,\dots,N\}$ and is monochromatic
-   (Section 2 of {cite}`HalesJewett1963`).
+   $b,b+d,\dots,b+(k-1)d$ lies in $\{1,\dots,N\}$ and is monochromatic.
 1. If the set of the positive integers is the union of finitely many sets $A_1,\dots,A_r$, one of them
-   contains arithmetic progressions of every finite length
-   (Corollary to Theorem 1, p. 225 of {cite}`HalesJewett1963`, Theorem 5.4 of {cite}`HindmanStrauss2012`).
+   contains arithmetic progressions of every finite length.
 :::
 
 :::{prf:proof}
@@ -226,9 +217,6 @@ $k$. Some $i$ is equal to $i(k)$ for infinitely many $k$. A progression of lengt
 every smaller length, so $A_i$ contains arithmetic progressions of every finite length.
 :::
 
-The second part answers, for two sets, a question that was proposed at Göttingen in 1927; van der Waerden
-answered it by proving the first part (Section 2 of {cite}`HalesJewett1963`).
-
 :::{prf:example} No infinite progression
 :label: ex-no-infinite-progression
 
@@ -242,15 +230,32 @@ consecutive integers greater than $b$. So the progression meets both classes.
 :::{prf:remark} Noughts and crosses
 :label: rem-noughts-and-crosses
 
-Hales and Jewett consider the game in which two players in turn choose points of $\{1,\dots,k\}^n$ that have
+Consider the game in which two players in turn choose points of $\{1,\dots,k\}^n$ that have
 not been chosen before, and a player wins by choosing all $k$ points of a straight line. For $k=3$ and $n=2$
 this is noughts and crosses, also called tic-tac-toe. Every combinatorial line is a straight line, so by
 {prf:ref}`thm-hales-jewett`, with two colours, the game cannot end in a draw if $n$ is large enough for
-the given $k$. It follows that the first player can force a win (Theorem 4 of {cite}`HalesJewett1963`): one of the
+the given $k$. It follows that the first player can force a win: one of the
 players can, and if it were the second one, the first player could begin with an arbitrary move and then
-follow the strategy of the second player, since an additional point is never a disadvantage
-(Lemma 4 of {cite}`HalesJewett1963`).
+follow the strategy of the second player, since an additional point is never a disadvantage.
 :::
+
+% history
+
+In 1927 van der Waerden proved the theorem on arithmetic progressions {cite:p}`VanDerWaerden1927`. The question had been
+proposed in Göttingen, for a division of the positive integers into two sets, and van der Waerden answered it by
+proving the statement on finite intervals, as Hales and Jewett report (Section 2 of {cite}`HalesJewett1963`).
+
+Hales and Jewett found the theorem on words in 1963, in a paper on games in which the players try to occupy all points of
+a line {cite:p}`HalesJewett1963`. They derived from it {prf:ref}`cor-homothetic-copies`, the theorem of van der Waerden
+and the results of {prf:ref}`rem-noughts-and-crosses` on noughts and crosses. Their proof is by induction on the number
+of letters and, for a fixed alphabet, on the number of colours. Hindman and Strauss deduce the theorem from the algebra
+of the ultrafilters on the semigroup of all words (Corollary 14.8 of {cite}`HindmanStrauss2012`).
+
+Combinatorial subspaces are also called parameter sets. They are due to Graham and Rothschild, whose theorem of 1971
+colours the subspaces of a given dimension in place of the words {cite:p}`GrahamRothschild1971`, as Prömel reports
+(Section 3.1 and Theorem 5.1 of {cite}`Promel2013`). {prf:ref}`thm-hales-jewett-multidimensional` is stated as in the book of
+Prömel (Theorem 4.2 of {cite}`Promel2013`), and the terminology for words is that of Dodos, Kanellopoulos and Tyros
+(Sections 1 and 2 of {cite}`DodosKanellopoulosTyros2014`).
 
 % formalisation-note
 

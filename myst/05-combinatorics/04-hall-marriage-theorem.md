@@ -13,7 +13,7 @@ which allows us to pass from choices on finite sets to a choice on an infinite s
 This entry contains the following statements.
 
 * {prf:ref}`thm-rado-selection`: Rado's selection principle.
-* {prf:ref}`thm-de-bruijn-erdos`: the theorem of De Bruijn and Erdős on colourings of infinite graphs.
+* {prf:ref}`thm-de-bruijn-erdos`: the De Bruijn–Erdős theorem on colourings of infinite graphs.
 * {prf:ref}`def-distinct-representatives`: systems of distinct representatives and Hall's
   condition.
 * {prf:ref}`lem-hall-finite`: Hall's theorem for finitely many sets.
@@ -22,12 +22,9 @@ This entry contains the following statements.
 * {prf:ref}`cor-hall-relations`: the version for relations, and bijections contained in a relation.
 * {prf:ref}`cor-hall-matchings`: matchings in bipartite graphs.
 
-The theorem is due to Philip Hall for finitely many sets, and Marshall Hall proved it for infinitely many
-finite sets (Section 1 of {cite}`Hall1948`). In the form for maps
-({prf:ref}`cor-hall-relations`) it is also called Hall's selection theorem
-(Theorem 4.3 of {cite}`Whyte1999`), and it is used in this form for [quasi-isometries of groups](#sec-quasi-isometries). Rado's selection principle is a theorem of Rado; De Bruijn and Erdős
-used it for their theorem on graphs {cite}`DeBruijnErdos1951`. Gottschalk noticed that it is an application of
-Tychonoff's theorem (Section 2 of {cite}`HalesJewett1963`), and it is proved in this way below. [Kőnig's infinity lemma](#sec-koenig-infinity-lemma) serves the same purpose for sequences of finite sets.
+In the form for maps ({prf:ref}`cor-hall-relations`) the theorem is also called Hall's selection theorem,
+and it is used in this form for [quasi-isometries of groups](#sec-quasi-isometries). Rado's selection
+principle is deduced from Tychonoff's theorem below. [Kőnig's infinity lemma](#sec-koenig-infinity-lemma) serves the same purpose for sequences of finite sets.
 
 :::{prf:theorem} Rado's selection principle
 :label: thm-rado-selection
@@ -35,8 +32,7 @@ Tychonoff's theorem (Section 2 of {cite}`HalesJewett1963`), and it is proved in 
 Let $X$ be a set and $(Y_x)_{x\in X}$ a family of finite sets. For every finite set $F\subseteq X$ let
 $f_F$ be a function on $F$ with $f_F(x)\in Y_x$ for every $x\in F$. Then there is a function $f$ on $X$ with
 $f(x)\in Y_x$ for every $x\in X$ and with the following property: for every finite set $F\subseteq X$ there
-is a finite set $G$ with $F\subseteq G\subseteq X$ such that $f(x)=f_G(x)$ for every $x\in F$
-(Theorem 2 of {cite}`DeBruijnErdos1951`, Theorem 2 of {cite}`HalesJewett1963`).
+is a finite set $G$ with $F\subseteq G\subseteq X$ such that $f(x)=f_G(x)$ for every $x\in F$.
 :::
 
 :::{prf:proof}
@@ -61,7 +57,7 @@ compact, there is an element $f$ that belongs to $C_F$ for every finite set $F\s
 Let $G$ be a graph with vertex set $V$ and let $k\in\mathbb{N}$. Suppose that for every finite set
 $F\subseteq V$ the graph with vertex set $F$ whose edges are the edges of $G$ contained in $F$ has a
 colouring with $k$ colours, as in {prf:ref}`prop-countable-graph-colouring`. Then $G$ has a colouring
-with $k$ colours (Theorem 1 of {cite}`DeBruijnErdos1951`).
+with $k$ colours.
 :::
 
 :::{prf:proof}
@@ -82,10 +78,8 @@ injective function $f$ on $I$ with $f(i)\in S_i$ for every $i\in I$. The family 
 condition* if
 
 $$
-\Bigl|\bigcup_{i\in F}S_i\Bigr|\geq|F|\quad\text{for every finite set }F\subseteq I
+\Bigl|\bigcup_{i\in F}S_i\Bigr|\geq|F|\quad\text{for every finite set }F\subseteq I.
 $$
-
-(Section 1 of {cite}`Hall1948`).
 :::
 
 The sets of the family need not be different. Hall's condition is necessary: if $f$ is a system of distinct
@@ -95,7 +89,7 @@ representatives, $\bigcup_{i\in F}S_i$ contains the set $f(F)$, which has as man
 :label: lem-hall-finite
 
 Let $I$ be a finite set and $(S_i)_{i\in I}$ a family of finite sets that satisfies Hall's condition. Then the
-family has a system of distinct representatives (Lemma 5 of {cite}`HalesJewett1963`).
+family has a system of distinct representatives.
 :::
 
 :::{prf:proof}
@@ -125,7 +119,7 @@ given family.
 :label: thm-hall-selection
 
 A family $(S_i)_{i\in I}$ of finite sets, with an arbitrary index set $I$, has a system of distinct
-representatives if and only if it satisfies Hall's condition (Theorem 1 of {cite}`Hall1948`).
+representatives if and only if it satisfies Hall's condition.
 :::
 
 :::{prf:proof}
@@ -143,7 +137,7 @@ $f(i)=f_G(i)\neq f_G(j)=f(j)$. So $f$ is injective.
 Let $S_0=\{1,2,3,\dots\}$ and $S_i=\{i\}$ for $i\geq1$. The family $(S_i)_{i\in\mathbb{N}}$ satisfies Hall's
 condition. It has no system of distinct representatives, because the representative of $S_0$ would also be
 the representative of one of the other sets. So it is essential in {prf:ref}`thm-hall-selection` that all
-the sets are finite (Section 1 of {cite}`Hall1948`).
+the sets are finite.
 :::
 
 :::{prf:corollary} Hall's theorem for relations
@@ -154,11 +148,10 @@ with $(x,y)\in R$ for some $x\in F$, and for $H\subseteq Y$ let $R^{-1}(H)$ be t
 $(x,y)\in R$ for some $y\in H$. Suppose that $R(\{x\})$ is finite for every $x\in X$.
 
 1. There is an injective map $f\colon X\to Y$ with $(x,f(x))\in R$ for every $x\in X$ if and only if
-   $|R(F)|\geq|F|$ for every finite set $F\subseteq X$ (Theorem 4.3 of {cite}`Whyte1999`).
+   $|R(F)|\geq|F|$ for every finite set $F\subseteq X$.
 1. Suppose that $R^{-1}(\{y\})$ is also finite for every $y\in Y$. There is a bijection $h\colon X\to Y$ with
    $(x,h(x))\in R$ for every $x\in X$ if and only if $|R(F)|\geq|F|$ for every finite set $F\subseteq X$ and
-   $|R^{-1}(H)|\geq|H|$ for every finite set $H\subseteq Y$
-   (Theorem H.3.6 of {cite}`CeccheriniSilbersteinCoornaert2010`).
+   $|R^{-1}(H)|\geq|H|$ for every finite set $H\subseteq Y$.
 :::
 
 :::{prf:proof}
@@ -180,9 +173,8 @@ edge contains an element of $X$ and an element of $Y$. For a set $F$ of vertices
 vertices that are adjacent to an element of $F$.
 
 1. There is a matching of $G$ that covers every vertex in $X$ if and only if $|N(F)|\geq|F|$ for every
-   finite set $F\subseteq X$ (Theorem H.3.2 of {cite}`CeccheriniSilbersteinCoornaert2010`).
-1. There is a perfect matching of $G$ if and only if $|N(F)|\geq|F|$ for every finite set $F$ of vertices
-   (Theorem H.3.6 of {cite}`CeccheriniSilbersteinCoornaert2010`).
+   finite set $F\subseteq X$.
+1. There is a perfect matching of $G$ if and only if $|N(F)|\geq|F|$ for every finite set $F$ of vertices.
 :::
 
 :::{prf:proof}
@@ -194,6 +186,21 @@ $F\subseteq X$ and $H\subseteq Y$ we have $N(F)=R(F)$ and $N(H)=R^{-1}(H)$. So (
 perfect matching and $F$ a finite set of vertices. The map that sends $v\in F$ to the other element of the
 edge in $M$ that contains $v$ is injective, and its values belong to $N(F)$.
 :::
+
+% history
+
+Philip Hall proved the theorem in 1935 for finitely many sets {cite:p}`Hall1935`. In 1948 Marshall Hall extended it to
+infinitely many finite sets, and gave {prf:ref}`ex-hall-infinite-set`, in which one set is infinite
+(Section 1 and Theorem 1 of {cite}`Hall1948`). The version for maps is called Hall's selection theorem by Whyte, who used it in
+1999 for quasi-isometries (Theorem 4.3 of {cite}`Whyte1999`). The version for matchings is stated as in the book of
+Ceccherini-Silberstein and Coornaert, which also has the proof given here for finitely many sets
+(Appendix H of {cite}`CeccheriniSilbersteinCoornaert2010`).
+
+The selection principle is from a paper of Rado of 1949 on rank in infinite sets {cite:p}`Rado1949`. Gottschalk proved it in
+1951 by Tychonoff's theorem {cite:p}`Gottschalk1951`, as Hales and Jewett report (Section 2 of {cite}`HalesJewett1963`). In the same
+year De Bruijn and Erdős published their theorem on colourings of infinite graphs. They deduced it from the principle of
+Rado, which had appeared in the meantime, and report that Szekeres had simplified their original proof and that Rabson and
+Stone had indicated another one, by Tychonoff's theorem (Section 1 of {cite}`DeBruijnErdos1951`).
 
 % formalisation-note
 

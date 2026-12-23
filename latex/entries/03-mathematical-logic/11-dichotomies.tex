@@ -3,17 +3,19 @@
 The bottom of the Borel reducibility order is linear. Silver's theorem places
 the identity relation on the reals directly above the countable ones, the
 Harrington--Kechris--Louveau theorem places $E_0$ directly above the smooth
-relations, and Kechris and Louveau proved that the linearity stops there.
+relations, and the linearity stops there (Theorem~\ref{thm:nodes}).
 
-\begin{theorem}[Silver \cite{Silver1980}]\label{thm:silver}
+\begin{theorem}[Silver's theorem]\label{thm:silver}
 \uses{def:analytic, prop:perfectly-many-classes}
+\origin{\cite{Silver1980}}
+\source{\cite[Theorem~5.3.5]{Gao2009}}
 Let $E$ be a coanalytic equivalence relation on a standard Borel space. Then
-either $E$ has countably many classes or $E$ has perfectly many classes
-\cite[Theorem~5.3.5]{Gao2009}.
+either $E$ has countably many classes or $E$ has perfectly many classes.
 \end{theorem}
 
 \begin{corollary}\label{cor:silver-dichotomy}
 \uses{thm:silver, prop:perfectly-many-classes, def:identity-relation}
+\source{\cite{AdamsKechris2000}; \cite[Theorem~5.4.2]{Gao2009}}
 Let $E$ be a Borel equivalence relation on a Polish space. Then either
 $E\leq_B\mathrm{id}(\mathbb{N})$ or $\mathrm{id}(2^{\mathbb{N}})\leq_BE$.
 Hence
@@ -22,8 +24,7 @@ Hence
 \]
 is an initial segment of the Borel equivalence relations on nonempty Polish
 spaces under $\leq_B$, and every such relation not in this list lies above
-$\mathrm{id}(2^{\mathbb{N}})$ \cite{AdamsKechris2000},
-\cite[Theorem~5.4.2]{Gao2009}.
+$\mathrm{id}(2^{\mathbb{N}})$.
 \end{corollary}
 
 \begin{proof}
@@ -36,8 +37,10 @@ $\mathrm{id}(\mathbb{N})$. The strict inequalities compare cardinalities of the
 quotients.
 \end{proof}
 
-\begin{theorem}[Harrington--Kechris--Louveau \cite{HKL1990}]\label{thm:hkl}
+\begin{theorem}[Harrington--Kechris--Louveau theorem]\label{thm:hkl}
 \uses{def:smooth, def:e0, def:ergodic}
+\origin{\cite{HKL1990}}
+\source{\cite[Theorem~1.1]{HKL1990}; \cite[Theorem~6.3.1]{Gao2009}}
 Let $E$ be a Borel equivalence relation on a Polish space $X$. Then exactly
 one of the following holds:
 \begin{enumerate}
@@ -46,21 +49,20 @@ one of the following holds:
   into $E$.
 \end{enumerate}
 Moreover, the second alternative holds if and only if $E$ has a nonatomic,
-ergodic Borel probability measure \cite[Theorem~1.1]{HKL1990},
-\cite[Theorem~6.3.1]{Gao2009}. The proof uses effective descriptive set
+ergodic Borel probability measure. The proof uses effective descriptive set
 theory.
 \end{theorem}
 
 \begin{corollary}\label{cor:e0-successor}
 \uses{thm:hkl, prop:e0-not-smooth, cor:silver-dichotomy}
+\source{\cite{AdamsKechris2000}}
 The relations
 \[
 \mathrm{id}(1)<_B\mathrm{id}(2)<_B\cdots<_B\mathrm{id}(\mathbb{N})<_B\mathrm{id}(2^{\mathbb{N}})<_BE_0
 \]
 form an initial segment of the Borel equivalence relations on nonempty Polish
 spaces under $\leq_B$, and $E_0\leq_BE$ for every such relation $E$ not in this
-list
-\cite{AdamsKechris2000}.
+list.
 \end{corollary}
 
 \begin{proof}
@@ -72,55 +74,88 @@ $E\leq_B\mathrm{id}(2^{\mathbb{N}})$, and Corollary~\ref{cor:silver-dichotomy}
 places it in the list.
 \end{proof}
 
-\begin{corollary}[Effros]\label{cor:effros-dichotomy}
+\begin{corollary}[The dichotomy for $F_\sigma$ orbit equivalence relations]\label{cor:effros-dichotomy}
 \uses{thm:hkl, def:orbits}
+\source{\cite[Corollary~6.2.4]{Gao2009}; \cite[Section~6.2]{Gao2009}}
 Let $X$ be a Polish $G$-space whose orbit equivalence relation $E^X_G$ is
-$F_\sigma$. Then either $E^X_G$ is smooth or $E_0\sqsubseteq_cE^X_G$
-\cite[Corollary~6.2.4]{Gao2009}. This is the original Glimm--Effros
-dichotomy, proved by Effros, strengthening earlier work of Glimm on actions of
-locally compact groups \cite[Section~6.2]{Gao2009}.
+$F_\sigma$. Then either $E^X_G$ is smooth or $E_0\sqsubseteq_cE^X_G$. This is the original
+Glimm--Effros dichotomy.
 \end{corollary}
 
 \begin{corollary}\label{cor:gdelta-smooth}
 \uses{thm:hkl}
-Every $G_\delta$ equivalence relation on a Polish space is smooth
-\cite[Corollary~1.2]{HKL1990}.
+\source{\cite[Corollary~1.2]{HKL1990}}
+Every $G_\delta$ equivalence relation on a Polish space is smooth.
 \end{corollary}
 
 \begin{definition}[Hypersmooth relations and $E_1$]\label{def:e1}
 \uses{def:smooth}
+\source{\cite[Definition~8.1.1]{Gao2009}; \cite[Definition~8.1.2]{Gao2009};
+  \cite[Proposition~8.1.4]{Gao2009}}
 An equivalence relation $E$ on a standard Borel space is \emph{hypersmooth}
-if $E=\bigcup_nF_n$ for smooth equivalence relations $F_0\subseteq F_1\subseteq\cdots$
-\cite[Definition~8.1.1]{Gao2009}. The equivalence relation $E_1$ on
+if $E=\bigcup_nF_n$ for smooth equivalence relations $F_0\subseteq F_1\subseteq\cdots$. The equivalence relation $E_1$ on
 $(2^{\mathbb{N}})^{\mathbb{N}}$ is eventual agreement of sequences of points of
 $2^{\mathbb{N}}$: $(x_n)\mathrel{E_1}(y_n)$ if and only if there is $m$ with
-$x_n=y_n$ for all $n\geq m$ \cite[Definition~8.1.2]{Gao2009}. A Borel
+$x_n=y_n$ for all $n\geq m$. A Borel
 equivalence relation is hypersmooth if and only if it is Borel reducible to
-$E_1$ \cite[Proposition~8.1.4]{Gao2009}.
+$E_1$.
 \end{definition}
 
-\begin{theorem}[Kechris--Louveau \cite{KechrisLouveau1997}]\label{thm:kechris-louveau}
+\begin{theorem}[Dichotomy for hypersmooth relations]\label{thm:kechris-louveau}
 \uses{def:e1, def:e0}
+\origin{\cite{KechrisLouveau1997}}
+\source{\cite[Theorem~1]{KechrisLouveau1997}}
 If $E$ is a hypersmooth Borel equivalence relation, then exactly one of the
-following holds: $E\leq_BE_0$, or $E_1\sqsubseteq_BE$
-\cite[Theorem~1]{KechrisLouveau1997}. Up to $\sim_B$, the only non-smooth
+following holds: $E\leq_BE_0$, or $E_1\sqsubseteq_BE$. Up to $\sim_B$, the only non-smooth
 hypersmooth Borel equivalence relations are therefore $E_0$ and $E_1$.
 \end{theorem}
 
-\begin{theorem}[Kechris--Louveau \cite{KechrisLouveau1997}]\label{thm:nodes}
+\begin{theorem}[Relations comparable with all others]\label{thm:nodes}
 \uses{thm:kechris-louveau, cor:e0-successor}
+\origin{\cite{KechrisLouveau1997}}
+\source{\cite[Theorem~2]{KechrisLouveau1997}}
 Call a Borel equivalence relation $E$ on a nonempty Polish space a
 \emph{node} if $E\leq_BF$ or $F\leq_BE$ for every such relation $F$. The only nodes are
 $\mathrm{id}(n)$ for $1\leq n\leq\aleph_0$, $\mathrm{id}(2^{\mathbb{N}})$ and
-$E_0$ \cite[Theorem~2]{KechrisLouveau1997}.
+$E_0$.
 \end{theorem}
 
 \begin{remark}\label{rem:no-more-dichotomies}
 \uses{thm:nodes}
-Kechris and Louveau deduce that, apart from the trivial pairs
+\source{\cite{KechrisLouveau1997}}
+It follows that, apart from the trivial pairs
 $(\mathrm{id}(n),\mathrm{id}(n+1))$, the only pairs $E<_BE^*$ of Borel
 equivalence relations on nonempty Polish spaces such that every such $F$ satisfies $F\leq_BE$ or
 $E^*\leq_BF$ are those given by Silver's theorem and by the
 Harrington--Kechris--Louveau theorem, $(\mathrm{id}(\mathbb{N}),\mathrm{id}(2^{\mathbb{N}}))$
-and $(\mathrm{id}(2^{\mathbb{N}}),E_0)$ \cite{KechrisLouveau1997}.
+and $(\mathrm{id}(2^{\mathbb{N}}),E_0)$.
 \end{remark}
+
+\history
+
+The two dichotomies come from different fields. The one on $E_0$ began with Glimm, who treated in 1961 the
+actions of second countable locally compact groups, after work on the type~I problem for C*-algebras
+\cite{Glimm1961Transformation}. Effros extended the results to Polish groups whose orbit equivalence
+relation is $F_\sigma$, in 1965 \cite{Effros1965} and in a later paper \cite{Effros1981}. Their statements
+are in terms of ergodic measures, of selectors and of the topology of the orbits. The embedding of $E_0$,
+as in Corollary~\ref{cor:effros-dichotomy}, is present in their proofs and was made explicit afterwards
+\cite[Section~1]{HKL1990}.
+
+The other dichotomy comes from set theory. Friedman asked whether a Borel equivalence relation can have
+uncountably many classes but no perfect set of inequivalent points, and Silver proved
+Theorem~\ref{thm:silver}, in work submitted in 1977 and published in 1980 \cite{Silver1980}. It extends the
+perfect set theorem for analytic sets (Theorem~\ref{thm:perfect-set-analytic}). Harrington gave a shorter
+proof with effective descriptive set theory (Remark~\ref{rem:silver-proof}). The same method, with further
+ideas, led Harrington, Kechris and Louveau to Theorem~\ref{thm:hkl} in 1990, for all Borel equivalence
+relations, with no group in the statement. Between the results of Effros and theirs there were cases of the
+dichotomy in ergodic theory, for the orbits of one automorphism, and an unpublished one for
+$F_\sigma$ relations by Dougherty, Jackson and Kechris; an account is in the introduction of
+\cite{HKL1990}. B. D. Miller described in 2012 another approach to such dichotomies, through chromatic
+numbers of graphs \cite{MillerBD2012}.
+
+Hypersmooth relations had been studied in a measure theoretic context in the Russian literature, under the
+name tame equivalence relations. Kechris and Louveau proved Theorems~\ref{thm:kechris-louveau}
+and~\ref{thm:nodes} in 1997, and observed the consequence in Remark~\ref{rem:no-more-dichotomies}
+\cite{KechrisLouveau1997}. Tame now usually means smooth, as in the paper of Adams and Kechris
+\cite{AdamsKechris2000}, from which the form of Corollaries~\ref{cor:silver-dichotomy}
+and~\ref{cor:e0-successor} is taken. The rest follows Chapters~5, 6 and~8 of Gao's book \cite{Gao2009}.

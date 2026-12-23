@@ -12,9 +12,12 @@ The topology of the group of isometries of a Polish metric space is treated in t
 
 Let $X$ and $Y$ be pseudometric spaces and $f\colon X\to Y$ a map.
 
-1. The map $f$ is *isometric* if $d(f(x),f(x'))=d(x,x')$ for all $x,x'\in X$. It is an *isometry* if it is isometric and bijective (Chapter I.1, Definitions 1.1 of {cite}`BridsonHaefliger1999`), and $X$ and $Y$ are *isometric* if there is an isometry
-   $X\to Y$. In Section 4.1, p. 253 of {cite}`Engelking1989` the isometric maps of metric spaces are called isometries, and the isometries are called isometries onto.
-1. The map $f$ is a *dilation* of *ratio* $r$, for a real number $r>0$, if $d(f(x),f(x'))=r\,d(x,x')$ for all $x,x'\in X$. A *similarity* is a bijective dilation.
+1. The map $f$ is *isometric* if $d(f(x),f(x'))=d(x,x')$ for all $x,x'\in X$. It is an
+   *isometry* if it is isometric and bijective, and $X$ and $Y$ are *isometric* if there is
+   an isometry $X\to Y$. Elsewhere the isometric maps are called isometries, and the
+   isometries are called isometries onto.
+1. The map $f$ is a *dilation* of *ratio* $r$, for a real number $r>0$, if
+   $d(f(x),f(x'))=r\,d(x,x')$ for all $x,x'\in X$. A *similarity* is a bijective dilation.
 
 :::
 
@@ -44,8 +47,7 @@ Let $X$, $Y$ and $Z$ be pseudometric spaces and $f\colon X\to Y$ an isometric ma
 :::{prf:proposition} Isometry groups
 :label: prop-isometry-group
 
-Every isometry $X\to Y$ of pseudometric spaces is a homeomorphism, and its inverse is an isometry. The isometries of a pseudometric space $X$ onto itself form a group under composition, which is denoted by $\operatorname{Isom}(X)$
-(Chapter I.1, Definitions 1.1 of {cite}`BridsonHaefliger1999`).
+Every isometry $X\to Y$ of pseudometric spaces is a homeomorphism, and its inverse is an isometry. The isometries of a pseudometric space $X$ onto itself form a group under composition, which is denoted by $\operatorname{Isom}(X)$.
 :::
 
 :::{prf:proof}
@@ -58,7 +60,7 @@ By {prf:ref}`prop-isometric-maps`(2) the inverse of an isometry and the composit
 Let $X$ be a pseudometric space, $x_0\in X$ and $(a_i)_{i\in I}$ a family of points whose set is dense in $X$. For $x\in X$ let $\Phi(x)$ be the function $i\mapsto d(x,a_i)-d(x_0,a_i)$ on $I$. Then $\Phi$ is an isometric map from $X$ to the metric
 space $\ell^\infty(I)$ of bounded functions $u\colon I\to\mathbb{R}$, with $d(u,v)=\sup_{i\in I}|u(i)-v(i)|$.
 
-So every metric space $X$ is isometric to a subset of $\ell^\infty(X)$, which is contained in Lemma 1.1(i) of {cite}`BenyaminiLindenstrauss2000`, and every separable metric space is isometric to a subset of $\ell^\infty(\mathbb{N})$.
+So every metric space $X$ is isometric to a subset of $\ell^\infty(X)$, and every separable metric space is isometric to a subset of $\ell^\infty(\mathbb{N})$.
 :::
 
 :::{prf:proof}
@@ -132,6 +134,22 @@ Let $X$, $Y$ and $Z$ be pseudometric spaces and $I$ a set.
    $i\in I$. For if the families are congruent, then $v_i=v_j$ holds if and only if $w_i=w_j$, so the map $\varphi$ is well defined.
 
 :::
+
+% history
+
+Fréchet showed in 1910 that every separable metric space is isometric to a subset of the space
+of bounded sequences (pp. 161–162 of {cite}`Frechet1910`). In 1935 Kuratowski used the distances
+to all points of the space, and proved that every bounded metric space is isometric to a subset
+of the normed space of real functions on it {cite:p}`Kuratowski1935`. In
+{prf:ref}`thm-kuratowski-embedding` the distances to a fixed point are subtracted, so that the
+functions are bounded also when the space is not. The corresponding result for separable Banach
+spaces and linear maps is {prf:ref}`thm-banach-mazur-universal`.
+
+The definitions follow Bridson and Haefliger (Chapter I.1 of {cite}`BridsonHaefliger1999`).
+Engelking calls the isometric maps of metric spaces isometries, and the isometries of this
+section isometries onto (Section 4.1, p. 253 of {cite}`Engelking1989`). For metric spaces the
+embedding is in the book of Benyamini and Lindenstrauss (Lemma 1.1(i) of
+{cite}`BenyaminiLindenstrauss2000`). Congruent and similar families are treated as in Mathlib.
 
 % formalisation-note
 

@@ -7,20 +7,17 @@ A topological space is connected if it is not empty and cannot be divided into t
 ({prf:ref}`thm-products-connected-spaces`) of connected sets are connected, and the connected sets of real numbers are the
 nonempty intervals ({prf:ref}`thm-connected-subsets-line`).
 
-As in Mathlib and in Chapter VII, §7 of {cite}`Hausdorff1914`, a connected space is not empty; a space that is empty or connected
-is called preconnected. In Section 6.1 of {cite}`Engelking1989`, Chapter I, §11 of {cite}`Bourbaki1989` and
-Section 26 of {cite}`Willard1970` the empty space is connected, so the connected spaces of these books are the preconnected spaces
-of this entry. The propositions about preconnected sets also hold for connected sets when the sets in question are not empty.
+A connected space is not empty here; a space that is empty or connected is called preconnected.
+Elsewhere the empty space is often counted as connected, and then the connected spaces are the
+preconnected spaces of this entry. The propositions about preconnected sets also hold for
+connected sets when the sets in question are not empty.
 
 :::{prf:definition} Connected space
 :label: def-connected-space
 
 A topological space $X$ is *preconnected* if it is not the union of two disjoint nonempty open sets. It is
 *connected* if it is preconnected and not empty. A subset of a topological space is *preconnected*, or
-*connected*, if it is so as a subspace (Chapter VII, §7 of {cite}`Hausdorff1914`). See also
-Chapter I, §11, no. 1, Definitions 1 and 2 of {cite}`Bourbaki1989`. An early form of the definition for
-abstract spaces, with limit points as the primitive notion, is in pp. 320–321 of {cite}`Riesz1907`. For sets of points of a plane an
-equivalent definition, in terms of limit points, is in Section 3, p. 303 of {cite}`Lennes1911`.
+*connected*, if it is so as a subspace.
 :::
 
 For example, a set with at most one point is preconnected.
@@ -36,8 +33,6 @@ For a topological space $X$ the following conditions are equivalent.
 1. Every subset of $X$ other than $\emptyset$ and $X$ has a nonempty frontier.
 1. Every continuous map from $X$ to a discrete space is constant.
 1. Every continuous map from $X$ to the discrete space $\{0,1\}$ is constant.
-
-See Theorem 6.1.1 and Corollary 6.1.2 of {cite}`Engelking1989` and Definition 26.1 of {cite}`Willard1970`.
 :::
 
 :::{prf:proof}
@@ -59,8 +54,7 @@ Let $S$ be a subset of a topological space $X$.
 1. $S$ is preconnected if and only if for all open sets $U,V\subseteq X$ with $S\subseteq U\cup V$ that meet $S$ the set
    $S\cap U\cap V$ is not empty. The same is true with closed sets $U$ and $V$.
 1. If $S$ is preconnected and contained in the union of two open sets $U$ and $V$ with $S\cap U\cap V=\emptyset$, then
-   $S\subseteq U$ or $S\subseteq V$. The same is true for closed sets $U$ and $V$
-   (Corollary 6.1.8 of {cite}`Engelking1989`).
+   $S\subseteq U$ or $S\subseteq V$. The same is true for closed sets $U$ and $V$.
 1. If $S$ is preconnected and meets a clopen set $C\subseteq X$, then $S\subseteq C$.
 
 :::
@@ -80,8 +74,7 @@ $S\cap U\cap V=\emptyset$. For closed sets the assertion follows in the same way
 :label: prop-connected-frontier
 
 Let $A$ and $S$ be subsets of a topological space $X$. If $S$ is connected and meets both $A$ and $X\setminus A$, then $S$ meets
-the frontier of $A$ (Chapter VII, §7, Theorem VII of {cite}`Hausdorff1914`). See also
-Chapter I, §11, no. 1, Proposition 3 of {cite}`Bourbaki1989`.
+the frontier of $A$.
 :::
 
 :::{prf:proof}
@@ -97,8 +90,7 @@ $S\subseteq X\setminus A$, contrary to the hypothesis.
 Let $f\colon X\to Y$ be a map between topological spaces and $S\subseteq X$.
 
 1. If $S$ is connected and the restriction of $f$ to $S$ is continuous, then $f(S)$ is connected. In particular, if $X$ is
-   connected and $f$ is continuous and surjective, $Y$ is connected, and quotient spaces of connected spaces are connected
-   (Theorem 6.1.3 of {cite}`Engelking1989`). See also Chapter I, §11, no. 2, Proposition 4 of {cite}`Bourbaki1989`.
+   connected and $f$ is continuous and surjective, $Y$ is connected, and quotient spaces of connected spaces are connected.
 1. If $f$ is inducing, $f(S)$ is connected if and only if $S$ is connected.
 1. If $f$ is injective and either open or closed, and $T\subseteq f(X)$ is connected, then $f^{-1}(T)$ is connected.
 
@@ -126,11 +118,9 @@ applies to closed sets $U$ and $V$.
 :::{prf:proposition} Closures of connected sets
 :label: prop-connected-closure
 
-Let $S\subseteq T\subseteq\overline{S}$ be subsets of a topological space. If $S$ is connected, $T$ is connected
-(Chapter VII, §7, Theorem IV of {cite}`Hausdorff1914`). In particular the closure of a connected set is connected, and a space with a
+Let $S\subseteq T\subseteq\overline{S}$ be subsets of a topological space. If $S$ is connected, $T$ is connected. In particular the closure of a connected set is connected, and a space with a
 connected dense subset is connected; so if $X$ is a connected space, $Y$ is a topological space and there is a continuous map
-$X\to Y$ with dense image, $Y$ is connected. The same is true with “preconnected” in the place of “connected”. See also
-Chapter I, §11, no. 1, Proposition 1 of {cite}`Bourbaki1989` and Corollaries 6.1.11 and 6.1.12 of {cite}`Engelking1989`.
+$X\to Y$ with dense image, $Y$ is connected. The same is true with “preconnected” in the place of “connected”.
 :::
 
 :::{prf:proof}
@@ -146,15 +136,12 @@ $T$. The last assertion follows from the case $T=\overline{S}$, applied to the i
 
 Let $X$ be a topological space and $(S_i)_{i\in I}$ a family of preconnected subsets of $X$.
 
-1. If the sets $S_i$ have a common point, their union is preconnected (Corollary 6.1.10 of {cite}`Engelking1989`). See also
-   Chapter I, §11, no. 1, Proposition 2 of {cite}`Bourbaki1989`.
-1. If any two points of a set $S\subseteq X$ belong to a preconnected subset of $S$, then $S$ is preconnected
-   (Chapter VII, §7, Theorem I of {cite}`Hausdorff1914`). See also Satz III, p. 321 of {cite}`Riesz1907`.
+1. If the sets $S_i$ have a common point, their union is preconnected.
+1. If any two points of a set $S\subseteq X$ belong to a preconnected subset of $S$, then $S$ is preconnected.
 1. If any two of the sets $S_i$ are contained in a third one, their union is preconnected.
 1. Suppose that for all $i,j\in I$ there are $i_0,\dots,i_n\in I$ with $i_0=i$ and $i_n=j$ such that $S_{i_{k-1}}\cap S_{i_k}$ is
    not empty for $1\le k\le n$. Then the union of the $S_i$ is preconnected. In particular $\bigcup_{n\in\mathbb{N}}S_n$ is
-   preconnected if $S_n\cap S_{n+1}$ is not empty for every $n\in\mathbb{N}$
-   (Chapter I, §11, no. 1, Corollary to Proposition 2 of {cite}`Bourbaki1989`).
+   preconnected if $S_n\cap S_{n+1}$ is not empty for every $n\in\mathbb{N}$.
 
 :::
 
@@ -178,8 +165,7 @@ $S_{i_0}\cup\dots\cup S_{i_k}$ is preconnected for every $k\le n$. For $k=n$ it 
 
 Let $(X_i)_{i\in I}$ be a family of topological spaces and $S_i\subseteq X_i$ for every $i\in I$. If every $S_i$ is preconnected,
 $\prod_{i\in I}S_i$ is a preconnected subset of $\prod_{i\in I}X_i$. The set $\prod_{i\in I}S_i$ is connected if and only if every
-$S_i$ is connected. In particular a product of nonempty spaces is connected if and only if every factor is connected
-(Theorem 6.1.15 of {cite}`Engelking1989`). See also Chapter I, §11, no. 4, Proposition 8 of {cite}`Bourbaki1989`.
+$S_i$ is connected. In particular a product of nonempty spaces is connected if and only if every factor is connected.
 :::
 
 :::{prf:proof}
@@ -211,7 +197,7 @@ continuous projection $P\to X_i$, which is surjective since $P$ is not empty, so
 Let $(X_i)_{i\in I}$ be a family of topological spaces and $X$ their sum.
 
 1. A subset of $X$ is connected if and only if it is the image of a connected subset of some $X_i$ under the inclusion
-   $X_i\to X$. In particular a sum of at least two nonempty spaces is not connected (Section 6.1 of {cite}`Engelking1989`).
+   $X_i\to X$. In particular a sum of at least two nonempty spaces is not connected.
 1. Let $Y$ be a connected space and $f\colon Y\to X$ a continuous map. There are $i\in I$ and a continuous map
    $g\colon Y\to X_i$ such that $f$ is the composite of $g$ and the inclusion $X_i\to X$.
 
@@ -238,7 +224,7 @@ Let $X$ be a topological space.
    $y$ with $x\mathrel{R}y$. If $X$ is preconnected, $x\mathrel{R}y$ for all $x,y\in X$.
 1. The space $X$ is preconnected if and only if for every family $(U_i)_{i\in I}$ of nonempty open sets with union $X$ and all
    $i,j\in I$ there are $i_0,\dots,i_n\in I$ with $i_0=i$ and $i_n=j$ such that $U_{i_{k-1}}\cap U_{i_k}$ is not empty for
-   $1\le k\le n$ (Problem 6.3.1 of {cite}`Engelking1989`). See also Theorem 26.15 of {cite}`Willard1970`.
+   $1\le k\le n$.
 
 :::
 
@@ -261,8 +247,7 @@ family $(U_i)_{i\in\{0,1\}}$ does not have the property of the statement.
 :label: prop-connected-fibres
 
 Let $f\colon X\to Y$ be a quotient map such that $f^{-1}(\{y\})$ is connected for every $y\in Y$. If $T\subseteq Y$ is closed and
-connected, $f^{-1}(T)$ is connected. In particular $X$ is connected if and only if $Y$ is connected. See
-Chapter I, §11, no. 3, Proposition 7 of {cite}`Bourbaki1989` and Tag 0377 of {cite}`StacksProject`.
+connected, $f^{-1}(T)$ is connected. In particular $X$ is connected if and only if $Y$ is connected.
 :::
 
 :::{prf:proof}
@@ -279,8 +264,7 @@ disjoint union of $f(A)$ and $f(B)$. These sets are closed in $Y$, because their
 :label: thm-connected-subsets-line
 
 A set $S\subseteq\mathbb{R}$ is preconnected if and only if it is an interval, that is, if and only if $[a,b]\subseteq S$ for all
-$a,b\in S$ with $a\le b$. In particular $\mathbb{R}$ and $[0,1]$ are connected
-(Chapter IV, §2, no. 5, Theorem 4 of {cite}`Bourbaki1989`). See also Examples 6.1.5 of {cite}`Engelking1989`.
+$a,b\in S$ with $a\le b$. In particular $\mathbb{R}$ and $[0,1]$ are connected.
 :::
 
 :::{prf:proof}
@@ -297,11 +281,9 @@ closed, $s\in B$, a contradiction.
 :label: prop-connected-t1
 
 1. A discrete space is connected if and only if it has exactly one point.
-1. In a connected $T_1$ space with at least two points no set $\{x\}$ is open. See
-   Chapter VII, §7, Theorem VI of {cite}`Hausdorff1914`, for Hausdorff spaces. A connected subset of a $T_1$ space that has at least
-   two points is infinite.
-1. A connected Tychonoff space with at least two points has at least $2^{\aleph_0}$ points
-   (Corollary 6.1.4 of {cite}`Engelking1989`).
+1. In a connected $T_1$ space with at least two points no set $\{x\}$ is open. A connected
+   subset of a $T_1$ space that has at least two points is infinite.
+1. A connected Tychonoff space with at least two points has at least $2^{\aleph_0}$ points.
 
 :::
 
@@ -323,8 +305,7 @@ $f(y)=1$. The set $f(X)$ is connected ({prf:ref}`thm-connected-image`) and conta
 Let $X$ be a topological space.
 
 1. If $X$ is connected and not compact, its one-point compactification is connected.
-1. The Stone–Čech compactification of $X$ is connected if and only if $X$ is connected. See
-   Theorem 6.1.14 of {cite}`Engelking1989`, where $X$ is a Tychonoff space.
+1. The Stone–Čech compactification of $X$ is connected if and only if $X$ is connected.
 
 :::
 
@@ -339,8 +320,42 @@ continuous map $g\colon\beta X\to\{0,1\}$ ({prf:ref}`thm-stone-cech-universal`).
 connected ({prf:ref}`prop-connected-criteria`).
 :::
 
+% history
+
+In 1883 Cantor called a point set connected if any two of its points can be joined, for every
+$\varepsilon>0$, by a finite chain of points of the set with steps shorter than $\varepsilon$
+(p. 575 of {cite}`Cantor1883`). For compact metric spaces this agrees with the present notion.
+The present definition was given by Jordan in 1893 for compact subsets of the plane
+({cite}`Jordan1893`; p. 359 of {cite}`Engelking1989`).
+
+Riesz and Lennes found, independently of each other, definitions that apply to arbitrary sets,
+not only to compact ones (p. 24 of {cite}`Thron1997`). That of Riesz is for abstract spaces,
+with limit points as the primitive notion (pp. 320–321 of {cite}`Riesz1907`). That of Lennes,
+also in terms of limit points, is for sets of points of a plane (Section 3, p. 303 of
+{cite}`Lennes1911`). Hausdorff came to the same notion in 1914 and began its systematic study:
+the results on unions, on closures and on frontiers are in the *Grundzüge* (Chapter VII, §7 of
+{cite}`Hausdorff1914`), and that a connected space with at least two points has no isolated
+point is proved there for Hausdorff spaces (Chapter VII, §7, Theorem VI of
+{cite}`Hausdorff1914`). That unions of connected sets with a common point are connected is
+already in Riesz (Satz III, p. 321 of {cite}`Riesz1907`).
+
+Knaster and Kuratowski devoted a long paper to connected sets in 1921
+{cite:p}`KnasterKuratowski1921`. The theorem on products was proved for finitely many factors by
+van Dantzig in 1930 {cite:p}`VanDantzig1930`. Continuous maps with connected fibres were first
+studied by R. L. Moore in 1925, in the form of decompositions of continua {cite:p}`MooreRL1925`,
+and as a class of maps by Whyburn in 1934 {cite:p}`Whyburn1934`. These credits are given by
+Engelking (p. 359 of {cite}`Engelking1989`).
+
+Hausdorff requires a connected set to be nonempty, as the text does. For Engelking (Section 6.1
+of {cite}`Engelking1989`), Bourbaki (Chapter I, §11 of {cite}`Bourbaki1989`) and Willard
+(Section 26 of {cite}`Willard1970`) the empty space is connected. The text follows these books;
+{prf:ref}`prop-connected-fibres` is also in the Stacks Project (Tag 0377 of
+{cite}`StacksProject`), and the statement on the Stone–Čech compactification is Engelking's
+theorem for Tychonoff spaces (Theorem 6.1.14 of {cite}`Engelking1989`).
+
 % formalisation-note
 
-The statements are formalised in Mathlib, in the files `Topology/Connected/Basic.lean` and
+The convention that a connected space is not empty is that of Mathlib. The statements are
+formalised in Mathlib, in the files `Topology/Connected/Basic.lean` and
 `Topology/Connected/Clopen.lean`, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov, and
 `Topology/Order/IntermediateValue.lean`, by Yury Kudryashov, Alistair Tucker and Wen Yang.

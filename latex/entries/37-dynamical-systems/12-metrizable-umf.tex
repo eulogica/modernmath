@@ -16,20 +16,19 @@ $G$-flow.
 
 \begin{proposition}\label{prop:coprecompact-ea}
 \uses{def:coprecompact, def:ea, thm:ellis}
+\source{\cite[Theorem~6.2.9]{Pestov2006}}
 If $H\leq G$ is closed, co-precompact and extremely amenable, then every
-minimal subflow of $\widehat{G/H}$ is isomorphic to $M(G)$
-\cite[Theorem~6.2.9]{Pestov2006}.
+minimal subflow of $\widehat{G/H}$ is isomorphic to $M(G)$.
 \end{proposition}
 
 \begin{proof}
+\source{\cite[Theorem~6.2.9]{Pestov2006}}
 Let $X$ be a minimal $G$-flow. Since $H$ is extremely amenable, it fixes a
 point $x_0\in X$. The map $gH\mapsto gx_0$ is well defined and uniformly
 continuous, so it extends to a $G$-map $\widehat{G/H}\to X$, which maps every
 minimal subflow onto $X$. Thus every minimal subflow of $\widehat{G/H}$ is a
 universal minimal flow, and Theorem~\ref{thm:ellis} identifies it with
-$M(G)$. Pestov states the result for the universal equivariant compactification
-of $G/H$, which is $\widehat{G/H}$ when $H$ is co-precompact, as in the proof
-of his Lemma~6.3.5 \cite[Theorem~6.2.9]{Pestov2006}.
+$M(G)$.
 \end{proof}
 
 \begin{figure}[htbp]
@@ -47,25 +46,47 @@ $\widehat{S_\infty/H}$ is $\mathrm{LO}(\mathbb{N})$, which is minimal. This
 recovers Theorem~\ref{thm:glasner-weiss}.
 \end{example}
 
-\begin{theorem}[Melleray--Nguyen Van Thé--Tsankov \cite{MNT2016}]\label{thm:mnt}
+\begin{theorem}[Universal minimal flows with a $G_\delta$ orbit]\label{thm:mnt}
 \uses{def:coprecompact, def:ea, thm:ellis}
+\origin{\cite{MNT2016}}
 Let $G$ be a Polish group. If $M(G)$ is metrizable and contains a $G_\delta$
 orbit $Gx_0$, then the stabiliser $G_{x_0}$ is closed, co-precompact and
 extremely amenable, and $M(G)$ is isomorphic to $\widehat{G/G_{x_0}}$.
 \end{theorem}
 
-\begin{theorem}[Ben Yaacov--Melleray--Tsankov \cite{BYMT2017}]\label{thm:bymt}
+\begin{theorem}[Metrizable universal minimal flows]\label{thm:bymt}
 \uses{thm:mnt}
+\origin{\cite{BYMT2017}}
 Let $G$ be a Polish group with metrizable universal minimal flow. Then $M(G)$
 has a comeagre orbit. Consequently, there is a closed, co-precompact,
 extremely amenable subgroup $G^*\leq G$ such that
 $M(G)\cong\widehat{G/G^*}$.
 \end{theorem}
 
-\begin{remark}[Zucker]\label{rem:zucker}
-For closed subgroups of $S_\infty$, Zucker had earlier characterised
-combinatorially when $M(G)$ is metrizable, and showed that in that case every
-minimal $G$-flow has a point with comeagre orbit, solving the Generic Point
-Problem of Angel, Kechris and Lyons for these groups \cite{Zucker2016}. He
-later gave a direct proof of Theorem~\ref{thm:bymt} \cite{Zucker2018}.
+\begin{remark}[Closed subgroups of the symmetric group]\label{rem:zucker}
+\source{\cite{Zucker2016}; \cite{Zucker2018}}
+For closed subgroups $G$ of $S_\infty$ there is a combinatorial characterisation of when
+$M(G)$ is metrizable. If it is, then every minimal $G$-flow has a point with comeagre orbit. The Generic Point
+Problem asks whether this holds for every Polish group with metrizable universal
+minimal flow, and Theorem~\ref{thm:bymt} is its positive solution.
 \end{remark}
+
+\history
+
+The method of Proposition~\ref{prop:coprecompact-ea} is due to Pestov, who introduced it in a paper of
+2002 in order to compute the universal minimal flow of $S_\infty$ from the group $\mathrm{Aut}(\mathbb{Q},<)$, as in
+Example~\ref{ex:lo-coprecompact} \cite{PestovRemarks2002}. The proof given here follows the monograph
+of 2006 \cite[Theorem~6.2.9]{Pestov2006}. Pestov states the result for the universal
+equivariant compactification of $G/H$, which is $\widehat{G/H}$ when $H$ is
+co-precompact \cite[Lemma~6.3.5]{Pestov2006}.
+
+Kechris, Pestov and Todorcevic began the systematic study of metrizable universal minimal flows, for
+automorphism groups of countable structures \cite{KPT2005}, and Nguyen Van Th\'e extended their
+framework to all precompact expansions in 2013 \cite{NguyenVanThe2013}. In 2014 Angel, Kechris and Lyons asked whether
+a Polish group with metrizable universal minimal flow always has a comeagre orbit in it, the Generic Point
+Problem \cite[Question~15.2]{AngelKechrisLyons2014}. Melleray, Nguyen Van Th\'e and Tsankov proved
+Theorem~\ref{thm:mnt}, which describes the flow when there is such an orbit \cite{MNT2016}. At the same time, and
+independently, Zucker solved the problem for the closed subgroups of $S_\infty$ and characterised by finite Ramsey
+degrees when their universal minimal flows are metrizable \cite{Zucker2016}. Ben Yaacov, Melleray and
+Tsankov answered the question for all Polish groups in 2017 with Theorem~\ref{thm:bymt}
+\cite{BYMT2017}. Zucker then gave a second, direct proof \cite{Zucker2018}.

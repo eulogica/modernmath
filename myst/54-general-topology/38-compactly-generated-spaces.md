@@ -9,19 +9,16 @@ Hausdorff spaces ({prf:ref}`def-compactly-generated-space`). For Hausdorff space
 inverse images of compact sets are compact ({prf:ref}`thm-proper-maps-compact-sets`). Every topology can be refined to a compactly
 coherent one with the same compact sets ({prf:ref}`prop-compact-coherentification`).
 
-Many authors use the two names for the same notion, or for Hausdorff spaces only. In Definition 43.8 of {cite}`Willard1970` a $k$-space, or
-compactly generated space, is a compactly coherent space. In Section 3.3 of {cite}`Engelking1989` a $k$-space is moreover a Hausdorff
-space. The compactly generated spaces of {cite}`EscardoLawsonSimpson2004` are those of {prf:ref}`def-compactly-generated-space`. We
-follow Mathlib in distinguishing the two names. According to p. 114 of {cite}`EscardoLawsonSimpson2004`, the first paper that mentions
-$k$-spaces seems to be one of Gale, of 1950, which attributes the notion and its name to Hurewicz. Coherent topologies are in
-[](#sec-gluing), and proper maps in [](#sec-proper-maps).
+Here the two names stand for different notions. Elsewhere they are often used for the same
+notion, or for Hausdorff spaces only. Coherent topologies are in [](#sec-gluing), and proper
+maps in [](#sec-proper-maps).
 
 :::{prf:definition} Compactly coherent space
 :label: def-compactly-coherent-space
 
 A topological space $X$ is *compactly coherent*, or a *$k$-space*, if its topology is coherent with the set of the compact
 subsets of $X$, that is, if a set $U\subseteq X$ is open whenever $U\cap K$ is open in the subspace $K$ for every compact set
-$K\subseteq X$ (Definition 43.8 of {cite}`Willard1970`).
+$K\subseteq X$.
 :::
 
 :::{prf:proposition} Characterisations of compactly coherent spaces
@@ -36,8 +33,6 @@ Let $X$ be a topological space. The following are equivalent:
 - (d) a set $U\subseteq X$ is open if and only if $g^{-1}(U)$ is open in $C$ for every compact space $C$ and every continuous map
    $g\colon C\to X$.
 
-That (a) implies (c) is Lemma 43.10 of {cite}`Willard1970`; for Hausdorff spaces the equivalence of (a) and (b) is contained in
-Theorem 3.3.18 and Corollary 3.3.19 of {cite}`Engelking1989`.
 :::
 
 :::{prf:proof}
@@ -53,10 +48,11 @@ compact ({prf:ref}`prop-compact-sets`), and $g$ is continuous as a map from $C$ 
 :::{prf:theorem} Examples of compactly coherent spaces
 :label: thm-compactly-coherent-examples
 
-1. Every weakly locally compact space is compactly coherent. In particular every compact space and every locally compact space is
-   compactly coherent (Theorem 43.9 of {cite}`Willard1970`).
-1. Every sequential space is compactly coherent. In particular every first countable space is compactly coherent
-   (Theorem 43.9 of {cite}`Willard1970`). For Hausdorff spaces see also Theorem 3.3.20 of {cite}`Engelking1989`.
+1. Every weakly locally compact space is compactly coherent. In particular every compact space and
+   every locally compact space is
+   compactly coherent.
+1. Every sequential space is compactly coherent. In particular every first countable space is
+   compactly coherent.
 
 :::
 
@@ -71,7 +67,7 @@ has a neighbourhood in this set; compact spaces and locally compact spaces are w
 :label: def-compactly-generated-space
 
 A topological space $X$ is *compactly generated* if a set $U\subseteq X$ is open whenever $g^{-1}(U)$ is open in $C$ for every compact
-Hausdorff space $C$ and every continuous map $g\colon C\to X$ (Definitions 3.1 and 3.3 of {cite}`EscardoLawsonSimpson2004`).
+Hausdorff space $C$ and every continuous map $g\colon C\to X$.
 :::
 
 :::{prf:proposition} Compactly generated spaces
@@ -82,10 +78,9 @@ Let $X$ be a topological space.
 1. The following are equivalent: $X$ is compactly generated; a set $F\subseteq X$ is closed whenever $g^{-1}(F)$ is closed in $C$ for every
    compact Hausdorff space $C$ and every continuous map $g\colon C\to X$; for every topological space $Y$, a map $f\colon X\to Y$ is continuous
    whenever $f\circ g$ is continuous for every compact Hausdorff space $C$ and every continuous map $g\colon C\to X$.
-1. If $X$ is compactly generated, it is compactly coherent. If $X$ is a compactly coherent Hausdorff space, it is compactly generated. See also
-   Remark 4.4 of {cite}`EscardoLawsonSimpson2004`.
-1. Every weakly locally compact Hausdorff space is compactly generated (Corollary 3.4 of {cite}`EscardoLawsonSimpson2004`), and
-   so is every sequential space (p. 106 of {cite}`EscardoLawsonSimpson2004`).
+1. If $X$ is compactly generated, it is compactly coherent. If $X$ is a compactly coherent Hausdorff space, it is compactly generated.
+1. Every weakly locally compact Hausdorff space is compactly generated, and
+   so is every sequential space.
 
 :::
 
@@ -112,9 +107,8 @@ sequential. By (1) the space $X$ is compactly generated.
 :label: prop-compactly-generated-quotients
 
 1. Let $X$ be a compactly generated space, $Y$ a topological space and $f\colon X\to Y$ a map such that the topology of $Y$ is coinduced by $f$.
-   Then $Y$ is compactly generated. In particular, if there is a quotient map $X\to Y$, then $Y$ is compactly generated
-   (Lemma 3.2 of {cite}`EscardoLawsonSimpson2004`).
-1. The sum of a family of compactly generated spaces is compactly generated (Lemma 3.2 of {cite}`EscardoLawsonSimpson2004`).
+   Then $Y$ is compactly generated. In particular, if there is a quotient map $X\to Y$, then $Y$ is compactly generated.
+1. The sum of a family of compactly generated spaces is compactly generated.
 
 :::
 
@@ -132,9 +126,7 @@ $\mathrm{in}_i^{-1}(U)$ is open in $X_i$ for every $i$. So $U$ is open ({prf:ref
 :label: thm-proper-maps-compact-sets
 
 Let $X$ be a topological space, $Y$ a compactly coherent Hausdorff space, for example a Hausdorff space that is locally compact or sequential, and
-$f\colon X\to Y$ a map. Then $f$ is proper if and only if it is continuous and $f^{-1}(K)$ is compact for every compact set $K\subseteq Y$. For Hausdorff
-spaces $X$ this is Theorem 3.7.18 of {cite}`Engelking1989`, and for Hausdorff spaces $X$ and locally compact spaces $Y$ it is
-Chapter I, §10, no. 3, Proposition 7 of {cite}`Bourbaki1989`.
+$f\colon X\to Y$ a map. Then $f$ is proper if and only if it is continuous and $f^{-1}(K)$ is compact for every compact set $K\subseteq Y$.
 :::
 
 :::{prf:proof}
@@ -150,8 +142,7 @@ examples are compactly coherent by {prf:ref}`thm-compactly-coherent-examples`.
 :label: def-compact-coherentification
 
 Let $X$ be a topological space. The sets $U\subseteq X$ such that $U\cap K$ is open in the subspace $K$ for every compact set $K\subseteq X$ are the open sets
-of a topology on the set $X$. The set $X$ with this topology is the *compact coherentification*, or *$k$-ification*, of $X$. We denote it by $kX$. For
-Hausdorff spaces this construction is in Section 3.3, pp. 154–155 of {cite}`Engelking1989`.
+of a topology on the set $X$. The set $X$ with this topology is the *compact coherentification*, or *$k$-ification*, of $X$. We denote it by $kX$.
 :::
 
 :::{prf:proposition} Properties of the compact coherentification
@@ -165,7 +156,6 @@ Let $X$ and $Y$ be topological spaces.
 1. A map $f\colon kX\to Y$ is continuous if and only if the map $f\colon X\to Y$ is continuous on every compact subset of $X$. In this case the map
    $f\colon kX\to kY$ is continuous. In particular, if $f\colon X\to Y$ is continuous, so is $f\colon kX\to kY$.
 
-For Hausdorff spaces see Section 3.3, pp. 154–155 of {cite}`Engelking1989`.
 :::
 
 :::{prf:proof}
@@ -184,8 +174,44 @@ continuous map from the subspace $K$ of $X$ to the subspace $f(K)$ of $Y$, which
 subset of $X$. By the first assertion, applied to $kY$, the map $f\colon kX\to kY$ is continuous.
 :::
 
+% history
+
+The first paper that mentions $k$-spaces seems to be one of Gale, of 1950 {cite:p}`Gale1950`. It
+attributes the notion and its name to Hurewicz, who gave seminars on the subject in Princeton in
+1948 and 1949 (p. 114 of {cite}`EscardoLawsonSimpson2004`). Gale defined the Hausdorff
+$k$-spaces as in {prf:ref}`prop-compactly-coherent-criteria` (b), and proved that locally
+compact spaces and first countable spaces are examples. In 1952 Dowker found two $k$-spaces
+whose product is not a $k$-space {cite:p}`Dowker1952`. In 1954 Cohen characterised the Hausdorff
+$k$-spaces as the Hausdorff spaces that are quotients of locally compact ones, and introduced
+the space $kX$ {cite:p}`Cohen1954`. The criterion for continuous maps on compact subsets is in
+Kelley's book of 1955 {cite:p}`Kelley1975`. These credits are given by Engelking (p. 155 of
+{cite}`Engelking1989`).
+
+The notion became important in algebraic topology with the paper of 1967 in which Steenrod
+proposed the compactly generated Hausdorff spaces as a convenient category of spaces
+{cite:p}`Steenrod1967`. Steenrod credited Spanier, Weingram and Brown with earlier work on it
+(p. 114 of {cite}`EscardoLawsonSimpson2004`). Compactly generated spaces without a separation
+axiom, as in {prf:ref}`def-compactly-generated-space`, were studied by Vogt in 1971
+{cite:p}`Vogt1971`, and Escardó, Lawson and Simpson compared them with several related classes
+of spaces in 2004 {cite:p}`EscardoLawsonSimpson2004`.
+
+Leray in 1950 {cite:p}`Leray1950` and Bourbaki in 1951 defined proper maps between locally
+compact spaces by the condition of {prf:ref}`thm-proper-maps-compact-sets` on inverse images of
+compact sets (p. 190 of {cite}`Engelking1989`). For which other spaces this condition implies
+that a map is closed is the subject of a note of Palais of 1970 {cite:p}`Palais1970`. The
+theorem is Theorem 3.7.18 of {cite}`Engelking1989` for Hausdorff spaces $X$, and Chapter I, §10,
+no. 3, Proposition 7 of {cite}`Bourbaki1989` if moreover $Y$ is locally compact.
+
+The names are not used uniformly. For Willard a $k$-space, or compactly generated space, is a
+compactly coherent space (Definition 43.8 of {cite}`Willard1970`); for Engelking a $k$-space is
+moreover a Hausdorff space (Section 3.3 of {cite}`Engelking1989`). The compactly generated
+spaces of the text are those of Escardó, Lawson and Simpson. The text follows these three
+sources, and extends to arbitrary spaces what Engelking proves for Hausdorff spaces.
+
 % formalisation-note
 
-The statements are formalised in Mathlib, in the files `Topology/Compactness/CompactlyCoherentSpace.lean`, by Floris van Doorn and
-Hannah Scholz, `Topology/Compactness/CompactlyGeneratedSpace.lean`, by Dagur Asgeirsson and Etienne Marion, and
+The distinction between compactly coherent and compactly generated spaces follows Mathlib. The
+statements are formalised in Mathlib, in the files
+`Topology/Compactness/CompactlyCoherentSpace.lean`, by Floris van Doorn and Hannah Scholz,
+`Topology/Compactness/CompactlyGeneratedSpace.lean`, by Dagur Asgeirsson and Etienne Marion, and
 `Topology/Maps/Proper/CompactlyGenerated.lean`, by Anatole Dedecker and Etienne Marion.

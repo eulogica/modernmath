@@ -16,10 +16,9 @@ subrings of the real numbers.
 A *partially ordered ring* is a ring $R$ with a partial order $\leq$ such
 that $a\leq b$ implies $a+c\leq b+c$ for all $c$, and $a\leq b$ and $c\geq0$
 imply $ca\leq cb$ and $ac\leq bc$; it is *totally ordered* if the order
-is total, and then it is an *ordered ring*
-(Chapter VI, Section 1 of {cite}`Fuchs1963`). Its *positive cone* is
+is total, and then it is an *ordered ring*. Its *positive cone* is
 $P=\{a : a\geq0\}$. A ring that admits a total order of this kind is an
-*O-ring* (Chapter VII, Section 1 of {cite}`Fuchs1963`).
+*O-ring*.
 :::
 
 :::{prf:theorem}
@@ -28,7 +27,7 @@ $P=\{a : a\geq0\}$. A ring that admits a total order of this kind is an
 A subset $P$ of a ring $R$ is the positive cone of a partial order making $R$
 a partially ordered ring if and only if $P\cap-P=\{0\}$, $P+P\subseteq P$ and
 $PP\subseteq P$; the order is then $a\leq b$ if and only if $b-a\in P$, and it
-is total if and only if $P\cup-P=R$ (Chapter VI, Theorem 1 of {cite}`Fuchs1963`).
+is total if and only if $P\cup-P=R$.
 :::
 
 :::{prf:proposition}
@@ -38,18 +37,15 @@ In an ordered ring the rule of signs holds: a product of two elements of the
 same sign is $\geq0$ and a product of two elements of opposite signs is
 $\leq0$; in particular $a^2\geq0$ for every $a$. The additive group of an
 ordered ring is torsion-free, so a non-zero ordered ring has characteristic
-$0$. If $ab>0$ and one of $a,b$ is positive, so is the other
-(Chapter VI, Section 1 of {cite}`Fuchs1963`).
+$0$. If $ab>0$ and one of $a,b$ is positive, so is the other.
 :::
 
 :::{prf:lemma}
 :label: lem-strict-order
 
 A partial order of a ring is *strict*, meaning that $a<b$ and $c>0$ imply
-$ca<cb$ and $ac<bc$, if and only if its positive cone has no zero divisors
-(Chapter VI, Section 1 of {cite}`Fuchs1963`). A ring admits a strict total order if
-and only if it is an O-ring without zero divisors
-(Chapter VII, Section 2 of {cite}`Fuchs1963`).
+$ca<cb$ and $ac<bc$, if and only if its positive cone has no zero divisors. A ring admits a strict total order if
+and only if it is an O-ring without zero divisors.
 :::
 
 :::{prf:theorem} Extension of orders
@@ -61,8 +57,7 @@ call a semiring *conic* if it contains no non-zero element together with
 its negative. A partial order of $R$ with positive cone $P$ extends to a total
 order if and only if for every finite set $a_1,\dots,a_n\in R$ there are signs
 $\varepsilon_i\in\{1,-1\}$ such that $H(P,\varepsilon_1a_1,\dots,
-\varepsilon_na_n)$ is conic (Chapter VII, Theorem 1 of {cite}`Fuchs1963`). Fuchs cites
-his own paper for this theorem.
+\varepsilon_na_n)$ is conic.
 :::
 
 :::{prf:corollary}
@@ -70,23 +65,19 @@ his own paper for this theorem.
 
 A ring is an O-ring if and only if for every finite set $a_1,\dots,a_n$ in it
 there are signs with $H(\varepsilon_1a_1,\dots,\varepsilon_na_n)$ conic, and
-it is an O-ring if each of its finitely generated subrings is
-(Chapter VII, Corollaries 2 and 3 of {cite}`Fuchs1963`). Fuchs attributes the first
-statement to Podderyugin.
+it is an O-ring if each of its finitely generated subrings is.
 :::
 
 :::{prf:proposition}
 :label: prop-o-ring-restrictions
 
 1. A direct sum of O-rings is an O-ring if and only if all the summands
-   but at most one are zero rings (Chapter VII, Proposition 4 of {cite}`Fuchs1963`).
+   but at most one are zero rings.
 1. A full matrix ring of degree $n\geq2$ over a ring containing an element
    with non-zero square is not an O-ring; hence an associative semisimple ring,
    meaning one with no non-zero nilpotent ideals that satisfies the minimum
    condition on left ideals, is an O-ring if and only if it is a division ring
-   that is an O-ring (Chapter VII, Proposition 5 and its footnote of
-   {cite}`Fuchs1963`). Fuchs attributes the last statement to Birkhoff and
-   Pierce. The minimum condition is needed: $\mathbb{Z}$ has no non-zero
+   that is an O-ring. The minimum condition is needed: $\mathbb{Z}$ has no non-zero
    nilpotent ideals and is an O-ring.
 :::
 
@@ -95,29 +86,23 @@ statement to Podderyugin.
 
 Call a product of non-zero elements $a_1,\dots,a_n$ of a ring *even* if
 each $a_i$ occurs in it an even number of times. A ring without zero divisors
-is an O-ring if and only if no sum of even products vanishes
-(Chapter VII, Corollary 8 of {cite}`Fuchs1963`). Fuchs attributes this to
-R. E. Johnson and to Podderyugin, and derives it from a criterion of his own
-for extending partial orders (Chapter VII, Theorem 7 of {cite}`Fuchs1963`).
+is an O-ring if and only if no sum of even products vanishes.
 :::
 
 :::{prf:theorem}
 :label: thm-nilpotent-ideal
 
 The nilpotent elements of an associative O-ring $R$ form an ideal $N$, convex
-in every total order of $R$, and $R/N$ has no zero divisors
-(Chapter VIII, Theorem 6 of {cite}`Fuchs1963`).
+in every total order of $R$, and $R/N$ has no zero divisors.
 :::
 
 :::{prf:proof}
 Fix a total order of $R$. For every $n>0$, the elements $a$ with $a^n=0$ form
-an ideal $N_n$ of $R$, convex in the order (Chapter VIII, Section 3, Lemma of
-{cite}`Fuchs1963`), so $N$, the union of the chain $N_1\subseteq
+an ideal $N_n$ of $R$, convex in the order, so $N$, the union of the chain $N_1\subseteq
 N_2\subseteq\cdots$, is a convex ideal. Now let $ab\in N$ with $a,b\neq0$;
 changing signs, we may assume $a,b>0$. If $a\leq b$, then $0\leq a^2\leq ab$,
 and if $b\leq a$, then $0\leq b^2\leq ab$. Since $N$ is convex, $a^2$ or $b^2$
-lies in $N$, so $a$ or $b$ is nilpotent (Chapter VIII, Theorem 6 of
-{cite}`Fuchs1963`).
+lies in $N$, so $a$ or $b$ is nilpotent.
 :::
 
 :::{prf:definition} Archimedean ordered ring
@@ -125,7 +110,7 @@ lies in $N$, so $a$ or $b$ is nilpotent (Chapter VIII, Theorem 6 of
 
 An ordered ring is *Archimedean* if its additive group is Archimedean.
 An ordered field $K$ is Archimedean if and only if for every $a\in K$ there is
-a natural number $n$ with $a<n$ (Chapter VIII, Section 1 of {cite}`Fuchs1963`).
+a natural number $n$ with $a<n$.
 :::
 
 :::{prf:theorem}
@@ -134,8 +119,7 @@ a natural number $n$ with $a<n$ (Chapter VIII, Section 1 of {cite}`Fuchs1963`).
 An Archimedean ordered ring is either a zero ring whose additive group is
 order-isomorphic to a subgroup of $\mathbb{R}$, or order-isomorphic to a unique
 subring of the field $\mathbb{R}$ with its usual order. In particular, it is
-associative and commutative (Chapter VIII, Theorem 1 of {cite}`Fuchs1963`). Fuchs
-attributes the theorem to Pickert and to Hion.
+associative and commutative.
 :::
 
 :::{prf:proof}
@@ -146,7 +130,7 @@ order-preserving homomorphism of this group, so by Hion's lemma
 then $a\mapsto r_a$ is again such a homomorphism, so $r_a=sa$ for a constant
 $s\geq0$. If $s=0$ the ring is a zero ring; otherwise $a\mapsto sa$ is an
 order-isomorphism onto a subring of $\mathbb{R}$, whose uniqueness follows
-from Hion's lemma again (Chapter VIII, Theorem 1 of {cite}`Fuchs1963`).
+from Hion's lemma again.
 :::
 
 :::{prf:corollary}
@@ -154,6 +138,33 @@ from Hion's lemma again (Chapter VIII, Theorem 1 of {cite}`Fuchs1963`).
 
 An Archimedean ordered ring that is not a zero ring has no order-preserving
 automorphism other than the identity; and an ordered algebraic algebra over an
-Archimedean ordered field is order-isomorphic to a subfield of $\mathbb{R}$
-(Chapter VIII, Corollary 2 and Proposition 3 of {cite}`Fuchs1963`).
+Archimedean ordered field is order-isomorphic to a subfield of $\mathbb{R}$.
 :::
+
+% history
+
+Ordered rings arose in the foundations of geometry. In 1899 Hilbert introduced a calculus of
+segments in which the segments of a plane form a system of numbers with an order, and showed
+that the multiplication of such a system is commutative when the axiom of Archimedes holds, but
+need not be otherwise {cite:p}`Hilbert1899`. {prf:ref}`thm-archimedean-ring` goes further, as it
+assumes neither associativity nor the absence of zero divisors. Fuchs credits Pickert
+{cite:p}`Pickert1951` with the case of strict orders and Hion {cite:p}`Hion1954` with the
+theorem as it stands (Chapter VIII, Section 1 of {cite}`Fuchs1963`).
+
+The question which rings can be ordered was answered for commutative fields by Artin and
+Schreier in their paper of 1927 on real fields {cite:p}`ArtinSchreier1927`, which is the subject
+of [](#sec-real-closed). Albert showed in 1940 that an algebra of finite dimension can be
+ordered only if it is a field {cite:p}`Albert1940`. The criterion of
+{prf:ref}`thm-domain-orderable` for rings without zero divisors is attributed by Fuchs to R. E.
+Johnson {cite:p}`Johnson1952` and Podderyugin {cite:p}`Podderyugin1954`, and the first statement
+of {prf:ref}`cor-o-ring-criterion`, for arbitrary rings, to Podderyugin alone.
+{prf:ref}`thm-ring-order-extension`, which asks when a given partial order extends to a total
+one, is Fuchs's own {cite:p}`Fuchs1958`; the book derives the two criteria from it and from a
+companion for rings without zero divisors (Chapter VII, Sections 1 and 2 of {cite}`Fuchs1963`).
+The statement on semisimple rings in {prf:ref}`prop-o-ring-restrictions` comes from the paper of
+Birkhoff and Pierce on lattice-ordered rings {cite:p}`BirkhoffPierce1956`.
+
+The text follows Chapters VI, VII and VIII of Fuchs's book {cite:p}`Fuchs1963`, where rings need
+not be associative. Fuchs requires that multiplication by positive elements preserve weak
+inequalities, and remarks that it is more usual to require it for strict ones (Chapter VI,
+Section 1 of {cite}`Fuchs1963`); {prf:ref}`lem-strict-order` compares the two definitions.

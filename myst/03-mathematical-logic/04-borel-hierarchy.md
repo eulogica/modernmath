@@ -20,8 +20,7 @@ $$
 \quad\text{for }\xi>1,
 $$
 and let
-$\boldsymbol{\Delta}^0_\xi(X)=\boldsymbol{\Sigma}^0_\xi(X)\cap\boldsymbol{\Pi}^0_\xi(X)$
-(Section 11.B of {cite}`Kechris1995`).
+$\boldsymbol{\Delta}^0_\xi(X)=\boldsymbol{\Sigma}^0_\xi(X)\cap\boldsymbol{\Pi}^0_\xi(X)$.
 :::
 
 :::{prf:example}
@@ -32,7 +31,7 @@ closed sets, and $\boldsymbol{\Delta}^0_1$ the clopen sets;
 $\boldsymbol{\Sigma}^0_2$ consists of the $F_\sigma$ sets,
 $\boldsymbol{\Pi}^0_2$ of the $G_\delta$ sets, $\boldsymbol{\Sigma}^0_3$ of
 the $G_{\delta\sigma}$ sets and $\boldsymbol{\Pi}^0_3$ of the
-$F_{\sigma\delta}$ sets (Section 11.B of {cite}`Kechris1995`).
+$F_{\sigma\delta}$ sets.
 :::
 
 :::{prf:proposition}
@@ -44,9 +43,8 @@ and
 $$
 \mathbf{B}(X)=\bigcup_{\xi<\omega_1}\boldsymbol{\Sigma}^0_\xi(X)
 =\bigcup_{\xi<\omega_1}\boldsymbol{\Pi}^0_\xi(X)
-=\bigcup_{\xi<\omega_1}\boldsymbol{\Delta}^0_\xi(X)
+=\bigcup_{\xi<\omega_1}\boldsymbol{\Delta}^0_\xi(X).
 $$
-(Section 11.B of {cite}`Kechris1995`).
 :::
 
 :::{prf:proposition}
@@ -57,8 +55,7 @@ $\boldsymbol{\Pi}^0_\xi$ and $\boldsymbol{\Delta}^0_\xi$ are closed under
 finite intersections, finite unions and continuous preimages. Moreover,
 $\boldsymbol{\Sigma}^0_\xi$ is closed under countable unions,
 $\boldsymbol{\Pi}^0_\xi$ under countable intersections and
-$\boldsymbol{\Delta}^0_\xi$ under complements
-(Proposition 22.1 of {cite}`Kechris1995`).
+$\boldsymbol{\Delta}^0_\xi$ under complements.
 :::
 
 :::{prf:definition} Universal sets
@@ -68,7 +65,7 @@ Let $\Gamma$ be a class of sets, such as $\boldsymbol{\Sigma}^0_\xi$, and
 $\Gamma(X)$ the sets in $\Gamma$ that are subsets of $X$. A set
 $U\subseteq Y\times X$ is *$Y$-universal* for $\Gamma(X)$ if
 $U\in\Gamma(Y\times X)$ and $\{U_y : y\in Y\}=\Gamma(X)$, where
-$U_y=\{x : (y,x)\in U\}$ (Definition 22.2 of {cite}`Kechris1995`).
+$U_y=\{x : (y,x)\in U\}$.
 :::
 
 :::{prf:theorem}
@@ -76,7 +73,7 @@ $U_y=\{x : (y,x)\in U\}$ (Definition 22.2 of {cite}`Kechris1995`).
 
 Let $X$ be a separable metrizable space and $\xi\geq1$. There is a
 $2^{\mathbb{N}}$-universal set for $\boldsymbol{\Sigma}^0_\xi(X)$, and
-similarly for $\boldsymbol{\Pi}^0_\xi(X)$ (Theorem 22.3 of {cite}`Kechris1995`).
+similarly for $\boldsymbol{\Pi}^0_\xi(X)$.
 :::
 
 :::{prf:theorem}
@@ -85,15 +82,14 @@ similarly for $\boldsymbol{\Pi}^0_\xi(X)$ (Theorem 22.3 of {cite}`Kechris1995`).
 Let $X$ be an uncountable Polish space. For each $1\leq\xi<\omega_1$,
 $\boldsymbol{\Sigma}^0_\xi(X)\neq\boldsymbol{\Pi}^0_\xi(X)$. Therefore
 $\boldsymbol{\Delta}^0_\xi(X)\subsetneq\boldsymbol{\Sigma}^0_\xi(X)\subsetneq\boldsymbol{\Delta}^0_{\xi+1}(X)$,
-and similarly for $\boldsymbol{\Pi}^0_\xi(X)$
-(Theorem 22.4 of {cite}`Kechris1995`).
+and similarly for $\boldsymbol{\Pi}^0_\xi(X)$.
 :::
 
 :::{prf:proof}
 By {prf:ref}`cor-uncountable-polish` we may assume that
 $2^{\mathbb{N}}\subseteq X$. The classes relativise to subspaces:
 $\boldsymbol{\Sigma}^0_\xi(2^{\mathbb{N}})=\{A\cap2^{\mathbb{N}} : A\in\boldsymbol{\Sigma}^0_\xi(X)\}$,
-and similarly for $\boldsymbol{\Pi}^0_\xi$ (Section 22.A of {cite}`Kechris1995`).
+and similarly for $\boldsymbol{\Pi}^0_\xi$.
 So if $\boldsymbol{\Sigma}^0_\xi(X)=\boldsymbol{\Pi}^0_\xi(X)$, then
 $\boldsymbol{\Sigma}^0_\xi(2^{\mathbb{N}})=\boldsymbol{\Pi}^0_\xi(2^{\mathbb{N}})$.
 Let $U$ be $2^{\mathbb{N}}$-universal for
@@ -103,3 +99,34 @@ $A\in\boldsymbol{\Pi}^0_\xi(2^{\mathbb{N}})=\boldsymbol{\Sigma}^0_\xi(2^{\mathbb
 so $A=U_{y_0}$ for some $y_0$, and $y_0\in A$ if and only if $y_0\notin A$, a
 contradiction.
 :::
+
+% history
+
+The hierarchy of functions came before that of sets. Baire arranged in the thesis of 1899 the
+functions obtained from the continuous ones by pointwise limits into classes indexed by the
+countable ordinals {cite:p}`Baire1899`. One year earlier Borel had introduced the sets that are
+now called Borel sets, without dividing them into levels {cite:p}`Borel1898`. Lebesgue joined
+the two in 1905, showed that the functions of Baire are exactly those for which the preimages of
+intervals are Borel, and ranked the Borel sets through the classes of these functions
+{cite:p}`Lebesgue1905`. The same memoir proves that no countable stage exhausts the hierarchy,
+by enumerating the functions of each class and applying Cantor's diagonal argument. This is the
+origin of {prf:ref}`thm-hierarchy-proper` and of its proof (Section 2.3 of
+{cite}`Kanamori2012Cantor`).
+
+{prf:ref}`def-borel-hierarchy`, which starts from the open sets and alternates countable unions
+with complements, goes back to a paper of Hausdorff of 1919 {cite:p}`Hausdorff1919`. Universal
+sets, as in {prf:ref}`def-universal-set`, were defined by Lusin in 1925 for the analytic sets
+{cite:p}`Lusin1925Diagonale`; Lusin credited them to Lebesgue, whose memoir has parametrisations
+of families of functions instead of sets in a product (Section 1H of {cite}`Moschovakis1980`).
+
+Kuratowski and Tarski observed in 1931 that the operations on sets correspond to the connectives
+and quantifiers of logic {cite:p}`KuratowskiTarski1931`, and Kuratowski used this to compute the
+Borel class of many sets from the form of their definitions {cite:p}`Kuratowski1931`. The
+notation $\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$ and $\boldsymbol{\Delta}^0_\xi$
+comes from logic as well. Addison proposed it in 1959, in a paper on the analogy between these
+classes and the hierarchies of recursion theory {cite:p}`Addison1959`. In older works the
+classes are named by the letters F and G with indices, as in {prf:ref}`ex-borel-hierarchy-low`,
+or are called the additive, the multiplicative and the ambiguous classes, as in the book of
+Kuratowski {cite:p}`Kuratowski1966`.
+
+The text follows Sections 11 and 22 of the book of Kechris {cite:p}`Kechris1995`.

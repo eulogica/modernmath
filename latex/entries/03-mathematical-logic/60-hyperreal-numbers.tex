@@ -1,8 +1,8 @@
 \section{Hyperreal numbers}\label{sec:hyperreal-numbers}
 
 The hyperreal numbers form an ordered field that contains the real numbers together with
-infinitely large and infinitely small numbers; it is the field in which the nonstandard
-analysis of Robinson does calculus with infinitesimals. It is built as an ultrapower of
+infinitely large and infinitely small numbers; it is the field in which nonstandard
+analysis does calculus with infinitesimals. It is built as an ultrapower of
 the real numbers: real sequences are identified when they agree on a set that belongs to
 a fixed nonprincipal ultrafilter on $\mathbb{N}$, and they are added, multiplied and
 compared term by term. For example, the class $\Omega$ of the sequence $(0,1,2,\dots)$ is
@@ -30,8 +30,8 @@ infinitesimal $\varepsilon$ (Proposition~\ref{prop:omega-epsilon}). It relates t
 standard part to limits of sequences along the ultrafilter
 (Proposition~\ref{prop:hyperreal-limits}) and proves the transfer principle, which says
 that the real numbers and the hyperreal numbers satisfy the same first-order properties
-(Theorem~\ref{thm:transfer-principle}). Remark~\ref{rem:hyperreals-history} gives the
-origins of the subject.
+(Theorem~\ref{thm:transfer-principle}). Remark~\ref{rem:hyperreals-history} discusses the
+choice of the ultrafilter.
 
 Ordered fields are as in Definition~\ref{def:ordered-field}, and the Archimedean ones as
 in Definition~\ref{def:archimedean-ring}. In an ordered field $F$ a natural number $n$ is
@@ -44,16 +44,18 @@ infinite hyperreal number above is called $\Omega$.
 
 \begin{definition}[Infinitesimal, finite and infinite elements]\label{def:infinitesimal}
 \uses{def:ordered-field}
+\source{\cite[Definition~2.1 and p.~12]{DiNassoGoldbringLupini2019};
+  \cite[p.~12]{DiNassoGoldbringLupini2019}}
 Let $F$ be an ordered field. An element $x\in F$ is \emph{infinitesimal} if
 $-1/n<x<1/n$ for every integer $n\geq1$. It is \emph{infinite} if $x>n$ for every
 $n\in\mathbb{N}$ or $x<-n$ for every $n\in\mathbb{N}$, and \emph{finite} if it is not
-infinite \cite[Definition~2.1 and p.~12]{DiNassoGoldbringLupini2019}. Two elements
-$x,y\in F$ are \emph{infinitely close} if $x-y$ is infinitesimal
-\cite[p.~12]{DiNassoGoldbringLupini2019}.
+infinite. Two elements
+$x,y\in F$ are \emph{infinitely close} if $x-y$ is infinitesimal.
 \end{definition}
 
 \begin{proposition}[Finite and infinitesimal elements]\label{prop:finite-elements}
 \uses{def:infinitesimal}
+\source{\cite[Exercise~2.2]{DiNassoGoldbringLupini2019}}
 Let $F$ be an ordered field, let $\mathcal{O}$ be the set of its finite elements and
 $\mathfrak{m}$ the set of its infinitesimal elements, and let $x,y\in F$.
 \begin{enumerate}
@@ -71,9 +73,8 @@ $\mathfrak{m}$ the set of its infinitesimal elements, and let $x,y\in F$.
   infinitesimal, and $\mathfrak{m}$ is the unique maximal ideal of $\mathcal{O}$.
 \item If $x$ is infinite and $y$ is not infinitesimal, then $xy$ is infinite. If $x$ is
   infinitesimal and $y$ is not infinitesimal, then $x/y$ is infinitesimal. If $x$ is
-  infinite and $y$ is finite and nonzero, then $x/y$ is infinite.
+    infinite and $y$ is finite and nonzero, then $x/y$ is infinite.
 \end{enumerate}
-The rules for sums, products and quotients in items (2) and (4) are \cite[Exercise~2.2]{DiNassoGoldbringLupini2019}.
 \end{proposition}
 
 \begin{proof}
@@ -113,6 +114,7 @@ assertion.
 
 \begin{proposition}[Archimedean fields and infinitesimals]\label{prop:archimedean-infinitesimals}
 \uses{def:infinitesimal, def:archimedean-ring}
+\source{\cite[Exercise~2.3]{DiNassoGoldbringLupini2019}}
 For an ordered field $F$ the following are equivalent:
 \begin{enumerate}
 \item $F$ is Archimedean;
@@ -120,7 +122,6 @@ For an ordered field $F$ the following are equivalent:
 \item the set $\mathbb{N}$ has no upper bound in $F$;
 \item the only infinitesimal element of $F$ is $0$.
 \end{enumerate}
-The equivalence of (1), (3) and (4) is \cite[Exercise~2.3]{DiNassoGoldbringLupini2019}.
 \end{proposition}
 
 \begin{proof}
@@ -137,6 +138,7 @@ $x^{-1}$ is a nonzero infinitesimal, so (2) and (4) are equivalent.
 
 \begin{theorem}[Standard part]\label{thm:standard-part}
 \uses{def:infinitesimal}
+\source{\cite[Theorem~2.6 and its proof]{DiNassoGoldbringLupini2019}}
 Let $F$ be an ordered field that contains $\mathbb{R}$ as an ordered subfield. Every
 finite $x\in F$ is infinitely close to exactly one real number, the \emph{standard part}
 $\operatorname{st}(x)$ of $x$, and
@@ -144,8 +146,7 @@ $\operatorname{st}(x)$ of $x$, and
 \operatorname{st}(x)=\inf\{r\in\mathbb{R}:x<r\}=\sup\{r\in\mathbb{R}:r<x\}.
 \]
 Thus every finite $x$ is $\operatorname{st}(x)+\delta$ with $\delta$ infinitesimal, in
-exactly one way. This is \cite[Theorem~2.6 and its proof]{DiNassoGoldbringLupini2019},
-stated there for the hyperreal numbers.
+exactly one way.
 \end{theorem}
 
 \begin{proof}
@@ -215,6 +216,7 @@ fields.
 
 \begin{proposition}[Rules for the standard part]\label{prop:standard-part-rules}
 \uses{thm:standard-part}
+\source{\cite[Exercise~2.7]{DiNassoGoldbringLupini2019}}
 Let $F$ be an ordered field that contains $\mathbb{R}$ as an ordered subfield, and let
 $x,y\in F$ be finite.
 \begin{enumerate}
@@ -229,10 +231,8 @@ $x,y\in F$ be finite.
   $\operatorname{st}(xy)=\operatorname{st}(x)\operatorname{st}(y)$.
 \item If $y$ is not infinitesimal, then $\operatorname{st}(y)\neq0$, $y^{-1}$ is finite,
   $\operatorname{st}(y^{-1})=\operatorname{st}(y)^{-1}$ and
-  $\operatorname{st}(x/y)=\operatorname{st}(x)/\operatorname{st}(y)$.
+    $\operatorname{st}(x/y)=\operatorname{st}(x)/\operatorname{st}(y)$.
 \end{enumerate}
-The first assertion of (2), the rules for sums and products in (3) and the rule for
-quotients in (4) are \cite[Exercise~2.7]{DiNassoGoldbringLupini2019}.
 \end{proposition}
 
 \begin{proof}
@@ -253,6 +253,7 @@ $\operatorname{st}(x/y)=\operatorname{st}(x)\operatorname{st}(y^{-1})$.
 
 \begin{definition}[Hyperreal numbers]\label{def:hyperreals}
 \uses{def:ultraproduct, def:ultrafilter, lem:ultrafilter-lemma}
+\source{\cite[Definitions~2.31 and~2.33]{DiNassoGoldbringLupini2019}}
 Fix a nonprincipal ultrafilter $\mathcal{U}$ on $\mathbb{N}$; one exists by
 Lemma~\ref{lem:ultrafilter-lemma}(4). For sequences $f,g\colon\mathbb{N}\to\mathbb{R}$
 write $f\equiv_{\mathcal{U}}g$ if $\{n:f(n)=g(n)\}\in\mathcal{U}$. The set of
@@ -273,23 +274,23 @@ where $f+g$, $f\cdot g$ and $-f$ are taken term by term, and with $0$ and $1$ th
 of the constant sequences $c_0$ and $c_1$. This is the ultrapower of
 Definition~\ref{def:ultraproduct} of the structure $(\mathbb{R},+,\cdot,-,0,1,\leq)$. The
 \emph{diagonal embedding} $d\colon\mathbb{R}\to{}^{*}\mathbb{R}$ sends $r$ to the class
-$[c_r]$ of the constant sequence with value $r$
-\cite[Definitions~2.31 and~2.33]{DiNassoGoldbringLupini2019}. Di Nasso, Goldbring and
-Lupini define the strict order instead: $[f]<[g]$ if and only if
+$[c_r]$ of the constant sequence with value $r$. One can also define the strict order instead: $[f]<[g]$ if and only if
 $\{n:f(n)<g(n)\}\in\mathcal{U}$.
 \end{definition}
 
 \begin{proposition}[The hyperreal numbers form an ordered field]\label{prop:hyperreals-ordered-field}
 \uses{def:hyperreals, def:ordered-field}
+\source{\cite[Proposition~2.32]{DiNassoGoldbringLupini2019};
+  \cite[p.~24]{DiNassoGoldbringLupini2019}}
 Let $\mathcal{U}$ be a nonprincipal ultrafilter on $\mathbb{N}$ and
 ${}^{*}\mathbb{R}=\mathbb{R}^{\mathbb{N}}/\mathcal{U}$, as in Definition~\ref{def:hyperreals}.
 \begin{enumerate}
 \item With the operations and the order of Definition~\ref{def:hyperreals},
   ${}^{*}\mathbb{R}$ is an ordered field, and $[f]<[g]$ if and only if
-  $\{n:f(n)<g(n)\}\in\mathcal{U}$ \cite[Proposition~2.32]{DiNassoGoldbringLupini2019}.
+  $\{n:f(n)<g(n)\}\in\mathcal{U}$.
 \item The diagonal embedding $d$ is an injective homomorphism of fields that preserves the
   order. Identifying each $r\in\mathbb{R}$ with $d(r)$, the field ${}^{*}\mathbb{R}$
-  contains $\mathbb{R}$ as an ordered subfield \cite[p.~24]{DiNassoGoldbringLupini2019}.
+  contains $\mathbb{R}$ as an ordered subfield.
 \end{enumerate}
 \end{proposition}
 
@@ -322,17 +323,17 @@ constants, and preserves and reflects the order.
 
 \begin{proposition}[Infinite and infinitesimal hyperreal numbers]\label{prop:omega-epsilon}
 \uses{prop:hyperreals-ordered-field, def:infinitesimal}
+\source{\cite[Proposition~2.5]{DiNassoGoldbringLupini2019};
+  \cite[p.~12]{DiNassoGoldbringLupini2019}}
 Let $\Omega=[\iota]$ be the class of the sequence $\iota(n)=n$, and $\varepsilon=\Omega^{-1}$.
 \begin{enumerate}
 \item $r<\Omega$ for every $r\in\mathbb{R}$, so $\Omega$ is positive and infinite. The
   number $\varepsilon$ is the class of every sequence $f$ with $f(n)=1/n$ for all
   $n\geq1$; it is a positive infinitesimal, and $0<\varepsilon<r$ for every real $r>0$.
 \item The field ${}^{*}\mathbb{R}$ is a proper extension of $\mathbb{R}$, it is not
-  Archimedean, and it has nonzero infinitesimals and infinite elements
-  \cite[Proposition~2.5]{DiNassoGoldbringLupini2019}.
+  Archimedean, and it has nonzero infinitesimals and infinite elements.
 \item The set of the infinitesimals of ${}^{*}\mathbb{R}$ is nonempty and bounded above,
-  and it has no least upper bound. So ${}^{*}\mathbb{R}$ is not Dedekind complete
-  \cite[p.~12]{DiNassoGoldbringLupini2019}.
+  and it has no least upper bound. So ${}^{*}\mathbb{R}$ is not Dedekind complete.
 \end{enumerate}
 \end{proposition}
 
@@ -424,6 +425,8 @@ and (1) applies to it.
 \begin{theorem}[Transfer principle]\label{thm:transfer-principle}
 \uses{def:hyperreals, def:elementary-map, def:first-order-language,
 def:first-order-structure}
+\source{\cite[Definitions~2.35 and~2.36]{DiNassoGoldbringLupini2019};
+  \cite[Theorem~2.37 and the remark after it]{DiNassoGoldbringLupini2019}}
 Let $L_{\mathbb{R}}$ be the language with a relation symbol $R_A$ of arity $k$ for every
 integer $k\geq1$ and every set $A\subseteq\mathbb{R}^k$, and a function symbol $F_g$ of
 arity $k$ for every $k\in\mathbb{N}$ and every function $g\colon\mathbb{R}^k\to\mathbb{R}$.
@@ -436,8 +439,7 @@ $R_A$ and $F_g$ in ${}^{*}\mathbb{R}$.
   $([f_1],\dots,[f_k])\in{}^{*}\!A$ if and only if
   $\{n:(f_1(n),\dots,f_k(n))\in A\}\in\mathcal{U}$, and
   ${}^{*}g([f_1],\dots,[f_k])$ is the class of the sequence
-  $n\mapsto g(f_1(n),\dots,f_k(n))$ \cite[Definitions~2.35
-  and~2.36]{DiNassoGoldbringLupini2019}.
+  $n\mapsto g(f_1(n),\dots,f_k(n))$.
 \item The diagonal embedding $d\colon\mathbb{R}\to{}^{*}\mathbb{R}$ is an elementary
   embedding of $L_{\mathbb{R}}$-structures: for every $L_{\mathbb{R}}$-formula
   $\varphi(x_1,\dots,x_k)$ and all $r_1,\dots,r_k\in\mathbb{R}$,
@@ -452,10 +454,7 @@ $R_A$ and $F_g$ in ${}^{*}\mathbb{R}$.
   $A=\{(u,v):u\leq v\}$ are interpreted in ${}^{*}\mathbb{R}$ by the operations, the
   constants and the order of Definition~\ref{def:hyperreals}.
 \end{enumerate}
-Assertion (2) is the transfer principle for the ultrapower model. Di Nasso, Goldbring and
-Lupini list properties of ${}^{*}\!A$ and ${}^{*}g$ that follow from (1), and remark that
-these essentially state that the transfer principle holds
-\cite[Theorem~2.37 and the remark after it]{DiNassoGoldbringLupini2019}.
+Assertion (2) is the transfer principle for the ultrapower model.
 \end{theorem}
 
 \begin{proof}
@@ -471,23 +470,56 @@ $R_A(x_1,\dots,x_k)$ and $F_g(x_1,\dots,x_k)=x_{k+1}$.
 operations, the constants and the order of Definition~\ref{def:hyperreals}.
 \end{proof}
 
-\begin{remark}[Origins]\label{rem:hyperreals-history}
+\begin{remark}[Choice of the ultrafilter]\label{rem:hyperreals-history}
 \uses{def:hyperreals}
-Di Nasso, Goldbring and Lupini write that nonstandard analysis was introduced by Robinson
-in the 1960s, in an approach based on model theory, and that soon after Luxemburg proposed
-the approach through the ultrapower construction, which is still one of the most common
-ways to present it \cite[Notes and References to Chapter~2,
-pp.~42--43]{DiNassoGoldbringLupini2019}. Robinson dates the idea to the fall of 1960
-\cite[Preface, p.~VII]{RobinsonA1966}, and names his paper of 1961 as the first on the subject
-\cite[Section~3.9, p.~88]{RobinsonA1966}. The ordered field ${}^{*}\mathbb{R}$ depends a
+\source{\cite[Notes and References to Chapter~2, pp.~42--43]{DiNassoGoldbringLupini2019};
+  \cite[Remark~2.34]{DiNassoGoldbringLupini2019}; \cite[p.~24]{DiNassoGoldbringLupini2019}}
+The ordered field ${}^{*}\mathbb{R}$ depends a
 priori on the ultrafilter $\mathcal{U}$; under the continuum hypothesis, the ultrapowers
 $\mathbb{R}^{\mathbb{N}}/\mathcal{U}$ and $\mathbb{R}^{\mathbb{N}}/\mathcal{V}$ are
 isomorphic ordered fields for any two nonprincipal ultrafilters $\mathcal{U}$ and
-$\mathcal{V}$ on $\mathbb{N}$ \cite[Remark~2.34]{DiNassoGoldbringLupini2019}. The
+$\mathcal{V}$ on $\mathbb{N}$. This is given here without proof. The
 ultrafilter must be nonprincipal: for the principal ultrafilter generated by $\{j\}$, every
 sequence $f$ is equivalent to the constant sequence with value $f(j)$, and the diagonal
-embedding is a bijection \cite[p.~24]{DiNassoGoldbringLupini2019}.
+embedding is a bijection.
 \end{remark}
+
+\history
+
+Leibniz argued that calculus with infinitely small quantities calls for ideal numbers with the same
+properties as the real numbers, but no such system was developed at the time, and the
+infinitesimals gave way to the theory of limits \cite[pp.~1--2]{RobinsonA1966}. Ordered systems of
+numbers with infinite and infinitesimal elements were studied for their own sake by Levi-Civita in
+1894 \cite{LeviCivita1894} and by Hahn in 1907 \cite{Hahn1907}, among others.
+
+The construction of Definition~\ref{def:hyperreals} arose outside logic. Hewitt studied the residue
+fields of rings of real-valued continuous functions in 1948 \cite{Hewitt1948}. Both the word
+hyper-real and the first ultrapower that gives such a field are due to that paper
+\cite{KatzLeichtnam2013}. \L{}o\'s proved in 1955 the theorem on ultraproducts \cite{Los1955} from
+which the transfer principle follows. In the same year Erd\H{o}s, Gillman and Henriksen showed
+that, under the continuum hypothesis, the fields $\mathbb{R}^{\mathbb{N}}/\mathcal{U}$ are
+isomorphic for all nonprincipal ultrafilters $\mathcal{U}$ \cite{ErdosGillmanHenriksen1955}, as
+stated in Remark~\ref{rem:hyperreals-history}. Schmieden and Laugwitz founded a calculus with
+infinitesimals in 1958 on sequences that are identified when they agree at all but finitely many
+places; these form a ring with zero divisors and not a field \cite{SchmiedenLaugwitz1958}.
+
+Robinson had the idea in the fall of 1960 to found analysis on infinitesimals by the methods of model theory
+\cite[Preface, p.~VII]{RobinsonA1966}, and published it in 1961 \cite{Robinson1961},
+\cite[Section~3.9, p.~88]{RobinsonA1966}. The name nonstandard analysis was chosen after the
+nonstandard models of arithmetic, whose existence Skolem had shown \cite{Skolem1934}. Robinson's
+book of 1966 \cite{RobinsonA1966} develops the subject from the compactness theorem. Luxemburg soon
+proposed the approach by ultrapowers, in lectures and in a paper of 1962 \cite{Luxemburg1962}. It
+is still one of the most common ways to present the subject
+\cite[Notes and References to Chapter~2, pp.~42--43]{DiNassoGoldbringLupini2019}.
+
+The text follows the book of Di Nasso, Goldbring and Lupini \cite{DiNassoGoldbringLupini2019}. The
+theorem on the standard part is \cite[Theorem~2.6 and its proof]{DiNassoGoldbringLupini2019},
+stated there for the hyperreal numbers. The rules of Propositions~\ref{prop:finite-elements},
+\ref{prop:archimedean-infinitesimals} and~\ref{prop:standard-part-rules} are in part exercises of
+that book \cite[Exercises~2.2, 2.3 and~2.7]{DiNassoGoldbringLupini2019}. The strict order is taken
+there as the basic relation. The book lists the properties of ${}^{*}\!A$ and ${}^{*}g$ that follow
+from Theorem~\ref{thm:transfer-principle}(1), and remarks that they essentially state the transfer
+principle \cite[Theorem~2.37 and the remark after it]{DiNassoGoldbringLupini2019}.
 
 % formalisation-note
 

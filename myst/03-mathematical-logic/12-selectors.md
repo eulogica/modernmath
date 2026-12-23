@@ -1,12 +1,10 @@
 (sec-selectors)=
 # Selectors, transversals and smoothness
 
-A smooth equivalence relation is one whose classes can be told apart by
-countably many Borel sets. A stronger property is to have a Borel selector,
-which picks a point in each class in a Borel way. This entry compares the two,
-following Kechris and Burgess, and collects the characterisations of
-smoothness, and of the relations above $E_0$, that the Glimm–Effros
-dichotomy yields.
+A smooth equivalence relation is one whose classes can be told apart by countably many Borel
+sets. A stronger property is to have a Borel selector, which picks a point in each class in a
+Borel way. This entry compares the two and collects the characterisations of smoothness, and of
+the relations above $E_0$, that the Glimm–Effros dichotomy yields.
 
 :::{prf:definition} Transversals and selectors
 :label: def-selector
@@ -14,14 +12,13 @@ dichotomy yields.
 Let $E$ be an equivalence relation on a set $X$. For $A\subseteq X$,
 $[A]_E=\{y\in X : \exists x\in A\ x\mathrel{E}y\}$ is the *saturation* of
 $A$; $A$ is *invariant* if $[A]_E=A$, and a *complete section* if
-$[A]_E=X$ (Definition 3.4.1 of {cite}`Gao2009`). A *transversal* for $E$ is a
+$[A]_E=X$. A *transversal* for $E$ is a
 set $T\subseteq X$ that meets every $E$-class in exactly one point, and a
 *selector* for $E$ is a map $s\colon X\to X$ such that $s(x)\mathrel{E}x$
-for all $x$ and $s(x)=s(y)$ whenever $x\mathrel{E}y$
-(Definition 3.4.3 of {cite}`Gao2009`). If $s$ is a Borel selector, then
+for all $x$ and $s(x)=s(y)$ whenever $x\mathrel{E}y$. If $s$ is a Borel selector, then
 $\{x : s(x)=x\}$ is a Borel transversal; if $E$ is Borel and $T$ is a Borel
 transversal, the map sending $x$ to the unique point of $T\cap[x]_E$ is a Borel
-selector (Section 3.4 of {cite}`Gao2009`).
+selector.
 :::
 
 :::{prf:proposition}
@@ -30,9 +27,8 @@ selector (Section 3.4 of {cite}`Gao2009`).
 Let $E$ be an equivalence relation on a Polish space $X$ whose classes are
 closed and such that the saturation of every open set is Borel. Then $E$ has a
 Borel selector. In particular, if $G$ is a Polish group and $X$ a Polish
-$G$-space in which every orbit is closed, then $E^X_G$ has a Borel selector
-(Proposition 3.4.6 of {cite}`Gao2009`). If moreover the saturation of every closed
-set is closed, then $X/G$ is Polish (Proposition 3.4.7 of {cite}`Gao2009`).
+$G$-space in which every orbit is closed, then $E^X_G$ has a Borel selector. If moreover the saturation of every closed
+set is closed, then $X/G$ is Polish.
 :::
 
 :::{prf:proposition}
@@ -40,10 +36,9 @@ set is closed, then $X/G$ is Polish (Proposition 3.4.7 of {cite}`Gao2009`).
 
 Let $E$ be an equivalence relation on a standard Borel space.
 
-1. If $E$ has a Borel selector, then $E$ is smooth
-   (Proposition 5.4.8 of {cite}`Gao2009`).
+1. If $E$ has a Borel selector, then $E$ is smooth.
 1. If $E$ is a closed equivalence relation on a Polish space, then $E$ is
-   smooth (Proposition 5.4.7 of {cite}`Gao2009`).
+   smooth.
 :::
 
 :::{prf:proof}
@@ -59,8 +54,7 @@ smooth by {prf:ref}`thm-isomorphism-theorem` and
 
 Let $E$ be an analytic equivalence relation on a standard Borel space $X$, and
 let $A,B\subseteq X$ be disjoint $E$-invariant analytic sets. Then there is an
-$E$-invariant Borel set $C$ with $A\subseteq C$ and $B\cap C=\emptyset$
-(Lemma 5.4.6 of {cite}`Gao2009`).
+$E$-invariant Borel set $C$ with $A\subseteq C$ and $B\cap C=\emptyset$.
 :::
 
 :::{prf:definition} Idealistic equivalence relations
@@ -70,24 +64,22 @@ An equivalence relation $E$ on a standard Borel space $X$ is *idealistic*
 if one can assign to each $E$-class $C$ a $\sigma$-ideal $I_C$ of subsets of
 $C$ with $C\notin I_C$, in such a way that for every Borel set
 $A\subseteq X\times X$ the set
-$\{x\in X : \{y\in[x]_E : (x,y)\in A\}\in I_{[x]_E}\}$ is Borel
-(Definition 5.4.9 of {cite}`Gao2009`). If $G$ is a Polish group and $X$ a Borel
-$G$-space, then $E^X_G$ is idealistic (Proposition 5.4.10 of {cite}`Gao2009`).
+$\{x\in X : \{y\in[x]_E : (x,y)\in A\}\in I_{[x]_E}\}$ is Borel. If $G$ is a Polish group and $X$ a Borel
+$G$-space, then $E^X_G$ is idealistic.
 :::
 
-:::{prf:theorem} Kechris
+:::{prf:theorem} Borel selectors of idealistic relations
 :label: thm-kechris-selector
 
 An equivalence relation on a standard Borel space has a Borel selector if and
-only if it is smooth and idealistic (Theorem 5.4.11 of {cite}`Gao2009`).
+only if it is smooth and idealistic.
 :::
 
-:::{prf:corollary} Burgess
+:::{prf:corollary} Borel selectors for smooth actions
 :label: cor-burgess-selector
 
 Let $G$ be a Polish group and $X$ a Borel $G$-space. If $E^X_G$ is smooth, then
-it has a Borel selector, and hence a Borel transversal
-(Corollary 5.4.12 of {cite}`Gao2009`).
+it has a Borel selector, and hence a Borel transversal.
 :::
 
 :::{prf:remark}
@@ -98,14 +90,12 @@ Borel transversal, since it is not smooth
 ({prf:ref}`prop-e0-not-smooth`).
 :::
 
-:::{prf:theorem} Becker–Kechris
+:::{prf:theorem} Meagre orbit equivalence relations with a dense orbit
 :label: thm-dense-orbit-e0
 
 Let $X$ be a Polish space and $G$ a group of homeomorphisms of $X$ such that
-$E^X_G$ is meagre and some orbit is dense. Then $E_0\sqsubseteq_cE^X_G$
-(Theorem 6.2.1 of {cite}`Gao2009`). Consequently, if $G$ is a Polish group and $X$ a
-nonempty Polish $G$-space with no $G_\delta$ orbit, then $E_0\sqsubseteq_cE^X_G$
-(Corollary 6.2.2 of {cite}`Gao2009`).
+$E^X_G$ is meagre and some orbit is dense. Then $E_0\sqsubseteq_cE^X_G$. Consequently, if $G$ is a Polish group and $X$ a
+nonempty Polish $G$-space with no $G_\delta$ orbit, then $E_0\sqsubseteq_cE^X_G$.
 :::
 
 :::{prf:theorem}
@@ -113,10 +103,9 @@ nonempty Polish $G$-space with no $G_\delta$ orbit, then $E_0\sqsubseteq_cE^X_G$
 
 Let $G$ be a Polish group and $X$ a Polish $G$-space in which every $G_\delta$
 orbit is $F_\sigma$. Then either every orbit is $G_\delta$, and $E^X_G$ is
-smooth, or $E_0\sqsubseteq_cE^X_G$ (Theorem 6.2.3 of {cite}`Gao2009`). Effros's
+smooth, or $E_0\sqsubseteq_cE^X_G$. The
 dichotomy for $F_\sigma$ orbit equivalence relations
-(compare {prf:ref}`cor-effros-dichotomy`) is a special case
-(Corollary 6.2.4 of {cite}`Gao2009`).
+(compare {prf:ref}`cor-effros-dichotomy`) is a special case.
 :::
 
 :::{prf:definition} Universally measurable sets
@@ -125,30 +114,29 @@ dichotomy for $F_\sigma$ orbit equivalence relations
 A subset of a standard Borel space $X$ is *universally measurable* if it is
 $\mu$-measurable for every $\sigma$-finite Borel measure $\mu$ on $X$, and a map
 $f\colon X\to Y$ into a standard Borel space is universally measurable if it is
-$\mu$-measurable for every such $\mu$. By a theorem of Lusin, analytic sets are
+$\mu$-measurable for every such $\mu$. Analytic sets are
 universally measurable, hence so is every set in the $\sigma$-algebra
-$\sigma(\boldsymbol{\Sigma}^1_1)$ generated by the analytic sets
-(Definition 6.4.1 of {cite}`Gao2009`; Theorem 2.53 of {cite}`Hjorth2000`). A map is
+$\sigma(\boldsymbol{\Sigma}^1_1)$ generated by the analytic sets. A map is
 $\sigma(\boldsymbol{\Sigma}^1_1)$-measurable if the preimage of every Borel set
-belongs to $\sigma(\boldsymbol{\Sigma}^1_1)$ (Section 6.4 of {cite}`Gao2009`).
+belongs to $\sigma(\boldsymbol{\Sigma}^1_1)$.
 :::
 
-:::{prf:theorem} Jankov–von Neumann
+:::{prf:theorem} Jankov–von Neumann uniformisation theorem
 :label: thm-jankov-von-neumann
 
 Let $X,Y$ be standard Borel spaces and $P\subseteq X\times Y$ an analytic set.
 There is a $\sigma(\boldsymbol{\Sigma}^1_1)$-measurable map $f$, defined on the
-projection of $P$ to $X$, with $(x,f(x))\in P$ for all $x$ in its domain
-(Theorem 6.4.3 of {cite}`Gao2009`). Hjorth states it for Polish $X$ and $Y$, with a
-uniformising map whose preimages of open sets have the Baire property and are
-universally measurable (Theorem 2.54 of {cite}`Hjorth2000`).
+projection of $P$ to $X$, with $(x,f(x))\in P$ for all $x$ in its domain. In particular, for Polish $X$ and $Y$
+there is a
+uniformising map for which the preimages of open sets have the Baire property and are
+universally measurable.
 :::
 
 :::{prf:theorem}
 :label: thm-smooth-characterisations
 
 Let $E$ be a Borel equivalence relation on a standard Borel space $X$. The
-following are equivalent (Theorem 6.4.4 of {cite}`Gao2009`).
+following are equivalent.
 
 1. $E$ is smooth.
 1. $E$ is closed in $X\times X$ for some Polish topology on $X$ that
@@ -167,10 +155,42 @@ following are equivalent (Theorem 6.4.4 of {cite}`Gao2009`).
 :label: thm-e0-characterisations
 
 Let $E$ be a Borel equivalence relation on a Polish space $X$. The following
-are equivalent (Theorem 6.4.5 of {cite}`Gao2009`).
+are equivalent.
 
 1. $E_0\sqsubseteq_cE$.
 1. $E_0\leq_BE$.
 1. There is a universally measurable reduction of $E_0$ to $E$.
 1. There is an $E$-nonatomic, $E$-ergodic Borel probability measure on $X$.
 :::
+
+% history
+
+The question how well one can choose a point in each section of a set was studied under the name
+uniformisation. Lusin, prompted by a remark of Hadamard, showed in 1930 that a Borel set in the
+plane can be uniformised by a coanalytic set {cite:p}`Lusin1930`. Lusin had proved in 1917 that
+analytic sets are measurable {cite:p}`Lusin1917`. Jankov, whose name is printed as Jankoff,
+proved in 1941 that an analytic set in the plane has a uniformisation with the Baire property,
+of a simple form in terms of analytic sets {cite:p}`Jankoff1941`. Von Neumann proved a
+measurable selection theorem in the paper on the reduction theory of rings of operators
+{cite:p}`vonNeumann1949`. The paper appeared in 1949, but the result was obtained before the war
+(Section 4E of {cite}`Moschovakis1980`). {prf:ref}`thm-jankov-von-neumann` bears the two names,
+as in the books of Gao (Theorem 6.4.3 of {cite}`Gao2009`) and Hjorth (Theorem 2.54 of
+{cite}`Hjorth2000`). In 1965 Kuratowski and Ryll-Nardzewski proved a general theorem on Borel
+selectors for maps whose values are closed sets {cite:p}`KuratowskiRyllNardzewski1965`.
+{prf:ref}`prop-closed-classes-selector` is of this kind, and Srivastava extended the statement
+in 1979 to classes that are $G_\delta$ {cite:p}`Srivastava1979`.
+
+For group actions, special cases of {prf:ref}`cor-burgess-selector` had been known and used in
+the theory of C*-algebras. Burgess proved the general case in 1979, with Vaught transforms
+{cite:p}`Burgess1979`. The abstract form is in a paper by Kechris of 1992 on countable sections,
+where a $\sigma$-ideal on each class takes the place of the group (Theorem 2.4 of
+{cite}`Kechris1992`). The word idealistic was introduced by Kechris and Louveau in 1997 (Section
+4 of {cite}`KechrisLouveau1997`). Their definition also requires the countable chain condition
+for the ideals, which {prf:ref}`def-idealistic` does not.
+
+{prf:ref}`thm-dense-orbit-e0` is due to Becker and Kechris (Theorem 3.4.5 of
+{cite}`BeckerKechris1996`). The equivalences with universally measurable maps, with measurable
+selectors and with ergodic measures in {prf:ref}`thm-smooth-characterisations` and
+{prf:ref}`thm-e0-characterisations` were stated by Harrington, Kechris and Louveau together with
+their dichotomy (Section 1 of {cite}`HKL1990`). The text follows Sections 3.4, 5.4, 6.2 and 6.4
+of Gao's book {cite:p}`Gao2009`.

@@ -13,13 +13,10 @@ $n\geq2$.
 
 The *space of left orders* $\mathrm{LO}(G)$ of a group $G$ is the set of
 subsets $P\subseteq G$ such that $PP\subseteq P$, $P\cap P^{-1}=\emptyset$ and
-$P\cup P^{-1}=G\setminus\{1\}$, that is, of positive cones of left orders
-(Definition 1.37 of {cite}`ClayRolfsen2016`), with the topology induced by the
+$P\cup P^{-1}=G\setminus\{1\}$, that is, of positive cones of left orders, with the topology induced by the
 product topology of the power set $2^G$. The subspace $\mathrm{O}(G)$ consists
 of the positive cones with $g^{-1}Pg\subseteq P$ for all $g$, those of
-bi-orders (Section 1.5.2 of {cite}`ClayRolfsen2016`). According to Clay and
-Rolfsen, the definition first appeared in work of Sikora
-(Section 1.5.2 of {cite}`ClayRolfsen2016`). The left orders of $G$ are the linear
+bi-orders. The left orders of $G$ are the linear
 orders of the set $G$ that are invariant under left multiplication; the
 notation $\mathrm{LO}$ is also used for the space of all linear orders of a
 set (compare {prf:ref}`def-lo`).
@@ -29,13 +26,11 @@ set (compare {prf:ref}`def-lo`).
 :label: prop-lo-compact
 
 $\mathrm{LO}(G)$ and $\mathrm{O}(G)$ are closed subsets of the power set of
-$G$, and therefore compact and totally disconnected
-(Theorem 1.32 and Problems 1.38 and 1.40 of {cite}`ClayRolfsen2016`). The sets of
+$G$, and therefore compact and totally disconnected. The sets of
 left orders in which finitely many given elements are positive form a basis of
-the topology (Problem 1.39 of {cite}`ClayRolfsen2016`). If $G$ is countable, with
+the topology. If $G$ is countable, with
 $G\setminus\{1\}=\{g_1,g_2,\dots\}$, then $d(<,<')=2^{-n}$, for the least $n$
-at which the two orders disagree on $g_n$, is a metric defining the topology
-(Problem 1.41 of {cite}`ClayRolfsen2016`).
+at which the two orders disagree on $g_n$, is a metric defining the topology.
 :::
 
 :::{prf:remark}
@@ -45,7 +40,7 @@ An order is isolated in $\mathrm{LO}(G)$ if and only if it is the only left
 order in which some finite set of elements are all positive. For a countable
 group $G$, the space $\mathrm{LO}(G)$ is metrisable, compact and totally
 disconnected, so, if it is non-empty, it is homeomorphic to the Cantor set if
-and only if it has no isolated points (Chapter 10 of {cite}`ClayRolfsen2016`).
+and only if it has no isolated points.
 :::
 
 :::{prf:proposition}
@@ -55,26 +50,20 @@ Every automorphism $\varphi$ of $G$ acts on $\mathrm{LO}(G)$ by the
 homeomorphism $P\mapsto\varphi(P)$, giving a homomorphism
 $\mathrm{Aut}(G)\to\mathrm{Homeo}(\mathrm{LO}(G))$. In particular $G$ acts by
 conjugation, $P\mapsto gPg^{-1}$, and the fixed points of this action are the
-bi-orders, so $\mathrm{O}(G)$ is closed and $\mathrm{Out}(G)$ acts on it
-(Section 10.1 and Problems 10.1 to 10.4 of {cite}`ClayRolfsen2016`). Clay and
-Rolfsen write these actions on the right, sending $P$ to $\varphi^{-1}(P)$,
+bi-orders, so $\mathrm{O}(G)$ is closed and $\mathrm{Out}(G)$ acts on it. Elsewhere these actions are written on the right, sending $P$ to $\varphi^{-1}(P)$,
 the positive cone of the order in which $x$ precedes $y$ when
-$\varphi(x)<\varphi(y)$, and to $g^{-1}Pg$ (Problems 10.1 and 10.3 of
-{cite}`ClayRolfsen2016`). With the discrete topology on $G$, the conjugation
+$\varphi(x)<\varphi(y)$, and to $g^{-1}Pg$. With the discrete topology on $G$, the conjugation
 action makes $\mathrm{LO}(G)$, when it is non-empty, a $G$-flow in the sense
 of {prf:ref}`def-flow`.
 :::
 
-:::{prf:theorem} Sikora
+:::{prf:theorem} Sikora's theorem
 :label: thm-sikora
 
 For $n\geq2$ the space $\mathrm{LO}(\mathbb{Z}^n)=\mathrm{O}(\mathbb{Z}^n)$
-has no isolated points, and is therefore homeomorphic to the Cantor set
-(Theorem 10.5 of {cite}`ClayRolfsen2016`). Clay and Rolfsen attribute the theorem
-to Sikora. More generally, $\mathrm{LO}(A)$ has no isolated points for every
-torsion-free abelian group $A$ of rank greater than one
-(Theorem 10.7 of {cite}`ClayRolfsen2016`), while a torsion-free abelian group of
-rank one has exactly two orders (Problem 10.10 of {cite}`ClayRolfsen2016`).
+has no isolated points, and is therefore homeomorphic to the Cantor set. More generally, $\mathrm{LO}(A)$ has no isolated points for every
+torsion-free abelian group $A$ of rank greater than one, while a torsion-free abelian group of
+rank one has exactly two orders.
 :::
 
 :::{prf:proof}
@@ -91,7 +80,7 @@ proper non-trivial convex subgroup $K$, and the order is the lexicographic
 order of {prf:ref}`prop-left-extensions` given by orders of
 $K\cong\mathbb{Z}^p$ and of $\mathbb{Z}^n/K\cong\mathbb{Z}^q$, with $p+q=n$;
 since $p$ or $q$ is at least $2$, induction on $n$ applies to the kernel or to
-the quotient (Theorem 10.5 and Problem 10.6 of {cite}`ClayRolfsen2016`).
+the quotient.
 :::
 
 :::{prf:example}
@@ -99,24 +88,21 @@ the quotient (Theorem 10.5 and Problem 10.6 of {cite}`ClayRolfsen2016`).
 
 For the Klein bottle group $K$, $\mathrm{LO}(K)$ is a discrete space with four
 points, and every orbit of the conjugation action has more than one point,
-since $K$ is not bi-orderable (Section 10.1 of {cite}`ClayRolfsen2016`).
+since $K$ is not bi-orderable.
 :::
 
 :::{prf:theorem}
 :label: thm-conradian-finite-or-uncountable
 
 If a group admits a Conradian left order, then it has either finitely many or
-uncountably many left orders (Theorem 10.29 of {cite}`ClayRolfsen2016`). Clay and
-Rolfsen cite Kopytov and Medvedev for this theorem
-(Theorem 10.29 of {cite}`ClayRolfsen2016`).
+uncountably many left orders.
 :::
 
-:::{prf:theorem} Linnell
+:::{prf:theorem} The number of left orders
 :label: thm-linnell
 
 Every left-orderable group has either finitely many or uncountably many left
-orders (Theorem 10.38 of {cite}`ClayRolfsen2016`). Clay and Rolfsen attribute the
-theorem to Linnell.
+orders.
 :::
 
 :::{prf:proof}
@@ -129,5 +115,32 @@ stabiliser of finite index, on which it restricts to a bi-order, so it is
 Conradian by {prf:ref}`cor-bi-conradian`, and
 {prf:ref}`thm-conradian-finite-or-uncountable` applies. If $M$ is infinite, it
 has no isolated points, and a non-empty compact Hausdorff space without
-isolated points is uncountable (Theorem 10.38 of {cite}`ClayRolfsen2016`).
+isolated points is uncountable.
 :::
+
+% history
+
+Sikora introduced the topology on the set of left orders in a paper published in 2004, for
+semigroups as well as for groups {cite:p}`Sikora2004`. The paper shows that the space of left
+orders of a countable group is compact and totally disconnected, that the bi-orders form a
+closed subset, and that the orders of $\mathbb{Z}^n$ form a Cantor set for $n\geq2$. It uses the
+topology for a new proof that universal Gröbner bases exist. According to Clay and Rolfsen, the
+definition first appeared there (Section 1.5.2 of {cite}`ClayRolfsen2016`). Navas also calls the
+paper the first reference for the idea, which Navas had learned from Ghys {cite:p}`Navas2010`.
+Sikora also conjectured that the orders of a free group of finite rank at least two form a
+Cantor set. Navas gave a proof with actions on the line in 2010, and credits an earlier proof,
+in another context, to McCleary {cite:p}`Navas2010`.
+
+The action of a group on its space of orders was used by Morris in 2006, together with ideas of
+ergodic theory, to prove that every amenable left-orderable group is locally indicable
+{cite:p}`Morris2006`.
+
+For the number of orders, Clay and Rolfsen cite the book of Kopytov and Medvedev of 1996 in the
+case of groups with a Conradian order, {prf:ref}`thm-conradian-finite-or-uncountable`
+(Proposition 5.2.5 of {cite}`KopytovMedvedev1996`). Linnell proved the general case,
+{prf:ref}`thm-linnell`, in a paper of 2011 {cite:p}`Linnell2011`, and Navas gave another proof
+{cite:p}`Navas2010`. Nothing similar holds for bi-orders, as there are groups with a countably
+infinite set of them; Sikora already mentions such examples (Section 2 of {cite}`Sikora2004`).
+
+The text follows the first and the tenth chapters of the book of Clay and Rolfsen
+{cite:p}`ClayRolfsen2016`, who write the actions of {prf:ref}`prop-lo-actions` on the right.

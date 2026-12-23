@@ -7,7 +7,7 @@ sets, trees and sequences of finite sets; and, in the sub-area 05Dxx Extremal co
 Hindman's theorem on finite sums and products (Section~\ref{sec:hindman-theorem}),
 the Hales--Jewett theorem with van der Waerden's theorem on arithmetic progressions
 (Section~\ref{sec:hales-jewett-theorem}), and Hall's marriage theorem with Rado's selection
-principle and the theorem of De Bruijn and Erdős on colourings of infinite graphs
+principle and the De Bruijn--Erdős theorem on colourings of infinite graphs
 (Section~\ref{sec:hall-marriage-theorem}). Permanent tags assigned in this area begin with L.
 
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary
@@ -17,13 +17,26 @@ with its sub-areas and subjects. Trees on which groups act are treated in
 Section~\ref{sec:groups-acting-on-trees}, in the area of group theory, and trees of finite
 sequences in Section~\ref{sec:sequence-spaces}, in the area of general topology. The
 semigroups of ultrafilters that are used for Hindman's theorem are treated in
-Section~\ref{sec:ultrafilter-semigroups}, in the area of topological groups. The folders
-and files of Mathlib on the subjects of this area are listed below.
+Section~\ref{sec:ultrafilter-semigroups}, in the area of topological groups.
+
+\history
+
+Infinite graphs were introduced by Dénes Kőnig in 1916, in a paper on graphs and their
+applications to determinants and to set theory \cite{Koenig1916}. The infinity lemma, which passes from the finite to the
+infinite, appeared in a paper of 1926 \cite{Koenig1926} and is the subject of one of 1927, which applies it to covering
+theorems, to the colouring of infinite maps, to lines of descent and to games such as chess \cite{Koenig1927}. Its history is told in
+Section~\ref{sec:koenig-infinity-lemma}.
+
+Hall's marriage theorem was found by Philip Hall in 1935 for finitely many sets \cite{Hall1935}. In 1927
+van der Waerden proved his theorem on arithmetic progressions \cite{VanDerWaerden1927}, which Hales and Jewett derived in
+1963 from a theorem on words \cite{HalesJewett1963}. Hindman's theorem on finite sums is from 1974
+\cite{Hindman1974}. The histories of these theorems are told in Sections~\ref{sec:hall-marriage-theorem},
+\ref{sec:hales-jewett-theorem} and~\ref{sec:hindman-theorem}.
+
+% formalisation-note
 
 % begin mathlib (msc/tools/mathlib.py)
-\subsection*{Mathlib in this area}
-
-Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned (\href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52}{\texttt{9a422c5}}). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
+\textbf{Mathlib in this area.} Mathlib, the community library of formalised mathematics for the Lean theorem prover, treats the subjects of this area in the folders and files below, at the commit to which the formal links of ModernMath are pinned (\href{https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52}{\texttt{9a422c5}}). Each is listed under the most specific class of MSC2020 that it fits, and links to its source; each class links to its page in the tree of ModernMath. Folder links provide navigation to material whose contents may span several MSC classes; they do not assign every contained file to one class. More specific descendant links and links from different classes may also be listed.
 
 {\sloppy
 \begin{itemize}

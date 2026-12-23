@@ -12,7 +12,7 @@ with these properties is the system of neighbourhood filters of exactly one
 topology ({prf:ref}`prop-neighbourhood-axioms`
 and {prf:ref}`prop-topology-from-neighbourhoods`), so that a topology can be given by
 its open sets, by its closed sets ({prf:ref}`prop-open-closed-sets`) or by
-its neighbourhoods. The treatment follows Chapter I, §1 of {cite}`Bourbaki1989`.
+its neighbourhoods.
 
 This entry contains the properties of open, closed and clopen sets
 ({prf:ref}`prop-open-closed-sets`), the description of open sets and of
@@ -39,13 +39,11 @@ $A\subseteq X$, $X\setminus A$ is the complement of $A$ in $X$.
 A *topology* on a set $X$ is a set $\mathcal{T}$ of subsets of $X$ such that
 the union of every family of sets of $\mathcal{T}$ belongs to $\mathcal{T}$, and the
 intersection of every finite family of sets of $\mathcal{T}$ belongs to
-$\mathcal{T}$ (Chapter I, §1, no. 1, Definition 1 of {cite}`Bourbaki1989`). The sets of
+$\mathcal{T}$. The sets of
 $\mathcal{T}$ are the *open* sets of the topology. A *topological space*
-is a set with a topology, and its elements are its *points*
-(Chapter I, §1, no. 1, Definition 2 of {cite}`Bourbaki1989`). The union of the empty
+is a set with a topology, and its elements are its *points*. The union of the empty
 family is $\emptyset$ and the intersection of the empty family is $X$, so both are
-open. A subset of $X$ is *closed* if its complement is open
-(Chapter I, §1, no. 4, Definition 7 of {cite}`Bourbaki1989`), and *clopen* if it is
+open. A subset of $X$ is *closed* if its complement is open, and *clopen* if it is
 both open and closed.
 :::
 
@@ -57,8 +55,7 @@ Let $X$ be a topological space.
 1. The sets $\emptyset$ and $X$ are open, the intersection of finitely many open
    sets is open, and the union of any family of open sets is open.
 1. The sets $\emptyset$ and $X$ are closed, the union of finitely many closed sets
-   is closed, and the intersection of any family of closed sets is closed
-   (Chapter I, §1, no. 4 of {cite}`Bourbaki1989`).
+   is closed, and the intersection of any family of closed sets is closed.
 1. A set is open if and only if its complement is closed. The sets $\emptyset$ and
    $X$ are clopen, and the complement of a clopen set and the union and the
    intersection of two clopen sets are clopen.
@@ -75,7 +72,7 @@ The first part is the definition, applied to the empty family, to finite familie
 and to arbitrary families. The second follows by taking complements, since
 $X\setminus\bigcup_iU_i=\bigcap_i(X\setminus U_i)$ and
 $X\setminus\bigcap_iU_i=\bigcup_i(X\setminus U_i)$ for every family $(U_i)$ of subsets
-of $X$ (Chapter I, §1, no. 4 of {cite}`Bourbaki1989`). In the third part, the first
+of $X$. In the third part, the first
 statement holds because $X\setminus(X\setminus A)=A$, and the others follow from the
 first two parts. For the last part, the complements of the sets of $\mathcal{C}$
 include $Y\setminus\emptyset=Y$, the intersection $(Y\setminus C)\cap(Y\setminus D)
@@ -91,21 +88,18 @@ sets are their complements; hence it is unique.
 
 Let $X$ be a topological space and $A\subseteq X$. A *neighbourhood* of $A$ is a
 subset of $X$ that contains an open set containing $A$, and a neighbourhood of a
-point $x\in X$ is a neighbourhood of $\{x\}$
-(Chapter I, §1, no. 2, Definition 4 of {cite}`Bourbaki1989`). The set of neighbourhoods
+point $x\in X$ is a neighbourhood of $\{x\}$. The set of neighbourhoods
 of $A$ is denoted $\mathcal{N}(A)$, and the set $\mathcal{N}(x)=\mathcal{N}(\{x\})$ is
 the *neighbourhood filter* of $x$. A property of the points of $X$ holds
 *near* $x$ if the set of the points that have it is a neighbourhood of $x$. A
 *fundamental system of neighbourhoods* of $x$ (or of $A$) is a set
 $\mathcal{B}$ of neighbourhoods of $x$ (or of $A$) such that every neighbourhood of
-$x$ (or of $A$) contains a set of $\mathcal{B}$
-(Chapter I, §1, no. 3, Definition 5 of {cite}`Bourbaki1989`).
+$x$ (or of $A$) contains a set of $\mathcal{B}$.
 
 For $A\subseteq X$ and $x\in X$, the *neighbourhood filter of $x$ within $A$*
 is the set $\mathcal{N}_A(x)$ of the subsets of $X$ that contain $V\cap A$ for some
 $V\in\mathcal{N}(x)$. The sets $V\cap A$ with $V\in\mathcal{N}(x)$ are the traces on
-$A$ of the neighbourhoods of $x$, with which Bourbaki defines limits relative to $A$
-(Chapter I, §7, no. 5 of {cite}`Bourbaki1989`).
+$A$ of the neighbourhoods of $x$.
 :::
 
 :::{prf:proposition} Neighbourhoods and open sets
@@ -115,8 +109,7 @@ Let $X$ be a topological space, $A\subseteq X$ and $x\in X$.
 
 1. A subset of $X$ is a neighbourhood of $A$ if and only if it is a neighbourhood
    of every point of $A$. In particular, a subset of $X$ is open if and only if it is
-   a neighbourhood of each of its points
-   (Chapter I, §1, no. 2, Proposition 1 of {cite}`Bourbaki1989`).
+   a neighbourhood of each of its points.
 1. The open sets that contain $x$ form a fundamental system of neighbourhoods
    of $x$, and the open sets that contain $A$ form a fundamental system of
    neighbourhoods of $A$.
@@ -130,8 +123,7 @@ point of $A$, and let $U$ be the union of the open sets contained in $V$. Then $
 open and $U\subseteq V$, and every point of $A$ belongs to an open set contained in
 $V$, so $A\subseteq U$ and $V$ is a neighbourhood of $A$. With $A=V$ this shows that a
 set that is a neighbourhood of each of its points contains an open set containing
-itself, and so is open; an open set is a neighbourhood of each of its points
-(Chapter I, §1, no. 2 of {cite}`Bourbaki1989`). The second part is the definition of a
+itself, and so is open; an open set is a neighbourhood of each of its points. The second part is the definition of a
 neighbourhood.
 :::
 
@@ -139,7 +131,7 @@ neighbourhood.
 :label: prop-neighbourhood-axioms
 
 Let $X$ be a topological space and $x\in X$. Then $\mathcal{N}(x)$ has the following
-properties (Chapter I, §1, no. 2 of {cite}`Bourbaki1989`).
+properties.
 
 - $(V_{\mathrm{I}})$ Every subset of $X$ that contains a set of $\mathcal{N}(x)$
    belongs to $\mathcal{N}(x)$.
@@ -163,7 +155,7 @@ $x$ ({prf:ref}`prop-open-closed-sets`). For the fourth, let $W$ be an open set
 with $x\in W\subseteq V$; then $V$ is a neighbourhood of every point of $W$
 ({prf:ref}`prop-neighbourhoods`). By $(V_{\mathrm{I}})$, the existence of such
 a $W$ is equivalent to the set of the points $y$ with $V\in\mathcal{N}(y)$ being a
-neighbourhood of $x$ (Chapter I, §1, no. 2 of {cite}`Bourbaki1989`). By
+neighbourhood of $x$. By
 $(V_{\mathrm{I}})$ and $(V_{\mathrm{II}})$, $\mathcal{N}(x)$ is a filter, which is
 proper by $(V_{\mathrm{III}})$. The set $\mathcal{N}_A(x)$ is closed under supersets,
 and it is closed under finite intersections because $(V\cap A)\cap(V'\cap
@@ -179,8 +171,7 @@ Let $X$ be a set, and for each $x\in X$ let $\mathcal{V}(x)$ be a set of subsets
 $X$ with the properties $(V_{\mathrm{I}})$ to $(V_{\mathrm{IV}})$ of
 {prf:ref}`prop-neighbourhood-axioms`, with $\mathcal{V}$ in place of
 $\mathcal{N}$. Then there is exactly one topology on $X$ in which, for every $x\in X$,
-the neighbourhoods of $x$ are the sets of $\mathcal{V}(x)$
-(Chapter I, §1, no. 2, Proposition 2 of {cite}`Bourbaki1989`). Its open sets are the sets
+the neighbourhoods of $x$ are the sets of $\mathcal{V}(x)$. Its open sets are the sets
 $U\subseteq X$ such that $U\in\mathcal{V}(x)$ for every $x\in U$. In particular, two
 topologies on $X$ in which every point has the same neighbourhoods are equal.
 :::
@@ -197,8 +188,7 @@ and let $U$ be the set of the points $y$ with $V\in\mathcal{V}(y)$. Then $x\in U
 and $U\subseteq V$ by $(V_{\mathrm{III}})$. If $y\in U$, then by $(V_{\mathrm{IV}})$
 there is $W\in\mathcal{V}(y)$ such that $V\in\mathcal{V}(z)$ for every $z\in W$, that
 is, $W\subseteq U$; so $U\in\mathcal{V}(y)$ by $(V_{\mathrm{I}})$. Hence
-$U\in\mathcal{O}$, and $V$ is a neighbourhood of $x$ for $\mathcal{O}$
-(Chapter I, §1, no. 2, proof of Proposition 2 of {cite}`Bourbaki1989`).
+$U\in\mathcal{O}$, and $V$ is a neighbourhood of $x$ for $\mathcal{O}$.
 :::
 
 :::{prf:definition} Interior, closure, frontier
@@ -210,12 +200,10 @@ points are the *interior points* of $A$. The *closure* $\overline{A}$ of $A$
 is the intersection of the closed sets that contain $A$, and its points are the
 points *adherent* to $A$. The *frontier* of $A$ is
 $\partial A=\overline{A}\setminus\operatorname{int}(A)$, and the *exterior* of $A$
-is $\operatorname{int}(X\setminus A)$. Bourbaki defines an interior point of $A$ as a
-point of which $A$ is a neighbourhood, the closure of $A$ as the set of the points
-every neighbourhood of which meets $A$, and the frontier of $A$ as the set of the
-points that are adherent to both $A$ and $X\setminus A$
-(Chapter I, §1, no. 6, Definitions 9–11 of {cite}`Bourbaki1989`), and these descriptions
-agree with the definitions given here (see also {prf:ref}`prop-interior`,
+is $\operatorname{int}(X\setminus A)$. Equivalently, an interior point of $A$ is a
+point of which $A$ is a neighbourhood, the closure of $A$ is the set of the points
+every neighbourhood of which meets $A$, and the frontier of $A$ is the set of the
+points that are adherent to both $A$ and $X\setminus A$ (see also {prf:ref}`prop-interior`,
 {prf:ref}`prop-closure` and {prf:ref}`prop-frontier`).
 :::
 
@@ -233,7 +221,7 @@ Let $X$ be a topological space and $A,B\subseteq X$.
    $\operatorname{int}(X)=X$ and $\operatorname{int}(\emptyset)=\emptyset$.
 1. A point $x\in X$ belongs to $\operatorname{int}(A)$ if and only if $A$ is a
    neighbourhood of $x$, and $A$ is a neighbourhood of $B$ if and only if
-   $B\subseteq\operatorname{int}(A)$ (Chapter I, §1, no. 6 of {cite}`Bourbaki1989`).
+   $B\subseteq\operatorname{int}(A)$.
 
 :::
 
@@ -249,7 +237,7 @@ and $\emptyset$ are open. In the fourth, $x\in\operatorname{int}(A)$ if and only
 $x$ lies in an open set contained in $A$, that is, if and only if $A$ is a
 neighbourhood of $x$; and $A$ is a neighbourhood of $B$ if and only if it is a
 neighbourhood of every point of $B$ ({prf:ref}`prop-neighbourhoods`), that is,
-$B\subseteq\operatorname{int}(A)$ (Chapter I, §1, no. 6 of {cite}`Bourbaki1989`).
+$B\subseteq\operatorname{int}(A)$.
 :::
 
 :::{prf:proposition} Closure
@@ -268,8 +256,7 @@ Let $X$ be a topological space and $A,B\subseteq X$.
    complement of $\operatorname{int}(A)$ is $\overline{X\setminus A}$.
 1. For $x\in X$, the following are equivalent: $x\in\overline{A}$; every
    neighbourhood of $x$ meets $A$; every open set containing $x$ meets $A$.
-1. If $A$ is open, then $A\cap\overline{B}\subseteq\overline{A\cap B}$
-   (Chapter I, §1, no. 6, Proposition 5 of {cite}`Bourbaki1989`).
+1. If $A$ is open, then $A\cap\overline{B}\subseteq\overline{A\cap B}$.
 
 :::
 
@@ -280,15 +267,13 @@ first statement of the fourth part, and the second follows by applying it to
 $X\setminus A$. Through these formulae, the first three parts are
 {prf:ref}`prop-interior` applied to complements: for instance
 $X\setminus\overline{A\cup B}=\operatorname{int}((X\setminus A)\cap(X\setminus B))=
-\operatorname{int}(X\setminus A)\cap\operatorname{int}(X\setminus B)$
-(Chapter I, §1, no. 6 of {cite}`Bourbaki1989`). For the fifth part, $x\notin\overline{A}$
+\operatorname{int}(X\setminus A)\cap\operatorname{int}(X\setminus B)$. For the fifth part, $x\notin\overline{A}$
 if and only if $x\in\operatorname{int}(X\setminus A)$, that is, if and only if
 $X\setminus A$ is a neighbourhood of $x$ ({prf:ref}`prop-interior`), or
 equivalently some neighbourhood, or some open set, containing $x$ does not meet $A$.
 For the last part, let $x\in A\cap\overline{B}$ and let $V$ be a neighbourhood of $x$.
 Since $A$ is open, $V\cap A$ is a neighbourhood of $x$, so it meets $B$; hence $V$
-meets $A\cap B$, and $x\in\overline{A\cap B}$ by the fifth part
-(Chapter I, §1, no. 6, proof of Proposition 5 of {cite}`Bourbaki1989`).
+meets $A\cap B$, and $x\in\overline{A\cap B}$ by the fifth part.
 :::
 
 :::{prf:proposition} Frontier
@@ -302,8 +287,7 @@ Let $X$ be a topological space and $A\subseteq X$.
 1. The set $\partial A$ is closed, and $\partial(X\setminus A)=\partial A$.
 1. The sets $\operatorname{int}(A)$, $\partial A$ and $\operatorname{int}(X\setminus
    A)$ are pairwise disjoint and their union is $X$, and
-   $\overline{A}=\operatorname{int}(A)\cup\partial A$
-   (Chapter I, §1, no. 6 of {cite}`Bourbaki1989`).
+   $\overline{A}=\operatorname{int}(A)\cup\partial A$.
 1. The set $A$ is closed if and only if $\partial A\subseteq A$.
 
 :::
@@ -329,8 +313,7 @@ $\overline{A}=\operatorname{int}(A)\cup\partial A\subseteq A$, so $A$ is closed.
 :::{prf:definition} Dense set
 :label: def-dense
 
-A subset $A$ of a topological space $X$ is *dense* in $X$ if $\overline{A}=X$
-(Chapter I, §1, no. 6, Definition 12 of {cite}`Bourbaki1989`). A map $f$ from a set into
+A subset $A$ of a topological space $X$ is *dense* in $X$ if $\overline{A}=X$. A map $f$ from a set into
 $X$ has *dense range* if its image is dense in $X$.
 :::
 
@@ -339,8 +322,7 @@ $X$ has *dense range* if its image is dense in $X$.
 
 Let $X$ be a topological space and $A\subseteq X$.
 
-1. The set $A$ is dense if and only if every nonempty open subset of $X$ meets $A$
-   (Chapter I, §1, no. 6, Definition 12 of {cite}`Bourbaki1989`), and if and only if
+1. The set $A$ is dense if and only if every nonempty open subset of $X$ meets $A$, and if and only if
    $\operatorname{int}(X\setminus A)=\emptyset$.
 1. The set $X$ is dense, and every set that contains a dense set is dense.
 1. If $U$ is a dense open set and $D$ is a dense set, then $U\cap D$ is dense.
@@ -355,6 +337,37 @@ the closure. For the third, the last part of {prf:ref}`prop-closure` gives
 $U=U\cap\overline{D}\subseteq\overline{U\cap D}$, so
 $X=\overline{U}\subseteq\overline{U\cap D}$.
 :::
+
+% history
+
+Limit points, closed sets, dense sets and frontiers were first studied for sets of points of
+Euclidean spaces, by Cantor in papers of the years 1879 to 1884 (notes to Sections 1.1 and 1.3
+of {cite}`Engelking1989`). How open and closed sets and limit points came to be basic notions,
+first of analysis and then of topology, is the subject of an article by G. H. Moore
+{cite:p}`Moore2008`. In 1906 Fréchet passed to abstract sets, and took the limits of sequences
+as given {cite:p}`Frechet1906`. Riesz started instead from the accumulation points of sets, in
+1907 {cite:p}`Riesz1907` and in an address of 1908 {cite:p}`Riesz1909`.
+
+Topological spaces are due to Hausdorff, who developed their theory in Chapters VII to IX of the
+book of 1914 from four axioms on the neighbourhoods of points (Chapter VII, §1, p. 213 of
+{cite}`Hausdorff1914`). A neighbourhood is there what is now an open neighbourhood, and the last
+of the axioms requires distinct points to have disjoint neighbourhoods
+([](#sec-hausdorff-spaces)). Hilbert had described the plane by neighbourhoods in 1902, and Weyl
+the Riemann surfaces in 1913 (notes to Section 1.1 of {cite}`Engelking1989`). In 1922 Kuratowski
+derived the theory from four properties of the closure {cite:p}`Kuratowski1922Closure`; they are
+among those of {prf:ref}`prop-closure`, and separation of points is not one of them. Tietze took
+the open sets as the fundamental notion in 1923 {cite:p}`Tietze1923`, and in 1925 Alexandroff
+stated the axioms for them in the form of {prf:ref}`def-topological-space`
+{cite:p}`Alexandroff1925`, as Reitberger recounts (Section 5 of {cite}`Reitberger1997`).
+
+The text follows Bourbaki (Chapter I, §1 of {cite}`Bourbaki1989`), whose first edition appeared
+in 1940 {cite:p}`Bourbaki1940`. There a neighbourhood need not be open, so that the
+neighbourhoods of a point form a filter, and the properties $(V_{\mathrm{I}})$ to
+$(V_{\mathrm{IV}})$ of {prf:ref}`prop-neighbourhood-axioms` take the place of the axioms of
+Hausdorff (Chapter I, Historical Note, p. 166 of {cite}`Bourbaki1989`). Bourbaki defines
+interior points, closures and frontiers by neighbourhoods, as at the end of
+{prf:ref}`def-interior-closure`, and limits relative to a subset $A$ by the traces on $A$ of
+neighbourhoods (Chapter I, §7, no. 5 of {cite}`Bourbaki1989`).
 
 % formalisation-note
 

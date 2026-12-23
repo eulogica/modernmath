@@ -11,10 +11,12 @@ No separation axiom is assumed unless it is stated. Accumulation points, preperf
 :label: def-cantor-bendixson-derivative
 
 Let $X$ be a topological space and $A\subseteq X$. The *Cantor–Bendixson derivatives* $A^{(\alpha)}$ of $A$, for ordinals $\alpha$, are defined by transfinite recursion:
+
 $$
 A^{(0)}=A,\qquad A^{(\alpha+1)}=A^{(\alpha)}\cap\bigl(A^{(\alpha)}\bigr)',\qquad A^{(\lambda)}=\bigcap_{\alpha<\lambda}A^{(\alpha)},
 $$
-for every ordinal $\alpha$ and every limit ordinal $\lambda$. So $A^{(\alpha+1)}$ is the set of limit points of the subspace $A^{(\alpha)}$, and $A^{(\alpha)}\setminus A^{(\alpha+1)}$ is the set of its isolated points. For $A=X$ these are the derivatives of Definition 6.10 of {cite}`Kechris1995`.
+
+for every ordinal $\alpha$ and every limit ordinal $\lambda$. So $A^{(\alpha+1)}$ is the set of limit points of the subspace $A^{(\alpha)}$, and $A^{(\alpha)}\setminus A^{(\alpha+1)}$ is the set of its isolated points.
 :::
 
 The sets $A^{(\alpha)}$ depend only on the subspace $A$, and not on the space $X$ that contains it.
@@ -46,7 +48,7 @@ is an open neighbourhood $U$ of $x$ with $U\cap C=\{x\}$. Then $U\cap C'\subsete
 :label: def-perfect-kernel
 
 Let $X$ be a topological space and $A\subseteq X$. The *perfect kernel* $\mathrm{K}(A)$ of $A$ is the intersection of all derivatives $A^{(\alpha)}$. By {prf:ref}`prop-cantor-bendixson-derivatives`(4) there is an ordinal $\alpha$ with $A^{(\alpha)}=A^{(\alpha+1)}$, and then $\mathrm{K}(A)=A^{(\alpha)}$. The least ordinal $\alpha$ with
-this property is the *Cantor–Bendixson rank* of $A$. For Polish spaces see Definitions 6.7 and 6.12 of {cite}`Kechris1995`.
+this property is the *Cantor–Bendixson rank* of $A$.
 :::
 
 :::{prf:theorem} The perfect kernel
@@ -54,8 +56,10 @@ this property is the *Cantor–Bendixson rank* of $A$. For Polish spaces see Def
 
 Let $X$ be a topological space and $A,B\subseteq X$.
 
-1. The perfect kernel $\mathrm{K}(A)$ is the largest preperfect subset of $A$: it is preperfect, and every preperfect subset of $A$ is contained in $\mathrm{K}(A)$. That there is a largest preperfect subset is contained in Problem 1.7.10 of {cite}`Engelking1989`.
-1. If $A\subseteq B$, then $\mathrm{K}(A)\subseteq\mathrm{K}(B)$. Moreover $\mathrm{K}(\mathrm{K}(A))=\mathrm{K}(A)$ and $\mathrm{K}(\emptyset)=\emptyset$.
+1. The perfect kernel $\mathrm{K}(A)$ is the largest preperfect subset of $A$: it is preperfect,
+   and every preperfect subset of $A$ is contained in $\mathrm{K}(A)$.
+1. If $A\subseteq B$, then $\mathrm{K}(A)\subseteq\mathrm{K}(B)$. Moreover
+   $\mathrm{K}(\mathrm{K}(A))=\mathrm{K}(A)$ and $\mathrm{K}(\emptyset)=\emptyset$.
 1. If $A$ is closed, $\mathrm{K}(A)$ is the largest perfect subset of $A$.
 
 :::
@@ -77,11 +81,10 @@ Let $X$ be a second countable space and $A\subseteq X$.
 1. The Cantor–Bendixson rank of $A$ is a countable ordinal, and $A\setminus\mathrm{K}(A)$ is countable.
 1. If $X$ is a Polish space, $\mathrm{K}(X)$ is the perfect set $P$ of {prf:ref}`thm-cantor-bendixson`. So $X$ is countable if and only if $\mathrm{K}(X)=\emptyset$.
 
-For $A=X$ and Polish spaces $X$ this is Theorem 6.11 of {cite}`Kechris1995`.
 :::
 
 :::{prf:proof}
-(1) We follow the proofs of Theorems 6.9 and 6.11 of {cite}`Kechris1995`. Subspaces of $X$ are second countable ({prf:ref}`prop-second-countable`(3)), and the derivatives of $A$ depend only on the subspace $A$. So we may assume that $A=X$. Let $(U_n)_{n\in\mathbb{N}}$ be a sequence of open sets that form a base of $X$, and let $\rho$ be the
+(1) Subspaces of $X$ are second countable ({prf:ref}`prop-second-countable`(3)), and the derivatives of $A$ depend only on the subspace $A$. So we may assume that $A=X$. Let $(U_n)_{n\in\mathbb{N}}$ be a sequence of open sets that form a base of $X$, and let $\rho$ be the
 Cantor–Bendixson rank of $X$. By {prf:ref}`prop-cantor-bendixson-derivatives`(4) we have $X^{(\alpha)}\neq X^{(\alpha+1)}$ for all $\alpha<\rho$.
 
 Let $x\in X\setminus\mathrm{K}(X)$, and let $\beta$ be the least ordinal with $x\notin X^{(\beta)}$. By definition $\beta$ is not $0$ and not a limit ordinal. So $\beta=\alpha+1$, and $x$ is an isolated point of $X^{(\alpha)}$, where $\alpha<\rho$. Let $n(x)$ be a number with $U_{n(x)}\cap X^{(\alpha)}=\{x\}$. We show that the map
@@ -95,7 +98,7 @@ countable by (1).
 :::{prf:definition} Scattered set, scattered space
 :label: def-scattered-space
 
-A subset $A$ of a topological space $X$ is *scattered* if $\emptyset$ is the only preperfect subset of $A$, that is, if every nonempty set $B\subseteq A$ has a point that is isolated in the subspace $B$ (Problem 1.7.10 of {cite}`Engelking1989`). The space $X$ is *scattered* if the set $X$ is.
+A subset $A$ of a topological space $X$ is *scattered* if $\emptyset$ is the only preperfect subset of $A$, that is, if every nonempty set $B\subseteq A$ has a point that is isolated in the subspace $B$. The space $X$ is *scattered* if the set $X$ is.
 :::
 
 :::{prf:proposition} Scattered sets
@@ -103,10 +106,13 @@ A subset $A$ of a topological space $X$ is *scattered* if $\emptyset$ is the onl
 
 Let $X$ be a topological space and $A\subseteq X$.
 
-1. $A$ is scattered if and only if $\mathrm{K}(A)=\emptyset$, and if and only if $A^{(\alpha)}=\emptyset$ for some ordinal $\alpha$.
+1. $A$ is scattered if and only if $\mathrm{K}(A)=\emptyset$, and if and only if
+   $A^{(\alpha)}=\emptyset$ for some ordinal $\alpha$.
 1. Subsets of scattered sets are scattered, and discrete subsets of $X$ are scattered.
-1. There is exactly one pair of disjoint sets $P,S\subseteq X$ with $X=P\cup S$ such that $P$ is perfect and $S$ is scattered, namely $P=\mathrm{K}(X)$ and $S=X\setminus\mathrm{K}(X)$. The existence is Problem 1.7.10 of {cite}`Engelking1989`.
-1. If $X$ is second countable, every scattered subset of $X$ is countable. If $X$ is completely metrizable, every countable closed subset of $X$ is scattered.
+1. There is exactly one pair of disjoint sets $P,S\subseteq X$ with $X=P\cup S$ such that $P$ is
+   perfect and $S$ is scattered, namely $P=\mathrm{K}(X)$ and $S=X\setminus\mathrm{K}(X)$.
+1. If $X$ is second countable, every scattered subset of $X$ is countable. If $X$ is completely
+   metrizable, every countable closed subset of $X$ is scattered.
 
 :::
 
@@ -130,6 +136,35 @@ Let $X$ be a topological space and $A\subseteq X$.
 1. For $A=[0,1]\cup\mathbb{Z}\subseteq\mathbb{R}$ we have $A^{(1)}=[0,1]=\mathrm{K}(A)$, and the rank is $1$.
 
 :::
+
+% history
+
+Cantor iterated the step from a set to its derived set in 1872, finitely many times
+{cite:p}`Cantor1872`, and later along the ordinal numbers. The iterated derived sets were used
+in 1883 in the study of the closed sets, to which the correction by Bendixson
+{cite:p}`Bendixson1883` and Cantor's paper of 1884 {cite:p}`Cantor1884` belong. How the
+Cantor–Bendixson theorem arose in this way is told in [](#sec-perfect-sets).
+
+For a set that is not closed, the derived set contains points outside of the set. Cantor
+therefore considered in 1885 the limit points of a set that belong to the set, extended the
+results on closed sets to arbitrary sets, and gave names to their different parts
+{cite:p}`Cantor1885`. The set $A^{(1)}$ is called there the coherence of $A$, and the set of the
+isolated points of $A$ its adherence (p. 227 of {cite}`Hausdorff1914`). The derivatives of
+{prf:ref}`def-cantor-bendixson-derivative` are the coherences of finite and transfinite order.
+
+Hausdorff presented the theory in 1914 in two steps. In every topological space, a set $A$ has a
+largest subset that is dense in itself, its kernel, and the set is called separated, now
+scattered, if the kernel is empty; an example is the set of the numbers $\frac1n+\frac1m$
+(Chapter VII, §3 of {cite}`Hausdorff1914`). In spaces with a countable base, every sequence of
+closed sets that decreases along the ordinals has only countably many different members. So the
+coherences become constant after countably many steps, and what is left is the kernel; the
+points outside of it are countably many, which is also in Cantor's work (Chapter VIII, §4 of
+{cite}`Hausdorff1914`).
+
+The terms perfect kernel and Cantor–Bendixson rank and the proof of
+{prf:ref}`thm-cantor-bendixson-rank` are those of Kechris, who treats Polish spaces (Section 6.C
+of {cite}`Kechris1995`). Engelking has the decomposition of a space into a perfect set and a
+scattered set as a problem (Problem 1.7.10 of {cite}`Engelking1989`).
 
 % formalisation-note
 

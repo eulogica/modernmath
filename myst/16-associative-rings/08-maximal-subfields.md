@@ -13,12 +13,10 @@ has square dimension, the square of the degree of a maximal subfield.
 :label: def-centrally-finite
 
 A division ring $D$ is *centrally finite* if it is finite-dimensional
-over its centre $Z(D)$, and *centrally infinite* otherwise
-(Definition 14.1 of {cite}`Lam2001`). For a subset $S\subseteq D$, the
+over its centre $Z(D)$, and *centrally infinite* otherwise. For a subset $S\subseteq D$, the
 *centraliser* $C_D(S)=\{d\in D:ds=sd\text{ for all }s\in S\}$ is a
-division subring containing $Z(D)$ (p. 203 of {cite}`Lam2001`). A *maximal
-subfield* of $D$ is a subfield contained in no larger subfield of $D$
-(p. 241 of {cite}`Lam2001`).
+division subring containing $Z(D)$. A *maximal
+subfield* of $D$ is a subfield contained in no larger subfield of $D$.
 :::
 
 :::{prf:example}
@@ -30,10 +28,7 @@ $\sum_{i\geq n}a_ix^i$ with $a_i\in k$, multiplied by the rule
 $xa=\sigma(a)x$, is a division ring. Its centre is $k_0$ if $\sigma$ has
 infinite order, and $k_0((x^s))$ if $\sigma$ has finite order $s$, in which
 case $\dim_{Z(D)}D=s^2$; so $D$ is centrally finite if and only if $\sigma$
-has finite order (Proposition 14.2 of {cite}`Lam2001`). Lam attributes the
-construction to Hilbert (1899), who took $k=\mathbb{Q}(t)$ and $\sigma(t)=2t$;
-it gave the first example of a centrally infinite division ring
-(pp. 217–218 of {cite}`Lam2001`).
+has finite order. With $k=\mathbb{Q}(t)$ and $\sigma(t)=2t$, for instance, $D$ is centrally infinite.
 :::
 
 :::{prf:theorem}
@@ -42,8 +37,7 @@ it gave the first example of a centrally infinite division ring
 Let $D$ and $D'$ be algebras over a field $F$ with $F=Z(D)$, and
 $R=D\otimes_FD'$. Then the centraliser of $D=D\otimes1$ in $R$ is
 $D'=1\otimes D'$, and $Z(R)=Z(D')$. If $D$ and $D'$ are division algebras,
-then $R$ is a simple $F$-algebra, which is artinian if $\dim_FD'<\infty$
-(Theorem 15.1 of {cite}`Lam2001`).
+then $R$ is a simple $F$-algebra, which is artinian if $\dim_FD'<\infty$.
 :::
 
 :::{prf:proof}
@@ -56,7 +50,7 @@ non-zero element of an ideal with $m$ minimal, one may take $d_1=1$; then
 $dz-zd$ is shorter for $d\in D$, so it vanishes and all $d_j\in F$, so
 $z\in1\otimes D'$ is invertible. If
 $\dim_FD'<\infty$, then $R$ is a finite-dimensional left $D$-vector space,
-and its left ideals are subspaces (Theorem 15.1 of {cite}`Lam2001`).
+and its left ideals are subspaces.
 :::
 
 :::{prf:theorem} Double centraliser theorem
@@ -71,12 +65,13 @@ case, with $r=\dim D_L$,
 $$
 \dim_FK=r,\qquad D\otimes_FK^{\mathrm{op}}\cong M_r(L),
 $$
+
 $$
-C_D(L)=K,\qquad \dim_FD=(\dim_FK)(\dim_FL)
+C_D(L)=K,\qquad \dim_FD=(\dim_FK)(\dim_FL).
 $$
-(Theorems 15.3 and 15.4 of {cite}`Lam2001`). Lam notes that the last two equations
-are often called the double centraliser theorem, and that $C_D(C_D(K))=K$
-may fail when $\dim_FK$ is infinite (p. 241 of {cite}`Lam2001`).
+
+The name of the theorem is often given to the last two equations alone. The equation $C_D(C_D(K))=K$
+may fail when $\dim_FK$ is infinite.
 :::
 
 :::{prf:proof}
@@ -92,8 +87,7 @@ and $\dim_FK=\dim({}_DR)=r$; and $\dim_FD=\dim(D_L)\dim_FL$. If $b\in C_D(L)$,
 right multiplication by $b$ is in
 $\mathrm{End}(D_L)$, hence is given by some $y\in R$ commuting with
 $D\otimes1$; so $y=1\otimes a^{\mathrm{op}}$ with $a\in K$ by
-{prf:ref}`thm-tensor-division`, and $b=a$
-(Theorems 15.3 and 15.4 of {cite}`Lam2001`).
+{prf:ref}`thm-tensor-division`, and $b=a$.
 :::
 
 :::{prf:corollary}
@@ -101,24 +95,18 @@ $D\otimes1$; so $y=1\otimes a^{\mathrm{op}}$ with $a\in K$ by
 
 A division ring $D$ with centre $F$ is centrally finite if and only if
 $D\otimes_FD^{\mathrm{op}}$ is artinian, and if $n=\dim_FD<\infty$, then
-$D\otimes_FD^{\mathrm{op}}\cong\mathrm{End}(D_F)\cong M_n(F)$
-(Corollary 15.5 of {cite}`Lam2001`).
+$D\otimes_FD^{\mathrm{op}}\cong\mathrm{End}(D_F)\cong M_n(F)$.
 :::
 
 :::{prf:theorem}
 :label: thm-maximal-subfields
 
 A subfield $K$ of a division ring $D$ is a maximal subfield if and only if
-$C_D(K)=K$, and then $K$ contains the centre $F$ of $D$
-(Proposition 15.7 of {cite}`Lam2001`). For a maximal subfield $K$, the following
+$C_D(K)=K$, and then $K$ contains the centre $F$ of $D$. For a maximal subfield $K$, the following
 are equivalent: $\dim_FK<\infty$; $D$ is centrally finite; $D\otimes_FK$ is
 artinian. In that case $\dim_FD=r^2$ with $r=\dim_FK$, and a subfield
-$E\supseteq F$ of $D$ is maximal if and only if $\dim_FE=\sqrt{\dim_FD}$
-(Theorem 15.8 of {cite}`Lam2001`). If $D$ is centrally finite, it has a maximal
-subfield that is separable over $F$ (Theorem 15.12 of {cite}`Lam2001`), a
-consequence of a theorem that Lam attributes to Noether, for centrally
-finite division algebras, and to Jacobson, in general
-(Theorem 15.11 and p. 243 of {cite}`Lam2001`).
+$E\supseteq F$ of $D$ is maximal if and only if $\dim_FE=\sqrt{\dim_FD}$. If $D$ is centrally finite, it has a maximal
+subfield that is separable over $F$.
 :::
 
 :::{prf:proof}
@@ -127,5 +115,42 @@ containing $K$, so $c\in K$; this applies to the elements $c$ of the centre.
 Conversely, every subfield containing $K$ lies in $C_D(K)$, so $K$ is maximal
 if $C_D(K)=K$. For a maximal subfield $C_D(K)=K$ and $K^{\mathrm{op}}=K$, so
 {prf:ref}`thm-double-centraliser` with $L=K$ gives
-$\dim_FD=(\dim_FK)^2$ (Proposition 15.7 and Theorem 15.8 of {cite}`Lam2001`).
+$\dim_FD=(\dim_FK)^2$.
 :::
+
+% history
+
+The division rings of {prf:ref}`ex-twisted-laurent` go back to Hilbert, who took
+$k=\mathbb{Q}(t)$ and $\sigma(t)=2t$ in the Foundations of geometry of 1899, which needed
+systems of numbers without the commutative law of multiplication {cite:p}`Hilbert1899`. By Lam's
+account this was the first division ring of infinite dimension over its centre (pp. 217–218 of
+{cite}`Lam2001`).
+
+The maximal subfields entered the theory through the representations of groups and algebras. In
+1929 Brauer studied the algebraic fields in which an irreducible representation of a simple
+algebra can be written, and showed that they are isomorphic to maximal subfields of the matrix
+algebras over the associated division algebra {cite:p}`Brauer1929`. In 1933 Noether founded the
+theory of simple algebras on the representations of a commutative field in a division ring,
+instead of those of the algebra over commutative fields {cite:p}`Noether1933`. The modules
+studied are those over the product of a field $K$ with the opposite of a division ring $D$; this
+is the method by which {prf:ref}`thm-double-centraliser` is proved here, and it needs no
+assumption on the characteristic. From it Noether derived a Galois theory of simple algebras, a
+correspondence between the simple subalgebras and certain groups of automorphisms, and the
+theory of splitting fields. Brauer generalised a theorem of this theory in 1932: in an algebra
+of finite dimension that is simple with centre $F$, the centraliser of a simple subalgebra is
+simple, and the dimensions multiply as in {prf:ref}`thm-double-centraliser`
+{cite:p}`Brauer1932`. That the dimension of a division ring over its centre is a square was
+already proved by Skolem in 1927 {cite:p}`Skolem1927`. Köthe studied the division rings of
+infinite dimension over their centre in 1931 {cite:p}`Koethe1931`.
+
+That a division algebra of finite dimension over its centre can have maximal subfields that are
+inseparable over the centre was shown by an example of Köthe in 1932, together with the
+existence of a separable one, the last statement of {prf:ref}`thm-maximal-subfields`
+{cite:p}`Koethe1932`. Noether gave a shorter proof in the paper of 1933. The theorem from which
+it is derived in Lam's book, that a non-commutative division algebra which is algebraic over a
+field contains elements outside that field which are separable over it, is attributed there to
+Noether for centrally finite division algebras and to Jacobson in general (Theorem 15.11 and p.
+243 of {cite}`Lam2001`); Jacobson studied algebraic algebras in 1945
+{cite:p}`Jacobson1945Algebraic`.
+
+The text follows Sections 14 and 15 of Lam's book {cite:p}`Lam2001`.

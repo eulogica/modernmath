@@ -7,26 +7,28 @@ range one; endomorphism rings of infinite-dimensional vector spaces are
 regular rings without it. The finer cancellation properties of regular
 rings lead to some of the main open problems of the subject, among them
 the separativity problem. Separativity of exchange rings passes to and from
-ideals and factor rings, by the Extension Theorem of Ara, Goodearl, O'Meara
-and Pardo (Theorem~\ref{thm:separativity-extension}). The module-theoretic
-proof of it given here, with the lemmas on split rows and block reduction
-that it rests on, is from a preprint of Lupini posted on Zenodo
-\cite{LupiniSeparativity2026}; the preprint has not been refereed.
+ideals and factor rings, by the Extension Theorem
+(Theorem~\ref{thm:separativity-extension}). The
+proof of it given here is module-theoretic, and rests on lemmas on split rows and
+block reduction.
 
 \begin{definition}[Unit-regular ring]\label{def:unit-regular}
 \uses{def:von-neumann-regular}
+\source{\cite[p.~254]{Tuganbaev2002}; \cite[Exercise~4.14B]{Lam2001};
+  \cite[Section~2]{Goodearl1995}; \cite[p.~253]{Tuganbaev2002}}
 An element $a$ of a ring $R$ is \emph{unit-regular} if $a=aua$ for some
 invertible $u\in R$, and $R$ is \emph{unit-regular} if all its elements
-are \cite[p.~254]{Tuganbaev2002}, \cite[Exercise~4.14B]{Lam2001}. The ring
-$R$ is \emph{directly finite} (Lam says \emph{Dedekind-finite}) if $xy=1$
+are. The ring
+$R$ is \emph{directly finite}, or \emph{Dedekind-finite}, if $xy=1$
 implies $yx=1$, and \emph{stably finite} if all the matrix rings $M_n(R)$
-are directly finite \cite[Section~2]{Goodearl1995}. It has \emph{stable
-range one} if whenever $fR+vR=R$ there is $h\in R$ with $f+vh$ invertible
-\cite[p.~253]{Tuganbaev2002}.
+are directly finite. It has \emph{stable
+range one} if whenever $fR+vR=R$ there is $h\in R$ with $f+vh$ invertible.
 \end{definition}
 
 \begin{theorem}\label{thm:unit-regular}
 \uses{def:unit-regular, thm:regular-characterisations}
+\source{\cite[Theorem~30.6 and Remark~30.10]{Tuganbaev2002}; \cite[Exercise~4.14B]{Lam2001};
+  \cite[Section~2]{Goodearl1995}; \cite[Section~1]{AGNPP2025}}
 For a ring $R$ the following are equivalent.
 \begin{enumerate}
 \item $R$ is unit-regular.
@@ -38,19 +40,13 @@ For a ring $R$ the following are equivalent.
 \item $R$ is von Neumann regular, and finitely generated projective right
   $R$-modules cancel: $A\oplus C\cong B\oplus C$ implies $A\cong B$.
 \end{enumerate}
-Tuganbaev proves that (1)--(4) are equivalent
-\cite[Theorem~30.6 and Remark~30.10]{Tuganbaev2002}. Lam sharpens (3) in an
-exercise: each element is both a unit times an idempotent and an idempotent
-times a unit \cite[Exercise~4.14B]{Lam2001}. Goodearl cites Ehrlich and
-Handelman for the equivalence with (5) \cite[Section~2]{Goodearl1995}; Ara,
-Goodearl, Nielsen, Pardo and Perera attribute it to Handelman, and the
-equivalence of (1) and (2) to Fuchs and, independently and unpublished, to
-Kaplansky \cite[Section~1]{AGNPP2025}.
+Statement (3) can be sharpened: in a unit-regular ring each element is both a unit times an
+idempotent and an idempotent times a unit.
 \end{theorem}
 
 \begin{proof}
-We prove that (2) implies (1), as Tuganbaev does
-\cite[Theorem~30.6]{Tuganbaev2002}. Let $a\in R$ and choose $x$ with
+\source{\cite[Theorem~30.6]{Tuganbaev2002}}
+We prove here only that (2) implies (1). Let $a\in R$ and choose $x$ with
 $axa=a$. Since $ax+(1-ax)=1$, we have $aR+(1-ax)R=R$, so stable range one
 gives $y$ with $w=a+(1-ax)y$ invertible. As $ax(1-ax)=ax-axax=0$, we get
 $axw=axa=a$, and therefore $u=w^{-1}$ satisfies $aua=axwua=axa=a$.
@@ -58,79 +54,74 @@ $axw=axa=a$, and therefore $u=w^{-1}$ satisfies $aua=axwua=axa=a$.
 
 \begin{proposition}\label{prop:unit-regular-examples}
 \uses{thm:unit-regular, prop:semisimple-regular, prop:regular-j-semisimple}
+\source{\cite[Exercise~3.10]{Lam2001}; \cite[Remark~30.10]{Tuganbaev2002};
+  \cite[Section~2]{Goodearl1995}; \cite[Exercise~4.14B]{Lam2001}; \cite[p.~4]{Lam2001};
+  \cite[Remark~4.6]{AGOPP2025}; \cite[Construction~4.3]{AGOPP2025}}
 \begin{enumerate}
-\item Every semisimple ring is unit-regular, as Lam proposes in an exercise
-  and Tuganbaev proves \cite[Exercise~3.10]{Lam2001},
-  \cite[Remark~30.10]{Tuganbaev2002}.
+\item Every semisimple ring is unit-regular.
 \item Unit-regular rings are stably finite, and in particular directly
-  finite \cite[Section~2]{Goodearl1995}, \cite[Exercise~4.14B]{Lam2001}.
+  finite.
 \item If $V$ is an infinite-dimensional vector space over a field $k$, the
   regular ring $R=\mathrm{End}_k(V)$ is not unit-regular: $A\oplus R\cong
   B\oplus R$ for all finitely generated projective right $R$-modules $A$
   and $B$, so cancellation fails, and $R\oplus A\cong R$ with $A\neq0$
-  shows that $R$ is not even directly finite \cite[Section~2]{Goodearl1995};
-  Lam gives explicit one-sided inverses when $V$ has countable dimension
-  \cite[p.~4]{Lam2001}.
+  shows that $R$ is not even directly finite;
+  one-sided inverses can be written down explicitly when $V$ has countable dimension.
 \item A von Neumann regular ring is unit-regular if it is abelian (all its
   idempotents are central), if it has bounded index of nilpotence, if it is
   self-injective on both sides, or if it is directly finite and
-  self-injective on one side; Goodearl attributes these results to Pierce,
-  to Fisher and Snider and to Utumi \cite[Section~2]{Goodearl1995}.
-\item Direct products of unit-regular rings are unit-regular
-  \cite[Remark~4.6]{AGOPP2025}, but a regular subring of a unit-regular
-  ring need not be unit-regular. Bergman's example, over an arbitrary
-  field, is a regular subalgebra of a unit-regular algebra that is not
-  unit-regular; Ara, Goodearl, O'Meara, Pardo and Perera obtain from it an
-  inverse limit of unit-regular rings that is regular but not unit-regular
-  \cite[Construction~4.3]{AGOPP2025}.
+  self-injective on one side.
+\item Direct products of unit-regular rings are unit-regular, but a regular subring of a unit-regular
+  ring need not be unit-regular: over an arbitrary
+  field there is a regular subalgebra of a unit-regular algebra that is not
+  unit-regular. From it one obtains an
+  inverse limit of unit-regular rings that is regular but not unit-regular.
 \end{enumerate}
 \end{proposition}
 
 \begin{remark}\label{rem:unit-regular-k0}
 \uses{thm:unit-regular, ex:regular-rings, def:dimension-group, thm:elliott-af, lem:riesz, lem:exchange-refinement}
+\source{\cite[Section~5]{Goodearl1995}; \cite[Section~1]{Ara2009};
+  \cite[Remark~6.3]{AGOPP2025}; \cite[Section~4]{Goodearl1995}; \cite[Theorem~2.1]{Ara2009};
+  \cite[Section~2]{Ara2009}}
 For a ring $R$ let $V(R)$ be the monoid of isomorphism classes of finitely
 generated projective right $R$-modules under direct sum. If $R$ is von
 Neumann regular, $V(R)$ is a refinement monoid: whenever
 $x_1+x_2=y_1+y_2$ there are $z_{ij}$ with $x_i=z_{i1}+z_{i2}$ and
-$y_j=z_{1j}+z_{2j}$ \cite[Section~5]{Goodearl1995},
-\cite[Section~1]{Ara2009}, and the same holds for every exchange ring
+$y_j=z_{1j}+z_{2j}$, and the same holds for every exchange ring
 (compare Lemma~\ref{lem:exchange-refinement}); and $R$ is unit-regular if and only if $V(R)$
-is cancellative \cite[Remark~6.3]{AGOPP2025}. If $R$ is unit-regular, the
+is cancellative. If $R$ is unit-regular, the
 partially ordered group $K_0(R)$ has the Riesz decomposition property
 (compare Lemma~\ref{lem:riesz} for lattice-ordered groups): if $0\leq
 x\leq y_1+y_2$ with $y_1,y_2\geq0$, then $x=x_1+x_2$ with $0\leq x_i\leq
-y_i$ \cite[Section~4]{Goodearl1995}. Every countable cancellative,
+y_i$. Every countable cancellative,
 unperforated refinement monoid without non-zero invertible elements, that
 is, the positive cone of a countable dimension group, is $V(R)$ for an
-ultramatricial algebra $R$ over any given field; Ara attributes this to
-Elliott and to Goodearl \cite[Theorem~2.1]{Ara2009}. Compare Elliott's
+ultramatricial algebra $R$ over any given field. Compare the
 classification of AF algebras by their dimension groups,
 Definition~\ref{def:dimension-group} and Theorem~\ref{thm:elliott-af}.
-Wehrung constructed dimension groups of cardinality $\aleph_2$ whose
-positive cones are not $V(R)$ for any regular ring $R$
-\cite[Section~2]{Ara2009}.
+There are dimension groups of cardinality $\aleph_2$ whose
+positive cones are not $V(R)$ for any regular ring $R$.
 \end{remark}
 
 \begin{remark}[Open problems]\label{rem:separativity-problem}
 \uses{rem:unit-regular-k0, prop:unit-regular-examples}
+\source{\cite[p.~366]{AGOPP2025}; \cite[Section~1]{AGNPP2025};
+  \cite[Sections~2 and~3]{Goodearl1995}; \cite[Section~5]{Goodearl1995};
+  \cite[Section~1]{Ara2009}}
 A ring $R$ is \emph{separative} if finitely generated projective right
 $R$-modules satisfy $A\oplus A\cong A\oplus B\cong B\oplus B\Rightarrow
-A\cong B$. The \emph{separativity problem}, posed by Ara, Goodearl,
-O'Meara and Pardo in 1994, asks whether every von Neumann regular ring, or
-every exchange ring, is separative \cite[p.~366]{AGOPP2025}; in 2025 Ara,
-Goodearl, Nielsen, Pardo and Perera wrote that it had been open for over
-thirty years, and that each of five properties which separativity is known
-to imply is open for regular rings \cite[Section~1]{AGNPP2025}. In 1995
-Goodearl listed as open whether every directly finite regular ring is
+A\cong B$. The \emph{separativity problem} asks whether every von Neumann regular ring, or
+every exchange ring, is separative. It is open, and so is, for each of five properties which
+separativity is known to imply, the question whether all regular rings have it. Two further
+questions are whether every directly finite regular ring is
 stably finite and whether every directly finite simple regular ring is
-unit-regular, and recorded O'Meara's observation that separativity of all
-regular rings would answer both positively \cite[Sections~2
-and~3]{Goodearl1995}. Goodearl also asked which monoids arise as $V(R)$ for
-regular rings $R$ \cite[Section~5]{Goodearl1995}; the \emph{realisation
-problem}, whether every countable refinement monoid in which $x+y=0$
-implies $x=y=0$ is of this form, was open when Ara surveyed it, and a
-positive answer would give a non-separative regular ring
-\cite[Section~1]{Ara2009}.
+unit-regular; separativity of all
+regular rings would answer both positively. One also asks which monoids arise as $V(R)$ for
+regular rings $R$. The \emph{realisation
+problem} is whether every countable refinement monoid in which $x+y=0$
+implies $x=y=0$ is of this form; a
+positive answer would give a non-separative regular ring.
 \end{remark}
 
 \begin{figure}[htbp]
@@ -158,40 +149,40 @@ them by elementary operations.
 
 \begin{definition}[Finite exchange property]\label{def:finite-exchange}
 \uses{rem:regular-exchange}
+\source{\cite[p.~263]{AGOR2000}; \cite[p.~108]{AGOP1998}; \cite[pp.~108--109]{AGOP1998}}
 Let $R$ be a ring. A right $R$-module $M$ has the \emph{finite exchange
 property} if for every right $R$-module $A$ and all decompositions
 $A=M'\oplus N=A_1\oplus\cdots\oplus A_n$ of $A$ into internal direct sums of
 submodules, with $M'\cong M$, there are submodules $A_i'\subseteq A_i$ such
-that $A=M'\oplus A_1'\oplus\cdots\oplus A_n'$ \cite[p.~263]{AGOR2000},
-\cite[p.~108]{AGOP1998}. Thus $R$ is an exchange ring, as in
+that $A=M'\oplus A_1'\oplus\cdots\oplus A_n'$. Thus $R$ is an exchange ring, as in
 Remark~\ref{rem:regular-exchange}, exactly when the module $R_R$ has the
 finite exchange property. We write $\mathrm{FP}(R)$ for the class of
 finitely generated projective right $R$-modules, $U\lesssim V$ if the module
 $U$ is isomorphic to a direct summand of the module $V$, and $V^{(n)}$ for
-the direct sum of $n$ copies of $V$ \cite[pp.~108--109]{AGOP1998}.
+the direct sum of $n$ copies of $V$.
 \end{definition}
 
 \begin{proposition}\label{prop:exchange-facts}
 \uses{def:finite-exchange, rem:regular-exchange, rem:left-right}
+\source{\cite[p.~263]{AGOR2000}; \cite[p.~109]{AGOP1998}; \cite[p.~112]{AGOP1998};
+  \cite[p.~111]{AGOP1998}}
 Let $R$ be a unital exchange ring.
 \begin{enumerate}
 \item Every $P\in\mathrm{FP}(R)$ has the finite exchange property, and its
-  endomorphism ring $\mathrm{End}_R(P)$ is an exchange ring
-  \cite[p.~263]{AGOR2000}, \cite[p.~109]{AGOP1998}; in particular every
-  matrix ring $M_n(R)\cong\mathrm{End}_R(R^n)$ is an exchange ring
-  \cite[p.~112]{AGOP1998}.
-\item The opposite ring $R^{\mathrm{op}}$ is an exchange ring: by a theorem
-  of Warfield, the definition of an exchange ring is left-right symmetric
-  \cite[p.~263]{AGOR2000}, \cite[p.~109]{AGOP1998}.
+  endomorphism ring $\mathrm{End}_R(P)$ is an exchange ring; in particular every
+  matrix ring $M_n(R)\cong\mathrm{End}_R(R^n)$ is an exchange ring.
+\item The opposite ring $R^{\mathrm{op}}$ is an exchange ring: the
+  definition of an exchange ring is left-right symmetric.
 \item For every two-sided ideal $I$ of $R$, the factor ring $R/I$ is an
-  exchange ring \cite[p.~111]{AGOP1998}, and idempotents lift modulo $I$:
+  exchange ring, and idempotents lift modulo $I$:
   for every idempotent $\varepsilon$ of $R/I$ there is an idempotent $e$ of
-  $R$ with $e+I=\varepsilon$ \cite[p.~109]{AGOP1998}.
+  $R$ with $e+I=\varepsilon$.
 \end{enumerate}
 \end{proposition}
 
-\begin{lemma}[{\cite[Proposition~1.2, Corollary~1.3 and p.~110]{AGOP1998}}]\label{lem:exchange-refinement}
+\begin{lemma}\label{lem:exchange-refinement}
 \uses{def:finite-exchange}
+\origin{\cite[Proposition~1.2, Corollary~1.3 and p.~110]{AGOP1998}}
 Let $R$ be a unital exchange ring, and let
 $A_1,\dots,A_k,B_1,\dots,B_m\in\mathrm{FP}(R)$ satisfy
 $A_1\oplus\cdots\oplus A_k\cong B_1\oplus\cdots\oplus B_m$. Then there are
@@ -208,6 +199,7 @@ H_m$ for some modules $H_j\lesssim T_j$.
 
 \begin{proof}
 \uses{prop:exchange-facts}
+\source{\cite[Proposition~1.2]{AGOP1998}}
 Every module isomorphic to a direct summand of a member of
 $\mathrm{FP}(R)$ belongs to $\mathrm{FP}(R)$. Suppose first that $k=m=2$.
 Transporting the decomposition of $B_1\oplus B_2$ along an isomorphism, we
@@ -226,8 +218,7 @@ A_2\cong M/A_1\cong B_1'\oplus B_2',
 A_1\cong M/(B_1'\oplus B_2')\cong B_1/B_1'\oplus B_2/B_2'\cong
 B_1''\oplus B_2'',
 \]
-and $C_{1j}=B_j''$, $C_{2j}=B_j'$ satisfy the assertion. This is the
-argument of \cite[Proposition~1.2]{AGOP1998}.
+and $C_{1j}=B_j''$, $C_{2j}=B_j'$ satisfy the assertion.
 
 Next let $k=2$; we argue by induction on $m$, the case $m=1$ being trivial
 with $C_{i1}=A_i$. If $m\geq2$, the case just proved, applied to
@@ -256,42 +247,43 @@ T_j$.
 
 \begin{definition}[Separative ideal]\label{def:separative-ideal}
 \uses{def:finite-exchange, rem:separativity-problem}
+\source{\cite[pp.~111 and~122]{AGOP1998}; \cite[p.~19]{Chen2010}}
 Let $R$ be a unital ring and $I$ a two-sided ideal of $R$. For a right $R$-module
 $P$, write $PI$ for the submodule of finite sums of products $pi$ with $p\in
 P$ and $i\in I$, and let $\mathcal{P}_I$ be the class of modules
 $P\in\mathrm{FP}(R)$ with $P=PI$. The ideal $I$ is \emph{separative} if,
 for all $A,B\in\mathcal{P}_I$, the isomorphisms $A\oplus A\cong A\oplus
-B\cong B\oplus B$ imply $A\cong B$ \cite[pp.~111 and~122]{AGOP1998},
-\cite[p.~19]{Chen2010}. Since $\mathcal{P}_R=\mathrm{FP}(R)$, the ideal $R$
+B\cong B\oplus B$ imply $A\cong B$. Since $\mathcal{P}_R=\mathrm{FP}(R)$, the ideal $R$
 is separative exactly when the ring $R$ is separative in the sense of
 Remark~\ref{rem:separativity-problem}.
 \end{definition}
 
 \begin{remark}\label{rem:separative-ideal}
 \uses{def:separative-ideal, rem:unit-regular-k0, def:von-neumann-regular, rem:regular-exchange}
-Ara, Goodearl, O'Meara and Pardo write $\mathrm{FP}(I)$ for $\mathcal{P}_I$
-and $V(I)$ for the monoid of isomorphism classes of its members, a
-submonoid of the monoid $V(R)$ of Remark~\ref{rem:unit-regular-k0}, and
-call $I$ separative when $V(I)$ is a separative monoid, which is the
-condition of Definition~\ref{def:separative-ideal}
-\cite[pp.~111 and~122]{AGOP1998}. If $P=pR^n$ for an idempotent $p\in
+\source{\cite[pp.~111 and~122]{AGOP1998}; \cite[Section~1]{LupiniSeparativity2026};
+  \cite[Lemma~4.1]{AGOP1998}; \cite[Proposition~2.7 and p.~24]{Chen2010}}
+The class $\mathcal{P}_I$ is also written $\mathrm{FP}(I)$. We write
+$V(I)$ for the monoid of isomorphism classes of its members, a
+submonoid of the monoid $V(R)$ of Remark~\ref{rem:unit-regular-k0}; the
+ideal $I$ is separative in the sense of Definition~\ref{def:separative-ideal} exactly when
+$V(I)$ is a separative monoid. If $P=pR^n$ for an idempotent $p\in
 M_n(R)$, acting on columns, then $P\in\mathcal{P}_I$ exactly when $p\in
-M_n(I)$ \cite[Section~1]{LupiniSeparativity2026}: as $PI=pI^n$, if the
+M_n(I)$: as $PI=pI^n$, if the
 entries of $p$ lie in $I$, then every $x\in P$ satisfies $x=px\in I^n$, so
 $x=px\in pI^n$; and if $P=PI$, then the columns of $p$ lie in $P=pI^n\subseteq
 I^n$. If $P=pR^n$ lies in $\mathcal{P}_I$ and $q\in M_m(R)$ is an
 idempotent, every homomorphism $P\to qR^m$ is left multiplication by a
 matrix $a$ with $a=qap$, whose entries therefore lie in $I$. If $R$ is a unital exchange ring, then
 $I$ is separative if and only if every corner ring $eRe$, for an idempotent
-$e\in I$, is separative \cite[Lemma~4.1]{AGOP1998}. Chen showed that $I$ is
+$e\in I$, is separative. Moreover, $I$ is
 separative if and only if, for every idempotent $e\in I$, every von Neumann
 regular $2\times2$ matrix $x$ over $eRe$ admits a diagonal reduction, that
-is, $uxv$ is diagonal for some invertible matrices $u$ and $v$
-\cite[Proposition~2.7 and p.~24]{Chen2010}.
+is, $uxv$ is diagonal for some invertible matrices $u$ and $v$.
 \end{remark}
 
 \begin{lemma}\label{lem:reduction-modulo-ideal}
 \uses{def:separative-ideal, prop:exchange-facts}
+\source{\cite[p.~112]{AGOP1998}}
 Let $R$ be a unital ring, $I$ a two-sided ideal of $R$ and $S=R/I$. For a
 right $R$-module $P$ write $\overline{P}=P/PI$, a right $S$-module, and for
 a homomorphism $f\colon P\to Q$ of right $R$-modules write
@@ -309,13 +301,13 @@ homomorphism.
   $\overline{P}\to\overline{Q}$ of right $S$-modules is $\overline{f}$ for
   some homomorphism $f\colon P\to Q$.
 \item If $R$ is an exchange ring, then every member of $\mathrm{FP}(S)$ is
-  isomorphic to $\overline{P}$ for some $P\in\mathrm{FP}(R)$
-  \cite[p.~112]{AGOP1998}.
+  isomorphic to $\overline{P}$ for some $P\in\mathrm{FP}(R)$.
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
 \uses{prop:exchange-facts}
+\source{\cite[Section~4, p.~8]{LupiniSeparativity2026}}
 (1) A homomorphism $f\colon P\to Q$ maps $PI$ into $QI$, since
 $f(pi)=f(p)i$, so it induces $\overline{f}$, and the stated properties of
 $f\mapsto\overline{f}$ follow from those of quotient maps. Since
@@ -334,8 +326,7 @@ assertion.
 (2) Let $g\colon\overline{P}\to\overline{Q}$, and let $q_P\colon
 P\to\overline{P}$ and $q_Q\colon Q\to\overline{Q}$ be the quotient maps.
 Since $P$ is projective and $q_Q$ is onto, $gq_P=q_Qf$ for some
-homomorphism $f\colon P\to Q$, and then $\overline{f}=g$. This is the
-argument of \cite[Section~4, p.~8]{LupiniSeparativity2026}.
+homomorphism $f\colon P\to Q$, and then $\overline{f}=g$.
 
 (3) Let $P'\in\mathrm{FP}(S)$, say $P'\oplus P''\cong S^n$. The projection
 onto the first summand, transported to $S^n$, is an idempotent $\varepsilon$
@@ -350,28 +341,28 @@ injective, and its image is the image of $eR^n$, which is $\varepsilon S^n$.
 Thus $\overline{P}\cong P'$.
 \end{proof}
 
-\begin{lemma}[{\cite[Theorem~2.2]{Chen2010}}]\label{lem:separative-cancellation}
+\begin{lemma}\label{lem:separative-cancellation}
 \uses{def:separative-ideal, def:finite-exchange, rem:separative-ideal}
+\origin{\cite[Theorem~2.2]{Chen2010}}
+\source{\cite[Lemma~4.4]{AGOP1998}; \cite[Corollary~1.3, p.~111 and Proposition~1.4]{AGOP1998};
+  \cite[Lemma~2.1 and p.~115]{AGOP1998}; \cite[Lemma~1.3]{AGOR2000}}
 Let $R$ be a unital exchange ring and $I$ a separative two-sided ideal of
 $R$. Let $A,B\in\mathrm{FP}(R)$ and $C\in\mathcal{P}_I$ satisfy $A\oplus
 C\cong B\oplus C$, and suppose that $C\lesssim A^{(m)}$ and $C\lesssim
-B^{(n)}$ for some positive integers $m$ and $n$. Then $A\cong B$. Chen
-proves this for arbitrary right $R$-modules $A$ and $B$, as the implication
-from (1) to (4) of \cite[Theorem~2.2]{Chen2010}. In terms of the monoids
-$V(R)$ and $V(I)$ of Remark~\ref{rem:separative-ideal}, it is
-\cite[Lemma~4.4]{AGOP1998} applied to the monoid $V(R)$ and its separative
-submonoid $V(I)$, which applies because $V(R)$ is a refinement monoid and
+B^{(n)}$ for some positive integers $m$ and $n$. Then $A\cong B$. The same
+holds for arbitrary right $R$-modules $A$ and $B$. In terms of the monoids
+$V(R)$ and $V(I)$ of Remark~\ref{rem:separative-ideal}, the lemma is a
+cancellation property of the monoid $V(R)$ with respect to its separative
+submonoid $V(I)$, which holds because $V(R)$ is a refinement monoid and
 $V(I)$ is an o-ideal of $V(R)$, that is, a submonoid that contains every
-summand of each of its elements
-\cite[Corollary~1.3, p.~111 and Proposition~1.4]{AGOP1998}. For $I=R$ the
+summand of each of its elements. For $I=R$ the
 conclusion is the separative cancellation that characterises separative
-rings, exchange or not \cite[Lemma~2.1 and p.~115]{AGOP1998},
-\cite[Lemma~1.3]{AGOR2000}.
+rings, exchange or not.
 \end{lemma}
 
 \begin{proof}
 \uses{lem:exchange-refinement, lem:reduction-modulo-ideal}
-The following argument is from \cite[Lemma~2.1]{LupiniSeparativity2026}.
+\source{\cite[Lemma~2.1]{LupiniSeparativity2026}}
 By Lemma~\ref{lem:reduction-modulo-ideal}, the class $\mathcal{P}_I$ is
 closed under isomorphisms, finite direct sums and direct summands.
 
@@ -416,8 +407,9 @@ E_{k-1}\cong B_{k-1}\oplus E_{k-1}$. Repeating this, we reach $A_1\cong
 B_1$, that is, $A\cong B$.
 \end{proof}
 
-\begin{lemma}[Lupini {\cite[Lemma~3.1]{LupiniSeparativity2026}}]\label{lem:summand-cover}
+\begin{lemma}\label{lem:summand-cover}
 \uses{def:finite-exchange}
+\origin{\cite[Lemma~3.1]{LupiniSeparativity2026}}
 Let $R$ be a unital exchange ring and $U,Y_0,V\in\mathrm{FP}(R)$ with
 $U\lesssim(Y_0\oplus V)^{(n)}$ for some positive integer $n$. Then $U$ has
 a direct summand $C$ with $C\lesssim Y_0$ and $U\lesssim(C\oplus V)^{(m)}$
@@ -454,6 +446,7 @@ and $m=2n$ will do.
 
 \begin{definition}[Shears]\label{def:shear}
 \uses{def:finite-exchange}
+\source{\cite[Section~3]{LupiniSeparativity2026}; \cite[p.~262]{AGOR2000}}
 Homomorphisms of right modules are written on the left of their arguments.
 A homomorphism $F\colon X_1\oplus X_2\to Y_1\oplus Y_2$ of right
 $R$-modules is written as the matrix
@@ -470,22 +463,23 @@ an automorphism of one of the forms
 \]
 where $h\colon Y\to X$ and $k\colon X\to Y$ are homomorphisms, the
 \emph{parameters} of the shear; its inverse is the shear with parameter
-$-h$, respectively $-k$ \cite[Section~3]{LupiniSeparativity2026}. If
+$-h$, respectively $-k$. If
 $\alpha\colon X\to X'$ and $\beta\colon Y\to Y'$ are isomorphisms, then
 $\mathrm{diag}(\alpha,\beta)\,s\,\mathrm{diag}(\alpha,\beta)^{-1}$ is the
 shear of $X'\oplus Y'$ with parameter $\alpha h\beta^{-1}$, respectively
 $\beta k\alpha^{-1}$, as one checks on elements. When the
 endomorphisms of $P\oplus P$ are written as $2\times2$ matrices over
 $\mathrm{End}_R(P)$, the shears of $P\oplus P$ are the elementary
-matrices, the transvections $1+re_{ij}$ with $i\neq j$
-\cite[p.~262]{AGOR2000}: composing $F$ on the right
+matrices, the transvections $1+re_{ij}$ with $i\neq j$: composing $F$ on the right
 with a shear of its source performs an elementary column operation, and
 composing it on the left with a shear of its target an elementary row
 operation.
 \end{definition}
 
-\begin{lemma}[Lupini {\cite[Lemma~3.2]{LupiniSeparativity2026}}]\label{lem:split-rows}
+\begin{lemma}\label{lem:split-rows}
 \uses{def:shear, def:finite-exchange}
+\origin{\cite[Lemma~3.2]{LupiniSeparativity2026}}
+\source{\cite[Lemma~2.4]{AGOR2000}}
 Let $R$ be a unital exchange ring, let $X,Y,P\in\mathrm{FP}(R)$ with
 $P\lesssim Y^{(n)}$ for some positive integer $n$, and let $(u,v)\colon
 X\oplus Y\to P$ be a split epimorphism. Then there is an automorphism
@@ -498,7 +492,7 @@ $(u',v')=(u,v)\sigma$ satisfies the following.
 \item $P\lesssim v'(Y)^{(m)}$ for some positive integer $m$.
 \end{enumerate}
 Compare the reduction of right unimodular rows over an exchange ring by
-elementary column operations \cite[Lemma~2.4]{AGOR2000}.
+elementary column operations.
 \end{lemma}
 
 \begin{proof}
@@ -545,8 +539,9 @@ and $v'(Y)=C\oplus V$, so (2) holds. Finally $P=U\oplus V\lesssim(C\oplus
 V)^{(m_0)}\oplus V\lesssim(C\oplus V)^{(m_0+1)}$, which is (3).
 \end{proof}
 
-\begin{proposition}[Lupini {\cite[Proposition~3.3]{LupiniSeparativity2026}}]\label{prop:block-reduction}
+\begin{proposition}\label{prop:block-reduction}
 \uses{def:separative-ideal, def:shear}
+\origin{\cite[Proposition~3.3]{LupiniSeparativity2026}}
 Let $R$ be a unital exchange ring and $I$ a separative two-sided ideal of
 $R$. Let $P,Q\in\mathrm{FP}(R)$ with $P\lesssim Q^{(n)}$ for some positive
 integer $n$, and let
@@ -561,8 +556,8 @@ F\sigma=\mathrm{diag}(\mathrm{id}_P,\varphi)$. In particular $P\cong Q$.
 
 \begin{proof}
 \uses{lem:split-rows, lem:separative-cancellation, prop:exchange-facts, rem:left-right, def:unit-regular}
-The following argument is from
-\cite[Proposition~3.3]{LupiniSeparativity2026}. Throughout, we compose the
+\source{\cite[Proposition~3.3]{LupiniSeparativity2026}}
+Throughout, we compose the
 current isomorphism with shears of its source on the right and with shears
 of its target on the left, and keep the names of its entries where no
 confusion arises.
@@ -673,52 +668,54 @@ F\sigma_1\sigma_2'=\mathrm{diag}(\mathrm{id}_P,d')\Delta^{-1}
 $\sigma=\sigma_1\sigma_2'$ and $\varphi=d'w^{-1}$.
 \end{proof}
 
-\begin{corollary}[{\cite[Proposition~2.2]{AGOP1998}, \cite[Theorem~2.8]{AGOR2000}}]\label{cor:ge2-separative}
+\begin{corollary}\label{cor:ge2-separative}
 \uses{def:separative-ideal, def:shear}
+\origin{\cite[Proposition~2.2]{AGOP1998}; \cite[Theorem~2.8]{AGOR2000}}
+\source{\cite[Proposition~2.2]{AGOP1998}; \cite[Theorem~2.8 and p.~263]{AGOR2000}}
 Let $S$ be a unital separative exchange ring and $X\in\mathrm{FP}(S)$. For
 every automorphism $F$ of $X\oplus X$ there are automorphisms $\sigma$ and
 $\rho$ of $X\oplus X$, each a finite product of shears, such that $\rho
 F\sigma=\mathrm{diag}(\alpha,\beta)$ for automorphisms $\alpha$ and $\beta$
-of $X$. This also follows from two published results: $\mathrm{End}_S(X)$
+of $X$. This also follows from two known results: $\mathrm{End}_S(X)$
 is a separative exchange ring, since the class of separative exchange
-rings is closed under corners and finite matrix rings
-\cite[Proposition~2.2]{AGOP1998}, and every separative exchange ring $T$ is
+rings is closed under corners and finite matrix rings, and every separative exchange ring $T$ is
 a GE-ring, so that every invertible matrix over $T$ is the product of an
-invertible diagonal matrix and elementary matrices
-\cite[Theorem~2.8 and p.~263]{AGOR2000}; the automorphisms of $X\oplus X$
+invertible diagonal matrix and elementary matrices; the automorphisms of $X\oplus X$
 are the invertible $2\times2$ matrices over $\mathrm{End}_S(X)$.
 \end{corollary}
 
 \begin{proof}
 \uses{prop:block-reduction}
-The following argument is from \cite[Corollary~3.4]{LupiniSeparativity2026}.
+\source{\cite[Corollary~3.4]{LupiniSeparativity2026}; \cite[Theorem~6.11]{AGNPP2025}}
 The ideal $S$ of $S$ is separative (Definition~\ref{def:separative-ideal}),
 $X\lesssim X$, and the top-right entry $b$ of $F$ satisfies
 $b(X)\subseteq X=XS$. Proposition~\ref{prop:block-reduction}, applied with
 $R=I=S$ and $P=Q=X$, gives the assertion with $\alpha=\mathrm{id}_X$.
 
-The published results give more: every invertible $2\times2$ matrix over a
+More is known: every invertible $2\times2$ matrix over a
 separative exchange ring can be diagonally reduced by four elementary
-operations \cite[Theorem~6.11]{AGNPP2025}. Applied to the separative
+operations. Applied to the separative
 exchange ring $\mathrm{End}_S(X)$, whose elementary matrices are the shears
 of $X\oplus X$ (Definition~\ref{def:shear}), this shows that four shears in
 all, on the source and the target, suffice.
 \end{proof}
 
-\begin{lemma}[{\cite[proof of Proposition~1.4, p.~112]{AGOP1998}}]\label{lem:lifting-projectives}
+\begin{lemma}\label{lem:lifting-projectives}
 \uses{def:separative-ideal, rem:separative-ideal}
+\origin{\cite[proof of Proposition~1.4, p.~112]{AGOP1998}}
+\source{\cite[Proposition~1.4 and its proof, p.~112]{AGOP1998}}
 Let $R$ be a unital exchange ring, $I$ a two-sided ideal of $R$, and
 $P,Q\in\mathrm{FP}(R)$ with $P/PI\cong Q/QI$. Then there are decompositions
 $P=P_1\oplus P_2$ and $Q=Q_1\oplus Q_2$ with $P_1\cong Q_1$ and
 $P_2,Q_2\in\mathcal{P}_I$; in particular $P\oplus Q_2\cong Q\oplus P_2$.
-Ara, Goodearl, O'Meara and Pardo prove this, by idempotent matrices, as the
-main step in their proof that the monoid $V(R)/V(I)$ is isomorphic to
-$V(R/I)$ \cite[Proposition~1.4 and its proof, p.~112]{AGOP1998}.
+This is the
+main step in the proof that the monoid $V(R)/V(I)$ is isomorphic to
+$V(R/I)$.
 \end{lemma}
 
 \begin{proof}
 \uses{lem:reduction-modulo-ideal, prop:exchange-facts, rem:regular-exchange}
-The following argument is from \cite[Lemma~4.1]{LupiniSeparativity2026}.
+\source{\cite[Lemma~4.1]{LupiniSeparativity2026}}
 We use the notation of Lemma~\ref{lem:reduction-modulo-ideal}. Let
 $\theta\colon\overline{P}\to\overline{Q}$ be an isomorphism. By
 Lemma~\ref{lem:reduction-modulo-ideal} there are homomorphisms $f\colon
@@ -746,8 +743,9 @@ the same way $Q_2\in\mathcal{P}_I$. Finally $P\oplus Q_2\cong P_1\oplus
 P_2\oplus Q_2\cong Q_1\oplus Q_2\oplus P_2=Q\oplus P_2$.
 \end{proof}
 
-\begin{theorem}[Extension Theorem {\cite[Theorem~4.2]{AGOP1998}}]\label{thm:separativity-extension}
+\begin{theorem}[Extension Theorem]\label{thm:separativity-extension}
 \uses{def:separative-ideal, rem:separativity-problem, rem:regular-exchange}
+\origin{\cite[Theorem~4.2]{AGOP1998}}
 Let $R$ be a unital exchange ring and $I$ a two-sided ideal of $R$. Then
 $R$ is separative if and only if the ideal $I$ and the ring $R/I$ are
 separative.
@@ -755,7 +753,7 @@ separative.
 
 \begin{proof}
 \uses{lem:reduction-modulo-ideal, cor:ge2-separative, prop:block-reduction, lem:lifting-projectives, lem:separative-cancellation, def:shear, prop:exchange-facts}
-The following argument is from \cite[Theorem~1.1]{LupiniSeparativity2026}.
+\source{\cite[Theorem~1.1]{LupiniSeparativity2026}}
 Write $S=R/I$, an exchange ring by Proposition~\ref{prop:exchange-facts},
 and use the notation of Lemma~\ref{lem:reduction-modulo-ideal}.
 
@@ -831,25 +829,58 @@ $A'\cong\overline{A}\cong\overline{B}\cong B'$. Hence $S$ is separative.
 
 \begin{remark}\label{rem:separativity-extension}
 \uses{thm:separativity-extension, rem:separative-ideal, rem:unit-regular-k0, def:unit-regular}
-Ara, Goodearl, O'Meara and Pardo derive
-Theorem~\ref{thm:separativity-extension} from an extension theorem for
+\source{\cite[Proposition~1.4 and Theorem~4.5]{AGOP1998}; \cite[p.~124]{AGOP1998};
+  \cite[p.~123]{AGOP1998}; \cite[Remark~8.5]{AGNOPP2026}; \cite{LupiniSeparativity2026};
+  \cite[p.~122]{AGOP1998}; \cite[p.~116]{AGOP1998}}
+Theorem~\ref{thm:separativity-extension} also follows from an extension theorem for
 separative refinement monoids, applied to $V(R)$ and its submonoid $V(I)$
-(Remark~\ref{rem:separative-ideal}), using $V(R)/V(I)\cong V(R/I)$
-\cite[Proposition~1.4 and Theorem~4.5]{AGOP1998}; the proof of the monoid
-theorem that they print is due to Brookfield and is much shorter than
-their original one \cite[p.~124]{AGOP1998}. They wrote that they had been
-unable to prove the theorem with module-theoretic methods, and they credit
-the formulation in terms of refinement monoids with showing them how to
-prove it \cite[p.~123]{AGOP1998}. Writing with Nielsen and Perera, Ara,
-Goodearl, O'Meara and Pardo later described the theorem as standing in the
-way of attempts to construct a non-separative exchange ring, and observed
-that it still lacked a module-theoretic proof \cite[Remark~8.5]{AGNOPP2026}.
-The proof above, due to Lupini
-\cite{LupiniSeparativity2026}, works instead with isomorphisms between
+(Remark~\ref{rem:separative-ideal}), using $V(R)/V(I)\cong V(R/I)$.
+The proof above works instead with isomorphisms between
 finitely generated projective modules. The theorem shows that separativity
 behaves better under extensions than cancellation: there are exchange rings
 $R$ with an ideal $I$ such that $V(I)$ and $V(R/I)$ are cancellative but
-$V(R)$ is not \cite[p.~122]{AGOP1998}. By the theorem, Bergman's example of
-a directly finite von Neumann regular ring that is not unit-regular is
-separative \cite[p.~116]{AGOP1998}.
+$V(R)$ is not. There is
+a directly finite von Neumann regular ring that is not unit-regular, but is
+separative by the theorem.
 \end{remark}
+
+\history
+
+Unit-regular rings were introduced by Ehrlich in 1968 \cite{Ehrlich1968}, who characterised them in 1976 by the
+isomorphism of $R/aR$ and $r(a)$ \cite{Ehrlich1976}. Fuchs, in 1971, and Kaplansky, in unpublished notes of the same
+year, proved independently that they are the regular rings of stable range one, and in 1977 Handelman proved that they are
+the regular rings whose finitely generated projective modules cancel \cite{Fuchs1971,Handelman1977}. These credits are
+given by Goodearl \cite[Notes to Chapter~4]{Goodearl1979} and by Ara, Goodearl, Nielsen, Pardo and Perera
+\cite[Section~1]{AGNPP2025}. For the classes of rings in part~(4) of Proposition~\ref{prop:unit-regular-examples}
+Goodearl cites Pierce, Fisher and Snider, and Utumi \cite[Section~2]{Goodearl1995}. Bergman found regular rings
+that are directly finite but not unit-regular, and Ara, Goodearl, O'Meara, Pardo and Perera obtained the inverse limit of
+the same proposition from an example of Bergman \cite[Section~4]{AGOPP2025}. The text follows the books of Tuganbaev
+\cite[Section~30]{Tuganbaev2002} and Lam \cite{Lam2001}, who says Dedekind-finite for directly finite.
+
+Ara credits the realisation of countable dimension groups by ultramatricial algebras to Elliott \cite{Elliott1976} and to
+Goodearl, and the dimension groups that no regular ring realises to Wehrung \cite{Wehrung1998}; the survey, of 2009, describes
+the realisation problem as open \cite{Ara2009}. Goodearl had asked in 1995 which monoids arise from regular
+rings, and listed the two questions on directly finite rings as open; that separativity would answer
+these two was observed by O'Meara \cite[Sections~2, 3 and~5]{Goodearl1995}.
+
+The exchange property was introduced by Crawley and J\'onsson in 1964 for algebraic systems
+\cite{CrawleyJonsson1964}, and exchange rings by Warfield, who proved that their definition is symmetric
+\cite{Warfield1972}. Separativity is a notion from the theory of semigroups. Ara,
+Goodearl, O'Meara and Pardo brought it to exchange rings, posed the separativity problem in 1994, and proved the Extension
+Theorem in a paper of 1998 \cite{AGOP1998}. They derived it from a theorem on separative
+refinement monoids, for which they print a proof of Brookfield that is much shorter than their own, and obtained
+Lemma~\ref{lem:lifting-projectives} on the way with idempotent matrices. They wrote that they had been
+unable to prove the theorem with module-theoretic methods, and that the formulation with monoids had shown them the way
+\cite[pp.~122--124]{AGOP1998}. With Nielsen and Perera they later described the theorem as an obstacle to the construction
+of a non-separative exchange ring, and observed that a module-theoretic proof was still missing
+\cite[Remark~8.5]{AGNOPP2026}. In 2025 the separativity problem was said to have been open for over thirty years
+\cite[Section~1]{AGNPP2025}.
+
+The proof given here, with the lemmas on split rows and block reduction on which it rests, is from a preprint of Lupini
+posted on Zenodo in 2026, which has not been refereed \cite{LupiniSeparativity2026}.
+Corollary~\ref{cor:ge2-separative} was known before: Ara, Goodearl, O'Meara and Raphael
+proved in 2000 that separative exchange rings are GE-rings \cite{AGOR2000}, and Ara, Goodearl, Nielsen, Pardo and Perera
+that four elementary operations are enough for invertible matrices of size two \cite[Theorem~6.11]{AGNPP2025}.
+Lemma~\ref{lem:separative-cancellation} was proved in terms of monoids by Ara, Goodearl, O'Meara and Pardo
+\cite[Lemma~4.4]{AGOP1998}, and for arbitrary modules by Chen \cite[Theorem~2.2]{Chen2010}, from whom the
+criterion by diagonal reduction in Remark~\ref{rem:separative-ideal} also comes.

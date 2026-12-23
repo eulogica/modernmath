@@ -15,7 +15,7 @@ $*$-homomorphism $\pi\colon A\to B(H)$. It is *topologically
 irreducible* if $\pi(A)$ has no closed invariant subspaces other than $0$ and
 $H$, *algebraically irreducible* if it has no invariant linear subspaces
 other than $0$ and $H$, and *non-degenerate* if $\pi(A)H$ is dense in
-$H$ (Section I.9 of {cite}`Davidson1996`). A vector $x$ is *cyclic* for
+$H$. A vector $x$ is *cyclic* for
 $\pi$ if $\pi(A)x$ is dense in $H$. Two representations $\pi_1$, $\pi_2$ are
 *unitarily equivalent* if $\pi_2=U\pi_1(\cdot)U^*$ for a unitary
 $U\colon H_1\to H_2$.
@@ -26,7 +26,7 @@ $U\colon H_1\to H_2$.
 
 A representation $\pi$ of a C*-algebra is topologically irreducible if and
 only if its commutant $\pi(A)'$ consists of the scalar multiples of the
-identity (Lemma I.9.1 of {cite}`Davidson1996`).
+identity.
 :::
 
 :::{prf:proof}
@@ -42,9 +42,7 @@ hence a non-trivial projection ({prf:ref}`thm-projections-von-neumann`).
 Let $\pi$ be a topologically irreducible representation of a C*-algebra $A$
 on $H$. For every $T\in B(H)$, every finite-dimensional subspace $K\subseteq H$
 and every $\varepsilon>0$ there is $a\in A$ such that $\pi(a)|_K=T|_K$ and
-$\|a\|<\|T\|+\varepsilon$ (Theorem I.9.4 of {cite}`Davidson1996`). Davidson
-attributes the theorem to Kadison
-(Chapter I, Notes and Remarks of {cite}`Davidson1996`).
+$\|a\|<\|T\|+\varepsilon$.
 Compare the Jacobson density theorem, {prf:ref}`thm-jacobson-density`.
 :::
 
@@ -52,8 +50,7 @@ Compare the Jacobson density theorem, {prf:ref}`thm-jacobson-density`.
 By {prf:ref}`lem-irreducible-commutant` and the double commutant theorem,
 the SOT-closure of $\pi(A)$ is $B(H)$. By Kaplansky's density theorem and
 {prf:ref}`thm-homomorphisms`, for every $S\in B(H)$ and $\delta>0$ there is
-$a\in A$ with $\|a\|\leq\|S|_K\|$ and $\|(\pi(a)-S)|_K\|<\delta$
-(Lemma I.9.2 of {cite}`Davidson1996`). Apply this first to $T$, then recursively to
+$a\in A$ with $\|a\|\leq\|S|_K\|$ and $\|(\pi(a)-S)|_K\|<\delta$. Apply this first to $T$, then recursively to
 the successive errors $T-\pi(a_0+\cdots+a_n)$ on $K$, with geometrically
 decreasing tolerances; the series $a=\sum_na_n$ converges and satisfies
 $\pi(a)|_K=T|_K$ and $\|a\|<\|T\|+\varepsilon$.
@@ -63,7 +60,7 @@ $\pi(a)|_K=T|_K$ and $\|a\|<\|T\|+\varepsilon$.
 :label: cor-topological-algebraic
 
 Every topologically irreducible representation of a C*-algebra is
-algebraically irreducible (Theorem I.9.3 of {cite}`Davidson1996`). A
+algebraically irreducible. A
 representation is therefore simply called *irreducible* when it has
 these properties.
 :::
@@ -81,7 +78,7 @@ Let $J$ be an ideal of a C*-algebra $A$ and $\pi$ a non-degenerate
 representation of $J$ on $H$. Then there is a unique representation
 $\tilde\pi$ of $A$ on $H$ extending $\pi$, given by
 $\tilde\pi(a)\pi(j)x=\pi(aj)x$; and $\tilde\pi$ is irreducible if and only if
-$\pi$ is (Lemma I.9.14 of {cite}`Davidson1996`).
+$\pi$ is irreducible.
 :::
 
 :::{prf:lemma}
@@ -90,14 +87,14 @@ $\pi$ is (Lemma I.9.14 of {cite}`Davidson1996`).
 Let $\pi$ be a representation of a C*-algebra $A$ on $H$ and $J$ an ideal of
 $A$. Then the projection onto $\overline{\pi(J)H}$ lies in the centre of
 $\pi(A)''$. If $\pi$ is irreducible and $\pi(J)\neq0$, then the restriction of
-$\pi$ to $J$ is irreducible (Lemma I.9.15 of {cite}`Davidson1996`).
+$\pi$ to $J$ is irreducible.
 :::
 
 :::{prf:proposition}
 :label: prop-cyclic-decomposition
 
 Every non-degenerate representation of a C*-algebra is a direct sum of cyclic
-representations (Proposition II.1.2 of {cite}`Davidson1996`).
+representations.
 :::
 
 :::{prf:proof}
@@ -105,3 +102,26 @@ For a unit vector $x$, the closed subspace $\overline{\pi(A)x}$ is invariant
 and contains $x$, since $\pi(A)$ has trivial null space. A maximal family of
 mutually orthogonal subspaces of this form, given by Zorn's lemma, spans $H$.
 :::
+
+% history
+
+Representations of abstract C*-algebras by operators were first constructed by Gelfand and
+Neumark in 1943, to show that every such algebra is an algebra of operators
+{cite:p}`GelfandNeumark1943`. Segal turned to irreducible representations in 1947
+{cite:p}`Segal1947`. Segal's interest in them came from two sides, the unitary representations
+of locally compact groups and the mathematical foundations of quantum mechanics. In that paper a
+representation is called irreducible when it has no closed invariant subspace apart from the
+trivial ones, which is what is called topologically irreducible here, and a representation with
+a cyclic vector is called normal. Segal showed that every C*-algebra of operators has enough
+irreducible representations to separate its elements.
+
+That these representations have no invariant subspaces at all was proved by Kadison in 1957
+{cite:p}`Kadison1957Irreducible`, together with the stronger statement of
+{prf:ref}`thm-kadison-transitivity`. In 1960 Glimm and Kadison gave a version for unitary
+operators: when finitely many vectors are carried to finitely many others by some unitary
+operator, this can be done by a unitary element of the algebra (Theorem 1 of
+{cite}`GlimmKadison1960`).
+
+The text follows Section I.9 of Davidson's book, whose notes contain the attribution of the
+transitivity theorem to Kadison (Chapter I, Notes and Remarks of {cite}`Davidson1996`). The
+decomposition into cyclic representations is in Section II.1 there.

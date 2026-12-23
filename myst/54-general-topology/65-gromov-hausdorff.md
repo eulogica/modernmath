@@ -1,12 +1,18 @@
 (sec-gromov-hausdorff)=
 # The Gromov–Hausdorff distance
 
-The Gromov–Hausdorff distance of two nonempty compact metric spaces is the infimum of the Hausdorff distances of their images under isometric maps to a common metric space ({prf:ref}`def-gromov-hausdorff-distance`). The infimum is attained, and it is $0$ if and only if the two spaces are isometric
-({prf:ref}`thm-gromov-hausdorff-realised`). So it is a metric on the set of isometry classes of nonempty compact metric spaces, and this metric space is complete and separable ({prf:ref}`thm-gromov-hausdorff-space`). Gromov's criterion describes families of compact metric spaces in which every sequence has a convergent
-subsequence ({prf:ref}`thm-gromov-precompactness`).
+The Gromov–Hausdorff distance of two nonempty compact metric spaces is the infimum of the
+Hausdorff distances of their images under isometric maps to a common metric space
+({prf:ref}`def-gromov-hausdorff-distance`). The infimum is attained, and it is $0$ if and only
+if the two spaces are isometric ({prf:ref}`thm-gromov-hausdorff-realised`). So it is a metric on
+the set of isometry classes of nonempty compact metric spaces, and this metric space is complete
+and separable ({prf:ref}`thm-gromov-hausdorff-space`). Gromov's precompactness criterion
+describes families of compact metric spaces in which every sequence has a convergent subsequence
+({prf:ref}`thm-gromov-precompactness`).
 
-We write $d_H$ for the Hausdorff distance of {prf:ref}`def-hausdorff-distance`. The distance is defined here for compact spaces only. In {cite}`Gromov1981` and in Chapter I.5 of {cite}`BridsonHaefliger1999` it is defined for all metric spaces, but then different spaces can have distance $0$; for example
-$\mathbb{Q}\cap[0,1]$ and $[0,1]$ do.
+We write $d_H$ for the Hausdorff distance of {prf:ref}`def-hausdorff-distance`. The distance is
+defined here for compact spaces only. The definition makes sense for all metric spaces, but then
+different spaces can have distance $0$; for example $\mathbb{Q}\cap[0,1]$ and $[0,1]$ do.
 
 :::{prf:definition} Gromov–Hausdorff distance
 :label: def-gromov-hausdorff-distance
@@ -15,10 +21,12 @@ Let $X$ and $Y$ be nonempty compact metric spaces. The *Gromov–Hausdorff dista
 $$
 d_{GH}(X,Y)=\inf d_H(\Phi(X),\Psi(Y)),
 $$
-where the infimum is taken over all metric spaces $W$ and all isometric maps $\Phi\colon X\to W$ and $\Psi\colon Y\to W$ (§6, p. 63 of {cite}`Gromov1981`; Chapter I.5, 5.35(2), (4) of {cite}`BridsonHaefliger1999`).
+where the infimum is taken over all metric spaces $W$ and all isometric maps $\Phi\colon X\to W$ and $\Psi\colon Y\to W$.
 :::
 
-Gromov takes the infimum only over the metrics on $X\sqcup Y$ that extend the metrics of $X$ and $Y$. This gives the same number (Chapter I.5, 5.35(4) of {cite}`BridsonHaefliger1999`). The number is finite, because there are isometric maps of $X$ and $Y$ to a common metric space by {prf:ref}`thm-metric-sums`, and images of compact spaces are bounded.
+The infimum over the metrics on $X\sqcup Y$ that extend the metrics of $X$ and $Y$ is the same
+number. The number is finite, because there are isometric maps of $X$ and $Y$ to a common metric
+space by {prf:ref}`thm-metric-sums`, and images of compact spaces are bounded.
 
 :::{prf:theorem} The infimum is attained
 :label: thm-gromov-hausdorff-realised
@@ -27,7 +35,7 @@ Let $X$ and $Y$ be nonempty compact metric spaces.
 
 1. There are a compact metric space $W$ and isometric maps $\Phi\colon X\to W$ and $\Psi\colon Y\to W$ with $W=\Phi(X)\cup\Psi(Y)$ and $d_H(\Phi(X),\Psi(Y))=d_{GH}(X,Y)$.
 1. There are isometric maps $\Phi\colon X\to\ell^\infty(\mathbb{N})$ and $\Psi\colon Y\to\ell^\infty(\mathbb{N})$ with $d_H(\Phi(X),\Psi(Y))=d_{GH}(X,Y)$.
-1. We have $d_{GH}(X,Y)=0$ if and only if $X$ and $Y$ are isometric (§6, p. 63 of {cite}`Gromov1981`; Chapter I.5, Proposition 5.36 of {cite}`BridsonHaefliger1999`).
+1. We have $d_{GH}(X,Y)=0$ if and only if $X$ and $Y$ are isometric.
 
 :::
 
@@ -58,7 +66,7 @@ $$
 :::{prf:proposition} Correspondences
 :label: prop-gromov-hausdorff-correspondences
 
-Let $X$ and $Y$ be nonempty compact metric spaces. Then $d_{GH}(X,Y)=\frac12\inf\operatorname{dis}(R)$, where the infimum is taken over all correspondences $R$ between $X$ and $Y$ (Chapter I.5, 5.33 and 5.35(5) of {cite}`BridsonHaefliger1999`; Lemma 1 of {cite}`Rouyer2011`).
+Let $X$ and $Y$ be nonempty compact metric spaces. Then $d_{GH}(X,Y)=\frac12\inf\operatorname{dis}(R)$, where the infimum is taken over all correspondences $R$ between $X$ and $Y$.
 :::
 
 :::{prf:proof}
@@ -96,7 +104,7 @@ form a set. We do not distinguish between a compact metric space and its isometr
 :::{prf:theorem} The Gromov–Hausdorff space
 :label: thm-gromov-hausdorff-space
 
-The map $d_{GH}$ is a metric on $\mathcal{GH}$ (§6, p. 63 of {cite}`Gromov1981`). The metric space $\mathcal{GH}$ is complete (Theorem 0 of {cite}`Rouyer2011`), and it is separable: the isometry classes of finite metric spaces with rational distances are dense in it.
+The map $d_{GH}$ is a metric on $\mathcal{GH}$. The metric space $\mathcal{GH}$ is complete, and it is separable: the isometry classes of finite metric spaces with rational distances are dense in it.
 :::
 
 :::{prf:proof}
@@ -126,7 +134,7 @@ By the definition of $d_{GH}$ we have $d_{GH}(K,L)\le d_H(K,L)$ for all $K,L\in\
 :label: thm-gromov-precompactness
 
 Let $\mathcal{X}\subseteq\mathcal{GH}$. Suppose that there is $C\ge0$ with $\operatorname{diam}X\le C$ for all $X\in\mathcal{X}$, and that for every $\varepsilon>0$ there is $N(\varepsilon)\in\mathbb{N}$ such that every $X\in\mathcal{X}$ is the union of at most $N(\varepsilon)$ balls of radius $\varepsilon$. Then $\mathcal{X}$ is totally bounded. So
-the closure of $\mathcal{X}$ in $\mathcal{GH}$ is compact, and every sequence in $\mathcal{X}$ has a subsequence that converges in $\mathcal{GH}$ (§6, p. 64 of {cite}`Gromov1981`; Chapter I.5, Theorem 5.41 of {cite}`BridsonHaefliger1999`).
+the closure of $\mathcal{X}$ in $\mathcal{GH}$ is compact, and every sequence in $\mathcal{X}$ has a subsequence that converges in $\mathcal{GH}$.
 :::
 
 :::{prf:proof}
@@ -136,7 +144,7 @@ a correspondence with $\operatorname{dis}(R)\le5\varepsilon$, so $d_{GH}(X,X')<3
 the completeness of $\mathcal{GH}$ by {prf:ref}`cor-compact-closure-complete` and {prf:ref}`thm-compact-metric-spaces`.
 :::
 
-Conversely a convergent sequence of compact metric spaces satisfies the conditions of the theorem (Chapter I.5, Exercise 5.40 of {cite}`BridsonHaefliger1999`). Gromov proves his criterion by embedding all spaces $X\in\mathcal{X}$ in one compact metric space.
+Conversely a convergent sequence of compact metric spaces satisfies the conditions of the theorem.
 
 :::{prf:example}
 :label: ex-gromov-hausdorff
@@ -160,6 +168,29 @@ Let $X$ and $Y$ be nonempty compact metric spaces.
 
 (4) Every point of the circle has distance at most $\frac1{2n}$ from some point of $C_n$, so $d_{GH}(C_n,\mathbb{R}/\mathbb{Z})\le\frac1{2n}$ by {prf:ref}`prop-gromov-hausdorff-approximation`.
 :::
+
+% history
+
+Edwards defined a distance of compact metric spaces in 1975, in a paper on the space of all such
+spaces {cite:p}`Edwards1975`. Tuzhilin showed in a note of 2016 that it is the distance of this
+section, in another form, and that the basic properties are already proved there
+{cite:p}`Tuzhilin2016`. Gromov introduced the distance in 1981, by the metrics on the disjoint
+union of the two spaces, for the proof that a finitely generated group of polynomial growth has
+a nilpotent subgroup of finite index, and stated that it is a metric on the compact spaces up to
+isometry (§6, p. 63 of {cite}`Gromov1981`).
+
+{prf:ref}`thm-gromov-precompactness` is Gromov's criterion for the convergence of a subsequence,
+which was an ingredient of that proof (§6, p. 64 of {cite}`Gromov1981`; Chapter I.5, Theorem
+5.41 of {cite}`BridsonHaefliger1999`). Gromov embeds all spaces of the family in one compact
+metric space; the proof given here counts matrices of distances. Rouyer observed in 2011 that a
+proof of the completeness of the Gromov–Hausdorff space is not easy to find in the literature,
+and gave one (Section 2, Theorem 0 of {cite}`Rouyer2011`).
+
+Gromov, and Bridson and Haefliger, define the distance for all metric spaces. The latter use
+relations between the two spaces, which are here called correspondences, and their distance is
+twice the one used here (Chapter I.5, 5.33–5.36 of {cite}`BridsonHaefliger1999`). The formula of
+{prf:ref}`prop-gromov-hausdorff-correspondences` is also in Rouyer's paper (Lemma 1 of
+{cite}`Rouyer2011`).
 
 % formalisation-note
 
