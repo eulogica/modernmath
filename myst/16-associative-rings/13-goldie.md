@@ -163,7 +163,7 @@ is close to a theorem of Levitzki of 1945, that the nil one-sided ideals of a ri
 ring are nilpotent {cite:p}`Levitzki1945`.
 
 The text follows Section 22 of Stenström's lecture notes {cite:p}`Stenstrom1971`, which prove
-the theorem by means of the maximal right ring of quotients. The names max-ra, max-rc and Goldie
+the theorem by means of the maximal right ring of quotients. The names max-ra, max-rc, and Goldie
 ring are used here as in Passman's book (Chapter 10 of {cite}`Passman1977`), where the chain
 condition is required only for the annihilators of single elements and Goldie is credited with
 the theorem in this form.

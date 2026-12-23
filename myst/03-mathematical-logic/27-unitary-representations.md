@@ -29,7 +29,7 @@ Let $F_\infty$ be the free group on countably many generators.
 1. Comeagre many $\rho\in\mathrm{Rep}(F_\infty,U_\infty)$ are irreducible.
 1. Every orbit of $\mathrm{Rep}(F_\infty,U_\infty)$ is meagre.
 1. Some $\rho\in\mathrm{Rep}(F_\infty,U_\infty)$ has a dense orbit and, for all
-   $\tau$ in its orbit, all open $U\ni\tau$ and all open neighbourhoods $V$ of the
+   $\tau$ in its orbit, all open $U\ni\tau$, and all open neighbourhoods $V$ of the
    identity in $U_\infty$, the local orbit $O(\tau,U,V)$ is somewhere dense.
 :::
 
@@ -80,7 +80,7 @@ book of 2000 states the theorem and proves it for the free group $F_\infty$ (The
 5.9 of {cite}`Hjorth2000`). Conjugacy of unitary operators, the case of all representations of
 $\mathbb{Z}$, was treated by Kechris and Sofronidis {cite:p}`KechrisSofronidis2001`.
 
-Later work passed from groups to $C^*$-algebras. Kerr, Li and Pichot gave in 2010 criteria for
+Later work passed from groups to $C^*$-algebras. Kerr, Li, and Pichot gave in 2010 criteria for
 the turbulence of spaces of representations of a separable $C^*$-algebra, and extended Hjorth's
 argument to the irreducible representations of every such algebra that is not of type I (Theorem
 2.8 of {cite}`KerrLiPichot2010`). Farah proved independently that equivalence of pure states of

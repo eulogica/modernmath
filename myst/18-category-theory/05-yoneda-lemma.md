@@ -5,7 +5,7 @@ An object of a category is determined, up to a unique isomorphism, by the
 morphisms into it, or by the morphisms out of it. The Yoneda lemma makes this
 precise: the natural transformations out of a represented functor
 $\mathcal{C}(c,-)$ are the elements of their target at $c$. Universal
-properties, such as those of free objects, tensor products and the limits of
+properties, such as those of free objects, tensor products, and the limits of
 [](#sec-limits), are statements that certain functors are
 representable.
 
@@ -38,7 +38,7 @@ representable.
 :label: thm-yoneda
 
 Let $\mathcal{C}$ be a locally small category, $F\colon\mathcal{C}\to
-\mathbf{Set}$ a functor and $c$ an object of $\mathcal{C}$. The map
+\mathbf{Set}$ a functor, and $c$ an object of $\mathcal{C}$. The map
 $$
 \mathrm{Nat}(\mathcal{C}(c,-),F)\to Fc,\qquad \alpha\mapsto\alpha_c(1_c),
 $$

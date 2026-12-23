@@ -23,7 +23,7 @@ This page contains:
 
 - [](#sec-singular-values): symmetric sequence spaces, singular values, symmetric
   operator ideals and their norms, the moduli of convexity and smoothness, and convexity,
-  concavity and lower estimates;
+  concavity, and lower estimates;
 - [](#sec-symmetric-renorming): lattice constants from the moduli, uniform
   concavity, and a renorming with all constants equal to one;
 - [](#sec-ideal-convexity): the concavification of a $2$-convex norm, a Clarkson
@@ -56,7 +56,7 @@ $$
  \Bigl\|\sum_n\theta_nx_{\pi(n)}e_n\Bigr\|=\Bigl\|\sum_nx_ne_n\Bigr\|
 $$
 
-for every $x\in E$, every permutation $\pi$ of $\mathbb{N}$ and all scalars $\theta_n$ of modulus
+for every $x\in E$, every permutation $\pi$ of $\mathbb{N}$, and all scalars $\theta_n$ of modulus
 one, the left-hand series converging. The normalisation $\|e_1\|=1$, often made part of the
 definition, is not required here. A *symmetric norm* on $E$ is an equivalent norm under which $E$
 is again a symmetric sequence space. For a symmetric norm $L$ on $E$ we also write $L(x)$ for the
@@ -70,7 +70,7 @@ Let $E$ be a symmetric sequence space.
 
 1. Let $\Lambda$ be a norm on $c_{00}$ with
    $\Lambda(\sum_n\theta_nx_{\pi(n)}e_n)=\Lambda(x)$ for every $x\in c_{00}$, every permutation
-   $\pi$ of $\mathbb{N}$ and all scalars $\theta_n$ of modulus one; for instance, the restriction of
+   $\pi$ of $\mathbb{N}$, and all scalars $\theta_n$ of modulus one; for instance, the restriction of
    the norm of $E$. Let $x,y\in c_{00}$, and let $x^*$ and $y^*$ be the decreasing rearrangements
    of $|x|$ and $|y|$. If $\sum_{i\leq k}x^*_i\leq\sum_{i\leq k}y^*_i$ for every $k$, then
    $\Lambda(x)\leq\Lambda(y)$.
@@ -139,7 +139,7 @@ $X_{\mathbb{C}}=U|X_{\mathbb{C}}|$ is the polar decomposition
 and final spaces as $U$, since $C$ commutes with $|X_{\mathbb{C}}|$ and $X_{\mathbb{C}}$, and
 $CUC|X_{\mathbb{C}}|=X_{\mathbb{C}}$, so $CUC=U$ by uniqueness; the restriction
 $V$ of $U$ to $H$ is a partial isometry on $H$ with $X=V|X|$, initial space
-$\overline{\operatorname{Ran}|X|}$ and final space $\overline{\operatorname{Ran}X}$. In this way
+$\overline{\operatorname{Ran}|X|}$, and final space $\overline{\operatorname{Ran}X}$. In this way
 the results below for real Hilbert spaces follow from the complex case.
 :::
 
@@ -159,7 +159,7 @@ $m,n,k\geq1$.
 
 :::{prf:proof}
 By {prf:ref}`def-singular-values` we may assume that $H$ is complex: for real $H$, each
-assertion follows from the one for the complexifications of $X$, $Y$, $R$ and $S$, since
+assertion follows from the one for the complexifications of $X$, $Y$, $R$, and $S$, since
 $\operatorname{Tr}X_{\mathbb{C}}=\operatorname{Tr}X$ and
 $\langle X_{\mathbb{C}}\xi,\xi\rangle=\langle X\xi,\xi\rangle$ for $\xi\in H$. Generalised singular
 numbers are defined
@@ -168,7 +168,7 @@ trace. For $t>0$ and a bounded operator $T$ the $t$th singular number is
 $\mu_t(T)=\inf\{s\geq0:\tau(E_{(s,\infty)}(|T|))\leq t\}$. If $T$ is compact,
 $\tau(E_{(s,\infty)}(|T|))$ is the number of indices $i$ with $s_i(T)>s$, so
 $\mu_t(T)=s_n(T)$ for $n-1\leq t<n$. The inequalities $\mu_t(RTS)\leq\|R\|\|S\|\mu_t(T)$,
-$\mu_{t+s}(T+T')\leq\mu_t(T)+\mu_s(T')$ and
+$\mu_{t+s}(T+T')\leq\mu_t(T)+\mu_s(T')$, and
 $\int_0^k\mu_t(T+T')\,dt\leq\int_0^k\mu_t(T)\,dt+\int_0^k\mu_t(T')\,dt$ are given here without
 proof. The first is (1). By
 the second with $t=m-1+\varepsilon$ and $s=n-1+\varepsilon$, where
@@ -273,7 +273,7 @@ convexity is *of power type $p$* if $\delta_X(\varepsilon)\geq K\varepsilon^p$ f
 $K>0$ and all $\varepsilon$.
 :::
 
-:::{prf:definition} Convexity, concavity and lower estimates
+:::{prf:definition} Convexity, concavity, and lower estimates
 :label: def-lower-estimate
 
 Let $1\leq p<\infty$. A Banach lattice $X$ has a *lower $p$-estimate with constant $Q$* if
@@ -297,7 +297,7 @@ lower estimates.
 :::{prf:lemma} Lattice constants from the moduli
 :label: lem-lattice-constants-from-moduli
 
-Let $2\leq p<\infty$, $0\leq S<\infty$ and $K>0$, and let $E$ be a symmetric sequence space with
+Let $2\leq p<\infty$, $0\leq S<\infty$, and $K>0$, and let $E$ be a symmetric sequence space with
 $\rho_E(t)\leq St^2$ for $t>0$ and $\delta_E(\varepsilon)\geq K\varepsilon^p$ for
 $0\leq\varepsilon\leq2$. Put
 
@@ -338,7 +338,7 @@ $$
 
 the first two by expanding and the third by Hölder's inequality. Hence
 $(\sum_j|a_j|^2)^{1/2}\leq3^{1/2}\mathbb{E}|Z|$. This bound, applied coordinatewise, together
-with {prf:ref}`lem-weak-majorisation`(2), the triangle inequality and the Cauchy–Schwarz
+with {prf:ref}`lem-weak-majorisation`(2), the triangle inequality, and the Cauchy–Schwarz
 inequality, gives
 
 $$
@@ -347,7 +347,7 @@ $$
  \leq(3C_0)^{1/2}\Bigl(\sum_j\|x_j\|^2\Bigr)^{1/2}.
 $$
 
-Let $x_1,\dots,x_m$ have pairwise disjoint supports, $w_j=\sum_{i\leq j}x_i$ and $r_j=\|w_j\|$.
+Let $x_1,\dots,x_m$ have pairwise disjoint supports, $w_j=\sum_{i\leq j}x_i$, and $r_j=\|w_j\|$.
 If $r_j>0$, the vectors $(w_{j-1}\pm x_j)/r_j$ have norm one by $1$-symmetry, their difference has
 norm $2\|x_j\|/r_j\leq2$ by {prf:ref}`lem-weak-majorisation`(2), and their midpoint is
 $w_{j-1}/r_j$. Hence $r_{j-1}\leq r_j(1-K(2\|x_j\|/r_j)^p)$, so
@@ -389,7 +389,7 @@ such that
 
 1. $e^{-1}A^{-1}\|x\|\leq N(x)\leq eC_{p,q}Q\|x\|$ for $x\in E$, where $C_{p,q}$ is as in
    {prf:ref}`lem-uniform-concavity`;
-2. $(E,N)$ is $2$-convex, $q$-concave and has a lower $p$-estimate, all with constant one;
+2. $(E,N)$ is $2$-convex, $q$-concave, and has a lower $p$-estimate, all with constant one;
 3. for every $r$, the function $N^2$ is infinitely differentiable on $(0,\infty)^r$, the set of
    sequences supported in $\{1,\dots,r\}$ with positive coordinates there.
 :::
@@ -472,7 +472,7 @@ $$
 
 It has a lower $p$-estimate with constant one. Let $x,y$ be disjointly supported, and let
 $(x_i)$ and $(y_j)$ be families with $\sum_i|x_i|^q=|x|^q$ and $\sum_j|y_j|^q=|y|^q$. Put
-$a_i=M(x_i)$, $b_j=M(y_j)$, $a=(\sum_ia_i^q)^{1/q}$ and $b=(\sum_jb_j^q)^{1/q}$, and assume
+$a_i=M(x_i)$, $b_j=M(y_j)$, $a=(\sum_ia_i^q)^{1/q}$, and $b=(\sum_jb_j^q)^{1/q}$, and assume
 $a,b>0$, the other cases being trivial. The sequences
 $z_{ij}=(b_j/b)x_i+(a_i/a)y_j$ satisfy $\sum_{i,j}|z_{ij}|^q=|x|^q+|y|^q=|x+y|^q$, and by the
 lower $p$-estimate of $M$,
@@ -585,7 +585,7 @@ For positive matrices $X$ and $Y$, the partial sums of the decreasing rearrangem
 concatenation of $s(X)$ and $s(Y)$ are bounded by those of $s(X+Y)$. Indeed, $k$ largest terms of
 the concatenation are $\operatorname{Tr}(P_XX)+\operatorname{Tr}(P_YY)$ for spectral projections
 $P_X$ of $X$ and $P_Y$ of $Y$ whose ranks add up to $k$. If $P$ is the projection onto the sum of
-their ranges, then $P$ has rank at most $k$, $\operatorname{Tr}(PX)\geq\operatorname{Tr}(P_XX)$
+their ranges, then $P$ has rank at most $k$, $\operatorname{Tr}(PX)\geq\operatorname{Tr}(P_XX)$,
 and $\operatorname{Tr}(PY)\geq\operatorname{Tr}(P_YY)$ since $X,Y\geq0$, and
 $\operatorname{Tr}(P(X+Y))\leq\sum_{i\leq k}s_i(X+Y)$ by
 {prf:ref}`lem-singular-value-inequalities`(5); for $k>n$ use
@@ -598,7 +598,7 @@ $$
 $$ (eq-positive-superadditive)
 
 By {prf:ref}`lem-concavification`(2), $N(X)^2=G(X^*X)$. By the triangle inequality for $G$, the identity
-$(A+B)^*(A+B)+(A-B)^*(A-B)=2(A^*A+B^*B)$ and {eq}`eq-positive-superadditive`,
+$(A+B)^*(A+B)+(A-B)^*(A-B)=2(A^*A+B^*B)$, and {eq}`eq-positive-superadditive`,
 
 $$
  N(A+B)^2+N(A-B)^2\geq2G(A^*A+B^*B)\geq2\bigl(N(A)^p+N(B)^p\bigr)^{2/p}.
@@ -699,7 +699,7 @@ symmetric function $h$ gives $D_ix_i^{2-q}\leq D_jx_j^{2-q}$.
 :label: prop-positive-spectral-map
 
 Let $2\leq p<q<\infty$, and let $E$ be a symmetric sequence space, with norm $N$, that is
-$2$-convex, $q$-concave and has a lower $p$-estimate, all with constant one, such that $N^2$ is
+$2$-convex, $q$-concave, and has a lower $p$-estimate, all with constant one, such that $N^2$ is
 infinitely differentiable on $(0,\infty)^r$ for every $r$. For $a\in(0,\infty)^r$ let $J(a)$ be
 the gradient of $N^2/2$ on $(0,\infty)^r$ at $a$ and $f_i(a)=(a_iJ_i(a))^{1/2}$. Let $H$ be a
 Hilbert space. For a positive finite-rank operator $A$ on $H$, with non-zero eigenvalues
@@ -795,7 +795,7 @@ finite-rank operators on $H$, and $\mathcal{F}_n$ agrees with $\mathcal{F}$ on e
 finite-dimensional subspace.
 
 *Lower estimate for matrices.* Let $A=\sum_ia_iu_iu_i^*$ and $B=\sum_jb_jv_jv_j^*$ be positive
-definite, with $\alpha_i=J_i(a)$, $\beta_j=J_j(b)$ and $w_{ij}=|\langle u_i,v_j\rangle|^2$, so that
+definite, with $\alpha_i=J_i(a)$, $\beta_j=J_j(b)$, and $w_{ij}=|\langle u_i,v_j\rangle|^2$, so that
 $\sum_iw_{ij}=\sum_jw_{ij}=1$. Expanding both traces,
 
 $$
@@ -857,7 +857,7 @@ $\lambda_i$ and $\mu_j$.
 :::{prf:lemma} Interpolation
 :label: lem-ideal-interpolation
 
-Let $2\leq p<\infty$, $1<a<2$ and $p<b<\infty$, and let $E$ be a symmetric sequence space, with
+Let $2\leq p<\infty$, $1<a<2$, and $p<b<\infty$, and let $E$ be a symmetric sequence space, with
 norm $L$, that is $2$-convex and has a lower $p$-estimate, both with constant one. Let $n\geq1$
 and let $T$ be a linear map on $n\times n$ matrices with $\|TX\|_a\leq M_a\|X\|_a$ and
 $\|TX\|_b\leq M_b\|X\|_b$ for all $X$. Then for every $n\times n$ matrix $X$,
@@ -1010,9 +1010,9 @@ $\widetilde Z^*\widetilde Z=Z^*Z$ and $\widetilde Z\widetilde Z^*=ZZ^*\oplus0$, 
 $s(\mathcal{P}(A))=(s_i(\widetilde Z)^2)_i=(s_i(\widetilde Z^*)^2)_i=s(ZZ^*)=2s(A)$. The operator $A-B$ is
 a corner of $\mathcal{P}(A)-\mathcal{P}(B)$, which gives the first inequality by
 {prf:ref}`prop-symmetric-ideal-norm`(1). The four corners of
-$\mathcal{P}(A)-\mathcal{P}(B)$ are $|A^*|-|B^*|$, $A-B$, $A^*-B^*$ and $|A|-|B|$; an operator
+$\mathcal{P}(A)-\mathcal{P}(B)$ are $|A^*|-|B^*|$, $A-B$, $A^*-B^*$, and $|A|-|B|$; an operator
 matrix with a single non-zero entry $X$ has the singular values of $X$, so the triangle inequality,
-{prf:ref}`prop-ideal-absolute-value` and $L(A^*-B^*)=L(A-B)$ give the second inequality.
+{prf:ref}`prop-ideal-absolute-value`, and $L(A^*-B^*)=L(A-B)$ give the second inequality.
 :::
 
 (sec-ideal-embeddings)=
@@ -1021,14 +1021,14 @@ matrix with a single non-zero entry $X$ has the singular values of $X$, so the t
 :::{prf:theorem} Lipschitz embedding of the unit ball
 :label: thm-symmetric-ideal-embedding
 
-Let $2\leq p<\infty$, $0\leq S<\infty$ and $K>0$, and let $E$ be a real or complex symmetric
+Let $2\leq p<\infty$, $0\leq S<\infty$, and $K>0$, and let $E$ be a real or complex symmetric
 sequence space with
 
 $$
  \rho_E(t)\leq St^2\quad(t>0),\qquad\delta_E(\varepsilon)\geq K\varepsilon^p\quad(0\leq\varepsilon\leq2).
 $$
 
-There are constants $c,C>0$, depending only on $p$, $S$ and $K$, such that for every real or
+There are constants $c,C>0$, depending only on $p$, $S$, and $K$, such that for every real or
 complex Hilbert space $H$ there is a map $F\colon B_{S_E(H)}\to S_2(H\oplus H)$ with
 
 $$
@@ -1041,7 +1041,7 @@ $$
 Fix, for each $1<s<\infty$, a constant $\gamma_s$ as in {prf:ref}`lem-davies-multiplier`, and let
 $K_p$ be as in {prf:ref}`prop-ideal-absolute-value`.
 By {prf:ref}`lem-lattice-constants-from-moduli`, $E$ is $2$-convex with constant $A_0$ and has a
-lower $p$-estimate with constant $Q_0$, where $A_0$ and $Q_0$ depend only on $p$, $S$ and $K$. Let
+lower $p$-estimate with constant $Q_0$, where $A_0$ and $Q_0$ depend only on $p$, $S$, and $K$. Let
 $q=2p$, and let $N$ be the symmetric norm of {prf:ref}`lem-symmetric-renorming`, so that
 $\alpha\|x\|\leq N(x)\leq\beta\|x\|$ with $\alpha=e^{-1}A_0^{-1}$ and $\beta=eC_{p,2p}Q_0$. Let
 $\mathcal{F}$ be the map of {prf:ref}`prop-positive-spectral-map` for $N$ on $H\oplus H$,
@@ -1060,7 +1060,7 @@ $$
 $$
 
 So $C=2\sqrt2\,p\beta(K_p+1)$ and $c=(2^{2-p}k_p(2\beta)^{2-p}\alpha^p)^{1/2}$ satisfy the assertion, and they
-depend only on $p$, $S$ and $K$.
+depend only on $p$, $S$, and $K$.
 :::
 
 For $p=2$ there is a simpler argument. Applying
@@ -1077,7 +1077,7 @@ for matrices by von Neumann in 1937: a symmetric norm on $n$-tuples, applied to 
 values, gives a norm on the $n\times n$ matrices {cite:p}`vonNeumann1937Matrix`. Schatten and
 von Neumann carried this over to compact operators in their papers on cross-spaces
 {cite:p}`SchattenvonNeumann1946, SchattenvonNeumann1948`, from which the Schatten classes have
-their name. This early history is told by Diestel, Jarchow and Pietsch
+their name. This early history is told by Diestel, Jarchow, and Pietsch
 {cite:p}`DiestelJarchowPietsch2001`. The books of Schatten {cite:p}`Schatten1960` and of Gohberg
 and Krein {cite:p}`GohbergKrein1969` give a full account of the ideals defined by symmetric
 norms. Fack and Kosaki extended the singular numbers and their inequalities to von Neumann
@@ -1106,6 +1106,6 @@ Naor and Ren conjectured {prf:ref}`thm-symmetric-ideal-embedding` (Section 1.4, 
 $L^p$-spaces, they deduce it (Section 1.4, p. 16 of {cite}`NaorRen2026`) from the Hölder
 estimates that Ricard proved for the noncommutative Mazur maps (Section 1 of
 {cite}`Ricard2015`). The theorem was proved by Lupini in a preprint of 2026 that has not been
-refereed {cite:p}`LupiniSymmetricIdeals2026`. The renorming, the inequalities for the ideals and
+refereed {cite:p}`LupiniSymmetricIdeals2026`. The renorming, the inequalities for the ideals, and
 the constants of [](#sec-symmetric-renorming) to [](#sec-ideal-embeddings) are taken from it, as
 is the simpler argument for $p=2$ (Section 6 of {cite}`LupiniSymmetricIdeals2026`).

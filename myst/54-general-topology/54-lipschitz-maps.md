@@ -3,14 +3,14 @@
 
 A map between pseudometric spaces is Lipschitz if it multiplies distances by at most a constant ({prf:ref}`def-lipschitz-map`). Lipschitz maps are uniformly continuous, and they preserve bounded sets
 ({prf:ref}`prop-lipschitz-maps`). A real-valued Lipschitz function on a subset extends to the whole space with the same constant ({prf:ref}`thm-lipschitz-extension`). A map that is Lipschitz and does not contract distances by more
-than a constant factor is bi-Lipschitz, and two pseudometrics related in this way have the same topology, the same bounded sets and the same Cauchy sequences ({prf:ref}`prop-bi-lipschitz-maps`).
+than a constant factor is bi-Lipschitz, and two pseudometrics related in this way have the same topology, the same bounded sets, and the same Cauchy sequences ({prf:ref}`prop-bi-lipschitz-maps`).
 
 Quasi-isometries, for which the estimates need only hold up to an additive constant, are treated on the page about finitely generated groups ({prf:ref}`def-quasi-isometry`). Hölder maps are treated in a section of their own ({prf:ref}`def-holder-map`).
 
 :::{prf:definition} Lipschitz map
 :label: def-lipschitz-map
 
-Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map and $K\ge0$ a real number.
+Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map, and $K\ge0$ a real number.
 
 1. The map $f$ is *$K$-Lipschitz* if $d(f(x),f(x'))\le K\,d(x,x')$ for all $x,x'\in X$, and it is *Lipschitz* if it is $K$-Lipschitz for some $K$.
 1. For $A\subseteq X$, the map $f$ is *$K$-Lipschitz on $A$* if its restriction to $A$ is $K$-Lipschitz. It is *locally Lipschitz* if every point of $X$ has a neighbourhood on which $f$ is Lipschitz.
@@ -21,7 +21,7 @@ Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map and $K\ge0$ a rea
 :::{prf:proposition} Lipschitz maps
 :label: prop-lipschitz-maps
 
-Let $X$, $Y$ and $Z$ be pseudometric spaces and $f\colon X\to Y$ a $K$-Lipschitz map.
+Let $X$, $Y$, and $Z$ be pseudometric spaces and $f\colon X\to Y$ a $K$-Lipschitz map.
 
 1. The map $f$ is uniformly continuous, and so it is continuous.
 1. The map $f$ is $L$-Lipschitz for every $L\ge K$. If $g\colon Y\to Z$ is $L$-Lipschitz, then $g\circ f$ is $LK$-Lipschitz. If $Y=X$, the iterate $f^n$ is $K^n$-Lipschitz for every $n\in\mathbb{N}$.
@@ -72,7 +72,7 @@ $\min(f,g)=-\max(-f,-g)$.
 :::{prf:theorem} Extension of Lipschitz functions
 :label: thm-lipschitz-extension
 
-Let $X$ be a pseudometric space, $A\subseteq X$ a nonempty subset and $K\ge0$.
+Let $X$ be a pseudometric space, $A\subseteq X$ a nonempty subset, and $K\ge0$.
 
 1. Let $f\colon A\to\mathbb{R}$ be $K$-Lipschitz. The formulas
    $$
@@ -97,7 +97,7 @@ the maximum metric.
 :::{prf:proposition} Locally Lipschitz maps
 :label: prop-locally-lipschitz
 
-Let $X$, $Y$ and $Z$ be pseudometric spaces.
+Let $X$, $Y$, and $Z$ be pseudometric spaces.
 
 1. Lipschitz maps are locally Lipschitz, and locally Lipschitz maps are continuous.
 1. If $f\colon X\to Y$ and $g\colon Y\to Z$ are locally Lipschitz, then $g\circ f$ is locally Lipschitz. If $f\colon X\to Y$ and $g\colon X\to Z$ are locally Lipschitz, then so is $(f,g)\colon X\to Y\times Z$, for the maximum pseudometric. If
@@ -120,7 +120,7 @@ which $f$ is $L$-Lipschitz. There is $n\ge L$ with $x_n,y_n\in U$, and then $n\,
 :::{prf:proposition} Joint continuity
 :label: prop-lipschitz-joint-continuity
 
-Let $T$ be a topological space, $Y$ and $Z$ pseudometric spaces, $D\subseteq Y$ a dense subset and $K\ge0$. Let $f\colon T\times Y\to Z$ be a map such that $f(t,\cdot)\colon Y\to Z$ is $K$-Lipschitz for every $t\in T$ and $f(\cdot,y)\colon T\to Z$ is continuous for
+Let $T$ be a topological space, $Y$ and $Z$ pseudometric spaces, $D\subseteq Y$ a dense subset, and $K\ge0$. Let $f\colon T\times Y\to Z$ be a map such that $f(t,\cdot)\colon Y\to Z$ is $K$-Lipschitz for every $t\in T$ and $f(\cdot,y)\colon T\to Z$ is continuous for
 every $y\in D$. Then $f$ is continuous.
 :::
 
@@ -136,7 +136,7 @@ The points $(t,y')$ with these properties form a neighbourhood of $(t_0,y_0)$.
 :::{prf:proposition} Antilipschitz maps
 :label: prop-antilipschitz-maps
 
-Let $X$, $Y$ and $Z$ be pseudometric spaces and $f\colon X\to Y$ a $K$-antilipschitz map.
+Let $X$, $Y$, and $Z$ be pseudometric spaces and $f\colon X\to Y$ a $K$-antilipschitz map.
 
 1. If $X$ is a metric space, then $f$ is injective. If $g\colon Y\to Z$ is $L$-antilipschitz, then $g\circ f$ is $KL$-antilipschitz.
 1. If $g\colon Y\to X$ satisfies $f(g(y))=y$ for all $y\in Y$, then $g$ is $K$-Lipschitz. If a $K$-Lipschitz map $f'\colon X\to Y$ and a map $g\colon Y\to X$ satisfy $f'(g(y))=y$ for all $y\in Y$, then $g$ is $K$-antilipschitz.
@@ -154,7 +154,7 @@ Let $X$, $Y$ and $Z$ be pseudometric spaces and $f\colon X\to Y$ a $K$-antilipsc
 
 (3) For $x,x'\in f^{-1}(B)$ we have $d(x,x')\le K\,d(f(x),f(x'))\le K\operatorname{diam}B$.
 
-(4) As $f$ is continuous, the inverse images of open sets are open. Conversely let $x\in X$, $r>0$ and $s=\frac{r}{K+1}$. If $f(x')\in B(f(x),s)$, then $d(x,x')\le Ks<r$. So $f^{-1}(B(f(x),s))$ is contained in $B(x,r)$, and every open set of $X$ is the inverse image of an
+(4) As $f$ is continuous, the inverse images of open sets are open. Conversely let $x\in X$, $r>0$, and $s=\frac{r}{K+1}$. If $f(x')\in B(f(x),s)$, then $d(x,x')\le Ks<r$. So $f^{-1}(B(f(x),s))$ is contained in $B(x,r)$, and every open set of $X$ is the inverse image of an
 open set of $Y$. If $X$ is a metric space, $f$ is also injective by (1).
 
 (5) Let $(f(x_n))$ be a Cauchy sequence in $f(X)$. As $f$ is antilipschitz, $(x_n)$ is also a Cauchy sequence. It converges to a point $x$, and $f(x_n)\to f(x)\in f(X)$, because $f$ is continuous. The other claims follow from
@@ -220,10 +220,10 @@ the same constant {cite:p}`Kirszbraun1934`. For the Euclidean metric this does n
 
 The definition and the extension theorem follow the first chapter of the book of Benyamini and
 Lindenstrauss {cite:p}`BenyaminiLindenstrauss2000`, whose Lemma 1.1 contains the existence of
-the extensions for metric spaces. The results on locally Lipschitz, antilipschitz and
+the extensions for metric spaces. The results on locally Lipschitz, antilipschitz, and
 bi-Lipschitz maps are arranged as in Mathlib.
 
 % formalisation-note
 
 The statements are formalised in Mathlib. The definitions and most results are in the files `Lipschitz.lean` of the two folders `EMetricSpace` and `MetricSpace` of `Topology`, by Rohan Mitta, Kevin Buzzard, Alistair Tucker,
-Johannes Hölzl, Yury Kudryashov and Winston Yin. Antilipschitz and bi-Lipschitz maps are treated in the files `Antilipschitz.lean`, by Yury Kudryashov, and `Bilipschitz.lean`, by Jireh Loreaux, and some results are in files by Sébastien Gouëzel.
+Johannes Hölzl, Yury Kudryashov, and Winston Yin. Antilipschitz and bi-Lipschitz maps are treated in the files `Antilipschitz.lean`, by Yury Kudryashov, and `Bilipschitz.lean`, by Jireh Loreaux, and some results are in files by Sébastien Gouëzel.

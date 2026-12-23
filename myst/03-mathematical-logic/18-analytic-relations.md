@@ -3,7 +3,7 @@
 
 Orbit equivalence relations of Polish group actions are analytic, and many of
 them are not Borel. For analytic equivalence relations Silver's dichotomy
-becomes Burgess's trichotomy: countably many, $\aleph_1$ many or perfectly many
+becomes Burgess's trichotomy: countably many, $\aleph_1$ many, or perfectly many
 classes. Every analytic equivalence relation is the orbit equivalence relation
 of a Borel action of a standard Borel group, and there is a universal
 analytic equivalence relation.
@@ -18,7 +18,7 @@ relation $E_{\omega_1}$ on $\mathrm{LO}$ identifies two linear orders if both
 are not well-orders or if they are isomorphic.
 :::
 
-:::{prf:proposition} Linear orders, well-orders and $E_{\omega_1}$
+:::{prf:proposition} Linear orders, well-orders, and $E_{\omega_1}$
 :label: prop-lo-wo
 
 The set $\mathrm{LO}$ is Borel, and $\mathrm{WO}$ is coanalytic and not
@@ -53,7 +53,7 @@ generates an equivalence relation with perfectly many classes.
 :label: thm-burgess-trichotomy
 
 An analytic equivalence relation on a standard Borel space has countably many,
-$\aleph_1$ many or perfectly many classes. This follows from
+$\aleph_1$ many, or perfectly many classes. This follows from
 {prf:ref}`thm-burgess-union`,
 together with Silver's theorem ({prf:ref}`thm-silver`) and the statement on
 families of Borel sets in {prf:ref}`def-omega1-smooth`.

@@ -135,6 +135,6 @@ Arens product goes back to a paper of 1951 on extensions of bilinear operations
 representations and central projections goes back to Dixmier's note of 1954 on normal
 homomorphisms ({cite}`Dixmier1954`; 3.8.14 of {cite}`Pedersen2018`).
 
-The text follows the books of Sakai, Pedersen and Blackadar
+The text follows the books of Sakai, Pedersen, and Blackadar
 {cite:p}`Sakai1971, Pedersen2018, Blackadar2006`. Sakai takes the dual space condition as the
 definition of a W*-algebra, as is done here.

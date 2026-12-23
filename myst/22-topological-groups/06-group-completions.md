@@ -21,10 +21,10 @@ Cauchy* (respectively, *right Cauchy*) if for every
 $U\in\mathcal{V}(e_G)$ there is $\alpha_0$ with $g_\alpha^{-1}g_\beta\in U$
 (respectively, $g_\beta g_\alpha^{-1}\in U$) for all $\alpha,\beta>\alpha_0$,
 and *Cauchy* if it is both.
-These are the Cauchy nets for the left, the right and the two-sided
+These are the Cauchy nets for the left, the right, and the two-sided
 uniformity of {prf:ref}`def-group-uniformities`. If $(g_\alpha)$ is
 left Cauchy, then $(g_\alpha^{-1})$ is right Cauchy, and
-continuous homomorphisms preserve Cauchy, left Cauchy and right Cauchy nets.
+continuous homomorphisms preserve Cauchy, left Cauchy, and right Cauchy nets.
 :::
 
 :::{prf:definition} Raikov and Weil completeness
@@ -219,7 +219,7 @@ complete left-invariant metric; see also {prf:ref}`ex-s-infinity`.
 :::{prf:theorem} Extension of bilinear maps
 :label: thm-bilinear-extension
 
-Let $E$, $F$ and $G$ be complete Hausdorff abelian topological groups,
+Let $E$, $F$, and $G$ be complete Hausdorff abelian topological groups,
 written additively, let $A$ be a dense subgroup of $E$ and $B$ a dense
 subgroup of $F$, and let $f\colon A\times B\to G$ be a $\mathbb{Z}$-bilinear
 map, that is, $f(x+x',y)=f(x,y)+f(x',y)$ and $f(x,y+y')=f(x,y)+f(x,y')$, which
@@ -230,7 +230,7 @@ not use that $E$ and $F$ are complete or Hausdorff.
 :::
 
 :::{prf:proof}
-For abelian groups the left, right and two-sided Cauchy nets coincide, and
+For abelian groups the left, right, and two-sided Cauchy nets coincide, and
 $G$ is complete, so every Cauchy net in $G$ converges
 ({prf:ref}`def-cauchy-nets` and {prf:ref}`def-raikov-weil-complete`). We
 use {prf:ref}`thm-identity-neighbourhoods` to choose neighbourhoods of $0$.
@@ -329,7 +329,7 @@ general theory. The $p$-adic numbers are due to Hensel. Prüfer studied in 1925 
 infinite systems of congruences for all moduli, and decomposed the ring of their fractions into
 fields of $p$-adic numbers {cite:p}`Pruefer1925`.
 
-The text follows the book of Außenhofer, Dikranjan and Giordano Bruno (Chapter 7 of
+The text follows the book of Außenhofer, Dikranjan, and Giordano Bruno (Chapter 7 of
 {cite}`AussenhoferDikranjanGiordanoBruno2022`), which contains the example of the symmetric
 groups, and Chapter III of Bourbaki {cite:p}`Bourbaki1989`. Bourbaki calls a group complete when
 it is Weil complete here. The Weil completion and the extension of bilinear maps are taken from
@@ -340,9 +340,9 @@ Bourbaki, and so are the quotients of metrizable groups (Chapter IX, §3 of
 
 The completion of a
 group whose left and right uniformities coincide, the extension of
-homomorphisms to it, the extension of bilinear maps and the completeness of
+homomorphisms to it, the extension of bilinear maps, and the completeness of
 quotients are formalised in Mathlib, in the files
 `Mathlib/Topology/Algebra/GroupCompletion.lean` and
 `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean` (Patrick Massot
 and Johannes Hölzl) and `Mathlib/Topology/Algebra/Group/Quotient.lean`
-(Johannes Hölzl, Mario Carneiro, Patrick Massot and Yury Kudryashov).
+(Johannes Hölzl, Mario Carneiro, Patrick Massot, and Yury Kudryashov).

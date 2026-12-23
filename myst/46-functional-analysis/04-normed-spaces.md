@@ -1,14 +1,14 @@
 ---
-description: "Normed spaces and Banach spaces, with the definition of completeness, bounded linear operators, operator norms, closed subspaces, quotients and direct sums."
+description: "Normed spaces and Banach spaces, with the definition of completeness, bounded linear operators, operator norms, closed subspaces, quotients, and direct sums."
 ---
 
 (sec-normed-spaces)=
-# Normed spaces, Banach spaces and operators
+# Normed spaces, Banach spaces, and operators
 
 A Banach space is a vector space with a complete norm. The continuous linear
 maps between normed spaces are the bounded ones; with the operator norm they
 form a normed space, complete when the target is complete. Closed subspaces,
-quotients by closed subspaces and finite direct sums of Banach spaces are
+quotients by closed subspaces, and finite direct sums of Banach spaces are
 Banach spaces, and two norms are equivalent when the identity map is an
 isomorphism between them.
 
@@ -17,7 +17,7 @@ isomorphism between them.
 
 A *norm* on a vector space $V$ over $\mathbb{F}\in\{\mathbb{R},\mathbb{C}\}$
 is a function $\|\cdot\|\colon V\to[0,\infty)$ such that $\|x\|=0$ only for
-$x=0$, $\|\lambda x\|=|\lambda|\,\|x\|$ and $\|x+y\|\leq\|x\|+\|y\|$ for all
+$x=0$, $\|\lambda x\|=|\lambda|\,\|x\|$, and $\|x+y\|\leq\|x\|+\|y\|$ for all
 $x,y\in V$ and $\lambda\in\mathbb{F}$. A *normed space* is a vector space
 with a norm, a metric space for $d(x,y)=\|x-y\|$, and a *Banach space* is
 a normed space that is complete for this metric. A closed subspace of a Banach space is a
@@ -81,7 +81,7 @@ For Banach spaces $X$ and $Y$, the compact operators from $X$ to $Y$ form a norm
 of $B(X,Y)$ that contains the operators of finite rank.
 :::
 
-:::{prf:definition} Equivalent norms, isomorphisms and isometries
+:::{prf:definition} Equivalent norms, isomorphisms, and isometries
 :label: def-equivalent-norms
 
 Two norms $\|\cdot\|_1$ and $\|\cdot\|_2$ on a vector space are

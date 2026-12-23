@@ -11,7 +11,7 @@ neighbourhoods, and the $T_{2\frac12}$ spaces, in which distinct points have
 neighbourhoods with disjoint closures. Every space has a largest Hausdorff quotient
 ({prf:ref}`thm-hausdorff-quotient`).
 
-Inseparable points and $T_0$, $T_1$ and $R_0$ spaces are those of [](#sec-t0-t1-spaces).
+Inseparable points and $T_0$, $T_1$, and $R_0$ spaces are those of [](#sec-t0-t1-spaces).
 
 :::{prf:definition} Separation by neighbourhoods
 :label: def-separated-by-neighbourhoods
@@ -57,7 +57,7 @@ open sets that contain $A\cup B$ and $C$.
 $f^{-1}(V)$ are disjoint open sets that contain $f^{-1}(A)$ and $f^{-1}(B)$.
 :::
 
-:::{prf:definition} Hausdorff, $R_1$ and $T_{2\frac12}$ spaces
+:::{prf:definition} Hausdorff, $R_1$, and $T_{2\frac12}$ spaces
 :label: def-hausdorff-space
 
 Let $X$ be a topological space.
@@ -129,13 +129,13 @@ and $y$.
 :label: prop-unique-limits
 
 Let $I$ be a set, $\mathcal{F}$ a filter on $I$, $X$ a topological space,
-$f,g\colon I\to X$ maps and $a,b\in X$.
+$f,g\colon I\to X$ maps, and $a,b\in X$.
 
-1. If $X$ is a Hausdorff space, $\mathcal{F}$ is proper and $f$ has limits $a$ and $b$
+1. If $X$ is a Hausdorff space, $\mathcal{F}$ is proper, and $f$ has limits $a$ and $b$
    along $\mathcal{F}$, then $a=b$. More generally, if $X$ is a Hausdorff space, $f$ has
-   limit $a$ and $g$ has limit $b$ along $\mathcal{F}$, and every $M\in\mathcal{F}$ contains
+   limit $a$, and $g$ has limit $b$ along $\mathcal{F}$, and every $M\in\mathcal{F}$ contains
    an $i$ with $f(i)=g(i)$, then $a=b$.
-1. If $X$ is an $R_1$ space, $\mathcal{F}$ is proper and $f$ has limits $a$ and $b$
+1. If $X$ is an $R_1$ space, $\mathcal{F}$ is proper, and $f$ has limits $a$ and $b$
    along $\mathcal{F}$, then $a$ and $b$ are inseparable.
 1. If $X$ is an $R_1$ space, the set of the pairs $(x,y)$ of inseparable points is
    closed in $X\times X$.
@@ -160,7 +160,7 @@ complement of the set is open by {prf:ref}`prop-product-topology`.
 :::{prf:proposition} Coincidence of continuous maps
 :label: prop-coincidence-set
 
-Let $X$ be a topological space, $Y$ a Hausdorff space and $f,g\colon X\to Y$ maps.
+Let $X$ be a topological space, $Y$ a Hausdorff space, and $f,g\colon X\to Y$ maps.
 
 1. If $f$ and $g$ are continuous, the set $\{x\in X:f(x)=g(x)\}$ is closed in $X$. If $A\subseteq X$ is closed and $f$ and $g$ are
    continuous on $A$, then $\{x\in A:f(x)=g(x)\}$ is closed in $X$.
@@ -288,7 +288,7 @@ of the diagonal of $Y$ is the set in the statement, and
 {prf:ref}`thm-hausdorff-criteria` applies.
 
 (2) Let $\pi\colon X\to X_0$ be the canonical map onto the separation quotient. It is
-inducing, surjective and open, and $X_0$ is a $T_0$ space
+inducing, surjective, and open, and $X_0$ is a $T_0$ space
 ({prf:ref}`thm-separation-quotient`). If $X_0$ is Hausdorff, then $X$ is $R_1$ by
 {prf:ref}`prop-hausdorff-permanence`. Conversely, let $X$ be $R_1$ and
 $\pi(x)\neq\pi(y)$. Then $x$ and $y$ are not inseparable, so they have disjoint open
@@ -356,7 +356,7 @@ in 1948 {cite:p}`Samuel1948Ultrafilters`, according to Herrlich and Strecker (p.
 
 The text follows Bourbaki (Chapter I, §8 of {cite}`Bourbaki1989`), where the Hausdorff spaces
 are also called separated, and Willard's book (Section 13 of {cite}`Willard1970`). The
-equivalence of (a), (b) and (d) in {prf:ref}`thm-hausdorff-criteria` is proved by Bourbaki
+equivalence of (a), (b), and (d) in {prf:ref}`thm-hausdorff-criteria` is proved by Bourbaki
 (Chapter I, §8, no. 1, Proposition 1 of {cite}`Bourbaki1989`) and by Willard (Theorem 13.7 of
 {cite}`Willard1970`). The existence of a Hausdorff space with the universal property of
 {prf:ref}`thm-hausdorff-quotient` is an exercise in Bourbaki (Chapter I, §8, Exercise 27 of
@@ -367,7 +367,7 @@ equivalence of (a), (b) and (d) in {prf:ref}`thm-hausdorff-criteria` is proved b
 
 The statements are formalised in Mathlib, in the files
 `Topology/Separation/SeparatedNhds.lean`,
-`Topology/Separation/Basic.lean` and
+`Topology/Separation/Basic.lean`, and
 `Topology/Separation/Hausdorff.lean`, by Johannes Hölzl and Mario Carneiro, with
 the definition of $T_{2\frac12}$ spaces in `Topology/Separation/Regular.lean`, by
 the same authors.

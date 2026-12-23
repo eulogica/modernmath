@@ -17,7 +17,7 @@ For C*-algebras $A_1$ and $A_2$, the algebraic tensor product
 $A_1\odot A_2$ is a $*$-algebra with $(a_1\otimes a_2)(b_1\otimes
 b_2)=a_1b_1\otimes a_2b_2$ and $(a_1\otimes a_2)^*=a_1^*\otimes a_2^*$. A
 *C\*-norm* on $A_1\odot A_2$ is a norm satisfying $\|x^*\|=\|x\|$,
-$\|xy\|\leq\|x\|\,\|y\|$ and $\|x^*x\|=\|x\|^2$. The *maximal* norm $\|x\|_{\max}$ is the supremum
+$\|xy\|\leq\|x\|\,\|y\|$, and $\|x^*x\|=\|x\|^2$. The *maximal* norm $\|x\|_{\max}$ is the supremum
 of $\|\pi(x)\|$ over all $*$-homomorphisms $\pi\colon A_1\odot A_2\to B(H)$.
 The *minimal*, or spatial, norm $\|x\|_{\min}$ is the norm of $x$ as an
 operator on $H_1\otimes H_2$, for faithful representations $A_i\subseteq
@@ -61,7 +61,7 @@ The following hold.
 
 1. Finite-dimensional C*-algebras are nuclear, since $A\odot B$ is already
    complete; so are commutative C*-algebras, the compact operators
-   $\mathcal{K}(H)$ and the Cuntz algebras.
+   $\mathcal{K}(H)$, and the Cuntz algebras.
 1. Finite direct sums and minimal tensor products of nuclear C*-algebras
    are nuclear.
 1. $B(\ell^2)$ is not nuclear, and for a discrete group $G$ the full and the
@@ -134,7 +134,7 @@ not nuclear is due to Wassermann {cite:p}`Wassermann1976`.
 {prf:ref}`thm-brown-stable-isomorphism` was proved by Brown in 1977, with applications to the
 extensions of C*-algebras {cite:p}`Brown1977`. Brown's argument is an abstract form of the one
 by which Dixmier and Douady had treated continuous fields of Hilbert spaces in 1963
-{cite:p}`DixmierDouady1963`. In the same volume Brown, Green and Rieffel deduced that two
+{cite:p}`DixmierDouady1963`. In the same volume Brown, Green, and Rieffel deduced that two
 C*-algebras with strictly positive elements are stably isomorphic exactly when they are strongly
 Morita equivalent {cite:p}`BrownGreenRieffel1977`.
 

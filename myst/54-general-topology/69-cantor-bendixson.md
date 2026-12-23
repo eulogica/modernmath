@@ -131,7 +131,7 @@ Let $X$ be a topological space and $A\subseteq X$.
 :::{prf:example}
 :label: ex-cantor-bendixson-derivatives
 
-1. Let $A=\{0\}\cup\{\frac1n:n\ge1\}\cup\{\frac1n+\frac1m:n,m\ge1\}\subseteq\mathbb{R}$. Then $A^{(1)}=\{0\}\cup\{\frac1n:n\ge1\}$, $A^{(2)}=\{0\}$ and $A^{(3)}=\emptyset$. So $A$ is a scattered compact space of Cantor–Bendixson rank $3$.
+1. Let $A=\{0\}\cup\{\frac1n:n\ge1\}\cup\{\frac1n+\frac1m:n,m\ge1\}\subseteq\mathbb{R}$. Then $A^{(1)}=\{0\}\cup\{\frac1n:n\ge1\}$, $A^{(2)}=\{0\}$, and $A^{(3)}=\emptyset$. So $A$ is a scattered compact space of Cantor–Bendixson rank $3$.
 1. The set $\mathbb{Q}\subseteq\mathbb{R}$ is preperfect. So $\mathbb{Q}^{(\alpha)}=\mathbb{Q}$ for all $\alpha$, and the rank is $0$. The countable space $\mathbb{Q}$ is not scattered, and in {prf:ref}`prop-scattered-sets`(4) the condition that the subset is closed cannot be omitted.
 1. For $A=[0,1]\cup\mathbb{Z}\subseteq\mathbb{R}$ we have $A^{(1)}=[0,1]=\mathrm{K}(A)$, and the rank is $1$.
 
@@ -168,4 +168,4 @@ scattered set as a problem (Problem 1.7.10 of {cite}`Engelking1989`).
 
 % formalisation-note
 
-{prf:ref}`def-cantor-bendixson-derivative`, {prf:ref}`prop-cantor-bendixson-derivatives`, the perfect kernel and {prf:ref}`thm-perfect-kernel` are formalised in Mathlib, in the file `Topology/CantorBendixson.lean` by Zikang Yu.
+{prf:ref}`def-cantor-bendixson-derivative`, {prf:ref}`prop-cantor-bendixson-derivatives`, the perfect kernel, and {prf:ref}`thm-perfect-kernel` are formalised in Mathlib, in the file `Topology/CantorBendixson.lean` by Zikang Yu.

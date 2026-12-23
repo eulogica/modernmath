@@ -1,12 +1,12 @@
 (sec-regular-categories)=
-# Regular, exact and homological categories
+# Regular, exact, and homological categories
 
 Regular categories and Barr-exact categories recapture the exactness
 properties of abelian categories without additivity. A regular category has quotients
 by the equivalence relations that come from morphisms; it is exact, or Barr-exact, when every
 internal equivalence relation is of this kind; and the exact completion of a
 regular category adds the missing quotients freely. Sets, groups, categories
-of presheaves and Grothendieck toposes are exact, and an additive category is
+of presheaves, and Grothendieck toposes are exact, and an additive category is
 exact in this sense exactly when it is abelian. Homological categories, such
 as the category of groups, also satisfy the short five lemma. The left heart
 of [](#sec-quasi-abelian-categories) has an analogue for categories
@@ -66,12 +66,12 @@ sense are different from the Quillen-exact categories (compare {prf:ref}`def-exa
 :::{prf:theorem}
 :label: thm-abelian-additive-exact
 
-The categories of sets and of groups, every abelian category and every
+The categories of sets and of groups, every abelian category, and every
 category of set-valued functors on a small category are exact; so is every Grothendieck topos
 ({prf:ref}`prop-topos-properties`). The category of torsion-free
 abelian groups is regular but not exact, and the category of Stone spaces
 is regular but not exact. A category is abelian if and
-only if it is additive and exact, if and only if it is non-empty, preadditive
+only if it is additive and exact, if and only if it is non-empty, preadditive,
 and exact.
 :::
 
@@ -84,21 +84,21 @@ epimorphisms, a commutative diagram formed by two split epimorphisms
 $\alpha'\colon A'\to B$ and $\alpha\colon A\to B$ with chosen right inverses
 $\beta'$ and $\beta$ and kernels $\kappa'\colon K\to A'$ and
 $\kappa\colon K\to A$, and a morphism $\theta\colon A'\to A$ with
-$\theta\kappa'=\kappa$, $\alpha\theta=\alpha'$ and $\theta\beta'=\beta$. The
+$\theta\kappa'=\kappa$, $\alpha\theta=\alpha'$, and $\theta\beta'=\beta$. The
 category satisfies the *split short five lemma* if in every such diagram
 $\theta$ is an isomorphism. A pointed category with pull-backs of split
 epimorphisms is *protomodular*, or Bourn-protomodular, if and only if it
 satisfies the split short five lemma, and a category is *homological* if
-it is pointed, regular and protomodular. The category of groups is protomodular,
+it is pointed, regular, and protomodular. The category of groups is protomodular,
 and so is every abelian category. A pointed regular category
 is homological if and only if the short five lemma holds in it. In a homological category a
 *short exact sequence* $*\to K\xrightarrow{k}X\xrightarrow{p}Y\to*$ is a
 pair $(k,p)$ in which $p$ is a regular epimorphism and $k$ is a kernel of $p$; equivalently, $k$ is a kernel
 of $p$ and $p$ a cokernel of $k$. A category is *semi-abelian* if it is
-pointed, exact and protomodular and has binary coproducts; so an exact homological category
+pointed, exact, and protomodular and has binary coproducts; so an exact homological category
 falls short of being semi-abelian only in that it need not have binary
 coproducts. The varieties of
-groups, of rings without unit and of modules over a ring are semi-abelian,
+groups, of rings without unit, and of modules over a ring are semi-abelian,
 and a category is abelian if and only if both it and its opposite are
 semi-abelian.
 :::
@@ -167,7 +167,7 @@ $\mathrm{Ex}(\mathcal{A})$ of $\mathcal{A}$ as a regular category.
 Exact categories in the sense of this page were defined by Barr {cite:p}`Barr1971`, who proved
 with them an embedding theorem without additivity. By Barr's account the study was begun by
 Tierney, who found that a category is abelian if and only if it is additive, has finite limits
-and colimits and has universally effective equivalence relations. Tierney did not publish this.
+and colimits, and has universally effective equivalence relations. Tierney did not publish this.
 Barr (Section 3 of {cite}`Barr1971`) proved it in the form of
 {prf:ref}`thm-abelian-additive-exact`, for a slightly weaker definition. In the same volume,
 Grillet {cite:p}`Grillet1971` and Van Osdol {cite:p}`VanOsdol1971` studied sheaves with values
@@ -177,9 +177,9 @@ in regular categories, a notion that they formulated independently according to 
 abelian categories without additivity.
 
 Protomodular categories were introduced by Bourn {cite:p}`Bourn1991`, and semi-abelian
-categories by Janelidze, Márki and Tholen {cite:p}`JanelidzeMarkiTholen2002`. Borceux and Bourn
+categories by Janelidze, Márki, and Tholen {cite:p}`JanelidzeMarkiTholen2002`. Borceux and Bourn
 (Preface and Chapter 4 of {cite}`BorceuxBourn2004`) chose the name homological for the pointed,
-regular and protomodular categories, because the usual lemmas of homological algebra hold in
+regular, and protomodular categories, because the usual lemmas of homological algebra hold in
 them.
 
 Carboni and Vitale (Section 2.3 of {cite}`CarboniVitale1998`) recall the exact completion of a
@@ -191,11 +191,11 @@ The text on regular and exact categories follows Borceux {cite:p}`Borceux1994Vol
 {cite:p}`Barr1971`, and that on homological categories follows Borceux and Bourn
 {cite:p}`BorceuxBourn2004`. Borceux calls the regular functors exact. The warning that exact
 categories have two meanings is also in the survey of Bühler (Section 1 of {cite}`Buhler2010`).
-The regular subcategories, the thick subcategories, {prf:ref}`prop-thick-exact-completion` and
+The regular subcategories, the thick subcategories, {prf:ref}`prop-thick-exact-completion`, and
 {prf:ref}`prop-left-heart-exact-completion` are taken from Section 3 of a preprint of Lupini
 {cite:p}`LupiniExactCompletion2026`, read in version 1 of 13 August 2026, which has not been
 refereed. Regular categories have finite limits there. For
 {prf:ref}`prop-left-heart-exact-completion` the preprint takes the properties of the inclusion
-in the left heart from Henrard, Kvamme, van Roosmalen and Wegner
+in the left heart from Henrard, Kvamme, van Roosmalen, and Wegner
 {cite:p}`HenrardKvammeVanRoosmalenWegner2023`, and the recognition criterion from Carboni and
 Vitale {cite:p}`CarboniVitale1998`.

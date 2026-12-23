@@ -3,7 +3,7 @@
 
 Finiteness of projections, defined through Murray–von Neumann equivalence as finiteness of sets
 is defined through cardinality, divides every von Neumann algebra canonically into a direct sum
-of algebras of types I, II$_1$, II$_\infty$ and III; a factor has exactly one type. The types of
+of algebras of types I, II$_1$, II$_\infty$, and III; a factor has exactly one type. The types of
 factors correspond to the possible ranges of a relative dimension function on projections; the
 decomposition of arbitrary von Neumann algebras follows by the comparison theorem
 ({prf:ref}`thm-comparison-theorem`).
@@ -15,7 +15,7 @@ A projection $p$ in a C*-algebra $A$ is *abelian* if $pAp$ is
 commutative; *finite* if $p\sim p'\leq p$ implies $p'=p$;
 *infinite* if it is not finite; and *properly infinite* if there
 are mutually orthogonal projections $p_1,p_2\leq p$ with $p\sim p_1$ and
-$p\sim p_2$. A unital C*-algebra is finite, infinite or properly infinite if its
+$p\sim p_2$. A unital C*-algebra is finite, infinite, or properly infinite if its
 unit has this property. Abelian projections are finite, and
 projections equivalent to, or subordinate to, finite (abelian) projections are
 finite (abelian); the finite projections of $B(H)$ are those of finite rank.
@@ -54,7 +54,7 @@ semifinite, more precisely of *type II$_1$* if it is moreover finite and
 of *type II$_\infty$* if it is moreover properly infinite, and of
 *type III* if it is purely infinite. For a cardinal $n$, finite or infinite, a type I
 von Neumann algebra is of *type I$_n$* if its unit is the sum of $n$
-equivalent abelian projections. A von Neumann algebra is of type I, of type II or
+equivalent abelian projections. A von Neumann algebra is of type I, of type II, or
 of type III if and only if its commutant is of the
 same one of these three types;
 the subscripts may differ.
@@ -69,12 +69,12 @@ M=Mz_{\mathrm{I}}\oplus Mz_{\mathrm{II}_1}\oplus Mz_{\mathrm{II}_\infty}\oplus M
 $$
 by mutually orthogonal central projections with sum $1$, in which
 $Mz_{\mathrm{I}}$ is of type I, $Mz_{\mathrm{II}_1}$ of type II$_1$,
-$Mz_{\mathrm{II}_\infty}$ of type II$_\infty$ and $Mz_{\mathrm{III}}$ of
+$Mz_{\mathrm{II}_\infty}$ of type II$_\infty$, and $Mz_{\mathrm{III}}$ of
 type III; some summands may be zero. Here $z_{\mathrm{I}}$ is the supremum of
 the abelian projections of $M$, $z_{\mathrm{I}}+z_{\mathrm{II}_1}+z_{\mathrm{II}_\infty}$
 is the supremum of its finite projections, and $M$ is similarly the direct sum
 of a finite and a properly infinite part.
-In particular a factor is of exactly one of the types I, II$_1$, II$_\infty$
+In particular a factor is of exactly one of the types I, II$_1$, II$_\infty$,
 and III.
 :::
 
@@ -111,8 +111,8 @@ separable Hilbert space they defined finite and infinite closed subspaces as one
 and infinite sets, proved that the span of two finite subspaces is finite, and constructed the
 relative dimension function. They showed that it is unique up to a factor and that its range is
 one of the five sets of {prf:ref}`thm-dimension-function` (Theorems VII and VIII of
-{cite}`MurrayvonNeumann1936`). The names I$_n$, I$_\infty$, II$_1$ and II$_\infty$ are theirs.
-They also proved that a factor and its commutant are both of type I, both of type II or both of
+{cite}`MurrayvonNeumann1936`). The names I$_n$, I$_\infty$, II$_1$, and II$_\infty$ are theirs.
+They also proved that a factor and its commutant are both of type I, both of type II, or both of
 type III (Theorem X of {cite}`MurrayvonNeumann1936`). A dimension with a continuous range of
 values was a new phenomenon, and they regarded the factors of type II$_1$, more than $B(H)$, as
 the natural limit of the matrix algebras. The paper gives examples of all types except III.
@@ -123,7 +123,7 @@ For algebras that are not factors, von Neumann's reduction theory, published in 
 algebra on a separable space as a direct integral of factors {cite:p}`vonNeumann1949`. Dixmier
 worked without this theory and without separability. The paper of 1949 on rings of finite class
 introduces the abelian projections, under the name of irreducible subspaces
-({cite}`Dixmier1949`; 5.5.14 of {cite}`Pedersen2018`). Kaplansky defined the types I, II and III
+({cite}`Dixmier1949`; 5.5.14 of {cite}`Pedersen2018`). Kaplansky defined the types I, II, and III
 by abelian and finite projections in 1951, and proved that every AW*-algebra is a direct sum of
 algebras of the three types (Theorem 4.6 of {cite}`Kaplansky1951Projections`).
 

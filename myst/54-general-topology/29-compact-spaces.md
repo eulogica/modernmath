@@ -74,7 +74,7 @@ Let $X$ and $Y$ be topological spaces.
 
 1. Every finite subset of $X$ is compact, and the union of a finite family of compact
    subsets of $X$ is compact.
-1. If $A\subseteq X$ is compact, $F\subseteq X$ is closed and $U\subseteq X$ is open,
+1. If $A\subseteq X$ is compact, $F\subseteq X$ is closed, and $U\subseteq X$ is open,
    then $A\cap F$ and $A\setminus U$ are compact. In particular a closed subset of a compact
    set is compact, and so is a closed subset of a compact space.
 1. If $A\subseteq X$ is compact and $f\colon X\to Y$ is continuous, or only continuous
@@ -84,7 +84,7 @@ Let $X$ and $Y$ be topological spaces.
 1. A set $A\subseteq X$ is compact if and only if the subspace $A$ is a compact space. If
    $f\colon X\to Y$ is inducing, a set $A\subseteq X$ is compact if and only if $f(A)$ is
    compact.
-1. If $f\colon X\to Y$ is inducing, $f(X)$ is closed and $B\subseteq Y$ is compact, then
+1. If $f\colon X\to Y$ is inducing, $f(X)$ is closed, and $B\subseteq Y$ is compact, then
    $f^{-1}(B)$ is compact. In particular this holds for a closed embedding $f$, and then $X$
    is a compact space if $Y$ is one.
 1. A compact set $A\subseteq X$ whose subspace topology is discrete is finite. So a subset
@@ -135,7 +135,7 @@ only if it is a cover of $\ker(A)$, and the same holds for its finite subfamilie
 :label: prop-compact-cluster-points
 
 Let $X$ be a topological space, $A\subseteq X$ a compact set, $I$ a set, $\mathcal{F}$ a
-filter on $I$ and $f\colon I\to X$ a map.
+filter on $I$, and $f\colon I\to X$ a map.
 
 1. If $f^{-1}(A)$ meets every set of $\mathcal{F}$, then $f$ has a cluster point along
    $\mathcal{F}$ that belongs to $A$. In particular every net and every sequence of points of
@@ -208,7 +208,7 @@ any $i\in I$ will do.
 :::{prf:theorem} Alexander's subbase theorem
 :label: thm-alexander-subbase
 
-Let $X$ be a topological space, $\mathcal{S}$ a subbase of its topology and $A\subseteq X$. If
+Let $X$ be a topological space, $\mathcal{S}$ a subbase of its topology, and $A\subseteq X$. If
 every cover of $A$ by sets of $\mathcal{S}$ has a finite subcover, then $A$ is compact. In
 particular, $X$ is a compact space if every cover of $X$ by sets of $\mathcal{S}$ has a finite
 subcover.
@@ -310,7 +310,7 @@ compact in the present sense, usually for Hausdorff spaces.
 % formalisation-note
 
 The statements are formalised in Mathlib, in the files
-`Topology/Compactness/Compact.lean`, by Johannes Hölzl, Mario Carneiro and Yury
+`Topology/Compactness/Compact.lean`, by Johannes Hölzl, Mario Carneiro, and Yury
 Kudryashov, `Topology/Compactness/Bases.lean`, by Andrew Yang and Dagur Asgeirsson,
 `Topology/Compactness/NhdsKer.lean`, by Yury Kudryashov, and
 `Topology/Separation/Basic.lean`, by Johannes Hölzl and Mario Carneiro.

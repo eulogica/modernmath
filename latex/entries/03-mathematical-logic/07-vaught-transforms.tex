@@ -32,7 +32,7 @@ Let $X$ be a topological space.
 \item A set $A\subseteq X$ has the Baire property if and only if there is a Borel
   set $B\subseteq X$ such that the symmetric difference of $A$ and $B$ is meagre.
 \item If $Y$ is a topological space, $f\colon X\to Y$ is continuous and open (it
-  maps open sets to open sets) and $B\subseteq Y$ has the Baire property, then
+  maps open sets to open sets), and $B\subseteq Y$ has the Baire property, then
   $f^{-1}(B)$ has the Baire property.
 \end{enumerate}
 \end{proposition}
@@ -43,7 +43,7 @@ Let $X$ be a topological space.
 Write $A=^*B$ if the symmetric difference $A\triangle B$ is meagre. Since the
 meagre sets form a $\sigma$-ideal (Proposition~\ref{prop:meagre}~(1)) and
 $A\triangle C\subseteq(A\triangle B)\cup(B\triangle C)$,
-$(X\setminus A)\triangle(X\setminus B)=A\triangle B$ and
+$(X\setminus A)\triangle(X\setminus B)=A\triangle B$, and
 $(\bigcup_nA_n)\triangle(\bigcup_nB_n)\subseteq\bigcup_n(A_n\triangle B_n)$, this
 is an equivalence relation that respects complements and countable unions.
 (1) Open sets have the Baire property, and so do meagre sets $M$, as $M=^*\emptyset$.
@@ -75,7 +75,7 @@ a set with the Baire property. Then
 \begin{corollary}\label{cor:comeagre-translates}
 \uses{thm:kuratowski-ulam, def:g-space}
 \source{\cite[Corollary~2.47]{Hjorth2000}}
-Let $G$ be a Polish group, $X$ a Polish $G$-space and $A\subseteq X$ a comeagre
+Let $G$ be a Polish group, $X$ a Polish $G$-space, and $A\subseteq X$ a comeagre
 set. Then $\forall^*x\in X\,\forall^*g\in G\,(g\cdot x\in A)$.
 \end{corollary}
 
@@ -91,7 +91,7 @@ $\forall^*x\,\forall^*g\,(g\cdot x\in A)$.
 \uses{def:baire-property, def:g-space}
 \source{\cite[Definition~3.2.2]{Gao2009}; \cite[Definition~1.1]{Vaught1974};
   \cite[Section~3.2]{Gao2009}; \cite[Notation~2.51]{Hjorth2000}}
-Let $G$ be a topological group, $X$ a $G$-space, $A\subseteq X$ and
+Let $G$ be a topological group, $X$ a $G$-space, $A\subseteq X$, and
 $V\subseteq G$ a nonempty open set. The \emph{Vaught transforms} of $A$ are
 \[
 A^{\triangle V}=\{x\in X : \exists^*g\in V\ g\cdot x\in A\},\qquad
@@ -126,7 +126,7 @@ $V,U\subseteq G$ be nonempty open sets.
 \begin{enumerate}
 \item (Monotonicity) If $A\subseteq B$ and $V\subseteq U$, then
   $A^{*V}\subseteq A^{\triangle V}$, $A^{\triangle V}\subseteq A^{\triangle U}$,
-  $A^{*U}\subseteq A^{*V}$, $A^{\triangle V}\subseteq B^{\triangle V}$ and
+  $A^{*U}\subseteq A^{*V}$, $A^{\triangle V}\subseteq B^{\triangle V}$, and
   $A^{*V}\subseteq B^{*V}$.
 \item (De Morgan's laws) $X\setminus A^{\triangle V}=(X\setminus A)^{*V}$ and
   $X\setminus A^{*V}=(X\setminus A)^{\triangle V}$.
@@ -145,7 +145,7 @@ By (2), (4) is the dual of (3).
 \begin{proposition}\label{prop:vaught-duality}
 \uses{prop:vaught-algebra, def:baire-property}
 \source{\cite[Proposition~3.2.6]{Gao2009}; \cite[Exercise~3.2.2]{Gao2009}}
-Let $G$ be a Polish group, $X$ a Polish $G$-space, $A\subseteq X$ a Borel set
+Let $G$ be a Polish group, $X$ a Polish $G$-space, $A\subseteq X$ a Borel set,
 and $V\subseteq G$ a nonempty open set. Then
 \[
 A^{\triangle V}=\bigcup\{A^{*U} : U\subseteq V\text{ nonempty open}\},\qquad
@@ -167,7 +167,7 @@ first by De Morgan's laws.
 \source{\cite[Theorem~3.2.7]{Gao2009}; \cite[Lemma~2.50]{Hjorth2000};
   \cite[Corollary~1.8 and the remark after Definition~1.1]{Vaught1974};
   \cite[Section~1]{Vaught1974}; \cite[Theorem~3.2.9]{Gao2009}}
-Let $G$ be a Polish group, $X$ a Polish $G$-space, $A\subseteq X$ and
+Let $G$ be a Polish group, $X$ a Polish $G$-space, $A\subseteq X$, and
 $V\subseteq G$ a nonempty open set.
 \begin{enumerate}
 \item For $1\leq\alpha<\omega_1$, if $A$ is $\boldsymbol{\Sigma}^0_\alpha$

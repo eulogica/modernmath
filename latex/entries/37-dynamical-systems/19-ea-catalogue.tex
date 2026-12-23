@@ -15,7 +15,7 @@ Urysohn metric spaces. Every topological group embeds into the isometry group of
 such a space, and so every topological group embeds into an extremely amenable group.
 \end{theorem}
 
-\begin{theorem}[Automorphism groups, isometry groups, full groups and unitary groups]\label{thm:giordano-pestov}
+\begin{theorem}[Automorphism groups, isometry groups, full groups, and unitary groups]\label{thm:giordano-pestov}
 \uses{def:ea, def:von-neumann-algebra}
 \origin{\cite{GiordanoPestov2007}}
 \begin{enumerate}
@@ -146,7 +146,7 @@ The next lemma collects two standard facts.
 Let $(S,d)$ be a metric space.
 \begin{enumerate}
 \item If $S$ is separable, $\mu,\eta$ are Borel probability measures on $S$ with
-  finite first moment and $F\colon S\to\mathbb{R}$ is bounded and
+  finite first moment, and $F\colon S\to\mathbb{R}$ is bounded and
   $L$-Lipschitz, then $|\int F\,d\mu-\int F\,d\eta|\leq L\,W_{1,d}(\mu,\eta)$.
 \item If $\mathcal{F}$ is a uniformly bounded and uniformly equicontinuous
   family of real functions on $S$, then for every $\varepsilon>0$ there is
@@ -236,7 +236,7 @@ $\operatorname{Var}(F(Z))=\mathbb{E}|M_n-M_0|^2=\sum_i\mathbb{E}|M_i-M_{i-1}|^2\
 \begin{definition}\label{def:wlp-cubes}
 \uses{def:wlp-group}
 \origin{\cite[Section~3]{LupiniLp2026}}
-Let $0<p<1$, $k\geq1$, $n_k=2^k$ and $R>0$. The \emph{cube measure}
+Let $0<p<1$, $k\geq1$, $n_k=2^k$, and $R>0$. The \emph{cube measure}
 $\mu_{k,R}$ is the distribution on $G_p$ of
 $X_{k,R}=\sum_{i=1}^{n_k}\xi_i\mathbf{1}_{I_{k,i}}$, where
 $\xi_1,\ldots,\xi_{n_k}$ are independent and uniform on $[0,R)$. For
@@ -252,7 +252,7 @@ first moment.
 \begin{proposition}\label{prop:wlp-cube-variance}
 \uses{def:wlp-cubes, def:wlp-levy-wasserstein}
 \origin{\cite[Proposition~3.2]{LupiniLp2026}}
-Let $0<p<1$, $k\geq1$ and $R>0$. For every bounded $L$-Lipschitz
+Let $0<p<1$, $k\geq1$, and $R>0$. For every bounded $L$-Lipschitz
 $F\colon(G_p,d_p)\to\mathbb{R}$,
 $\operatorname{Var}_{\mu_{k,R}}(F)\leq L^2R^{2p}/2^k$.
 \end{proposition}
@@ -268,7 +268,7 @@ $\operatorname{Var}\leq n_k(LR^p/n_k)^2=L^2R^{2p}/n_k$.
 \begin{proposition}[The modular coupling]\label{prop:wlp-coupling}
 \uses{def:wlp-cubes, def:wlp-levy-wasserstein, lem:wlp-polish}
 \origin{\cite[Proposition~3.3]{LupiniLp2026}}
-Let $0<p<1$, $k\geq1$, $h\in\mathcal{D}_k$ and $R>\|h\|_\infty$, and write
+Let $0<p<1$, $k\geq1$, $h\in\mathcal{D}_k$, and $R>\|h\|_\infty$, and write
 $T_g(x)=x+g$. Then
 $W_{1,d_p}((T_h)_*\mu_{k,R},\mu_{k,R})\leq R^{p-1}\|h\|_1$, and
 $W_{1,d_p}((T_g)_*\mu_{k,R},\mu_{k,R})\leq d_p(g,h)+R^{p-1}\|h\|_1$ for every
@@ -312,7 +312,7 @@ Put $a_k=R_k^{2p}/2^k$, so that every bounded $1$-Lipschitz function has
 variance at most $a_k$ under $\mu_k$ (Proposition~\ref{prop:wlp-cube-variance}).
 Let $A_k$ be Borel sets with $\liminf_k\mu_k(A_k)>0$; choose $b>0$ with
 $\mu_k(A_k)\geq b$ for all large $k$, and fix $\varepsilon>0$. The function
-$F_k(x)=\min\{\varepsilon,d_p(x,A_k)\}$ is bounded, $1$-Lipschitz and zero on
+$F_k(x)=\min\{\varepsilon,d_p(x,A_k)\}$ is bounded, $1$-Lipschitz, and zero on
 $A_k$, so with $m_k=\int F_k\,d\mu_k$,
 \[
 b\,m_k^2\leq\int_{A_k}(F_k-m_k)^2\,d\mu_k\leq\operatorname{Var}_{\mu_k}(F_k)\leq a_k .
@@ -344,7 +344,7 @@ This agrees with the use of the term in Section~\ref{sec:st-dynamics}.
 \uses{def:flow, def:wlp-levy-wasserstein}
 \origin{\cite[Lemma~4.1]{LupiniLp2026}}
 Let $A$ be an abelian metrizable topological group with a compatible
-translation-invariant metric $d$, let $K$ be an $A$-flow and let
+translation-invariant metric $d$, let $K$ be an $A$-flow, and let
 $\varphi\colon K\to\mathbb{R}$ be continuous. Then the functions
 $F_x(a)=\varphi(a\cdot x)$, for $x\in K$, form a uniformly bounded and
 uniformly equicontinuous family on $(A,d)$.
@@ -414,7 +414,7 @@ Integrating the displayed inequality against $\nu$,
 \]
 The set where the continuous function $|\varphi(g\cdot y)-\varphi(y)|$ is
 positive is open and $\nu$-null, hence disjoint from the support of $\nu$. So
-$\varphi(g\cdot y)=\varphi(y)$ for all $y$ in the support, all $g\in A$ and all
+$\varphi(g\cdot y)=\varphi(y)$ for all $y$ in the support, all $g\in A$, and all
 continuous $\varphi$; as continuous functions separate the points of $K$, the
 support consists of $A$-fixed points.
 \end{proof}
@@ -649,7 +649,7 @@ turns into left translation by $k$.
 
 \begin{example}\label{ex:wlp-compact}
 \uses{cor:wlp-compact}
-\origin{\cite[Examples~5.6, 5.7 and~5.8]{LupiniLp2026}}
+\origin{\cite[Examples~5.6, 5.7, and~5.8]{LupiniLp2026}}
 Let $0<p<1$.
 \begin{enumerate}
 \item With the discrete group $\{1,-1\}$ acting on $G_p$ by multiplication, the
@@ -740,7 +740,7 @@ $2^{\mathbb{N}}$.
 By Brouwer's theorem, every nonempty compact
 metrizable zero-dimensional space without isolated points is homeomorphic to
 $2^{\mathbb{N}}$. The space $\{0,1\}^{\mathbb{N}\times\mathbb{N}}$ is compact,
-metrizable and zero-dimensional, and these properties pass to its closed subspace
+metrizable, and zero-dimensional, and these properties pass to its closed subspace
 $\mathrm{LO}(\mathbb{N})$ (Definition~\ref{def:lo}), which is nonempty since it
 contains the usual order. A basic neighbourhood of an order ${<}$ in
 $\mathrm{LO}(\mathbb{N})$ consists of the linear orders that agree with ${<}$ on
@@ -755,7 +755,7 @@ no isolated points.
 \begin{corollary}\label{cor:wlp-product-permutation}
 \uses{def:wlp-group, lem:wlp-semidirect, def:lo, def:umf}
 \origin{\cite[Corollary~5.11]{LupiniLp2026}}
-Let $0<p<1$, give $G_p^{\mathbb{N}}$ the product topology and let $S_\infty$
+Let $0<p<1$, give $G_p^{\mathbb{N}}$ the product topology, and let $S_\infty$
 permute the coordinates. Then $M(G_p^{\mathbb{N}}\rtimes S_\infty)$, with
 $G_p^{\mathbb{N}}\rtimes S_\infty$ as in Lemma~\ref{lem:wlp-semidirect}, is
 $\mathrm{LO}(\mathbb{N})$, with $(v,\sigma)$ acting as $\sigma$.
@@ -1142,14 +1142,14 @@ Remark~\ref{rem:l0}, soon after that paper; Glasner's proof appeared in 1998
 Theorem~\ref{thm:pestov-urysohn} was proved by Pestov in 2002, after Gromov and Uspenskij had both conjectured it for the Urysohn
 space \cite{Pestov2002}. The embedding of topological groups into isometry groups of generalised Urysohn
 spaces is due to Uspenskij \cite{Uspenskij2008}, who had treated the groups with a countable base in 1990
-\cite{Uspenskij1990}. A second proof for the Urysohn space, by Kechris, Pestov and Todorcevic
+\cite{Uspenskij1990}. A second proof for the Urysohn space, by Kechris, Pestov, and Todorcevic
 \cite{KPT2005}, uses the theorem of Ne\v{s}et\v{r}il that finite ordered metric spaces have the Ramsey
 property \cite{Nesetril2007}. Theorem~\ref{thm:giordano-pestov} is due to Giordano and Pestov
 \cite{GiordanoPestov2007}, who had announced some of their results in 2002
 \cite{GiordanoPestov2002}. Its last part strengthens a result of de la Harpe, by which an approximately
 finite-dimensional von Neumann algebra is recognised from the amenability of its unitary group.
 
-Whirly actions of Polish groups on measure spaces were studied in 2005 by Glasner, Tsirelson and Weiss, who showed
+Whirly actions of Polish groups on measure spaces were studied in 2005 by Glasner, Tsirelson, and Weiss, who showed
 that every invariant probability measure on a flow of a Polish L\'evy group is supported on fixed points
 \cite{GlasnerTsirelsonWeiss2005}. Pestov called a Polish group whirly amenable when it is amenable and has this
 property, and derived it from nets of measures that concentrate and converge to invariance
@@ -1166,12 +1166,12 @@ question to this dissertation and answers it \cite[Question~1.1]{LupiniLp2026}. 
 Section~\ref{sec:wlp} are from this preprint, with its proofs, also for the standard facts in
 Lemmas~\ref{lem:wlp-lipschitz} and~\ref{lem:wlp-bounded-differences}. Its version of
 Lemma~\ref{lem:wlp-uniform-transfer} does not assume that the group is separable. The method of
-Remark~\ref{rem:wlp-coprecompact} was used by Ben Yaacov, Melleray and Tsankov
+Remark~\ref{rem:wlp-coprecompact} was used by Ben Yaacov, Melleray, and Tsankov
 \cite{BYMT2017}. The characterisation of the Cantor space in Proposition~\ref{prop:wlp-lo-cantor} is Brouwer's, and is
 taken from the book of Kechris \cite{Kechris1995}.
 
 Gromov and Milman had obtained the L\'evy property for the groups $\operatorname{SU}(n)$ with the Hilbert--Schmidt
 metric \cite{GromovMilman1983}. Theorem~\ref{thm:lupini-trace-class}, for the trace norm, and the rest of
-Section~\ref{sec:ind-trace-ea} are due to Codenotti, Gei{\ss} and Lupini. They are from a preprint of 2026,
+Section~\ref{sec:ind-trace-ea} are due to Codenotti, Gei{\ss}, and Lupini. They are from a preprint of 2026,
 which has not been refereed \cite{LupiniInductive2026}; its version of 13 September 2026 lists Codenotti and
 Lupini as its authors.

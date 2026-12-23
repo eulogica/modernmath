@@ -2,7 +2,7 @@
 # Partial homeomorphisms and local homeomorphisms
 
 An open partial homeomorphism from $X$ to $Y$ is a homeomorphism of an open subspace of $X$ onto
-an open subspace of $Y$. These maps can be inverted, restricted and composed, and they are the
+an open subspace of $Y$. These maps can be inverted, restricted, and composed, and they are the
 charts and the changes of charts of the theory of manifolds; the open partial homeomorphisms of
 one space also give rise to groupoids of germs. A local homeomorphism is a map that coincides
 near every point with an open partial homeomorphism. Local homeomorphisms are continuous and
@@ -12,7 +12,7 @@ domain ({prf:ref}`prop-local-homeomorphism-sections`).
 :::{prf:definition} Partial homeomorphism
 :label: def-partial-homeomorphism
 
-Let $X$, $Y$ and $Z$ be topological spaces. A *partial homeomorphism* from $X$ to $Y$ is a
+Let $X$, $Y$, and $Z$ be topological spaces. A *partial homeomorphism* from $X$ to $Y$ is a
 homeomorphism $e\colon U\to V$ of a subspace $U$ of $X$ onto a subspace $V$ of $Y$. The set $U$
 is the *source* and $V$ the *target* of $e$. It is an *open partial
 homeomorphism* if $U$ is open in $X$ and $V$ is open in $Y$. For $X=Y$,
@@ -29,11 +29,11 @@ open partial homeomorphism from $Y$ to $Z$.
 
 :::
 
-:::{prf:proposition} Inverse, restriction and composite
+:::{prf:proposition} Inverse, restriction, and composite
 :label: prop-partial-homeomorphism-operations
 
-Let $X$, $Y$, $Z$ and $T$ be topological spaces, and let $e\colon U\to V$, $e'\colon U'\to V'$ and
-$e''\colon U''\to V''$ be open partial homeomorphisms from $X$ to $Y$, from $Y$ to $Z$ and from
+Let $X$, $Y$, $Z$, and $T$ be topological spaces, and let $e\colon U\to V$, $e'\colon U'\to V'$, and
+$e''\colon U''\to V''$ be open partial homeomorphisms from $X$ to $Y$, from $Y$ to $Z$, and from
 $Z$ to $T$.
 
 1. For every $A\subseteq U$, $e$ induces a homeomorphism of the subspace $A$ of $X$ onto the
@@ -41,7 +41,7 @@ $Z$ to $T$.
 1. The inverse $e^{-1}$ is an open partial homeomorphism from $Y$ to $X$, the restriction
    $e|_W$ to an open set $W\subseteq X$ is an open partial homeomorphism from $X$ to $Y$, and
    $e'\circ e$ is an open partial homeomorphism from $X$ to $Z$.
-1. One has $(e^{-1})^{-1}=e$, $(e'\circ e)^{-1}=e^{-1}\circ e'^{-1}$ and
+1. One has $(e^{-1})^{-1}=e$, $(e'\circ e)^{-1}=e^{-1}\circ e'^{-1}$, and
    $e''\circ(e'\circ e)=(e''\circ e')\circ e$. Moreover $e^{-1}\circ e=\mathrm{id}_U$ and
    $e\circ e^{-1}=\mathrm{id}_V$, and $(e'\circ e)|_W=e'\circ e|_W$ for every open set
    $W\subseteq X$.
@@ -50,7 +50,7 @@ $Z$ to $T$.
 
 :::{prf:proof}
 (1) By {prf:ref}`prop-subspaces`, the topology of $A$ as a subspace of $X$ is its
-topology as a subspace of $U$, and the same holds for $e(A)$, $Y$ and $V$. The restriction of
+topology as a subspace of $U$, and the same holds for $e(A)$, $Y$, and $V$. The restriction of
 the homeomorphism $e$ to $A$ is an embedding of $A$ in $V$, so it is a homeomorphism onto the
 subspace $e(A)$ ({prf:ref}`prop-embeddings`).
 
@@ -73,15 +73,15 @@ $x\in U\cap W$ with $e(x)\in U'$.
 :::{prf:proposition} Local properties
 :label: prop-partial-homeomorphism-neighbourhoods
 
-Let $X$, $Y$ and $Z$ be topological spaces and $e\colon U\to V$ an open partial homeomorphism
+Let $X$, $Y$, and $Z$ be topological spaces and $e\colon U\to V$ an open partial homeomorphism
 from $X$ to $Y$.
 
 1. A set $A\subseteq U$ is open in $X$ if and only if $e(A)$ is open in $Y$.
 1. Let $x\in U$. A set $N\subseteq X$ is a neighbourhood of $x$ if and only if $e(N\cap U)$ is
    a neighbourhood of $e(x)$.
 1. For every $B\subseteq Y$, the points $x\in U$ with $e(x)\in\operatorname{int}(B)$, with
-   $e(x)\in\overline{B}$ and with $e(x)\in\partial B$ are respectively the points of $U$ in the
-   interior, in the closure and in the frontier of $\{x\in U:e(x)\in B\}$ in $X$.
+   $e(x)\in\overline{B}$, and with $e(x)\in\partial B$ are respectively the points of $U$ in the
+   interior, in the closure, and in the frontier of $\{x\in U:e(x)\in B\}$ in $X$.
 1. Let $f\colon Y\to Z$ be a map and $y\in V$. Then $f$ is continuous at $y$ if and only if
    the map $f\circ e\colon U\to Z$ is continuous at $e^{-1}(y)$.
 1. Let $g\colon Z\to X$ be a map and $z\in Z$ a point such that $g^{-1}(U)$ is a neighbourhood
@@ -143,7 +143,7 @@ subspace $f(U)$ ({prf:ref}`prop-embeddings`). (3) This is clear from the definit
 :::{prf:proposition} Products and disjoint unions
 :label: prop-partial-homeomorphism-products
 
-Let $X$, $X'$, $Y$ and $Y'$ be topological spaces.
+Let $X$, $X'$, $Y$, and $Y'$ be topological spaces.
 
 1. If $e\colon U\to V$ and $e'\colon U'\to V'$ are open partial homeomorphisms from $X$ to $Y$ and
    from $X'$ to $Y'$, then $(x,x')\mapsto(e(x),e'(x'))$ is an open partial homeomorphism from
@@ -219,7 +219,7 @@ $W\supseteq f(f^{-1}(W))$ is one of $f(x)$; the converse is the continuity of $f
 
 (3) If $f$ is an open embedding, (1) applies with $N=X$.
 
-(4) An injective local homeomorphism is continuous, injective and open by (2), so it is an open
+(4) An injective local homeomorphism is continuous, injective, and open by (2), so it is an open
 embedding ({prf:ref}`prop-open-closed-embeddings`). If it is bijective, it is a
 homeomorphism ({prf:ref}`prop-homeomorphism-criteria`).
 :::
@@ -227,14 +227,14 @@ homeomorphism ({prf:ref}`prop-homeomorphism-criteria`).
 :::{prf:proposition} Composites of local homeomorphisms
 :label: prop-local-homeomorphism-composition
 
-Let $X$, $Y$ and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$ maps.
+Let $X$, $Y$, and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$ maps.
 
 1. If $f$ and $g$ are local homeomorphisms, so is $g\circ f$.
 1. If $g\circ f$ and $g$ are local homeomorphisms and $f$ is continuous, then $f$ is a local
    homeomorphism.
 1. If $g\circ f$ and $f$ are local homeomorphisms and $f$ is surjective, then $g$ is a local
    homeomorphism.
-1. If $g$ is a local homeomorphism, $f$ is continuous and $g\circ f$ is an open embedding, then
+1. If $g$ is a local homeomorphism, $f$ is continuous, and $g\circ f$ is an open embedding, then
    $f$ is an open embedding.
 
 :::
@@ -327,7 +327,7 @@ Godement's book of 1958 made this description standard {cite:p}`Godement1958`; t
 of sheaves is told by Gray {cite:p}`Gray1979`.
 
 In the textbooks used here, local homeomorphisms are the subject of exercises: Willard (Problem
-9K of {cite}`Willard1970`), Engelking (Exercise 4.4.D of {cite}`Engelking1989`) and Bourbaki
+9K of {cite}`Willard1970`), Engelking (Exercise 4.4.D of {cite}`Engelking1989`), and Bourbaki
 (Chapter I, §11, Exercise 25 of {cite}`Bourbaki1989`), who asks for a neighbourhood $U$ of $x$
 whose image is a neighbourhood of $f(x)$. The definition of open partial homeomorphisms with
 source and target, and the choice of the results on them, follow Mathlib.

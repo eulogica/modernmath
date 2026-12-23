@@ -36,7 +36,7 @@ Neumann regular, then:
 
 1. the principal right ideals of $R$, ordered by inclusion, form a
      complemented modular lattice $L(R_R)$, in which the meet is the
-     intersection, the join is the sum, $0$ is the zero ideal and $1$ is $R$;
+     intersection, the join is the sum, $0$ is the zero ideal, and $1$ is $R$;
 1. $I\mapsto\{y\in R:yI=0\}$ is an anti-isomorphism of $L(R_R)$ onto the
      lattice of principal left ideals;
 1. the principal right ideals that are two-sided ideals are the ideals
@@ -121,7 +121,7 @@ followed in the same year {cite:p}`VonNeumann1937Rings`. The proofs were given i
 Princeton in 1936–37, which were published in 1960 with a foreword by Halperin
 {cite:p}`VonNeumann1960`. The properties of regular rings and the proof of the coordinatisation
 theorem are the main content of their Part II, and it is Halperin who remarks that completeness,
-continuity and irreducibility are not used.
+continuity, and irreducibility are not used.
 
 Pseudo-rank functions were introduced by Goodearl, whose book on regular rings has the
 definition given here (Chapter 16 of {cite}`Goodearl1979`); von Neumann's definition of rank

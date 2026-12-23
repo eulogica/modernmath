@@ -1,7 +1,7 @@
 (sec-subgroups-quotients-products)=
-# Subgroups, quotients and products
+# Subgroups, quotients, and products
 
-Subgroups, quotients and products of topological groups are topological
+Subgroups, quotients, and products of topological groups are topological
 groups, and inverse limits are closed subgroups of products. Closures of subgroups are subgroups, open subgroups are closed, and a
 quotient by a normal subgroup is Hausdorff exactly when the subgroup is
 closed. The first isomorphism theorem holds in the form that a continuous
@@ -111,7 +111,7 @@ Let $G$ be a topological group.
    an open normal subgroup. So the open subgroups, and the open normal
    subgroups, of $G$ form lattices for inclusion.
 1. If $K$ is a topological group, $f\colon K\to G$ a continuous
-   homomorphism and $U$ an open subgroup of $G$, then $f^{-1}(U)$ is an open
+   homomorphism, and $U$ an open subgroup of $G$, then $f^{-1}(U)$ is an open
    subgroup of $K$.
 1. If $H$ is a topological group and $U$ and $V$ are open subgroups of $G$
    and $H$, then $U\times V$ is an open subgroup of $G\times H$.
@@ -199,7 +199,7 @@ centraliser of every subset of $G$, and so the centre of $G$, is closed.
 :::{prf:proposition} Quotient groups
 :label: prop-quotient-groups
 
-Let $G$ be a topological group, $H$ a normal subgroup and $q\colon G\to G/H$
+Let $G$ be a topological group, $H$ a normal subgroup, and $q\colon G\to G/H$
 the canonical projection. The quotient topology on $G/H$ is a group
 topology, $q$ is continuous and open, the images under $q$ of a basis of
 neighbourhoods of $e_G$ form a basis of neighbourhoods of the identity of
@@ -332,7 +332,7 @@ $f(G)$; similarly for $f'$.
 :::{prf:theorem} Isomorphism theorems
 :label: thm-isomorphism-theorems
 
-Let $G$ be a topological group, $N$ a normal subgroup and $q\colon G\to G/N$
+Let $G$ be a topological group, $N$ a normal subgroup, and $q\colon G\to G/N$
 the canonical projection; quotients carry the quotient topology. Then the
 following hold.
 
@@ -346,7 +346,7 @@ following hold.
    restriction of $q$ to $H$ is open onto $HN/N$.
 
 The map in (iii) need not be a topological isomorphism: for
-$G=\mathbb{R}$, $N=\mathbb{Z}$ and $H=\theta\mathbb{Z}$ with $\theta$
+$G=\mathbb{R}$, $N=\mathbb{Z}$, and $H=\theta\mathbb{Z}$ with $\theta$
 irrational, $H/(H\cap N)$ is discrete while $(H+N)/N$ is not. It is a topological isomorphism
 when $N$ is compact and $H$ is closed.
 :::
@@ -358,9 +358,9 @@ A *short exact sequence* of topological groups
 $$
 1\longrightarrow A\xrightarrow{\ \varphi\ }B\xrightarrow{\ \psi\ }C\longrightarrow1
 $$
-consists of topological groups $A$, $B$ and $C$, a homomorphism
+consists of topological groups $A$, $B$, and $C$, a homomorphism
 $\varphi\colon A\to B$ that is a homeomorphism of $A$ onto a closed subgroup of
-$B$, and a continuous, open and surjective homomorphism $\psi\colon B\to C$ with
+$B$, and a continuous, open, and surjective homomorphism $\psi\colon B\to C$ with
 $\ker\psi=\varphi(A)$; the group $B$ is then an *extension* of $C$ by $A$.
 Elsewhere the extensions of topological
 abelian groups are the algebraic short exact sequences in which $\varphi$ and
@@ -383,7 +383,7 @@ $$
 :::{prf:proof}
 The inclusion is a homeomorphism of $N$ onto the closed subgroup $N$ of $G$, by
 the definition of the induced topology. The canonical projection is continuous,
-open and surjective ({prf:ref}`prop-quotient-groups`), and its kernel is
+open, and surjective ({prf:ref}`prop-quotient-groups`), and its kernel is
 $N$.
 :::
 
@@ -482,7 +482,7 @@ $\{0\}\times\mathbb{T}\subseteq\overline{L}$. Since $\overline{L}$ is a subgroup
 $\overline{L}=\mathbb{T}^2$. But $L\neq\mathbb{T}^2$: if
 $(\pi(r),\pi(\theta r))=(0,\pi(\tfrac12))$, then $r$ is an integer and
 $\theta r-\tfrac12$ is an integer, so $r\neq0$ and $\theta$ is rational. Finally
-$(x_1,x_2,t_1,t_2)\mapsto(x_1,x_2)$ is a continuous, open and surjective
+$(x_1,x_2,t_1,t_2)\mapsto(x_1,x_2)$ is a continuous, open, and surjective
 homomorphism of $G$ onto $\mathbb{R}^2$ with kernel $\{0\}\times\mathbb{T}^2$
 ({prf:ref}`thm-first-isomorphism-theorem`), and $G/[G,G]$ is not Hausdorff,
 since $[G,G]$ is not closed ({prf:ref}`prop-quotient-groups`).
@@ -566,7 +566,7 @@ limits of arbitrary systems of groups are treated at length in Weil's book {cite
 Around 1950 Nagao {cite:p}`Nagao1949` and Calabi {cite:p}`Calabi1951` studied the extensions of
 topological groups.
 
-The text follows the book of Außenhofer, Dikranjan and Giordano Bruno
+The text follows the book of Außenhofer, Dikranjan, and Giordano Bruno
 {cite:p}`AussenhoferDikranjanGiordanoBruno2022`, where {prf:ref}`thm-first-isomorphism-theorem`
 is called the Frobenius theorem, and Bourbaki {cite:p}`Bourbaki1989`. The strict morphisms are
 those of Bourbaki, who states condition (v) of {prf:ref}`prop-strict-morphisms` with
@@ -575,7 +575,7 @@ the proof given there, by Proposition 15 of no. 5 applied to the action of $G$ o
 it with neighbourhoods in $f(G)$, as here. The commutator subgroups of
 {prf:ref}`ex-commutator-subgroup-not-closed` are taken from two exercises of Bourbaki. The
 definition of the extensions of topological abelian groups that is compared with
-{prf:ref}`def-short-exact-sequence-topological-groups` is that of Bello, Chasco, Domínguez and
+{prf:ref}`def-short-exact-sequence-topological-groups` is that of Bello, Chasco, Domínguez, and
 Tkachenko (Section 1 of {cite}`BelloChascoDominguezTkachenko2016`). The universal property of
 the topological abelianisation is an exercise in Neukirch's book for profinite groups (Chapter
 IV, §1, Exercise 5 of {cite}`Neukirch1999`), and Gao and Xuan use the name for a quotient of a
@@ -584,17 +584,17 @@ completion of a free group {cite:p}`GaoXuan2014`.
 % formalisation-note
 
 The statements on the induced topology
-of a subgroup, on open, closed and discrete subgroups and on strict morphisms,
+of a subgroup, on open, closed, and discrete subgroups, and on strict morphisms,
 the definitions of short exact sequences and of the topological abelianisation,
 and the sequence given by a closed normal subgroup
 are formalised in Mathlib, in the files
 `Mathlib/Topology/Algebra/Group/Basic.lean` and
 `Mathlib/Topology/Algebra/Group/Neighborhood.lean` (Johannes Hölzl, Mario
-Carneiro and Patrick Massot), `Mathlib/Topology/Algebra/OpenSubgroup.lean`
-(Johan Commelin, Nailin Guan, Yi Song and Xuchun Li),
+Carneiro, and Patrick Massot), `Mathlib/Topology/Algebra/OpenSubgroup.lean`
+(Johan Commelin, Nailin Guan, Yi Song, and Xuchun Li),
 `Mathlib/Topology/Algebra/Group/ClosedSubgroup.lean` (Nailin Guan),
 `Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean` (David
-Loeffler), `Mathlib/Topology/Maps/Strict/Basic.lean` and
+Loeffler), `Mathlib/Topology/Maps/Strict/Basic.lean`, and
 `Mathlib/Topology/Maps/Strict/Group.lean` (Ziyan Wei and Anatole
 Dedecker), `Mathlib/Topology/Algebra/Group/Extension.lean` (Thomas
 Browning), and

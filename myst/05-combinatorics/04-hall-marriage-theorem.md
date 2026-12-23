@@ -4,7 +4,7 @@
 Hall's marriage theorem says when it is possible to choose pairwise different elements from the sets of a
 family of finite sets, one from each: this is possible if and only if every finite number of the sets
 together have at least as many elements as there are sets. For example, from the sets $\{1,2\}$,
-$\{2,3\}$ and $\{1,3\}$ we can choose the elements $1$, $2$ and $3$, but three copies of the set $\{1,2\}$
+$\{2,3\}$, and $\{1,3\}$ we can choose the elements $1$, $2$, and $3$, but three copies of the set $\{1,2\}$
 have only two elements together. The name comes from the interpretation in which each of a
 group of people chooses a partner among finitely many acquaintances, and no two of them choose the same
 partner. For infinitely many sets the theorem follows from the finite case by Rado's selection principle,
@@ -203,7 +203,7 @@ Stone had indicated another one, by Tychonoff's theorem (Section 1 of {cite}`DeB
 
 Rado's selection principle is formalised in Mathlib in the file
 `Mathlib/Combinatorics/Compactness.lean` by Bhavik Mehta, and Hall's theorem, for families and for
-relations, in the folder `Mathlib/Combinatorics/Hall` by Alena Gusakov, Bhavik Mehta and Kyle Miller.
+relations, in the folder `Mathlib/Combinatorics/Hall` by Alena Gusakov, Bhavik Mehta, and Kyle Miller.
 The theorem of De Bruijn and Erdős is contained in a theorem on homomorphisms of graphs in
 `Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean` by Joanna Choules, and the versions for matchings are in
 `Mathlib/Combinatorics/SimpleGraph/Hall.lean` by Vlad Tsyrklevich.

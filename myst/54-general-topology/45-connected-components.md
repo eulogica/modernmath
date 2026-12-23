@@ -49,7 +49,7 @@ both, and $C(x)=C(y)$.
 (4) The set $f(C(x))$ is connected ({prf:ref}`thm-connected-image`) and contains $f(x)$.
 
 (5) The component of $x$ in $S$ is a connected subset of $T$ that contains $x$, since a subset of $S$ has the same topology as a subspace
-of $S$, of $T$ and of $X$ ({prf:ref}`prop-subspaces`).
+of $S$, of $T$, and of $X$ ({prf:ref}`prop-subspaces`).
 
 (6) If $x\in D$, the connected set $C(x)$ meets the clopen set $D$, so $C(x)\subseteq D$ ({prf:ref}`prop-connected-subsets`(3)).
 So $D$ is the union of the sets $C(x)$ with $x\in D$, and $C(x)$ is contained in the component of $x$ in $D$. The other inclusion is (5).
@@ -135,7 +135,7 @@ contained in $U$ ({prf:ref}`prop-compact-intersections`).
 :label: ex-quasi-component
 
 Let $X$ be the subspace of $\mathbb{R}^2$ that consists of the segments $\{1/n\}\times[0,1]$ with $n\ge1$ and the points $p=(0,0)$ and
-$q=(0,1)$. The connected components of $X$ are the segments, $\{p\}$ and $\{q\}$, because each segment is connected and clopen in $X$, and the
+$q=(0,1)$. The connected components of $X$ are the segments, $\{p\}$, and $\{q\}$, because each segment is connected and clopen in $X$, and the
 remaining set $\{p,q\}$ is discrete. A clopen set $D$ that contains $p$ contains the points $(1/n,0)$ for all large $n$, so it contains the
 segments through these points, and $q\in D$ because $D$ is closed. So $Q(p)=\{p,q\}$, while $C(p)=\{p\}$.
 :::
@@ -275,8 +275,8 @@ the sets of components, and the second is stated for continuous maps.
 % formalisation-note
 
 The statements are formalised in Mathlib, in the files `Topology/Connected/Basic.lean` and
-`Topology/Connected/Clopen.lean`, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov,
-`Topology/Connected/TotallyDisconnected.lean`, by Kenny Lau, Patrick Massot and Yury Kudryashov,
+`Topology/Connected/Clopen.lean`, by Johannes Hölzl, Mario Carneiro, and Yury Kudryashov,
+`Topology/Connected/TotallyDisconnected.lean`, by Kenny Lau, Patrick Massot, and Yury Kudryashov,
 `Topology/Connected/CardComponents.lean`, by Christian Merten, `Topology/Homeomorph/Lemmas.lean`, by Johannes Hölzl,
-Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton, and `Topology/Separation/Regular.lean`, by Johannes Hölzl
+Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, and Reid Barton, and `Topology/Separation/Regular.lean`, by Johannes Hölzl
 and Mario Carneiro.

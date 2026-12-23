@@ -2,8 +2,8 @@
 # Prime and primitive rings
 
 In noncommutative rings the conditions on elements that define reduced rings,
-domains and fields have alternative generalisations, conditions on ideals
-instead of elements: semiprime, prime and primitive rings. A ring is left primitive if it has a faithful simple
+domains, and fields have alternative generalisations, conditions on ideals
+instead of elements: semiprime, prime, and primitive rings. A ring is left primitive if it has a faithful simple
 left module; the J-semisimple rings are the rings with a faithful semisimple
 module, and the Jacobson radical is the intersection of the primitive
 ideals. For left artinian rings these notions reduce to semisimple and simple
@@ -146,6 +146,6 @@ of {cite}`Lam2001`). Formanek showed that free algebras on at least two generato
 over every field (p. 185 of {cite}`Lam2001`); the paper of 1973 treats the group rings of free
 products {cite:p}`Formanek1973`.
 
-The text follows Sections 10 and 11 of Lam's book {cite:p}`Lam2001`, where semiprime, prime and
-primitive rings are presented as generalisations of reduced rings, domains and fields by
+The text follows Sections 10 and 11 of Lam's book {cite:p}`Lam2001`, where semiprime, prime, and
+primitive rings are presented as generalisations of reduced rings, domains, and fields by
 conditions on ideals in place of elements (p. 153 of {cite}`Lam2001`).

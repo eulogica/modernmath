@@ -1206,14 +1206,14 @@ class Vault:
         scope = f"the area {self.area}" if self.area else "the whole of ModernMath"
         lines = [frontmatter(OrderedDict(type="guide", tags=["modernmath/guide"])), "",
                  "# How to use this vault", "",
-                 f"This vault holds {scope}: {n_entries} pages, {n_classes} classes of MSC2020 and "
+                 f"This vault holds {scope}: {n_entries} pages, {n_classes} classes of MSC2020, and "
                  f"{len(self.cited)} works cited. It was generated from the repository "
                  f"[eulogica/modernmath]({REPO}) by `tools/obsidian/make_vaults.py`; regenerate it rather "
                  "than editing the generated notes, or keep your own notes in a folder of your own.", "",
                  "## The tree", "",
                  "The folders follow the tree of [[ModernMath]]: areas of MSC2020 (`46-XX`), sub-areas "
-                 "(`46Bxx`) and subjects (`46B20`), each with a note of its own (its title, the notes and "
-                 "cross-references of MSC2020, its children and its pages). Each page lies in the folder "
+                 "(`46Bxx`), and subjects (`46B20`), each with a note of its own (its title, the notes and "
+                 "cross-references of MSC2020, its children, and its pages). Each page lies in the folder "
                  "of the subject of its primary code; its secondary codes link to the notes of their "
                  "classes, which list it under *Pages with … as a secondary code*.", "",
                  "The tag pane shows the same tree with counts: `#msc/46-XX/46Bxx/46B20` marks the primary "
@@ -1225,14 +1225,14 @@ class Vault:
                  "statements are callouts, numbered as in the "
                  "LaTeX version, with the block id of their label (`[[Title#^thm-milman-pettis]]`). Each "
                  "statement ends with a line ↳ giving its flag, what it uses, what uses it, where its proof "
-                 "is and its formalisations. The flags of the results:", "",
+                 "is, and its formalisations. The flags of the results:", "",
                  "- **certified**: a proof assistant certifies it (a declaration of a formal library such "
                  "as Mathlib proves it, as stated or in greater generality);",
                  "- **published**: it has appeared in a journal or a book, but is not certified;",
                  "- **only in preprints**: it has so far appeared only in preprints or manuscripts.", "",
-                 "The callout of a result is edged in full green, light green or orange by the snippet "
+                 "The callout of a result is edged in full green, light green, or orange by the snippet "
                  "`modernmath.css` (Settings → Appearance → CSS snippets). References to statements, "
-                 "sections, figures and equations are links to their blocks; citations link to the notes "
+                 "sections, figures, and equations are links to their blocks; citations link to the notes "
                  "in `References/`, which list where each work is cited. Under *Connections in ModernMath*, "
                  "at the end of each page, are the pages it rests on and those that use it (from the "
                  "\\uses lists of the LaTeX version), where the proofs of its results are, and what it cites.", ""]
@@ -1242,7 +1242,7 @@ class Vault:
                       "page on modernmath.com; each area has a vault of its own.", ""]
         lines += ["## Graph view", "",
                   "In the graph view, pages are coloured by area, the notes of classes of MSC2020 are dark, "
-                  "references grey" + (" and pages of other areas pale" if self.area else "") +
+                  "references grey" + (", and pages of other areas pale" if self.area else "") +
                   " (Graph view → Groups). Useful filters: `tag:#modernmath/page` for the graph of pages "
                   "alone, `-path:References` to hide the bibliography, `tag:#msc/46-XX` for one area. "
                   "The local graph of a note shows its neighbourhood.", "",
@@ -1256,7 +1256,7 @@ class Vault:
                   "## Sources and licences", "",
                   f"The pages are those of [ModernMath]({SITE}/) (editor: LogicArtificialis); each note "
                   "links to its page on both sites and to its source file. Their text and figures are "
-                  f"under [{layout.LICENCE}]({layout.LICENCE_URL}). The classes, titles and "
+                  f"under [{layout.LICENCE}]({layout.LICENCE_URL}). The classes, titles, and "
                   "notes of MSC2020 are © 2020 Mathematical Reviews and zbMATH, published under "
                   "[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).", ""]
         return "\n".join(lines).rstrip() + "\n"

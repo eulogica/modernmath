@@ -16,16 +16,16 @@ had a tag keep it.
   the philosophical and critical aspects of logic and foundations, and logic in the
   philosophy of science.
 * [03Bxx General logic](https://modernmath.com/msc/03Bxx/): classical and nonclassical
-  logics (modal, many-valued, intuitionistic and others), type theory, the lambda
-  calculus and the decidability of theories.
+  logics (modal, many-valued, intuitionistic, and others), type theory, the lambda
+  calculus, and the decidability of theories.
 * [03Cxx Model theory](https://modernmath.com/msc/03Cxx/): first-order structures and
   formulas, ultraproducts and the compactness theorem, elementary substructures,
-  definable sets, types, categorical theories, Fraïssé limits and algebraically closed
+  definable sets, types, categorical theories, Fraïssé limits, and algebraically closed
   fields.
 * [03Dxx Computability and recursion theory](https://modernmath.com/msc/03Dxx/):
   automata and formal languages, primitive recursive and partial recursive functions,
-  Turing machines, enumerable sets, the Turing degrees and Diophantine sets.
-* [03Exx Set theory](https://modernmath.com/msc/03Exx/): ordinals, cardinals and
+  Turing machines, enumerable sets, the Turing degrees, and Diophantine sets.
+* [03Exx Set theory](https://modernmath.com/msc/03Exx/): ordinals, cardinals, and
   Zermelo–Fraenkel set theory, and descriptive set theory: actions of Polish groups, standard Borel
   spaces and the Borel hierarchy, the classification of equivalence relations by Borel
   reducibility, and ideals on the natural numbers.
@@ -82,7 +82,7 @@ In 1936 Church proposed to identify the effectively calculable functions with th
 {cite:p}`Church1936`, and Turing described the machines that bear Turing's name
 {cite:p}`Turing1936`. Post made the enumerable sets and their reducibilities a subject of their
 own in 1944 {cite:p}`Post1944`. Hilbert's tenth problem was settled in 1970, when Matiyasevich
-completed the work of Davis, Putnam and Robinson {cite:p}`Matiyasevich1970`.
+completed the work of Davis, Putnam, and Robinson {cite:p}`Matiyasevich1970`.
 
 Set theory began with Cantor, who proved in 1874 that the real numbers cannot be enumerated
 {cite:p}`Cantor1874` and introduced the transfinite ordinals in 1883 {cite:p}`Cantor1883`.
@@ -91,7 +91,7 @@ Zermelo derived the well-ordering of every set from the axiom of choice in 1904
 Descriptive set theory grew out of Lebesgue's memoir of 1905 on the Borel sets
 {cite:p}`Lebesgue1905`, in which Souslin found an error that led to the analytic sets
 {cite:p}`Souslin1917`. Borel reducibility of equivalence relations was introduced at the end of
-the 1980s by Friedman and Stanley {cite:p}`FriedmanStanley1989` and by Harrington, Kechris and
+the 1980s by Friedman and Stanley {cite:p}`FriedmanStanley1989` and by Harrington, Kechris, and
 Louveau {cite:p}`HKL1990`. The book of Becker and Kechris {cite:p}`BeckerKechris1996` develops
 the theory for the actions of Polish groups, and that of Hjorth the theory of turbulence
 {cite:p}`Hjorth2000`.

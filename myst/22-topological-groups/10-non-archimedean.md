@@ -5,7 +5,7 @@ A Polish group is non-Archimedean when its identity has a basis of open
 subgroups. These are, up to isomorphism, the closed subgroups of the symmetric
 group $S_\infty$, and also the groups with a compatible left-invariant
 ultrametric. They are totally disconnected, and include the profinite groups,
-the products of countable discrete groups and the automorphism groups of
+the products of countable discrete groups, and the automorphism groups of
 countable structures of [](#sec-automorphism-groups).
 
 :::{prf:example} The symmetric group
@@ -59,7 +59,7 @@ range, so its range is Polish and hence closed.
 :label: prop-non-archimedean-closure
 
 The class of non-Archimedean Polish groups is closed, up to isomorphism, under
-closed subgroups, quotients by closed normal subgroups and countable products. If
+closed subgroups, quotients by closed normal subgroups, and countable products. If
 $H$ is a closed normal subgroup of a Polish group $G$, then $G$ is
 non-Archimedean if and only if $H$ and $G/H$ are.
 Compare [](#sec-categories-abelian-groups).

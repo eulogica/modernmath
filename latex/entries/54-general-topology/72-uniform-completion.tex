@@ -19,7 +19,7 @@ Page~\ref{sec:complete-uniform-spaces}.
   \cite[Chapter~II, \S3, no.~8, Proposition~16]{Bourbaki1989};
   \cite[Chapter~II, \S3, no.~8, Corollary to Proposition~16]{Bourbaki1989};
   \cite[Chapter~II, \S3, no.~8, Proposition~17]{Bourbaki1989}}
-Let $X$ be a uniform space, $X_0$ its separation quotient and $\pi\colon X\to X_0$ the canonical map.
+Let $X$ be a uniform space, $X_0$ its separation quotient, and $\pi\colon X\to X_0$ the canonical map.
 \begin{enumerate}
 \item There is exactly one uniformity on $X_0$ for which $\pi$ is uniformly inducing. Its entourages are the sets
 $(\pi\times\pi)(V)$ for the entourages $V$ of $X$, its topology is the quotient topology of $X_0$, and $X_0$ is a
@@ -79,7 +79,7 @@ embedding, and since it is surjective, it is a uniform isomorphism (Proposition~
 \begin{proposition}[Extension by continuity to complete spaces]\label{prop:extension-cauchy}
 \uses{def:dense-embedding, def:cauchy-filter, def:hausdorff-space, def:neighbourhood, def:continuous-map}
 \source{\cite[Chapter~II, \S3, no.~6, Proposition~11]{Bourbaki1989}}
-Let $i\colon X\to Z$ be a dense inducing map of topological spaces, $Y$ a complete Hausdorff uniform space and
+Let $i\colon X\to Z$ be a dense inducing map of topological spaces, $Y$ a complete Hausdorff uniform space, and
 $f\colon X\to Y$ a map. For $z\in Z$ let $\mathcal{F}_z$ be the filter on $X$ that consists of the sets that contain
 $i^{-1}(U)$ for some neighbourhood $U$ of $z$. There is a continuous map $g\colon Z\to Y$ with $g\circ i=f$ if and
 only if $f_*(\mathcal{F}_z)$ is a Cauchy filter for every $z\in Z$. This map $g$ is then unique, and $g(z)$ is the
@@ -102,7 +102,7 @@ Corollary~\ref{cor:extension-dense-inducing}.
   \cite[Chapter~II, \S3, no.~6, Corollary to Theorem~2]{Bourbaki1989};
   \cite[Corollary~8.3.11]{Engelking1989}}
 Let $i\colon X\to Z$ be a uniformly inducing map of uniform spaces whose image is dense in $Z$, $Y$ a complete
-Hausdorff uniform space and $f\colon X\to Y$ a uniformly continuous map.
+Hausdorff uniform space, and $f\colon X\to Y$ a uniformly continuous map.
 \begin{enumerate}
 \item There is exactly one continuous map $g\colon Z\to Y$ with $g\circ i=f$, and it is uniformly continuous.
 \item If $f$ is uniformly inducing, then $g$ is uniformly inducing. If moreover $Z$ is a complete Hausdorff space and
@@ -177,7 +177,7 @@ pairs $(\mathcal{F},\mathcal{G})\in C\times C$ such that $M\times N\subseteq V$ 
 $N\in\mathcal{G}$. Then $(\mathcal{F},\mathcal{F})\in\widetilde{V}$ for $\mathcal{F}\in C$, because $\mathcal{F}$
 contains a $V$-small set. We have $\widetilde{V}^{-1}=\widetilde{V^{-1}}$ and
 $\widetilde{V\cap V'}\subseteq\widetilde{V}\cap\widetilde{V'}$. If $M\times N\subseteq W$ and $N'\times P\subseteq W$
-with $M\in\mathcal{F}$, $N,N'\in\mathcal{G}$ and $P\in\mathcal{H}$, then $N\cap N'\neq\emptyset$ and
+with $M\in\mathcal{F}$, $N,N'\in\mathcal{G}$, and $P\in\mathcal{H}$, then $N\cap N'\neq\emptyset$ and
 $M\times P\subseteq W\circ W$. So $\widetilde{W}\circ\widetilde{W}\subseteq\widetilde{W\circ W}$. By
 Proposition~\ref{prop:entourage-bases} the sets $\widetilde{V}$ form a fundamental system of entourages of a
 uniformity on $C$.
@@ -325,6 +325,6 @@ Example~\ref{ex:completion-rationals}, the definition of the real numbers as a c
 % formalisation-note
 
 Most of the statements are formalised in Mathlib, in the folder \texttt{Topology/UniformSpace}: in the files \texttt{Separation.lean} (by
-Johannes Hölzl, Patrick Massot and Yury Kudryashov), \texttt{UniformEmbedding.lean} (by Johannes Hölzl, Sébastien Gouëzel and Patrick
+Johannes Hölzl, Patrick Massot, and Yury Kudryashov), \texttt{UniformEmbedding.lean} (by Johannes Hölzl, Sébastien Gouëzel, and Patrick
 Massot), \texttt{CompleteSeparated.lean} (by Sébastien Gouëzel), \texttt{Completion.lean} (by Patrick Massot and Johannes Hölzl),
-\texttt{AbstractCompletion.lean} and \texttt{CompareReals.lean} (by Patrick Massot).
+\texttt{AbstractCompletion.lean}, and \texttt{CompareReals.lean} (by Patrick Massot).

@@ -5,7 +5,7 @@ The hyperreal numbers form an ordered field that contains the real numbers toget
 infinitely large and infinitely small numbers; it is the field in which nonstandard
 analysis does calculus with infinitesimals. It is built as an ultrapower of
 the real numbers: real sequences are identified when they agree on a set that belongs to
-a fixed nonprincipal ultrafilter on $\mathbb{N}$, and they are added, multiplied and
+a fixed nonprincipal ultrafilter on $\mathbb{N}$, and they are added, multiplied, and
 compared term by term. For example, the class $\Omega$ of the sequence $(0,1,2,\dots)$ is
 larger than every real number, and its inverse $\varepsilon$, the class of a sequence
 whose $n$-th term is $1/n$ for $n\geq1$, is positive and smaller than every positive real
@@ -13,8 +13,8 @@ number. Every hyperreal number that is not infinite is infinitely close to exact
 real number, its standard part, and the standard part of the class of a convergent
 sequence is its limit.
 
-This page first treats an arbitrary ordered field. It defines its infinitesimal, finite
-and infinite elements ({prf:ref}`def-infinitesimal`), gives their arithmetic and
+This page first treats an arbitrary ordered field. It defines its infinitesimal, finite,
+and infinite elements ({prf:ref}`def-infinitesimal`), gives their arithmetic, and
 shows that the finite elements form a valuation ring whose maximal ideal is the set of
 infinitesimals ({prf:ref}`prop-finite-elements`), and characterises the
 Archimedean ordered fields as those without nonzero infinitesimals
@@ -43,7 +43,7 @@ Ultrafilters and ultrapowers are as in [](#sec-ultraproducts-compactness). The
 letter $\omega$ stands for the first infinite ordinal, as everywhere in this area, so the
 infinite hyperreal number above is called $\Omega$.
 
-:::{prf:definition} Infinitesimal, finite and infinite elements
+:::{prf:definition} Infinitesimal, finite, and infinite elements
 :label: def-infinitesimal
 
 Let $F$ be an ordered field. An element $x\in F$ is *infinitesimal* if
@@ -56,14 +56,14 @@ $x,y\in F$ are *infinitely close* if $x-y$ is infinitesimal.
 :::{prf:proposition} Finite and infinitesimal elements
 :label: prop-finite-elements
 
-Let $F$ be an ordered field, let $\mathcal{O}$ be the set of its finite elements and
+Let $F$ be an ordered field, let $\mathcal{O}$ be the set of its finite elements, and
 $\mathfrak{m}$ the set of its infinitesimal elements, and let $x,y\in F$.
 
 1. The element $x$ is finite if and only if $|x|\leq n$ for some $n\in\mathbb{N}$, and
    infinitesimal if and only if $|x|<1/n$ for every integer $n\geq1$. If $|y|\leq|x|$ and
    $x$ is finite, or infinitesimal, then so is $y$. Every rational number is finite, and
    the only rational infinitesimal is $0$.
-1. If $x$ and $y$ are finite, then $x+y$, $-x$ and $xy$ are finite. If $x$ and $y$ are
+1. If $x$ and $y$ are finite, then $x+y$, $-x$, and $xy$ are finite. If $x$ and $y$ are
    infinitesimal, then $x+y$ is infinitesimal. If $x$ is infinitesimal and $y$ is finite,
    then $xy$ is infinitesimal. Thus $\mathcal{O}$ is a subring of $F$ and $\mathfrak{m}$ is
    an ideal of $\mathcal{O}$.
@@ -86,7 +86,7 @@ follows from these two descriptions. A rational number $p/q$ with $p,q\in\mathbb
 $q\geq1$ satisfies $|p/q|\leq|p|$, so it is finite; if $p\neq0$, then $|p/q|\geq1/q$, so
 it is not infinitesimal.
 
-(2) If $|x|\leq m$ and $|y|\leq n$, then $|x+y|\leq|x|+|y|\leq m+n$, $|-x|\leq m$ and
+(2) If $|x|\leq m$ and $|y|\leq n$, then $|x+y|\leq|x|+|y|\leq m+n$, $|-x|\leq m$, and
 $|xy|=|x||y|\leq mn$. If $x$ and $y$ are infinitesimal and $n\geq1$, then
 $|x|,|y|<1/(2n)$, so $|x+y|<1/n$. If $x$ is infinitesimal and $|y|\leq m$ with $m\geq1$,
 then $|xy|\leq m|x|<m\cdot1/(mn)=1/n$ for every $n\geq1$. With $0,1\in\mathcal{O}$ by (1),
@@ -185,7 +185,7 @@ quotient map onto the residue field.
 ideal ({prf:ref}`prop-finite-elements`(3)). Each class $a+\mathfrak{m}$ is convex:
 if $a\leq c\leq a'$ with $a'-a\in\mathfrak{m}$, then $|c-a|\leq|a'-a|$, so
 $c-a\in\mathfrak{m}$ by {prf:ref}`prop-finite-elements`(1). Let $X\neq Y$ be
-classes, $x,x'\in X$ and $y,y'\in Y$ with $x<y$. If $y'\leq x'$, then either $y\leq x'$,
+classes, $x,x'\in X$, and $y,y'\in Y$ with $x<y$. If $y'\leq x'$, then either $y\leq x'$,
 and $y\in X$ by convexity since $x<y\leq x'$, or $x'<y$, and $x'\in Y$ by convexity since
 $y'\leq x'<y$; both contradict $X\cap Y=\emptyset$. So $x<y$ for some $x\in X$, $y\in Y$
 implies $x'<y'$ for all $x'\in X$, $y'\in Y$, and then we put $X<Y$. Since $F$ is totally
@@ -224,10 +224,10 @@ $x,y\in F$ be finite.
    $\operatorname{st}(x)\geq0$, and for $r\in\mathbb{R}$, $r<\operatorname{st}(x)$ implies
    $r<x$, and $x\leq r$ implies $\operatorname{st}(x)\leq r$.
 1. $\operatorname{st}(x+y)=\operatorname{st}(x)+\operatorname{st}(y)$,
-   $\operatorname{st}(-x)=-\operatorname{st}(x)$ and
+   $\operatorname{st}(-x)=-\operatorname{st}(x)$, and
    $\operatorname{st}(xy)=\operatorname{st}(x)\operatorname{st}(y)$.
 1. If $y$ is not infinitesimal, then $\operatorname{st}(y)\neq0$, $y^{-1}$ is finite,
-   $\operatorname{st}(y^{-1})=\operatorname{st}(y)^{-1}$ and
+   $\operatorname{st}(y^{-1})=\operatorname{st}(y)^{-1}$, and
    $\operatorname{st}(x/y)=\operatorname{st}(x)/\operatorname{st}(y)$.
 
 :::
@@ -266,7 +266,7 @@ and the relation
 $$
 [f]\leq[g]\iff\{n:f(n)\leq g(n)\}\in\mathcal{U},
 $$
-where $f+g$, $f\cdot g$ and $-f$ are taken term by term, and with $0$ and $1$ the classes
+where $f+g$, $f\cdot g$, and $-f$ are taken term by term, and with $0$ and $1$ the classes
 of the constant sequences $c_0$ and $c_1$. This is the ultrapower of
 {prf:ref}`def-ultraproduct` of the structure $(\mathbb{R},+,\cdot,-,0,1,\leq)$. The
 *diagonal embedding* $d\colon\mathbb{R}\to{}^{*}\mathbb{R}$ sends $r$ to the class
@@ -291,7 +291,7 @@ ${}^{*}\mathbb{R}=\mathbb{R}^{\mathbb{N}}/\mathcal{U}$, as in {prf:ref}`def-hype
 
 :::{prf:proof}
 (1) Let $L$ be the language with the constant symbols $0$ and $1$, the binary function
-symbols $+$ and $\cdot$, the unary function symbol $-$ and the binary relation symbol
+symbols $+$ and $\cdot$, the unary function symbol $-$, and the binary relation symbol
 $\leq$. By {prf:ref}`def-ultraproduct`, ${}^{*}\mathbb{R}$ with the operations and
 the relation of {prf:ref}`def-hyperreals` is the ultrapower of the $L$-structure
 $\mathbb{R}$. The axioms of commutative rings with $0\neq1$, the sentence
@@ -310,7 +310,7 @@ $\mathcal{U}$.
 
 (2) The map $d$ is the diagonal map of {prf:ref}`def-ultraproduct`, so it is an
 elementary embedding by {prf:ref}`cor-ultrapower-elementary`. Applied to the formulas
-$x_1=x_2$, $x_1+x_2=x_3$, $x_1\cdot x_2=x_3$, $-x_1=x_2$, $x_1=0$, $x_1=1$ and
+$x_1=x_2$, $x_1+x_2=x_3$, $x_1\cdot x_2=x_3$, $-x_1=x_2$, $x_1=0$, $x_1=1$, and
 $x_1\leq x_2$, this shows that $d$ is injective, preserves the operations and the
 constants, and preserves and reflects the order.
 :::
@@ -361,7 +361,7 @@ upper bound.
 A sequence $f\colon\mathbb{N}\to\mathbb{R}$ *converges to $r\in\mathbb{R}$ along
 $\mathcal{U}$* if $\{n:|f(n)-r|<\delta\}\in\mathcal{U}$ for every real $\delta>0$, and it
 *tends to $+\infty$ along $\mathcal{U}$* if $\{n:f(n)>t\}\in\mathcal{U}$ for every
-$t\in\mathbb{R}$. Let $f\colon\mathbb{N}\to\mathbb{R}$, $x=[f]$ and $r\in\mathbb{R}$; the
+$t\in\mathbb{R}$. Let $f\colon\mathbb{N}\to\mathbb{R}$, $x=[f]$, and $r\in\mathbb{R}$; the
 standard part is taken in ${}^{*}\mathbb{R}$, which contains $\mathbb{R}$ as an ordered
 subfield ({prf:ref}`prop-hyperreals-ordered-field`).
 
@@ -437,10 +437,10 @@ $R_A$ and $F_g$ in ${}^{*}\mathbb{R}$.
    $$
    In particular $(r_1,\dots,r_k)\in A$ if and only if $(d(r_1),\dots,d(r_k))\in{}^{*}\!A$,
    and ${}^{*}g(d(r_1),\dots,d(r_k))=d(g(r_1,\dots,r_k))$.
-1. The symbols $F_+$, $F_\cdot$, $F_-$ for addition, multiplication and negation, $F_0$
+1. The symbols $F_+$, $F_\cdot$, $F_-$ for addition, multiplication, and negation, $F_0$
    and $F_1$ for the constant functions with values $0$ and $1$, and $R_A$ for
    $A=\{(u,v):u\leq v\}$ are interpreted in ${}^{*}\mathbb{R}$ by the operations, the
-   constants and the order of {prf:ref}`def-hyperreals`.
+   constants, and the order of {prf:ref}`def-hyperreals`.
 
 Assertion (2) is the transfer principle for the ultrapower model.
 :::
@@ -454,7 +454,7 @@ by {prf:ref}`cor-ultrapower-elementary`. The two particular cases are the formul
 $R_A(x_1,\dots,x_k)$ and $F_g(x_1,\dots,x_k)=x_{k+1}$.
 
 (3) By (1), the interpretations of these symbols are given by the same formulas as the
-operations, the constants and the order of {prf:ref}`def-hyperreals`.
+operations, the constants, and the order of {prf:ref}`def-hyperreals`.
 :::
 
 :::{prf:remark} Choice of the ultrafilter
@@ -483,7 +483,7 @@ The construction of {prf:ref}`def-hyperreals` arose outside logic. Hewitt studie
 fields of rings of real-valued continuous functions in 1948 {cite:p}`Hewitt1948`. Both the word
 hyper-real and the first ultrapower that gives such a field are due to that paper
 {cite:p}`KatzLeichtnam2013`. Łoś proved in 1955 the theorem on ultraproducts {cite:p}`Los1955`
-from which the transfer principle follows. In the same year Erdős, Gillman and Henriksen showed
+from which the transfer principle follows. In the same year Erdős, Gillman, and Henriksen showed
 that, under the continuum hypothesis, the fields $\mathbb{R}^{\mathbb{N}}/\mathcal{U}$ are
 isomorphic for all nonprincipal ultrafilters $\mathcal{U}$ {cite:p}`ErdosGillmanHenriksen1955`,
 as stated in {prf:ref}`rem-hyperreals-history`. Schmieden and Laugwitz founded a calculus with
@@ -499,11 +499,11 @@ the compactness theorem. Luxemburg soon proposed the approach by ultrapowers, in
 a paper of 1962 {cite:p}`Luxemburg1962`. It is still one of the most common ways to present the
 subject (Notes and References to Chapter 2, pp. 42–43 of {cite}`DiNassoGoldbringLupini2019`).
 
-The text follows the book of Di Nasso, Goldbring and Lupini
+The text follows the book of Di Nasso, Goldbring, and Lupini
 {cite:p}`DiNassoGoldbringLupini2019`. The theorem on the standard part is Theorem 2.6 and its
 proof of {cite}`DiNassoGoldbringLupini2019`, stated there for the hyperreal numbers. The rules
-of {prf:ref}`prop-finite-elements`, {prf:ref}`prop-archimedean-infinitesimals` and
-{prf:ref}`prop-standard-part-rules` are in part exercises of that book (Exercises 2.2, 2.3 and
+of {prf:ref}`prop-finite-elements`, {prf:ref}`prop-archimedean-infinitesimals`, and
+{prf:ref}`prop-standard-part-rules` are in part exercises of that book (Exercises 2.2, 2.3, and
 2.7 of {cite}`DiNassoGoldbringLupini2019`). The strict order is taken there as the basic
 relation. The book lists the properties of ${}^{*}\!A$ and ${}^{*}g$ that follow from
 {prf:ref}`thm-transfer-principle`(1), and remarks that they essentially state the transfer
@@ -517,9 +517,9 @@ The statements on this page are formalised in Mathlib, in the files
 Hernández Palacios), `Mathlib/Algebra/Order/Ring/StandardPart.lean` (by Violeta
 Hernández Palacios), `Mathlib/Order/Filter/FilterProduct.lean` (by Abhimanyu
 Pallavi Sudhir and Yury Kudryashov), `Mathlib/Analysis/Real/Hyperreal.lean` (by
-Abhimanyu Pallavi Sudhir and Violeta Hernández Palacios) and
+Abhimanyu Pallavi Sudhir and Violeta Hernández Palacios), and
 `Mathlib/ModelTheory/Ultraproducts.lean` (by Aaron Anderson). Mathlib expresses
-that an element is finite, infinitesimal or infinite through its Archimedean class, and it
+that an element is finite, infinitesimal, or infinite through its Archimedean class, and it
 defines the standard part of every element of an ordered field, with the value $0$ at the
 infinite ones. It fixes one nonprincipal ultrafilter on $\mathbb{N}$, the ultrafilter
 `hyperfilter` chosen to contain the cofinite sets, and lists the transfer principle

@@ -3,7 +3,7 @@
 
 A subset of a topological space carries the coarsest topology for which its inclusion is
 continuous, whose open sets are the traces of the open sets of the space
-({prf:ref}`def-subspace`). Closed sets, neighbourhoods and closures in a subspace are traced in
+({prf:ref}`def-subspace`). Closed sets, neighbourhoods, and closures in a subspace are traced in
 the same way ({prf:ref}`prop-subspaces` and {prf:ref}`prop-subspace-closure`), and a map into a
 subspace is continuous if and only if it is continuous as a map into the whole space
 ({prf:ref}`prop-subspace-maps`). An embedding is an injective map for which its domain carries
@@ -79,7 +79,7 @@ in $A$ if and only if its closure in $A$, which is $A\cap\overline{B}$, is $A$.
 :::{prf:proposition} Maps into and from subspaces
 :label: prop-subspace-maps
 
-Let $X$, $Y$ and $Z$ be topological spaces, $A\subseteq X$ and $B\subseteq Y$.
+Let $X$, $Y$, and $Z$ be topological spaces, $A\subseteq X$, and $B\subseteq Y$.
 
 1. The inclusion $\iota_A$ is continuous, and a map $g\colon Z\to A$ is continuous if
    and only if $\iota_A\circ g$ is continuous. In particular, if $f\colon Z\to X$ is
@@ -120,7 +120,7 @@ onto a subspace $L$ of $Y$ with the inclusion of $L$ (cf. {prf:ref}`prop-embeddi
 :::{prf:proposition} Embeddings
 :label: prop-embeddings
 
-Let $X$, $Y$, $Z$ and $W$ be topological spaces and $f\colon X\to Y$ and
+Let $X$, $Y$, $Z$, and $W$ be topological spaces and $f\colon X\to Y$ and
 $g\colon Y\to Z$ maps.
 
 1. The map $f$ is inducing if and only if for every $x\in X$ a set $V\subseteq X$ is
@@ -168,7 +168,7 @@ is a homeomorphism ({prf:ref}`prop-homeomorphisms`).
 :::{prf:definition} Locally closed set
 :label: def-locally-closed
 
-Let $X$ be a topological space, $L\subseteq X$ and $x\in X$. The set $L$ is
+Let $X$ be a topological space, $L\subseteq X$, and $x\in X$. The set $L$ is
 *locally closed at* $x$ if there are a neighbourhood $V$ of $x$ and a closed set
 $F\subseteq X$ with $V\cap L=V\cap F$, that is, if $V\cap L$ is closed in the subspace
 $V$ ({prf:ref}`prop-subspaces`). The set $L$ is *locally closed* if it is
@@ -241,12 +241,12 @@ The word “inducing” is that of Mathlib.
 
 The statements on this page are formalised in Mathlib. In the folder
 `Mathlib/Topology` they are in the files `Defs/Basic.lean`,
-`Defs/Filter.lean`, `Defs/Induced.lean` and `Basic.lean` (by
-Johannes Hölzl, Mario Carneiro and Jeremy Avigad), `Constructions.lean` and
-`Maps/Basic.lean` (by Johannes Hölzl, Mario Carneiro and Patrick Massot),
+`Defs/Filter.lean`, `Defs/Induced.lean`, and `Basic.lean` (by
+Johannes Hölzl, Mario Carneiro, and Jeremy Avigad), `Constructions.lean` and
+`Maps/Basic.lean` (by Johannes Hölzl, Mario Carneiro, and Patrick Massot),
 `Order.lean` (by Johannes Hölzl and Mario Carneiro), `ContinuousOn.lean`
 (by Sébastien Gouëzel), `Homeomorph/Defs.lean` and `Homeomorph/Lemmas.lean`
-(by Johannes Hölzl, Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton)
+(by Johannes Hölzl, Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, and Reid Barton),
 and `LocallyClosed.lean` (by Andrew Yang and Anatole Dedecker).
 Mathlib describes a subspace as the subtype of a set, a type of its own whose
 elements are the points of the set, and its inclusion as the coercion

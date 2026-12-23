@@ -44,7 +44,7 @@ measurable set is null or conull, and *essentially free* if the set of
 points fixed by some $g\neq e$ is null.
 If the action is ergodic and essentially free, the crossed product
 $M=L^\infty(X,\mu)\mathbin{\bar\rtimes}G$ is a factor, and $M$ is finite,
-semifinite or of type I if and only if, respectively, there is a finite
+semifinite, or of type I if and only if, respectively, there is a finite
 invariant measure equivalent to $\mu$, there is a semifinite invariant measure
 equivalent to $\mu$, or the action has an orbit with null complement; in
 particular $M$ is of type III if there is no semifinite invariant measure

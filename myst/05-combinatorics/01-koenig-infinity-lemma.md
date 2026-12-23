@@ -74,7 +74,7 @@ required properties.
 :::{prf:theorem} Kőnig's infinity lemma
 :label: thm-koenig-infinity-lemma
 
-Every infinite, connected and locally finite graph contains a ray. More precisely, for every vertex $v$ of such a graph there
+Every infinite, connected, and locally finite graph contains a ray. More precisely, for every vertex $v$ of such a graph there
 is a ray from $v$.
 :::
 

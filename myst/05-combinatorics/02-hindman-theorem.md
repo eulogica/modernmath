@@ -131,7 +131,7 @@ $\operatorname{FP}(a)\subseteq A$.
 :::{prf:theorem} Hindman's theorem for sets of finite products
 :label: thm-hindman-partition-regular
 
-Let $S$ be a semigroup, $a$ a sequence in $S$ and $A_1,\dots,A_r$ subsets of $S$ with
+Let $S$ be a semigroup, $a$ a sequence in $S$, and $A_1,\dots,A_r$ subsets of $S$ with
 $\operatorname{FP}(a)\subseteq A_1\cup\dots\cup A_r$. Then there are $i\in\{1,\dots,r\}$ and a sequence
 $b$ in $S$ with $\operatorname{FP}(b)\subseteq A_i\cap\operatorname{FP}(a)$.
 :::

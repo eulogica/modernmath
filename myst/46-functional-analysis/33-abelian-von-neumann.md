@@ -34,7 +34,7 @@ $(\Gamma,\nu)$.
 :::{prf:theorem} Multiplication algebras
 :label: thm-multiplication-masa
 
-Let $T$ be a locally compact space, $\nu$ a positive measure on $T$ and
+Let $T$ be a locally compact space, $\nu$ a positive measure on $T$, and
 $H=L^2(T,\nu)$. For $f\in L^\infty(T,\nu)$ let $M_f$ be the operator of
 multiplication by $f$ on $H$. Then $\{M_f\}$ is a von Neumann algebra equal to
 its commutant, hence a masa in $B(H)$, and $f\mapsto M_f$ is an isometric

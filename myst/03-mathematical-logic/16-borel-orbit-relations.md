@@ -82,13 +82,13 @@ $E_{c_0}$ of {prf:ref}`def-ellp`.
 Increasing unions of smooth relations were first studied with a measure. They occur in the
 trajectory theory of Vershik, where they are called tame, and are surveyed by Vershik and
 Fedorov {cite:p}`VershikFedorov1987`. {prf:ref}`thm-hypersmooth-countable` is contained in the
-characterisation of hyperfinite relations by Dougherty, Jackson and Kechris (Theorem 5.1 of
-{cite}`DJK1994`). The name hypersmooth, the relation $E_1$ as a universal hypersmooth relation
+characterisation of hyperfinite relations by Dougherty, Jackson, and Kechris (Theorem 5.1 of
+{cite}`DJK1994`). The name hypersmooth, the relation $E_1$ as a universal hypersmooth relation,
 and the statements of {prf:ref}`prop-hypersmooth-closure` are in the paper of Kechris and
 Louveau of 1997 (Section 1 of {cite}`KechrisLouveau1997`).
 
 That $E_1$ is not reducible to a countable relation was known earlier in ergodic theory. Kechris
-refers for it to the paper of Feldman, Hahn and Moore on countable sections
+refers for it to the paper of Feldman, Hahn, and Moore on countable sections
 {cite:p}`FeldmanHahnMoore1978`, to the paper of Feldman and Ramsay {cite:p}`FeldmanRamsay1985`,
 and to arguments by category found by Jackson and by Louveau independently (Section 1 of
 {cite}`Kechris1992`). {prf:ref}`thm-e1-not-countable` is a stronger form (Theorem 1.5 of

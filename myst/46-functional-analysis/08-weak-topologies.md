@@ -1353,7 +1353,7 @@ in 1933 that closed convex sets are weakly sequentially closed, by a method that
 
 The compactness of the dual unit ball has a sequential form for separable spaces in Banach's
 book (Chapter VIII, Theorem 3 of {cite}`Banach1932`). The general theorem was proved by Alaoglu
-{cite:p}`Alaoglu1940`, and Brezis names it after Banach, Alaoglu and Bourbaki
+{cite:p}`Alaoglu1940`, and Brezis names it after Banach, Alaoglu, and Bourbaki
 {cite:p}`Brezis2011`. Goldstine's theorem is from 1938 {cite:p}`Goldstine1938`. Banach proved
 that a subspace of the dual of a separable space is weak\* closed as soon as it is weak\*
 sequentially closed (p. 124 of {cite}`Banach1932`). Krein and Šmulian proved the criterion by
@@ -1369,7 +1369,7 @@ $c_0$ there are subspaces with arbitrarily long countable chains. Sarason constr
 such chains, in the dual of another space {cite:p}`Sarason1968`, and McGehee proved Banach's
 statement in 1968 {cite:p}`McGehee1968`. For separable spaces part (b) of
 {prf:ref}`lem-wsd-norming` is due to Banach. Dixmier extended it to all Banach spaces in 1948
-and proved part (c) (Théorèmes 6, 7 and 10 of {cite}`Dixmier1948`); see also the book of Petunin
+and proved part (c) (Théorèmes 6, 7, and 10 of {cite}`Dixmier1948`); see also the book of Petunin
 and Plichko {cite:p}`PetuninPlichko1980`. Davis and Lindenstrauss showed that every
 nonquasireflexive space has a total nonnorming subspace in its dual
 {cite:p}`DavisLindenstrauss1972`, and Davis and Johnson found a special basic sequence in every
@@ -1378,7 +1378,7 @@ countable successor order occurs in the dual of a separable nonquasireflexive sp
 {cite:p}`Ostrovskii1987`. The survey of Ostrovskii gives this history in detail
 {cite:p}`Ostrovskii2001`.
 
-García, Kalenda and Maestre studied the envelopes and the bounded regularity of
+García, Kalenda, and Maestre studied the envelopes and the bounded regularity of
 {prf:ref}`def-wsd-envelope-chains`, which come from the extension of holomorphic functions, and
 connected them with the derived sets {cite:p}`GarciaKalendaMaestre2010`. They asked when a first
 derived set can be proper and norm dense. Ostrovskii answered this in 2011 (Theorem 1 of
@@ -1389,15 +1389,15 @@ set can have limit order was asked by Silber and by Ostrovskii (Section 3 of {ci
 Question 1.2, p. 294 of {cite}`Ostrovskii2023`).
 
 The results of [](#sec-wsd-derived-sets) on limit orders, on derived sets that are not norm
-closed and on envelope chains are from a preprint of Lupini {cite:p}`LupiniOperatorImages2026`,
+closed, and on envelope chains are from a preprint of Lupini {cite:p}`LupiniOperatorImages2026`,
 which is not refereed, and are proved here by its arguments. They answer the question on convex
 sets, and the question on subspaces when the predual contains a nonquasireflexive subspace with
 separable dual. The estimates of {prf:ref}`lem-wsd-silber-forest-estimates` are due to Silber.
-The characterisation of adjoint ranges is also contained in a paper of Jiménez-Sevilla, Lajara
+The characterisation of adjoint ranges is also contained in a paper of Jiménez-Sevilla, Lajara,
 and Ruiz-Risueño {cite:p}`JimenezSevillaLajaraRuizRisueno2026`.
 {prf:ref}`ex-wsd-first-derivative-thickenings` follows from an example and a criterion of
-García, Kalenda and Maestre, and is close to their Example 4.6. It answers one direction of a
+García, Kalenda, and Maestre, and is close to their Example 4.6. It answers one direction of a
 question in the first version of their paper (Question 6.4 of {cite}`GarciaKalendaMaestre2009`).
-The notion of a norming subspace is used as in the paper of Banakh, Dobrowolski and Plichko
+The notion of a norming subspace is used as in the paper of Banakh, Dobrowolski, and Plichko
 {cite:p}`BDP2000`. The general part of the page follows the books of Brezis
 {cite:p}`Brezis2011` and Davidson {cite:p}`Davidson2025`.

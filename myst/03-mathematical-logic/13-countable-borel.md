@@ -126,7 +126,7 @@ object of study a Borel equivalence relation with countable classes.
 The Borel theory, with no measure given in advance, began with Weiss, whose paper of 1984
 contains much of the equivalence of hyperfiniteness with the action of one automorphism
 {cite:p}`Weiss1984`. Slaman and Steel proved the remaining implication in a study of functions
-on Turing degrees {cite:p}`SlamanSteel1988`. Dougherty, Jackson and Kechris attribute the steps
+on Turing degrees {cite:p}`SlamanSteel1988`. Dougherty, Jackson, and Kechris attribute the steps
 in this way (Section 5 of {cite}`DJK1994`). In the same paper of 1994 they proved that the
 hyperfinite relations that are not smooth are bi-embeddable (Theorem 1 of {cite}`DJK1994`), and
 that every countable Borel equivalence relation embeds into $E_\infty$, which they write

@@ -8,20 +8,20 @@ work on several stacks, are more convenient to write and can be simulated by Tur
 machines; with them one proves that the functions computed by Turing machines are
 exactly the partial recursive functions. The page begins with systems that run step by
 step and with simulations between them ({prf:ref}`def-transition-system`
-and {prf:ref}`def-simulation-transition-systems`, {prf:ref}`prop-transition-evaluation`
+and {prf:ref}`def-simulation-transition-systems`, {prf:ref}`prop-transition-evaluation`,
 and {prf:ref}`thm-simulation-transition-systems`). It defines Turing machines
 ({prf:ref}`def-turing-machine` and {prf:ref}`prop-turing-machine-states`),
-program machines ({prf:ref}`def-program-machine`) and stack machines
+program machines ({prf:ref}`def-program-machine`), and stack machines
 ({prf:ref}`def-stack-machine`), and gives the simulations between them
 ({prf:ref}`prop-program-to-turing-machine`,
-{prf:ref}`prop-turing-to-program-machine`, {prf:ref}`prop-two-letter-alphabet`
+{prf:ref}`prop-turing-to-program-machine`, {prf:ref}`prop-two-letter-alphabet`,
 and {prf:ref}`prop-stack-to-program-machine`), from which the equivalence of the three models
 follows ({prf:ref}`def-turing-computable-words` and
 {prf:ref}`thm-turing-model-equivalence`). It then proves that a partial function of
 natural numbers is partial recursive if and only if a Turing machine computes it
 ({prf:ref}`def-turing-computable-function` and {prf:ref}`def-sequence-functions`,
 {prf:ref}`thm-partial-recursive-sequence-functions`,
-{prf:ref}`thm-sequence-functions-stack-machines`
+{prf:ref}`thm-sequence-functions-stack-machines`,
 and {prf:ref}`thm-turing-computes-partial-recursive`). The last part is on encodings and on
 computations in polynomial time ({prf:ref}`def-encoding-words`
 and {prf:ref}`def-polynomial-time-computable` and
@@ -29,7 +29,7 @@ and {prf:ref}`def-polynomial-time-computable` and
 and {prf:ref}`prop-polynomial-time-functions`).
 
 Words over a set $A$, the set $A^*$ of all words, the length $|w|$, the empty word
-$\varepsilon$ and the reversal $w^R$ are those of {prf:ref}`def-formal-language`. A
+$\varepsilon$, and the reversal $w^R$ are those of {prf:ref}`def-formal-language`. A
 partial function from $X$ to $Y$ is written $f\colon\subseteq X\to Y$; $f(x)\downarrow$ and
 $f(x)\uparrow$ mean that it is defined or not defined at $x$, and
 $f(x)\simeq g(y)$ means that both sides are undefined or both are defined and equal. The
@@ -93,7 +93,7 @@ Let $R\subseteq X\times Y$ be a simulation of a transition system $X$ in a trans
 $Y$, and let $(x,y)\in R$.
 
 1. If $x\to^*x'$, there is $y'$ with $y\to^*y'$ and $(x',y')\in R$.
-1. If $y\to^*y'$, there are $x'\in X$ and $y''\in Y$ with $x\to^*x'$, $y'\to^*y''$ and
+1. If $y\to^*y'$, there are $x'\in X$ and $y''\in Y$ with $x\to^*x'$, $y'\to^*y''$, and
    $(x',y'')\in R$.
 1. $X$ halts from $x$ if and only if $Y$ halts from $y$, and in this case the two
    results satisfy $(\operatorname{eval}(x),\operatorname{eval}(y))\in R$. In particular, if
@@ -108,7 +108,7 @@ $Y$, and let $(x,y)\in R$.
 
 (2) We use induction on the number of steps of $y\to^*y'$. For no steps take $x'=x$ and
 $y''=y$. Let $y\to^*z\to y'$, and let $x_1$ and $y_1$ be given by the induction hypothesis:
-$x\to^*x_1$, $z\to^*y_1$ and $(x_1,y_1)\in R$. If $z\to^+y_1$, the first of these steps is
+$x\to^*x_1$, $z\to^*y_1$, and $(x_1,y_1)\in R$. If $z\to^+y_1$, the first of these steps is
 $z\to y'$, so $y'\to^*y_1$, and we take $x'=x_1$ and $y''=y_1$. Otherwise $y_1=z$. Since $z$
 is not terminal and $(x_1,z)\in R$, $x_1$ is not terminal, say $x_1\to x_2$, and there is
 $y_2$ with $z\to^+y_2$ and $(x_2,y_2)\in R$. The first of these steps is $z\to y'$, so
@@ -117,7 +117,7 @@ $y'\to^*y_2$, and we take $x'=x_2$ and $y''=y_2$.
 (3) Let $\operatorname{eval}(x)=x'$. By (1) there is $y'$ with $y\to^*y'$ and
 $(x',y')\in R$, and $y'$ is terminal because $x'$ is. So $\operatorname{eval}(y)=y'$ by
 {prf:ref}`prop-transition-evaluation`(2). Conversely, let
-$\operatorname{eval}(y)=y'$. By (2) there are $x'$ and $y''$ with $x\to^*x'$, $y'\to^*y''$
+$\operatorname{eval}(y)=y'$. By (2) there are $x'$ and $y''$ with $x\to^*x'$, $y'\to^*y''$,
 and $(x',y'')\in R$. As $y'$ is terminal, $y''=y'$. If $x'$ were not terminal, $y'$ would
 have a successor. So $x'$ is terminal and $\operatorname{eval}(x)=x'$.
 :::
@@ -128,7 +128,7 @@ have a successor. So $x'$ is terminal and $\operatorname{eval}(x)=x'$.
 Let $\Gamma$ be a set with a distinguished element $\square$, the *blank*. A
 *tape* over $\Gamma$ is a map $T\colon\mathbb{Z}\to\Gamma$ with $T(i)=\square$ for all
 but finitely many $i$; the letter $T(0)$ is the one that is read. The *actions* over
-$\Gamma$ are the symbols $L$, $R$ and $W_a$ for $a\in\Gamma$. They act on tapes by
+$\Gamma$ are the symbols $L$, $R$, and $W_a$ for $a\in\Gamma$. They act on tapes by
 $$
 \begin{aligned}
 (LT)(i)&=T(i-1),&\qquad(RT)(i)&=T(i+1)&&\text{for }i\in\mathbb{Z},\\
@@ -141,7 +141,7 @@ $T_w(i)=a_{i+1}$ for $0\leq i<n$ and $T_w(i)=\square$ for all other $i$. The
 *right part* of a tape $T$ is the sequence $T^+=(T(0),T(1),T(2),\dots)$.
 
 A *Turing machine* over $\Gamma$ is a triple $M=(Q,q_0,\mu)$ of a set $Q$ of states, an
-initial state $q_0\in Q$ and a partial function $\mu$ from $Q\times\Gamma$ to the set of
+initial state $q_0\in Q$, and a partial function $\mu$ from $Q\times\Gamma$ to the set of
 pairs $(q,\alpha)$ of a state $q$ and an action $\alpha$. It is *finite* if $Q$ and
 $\Gamma$ are finite. Its configurations are the pairs $(q,T)$ of a state and a tape, and
 its steps are
@@ -160,7 +160,7 @@ $\mu(q,a)=(q',\alpha)$.
 
 Let $M=(Q,q_0,\mu)$ be a Turing machine over a set $\Gamma$ with blank $\square$.
 
-1. Let $S\subseteq Q$ contain $q_0$ and, whenever $q\in S$, $a\in\Gamma$ and
+1. Let $S\subseteq Q$ contain $q_0$ and, whenever $q\in S$, $a\in\Gamma$, and
    $\mu(q,a)\downarrow=(q',\alpha)$, also $q'$. If $(q_0,T_w)\to^*(q,T)$ for some word $w$,
    then $q\in S$. Hence the Turing machine $(S,q_0,\mu|_{S\times\Gamma})$ gives the result
    $M(w)$ for every word $w$.
@@ -194,14 +194,14 @@ Let $\Gamma$ be a set with a blank, $V$ a set, whose elements are the values of 
 $(\Gamma,V,\Lambda)$ are the finite expressions built by the following rules.
 $\mathrm{halt}$ is a statement, and $\mathrm{goto}_l$ is one for every map
 $l\colon\Gamma\times V\to\Lambda$. If $s$ is a statement, then $L\cdot s$, $R\cdot s$,
-$\mathrm{write}_f\cdot s$ and $\mathrm{set}_g\cdot s$ are statements for all maps
+$\mathrm{write}_f\cdot s$, and $\mathrm{set}_g\cdot s$ are statements for all maps
 $f\colon\Gamma\times V\to\Gamma$ and $g\colon\Gamma\times V\to V$. If $s_0$ and $s_1$ are
 statements, then $\mathrm{if}_p(s_1,s_0)$ is a statement for every map
 $p\colon\Gamma\times V\to\{0,1\}$.
 
 Let $h$ be an element outside $\Lambda$, which stands for halting. The execution of a
 statement $s$ from $v\in V$ and a tape $T$ over $\Gamma$ gives a triple $s[v,T]$ of an
-element of $\Lambda\cup\{h\}$, a value of the variable and a tape, defined by recursion on
+element of $\Lambda\cup\{h\}$, a value of the variable, and a tape, defined by recursion on
 $s$, where $a=T(0)$ is the letter read:
 $$
 \begin{aligned}
@@ -215,8 +215,8 @@ $$
 
 A *program machine* over $\Gamma$ is a tuple
 $P=(\Lambda,\ell_0,V,v_0,(P_\ell)_{\ell\in\Lambda})$ with an initial label
-$\ell_0\in\Lambda$, an initial value $v_0\in V$ and statements $P_\ell$ over
-$(\Gamma,V,\Lambda)$. It is finite if $\Gamma$, $\Lambda$ and $V$ are finite. Its
+$\ell_0\in\Lambda$, an initial value $v_0\in V$, and statements $P_\ell$ over
+$(\Gamma,V,\Lambda)$. It is finite if $\Gamma$, $\Lambda$, and $V$ are finite. Its
 configurations are the triples $(\ell,v,T)$ with $\ell\in\Lambda\cup\{h\}$, its steps are
 $(\ell,v,T)\to P_\ell[v,T]$ for $\ell\in\Lambda$, and the configurations $(h,v,T)$ are
 terminal. The machine halts on a word $w$ over $\Gamma$ if it halts from
@@ -233,11 +233,11 @@ family $S=(S_k)_{k\in K}$ of words $S_k\in\Gamma_k^*$. The first letter of $S_k$
 *top*, and $\operatorname{top}(S_k)=\bot$ if $S_k=\varepsilon$. The statements are
 built as in {prf:ref}`def-program-machine`, with maps that depend only on the
 variable, and with commands for stacks in place of those for a tape: $\mathrm{halt}$ and
-$\mathrm{goto}_l$ with $l\colon V\to\Lambda$ are statements, and if $s$, $s_0$ and $s_1$ are
+$\mathrm{goto}_l$ with $l\colon V\to\Lambda$ are statements, and if $s$, $s_0$, and $s_1$ are
 statements, so are $\mathrm{set}_g\cdot s$ with $g\colon V\to V$, $\mathrm{if}_p(s_1,s_0)$
-with $p\colon V\to\{0,1\}$ and $\alpha\cdot s$, where $\alpha$ is one of the *stack
-commands* $\mathrm{push}_{k,f}$, $\mathrm{peek}_{k,g}$ and $\mathrm{pop}_{k,g}$ with
-$k\in K$, $f\colon V\to\Gamma_k$ and $g\colon V\times(\Gamma_k\cup\{\bot\})\to V$. The
+with $p\colon V\to\{0,1\}$, and $\alpha\cdot s$, where $\alpha$ is one of the *stack
+commands* $\mathrm{push}_{k,f}$, $\mathrm{peek}_{k,g}$, and $\mathrm{pop}_{k,g}$ with
+$k\in K$, $f\colon V\to\Gamma_k$, and $g\colon V\times(\Gamma_k\cup\{\bot\})\to V$. The
 execution $s[v,S]$ of a statement is defined as in
 {prf:ref}`def-program-machine`, with $(\alpha\cdot s)[v,S]=s[v',S']$, where
 $$
@@ -253,7 +253,7 @@ removed.
 
 A *stack machine* is a tuple
 $P=(K,(\Gamma_k)_{k\in K},\Lambda,\ell_0,V,v_0,(P_\ell)_{\ell\in\Lambda})$ with
-$\ell_0\in\Lambda$, $v_0\in V$ and statements $P_\ell$. It is finite if $\Lambda$, $V$ and
+$\ell_0\in\Lambda$, $v_0\in V$, and statements $P_\ell$. It is finite if $\Lambda$, $V$, and
 all $\Gamma_k$ are finite. Its configurations are the triples $(\ell,v,S)$ with
 $\ell\in\Lambda\cup\{h\}$, its steps are $(\ell,v,S)\to P_\ell[v,S]$ for $\ell\in\Lambda$,
 and the configurations $(h,v,S)$ are terminal. For $k\in K$ and $w\in\Gamma_k^*$, let
@@ -278,7 +278,7 @@ $\Gamma$, and it is finite if $P$ is finite.
 :::
 
 :::{prf:proof}
-For $s\in\mathcal{S}$, $v\in V$ and $a\in\Gamma$ define a state and an action
+For $s\in\mathcal{S}$, $v\in V$, and $a\in\Gamma$ define a state and an action
 $\tau(s,v,a)$ by recursion on $s$:
 $$
 \begin{aligned}
@@ -359,7 +359,7 @@ Let $\Gamma$ be a finite set with blank $\square$.
    $\{0,1\}$, with blank $0$, for which $e(T)(ni),\dots,e(T)(ni+n-1)$ are the letters of the
    word $e(T(i))$, for every $i\in\mathbb{Z}$. For every finite program machine
    $P=(\Lambda,\ell_0,V,v_0,(P_\ell)_{\ell\in\Lambda})$ over $\Gamma$ there is a program
-   machine $P'$ over $\{0,1\}$ with the same $\Lambda$, $\ell_0$, $V$ and $v_0$, such that
+   machine $P'$ over $\{0,1\}$ with the same $\Lambda$, $\ell_0$, $V$, and $v_0$, such that
    $\kappa(\ell,v,T)=(\ell,v,e(T))$, for $\ell\in\Lambda\cup\{h\}$, is a simulation of $P$ in
    $P'$.
 1. Let $e$ be as in (1), and let $e$ act on words and on infinite sequences over
@@ -380,7 +380,7 @@ $r_u$ as follows. If $|u|=n$, then $r_u=L^n\cdot s_a$ if $u=e(a)$, and
 $r_u=\mathrm{halt}$ if $u$ is not in the range of $e$. If $|u|<n$, then
 $r_u=\mathrm{if}_p(R\cdot r_{u1},R\cdot r_{u0})$ with $p(b,v)=b$. The statement
 $\mathrm{read}(s_a)=r_\varepsilon$, executed on the tape $e(T)$, reads the cells
-$0,\dots,n-1$ one after the other, finds the word $e(T(0))$ and returns to the cell $0$.
+$0,\dots,n-1$ one after the other, finds the word $e(T(0))$, and returns to the cell $0$.
 Hence
 $$
 \mathrm{read}(s_a)[v,e(T)]=s_{T(0)}[v,e(T)].
@@ -388,7 +388,7 @@ $$
 
 We translate the statements $s$ over $(\Gamma,V,\Lambda)$ into statements $s'$ over
 $(\{0,1\},V,\Lambda)$ by recursion. Put $\mathrm{halt}'=\mathrm{halt}$,
-$(L\cdot s)'=L^n\cdot s'$ and $(R\cdot s)'=R^n\cdot s'$. In the other cases $s'$ is
+$(L\cdot s)'=L^n\cdot s'$, and $(R\cdot s)'=R^n\cdot s'$. In the other cases $s'$ is
 $\mathrm{read}(s_a)$, where
 $$
 s_a=\begin{cases}
@@ -428,7 +428,7 @@ blank for $i<0$, and for $i\geq0$ is the pair $(b,(x_k)_k)$ with $b=1$ if and on
 and with $x_k$ the letter with the number $i+1$ of $S_k$ counted from the bottom, that is,
 from the last letter of $S_k$, if $i<|S_k|$, and $x_k=\bot$ if $i\geq|S_k|$. There is a program
 machine $\widehat{P}$ over $\Theta$, with a set of labels that contains $\Lambda$, with
-initial label $\ell_0$ and with the same $V$ and $v_0$, such that
+initial label $\ell_0$, and with the same $V$ and $v_0$, such that
 $\chi(\ell,v,S)=(\ell,v,T_S)$, $\ell\in\Lambda\cup\{h\}$, is a simulation of $P$ in
 $\widehat{P}$. If $P$ is finite, so is $\widehat{P}$. Consequently, for every family $S$
 of stacks, $\widehat{P}$ halts from $(\ell_0,v_0,T_S)$ if and only if $P$ halts from
@@ -445,8 +445,8 @@ $s^\circ$ be the statement obtained from
 $s$ by replacing every largest part of the form $\alpha\cdot t$, $\alpha$ a stack command, by
 $\mathrm{goto}_{\mathrm{go}_{\alpha,t}}$; so $\mathrm{halt}^\circ=\mathrm{halt}$,
 $(\mathrm{goto}_l)^\circ=\mathrm{goto}_l$, $(\mathrm{set}_g\cdot s)^\circ=\mathrm{set}_g\cdot
-s^\circ$, $\mathrm{if}_p(s_1,s_0)^\circ=\mathrm{if}_p(s_1^\circ,s_0^\circ)$ and
-$(\alpha\cdot s)^\circ=\mathrm{goto}_{\mathrm{go}_{\alpha,s}}$, where the maps $l$, $g$ and
+s^\circ$, $\mathrm{if}_p(s_1,s_0)^\circ=\mathrm{if}_p(s_1^\circ,s_0^\circ)$, and
+$(\alpha\cdot s)^\circ=\mathrm{goto}_{\mathrm{go}_{\alpha,s}}$, where the maps $l$, $g$, and
 $p$ do not depend on the letter read.
 
 The statement of $\widehat{P}$ for $\ell\in\Lambda$ is $(P_\ell)^\circ$. The statement for
@@ -484,15 +484,15 @@ $(\mathrm{ret}_s,v',R^jT_{S'})$ for some $j\geq0$. For $\mathrm{push}_{k,f}$ the
 in the cell $m$ becomes $f(v)$, which turns $T_S$ into $T_{S'}$, and $j=m$. For
 $\mathrm{peek}_{k,g}$ the component $x_k$ is read in the cell $m-1$. It is
 $\operatorname{top}(S_k)$ if $m>0$, and if $m=0$, then the cell $-1$ is blank and
-$x_k=\bot=\operatorname{top}(S_k)$. So $v'=g(v,\operatorname{top}(S_k))$, $S'=S$ and $j=m$. Let
+$x_k=\bot=\operatorname{top}(S_k)$. So $v'=g(v,\operatorname{top}(S_k))$, $S'=S$, and $j=m$. Let
 $\alpha=\mathrm{pop}_{k,g}$. If $m=0$, then $b=1$ in the cell $m$, the variable becomes
-$g(v,\bot)=v'$, $S'=S$ and $j=0$. If $m>0$, then $b=0$ in the cell $m$, the letter
+$g(v,\bot)=v'$, $S'=S$, and $j=0$. If $m>0$, then $b=0$ in the cell $m$, the letter
 $\operatorname{top}(S_k)$ is read in the cell $m-1$ and replaced by $\bot$, which turns $T_S$
 into $T_{S'}$, and $j=m-1$. Finally, $b=1$ only in the cell $0$ of $T_{S'}$. So from
 $(\mathrm{ret}_s,v',R^jT_{S'})$ the machine moves in $j$ steps to
 $(\mathrm{ret}_s,v',T_{S'})$, and the next step leads to $s^\circ[v',T_{S'}]$.
 
-*Second claim.* For all $s\in\mathcal{S}$, $v\in V$ and families $S$ of stacks,
+*Second claim.* For all $s\in\mathcal{S}$, $v\in V$, and families $S$ of stacks,
 $s^\circ[v,T_S]\to^*\chi(s[v,S])$. We use induction on $s$. For $\mathrm{halt}$ and
 $\mathrm{goto}_l$ both sides are equal. For $\mathrm{set}_g\cdot s$ and
 $\mathrm{if}_p(s_1,s_0)$ the claim is the induction hypothesis. For $\alpha\cdot s$ with a
@@ -511,7 +511,7 @@ then $\mathcal{S}$ and $\Theta$ are finite, so $\widehat{P}$ is finite. The last
 :::{prf:definition} Computing a function of words
 :label: def-turing-computable-words
 
-Let $\Sigma$ be a finite set, $D\subseteq\Sigma^*$ and $F\colon\subseteq D\to\Sigma^*$ a
+Let $\Sigma$ be a finite set, $D\subseteq\Sigma^*$, and $F\colon\subseteq D\to\Sigma^*$ a
 partial function. A finite Turing machine or a finite program machine $M$ over a set
 $\Gamma\supseteq\Sigma$, whose blank is not in $\Sigma$, *computes* $F$ if for every
 $w\in D$ the machine halts on $w$ if and only if $F(w)\downarrow$, and in this case
@@ -524,7 +524,7 @@ this case the stacks at the end are $[F(w)]_k$.
 :::{prf:theorem} Equivalence of the machine models
 :label: thm-turing-model-equivalence
 
-Let $\Sigma$ be a finite set, $D\subseteq\Sigma^*$ and $F\colon\subseteq D\to\Sigma^*$ a
+Let $\Sigma$ be a finite set, $D\subseteq\Sigma^*$, and $F\colon\subseteq D\to\Sigma^*$ a
 partial function. The following are equivalent:
 
 1. some finite Turing machine computes $F$;
@@ -539,7 +539,7 @@ alphabet and the same results.
 
 (2) implies (3). Let $P=(\Lambda,\ell_0,V,v_0,(P_\ell)_\ell)$ be a finite program machine over
 $\Gamma$ that computes $F$. The labels added below are distinct from one another and from
-the labels of $P$. We construct a stack machine with three stacks $l$, $r$ and $e$,
+the labels of $P$. We construct a stack machine with three stacks $l$, $r$, and $e$,
 each with the alphabet $\Gamma$. Its variable has three components
 $(v,x,u)\in V\times\Gamma\times(\Gamma\cup\{\bot\})$, with initial value
 $(v_0,\square,\bot)$. Here $x$ is the letter read by $P$, and $u$ receives the
@@ -554,7 +554,7 @@ $\bot$ is replaced by $\square$; $L$ becomes the same with $l$ and $r$ exchanged
 $\mathrm{halt}$ becomes a jump to a new label $\ell_1$. All these commands act on the pair
 $(v,x)$ as described and leave $u$ unchanged. By induction on $s$, if $(x,S)$
 represents $T$ and $s[v,T]=(\ell,v',T')$, then the execution of the translation of $s$ from
-$(v,x,u)$ and $S$ leads to the label $\ell$, or $\ell_1$ if $\ell=h$, to a value $(v',x',u)$
+$(v,x,u)$ and $S$ leads to the label $\ell$, or $\ell_1$ if $\ell=h$, to a value $(v',x',u)$,
 and to stacks $S'$ such that $(x',S')$ represents $T'$.
 
 The machine begins with a new label, at which it pops a letter from $r$ into $x$, again with
@@ -587,7 +587,7 @@ first letter of $w$. So the tape that belongs to the stacks $[w^R]_t$ has the co
 $x_t=a_{i+1}$ in the cell $i$ for $0\leq i<n$, where $w=a_1\cdots a_n$; it has $b=1$ in the
 cell $0$, and all its other components are $0$ and $\bot$. We describe a program machine
 $P_2$ over the disjoint union of $\Theta$ and $\Sigma$, whose blank $\square$ is that of
-$\Theta$. It has the variable and the initial value of $\widehat{P}_1$, begins on the tape $T_w$
+$\Theta$. It has the variable and the initial value of $\widehat{P}_1$, begins on the tape $T_w$,
 and works in three parts, with new labels for the first and third parts. We identify the
 alphabets with their copies in the disjoint union. The commands can be completed
 arbitrarily on letters that are never read in the runs described below.
@@ -595,7 +595,7 @@ arbitrarily on letters that are never read in the runs described below.
 In the first part it replaces $T_w$ by the tape that belongs to $[w^R]_t$. In the cell $0$ it
 writes the letter of $\Theta$ with $b=1$, with $x_t=a$ if it reads $a\in\Sigma$ and $x_t=\bot$
 if it reads $\square$, and with all other components $\bot$, and moves to the right. As long as
-it reads a letter $a\in\Sigma$, it replaces it by the letter of $\Theta$ with $b=0$, $x_t=a$ and
+it reads a letter $a\in\Sigma$, it replaces it by the letter of $\Theta$ with $b=0$, $x_t=a$, and
 all other components $\bot$, and moves to the right. When it reads $\square$, it moves to the
 left until it reads a letter with $b=1$, which is in the cell $0$.
 
@@ -690,9 +690,9 @@ $\langle G_1,\dots,G_m,G\rangle=\langle G_1,\langle G_2,\dots\langle G_m,G\rangl
 $\mathrm{hd}(G_1(v))\frown\cdots\frown\mathrm{hd}(G_m(v))\frown G(v)$.
 
 We use induction on the definition of $f$ from the function of $0$ variables with value $0$,
-the successor function and the projections by composition, primitive recursion and
-minimisation. The zero function, the successor function and the projections are
-represented by $\mathrm{zero}$, $\mathrm{S}$ and
+the successor function, and the projections by composition, primitive recursion, and
+minimisation. The zero function, the successor function, and the projections are
+represented by $\mathrm{zero}$, $\mathrm{S}$, and
 $\mathrm{first}\circ\mathrm{tl}^{i-1}$. If $F$ represents $f$ and $G_j$ represents $g_j$ for
 $1\leq j\leq m$, then $F\circ\langle G_1,\dots,G_m,\mathrm{nil}\rangle$ represents
 $f(g_1(\bar x),\dots,g_m(\bar x))$.
@@ -760,13 +760,13 @@ $\mathrm{S}$: let $x=\mathrm{hd}(v)$. Pop letters from $m$; as long as the lette
 $1$, push $0$ on a further stack $e$. If the first other letter is $0$, push $1$ on $e$ and
 move $m$ to $e$ up to $c$; if it is $c$ or $m$ is empty, push $1$ on $e$. Now $e$ contains
 $\mathrm{bin}(x+1)^R$, because adding $1$ changes the digits $1^j0u$ to $0^j1u$ and $1^j$ to
-$0^j1$. Remove all letters of $m$, push $c$ on $m$ and move $e$ to $m$. The stack $m$ contains
+$0^j1$. Remove all letters of $m$, push $c$ on $m$, and move $e$ to $m$. The stack $m$ contains
 $\mathrm{bin}(x+1)c=\beta(\mathrm{S}(v))$.
 
 $F\circ G$: put the machines for $G$ and for $F$ in succession; the further stacks are empty
 when the second begins. If $G(v)\uparrow$, the first does not halt.
 
-$\langle F,G\rangle$: let $s$, $d$ and $e$ be stacks that the machines for $F$ and $G$ do not
+$\langle F,G\rangle$: let $s$, $d$, and $e$ be stacks that the machines for $F$ and $G$ do not
 use. Move $m$ to $e$ and then $e$ to $m$ and $s$, so that $m$ and $s$ both contain $\beta(v)$.
 Work like the machine for $F$; if it halts, $m$ contains $\beta(F(v))$. Move $m$ to $d$ up to
 $c$, so that $d$ contains $\mathrm{bin}(x)^R$ for $x=\mathrm{hd}(F(v))$, and remove all letters
@@ -813,12 +813,12 @@ and {prf:ref}`thm-sequence-functions-stack-machines`, and (3) is equivalent to (
 (2) implies (1). Let $M=(Q,q_0,\mu)$ be a finite Turing machine over $\Gamma$ that computes
 $\beta(\bar x)\mapsto\beta(f(\bar x))$. By {prf:ref}`prop-turing-machine-states`(2) we
 may rename the states and the letters, and so assume that $Q=\{0,\dots,N-1\}$, $q_0=0$,
-$\Gamma=\{0,\dots,d-1\}$ and $\square=0$; here $d\geq2$. A tape $T$ is coded by the two numbers
+$\Gamma=\{0,\dots,d-1\}$, and $\square=0$; here $d\geq2$. A tape $T$ is coded by the two numbers
 $$
 A=\sum_{i\geq0}T(-1-i)d^i,\qquad B=\sum_{i\geq0}T(i)d^i,
 $$
 which determine $T$, since the expansion of a number to the base $d$ is unique. The letter
-read is the remainder $B\bmod d$. The numbers that belong to $RT$, $LT$ and $W_aT$ are
+read is the remainder $B\bmod d$. The numbers that belong to $RT$, $LT$, and $W_aT$ are
 $$
 \begin{aligned}
 &\bigl(dA+(B\bmod d),\ \lfloor B/d\rfloor\bigr),\\
@@ -843,7 +843,7 @@ $b(x_1,\dots,x_n)=b(x_1)+d^{|\mathrm{bin}(x_1)|+1}b(x_2,\dots,x_n)$, with the va
 empty sequence.
 
 By primitive recursion on $t$, carried out for the triple $(q,A,B)$ coded as one number by a
-pairing function, there are primitive recursive functions $q(t,\bar x)$, $A(t,\bar x)$ and
+pairing function, there are primitive recursive functions $q(t,\bar x)$, $A(t,\bar x)$, and
 $B(t,\bar x)$ that give the configuration after $t$ steps of $M$ on $\beta(\bar x)$, or the
 last configuration if $M$ has halted earlier. Let $t(\bar x)$ be the least $t$ such that the
 configuration after $t$ steps is terminal. This is a partial recursive function, defined by
@@ -867,7 +867,7 @@ injective.
 :::{prf:proposition}
 :label: prop-encodings-examples
 
-Let $X$, $Y$, $A$ and $B$ be sets.
+Let $X$, $Y$, $A$, and $B$ be sets.
 
 1. The following maps are encodings: $x\mapsto\mathrm{bin}(x)$ and $x\mapsto1^x$, of
    $\mathbb{N}$ over $\{0,1\}$; the map $\{0,1\}\to\{0,1\}^*$ that sends a letter to the word
@@ -911,7 +911,7 @@ depend on the kind of machine; {prf:ref}`prop-polynomial-time-functions`(3) is a
 :::{prf:proposition}
 :label: prop-polynomial-time-functions
 
-Let $e_X$, $e_Y$ and $e_Z$ be encodings of sets $X$, $Y$ and $Z$ over finite alphabets.
+Let $e_X$, $e_Y$, and $e_Z$ be encodings of sets $X$, $Y$, and $Z$ over finite alphabets.
 
 1. The identity $X\to X$ is computable in polynomial time, and in fact in time $1$.
 1. If $f\colon X\to Y$ and $g\colon Y\to Z$ are computable in polynomial time, so is
@@ -924,19 +924,19 @@ Let $e_X$, $e_Y$ and $e_Z$ be encodings of sets $X$, $Y$ and $Z$ over finite alp
 
 :::{prf:proof}
 If $p$ is a polynomial with coefficients in $\mathbb{N}$, then $m\leq n$ implies
-$p(m)\leq p(n)$, and sums, products and compositions of such polynomials are such polynomials. For
+$p(m)\leq p(n)$, and sums, products, and compositions of such polynomials are such polynomials. For
 a finite stack machine let $c$ be the largest number of commands in one of its statements. In
 one step each of these commands is executed at most once. So if the stacks have at most $n$
 letters in total at the beginning, they have at most $n+ct$ after $t$ steps.
 
-(1) Take one stack, one label and one value of the variable, and the statement
+(1) Take one stack, one label, and one value of the variable, and the statement
 $\mathrm{halt}$.
 
 (2) Let $P$ and $P'$ be stack machines that compute $f$ and $g$ in times $t$ and $t'$,
 polynomials as in {prf:ref}`def-polynomial-time-computable`, with input and output stacks
 $i$, $o$ and $i'$, $o'$. We rename the stacks and labels so that $i'=o$ is the only common stack
 and there are no common labels. The machine with the stacks of both, the labels of both, the
-variable in $V\times V'$ and the initial label of $P$ works like $P$ with the first component
+variable in $V\times V'$, and the initial label of $P$ works like $P$ with the first component
 of the variable, and where $P$ halts, it jumps to the initial label of $P'$ and works like $P'$
 with the second component. It computes $g\circ f$, with the input stack $i$ and the output
 stack $o'$, and needs at most $t(n)+t'(|e_Y(f(x))|)$ steps, where $n=|e_X(x)|$. As
@@ -967,7 +967,7 @@ stack command of $P_1$ is simulated by at most $2q(n)+3$ steps of $\widehat{P}_1
 step of $P_1$ is simulated by at most $c(2q(n)+3)+1$ steps. The first and the third part of
 $P_2$ take at most $2n+4$ and $2q(n)+4$ steps. So $P_2$ works in polynomial time. For one step
 of $P_2$, the Turing machine of {prf:ref}`prop-program-to-turing-machine` makes one step
-for every command $L$, $R$ or $\mathrm{write}_f$ that is executed and one step for the last
+for every command $L$, $R$, or $\mathrm{write}_f$ that is executed and one step for the last
 command, $\mathrm{goto}_l$ or $\mathrm{halt}$. The number of these steps is bounded by a
 constant.
 :::
@@ -1020,12 +1020,12 @@ contained for these machines in the proof of Theorem 2.8 of {cite}`AroraBarak200
 % formalisation-note
 
 The statements on this page are formalised in Mathlib, in two files of the directory
-`Mathlib/Computability`, `StateTransition` (by Mario Carneiro, Pim Spelier
+`Mathlib/Computability`, `StateTransition` (by Mario Carneiro, Pim Spelier,
 and Daan van Gent) and `Encoding` (by Pim Spelier and Daan van Gent), and in the
 files of its subdirectory `TuringMachine`: `Tape`, `Config`,
-`ToPartrec`, `PostTuringMachine` and `StackTuringMachine` are by Mario
+`ToPartrec`, `PostTuringMachine`, and `StackTuringMachine` are by Mario
 Carneiro, and `Computable` is by Pim Spelier and Daan van Gent. The three kinds of
-machines are called there TM0, TM1 and TM2. Not in Mathlib are
+machines are called there TM0, TM1, and TM2. Not in Mathlib are
 {prf:ref}`prop-two-letter-alphabet`(3), the simulation of a tape by stacks, which
 proves that (2) implies (3) in {prf:ref}`thm-turing-model-equivalence`, the fact that
 every Turing computable function is partial recursive

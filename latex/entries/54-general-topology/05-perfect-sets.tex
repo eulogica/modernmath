@@ -14,13 +14,13 @@ copy of $2^{\mathbb{N}}$ and so has the cardinality of the continuum
 isolated points (Definition~\ref{def:accumulation-point}), preperfect and perfect
 sets and perfect spaces (Definitions~\ref{def:preperfect}
 and~\ref{def:perfect-set}, Propositions~\ref{prop:preperfect-basic}
-and~\ref{prop:perfect-space} and Theorem~\ref{thm:preperfect-iff-perfect-closure}),
+and~\ref{prop:perfect-space}, and Theorem~\ref{thm:preperfect-iff-perfect-closure}),
 the splitting of perfect sets (Lemmas~\ref{lem:perfect-splitting}
 and~\ref{lem:perfect-small-diam-splitting}), the schemes of sets indexed by
 finite sequences and the maps they induce (Definitions~\ref{def:scheme}
 and~\ref{def:induced-map} and Proposition~\ref{prop:induced-map}), and the
 ternary Cantor set, which is homeomorphic to the Cantor space
-(Definition~\ref{def:cantor-set}, Proposition~\ref{prop:cantor-set-basic} and
+(Definition~\ref{def:cantor-set}, Proposition~\ref{prop:cantor-set-basic}, and
 Theorems~\ref{thm:cantor-set-ternary} and~\ref{thm:cantor-set-homeomorphic}), as
 the Cantor space is to its own countable power
 (Proposition~\ref{prop:cantor-space-power}). Every nonempty compact metrizable
@@ -46,7 +46,7 @@ $\operatorname{diam}(\emptyset)=0$ (Definition~\ref{def:bounded-set}).
 
 \begin{definition}[Accumulation point, isolated point]\label{def:accumulation-point}
 \source{\cite[Exercise~4.20]{Kechris1995}; \cite[Section~6.A]{Kechris1995}}
-Let $X$ be a topological space, $C\subseteq X$ and $x\in X$. The point $x$ is an
+Let $X$ be a topological space, $C\subseteq X$, and $x\in X$. The point $x$ is an
 \emph{accumulation point} of $C$ if every neighbourhood of $x$ contains a point of
 $C$ different from $x$. The point $x$ is \emph{isolated} in $X$ if $\{x\}$ is open. A point of $X$ that is not isolated is a
 \emph{limit point} of $X$; thus $x$ is a limit point of $X$ if and only if it is an
@@ -82,7 +82,7 @@ Let $X$ be a topological space and $C\subseteq X$.
 \item If $C$ is preperfect and $U\subseteq X$ is open, then $U\cap C$ is
   preperfect.
 \item If $C$ is preperfect, then $\overline{C}$ is perfect.
-\item If $C$ is perfect, $U\subseteq X$ is open and $U\cap C\neq\emptyset$, then
+\item If $C$ is perfect, $U\subseteq X$ is open, and $U\cap C\neq\emptyset$, then
   $\overline{U\cap C}$ is a nonempty perfect subset of $C$.
 \end{enumerate}
 \end{proposition}
@@ -168,7 +168,7 @@ $C$, and $C_0\cap C_1\subseteq\overline{U}\cap\overline{V}=\emptyset$.
 
 \begin{lemma}\label{lem:perfect-small-diam-splitting}
 \uses{def:perfect-set}
-Let $(X,d)$ be a metric space, $C\subseteq X$ a nonempty perfect set and
+Let $(X,d)$ be a metric space, $C\subseteq X$ a nonempty perfect set, and
 $\varepsilon>0$. There are nonempty perfect sets $C_0,C_1\subseteq C$ with
 $C_0\cap C_1=\emptyset$ and $\operatorname{diam}(C_0),\operatorname{diam}(C_1)\leq
 \varepsilon$.
@@ -234,10 +234,10 @@ $D$ and induced map $f\colon D\to X$.
   antitone scheme of closed sets is closure-antitone.
 \item If the scheme is disjoint, $f$ is injective.
 \item If $(X,d)$ is a metric space, $\beta$ has the discrete topology, $D$ has the
-  relative topology of $\beta^{\mathbb{N}}$ and the scheme has vanishing diameter,
+  relative topology of $\beta^{\mathbb{N}}$, and the scheme has vanishing diameter,
   then $f$ is continuous.
 \item If $(X,d)$ is a complete metric space and the scheme is closure-antitone, has
-  vanishing diameter and consists of nonempty sets, then $D=\beta^{\mathbb{N}}$.
+  vanishing diameter, and consists of nonempty sets, then $D=\beta^{\mathbb{N}}$.
 \end{enumerate}
 \end{proposition}
 
@@ -245,7 +245,7 @@ $D$ and induced map $f\colon D\to X$.
 \uses{def:induced-map}
 (1) $A_{s^\frown a}\subseteq\overline{A_{s^\frown a}}$; and if $A_{s^\frown a}$ is
 closed, $\overline{A_{s^\frown a}}=A_{s^\frown a}$.
-(2) Let $x\neq y$ in $D$, let $n$ be least with $x(n)\neq y(n)$ and put
+(2) Let $x\neq y$ in $D$, let $n$ be least with $x(n)\neq y(n)$, and put
 $s=x|n=y|n$. Then $f(x)\in A_{x|n+1}=A_{s^\frown x(n)}$ and
 $f(y)\in A_{s^\frown y(n)}$, which are disjoint, so $f(x)\neq f(y)$.
 (3) Let $x\in D$ and $\varepsilon>0$, and choose $n$ with
@@ -593,7 +593,7 @@ uncountable $G_\delta$ set on the line has the power of the continuum \cite{Youn
 in 1916 Hausdorff \cite{Hausdorff1916} and Alexandroff \cite{Alexandroff1916} treated all Borel sets.
 
 Theorem~\ref{thm:hausdorff-alexandroff} dates from 1927, when both Hausdorff, in the second edition of the book \cite{Hausdorff1927}, and
-Alexandroff published proofs \cite{DreherSamuel2014}. Alexandroff showed that every compact metrizable space is a continuous image of a bounded, closed and
+Alexandroff published proofs \cite{DreherSamuel2014}. Alexandroff showed that every compact metrizable space is a continuous image of a bounded, closed, and
 nowhere dense set of real numbers \cite[Satz~VII, p.~563]{Alexandroff1927}, and concluded that the compact metrizable spaces are exactly the Hausdorff
 continuous images of Cantor's set, as in Corollary~\ref{cor:images-of-cantor-space} \cite[p.~567]{Alexandroff1927}. The proof given here, which passes through
 the Hilbert cube, is the one in the book of Kechris \cite[Theorem~4.18]{Kechris1995}.
@@ -606,13 +606,13 @@ gives its existence in every second countable space.
 
 The statements on this page are formalised in Mathlib, in the files
 \texttt{Mathlib/Topology/Perfect.lean},
-\texttt{Mathlib/Topology/MetricSpace/Perfect.lean} and
+\texttt{Mathlib/Topology/MetricSpace/Perfect.lean}, and
 \texttt{Mathlib/Topology/MetricSpace/CantorScheme.lean} (by Felix Weilacher) and
 \texttt{Mathlib/Topology/Instances/CantorSet.lean} (by Artur Szafarczyk, Suraj
 Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois, Tomáš Jakl, Lorenzo
-Zanichelli, Alina Yan, Emilie Uthaiwat, Jana Göken and Filippo A. E. Nuccio), with
+Zanichelli, Alina Yan, Emilie Uthaiwat, Jana Göken, and Filippo A. E. Nuccio), with
 accumulation points in \texttt{Mathlib/Topology/Defs/Filter.lean} and
-\texttt{Mathlib/Topology/ClusterPt.lean} (by Johannes Hölzl, Mario Carneiro and
+\texttt{Mathlib/Topology/ClusterPt.lean} (by Johannes Hölzl, Mario Carneiro, and
 Jeremy Avigad) and ternary expansions in
 \texttt{Mathlib/Analysis/Real/OfDigits.lean} and the Hausdorff--Alexandroff theorem in
 \texttt{Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean} (by Vasilii Nesterov).

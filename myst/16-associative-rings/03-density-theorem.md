@@ -15,7 +15,7 @@ C*-algebras is Kadison's transitivity theorem ({prf:ref}`thm-kadison-transitivit
 :::{prf:definition} Dense action
 :label: def-dense-action
 
-Let $R$ and $k$ be rings, $V$ an $(R,k)$-bimodule and $E=\mathrm{End}(V_k)$,
+Let $R$ and $k$ be rings, $V$ an $(R,k)$-bimodule, and $E=\mathrm{End}(V_k)$,
 acting on the left of $V$. Then $R$ *acts densely* on $V_k$ if for every
 $f\in E$ and all $v_1,\dots,v_n\in V$ there is $r\in R$ with $rv_i=f(v_i)$
 for $i=1,\dots,n$. This means that the image of $R$ in $E$ is dense for the
@@ -31,7 +31,7 @@ its image is a dense ring of linear transformations in this sense.
 :::{prf:lemma}
 :label: lem-density
 
-Let $V$ be a semisimple left $R$-module, $k=\mathrm{End}({}_RV)$ and
+Let $V$ be a semisimple left $R$-module, $k=\mathrm{End}({}_RV)$, and
 $E=\mathrm{End}(V_k)$. Every $R$-submodule of $V$ is an $E$-submodule.
 :::
 
@@ -72,7 +72,7 @@ $r\sum_iv_ia_i=\sum_if(v_i)a_i=f(\sum_iv_ia_i)$.
 :::{prf:theorem} Structure of left primitive rings
 :label: thm-primitive-structure
 
-Let $R$ be a left primitive ring, $V$ a faithful simple left $R$-module and
+Let $R$ be a left primitive ring, $V$ a faithful simple left $R$-module, and
 $k=\mathrm{End}({}_RV)$, a division ring. Then $R$ is isomorphic to a dense ring
 of linear transformations of the right $k$-vector space $V$. If $R$ is left
 artinian, then $n=\dim V_k$ is finite and $R\cong M_n(k)$. If $R$ is not left
@@ -116,7 +116,7 @@ s(v\lambda)=wa$; thus $\lambda=a$. The density theorem gives the rest.
 :label: cor-closed-field-transitive
 
 Let $k$ be an algebraically closed field, $V$ a finite-dimensional vector
-space over $k$ and $R$ a $k$-subalgebra of $\mathrm{End}(V_k)$. If $R$ is
+space over $k$, and $R$ a $k$-subalgebra of $\mathrm{End}(V_k)$. If $R$ is
 $1$-transitive, that is, if $V$ has no $R$-invariant subspaces other than $0$
 and $V$, then $R=\mathrm{End}(V_k)$. In general $1$-transitivity is weaker than density: a field $K\supsetneq k$
 of finite degree over a field $k$ that is not algebraically closed acts

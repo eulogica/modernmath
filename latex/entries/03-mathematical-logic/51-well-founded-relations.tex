@@ -16,9 +16,9 @@ of the well-orderings (Propositions~\ref{prop:comparable-well-founded}
 and~\ref{prop:increasing-well-ordered}). Every point of a well-founded relation has a
 rank, which is an ordinal (Definition~\ref{def:rank-function-relation},
 Theorem~\ref{thm:rank-function-properties},
-Corollary~\ref{cor:ordinal-valued-well-founded} and
+Corollary~\ref{cor:ordinal-valued-well-founded}, and
 Example~\ref{ex:rank-divisibility}). The second half of the page concerns the
-reflexive, transitive and equivalence closures of a relation
+reflexive, transitive, and equivalence closures of a relation
 (Definition~\ref{def:relation-closures} and
 Proposition~\ref{prop:relation-closures}) and the relations of reduction, where the
 question is whether two reductions that start at the same point can be brought
@@ -73,7 +73,7 @@ Let $R$ be a relation on a set $X$.
   $(x_n)_{n\in\mathbb{N}}$ in $X$ with $x_{n+1}\mathrel{R}x_n$ for every
   $n\in\mathbb{N}$.
 \item Let $S$ be a relation on a set $Y$ and $f\colon X\to Y$ a function such that,
-  whenever $x\in X$, $z\in Y$ and $z\mathrel{S}f(x)$, there is $x'\in X$ with
+  whenever $x\in X$, $z\in Y$, and $z\mathrel{S}f(x)$, there is $x'\in X$ with
   $x'\mathrel{R}x$ and $f(x')=z$. If $x\in X$ is accessible for $R$, then $f(x)$ is
   accessible for $S$.
 \end{enumerate}
@@ -261,7 +261,7 @@ Let $(X,<)$ be a well-ordered set. A map $f$ from $X$ to a partially ordered set
 (1) We show that $x\leq f(x)$ for every $x\in X$. Otherwise
 the set $\{x\in X:f(x)<x\}$ has a least element $m$. From $f(m)<m$ one gets
 $f(f(m))<f(m)$, so $f(m)$ is an element of this set below $m$, a contradiction. Suppose
-that $X$ has no largest element, let $a\in X$ and choose $b\in X$ with $a<b$. Since
+that $X$ has no largest element, let $a\in X$, and choose $b\in X$ with $a<b$. Since
 $a<b\leq f(b)$, the point $a$ is not an upper bound of $f(X)$.
 
 (2) If $f\neq g$, let $a$ be the least point with $f(a)\neq g(a)$, and let $b\in X$ with
@@ -370,7 +370,7 @@ finite.
 
 \begin{definition}[Closures of a relation]\label{def:relation-closures}
 Let $R$ be a relation on a set $X$. A \emph{chain} for $R$ of length $n\in\mathbb{N}$
-from $x$ to $y$ is a sequence $(x_0,\dots,x_n)$ in $X$ with $x_0=x$, $x_n=y$ and
+from $x$ to $y$ is a sequence $(x_0,\dots,x_n)$ in $X$ with $x_0=x$, $x_n=y$, and
 $x_i\mathrel{R}x_{i+1}$ for every $i<n$.
 \begin{enumerate}
 \item The \emph{reflexive closure} $R^{=}$ is defined by: $x\mathrel{R^{=}}y$ if $x=y$
@@ -455,7 +455,7 @@ Let $R$ be a relation on a set $X$. The relation $R$ is well-founded if and only
 transitive closure $R^{+}$ is well-founded. If $R$ is well-founded, then there is no
 $x\in X$ with $x\mathrel{R^{+}}x$; in particular, there are no $x,y,z\in X$ with
 $x\mathrel{R}x$, or with $x\mathrel{R}y$ and $y\mathrel{R}x$, or with $x\mathrel{R}y$,
-$y\mathrel{R}z$ and $z\mathrel{R}x$.
+$y\mathrel{R}z$, and $z\mathrel{R}x$.
 \end{lemma}
 
 \begin{proof}
@@ -473,14 +473,14 @@ in $S$.
 
 If $R$ is well-founded and $x\in X$, then $x$ is the $R^{+}$-minimal element of $\{x\}$,
 so $x\mathrel{R^{+}}x$ fails. The three cases at the end are the cycles of length $1$,
-$2$ and $3$.
+$2$, and $3$.
 \end{proof}
 
 \begin{definition}[Confluence]\label{def:confluent-relation}
 \uses{def:relation-closures}
-\source{\cite[Definitions~5.2, 5.3 and~5.12]{DershowitzPlaisted2001}}
-Let $\to$ be a relation on a set $X$, and let $\to^{=}$, $\to^{*}$ and
-$\leftrightarrow^{*}$ be its reflexive, reflexive transitive and equivalence closure.
+\source{\cite[Definitions~5.2, 5.3, and~5.12]{DershowitzPlaisted2001}}
+Let $\to$ be a relation on a set $X$, and let $\to^{=}$, $\to^{*}$, and
+$\leftrightarrow^{*}$ be its reflexive, reflexive transitive, and equivalence closure.
 \begin{enumerate}
 \item Two points $b,c\in X$ are \emph{joinable} if there is $d\in X$ with
   $b\to^{*}d$ and $c\to^{*}d$.
@@ -519,7 +519,7 @@ contained in $\leftrightarrow^{*}$, since $b\to^{*}d$ and $c\to^{*}d$ give
 $b\leftrightarrow^{*}d$ and $d\leftrightarrow^{*}c$.
 
 (1) implies (2): let $x\downarrow y$ and $y\downarrow z$, say $x\to^{*}u$, $y\to^{*}u$,
-$y\to^{*}v$ and $z\to^{*}v$. By confluence there is $w$ with $u\to^{*}w$ and
+$y\to^{*}v$, and $z\to^{*}v$. By confluence there is $w$ with $u\to^{*}w$ and
 $v\to^{*}w$, so $x\to^{*}w$ and $z\to^{*}w$.
 
 (2) implies (3): by (2), $\downarrow$ is an equivalence relation that contains $\to$, so
@@ -587,7 +587,7 @@ $e\to^{*}f$ and $c\to^{*}f$. Hence $b\to^{*}e\to^{*}f$ and $c\to^{*}f$.
 \begin{example}\label{ex:locally-confluent}
 \uses{def:confluent-relation, lem:newman-diamond, thm:church-rosser}
 Let $X=\{a,b,c,d\}$ have four elements, and let $\to$ consist of $b\to a$, $b\to c$,
-$c\to b$ and $c\to d$. This relation is locally confluent: the points $a$ and $c$ to
+$c\to b$, and $c\to d$. This relation is locally confluent: the points $a$ and $c$ to
 which $b$ reduces are joinable, since $c\to b\to a$, and the points $b$ and $d$ to which
 $c$ reduces are joinable, since $b\to c\to d$. It is not confluent, since $b\to a$ and
 $b\to c\to d$, where $a$ and $d$ are distinct normal forms. So the assumption of
@@ -666,7 +666,7 @@ again by Proposition~\ref{prop:accessible-points}(3).
 \begin{corollary}[The multiset ordering]\label{cor:multiset-ordering}
 \uses{def:multiset-move, def:well-founded-relation}
 Let $<$ be a strict partial order on a set $X$. For $s,s'\in\mathcal{M}(X)$ write
-$s'\ll s$ if there are $u,v,w\in\mathcal{M}(X)$ with $s=u+v$, $s'=u+w$ and $v\neq0$ such
+$s'\ll s$ if there are $u,v,w\in\mathcal{M}(X)$ with $s=u+v$, $s'=u+w$, and $v\neq0$ such
 that for every $b\in w$ there is $a\in v$ with $b<a$.
 \begin{enumerate}
 \item The relation $\ll$ is transitive.
@@ -677,7 +677,7 @@ that for every $b\in w$ there is $a\in v$ with $b<a$.
 \begin{proof}
 \uses{thm:hydra, def:relation-closures, lem:transitive-closure-well-founded,
 prop:well-founded-constructions}
-(1) Let $r\ll s$ and $s\ll q$, say $r=u_1+w_1$, $s=u_1+v_1=u_2+w_2$ and $q=u_2+v_2$ with
+(1) Let $r\ll s$ and $s\ll q$, say $r=u_1+w_1$, $s=u_1+v_1=u_2+w_2$, and $q=u_2+v_2$ with
 multisets as in the definition of $\ll$. For $f,g\in\mathcal{M}(X)$ let
 $f\wedge g$ be the pointwise minimum of $f$ and $g$, and $f\setminus g$ the pointwise
 maximum of $f-g$ and $0$; so $(f\wedge g)+(f\setminus g)=f$. Put
@@ -760,7 +760,7 @@ For well-founded relations and the rank the text follows Jech's book
 \cite[p.~25, Lemma~2.4 and Theorem~2.27]{Jech2003}; see also \cite[Appendix~B, p.~352]{Kechris1995},
 and \cite[Lemma~2.1, p.~17]{Wirth2004} for the transitive closure. The notions of
 Definition~\ref{def:confluent-relation} are those of Dershowitz and Plaisted
-\cite[Definitions~5.2, 5.3 and~5.12]{DershowitzPlaisted2001}. Avigad calls confluence itself the
+\cite[Definitions~5.2, 5.3, and~5.12]{DershowitzPlaisted2001}. Avigad calls confluence itself the
 Church--Rosser property \cite[Section~13.2]{Avigad2023}; for the uniqueness of normal forms compare
 \cite[Proposition~13.2.2]{Avigad2023}. Dershowitz and Plaisted state Theorem~\ref{thm:hydra}(2) for
 orderings \cite[Theorem~4.10]{DershowitzPlaisted2001}, and prove the termination of the game on
@@ -770,17 +770,17 @@ trees with an ordering of terms \cite[p.~555]{DershowitzPlaisted2001}.
 
 The statements on this page are formalised in Mathlib, in the files
 \texttt{Mathlib/Order/WellFounded.lean} (by Jeremy Avigad and Mario Carneiro),
-\texttt{Mathlib/Order/RelClasses.lean} (by Jeremy Avigad, Mario Carneiro and Yury
+\texttt{Mathlib/Order/RelClasses.lean} (by Jeremy Avigad, Mario Carneiro, and Yury
 Kudryashov), \texttt{Mathlib/Order/GameAdd.lean} and
 \texttt{Mathlib/Logic/Hydra.lean} (by Junyan Xu),
 \texttt{Mathlib/SetTheory/Ordinal/Rank.lean} (by Yaël Dillies),
-\texttt{Mathlib/Logic/Relation.lean} (by Johannes Hölzl) and
+\texttt{Mathlib/Logic/Relation.lean} (by Johannes Hölzl), and
 \texttt{Mathlib/Data/Multiset/DershowitzManna.lean} (by Haitian Wang and Malvin
 Gattinger). The notions of a well-founded relation and of an accessible point and
 the theorem that the transitive closure of a well-founded relation is well-founded
 belong to the core library of Lean. The minimality in
 Corollary~\ref{cor:ordinal-valued-well-founded}, the general form of
 Lemma~\ref{lem:newman-diamond}, the implication from (4) to (1) in
-Proposition~\ref{prop:confluence-conversion} and part (1) of Theorem~\ref{thm:hydra} for
+Proposition~\ref{prop:confluence-conversion}, and part (1) of Theorem~\ref{thm:hydra} for
 relations that are not irreflexive are not stated in Mathlib. The game on trees of
 Remark~\ref{rem:hydra-game} is not formalised there.

@@ -1,13 +1,13 @@
-\section{Homeomorphisms, open maps and closed maps}\label{sec:open-closed-maps}
+\section{Homeomorphisms, open maps, and closed maps}\label{sec:open-closed-maps}
 
 A homeomorphism is a bijection that is continuous in both directions, an isomorphism of
 topological spaces (Definition~\ref{def:homeomorphism}); it maps the open sets, the
-closed sets, the closures and the neighbourhoods of one space onto those of the other
+closed sets, the closures, and the neighbourhoods of one space onto those of the other
 (Proposition~\ref{prop:homeomorphisms}). An open map, or a closed map, is a map whose
 images of open, or closed, sets are open, or closed (Definition~\ref{def:open-closed-map});
 these classes are closed under composition and restriction
 (Proposition~\ref{prop:open-closed-maps}) and can be recognised by neighbourhoods,
-interiors and closures (Proposition~\ref{prop:open-map-criteria}). A bijection is a
+interiors, and closures (Proposition~\ref{prop:open-map-criteria}). A bijection is a
 homeomorphism if and only if it is continuous and open, or continuous and closed
 (Proposition~\ref{prop:homeomorphism-criteria}), and the embeddings with open, or
 closed, image are the continuous injective open, or closed, maps
@@ -32,7 +32,7 @@ of the topological structures.
 \begin{proposition}[Homeomorphisms]\label{prop:homeomorphisms}
 \uses{def:homeomorphism, def:interior-closure, def:neighbourhood, prop:continuous-composition}
 \source{\cite[Section~1.4]{Engelking1989}; \cite[Chapter~I, \S1, no.~1 and~4]{Bourbaki1989}}
-Let $X$, $Y$ and $Z$ be topological spaces.
+Let $X$, $Y$, and $Z$ be topological spaces.
 \begin{enumerate}
 \item The identity of $X$ is a homeomorphism; the inverse of a homeomorphism
   $f\colon X\to Y$ is a homeomorphism of $Y$ onto $X$; and the composite of
@@ -41,7 +41,7 @@ Let $X$, $Y$ and $Z$ be topological spaces.
 \item Let $f\colon X\to Y$ be a homeomorphism. A set $A\subseteq X$ is open, or closed,
   if and only if $f(A)$ is open, or closed, and a set $B\subseteq Y$ is open, or
   closed, if and only if $f^{-1}(B)$ is open, or closed. For every $A\subseteq X$, $f$ maps
-  the closure, the interior and the frontier of $A$ onto the closure, the interior and
+  the closure, the interior, and the frontier of $A$ onto the closure, the interior, and
   the frontier of $f(A)$, and for every $x\in X$ it maps the neighbourhoods of $x$ onto
   the neighbourhoods of $f(x)$.
 \end{enumerate}
@@ -54,7 +54,7 @@ inverse $f^{-1}\circ g^{-1}$ of $g\circ f$ are continuous
 (Proposition~\ref{prop:continuous-composition}). In the second part, $f(A)=(f^{-1})^{-1}(A)$
 and $A=f^{-1}(f(A))$, so continuity of $f^{-1}$ and of $f$ give the statements on open
 and closed sets (Theorem~\ref{thm:continuity-criteria}). Since $f$ is a bijection that
-preserves inclusions, open sets and closed sets in both directions, it maps the
+preserves inclusions, open sets, and closed sets in both directions, it maps the
 smallest closed set containing $A$ onto the smallest closed set containing $f(A)$ and
 the largest open set contained in $A$ onto the largest open set contained in $f(A)$
 (Propositions~\ref{prop:closure} and~\ref{prop:interior}); the frontier is the closure
@@ -80,7 +80,7 @@ then $f(X)$ is open, or closed, in $Y$.
   \cite[Proposition~2.1.4]{Engelking1989};
   \cite[Chapter~I, \S5, no.~1, Example~1]{Bourbaki1989}; \cite[Section~2.1]{Engelking1989};
   \cite[Chapter~I, \S5, no.~1, Example~6]{Bourbaki1989}}
-Let $X$, $Y$ and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$
+Let $X$, $Y$, and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$
 maps.
 \begin{enumerate}
 \item The identity of $X$ is open and closed, and if $f$ and $g$ are open, or closed,
@@ -155,8 +155,8 @@ equivalent:
 \item[(a)] $f$ is a homeomorphism of $X$ onto $Y$;
 \item[(b)] $f$ is continuous and there is a continuous map $g\colon Y\to X$ with
   $g\circ f=\mathrm{id}_X$ and $f\circ g=\mathrm{id}_Y$;
-\item[(c)] $f$ is bijective, continuous and open;
-\item[(d)] $f$ is bijective, continuous and closed;
+\item[(c)] $f$ is bijective, continuous, and open;
+\item[(d)] $f$ is bijective, continuous, and closed;
 \item[(e)] $f$ is a surjective embedding.
 \end{enumerate}
 
@@ -188,13 +188,13 @@ in $Y$. These are the embeddings that are open maps, or closed maps (see also Pr
 \begin{proposition}[Open and closed embeddings]\label{prop:open-closed-embeddings}
 \uses{def:open-closed-embedding, def:open-closed-map, def:continuous-map, def:subspace, prop:embeddings, prop:open-closed-maps}
 \source{\cite[Section~2.1]{Engelking1989}}
-Let $X$, $Y$ and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$
+Let $X$, $Y$, and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$
 maps.
 \begin{enumerate}
 \item The map $f$ is an open embedding if and only if it is an embedding and an open
   map, and a closed embedding if and only if it is an embedding and a closed map. It is an open embedding if and only if it is
-  continuous, injective and open, and a closed embedding if and only if it is
-  continuous, injective and closed.
+  continuous, injective, and open, and a closed embedding if and only if it is
+  continuous, injective, and closed.
 \item If $A\subseteq X$ is open, or closed, the inclusion of the subspace $A$ in $X$ is
   an open, or closed, embedding.
 \item If $f$ and $g$ are open embeddings, or closed embeddings, so is $g\circ f$.
@@ -207,7 +207,7 @@ Let $f$ be an embedding and $f'\colon X\to f(X)$ the homeomorphism agreeing with
 (Proposition~\ref{prop:embeddings}). If $f(X)$ is open, then $f=\iota_{f(X)}\circ f'$ is
 a composite of open maps (Propositions~\ref{prop:open-closed-maps}
 and~\ref{prop:homeomorphisms}); conversely, an open map has open image. The same
-argument applies to closed embeddings. If $f$ is continuous, injective and open, then
+argument applies to closed embeddings. If $f$ is continuous, injective, and open, then
 $f'$ is a continuous bijection (Proposition~\ref{prop:subspace-maps}), and it is open by the third part of
 Proposition~\ref{prop:open-closed-maps} with $B=f(X)$; so $f'$ is a homeomorphism
 (Proposition~\ref{prop:homeomorphism-criteria}) and $f=\iota_{f(X)}\circ f'$ is an
@@ -247,13 +247,13 @@ and the closed embeddings are the embeddings that are open, or closed, maps.
 
 The statements on this page are formalised in Mathlib. In the folder
 \texttt{Mathlib/Topology} they are in the files \texttt{Defs/Basic.lean} and
-\texttt{Defs/Induced.lean} (by Johannes Hölzl, Mario Carneiro and Jeremy Avigad),
+\texttt{Defs/Induced.lean} (by Johannes Hölzl, Mario Carneiro, and Jeremy Avigad),
 \texttt{Constructions.lean} and \texttt{Maps/Basic.lean} (by Johannes Hölzl, Mario
-Carneiro and Patrick Massot), \texttt{Homeomorph/Defs.lean} and
+Carneiro, and Patrick Massot), \texttt{Homeomorph/Defs.lean} and
 \texttt{Homeomorph/Lemmas.lean} (by Johannes Hölzl, Patrick Massot, Sébastien Gouëzel,
-Zhouhang Zhou and Reid Barton) and \texttt{LocalAtTarget.lean} (by Andrew Yang).
+Zhouhang Zhou, and Reid Barton), and \texttt{LocalAtTarget.lean} (by Andrew Yang).
 Mathlib has both bundled homeomorphisms, structures \texttt{Homeomorph X Y} that hold a
 bijection, its inverse and the continuity of both, and the predicate
-\texttt{IsHomeomorph f} on a map, which asks that $f$ be continuous, open and
+\texttt{IsHomeomorph f} on a map, which asks that $f$ be continuous, open, and
 bijective; Proposition~\ref{prop:homeomorphism-criteria} relates them. As here, open
 and closed maps need not be continuous.

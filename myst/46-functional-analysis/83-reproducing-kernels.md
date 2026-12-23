@@ -17,7 +17,7 @@ given points lies in the closed span of the kernel functions at these points, th
 representer theorem ({prf:ref}`thm-representer`). The reproducing kernel of a
 reproducing kernel Hilbert space is positive semidefinite
 ({prf:ref}`def-positive-semidefinite-kernel`,
-{prf:ref}`prop-positive-semidefinite-kernel-forms` and
+{prf:ref}`prop-positive-semidefinite-kernel-forms`, and
 {prf:ref}`thm-rkhs-kernel`); it determines the space
 ({prf:ref}`prop-rkhs-same-kernel`), and every positive semidefinite kernel is the
 reproducing kernel of a reproducing kernel Hilbert space, the theorem known as the
@@ -26,7 +26,7 @@ kernels of closed subspaces ({prf:ref}`prop-rkhs-closed-subspace`), the kernels 
 rank one and the bound they give for the norm of an element
 ({prf:ref}`def-rank-one-kernel` and {prf:ref}`prop-rank-one-kernel`), and the
 sum of two reproducing kernel Hilbert spaces, whose kernel is the sum of their kernels
-({prf:ref}`def-rkhs-sum`, {prf:ref}`thm-rkhs-sum` and
+({prf:ref}`def-rkhs-sum`, {prf:ref}`thm-rkhs-sum`, and
 {prf:ref}`cor-rkhs-kernel-sum`).
 
 The conventions of the area hold ([](#sec-about-functional-analysis)): the scalar
@@ -79,7 +79,7 @@ number $\langle k_y,k_x\rangle$, the value at $x$ of the function $k_y$.
 :label: prop-rkhs-reproducing
 
 Let $H$ be a reproducing kernel Hilbert space on a set $X$ with values in a Hilbert space
-$V$, with kernel functions $k_x$ and reproducing kernel $K_H$. For $x,y\in X$, $v,w\in V$
+$V$, with kernel functions $k_x$ and reproducing kernel $K_H$. For $x,y\in X$, $v,w\in V$,
 and $f\in H$:
 
 1. $\langle f,k_xv\rangle=\langle f(x),v\rangle$ and $k_x^*f=f(x)$;
@@ -174,7 +174,7 @@ the case $S=X$.
 
 Let $H$ be a reproducing kernel Hilbert space on a topological space $X$ with values in a
 Hilbert space $V$, with kernel functions $k_x$ and reproducing kernel $K_H$. Give $B(V)$,
-$B(V,H)$ and $B(H,V)$ their norm topologies and $X\times X$ the product topology. The
+$B(V,H)$, and $B(H,V)$ their norm topologies and $X\times X$ the product topology. The
 following are equivalent:
 
 1. the map $K_H\colon X\times X\to B(V)$ is continuous;
@@ -188,7 +188,7 @@ If they hold, every $f\in H$ is a continuous function $X\to V$.
 (1)$\Rightarrow$(2) Let $x\in X$. By {prf:ref}`prop-rkhs-kernel-norms`(2),
 $\|k_y-k_x\|^2=\|K_H(y,y)-K_H(x,y)-K_H(y,x)+K_H(x,x)\|$ for $y\in X$. The map
 $y\mapsto K_H(y,y)-K_H(x,y)-K_H(y,x)+K_H(x,x)$ is continuous, as $K_H$ is and the maps
-$y\mapsto(y,y)$, $y\mapsto(x,y)$ and $y\mapsto(y,x)$ are, and it vanishes at $y=x$. Hence
+$y\mapsto(y,y)$, $y\mapsto(x,y)$, and $y\mapsto(y,x)$ are, and it vanishes at $y=x$. Hence
 $\|k_y-k_x\|\to0$ as $y\to x$.
 (2)$\Rightarrow$(3) By {prf:ref}`prop-rkhs-reproducing`(1),
 $\operatorname{ev}_y=k_y^*$ for every $y$, and
@@ -269,7 +269,7 @@ and
 $$
 \sum_{i,j=1}^n\langle K(x_i,x_j)v_j,v_i\rangle\geq0
 $$
-for all $n\geq1$, $x_1,\dots,x_n\in X$ and $v_1,\dots,v_n\in V$. For a Hermitian kernel this
+for all $n\geq1$, $x_1,\dots,x_n\in X$, and $v_1,\dots,v_n\in V$. For a Hermitian kernel this
 sum is a real number: its complex conjugate is
 $\sum_{i,j}\langle v_i,K(x_i,x_j)v_j\rangle=\sum_{i,j}\langle K(x_j,x_i)v_i,v_j\rangle$, the
 same sum with $i$ and $j$ exchanged. Sums of kernels and products of kernels with scalars
@@ -282,14 +282,14 @@ semidefinite.
 :::{prf:proposition} Positive semidefiniteness
 :label: prop-positive-semidefinite-kernel-forms
 
-Let $X$ be a set, $V$ a Hilbert space and $K$ a Hermitian kernel on $X$ with values in
+Let $X$ be a set, $V$ a Hilbert space, and $K$ a Hermitian kernel on $X$ with values in
 $B(V)$. The following are equivalent:
 
-1. for all $n\geq1$, $x_1,\dots,x_n\in X$ and $T_1,\dots,T_n\in B(V)$, the operator
+1. for all $n\geq1$, $x_1,\dots,x_n\in X$, and $T_1,\dots,T_n\in B(V)$, the operator
    $A=\sum_{i,j=1}^nT_i^*K(x_i,x_j)T_j$ is positive ({prf:ref}`def-positive-operator`),
    that is, $A=A^*$ and $\langle Au,u\rangle\geq0$ for all $u\in V$;
 1. $K$ is positive semidefinite;
-1. for all $n\geq1$, $x_1,\dots,x_n\in X$, $v_1,\dots,v_n\in V$ and
+1. for all $n\geq1$, $x_1,\dots,x_n\in X$, $v_1,\dots,v_n\in V$, and
    $c_1,\dots,c_n\in\mathbb{F}$,
    $\operatorname{Re}\sum_{i,j=1}^n\overline{c_i}c_j\langle K(x_i,x_j)v_j,v_i\rangle\geq0$.
 :::
@@ -370,7 +370,7 @@ Finally $Uk^H_xv=k^{H'}_xv$, as both have the function $y\mapsto K(y,x)v$.
 :::{prf:theorem} Moore–Aronszajn theorem
 :label: thm-moore-aronszajn
 
-Let $X$ be a set, $V$ a Hilbert space over $\mathbb{F}$ and $K$ a positive semidefinite
+Let $X$ be a set, $V$ a Hilbert space over $\mathbb{F}$, and $K$ a positive semidefinite
 kernel on $X$ with values in $B(V)$. There is a reproducing kernel Hilbert space $H(K)$ on
 $X$ with values in $V$ whose reproducing kernel is $K$. It is unique: every reproducing
 kernel Hilbert space on $X$ with values in $V$ whose reproducing kernel is $K$ is mapped onto
@@ -409,7 +409,7 @@ $$
 and in particular
 $\langle g_{x,v},g_{x,v}\rangle_0=\langle K(x,x)v,v\rangle\leq\|K(x,x)\|\,\|v\|^2$, by the
 Cauchy–Schwarz inequality in $V$ ({prf:ref}`prop-cauchy-schwarz`). Suppose that
-$\langle f,f\rangle_0=0$, let $y\in X$, $w\in V$, $a=\langle f,g_{y,w}\rangle_0$ and $s>0$.
+$\langle f,f\rangle_0=0$, let $y\in X$, $w\in V$, $a=\langle f,g_{y,w}\rangle_0$, and $s>0$.
 Then
 $$
 0\leq\langle f-sag_{y,w},f-sag_{y,w}\rangle_0=s^2|a|^2\langle g_{y,w},g_{y,w}\rangle_0-2s|a|^2;
@@ -509,7 +509,7 @@ $K_M(x,y)+K_{M^\perp}(x,y)=(k^H_x)^*(P_M+P_{M^\perp})k^H_y=(k^H_x)^*k^H_y=K_H(x,
 :::{prf:definition} Kernel of rank one
 :label: def-rank-one-kernel
 
-Let $X$ be a set, $V$ a Hilbert space and $\varphi\colon X\to V$ a function. The kernel
+Let $X$ be a set, $V$ a Hilbert space, and $\varphi\colon X\to V$ a function. The kernel
 $K_\varphi$ on $X$ with values in $B(V)$ is given by
 $K_\varphi(x,y)v=\langle v,\varphi(y)\rangle\varphi(x)$ for $x,y\in X$ and $v\in V$; each
 operator $K_\varphi(x,y)$ is bounded, with norm at most $\|\varphi(x)\|\,\|\varphi(y)\|$ by
@@ -520,7 +520,7 @@ one.
 :::{prf:proposition} Kernels of rank one
 :label: prop-rank-one-kernel
 
-1. Let $X$ be a set, $V$ a Hilbert space and $\varphi\colon X\to V$ a function. The
+1. Let $X$ be a set, $V$ a Hilbert space, and $\varphi\colon X\to V$ a function. The
    kernel $K_\varphi$ is positive semidefinite.
 1. Let $H$ be a reproducing kernel Hilbert space on a set $X$ with values in a Hilbert
    space $V$, and $f\in H$ with $f\neq0$. The one-dimensional subspace $\mathbb{F}f$ of $H$
@@ -635,7 +635,7 @@ $x,y\in X$ and $v\in V$.
 :::{prf:corollary} Sum of kernels
 :label: cor-rkhs-kernel-sum
 
-Let $X$ be a set, $V$ a Hilbert space and $K$, $K'$ positive semidefinite kernels on $X$
+Let $X$ be a set, $V$ a Hilbert space, and $K$, $K'$ positive semidefinite kernels on $X$
 with values in $B(V)$. The kernel $K+K'$ is positive semidefinite, and there is a linear
 isometry of $H(K+K')$ onto $H(K)+H(K')$ that preserves functions. Hence a function
 $f\colon X\to V$ lies in $H(K+K')$ if and only if $f=f_1+f_2$ with $f_1\in H(K)$ and
@@ -681,7 +681,7 @@ after Moore and Aronszajn; in the book of Paulsen and Raghupathi it is Moore's t
 2.14 of {cite}`PaulsenRaghupathi2016`). The kernels of closed subspaces and of sums are in
 Aronszajn's paper (Part I, §§2 and 6 of {cite}`Aronszajn1950`).
 
-Schölkopf, Herbrich and Smola proved the representer theorem in 2001 for an arbitrary strictly
+Schölkopf, Herbrich, and Smola proved the representer theorem in 2001 for an arbitrary strictly
 increasing function of the norm (Theorem 1 of {cite}`ScholkopfHerbrichSmola2001`). They
 attribute its original form to Kimeldorf and Wahba, who treated spline functions in 1971
 {cite:p}`KimeldorfWahba1971`.
@@ -690,8 +690,8 @@ The text treats functions with values in a Hilbert space, for which the values o
 operators. It follows the book of Paulsen and Raghupathi, which treats scalar functions first
 and the general case in its sixth chapter {cite:p}`PaulsenRaghupathi2016`. Micchelli and Pontil
 treat functions with values in a real Hilbert space, for the theory of learning
-{cite:p}`MicchelliPontil2005`; Carmeli, De Vito and Toigo study when the functions of the space
-are measurable, integrable or continuous {cite:p}`CarmeliDeVitoToigo2006`. In these works a
+{cite:p}`MicchelliPontil2005`; Carmeli, De Vito, and Toigo study when the functions of the space
+are measurable, integrable, or continuous {cite:p}`CarmeliDeVitoToigo2006`. In these works a
 reproducing kernel Hilbert space is a space of functions; in
 {prf:ref}`def-reproducing-kernel-hilbert-space` it is a Hilbert space with an injective linear
 map to the functions, which is the same up to an isometric isomorphism.

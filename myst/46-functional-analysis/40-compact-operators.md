@@ -155,7 +155,7 @@ Stone–Weierstrass theorem to C*-algebras {cite:p}`Glimm1960StoneWeierstrass`; 
 that the context was different (Chapter II, Notes and Remarks of {cite}`Davidson1996`).
 
 The text follows Section I.10 of Davidson's book {cite:p}`Davidson1996`, and its Chapters II,
-III and V for Glimm's lemma, the finite-dimensional algebras and the automorphisms. The
+III, and V for Glimm's lemma, the finite-dimensional algebras, and the automorphisms. The
 simplicity of the Calkin algebra is also in Pedersen's book (1.5.15 of {cite}`Pedersen2018`),
 and Dixmier's book treats the representations and the isomorphisms of the algebras of compact
 operators on arbitrary Hilbert spaces (Section 4.1 of {cite}`Dixmier1977`).

@@ -11,7 +11,7 @@ The covering and packing numbers take values in $\mathbb{N}\cup\{\infty\}$, and 
 :::{prf:definition} Net, separated set
 :label: def-net-separated
 
-Let $X$ be a pseudometric space, $A,C,S\subseteq X$ and $\varepsilon\ge0$.
+Let $X$ be a pseudometric space, $A,C,S\subseteq X$, and $\varepsilon\ge0$.
 
 1. The set $C$ is an *$\varepsilon$-net* for $A$ if for every $a\in A$ there is $c\in C$ with $d(a,c)\le\varepsilon$, that is, if $A\subseteq\bigcup_{c\in C}B[c,\varepsilon]$.
 1. The set $S$ is *$\varepsilon$-separated* if $d(s,t)>\varepsilon$ for all distinct $s,t\in S$.
@@ -21,9 +21,9 @@ Let $X$ be a pseudometric space, $A,C,S\subseteq X$ and $\varepsilon\ge0$.
 :::{prf:proposition} Nets and separated sets
 :label: prop-nets
 
-Let $X$ and $Y$ be pseudometric spaces, $A,C,S\subseteq X$, $\varepsilon\ge0$ and $f\colon X\to Y$ a map.
+Let $X$ and $Y$ be pseudometric spaces, $A,C,S\subseteq X$, $\varepsilon\ge0$, and $f\colon X\to Y$ a map.
 
-1. The set $A$ is an $\varepsilon$-net for $A$. If $C$ is an $\varepsilon$-net for $A$, $A'\subseteq A$, $C\subseteq C'$ and $\varepsilon\le\varepsilon'$, then $C'$ is an $\varepsilon'$-net for $A'$. Subsets of $\varepsilon$-separated sets are
+1. The set $A$ is an $\varepsilon$-net for $A$. If $C$ is an $\varepsilon$-net for $A$, $A'\subseteq A$, $C\subseteq C'$, and $\varepsilon\le\varepsilon'$, then $C'$ is an $\varepsilon'$-net for $A'$. Subsets of $\varepsilon$-separated sets are
    $\varepsilon$-separated. If $\operatorname{diam}(A)\le\varepsilon$ and $a\in A$, then $\{a\}$ is an $\varepsilon$-net for $A$.
 1. If $f$ is $K$-Lipschitz and $C$ is an $\varepsilon$-net for $A$, then $f(C)$ is a $K\varepsilon$-net for $f(A)$. If $f$ is $K$-antilipschitz, $K>0$, and $S$ is $\varepsilon$-separated, then $f(S)$ is $\frac\varepsilon K$-separated.
 1. If $f$ is isometric, then $C$ is an $\varepsilon$-net for $A$ if and only if $f(C)$ is an $\varepsilon$-net for $f(A)$.
@@ -48,7 +48,7 @@ $A$ if and only if $A\subseteq B[C,\varepsilon]$. This set is closed ({prf:ref}`
 :::{prf:proposition} Maximal separated sets
 :label: prop-maximal-separated-sets
 
-Let $X$ be a pseudometric space, $A\subseteq X$ and $\varepsilon\ge0$. Every maximal $\varepsilon$-separated subset of $A$ is an $\varepsilon$-net for $A$.
+Let $X$ be a pseudometric space, $A\subseteq X$, and $\varepsilon\ge0$. Every maximal $\varepsilon$-separated subset of $A$ is an $\varepsilon$-net for $A$.
 :::
 
 :::{prf:proof}
@@ -61,7 +61,7 @@ an $\varepsilon$-separated $\varepsilon$-net for $A$.
 :::{prf:definition} Covering number, packing number
 :label: def-covering-number
 
-Let $X$ be a pseudometric space, $A\subseteq X$ and $\varepsilon\ge0$.
+Let $X$ be a pseudometric space, $A\subseteq X$, and $\varepsilon\ge0$.
 
 1. The *covering number* $N_\varepsilon(A)$ is the minimum of $|C|$ over all $\varepsilon$-nets $C\subseteq A$ for $A$.
 1. The *external covering number* $N^{\mathrm{ext}}_\varepsilon(A)$ is the minimum of $|C|$ over all $\varepsilon$-nets $C\subseteq X$ for $A$.
@@ -73,7 +73,7 @@ The number $\log_2N^{\mathrm{ext}}_\varepsilon(A)$ is called the *$\varepsilon$-
 :::{prf:theorem} Covering and packing numbers
 :label: thm-covering-packing
 
-Let $X$ be a pseudometric space, $A\subseteq X$ and $\varepsilon\ge0$. Then
+Let $X$ be a pseudometric space, $A\subseteq X$, and $\varepsilon\ge0$. Then
 
 $$
 M_{2\varepsilon}(A)\le N^{\mathrm{ext}}_\varepsilon(A)\le N_\varepsilon(A)\le M_\varepsilon(A).
@@ -91,9 +91,9 @@ $\varepsilon$-net for $A$ ({prf:ref}`prop-maximal-separated-sets`), and $N_\vare
 :::{prf:proposition} Properties of covering numbers
 :label: prop-covering-numbers
 
-Let $X$ be a pseudometric space, $A,B\subseteq X$ and $\varepsilon,\delta\ge0$.
+Let $X$ be a pseudometric space, $A,B\subseteq X$, and $\varepsilon,\delta\ge0$.
 
-1. Each of the numbers $N_\varepsilon(A)$, $N^{\mathrm{ext}}_\varepsilon(A)$ and $M_\varepsilon(A)$ is at most $|A|$, and it is $0$ if and only if $A$ is empty. If $A$ is nonempty and $\operatorname{diam}(A)\le\varepsilon$, then
+1. Each of the numbers $N_\varepsilon(A)$, $N^{\mathrm{ext}}_\varepsilon(A)$, and $M_\varepsilon(A)$ is at most $|A|$, and it is $0$ if and only if $A$ is empty. If $A$ is nonempty and $\operatorname{diam}(A)\le\varepsilon$, then
    $N_\varepsilon(A)=N^{\mathrm{ext}}_\varepsilon(A)=1$. If $X$ is a metric space, then $N_0(A)=N^{\mathrm{ext}}_0(A)=M_0(A)=|A|$.
 1. If $\varepsilon\le\delta$, then $N_\delta(A)\le N_\varepsilon(A)$ and $N^{\mathrm{ext}}_\delta(A)\le N^{\mathrm{ext}}_\varepsilon(A)$.
 1. If $A\subseteq B$, then $N^{\mathrm{ext}}_\varepsilon(A)\le N^{\mathrm{ext}}_\varepsilon(B)$ and $N_\varepsilon(A)\le N_{\varepsilon/2}(B)$.
@@ -127,7 +127,7 @@ $B\subseteq A$ is a set with $d(b,b')\ge\varepsilon$ for all distinct $b,b'\in B
 :::{prf:definition} Covering exponent
 :label: def-covering-exponent
 
-Let $X$ be a pseudometric space, $A\subseteq X$ a bounded set and $s,c\ge0$ real numbers. The set $A$ has *covering exponent $s$ with constant $c$* if $N_\varepsilon(A)\le c\,\varepsilon^{-s}$ for all $\varepsilon\in(0,\operatorname{diam}(A)]$.
+Let $X$ be a pseudometric space, $A\subseteq X$ a bounded set, and $s,c\ge0$ real numbers. The set $A$ has *covering exponent $s$ with constant $c$* if $N_\varepsilon(A)\le c\,\varepsilon^{-s}$ for all $\varepsilon\in(0,\operatorname{diam}(A)]$.
 :::
 
 For a set $A$ of positive diameter with this property we have
@@ -191,5 +191,5 @@ exponents and the values $\varepsilon=0$ and $\infty$ are treated as in Mathlib.
 % formalisation-note
 
 The statements are formalised in Mathlib, in files of the folder `Topology/MetricSpace`. Nets and separated sets are treated in `Cover.lean`, by Yaël Dillies, and `MetricSeparated.lean`, by Yury Kudryashov and Yaël
-Dillies. Covering and packing numbers are treated in `CoveringNumbers.lean`, by Rémy Degenne, Markus Himmel, Lorenzo Luccioli, Alessio Rondelli and Etienne Marion, and covering exponents in `CoveringExponent.lean`, by Rémy
+Dillies. Covering and packing numbers are treated in `CoveringNumbers.lean`, by Rémy Degenne, Markus Himmel, Lorenzo Luccioli, Alessio Rondelli, and Etienne Marion, and covering exponents in `CoveringExponent.lean`, by Rémy
 Degenne.

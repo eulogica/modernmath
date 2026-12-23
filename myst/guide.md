@@ -1,5 +1,5 @@
 ---
-description: How to read ModernMath (its two versions, permanent tags, the flags of the results, dependency graphs, proof trees and the atlas), how its pages are written and reviewed, its copies for programs, and what each of its areas treats.
+description: How to read ModernMath (its two versions, permanent tags, the flags of the results, dependency graphs, proof trees, and the atlas), how its pages are written and reviewed, its copies for programs, and what each of its areas treats.
 ---
 
 (sec-guide)=
@@ -16,12 +16,12 @@ ModernMath has two versions with the same pages: this site, where hovering over
 a reference to a definition or theorem shows a preview of it, and the
 [LaTeX version](https://modernmath.com/latex/), with a
 [PDF](https://modernmath.com/latex/modernmath.pdf) of the whole work. Every
-definition, theorem and remark has a permanent *tag*, a four-character identifier
+definition, theorem, and remark has a permanent *tag*, a four-character identifier
 that never changes and is never reused: cite results by tag, not by number. On both
 sites, each statement is followed by its flag and a folded box (click
 "Dependencies and links" to open it) with links to what it uses, to what uses it, to
-the Lean declarations that formalise it, to its tag and to its proof tree. The [search](https://modernmath.com/search/), also in a
-box or the menu of every page, finds statements, pages, areas and classes of
+the Lean declarations that formalise it, to its tag, and to its proof tree. The [search](https://modernmath.com/search/), also in a
+box or the menu of every page, finds statements, pages, areas, and classes of
 MSC2020. Ctrl K or Command K opens it on every page; on this site, it also leads to a
 search of the words of the pages.
 
@@ -31,7 +31,7 @@ page are numbered within it, so that Definition 18A05.1.1 is the first statement
 The introduction of an area has the code of the area as its label, as in Page 18-XX. Labels,
 and the numbers within them, can change when pages are added; tags do not.
 
-Every theorem, proposition, lemma and corollary carries a flag for the evidence
+Every theorem, proposition, lemma, and corollary carries a flag for the evidence
 there is for it: *certified* (full green) when a declaration of a formal library
 such as Lean's Mathlib proves it, *published* (light green) when it has appeared in
 a journal or a book, and *only in preprints* (orange) when it has so far appeared
@@ -71,9 +71,9 @@ explains how to propose one.
 (sec-licence)=
 ## Reuse and licence
 
-The text, the figures and the data of ModernMath are under the Creative Commons
+The text, the figures, and the data of ModernMath are under the Creative Commons
 Attribution licence, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): anyone may
-copy, share and adapt them, for any purpose, with credit. Name ModernMath and its editor,
+copy, share, and adapt them, for any purpose, with credit. Name ModernMath and its editor,
 LogicArtificialis, link to the page, or to the tag of the statement, and to the licence,
 and say whether you changed anything. For example: "Dual spaces and adjoint operators",
 ModernMath, edited by LogicArtificialis,
@@ -92,7 +92,7 @@ without going through the web pages.
 * **Each page as Markdown.** Replace the last `/` of the address of a page by `.md`:
   <https://modernmath.com/functional-analysis/duality.md> is the page at
   <https://modernmath.com/functional-analysis/duality/>. The maths is in TeX between
-  dollar signs, each statement opens with its number, name, tag and flag, and the works
+  dollar signs, each statement opens with its number, name, tag, and flag, and the works
   cited are at the end. The introduction of an area
   (<https://modernmath.com/functional-analysis.md>) lists the copies of its pages, and
   this guide is at <https://modernmath.com/guide.md>. These addresses are as permanent as
@@ -109,10 +109,10 @@ without going through the web pages.
 
   A statement has its `label`, `tag`, `kind` (such as `theorem`), `number` (such as
   `18A05.1.3`), `name`, `entry` (the `id` of its page), `url`, `tag_url`, `flag`
-  (`certified`, `published` or `preprint`), `main` (whether it is a theorem that no other
+  (`certified`, `published`, or `preprint`), `main` (whether it is a theorem that no other
   result uses), `uses` and `proof_uses` (the labels of what its statement and its proof rest
-  on), `cites` (the keys of the works it cites) and `text`, the statement in Markdown. What
-  a statement does not have is `null`: definitions, examples and remarks have no flag.
+  on), `cites` (the keys of the works it cites), and `text`, the statement in Markdown. What
+  a statement does not have is `null`: definitions, examples, and remarks have no flag.
 
 To cite a statement, give its tag: labels and numbers change when pages are added, tags
 never do.
@@ -127,18 +127,18 @@ pages and fixes its conventions.
 pages on model theory (first-order structures and formulas, the compactness and
 Löwenheim–Skolem theorems, types, Fraïssé limits, algebraically closed fields), on
 computability (automata, recursive functions, Turing machines, enumerable sets and degrees,
-Diophantine sets), on ordinals, cardinals and the sets of Zermelo and Fraenkel, and
+Diophantine sets), on ordinals, cardinals, and the sets of Zermelo and Fraenkel, and
 on ordinal notations and Presburger arithmetic. Its largest group of pages is on
 descriptive set theory, which measures how hard it is to describe a
 set or to classify a family of objects. They start from the actions of Polish
-groups, standard Borel spaces and analytic sets, rank sets by the Borel
-hierarchy and compare them by Wadge reducibility. They then compare
+groups, standard Borel spaces, and analytic sets, rank sets by the Borel
+hierarchy, and compare them by Wadge reducibility. They then compare
 classification problems by Borel reducibility of the equivalence relations
 that define them, most of which are orbit equivalence relations of Polish
 group actions: the Silver and Glimm–Effros dichotomies, countable Borel
 equivalence relations, the way the classes of Polish groups are reflected in
 their orbit equivalence relations, classification by countable structures,
-turbulence and a scale of benchmark relations. The last pages determine
+turbulence, and a scale of benchmark relations. The last pages determine
 which Borel classes Polish subgroups (the subgroups usually called
 Polishable) and operator ranges can have, and each of them ends with the proofs of
 its results, reproduced from the paper in which they appear.
@@ -146,12 +146,12 @@ its results, reproduced from the paper in which they appear.
 [Combinatorics](#sec-about-combinatorics) treats Kőnig's
 infinity lemma, by which an infinite connected graph whose vertices have finitely many
 neighbours contains an infinite path, with its versions for ordered sets, for sequences
-of sets and for trees. Its introduction also lists the folders and files of Mathlib on
+of sets, and for trees. Its introduction also lists the folders and files of Mathlib on
 the subjects of the area.
 
 [Order, lattices, ordered algebraic structures](#sec-about-order) treats
 groups and rings with an order compatible with their operations: partially
-ordered, bi-ordered and lattice-ordered groups, with Hölder's theorem on
+ordered, bi-ordered, and lattice-ordered groups, with Hölder's theorem on
 Archimedean groups and Hahn's embedding theorem, and ordered and
 lattice-ordered rings.
 
@@ -163,10 +163,10 @@ fields, with absolute values and their completions.
 whose multiplication need not be commutative, and their modules. It develops
 the structure of semisimple rings, from Schur's lemma to the Wedderburn–Artin
 theorem; the Jacobson radical, with Nakayama's lemma, the Hopkins–Levitzki
-theorem, Maschke's theorem on group rings, primitive rings and the Jacobson
+theorem, Maschke's theorem on group rings, primitive rings, and the Jacobson
 density theorem; division rings and central simple algebras, with the theorems
 of Wedderburn and Frobenius, the double centraliser and Skolem–Noether
-theorems and the Brauer group; rings of fractions, with Ore localisation and
+theorems, and the Brauer group; rings of fractions, with Ore localisation and
 Goldie's theorem; and von Neumann regular rings, with von Neumann's
 coordinatisation of complemented modular lattices and unit-regular rings. It
 also treats the zero divisors of group rings, topological rings and modules,
@@ -174,23 +174,23 @@ and two generalisations of rings: near-rings, such as the near-rings of maps
 on a group, and semirings, such as the tropical semiring.
 
 [Category theory; homological algebra](#sec-about-category-theory) is the
-language of morphisms, functors and universal properties in which the other
-areas are written. It treats categories, functors and natural
+language of morphisms, functors, and universal properties in which the other
+areas are written. It treats categories, functors, and natural
 transformations, from their origin in the work of Eilenberg and Mac Lane, and
-equivalences of categories; the Yoneda lemma, limits and colimits and their
-construction; adjunctions, the adjoint functor theorems, monads and Beck's
-monadicity theorem; additive, abelian, exact and quasi-abelian categories,
-with Grothendieck's axioms, the left heart and the regular, Barr-exact and
+equivalences of categories; the Yoneda lemma, limits and colimits, and their
+construction; adjunctions, the adjoint functor theorems, monads, and Beck's
+monadicity theorem; additive, abelian, exact, and quasi-abelian categories,
+with Grothendieck's axioms, the left heart, and the regular, Barr-exact, and
 homological categories, and their application to Polish groups: the left
 heart of the category of abelian Polish groups is the category of abelian
 groups with a Polish cover and Borel-definable homomorphisms, and the exact
 completion of the category of all Polish groups has the same description; and
-sheaves on a space and on a site, Grothendieck toposes and Giraud's theorem.
+sheaves on a space and on a site, Grothendieck toposes, and Giraud's theorem.
 
 [Group theory and generalizations](#sec-about-group-theory) treats
 automorphism groups of countable structures, profinite groups, and one-sided
 orders on groups: the criteria for their existence, their realisation by
-actions on the real line, Conradian orders and spaces of orders. It also
+actions on the real line, Conradian orders, and spaces of orders. It also
 measures the classification of finitely generated groups and of countable
 abelian groups by Borel reducibility.
 
@@ -198,20 +198,20 @@ abelian groups by Borel reducibility.
 with a topology in which their operations are continuous. It treats
 topological groups in general (neighbourhoods of the identity, subgroups,
 quotients and products, separation, where every $T_0$ group is completely
-regular, and connected components), with their left, right, two-sided and
+regular, and connected components), with their left, right, two-sided, and
 Roelcke uniformities and their Raikov and Weil completions; Polish groups, the
 topological groups whose topology is separable and completely metrizable, such
 as the permutation group of a countable set, the isometry group of a complete
-separable metric space, the homeomorphism group of a compact metrizable space
+separable metric space, the homeomorphism group of a compact metrizable space,
 and the unitary group of a separable Hilbert space, with their general theory
 (invariant metrics, subgroups and quotients, universal Polish groups) and
-their main classes (non-Archimedean, TSI, CLI and abelian groups); locally
+their main classes (non-Archimedean, TSI, CLI, and abelian groups); locally
 compact groups, with the open mapping theorem, Haar measure, van Dantzig's
-theorem and Pontryagin duality; and categories of topological groups: the
-Hausdorff, locally compact and Polish abelian groups form quasi-abelian
+theorem, and Pontryagin duality; and categories of topological groups: the
+Hausdorff, locally compact, and Polish abelian groups form quasi-abelian
 categories that are not abelian; and topological groupoids and their
 continuous cohomology, with the cohomological length of groupoids, which
-compares real, bounded real and circle coefficients.
+compares real, bounded real, and circle coefficients.
 
 [Functions of a complex variable](#sec-about-complex-variable) treats the
 classification of Riemann surfaces up to conformal equivalence: by a theorem of
@@ -236,7 +236,7 @@ the complete normed spaces, and C\*-algebras. For Banach spaces it treats the
 basic theory (bounded operators, the classical sequence and function spaces,
 Hilbert spaces), the Hahn–Banach theorem, the uniform boundedness principle and
 the open mapping theorem, duality, weak and weak\* topologies, reflexivity,
-separability and the Krein–Milman theorem; Schauder bases, unconditional
+separability, and the Krein–Milman theorem; Schauder bases, unconditional
 bases and the James space, the classical spaces $c_0$ and $\ell^p$, and the
 subspace structure of general Banach spaces, from Rosenthal's $\ell^1$ theorem
 to Tsirelson's space and Gowers's dichotomy; and classes of Banach spaces:
@@ -248,9 +248,9 @@ Banach algebras with an involution that satisfies the C\*-identity
 $\|a^*a\|=\|a\|^2$; by the Gelfand–Naimark theorem they are, up to
 isomorphism, the norm-closed self-adjoint algebras of operators on Hilbert
 spaces. The area develops their basic theory, from Banach algebras, the
-spectrum and the functional calculus to positivity and ideals;
+spectrum, and the functional calculus to positivity and ideals;
 representations, with von Neumann algebras, states, the
-Gelfand–Naimark–Segal construction and compact operators; and the main
+Gelfand–Naimark–Segal construction, and compact operators; and the main
 constructions and examples: AF algebras, multiplier algebras and extensions,
 completely positive maps, tensor products and nuclearity, and Cuntz algebras.
 It continues with the primitive ideal space, derivations and automorphisms and
@@ -261,11 +261,11 @@ classification of preliminary algebras, and the Borel complexity of the
 classification of separable operator algebras.
 
 [Operator theory](#sec-about-operator-theory) treats bounded operators between
-Banach spaces: invertible operators, left and right inverses and the spectrum of an
+Banach spaces: invertible operators, left and right inverses, and the spectrum of an
 operator; Fredholm operators, with Atkinson's theorem and the stability of the index under
 small and compact perturbations; and compact operators, with the Fredholm alternative
 and the spectrum of a compact operator. It also treats operators on Hilbert spaces: the
-adjoint of a bounded operator, self-adjoint, normal, positive and unitary operators and
+adjoint of a bounded operator, self-adjoint, normal, positive, and unitary operators and
 their spectra, and partially defined operators with their adjoints and closures.
 
 [General topology](#sec-about-general-topology) treats Polish spaces, with the

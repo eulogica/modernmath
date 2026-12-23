@@ -10,7 +10,7 @@ uniformity are the zero-dimensional spaces ({prf:ref}`thm-zero-dimensional-unifo
 on a Hausdorff space is that of an ultrametric if it has a countable fundamental system of entourages
 ({prf:ref}`thm-ultrametric-uniformity`).
 
-We use the notation $V\circ W$, $V(x)$ and $V(M)$ of {prf:ref}`def-entourage-base`. An equivalence relation on
+We use the notation $V\circ W$, $V(x)$, and $V(M)$ of {prf:ref}`def-entourage-base`. An equivalence relation on
 $X$ is a set $E\subseteq X\times X$ that contains the diagonal, with $E^{-1}=E$ and $E\circ E\subseteq E$, and $E(x)$
 is the equivalence class of $x$.
 
@@ -51,7 +51,7 @@ zero-dimensional ({prf:ref}`prop-zero-dimensional-spaces`(1)).
 :label: prop-non-archimedean-permanence
 
 1. The initial uniformity for a family of maps into spaces with non-Archimedean uniformities is non-Archimedean. In
-   particular this holds for inverse images, for the uniformities induced on subsets, for products and for least upper
+   particular this holds for inverse images, for the uniformities induced on subsets, for products, and for least upper
    bounds of non-Archimedean uniformities.
 1. Let $f\colon X\to Y$ be a uniformly inducing map of uniform spaces with a dense image. The uniformity of $X$ is
    non-Archimedean if and only if the uniformity of $Y$ is non-Archimedean.
@@ -150,6 +150,6 @@ The text follows these two papers. {prf:ref}`thm-zero-dimensional-uniformisable`
 
 % formalisation-note
 
-The definition and parts of the results are formalised in Mathlib, in the files `Basic.lean`, `Constructions.lean` and
+The definition and parts of the results are formalised in Mathlib, in the files `Basic.lean`, `Constructions.lean`, and
 `Completion.lean` of the folder `Topology/UniformSpace/Ultra`, by Yakov Pechersky, where these uniformities are called
 `IsUltraUniformity`.

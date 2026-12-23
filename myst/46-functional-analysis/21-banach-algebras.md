@@ -141,14 +141,14 @@ analytic off the spectrum, was proved by Taylor in 1938 {cite:p}`TaylorAE1938`.
 
 Complete normed algebras were studied by Nagumo in 1936, under the name of linear metric rings
 {cite:p}`Nagumo1936`. In 1938 Mazur announced that a normed division algebra over the real
-numbers is isomorphic to the real numbers, the complex numbers or the quaternions
+numbers is isomorphic to the real numbers, the complex numbers, or the quaternions
 {cite:p}`Mazur1938`. The systematic theory of the commutative case is the work of Gelfand,
 announced in 1939 {cite:p}`Gelfand1939` and published in full in 1941 {cite:p}`Gelfand1941`.
 That paper contains most of what is proved here: the theorem that a complex Banach algebra that
 is a field consists of the scalars only, with a proof by Liouville's theorem and with credit to
 Mazur for the first proof (Satz 3), the correspondence between maximal ideals and homomorphisms
 to the complex numbers (Satz 7), the spectral radius formula (Satz 8$'$), the compact space of
-maximal ideals (Satz 9) and the homomorphism of the algebra into the continuous functions on it
+maximal ideals (Satz 9), and the homomorphism of the algebra into the continuous functions on it
 (Satz 10). Gelfand spoke of normed rings; the name Banach algebra stands in the title of a paper
 of Ambrose of 1945 {cite:p}`Ambrose1945`.
 

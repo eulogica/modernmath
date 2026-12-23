@@ -1,5 +1,5 @@
 (sec-matrix-bundles)=
-# Matrix bundles, nonabelian cohomology and descent
+# Matrix bundles, nonabelian cohomology, and descent
 
 An $n$-homogeneous C*-algebra is the algebra of sections of a locally trivial bundle of
 $n\times n$ matrix algebras over its spectrum ({prf:ref}`thm-fell-homogeneous`). Such bundles
@@ -74,7 +74,7 @@ isomorphism over the identity, fibre by fibre on the quotients $A/t\cong M_n$.
 A locally trivial continuous field of elementary
 C*-algebras over a paracompact space $B$ has a class $\delta$ in $H^3(B,\mathbb Z)$. For fields of infinite rank $\alpha$,
 $\delta$ is a bijection from the classes of such fields onto $H^3(B,\mathbb Z)$; if $B$ is locally compact, second
-countable and finite-dimensional, $A\mapsto\delta(A)$ is a bijection from the classes
+countable, and finite-dimensional, $A\mapsto\delta(A)$ is a bijection from the classes
 of separable continuous-trace algebras, homogeneous of degree $\aleph_0$ with spectrum
 $B$, onto $H^3(B,\mathbb Z)$. The
 class is a stable invariant: it classifies algebras of compact operators of infinite
@@ -83,7 +83,7 @@ rank, whereas the finite-rank classification of
 defined by twisted groupoids and equivariant sheaf cohomology, classifies Fell algebras up to Morita equivalence.
 :::
 
-:::{prf:definition} Prestacks, stacks and stackification
+:::{prf:definition} Prestacks, stacks, and stackification
 :label: def-stack
 
 Let $X$ be a topological space, viewed as the site of its open sets. A
@@ -135,7 +135,7 @@ $$
 A\oplus_{C(X^{(0)},M_n)}C(X,M_n)=\{(a,f)\in A\oplus C(X,M_n):\varphi(a)=f|_{X^{(0)}}\}
 $$
 
-whenever $A\in\mathcal R$, $X$ is compact Hausdorff, $X^{(0)}\subseteq X$ is closed and
+whenever $A\in\mathcal R$, $X$ is compact Hausdorff, $X^{(0)}\subseteq X$ is closed, and
 $\varphi\colon A\to C(X^{(0)},M_n)$ is a unital homomorphism (the case
 $X^{(0)}=\varnothing$ is allowed). They are
 subhomogeneous.
@@ -186,13 +186,13 @@ Theorems 2.7 and 3.2 of {cite}`Husemoller1994`), and Giraud for the comparison w
 Homogeneous C*-algebras were described by matrix bundles in 1961, by Fell (Section 3.2, pp.
 249–250 of {cite}`Fell1961`) and by Tomiyama and Takesaki. The latter introduced the structure
 bundle of an algebra with unit, showed that isomorphic algebras correspond to equivalent
-bundles, and obtained an algebra from every bundle over a compact Hausdorff space (Theorems 3, 5
+bundles, and obtained an algebra from every bundle over a compact Hausdorff space (Theorems 3, 5,
 and 8 of {cite}`TomiyamaTakesaki1961`). Dixmier and Douady took up in 1963 a problem that
 Godement had attributed to Weil, whether there are spaces over which every continuous field of
 Hilbert spaces is trivial, and applied their results to the classification of the algebras with
 continuous trace, which Fell had introduced {cite:p}`DixmierDouady1963`. The class $\delta$ and
 the bijections in {prf:ref}`rem-dixmier-douady` are from that article (Définition 9 and
-Théorèmes 11 and 14 of {cite}`DixmierDouady1963`). An Huef, Kumjian and Sims extended the
+Théorèmes 11 and 14 of {cite}`DixmierDouady1963`). An Huef, Kumjian, and Sims extended the
 classification to Fell algebras in 2011 (Theorem 7.13 of {cite}`anHuefKumjianSims2011`).
 
 Giraud formalised gluing by the notion of a stack on a site, in French *champ*, and acknowledged
@@ -206,7 +206,7 @@ Phillips introduced the recursive subhomogeneous algebras (Definition 1.1 of
 {cite}`Phillips2007`), in order to extend to them results on direct limits of homogeneous
 algebras. The definition arose from an effort with Lin to understand algebras in the study of
 minimal homeomorphisms (Introduction of {cite}`Phillips2007`). Phillips traces the dimension
-drop intervals to a paper of Bratteli, Elliott, Evans and Kishimoto of 1994
+drop intervals to a paper of Bratteli, Elliott, Evans, and Kishimoto of 1994
 {cite:p}`BratteliElliottEvansKishimoto1994`. {prf:ref}`thm-busby-closure` is due to Busby, whose
 article of 1968, based on a doctoral dissertation, classified the extensions of C*-algebras and
 described their primitive ideal spaces (Theorem 6.3, p. 94 of {cite}`Busby1968`).

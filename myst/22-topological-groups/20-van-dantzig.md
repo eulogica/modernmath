@@ -127,7 +127,7 @@ That $\mathbb{R}$ is a quotient of a zero-dimensional metrizable group
 {cite:p}`Kaplan1948Quotient`. Arhangel'skii extended this in 1968 to all second countable groups
 {cite:p}`Arhangelskii1968`.
 
-The text follows Section 8.5 of the book of Außenhofer, Dikranjan and Giordano Bruno
+The text follows Section 8.5 of the book of Außenhofer, Dikranjan, and Giordano Bruno
 {cite:p}`AussenhoferDikranjanGiordanoBruno2022`, together with the treatise of Bourbaki
 {cite:p}`Bourbaki1989`. The two differ in terminology: in the former a space is totally
 disconnected if its quasicomponents are points and hereditarily disconnected if its components

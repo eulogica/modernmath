@@ -104,7 +104,7 @@ every closed subset $E_0\neq E$ of $E$.
 :::{prf:lemma} Restriction to an irreducible surjection
 :label: lem-irreducible-restriction
 
-Let $D$ be a compact space, $A$ a $T_1$ space and $f\colon D\to A$ a continuous surjective map. There is a compact set
+Let $D$ be a compact space, $A$ a $T_1$ space, and $f\colon D\to A$ a continuous surjective map. There is a compact set
 $E\subseteq D$ such that the restriction $f|_E\colon E\to A$ is an irreducible surjection.
 :::
 
@@ -120,7 +120,7 @@ closed subset of the subspace $E$, it is closed in $D$, and $f(E_0)\neq A$, beca
 :::{prf:lemma} Images of open sets under irreducible surjections
 :label: lem-irreducible-open-image
 
-Let $E$ and $A$ be topological spaces, $f\colon E\to A$ an irreducible surjection and $G\subseteq E$ an open set. Then
+Let $E$ and $A$ be topological spaces, $f\colon E\to A$ an irreducible surjection, and $G\subseteq E$ an open set. Then
 $f(G)\subseteq\overline{A\setminus f(E\setminus G)}$.
 :::
 
@@ -135,7 +135,7 @@ $E\setminus G\subseteq E\setminus G'$. So $N$ meets $A\setminus f(E\setminus G)$
 :::{prf:lemma} Irreducible surjections onto extremally disconnected spaces
 :label: lem-irreducible-homeomorphism
 
-Let $E$ be a compact Hausdorff space, $A$ an extremally disconnected Hausdorff space and $f\colon E\to A$ an irreducible surjection.
+Let $E$ be a compact Hausdorff space, $A$ an extremally disconnected Hausdorff space, and $f\colon E\to A$ an irreducible surjection.
 Then $f$ is a homeomorphism.
 :::
 
@@ -152,7 +152,7 @@ homeomorphism ({prf:ref}`thm-compact-to-hausdorff`).
 :label: def-projective-compact-space
 
 A compact Hausdorff space $P$ is *projective* if for all compact Hausdorff spaces $Y$ and $Z$, every continuous map
-$f\colon P\to Z$ and every continuous surjective map $g\colon Y\to Z$ there is a continuous map $h\colon P\to Y$ with $g\circ h=f$.
+$f\colon P\to Z$, and every continuous surjective map $g\colon Y\to Z$ there is a continuous map $h\colon P\to Y$ with $g\circ h=f$.
 :::
 
 :::{prf:proposition} Examples of projective compact Hausdorff spaces
@@ -239,7 +239,7 @@ construction to wider classes of spaces in 1963, under the name of absolute
 ({cite}`Iliadis1963, Ponomarev1963`; Problems 6.3.19 and 6.3.20 of {cite}`Engelking1989`).
 
 Willard's definition includes no separation axiom (Problem 15G of {cite}`Willard1970`); the
-spaces of Gleason, Engelking (Section 6.2 of {cite}`Engelking1989`) and Bourbaki (Chapter I,
+spaces of Gleason, Engelking (Section 6.2 of {cite}`Engelking1989`), and Bourbaki (Chapter I,
 §11, Exercise 21 of {cite}`Bourbaki1989`) are Hausdorff spaces. The text follows Gleason for the
 theorem and Willard and Engelking for the elementary properties.
 

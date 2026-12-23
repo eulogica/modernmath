@@ -1,5 +1,5 @@
 (sec-type-cotype-k-convexity)=
-# Type, cotype and $K$-convexity
+# Type, cotype, and $K$-convexity
 
 Random signed sums measure the geometry of a Banach space. A space has type $p$ when the
 mean square norm of a sum of vectors with independent random signs is bounded by the $\ell^p$
@@ -19,7 +19,7 @@ polynomial in the type-$p$ constant of $X$ for each $p>1$ ({prf:ref}`cor-type-k-
 and, when $X$ has the approximation property, by a polynomial in the product of the cotype
 constants of $X$ and of $X^*$ ({prf:ref}`thm-cotype-k-convexity`). The analytic part turns a
 uniform bound for the inverses of $I+T_t$, where $(T_t)$ is the noise semigroup, into a bound
-for $K(X)$: a sector bound for the semigroup, a coordinatewise convexification and a
+for $K(X)$: a sector bound for the semigroup, a coordinatewise convexification, and a
 harmonic-measure estimate for the first coefficient of a polynomial. That uniform bound comes
 from a calculation with commuting projections ({prf:ref}`lem-pisier-commuting-projections`) or
 from an estimate in terms of type ({prf:ref}`prop-maurey-inverse`). The cotype part finds a
@@ -116,11 +116,11 @@ for all $x_1,\dots,x_m\in X$.
 :label: lem-type-cotype-basic
 
 Let $X$ be a nonzero Banach space, $\Omega$ a finite probability space,
-$1\leq p\leq2\leq q<\infty$ and $m\geq1$. Then:
+$1\leq p\leq2\leq q<\infty$, and $m\geq1$. Then:
 
 1. $T_p(X)\geq1$ and $C_q(X)\geq1$;
 2. $c_m(X)\leq C_q(X)m^{1/2-1/q}$;
-3. $T_p(L_2(\Omega;X))\leq T_p(X)$, $c_m(L_2(\Omega;X))\leq c_m(X)$ and
+3. $T_p(L_2(\Omega;X))\leq T_p(X)$, $c_m(L_2(\Omega;X))\leq c_m(X)$, and
    $c_m(L_2(\Omega;X)^*)\leq c_m(X^*)$.
 
 :::
@@ -182,8 +182,8 @@ and $w_n(T)=\|W_n^T\|$. For a Banach space $X$ we write $W_n=W_n^{I_X}$ and $w_n
 :::{prf:lemma} Properties of the Walsh norms
 :label: lem-walsh-norms-basic
 
-Let $T,S\colon G\to F$, $A\colon G_0\to G$ and $C\colon F\to F_0$ be operators between Banach
-spaces, $X$ a Banach space, $\Omega$ a finite probability space and $n,j\geq0$. Then:
+Let $T,S\colon G\to F$, $A\colon G_0\to G$, and $C\colon F\to F_0$ be operators between Banach
+spaces, $X$ a Banach space, $\Omega$ a finite probability space, and $n,j\geq0$. Then:
 
 1. $2^{-n/2}\|T\|\leq w_n(T)\leq\|T\|$, and $w_0(T)=\|T\|$;
 2. $w_{n+j}(T)\leq w_n(T)$ and $w_{n+j}(X)\leq w_n(X)w_j(X)$;
@@ -360,14 +360,14 @@ as $t\to\infty$.
 :::{prf:lemma} Powers of $I-T_t$
 :label: lem-pisier-commuting-projections
 
-Let $X$ be a real Banach space, $B\geq1$ and $\alpha<1$. Suppose that for all $N,n\geq1$ and all
+Let $X$ be a real Banach space, $B\geq1$, and $\alpha<1$. Suppose that for all $N,n\geq1$ and all
 families $(y_u)_{u\in V_n}$ in $Y_N=L_2(\Omega_N;X)$,
 
 $$
 \Bigl\|v\mapsto\sum_{u\in V_n}(-1)^{u\cdot v}y_u\Bigr\|_{L_2(V_n;Y_N)}\leq B\,2^{\alpha n}\max_u\|y_u\|.
 $$
 
-Then $\|(I-T_t^{(N)})^n\|\leq Bb^n$ on $Y_N$ for all $N\geq1$, $t\geq0$ and $n\geq0$, where
+Then $\|(I-T_t^{(N)})^n\|\leq Bb^n$ on $Y_N$ for all $N\geq1$, $t\geq0$, and $n\geq0$, where
 $b=(2+2^{\alpha+1})/3$.
 :::
 
@@ -468,7 +468,7 @@ $C\geq\pi$. Finally $\phi=\theta/2\geq1/(8C)$.
 :::{prf:lemma} Noise operators with several complex parameters
 :label: lem-noise-rectangle
 
-Let $Z$ be a complex Banach space, $M\geq1$ and $0<\phi<\pi/2$, and suppose that
+Let $Z$ be a complex Banach space, $M\geq1$, and $0<\phi<\pi/2$, and suppose that
 $\|T_z^{(N)}\|\leq M$ on $L_2(\Omega_N;Z)$ for every $N\geq1$ and every $z\neq0$ with
 $|\arg z|\leq\phi$. Let $0<a\leq\min\{\phi,\pi/4\}$ and $\delta=e^{-1}\sin a$. Then
 $\|\mathcal{P}_N(\rho_1,\dots,\rho_N)\|\leq M^2$ for every $N\geq1$ and all complex
@@ -602,12 +602,12 @@ projections $P_\alpha$ on $Y$. Then $\|y+My\|\geq(4T_p(Y))^{-q}\|y\|$ for every 
 :::
 
 :::{prf:proof}
-Let $T=T_p(Y)$, $\|y\|=1$ and $\eta=\|y+My\|$; we may assume $c_\alpha>0$ for all $\alpha$.
+Let $T=T_p(Y)$, $\|y\|=1$, and $\eta=\|y+My\|$; we may assume $c_\alpha>0$ for all $\alpha$.
 Since $\|M\|\leq1$, $\|M^ky+M^{k+1}y\|\leq\eta$ and, writing $M^ky$ as $(-1)^ky$ plus $k$ such
 terms with signs, $\|M^ky\|\geq1-k\eta$. Let $\xi_1,\dots,\xi_n$ be independent random
 operators, each equal to $P_\alpha$ with probability $c_\alpha$, on a finite probability space;
 they commute, are contractive projections, and $\mathbb{E}\prod_{i\in D}\xi_i=M^{|D|}$. Fix signs
-$\varepsilon\in\Omega_n$, let $D=\{i:\varepsilon_i=1\}$, $D'=\{i:\varepsilon_i=-1\}$, $k=|D|$ and
+$\varepsilon\in\Omega_n$, let $D=\{i:\varepsilon_i=1\}$, $D'=\{i:\varepsilon_i=-1\}$, $k=|D|$, and
 $l=|D'|$. Since $\xi^D=\prod_{i\in D}\xi_i$ is contractive and
 $\xi^D\xi_i=\xi^D$ for $i\in D$,
 
@@ -782,7 +782,7 @@ $\operatorname{Odd}h(x)=\frac12(h(x)-h(-x))$.
 :label: lem-rank-two-coefficient
 
 Let $m$ be an integer such that $d=\lceil2\log_2m\rceil$ satisfies $4\leq d<m$, let $a,b>0$,
-$A=ma$ and $B=mb$, and suppose $\min\{A,B\}\geq80d(d+1)^2$. Let
+$A=ma$, and $B=mb$, and suppose $\min\{A,B\}\geq80d(d+1)^2$. Let
 $\Psi\colon\{-1,1\}^{m\times m}\to\mathbb{R}$ and $f,g\colon\{-1,1\}^m\to\mathbb{R}$ be globally
 odd functions with supremum norms at most $4$, such that $\widehat f(e_i)=a$ and
 $\widehat g(e_j)=b$ for all $i,j$, and
@@ -830,7 +830,7 @@ $$
 |C_{kl}|\leq8\sqrt{\binom mk\binom ml}\leq8m^{(k+l)/2}.
 $$
 
-For $s,u\in(-1,1)$ let $D_i,E_j,R_{ij}$ be independent random signs with means $s$, $u$ and
+For $s,u\in(-1,1)$ let $D_i,E_j,R_{ij}$ be independent random signs with means $s$, $u$, and
 $1/2$, on a finite probability space, and $S_{ij}=D_iE_jR_{ij}$. For odd $|p|,|h|$,
 $\mathbb{E}S^{ph^t}=s^{|p|}u^{|h|}2^{-|p||h|}$, so $\mathcal{Q}(s,u)=\mathbb{E}\Psi_0(S)$ and
 $|\mathcal{Q}|<8$ on $(-1,1)^2$; by continuity $|\mathcal{Q}|\leq8$ on $[-1,1]^2$. Let
@@ -896,7 +896,7 @@ distribution of $S$, so $\mathbb{P}(\|R_k\|>v)\leq2\mathbb{P}(\|S\|>v)$. For $u\
 the first $k$ with $\|S_k\|>u$. On $\{\tau=k\}$, which depends on
 $\varepsilon_1,\dots,\varepsilon_k$ only, one of $\|S_k\pm R_k\|$ exceeds $u$, and $R_k$ is
 symmetric and independent of these signs; so $\mathbb{P}(\|S\|>u)\geq\frac12\mathbb{P}(\tau\leq m)$.
-If $\|S\|>u+b+v$, then $\tau\leq m$, $\|S_\tau\|\leq u+b$ and $\|R_\tau\|>v$; by independence,
+If $\|S\|>u+b+v$, then $\tau\leq m$, $\|S_\tau\|\leq u+b$, and $\|R_\tau\|>v$; by independence,
 
 $$
 \mathbb{P}(\|S\|>u+b+v)\leq\sum_k\mathbb{P}(\tau=k)\mathbb{P}(\|R_k\|>v)\leq
@@ -971,7 +971,7 @@ $\mathbb{E}_\delta\delta_jZ_\delta(w)=\Lambda_Z(\delta_jw)=by_j(w)$.
 
 Let $n\geq1$. A *frame* of length $r$ in $V_n$ is a linearly independent tuple
 $U=(u_1,\dots,u_r)$ in $V_n$. For $H\in\mathrm{GL}(n,\mathbb{F}_2)$ let $H^{-t}$ be the inverse
-of its transpose, $HU=(Hu_1,\dots,Hu_r)$ and $H^{-t}U=(H^{-t}u_1,\dots,H^{-t}u_r)$; then
+of its transpose, $HU=(Hu_1,\dots,Hu_r)$, and $H^{-t}U=(H^{-t}u_1,\dots,H^{-t}u_r)$; then
 $Hu\cdot H^{-t}v=u\cdot v$ for $u,v\in V_n$.
 :::
 
@@ -1016,7 +1016,7 @@ Put $n'=n-2m$ and write $\chi(u,v)=(-1)^{u\cdot v}$.
 are $p\in L_2(V_n;G)$ and $q\in L_2(V_n;F^*)$ of norm at most one with
 $\gamma=\mathbb{E}_{u,v}\chi(u,v)q_v(Tp_u)\geq w_n(T)/2$. Let
 $\Omega=\mathrm{GL}(n,\mathbb{F}_2)\times V_n\times V_n$, $\widetilde G=L_2(\Omega;G)$,
-$\widetilde F=L_2(\Omega;F)$ and $\widetilde T=T_\Omega$; by {prf:ref}`lem-finite-sum-duality`
+$\widetilde F=L_2(\Omega;F)$, and $\widetilde T=T_\Omega$; by {prf:ref}`lem-finite-sum-duality`
 we regard $\widetilde F^*$ as $L_2(\Omega;F^*)$, and we write
 $\mathcal{B}(x,y)=\mathbb{E}_\omega y(\omega)(Tx(\omega))$. For $u,v\in V_n$ let
 
@@ -1037,21 +1037,21 @@ isometry of $\widetilde G$ and of $\widetilde F^*$ that preserves $\mathcal{B}$.
 $\Lambda(H)x_u=x_{Hu}$ and $\Lambda(H)y_v=y_{H^{-t}v}$, and $\Lambda$ is multiplicative:
 $\Lambda(H_1)\Lambda(H_2)=\Lambda(H_1H_2)$. By {prf:ref}`lem-walsh-norms-basic`(3)
 and {prf:ref}`lem-type-cotype-basic`, $w_j(\widetilde T)=w_j(T)$ for all $j$,
-$c_m(\widetilde G^*)\leq D_g$ and $c_m(\widetilde F)\leq D_f$.
+$c_m(\widetilde G^*)\leq D_g$, and $c_m(\widetilde F)\leq D_f$.
 
 *Equivariant lifts.* Fix a frame $U^0$ of length $m$, take lifts $P^0_\varepsilon$ of
 $(x_{u^0_i})_i$ by {prf:ref}`lem-moment-lifts`(1) in $\widetilde G$, and replace them by their
 averages over the stabiliser of $U^0$ under $\Lambda$; the moments $ax_{u^0_i}$ are fixed by the
 stabiliser, and the averaged lifts are invariant under it. For a frame $U=HU^0$ put
 $P_{U,\varepsilon}=\Lambda(H)P^0_\varepsilon$, which does not depend on the choice of $H$; then
-$P_{HU,\varepsilon}=\Lambda(H)P_{U,\varepsilon}$, $\|P_{U,\varepsilon}\|\leq1$ and
+$P_{HU,\varepsilon}=\Lambda(H)P_{U,\varepsilon}$, $\|P_{U,\varepsilon}\|\leq1$, and
 $\mathbb{E}_\varepsilon\varepsilon_iP_{U,\varepsilon}=ax_{u_i}$. In the same way
 {prf:ref}`lem-moment-lifts`(2) gives $Z_{V,\delta}$ in the unit ball of $\widetilde F^*$ for
 frames $V$ of length $m$, with $Z_{H^{-t}V,\delta}=\Lambda(H)Z_{V,\delta}$ and
 $\mathbb{E}_\delta\delta_jZ_{V,\delta}=by_{v_j}$; the group acts transitively on frames of a given
 length by {prf:ref}`lem-binary-frames`. By invariance of $\mathcal{B}$ and
 {prf:ref}`lem-binary-frames`, there are functions $\Phi(S,\varepsilon,\delta)$,
-$\phi(s,\varepsilon)$ and $\psi(t,\delta)$ of sign matrices $S$ and sign vectors $s,t$ such that
+$\phi(s,\varepsilon)$, and $\psi(t,\delta)$ of sign matrices $S$ and sign vectors $s,t$ such that
 $\mathcal{B}(P_{U,\varepsilon},Z_{V,\delta})=\Phi(S,\varepsilon,\delta)$ for frames with
 $S_{ij}=\chi(u_i,v_j)$, $\mathcal{B}(P_{U,\varepsilon},y_v)=\phi(s,\varepsilon)$ for $v\neq0$ and
 $s_i=\chi(u_i,v)$, and $\mathcal{B}(x_u,Z_{V,\delta})=\psi(t,\delta)$ for $u\neq0$ and
@@ -1067,10 +1067,10 @@ $$
 $$
 
 *Odd parts.* We show that the odd parts of $\Phi(\cdot,\varepsilon,\delta)$,
-$\phi(\cdot,\varepsilon)$ and $\psi(\cdot,\delta)$ are bounded by $w_{n'}(T)$. Write
-$V_n=V_{n'}\times\mathbb{F}_2^m\times\mathbb{F}_2^m$, fix $S_0=((-1)^{D_{ij}})$ and let
+$\phi(\cdot,\varepsilon)$, and $\psi(\cdot,\delta)$ are bounded by $w_{n'}(T)$. Write
+$V_n=V_{n'}\times\mathbb{F}_2^m\times\mathbb{F}_2^m$, fix $S_0=((-1)^{D_{ij}})$, and let
 $\mathbf{1}$ be the vector of ones. For $u,v\in V_{n'}$ the tuples $U(u)_i=(u,e_i,0)$,
-$V^+(v)_j=(v,D_{:,j},e_j)$ and $V^-(v)_j=(v,D_{:,j}+\mathbf{1},e_j)$ are frames with sign
+$V^+(v)_j=(v,D_{:,j},e_j)$, and $V^-(v)_j=(v,D_{:,j}+\mathbf{1},e_j)$ are frames with sign
 matrices $\chi(u,v)S_0$ and $-\chi(u,v)S_0$. Hence the families $P_{U(u),\varepsilon}$ and
 $\frac12(Z_{V^+(v),\delta}-Z_{V^-(v),\delta})$, in the unit balls, have pairing
 
@@ -1135,7 +1135,7 @@ $|\widehat h(P)|\geq2^{-m^2}\gamma$.
 *Walsh factors.* Choose binary $m\times k$ matrices $I'$ and $J'$ with $I'^tPJ'$ the
 identity, for instance from an invertible $k\times k$ submatrix of $P$. For
 $\zeta=(\zeta_1,\dots,\zeta_k)$ and $\eta=(\eta_1,\dots,\eta_k)$ in $V_{n'}^k=V_{kn'}$ let
-$u_i'=\sum_lI'_{il}\zeta_l$, $v_j'=\sum_lJ'_{jl}\eta_l$, $U_i=(u'_i,e_i,0)$ and, for binary
+$u_i'=\sum_lI'_{il}\zeta_l$, $v_j'=\sum_lJ'_{jl}\eta_l$, $U_i=(u'_i,e_i,0)$, and, for binary
 $m\times m$ matrices $D$, $V(D)_j=(v_j',D_{:,j},e_j)$; these are frames with sign matrix
 $((-1)^{u_i'\cdot v_j'+D_{ij}})$. Translating the uniform variable $D$ by $(u_i'\cdot v_j')$,
 
@@ -1145,7 +1145,7 @@ $$
 $$
 
 The two vectors lie in the unit balls and depend on $\zeta$ and on $\eta$ only. By
-{prf:ref}`lem-walsh-norms-basic`(2), (3) and (5),
+{prf:ref}`lem-walsh-norms-basic`(2), (3), and (5),
 $w_{2n'}(T)\geq w_{kn'}(T)=w_{kn'}(\widetilde T)\geq|\widehat h(P)|\geq2^{-m^2}\gamma\geq
 2^{-m^2-1}w_n(T)$.
 :::
@@ -1153,7 +1153,7 @@ $w_{2n'}(T)\geq w_{kn'}(T)=w_{kn'}(\widetilde T)\geq|\widehat h(P)|\geq2^{-m^2}\
 :::{prf:lemma} Halving of the Walsh norms
 :label: lem-finite-rank-half-drop
 
-Let $m$, $D_g$, $D_f$, $a$ and $b$ satisfy the hypotheses of {prf:ref}`lem-walsh-growth`, let
+Let $m$, $D_g$, $D_f$, $a$, and $b$ satisfy the hypotheses of {prf:ref}`lem-walsh-growth`, let
 $K_0>m^2+1$ be an integer and $n_0=4m(K_0+2)+2$. Let $G$ and $F$ be real Banach spaces with
 $c_m(G^*)\leq D_g$ and $c_m(F)\leq D_f$, and $T\colon G\to F$ an operator of finite rank. Then
 $w_n(T)\leq\frac12w_{n-2m}(T)$ for every $n\geq n_0$.
@@ -1176,7 +1176,7 @@ as $i\to\infty$.
 :::{prf:proposition} Uniform decay of the Walsh norms
 :label: prop-finite-rank-walsh-decay
 
-Let $m$, $D_g$, $D_f$, $a$ and $b$ satisfy the hypotheses of {prf:ref}`lem-walsh-growth`, let
+Let $m$, $D_g$, $D_f$, $a$, and $b$ satisfy the hypotheses of {prf:ref}`lem-walsh-growth`, let
 $n_0=4m(m^2+4)+2$, and let $\rho_N=1$ for $N<n_0$ and
 $\rho_N=2^{-\lfloor(N-n_0)/(2m)\rfloor}$ for $N\geq n_0$. Let $G$ and $F$ be real Banach spaces with
 $c_m(G^*)\leq D_g$ and $c_m(F)\leq D_f$, and let $T\colon G\to F$ be an operator-norm limit of
@@ -1199,8 +1199,8 @@ of finite rank, {prf:ref}`lem-walsh-norms-basic`(4) gives $w_N(T)=\lim_lw_N(T_l)
 
 Let $m\geq1$, $\Delta\geq1$, and let $X$ be a real Banach space with $c_m(X^*)\leq\Delta$. For every
 nonzero finite-dimensional subspace $E$ of $X$ there are a Banach space $G$, an injective
-compact operator $J\colon G\to X$ and an operator $\iota\colon E\to G$ with $\|\iota\|\leq1$,
-$J\iota x=x$ for $x\in E$, $\|J\|\leq2$ and $c_m(G^*)\leq12\Delta$.
+compact operator $J\colon G\to X$, and an operator $\iota\colon E\to G$ with $\|\iota\|\leq1$,
+$J\iota x=x$ for $x\in E$, $\|J\|\leq2$, and $c_m(G^*)\leq12\Delta$.
 :::
 
 :::{prf:proof}
@@ -1263,7 +1263,7 @@ $m^{1/t}\geq2211840H(\log_2m)^3$. Then $w_s(X)\leq1/2$ for $s=4m^3+20m+2$.
 Put $C_F=C_q(X)$ and $C_Y=C_r(X^*)$. Since $X^*\neq0$ by
 {prf:ref}`cor-norming-functionals`, both constants are at least $1$ by
 {prf:ref}`lem-type-cotype-basic`. Let $D_f=C_Fm^{1/2-1/q}$,
-$\Delta=C_Ym^{1/2-1/r}$ and $D_g=12\Delta$; by {prf:ref}`lem-type-cotype-basic`,
+$\Delta=C_Ym^{1/2-1/r}$, and $D_g=12\Delta$; by {prf:ref}`lem-type-cotype-basic`,
 $c_m(X)\leq D_f$ and $c_m(X^*)\leq\Delta$. Define $a$ and $b$ as in
 {prf:ref}`lem-walsh-growth`. Then $ma=m^{1/r}/(576C_Y)$ and $mb=m^{1/q}/(48C_F)$, so
 
@@ -1271,11 +1271,11 @@ $$
 \min\{ma,mb\}\geq\frac{m^{1/t}}{576H}\geq3840(\log_2m)^3.
 $$
 
-For $m\geq16$, $d=\lceil2\log_2m\rceil$ satisfies $4\leq d<m$, $d\leq\frac94\log_2m$ and
+For $m\geq16$, $d=\lceil2\log_2m\rceil$ satisfies $4\leq d<m$, $d\leq\frac94\log_2m$, and
 $d+1\leq\frac52\log_2m$, so $80d(d+1)^2\leq3840(\log_2m)^3$. Thus the hypotheses of
 {prf:ref}`lem-walsh-growth` hold.
 
-Let $N\geq0$ and $x\in L_2(V_N;X)$ nonzero, and let $E$ be the span of its values. Let $G$, $J$
+Let $N\geq0$ and $x\in L_2(V_N;X)$ nonzero, and let $E$ be the span of its values. Let $G$, $J$,
 and $\iota$ be given by {prf:ref}`lem-compact-domain`, so that $c_m(G^*)\leq D_g$. By the
 approximation property $J$ is an operator-norm limit of operators of finite rank, and
 {prf:ref}`prop-finite-rank-walsh-decay` gives $w_N(J)\leq2\rho_N$. With $z(u)=\iota x(u)$,
@@ -1286,7 +1286,7 @@ $w_N(X)\leq2\rho_N$. For $N=s=n_0+4m$, where $n_0=4m(m^2+4)+2$, $\rho_s=1/4$.
 :::{prf:proposition} A polynomial scale under cotype
 :label: prop-cotype-walsh-scale
 
-Let $2\leq q,r<\infty$, $t=\max\{q,r\}$, $B_t=2211840(6t/(e\log2))^3$ and $D_t=48B_t^{6t}$. Let
+Let $2\leq q,r<\infty$, $t=\max\{q,r\}$, $B_t=2211840(6t/(e\log2))^3$, and $D_t=48B_t^{6t}$. Let
 $X$ be a nonzero real Banach space with the approximation property such that
 $H=C_q(X)C_r(X^*)<\infty$, and let $m=\lceil(\max\{16,B_tH\})^{2t}\rceil$ and $s=4m^3+20m+2$.
 Then $w_s(X)\leq1/2$ and $s\leq D_tH^{6t}$.
@@ -1319,7 +1319,7 @@ property; these include the spaces with a Schauder basis ([](#sec-schauder-bases
 :::{prf:theorem} $K$-convexity from cotype of $X$ and $X^*$
 :label: thm-cotype-k-convexity
 
-Let $2\leq q,r<\infty$, $t=\max\{q,r\}$, $B_t=2211840(6t/(e\log2))^3$, $D_t=48B_t^{6t}$ and
+Let $2\leq q,r<\infty$, $t=\max\{q,r\}$, $B_t=2211840(6t/(e\log2))^3$, $D_t=48B_t^{6t}$, and
 $A_t=9000D_t(\log(6000D_t^2)+12t)$. Let $X$ be a nonzero real Banach space with the
 approximation property such that $H=C_q(X)C_r(X^*)<\infty$. Then
 
@@ -1328,7 +1328,7 @@ K(X)\leq A_tH^{6t}(1+\log H)\leq A_tH^{6t+1};
 $$
 
 in particular $X$ is $K$-convex, with $K(X)$ bounded by a constant
-depending only on $q$, $r$, $C_q(X)$ and $C_r(X^*)$.
+depending only on $q$, $r$, $C_q(X)$, and $C_r(X^*)$.
 :::
 
 :::{prf:proof}
@@ -1351,9 +1351,9 @@ $H=C_q(X)C_r(X^*)<\infty$ satisfies $K(X)\leq A_t'H^{3t}(\log(2H))^{9t+1}$.
 :::
 
 :::{prf:proof}
-Let $L_H=\log(2H)\geq\log2$, $C_t=(100t)^6$ and $m=\lceil(C_tHL_H^3)^t\rceil$; then $H\geq1$,
-$C_tHL_H^3>16$ and $m\leq2(C_tHL_H^3)^t$. Since $\log C_t\leq20t$ for $t\geq2$, $\log H\leq L_H$,
-$\log L_H\leq L_H$ and $\log2\leq L_H$,
+Let $L_H=\log(2H)\geq\log2$, $C_t=(100t)^6$, and $m=\lceil(C_tHL_H^3)^t\rceil$; then $H\geq1$,
+$C_tHL_H^3>16$, and $m\leq2(C_tHL_H^3)^t$. Since $\log C_t\leq20t$ for $t\geq2$, $\log H\leq L_H$,
+$\log L_H\leq L_H$, and $\log2\leq L_H$,
 
 $$
 \log_2m\leq\frac{\log2+t(20t+4L_H)}{\log2}\leq\frac{1+20t^2/\log2+4t}{\log2}L_H\leq50t^2L_H,
@@ -1374,7 +1374,7 @@ that are summable to the power $\max\{p,2\}$ {cite:p}`Orlicz1933`, which is a st
 cotype. The general notions arose in the early 1970s, in work of Rosenthal and Maurey on the
 factorisation of operators through $L^p$ and of Hoffmann-Jørgensen on sums of independent random
 vectors {cite:p}`HoffmannJorgensen1974`; the story is told in Section 1 of {cite}`Maurey2003`.
-Beck, Giesy and James had studied before that the spaces that do not contain $\ell_1^n$
+Beck, Giesy, and James had studied before that the spaces that do not contain $\ell_1^n$
 uniformly. Pisier proved in 1973 that they are the spaces of type $p$ for some $p>1$
 {cite:p}`Pisier1973`.
 
@@ -1398,9 +1398,9 @@ only on $s$ (Theorem 3.10, p. 136 of {cite}`Hinrichs1999`).
 The restriction in the theorem of Pisier was removed, for spaces with the approximation
 property, in a preprint of OpenAI of 2026, with a bound for $K(X)$ that depends only on the
 exponents and the cotype constants (Theorem 1.1 and Corollary 1.2 of {cite}`OpenAI2026`). The
-moment lifts, the growth of Walsh norms and the factorisation through a compact operator are
+moment lifts, the growth of Walsh norms, and the factorisation through a compact operator are
 from this preprint. Its version of {prf:ref}`lem-rank-two-coefficient` has an unspecified
-positive lower bound depending only on $m$, $a$ and $b$, and the proof given here adapts its
+positive lower bound depending only on $m$, $a$, and $b$, and the proof given here adapts its
 argument (Lemma 3.1 of {cite}`OpenAI2026`). A preprint of Lupini of the same year makes this
 coefficient estimate effective (Lemma 3.1 of {cite}`LupiniKConvexity2026`) and proves the
 polynomial bounds for $K(X)$ in {prf:ref}`thm-walsh-k-convexity` and

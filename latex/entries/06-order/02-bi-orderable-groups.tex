@@ -2,9 +2,9 @@
 
 A bi-order is a total order invariant under multiplication on both sides. The
 groups admitting one are restricted in their algebra: they have no torsion, no
-generalised torsion and unique roots. Orderability is a local property, decided
+generalised torsion, and unique roots. Orderability is a local property, decided
 by finite sets of elements, so that the torsion-free abelian groups, the
-torsion-free nilpotent groups and the free groups are all bi-orderable.
+torsion-free nilpotent groups, and the free groups are all bi-orderable.
 The last subsection treats Chehata's group, a bi-orderable group that is simple, and
 determines its bi-orders.
 
@@ -24,7 +24,7 @@ ordered groups.
 \source{\cite[Theorem~1.24 and Problem~1.26]{ClayRolfsen2016}}
 A group $G$ is bi-orderable if and only if it has a subset $P$ such that
 $PP\subseteq P$, $gPg^{-1}\subseteq P$ for all $g\in G$, and every $g\in G$
-satisfies exactly one of $g=1$, $g\in P$ and $g^{-1}\in P$. The bi-order is then
+satisfies exactly one of $g=1$, $g\in P$, and $g^{-1}\in P$. The bi-order is then
 $g<h$ if and only if $g^{-1}h\in P$, and $P=\{g : g>1\}$ is its positive cone.
 \end{proposition}
 
@@ -246,7 +246,7 @@ $(\mathbb{R},+)$ with $\Lambda_{\mathbb{R}}=\mathbb{R}$.
 \uses{def:chehata-group, def:bi-order}
 \source{\cite[Section~1 and Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$. For $f\in C_F$ with $f\neq1$,
-let $\operatorname{supp}(f)=\{x : f(x)\neq x\}$, $a(f)=\inf\operatorname{supp}(f)$
+let $\operatorname{supp}(f)=\{x : f(x)\neq x\}$, $a(f)=\inf\operatorname{supp}(f)$,
 and $b(f)=\sup\operatorname{supp}(f)$, and let
 \[
 \ell(f)=\log f'_+(a(f)),\qquad r(f)=\log f'_-(b(f))
@@ -291,7 +291,7 @@ $C_F((c,d))$ is simple.
 \uses{def:chehata-group}
 \source{\cite[Lemma~2.1]{LupiniChehata2026}; \cite[Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$, let $c<d$ lie in
-$F\cap[0,1]$ and let $J=(c,d)$.
+$F\cap[0,1]$, and let $J=(c,d)$.
 \begin{enumerate}
 \item If $x_1<\dots<x_n$ and $y_1<\dots<y_n$ lie in $J\cap F$, then some
 $g\in C_F(J)$ satisfies $g(x_i)=y_i$ for every $i$.
@@ -407,7 +407,7 @@ for $h'=g^{-1}$ and $k'=h^{-1}$.
 Let $F$ be an ordered subfield of $\mathbb{R}$ and $\prec$ a bi-order of
 $\Lambda_F$. Each of $P_{L,\prec}$ and $P_{R,\prec}$ is the positive cone of a
 bi-order of $C_F$: it is closed under products and under conjugation by
-$C_F$, and every $g\in C_F$ satisfies exactly one of $g=1$, $g\in P$ and
+$C_F$, and every $g\in C_F$ satisfies exactly one of $g=1$, $g\in P$, and
 $g^{-1}\in P$.
 \end{lemma}
 
@@ -447,7 +447,7 @@ Fix $a\in(0,1)\cap F$. Since each $a(x_i)$ lies in $F$, by
 Lemma~\ref{lem:chehata-endpoint-invariance}, Lemma~\ref{lem:chehata-interpolation}
 gives conjugates $y_i=h_ix_ih_i^{-1}$ with $a(y_i)=a$, and
 $\ell(y_i)=\ell(x_i)$. Put $f=y_1$ and $W=y_1\cdots y_n$. Each $y_i$ is the
-identity to the left of $a$, fixes $a$ and is affine just to its right; the
+identity to the left of $a$, fixes $a$, and is affine just to its right; the
 product of their slopes there is $\exp\bigl(\sum_i\ell(x_i)\bigr)=1$, so $W$
 is the identity on $(-\infty,a+\varepsilon)$ for some $\varepsilon>0$. The
 slope $\rho=f'_+(a)$ differs from $1$. Shrinking $\varepsilon$, we may assume
@@ -455,7 +455,7 @@ that $f(x)=a+\rho(x-a)$ on $[a,a+\varepsilon)$; choose $c<d$ in $F$ with
 $[c,d]$ and $f([c,d])$ disjoint and contained in $(a,a+\varepsilon)$ (take
 $c$ close to $a$ and $d$ close to $c$). For $t\in F$ with $t>0$ and $t\neq1$,
 let $k$ be the identity outside $(c,d)$, of slope $t$ on
-$[c,c+(d-c)/(t+1)]$ and of slope $t^{-1}$ on the rest of $[c,d]$; it is a
+$[c,c+(d-c)/(t+1)]$, and of slope $t^{-1}$ on the rest of $[c,d]$; it is a
 one-bump map in $C_F$ with $k'_+(c)=t$. Replacing only the first conjugator,
 \[
 W'=(kfk^{-1})y_2\cdots y_n=k\,(fk^{-1}f^{-1})\,W ,
@@ -483,10 +483,10 @@ Let $F$ be an ordered subfield of $\mathbb{R}$, let $u,v\in C_F$ be such that
 the first bump of $u$ and the last bump of $v$ are right-moving, and let
 $\alpha<\zeta$ lie in $(0,1)\cap F$. There are conjugates $U$ of $u$ and $V$
 of $v$ by elements of $C_F$ such that $VU$ is a right-moving one-bump map with
-support $(\alpha,\zeta)$, $\ell(VU)=\ell(u)$ and $r(VU)=r(v)$. If instead the
+support $(\alpha,\zeta)$, $\ell(VU)=\ell(u)$, and $r(VU)=r(v)$. If instead the
 first bump of $u$ and the last bump of $v$ are left-moving, there are such
 conjugates with $UV$ a left-moving one-bump map with support
-$(\alpha,\zeta)$, $\ell(UV)=\ell(u)$ and $r(UV)=r(v)$.
+$(\alpha,\zeta)$, $\ell(UV)=\ell(u)$, and $r(UV)=r(v)$.
 \end{lemma}
 
 \begin{proof}
@@ -655,7 +655,7 @@ and $u=vw\in\mathcal{K}_f^{60}$.
 \source{\cite[Section~4, equation~(15), and the proof of Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$, let $f\in C_F$ be a
 right-moving one-bump map with support $(a,b)$, let $x_0\in(a,b)\cap F$, let
-$L\geq1$ and $X_j=f^{Lj}(x_0)$ for $j\in\mathbb{Z}$. If $u\in C_F((a,b))$
+$L\geq1$, and $X_j=f^{Lj}(x_0)$ for $j\in\mathbb{Z}$. If $u\in C_F((a,b))$
 satisfies $X_{j-1}<u(X_j)<X_{j+1}$ for every $j$, then
 $u\in\mathcal{K}_f^{60L}$.
 \end{corollary}
@@ -755,9 +755,9 @@ since $\log2\in\Lambda_F$. Fix $a<b$ in $(0,1)\cap F$. By part (3) of
 Lemma~\ref{lem:chehata-endpoint-invariance}, the first bump of $u_+$ and the
 last bump of $v_-$ are right-moving, and the first bump of $u_-$ and the last
 bump of $v_+$ are left-moving. Lemma~\ref{lem:chehata-bridge} gives a
-right-moving one-bump map $p\in S$ with support $(a,b)$, $\ell(p)=\log2$ and
+right-moving one-bump map $p\in S$ with support $(a,b)$, $\ell(p)=\log2$, and
 $r(p)=-\log2$, and a left-moving one-bump map $q\in S$ with support $(a,b)$,
-$\ell(q)=-\log2$ and $r(q)=\log2$. Then $p$ and $q^{-1}$ are right-moving
+$\ell(q)=-\log2$, and $r(q)=\log2$. Then $p$ and $q^{-1}$ are right-moving
 one-bump maps with support $(a,b)$ and the same endpoint slopes $2$ and
 $1/2$, so Theorem~\ref{thm:chehata-absorption} gives
 $q^{-m}\in\Gamma_m(p)\subseteq\mathcal{N}_F(\{p\})\subseteq S$ for some $m$.
@@ -770,7 +770,7 @@ As $q^m\in S$, we get $1=q^mq^{-m}\in S$.
 Let $F$ be an ordered subfield of $\mathbb{R}$.
 \begin{enumerate}
 \item If $P\subseteq C_F$ satisfies $PP\subseteq P$, $hPh^{-1}\subseteq P$
-for all $h\in C_F$ and $1\notin P$, then there is a bi-order $\prec$ of
+for all $h\in C_F$, and $1\notin P$, then there is a bi-order $\prec$ of
 $\Lambda_F$ with $P\subseteq P_{L,\prec}$ or $P\subseteq P_{R,\prec}$.
 \item The positive cones of the bi-orders of $C_F$ are exactly the sets
 $P_{L,\prec}$ and $P_{R,\prec}$, for $\prec$ a bi-order of $\Lambda_F$;
@@ -916,7 +916,7 @@ statement of Theorem~\ref{thm:central-series} to \v{S}imbireva \cite{Simbireva19
 upper central series, as in Corollary~\ref{cor:nilpotent-bi-orderable}. That powers commute only when
 the elements do is Neumann's as well \cite[Chapter~III, Proposition~10]{Fuchs1963}. The theorem on free
 groups goes back to three authors \cite[Chapter~IV, Section~2]{Fuchs1963}: Birkhoff, who noted it in a
-review, Iwasawa \cite{Iwasawa1948} and Neumann \cite{Neumann1949}. It rests on the work of Magnus
+review, Iwasawa \cite{Iwasawa1948}, and Neumann \cite{Neumann1949}. It rests on the work of Magnus
 \cite{Magnus1935} and Witt \cite{Witt1937} on the lower central series of a free group. Magnus had
 embedded the free group into the units of a ring of power series, and Clay and Rolfsen follow this
 embedding for the explicit order of Remark~\ref{rem:magnus-order} \cite[Section~3.2]{ClayRolfsen2016}.
@@ -939,7 +939,7 @@ algebraically simple ordered group, at a time when no such group was known
 and from a theorem of Gal and Gismatullin on groups with a proximal action on a linearly ordered set.
 They note that the theorem applies to Chehata's groups, whose action they call doubly transitive
 \cite[Theorem~3.1 and Remark~3.5]{GalGismatullin2017}. Whether Chehata's group is an O*-group is
-Problem~3.22 of the list of Bludov, Glass, Kopytov and Medvedev
+Problem~3.22 of the list of Bludov, Glass, Kopytov, and Medvedev
 \cite[p.~17]{BludovGlassKopytovMedvedev2009}. Lupini answers the question for the real field and for its
 subfields in a preprint that has not been refereed \cite{LupiniChehata2026}. The results of
 Section~\ref{sec:chehata-group}, apart from Theorem~\ref{thm:chehata-simple} and

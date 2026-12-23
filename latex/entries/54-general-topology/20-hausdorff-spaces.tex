@@ -11,7 +11,7 @@ neighbourhoods with disjoint closures. Every space has a largest Hausdorff quoti
 (Theorem~\ref{thm:hausdorff-quotient}).
 
 Inseparable
-points and $T_0$, $T_1$ and $R_0$ spaces are those of Page~\ref{sec:t0-t1-spaces}.
+points and $T_0$, $T_1$, and $R_0$ spaces are those of Page~\ref{sec:t0-t1-spaces}.
 
 \begin{definition}[Separation by neighbourhoods]\label{def:separated-by-neighbourhoods}
 \uses{def:neighbourhood}
@@ -57,7 +57,7 @@ open sets that contain $A\cup B$ and $C$.
 $f^{-1}(V)$ are disjoint open sets that contain $f^{-1}(A)$ and $f^{-1}(B)$.
 \end{proof}
 
-\begin{definition}[Hausdorff, $R_1$ and $T_{2\frac12}$ spaces]\label{def:hausdorff-space}
+\begin{definition}[Hausdorff, $R_1$, and $T_{2\frac12}$ spaces]\label{def:hausdorff-space}
 \uses{def:neighbourhood, def:interior-closure, def:specialisation}
 \source{\cite[Chapter~I, \S8, no.~1, Definition~1]{Bourbaki1989};
   \cite[Definition~13.5]{Willard1970}; \cite[pp.~889--890]{Davis1961};
@@ -133,13 +133,13 @@ and $y$.
 \begin{proposition}[Uniqueness of limits]\label{prop:unique-limits}
 \uses{def:hausdorff-space, def:filter-convergence, def:specialisation, def:product-topology, def:ultrafilter}
 Let $I$ be a set, $\mathcal{F}$ a filter on $I$, $X$ a topological space,
-$f,g\colon I\to X$ maps and $a,b\in X$.
+$f,g\colon I\to X$ maps, and $a,b\in X$.
 \begin{enumerate}
-\item If $X$ is a Hausdorff space, $\mathcal{F}$ is proper and $f$ has limits $a$ and $b$
+\item If $X$ is a Hausdorff space, $\mathcal{F}$ is proper, and $f$ has limits $a$ and $b$
   along $\mathcal{F}$, then $a=b$. More generally, if $X$ is a Hausdorff space, $f$ has
-  limit $a$ and $g$ has limit $b$ along $\mathcal{F}$, and every $M\in\mathcal{F}$ contains
+  limit $a$, and $g$ has limit $b$ along $\mathcal{F}$, and every $M\in\mathcal{F}$ contains
   an $i$ with $f(i)=g(i)$, then $a=b$.
-\item If $X$ is an $R_1$ space, $\mathcal{F}$ is proper and $f$ has limits $a$ and $b$
+\item If $X$ is an $R_1$ space, $\mathcal{F}$ is proper, and $f$ has limits $a$ and $b$
   along $\mathcal{F}$, then $a$ and $b$ are inseparable.
 \item If $X$ is an $R_1$ space, the set of the pairs $(x,y)$ of inseparable points is
   closed in $X\times X$.
@@ -169,7 +169,7 @@ complement of the set is open by Proposition~\ref{prop:product-topology}.
   \cite[Chapter~I, \S8, no.~1, Corollary~1 to Proposition~2]{Bourbaki1989};
   \cite[Chapter~I, \S8, no.~1, Corollary~2 to Proposition~2]{Bourbaki1989};
   \cite[Exercise~1.5.C]{Engelking1989}; \cite[Problem~15D.1]{Willard1970}}
-Let $X$ be a topological space, $Y$ a Hausdorff space and $f,g\colon X\to Y$ maps.
+Let $X$ be a topological space, $Y$ a Hausdorff space, and $f,g\colon X\to Y$ maps.
 \begin{enumerate}
 \item If $f$ and $g$ are continuous, the set $\{x\in X:f(x)=g(x)\}$ is closed in $X$. If $A\subseteq X$ is closed and $f$ and $g$ are
   continuous on $A$, then $\{x\in A:f(x)=g(x)\}$ is closed in $X$.
@@ -304,7 +304,7 @@ of the diagonal of $Y$ is the set in the statement, and
 Theorem~\ref{thm:hausdorff-criteria} applies.
 
 (2) Let $\pi\colon X\to X_0$ be the canonical map onto the separation quotient. It is
-inducing, surjective and open, and $X_0$ is a $T_0$ space
+inducing, surjective, and open, and $X_0$ is a $T_0$ space
 (Theorem~\ref{thm:separation-quotient}). If $X_0$ is Hausdorff, then $X$ is $R_1$ by
 Proposition~\ref{prop:hausdorff-permanence}. Conversely, let $X$ be $R_1$ and
 $\pi(x)\neq\pi(y)$. Then $x$ and $y$ are not inseparable, so they have disjoint open
@@ -371,7 +371,7 @@ constructed by Alexandroff in 1939 \cite{Alexandroff1939}, and in another way by
 \cite[p.~302]{HerrlichStrecker1997}.
 
 The text follows Bourbaki \cite[Chapter~I, \S8]{Bourbaki1989}, where the Hausdorff spaces are also
-called separated, and Willard's book \cite[Section~13]{Willard1970}. The equivalence of (a), (b) and
+called separated, and Willard's book \cite[Section~13]{Willard1970}. The equivalence of (a), (b), and
 (d) in Theorem~\ref{thm:hausdorff-criteria} is proved by Bourbaki \cite[Chapter~I, \S8, no.~1,
 Proposition~1]{Bourbaki1989} and by Willard \cite[Theorem~13.7]{Willard1970}. The existence of a
 Hausdorff space with the universal property of Theorem~\ref{thm:hausdorff-quotient} is an exercise
@@ -383,7 +383,7 @@ $R_1$ is stated as in Mathlib.
 
 The statements are formalised in Mathlib, in the files
 \texttt{Topology/Separation/SeparatedNhds.lean},
-\texttt{Topology/Separation/Basic.lean} and
+\texttt{Topology/Separation/Basic.lean}, and
 \texttt{Topology/Separation/Hausdorff.lean}, by Johannes Hölzl and Mario Carneiro, with
 the definition of $T_{2\frac12}$ spaces in \texttt{Topology/Separation/Regular.lean}, by
 the same authors.

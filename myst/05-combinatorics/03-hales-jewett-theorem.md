@@ -5,14 +5,14 @@ The Hales–Jewett theorem says that, whenever the words of a given length over 
 are coloured with a given number of colours, all words of some combinatorial line have the same
 colour, provided that the words are long enough. A combinatorial line consists of the words that are
 obtained from a pattern such as $1v3v$ when each letter of the alphabet is written in the places of
-the variable $v$; for the alphabet $\{1,2,3\}$ these are the words $1131$, $1232$ and $1333$. The words
+the variable $v$; for the alphabet $\{1,2,3\}$ these are the words $1131$, $1232$, and $1333$. The words
 of length two over this alphabet are the squares of the board of noughts and crosses, and the
-combinatorial lines are the rows, the columns and one of the two diagonals. The theorem implies van der
+combinatorial lines are the rows, the columns, and one of the two diagonals. The theorem implies van der
 Waerden's theorem on arithmetic progressions.
 
 This page contains the following statements.
 
-* {prf:ref}`def-combinatorial-line`: variable words, combinatorial lines and combinatorial
+* {prf:ref}`def-combinatorial-line`: variable words, combinatorial lines, and combinatorial
   subspaces.
 * {prf:ref}`ex-combinatorial-lines`: the lines of the plane over three letters, and the number of
   lines in general.
@@ -39,7 +39,7 @@ $A^I\times A^{I'}$; in particular $A^{m+n}$ is identified with $A^m\times A^n$.
 :::{prf:definition} Combinatorial lines and subspaces
 :label: def-combinatorial-line
 
-Let $A$, $I$ and $J$ be sets with $A\cap J=\emptyset$. A *variable word* over $A$, with places $I$ and
+Let $A$, $I$, and $J$ be sets with $A\cap J=\emptyset$. A *variable word* over $A$, with places $I$ and
 variables $J$, is a map $w\colon I\to A\cup J$ such that every $j\in J$ is equal to $w(i)$ for at least one
 $i\in I$. For $x\in A^J$ let $w(x)\in A^I$ be the element that is obtained when $x_j$ is written in
 the places of each variable $j$, that is,
@@ -65,15 +65,15 @@ There are $(k+1)^n-k^n$ variable words of length $n$ in one variable $v$ over an
 letters, because $k^n$ of the maps from $\{1,\dots,n\}$ to $A\cup\{v\}$ do not take the value $v$. If
 $k\geq2$, different variable words have different lines
 ({prf:ref}`prop-combinatorial-lines`), so this is the number of the combinatorial lines of $A^n$.
-For $A=\{1,2,3\}$ and $n=2$ there are seven lines. The variable words $1v$, $2v$ and $3v$ and the variable
-words $v1$, $v2$ and $v3$ give the rows and the columns, and $vv$ gives the diagonal
+For $A=\{1,2,3\}$ and $n=2$ there are seven lines. The variable words $1v$, $2v$, and $3v$ and the variable
+words $v1$, $v2$, and $v3$ give the rows and the columns, and $vv$ gives the diagonal
 $\{11,22,33\}$. The other diagonal $\{13,22,31\}$ is not a combinatorial line.
 :::
 
 :::{prf:proposition} Basic properties of variable words
 :label: prop-combinatorial-lines
 
-Let $A$, $I$ and $J$ be sets with $A\cap J=\emptyset$, and let $w$ be a variable word over $A$ with places $I$
+Let $A$, $I$, and $J$ be sets with $A\cap J=\emptyset$, and let $w$ be a variable word over $A$ with places $I$
 and variables $J$.
 
 1. The map $x\mapsto w(x)$ from $A^J$ to $A^I$ is injective.
@@ -119,7 +119,7 @@ $A^N$ with $r$ colours there is a monochromatic combinatorial line of $A^N$.
 If $A$ has at most one element, take $n=1$: for every $N\geq1$ the variable word with $v$ in all places
 gives a line with at most one element. If $A$ is not empty, it suffices to find $n$ such that every
 colouring of $A^n$ with $r$ colours has a monochromatic combinatorial line. Indeed, let $N>n$, let
-$c$ be a colouring of $A^N$ with $r$ colours and let $b\in A^{N-n}$. If the line of $w$ is monochromatic
+$c$ be a colouring of $A^N$ with $r$ colours, and let $b\in A^{N-n}$. If the line of $w$ is monochromatic
 for the colouring $x\mapsto c(x,b)$ of $A^n$, the line $\{(w(a),b):a\in A\}$ is monochromatic for $c$
 ({prf:ref}`prop-combinatorial-lines`).
 
@@ -162,7 +162,7 @@ $s+1$ variable words are focused at $(u(z),f)$ for $c$.
 :::{prf:theorem} Multidimensional Hales–Jewett theorem
 :label: thm-hales-jewett-multidimensional
 
-Let $A$ be a finite set, $m\geq1$ and $r\geq1$. There is $n\geq1$ such that for every $N\geq n$ and every
+Let $A$ be a finite set, $m\geq1$, and $r\geq1$. There is $n\geq1$ such that for every $N\geq n$ and every
 colouring of $A^N$ with $r$ colours there is a monochromatic combinatorial subspace of $A^N$ of dimension
 $m$.
 :::
@@ -246,7 +246,7 @@ proposed in Göttingen, for a division of the positive integers into two sets, a
 proving the statement on finite intervals, as Hales and Jewett report (Section 2 of {cite}`HalesJewett1963`).
 
 Hales and Jewett found the theorem on words in 1963, in a paper on games in which the players try to occupy all points of
-a line {cite:p}`HalesJewett1963`. They derived from it {prf:ref}`cor-homothetic-copies`, the theorem of van der Waerden
+a line {cite:p}`HalesJewett1963`. They derived from it {prf:ref}`cor-homothetic-copies`, the theorem of van der Waerden,
 and the results of {prf:ref}`rem-noughts-and-crosses` on noughts and crosses. Their proof is by induction on the number
 of letters and, for a fixed alphabet, on the number of colours. Hindman and Strauss deduce the theorem from the algebra
 of the ultrafilters on the semigroup of all words (Corollary 14.8 of {cite}`HindmanStrauss2012`).
@@ -254,12 +254,12 @@ of the ultrafilters on the semigroup of all words (Corollary 14.8 of {cite}`Hind
 Combinatorial subspaces are also called parameter sets. They are due to Graham and Rothschild, whose theorem of 1971
 colours the subspaces of a given dimension in place of the words {cite:p}`GrahamRothschild1971`, as Prömel reports
 (Section 3.1 and Theorem 5.1 of {cite}`Promel2013`). {prf:ref}`thm-hales-jewett-multidimensional` is stated as in the book of
-Prömel (Theorem 4.2 of {cite}`Promel2013`), and the terminology for words is that of Dodos, Kanellopoulos and Tyros
+Prömel (Theorem 4.2 of {cite}`Promel2013`), and the terminology for words is that of Dodos, Kanellopoulos, and Tyros
 (Sections 1 and 2 of {cite}`DodosKanellopoulosTyros2014`).
 
 % formalisation-note
 
-The Hales–Jewett theorem, its version for subspaces and {prf:ref}`cor-homothetic-copies`, for
+The Hales–Jewett theorem, its version for subspaces, and {prf:ref}`cor-homothetic-copies`, for
 commutative monoids, are formalised in Mathlib, in the file
 `Mathlib/Combinatorics/HalesJewett.lean` by David Wärn, with a proof on the same lines. The second part
 of {prf:ref}`thm-van-der-waerden` follows from the corollary; the file lists the first part, for finite

@@ -23,9 +23,9 @@ $(\gamma\cdot\delta)(t)=\delta(2t-1)$ for $\frac12\le t\le1$.
 :::{prf:proposition} Operations on paths
 :label: prop-paths
 
-Let $X$ be a topological space, $S\subseteq X$ and $x,y,z\in S$.
+Let $X$ be a topological space, $S\subseteq X$, and $x,y,z\in S$.
 
-1. Constant maps, reverses of paths and concatenations of paths are paths. So the relation “$x$ is joined to $y$ in $S$” is an equivalence relation on $S$.
+1. Constant maps, reverses of paths, and concatenations of paths are paths. So the relation “$x$ is joined to $y$ in $S$” is an equivalence relation on $S$.
 1. If $f\colon X\to Y$ is a continuous map to a topological space and $\gamma$ is a path from $x$ to $y$, then $f\circ\gamma$ is a path from $f(x)$ to $f(y)$.
 1. If $x$ specialises to $y$, then $x$ is joined to $y$ in $S$.
 
@@ -37,7 +37,7 @@ $[0,\frac12]$ and $[\frac12,1]$, so it is continuous ({prf:ref}`prop-pasting`). 
 
 (2) Composites of continuous maps are continuous ({prf:ref}`prop-continuous-composition`).
 
-(3) Let $\gamma(t)=x$ for $0\le t<1$ and $\gamma(1)=y$. Every open set that contains $y$ contains $x$. So the inverse image of an open set under $\gamma$ is $\emptyset$, $[0,1)$ or
+(3) Let $\gamma(t)=x$ for $0\le t<1$ and $\gamma(1)=y$. Every open set that contains $y$ contains $x$. So the inverse image of an open set under $\gamma$ is $\emptyset$, $[0,1)$, or
 $[0,1]$, and $\gamma$ is continuous.
 :::
 
@@ -88,7 +88,7 @@ Let $X$ and $Y$ be topological spaces and $S\subseteq X$.
 :::
 
 :::{prf:proof}
-We may assume that $X=S$ in (1), (2) and (5). (1) Here $X=P(x)\subseteq C(x)$ for every $x\in X$ ({prf:ref}`prop-path-components`), so $X$ is connected
+We may assume that $X=S$ in (1), (2), and (5). (1) Here $X=P(x)\subseteq C(x)$ for every $x\in X$ ({prf:ref}`prop-path-components`), so $X$ is connected
 ({prf:ref}`prop-connected-components`(3)).
 
 (2) This follows from {prf:ref}`prop-paths`(2).
@@ -166,7 +166,7 @@ $C(x)\subseteq P(x)$ ({prf:ref}`prop-connected-subsets`(3)), and the other inclu
 :::{prf:proof}
 (1) An open embedding is a homeomorphism onto an open subspace, and for open subspaces the assertion follows from the definition.
 
-(2) Let $U\subseteq Y$ be open, $P$ a path component of $U$ and $x\in f^{-1}(P)$. The path component $K$ of $x$ in the open set $f^{-1}(U)$ is open ({prf:ref}`prop-locally-path-connected-criteria`), and $f(K)$ is a path-connected
+(2) Let $U\subseteq Y$ be open, $P$ a path component of $U$, and $x\in f^{-1}(P)$. The path component $K$ of $x$ in the open set $f^{-1}(U)$ is open ({prf:ref}`prop-locally-path-connected-criteria`), and $f(K)$ is a path-connected
 subset of $U$ ({prf:ref}`prop-path-connected-spaces`(2)) that contains $f(x)$. So $f(K)\subseteq P$ ({prf:ref}`prop-path-components`(1)) and $K\subseteq f^{-1}(P)$. So $f^{-1}(P)$ is open, and $P$ is open. So $Y$ satisfies condition (b) of
 {prf:ref}`prop-locally-path-connected-criteria`.
 
@@ -177,7 +177,7 @@ $\prod_{i\in I}U_i$ with $U_i$ a neighbourhood of $x_i$, and $U_i=X_i$ for $i$ o
 other $i$ let $V_i=X_i$. The set $\prod_{i\in I}V_i$ is a neighbourhood of $x$ ({prf:ref}`prop-product-topology`), it is contained in $U$, and it is path-connected ({prf:ref}`prop-path-connected-spaces`(4)).
 
 Conversely let $X$ be locally path-connected. A path-connected neighbourhood of a point of $X$ has the image $X_i$ in $X_i$ for all but finitely many $i$, so these $X_i$ are path-connected ({prf:ref}`prop-path-connected-spaces`(2)). Let $i\in I$,
-let $z\in X_i$ and let $W$ be a neighbourhood of $z$. Choose $x\in X$ with $x_i=z$. The inverse image of $W$ in $X$ contains a path-connected neighbourhood $V$ of $x$. The projection $X\to X_i$ is open
+let $z\in X_i$, and let $W$ be a neighbourhood of $z$. Choose $x\in X$ with $x_i=z$. The inverse image of $W$ in $X$ contains a path-connected neighbourhood $V$ of $x$. The projection $X\to X_i$ is open
 ({prf:ref}`prop-product-sections`), so the image of $V$ is a neighbourhood of $z$. It is contained in $W$, and it is path-connected.
 :::
 
@@ -213,7 +213,7 @@ continuous, so $f\circ g$ is a path, and $(f\circ g)^{-1}(U)$ is open. This set 
 (c) implies (a). Let $U\subseteq X$ be such that $f^{-1}(U)$ is open for every continuous map $f\colon\mathbb{R}^n\to X$ and every $n$. The map $r\colon\mathbb{R}^{n+1}\to\Delta^n$ that sends a point to the nearest point of the compact convex set
 $\Delta^n$ is continuous and the identity on $\Delta^n$. If $f\colon\Delta^n\to X$ is continuous, $(f\circ r)^{-1}(U)$ is open, and so is its intersection $f^{-1}(U)$ with $\Delta^n$ in $\Delta^n$. So $U$ is open by (c).
 
-(2) Let $X$ be delta-generated, $U\subseteq X$ open and $P$ a path component of $U$. Let $\gamma$ be a path in $X$ and $t\in\gamma^{-1}(P)$. Since $\gamma^{-1}(U)$ is open, $\gamma$ maps an interval $J$ that is a neighbourhood of $t$ in $[0,1]$ into $U$. All
+(2) Let $X$ be delta-generated, $U\subseteq X$ open, and $P$ a path component of $U$. Let $\gamma$ be a path in $X$ and $t\in\gamma^{-1}(P)$. Since $\gamma^{-1}(U)$ is open, $\gamma$ maps an interval $J$ that is a neighbourhood of $t$ in $[0,1]$ into $U$. All
 points of $\gamma(J)$ are joined to $\gamma(t)$ in $U$, so $J\subseteq\gamma^{-1}(P)$. So $\gamma^{-1}(P)$ is open for every $\gamma$, and $P$ is open by (1). So $X$ is locally path-connected
 ({prf:ref}`prop-locally-path-connected-criteria`). Let $F\subseteq X$ be sequentially closed and $\gamma$ a path. If a sequence $(t_n)$ in $\gamma^{-1}(F)$ converges to $t\in[0,1]$, then $(\gamma(t_n))$ converges to $\gamma(t)$, so
 $\gamma(t)\in F$. So $\gamma^{-1}(F)$ is closed, because the metric space $[0,1]$ is first countable ({prf:ref}`thm-first-countable-frechet`). So $\gamma^{-1}(X\setminus F)$ is open for every $\gamma$, and $F$ is closed by (1).
@@ -242,12 +242,12 @@ Mazurkiewicz gave a criterion in 1913 for bounded closed connected sets in $\mat
 two points are joined by an arc in the set, and the diameter of the arc tends to $0$ when the
 points approach each other {cite:p}`Mazurkiewicz1913`. That any two points of such an image are
 joined by an arc in it was proved by R. L. Moore in 1917 {cite:p}`MooreRL1917`, by Tietze
-{cite:p}`Tietze1919` and by Mazurkiewicz {cite:p}`Mazurkiewicz1920`, independently of one
+{cite:p}`Tietze1919`, and by Mazurkiewicz {cite:p}`Mazurkiewicz1920`, independently of one
 another.
 
 The delta-generated spaces go back to J. Smith, who proposed them for homotopy theory. Fajstrup
 and Rosický proved in 2008 that they form a locally presentable category
-{cite:p}`FajstrupRosicky2008`. Christensen, Sinnamon and Wu showed that they are the spaces that
+{cite:p}`FajstrupRosicky2008`. Christensen, Sinnamon, and Wu showed that they are the spaces that
 arise from diffeological spaces, and proved that they are locally path-connected and that
 locally path-connected first countable spaces are among them (Section 3.2 of
 {cite}`ChristensenSinnamonWu2014`); their definition is condition (c) of

@@ -9,7 +9,7 @@ This area of [ModernMath](#sec-modernmath) is the area 47-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat bounded linear operators between
 Banach spaces: invertibility and one-sided inverses, Fredholm operators and their index,
 and compact operators with the Fredholm alternative; and operators on Hilbert spaces: the
-adjoint, self-adjoint, normal, unitary and positive operators, projections, the spectral
+adjoint, self-adjoint, normal, unitary, and positive operators, projections, the spectral
 theorem in finite dimension and the mean ergodic theorem, and partially defined operators
 with their adjoints and closures. Permanent tags assigned in this area
 begin with K.
@@ -18,12 +18,12 @@ Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/47-XX/) shows the area
 with its sub-areas and subjects. *47Axx General theory of linear operators* treats
-[invertible operators, left and right inverses and the spectrum of an operator](#sec-invertible-operators),
+[invertible operators, left and right inverses, and the spectrum of an operator](#sec-invertible-operators),
 and [Fredholm operators](#sec-fredholm-operators), with Atkinson's
-theorem, the openness of the set of Fredholm operators and the stability and additivity
+theorem, the openness of the set of Fredholm operators, and the stability and additivity
 of the index. *47Bxx Special classes of linear
 operators* treats [compact operators](#sec-compact-operator-theory): the Riesz theory of
-$\lambda I-K$, the Fredholm alternative and the spectrum of a compact operator;
+$\lambda I-K$, the Fredholm alternative, and the spectrum of a compact operator;
 [bounded operators on Hilbert spaces, from the adjoint to the spectral theorem in finite
 dimension and the mean ergodic theorem](#sec-hilbert-space-operators); and
 [partially defined operators on Hilbert spaces, their adjoints and closures](#sec-unbounded-operators).
@@ -92,7 +92,7 @@ the pages give the details.
 The pages follow the books of Brezis {cite:p}`Brezis2011` and Davidson {cite:p}`Davidson2025`.
 Brezis works with real scalars. Davidson allows both fields, and takes complex scalars for the
 spectrum. The pages on operators on Hilbert spaces also follow the books of Rudin
-{cite:p}`Rudin1991`, Weidmann {cite:p}`Weidmann1980`, Schmüdgen {cite:p}`Schmudgen2012` and, in
+{cite:p}`Rudin1991`, Weidmann {cite:p}`Weidmann1980`, Schmüdgen {cite:p}`Schmudgen2012`, and, in
 finite dimension, Axler {cite:p}`Axler2015`.
 
 % formalisation-note

@@ -8,7 +8,7 @@ description: "Noncommutative algebra and associative rings, including modules, r
 This area of [ModernMath](#sec-modernmath) is the area 16-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat noncommutative rings and
 their modules: the structure of semisimple rings, von Neumann regular rings,
-division rings and central simple algebras, the Jacobson radical and primitive
+division rings, and central simple algebras, the Jacobson radical and primitive
 rings, chain conditions and rings of fractions, group rings and topological
 rings, and two generalisations of rings, near-rings and semirings. Permanent
 tags assigned in this area begin with C; items that already had a tag keep it.
@@ -22,16 +22,16 @@ subjects. *16Dxx Modules, bimodules and ideals in associative algebras* runs fro
 [the Jacobson density theorem](#sec-density). *16Exx Homological methods in associative
 algebras* characterises [regular rings by idempotents and by flatness](#sec-regular-rings),
 treats
-[the lattice of principal right ideals, von Neumann's coordinatisation theorem
+[the lattice of principal right ideals, von Neumann's coordinatisation theorem,
 and rank functions](#sec-principal-right-ideals),
-and treats [unit-regular rings, cancellation and the separativity
+and treats [unit-regular rings, cancellation, and the separativity
 problem](#sec-unit-regular).
 *16Kxx Division rings and semisimple Artin rings* proves that finite
 [division rings are commutative and determines the
 division algebras over the real numbers](#sec-division-rings),
 the double centraliser theorem and the theory of [maximal subfields](#sec-maximal-subfields),
 and treats
-[central simple algebras, the Skolem–Noether theorem and the Brauer
+[central simple algebras, the Skolem–Noether theorem, and the Brauer
 group](#sec-central-simple).
 *16Nxx Radicals and radical properties of associative rings* treats
 [the Jacobson radical and Nakayama's lemma](#sec-jacobson-radical) and
@@ -50,7 +50,7 @@ constant parts](#sec-near-rings),
 [distributively generated near-rings](#sec-dg-near-rings),
 [semirings and their conventions, idempotent and cancellative semirings, rings
 of differences](#sec-semirings),
-and [ideals, congruences and semimodules](#sec-semiring-ideals).
+and [ideals, congruences, and semimodules](#sec-semiring-ideals).
 
 The ring and module theory of this area is used in other areas, for instance
 for [Banach algebras](#sec-banach-algebras) and C\*-algebras, in the area
@@ -105,7 +105,7 @@ structure of the algebras of finite dimension over an arbitrary field {cite:p}`W
 In the 1920s the finite dimension was replaced by chain conditions. Artin extended Wedderburn's
 theorems to rings with such conditions in 1927 {cite:p}`Artin1927Hyperkomplex`, and Noether
 joined them with the representations of groups in 1929, by treating a representation as a module
-{cite:p}`Noether1929`. In the following years Brauer, Noether and Hasse developed the theory of
+{cite:p}`Noether1929`. In the following years Brauer, Noether, and Hasse developed the theory of
 simple algebras and classified the division algebras over number fields
 {cite:p}`Brauer1929, Noether1933, BrauerHasseNoether1932`.
 
@@ -121,7 +121,7 @@ to arbitrary rings was made by Jacobson in 1945, with a radical defined for ever
 The two generalisations of rings are nearly as old. Dickson constructed near-fields in 1905
 {cite:p}`Dickson1905`, and Vandiver studied semirings in 1934 {cite:p}`Vandiver1934`.
 
-The pages on semisimple rings, division rings and the radical follow the book of Lam
+The pages on semisimple rings, division rings, and the radical follow the book of Lam
 {cite:p}`Lam2001`, who writes endomorphisms on the side opposite to the ring. Those on regular
 rings follow von Neumann's lectures {cite:p}`VonNeumann1960` and the book of Tuganbaev
 {cite:p}`Tuganbaev2002`, and those on rings of fractions the books of Cohn {cite:p}`Cohn2006`

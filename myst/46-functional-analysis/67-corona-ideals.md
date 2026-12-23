@@ -201,7 +201,7 @@ the ideal $\mathcal{K}$ of $B(H)=M(\mathcal{K})$ is meagre by
 :::{prf:theorem} Ideals from traces of the corona algebra
 :label: thm-trace-null-ideals
 
-Let $A$ be a separable C*-algebra without unit, $\pi\colon M(A)\to M(A)/A$ the quotient map and $\sigma$ a
+Let $A$ be a separable C*-algebra without unit, $\pi\colon M(A)\to M(A)/A$ the quotient map, and $\sigma$ a
 tracial state of the corona algebra $M(A)/A$. Then
 
 $$
@@ -247,7 +247,7 @@ functionals of norm less than $1$. The empty set is compact.
 
 Let $A$ be a C*-algebra and $\tau$ a positive linear functional on $A$ with $\tau(xy)=\tau(yx)$ for all
 $x,y\in A$. There is a positive linear functional $\tau'$ on $M(A)$ that extends $\tau$ and satisfies
-$\tau'(xy)=\tau'(yx)$ for all $x,y\in M(A)$, $\tau'(1)=\|\tau\|$ and
+$\tau'(xy)=\tau'(yx)$ for all $x,y\in M(A)$, $\tau'(1)=\|\tau\|$, and
 
 $$
 \tau'(x)=\sup\{\tau(y) : y\in A,\ 0\leq y\leq x\}\qquad(x\in M(A),\ x\geq0).
@@ -371,7 +371,7 @@ proof of (1).
 :::{prf:theorem} Compactness of the space of tracial states
 :label: thm-af-trace-compactness
 
-Let $A$ be a simple AF algebra without unit and $S$, $d$ and $F$ as in {prf:ref}`def-af-scale-function`.
+Let $A$ be a simple AF algebra without unit and $S$, $d$, and $F$ as in {prf:ref}`def-af-scale-function`.
 Then $T(A)$ is weak* compact if and only if the restriction of $d$ to $F$ is continuous. In this case $F$ is closed in $S$ and $d$ is bounded on $F$.
 :::
 
@@ -458,7 +458,7 @@ If $A\cong\mathcal{K}(\ell^2)$, let $e_j$ be the projection onto the span of the
 standard basis. Then $P_B$ has infinite rank, so there is an isometry $v\in B(\ell^2)=M(A)$ with $vv^*=P_B$, and
 $1=v^*P_Bv$ is in every ideal that contains $P_B$.
 
-Suppose that $A$ is not isomorphic to $\mathcal{K}(\ell^2)$, and let $S$, $d$ and $F$ be as in
+Suppose that $A$ is not isomorphic to $\mathcal{K}(\ell^2)$, and let $S$, $d$, and $F$ be as in
 {prf:ref}`def-af-scale-function`. By {prf:ref}`thm-af-trace-compactness`, $F$ is closed and $d$ is
 continuous on $F$. As $S$ is compact and metrizable, there are compact sets $C_1\subseteq C_2\subseteq\cdots$ with
 union $S\setminus F$. Let $(u_n)$ be an increasing approximate unit of $A$ that consists of projections, with
@@ -622,9 +622,9 @@ approximates self-adjoint multipliers by diagonal ones.
 :::{prf:theorem} Diagonal approximation
 :label: thm-diagonal-multipliers
 
-Let $D$ be a separable AF algebra, $h\in M(D)$ self-adjoint and $\varepsilon>0$. There are mutually orthogonal
+Let $D$ be a separable AF algebra, $h\in M(D)$ self-adjoint, and $\varepsilon>0$. There are mutually orthogonal
 projections $p_1,p_2,\dots$ in $D$ with $\sum_jp_j=1$ in the strict topology, a bounded sequence
-$(\lambda_j)$ of real numbers and $d\in D$ with $\|d\|<\varepsilon$ such that
+$(\lambda_j)$ of real numbers, and $d\in D$ with $\|d\|<\varepsilon$ such that
 
 $$
 h=\sum_{j=1}^{\infty}\lambda_jp_j+d,
@@ -643,7 +643,7 @@ strict topology, and it belongs to $D$ if $\mu_j\to0$.
 :label: def-trace-ideal
 
 Let $A$ be a simple unital AF algebra of infinite dimension, $\tau$ a tracial state of $A$,
-$D=A\otimes\mathcal{K}$ and $Q=M(D)/D$. Let $(e_{ij})_{i,j\geq1}$ be the matrix units of
+$D=A\otimes\mathcal{K}$, and $Q=M(D)/D$. Let $(e_{ij})_{i,j\geq1}$ be the matrix units of
 $\mathcal{K}=\mathcal{K}(\ell^2)$. For $x\in M(D)$ let $x_{ij}$ be the element of $A$ with
 $(1\otimes e_{ii})x(1\otimes e_{jj})=x_{ij}\otimes e_{ij}$, and for $x\geq0$ let
 
@@ -688,7 +688,7 @@ $\tau(q_n)\leq2^{-n}$. The sum $q=\sum_nq_n\otimes e_{nn}$ converges in the stri
 $M(D)$ with $\bar\tau(q)\leq1$. It is not in $D$, because $\|(1\otimes e_{nn})q\|=1$ for all $n$, while
 $\|(1\otimes e_{nn})y\|\to0$ for $y\in D$.
 
-(3) The algebra $D$ is simple, AF and without unit, and it is not isomorphic to the algebra of compact operators on a
+(3) The algebra $D$ is simple, AF, and without unit, and it is not isomorphic to the algebra of compact operators on a
 Hilbert space, since it contains $A\otimes e_{11}$, a corner of infinite dimension. It is given here without proof
 that
 among the ideals of $M(D)$ that contain $D$ and are different from $D$ there is then a smallest one, say $I_0$. If
@@ -759,7 +759,7 @@ projection $E_k$ with a fixed $k$ has finite trace, but its image is in general 
 :::{prf:proposition}
 :label: prop-local-multipliers
 
-Let $J$ be a C*-algebra that has projection units for countable sets, $m\in M(J)$ and $X\subseteq J$ a countable
+Let $J$ be a C*-algebra that has projection units for countable sets, $m\in M(J)$, and $X\subseteq J$ a countable
 set. There is $y\in J$ with $\|y\|\leq\|m\|$ such that $yx=mx$ and $xy=xm$ for all $x\in X$. If $m\geq0$, one can
 take $y\geq0$.
 :::
@@ -782,7 +782,7 @@ Let $J$ be a C*-algebra that has projection units for countable sets.
 
 :::{prf:proof}
 (1) Suppose that $(m_n)$ is not a Cauchy sequence in norm. Then there are $\varepsilon>0$, sequences
-$r_k,s_k\to\infty$ and elements $x_k$ of $J$ of norm at most $1$ with $\|(m_{r_k}-m_{s_k})x_k\|>\varepsilon$ for
+$r_k,s_k\to\infty$, and elements $x_k$ of $J$ of norm at most $1$ with $\|(m_{r_k}-m_{s_k})x_k\|>\varepsilon$ for
 all $k$. Let $e\in J$ be a projection unit for the set of all $x_k$. Then
 $\|(m_{r_k}-m_{s_k})e\|\geq\|(m_{r_k}-m_{s_k})ex_k\|>\varepsilon$ for all $k$, so $(m_n)$ is not Cauchy in the strict
 topology. Since $M(J)$ is complete in norm, the second statement follows.
@@ -944,7 +944,7 @@ $d_\alpha e_\gamma=e_\gamma d_\alpha=0$ for $\gamma\leq\alpha$. For a limit ordi
 $x\in e_\alpha Je_\alpha$ let $L(x)=t_\alpha x$ and $R(x)=xt_\alpha$. This does not depend on $\alpha$, since
 $t_\beta x=t_\beta e_\alpha x=t_\alpha x$ for $\beta>\alpha$, and similarly for $R$. So $L$ and $R$ are defined
 on $J$. Any two elements of $J$ are in a common algebra $e_\alpha Je_\alpha$. Therefore $L$ and $R$ are linear, and
-$L(xy)=L(x)y$, $R(xy)=xR(y)$ and $R(x)y=xL(y)$ for all $x,y\in J$. By
+$L(xy)=L(x)y$, $R(xy)=xR(y)$, and $R(x)y=xL(y)$ for all $x,y\in J$. By
 {prf:ref}`prop-double-centralizers` there is $m_f\in M(J)$ with $m_fx=L(x)$ and $xm_f=R(x)$ for $x\in J$. As
 $\|L(x)\|\leq\|x\|$ and $x^*L(x)\geq0$, we have $0\leq m_f\leq1$. Moreover $e_\alpha m_f=m_fe_\alpha=t_\alpha$ for
 all $\alpha$, and so
@@ -991,7 +991,7 @@ subset of $B$ has at least $2^{\aleph_0}$ elements.
 :::{prf:theorem} Multipliers of the trace ideals
 :label: thm-corona-ideal-multipliers
 
-Let $A$, $\tau$, $D=A\otimes\mathcal{K}$, $Q=M(D)/D$ and $J_\tau$ be as in {prf:ref}`def-trace-ideal`, and
+Let $A$, $\tau$, $D=A\otimes\mathcal{K}$, $Q=M(D)/D$, and $J_\tau$ be as in {prf:ref}`def-trace-ideal`, and
 assume the Continuum Hypothesis. There is $m\in M(J_\tau)$ with $0\leq m\leq1$ whose distance from the
 subalgebra $Q$ is $1/2$. In particular $Q\neq M(J_\tau)$. Moreover $M(J_\tau)$ and all its dense subsets have
 cardinality $2^{2^{\aleph_0}}$.
@@ -1038,7 +1038,7 @@ Continuum Hypothesis, this homomorphism is not onto, although the kernel $D$ of 
 1. A surjective homomorphism $A\to B$ of separable C*-algebras induces a surjective homomorphism $M(A)\to M(B)$. The same holds for $\sigma$-unital C*-algebras. This does not apply to the quotient map $I_\tau\to J_\tau$: the algebra $I_\tau$ is
    not $\sigma$-unital, since its quotient $J_\tau$ is not.
 2. A C*-algebra $B$ is an SAW*-algebra if for all orthogonal positive elements $x$ and $y$ of $B$ there is
-   $r\in B$ with $0\leq r\leq1$, $xr=x$ and $ry=0$. The countable Riesz separation property implies this
+   $r\in B$ with $0\leq r\leq1$, $xr=x$, and $ry=0$. The countable Riesz separation property implies this
    condition, so corona algebras of $\sigma$-unital C*-algebras satisfy it. If $L$
    is a $\sigma$-unital ideal of a unital SAW*-algebra $B$, then $M(L)\cong B/L^{\perp}$, where
    $L^\perp=\{b\in B : bL=Lb=0\}$. The ideals $J_\tau$ are not $\sigma$-unital.
@@ -1196,7 +1196,7 @@ argument. The theorem itself is Goodearl's, for quasitraces, which on AF algebra
 (proof of Corollary 13.5 of {cite}`Goodearl1996`). {prf:ref}`thm-multiplier-projections-af` is a
 case of a theorem of Perera {cite:p}`Perera2001`, whose condition on suprema of continuous
 functions is met by countability (Lemma 3.7(3) of {cite}`Perera2001`). The criteria at the end
-of {prf:ref}`rem-corona-trace-criteria` are due to Kaftal, Ng and Zhang
+of {prf:ref}`rem-corona-trace-criteria` are due to Kaftal, Ng, and Zhang
 {cite:p}`KaftalNgZhang2019` and to Kucerovsky and Perera {cite:p}`KucerovskyPerera2011`.
 
 Vignati and Yilmaz introduced nonmeagre ideals for their noncommutative weak extension principle
@@ -1236,7 +1236,7 @@ is needed, and raises the question about stable isomorphism with which this page
 6 of {cite}`LupiniLocalUnits2026`). Its Proposition 6.1 is an earlier form of
 {prf:ref}`cor-af-corona-inner-invariance`; the estimate for all distances and the equivalences
 of {prf:ref}`prop-moved-corona` are proved here. Quotient maps that extend to surjections of the
-multiplier algebras were studied by Akemann, Pedersen and Tomiyama
+multiplier algebras were studied by Akemann, Pedersen, and Tomiyama
 {cite:p}`AkemannPedersenTomiyama1973` and by Pedersen {cite:p}`Pedersen1990`. The example of a
 corona algebra that is smaller than the multiplier algebra of an ideal, in
 {prf:ref}`rem-quotients-multipliers`, is due to Archbold and Somerset

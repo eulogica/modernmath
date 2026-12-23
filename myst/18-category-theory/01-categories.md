@@ -1,14 +1,14 @@
 ---
-description: "Categories, objects and morphisms, with identity arrows, composition, opposite categories, and examples from groups, spaces and modules."
+description: "Categories, objects, and morphisms, with identity arrows, composition, opposite categories, and examples from groups, spaces, and modules."
 ---
 
 (sec-categories)=
-# Categories, objects and morphisms
+# Categories, objects, and morphisms
 
 A category consists of objects and of morphisms between them, with an
 associative composition that has identities. Groups and homomorphisms,
 topological spaces and continuous maps, modules over a ring and linear maps
-form categories, and so do a single group, a partially ordered set or the
+form categories, and so do a single group, a partially ordered set, or the
 matrices over a ring, whose morphisms are not maps at all. Reversing all the
 morphisms of a category gives its opposite category, so that every notion and
 every theorem of category theory has a dual.
@@ -27,7 +27,7 @@ composites are defined. The collection of
 morphisms from $X$ to $Y$ is written $\mathcal{C}(X,Y)$ or $\mathrm{Hom}(X,Y)$. A category is *small* if its morphisms form a
 set, and *locally small* if each $\mathcal{C}(X,Y)$ is a set. A *subcategory*
 $\mathcal{D}$ of $\mathcal{C}$ is given by a subcollection of the objects and
-of the morphisms that contains the domain, the codomain and the identities of
+of the morphisms that contains the domain, the codomain, and the identities of
 its objects and morphisms and is closed under composition; it is *full*
 if $\mathcal{D}(X,Y)=\mathcal{C}(X,Y)$ for all objects $X,Y$ of $\mathcal{D}$.
 :::
@@ -79,7 +79,7 @@ opposite of a group, viewed as a category $BG$, is the category $B(G^{\mathrm{op
 of the opposite group.
 :::
 
-:::{prf:definition} Isomorphisms, monomorphisms and epimorphisms
+:::{prf:definition} Isomorphisms, monomorphisms, and epimorphisms
 :label: def-special-morphisms
 
 A morphism $f\colon X\to Y$ is an *isomorphism* if there is a morphism
@@ -128,7 +128,7 @@ $h=k$. The statements about epimorphisms are dual.
 :label: ex-mono-epi-not-iso
 
 In $\mathbf{Set}$ the monomorphisms are the injections, the epimorphisms are
-the surjections and the isomorphisms are the bijections. A morphism that is monic and epic
+the surjections, and the isomorphisms are the bijections. A morphism that is monic and epic
 need not be an isomorphism: the inclusion $\mathbb{Z}\to\mathbb{Q}$ is monic
 and epic in the category of unital rings, but there is no ring homomorphism
 $\mathbb{Q}\to\mathbb{Z}$. In the category of
@@ -138,7 +138,7 @@ example among topological groups, the inclusion of the discrete group
 $\mathbb{Q}$ in $\mathbb{R}$, see also {prf:ref}`ex-rationals-in-reals`.
 :::
 
-:::{prf:definition} Initial, terminal and zero objects
+:::{prf:definition} Initial, terminal, and zero objects
 :label: def-initial-terminal
 
 An object $I$ is *initial* if for every object $X$ there is exactly one
@@ -169,12 +169,12 @@ Groupoids are older than categories. Brandt {cite:p}`Brandt1926` met them in the
 quaternary quadratic forms and defined them as systems with a partially defined composition, in
 which any two units are connected by an element.
 
-Categories, functors and natural transformations were introduced by Eilenberg and Mac Lane. A
+Categories, functors, and natural transformations were introduced by Eilenberg and Mac Lane. A
 note of 1942 {cite:p}`EilenbergMacLane1942` defined functors and natural isomorphisms for
 groups, and the paper of 1945 {cite:p}`EilenbergMacLane1945` gave the axioms of a category. The
 theory grew out of their work on limits in Čech cohomology (Notes to Chapter I of
 {cite}`MacLane1998`). The paper of 1945 already treated groups and quasi-ordered sets as
-categories and defined the dual category (§§11, 13 and 20 of {cite}`EilenbergMacLane1945`). It
+categories and defined the dual category (§§11, 13, and 20 of {cite}`EilenbergMacLane1945`). It
 regarded the concept of a category as an auxiliary one, needed only so that every functor has a
 definite class as domain and as range, and left the choice of a foundation to the reader (§6,
 pp. 246–247 of {cite}`EilenbergMacLane1945`).

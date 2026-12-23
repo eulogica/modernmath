@@ -17,14 +17,14 @@ realised in an elementary extension
 {prf:ref}`ex-types-natural-numbers`). The second part is on the type space
 ({prf:ref}`def-type-space`) and the subsets of it that are given by formulas
 ({prf:ref}`prop-type-sets` and {prf:ref}`prop-type-space-basis`). The space is compact,
-totally separated and a Baire space ({prf:ref}`thm-type-space-compact`), and its closed
+totally separated, and a Baire space ({prf:ref}`thm-type-space-compact`), and its closed
 and clopen subsets are described by sets of formulas and by single formulas
 ({prf:ref}`prop-clopen-sets-type-space`). The last part treats isolated types
 ({prf:ref}`def-isolated-type` and {prf:ref}`prop-isolated-types`) and deduces
 the omitting types theorem from the Baire property
 ({prf:ref}`thm-omitting-types` and {prf:ref}`rem-omitting-types`).
 
-Throughout, $L$ is a first-order language, $T$ is an $L$-theory and $I$ is a set, with a
+Throughout, $L$ is a first-order language, $T$ is an $L$-theory, and $I$ is a set, with a
 family $(x_i)_{i\in I}$ of distinct variables. A *formula in the variables
 $(x_i)_{i\in I}$* is an $L$-formula whose free variables are among the $x_i$. The set $I$
 may be infinite, but a formula contains only finitely many variables. For an $L$-structure
@@ -61,7 +61,7 @@ elements of $A$ as constants ({prf:ref}`def-language-expansion`).
 :label: prop-type-of-tuple
 
 Let $T$ be an $L$-theory, $(x_i)_{i\in I}$ a family of distinct variables, $M$ a nonempty
-model of $T$ and $b\in M^I$. Let
+model of $T$, and $b\in M^I$. Let
 $$
 \mathrm{tp}^M(b)=\{\varphi:\varphi\text{ is a formula in the variables }(x_i)_{i\in I}
 \text{ and }M\models\varphi[b]\}.
@@ -204,7 +204,7 @@ $(c^p_i)_{i\in I}$, for every $p\in S$.
 :::{prf:corollary} Types over a set of parameters
 :label: cor-types-realised-elementary-extension
 
-Let $M$ be a nonempty $L$-structure, $A\subseteq M$ and $(x_i)_{i\in I}$ a family of distinct
+Let $M$ be a nonempty $L$-structure, $A\subseteq M$, and $(x_i)_{i\in I}$ a family of distinct
 variables.
 
 1. If $h\colon M\to N$ is an elementary embedding, then $h$ is an elementary embedding of
@@ -219,7 +219,7 @@ variables.
 :::
 
 :::{prf:proof}
-(1) Let $\varphi(x_1,\dots,x_n,y_1,\dots,y_m)$ be an $L$-formula, $\bar a\in A^n$ and
+(1) Let $\varphi(x_1,\dots,x_n,y_1,\dots,y_m)$ be an $L$-formula, $\bar a\in A^n$, and
 $\bar b\in M^m$. By {prf:ref}`prop-satisfaction-expansion`(3), the $L(A)$-formula
 $\varphi(\bar a,\bar y)$ is satisfied by $\bar b$ in $M_A$ if and only if
 $M\models\varphi[\bar a,\bar b]$, and it is satisfied by $h(\bar b)$ in $(N,h|_A)$ if and only
@@ -280,7 +280,7 @@ Let $T$ be an $L$-theory, let $(x_i)_{i\in I}$ be a family of distinct variables
 $\varphi$ and $\psi$ be formulas and $\Phi$ a set of formulas in these variables.
 
 1. $[\varphi\wedge\psi]=[\varphi]\cap[\psi]$,
-   $[\neg\varphi]=S_I(T)\setminus[\varphi]$ and $[\top]=S_I(T)$. If $\varphi\in T$, then
+   $[\neg\varphi]=S_I(T)\setminus[\varphi]$, and $[\top]=S_I(T)$. If $\varphi\in T$, then
    $[\varphi]=S_I(T)$.
 1. The set $\{p\in S_I(T):\Phi\subseteq p\}$ is empty if and only if the $L(c)$-theory
    $T\cup\Phi(c)$ is not satisfiable, that is, if and only if no nonempty model of $T$ realises
@@ -335,7 +335,7 @@ $[\varphi]$ is open by definition, and closed since its complement is $[\neg\var
 :label: thm-type-space-compact
 
 Let $T$ be an $L$-theory and $I$ a set. The space $S_I(T)$ is compact. Any two distinct
-points $p$ and $q$ of it are separated by a set that is open and closed, contains $p$
+points $p$ and $q$ of it are separated by a set that is open and closed, contains $p$,
 and does not contain $q$; in particular $S_I(T)$ is a Hausdorff space. The space
 $S_I(T)$ is a Baire space.
 :::
@@ -480,7 +480,7 @@ $M\models\psi[b']$ and $M\models\varphi(z_j)[b']$, by
 {prf:ref}`lem-renaming-bound-variables`(2), and
 $\mathrm{tp}^M(b')\in[\psi]\cap H_{\varphi,v}$.
 
-Let $k\in\mathbb{N}$, $n=n_k$ and $s=(s_1,\dots,s_n)\in\mathbb{N}^n$. For $\theta\in\Phi_k$ let
+Let $k\in\mathbb{N}$, $n=n_k$, and $s=(s_1,\dots,s_n)\in\mathbb{N}^n$. For $\theta\in\Phi_k$ let
 $\theta(z_s)$ be the formula obtained by substituting $z_{s_l}$ for $x_l$, $1\leq l\leq n$,
 and let
 $$

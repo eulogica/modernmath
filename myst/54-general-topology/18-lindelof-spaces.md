@@ -6,7 +6,7 @@ countable subcover, and a space is Lindelöf, or hereditarily Lindelöf, if the 
 every subset of it, is Lindelöf ({prf:ref}`def-lindelof`). Lindelöf sets can be
 described by closed sets and by filters closed under countable intersections
 ({prf:ref}`thm-lindelof-criteria`); they are closed under countable unions, closed
-subsets and continuous images ({prf:ref}`prop-lindelof-sets`
+subsets, and continuous images ({prf:ref}`prop-lindelof-sets`
 and {prf:ref}`prop-lindelof-spaces`). Lindelöf's theorem says that second countable spaces
 are hereditarily Lindelöf ({prf:ref}`thm-second-countable-lindelof`), and in a
 hereditarily Lindelöf space every family of open sets has a
@@ -58,7 +58,7 @@ $A\cap\bigcap_{i\in J}F_i=\emptyset$ if and only if $A\subseteq\bigcup_{i\in J}U
 
 (a) implies (c). Let $\mathcal{F}$ be a proper filter that contains $A$, is closed
 under
-countable intersections and has no cluster point in $A$. By
+countable intersections, and has no cluster point in $A$. By
 {prf:ref}`prop-cluster-points`, every $x\in A$ has an open neighbourhood $U_x$
 that is disjoint from some $M_x\in\mathcal{F}$. The sets $U_x$ cover $A$, so countably
 many of them, $U_{x_0},U_{x_1},\dots$, cover $A$. The set
@@ -222,7 +222,7 @@ sets of points {cite:p}`Lindelof1903`. A paper of 1905 derives from it, among ot
 theorem that an uncountable set of points has a perfect set of condensation points, outside
 which it is countable {cite:p}`Lindelof1905`. In 1914 Hausdorff placed results of this kind
 among the consequences of the second axiom of countability, and traced them to W. H. Young,
-Bernstein and Lindelöf (Chapter VIII, p. 272 of {cite}`Hausdorff1914`). They are the origin of
+Bernstein, and Lindelöf (Chapter VIII, p. 272 of {cite}`Hausdorff1914`). They are the origin of
 {prf:ref}`thm-second-countable-lindelof`.
 
 The spaces in which every open cover has a countable subcover were defined by Alexandroff and

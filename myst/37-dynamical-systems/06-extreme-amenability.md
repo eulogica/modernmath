@@ -44,7 +44,7 @@ They have no nontrivial continuous unitary representations; being abelian,
 they are amenable, and together the two properties make them extremely
 amenable. Other examples are
 in [](#sec-gromov-milman),
-[](#sec-pestov) and [](#sec-kpt).
+[](#sec-pestov), and [](#sec-kpt).
 :::
 
 :::{prf:proposition} Extremely amenable normal subgroups
@@ -85,7 +85,7 @@ universal property of $M(G)$ gives the factor map.
 :alt: An exact sequence with extremely amenable kernel N, and a minimal flow X on which G acts through the quotient G/N
 :width: 100%
 
-Part (1) of {prf:ref}`prop-ea-normal`. In a minimal $G$-flow $X$, the points fixed by the extremely amenable normal subgroup $N$ form a nonempty, closed and invariant set, hence all of $X$. So $G$ acts through $G/N$, and $M(G)$ is $M(G/N)$. Several other proofs use the same argument; their links name this figure.
+Part (1) of {prf:ref}`prop-ea-normal`. In a minimal $G$-flow $X$, the points fixed by the extremely amenable normal subgroup $N$ form a nonempty, closed, and invariant set, hence all of $X$. So $G$ acts through $G/N$, and $M(G)$ is $M(G/N)$. Several other proofs use the same argument; their links name this figure.
 :::
 
 % history
@@ -107,7 +107,7 @@ Hilbert space followed in 1983 ([](#sec-gromov-milman)), and the automorphism gr
 ordered rational numbers in 1998 ([](#sec-pestov)). Pestov's monograph describes the early
 history (Remarks 2.1.12 of {cite}`Pestov2006`).
 
-{prf:ref}`prop-ea-trivial-umf` is stated by Kechris, Pestov and Todorcevic (Section 1(D) of
+{prf:ref}`prop-ea-trivial-umf` is stated by Kechris, Pestov, and Todorcevic (Section 1(D) of
 {cite}`KPT2005`). The facts in {prf:ref}`prop-ea-normal` come from the work of Pestov
 {cite:p}`PestovRemarks2002, Pestov2006`, where part (2) is an example (Example 6.1.8 of
 {cite}`Pestov2006`). The proofs of parts (1) and (3) are those of a preprint of Lupini, which

@@ -18,7 +18,7 @@ and for a net, $\mathcal{F}$ is the filter of sections. We use the notation $V\c
 :label: def-uniform-convergence
 
 Let $X$ be a set, $Y$ a uniform space, $(f_i)_{i\in I}$ a family of maps $f_i\colon X\to Y$, $\mathcal{F}$ a filter on
-$I$, $f\colon X\to Y$ a map and $A\subseteq X$.
+$I$, $f\colon X\to Y$ a map, and $A\subseteq X$.
 
 1. The family *converges pointwise on $A$* to $f$ along $\mathcal{F}$ if, for every $x\in A$, $f_i(x)$ tends
    to $f(x)$ as $i$ tends along $\mathcal{F}$.
@@ -40,7 +40,7 @@ $N$ with $d(f(x),f_n(x))<\varepsilon$ for all $n\ge N$ and $x\in A$.
 :::{prf:proposition} Properties of uniform convergence
 :label: prop-uniform-convergence
 
-Let $X$, $Y$, $(f_i)_{i\in I}$, $\mathcal{F}$, $f$ and $A$ be as in {prf:ref}`def-uniform-convergence`.
+Let $X$, $Y$, $(f_i)_{i\in I}$, $\mathcal{F}$, $f$, and $A$ be as in {prf:ref}`def-uniform-convergence`.
 Convergence and Cauchy conditions are understood along $\mathcal{F}$.
 
 1. If the family converges uniformly on $A$ to $f$, it converges pointwise on $A$ to $f$. If $X$ is a topological
@@ -54,7 +54,7 @@ Convergence and Cauchy conditions are understood along $\mathcal{F}$.
    $g$ is a continuous map of topological spaces.
 1. The family converges uniformly on $A$ to $f$ if and only if it is uniformly Cauchy on $A$ and converges
    pointwise on $A$ to $f$.
-1. If $Y$ is complete, $\mathcal{F}$ is proper and the family is uniformly Cauchy on $A$, there is a map $X\to Y$
+1. If $Y$ is complete, $\mathcal{F}$ is proper, and the family is uniformly Cauchy on $A$, there is a map $X\to Y$
    to which the family converges uniformly on $A$.
 
 :::
@@ -95,7 +95,7 @@ $\mathcal{F}$ is proper; choose $i_0\in I$ and put $f(x)=f_{i_0}(x)$ for $x\in X
 :label: thm-uniform-limits
 
 Let $X$ be a set, $Y$ a uniform space, $(f_i)_{i\in I}$ a family of maps $X\to Y$, $\mathcal{F}$ a proper filter on
-$I$ and $f\colon X\to Y$ a map.
+$I$, and $f\colon X\to Y$ a map.
 
 1. Let $X$ be a topological space and let the family converge locally uniformly to $f$ along $\mathcal{F}$. If
    $x\in X$ and all $f_i$ are continuous at $x$, then $f$ is continuous at $x$. In particular, if all $f_i$ are
@@ -123,7 +123,7 @@ Let $V$ be a symmetric entourage of $Y$ and $W$ a symmetric entourage with $W^3\
 
 (1) There are a neighbourhood $U$ of $x$ and $F\in\mathcal{F}$ with $(f(y),f_i(y))\in W$ for all $i\in F$ and
 $y\in U$. Choose $i\in F$ such that $f_i$ is continuous at $x$. There is a neighbourhood $U'\subseteq U$ of $x$ with
-$(f_i(x),f_i(y))\in W$ for all $y\in U'$. For $y\in U'$ the pairs $(f(x),f_i(x))$, $(f_i(x),f_i(y))$ and
+$(f_i(x),f_i(y))\in W$ for all $y\in U'$. For $y\in U'$ the pairs $(f(x),f_i(x))$, $(f_i(x),f_i(y))$, and
 $(f_i(y),f(y))$ belong to $W$, so $(f(x),f(y))\in V$.
 
 (2) There is $F\in\mathcal{F}$ with $(f(x),f_i(x))\in W$ for all $i\in F$ and $x\in X$. Choose $i\in F$ such that
@@ -132,10 +132,10 @@ $f_i$ is uniformly continuous, and an entourage $U$ of $X$ with $(f_i(x),f_i(y))
 
 (3) There are $F,F'\in\mathcal{F}$ with $(f_i(x),f(x))\in W$ for all $i\in F$ and $x\in X$ and $(y,y_i)\in W$ for all
 $i\in F'$. Choose $i\in F\cap F'$. The set $M=\{x\in X:(y_i,f_i(x))\in W\}$ belongs to $\mathcal{G}$. For $x\in M$ the
-pairs $(y,y_i)$, $(y_i,f_i(x))$ and $(f_i(x),f(x))$ belong to $W$, so $f(x)\in V(y)$. Hence $y$ is a limit of $f$
+pairs $(y,y_i)$, $(y_i,f_i(x))$, and $(f_i(x),f(x))$ belong to $W$, so $f(x)\in V(y)$. Hence $y$ is a limit of $f$
 along $\mathcal{G}$.
 
-Now let $Y$ be complete, let $\mathcal{G}$ be proper and let $V$ be a closed entourage of $Y$. By
+Now let $Y$ be complete, let $\mathcal{G}$ be proper, and let $V$ be a closed entourage of $Y$. By
 {prf:ref}`prop-uniform-convergence`(4) there is $F\in\mathcal{F}$ with $(f_i(x),f_j(x))\in V$ for all
 $i,j\in F$ and $x\in X$. For $i,j\in F$ the point $(y_i,y_j)$ of $Y\times Y$ is a limit of
 $x\mapsto(f_i(x),f_j(x))$ along $\mathcal{G}$, so it belongs to the closed set $V$. The closed entourages form a
@@ -147,7 +147,7 @@ $i\mapsto y_i$ is a Cauchy filter, and it converges.
 :label: prop-locally-uniform-convergence
 
 Let $X$ be a topological space, $Y$ a uniform space, $(f_i)_{i\in I}$ a family of maps $X\to Y$, $\mathcal{F}$ a filter
-on $I$, $f\colon X\to Y$ a map and $A\subseteq X$. All limits are limits along $\mathcal{F}$.
+on $I$, $f\colon X\to Y$ a map, and $A\subseteq X$. All limits are limits along $\mathcal{F}$.
 
 1. Let the family converge locally uniformly to $f$, let $f$ be continuous at $x\in X$, and let $(x_i)_{i\in I}$ be
    a family of points of $X$ that tends to $x$. Then $f_i(x_i)$ tends to $f(x)$.
@@ -252,6 +252,6 @@ spaces (Section 42 of {cite}`Willard1970`).
 
 % formalisation-note
 
-The statements are formalised in Mathlib, in the files `UniformConvergence.lean`, `LocallyUniformConvergence.lean` and
+The statements are formalised in Mathlib, in the files `UniformConvergence.lean`, `LocallyUniformConvergence.lean`, and
 `UniformApproximation.lean` (by Sébastien Gouëzel) and `Dini.lean` (by Jireh Loreaux) of the folder
 `Topology/UniformSpace`.

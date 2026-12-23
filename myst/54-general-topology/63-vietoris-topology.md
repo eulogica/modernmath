@@ -2,7 +2,7 @@
 # The Vietoris topology
 
 The Vietoris topology is a topology on sets of subsets of a topological space $X$ ({prf:ref}`def-vietoris-topology`). This page studies the space $\mathcal{K}(X)$ of nonempty compact subsets of $X$ with this topology. It contains $X$ as the subspace of sets with one point, and it is compact, locally compact, Hausdorff,
-regular, second countable, separable, connected or locally connected if and only if $X$ is ({prf:ref}`thm-vietoris-compact`, {prf:ref}`thm-vietoris-separation` and {prf:ref}`thm-vietoris-connected`). If $X$ is a metric space, the topology of $\mathcal{K}(X)$ is the one of the Hausdorff metric
+regular, second countable, separable, connected, or locally connected if and only if $X$ is ({prf:ref}`thm-vietoris-compact`, {prf:ref}`thm-vietoris-separation`, and {prf:ref}`thm-vietoris-connected`). If $X$ is a metric space, the topology of $\mathcal{K}(X)$ is the one of the Hausdorff metric
 ({prf:ref}`thm-hausdorff-vietoris`).
 
 For $n\ge1$ and subsets $U_1,\dots,U_n$ of $X$ we write
@@ -56,12 +56,12 @@ Then $\{K':K'\cap U\ne\emptyset\}\times\{L':L'\subseteq V\}$ is a neighbourhood 
 :::{prf:proposition} Maps between spaces of compact subsets
 :label: prop-vietoris-maps
 
-Let $X$, $Y$ and $Z$ be topological spaces.
+Let $X$, $Y$, and $Z$ be topological spaces.
 
 1. The map $x\mapsto\{x\}$ from $X$ to $\mathcal{K}(X)$ is an embedding. It is a closed embedding
    if $X$ is a Hausdorff space.
 1. If $f\colon X\to Y$ is continuous, the map $f_*\colon\mathcal{K}(X)\to\mathcal{K}(Y)$ with
-   $f_*(K)=f(K)$ is continuous. If $f$ is an embedding, an open embedding or a closed embedding,
+   $f_*(K)=f(K)$ is continuous. If $f$ is an embedding, an open embedding, or a closed embedding,
    then so is $f_*$.
 1. The maps $(K,L)\mapsto K\cup L$ from $\mathcal{K}(X)\times\mathcal{K}(X)$ to $\mathcal{K}(X)$
    and $(K,L)\mapsto K\times L$ from $\mathcal{K}(X)\times\mathcal{K}(Y)$ to
@@ -85,7 +85,7 @@ disjoint open sets $U\ni x$ and $V\ni y$, and $\{L:L\cap U\ne\emptyset\}\cap\{L:
 $\mathcal{K}(X)$ are preimages of open sets under $f_*$, and $f_*$ is injective; hence it is an embedding. Its image is $\{L\in\mathcal{K}(Y):L\subseteq f(X)\}$ by {prf:ref}`prop-compact-sets`(4), and this set is open if $f(X)$ is open, and closed by {prf:ref}`prop-vietoris-sets`(2) if $f(X)$ is closed.
 
 (3) We have $K\cup L\subseteq U$ if and only if $K\subseteq U$ and $L\subseteq U$, and $K\cup L$ meets $U$ if and only if $K$ or $L$ meets $U$. So the first map is continuous. The set $K\times L$ is compact by {prf:ref}`thm-tychonoff`. Let $W\subseteq X\times Y$ be open. If $K\times L\subseteq W$, then by
-{prf:ref}`thm-tube-lemma` there are open sets $U\supseteq K$ and $V\supseteq L$ with $U\times V\subseteq W$, and $K'\times L'\subseteq W$ for all $K'\subseteq U$ and $L'\subseteq V$. If $K\times L$ meets $W$, there are open sets $U\subseteq X$ and $V\subseteq Y$ with $U\times V\subseteq W$, $K\cap U\ne\emptyset$ and
+{prf:ref}`thm-tube-lemma` there are open sets $U\supseteq K$ and $V\supseteq L$ with $U\times V\subseteq W$, and $K'\times L'\subseteq W$ for all $K'\subseteq U$ and $L'\subseteq V$. If $K\times L$ meets $W$, there are open sets $U\subseteq X$ and $V\subseteq Y$ with $U\times V\subseteq W$, $K\cap U\ne\emptyset$, and
 $L\cap V\ne\emptyset$, and $K'\times L'$ meets $W$ whenever $K'$ meets $U$ and $L'$ meets $V$.
 
 (4) The preimage of $\{K:K\subseteq U\}$ is $U^n$, and the preimage of $\{K:K\cap U\ne\emptyset\}$ is the set of all $(x_1,\dots,x_n)$ with $x_i\in U$ for some $i$.
@@ -115,7 +115,7 @@ $\mathcal{V}$. Every $K\in\mathcal{N}$ is contained in $U$ or meets one of these
 
 (1) If $X$ is compact, then $\mathcal{K}(X)$ is compact by Step 1 with $m=1$ and $C_1=C=X$. The converse follows from {prf:ref}`prop-vietoris-maps`(6), because $X$ is the union of all nonempty compact subsets of $X$.
 
-(2) Let $X$ be locally compact, let $U_1,\dots,U_n\subseteq X$ be open and $K\in\langle U_1,\dots,U_n\rangle$. Every $x\in K$ has a compact neighbourhood that is contained in the intersection of all $U_i$ with $x\in U_i$. Finitely many of these neighbourhoods, say $C_1,\dots,C_m$, have interiors that cover $K$, and we may choose them such
+(2) Let $X$ be locally compact, let $U_1,\dots,U_n\subseteq X$ be open, and $K\in\langle U_1,\dots,U_n\rangle$. Every $x\in K$ has a compact neighbourhood that is contained in the intersection of all $U_i$ with $x\in U_i$. Finitely many of these neighbourhoods, say $C_1,\dots,C_m$, have interiors that cover $K$, and we may choose them such
 that every $U_i$ contains some $C_j$ and all interiors meet $K$. Let $\mathcal{N}$ be the compact set of Step 1 for $C=C_1\cup\dots\cup C_m$. It contains $\langle\operatorname{int}C_1,\dots,\operatorname{int}C_m\rangle$, which is a neighbourhood of $K$, and it is contained in $\langle U_1,\dots,U_n\rangle$. So $\mathcal{K}(X)$ is locally
 compact by {prf:ref}`prop-vietoris-sets`(1).
 
@@ -136,11 +136,11 @@ Let $X$ be a topological space.
 :::
 
 :::{prf:proof}
-By {prf:ref}`prop-vietoris-maps`(1) the space $X$ is homeomorphic to a subspace of $\mathcal{K}(X)$. Subspaces of regular, discrete, second countable or Hausdorff spaces have the same property. This gives one direction, except for separable spaces.
+By {prf:ref}`prop-vietoris-maps`(1) the space $X$ is homeomorphic to a subspace of $\mathcal{K}(X)$. Subspaces of regular, discrete, second countable, or Hausdorff spaces have the same property. This gives one direction, except for separable spaces.
 
 (1) Let $X$ be a Hausdorff space and let $K,L\in\mathcal{K}(X)$ be different, say $x\in K\setminus L$. By {prf:ref}`thm-compact-sets-hausdorff`(1) there are disjoint open sets $U\ni x$ and $V\supseteq L$. Then $\{M:M\cap U\ne\emptyset\}$ and $\{M:M\subseteq V\}$ are disjoint neighbourhoods of $K$ and $L$.
 
-Let $X$ be regular, let $U_1,\dots,U_n\subseteq X$ be open and $K\in\langle U_1,\dots,U_n\rangle$. By {prf:ref}`thm-regular-criteria` every $x\in K$ has an open neighbourhood whose closure is contained in the intersection of all $U_i$ with $x\in U_i$. Choose finitely many of these neighbourhoods, $V_1,\dots,V_m$, that cover $K$ and meet $K$, and such
+Let $X$ be regular, let $U_1,\dots,U_n\subseteq X$ be open, and $K\in\langle U_1,\dots,U_n\rangle$. By {prf:ref}`thm-regular-criteria` every $x\in K$ has an open neighbourhood whose closure is contained in the intersection of all $U_i$ with $x\in U_i$. Choose finitely many of these neighbourhoods, $V_1,\dots,V_m$, that cover $K$ and meet $K$, and such
 that every $U_i$ contains some $\overline{V_j}$. The set $\{L:L\subseteq\overline{V_1}\cup\dots\cup\overline{V_m}\}\cap\bigcap_{j=1}^m\{L:L\cap\overline{V_j}\ne\emptyset\}$ is closed by {prf:ref}`prop-vietoris-sets`(2). It contains the open set $\langle V_1,\dots,V_m\rangle$, to which $K$ belongs, and it is contained in
 $\langle U_1,\dots,U_n\rangle$. So $\mathcal{K}(X)$ is regular by {prf:ref}`thm-regular-criteria`.
 
@@ -169,7 +169,7 @@ So all metrics that define the topology of $X$ give Hausdorff metrics with the s
 :::{prf:corollary} Metrizability of $\mathcal{K}(X)$
 :label: cor-hausdorff-vietoris
 
-Let $X$ be a topological space. If $X$ is metrizable, completely metrizable or Polish, then so is $\mathcal{K}(X)$. If $\mathcal{K}(X)$ is metrizable, then $X$ is metrizable.
+Let $X$ be a topological space. If $X$ is metrizable, completely metrizable, or Polish, then so is $\mathcal{K}(X)$. If $\mathcal{K}(X)$ is metrizable, then $X$ is metrizable.
 :::
 
 :::{prf:proof}
@@ -183,7 +183,7 @@ Let $X$ be a topological space.
 
 1. If $\mathcal{A}\subseteq\mathcal{K}(X)$ is connected and at least one element of $\mathcal{A}$ is a connected set, then $\bigcup_{K\in\mathcal{A}}K$ is connected.
 1. The space $\mathcal{K}(X)$ is connected if and only if $X$ is connected.
-1. If $K,L\in\mathcal{K}(X)$, $K\subseteq L$ and $L$ is connected, then $\{M\in\mathcal{K}(X):K\subseteq M\subseteq L\}$ is connected.
+1. If $K,L\in\mathcal{K}(X)$, $K\subseteq L$, and $L$ is connected, then $\{M\in\mathcal{K}(X):K\subseteq M\subseteq L\}$ is connected.
 1. The space $\mathcal{K}(X)$ is locally connected if and only if $X$ is locally connected.
 
 :::
@@ -201,7 +201,7 @@ $\langle V_1,\dots,V_m\rangle$, which is connected by {prf:ref}`prop-connected-c
 
 (3) By {prf:ref}`prop-vietoris-maps`(2) the set $\{N\in\mathcal{K}(X):N\subseteq L\}$ is homeomorphic to $\mathcal{K}(L)$, and so it is connected by (2). The map $N\mapsto K\cup N$ on it is continuous by {prf:ref}`prop-vietoris-maps`(3), and its image is the set in question, because $M=K\cup M$ if $K\subseteq M$.
 
-(4) Let $X$ be locally connected, let $U_1,\dots,U_n\subseteq X$ be open and $K\in\langle U_1,\dots,U_n\rangle$. By {prf:ref}`prop-locally-connected-criteria` every $x\in K$ belongs to a connected open set that is contained in the intersection of all $U_i$ with $x\in U_i$. Choose finitely many of these sets, $V_1,\dots,V_m$, that cover $K$
+(4) Let $X$ be locally connected, let $U_1,\dots,U_n\subseteq X$ be open, and $K\in\langle U_1,\dots,U_n\rangle$. By {prf:ref}`prop-locally-connected-criteria` every $x\in K$ belongs to a connected open set that is contained in the intersection of all $U_i$ with $x\in U_i$. Choose finitely many of these sets, $V_1,\dots,V_m$, that cover $K$
 and meet $K$, and such that every $U_i$ contains some $V_j$. Then $K\in\langle V_1,\dots,V_m\rangle\subseteq\langle U_1,\dots,U_n\rangle$, and $\langle V_1,\dots,V_m\rangle$ is connected by Step 1.
 
 Conversely let $\mathcal{K}(X)$ be locally connected and $U$ an open neighbourhood of $x\in X$. There is a connected open set $\mathcal{A}\subseteq\mathcal{K}(X)$ with $\{x\}\in\mathcal{A}\subseteq\{K:K\subseteq U\}$. By (1) and {prf:ref}`prop-vietoris-maps`(6) the set $\bigcup_{K\in\mathcal{A}}K$ is connected and open, and
@@ -242,11 +242,11 @@ compared it with the topology that comes from a uniform structure, which agrees 
 compact subsets (Theorem 3.3 and Proposition 3.6 of {cite}`Michael1951`). For a metric space
 this is {prf:ref}`thm-hausdorff-vietoris`. Michael showed that the space of compact subsets
 inherits almost all properties of the space, among them the separation axioms, local
-compactness, second countability and local connectedness (Section 4 of {cite}`Michael1951`).
+compactness, second countability, and local connectedness (Section 4 of {cite}`Michael1951`).
 
-The text follows Michael, Engelking (Problems 2.7.20, 3.12.27, 4.5.23 and 6.3.22 of
-{cite}`Engelking1989`) and Kechris (Section 4.F of {cite}`Kechris1995`). In these works some of
-the statements are given for the nonempty closed subsets, for Hausdorff spaces or for metrizable
+The text follows Michael, Engelking (Problems 2.7.20, 3.12.27, 4.5.23, and 6.3.22 of
+{cite}`Engelking1989`), and Kechris (Section 4.F of {cite}`Kechris1995`). In these works some of
+the statements are given for the nonempty closed subsets, for Hausdorff spaces, or for metrizable
 spaces only. Kechris admits the empty set.
 
 % formalisation-note

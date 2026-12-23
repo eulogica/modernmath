@@ -2,9 +2,9 @@
 # Functors
 
 A functor is a morphism of categories: it sends objects to objects and
-morphisms to morphisms, preserving domains, codomains, identities and
+morphisms to morphisms, preserving domains, codomains, identities, and
 composition. Constructions such as the fundamental group of a pointed space,
-the homology of a chain complex or the free group on a set are functors, and
+the homology of a chain complex, or the free group on a set are functors, and
 the fact that a functor sends isomorphisms to isomorphisms is the source of
 many invariants.
 
@@ -58,7 +58,7 @@ two-sided hom functor $\mathcal{C}(-,-)\colon\mathcal{C}^{\mathrm{op}}\times
 :label: prop-functors-preserve-isomorphisms
 
 Every functor sends isomorphisms to isomorphisms, split monomorphisms to split
-monomorphisms and split epimorphisms to split epimorphisms. In particular, if a group $G$ acts on
+monomorphisms, and split epimorphisms to split epimorphisms. In particular, if a group $G$ acts on
 an object $X$ of a category, that is, if $X$ is the image of a functor
 $BG\to\mathcal{C}$, then each element of $G$ acts by an automorphism of $X$.
 :::
@@ -72,7 +72,7 @@ with inverse given by the inverse element.
 
 A functor need not preserve monomorphisms or epimorphisms that are not split.
 
-:::{prf:definition} Faithful, full and essentially surjective functors
+:::{prf:definition} Faithful, full, and essentially surjective functors
 :label: def-full-faithful
 
 A functor $F\colon\mathcal{C}\to\mathcal{D}$ is *full* (respectively,

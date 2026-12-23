@@ -144,7 +144,7 @@ due to Schauder (Section 1.2 of {cite}`AlbiacKalton2006`).
 Banach's book of 1932 treats bases by the methods of the new theory, and asks whether every
 separable Banach space has one (p. 111 of {cite}`Banach1932`). It states without proof that
 every infinite-dimensional Banach space has an infinite-dimensional subspace with a basis (p.
-238 of {cite}`Banach1932`). In 1940 Krein, Milman and Rutman showed that a space with a basis
+238 of {cite}`Banach1932`). In 1940 Krein, Milman, and Rutman showed that a space with a basis
 also has a basis of finite linear combinations of the terms of any given dense sequence
 {cite:p}`KreinMilmanRutman1940`. The theory of basic sequences took its present form in the
 paper of Bessaga and Pełczyński of 1958, on real Banach spaces. It contains a theorem on small

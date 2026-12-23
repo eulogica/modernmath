@@ -13,7 +13,7 @@ Let $L$ be a relational signature. A class $\mathcal{K}$ of finite
 $L$-structures, closed under isomorphism, is a *Fraïssé class* if it contains
 only countably many structures up to isomorphism, contains structures of
 arbitrarily large finite cardinality, and has the hereditary property, the
-joint embedding property and the amalgamation property. By Fraïssé's theorem
+joint embedding property, and the amalgamation property. By Fraïssé's theorem
 there is a unique, up to isomorphism, countable ultrahomogeneous structure
 $\mathbf{F}=\mathrm{Flim}(\mathcal{K})$ whose finite substructures are, up to
 isomorphism, exactly the members of $\mathcal{K}$. Its automorphism group
@@ -61,7 +61,7 @@ $\mathrm{Aut}(\mathbb{Q},<)$ ({prf:ref}`thm-pestov-ea`).
 :alt: A colouring of the pairs of a six-element linear order C in two colours, and three points whose three pairs have the same colour
 :width: 100%
 
-{prf:ref}`def-ramsey` for the finite linear orders of {prf:ref}`ex-kpt-rationals`, with $\mathbf{A}$ the linear order with two elements, $\mathbf{B}$ the one with three, and $k=2$. The copies of $\mathbf{A}$ in a linear order $\mathbf{C}$ with six elements are its pairs, drawn as arcs and coloured by $c$; the points $1$, $3$ and $5$ form a copy $\mathbf{B}'$ of $\mathbf{B}$ whose three pairs have the same colour.
+{prf:ref}`def-ramsey` for the finite linear orders of {prf:ref}`ex-kpt-rationals`, with $\mathbf{A}$ the linear order with two elements, $\mathbf{B}$ the one with three, and $k=2$. The copies of $\mathbf{A}$ in a linear order $\mathbf{C}$ with six elements are its pairs, drawn as arcs and coloured by $c$; the points $1$, $3$, and $5$ form a copy $\mathbf{B}'$ of $\mathbf{B}$ whose three pairs have the same colour.
 :::
 
 :::{prf:remark}
@@ -84,7 +84,7 @@ The theorem on limits of classes of finite structures is due to Fraïssé, in a 
 extends to relations properties of linear orders {cite:p}`Fraisse1954`. Ramsey's theorem for
 finite sets is of 1930 {cite:p}`Ramsey1930`. The search for classes of finite structures that
 satisfy a similar theorem began around 1970, with the theorem of Graham and Rothschild on
-parameter sets {cite:p}`GrahamRothschild1971` and that of Graham, Leeb and Rothschild on vector
+parameter sets {cite:p}`GrahamRothschild1971` and that of Graham, Leeb, and Rothschild on vector
 spaces over a finite field {cite:p}`GrahamLeebRothschild1972`. Nešetřil and Rödl proved the
 Ramsey property for finite ordered graphs, and for those without complete subgraphs of a given
 size {cite:p}`NesetrilRodl1977, NesetrilRodl1983`; Abramson and Harrington found the result for
@@ -92,7 +92,7 @@ ordered graphs and hypergraphs independently {cite:p}`AbramsonHarrington1978`.
 
 The two theories met topological dynamics in Pestov's paper of 1998, where Ramsey's theorem
 gives the extreme amenability of $\mathrm{Aut}(\mathbb{Q},<)$ {cite:p}`Pestov1998`, and in the
-work of Glasner and Weiss on $S_\infty$ {cite:p}`GlasnerWeiss2002`. Kechris, Pestov and
+work of Glasner and Weiss on $S_\infty$ {cite:p}`GlasnerWeiss2002`. Kechris, Pestov, and
 Todorcevic explained both by the general correspondence of {prf:ref}`thm-kpt`, published in 2005
 (Theorem 4.8 of {cite}`KPT2005`). They also state it for groups: the extremely amenable closed
 subgroups of $S_\infty$ are the automorphism groups of the limits of Fraïssé order classes with

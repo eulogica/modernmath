@@ -24,7 +24,7 @@ that is isometrically isomorphic to its bidual; see also
 :label: ex-reflexive-spaces
 
 Finite-dimensional spaces and Hilbert spaces are reflexive, and so are $L^p$
-and $\ell^p$ for $1<p<\infty$. The spaces $\ell^1$, $\ell^\infty$, $c$ and
+and $\ell^p$ for $1<p<\infty$. The spaces $\ell^1$, $\ell^\infty$, $c$, and
 $c_0$ are not reflexive; neither are
 $L^1$ and $L^\infty$, except for measure spaces consisting of finitely many
 atoms, nor $C(K)$ for an
@@ -35,7 +35,7 @@ infinite compact metric space $K$.
 :label: thm-kakutani
 
 A Banach space is reflexive if and only if its closed unit ball is weakly
-compact. Consequently, in a reflexive space every bounded, closed and convex
+compact. Consequently, in a reflexive space every bounded, closed, and convex
 set is weakly compact.
 :::
 

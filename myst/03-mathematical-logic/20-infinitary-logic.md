@@ -49,7 +49,7 @@ analogue for invariant Borel functions.
 For every Borel $S_\infty$-space $X$ there are a countable relational language
 $L$ and an $L_{\omega_1\omega}$ sentence $\varphi$ such that $E^X_{S_\infty}$ is
 Borel isomorphic to $\cong_\varphi$. If moreover
-$G$ is a Polish group, $Y$ a Borel $G$-space, $\cong_\varphi$ is Borel and
+$G$ is a Polish group, $Y$ a Borel $G$-space, $\cong_\varphi$ is Borel, and
 $E^Y_G\leq_B{\cong_\varphi}$, then there is an $L_{\omega_1\omega}$ sentence
 $\sigma$ with $\mathrm{Mod}(\sigma)\subseteq\mathrm{Mod}(\varphi)$ and
 $E^Y_G\sim_B{\cong_\sigma}$.
@@ -73,7 +73,7 @@ equivalent to the topological Vaught conjecture for $S_\infty$
 
 A *fragment* is a set $F$ of $L_{\omega_1\omega}$ formulas that contains the
 first-order formulas and is closed under subformulas, negation, finite
-conjunctions and disjunctions, quantification and change of variables. The *$F$-theory* $\mathrm{Th}_F(M)$ of
+conjunctions and disjunctions, quantification, and change of variables. The *$F$-theory* $\mathrm{Th}_F(M)$ of
 $M$ is the set of sentences of $F$ true in $M$,
 and a theory $T$ is *$\omega$-categorical* if any two of its countable
 models are isomorphic. The topology $t_F$ on
@@ -155,7 +155,7 @@ Lopez-Escobar proved the interpolation theorem in 1965 and, modifying Scott's ar
 analogue of {prf:ref}`thm-invariant-borel-classes` for invariant Borel functions (Section 5 and
 Theorem 5.3 of {cite}`LopezEscobar1965`). Vaught gave a proof by means of the Vaught transforms
 in 1974, which matches the levels of the Borel hierarchy with those of a hierarchy of sentences
-(Theorem 3.2, Corollary 3.3 and Section 3 of {cite}`Vaught1974`); it also gave the first proof
+(Theorem 3.2, Corollary 3.3, and Section 3 of {cite}`Vaught1974`); it also gave the first proof
 of the interpolation theorem from the first separation theorem, as Vaught observes there.
 
 Suzuki studied the orbits of the countable models of complete theories in 1970

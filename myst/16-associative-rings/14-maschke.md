@@ -34,7 +34,7 @@ that is the identity on $k$ and sends every element of $G$ to $1$.
 :::{prf:lemma}
 :label: lem-maschke-annihilator
 
-Let $k$ be a ring, $G$ a group and $\sigma\in G$ an element of finite order
+Let $k$ be a ring, $G$ a group, and $\sigma\in G$ an element of finite order
 $p$. An element $r$ of $R=kG$ satisfies $r(1-\sigma)=0$ if and only if
 $r\in R(1+\sigma+\dots+\sigma^{p-1})$.
 :::

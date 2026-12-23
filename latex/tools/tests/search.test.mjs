@@ -279,7 +279,7 @@ test("the label of a page finds the page, then its statements, and no other page
   const { S } = boot(deployed(INDEX, TEXT));
   await S.load();
   const [stem, label, title] = INDEX.entries.find((e) => e[1] === "18A05.1");
-  assert.equal(title, "Categories, objects and morphisms");
+  assert.equal(title, "Categories, objects, and morphisms");
   for (const q of ["18A05.1", "18a05.1", "Page 18A05.1"]) {
     const [first, ...others] = S.find(q);
     assert.deepEqual([first.type, first.id, first.name], ["e", stem, label], q);

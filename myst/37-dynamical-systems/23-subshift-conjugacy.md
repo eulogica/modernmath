@@ -18,7 +18,7 @@ than $1_G$ fixes a point of it. Two subshifts
 $S$ and $T$ are *topologically conjugate* if there is a homeomorphism
 $f\colon S\to T$ that commutes with the action of $G$. On the space of subshifts
 of $k^G$, with the Vietoris topology, topological conjugacy ${\mathrm{TC}}$ and
-its restrictions ${\mathrm{TC}_F}$, ${\mathrm{TC}_M}$ and ${\mathrm{TC}_{MF}}$ to the
+its restrictions ${\mathrm{TC}_F}$, ${\mathrm{TC}_M}$, and ${\mathrm{TC}_{MF}}$ to the
 free, the minimal, and the free minimal subshifts are countable Borel equivalence
 relations.
 :::
@@ -27,7 +27,7 @@ relations.
 :label: thm-subshift-e0
 
 Let $G$ be a countably infinite group and $k\geq2$. Then $E_0$ Borel embeds into
-${\mathrm{TC}}$, ${\mathrm{TC}_F}$, ${\mathrm{TC}_M}$ and ${\mathrm{TC}_{MF}}$. Hence none of these relations has a
+${\mathrm{TC}}$, ${\mathrm{TC}_F}$, ${\mathrm{TC}_M}$, and ${\mathrm{TC}_{MF}}$. Hence none of these relations has a
 complete invariant computed by a Borel function, and $G$ has uncountably many
 free minimal continuous actions on compact metric spaces, pairwise not
 topologically conjugate.
@@ -38,7 +38,7 @@ topologically conjugate.
 
 Let $G$ be a countably infinite group and $k\geq2$. If $G$ is locally finite,
 that is, if every finite subset generates a finite subgroup, then
-${\mathrm{TC}}$, ${\mathrm{TC}_F}$, ${\mathrm{TC}_M}$ and ${\mathrm{TC}_{MF}}$ are
+${\mathrm{TC}}$, ${\mathrm{TC}_F}$, ${\mathrm{TC}_M}$, and ${\mathrm{TC}_{MF}}$ are
 Borel bireducible with $E_0$. If $G$ is not locally finite, then ${\mathrm{TC}}$
 and ${\mathrm{TC}_F}$ are universal countable Borel equivalence relations. This applies in particular
 to $G=\mathbb{Z}^n$ with $n\geq1$.
@@ -80,18 +80,18 @@ Conjugacy of all homeomorphisms of the Cantor space is Borel complete
 % history
 
 That topological conjugacy of subshifts has countable classes goes back to the theorem of
-Curtis, Hedlund and Lyndon that continuous maps commuting with the shift are given by finite
+Curtis, Hedlund, and Lyndon that continuous maps commuting with the shift are given by finite
 block codes, published by Hedlund in 1969 {cite:p}`Hedlund1969`. Clemens proved in 2009 that,
 for the group $\mathbb{Z}$ and the alphabet with two symbols, this relation is a universal
 countable Borel equivalence relation, and then the same for $\mathbb{Z}^n$ (Theorems 11 and 12
 of {cite}`Clemens2009`; Theorem 11.12 of {cite}`Kechris2024`). In a memoir of 2016, received in
-2011, Gao, Jackson and Seward treated all countably infinite groups, and found that the answer
+2011, Gao, Jackson, and Seward treated all countably infinite groups, and found that the answer
 depends on whether the group is locally finite (Theorems 1.5.3 and 1.5.6 of
 {cite}`GaoJacksonSeward2016`). They asked how complex the relation is on free minimal subshifts.
 
 For minimal subshifts over $\mathbb{Z}$ the question is still open; Gao states it in the list of
 problems of Buzzi, Chandgotia, Foreman, Gao, García-Ramos, Gorodetski, Le Maître,
-Rodríguez-Hertz and Sabok (Question 1.8 of {cite}`BuzziEtAl2023`), together with two questions
+Rodríguez-Hertz, and Sabok (Question 1.8 of {cite}`BuzziEtAl2023`), together with two questions
 on Cantor minimal systems (Questions 1.6 and 1.7 of {cite}`BuzziEtAl2023`). Thomas gave in 2013
 a direct proof that conjugacy of minimal subshifts is not smooth, by means of Toeplitz subshifts
 {cite:p}`Thomas2013Subshifts`, as Kaya reports (Section 1 of {cite}`Kaya2017`). Gao and Hill
@@ -106,6 +106,6 @@ statement on free Toeplitz subshifts is taken from the book of Kechris (Example 
 {prf:ref}`rem-cantor-minimal` (Theorems 1 and 2 of {cite}`Kaya2017Pointed`). The questions
 whether conjugacy and flip conjugacy of Cantor minimal systems are Borel are answered in the
 negative by two preprints of September 2026, neither of which has been refereed. Deka, Kasprzak,
-Kunde, Kwietniak and García-Ramos show that both relations are complete analytic
-{cite:p}`DekaEtAl2026Cantor`. Dai, Deng, Shi, Wu and Yang show that conjugacy of Cantor minimal
+Kunde, Kwietniak, and García-Ramos show that both relations are complete analytic
+{cite:p}`DekaEtAl2026Cantor`. Dai, Deng, Shi, Wu, and Yang show that conjugacy of Cantor minimal
 systems is Borel bireducible with isomorphism of countable graphs {cite:p}`DaiEtAl2026Cantor`.

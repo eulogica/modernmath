@@ -15,7 +15,7 @@ $\boldsymbol{\Pi}^0_3$ set of real numbers is the trace of such a set on a line.
 \uses{def:operator-norm, def:quasi-isometry}
 \source{\cite[p.~344]{IvesPreiss2000}}
 Let $X$ and $Y$ be real Banach spaces, $W\subseteq X$ an open set, $F\colon W\to Y$ a map,
-$x\in W$ and $u\in X$. The \emph{directional derivative} of $F$ at $x$ in the direction $u$,
+$x\in W$, and $u\in X$. The \emph{directional derivative} of $F$ at $x$ in the direction $u$,
 and the \emph{one-sided directional derivative}, are the limits
 \[
  F'(x;u)=\lim_{t\to0}\frac{F(x+tu)-F(x)}t,
@@ -246,7 +246,7 @@ for the inverses is the same.
 \begin{lemma}\label{lem:radius-dependence}
 \uses{def:radial-three-cycles, def:coordinate-permutations}
 \source{\cite[Lemma~3.1]{LupiniLineTraces2026}}
-Let $p$ be a triple of distinct indices, $r,s\geq0$ and $v\in H$. Then
+Let $p$ be a triple of distinct indices, $r,s\geq0$, and $v\in H$. Then
 $\|T_{p,r}(v)-T_{p,s}(v)\|\leq10|r-s|$, and the same holds for the inverses. If $\mathbf{r}$ and
 $\mathbf{s}$ are sequences in $[0,\infty)$, then
 \[
@@ -505,7 +505,7 @@ if $z\in A$.
 \uses{def:line-trace-map, def:coordinate-permutations, prop:line-trace-map, prop:stopped-cycles, ex:shift-derivative, prop:inverse-directional-derivative}
 Let $E$ and $g$ be as in Definition~\ref{def:line-trace-map}, and let $\Omega$ be the set of the vectors
 $u=(u_0,(u_m)_{m\geq1},\alpha,\beta,\gamma)$ of $E$ with $|\langle u_0,e_1\rangle|<|\alpha|$ and $\beta\neq0$.
-It is open, nonempty and invariant under multiplication by positive numbers, and it does not depend on $A$.
+It is open, nonempty, and invariant under multiplication by positive numbers, and it does not depend on $A$.
 
 Consider a point $y=(x_0,(x_m)_{m\geq1},\rho,\sigma,z)$ with $x_m=0$ for every $m\geq0$. There $k_m=0$, the
 operator $L_0$ is $S$, and for $m\geq1$ the operator $L_m$ is a permutation of the coordinates if
@@ -570,7 +570,7 @@ Proposition~\ref{prop:directional-derivative-pi03}.
 \begin{remark}\label{rem:derivative-range-carrier}
 \uses{def:line-trace-map, prop:line-trace-map, thm:pi03-line-traces, def:derivative-range-sets, def:borel-hierarchy, prop:hierarchy-closure, thm:baire-category}
 \source{\cite[Section~5]{LupiniLineTraces2026}}
-Let $g$, $\Omega$ and $\ell_u$ be as in Theorem~\ref{thm:pi03-line-traces}, for $A=\mathbb{Q}$. Then the set
+Let $g$, $\Omega$, and $\ell_u$ be as in Theorem~\ref{thm:pi03-line-traces}, for $A=\mathbb{Q}$. Then the set
 $R_u(g)\cap C_g$ is not $\boldsymbol{\Pi}^0_2$, for every $u\in\Omega$, because its
 preimage under $\ell_u$ is $\mathbb{Q}$, which is not a $G_\delta$ set in $\mathbb{R}$ by the Baire
 category theorem (Theorem~\ref{thm:baire-category}). On the other hand, for
@@ -612,6 +612,6 @@ been refereed \cite{LupiniLineTraces2026}. They are the equivalence of
 Proposition~\ref{prop:inverse-directional-derivative}, the bound $\boldsymbol{\Pi}^0_3$ of
 Proposition~\ref{prop:directional-derivative-pi03}, the maps that depend on a real parameter
 \cite[Sections~3.1 and~3.2]{LupiniLineTraces2026}, Theorem~\ref{thm:pi03-line-traces}
-\cite[Theorem~1.1]{LupiniLineTraces2026} and its corollary \cite[Corollary~5.2]{LupiniLineTraces2026}.
+\cite[Theorem~1.1]{LupiniLineTraces2026}, and its corollary \cite[Corollary~5.2]{LupiniLineTraces2026}.
 The preprint also notes that the three-cycles are of class $C^1$. The proofs given here are those of the
 preprint.

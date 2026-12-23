@@ -41,7 +41,7 @@ $T_1$ space, the converse holds, and so
 
 - (d) every infinite subset of $A$ has an accumulation point in $A$
 
-is equivalent to (a), (b) and (c).
+is equivalent to (a), (b), and (c).
 :::
 
 :::{prf:proof}
@@ -220,5 +220,5 @@ spaces in Engelking's book (Theorem 3.10.3 of {cite}`Engelking1989`).
 
 The statements are formalised in Mathlib, in the files
 `Topology/Compactness/CountablyCompact.lean`, by Michał Świętek and Yongxi Lin,
-`Topology/Sequences.lean`, by Jan-David Salchow, Patrick Massot and Yury Kudryashov, and
+`Topology/Sequences.lean`, by Jan-David Salchow, Patrick Massot, and Yury Kudryashov, and
 `Topology/Compactness/Lindelof.lean`, by Josha Dekker.

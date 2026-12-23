@@ -5,7 +5,7 @@ The dynamical spectrum of a class of separable unital C*-algebras is the set of 
 lengths $\ell(A)=(\ell_{\operatorname{aut}}(A),\ell_{\operatorname{Aut}}(A))$ of its members
 ({prf:ref}`def-la-dynamical-length`), and that of a class of Cartan pairs the set of their
 dynamical lengths $\ell(A,D)=(\rho,\tau,d,p,q)$ ({prf:ref}`def-la-dlc-dynamical-length`). This
-page computes the spectra of AF algebras, of their standard diagonals, of their C*-diagonals
+page computes the spectra of AF algebras, of their standard diagonals, of their C*-diagonals,
 and of all their Cartan subalgebras. The positive derivation lengths of AF algebras are exactly
 the countable successor ordinals and the two upper fractional values $\alpha+\tfrac12$ and
 $\alpha+\tfrac12+\varepsilon$ of the scale $\omega_1^{\mathrm{Ph}}$ over every nonzero countable
@@ -15,7 +15,7 @@ dynamical length of a separable unital C*-algebra and every dynamical length of 
 of the Cartan values, they miss only $(0,0,1,0,1)$. The fractional values come from
 zero-dimensional incidence systems: suspended along ordinal intervals over successor bases, and
 multiplied along cofinal ordinal blocks over limit bases. The section also computes the spectra
-of the scattered, continuous-trace, simple and homogeneous classes, and shows that a calculation
+of the scattered, continuous-trace, simple, and homogeneous classes, and shows that a calculation
 on finite blocks need not determine the length of their compact wedge. For scattered algebras
 ([](#sec-afs-scattered-algebras)) the five coordinates are a common countable successor ordinal,
 except at the zero tuple and at the single tuple $\mathbf S$ of a compact Weyl groupoid with
@@ -32,10 +32,10 @@ $\{\ell(A):A\in\mathcal X\}$, and that of a class $\mathcal X$ of separable unit
 Cartan pairs is $\{\ell(A,D):(A,D)\in\mathcal X\}$. Write $\mathsf{AF}$ for the
 class of separable unital AF algebras, $\mathsf{AF}_{\mathsf{std}}$ for the
 standard AF pairs ({prf:ref}`def-standard-af-diagonal`),
-$\mathsf{AF}_{\mathsf{diag}}$ for the C*-diagonals in algebras of $\mathsf{AF}$ and
+$\mathsf{AF}_{\mathsf{diag}}$ for the C*-diagonals in algebras of $\mathsf{AF}$, and
 $\mathsf{AF}_{\mathsf{Cart}}$ for all Cartan pairs $(A,D)$ with $A\in\mathsf{AF}$;
-and $\mathcal A$, $\mathcal K$ and $\mathcal C$ for the separable unital
-C*-algebras, their C*-diagonal pairs and their Cartan pairs. For $v$ in the scale
+and $\mathcal A$, $\mathcal K$, and $\mathcal C$ for the separable unital
+C*-algebras, their C*-diagonal pairs, and their Cartan pairs. For $v$ in the scale
 let $\Delta_k(v)=(v,\ldots,v)$, with $k$ entries, and put
 
 $$
@@ -55,9 +55,9 @@ $$
 (sec-afs-notation-and-main-results)=
 ## Notation and the lower fractional exclusion
 
-Standard AF pairs, C*-diagonals (also called Kumjian diagonals) and Cartan
+Standard AF pairs, C*-diagonals (also called Kumjian diagonals), and Cartan
 pairs are as in [](#sec-fell-algebras) and [](#sec-cartan-pairs);
-the lengths $d$, $q$ and $\ell(A,D)=(\rho,\tau,d,p,q)$ are defined in
+the lengths $d$, $q$, and $\ell(A,D)=(\rho,\tau,d,p,q)$ are defined in
 [](#sec-afs-definitions). The *dynamical spectrum* of a class
 is the set of lengths its members realise.
 
@@ -448,16 +448,16 @@ can be summarised as follows.
   {prf:ref}`prop-dlc-cohomological-circle`; coefficient stability:
   {prf:ref}`thm-la-gcl-coefficients`.
 - High comparison and independent low list: {prf:ref}`thm-dlc-relative-first-dichotomy`,
-  {prf:ref}`thm-dlc-high-relative-collapse` and
+  {prf:ref}`thm-dlc-high-relative-collapse`, and
   {prf:ref}`thm-dlc-cartan-refined-half-exclusion`,
-  {prf:ref}`prop-dlc-relative-basic-comparisons`(1) and
+  {prf:ref}`prop-dlc-relative-basic-comparisons`(1), and
   {prf:ref}`cor-dlc-automorphism-main`;
   {prf:ref}`thm-dlc-five-small-value-realization-rigidity`.
 - Relative cocycle dichotomy: {prf:ref}`prop-dlc-relative-outer-diagonal-ape` and
   {prf:ref}`cor-dlc-relative-elliott-dichotomy`.
 - Boundary lifts and scalar terminal hardness: {prf:ref}`prop-afs-boundary-cartan-model` and
   {prf:ref}`prop-afs-boundary-derivations`,
-  {prf:ref}`lem-afs-boundary-cocycle-sequences` and {prf:ref}`lem-afs-boundary-cocycle-first-stage`
+  {prf:ref}`lem-afs-boundary-cocycle-sequences` and {prf:ref}`lem-afs-boundary-cocycle-first-stage`,
   and {prf:ref}`thm-afs-transfinite-summation`.
 - General lower-fraction exclusion: {prf:ref}`thm-dlc-absolute-successor-exclusion`; compact
   incidence separation and tower transport.
@@ -468,9 +468,9 @@ can be summarised as follows.
   {prf:ref}`lem-afs-directsum`.
 - Scattered rigidity and ordinal witnesses: {prf:ref}`thm-gcl-scattered-real-rigidity`,
   {prf:ref}`prop-afs-scattered-compact-endpoint`, {prf:ref}`cor-afs-scattered-trichotomy`,
-  {prf:ref}`prop-afs-realize` and {prf:ref}`cor-afs-ordinal-fell-cartan`.
+  {prf:ref}`prop-afs-realize`, and {prf:ref}`cor-afs-ordinal-fell-cartan`.
 - Geometric decomposition and residual comparison: {prf:ref}`thm-dlc-geo-thm-main`,
-  {prf:ref}`prop-dlc-geo-prop-compact-remainder` and
+  {prf:ref}`prop-dlc-geo-prop-compact-remainder`, and
   {prf:ref}`cor-dlc-five-length-principal-inner-exact`; [](#sec-afs-residual-vanishing) and
   the preliminary rows of {prf:ref}`thm-afs-structural-spectra`.
 
@@ -1151,7 +1151,7 @@ $1$ to a common high-value tuple leaves the latter value unchanged.
 ### Diagonal boundary extensions
 
 The diagonal boundary algebras are split essential extensions of a commutative
-algebra by $c_0(\mathbb N,M_2)$. Their Cartan subalgebras, derivations and
+algebra by $c_0(\mathbb N,M_2)$. Their Cartan subalgebras, derivations, and
 automorphisms are computed from the boundary data.
 
 :::{prf:definition} Diagonal boundary extensions
@@ -3314,7 +3314,7 @@ The cohomological and relative automorphism lengths of the canonical Cartan pair
 {prf:ref}`prop-afs-boundary-cartan-model` are computed directly from their
 two-point-orbit groupoids, with the continuous cocycle cohomology and the lengths
 of {prf:ref}`def-la-cohomological-length`,
-{prf:ref}`def-la-bounded-cohomological-length` and {prf:ref}`def-la-dlc-relative-lengths`.
+{prf:ref}`def-la-bounded-cohomological-length`, and {prf:ref}`def-la-dlc-relative-lengths`.
 
 :::{prf:lemma} Cocycles as sequences
 :label: lem-afs-boundary-cocycle-sequences
@@ -4148,7 +4148,7 @@ Let $A$ be a separable unital scattered C*-algebra.
 2. Every C*-subalgebra of $A$ containing its unit is scattered.
 3. If $D$ is an abelian C*-subalgebra of $A$ containing its unit, in particular a
    Cartan subalgebra, then $D\cong C(X)$ for a compact metrizable space $X$ that is
-   scattered, countable and zero-dimensional.
+   scattered, countable, and zero-dimensional.
 :::
 
 :::{prf:proof}
@@ -4190,7 +4190,7 @@ groupoid of $(A,D)$. {prf:ref}`cor-afs-rt-cor-comparison` gives
 $d(A)=\rho(G)$, and $\rho(G)$ is the bounded-real cohomological length
 $\ell^1_{\mathrm b}(G;\mathbb R)$ of
 {prf:ref}`def-la-bounded-cohomological-length`. The groupoid $G$ is
-second-countable, locally compact, Hausdorff and étale, so it is a locally
+second-countable, locally compact, Hausdorff, and étale, so it is a locally
 compact Polish groupoid, and its unit space, the spectrum of $D$, is compact and
 scattered by {prf:ref}`lem-afs-scattered-basics`(3). By
 {prf:ref}`thm-gcl-scattered-real-rigidity`, $\rho(G)$ is $0$ or a countable
@@ -4214,7 +4214,7 @@ $\ell(A,D)=\mathbf S$ otherwise.
 
 :::{prf:proof}
 By {prf:ref}`lem-afs-scattered-basics`(3), the unit space $X$ of $G$ is compact,
-countable and zero-dimensional; $G$ is effective
+countable, and zero-dimensional; $G$ is effective
 ([](#sec-afs-the-five-cartan-coordinates)). {prf:ref}`lem-afs-compact`
 gives the equivalence of (1) and (2), and {prf:ref}`prop-afs-inputs`(iv) that
 of (2) and (3). By {prf:ref}`prop-afs-inputs`(iii), $\rho(G)\leq\tau(G)$, so
@@ -4230,8 +4230,8 @@ $\rho=d$ or $(\rho,d)=(0,1)$, so $d(A)\in\{0,1\}$. If $d(A)=0$, then $q(A)=0$ by
 ({prf:ref}`lem-afs-scattered-basics`(1)); if $d(A)=1$, then $q(A)=1$ by
 {prf:ref}`prop-afs-inputs`(i). As $\rho\leq\tau\leq p\leq q$, every coordinate is
 at most $1$, so by {prf:ref}`prop-afs-inputs`(iv) the tuple is one of
-$\Delta_5(0)$, $\mathbf H$, $\mathbf S$, $\mathbf J$, $\Delta_5(1)$ and $\mathbf T$;
-since $\rho=\tau=0$, it is $\Delta_5(0)$, $\mathbf S$ or $\mathbf T$, and $\mathbf T$
+$\Delta_5(0)$, $\mathbf H$, $\mathbf S$, $\mathbf J$, $\Delta_5(1)$, and $\mathbf T$;
+since $\rho=\tau=0$, it is $\Delta_5(0)$, $\mathbf S$, or $\mathbf T$, and $\mathbf T$
 is excluded by {prf:ref}`prop-afs-lowexclude`, $A$ being AF. If $G$ is
 principal, $D$ is a C*-diagonal ({prf:ref}`prop-cstar-diagonal`), and
 {prf:ref}`cor-afs-rt-cor-comparison` leaves only $\Delta_5(0)$. If $G$ is not
@@ -4416,7 +4416,7 @@ $\rho=\tau=d=p=q=\alpha$.
 :label: rem-afs-scattered-low-tuples
 
 Of the six tuples of {prf:ref}`prop-afs-inputs`(iv), exactly $\Delta_5(0)$,
-$\mathbf S$ and $\Delta_5(1)$ are dynamical lengths of Cartan pairs with scattered
+$\mathbf S$, and $\Delta_5(1)$ are dynamical lengths of Cartan pairs with scattered
 ambient algebra. By {prf:ref}`cor-afs-scattered-trichotomy`, the circle
 coordinate of such a pair is $0$ or a successor ordinal, and the tuples with circle
 coordinate $0$ are $\Delta_5(0)$ and $\mathbf S$; this excludes $\mathbf H$ and
@@ -4444,7 +4444,7 @@ particular $d(A_0)=1$. As $A_0$ is unital and AF, it has a standard AF diagonal
 $D'$, which is a C*-diagonal ({prf:ref}`prop-standard-af-diagonal`), so
 {prf:ref}`cor-afs-rt-cor-comparison` makes all five coordinates of
 $\ell(A_0,D')$ equal to $d(A_0)=1$. An isomorphism of Cartan pairs carries the
-derivations, automorphisms and Weyl twist of one pair onto those of the other, so it
+derivations, automorphisms, and Weyl twist of one pair onto those of the other, so it
 preserves the five coordinates; the two pairs are therefore not isomorphic.
 :::
 
@@ -4458,7 +4458,7 @@ scattered $2$-subhomogeneous AF Fell algebra with $d=q=\beta+1$.
 :::{prf:proof}
 For $\beta =0$,
 the algebra $A_{0}$ of {prf:ref}`prop-afs-length-one-fell` is separable,
-unital, $2$-subhomogeneous, scattered and a Fell algebra, with
+unital, $2$-subhomogeneous, scattered, and a Fell algebra, with
 $d(A_0)=q(A_0)=1$. Now let $\beta >0$ be countable, and choose a countable ordinal
 $\gamma$ such that $\beta =1+\gamma$: if $\beta$ is finite, take its
 predecessor, while if $\beta$ is infinite, take $\gamma =\beta$. The algebra
@@ -4503,9 +4503,9 @@ equal to $\alpha$.
    then $\ell_{\operatorname{aut}}(A)=\ell_{\operatorname{Aut}}(A)\in V_{\mathsf{AF}}$.
    Every value in $O$ is realised by a scattered $2$-subhomogeneous AF Fell algebra.
 2. At or below the first level, the dynamical lengths of standard AF pairs and
-   of C*-diagonals in AF algebras are $\Delta_5(0)$, $\mathbf H$ and $\Delta_5(1)$,
+   of C*-diagonals in AF algebras are $\Delta_5(0)$, $\mathbf H$, and $\Delta_5(1)$,
    and those of Cartan subalgebras of AF algebras are $\Delta_5(0)$, $\mathbf H$,
-   $\mathbf S$, $\mathbf J$ and $\Delta_5(1)$.
+   $\mathbf S$, $\mathbf J$, and $\Delta_5(1)$.
 3. Every positive value of $\ell_{\operatorname{aut}}$ on $\mathsf{AF}$ is
    realised by a standard AF pair, all of whose five coordinates are equal.
 4. Consequently
@@ -4575,9 +4575,9 @@ on the scale and the exclusion of the lower fractional values over successor bas
 ordinals are realised by the scattered $2$-subhomogeneous Fell AF algebras of
 {prf:ref}`prop-afs-realize` and {prf:ref}`cor-afs-ordinal-fell-cartan`, the fractional values by
 {prf:ref}`thm-la-afs-realizations`, and the low values by matrix algebras, the
-CAR algebra and the unitisation of $c_0(\mathbb{N},M_2)$ with their standard
+CAR algebra, and the unitisation of $c_0(\mathbb{N},M_2)$ with their standard
 diagonals. For C*-diagonals of the nuclear algebra $A$ one has $\rho=d$, which
-removes $\mathbf S$, $\mathbf J$ and $\mathbf T$ from the low list of
+removes $\mathbf S$, $\mathbf J$, and $\mathbf T$ from the low list of
 {prf:ref}`thm-la-dlc-comparison`(4); every AF algebra has a standard AF diagonal,
 which is a C*-diagonal ({prf:ref}`prop-standard-af-diagonal`). For arbitrary
 Cartan subalgebras, {prf:ref}`prop-la-afs-low-exclusion` removes $\mathbf T$,
@@ -4752,9 +4752,9 @@ length as common value, so {prf:ref}`thm-la-afs-transfer` realises it by a
 standard AF pair. At or below the first level, a residual comparison for
 residually topologically principal Weyl groupoids, which applies to
 every C*-diagonal because its Weyl groupoid is principal, leaves only
-$\Delta_5(0)$, $\mathbf H$ and $\Delta_5(1)$, the low values of standard AF pairs.
+$\Delta_5(0)$, $\mathbf H$, and $\Delta_5(1)$, the low values of standard AF pairs.
 For arbitrary Cartan pairs the low list of {prf:ref}`thm-la-dlc-comparison`(4)
-adds $\mathbf S$, $\mathbf J$ and $\mathbf T$; the first two occur in AF algebras,
+adds $\mathbf S$, $\mathbf J$, and $\mathbf T$; the first two occur in AF algebras,
 and $\mathbf T$ occurs for the reflection crossed product of the interval but, by
 {prf:ref}`prop-la-afs-low-exclusion`, in no AF algebra.
 
@@ -4763,7 +4763,7 @@ and $\mathbf T$ occurs for the reflection crossed product of the interval but, b
 
 All algebras below are separable and unital. Put $V=V_{\mathsf{AF}}$ and
 $\Delta_k(V)=\{\Delta_k(v):v\in V\}$, and write $\mathbf Z=\Delta_5(0)$. The
-dynamical spectra of the algebras, of their Cartan pairs and of their C*-diagonal
+dynamical spectra of the algebras, of their Cartan pairs, and of their C*-diagonal
 pairs in the following classes are:
 
 $$
@@ -4786,7 +4786,7 @@ $n$-subhomogeneous, or $n$-subhomogeneous Fell, for any fixed $n\geq2$, also whe
 the largest dimension of an irreducible representation is required to equal $n$;
 the last row applies to $n$-homogeneous algebras for every $n\geq1$. An algebra
 with a fractional common length is not scattered. Every positive value has a Fell
-AF realisation, which is liminal, does not have continuous trace and has a
+AF realisation, which is liminal, does not have continuous trace, and has a
 non-Hausdorff primitive ideal space.
 :::
 
@@ -4816,12 +4816,12 @@ Hausdorff spectrum exactly when it has continuous trace.
 :label: cor-la-afs-structural-subclasses
 
 The scattered row of {prf:ref}`thm-la-afs-structural` remains valid under any
-combination of the AF, preliminary, liminal, Fell and $n$-subhomogeneous conditions, for a
+combination of the AF, preliminary, liminal, Fell, and $n$-subhomogeneous conditions, for a
 fixed $n\geq2$, and the spectrum of the standard AF diagonals in these scattered
 classes is $\{\Delta_5(0)\}\cup\Delta_5(O)$. The simple row remains valid in the
-simple AF class, also for standard AF pairs, while simple preliminary, liminal, Fell and
+simple AF class, also for standard AF pairs, while simple preliminary, liminal, Fell, and
 subhomogeneous algebras are matrix algebras. The continuous-trace, homogeneous,
-commutative and finite-dimensional classes, and their AF subclasses, have spectra
+commutative, and finite-dimensional classes, and their AF subclasses, have spectra
 $\{(0,0)\}$ and $\{\Delta_5(0)\}$.
 :::
 
@@ -4830,7 +4830,7 @@ This is {prf:ref}`cor-afs-resolved-structural`.
 :::
 
 *Proof summary.* The witnesses of the scattered row can be chosen scattered,
-$2$-subhomogeneous, Fell and AF, with standard AF diagonals, and a matrix summand
+$2$-subhomogeneous, Fell, and AF, with standard AF diagonals, and a matrix summand
 fixes the largest dimension of an irreducible representation. A simple preliminary unital
 algebra is a matrix algebra, and the remaining classes have continuous trace.
 
@@ -5333,7 +5333,7 @@ At the top let $d=\Delta F\in \mathsf H_\beta$ with $x=F(\Omega)\in X$, and let
 $b\in B$ with $\|b-x\|<\epsilon$. Since $\{0\}$ is clopen in $L$, the
 function equal to $0$ at $0$ and to $b-x$ on $(0,\Omega]$ is
 continuous; adding it to $F$ gives $F'\in C(L,Y)$ with $F'(0)=0$,
-$F'(\Omega)=b\in B$ and $\|F'-F\|_\infty=\|b-x\|<\epsilon$. Hence
+$F'(\Omega)=b\in B$, and $\|F'-F\|_\infty=\|b-x\|<\epsilon$. Hence
 $\Delta F'\in N$ and $\|\Delta F'-d\|_\beta<\epsilon$.
 :::
 
@@ -5355,7 +5355,7 @@ canonical stage indices are assigned below by $\operatorname{ind}$.
 :::{prf:lemma} Predecessor continuity of partial primitives
 :label: lem-afs-suc-lem-partial
 
-Let $0<\delta\le\beta$, let $J=[a,b]$ be a $\delta$-gap and let
+Let $0<\delta\le\beta$, let $J=[a,b]$ be a $\delta$-gap, and let
 $a\le\xi<b$. Then there are $\eta<\delta$ and $c<\infty$ such that
 
 $$
@@ -5439,7 +5439,7 @@ contained in a single $\delta$-gap, $\|d-e\|_\eta<\rho$. The local
 primitives vanish at both endpoints of the retained gaps, and there
 are finitely many of them, so setting the potential equal to $0$
 outside them yields a continuous $G:L\to Y$ with $G(0)=0$,
-$G(\Omega)=0\in B$ and $\Delta G=e$. Hence $e\in N$ and
+$G(\Omega)=0\in B$, and $\Delta G=e$. Hence $e\in N$ and
 
 $$
  \|e\|_N=\max\bigl(\|G\|_\infty,0\bigr)
@@ -5680,12 +5680,12 @@ $$ (eq-afs-suc-eq-scalar)
 
 :::{prf:proof}
 If $a=\Delta g$ with $g\in C(L,\mathbb R)$ and $g(0)=0$, then
-$F=gu\in C(L,Y)$ satisfies $F(0)=0$, $\Delta F=J_ua$ and
+$F=gu\in C(L,Y)$ satisfies $F(0)=0$, $\Delta F=J_ua$, and
 $F(\Omega)=g(\Omega)u\in B$, because $B$ is a linear subspace
 containing $u$. Conversely suppose $J_ua=\Delta F$ with
 $F\in C(L,Y)$, $F(0)=0$, $F(\Omega)\in B$. Choose a continuous linear
 functional $\varphi$ on $Y$ with $\varphi(u)=1$ and put
-$g=\varphi\circ F$. Then $g\in C(L,\mathbb R)$, $g(0)=0$ and
+$g=\varphi\circ F$. Then $g\in C(L,\mathbb R)$, $g(0)=0$, and
 $\Delta g=\varphi(J_ua)=a$.
 :::
 
@@ -5804,7 +5804,7 @@ The relation $\sim$ is the equivalence relation induced on the compact
 metrizable space $M=K\sqcup(\mathcal E\times L)$ by the continuous map
 $\phi$ defined on the compact subset
 $A=K\sqcup(\mathcal E\times\{0,\Omega\})$ by $\phi=\mathrm{id}$ on $K$,
-$\phi(e,0)=s(e)$ and $\phi(e,\Omega)=t(e)$; explicitly it is
+$\phi(e,0)=s(e)$, and $\phi(e,\Omega)=t(e)$; explicitly it is
 $\{(x,x):x\in M\}\cup\{(x,y)\in A\times A:\phi(x)=\phi(y)\}$, a closed
 subset
 of $M\times M$. Hence $K_\beta$ is compact metrizable.
@@ -5849,7 +5849,7 @@ $N_\beta$ onto $N_\beta(B)$. Moreover it carries the intrinsic norm
 $\|\partial F\|_{N_\beta}=\operatorname{dist}(F,\ker\partial)$ to a norm equivalent to
 $\|\cdot\|_N$, within the factor $2$ in both directions. In
 particular $(C(\mathcal E_\beta,\mathbb R),N_\beta)$ and $(Z,N_\beta(B))$ have
-the same canonical stages, intrinsic topologies and ambient
+the same canonical stages, intrinsic topologies, and ambient
 pointclasses.
 :::
 
@@ -5912,7 +5912,7 @@ is the bounded-cocycle form of the Gottschalk–Hedlund theorem ({prf:ref}`lem-a
 
 There are compact metrizable zero-dimensional incidence systems
 $(K,\mathcal E,s,t)$ with $Y=C(\mathcal E,\mathbb R)$,
-$B=\partial C(K,\mathbb R)$ and $X=\overline{B}^{\,Y}$ such that, respectively,
+$B=\partial C(K,\mathbb R)$, and $X=\overline{B}^{\,Y}$ such that, respectively,
 
 - (i) $B$ is a proper dense $F_\sigma$ subspace of $X$;
 - (ii) $B$ is a proper dense subspace of $X$ which is $D(\boldsymbol\Pi^0_2)$ but
@@ -6328,7 +6328,7 @@ compact quotient. Adding the transpose relation and the diagonal changes
 neither the intrinsic pair nor its uniform norm.
 
 {prf:ref}`lem-dlc-inc-lem-path-gauge` applies here because $K$ is compact metrizable and $F$ is
-compact, reflexive and symmetric: the gauge $p_1$ of $\overline{B_{N_F}}^{\,P_F}$ is half the
+compact, reflexive, and symmetric: the gauge $p_1$ of $\overline{B_{N_F}}^{\,P_F}$ is half the
 supremum of the path sums of $c\in P_F$ along $F$, both sides possibly infinite.
 
 :::{prf:remark}
@@ -7358,7 +7358,7 @@ For the first pair use {prf:ref}`thm-afs-lim-thm-all-limit-halves` and
 the boundary construction {eq}`eq-afs-boundaryalgebra` before
 identifying the two points; for the second use
 {prf:ref}`cor-afs-limref-incidence-refined` and the same construction
-after the identification. The AF, unital and $2$-subhomogeneous
+after the identification. The AF, unital, and $2$-subhomogeneous
 assertions and the standard AF diagonals were proved above, as were
 the two absolute values $d(A_\lambda)=\lambda+\tfrac12$ and
 $d(A_\lambda^\sharp)=\lambda+\tfrac12+\varepsilon$ and the constancy of the
@@ -7380,7 +7380,7 @@ $v=\alpha+\tfrac12+\varepsilon$ with $0<\alpha<\omega_1$. If $\alpha$ is a
 successor, apply {prf:ref}`cor-afs-suc-cor-af` with $\mu=\alpha$; if
 $\alpha$ is a limit, apply {prf:ref}`cor-afs-limref-af-realization` with
 $\lambda=\alpha$. In both cases the resulting algebra is separable,
-unital and $2$-subhomogeneous, the diagonal is a standard AF diagonal,
+unital, and $2$-subhomogeneous, the diagonal is a standard AF diagonal,
 and $\ell(A,D)=\Delta_5(v)$; in particular $d(A)=q(A)=v$. Apply
 {prf:ref}`cor-afs-direct-incidence-fell` to the compact incidence
 system used in that construction. This directly gives a
@@ -7820,7 +7820,7 @@ no lower bound for the residual length.
 :label: cor-afs-cartanbidual
 
 Let $(A,D)$ be a separable unital Cartan pair, with Weyl groupoid $G$,
-unit space $X$, boundary space $N=B^1(G,\mathbb R)$ and uniform closure
+unit space $X$, boundary space $N=B^1(G,\mathbb R)$, and uniform closure
 $P=P_G$. If $N$ is infinite-dimensional, all conclusions of
 {prf:ref}`prop-afs-incidencebidual` apply to this pair. In particular
 they apply when $s_1^N(P)\ne N$, equivalently when $\rho(G)>2$.
@@ -7831,7 +7831,7 @@ $\rho(G)=\sigma+\tfrac12-\varepsilon$ with $\sigma\geq2$; by
 
 :::{prf:proof}
 The unit space $X$ is compact metrizable. Apply the proposition with
-$K=X$, $E=G$ and the range and source maps: its incidence gradient is
+$K=X$, $E=G$, and the range and source maps: its incidence gradient is
 exactly the real coboundary map, with the same intrinsic norm. If $N$
 were finite-dimensional, it would be closed in $P$, so $P=N$ and
 $s_1^N(P)=N$.
@@ -8174,7 +8174,7 @@ $\beta+1$, where $\sigma=1+\beta$, with terminal denominator in
 $\boldsymbol\Sigma^0_2(H_\beta)$, that denominator fails the ambient additive test,
 and $d(A)=\sigma+\tfrac12$. Equivalently, no standard AF pair,
 no C*-diagonal in
-a separable unital AF algebra and no Cartan subalgebra of one has
+a separable unital AF algebra, and no Cartan subalgebra of one has
 dynamical quintuple $\Delta_5(v)$; and no standard AF groupoid has a
 real boundary pair $(P,N)$ of Solecki rank $\beta+1$ with
 $N\in\boldsymbol\Sigma^0_2(H_\beta)$ and $N\in\boldsymbol\Sigma^0_{\sigma+1}(P)$.
@@ -8191,7 +8191,7 @@ for the diagonal classes also follow from {prf:ref}`rem-afs-residual`.
 ## The notation of [](#sec-dynamical-spectra-af)
 
 In the notation of this section, $d(A)=\ell_{\operatorname{aut}}(A)$ and
-$q(A)=\ell_{\operatorname{Aut}}(A)$, by {eq}`eq-afs-ddef`, {eq}`eq-afs-qdef` and
+$q(A)=\ell_{\operatorname{Aut}}(A)$, by {eq}`eq-afs-ddef`, {eq}`eq-afs-qdef`, and
 {prf:ref}`def-la-dynamical-length`, and the quintuple
 {eq}`eq-afs-elldef` is the dynamical length of
 {prf:ref}`def-la-dlc-dynamical-length`. A C*-algebra satisfying Fell's
@@ -8201,7 +8201,7 @@ algebra ({prf:ref}`def-fell-algebra`), and standard AF pairs are those of
 
 % history
 
-The absolute coordinates continue an older study of derivations. Kadison, Lance and Ringrose
+The absolute coordinates continue an older study of derivations. Kadison, Lance, and Ringrose
 showed in 1967 that the inner derivations of a C*-algebra are norm closed if and only if its
 inner automorphisms are so (Theorem 5.3 of {cite}`KadisonLanceRingrose1967`), and in the
 following year Sakai proved that every derivation of a simple unital C*-algebra is inner
@@ -8221,9 +8221,9 @@ subgroup in 1999 (Theorem 2.1 and Lemma 2.3 of {cite}`Solecki1999`); see also p.
 Solecki in 2006 (p. 501 and Section 2 of {cite}`FarahSolecki2006`). Lupini characterised the
 subgroups of the sequence by their Borel class, and compared the Borel classes of a subgroup in
 the group and in a term of the sequence (Section 4, Lemmas 4.2 and 4.3, Corollary 5.3, Theorem
-5.4 and Proposition 10.1 of {cite}`LupiniJEMS2026`). The classification of the Borel classes and
+5.4, and Proposition 10.1 of {cite}`LupiniJEMS2026`). The classification of the Borel classes and
 the criterion for potential classes are used in the form given to them by a corrigendum, posted
-on Zenodo and not refereed (Amended Theorems 3.3(2), 3.3(3) and 6.1 of
+on Zenodo and not refereed (Amended Theorems 3.3(2), 3.3(3), and 6.1 of
 {cite}`LupiniCorrigendum2026`), and {prf:ref}`lem-dlc-inc-lem-regularization` is taken from it
 (proof of Proposition 12 and Section 2.5 of {cite}`LupiniCorrigendum2026`). For the descriptive
 set theory of the examples see the books of Kechris (Section 6.C and Exercise 23.11 of
@@ -8233,11 +8233,11 @@ The diagonals of AF algebras were constructed by Strătilă and Voiculescu in 19
 Sections 1.1.1–1.1.10 of {cite}`StratilaVoiculescu1975`), and Drinen showed in 2000 that they
 are C*-diagonals (Theorem 3 of {cite}`Drinen2000`). Kumjian had described the C*-diagonals by
 groupoids in 1986 {cite:p}`Kumjian1986`. The Weyl groupoid and the twist of a Cartan pair are
-those of Renault (Proposition 3.6(i), Theorem 5.9 and Proposition 5.11 of {cite}`Renault2008`).
+those of Renault (Proposition 3.6(i), Theorem 5.9, and Proposition 5.11 of {cite}`Renault2008`).
 The case of a compact principal groupoid uses the theorem of Muhly and Williams on twisted
 algebras with continuous trace (Theorem 4.2 of {cite}`MuhlyWilliams1992`) and results of Sims
 and Williams on the amenability of Fell bundles (Theorems 1 and 4 of {cite}`SimsWilliams2013`).
-The facts on Fell algebras are in the paper of an Huef, Kumjian and Sims (Introduction and proof
+The facts on Fell algebras are in the paper of an Huef, Kumjian, and Sims (Introduction and proof
 of Theorem 5.14(2) of {cite}`anHuefKumjianSims2011`). The sequences of matrices that converge to
 a diagonal matrix are an example in Blackadar's book (Example IV.1.1.9 of
 {cite}`Blackadar2006`); for their primitive spectrum see the paper of Lazar and Taylor (Section
@@ -8263,15 +8263,15 @@ extensions and the Fell algebras of [](#sec-afs-boundary-fell).
 The comparison of the coordinates is taken from four further preprints of the same year and
 author, which have not been refereed either. The first defines the scale and the absolute
 lengths, and proves that the two agree when the derivation length is positive (Sections 2.1–2.3,
-Theorem 2.3, Section 4.1, Definition 6.3, Section 7.1, Lemma 9.6 and Theorem 9.29 of
+Theorem 2.3, Section 4.1, Definition 6.3, Section 7.1, Lemma 9.6, and Theorem 9.29 of
 {cite}`LupiniDerivationLength2026`). The second compares the relative lengths of a Cartan
 subalgebra {cite:p}`LupiniNormalizer2026`, and the third the real and the circle-valued cocycles
-(equation (1), Lemma 2.1 and Theorem 4.1 of {cite}`LupiniGroupoidLength2026`). The last defines
+(equation (1), Lemma 2.1, and Theorem 4.1 of {cite}`LupiniGroupoidLength2026`). The last defines
 the dynamical length (equation (6) of {cite}`LupiniCartanLength2026`) and contains the
 correspondence between cocycles and derivations (Propositions 3.1 and 3.2 of
-{cite}`LupiniCartanLength2026`), the geometric decomposition (Theorem 4.28, Proposition 4.33 and
+{cite}`LupiniCartanLength2026`), the geometric decomposition (Theorem 4.28, Proposition 4.33, and
 Corollary 4.37 of {cite}`LupiniCartanLength2026`), the exclusion of the lower fractions
-(Theorems 5.1 and 5.3, Lemma 5.7 and Proposition 5.8 of {cite}`LupiniCartanLength2026`), and the
+(Theorems 5.1 and 5.3, Lemma 5.7, and Proposition 5.8 of {cite}`LupiniCartanLength2026`), and the
 results on general locally compact Polish groupoids quoted in [](#sec-afs-companion-scope)
 (Corollary 7.2 and Theorems 7.12 and 7.14 of {cite}`LupiniCartanLength2026`).
 
@@ -8285,7 +8285,7 @@ in 1952 that surjections between Banach spaces have continuous right inverses (T
 weakly compact operators on spaces of continuous functions (Théorème 9 and Corollaire 1, p. 168
 of {cite}`Grothendieck1953`). For the second dual of a C*-algebra and its predual see Sakai's
 book (Theorem 1.17.2, p. 43, and concluding remark 1 to Section 1.8, p. 21 of
-{cite}`Sakai1971`), and for sequences and series that of Diestel (Chapters III, V and VII of
+{cite}`Sakai1971`), and for sequences and series that of Diestel (Chapters III, V, and VII of
 {cite}`Diestel1984`). The extension of an operator range in {prf:ref}`prop-afs-lr-prop-pushout`
 is a variant of a construction of Banakh, whose ranges are homeomorphic to products
 (Propositions 6.1 and 6.5(1) of {cite}`Banakh2000`). The ranges of exact additive class are

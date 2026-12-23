@@ -35,7 +35,7 @@ For a ring $R$ the following are equivalent:
 If ${}_RR$ is semisimple, every cyclic module $Rm$ is a quotient of ${}_RR$ and so
 semisimple, and every module is the sum of its cyclic submodules, hence of
 simple submodules, hence semisimple by {prf:ref}`prop-semisimple-module`;
-so (1), (2) and (3) are equivalent, and (2) and (4) are equivalent by the
+so (1), (2), and (3) are equivalent, and (2) and (4) are equivalent by the
 definitions. A module is projective if and only if every surjection onto it
 splits, and injective if and only if every injection from it splits, which
 gives (4)$\Rightarrow$(5), (6), (7). If every cyclic module $R/\mathfrak{A}$
@@ -82,7 +82,7 @@ $I=M_n(\mathfrak{A})$.
 Let $D$ be a division ring and $R=M_n(D)$, and let $V=D^n$ be the column
 space, a left $R$-module and a right $D$-vector space.
 
-1. $R$ is simple, left semisimple, left artinian and left noetherian.
+1. $R$ is simple, left semisimple, left artinian, and left noetherian.
 1. $V$ is, up to isomorphism, the only simple left $R$-module; it is
    faithful, and ${}_RR\cong V^n$.
 1. The endomorphism ring $\mathrm{End}({}_RV)$, acting on the right of $V$,
@@ -163,7 +163,7 @@ rings are called *simple artinian*.
 :::{prf:theorem} Double centraliser property
 :label: thm-rieffel
 
-Let $R$ be a simple ring, $\mathfrak{A}$ a non-zero left ideal of $R$ and
+Let $R$ be a simple ring, $\mathfrak{A}$ a non-zero left ideal of $R$, and
 $D=\mathrm{End}({}_R\mathfrak{A})$, acting on the right of $\mathfrak{A}$. Then
 the map $f$ sending $r\in R$ to the left multiplication by $r$ is an
 isomorphism of $R$ onto $\mathrm{End}(\mathfrak{A}_D)$. This is sometimes called the *double centraliser property*
@@ -264,7 +264,7 @@ to Molien the second statement of {prf:ref}`cor-wedderburn-algebras` for $k=\mat
 of {cite}`Lam2001`). Wedderburn found a method that works over every field, in a paper of 1907
 that appeared in 1908 {cite:p}`Wedderburn1908`. Wedderburn called an algebra semisimple when it
 has no nilpotent ideal other than zero, and showed that it is then a product of matrix algebras
-over division algebras (pp. 1, 39 and 49 of {cite}`Lam2001`).
+over division algebras (pp. 1, 39, and 49 of {cite}`Lam2001`).
 
 In 1927 Artin replaced the finite dimension by the two chain conditions for one-sided ideals, on
 the model of Noether's theory of ideals {cite:p}`Artin1927Hyperkomplex`. Hopkins and Levitzki

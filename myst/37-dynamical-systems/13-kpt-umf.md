@@ -123,15 +123,15 @@ is extremely amenable ({prf:ref}`thm-kpt`).
 :::{figure} ../../figures/convex-orders.svg
 :name: fig-convex-orders
 :figclass: enc-figure
-:alt: Nine points in three classes, drawn as circles, squares and triangles, in an order where each class is an interval and in an order where it is not
+:alt: Nine points in three classes, drawn as circles, squares, and triangles, in an order where each class is an interval and in an order where it is not
 :width: 100%
 
-{prf:ref}`ex-kpt-computations`(2), on nine points of the equivalence relation in three classes, drawn as circles, squares and triangles; each order is listed from least to greatest. (a) A convex order: every class is an interval. (b) An order that is not convex: there are points of other classes between the circles.
+{prf:ref}`ex-kpt-computations`(2), on nine points of the equivalence relation in three classes, drawn as circles, squares, and triangles; each order is listed from least to greatest. (a) A convex order: every class is an interval. (b) An order that is not convex: there are points of other classes between the circles.
 :::
 
 % history
 
-Kechris, Pestov and Todorcevic introduced the method in 2005 {cite:p}`KPT2005`. The model was
+Kechris, Pestov, and Todorcevic introduced the method in 2005 {cite:p}`KPT2005`. The model was
 the description of the universal minimal flow of $S_\infty$ by linear orders, which Glasner and
 Weiss had found {cite:p}`GlasnerWeiss2002`, and which is {prf:ref}`ex-kpt-sets`. Reasonable
 expansions and the flow of admissible orders are defined in this paper. The ordering property
@@ -145,7 +145,7 @@ co-precompact subgroups, the technique that Pestov had used for $S_\infty$
 
 The computations of {prf:ref}`ex-kpt-computations` are in Section 8 of the same paper
 {cite:p}`KPT2005`. They rest on Ramsey theorems of others: that of Nešetřil and Rödl for ordered
-graphs and hypergraphs {cite:p}`NesetrilRodl1977, NesetrilRodl1983`, that of Graham, Leeb and
+graphs and hypergraphs {cite:p}`NesetrilRodl1977, NesetrilRodl1983`, that of Graham, Leeb, and
 Rothschild for vector spaces {cite:p}`GrahamLeebRothschild1972`, and that of Graham and
 Rothschild, in its dual form, for Boolean algebras {cite:p}`GrahamRothschild1971`. For the
 rational Urysohn space the Ramsey property of finite ordered metric spaces was needed. Nešetřil

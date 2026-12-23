@@ -6,7 +6,7 @@ logic action of $S_\infty$ on $\mathrm{Mod}(L)$ ({prf:ref}`def-logic-action`),
 a universal Borel $S_\infty$-space when $L$ has relation symbols of unbounded
 arity ({prf:ref}`thm-logic-action-universal`). Classifying a problem by countable structures,
 considered up to isomorphism, is a natural generalisation of concrete
-classification. Isomorphism of countable graphs, trees, linear orders, groups
+classification. Isomorphism of countable graphs, trees, linear orders, groups,
 and fields is the most complicated problem of this kind, and it is not Borel.
 Above every Borel equivalence relation sits its Friedman–Stanley jump.
 
@@ -40,7 +40,7 @@ structures is Borel reducible to it.
 The class of countable graphs is Borel complete.
 :::
 
-:::{prf:theorem} Trees, linear orders, groups and fields
+:::{prf:theorem} Trees, linear orders, groups, and fields
 :label: thm-friedman-stanley-complete
 
 The classes of countable trees and of countable linear orders are Borel
@@ -108,7 +108,7 @@ isomorphism as a case of the invariant sets of a group action {cite:p}`Vaught197
 comparison of classes of countable structures by Borel maps begins with the paper of Friedman
 and Stanley of 1989 {cite:p}`FriedmanStanley1989`, one of the two papers from which the theory
 of Borel reducibility started, independently of each other; the other is that of Harrington,
-Kechris and Louveau ({cite}`HKL1990`; p. 61 of {cite}`Friedman2000`). Friedman and Stanley
+Kechris, and Louveau ({cite}`HKL1990`; p. 61 of {cite}`Friedman2000`). Friedman and Stanley
 wished to measure how complicated a class of structures is, and called an invariant Borel class
 complete when every other such class has a Borel map into it that is well defined and injective
 on isomorphism types. They used without proof that the class of binary relations is complete,
@@ -141,6 +141,6 @@ admit classification by countable structures. The book of 2000 gives the definit
 (Definition 2.38 of {cite}`Hjorth2000`), and a criterion for an orbit equivalence relation to
 have no such classification, which is the subject of [](#sec-turbulence).
 
-The text follows the books of Hjorth {cite:p}`Hjorth2000` and Gao (Chapters 8, 10 and 13 of
+The text follows the books of Hjorth {cite:p}`Hjorth2000` and Gao (Chapters 8, 10, and 13 of
 {cite}`Gao2009`). {prf:ref}`def-borel-complete` is that of Gao; the other definition mentioned
 there is that of Friedman and Stanley (Definition 3 of {cite}`FriedmanStanley1989`).

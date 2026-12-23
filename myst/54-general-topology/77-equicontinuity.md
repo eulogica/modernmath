@@ -9,13 +9,13 @@ convergence ({prf:ref}`thm-equicontinuity-evaluation`). Pointwise limits of equi
 subset, agrees with compact convergence ({prf:ref}`thm-equicontinuous-convergence`). These facts are the main step
 of the Arzelà–Ascoli theorem ({prf:ref}`thm-arzela-ascoli`).
 
-We use the notation $\mathcal{F}(X,Y)$, $\mathcal{F}_u(X,Y)$, $\mathcal{F}_p(X,Y)$, $\mathcal{F}_{\mathfrak{S}}(X,Y)$ and
+We use the notation $\mathcal{F}(X,Y)$, $\mathcal{F}_u(X,Y)$, $\mathcal{F}_p(X,Y)$, $\mathcal{F}_{\mathfrak{S}}(X,Y)$, and
 $W(A,V)$ of {prf:ref}`def-s-convergence`. Uniform spaces need not be Hausdorff spaces.
 
 :::{prf:definition} Equicontinuous set of maps
 :label: def-equicontinuous
 
-Let $Y$ be a uniform space, $X$ a set and $H$ a set of maps $X\to Y$.
+Let $Y$ be a uniform space, $X$ a set, and $H$ a set of maps $X\to Y$.
 
 1. Let $X$ be a topological space and $x\in X$. The set $H$ is *equicontinuous at $x$* if for every entourage
    $V$ of $Y$ there is a neighbourhood $U$ of $x$ with $(u(x),u(y))\in V$ for all $y\in U$ and $u\in H$. It is
@@ -31,7 +31,7 @@ A family of maps $X\to Y$ has one of these properties if the set of its members 
 :::{prf:proposition} Properties of equicontinuous sets
 :label: prop-equicontinuity
 
-Let $X$ be a topological space, $x\in X$, $Y$ a uniform space and $H$ a set of maps $X\to Y$.
+Let $X$ be a topological space, $x\in X$, $Y$ a uniform space, and $H$ a set of maps $X\to Y$.
 
 1. If $H$ is equicontinuous at $x$, every map of $H$ is continuous at $x$. If $X$ is a uniform space and $H$ is
    uniformly equicontinuous, then $H$ is equicontinuous and every map of $H$ is uniformly continuous. A finite set of
@@ -45,7 +45,7 @@ Let $X$ be a topological space, $x\in X$, $Y$ a uniform space and $H$ a set of m
    Then $H$ is equicontinuous at $x$ if and only if the set $\{h_j\circ u:u\in H\}$ is equicontinuous at $x$ for every
    $j\in J$. The same holds for uniform equicontinuity.
 1. Let $h\colon Y\to Y'$ be a uniformly continuous map and $g\colon X'\to X$ a continuous map. If $H$ is
-   equicontinuous, so is $\{h\circ u\circ g:u\in H\}$. If $X$ and $X'$ are uniform spaces, $g$ is uniformly continuous
+   equicontinuous, so is $\{h\circ u\circ g:u\in H\}$. If $X$ and $X'$ are uniform spaces, $g$ is uniformly continuous,
    and $H$ is uniformly equicontinuous, then $\{h\circ u\circ g:u\in H\}$ is uniformly equicontinuous.
 
 :::
@@ -70,7 +70,7 @@ $(h_j(u(x)),h_j(u(y)))\in V$. So the claims follow as in (1).
 :::{prf:theorem} Equicontinuity and evaluation maps
 :label: thm-equicontinuity-evaluation
 
-Let $X$ be a topological space, $Y$ a uniform space and $H$ a set of maps $X\to Y$. For $x\in X$ let
+Let $X$ be a topological space, $Y$ a uniform space, and $H$ a set of maps $X\to Y$. For $x\in X$ let
 $\mathrm{ev}_x\colon H\to Y$ be the map $u\mapsto u(x)$.
 
 1. The set $H$ is equicontinuous at $x_0\in X$ if and only if the map $X\to\mathcal{F}_u(H,Y)$,
@@ -105,7 +105,7 @@ the right uniformities we use $yx^{-1}$ instead.
 :::{prf:theorem} Closures and pointwise limits
 :label: thm-equicontinuous-closure
 
-Let $X$ be a topological space, $x\in X$, $Y$ a uniform space and $H$ a set of maps $X\to Y$.
+Let $X$ be a topological space, $x\in X$, $Y$ a uniform space, and $H$ a set of maps $X\to Y$.
 
 1. If $H$ is equicontinuous at $x$, the closure of $H$ in $\mathcal{F}_p(X,Y)$ is equicontinuous at $x$. If $X$ is
    a uniform space and $H$ is uniformly equicontinuous, the closure of $H$ in $\mathcal{F}_p(X,Y)$ is uniformly
@@ -133,7 +133,7 @@ entourage of $X$.
 :::{prf:theorem} Convergence on equicontinuous sets
 :label: thm-equicontinuous-convergence
 
-Let $X$ be a topological space, $Y$ a uniform space and $H$ a set of maps $X\to Y$.
+Let $X$ be a topological space, $Y$ a uniform space, and $H$ a set of maps $X\to Y$.
 
 1. Let $\mathfrak{S}$ be a covering of $X$ by compact sets, and let $H$ be equicontinuous on every
    $A\in\mathfrak{S}$. Then the uniformity of $\mathfrak{S}$-convergence and the uniformity of pointwise convergence
@@ -143,12 +143,12 @@ Let $X$ be a topological space, $Y$ a uniform space and $H$ a set of maps $X\to 
    uniformity on $H$.
 1. Let $H$ be equicontinuous, and let it carry the topology of pointwise convergence. Then the map $H\times X\to Y$,
    $(u,x)\mapsto u(x)$, is continuous.
-1. Let $H$ be equicontinuous, $(f_i)_{i\in I}$ a family of elements of $H$, $\mathcal{G}$ a filter on $I$ and
+1. Let $H$ be equicontinuous, $(f_i)_{i\in I}$ a family of elements of $H$, $\mathcal{G}$ a filter on $I$, and
    $f\colon X\to Y$ a continuous map. The set of the points $x\in X$ such that $f_i(x)$ tends to $f(x)$ along
    $\mathcal{G}$ is closed. So if the family converges pointwise to $f$ on a dense subset of $X$, it converges to $f$
    uniformly on every compact subset of $X$.
 1. Let $Y$ be complete, $H$ equicontinuous, $(f_i)_{i\in I}$ a family of elements of $H$, $\mathcal{G}$ a proper
-   filter on $I$ and $D\subseteq X$ a dense set such that $f_i(x)$ has a limit along $\mathcal{G}$ for every $x\in D$.
+   filter on $I$, and $D\subseteq X$ a dense set such that $f_i(x)$ has a limit along $\mathcal{G}$ for every $x\in D$.
    Then there is a continuous map $X\to Y$ to which the family converges uniformly on every compact subset of $X$.
 
 :::
@@ -160,14 +160,14 @@ Let $V$ be an entourage of $Y$ and $W$ a symmetric entourage with $W\circ W\circ
 covers $X$ ({prf:ref}`prop-s-convergence`(3)). Let $A\in\mathfrak{S}$. By {prf:ref}`prop-equicontinuity`(3)
 every $a\in A$ has an open neighbourhood $U_a$ in the subspace $A$ with $(u(y),u(z))\in W$ for all $y,z\in U_a$ and
 $u\in H$. There are $a_1,\dots,a_n\in A$ with $A=\bigcup_{k=1}^nU_{a_k}$. Let $u,v\in H$ with $(u(a_k),v(a_k))\in W$
-for all $k$. For $y\in A$ there is $k$ with $y\in U_{a_k}$, and the pairs $(u(y),u(a_k))$, $(u(a_k),v(a_k))$ and
+for all $k$. For $y\in A$ there is $k$ with $y\in U_{a_k}$, and the pairs $(u(y),u(a_k))$, $(u(a_k),v(a_k))$, and
 $(v(a_k),v(y))$ belong to $W$, so $(u(y),v(y))\in V$. Hence
 $(H\times H)\cap W(\{a_1,\dots,a_n\},W)\subseteq W(A,V)$.
 
 (2) The uniformity of $\mathfrak{D}$-convergence is coarser than that of pointwise convergence, and this is coarser
 than that of compact convergence. Let $A\subseteq X$ be compact. We argue as in (1), but with open neighbourhoods $U_a$
 of $a$ in $X$, and we choose points $d_k\in D\cap U_{a_k}$, which exist because $D$ is dense. Let $u,v\in H$ with
-$(u(d_k),v(d_k))\in W$ for all $k$. For $y\in A\cap U_{a_k}$ the pairs $(u(y),u(d_k))$, $(u(d_k),v(d_k))$ and
+$(u(d_k),v(d_k))\in W$ for all $k$. For $y\in A\cap U_{a_k}$ the pairs $(u(y),u(d_k))$, $(u(d_k),v(d_k))$, and
 $(v(d_k),v(y))$ belong to $W$, so $(u(y),v(y))\in V$. Hence
 $(H\times H)\cap W(\{d_1,\dots,d_n\},W)\subseteq W(A,V)$.
 
@@ -177,7 +177,7 @@ have $(u(x),v(y))\in W\circ W\subseteq V$, because $W\subseteq W\circ W$ and so 
 
 (4) Let $S$ be this set and $x\in\overline{S}$. There is a neighbourhood $U$ of $x$ with $(f(x),f(y))\in W$ and
 $(u(x),u(y))\in W$ for all $y\in U$ and $u\in H$. Choose $y\in U\cap S$. There is $M\in\mathcal{G}$ with
-$(f(y),f_i(y))\in W$ for all $i\in M$. For $i\in M$ the pairs $(f(x),f(y))$, $(f(y),f_i(y))$ and $(f_i(y),f_i(x))$
+$(f(y),f_i(y))\in W$ for all $i\in M$. For $i\in M$ the pairs $(f(x),f(y))$, $(f(y),f_i(y))$, and $(f_i(y),f_i(x))$
 belong to $W$, so $(f(x),f_i(x))\in V$. Hence $x\in S$. If $S$ is dense, it follows that $S=X$, that is, the family
 converges pointwise to $f$. The set $H\cup\{f\}$ is equicontinuous, so by (2) the family converges to $f$ in the
 topology of compact convergence, that is, uniformly on every compact subset of $X$
@@ -234,5 +234,5 @@ the evenly continuous families of maps between topological spaces (Chapter 7, p.
 % formalisation-note
 
 The statements are formalised in Mathlib, in the files `UniformSpace/Equicontinuity.lean`, `UniformSpace/Ascoli.lean`,
-`MetricSpace/Equicontinuity.lean` and `Algebra/Equicontinuity.lean` (by Anatole Dedecker) of the folder `Topology`. The
+`MetricSpace/Equicontinuity.lean`, and `Algebra/Equicontinuity.lean` (by Anatole Dedecker) of the folder `Topology`. The
 part of {prf:ref}`thm-equicontinuous-convergence` on dense subsets is formalised only in the form (4).

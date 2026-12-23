@@ -1828,7 +1828,7 @@ the transfinite scalar filtrations developed here.
 
 % history
 
-Kadison, Lance and Ringrose deduced in 1967 from the closed graph theorem that the inner
+Kadison, Lance, and Ringrose deduced in 1967 from the closed graph theorem that the inner
 derivations of a unital C*-algebra are norm-closed if and only if the distance of $a$ from the
 centre is bounded by a constant multiple of the norm of $\operatorname{ad}(a)$, and for
 separable algebras they compared this with the closedness of the inner automorphisms (Theorem
@@ -1860,10 +1860,10 @@ simple algebras (Corollary 3.10 of {cite}`AkemannPedersen1979`), as is recalled 
 see also Theorem 1, p. 49 of {cite}`Sproston1981`.
 
 The invariance of the lengths under homeomorphisms of the primitive ideal space, the scalar
-models and the characterisations of the values are due to LogicArtificialis, in a preprint of
+models, and the characterisations of the values are due to LogicArtificialis, in a preprint of
 2026 that this page follows {cite:p}`LupiniPrimitive2026`. It rests on an earlier preprint of
 the same year {cite:p}`LupiniDerivationLength2026`. There the phantom length is defined
-(Definition 2.2 and Subsections 2.2, 2.3, 2.4 and 2.5 of {cite}`LupiniDerivationLength2026`),
+(Definition 2.2 and Subsections 2.2, 2.3, 2.4, and 2.5 of {cite}`LupiniDerivationLength2026`),
 with the derivation length (Lemma 6.2 and Definition 6.3 of {cite}`LupiniDerivationLength2026`)
 and the first phantom quotient for automorphisms (Lemma 7.2(1)–(2) of
 {cite}`LupiniDerivationLength2026`). It also has the transport principle of
@@ -1880,7 +1880,7 @@ ModernMath. In another preprint LogicArtificialis realised all positive countabl
 ordinals as common value of the two lengths (Theorem 1.1 of {cite}`LupiniFell2026`).
 
 The canonical stages come from the work of Solecki on Polish subgroups, of 1999 (Theorem 2.1 and
-Lemma 2.3 of {cite}`Solecki1999`). Their behaviour under quotient maps, the estimates by gauges
+Lemma 2.3 of {cite}`Solecki1999`). Their behaviour under quotient maps, the estimates by gauges,
 and the tests at the last stage are from the corrigendum of Lupini to an article on the Borel
 classes of Polishable subgroups (Corollaries 4 and 9, Lemmas 31 and 32, and Proposition 11 of
 {cite}`LupiniCorrigendum2026`), which also contains the corrected list of the possible classes

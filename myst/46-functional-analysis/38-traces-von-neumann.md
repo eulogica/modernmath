@@ -70,7 +70,7 @@ The main step: if $x=x^*$ and $\|x\|=1$, let $p$ be the support projection of
 $x_+$ and, by {prf:ref}`thm-comparison-theorem`, $z$ a central projection
 with $pz\precsim(1-p)z$ and $(1-p)(1-z)\precsim p(1-z)$. With partial
 isometries $v$, $w$ such that $v^*v=pz$, $vv^*\leq(1-p)z$,
-$w^*w=(1-p)(1-z)$ and $ww^*\leq p(1-z)$, the element
+$w^*w=(1-p)(1-z)$, and $ww^*\leq p(1-z)$, the element
 $u=v+v^*+w+w^*+((1-p)z-vv^*)+(p(1-z)-ww^*)$ is unitary, and with
 $y=(1-2z)/4\in Z$ one has $\|\tfrac12(x+uxu^*)-y\|\leq\tfrac34\|x\|$.
 Iterating the construction gives elements of $K_x$ converging in norm to an
@@ -90,10 +90,10 @@ particular every factor of type II$_1$, has a faithful normal tracial state.
 :label: thm-tensor-types
 
 Let $M$ and $N$ be von Neumann algebras of pure type. Then
-$M\mathbin{\bar\otimes}N$ is finite, semifinite or of type I if and only if
+$M\mathbin{\bar\otimes}N$ is finite, semifinite, or of type I if and only if
 both $M$ and $N$ are; it is of type II$_1$ if and only if both are finite and
 one is of type II$_1$; it is of type II$_\infty$ if and only if both are
-semifinite, one is of type II and not both are finite; and it is of type III
+semifinite, one is of type II, and not both are finite; and it is of type III
 if and only if $M$ or $N$ is of type III.
 :::
 

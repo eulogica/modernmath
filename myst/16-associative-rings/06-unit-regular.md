@@ -118,7 +118,7 @@ positive answer would give a non-separative regular ring.
 :alt: Implications between classes of rings: semisimple implies unit-regular implies von Neumann regular implies exchange ring; unit-regular implies stably finite; von Neumann regular implies J-semisimple; C*-algebras of real rank zero are exchange rings; a left noetherian von Neumann regular ring is semisimple
 :width: 100%
 
-Implications between classes of rings, as in {prf:ref}`prop-unit-regular-examples`, {prf:ref}`thm-unit-regular` and {prf:ref}`rem-regular-exchange`: semisimple rings are unit-regular, unit-regular rings are von Neumann regular and stably finite, von Neumann regular rings are J-semisimple, and they are exchange rings, as are C*-algebras of real rank zero; a left noetherian von Neumann regular ring is semisimple.
+Implications between classes of rings, as in {prf:ref}`prop-unit-regular-examples`, {prf:ref}`thm-unit-regular`, and {prf:ref}`rem-regular-exchange`: semisimple rings are unit-regular, unit-regular rings are von Neumann regular and stably finite, von Neumann regular rings are J-semisimple, and they are exchange rings, as are C*-algebras of real rank zero; a left noetherian von Neumann regular ring is semisimple.
 :::
 
 (sec-separativity-exchange)=
@@ -191,7 +191,7 @@ submodules of a module $M$. Since $A_1$ has the finite exchange property
 $B_1'\subseteq B_1$ and $B_2'\subseteq B_2$ with
 $M=A_1\oplus B_1'\oplus B_2'$. By the modular law,
 $B_1=B_1'\oplus B_1''$ with $B_1''=B_1\cap(A_1\oplus B_2')$: if $x\in B_1$
-and $x=a+b_1+b_2$ with $a\in A_1$, $b_1\in B_1'$ and $b_2\in B_2'$, then
+and $x=a+b_1+b_2$ with $a\in A_1$, $b_1\in B_1'$, and $b_2\in B_2'$, then
 $x-b_1=a+b_2$ lies in $B_1''$, and $B_1'\cap(A_1\oplus B_2')=0$. In the
 same way $B_2=B_2'\oplus B_2''$. Hence
 
@@ -208,7 +208,7 @@ Next let $k=2$; we argue by induction on $m$, the case $m=1$ being trivial
 with $C_{i1}=A_i$. If $m\geq2$, the case just proved, applied to
 $A_1\oplus A_2\cong B_1\oplus(B_2\oplus\cdots\oplus B_m)$, gives modules
 with $A_i\cong C_{i1}\oplus A_i'$ for $i=1,2$, $B_1\cong C_{11}\oplus
-C_{21}$ and $B_2\oplus\cdots\oplus B_m\cong A_1'\oplus A_2'$; the induction
+C_{21}$, and $B_2\oplus\cdots\oplus B_m\cong A_1'\oplus A_2'$; the induction
 hypothesis, applied to the last isomorphism, gives $C_{ij}$ for $j\geq2$
 with $A_i'\cong C_{i2}\oplus\cdots\oplus C_{im}$ and $B_j\cong C_{1j}\oplus
 C_{2j}$.
@@ -217,7 +217,7 @@ Finally we argue by induction on $k$, the case $k=1$ being trivial with
 $C_{1j}=B_j$. If $k\geq2$, the case $k=2$, applied to
 $A_1\oplus(A_2\oplus\cdots\oplus A_k)\cong B_1\oplus\cdots\oplus B_m$,
 gives modules with $A_1\cong C_{11}\oplus\cdots\oplus C_{1m}$,
-$A_2\oplus\cdots\oplus A_k\cong B_1'\oplus\cdots\oplus B_m'$ and
+$A_2\oplus\cdots\oplus A_k\cong B_1'\oplus\cdots\oplus B_m'$, and
 $B_j\cong C_{1j}\oplus B_j'$; the induction hypothesis, applied to the
 second isomorphism, gives $C_{ij}$ for $i\geq2$ with $A_i\cong
 C_{i1}\oplus\cdots\oplus C_{im}$ and $B_j'\cong C_{2j}\oplus\cdots\oplus
@@ -265,7 +265,7 @@ is, $uxv$ is diagonal for some invertible matrices $u$ and $v$.
 :::{prf:lemma}
 :label: lem-reduction-modulo-ideal
 
-Let $R$ be a unital ring, $I$ a two-sided ideal of $R$ and $S=R/I$. For a
+Let $R$ be a unital ring, $I$ a two-sided ideal of $R$, and $S=R/I$. For a
 right $R$-module $P$ write $\overline{P}=P/PI$, a right $S$-module, and for
 a homomorphism $f\colon P\to Q$ of right $R$-modules write
 $\overline{f}\colon\overline{P}\to\overline{Q}$ for the induced
@@ -276,7 +276,7 @@ homomorphism.
    natural map $\overline{P\oplus Q}\to\overline{P}\oplus\overline{Q}$ is an
    isomorphism. If $P\in\mathrm{FP}(R)$, then $\overline{P}\in\mathrm{FP}(S)$,
    and $P\in\mathcal{P}_I$ if and only if $\overline{P}=0$. In particular
-   $\mathcal{P}_I$ is closed under isomorphisms, finite direct sums and
+   $\mathcal{P}_I$ is closed under isomorphisms, finite direct sums, and
    direct summands.
 1. If $P,Q\in\mathrm{FP}(R)$, then every homomorphism
    $\overline{P}\to\overline{Q}$ of right $S$-modules is $\overline{f}$ for
@@ -338,7 +338,7 @@ rings, exchange or not.
 
 :::{prf:proof}
 By {prf:ref}`lem-reduction-modulo-ideal`, the class $\mathcal{P}_I$ is
-closed under isomorphisms, finite direct sums and direct summands.
+closed under isomorphisms, finite direct sums, and direct summands.
 
 Suppose first that $C\lesssim A$ and $C\lesssim B$. By
 {prf:ref}`lem-exchange-refinement`, applied to $A\oplus C\cong B\oplus C$,
@@ -354,7 +354,7 @@ and keeping $X,Y,D$ in $\mathcal{P}_I$, until $D\lesssim X$ and $D\lesssim
 Y$. Since $D\lesssim C\lesssim A\cong P\oplus X$,
 {prf:ref}`lem-exchange-refinement` gives $D\cong U\oplus D_0$ with
 $U\lesssim P$ and $D_0\lesssim X$; write $P\cong U\oplus P_0$. Replacing
-$P,X,Y,D$ by $P_0$, $X\oplus U$, $Y\oplus U$ and $D_0$ keeps the relations,
+$P,X,Y,D$ by $P_0$, $X\oplus U$, $Y\oplus U$, and $D_0$ keeps the relations,
 keeps $X,Y,D$ in $\mathcal{P}_I$, as $U\lesssim D$, and gives $D\lesssim
 X$. Since $D\lesssim C\lesssim B\cong P\oplus Y$, the same step with the
 roles of $X$ and $Y$ exchanged gives $D\lesssim Y$; it replaces $D$ by a
@@ -430,7 +430,7 @@ Homomorphisms of right modules are written on the left of their arguments.
 A homomorphism $F\colon X_1\oplus X_2\to Y_1\oplus Y_2$ of right
 $R$-modules is written as the matrix
 $\begin{pmatrix}a&b\\c&d\end{pmatrix}$ of the homomorphisms $a\colon X_1\to
-Y_1$, $b\colon X_2\to Y_1$, $c\colon X_1\to Y_2$ and $d\colon X_2\to Y_2$
+Y_1$, $b\colon X_2\to Y_1$, $c\colon X_1\to Y_2$, and $d\colon X_2\to Y_2$
 with $F(x_1,x_2)=(a(x_1)+b(x_2),c(x_1)+d(x_2))$. Its *first row* is
 the homomorphism $(a,b)\colon X_1\oplus X_2\to Y_1$, $(x_1,x_2)\mapsto
 a(x_1)+b(x_2)$, and its *second column* is the homomorphism
@@ -591,7 +591,7 @@ monomorphism, so its dual $(b_1^*,d_1^*)\colon P^*\oplus Q^*\to P^*$ is a
 split epimorphism, and $P^*\lesssim(Q^*)^{(n)}$. The ring
 $R^{\mathrm{op}}$ is an exchange ring
 ({prf:ref}`prop-exchange-facts`), and {prf:ref}`lem-split-rows`,
-applied over $R^{\mathrm{op}}$ with $X=P^*$, $Y=Q^*$, $u=b_1^*$ and
+applied over $R^{\mathrm{op}}$ with $X=P^*$, $Y=Q^*$, $u=b_1^*$, and
 $v=d_1^*$, gives shears of $P^*\oplus Q^*$ after which the row is
 $(b_2^*,d_2^*)$ with $b_2^*=t'b_1^*$ for some
 $t'\in\mathrm{End}_{R^{\mathrm{op}}}(P^*)$, $P^*=W\oplus W'$ for
@@ -612,7 +612,7 @@ modular law, so $L=(U\cap D')\oplus V$ satisfies $P=D\oplus L$ and
 $P\lesssim V^{(r)}\lesssim L^{(r)}$. Since $D$ is projective,
 $P=K\oplus H$ for a submodule $H$ that $b_2$ maps isomorphically onto $D$.
 Thus $K\oplus D\cong P=L\oplus D$, with $D\in\mathcal{P}_I$, $D\lesssim
-P\lesssim K^{(s)}$ and $D\lesssim P\lesssim L^{(r)}$, and
+P\lesssim K^{(s)}$, and $D\lesssim P\lesssim L^{(r)}$, and
 {prf:ref}`lem-separative-cancellation` gives $K\cong L$. Let $w$ be the
 automorphism of $P$ that maps $D$ onto $H$ by the inverse of $b_2|_H$ and
 $L$ onto $K$ by an isomorphism. Then $b_2w=e$, the idempotent endomorphism
@@ -709,8 +709,8 @@ $jf(P)$. Moreover $\overline{f}\,\overline{j}=\overline{e}=\mathrm{id}$
 and $\overline{f}$ is invertible, so $\overline{j}=\overline{f}^{-1}$ and
 $\overline{jf}=\mathrm{id}_{\overline{P}}$.
 
-Let $P_1=jf(P)$, $P_2=(1-jf)(P)$, $Q_1=e(Q)$ and $Q_2=(1-e)(Q)$, so that
-$P=P_1\oplus P_2$, $Q=Q_1\oplus Q_2$ and $P_1\cong Q_1$. The idempotent
+Let $P_1=jf(P)$, $P_2=(1-jf)(P)$, $Q_1=e(Q)$, and $Q_2=(1-e)(Q)$, so that
+$P=P_1\oplus P_2$, $Q=Q_1\oplus Q_2$, and $P_1\cong Q_1$. The idempotent
 $\varepsilon=1-jf$ has $\overline{\varepsilon}=0$, that is,
 $\varepsilon(P)\subseteq PI$; hence $\varepsilon(P)=\varepsilon(\varepsilon
 P)\subseteq\varepsilon(PI)=\varepsilon(P)I$, and $P_2\in\mathcal{P}_I$. In
@@ -782,7 +782,7 @@ A\oplus B\oplus U_2\cong B\oplus B\oplus V_2.
 $$
 
 Adding $U_2$ to both sides of the first isomorphism and $V_1$ to both sides
-of the second, and putting $U=U_1\oplus U_2$, $V=V_1\oplus U_2$ and
+of the second, and putting $U=U_1\oplus U_2$, $V=V_1\oplus U_2$, and
 $W=V_1\oplus V_2$, we obtain
 
 $$
@@ -829,10 +829,10 @@ Kaplansky, in unpublished notes of the same year, proved independently that they
 rings of stable range one, and in 1977 Handelman proved that they are the regular rings whose
 finitely generated projective modules cancel {cite:p}`Fuchs1971, Handelman1977`. These credits
 are given by Goodearl (Notes to Chapter 4 of {cite}`Goodearl1979`) and by Ara, Goodearl,
-Nielsen, Pardo and Perera (Section 1 of {cite}`AGNPP2025`). For the classes of rings in part (4)
+Nielsen, Pardo, and Perera (Section 1 of {cite}`AGNPP2025`). For the classes of rings in part (4)
 of {prf:ref}`prop-unit-regular-examples` Goodearl cites Pierce, Fisher and Snider, and Utumi
 (Section 2 of {cite}`Goodearl1995`). Bergman found regular rings that are directly finite but
-not unit-regular, and Ara, Goodearl, O'Meara, Pardo and Perera obtained the inverse limit of the
+not unit-regular, and Ara, Goodearl, O'Meara, Pardo, and Perera obtained the inverse limit of the
 same proposition from an example of Bergman (Section 4 of {cite}`AGOPP2025`). The text follows
 the books of Tuganbaev (Section 30 of {cite}`Tuganbaev2002`) and Lam {cite:p}`Lam2001`, who says
 Dedekind-finite for directly finite.
@@ -842,12 +842,12 @@ Ara credits the realisation of countable dimension groups by ultramatricial alge
 Wehrung {cite:p}`Wehrung1998`; the survey, of 2009, describes the realisation problem as open
 {cite:p}`Ara2009`. Goodearl had asked in 1995 which monoids arise from regular rings, and listed
 the two questions on directly finite rings as open; that separativity would answer these two was
-observed by O'Meara (Sections 2, 3 and 5 of {cite}`Goodearl1995`).
+observed by O'Meara (Sections 2, 3, and 5 of {cite}`Goodearl1995`).
 
 The exchange property was introduced by Crawley and Jónsson in 1964 for algebraic systems
 {cite:p}`CrawleyJonsson1964`, and exchange rings by Warfield, who proved that their definition
 is symmetric {cite:p}`Warfield1972`. Separativity is a notion from the theory of semigroups.
-Ara, Goodearl, O'Meara and Pardo brought it to exchange rings, posed the separativity problem in
+Ara, Goodearl, O'Meara, and Pardo brought it to exchange rings, posed the separativity problem in
 1994, and proved the Extension Theorem in a paper of 1998 {cite:p}`AGOP1998`. They derived it
 from a theorem on separative refinement monoids, for which they print a proof of Brookfield that
 is much shorter than their own, and obtained {prf:ref}`lem-lifting-projectives` on the way with
@@ -862,10 +862,10 @@ separativity problem was said to have been open for over thirty years (Section 1
 The proof given here, with the lemmas on split rows and block reduction on which it rests, is
 from a preprint of Lupini posted on Zenodo in 2026, which has not been refereed
 {cite:p}`LupiniSeparativity2026`. {prf:ref}`cor-ge2-separative` was known before: Ara, Goodearl,
-O'Meara and Raphael proved in 2000 that separative exchange rings are GE-rings
-{cite:p}`AGOR2000`, and Ara, Goodearl, Nielsen, Pardo and Perera that four elementary operations
+O'Meara, and Raphael proved in 2000 that separative exchange rings are GE-rings
+{cite:p}`AGOR2000`, and Ara, Goodearl, Nielsen, Pardo, and Perera that four elementary operations
 are enough for invertible matrices of size two (Theorem 6.11 of {cite}`AGNPP2025`).
-{prf:ref}`lem-separative-cancellation` was proved in terms of monoids by Ara, Goodearl, O'Meara
+{prf:ref}`lem-separative-cancellation` was proved in terms of monoids by Ara, Goodearl, O'Meara,
 and Pardo (Lemma 4.4 of {cite}`AGOP1998`), and for arbitrary modules by Chen (Theorem 2.2 of
 {cite}`Chen2010`), from whom the criterion by diagonal reduction in
 {prf:ref}`rem-separative-ideal` also comes.
