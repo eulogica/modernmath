@@ -119,7 +119,7 @@ never do.
 
 ## The areas
 
-The pages of ModernMath lie in twelve areas of MSC2020, which come in the
+The pages of ModernMath lie in fourteen areas of MSC2020, which come in the
 order of MSC2020. Each area opens with an introduction that describes its
 pages and fixes its conventions.
 
@@ -154,6 +154,12 @@ groups and rings with an order compatible with their operations: partially
 ordered, bi-ordered, and lattice-ordered groups, with Hölder's theorem on
 Archimedean groups and Hahn's embedding theorem, and ordered and
 lattice-ordered rings.
+
+[Number theory](#sec-about-number-theory) treats sums of sets of numbers, with the
+Cauchy–Davenport theorem and the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density of a set of natural
+numbers, Freiman homomorphisms, and sets without arithmetic progressions with three terms, with Roth's
+theorem and Behrend's construction. Its introduction also lists the folders and files of Mathlib on the
+subjects of the area.
 
 [Field theory and polynomials](#sec-about-field-theory) treats fields with an
 order or a topology: ordered fields, real closed fields, and topological
@@ -281,9 +287,9 @@ The pages on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
 
-Thirty-two other areas of MSC2020 open with an introduction that lists the folders
+Thirty-one other areas of MSC2020 open with an introduction that lists the folders
 and files of Mathlib on their subjects, by sub-area and subject:
-[Number theory](#sec-about-number-theory), [Commutative
+[Commutative
 algebra](#sec-about-commutative-algebra), [Algebraic
 geometry](#sec-about-algebraic-geometry), [Linear and multilinear algebra; matrix
 theory](#sec-about-linear-algebra), [Nonassociative rings and

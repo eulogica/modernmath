@@ -32,7 +32,9 @@ every tool reads; in the LaTeX document and in the code of the tools an area is 
 | Area of MSC2020 | Folder | Tag block |
 |---|---|---|
 | 03-XX Mathematical logic and foundations | `03-mathematical-logic` | `9` |
+| 05-XX Combinatorics | `05-combinatorics` | `L` |
 | 06-XX Order, lattices, ordered algebraic structures | `06-order` | `A` |
+| 11-XX Number theory | `11-number-theory` | `M` |
 | 12-XX Field theory and polynomials | `12-field-theory` | `B` |
 | 16-XX Associative rings and algebras | `16-associative-rings` | `C` |
 | 18-XX Category theory; homological algebra | `18-category-theory` | `D` |
