@@ -327,10 +327,11 @@ $(p_i)_{i\in I}$ of seminorms.
 :::{prf:proof}
 By {prf:ref}`prop-seminorm-properties`(3) the sets $B_{p_F}(x,r)$ are the finite
 intersections of balls of the $p_i$, and $B_{p_F}(x,r)\cap B_{p_G}(x,s)\supseteq
-B_{p_{F\cup G}}(x,\min(r,s))$; so they form a base of neighbourhoods of $x$, and the
-topology is invariant under translation. (2) and (3): $|p_F(y)-p_F(x)|\leq p_F(y-x)<r$ on
-$B_{p_F}(x,r)$, so $p_F$ is continuous; a net converges to $x$ if and only if it is
-eventually in every $B_{p_F}(x,r)$, that is, if and only if $p_i(x_\lambda-x)\to0$ for every
+B_{p_{F\cup G}}(x,\min(r,s))$. They are open: if $y\in B_{p_F}(x,r)$ and $s=r-p_F(y-x)$, then
+$B_{p_F}(y,s)\subseteq B_{p_F}(x,r)$ by the triangle inequality. So they form a base of
+neighbourhoods of $x$, and the topology is invariant under translation. (2) and (3):
+$|p_F(y)-p_F(x)|\leq p_F(y-x)<r$ on $B_{p_F}(x,r)$, so $p_F$ is continuous; a net converges
+to $x$ if and only if it is eventually in every $B_{p_F}(x,r)$, that is, if and only if $p_i(x_\lambda-x)\to0$ for every
 $i$. (1) If $x_\lambda\to x$, $y_\lambda\to y$ and $a_\lambda\to a$, then
 $p_i(x_\lambda+y_\lambda-x-y)\leq p_i(x_\lambda-x)+p_i(y_\lambda-y)\to0$ and
 $p_i(a_\lambda x_\lambda-ax)\leq|a_\lambda|p_i(x_\lambda-x)+|a_\lambda-a|p_i(x)\to0$, so the
@@ -442,8 +443,8 @@ $d(x,0)<2^{-N}\min(1,\varepsilon)$, then $p_n(x)<\varepsilon$ for $n\leq N$; and
 $p_n(x)<\varepsilon$ for $n\leq N$, then $d(x,0)\leq 2\varepsilon+2^{1-N}$. So the
 $d$-balls about $0$ and the sets $B_{p_F}(0,r)$ define the same neighbourhoods of $0$, and
 by translation invariance the same topology. Without the Hausdorff property the same
-argument gives countably many neighbourhoods $B_{p_{\{0,\dots,N\}}}(0,1/N)$ forming a base
-at $0$, hence first countability. (3) implies (2) and (2) implies (1) are clear. (1)
+argument gives countably many neighbourhoods $B_{p_{\{0,\dots,N\}}}(0,1/N)$, $N\geq1$, forming a
+base at $0$, hence first countability. (3) implies (2) and (2) implies (1) are clear. (1)
 implies (4): if $(V_n)$ is a countable base at $0$, the absolutely convex open
 neighbourhoods inside the $V_n$ given by {prf:ref}`prop-locally-convex-bases` form a
 countable base, and their Minkowski functionals define the topology, as in the proof of
@@ -454,9 +455,9 @@ countable base, and their Minkowski functionals define the topology, as in the p
 :label: def-frechet-space
 
 A *Fréchet space* is a Hausdorff locally convex space over $\mathbb{F}$ that is
-metrizable and complete, that is, whose topology is defined by a complete
-translation-invariant metric, equivalently by a countable separating family of
-seminorms with respect to which it is complete.
+metrizable and complete ({prf:ref}`def-quasi-complete`), that is, whose topology is
+defined by a complete translation-invariant metric, equivalently by a countable separating
+family of seminorms with respect to which it is complete.
 Every Banach space is a Fréchet space.
 :::
 
@@ -496,12 +497,14 @@ topology is defined by an increasing sequence of seminorms, as spaces of type $(
 {cite:p}`MazurOrlicz1948`. Dieudonné and Schwartz studied them at about the same time as spaces
 $(\mathcal{F})$ {cite:p}`DieudonneSchwartz1949`. They are the spaces of
 {prf:ref}`def-frechet-space`. The metric of Mazur and Orlicz is $\sum_n2^{-n}p_n/(1+p_n)$, which
-is also that of Osborne (Theorem 3.35 of {cite}`Osborne2014`); Rudin uses $\max_nc_np_n/(1+p_n)$
+is also that of Osborne (p. 77 of {cite}`Osborne2014`); Rudin uses $\max_nc_np_n/(1+p_n)$
 for a sequence $c_n\to0$ of positive numbers (Remark 1.38(c) of {cite}`Rudin1991`).
 
 The text follows the books of Osborne {cite:p}`Osborne2014` and Rudin {cite:p}`Rudin1991`, and
 for the topology defined by seminorms also that of Davidson (Section 3.1 of
-{cite}`Davidson2025`). Rudin requires the points of a topological vector space to be closed
+{cite}`Davidson2025`). The interior and the closure in
+{prf:ref}`prop-minkowski-functional-continuity` are in the book of Köthe (§16, no. 4 of
+{cite}`Koethe1969`). Rudin requires the points of a topological vector space to be closed
 (Section 1.6 of {cite}`Rudin1991`), and Davidson's locally convex spaces are Hausdorff by
 definition (Definition 3.1.2 of {cite}`Davidson2025`), so that some statements are proved there
 under these hypotheses. The hulls and the core of {prf:ref}`def-balanced-hull` are the envelopes
