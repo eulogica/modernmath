@@ -3,36 +3,36 @@
 % drawn under the title of the front page (latex/tools/postprocess.py).
 \section{About ModernMath}\label{sec:modernmath}
 
-ModernMath is a reference work on modern mathematics, made of linked entries.
+ModernMath is a reference work on modern mathematics, made of linked pages.
 They are arranged in the tree of the Mathematics Subject Classification: each
-area covers one field, and each entry one topic within it: its
-definitions and results, with the works they come from and, where the entry
+area covers one field, and each page one topic within it: its
+definitions and results, with the works they come from and, where the page
 gives them, their proofs. Every statement records the statements it depends
-on, so that a result can be traced back through the entries to the
-definitions it rests on. ModernMath is meant to grow: entries are added and
-revised over time, and entries in further areas are in preparation.
+on, so that a result can be traced back through the pages to the
+definitions it rests on. ModernMath is meant to grow: pages are added and
+revised over time, and pages in further areas are in preparation.
 
 \subsection*{Where to start}
 
-Some entries and subjects to begin with:
+Some pages and subjects to begin with:
 \begin{itemize}
 \item groups and symmetry: automorphism groups of countable structures
-  (Section~\ref{sec:automorphism-groups}), topological groups
-  (Section~\ref{sec:topological-groups}) and profinite groups (Section~\ref{sec:profinite});
+  (Page~\ref{sec:automorphism-groups}), topological groups
+  (Page~\ref{sec:topological-groups}) and profinite groups (Page~\ref{sec:profinite});
 \item representations: unitary groups and their representations
-  (Section~\ref{sec:unitary-duals}) and group rings and Maschke's theorem
-  (Section~\ref{sec:maschke});
-\item operator algebras: C*-algebras (Section~\ref{sec:cstar-algebras}), von Neumann
-  algebras (Section~\ref{sec:von-neumann}) and a guide to operator algebras
+  (Page~\ref{sec:unitary-duals}) and group rings and Maschke's theorem
+  (Page~\ref{sec:maschke});
+\item operator algebras: C*-algebras (Page~\ref{sec:cstar-algebras}), von Neumann
+  algebras (Page~\ref{sec:von-neumann}) and a guide to operator algebras
   (\url{https://modernmath.com/msc/46Lxx/});
-\item descriptive set theory: standard Borel spaces (Section~\ref{sec:standard-borel}),
-  Borel reducibility (Section~\ref{sec:borel-reducibility}) and a guide to descriptive
+\item descriptive set theory: standard Borel spaces (Page~\ref{sec:standard-borel}),
+  Borel reducibility (Page~\ref{sec:borel-reducibility}) and a guide to descriptive
   set theory (\url{https://modernmath.com/msc/03E15/}).
 \end{itemize}
 
 \subsection*{How to read ModernMath}
 
-ModernMath has two versions with the same entries: the website
+ModernMath has two versions with the same pages: the website
 \url{https://modernmath.com}, where hovering over a reference to a definition or
 theorem shows a preview of it, and the LaTeX version, at
 \url{https://modernmath.com/latex/}, with a PDF of the whole work,
@@ -42,9 +42,15 @@ and is never reused: cite results by tag, not by number. On both sites, each
 statement is followed by its flag and a folded box (click ``Dependencies and links'' to open it) with
 links to what it uses, to what uses it, to the Lean declarations that formalise it, to its
 tag and to its proof tree. The search, at \url{https://modernmath.com/search/} and in a box or
-the menu of every page, finds statements, entries, areas and classes of MSC2020.
+the menu of every page, finds statements, pages, areas and classes of MSC2020.
 Ctrl~K or Command~K opens it on every page; on the website, it also leads to a search of
 the words of the pages.
+
+Each page has a \emph{label}, such as 18A05.1: the code of its primary subject in MSC2020
+and its number among the pages with that code. The statements and figures of a
+page are numbered within it, so that Definition 18A05.1.1 is the first statement on Page 18A05.1.
+The introduction of an area has the code of the area as its label, as in Page 18-XX. Labels,
+and the numbers within them, can change when pages are added; tags do not.
 
 Every theorem, proposition, lemma and corollary carries a flag for the evidence
 there is for it: \emph{certified} (full green) when a declaration of a formal
@@ -59,7 +65,7 @@ without cycles, the \emph{dependency graph} of ModernMath. The \emph{proof tree}
 a statement is everything it rests on in this graph, in whatever area, together
 with the results of other works that these statements cite with a precise locator.
 Three views draw them: the dependency graph of each area, at
-\url{https://modernmath.com/depgraph/}, which each entry also shows folded under its
+\url{https://modernmath.com/depgraph/}, which each page also shows folded under its
 title on the websites; the interactive proof tree of the whole encyclopaedia, at
 \url{https://modernmath.com/proof-tree/}, with the proof trees of the main results
 at \url{https://modernmath.com/proof-tree/main/}; and the atlas, at
@@ -67,13 +73,13 @@ at \url{https://modernmath.com/proof-tree/main/}; and the atlas, at
 what is formalised at the centre. The front page of each site shows the map of
 ModernMath: its areas, with the sub-areas of each and the areas it rests on.
 
-\subsection*{How the entries are written and reviewed}
+\subsection*{How the pages are written and reviewed}
 
-The editor of ModernMath is LogicArtificialis. The seed entries were drafted with
-AI assistance from the literature and still await expert review. The text of an entry
+The editor of ModernMath is LogicArtificialis. The seed pages were drafted with
+AI assistance from the literature and still await expert review. The text of a page
 names people only in the names of mathematical objects. Where its notions and results come
 from is told at its foot, under ``History'', which credits their authors and cites their
-works, as a rule with the number of the theorem or the section, so that the entry can be
+works, as a rule with the number of the theorem or the section, so that the page can be
 compared with its sources; where the two differ, trust the source. On the website, the works
 are listed below it, under ``Source, licence, and references''. The flag of a result says what evidence there is for the
 result itself, not that its wording here has been reviewed.
@@ -88,7 +94,7 @@ propose one.
 The text, the figures and the data of ModernMath are under the Creative Commons
 Attribution licence, CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/}): anyone
 may copy, share and adapt them, for any purpose, with credit. Name ModernMath and its
-editor, LogicArtificialis, link to the entry, or to the tag of the statement, and to the
+editor, LogicArtificialis, link to the page, or to the tag of the statement, and to the
 licence, and say whether you changed anything. For example: ``Dual spaces and adjoint
 operators'', ModernMath, edited by LogicArtificialis,
 \url{https://modernmath.com/functional-analysis/duality/}, CC BY 4.0.
@@ -100,27 +106,26 @@ the README of the repository, \url{https://github.com/eulogica/modernmath}, name
 \subsection*{Copies for programs}
 
 Everything here can also be read by programs, such as search engines and AI
-assistants, without going through the web pages. Each entry is also published as
-Markdown, at the address of its page on the website with the last slash replaced by
-``.md'': \url{https://modernmath.com/functional-analysis/duality.md} is the entry at
+assistants, without going through the web pages. Each page is also published as Markdown, at its address on the website with the last slash replaced by
+``.md'': \url{https://modernmath.com/functional-analysis/duality.md} is the page at
 \url{https://modernmath.com/functional-analysis/duality/}. All statements, with their
 tags, their texts and what they use, are in one file of data,
 \url{https://modernmath.com/data/statements.json}; the guide of the website,
 \url{https://modernmath.com/guide/}, describes its fields. To cite a statement, give its
-tag: numbers change when entries are added, tags never do.
+tag: labels and numbers change when pages are added, tags never do.
 
 \subsection*{The areas}
 
-The entries of ModernMath lie in twelve areas of MSC2020, which come in the
+The pages of ModernMath lie in twelve areas of MSC2020, which come in the
 order of MSC2020. Each area opens with an introduction that describes its
-entries and fixes its conventions.
+pages and fixes its conventions.
 
-Mathematical logic and foundations (Section~\ref{sec:about-mathematical-logic}) holds
-entries on model theory (first-order structures and formulas, the compactness and
+Mathematical logic and foundations (Page~\ref{sec:about-mathematical-logic}) holds
+pages on model theory (first-order structures and formulas, the compactness and
 Löwenheim--Skolem theorems, types, Fraïssé limits, algebraically closed fields), on
 computability (automata, recursive functions, Turing machines, enumerable sets and degrees,
 Diophantine sets), on ordinals, cardinals and the sets of Zermelo and Fraenkel, and
-on ordinal notations and Presburger arithmetic. Its largest group of entries is on
+on ordinal notations and Presburger arithmetic. Its largest group of pages is on
 descriptive set theory, which measures how hard it is to describe a
 set or to classify a family of objects. They start from the actions of Polish
 groups, standard Borel spaces and analytic sets, rank sets by the Borel
@@ -130,28 +135,28 @@ that define them, most of which are orbit equivalence relations of Polish
 group actions: the Silver and Glimm--Effros dichotomies, countable Borel
 equivalence relations, the way the classes of Polish groups are reflected in
 their orbit equivalence relations, classification by countable structures,
-turbulence and a scale of benchmark relations. The last entries determine
+turbulence and a scale of benchmark relations. The last pages determine
 which Borel classes Polish subgroups (the subgroups usually called
 Polishable) and operator ranges can have, and each of them ends with the proofs of
 its results, reproduced from the paper in which they appear.
 
-Combinatorics (Section~\ref{sec:about-combinatorics}) treats Kőnig's
+Combinatorics (Page~\ref{sec:about-combinatorics}) treats Kőnig's
 infinity lemma, by which an infinite connected graph whose vertices have finitely many
 neighbours contains an infinite path, with its versions for ordered sets, for sequences
 of sets and for trees. Its introduction also lists the folders and files of Mathlib on
 the subjects of the area.
 
-Order, lattices, ordered algebraic structures (Section~\ref{sec:about-order}) treats
+Order, lattices, ordered algebraic structures (Page~\ref{sec:about-order}) treats
 groups and rings with an order compatible with their operations: partially
 ordered, bi-ordered and lattice-ordered groups, with H\"older's theorem on
 Archimedean groups and Hahn's embedding theorem, and ordered and
 lattice-ordered rings.
 
-Field theory and polynomials (Section~\ref{sec:about-field-theory}) treats fields with an
+Field theory and polynomials (Page~\ref{sec:about-field-theory}) treats fields with an
 order or a topology: ordered fields, real closed fields, and topological
 fields, with absolute values and their completions.
 
-Associative rings and algebras (Section~\ref{sec:about-associative-rings}) studies rings
+Associative rings and algebras (Page~\ref{sec:about-associative-rings}) studies rings
 whose multiplication need not be commutative, and their modules. It develops
 the structure of semisimple rings, from Schur's lemma to the Wedderburn--Artin
 theorem; the Jacobson radical, with Nakayama's lemma, the Hopkins--Levitzki
@@ -165,7 +170,7 @@ also treats the zero divisors of group rings, topological rings and modules,
 and two generalisations of rings: near-rings, such as the near-rings of maps
 on a group, and semirings, such as the tropical semiring.
 
-Category theory; homological algebra (Section~\ref{sec:about-category-theory}) is the
+Category theory; homological algebra (Page~\ref{sec:about-category-theory}) is the
 language of morphisms, functors and universal properties in which the other
 areas are written. It treats categories, functors and natural
 transformations, from their origin in the work of Eilenberg and Mac Lane, and
@@ -179,14 +184,14 @@ groups with a Polish cover and Borel-definable homomorphisms, and the exact
 completion of the category of all Polish groups has the same description; and
 sheaves on a space and on a site, Grothendieck toposes and Giraud's theorem.
 
-Group theory and generalizations (Section~\ref{sec:about-group-theory}) treats
+Group theory and generalizations (Page~\ref{sec:about-group-theory}) treats
 automorphism groups of countable structures, profinite groups, and one-sided
 orders on groups: the criteria for their existence, their realisation by
 actions on the real line, Conradian orders and spaces of orders. It also
 measures the classification of finitely generated groups and of countable
 abelian groups by Borel reducibility.
 
-Topological groups, Lie groups (Section~\ref{sec:about-topological-groups}) studies groups
+Topological groups, Lie groups (Page~\ref{sec:about-topological-groups}) studies groups
 with a topology in which their operations are continuous. It treats
 topological groups in general (neighbourhoods of the identity, subgroups,
 quotients and products, separation, where every $T_0$ group is completely
@@ -205,13 +210,13 @@ categories that are not abelian; and topological groupoids and their
 continuous cohomology, with the cohomological length of groupoids, which
 compares real, bounded real and circle coefficients.
 
-Functions of a complex variable (Section~\ref{sec:about-complex-variable}) treats the
+Functions of a complex variable (Page~\ref{sec:about-complex-variable}) treats the
 classification of Riemann surfaces up to conformal equivalence: by a theorem of
 Hjorth and Kechris it is Borel bireducible with the universal countable Borel
 equivalence relation.
 
-Dynamical systems and ergodic theory (Section~\ref{sec:about-dynamical-systems}) holds the
-entries on the classification of measure-preserving actions, and on topological
+Dynamical systems and ergodic theory (Page~\ref{sec:about-dynamical-systems}) holds the
+pages on the classification of measure-preserving actions, and on topological
 dynamics, which studies continuous actions of topological groups on compact
 spaces. They centre on the universal minimal
 flow of a topological group, the minimal flow that maps onto every other: its
@@ -220,10 +225,10 @@ universal minimal flow is a point, and their sources in concentration of
 measure and, through the Kechris--Pestov--Todorcevic correspondence, in
 structural Ramsey theory; and the computation of universal minimal flows for
 homeomorphism groups, automorphism groups of countable structures, and groups
-from analysis and operator algebras. A last entry measures topological conjugacy
+from analysis and operator algebras. A last page measures topological conjugacy
 of subshifts by Borel reducibility.
 
-Functional analysis (Section~\ref{sec:about-functional-analysis}) treats Banach spaces,
+Functional analysis (Page~\ref{sec:about-functional-analysis}) treats Banach spaces,
 the complete normed spaces, and C*-algebras. For Banach spaces it treats the
 basic theory (bounded operators, the classical sequence and function spaces,
 Hilbert spaces), the Hahn--Banach theorem, the uniform boundedness principle and
@@ -252,7 +257,7 @@ dynamical spectra of AF and scattered algebras, and the spectral ranks and the r
 classification of preliminary algebras, and the Borel complexity of the
 classification of separable operator algebras.
 
-Operator theory (Section~\ref{sec:about-operator-theory}) treats bounded operators between
+Operator theory (Page~\ref{sec:about-operator-theory}) treats bounded operators between
 Banach spaces: invertible operators, left and right inverses and the spectrum of an
 operator; Fredholm operators, with Atkinson's theorem and the stability of the index under
 small and compact perturbations; and compact operators, with the Fredholm alternative
@@ -260,7 +265,7 @@ and the spectrum of a compact operator. It also treats operators on Hilbert spac
 adjoint of a bounded operator, self-adjoint, normal, positive and unitary operators and
 their spectra, and partially defined operators with their adjoints and closures.
 
-General topology (Section~\ref{sec:about-general-topology}) treats Polish spaces, with the
+General topology (Page~\ref{sec:about-general-topology}) treats Polish spaces, with the
 Baire category theorem, the classification of compact metrizable spaces by
 Borel reducibility, and Baire category and automatic continuity for Polish
 groups.
@@ -269,58 +274,58 @@ Each area can be read on its own, and their subjects meet. Many of the groups
 whose universal minimal flows are computed in Dynamical systems and ergodic
 theory are Polish groups, among them automorphism groups of countable
 structures and of C*-algebras such as the AF algebras and the Cuntz algebras.
-The entries on descriptive set theory rely on those on Polish groups for these
+The pages on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
 
 Thirty-two other areas of MSC2020 open with an introduction that lists the folders
 and files of Mathlib on their subjects, by sub-area and subject: Number theory
-(Section~\ref{sec:about-number-theory}), Commutative algebra
-(Section~\ref{sec:about-commutative-algebra}), Algebraic geometry
-(Section~\ref{sec:about-algebraic-geometry}), Linear and multilinear algebra; matrix
-theory (Section~\ref{sec:about-linear-algebra}), Nonassociative rings and algebras
-(Section~\ref{sec:about-nonassociative-rings}), Real functions
-(Section~\ref{sec:about-real-functions}), Measure and integration
-(Section~\ref{sec:about-measure-and-integration}), Potential theory
-(Section~\ref{sec:about-potential-theory}), Several complex variables and analytic
-spaces (Section~\ref{sec:about-several-complex-variables}), Special functions
-(Section~\ref{sec:about-special-functions}), Ordinary differential equations
-(Section~\ref{sec:about-ordinary-differential-equations}), Partial differential
-equations (Section~\ref{sec:about-partial-differential-equations}), Difference and
-functional equations (Section~\ref{sec:about-difference-and-functional-equations}),
+(Page~\ref{sec:about-number-theory}), Commutative algebra
+(Page~\ref{sec:about-commutative-algebra}), Algebraic geometry
+(Page~\ref{sec:about-algebraic-geometry}), Linear and multilinear algebra; matrix
+theory (Page~\ref{sec:about-linear-algebra}), Nonassociative rings and algebras
+(Page~\ref{sec:about-nonassociative-rings}), Real functions
+(Page~\ref{sec:about-real-functions}), Measure and integration
+(Page~\ref{sec:about-measure-and-integration}), Potential theory
+(Page~\ref{sec:about-potential-theory}), Several complex variables and analytic
+spaces (Page~\ref{sec:about-several-complex-variables}), Special functions
+(Page~\ref{sec:about-special-functions}), Ordinary differential equations
+(Page~\ref{sec:about-ordinary-differential-equations}), Partial differential
+equations (Page~\ref{sec:about-partial-differential-equations}), Difference and
+functional equations (Page~\ref{sec:about-difference-and-functional-equations}),
 Sequences, series, summability
-(Section~\ref{sec:about-sequences-series-summability}), Approximations and
-expansions (Section~\ref{sec:about-approximations-and-expansions}), Harmonic
-analysis on Euclidean spaces (Section~\ref{sec:about-harmonic-analysis}), Abstract
-harmonic analysis (Section~\ref{sec:about-abstract-harmonic-analysis}), Integral
-transforms, operational calculus (Section~\ref{sec:about-integral-transforms}),
+(Page~\ref{sec:about-sequences-series-summability}), Approximations and
+expansions (Page~\ref{sec:about-approximations-and-expansions}), Harmonic
+analysis on Euclidean spaces (Page~\ref{sec:about-harmonic-analysis}), Abstract
+harmonic analysis (Page~\ref{sec:about-abstract-harmonic-analysis}), Integral
+transforms, operational calculus (Page~\ref{sec:about-integral-transforms}),
 Calculus of variations and optimal control; optimization
-(Section~\ref{sec:about-calculus-of-variations}), Geometry
-(Section~\ref{sec:about-geometry}), Convex and discrete geometry
-(Section~\ref{sec:about-convex-and-discrete-geometry}), Differential geometry
-(Section~\ref{sec:about-differential-geometry}), Algebraic topology
-(Section~\ref{sec:about-algebraic-topology}), Manifolds and cell complexes
-(Section~\ref{sec:about-manifolds-and-cell-complexes}), Global analysis, analysis on
-manifolds (Section~\ref{sec:about-global-analysis}), Probability theory and
-stochastic processes (Section~\ref{sec:about-probability}), Statistics
-(Section~\ref{sec:about-statistics}), Numerical analysis
-(Section~\ref{sec:about-numerical-analysis}), Computer science
-(Section~\ref{sec:about-computer-science}), Operations research, mathematical
-programming (Section~\ref{sec:about-operations-research}), Game theory, economics,
+(Page~\ref{sec:about-calculus-of-variations}), Geometry
+(Page~\ref{sec:about-geometry}), Convex and discrete geometry
+(Page~\ref{sec:about-convex-and-discrete-geometry}), Differential geometry
+(Page~\ref{sec:about-differential-geometry}), Algebraic topology
+(Page~\ref{sec:about-algebraic-topology}), Manifolds and cell complexes
+(Page~\ref{sec:about-manifolds-and-cell-complexes}), Global analysis, analysis on
+manifolds (Page~\ref{sec:about-global-analysis}), Probability theory and
+stochastic processes (Page~\ref{sec:about-probability}), Statistics
+(Page~\ref{sec:about-statistics}), Numerical analysis
+(Page~\ref{sec:about-numerical-analysis}), Computer science
+(Page~\ref{sec:about-computer-science}), Operations research, mathematical
+programming (Page~\ref{sec:about-operations-research}), Game theory, economics,
 finance, and other social and behavioral sciences
-(Section~\ref{sec:about-game-theory-economics}) and Information and communication
-theory, circuits (Section~\ref{sec:about-information-and-communication-theory}).
+(Page~\ref{sec:about-game-theory-economics}) and Information and communication
+theory, circuits (Page~\ref{sec:about-information-and-communication-theory}).
 
 \subsection*{The tree of ModernMath}
 
 ModernMath is organised as a tree. Its root is this page. The children of the
 root are the areas of the Mathematics Subject Classification, MSC2020; the
 children of an area are its sub-areas, and theirs are its subjects. Twelve areas
-hold entries so far; they are described above.
-Each entry of ModernMath is placed under the subject of its primary MSC2020
-code; its other codes are cross-references. Every node of the tree has its own page:
-the page of an area, a sub-area or a subject lists all its children, and the page
-of an entry shows, under its title, the path to it from the root.
+hold pages so far; they are described above.
+Each page of ModernMath is placed under the subject of its primary MSC2020
+code, which begins its label, as in Page 18A05.1; its other codes are cross-references.
+Every area, sub-area and subject can be opened too, and lists all its children, and each
+page shows, under its title, the path to it from the root.
 MSC2020 also points from one class to others (``see also'', ``see mainly'',
 ``for \dots, see''): added to the tree as edges, these cross-references make
 the cross-reference graph. The tree and the cross-reference graph are drawn
@@ -331,7 +336,7 @@ there.
 
 The sources of ModernMath are in the public repository
 \url{https://github.com/eulogica/modernmath}. On both sites, every page links
-to its source files there, with their history. Corrections and new entries are
+to its source files there, with their history. Corrections and new pages are
 proposed by pull request and reviewed by the editor, as explained in
 \href{https://github.com/eulogica/modernmath/blob/main/CONTRIBUTING.md}{\texttt{CONTRIBUTING.md}}.
 

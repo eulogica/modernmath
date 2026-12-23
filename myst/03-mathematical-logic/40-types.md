@@ -4,7 +4,7 @@
 The complete type of a tuple in a structure is the set of all formulas that the tuple
 satisfies. It is everything that first-order logic can say about the tuple. The complete
 types of a theory $T$ are the sets of formulas that arise in this way in the nonempty
-models of $T$, and they form a compact space whose topology reflects the formulas. This entry
+models of $T$, and they form a compact space whose topology reflects the formulas. This page
 defines complete types ({prf:ref}`def-complete-type`) and the types of tuples
 ({prf:ref}`prop-type-of-tuple`), relates them to maximal theories in a language
 with additional constants ({prf:ref}`prop-types-as-maximal-theories`), and gives
@@ -580,7 +580,7 @@ formula that isolates a set of formulas is called a support of it by Hodges (p. 
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/ModelTheory/Types.lean` (by Aaron Anderson) and
 `Mathlib/ModelTheory/Topology/Types.lean` (by Jonas van der Schaaf and Anish
 Rajeev). There a complete type is a maximal theory in the language with the constants

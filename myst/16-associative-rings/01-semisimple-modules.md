@@ -132,7 +132,7 @@ ring $R^{\mathrm{op}}$, in which the product of $a$ and $b$ is $ba$.
 
 % history
 
-The notions of this section come from the theory of groups. Composition series of finite groups
+The notions of this page come from the theory of groups. Composition series of finite groups
 are studied in C. Jordan's treatise of 1870 {cite:p}`Jordan1870`; Hölder showed in 1889 that not
 only the orders of their factors but the factors themselves, up to isomorphism, are determined
 by the group {cite:p}`Hoelder1889`. Schur's lemma is named after Issai Schur, who in 1905

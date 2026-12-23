@@ -10,7 +10,7 @@ of length two over this alphabet are the squares of the board of noughts and cro
 combinatorial lines are the rows, the columns and one of the two diagonals. The theorem implies van der
 Waerden's theorem on arithmetic progressions.
 
-This entry contains the following statements.
+This page contains the following statements.
 
 * {prf:ref}`def-combinatorial-line`: variable words, combinatorial lines and combinatorial
   subspaces.
@@ -30,7 +30,7 @@ more and more lines that meet in one word and, apart from this word, have pairwi
 number of colours is finite, so this must come to an end, and it ends with a line of one colour. The version for
 subspaces follows from the theorem for lines over an alphabet of words. [Hindman's theorem](#sec-hindman-theorem) is another theorem on finite colourings of semigroups.
 
-In this entry a *colouring* of a set $X$ with a set $K$ of colours is a map $c\colon X\to K$, and a
+On this page a *colouring* of a set $X$ with a set $K$ of colours is a map $c\colon X\to K$, and a
 set $Y\subseteq X$ is *monochromatic* for $c$ if $c$ is constant on $Y$. For sets $A$ and $I$ the
 elements of $A^I$ are the maps from $I$ to $A$, and $A^n=A^{\{1,\dots,n\}}$ is the set of the words of
 length $n$ over the alphabet $A$. If $I$ and $I'$ are disjoint, $A^{I\cup I'}$ is identified with

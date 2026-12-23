@@ -14,7 +14,7 @@ open half-line $V=(0,\infty)$ has $V\cup\neg V=\mathbb{R}\setminus\{0\}$: the la
 double negation and the law of excluded middle both fail. Every Heyting algebra is
 isomorphic to a subalgebra of such an algebra of open sets.
 
-This entry defines lattices and Boolean algebras ({prf:ref}`def-lattice`) and Heyting algebras
+This page defines lattices and Boolean algebras ({prf:ref}`def-lattice`) and Heyting algebras
 ({prf:ref}`def-heyting-algebra`). It shows that the implication is determined by the order and
 that Heyting algebras are distributive lattices ({prf:ref}`prop-heyting-adjunction`), and it
 gives the rules of computation of the implication ({prf:ref}`prop-implication-rules`) and of the
@@ -26,7 +26,7 @@ the frames ({prf:ref}`def-frame` and {prf:ref}`thm-frame-heyting`); among them a
 distributive lattices ({prf:ref}`cor-finite-distributive-heyting`) and the lattices of open sets
 of topological spaces ({prf:ref}`thm-open-sets-heyting`), and {prf:ref}`ex-heyting-not-boolean`
 works out the open sets of $\mathbb{R}$ above. After the homomorphisms of Heyting algebras
-({prf:ref}`def-heyting-homomorphism`), the entry shows that the regular elements, those with
+({prf:ref}`def-heyting-homomorphism`), the page shows that the regular elements, those with
 $\neg\neg a=a$ ({prf:ref}`def-regular-element`), form a Boolean algebra, onto which
 $a\mapsto\neg\neg a$ is a homomorphism ({prf:ref}`thm-regular-boolean`); for the open sets of a
 space they are the regular open sets ({prf:ref}`cor-regular-open-sets`). Finally it proves, with
@@ -377,7 +377,7 @@ $U\cap\bigcup_{i\in I}V_i=\bigcup_{i\in I}(U\cap V_i)$. By
 with $W\cap U\subseteq V$, that is, with $W\subseteq(X\setminus U)\cup V$: the interior of
 $(X\setminus U)\cup V$. Taking $V=\emptyset$ gives
 $\neg U=\operatorname{int}(X\setminus U)$, which is $X\setminus\overline{U}$ by the
-conventions of this entry.
+conventions of this page.
 :::
 
 :::{prf:example} Heyting algebras that are not Boolean
@@ -612,7 +612,7 @@ algebraic characterisation of intuitionistic logic is the subject of Chapter X o
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib: in the files `Basic`,
+The statements on this page are formalised in Mathlib: in the files `Basic`,
 `Regular` and `Hom` of the directory `Mathlib/Order/Heyting` (by Yaël
 Dillies); `Defs` and `Basic` of `Mathlib/Order/BooleanAlgebra` (by
 Johannes Hölzl and Bryan Gin-ge Chen); `CompleteBooleanAlgebra` (by Johannes Hölzl
@@ -626,6 +626,6 @@ Floris van Doorn). Lattices are defined in `Lattice` of `Mathlib/Order/Defs`
 the greatest element and the pseudocomplement as part of their structure, with the
 condition that the pseudocomplement of $a$ is $a\Rightarrow\bot$, and its frames are
 complete lattices with the structure of a Heyting algebra. Mathlib also treats co-Heyting
-and bi-Heyting algebras, and Heyting algebras without a least element, which this entry
+and bi-Heyting algebras, and Heyting algebras without a least element, which this page
 does not. The representation theorem ({prf:ref}`thm-heyting-representation`) and the
 regular open sets ({prf:ref}`cor-regular-open-sets`) are not in Mathlib.

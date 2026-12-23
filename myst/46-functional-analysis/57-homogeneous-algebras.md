@@ -4,7 +4,7 @@
 A preliminary C*-algebra ({prf:ref}`def-type-i-continuous-trace`) is glued from
 homogeneous pieces: on the open set where the dimension of the irreducible
 representations is locally constant it is locally a matrix algebra over a space of
-continuous functions. This section describes homogeneous
+continuous functions. This page describes homogeneous
 algebras as algebras of sections of matrix bundles, the topology of the primitive
 ideal space of a separable C*-algebra, and Hilbert modules, which produce algebras
 with a prescribed primitive ideal space and prescribed dimensions of irreducible

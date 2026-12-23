@@ -64,10 +64,10 @@ as $R$.
 :::{prf:remark}
 :label: rem-semisimple-terminology
 
-The word *semisimple* is also used for J-semisimple rings. In
-the entries on rings and modules a semisimple ring is one whose modules are all
+The word *semisimple* is also used for J-semisimple rings. On
+the pages about rings and modules a semisimple ring is one whose modules are all
 semisimple ({prf:ref}`def-semisimple-ring`). The
-entries on C*-algebras use the other convention: {prf:ref}`cor-semisimple`
+pages on C*-algebras use the other convention: {prf:ref}`cor-semisimple`
 there says that the kernels of the algebraically irreducible representations
 of a C*-algebra intersect in $0$. For a unital C*-algebra $A$ it follows that
 $\mathrm{rad}\,A=0$: a non-zero algebraically irreducible representation

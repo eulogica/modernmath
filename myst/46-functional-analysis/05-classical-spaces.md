@@ -8,7 +8,7 @@ description: "The classical sequence and function spaces in Banach space theory,
 The sequence spaces $\ell^p$ and $c_0$, the spaces $L^p(\mu)$ of integrable
 functions and the spaces $C(K)$ of continuous functions are the basic examples
 of Banach spaces; most of the theory was developed to understand them. This
-entry defines them and records which of them are separable. Their duals are
+page defines them and records which of them are separable. Their duals are
 described in [](#sec-duality), and their isomorphic structure in
 [](#sec-unconditional-bases) and [](#sec-sequence-spaces-structure).
 

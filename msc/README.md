@@ -2,7 +2,7 @@
 
 ModernMath is organised as a tree. Its root, of rank 0, is the home page of
 ModernMath; the nodes of ranks 1 to 3 are the classes of the Mathematics Subject
-Classification, MSC2020, and those of rank 4 its entries:
+Classification, MSC2020, and those of rank 4 its pages:
 
 | Rank | Node | MSC2020 class | Example |
 |---|---|---|---|
@@ -10,13 +10,13 @@ Classification, MSC2020, and those of rank 4 its entries:
 | 1 | area | two digits | `46-XX` Functional analysis |
 | 2 | sub-area | three characters | `46Bxx` Normed linear spaces and Banach spaces; Banach lattices |
 | 3 | subject | five characters | `46B20` Geometry and structure of normed linear spaces |
-| 4 | entry | | Uniform convexity and uniform smoothness, under `46B20` |
+| 4 | page | | Uniform convexity and uniform smoothness, under `46B20` |
 
-The entries of ModernMath are the nodes of rank 4. `entries.tsv` gives, for every
-entry, the subject of its primary MSC2020 code, under which it is placed, and its
+The pages of ModernMath are the nodes of rank 4. `entries.tsv` gives, for every
+page, the subject of its primary MSC2020 code, under which it is placed, and its
 secondary codes, which are edges of the cross-reference graph (type `secondary
-code`). Every entry has exactly one line there: `tools/msc.py check` fails on an
-entry with no line, a line for no entry, or a code that is not a subject.
+code`). Every page has exactly one line there: `tools/msc.py check` fails on a
+page with no line, a line for no page, or a code that is not a subject.
 
 The hyphen classes (`46-01` Introductory exposition, `46-02` Research exposition,
 ...) say what kind of work something is, not what it is about. The database keeps
@@ -39,7 +39,7 @@ other sections]", gives no edge.
   `.gitattributes`). SHA-256
   `f7c889354c202551fe01f89bad2ae95ccadec4c57ac1f6f9de38bbd658d3c78c`. It has 63
   areas, 534 sub-areas, 5,503 subjects and 503 hyphen classes.
-* `entries.tsv`: the MSC2020 codes of the entries (above).
+* `entries.tsv`: the MSC2020 codes of the pages (above).
 * `guides.yaml`: the reading guides of some classes (`46Lxx` Operator algebras, `03E15`
   Descriptive set theory), which `tools/pages.py` writes on their pages above the
   classification. The file says what each field is.
@@ -88,9 +88,9 @@ class pages only (`PAGES_ONLY` in `tools/mathlib.py`). In these two areas it lis
 only the twelve modules of `Analysis/SpecialFunctions/ContinuousFunctionalCalculus`,
 under both 46H30 and 47A60. Their introductions therefore carry no list, which would
 understate Mathlib there, and `check` fails if one gains the lines of the list; their
-class pages say that the map is partial. Their entries link the Mathlib declarations
+class pages say that the map is partial. Their pages link the Mathlib declarations
 that formalise their statements (`formal/links/`). That is a different level from
-the module links of the map, which do not repeat them: an entry that links, say,
+the module links of the map, which do not repeat them: a page that links, say,
 `CFC.sqrt` leaves its module in the map. Mathlib material whose main subject lies in
 another area is not recorded here, so a missing link is not a claim that Mathlib
 lacks the subject.
@@ -128,14 +128,14 @@ the pages of the tree into the site:
 * `/msc/<code>/` for every class (and every hyphen class, which cross-references can
   point to): its place in the tree, **all its children**, its note, the
   cross-references from it and to it, and a drawing of its neighbourhood in the
-  cross-reference graph. A subject's children are the entries of ModernMath placed
-  under it (rank 4); its page also lists the entries that have it as a secondary
+  cross-reference graph. A subject's children are the pages of ModernMath placed
+  under it (rank 4); its page also lists the pages that have it as a secondary
   code.
 * `/msc/`, the interactive tree and cross-reference graph (`tools/viewer.html`,
-  styled by `tools/msc.css`): "ModernMath" shows the classes that the entries are
-  placed under or name, with the entries as the outer ring, and "All of MSC2020"
+  styled by `tools/msc.css`): "ModernMath" shows the classes that the pages are
+  placed under or name, with the pages as the outer ring, and "All of MSC2020"
   every class. `/msc/#class=46B20` opens it at a class, and
-  `/msc/#entry=46-functional-analysis/15-uniform-convexity` at an entry.
+  `/msc/#entry=46-functional-analysis/15-uniform-convexity` at a page.
 * `/msc/data/`: `msc.sqlite`, `msc-tree.json`, `msc-crossref.json`, and `msc.json`,
   which the interactive page reads.
 
@@ -144,8 +144,10 @@ The root's page is the home page of ModernMath: the line `% areas-of-modernmath`
 and `latex/tools/postprocess.py` puts the same list under "The tree of ModernMath" on
 the front page of the LaTeX site.
 
-An entry's page is the entry itself, on both sites. Under its title, the build writes a
-folded dropdown, "MSC2020 codes and dependency graph": its place in the tree, that is its
+The node of rank 4 is the page itself, on both sites. Under its title, the build writes a
+folded dropdown, "MSC2020 codes and dependency graph" (on the MyST site after the label of
+the page, "Page 18A05.1": its primary code and its number among the pages with that code;
+on the LaTeX site the label is above the title): its place in the tree, that is its
 codes from `entries.tsv`, one to a line, the primary code first and then the secondary
 codes, each as the code and the title of its class linked to the page of the class at
 `/msc/<code>/`, with no word for its role and no separator; then its dependency graph,
@@ -153,13 +155,13 @@ with no caption; then links to its place in the dependency graph of its area and
 atlas, and none to the tree at `/msc/` (`entry_info_markdown` and `entry_info_html` in
 `tools/pages.py`, called by `myst/tools/site_map.py` and `latex/tools/postprocess.py`;
 AGENTS.md, "The tree of ModernMath", gives the full specification). The introduction of an
-area that holds entries has the same dropdown for the area, with its class, such as `46-XX`
+area that holds pages has the same dropdown for the area, with its class, such as `46-XX`
 (`area_info_markdown` and `area_info_html`). The path from the root is a
 breadcrumb at the top of the page: on the LaTeX site down to the subject of the primary
 code (`crumbs_html`), on the MyST site the theme's own, down to the subject as in the
 menu (`menu()` in `myst/tools/site_map.py`).
 
-The sitemap (`tools/sitemap.py`) lists the classes that hold an entry, the areas and
+The sitemap (`tools/sitemap.py`) lists the classes that hold a page, the areas and
 `SUBJECT_HUBS` (`tools/pages.py`). The pages of the other classes only repeat MSC2020 and
 are left out of it, but search engines may show them.
 

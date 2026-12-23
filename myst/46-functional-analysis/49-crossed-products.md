@@ -146,5 +146,5 @@ noncommutative algebras and twisted crossed products in 1978, and proved the des
 quasi-orbits for free actions of discrete amenable groups and under several other hypotheses
 (Theorem 24 of {cite}`Green1978`). The conjecture itself, extended to actions on separable
 C*-algebras, was proved by Gootman and Rosenberg in 1979 {cite:p}`GootmanRosenberg1979`, who
-built on results of Sauvageot {cite:p}`Sauvageot1979`. The formulations in this entry are close
+built on results of Sauvageot {cite:p}`Sauvageot1979`. The formulations on this page are close
 to those of the books of Pedersen {cite:p}`Pedersen2018` and Blackadar {cite:p}`Blackadar2006`.

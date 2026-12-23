@@ -102,7 +102,7 @@ prop:measurable-atoms:
   - decl: [MeasurableSpace.countablyGeneratedAtom, MeasurableSpace.disjoint_countablyGeneratedAtom, MeasurableSpace.iUnion_countablyGeneratedAtom, MeasurableSpace.measurableAtom_eq_countablyGeneratedAtom_natGeneratingSequence, MeasurableSpace.measurableSet_measurableAtom, MeasurableSpace.exists_eq_iUnion_countablyGeneratedAtom]
     match: same
     note: >-
-      countablyGeneratedAtom α p is the set A(z) of the entry for a chosen generating sequence, with a
+      countablyGeneratedAtom α p is the set A(z) of the page for a chosen generating sequence, with a
       sequence p of propositions in place of z. The next two declarations are (1), the two after them (2), and
       the last one is (3): a measurable set is the union of the sets A(z) for the z that satisfy some
       condition q.
@@ -732,7 +732,7 @@ def:first-order-language:
       Functions n and Relations n, so that a symbol carries its kind and its arity.
       Constants is Functions 0, IsRelational says that there are no function symbols
       and IsAlgebraic that there are no relation symbols, and card is the cardinality
-      of the type Symbols of all symbols, as in the entry (no maximum with aleph_0 is
+      of the type Symbols of all symbols, as on the page (no maximum with aleph_0 is
       taken).
     checked: 2026-12-17
 
@@ -766,7 +766,7 @@ def:structure-homomorphism:
       Hom, written M →[L] N, commutes with functions and sends related tuples to related
       tuples; Embedding, M ↪[L] N, is an injective map that commutes with functions and for
       which RelMap r (f ∘ x) ↔ RelMap r x; Equiv, M ≃[L] N, is a bijection with the same two
-      properties. These are the homomorphisms, embeddings and isomorphisms of the entry.
+      properties. These are the homomorphisms, embeddings and isomorphisms of the page.
       Automorphisms are the case N = M of Equiv.
     checked: 2026-12-17
 
@@ -834,7 +834,7 @@ thm:generated-substructure-cardinality:
     note: >-
       lift_card_closure_le bounds the cardinality of closure L s by the maximum of aleph_0 and
       the sum of the cardinalities of s and of the type of function symbols, up to universe
-      lifts; this is the first inequality of the entry, and the second holds because the
+      lifts; this is the first inequality of the page, and the second holds because the
       function symbols are among the symbols of L. Set.Countable.substructure_closure is the
       countable case.
     checked: 2026-12-17
@@ -870,7 +870,7 @@ def:language-expansion:
       IsExpansionOn says that the second is an expansion of the first. sum is the sum of two languages, with sumStructure the combined
       structure. withConstants L A, written L[[A]], is L(A), defined as the sum of L and a
       language with a constant for each element of A; withConstantsStructure, with
-      constantsOn.structure g, is the expansion (M,g) of the entry.
+      constantsOn.structure g, is the expansion (M,g) of the page.
       LHom.addConstants extends a language map from L and L' to L(A) and L'(A).
     checked: 2026-12-22
 
@@ -891,7 +891,7 @@ def:structure-congruence:
     match: definition
     note: >-
       Prestructure L s, for a Setoid s on M, is a structure on M for which s is a congruence
-      in the sense of the entry; quotientStructure is the structure on Quotient s.
+      in the sense of the page; quotientStructure is the structure on Quotient s.
     checked: 2026-12-17
 
 prop:quotient-structure:
@@ -911,7 +911,7 @@ def:first-order-term:
     match: definition
     note: >-
       Term α is the inductive type of terms with variables in α, with the cases var and
-      func. The entry realises terms as expressions, that is, as words in prefix notation;
+      func. The page realises terms as expressions, that is, as words in prefix notation;
       the inductive type is the same notion by unique readability. varFinset is the finite
       set of variables of a term.
     checked: 2026-12-17
@@ -934,9 +934,9 @@ def:first-order-formula:
       BoundedFormula α n is the inductive type of formulas with free variables indexed by
       α and by Fin n, built from falsum, equal, rel, imp and all; quantification binds the
       last variable of Fin (n + 1), so that bound variables have no names, and formulas
-      correspond to those of the entry up to renaming of bound variables. Formula α is
+      correspond to those of the page up to renaming of bound variables. Formula α is
       BoundedFormula α 0 and Sentence is Formula Empty. The connectives not, ex and iff,
-      and ⊤, ⊓ and ⊔, are defined by the same abbreviations as in the entry; iInf and iSup
+      and ⊤, ⊓ and ⊔, are defined by the same abbreviations as on the page; iInf and iSup
       are the finite conjunctions and disjunctions. subst is the substitution of terms for the
       free variables, and relabel is the case in which variables are substituted for them;
       BoundedFormula.relabel may turn a free variable into one of the variables of Fin n.
@@ -944,8 +944,8 @@ def:first-order-formula:
   - decl: [FirstOrder.Language.BoundedFormula.mapTermRel, FirstOrder.Language.BoundedFormula.castLE, FirstOrder.Language.BoundedFormula.liftAt]
     match: related
     note: >-
-      Tools for formulas whose bound variables have no names, without a counterpart in the
-      entry: mapTermRel is the recursion by which relabel, liftAt and similar functions are
+      Tools for formulas whose bound variables have no names, without a counterpart on the
+      page: mapTermRel is the recursion by which relabel, liftAt and similar functions are
       defined, castLE views a formula with variables in Fin m as one with variables in Fin n
       for m ≤ n, and liftAt shifts the variables of Fin n from a given index on.
     checked: 2026-12-22
@@ -1026,8 +1026,8 @@ def:first-order-theory:
     match: definition
     note: >-
       Theory is the type of sets of sentences, Theory.Model the relation M ⊨ T,
-      completeTheory L M the theory Th(M) of the entry, and Theory.IsUniversal says that
-      all sentences of T are universal. The structure M may be empty, as in the entry.
+      completeTheory L M the theory Th(M) of the page, and Theory.IsUniversal says that
+      all sentences of T are universal. The structure M may be empty, as on the page.
     checked: 2026-12-17
 
 def:elementary-equivalence:
@@ -1138,7 +1138,7 @@ thm:number-of-formulas:
       free variables in α and in Fin n, for all n together, by max(ℵ₀, |α| + |L|), up to
       universe lifts. Bound variables have no names in Mathlib, so that this is the bound of
       item (2) for formulas counted up to renaming of bound variables. The formulas of the
-      entry have bound variables with names from a fixed countable set. At most countably
+      page have bound variables with names from a fixed countable set. At most countably
       many of them correspond to one formula of Mathlib, and the bounds of items (2) and (3)
       follow by this additional count, which is not in Mathlib. The statement of item (2) on
       renaming bound variables has no counterpart.
@@ -1163,9 +1163,9 @@ def:ultrafilter:
   - decl: [Filter, Filter.NeBot, Ultrafilter, Ultrafilter.compl_notMem_iff, Ultrafilter.ofComplNotMemIff, Filter.principal, Ultrafilter.mem_pure, Filter.cofinite, Filter.mem_cofinite]
     match: definition
     note: >-
-      Filter allows the improper filter, as the entry does, and NeBot says that a filter is proper. Mathlib
+      Filter allows the improper filter, as the page does, and NeBot says that a filter is proper. Mathlib
       orders filters by reverse inclusion and defines an Ultrafilter as a proper filter that is maximal under
-      inclusion; compl_notMem_iff and ofComplNotMemIff show that this is the definition of the entry. The
+      inclusion; compl_notMem_iff and ofComplNotMemIff show that this is the definition of the page. The
       principal ultrafilter at a point is the value of pure, described by mem_pure.
     checked: 2026-12-17
 
@@ -1185,7 +1185,7 @@ prop:ultrafilter-properties:
     match: same
     note: >-
       Item (1): Mathlib defines ultrafilters by maximality, and compl_notMem_iff and ofComplNotMemIff give the
-      equivalence with the condition on complements, which is the definition of the entry. Item (2) is
+      equivalence with the condition on complements, which is the definition of the page. Item (2) is
       compl_mem_iff_notMem, inter_mem_iff, union_mem_iff and eventually_imp, the last one stated for
       predicates. Item (3) is finite_sUnion_mem_iff, and finite_biUnion_mem_iff for families. Item (4) is
       eq_pure_of_finite_mem, le_cofinite_or_eq_pure and eq_pure_of_finite.
@@ -1215,7 +1215,7 @@ thm:number-of-ultrafilters:
     match: same
     note: >-
       The first two declarations are item (1) and the next two are the numbers in item (2). That exactly one
-      filter is not proper is empty_mem_iff_bot. The proof of the entry follows the idea of Mathlib's proof.
+      filter is not proper is empty_mem_iff_bot. The proof of the page follows the idea of Mathlib's proof.
     checked: 2026-12-17
 
 lem:ultraproduct-relation:
@@ -1241,7 +1241,7 @@ lem:ultraproduct-terms:
   - decl: [FirstOrder.Language.Ultraproduct.term_realize_cast]
     match: same
     note: >-
-      The variables are indexed by an arbitrary type, and the factors may be empty, as in the entry.
+      The variables are indexed by an arbitrary type, and the factors may be empty, as on the page.
     checked: 2026-12-17
 
 thm:los:
@@ -1250,7 +1250,7 @@ thm:los:
     note: >-
       Item (1) is realize_formula_cast, with free variables indexed by an arbitrary type, and item (2) is
       sentence_realize. Item (3) is item (2) for the sentences of the theory, with the closure of ultrafilters
-      under supersets. The factors are assumed nonempty, as in the entry.
+      under supersets. The factors are assumed nonempty, as on the page.
     checked: 2026-12-17
 
 prop:satisfiable-theories:
@@ -1280,7 +1280,7 @@ cor:compactness-unions:
   - decl: [FirstOrder.Language.Theory.isSatisfiable_iUnion_iff_isSatisfiable_iUnion_finset, FirstOrder.Language.Theory.isSatisfiable_directed_union_iff]
     match: same
     note: >-
-      Items (1) and (2) in order. The index set of item (2) is a nonempty type, as in the entry.
+      Items (1) and (2) in order. The index set of item (2) is a nonempty type, as on the page.
     checked: 2026-12-17
 
 lem:distinct-constants:
@@ -1288,7 +1288,7 @@ lem:distinct-constants:
     match: general
     note: >-
       Mathlib adds a constant for each element of a type and considers the constants of a subset of it; the
-      entry is the case of the whole type. Item (1) is the second and third declarations, and items (2) and (3)
+      page is the case of the whole type. Item (1) is the second and third declarations, and items (2) and (3)
       are the last two. Cardinalities in different universes are compared by Cardinal.lift.
     checked: 2026-12-17
 
@@ -1313,7 +1313,7 @@ def:maximal-theory:
   - decl: [FirstOrder.Language.Theory.IsMaximal]
     match: definition
     note: >-
-      A satisfiable theory that contains each sentence or its negation, as in the entry.
+      A satisfiable theory that contains each sentence or its negation, as on the page.
     checked: 2026-12-17
 
 prop:maximal-theories:
@@ -1390,7 +1390,7 @@ def:elementary-diagram:
     match: definition
     note: >-
       elementaryDiagram L M is the complete theory of M in the language L[[M]] with a
-      constant for every element of M, as in the entry.
+      constant for every element of M, as on the page.
     checked: 2026-12-17
 
 lem:elementary-diagram:
@@ -1407,10 +1407,10 @@ def:skolem-functions:
     match: definition
     note: >-
       skolem₁ L is the language whose n-ary function symbols are the formulas with n + 1
-      free variables and which has no relation symbols, so that the language of the entry
+      free variables and which has no relation symbols, so that the language of the page
       is the sum L.sum L.skolem₁; bound variables have no names there. skolem₁Structure is
       one interpretation of these symbols by Skolem functions, given by the epsilon
-      operator; the entry allows every choice of Skolem functions.
+      operator; the page allows every choice of Skolem functions.
     checked: 2026-12-17
 
 prop:skolem-expansion:
@@ -1420,7 +1420,7 @@ prop:skolem-expansion:
       Item (1) is skolem₁Structure. Item (2) is card_functions_sum_skolem₁_le;
       card_functions_sum_skolem₁ computes the number exactly. Item (3) is
       skolem₁_reduct_isElementary, bundled as elementarySkolem₁Reduct, for the expansion
-      skolem₁Structure. The entry states item (3) for every Skolem expansion, that is, for
+      skolem₁Structure. The page states item (3) for every Skolem expansion, that is, for
       every choice of the Skolem functions, with the same proof; Mathlib has only the
       expansion by the epsilon operator. Items (1) and (2) correspond without restriction.
     checked: 2026-12-17
@@ -1449,7 +1449,7 @@ thm:upward-lowenheim-skolem:
     match: same
     note: >-
       The statement with an elementary embedding. That an elementary embedding can be
-      replaced by an elementary extension is the part of the entry on elementary
+      replaced by an elementary extension is the part of the page on elementary
       extensions.
     checked: 2026-12-17
 
@@ -1474,7 +1474,7 @@ def:definable-set:
   - decl: [Set.Definable, "Set.Definable₁", "Set.Definable₂", FirstOrder.Language.DefinableSet]
     match: definition
     note: >-
-      Set.Definable is the definition of the entry, with variables indexed by an arbitrary type and the language
+      Set.Definable is the definition of the page, with variables indexed by an arbitrary type and the language
       with constants for the elements of the parameter set. Definable₁ and Definable₂ are the cases of subsets
       of the structure and of its square, and DefinableSet is the type of all definable sets.
     checked: 2026-12-17
@@ -1502,7 +1502,7 @@ prop:definable-substitution:
     match: same
     note: >-
       Items (1) and (2) in order. In image_comp_equiv the equivalence goes from the index type of the new set to
-      the one of the old set, as in the entry. The last statement of the entry is item (1) for the inclusion
+      the one of the old set, as on the page. The last statement of the page is item (1) for the inclusion
       into a disjoint union.
     checked: 2026-12-17
 
@@ -1528,7 +1528,7 @@ def:definable-function:
     match: definition
     note: >-
       DefinableFun asks that the graph (Function.tupleGraph) be definable as a set of families indexed by
-      Option of the index type, whose additional element plays the role of the star in the entry. DefinableMap
+      Option of the index type, whose additional element plays the role of the star on the page. DefinableMap
       asks that every coordinate function be definable.
     checked: 2026-12-17
 
@@ -1538,14 +1538,14 @@ prop:definable-functions:
     note: >-
       Item (1) is the first two declarations, item (2) the next three, item (3) the next two, item (4)
       preimage_map, item (5) comp, item (6) ite and item (7) the last two. The finiteness hypotheses are the
-      same as in the entry.
+      same as on the page.
     checked: 2026-12-17
 
 def:term-definable-function:
   - decl: [Set.TermDefinable, "Set.TermDefinable₁", "Set.termDefinable₁_iff_exists_term"]
     match: definition
     note: >-
-      TermDefinable is the definition of the entry. TermDefinable₁ is the case of one variable, for functions
+      TermDefinable is the definition of the page. TermDefinable₁ is the case of one variable, for functions
       from the structure to itself.
     checked: 2026-12-17
 
@@ -1554,7 +1554,7 @@ prop:term-definable-functions:
     match: same
     note: >-
       Item (1) is the first declaration, item (2) the next three, and items (3), (4) and (5) are const, comp and
-      trans. In trans the second language has its own structure on the same type, as in the entry. Mathlib also
+      trans. In trans the second language has its own structure on the same type, as on the page. Mathlib also
       states these facts for functions of one variable (TermDefinable₁).
     checked: 2026-12-17
 
@@ -1564,7 +1564,7 @@ prop:polynomial-zero-sets-definable:
     note: >-
       The zero set is written as the zero locus of the ideal spanned by the given finite set of polynomials,
       which is the set of common zeros of the polynomials (MvPolynomial.zeroLocus_span). The parameter set is
-      the set of nonzero coefficients, as in the entry.
+      the set of nonzero coefficients, as on the page.
     checked: 2026-12-17
 
 # 40 Types and type spaces
@@ -1575,7 +1575,7 @@ def:complete-type:
     note: >-
       Mathlib adds a constant for each variable and defines a complete type as a maximal theory in this
       language that contains the given theory; a formula belongs to the type if the sentence obtained by
-      putting the constants for the variables does. The entry proves that this is the same as its definition by
+      putting the constants for the variables does. The page proves that this is the same as its definition by
       sets of formulas. The variables are indexed by an arbitrary type. The set realizedTypes of a nonempty
       model consists of the complete types realised in it. Mathlib has no definition of types over a set of
       parameters; they are the types of the theory of the structure with constants for the parameters.
@@ -1643,7 +1643,7 @@ thm:type-space-compact:
       The whole theorem is proved in Mathlib/ModelTheory/Topology/Types.lean, but as unnamed instances
       (TotallySeparatedSpace, CompactSpace and BaireSpace for the type of complete types), which cannot be
       named here. The declarations named give only the clopen basis used in the proof. Mathlib deduces
-      compactness from the convergence of ultrafilters, and the entry from the compactness theorem directly.
+      compactness from the convergence of ultrafilters, and the page from the compactness theorem directly.
     checked: 2026-12-17
 
 # 41 Categorical theories and dense linear orders
@@ -1654,8 +1654,8 @@ def:categorical-theory:
     note: >-
       Cardinal.Categorical κ T says that any two members M, N of T.ModelType with
       #M = κ and #N = κ are isomorphic. ModelType bundles nonempty models, so for
-      κ = 0 the Lean notion holds for every theory; the entry takes κ ≥ 1, where
-      the two notions agree. As in the entry, a model of cardinality κ is not
+      κ = 0 the Lean notion holds for every theory; the page takes κ ≥ 1, where
+      the two notions agree. As on the page, a model of cardinality κ is not
       required to exist. The models M and N live in the universe of κ.
     checked: 2026-12-17
 
@@ -1680,7 +1680,7 @@ prop:infinite-sets-complete:
   - decl: [Cardinal.empty_infinite_Theory_isComplete, FirstOrder.Language.model_infiniteTheory_iff, FirstOrder.Language.Theory.IsComplete.realize_sentence_iff]
     match: same
     note: >-
-      The theory T_∞ of the entry is Language.empty.infiniteTheory, the set of the
+      The theory T_∞ of the page is Language.empty.infiniteTheory, the set of the
       sentences "at least n elements" for all natural numbers n;
       model_infiniteTheory_iff says that its models are the infinite structures.
       The last sentence of the proposition is realize_sentence_iff: for a complete
@@ -1739,7 +1739,7 @@ def:dense-linear-order-theory:
     match: definition
     note: >-
       dlo is the theory of linear orders together with the three sentences of the
-      entry, in the same form, for every ordered language. The properties of ordered
+      page, in the same form, for every ordered language. The properties of ordered
       sets are the classes DenselyOrdered, NoTopOrder and NoBotOrder; in a linear
       order the last two are equivalent to NoMaxOrder and NoMinOrder, the absence of
       a greatest and of a least element.
@@ -1779,7 +1779,7 @@ thm:cantor-dense-orders:
       Any two countable nonempty linear orders with DenselyOrdered, NoMinOrder and
       NoMaxOrder are order isomorphic. The case of ℚ is a special case. Mathlib
       takes a sufficiently generic ideal of finite partial isomorphisms in place of
-      the increasing sequence of the entry.
+      the increasing sequence of the page.
     checked: 2026-12-17
 
 thm:countable-orders-embed-dense:
@@ -1811,9 +1811,9 @@ def:direct-limit-structures:
     note: >-
       For a nonempty directed preorder ι and a DirectedSystem of embeddings,
       DirectLimit G f is the quotient of the sigma type by the relation setoid, the
-      relation ∼ of the entry. The structure on the quotient is an instance built from
+      relation ∼ of the page. The structure on the quotient is an instance built from
       a choice of representatives; the two declarations on quotient_mk' are the
-      formulas by which the entry defines it. DirectLimit.of is the canonical map,
+      formulas by which the page defines it. DirectLimit.of is the canonical map,
       already bundled as an embedding, and natLERec the system given by a chain of
       embeddings indexed by ℕ.
     checked: 2026-12-17
@@ -1850,7 +1850,7 @@ def:partial-equivalence-structures:
       the order by extension, symm the inverse, and FGEquiv the subtype of the partial
       equivalences with finitely generated domain. The remaining declarations pass
       between embeddings or isomorphisms and partial equivalences with full domain, or
-      full domain and codomain, which the entry identifies.
+      full domain and codomain, which the page identifies.
     checked: 2026-12-17
 
 prop:partial-equivalence-basic:
@@ -1933,7 +1933,7 @@ def:ultrahomogeneous-structure:
     note: >-
       IsUltrahomogeneous L M is the first form of the definition, with embeddings of
       finitely generated substructures into M. IsFraisseLimit K M assumes M is countable
-      and, unlike the definition in the entry, that L has countably many function symbols.
+      and, unlike the definition on the page, that L has countably many function symbols.
     checked: 2026-12-18
 
 prop:ultrahomogeneous-extension:
@@ -1957,7 +1957,7 @@ thm:fraisse-uniqueness:
     note: >-
       Under the additional hypothesis that L has countably many function symbols, item (1)
       is isExtensionPair and item (3) is nonempty_equiv. Item (2) is equiv_between_cg applied
-      to (1) for (M, N) and for (N, M), with cg_of_countable. The statement in the entry
+      to (1) for (M, N) and for (N, M), with cg_of_countable. The statement on the page
       allows an arbitrary language.
     checked: 2026-12-18
 
@@ -2022,14 +2022,14 @@ def:theory-acf:
     note: >-
       Theory.ACF p is the union of Theory.fieldOfChar p and the sentences
       genericMonicPolyHasRoot n for n > 0, for every natural number p. For p = 0
-      and p prime it is the theory ACF_p of the entry, up to the choice of the
+      and p prime it is the theory ACF_p of the page, up to the choice of the
       axioms for fields: Theory.field has the nine axioms of FieldAxiom, with the sentences
       FieldAxiom.toSentence, which do
       not include the commutativity of the addition (it follows from the others)
       and say that there are two different elements instead of 0 ≠ 1.
       genericMonicPoly n is the polynomial xⁿ + yₙ₋₁xⁿ⁻¹ + … + y₀ with
       variables as coefficients, whose root genericMonicPolyHasRoot n asks for. For p not 0
-      and not prime, fieldOfChar p contains ⊥. The theory ACF of the entry, without
+      and not prime, fieldOfChar p contains ⊥. The theory ACF of the page, without
       a fixed characteristic, has no name in Mathlib; it is the union of
       Theory.field and the sentences genericMonicPolyHasRoot n for n > 0.
     checked: 2026-12-22
@@ -2059,7 +2059,7 @@ prop:acf-transcendence-cardinality:
     note: >-
       Stated for an algebraically closed field K that is an algebra over a
       commutative ring R, and for a transcendence basis of K over R given as a
-      family. The entry is the case in which R is a subfield of K. The primed
+      family. The page is the case in which R is a subfield of K. The primed
       declarations are the versions without universe lifts.
     checked: 2026-12-17
 
@@ -2069,10 +2069,10 @@ thm:acf-transcendence-isomorphism:
     note: >-
       Stated for algebraically closed fields K and L that are algebras over a
       commutative ring R; a bijection between the index types of two transcendence
-      bases over R gives a ring isomorphism K ≃+* L. The entry is the case in which
+      bases over R gives a ring isomorphism K ≃+* L. The page is the case in which
       R is a field. That the isomorphism extends the given bijection and is the
-      identity on the base field, which is added at the end of the proof in the
-      entry, is not stated in Mathlib.
+      identity on the base field, which is added at the end of the proof on the
+      page, is not stated in Mathlib.
     checked: 2026-12-17
 
 thm:steinitz-classification:
@@ -2128,7 +2128,7 @@ lem:ax-grothendieck-sentences:
       variables α ⊕ ι, where α indexes the parameters, and finite sets mons i of
       monomials. The second declaration says that a field satisfies the sentence if
       and only if every polynomial map with monomials in the given sets has the
-      property of the entry on every set defined by φ with parameters.
+      property of the page on every set defined by φ with parameters.
     checked: 2026-12-17
 
 thm:ax-grothendieck:
@@ -2148,7 +2148,7 @@ def:formal-language:
   - decl: [Language, Language.mul_def, Language.one_def, Language.zero_def, Language.add_def, Language.kstar_def, Language.reverse, Language.map]
     match: definition
     note: >-
-      Language α is the type of sets of lists over α, the words of the entry, for
+      Language α is the type of sets of lists over α, the words of the page, for
       an arbitrary type α. Union, concatenation, the empty language and {ε} are
       written +, *, 0 and 1, the powers are those of the semiring, and l∗ is the
       Kleene star: the set of the concatenations of finite lists of words of l.
@@ -2184,7 +2184,7 @@ def:finite-automaton:
     note: >-
       DFA α σ has a transition function, an initial state and a set of accepting
       states, for an arbitrary type σ of states; finiteness of σ is a separate
-      hypothesis, as in the entry. evalFrom s x is δ(s, x), acceptsFrom s is
+      hypothesis, as on the page. evalFrom s x is δ(s, x), acceptsFrom s is
       the language L_s(M).
     checked: 2026-12-17
 
@@ -2229,11 +2229,11 @@ def:nondeterministic-automaton:
     match: definition
     note: >-
       NFA α σ has a set of initial states and a transition function with values
-      in the subsets of σ, the sections of the relation Δ of the entry.
+      in the subsets of σ, the sections of the relation Δ of the page.
       NFA.Path is the type of runs. Mathlib defines evalFrom S x, the set Δ(S, x),
       by recursion on x; mem_evalFrom_iff_nonempty_path and
       accepts_iff_exists_path give the description by runs, the definition of the
-      entry.
+      page.
     checked: 2026-12-17
 
 def:epsilon-automaton:
@@ -2243,7 +2243,7 @@ def:epsilon-automaton:
       An εNFA has transitions labelled by Option α, where none stands for ε.
       Mathlib defines the ε-closure as the least set closed under ε-moves and the
       evaluation by recursion on the word; the two last declarations describe
-      them by runs, as the entry does, the label of a run being the list of its
+      them by runs, as the page does, the label of a run being the list of its
       letters with the values none removed (List.reduceOption).
     checked: 2026-12-17
 
@@ -2274,7 +2274,7 @@ cor:pumping-nondeterministic:
     match: partial
     note: >-
       Mathlib deduces the statement from the subset construction, so that the
-      hypothesis is 2^|Q| ≤ |w| and the conclusion |xy| ≤ 2^|Q|, where the entry
+      hypothesis is 2^|Q| ≤ |w| and the conclusion |xy| ≤ 2^|Q|, where the page
       has |Q| in both places.
     checked: 2026-12-17
 
@@ -2351,7 +2351,7 @@ def:context-free-grammar:
     note: >-
       Terminals and nonterminals are the two parts of the sum type Symbol T N, and
       the set of rules is a Finset. The rewriting by a rule is defined by an
-      inductive predicate; rewrites_iff is the description of the entry.
+      inductive predicate; rewrites_iff is the description of the page.
       Derives is the reflexive transitive closure of Produces. The nonterminals
       live in the lowest universe.
     checked: 2026-12-17
@@ -2379,8 +2379,8 @@ def:pairing-function:
     match: definition
     note: >-
       Nat.pair a b is b*b+a if a < b and a*a+a+b otherwise. Nat.unpair n is the
-      pair of components, computed from the integer square root s of n as in the
-      entry. The codes of longer tuples in the entry are iterated pairs, nested
+      pair of components, computed from the integer square root s of n as on the
+      page. The codes of longer tuples on the page are iterated pairs, nested
       to the right; Mathlib has no separate notation for them.
     checked: 2026-12-17
 
@@ -2408,7 +2408,7 @@ def:primitive-recursive:
       the function sending n to 0 if decode n is undefined and to the code of
       decode n plus 1 otherwise is primitive recursive; by
       Primcodable.mem_range_encode the image of the coding is then primitive
-      recursive, as the entry requires. Primrec f, for a function f between
+      recursive, as the page requires. Primrec f, for a function f between
       encoded types, says that the function sending n to 0 if decode n is
       undefined and to the code of f (decode n) plus 1 otherwise belongs to the
       unary class Nat.Primrec; compare the second item of the proposition on
@@ -2442,7 +2442,7 @@ prop:primitive-recursive-unary:
   - decl: [Nat.Primrec, Nat.Primrec'.prim_iff₁, Primrec.nat_iff, Nat.Primrec'.prim_iff, Nat.Primrec'.natPair, Nat.Primrec'.unpair₁, Nat.Primrec'.unpair₂, Nat.Primrec'.comp']
     match: same
     note: >-
-      The class U of the entry is Nat.Primrec, which is Mathlib's basic
+      The class U of the page is Nat.Primrec, which is Mathlib's basic
       definition. Item (1) is Nat.Primrec'.prim_iff₁ with Primrec.nat_iff. For
       item (2), one direction composes with the components of the pairing
       function (Nat.Primrec'.unpair₁ and unpair₂) and the other with the pairing
@@ -2509,7 +2509,7 @@ prop:course-of-values-recursion:
     note: >-
       Mathlib's function g gives the value of f at (a, n) from a and the list of
       the values at 0, ..., n-1, and it may be undefined on other lists; the
-      statement of the entry is the case of a total g.
+      statement of the page is the case of a total g.
     checked: 2026-12-17
 
 prop:recursion-along-measure:
@@ -2525,7 +2525,7 @@ def:ackermann-function:
   - decl: ack
     match: definition
     note: >-
-      The two-argument function with the three equations of the entry, defined by
+      The two-argument function with the three equations of the page, defined by
       well-founded recursion.
     checked: 2026-12-17
 
@@ -2586,11 +2586,11 @@ def:partial-recursive:
       for a partial function with Boolean values in place of the condition
       f (a, n) = 0. Partrec f, for a partial
       function f between encoded types, says that the corresponding function on
-      codes is in Nat.Partrec. The functions of n variables of the entry are the
+      codes is in Nat.Partrec. The functions of n variables of the page are the
       functions on the product, or on vectors of length n. Nat.Partrec' is a
       class of functions of n variables with search applied to total functions
       only, and Nat.Partrec'.part_iff says that it gives the same functions;
-      this is a proposition of the entry.
+      this is a proposition of the page.
     checked: 2026-12-22
 
 def:computable-function:
@@ -2625,10 +2625,10 @@ def:recursive-index:
     note: >-
       Nat.Partrec.Code is the type of codes built from zero, succ, left, right,
       pair, comp, prec and rfind', and eval gives the partial function of a code,
-      by the formulas of the entry. encodeCode numbers the codes as in the
-      entry: zero, succ, left, right are 0 to 3, and pair a b, prec a b,
+      by the formulas of the page. encodeCode numbers the codes as on the
+      page: zero, succ, left, right are 0 to 3, and pair a b, prec a b,
       comp a b and rfind' a are 4⟨a,b⟩+4, 4⟨a,b⟩+5, 4⟨a,b⟩+6 and 4a+7; ofNatCode
-      is its inverse. The index e of the entry is the number of the code.
+      is its inverse. The index e of the page is the number of the code.
     checked: 2026-12-17
 
 prop:recursion-on-indices:
@@ -2655,7 +2655,7 @@ def:stage-evaluation:
     match: definition
     note: >-
       For the code c with number e, evaln s c x is the value at x of the function
-      that the entry computes from the index e in s stages, as an element of
+      that the page computes from the index e in s stages, as an element of
       Option ℕ, with none for ↑. The formulas are the same; the guard n ≤ k at
       stage k + 1 is the condition x < s.
     checked: 2026-12-17
@@ -2699,7 +2699,7 @@ prop:search-total-functions:
   - decl: [Nat.Partrec', Nat.Partrec'.part_iff]
     match: same
     note: >-
-      The class Q of the entry is Nat.Partrec', with vectors of length n as
+      The class Q of the page is Nat.Partrec', with vectors of length n as
       arguments, and Nat.Partrec'.part_iff says that it is the class of partial
       recursive functions on such vectors.
     checked: 2026-12-17
@@ -2764,7 +2764,7 @@ prop:transition-evaluation:
     match: same
     note: >-
       Items (1) to (4) in order. Mathlib defines eval by iterating f until it
-      returns none; mem_eval is the description that the entry uses as the
+      returns none; mem_eval is the description that the page uses as the
       definition.
     checked: 2026-12-17
 
@@ -2791,8 +2791,8 @@ def:turing-machine:
       The blank is the default element of the alphabet and the initial state the
       default element of the type of states. A tape is given by the letter at the
       head and the two half tapes, which are lists up to blanks at their end
-      (Turing.ListBlank); Tape.nth is the function on the integers of the entry. The
-      sets of states and letters may be infinite, as in the entry.
+      (Turing.ListBlank); Tape.nth is the function on the integers of the page. The
+      sets of states and letters may be infinite, as on the page.
     checked: 2026-12-17
 
 prop:turing-machine-states:
@@ -2805,7 +2805,7 @@ prop:turing-machine-states:
       consequence and is not stated in Mathlib. For (2), Mathlib builds the
       transported machine from maps in both directions that are inverse to each
       other on the states in S and on the letters of the first alphabet, so it may
-      be defined at more arguments than the machine of the entry; map_respects is
+      be defined at more arguments than the machine of the page; map_respects is
       the simulation for this machine.
     checked: 2026-12-17
 
@@ -2813,7 +2813,7 @@ def:program-machine:
   - decl: [Turing.TM1.Stmt, Turing.TM1.stepAux, Turing.TM1.Cfg, Turing.TM1.step, Turing.TM1.init, Turing.TM1.eval]
     match: definition
     note: >-
-      The statements are an inductive type; the command set_g of the entry is load,
+      The statements are an inductive type; the command set_g of the page is load,
       and the label none stands for halting. A machine is a function from labels to
       statements, whose initial label and value are the default elements.
     checked: 2026-12-17
@@ -2853,7 +2853,7 @@ prop:two-letter-alphabet:
     match: partial
     note: >-
       Items (1) and (2); tr_supports is the finiteness of the machine. Mathlib uses
-      additional labels for the command write, where the entry writes letters that
+      additional labels for the command write, where the page writes letters that
       depend on the value of the variable. Item (3), which combines (2) with the
       passage between Turing machines and program machines, is not stated in
       Mathlib.
@@ -2878,7 +2878,7 @@ def:turing-computable-words:
       with finitely many labels, states and stacks and a proof that, started with the word ea a on its input
       stack, it stops with the word eb (f a) on its output stack, where ea and eb encode the arguments and
       the values as words. The output stack may differ from the input stack, and the machine
-      has to stop in its initial state, neither of which is in the entry. TM2Outputs is the
+      has to stop in its initial state, neither of which is on the page. TM2Outputs is the
       condition for one word, and idComputable shows that the identity function is computable. Turing
       machines and program machines have no such definition in Mathlib.
     checked: 2026-12-22
@@ -2905,7 +2905,7 @@ def:sequence-functions:
   - decl: [Turing.ToPartrec.Code, Turing.ToPartrec.Code.eval, Turing.ToPartrec.Code.zero'_eval, Turing.ToPartrec.Code.succ_eval, Turing.ToPartrec.Code.tail_eval, Turing.ToPartrec.Code.cons_eval, Turing.ToPartrec.Code.comp_eval, Turing.ToPartrec.Code.case_eval, Turing.ToPartrec.Code.fix_eval]
     match: definition
     note: >-
-      The class of the entry consists of the partial functions Code.eval c for c in
+      The class of the page consists of the partial functions Code.eval c for c in
       the inductive type Code, whose constructors zero', succ, tail, cons, comp,
       case and fix correspond to the functions and operations of the definition.
     checked: 2026-12-17
@@ -2927,7 +2927,7 @@ thm:sequence-functions-stack-machines:
       from codes, and the code to be evaluated is in the initial label; codeSupp is
       a finite set of labels that contains this label and, by tr_supports, is closed
       under jumps. The data of calls that wait for a result are kept on one stack,
-      and the alphabet has a fourth letter for this purpose. The machine of the entry
+      and the alphabet has a fourth letter for this purpose. The machine of the page
       is built by recursion on the code, with as many stacks as needed.
     checked: 2026-12-17
 
@@ -2984,7 +2984,7 @@ def:computable-set:
     match: definition
     note: >-
       ComputablePred p, for a predicate p on an encoded type, says that p is
-      decidable with a computable Boolean characteristic function. The entry uses
+      decidable with a computable Boolean characteristic function. The page uses
       the characteristic function with values 0 and 1 in ℕ.
     checked: 2026-12-17
 
@@ -3052,8 +3052,8 @@ def:many-one-reducibility:
   - decl: [ManyOneReducible, OneOneReducible, ManyOneEquiv, OneOneEquiv]
     match: definition
     note: >-
-      The relations are defined for predicates on two encoded types, as in the
-      entry.
+      The relations are defined for predicates on two encoded types, as on the
+      page.
     checked: 2026-12-17
 
 prop:many-one-preorder:
@@ -3088,7 +3088,7 @@ prop:many-one-natural-numbers:
   - decl: [toNat, toNat_manyOneReducible, manyOneReducible_toNat, toNat_manyOneEquiv, Computable.decode, Computable.option_getD]
     match: same
     note: >-
-      toNat p is the set d⁻¹(p) of the entry, where the element x_0 is the default
+      toNat p is the set d⁻¹(p) of the page, where the element x_0 is the default
       element of the type and the decoding function is undefined at the numbers
       that are not codes. The function d is computable by Computable.decode and
       Computable.option_getD, and the equivalence in item (1) is
@@ -3137,7 +3137,7 @@ def:recursive-in:
   - decl: [Nat.RecursiveIn, RecursiveIn, RecursiveIn.iff_nat, ComputableIn]
     match: definition
     note: >-
-      Nat.RecursiveIn is the inductive definition of the entry, with the same initial functions and
+      Nat.RecursiveIn is the inductive definition of the page, with the same initial functions and
       operations, for partial functions from the natural numbers to the natural numbers.
       RecursiveIn extends it to partial functions between types with a primitive recursive encoding
       (Primcodable), in particular to functions of several variables, and RecursiveIn.iff_nat says
@@ -3179,7 +3179,7 @@ def:turing-degree:
     match: definition
     note: >-
       TuringDegree is the quotient of the type of all partial functions on the natural numbers by
-      Turing equivalence, as in the entry. The degree 0 has no name in Mathlib.
+      Turing equivalence, as on the page. The degree 0 has no name in Mathlib.
     checked: 2026-12-17
 
 thm:turing-degrees-order:
@@ -3201,7 +3201,7 @@ def:diophantine-set:
       Mathlib considers subsets of the set of all functions from an arbitrary type to the natural
       numbers, and allows an arbitrary type of auxiliary variables; every polynomial involves
       finitely many variables, so for a finite type of variables this is the definition of the
-      entry. Poly is the type of the functions given by integer polynomials. Dioph.DiophFn is the
+      page. Poly is the type of the functions given by integer polynomials. Dioph.DiophFn is the
       notion of a Diophantine function.
     checked: 2026-12-17
 
@@ -3220,7 +3220,7 @@ prop:diophantine-arithmetic:
     note: >-
       (1) is the first six declarations, (2) the next six and (3) the last three. Mathlib states them with
       Diophantine functions in the place of the variables. Subtraction, quotient and remainder are
-      the operations of the natural numbers in Lean, with the values of the entry in the case of the
+      the operations of the natural numbers in Lean, with the values of the page in the case of the
       divisor 0.
     checked: 2026-12-17
 
@@ -3246,7 +3246,7 @@ thm:pell-solutions:
     note: >-
       Pell.eq_pell is the existence of the index, Pell.pell_eq the converse, and the uniqueness follows
       from Pell.strictMono_x. Mathlib's proof of Pell.eq_pell uses the order of the numbers
-      x + y sqrt d; the entry uses a descent on y.
+      x + y sqrt d; the page uses a descent on y.
     checked: 2026-12-17
 
 prop:pell-congruences:
@@ -3303,7 +3303,7 @@ def:well-founded-relation:
     note: >-
       The predicate WellFounded belongs to the core library of Lean, where it says that every point
       is accessible. This theorem of Mathlib states that it is equivalent to the definition of the
-      entry: every nonempty set has a minimal element.
+      page: every nonempty set has a minimal element.
     checked: 2026-12-17
 
 def:accessible-point:
@@ -3313,7 +3313,7 @@ def:accessible-point:
       Accessibility is the inductive predicate Acc of the core library of Lean, generated by the
       rule that a point all of whose predecessors are accessible is accessible. Its induction
       principle says that it is contained in every inductive set, so it is the intersection of the
-      entry. The theorem acc_def of Mathlib is the equivalence that determines it step by step.
+      page. The theorem acc_def of Mathlib is the equivalence that determines it step by step.
     checked: 2026-12-17
 
 prop:accessible-points:
@@ -3335,7 +3335,7 @@ thm:well-founded-induction:
       (1) is WellFounded.induction'. (2): WellFounded.fix' is the function defined by recursion and
       WellFounded.fix'_eq its equation; the uniqueness is not stated separately and follows from
       WellFounded.induction'. In Mathlib the value at x lies in a type C x that may depend on x and
-      belong to any universe; the rule G of the entry, whose values are sets, corresponds to a
+      belong to any universe; the rule G of the page, whose values are sets, corresponds to a
       family C given in advance.
     checked: 2026-12-17
 
@@ -3365,7 +3365,7 @@ prop:increasing-well-ordered:
     note: >-
       (1) is StrictMono.isCofinal_range_of_wellFoundedLT and
       StrictMono.not_bddAbove_range_of_wellFoundedLT, both from StrictMono.le_apply, the inequality
-      proved first in the entry; (2) is StrictMono.range_inj_of_wellFoundedLT, where the target may
+      proved first on the page; (2) is StrictMono.range_inj_of_wellFoundedLT, where the target may
       be a preorder.
     checked: 2026-12-17
 
@@ -3375,7 +3375,7 @@ def:rank-function-relation:
     note: >-
       WellFounded.rank is defined through the rank Acc.rank of an accessible point, so that points
       of the well-founded part of any relation have a rank; WellFounded.rank_eq is the equation of
-      the entry, with the successor Order.succ in the place of +1. The ordinals are those of the
+      the page, with the successor Order.succ in the place of +1. The ordinals are those of the
       universe of the type.
     checked: 2026-12-17
 
@@ -3405,7 +3405,7 @@ def:relation-closures:
       not by chains; the transitive closure Relation.TransGen is in the core library of Lean.
       Relation.SymmGen is the symmetric closure. The equivalence closure is the inductive predicate
       Relation.EqvGen, and Relation.reflTransGen_symmGen states that it is the reflexive
-      transitive closure of the symmetric closure, the definition of the entry.
+      transitive closure of the symmetric closure, the definition of the page.
     checked: 2026-12-17
 
 prop:relation-closures:
@@ -3432,8 +3432,8 @@ def:confluent-relation:
   - decl: Relation.Join
     match: definition
     note: >-
-      Relation.Join r relates two points if both are related by r to a common point; joinability in
-      the entry is Join (ReflTransGen r). Confluence, local confluence, the Church--Rosser
+      Relation.Join r relates two points if both are related by r to a common point; joinability on
+      the page is Join (ReflTransGen r). Confluence, local confluence, the Church--Rosser
       property and termination have no names in Mathlib.
     checked: 2026-12-17
 
@@ -3471,7 +3471,7 @@ def:multiset-move:
       Relation.CutExpand r s' s requires a point a and a multiset t of predecessors of a with
       s' + {a} = s + t, without the condition that a belongs to s. For an irreflexive relation
       this condition follows, by Relation.cutExpand_iff. For a relation with r a a the relation of
-      Mathlib is larger than the one of the entry.
+      Mathlib is larger than the one of the page.
     checked: 2026-12-17
 
 thm:hydra:
@@ -3480,7 +3480,7 @@ thm:hydra:
     note: >-
       (2) is WellFounded.cutExpand, an instance. (1) is the combination of Acc.cutExpand, for the
       multisets with one element, and Relation.acc_of_singleton. Both assume that the relation is
-      irreflexive, so Mathlib contains (1) for irreflexive relations only. The entry does not need this
+      irreflexive, so Mathlib contains (1) for irreflexive relations only. The page does not need this
       assumption, because its move removes an element of the multiset itself.
     checked: 2026-12-17
 
@@ -3488,7 +3488,7 @@ cor:multiset-ordering:
   - decl: [Multiset.IsDershowitzMannaLT, Multiset.IsDershowitzMannaLT.trans, Multiset.wellFounded_isDershowitzMannaLT]
     match: same
     note: >-
-      Multiset.IsDershowitzMannaLT is the relation of the entry, for the strict part of a preorder;
+      Multiset.IsDershowitzMannaLT is the relation of the page, for the strict part of a preorder;
       the two theorems are the two parts. Mathlib proves the second directly for this relation and
       does not deduce it from WellFounded.cutExpand.
     checked: 2026-12-17
@@ -3500,10 +3500,10 @@ def:well-order:
     match: definition
     note: >-
       IsWellOrder r says that the relation r on a type is trichotomous and well-founded,
-      which is equivalent to the entry's definition; for a linear order the same is expressed
+      which is equivalent to the page's definition; for a linear order the same is expressed
       by the class WellFoundedLT. An InitialSeg r s is an embedding of r into s whose range is
       downward closed, that is, an isomorphism onto an initial segment in the sense of the
-      entry; a PrincipalSeg r s is an isomorphism onto the proper initial segment below an
+      page; a PrincipalSeg r s is an isomorphism onto the proper initial segment below an
       element, its top.
     checked: 2026-12-17
 
@@ -3543,9 +3543,9 @@ def:ordinal:
     note: >-
       In Mathlib an ordinal of the universe u is an isomorphism class of well-ordered types of
       that universe, Ordinal.type r is the class of r, and the order is given by embeddings as
-      initial segments. The class corresponds to the von Neumann ordinal of the entry to which
+      initial segments. The class corresponds to the von Neumann ordinal of the page to which
       its members are isomorphic. The successor of o is o + 1, and Order.IsSuccLimit excludes 0,
-      as in the entry; Order.IsSuccPrelimit includes it. Ordinal.omega0 is the type of the
+      as on the page; Order.IsSuccPrelimit includes it. Ordinal.omega0 is the type of the
       natural numbers.
     checked: 2026-12-17
   - decl: [ZFSet.IsOrdinal, ZFSet.isOrdinal_iff_isWellOrder, Ordinal.toZFSetIso]
@@ -3553,7 +3553,7 @@ def:ordinal:
     note: >-
       The von Neumann ordinals in Mathlib's model ZFSet of set theory. ZFSet.IsOrdinal asks for
       a transitive set whose members form a transitive relation, and
-      ZFSet.isOrdinal_iff_isWellOrder shows that this is the entry's definition.
+      ZFSet.isOrdinal_iff_isWellOrder shows that this is the page's definition.
       Ordinal.toZFSetIso is the order isomorphism between Mathlib's ordinals and these sets.
     checked: 2026-12-17
 
@@ -3572,7 +3572,7 @@ thm:order-type:
     match: same
     note: >-
       Ordinal.lt_wf is the first part, for sets of ordinals of Mathlib, which correspond to the
-      classes of the entry. Ordinal.enum r is the isomorphism between the ordinals below type r
+      classes of the page. Ordinal.enum r is the isomorphism between the ordinals below type r
       and r, and its inverse is typein r, whose value at a is the type of the restriction of r to
       the elements below a (Ordinal.type_subrel). Uniqueness of the ordinal is
       Ordinal.type_lt_Iio with Ordinal.type_eq, and uniqueness of the isomorphism is
@@ -3602,7 +3602,7 @@ thm:burali-forti:
     note: >-
       The ordinals of the universe u form a type that is not in bijection with any type of the
       universe u; there is no surjection from such a type onto the ordinals and no injection in
-      the other direction. The types of the universe u play the part of the sets of the entry,
+      the other direction. The types of the universe u play the part of the sets of the page,
       and the type of ordinals that of the proper class.
     checked: 2026-12-17
 
@@ -3612,7 +3612,7 @@ def:supremum-ordinals:
     note: >-
       Mathlib's ordinals form a conditionally complete linear order with least element, and the
       supremum is the one of this structure. It has the value 0 for a set that is not bounded
-      above, a case that the entry excludes by taking suprema of sets only.
+      above, a case that the page excludes by taking suprema of sets only.
     checked: 2026-12-17
 
 prop:supremum-ordinals:
@@ -3624,7 +3624,7 @@ prop:supremum-ordinals:
       of f i + 1; (3) is IsLUB.isSuccLimit_of_notMem; (4) is Order.IsSuccPrelimit.sSup_Iio for 0
       and limit ordinals and IsGreatest.csSup_eq for a successor; (6) is
       Ordinal.bddAbove_iff_small, where small sets of ordinals correspond to the sets of the
-      entry.
+      page.
     checked: 2026-12-17
 
 prop:finite-ordinals:
@@ -3655,14 +3655,14 @@ def:ordinal-arithmetic:
     note: >-
       Mathlib defines the sum and the product as the order types of the sum and of the
       lexicographic product of well-orders, the second factor being compared first; the values
-      at successors and limits, the definition of the entry, are theorems there.
+      at successors and limits, the definition of the page, are theorems there.
     checked: 2026-12-17
   - decl: [Ordinal.instPow, Ordinal.opow_zero, Ordinal.opow_add_one, Ordinal.opow_limit, Ordinal.zero_opow]
     match: definition
     note: >-
-      For a different from 0 the power is defined by the recursion of the entry, the value at a
+      For a different from 0 the power is defined by the recursion of the page, the value at a
       limit ordinal being the supremum over all smaller exponents, and 0 ^ b is defined
-      separately as 1 for b = 0 and 0 otherwise. The entry takes the supremum over the nonzero
+      separately as 1 for b = 0 and 0 otherwise. The page takes the supremum over the nonzero
       smaller exponents, which gives the same values for every base.
     checked: 2026-12-17
 
@@ -3745,14 +3745,14 @@ def:sum-product-orders:
     note: >-
       The lexicographic sum and product of linear orders, with the relations Sum.Lex and
       Prod.Lex of the core library of Lean. Prod.Lex compares the first components first, so the
-      product of V and W of the entry is the lexicographic order on the product of W and V.
+      product of V and W of the page is the lexicographic order on the product of W and V.
     checked: 2026-12-17
 
 prop:order-type-sum-product:
   - decl: [Ordinal.type_sum_lex, Ordinal.type_prod_lex]
     match: same
     note: >-
-      In Mathlib these are the definitions of the sum and of the product of ordinals; the entry
+      In Mathlib these are the definitions of the sum and of the product of ordinals; the page
       defines the operations by recursion. The recursion equations are theorems in Mathlib.
     checked: 2026-12-17
 
@@ -3820,7 +3820,7 @@ thm:schroeder-bernstein:
     match: same
     note: >-
       The first declaration is the version with a relation R that contains the graph of f and the converse of the
-      graph of g; with R(x, y) meaning "y = f(x) or x = g(y)" it is the first assertion of the entry. The other two
+      graph of g; with R(x, y) meaning "y = f(x) or x = g(y)" it is the first assertion of the page. The other two
       give the bijection alone.
     checked: 2026-12-17
 
@@ -3830,7 +3830,7 @@ def:cardinality:
     note: >-
       Cardinal is the quotient of the types of a universe by equinumerosity, and Cardinal.mk sends a type to its
       class. Cardinal.ord sends a class to the least ordinal that is the order type of a well-order on one of its
-      types; its values are the ordinals with IsInitial, and these are the cardinals of the entry. The entry
+      types; its values are the ordinals with IsInitial, and these are the cardinals of the page. The page
       identifies a class with its initial ordinal. Finite, infinite and countable types are the classes Finite,
       Infinite and Countable.
     checked: 2026-12-17
@@ -3841,7 +3841,7 @@ prop:cardinality-basic:
     note: >-
       For types of one universe; the versions for two universes lift both cardinals to a common universe. In
       Mathlib the order of cardinals is defined by the existence of an injective function (le_def), and ord_le_ord
-      says that it is the order of the initial ordinals, by which the entry defines it. The converse in (2) is the
+      says that it is the order of the initial ordinals, by which the page defines it. The converse in (2) is the
       case of mk_surjective_eq_zero_iff in which the cardinality of the set of surjective functions is not zero.
     checked: 2026-12-17
 
@@ -3916,7 +3916,7 @@ def:strong-limit-cardinal:
     match: definition
     note: >-
       IsStrongPrelimit is the condition on powers of two, and IsStrongLimit adds that the cardinal is not zero. As
-      in the entry, the countable infinite cardinal is a strong limit cardinal.
+      on the page, the countable infinite cardinal is a strong limit cardinal.
     checked: 2026-12-17
 
 prop:finite-cardinals:
@@ -3992,7 +3992,7 @@ def:aleph-numbers:
     match: definition
     note: >-
       Cardinal.aleph enumerates the infinite cardinals, as classes of equinumerous types, and Ordinal.omega the
-      infinite initial ordinals; ord_aleph says that the second is the initial ordinal of the first, and the entry
+      infinite initial ordinals; ord_aleph says that the second is the initial ordinal of the first, and the page
       identifies them. Mathlib defines the function as an enumeration and proves the three equations of the
       recursion. The variants preAleph and preOmega also enumerate the finite cardinals.
     checked: 2026-12-17
@@ -4088,8 +4088,8 @@ def:beth-numbers:
   - decl: [Cardinal.beth, Cardinal.beth_zero, Cardinal.beth_add_one, Cardinal.beth_limit]
     match: definition
     note: >-
-      Cardinal.beth is defined from a variant preBeth that starts at 0; the three equations of the recursion in the
-      entry are the other declarations.
+      Cardinal.beth is defined from a variant preBeth that starts at 0; the three equations of the recursion on the
+      page are the other declarations.
     checked: 2026-12-17
 
 prop:beth-numbers:
@@ -4105,7 +4105,7 @@ prop:countable-cover-cardinality:
     match: same
     note: >-
       In Mathlib the hypothesis is that every x belongs to the sets A_i for eventually all i along a filter on I
-      that does not contain the empty set; the family F of the entry is a base of such a filter. The equality is
+      that does not contain the empty set; the family F of the page is a base of such a filter. The equality is
       stated for sets that are subsets of a type X.
     checked: 2026-12-17
 
@@ -4131,7 +4131,7 @@ def:cofinality:
   - decl: [IsCofinal, Order.cof, Ordinal.cof]
     match: definition
     note: >-
-      Order.cof is the cofinality of a preorder as in the entry, with values in the cardinals as classes of types.
+      Order.cof is the cofinality of a preorder as on the page, with values in the cardinals as classes of types.
       Ordinal.cof is the cofinality of any linear order with the given order type, and the cofinality of a cardinal
       is that of its initial ordinal.
     checked: 2026-12-17
@@ -4157,7 +4157,7 @@ def:regular-cardinal:
     match: definition
     note: >-
       Regular and singular cardinals are infinite, and inaccessible cardinals are uncountable, regular and strong
-      limit cardinals, as in the entry.
+      limit cardinals, as on the page.
     checked: 2026-12-17
 
 thm:successor-cardinal-regular:
@@ -4339,7 +4339,7 @@ def:principal-ordinal:
   - decl: Ordinal.IsPrincipal
     match: definition
     note: >-
-      As in the entry, the operation is arbitrary and 0 is principal. The additively,
+      As on the page, the operation is arbitrary and 0 is principal. The additively,
       multiplicatively and exponentially principal ordinals are the cases of the operations +, *
       and ^.
     checked: 2026-12-17
@@ -4401,7 +4401,7 @@ prop:cantor-normal-form-comparison:
     match: partial
     note: >-
       Only the case of the base ω and of the ordinals below ε₀, in the language of the notations
-      of the entry on ordinal notations. For an arbitrary base Mathlib does not state the comparison.
+      of the page on ordinal notations. For an arbitrary base Mathlib does not state the comparison.
     checked: 2026-12-17
 
 def:veblen-functions:
@@ -4409,7 +4409,7 @@ def:veblen-functions:
     match: definition
     note: >-
       Ordinal.veblenWith f o is the function with index o for the starting function f, and
-      Ordinal.veblen o is the case f a = ω ^ a, with the same indexing as in the entry. For o ≠ 0
+      Ordinal.veblen o is the case f a = ω ^ a, with the same indexing as on the page. For o ≠ 0
       it is defined as the derivative of the family of the functions with smaller index, which is
       the enumerating function of their common fixed points by Ordinal.derivFamily_eq_enumOrd.
     checked: 2026-12-17
@@ -4471,7 +4471,7 @@ def:order-topology-ordinals:
     note: >-
       OrderTopology says that a topology on an ordered type is the one generated by the open rays.
       Mathlib gives the type of all ordinals this topology; its initial segments correspond to the
-      spaces of the entry.
+      spaces of the page.
     checked: 2026-12-17
 
 prop:order-topology-ordinals:
@@ -4506,7 +4506,7 @@ thm:fixed-points-iteration:
     match: same
     note: >-
       The first four declarations are (1), the next two are (2), the next two are (3), the next
-      four are (4) and the last four are (5), the last two without naming the ordinal. The ordinal κ of the entry is ord (succ #α). The
+      four are (4) and the last four are (5), the last two without naming the ordinal. The ordinal κ of the page is ord (succ #α). The
       declarations with gfpApprox in place of lfpApprox are the statements for the downward
       iterates.
     checked: 2026-12-22
@@ -4532,7 +4532,7 @@ thm:membership-induction:
     note: >-
       (1) is ZFSet.inductionOn, and ZFClass.eq_univ_of_powerset_subset is its form for classes; (2)
       follows from the other three. Here and below Mathlib states for the sets of its model ZFSet, for
-      every universe, what the entry states for all sets.
+      every universe, what the page states for all sets.
     checked: 2026-12-17
 
 prop:transitive-sets:
@@ -4549,7 +4549,7 @@ def:von-neumann-hierarchy:
       ZFSet.rank is defined by recursion on pre-sets, as the supremum of the successors of the ranks of
       the members; ZFSet.rank_eq_wfRank says that it is the rank for the well-founded relation of
       membership. Its values are ordinals in the sense of Mathlib. ZFSet.vonNeumann is the hierarchy,
-      with the same recursion as in the entry.
+      with the same recursion as on the page.
     checked: 2026-12-17
 
 prop:rank-rules:
@@ -4650,7 +4650,7 @@ def:pre-set:
     match: definition
     note: >-
       In Mathlib a pre-set is a type of a fixed universe and a family of pre-sets indexed by it, as an
-      inductive type. The entry replaces the types of the universe by the ordinals less than an
+      inductive type. The page replaces the types of the universe by the ordinals less than an
       inaccessible cardinal and constructs the collection of the pre-sets as a set.
     checked: 2026-12-17
 
@@ -4668,7 +4668,7 @@ prop:pre-set-equivalence:
       The analogue in Lean's type theory: the same items, in the order of the statements, for the pre-sets
       of Mathlib over a universe of types, where no inaccessible cardinal of ZFC is involved. The
       statement for an arbitrary inaccessible cardinal is not in Mathlib. Mathlib proves the items by
-      induction on pre-sets; the entry deduces them from the function to V_kappa, which is not in Mathlib.
+      induction on pre-sets; the page deduces them from the function to V_kappa, which is not in Mathlib.
     checked: 2026-12-18
 
 def:zfc-set-model:
@@ -4792,7 +4792,7 @@ def:ordinal-notation-arithmetic:
     note: >-
       The sum, the difference and the product are defined in the same way, where Mathlib uses
       ONote.cmp for the comparison of the exponents. ONote.split' b is the pair (q, k) of the
-      entry and ONote.split b is the pair (b₀, k). For an infinite base and k ≥ 1 ONote.opow
+      page and ONote.split b is the pair (b₀, k). For an infinite base and k ≥ 1 ONote.opow
       writes down the terms of the product in place of multiplying k times; the value is the
       same, so the notation is the same.
     checked: 2026-12-17
@@ -4836,7 +4836,7 @@ def:fundamental-sequence-cantor:
     note: >-
       Mathlib defines the sequences for notations, by recursion on the notation. The result is the
       empty option for 0, the notation of the predecessor for a successor ordinal, and the
-      sequence of the notations of the ordinals λ[i] for a limit ordinal λ. The entry defines
+      sequence of the notations of the ordinals λ[i] for a limit ordinal λ. The page defines
       the sequences for ordinals, by the same rules.
     checked: 2026-12-17
 
@@ -4864,7 +4864,7 @@ def:fast-growing-hierarchy:
   - decl: [ONote.fastGrowing, ONote.fastGrowing_zero', ONote.fastGrowing_succ, ONote.fastGrowing_limit, ONote.fastGrowingε₀]
     match: definition
     note: >-
-      The index is a notation in Mathlib and an ordinal below ε₀ in the entry. The three theorems
+      The index is a notation in Mathlib and an ordinal below ε₀ on the page. The three theorems
       are the three clauses of the definition. ONote.fastGrowingε₀ is the function with the
       index ε₀.
     checked: 2026-12-17
@@ -5091,8 +5091,8 @@ def:hyperreals:
       ultrafilter on ℕ that it chooses to contain the cofinite sets (hyperfilter_le_cofinite),
       so U is fixed. The germs along a filter are the classes of functions that agree on a
       set of the filter, the classes of the ultrapower. ofSeq f is the class of f, ofReal
-      is the diagonal embedding, and ofSeq_le_ofSeq is the definition of the order in the
-      entry; the operations and the order come from instances on germs.
+      is the diagonal embedding, and ofSeq_le_ofSeq is the definition of the order on the
+      page; the operations and the order come from instances on germs.
     checked: 2026-12-19
 
 prop:hyperreals-ordered-field:
@@ -5134,7 +5134,7 @@ thm:transfer-principle:
   - decl: [FirstOrder.Language.Ultraproduct.realize_formula_cast]
     match: general
     note: >-
-      The theorem of Łoś for formulas, from which (2) follows as in the entry, applied to
+      The theorem of Łoś for formulas, from which (2) follows as on the page, applied to
       constant families. Mathlib states it for its ultraproduct structure on
       Filter.Product, a type different from the germs that define ℝ*, and lists the
       transfer principle for ℝ* as still to be done in Mathlib/Analysis/Real/Hyperreal.lean.
@@ -5146,7 +5146,7 @@ def:lattice:
     note: >-
       Mathlib defines a lattice as a partial order with binary suprema and infima, and a
       distributive lattice by the law (a ⊔ b) ⊓ (a ⊔ c) ≤ a ⊔ b ⊓ c, which is equivalent
-      to the one in the entry. A bounded order has a least and a greatest element, IsCompl
+      to the one on the page. A bounded order has a least and a greatest element, IsCompl
       says that two elements are complements, and a Boolean algebra is a distributive
       lattice with a complement operation, which also carries an implication and a
       difference.
@@ -5159,7 +5159,7 @@ def:heyting-algebra:
       Mathlib's Heyting algebra is a lattice with a greatest element, an implication himp
       (written ⇨) with le_himp_iff, a least element and a pseudocomplement compl with
       himp_bot: a ⇨ ⊥ = aᶜ. The greatest element is part of the structure, whereas the
-      entry derives it in Proposition~\ref{prop:heyting-adjunction}.
+      page derives it in Proposition~\ref{prop:heyting-adjunction}.
     checked: 2026-12-19
 
 prop:heyting-adjunction:
@@ -5213,7 +5213,7 @@ def:frame:
   - decl: [Order.Frame.MinimalAxioms, Order.Frame]
     match: definition
     note: >-
-      Order.Frame.MinimalAxioms is the definition of the entry, with the infinite
+      Order.Frame.MinimalAxioms is the definition of the page, with the infinite
       distributive law stated for subsets. Order.Frame, the class that Mathlib uses, is a
       complete lattice with the structure of a Heyting algebra; the two agree by
       Theorem~\ref{thm:frame-heyting}.
@@ -5224,7 +5224,7 @@ thm:frame-heyting:
     match: same
     note: >-
       A frame of Mathlib (Order.Frame) is a complete Heyting algebra, and the frames of the
-      entry are Order.Frame.MinimalAxioms (Definition~\ref{def:frame}), so the equivalence
+      page are Order.Frame.MinimalAxioms (Definition~\ref{def:frame}), so the equivalence
       is stated as two constructions. inf_sSup_eq is the infinite distributive law in a
       complete Heyting algebra, and MinimalAxioms.of packages it. Conversely,
       Order.Frame.ofMinimalAxioms makes a complete lattice with that law a Heyting algebra
@@ -5286,7 +5286,7 @@ def:lattice-filter:
     match: definition
     note: >-
       A PFilter is a nonempty, downward directed and upward closed subset, which in a
-      lattice is the same as a filter of the entry. A PFilter is prime (IsPrime) if its
+      lattice is the same as a filter of the page. A PFilter is prime (IsPrime) if its
       complement is an ideal, which in a lattice means that it is a prime filter.
     checked: 2026-12-19
 

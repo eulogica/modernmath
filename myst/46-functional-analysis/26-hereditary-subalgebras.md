@@ -120,7 +120,7 @@ implies $b\precsim a$.
 
 % history
 
-The oldest notion in this section is the equivalence of projections. Murray and von Neumann
+The oldest notion on this page is the equivalence of projections. Murray and von Neumann
 introduced it in 1936 for the projections of a von Neumann algebra, in order to compare the
 closed subspaces that they project onto, and built the classification of factors on it (Section
 6.1 of {cite}`MurrayvonNeumann1936`). For C*-algebras it is a coarser tool. In the algebras

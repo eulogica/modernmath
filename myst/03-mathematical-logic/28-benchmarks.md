@@ -3,9 +3,9 @@
 
 The complexity of a classification problem is measured by locating its
 equivalence relation among a few benchmark relations, which mark the
-*Borel complexity degrees*, the classes of $\sim_B$. This entry collects
+*Borel complexity degrees*, the classes of $\sim_B$. This page collects
 the reductions and non-reductions between the benchmarks of the previous
-entries. Above $E_0$ the order is not linear, and in general it is far from
+pages. Above $E_0$ the order is not linear, and in general it is far from
 understood.
 
 :::{figure} ../../figures/benchmarks.svg
@@ -145,7 +145,7 @@ Adams and Kechris showed in 2000, by the ergodic theory of linear algebraic grou
 countable Borel equivalence relations alone are already as complicated as the inclusion of Borel
 sets of reals {cite:p}`AdamsKechris2000`.
 
-The text gathers results that are proved in earlier sections, where their history is told. The
+The text gathers results that are proved on earlier pages, where their history is told. The
 choice of the benchmarks is close to that of Gao, whose book ends with a chapter on them. The
 remark that the order is not linear above $E_0$ and is far from understood is made there
 (Section 15.2 of {cite}`Gao2009`), with a roadmap of the Borel reductions known at the time

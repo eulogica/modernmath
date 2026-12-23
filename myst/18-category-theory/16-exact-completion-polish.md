@@ -175,7 +175,7 @@ groups, as in [](#sec-left-heart-polish).
 
 The passage to groups that are not abelian, with the description of the exact completion in
 {prf:ref}`thm-exact-completion-polish` and {prf:ref}`thm-exact-completion-thick`, is due to
-Lupini {cite:p}`LupiniExactCompletion2026`. All the results of this entry are taken from that
+Lupini {cite:p}`LupiniExactCompletion2026`. All the results of this page are taken from that
 preprint, read in version 1 of 13 August 2026, which has not been refereed. Its descriptions of
 homomorphisms with a locally compact or a Lie cover, in {prf:ref}`rem-exact-completion-abelian`,
 extend results that Lupini had proved for abelian groups (Corollaries 6.19 and 6.20 of

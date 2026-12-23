@@ -5,7 +5,7 @@ For $1\leq p<\infty$, the coset equivalence relation $E_{\ell^p}$ of $\ell^p$ on
 $\mathbb{R}^{\mathbb{N}}$ ({prf:ref}`def-ell-infinity`) is $F_\sigma$ but not
 $K_\sigma$, since $\mathbb{R}^{\mathbb{N}}$ is not $\sigma$-compact
 ({prf:ref}`prop-ellp-not-ksigma`). Changing finitely many coordinates of a
-sequence, by arbitrarily large amounts, does not change its class. This entry
+sequence, by arbitrarily large amounts, does not change its class. This page
 replaces each real coordinate by bounded continuous functions of it, whose
 increments detect summability ({prf:ref}`lem-clipping-increments`), and so
 realises $E_{\ell^p}$ on the Hilbert cube $[0,1]^{\mathbb{N}}$ up to continuous

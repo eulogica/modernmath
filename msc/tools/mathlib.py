@@ -22,7 +22,7 @@ in the tree of ModernMath. The list stands between the lines
 of latex/entries/<area>/00-about.tex and myst/<area>/index.md, after the line
 `% formalisation-note`, so that it shows in the dropdown at the foot of the page, where the
 links to formalisations belong (AGENTS.md); do not edit it by hand.
-The areas of PAGES_ONLY have no such list: their entries link the Mathlib declarations
+The areas of PAGES_ONLY have no such list: their pages link the Mathlib declarations
 that formalise their statements, and the map lists only some of Mathlib there.
 msc/tools/pages.py shows the paths of every area on the page of each class at /msc/<code>/.
 
@@ -60,11 +60,11 @@ SCOPE = ("Folder links provide navigation to material whose contents may span se
          "classes; they do not assign every contained file to one class. More specific "
          "descendant links and links from different classes may also be listed.")
 # Areas whose classes have Mathlib paths on their pages at /msc/<code>/ but whose
-# introductions carry no generated list. Their entries link Mathlib at the level of
+# introductions carry no generated list. Their pages link Mathlib at the level of
 # declarations (formal/links/), which the module links of the map do not repeat, and the
 # map lists only some of Mathlib there, so a list in the introduction would understate it.
 PAGES_ONLY = {"46-XX", "47-XX"}
-PARTIAL = ("In this area the map lists only some of Mathlib; the entries of ModernMath "
+PARTIAL = ("In this area the map lists only some of Mathlib; the pages of ModernMath "
            "link the Mathlib declarations that formalise their statements.")
 
 
