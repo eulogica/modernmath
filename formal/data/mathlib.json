@@ -371,6 +371,22 @@
    "start": 150,
    "kind": "theorem"
   },
+  "Antitone.tendstoLocallyUniformly_of_forall_tendsto": {
+   "file": "Mathlib/Topology/UniformSpace/Dini.lean",
+   "module": "Mathlib.Topology.UniformSpace.Dini",
+   "line": 110,
+   "end": 114,
+   "start": 108,
+   "kind": "lemma"
+  },
+  "Antitone.tendstoUniformly_of_forall_tendsto": {
+   "file": "Mathlib/Topology/UniformSpace/Dini.lean",
+   "module": "Mathlib.Topology.UniformSpace.Dini",
+   "line": 128,
+   "end": 131,
+   "start": 125,
+   "kind": "lemma"
+  },
   "ArchimedeanClass.FiniteElement": {
    "file": "Mathlib/Algebra/Order/Ring/StandardPart.lean",
    "module": "Mathlib.Algebra.Order.Ring.StandardPart",
@@ -641,6 +657,38 @@
    "line": 401,
    "end": 405,
    "start": 401,
+   "kind": "theorem"
+  },
+  "ArzelaAscoli.compactSpace_of_closed_inducing'": {
+   "file": "Mathlib/Topology/UniformSpace/Ascoli.lean",
+   "module": "Mathlib.Topology.UniformSpace.Ascoli",
+   "line": 421,
+   "end": 444,
+   "start": 412,
+   "kind": "theorem"
+  },
+  "ArzelaAscoli.compactSpace_of_isClosedEmbedding": {
+   "file": "Mathlib/Topology/UniformSpace/Ascoli.lean",
+   "module": "Mathlib.Topology.UniformSpace.Ascoli",
+   "line": 456,
+   "end": 462,
+   "start": 446,
+   "kind": "theorem"
+  },
+  "ArzelaAscoli.isCompact_closure_of_isClosedEmbedding": {
+   "file": "Mathlib/Topology/UniformSpace/Ascoli.lean",
+   "module": "Mathlib.Topology.UniformSpace.Ascoli",
+   "line": 474,
+   "end": 493,
+   "start": 464,
+   "kind": "theorem"
+  },
+  "ArzelaAscoli.isCompact_of_equicontinuous": {
+   "file": "Mathlib/Topology/UniformSpace/Ascoli.lean",
+   "module": "Mathlib.Topology.UniformSpace.Ascoli",
+   "line": 499,
+   "end": 509,
+   "start": 495,
    "kind": "theorem"
   },
   "BaireMeasurableSet": {
@@ -998,6 +1046,37 @@
    "line": 239,
    "end": 243,
    "start": 235,
+   "kind": "theorem"
+  },
+  "BoundedContinuousFunction.arzela_ascoli": {
+   "file": "Mathlib/Topology/ContinuousMap/Bounded/ArzelaAscoli.lean",
+   "module": "Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli",
+   "line": 113,
+   "end": 123,
+   "start": 111,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1477053",
+     "Arzelà–Ascoli theorem"
+    ]
+   ]
+  },
+  "BoundedContinuousFunction.arzela_ascoli₁": {
+   "file": "Mathlib/Topology/ContinuousMap/Bounded/ArzelaAscoli.lean",
+   "module": "Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli",
+   "line": 34,
+   "end": 91,
+   "start": 33,
+   "kind": "theorem"
+  },
+  "BoundedContinuousFunction.arzela_ascoli₂": {
+   "file": "Mathlib/Topology/ContinuousMap/Bounded/ArzelaAscoli.lean",
+   "module": "Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli",
+   "line": 94,
+   "end": 109,
+   "start": 93,
    "kind": "theorem"
   },
   "BoundedContinuousFunction.exists_norm_eq_domRestrict_eq_of_closed": {
@@ -4029,6 +4108,14 @@
      "Heine–Cantor theorem"
     ]
    ]
+  },
+  "CompactSpace.uniformEquicontinuous_of_equicontinuous": {
+   "file": "Mathlib/Topology/UniformSpace/HeineCantor.lean",
+   "module": "Mathlib.Topology.UniformSpace.HeineCantor",
+   "line": 148,
+   "end": 152,
+   "start": 146,
+   "kind": "theorem"
   },
   "CompactT2.ExtremallyDisconnected.projective": {
    "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
@@ -7569,6 +7656,78 @@
    "start": 154,
    "kind": "theorem"
   },
+  "Equicontinuous": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 119,
+   "end": 120,
+   "start": 117,
+   "kind": "def"
+  },
+  "Equicontinuous.isClosed_setOfPred_tendsto": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 984,
+   "end": 988,
+   "start": 981,
+   "kind": "theorem"
+  },
+  "EquicontinuousAt": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 97,
+   "end": 98,
+   "start": 94,
+   "kind": "def"
+  },
+  "EquicontinuousAt.continuousAt": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 336,
+   "end": 339,
+   "start": 335,
+   "kind": "theorem"
+  },
+  "EquicontinuousAt.tendsto_of_mem_closure": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 967,
+   "end": 979,
+   "start": 961,
+   "kind": "theorem"
+  },
+  "EquicontinuousOn": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 129,
+   "end": 130,
+   "start": 127,
+   "kind": "def"
+  },
+  "EquicontinuousOn.comap_uniformOnFun_eq": {
+   "file": "Mathlib/Topology/UniformSpace/Ascoli.lean",
+   "module": "Mathlib.Topology.UniformSpace.Ascoli",
+   "line": 217,
+   "end": 246,
+   "start": 206,
+   "kind": "theorem"
+  },
+  "EquicontinuousOn.isUniformInducing_uniformOnFun_iff_pi": {
+   "file": "Mathlib/Topology/UniformSpace/Ascoli.lean",
+   "module": "Mathlib.Topology.UniformSpace.Ascoli",
+   "line": 274,
+   "end": 286,
+   "start": 267,
+   "kind": "lemma"
+  },
+  "EquicontinuousOn.tendsto_uniformOnFun_iff_pi": {
+   "file": "Mathlib/Topology/UniformSpace/Ascoli.lean",
+   "module": "Mathlib.Topology.UniformSpace.Ascoli",
+   "line": 361,
+   "end": 372,
+   "start": 354,
+   "kind": "theorem"
+  },
   "Equiv.Computable": {
    "file": "Mathlib/Computability/Reduce.lean",
    "module": "Mathlib.Computability.Reduce",
@@ -7833,6 +7992,22 @@
    "start": 125,
    "kind": "theorem"
   },
+  "Filter.Tendsto.continuousAt_of_equicontinuousAt": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 920,
+   "end": 924,
+   "start": 918,
+   "kind": "theorem"
+  },
+  "Filter.Tendsto.continuous_of_equicontinuous": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 928,
+   "end": 930,
+   "start": 926,
+   "kind": "theorem"
+  },
   "Filter.Tendsto.dist": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Constructions",
@@ -7855,6 +8030,14 @@
    "line": 175,
    "end": 176,
    "start": 175,
+   "kind": "theorem"
+  },
+  "Filter.Tendsto.uniformContinuous_of_uniformEquicontinuous": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 955,
+   "end": 959,
+   "start": 953,
    "kind": "theorem"
   },
   "Filter.atTop": {
@@ -18397,6 +18580,14 @@
    "start": 296,
    "kind": "theorem"
   },
+  "IsUniformInducing.equicontinuousAt_iff": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 715,
+   "end": 719,
+   "start": 712,
+   "kind": "theorem"
+  },
   "IsUniformInducing.isComplete_iff": {
    "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
    "module": "Mathlib.Topology.UniformSpace.UniformEmbedding",
@@ -18467,6 +18658,14 @@
    "line": 87,
    "end": 90,
    "start": 87,
+   "kind": "theorem"
+  },
+  "IsUniformInducing.uniformEquicontinuous_iff": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 749,
+   "end": 753,
+   "start": 746,
    "kind": "theorem"
   },
   "IsWellOrder": {
@@ -19613,6 +19812,14 @@
    "end": 188,
    "start": 185,
    "kind": "theorem"
+  },
+  "LipschitzWith.uniformEquicontinuous": {
+   "file": "Mathlib/Topology/MetricSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.MetricSpace.UniformConvergence",
+   "line": 94,
+   "end": 98,
+   "start": 92,
+   "kind": "lemma"
   },
   "LipschitzWith.weaken": {
    "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
@@ -22631,6 +22838,14 @@
    "start": 787,
    "kind": "theorem"
   },
+  "Metric.uniformEquicontinuous_of_continuity_modulus": {
+   "file": "Mathlib/Topology/MetricSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.MetricSpace.Equicontinuity",
+   "line": 99,
+   "end": 110,
+   "start": 96,
+   "kind": "theorem"
+  },
   "Metric.uniformity_basis_dist": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
@@ -22784,6 +22999,37 @@
    "end": 567,
    "start": 564,
    "kind": "theorem"
+  },
+  "Monotone.tendstoLocallyUniformly_of_forall_tendsto": {
+   "file": "Mathlib/Topology/UniformSpace/Dini.lean",
+   "module": "Mathlib.Topology.UniformSpace.Dini",
+   "line": 54,
+   "end": 72,
+   "start": 52,
+   "kind": "lemma",
+   "lists": [
+    [
+     "1000",
+     "Q595466",
+     "Dini's theorem"
+    ]
+   ]
+  },
+  "Monotone.tendstoUniformlyOn_of_forall_tendsto": {
+   "file": "Mathlib/Topology/UniformSpace/Dini.lean",
+   "module": "Mathlib.Topology.UniformSpace.Dini",
+   "line": 97,
+   "end": 102,
+   "start": 94,
+   "kind": "lemma"
+  },
+  "Monotone.tendstoUniformly_of_forall_tendsto": {
+   "file": "Mathlib/Topology/UniformSpace/Dini.lean",
+   "module": "Mathlib.Topology.UniformSpace.Dini",
+   "line": 88,
+   "end": 92,
+   "start": 85,
+   "kind": "lemma"
   },
   "MontelSpace": {
    "file": "Mathlib/Analysis/LocallyConvex/Montel.lean",
@@ -23901,6 +24147,14 @@
    "end": 39,
    "start": 29,
    "kind": "class"
+  },
+  "NormedSpace.equicontinuous_tfae": {
+   "file": "Mathlib/Analysis/Normed/Operator/NormedSpace.lean",
+   "module": "Mathlib.Analysis.Normed.Operator.NormedSpace",
+   "line": 351,
+   "end": 396,
+   "start": 348,
+   "kind": "theorem"
   },
   "NormedSpace.inclusionInDoubleDualLi": {
    "file": "Mathlib/Analysis/Normed/Module/DoubleDual.lean",
@@ -32108,6 +32362,54 @@
    "start": 510,
    "kind": "theorem"
   },
+  "Set.Equicontinuous": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 124,
+   "end": 125,
+   "start": 122,
+   "kind": "abbrev"
+  },
+  "Set.Equicontinuous.closure": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 831,
+   "end": 832,
+   "start": 829,
+   "kind": "theorem"
+  },
+  "Set.EquicontinuousAt": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 102,
+   "end": 103,
+   "start": 100,
+   "kind": "abbrev"
+  },
+  "Set.EquicontinuousAt.closure": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 799,
+   "end": 801,
+   "start": 797,
+   "kind": "theorem"
+  },
+  "Set.EquicontinuousAt.mono": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 405,
+   "end": 407,
+   "start": 405,
+   "kind": "theorem"
+  },
+  "Set.EquicontinuousOn": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 134,
+   "end": 135,
+   "start": 132,
+   "kind": "abbrev"
+  },
   "Set.Finite.dense_sInter": {
    "file": "Mathlib/Topology/Baire/Lemmas.lean",
    "module": "Mathlib.Topology.Baire.Lemmas",
@@ -32339,6 +32641,30 @@
    "end": 644,
    "start": 639,
    "kind": "def"
+  },
+  "Set.UniformEquicontinuous": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 145,
+   "end": 146,
+   "start": 143,
+   "kind": "abbrev"
+  },
+  "Set.UniformEquicontinuous.closure": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 872,
+   "end": 874,
+   "start": 870,
+   "kind": "theorem"
+  },
+  "Set.UniformEquicontinuous.mono": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 438,
+   "end": 440,
+   "start": 438,
+   "kind": "theorem"
   },
   "Set.countable_iUnion": {
    "file": "Mathlib/Data/Set/Countable.lean",
@@ -33754,12 +34080,151 @@
    "start": 133,
    "kind": "instance"
   },
+  "TendstoLocallyUniformly": {
+   "file": "Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.LocallyUniformConvergence",
+   "line": 58,
+   "end": 59,
+   "start": 55,
+   "kind": "def"
+  },
+  "TendstoLocallyUniformly.continuous": {
+   "file": "Mathlib/Topology/UniformSpace/UniformApproximation.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformApproximation",
+   "line": 119,
+   "end": 122,
+   "start": 118,
+   "kind": "theorem"
+  },
+  "TendstoLocallyUniformly.tendsto_comp": {
+   "file": "Mathlib/Topology/UniformSpace/UniformApproximation.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformApproximation",
+   "line": 176,
+   "end": 178,
+   "start": 175,
+   "kind": "theorem"
+  },
+  "TendstoLocallyUniformlyOn": {
+   "file": "Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.LocallyUniformConvergence",
+   "line": 52,
+   "end": 53,
+   "start": 49,
+   "kind": "def"
+  },
+  "TendstoLocallyUniformlyOn.comp": {
+   "file": "Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.LocallyUniformConvergence",
+   "line": 158,
+   "end": 165,
+   "start": 158,
+   "kind": "theorem"
+  },
+  "TendstoLocallyUniformlyOn.tendsto_at": {
+   "file": "Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.LocallyUniformConvergence",
+   "line": 297,
+   "end": 300,
+   "start": 297,
+   "kind": "theorem"
+  },
+  "TendstoUniformly": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
+   "line": 116,
+   "end": 117,
+   "start": 112,
+   "kind": "def",
+   "wikidata": [
+    "Q1411887"
+   ]
+  },
   "TendstoUniformly.continuous": {
    "file": "Mathlib/Topology/UniformSpace/UniformApproximation.lean",
    "module": "Mathlib.Topology.UniformSpace.UniformApproximation",
    "line": 125,
    "end": 127,
    "start": 124,
+   "kind": "theorem"
+  },
+  "TendstoUniformly.tendsto_of_eventually_tendsto": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
+   "line": 626,
+   "end": 629,
+   "start": 626,
+   "kind": "theorem"
+  },
+  "TendstoUniformly.uniformContinuous": {
+   "file": "Mathlib/Topology/UniformSpace/UniformApproximation.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformApproximation",
+   "line": 222,
+   "end": 226,
+   "start": 221,
+   "kind": "theorem"
+  },
+  "TendstoUniformlyOn": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
+   "line": 90,
+   "end": 91,
+   "start": 87,
+   "kind": "def"
+  },
+  "TendstoUniformlyOn.comp": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
+   "line": 233,
+   "end": 236,
+   "start": 232,
+   "kind": "theorem"
+  },
+  "TendstoUniformlyOn.mono": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
+   "line": 172,
+   "end": 175,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "TendstoUniformlyOn.tendstoLocallyUniformlyOn": {
+   "file": "Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.LocallyUniformConvergence",
+   "line": 88,
+   "end": 90,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "TendstoUniformlyOn.tendsto_at": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
+   "line": 154,
+   "end": 157,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "TendstoUniformlyOn.uniformCauchySeqOn": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
+   "line": 462,
+   "end": 465,
+   "start": 461,
+   "kind": "theorem"
+  },
+  "TendstoUniformlyOnFilter": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
+   "line": 74,
+   "end": 75,
+   "start": 71,
+   "kind": "def"
+  },
+  "TendstoUniformlyOnFilter.mono_left": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
+   "line": 164,
+   "end": 166,
+   "start": 164,
    "kind": "theorem"
   },
   "TietzeExtension": {
@@ -37663,6 +38128,30 @@
    "start": 154,
    "kind": "theorem"
   },
+  "UniformCauchySeqOn": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
+   "line": 438,
+   "end": 439,
+   "start": 436,
+   "kind": "def"
+  },
+  "UniformCauchySeqOn.cauchy_map": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
+   "line": 564,
+   "end": 569,
+   "start": 562,
+   "kind": "theorem"
+  },
+  "UniformCauchySeqOn.tendstoUniformlyOn_of_tendsto": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
+   "line": 499,
+   "end": 502,
+   "start": 498,
+   "kind": "theorem"
+  },
   "UniformContinuous": {
    "file": "Mathlib/Topology/UniformSpace/Defs.lean",
    "module": "Mathlib.Topology.UniformSpace.Defs",
@@ -37685,6 +38174,22 @@
    "line": 254,
    "end": 256,
    "start": 254,
+   "kind": "theorem"
+  },
+  "UniformContinuous.comp_tendstoLocallyUniformlyOn": {
+   "file": "Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.LocallyUniformConvergence",
+   "line": 190,
+   "end": 194,
+   "start": 190,
+   "kind": "theorem"
+  },
+  "UniformContinuous.comp_tendstoUniformlyOn": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
+   "line": 252,
+   "end": 254,
+   "start": 250,
    "kind": "theorem"
   },
   "UniformContinuous.continuous": {
@@ -37743,6 +38248,30 @@
    "start": 408,
    "kind": "theorem"
   },
+  "UniformEquicontinuous": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 140,
+   "end": 141,
+   "start": 137,
+   "kind": "def"
+  },
+  "UniformEquicontinuous.equicontinuous": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 325,
+   "end": 327,
+   "start": 324,
+   "kind": "theorem"
+  },
+  "UniformEquicontinuous.uniformContinuous": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 376,
+   "end": 378,
+   "start": 375,
+   "kind": "theorem"
+  },
   "UniformEquiv": {
    "file": "Mathlib/Topology/UniformSpace/Equiv.lean",
    "module": "Mathlib.Topology.UniformSpace.Equiv",
@@ -37774,6 +38303,270 @@
    "end": 232,
    "start": 224,
    "kind": "def"
+  },
+  "UniformFun": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 146,
+   "end": 147,
+   "start": 144,
+   "kind": "def"
+  },
+  "UniformFun.dist_def": {
+   "file": "Mathlib/Topology/MetricSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.MetricSpace.UniformConvergence",
+   "line": 146,
+   "end": 148,
+   "start": 146,
+   "kind": "lemma"
+  },
+  "UniformFun.edist_def": {
+   "file": "Mathlib/Topology/MetricSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.MetricSpace.UniformConvergence",
+   "line": 57,
+   "end": 59,
+   "start": 57,
+   "kind": "lemma"
+  },
+  "UniformFun.gen": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 207,
+   "end": 208,
+   "start": 205,
+   "kind": "def"
+  },
+  "UniformFun.hasBasis_uniformity": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 298,
+   "end": 300,
+   "start": 296,
+   "kind": "theorem"
+  },
+  "UniformFun.isBasis_gen": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 214,
+   "end": 217,
+   "start": 210,
+   "kind": "theorem"
+  },
+  "UniformFun.isClosed_setOfPred_continuous": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 511,
+   "end": 515,
+   "start": 509,
+   "kind": "theorem"
+  },
+  "UniformFun.isometry_ofFun_continuousMap": {
+   "file": "Mathlib/Topology/MetricSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.MetricSpace.UniformConvergence",
+   "line": 169,
+   "end": 172,
+   "start": 169,
+   "kind": "lemma"
+  },
+  "UniformFun.tendsto_iff_tendstoUniformly": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 453,
+   "end": 456,
+   "start": 451,
+   "kind": "theorem"
+  },
+  "UniformFun.uniformSpace": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 287,
+   "end": 288,
+   "start": 285,
+   "kind": "instance"
+  },
+  "UniformOnFun": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 152,
+   "end": 153,
+   "start": 149,
+   "kind": "def"
+  },
+  "UniformOnFun.comap_eq": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 895,
+   "end": 902,
+   "start": 893,
+   "kind": "theorem"
+  },
+  "UniformOnFun.continuousAt_eval₂": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 1013,
+   "end": 1022,
+   "start": 1011,
+   "kind": "theorem"
+  },
+  "UniformOnFun.continuousOn_eval₂": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 1027,
+   "end": 1030,
+   "start": 1024,
+   "kind": "theorem"
+  },
+  "UniformOnFun.gen": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 566,
+   "end": 567,
+   "start": 562,
+   "kind": "def"
+  },
+  "UniformOnFun.hasBasis_uniformity_of_basis": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 652,
+   "end": 660,
+   "start": 649,
+   "kind": "theorem"
+  },
+  "UniformOnFun.hasBasis_uniformity_of_covering_of_basis": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 676,
+   "end": 689,
+   "start": 671,
+   "kind": "theorem"
+  },
+  "UniformOnFun.iInf_eq": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 878,
+   "end": 882,
+   "start": 876,
+   "kind": "theorem"
+  },
+  "UniformOnFun.isClosed_setOfPred_continuous": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 1120,
+   "end": 1124,
+   "start": 1116,
+   "kind": "theorem"
+  },
+  "UniformOnFun.isCountablyGenerated_uniformity": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 709,
+   "end": 713,
+   "start": 709,
+   "kind": "theorem"
+  },
+  "UniformOnFun.isUniformEmbedding_toFun_finite": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 742,
+   "end": 752,
+   "start": 742,
+   "kind": "theorem"
+  },
+  "UniformOnFun.mono": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 851,
+   "end": 856,
+   "start": 849,
+   "kind": "theorem"
+  },
+  "UniformOnFun.postcomp_isUniformEmbedding": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 937,
+   "end": 940,
+   "start": 932,
+   "kind": "theorem"
+  },
+  "UniformOnFun.postcomp_isUniformInducing": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 921,
+   "end": 930,
+   "start": 916,
+   "kind": "lemma"
+  },
+  "UniformOnFun.postcomp_uniformContinuous": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 909,
+   "end": 914,
+   "start": 904,
+   "kind": "theorem"
+  },
+  "UniformOnFun.precomp_uniformContinuous": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 955,
+   "end": 962,
+   "start": 949,
+   "kind": "theorem"
+  },
+  "UniformOnFun.t2Space_of_covering": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 976,
+   "end": 980,
+   "start": 975,
+   "kind": "theorem"
+  },
+  "UniformOnFun.tendsto_iff_tendstoUniformlyOn": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 1034,
+   "end": 1037,
+   "start": 1032,
+   "kind": "theorem"
+  },
+  "UniformOnFun.uniformContinuous_eval_of_mem_sUnion": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 865,
+   "end": 868,
+   "start": 865,
+   "kind": "theorem"
+  },
+  "UniformOnFun.uniformContinuous_ofUniformFun": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 801,
+   "end": 805,
+   "start": 801,
+   "kind": "theorem"
+  },
+  "UniformOnFun.uniformEquivPiComm": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 1095,
+   "end": 1113,
+   "start": 1093,
+   "kind": "def"
+  },
+  "UniformOnFun.uniformEquivUniformFun": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 811,
+   "end": 818,
+   "start": 807,
+   "kind": "def"
+  },
+  "UniformOnFun.uniformSpace": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergenceTopology",
+   "line": 607,
+   "end": 609,
+   "start": 603,
+   "kind": "instance"
   },
   "UniformSpace": {
    "file": "Mathlib/Topology/UniformSpace/Defs.lean",
@@ -40892,6 +41685,14 @@
    "start": 55,
    "kind": "theorem"
   },
+  "continuousAt_of_locally_uniform_approx_of_continuousAt": {
+   "file": "Mathlib/Topology/UniformSpace/UniformApproximation.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformApproximation",
+   "line": 59,
+   "end": 64,
+   "start": 57,
+   "kind": "theorem"
+  },
   "continuousAt_of_tendsto_nhds": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -41802,6 +42603,54 @@
    "line": 493,
    "end": 503,
    "start": 488,
+   "kind": "theorem"
+  },
+  "equicontinuousAt_finite": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 249,
+   "end": 252,
+   "start": 249,
+   "kind": "theorem"
+  },
+  "equicontinuousAt_iInf_rng": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 548,
+   "end": 551,
+   "start": 548,
+   "kind": "theorem"
+  },
+  "equicontinuousAt_iff_continuousAt": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 492,
+   "end": 495,
+   "start": 488,
+   "kind": "theorem"
+  },
+  "equicontinuousAt_iff_pair": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 318,
+   "end": 322,
+   "start": 316,
+   "kind": "theorem"
+  },
+  "equicontinuous_iff_continuous": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 511,
+   "end": 513,
+   "start": 507,
+   "kind": "theorem"
+  },
+  "equicontinuous_of_equicontinuousAt_one": {
+   "file": "Mathlib/Topology/Algebra/Equicontinuity.lean",
+   "module": "Mathlib.Topology.Algebra.Equicontinuity",
+   "line": 26,
+   "end": 37,
+   "start": 25,
    "kind": "theorem"
   },
   "equivalence_of_manyOneEquiv": {
@@ -46561,6 +47410,38 @@
    "start": 783,
    "kind": "theorem"
   },
+  "tendstoLocallyUniformlyOn_iff_forall_isCompact": {
+   "file": "Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.LocallyUniformConvergence",
+   "line": 272,
+   "end": 274,
+   "start": 272,
+   "kind": "theorem"
+  },
+  "tendstoLocallyUniformlyOn_iff_tendstoUniformlyOn_of_compact": {
+   "file": "Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.LocallyUniformConvergence",
+   "line": 144,
+   "end": 150,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "tendstoLocallyUniformlyOn_of_forall_exists_nhds": {
+   "file": "Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.LocallyUniformConvergence",
+   "line": 233,
+   "end": 239,
+   "start": 227,
+   "kind": "lemma"
+  },
+  "tendstoLocallyUniformlyOn_tfae": {
+   "file": "Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.LocallyUniformConvergence",
+   "line": 250,
+   "end": 267,
+   "start": 250,
+   "kind": "theorem"
+  },
   "tendsto_cofinite_cocompact_iff": {
    "file": "Mathlib/Topology/DiscreteSubset.lean",
    "module": "Mathlib.Topology.DiscreteSubset",
@@ -47069,6 +47950,38 @@
    "line": 474,
    "end": 498,
    "start": 474,
+   "kind": "theorem"
+  },
+  "uniformEquicontinuous_finite": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 268,
+   "end": 270,
+   "start": 268,
+   "kind": "theorem"
+  },
+  "uniformEquicontinuous_iInf_rng": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 563,
+   "end": 566,
+   "start": 563,
+   "kind": "theorem"
+  },
+  "uniformEquicontinuous_iff_uniformContinuous": {
+   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
+   "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
+   "line": 527,
+   "end": 530,
+   "start": 523,
+   "kind": "theorem"
+  },
+  "uniformEquicontinuous_of_equicontinuousAt_one": {
+   "file": "Mathlib/Topology/Algebra/Equicontinuity.lean",
+   "module": "Mathlib.Topology.Algebra.Equicontinuity",
+   "line": 40,
+   "end": 51,
+   "start": 39,
    "kind": "theorem"
   },
   "uniformSpaceOfCompactR1": {
