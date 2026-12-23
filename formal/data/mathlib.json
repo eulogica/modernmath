@@ -37770,6 +37770,14 @@
     "Q141488"
    ]
   },
+  "SimpleGraph.Adj.diff_dist_adj": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Metric",
+   "line": 319,
+   "end": 327,
+   "start": 319,
+   "kind": "theorem"
+  },
   "SimpleGraph.Connected": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
@@ -37778,6 +37786,353 @@
    "start": 353,
    "kind": "structure"
   },
+  "SimpleGraph.Connected.card_vert_le_card_edgeSet_add_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 468,
+   "end": 476,
+   "start": 467,
+   "kind": "lemma"
+  },
+  "SimpleGraph.Connected.exists_connected_induce_compl_singleton_of_finite_nontrivial": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 555,
+   "end": 562,
+   "start": 553,
+   "kind": "lemma"
+  },
+  "SimpleGraph.Connected.exists_isTree_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 463,
+   "end": 465,
+   "start": 462,
+   "kind": "lemma"
+  },
+  "SimpleGraph.Connected.exists_isTree_le_of_le_of_isAcyclic": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 456,
+   "end": 460,
+   "start": 455,
+   "kind": "lemma"
+  },
+  "SimpleGraph.Connected.induce_compl_singleton_of_degree_eq_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 1080,
+   "end": 1085,
+   "start": 1079,
+   "kind": "lemma"
+  },
+  "SimpleGraph.Connected.map": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 373,
+   "end": 376,
+   "start": 373,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Connected.mono": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 379,
+   "end": 382,
+   "start": 378,
+   "kind": "lemma"
+  },
+  "SimpleGraph.ConnectedComponent": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 435,
+   "end": 435,
+   "start": 433,
+   "kind": "def"
+  },
+  "SimpleGraph.ConnectedComponent.connected_toSimpleGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 757,
+   "end": 761,
+   "start": 757,
+   "kind": "lemma"
+  },
+  "SimpleGraph.ConnectedComponent.maximal_connected_induce_iff": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 769,
+   "end": 777,
+   "start": 769,
+   "kind": "theorem"
+  },
+  "SimpleGraph.ConnectedComponent.mem_supp_of_adj_mem_supp": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 707,
+   "end": 708,
+   "start": 707,
+   "kind": "lemma"
+  },
+  "SimpleGraph.ConnectedComponent.supp": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 612,
+   "end": 613,
+   "start": 611,
+   "kind": "def"
+  },
+  "SimpleGraph.Copy.isoToSubgraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Copy.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Copy",
+   "line": 178,
+   "end": 179,
+   "start": 177,
+   "kind": "def"
+  },
+  "SimpleGraph.Embedding": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Maps",
+   "line": 404,
+   "end": 405,
+   "start": 400,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.Embedding.isoInduceRange": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Maps",
+   "line": 601,
+   "end": 603,
+   "start": 600,
+   "kind": "def"
+  },
+  "SimpleGraph.Hom": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Maps",
+   "line": 397,
+   "end": 398,
+   "start": 394,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.Hom.edist_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Metric",
+   "line": 187,
+   "end": 189,
+   "start": 187,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsAcyclic": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 52,
+   "end": 52,
+   "start": 51,
+   "kind": "def"
+  },
+  "SimpleGraph.IsAcyclic.induce": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 97,
+   "end": 98,
+   "start": 96,
+   "kind": "lemma"
+  },
+  "SimpleGraph.IsAcyclic.isBipartite": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 619,
+   "end": 620,
+   "start": 619,
+   "kind": "lemma"
+  },
+  "SimpleGraph.IsAcyclic.ncard_edgeSet_add_card_connectedComponent": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 492,
+   "end": 498,
+   "start": 491,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsBipartite": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Bipartite",
+   "line": 288,
+   "end": 288,
+   "start": 287,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.IsBipartite.four_mul_encard_edgeSet_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Bipartite",
+   "line": 522,
+   "end": 530,
+   "start": 522,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsBipartite.subgraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Bipartite",
+   "line": 394,
+   "end": 396,
+   "start": 394,
+   "kind": "lemma"
+  },
+  "SimpleGraph.IsBipartiteWith": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Bipartite",
+   "line": 82,
+   "end": 84,
+   "start": 80,
+   "kind": "structure"
+  },
+  "SimpleGraph.IsBipartiteWith.encard_edgeSet_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Bipartite",
+   "line": 516,
+   "end": 520,
+   "start": 514,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsBridge": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 854,
+   "end": 855,
+   "start": 852,
+   "kind": "def"
+  },
+  "SimpleGraph.IsEdgeConnected": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity",
+   "line": 37,
+   "end": 37,
+   "start": 36,
+   "kind": "def"
+  },
+  "SimpleGraph.IsEdgeConnected.le_degree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity",
+   "line": 106,
+   "end": 109,
+   "start": 106,
+   "kind": "lemma"
+  },
+  "SimpleGraph.IsEdgeReachable": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity",
+   "line": 32,
+   "end": 33,
+   "start": 30,
+   "kind": "def"
+  },
+  "SimpleGraph.IsEdgeReachable.anti": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity",
+   "line": 64,
+   "end": 65,
+   "start": 63,
+   "kind": "lemma"
+  },
+  "SimpleGraph.IsEdgeReachable.le_degree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity",
+   "line": 98,
+   "end": 104,
+   "start": 98,
+   "kind": "lemma"
+  },
+  "SimpleGraph.IsEdgeReachable.trans": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity",
+   "line": 56,
+   "end": 57,
+   "start": 55,
+   "kind": "lemma"
+  },
+  "SimpleGraph.IsIsolated": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
+   "line": 1058,
+   "end": 1058,
+   "start": 1057,
+   "kind": "def"
+  },
+  "SimpleGraph.IsRegularOfDegree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
+   "line": 390,
+   "end": 391,
+   "start": 388,
+   "kind": "def",
+   "wikidata": [
+    "Q826467"
+   ]
+  },
+  "SimpleGraph.IsTree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 56,
+   "end": 59,
+   "start": 54,
+   "kind": "structure"
+  },
+  "SimpleGraph.IsTree.exists_ne_and_degree_eq_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 536,
+   "end": 551,
+   "start": 535,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Iso": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Maps",
+   "line": 411,
+   "end": 412,
+   "start": 407,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.Iso.card_edgeFinset_eq": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
+   "line": 648,
+   "end": 651,
+   "start": 648,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Iso.degree_eq": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
+   "line": 653,
+   "end": 657,
+   "start": 653,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Iso.edist_eq": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Metric",
+   "line": 192,
+   "end": 194,
+   "start": 191,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Iso.maxDegree_eq": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
+   "line": 666,
+   "end": 669,
+   "start": 666,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Iso.minDegree_eq": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
+   "line": 661,
+   "end": 664,
+   "start": 661,
+   "kind": "theorem"
+  },
   "SimpleGraph.LocallyFinite": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
@@ -37785,6 +38140,46 @@
    "end": 384,
    "start": 382,
    "kind": "abbrev"
+  },
+  "SimpleGraph.Preconnected": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 235,
+   "end": 235,
+   "start": 234,
+   "kind": "def"
+  },
+  "SimpleGraph.Preconnected.connected_deleteEdges_of_not_isBridge": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 968,
+   "end": 971,
+   "start": 967,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Reachable": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 52,
+   "end": 52,
+   "start": 49,
+   "kind": "def"
+  },
+  "SimpleGraph.Reachable.reachable_deleteEdges_of_not_isBridge": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 958,
+   "end": 965,
+   "start": 957,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Subgraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Subgraph.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Subgraph",
+   "line": 61,
+   "end": 68,
+   "start": 55,
+   "kind": "structure"
   },
   "SimpleGraph.Subgraph.IsMatching": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Matching.lean",
@@ -37802,6 +38197,14 @@
    "start": 232,
    "kind": "def"
   },
+  "SimpleGraph.Subgraph.IsSpanning": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Subgraph.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Subgraph",
+   "line": 154,
+   "end": 155,
+   "start": 153,
+   "kind": "def"
+  },
   "SimpleGraph.Walk": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Walk.Basic",
@@ -37810,6 +38213,46 @@
    "start": 47,
    "kind": "inductive"
   },
+  "SimpleGraph.Walk.IsCircuit.isCycle_cycleBypass": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Paths",
+   "line": 1067,
+   "end": 1074,
+   "start": 1067,
+   "kind": "lemma"
+  },
+  "SimpleGraph.Walk.IsCycle": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Paths",
+   "line": 83,
+   "end": 84,
+   "start": 81,
+   "kind": "structure"
+  },
+  "SimpleGraph.Walk.IsEulerian": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Trails.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Trails",
+   "line": 63,
+   "end": 64,
+   "start": 58,
+   "kind": "def"
+  },
+  "SimpleGraph.Walk.IsEulerian.card_odd_degree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Trails.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Trails",
+   "line": 160,
+   "end": 164,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Walk.IsEulerian.even_degree_iff": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Trails.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Trails",
+   "line": 146,
+   "end": 150,
+   "start": 146,
+   "kind": "theorem"
+  },
   "SimpleGraph.Walk.IsPath": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Paths",
@@ -37817,6 +38260,449 @@
    "end": 74,
    "start": 71,
    "kind": "structure"
+  },
+  "SimpleGraph.Walk.IsPath.exists_isCycle_of_ne": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Paths",
+   "line": 865,
+   "end": 882,
+   "start": 861,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Walk.IsPath.length_lt": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Paths",
+   "line": 486,
+   "end": 488,
+   "start": 486,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Walk.IsTrail": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Paths",
+   "line": 68,
+   "end": 69,
+   "start": 66,
+   "kind": "structure"
+  },
+  "SimpleGraph.Walk.append": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Operations.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Walk.Operations",
+   "line": 81,
+   "end": 83,
+   "start": 79,
+   "kind": "def"
+  },
+  "SimpleGraph.Walk.bypass_isPath": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Paths",
+   "line": 932,
+   "end": 939,
+   "start": 932,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Walk.edges": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Walk.Basic",
+   "line": 133,
+   "end": 133,
+   "start": 131,
+   "kind": "def"
+  },
+  "SimpleGraph.Walk.edges_bypass_subset_edges": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Paths",
+   "line": 985,
+   "end": 986,
+   "start": 985,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Walk.exists_boundary_dart": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Walk.Basic",
+   "line": 489,
+   "end": 498,
+   "start": 487,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Walk.isPath_map_iff_of_injective": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Paths",
+   "line": 1162,
+   "end": 1164,
+   "start": 1162,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Walk.isPath_of_length_eq_dist": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Metric",
+   "line": 329,
+   "end": 338,
+   "start": 329,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Walk.isTrail_map_iff_of_injective": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Paths",
+   "line": 1146,
+   "end": 1148,
+   "start": 1146,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Walk.length": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Walk.Basic",
+   "line": 88,
+   "end": 90,
+   "start": 87,
+   "kind": "def"
+  },
+  "SimpleGraph.Walk.length_bypass_le_length": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Paths",
+   "line": 990,
+   "end": 991,
+   "start": 990,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Walk.length_cycleBypass_le_length": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Paths",
+   "line": 1064,
+   "end": 1065,
+   "start": 1064,
+   "kind": "lemma"
+  },
+  "SimpleGraph.Walk.length_map": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Maps.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Walk.Maps",
+   "line": 88,
+   "end": 88,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Walk.map": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Maps.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Walk.Maps",
+   "line": 46,
+   "end": 48,
+   "start": 45,
+   "kind": "def"
+  },
+  "SimpleGraph.Walk.reverse": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Operations.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Walk.Operations",
+   "line": 99,
+   "end": 99,
+   "start": 97,
+   "kind": "def"
+  },
+  "SimpleGraph.adjMatrix": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.AdjMatrix",
+   "line": 236,
+   "end": 237,
+   "start": 234,
+   "kind": "def"
+  },
+  "SimpleGraph.adjMatrix_mul_self_apply_self": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.AdjMatrix",
+   "line": 382,
+   "end": 383,
+   "start": 382,
+   "kind": "theorem"
+  },
+  "SimpleGraph.adjMatrix_pow_apply_eq_card_walk": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.AdjMatrix",
+   "line": 401,
+   "end": 419,
+   "start": 401,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_connectedComponent_eq_one_iff": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 519,
+   "end": 523,
+   "start": 519,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_edgeFinset_le_card_choose_two": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
+   "line": 145,
+   "end": 148,
+   "start": 144,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_edgeFinset_top_eq_card_choose_two": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
+   "line": 140,
+   "end": 142,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "SimpleGraph.center": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Diam",
+   "line": 436,
+   "end": 437,
+   "start": 435,
+   "kind": "def"
+  },
+  "SimpleGraph.compl_adj": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
+   "line": 249,
+   "end": 250,
+   "start": 248,
+   "kind": "theorem"
+  },
+  "SimpleGraph.completeGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
+   "line": 325,
+   "end": 325,
+   "start": 323,
+   "kind": "abbrev",
+   "wikidata": [
+    "Q45715"
+   ]
+  },
+  "SimpleGraph.connected_iff_ediam_ne_top": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Diam",
+   "line": 221,
+   "end": 224,
+   "start": 217,
+   "kind": "lemma"
+  },
+  "SimpleGraph.connected_of_ediam_ne_top": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Diam",
+   "line": 196,
+   "end": 197,
+   "start": 196,
+   "kind": "lemma"
+  },
+  "SimpleGraph.connected_or_connected_compl": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 425,
+   "end": 426,
+   "start": 425,
+   "kind": "theorem"
+  },
+  "SimpleGraph.degree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
+   "line": 242,
+   "end": 242,
+   "start": 241,
+   "kind": "def"
+  },
+  "SimpleGraph.degree_compl": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
+   "line": 299,
+   "end": 303,
+   "start": 299,
+   "kind": "theorem"
+  },
+  "SimpleGraph.degree_le_of_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
+   "line": 369,
+   "end": 372,
+   "start": 368,
+   "kind": "lemma"
+  },
+  "SimpleGraph.degree_lt_card_verts": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
+   "line": 374,
+   "end": 376,
+   "start": 374,
+   "kind": "theorem"
+  },
+  "SimpleGraph.deleteEdges": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/DeleteEdges.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.DeleteEdges",
+   "line": 43,
+   "end": 43,
+   "start": 39,
+   "kind": "def"
+  },
+  "SimpleGraph.dist": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Metric",
+   "line": 210,
+   "end": 211,
+   "start": 206,
+   "kind": "def"
+  },
+  "SimpleGraph.eccent": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Diam",
+   "line": 40,
+   "end": 41,
+   "start": 39,
+   "kind": "def"
+  },
+  "SimpleGraph.edge": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Operations.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Operations",
+   "line": 144,
+   "end": 144,
+   "start": 143,
+   "kind": "def"
+  },
+  "SimpleGraph.edgeSet": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
+   "line": 476,
+   "end": 476,
+   "start": 474,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.ediam": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Diam",
+   "line": 128,
+   "end": 129,
+   "start": 124,
+   "kind": "def"
+  },
+  "SimpleGraph.ediam_eq_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Diam",
+   "line": 239,
+   "end": 245,
+   "start": 238,
+   "kind": "lemma"
+  },
+  "SimpleGraph.ediam_le_two_mul_radius": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Diam",
+   "line": 399,
+   "end": 409,
+   "start": 399,
+   "kind": "lemma"
+  },
+  "SimpleGraph.edist": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Metric",
+   "line": 54,
+   "end": 55,
+   "start": 50,
+   "kind": "def"
+  },
+  "SimpleGraph.edist_anti": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Metric",
+   "line": 198,
+   "end": 200,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "SimpleGraph.edist_comm": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Metric",
+   "line": 110,
+   "end": 113,
+   "start": 110,
+   "kind": "theorem"
+  },
+  "SimpleGraph.edist_eq_one_iff_adj": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Metric",
+   "line": 131,
+   "end": 135,
+   "start": 127,
+   "kind": "theorem"
+  },
+  "SimpleGraph.edist_eq_zero_iff": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Metric",
+   "line": 75,
+   "end": 76,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "SimpleGraph.edist_triangle": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Metric",
+   "line": 98,
+   "end": 108,
+   "start": 98,
+   "kind": "theorem"
+  },
+  "SimpleGraph.egirth": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Girth",
+   "line": 33,
+   "end": 34,
+   "start": 29,
+   "kind": "def"
+  },
+  "SimpleGraph.egirth_anti": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Girth",
+   "line": 61,
+   "end": 62,
+   "start": 61,
+   "kind": "lemma"
+  },
+  "SimpleGraph.egirth_eq_top": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Girth",
+   "line": 57,
+   "end": 57,
+   "start": 56,
+   "kind": "lemma"
+  },
+  "SimpleGraph.egirth_le_two_mul_ediam_add_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Girth",
+   "line": 86,
+   "end": 94,
+   "start": 86,
+   "kind": "lemma"
+  },
+  "SimpleGraph.emptyGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
+   "line": 328,
+   "end": 328,
+   "start": 327,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.even_card_odd_degree_vertices": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+   "line": 125,
+   "end": 138,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "SimpleGraph.exists_isAcyclic_reachable_eq_le_of_le_of_isAcyclic": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 443,
+   "end": 447,
+   "start": 442,
+   "kind": "theorem"
+  },
+  "SimpleGraph.exists_isCycle_of_card_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 506,
+   "end": 508,
+   "start": 505,
+   "kind": "theorem"
   },
   "SimpleGraph.exists_isMatching_of_forall_ncard_le": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Hall.lean",
@@ -37841,6 +38727,246 @@
     ]
    ]
   },
+  "SimpleGraph.exists_ne_odd_degree_of_exists_odd_degree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+   "line": 159,
+   "end": 168,
+   "start": 159,
+   "kind": "theorem"
+  },
+  "SimpleGraph.girth": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Girth",
+   "line": 117,
+   "end": 118,
+   "start": 113,
+   "kind": "def"
+  },
+  "SimpleGraph.iUnion_connectedComponentSupp": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 826,
+   "end": 830,
+   "start": 825,
+   "kind": "lemma"
+  },
+  "SimpleGraph.induce": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Maps",
+   "line": 313,
+   "end": 314,
+   "start": 311,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.induce_sUnion_connected_of_pairwise_not_disjoint": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Subgraph.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Subgraph",
+   "line": 647,
+   "end": 659,
+   "start": 647,
+   "kind": "lemma"
+  },
+  "SimpleGraph.isAcyclic_iff_forall_isBridge": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 170,
+   "end": 174,
+   "start": 170,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isAcyclic_iff_path_unique": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 202,
+   "end": 203,
+   "start": 201,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isBipartiteWith_sum_degrees_eq_card_edges": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Bipartite",
+   "line": 269,
+   "end": 274,
+   "start": 265,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isBipartiteWith_sum_degrees_eq_card_edges'": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Bipartite",
+   "line": 280,
+   "end": 281,
+   "start": 276,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isBipartite_iff_exists_isBipartiteWith": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Bipartite",
+   "line": 307,
+   "end": 309,
+   "start": 306,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isBipartite_iff_forall_walk_even_length": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Coloring.Constructions",
+   "line": 158,
+   "end": 170,
+   "start": 158,
+   "kind": "lemma"
+  },
+  "SimpleGraph.isBridge_iff": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 857,
+   "end": 858,
+   "start": 857,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isBridge_iff_forall_cycle_notMem": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 941,
+   "end": 945,
+   "start": 941,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isBridge_iff_forall_walk_mem_edges": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 884,
+   "end": 886,
+   "start": 884,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isBridge_iff_not_isEdgeReachable_two": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity",
+   "line": 135,
+   "end": 144,
+   "start": 131,
+   "kind": "lemma"
+  },
+  "SimpleGraph.isContained_iff_exists_iso_subgraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Copy.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Copy",
+   "line": 308,
+   "end": 311,
+   "start": 307,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isEdgeConnected_add_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity",
+   "line": 124,
+   "end": 126,
+   "start": 124,
+   "kind": "lemma"
+  },
+  "SimpleGraph.isEdgeConnected_iff": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity",
+   "line": 39,
+   "end": 41,
+   "start": 39,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isEdgeConnected_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity",
+   "line": 77,
+   "end": 78,
+   "start": 76,
+   "kind": "lemma"
+  },
+  "SimpleGraph.isEdgeConnected_two_iff_forall_not_isBridge": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity",
+   "line": 161,
+   "end": 165,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isTree_iff_connected_and_card": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 479,
+   "end": 489,
+   "start": 479,
+   "kind": "lemma"
+  },
+  "SimpleGraph.isTree_iff_existsUnique_path": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 237,
+   "end": 257,
+   "start": 237,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isTree_iff_isAcyclic_and_ncard_edgeSet_add_one_eq_card": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 511,
+   "end": 514,
+   "start": 510,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isTree_iff_maximal_isAcyclic": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 437,
+   "end": 440,
+   "start": 435,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isTree_iff_minimal_connected": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 355,
+   "end": 361,
+   "start": 355,
+   "kind": "lemma"
+  },
+  "SimpleGraph.length_eq_dist_of_subwalk": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Metric",
+   "line": 360,
+   "end": 369,
+   "start": 360,
+   "kind": "lemma"
+  },
+  "SimpleGraph.maxDegree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
+   "line": 491,
+   "end": 492,
+   "start": 488,
+   "kind": "def"
+  },
+  "SimpleGraph.maximal_isAcyclic_iff_reachable_eq": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+   "line": 406,
+   "end": 418,
+   "start": 405,
+   "kind": "theorem"
+  },
+  "SimpleGraph.minDegree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
+   "line": 442,
+   "end": 443,
+   "start": 439,
+   "kind": "def"
+  },
+  "SimpleGraph.neighborSet": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
+   "line": 449,
+   "end": 449,
+   "start": 448,
+   "kind": "def"
+  },
   "SimpleGraph.nonempty_ends_of_infinite": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Ends.Properties",
@@ -37857,6 +38983,46 @@
    "start": 155,
    "kind": "theorem"
   },
+  "SimpleGraph.pairwise_disjoint_supp_connectedComponent": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 817,
+   "end": 823,
+   "start": 816,
+   "kind": "lemma"
+  },
+  "SimpleGraph.radius": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Diam",
+   "line": 341,
+   "end": 342,
+   "start": 340,
+   "kind": "def"
+  },
+  "SimpleGraph.radius_le_ediam": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Diam",
+   "line": 387,
+   "end": 388,
+   "start": 387,
+   "kind": "lemma"
+  },
+  "SimpleGraph.radius_ne_top_iff": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Diam",
+   "line": 366,
+   "end": 370,
+   "start": 366,
+   "kind": "lemma"
+  },
+  "SimpleGraph.reachable_is_equivalence": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+   "line": 171,
+   "end": 172,
+   "start": 171,
+   "kind": "theorem"
+  },
   "SimpleGraph.structure": {
    "file": "Mathlib/ModelTheory/Graph.lean",
    "module": "Mathlib.ModelTheory.Graph",
@@ -37864,6 +39030,22 @@
    "end": 58,
    "start": 55,
    "kind": "def"
+  },
+  "SimpleGraph.sum_degrees_eq_twice_card_edges": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+   "line": 101,
+   "end": 102,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "SimpleGraph.three_le_egirth": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Girth",
+   "line": 73,
+   "end": 74,
+   "start": 73,
+   "kind": "lemma"
   },
   "Specializes": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -47089,6 +48271,14 @@
    "end": 642,
    "start": 640,
    "kind": "theorem"
+  },
+  "completeBipartiteGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
+   "line": 155,
+   "end": 156,
+   "start": 151,
+   "kind": "def"
   },
   "completeSpace_coe_iff_isComplete": {
    "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
