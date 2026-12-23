@@ -96,7 +96,7 @@ LEAN = ROOT / "formal" / "lean"
 TOPIC = {
     "03Cxx": "math.LO", "03Dxx": "math.LO", "03Exx": "math.LO", "03Fxx": "math.LO",
     "03Gxx": "math.LO", "03Hxx": "math.LO",
-    "05Cxx": "math.CO",
+    "05Cxx": "math.CO", "05Dxx": "math.CO",
     "06Fxx": "math.RA",
     "12Dxx": "math.AC", "12Jxx": "math.AC",
     "16Dxx": "math.RA", "16Exx": "math.RA", "16Kxx": "math.RA", "16Nxx": "math.RA",
@@ -107,7 +107,8 @@ TOPIC = {
     "22Axx": "math.GR", "22Bxx": "math.GR", "22Dxx": "math.GR", "22Fxx": "math.GR",
     "30Fxx": "math.CV",
     "37Axx": "math.DS", "37Bxx": "math.DS", "37Cxx": "math.DS",
-    "46Axx": "math.FA", "46Bxx": "math.FA", "46Cxx": "math.FA", "46Gxx": "math.FA",
+    "46Axx": "math.FA", "46Bxx": "math.FA", "46Cxx": "math.FA", "46Exx": "math.FA",
+    "46Gxx": "math.FA",
     "46Hxx": "math.FA", "46Lxx": "math.OA",
     "47Axx": "math.FA", "47Bxx": "math.FA",
     "54Axx": "math.GN", "54Bxx": "math.GN", "54Cxx": "math.GN", "54Dxx": "math.GN",

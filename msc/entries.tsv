@@ -67,6 +67,9 @@ stem	primary	secondary	note
 03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	
 03-mathematical-logic/60-hyperreal-numbers	03H05	26E35 12J15	
 05-combinatorics/01-koenig-infinity-lemma	05C63	05C15 03E05 06A07	rays in infinite, locally finite graphs (05C63); colourings of countable graphs (05C15); trees of finite sequences (03E05); the version for ordered sets (06A07)
+05-combinatorics/02-hindman-theorem	05D10	11B75 54D80 22A15	finite sums of integers (11B75); proof by idempotent ultrafilters (54D80, 22A15)
+05-combinatorics/03-hales-jewett-theorem	05D10	11B25 91A46	van der Waerden's theorem on arithmetic progressions (11B25); noughts and crosses in many dimensions (91A46)
+05-combinatorics/04-hall-marriage-theorem	05D15	05C70 05C15 05C63	matchings in bipartite graphs (05C70); the De Bruijn-Erdős theorem on colourings of infinite graphs (05C15, 05C63)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
@@ -159,6 +162,7 @@ stem	primary	secondary	note
 22-topological-groups/24-ranks-moore-groups	22D25	22D10 46L05 46L35	
 22-topological-groups/25-groups-of-units	22A05	16W80 54H13	
 22-topological-groups/26-properly-discontinuous-actions	22F05	22E40 54H15 57S30	
+22-topological-groups/27-ultrafilter-semigroups	22A15	54D80 05D10	idempotents in compact right topological semigroups; the ultrafilters on a semigroup (54D80), used for Hindman's theorem (05D10)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/02-flows	37B05	54H15	
@@ -222,6 +226,7 @@ stem	primary	secondary	note
 46-functional-analysis/72-free-banach-lattices	46B42	46A40 46M15 46M40	
 46-functional-analysis/74-projective-banach-lattices	46B42	46E05 46M10 54C55	
 46-functional-analysis/20-hilbert-spaces	46C05		
+46-functional-analysis/83-reproducing-kernels	46E22	46C05	
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
 46-functional-analysis/22-cstar-algebras	46L05		
@@ -273,10 +278,13 @@ stem	primary	secondary	note
 47-operator-theory/01-invertible-operators	47A05	47A10	invertible operators, one-sided inverses and the spectrum of an operator (47A10)
 47-operator-theory/02-fredholm-operators	47A53	47B07	
 47-operator-theory/03-compact-operators	47B07	47A10 47A53	the Riesz theory of compact operators and the Fredholm alternative; their spectrum (47A10)
+47-operator-theory/04-hilbert-space-operators	47B02	47A05 47B15 47B65 47A35 46C05	
+47-operator-theory/05-unbounded-operators	47B25	47A05 46C05	partially defined operators; after the bounded ones, which it uses
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces
 54-general-topology/68-derived-sets	54A05	54D10 54D30	derived sets, discrete subsets and codiscrete sets (54A05); T1 spaces (54D10) and compact sets (54D30)
+54-general-topology/75-uniform-convergence	54A20	54C05 54E15 40A30	uniform and locally uniform convergence of families of maps (54A20, 40A30); continuity of limits (54C05); maps into uniform spaces (54E15)
 54-general-topology/12-subspaces	54B05		subspaces, embeddings and locally closed sets
 54-general-topology/13-products-and-sums	54B10		product and sum topologies, their open sets, closures and maps
 54-general-topology/14-quotient-spaces	54B15		quotient spaces, quotient maps and open quotient maps
@@ -289,6 +297,9 @@ stem	primary	secondary	note
 54-general-topology/27-separated-maps	54C10	54D10	separated and locally injective maps (54C10); the relative Hausdorff property (54D10)
 54-general-topology/24-dense-embeddings	54C20	54C25	extension by continuity (54C20); dense embeddings (54C25)
 54-general-topology/32-proper-maps	54C10	54D30	proper maps (54C10); their description by compact fibres, and maps from compact spaces (54D30)
+54-general-topology/76-function-space-uniformities	54C35	54E15 46E15	uniformities on spaces of maps and their completeness (54C35, 54E15); spaces of continuous functions (46E15)
+54-general-topology/77-equicontinuity	54C35	54E15 54C05	equicontinuous and uniformly equicontinuous sets of maps (54C35, 54E15); continuity of pointwise limits (54C05)
+54-general-topology/78-arzela-ascoli	54C35	54D30 54E15 46E15	the Arzel\`a--Ascoli theorem on the compact sets of continuous maps (54C35, 54D30, 46E15); totally bounded sets of maps (54E15)
 54-general-topology/16-bases-countability	54D70	54D65	bases and subbases, first and second countability (54D70); separable spaces and separable sets (54D65)
 54-general-topology/17-sequential-spaces	54D55	54A20	sequential closure, Fréchet–Urysohn spaces and sequential spaces (54D55); cluster points and subsequences in first countable spaces (54A20)
 54-general-topology/18-lindelof-spaces	54D20		Lindelöf and hereditarily Lindelöf sets and spaces, and Lindelöf's theorem
