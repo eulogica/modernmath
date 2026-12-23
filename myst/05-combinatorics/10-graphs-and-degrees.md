@@ -3,9 +3,10 @@
 
 A graph consists of points, called vertices, some of which are joined in pairs by edges. Nothing else about the
 points and the edges matters: a graph records which pairs are joined, as a road map records which towns are
-linked by a road. The degree of a vertex is the number of edges that meet there. Counting the edges at every
-vertex counts each edge twice, so the sum of the degrees is twice the number of edges. This is the first theorem
-of graph theory, and a consequence is that the number of vertices of odd degree is always even.
+linked by a road. The degree of a vertex is the number of edges that meet there. In a finite graph, counting the
+edges at every vertex counts each edge twice, so the sum of the degrees is twice the number of edges. This is
+the first theorem of graph theory, and a consequence is that the number of vertices of odd degree in a finite
+graph is always even.
 
 This page contains the following statements.
 
