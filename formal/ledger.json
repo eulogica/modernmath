@@ -9940,6 +9940,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.inf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:topological-lattice-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.isClosedEmbedding",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -10240,6 +10253,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousAt.comp_lowerSemicontinuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 382,
+  "labels": [
+   "prop:semicontinuous-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousAt.comp_lowerSemicontinuousAt_antitone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 400,
+  "labels": [
+   "prop:semicontinuous-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousAt.continuousWithinAt",
   "source": "mathlib",
   "file": "Mathlib/Topology/ContinuousOn.lean",
@@ -10312,6 +10351,19 @@
   "line": 658,
   "labels": [
    "prop:properly-discontinuous-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "class",
+  "line": 36,
+  "labels": [
+   "def:topological-lattice"
   ],
   "sha256": null,
   "group": 2,
@@ -12921,6 +12973,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousSup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "class",
+  "line": 45,
+  "labels": [
+   "def:topological-lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousWithinAt",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -14559,7 +14624,8 @@
   "kind": "def",
   "line": 48,
   "labels": [
-   "def:club-stationary"
+   "def:club-stationary",
+   "def:scott-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -14612,6 +14678,19 @@
   "line": 48,
   "labels": [
    "prop:direct-limit-cardinality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirectedOn",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Directed.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:scott-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -16597,6 +16676,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Filter.Tendsto.sup_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "lemma",
+  "line": 94,
+  "labels": [
+   "prop:topological-lattice-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Filter.Tendsto.uniformContinuous_of_uniformEquicontinuous",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
@@ -17090,6 +17182,227 @@
   "line": 72,
   "labels": [
    "thm:heine-borel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.IsEquipartition",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Partition/Equipartition.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "def:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.IsEquipartition.card_large_parts_eq_mod",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Partition/Equipartition.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.IsEquipartition.card_parts_eq_average",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Partition/Equipartition.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.IsUniform",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "def",
+  "line": 238,
+  "labels": [
+   "def:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.IsUniform.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.bot_isEquipartition",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Partition/Equipartition.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.bot_isUniform",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "lemma",
+  "line": 241,
+  "labels": [
+   "prop:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.card_eq_of_mem_parts_equitabilise",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "lem:equitable-refinement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.card_filter_equitabilise_big",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "lem:equitable-refinement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.card_filter_equitabilise_small",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "lem:equitable-refinement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.card_parts_equitabilise_subset_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "lem:equitable-refinement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.energy",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "def:partition-energy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.energy_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:partition-energy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.energy_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "prop:partition-energy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.equitabilise",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+  "kind": "def",
+  "line": 150,
+  "labels": [
+   "lem:equitable-refinement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.exists_equipartition_card_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "prop:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.isUniform_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "lemma",
+  "line": 246,
+  "labels": [
+   "prop:uniform-partition"
   ],
   "sha256": null,
   "group": 2,
@@ -26670,6 +26983,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasOpenCGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "abbrev",
+  "line": 1053,
+  "labels": [
+   "def:set-valued-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasOpenCGraph.hasOpenLowerSections",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "theorem",
+  "line": 1086,
+  "labels": [
+   "prop:open-lower-sections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasOpenLowerSections",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "abbrev",
+  "line": 974,
+  "labels": [
+   "def:set-valued-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasOpenLowerSections.exists_continuous_selection",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Michael.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "thm:selection-open-lower-sections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "HasOpenLowerSections.lowerHemicontinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "theorem",
+  "line": 1082,
+  "labels": [
+   "prop:open-lower-sections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasSeparatingCover",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
@@ -29740,6 +30118,19 @@
   "line": 151,
   "labels": [
    "prop:open-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsClosed.upperSemicontinuous_indicator",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 773,
+  "labels": [
+   "prop:semicontinuous-indicator"
   ],
   "sha256": null,
   "group": 2,
@@ -33461,6 +33852,19 @@
   "line": 187,
   "labels": [
    "prop:locally-path-connected-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOpen.lowerSemicontinuous_indicator",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:semicontinuous-indicator"
   ],
   "sha256": null,
   "group": 2,
@@ -38681,6 +39085,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearOrder.topologicalLattice",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "instance",
+  "line": 66,
+  "labels": [
+   "prop:topological-lattice-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearPMap",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
@@ -40598,13 +41015,118 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LowerHemicontinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "abbrev",
+  "line": 633,
+  "labels": [
+   "def:hemicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerHemicontinuous.exists_continuous_selection",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Michael.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:michael-selection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerHemicontinuous.hasOpenCGraph_of_add_hasOpenCGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Michael.lean",
+  "kind": "lemma",
+  "line": 39,
+  "labels": [
+   "prop:open-lower-sections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerHemicontinuous.inter_hasOpenCGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 488,
+  "labels": [
+   "prop:open-lower-sections"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerHemicontinuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "abbrev",
+  "line": 628,
+  "labels": [
+   "def:hemicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerHemicontinuousAt.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "theorem",
+  "line": 812,
+  "labels": [
+   "prop:hemicontinuous-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerHemicontinuousAt.exists_seq_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 424,
+  "labels": [
+   "prop:hemicontinuity-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerHemicontinuousAt.of_sequences",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 405,
+  "labels": [
+   "prop:hemicontinuity-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LowerSemicontinuous",
   "source": "mathlib",
   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
   "kind": "abbrev",
   "line": 292,
   "labels": [
-   "def:barrelled-space"
+   "def:barrelled-space",
+   "def:semicontinuous"
   ],
   "sha256": null,
   "group": 2,
@@ -40618,6 +41140,110 @@
   "line": 237,
   "labels": [
    "prop:barrels"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerSemicontinuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "abbrev",
+  "line": 286,
+  "labels": [
+   "def:semicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerSemicontinuousAt.add",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 526,
+  "labels": [
+   "prop:semicontinuous-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerSemicontinuousAt.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "theorem",
+  "line": 431,
+  "labels": [
+   "prop:semicontinuous-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerSemicontinuousAt.inf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 612,
+  "labels": [
+   "prop:semicontinuous-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerSemicontinuousAt.sup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 589,
+  "labels": [
+   "prop:semicontinuous-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerSemicontinuousOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "abbrev",
+  "line": 280,
+  "labels": [
+   "def:semicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerSemicontinuousOn.exists_isMinOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "thm:semicontinuous-minimum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LowerSemicontinuousOn.isCompact_inter_preimage_Iic",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "thm:semicontinuous-minimum"
   ],
   "sha256": null,
   "group": 2,
@@ -49854,6 +50480,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "OrderDual.topologicalLattice",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "instance",
+  "line": 62,
+  "labels": [
+   "prop:topological-lattice-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "OrderHom.isGreatest_gfp",
   "source": "mathlib",
   "file": "Mathlib/Order/FixedPoints.lean",
@@ -56910,6 +57549,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PriestleySpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Priestley.lean",
+  "kind": "class",
+  "line": 41,
+  "labels": [
+   "def:priestley-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PriestleySpace.toTotallySeparatedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Priestley.lean",
+  "kind": "instance",
+  "line": 73,
+  "labels": [
+   "prop:totally-order-disconnected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Primcodable",
   "source": "mathlib",
   "file": "Mathlib/Computability/Primrec/Basic.lean",
@@ -57000,6 +57665,123 @@
   "labels": [
    "def:standard-codings",
    "prop:standard-codings-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.OrderGenerates",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "def",
+  "line": 179,
+  "labels": [
+   "def:hull-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.closedsGC_closureOperator",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "lemma",
+  "line": 207,
+  "labels": [
+   "prop:hull-kernel-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.gc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:hull-kernel-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.hull",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "abbrev",
+  "line": 70,
+  "labels": [
+   "def:hull-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.hull_inf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "lemma",
+  "line": 76,
+  "labels": [
+   "prop:hull-kernel-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.hull_sSup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "lemma",
+  "line": 141,
+  "labels": [
+   "prop:hull-kernel-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.isClosed_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "lemma",
+  "line": 157,
+  "labels": [
+   "prop:hull-kernel-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.kernel",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "abbrev",
+  "line": 162,
+  "labels": [
+   "def:hull-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.kernel_hull",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "lemma",
+  "line": 197,
+  "labels": [
+   "prop:hull-kernel-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -59927,6 +60709,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Rel.abs_edgeDensity_sub_edgeDensity_le_two_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:edge-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rel.card_interedges_finpartition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:edge-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "RelEmbedding.collapse",
   "source": "mathlib",
   "file": "Mathlib/Order/InitialSeg.lean",
@@ -60364,6 +61172,19 @@
   "line": 717,
   "labels": [
    "prop:relation-closures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ScottContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Order/ScottContinuity.lean",
+  "kind": "def",
+  "line": 148,
+  "labels": [
+   "def:scott-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -62974,6 +63795,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.CliqueFree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "def",
+  "line": 376,
+  "labels": [
+   "def:maximal-clique-free-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.CliqueFree.anti_isContained",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
@@ -62981,6 +63815,33 @@
   "line": 441,
   "labels": [
    "prop:clique-complete-subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.CliqueFree.card_edgeFinset_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 432,
+  "labels": [
+   "cor:mantel",
+   "cor:turan-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.CliqueFree.replaceVertex",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 524,
+  "labels": [
+   "lem:vertex-duplication"
   ],
   "sha256": null,
   "group": 2,
@@ -63019,7 +63880,8 @@
   "kind": "theorem",
   "line": 286,
   "labels": [
-   "prop:colouring-homomorphism"
+   "prop:colouring-homomorphism",
+   "prop:complete-equipartite-graph"
   ],
   "sha256": null,
   "group": 2,
@@ -63086,6 +63948,19 @@
   "line": 121,
   "labels": [
    "prop:colour-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.CompleteEquipartiteSubgraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+  "kind": "structure",
+  "line": 355,
+  "labels": [
+   "def:complete-equipartite-graph"
   ],
   "sha256": null,
   "group": 2,
@@ -63287,6 +64162,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.EdgeDisjointTriangles",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:locally-linear-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.EdgeDisjointTriangles.card_edgeFinset_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "prop:locally-linear-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.Embedding",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
@@ -63307,6 +64208,84 @@
   "line": 601,
   "labels": [
    "prop:graph-homomorphism-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.FarFromTriangleFree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "def",
+  "line": 184,
+  "labels": [
+   "def:far-from-triangle-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.FarFromTriangleFree.cliqueFinset_nonempty",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "theorem",
+  "line": 281,
+  "labels": [
+   "prop:far-from-triangle-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.FarFromTriangleFree.le_card_cliqueFinset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "thm:triangle-removal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.FarFromTriangleFree.lt_half",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "lemma",
+  "line": 257,
+  "labels": [
+   "prop:far-from-triangle-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.FarFromTriangleFree.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "prop:far-from-triangle-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Free",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Copy.lean",
+  "kind": "abbrev",
+  "line": 372,
+  "labels": [
+   "def:extremal-number"
   ],
   "sha256": null,
   "group": 2,
@@ -63521,6 +64500,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.IsContained.extremalNumber_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsContained.of_extremalNumber_lt_card_edgeFinset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.IsContained.vertexCoverNum_le_vertexCoverNum",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
@@ -63625,6 +64630,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.IsExtremal",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "def:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsFiveWheelLike",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+  "kind": "structure",
+  "line": 124,
+  "labels": [
+   "def:five-wheel-like"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsFiveWheelLike.card_inter_lt_of_cliqueFree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+  "kind": "lemma",
+  "line": 204,
+  "labels": [
+   "prop:five-wheel-like-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsFiveWheelLike.minDegree_le_of_cliqueFree_fiveWheelLikeFree_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+  "kind": "lemma",
+  "line": 359,
+  "labels": [
+   "prop:five-wheel-like-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsFiveWheelLike.not_colorable_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+  "kind": "lemma",
+  "line": 171,
+  "labels": [
+   "prop:five-wheel-like-colouring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.IsIndepSet",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
@@ -63716,6 +64786,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.IsTuranMaximal",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "prop:extremal-graphs-multipartite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsTuranMaximal.card_parts",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "prop:extremal-graphs-multipartite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsTuranMaximal.degree_eq_of_not_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "lemma",
+  "line": 116,
+  "labels": [
+   "prop:extremal-graphs-multipartite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsTuranMaximal.equivalence_not_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:extremal-graphs-multipartite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsTuranMaximal.isEquipartition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:extremal-graphs-multipartite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsTuranMaximal.not_adj_trans",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "prop:extremal-graphs-multipartite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.IsTutteViolator",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Tutte.lean",
@@ -63723,6 +64871,45 @@
   "line": 34,
   "labels": [
    "thm:tutte"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsUniform",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:uniform-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsUniform.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:uniform-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsUniform.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:uniform-pair"
   ],
   "sha256": null,
   "group": 2,
@@ -63827,6 +65014,32 @@
   "line": 383,
   "labels": [
    "def:locally-finite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.LocallyLinear",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:locally-linear-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.LocallyLinear.card_edgeFinset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "lemma",
+  "line": 158,
+  "labels": [
+   "prop:locally-linear-graph"
   ],
   "sha256": null,
   "group": 2,
@@ -64395,6 +65608,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.antitoneOn_extremalNumber_div_choose_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "prop:extremal-number-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.card_connectedComponent_eq_one_iff",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
@@ -64408,6 +65634,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.card_edgeFinset_completeEquipartiteGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "prop:complete-equipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.card_edgeFinset_deleteIncidenceSet_le_extremalNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.card_edgeFinset_eq_extremalNumber_top_iff_nonempty_iso_turanGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "thm:turan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.card_edgeFinset_le_card_choose_two",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
@@ -64415,6 +65680,32 @@
   "line": 145,
   "labels": [
    "prop:maximal-number-of-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.card_edgeFinset_le_extremalNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.card_edgeFinset_replaceVertex_of_not_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Operations.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "lem:vertex-duplication"
   ],
   "sha256": null,
   "group": 2,
@@ -64772,6 +66063,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.colorable_iff_isCompleteMultipartite_of_maximal_cliqueFree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "prop:five-wheel-like-colouring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.colorable_of_cliqueFree_lt_minDegree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "thm:andrasfai-erdos-sos"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.compl_adj",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
@@ -64779,6 +66096,58 @@
   "line": 249,
   "labels": [
    "def:graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.completeEquipartiteGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+  "kind": "abbrev",
+  "line": 221,
+  "labels": [
+   "def:complete-equipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.completeEquipartiteGraph.turanGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+  "kind": "def",
+  "line": 240,
+  "labels": [
+   "prop:complete-equipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.completeEquipartiteGraph_colorable",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:complete-equipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.completeEquipartiteGraph_isContained_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+  "kind": "theorem",
+  "line": 469,
+  "labels": [
+   "def:complete-equipartite-graph"
   ],
   "sha256": null,
   "group": 2,
@@ -64902,6 +66271,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.degree_completeEquipartiteGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "prop:complete-equipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.degree_le_of_le",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
@@ -64974,6 +66356,58 @@
   "line": 144,
   "labels": [
    "def:subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edgeDensity",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+  "kind": "def",
+  "line": 282,
+  "labels": [
+   "def:edge-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edgeDensity_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+  "kind": "theorem",
+  "line": 375,
+  "labels": [
+   "prop:edge-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edgeDensity_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "prop:edge-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edgeDensity_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+  "kind": "theorem",
+  "line": 352,
+  "labels": [
+   "prop:edge-density"
   ],
   "sha256": null,
   "group": 2,
@@ -65188,6 +66622,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.eventually_completeEquipartiteGraph_isContained_of_minDegree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/ErdosStoneSimonovits.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "thm:erdos-stone-minimum-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.eventually_isContained_of_card_edgeFinset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:turan-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.exists_isAcyclic_reachable_eq_le_of_le_of_isAcyclic",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
@@ -65208,6 +66668,32 @@
   "line": 506,
   "labels": [
    "cor:tree-number-of-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.exists_isExtremal_iff_exists",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.exists_isFiveWheelLike_of_maximal_cliqueFree_not_isCompleteMultipartite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "prop:five-wheel-like-existence"
   ],
   "sha256": null,
   "group": 2,
@@ -65247,6 +66733,71 @@
   "line": 159,
   "labels": [
    "cor:odd-degree-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.extremalNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.extremalNumber_congr_right",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "prop:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.extremalNumber_le_choose_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "prop:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.extremalNumber_top",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "thm:turan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.farFromTriangleFree_of_disjoint_triangles",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "lemma",
+  "line": 237,
+  "labels": [
+   "prop:far-from-triangle-free"
   ],
   "sha256": null,
   "group": 2,
@@ -65338,6 +66889,19 @@
   "line": 647,
   "labels": [
    "prop:connected-union"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.interedges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+  "kind": "def",
+  "line": 278,
+  "labels": [
+   "def:edge-density"
   ],
   "sha256": null,
   "group": 2,
@@ -65502,6 +67066,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.isContained_completeEquipartiteGraph_of_colorable",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "prop:complete-equipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.isContained_iff_exists_iso_subgraph",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Copy.lean",
@@ -65561,6 +67138,32 @@
   "line": 161,
   "labels": [
    "prop:edge-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isEquivalent_extremalNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:turan-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isGLB_turanDensity",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:turan-density"
   ],
   "sha256": null,
   "group": 2,
@@ -65671,6 +67274,46 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 292,
+  "labels": [
+   "cor:mantel",
+   "thm:turan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isUniform_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "prop:uniform-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isUniform_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "prop:uniform-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.isVertexCover_compl",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
@@ -65743,6 +67386,20 @@
   "line": 442,
   "labels": [
    "def:vertex-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.mul_turanNumber_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 420,
+  "labels": [
+   "cor:turan-bound",
+   "prop:turan-number"
   ],
   "sha256": null,
   "group": 2,
@@ -65880,6 +67537,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.regularityReduced",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "def",
+  "line": 398,
+  "labels": [
+   "lem:reduced-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.regularityReduced_edges_card_aux",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "lem:reduced-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.replaceVertex",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Operations.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "lem:vertex-duplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.structure",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Graph.lean",
@@ -65906,6 +67602,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.tendsto_turanDensity",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "def:turan-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.three_le_egirth",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
@@ -65919,6 +67628,215 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.triangleRemovalBound",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "thm:triangle-removal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.triangleRemovalBound_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "thm:triangle-removal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.triangle_counting",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.lean",
+  "kind": "lemma",
+  "line": 152,
+  "labels": [
+   "thm:triangle-counting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.triangle_counting'",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "thm:triangle-counting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.triangle_removal",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+  "kind": "lemma",
+  "line": 162,
+  "labels": [
+   "thm:triangle-removal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanDensity",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:turan-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanDensity_le_extremalNumber_div_choose_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:turan-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanDensity_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:turan-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanDensity_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:turan-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "def:turan-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanGraph_cliqueFree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:turan-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanGraph_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:turan-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "abbrev",
+  "line": 331,
+  "labels": [
+   "def:turan-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanNumber_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "prop:turan-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanNumber_three",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "lemma",
+  "line": 412,
+  "labels": [
+   "prop:turan-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanNumber_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "lemma",
+  "line": 406,
+  "labels": [
+   "cor:mantel",
+   "prop:turan-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.tutte",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Tutte.lean",
@@ -65926,6 +67844,19 @@
   "line": 316,
   "labels": [
    "thm:tutte"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.two_mul_extremalNumber_le_zarankiewicz_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:zarankiewicz-number"
   ],
   "sha256": null,
   "group": 2,
@@ -65991,6 +67922,32 @@
   "line": 161,
   "labels": [
    "prop:vertex-cover-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.zarankiewicz",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean",
+  "kind": "def",
+  "line": 32,
+  "labels": [
+   "def:zarankiewicz-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.zarankiewicz_le_extremalNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:zarankiewicz-number"
   ],
   "sha256": null,
   "group": 2,
@@ -68228,6 +70185,111 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SzemerediRegularity.add_div_le_sum_sq_div_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "lem:mean-of-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.bound",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+  "kind": "def",
+  "line": 190,
+  "labels": [
+   "thm:szemeredi-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.card_increment",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:energy-increment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.energy_increment",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:energy-increment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.increment",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "prop:energy-increment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.increment_isEquipartition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:energy-increment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.initialBound",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+  "kind": "def",
+  "line": 167,
+  "labels": [
+   "thm:szemeredi-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.stepBound",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "prop:energy-increment",
+   "thm:szemeredi-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "T0Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -68700,6 +70762,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TendstoUniformly.lowerHemicontinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "theorem",
+  "line": 580,
+  "labels": [
+   "prop:set-valued-uniform-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TendstoUniformly.tendsto_of_eventually_tendsto",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
@@ -68720,6 +70795,19 @@
   "line": 222,
   "labels": [
    "thm:uniform-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TendstoUniformly.upperHemicontinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "theorem",
+  "line": 588,
+  "labels": [
+   "prop:set-valued-uniform-limits"
   ],
   "sha256": null,
   "group": 2,
@@ -69227,6 +71315,19 @@
   "line": 143,
   "labels": [
    "prop:haar-integral-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "TopologicalLattice",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "class",
+  "line": 57,
+  "labels": [
+   "def:topological-lattice"
   ],
   "sha256": null,
   "group": 2,
@@ -72929,6 +75030,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsLawson.isTopologicalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:lawson-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsLawson.toT1Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+  "kind": "instance",
+  "line": 229,
+  "labels": [
+   "prop:lawson-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsLower.toContinuousInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "instance",
+  "line": 514,
+  "labels": [
+   "prop:lower-topology-meet"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsOpenEmbedding",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Induced.lean",
@@ -73306,6 +75446,162 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsScott.closure_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 312,
+  "labels": [
+   "prop:scott-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScott.isClosed_iff_isLowerSet_and_dirSupClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 285,
+  "labels": [
+   "prop:scott-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScott.isOpen_iff_Iic_compl_or_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 350,
+  "labels": [
+   "prop:scott-topology-special"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScott.isOpen_iff_isUpperSet_and_dirSupInaccOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 276,
+  "labels": [
+   "prop:scott-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScott.isOpen_iff_scottContinuous_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 388,
+  "labels": [
+   "cor:scott-open-characteristic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScott.monotone_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 319,
+  "labels": [
+   "thm:scott-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScott.scottContinuousOn_iff_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 324,
+  "labels": [
+   "thm:scott-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScott.scott_eq_upper_of_completeLinearOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 368,
+  "labels": [
+   "prop:scott-topology-special"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScottHausdorff.closure_eq_setOfPred_isLUB",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:scott-hausdorff-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScottHausdorff.isClosed_iff_dirSupClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:scott-hausdorff-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScottHausdorff.isClosed_of_isUpperSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:scott-hausdorff-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScottHausdorff.isOpen_of_isLowerSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:scott-hausdorff-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsStrictMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
@@ -73341,6 +75637,253 @@
   "line": 117,
   "labels": [
    "prop:strict-map-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.closure_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "theorem",
+  "line": 418,
+  "labels": [
+   "prop:upper-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.continuous_iff_Iic",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "lemma",
+  "line": 426,
+  "labels": [
+   "prop:upper-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.isLowerSet_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "theorem",
+  "line": 406,
+  "labels": [
+   "prop:upper-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.isTopologicalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "theorem",
+  "line": 421,
+  "labels": [
+   "prop:upper-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.isTopologicalBasis_insert_univ_subbasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "lemma",
+  "line": 436,
+  "labels": [
+   "prop:upper-topology-linear-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.isTopologicalSpace_basis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "lemma",
+  "line": 450,
+  "labels": [
+   "prop:upper-topology-linear-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.isUpperSet_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "theorem",
+  "line": 403,
+  "labels": [
+   "prop:upper-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.tendsto_nhds_iff_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "theorem",
+  "line": 440,
+  "labels": [
+   "prop:upper-topology-linear-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.tendsto_nhds_iff_not_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "theorem",
+  "line": 409,
+  "labels": [
+   "prop:upper-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.toContinuousInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "instance",
+  "line": 528,
+  "labels": [
+   "prop:lower-topology-meet"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.closure_eq_lowerClosure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 251,
+  "labels": [
+   "prop:upper-set-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.closure_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 262,
+  "labels": [
+   "prop:upper-set-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.isClosed_iff_isLower",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 247,
+  "labels": [
+   "prop:upper-set-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.monotone_iff_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 297,
+  "labels": [
+   "prop:upper-set-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.monotone_to_upperTopology_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 310,
+  "labels": [
+   "prop:upper-set-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.specializes_iff_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 266,
+  "labels": [
+   "prop:topologies-given-specialisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.upperSet_le_upper",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 316,
+  "labels": [
+   "prop:topologies-given-specialisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.instIsLowerProd",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "instance",
+  "line": 474,
+  "labels": [
+   "prop:lower-topology-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.instIsUpperProd",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "instance",
+  "line": 493,
+  "labels": [
+   "prop:lower-topology-product"
   ],
   "sha256": null,
   "group": 2,
@@ -73472,6 +76015,175 @@
   "line": 53,
   "labels": [
    "thm:strict-map-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.isUpperSet_iff_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 283,
+  "labels": [
+   "prop:upper-set-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.lawson",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "def:lawson-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.lawsonClosed_iff_dirSupClosed_of_isLowerSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+  "kind": "lemma",
+  "line": 215,
+  "labels": [
+   "prop:lawson-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.lawsonOpen_iff_scottOpen_of_isUpperSet'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+  "kind": "lemma",
+  "line": 203,
+  "labels": [
+   "prop:lawson-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.lower",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:preorder-topologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.lowerSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "def:preorder-topologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.lower_inf_upper_eq_preorderTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "theorem",
+  "line": 467,
+  "labels": [
+   "prop:upper-topology-linear-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.scott",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "def",
+  "line": 247,
+  "labels": [
+   "def:scott-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.scottHausdorff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:lawson-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.scottHausdorff_le_lawson",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+  "kind": "lemma",
+  "line": 176,
+  "labels": [
+   "prop:scott-hausdorff-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.upper",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:preorder-topologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.upperSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "def:preorder-topologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.upperSet_le_scott",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 250,
+  "labels": [
+   "prop:scott-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -77094,6 +79806,162 @@
   "line": 128,
   "labels": [
    "prop:discrete-subgroups-half-plane"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHemicontinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "abbrev",
+  "line": 658,
+  "labels": [
+   "def:hemicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHemicontinuous.isClosed_domain",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 348,
+  "labels": [
+   "prop:hemicontinuous-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHemicontinuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "abbrev",
+  "line": 652,
+  "labels": [
+   "def:hemicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHemicontinuousAt.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "theorem",
+  "line": 942,
+  "labels": [
+   "prop:hemicontinuous-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHemicontinuousAt.inter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 291,
+  "labels": [
+   "prop:hemicontinuous-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHemicontinuousAt.isInducing_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 328,
+  "labels": [
+   "prop:hemicontinuous-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHemicontinuousAt.mem_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 385,
+  "labels": [
+   "prop:hemicontinuity-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHemicontinuousAt.of_sequences",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 364,
+  "labels": [
+   "prop:hemicontinuity-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperHemicontinuousAt.union",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 260,
+  "labels": [
+   "prop:hemicontinuous-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperSemicontinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "abbrev",
+  "line": 316,
+  "labels": [
+   "def:semicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperSemicontinuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "abbrev",
+  "line": 310,
+  "labels": [
+   "def:semicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UpperSemicontinuousOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+  "kind": "abbrev",
+  "line": 304,
+  "labels": [
+   "def:semicontinuous"
   ],
   "sha256": null,
   "group": 2,
@@ -81467,6 +84335,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "continuousAt_iff_lower_upperSemicontinuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 1280,
+  "labels": [
+   "prop:semicontinuity-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "continuousAt_iff_ultrafilter",
   "source": "mathlib",
   "file": "Mathlib/Topology/Ultrafilter.lean",
@@ -81942,6 +84823,19 @@
   "line": 768,
   "labels": [
    "prop:initial-topologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuous_iff_lower_upperSemicontinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 1291,
+  "labels": [
+   "prop:semicontinuity-criteria"
   ],
   "sha256": null,
   "group": 2,
@@ -83419,6 +86313,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_countable_lowerSemicontinuous_isLUB",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Lindelof.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "thm:semicontinuous-countable-subfamily"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_countable_union_perfect_of_isClosed",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
@@ -83427,6 +86334,19 @@
   "labels": [
    "thm:cantor-bendixson",
    "thm:cantor-bendixson-second-countable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_countable_upperSemicontinuous_isGLB",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Lindelof.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:semicontinuous-countable-subfamily"
   ],
   "sha256": null,
   "group": 2,
@@ -83564,6 +86484,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_isClopen_lower_of_not_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Priestley.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "prop:totally-order-disconnected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_isClopen_mem_of_isOpen",
   "source": "mathlib",
   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
@@ -83571,6 +86504,19 @@
   "line": 155,
   "labels": [
    "prop:zero-dimensional-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_isClopen_upper_or_lower_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Priestley.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:totally-order-disconnected"
   ],
   "sha256": null,
   "group": 2,
@@ -85428,6 +88374,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isClosedMap_iff_upperHemicontinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 117,
+  "labels": [
+   "prop:hemicontinuous-inverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClosedMap_snd_of_compactSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
@@ -86937,6 +89896,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isOpenMap_iff_lowerHemicontinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 146,
+  "labels": [
+   "prop:hemicontinuous-inverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isOpenMap_iff_nhds_le",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Basic.lean",
@@ -88338,13 +91310,131 @@
   "review": "Mathlib"
  },
  {
+  "decl": "lowerHemicontinuousAt_singleton_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 222,
+  "labels": [
+   "prop:hemicontinuity-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lowerHemicontinuous_iff_isClosed_preimage_Iic",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "prop:hemicontinuity-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lowerHemicontinuous_iff_isOpen_inter_nonempty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "prop:hemicontinuity-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lowerSemicontinuousAt_ciSup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 654,
+  "labels": [
+   "thm:semicontinuous-suprema"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lowerSemicontinuousAt_iSup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 661,
+  "labels": [
+   "thm:semicontinuous-suprema"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lowerSemicontinuousAt_iff_le_liminf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 282,
+  "labels": [
+   "prop:semicontinuity-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lowerSemicontinuousAt_tsum",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 713,
+  "labels": [
+   "thm:semicontinuous-suprema"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lowerSemicontinuous_iff_isClosed_epigraph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 353,
+  "labels": [
+   "prop:semicontinuity-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "lowerSemicontinuous_iff_isClosed_preimage",
   "source": "mathlib",
   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
   "kind": "theorem",
   "line": 232,
   "labels": [
-   "def:barrelled-space"
+   "def:barrelled-space",
+   "prop:semicontinuity-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lowerSemicontinuous_iff_isOpen_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "prop:semicontinuity-criteria"
   ],
   "sha256": null,
   "group": 2,
@@ -90739,6 +93829,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "sInfHom.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "lemma",
+  "line": 505,
+  "labels": [
+   "prop:upper-topology-suprema"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sSupHom.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "lemma",
+  "line": 524,
+  "labels": [
+   "prop:upper-topology-suprema"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "secondCountable_of_proper",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
@@ -91464,6 +94580,19 @@
   "line": 280,
   "labels": [
    "prop:implication-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "szemeredi_regularity",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "thm:szemeredi-regularity"
   ],
   "sha256": null,
   "group": 2,
@@ -92888,6 +96017,58 @@
   "line": 143,
   "labels": [
    "prop:suprema-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "upperHemicontinuousAt_iff_forall_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "def:hemicontinuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "upperHemicontinuousAt_singleton_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 182,
+  "labels": [
+   "prop:hemicontinuity-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "upperHemicontinuous_iff_isClosed_compl_preimage_Iic_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 110,
+  "labels": [
+   "prop:hemicontinuity-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "upperHemicontinuous_iff_isOpen_preimage_Iic",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "prop:hemicontinuity-criteria"
   ],
   "sha256": null,
   "group": 2,

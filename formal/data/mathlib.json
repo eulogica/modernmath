@@ -5381,6 +5381,14 @@
    "start": 314,
    "kind": "theorem"
   },
+  "Continuous.inf": {
+   "file": "Mathlib/Topology/Order/Lattice.lean",
+   "module": "Mathlib.Topology.Order.Lattice",
+   "line": 78,
+   "end": 80,
+   "start": 77,
+   "kind": "theorem"
+  },
   "Continuous.isClosedEmbedding": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
    "module": "Mathlib.Topology.Separation.Hausdorff",
@@ -5565,6 +5573,22 @@
    "start": 128,
    "kind": "theorem"
   },
+  "ContinuousAt.comp_lowerSemicontinuousAt": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 382,
+   "end": 385,
+   "start": 382,
+   "kind": "theorem"
+  },
+  "ContinuousAt.comp_lowerSemicontinuousAt_antitone": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 400,
+   "end": 403,
+   "start": 400,
+   "kind": "theorem"
+  },
   "ContinuousAt.continuousWithinAt": {
    "file": "Mathlib/Topology/ContinuousOn.lean",
    "module": "Mathlib.Topology.ContinuousOn",
@@ -5612,6 +5636,14 @@
    "end": 660,
    "start": 655,
    "kind": "theorem"
+  },
+  "ContinuousInf": {
+   "file": "Mathlib/Topology/Order/Lattice.lean",
+   "module": "Mathlib.Topology.Order.Lattice",
+   "line": 36,
+   "end": 38,
+   "start": 32,
+   "kind": "class"
   },
   "ContinuousLinearEquiv.ofBijective": {
    "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -7225,6 +7257,14 @@
    "start": 40,
    "kind": "class"
   },
+  "ContinuousSup": {
+   "file": "Mathlib/Topology/Order/Lattice.lean",
+   "module": "Mathlib.Topology.Order.Lattice",
+   "line": 45,
+   "end": 47,
+   "start": 40,
+   "kind": "class"
+  },
   "ContinuousWithinAt": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
    "module": "Mathlib.Topology.Defs.Filter",
@@ -8277,6 +8317,14 @@
    "end": 49,
    "start": 46,
    "kind": "theorem"
+  },
+  "DirectedOn": {
+   "file": "Mathlib/Order/Directed.lean",
+   "module": "Mathlib.Order.Directed",
+   "line": 51,
+   "end": 52,
+   "start": 49,
+   "kind": "def"
   },
   "DiscreteQuotient": {
    "file": "Mathlib/Topology/DiscreteQuotient.lean",
@@ -9504,6 +9552,14 @@
    "start": 175,
    "kind": "theorem"
   },
+  "Filter.Tendsto.sup_nhds": {
+   "file": "Mathlib/Topology/Order/Lattice.lean",
+   "module": "Mathlib.Topology.Order.Lattice",
+   "line": 94,
+   "end": 96,
+   "start": 93,
+   "kind": "lemma"
+  },
   "Filter.Tendsto.uniformContinuous_of_uniformEquicontinuous": {
    "file": "Mathlib/Topology/UniformSpace/Equicontinuity.lean",
    "module": "Mathlib.Topology.UniformSpace.Equicontinuity",
@@ -9814,6 +9870,142 @@
    "end": 76,
    "start": 68,
    "kind": "theorem"
+  },
+  "Finpartition.IsEquipartition": {
+   "file": "Mathlib/Order/Partition/Equipartition.lean",
+   "module": "Mathlib.Order.Partition.Equipartition",
+   "line": 39,
+   "end": 40,
+   "start": 38,
+   "kind": "def"
+  },
+  "Finpartition.IsEquipartition.card_large_parts_eq_mod": {
+   "file": "Mathlib/Order/Partition/Equipartition.lean",
+   "module": "Mathlib.Order.Partition.Equipartition",
+   "line": 83,
+   "end": 91,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "Finpartition.IsEquipartition.card_parts_eq_average": {
+   "file": "Mathlib/Order/Partition/Equipartition.lean",
+   "module": "Mathlib.Order.Partition.Equipartition",
+   "line": 56,
+   "end": 58,
+   "start": 56,
+   "kind": "theorem"
+  },
+  "Finpartition.IsUniform": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 238,
+   "end": 239,
+   "start": 236,
+   "kind": "def"
+  },
+  "Finpartition.IsUniform.mono": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 254,
+   "end": 255,
+   "start": 254,
+   "kind": "theorem"
+  },
+  "Finpartition.bot_isEquipartition": {
+   "file": "Mathlib/Order/Partition/Equipartition.lean",
+   "module": "Mathlib.Order.Partition.Equipartition",
+   "line": 161,
+   "end": 162,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "Finpartition.bot_isUniform": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 241,
+   "end": 244,
+   "start": 241,
+   "kind": "lemma"
+  },
+  "Finpartition.card_eq_of_mem_parts_equitabilise": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise",
+   "line": 155,
+   "end": 157,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "Finpartition.card_filter_equitabilise_big": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise",
+   "line": 164,
+   "end": 165,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "Finpartition.card_filter_equitabilise_small": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise",
+   "line": 167,
+   "end": 182,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "Finpartition.card_parts_equitabilise_subset_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise",
+   "line": 189,
+   "end": 191,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "Finpartition.energy": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Energy",
+   "line": 41,
+   "end": 42,
+   "start": 39,
+   "kind": "def"
+  },
+  "Finpartition.energy_le_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Energy",
+   "line": 47,
+   "end": 58,
+   "start": 47,
+   "kind": "theorem"
+  },
+  "Finpartition.energy_nonneg": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Energy",
+   "line": 44,
+   "end": 45,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "Finpartition.equitabilise": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise",
+   "line": 150,
+   "end": 151,
+   "start": 145,
+   "kind": "def"
+  },
+  "Finpartition.exists_equipartition_card_eq": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise",
+   "line": 196,
+   "end": 206,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "Finpartition.isUniform_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 246,
+   "end": 250,
+   "start": 246,
+   "kind": "lemma"
   },
   "Finset.Colex.IsInitSeg": {
    "file": "Mathlib/Combinatorics/Colex.lean",
@@ -15745,6 +15937,46 @@
    "start": 79,
    "kind": "class"
   },
+  "HasOpenCGraph": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 1053,
+   "end": 1053,
+   "start": 1051,
+   "kind": "abbrev"
+  },
+  "HasOpenCGraph.hasOpenLowerSections": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 1086,
+   "end": 1092,
+   "start": 1086,
+   "kind": "theorem"
+  },
+  "HasOpenLowerSections": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 974,
+   "end": 975,
+   "start": 971,
+   "kind": "abbrev"
+  },
+  "HasOpenLowerSections.exists_continuous_selection": {
+   "file": "Mathlib/Topology/Semicontinuity/Michael.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Michael",
+   "line": 67,
+   "end": 75,
+   "start": 64,
+   "kind": "lemma"
+  },
+  "HasOpenLowerSections.lowerHemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 1082,
+   "end": 1084,
+   "start": 1082,
+   "kind": "theorem"
+  },
   "HasSeparatingCover": {
    "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
    "module": "Mathlib.Topology.Separation.SeparatedNhds",
@@ -17656,6 +17888,14 @@
    "line": 151,
    "end": 152,
    "start": 150,
+   "kind": "theorem"
+  },
+  "IsClosed.upperSemicontinuous_indicator": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 773,
+   "end": 775,
+   "start": 773,
    "kind": "theorem"
   },
   "IsClosed.weaklyLocallyCompactSpace": {
@@ -19971,6 +20211,14 @@
    "line": 187,
    "end": 188,
    "start": 187,
+   "kind": "theorem"
+  },
+  "IsOpen.lowerSemicontinuous_indicator": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 125,
+   "end": 132,
+   "start": 125,
    "kind": "theorem"
   },
   "IsOpen.mono": {
@@ -23202,6 +23450,14 @@
    "start": 789,
    "kind": "abbrev"
   },
+  "LinearOrder.topologicalLattice": {
+   "file": "Mathlib/Topology/Order/Lattice.lean",
+   "module": "Mathlib.Topology.Order.Lattice",
+   "line": 66,
+   "end": 69,
+   "start": 65,
+   "kind": "instance"
+  },
   "LinearPMap": {
    "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
    "module": "Mathlib.LinearAlgebra.LinearPMap",
@@ -24373,6 +24629,70 @@
    "start": 75,
    "kind": "theorem"
   },
+  "LowerHemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 633,
+   "end": 634,
+   "start": 631,
+   "kind": "abbrev"
+  },
+  "LowerHemicontinuous.exists_continuous_selection": {
+   "file": "Mathlib/Topology/Semicontinuity/Michael.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Michael",
+   "line": 108,
+   "end": 162,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "LowerHemicontinuous.hasOpenCGraph_of_add_hasOpenCGraph": {
+   "file": "Mathlib/Topology/Semicontinuity/Michael.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Michael",
+   "line": 39,
+   "end": 54,
+   "start": 39,
+   "kind": "lemma"
+  },
+  "LowerHemicontinuous.inter_hasOpenCGraph": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 488,
+   "end": 499,
+   "start": 486,
+   "kind": "lemma"
+  },
+  "LowerHemicontinuousAt": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 628,
+   "end": 629,
+   "start": 626,
+   "kind": "abbrev"
+  },
+  "LowerHemicontinuousAt.comp": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 812,
+   "end": 815,
+   "start": 812,
+   "kind": "theorem"
+  },
+  "LowerHemicontinuousAt.exists_seq_tendsto": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 424,
+   "end": 445,
+   "start": 418,
+   "kind": "lemma"
+  },
+  "LowerHemicontinuousAt.of_sequences": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 405,
+   "end": 416,
+   "start": 401,
+   "kind": "lemma"
+  },
   "LowerSemicontinuous": {
    "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
    "module": "Mathlib.Topology.Semicontinuity.Defs",
@@ -24387,6 +24707,70 @@
    "line": 237,
    "end": 239,
    "start": 237,
+   "kind": "theorem"
+  },
+  "LowerSemicontinuousAt": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 286,
+   "end": 287,
+   "start": 283,
+   "kind": "abbrev"
+  },
+  "LowerSemicontinuousAt.add": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 526,
+   "end": 528,
+   "start": 523,
+   "kind": "theorem"
+  },
+  "LowerSemicontinuousAt.comp": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 431,
+   "end": 434,
+   "start": 431,
+   "kind": "theorem"
+  },
+  "LowerSemicontinuousAt.inf": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 612,
+   "end": 616,
+   "start": 612,
+   "kind": "theorem"
+  },
+  "LowerSemicontinuousAt.sup": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 589,
+   "end": 593,
+   "start": 589,
+   "kind": "theorem"
+  },
+  "LowerSemicontinuousOn": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 280,
+   "end": 281,
+   "start": 277,
+   "kind": "abbrev"
+  },
+  "LowerSemicontinuousOn.exists_isMinOn": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 77,
+   "end": 103,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "LowerSemicontinuousOn.isCompact_inter_preimage_Iic": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 308,
+   "end": 313,
+   "start": 307,
    "kind": "theorem"
   },
   "ManyOneDegree": {
@@ -30123,6 +30507,14 @@
    "start": 564,
    "kind": "instance"
   },
+  "OrderDual.topologicalLattice": {
+   "file": "Mathlib/Topology/Order/Lattice.lean",
+   "module": "Mathlib.Topology.Order.Lattice",
+   "line": 62,
+   "end": 63,
+   "start": 62,
+   "kind": "instance"
+  },
   "OrderHom.isGreatest_gfp": {
    "file": "Mathlib/Order/FixedPoints.lean",
    "module": "Mathlib.Order.FixedPoints",
@@ -34460,6 +34852,22 @@
    "start": 120,
    "kind": "theorem"
   },
+  "PriestleySpace": {
+   "file": "Mathlib/Topology/Order/Priestley.lean",
+   "module": "Mathlib.Topology.Order.Priestley",
+   "line": 41,
+   "end": 42,
+   "start": 39,
+   "kind": "class"
+  },
+  "PriestleySpace.toTotallySeparatedSpace": {
+   "file": "Mathlib/Topology/Order/Priestley.lean",
+   "module": "Mathlib.Topology.Order.Priestley",
+   "line": 73,
+   "end": 77,
+   "start": 72,
+   "kind": "instance"
+  },
   "Primcodable": {
    "file": "Mathlib/Computability/Primrec/Basic.lean",
    "module": "Mathlib.Computability.Primrec.Basic",
@@ -34515,6 +34923,78 @@
    "end": 763,
    "start": 750,
    "kind": "instance"
+  },
+  "PrimitiveSpectrum.OrderGenerates": {
+   "file": "Mathlib/Topology/Order/HullKernel.lean",
+   "module": "Mathlib.Topology.Order.HullKernel",
+   "line": 179,
+   "end": 179,
+   "start": 177,
+   "kind": "def"
+  },
+  "PrimitiveSpectrum.closedsGC_closureOperator": {
+   "file": "Mathlib/Topology/Order/HullKernel.lean",
+   "module": "Mathlib.Topology.Order.HullKernel",
+   "line": 207,
+   "end": 217,
+   "start": 207,
+   "kind": "lemma"
+  },
+  "PrimitiveSpectrum.gc": {
+   "file": "Mathlib/Topology/Order/HullKernel.lean",
+   "module": "Mathlib.Topology.Order.HullKernel",
+   "line": 167,
+   "end": 169,
+   "start": 165,
+   "kind": "theorem"
+  },
+  "PrimitiveSpectrum.hull": {
+   "file": "Mathlib/Topology/Order/HullKernel.lean",
+   "module": "Mathlib.Topology.Order.HullKernel",
+   "line": 70,
+   "end": 70,
+   "start": 69,
+   "kind": "abbrev"
+  },
+  "PrimitiveSpectrum.hull_inf": {
+   "file": "Mathlib/Topology/Order/HullKernel.lean",
+   "module": "Mathlib.Topology.Order.HullKernel",
+   "line": 76,
+   "end": 78,
+   "start": 74,
+   "kind": "lemma"
+  },
+  "PrimitiveSpectrum.hull_sSup": {
+   "file": "Mathlib/Topology/Order/HullKernel.lean",
+   "module": "Mathlib.Topology.Order.HullKernel",
+   "line": 141,
+   "end": 141,
+   "start": 141,
+   "kind": "lemma"
+  },
+  "PrimitiveSpectrum.isClosed_iff": {
+   "file": "Mathlib/Topology/Order/HullKernel.lean",
+   "module": "Mathlib.Topology.Order.HullKernel",
+   "line": 157,
+   "end": 159,
+   "start": 155,
+   "kind": "lemma"
+  },
+  "PrimitiveSpectrum.kernel": {
+   "file": "Mathlib/Topology/Order/HullKernel.lean",
+   "module": "Mathlib.Topology.Order.HullKernel",
+   "line": 162,
+   "end": 162,
+   "start": 161,
+   "kind": "abbrev"
+  },
+  "PrimitiveSpectrum.kernel_hull": {
+   "file": "Mathlib/Topology/Order/HullKernel.lean",
+   "module": "Mathlib.Topology.Order.HullKernel",
+   "line": 197,
+   "end": 199,
+   "start": 197,
+   "kind": "lemma"
   },
   "Primrec": {
    "file": "Mathlib/Computability/Primrec/Basic.lean",
@@ -36295,6 +36775,22 @@
    "start": 459,
    "kind": "theorem"
   },
+  "Rel.abs_edgeDensity_sub_edgeDensity_le_two_mul": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Density",
+   "line": 225,
+   "end": 236,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "Rel.card_interedges_finpartition": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Density",
+   "line": 158,
+   "end": 163,
+   "start": 158,
+   "kind": "theorem"
+  },
   "RelEmbedding.collapse": {
    "file": "Mathlib/Order/InitialSeg.lean",
    "module": "Mathlib.Order.InitialSeg",
@@ -36566,6 +37062,14 @@
    "end": 718,
    "start": 717,
    "kind": "theorem"
+  },
+  "ScottContinuous": {
+   "file": "Mathlib/Order/ScottContinuity.lean",
+   "module": "Mathlib.Order.ScottContinuity",
+   "line": 148,
+   "end": 149,
+   "start": 143,
+   "kind": "def"
   },
   "SecondCountableTopology": {
    "file": "Mathlib/Topology/Bases.lean",
@@ -38170,12 +38674,36 @@
    "start": 319,
    "kind": "theorem"
   },
+  "SimpleGraph.CliqueFree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Clique",
+   "line": 376,
+   "end": 377,
+   "start": 375,
+   "kind": "def"
+  },
   "SimpleGraph.CliqueFree.anti_isContained": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Clique",
    "line": 441,
    "end": 444,
    "start": 441,
+   "kind": "theorem"
+  },
+  "SimpleGraph.CliqueFree.card_edgeFinset_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 432,
+   "end": 439,
+   "start": 432,
+   "kind": "theorem"
+  },
+  "SimpleGraph.CliqueFree.replaceVertex": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Clique",
+   "line": 524,
+   "end": 544,
+   "start": 523,
    "kind": "theorem"
   },
   "SimpleGraph.Colorable": {
@@ -38241,6 +38769,14 @@
    "end": 122,
    "start": 121,
    "kind": "theorem"
+  },
+  "SimpleGraph.CompleteEquipartiteSubgraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite",
+   "line": 355,
+   "end": 363,
+   "start": 348,
+   "kind": "structure"
   },
   "SimpleGraph.Connected": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
@@ -38362,6 +38898,22 @@
    "start": 177,
    "kind": "def"
   },
+  "SimpleGraph.EdgeDisjointTriangles": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 45,
+   "end": 46,
+   "start": 44,
+   "kind": "def"
+  },
+  "SimpleGraph.EdgeDisjointTriangles.card_edgeFinset_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 143,
+   "end": 156,
+   "start": 143,
+   "kind": "lemma"
+  },
   "SimpleGraph.Embedding": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Maps",
@@ -38377,6 +38929,54 @@
    "end": 603,
    "start": 600,
    "kind": "def"
+  },
+  "SimpleGraph.FarFromTriangleFree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 184,
+   "end": 184,
+   "start": 182,
+   "kind": "def"
+  },
+  "SimpleGraph.FarFromTriangleFree.cliqueFinset_nonempty": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 281,
+   "end": 283,
+   "start": 281,
+   "kind": "theorem"
+  },
+  "SimpleGraph.FarFromTriangleFree.le_card_cliqueFinset": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Removal",
+   "line": 138,
+   "end": 158,
+   "start": 135,
+   "kind": "lemma"
+  },
+  "SimpleGraph.FarFromTriangleFree.lt_half": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 257,
+   "end": 264,
+   "start": 257,
+   "kind": "lemma"
+  },
+  "SimpleGraph.FarFromTriangleFree.mono": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 195,
+   "end": 196,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Free": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Copy.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Copy",
+   "line": 372,
+   "end": 372,
+   "start": 371,
+   "kind": "abbrev"
   },
   "SimpleGraph.Hom": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
@@ -38506,6 +39106,22 @@
    "start": 193,
    "kind": "theorem"
   },
+  "SimpleGraph.IsContained.extremalNumber_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 148,
+   "end": 153,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsContained.of_extremalNumber_lt_card_edgeFinset": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 109,
+   "end": 112,
+   "start": 108,
+   "kind": "theorem"
+  },
   "SimpleGraph.IsContained.vertexCoverNum_le_vertexCoverNum": {
    "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.VertexCover",
@@ -38570,6 +39186,46 @@
    "start": 55,
    "kind": "lemma"
   },
+  "SimpleGraph.IsExtremal": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 41,
+   "end": 42,
+   "start": 39,
+   "kind": "def"
+  },
+  "SimpleGraph.IsFiveWheelLike": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.FiveWheelLike",
+   "line": 124,
+   "end": 136,
+   "start": 115,
+   "kind": "structure"
+  },
+  "SimpleGraph.IsFiveWheelLike.card_inter_lt_of_cliqueFree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.FiveWheelLike",
+   "line": 204,
+   "end": 210,
+   "start": 204,
+   "kind": "lemma"
+  },
+  "SimpleGraph.IsFiveWheelLike.minDegree_le_of_cliqueFree_fiveWheelLikeFree_succ": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.FiveWheelLike",
+   "line": 359,
+   "end": 414,
+   "start": 355,
+   "kind": "lemma"
+  },
+  "SimpleGraph.IsFiveWheelLike.not_colorable_succ": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.FiveWheelLike",
+   "line": 171,
+   "end": 195,
+   "start": 168,
+   "kind": "lemma"
+  },
   "SimpleGraph.IsIndepSet": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Clique",
@@ -38632,6 +39288,54 @@
    "start": 535,
    "kind": "theorem"
   },
+  "SimpleGraph.IsTuranMaximal": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 56,
+   "end": 56,
+   "start": 54,
+   "kind": "def"
+  },
+  "SimpleGraph.IsTuranMaximal.card_parts": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 230,
+   "end": 248,
+   "start": 227,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsTuranMaximal.degree_eq_of_not_adj": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 116,
+   "end": 125,
+   "start": 115,
+   "kind": "lemma"
+  },
+  "SimpleGraph.IsTuranMaximal.equivalence_not_adj": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 160,
+   "end": 163,
+   "start": 159,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsTuranMaximal.isEquipartition": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 197,
+   "end": 215,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsTuranMaximal.not_adj_trans": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 128,
+   "end": 154,
+   "start": 127,
+   "kind": "lemma"
+  },
   "SimpleGraph.IsTutteViolator": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Tutte.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Tutte",
@@ -38639,6 +39343,30 @@
    "end": 35,
    "start": 33,
    "kind": "def"
+  },
+  "SimpleGraph.IsUniform": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 62,
+   "end": 64,
+   "start": 59,
+   "kind": "def"
+  },
+  "SimpleGraph.IsUniform.mono": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 69,
+   "end": 71,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsUniform.symm": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 80,
+   "end": 81,
+   "start": 80,
+   "kind": "theorem"
   },
   "SimpleGraph.IsVertexCover": {
    "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
@@ -38703,6 +39431,22 @@
    "end": 384,
    "start": 382,
    "kind": "abbrev"
+  },
+  "SimpleGraph.LocallyLinear": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 49,
+   "end": 50,
+   "start": 48,
+   "kind": "def"
+  },
+  "SimpleGraph.LocallyLinear.card_edgeFinset": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 158,
+   "end": 175,
+   "start": 158,
+   "kind": "lemma"
   },
   "SimpleGraph.Preconnected": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
@@ -39048,6 +39792,14 @@
    "start": 401,
    "kind": "theorem"
   },
+  "SimpleGraph.antitoneOn_extremalNumber_div_choose_two": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 46,
+   "end": 74,
+   "start": 46,
+   "kind": "lemma"
+  },
   "SimpleGraph.card_connectedComponent_eq_one_iff": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
@@ -39056,12 +39808,52 @@
    "start": 519,
    "kind": "theorem"
   },
+  "SimpleGraph.card_edgeFinset_completeEquipartiteGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite",
+   "line": 307,
+   "end": 316,
+   "start": 307,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_edgeFinset_deleteIncidenceSet_le_extremalNumber": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 187,
+   "end": 193,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_edgeFinset_eq_extremalNumber_top_iff_nonempty_iso_turanGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 322,
+   "end": 326,
+   "start": 318,
+   "kind": "theorem"
+  },
   "SimpleGraph.card_edgeFinset_le_card_choose_two": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
    "line": 145,
    "end": 148,
    "start": 144,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_edgeFinset_le_extremalNumber": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 103,
+   "end": 106,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_edgeFinset_replaceVertex_of_not_adj": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Operations.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Operations",
+   "line": 117,
+   "end": 126,
+   "start": 117,
    "kind": "theorem"
   },
   "SimpleGraph.card_edgeFinset_top_eq_card_choose_two": {
@@ -39280,12 +40072,60 @@
    "start": 306,
    "kind": "theorem"
   },
+  "SimpleGraph.colorable_iff_isCompleteMultipartite_of_maximal_cliqueFree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.FiveWheelLike",
+   "line": 238,
+   "end": 249,
+   "start": 237,
+   "kind": "theorem"
+  },
+  "SimpleGraph.colorable_of_cliqueFree_lt_minDegree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.FiveWheelLike",
+   "line": 424,
+   "end": 451,
+   "start": 418,
+   "kind": "theorem"
+  },
   "SimpleGraph.compl_adj": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
    "line": 249,
    "end": 250,
    "start": 248,
+   "kind": "theorem"
+  },
+  "SimpleGraph.completeEquipartiteGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite",
+   "line": 221,
+   "end": 222,
+   "start": 214,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.completeEquipartiteGraph.turanGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite",
+   "line": 240,
+   "end": 267,
+   "start": 236,
+   "kind": "def"
+  },
+  "SimpleGraph.completeEquipartiteGraph_colorable": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Coloring.Constructions",
+   "line": 143,
+   "end": 144,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "SimpleGraph.completeEquipartiteGraph_isContained_iff": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite",
+   "line": 469,
+   "end": 471,
+   "start": 467,
    "kind": "theorem"
   },
   "SimpleGraph.completeGraph": {
@@ -39363,6 +40203,14 @@
    "start": 299,
    "kind": "theorem"
   },
+  "SimpleGraph.degree_completeEquipartiteGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite",
+   "line": 302,
+   "end": 305,
+   "start": 302,
+   "kind": "theorem"
+  },
   "SimpleGraph.degree_le_of_le": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
@@ -39410,6 +40258,38 @@
    "end": 144,
    "start": 143,
    "kind": "def"
+  },
+  "SimpleGraph.edgeDensity": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Density",
+   "line": 282,
+   "end": 283,
+   "start": 281,
+   "kind": "def"
+  },
+  "SimpleGraph.edgeDensity_comm": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Density",
+   "line": 375,
+   "end": 377,
+   "start": 375,
+   "kind": "theorem"
+  },
+  "SimpleGraph.edgeDensity_le_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Density",
+   "line": 355,
+   "end": 356,
+   "start": 355,
+   "kind": "theorem"
+  },
+  "SimpleGraph.edgeDensity_nonneg": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Density",
+   "line": 352,
+   "end": 353,
+   "start": 352,
+   "kind": "theorem"
   },
   "SimpleGraph.edgeSet": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
@@ -39539,6 +40419,22 @@
    "start": 124,
    "kind": "theorem"
   },
+  "SimpleGraph.eventually_completeEquipartiteGraph_isContained_of_minDegree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/ErdosStoneSimonovits.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.ErdosStoneSimonovits",
+   "line": 180,
+   "end": 304,
+   "start": 176,
+   "kind": "theorem"
+  },
+  "SimpleGraph.eventually_isContained_of_card_edgeFinset": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 139,
+   "end": 158,
+   "start": 137,
+   "kind": "theorem"
+  },
   "SimpleGraph.exists_isAcyclic_reachable_eq_le_of_le_of_isAcyclic": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
@@ -39554,6 +40450,22 @@
    "end": 508,
    "start": 505,
    "kind": "theorem"
+  },
+  "SimpleGraph.exists_isExtremal_iff_exists": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 47,
+   "end": 55,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "SimpleGraph.exists_isFiveWheelLike_of_maximal_cliqueFree_not_isCompleteMultipartite": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.FiveWheelLike",
+   "line": 138,
+   "end": 144,
+   "start": 138,
+   "kind": "lemma"
   },
   "SimpleGraph.exists_isMatching_of_forall_ncard_le": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Hall.lean",
@@ -39585,6 +40497,46 @@
    "end": 168,
    "start": 159,
    "kind": "theorem"
+  },
+  "SimpleGraph.extremalNumber": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 78,
+   "end": 79,
+   "start": 74,
+   "kind": "def"
+  },
+  "SimpleGraph.extremalNumber_congr_right": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 172,
+   "end": 173,
+   "start": 171,
+   "kind": "theorem"
+  },
+  "SimpleGraph.extremalNumber_le_choose_two": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 196,
+   "end": 198,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "SimpleGraph.extremalNumber_top": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 311,
+   "end": 316,
+   "start": 310,
+   "kind": "theorem"
+  },
+  "SimpleGraph.farFromTriangleFree_of_disjoint_triangles": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 237,
+   "end": 246,
+   "start": 235,
+   "kind": "lemma"
   },
   "SimpleGraph.girth": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
@@ -39641,6 +40593,14 @@
    "end": 659,
    "start": 647,
    "kind": "lemma"
+  },
+  "SimpleGraph.interedges": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Density",
+   "line": 278,
+   "end": 279,
+   "start": 277,
+   "kind": "def"
   },
   "SimpleGraph.is3Clique_iff_exists_cycle_length_three": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
@@ -39738,6 +40698,14 @@
    "start": 924,
    "kind": "theorem"
   },
+  "SimpleGraph.isContained_completeEquipartiteGraph_of_colorable": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite",
+   "line": 322,
+   "end": 340,
+   "start": 320,
+   "kind": "theorem"
+  },
   "SimpleGraph.isContained_iff_exists_iso_subgraph": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Copy.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Copy",
@@ -39776,6 +40744,22 @@
    "line": 161,
    "end": 165,
    "start": 160,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isEquivalent_extremalNumber": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 126,
+   "end": 135,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isGLB_turanDensity": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 83,
+   "end": 93,
+   "start": 83,
    "kind": "theorem"
   },
   "SimpleGraph.isIndepSet_compl": {
@@ -39842,6 +40826,37 @@
    "start": 355,
    "kind": "lemma"
   },
+  "SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 292,
+   "end": 294,
+   "start": 290,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1047749",
+     "Turán's theorem"
+    ]
+   ]
+  },
+  "SimpleGraph.isUniform_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 89,
+   "end": 94,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "SimpleGraph.isUniform_singleton": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 103,
+   "end": 112,
+   "start": 103,
+   "kind": "lemma"
+  },
   "SimpleGraph.isVertexCover_compl": {
    "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.VertexCover",
@@ -39889,6 +40904,14 @@
    "end": 443,
    "start": 439,
    "kind": "def"
+  },
+  "SimpleGraph.mul_turanNumber_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 420,
+   "end": 430,
+   "start": 419,
+   "kind": "theorem"
   },
   "SimpleGraph.neighborSet": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
@@ -39970,6 +40993,30 @@
    "start": 171,
    "kind": "theorem"
   },
+  "SimpleGraph.regularityReduced": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 398,
+   "end": 404,
+   "start": 396,
+   "kind": "def"
+  },
+  "SimpleGraph.regularityReduced_edges_card_aux": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Removal",
+   "line": 109,
+   "end": 133,
+   "start": 109,
+   "kind": "lemma"
+  },
+  "SimpleGraph.replaceVertex": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Operations.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Operations",
+   "line": 43,
+   "end": 46,
+   "start": 41,
+   "kind": "def"
+  },
   "SimpleGraph.structure": {
    "file": "Mathlib/ModelTheory/Graph.lean",
    "module": "Mathlib.ModelTheory.Graph",
@@ -39986,12 +41033,148 @@
    "start": 99,
    "kind": "theorem"
   },
+  "SimpleGraph.tendsto_turanDensity": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 118,
+   "end": 122,
+   "start": 117,
+   "kind": "theorem"
+  },
   "SimpleGraph.three_le_egirth": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Girth",
    "line": 73,
    "end": 74,
    "start": 73,
+   "kind": "lemma"
+  },
+  "SimpleGraph.triangleRemovalBound": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Removal",
+   "line": 42,
+   "end": 43,
+   "start": 34,
+   "kind": "def"
+  },
+  "SimpleGraph.triangleRemovalBound_pos": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Removal",
+   "line": 45,
+   "end": 48,
+   "start": 45,
+   "kind": "lemma"
+  },
+  "SimpleGraph.triangle_counting": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Counting",
+   "line": 152,
+   "end": 164,
+   "start": 149,
+   "kind": "lemma"
+  },
+  "SimpleGraph.triangle_counting'": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Counting",
+   "line": 105,
+   "end": 135,
+   "start": 102,
+   "kind": "lemma"
+  },
+  "SimpleGraph.triangle_removal": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Removal",
+   "line": 162,
+   "end": 168,
+   "start": 160,
+   "kind": "lemma"
+  },
+  "SimpleGraph.turanDensity": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 80,
+   "end": 81,
+   "start": 76,
+   "kind": "def"
+  },
+  "SimpleGraph.turanDensity_le_extremalNumber_div_choose_two": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 100,
+   "end": 103,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "SimpleGraph.turanDensity_le_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 111,
+   "end": 115,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "SimpleGraph.turanDensity_nonneg": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 105,
+   "end": 109,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "SimpleGraph.turanGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 63,
+   "end": 63,
+   "start": 62,
+   "kind": "def"
+  },
+  "SimpleGraph.turanGraph_cliqueFree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 85,
+   "end": 91,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "SimpleGraph.turanGraph_eq_top": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 75,
+   "end": 83,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "SimpleGraph.turanNumber": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 331,
+   "end": 331,
+   "start": 330,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.turanNumber_eq": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 373,
+   "end": 404,
+   "start": 372,
+   "kind": "theorem"
+  },
+  "SimpleGraph.turanNumber_three": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 412,
+   "end": 417,
+   "start": 412,
+   "kind": "lemma"
+  },
+  "SimpleGraph.turanNumber_two": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 406,
+   "end": 410,
+   "start": 406,
    "kind": "lemma"
   },
   "SimpleGraph.tutte": {
@@ -40008,6 +41191,14 @@
      "Tutte theorem"
     ]
    ]
+  },
+  "SimpleGraph.two_mul_extremalNumber_le_zarankiewicz_symm": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Zarankiewicz",
+   "line": 133,
+   "end": 151,
+   "start": 132,
+   "kind": "theorem"
   },
   "SimpleGraph.vertexCoverNum": {
    "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
@@ -40047,6 +41238,22 @@
    "line": 161,
    "end": 179,
    "start": 160,
+   "kind": "theorem"
+  },
+  "SimpleGraph.zarankiewicz": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Zarankiewicz",
+   "line": 32,
+   "end": 35,
+   "start": 27,
+   "kind": "def"
+  },
+  "SimpleGraph.zarankiewicz_le_extremalNumber": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Zarankiewicz",
+   "line": 119,
+   "end": 130,
+   "start": 118,
    "kind": "theorem"
   },
   "Specializes": {
@@ -41418,6 +42625,70 @@
    "start": 215,
    "kind": "theorem"
   },
+  "SzemerediRegularity.add_div_le_sum_sq_div_card": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Bound",
+   "line": 213,
+   "end": 232,
+   "start": 213,
+   "kind": "theorem"
+  },
+  "SzemerediRegularity.bound": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Bound",
+   "line": 190,
+   "end": 192,
+   "start": 188,
+   "kind": "def"
+  },
+  "SzemerediRegularity.card_increment": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Increment",
+   "line": 66,
+   "end": 77,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "SzemerediRegularity.energy_increment": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Increment",
+   "line": 140,
+   "end": 183,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "SzemerediRegularity.increment": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Increment",
+   "line": 58,
+   "end": 59,
+   "start": 52,
+   "kind": "def"
+  },
+  "SzemerediRegularity.increment_isEquipartition": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Increment",
+   "line": 81,
+   "end": 86,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "SzemerediRegularity.initialBound": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Bound",
+   "line": 167,
+   "end": 168,
+   "start": 165,
+   "kind": "def"
+  },
+  "SzemerediRegularity.stepBound": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Bound",
+   "line": 42,
+   "end": 43,
+   "start": 40,
+   "kind": "def"
+  },
   "T0Space": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
    "module": "Mathlib.Topology.Separation.Basic",
@@ -41712,6 +42983,14 @@
    "start": 124,
    "kind": "theorem"
   },
+  "TendstoUniformly.lowerHemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 580,
+   "end": 583,
+   "start": 578,
+   "kind": "theorem"
+  },
   "TendstoUniformly.tendsto_of_eventually_tendsto": {
    "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
    "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
@@ -41726,6 +43005,14 @@
    "line": 222,
    "end": 226,
    "start": 221,
+   "kind": "theorem"
+  },
+  "TendstoUniformly.upperHemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 588,
+   "end": 593,
+   "start": 585,
    "kind": "theorem"
   },
   "TendstoUniformlyOn": {
@@ -42039,6 +43326,14 @@
    "end": 145,
    "start": 142,
    "kind": "theorem"
+  },
+  "TopologicalLattice": {
+   "file": "Mathlib/Topology/Order/Lattice.lean",
+   "module": "Mathlib.Topology.Order.Lattice",
+   "line": 57,
+   "end": 63,
+   "start": 54,
+   "kind": "class"
   },
   "TopologicalSpace": {
    "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -44317,6 +45612,30 @@
    "start": 369,
    "kind": "lemma"
   },
+  "Topology.IsLawson.isTopologicalBasis": {
+   "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+   "module": "Mathlib.Topology.Order.LawsonTopology",
+   "line": 89,
+   "end": 105,
+   "start": 89,
+   "kind": "theorem"
+  },
+  "Topology.IsLawson.toT1Space": {
+   "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+   "module": "Mathlib.Topology.Order.LawsonTopology",
+   "line": 229,
+   "end": 238,
+   "start": 227,
+   "kind": "instance"
+  },
+  "Topology.IsLower.toContinuousInf": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 514,
+   "end": 515,
+   "start": 513,
+   "kind": "instance"
+  },
   "Topology.IsOpenEmbedding": {
    "file": "Mathlib/Topology/Defs/Induced.lean",
    "module": "Mathlib.Topology.Defs.Induced",
@@ -44549,6 +45868,102 @@
    "start": 244,
    "kind": "lemma"
   },
+  "Topology.IsScott.closure_singleton": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 312,
+   "end": 315,
+   "start": 308,
+   "kind": "lemma"
+  },
+  "Topology.IsScott.isClosed_iff_isLowerSet_and_dirSupClosed": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 285,
+   "end": 288,
+   "start": 285,
+   "kind": "lemma"
+  },
+  "Topology.IsScott.isOpen_iff_Iic_compl_or_univ": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 350,
+   "end": 364,
+   "start": 350,
+   "kind": "lemma"
+  },
+  "Topology.IsScott.isOpen_iff_isUpperSet_and_dirSupInaccOn": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 276,
+   "end": 283,
+   "start": 276,
+   "kind": "lemma"
+  },
+  "Topology.IsScott.isOpen_iff_scottContinuous_mem": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 388,
+   "end": 391,
+   "start": 388,
+   "kind": "lemma"
+  },
+  "Topology.IsScott.monotone_of_continuous": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 319,
+   "end": 322,
+   "start": 319,
+   "kind": "lemma"
+  },
+  "Topology.IsScott.scottContinuousOn_iff_continuous": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 324,
+   "end": 342,
+   "start": 324,
+   "kind": "lemma"
+  },
+  "Topology.IsScott.scott_eq_upper_of_completeLinearOrder": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 368,
+   "end": 374,
+   "start": 366,
+   "kind": "lemma"
+  },
+  "Topology.IsScottHausdorff.closure_eq_setOfPred_isLUB": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 205,
+   "end": 209,
+   "start": 205,
+   "kind": "theorem"
+  },
+  "Topology.IsScottHausdorff.isClosed_iff_dirSupClosed": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 160,
+   "end": 161,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "Topology.IsScottHausdorff.isClosed_of_isUpperSet": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 149,
+   "end": 150,
+   "start": 149,
+   "kind": "theorem"
+  },
+  "Topology.IsScottHausdorff.isOpen_of_isLowerSet": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 146,
+   "end": 147,
+   "start": 146,
+   "kind": "theorem"
+  },
   "Topology.IsStrictMap": {
    "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
    "module": "Mathlib.Topology.Maps.Strict.Basic",
@@ -44572,6 +45987,158 @@
    "end": 117,
    "start": 116,
    "kind": "lemma"
+  },
+  "Topology.IsUpper.closure_singleton": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 418,
+   "end": 419,
+   "start": 413,
+   "kind": "theorem"
+  },
+  "Topology.IsUpper.continuous_iff_Iic": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 426,
+   "end": 428,
+   "start": 424,
+   "kind": "lemma"
+  },
+  "Topology.IsUpper.isLowerSet_of_isClosed": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 406,
+   "end": 407,
+   "start": 406,
+   "kind": "theorem"
+  },
+  "Topology.IsUpper.isTopologicalBasis": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 421,
+   "end": 422,
+   "start": 421,
+   "kind": "theorem"
+  },
+  "Topology.IsUpper.isTopologicalBasis_insert_univ_subbasis": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 436,
+   "end": 438,
+   "start": 436,
+   "kind": "lemma"
+  },
+  "Topology.IsUpper.isTopologicalSpace_basis": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 450,
+   "end": 451,
+   "start": 450,
+   "kind": "lemma"
+  },
+  "Topology.IsUpper.isUpperSet_of_isOpen": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 403,
+   "end": 404,
+   "start": 402,
+   "kind": "theorem"
+  },
+  "Topology.IsUpper.tendsto_nhds_iff_lt": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 440,
+   "end": 442,
+   "start": 440,
+   "kind": "theorem"
+  },
+  "Topology.IsUpper.tendsto_nhds_iff_not_le": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 409,
+   "end": 411,
+   "start": 409,
+   "kind": "theorem"
+  },
+  "Topology.IsUpper.toContinuousInf": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 528,
+   "end": 529,
+   "start": 527,
+   "kind": "instance"
+  },
+  "Topology.IsUpperSet.closure_eq_lowerClosure": {
+   "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+   "module": "Mathlib.Topology.Order.UpperLowerSetTopology",
+   "line": 251,
+   "end": 256,
+   "start": 251,
+   "kind": "lemma"
+  },
+  "Topology.IsUpperSet.closure_singleton": {
+   "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+   "module": "Mathlib.Topology.Order.UpperLowerSetTopology",
+   "line": 262,
+   "end": 264,
+   "start": 258,
+   "kind": "lemma"
+  },
+  "Topology.IsUpperSet.isClosed_iff_isLower": {
+   "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+   "module": "Mathlib.Topology.Order.UpperLowerSetTopology",
+   "line": 247,
+   "end": 249,
+   "start": 246,
+   "kind": "lemma"
+  },
+  "Topology.IsUpperSet.monotone_iff_continuous": {
+   "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+   "module": "Mathlib.Topology.Order.UpperLowerSetTopology",
+   "line": 297,
+   "end": 308,
+   "start": 297,
+   "kind": "lemma"
+  },
+  "Topology.IsUpperSet.monotone_to_upperTopology_continuous": {
+   "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+   "module": "Mathlib.Topology.Order.UpperLowerSetTopology",
+   "line": 310,
+   "end": 314,
+   "start": 310,
+   "kind": "lemma"
+  },
+  "Topology.IsUpperSet.specializes_iff_le": {
+   "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+   "module": "Mathlib.Topology.Order.UpperLowerSetTopology",
+   "line": 266,
+   "end": 267,
+   "start": 266,
+   "kind": "lemma"
+  },
+  "Topology.IsUpperSet.upperSet_le_upper": {
+   "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+   "module": "Mathlib.Topology.Order.UpperLowerSetTopology",
+   "line": 316,
+   "end": 319,
+   "start": 316,
+   "kind": "lemma"
+  },
+  "Topology.instIsLowerProd": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 474,
+   "end": 491,
+   "start": 474,
+   "kind": "instance"
+  },
+  "Topology.instIsUpperProd": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 493,
+   "end": 498,
+   "start": 493,
+   "kind": "instance"
   },
   "Topology.isEmbedding_iff_isStrictMap_injective": {
    "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
@@ -44651,6 +46218,110 @@
    "line": 53,
    "end": 55,
    "start": 53,
+   "kind": "lemma"
+  },
+  "Topology.isUpperSet_iff_nhds": {
+   "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+   "module": "Mathlib.Topology.Order.UpperLowerSetTopology",
+   "line": 283,
+   "end": 286,
+   "start": 283,
+   "kind": "lemma"
+  },
+  "Topology.lawson": {
+   "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+   "module": "Mathlib.Topology.Order.LawsonTopology",
+   "line": 67,
+   "end": 67,
+   "start": 63,
+   "kind": "def"
+  },
+  "Topology.lawsonClosed_iff_dirSupClosed_of_isLowerSet": {
+   "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+   "module": "Mathlib.Topology.Order.LawsonTopology",
+   "line": 215,
+   "end": 219,
+   "start": 214,
+   "kind": "lemma"
+  },
+  "Topology.lawsonOpen_iff_scottOpen_of_isUpperSet'": {
+   "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+   "module": "Mathlib.Topology.Order.LawsonTopology",
+   "line": 203,
+   "end": 206,
+   "start": 202,
+   "kind": "lemma"
+  },
+  "Topology.lower": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 65,
+   "end": 65,
+   "start": 60,
+   "kind": "def"
+  },
+  "Topology.lowerSet": {
+   "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+   "module": "Mathlib.Topology.Order.UpperLowerSetTopology",
+   "line": 74,
+   "end": 78,
+   "start": 70,
+   "kind": "def"
+  },
+  "Topology.lower_inf_upper_eq_preorderTopology": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 467,
+   "end": 470,
+   "start": 467,
+   "kind": "theorem"
+  },
+  "Topology.scott": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 247,
+   "end": 248,
+   "start": 243,
+   "kind": "def"
+  },
+  "Topology.scottHausdorff": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 80,
+   "end": 91,
+   "start": 72,
+   "kind": "def"
+  },
+  "Topology.scottHausdorff_le_lawson": {
+   "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+   "module": "Mathlib.Topology.Order.LawsonTopology",
+   "line": 176,
+   "end": 177,
+   "start": 176,
+   "kind": "lemma"
+  },
+  "Topology.upper": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 72,
+   "end": 72,
+   "start": 67,
+   "kind": "def"
+  },
+  "Topology.upperSet": {
+   "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+   "module": "Mathlib.Topology.Order.UpperLowerSetTopology",
+   "line": 64,
+   "end": 68,
+   "start": 60,
+   "kind": "def"
+  },
+  "Topology.upperSet_le_scott": {
+   "file": "Mathlib/Topology/Order/ScottTopology.lean",
+   "module": "Mathlib.Topology.Order.ScottTopology",
+   "line": 250,
+   "end": 250,
+   "start": 250,
    "kind": "lemma"
   },
   "TotallyBounded": {
@@ -46855,6 +48526,102 @@
    "end": 132,
    "start": 127,
    "kind": "instance"
+  },
+  "UpperHemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 658,
+   "end": 659,
+   "start": 655,
+   "kind": "abbrev"
+  },
+  "UpperHemicontinuous.isClosed_domain": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 348,
+   "end": 353,
+   "start": 344,
+   "kind": "lemma"
+  },
+  "UpperHemicontinuousAt": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 652,
+   "end": 653,
+   "start": 650,
+   "kind": "abbrev"
+  },
+  "UpperHemicontinuousAt.comp": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 942,
+   "end": 945,
+   "start": 942,
+   "kind": "theorem"
+  },
+  "UpperHemicontinuousAt.inter": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 291,
+   "end": 294,
+   "start": 289,
+   "kind": "lemma"
+  },
+  "UpperHemicontinuousAt.isInducing_comp": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 328,
+   "end": 332,
+   "start": 326,
+   "kind": "lemma"
+  },
+  "UpperHemicontinuousAt.mem_of_tendsto": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 385,
+   "end": 399,
+   "start": 379,
+   "kind": "lemma"
+  },
+  "UpperHemicontinuousAt.of_sequences": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 364,
+   "end": 377,
+   "start": 357,
+   "kind": "lemma"
+  },
+  "UpperHemicontinuousAt.union": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 260,
+   "end": 264,
+   "start": 259,
+   "kind": "lemma"
+  },
+  "UpperSemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 316,
+   "end": 317,
+   "start": 313,
+   "kind": "abbrev"
+  },
+  "UpperSemicontinuousAt": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 310,
+   "end": 311,
+   "start": 307,
+   "kind": "abbrev"
+  },
+  "UpperSemicontinuousOn": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 304,
+   "end": 305,
+   "start": 301,
+   "kind": "abbrev"
   },
   "WeakBilin": {
    "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean",
@@ -49554,6 +51321,14 @@
    "start": 174,
    "kind": "theorem"
   },
+  "continuousAt_iff_lower_upperSemicontinuousAt": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 1280,
+   "end": 1283,
+   "start": 1280,
+   "kind": "theorem"
+  },
   "continuousAt_iff_ultrafilter": {
    "file": "Mathlib/Topology/Ultrafilter.lean",
    "module": "Mathlib.Topology.Ultrafilter",
@@ -49848,6 +51623,14 @@
    "line": 768,
    "end": 770,
    "start": 768,
+   "kind": "theorem"
+  },
+  "continuous_iff_lower_upperSemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 1291,
+   "end": 1294,
+   "start": 1291,
    "kind": "theorem"
   },
   "continuous_iff_seqContinuous": {
@@ -50757,12 +52540,28 @@
     "Q1816967"
    ]
   },
+  "exists_countable_lowerSemicontinuous_isLUB": {
+   "file": "Mathlib/Topology/Semicontinuity/Lindelof.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Lindelof",
+   "line": 95,
+   "end": 98,
+   "start": 87,
+   "kind": "theorem"
+  },
   "exists_countable_union_perfect_of_isClosed": {
    "file": "Mathlib/Topology/Perfect.lean",
    "module": "Mathlib.Topology.Perfect",
    "line": 224,
    "end": 256,
    "start": 222,
+   "kind": "theorem"
+  },
+  "exists_countable_upperSemicontinuous_isGLB": {
+   "file": "Mathlib/Topology/Semicontinuity/Lindelof.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Lindelof",
+   "line": 58,
+   "end": 85,
+   "start": 50,
    "kind": "theorem"
   },
   "exists_disjoint_smul_of_isCompact": {
@@ -50855,12 +52654,28 @@
    "start": 23,
    "kind": "theorem"
   },
+  "exists_isClopen_lower_of_not_le": {
+   "file": "Mathlib/Topology/Order/Priestley.lean",
+   "module": "Mathlib.Topology.Order.Priestley",
+   "line": 54,
+   "end": 57,
+   "start": 54,
+   "kind": "theorem"
+  },
   "exists_isClopen_mem_of_isOpen": {
    "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
    "module": "Mathlib.Topology.InductiveDimension.Classes",
    "line": 155,
    "end": 157,
    "start": 155,
+   "kind": "theorem"
+  },
+  "exists_isClopen_upper_or_lower_of_ne": {
+   "file": "Mathlib/Topology/Order/Priestley.lean",
+   "module": "Mathlib.Topology.Order.Priestley",
+   "line": 65,
+   "end": 70,
+   "start": 65,
    "kind": "theorem"
   },
   "exists_isCompact_superset_iff": {
@@ -52049,6 +53864,14 @@
    "start": 599,
    "kind": "theorem"
   },
+  "isClosedMap_iff_upperHemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 117,
+   "end": 120,
+   "start": 117,
+   "kind": "lemma"
+  },
   "isClosedMap_snd_of_compactSpace": {
    "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
    "module": "Mathlib.Topology.Maps.Proper.Basic",
@@ -52976,6 +54799,14 @@
    "start": 514,
    "kind": "theorem"
   },
+  "isOpenMap_iff_lowerHemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 146,
+   "end": 149,
+   "start": 146,
+   "kind": "lemma"
+  },
   "isOpenMap_iff_nhds_le": {
    "file": "Mathlib/Topology/Maps/Basic.lean",
    "module": "Mathlib.Topology.Maps.Basic",
@@ -53846,12 +55677,84 @@
    "start": 206,
    "kind": "lemma"
   },
+  "lowerHemicontinuousAt_singleton_iff": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 222,
+   "end": 223,
+   "start": 221,
+   "kind": "lemma"
+  },
+  "lowerHemicontinuous_iff_isClosed_preimage_Iic": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 139,
+   "end": 144,
+   "start": 136,
+   "kind": "lemma"
+  },
+  "lowerHemicontinuous_iff_isOpen_inter_nonempty": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 122,
+   "end": 125,
+   "start": 122,
+   "kind": "lemma"
+  },
+  "lowerSemicontinuousAt_ciSup": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 654,
+   "end": 659,
+   "start": 654,
+   "kind": "theorem"
+  },
+  "lowerSemicontinuousAt_iSup": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 661,
+   "end": 663,
+   "start": 661,
+   "kind": "theorem"
+  },
+  "lowerSemicontinuousAt_iff_le_liminf": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 282,
+   "end": 285,
+   "start": 282,
+   "kind": "theorem"
+  },
+  "lowerSemicontinuousAt_tsum": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 713,
+   "end": 716,
+   "start": 713,
+   "kind": "theorem"
+  },
+  "lowerSemicontinuous_iff_isClosed_epigraph": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 353,
+   "end": 355,
+   "start": 353,
+   "kind": "theorem"
+  },
   "lowerSemicontinuous_iff_isClosed_preimage": {
    "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
    "module": "Mathlib.Topology.Semicontinuity.Basic",
    "line": 232,
    "end": 235,
    "start": 232,
+   "kind": "theorem"
+  },
+  "lowerSemicontinuous_iff_isOpen_preimage": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 175,
+   "end": 178,
+   "start": 175,
    "kind": "theorem"
   },
   "lp": {
@@ -55331,6 +57234,22 @@
    "start": 118,
    "kind": "theorem"
   },
+  "sInfHom.continuous": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 505,
+   "end": 511,
+   "start": 505,
+   "kind": "lemma"
+  },
+  "sSupHom.continuous": {
+   "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+   "module": "Mathlib.Topology.Order.LowerUpperTopology",
+   "line": 524,
+   "end": 525,
+   "start": 524,
+   "kind": "lemma"
+  },
   "secondCountable_of_proper": {
    "file": "Mathlib/Topology/MetricSpace/ProperSpace.lean",
    "module": "Mathlib.Topology.MetricSpace.ProperSpace",
@@ -55780,6 +57699,14 @@
    "line": 280,
    "end": 283,
    "start": 279,
+   "kind": "theorem"
+  },
+  "szemeredi_regularity": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Lemma",
+   "line": 76,
+   "end": 155,
+   "start": 74,
    "kind": "theorem"
   },
   "t0Space_iff_exists_isOpen_xor_mem": {
@@ -56673,6 +58600,38 @@
    "line": 143,
    "end": 144,
    "start": 142,
+   "kind": "lemma"
+  },
+  "upperHemicontinuousAt_iff_forall_isOpen": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 53,
+   "end": 56,
+   "start": 53,
+   "kind": "lemma"
+  },
+  "upperHemicontinuousAt_singleton_iff": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 182,
+   "end": 184,
+   "start": 181,
+   "kind": "lemma"
+  },
+  "upperHemicontinuous_iff_isClosed_compl_preimage_Iic_compl": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 110,
+   "end": 115,
+   "start": 107,
+   "kind": "lemma"
+  },
+  "upperHemicontinuous_iff_isOpen_preimage_Iic": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 99,
+   "end": 105,
+   "start": 96,
    "kind": "lemma"
   },
   "wellFounded_iff_isEmpty_descending_chain": {

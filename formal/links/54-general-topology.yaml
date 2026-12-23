@@ -5830,3 +5830,341 @@ prop:cadlag:
       The declarations are items (1), (2), and (4). Item (3), on the points of discontinuity, is not
       stated.
     checked: 2026-12-23
+
+def:semicontinuous:
+  - decl: [LowerSemicontinuousAt, UpperSemicontinuousAt, LowerSemicontinuous, UpperSemicontinuous, LowerSemicontinuousOn, UpperSemicontinuousOn]
+    match: definition
+    note: >-
+      Mathlib defines the notions for maps to a preordered set, and with Semicontinuous it has a
+      common form of them for a relation between the points of the space and the elements of a set.
+      LowerSemicontinuousOn is stated with the neighbourhood filters within the subset.
+    checked: 2026-12-23
+
+prop:semicontinuity-criteria:
+  - decl: [lowerSemicontinuous_iff_isOpen_preimage, lowerSemicontinuous_iff_isClosed_preimage, continuousAt_iff_lower_upperSemicontinuousAt, continuous_iff_lower_upperSemicontinuous, lowerSemicontinuous_iff_isClosed_epigraph, lowerSemicontinuousAt_iff_le_liminf]
+    match: same
+    note: >-
+      The declarations are items (1), (2), (3), and the first equivalence of item (4), in this order.
+      The other equivalence of item (4) is clear, because the limit inferior along the neighbourhood
+      filter of a point is at most the value at the point. Item (3) is stated for topologies on the
+      ordered set in which the sets of the elements that are at least a given one are closed.
+    checked: 2026-12-23
+
+prop:semicontinuous-indicator:
+  - decl: [IsOpen.lowerSemicontinuous_indicator, IsClosed.upperSemicontinuous_indicator]
+    match: partial
+    note: >-
+      The declarations show that the function is semicontinuous if the set is open or closed. They
+      allow every value that is at least 0 in place of the value 1. The converses are not stated.
+    checked: 2026-12-23
+
+prop:semicontinuous-composition:
+  - decl: [LowerSemicontinuousAt.comp, ContinuousAt.comp_lowerSemicontinuousAt, ContinuousAt.comp_lowerSemicontinuousAt_antitone]
+    match: partial
+    note: >-
+      The declarations are items (1), (2), and (3). In item (2) the outer map is continuous at the
+      point in question; that it is enough to assume lower semicontinuity is not stated.
+    checked: 2026-12-23
+
+prop:semicontinuous-operations:
+  - decl: [LowerSemicontinuousAt.sup, LowerSemicontinuousAt.inf, LowerSemicontinuousAt.add]
+    match: partial
+    note: >-
+      The declarations are items (1) and (2). The sum is treated for maps to linearly ordered
+      commutative monoids with a continuous addition. Item (3), on products, is not stated.
+    checked: 2026-12-23
+
+thm:semicontinuous-suprema:
+  - decl: [lowerSemicontinuousAt_iSup, lowerSemicontinuousAt_ciSup, lowerSemicontinuousAt_tsum]
+    match: partial
+    note: >-
+      Item (1) is stated for maps to complete linear orders, and for pointwise bounded families of
+      maps to conditionally complete linear orders. The last declaration is item (2).
+    checked: 2026-12-23
+
+thm:semicontinuous-minimum:
+  - decl: [LowerSemicontinuousOn.exists_isMinOn, LowerSemicontinuousOn.isCompact_inter_preimage_Iic]
+    match: same
+    note: >-
+      The declarations are items (1) and (2). LowerSemicontinuousOn.bddBelow_of_isCompact states
+      that the function is bounded below on the set.
+    checked: 2026-12-23
+
+thm:semicontinuous-countable-subfamily:
+  - decl: [exists_countable_lowerSemicontinuous_isLUB, exists_countable_upperSemicontinuous_isGLB]
+    match: partial
+    note: >-
+      The ordered set is densely ordered and separable in Mathlib, for a topology in which its order
+      is closed. The families are sets of maps, and the supremum is a least upper bound in the
+      ordered set of all maps. The second declaration is the dual result.
+    checked: 2026-12-23
+
+def:set-valued-map:
+  - decl: [HasOpenLowerSections, HasOpenCGraph]
+    match: definition
+    note: >-
+      A set-valued map is a map to the type of the subsets of the target. The declarations are the
+      maps with open lower sections and the maps with open graph. The upper inverse image of a set B
+      is the inverse image of Set.Iic B, and the lower one is written as a set of points. Graphs and
+      selections have no names.
+    checked: 2026-12-23
+
+def:hemicontinuous:
+  - decl: [UpperHemicontinuousAt, LowerHemicontinuousAt, UpperHemicontinuous, LowerHemicontinuous, upperHemicontinuousAt_iff_forall_isOpen]
+    match: definition
+    note: >-
+      In Mathlib the notions are cases of the semicontinuity of a relation. The last declaration is
+      the condition of this page for upper hemicontinuity; the definition is stated with
+      neighbourhoods of the set in place of open sets that contain it.
+    checked: 2026-12-23
+
+prop:hemicontinuity-criteria:
+  - decl: [upperHemicontinuous_iff_isOpen_preimage_Iic, upperHemicontinuous_iff_isClosed_compl_preimage_Iic_compl, lowerHemicontinuous_iff_isOpen_inter_nonempty, lowerHemicontinuous_iff_isClosed_preimage_Iic, upperHemicontinuousAt_singleton_iff, lowerHemicontinuousAt_singleton_iff]
+    match: partial
+    note: >-
+      The declarations are items (1), (2), and (3). Item (4), on the Vietoris topology, is not
+      stated.
+    checked: 2026-12-23
+
+prop:hemicontinuous-inverse:
+  - decl: [isClosedMap_iff_upperHemicontinuous, isOpenMap_iff_lowerHemicontinuous]
+    match: same
+    checked: 2026-12-23
+
+prop:hemicontinuous-operations:
+  - decl: [UpperHemicontinuousAt.comp, LowerHemicontinuousAt.comp, UpperHemicontinuousAt.union, UpperHemicontinuousAt.inter, UpperHemicontinuousAt.isInducing_comp, UpperHemicontinuous.isClosed_domain]
+    match: partial
+    note: >-
+      The declarations are item (1), the first claim of item (3), item (4), and the first claim of
+      item (5). The second claim of item (4) is the case of the inclusion of a closed subspace. The
+      composition of two set-valued maps, unions of lower hemicontinuous maps, and the second claim
+      of item (5) are not stated.
+    checked: 2026-12-23
+
+prop:hemicontinuity-limits:
+  - decl: [UpperHemicontinuousAt.mem_of_tendsto, UpperHemicontinuousAt.of_sequences, LowerHemicontinuousAt.of_sequences, LowerHemicontinuousAt.exists_seq_tendsto]
+    match: partial
+    note: >-
+      The first two declarations are items (1) and (2), the first one with limits along filters and
+      without the claim on the graph. The last two are the two directions of item (3). In the
+      criterion for lower hemicontinuity the points are in the values for all n, not only for all
+      sufficiently large ones.
+    checked: 2026-12-23
+
+prop:open-lower-sections:
+  - decl: [HasOpenCGraph.hasOpenLowerSections, HasOpenLowerSections.lowerHemicontinuous, LowerHemicontinuous.inter_hasOpenCGraph, LowerHemicontinuous.hasOpenCGraph_of_add_hasOpenCGraph]
+    match: same
+    note: >-
+      The declarations are item (1), the second claim of item (2), and item (3), which Mathlib states
+      for all topological groups, written additively. For the first claim of item (2) there are
+      HasOpenLowerSections.inter and HasOpenCGraph.inter.
+    checked: 2026-12-23
+
+prop:set-valued-uniform-limits:
+  - decl: [TendstoUniformly.lowerHemicontinuous, TendstoUniformly.upperHemicontinuous]
+    match: same
+    note: >-
+      Uniform convergence is taken for the Hausdorff uniformity on the set of the subsets of the
+      target, which is the condition of the proposition.
+    checked: 2026-12-23
+
+thm:selection-open-lower-sections:
+  - decl: [HasOpenLowerSections.exists_continuous_selection]
+    match: same
+    note: >-
+      The declaration is stated for real topological vector spaces. A complex one is also a real one.
+    checked: 2026-12-23
+
+thm:michael-selection:
+  - decl: [LowerHemicontinuous.exists_continuous_selection]
+    match: same
+    note: >-
+      Mathlib describes the Fréchet space as a complete first countable locally convex real
+      topological vector space, which need not be a Hausdorff space.
+    checked: 2026-12-23
+
+def:preorder-topologies:
+  - decl: [Topology.upperSet, Topology.lowerSet, Topology.upper, Topology.lower]
+    match: definition
+    note: >-
+      The declarations are the four topologies as values. Mathlib states its theorems for a topology
+      with a proof that it is one of them (the classes Topology.IsUpperSet, Topology.IsLowerSet,
+      Topology.IsUpper, and Topology.IsLower), and has type synonyms that carry them.
+    checked: 2026-12-23
+
+prop:upper-set-topology:
+  - decl: [Topology.IsUpperSet.isClosed_iff_isLower, Topology.IsUpperSet.closure_eq_lowerClosure, Topology.IsUpperSet.closure_singleton, Topology.isUpperSet_iff_nhds, Topology.IsUpperSet.monotone_iff_continuous, Topology.IsUpperSet.monotone_to_upperTopology_continuous]
+    match: same
+    note: >-
+      The first three declarations are item (1), and the other three are items (2), (3), and (4).
+      The duals for the lower set topology are in the namespace Topology.IsLowerSet.
+    checked: 2026-12-23
+
+prop:upper-topology:
+  - decl: [Topology.IsUpper.isTopologicalBasis, Topology.IsUpper.isUpperSet_of_isOpen, Topology.IsUpper.isLowerSet_of_isClosed, Topology.IsUpper.closure_singleton, Topology.IsUpper.tendsto_nhds_iff_not_le, Topology.IsUpper.continuous_iff_Iic]
+    match: same
+    note: >-
+      The first declaration is item (1), the next three are item (2), and the last two are items (3)
+      and (4). The duals for the lower topology are in the namespace Topology.IsLower.
+    checked: 2026-12-23
+
+prop:topologies-given-specialisation:
+  - decl: [Topology.IsUpperSet.upperSet_le_upper, Topology.IsUpperSet.specializes_iff_le]
+    match: partial
+    note: >-
+      The first declaration states that the upper set topology is finer than the upper topology, and
+      the second is condition (b) for the upper set topology. The characterisation of all topologies
+      with this property is not stated.
+    checked: 2026-12-23
+
+prop:upper-topology-linear-orders:
+  - decl: [Topology.IsUpper.isTopologicalBasis_insert_univ_subbasis, Topology.IsUpper.tendsto_nhds_iff_lt, Topology.IsUpper.isTopologicalSpace_basis, Topology.lower_inf_upper_eq_preorderTopology]
+    match: partial
+    note: >-
+      The declarations are items (1) to (4), in this order. The base in the first one consists of the
+      whole set and the complements of the sets of the elements that are at most a given one. Item
+      (5), on semicontinuous maps, is not stated.
+    checked: 2026-12-23
+
+prop:upper-topology-suprema:
+  - decl: [sSupHom.continuous, sInfHom.continuous]
+    match: same
+    note: >-
+      The maps are bundled maps of complete lattices that preserve all suprema, or all infima. The
+      second declaration is the dual statement for the lower topologies.
+    checked: 2026-12-23
+
+prop:lower-topology-product:
+  - decl: [Topology.instIsLowerProd, Topology.instIsUpperProd]
+    match: same
+    note: >-
+      The declarations are instances. They state that the product topology of two lower topologies on
+      preordered sets with least elements is the lower topology of the product, and the dual.
+    checked: 2026-12-23
+
+def:hull-kernel:
+  - decl: [PrimitiveSpectrum.hull, PrimitiveSpectrum.kernel, PrimitiveSpectrum.OrderGenerates]
+    match: definition
+    note: >-
+      Meet-prime elements are InfPrime in Mathlib. The hull is a subset of the type of the elements of
+      the given set, and it is defined for all sets of elements of a semilattice.
+    checked: 2026-12-23
+
+prop:hull-kernel-topology:
+  - decl: [PrimitiveSpectrum.hull_inf, PrimitiveSpectrum.hull_sSup, PrimitiveSpectrum.isClosed_iff, PrimitiveSpectrum.gc, PrimitiveSpectrum.closedsGC_closureOperator, PrimitiveSpectrum.kernel_hull]
+    match: partial
+    note: >-
+      The first two declarations are the main claims of item (1), the third is item (2), the fourth
+      and the fifth are item (3), and the last one is the first claim of item (4). The closure in item
+      (3) is stated with the closure operator of a Galois connection. The isomorphism in item (4) is
+      not stated.
+    checked: 2026-12-23
+
+def:scott-topology:
+  - decl: [DirectedOn, DirSupClosed, Topology.scott, ScottContinuous]
+    match: definition
+    note: >-
+      Mathlib defines the notions for preordered sets. DirectedOn does not include that the set is
+      nonempty, which is a separate hypothesis. The Scott topology is defined as the finest topology that
+      is coarser than the upper set topology and the Scott-Hausdorff topology, relative to a set of
+      directed sets; the page has the set of all of them. The description by open sets is
+      Topology.IsScott.isOpen_iff_isUpperSet_and_dirSupInaccOn.
+    checked: 2026-12-23
+
+prop:scott-topology:
+  - decl: [Topology.IsScott.isOpen_iff_isUpperSet_and_dirSupInaccOn, Topology.IsScott.isClosed_iff_isLowerSet_and_dirSupClosed, Topology.IsScott.closure_singleton, Topology.upperSet_le_scott]
+    match: partial
+    note: >-
+      The first two declarations are item (1), and the other two are the first claim of item (2) and the
+      comparison with the upper set topology. The other claims of item (2) and item (3) are not stated.
+    checked: 2026-12-23
+
+thm:scott-continuous:
+  - decl: [Topology.IsScott.scottContinuousOn_iff_continuous, Topology.IsScott.monotone_of_continuous]
+    match: general
+    note: >-
+      The first declaration is stated for preordered sets and relative to a set of directed sets that
+      contains all sets with two comparable points. For the set of all directed sets it is the theorem.
+    checked: 2026-12-23
+
+cor:scott-open-characteristic:
+  - decl: Topology.IsScott.isOpen_iff_scottContinuous_mem
+    match: same
+    note: >-
+      The two-point set is the type of propositions, and the map sends a point to the proposition that it
+      belongs to the set.
+    checked: 2026-12-23
+
+prop:scott-topology-special:
+  - decl: [Topology.IsScott.scott_eq_upper_of_completeLinearOrder, Topology.IsScott.isOpen_iff_Iic_compl_or_univ]
+    match: partial
+    note: >-
+      The declarations are item (2). Item (1) is not stated.
+    checked: 2026-12-23
+
+def:lawson-topology:
+  - decl: [Topology.scottHausdorff, Topology.lawson]
+    match: definition
+    note: >-
+      The Scott-Hausdorff topology is defined relative to a set of directed sets; the page has the set of
+      all of them.
+    checked: 2026-12-23
+
+prop:scott-hausdorff-topology:
+  - decl: [Topology.IsScottHausdorff.isClosed_iff_dirSupClosed, Topology.IsScottHausdorff.isOpen_of_isLowerSet, Topology.IsScottHausdorff.isClosed_of_isUpperSet, Topology.scottHausdorff_le_lawson, Topology.IsScottHausdorff.closure_eq_setOfPred_isLUB]
+    match: same
+    note: >-
+      The first declaration is item (1), the next two are the first claim of item (2), and the last two are
+      items (3) and (4). The second claim of item (2) is
+      Topology.IsScott.isOpen_iff_isUpperSet_and_scottHausdorff_open.
+    checked: 2026-12-23
+
+prop:lawson-topology:
+  - decl: [Topology.IsLawson.isTopologicalBasis, Topology.lawsonOpen_iff_scottOpen_of_isUpperSet', Topology.lawsonClosed_iff_dirSupClosed_of_isLowerSet, Topology.IsLawson.toT1Space]
+    match: partial
+    note: >-
+      The first declaration is item (1), the next two are item (2), and the last one is the second claim of
+      item (3). Item (4) is not stated.
+    checked: 2026-12-23
+
+def:priestley-space:
+  - decl: PriestleySpace
+    match: definition
+    note: >-
+      The class is the definition of totally order-disconnected spaces, for preorders. It does not include
+      compactness, which is a separate hypothesis in Mathlib.
+    checked: 2026-12-23
+
+prop:totally-order-disconnected:
+  - decl: [exists_isClopen_lower_of_not_le, exists_isClopen_upper_or_lower_of_ne, PriestleySpace.toTotallySeparatedSpace]
+    match: partial
+    note: >-
+      The first two declarations are item (1), and the third is the first claim of item (2). That the order
+      is closed, and item (3) on subspaces and products, are not stated.
+    checked: 2026-12-23
+
+def:topological-lattice:
+  - decl: [ContinuousInf, ContinuousSup, TopologicalLattice]
+    match: definition
+    note: >-
+      The first two classes assume only an operation on the space, so they include the topological
+      meet-semilattices and join-semilattices.
+    checked: 2026-12-23
+
+prop:topological-lattice-constructions:
+  - decl: [LinearOrder.topologicalLattice, OrderDual.topologicalLattice, Filter.Tendsto.sup_nhds, Continuous.inf]
+    match: partial
+    note: >-
+      The first two declarations are items (1) and (2), and the third is the dual of the first claim of item
+      (4), for joins; Mathlib generates the statement for meets from it. The fourth is the second claim of
+      item (4). Items (3) and (5) are not linked: Mathlib has the lattice of continuous maps, but no
+      statement on the topology of pointwise convergence on it.
+    checked: 2026-12-23
+
+prop:lower-topology-meet:
+  - decl: [Topology.IsLower.toContinuousInf, Topology.IsUpper.toContinuousInf]
+    match: partial
+    note: >-
+      The declarations are instances for complete lattices. The second one is the dual statement, for joins and
+      the upper topology.
+    checked: 2026-12-23

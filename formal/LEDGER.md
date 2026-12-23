@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 7022 | 93 | 0 | 7115 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 7266 | 93 | 0 | 7359 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -780,6 +780,7 @@ group.
 | `Continuous.image_connectedComponent_subset` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 608 | `prop:connected-components` | Mathlib |  |
 | `Continuous.image_derivedSet` | Mathlib | theorem | `Mathlib/Topology/DerivedSet.lean`, line 58 | `prop:derived-sets` | Mathlib |  |
 | `Continuous.image_pathComponent_subset` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 314 | `prop:path-components` | Mathlib |  |
+| `Continuous.inf` | Mathlib | theorem | `Mathlib/Topology/Order/Lattice.lean`, line 78 | `prop:topological-lattice-constructions` | Mathlib |  |
 | `Continuous.isClosedEmbedding` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 684 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `Continuous.isClosedMap` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 680 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `Continuous.isClosed_graph` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 507 | `prop:coincidence-set` | Mathlib |  |
@@ -803,12 +804,15 @@ group.
 | `Continuous.uniformContinuous_of_tendsto_cocompact` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 76 | `prop:uniform-continuity-compact` | Mathlib |  |
 | `ContinuousAt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 182 | `def:continuous-map` | Mathlib |  |
 | `ContinuousAt.comp` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 128 | `prop:continuous-composition` | Mathlib |  |
+| `ContinuousAt.comp_lowerSemicontinuousAt` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 382 | `prop:semicontinuous-composition` | Mathlib |  |
+| `ContinuousAt.comp_lowerSemicontinuousAt_antitone` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 400 | `prop:semicontinuous-composition` | Mathlib |  |
 | `ContinuousAt.continuousWithinAt` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 337 | `prop:relative-continuity` | Mathlib |  |
 | `ContinuousAt.eventuallyEq_nhds_iff_eventuallyEq_nhdsNE` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 665 | `prop:coincidence-set` | Mathlib |  |
 | `ContinuousAt.ne_iff_eventually_ne` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 645 | `prop:coincidence-set` | Mathlib |  |
 | `ContinuousAt.prodMap` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 363 | `prop:product-continuity` | Mathlib |  |
 | `ContinuousAt.tendsto` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 59 | `prop:continuity-at-point` | Mathlib |  |
 | `ContinuousConstSMul.secondCountableTopology` | Mathlib | theorem | `Mathlib/Topology/Algebra/ConstMulAction.lean`, line 658 | `prop:properly-discontinuous-quotient` | Mathlib |  |
+| `ContinuousInf` | Mathlib | class | `Mathlib/Topology/Order/Lattice.lean`, line 36 | `def:topological-lattice` | Mathlib |  |
 | `ContinuousLinearEquiv.ofBijective` | Mathlib | def | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 439 | `cor:inverse-mapping`, `prop:invertibility-criteria` | Mathlib |  |
 | `ContinuousLinearEquiv.toCompactConvergenceCLM` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/Montel.lean`, line 104 | `prop:montel-compact-convergence` | Mathlib |  |
 | `ContinuousLinearMap.HasLeftInverse` | Mathlib | def | `Mathlib/Analysis/Normed/Module/ContinuousInverse.lean`, line 85 | `def:one-sided-inverse` | Mathlib |  |
@@ -1008,6 +1012,7 @@ group.
 | `ContinuousOn.strictMonoOn_of_injOn_Icc'` | Mathlib | theorem | `Mathlib/Topology/Order/IntermediateValue.lean`, line 859 | `thm:injective-continuous-order` | Mathlib |  |
 | `ContinuousOn.union_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 885 | `prop:pasting` | Mathlib |  |
 | `ContinuousSMul` | Mathlib | class | `Mathlib/Topology/Algebra/MulAction.lean`, line 43 | `def:topological-vector-space` | Mathlib |  |
+| `ContinuousSup` | Mathlib | class | `Mathlib/Topology/Order/Lattice.lean`, line 45 | `def:topological-lattice` | Mathlib |  |
 | `ContinuousWithinAt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 188 | `def:relative-continuity` | Mathlib |  |
 | `ContinuousWithinAt.mono` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 242 | `prop:relative-continuity` | Mathlib |  |
 | `ContractingWith` | Mathlib | def | `Mathlib/Topology/MetricSpace/Contracting.lean`, line 42 | `def:contracting-map` | Mathlib |  |
@@ -1133,11 +1138,12 @@ group.
 | `Dioph.sub_dioph` | Mathlib | theorem | `Mathlib/NumberTheory/Dioph.lean`, line 586 | `prop:diophantine-arithmetic` | Mathlib |  |
 | `Dioph.union` | Mathlib | theorem | `Mathlib/NumberTheory/Dioph.lean`, line 339 | `prop:diophantine-closure` | Mathlib |  |
 | `Dioph.xn_dioph` | Mathlib | theorem | `Mathlib/NumberTheory/Dioph.lean`, line 678 | `cor:pell-diophantine` | Mathlib |  |
-| `DirSupClosed` | Mathlib | def | `Mathlib/Order/DirSupClosed.lean`, line 48 | `def:club-stationary` | Mathlib |  |
+| `DirSupClosed` | Mathlib | def | `Mathlib/Order/DirSupClosed.lean`, line 48 | `def:club-stationary`, `def:scott-topology` | Mathlib |  |
 | `DirectLimit.mk_eq_iSup_lift_mk` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/DirectLimit.lean`, line 62 | `prop:direct-limit-cardinality` | Mathlib |  |
 | `DirectLimit.mk_eq_of_forall_lift_mk_eq` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/DirectLimit.lean`, line 88 | `prop:direct-limit-cardinality` | Mathlib |  |
 | `DirectLimit.mk_le_of_aleph0_le` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/DirectLimit.lean`, line 53 | `prop:direct-limit-cardinality` | Mathlib |  |
 | `DirectLimit.mk_le_sum` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/DirectLimit.lean`, line 48 | `prop:direct-limit-cardinality` | Mathlib |  |
+| `DirectedOn` | Mathlib | def | `Mathlib/Order/Directed.lean`, line 51 | `def:scott-topology` | Mathlib |  |
 | `DiscreteQuotient` | Mathlib | structure | `Mathlib/Topology/DiscreteQuotient.lean`, line 77 | `def:discrete-quotient` | Mathlib |  |
 | `DiscreteQuotient.comap` | Mathlib | def | `Mathlib/Topology/DiscreteQuotient.lean`, line 178 | `prop:discrete-quotients` | Mathlib |  |
 | `DiscreteQuotient.eq_of_forall_proj_eq` | Mathlib | theorem | `Mathlib/Topology/DiscreteQuotient.lean`, line 329 | `thm:discrete-quotients-compact` | Mathlib |  |
@@ -1290,6 +1296,7 @@ group.
 | `Filter.Tendsto.isCompact_insert_range` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 641 | `prop:compact-sets` | Mathlib |  |
 | `Filter.Tendsto.limsup_eq` | Mathlib | theorem | `Mathlib/Topology/Order/LiminfLimsup.lean`, line 160 | `thm:limsup-cluster-points` | Mathlib |  |
 | `Filter.Tendsto.mapClusterPt` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 175 | `prop:map-limits` | Mathlib |  |
+| `Filter.Tendsto.sup_nhds` | Mathlib | lemma | `Mathlib/Topology/Order/Lattice.lean`, line 94 | `prop:topological-lattice-constructions` | Mathlib |  |
 | `Filter.Tendsto.uniformContinuous_of_uniformEquicontinuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 955 | `thm:equicontinuous-closure` | Mathlib |  |
 | `Filter.atTop` | Mathlib | def | `Mathlib/Order/Filter/AtTopBot/Defs.lean`, line 43 | `def:filter-convergence` | Mathlib |  |
 | `Filter.codiscrete` | Mathlib | def | `Mathlib/Topology/DiscreteSubset.lean`, line 413 | `def:codiscrete-set` | Mathlib |  |
@@ -1328,6 +1335,23 @@ group.
 | `FiniteDimensional.of_isCompact_closedBall₀` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/FiniteDimension.lean`, line 474 | `thm:riesz-compact-ball` | Mathlib |  |
 | `FiniteDimensional.proper` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/FiniteDimension.lean`, line 552 | `thm:riesz-compact-ball` | Mathlib |  |
 | `FiniteDimensional.proper_rclike` | Mathlib | theorem | `Mathlib/Analysis/RCLike/Lemmas.lean`, line 72 | `thm:heine-borel` | Mathlib |  |
+| `Finpartition.IsEquipartition` | Mathlib | def | `Mathlib/Order/Partition/Equipartition.lean`, line 39 | `def:uniform-partition` | Mathlib |  |
+| `Finpartition.IsEquipartition.card_large_parts_eq_mod` | Mathlib | theorem | `Mathlib/Order/Partition/Equipartition.lean`, line 83 | `prop:uniform-partition` | Mathlib |  |
+| `Finpartition.IsEquipartition.card_parts_eq_average` | Mathlib | theorem | `Mathlib/Order/Partition/Equipartition.lean`, line 56 | `prop:uniform-partition` | Mathlib |  |
+| `Finpartition.IsUniform` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean`, line 238 | `def:uniform-partition` | Mathlib |  |
+| `Finpartition.IsUniform.mono` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean`, line 254 | `prop:uniform-partition` | Mathlib |  |
+| `Finpartition.bot_isEquipartition` | Mathlib | theorem | `Mathlib/Order/Partition/Equipartition.lean`, line 161 | `prop:uniform-partition` | Mathlib |  |
+| `Finpartition.bot_isUniform` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean`, line 241 | `prop:uniform-partition` | Mathlib |  |
+| `Finpartition.card_eq_of_mem_parts_equitabilise` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean`, line 155 | `lem:equitable-refinement` | Mathlib |  |
+| `Finpartition.card_filter_equitabilise_big` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean`, line 164 | `lem:equitable-refinement` | Mathlib |  |
+| `Finpartition.card_filter_equitabilise_small` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean`, line 167 | `lem:equitable-refinement` | Mathlib |  |
+| `Finpartition.card_parts_equitabilise_subset_le` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean`, line 189 | `lem:equitable-refinement` | Mathlib |  |
+| `Finpartition.energy` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean`, line 41 | `def:partition-energy` | Mathlib |  |
+| `Finpartition.energy_le_one` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean`, line 47 | `prop:partition-energy` | Mathlib |  |
+| `Finpartition.energy_nonneg` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean`, line 44 | `prop:partition-energy` | Mathlib |  |
+| `Finpartition.equitabilise` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean`, line 150 | `lem:equitable-refinement` | Mathlib |  |
+| `Finpartition.exists_equipartition_card_eq` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean`, line 196 | `prop:uniform-partition` | Mathlib |  |
+| `Finpartition.isUniform_one` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean`, line 246 | `prop:uniform-partition` | Mathlib |  |
 | `Finset.Colex.IsInitSeg` | Mathlib | def | `Mathlib/Combinatorics/Colex.lean`, line 420 | `def:initial-segment` | Mathlib |  |
 | `Finset.Colex.IsInitSeg.shadow` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/KruskalKatona.lean`, line 106 | `prop:shadow-initial-segment` | Mathlib |  |
 | `Finset.Colex.IsInitSeg.total` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 428 | `prop:initial-segments` | Mathlib |  |
@@ -2061,6 +2085,11 @@ group.
 | `HasCompactMulSupport.uniformContinuous_of_continuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 93 | `prop:uniform-continuity-compact` | Mathlib |  |
 | `HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 510 | `prop:one-compact-neighbourhood` | Mathlib |  |
 | `HasCountableSeparatingOn` | Mathlib | class | `Mathlib/Order/Filter/CountableSeparatingOn.lean`, line 87 | `def:countably-generated` | Mathlib |  |
+| `HasOpenCGraph` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 1053 | `def:set-valued-map` | Mathlib |  |
+| `HasOpenCGraph.hasOpenLowerSections` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 1086 | `prop:open-lower-sections` | Mathlib |  |
+| `HasOpenLowerSections` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 974 | `def:set-valued-map` | Mathlib |  |
+| `HasOpenLowerSections.exists_continuous_selection` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Michael.lean`, line 67 | `thm:selection-open-lower-sections` | Mathlib |  |
+| `HasOpenLowerSections.lowerHemicontinuous` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 1082 | `prop:open-lower-sections` | Mathlib |  |
 | `HasSeparatingCover` | Mathlib | def | `Mathlib/Topology/Separation/SeparatedNhds.lean`, line 57 | `lem:separating-sequences` | Mathlib |  |
 | `HereditarilyLindelof.to_Lindelof` | Mathlib | instance | `Mathlib/Topology/Compactness/Lindelof.lean`, line 715 | `prop:hereditarily-lindelof` | Mathlib |  |
 | `HereditarilyLindelofSpace` | Mathlib | class | `Mathlib/Topology/Compactness/Lindelof.lean`, line 705 | `def:lindelof` | Mathlib |  |
@@ -2296,6 +2325,7 @@ group.
 | `IsClosed.two_pow_mk_le_two_pow_mk_dense` | Mathlib | theorem | `Mathlib/Topology/Separation/NotNormal.lean`, line 33 | `thm:jones-lemma` | Mathlib |  |
 | `IsClosed.two_pow_mk_lt_continuum` | Mathlib | theorem | `Mathlib/Topology/Separation/NotNormal.lean`, line 61 | `thm:jones-lemma` | Mathlib |  |
 | `IsClosed.union` | Mathlib | theorem | `Mathlib/Topology/Basic.lean`, line 151 | `prop:open-closed-sets` | Mathlib |  |
+| `IsClosed.upperSemicontinuous_indicator` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 773 | `prop:semicontinuous-indicator` | Mathlib |  |
 | `IsClosed.weaklyLocallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 49 | `prop:locally-compact-constructions` | Mathlib |  |
 | `IsClosedMap` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 171 | `def:open-closed-map` | Mathlib |  |
 | `IsClosedMap.closure_image_eq_of_continuous` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 679 | `prop:open-map-criteria` | Mathlib |  |
@@ -2581,6 +2611,7 @@ group.
 | `IsOpen.locallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 239 | `prop:locally-compact-constructions` | Mathlib |  |
 | `IsOpen.locallyConnectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 149 | `prop:locally-connected-permanence` | Mathlib |  |
 | `IsOpen.locallyPathConnectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 187 | `prop:locally-path-connected-permanence` | Mathlib |  |
+| `IsOpen.lowerSemicontinuous_indicator` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 125 | `prop:semicontinuous-indicator` | Mathlib |  |
 | `IsOpen.mono` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 229 | `prop:finer-topology` | Mathlib |  |
 | `IsOpen.mul_left` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 98 | `prop:translations` | Mathlib |  |
 | `IsOpen.mul_right` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 124 | `prop:translations` | Mathlib |  |
@@ -2980,6 +3011,7 @@ group.
 | `LinearMap.weakBilin_withSeminorms` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WeakDual.lean`, line 215 | `prop:weak-topology` | Mathlib |  |
 | `LinearMap.zero_mem_polar` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Polar.lean`, line 75 | `prop:polar-properties` | Mathlib |  |
 | `LinearOrder.toBiheytingAlgebra` | Mathlib | abbrev | `Mathlib/Order/Heyting/Basic.lean`, line 792 | `prop:heyting-examples` | Mathlib |  |
+| `LinearOrder.topologicalLattice` | Mathlib | instance | `Mathlib/Topology/Order/Lattice.lean`, line 66 | `prop:topological-lattice-constructions` | Mathlib |  |
 | `LinearPMap` | Mathlib | structure | `Mathlib/LinearAlgebra/LinearPMap.lean`, line 40 | `def:partially-defined-operator` | Mathlib |  |
 | `LinearPMap.HasCore` | Mathlib | structure | `Mathlib/Topology/Algebra/Module/LinearPMap.lean`, line 141 | `def:core` | Mathlib |  |
 | `LinearPMap.IsClosable` | Mathlib | def | `Mathlib/Topology/Algebra/Module/LinearPMap.lean`, line 66 | `def:closed-operator` | Mathlib |  |
@@ -3126,8 +3158,24 @@ group.
 | `LocallyPathConnectedSpace` | Mathlib | class | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 64 | `def:locally-path-connected-space` | Mathlib |  |
 | `LocallyPathConnectedSpace.coinduced` | Mathlib | lemma | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 235 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `LocallyPathConnectedSpace.of_bases` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 75 | `prop:locally-path-connected-criteria` | Mathlib |  |
-| `LowerSemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 292 | `def:barrelled-space` | Mathlib |  |
+| `LowerHemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 633 | `def:hemicontinuous` | Mathlib |  |
+| `LowerHemicontinuous.exists_continuous_selection` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Michael.lean`, line 108 | `thm:michael-selection` | Mathlib |  |
+| `LowerHemicontinuous.hasOpenCGraph_of_add_hasOpenCGraph` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Michael.lean`, line 39 | `prop:open-lower-sections` | Mathlib |  |
+| `LowerHemicontinuous.inter_hasOpenCGraph` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 488 | `prop:open-lower-sections` | Mathlib |  |
+| `LowerHemicontinuousAt` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 628 | `def:hemicontinuous` | Mathlib |  |
+| `LowerHemicontinuousAt.comp` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 812 | `prop:hemicontinuous-operations` | Mathlib |  |
+| `LowerHemicontinuousAt.exists_seq_tendsto` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 424 | `prop:hemicontinuity-limits` | Mathlib |  |
+| `LowerHemicontinuousAt.of_sequences` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 405 | `prop:hemicontinuity-limits` | Mathlib |  |
+| `LowerSemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 292 | `def:barrelled-space`, `def:semicontinuous` | Mathlib |  |
 | `LowerSemicontinuous.isClosed_preimage` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 237 | `prop:barrels` | Mathlib |  |
+| `LowerSemicontinuousAt` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 286 | `def:semicontinuous` | Mathlib |  |
+| `LowerSemicontinuousAt.add` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 526 | `prop:semicontinuous-operations` | Mathlib |  |
+| `LowerSemicontinuousAt.comp` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 431 | `prop:semicontinuous-composition` | Mathlib |  |
+| `LowerSemicontinuousAt.inf` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 612 | `prop:semicontinuous-operations` | Mathlib |  |
+| `LowerSemicontinuousAt.sup` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 589 | `prop:semicontinuous-operations` | Mathlib |  |
+| `LowerSemicontinuousOn` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 280 | `def:semicontinuous` | Mathlib |  |
+| `LowerSemicontinuousOn.exists_isMinOn` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 77 | `thm:semicontinuous-minimum` | Mathlib |  |
+| `LowerSemicontinuousOn.isCompact_inter_preimage_Iic` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 308 | `thm:semicontinuous-minimum` | Mathlib |  |
 | `ManyOneDegree` | Mathlib | def | `Mathlib/Computability/Reduce.lean`, line 306 | `def:many-one-degree` | Mathlib |  |
 | `ManyOneDegree.add_le` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 415 | `thm:many-one-semilattice` | Mathlib |  |
 | `ManyOneDegree.add_of` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 405 | `def:many-one-join`, `thm:many-one-semilattice` | Mathlib |  |
@@ -3835,6 +3883,7 @@ group.
 | `Order.type_eq_of_isCofinal` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Enum.lean`, line 91 | `prop:club-enumeration` | Mathlib |  |
 | `OrderClosedTopology` | Mathlib | class | `Mathlib/Topology/Order/OrderClosed.lean`, line 88 | `def:closed-order` | Mathlib |  |
 | `OrderClosedTopology.to_t2Space` | Mathlib | instance | `Mathlib/Topology/Order/OrderClosed.lean`, line 565 | `prop:closed-order-criteria`, `prop:order-topology-separation` | Mathlib |  |
+| `OrderDual.topologicalLattice` | Mathlib | instance | `Mathlib/Topology/Order/Lattice.lean`, line 62 | `prop:topological-lattice-constructions` | Mathlib |  |
 | `OrderHom.isGreatest_gfp` | Mathlib | theorem | `Mathlib/Order/FixedPoints.lean`, line 123 | `thm:fixed-points-iteration` | Mathlib |  |
 | `OrderHom.isLeast_lfp` | Mathlib | theorem | `Mathlib/Order/FixedPoints.lean`, line 89 | `thm:fixed-points-iteration` | Mathlib |  |
 | `OrderHom.lfp` | Mathlib | def | `Mathlib/Order/FixedPoints.lean`, line 52 | `thm:fixed-points-iteration` | Mathlib |  |
@@ -4374,6 +4423,8 @@ group.
 | `Preperfect` | Mathlib | def | `Mathlib/Topology/Perfect.lean`, line 77 | `def:preperfect` | Mathlib |  |
 | `Preperfect.open_inter` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 114 | `prop:preperfect-basic` | Mathlib |  |
 | `Preperfect.perfect_closure` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 122 | `prop:preperfect-basic` | Mathlib |  |
+| `PriestleySpace` | Mathlib | class | `Mathlib/Topology/Order/Priestley.lean`, line 41 | `def:priestley-space` | Mathlib |  |
+| `PriestleySpace.toTotallySeparatedSpace` | Mathlib | instance | `Mathlib/Topology/Order/Priestley.lean`, line 73 | `prop:totally-order-disconnected` | Mathlib |  |
 | `Primcodable` | Mathlib | class | `Mathlib/Computability/Primrec/Basic.lean`, line 131 | `def:primitive-recursive` | Mathlib |  |
 | `Primcodable.list` | Mathlib | instance | `Mathlib/Computability/Primrec/List.lean`, line 108 | `def:standard-codings`, `prop:finite-sequences-primitive-recursive` | Mathlib |  |
 | `Primcodable.mem_range_encode` | Mathlib | theorem | `Mathlib/Computability/Primrec/Basic.lean`, line 829 | `def:primitive-recursive` | Mathlib |  |
@@ -4381,6 +4432,15 @@ group.
 | `Primcodable.prod` | Mathlib | instance | `Mathlib/Computability/Primrec/Basic.lean`, line 268 | `def:standard-codings`, `prop:standard-codings-products` | Mathlib |  |
 | `Primcodable.subtype` | Mathlib | def | `Mathlib/Computability/Primrec/Basic.lean`, line 809 | `def:standard-codings`, `prop:standard-codings-products` | Mathlib |  |
 | `Primcodable.sum` | Mathlib | instance | `Mathlib/Computability/Primrec/Basic.lean`, line 750 | `def:standard-codings`, `prop:standard-codings-products` | Mathlib |  |
+| `PrimitiveSpectrum.OrderGenerates` | Mathlib | def | `Mathlib/Topology/Order/HullKernel.lean`, line 179 | `def:hull-kernel` | Mathlib |  |
+| `PrimitiveSpectrum.closedsGC_closureOperator` | Mathlib | lemma | `Mathlib/Topology/Order/HullKernel.lean`, line 207 | `prop:hull-kernel-topology` | Mathlib |  |
+| `PrimitiveSpectrum.gc` | Mathlib | theorem | `Mathlib/Topology/Order/HullKernel.lean`, line 167 | `prop:hull-kernel-topology` | Mathlib |  |
+| `PrimitiveSpectrum.hull` | Mathlib | abbrev | `Mathlib/Topology/Order/HullKernel.lean`, line 70 | `def:hull-kernel` | Mathlib |  |
+| `PrimitiveSpectrum.hull_inf` | Mathlib | lemma | `Mathlib/Topology/Order/HullKernel.lean`, line 76 | `prop:hull-kernel-topology` | Mathlib |  |
+| `PrimitiveSpectrum.hull_sSup` | Mathlib | lemma | `Mathlib/Topology/Order/HullKernel.lean`, line 141 | `prop:hull-kernel-topology` | Mathlib |  |
+| `PrimitiveSpectrum.isClosed_iff` | Mathlib | lemma | `Mathlib/Topology/Order/HullKernel.lean`, line 157 | `prop:hull-kernel-topology` | Mathlib |  |
+| `PrimitiveSpectrum.kernel` | Mathlib | abbrev | `Mathlib/Topology/Order/HullKernel.lean`, line 162 | `def:hull-kernel` | Mathlib |  |
+| `PrimitiveSpectrum.kernel_hull` | Mathlib | lemma | `Mathlib/Topology/Order/HullKernel.lean`, line 197 | `prop:hull-kernel-topology` | Mathlib |  |
 | `Primrec` | Mathlib | def | `Mathlib/Computability/Primrec/Basic.lean`, line 174 | `def:primitive-recursive` | Mathlib |  |
 | `Primrec.comp` | Mathlib | theorem | `Mathlib/Computability/Primrec/Basic.lean`, line 215 | `prop:primitive-recursive-encoded` | Mathlib |  |
 | `Primrec.const` | Mathlib | theorem | `Mathlib/Computability/Primrec/Basic.lean`, line 208 | `prop:primitive-recursive-encoded` | Mathlib |  |
@@ -4603,6 +4663,8 @@ group.
 | `RegularSpace` | Mathlib | class | `Mathlib/Topology/Separation/Regular.lean`, line 79 | `def:regular-space` | Mathlib |  |
 | `RegularSpace.of_hasBasis` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 124 | `thm:regular-criteria` | Mathlib |  |
 | `RegularSpace.t3Space_iff_t0Space` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 459 | `prop:regular-hierarchy` | Mathlib |  |
+| `Rel.abs_edgeDensity_sub_edgeDensity_le_two_mul` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Density.lean`, line 225 | `prop:edge-density` | Mathlib |  |
+| `Rel.card_interedges_finpartition` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Density.lean`, line 158 | `prop:edge-density` | Mathlib |  |
 | `RelEmbedding.collapse` | Mathlib | def | `Mathlib/Order/InitialSeg.lean`, line 533 | `cor:embedded-well-orders` | Mathlib |  |
 | `RelEmbedding.isWellOrder` | Mathlib | theorem | `Mathlib/Order/RelIso/Basic.lean`, line 389 | `cor:embedded-well-orders` | Mathlib |  |
 | `Relation.CutExpand` | Mathlib | def | `Mathlib/Logic/Hydra.lean`, line 58 | `def:multiset-move` | Mathlib |  |
@@ -4637,6 +4699,7 @@ group.
 | `Relation.transGen_minimal` | Mathlib | lemma | `Mathlib/Logic/Relation.lean`, line 708 | `prop:relation-closures` | Mathlib |  |
 | `Relation.transGen_reflGen` | Mathlib | lemma | `Mathlib/Logic/Relation.lean`, line 787 | `prop:relation-closures` | Mathlib |  |
 | `Relation.transGen_swap` | Mathlib | theorem | `Mathlib/Logic/Relation.lean`, line 717 | `prop:relation-closures` | Mathlib |  |
+| `ScottContinuous` | Mathlib | def | `Mathlib/Order/ScottContinuity.lean`, line 148 | `def:scott-topology` | Mathlib |  |
 | `SecondCountableTopology` | Mathlib | class | `Mathlib/Topology/Bases.lean`, line 789 | `def:countability-axioms` | Mathlib |  |
 | `SecondCountableTopology.of_separableSpace_orderTopology` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 554 | `thm:order-topology-countability` | Mathlib |  |
 | `SecondCountableTopology.toHereditarilyLindelof` | Mathlib | instance | `Mathlib/Topology/Compactness/Lindelof.lean`, line 731 | `thm:second-countable-lindelof` | Mathlib |  |
@@ -4837,15 +4900,19 @@ group.
 | `Similar.trans` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Similarity.lean`, line 98 | `prop:congruent-families` | Mathlib |  |
 | `SimpleGraph` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 93 | `def:graph` | Mathlib |  |
 | `SimpleGraph.Adj.diff_dist_adj` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Metric.lean`, line 319 | `prop:graph-distance` | Mathlib |  |
+| `SimpleGraph.CliqueFree` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 376 | `def:maximal-clique-free-graph` | Mathlib |  |
 | `SimpleGraph.CliqueFree.anti_isContained` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 441 | `prop:clique-complete-subgraph` | Mathlib |  |
+| `SimpleGraph.CliqueFree.card_edgeFinset_le` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 432 | `cor:mantel`, `cor:turan-bound` | Mathlib |  |
+| `SimpleGraph.CliqueFree.replaceVertex` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 524 | `lem:vertex-duplication` | Mathlib |  |
 | `SimpleGraph.Colorable` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 161 | `def:graph-colouring` | Mathlib |  |
 | `SimpleGraph.Colorable.mono` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 271 | `prop:colouring-homomorphism` | Mathlib |  |
-| `SimpleGraph.Colorable.of_hom` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 286 | `prop:colouring-homomorphism` | Mathlib |  |
+| `SimpleGraph.Colorable.of_hom` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 286 | `prop:colouring-homomorphism`, `prop:complete-equipartite-graph` | Mathlib |  |
 | `SimpleGraph.Coloring` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 72 | `def:graph-colouring`, `prop:colouring-homomorphism` | Mathlib |  |
 | `SimpleGraph.Coloring.colorClass` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 97 | `def:graph-colouring` | Mathlib |  |
 | `SimpleGraph.Coloring.colorClasses_isPartition` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 104 | `prop:colour-classes` | Mathlib |  |
 | `SimpleGraph.Coloring.colorable` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 274 | `prop:colouring-homomorphism` | Mathlib |  |
 | `SimpleGraph.Coloring.isIndepSet_colorClass` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 121 | `prop:colour-classes` | Mathlib |  |
+| `SimpleGraph.CompleteEquipartiteSubgraph` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean`, line 355 | `def:complete-equipartite-graph` | Mathlib |  |
 | `SimpleGraph.Connected` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 359 | `def:connected-graph` | Mathlib |  |
 | `SimpleGraph.Connected.card_vert_le_card_edgeSet_add_one` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 468 | `cor:connected-number-of-edges` | Mathlib |  |
 | `SimpleGraph.Connected.exists_connected_induce_compl_singleton_of_finite_nontrivial` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 555 | `prop:connected-enumeration` | Mathlib |  |
@@ -4861,8 +4928,16 @@ group.
 | `SimpleGraph.ConnectedComponent.mem_supp_of_adj_mem_supp` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 707 | `prop:graph-components` | Mathlib |  |
 | `SimpleGraph.ConnectedComponent.supp` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 612 | `def:connected-graph` | Mathlib |  |
 | `SimpleGraph.Copy.isoToSubgraph` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Copy.lean`, line 178 | `prop:graph-homomorphism-image` | Mathlib |  |
+| `SimpleGraph.EdgeDisjointTriangles` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean`, line 45 | `def:locally-linear-graph` | Mathlib |  |
+| `SimpleGraph.EdgeDisjointTriangles.card_edgeFinset_le` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean`, line 143 | `prop:locally-linear-graph` | Mathlib |  |
 | `SimpleGraph.Embedding` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Maps.lean`, line 404 | `def:graph-homomorphism` | Mathlib |  |
 | `SimpleGraph.Embedding.isoInduceRange` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Maps.lean`, line 601 | `prop:graph-homomorphism-image` | Mathlib |  |
+| `SimpleGraph.FarFromTriangleFree` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean`, line 184 | `def:far-from-triangle-free` | Mathlib |  |
+| `SimpleGraph.FarFromTriangleFree.cliqueFinset_nonempty` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean`, line 281 | `prop:far-from-triangle-free` | Mathlib |  |
+| `SimpleGraph.FarFromTriangleFree.le_card_cliqueFinset` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean`, line 138 | `thm:triangle-removal` | Mathlib |  |
+| `SimpleGraph.FarFromTriangleFree.lt_half` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean`, line 257 | `prop:far-from-triangle-free` | Mathlib |  |
+| `SimpleGraph.FarFromTriangleFree.mono` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean`, line 195 | `prop:far-from-triangle-free` | Mathlib |  |
+| `SimpleGraph.Free` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Copy.lean`, line 372 | `def:extremal-number` | Mathlib |  |
 | `SimpleGraph.Hom` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Maps.lean`, line 397 | `def:graph-homomorphism` | Mathlib |  |
 | `SimpleGraph.Hom.edist_le` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Metric.lean`, line 187 | `prop:graph-distance-homomorphism` | Mathlib |  |
 | `SimpleGraph.IsAcyclic` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 52 | `def:graph-tree` | Mathlib |  |
@@ -4879,6 +4954,8 @@ group.
 | `SimpleGraph.IsClique.card_le_chromaticNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 544 | `prop:chromatic-number-bounds` | Mathlib |  |
 | `SimpleGraph.IsClique.even_iff_exists_isMatching` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 289 | `prop:clique-matching` | Mathlib |  |
 | `SimpleGraph.IsClique.finsetMap` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 193 | `prop:clique-complete-subgraph` | Mathlib |  |
+| `SimpleGraph.IsContained.extremalNumber_le` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean`, line 148 | `prop:extremal-number` | Mathlib |  |
+| `SimpleGraph.IsContained.of_extremalNumber_lt_card_edgeFinset` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean`, line 109 | `prop:extremal-number` | Mathlib |  |
 | `SimpleGraph.IsContained.vertexCoverNum_le_vertexCoverNum` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 181 | `prop:vertex-cover-number` | Mathlib |  |
 | `SimpleGraph.IsCycles.exists_cycle_toSubgraph_verts_eq_connectedComponentSupp` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 526 | `prop:two-perfect-matchings` | Mathlib |  |
 | `SimpleGraph.IsEdgeConnected` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 37 | `def:edge-connectivity` | Mathlib |  |
@@ -4887,6 +4964,11 @@ group.
 | `SimpleGraph.IsEdgeReachable.anti` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 64 | `prop:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.IsEdgeReachable.le_degree` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 98 | `prop:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.IsEdgeReachable.trans` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 56 | `prop:edge-connectivity` | Mathlib |  |
+| `SimpleGraph.IsExtremal` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean`, line 41 | `def:extremal-number` | Mathlib |  |
+| `SimpleGraph.IsFiveWheelLike` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean`, line 124 | `def:five-wheel-like` | Mathlib |  |
+| `SimpleGraph.IsFiveWheelLike.card_inter_lt_of_cliqueFree` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean`, line 204 | `prop:five-wheel-like-existence` | Mathlib |  |
+| `SimpleGraph.IsFiveWheelLike.minDegree_le_of_cliqueFree_fiveWheelLikeFree_succ` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean`, line 359 | `prop:five-wheel-like-degree` | Mathlib |  |
+| `SimpleGraph.IsFiveWheelLike.not_colorable_succ` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean`, line 171 | `prop:five-wheel-like-colouring` | Mathlib |  |
 | `SimpleGraph.IsIndepSet` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 915 | `def:graph-clique` | Mathlib |  |
 | `SimpleGraph.IsIsolated` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 1058 | `def:vertex-degree` | Mathlib |  |
 | `SimpleGraph.IsNClique` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 243 | `def:graph-clique` | Mathlib |  |
@@ -4894,7 +4976,16 @@ group.
 | `SimpleGraph.IsRegularOfDegree` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 390 | `def:vertex-degree` | Mathlib |  |
 | `SimpleGraph.IsTree` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 56 | `def:graph-tree` | Mathlib |  |
 | `SimpleGraph.IsTree.exists_ne_and_degree_eq_one` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 536 | `prop:tree-leaves` | Mathlib |  |
+| `SimpleGraph.IsTuranMaximal` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 56 | `prop:extremal-graphs-multipartite` | Mathlib |  |
+| `SimpleGraph.IsTuranMaximal.card_parts` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 230 | `prop:extremal-graphs-multipartite` | Mathlib |  |
+| `SimpleGraph.IsTuranMaximal.degree_eq_of_not_adj` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 116 | `prop:extremal-graphs-multipartite` | Mathlib |  |
+| `SimpleGraph.IsTuranMaximal.equivalence_not_adj` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 160 | `prop:extremal-graphs-multipartite` | Mathlib |  |
+| `SimpleGraph.IsTuranMaximal.isEquipartition` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 197 | `prop:extremal-graphs-multipartite` | Mathlib |  |
+| `SimpleGraph.IsTuranMaximal.not_adj_trans` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 128 | `prop:extremal-graphs-multipartite` | Mathlib |  |
 | `SimpleGraph.IsTutteViolator` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Tutte.lean`, line 34 | `thm:tutte` | Mathlib |  |
+| `SimpleGraph.IsUniform` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean`, line 62 | `def:uniform-pair` | Mathlib |  |
+| `SimpleGraph.IsUniform.mono` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean`, line 69 | `prop:uniform-pair` | Mathlib |  |
+| `SimpleGraph.IsUniform.symm` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean`, line 80 | `prop:uniform-pair` | Mathlib |  |
 | `SimpleGraph.IsVertexCover` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 35 | `def:vertex-cover` | Mathlib |  |
 | `SimpleGraph.Iso` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Maps.lean`, line 411 | `def:graph-homomorphism` | Mathlib |  |
 | `SimpleGraph.Iso.card_edgeFinset_eq` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 648 | `prop:vertex-degree` | Mathlib |  |
@@ -4903,6 +4994,8 @@ group.
 | `SimpleGraph.Iso.maxDegree_eq` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 666 | `prop:vertex-degree` | Mathlib |  |
 | `SimpleGraph.Iso.minDegree_eq` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 661 | `prop:vertex-degree` | Mathlib |  |
 | `SimpleGraph.LocallyFinite` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 383 | `def:locally-finite-graph` | Mathlib |  |
+| `SimpleGraph.LocallyLinear` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean`, line 49 | `def:locally-linear-graph` | Mathlib |  |
+| `SimpleGraph.LocallyLinear.card_edgeFinset` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean`, line 158 | `prop:locally-linear-graph` | Mathlib |  |
 | `SimpleGraph.Preconnected` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 235 | `def:connected-graph` | Mathlib |  |
 | `SimpleGraph.Preconnected.connected_deleteEdges_of_not_isBridge` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 968 | `prop:bridge` | Mathlib |  |
 | `SimpleGraph.Reachable` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 52 | `def:connected-graph` | Mathlib |  |
@@ -4946,8 +5039,14 @@ group.
 | `SimpleGraph.adjMatrix` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean`, line 236 | `def:adjacency-matrix` | Mathlib |  |
 | `SimpleGraph.adjMatrix_mul_self_apply_self` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean`, line 382 | `thm:adjacency-matrix-powers` | Mathlib |  |
 | `SimpleGraph.adjMatrix_pow_apply_eq_card_walk` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean`, line 401 | `thm:adjacency-matrix-powers` | Mathlib |  |
+| `SimpleGraph.antitoneOn_extremalNumber_div_choose_two` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean`, line 46 | `prop:extremal-number-monotone` | Mathlib |  |
 | `SimpleGraph.card_connectedComponent_eq_one_iff` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 519 | `prop:graph-components` | Mathlib |  |
+| `SimpleGraph.card_edgeFinset_completeEquipartiteGraph` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean`, line 307 | `prop:complete-equipartite-graph` | Mathlib |  |
+| `SimpleGraph.card_edgeFinset_deleteIncidenceSet_le_extremalNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean`, line 187 | `prop:extremal-number` | Mathlib |  |
+| `SimpleGraph.card_edgeFinset_eq_extremalNumber_top_iff_nonempty_iso_turanGraph` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 322 | `thm:turan` | Mathlib |  |
 | `SimpleGraph.card_edgeFinset_le_card_choose_two` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 145 | `prop:maximal-number-of-edges` | Mathlib |  |
+| `SimpleGraph.card_edgeFinset_le_extremalNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean`, line 103 | `prop:extremal-number` | Mathlib |  |
+| `SimpleGraph.card_edgeFinset_replaceVertex_of_not_adj` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Operations.lean`, line 117 | `lem:vertex-duplication` | Mathlib |  |
 | `SimpleGraph.card_edgeFinset_top_eq_card_choose_two` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 140 | `prop:maximal-number-of-edges` | Mathlib |  |
 | `SimpleGraph.center` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Diam.lean`, line 436 | `def:graph-diameter` | Mathlib |  |
 | `SimpleGraph.chromaticNumber` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 208 | `def:graph-colouring` | Mathlib |  |
@@ -4975,7 +5074,13 @@ group.
 | `SimpleGraph.cliqueNum_le_natCard` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 767 | `prop:clique-number` | Mathlib |  |
 | `SimpleGraph.cliqueNum_ne_zero_of_finite` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 752 | `prop:clique-number` | Mathlib |  |
 | `SimpleGraph.colorable_iff_forall_connectedComponent` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 306 | `prop:chromatic-number-components` | Mathlib |  |
+| `SimpleGraph.colorable_iff_isCompleteMultipartite_of_maximal_cliqueFree` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean`, line 238 | `prop:five-wheel-like-colouring` | Mathlib |  |
+| `SimpleGraph.colorable_of_cliqueFree_lt_minDegree` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean`, line 424 | `thm:andrasfai-erdos-sos` | Mathlib |  |
 | `SimpleGraph.compl_adj` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 249 | `def:graph` | Mathlib |  |
+| `SimpleGraph.completeEquipartiteGraph` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean`, line 221 | `def:complete-equipartite-graph` | Mathlib |  |
+| `SimpleGraph.completeEquipartiteGraph.turanGraph` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean`, line 240 | `prop:complete-equipartite-graph` | Mathlib |  |
+| `SimpleGraph.completeEquipartiteGraph_colorable` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean`, line 143 | `prop:complete-equipartite-graph` | Mathlib |  |
+| `SimpleGraph.completeEquipartiteGraph_isContained_iff` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean`, line 469 | `def:complete-equipartite-graph` | Mathlib |  |
 | `SimpleGraph.completeGraph` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 325 | `def:graph` | Mathlib |  |
 | `SimpleGraph.completeMultipartiteGraph` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Maps.lean`, line 250 | `def:complete-multipartite-graph` | Mathlib |  |
 | `SimpleGraph.completeMultipartiteGraph.chromaticNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 590 | `prop:complete-multipartite-graph` | Mathlib |  |
@@ -4985,12 +5090,17 @@ group.
 | `SimpleGraph.connected_or_connected_compl` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 425 | `prop:connected-or-complement` | Mathlib |  |
 | `SimpleGraph.degree` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 242 | `def:vertex-degree` | Mathlib |  |
 | `SimpleGraph.degree_compl` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 299 | `prop:vertex-degree` | Mathlib |  |
+| `SimpleGraph.degree_completeEquipartiteGraph` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean`, line 302 | `prop:complete-equipartite-graph` | Mathlib |  |
 | `SimpleGraph.degree_le_of_le` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 369 | `prop:vertex-degree` | Mathlib |  |
 | `SimpleGraph.degree_lt_card_verts` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 374 | `prop:vertex-degree` | Mathlib |  |
 | `SimpleGraph.deleteEdges` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/DeleteEdges.lean`, line 43 | `def:subgraph` | Mathlib |  |
 | `SimpleGraph.dist` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Metric.lean`, line 210 | `def:graph-distance` | Mathlib |  |
 | `SimpleGraph.eccent` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Diam.lean`, line 40 | `def:graph-diameter` | Mathlib |  |
 | `SimpleGraph.edge` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Operations.lean`, line 144 | `def:subgraph` | Mathlib |  |
+| `SimpleGraph.edgeDensity` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Density.lean`, line 282 | `def:edge-density` | Mathlib |  |
+| `SimpleGraph.edgeDensity_comm` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Density.lean`, line 375 | `prop:edge-density` | Mathlib |  |
+| `SimpleGraph.edgeDensity_le_one` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Density.lean`, line 355 | `prop:edge-density` | Mathlib |  |
+| `SimpleGraph.edgeDensity_nonneg` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Density.lean`, line 352 | `prop:edge-density` | Mathlib |  |
 | `SimpleGraph.edgeSet` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 476 | `def:graph` | Mathlib |  |
 | `SimpleGraph.ediam` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Diam.lean`, line 128 | `def:graph-diameter` | Mathlib |  |
 | `SimpleGraph.ediam_eq_one` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Diam.lean`, line 239 | `prop:radius-diameter` | Mathlib |  |
@@ -5007,11 +5117,20 @@ group.
 | `SimpleGraph.egirth_le_two_mul_ediam_add_one` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Girth.lean`, line 86 | `prop:girth-diameter` | Mathlib |  |
 | `SimpleGraph.emptyGraph` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 328 | `def:graph` | Mathlib |  |
 | `SimpleGraph.even_card_odd_degree_vertices` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean`, line 125 | `cor:odd-degree-vertices` | Mathlib |  |
+| `SimpleGraph.eventually_completeEquipartiteGraph_isContained_of_minDegree` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/ErdosStoneSimonovits.lean`, line 180 | `thm:erdos-stone-minimum-degree` | Mathlib |  |
+| `SimpleGraph.eventually_isContained_of_card_edgeFinset` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean`, line 139 | `prop:turan-density` | Mathlib |  |
 | `SimpleGraph.exists_isAcyclic_reachable_eq_le_of_le_of_isAcyclic` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 443 | `thm:spanning-trees` | Mathlib |  |
 | `SimpleGraph.exists_isCycle_of_card_le` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 506 | `cor:tree-number-of-edges` | Mathlib |  |
+| `SimpleGraph.exists_isExtremal_iff_exists` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean`, line 47 | `prop:extremal-number` | Mathlib |  |
+| `SimpleGraph.exists_isFiveWheelLike_of_maximal_cliqueFree_not_isCompleteMultipartite` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean`, line 138 | `prop:five-wheel-like-existence` | Mathlib |  |
 | `SimpleGraph.exists_isMatching_of_forall_ncard_le` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Hall.lean`, line 64 | `cor:hall-matchings` | Mathlib |  |
 | `SimpleGraph.exists_isPerfectMatching_of_forall_ncard_le` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Hall.lean`, line 120 | `cor:hall-matchings` | Mathlib |  |
 | `SimpleGraph.exists_ne_odd_degree_of_exists_odd_degree` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean`, line 159 | `cor:odd-degree-vertices` | Mathlib |  |
+| `SimpleGraph.extremalNumber` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean`, line 78 | `def:extremal-number` | Mathlib |  |
+| `SimpleGraph.extremalNumber_congr_right` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean`, line 172 | `prop:extremal-number` | Mathlib |  |
+| `SimpleGraph.extremalNumber_le_choose_two` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean`, line 196 | `prop:extremal-number` | Mathlib |  |
+| `SimpleGraph.extremalNumber_top` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 311 | `thm:turan` | Mathlib |  |
+| `SimpleGraph.farFromTriangleFree_of_disjoint_triangles` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean`, line 237 | `prop:far-from-triangle-free` | Mathlib |  |
 | `SimpleGraph.girth` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Girth.lean`, line 117 | `def:graph-cycle` | Mathlib |  |
 | `SimpleGraph.iUnion_connectedComponentSupp` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 826 | `prop:graph-components` | Mathlib |  |
 | `SimpleGraph.indepNum` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 1056 | `def:graph-clique` | Mathlib |  |
@@ -5019,6 +5138,7 @@ group.
 | `SimpleGraph.induce` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Maps.lean`, line 313 | `def:subgraph` | Mathlib |  |
 | `SimpleGraph.induce_eq_top` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 58 | `prop:clique-complete-subgraph` | Mathlib |  |
 | `SimpleGraph.induce_sUnion_connected_of_pairwise_not_disjoint` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Subgraph.lean`, line 647 | `prop:connected-union` | Mathlib |  |
+| `SimpleGraph.interedges` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Density.lean`, line 278 | `def:edge-density` | Mathlib |  |
 | `SimpleGraph.is3Clique_iff_exists_cycle_length_three` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 332 | `prop:clique-complete-subgraph` | Mathlib |  |
 | `SimpleGraph.isAcyclic_iff_forall_isBridge` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 170 | `prop:forest-characterisations` | Mathlib |  |
 | `SimpleGraph.isAcyclic_iff_path_unique` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 202 | `prop:forest-characterisations` | Mathlib |  |
@@ -5031,11 +5151,14 @@ group.
 | `SimpleGraph.isBridge_iff_forall_walk_mem_edges` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 884 | `prop:bridge` | Mathlib |  |
 | `SimpleGraph.isBridge_iff_not_isEdgeReachable_two` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 135 | `prop:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.isClique_compl` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 925 | `prop:clique-complement` | Mathlib |  |
+| `SimpleGraph.isContained_completeEquipartiteGraph_of_colorable` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean`, line 322 | `prop:complete-equipartite-graph` | Mathlib |  |
 | `SimpleGraph.isContained_iff_exists_iso_subgraph` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Copy.lean`, line 308 | `prop:graph-homomorphism-image` | Mathlib |  |
 | `SimpleGraph.isEdgeConnected_add_one` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 124 | `prop:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.isEdgeConnected_iff` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 39 | `def:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.isEdgeConnected_one` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 77 | `prop:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.isEdgeConnected_two_iff_forall_not_isBridge` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 161 | `prop:edge-connectivity` | Mathlib |  |
+| `SimpleGraph.isEquivalent_extremalNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean`, line 126 | `prop:turan-density` | Mathlib |  |
+| `SimpleGraph.isGLB_turanDensity` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean`, line 83 | `prop:turan-density` | Mathlib |  |
 | `SimpleGraph.isIndepSet_compl` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 930 | `prop:clique-complement` | Mathlib |  |
 | `SimpleGraph.isIndepSet_compl_iff_isVertexCover` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 60 | `prop:vertex-cover-complement` | Mathlib |  |
 | `SimpleGraph.isIndepSet_neighborSet_of_triangleFree` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 947 | `prop:triangle-free-neighbourhoods` | Mathlib |  |
@@ -5044,12 +5167,16 @@ group.
 | `SimpleGraph.isTree_iff_isAcyclic_and_ncard_edgeSet_add_one_eq_card` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 511 | `cor:tree-number-of-edges` | Mathlib |  |
 | `SimpleGraph.isTree_iff_maximal_isAcyclic` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 437 | `thm:tree-characterisations` | Mathlib |  |
 | `SimpleGraph.isTree_iff_minimal_connected` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 355 | `thm:tree-characterisations` | Mathlib |  |
+| `SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 292 | `cor:mantel`, `thm:turan` | Mathlib |  |
+| `SimpleGraph.isUniform_one` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean`, line 89 | `prop:uniform-pair` | Mathlib |  |
+| `SimpleGraph.isUniform_singleton` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean`, line 103 | `prop:uniform-pair` | Mathlib |  |
 | `SimpleGraph.isVertexCover_compl` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 66 | `prop:vertex-cover-complement` | Mathlib |  |
 | `SimpleGraph.le_chromaticNumber_iff_forall_surjective` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 426 | `prop:surjective-colourings` | Mathlib |  |
 | `SimpleGraph.length_eq_dist_of_subwalk` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Metric.lean`, line 360 | `prop:graph-distance` | Mathlib |  |
 | `SimpleGraph.maxDegree` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 491 | `def:vertex-degree` | Mathlib |  |
 | `SimpleGraph.maximal_isAcyclic_iff_reachable_eq` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 406 | `thm:spanning-trees` | Mathlib |  |
 | `SimpleGraph.minDegree` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 442 | `def:vertex-degree` | Mathlib |  |
+| `SimpleGraph.mul_turanNumber_le` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 420 | `cor:turan-bound`, `prop:turan-number` | Mathlib |  |
 | `SimpleGraph.neighborSet` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 449 | `def:graph` | Mathlib |  |
 | `SimpleGraph.nonempty_ends_of_infinite` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean`, line 48 | `thm:koenig-infinity-lemma` | Mathlib |  |
 | `SimpleGraph.nonempty_hom_of_forall_finite_subgraph_hom` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean`, line 157 | `prop:countable-graph-colouring`, `thm:de-bruijn-erdos` | Mathlib |  |
@@ -5060,15 +5187,38 @@ group.
 | `SimpleGraph.radius_le_ediam` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Diam.lean`, line 387 | `prop:radius-diameter` | Mathlib |  |
 | `SimpleGraph.radius_ne_top_iff` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Diam.lean`, line 366 | `prop:radius-diameter` | Mathlib |  |
 | `SimpleGraph.reachable_is_equivalence` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 171 | `def:connected-graph` | Mathlib |  |
+| `SimpleGraph.regularityReduced` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean`, line 398 | `lem:reduced-graph` | Mathlib |  |
+| `SimpleGraph.regularityReduced_edges_card_aux` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean`, line 109 | `lem:reduced-graph` | Mathlib |  |
+| `SimpleGraph.replaceVertex` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Operations.lean`, line 43 | `lem:vertex-duplication` | Mathlib |  |
 | `SimpleGraph.structure` | Mathlib | def | `Mathlib/ModelTheory/Graph.lean`, line 57 | `ex:first-order-structures` | Mathlib |  |
 | `SimpleGraph.sum_degrees_eq_twice_card_edges` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean`, line 101 | `thm:degree-sum` | Mathlib |  |
+| `SimpleGraph.tendsto_turanDensity` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean`, line 118 | `def:turan-density` | Mathlib |  |
 | `SimpleGraph.three_le_egirth` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Girth.lean`, line 73 | `prop:girth-diameter` | Mathlib |  |
+| `SimpleGraph.triangleRemovalBound` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean`, line 42 | `thm:triangle-removal` | Mathlib |  |
+| `SimpleGraph.triangleRemovalBound_pos` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean`, line 45 | `thm:triangle-removal` | Mathlib |  |
+| `SimpleGraph.triangle_counting` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.lean`, line 152 | `thm:triangle-counting` | Mathlib |  |
+| `SimpleGraph.triangle_counting'` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.lean`, line 105 | `thm:triangle-counting` | Mathlib |  |
+| `SimpleGraph.triangle_removal` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean`, line 162 | `thm:triangle-removal` | Mathlib |  |
+| `SimpleGraph.turanDensity` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean`, line 80 | `def:turan-density` | Mathlib |  |
+| `SimpleGraph.turanDensity_le_extremalNumber_div_choose_two` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean`, line 100 | `prop:turan-density` | Mathlib |  |
+| `SimpleGraph.turanDensity_le_one` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean`, line 111 | `prop:turan-density` | Mathlib |  |
+| `SimpleGraph.turanDensity_nonneg` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean`, line 105 | `prop:turan-density` | Mathlib |  |
+| `SimpleGraph.turanGraph` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 63 | `def:turan-graph` | Mathlib |  |
+| `SimpleGraph.turanGraph_cliqueFree` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 85 | `prop:turan-graph` | Mathlib |  |
+| `SimpleGraph.turanGraph_eq_top` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 75 | `prop:turan-graph` | Mathlib |  |
+| `SimpleGraph.turanNumber` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 331 | `def:turan-graph` | Mathlib |  |
+| `SimpleGraph.turanNumber_eq` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 373 | `prop:turan-number` | Mathlib |  |
+| `SimpleGraph.turanNumber_three` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 412 | `prop:turan-number` | Mathlib |  |
+| `SimpleGraph.turanNumber_two` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean`, line 406 | `cor:mantel`, `prop:turan-number` | Mathlib |  |
 | `SimpleGraph.tutte` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Tutte.lean`, line 316 | `thm:tutte` | Mathlib |  |
+| `SimpleGraph.two_mul_extremalNumber_le_zarankiewicz_symm` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean`, line 133 | `prop:zarankiewicz-number` | Mathlib |  |
 | `SimpleGraph.vertexCoverNum` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 92 | `def:vertex-cover` | Mathlib |  |
 | `SimpleGraph.vertexCoverNum_eq_zero` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 125 | `prop:vertex-cover-number` | Mathlib |  |
 | `SimpleGraph.vertexCoverNum_le_card_sub_one` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 129 | `prop:vertex-cover-number` | Mathlib |  |
 | `SimpleGraph.vertexCoverNum_le_encard_edgeSet` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 147 | `prop:vertex-cover-number` | Mathlib |  |
 | `SimpleGraph.vertexCoverNum_top` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 161 | `prop:vertex-cover-number` | Mathlib |  |
+| `SimpleGraph.zarankiewicz` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean`, line 32 | `def:zarankiewicz-number` | Mathlib |  |
+| `SimpleGraph.zarankiewicz_le_extremalNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean`, line 119 | `prop:zarankiewicz-number` | Mathlib |  |
 | `Specializes` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 210 | `def:specialisation` | Mathlib |  |
 | `Specializes.joinedIn` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 246 | `prop:paths` | Mathlib |  |
 | `Specializes.map` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 175 | `prop:specialisation-maps` | Mathlib |  |
@@ -5239,6 +5389,14 @@ group.
 | `Sum.isConnected_iff` | Mathlib | theorem | `Mathlib/Topology/Connected/Clopen.lean`, line 63 | `prop:connected-sums` | Mathlib |  |
 | `Sum.locallyPathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 276 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `Summable.of_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/InfiniteSum.lean`, line 215 | `lem:unconditional-cauchy` | Mathlib |  |
+| `SzemerediRegularity.add_div_le_sum_sq_div_card` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean`, line 213 | `lem:mean-of-squares` | Mathlib |  |
+| `SzemerediRegularity.bound` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean`, line 190 | `thm:szemeredi-regularity` | Mathlib |  |
+| `SzemerediRegularity.card_increment` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean`, line 66 | `prop:energy-increment` | Mathlib |  |
+| `SzemerediRegularity.energy_increment` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean`, line 140 | `prop:energy-increment` | Mathlib |  |
+| `SzemerediRegularity.increment` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean`, line 58 | `prop:energy-increment` | Mathlib |  |
+| `SzemerediRegularity.increment_isEquipartition` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean`, line 81 | `prop:energy-increment` | Mathlib |  |
+| `SzemerediRegularity.initialBound` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean`, line 167 | `thm:szemeredi-regularity` | Mathlib |  |
+| `SzemerediRegularity.stepBound` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean`, line 42 | `prop:energy-increment`, `thm:szemeredi-regularity` | Mathlib |  |
 | `T0Space` | Mathlib | class | `Mathlib/Topology/Separation/Basic.lean`, line 74 | `def:t0-t1-spaces` | Mathlib |  |
 | `T0Space.of_open_cover` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 251 | `prop:t0-t1-permanence` | Mathlib |  |
 | `T1Space` | Mathlib | class | `Mathlib/Topology/Separation/Basic.lean`, line 363 | `def:t0-t1-spaces` | Mathlib |  |
@@ -5275,8 +5433,10 @@ group.
 | `TendstoLocallyUniformlyOn.tendsto_at` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean`, line 297 | `prop:uniform-convergence` | Mathlib |  |
 | `TendstoUniformly` | Mathlib | def | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 116 | `def:uniform-convergence` | Mathlib |  |
 | `TendstoUniformly.continuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformApproximation.lean`, line 125 | `lem:continuous-real-functions`, `thm:uniform-limits` | Mathlib |  |
+| `TendstoUniformly.lowerHemicontinuous` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 580 | `prop:set-valued-uniform-limits` | Mathlib |  |
 | `TendstoUniformly.tendsto_of_eventually_tendsto` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 626 | `thm:uniform-limits` | Mathlib |  |
 | `TendstoUniformly.uniformContinuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformApproximation.lean`, line 222 | `thm:uniform-limits` | Mathlib |  |
+| `TendstoUniformly.upperHemicontinuous` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 588 | `prop:set-valued-uniform-limits` | Mathlib |  |
 | `TendstoUniformlyOn` | Mathlib | def | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 90 | `def:uniform-convergence` | Mathlib |  |
 | `TendstoUniformlyOn.comp` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 233 | `prop:uniform-convergence` | Mathlib |  |
 | `TendstoUniformlyOn.mono` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 172 | `prop:uniform-convergence` | Mathlib |  |
@@ -5316,6 +5476,7 @@ group.
 | `TopologicalGroup.IsSES.ofClosedSubgroup` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Extension.lean`, line 51 | `prop:closed-normal-subgroup-extension` | Mathlib |  |
 | `TopologicalGroup.IsSES.pushforward` | Mathlib | def | `Mathlib/MeasureTheory/Measure/Haar/Extension.lean`, line 82 | `prop:haar-integral-extension` | Mathlib |  |
 | `TopologicalGroup.IsSES.pushforward_apply_apply` | Mathlib | theorem | `Mathlib/MeasureTheory/Measure/Haar/Extension.lean`, line 143 | `prop:haar-integral-extension` | Mathlib |  |
+| `TopologicalLattice` | Mathlib | class | `Mathlib/Topology/Order/Lattice.lean`, line 57 | `def:topological-lattice` | Mathlib |  |
 | `TopologicalSpace` | Mathlib | class | `Mathlib/Topology/Defs/Basic.lean`, line 71 | `def:topological-space` | Mathlib |  |
 | `TopologicalSpace.Clopens.countable_iff_secondCountable` | Mathlib | lemma | `Mathlib/Topology/ClopenBox.lean`, line 85 | `prop:countably-many-clopen-sets` | Mathlib |  |
 | `TopologicalSpace.Clopens.countable_prod` | Mathlib | instance | `Mathlib/Topology/ClopenBox.lean`, line 75 | `thm:clopen-boxes` | Mathlib |  |
@@ -5599,6 +5760,9 @@ group.
 | `Topology.IsInducing.regularSpace` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 251 | `prop:regular-permanence` | Mathlib |  |
 | `Topology.IsInducing.specializes_iff` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 178 | `prop:specialisation-maps` | Mathlib |  |
 | `Topology.IsInducing.subtypeVal` | Mathlib | lemma | `Mathlib/Topology/Constructions.lean`, line 370 | `prop:subspace-maps` | Mathlib |  |
+| `Topology.IsLawson.isTopologicalBasis` | Mathlib | theorem | `Mathlib/Topology/Order/LawsonTopology.lean`, line 89 | `prop:lawson-topology` | Mathlib |  |
+| `Topology.IsLawson.toT1Space` | Mathlib | instance | `Mathlib/Topology/Order/LawsonTopology.lean`, line 229 | `prop:lawson-topology` | Mathlib |  |
+| `Topology.IsLower.toContinuousInf` | Mathlib | instance | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 514 | `prop:lower-topology-meet` | Mathlib |  |
 | `Topology.IsOpenEmbedding` | Mathlib | structure | `Mathlib/Topology/Defs/Induced.lean`, line 155 | `def:open-closed-embedding` | Mathlib |  |
 | `Topology.IsOpenEmbedding.baireSpace` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 98 | `prop:baire-subspaces` | Mathlib |  |
 | `Topology.IsOpenEmbedding.comp` | Mathlib | lemma | `Mathlib/Topology/Maps/Basic.lean`, line 779 | `prop:open-closed-embeddings` | Mathlib |  |
@@ -5628,9 +5792,40 @@ group.
 | `Topology.IsQuotientMap.restrictPreimage_isOpen` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 673 | `prop:quotient-criteria` | Mathlib |  |
 | `Topology.IsQuotientMap.separableSpace` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 403 | `prop:separable-spaces` | Mathlib |  |
 | `Topology.IsQuotientMap.sequentialSpace` | Mathlib | lemma | `Mathlib/Topology/Sequences.lean`, line 244 | `prop:sequential-spaces` | Mathlib |  |
+| `Topology.IsScott.closure_singleton` | Mathlib | lemma | `Mathlib/Topology/Order/ScottTopology.lean`, line 312 | `prop:scott-topology` | Mathlib |  |
+| `Topology.IsScott.isClosed_iff_isLowerSet_and_dirSupClosed` | Mathlib | lemma | `Mathlib/Topology/Order/ScottTopology.lean`, line 285 | `prop:scott-topology` | Mathlib |  |
+| `Topology.IsScott.isOpen_iff_Iic_compl_or_univ` | Mathlib | lemma | `Mathlib/Topology/Order/ScottTopology.lean`, line 350 | `prop:scott-topology-special` | Mathlib |  |
+| `Topology.IsScott.isOpen_iff_isUpperSet_and_dirSupInaccOn` | Mathlib | lemma | `Mathlib/Topology/Order/ScottTopology.lean`, line 276 | `prop:scott-topology` | Mathlib |  |
+| `Topology.IsScott.isOpen_iff_scottContinuous_mem` | Mathlib | lemma | `Mathlib/Topology/Order/ScottTopology.lean`, line 388 | `cor:scott-open-characteristic` | Mathlib |  |
+| `Topology.IsScott.monotone_of_continuous` | Mathlib | lemma | `Mathlib/Topology/Order/ScottTopology.lean`, line 319 | `thm:scott-continuous` | Mathlib |  |
+| `Topology.IsScott.scottContinuousOn_iff_continuous` | Mathlib | lemma | `Mathlib/Topology/Order/ScottTopology.lean`, line 324 | `thm:scott-continuous` | Mathlib |  |
+| `Topology.IsScott.scott_eq_upper_of_completeLinearOrder` | Mathlib | lemma | `Mathlib/Topology/Order/ScottTopology.lean`, line 368 | `prop:scott-topology-special` | Mathlib |  |
+| `Topology.IsScottHausdorff.closure_eq_setOfPred_isLUB` | Mathlib | theorem | `Mathlib/Topology/Order/ScottTopology.lean`, line 205 | `prop:scott-hausdorff-topology` | Mathlib |  |
+| `Topology.IsScottHausdorff.isClosed_iff_dirSupClosed` | Mathlib | theorem | `Mathlib/Topology/Order/ScottTopology.lean`, line 160 | `prop:scott-hausdorff-topology` | Mathlib |  |
+| `Topology.IsScottHausdorff.isClosed_of_isUpperSet` | Mathlib | theorem | `Mathlib/Topology/Order/ScottTopology.lean`, line 149 | `prop:scott-hausdorff-topology` | Mathlib |  |
+| `Topology.IsScottHausdorff.isOpen_of_isLowerSet` | Mathlib | theorem | `Mathlib/Topology/Order/ScottTopology.lean`, line 146 | `prop:scott-hausdorff-topology` | Mathlib |  |
 | `Topology.IsStrictMap` | Mathlib | def | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 50 | `def:strict-map`, `prop:strict-morphisms` | Mathlib |  |
 | `Topology.IsStrictMap.continuous` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 84 | `prop:strict-morphisms`, `thm:strict-map-criteria` | Mathlib |  |
 | `Topology.IsStrictMap.id` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 117 | `prop:strict-map-examples` | Mathlib |  |
+| `Topology.IsUpper.closure_singleton` | Mathlib | theorem | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 418 | `prop:upper-topology` | Mathlib |  |
+| `Topology.IsUpper.continuous_iff_Iic` | Mathlib | lemma | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 426 | `prop:upper-topology` | Mathlib |  |
+| `Topology.IsUpper.isLowerSet_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 406 | `prop:upper-topology` | Mathlib |  |
+| `Topology.IsUpper.isTopologicalBasis` | Mathlib | theorem | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 421 | `prop:upper-topology` | Mathlib |  |
+| `Topology.IsUpper.isTopologicalBasis_insert_univ_subbasis` | Mathlib | lemma | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 436 | `prop:upper-topology-linear-orders` | Mathlib |  |
+| `Topology.IsUpper.isTopologicalSpace_basis` | Mathlib | lemma | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 450 | `prop:upper-topology-linear-orders` | Mathlib |  |
+| `Topology.IsUpper.isUpperSet_of_isOpen` | Mathlib | theorem | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 403 | `prop:upper-topology` | Mathlib |  |
+| `Topology.IsUpper.tendsto_nhds_iff_lt` | Mathlib | theorem | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 440 | `prop:upper-topology-linear-orders` | Mathlib |  |
+| `Topology.IsUpper.tendsto_nhds_iff_not_le` | Mathlib | theorem | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 409 | `prop:upper-topology` | Mathlib |  |
+| `Topology.IsUpper.toContinuousInf` | Mathlib | instance | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 528 | `prop:lower-topology-meet` | Mathlib |  |
+| `Topology.IsUpperSet.closure_eq_lowerClosure` | Mathlib | lemma | `Mathlib/Topology/Order/UpperLowerSetTopology.lean`, line 251 | `prop:upper-set-topology` | Mathlib |  |
+| `Topology.IsUpperSet.closure_singleton` | Mathlib | lemma | `Mathlib/Topology/Order/UpperLowerSetTopology.lean`, line 262 | `prop:upper-set-topology` | Mathlib |  |
+| `Topology.IsUpperSet.isClosed_iff_isLower` | Mathlib | lemma | `Mathlib/Topology/Order/UpperLowerSetTopology.lean`, line 247 | `prop:upper-set-topology` | Mathlib |  |
+| `Topology.IsUpperSet.monotone_iff_continuous` | Mathlib | lemma | `Mathlib/Topology/Order/UpperLowerSetTopology.lean`, line 297 | `prop:upper-set-topology` | Mathlib |  |
+| `Topology.IsUpperSet.monotone_to_upperTopology_continuous` | Mathlib | lemma | `Mathlib/Topology/Order/UpperLowerSetTopology.lean`, line 310 | `prop:upper-set-topology` | Mathlib |  |
+| `Topology.IsUpperSet.specializes_iff_le` | Mathlib | lemma | `Mathlib/Topology/Order/UpperLowerSetTopology.lean`, line 266 | `prop:topologies-given-specialisation` | Mathlib |  |
+| `Topology.IsUpperSet.upperSet_le_upper` | Mathlib | lemma | `Mathlib/Topology/Order/UpperLowerSetTopology.lean`, line 316 | `prop:topologies-given-specialisation` | Mathlib |  |
+| `Topology.instIsLowerProd` | Mathlib | instance | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 474 | `prop:lower-topology-product` | Mathlib |  |
+| `Topology.instIsUpperProd` | Mathlib | instance | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 493 | `prop:lower-topology-product` | Mathlib |  |
 | `Topology.isEmbedding_iff_isStrictMap_injective` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 159 | `prop:strict-surjective-injective` | Mathlib |  |
 | `Topology.isHomeomorph_iff_isStrictMap_bijective` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 168 | `prop:strict-surjective-injective` | Mathlib |  |
 | `Topology.isInducing_iff_nhds` | Mathlib | lemma | `Mathlib/Topology/Maps/Basic.lean`, line 85 | `prop:embeddings` | Mathlib |  |
@@ -5641,6 +5836,19 @@ group.
 | `Topology.isStrictMap_iff_isEmbedding_kerLift` | Mathlib | theorem | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 77 | `thm:strict-map-criteria` | Mathlib |  |
 | `Topology.isStrictMap_iff_isHomeomorph_quotientKerEquivRange` | Mathlib | theorem | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 59 | `thm:strict-map-criteria` | Mathlib |  |
 | `Topology.isStrictMap_iff_isQuotientMap_rangeFactorization` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 53 | `thm:strict-map-criteria` | Mathlib |  |
+| `Topology.isUpperSet_iff_nhds` | Mathlib | lemma | `Mathlib/Topology/Order/UpperLowerSetTopology.lean`, line 283 | `prop:upper-set-topology` | Mathlib |  |
+| `Topology.lawson` | Mathlib | def | `Mathlib/Topology/Order/LawsonTopology.lean`, line 67 | `def:lawson-topology` | Mathlib |  |
+| `Topology.lawsonClosed_iff_dirSupClosed_of_isLowerSet` | Mathlib | lemma | `Mathlib/Topology/Order/LawsonTopology.lean`, line 215 | `prop:lawson-topology` | Mathlib |  |
+| `Topology.lawsonOpen_iff_scottOpen_of_isUpperSet'` | Mathlib | lemma | `Mathlib/Topology/Order/LawsonTopology.lean`, line 203 | `prop:lawson-topology` | Mathlib |  |
+| `Topology.lower` | Mathlib | def | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 65 | `def:preorder-topologies` | Mathlib |  |
+| `Topology.lowerSet` | Mathlib | def | `Mathlib/Topology/Order/UpperLowerSetTopology.lean`, line 74 | `def:preorder-topologies` | Mathlib |  |
+| `Topology.lower_inf_upper_eq_preorderTopology` | Mathlib | theorem | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 467 | `prop:upper-topology-linear-orders` | Mathlib |  |
+| `Topology.scott` | Mathlib | def | `Mathlib/Topology/Order/ScottTopology.lean`, line 247 | `def:scott-topology` | Mathlib |  |
+| `Topology.scottHausdorff` | Mathlib | def | `Mathlib/Topology/Order/ScottTopology.lean`, line 80 | `def:lawson-topology` | Mathlib |  |
+| `Topology.scottHausdorff_le_lawson` | Mathlib | lemma | `Mathlib/Topology/Order/LawsonTopology.lean`, line 176 | `prop:scott-hausdorff-topology` | Mathlib |  |
+| `Topology.upper` | Mathlib | def | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 72 | `def:preorder-topologies` | Mathlib |  |
+| `Topology.upperSet` | Mathlib | def | `Mathlib/Topology/Order/UpperLowerSetTopology.lean`, line 64 | `def:preorder-topologies` | Mathlib |  |
+| `Topology.upperSet_le_scott` | Mathlib | lemma | `Mathlib/Topology/Order/ScottTopology.lean`, line 250 | `prop:scott-topology` | Mathlib |  |
 | `TotallyBounded` | Mathlib | def | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 484 | `def:quasi-complete`, `def:totally-bounded`, `def:totally-bounded-uniform` | Mathlib |  |
 | `TotallyBounded.closure` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 563 | `prop:totally-bounded-sets`, `prop:totally-bounded-uniform`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
 | `TotallyBounded.convexHull` | Mathlib | lemma | `Mathlib/Analysis/Convex/TotallyBounded.lean`, line 36 | `cor:closed-convex-hull-compact`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
@@ -5916,6 +6124,18 @@ group.
 | `Units.topology_eq_inf` | Mathlib | lemma | `Mathlib/Topology/Algebra/Constructions.lean`, line 121 | `prop:unit-topology-maps` | Mathlib |  |
 | `UpperHalfPlane.instContinuousSMulSL2R` | Mathlib | instance | `Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean`, line 45 | `prop:discrete-subgroups-half-plane` | Mathlib |  |
 | `UpperHalfPlane.instProperlyDiscontinuousSL2RSubgroup` | Mathlib | instance | `Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean`, line 128 | `prop:discrete-subgroups-half-plane` | Mathlib |  |
+| `UpperHemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 658 | `def:hemicontinuous` | Mathlib |  |
+| `UpperHemicontinuous.isClosed_domain` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 348 | `prop:hemicontinuous-operations` | Mathlib |  |
+| `UpperHemicontinuousAt` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 652 | `def:hemicontinuous` | Mathlib |  |
+| `UpperHemicontinuousAt.comp` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 942 | `prop:hemicontinuous-operations` | Mathlib |  |
+| `UpperHemicontinuousAt.inter` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 291 | `prop:hemicontinuous-operations` | Mathlib |  |
+| `UpperHemicontinuousAt.isInducing_comp` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 328 | `prop:hemicontinuous-operations` | Mathlib |  |
+| `UpperHemicontinuousAt.mem_of_tendsto` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 385 | `prop:hemicontinuity-limits` | Mathlib |  |
+| `UpperHemicontinuousAt.of_sequences` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 364 | `prop:hemicontinuity-limits` | Mathlib |  |
+| `UpperHemicontinuousAt.union` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 260 | `prop:hemicontinuous-operations` | Mathlib |  |
+| `UpperSemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 316 | `def:semicontinuous` | Mathlib |  |
+| `UpperSemicontinuousAt` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 310 | `def:semicontinuous` | Mathlib |  |
+| `UpperSemicontinuousOn` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 304 | `def:semicontinuous` | Mathlib |  |
 | `WeakBilin` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean`, line 66 | `def:dual-pair` | Mathlib |  |
 | `WeakBilin.locallyConvexSpace` | Mathlib | instance | `Mathlib/Analysis/LocallyConvex/WeakDual.lean`, line 232 | `prop:weak-topology` | Mathlib |  |
 | `WeakDual` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean`, line 56 | `def:dual-pair`, `def:weak-star-topology` | Mathlib |  |
@@ -6249,6 +6469,7 @@ group.
 | `continuousAt_const` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 159 | `prop:continuous-composition` | Mathlib |  |
 | `continuousAt_def` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 63 | `def:continuous-map` | Mathlib |  |
 | `continuousAt_id` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 174 | `prop:continuous-composition` | Mathlib |  |
+| `continuousAt_iff_lower_upperSemicontinuousAt` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 1280 | `prop:semicontinuity-criteria` | Mathlib |  |
 | `continuousAt_iff_ultrafilter` | Mathlib | theorem | `Mathlib/Topology/Ultrafilter.lean`, line 55 | `prop:continuity-at-point` | Mathlib |  |
 | `continuousAt_of_locally_uniform_approx_of_continuousAt` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformApproximation.lean`, line 59 | `thm:uniform-limits` | Mathlib |  |
 | `continuousAt_of_tendsto_nhds` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 813 | `prop:t1-spaces` | Mathlib |  |
@@ -6286,6 +6507,7 @@ group.
 | `continuous_iff_isClosed` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 184 | `thm:continuity-criteria` | Mathlib |  |
 | `continuous_iff_isClosed_graph` | Mathlib | theorem | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 362 | `prop:closed-graph` | Mathlib |  |
 | `continuous_iff_le_induced` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 768 | `prop:initial-topologies` | Mathlib |  |
+| `continuous_iff_lower_upperSemicontinuous` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 1291 | `prop:semicontinuity-criteria` | Mathlib |  |
 | `continuous_iff_seqContinuous` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 222 | `prop:sequential-spaces` | Mathlib |  |
 | `continuous_iff_ultrafilter` | Mathlib | theorem | `Mathlib/Topology/Ultrafilter.lean`, line 59 | `thm:continuity-criteria` | Mathlib |  |
 | `continuous_induced_dom` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 778 | `prop:initial-topologies` | Mathlib |  |
@@ -6399,7 +6621,9 @@ group.
 | `exists_continuous_one_zero_of_isCompact_of_isGδ` | Mathlib | theorem | `Mathlib/Topology/UrysohnsLemma.lean`, line 434 | `thm:urysohn-locally-compact` | Mathlib |  |
 | `exists_continuous_sum_one_of_isOpen_isCompact` | Mathlib | theorem | `Mathlib/Topology/PartitionOfUnity.lean`, line 650 | `thm:partition-of-unity-locally-compact` | Mathlib |  |
 | `exists_continuous_zero_one_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/UrysohnsLemma.lean`, line 323 | `thm:urysohn-lemma` | Mathlib |  |
+| `exists_countable_lowerSemicontinuous_isLUB` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Lindelof.lean`, line 95 | `thm:semicontinuous-countable-subfamily` | Mathlib |  |
 | `exists_countable_union_perfect_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 224 | `thm:cantor-bendixson`, `thm:cantor-bendixson-second-countable` | Mathlib |  |
+| `exists_countable_upperSemicontinuous_isGLB` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Lindelof.lean`, line 58 | `thm:semicontinuous-countable-subfamily` | Mathlib |  |
 | `exists_disjoint_smul_of_isCompact` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 396 | `prop:translates-of-compact-sets` | Mathlib |  |
 | `exists_dual_vector` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/HahnBanach.lean`, line 66 | `cor:norming-functionals` | Mathlib |  |
 | `exists_dual_vector''` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/HahnBanach.lean`, line 85 | `cor:norming-functionals` | Mathlib |  |
@@ -6410,7 +6634,9 @@ group.
 | `exists_iUnion_eq_closure_subset` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 245 | `thm:shrinking-lemma` | Mathlib |  |
 | `exists_idempotent_in_compact_subsemigroup` | Mathlib | theorem | `Mathlib/Topology/Algebra/Semigroup.lean`, line 81 | `cor:compact-subsemigroup-idempotent`, `cor:idempotent-ultrafilter` | Mathlib |  |
 | `exists_idempotent_of_compact_t2_of_continuous_mul_left` | Mathlib | theorem | `Mathlib/Topology/Algebra/Semigroup.lean`, line 28 | `thm:compact-semigroup-idempotent` | Mathlib |  |
+| `exists_isClopen_lower_of_not_le` | Mathlib | theorem | `Mathlib/Topology/Order/Priestley.lean`, line 54 | `prop:totally-order-disconnected` | Mathlib |  |
 | `exists_isClopen_mem_of_isOpen` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Classes.lean`, line 155 | `prop:zero-dimensional-spaces` | Mathlib |  |
+| `exists_isClopen_upper_or_lower_of_ne` | Mathlib | theorem | `Mathlib/Topology/Order/Priestley.lean`, line 65 | `prop:totally-order-disconnected` | Mathlib |  |
 | `exists_isCompact_superset_iff` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1045 | `prop:compact-sets-r1` | Mathlib |  |
 | `exists_isOpen_singleton_of_isOpen_finite` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 191 | `prop:t0-spaces` | Mathlib |  |
 | `exists_isOpen_superset_and_isCompact_closure` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1215 | `prop:compact-neighbourhoods` | Mathlib |  |
@@ -6553,6 +6779,7 @@ group.
 | `isClopen_iff_frontier_eq_empty` | Mathlib | theorem | `Mathlib/Topology/Clopen.lean`, line 35 | `prop:connected-criteria` | Mathlib |  |
 | `isClopen_univ` | Mathlib | theorem | `Mathlib/Topology/Clopen.lean`, line 51 | `prop:open-closed-sets` | Mathlib |  |
 | `isClosedMap_iff_closure_image` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 599 | `prop:open-map-criteria` | Mathlib |  |
+| `isClosedMap_iff_upperHemicontinuous` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 117 | `prop:hemicontinuous-inverse` | Mathlib |  |
 | `isClosedMap_snd_of_compactSpace` | Mathlib | theorem | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 337 | `thm:closed-projection` | Mathlib |  |
 | `isClosed_Icc` | Mathlib | theorem | `Mathlib/Topology/Order/OrderClosed.lean`, line 440 | `prop:closed-order-criteria`, `prop:order-topology-separation` | Mathlib |  |
 | `isClosed_and_discrete_iff` | Mathlib | theorem | `Mathlib/Topology/DiscreteSubset.lean`, line 222 | `prop:closed-discrete-subsets` | Mathlib |  |
@@ -6668,6 +6895,7 @@ group.
 | `isOpenMap_eval` | Mathlib | lemma | `Mathlib/Topology/Bases.lean`, line 658 | `prop:product-sections` | Mathlib |  |
 | `isOpenMap_fst` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 482 | `prop:product-sections` | Mathlib |  |
 | `isOpenMap_iff_image_interior` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 514 | `prop:open-map-criteria` | Mathlib |  |
+| `isOpenMap_iff_lowerHemicontinuous` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 146 | `prop:hemicontinuous-inverse` | Mathlib |  |
 | `isOpenMap_iff_nhds_le` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 502 | `prop:open-map-criteria` | Mathlib |  |
 | `isOpenMap_snd` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 500 | `prop:product-sections` | Mathlib |  |
 | `isOpen_coinduced` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 422 | `prop:final-topologies` | Mathlib |  |
@@ -6775,7 +7003,16 @@ group.
 | `locallyConvexSpace_iff_zero` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/LocallyConvex.lean`, line 94 | `prop:locally-convex-bases` | Mathlib |  |
 | `locallyFinite_of_finite` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 34 | `prop:locally-finite-families` | Mathlib |  |
 | `locallyPathConnectedSpace_iff_isOpen_pathComponentIn` | Mathlib | lemma | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 207 | `prop:locally-path-connected-criteria` | Mathlib |  |
-| `lowerSemicontinuous_iff_isClosed_preimage` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 232 | `def:barrelled-space` | Mathlib |  |
+| `lowerHemicontinuousAt_singleton_iff` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 222 | `prop:hemicontinuity-criteria` | Mathlib |  |
+| `lowerHemicontinuous_iff_isClosed_preimage_Iic` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 139 | `prop:hemicontinuity-criteria` | Mathlib |  |
+| `lowerHemicontinuous_iff_isOpen_inter_nonempty` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 122 | `prop:hemicontinuity-criteria` | Mathlib |  |
+| `lowerSemicontinuousAt_ciSup` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 654 | `thm:semicontinuous-suprema` | Mathlib |  |
+| `lowerSemicontinuousAt_iSup` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 661 | `thm:semicontinuous-suprema` | Mathlib |  |
+| `lowerSemicontinuousAt_iff_le_liminf` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 282 | `prop:semicontinuity-criteria` | Mathlib |  |
+| `lowerSemicontinuousAt_tsum` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 713 | `thm:semicontinuous-suprema` | Mathlib |  |
+| `lowerSemicontinuous_iff_isClosed_epigraph` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 353 | `prop:semicontinuity-criteria` | Mathlib |  |
+| `lowerSemicontinuous_iff_isClosed_preimage` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 232 | `def:barrelled-space`, `prop:semicontinuity-criteria` | Mathlib |  |
+| `lowerSemicontinuous_iff_isOpen_preimage` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 175 | `prop:semicontinuity-criteria` | Mathlib |  |
 | `lp` | Mathlib | def | `Mathlib/Analysis/Normed/Lp/lpSpace.lean`, line 378 | `def:hilbert-sum` | Mathlib |  |
 | `lp.completeSpace` | Mathlib | instance | `Mathlib/Analysis/Normed/Lp/lpSpace.lean`, line 1364 | `ex:hilbert-spaces`, `prop:hilbert-sum` | Mathlib |  |
 | `lp.hasSum_inner` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/l2Space.lean`, line 156 | `prop:hilbert-sum` | Mathlib |  |
@@ -6959,6 +7196,8 @@ group.
 | `resolventSet` | Mathlib | def | `Mathlib/Algebra/Algebra/Spectrum/Basic.lean`, line 64 | `def:operator-spectrum`, `def:spectrum` | Mathlib |  |
 | `riesz_lemma` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/RieszLemma.lean`, line 44 | `lem:riesz-lemma` | Mathlib |  |
 | `riesz_lemma_of_lt_one` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/RieszLemma.lean`, line 124 | `lem:riesz-lemma` | Mathlib |  |
+| `sInfHom.continuous` | Mathlib | lemma | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 505 | `prop:upper-topology-suprema` | Mathlib |  |
+| `sSupHom.continuous` | Mathlib | lemma | `Mathlib/Topology/Order/LowerUpperTopology.lean`, line 524 | `prop:upper-topology-suprema` | Mathlib |  |
 | `secondCountable_of_proper` | Mathlib | instance | `Mathlib/Topology/MetricSpace/ProperSpace.lean`, line 66 | `prop:proper-metric-spaces` | Mathlib |  |
 | `self_mem_nhdsWithin` | Mathlib | theorem | `Mathlib/Topology/NhdsWithin.lean`, line 149 | `prop:neighbourhood-axioms` | Mathlib |  |
 | `separatedNhds_iff_disjoint` | Mathlib | theorem | `Mathlib/Topology/Separation/SeparatedNhds.lean`, line 50 | `prop:separated-by-neighbourhoods` | Mathlib |  |
@@ -7015,6 +7254,7 @@ group.
 | `summable_iff_vanishing_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/InfiniteSum.lean`, line 54 | `lem:unconditional-cauchy` | Mathlib |  |
 | `sup_compl_eq_top` | Mathlib | theorem | `Mathlib/Order/BooleanAlgebra/Basic.lean`, line 419 | `thm:boolean-heyting` | Mathlib |  |
 | `sup_himp_distrib` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 280 | `prop:implication-rules` | Mathlib |  |
+| `szemeredi_regularity` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean`, line 76 | `thm:szemeredi-regularity` | Mathlib |  |
 | `t0Space_iff_exists_isOpen_xor_mem` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 135 | `def:t0-t1-spaces`, `prop:t0-criteria` | Mathlib |  |
 | `t0Space_iff_inseparable` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 78 | `prop:t0-criteria` | Mathlib |  |
 | `t0Space_iff_ker_uniformity` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Separation.lean`, line 191 | `prop:uniform-separation` | Mathlib |  |
@@ -7124,6 +7364,10 @@ group.
 | `unitary` | Mathlib | def | `Mathlib/Algebra/Star/Unitary.lean`, line 38 | `def:self-adjoint-operator` | Mathlib |  |
 | `upgradeStandardBorel` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 101 | `def:standard-borel` | Mathlib |  |
 | `upperBounds_closure` | Mathlib | lemma | `Mathlib/Topology/Order/OrderClosed.lean`, line 143 | `prop:suprema-closure` | Mathlib |  |
+| `upperHemicontinuousAt_iff_forall_isOpen` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 53 | `def:hemicontinuous` | Mathlib |  |
+| `upperHemicontinuousAt_singleton_iff` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 182 | `prop:hemicontinuity-criteria` | Mathlib |  |
+| `upperHemicontinuous_iff_isClosed_compl_preimage_Iic_compl` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 110 | `prop:hemicontinuity-criteria` | Mathlib |  |
+| `upperHemicontinuous_iff_isOpen_preimage_Iic` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 99 | `prop:hemicontinuity-criteria` | Mathlib |  |
 | `wellFounded_iff_isEmpty_descending_chain` | Mathlib | theorem | `Mathlib/Order/WellFounded.lean`, line 51 | `prop:accessible-points` | Mathlib |  |
 | `withSeminorms_iff_mem_nhds_isVonNBounded` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 722 | `thm:kolmogorov-normability` | Mathlib |  |
 | `withSeminorms_pi` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 1280 | `ex:locally-convex-spaces` | Mathlib |  |

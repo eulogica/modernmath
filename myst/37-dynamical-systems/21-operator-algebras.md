@@ -2229,7 +2229,8 @@ products, so the first assertion applies.
 
 Call a topological group *minimally almost periodic* if its Bohr
 compactification is trivial. Equivalently, it has no nontrivial continuous
-finite-dimensional unitary representation.
+finite-dimensional unitary representation ({prf:ref}`def-minimally-almost-periodic` and
+{prf:ref}`prop-minimally-almost-periodic-criteria`).
 
 :::{prf:corollary}
 :label: cor-st-finite-dimensional-representations

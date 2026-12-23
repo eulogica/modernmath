@@ -3,7 +3,8 @@
 
 For Polish groups, a metrizable universal minimal flow is always of a very
 concrete form: the completion of a homogeneous space by an extremely amenable
-subgroup.
+subgroup. Conclusions for the other minimal flows of these groups are drawn in
+[](#sec-meagre-orbits), which also treats groups with a universal minimal flow that is not metrizable.
 
 :::{prf:definition} Co-precompact subgroups
 :label: def-coprecompact
