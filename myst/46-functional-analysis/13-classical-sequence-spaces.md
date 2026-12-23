@@ -159,8 +159,8 @@ $C[0,1]$ {cite:p}`BanachMazur1933`, and in 1937 Murray found such subspaces in $
 $L^p$ for $1<p\neq2$ {cite:p}`Murray1937`; Pełczyński tells this in the introduction of
 {cite}`Pelczynski1960`. In 1940 Phillips proved that there is no bounded projection of the space
 of bounded real sequences onto the space of convergent sequences (7.5, pp. 539–540 of
-{cite}`Phillips1940`). A year later Sobczyk observed, in answer to a question of Taylor, that
-{prf:ref}`thm-phillips-sobczyk` follows p. 938 of {cite}`Sobczyk1941`, and showed that the
+{cite}`Phillips1940`). A year later Sobczyk observed, in answer to a question of Taylor (p. 938
+of {cite}`Sobczyk1941`), that {prf:ref}`thm-phillips-sobczyk` follows, and showed that the
 position of $c_0$ in separable spaces is different ({prf:ref}`thm-sobczyk`). The proof of
 {prf:ref}`thm-phillips-sobczyk` by an uncountable family of almost disjoint sets is due to
 Whitley {cite:p}`Whitley1966`. Albiac and Kalton name the theorem after Phillips and Sobczyk

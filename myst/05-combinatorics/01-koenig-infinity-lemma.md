@@ -229,14 +229,14 @@ The paper of 1927 begins with the statement for sequences of finite sets, called
 which is {prf:ref}`cor-koenig-finite-sets`. It deduces the lemma for graphs,
 {prf:ref}`thm-koenig-infinity-lemma`, and shows with a star and with a disjoint union of
 polygons, as in {prf:ref}`ex-koenig-hypotheses`, that neither of the two hypotheses can be left
-out. Four applications follow §§2–5 of {cite}`Koenig1927`. The first is a generalisation of
-Borel's covering theorem. The second reduces the colouring of infinite maps to the colouring of
-finite ones, a result that L. H. Thomas had found shortly before; the proof of
+out. The other sections give four applications (§§2–5 of {cite}`Koenig1927`). The first is a
+generalisation of Borel's covering theorem. The second reduces the colouring of infinite maps to
+the colouring of finite ones, a result that L. H. Thomas had found shortly before; the proof of
 {prf:ref}`prop-countable-graph-colouring` is the same argument, with a graph in the place of the
 map. The third is on lines of descent. The fourth, which Kőnig owed to von Neumann, is on games
-such as chess: a player who can force a win from a given position can do so in a number of moves
-that has a bound. An addendum contains proofs by Zermelo, who had lectured on the theory of
-chess in 1912.
+such as chess: for every position from which a player can force a win there is a number of moves
+within which the win can be forced. An addendum contains proofs by Zermelo, who had lectured on
+the theory of chess in 1912.
 
 The lemma for trees of finite sequences, {prf:ref}`prop-koenig-trees`, is stated in this form by
 Hrbacek and Jech (Chapter 12, Lemma 3.3 of {cite}`HrbacekJech1999`), whose book also has the

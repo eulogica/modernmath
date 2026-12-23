@@ -236,10 +236,10 @@ triangle inequality {cite:p}`Chittenden1917`; for a long time this theorem was t
 step in proofs of metrisation theorems (pp. 335–336 of {cite}`Engelking1989`). In 1919
 Chittenden and Pitcher gave a topological characterisation of the compact metrizable spaces
 {cite:p}`ChittendenPitcher1919`, and in 1923 Alexandroff and Urysohn gave a necessary and
-sufficient condition for metrizability in a note in the *Comptes Rendus* (Section 8.1,
-historical notes of {cite}`Engelking1989`).
+sufficient condition for metrizability in a note in the *Comptes Rendus* (notes to Section 8.1
+of {cite}`Engelking1989`).
 
-Urysohn found much simpler conditions for spaces with a countable base. In 1924 it was proved
+Urysohn found much simpler conditions for spaces with a countable base. The first, of 1924, is
 that a compact Hausdorff space is metrizable if and only if it is second countable, the
 equivalence of (a) and (b) in {prf:ref}`thm-compact-metrizable` (p. 275 of {cite}`Urysohn1924`).
 The theorem that every normal second countable space is metrizable was presented by Urysohn in

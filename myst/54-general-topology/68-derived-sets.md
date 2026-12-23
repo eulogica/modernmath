@@ -180,9 +180,9 @@ the criterion of {prf:ref}`prop-closed-discrete-subsets`(1).
 
 Cantor introduced the derived set of a set of real numbers in 1872, in a paper on the uniqueness
 of the representation of a function by a trigonometric series {cite:p}`Cantor1872`, and found
-its basic properties (Section 1.3, historical notes of {cite}`Engelking1989`). The sets that are
-equal to their derived set were called perfect in 1883 {cite:p}`Cantor1883`. How the study of
-derived sets led to the Cantor–Bendixson theorem is told in [](#sec-perfect-sets).
+its basic properties (notes to Section 1.3 of {cite}`Engelking1989`). The sets that are equal to
+their derived set were called perfect in 1883 {cite:p}`Cantor1883`. How the study of derived
+sets led to the Cantor–Bendixson theorem is told in [](#sec-perfect-sets).
 
 Riesz took the limit points of sets as the basic notion of a theory of abstract spaces, in 1907
 {cite:p}`Riesz1907` and in an address of 1908 {cite:p}`Riesz1909`. Hausdorff carried the notions
