@@ -104,6 +104,11 @@ stem	primary	secondary	note
 11-number-theory/05-progression-free-sets	11B25	11B30	Freiman homomorphisms (11B30)
 11-number-theory/06-corners-and-roth-theorem	11B25	05C35 11B30	the proof with the triangle removal lemma (05C35); Freiman homomorphisms (11B30)
 11-number-theory/07-behrend-construction	11B25	05C35	a bound for the triangle removal lemma (05C35)
+11-number-theory/08-plunnecke-ruzsa-inequality	11B30	11B13 11P70	sums of sets (11B13); sets with small sumsets (11P70)
+11-number-theory/09-approximate-groups	11B30	11P70 20N99	sets with small product sets (11P70); approximate groups (20N99)
+11-number-theory/10-additive-energy	11B30	11B13	sums of sets (11B13)
+11-number-theory/11-subset-sums	11B30	11B75	subset sums (11B75)
+11-number-theory/12-very-small-doubling	11B30	11P70 20D60	sets with small product sets (11P70); finite subsets of groups (20D60)
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
