@@ -229,13 +229,12 @@ cor:hall-relations:
     checked: 2026-12-23
 
 cor:hall-matchings:
-  - decl: [SimpleGraph.exists_isMatching_of_forall_ncard_le, SimpleGraph.exists_isPerfectMatching_of_forall_ncard_le, SimpleGraph.Subgraph.IsMatching, SimpleGraph.Subgraph.IsPerfectMatching]
+  - decl: [SimpleGraph.exists_isMatching_of_forall_ncard_le, SimpleGraph.exists_isPerfectMatching_of_forall_ncard_le]
     match: partial
     note: >-
-      The first two declarations say that the conditions are sufficient. They compare the numbers of elements of
-      arbitrary sets of vertices through Set.ncard, which is 0 for infinite sets, so only finite sets matter
-      in the hypothesis. That the conditions are necessary is not stated. A matching is a subgraph in which
-      every vertex has exactly one neighbour.
+      The declarations say that the conditions are sufficient. They compare the numbers of elements of
+      arbitrary sets of vertices through Set.ncard, which is 0 for infinite sets, so only finite sets
+      matter in the hypothesis. That the conditions are necessary is not stated.
     checked: 2026-12-23
 
 # 05 The pigeonhole principle
@@ -1018,4 +1017,214 @@ prop:girth-diameter:
     note: >-
       The first three declarations are (1), and the last one is (2). The third one is for two graphs with
       the same vertices.
+    checked: 2026-12-23
+
+# Batch 4 of the import of combinatorics from Mathlib (issue 313).
+
+# 16 Cliques, independent sets, and vertex covers
+
+def:graph-clique:
+  - decl: [SimpleGraph.IsClique, SimpleGraph.IsNClique, SimpleGraph.IsIndepSet, SimpleGraph.IsNIndepSet, SimpleGraph.cliqueNum, SimpleGraph.indepNum]
+    match: definition
+    note: >-
+      IsNClique n s and IsNIndepSet n s say that the finite set s has n elements and is a clique or an
+      independent set. The numbers are defined for every graph as suprema of sets of natural numbers. If
+      the set is not bounded, this supremum is 0 in Mathlib.
+    checked: 2026-12-23
+
+prop:clique-complement:
+  - decl: [SimpleGraph.isClique_compl, SimpleGraph.isIndepSet_compl, SimpleGraph.cliqueNum_compl, SimpleGraph.indepNum_compl]
+    match: same
+    note: >-
+      The last two declarations need no finiteness.
+    checked: 2026-12-23
+
+prop:clique-complete-subgraph:
+  - decl: [SimpleGraph.induce_eq_top, SimpleGraph.not_cliqueFree_iff_top_isContained, SimpleGraph.IsClique.finsetMap, SimpleGraph.CliqueFree.anti_isContained, SimpleGraph.is3Clique_iff_exists_cycle_length_three]
+    match: partial
+    note: >-
+      The declarations are (1), (2), (3), and (4) in this order, with two of them for (3). CliqueFree n
+      says that there is no clique with n elements, and G ⊑ H says that there is an injective homomorphism
+      from G to H. The inequality of the clique numbers in (3) is not stated.
+    checked: 2026-12-23
+
+prop:clique-number:
+  - decl: [SimpleGraph.cliqueNum_ne_zero_of_finite, SimpleGraph.cliqueNum_le_natCard, SimpleGraph.cliqueNum_eq_natCard, SimpleGraph.cliqueNum_bot, SimpleGraph.cliqueFree_two]
+    match: partial
+    note: >-
+      The first two declarations are (1), and the third one is (2). The fourth one says that an edgeless
+      graph has the clique number 1. The converse is only stated for cliques with two elements, in the
+      last declaration.
+    checked: 2026-12-23
+
+prop:triangle-free-neighbourhoods:
+  - decl: SimpleGraph.isIndepSet_neighborSet_of_triangleFree
+    match: same
+    note: >-
+      A graph without triangles is a graph with CliqueFree 3.
+    checked: 2026-12-23
+
+def:vertex-cover:
+  - decl: [SimpleGraph.IsVertexCover, SimpleGraph.vertexCoverNum]
+    match: definition
+    note: >-
+      The vertex cover number is defined for every graph, as an element of ℕ∞. It is the infimum of the
+      numbers of elements of the vertex covers.
+    checked: 2026-12-23
+
+prop:vertex-cover-complement:
+  - decl: [SimpleGraph.isIndepSet_compl_iff_isVertexCover, SimpleGraph.isVertexCover_compl]
+    match: partial
+    note: >-
+      The declarations are the first assertion, for a set and for its complement. The equality of the
+      numbers is not stated.
+    checked: 2026-12-23
+
+prop:vertex-cover-number:
+  - decl: [SimpleGraph.vertexCoverNum_eq_zero, SimpleGraph.vertexCoverNum_le_card_sub_one, SimpleGraph.vertexCoverNum_top, SimpleGraph.vertexCoverNum_le_encard_edgeSet, SimpleGraph.IsContained.vertexCoverNum_le_vertexCoverNum]
+    match: general
+    note: >-
+      The declarations hold for infinite graphs too, with values in ℕ∞. The second and the third one are
+      (2).
+    checked: 2026-12-23
+
+# 17 Colourings of graphs
+
+def:graph-colouring:
+  - decl: [SimpleGraph.Coloring, SimpleGraph.Coloring.colorClass, SimpleGraph.Colorable, SimpleGraph.chromaticNumber]
+    match: definition
+    note: >-
+      A colouring is defined as a homomorphism to a complete graph. The colours of the n-colourings are
+      the elements of Fin n, which are 0, …, n - 1. The chromatic number is an element of ℕ∞.
+    checked: 2026-12-23
+
+prop:colouring-homomorphism:
+  - decl: [SimpleGraph.Coloring, SimpleGraph.Coloring.colorable, SimpleGraph.Colorable.mono, SimpleGraph.chromaticNumber_le_iff_colorable, SimpleGraph.Colorable.of_hom, SimpleGraph.chromaticNumber_mono_of_hom, SimpleGraph.chromaticNumber_mono, SimpleGraph.chromaticNumber_congr]
+    match: same
+    note: >-
+      The first assertion is the definition of Coloring. The next three declarations are (2), and the last
+      four are (3) and its consequences for subgraphs with the same vertices and for isomorphic graphs.
+    checked: 2026-12-23
+
+prop:colour-classes:
+  - decl: [SimpleGraph.Coloring.isIndepSet_colorClass, SimpleGraph.Coloring.colorClasses_isPartition, SimpleGraph.partitionable_iff_colorable]
+    match: same
+    note: >-
+      The first two declarations are (1), and the last one is (2). Partitionable n says that there is a
+      partition of the vertices into at most n independent sets.
+    checked: 2026-12-23
+
+prop:chromatic-number-bounds:
+  - decl: [SimpleGraph.IsClique.card_le_chromaticNumber, SimpleGraph.cliqueNum_le_chromaticNumber, SimpleGraph.chromaticNumber_le_card, SimpleGraph.chromaticNumber_eq_card_iff, SimpleGraph.chromaticNumber_top_eq_top_of_infinite]
+    match: partial
+    note: >-
+      The declarations are (1), the first two inequalities in (2), (3), and (4) in this order. The
+      inequality with the independence number in (2) is not stated.
+    checked: 2026-12-23
+
+prop:small-chromatic-number:
+  - decl: [SimpleGraph.chromaticNumber_eq_zero_iff, SimpleGraph.chromaticNumber_eq_one_iff, SimpleGraph.chromaticNumber_le_two_iff_isBipartite, SimpleGraph.isBipartite_iff_exists_isBipartiteWith, SimpleGraph.isBipartite_iff_forall_walk_even_length]
+    match: same
+    note: >-
+      The first two declarations are (1) and (2). In Mathlib a bipartite graph is defined as a
+      2-colourable graph, and the fourth declaration says that this holds if and only if there is a
+      bipartition. The last one is about closed walks.
+    checked: 2026-12-23
+
+prop:chromatic-number-components:
+  - decl: SimpleGraph.colorable_iff_forall_connectedComponent
+    match: partial
+    note: >-
+      The declaration is the first assertion. The second one is not stated.
+    checked: 2026-12-23
+
+prop:surjective-colourings:
+  - decl: [SimpleGraph.le_chromaticNumber_iff_forall_surjective, SimpleGraph.chromaticNumber_eq_iff_forall_surjective]
+    match: same
+    note: >-
+      The two declarations are the two assertions.
+    checked: 2026-12-23
+
+prop:chromatic-number-cycles:
+  - decl: [SimpleGraph.chromaticNumber_pathGraph, SimpleGraph.chromaticNumber_cycleGraph_of_even, SimpleGraph.chromaticNumber_cycleGraph_of_odd]
+    match: same
+    note: >-
+      The graphs pathGraph n and cycleGraph n have the vertices 0, …, n - 1. The declaration for even n
+      includes n = 2, for which cycleGraph n has two vertices and one edge.
+    checked: 2026-12-23
+
+def:complete-multipartite-graph:
+  - decl: SimpleGraph.completeMultipartiteGraph
+    match: definition
+    note: >-
+      The vertices are the pairs of an index i and an element of the type V i, so the parts are pairwise
+      disjoint by construction.
+    checked: 2026-12-23
+
+prop:complete-multipartite-graph:
+  - decl: [SimpleGraph.completeMultipartiteGraph.chromaticNumber, SimpleGraph.cliqueFree_completeMultipartiteGraph, SimpleGraph.completeMultipartiteGraph.not_cliqueFree_of_le_card]
+    match: same
+    note: >-
+      That the parts are nonempty is given by a choice f of an element of every part. The second
+      declaration needs no nonempty parts.
+    checked: 2026-12-23
+
+# 18 Matchings and Tutte's theorem
+
+def:graph-matching:
+  - decl: [SimpleGraph.Subgraph.IsMatching, SimpleGraph.Subgraph.IsPerfectMatching]
+    match: definition
+    note: >-
+      A matching is defined as a subgraph in which every vertex has exactly one neighbour. The vertices of
+      this subgraph are the vertices that the matching covers. A perfect matching is a matching that is a
+      spanning subgraph.
+    checked: 2026-12-23
+
+prop:matching-vertices:
+  - decl: [SimpleGraph.Subgraph.IsMatching.even_card, SimpleGraph.Subgraph.IsPerfectMatching.even_card, SimpleGraph.Subgraph.IsPerfectMatching.induce_connectedComponent_isMatching, SimpleGraph.ConnectedComponent.even_card_of_isPerfectMatching]
+    match: partial
+    note: >-
+      The first two declarations say that the numbers in (1) are even. The formula 2|M| is not stated. The
+      last two declarations are (2), and the last one is for finite graphs.
+    checked: 2026-12-23
+
+prop:clique-matching:
+  - decl: SimpleGraph.IsClique.even_iff_exists_isMatching
+    match: same
+    note: >-
+      The assertion on complete graphs is the case in which the clique is the set of all vertices.
+    checked: 2026-12-23
+
+prop:two-perfect-matchings:
+  - decl: [SimpleGraph.Subgraph.IsPerfectMatching.symmDiff_isCycles, SimpleGraph.Subgraph.IsPerfectMatching.isAlternating_symmDiff_left, SimpleGraph.Subgraph.IsPerfectMatching.isAlternating_symmDiff_right, SimpleGraph.IsCycles.exists_cycle_toSubgraph_verts_eq_connectedComponentSupp]
+    match: partial
+    note: >-
+      The matchings may belong to two different graphs with the same vertices. The first three
+      declarations are (1). IsCycles says that every vertex with a neighbour has exactly two neighbours,
+      and the last declaration gives a cycle with the vertices of a component of such a finite graph. That
+      its length is even is not stated.
+    checked: 2026-12-23
+
+prop:matching-exchange:
+  - decl: SimpleGraph.Subgraph.IsPerfectMatching.symmDiff_of_isAlternating
+    match: general
+    note: >-
+      The cycle is replaced by a graph with the same vertices in which every vertex with a neighbour has
+      exactly two neighbours, one of which is its partner in the matching.
+    checked: 2026-12-23
+
+lem:universal-vertices-matching:
+  - decl: SimpleGraph.Subgraph.IsPerfectMatching.exists_of_isClique_supp
+    match: same
+    note: >-
+      The set S is G.universalVerts, and the inequality is the negation of IsTutteViolator.
+    checked: 2026-12-23
+
+thm:tutte:
+  - decl: [SimpleGraph.tutte, SimpleGraph.IsTutteViolator]
+    match: same
+    note: >-
+      A Tutte violator is a set u of vertices such that the number of odd components of the graph without
+      u is larger than the number of elements of u. The theorem says that there is a perfect matching if
+      and only if there is no Tutte violator.
     checked: 2026-12-23

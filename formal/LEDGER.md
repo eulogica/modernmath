@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 7005 | 93 | 0 | 7098 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 7080 | 93 | 0 | 7173 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -4862,6 +4862,15 @@ group.
 | `Similar.trans` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Similarity.lean`, line 98 | `prop:congruent-families` | Mathlib |  |
 | `SimpleGraph` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 93 | `def:graph` | Mathlib |  |
 | `SimpleGraph.Adj.diff_dist_adj` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Metric.lean`, line 319 | `prop:graph-distance` | Mathlib |  |
+| `SimpleGraph.CliqueFree.anti_isContained` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 441 | `prop:clique-complete-subgraph` | Mathlib |  |
+| `SimpleGraph.Colorable` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 161 | `def:graph-colouring` | Mathlib |  |
+| `SimpleGraph.Colorable.mono` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 271 | `prop:colouring-homomorphism` | Mathlib |  |
+| `SimpleGraph.Colorable.of_hom` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 286 | `prop:colouring-homomorphism` | Mathlib |  |
+| `SimpleGraph.Coloring` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 72 | `def:graph-colouring`, `prop:colouring-homomorphism` | Mathlib |  |
+| `SimpleGraph.Coloring.colorClass` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 97 | `def:graph-colouring` | Mathlib |  |
+| `SimpleGraph.Coloring.colorClasses_isPartition` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 104 | `prop:colour-classes` | Mathlib |  |
+| `SimpleGraph.Coloring.colorable` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 274 | `prop:colouring-homomorphism` | Mathlib |  |
+| `SimpleGraph.Coloring.isIndepSet_colorClass` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 121 | `prop:colour-classes` | Mathlib |  |
 | `SimpleGraph.Connected` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 359 | `def:connected-graph` | Mathlib |  |
 | `SimpleGraph.Connected.card_vert_le_card_edgeSet_add_one` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 468 | `cor:connected-number-of-edges` | Mathlib |  |
 | `SimpleGraph.Connected.exists_connected_induce_compl_singleton_of_finite_nontrivial` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 555 | `prop:connected-enumeration` | Mathlib |  |
@@ -4872,6 +4881,7 @@ group.
 | `SimpleGraph.Connected.mono` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 379 | `prop:graph-components` | Mathlib |  |
 | `SimpleGraph.ConnectedComponent` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 435 | `def:connected-graph` | Mathlib |  |
 | `SimpleGraph.ConnectedComponent.connected_toSimpleGraph` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 757 | `prop:graph-components` | Mathlib |  |
+| `SimpleGraph.ConnectedComponent.even_card_of_isPerfectMatching` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 307 | `prop:matching-vertices` | Mathlib |  |
 | `SimpleGraph.ConnectedComponent.maximal_connected_induce_iff` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 769 | `prop:graph-components` | Mathlib |  |
 | `SimpleGraph.ConnectedComponent.mem_supp_of_adj_mem_supp` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 707 | `prop:graph-components` | Mathlib |  |
 | `SimpleGraph.ConnectedComponent.supp` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 612 | `def:connected-graph` | Mathlib |  |
@@ -4890,16 +4900,27 @@ group.
 | `SimpleGraph.IsBipartiteWith` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Bipartite.lean`, line 82 | `def:bipartite-graph` | Mathlib |  |
 | `SimpleGraph.IsBipartiteWith.encard_edgeSet_le` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Bipartite.lean`, line 516 | `cor:bipartite-number-of-edges` | Mathlib |  |
 | `SimpleGraph.IsBridge` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 854 | `def:bridge` | Mathlib |  |
+| `SimpleGraph.IsClique` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 47 | `def:graph-clique` | Mathlib |  |
+| `SimpleGraph.IsClique.card_le_chromaticNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 544 | `prop:chromatic-number-bounds` | Mathlib |  |
+| `SimpleGraph.IsClique.even_iff_exists_isMatching` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 289 | `prop:clique-matching` | Mathlib |  |
+| `SimpleGraph.IsClique.finsetMap` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 193 | `prop:clique-complete-subgraph` | Mathlib |  |
+| `SimpleGraph.IsContained.vertexCoverNum_le_vertexCoverNum` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 181 | `prop:vertex-cover-number` | Mathlib |  |
+| `SimpleGraph.IsCycles.exists_cycle_toSubgraph_verts_eq_connectedComponentSupp` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 526 | `prop:two-perfect-matchings` | Mathlib |  |
 | `SimpleGraph.IsEdgeConnected` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 37 | `def:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.IsEdgeConnected.le_degree` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 106 | `prop:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.IsEdgeReachable` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 32 | `def:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.IsEdgeReachable.anti` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 64 | `prop:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.IsEdgeReachable.le_degree` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 98 | `prop:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.IsEdgeReachable.trans` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 56 | `prop:edge-connectivity` | Mathlib |  |
+| `SimpleGraph.IsIndepSet` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 915 | `def:graph-clique` | Mathlib |  |
 | `SimpleGraph.IsIsolated` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 1058 | `def:vertex-degree` | Mathlib |  |
+| `SimpleGraph.IsNClique` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 243 | `def:graph-clique` | Mathlib |  |
+| `SimpleGraph.IsNIndepSet` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 976 | `def:graph-clique` | Mathlib |  |
 | `SimpleGraph.IsRegularOfDegree` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 390 | `def:vertex-degree` | Mathlib |  |
 | `SimpleGraph.IsTree` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 56 | `def:graph-tree` | Mathlib |  |
 | `SimpleGraph.IsTree.exists_ne_and_degree_eq_one` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 536 | `prop:tree-leaves` | Mathlib |  |
+| `SimpleGraph.IsTutteViolator` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Tutte.lean`, line 34 | `thm:tutte` | Mathlib |  |
+| `SimpleGraph.IsVertexCover` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 35 | `def:vertex-cover` | Mathlib |  |
 | `SimpleGraph.Iso` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Maps.lean`, line 411 | `def:graph-homomorphism` | Mathlib |  |
 | `SimpleGraph.Iso.card_edgeFinset_eq` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 648 | `prop:vertex-degree` | Mathlib |  |
 | `SimpleGraph.Iso.degree_eq` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 653 | `prop:vertex-degree` | Mathlib |  |
@@ -4912,8 +4933,16 @@ group.
 | `SimpleGraph.Reachable` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 52 | `def:connected-graph` | Mathlib |  |
 | `SimpleGraph.Reachable.reachable_deleteEdges_of_not_isBridge` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 958 | `prop:bridge` | Mathlib |  |
 | `SimpleGraph.Subgraph` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Subgraph.lean`, line 61 | `def:subgraph` | Mathlib |  |
-| `SimpleGraph.Subgraph.IsMatching` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 67 | `cor:hall-matchings` | Mathlib |  |
-| `SimpleGraph.Subgraph.IsPerfectMatching` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 236 | `cor:hall-matchings` | Mathlib |  |
+| `SimpleGraph.Subgraph.IsMatching` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 67 | `def:graph-matching` | Mathlib |  |
+| `SimpleGraph.Subgraph.IsMatching.even_card` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 247 | `prop:matching-vertices` | Mathlib |  |
+| `SimpleGraph.Subgraph.IsPerfectMatching` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 236 | `def:graph-matching` | Mathlib |  |
+| `SimpleGraph.Subgraph.IsPerfectMatching.even_card` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 265 | `prop:matching-vertices` | Mathlib |  |
+| `SimpleGraph.Subgraph.IsPerfectMatching.exists_of_isClique_supp` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Tutte.lean`, line 121 | `lem:universal-vertices-matching` | Mathlib |  |
+| `SimpleGraph.Subgraph.IsPerfectMatching.induce_connectedComponent_isMatching` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 278 | `prop:matching-vertices` | Mathlib |  |
+| `SimpleGraph.Subgraph.IsPerfectMatching.isAlternating_symmDiff_left` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 625 | `prop:two-perfect-matchings` | Mathlib |  |
+| `SimpleGraph.Subgraph.IsPerfectMatching.isAlternating_symmDiff_right` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 634 | `prop:two-perfect-matchings` | Mathlib |  |
+| `SimpleGraph.Subgraph.IsPerfectMatching.symmDiff_isCycles` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 438 | `prop:two-perfect-matchings` | Mathlib |  |
+| `SimpleGraph.Subgraph.IsPerfectMatching.symmDiff_of_isAlternating` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 599 | `prop:matching-exchange` | Mathlib |  |
 | `SimpleGraph.Subgraph.IsSpanning` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Subgraph.lean`, line 154 | `def:subgraph` | Mathlib |  |
 | `SimpleGraph.Walk` | Mathlib | inductive | `Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean`, line 55 | `def:graph-walk` | Mathlib |  |
 | `SimpleGraph.Walk.IsCircuit.isCycle_cycleBypass` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Paths.lean`, line 1067 | `prop:finding-cycles` | Mathlib |  |
@@ -4946,8 +4975,36 @@ group.
 | `SimpleGraph.card_edgeFinset_le_card_choose_two` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 145 | `prop:maximal-number-of-edges` | Mathlib |  |
 | `SimpleGraph.card_edgeFinset_top_eq_card_choose_two` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 140 | `prop:maximal-number-of-edges` | Mathlib |  |
 | `SimpleGraph.center` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Diam.lean`, line 436 | `def:graph-diameter` | Mathlib |  |
+| `SimpleGraph.chromaticNumber` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 208 | `def:graph-colouring` | Mathlib |  |
+| `SimpleGraph.chromaticNumber_congr` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 627 | `prop:colouring-homomorphism` | Mathlib |  |
+| `SimpleGraph.chromaticNumber_cycleGraph_of_even` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean`, line 99 | `prop:chromatic-number-cycles` | Mathlib |  |
+| `SimpleGraph.chromaticNumber_cycleGraph_of_odd` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean`, line 126 | `prop:chromatic-number-cycles` | Mathlib |  |
+| `SimpleGraph.chromaticNumber_eq_card_iff` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 478 | `prop:chromatic-number-bounds` | Mathlib |  |
+| `SimpleGraph.chromaticNumber_eq_iff_forall_surjective` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 434 | `prop:surjective-colourings` | Mathlib |  |
+| `SimpleGraph.chromaticNumber_eq_one_iff` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 499 | `prop:small-chromatic-number` | Mathlib |  |
+| `SimpleGraph.chromaticNumber_eq_zero_iff` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 492 | `prop:small-chromatic-number` | Mathlib |  |
+| `SimpleGraph.chromaticNumber_le_card` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 482 | `prop:chromatic-number-bounds` | Mathlib |  |
+| `SimpleGraph.chromaticNumber_le_iff_colorable` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 331 | `prop:colouring-homomorphism` | Mathlib |  |
+| `SimpleGraph.chromaticNumber_le_two_iff_isBipartite` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Bipartite.lean`, line 311 | `prop:small-chromatic-number` | Mathlib |  |
+| `SimpleGraph.chromaticNumber_mono` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 401 | `prop:colouring-homomorphism` | Mathlib |  |
+| `SimpleGraph.chromaticNumber_mono_of_hom` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 405 | `prop:colouring-homomorphism` | Mathlib |  |
+| `SimpleGraph.chromaticNumber_pathGraph` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean`, line 53 | `prop:chromatic-number-cycles` | Mathlib |  |
+| `SimpleGraph.chromaticNumber_top_eq_top_of_infinite` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 450 | `prop:chromatic-number-bounds` | Mathlib |  |
+| `SimpleGraph.cliqueFree_completeMultipartiteGraph` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 482 | `prop:complete-multipartite-graph` | Mathlib |  |
+| `SimpleGraph.cliqueFree_two` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 551 | `prop:clique-number` | Mathlib |  |
+| `SimpleGraph.cliqueNum` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 735 | `def:graph-clique` | Mathlib |  |
+| `SimpleGraph.cliqueNum_bot` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 791 | `prop:clique-number` | Mathlib |  |
+| `SimpleGraph.cliqueNum_compl` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 1058 | `prop:clique-complement` | Mathlib |  |
+| `SimpleGraph.cliqueNum_eq_natCard` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 799 | `prop:clique-number` | Mathlib |  |
+| `SimpleGraph.cliqueNum_le_chromaticNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 548 | `prop:chromatic-number-bounds` | Mathlib |  |
+| `SimpleGraph.cliqueNum_le_natCard` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 767 | `prop:clique-number` | Mathlib |  |
+| `SimpleGraph.cliqueNum_ne_zero_of_finite` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 752 | `prop:clique-number` | Mathlib |  |
+| `SimpleGraph.colorable_iff_forall_connectedComponent` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 306 | `prop:chromatic-number-components` | Mathlib |  |
 | `SimpleGraph.compl_adj` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 249 | `def:graph` | Mathlib |  |
 | `SimpleGraph.completeGraph` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 325 | `def:graph` | Mathlib |  |
+| `SimpleGraph.completeMultipartiteGraph` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Maps.lean`, line 250 | `def:complete-multipartite-graph` | Mathlib |  |
+| `SimpleGraph.completeMultipartiteGraph.chromaticNumber` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 590 | `prop:complete-multipartite-graph` | Mathlib |  |
+| `SimpleGraph.completeMultipartiteGraph.not_cliqueFree_of_le_card` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 503 | `prop:complete-multipartite-graph` | Mathlib |  |
 | `SimpleGraph.connected_iff_ediam_ne_top` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Diam.lean`, line 221 | `prop:radius-diameter` | Mathlib |  |
 | `SimpleGraph.connected_of_ediam_ne_top` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Diam.lean`, line 196 | `prop:radius-diameter` | Mathlib |  |
 | `SimpleGraph.connected_or_connected_compl` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 425 | `prop:connected-or-complement` | Mathlib |  |
@@ -4982,28 +5039,38 @@ group.
 | `SimpleGraph.exists_ne_odd_degree_of_exists_odd_degree` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean`, line 159 | `cor:odd-degree-vertices` | Mathlib |  |
 | `SimpleGraph.girth` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Girth.lean`, line 117 | `def:graph-cycle` | Mathlib |  |
 | `SimpleGraph.iUnion_connectedComponentSupp` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 826 | `prop:graph-components` | Mathlib |  |
+| `SimpleGraph.indepNum` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 1056 | `def:graph-clique` | Mathlib |  |
+| `SimpleGraph.indepNum_compl` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 1061 | `prop:clique-complement` | Mathlib |  |
 | `SimpleGraph.induce` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Maps.lean`, line 313 | `def:subgraph` | Mathlib |  |
+| `SimpleGraph.induce_eq_top` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 58 | `prop:clique-complete-subgraph` | Mathlib |  |
 | `SimpleGraph.induce_sUnion_connected_of_pairwise_not_disjoint` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Subgraph.lean`, line 647 | `prop:connected-union` | Mathlib |  |
+| `SimpleGraph.is3Clique_iff_exists_cycle_length_three` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 332 | `prop:clique-complete-subgraph` | Mathlib |  |
 | `SimpleGraph.isAcyclic_iff_forall_isBridge` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 170 | `prop:forest-characterisations` | Mathlib |  |
 | `SimpleGraph.isAcyclic_iff_path_unique` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 202 | `prop:forest-characterisations` | Mathlib |  |
 | `SimpleGraph.isBipartiteWith_sum_degrees_eq_card_edges` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Bipartite.lean`, line 269 | `prop:bipartite-degree-sum` | Mathlib |  |
 | `SimpleGraph.isBipartiteWith_sum_degrees_eq_card_edges'` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Bipartite.lean`, line 280 | `prop:bipartite-degree-sum` | Mathlib |  |
-| `SimpleGraph.isBipartite_iff_exists_isBipartiteWith` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Bipartite.lean`, line 307 | `def:bipartite-graph` | Mathlib |  |
-| `SimpleGraph.isBipartite_iff_forall_walk_even_length` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean`, line 158 | `thm:bipartite-odd-cycles` | Mathlib |  |
+| `SimpleGraph.isBipartite_iff_exists_isBipartiteWith` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Bipartite.lean`, line 307 | `def:bipartite-graph`, `prop:small-chromatic-number` | Mathlib |  |
+| `SimpleGraph.isBipartite_iff_forall_walk_even_length` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean`, line 158 | `prop:small-chromatic-number`, `thm:bipartite-odd-cycles` | Mathlib |  |
 | `SimpleGraph.isBridge_iff` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 857 | `def:bridge` | Mathlib |  |
 | `SimpleGraph.isBridge_iff_forall_cycle_notMem` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 941 | `prop:bridge` | Mathlib |  |
 | `SimpleGraph.isBridge_iff_forall_walk_mem_edges` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 884 | `prop:bridge` | Mathlib |  |
 | `SimpleGraph.isBridge_iff_not_isEdgeReachable_two` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 135 | `prop:edge-connectivity` | Mathlib |  |
+| `SimpleGraph.isClique_compl` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 925 | `prop:clique-complement` | Mathlib |  |
 | `SimpleGraph.isContained_iff_exists_iso_subgraph` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Copy.lean`, line 308 | `prop:graph-homomorphism-image` | Mathlib |  |
 | `SimpleGraph.isEdgeConnected_add_one` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 124 | `prop:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.isEdgeConnected_iff` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 39 | `def:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.isEdgeConnected_one` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 77 | `prop:edge-connectivity` | Mathlib |  |
 | `SimpleGraph.isEdgeConnected_two_iff_forall_not_isBridge` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean`, line 161 | `prop:edge-connectivity` | Mathlib |  |
+| `SimpleGraph.isIndepSet_compl` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 930 | `prop:clique-complement` | Mathlib |  |
+| `SimpleGraph.isIndepSet_compl_iff_isVertexCover` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 60 | `prop:vertex-cover-complement` | Mathlib |  |
+| `SimpleGraph.isIndepSet_neighborSet_of_triangleFree` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 947 | `prop:triangle-free-neighbourhoods` | Mathlib |  |
 | `SimpleGraph.isTree_iff_connected_and_card` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 479 | `cor:tree-number-of-edges` | Mathlib |  |
 | `SimpleGraph.isTree_iff_existsUnique_path` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 237 | `thm:tree-characterisations` | Mathlib |  |
 | `SimpleGraph.isTree_iff_isAcyclic_and_ncard_edgeSet_add_one_eq_card` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 511 | `cor:tree-number-of-edges` | Mathlib |  |
 | `SimpleGraph.isTree_iff_maximal_isAcyclic` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 437 | `thm:tree-characterisations` | Mathlib |  |
 | `SimpleGraph.isTree_iff_minimal_connected` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 355 | `thm:tree-characterisations` | Mathlib |  |
+| `SimpleGraph.isVertexCover_compl` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 66 | `prop:vertex-cover-complement` | Mathlib |  |
+| `SimpleGraph.le_chromaticNumber_iff_forall_surjective` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean`, line 426 | `prop:surjective-colourings` | Mathlib |  |
 | `SimpleGraph.length_eq_dist_of_subwalk` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Metric.lean`, line 360 | `prop:graph-distance` | Mathlib |  |
 | `SimpleGraph.maxDegree` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 491 | `def:vertex-degree` | Mathlib |  |
 | `SimpleGraph.maximal_isAcyclic_iff_reachable_eq` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Acyclic.lean`, line 406 | `thm:spanning-trees` | Mathlib |  |
@@ -5011,7 +5078,9 @@ group.
 | `SimpleGraph.neighborSet` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 449 | `def:graph` | Mathlib |  |
 | `SimpleGraph.nonempty_ends_of_infinite` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean`, line 48 | `thm:koenig-infinity-lemma` | Mathlib |  |
 | `SimpleGraph.nonempty_hom_of_forall_finite_subgraph_hom` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean`, line 157 | `prop:countable-graph-colouring`, `thm:de-bruijn-erdos` | Mathlib |  |
+| `SimpleGraph.not_cliqueFree_iff_top_isContained` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Clique.lean`, line 398 | `prop:clique-complete-subgraph` | Mathlib |  |
 | `SimpleGraph.pairwise_disjoint_supp_connectedComponent` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 817 | `prop:graph-components` | Mathlib |  |
+| `SimpleGraph.partitionable_iff_colorable` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Partition.lean`, line 140 | `prop:colour-classes` | Mathlib |  |
 | `SimpleGraph.radius` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Diam.lean`, line 341 | `def:graph-diameter` | Mathlib |  |
 | `SimpleGraph.radius_le_ediam` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Diam.lean`, line 387 | `prop:radius-diameter` | Mathlib |  |
 | `SimpleGraph.radius_ne_top_iff` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Diam.lean`, line 366 | `prop:radius-diameter` | Mathlib |  |
@@ -5019,6 +5088,12 @@ group.
 | `SimpleGraph.structure` | Mathlib | def | `Mathlib/ModelTheory/Graph.lean`, line 57 | `ex:first-order-structures` | Mathlib |  |
 | `SimpleGraph.sum_degrees_eq_twice_card_edges` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean`, line 101 | `thm:degree-sum` | Mathlib |  |
 | `SimpleGraph.three_le_egirth` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Girth.lean`, line 73 | `prop:girth-diameter` | Mathlib |  |
+| `SimpleGraph.tutte` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Tutte.lean`, line 316 | `thm:tutte` | Mathlib |  |
+| `SimpleGraph.vertexCoverNum` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 92 | `def:vertex-cover` | Mathlib |  |
+| `SimpleGraph.vertexCoverNum_eq_zero` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 125 | `prop:vertex-cover-number` | Mathlib |  |
+| `SimpleGraph.vertexCoverNum_le_card_sub_one` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 129 | `prop:vertex-cover-number` | Mathlib |  |
+| `SimpleGraph.vertexCoverNum_le_encard_edgeSet` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 147 | `prop:vertex-cover-number` | Mathlib |  |
+| `SimpleGraph.vertexCoverNum_top` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/VertexCover.lean`, line 161 | `prop:vertex-cover-number` | Mathlib |  |
 | `Specializes` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 210 | `def:specialisation` | Mathlib |  |
 | `Specializes.joinedIn` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 246 | `prop:paths` | Mathlib |  |
 | `Specializes.map` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 175 | `prop:specialisation-maps` | Mathlib |  |

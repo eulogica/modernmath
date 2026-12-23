@@ -24,7 +24,8 @@ This page contains the following statements.
 
 In the form for maps ({prf:ref}`cor-hall-relations`) the theorem is also called Hall's selection theorem,
 and it is used in this form for [quasi-isometries of groups](#sec-quasi-isometries). Rado's selection
-principle is deduced from Tychonoff's theorem below. [Kőnig's infinity lemma](#sec-koenig-infinity-lemma) serves the same purpose for sequences of finite sets.
+principle is deduced from Tychonoff's theorem below. [Kőnig's infinity lemma](#sec-koenig-infinity-lemma) serves the same purpose for sequences of finite sets. Colourings of
+graphs are defined in {prf:ref}`def-graph-colouring`, and matchings in {prf:ref}`def-graph-matching`.
 
 :::{prf:theorem} Rado's selection principle
 :label: thm-rado-selection
@@ -55,12 +56,11 @@ compact, there is an element $f$ that belongs to $C_F$ for every finite set $F\s
 :label: thm-de-bruijn-erdos
 
 Let $G$ be a graph with vertex set $V$ and let $k\in\mathbb{N}$. Suppose that for every finite set
-$F\subseteq V$ the induced subgraph $G[F]$ has a colouring with $k$ colours, as in
-{prf:ref}`prop-countable-graph-colouring`. Then $G$ has a colouring with $k$ colours.
+$F\subseteq V$ the induced subgraph $G[F]$ is $k$-colourable. Then $G$ is $k$-colourable.
 :::
 
 :::{prf:proof}
-For every finite set $F\subseteq V$ let $f_F\colon F\to\{1,\dots,k\}$ be a colouring of $G[F]$. Let $f\colon V\to\{1,\dots,k\}$ be the function that {prf:ref}`thm-rado-selection` gives. If $v$ and
+For every finite set $F\subseteq V$ let $f_F$ be a $k$-colouring of $G[F]$. Let $f\colon V\to\{1,\dots,k\}$ be the function that {prf:ref}`thm-rado-selection` gives. If $v$ and
 $w$ are adjacent vertices, there is a finite set $G'\supseteq\{v,w\}$ of vertices such that $f$ and $f_{G'}$
 agree on $\{v,w\}$. So $f(v)=f_{G'}(v)\neq f_{G'}(w)=f(w)$.
 :::
@@ -164,8 +164,6 @@ $(x,h(x))\in R$ for every $x\in X$.
 :::{prf:corollary} Matchings in bipartite graphs
 :label: cor-hall-matchings
 
-A *matching* of a graph is a set $M$ of edges such that every vertex belongs to at most one edge in $M$.
-It *covers* a vertex that belongs to an edge in $M$, and it is *perfect* if it covers every vertex.
 Let $G$ be a locally finite bipartite graph with the bipartition $(X,Y)$. For a set $F$ of vertices let $N(F)$ be the set of the
 vertices that are adjacent to an element of $F$.
 
