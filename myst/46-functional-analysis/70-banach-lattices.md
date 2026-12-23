@@ -489,7 +489,7 @@ then $x\perp x$ and $x=0$.
 Then $x_n\in E_u$ for every $n$.
 :::
 
-:::{prf:lemma} Stone–Weierstrass, lattice form
+:::{prf:lemma} Stone–Weierstrass theorem, lattice form
 :label: lem-lattice-stone-weierstrass
 
 Let $K$ be a compact Hausdorff space and $U$ a vector sublattice of $C(K)$ that contains the
