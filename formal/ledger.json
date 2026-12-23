@@ -3186,6 +3186,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "BoundedContinuousFunction",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Basic.lean",
+  "kind": "structure",
+  "line": 41,
+  "labels": [
+   "def:bounded-continuous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BoundedContinuousFunction.arzela_ascoli",
   "source": "mathlib",
   "file": "Mathlib/Topology/ContinuousMap/Bounded/ArzelaAscoli.lean",
@@ -3225,6 +3238,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "BoundedContinuousFunction.dist_eq_iSup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Basic.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "def:bounded-continuous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.dist_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Basic.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "prop:bounded-continuous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BoundedContinuousFunction.exists_norm_eq_domRestrict_eq_of_closed",
   "source": "mathlib",
   "file": "Mathlib/Topology/TietzeExtension.lean",
@@ -3232,6 +3271,163 @@
   "line": 283,
   "labels": [
    "thm:tietze-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.instCStarRing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Star.lean",
+  "kind": "instance",
+  "line": 87,
+  "labels": [
+   "prop:bounded-continuous-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.instCompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Basic.lean",
+  "kind": "instance",
+  "line": 313,
+  "labels": [
+   "prop:bounded-continuous-maps",
+   "prop:bounded-continuous-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.instNonUnitalNormedRing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Normed.lean",
+  "kind": "instance",
+  "line": 413,
+  "labels": [
+   "prop:bounded-continuous-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.instNormedAddCommGroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Normed.lean",
+  "kind": "instance",
+  "line": 205,
+  "labels": [
+   "prop:bounded-continuous-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.instNormedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Normed.lean",
+  "kind": "instance",
+  "line": 273,
+  "labels": [
+   "prop:bounded-continuous-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.isInducing_coeFn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Basic.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "prop:bounded-continuous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.lipschitz_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Basic.lean",
+  "kind": "theorem",
+  "line": 399,
+  "labels": [
+   "prop:bounded-continuous-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.lipschitz_compContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Basic.lean",
+  "kind": "theorem",
+  "line": 360,
+  "labels": [
+   "prop:bounded-continuous-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.lipschitz_eval_const",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Basic.lean",
+  "kind": "theorem",
+  "line": 294,
+  "labels": [
+   "prop:bounded-continuous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.norm_const_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Normed.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:bounded-continuous-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.norm_eq_iSup_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Normed.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:bounded-continuous-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedContinuousFunction.tendsto_iff_tendstoUniformly",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Basic.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:bounded-continuous-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -8203,6 +8399,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CompactlySupportedContinuousMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/CompactlySupported.lean",
+  "kind": "structure",
+  "line": 40,
+  "labels": [
+   "def:vanishing-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompactlySupportedContinuousMap.continuousMapEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/CompactlySupported.lean",
+  "kind": "def",
+  "line": 138,
+  "labels": [
+   "prop:vanishing-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CompareReals.bourbakiPkg",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/CompareReals.lean",
@@ -10768,6 +10990,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearMap.compLeftContinuousBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Bounded/Normed.lean",
+  "kind": "def",
+  "line": 290,
+  "labels": [
+   "prop:bounded-continuous-normed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearMap.eq_adjoint_iff",
   "source": "mathlib",
   "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
@@ -11474,6 +11709,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousMap.abs_mem_subalgebra_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "prop:closed-subalgebra-lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousMap.coev",
   "source": "mathlib",
   "file": "Mathlib/Topology/CompactOpen.lean",
@@ -11481,6 +11729,19 @@
   "line": 466,
   "labels": [
    "def:curried-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.compStarAlgHom'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Star.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "thm:homomorphisms-continuous"
   ],
   "sha256": null,
   "group": 2,
@@ -11546,6 +11807,19 @@
   "line": 402,
   "labels": [
    "prop:compact-open-restriction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.continuousMap_mem_subalgebra_closure_of_separatesPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
+  "kind": "theorem",
+  "line": 284,
+  "labels": [
+   "thm:stone-weierstrass"
   ],
   "sha256": null,
   "group": 2,
@@ -11748,6 +12022,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousMap.exists_finite_sum_mul_approximation_of_mem_uniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/ProdApproximation.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "cor:approximation-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.exists_mem_subalgebra_near_continuousMap_of_separatesPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
+  "kind": "theorem",
+  "line": 295,
+  "labels": [
+   "thm:stone-weierstrass"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.exists_mem_subalgebra_near_continuous_of_isCompact_of_separatesPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
+  "kind": "theorem",
+  "line": 321,
+  "labels": [
+   "cor:stone-weierstrass-compact-open"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.exists_mem_subalgebra_near_continuous_of_separatesPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "thm:stone-weierstrass"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousMap.exists_restrict_eq",
   "source": "mathlib",
   "file": "Mathlib/Topology/TietzeExtension.lean",
@@ -11795,6 +12121,123 @@
   "line": 371,
   "labels": [
    "prop:compact-open-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.idealOfSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "def:zero-set-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.idealOfSet_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:zero-set-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.idealOfSet_ofIdeal_eq_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "theorem",
+  "line": 188,
+  "labels": [
+   "thm:closed-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.idealOfSet_ofIdeal_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "theorem",
+  "line": 291,
+  "labels": [
+   "thm:closed-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.idealOf_compl_singleton_isMaximal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "theorem",
+  "line": 345,
+  "labels": [
+   "thm:maximal-ideals-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.idealOpensGI",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "def",
+  "line": 326,
+  "labels": [
+   "thm:closed-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.ideal_gc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:zero-set-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.ideal_isMaximal_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "theorem",
+  "line": 357,
+  "labels": [
+   "thm:maximal-ideals-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.inf_mem_closed_subalgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "prop:closed-subalgebra-lattice"
   ],
   "sha256": null,
   "group": 2,
@@ -11931,6 +12374,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousMap.isUnit_iff_forall_ne_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Units.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:spectrum-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.isometryEquivBoundedOfCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Compact.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "prop:bounded-continuous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousMap.prodHomeomorph",
   "source": "mathlib",
   "file": "Mathlib/Topology/CompactOpen.lean",
@@ -11957,6 +12426,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousMap.setOfIdeal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "def",
+  "line": 115,
+  "labels": [
+   "def:zero-set-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.setOfIdeal_eq_compl_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "theorem",
+  "line": 350,
+  "labels": [
+   "thm:maximal-ideals-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.setOfIdeal_ofSet_eq_interior",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "prop:zero-set-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.setOfIdeal_ofSet_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "thm:closed-ideals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.setOfIdeal_open",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:zero-set-ideal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousMap.sigmaCodHomeomorph",
   "source": "mathlib",
   "file": "Mathlib/Topology/ContinuousMap/Sigma.lean",
@@ -11977,6 +12511,84 @@
   "line": 324,
   "labels": [
    "prop:compact-open-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.spectrum_eq_range",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Units.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:spectrum-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.starSubalgebra_topologicalClosure_eq_top_of_separatesPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
+  "kind": "theorem",
+  "line": 398,
+  "labels": [
+   "thm:stone-weierstrass-complex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.subalgebra_topologicalClosure_eq_top_of_separatesPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "thm:stone-weierstrass"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.sublattice_closure_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "thm:lattice-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.summable_of_locally_summable_norm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Compact.lean",
+  "kind": "theorem",
+  "line": 479,
+  "labels": [
+   "thm:normal-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.sup_mem_closed_subalgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:closed-subalgebra-lattice"
   ],
   "sha256": null,
   "group": 2,
@@ -12035,6 +12647,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousMap.toZeroAtInfty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/ZeroAtInftyUnitization.lean",
+  "kind": "def",
+  "line": 168,
+  "labels": [
+   "prop:vanishing-one-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousMap.uncurry",
   "source": "mathlib",
   "file": "Mathlib/Topology/CompactOpen.lean",
@@ -12042,6 +12667,19 @@
   "line": 522,
   "labels": [
    "def:curried-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMapZero.adjoin_id_dense",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
+  "kind": "lemma",
+  "line": 627,
+  "labels": [
+   "cor:stone-weierstrass-vanishing"
   ],
   "sha256": null,
   "group": 2,
@@ -60988,6 +61626,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.SeparatesPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Logic/Function/Basic.lean",
+  "kind": "def",
+  "line": 1240,
+  "labels": [
+   "def:separating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.Sized",
   "source": "mathlib",
   "file": "Mathlib/Data/Finset/Slice.lean",
@@ -62395,6 +63046,19 @@
   "line": 194,
   "labels": [
    "def:polar"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Subalgebra.SeparatesPoints",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Algebra.lean",
+  "kind": "abbrev",
+  "line": 727,
+  "labels": [
+   "def:separating-functions"
   ],
   "sha256": null,
   "group": 2,
@@ -72926,6 +73590,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "WeakDual.CharacterSpace.continuousMapEval_bijective",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "theorem",
+  "line": 406,
+  "labels": [
+   "thm:characters-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "WeakDual.CharacterSpace.exists_apply_eq_zero",
   "source": "mathlib",
   "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
@@ -72959,6 +73636,32 @@
   "line": 188,
   "labels": [
    "thm:characters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.CharacterSpace.homeoEval",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Ideals.lean",
+  "kind": "def",
+  "line": 424,
+  "labels": [
+   "thm:characters-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "WeakDual.CharacterSpace.homeoEval_naturality",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean",
+  "kind": "lemma",
+  "line": 471,
+  "labels": [
+   "thm:homomorphisms-continuous"
   ],
   "sha256": null,
   "group": 2,
@@ -74962,6 +75665,136 @@
   "line": 116,
   "labels": [
    "thm:von-neumann-hierarchy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZeroAtInftyContinuousMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean",
+  "kind": "structure",
+  "line": 45,
+  "labels": [
+   "def:vanishing-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZeroAtInftyContinuousMap.ContinuousMap.liftZeroAtInfty",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean",
+  "kind": "def",
+  "line": 140,
+  "labels": [
+   "prop:vanishing-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZeroAtInftyContinuousMap.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean",
+  "kind": "def",
+  "line": 601,
+  "labels": [
+   "prop:vanishing-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZeroAtInftyContinuousMap.instCompleteSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean",
+  "kind": "instance",
+  "line": 451,
+  "labels": [
+   "prop:vanishing-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZeroAtInftyContinuousMap.isClosed_range_toBCF",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean",
+  "kind": "theorem",
+  "line": 434,
+  "labels": [
+   "prop:vanishing-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZeroAtInftyContinuousMap.isometry_toBCF",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean",
+  "kind": "theorem",
+  "line": 432,
+  "labels": [
+   "prop:vanishing-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZeroAtInftyContinuousMap.toOnePoint",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/ZeroAtInftyUnitization.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "prop:vanishing-one-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZeroAtInftyContinuousMap.uniformContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean",
+  "kind": "theorem",
+  "line": 346,
+  "labels": [
+   "prop:vanishing-at-infinity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZeroAtInftyContinuousMap.unitizationAlgEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/ZeroAtInftyUnitization.lean",
+  "kind": "def",
+  "line": 386,
+  "labels": [
+   "prop:vanishing-one-point"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ZeroAtInftyContinuousMap.unitizationEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/ZeroAtInftyUnitization.lean",
+  "kind": "def",
+  "line": 249,
+  "labels": [
+   "prop:vanishing-one-point"
   ],
   "sha256": null,
   "group": 2,
@@ -79305,6 +80138,19 @@
   "line": 259,
   "labels": [
    "cor:perfect-subset-closed"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_polynomial_near_of_continuousOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Weierstrass.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "thm:weierstrass-approximation"
   ],
   "sha256": null,
   "group": 2,
@@ -85338,6 +86184,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "polynomialFunctions.starClosure_topologicalClosure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
+  "kind": "theorem",
+  "line": 455,
+  "labels": [
+   "thm:weierstrass-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "polynomialFunctions.topologicalClosure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean",
+  "kind": "theorem",
+  "line": 448,
+  "labels": [
+   "thm:weierstrass-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "polynomialFunctions_closure_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Weierstrass.lean",
+  "kind": "theorem",
+  "line": 55,
+  "labels": [
+   "thm:weierstrass-approximation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "preCantorSet",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -86023,6 +86908,19 @@
   "line": 36,
   "labels": [
    "prop:invariant-under-power-preimage"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "span_fourier_closure_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Fourier/AddCircle.lean",
+  "kind": "alias",
+  "line": 689,
+  "labels": [
+   "ex:stone-weierstrass"
   ],
   "sha256": null,
   "group": 2,
