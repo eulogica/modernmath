@@ -6665,3 +6665,94 @@ thm:ind-subspaces:
     match: same
     note: The three declarations are the three claims.
     checked: 2026-12-23
+
+def:locally-finite-support:
+  - decl: [Function.locallyFinsuppWithin, Function.locallyFinsupp, LocallyFiniteSupport, LocallyFiniteSupport.iff_locallyFinite_support]
+    match: definition
+    note: >-
+      The first two declarations are the types of these functions, within U and on the whole space. The
+      third one is the property of a function on the whole space, and the last one is its description by
+      locally finite families.
+    checked: 2026-12-23
+
+prop:locally-finite-support:
+  - decl: [LocallyFiniteSupport.finite_inter_support_of_isCompact, Function.locallyFinsuppWithin.finiteSupport]
+    match: partial
+    note: >-
+      The first two claims of item (2). The first declaration is for functions on the whole space, and the
+      second one assumes that X is a Hausdorff space.
+    checked: 2026-12-23
+  - decl: [supportDiscreteWithin_iff_locallyFiniteWithin, Function.locallyFinsuppWithin.discreteSupport, Function.locallyFinsuppWithin.closedSupport]
+    match: partial
+    note: >-
+      Item (3). The first declaration is the equivalence of the first and the third condition. The second
+      one says that the support is discrete, and the last one is the last claim.
+    checked: 2026-12-23
+
+prop:locally-finite-support-operations:
+  - decl: [Function.locallyFinsuppWithin.mapRange, Function.locallyFinsuppWithin.support_mapRange_subset]
+    match: partial
+    note: The second claim of item (1), for one map.
+    checked: 2026-12-23
+  - decl: [Function.locallyFinsuppWithin.addSubgroup, Function.locallyFinsuppWithin.memAddSubgroup]
+    match: partial
+    note: Item (2), for groups that need not be abelian.
+    checked: 2026-12-23
+  - decl: [Function.locallyFinsuppWithin.le_def, Function.locallyFinsuppWithin.max_apply, Function.locallyFinsuppWithin.min_apply, Function.locallyFinsuppWithin.posPart_apply, Function.locallyFinsuppWithin.negPart_apply]
+    match: partial
+    note: >-
+      The formulas in item (3). The structure of a lattice-ordered group is given by instances without a
+      name, for linearly ordered groups.
+    checked: 2026-12-23
+  - decl: [Function.locallyFinsuppWithin.posPart_add, Function.locallyFinsuppWithin.negPart_add, Function.locallyFinsuppWithin.nsmul_posPart, Function.locallyFinsuppWithin.nsmul_negPart]
+    match: partial
+    note: The last four claims of item (4), for linearly ordered groups.
+    checked: 2026-12-23
+
+prop:locally-finite-support-restriction:
+  - decl: [Function.locallyFinsuppWithin.restrict, Function.locallyFinsuppWithin.restrictMonoidHom, Function.locallyFinsuppWithin.restrictOrderMonoidHom, Function.locallyFinsuppWithin.restrictLatticeHom, Function.locallyFinsuppWithin.restrict_posPart, Function.locallyFinsuppWithin.restrict_negPart]
+    match: partial
+    note: Item (1), except for the claim on repeated restrictions. Item (2) is not in Mathlib.
+    checked: 2026-12-23
+
+prop:locally-finite-support-points:
+  - decl: [Function.locallyFinsuppWithin.single, Function.locallyFinsuppWithin.sum_apply_smul_single_eq_self]
+    match: partial
+    note: >-
+      Item (1). The first declaration is for functions on the whole space, and the second one restricts
+      them to U.
+    checked: 2026-12-23
+  - decl: Function.locallyFinsuppWithin.exists_single_le_pos
+    match: partial
+    note: The first claim of item (3), for functions on the whole space.
+    checked: 2026-12-23
+
+prop:locally-finite-support-truncation:
+  - decl: [Function.locallyFinsuppWithin.truncate, Function.locallyFinsuppWithin.truncate_le, Function.locallyFinsuppWithin.truncate_nonneg, Function.locallyFinsuppWithin.support_truncate]
+    match: partial
+    note: Item (1), for values in a linearly ordered set with an element 0.
+    checked: 2026-12-23
+  - decl: [Function.locallyFinsuppWithin.truncateOrderHom, Function.locallyFinsuppWithin.truncateLatticeHom, Function.locallyFinsuppWithin.truncate_truncate]
+    match: partial
+    note: Item (2), for values in a linearly ordered set with an element 0.
+    checked: 2026-12-23
+
+def:locally-finite-pushforward:
+  - decl: [Function.locallyFinsupp.map, Function.locallyFinsupp.map_apply]
+    match: partial
+    note: >-
+      Mathlib defines the pushforward along spectral maps to prespectral spaces, which have the property
+      (P) by Proposition~\ref{prop:locally-finite-pushforward-maps}(1), and for semirings.
+    checked: 2026-12-23
+
+thm:locally-finite-pushforward:
+  - decl: [Function.locallyFinsupp.map, Function.locallyFinsupp.support_map_subset_of_forall_mem]
+    match: partial
+    note: >-
+      Item (1) for spectral maps to prespectral spaces, without the claim that the pushforward is a
+      homomorphism. That it has locally finite support is part of the definition in Mathlib.
+    checked: 2026-12-23
+  - decl: Function.locallyFinsupp.map_id
+    match: partial
+    note: The first claim of item (2), for prespectral spaces.
+    checked: 2026-12-23
