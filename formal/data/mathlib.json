@@ -1077,6 +1077,28 @@
     "Q91578938"
    ]
   },
+  "Bornology": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 52,
+   "end": 56,
+   "start": 48,
+   "kind": "class",
+   "wikidata": [
+    "Q96373820"
+   ]
+  },
+  "Bornology.IsBounded": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 101,
+   "end": 102,
+   "start": 99,
+   "kind": "def",
+   "wikidata": [
+    "Q726212"
+   ]
+  },
   "Bornology.IsBounded.cthickening": {
    "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
    "module": "Mathlib.Topology.MetricSpace.Thickening",
@@ -1100,6 +1122,14 @@
    "end": 165,
    "start": 164,
    "kind": "theorem"
+  },
+  "Bornology.IsCobounded": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 96,
+   "end": 97,
+   "start": 94,
+   "kind": "def"
   },
   "Bornology.IsVonNBounded": {
    "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
@@ -1168,12 +1198,156 @@
    "start": 88,
    "kind": "theorem"
   },
+  "Bornology.cobounded_eq_bot_iff": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 298,
+   "end": 299,
+   "start": 298,
+   "kind": "theorem"
+  },
+  "Bornology.cofinite": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 277,
+   "end": 279,
+   "start": 276,
+   "kind": "abbrev"
+  },
+  "Bornology.comap_cobounded_le_iff": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 178,
+   "end": 185,
+   "start": 178,
+   "kind": "theorem"
+  },
+  "Bornology.ext_iff_isBounded": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 193,
+   "end": 195,
+   "start": 193,
+   "kind": "theorem"
+  },
+  "Bornology.forall_isBounded_image_eval_iff": {
+   "file": "Mathlib/Topology/Bornology/Constructions.lean",
+   "module": "Mathlib.Topology.Bornology.Constructions",
+   "line": 99,
+   "end": 101,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "Bornology.inCompact": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 682,
+   "end": 684,
+   "start": 678,
+   "kind": "def"
+  },
+  "Bornology.inCompact.isBounded_iff": {
+   "file": "Mathlib/Topology/Compactness/Compact.lean",
+   "module": "Mathlib.Topology.Compactness.Compact",
+   "line": 686,
+   "end": 689,
+   "start": 686,
+   "kind": "theorem"
+  },
+  "Bornology.induced": {
+   "file": "Mathlib/Topology/Bornology/Constructions.lean",
+   "module": "Mathlib.Topology.Bornology.Constructions",
+   "line": 39,
+   "end": 41,
+   "start": 38,
+   "kind": "abbrev"
+  },
+  "Bornology.isBounded_biUnion": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 227,
+   "end": 229,
+   "start": 227,
+   "kind": "theorem"
+  },
+  "Bornology.isBounded_iUnion": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 239,
+   "end": 241,
+   "start": 238,
+   "kind": "theorem"
+  },
+  "Bornology.isBounded_iff_isVonNBounded": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 373,
+   "end": 375,
+   "start": 372,
+   "kind": "theorem"
+  },
+  "Bornology.isBounded_image_fst_and_snd": {
+   "file": "Mathlib/Topology/Bornology/Constructions.lean",
+   "module": "Mathlib.Topology.Bornology.Constructions",
+   "line": 56,
+   "end": 58,
+   "start": 56,
+   "kind": "theorem"
+  },
+  "Bornology.isBounded_image_subtypeVal": {
+   "file": "Mathlib/Topology/Bornology/Constructions.lean",
+   "module": "Mathlib.Topology.Bornology.Constructions",
+   "line": 130,
+   "end": 132,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "Bornology.isBounded_induced": {
+   "file": "Mathlib/Topology/Bornology/Constructions.lean",
+   "module": "Mathlib.Topology.Bornology.Constructions",
+   "line": 126,
+   "end": 128,
+   "start": 126,
+   "kind": "theorem"
+  },
+  "Bornology.isBounded_ofBounded_iff": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 203,
+   "end": 205,
+   "start": 203,
+   "kind": "theorem"
+  },
+  "Bornology.isBounded_pi": {
+   "file": "Mathlib/Topology/Bornology/Constructions.lean",
+   "module": "Mathlib.Topology.Bornology.Constructions",
+   "line": 114,
+   "end": 119,
+   "start": 114,
+   "kind": "theorem"
+  },
   "Bornology.isBounded_pi_of_nonempty": {
    "file": "Mathlib/Topology/Bornology/Constructions.lean",
    "module": "Mathlib.Topology.Bornology.Constructions",
    "line": 110,
    "end": 112,
    "start": 110,
+   "kind": "theorem"
+  },
+  "Bornology.isBounded_prod": {
+   "file": "Mathlib/Topology/Bornology/Constructions.lean",
+   "module": "Mathlib.Topology.Bornology.Constructions",
+   "line": 82,
+   "end": 85,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "Bornology.isBounded_prod_self": {
+   "file": "Mathlib/Topology/Bornology/Constructions.lean",
+   "module": "Mathlib.Topology.Bornology.Constructions",
+   "line": 87,
+   "end": 89,
+   "start": 87,
    "kind": "theorem"
   },
   "Bornology.isBounded_union": {
@@ -1207,6 +1381,46 @@
    "end": 243,
    "start": 235,
    "kind": "theorem"
+  },
+  "Bornology.ofBounded": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 69,
+   "end": 75,
+   "start": 66,
+   "kind": "def"
+  },
+  "Bornology.relativelyCompact": {
+   "file": "Mathlib/Topology/Separation/Basic.lean",
+   "module": "Mathlib.Topology.Separation.Basic",
+   "line": 345,
+   "end": 347,
+   "start": 341,
+   "kind": "def"
+  },
+  "Bornology.relativelyCompact.isBounded_iff": {
+   "file": "Mathlib/Topology/Separation/Basic.lean",
+   "module": "Mathlib.Topology.Separation.Basic",
+   "line": 349,
+   "end": 351,
+   "start": 349,
+   "kind": "theorem"
+  },
+  "Bornology.vonNBornology": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 366,
+   "end": 368,
+   "start": 362,
+   "kind": "abbrev"
+  },
+  "BoundedAdd": {
+   "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+   "module": "Mathlib.Topology.Bornology.BoundedOperation",
+   "line": 81,
+   "end": 83,
+   "start": 78,
+   "kind": "class"
   },
   "BoundedContinuousFunction": {
    "file": "Mathlib/Topology/ContinuousMap/Bounded/Basic.lean",
@@ -1367,12 +1581,36 @@
    "start": 254,
    "kind": "theorem"
   },
+  "BoundedMul": {
+   "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+   "module": "Mathlib.Topology.Bornology.BoundedOperation",
+   "line": 89,
+   "end": 91,
+   "start": 85,
+   "kind": "class"
+  },
   "BoundedOrder": {
    "file": "Mathlib/Order/BoundedOrder/Basic.lean",
    "module": "Mathlib.Order.BoundedOrder.Basic",
    "line": 268,
    "end": 273,
    "start": 266,
+   "kind": "class"
+  },
+  "BoundedSpace": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 282,
+   "end": 284,
+   "start": 281,
+   "kind": "class"
+  },
+  "BoundedSub": {
+   "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+   "module": "Mathlib.Topology.Bornology.BoundedOperation",
+   "line": 39,
+   "end": 41,
+   "start": 36,
    "kind": "class"
   },
   "CStarAlgebra.nonneg_iff_eq_star_mul_self": {
@@ -17472,6 +17710,310 @@
    "start": 49,
    "kind": "def"
   },
+  "Function.locallyFinsupp": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 63,
+   "end": 63,
+   "start": 59,
+   "kind": "abbrev"
+  },
+  "Function.locallyFinsupp.map": {
+   "file": "Mathlib/Topology/LocallyFinsupp/Pushforward.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp.Pushforward",
+   "line": 49,
+   "end": 64,
+   "start": 49,
+   "kind": "def"
+  },
+  "Function.locallyFinsupp.map_apply": {
+   "file": "Mathlib/Topology/LocallyFinsupp/Pushforward.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp.Pushforward",
+   "line": 67,
+   "end": 68,
+   "start": 66,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsupp.map_id": {
+   "file": "Mathlib/Topology/LocallyFinsupp/Pushforward.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp.Pushforward",
+   "line": 77,
+   "end": 80,
+   "start": 76,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsupp.support_map_subset_of_forall_mem": {
+   "file": "Mathlib/Topology/LocallyFinsupp/Pushforward.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp.Pushforward",
+   "line": 70,
+   "end": 74,
+   "start": 70,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsuppWithin": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 50,
+   "end": 56,
+   "start": 49,
+   "kind": "structure"
+  },
+  "Function.locallyFinsuppWithin.addSubgroup": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 310,
+   "end": 313,
+   "start": 307,
+   "kind": "def"
+  },
+  "Function.locallyFinsuppWithin.closedSupport": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 244,
+   "end": 255,
+   "start": 240,
+   "kind": "theorem"
+  },
+  "Function.locallyFinsuppWithin.discreteSupport": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 225,
+   "end": 238,
+   "start": 222,
+   "kind": "theorem"
+  },
+  "Function.locallyFinsuppWithin.exists_single_le_pos": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 586,
+   "end": 592,
+   "start": 583,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsuppWithin.finiteSupport": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 261,
+   "end": 265,
+   "start": 257,
+   "kind": "theorem"
+  },
+  "Function.locallyFinsuppWithin.le_def": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 424,
+   "end": 425,
+   "start": 424,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsuppWithin.mapRange": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 789,
+   "end": 795,
+   "start": 785,
+   "kind": "def"
+  },
+  "Function.locallyFinsuppWithin.max_apply": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 470,
+   "end": 471,
+   "start": 469,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsuppWithin.memAddSubgroup": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 315,
+   "end": 317,
+   "start": 315,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsuppWithin.min_apply": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 494,
+   "end": 495,
+   "start": 493,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsuppWithin.negPart_add": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 547,
+   "end": 556,
+   "start": 544,
+   "kind": "theorem"
+  },
+  "Function.locallyFinsuppWithin.negPart_apply": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 518,
+   "end": 518,
+   "start": 518,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsuppWithin.nsmul_negPart": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 575,
+   "end": 581,
+   "start": 570,
+   "kind": "theorem"
+  },
+  "Function.locallyFinsuppWithin.nsmul_posPart": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 563,
+   "end": 568,
+   "start": 558,
+   "kind": "theorem"
+  },
+  "Function.locallyFinsuppWithin.posPart_add": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 534,
+   "end": 542,
+   "start": 531,
+   "kind": "theorem"
+  },
+  "Function.locallyFinsuppWithin.posPart_apply": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 517,
+   "end": 517,
+   "start": 517,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsuppWithin.restrict": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 604,
+   "end": 619,
+   "start": 600,
+   "kind": "def"
+  },
+  "Function.locallyFinsuppWithin.restrictLatticeHom": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 725,
+   "end": 735,
+   "start": 724,
+   "kind": "def"
+  },
+  "Function.locallyFinsuppWithin.restrictMonoidHom": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 654,
+   "end": 663,
+   "start": 653,
+   "kind": "def"
+  },
+  "Function.locallyFinsuppWithin.restrictOrderMonoidHom": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 671,
+   "end": 682,
+   "start": 670,
+   "kind": "def"
+  },
+  "Function.locallyFinsuppWithin.restrict_negPart": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 753,
+   "end": 757,
+   "start": 750,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsuppWithin.restrict_posPart": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 744,
+   "end": 748,
+   "start": 741,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsuppWithin.single": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 169,
+   "end": 173,
+   "start": 165,
+   "kind": "def"
+  },
+  "Function.locallyFinsuppWithin.sum_apply_smul_single_eq_self": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 692,
+   "end": 706,
+   "start": 689,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsuppWithin.support_mapRange_subset": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 802,
+   "end": 803,
+   "start": 802,
+   "kind": "theorem"
+  },
+  "Function.locallyFinsuppWithin.support_truncate": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 871,
+   "end": 873,
+   "start": 870,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsuppWithin.truncate": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 820,
+   "end": 821,
+   "start": 816,
+   "kind": "abbrev"
+  },
+  "Function.locallyFinsuppWithin.truncateLatticeHom": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 888,
+   "end": 899,
+   "start": 887,
+   "kind": "def"
+  },
+  "Function.locallyFinsuppWithin.truncateOrderHom": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 877,
+   "end": 880,
+   "start": 876,
+   "kind": "def"
+  },
+  "Function.locallyFinsuppWithin.truncate_le": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 843,
+   "end": 844,
+   "start": 842,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsuppWithin.truncate_nonneg": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 854,
+   "end": 857,
+   "start": 853,
+   "kind": "lemma"
+  },
+  "Function.locallyFinsuppWithin.truncate_truncate": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 860,
+   "end": 864,
+   "start": 859,
+   "kind": "lemma"
+  },
   "Function.mem_periodicPts_iff_isPeriodicPt_factorial_card": {
    "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
    "module": "Mathlib.Dynamics.PeriodicPts.Lemmas",
@@ -23046,6 +23588,30 @@
    "start": 63,
    "kind": "lemma"
   },
+  "IsOrderBornology": {
+   "file": "Mathlib/Topology/Order/Bornology.lean",
+   "module": "Mathlib.Topology.Order.Bornology",
+   "line": 55,
+   "end": 56,
+   "start": 53,
+   "kind": "class"
+  },
+  "IsOrderBornology.cobounded_eq": {
+   "file": "Mathlib/Topology/Order/Bornology.lean",
+   "module": "Mathlib.Topology.Order.Bornology",
+   "line": 137,
+   "end": 140,
+   "start": 136,
+   "kind": "lemma"
+  },
+  "IsOrderBornology.cobounded_eq_atTop": {
+   "file": "Mathlib/Topology/Order/Bornology.lean",
+   "module": "Mathlib.Topology.Order.Bornology",
+   "line": 143,
+   "end": 150,
+   "start": 142,
+   "kind": "lemma"
+  },
   "IsPathConnected": {
    "file": "Mathlib/Topology/Connected/PathConnected.lean",
    "module": "Mathlib.Topology.Connected.PathConnected",
@@ -26886,6 +27452,14 @@
    "start": 57,
    "kind": "def"
   },
+  "LipschitzWith.comap_cobounded_le": {
+   "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+   "module": "Mathlib.Topology.MetricSpace.Lipschitz",
+   "line": 129,
+   "end": 131,
+   "start": 129,
+   "kind": "theorem"
+  },
   "LipschitzWith.comp": {
    "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
    "module": "Mathlib.Topology.EMetricSpace.Lipschitz",
@@ -27190,6 +27764,30 @@
    "start": 222,
    "kind": "def"
   },
+  "LocallyBoundedMap": {
+   "file": "Mathlib/Topology/Bornology/Hom.lean",
+   "module": "Mathlib.Topology.Bornology.Hom",
+   "line": 38,
+   "end": 43,
+   "start": 37,
+   "kind": "structure"
+  },
+  "LocallyBoundedMap.comp": {
+   "file": "Mathlib/Topology/Bornology/Hom.lean",
+   "module": "Mathlib.Topology.Bornology.Hom",
+   "line": 144,
+   "end": 147,
+   "start": 143,
+   "kind": "def"
+  },
+  "LocallyBoundedMap.id": {
+   "file": "Mathlib/Topology/Bornology/Hom.lean",
+   "module": "Mathlib.Topology.Bornology.Hom",
+   "line": 127,
+   "end": 128,
+   "start": 126,
+   "kind": "def"
+  },
   "LocallyCompactPair": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
    "module": "Mathlib.Topology.Defs.Filter",
@@ -27408,6 +28006,30 @@
    "end": 124,
    "start": 104,
    "kind": "class"
+  },
+  "LocallyFiniteSupport": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 93,
+   "end": 94,
+   "start": 89,
+   "kind": "def"
+  },
+  "LocallyFiniteSupport.finite_inter_support_of_isCompact": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 108,
+   "end": 115,
+   "start": 108,
+   "kind": "lemma"
+  },
+  "LocallyFiniteSupport.iff_locallyFinite_support": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 96,
+   "end": 102,
+   "start": 96,
+   "kind": "lemma"
   },
   "LocallyLipschitz": {
    "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
@@ -29644,6 +30266,14 @@
    "end": 462,
    "start": 455,
    "kind": "def"
+  },
+  "Metric.hasBasis_cobounded_compl_ball": {
+   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+   "module": "Mathlib.Topology.MetricSpace.Bounded",
+   "line": 150,
+   "end": 152,
+   "start": 150,
+   "kind": "theorem"
   },
   "Metric.hasBasis_nhdsSet_cthickening": {
    "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
@@ -32302,6 +32932,14 @@
    "line": 1131,
    "end": 1133,
    "start": 1129,
+   "kind": "theorem"
+  },
+  "NormedSpace.vonNBornology_eq": {
+   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+   "module": "Mathlib.Analysis.LocallyConvex.Bounded",
+   "line": 535,
+   "end": 539,
+   "start": 533,
    "kind": "theorem"
   },
   "Numbering": {
@@ -37739,12 +38377,28 @@
    "start": 229,
    "kind": "instance"
   },
+  "Pi.instBornology": {
+   "file": "Mathlib/Topology/Bornology/Constructions.lean",
+   "module": "Mathlib.Topology.Bornology.Constructions",
+   "line": 34,
+   "end": 36,
+   "start": 34,
+   "kind": "instance"
+  },
   "Pi.instHeytingAlgebra": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
    "line": 741,
    "end": 743,
    "start": 741,
+   "kind": "instance"
+  },
+  "Pi.instIsOrderBornology": {
+   "file": "Mathlib/Topology/Order/Bornology.lean",
+   "module": "Mathlib.Topology.Order.Bornology",
+   "line": 97,
+   "end": 101,
+   "start": 97,
    "kind": "instance"
   },
   "Pi.instIsUltrametricDist": {
@@ -39373,12 +40027,28 @@
    "start": 73,
    "kind": "lemma"
   },
+  "Prod.instBornology": {
+   "file": "Mathlib/Topology/Bornology/Constructions.lean",
+   "module": "Mathlib.Topology.Bornology.Constructions",
+   "line": 29,
+   "end": 32,
+   "start": 29,
+   "kind": "instance"
+  },
   "Prod.instHeytingAlgebra": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
    "line": 738,
    "end": 739,
    "start": 738,
+   "kind": "instance"
+  },
+  "Prod.instIsOrderBornology": {
+   "file": "Mathlib/Topology/Order/Bornology.lean",
+   "module": "Mathlib.Topology.Order.Bornology",
+   "line": 91,
+   "end": 95,
+   "start": 91,
    "kind": "instance"
   },
   "Prod.instT0Space": {
@@ -40454,6 +41124,14 @@
    "start": 27,
    "kind": "instance"
   },
+  "Real.instIsOrderBornology": {
+   "file": "Mathlib/Topology/Bornology/Real.lean",
+   "module": "Mathlib.Topology.Bornology.Real",
+   "line": 26,
+   "end": 27,
+   "start": 26,
+   "kind": "instance"
+  },
   "Real.instTietzeExtension": {
    "file": "Mathlib/Topology/TietzeExtension.lean",
    "module": "Mathlib.Topology.TietzeExtension",
@@ -41077,6 +41755,14 @@
    "end": 392,
    "start": 391,
    "kind": "theorem"
+  },
+  "SeminormedAddCommGroup.lipschitzWith_sub": {
+   "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+   "module": "Mathlib.Topology.Bornology.BoundedOperation",
+   "line": 155,
+   "end": 158,
+   "start": 155,
+   "kind": "lemma"
   },
   "SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
@@ -41852,6 +42538,14 @@
    "line": 61,
    "end": 68,
    "start": 60,
+   "kind": "theorem"
+  },
+  "Set.Finite.isBounded": {
+   "file": "Mathlib/Topology/Bornology/Basic.lean",
+   "module": "Mathlib.Topology.Bornology.Basic",
+   "line": 266,
+   "end": 267,
+   "start": 266,
    "kind": "theorem"
   },
   "Set.Finite.isClosed": {
@@ -55136,6 +55830,22 @@
    "start": 1121,
    "kind": "abbrev"
   },
+  "boundedSpace_val_set_iff": {
+   "file": "Mathlib/Topology/Bornology/Constructions.lean",
+   "module": "Mathlib.Topology.Bornology.Constructions",
+   "line": 160,
+   "end": 161,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "boundedSub_of_lipschitzWith_sub": {
+   "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+   "module": "Mathlib.Topology.Bornology.BoundedOperation",
+   "line": 60,
+   "end": 66,
+   "start": 60,
+   "kind": "lemma"
+  },
   "cantorSequence": {
    "file": "Mathlib/Topology/Instances/CantorSet.lean",
    "module": "Mathlib.Topology.Instances.CantorSet",
@@ -58986,6 +59696,14 @@
    "start": 354,
    "kind": "lemma"
   },
+  "isBounded_pow": {
+   "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+   "module": "Mathlib.Topology.Bornology.BoundedOperation",
+   "line": 101,
+   "end": 118,
+   "start": 100,
+   "kind": "lemma"
+  },
   "isClopen_connectedComponent": {
    "file": "Mathlib/Topology/Connected/LocallyConnected.lean",
    "module": "Mathlib.Topology.Connected.LocallyConnected",
@@ -62190,6 +62908,22 @@
    "start": 24,
    "kind": "def"
   },
+  "orderBornology": {
+   "file": "Mathlib/Topology/Order/Bornology.lean",
+   "module": "Mathlib.Topology.Order.Bornology",
+   "line": 38,
+   "end": 43,
+   "start": 35,
+   "kind": "def"
+  },
+  "orderBornology_isBounded": {
+   "file": "Mathlib/Topology/Order/Bornology.lean",
+   "module": "Mathlib.Topology.Order.Bornology",
+   "line": 45,
+   "end": 46,
+   "start": 45,
+   "kind": "lemma"
+  },
   "orderTopology_of_ordConnected": {
    "file": "Mathlib/Topology/Order/Basic.lean",
    "module": "Mathlib.Topology.Order.Basic",
@@ -63436,6 +64170,14 @@
    "start": 279,
    "kind": "theorem"
   },
+  "supportDiscreteWithin_iff_locallyFiniteWithin": {
+   "file": "Mathlib/Topology/LocallyFinsupp.lean",
+   "module": "Mathlib.Topology.LocallyFinsupp",
+   "line": 80,
+   "end": 87,
+   "start": 76,
+   "kind": "theorem"
+  },
   "szemeredi_regularity": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Lemma",
@@ -63636,6 +64378,14 @@
    "start": 250,
    "kind": "theorem"
   },
+  "tendsto_add_const_cobounded": {
+   "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+   "module": "Mathlib.Topology.Bornology.BoundedOperation",
+   "line": 171,
+   "end": 179,
+   "start": 170,
+   "kind": "lemma"
+  },
   "tendsto_atTop_isLUB": {
    "file": "Mathlib/Topology/Order/MonotoneConvergence.lean",
    "module": "Mathlib.Topology.Order.MonotoneConvergence",
@@ -63659,6 +64409,22 @@
    "end": 186,
    "start": 182,
    "kind": "lemma"
+  },
+  "tendsto_const_add_cobounded": {
+   "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+   "module": "Mathlib.Topology.Bornology.BoundedOperation",
+   "line": 182,
+   "end": 190,
+   "start": 181,
+   "kind": "lemma"
+  },
+  "tendsto_const_sub_cobounded": {
+   "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+   "module": "Mathlib.Topology.Bornology.BoundedOperation",
+   "line": 198,
+   "end": 200,
+   "start": 197,
+   "kind": "theorem"
   },
   "tendsto_extendFrom": {
    "file": "Mathlib/Topology/ExtendFrom.lean",
@@ -63777,6 +64543,14 @@
    "line": 139,
    "end": 141,
    "start": 138,
+   "kind": "theorem"
+  },
+  "tendsto_sub_const_cobounded": {
+   "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+   "module": "Mathlib.Topology.Bornology.BoundedOperation",
+   "line": 193,
+   "end": 195,
+   "start": 192,
    "kind": "theorem"
   },
   "tendsto_subseq_of_bounded": {

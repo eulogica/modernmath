@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 7971 | 93 | 0 | 8064 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8067 | 93 | 0 | 8160 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -260,22 +260,48 @@ group.
 | `BooleanAlgebra.ofRegular` | Mathlib | abbrev | `Mathlib/Order/Heyting/Regular.lean`, line 82 | `thm:boolean-heyting` | Mathlib |  |
 | `BooleanAlgebra.toBiheytingAlgebra` | Mathlib | instance | `Mathlib/Order/BooleanAlgebra/Basic.lean`, line 446 | `prop:heyting-examples` | Mathlib |  |
 | `BorelSpace` | Mathlib | class | `Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean`, line 114 | `def:borel-sets` | Mathlib |  |
+| `Bornology` | Mathlib | class | `Mathlib/Topology/Bornology/Basic.lean`, line 52 | `def:bornology` | Mathlib |  |
+| `Bornology.IsBounded` | Mathlib | def | `Mathlib/Topology/Bornology/Basic.lean`, line 101 | `def:bornology` | Mathlib |  |
 | `Bornology.IsBounded.cthickening` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Thickening.lean`, line 277 | `prop:thickenings` | Mathlib |  |
 | `Bornology.IsBounded.isCompact_closure` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 333 | `thm:heine-borel` | Mathlib |  |
 | `Bornology.IsBounded.subset` | Mathlib | theorem | `Mathlib/Topology/Bornology/Basic.lean`, line 164 | `prop:bounded-sets` | Mathlib |  |
+| `Bornology.IsCobounded` | Mathlib | def | `Mathlib/Topology/Bornology/Basic.lean`, line 96 | `def:bornology` | Mathlib |  |
 | `Bornology.IsVonNBounded` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 60 | `def:von-neumann-bounded` | Mathlib |  |
 | `Bornology.IsVonNBounded.add` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 123 | `prop:tvs-bounded-sets` | Mathlib |  |
 | `Bornology.IsVonNBounded.closure` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 267 | `prop:bounded-closure` | Mathlib |  |
-| `Bornology.IsVonNBounded.image` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 194 | `prop:bounded-continuity`, `prop:tvs-bounded-sets` | Mathlib |  |
+| `Bornology.IsVonNBounded.image` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 194 | `prop:bornologous-maps`, `prop:bounded-continuity`, `prop:tvs-bounded-sets` | Mathlib |  |
 | `Bornology.IsVonNBounded.neg` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 135 | `prop:tvs-bounded-sets` | Mathlib |  |
 | `Bornology.IsVonNBounded.smul_tendsto_zero` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 206 | `prop:tvs-bounded-sequences` | Mathlib |  |
 | `Bornology.IsVonNBounded.subset` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 80 | `prop:tvs-bounded-sets` | Mathlib |  |
 | `Bornology.IsVonNBounded.union` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 89 | `prop:tvs-bounded-sets` | Mathlib |  |
+| `Bornology.cobounded_eq_bot_iff` | Mathlib | theorem | `Mathlib/Topology/Bornology/Basic.lean`, line 298 | `prop:cobounded-filter` | Mathlib |  |
+| `Bornology.cofinite` | Mathlib | abbrev | `Mathlib/Topology/Bornology/Basic.lean`, line 277 | `ex:bornologies` | Mathlib |  |
+| `Bornology.comap_cobounded_le_iff` | Mathlib | theorem | `Mathlib/Topology/Bornology/Basic.lean`, line 178 | `prop:bornologous-maps` | Mathlib |  |
+| `Bornology.ext_iff_isBounded` | Mathlib | theorem | `Mathlib/Topology/Bornology/Basic.lean`, line 193 | `prop:cobounded-filter` | Mathlib |  |
+| `Bornology.forall_isBounded_image_eval_iff` | Mathlib | theorem | `Mathlib/Topology/Bornology/Constructions.lean`, line 99 | `prop:bornological-products` | Mathlib |  |
+| `Bornology.inCompact` | Mathlib | def | `Mathlib/Topology/Compactness/Compact.lean`, line 682 | `ex:bornologies` | Mathlib |  |
+| `Bornology.inCompact.isBounded_iff` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 686 | `ex:bornologies` | Mathlib |  |
+| `Bornology.induced` | Mathlib | abbrev | `Mathlib/Topology/Bornology/Constructions.lean`, line 39 | `def:product-bornology`, `thm:initial-bornology` | Mathlib |  |
+| `Bornology.isBounded_biUnion` | Mathlib | theorem | `Mathlib/Topology/Bornology/Basic.lean`, line 227 | `prop:cobounded-filter` | Mathlib |  |
+| `Bornology.isBounded_iUnion` | Mathlib | theorem | `Mathlib/Topology/Bornology/Basic.lean`, line 239 | `prop:cobounded-filter` | Mathlib |  |
+| `Bornology.isBounded_iff_isVonNBounded` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 373 | `ex:bornologies` | Mathlib |  |
+| `Bornology.isBounded_image_fst_and_snd` | Mathlib | theorem | `Mathlib/Topology/Bornology/Constructions.lean`, line 56 | `prop:bornological-products` | Mathlib |  |
+| `Bornology.isBounded_image_subtypeVal` | Mathlib | theorem | `Mathlib/Topology/Bornology/Constructions.lean`, line 130 | `prop:bornological-products` | Mathlib |  |
+| `Bornology.isBounded_induced` | Mathlib | theorem | `Mathlib/Topology/Bornology/Constructions.lean`, line 126 | `prop:bornological-products`, `thm:initial-bornology` | Mathlib |  |
+| `Bornology.isBounded_ofBounded_iff` | Mathlib | theorem | `Mathlib/Topology/Bornology/Basic.lean`, line 203 | `prop:cobounded-filter` | Mathlib |  |
+| `Bornology.isBounded_pi` | Mathlib | theorem | `Mathlib/Topology/Bornology/Constructions.lean`, line 114 | `prop:bornological-products` | Mathlib |  |
 | `Bornology.isBounded_pi_of_nonempty` | Mathlib | theorem | `Mathlib/Topology/Bornology/Constructions.lean`, line 110 | `prop:bounded-sets` | Mathlib |  |
+| `Bornology.isBounded_prod` | Mathlib | theorem | `Mathlib/Topology/Bornology/Constructions.lean`, line 82 | `prop:bornological-products` | Mathlib |  |
+| `Bornology.isBounded_prod_self` | Mathlib | theorem | `Mathlib/Topology/Bornology/Constructions.lean`, line 87 | `prop:bornological-products` | Mathlib |  |
 | `Bornology.isBounded_union` | Mathlib | theorem | `Mathlib/Topology/Bornology/Basic.lean`, line 155 | `prop:bounded-sets` | Mathlib |  |
 | `Bornology.isVonNBounded_iUnion` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 103 | `prop:tvs-bounded-sets` | Mathlib |  |
 | `Bornology.isVonNBounded_iff` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 70 | `def:von-neumann-bounded`, `lem:bounded-scalars` | Mathlib |  |
 | `Bornology.isVonNBounded_iff_smul_tendsto_zero` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 239 | `prop:tvs-bounded-sequences` | Mathlib |  |
+| `Bornology.ofBounded` | Mathlib | def | `Mathlib/Topology/Bornology/Basic.lean`, line 69 | `def:bornology`, `prop:cobounded-filter` | Mathlib |  |
+| `Bornology.relativelyCompact` | Mathlib | def | `Mathlib/Topology/Separation/Basic.lean`, line 345 | `ex:bornologies` | Mathlib |  |
+| `Bornology.relativelyCompact.isBounded_iff` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 349 | `ex:bornologies` | Mathlib |  |
+| `Bornology.vonNBornology` | Mathlib | abbrev | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 366 | `ex:bornologies` | Mathlib |  |
+| `BoundedAdd` | Mathlib | class | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 81 | `def:bornological-group` | Mathlib |  |
 | `BoundedContinuousFunction` | Mathlib | structure | `Mathlib/Topology/ContinuousMap/Bounded/Basic.lean`, line 41 | `def:bounded-continuous-maps` | Mathlib |  |
 | `BoundedContinuousFunction.arzela_ascoli` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/ArzelaAscoli.lean`, line 113 | `thm:arzela-ascoli` | Mathlib |  |
 | `BoundedContinuousFunction.arzela_ascoli₁` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/ArzelaAscoli.lean`, line 34 | `thm:arzela-ascoli` | Mathlib |  |
@@ -295,7 +321,10 @@ group.
 | `BoundedContinuousFunction.norm_const_eq` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/Normed.lean`, line 114 | `prop:bounded-continuous-normed` | Mathlib |  |
 | `BoundedContinuousFunction.norm_eq_iSup_norm` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/Normed.lean`, line 158 | `prop:bounded-continuous-normed` | Mathlib |  |
 | `BoundedContinuousFunction.tendsto_iff_tendstoUniformly` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/Basic.lean`, line 254 | `prop:bounded-continuous-maps` | Mathlib |  |
+| `BoundedMul` | Mathlib | class | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 89 | `def:bornological-group`, `ex:bounded-multiplications` | Mathlib |  |
 | `BoundedOrder` | Mathlib | class | `Mathlib/Order/BoundedOrder/Basic.lean`, line 268 | `def:lattice` | Mathlib |  |
+| `BoundedSpace` | Mathlib | class | `Mathlib/Topology/Bornology/Basic.lean`, line 282 | `def:bornology` | Mathlib |  |
+| `BoundedSub` | Mathlib | class | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 39 | `def:bornological-group` | Mathlib |  |
 | `CStarAlgebra.nonneg_iff_eq_star_mul_self` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 375 | `prop:positive-spectrum` | Mathlib |  |
 | `CantorBendixson.isClosed_iteratedDerivedSet` | Mathlib | alias | `Mathlib/Topology/CantorBendixson.lean`, line 127 | `prop:cantor-bendixson-derivatives` | Mathlib |  |
 | `CantorBendixson.isClosed_perfectKernel` | Mathlib | alias | `Mathlib/Topology/CantorBendixson.lean`, line 194 | `thm:perfect-kernel` | Mathlib |  |
@@ -2273,6 +2302,44 @@ group.
 | `Function.iterate_injOn_Iio_minimalPeriod` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 316 | `thm:minimal-period` | Mathlib |  |
 | `Function.iterate_mod_minimalPeriod_eq` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 266 | `thm:minimal-period` | Mathlib |  |
 | `Function.leftLim` | Mathlib | def | `Mathlib/Topology/Order/LeftRightLim.lean`, line 57 | `def:one-sided-limits` | Mathlib |  |
+| `Function.locallyFinsupp` | Mathlib | abbrev | `Mathlib/Topology/LocallyFinsupp.lean`, line 63 | `def:locally-finite-support` | Mathlib |  |
+| `Function.locallyFinsupp.map` | Mathlib | def | `Mathlib/Topology/LocallyFinsupp/Pushforward.lean`, line 49 | `def:locally-finite-pushforward`, `thm:locally-finite-pushforward` | Mathlib |  |
+| `Function.locallyFinsupp.map_apply` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp/Pushforward.lean`, line 67 | `def:locally-finite-pushforward` | Mathlib |  |
+| `Function.locallyFinsupp.map_id` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp/Pushforward.lean`, line 77 | `thm:locally-finite-pushforward` | Mathlib |  |
+| `Function.locallyFinsupp.support_map_subset_of_forall_mem` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp/Pushforward.lean`, line 70 | `thm:locally-finite-pushforward` | Mathlib |  |
+| `Function.locallyFinsuppWithin` | Mathlib | structure | `Mathlib/Topology/LocallyFinsupp.lean`, line 50 | `def:locally-finite-support` | Mathlib |  |
+| `Function.locallyFinsuppWithin.addSubgroup` | Mathlib | def | `Mathlib/Topology/LocallyFinsupp.lean`, line 310 | `prop:locally-finite-support-operations` | Mathlib |  |
+| `Function.locallyFinsuppWithin.closedSupport` | Mathlib | theorem | `Mathlib/Topology/LocallyFinsupp.lean`, line 244 | `prop:locally-finite-support` | Mathlib |  |
+| `Function.locallyFinsuppWithin.discreteSupport` | Mathlib | theorem | `Mathlib/Topology/LocallyFinsupp.lean`, line 225 | `prop:locally-finite-support` | Mathlib |  |
+| `Function.locallyFinsuppWithin.exists_single_le_pos` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 586 | `prop:locally-finite-support-points` | Mathlib |  |
+| `Function.locallyFinsuppWithin.finiteSupport` | Mathlib | theorem | `Mathlib/Topology/LocallyFinsupp.lean`, line 261 | `prop:locally-finite-support` | Mathlib |  |
+| `Function.locallyFinsuppWithin.le_def` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 424 | `prop:locally-finite-support-operations` | Mathlib |  |
+| `Function.locallyFinsuppWithin.mapRange` | Mathlib | def | `Mathlib/Topology/LocallyFinsupp.lean`, line 789 | `prop:locally-finite-support-operations` | Mathlib |  |
+| `Function.locallyFinsuppWithin.max_apply` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 470 | `prop:locally-finite-support-operations` | Mathlib |  |
+| `Function.locallyFinsuppWithin.memAddSubgroup` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 315 | `prop:locally-finite-support-operations` | Mathlib |  |
+| `Function.locallyFinsuppWithin.min_apply` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 494 | `prop:locally-finite-support-operations` | Mathlib |  |
+| `Function.locallyFinsuppWithin.negPart_add` | Mathlib | theorem | `Mathlib/Topology/LocallyFinsupp.lean`, line 547 | `prop:locally-finite-support-operations` | Mathlib |  |
+| `Function.locallyFinsuppWithin.negPart_apply` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 518 | `prop:locally-finite-support-operations` | Mathlib |  |
+| `Function.locallyFinsuppWithin.nsmul_negPart` | Mathlib | theorem | `Mathlib/Topology/LocallyFinsupp.lean`, line 575 | `prop:locally-finite-support-operations` | Mathlib |  |
+| `Function.locallyFinsuppWithin.nsmul_posPart` | Mathlib | theorem | `Mathlib/Topology/LocallyFinsupp.lean`, line 563 | `prop:locally-finite-support-operations` | Mathlib |  |
+| `Function.locallyFinsuppWithin.posPart_add` | Mathlib | theorem | `Mathlib/Topology/LocallyFinsupp.lean`, line 534 | `prop:locally-finite-support-operations` | Mathlib |  |
+| `Function.locallyFinsuppWithin.posPart_apply` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 517 | `prop:locally-finite-support-operations` | Mathlib |  |
+| `Function.locallyFinsuppWithin.restrict` | Mathlib | def | `Mathlib/Topology/LocallyFinsupp.lean`, line 604 | `prop:locally-finite-support-restriction` | Mathlib |  |
+| `Function.locallyFinsuppWithin.restrictLatticeHom` | Mathlib | def | `Mathlib/Topology/LocallyFinsupp.lean`, line 725 | `prop:locally-finite-support-restriction` | Mathlib |  |
+| `Function.locallyFinsuppWithin.restrictMonoidHom` | Mathlib | def | `Mathlib/Topology/LocallyFinsupp.lean`, line 654 | `prop:locally-finite-support-restriction` | Mathlib |  |
+| `Function.locallyFinsuppWithin.restrictOrderMonoidHom` | Mathlib | def | `Mathlib/Topology/LocallyFinsupp.lean`, line 671 | `prop:locally-finite-support-restriction` | Mathlib |  |
+| `Function.locallyFinsuppWithin.restrict_negPart` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 753 | `prop:locally-finite-support-restriction` | Mathlib |  |
+| `Function.locallyFinsuppWithin.restrict_posPart` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 744 | `prop:locally-finite-support-restriction` | Mathlib |  |
+| `Function.locallyFinsuppWithin.single` | Mathlib | def | `Mathlib/Topology/LocallyFinsupp.lean`, line 169 | `prop:locally-finite-support-points` | Mathlib |  |
+| `Function.locallyFinsuppWithin.sum_apply_smul_single_eq_self` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 692 | `prop:locally-finite-support-points` | Mathlib |  |
+| `Function.locallyFinsuppWithin.support_mapRange_subset` | Mathlib | theorem | `Mathlib/Topology/LocallyFinsupp.lean`, line 802 | `prop:locally-finite-support-operations` | Mathlib |  |
+| `Function.locallyFinsuppWithin.support_truncate` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 871 | `prop:locally-finite-support-truncation` | Mathlib |  |
+| `Function.locallyFinsuppWithin.truncate` | Mathlib | abbrev | `Mathlib/Topology/LocallyFinsupp.lean`, line 820 | `prop:locally-finite-support-truncation` | Mathlib |  |
+| `Function.locallyFinsuppWithin.truncateLatticeHom` | Mathlib | def | `Mathlib/Topology/LocallyFinsupp.lean`, line 888 | `prop:locally-finite-support-truncation` | Mathlib |  |
+| `Function.locallyFinsuppWithin.truncateOrderHom` | Mathlib | def | `Mathlib/Topology/LocallyFinsupp.lean`, line 877 | `prop:locally-finite-support-truncation` | Mathlib |  |
+| `Function.locallyFinsuppWithin.truncate_le` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 843 | `prop:locally-finite-support-truncation` | Mathlib |  |
+| `Function.locallyFinsuppWithin.truncate_nonneg` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 854 | `prop:locally-finite-support-truncation` | Mathlib |  |
+| `Function.locallyFinsuppWithin.truncate_truncate` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 860 | `prop:locally-finite-support-truncation` | Mathlib |  |
 | `Function.mem_periodicPts_iff_isPeriodicPt_factorial_card` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Lemmas.lean`, line 122 | `prop:periodic-finite` | Mathlib |  |
 | `Function.minimalPeriod` | Mathlib | def | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 245 | `def:periodic-point` | Mathlib |  |
 | `Function.minimalPeriod_apply_iterate` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 294 | `thm:minimal-period` | Mathlib |  |
@@ -2959,6 +3026,9 @@ group.
 | `IsOpenQuotientMap.weaklyLocallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 53 | `prop:locally-compact-constructions`, `prop:properly-discontinuous-quotient` | Mathlib |  |
 | `IsOpenUnits` | Mathlib | class | `Mathlib/Topology/Algebra/IsOpenUnits.lean`, line 41 | `def:gelfand-ring` | Mathlib |  |
 | `IsOpenUnits.of_isAdic` | Mathlib | lemma | `Mathlib/Topology/Algebra/IsOpenUnits.lean`, line 65 | `prop:adic-open-units` | Mathlib |  |
+| `IsOrderBornology` | Mathlib | class | `Mathlib/Topology/Order/Bornology.lean`, line 55 | `def:order-bornology` | Mathlib |  |
+| `IsOrderBornology.cobounded_eq` | Mathlib | lemma | `Mathlib/Topology/Order/Bornology.lean`, line 137 | `prop:order-bornology` | Mathlib |  |
+| `IsOrderBornology.cobounded_eq_atTop` | Mathlib | lemma | `Mathlib/Topology/Order/Bornology.lean`, line 143 | `prop:order-bornology` | Mathlib |  |
 | `IsPathConnected` | Mathlib | def | `Mathlib/Topology/Connected/PathConnected.lean`, line 412 | `def:path-connected-space` | Mathlib |  |
 | `IsPathConnected.exists_path_through_family` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 538 | `prop:path-connected-spaces` | Mathlib |  |
 | `IsPathConnected.image` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 446 | `prop:path-connected-spaces` | Mathlib |  |
@@ -3432,6 +3502,7 @@ group.
 | `LipschitzOnWith.extend_pi` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Lipschitz.lean`, line 346 | `thm:lipschitz-extension` | Mathlib |  |
 | `LipschitzOnWith.extend_real` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Lipschitz.lean`, line 310 | `thm:lipschitz-extension` | Mathlib |  |
 | `LipschitzWith` | Mathlib | def | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 59 | `def:lipschitz-map` | Mathlib |  |
+| `LipschitzWith.comap_cobounded_le` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Lipschitz.lean`, line 129 | `prop:bornologous-maps` | Mathlib |  |
 | `LipschitzWith.comp` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 229 | `prop:lipschitz-maps` | Mathlib |  |
 | `LipschitzWith.completion_extension` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Completion.lean`, line 189 | `prop:completion-extension` | Mathlib |  |
 | `LipschitzWith.completion_map` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Completion.lean`, line 195 | `prop:completion-maps` | Mathlib |  |
@@ -3441,7 +3512,7 @@ group.
 | `LipschitzWith.dist_left` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Lipschitz.lean`, line 144 | `prop:lipschitz-maps` | Mathlib |  |
 | `LipschitzWith.eval` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 220 | `prop:lipschitz-maps` | Mathlib |  |
 | `LipschitzWith.iff_le_add_mul` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Lipschitz.lean`, line 94 | `prop:lipschitz-functions` | Mathlib |  |
-| `LipschitzWith.isBounded_image` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Lipschitz.lean`, line 134 | `prop:lipschitz-maps` | Mathlib |  |
+| `LipschitzWith.isBounded_image` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Lipschitz.lean`, line 134 | `prop:bornologous-maps`, `prop:lipschitz-maps` | Mathlib |  |
 | `LipschitzWith.iterate` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 269 | `prop:lipschitz-maps` | Mathlib |  |
 | `LipschitzWith.locallyLipschitz` | Mathlib | lemma | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 357 | `prop:locally-lipschitz` | Mathlib |  |
 | `LipschitzWith.mapsTo_ball` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Lipschitz.lean`, line 114 | `prop:lipschitz-maps` | Mathlib |  |
@@ -3470,6 +3541,9 @@ group.
 | `Lists.instSetoidLists` | Mathlib | instance | `Mathlib/SetTheory/Lists.lean`, line 315 | `def:hereditarily-finite-list` | Mathlib |  |
 | `Lists.mem` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 263 | `def:hereditarily-finite-list` | Mathlib |  |
 | `Lists.ofList` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 223 | `def:hereditarily-finite-list` | Mathlib |  |
+| `LocallyBoundedMap` | Mathlib | structure | `Mathlib/Topology/Bornology/Hom.lean`, line 38 | `def:bornologous-map` | Mathlib |  |
+| `LocallyBoundedMap.comp` | Mathlib | def | `Mathlib/Topology/Bornology/Hom.lean`, line 144 | `prop:bornologous-maps` | Mathlib |  |
+| `LocallyBoundedMap.id` | Mathlib | def | `Mathlib/Topology/Bornology/Hom.lean`, line 127 | `prop:bornologous-maps` | Mathlib |  |
 | `LocallyCompactPair` | Mathlib | class | `Mathlib/Topology/Defs/Filter.lean`, line 345 | `lem:compact-neighbourhood-maps` | Mathlib |  |
 | `LocallyCompactSpace` | Mathlib | class | `Mathlib/Topology/Defs/Filter.lean`, line 327 | `def:locally-compact-group`, `def:locally-compact-space` | Mathlib |  |
 | `LocallyCompactSpace.of_hasBasis` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 84 | `def:locally-compact-space` | Mathlib |  |
@@ -3497,6 +3571,9 @@ group.
 | `LocallyFinite.prod_right` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 187 | `prop:locally-finite-families` | Mathlib |  |
 | `LocallyFinite.subset` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 43 | `prop:locally-finite-families` | Mathlib |  |
 | `LocallyFiniteOrder` | Mathlib | class | `Mathlib/Order/Interval/Finset/Defs.lean`, line 108 | `def:locally-finite-order` | Mathlib |  |
+| `LocallyFiniteSupport` | Mathlib | def | `Mathlib/Topology/LocallyFinsupp.lean`, line 93 | `def:locally-finite-support` | Mathlib |  |
+| `LocallyFiniteSupport.finite_inter_support_of_isCompact` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 108 | `prop:locally-finite-support` | Mathlib |  |
+| `LocallyFiniteSupport.iff_locallyFinite_support` | Mathlib | lemma | `Mathlib/Topology/LocallyFinsupp.lean`, line 96 | `def:locally-finite-support` | Mathlib |  |
 | `LocallyLipschitz` | Mathlib | def | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 68 | `def:lipschitz-map` | Mathlib |  |
 | `LocallyLipschitz.comp` | Mathlib | lemma | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 377 | `prop:locally-lipschitz` | Mathlib |  |
 | `LocallyLipschitz.continuous` | Mathlib | theorem | `Mathlib/Topology/EMetricSpace/Lipschitz.lean`, line 370 | `prop:locally-lipschitz` | Mathlib |  |
@@ -3774,6 +3851,7 @@ group.
 | `Metric.glueDist_glued_points` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Gluing.lean`, line 80 | `prop:glued-distance` | Mathlib |  |
 | `Metric.glueMetricApprox` | Mathlib | def | `Mathlib/Topology/MetricSpace/Gluing.lean`, line 183 | `prop:glued-distance` | Mathlib |  |
 | `Metric.gluePremetric` | Mathlib | def | `Mathlib/Topology/MetricSpace/Gluing.lean`, line 458 | `prop:glued-distance` | Mathlib |  |
+| `Metric.hasBasis_cobounded_compl_ball` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 150 | `ex:bornologies` | Mathlib |  |
 | `Metric.hasBasis_nhdsSet_cthickening` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Thickening.lean`, line 450 | `thm:compact-thickenings` | Mathlib |  |
 | `Metric.hasBasis_nhdsSet_thickening` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Thickening.lean`, line 445 | `thm:compact-thickenings` | Mathlib |  |
 | `Metric.hausdorffDist` | Mathlib | def | `Mathlib/Topology/MetricSpace/HausdorffDistance.lean`, line 663 | `def:hausdorff-distance` | Mathlib |  |
@@ -3801,9 +3879,9 @@ group.
 | `Metric.inseparable_iff` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Basic.lean`, line 190 | `thm:metric-perfectly-normal` | Mathlib |  |
 | `Metric.instParacompactSpace` | Mathlib | instance | `Mathlib/Topology/EMetricSpace/Paracompact.lean`, line 43 | `thm:stone-paracompact` | Mathlib |  |
 | `Metric.isBounded_closure_iff` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 131 | `prop:bounded-sets` | Mathlib |  |
-| `Metric.isBounded_iff` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 650 | `def:bounded-set` | Mathlib |  |
+| `Metric.isBounded_iff` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 650 | `def:bounded-set`, `ex:bornologies` | Mathlib |  |
 | `Metric.isBounded_iff_ediam_ne_top` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 485 | `def:bounded-set` | Mathlib |  |
-| `Metric.isBounded_iff_subset_ball` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 114 | `prop:bounded-sets` | Mathlib |  |
+| `Metric.isBounded_iff_subset_ball` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 114 | `ex:bornologies`, `prop:bounded-sets` | Mathlib |  |
 | `Metric.isBounded_iff_subset_closedBall` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 97 | `prop:bounded-sets` | Mathlib |  |
 | `Metric.isBounded_range_of_tendsto` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 263 | `prop:bounded-sets` | Mathlib |  |
 | `Metric.isClosedEmbedding_of_pairwise_le_dist` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Basic.lean`, line 62 | `prop:uniformly-discrete` | Mathlib |  |
@@ -4098,6 +4176,7 @@ group.
 | `NormedSpace.isVonNBounded_iff` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 516 | `prop:bounded-seminorms` | Mathlib |  |
 | `NormedSpace.norm_le_dual_bound` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/DoubleDual.lean`, line 97 | `cor:norming-functionals` | Mathlib |  |
 | `NormedSpace.toLocallyConvexSpace'` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 1131 | `ex:locally-convex-spaces` | Mathlib |  |
+| `NormedSpace.vonNBornology_eq` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 535 | `ex:bornologies` | Mathlib |  |
 | `Numbering` | Mathlib | abbrev | `Mathlib/Combinatorics/KatonaCircle.lean`, line 32 | `def:numbering` | Mathlib |  |
 | `Numbering.IsPrefix` | Mathlib | def | `Mathlib/Combinatorics/KatonaCircle.lean`, line 42 | `def:numbering` | Mathlib |  |
 | `Numbering.IsPrefix.subset_of_card_le_card` | Mathlib | lemma | `Mathlib/Combinatorics/KatonaCircle.lean`, line 44 | `prop:numbering-prefixes` | Mathlib |  |
@@ -4773,7 +4852,9 @@ group.
 | `Pi.complete` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Pi.lean`, line 108 | `prop:complete-subspaces`, `prop:complete-uniform-permanence` | Mathlib |  |
 | `Pi.exists_compact_superset_iff` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 1189 | `prop:compact-sets-in-products` | Mathlib |  |
 | `Pi.instAlexandrovDiscreteOfFinite` | Mathlib | instance | `Mathlib/Topology/AlexandrovDiscrete.lean`, line 229 | `prop:alexandrov-constructions` | Mathlib |  |
+| `Pi.instBornology` | Mathlib | instance | `Mathlib/Topology/Bornology/Constructions.lean`, line 34 | `def:product-bornology` | Mathlib |  |
 | `Pi.instHeytingAlgebra` | Mathlib | instance | `Mathlib/Order/Heyting/Basic.lean`, line 741 | `prop:heyting-examples` | Mathlib |  |
+| `Pi.instIsOrderBornology` | Mathlib | instance | `Mathlib/Topology/Order/Bornology.lean`, line 97 | `prop:order-bornology` | Mathlib |  |
 | `Pi.instIsUltrametricDist` | Mathlib | instance | `Mathlib/Topology/MetricSpace/Ultra/Pi.lean`, line 26 | `prop:ultrametric-products` | Mathlib |  |
 | `Pi.instT0Space` | Mathlib | instance | `Mathlib/Topology/Separation/Basic.lean`, line 236 | `prop:t0-t1-permanence` | Mathlib |  |
 | `Pi.instTietzeExtension` | Mathlib | instance | `Mathlib/Topology/TietzeExtension.lean`, line 121 | `prop:tietze-extension-property` | Mathlib |  |
@@ -4976,7 +5057,9 @@ group.
 | `PrincipalSeg.trichotomy` | Mathlib | def | `Mathlib/Order/InitialSeg.lean`, line 564 | `thm:comparison-well-orders` | Mathlib |  |
 | `Prod.Lex.instLinearOrder` | Mathlib | instance | `Mathlib/Order/Prod/Lex/Basic.lean`, line 183 | `def:sum-product-orders` | Mathlib |  |
 | `Prod.Lex.lt_iff` | Mathlib | lemma | `Mathlib/Order/Prod/Lex/Basic.lean`, line 74 | `def:sum-product-orders` | Mathlib |  |
+| `Prod.instBornology` | Mathlib | instance | `Mathlib/Topology/Bornology/Constructions.lean`, line 29 | `def:product-bornology` | Mathlib |  |
 | `Prod.instHeytingAlgebra` | Mathlib | instance | `Mathlib/Order/Heyting/Basic.lean`, line 738 | `prop:heyting-examples` | Mathlib |  |
+| `Prod.instIsOrderBornology` | Mathlib | instance | `Mathlib/Topology/Order/Bornology.lean`, line 91 | `prop:order-bornology` | Mathlib |  |
 | `Prod.instT0Space` | Mathlib | instance | `Mathlib/Topology/Separation/Basic.lean`, line 233 | `prop:t0-t1-permanence` | Mathlib |  |
 | `Prod.instTietzeExtension` | Mathlib | instance | `Mathlib/Topology/TietzeExtension.lean`, line 128 | `prop:tietze-extension-property` | Mathlib |  |
 | `Prod.locallyConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 172 | `thm:products-locally-connected` | Mathlib |  |
@@ -5110,6 +5193,7 @@ group.
 | `Real.fromBinary_continuous` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean`, line 51 | `lem:binary-expansions` | Mathlib |  |
 | `Real.fromBinary_surjective` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean`, line 54 | `lem:binary-expansions` | Mathlib |  |
 | `Real.instCompleteSpace` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Real.lean`, line 27 | `ex:complete-metric-spaces` | Mathlib |  |
+| `Real.instIsOrderBornology` | Mathlib | instance | `Mathlib/Topology/Bornology/Real.lean`, line 26 | `prop:order-bornology` | Mathlib |  |
 | `Real.instTietzeExtension` | Mathlib | instance | `Mathlib/Topology/TietzeExtension.lean`, line 518 | `prop:tietze-extension-property` | Mathlib |  |
 | `RecursiveIn` | Mathlib | def | `Mathlib/Computability/RecursiveIn.lean`, line 85 | `def:recursive-in` | Mathlib |  |
 | `RecursiveIn.iff_nat` | Mathlib | lemma | `Mathlib/Computability/RecursiveIn.lean`, line 88 | `def:recursive-in` | Mathlib |  |
@@ -5188,6 +5272,7 @@ group.
 | `Seminorm.finset_sup_apply` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean`, line 339 | `def:seminorm` | Mathlib |  |
 | `Seminorm.gauge_ball` | Mathlib | theorem | `Mathlib/Analysis/Convex/Gauge.lean`, line 538 | `prop:minkowski-functionals` | Mathlib |  |
 | `Seminorm.norm_sub_map_le_sub` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/Seminorm/Basic.lean`, line 391 | `prop:seminorm-properties` | Mathlib |  |
+| `SeminormedAddCommGroup.lipschitzWith_sub` | Mathlib | lemma | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 155 | `prop:bornological-groups` | Mathlib |  |
 | `SeparableWeaklyLocallyCompactGroup.sigmaCompactSpace` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 378 | `prop:one-compact-neighbourhood` | Mathlib |  |
 | `SeparatedNhds` | Mathlib | def | `Mathlib/Topology/Separation/SeparatedNhds.lean`, line 47 | `def:separated-by-neighbourhoods` | Mathlib |  |
 | `SeparatedNhds.disjoint_closure_left` | Mathlib | theorem | `Mathlib/Topology/Separation/SeparatedNhds.lean`, line 143 | `prop:separated-by-neighbourhoods` | Mathlib |  |
@@ -5285,6 +5370,7 @@ group.
 | `Set.EquicontinuousAt.mono` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 405 | `prop:equicontinuity` | Mathlib |  |
 | `Set.EquicontinuousOn` | Mathlib | abbrev | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 134 | `def:equicontinuous` | Mathlib |  |
 | `Set.Finite.dense_sInter` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 61 | `lem:finite-dense-open` | Mathlib |  |
+| `Set.Finite.isBounded` | Mathlib | theorem | `Mathlib/Topology/Bornology/Basic.lean`, line 266 | `prop:cobounded-filter` | Mathlib |  |
 | `Set.Finite.isClosed` | Mathlib | lemma | `Mathlib/Topology/Separation/Basic.lean`, line 411 | `prop:t1-spaces` | Mathlib |  |
 | `Set.Finite.isClosed_biUnion` | Mathlib | theorem | `Mathlib/Topology/Basic.lean`, line 185 | `prop:open-closed-sets` | Mathlib |  |
 | `Set.Finite.isCompact` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 506 | `prop:compact-sets` | Mathlib |  |
@@ -6930,6 +7016,8 @@ group.
 | `bornology_eq_of_bilipschitz` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Bilipschitz.lean`, line 76 | `prop:bi-lipschitz-maps` | Mathlib |  |
 | `bot_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 540 | `prop:implication-rules` | Mathlib |  |
 | `boundedComponent.pseudoMetricSpace` | Mathlib | abbrev | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1122 | `prop:extended-pseudometrics` | Mathlib |  |
+| `boundedSpace_val_set_iff` | Mathlib | theorem | `Mathlib/Topology/Bornology/Constructions.lean`, line 160 | `prop:bornological-products` | Mathlib |  |
+| `boundedSub_of_lipschitzWith_sub` | Mathlib | lemma | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 60 | `prop:bornological-groups` | Mathlib |  |
 | `cantorSequence` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 221 | `thm:cantor-set-ternary` | Mathlib |  |
 | `cantorSet` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 57 | `def:cantor-set` | Mathlib |  |
 | `cantorSetEquivNatToBool` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 323 | `thm:cantor-set-homeomorphic` | Mathlib |  |
@@ -7398,6 +7486,7 @@ group.
 | `isApproximateSubgroup_one` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`, line 188 | `prop:approximate-subgroup` | Mathlib |  |
 | `isBounded_iff_of_bilipschitz` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Bilipschitz.lean`, line 98 | `prop:bi-lipschitz-maps` | Mathlib |  |
 | `isBounded_image_of_isCadlag_of_isCompact` | Mathlib | lemma | `Mathlib/Topology/Order/Cadlag.lean`, line 356 | `prop:cadlag` | Mathlib |  |
+| `isBounded_pow` | Mathlib | lemma | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 101 | `ex:bounded-multiplications` | Mathlib |  |
 | `isClopen_connectedComponent` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 81 | `prop:locally-connected-components` | Mathlib |  |
 | `isClopen_empty` | Mathlib | theorem | `Mathlib/Topology/Clopen.lean`, line 49 | `prop:open-closed-sets` | Mathlib |  |
 | `isClopen_iff` | Mathlib | theorem | `Mathlib/Topology/Connected/Clopen.lean`, line 112 | `prop:connected-criteria` | Mathlib |  |
@@ -7793,6 +7882,8 @@ group.
 | `oneOneReducible_refl` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 83 | `prop:many-one-preorder` | Mathlib |  |
 | `onePointEquivSphereOfFinrankEq` | Mathlib | def | `Mathlib/Topology/Compactification/OnePoint/Sphere.lean`, line 35 | `thm:one-point-sphere` | Mathlib |  |
 | `onePointHyperplaneHomeoUnitSphere` | Mathlib | def | `Mathlib/Topology/Compactification/OnePoint/Sphere.lean`, line 26 | `thm:one-point-sphere` | Mathlib |  |
+| `orderBornology` | Mathlib | def | `Mathlib/Topology/Order/Bornology.lean`, line 38 | `def:order-bornology` | Mathlib |  |
+| `orderBornology_isBounded` | Mathlib | lemma | `Mathlib/Topology/Order/Bornology.lean`, line 45 | `def:order-bornology` | Mathlib |  |
 | `orderTopology_of_ordConnected` | Mathlib | instance | `Mathlib/Topology/Order/Basic.lean`, line 343 | `prop:order-topology-subspace` | Mathlib |  |
 | `order_separated` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 409 | `prop:order-topology-separation` | Mathlib |  |
 | `ordered_connected_space` | Mathlib | instance | `Mathlib/Topology/Order/IntermediateValue.lean`, line 537 | `thm:connected-linear-order` | Mathlib |  |
@@ -7948,6 +8039,7 @@ group.
 | `summable_iff_vanishing_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/InfiniteSum.lean`, line 54 | `lem:unconditional-cauchy` | Mathlib |  |
 | `sup_compl_eq_top` | Mathlib | theorem | `Mathlib/Order/BooleanAlgebra/Basic.lean`, line 419 | `thm:boolean-heyting` | Mathlib |  |
 | `sup_himp_distrib` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 280 | `prop:implication-rules` | Mathlib |  |
+| `supportDiscreteWithin_iff_locallyFiniteWithin` | Mathlib | theorem | `Mathlib/Topology/LocallyFinsupp.lean`, line 80 | `prop:locally-finite-support` | Mathlib |  |
 | `szemeredi_regularity` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean`, line 76 | `thm:szemeredi-regularity` | Mathlib |  |
 | `t0Space_iff_exists_isOpen_xor_mem` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 135 | `def:t0-t1-spaces`, `prop:t0-criteria` | Mathlib |  |
 | `t0Space_iff_inseparable` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 78 | `prop:t0-criteria` | Mathlib |  |
@@ -7973,9 +8065,12 @@ group.
 | `tendstoLocallyUniformlyOn_iff_tendstoUniformlyOn_of_compact` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean`, line 144 | `prop:locally-uniform-convergence` | Mathlib |  |
 | `tendstoLocallyUniformlyOn_of_forall_exists_nhds` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean`, line 233 | `prop:locally-uniform-convergence` | Mathlib |  |
 | `tendstoLocallyUniformlyOn_tfae` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean`, line 250 | `prop:locally-uniform-convergence` | Mathlib |  |
+| `tendsto_add_const_cobounded` | Mathlib | lemma | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 171 | `prop:bornological-groups` | Mathlib |  |
 | `tendsto_atTop_isLUB` | Mathlib | theorem | `Mathlib/Topology/Order/MonotoneConvergence.lean`, line 92 | `thm:monotone-convergence` | Mathlib |  |
 | `tendsto_atTop_of_monotone` | Mathlib | theorem | `Mathlib/Topology/Order/MonotoneConvergence.lean`, line 242 | `thm:monotone-convergence` | Mathlib |  |
 | `tendsto_cofinite_cocompact_iff` | Mathlib | lemma | `Mathlib/Topology/DiscreteSubset.lean`, line 182 | `prop:closed-discrete-subsets` | Mathlib |  |
+| `tendsto_const_add_cobounded` | Mathlib | lemma | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 182 | `prop:bornological-groups` | Mathlib |  |
+| `tendsto_const_sub_cobounded` | Mathlib | theorem | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 198 | `prop:bornological-groups` | Mathlib |  |
 | `tendsto_extendFrom` | Mathlib | theorem | `Mathlib/Topology/ExtendFrom.lean`, line 48 | `thm:extension-by-continuity` | Mathlib |  |
 | `tendsto_iff_dist_tendsto_zero` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1249 | `prop:metric-convergence` | Mathlib |  |
 | `tendsto_mulIndicator_cthickening_mulIndicator_closure` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 339 | `prop:thickened-indicator` | Mathlib |  |
@@ -7990,6 +8085,7 @@ group.
 | `tendsto_of_tendsto_of_tendsto_of_le_of_le` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 231 | `thm:squeeze` | Mathlib |  |
 | `tendsto_of_tendsto_of_tendsto_of_le_of_le'` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 220 | `thm:squeeze` | Mathlib |  |
 | `tendsto_order` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 139 | `prop:order-topology-base` | Mathlib |  |
+| `tendsto_sub_const_cobounded` | Mathlib | theorem | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 193 | `prop:bornological-groups` | Mathlib |  |
 | `tendsto_subseq_of_bounded` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Sequences.lean`, line 39 | `prop:bounded-sequences` | Mathlib |  |
 | `tendsto_subseq_of_frequently_bounded` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Sequences.lean`, line 30 | `prop:bounded-sequences` | Mathlib |  |
 | `thickenedIndicator` | Mathlib | def | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 160 | `prop:thickened-indicator` | Mathlib |  |

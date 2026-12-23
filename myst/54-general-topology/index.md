@@ -1,5 +1,5 @@
 ---
-description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact, and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected, and totally disconnected spaces, locally constant maps, irreducible, sober, and Noetherian spaces, constructible sets, linearly ordered spaces, closed orders, monotone maps, the Scott and Lawson topologies, Priestley spaces, Alexandrov-discrete spaces, topological lattices, spectral spaces, extremally disconnected spaces, the small inductive dimension, metric spaces, complete and compact metric spaces, uniform spaces and their completions, uniform convergence, equicontinuity and compact sets of continuous maps, the compact-open topology, the Stone–Weierstrass theorem, ideals of continuous functions, semicontinuous functions, set-valued maps and continuous selections, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
+description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact, and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected, and totally disconnected spaces, locally constant maps, irreducible, sober, and Noetherian spaces, constructible sets, linearly ordered spaces, closed orders, monotone maps, the Scott and Lawson topologies, Priestley spaces, Alexandrov-discrete spaces, topological lattices, spectral spaces, extremally disconnected spaces, the small inductive dimension, metric spaces, complete and compact metric spaces, uniform spaces and their completions, uniform convergence, equicontinuity and compact sets of continuous maps, the compact-open topology, the Stone–Weierstrass theorem, ideals of continuous functions, semicontinuous functions, functions with locally finite support, set-valued maps and continuous selections, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
 ---
 
 (sec-about-general-topology)=
@@ -21,7 +21,7 @@ and extremally disconnected spaces, the small inductive dimension, scattered spa
 compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, completions,
 thickenings, covering numbers, Hölder maps, the Hausdorff distance and the Vietoris
 topology, gluing of metric spaces, the Gromov–Hausdorff distance, metrizable spaces, uniform spaces
-and their completions, uniform convergence, equicontinuity and the Arzelà–Ascoli theorem, the compact-open topology, the Stone–Weierstrass theorem, ideals of continuous functions, semicontinuous functions, set-valued maps and continuous selections, Baire
+and their completions, uniform convergence, equicontinuity and the Arzelà–Ascoli theorem, the compact-open topology, the Stone–Weierstrass theorem, ideals of continuous functions, semicontinuous functions, functions with locally finite support, set-valued maps and continuous selections, Baire
 category and Baire spaces, spaces of sequences and trees, Polish and completely metrizable spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -60,7 +60,8 @@ embeddings; [strict maps](#sec-strict-maps);
 [bounded continuous maps and maps vanishing at infinity](#sec-bounded-continuous-maps), the
 [Stone–Weierstrass theorem](#sec-stone-weierstrass), and the
 [ideals of algebras of continuous functions](#sec-ideals-continuous-functions);
-[semicontinuous functions](#sec-semicontinuous-functions); and
+[semicontinuous functions](#sec-semicontinuous-functions);
+[functions with locally finite support](#sec-locally-finite-support), such as divisors; and
 [set-valued maps](#sec-set-valued-maps), with Michael's selection theorem. *54Dxx Fairly general properties of topological spaces* treats
 [bases, first and second countable spaces, and separable spaces](#sec-bases-countability);
 [sequential and Fréchet–Urysohn spaces](#sec-sequential-spaces), with subsequences converging to

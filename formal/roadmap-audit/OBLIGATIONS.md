@@ -72,7 +72,7 @@ layers in build order, titled "(part j of m)":
 | 37-dynamical-systems/21-operator-algebras | The state space and the Kirchberg product formula; The residual unital quotient under the UCT |
 | 46-functional-analysis/73-relative-lengths-cartan-pairs | Relative lengths of a subalgebra; Outer derivations and exact reference twists |
 | 46-functional-analysis/54-dynamical-length-cartan-pairs | The dynamical-length comparison theorem; Exclusion of lower fractions at successor ordinals; Further rigidity and invariance |
-| 46-functional-analysis/56-dynamical-spectra-af | Known realisations and the spectrum formulas; Residual comparison and the general spectra; Successor fractional realisations; Fractional realisations at limit bases |
+| 46-functional-analysis/56-dynamical-spectra-af, split since then into 56 and 88-fractional-dynamical-lengths-af | Known realisations and the spectrum formulas; Residual comparison and the general spectra; Successor fractional realisations; Fractional realisations at limit bases |
 | 46-functional-analysis/60-recursive-classification | Preliminary algebras, weighted spectra, and voltage; Reconstruction along the homogeneous filtration; Bounded presentations, rank computations, and Moore groups |
 
 Neither division nor merging changes any statement, need or text. This was checked over
