@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 6467 | 93 | 0 | 6560 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 6593 | 93 | 0 | 6686 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -161,6 +161,12 @@ group.
 | `AddMonoidHom.continuous_extension` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 235 | `thm:raikov-completion` | Mathlib |  |
 | `AddMonoidHom.extension` | Mathlib | def | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 218 | `thm:raikov-completion`, `thm:weil-completion` | Mathlib |  |
 | `AddMonoidHom.extension_coe` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 230 | `thm:raikov-completion` | Mathlib |  |
+| `AhlswedeZhang.IsAntichain.le_infSum` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 370 | `cor:lym-deficiency` | Mathlib |  |
+| `AhlswedeZhang.infSum` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 348 | `thm:ahlswede-zhang` | Mathlib |  |
+| `AhlswedeZhang.infSum_compls_add_supSum` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 399 | `cor:ahlswede-zhang-dual` | Mathlib |  |
+| `AhlswedeZhang.infSum_eq_one` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 430 | `thm:ahlswede-zhang` | Mathlib |  |
+| `AhlswedeZhang.supSum` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 353 | `cor:ahlswede-zhang-dual` | Mathlib |  |
+| `AhlswedeZhang.supSum_of_univ_notMem` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 407 | `cor:ahlswede-zhang-dual` | Mathlib |  |
 | `AlgHom.norm_toStrongDual_toNonUnitalAlgHom` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Spectrum.lean`, line 831 | `thm:characters` | Mathlib |  |
 | `AntilipschitzWith` | Mathlib | def | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 39 | `def:invertible-operator`, `def:lipschitz-map` | Mathlib |  |
 | `AntilipschitzWith.comp` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Antilipschitz.lean`, line 126 | `prop:antilipschitz-maps` | Mathlib |  |
@@ -1060,6 +1066,9 @@ group.
 | `Disjoint.hasSeparatingCover_closed_gdelta_right` | Mathlib | theorem | `Mathlib/Topology/Separation/GDelta.lean`, line 69 | `prop:perfectly-normal` | Mathlib |  |
 | `DistribLattice` | Mathlib | class | `Mathlib/Order/Defs/Lattice.lean`, line 293 | `def:lattice` | Mathlib |  |
 | `DistribLattice.prime_ideal_of_disjoint_filter_ideal` | Mathlib | theorem | `Mathlib/Order/PrimeSeparator.lean`, line 46 | `lem:prime-filter` | Mathlib |  |
+| `Down.card_compression` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 263 | `prop:down-compression` | Mathlib |  |
+| `Down.compression` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 215 | `def:down-compression` | Mathlib |  |
+| `Down.compression_idem` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 254 | `prop:down-compression` | Mathlib |  |
 | `Dynamics.IsDynCoverOf` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 84 | `def:dynamical-cover` | Mathlib |  |
 | `Dynamics.IsDynCoverOf.iterate_le_pow` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 121 | `lem:cover-multiple` | Mathlib |  |
 | `Dynamics.IsDynNetIn` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 74 | `def:dynamical-cover` | Mathlib |  |
@@ -1220,13 +1229,92 @@ group.
 | `FiniteDimensional.of_isCompact_closedBall₀` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/FiniteDimension.lean`, line 474 | `thm:riesz-compact-ball` | Mathlib |  |
 | `FiniteDimensional.proper` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/FiniteDimension.lean`, line 552 | `thm:riesz-compact-ball` | Mathlib |  |
 | `FiniteDimensional.proper_rclike` | Mathlib | theorem | `Mathlib/Analysis/RCLike/Lemmas.lean`, line 72 | `thm:heine-borel` | Mathlib |  |
+| `Finset.Colex.IsInitSeg` | Mathlib | def | `Mathlib/Combinatorics/Colex.lean`, line 420 | `def:initial-segment` | Mathlib |  |
+| `Finset.Colex.IsInitSeg.shadow` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/KruskalKatona.lean`, line 106 | `prop:shadow-initial-segment` | Mathlib |  |
+| `Finset.Colex.IsInitSeg.total` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 428 | `prop:initial-segments` | Mathlib |  |
+| `Finset.Colex.forall_lt_mono` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 160 | `prop:colex-order` | Mathlib |  |
+| `Finset.Colex.initSeg` | Mathlib | def | `Mathlib/Combinatorics/Colex.lean`, line 443 | `def:initial-segment` | Mathlib |  |
+| `Finset.Colex.insert_lt_insert` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 247 | `prop:colex-order` | Mathlib |  |
+| `Finset.Colex.instLE` | Mathlib | instance | `Mathlib/Combinatorics/Colex.lean`, line 78 | `def:colex` | Mathlib |  |
+| `Finset.Colex.instLinearOrder` | Mathlib | instance | `Mathlib/Combinatorics/Colex.lean`, line 267 | `prop:colex-order` | Mathlib |  |
+| `Finset.Colex.isInitSeg_iff_exists_initSeg` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 473 | `prop:initial-segments` | Mathlib |  |
+| `Finset.Colex.shadow_initSeg` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/KruskalKatona.lean`, line 57 | `prop:shadow-initial-segment` | Mathlib |  |
+| `Finset.Colex.toColex_image_lt_toColex_image` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 395 | `prop:colex-order` | Mathlib |  |
+| `Finset.Colex.toColex_le_toColex_of_subset` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 138 | `prop:colex-order` | Mathlib |  |
+| `Finset.Colex.toColex_lt_toColex_iff_exists_forall_lt` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 286 | `prop:colex-order` | Mathlib |  |
+| `Finset.Colex.toColex_lt_toColex_iff_max'_mem` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 315 | `def:colex` | Mathlib |  |
+| `Finset.Colex.toColex_sdiff_lt_toColex_sdiff'` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 225 | `prop:colex-order` | Mathlib |  |
+| `Finset.Shatters` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 40 | `def:shattering` | Mathlib |  |
 | `Finset.all_card_le_biUnion_card_iff_existsInjective'` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Finite.lean`, line 242 | `lem:hall-finite` | Mathlib |  |
 | `Finset.all_card_le_biUnion_card_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 116 | `thm:hall-selection` | Mathlib |  |
+| `Finset.card_biUnion_le_of_intersecting` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Kleitman.lean`, line 39 | `thm:union-intersecting-families` | Mathlib |  |
+| `Finset.card_le_card_diffs` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 399 | `cor:marica-schonheim` | Mathlib |  |
+| `Finset.card_le_card_shatterer` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 114 | `thm:number-shattered-sets`, `thm:sauer-shelah` | Mathlib |  |
+| `Finset.card_memberSubfamily_add_card_nonMemberSubfamily` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 84 | `prop:down-compression` | Mathlib |  |
+| `Finset.card_shatterer_le_sum_vcDim` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 197 | `thm:sauer-shelah` | Mathlib |  |
+| `Finset.card_truncatedInf_union_add_card_truncatedInf_sups` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 324 | `prop:truncated-infimum` | Mathlib |  |
+| `Finset.card_truncatedSup_union_add_card_truncatedSup_infs` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 310 | `prop:truncated-infimum` | Mathlib |  |
+| `Finset.compl_truncatedSup` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 300 | `prop:truncated-infimum` | Mathlib |  |
+| `Finset.dualFamily` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/DualVC.lean`, line 59 | `def:dual-family` | Mathlib |  |
+| `Finset.erdos_ko_rado` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/KruskalKatona.lean`, line 346 | `thm:erdos-ko-rado` | Mathlib |  |
+| `Finset.exists_shatters_of_dualFamily_shatters` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/DualVC.lean`, line 114 | `thm:dual-vc-dimension` | Mathlib |  |
+| `Finset.falling` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 127 | `lem:sets-below-antichain` | Mathlib |  |
+| `Finset.geomSum_lt_geomSum_iff_toColex_lt_toColex` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 507 | `prop:colex-binary` | Mathlib |  |
+| `Finset.isLowerSet_shatterer` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 93 | `prop:shattering` | Mathlib |  |
+| `Finset.iterated_kk` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/KruskalKatona.lean`, line 286 | `cor:kruskal-katona-iterated` | Mathlib |  |
+| `Finset.kruskal_katona` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/KruskalKatona.lean`, line 269 | `thm:kruskal-katona` | Mathlib |  |
+| `Finset.kruskal_katona_lovasz_form` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/KruskalKatona.lean`, line 300 | `cor:kruskal-katona-lovasz` | Mathlib |  |
+| `Finset.le_card_diffs_mul_card_diffs` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 387 | `cor:marica-schonheim` | Mathlib |  |
+| `Finset.le_card_falling_div_choose` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 175 | `lem:sets-below-antichain` | Mathlib |  |
+| `Finset.le_card_infs_mul_card_sups` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 338 | `cor:meets-and-joins` | Mathlib |  |
+| `Finset.le_truncatedSup` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 140 | `prop:truncated-infimum` | Mathlib |  |
+| `Finset.local_lubell_yamamoto_meshalkin_inequality_div` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 94 | `lem:local-lym` | Mathlib |  |
+| `Finset.local_lubell_yamamoto_meshalkin_inequality_mul` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 67 | `lem:local-lym` | Mathlib |  |
+| `Finset.lubell_yamamoto_meshalkin_inequality_sum_card_div_choose` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 202 | `thm:lym` | Mathlib |  |
+| `Finset.lubell_yamamoto_meshalkin_inequality_sum_inv_choose` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 220 | `thm:lym` | Mathlib |  |
+| `Finset.mem_shadow_iterate_iff_exists_sdiff` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 131 | `prop:shadow-properties` | Mathlib |  |
+| `Finset.mem_upShadow_iterate_iff_exists_sdiff` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 248 | `prop:shadow-properties` | Mathlib |  |
+| `Finset.memberSubfamily` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 51 | `def:down-compression` | Mathlib |  |
+| `Finset.nonMemberSubfamily` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 47 | `def:down-compression` | Mathlib |  |
+| `Finset.orderIsoColex` | Mathlib | def | `Mathlib/Combinatorics/Colex.lean`, line 542 | `prop:colex-binary` | Mathlib |  |
 | `Finset.rado_selection` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 67 | `thm:rado-selection` | Mathlib |  |
 | `Finset.rado_selection_subtype` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 91 | `thm:rado-selection` | Mathlib |  |
+| `Finset.shadow` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 61 | `def:shadow` | Mathlib |  |
+| `Finset.shadow_compls` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 303 | `prop:shadow-properties` | Mathlib |  |
+| `Finset.shadow_mono` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 89 | `prop:shadow-properties` | Mathlib |  |
+| `Finset.shatterer` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 79 | `def:shattering` | Mathlib |  |
+| `Finset.shatterer_compress_subset_shatterer` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 179 | `prop:shattering` | Mathlib |  |
+| `Finset.shatterer_eq` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 96 | `prop:shattering` | Mathlib |  |
+| `Finset.shatterer_idem` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 103 | `prop:shattering` | Mathlib |  |
+| `Finset.shatterer_mono` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 87 | `prop:shattering` | Mathlib |  |
+| `Finset.shatters_empty` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 62 | `prop:shattering` | Mathlib |  |
+| `Finset.shatters_univ` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 75 | `prop:shattering` | Mathlib |  |
+| `Finset.slice` | Mathlib | def | `Mathlib/Data/Finset/Slice.lean`, line 116 | `def:set-family` | Mathlib |  |
+| `Finset.truncatedInf` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 200 | `def:truncated-infimum` | Mathlib |  |
+| `Finset.truncatedInf_le` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 210 | `prop:truncated-infimum` | Mathlib |  |
+| `Finset.truncatedInf_of_isAntichain` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 232 | `prop:truncated-infimum` | Mathlib |  |
+| `Finset.truncatedSup` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 125 | `def:truncated-infimum` | Mathlib |  |
+| `Finset.truncatedSup_of_isAntichain` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 155 | `prop:truncated-infimum` | Mathlib |  |
+| `Finset.upShadow` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 186 | `def:shadow` | Mathlib |  |
+| `Finset.upShadow_compls` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 309 | `prop:shadow-properties` | Mathlib |  |
+| `Finset.upShadow_monotone` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 198 | `prop:shadow-properties` | Mathlib |  |
+| `Finset.vcDim` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 186 | `def:vc-dimension` | Mathlib |  |
+| `Finset.vcDim_compress_le` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 193 | `prop:vc-dimension` | Mathlib |  |
+| `Finset.vcDim_dualFamily_le` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/DualVC.lean`, line 159 | `thm:dual-vc-dimension` | Mathlib |  |
+| `Finset.vcDim_mono` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 188 | `prop:vc-dimension` | Mathlib |  |
 | `Finsets` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 413 | `def:hereditarily-finite-list` | Mathlib |  |
 | `Fintype.all_card_le_filter_rel_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 198 | `cor:hall-relations` | Mathlib |  |
 | `Fintype.all_card_le_rel_image_card_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 176 | `cor:hall-relations` | Mathlib |  |
+| `Fintype.card_numbering` | Mathlib | lemma | `Mathlib/Combinatorics/KatonaCircle.lean`, line 34 | `prop:numbering-prefixes` | Mathlib |  |
+| `Fintype.exists_card_fiber_le_of_card_le_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Pigeonhole.lean`, line 446 | `thm:pigeonhole` | Mathlib |  |
+| `Fintype.exists_card_fiber_lt_of_card_lt_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Pigeonhole.lean`, line 411 | `thm:pigeonhole` | Mathlib |  |
+| `Fintype.exists_le_card_fiber_of_mul_le_card` | Mathlib | theorem | `Mathlib/Combinatorics/Pigeonhole.lean`, line 429 | `thm:pigeonhole` | Mathlib |  |
+| `Fintype.exists_le_sum_fiber_of_nsmul_le_sum` | Mathlib | theorem | `Mathlib/Combinatorics/Pigeonhole.lean`, line 350 | `prop:weighted-pigeonhole` | Mathlib |  |
+| `Fintype.exists_lt_card_fiber_of_mul_lt_card` | Mathlib | theorem | `Mathlib/Combinatorics/Pigeonhole.lean`, line 391 | `thm:pigeonhole` | Mathlib |  |
+| `Fintype.exists_lt_sum_fiber_of_nsmul_lt_sum` | Mathlib | theorem | `Mathlib/Combinatorics/Pigeonhole.lean`, line 341 | `prop:weighted-pigeonhole` | Mathlib |  |
+| `Fintype.exists_ne_map_eq_of_card_lt` | Mathlib | theorem | `Mathlib/Data/Fintype/Pigeonhole.lean`, line 47 | `thm:pigeonhole` | Mathlib |  |
+| `Fintype.exists_sum_fiber_le_of_sum_le_nsmul` | Mathlib | theorem | `Mathlib/Combinatorics/Pigeonhole.lean`, line 367 | `prop:weighted-pigeonhole` | Mathlib |  |
+| `Fintype.exists_sum_fiber_lt_of_sum_lt_nsmul` | Mathlib | theorem | `Mathlib/Combinatorics/Pigeonhole.lean`, line 359 | `prop:weighted-pigeonhole` | Mathlib |  |
 | `Fintype.toBoundedOrder` | Mathlib | abbrev | `Mathlib/Data/Fintype/Order.lean`, line 77 | `cor:finite-distributive-heyting` | Mathlib |  |
 | `Fintype.toCompleteDistribLattice` | Mathlib | abbrev | `Mathlib/Data/Fintype/Order.lean`, line 116 | `cor:finite-distributive-heyting` | Mathlib |  |
 | `FirstCountableTopology` | Mathlib | class | `Mathlib/Topology/Bases.lean`, line 715 | `def:countability-axioms` | Mathlib |  |
@@ -2049,6 +2137,8 @@ group.
 | `IsAlgClosed.isAlgClosure_of_transcendence_basis` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Classification.lean`, line 51 | `thm:acf-transcendence-isomorphism` | Mathlib |  |
 | `IsAlgClosed.ringEquiv_of_equiv_of_charZero` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Classification.lean`, line 160 | `thm:steinitz-classification` | Mathlib |  |
 | `IsAlgClosed.ringEquiv_of_equiv_of_char_eq` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Classification.lean`, line 194 | `thm:steinitz-classification` | Mathlib |  |
+| `IsAntichain` | Mathlib | def | `Mathlib/Order/Antichain.lean`, line 43 | `def:set-family` | Mathlib |  |
+| `IsAntichain.sperner` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 235 | `thm:sperner` | Mathlib |  |
 | `IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean`, line 317 | `prop:bounded-operators` | Mathlib |  |
 | `IsChain` | Mathlib | def | `Mathlib/Order/Preorder/Chain.lean`, line 51 | `def:chain-partial-order` | Mathlib |  |
 | `IsChain.exists_maxChain` | Mathlib | theorem | `Mathlib/Order/Zorn.lean`, line 168 | `cor:maximal-chain` | Mathlib |  |
@@ -2337,6 +2427,8 @@ group.
 | `IsLocallyInjective.comp_right` | Mathlib | theorem | `Mathlib/Topology/SeparatedMap.lean`, line 170 | `prop:locally-injective-maps` | Mathlib |  |
 | `IsLocallyInjective.isOpen_eqLocus` | Mathlib | theorem | `Mathlib/Topology/SeparatedMap.lean`, line 186 | `prop:coincidence-of-lifts` | Mathlib |  |
 | `IsLocallyInjective_iff_isOpenEmbedding` | Mathlib | theorem | `Mathlib/Topology/SeparatedMap.lean`, line 148 | `thm:locally-injective-criteria` | Mathlib |  |
+| `IsLowerSet.card_inter_le_finset` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean`, line 108 | `thm:kleitman-correlation` | Mathlib |  |
+| `IsLowerSet.le_card_inter_finset` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean`, line 93 | `thm:kleitman-correlation` | Mathlib |  |
 | `IsMaxChain` | Mathlib | def | `Mathlib/Order/Preorder/Chain.lean`, line 59 | `def:chain-partial-order` | Mathlib |  |
 | `IsMeagre` | Mathlib | def | `Mathlib/Topology/GDelta/Basic.lean`, line 293 | `def:baire-property` | Mathlib |  |
 | `IsMeagre.baireMeasurableSet` | Mathlib | theorem | `Mathlib/Topology/Baire/BaireMeasurable.lean`, line 111 | `prop:baire-property` | Mathlib |  |
@@ -2573,6 +2665,9 @@ group.
 | `IsUniformInducing.uniformContinuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 84 | `prop:uniform-embeddings` | Mathlib |  |
 | `IsUniformInducing.uniformContinuous_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 87 | `prop:uniform-embeddings` | Mathlib |  |
 | `IsUniformInducing.uniformEquicontinuous_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Equicontinuity.lean`, line 749 | `prop:equicontinuity` | Mathlib |  |
+| `IsUpperSet` | Mathlib | def | `Mathlib/Order/Defs/Unbundled.lean`, line 274 | `def:set-family` | Mathlib |  |
+| `IsUpperSet.card_inter_le_finset` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean`, line 98 | `thm:kleitman-correlation` | Mathlib |  |
+| `IsUpperSet.le_card_inter_finset` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean`, line 115 | `thm:kleitman-correlation` | Mathlib |  |
 | `IsWellOrder` | Mathlib | class | `Mathlib/Order/RelClasses.lean`, line 272 | `def:well-order` | Mathlib |  |
 | `Isometry` | Mathlib | def | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 39 | `def:isometric-map` | Mathlib |  |
 | `Isometry.antilipschitzWith` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 87 | `prop:isometric-maps` | Mathlib |  |
@@ -3370,6 +3465,7 @@ group.
 | `Nat.bijective_iff_injective_and_card` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Finite.lean`, line 111 | `prop:finite-cardinals` | Mathlib |  |
 | `Nat.bijective_iff_surjective_and_card` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Finite.lean`, line 121 | `prop:finite-cardinals` | Mathlib |  |
 | `Nat.cofinite_eq_atTop` | Mathlib | theorem | `Mathlib/Order/Filter/Cofinite.lean`, line 207 | `def:filter-convergence` | Mathlib |  |
+| `Nat.exists_lt_modEq_of_infinite` | Mathlib | theorem | `Mathlib/Combinatorics/Pigeonhole.lean`, line 458 | `cor:pigeonhole-congruence` | Mathlib |  |
 | `Nat.hyperfilter_le_atTop` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Basic.lean`, line 108 | `prop:hyperreal-limits` | Mathlib |  |
 | `Nat.isLinearSet_iff_exists_matrix` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Basic.lean`, line 206 | `prop:semilinear-basic` | Mathlib |  |
 | `Nat.isSemilinearSet_iff_ultimately_periodic` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 394 | `prop:semilinear-ultimately-periodic` | Mathlib |  |
@@ -3412,6 +3508,12 @@ group.
 | `NormedSpace.isVonNBounded_iff` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 516 | `prop:bounded-seminorms` | Mathlib |  |
 | `NormedSpace.norm_le_dual_bound` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/DoubleDual.lean`, line 97 | `cor:norming-functionals` | Mathlib |  |
 | `NormedSpace.toLocallyConvexSpace'` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 1131 | `ex:locally-convex-spaces` | Mathlib |  |
+| `Numbering` | Mathlib | abbrev | `Mathlib/Combinatorics/KatonaCircle.lean`, line 32 | `def:numbering` | Mathlib |  |
+| `Numbering.IsPrefix` | Mathlib | def | `Mathlib/Combinatorics/KatonaCircle.lean`, line 42 | `def:numbering` | Mathlib |  |
+| `Numbering.IsPrefix.subset_of_card_le_card` | Mathlib | lemma | `Mathlib/Combinatorics/KatonaCircle.lean`, line 44 | `prop:numbering-prefixes` | Mathlib |  |
+| `Numbering.card_prefixed` | Mathlib | lemma | `Mathlib/Combinatorics/KatonaCircle.lean`, line 111 | `prop:numbering-prefixes` | Mathlib |  |
+| `Numbering.dens_prefixed` | Mathlib | lemma | `Mathlib/Combinatorics/KatonaCircle.lean`, line 115 | `prop:numbering-prefixes` | Mathlib |  |
+| `Numbering.disjoint_prefixed_prefixed` | Mathlib | lemma | `Mathlib/Combinatorics/KatonaCircle.lean`, line 119 | `prop:numbering-prefixes` | Mathlib |  |
 | `ONote` | Mathlib | inductive | `Mathlib/SetTheory/Ordinal/Notation.lean`, line 41 | `def:ordinal-notation` | Mathlib |  |
 | `ONote.FundamentalSequenceProp` | Mathlib | def | `Mathlib/SetTheory/Ordinal/Notation.lean`, line 967 | `thm:fundamental-sequence-cantor` | Mathlib |  |
 | `ONote.NF` | Mathlib | class | `Mathlib/SetTheory/Ordinal/Notation.lean`, line 193 | `def:ordinal-notation` | Mathlib |  |
@@ -4534,7 +4636,17 @@ group.
 | `Set.Infinite.of_accPt` | Mathlib | lemma | `Mathlib/Topology/DiscreteSubset.lean`, line 512 | `prop:derived-sets-t1` | Mathlib |  |
 | `Set.InjOn.exists_isOpen_superset` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 257 | `prop:injective-near-compact` | Mathlib |  |
 | `Set.InjOn.exists_mem_nhdsSet` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 236 | `prop:injective-near-compact` | Mathlib |  |
+| `Set.Intersecting` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Intersecting.lean`, line 46 | `def:intersecting-family` | Mathlib |  |
+| `Set.Intersecting.card_le` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Intersecting.lean`, line 153 | `prop:intersecting-bound` | Mathlib |  |
+| `Set.Intersecting.compl_notMem` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Intersecting.lean`, line 140 | `prop:intersecting-bound` | Mathlib |  |
+| `Set.Intersecting.exists_card_eq` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Intersecting.lean`, line 182 | `prop:intersecting-bound` | Mathlib |  |
+| `Set.Intersecting.isUpperSet'` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Intersecting.lean`, line 114 | `prop:intersecting-bound` | Mathlib |  |
+| `Set.Intersecting.is_max_iff_card_eq` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Intersecting.lean`, line 161 | `prop:intersecting-bound` | Mathlib |  |
 | `Set.PairwiseDisjoint.countable_of_isOpen` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 489 | `prop:separable-spaces` | Mathlib |  |
+| `Set.Sized` | Mathlib | def | `Mathlib/Data/Finset/Slice.lean`, line 46 | `def:set-family` | Mathlib |  |
+| `Set.Sized.shadow_iterate` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 158 | `prop:shadow-properties` | Mathlib |  |
+| `Set.Sized.upShadow` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 267 | `prop:shadow-properties` | Mathlib |  |
+| `Set.Sized.uvCompression` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Compression/UV.lean`, line 275 | `prop:compression-properties` | Mathlib |  |
 | `Set.Subsingleton.isDiscrete` | Mathlib | lemma | `Mathlib/Topology/DiscreteSubset.lean`, line 102 | `prop:discrete-subsets` | Mathlib |  |
 | `Set.TermDefinable` | Mathlib | def | `Mathlib/ModelTheory/Definability.lean`, line 589 | `def:term-definable-function` | Mathlib |  |
 | `Set.TermDefinable.comp` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 688 | `prop:term-definable-functions` | Mathlib |  |
@@ -5265,6 +5377,17 @@ group.
 | `TuringReducible.refl` | Mathlib | theorem | `Mathlib/Computability/TuringDegree.lean`, line 72 | `thm:turing-preorder` | Mathlib |  |
 | `TuringReducible.trans` | Mathlib | theorem | `Mathlib/Computability/TuringDegree.lean`, line 75 | `thm:turing-preorder` | Mathlib |  |
 | `UCompactlyGeneratedSpace` | Mathlib | class | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 91 | `def:compactly-generated-space` | Mathlib |  |
+| `UV.IsCompressed` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Compression/UV.lean`, line 131 | `def:compression` | Mathlib |  |
+| `UV.card_compress` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/UV.lean`, line 268 | `prop:compression-properties` | Mathlib |  |
+| `UV.card_compression` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/UV.lean`, line 191 | `prop:compression-properties` | Mathlib |  |
+| `UV.card_shadow_compression_le` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/UV.lean`, line 395 | `lem:shadow-compression` | Mathlib |  |
+| `UV.compress` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Compression/UV.lean`, line 82 | `def:compression` | Mathlib |  |
+| `UV.compress_idem` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/UV.lean`, line 111 | `prop:compression-properties` | Mathlib |  |
+| `UV.compress_injOn` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/UV.lean`, line 135 | `prop:compression-properties` | Mathlib |  |
+| `UV.compress_mem_compression_of_mem_compression` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/UV.lean`, line 173 | `prop:compression-properties` | Mathlib |  |
+| `UV.compression` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Compression/UV.lean`, line 122 | `def:compression` | Mathlib |  |
+| `UV.compression_idem` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/UV.lean`, line 183 | `prop:compression-properties` | Mathlib |  |
+| `UV.shadow_compression_subset_compression_shadow` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/UV.lean`, line 289 | `lem:shadow-compression` | Mathlib |  |
 | `Ultrafilter` | Mathlib | structure | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 44 | `def:ultrafilter`, `prop:ultrafilter-properties` | Mathlib |  |
 | `Ultrafilter.clusterPt_iff` | Mathlib | theorem | `Mathlib/Topology/Ultrafilter.lean`, line 27 | `prop:cluster-points` | Mathlib |  |
 | `Ultrafilter.comap` | Mathlib | def | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 201 | `prop:ultrafilter-images` | Mathlib |  |
@@ -5931,6 +6054,8 @@ group.
 | `extendFrom` | Mathlib | def | `Mathlib/Topology/ExtendFrom.lean`, line 43 | `thm:extension-by-continuity` | Mathlib |  |
 | `extremallyDisconnected_of_homeo` | Mathlib | theorem | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 49 | `prop:extremally-disconnected-spaces` | Mathlib |  |
 | `finite_of_compact_of_discrete` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 911 | `prop:compact-sets` | Mathlib |  |
+| `fkg` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 370 | `thm:fkg` | Mathlib |  |
+| `four_functions_theorem` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 303 | `thm:four-functions` | Mathlib |  |
 | `frontier` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 132 | `def:interior-closure` | Mathlib |  |
 | `frontier_compl` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 558 | `prop:frontier` | Mathlib |  |
 | `frontier_eq_closure_inter_closure` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 539 | `prop:frontier` | Mathlib |  |
@@ -5968,6 +6093,7 @@ group.
 | `himp_top` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 245 | `prop:implication-rules` | Mathlib |  |
 | `himp_triangle` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 339 | `prop:implication-rules` | Mathlib |  |
 | `holderWith_one` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Holder.lean`, line 81 | `prop:holder-maps` | Mathlib |  |
+| `holley` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 352 | `thm:holley` | Mathlib |  |
 | `iSup` | Mathlib | def | `Mathlib/Order/SetNotation.lean`, line 42 | `def:supremum-ordinals` | Mathlib |  |
 | `image_closure_of_isCompact` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 638 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `image_subset_closure_compl_image_compl_of_isOpen` | Mathlib | lemma | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 182 | `lem:irreducible-open-image` | Mathlib |  |
