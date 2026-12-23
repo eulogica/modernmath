@@ -62974,6 +62974,124 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.CliqueFree.anti_isContained",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 441,
+  "labels": [
+   "prop:clique-complete-subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Colorable",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "def",
+  "line": 161,
+  "labels": [
+   "def:graph-colouring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Colorable.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 271,
+  "labels": [
+   "prop:colouring-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Colorable.of_hom",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "prop:colouring-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Coloring",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "abbrev",
+  "line": 72,
+  "labels": [
+   "def:graph-colouring",
+   "prop:colouring-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Coloring.colorClass",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "def",
+  "line": 97,
+  "labels": [
+   "def:graph-colouring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Coloring.colorClasses_isPartition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "prop:colour-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Coloring.colorable",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 274,
+  "labels": [
+   "prop:colouring-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Coloring.isIndepSet_colorClass",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "prop:colour-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.Connected",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
@@ -63098,6 +63216,19 @@
   "line": 757,
   "labels": [
    "prop:graph-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ConnectedComponent.even_card_of_isPerfectMatching",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Matching.lean",
+  "kind": "lemma",
+  "line": 307,
+  "labels": [
+   "prop:matching-vertices"
   ],
   "sha256": null,
   "group": 2,
@@ -63338,6 +63469,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.IsClique",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "abbrev",
+  "line": 47,
+  "labels": [
+   "def:graph-clique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsClique.card_le_chromaticNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 544,
+  "labels": [
+   "prop:chromatic-number-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsClique.even_iff_exists_isMatching",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Matching.lean",
+  "kind": "lemma",
+  "line": 289,
+  "labels": [
+   "prop:clique-matching"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsClique.finsetMap",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:clique-complete-subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsContained.vertexCoverNum_le_vertexCoverNum",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
+  "kind": "theorem",
+  "line": 181,
+  "labels": [
+   "prop:vertex-cover-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsCycles.exists_cycle_toSubgraph_verts_eq_connectedComponentSupp",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Matching.lean",
+  "kind": "lemma",
+  "line": 526,
+  "labels": [
+   "prop:two-perfect-matchings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.IsEdgeConnected",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
@@ -63416,6 +63625,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.IsIndepSet",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "abbrev",
+  "line": 915,
+  "labels": [
+   "def:graph-clique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.IsIsolated",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
@@ -63423,6 +63645,32 @@
   "line": 1058,
   "labels": [
    "def:vertex-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsNClique",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "structure",
+  "line": 243,
+  "labels": [
+   "def:graph-clique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsNIndepSet",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "structure",
+  "line": 976,
+  "labels": [
+   "def:graph-clique"
   ],
   "sha256": null,
   "group": 2,
@@ -63462,6 +63710,32 @@
   "line": 536,
   "labels": [
    "prop:tree-leaves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsTutteViolator",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Tutte.lean",
+  "kind": "def",
+  "line": 34,
+  "labels": [
+   "thm:tutte"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsVertexCover",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "def:vertex-cover"
   ],
   "sha256": null,
   "group": 2,
@@ -63630,7 +63904,20 @@
   "kind": "def",
   "line": 67,
   "labels": [
-   "cor:hall-matchings"
+   "def:graph-matching"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Subgraph.IsMatching.even_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Matching.lean",
+  "kind": "theorem",
+  "line": 247,
+  "labels": [
+   "prop:matching-vertices"
   ],
   "sha256": null,
   "group": 2,
@@ -63643,7 +63930,98 @@
   "kind": "def",
   "line": 236,
   "labels": [
-   "cor:hall-matchings"
+   "def:graph-matching"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Subgraph.IsPerfectMatching.even_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Matching.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "prop:matching-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Subgraph.IsPerfectMatching.exists_of_isClique_supp",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Tutte.lean",
+  "kind": "theorem",
+  "line": 121,
+  "labels": [
+   "lem:universal-vertices-matching"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Subgraph.IsPerfectMatching.induce_connectedComponent_isMatching",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Matching.lean",
+  "kind": "lemma",
+  "line": 278,
+  "labels": [
+   "prop:matching-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Subgraph.IsPerfectMatching.isAlternating_symmDiff_left",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Matching.lean",
+  "kind": "lemma",
+  "line": 625,
+  "labels": [
+   "prop:two-perfect-matchings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Subgraph.IsPerfectMatching.isAlternating_symmDiff_right",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Matching.lean",
+  "kind": "lemma",
+  "line": 634,
+  "labels": [
+   "prop:two-perfect-matchings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Subgraph.IsPerfectMatching.symmDiff_isCycles",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Matching.lean",
+  "kind": "lemma",
+  "line": 438,
+  "labels": [
+   "prop:two-perfect-matchings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Subgraph.IsPerfectMatching.symmDiff_of_isAlternating",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Matching.lean",
+  "kind": "lemma",
+  "line": 599,
+  "labels": [
+   "prop:matching-exchange"
   ],
   "sha256": null,
   "group": 2,
@@ -64069,6 +64447,331 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.chromaticNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "def",
+  "line": 208,
+  "labels": [
+   "def:graph-colouring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_congr",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "lemma",
+  "line": 627,
+  "labels": [
+   "prop:colouring-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_cycleGraph_of_even",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:chromatic-number-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_cycleGraph_of_odd",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:chromatic-number-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_eq_card_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 478,
+  "labels": [
+   "prop:chromatic-number-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_eq_iff_forall_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "lemma",
+  "line": 434,
+  "labels": [
+   "prop:surjective-colourings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_eq_one_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 499,
+  "labels": [
+   "prop:small-chromatic-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 492,
+  "labels": [
+   "prop:small-chromatic-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_le_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 482,
+  "labels": [
+   "prop:chromatic-number-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_le_iff_colorable",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 331,
+  "labels": [
+   "prop:colouring-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_le_two_iff_isBipartite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "prop:small-chromatic-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 401,
+  "labels": [
+   "prop:colouring-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_mono_of_hom",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 405,
+  "labels": [
+   "prop:colouring-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_pathGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean",
+  "kind": "theorem",
+  "line": 53,
+  "labels": [
+   "prop:chromatic-number-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.chromaticNumber_top_eq_top_of_infinite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 450,
+  "labels": [
+   "prop:chromatic-number-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.cliqueFree_completeMultipartiteGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 482,
+  "labels": [
+   "prop:complete-multipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.cliqueFree_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 551,
+  "labels": [
+   "prop:clique-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.cliqueNum",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "def",
+  "line": 735,
+  "labels": [
+   "def:graph-clique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.cliqueNum_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 791,
+  "labels": [
+   "prop:clique-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.cliqueNum_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "lemma",
+  "line": 1058,
+  "labels": [
+   "prop:clique-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.cliqueNum_eq_natCard",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 799,
+  "labels": [
+   "prop:clique-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.cliqueNum_le_chromaticNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 548,
+  "labels": [
+   "prop:chromatic-number-bounds"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.cliqueNum_le_natCard",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 767,
+  "labels": [
+   "prop:clique-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.cliqueNum_ne_zero_of_finite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 752,
+  "labels": [
+   "prop:clique-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.colorable_iff_forall_connectedComponent",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 306,
+  "labels": [
+   "prop:chromatic-number-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.compl_adj",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
@@ -64089,6 +64792,45 @@
   "line": 325,
   "labels": [
    "def:graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.completeMultipartiteGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
+  "kind": "abbrev",
+  "line": 250,
+  "labels": [
+   "def:complete-multipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.completeMultipartiteGraph.chromaticNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "theorem",
+  "line": 590,
+  "labels": [
+   "prop:complete-multipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.completeMultipartiteGraph.not_cliqueFree_of_le_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 503,
+  "labels": [
+   "prop:complete-multipartite-graph"
   ],
   "sha256": null,
   "group": 2,
@@ -64537,6 +65279,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.indepNum",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "def",
+  "line": 1056,
+  "labels": [
+   "def:graph-clique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.indepNum_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "lemma",
+  "line": 1061,
+  "labels": [
+   "prop:clique-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.induce",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
@@ -64550,6 +65318,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.induce_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "prop:clique-complete-subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.induce_sUnion_connected_of_pairwise_not_disjoint",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Subgraph.lean",
@@ -64557,6 +65338,19 @@
   "line": 647,
   "labels": [
    "prop:connected-union"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.is3Clique_iff_exists_cycle_length_three",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 332,
+  "labels": [
+   "prop:clique-complete-subgraph"
   ],
   "sha256": null,
   "group": 2,
@@ -64621,7 +65415,8 @@
   "kind": "theorem",
   "line": 307,
   "labels": [
-   "def:bipartite-graph"
+   "def:bipartite-graph",
+   "prop:small-chromatic-number"
   ],
   "sha256": null,
   "group": 2,
@@ -64634,6 +65429,7 @@
   "kind": "lemma",
   "line": 158,
   "labels": [
+   "prop:small-chromatic-number",
    "thm:bipartite-odd-cycles"
   ],
   "sha256": null,
@@ -64687,6 +65483,19 @@
   "line": 135,
   "labels": [
    "prop:edge-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isClique_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 925,
+  "labels": [
+   "prop:clique-complement"
   ],
   "sha256": null,
   "group": 2,
@@ -64758,6 +65567,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.isIndepSet_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 930,
+  "labels": [
+   "prop:clique-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isIndepSet_compl_iff_isVertexCover",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
+  "kind": "theorem",
+  "line": 60,
+  "labels": [
+   "prop:vertex-cover-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isIndepSet_neighborSet_of_triangleFree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 947,
+  "labels": [
+   "prop:triangle-free-neighbourhoods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.isTree_iff_connected_and_card",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
@@ -64817,6 +65665,32 @@
   "line": 355,
   "labels": [
    "thm:tree-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isVertexCover_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:vertex-cover-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.le_chromaticNumber_iff_forall_surjective",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean",
+  "kind": "lemma",
+  "line": 426,
+  "labels": [
+   "prop:surjective-colourings"
   ],
   "sha256": null,
   "group": 2,
@@ -64915,6 +65789,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.not_cliqueFree_iff_top_isContained",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 398,
+  "labels": [
+   "prop:clique-complete-subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.pairwise_disjoint_supp_connectedComponent",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
@@ -64922,6 +65809,19 @@
   "line": 817,
   "labels": [
    "prop:graph-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.partitionable_iff_colorable",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Partition.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:colour-classes"
   ],
   "sha256": null,
   "group": 2,
@@ -65013,6 +65913,84 @@
   "line": 73,
   "labels": [
    "prop:girth-diameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.tutte",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Tutte.lean",
+  "kind": "theorem",
+  "line": 316,
+  "labels": [
+   "thm:tutte"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.vertexCoverNum",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
+  "kind": "def",
+  "line": 92,
+  "labels": [
+   "def:vertex-cover"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.vertexCoverNum_eq_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:vertex-cover-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.vertexCoverNum_le_card_sub_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:vertex-cover-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.vertexCoverNum_le_encard_edgeSet",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
+  "kind": "theorem",
+  "line": 147,
+  "labels": [
+   "prop:vertex-cover-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.vertexCoverNum_top",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:vertex-cover-number"
   ],
   "sha256": null,
   "group": 2,
