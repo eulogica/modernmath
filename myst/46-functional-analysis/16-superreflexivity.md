@@ -10,8 +10,8 @@ norm.
 :::{prf:definition} Finite representability
 :label: def-finitely-representable
 
-An infinite-dimensional Banach space $X$ is *finitely representable* in an
-infinite-dimensional Banach space $Y$ if for every finite-dimensional subspace
+A Banach space $X$ is *finitely representable* in a
+Banach space $Y$ if for every finite-dimensional subspace
 $E$ of $X$ and $\varepsilon>0$ there are a subspace $F$ of $Y$ with $\dim
 F=\dim E$ and an isomorphism $T\colon E\to F$ with
 $\|T\|\,\|T^{-1}\|<1+\varepsilon$.
@@ -32,6 +32,8 @@ space finitely representable in $\ell^p$ is isometric to a subspace of $L^p$.
 A Banach space $X$ is *superreflexive* if every Banach space finitely
 representable in $X$ is reflexive. Since
 $X$ is finitely representable in itself, a superreflexive space is reflexive.
+Every finite-dimensional space $X$ is superreflexive, since a space finitely representable
+in $X$ has dimension at most $\dim X$.
 :::
 
 :::{prf:definition} Finite tree property
@@ -57,7 +59,9 @@ For a Banach space $X$ the following are equivalent:
 1. $X$ has an equivalent uniformly smooth norm;
 1. $X$ has an equivalent norm that is both uniformly convex and uniformly
    smooth;
-1. $X$ has an equivalent norm whose unit ball is uniformly non-square.Moreover $X$ has an
+1. $X$ has an equivalent norm whose unit ball is uniformly non-square.
+
+Moreover $X$ has an
 equivalent uniformly smooth norm if and only if $X^*$ has one, so by the equivalence of (3) and (4), $X$ is
 superreflexive if and only if $X^*$ is.
 :::
@@ -86,7 +90,9 @@ Reflexivity cannot be read off from the finite-dimensional subspaces of a space.
 the part of it that can, in papers of 1972 that go back to a lecture of 1967. There James
 introduced finite representability, the finite tree property, and superreflexivity
 ({cite}`James1972SelfDual`; {cite}`James1972SuperReflexive`); see Section 11.1 of
-{cite}`AlbiacKalton2006`. This continued the work of 1964 on uniformly non-square spaces
+{cite}`AlbiacKalton2006`. James defines finite representability for all normed spaces
+(Definition 1 of {cite}`James1972SuperReflexive`), Albiac and Kalton for infinite-dimensional
+Banach spaces (Definition 11.1.1 of {cite}`AlbiacKalton2006`). This continued the work of 1964 on uniformly non-square spaces
 {cite:p}`James1964NonSquare`. James showed that a uniformly non-square space does not have the
 finite tree property, and that a space isomorphic to a uniformly convex or to a uniformly
 non-square space is superreflexive, and asked whether the converses hold; see statement (1) and

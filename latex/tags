@@ -7565,3 +7565,7 @@ L04U prop:two-perfect-matchings
 L04V prop:matching-exchange
 L04W lem:universal-vertices-matching
 L04X thm:tutte
+H617 prop:sigma-strong-compact
+H618 ex:commutant-types
+H619 ex:group-measure-space-translations
+H61A rem:afs-coboundary-topologies
