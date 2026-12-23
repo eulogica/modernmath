@@ -1,5 +1,5 @@
 ---
-description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem and Hall's marriage theorem."
+description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, and extremal set theory."
 ---
 
 (sec-about-combinatorics)=
@@ -11,8 +11,13 @@ Mathematics Subject Classification. Its entries treat, in the sub-area 05Cxx Gra
 sets, trees and sequences of finite sets; and, in the sub-area 05Dxx Extremal combinatorics,
 [Hindman's theorem](#sec-hindman-theorem) on finite sums and products,
 the [Hales–Jewett theorem](#sec-hales-jewett-theorem) with van der Waerden's theorem on arithmetic
-progressions, and [Hall's marriage theorem](#sec-hall-marriage-theorem) with Rado's selection
-principle and the De Bruijn–Erdős theorem on colourings of infinite graphs. Permanent tags assigned in this area begin with L.
+progressions, [Hall's marriage theorem](#sec-hall-marriage-theorem) with Rado's selection
+principle and the De Bruijn–Erdős theorem on colourings of infinite graphs, the
+[pigeonhole principle](#sec-pigeonhole-principle), and extremal set theory:
+[Sperner's theorem](#sec-sperner-theorem) on antichains, the
+[Kruskal–Katona theorem](#sec-kruskal-katona-theorem) on shadows,
+[intersecting families](#sec-intersecting-families) and correlation inequalities, and the
+[Vapnik–Chervonenkis dimension](#sec-vapnik-chervonenkis-dimension). Permanent tags assigned in this area begin with L.
 
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
@@ -47,6 +52,16 @@ The histories of these theorems are told in the entries on
 [Hall's marriage theorem](#sec-hall-marriage-theorem),
 [the Hales–Jewett theorem](#sec-hales-jewett-theorem) and
 [Hindman's theorem](#sec-hindman-theorem).
+
+The first result of extremal set theory is Sperner's theorem of 1928 {cite:p}`Sperner1928`. Erdős,
+Ko, and Rado proved their theorem on intersecting families in 1938 and published it in 1961
+{cite:p}`ErdosKoRado1961`, and the theorem on shadows is due to Kruskal in 1963
+{cite:p}`Kruskal1963` and Katona in 1968 {cite:p}`Katona1968`. The bound for the size of a family of
+given Vapnik–Chervonenkis dimension was found several times around 1970, among others by Sauer
+{cite:p}`Sauer1972`. More is said in the entries on [Sperner's theorem](#sec-sperner-theorem),
+[intersecting families](#sec-intersecting-families), the
+[Kruskal–Katona theorem](#sec-kruskal-katona-theorem), and the
+[Vapnik–Chervonenkis dimension](#sec-vapnik-chervonenkis-dimension).
 
 % formalisation-note
 
