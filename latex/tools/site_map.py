@@ -126,7 +126,8 @@ SYMBOLS = {"infty": "∞", "ell": "ℓ", "omega": "ω", "alpha": "α", "beta": "
            "times": "×", "otimes": "⊗", "rtimes": "⋊", "le": "≤", "leq": "≤", "ge": "≥",
            "geq": "≥", "to": "→", "colon": ":", "ldots": "…", "cdots": "⋯", "lt": "<", "gt": ">",
            "cong": "≅", "subseteq": "⊆", "in": "∈", "nu": "ν", "rho": "ρ", "Omega": "Ω",
-           "sim": "∼", "dashv": "⊣", "Gamma": "Γ", "dots": "…"}
+           "sim": "∼", "dashv": "⊣", "Gamma": "Γ", "dots": "…", "cdot": "·", "neq": "≠",
+           "Delta": "Δ", "Pi": "Π", "Sigma": "Σ", "kappa": "κ", "aleph": "ℵ", "wp": "℘"}
 BLACKBOARD = {"Z": "ℤ", "N": "ℕ", "Q": "ℚ", "R": "ℝ", "C": "ℂ", "T": "𝕋", "S": "𝕊"}
 SCRIPT = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "𝒜ℬ𝒞𝒟ℰℱ𝒢ℋℐ𝒥𝒦ℒℳ𝒩𝒪𝒫𝒬ℛ𝒮𝒯𝒰𝒱𝒲𝒳𝒴𝒵"))
 WRAPPERS = r"mathrm|operatorname|mathcal|mathfrak|mathbf|mathsf|mathit|text|textup|textrm|" \
@@ -154,9 +155,11 @@ def _superscript(t, unicode=True):
 
 def _math(t, superscripts=True):
     t = re.sub(r"(\\[A-Za-z]+)(?=\\)", r"\1 ", t)   # \rtimes\mathrm{Sym}: \rtimes ends there
-    t = re.sub(r"\\mathbb\{(\w)\}", lambda k: BLACKBOARD.get(k.group(1), k.group(1)), t)
+    t = re.sub(r"\\mathbb(?:\{(\w)\}|\s+(\w))",   # \mathbb{N} or \mathbb N
+               lambda k: BLACKBOARD.get(k.group(1) or k.group(2), k.group(1) or k.group(2)), t)
     t = re.sub(r"\\mathcal\{(\w)\}", lambda k: SCRIPT.get(k.group(1), k.group(1)), t)
     t = re.sub(r"\\(?:%s)\s*\{([^{}]*)\}" % WRAPPERS, r"\1", t)
+    t = re.sub(r"\\(?:%s)(?![A-Za-z])" % WRAPPERS, "", t)   # \mathbf H, \boldsymbol\Pi
     t = re.sub(r"\\([A-Za-z]+)", lambda k: SYMBOLS.get(k.group(1), k.group(1)), t)
     t = re.sub(r"_(\d)", lambda k: _subscript(k.group(1)), t)   # first, for L_{\omega_1\omega}
     t = re.sub(r"_\{([^{}]*)\}|_(\S)", lambda k: _subscript(k.group(1) or k.group(2)), t)

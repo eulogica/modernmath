@@ -319,7 +319,11 @@ class DescriptionsTest(unittest.TestCase):
 
     def test_maths_in_unicode(self):
         for tex, text in ((r"$\ell^1$", "ℓ¹"), (r"$L_{\omega_1\omega}$", "L_ω₁ω"),
-                          (r"$F^\Omega\rtimes\mathrm{Sym}(\Omega)$", "F^Ω⋊Sym(Ω)")):
+                          (r"$F^\Omega\rtimes\mathrm{Sym}(\Omega)$", "F^Ω⋊Sym(Ω)"),
+                          (r"$\varphi(x)\cdot\varphi(y)=\varphi(xy)$", "φ(x)·φ(y)=φ(xy)"),
+                          (r"$\lambda\neq1$", "λ≠1"), (r"$\mathbb R^\omega$", "ℝ^ω"),
+                          (r"$E_0^{\mathbb N}$", "E₀^ℕ"),
+                          (r"$\boldsymbol\Pi^0_3$", "Π⁰₃"), (r"$\mathbf H$", "H")):
             self.assertEqual(site_map.untex(tex), text)
 
 
