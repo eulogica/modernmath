@@ -42,7 +42,7 @@ Let $h\colon[-\infty,\infty]\to[-1,1]$ be the map with $h(x)=\frac{x}{1+|x|}$ fo
 :::{prf:proposition} Extended natural numbers
 :label: prop-extended-natural-numbers
 
-1. The inclusion $\overline{\mathbb{N}}\to[0,\infty]$ is a closed embedding. So $\overline{\mathbb{N}}$ is a compact metrizable space.
+1. The inclusion of $\overline{\mathbb{N}}$ in $[0,\infty]$ is a closed embedding. So $\overline{\mathbb{N}}$ is a compact metrizable space.
 1. Every point $n\in\mathbb{N}$ is isolated in $\overline{\mathbb{N}}$, and the sets $\{m\in\mathbb{N}:m\ge n\}\cup\{\infty\}$ with $n\in\mathbb{N}$ form a fundamental system of neighbourhoods of $\infty$.
 1. The topology of $\overline{\mathbb{N}}$ is the topology of the one-point compactification of the discrete space $\mathbb{N}$. So a map $f$ from $\overline{\mathbb{N}}$ to a topological space is continuous if and only if the sequence $(f(n))_{n\in\mathbb{N}}$ converges to $f(\infty)$.
 
@@ -78,7 +78,7 @@ Let $D$ be the set of all $(x,y)\in[-\infty,\infty]\times[-\infty,\infty]$ that 
 :::{prf:theorem} Continuity of multiplication
 :label: thm-extended-multiplication
 
-1. The multiplication $[-\infty,\infty]\times[-\infty,\infty]\to[-\infty,\infty]$ is continuous at every point except the four points $(0,\infty)$, $(0,-\infty)$, $(\infty,0)$, and $(-\infty,0)$.
+1. The multiplication, as a map from $[-\infty,\infty]\times[-\infty,\infty]$ to $[-\infty,\infty]$, is continuous at every point except the four points $(0,\infty)$, $(0,-\infty)$, $(\infty,0)$, and $(-\infty,0)$.
 1. For every $c\in[-\infty,\infty]$ there are sequences $(x_n)$ and $(y_n)$ in $\mathbb{R}$ with $x_n\to0$, $y_n\to\infty$, and $x_ny_n\to c$. So $xy$ has no limit at the four points of (1).
 1. For $a\in\mathbb{R}$ the map $x\mapsto ax$ from $[-\infty,\infty]$ to itself is continuous, and it is a homeomorphism if $a\ne0$. The map $x\mapsto\infty\cdot x$ is continuous at every $x\ne0$ and not continuous at $0$.
 1. For every integer $n\ge1$ the map $x\mapsto x^n$ is a strictly increasing homeomorphism of $[0,\infty]$ onto itself.
