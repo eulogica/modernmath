@@ -14,7 +14,8 @@ graph is again a graph, the graph of its closure
 ({prf:ref}`def-closed-operator`). The closure of a closable operator is its
 smallest closed extension ({prf:ref}`prop-operator-closure`), its domain is a core
 of the closure ({prf:ref}`def-core` and {prf:ref}`prop-closure-core`),
-and closedness and closability pass to inverses
+and an injective operator is closed if and only if its inverse is; if it is closable, its
+inverse is closable exactly when its closure is injective
 ({prf:ref}`prop-inverse-closed`). Between Hilbert spaces, a densely defined
 one $T$ has an adjoint $T^*$, the largest formal adjoint of $T$
 ({prf:ref}`def-formal-adjoint` and {prf:ref}`def-unbounded-adjoint` and
@@ -47,9 +48,11 @@ operator* $T$ from $X$ to $Y$ is a pair of a subspace $D(T)$ of $X$, the
 operators are equal if they have the same domain and the same values on it. The
 *graph*, the *range* and the *kernel* of $T$ are
 $$
-G(T)=\{(x,Tx):x\in D(T)\}\subseteq X\times Y,\qquad
-\operatorname{ran}T=\{Tx:x\in D(T)\},\qquad
-\ker T=\{x\in D(T):Tx=0\},
+\begin{aligned}
+G(T)&=\{(x,Tx):x\in D(T)\}\subseteq X\times Y,\\
+\operatorname{ran}T&=\{Tx:x\in D(T)\},\\
+\ker T&=\{x\in D(T):Tx=0\},
+\end{aligned}
 $$
 and $T$ is injective if and only if $\ker T=\{0\}$. A partially defined operator
 $S$ from $X$ to $Y$ is an *extension* of $T$, written $T\subseteq S$, if

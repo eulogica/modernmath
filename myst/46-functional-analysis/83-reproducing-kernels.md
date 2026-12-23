@@ -138,8 +138,10 @@ $\langle(S-T)u,w\rangle=\langle u,S^*w-T^*w\rangle$.
 (1) $K_H(x,x)=k_x^*k_x$, so $\|K_H(x,x)\|=\|k_x\|^2$.
 (2) The norm of
 $$
-(k_x-k_y)^*(k_x-k_y)=k_x^*k_x-k_x^*k_y-k_y^*k_x+k_y^*k_y=
-K_H(x,x)-K_H(x,y)-K_H(y,x)+K_H(y,y)
+\begin{aligned}
+(k_x-k_y)^*(k_x-k_y)&=k_x^*k_x-k_x^*k_y-k_y^*k_x+k_y^*k_y\\
+&=K_H(x,x)-K_H(x,y)-K_H(y,x)+K_H(y,y)
+\end{aligned}
 $$
 is $\|k_x-k_y\|^2$.
 (3) $\|K_H(x,y)\|=\|k_x^*k_y\|\leq\|k_x^*\|\,\|k_y\|=\|k_x\|\,\|k_y\|$, which is the first
@@ -386,8 +388,11 @@ linear span of these functions. As $cg_{x,v}=g_{x,cv}$, every element of $H_0$ i
 sum of functions $g_{x,v}$. For $f=\sum_{i=1}^mg_{x_i,v_i}$ and $g=\sum_{j=1}^ng_{y_j,w_j}$
 in $H_0$, the Hermitian property of $K$ gives
 $$
-\sum_{j=1}^n\langle f(y_j),w_j\rangle=\sum_{i=1}^m\sum_{j=1}^n\langle K(y_j,x_i)v_i,w_j\rangle=
-\sum_{i=1}^m\sum_{j=1}^n\langle v_i,K(x_i,y_j)w_j\rangle=\sum_{i=1}^m\langle v_i,g(x_i)\rangle.
+\begin{aligned}
+\sum_{j=1}^n\langle f(y_j),w_j\rangle
+&=\sum_{i=1}^m\sum_{j=1}^n\langle K(y_j,x_i)v_i,w_j\rangle\\
+&=\sum_{i=1}^m\sum_{j=1}^n\langle v_i,K(x_i,y_j)w_j\rangle=\sum_{i=1}^m\langle v_i,g(x_i)\rangle.
+\end{aligned}
 $$
 The left side depends only on the function $f$ and on the chosen sum for $g$, the right side
 only on the chosen sum for $f$ and on the function $g$. So, given two sums for $f$ and two

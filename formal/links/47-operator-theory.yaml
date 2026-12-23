@@ -436,14 +436,14 @@ prop:banach-hilbert-adjoint:
   - decl: [ContinuousLinearMap.innerSL_apply_comp, InnerProductSpace.toDual]
     match: same
     note: >-
-      For complete inner product spaces over RCLike 𝕜. innerSL 𝕜 y is the
-      functional x ↦ ⟪y, x⟫, which is the R_K y = ⟨·, y⟩ of the entry, and
-      innerSL_apply_comp says innerSL 𝕜 y ∘L T = innerSL 𝕜 (T† y), that is,
-      T'(R_K y) = R_H(T* y) with T'g = g ∘ T. InnerProductSpace.toDual is the
-      conjugate-linear isometric equivalence of a Hilbert space with its dual
-      (Riesz–Fréchet), which gives T* = R_H⁻¹ T' R_K. Mathlib has no name for
-      the Banach space adjoint used here; it is composition with T.
-    checked: 2026-12-17
+      For complete inner product spaces over RCLike 𝕜. innerSL 𝕜 y is the functional x ↦ ⟪y, x⟫,
+      which is the R_K y = ⟨·, y⟩ of the entry, and innerSL_apply_comp says innerSL 𝕜 y ∘L T =
+      innerSL 𝕜 (T† y), that is, T'(R_K y) = R_H(T* y) with T'g = g ∘ T.
+      InnerProductSpace.toDual is the conjugate-linear isometric equivalence of a Hilbert space
+      with its dual (Riesz–Fréchet), which gives T* = R_H⁻¹ T' R_K. The Banach space adjoint T'
+      is ContinuousLinearMap.precomp 𝕜 T, the composition with T, which innerSL_apply_comp
+      writes out.
+    checked: 2026-12-23
 
 prop:least-squares:
   - decl: [ContinuousLinearMap.forall_norm_sub_apply_le_iff_adjoint_apply_sub_eq_zero, ContinuousLinearMap.norm_eq_iInf_range_iff_adjoint_apply_eq_zero]
@@ -455,19 +455,18 @@ prop:least-squares:
     checked: 2026-12-17
 
 prop:bh-cstar-algebra:
-  - decl: [ContinuousLinearMap.toNormedAlgebra, ContinuousLinearMap.instCompleteSpace, ContinuousLinearMap.star_eq_adjoint, ContinuousLinearMap.adjoint_comp, ContinuousLinearMap.adjoint_adjoint, ContinuousLinearMap.norm_adjoint_comp_self]
+  - decl: [ContinuousLinearMap.toNormedAlgebra, ContinuousLinearMap.instCompleteSpace, ContinuousLinearMap.star_eq_adjoint, ContinuousLinearMap.adjoint, ContinuousLinearMap.adjoint_id, ContinuousLinearMap.adjoint_comp, ContinuousLinearMap.adjoint_adjoint, ContinuousLinearMap.norm_adjoint_comp_self]
     match: partial
     note: >-
-      The normed algebra structure (toNormedAlgebra), the completeness of the
-      space of operators for complete E (instCompleteSpace, stated for the
-      topology of uniform convergence on bounded sets, which is that of the
-      operator norm), the involution (star_eq_adjoint), its algebra and the C*
-      identity ‖T*T‖ = ‖T‖² (norm_adjoint_comp_self). That E →L[𝕜] E is a
-      StarRing, a CStarRing and, for 𝕜 = ℂ and complete E, a CStarAlgebra are
-      instances without a name, in Mathlib/Analysis/InnerProductSpace/Adjoint.lean
-      and Mathlib/Analysis/CStarAlgebra/ContinuousLinearMap.lean, which cannot be
-      linked here.
-    checked: 2026-12-17
+      The normed algebra structure (toNormedAlgebra), the completeness of the space of operators
+      for complete E (instCompleteSpace, stated for the topology of uniform convergence on
+      bounded sets, which is that of the operator norm), the involution (star_eq_adjoint), which
+      is a conjugate linear isometric equivalence (adjoint), its algebra (adjoint_comp,
+      adjoint_adjoint, adjoint_id) and the C* identity ‖T*T‖ = ‖T‖² (norm_adjoint_comp_self).
+      That E →L[𝕜] E is a StarRing, a CStarRing and, for 𝕜 = ℂ and complete E, a CStarAlgebra
+      are instances without a name, in Mathlib/Analysis/InnerProductSpace/Adjoint.lean and
+      Mathlib/Analysis/CStarAlgebra/ContinuousLinearMap.lean, which cannot be linked here.
+    checked: 2026-12-23
 
 def:rank-one-operator:
   - decl: InnerProductSpace.rankOne
@@ -828,11 +827,10 @@ thm:mean-ergodic-hilbert:
   - decl: ContinuousLinearMap.tendsto_birkhoffAverage_orthogonalProjection
     match: same
     note: >-
-      For a complete inner product space over RCLike 𝕜 and ‖f‖ ≤ 1; the limit is
-      the orthogonal projection orthogonalProjectionOnto of x onto eqLocus f 1, the
-      subspace of fixed points, as an element of that subspace. The docstring names
-      it the von Neumann mean ergodic theorem.
-    checked: 2026-12-17
+      For a complete inner product space over RCLike 𝕜 and ‖f‖ ≤ 1; the limit, in E, is the
+      orthogonal projection (orthogonalProjectionOnto) of x onto eqLocus f 1, the subspace of
+      fixed points. The docstring names it the von Neumann mean ergodic theorem.
+    checked: 2026-12-23
 
 def:partially-defined-operator:
   - decl: [LinearPMap, LinearPMap.ext_iff, LinearPMap.graph, LinearPMap.mem_graph_iff, LinearPMap.ker, LinearPMap.ker_eq_bot, LinearPMap.le, LinearMap.toPMap, LinearPMap.domRestrict]
@@ -903,14 +901,14 @@ def:partially-defined-inverse:
   - decl: [LinearPMap.inverse, LinearPMap.inverse_domain, LinearPMap.inverse_graph, LinearPMap.inverse_range, LinearPMap.inverse_apply_eq]
     match: definition
     note: >-
-      LinearPMap.inverse f is defined for every f, as Submodule.toLinearPMap of
-      the image of f.graph under the swap E × F → F × E; its domain is always
-      the range of f (inverse_domain). For injective f, stated as f.ker = ⊥,
-      inverse_graph, inverse_range and inverse_apply_eq give the description
-      here. When f is not injective, the swapped graph is not a graph and the
-      inverse is the zero map on the range of f, a conventional value; here the
-      inverse is defined only for injective operators.
-    checked: 2026-12-17
+      LinearPMap.inverse f is defined for every f, as Submodule.toLinearPMap of the image of
+      f.graph under the swap E × F → F × E; its domain is always the range of f
+      (inverse_domain). For injective f, stated as f.ker = ⊥, inverse_graph, inverse_range and
+      inverse_apply_eq give the description here. That the inverse is injective is not stated in
+      Mathlib; it follows from inverse_domain and inverse_apply_eq. When f is not injective, the
+      swapped graph is not a graph and the inverse is the zero map on the range of f, a
+      conventional value; here the inverse is defined only for injective operators.
+    checked: 2026-12-23
 
 def:closed-operator:
   - decl: [LinearPMap.IsClosed, LinearPMap.IsClosable, LinearPMap.closure, LinearPMap.closure_def, LinearPMap.closure_def', LinearPMap.IsClosable.existsUnique, LinearPMap.IsClosable.graph_closure_eq_closure_graph]
@@ -1001,24 +999,22 @@ def:formal-adjoint:
     checked: 2026-12-17
 
 def:unbounded-adjoint:
-  - decl: [LinearPMap.adjoint, LinearPMap.adjointDomain, LinearPMap.mem_adjoint_domain_iff, LinearPMap.adjoint_apply_of_dense, LinearPMap.adjoint_apply_eq, LinearPMap.adjoint_apply_of_not_dense]
+  - decl: [LinearPMap.adjoint, LinearPMap.adjointDomain, LinearPMap.mem_adjoint_domain_iff, LinearPMap.adjoint_apply_of_dense, LinearPMap.adjoint_isFormalAdjoint, LinearPMap.adjoint_apply_eq, LinearPMap.adjoint_apply_of_not_dense]
     match: definition
     note: >-
-      Mathlib defines the adjoint T†, with the notation † scoped in LinearPMap,
-      for every T : E →ₗ.[𝕜] F, with E complete and F any inner product space.
-      Its domain adjointDomain is the set of y for which x ↦ ⟪y, T x⟫, that is
-      x ↦ ⟨Tx, y⟩ in the convention here, is continuous on T.domain, whether T
-      is densely defined or not; here the domain is defined by the existence of
-      z, and the two agree for densely defined T by
-      Proposition~\ref{prop:unbounded-adjoint}(1). When T.domain is dense, T† y
-      is the vector that represents, by the Riesz–Fréchet theorem, the
-      continuous extension of this functional to E (adjoint_apply_of_dense); it
-      is the unique x₀ with ⟪x₀, x⟫ = ⟪y, T x⟫, that is ⟨Tx, y⟩ = ⟨x, x₀⟩, for all
-      x in T.domain (adjoint_apply_eq), so T† is the adjoint defined here. When
-      T.domain is not dense, T† is the zero map on adjointDomain
-      (adjoint_apply_of_not_dense), a conventional value; here the adjoint is
+      Mathlib defines the adjoint T†, with the notation † scoped in LinearPMap, for every T : E
+      →ₗ.[𝕜] F, with E complete and F any inner product space. Its domain adjointDomain is the
+      set of y for which x ↦ ⟪y, T x⟫, that is x ↦ ⟨Tx, y⟩ in the convention here, is continuous
+      on T.domain, whether T is densely defined or not; here the domain is defined by the
+      existence of z, and the two agree for densely defined T by
+      Proposition~\ref{prop:unbounded-adjoint}(1). When T.domain is dense, T† y is the vector
+      that represents, by the Riesz–Fréchet theorem, the continuous extension of this functional
+      to E (adjoint_apply_of_dense); it is the unique x₀ with ⟪x₀, x⟫ = ⟪y, T x⟫, that is ⟨Tx,
+      y⟩ = ⟨x, x₀⟩, for all x in T.domain (adjoint_isFormalAdjoint and adjoint_apply_eq), so T†
+      is the adjoint defined here. When T.domain is not dense, T† is the zero map on
+      adjointDomain (adjoint_apply_of_not_dense), a conventional value; here the adjoint is
       defined only for densely defined operators.
-    checked: 2026-12-17
+    checked: 2026-12-23
 
 prop:unbounded-adjoint:
   - decl: [LinearPMap.mem_adjoint_domain_iff, LinearPMap.mem_adjoint_domain_of_exists, LinearPMap.adjoint_apply_eq, LinearPMap.adjoint_isFormalAdjoint, LinearPMap.IsFormalAdjoint.symm, LinearPMap.IsFormalAdjoint.le_adjoint]

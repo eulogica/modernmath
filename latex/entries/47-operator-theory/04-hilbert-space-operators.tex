@@ -452,9 +452,11 @@ Conversely, suppose that every $\langle Tz,z\rangle$ is real. For $x,y\in E$, (1
 $x$ and $y$ exchanged, the identity $y+i^kx=i^k(x+i^{-k}y)$ and
 $\langle T(i^kw),i^kw\rangle=\langle Tw,w\rangle$ give
 \[
-4\langle x,Ty\rangle=\overline{4\langle Ty,x\rangle}=
-\sum_{k=0}^{3}i^{-k}\langle T(x+i^{-k}y),x+i^{-k}y\rangle=
-\sum_{j=0}^{3}i^{j}\langle T(x+i^{j}y),x+i^{j}y\rangle=4\langle Tx,y\rangle,
+\begin{aligned}
+4\langle x,Ty\rangle=\overline{4\langle Ty,x\rangle}
+&=\sum_{k=0}^{3}i^{-k}\langle T(x+i^{-k}y),x+i^{-k}y\rangle\\
+&=\sum_{j=0}^{3}i^{j}\langle T(x+i^{j}y),x+i^{j}y\rangle=4\langle Tx,y\rangle,
+\end{aligned}
 \]
 where the last two steps substitute $j\equiv-k$ modulo $4$ and use (1).
 \end{proof}
@@ -884,8 +886,10 @@ $\langle T(x\pm y),x\pm y\rangle=\langle Tx,x\rangle\pm2\operatorname{Re}\langle
 \langle Ty,y\rangle$,
 because $\langle Ty,x\rangle=\langle y,Tx\rangle=\overline{\langle Tx,y\rangle}$, and so
 \[
-4\operatorname{Re}\langle Tx,y\rangle=\langle T(x+y),x+y\rangle-\langle T(x-y),x-y\rangle
-\leq M(\|x+y\|^2+\|x-y\|^2)=M(2\|x\|^2+2\|y\|^2)=4M.
+\begin{aligned}
+4\operatorname{Re}\langle Tx,y\rangle&=\langle T(x+y),x+y\rangle-\langle T(x-y),x-y\rangle\\
+&\leq M(\|x+y\|^2+\|x-y\|^2)=M(2\|x\|^2+2\|y\|^2)=4M.
+\end{aligned}
 \]
 Lemma~\ref{lem:operator-norm-inner} gives $\|T\|\leq M$.
 
