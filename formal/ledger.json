@@ -8491,6 +8491,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CompleteLinearOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Order/CompleteLattice/Defs.lean",
+  "kind": "class",
+  "line": 250,
+  "labels": [
+   "def:complete-linear-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CompletePseudometrizable.iInf",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Polish.lean",
@@ -9173,6 +9186,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ConditionallyCompleteLinearOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Order/ConditionallyCompleteLattice/Defs.lean",
+  "kind": "class",
+  "line": 69,
+  "labels": [
+   "def:complete-linear-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ConditionallyCompleteLinearOrder.toCompactIccSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Compact.lean",
+  "kind": "instance",
+  "line": 77,
+  "labels": [
+   "thm:compact-linear-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Congruent",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Congruence.lean",
@@ -9771,6 +9810,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.exists_forall_le'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Compact.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "prop:extreme-values-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.exists_forall_le_of_isBounded",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
@@ -9959,7 +10011,8 @@
   "kind": "theorem",
   "line": 699,
   "labels": [
-   "lem:continuous-real-functions"
+   "lem:continuous-real-functions",
+   "prop:comparison-continuous-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -9999,6 +10052,19 @@
   "line": 988,
   "labels": [
    "prop:vietoris-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.of_ordContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "lemma",
+  "line": 812,
+  "labels": [
+   "prop:monotone-maps-suprema"
   ],
   "sha256": null,
   "group": 2,
@@ -10103,6 +10169,19 @@
   "line": 96,
   "labels": [
    "prop:special-linear-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.strictMono_of_inj",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IntermediateValue.lean",
+  "kind": "theorem",
+  "line": 868,
+  "labels": [
+   "thm:injective-continuous-order"
   ],
   "sha256": null,
   "group": 2,
@@ -12751,6 +12830,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousOn.image_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Compact.lean",
+  "kind": "theorem",
+  "line": 546,
+  "labels": [
+   "prop:extreme-values-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousOn.isSeparable_image",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
@@ -12784,6 +12876,19 @@
   "line": 326,
   "labels": [
    "prop:relative-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousOn.strictMonoOn_of_injOn_Icc'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IntermediateValue.lean",
+  "kind": "theorem",
+  "line": 859,
+  "labels": [
+   "thm:injective-continuous-order"
   ],
   "sha256": null,
   "group": 2,
@@ -13110,6 +13215,7 @@
   "kind": "def",
   "line": 160,
   "labels": [
+   "def:order-topology",
    "thm:koenig-ordered-sets"
   ],
   "sha256": null,
@@ -13293,6 +13399,19 @@
   "line": 289,
   "labels": [
    "prop:regular-language-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DedekindCut.continuous_principal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Completion.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "thm:order-completion"
   ],
   "sha256": null,
   "group": 2,
@@ -13580,7 +13699,21 @@
   "kind": "class",
   "line": 977,
   "labels": [
-   "def:dense-linear-order-theory"
+   "def:dense-linear-order-theory",
+   "def:order-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DenselyOrdered.subsingleton_of_discreteTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/DenselyOrdered.lean",
+  "kind": "lemma",
+  "line": 210,
+  "labels": [
+   "prop:densely-ordered-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -16438,6 +16571,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Filter.Tendsto.limsup_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LiminfLimsup.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "thm:limsup-cluster-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Filter.Tendsto.mapClusterPt",
   "source": "mathlib",
   "file": "Mathlib/Topology/ClusterPt.lean",
@@ -16707,6 +16853,19 @@
   "line": 840,
   "labels": [
    "prop:discrete-indiscrete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.limsup",
+  "source": "mathlib",
+  "file": "Mathlib/Order/LiminfLimsup.lean",
+  "kind": "def",
+  "line": 75,
+  "labels": [
+   "def:limit-superior"
   ],
   "sha256": null,
   "group": 2,
@@ -26095,6 +26254,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.leftLim",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LeftRightLim.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:one-sided-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.mem_periodicPts_iff_isPeriodicPt_factorial_card",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
@@ -29101,6 +29273,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCadlag",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Cadlag.lean",
+  "kind": "structure",
+  "line": 234,
+  "labels": [
+   "def:cadlag"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCadlag.continuous_comp₂",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Cadlag.lean",
+  "kind": "lemma",
+  "line": 258,
+  "labels": [
+   "prop:cadlag"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCaglad",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Cadlag.lean",
+  "kind": "structure",
+  "line": 228,
+  "labels": [
+   "def:cadlag"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsChain",
   "source": "mathlib",
   "file": "Mathlib/Order/Preorder/Chain.lean",
@@ -30355,6 +30566,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCompact.exists_isLUB",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Compact.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:compact-linear-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.exists_isLeast",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Compact.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "thm:compact-linear-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsCompact.exists_isMaxOn",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/Compact.lean",
@@ -30374,6 +30611,7 @@
   "kind": "theorem",
   "line": 255,
   "labels": [
+   "prop:extreme-values-order",
    "thm:extreme-values"
   ],
   "sha256": null,
@@ -32055,6 +32293,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsLUB.exists_seq_monotone_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IsLUB.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "prop:suprema-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLUB.exists_seq_strictMono_tendsto_of_notMem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IsLUB.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "prop:suprema-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsLUB.isSuccLimit_of_notMem",
   "source": "mathlib",
   "file": "Mathlib/Order/SuccPred/Limit.lean",
@@ -32062,6 +32326,32 @@
   "line": 510,
   "labels": [
    "prop:supremum-ordinals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLUB.mem_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IsLUB.lean",
+  "kind": "theorem",
+  "line": 48,
+  "labels": [
+   "prop:suprema-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLUB.mem_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IsLUB.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:suprema-closure"
   ],
   "sha256": null,
   "group": 2,
@@ -34050,6 +34340,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsPreconnected.ordConnected",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IntermediateValue.lean",
+  "kind": "theorem",
+  "line": 206,
+  "labels": [
+   "thm:connected-linear-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsPreconnected.preimage_of_isClosedMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Connected/Basic.lean",
@@ -34360,6 +34663,19 @@
   "line": 49,
   "labels": [
    "prop:club-enumeration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsRightContinuous.separableSpace_range",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Cadlag.lean",
+  "kind": "lemma",
+  "line": 329,
+  "labels": [
+   "prop:cadlag"
   ],
   "sha256": null,
   "group": 2,
@@ -35968,6 +36284,7 @@
   "kind": "def",
   "line": 274,
   "labels": [
+   "def:closed-order",
    "def:set-family"
   ],
   "sha256": null,
@@ -37026,6 +37343,19 @@
   "line": 65,
   "labels": [
    "def:lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LeftOrdContinuous.continuousWithinAt_Iic",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "lemma",
+  "line": 790,
+  "labels": [
+   "prop:monotone-maps-suprema"
   ],
   "sha256": null,
   "group": 2,
@@ -45078,6 +45408,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Monotone.continuousAt_iff_leftLim_eq_rightLim",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LeftRightLim.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "thm:monotone-one-sided-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Monotone.continuous_of_denseRange",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/MonotoneContinuity.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:monotone-dense-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Monotone.countable_not_continuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Monotone.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "thm:monotone-discontinuities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Monotone.countable_setOfPred_two_preimages",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Monotone.lean",
+  "kind": "lemma",
+  "line": 96,
+  "labels": [
+   "thm:monotone-discontinuities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Monotone.le_leftLim",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LeftRightLim.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "thm:monotone-one-sided-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Monotone.leftLim_eq_sSup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LeftRightLim.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "thm:monotone-one-sided-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Monotone.leftLim_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LeftRightLim.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "thm:monotone-one-sided-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Monotone.leftOrdContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Monotone.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "prop:monotone-maps-suprema"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Monotone.map_csSup_of_continuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Monotone.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "prop:monotone-maps-suprema"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Monotone.map_limsup_of_continuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LiminfLimsup.lean",
+  "kind": "theorem",
+  "line": 505,
+  "labels": [
+   "thm:limsup-cluster-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Monotone.rightLim_le_leftLim",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LeftRightLim.lean",
+  "kind": "theorem",
+  "line": 267,
+  "labels": [
+   "thm:monotone-one-sided-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Monotone.tendstoLocallyUniformly_of_forall_tendsto",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Dini.lean",
@@ -45111,6 +45584,19 @@
   "line": 88,
   "labels": [
    "thm:dini"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Monotone.tendsto_nhdsLT",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Monotone.lean",
+  "kind": "theorem",
+  "line": 491,
+  "labels": [
+   "thm:monotone-one-sided-limits"
   ],
   "sha256": null,
   "group": 2,
@@ -49379,6 +49865,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Order.exists_dense_continuous_completion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Completion.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "thm:order-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Order.exists_orderEmbedding_insert",
   "source": "mathlib",
   "file": "Mathlib/Order/CountableDenseLinearOrder.lean",
@@ -49549,6 +50048,33 @@
   "review": "Mathlib"
  },
  {
+  "decl": "OrderClosedTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/OrderClosed.lean",
+  "kind": "class",
+  "line": 88,
+  "labels": [
+   "def:closed-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrderClosedTopology.to_t2Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/OrderClosed.lean",
+  "kind": "instance",
+  "line": 565,
+  "labels": [
+   "prop:closed-order-criteria",
+   "prop:order-topology-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "OrderHom.isGreatest_gfp",
   "source": "mathlib",
   "file": "Mathlib/Order/FixedPoints.lean",
@@ -49601,13 +50127,79 @@
   "review": "Mathlib"
  },
  {
+  "decl": "OrderIso.toHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/MonotoneContinuity.lean",
+  "kind": "abbrev",
+  "line": 294,
+  "labels": [
+   "prop:monotone-dense-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "OrderTopology",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/Basic.lean",
   "kind": "class",
   "line": 76,
   "labels": [
+   "def:order-topology",
    "def:order-topology-ordinals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrderTopology.completelyNormalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/T5.lean",
+  "kind": "instance",
+  "line": 96,
+  "labels": [
+   "thm:order-topology-normal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrderTopology.continuous_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:order-topology-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrderTopology.t5Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/T5.lean",
+  "kind": "instance",
+  "line": 101,
+  "labels": [
+   "thm:order-topology-normal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "OrderTopology.to_orderClosedTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "instance",
+  "line": 415,
+  "labels": [
+   "prop:closed-order-constructions"
   ],
   "sha256": null,
   "group": 2,
@@ -55485,6 +56077,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Pi.orderClosedTopology'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/OrderClosed.lean",
+  "kind": "instance",
+  "line": 765,
+  "labels": [
+   "prop:closed-order-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Pi.t2Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -56479,6 +57084,7 @@
   "kind": "def",
   "line": 67,
   "labels": [
+   "def:order-topology",
    "def:order-topology-ordinals"
   ],
   "sha256": null,
@@ -60024,6 +60630,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SecondCountableTopology.of_separableSpace_orderTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 554,
+  "labels": [
+   "thm:order-topology-countability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SecondCountableTopology.toHereditarilyLindelof",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -61860,6 +62479,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.OrdConnected",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Interval/Set/Defs.lean",
+  "kind": "class",
+  "line": 91,
+  "labels": [
+   "def:order-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.PairwiseDisjoint.countable_of_isOpen",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -62297,6 +62929,19 @@
   "line": 1114,
   "labels": [
    "prop:compact-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.separableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Separable.lean",
+  "kind": "instance",
+  "line": 129,
+  "labels": [
+   "thm:order-topology-countability"
   ],
   "sha256": null,
   "group": 2,
@@ -67227,6 +67872,19 @@
   "line": 287,
   "labels": [
    "prop:increasing-well-ordered"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "StrictMono.isEmbedding_of_ordConnected",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 328,
+  "labels": [
+   "prop:order-topology-subspace"
   ],
   "sha256": null,
   "group": 2,
@@ -81187,6 +81845,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "closure_Ioi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/DenselyOrdered.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "prop:densely-ordered-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "closure_Ioo",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/DenselyOrdered.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "prop:densely-ordered-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "closure_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Closure.lean",
@@ -81597,6 +82281,19 @@
   "line": 418,
   "labels": [
    "prop:metrizable-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compactSpace_of_completeLinearOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Compact.lean",
+  "kind": "instance",
+  "line": 132,
+  "labels": [
+   "thm:compact-linear-order"
   ],
   "sha256": null,
   "group": 2,
@@ -83103,6 +83800,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "countable_ofPred_isolated_subtype",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Separable.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:order-topology-countability"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "countable_of_Lindelof_of_discrete",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/Lindelof.lean",
@@ -83110,6 +83820,19 @@
   "line": 576,
   "labels": [
    "prop:lindelof-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "countable_setOfPred_covBy_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 565,
+  "labels": [
+   "thm:order-topology-countability"
   ],
   "sha256": null,
   "group": 2,
@@ -83287,6 +84010,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "dense_iff_exists_between",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 490,
+  "labels": [
+   "prop:densely-ordered-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "dense_iff_inter_open",
   "source": "mathlib",
   "file": "Mathlib/Topology/Closure.lean",
@@ -83411,6 +84147,19 @@
   "line": 430,
   "labels": [
    "prop:dense"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "denselyOrdered_of_preconnectedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IntermediateValue.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "thm:connected-linear-order"
   ],
   "sha256": null,
   "group": 2,
@@ -83963,6 +84712,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_Ioo_extr_on_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Rolle.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:extreme-values-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_bounded_mem_Icc_of_closed_of_le",
   "source": "mathlib",
   "file": "Mathlib/Topology/UrysohnsBounded.lean",
@@ -84381,6 +85143,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_mem_Icc_isFixedPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IntermediateValue.lean",
+  "kind": "theorem",
+  "line": 612,
+  "labels": [
+   "cor:fixed-points-intervals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_mem_Icc_isFixedPt_of_mapsTo",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IntermediateValue.lean",
+  "kind": "theorem",
+  "line": 619,
+  "labels": [
+   "cor:fixed-points-intervals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_mem_Icc_isFixedPt_of_surjOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IntermediateValue.lean",
+  "kind": "theorem",
+  "line": 630,
+  "labels": [
+   "cor:fixed-points-intervals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_mem_nhdsSet_isCompact_mapsTo",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
@@ -84778,6 +85579,19 @@
   "line": 132,
   "labels": [
    "def:interior-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "frontier_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/DenselyOrdered.lean",
+  "kind": "theorem",
+  "line": 157,
+  "labels": [
+   "prop:densely-ordered-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -85318,6 +86132,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "induced_orderTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "prop:order-topology-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "induced_orderTopology'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "prop:order-topology-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "induced_topology_le_preorder",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "prop:order-topology-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "induced_topology_pure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
@@ -85737,6 +86590,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "interior_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/DenselyOrdered.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "prop:densely-ordered-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "interior_biUnion_of_isClosed",
   "source": "mathlib",
   "file": "Mathlib/Topology/Baire/Lemmas.lean",
@@ -85920,6 +86786,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "intermediate_value_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IntermediateValue.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "thm:intermediate-value-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "intermediate_value_univ₂",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IntermediateValue.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:intermediate-value-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isBounded_iff_of_bilipschitz",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Bilipschitz.lean",
@@ -85927,6 +86819,19 @@
   "line": 98,
   "labels": [
    "prop:bi-lipschitz-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isBounded_image_of_isCadlag_of_isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Cadlag.lean",
+  "kind": "lemma",
+  "line": 356,
+  "labels": [
+   "prop:cadlag"
   ],
   "sha256": null,
   "group": 2,
@@ -86018,6 +86923,20 @@
   "line": 337,
   "labels": [
    "thm:closed-projection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_Icc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/OrderClosed.lean",
+  "kind": "theorem",
+  "line": 440,
+  "labels": [
+   "prop:closed-order-criteria",
+   "prop:order-topology-separation"
   ],
   "sha256": null,
   "group": 2,
@@ -86240,6 +87159,32 @@
   "line": 256,
   "labels": [
    "prop:nowhere-dense"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/OrderClosed.lean",
+  "kind": "theorem",
+  "line": 428,
+  "labels": [
+   "prop:comparison-continuous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isClosed_monotone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/OrderClosed.lean",
+  "kind": "theorem",
+  "line": 536,
+  "labels": [
+   "prop:comparison-continuous-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -87024,6 +87969,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isGreatest_mapClusterPt_limsup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LiminfLimsup.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "thm:limsup-cluster-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isGδ_iff_eq_iInter_nat",
   "source": "mathlib",
   "file": "Mathlib/Topology/GDelta/Basic.lean",
@@ -87109,6 +88067,32 @@
   "line": 169,
   "labels": [
    "thm:stone-cech-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isLUB_of_mem_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IsLUB.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "prop:suprema-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isLUB_of_tendsto_atTop",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/MonotoneConvergence.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "thm:monotone-convergence"
   ],
   "sha256": null,
   "group": 2,
@@ -87624,6 +88608,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isOpen_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/OrderClosed.lean",
+  "kind": "theorem",
+  "line": 591,
+  "labels": [
+   "prop:comparison-continuous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isOpen_pi_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -87826,6 +88823,7 @@
   "kind": "theorem",
   "line": 477,
   "labels": [
+   "thm:connected-linear-order",
    "thm:connected-subsets-line"
   ],
   "sha256": null,
@@ -88548,6 +89546,32 @@
   "line": 140,
   "labels": [
    "prop:cauchy-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "le_of_tendsto_of_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/OrderClosed.lean",
+  "kind": "theorem",
+  "line": 453,
+  "labels": [
+   "prop:closed-order-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "le_on_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/OrderClosed.lean",
+  "kind": "theorem",
+  "line": 490,
+  "labels": [
+   "prop:comparison-continuous-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -89313,6 +90337,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mem_nhds_iff_exists_Ioo_subset'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 497,
+  "labels": [
+   "prop:order-topology-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mem_nhds_prod_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions/SumProd.lean",
@@ -89764,6 +90801,19 @@
   "line": 346,
   "labels": [
    "prop:discrete-indiscrete"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhds_eq_order",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 132,
+  "labels": [
+   "prop:order-topology-base"
   ],
   "sha256": null,
   "group": 2,
@@ -90350,6 +91400,45 @@
   "line": 26,
   "labels": [
    "thm:one-point-sphere"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "orderTopology_of_ordConnected",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "instance",
+  "line": 343,
+  "labels": [
+   "prop:order-topology-subspace"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "order_separated",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 409,
+  "labels": [
+   "prop:order-topology-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ordered_connected_space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IntermediateValue.lean",
+  "kind": "instance",
+  "line": 537,
+  "labels": [
+   "thm:connected-linear-order"
   ],
   "sha256": null,
   "group": 2,
@@ -91236,6 +92325,19 @@
   "line": 188,
   "labels": [
    "prop:minkowski-functionals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "setOf_isPreconnected_eq_of_ordered",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/IntermediateValue.lean",
+  "kind": "alias",
+  "line": 558,
+  "labels": [
+   "thm:connected-linear-order"
   ],
   "sha256": null,
   "group": 2,
@@ -92182,6 +93284,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "tendsto_atTop_isLUB",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/MonotoneConvergence.lean",
+  "kind": "theorem",
+  "line": 92,
+  "labels": [
+   "thm:monotone-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_atTop_of_monotone",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/MonotoneConvergence.lean",
+  "kind": "theorem",
+  "line": 242,
+  "labels": [
+   "thm:monotone-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "tendsto_cofinite_cocompact_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/DiscreteSubset.lean",
@@ -92307,6 +93435,71 @@
   "line": 191,
   "labels": [
    "prop:unique-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_of_liminf_eq_limsup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LiminfLimsup.lean",
+  "kind": "theorem",
+  "line": 232,
+  "labels": [
+   "thm:limsup-cluster-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_of_no_upcrossings",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LiminfLimsup.lean",
+  "kind": "theorem",
+  "line": 252,
+  "labels": [
+   "thm:limsup-cluster-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_of_tendsto_of_tendsto_of_le_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 231,
+  "labels": [
+   "thm:squeeze"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_of_tendsto_of_tendsto_of_le_of_le'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "thm:squeeze"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_order",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Basic.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:order-topology-base"
   ],
   "sha256": null,
   "group": 2,
@@ -93183,6 +94376,19 @@
   "line": 101,
   "labels": [
    "def:standard-borel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "upperBounds_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/OrderClosed.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "prop:suprema-closure"
   ],
   "sha256": null,
   "group": 2,
