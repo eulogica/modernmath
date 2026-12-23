@@ -297,7 +297,7 @@ search of the site lead readers to it. Read it before writing. In short:
   six times the file). Never add to a page that is over the limit: put the new material
   on a page of its own topic. On 23 December 2026 one page is over it, 58 of
   `46-functional-analysis`, and three are close to it, 51, 54, and 73 of the same area
-  (54 and 73, and 56 and 84, are the halves of split pages: see
+  (54 and 73, and 56 and 88, are the halves of split pages: see
   `legacy/split-pages.tsv`).
 * The title is the usual name of the topic; the first sentence says what the topic is and
   makes sense alone, in plain text of at most 300 characters, or the front matter has a
