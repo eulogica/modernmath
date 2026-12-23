@@ -1304,7 +1304,7 @@ closure, and $K$ is a quotient of the profinite completion of $H$ but not that c
 % history
 
 Profinite groups arose in number theory. The $p$-adic integers are due to Hensel, who developed
-them from 1897 on {cite}`Hensel1899`. In 1928 Krull extended Galois theory to infinite
+them from 1897 on {cite:p}`Hensel1899`. In 1928 Krull extended Galois theory to infinite
 extensions: Krull observed that not every subgroup of the Galois group comes from an
 intermediate field, gave the group a topology, and showed that the closed subgroups are those
 that do ({prf:ref}`thm-galois-profinite`) {cite:p}`Krull1928`. Van Dantzig studied the compact

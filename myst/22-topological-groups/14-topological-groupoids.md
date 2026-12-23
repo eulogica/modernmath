@@ -8,7 +8,7 @@ The first cohomology of a groupoid measures the obstruction to writing a
 function on its arrows, additive along composition, as the difference of a
 potential evaluated at the two ends of each arrow. For the groupoid of a single
 homeomorphism this is the classical cohomological equation of topological
-dynamics, which the Gottschalk– Hedlund theorem solves for bounded data
+dynamics, which the Gottschalk–Hedlund theorem solves for bounded data
 over a minimal system; the theorem extends to minimal groupoids.
 This section collects these notions; the cohomological length of
 [](#sec-cohomological-length-groupoids) measures how the coboundaries

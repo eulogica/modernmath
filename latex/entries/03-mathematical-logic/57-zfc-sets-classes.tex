@@ -1028,7 +1028,11 @@ the von Neumann ordinals as order types is also in Enderton's book \cite[pp.~187
 The model $M_\kappa$ follows the construction of the type \texttt{ZFSet} of sets in Mathlib
 (Remark~\ref{rem:zfset-mathlib}). The cardinality of the type of all ordinals of a universe, which
 describes the small types in that remark, is called \texttt{Cardinal.univ}; that it is inaccessible in
-a higher universe is the theorem \texttt{Cardinal.IsInaccessible.univ}. In Mathlib an ordinal is an isomorphism class of well-ordered
+a higher universe is the theorem \texttt{Cardinal.IsInaccessible.univ}. The class \texttt{ZFSet.Definable},
+which appears in Mathlib's statement of Theorem~\ref{thm:zfc-axioms-model}(4), says that a function of sets is
+induced by a function of pre-sets. By the axiom of choice this holds for every function
+(\texttt{Classical.allZFSetDefinable}), so it is no restriction on $F$; in particular it does not mean that $F$
+is defined by a formula. In Mathlib an ordinal is an isomorphism class of well-ordered
 types (Proposition~\ref{prop:ordinals-order-types}), and the hereditarily finite lists serve to decide
 the equivalence and the membership of finite sets.
 

@@ -24,8 +24,8 @@ subset whose linear span is norm dense.
    $\{x_n/n:n\geq1\}\cup\{0\}$ is norm compact, hence weakly compact, and linearly
    dense.
 1. For every set $\Gamma$, every closed subspace of $c_0(\Gamma)$ is WCG.
-1. If $\Gamma$ is uncountable, $\ell^1(\Gamma)$ is not WCG).
-1. A closed subspace of a WCG space need not be WCG).
+1. If $\Gamma$ is uncountable, $\ell^1(\Gamma)$ is not WCG.
+1. A closed subspace of a WCG space need not be WCG.
 
 Statements (3), (4) and (5) are given here without proof.
 :::

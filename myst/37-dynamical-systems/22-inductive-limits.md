@@ -162,7 +162,7 @@ to subgroups. The first assertion is that {eq}`eq-ind-family` is a closed
 separating family. It is nonempty because it contains the trivial
 subgroup, and it is conjugation invariant because its defining condition
 is intrinsic. The second assertion is that a nonempty, conjugation invariant, closed separating
-family is realised by a smooth action of $K$ on a disk. For $\mathcal F(K)$ this) gives precisely
+family is realised by a smooth action of $K$ on a disk. For $\mathcal F(K)$ this gives precisely
 {eq}`eq-ind-fixed-sets`.
 :::
 

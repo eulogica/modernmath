@@ -119,7 +119,7 @@ domains, and the skew polynomial rings $k[x;\sigma]$ over a division ring $k$,
 which are left noetherian domains, are left Ore
 domains by the left version of the proposition. Embeddings in division rings
 can also come from other constructions: group rings of ordered groups over
-division rings embed in division rings of formal power series, by the Mal'cev– Neumann construction ({prf:ref}`cor-malcev-neumann`).
+division rings embed in division rings of formal power series, by the Mal'cev–Neumann construction ({prf:ref}`cor-malcev-neumann`).
 :::
 
 % history

@@ -13,7 +13,7 @@ the corona algebra $M(A)/A$, their Busby invariants. The Toeplitz algebra is the
 
 Let $A$ be a non-degenerate C*-subalgebra of $B(H)$. An operator $x\in B(H)$ is
 a *left multiplier* of $A$ if $xA\subseteq A$, a *right
-multiplier* if $Ax\subseteq A$, and a *multiplier* if it is both). All multipliers of $A$ lie in $A''$. The
+multiplier* if $Ax\subseteq A$, and a *multiplier* if it is both. All multipliers of $A$ lie in $A''$. The
 *multiplier algebra* $M(A)$ is the set of multipliers of $A$ in its
 universal representation; it is a C*-subalgebra of $A''$ containing $A$ as an
 ideal.

@@ -6697,7 +6697,7 @@ Lemma 3.8 of {cite}`KechrisMacdonald2016`.
 The definition of the automorphism length is taken from a joint work in preparation by the same
 three authors {cite:p}`BergfalkLupiniPanagiotopoulos2026`. The derivation length, the dichotomy
 of {prf:ref}`thm-dal-main` and the equality of the two lengths are due to LogicArtificialis, in
-a preprint of 2026 that this section follows {cite}`LupiniDerivationLength2026`. The cocycle
+a preprint of 2026 that this section follows {cite:p}`LupiniDerivationLength2026`. The cocycle
 argument for {prf:ref}`prop-dal-from-derivation-to-automorphism` was suggested by Gogić. The
 preprint leaves out the proofs of {prf:ref}`prop-dal-phantom-derivations` and
 {prf:ref}`cor-dal-primitive-small-derivations` and the deduction of {prf:ref}`thm-dal-main` from

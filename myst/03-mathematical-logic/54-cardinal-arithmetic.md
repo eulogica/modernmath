@@ -734,7 +734,7 @@ $\max(|I|,\aleph_0)\leq\kappa\leq\mu$ of these, by
 The sequence of the infinite cardinals comes from Cantor's theory of the transfinite ordinals.
 In 1883 Cantor collected the ordinals with countably many predecessors in the second number
 class, and showed that its cardinality is the next one after that of the natural numbers; the
-third class gives the following one, and so on {cite}`Cantor1883`. The notation with alephs was
+third class gives the following one, and so on {cite:p}`Cantor1883`. The notation with alephs was
 introduced in the first of two articles of 1895 and 1897, which present the arithmetic of the
 cardinals and of the ordinals ({cite}`Cantor1895`; {cite}`Cantor1897`). That
 $\kappa\cdot\kappa=\kappa$ holds for the cardinality of the real numbers is contained in

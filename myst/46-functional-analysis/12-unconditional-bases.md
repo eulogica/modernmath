@@ -123,7 +123,7 @@ the supremum being over all $n$ and $1\leq p_0<p_1<\dots<p_n$. The unit vectors 
 shrinking basis of $J$ that is not boundedly complete, so $J$ is not reflexive;
 $J$ has codimension one in $J^{**}$, and $J^{**}$ is isometric to $J$. Consequently $J$ has no unconditional basis, and in fact it embeds in no Banach
 space with an unconditional basis. The dual of $J$ has no unconditional
-basis either).
+basis either.
 :::
 
 :::{prf:proposition}

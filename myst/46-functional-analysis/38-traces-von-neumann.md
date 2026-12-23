@@ -41,7 +41,7 @@ centre-valued trace is faithful.
 :label: thm-centre-valued-trace
 
 Let $M$ be a finite von Neumann algebra with centre $Z$. Then $M$ has a unique
-centre-valued trace $\theta$, and it has the following properties):
+centre-valued trace $\theta$, and it has the following properties:
 
 1. $\theta$ is normal, hence $\sigma$-weakly continuous, and faithful;
 1. for every $x\in M$, $\theta(x)$ is the unique element of $Z$ in the

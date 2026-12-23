@@ -58,7 +58,7 @@ if $\mathcal{D}(X,Y)=\mathcal{C}(X,Y)$ for all objects $X,Y$ of $\mathcal{D}$.
 
 The objects of $\mathbf{Set}$ do not form a set, which is why
 {prf:ref}`def-category` speaks of collections.
-A common choice of foundation is to work with Grothendieck universes); the existence of a sequence of
+A common choice of foundation is to work with Grothendieck universes; the existence of a sequence of
 inaccessible cardinals is one way to
 provide them. In the entries on category theory, the size conditions that matter
 are stated explicitly: smallness of the categories that index diagrams, and

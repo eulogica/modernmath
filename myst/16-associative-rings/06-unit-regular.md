@@ -17,7 +17,7 @@ block reduction.
 
 An element $a$ of a ring $R$ is *unit-regular* if $a=aua$ for some
 invertible $u\in R$, and $R$ is *unit-regular* if all its elements
-are). The ring
+are. The ring
 $R$ is *directly finite*, or *Dedekind-finite*, if $xy=1$
 implies $yx=1$, and *stably finite* if all the matrix rings $M_n(R)$
 are directly finite. It has *stable

@@ -10,7 +10,7 @@ closed fields of the same characteristic satisfy the same sentences, and a sente
 is true in $\mathbb{C}$ is true in all algebraically closed fields of characteristic
 $p$, for all but finitely many prime numbers $p$. In this way a statement about
 $\mathbb{C}$ can be proved by proving it for the algebraic closures of finite fields,
-where counting is possible. The Ax– Grothendieck theorem, that an injective
+where counting is possible. The Ax–Grothendieck theorem, that an injective
 polynomial map from $\mathbb{C}^n$ to itself is surjective, is proved here in this way.
 
 The language of rings and the theories $\mathrm{ACF}$ and $\mathrm{ACF}_p$ of algebraically

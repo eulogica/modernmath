@@ -945,7 +945,8 @@ a complete lattice on which $f$ is monotone.
 
 \begin{theorem}[Fixed points by transfinite iteration]\label{thm:fixed-points-iteration}
 \uses{def:transfinite-iteration, def:successor-cardinal}
-\source{\cite[Exercise~3.4.6]{Avigad2023}; \cite[Exercise~1.2.3]{Avigad2023}}
+\source{\cite[Corollary~3.3, p.~47]{CousotCousot1979}; \cite[Exercise~3.4.6]{Avigad2023};
+  \cite[Exercise~1.2.3]{Avigad2023}}
 Let $L$ be a complete lattice, let $f\colon L\to L$ be monotone, let $x\in L$ and let
 $\kappa=|L|^{+}$ be the least cardinal greater than $|L|$.
 \begin{enumerate}
@@ -1034,7 +1035,10 @@ Knaster published in 1928 theorems on monotone functions whose arguments and val
 generalised with them a result of Tarski \cite{Knaster1928}. Tarski proved in 1955 that the fixed
 points of a monotone map of a complete lattice into itself form a nonempty complete lattice
 \cite{Tarski1955}. In 1979 Cousot and Cousot gave a constructive proof of Tarski's theorem by means
-of transfinite iterations \cite{CousotCousot1979}.
+of transfinite iterations \cite{CousotCousot1979}. The iterates are defined there by the equations of
+Theorem~\ref{thm:fixed-points-iteration}(1) for successor and limit ordinals \cite[Definition~2.1,
+p.~44]{CousotCousot1979}, and part (4) of the theorem is a corollary \cite[Corollary~3.3,
+p.~47]{CousotCousot1979}.
 
 The text follows Pohlers's book \cite{Pohlers2009} for derivatives, principal ordinals and the
 Veblen functions, and Jech's book \cite{Jech2003} for the fixed points of a single normal function

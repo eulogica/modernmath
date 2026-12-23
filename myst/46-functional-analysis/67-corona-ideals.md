@@ -642,7 +642,7 @@ where the sum converges in the strict topology. The algebra $M(D)$ has real rank
 existence of the decompositions.
 :::
 
-For $D=\mathcal{K}(\ell^2)$ this is the Weyl– von Neumann theorem on self-adjoint operators. The
+For $D=\mathcal{K}(\ell^2)$ this is the Weyl–von Neumann theorem on self-adjoint operators. The
 equivalence at the end of the theorem holds for all $\sigma$-unital C*-algebras of real rank
 zero. For a bounded sequence $(\mu_j)$ of real numbers the sum $\sum_j\mu_jp_j$ converges in the
 strict topology, and it belongs to $D$ if $\mu_j\to0$.

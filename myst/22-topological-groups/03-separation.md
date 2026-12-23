@@ -100,9 +100,9 @@ inverse image of that of $G/N$, and every continuous homomorphism from $G$ to
 a Hausdorff group factors uniquely as $f_1\circ q$ with $f_1$ a continuous
 homomorphism. The group
 $G/N$ is also called the *Hausdorff group associated with* $G$. The group $G$ is connected if
-and only if $G/N$ is),
+and only if $G/N$ is,
 and its underlying space is compact (respectively, locally compact) if and
-only if that of $G/N$ is).
+only if that of $G/N$ is.
 :::
 
 :::{prf:example}

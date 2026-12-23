@@ -107,7 +107,7 @@ An abelian group is an O*-group if and only if it is torsion-free.
 
 For a total order the positive cone of {prf:ref}`def-po-group` contains
 the identity, whereas the positive cone of an order in the later sections does
-not); the two differ by $\{1\}$.
+not; the two differ by $\{1\}$.
 :::
 
 % history

@@ -1017,7 +1017,7 @@ diagonal.
 :::{prf:remark}
 :label: rem-cu-remark-1
 
-The qualitative conclusion also follows from norm amenability). The construction above retains the quantitative
+The qualitative conclusion also follows from norm amenability. The construction above retains the quantitative
 centrality bound and the common finite-corner support furnished by {prf:ref}`thm-cu-finite-main`.
 :::
 

@@ -95,7 +95,7 @@ algebraic properties of a finitely generated group depend only on its quasi-isom
 
 Gromov also asked when quasi-isometric groups are bi-Lipschitz equivalent. Papasoglu proved in
 1995 that homogeneous trees are bi-Lipschitz equivalent to each other, so that all non-abelian
-free groups of finite rank are {cite}`Papasoglu1995`. Whyte showed in 1999, for uniformly
+free groups of finite rank are {cite:p}`Papasoglu1995`. Whyte showed in 1999, for uniformly
 discrete spaces of bounded geometry, that a quasi-isometry is at bounded distance from a
 bi-Lipschitz map exactly when it respects the fundamental classes in uniformly finite homology,
 a homology theory of Block and Weinberger that vanishes in degree zero for nonamenable spaces;

@@ -22,7 +22,7 @@ of parallel morphisms; it is then the coequaliser of its kernel pair, when
 this exists. A category $\mathcal{C}$ is
 *regular* if every morphism has a kernel pair, every kernel pair has a
 coequaliser, and the pullback of a regular epimorphism along any morphism
-exists and is a regular epimorphism. Often a regular category is also required to have finite limits). In a regular category every
+exists and is a regular epimorphism. Often a regular category is also required to have finite limits. In a regular category every
 morphism factors as $f=mq$ with $q$ a regular epimorphism and $m$ a
 monomorphism, uniquely up to isomorphism,
 and the factorisation is stable under pull-back. A functor between regular
@@ -135,7 +135,7 @@ Let $\mathcal{C}$ be a homological category. A *thick subcategory* of
 $\mathcal{C}$ is a regular full subcategory $\mathcal{S}$ such that, for every
 subobject $X$ of an object of $\mathcal{S}$ and every short exact sequence
 $*\to K\to X\to Y\to*$ of $\mathcal{C}$, the object $X$ is isomorphic to an
-object of $\mathcal{S}$ if and only if both $K$ and $Y$ are).
+object of $\mathcal{S}$ if and only if both $K$ and $Y$ are.
 :::
 
 :::{prf:proposition}

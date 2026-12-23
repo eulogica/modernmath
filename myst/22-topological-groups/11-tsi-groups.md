@@ -75,7 +75,7 @@ closed normal subgroups, are TSI.
 Let $(X,d)$ be a metric space and $F(X)$ the free group on $X$. The Graev metric
 $\delta$ on $F(X)$ is a two-sided invariant metric extending $d$, $F(X)$ is a
 topological group in the topology of $\delta$, and $F(X)$ is separable if $X$
-is). For the free group on the Baire space
+is. For the free group on the Baire space
 $\mathbb{N}^{\mathbb{N}}$ with its usual ultrametric, the completion is a Polish
 group, the *Graev metric group*, which is surjectively universal for the
 TSI Polish groups.

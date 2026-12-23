@@ -61,7 +61,7 @@ range, so its range is Polish and hence closed.
 The class of non-Archimedean Polish groups is closed, up to isomorphism, under
 closed subgroups, quotients by closed normal subgroups and countable products. If
 $H$ is a closed normal subgroup of a Polish group $G$, then $G$ is
-non-Archimedean if and only if $H$ and $G/H$ are).
+non-Archimedean if and only if $H$ and $G/H$ are.
 Compare [](#sec-categories-abelian-groups).
 :::
 

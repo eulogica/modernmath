@@ -20,7 +20,7 @@ $\boldsymbol{\Sigma}^0_2$ ({prf:ref}`thm-ideal-fsigma-gdelta`); hence no ideal i
 to $\mathbb{Q}\times\mathcal{N}$ ({prf:ref}`cor-ideal-not-rationals-baire`). An analytic ideal
 fails to be a P$^+$-ideal exactly when a copy of $\mathrm{Fin}^{\omega}$ sits in it on pairwise
 disjoint finite cells ({prf:ref}`lem-finite-cells-p-plus`); the cells come from the
-Jalali-Naini– Talagrand theorem on meagre hereditary families
+Jalali-Naini–Talagrand theorem on meagre hereditary families
 ({prf:ref}`thm-hereditary-nonmeagre`).
 
 This entry contains:
@@ -31,8 +31,8 @@ This entry contains:
   $\boldsymbol{\Pi}^0_2$ set;
 - [](#sec-ideals-submeasures): lower semicontinuous submeasures, Mazur's theorem and
   Solecki's theorem, the $\boldsymbol{\Sigma}^0_2$ P-ideals and the density-zero ideal;
-- [](#sec-ideals-finite-cells): P$^+$-ideals, finite-cell schemes, the Jalali-Naini–
-  Talagrand theorem, and partitions into finite cells of meagre hereditary families.
+- [](#sec-ideals-finite-cells): P$^+$-ideals, finite-cell schemes, the
+  Jalali-Naini–Talagrand theorem, and partitions into finite cells of meagre hereditary families.
 
 (sec-ideals-borel-classes)=
 ## Ideals and their Borel classes

@@ -113,7 +113,7 @@ $E^Y_N$ to $U$, as the added vectors lie in $N$.
 :::{prf:theorem} Strict increase of the $\ell^p$ relations
 :label: thm-dougherty-hjorth
 
-For $1\leq p<q<\infty$, $E_{\ell^p}<_BE_{\ell^q}$).
+For $1\leq p<q<\infty$, $E_{\ell^p}<_BE_{\ell^q}$.
 :::
 
 :::{prf:proposition}

@@ -43,7 +43,7 @@ Besides the relations named in earlier entries, the map uses the following ones.
    and their union is the locally compact Polish space $\mathcal{G}_{\mathrm{m}}$
    of marked groups. On $\mathcal{G}_{\mathrm{m}}$,
    two marked groups are isomorphic, virtually isomorphic or quasi-isometric if their
-   underlying groups are); we write ${\cong}$ and ${\sim_{\mathrm{QI}}}$ for the first
+   underlying groups are; we write ${\cong}$ and ${\sim_{\mathrm{QI}}}$ for the first
    and the last of these relations. On the space $\mathcal{G}$ of
    infinite finitely generated groups with universe $\mathbb{N}$
    ({prf:ref}`def-fg-groups-space`), ${\approx}$ is virtual isomorphism

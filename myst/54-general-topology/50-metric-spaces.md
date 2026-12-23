@@ -92,7 +92,7 @@ Let $X$ and $Y$ be pseudometric spaces.
    for all
    $x,x'\in X$ with $d(x,x')<\delta$.
 1. Two pseudometrics on a set have the same topology if and only if the same sequences converge to
-   the same points for both).
+   the same points for both.
 
 :::
 

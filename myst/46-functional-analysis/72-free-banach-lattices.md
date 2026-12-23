@@ -1836,7 +1836,7 @@ lattices of continuous piecewise linear functions on powers of the real line
 2015 (Definition 4.1 of {cite}`DePagterWickstead2015`), and Avilés, Rodríguez and Tradacete the
 one over a Banach space in 2018, with the norm of {prf:ref}`thm-free-p-convex` for $p=1$ and
 $C=\{0\}$ (Theorem 2.5 of {cite}`AvilesRodriguezTradacete2018`). Troitsky gave short
-constructions of both {cite}`Troitsky2019`. In 2022 Jardón-Sánchez, Laustsen, Taylor, Tradacete
+constructions of both {cite:p}`Troitsky2019`. In 2022 Jardón-Sánchez, Laustsen, Taylor, Tradacete
 and Troitsky showed that free lattices exist for classes given by further inequalities (Theorem
 3.3 of {cite}`JardonSanchezEtAl2022`) and found the norm for $p>1$ (Theorems 5.3 and 6.1 of
 {cite}`JardonSanchezEtAl2022`); for the definition by a supremum over a class of Banach lattices

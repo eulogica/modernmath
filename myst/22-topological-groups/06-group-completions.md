@@ -20,7 +20,7 @@ A net $(g_\alpha)_{\alpha\in A}$ in a topological group $G$ is *left
 Cauchy* (respectively, *right Cauchy*) if for every
 $U\in\mathcal{V}(e_G)$ there is $\alpha_0$ with $g_\alpha^{-1}g_\beta\in U$
 (respectively, $g_\beta g_\alpha^{-1}\in U$) for all $\alpha,\beta>\alpha_0$,
-and *Cauchy* if it is both).
+and *Cauchy* if it is both.
 These are the Cauchy nets for the left, the right and the two-sided
 uniformity of {prf:ref}`def-group-uniformities`. If $(g_\alpha)$ is
 left Cauchy, then $(g_\alpha^{-1})$ is right Cauchy, and
@@ -48,7 +48,7 @@ Let $G$ be a topological group.
 1. If $G$ is complete and Hausdorff, a subgroup of $G$ is complete if and
    only if it is closed.
 1. A product of topological groups is complete if and only if each factor
-   is).
+   is.
 1. A metrizable group is complete if and only if every Cauchy sequence
    converges.
 

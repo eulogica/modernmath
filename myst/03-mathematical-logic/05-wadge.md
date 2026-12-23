@@ -137,7 +137,7 @@ results obtained in this way hold in arbitrary Polish spaces.
 
 Gale and Stewart studied infinite games of the kind of {prf:ref}`def-games` in 1953. They proved
 that open games are determined, showed with the axiom of choice that some games are not, and
-asked whether all Borel games are {cite}`GaleStewart1953`. The answer came by stages through the
+asked whether all Borel games are {cite:p}`GaleStewart1953`. The answer came by stages through the
 first levels of the hierarchy {cite:p}`Larson2012`. Martin proved
 {prf:ref}`thm-borel-determinacy` in 1974 {cite:p}`Martin1975`. By a result of Friedman of 1971,
 obtained before the theorem itself, such a proof cannot do without the axiom of replacement

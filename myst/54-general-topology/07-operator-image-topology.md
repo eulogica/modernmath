@@ -313,7 +313,7 @@ $\Gamma$ and are $\Gamma$-universal are homeomorphic.
 :::
 
 :::{prf:proof}
-For each of these classes $\Gamma$), a separable metrizable
+For each of these classes $\Gamma$, a separable metrizable
 locally convex space containing a $\Gamma$-universal $G_\delta$ subset is strongly
 $\Gamma$-universal; this is given here without proof. Apply it to the locally convex space $N$, with the
 $G_\delta$ subset $N$ itself: $N$ is strongly $\Gamma$-universal. By
@@ -1841,7 +1841,7 @@ class $\boldsymbol\Sigma^0_2$ in $E_{\mathbb R}$.
 
 :::{prf:proof}
 The kernel of $D_{\mathbb R}$ consists of the constants, so $M_{\mathbb R}$ is the range of the
-induced injective operator on $C(\mathbb T,\mathbb R)/\mathbb R1$. By the Gottschalk– Hedlund
+induced injective operator on $C(\mathbb T,\mathbb R)/\mathbb R1$. By the Gottschalk–Hedlund
 theorem ({prf:ref}`thm-gottschalk-hedlund`), as every orbit of $R$ is dense,
 
 $$
@@ -1931,7 +1931,7 @@ class $\mathrm D(\boldsymbol\Pi^0_2)$ in $E_\varepsilon$.
 :::
 
 :::{prf:proof}
-By the Gottschalk– Hedlund theorem ({prf:ref}`thm-gottschalk-hedlund`) and the
+By the Gottschalk–Hedlund theorem ({prf:ref}`thm-gottschalk-hedlund`) and the
 uniqueness of transfer functions modulo constants,
 
 $$
@@ -1955,7 +1955,7 @@ $$
 $$ (eq-toi-split-coding)
 
 the second with the value $+\infty$ allowed: finite partial sums have oscillation
-$\sum_{n\leq N}|\delta_n(x)|$; if $Q(r(x))<\infty$, the Gottschalk– Hedlund theorem gives a
+$\sum_{n\leq N}|\delta_n(x)|$; if $Q(r(x))<\infty$, the Gottschalk–Hedlund theorem gives a
 transfer function, and conditional expectation bounds these oscillations uniformly; if the
 sum is finite, the transfer series converges uniformly, its oscillation is the sum by
 independence, and minimality identifies it with $Q(r(x))$. So $r^{-1}(M_\varepsilon)=\mathcal H$,
@@ -2203,7 +2203,7 @@ of the absolute class $\boldsymbol\Pi^0_{1+\alpha}$.
 :::{prf:proof}
 Embed such a space $P$ in $2^{\mathbb N}$ and write $P=\bigcap_nA_n$ with
 $A_n\in\boldsymbol\Sigma^0_{1+\eta_n}(2^{\mathbb N})$ and $\eta_n<\alpha$. As
-$N\notin\boldsymbol\Pi^0_{1+\eta_n}(Y)$, the Louveau– Saint Raymond separation theorem,
+$N\notin\boldsymbol\Pi^0_{1+\eta_n}(Y)$, the Louveau–Saint Raymond separation theorem,
 used here
 without proof, gives continuous maps
 $f_n\colon2^{\mathbb N}\to Y$ with $f_n(A_n)\subseteq N$ and

@@ -7,8 +7,8 @@ description: "Categorical theories, the Łoś–Vaught test for completeness, an
 A theory is categorical in a cardinal $\kappa$ if it has, up to isomorphism, at most one model
 of cardinality $\kappa$ ({prf:ref}`def-categorical-theory`). A first-order theory with an
 infinite model has models of many infinite cardinalities, so the most that can be asked is that
-it determines its models of a given cardinality. This has a strong consequence: by the Łoś–
-Vaught test, a satisfiable theory without finite models that is categorical in a large enough
+it determines its models of a given cardinality. This has a strong consequence: by the
+Łoś–Vaught test, a satisfiable theory without finite models that is categorical in a large enough
 cardinal is complete, that is, it decides every sentence ({prf:ref}`thm-vaught-test`). The
 simplest case is that of infinite sets without further structure
 ({prf:ref}`prop-empty-language-categorical` and {prf:ref}`prop-infinite-sets-complete` and
@@ -363,8 +363,10 @@ it is countable, it is dense, and it has no first and no last element ({cite}`Ca
 128 of {cite}`Hodges1993`). The proof with maps that are extended alternately from both sides
 came later. It is due to Huntington, in an exposition of the theory of ordered sets, and to
 Hausdorff, in the treatise of 1914 ({cite}`Huntington1905`; {cite}`Hausdorff1914`; p. 128 of
-{cite}`Hodges1993`). The method has often been ascribed to Cantor, without evidence (p. 128 of
-{cite}`Hodges1993`).
+{cite}`Hodges1993`). Huntington refers to Cantor's paper, and assigns a partner in turn to the
+next element of the one order and to the next element of the other (§45, p. 178 of
+{cite}`Huntington1905`). The method has often been ascribed to Cantor, without evidence (p. 128
+of {cite}`Hodges1993`).
 
 A system of axioms was called categorical by Veblen in 1904, in a paper on the axioms of
 geometry, if all its models are isomorphic ({cite}`Veblen1904`; p. 650 of {cite}`Hodges1993`). A

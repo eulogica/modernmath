@@ -34,7 +34,7 @@ coarsest uniformity for which both projections are uniformly continuous; the
 sets $\{((x,y),(x',y')):(x,x')\in V\text{ and }(y,y')\in W\}$, for entourages
 $V$ of $X$ and $W$ of $Y$, form a fundamental system of its entourages, its
 topology is the product topology, and a map into $X\times Y$ is uniformly
-continuous if and only if its two components are).
+continuous if and only if its two components are.
 :::
 
 :::{prf:definition} Left, right, two-sided and Roelcke uniformities
@@ -65,7 +65,7 @@ Let $G$ be a topological group.
 
 1. Left and right translations are isomorphisms of the right uniformity
    onto itself, and likewise of the left uniformity; inner automorphisms
-   preserve both).
+   preserve both.
 1. The inversion $x\mapsto x^{-1}$ is an isomorphism of the right
    uniformity onto the left uniformity.
 1. Every continuous homomorphism of topological groups is uniformly

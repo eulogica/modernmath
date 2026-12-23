@@ -125,7 +125,7 @@ compact abelian groups of finite ranks. The TSI
 Polish groups, the non-Archimedean TSI Polish groups, the pro-Lie Polish
 groups, the pro-Lie TSI Polish groups and the additive groups of separable real
 Hilbert spaces form regular subcategories of $\mathbf{P}$ that are not thick;
-for the last, the Kalton– Peck space, a twisted sum of two Hilbert spaces, gives the
+for the last, the Kalton–Peck space, a twisted sum of two Hilbert spaces, gives the
 counterexample.
 :::
 

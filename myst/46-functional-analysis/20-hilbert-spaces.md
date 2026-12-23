@@ -109,7 +109,7 @@ complements.
 :::{prf:remark} Recognising Hilbert spaces
 :label: rem-hilbert-characterisations
 
-A norm that satisfies the parallelogram law comes from an inner product). A Banach space in which every closed subspace has a
+A norm that satisfies the parallelogram law comes from an inner product. A Banach space in which every closed subspace has a
 closed complement ({prf:ref}`def-complemented-subspace`) is isomorphic
 to a Hilbert space; so every Banach space not isomorphic
 to a Hilbert space has uncomplemented closed subspaces.

@@ -135,6 +135,12 @@ which Borel classes Polish subgroups (the subgroups usually called
 Polishable) and operator ranges can have, and each of them ends with the proofs of
 its results, reproduced from the paper in which they appear.
 
+[Combinatorics](#sec-about-combinatorics) treats Kőnig's
+infinity lemma, by which an infinite connected graph whose vertices have finitely many
+neighbours contains an infinite path, with its versions for ordered sets, for sequences
+of sets and for trees. Its introduction also lists the folders and files of Mathlib on
+the subjects of the area.
+
 [Order, lattices, ordered algebraic structures](#sec-about-order) treats
 groups and rings with an order compatible with their operations: partially
 ordered, bi-ordered and lattice-ordered groups, with Hölder's theorem on
@@ -265,10 +271,9 @@ The entries on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
 
-Thirty-three other areas of MSC2020 open with an introduction that lists the folders
+Thirty-two other areas of MSC2020 open with an introduction that lists the folders
 and files of Mathlib on their subjects, by sub-area and subject:
-[Combinatorics](#sec-about-combinatorics), [Number
-theory](#sec-about-number-theory), [Commutative
+[Number theory](#sec-about-number-theory), [Commutative
 algebra](#sec-about-commutative-algebra), [Algebraic
 geometry](#sec-about-algebraic-geometry), [Linear and multilinear algebra; matrix
 theory](#sec-about-linear-algebra), [Nonassociative rings and

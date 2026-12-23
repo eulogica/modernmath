@@ -78,7 +78,7 @@ Let $J$ be an ideal of a C*-algebra $A$ and $\pi$ a non-degenerate
 representation of $J$ on $H$. Then there is a unique representation
 $\tilde\pi$ of $A$ on $H$ extending $\pi$, given by
 $\tilde\pi(a)\pi(j)x=\pi(aj)x$; and $\tilde\pi$ is irreducible if and only if
-$\pi$ is irreducible).
+$\pi$ is irreducible.
 :::
 
 :::{prf:lemma}

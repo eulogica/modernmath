@@ -550,7 +550,7 @@ By the extension theorem for null $Z$-sets, their copies form part of one
 $\operatorname{Homeo}(Q_0\times[0,1])$-orbit in the hyperspace. The stabiliser of a fixed copy
 is closed. The orbit map from the corresponding standard Borel coset space is injective and
 Borel, and has Borel inverse on its image by the Lusin–Souslin theorem
-({prf:ref}`thm-lusin-souslin`)). A Borel coset section thus provides a Borel choice of
+({prf:ref}`thm-lusin-souslin`). A Borel coset section thus provides a Borel choice of
 homeomorphisms onto $X^a$. Transporting the displayed shift by these homeomorphisms gives a
 Borel family in the homeomorphism group of a fixed torus. Indeed the shift and its inverse are
 restrictions of fixed ambient homeomorphisms on the common fibre-product ambient space.

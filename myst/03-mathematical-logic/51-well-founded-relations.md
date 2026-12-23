@@ -752,7 +752,7 @@ of the special case suffices, in a study of confluence for the rewriting of term
 
 The multiset ordering was introduced by Dershowitz and Manna in 1979 as a means to prove that
 programs terminate. They showed that it is well-founded if and only if the given ordering is
-{cite}`DershowitzManna1979`. The game of Hercules and the Hydra is due to Kirby and Paris, who
+{cite:p}`DershowitzManna1979`. The game of Hercules and the Hydra is due to Kirby and Paris, who
 proved in 1982 that Hercules always wins and that this cannot be proved in Peano arithmetic
 {cite:p}`KirbyParis1982`.
 

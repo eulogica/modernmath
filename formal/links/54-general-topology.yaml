@@ -68,17 +68,19 @@ def:nowhere-dense:
     checked: 2026-12-10
 
 prop:nowhere-dense:
-  - decl: [isNowhereDense_empty, IsNowhereDense.mono, IsNowhereDense.union, IsNowhereDense.biUnion, IsNowhereDense.iUnion, IsNowhereDense.closure, IsNowhereDense.subset_of_closed_isNowhereDense, IsClosed.isNowhereDense_iff, isClosed_isNowhereDense_iff_compl, isNowhereDense_iff_disjoint, Topology.IsInducing.isNowhereDense_image, IsNowhereDense.image_val]
+  - decl: [isNowhereDense_empty, IsNowhereDense.mono, IsNowhereDense.union, IsNowhereDense.biUnion, IsNowhereDense.iUnion, IsNowhereDense.closure, IsNowhereDense.subset_of_closed_isNowhereDense, IsClosed.isNowhereDense_iff, isClosed_isNowhereDense_iff_compl, isNowhereDense_iff_disjoint, Topology.IsInducing.isNowhereDense_image, IsNowhereDense.image_val, isNowhereDense_iff_forall_notMem_nhds]
     match: same
     note: >-
       Items (1) to (5) in order. In (2) Mathlib states that the closure of a
       nowhere dense set is nowhere dense; the converse is the monotonicity of
       (1). Topology.IsInducing f says that the topology of the source is
       induced by f, which is the inducing maps of this entry.
-    checked: 2026-12-10
+      isNowhereDense_iff_forall_notMem_nhds is (4) in terms of points: no point of A is interior to the
+      closure of A.
+    checked: 2026-12-22
 
 prop:meagre:
-  - decl: [IsMeagre.empty, IsMeagre.mono, IsMeagre.union, isMeagre_iUnion, isMeagre_biUnion, IsNowhereDense.isMeagre, isMeagre_iff_eq_countable_union_isNowhereDense, nonempty_of_not_isMeagre, Topology.IsInducing.isMeagre_image, IsMeagre.image_val, IsMeagre.preimage_of_isOpenMap]
+  - decl: [IsMeagre.empty, IsMeagre.mono, IsMeagre.union, isMeagre_iUnion, isMeagre_biUnion, IsNowhereDense.isMeagre, isMeagre_iff_eq_countable_union_isNowhereDense, nonempty_of_not_isMeagre, Topology.IsInducing.isMeagre_image, IsMeagre.image_val, IsMeagre.preimage_of_isOpenMap, IsMeagre.inter]
     match: same
     note: >-
       Items (1) to (5) in order. Mathlib defines IsMeagre s as sᶜ ∈ residual X;
@@ -86,7 +88,8 @@ prop:meagre:
       Definition~\ref{def:baire-property}, shows that this is the definition of
       this entry, and isMeagre_iff_eq_countable_union_isNowhereDense gives (2)
       with a countable set of nowhere dense sets in place of a sequence.
-    checked: 2026-12-10
+      IsMeagre.inter is the case of (1) of the intersection with a meagre set.
+    checked: 2026-12-22
 
 prop:comeagre:
   - decl: [mem_residual_iff, isMeagre_iff_countable_union_isNowhereDense, residual_of_dense_open, residual_of_dense_Gδ, countableInterFilter_residual]
@@ -189,7 +192,7 @@ thm:baire-locally-compact:
     checked: 2026-12-10
 
 def:cylinder:
-  - decl: [PiNat.firstDiff, PiNat.cylinder, PiNat.mem_cylinder_iff, PiNat.res, PiNat.cylinder_eq_res]
+  - decl: [PiNat.firstDiff, PiNat.cylinder, PiNat.mem_cylinder_iff, PiNat.res, PiNat.cylinder_eq_res, PiNat.res_eq_res]
     match: definition
     note: >-
       firstDiff x y is the least n with x n ≠ y n when x ≠ y, and 0 when x = y;
@@ -197,7 +200,8 @@ def:cylinder:
       family E n = α, res x n is the list of the first n terms of x, written in
       reverse order ([x (n-1), ..., x 0]), and cylinder_eq_res describes the
       cylinder with it.
-    checked: 2026-12-12
+      res_eq_res says that x|n = y|n if and only if x and y agree below n.
+    checked: 2026-12-22
 
 prop:cylinders:
   - decl: [PiNat.cylinder_zero, PiNat.cylinder_anti, PiNat.mem_cylinder_comm, PiNat.mem_cylinder_iff_eq, PiNat.firstDiff_comm, PiNat.mem_cylinder_iff_le_firstDiff, PiNat.min_firstDiff_le, PiNat.isOpen_cylinder, PiNat.isTopologicalBasis_cylinders]
@@ -246,6 +250,13 @@ thm:retraction:
       with x a longest possible initial segment (PiNat.longestPrefix), instead of
       the tree construction followed here.
     checked: 2026-12-12
+  - decl: [PiNat.shortestPrefixDiff, PiNat.longestPrefix, PiNat.cylinder_longestPrefix_eq_of_longestPrefix_lt_firstDiff]
+    match: related
+    note: >-
+      The tools of the proof in Mathlib: shortestPrefixDiff x s is the least n such that no element of s
+      agrees with x below n, longestPrefix x s is the number before it, and the theorem compares the two for
+      points x and y that agree further than that.
+    checked: 2026-12-22
 
 def:countable-product-metric:
   - decl: [PiCountable.dist, PiCountable.dist_eq_tsum, PiCountable.dist_summable, PiCountable.edist]
@@ -257,17 +268,18 @@ def:countable-product-metric:
     checked: 2026-12-12
 
 prop:countable-product-metric:
-  - decl: [PiCountable.metricSpace, PiCountable.pseudoMetricSpace, PiCountable.emetricSpace, PiCountable.min_dist_le_dist_pi, PiCountable.dist_le_dist_pi_of_dist_lt]
+  - decl: [PiCountable.metricSpace, PiCountable.pseudoMetricSpace, PiCountable.emetricSpace, PiCountable.min_dist_le_dist_pi, PiCountable.dist_le_dist_pi_of_dist_lt, PiCountable.pseudoEMetricSpace]
     match: same
     note: >-
       Item (1) is PiCountable.metricSpace with the two inequalities. For item (2),
       the metric space structures are built from PiCountable.pseudoEMetricSpace,
       whose uniform structure is by construction the product uniformity
       Pi.uniformSpace, so the metric is compatible with the product topology.
-    checked: 2026-12-12
+      The last declaration is that structure, for extended pseudo-metrics.
+    checked: 2026-12-22
 
 prop:separating-embedding:
-  - decl: [Metric.PiNatEmbed, Metric.PiNatEmbed.embed, Metric.PiNatEmbed.embed_injective, Metric.PiNatEmbed.metricSpace, Metric.PiNatEmbed.isometry_embed, Metric.PiNatEmbed.continuous_toPiNat, Metric.PiNatEmbed.isHomeomorph_toPiNat, Metric.PiNatEmbed.toPiNatHomeo, Metric.PiNatEmbed.TopologicalSpace.MetrizableSpace.of_countable_separating]
+  - decl: [Metric.PiNatEmbed, Metric.PiNatEmbed.embed, Metric.PiNatEmbed.embed_injective, Metric.PiNatEmbed.metricSpace, Metric.PiNatEmbed.isometry_embed, Metric.PiNatEmbed.continuous_toPiNat, Metric.PiNatEmbed.isHomeomorph_toPiNat, Metric.PiNatEmbed.toPiNatHomeo, Metric.PiNatEmbed.TopologicalSpace.MetrizableSpace.of_countable_separating, Metric.PiNatEmbed.toPiNatEquiv]
     match: same
     note: >-
       PiNatEmbed X Y f is a copy of X, with toPiNat and ofPiNat the passages back
@@ -276,7 +288,8 @@ prop:separating-embedding:
       isHomeomorph_toPiNat and toPiNatHomeo say that the identity of X is a
       homeomorphism onto the copy with this metric, which is item (2). The index
       type is Encodable.
-    checked: 2026-12-12
+      toPiNatEquiv is the passage from X to the copy as a bijection.
+    checked: 2026-12-22
 
 def:tree:
   - decl: [Descriptive.tree, Descriptive.Tree.mem_of_append, Descriptive.Tree.mem_of_prefix]
@@ -297,6 +310,12 @@ def:tree-operations:
       mem_pullSub_short and mem_pullSub_long are the description of its elements
       given after the definition.
     checked: 2026-12-12
+  - decl: [Descriptive.Tree.take, Descriptive.Tree.drop]
+    match: related
+    note: >-
+      For a node x of T, take n x is its initial segment of length n as a node of T, and drop n x is the rest
+      of x, as a node of the subtree of T at take n x.
+    checked: 2026-12-22
 
 prop:tree-operations:
   - decl: [Descriptive.tree, Descriptive.Tree.tree_eq_bot, Descriptive.Tree.subAt_nil, Descriptive.Tree.subAt_append, Descriptive.Tree.pullSub_nil, Descriptive.Tree.pullSub_append, Descriptive.Tree.subAt_mono, Descriptive.Tree.pullSub_mono, Descriptive.Tree.subAt_pullSub, Descriptive.Tree.pullSub_subAt, Descriptive.Tree.pullSub_adjunction]
@@ -330,7 +349,7 @@ prop:polish-operations:
     checked: 2026-12-12
 
 thm:gdelta-polish:
-  - decl: [IsGδ.isCompletelyMetrizableSpace, IsGδ.polishSpace, IsOpen.polishSpace]
+  - decl: [IsGδ.isCompletelyMetrizableSpace, IsOpen.isCompletelyMetrizableSpace, IsGδ.polishSpace, IsOpen.polishSpace]
     match: partial
     note: >-
       The second claim, and the Gδ subspaces of a Polish space are Polish; the
@@ -542,7 +561,7 @@ prop:cantor-set-basic:
     checked: 2026-12-11
 
 thm:cantor-set-ternary:
-  - decl: [ofDigits_zero_two_sequence_mem_cantorSet, ofDigits_cantorToTernary, cantorToTernary_ne_one, cantorSet_eq_zero_two_ofDigits, ofDigits_zero_two_sequence_unique]
+  - decl: [ofDigits_zero_two_sequence_mem_cantorSet, ofDigits_cantorToTernary, cantorToTernary_ne_one, cantorSet_eq_zero_two_ofDigits, ofDigits_zero_two_sequence_unique, cantorStep, cantorSequence, cantorToBinary, cantorToTernary]
     match: same
     note: >-
       Real.ofDigits a, for a : ℕ → Fin 3, is the sum of the series
@@ -552,7 +571,10 @@ thm:cantor-set-ternary:
       with cantorToTernary_ne_one gives the converse, summed up in
       cantorSet_eq_zero_two_ofDigits; ofDigits_zero_two_sequence_unique is the
       uniqueness.
-    checked: 2026-12-11
+      The last four declarations define this sequence of digits: cantorStep maps the third of [0, 1] that
+      contains x back to [0, 1], cantorSequence repeats this, cantorToBinary records the thirds that occur,
+      and cantorToTernary writes them with the digits 0 and 2.
+    checked: 2026-12-22
 
 thm:cantor-set-homeomorphic:
   - decl: [cantorSetEquivNatToBool, cantorSetHomeomorphNatToBool]
@@ -4489,4 +4511,240 @@ thm:gromov-precompactness:
       Mathlib assumes the condition on the balls for a sequence of radii that converges to 0. The
       compactness of the closure follows from the completeness of the space, which is an instance
       without a name in the same file.
+    checked: 2026-12-22
+
+# Metrizable and completely metrizable spaces, derived sets, Cantor-Bendixson derivatives.
+
+def:metrizable-space:
+  - decl: [TopologicalSpace.PseudoMetrizableSpace, TopologicalSpace.MetrizableSpace, TopologicalSpace.pseudoMetrizableSpacePseudoMetric, TopologicalSpace.metrizableSpaceMetric]
+    match: definition
+    note: >-
+      Mathlib defines a pseudometrizable space by a uniformity with a countable fundamental system of
+      entourages, and a metrizable space as a pseudometrizable T₀ space. The last two declarations
+      choose a compatible pseudometric or metric, so that this is the definition given here.
+    checked: 2026-12-22
+
+prop:metrizable-spaces:
+  - decl: [TopologicalSpace.PseudoMetrizableSpace.toMetrizableSpace, TopologicalSpace.t2Space_of_metrizableSpace, TopologicalSpace.PseudoMetrizableSpace.firstCountableTopology, TopologicalSpace.PseudoMetrizableSpace.regularSpace, IsSeqCompact.isCompact, isCompact_iff_isSeqCompact, compactSpace_iff_seqCompactSpace]
+    match: partial
+    note: >-
+      The first two declarations are item (1), the next two are part of item (3), and the last three are
+      item (4). That pseudometrizable spaces are perfectly normal and paracompact are instances without
+      names. Item (2) is not stated.
+    checked: 2026-12-22
+
+prop:metrizable-permanence:
+  - decl: [Topology.IsInducing.pseudoMetrizableSpace, Topology.IsEmbedding.metrizableSpace, TopologicalSpace.PseudoMetrizableSpace.subtype, TopologicalSpace.MetrizableSpace.subtype, TopologicalSpace.pseudoMetrizableSpace_prod, TopologicalSpace.metrizableSpace_prod, TopologicalSpace.pseudoMetrizableSpace_pi, TopologicalSpace.metrizableSpace_pi]
+    match: partial
+    note: >-
+      The first four declarations are item (1). The other ones are item (2) for products of finite
+      families. For countable families of metric spaces see the link of
+      Proposition~\ref{prop:countable-product-metric}, and for sums that of
+      Theorem~\ref{thm:metric-sums}.
+    checked: 2026-12-22
+
+lem:chain-pseudometric:
+  - decl: [PseudoMetricSpace.ofPreNNDist, PseudoMetricSpace.dist_ofPreNNDist, PseudoMetricSpace.dist_ofPreNNDist_le, PseudoMetricSpace.le_two_mul_dist_ofPreNNDist]
+    match: same
+    note: >-
+      The first three declarations are item (1), and the last one is item (2). The finite sequences are
+      lists of the points between x and y.
+    checked: 2026-12-22
+
+thm:metrizable-uniformity:
+  - decl: [UniformSpace.metrizable_uniformity, UniformSpace.pseudoMetricSpace, UniformSpace.metricSpace, UniformSpace.pseudoMetrizableSpace, UniformSpace.metrizableSpace, TopologicalSpace.pseudoMetrizableSpaceUniformity, TopologicalSpace.pseudoMetrizableSpaceUniformity_countably_generated]
+    match: same
+    note: >-
+      The first three declarations are item (1), and the other ones are item (2), which is close to
+      Mathlib's definition of a pseudometrizable space. That the uniformity of a pseudometric has a
+      countable fundamental system of entourages is an instance without a name.
+    checked: 2026-12-22
+
+prop:separable-pseudometrizable:
+  - decl: [TopologicalSpace.IsSeparable.secondCountableTopology, TopologicalSpace.IsSeparable.exists_countable_dense_subset, TopologicalSpace.IsSeparable.separableSpace, IsCompact.isSeparable, IsCompact.exists_countable_dense_subset, Topology.IsInducing.isSeparable_preimage, Topology.IsEmbedding.isSeparable_preimage, ContinuousOn.isSeparable_image]
+    match: same
+    note: >-
+      The first three declarations are item (1) for separable sets, the next two are item (2) for
+      compact sets, then two are item (3) and one is item (4). That pseudometrizable Lindelöf spaces are
+      second countable is an instance without a name.
+    checked: 2026-12-22
+
+thm:urysohn-metrization:
+  - decl: [TopologicalSpace.exists_isInducing_l_infty, TopologicalSpace.exists_embedding_l_infty, TopologicalSpace.PseudoMetrizableSpace.of_regularSpace_secondCountableTopology, TopologicalSpace.metrizableSpace_of_t3_secondCountable]
+    match: partial
+    note: >-
+      Mathlib states that regular second countable spaces are pseudometrizable and that second countable
+      T₃ spaces are metrizable, with the maps to the space of bounded sequences. The converse is the
+      regularity of pseudometrizable spaces. The maps to the Hilbert cube are not stated in this file.
+    checked: 2026-12-22
+
+thm:compact-metrizable:
+  - decl: [Metric.PiNatEmbed.TopologicalSpace.MetrizableSpace.of_countable_separating]
+    match: partial
+    note: >-
+      This is the implication from (c) to (a) in item (1), for a compact space and countably many
+      continuous maps to metric spaces.
+    checked: 2026-12-22
+
+ex:metrizable-spaces:
+  - decl: [TopologicalSpace.DiscreteTopology.metrizableSpace, TopologicalSpace.IndiscreteTopology.pseudoMetrizableSpace]
+    match: partial
+    note: >-
+      The two declarations are item (1).
+    checked: 2026-12-22
+
+def:completely-pseudometrizable:
+  - decl: [TopologicalSpace.IsCompletelyPseudoMetrizableSpace, TopologicalSpace.completelyPseudoMetrizableMetric, TopologicalSpace.complete_completelyPseudoMetrizableMetric, TopologicalSpace.upgradeIsCompletelyPseudoMetrizable, TopologicalSpace.completelyMetrizableMetric, TopologicalSpace.complete_completelyMetrizableMetric]
+    match: definition
+    note: >-
+      The declarations after the first one choose a compatible complete pseudometric or metric.
+    checked: 2026-12-22
+
+prop:completely-pseudometrizable:
+  - decl: [TopologicalSpace.IsCompletelyMetrizableSpace.toIsCompletelyPseudoMetrizableSpace, TopologicalSpace.IsCompletelyMetrizableSpace_of_isCompletelyPseudoMetrizableSpace, TopologicalSpace.IsCompletelyPseudoMetrizableSpace.of_completeSpace_pseudometrizable, TopologicalSpace.IsCompletelyMetrizableSpace.of_completeSpace_metrizable]
+    match: same
+    note: >-
+      The first two declarations are item (1), and the last two are item (2). There Mathlib assumes a
+      complete uniform space whose uniformity is countably generated.
+    checked: 2026-12-22
+
+prop:completely-metrizable-permanence:
+  - decl: [Topology.IsClosedEmbedding.IsCompletelyMetrizableSpace, IsClosed.isCompletelyMetrizableSpace, Topology.IsClosedEmbedding.IsCompletelyPseudoMetrizableSpace, IsClosed.isCompletelyPseudoMetrizableSpace, TopologicalSpace.IsCompletelyMetrizableSpace.pi_countable, TopologicalSpace.IsCompletelyMetrizableSpace.prod, TopologicalSpace.IsCompletelyPseudoMetrizableSpace.pi_countable, TopologicalSpace.IsCompletelyPseudoMetrizableSpace.prod, TopologicalSpace.IsCompletelyMetrizableSpace.sigma, TopologicalSpace.IsCompletelyMetrizableSpace.sum, TopologicalSpace.IsCompletelyPseudoMetrizableSpace.sum]
+    match: same
+    note: >-
+      The first four declarations are item (1), the next four are item (2) and the last three are item
+      (3). For pseudometrics the sum is stated for two spaces only.
+    checked: 2026-12-22
+
+prop:complete-metric-open-set:
+  - decl: [TopologicalSpace.Opens.CompleteCopy, TopologicalSpace.Opens.CompleteCopy.dist_eq, TopologicalSpace.Opens.CompleteCopy.dist_val_le_dist, TopologicalSpace.Opens.CompleteCopy.instMetricSpace, TopologicalSpace.Opens.CompleteCopy.instCompleteSpace, IsOpen.isCompletelyMetrizableSpace]
+    match: same
+    note: >-
+      The first four declarations are the metric, the fifth one is its completeness, and the last one is
+      the final claim.
+    checked: 2026-12-22
+
+lem:gdelta-closed-embedding:
+  - decl: [GδEmbedding.gδEmbedding, GδEmbedding.continuous_gδEmbedding, GδEmbedding.range_gδEmbedding, GδEmbedding.isClosedEmbedding_gδEmbedding]
+    match: same
+    note: >-
+      Mathlib writes the coordinates with the extended distance, whose inverse is 0 if the open set is
+      the whole space.
+    checked: 2026-12-22
+
+prop:irrational-numbers-gdelta:
+  - decl: [IsGδ.setOfPred_irrational, dense_irrational, eventually_residual_irrational]
+    match: same
+    checked: 2026-12-22
+
+def:derived-set:
+  - decl: [derivedSet, mem_derivedSet, relDerivedSet, relDerivedSet_apply]
+    match: definition
+    checked: 2026-12-22
+
+prop:derived-sets:
+  - decl: [accPt_principal_iff_clusterPt, closure_eq_self_union_derivedSet, isClosed_iff_derivedSet_subset, derivedSet_subset_closure, IsClosed.relDerivedSet_eq, derivedSet_mono, derivedSet_union, preperfect_iff_subset_derivedSet, preperfect_iff_eq_relDerivedSet, perfect_iff_eq_derivedSet, AccPt.map, Continuous.image_derivedSet]
+    match: same
+    note: >-
+      The first five declarations are item (1), the next two are item (2), then three are item (3) and
+      two are item (4).
+    checked: 2026-12-22
+
+prop:derived-sets-t1:
+  - decl: [Set.Infinite.of_accPt, AccPt.nhds_inter, isClosed_derivedSet, derivedSet_closure, IsPreconnected.inter_derivedSet_nonempty]
+    match: same
+    note: >-
+      The first two declarations give item (1), the next two are item (2), and the last one is item (3).
+    checked: 2026-12-22
+
+def:discrete-subset:
+  - decl: [IsDiscrete, isDiscrete_iff_discreteTopology]
+    match: definition
+    checked: 2026-12-22
+
+prop:discrete-subsets:
+  - decl: [isDiscrete_iff_forall_mem_exists_isOpen, isDiscrete_iff_nhdsNE, discreteTopology_of_noAccPts, isDiscrete_iff_forall_subset_exists_isOpen, isDiscrete_iff_forall_mem_exists_isClosed, IsDiscrete.mono, Set.Subsingleton.isDiscrete, isDiscrete_univ_iff, IsDiscrete.isLocallyClosed]
+    match: same
+    note: >-
+      The first five declarations are item (1), the next three are item (2), and the last one is item
+      (3).
+    checked: 2026-12-22
+
+prop:discrete-subsets-maps:
+  - decl: [IsDiscrete.image, IsDiscrete.image_of_isOpenMap, IsDiscrete.image_of_isOpenMap_of_isOpen, Topology.IsInducing.isDiscrete_range, IsOpenMap.isDiscrete_range, "IsDiscrete.preimage'", IsDiscrete.preimage]
+    match: general
+    note: >-
+      The first five declarations are item (1), and the last two are item (2). In item (2) Mathlib
+      assumes only that the map is continuous on the inverse image of the discrete set.
+    checked: 2026-12-22
+
+prop:closed-discrete-subsets:
+  - decl: [isClosed_and_discrete_iff, isClosed_of_subset_discrete_closed, IsDiscrete.iUnion, IsDiscrete.union, IsDiscrete.biUnion, IsClosed.tendsto_coe_cofinite_of_isDiscrete, IsClosed.tendsto_coe_cofinite_iff, tendsto_cofinite_cocompact_iff, Continuous.discrete_of_tendsto_cofinite_cocompact]
+    match: same
+    note: >-
+      The first declaration is item (1), the next four are item (2), then three are item (3) and one is
+      item (4). Mathlib writes that the inverse images of compact sets are finite as convergence along
+      the filter of cofinite sets to the filter of the complements of compact sets.
+    checked: 2026-12-22
+
+def:codiscrete-set:
+  - decl: [Filter.codiscreteWithin, mem_codiscreteWithin_accPt, Filter.codiscrete, mem_codiscrete_accPt]
+    match: definition
+    note: >-
+      Mathlib defines the filter as a supremum of filters of punctured neighbourhoods. The second and
+      the fourth declaration say that its sets are the ones defined here.
+    checked: 2026-12-22
+
+prop:codiscrete-sets:
+  - decl: [mem_codiscreteWithin_iff_forall_mem_nhdsNE, codiscreteWithin_iff_locallyEmptyComplementWithin, Filter.self_mem_codiscreteWithin, Filter.codiscreteWithin_mono, isDiscrete_of_codiscreteWithin, isClosed_sdiff_of_codiscreteWithin, "mem_codiscrete'", compl_mem_codiscrete_iff, codiscreteWithin_eq_bot_iff, Topology.IsEmbedding.image_mem_codiscreteWithin, mem_codiscrete_subtype_iff_mem_codiscreteWithin, codiscreteWithin_iff_locallyFiniteComplementWithin, compl_finite_mem_codiscreteWithin, IsCompact.finite_sdiff_of_mem_codiscreteWithin, IsCompact.codiscreteWithin_eq, codiscrete_eq_cofinite]
+    match: same
+    note: >-
+      The first four declarations are item (1), the next four are item (2), one is item (3), two are
+      item (4), two are item (5) and three are item (6).
+    checked: 2026-12-22
+
+def:cantor-bendixson-derivative:
+  - decl: [CantorBendixson.iteratedDerivedSet, CantorBendixson.iteratedDerivedSet_zero, CantorBendixson.iteratedDerivedSet_succ, CantorBendixson.iteratedDerivedSet_limit]
+    match: definition
+    note: >-
+      Mathlib defines the sequence by the transfinite approximation of the greatest fixed point of the
+      relative derived set. The last three declarations are the recursion given here.
+    checked: 2026-12-22
+
+prop:cantor-bendixson-derivatives:
+  - decl: [CantorBendixson.iteratedDerivedSet_antitone, CantorBendixson.iteratedDerivedSet_mono, CantorBendixson.isClosed_iteratedDerivedSet, CantorBendixson.iteratedDerivedSet_constant_iff_preperfect, CantorBendixson.mem_fixedPoints_of_iteratedDerivedSet_succ_eq, CantorBendixson.iteratedDerivedSet_mem_fixedPoints]
+    match: same
+    note: >-
+      The first two declarations are item (1), one is item (2), one is item (3) and two are item (4).
+      The second claim of item (2) is contained in the link of Proposition~\ref{prop:derived-sets}.
+    checked: 2026-12-22
+
+def:perfect-kernel:
+  - decl: [CantorBendixson.perfectKernel, CantorBendixson.perfectKernel_eq_iteratedDerivedSet_of_mem_fixedPoints]
+    match: definition
+    note: >-
+      Mathlib has no name for the rank.
+    checked: 2026-12-22
+
+thm:perfect-kernel:
+  - decl: [CantorBendixson.perfectKernel_subset, CantorBendixson.perfectKernel_mono, CantorBendixson.perfectKernel_idem, CantorBendixson.perfectKernel_empty, CantorBendixson.isClosed_perfectKernel, CantorBendixson.perfect_perfectKernel, Perfect.subset_perfectKernel]
+    match: partial
+    note: >-
+      Mathlib states the maximality for perfect sets, and that the perfect kernel is perfect and equal
+      to its own perfect kernel for closed sets.
+    checked: 2026-12-22
+
+# Additions to 05-perfect-sets.
+
+lem:binary-expansions:
+  - decl: [Real.fromBinary, Real.fromBinary_continuous, Real.fromBinary_surjective, cantorToHilbert, cantorToHilbert_continuous, cantorToHilbert_surjective]
+    match: same
+    checked: 2026-12-22
+
+thm:hausdorff-alexandroff:
+  - decl: [exists_nat_bool_continuous_surjective_of_compact, exists_retractionCantorSet]
+    match: same
+    note: >-
+      Mathlib states the theorem for a nonempty compact metric space. The second declaration is the
+      retraction onto a closed subset that the proof uses.
     checked: 2026-12-22

@@ -166,7 +166,7 @@ idempotent and a direct summand of ${}_RR$.
 :::{prf:example}
 :label: ex-radicals
 
-The radicals of some rings are as follows).
+The radicals of some rings are as follows.
 
 1. The ring $\mathbb{Z}$ is J-semisimple, and so is every simple ring.
 1. If $k$ is a division ring and $R$ is the ring of upper triangular

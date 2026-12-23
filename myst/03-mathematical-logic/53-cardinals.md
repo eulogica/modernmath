@@ -4,7 +4,7 @@
 A cardinal measures the size of a set: two sets have the same cardinality when there is a
 bijection between them. As every set can be well-ordered, every set is in bijection with an
 ordinal, and the cardinality of a set is the least such ordinal. Cardinals are therefore certain
-ordinals, and they are compared as ordinals; the Schröder– Bernstein theorem says that this
+ordinals, and they are compared as ordinals; the Schröder–Bernstein theorem says that this
 comparison is the one given by injective functions. This entry proves that theorem without the
 axiom of choice ({prf:ref}`thm-schroeder-bernstein`), defines cardinality
 ({prf:ref}`def-cardinality` and {prf:ref}`prop-cardinality-basic`), shows that the cardinals are

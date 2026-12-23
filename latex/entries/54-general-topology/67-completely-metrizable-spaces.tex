@@ -1,0 +1,128 @@
+\section{Completely metrizable spaces}\label{sec:completely-metrizable-spaces}
+
+A complete metric and an incomplete metric can have the same topology. The property that depends only on the topology is that there is some compatible complete metric. Such spaces are called completely metrizable, and Polish if they are also separable (Definition~\ref{def:polish-space}). Completely metrizable spaces are Baire spaces
+(Theorem~\ref{thm:baire-category}). This entry treats the corresponding property for pseudometrics (Definition~\ref{def:completely-pseudometrizable}), the operations under which complete metrizability is stable (Proposition~\ref{prop:completely-metrizable-permanence}), and the constructions for open sets and for $G_\delta$ sets
+(Proposition~\ref{prop:complete-metric-open-set} and Lemma~\ref{lem:gdelta-closed-embedding}) that are used for Theorem~\ref{thm:gdelta-polish}.
+
+\begin{definition}[Completely pseudometrizable space]\label{def:completely-pseudometrizable}
+\uses{def:metrizable-space, def:cauchy-sequence, def:polish-space, def:metric-space}
+\source{\cite[Section~4.3, p.~268]{Engelking1989}}
+A topological space $X$ is \emph{completely pseudometrizable} if there is a compatible pseudometric on $X$ for which $X$ is complete. It is completely metrizable (Definition~\ref{def:polish-space}) if there is such a metric.
+\end{definition}
+
+\begin{proposition}[Completely pseudometrizable spaces]\label{prop:completely-pseudometrizable}
+\uses{def:completely-pseudometrizable, def:t0-t1-spaces, def:uniform-structure, def:filter-convergence}
+Let $X$ be a topological space.
+\begin{enumerate}
+\item $X$ is completely metrizable if and only if it is a completely pseudometrizable $T_0$ space.
+\item $X$ is completely pseudometrizable if and only if its topology is the topology of a uniformity with the following two properties. It has a countable fundamental system of entourages, and every proper filter $\mathcal{F}$ on $X$ converges if for every entourage $V$ there is $A\in\mathcal{F}$ with $A\times A\subseteq V$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:metrizable-spaces, thm:metrizable-uniformity, thm:complete-criteria}
+(1) follows from Proposition~\ref{prop:metrizable-spaces}(1).
+
+(2) By Theorem~\ref{thm:metrizable-uniformity} the uniformities with a countable fundamental system of entourages are the uniformities of pseudometrics. For the uniformity of a pseudometric $d$, the condition on $\mathcal{F}$ says that $\mathcal{F}$ contains a set of diameter less than $\varepsilon$ for every $\varepsilon>0$. So by Theorem~\ref{thm:complete-criteria} the
+second property holds if and only if $X$ is complete for $d$.
+\end{proof}
+
+\begin{proposition}[Permanence of complete metrizability]\label{prop:completely-metrizable-permanence}
+\uses{def:completely-pseudometrizable, def:open-closed-embedding, def:product-topology, def:sum-topology}
+\source{\cite[Theorem~4.3.11]{Engelking1989}; \cite[Theorem~4.3.12]{Engelking1989};
+  \cite[Section~4.3, p.~270]{Engelking1989}}
+\begin{enumerate}
+\item If there is a closed embedding of $X$ into a completely metrizable space, then $X$ is completely metrizable. In particular closed subspaces of completely metrizable spaces are completely metrizable.
+\item The product of a countable family of completely metrizable spaces is completely metrizable.
+\item The sum of a family of completely metrizable spaces is completely metrizable.
+\end{enumerate}
+The same is true for completely pseudometrizable spaces.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:induced-pseudometric, prop:complete-subspaces, def:countable-product-metric, prop:countable-product-metric, prop:extended-pseudometrics, prop:completely-pseudometrizable, prop:metric-identification, prop:metrizable-permanence, prop:metric-convergence, thm:separation-quotient}
+(1) Let $f\colon X\to Y$ be a closed embedding and $d$ a compatible complete pseudometric on $Y$. Then $(x,x')\mapsto d(f(x),f(x'))$ is a compatible pseudometric on $X$ (Proposition~\ref{prop:induced-pseudometric}(2)), and $f$ is an isometry onto the closed set $f(X)$, which is complete by Proposition~\ref{prop:complete-subspaces}(1).
+
+(2) Let first $(X_i,d_i)_{i\in I}$ be a countable family of complete metric spaces, and let $d$ be the metric of Definition~\ref{def:countable-product-metric} on the product. By Proposition~\ref{prop:countable-product-metric} it is compatible, and for a Cauchy sequence $(x^{(n)})$ for $d$ every sequence $(x^{(n)}_i)_n$ is a Cauchy sequence for $d_i$. So all of these
+sequences converge, and $(x^{(n)})$ converges in the product. If the $d_i$ are complete pseudometrics, the separation quotients $Y_i$ of the $X_i$ are complete metric spaces by Proposition~\ref{prop:metric-identification}, and $\prod_iY_i$ has a compatible complete metric $d$. The map $\pi\colon\prod_iX_i\to\prod_iY_i$ is surjective, and
+inducing by the proof of Proposition~\ref{prop:metrizable-permanence}(2). So $(x,x')\mapsto d(\pi(x),\pi(x'))$ is a compatible pseudometric, and it is complete because $\pi$ is surjective.
+
+(3) Let $(X_i,d_i)_{i\in I}$ be complete pseudometric spaces. The pseudometric on the sum that is equal to $\min(1,d_i)$ on $X_i$, and equal to $1$ at pairs of points of different summands, is compatible by Proposition~\ref{prop:extended-pseudometrics}. From some index on, all terms of a Cauchy sequence lie in one $X_i$, and form a Cauchy sequence for $d_i$ there. If all $d_i$ are
+metrics, so is the pseudometric on the sum.
+\end{proof}
+
+\begin{proposition}[A complete metric on an open set]\label{prop:complete-metric-open-set}
+\uses{def:completely-pseudometrizable, def:distance-to-set, def:metric-space, def:metric-topology, def:subspace}
+Let $X$ be a metric space with metric $d$ and $U\subseteq X$ an open set with $U\ne X$. For $x,y\in U$ let
+\[
+d'(x,y)=d(x,y)+\left|\frac1{d(x,X\setminus U)}-\frac1{d(y,X\setminus U)}\right|.
+\]
+This is a metric on $U$ with $d\le d'$, and its topology is the subspace topology. If $X$ is complete, then $U$ is complete for $d'$. In particular open subspaces of completely metrizable spaces are completely metrizable.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:distance-to-set, prop:metric-convergence}
+By Proposition~\ref{prop:distance-to-set} the function $\varphi(x)=1/d(x,X\setminus U)$ is defined and continuous on $U$. Clearly $d'$ is a metric with $d\le d'$. For a sequence $(x_n)$ and a point $x$ in $U$ we have $d(x_n,x)\to0$ if and only if $d'(x_n,x)\to0$, because $\varphi$ is continuous. So the two metrics have the same topology on $U$
+(Proposition~\ref{prop:metric-convergence}(5)).
+
+Let $X$ be complete and let $(x_n)$ be a Cauchy sequence for $d'$. It is a Cauchy sequence for $d$ and converges to a point $x\in X$. The numbers $\varphi(x_n)$ form a Cauchy sequence too, and so there is $M>0$ with $\varphi(x_n)\le M$ for all $n$. Then $d(x_n,X\setminus U)\ge\frac1M$ for all $n$, and $d(x,X\setminus U)\ge\frac1M$ by continuity. Hence $x\in U$, and
+$(x_n)$ converges to $x$ for $d'$.
+\end{proof}
+
+\begin{lemma}[$G_\delta$ sets as closed subspaces]\label{lem:gdelta-closed-embedding}
+\uses{def:distance-to-set, def:open-closed-embedding, def:product-topology, def:metric-space, def:subspace}
+\source{\cite[Lemma~4.3.22]{Engelking1989}}
+Let $X$ be a metric space, $(U_i)_{i\in I}$ a family of open subsets of $X$ and $G=\bigcap_{i\in I}U_i$. For $x\in G$ let $h_i(x)=1/d(x,X\setminus U_i)$ if $U_i\ne X$, and $h_i(x)=0$ if $U_i=X$. The map
+\[
+G\to X\times[0,\infty)^I,\qquad x\mapsto\bigl(x,(h_i(x))_{i\in I}\bigr)
+\]
+is a closed embedding.
+\end{lemma}
+
+\begin{proof}
+\uses{prop:distance-to-set, prop:open-closed-embeddings}
+By Proposition~\ref{prop:distance-to-set} the functions $h_i$ are defined and continuous on $G$, and so the map is continuous. The projection to $X$ is an inverse of it, and hence the map is an embedding. Its image is the set of all $(x,t)$ with $t_i\,d(x,X\setminus U_i)=1$ for all $i$ with $U_i\ne X$, and $t_i=0$ for all $i$ with $U_i=X$. In fact, if
+$(x,t)$ has these properties, then $d(x,X\setminus U_i)>0$ and $x\in U_i$ for all $i$ with $U_i\ne X$, so $x\in G$ and $t_i=h_i(x)$ for all $i$. The image is closed, because the conditions are equations between continuous functions with values in $\mathbb{R}$.
+\end{proof}
+
+\begin{proposition}[Irrational numbers]\label{prop:irrational-numbers-gdelta}
+\uses{def:gdelta, def:dense, def:baire-property}
+The set of irrational numbers is a dense $G_\delta$ subset of $\mathbb{R}$. In particular it is comeagre.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:baire-category, prop:comeagre}
+The set is the intersection of the countably many dense open sets $\mathbb{R}\setminus\{q\}$ with $q\in\mathbb{Q}$. So it is a $G_\delta$ set, and it is dense by Theorem~\ref{thm:baire-category}. Dense $G_\delta$ sets are comeagre by Proposition~\ref{prop:comeagre}(2).
+\end{proof}
+
+\begin{example}\label{ex:completely-metrizable-spaces}
+\uses{def:completely-pseudometrizable, thm:gdelta-polish, prop:completely-metrizable-permanence, prop:complete-metric-open-set, thm:compact-metric-spaces, prop:irrational-numbers-gdelta, def:metric-completion, prop:locally-compact-subspaces}
+\begin{enumerate}
+\item Compact metrizable spaces are completely metrizable, because every compatible metric is complete (Theorem~\ref{thm:compact-metric-spaces}). Discrete spaces are completely metrizable, and indiscrete spaces are completely pseudometrizable.
+\item The irrational numbers form a Polish space, by Proposition~\ref{prop:irrational-numbers-gdelta} and Theorem~\ref{thm:gdelta-polish}, although their usual metric is not complete.
+\item The space $\mathbb{Q}$ is not completely metrizable. Otherwise $\mathbb{Q}$ would be a $G_\delta$ subset of $\mathbb{R}$ by Theorem~\ref{thm:gdelta-polish}. Then the dense sets $\mathbb{Q}$ and $\mathbb{R}\setminus\mathbb{Q}$ would both be comeagre, and so would be their intersection. But the empty set is not comeagre in the Baire space $\mathbb{R}$.
+\item Locally compact metrizable spaces are completely metrizable. Let $X$ be such a space and $\widehat{X}$ its completion for a compatible metric (Definition~\ref{def:metric-completion}). The set $X$ is locally closed in $\widehat{X}$ by Proposition~\ref{prop:locally-compact-subspaces}, that is, open in its closure $\widehat{X}$. So Proposition~\ref{prop:complete-metric-open-set} applies.
+\end{enumerate}
+\end{example}
+
+\history
+
+Fréchet defined complete metric spaces in 1906 \cite{Frechet1906}, and Hausdorff developed their theory in 1914, with the completion of a
+metric space \cite{Hausdorff1914}. The histories of these two notions are in Sections~\ref{sec:complete-metric-spaces}
+and~\ref{sec:metric-completion}. That completeness belongs to the metric, while the existence of a complete metric belongs to the topology, became
+important when it was asked which subspaces of a complete space are homeomorphic to a complete space. Alexandroff gave the answer
+for separable spaces in 1924: they are the $G_\delta$ subsets \cite{Alexandroff1924Premiere}. Hausdorff extended it to all metric spaces, with a simpler
+proof, in the same year \cite{Hausdorff1924}. This is Theorem~\ref{thm:gdelta-polish}, whose history is told in Section~\ref{sec:polish-spaces}.
+\v{C}ech showed in 1937 that a metrizable space is completely metrizable if and only if it is a $G_\delta$ subset of its largest
+compactification \cite{Cech1937}, \cite[Theorem~4.3.26]{Engelking1989}.
+
+The idea of Lemma~\ref{lem:gdelta-closed-embedding}, to embed a $G_\delta$ set as a closed subspace of a product by means of the distances to the
+complements of the open sets, is in Kuratowski's book on topology of 1933 \cite[Lemma~4.3.22 and notes to Section~4.3]{Engelking1989}. The example of the
+rational numbers rests on the category theorem of Baire, whose history is in Section~\ref{sec:baire-category}.
+
+The text follows Section~4.3 of Engelking's book \cite{Engelking1989}, which treats metrics; the statements on pseudometrics are obtained from
+those with the separation quotient.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files \texttt{Topology/Metrizable/CompletelyMetrizable.lean} by Etienne Marion, \texttt{Topology/MetricSpace/Polish.lean} by Sébastien Gouëzel and Justin Palumbo and \texttt{Topology/Instances/Irrational.lean} by Yury Kudryashov.

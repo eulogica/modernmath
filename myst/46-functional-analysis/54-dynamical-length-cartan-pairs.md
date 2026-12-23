@@ -5493,7 +5493,7 @@ associated Cartan pairs also on the exceptional sheet.
 
 The conclusions of {prf:ref}`thm-la-dlc-categorical-invariance` hold for locally
 compact Polish ample groupoids that are Morita equivalent, Kakutani equivalent or
-weakly Kakutani equivalent).
+weakly Kakutani equivalent.
 :::
 
 :::{prf:proof}

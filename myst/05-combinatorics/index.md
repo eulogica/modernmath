@@ -1,19 +1,21 @@
 ---
-description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with Kőnig's infinity lemma for graphs, ordered sets, trees and sequences of finite sets."
 ---
 
 (sec-about-combinatorics)=
 # Combinatorics
 
 This area of [ModernMath](#sec-modernmath) is the area 05-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
-with L.
+Mathematics Subject Classification. Its entries treat, in the sub-area 05Cxx Graph theory,
+[Kőnig's infinity lemma](#sec-koenig-infinity-lemma) for graphs, ordered
+sets, trees and sequences of finite sets. Permanent tags assigned in this area begin with L.
 
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/05-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects. Trees on which groups act are treated in
+[groups acting on trees](#sec-groups-acting-on-trees), in the area of group theory, and trees of
+finite sequences in [sequence spaces](#sec-sequence-spaces), in the area of general topology.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +23,15 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+The entry of this area is on infinite graphs. Dénes Kőnig introduced them in 1916, in a paper on
+graphs and their applications to determinants and to set theory {cite:p}`Koenig1916`. The
+infinity lemma, which passes from the finite to the infinite, appeared in a paper of 1926
+{cite:p}`Koenig1926` and is the subject of one of 1927, which applies it to covering theorems,
+to the colouring of infinite maps, to lines of descent and to games such as chess
+{cite:p}`Koenig1927`. Its history is told in [](#sec-koenig-infinity-lemma).
 
 % formalisation-note
 

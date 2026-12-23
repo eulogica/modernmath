@@ -16,7 +16,7 @@ by sequences and by norm-attaining functionals.
 A Banach space $X$ is *reflexive* if the canonical embedding
 $J\colon X\to X^{**}$ is surjective. It is
 essential to use $J$ here: there is a non-reflexive Banach space
-that is isometrically isomorphic to its bidual); see also
+that is isometrically isomorphic to its bidual; see also
 {prf:ref}`ex-james-space`.
 :::
 
@@ -86,14 +86,14 @@ the closed unit ball.
 
 The second statement follows from the first applied to the unit ball, by
 {prf:ref}`thm-kakutani`. For complex scalars one applies the theorem to the underlying real
-space, whose continuous linear functionals are the real parts of the elements of $X^*$).
+space, whose continuous linear functionals are the real parts of the elements of $X^*$.
 
 % history
 
 Hahn introduced the spaces that are equal to their bidual in 1927, under the name of regular
 spaces {cite:p}`Hahn1927`. The name reflexive is due to Lorch and dates from 1939
 {cite:p}`Lorch1939`. Pettis proved in 1938 that a Banach space is reflexive if and only if its
-dual is {cite}`Pettis1938Regular`. James showed in 1951 that a Banach space may be isometric
+dual is {cite:p}`Pettis1938Regular`. James showed in 1951 that a Banach space may be isometric
 with its bidual without being reflexive {cite:p}`James1951`; see also Section 3.5, Remark 14 of
 {cite}`Brezis2011`.
 

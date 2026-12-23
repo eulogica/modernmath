@@ -8,7 +8,7 @@ languages has several descriptions, which this entry proves equivalent: by deter
 automata, by automata that may choose between several moves or move without reading
 ({prf:ref}`thm-subset-construction`), by regular expressions
 ({prf:ref}`thm-kleene-regular-languages`), and by the finiteness of a set of left quotients, the
-Myhill– Nerode theorem ({prf:ref}`thm-myhill-nerode`). The entry begins with words, languages
+Myhill–Nerode theorem ({prf:ref}`thm-myhill-nerode`). The entry begins with words, languages
 and the Kleene star ({prf:ref}`def-formal-language`, {prf:ref}`prop-language-operations` and
 {prf:ref}`thm-arden-lemma`). It then treats deterministic automata and their runs
 ({prf:ref}`def-finite-automaton` and {prf:ref}`prop-automaton-runs`), the pumping lemma

@@ -3644,7 +3644,7 @@ $\boldsymbol\Sigma^0_2$ in $Y$.
 :::
 
 :::{prf:proof}
-By the Ovsepian– Pełczyński theorem, $Y$ has a
+By the Ovsepian–Pełczyński theorem, $Y$ has a
 bounded biorthogonal system $(y_n,y_n^*)_{n\geq1}$ such that the span of the $y_n$ is
 dense; normalise so that $\|y_n\|=1$. Put $S(a)=\sum_{n\geq1}2^{-n}a_ny_n$ for
 $a\in\ell^2$. This series of rank-one operators converges absolutely in norm, so $S$

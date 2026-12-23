@@ -517,14 +517,16 @@ enumerable set is exponential Diophantine {cite:p}`DavisPutnamRobinson1961`. The
 {cite:p}`Matiyasevich1970` and proved in full in Theorem 2, p. 23 of {cite}`Matijasevic1971`.
 The theorem that the enumerable sets are the Diophantine ones is often named after all four.
 
-Matiyasevich lets the variables range over the positive integers. The proof has a structure
+Matiyasevich lets the variables range over the positive integers. The full proof has a structure
 similar to that of the text. It first shows, with the Fibonacci numbers $\varphi_n$ and the
 solutions of the equations $x^2-mxy+y^2=1$, that the relation $v=\varphi_{2u}$ is Diophantine;
-then that the graphs of sequences defined by a linear recurrence are Diophantine, and notes that
-the sequences of the solutions of the Pell equation are of this kind (Theorem 3 and p. 26 of
-{cite}`Matijasevic1971`). An account of the whole solution by Davis uses the Pell equation from
-the beginning {cite:p}`Davis1973`. The proof in the text is that of Davis, in the form in which
-Carneiro formalised it {cite:p}`Carneiro2018`.
+as this relation has exponential growth, this completes the proof already in the announcement
+(pp. 279 and 282 of {cite}`Matiyasevich1970`). It then shows that the graphs of sequences
+defined by a linear recurrence are Diophantine, and notes that the sequences of the solutions of
+the Pell equation are of this kind (Theorem 3 and p. 26 of {cite}`Matijasevic1971`). An account
+of the whole solution by Davis uses the Pell equation from the beginning {cite:p}`Davis1973`.
+The proof in the text is that of Davis, in the form in which Carneiro formalised it
+{cite:p}`Carneiro2018`.
 
 The definition of Diophantine sets, and the consequences drawn in
 {prf:ref}`rem-enumerable-diophantine`, are also in Downey's book (Definition 4.3.7 and Theorems

@@ -1011,7 +1011,10 @@ Knaster published in 1928 theorems on monotone functions whose arguments and val
 and generalised with them a result of Tarski {cite:p}`Knaster1928`. Tarski proved in 1955 that
 the fixed points of a monotone map of a complete lattice into itself form a nonempty complete
 lattice {cite:p}`Tarski1955`. In 1979 Cousot and Cousot gave a constructive proof of Tarski's
-theorem by means of transfinite iterations {cite:p}`CousotCousot1979`.
+theorem by means of transfinite iterations {cite:p}`CousotCousot1979`. The iterates are defined
+there by the equations of {prf:ref}`thm-fixed-points-iteration`(1) for successor and limit
+ordinals (Definition 2.1, p. 44 of {cite}`CousotCousot1979`), and part (4) of the theorem is a
+corollary (Corollary 3.3, p. 47 of {cite}`CousotCousot1979`).
 
 The text follows Pohlers's book {cite:p}`Pohlers2009` for derivatives, principal ordinals and
 the Veblen functions, and Jech's book {cite:p}`Jech2003` for the fixed points of a single normal

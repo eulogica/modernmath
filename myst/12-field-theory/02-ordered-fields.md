@@ -3,7 +3,7 @@
 
 An ordering of a field is determined by its positive cone, and every cone, a set closed under
 sums and products and containing all squares, lies in the positive cone of an ordering unless it
-contains $-1$. This gives the Artin– Schreier theorem: a field can be ordered if and only if
+contains $-1$. This gives the Artin–Schreier theorem: a field can be ordered if and only if
 $-1$ is not a sum of squares, and the sums of squares are exactly the elements positive in every
 ordering.
 

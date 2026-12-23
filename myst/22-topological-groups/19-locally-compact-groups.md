@@ -35,7 +35,7 @@ Let $G$ be a topological group and $C,K$ closed subsets of $G$.
 1. If $K$ is a compact normal subgroup, the projection $G\to G/K$ is a
    closed map, and if moreover $G/K$ is compact, then $G$ is compact.
    More generally, if $G$ is Hausdorff and $K$ is a compact subgroup, then
-   $G$ is compact (respectively, locally compact) if and only if $G/K$ is).
+   $G$ is compact (respectively, locally compact) if and only if $G/K$ is.
 
 :::
 

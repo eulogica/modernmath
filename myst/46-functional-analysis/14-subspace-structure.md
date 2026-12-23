@@ -24,7 +24,7 @@ every subspace of a space with the Schur property contains $\ell^1$. A space wit
 contains no copy of $\ell^1$; the converse fails for separable spaces, as the James tree space
 shows. A separable space contains no copy of $\ell^1$ if and only if every element of its bidual
 is the weak\* limit of a sequence in the space. The last two statements are given here without
-proof).
+proof.
 
 :::{prf:theorem} Tsirelson's space
 :label: thm-tsirelson
@@ -61,8 +61,8 @@ infinite-dimensional closed subspaces with bounded projections, and
 :::{prf:theorem} Gowers–Maurey theorem
 :label: thm-gowers-maurey
 
-There are Banach spaces containing no unconditional basic sequence, and many of them are hereditarily indecomposable). A hereditarily indecomposable space is
-not isomorphic to any proper subspace of itself).
+There are Banach spaces containing no unconditional basic sequence, and many of them are hereditarily indecomposable. A hereditarily indecomposable space is
+not isomorphic to any proper subspace of itself.
 :::
 
 :::{prf:theorem} A space not isomorphic to its hyperplanes

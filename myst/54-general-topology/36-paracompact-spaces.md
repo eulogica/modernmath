@@ -217,7 +217,7 @@ $F=X$ is a locally finite open refinement of $(U_i)$. The last assertion follows
 % history
 
 Dieudonné introduced paracompact spaces in 1944, as a generalisation of compact spaces that
-contains most spaces in use {cite}`Dieudonne1944`. A paracompact space was there a Hausdorff
+contains most spaces in use {cite:p}`Dieudonne1944`. A paracompact space was there a Hausdorff
 space in which every open cover has a locally finite open refinement. Locally finite covers had
 been used by Weil in 1937, for locally compact spaces and with a more restrictive definition (p.
 34 of {cite}`Weil1937`; no. 1 of {cite}`Dieudonne1944`). The paper contains the main results of

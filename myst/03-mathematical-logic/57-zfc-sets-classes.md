@@ -21,14 +21,14 @@ members up to equivalence ({prf:ref}`def-extensional-equivalence` and
 {prf:ref}`prop-pre-set-equivalence`). The equivalence classes form a structure
 $M_\kappa$ ({prf:ref}`def-zfc-set-model`), which is isomorphic to $V_\kappa$
 ({prf:ref}`thm-pre-set-collapse` and {prf:ref}`cor-model-collapse`) and satisfies the
-axioms of Zermelo– Fraenkel set theory with choice ({prf:ref}`thm-zfc-axioms-model` and
+axioms of Zermelo–Fraenkel set theory with choice ({prf:ref}`thm-zfc-axioms-model` and
 {prf:ref}`cor-inaccessible-zfc`). The same construction gives a model of set theory in Lean's
 type theory ( {prf:ref}`rem-zfset-mathlib`). The entry ends with the
 classes over $V_\kappa$ ({prf:ref}`thm-classes-over-v-kappa`) and with a finite variant of
 the construction, the hereditarily finite lists with atoms
 ({prf:ref}`prop-hereditarily-finite-lists` and {prf:ref}`prop-lists-v-omega`).
 
-The axioms are those of Zermelo– Fraenkel set theory with the axiom of choice, ZFC:
+The axioms are those of Zermelo–Fraenkel set theory with the axiom of choice, ZFC:
 extensionality, pairing, separation, union, power set, infinity, replacement, regularity and
 choice. A class is a collection of sets that is defined by a property, possibly with sets as
 parameters. The power set of $x$ is denoted by $\mathcal{P}(x)$, and $\bigcup x$ is the union of
@@ -1006,7 +1006,11 @@ of {cite}`Enderton1977`).
 The model $M_\kappa$ follows the construction of the type `ZFSet` of sets in Mathlib
 ({prf:ref}`rem-zfset-mathlib`). The cardinality of the type of all ordinals of a universe, which
 describes the small types in that remark, is called `Cardinal.univ`; that it is inaccessible in
-a higher universe is the theorem `Cardinal.IsInaccessible.univ`. In Mathlib an ordinal is an
+a higher universe is the theorem `Cardinal.IsInaccessible.univ`. The class `ZFSet.Definable`,
+which appears in Mathlib's statement of {prf:ref}`thm-zfc-axioms-model`(4), says that a function
+of sets is induced by a function of pre-sets. By the axiom of choice this holds for every
+function (`Classical.allZFSetDefinable`), so it is no restriction on $F$; in particular it does
+not mean that $F$ is defined by a formula. In Mathlib an ordinal is an
 isomorphism class of well-ordered types ({prf:ref}`prop-ordinals-order-types`), and the
 hereditarily finite lists serve to decide the equivalence and the membership of finite sets.
 

@@ -38,7 +38,7 @@ A semiring $R$ is *additively idempotent* if $r+r=r$ for all $r$, which
 holds if and only if $1+1=1$; it is *zerosumfree* if $r+r'=0$ implies
 $r=r'=0$, and *simple* if $1+r=1$ for all $r$. An element $a$ is *cancellable* if
 $a+b=a+c$ implies $b=c$, and $R$ is *cancellative* if all its elements
-are).
+are.
 :::
 
 :::{prf:proposition}

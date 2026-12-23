@@ -571,9 +571,15 @@ comparison of structures with constants for all elements, which is the content o
 {prf:ref}`lem-elementary-diagram`, and both Löwenheim–Skolem theorems in the form for elementary
 substructures and extensions that is given here (Theorems 1.9, 1.10, 1.11, 2.1 and 2.2 of
 {cite}`TarskiVaught1957`). It proves the downward theorem by closing a set under witnesses for
-formulas, without Skolem functions. The first two parts of
-{prf:ref}`ex-elementary-substructures` are also there; the criterion by automorphisms is due to
-Vaught (p. 91 and Theorem 3.1 of {cite}`TarskiVaught1957`).
+formulas, without Skolem functions. The results are written out for structures with one ternary
+relation (p. 84 of {cite}`TarskiVaught1957`), and the theorem on unions is stated for nonempty
+families in which any two structures have a common elementary extension that belongs to the
+family (Theorem 1.9, p. 86 of {cite}`TarskiVaught1957`). Both Löwenheim–Skolem theorems extend
+with the same proofs to structures with at most countably many relations. The authors add that
+the downward theorem holds for larger languages of cardinality at most $\kappa$, and that they
+do not know this for the upward theorem in every case (p. 95 of {cite}`TarskiVaught1957`). The
+first two parts of {prf:ref}`ex-elementary-substructures` are also there; the criterion by
+automorphisms is due to Vaught (p. 91 and Theorem 3.1 of {cite}`TarskiVaught1957`).
 
 The text follows Hodges {cite:p}`Hodges1993`, in particular in the use of Skolem functions, and
 the second chapter of Tent and Ziegler {cite:p}`TentZiegler2012`; Marker's book treats the same

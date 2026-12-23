@@ -24,7 +24,7 @@ $$
 $$
 is an initial segment of the Borel equivalence relations on nonempty Polish
 spaces under $\leq_B$, and every such relation not in this list lies above
-$\mathrm{id}(2^{\mathbb{N}})$).
+$\mathrm{id}(2^{\mathbb{N}})$.
 :::
 
 :::{prf:proof}

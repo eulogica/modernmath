@@ -72,7 +72,7 @@ $Y\cong X\oplus X\oplus F\cong X\oplus Y$, so $X\cong Y$.
 The spaces $c_0$ and $\ell^p$, $1\leq p<\infty$, are prime: every
 infinite-dimensional complemented subspace of one of them is isomorphic to the
 whole space. The space
-$\ell^\infty$ is also prime).
+$\ell^\infty$ is also prime.
 :::
 
 :::{prf:proposition} $\ell^1$
@@ -136,7 +136,7 @@ at most $2$ if the subspace is isometric to $c_0$.
 :::{prf:remark}
 :label: rem-complemented-subspace-problem
 
-By the Lindenstrauss– Tzafriri theorem, a Banach space in which every
+By the Lindenstrauss–Tzafriri theorem, a Banach space in which every
 closed subspace is complemented is isomorphic to a Hilbert space; compare
 {prf:ref}`ex-complemented-subspaces` and
 {prf:ref}`rem-hilbert-characterisations`. In $\ell^1$ there are

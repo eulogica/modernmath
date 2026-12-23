@@ -12,7 +12,7 @@ with double centralisers; simple rings in general can be far from artinian.
 :label: def-semisimple-ring
 
 A ring $R$ is *left semisimple* if the left regular module ${}_RR$ is
-semisimple, and *right semisimple* if $R_R$ is). A ring is *semisimple* if it is left
+semisimple, and *right semisimple* if $R_R$ is. A ring is *semisimple* if it is left
 semisimple; for the equivalence of the two notions, see also
 {prf:ref}`cor-left-right-semisimple`.
 :::
@@ -64,7 +64,7 @@ artinian by {prf:ref}`prop-chain-conditions`.
 
 Let $R$ be a ring. Every ideal of the matrix ring $M_n(R)$ has the form
 $M_n(\mathfrak{A})$ for a unique ideal $\mathfrak{A}$ of $R$; in particular
-$M_n(R)$ is simple if $R$ is).
+$M_n(R)$ is simple if $R$ is.
 :::
 
 :::{prf:proof}

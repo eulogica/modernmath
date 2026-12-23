@@ -1583,7 +1583,7 @@ class $D(\Pi^0_2)\setminus\Sigma^0_2$. At a successor base there is
 also a lower fractional symbol $\sigma+\tfrac12-\varepsilon$, selected by an
 additional ambient additive test. The symbols $\tfrac12$ and
 $\varepsilon$ are formal ordered labels, not ordinals or real
-parameters. [](#sec-spr-solecki) defines the scale and length), and gives the exact tests.
+parameters. [](#sec-spr-solecki) defines the scale and length, and gives the exact tests.
 
 For a preliminary algebra, we call the rank pair $(r(A),p(A))$ its
 *frank* and the triple
@@ -2401,7 +2401,7 @@ $b\in B_+$ such that:
 Choose a neighbourhood $W$ of $t$ in $\operatorname{Prim}(B/J)$ on which the
 irreducible dimension is a constant $n$, and pass to the ideal
 $(B/J)^W$ supported on $W$. This ideal is homogeneous; applying
-{prf:ref}`thm-fell-homogeneous`) to it gives a trivialising
+{prf:ref}`thm-fell-homogeneous` to it gives a trivialising
 neighbourhood $V\subseteq W$ of $t$. Choose a rank-one projection
 $p\in M_n$ and $\varphi\in C_c(V)_+$ with $\varphi(t)>0$.
 The section $\varphi\otimes p$ is a positive element of

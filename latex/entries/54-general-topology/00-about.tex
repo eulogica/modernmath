@@ -2,7 +2,7 @@
 
 This area of ModernMath (Section~\ref{sec:modernmath}) is the area 54-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat topological spaces, limits
-and cluster points of filters, the comparison of topologies, subspaces, products, sums and quotient spaces,
+and cluster points of filters, the comparison of topologies, derived sets and discrete subsets, subspaces, products, sums and quotient spaces,
 gluing, continuous maps, homeomorphisms and open and closed maps, strict maps, local
 homeomorphisms, separated maps, extension by continuity, bases, the countability
 axioms and separable spaces, sequential spaces, Lindelöf spaces, the separation axioms,
@@ -12,11 +12,11 @@ paracompact spaces, partitions of unity, compactly generated spaces, the one-poi
 Stone--Čech compactifications, spaces of ultrafilters, connected spaces and
 connected components, totally disconnected and locally connected spaces, path-connected
 spaces, locally constant maps, zero-dimensional
-and extremally disconnected spaces, metric spaces, bounded sets, proper, complete and
+and extremally disconnected spaces, scattered spaces, metric spaces, bounded sets, proper, complete and
 compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, completions,
 thickenings, covering numbers, Hölder maps, the Hausdorff distance and the Vietoris
-topology, gluing of metric spaces, the Gromov--Hausdorff distance, Baire
-category and Baire spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
+topology, gluing of metric spaces, the Gromov--Hausdorff distance, metrizable spaces, Baire
+category and Baire spaces, spaces of sequences and trees, Polish and completely metrizable spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
 in this area begin with J; items that already had a tag keep it.
@@ -28,9 +28,10 @@ with its sub-areas and subjects. \emph{54Axx Generalities in topology} treats
 topological spaces (Section~\ref{sec:topological-spaces}): open and closed sets,
 neighbourhoods, interiors, closures, frontiers and dense sets; limits and cluster
 points of filters (Section~\ref{sec:filter-convergence}), with the description of
-closures by ultrafilters; and the comparison of topologies
+closures by ultrafilters; the comparison of topologies
 (Section~\ref{sec:comparison-of-topologies}): generated topologies and the complete
-lattice of the topologies on a set. \emph{54Bxx Basic constructions in general
+lattice of the topologies on a set; and derived sets, discrete subsets and codiscrete
+sets (Section~\ref{sec:derived-sets}). \emph{54Bxx Basic constructions in general
 topology} treats subspaces and embeddings (Section~\ref{sec:subspaces}), with
 locally closed sets; products and sums (Section~\ref{sec:products-and-sums});
 quotient spaces and quotient maps (Section~\ref{sec:quotient-spaces}), with open
@@ -91,23 +92,26 @@ ultrametric spaces (Section~\ref{sec:ultrametric-spaces}); completions of metric
 (Section~\ref{sec:holder-maps}); the Hausdorff distance of sets
 (Section~\ref{sec:hausdorff-distance}); gluings, sums and direct limits of metric spaces
 (Section~\ref{sec:gluing-metric-spaces}); the Gromov--Hausdorff distance
-(Section~\ref{sec:gromov-hausdorff}); Baire category
+(Section~\ref{sec:gromov-hausdorff}); metrizable spaces
+(Section~\ref{sec:metrizable-spaces}), with Urysohn's metrisation theorem and the
+metrisation of uniformities; Baire category
 (Section~\ref{sec:baire-category}): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; spaces of sequences and trees (Section~\ref{sec:sequence-spaces}): the
 metric of first differences on products of discrete spaces, retractions onto
 their closed sets, metrics on countable products, and trees and their bodies;
 Polish spaces (Section~\ref{sec:polish-spaces}), with the Baire category
-theorem; and the classification of compact metrizable spaces
+theorem; completely metrizable spaces (Section~\ref{sec:completely-metrizable-spaces}); and the classification of compact metrizable spaces
 (Section~\ref{sec:compact-metrizable-classification}), where homeomorphism is a
 complete orbit equivalence relation. \emph{54Fxx Special properties of topological
 spaces} treats zero-dimensional spaces (Section~\ref{sec:zero-dimensional-spaces}), with
 the partitions of compact ones into clopen sets. \emph{54Gxx Peculiar topological spaces}
 treats extremally disconnected spaces (Section~\ref{sec:extremally-disconnected-spaces}),
-which among the compact Hausdorff spaces are the projective ones. \emph{54Hxx Connections of general topology with other structures,
+which among the compact Hausdorff spaces are the projective ones, and scattered spaces with
+the Cantor--Bendixson derivatives (Section~\ref{sec:cantor-bendixson}). \emph{54Hxx Connections of general topology with other structures,
 applications} treats perfect sets (Section~\ref{sec:perfect-sets}), with the
 Cantor--Bendixson theorem, the embedding of the Cantor space into nonempty perfect
-complete metric spaces and the ternary Cantor set;
+complete metric spaces, the ternary Cantor set and the Hausdorff--Alexandroff theorem;
 Baire category and automatic continuity (Section~\ref{sec:automatic-continuity}) for
 Polish groups, with the open mapping theorem for Polish groups; the topology of
 operator images (Section~\ref{sec:operator-image-topology}): their absolute Borel
@@ -152,7 +156,9 @@ an algebraic isomorphism that is also a homeomorphism.
 
 \history
 
-Limit points and closed sets were first studied by Cantor, for sets of points of Euclidean spaces, and perfect sets were defined in 1883 \cite{Cantor1883}. In
+Limit points and closed sets were first studied by Cantor, for sets of points of Euclidean spaces, and perfect sets were defined in 1883 \cite{Cantor1883}. The
+decomposition of a closed set into a perfect and a countable set, with the derived sets iterated along the ordinals, took its final form in the
+same year with a correction by Bendixson \cite{Bendixson1883}. In
 1906 Fr\'echet passed to abstract sets with convergent sequences or with a distance \cite{Frechet1906}. Topological spaces are due to Hausdorff, who
 founded them in 1914 on axioms for the neighbourhoods of points and developed with them the theory of subspaces, continuous maps, countability and connectedness
 \cite{Hausdorff1914}. Kuratowski gave axioms for the closure in 1922 \cite{Kuratowski1922Closure}, and Alexandroff for the open sets in 1925 \cite{Alexandroff1925}.
@@ -166,7 +172,9 @@ Compact spaces, as they are defined here, were found independently by Vietoris i
 completely regular space in 1937, and Dieudonn\'e introduced paracompact spaces in 1944 \cite{Dieudonne1944}.
 
 Osgood in 1897 \cite{Osgood1897} and Baire in 1899 \cite{Baire1899} proved the category theorem for the line and for Euclidean spaces, and Hausdorff proved it for
-complete metric spaces in 1914. Alexandroff described the completely metrizable subspaces in 1924, for separable spaces \cite{Alexandroff1924Premiere}. Banach proved
+complete metric spaces in 1914. Alexandroff described the completely metrizable subspaces in 1924, for separable spaces \cite{Alexandroff1924Premiere}.
+Urysohn determined the metrizable spaces among the compact Hausdorff spaces in 1924, as the second countable ones \cite{Urysohn1924}, and among the second
+countable Hausdorff spaces in a paper of 1925, as the normal ones \cite{Urysohn1925a}; Tychonoff showed that regularity is enough \cite{Tychonoff1926}. Banach proved
 the open mapping theorem for Polish groups in 1931 \cite{Banach1931}, and Pettis proved in 1950 the theorem on sets with the Baire property from which automatic continuity follows \cite{Pettis1950}. Gleason determined the projective compact Hausdorff
 spaces in 1958 \cite{Gleason1958}. Later subjects are the topology of operator images, which Banakh, Dobrowolski and Plichko studied in 2000 \cite{BDP2000} and Lupini
 in a preprint of 2026 that has not been refereed \cite{LupiniOperatorImages2026}, and the complexity of homeomorphism of compact metrizable spaces, which Zielinski
@@ -181,6 +189,9 @@ countability, separation, compactness and compactifications also use Kelley \cit
 Engelking \cite[Chapter~3]{Engelking1989}, and Section~\ref{sec:separated-maps} begins as in the Stacks Project \cite{StacksProject}. The entries on connectedness follow Bourbaki
 \cite[Chapter~I, \S11]{Bourbaki1989}, Hausdorff \cite[Chapter~VII, \S7]{Hausdorff1914}, Willard \cite[Section~27]{Willard1970} and Engelking \cite[Chapter~6]{Engelking1989}, whose
 Section~6.2 is also the source for zero-dimensional spaces. Sections~\ref{sec:metric-spaces}, \ref{sec:bounded-sets-proper-spaces},
-\ref{sec:complete-metric-spaces}, \ref{sec:compact-metric-spaces} and~\ref{sec:metric-completion} follow Chapter~4 of Engelking's book, and Sections~\ref{sec:gluing-metric-spaces}
+\ref{sec:complete-metric-spaces}, \ref{sec:compact-metric-spaces}, \ref{sec:metric-completion}, \ref{sec:metrizable-spaces}
+and~\ref{sec:completely-metrizable-spaces} follow Chapter~4 of Engelking's book, the first of the last two also Chapter~6 of Kelley's,
+and Section~\ref{sec:derived-sets} follows Section~1.3 of Engelking's. Section~\ref{sec:cantor-bendixson} follows Section~6.C of the book of Kechris
+\cite{Kechris1995}. Sections~\ref{sec:gluing-metric-spaces}
 and~\ref{sec:gromov-hausdorff} follow Chapter~I.5 of the book of Bridson and Haefliger \cite{BridsonHaefliger1999}. The meaning of an isomorphism of topological groups is as in Becker and Kechris
 \cite[Section~1.2]{BeckerKechris1996}. Each entry gives its own history.

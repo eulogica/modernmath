@@ -66,6 +66,7 @@ stem	primary	secondary	note
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
 03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	
 03-mathematical-logic/60-hyperreal-numbers	03H05	26E35 12J15	
+05-combinatorics/01-koenig-infinity-lemma	05C63	05C15 03E05 06A07	rays in infinite, locally finite graphs (05C63); colourings of countable graphs (05C15); trees of finite sequences (03E05); the version for ordered sets (06A07)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
@@ -275,6 +276,7 @@ stem	primary	secondary	note
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces
+54-general-topology/68-derived-sets	54A05	54D10 54D30	derived sets, discrete subsets and codiscrete sets (54A05); T1 spaces (54D10) and compact sets (54D30)
 54-general-topology/12-subspaces	54B05		subspaces, embeddings and locally closed sets
 54-general-topology/13-products-and-sums	54B10		product and sum topologies, their open sets, closures and maps
 54-general-topology/14-quotient-spaces	54B15		quotient spaces, quotient maps and open quotient maps
@@ -330,10 +332,13 @@ stem	primary	secondary	note
 54-general-topology/62-hausdorff-distance	54E35	54B20 54E50 54E45	the Hausdorff distance of sets in metric spaces (54E35); spaces of closed and of compact sets (54B20), their completeness (54E50) and compactness (54E45)
 54-general-topology/64-gluing-metric-spaces	54E35	54B17	gluings, sums and direct limits of metric spaces (54E35); adjunction spaces and similar constructions (54B17)
 54-general-topology/65-gromov-hausdorff	54E35	53C23 51F30 54E45 54E50	the Gromov--Hausdorff distance and the space of compact metric spaces (54E35, 53C23); completeness (54E50) and precompactness (54E45)
+54-general-topology/66-metrizable-spaces	54E35	54E15 54D30 54D70	metrizable and pseudometrizable spaces and Urysohn's metrisation theorem (54E35); metrisation of uniformities (54E15); compact metrizable spaces (54D30); second countable spaces (54D70)
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	
+54-general-topology/67-completely-metrizable-spaces	54E50	54E35 54E52	completely metrizable spaces, their open and G-delta subspaces (54E50); the irrational numbers (54E52)
 54-general-topology/04-compact-metrizable-classification	54E45	03E15 54F15	homeomorphism of compact metrizable spaces under Borel reducibility
+54-general-topology/69-cantor-bendixson	54G12	54H05 03E15	scattered spaces (54G12); Cantor--Bendixson derivatives, rank and perfect kernel (54H05, 03E15)
 54-general-topology/05-perfect-sets	54H05	03E15 54E50	perfect sets, the Cantor-Bendixson theorem and Cantor sets, as in descriptive set theory; schemes in complete metric spaces (54E50)
 54-general-topology/06-automatic-continuity	54H11	22A05 54E52	
 54-general-topology/07-operator-image-topology	54H05	57N20 46A04 47A05 47B10	absolute Borel classes of operator images and their universality (54H05); Z-sets, strong universality and absorbing spaces (57N20); operator images of Fréchet spaces (46A04, 47A05); nuclear operators (47B10)

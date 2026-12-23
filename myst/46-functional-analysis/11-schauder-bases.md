@@ -67,7 +67,7 @@ $p_0<p_1<\cdots$; it is basic with basis constant at most that of $(e_n)$.
 Let $(x_n)$ be a basic sequence with basis constant $K$ and $(y_n)$ a sequence
 with $2K\sum_n\|x_n-y_n\|/\|x_n\|=\theta<1$. Then there is an invertible
 operator $T$ of the ambient space with $Tx_n=y_n$; in particular $(y_n)$ is a
-basic sequence equivalent to $(x_n)$, and it is a basis if $(x_n)$ is).
+basic sequence equivalent to $(x_n)$, and it is a basis if $(x_n)$ is.
 :::
 
 :::{prf:theorem} Bessaga–Pełczyński selection principle

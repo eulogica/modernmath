@@ -16,7 +16,7 @@ commutative; *finite* if $p\sim p'\leq p$ implies $p'=p$;
 *infinite* if it is not finite; and *properly infinite* if there
 are mutually orthogonal projections $p_1,p_2\leq p$ with $p\sim p_1$ and
 $p\sim p_2$. A unital C*-algebra is finite, infinite or properly infinite if its
-unit has this property). Abelian projections are finite, and
+unit has this property. Abelian projections are finite, and
 projections equivalent to, or subordinate to, finite (abelian) projections are
 finite (abelian); the finite projections of $B(H)$ are those of finite rank.
 :::

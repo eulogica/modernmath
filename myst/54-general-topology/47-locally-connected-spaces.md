@@ -128,7 +128,7 @@ bounded, closed, connected and “connected im kleinen”: for every point $P$ o
 $\varepsilon>0$ there is $\eta>0$ such that each point of the set at distance less than $\eta$
 from $P$ lies together with $P$ in a closed connected part of the set within distance
 $\varepsilon$ of $P$ {cite:p}`Hahn1914`. Mazurkiewicz had obtained a theorem of this kind
-independently, in papers in Polish from 1913 on {cite}`Mazurkiewicz1913`, and gave a systematic
+independently, in papers in Polish from 1913 on {cite:p}`Mazurkiewicz1913`, and gave a systematic
 account in French in 1920 {cite:p}`Mazurkiewicz1920`. The result is the Hahn–Mazurkiewicz
 theorem.
 

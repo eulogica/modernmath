@@ -10,7 +10,7 @@ extreme point. The sets in which every point has exactly one maximal representin
 simplices. They are characterised by order properties of the space of continuous affine functions, and they include the
 spaces of probability measures on compact spaces.
 
-The first two subsections prove the Choquet– Bishop– de Leeuw theorem. The third one is about
+The first two subsections prove the Choquet–Bishop–de Leeuw theorem. The third one is about
 simplices: Edwards's separation theorem, closed faces and retractions onto them, and inverse
 limits. The last one transfers the representation theorem to spaces of continuous functions on a
 compact space.
@@ -885,7 +885,7 @@ set without extreme points (Example 3.82 and Proposition 4.28 of
 barycentre formula fails is an example of Choquet (Example I.2.10 of {cite}`Alfsen1971`).
 
 The characterisation of simplices by envelopes, {prf:ref}`thm-choquet-meyer`, was published by
-Choquet and Meyer in 1963, after seminar notes of both {cite}`ChoquetMeyer1963`. Edwards proved
+Choquet and Meyer in 1963, after seminar notes of both {cite:p}`ChoquetMeyer1963`. Edwards proved
 {prf:ref}`thm-edwards` in 1965 {cite:p}`Edwards1965`. The weaker interpolation property in
 {prf:ref}`thm-simplex-order` had been shown to characterise simplices by Lindenstrauss in 1964
 and, independently, by Semadeni in 1965 ({cite}`Lindenstrauss1964`; {cite}`Semadeni1965`).

@@ -78,7 +78,7 @@ N:n0=n\}$, which is the set of $n$ with $nn'=n$ for every $n'$. The
 near-ring $N$ is *zero-symmetric* if $N=N_0$ and *constant* if
 $N=N_c$. An element $d$ is
 *distributive* if $d(n+n')=dn+dn'$ for all $n,n'$, and $N$ is
-*distributive* if all its elements are). Thus $M(\Gamma)_0=M_0(\Gamma)$ and
+*distributive* if all its elements are. Thus $M(\Gamma)_0=M_0(\Gamma)$ and
 $M(\Gamma)_c=M_c(\Gamma)$; rings and the near-rings $M_0(\Gamma)$ are
 zero-symmetric, $M_c(\Gamma)$ is constant, and $M(\Gamma)$ and $R[x]$ are
 in general neither.

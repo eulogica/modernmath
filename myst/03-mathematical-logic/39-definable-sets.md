@@ -476,7 +476,9 @@ intersection of these sets over the finitely many $p\in S$ is $A$-definable by
 
 Relations that are defined in a structure by first-order means were first studied by Schröder in
 1895, without a formal language (p. 82 of {cite}`Hodges1993`). The third volume of Schröder's
-lectures on the algebra of logic treats the calculus of relatives {cite:p}`Schroeder1895`.
+lectures on the algebra of logic treats the calculus of relatives. It forms binary relations
+from given ones by intersection, union, complement, composition, the dual of composition, and
+conversion (§3, pp. 29–30 of {cite}`Schroeder1895`).
 
 A mathematical definition of definability was given by Tarski in 1931, for sets of real numbers
 {cite:p}`Tarski1931`. The paper first analyses the notion for a formal language in which there

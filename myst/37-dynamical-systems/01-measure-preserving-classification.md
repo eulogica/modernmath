@@ -36,7 +36,7 @@ shifts of a sofic group are classified up to conjugacy by their sofic entropy.
 
 An ergodic measure-preserving transformation with discrete spectrum is
 classified up to isomorphism by the countable subset of $\mathbb{C}$ formed by
-its eigenvalues; this is the Halmos– von Neumann theorem. Compare the
+its eigenvalues; this is the Halmos–von Neumann theorem. Compare the
 classification of Riemann surfaces by countable subsets of $\mathbb{C}$
 ({prf:ref}`thm-riemann-countable-invariants`): in both cases the invariant is a
 countable set of points rather than a single point.

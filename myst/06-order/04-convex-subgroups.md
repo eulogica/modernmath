@@ -51,7 +51,7 @@ If the order is Archimedean and $C\neq\{1\}$ is a convex subgroup, choose
 $g>1$ in $C$; every $h>1$ satisfies $1<h<g^n$ for some $n$, so $h\in C$. If it
 is not Archimedean, choose $g,h>1$ with $g^n\leq h$ for all $n$; then
 $\{f : g^{-k}<f<g^k \text{ for some } k\}$ is a subgroup, because the order is
-invariant on both sides, it is convex, contains $g$ and does not contain $h$).
+invariant on both sides, it is convex, contains $g$ and does not contain $h$.
 :::
 
 :::{prf:definition} Locally indicable group

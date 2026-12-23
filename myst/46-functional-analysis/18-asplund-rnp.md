@@ -46,7 +46,7 @@ For a real Banach space $E$ the following are equivalent:
    separable.
 1. Reflexive spaces, and more generally spaces whose dual is WCG, are
    Asplund spaces.
-1. For every set $\Gamma$, $c_0(\Gamma)$ is an Asplund space).
+1. For every set $\Gamma$, $c_0(\Gamma)$ is an Asplund space.
 1. For a compact Hausdorff space $K$, $C(K)$ is an Asplund space if and only
    if $K$ is dispersed, that is, every non-empty subset of $K$ has a relatively
    isolated point.
