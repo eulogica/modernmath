@@ -1,0 +1,325 @@
+# Formalisations of statements of the area Number theory (11-XX)
+# (see formal/README.md).
+
+# Batch 6 of the import of combinatorics from Mathlib (issue 313).
+
+# 01 The Cauchy-Davenport theorem
+
+def:sumset:
+  - decl: [Set.mul, Finset.mul]
+    match: definition
+    note: >-
+      The product set is the multiplication of the type of the sets, or of the finite sets, with elements
+      in a type with a multiplication. It is an instance that is used after opening the scope Pointwise.
+      The additive versions are Set.add and Finset.add.
+    checked: 2026-12-23
+
+prop:sumset-size:
+  - decl: [Finset.card_mul_le, Finset.card_le_card_mul_left, Finset.card_le_card_mul_right]
+    match: general
+    note: >-
+      The operation need not be associative. The second declaration needs only the cancellation on the
+      left, and the third one only the cancellation on the right.
+    checked: 2026-12-23
+
+def:minimal-order:
+  - decl: Monoid.minOrder
+    match: definition
+    note: >-
+      The minimal order is defined for every monoid, as an element of ℕ∞.
+    checked: 2026-12-23
+
+prop:minimal-order:
+  - decl: [Monoid.le_minOrder_iff_forall_subgroup, Monoid.minOrder_le_natCard, Monoid.minOrder_eq_top, Monoid.minOrder_eq_top_iff, ZMod.minOrder, ZMod.minOrder_of_prime]
+    match: partial
+    note: >-
+      The first declaration says that the minimal order is the greatest lower bound for the numbers of
+      elements of the nontrivial finite subgroups, which is (1). For (2), the class IsMulTorsionFree says
+      that the map x ↦ xⁿ is injective for every n ≠ 0. This is equivalent to being torsion-free for
+      commutative groups, and stronger for other groups. The last two declarations are (3), for the
+      additive group ℤ/nℤ.
+    checked: 2026-12-23
+
+lem:sumset-transform:
+  - decl: [Finset.mulETransformLeft, Finset.mulETransformRight, Finset.mulETransformLeft.fst_mul_snd_subset, Finset.mulETransformRight.fst_mul_snd_subset, Finset.mulETransformLeft.card, Finset.mulETransformRight.card]
+    match: same
+    note: >-
+      The two pairs of sets are the values of mulETransformLeft e and mulETransformRight e for e = g.
+    checked: 2026-12-23
+
+thm:cauchy-davenport-groups:
+  - decl: cauchy_davenport_minOrder_mul
+    match: same
+    note: >-
+      The inequality holds in ℕ∞, in which the minimal order may be ∞.
+    checked: 2026-12-23
+
+thm:cauchy-davenport:
+  - decl: ZMod.cauchy_davenport
+    match: same
+    note: >-
+      The subtraction is the one of natural numbers. This makes no difference, because the sets are
+      nonempty.
+    checked: 2026-12-23
+
+cor:cauchy-davenport-torsion-free:
+  - decl: [cauchy_davenport_of_isMulTorsionFree, cauchy_davenport_minOrder_mul]
+    match: same
+    note: >-
+      The class IsMulTorsionFree of the first declaration says that the map x ↦ xⁿ is injective for every
+      n ≠ 0, which is stronger than being torsion-free if the group is not commutative. The second
+      declaration covers all torsion-free groups, because their minimal order is ∞ by definition.
+    checked: 2026-12-23
+
+prop:cauchy-davenport-ordered:
+  - decl: cauchy_davenport_mul_of_linearOrder_isCancelMul
+    match: general
+    note: >-
+      The operation need not be associative.
+    checked: 2026-12-23
+
+# 02 The Erdős-Ginzburg-Ziv theorem
+
+lem:erdos-ginzburg-ziv-prime:
+  - decl: [ZMod.erdos_ginzburg_ziv, ZMod.erdos_ginzburg_ziv_multiset]
+    match: general
+    note: >-
+      The theorem is stated for every natural number n in place of a prime number, and for at least 2n - 1
+      elements. The first declaration is for families that are indexed by a finite set, and the second one
+      is for multisets.
+    checked: 2026-12-23
+
+thm:erdos-ginzburg-ziv:
+  - decl: [Int.erdos_ginzburg_ziv, Int.erdos_ginzburg_ziv_multiset, ZMod.erdos_ginzburg_ziv]
+    match: same
+    note: >-
+      The theorem is stated for at least 2n - 1 integers. The first declaration is for families that are
+      indexed by a finite set, and the second one is for multisets. The last one is the version for
+      residue classes.
+    checked: 2026-12-23
+
+# 03 Schnirelmann density
+
+def:schnirelmann-density:
+  - decl: schnirelmannDensity
+    match: definition
+    note: >-
+      The infimum is taken over the subtype of the positive integers. The set needs an instance of
+      decidability.
+    checked: 2026-12-23
+
+prop:schnirelmann-density:
+  - decl: [schnirelmannDensity_nonneg, schnirelmannDensity_le_one, schnirelmannDensity_mul_le_card_filter, schnirelmannDensity_le_of_subset, schnirelmannDensity_congr', schnirelmannDensity_le_of_notMem, schnirelmannDensity_eq_zero_of_one_notMem, schnirelmannDensity_eq_one_iff]
+    match: same
+    note: >-
+      The first three declarations are (1), the next two are (2), the next two are (3), and the last one
+      is (4). The bound in (3) is stated for every natural number k, with k⁻¹ = 0 for k = 0.
+    checked: 2026-12-23
+
+prop:schnirelmann-density-examples:
+  - decl: [schnirelmannDensity_finite, schnirelmannDensity_setOfPred_even, schnirelmannDensity_setOfPred_prime, schnirelmannDensity_setOfPred_modeq_one, schnirelmannDensity_setOfPred_Odd]
+    match: same
+    note: >-
+      The fourth declaration also holds for m = 0, when the set is {1} and m⁻¹ = 0.
+    checked: 2026-12-23
+
+thm:schnirelmann-density-sum-one:
+  - decl: add_eq_univ_of_one_le_schirelmannDensity_add_schnirelmannDensity
+    match: same
+    note: >-
+      The sumset is the addition of the type Set ℕ.
+    checked: 2026-12-23
+
+# 04 Freiman homomorphisms
+
+def:freiman-homomorphism:
+  - decl: [IsAddFreimanHom, IsAddFreimanIso]
+    match: definition
+    note: >-
+      The maps are defined on the whole monoid, and the conditions are for the elements of A. The sums are
+      the sums of multisets with n elements. The multiplicative versions are IsMulFreimanHom and
+      IsMulFreimanIso, from which the additive theorems are derived.
+    checked: 2026-12-23
+
+prop:freiman-homomorphism:
+  - decl: [IsMulFreimanHom.comp, IsMulFreimanIso.comp, IsMulFreimanIso.symm, IsMulFreimanHom.subset, IsMulFreimanIso.subset, isMulFreimanHom_const, IsMulFreimanHom.mul, IsMulFreimanHom.inv, IsMulFreimanHom.div, MulHomClass.isMulFreimanHom, MulEquivClass.isMulFreimanIso, IsMulFreimanHom.prodMap, IsMulFreimanIso.prodMap]
+    match: same
+    note: >-
+      The declarations are for multiplicative notation, and the attribute to_additive derives the additive
+      versions from them. The first three are (1), the next two are (2), the next four are (3), the next
+      two are (4), and the last two are (5).
+    checked: 2026-12-23
+
+prop:freiman-order:
+  - decl: [IsMulFreimanHom.mono, IsMulFreimanIso.mono]
+    match: same
+    note: >-
+      The declarations are for multiplicative notation, and the attribute to_additive derives the additive
+      versions from them.
+    checked: 2026-12-23
+
+prop:freiman-no-wraparound:
+  - decl: [Fin.isAddFreimanIso_Iic, Fin.isAddFreimanIso_Iio]
+    match: partial
+    note: >-
+      The declarations are for the sets {0, ..., k} and {0, ..., k - 1} of natural numbers. The
+      isomorphism goes from the residue classes modulo n + 1, which are the elements of Fin (n + 1), to
+      the natural numbers. The condition for {0, ..., k} is m * k ≤ n, with m for the order.
+    checked: 2026-12-23
+
+# 05 Progression-free sets
+
+def:progression-free:
+  - decl: ThreeGPFree
+    match: definition
+    note: >-
+      The condition is that a + c = b + b implies a = b. In a commutative monoid it also gives c = b,
+      because a and c can be exchanged. The definition is stated for all monoids, in multiplicative
+      notation, and the attribute to_additive derives the additive version ThreeAPFree from it.
+    checked: 2026-12-23
+
+prop:progression-free:
+  - decl: [ThreeGPFree.mono, threeGPFree_empty, threeGPFree_singleton, ThreeGPFree.prod, threeGPFree_pi, threeGPFree_smul_set]
+    match: same
+    note: >-
+      The declarations are for multiplicative notation, and the attribute to_additive derives the additive
+      versions from them. The first three are (1), the next two are (2), and the last one is (3).
+    checked: 2026-12-23
+
+prop:progression-free-freiman:
+  - decl: [IsMulFreimanHom.threeGPFree, IsMulFreimanIso.threeGPFree_congr]
+    match: same
+    note: >-
+      The declarations are for multiplicative notation, and the attribute to_additive derives the additive
+      versions from them.
+    checked: 2026-12-23
+
+def:roth-number:
+  - decl: [mulRothNumber, rothNumberNat]
+    match: definition
+    note: >-
+      The Roth number is defined for finite subsets of all monoids. It is a monotone map from the finite
+      sets to the natural numbers. The attribute to_additive derives the additive version addRothNumber
+      from it.
+    checked: 2026-12-23
+
+prop:roth-number:
+  - decl: [mulRothNumber_le, mulRothNumber_spec, ThreeGPFree.mulRothNumber_eq, mulRothNumber_union_le, le_mulRothNumber_product, IsMulFreimanHom.mulRothNumber_mono, IsMulFreimanIso.mulRothNumber_congr]
+    match: same
+    note: >-
+      The declarations are for multiplicative notation, and the attribute to_additive derives the additive
+      versions from them. The first three are (1), the next one is the first part of (2), and then come
+      (3) and (4). The second part of (2) is contained in the type of mulRothNumber, which is a monotone
+      map.
+    checked: 2026-12-23
+
+prop:roth-number-integers:
+  - decl: [rothNumberNat, rothNumberNat_le, addRothNumber_Ico, rothNumberNat_add_le]
+    match: same
+    note: >-
+      The first declaration is a monotone map, which is the second part of (1). The third one is (2), and
+      the last one is (3).
+    checked: 2026-12-23
+
+prop:roth-number-residue-classes:
+  - decl: [Fin.addRothNumber_le_rothNumberNat, Fin.addRothNumber_eq_rothNumberNat]
+    match: same
+    note: >-
+      The residue classes modulo n + 1 are the elements of Fin (n + 1). The condition for the equality is
+      2 * k ≤ n.
+    checked: 2026-12-23
+
+# 06 Corners and Roth's theorem
+
+def:corner:
+  - decl: [IsCorner, IsCornerFree]
+    match: definition
+    note: >-
+      IsCorner A x₁ y₁ x₂ y₂ says that (x₁, y₁), (x₁, y₂), and (x₂, y₁) are the points of a corner in A.
+    checked: 2026-12-23
+
+prop:corner-free-freiman:
+  - decl: [IsCornerFree.of_image, isCornerFree_image]
+    match: same
+    note: >-
+      The map is defined on the whole monoid, and A is contained in s × s for the domain s of the Freiman
+      homomorphism.
+    checked: 2026-12-23
+
+def:triangle-index-graph:
+  - decl: SimpleGraph.TripartiteFromTriangles.graph
+    match: definition
+    note: >-
+      The set of vertices is the sum of three types.
+    checked: 2026-12-23
+
+prop:triangle-index-graph:
+  - decl: [SimpleGraph.TripartiteFromTriangles.farFromTriangleFree, SimpleGraph.TripartiteFromTriangles.is3Clique_iff, SimpleGraph.TripartiteFromTriangles.card_triangles, SimpleGraph.TripartiteFromTriangles.locallyLinear, SimpleGraph.TripartiteFromTriangles.ExplicitDisjoint, SimpleGraph.TripartiteFromTriangles.NoAccidental]
+    match: same
+    note: >-
+      The class ExplicitDisjoint says that any two elements of the set of triples that agree in two
+      coordinates are equal, and the class NoAccidental is the assumption of (2). The first declaration is
+      (1), and the next three are (2).
+    checked: 2026-12-23
+
+thm:corners-groups:
+  - decl: [corners_theorem, cornersTheoremBound]
+    match: same
+    note: >-
+      The number cornersTheoremBound ε is the integer n₀, which is given explicitly in terms of the bound
+      of the triangle removal lemma.
+    checked: 2026-12-23
+
+thm:corners:
+  - decl: corners_theorem_nat
+    match: same
+    note: >-
+      The integer n₀ is cornersTheoremBound (ε / 9).
+    checked: 2026-12-23
+
+thm:roth-groups:
+  - decl: roth_3ap_theorem
+    match: same
+    note: >-
+      The integer n₀ is cornersTheoremBound ε.
+    checked: 2026-12-23
+
+thm:roth:
+  - decl: roth_3ap_theorem_nat
+    match: same
+    note: >-
+      The conclusion is that A is not progression-free, which is the same for a set of natural numbers.
+      The integer n₀ is cornersTheoremBound (ε / 3).
+    checked: 2026-12-23
+
+cor:roth-number-density:
+  - decl: rothNumberNat_isLittleO_id
+    match: same
+    note: >-
+      The assertion is stated with the notation for asymptotic comparison, as r₃(n) = o(n).
+    checked: 2026-12-23
+
+# 07 Behrend's construction
+
+lem:sphere-progression-free:
+  - decl: [threeAPFree_sphere, threeAPFree_frontier]
+    match: general
+    note: >-
+      The first declaration is for all strictly convex normed spaces over ℝ, and every space with an inner
+      product is strictly convex. The second one is for the frontier of a closed strictly convex set.
+    checked: 2026-12-23
+
+prop:lattice-points-on-spheres:
+  - decl: [Behrend.sphere, Behrend.card_sphere_le_rothNumberNat, Behrend.bound_aux]
+    match: same
+    note: >-
+      The set S is the finite set Behrend.sphere n d k, where n is the number of coordinates. The last two
+      declarations are (1) and (2).
+    checked: 2026-12-23
+
+thm:behrend:
+  - decl: Behrend.roth_lower_bound
+    match: same
+    note: >-
+      The declaration is the inequality for r₃(n). It also holds for n = 0, when both sides are 0.
+    checked: 2026-12-23
