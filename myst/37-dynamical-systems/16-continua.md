@@ -123,7 +123,7 @@ flow with meagre orbits shows that $M(G)$ is not metrizable.
 :::{prf:remark} The pseudo-arc
 :label: rem-pseudo-arc
 
-It is a problem whether the universal minimal flow of the homeomorphism group
+It has been asked whether the universal minimal flow of the homeomorphism group
 of the pseudo-arc $\mathbf{P}$ can be identified with $\mathbf{P}$, and whether it is metrizable. The subcontinua of $\mathbf{P}$
 containing a point $p$ form a maximal chain fixed by the stabiliser of $p$, so
 the argument of {prf:ref}`thm-uspenskij-chains` does not rule out the first. Since

@@ -44,7 +44,7 @@ In the following cases $A$ is isomorphic to $A^{\mathrm{op}}$.
    $A_n^{\mathrm{op}}$, which by (1) are sums of matrix algebras of the same sizes, with the same
    multiplicities of the inclusions. So the two algebras have the same Bratteli diagram, and are
    isomorphic by {prf:ref}`prop-same-diagram`. This also follows from Elliott's
-   theorem ({prf:ref}`thm-elliott-af`).
+   theorem (see also {prf:ref}`thm-elliott-af`).
 3. $A$ has a conjugate-linear multiplicative bijection $\kappa$ with $\kappa(x^*)=\kappa(x)^*$, such as
    $b+ic\mapsto b-ic$ when $A$ is the complexification of a real C*-algebra. Then $x\mapsto\kappa(x^*)$ is a
    $*$-antiautomorphism.

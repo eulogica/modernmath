@@ -2738,10 +2738,8 @@ Then $\ell_{\mathrm{Ph}}(Y/N)$ is not a nonzero limit ordinal.
 Suppose that $\ell_{\mathrm{Ph}}(Y/N)=\lambda$ is a nonzero limit ordinal.
 The phantom subspace $Y$ is a separable Banach space and $N$ carries its intrinsic
 Banach topology. The Solecki subspace of index $\lambda$ therefore equals
-$N$ with that topology. When the Solecki subspace of a nonzero limit index is a Banach space,
-the
-Solecki rank is strictly below that index; this is used here without proof, and it
-gives a contradiction. Likewise, the multiplicative class $\mathbf{\Pi}_{1+\lambda}^0$ at a positive
+$N$ with that topology. By {prf:ref}`prop-cc-banachable-limit` the Solecki rank of $N$ is
+strictly below $\lambda$, a contradiction. Likewise, by {prf:ref}`cor-cc-banachable-limit-collapse`, the multiplicative class $\mathbf{\Pi}_{1+\lambda}^0$ at a positive
 limit $\lambda$ is excluded for a subspace carrying an intrinsic Banach topology inside
 a separable Fréchet space.
 :::
@@ -3312,8 +3310,7 @@ For a principal AF groupoid with compact countable unit space,
 there is
 another route to the same conclusion: exponentiation is an open covering of the uniform circle
 coboundary closure by a separable group of bounded real cocycles, with a
-countable uniformly discrete kernel of integral cocycles, and the periodic functional calculus (see
-{prf:ref}`prop-dal-scalar-integral-saturation-termination`) shows that the lifted denominator
+countable uniformly discrete kernel of integral cocycles, and the periodic functional calculus (compare {prf:ref}`prop-dal-scalar-integral-saturation-termination`) shows that the lifted denominator
 terminates at the same stage as the real one.
 :::
 
@@ -3544,9 +3541,9 @@ $$
 {prf:ref}`thm-gcl-open-source-exclusion` below excludes this alternative
 when the source map is open, and
 {prf:ref}`cor-gcl-open-source-cartan-value-pairs` applies the exclusion
-to all separable unital Cartan pairs. For groupoids whose source map is not
-open,
-realisation remains unresolved. {prf:ref}`prop-gcl-best-refined-half-comeager`
+to all separable unital Cartan pairs. Among groupoids whose source map is not
+open, the alternative does occur, by {prf:ref}`thm-la-dlc-exceptional-pair`.
+{prf:ref}`prop-gcl-best-refined-half-comeager`
 gives a necessary condition, whose abstract limitations are explained in
 {prf:ref}`ex-gcl-exc-generic-closed-subspace`.
 
@@ -3620,8 +3617,10 @@ closed subspace, but their intersections with bounded cocycle balls
 are compact-open dense $G_\delta$ sets with dense complements.
 The following example shows that this phenomenon is possible for
 Banach function spaces, even with the ordinary supremum norm and
-compact-open topology. Any exclusion in the remaining groupoid case
-must use additional structure of cocycles and continuous unit functions.
+compact-open topology, and {prf:ref}`thm-la-dlc-exceptional-pair` gives a
+groupoid with this property, whose source map is not open. The exclusion for
+open source maps, {prf:ref}`thm-gcl-open-source-exclusion`, therefore uses
+additional structure of cocycles and continuous unit functions.
 :::
 
 :::{prf:example} A closed subspace generic on every weakly topologized ball
@@ -3995,7 +3994,7 @@ $(\ell^1_{\mathrm b}(G;\mathbb{R}),\ell^1(G;\mathbb{T}))=(1,1)$.
 This is {prf:ref}`ex-gcl-nonopen-source-effective`.
 :::
 
-:::{prf:remark} Question
+:::{prf:remark} Realisation of the pair $(1,\tfrac12+\varepsilon)$
 :label: rem-gcl-nonopen-exceptional-realization
 
 Does a locally compact Polish groupoid with compact unit space realise
@@ -4004,11 +4003,14 @@ $$
 \bigl(\overline{\ell}_{\mathrm b}^1(G;\mathbb R),\overline{\ell}^1(G;\mathbb R),\overline{\ell}^1(G;\mathbb T)\bigr)
 =(1,\tfrac12+\varepsilon,\tfrac12+\varepsilon)?
 $$
+
+It does: {prf:ref}`thm-la-dlc-exceptional-pair` gives a principal groupoid with
+these lengths.
 :::
 
 Any realisation must have a non-open source map (equivalently, a non-open
 range map), by
-{prf:ref}`thm-gcl-open-source-exclusion`. This remaining question does not
+{prf:ref}`thm-gcl-open-source-exclusion`. The realisation therefore does not
 affect the Cartan-pair conclusion of
 {prf:ref}`cor-gcl-open-source-cartan-value-pairs`.
 
@@ -4924,9 +4926,9 @@ scattered compact space $\Omega$.
 :::
 
 (sec-gcl-open-realisation-problems)=
-### Open realisation problems
+### Realisation of the exceptional pairs
 
-:::{prf:remark} Problem: The initial lower-fractional discrepancy
+:::{prf:remark} The initial lower-fractional discrepancy
 :label: rem-gcl-initial-lower-fractional-realization
 
 Does there exist a locally compact Polish groupoid $G$ with compact
@@ -4936,20 +4938,18 @@ $$
  \bigl(\ell_{\mathrm b}^1(G;\mathbb R),\ell^1(G;\mathbb T)\bigr)
              =(\tfrac32,\tfrac32-\varepsilon)?
 $$
+
+There is none, by {prf:ref}`cor-la-dlc-no-lower-pair`.
 :::
 
-{prf:ref}`thm-gcl-open-source-exclusion` excludes this pair whenever
-the source map is open, hence in particular for Weyl groupoids of
-Cartan pairs. The other unresolved unequal pair is
-$(1,1/2+\varepsilon)$, already posed in
-Question {prf:ref}`rem-gcl-nonopen-exceptional-realization`. Any realisation
-of either pair must have a non-open source map (equivalently, a non-open
-range map).
-Together these are the only unresolved unequal-pair possibilities in
-{prf:ref}`thm-la-gcl-value-pairs`. The pair $(0,1/2)$ is realised.
-These questions concern failure of equality between the two lengths;
-determining which common fractional values $(L,L)$ occur is a separate
-realisation problem.
+For open source maps, in particular for Weyl groupoids of Cartan pairs, this
+is already part of {prf:ref}`thm-gcl-open-source-exclusion`. So exactly two of
+the three unequal pairs of {prf:ref}`thm-la-gcl-value-pairs` are realised:
+the pair $(0,1/2)$, and the pair $(1,1/2+\varepsilon)$ of
+{prf:ref}`rem-gcl-nonopen-exceptional-realization`, the latter only by groupoids
+whose source map is not open (equivalently, whose range map is not open).
+Determining which common fractional values $(L,L)$ of the two lengths occur is a
+separate realisation problem.
 
 :::{prf:remark} The two exceptional pairs
 :label: rem-la-gcl-open-problems

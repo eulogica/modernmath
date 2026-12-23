@@ -963,6 +963,7 @@ incompatible with $\mathbf T$.
 \subsubsection{Explicit realisations at the first level}\label{sec:afs-explicit-realisations-at-the-first-level}
 
 \begin{example}[The tuples $\Delta_5(0)$ and $\mathbf H$]\label{ex:afs-car}
+\uses{thm:simple-derivations}
 \origin{\cite[Example~4.6]{LupiniAFSpectra2026}}
 \source{\cite[Theorem~8.1, (3) implies (1)]{LupiniDerivationLength2026};
   \cite[Theorem~4.2 and Table~2]{LupiniCartanLength2026}}
@@ -973,7 +974,7 @@ inner by Theorem~\ref{thm:simple-derivations};
 for the infinite-dimensional CAR algebra its inner automorphism
 group is a nonclosed $F_\sigma$ subgroup, giving $q=\tfrac12$.
 The exact tuple follows from the principal comparison and the
-low list; it is also part of Theorem~\ref{thm:la-dlc-small-values}. In particular, the assertion $d=q$ must
+low list (see also Theorem~\ref{thm:la-dlc-small-values}). In particular, the assertion $d=q$ must
 exclude $d=0$.
 \end{example}
 
@@ -2845,10 +2846,12 @@ B_{\mathbb T}:=B^1(R;\mathbb T)
 \end{lemma}
 
 \begin{proof}
-Here the first space has the product topology. Indeed, a compact subset
-of $R$ meets only finitely many nonunit arrows, and every cocycle is zero
-(respectively one) on units and is determined on inverse arrows by its
-value on the chosen orientation.
+Every cocycle is zero (respectively one) on units and is determined on
+inverse arrows by its value on the chosen orientation. Since the nonunit
+arrows form a discrete component of $R$, the values on the chosen arrows can
+be prescribed arbitrarily, which gives the two identifications. The first
+space has the product topology, because a compact subset of $R$ meets only
+finitely many nonunit arrows.
 Let $f\in C(X,F)$ and let $h$ be its restriction to $Y$. The function $\widetilde h$ on $X$ that is $h$ on $Y$
 and $h(r_i(s_m))$ at $(m,i)$ is continuous. Subtracting it from $f$, or dividing $f$ by it, gives a
 continuous function on $X$ that is zero, or one, on $Y$, so its values at the isolated points $(m,i)$ tend

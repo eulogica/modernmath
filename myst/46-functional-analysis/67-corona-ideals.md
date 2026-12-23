@@ -46,9 +46,7 @@ intervals of $\mathbb{N}$ with $\min I_1<\min I_2<\cdots$, and let $b_j=e_{\max 
    $M(A)$ to a positive element of norm at most $1$. The map $S\mapsto b_S$ is continuous from the product
    topology of $2^{\mathbb{N}}$ to the strict topology.
 2. If $|j-k|\geq2$, then $b_jb_k=0$.
-3. If $S$ and $T$ are sets of even numbers and $S\cap T$ is finite, then $b_Sb_T\in A$
-
-.
+3. If $S$ and $T$ are sets of even numbers and $S\cap T$ is finite, then $b_Sb_T\in A$.
 :::
 
 :::{prf:proof}
@@ -111,9 +109,7 @@ ideal:
    nonzero projection of
    $A$, then the convex set of the homomorphisms $s\colon K_0(A)\to\mathbb{R}$ with $s(g)\geq0$
    for $g\in K_0(A)_+$
-   and $s([q])=1$ has only finitely many extreme points
-
-.
+   and $s([q])=1$ has only finitely many extreme points.
 :::
 
 :::{prf:theorem} Descriptive complexity
@@ -337,9 +333,7 @@ In the situation of {prf:ref}`def-af-scale-function`:
 3. For $s\in F$ there is exactly one positive linear functional $\tau_s$ on $A$ with
    $\tau_s(xy)=\tau_s(yx)$ for all $x$ and $y$ and $\tau_s(p)=s([p])$ for every projection $p$ of $A$. Its norm
    is $d(s)$, and $\tau_s(q)=1$. Every positive linear functional $\rho\neq0$ on $A$ with
-   $\rho(xy)=\rho(yx)$ for all $x$ and $y$ is equal to $\rho(q)\tau_s$ for exactly one $s\in F$, and $\rho(q)>0$
-
-.
+   $\rho(xy)=\rho(yx)$ for all $x$ and $y$ is equal to $\rho(q)\tau_s$ for exactly one $s\in F$, and $\rho(q)>0$.
 :::
 
 :::{prf:proof}
@@ -522,9 +516,7 @@ of $A$ with respect to a nonzero projection of $A$ and $F$ its finite part:
 1. $M(A)$ has a proper nonmeagre ideal;
 2. the corona algebra $M(A)/A$ has a tracial state;
 3. the space $T(A)$ of tracial states of $A$ is not weak* compact;
-4. the restriction of $d$ to $F$ is not continuous
-
-.
+4. the restriction of $d$ to $F$ is not continuous.
 :::
 
 :::{prf:proof}
@@ -785,9 +777,7 @@ Let $J$ be a C*-algebra that has projection units for countable sets.
 1. Every sequence in $M(J)$ that is Cauchy in the strict topology is a Cauchy sequence in norm. So a
    sequence in $M(J)$ converges in the strict topology if and only if it converges in norm.
 2. If $J$ has no unit, then $J$ is not $\sigma$-unital. The limits in the strict topology of the sequences in
-   $J$ are in $J$, although $J$ is dense in $M(J)$ in this topology
-
-.
+   $J$ are in $J$, although $J$ is dense in $M(J)$ in this topology.
 :::
 
 :::{prf:proof}
@@ -932,9 +922,7 @@ sets, and regard $B$ as a subalgebra of $M(J)$.
 
 1. There is $m\in M(J)$ with $0\leq m\leq1$ whose distance from $B$ is $1/2$.
 2. There are $2^{\aleph_1}$ elements $m$ of $M(J)$ with $0\leq m\leq1$ at distance $1$ from each other.
-3. $M(J)$ and all its dense subsets have cardinality $2^{\aleph_1}$
-
-.
+3. $M(J)$ and all its dense subsets have cardinality $2^{\aleph_1}$.
 :::
 
 :::{prf:proof}

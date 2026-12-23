@@ -22,7 +22,7 @@ if it has a basis of clopen sets, as in {prf:ref}`def-zero-dimensional-space`.
 In the terms of these entries,
 for $T_0$ spaces zero-dimensional implies
 totally separated, which implies totally disconnected, and a
-totally disconnected locally compact space is zero-dimensional.
+totally disconnected locally compact Hausdorff space is zero-dimensional.
 So for locally compact Hausdorff spaces the three notions agree
 ({prf:ref}`thm-locally-compact-totally-disconnected`).
 :::

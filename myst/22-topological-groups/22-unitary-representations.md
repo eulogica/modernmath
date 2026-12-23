@@ -83,9 +83,7 @@ Let $G$ be a locally compact group.
    ideals of $C^*(G)$. The sets
 
    $\{\pi\in\widehat G:\pi\text{ is weakly contained
-     in }S\}$
-
-   , for $S\subseteq\widehat G$, are the closures of a topology on $\widehat G$,
+     in }S\}$, for $S\subseteq\widehat G$, are the closures of a topology on $\widehat G$,
    the *Fell topology*; it is the inverse
    image of the Jacobson topology under the kernel map
    $\widehat G\to\operatorname{Prim}(C^*(G))$. If $G$ is second countable and of type I, the

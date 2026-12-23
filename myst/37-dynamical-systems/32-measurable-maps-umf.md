@@ -136,9 +136,9 @@ The next corollary concerns groups attached to a compact Lie group $K$ and a cla
 that contains the smooth maps. A path group consists of the paths in $K$ whose pair of endpoints
 lies in a closed subgroup of $K\times K$; among them are the loop groups and the loop groups
 twisted by an automorphism of $K$. A finite endpoint pullback consists of finite families of
-paths, together with an auxiliary coordinate in a compact group, subject to a closed relation
-between this coordinate and the endpoints. A one-dimensional gauge group consists of the gauge
-transformations of a principal $K$-bundle over a one-dimensional manifold.
+paths, together with an auxiliary coordinate in a compact group, for which this coordinate and the endpoints form an element of a
+fixed closed subgroup of the product group. A one-dimensional gauge group consists of the gauge
+transformations of a principal $K$-bundle over a compact one-dimensional manifold.
 
 :::{prf:corollary}
 :label: cor-pw-measure-topology-umf
