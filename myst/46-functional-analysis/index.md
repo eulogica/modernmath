@@ -71,7 +71,9 @@ and
 [projective and semiprojective Banach lattices, which are defined by liftings of lattice
 homomorphisms](#sec-projective-banach-lattices).
 *46Cxx Inner product spaces and their generalizations, Hilbert spaces* treats
-[Hilbert spaces](#sec-hilbert-spaces). *46Gxx Measures, integration, derivative, holomorphy (all
+[Hilbert spaces](#sec-hilbert-spaces). *46Exx Linear function spaces and their duals* treats
+[reproducing kernel Hilbert spaces and their kernels](#sec-reproducing-kernels).
+*46Gxx Measures, integration, derivative, holomorphy (all
 involving infinite-dimensional spaces)* treats
 [the derivatives of
 bi-Lipschitz maps and the complexity
