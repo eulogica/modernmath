@@ -14,16 +14,16 @@ least squares problems are solved through the adjoint
 operators (Definition~\ref{def:rank-one-operator} and
 Proposition~\ref{prop:rank-one-operators}), and in finite dimension the adjoint is the
 conjugate transpose (Proposition~\ref{prop:adjoint-finite-dimensional}). The page then
-sets out symmetric, self-adjoint, normal and unitary operators and isometries
+sets out symmetric, self-adjoint, normal, and unitary operators and isometries
 (Definition~\ref{def:self-adjoint-operator} and
 Propositions~\ref{prop:self-adjoint-symmetric}, \ref{prop:quadratic-form},
 \ref{prop:normal-operators}, \ref{prop:invariant-subspaces},
-\ref{prop:isometries-unitaries} and~\ref{prop:unitary-conjugation}), with the
+\ref{prop:isometries-unitaries}, and~\ref{prop:unitary-conjugation}), with the
 Hellinger--Toeplitz theorem, by which a symmetric linear map defined on the whole of a
 Hilbert space is bounded (Theorem~\ref{thm:hellinger-toeplitz}); positive operators and
 their order (Definition~\ref{def:positive-operator},
 Propositions~\ref{prop:hilbert-positive-operators} and~\ref{prop:positive-spectrum}, and
-Lemma~\ref{lem:coercive-invertible}), projections (Proposition~\ref{prop:projections})
+Lemma~\ref{lem:coercive-invertible}), projections (Proposition~\ref{prop:projections}),
 and the absolute value $|T|=(T^*T)^{1/2}$ (Definition~\ref{def:operator-absolute-value}
 and Proposition~\ref{prop:operator-absolute-value}). The eigenvalues of a symmetric map
 are real and its eigenspaces orthogonal (Proposition~\ref{prop:self-adjoint-eigenvalues}),
@@ -32,7 +32,7 @@ and the extreme values of the Rayleigh quotient are eigenvalues
 (Theorem~\ref{thm:rayleigh-quotient}). In finite dimension this gives the spectral
 theorem (Theorem~\ref{thm:finite-dimensional-spectral-theorem} and
 Corollary~\ref{cor:spectral-invariants}), the simultaneous diagonalisation of commuting
-families (Theorem~\ref{thm:simultaneous-diagonalisation}) and the singular values of a
+families (Theorem~\ref{thm:simultaneous-diagonalisation}), and the singular values of a
 linear map (Definition~\ref{def:finite-dimensional-singular-values} and
 Proposition~\ref{prop:singular-values}). Finally, the adjoint is continuous for the weak
 operator topology (Proposition~\ref{prop:adjoint-wot-continuous}), and the averages of
@@ -45,7 +45,7 @@ $\langle\cdot,\cdot\rangle$ of an inner product space is linear in the first var
 conjugate linear in the second, and $\langle x,x\rangle=\|x\|^2$
 (Definition~\ref{def:hilbert-space}). As in the whole area, an \emph{operator} is a
 bounded linear map, $B(X,Y)$ is the space of operators from $X$ to $Y$ with the operator
-norm and $B(X)=B(X,X)$ (Definition~\ref{def:operator-norm}); an operator $T\in B(X,Y)$ is
+norm, and $B(X)=B(X,X)$ (Definition~\ref{def:operator-norm}); an operator $T\in B(X,Y)$ is
 \emph{invertible} if it is bijective and its inverse is bounded. $I$ is the identity map,
 $\ker T$ and $\operatorname{ran}T$ are the kernel and the range of a linear map $T$, and
 $\overline{S}$ is the closure of a set $S$. Orthogonality $x\perp y$ and orthogonal
@@ -54,7 +54,7 @@ $T$ of a vector space $E$ into itself and $\lambda\in\mathbb{F}$,
 $E_\lambda(T)=\ker(T-\lambda I)$ is the \emph{eigenspace} of $\lambda$; $\lambda$ is an
 \emph{eigenvalue} of $T$ if $E_\lambda(T)\neq0$, and the nonzero elements of
 $E_\lambda(T)$ are its \emph{eigenvectors}. For a linear map $T$ of a finite-dimensional
-vector space into itself, the trace $\operatorname{tr}T$, the determinant $\det T$ and the
+vector space into itself, the trace $\operatorname{tr}T$, the determinant $\det T$, and the
 characteristic polynomial $\det(XI-T)$ are those of the matrix of $T$ in any basis. For a
 complex number $z$, $z\geq0$ means that $z$ is real and nonnegative.
 
@@ -63,7 +63,7 @@ complex number $z$, $z\geq0$ means that $z$ is real and nonnegative.
 \begin{lemma}[Norms through the inner product]\label{lem:operator-norm-inner}
 \uses{def:hilbert-space, def:operator-norm}
 \source{\cite[Theorem~4.3]{Weidmann1980}}
-Let $E$ and $F$ be inner product spaces, $T\colon E\to F$ a bounded linear map and
+Let $E$ and $F$ be inner product spaces, $T\colon E\to F$ a bounded linear map, and
 $C\geq0$. If $\operatorname{Re}\langle Tx,y\rangle\leq C$ for all $x\in E$ and $y\in F$
 with $\|x\|=\|y\|=1$, then $\|T\|\leq C$.
 \end{lemma}
@@ -123,10 +123,10 @@ $T\mapsto T^*$ is the \emph{involution} of $B(H)$.
 prop:orthogonal-complement, def:operator-norm}
 \source{\cite[Proposition~4.2.4]{Davidson2025};
   \cite[Section~12.9 and Theorem~12.10]{Rudin1991}}
-Let $H$, $K$ and $L$ be Hilbert spaces, $S,T\in B(H,K)$, $R\in B(K,L)$ and
+Let $H$, $K$, and $L$ be Hilbert spaces, $S,T\in B(H,K)$, $R\in B(K,L)$, and
 $\lambda\in\mathbb{F}$.
 \begin{enumerate}
-\item $(S+T)^*=S^*+T^*$, $(\lambda T)^*=\bar\lambda T^*$, $(RT)^*=T^*R^*$, $I^*=I$ and
+\item $(S+T)^*=S^*+T^*$, $(\lambda T)^*=\bar\lambda T^*$, $(RT)^*=T^*R^*$, $I^*=I$, and
   $T^{**}=T$.
 \item $\|T^*\|=\|T\|$, and $T\mapsto T^*$ is a conjugate linear isometry of $B(H,K)$
   onto $B(K,H)$.
@@ -195,7 +195,7 @@ Since $R_H$ is bijective (Theorem~\ref{thm:riesz-frechet}), $T^*=R_H^{-1}T'R_K$.
 
 \begin{proposition}[Least squares]\label{prop:least-squares}
 \uses{prop:hilbert-adjoint, def:orthonormal-basis, def:hilbert-space}
-Let $H$ and $K$ be Hilbert spaces, $A\in B(H,K)$, $y\in K$ and $x\in H$. The following
+Let $H$ and $K$ be Hilbert spaces, $A\in B(H,K)$, $y\in K$, and $x\in H$. The following
 are equivalent:
 \begin{enumerate}
 \item $\|y-Ax\|\leq\|y-Az\|$ for every $z\in H$;
@@ -227,10 +227,10 @@ Dividing by $s$ and letting $s\to0$ gives $\langle a,v\rangle=0$, so $a\perp M$.
 \uses{prop:hilbert-adjoint, prop:operator-space-complete, def:banach-algebra,
 def:cstar-algebra}
 \source{\cite[Example~5.4.3(2)]{Davidson2025}}
-Let $H$ be a Hilbert space. With the operator norm, composition as product and the
+Let $H$ be a Hilbert space. With the operator norm, composition as product, and the
 adjoint as involution, $B(H)$ is a complete normed algebra with unit $I$, with
 $\|ST\|\leq\|S\|\,\|T\|$ for $S,T\in B(H)$, and its involution $T\mapsto T^*$ is
-conjugate linear and isometric, with $(ST)^*=T^*S^*$, $T^{**}=T$, $I^*=I$ and
+conjugate linear and isometric, with $(ST)^*=T^*S^*$, $T^{**}=T$, $I^*=I$, and
 $\|T^*T\|=\|T\|^2$ for all $S,T\in B(H)$. In particular, if $H$ is a complex Hilbert
 space, then $B(H)$ is a C*-algebra (Definition~\ref{def:cstar-algebra}).
 \end{proposition}
@@ -247,7 +247,7 @@ Definitions~\ref{def:banach-algebra} and~\ref{def:cstar-algebra}.
 
 \begin{definition}[Rank-one operators]\label{def:rank-one-operator}
 \uses{prop:cauchy-schwarz, def:operator-norm}
-Let $H$ and $K$ be Hilbert spaces, $x\in K$ and $y\in H$. The \emph{rank-one operator}
+Let $H$ and $K$ be Hilbert spaces, $x\in K$, and $y\in H$. The \emph{rank-one operator}
 $\theta_{x,y}\colon H\to K$, also written $xy^*$, is
 \[
 \theta_{x,y}z=\langle z,y\rangle x\quad(z\in H).
@@ -258,7 +258,7 @@ inequality (Proposition~\ref{prop:cauchy-schwarz}), so $\theta_{x,y}\in B(H,K)$.
 
 \begin{proposition}[Rank-one operators]\label{prop:rank-one-operators}
 \uses{def:rank-one-operator, def:hilbert-adjoint}
-Let $H$, $K$ and $L$ be Hilbert spaces, $x\in K$ and $y\in H$.
+Let $H$, $K$, and $L$ be Hilbert spaces, $x\in K$, and $y\in H$.
 \begin{enumerate}
 \item $\|\theta_{x,y}\|=\|x\|\,\|y\|$, and $\theta_{x,y}=0$ if and only if $x=0$ or
   $y=0$.
@@ -313,7 +313,7 @@ map.
   $n\times n$ matrices, which preserves products and takes $T^*$ to the conjugate
   transpose of the matrix of $T$.
 \item $\operatorname{ran}T^*=(\ker T)^\perp$, $\ker T^*=(\operatorname{ran}T)^\perp$,
-  $\operatorname{ran}(T^*T)=\operatorname{ran}T^*$, $\operatorname{ran}(TT^*)=\operatorname{ran}T$
+  $\operatorname{ran}(T^*T)=\operatorname{ran}T^*$, $\operatorname{ran}(TT^*)=\operatorname{ran}T$,
   and $\dim\operatorname{ran}T^*=\dim\operatorname{ran}T$.
 \end{enumerate}
 \end{proposition}
@@ -347,9 +347,9 @@ $\operatorname{ran}(T^*T)\subseteq\operatorname{ran}T^*$ gives equality. Applied
 with $T^{**}=T$, this gives $\operatorname{ran}(TT^*)=\operatorname{ran}T$.
 \end{proof}
 
-\subsection{Self-adjoint, normal and unitary operators}\label{sec:hso-self-adjoint}
+\subsection{Self-adjoint, normal, and unitary operators}\label{sec:hso-self-adjoint}
 
-\begin{definition}[Self-adjoint, normal and unitary operators]\label{def:self-adjoint-operator}
+\begin{definition}[Self-adjoint, normal, and unitary operators]\label{def:self-adjoint-operator}
 \uses{def:hilbert-adjoint, def:equivalent-norms, def:cstar-algebra, prop:bh-cstar-algebra}
 \source{\cite[Definition~5.4.1]{Davidson2025}; \cite[Definitions~12.11]{Rudin1991}}
 Let $E$ be an inner product space and $H$ a Hilbert space.
@@ -449,7 +449,7 @@ first to $S-T$.
 
 (4) If $T$ is symmetric, $\langle Tx,x\rangle=\langle x,Tx\rangle=\overline{\langle Tx,x\rangle}$.
 Conversely, suppose that every $\langle Tz,z\rangle$ is real. For $x,y\in E$, (1) with
-$x$ and $y$ exchanged, the identity $y+i^kx=i^k(x+i^{-k}y)$ and
+$x$ and $y$ exchanged, the identity $y+i^kx=i^k(x+i^{-k}y)$, and
 $\langle T(i^kw),i^kw\rangle=\langle Tw,w\rangle$ give
 \[
 \begin{aligned}
@@ -485,11 +485,11 @@ $(\operatorname{ran}T)^\perp=\ker T^*$ by Proposition~\ref{prop:hilbert-adjoint}
 \begin{proposition}[Invariant subspaces]\label{prop:invariant-subspaces}
 \uses{def:hilbert-adjoint, def:self-adjoint-operator, prop:orthogonal-complement}
 \source{\cite[Chapter~V, \S4, Proposition~4]{Bourbaki1987TVS}; \cite[7.28]{Axler2015}}
-Let $H$ be a Hilbert space, $T\in B(H)$ and $U$ a subspace of $H$.
+Let $H$ be a Hilbert space, $T\in B(H)$, and $U$ a subspace of $H$.
 \begin{enumerate}
 \item If $T^*U\subseteq U$, then $T(U^\perp)\subseteq U^\perp$.
 \item If $U$ is closed, then $T^*U\subseteq U$ if and only if $T(U^\perp)\subseteq U^\perp$.
-\item Let $E$ be an inner product space, $S\colon E\to E$ a symmetric linear map and $U$
+\item Let $E$ be an inner product space, $S\colon E\to E$ a symmetric linear map, and $U$
   a subspace of $E$ with $SU\subseteq U$. Then $S(U^\perp)\subseteq U^\perp$. If moreover
   $U\subseteq V$ for a finite-dimensional subspace $V$ with $SV\subseteq V$, then
   $W=U^\perp\cap V$ satisfies $SW\subseteq W$ and $V=U\oplus W$.
@@ -519,7 +519,7 @@ Let $E$ and $F$ be inner product spaces and $H$ and $K$ Hilbert spaces.
 \item A linear map $V\colon E\to F$ is an isometry if and only if
   $\langle Vx,Vy\rangle=\langle x,y\rangle$ for all $x,y\in E$.
 \item An operator $V\in B(H,K)$ is an isometry if and only if $V^*V=I$.
-\item A unitary operator $U$ of $H$ onto $K$ is bijective, $U\in B(H,K)$ and
+\item A unitary operator $U$ of $H$ onto $K$ is bijective, $U\in B(H,K)$, and
   $U^*=U^{-1}$.
 \item An operator $U\in B(H)$ is unitary if and only if it is a unitary operator of $H$
   onto $H$, that is, a surjective isometry.
@@ -556,7 +556,7 @@ $U^*U=UU^*=I$.
 \uses{def:self-adjoint-operator, def:hilbert-adjoint}
 Let $H$ and $K$ be Hilbert spaces and $U$ a unitary operator of $H$ onto $K$. The map
 $\alpha_U\colon B(H)\to B(K)$, $\alpha_U(T)=UTU^*$, is a bijective linear map with
-$\alpha_U(ST)=\alpha_U(S)\alpha_U(T)$, $\alpha_U(T^*)=\alpha_U(T)^*$ and $\alpha_U(I)=I$,
+$\alpha_U(ST)=\alpha_U(S)\alpha_U(T)$, $\alpha_U(T^*)=\alpha_U(T)^*$, and $\alpha_U(I)=I$,
 whose inverse is $S\mapsto U^*SU$. If $W$ is another unitary operator of $H$ onto $K$,
 then $\alpha_U=\alpha_W$ if and only if $U=cW$ for some $c\in\mathbb{F}$ with $|c|=1$.
 \end{proposition}
@@ -596,7 +596,7 @@ $T^*=T$ and $\langle Tx,x\rangle\geq0$ for every $x\in H$
 \uses{def:positive-operator, def:rank-one-operator}
 \source{\cite[Remarks~5.4.2(3)]{Davidson2025};
   \cite[Chapter~V, \S4, Proposition~12]{Bourbaki1987TVS}}
-Let $E$ be an inner product space and $H$, $K$ and $L$ Hilbert spaces.
+Let $E$ be an inner product space and $H$, $K$, and $L$ Hilbert spaces.
 \begin{enumerate}
 \item If $\mathbb{F}=\mathbb{C}$, a linear map $T\colon E\to E$ is positive if and only
   if $\langle Tx,x\rangle\geq0$ for every $x\in E$.
@@ -659,7 +659,7 @@ $\langle\theta_{w,w}z,z\rangle=|\langle z,w\rangle|^2\geq0$.
 \begin{lemma}[Coercive operators are invertible]\label{lem:coercive-invertible}
 \uses{def:operator-norm}
 \source{\cite[Section~5.3, Remark~8]{Brezis2011}}
-Let $H$ be a Hilbert space, $T\in B(H)$ and $c>0$ with $c\|x\|^2\leq|\langle Tx,x\rangle|$
+Let $H$ be a Hilbert space, $T\in B(H)$, and $c>0$ with $c\|x\|^2\leq|\langle Tx,x\rangle|$
 for every $x\in H$. Then $\|x\|\leq c^{-1}\|Tx\|$ for every $x\in H$, and $T$ is
 invertible, with $\|T^{-1}\|\leq c^{-1}$. Compare the Lax--Milgram theorem
 (Theorem~\ref{thm:lax-milgram}).
@@ -786,13 +786,13 @@ $S\in B(H)$ with $S^2=T^*T$.
 \begin{proposition}[Properties of the absolute value]\label{prop:operator-absolute-value}
 \uses{def:operator-absolute-value, def:positive-operator}
 \source{\cite[Theorem~12.34]{Rudin1991}; \cite[proof of Theorem~9.4.5]{Davidson2025}}
-Let $H$, $K$ and $L$ be complex Hilbert spaces and $T\in B(H,K)$.
+Let $H$, $K$, and $L$ be complex Hilbert spaces and $T\in B(H,K)$.
 \begin{enumerate}
 \item $|T|$ is positive, hence self-adjoint, and $|T|^2=T^*T$.
 \item $\||T|x\|=\|Tx\|$ for every $x\in H$, $\ker|T|=\ker T$, $\||T|\|=\|T\|$, and
   $|T|=0$ if and only if $T=0$.
 \item For $S\in B(H)$, $|S|=S$ if and only if $S$ is positive, and $|S|=-S$ if and only
-  if $-S$ is positive. In particular $||T||=|T|$, $|T^*T|=T^*T$, $|TT^*|=TT^*$ and
+  if $-S$ is positive. In particular $||T||=|T|$, $|T^*T|=T^*T$, $|TT^*|=TT^*$, and
   $|I|=I$.
 \item $|{-T}|=|T|$, $|\lambda T|=|\lambda|\,|T|$ for $\lambda\in\mathbb{C}$, and
   $|VT|=|T|$ for every isometry $V\in B(K,L)$.
@@ -813,7 +813,7 @@ $\|x\|\leq1$.
 (3) If $S$ is positive, then $S$ is a positive square root of $S^2=S^*S$, so $|S|=S$;
 conversely $|S|$ is positive by (1). If $-S$ is positive, then $S$ is self-adjoint and
 $-S$ is a positive square root of $S^*S$, so $|S|=-S$; conversely $-S=|S|$ is positive.
-The operators $|T|$, $T^*T$, $TT^*$ and $I$ are positive
+The operators $|T|$, $T^*T$, $TT^*$, and $I$ are positive
 (Proposition~\ref{prop:hilbert-positive-operators}), which gives the rest.
 
 (4) $(-T)^*(-T)=T^*T$, and $(\lambda T)^*(\lambda T)=|\lambda|^2T^*T$
@@ -826,7 +826,7 @@ $(VT)^*(VT)=T^*V^*VT=T^*T$.
 
 \begin{proposition}[Eigenvalues of symmetric maps]\label{prop:self-adjoint-eigenvalues}
 \uses{def:self-adjoint-operator, def:positive-operator, def:orthonormal-basis}
-\source{\cite[Theorem~5.18]{Weidmann1980}; \cite[7.13, 7.22 and~7.28]{Axler2015}}
+\source{\cite[Theorem~5.18]{Weidmann1980}; \cite[7.13, 7.22, and~7.28]{Axler2015}}
 Let $E$ be an inner product space and $T\colon E\to E$ a symmetric linear map.
 \begin{enumerate}
 \item Every eigenvalue of $T$ is real.
@@ -910,7 +910,7 @@ $1=\|x_n\|\leq\|A\|\,\|(T-\mu I)x_n\|\to0$, which is absurd.
 
 \begin{theorem}[Extreme values of the Rayleigh quotient]\label{thm:rayleigh-quotient}
 \uses{prop:rayleigh-norm, def:self-adjoint-operator}
-Let $H$ be a Hilbert space, $T\in B(H)$ self-adjoint and $x_0\in H$ with $x_0\neq0$.
+Let $H$ be a Hilbert space, $T\in B(H)$ self-adjoint, and $x_0\in H$ with $x_0\neq0$.
 \begin{enumerate}
 \item If the real function $x\mapsto\langle Tx,x\rangle$ attains its maximum on the
   sphere $\{x:\|x\|=\|x_0\|\}$ at $x_0$, then $Tx_0=Mx_0$ with
@@ -993,17 +993,17 @@ $x=\sum_i\langle x,e_i\rangle e_i$
 $Tx=\sum_i\lambda_i\langle x,e_i\rangle e_i$, and the matrix of $T$ is diagonal.
 \end{proof}
 
-\begin{corollary}[Trace, determinant and positivity]\label{cor:spectral-invariants}
+\begin{corollary}[Trace, determinant, and positivity]\label{cor:spectral-invariants}
 \uses{thm:finite-dimensional-spectral-theorem, def:positive-operator,
 def:rank-one-operator, thm:finite-dimensional-norms}
-\source{\cite[7.35, 10.16 and~10.42]{Axler2015}}
+\source{\cite[7.35, 10.16, and~10.42]{Axler2015}}
 Let $E$ be an inner product space of finite dimension $n$, $T\colon E\to E$ a symmetric
-linear map and $\lambda_1\geq\dots\geq\lambda_n$ as in
+linear map, and $\lambda_1\geq\dots\geq\lambda_n$ as in
 Theorem~\ref{thm:finite-dimensional-spectral-theorem}. The space $E$ is a Hilbert space
 (Theorem~\ref{thm:finite-dimensional-norms}), so the rank-one operators $\theta_{x,y}$ of
 $E$ are defined (Definition~\ref{def:rank-one-operator}).
 \begin{enumerate}
-\item $\det(XI-T)=\prod_{i=1}^n(X-\lambda_i)$, $\det T=\prod_{i=1}^n\lambda_i$ and
+\item $\det(XI-T)=\prod_{i=1}^n(X-\lambda_i)$, $\det T=\prod_{i=1}^n\lambda_i$, and
   $\operatorname{tr}T=\sum_{i=1}^n\lambda_i$.
 \item For every linear map $S\colon E\to E$ and every orthonormal basis $b_1,\dots,b_n$ of
   $E$, $\operatorname{tr}S=\sum_{i=1}^n\langle Sb_i,b_i\rangle$; in particular
@@ -1067,7 +1067,7 @@ $E$.
 \uses{prop:adjoint-finite-dimensional, prop:hilbert-positive-operators,
 thm:finite-dimensional-spectral-theorem, cor:spectral-invariants}
 \source{\cite[7.49 and~7.52]{Axler2015}}
-Let $E$ and $F$ be finite-dimensional inner product spaces, $n=\dim E$ and
+Let $E$ and $F$ be finite-dimensional inner product spaces, $n=\dim E$, and
 $T\colon E\to F$ a linear map. The map $T^*T\colon E\to E$
 (Proposition~\ref{prop:adjoint-finite-dimensional}) is positive
 (Proposition~\ref{prop:hilbert-positive-operators}), so its eigenvalues, listed as in
@@ -1080,7 +1080,7 @@ $s_k(T)=0$ for $k>n$.
 \begin{proposition}[Singular values]\label{prop:singular-values}
 \uses{def:finite-dimensional-singular-values}
 \source{\cite[Exercises~7.D, 13 and~14]{Axler2015}}
-Let $E$ and $F$ be finite-dimensional inner product spaces, $n=\dim E$ and
+Let $E$ and $F$ be finite-dimensional inner product spaces, $n=\dim E$, and
 $T\colon E\to F$ a linear map, with singular values $s_1(T),s_2(T),\dots$.
 \begin{enumerate}
 \item $s_k(T)\geq0$ for every $k\geq1$, the sequence $(s_k(T))$ is decreasing, and
@@ -1190,7 +1190,7 @@ the closed graph theorem is in Davidson's book \cite[Example~2.4.13]{Davidson202
 
 In the same paper von Neumann developed the theory of operators on an abstract Hilbert space. It has
 the correspondence between projections and closed subspaces, and the conditions under which the
-product, the sum or the difference of two projections is a projection
+product, the sum, or the difference of two projections is a projection
 \cite[S\"atze~15 and~17]{vonNeumann1929Operators}; the adjoint $R^*$ of a bounded operator $R$ is in
 its appendix, with the remark that for matrices it is the conjugate transpose. Normal operators were
 treated by von Neumann in another paper of 1929, on algebras of operators and their weak topologies
@@ -1212,7 +1212,7 @@ deduced from the spectral theorem in Rudin's book \cite[Theorem~12.44]{Rudin1991
 Theorem~\ref{thm:mean-ergodic-hilbert}, for contractions, is an exercise in the book of Brezis,
 which connects it with the names of Kakutani and Yosida \cite[Exercise~5.21]{Brezis2011}.
 
-The text follows the books of Davidson \cite{Davidson2025}, Rudin \cite{Rudin1991} and Brezis
+The text follows the books of Davidson \cite{Davidson2025}, Rudin \cite{Rudin1991}, and Brezis
 \cite{Brezis2011}, and in finite dimension the textbook of Axler \cite{Axler2015}. Many of the
 results are also in the books of Weidmann \cite{Weidmann1980} and Bourbaki
 \cite[Chapter~V, \S4]{Bourbaki1987TVS}. A self-adjoint operator is also called Hermitian, and
@@ -1222,22 +1222,22 @@ Weidmann calls non-negative the operators called positive here \cite[Section~4.6
 
 The statements on this page are formalised in Mathlib, in the files
 \texttt{Mathlib/Analysis/InnerProductSpace/LinearMap.lean} (by Zhouhang Zhou, Sébastien
-Gouëzel and Frédéric Dupuis), \texttt{Mathlib/Analysis/InnerProductSpace/Adjoint.lean}
+Gouëzel, and Frédéric Dupuis), \texttt{Mathlib/Analysis/InnerProductSpace/Adjoint.lean}
 (by Frédéric Dupuis and Heather Macbeth),
 \texttt{Mathlib/Analysis/InnerProductSpace/Symmetric.lean} (by Moritz Doll, Frédéric
-Dupuis and Heather Macbeth), \texttt{Mathlib/Analysis/InnerProductSpace/Positive.lean}
+Dupuis, and Heather Macbeth), \texttt{Mathlib/Analysis/InnerProductSpace/Positive.lean}
 (by Anatole Dedecker), \texttt{Mathlib/Analysis/InnerProductSpace/StarOrder.lean} and
 \texttt{Mathlib/Analysis/CStarAlgebra/ContinuousLinearMap.lean} (by Jireh Loreaux),
 \texttt{Mathlib/Analysis/InnerProductSpace/Spectrum.lean} (by Heather Macbeth),
 \texttt{Mathlib/Analysis/InnerProductSpace/Rayleigh.lean} (by Heather Macbeth and
 Frédéric Dupuis), \texttt{Mathlib/Analysis/InnerProductSpace/Abs.lean} (by Tjeerd Jan
 Heeringa), \texttt{Mathlib/Analysis/InnerProductSpace/JointEigenspace.lean} (by Jon
-Bannon, Jack Cheverton and Samyak Dhar Tuladhar),
+Bannon, Jack Cheverton, and Samyak Dhar Tuladhar),
 \texttt{Mathlib/Analysis/InnerProductSpace/Semisimple.lean} (by Oliver Nash),
 \texttt{Mathlib/Analysis/InnerProductSpace/SingularValues.lean} (by Niels Voss and Arnav
 Mehta), \texttt{Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean} (by
 Frédéric Dupuis), \texttt{Mathlib/Analysis/InnerProductSpace/MeanErgodic.lean} (by Yury
-Kudryashov) and \texttt{Mathlib/Analysis/InnerProductSpace/Trace.lean} (by Iván
+Kudryashov), and \texttt{Mathlib/Analysis/InnerProductSpace/Trace.lean} (by Iván
 Renison), with the general theorems on C*-algebras that give
 Proposition~\ref{prop:positive-spectrum} in
 \texttt{Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean} and

@@ -63,7 +63,7 @@ functional $\lambda x_0\mapsto\lambda\|x_0\|$ on $\mathbb{F}x_0$, which has norm
 :label: cor-distance-functional
 
 If $M$ is a closed subspace of a Banach space $X$ and $x_0\in X\setminus M$,
-there is $f\in X^*$ with $\|f\|=1$, $f|_M=0$ and
+there is $f\in X^*$ with $\|f\|=1$, $f|_M=0$, and
 $f(x_0)=\operatorname{dist}(x_0,M)$.
 :::
 
@@ -93,7 +93,7 @@ Let $A$ and $B$ be disjoint non-empty convex subsets of a normed space $E$.
    $\alpha\in\mathbb{R}$ with $\operatorname{Re}f\leq\alpha$ on $A$ and
    $\operatorname{Re}f\geq\alpha$ on $B$.
 1. If $A$ is closed and $B$ is compact, there are $f\in E^*$,
-   $\alpha\in\mathbb{R}$ and $\varepsilon>0$ with
+   $\alpha\in\mathbb{R}$, and $\varepsilon>0$ with
    $\operatorname{Re}f\leq\alpha-\varepsilon$ on $A$ and
    $\operatorname{Re}f\geq\alpha+\varepsilon$ on $B$.For real $E$ the
 real part is not needed. Both statements hold in every locally convex
@@ -130,7 +130,7 @@ $Y^\perp=\{f\in X^*:f|_Y=0\}$, and for $Z\subseteq X^*$ the
 :::{prf:proposition}
 :label: prop-annihilators
 
-Let $X$ be a Banach space, $Y\subseteq X$ and $Z\subseteq X^*$. Then $Y^\perp$
+Let $X$ be a Banach space, $Y\subseteq X$, and $Z\subseteq X^*$. Then $Y^\perp$
 and $Z_\perp$ are norm-closed subspaces of $X^*$ and $X$, and $(Y^\perp)_\perp$
 is the closed linear span of $Y$. The subspace $(Z_\perp)^\perp$ contains
 the closed linear span of $Z$ and may be strictly larger; it is the weak\* closed linear
@@ -189,6 +189,6 @@ a locally convex space Megginson refers to Tukey and to Klee's paper of 1951 ({c
 Theorem 2.2.28 of {cite}`Megginson1998`).
 
 The text follows Chapters 1 and 11 of the book of Brezis {cite:p}`Brezis2011`, where the
-analytic form is named after Helly, Hahn and Banach, and Sections 2.6 and 3.3 of the book of
+analytic form is named after Helly, Hahn, and Banach, and Sections 2.6 and 3.3 of the book of
 Davidson {cite:p}`Davidson2025`. Narici and Beckenstein tell the history of the theorem in a
 survey {cite:p}`NariciBeckenstein1997`.

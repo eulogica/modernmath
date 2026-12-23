@@ -23,7 +23,7 @@ conjugation, $\sigma\cdot\pi=\sigma\circ\pi\circ\sigma^{-1}$.
 :::{prf:lemma}
 :label: lem-clopen-subgroup-classification
 
-Let $G$ be a Polish group, $H$ a clopen subgroup of $G$ and $X$ a Polish
+Let $G$ be a Polish group, $H$ a clopen subgroup of $G$, and $X$ a Polish
 $G$-space. If $E^X_H$ admits classification by countable structures, so does
 $E^X_G$.
 :::

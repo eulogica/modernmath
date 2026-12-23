@@ -56,7 +56,7 @@ Let $K$ be a compact Hausdorff space and $\mu\in M^+(K)$.
 
 \begin{proof}
 \uses{def:affine-functions, def:baire-sets}
-(1) Let $\varepsilon>0$, $g_1\in\mathcal{D}$ and $c=\sup|g_1|+\sup|u|$. By Lusin's theorem there is a compact set $C\subseteq K$ with
+(1) Let $\varepsilon>0$, $g_1\in\mathcal{D}$, and $c=\sup|g_1|+\sup|u|$. By Lusin's theorem there is a compact set $C\subseteq K$ with
 $\mu(K\setminus C)\leq\varepsilon$ on which $u$ is continuous. As $C$ is compact and $\mathcal{D}$ is directed, there is $g\in\mathcal{D}$ with
 $g\leq g_1$ and $g<u+\varepsilon$ on $C$. So $\mu(u)\leq\mu(g)\leq\mu(u)+\varepsilon\mu(K)+\varepsilon c$. The second statement follows, since a bounded upper semicontinuous
 function is the pointwise infimum of the continuous functions above it.
@@ -78,7 +78,7 @@ Let $X$ be a compact convex set.
   uniformly dense in $C(X)$.
 \item Let $u$ be a bounded upper semicontinuous concave function and $v$ a bounded lower semicontinuous convex function on
   $X$ with $u(x)<v(x)$ for all $x\in X$. Then there is $a\in A(X)$ with $u(x)<a(x)<v(x)$ for all $x\in X$.
-\item Let $v$ be a bounded lower semicontinuous convex function on $X$, $x_0\in X$ and $s<v(x_0)$. Then there is
+\item Let $v$ be a bounded lower semicontinuous convex function on $X$, $x_0\in X$, and $s<v(x_0)$. Then there is
   $a\in A(X)$ with $a(x_0)>s$ and $a(x)<v(x)$ for all $x\in X$.
 \end{enumerate}
 \end{lemma}
@@ -97,7 +97,7 @@ U&=\{(x,r)\in X\times\mathbb{R}:-R\leq r\leq u(x)\},\\
 V&=\{(x,r)\in X\times\mathbb{R}:v(x)\leq r\leq R\}
 \end{aligned}
 \]
-are disjoint, nonempty, compact and convex. By Theorem~\ref{thm:separation} there are a continuous linear functional
+are disjoint, nonempty, compact, and convex. By Theorem~\ref{thm:separation} there are a continuous linear functional
 $\varphi$ on $E$ and $c,\alpha\in\mathbb{R}$ with $\varphi(x)+cr<\alpha$ for $(x,r)\in U$ and $\varphi(x)+cr>\alpha$ for
 $(x,r)\in V$. For $x\in X$ this gives $cu(x)<\alpha-\varphi(x)<cv(x)$, so $c>0$, and $a(x)=(\alpha-\varphi(x))/c$ has the required
 properties.
@@ -143,8 +143,8 @@ applied to $C$. Since the restrictions to $C$ of the functions in $A(X)$ are in 
 \begin{lemma}\label{lem:simple-measures}
 \uses{thm:barycentre}
 \source{\cite[Proposition~I.2.3]{Alfsen1971}}
-Let $X$ be a compact convex set, $\mu\in P(X)$, $g\in C(X)$ and $\varepsilon>0$. There are points $x_1,\dots,x_n$ of $X$ and
-$t_1,\dots,t_n>0$ with $\sum_jt_j=1$, $\sum_jt_jx_j=r(\mu)$ and $|\sum_jt_jg(x_j)-\mu(g)|\leq\varepsilon$.
+Let $X$ be a compact convex set, $\mu\in P(X)$, $g\in C(X)$, and $\varepsilon>0$. There are points $x_1,\dots,x_n$ of $X$ and
+$t_1,\dots,t_n>0$ with $\sum_jt_j=1$, $\sum_jt_jx_j=r(\mu)$, and $|\sum_jt_jg(x_j)-\mu(g)|\leq\varepsilon$.
 \end{lemma}
 
 \begin{proof}
@@ -166,7 +166,7 @@ with barycentre $x$.
 \begin{proof}
 \uses{thm:barycentre, def:extreme-point}
 If $x=ty+(1-t)z$ with $y\neq z$ and $0<t<1$, then $t\delta_y+(1-t)\delta_z$ is another measure with barycentre $x$.
-Conversely let $x$ be extreme, $r(\mu)=x$ and $\mu\neq\delta_x$. Then there is a point $z\neq x$ in the support of $\mu$. Let $W$ be a
+Conversely let $x$ be extreme, $r(\mu)=x$, and $\mu\neq\delta_x$. Then there is a point $z\neq x$ in the support of $\mu$. Let $W$ be a
 closed convex neighbourhood of $z$ in $X$ with $x\notin W$, and let $t=\mu(W)>0$. By Theorem~\ref{thm:barycentre}(3), $t<1$. So
 $\mu=t\mu_1+(1-t)\mu_2$ with $\mu_1,\mu_2\in P(X)$ and $\mu_1$ carried by $W$. Then $x=t\,r(\mu_1)+(1-t)r(\mu_2)$ and
 $r(\mu_1)\in W$ is different from $x$, which contradicts the extremality of $x$.
@@ -188,10 +188,10 @@ So $\check f=-\widehat{(-f)}$ and $\check f\leq f\leq\hat f$.
 
 \begin{lemma}\label{lem:envelopes}
 \uses{def:envelopes, thm:barycentre, def:extreme-point}
-\source{\cite[Proposition~I.1.6, Corollary~I.3.6 and Proposition~I.4.1]{Alfsen1971}}
+\source{\cite[Proposition~I.1.6, Corollary~I.3.6, and Proposition~I.4.1]{Alfsen1971}}
 Let $X$ be a compact convex set and $f$ and $g$ bounded functions on $X$.
 \begin{enumerate}
-\item $\hat f$ is bounded, upper semicontinuous and concave, and $\hat f\leq u$ for every bounded upper semicontinuous concave function
+\item $\hat f$ is bounded, upper semicontinuous, and concave, and $\hat f\leq u$ for every bounded upper semicontinuous concave function
   $u\geq f$.
 \item $\widehat{f+g}\leq\hat f+\hat g$, $\widehat{tf}=t\hat f$ for $t\geq0$, $\widehat{f+a}=\hat f+a$ for $a\in A(X)$, and
   $|\hat f-\hat g|\leq\sup_{x\in X}|f(x)-g(x)|$.
@@ -199,7 +199,7 @@ Let $X$ be a compact convex set and $f$ and $g$ bounded functions on $X$.
   \[
   \hat f(x)=\max\{\mu(f):\mu\in P(X),\ r(\mu)=x\}=\sup\Bigl\{\sum_{j=1}^nt_jf(x_j)\Bigr\},
   \]
-  where the supremum is over all $n\geq1$, $x_j\in X$ and $t_j\geq0$ with $\sum_jt_j=1$ and $\sum_jt_jx_j=x$.
+  where the supremum is over all $n\geq1$, $x_j\in X$, and $t_j\geq0$ with $\sum_jt_j=1$ and $\sum_jt_jx_j=x$.
 \item A point $x\in X$ is extreme if and only if $\hat h(x)=h(x)$ for all $h\in C(X)$.
 \end{enumerate}
 \end{lemma}
@@ -226,14 +226,14 @@ Theorem~\ref{thm:bauer-extreme-points}.
 \begin{proposition}\label{prop:semicontinuous-barycentre}
 \uses{thm:barycentre}
 \source{\cite[Proposition~4.7]{LukesMalyNetukaSpurny2010}}
-Let $X$ be a compact convex set, $\mu\in P(X)$ and $f$ a bounded convex function on $X$ that is lower semicontinuous or upper
+Let $X$ be a compact convex set, $\mu\in P(X)$, and $f$ a bounded convex function on $X$ that is lower semicontinuous or upper
 semicontinuous. Then $f(r(\mu))\leq\mu(f)$. If moreover $f$ is affine, then $f(r(\mu))=\mu(f)$.
 \end{proposition}
 
 \begin{proof}
 \uses{thm:barycentre, lem:affine-separation, lem:simple-measures, lem:regular-measures}
 If $f$ is lower semicontinuous and $a\in A(X)$ satisfies $a\leq f$, then $a(r(\mu))=\mu(a)\leq\mu(f)$, and
-Lemma~\ref{lem:affine-separation}(3) gives the inequality. Let $f$ be upper semicontinuous, $g\in C(X)$ with $g\geq f$ and
+Lemma~\ref{lem:affine-separation}(3) gives the inequality. Let $f$ be upper semicontinuous, $g\in C(X)$ with $g\geq f$, and
 $\varepsilon>0$. For $x_j$ and $t_j$ as in Lemma~\ref{lem:simple-measures},
 \[
 f(r(\mu))\leq\sum_jt_jf(x_j)\leq\sum_jt_jg(x_j)\leq\mu(g)+\varepsilon .
@@ -351,13 +351,13 @@ and $\mu=\nu$ by Lemma~\ref{lem:affine-separation}(1).
 
 \begin{proposition}\label{prop:maximal-measures}
 \uses{def:choquet-order, def:extreme-point}
-\source{\cite[Corollaries~3.59 and~3.60, Proposition~3.69 and Theorem~3.70]{LukesMalyNetukaSpurny2010}}
+\source{\cite[Corollaries~3.59 and~3.60, Proposition~3.69, and Theorem~3.70]{LukesMalyNetukaSpurny2010}}
 Let $X$ be a compact convex set.
 \begin{enumerate}
 \item If $\mu$ and $\nu$ are maximal and $s,t\geq0$, then $s\mu+t\nu$ is maximal.
 \item If $\mu$ is maximal and $\nu\in M^+(X)$ is absolutely continuous with respect to $\mu$, then $\nu$ is maximal.
 \item A measure $\mu\in M^+(X)$ that is carried by a Borel set contained in $\operatorname{ext}X$ is maximal.
-\item The boundary measures form a linear subspace of $M(X)$ that contains with $\mu$ the measures $|\mu|$, $\mu^+$ and $\mu^-$.
+\item The boundary measures form a linear subspace of $M(X)$ that contains with $\mu$ the measures $|\mu|$, $\mu^+$, and $\mu^-$.
 \item If $\theta\colon X\to Y$ is an affine homeomorphism, then $\mu\in M^+(X)$ is maximal if and only if its image
   $B\mapsto\mu(\theta^{-1}(B))$ is a maximal measure on $Y$.
 \end{enumerate}
@@ -432,7 +432,7 @@ gives
 
 \begin{theorem}[Choquet--Bishop--de Leeuw theorem]\label{thm:choquet-bishop-de-leeuw}
 \uses{def:choquet-order, def:extreme-point, def:baire-sets, thm:barycentre}
-\source{\cite[Proposition~I.4.6, Theorem~I.4.8 and Corollary~I.4.12 with its Remark]{Alfsen1971};
+\source{\cite[Proposition~I.4.6, Theorem~I.4.8, and Corollary~I.4.12 with its Remark]{Alfsen1971};
   \cite[Theorem~3.79]{LukesMalyNetukaSpurny2010}}
 Let $\mu$ be a maximal measure on a compact convex set $X$.
 \begin{enumerate}
@@ -550,7 +550,7 @@ $\mu_{tx+(1-t)y}=t\mu_x+(1-t)\mu_y$ for $x,y\in X$ and $0\leq t\leq1$.
 
 \begin{proof}
 \uses{lem:envelopes, thm:maximal-existence, prop:semicontinuous-barycentre, prop:maximal-measures, thm:mokobodzki, lem:affine-separation, lem:choquet-order}
-Let $X$ be a Choquet simplex, $f$ continuous and convex and $x\in X$. By Lemma~\ref{lem:envelopes}(3) there is $\nu\in P(X)$ with
+Let $X$ be a Choquet simplex, $f$ continuous and convex, and $x\in X$. By Lemma~\ref{lem:envelopes}(3) there is $\nu\in P(X)$ with
 $r(\nu)=x$ and $\nu(f)=\hat f(x)$. A maximal measure $\nu'$ with $\nu\prec\nu'$ has barycentre $x$, so it is $\mu_x$. By
 Proposition~\ref{prop:semicontinuous-barycentre}, applied to $-\hat f$,
 \[
@@ -573,7 +573,7 @@ $\mu(f)\leq\hat f(x)=m(f)$ for all continuous convex $f$ by Lemma~\ref{lem:envel
 \uses{def:choquet-simplex, def:affine-functions}
 \source{\cite[Corollary~II.3.9 and Theorem~II.3.10]{Alfsen1971};
   \cite[Theorem~6.6]{LukesMalyNetukaSpurny2010}}
-Let $X$ be a Choquet simplex, $u$ a bounded upper semicontinuous convex function and $v$ a bounded lower semicontinuous concave function
+Let $X$ be a Choquet simplex, $u$ a bounded upper semicontinuous convex function, and $v$ a bounded lower semicontinuous concave function
 on $X$.
 \begin{enumerate}
 \item If $u(x)<v(x)$ for all $x\in X$, then there is $a\in A(X)$ with $u(x)<a(x)<v(x)$ for all $x\in X$.
@@ -702,7 +702,7 @@ $P(\operatorname{ext}X)$.
 \uses{thm:barycentre, prop:maximal-measures, thm:choquet-meyer, thm:krein-milman}
 By Theorem~\ref{thm:barycentre} the barycentre map is continuous on $P(L)$, it preserves convex combinations, and its image is the closed convex hull of $L$.
 The measures in $P(L)$ are maximal by Proposition~\ref{prop:maximal-measures}(3), so $\mu=\mu_{r(\mu)}$ for $\mu\in P(L)$ and the map is
-injective. As $P(L)$ is compact, it is a homeomorphism onto its image. If $r(\mu)=ty+(1-t)z$ with $\mu\in P(L)$, $y,z\in X$ and $0<t<1$, then
+injective. As $P(L)$ is compact, it is a homeomorphism onto its image. If $r(\mu)=ty+(1-t)z$ with $\mu\in P(L)$, $y,z\in X$, and $0<t<1$, then
 $\mu=t\mu_y+(1-t)\mu_z$ by Theorem~\ref{thm:choquet-meyer}. So $\mu_y$ and $\mu_z$ are carried by $L$, and $y$ and $z$ are in the image. The last
 statement follows from Theorem~\ref{thm:krein-milman}.
 \end{proof}
@@ -716,7 +716,7 @@ Let $F$ be a nonempty closed convex face of a compact convex set $X$.
 \item If $\mu\in P(X)$ and $r(\mu)\in F$, then $\mu$ is carried by $F$.
 \item If $X$ is a Choquet simplex, then so is $F$, and $\operatorname{ext}F=F\cap\operatorname{ext}X$. For $x\in F$ the maximal probability
   measure on $F$ with barycentre $x$ is $\mu_x$.
-\item Let $X$ be a Choquet simplex, $a\in A(F)$ and $w_1,\dots,w_n\in A(X)$, $n\geq1$, with $w_i\geq0$ on $X$ and $0\leq a\leq w_i$ on $F$ for
+\item Let $X$ be a Choquet simplex, $a\in A(F)$, and $w_1,\dots,w_n\in A(X)$, $n\geq1$, with $w_i\geq0$ on $X$ and $0\leq a\leq w_i$ on $F$ for
   all $i$. Then $a$ has an extension $b\in A(X)$ with $0\leq b\leq w_i$ for all $i$. So every $a\in A(F)$ has an extension
   $b\in A(X)$ with $\min a\leq b\leq\max a$.
 \end{enumerate}
@@ -785,7 +785,7 @@ By Theorem~\ref{thm:simplex-faces}(2), $F$ is a Choquet simplex. Suppose first t
 Theorem~\ref{thm:lazar-lindenstrauss} we may assume that $F=\varprojlim\Delta_n$ for maps $\pi_n$ as there. The preimage under $\pi_n$ of a vertex of
 $\Delta_n$ is a nonempty closed convex face of $\Delta_{n+1}$, so it contains a vertex of $\Delta_{n+1}$ by Theorem~\ref{thm:krein-milman}. After successive permutations of the coordinates we
 have $\pi_n(v_i)=v_i$ for $i\leq n$ and $\pi_n(v_{n+1})=(c_0,\dots,c_n)\in\Delta_n$, where the $c_i$ depend on $n$. Let $h_0^n,\dots,h_n^n\in A(F)$ be the
-coordinates of the map $\rho_n\colon F\to\Delta_n$. Then $h_i^n\geq0$, $\sum_ih_i^n=1$ and
+coordinates of the map $\rho_n\colon F\to\Delta_n$. Then $h_i^n\geq0$, $\sum_ih_i^n=1$, and
 \[
 h_i^n=h_i^{n+1}+c_ih_{n+1}^{n+1}\qquad(0\leq i\leq n).
 \]
@@ -807,7 +807,7 @@ The theorem can fail if $F$ is not metrizable.
 
 \begin{definition}[Function spaces and Choquet boundaries]\label{def:function-space}
 \uses{def:affine-functions, def:weak-star-topology, thm:hahn-banach, thm:riesz-representation}
-\source{\cite[Definitions~3.1, 3.4 and~4.25]{LukesMalyNetukaSpurny2010}}
+\source{\cite[Definitions~3.1, 3.4, and~4.25]{LukesMalyNetukaSpurny2010}}
 Let $K$ be a nonempty compact Hausdorff space. A \emph{function space} on $K$ is a linear subspace $H$ of the space $C(K)$ of continuous real
 functions that contains the constants and separates the points of $K$. Its \emph{state space} is the set
 \[
@@ -865,7 +865,7 @@ Choquet announced the theory in three notes of 1956 on convex cones with a compa
 uniqueness and two on the existence of integral representations by extreme points
 \cite{Choquet1956Unicite}, \cite{Choquet1956Existence}. They treated under one point of view several
 representations known from analysis, such as those of completely monotone functions, of continuous
-positive definite functions and of positive harmonic functions. Among the motives was Martin's
+positive definite functions, and of positive harmonic functions. Among the motives was Martin's
 representation of positive harmonic functions \cite[Section~3.12]{LukesMalyNetukaSpurny2010}. The notes
 also contain the general notion of a simplex, defined by intersections of homothetic copies, and the
 theorem that in a simplex the representing measure on the extreme points is unique. The proof of
@@ -873,7 +873,7 @@ Theorem~\ref{thm:choquet-representation} by a strictly convex continuous functio
 Proposition~\ref{prop:extreme-points-gdelta}, is Herv\'e's, of 1961 \cite{Herve1961}. That extreme
 points are the points with only one representing measure was announced by Bauer in 1958
 \cite{Bauer1958}; the characterisation of the simplices with a closed set of extreme points is also
-due to Bauer, in 1961 \cite{Bauer1961}. For these credits see the notes to Sections~I.2, I.4, II.3 and
+due to Bauer, in 1961 \cite{Bauer1961}. For these credits see the notes to Sections~I.2, I.4, II.3, and
 II.4 in the book of Alfsen \cite{Alfsen1971}.
 
 Bishop and de Leeuw removed the hypothesis of metrizability in 1959. They introduced maximal measures,
@@ -905,6 +905,6 @@ Lindenstrauss represented the metrizable simplices as inverse limits in 1971, in
 spaces whose duals are $L^1$ spaces \cite{LazarLindenstrauss1971}.
 
 The text follows the book of Alfsen \cite{Alfsen1971} and the more general account for function spaces by
-Luke\v{s}, Mal\'{y}, Netuka and Spurn\'{y} \cite{LukesMalyNetukaSpurny2010}; for simplices see also the
-survey of Fonf, Lindenstrauss and Phelps \cite{FonfLindenstraussPhelps2001}. Alfsen defines a simplex by the
+Luke\v{s}, Mal\'{y}, Netuka, and Spurn\'{y} \cite{LukesMalyNetukaSpurny2010}; for simplices see also the
+survey of Fonf, Lindenstrauss, and Phelps \cite{FonfLindenstraussPhelps2001}. Alfsen defines a simplex by the
 lattice property of Theorem~\ref{thm:simplex-order}(3).

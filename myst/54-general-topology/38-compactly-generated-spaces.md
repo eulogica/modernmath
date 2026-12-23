@@ -36,7 +36,7 @@ Let $X$ be a topological space. The following are equivalent:
 :::
 
 :::{prf:proof}
-The equivalence of (a), (b) and (c) is {prf:ref}`prop-coherent-criteria` for the set of the compact subsets of $X$. In (d) the inverse
+The equivalence of (a), (b), and (c) is {prf:ref}`prop-coherent-criteria` for the set of the compact subsets of $X$. In (d) the inverse
 image of an open set under a continuous map is always open. Let (a) hold, and let $U\subseteq X$ be such that $g^{-1}(U)$ is open for all $C$
 and $g$ as in (d). For a compact set $K\subseteq X$ the subspace $K$ is a compact space, and the inverse image of $U$ under its inclusion is
 $U\cap K$. So $U\cap K$ is open in $K$ for every $K$, and $U$ is open. Conversely, let (d) hold, and let $U\subseteq X$ be such that $U\cap K$
@@ -87,7 +87,7 @@ Let $X$ be a topological space.
 :::{prf:proof}
 (1) The second condition is the first one for the complements. Let the first condition hold and let $f$ be as in the third. If $W\subseteq Y$ is
 open, then $g^{-1}(f^{-1}(W))$ is open for all $g$, so $f^{-1}(W)$ is open. Conversely, let the third condition hold and let $U\subseteq X$ be such
-that $g^{-1}(U)$ is open for all $g$. Let $Y=\{0,1\}$ with the open sets $\emptyset$, $\{1\}$ and $Y$, and let $f\colon X\to Y$ be the map with
+that $g^{-1}(U)$ is open for all $g$. Let $Y=\{0,1\}$ with the open sets $\emptyset$, $\{1\}$, and $Y$, and let $f\colon X\to Y$ be the map with
 $f^{-1}(\{1\})=U$. All the composites $f\circ g$ are continuous, so $f$ is continuous and $U$ is open.
 
 (2) If $X$ is compactly generated, condition (d) of {prf:ref}`prop-compactly-coherent-criteria` holds, because there $C$ ranges over all compact
@@ -106,7 +106,7 @@ sequential. By (1) the space $X$ is compactly generated.
 :::{prf:proposition} Quotients and sums of compactly generated spaces
 :label: prop-compactly-generated-quotients
 
-1. Let $X$ be a compactly generated space, $Y$ a topological space and $f\colon X\to Y$ a map such that the topology of $Y$ is coinduced by $f$.
+1. Let $X$ be a compactly generated space, $Y$ a topological space, and $f\colon X\to Y$ a map such that the topology of $Y$ is coinduced by $f$.
    Then $Y$ is compactly generated. In particular, if there is a quotient map $X\to Y$, then $Y$ is compactly generated.
 1. The sum of a family of compactly generated spaces is compactly generated.
 
@@ -189,10 +189,10 @@ credits are given by Engelking (p. 155 of {cite}`Engelking1989`).
 
 The notion became important in algebraic topology with the paper of 1967 in which Steenrod
 proposed the compactly generated Hausdorff spaces as a convenient category of spaces
-{cite:p}`Steenrod1967`. Steenrod credited Spanier, Weingram and Brown with earlier work on it
+{cite:p}`Steenrod1967`. Steenrod credited Spanier, Weingram, and Brown with earlier work on it
 (p. 114 of {cite}`EscardoLawsonSimpson2004`). Compactly generated spaces without a separation
 axiom, as in {prf:ref}`def-compactly-generated-space`, were studied by Vogt in 1971
-{cite:p}`Vogt1971`, and Escardó, Lawson and Simpson compared them with several related classes
+{cite:p}`Vogt1971`, and Escardó, Lawson, and Simpson compared them with several related classes
 of spaces in 2004 {cite:p}`EscardoLawsonSimpson2004`.
 
 Leray in 1950 {cite:p}`Leray1950` and Bourbaki in 1951 defined proper maps between locally
@@ -205,7 +205,7 @@ no. 3, Proposition 7 of {cite}`Bourbaki1989` if moreover $Y$ is locally compact.
 The names are not used uniformly. For Willard a $k$-space, or compactly generated space, is a
 compactly coherent space (Definition 43.8 of {cite}`Willard1970`); for Engelking a $k$-space is
 moreover a Hausdorff space (Section 3.3 of {cite}`Engelking1989`). The compactly generated
-spaces of the text are those of Escardó, Lawson and Simpson. The text follows these three
+spaces of the text are those of Escardó, Lawson, and Simpson. The text follows these three
 sources, and extends to arbitrary spaces what Engelking proves for Hausdorff spaces.
 
 % formalisation-note

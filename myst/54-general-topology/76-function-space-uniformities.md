@@ -4,10 +4,10 @@
 The set of all maps from a set $X$ to a uniform space $Y$ is a uniform space in several ways. For a set $\mathfrak{S}$
 of subsets of $X$, the uniformity of $\mathfrak{S}$-convergence describes uniform convergence on the sets of
 $\mathfrak{S}$ ({prf:ref}`def-s-convergence` and {prf:ref}`prop-s-convergence`). Uniform convergence,
-pointwise convergence and compact convergence are special cases. If $Y$ is complete, these spaces are complete, and
+pointwise convergence, and compact convergence are special cases. If $Y$ is complete, these spaces are complete, and
 under a condition on $\mathfrak{S}$ the continuous maps form a closed subset
 ({prf:ref}`thm-function-space-complete`). The section also treats metrics for uniform convergence
-({prf:ref}`prop-uniform-metric`), the maps between spaces of maps ({prf:ref}`prop-s-convergence-maps`)
+({prf:ref}`prop-uniform-metric`), the maps between spaces of maps ({prf:ref}`prop-s-convergence-maps`),
 and the continuity of the evaluation map ({prf:ref}`prop-evaluation-continuity`).
 
 Limits of families of maps along a filter are those of [](#sec-uniform-convergence). For spaces of continuous
@@ -16,7 +16,7 @@ linear maps, see {prf:ref}`def-s-topology`. Uniform spaces need not be Hausdorff
 :::{prf:definition} Uniformity of $\mathfrak{S}$-convergence
 :label: def-s-convergence
 
-Let $X$ be a set, $Y$ a uniform space and $\mathcal{F}(X,Y)$ the set of all maps $X\to Y$. For $A\subseteq X$ and an
+Let $X$ be a set, $Y$ a uniform space, and $\mathcal{F}(X,Y)$ the set of all maps $X\to Y$. For $A\subseteq X$ and an
 entourage $V$ of $Y$ let
 $$
 W(A,V)=\{(u,v)\in\mathcal{F}(X,Y)\times\mathcal{F}(X,Y):(u(x),v(x))\in V\text{ for all }x\in A\}.
@@ -35,9 +35,9 @@ $$
    set of the compact subsets of $X$, one speaks of the uniformity and the topology of *compact convergence*, and
    writes $\mathcal{F}_c(X,Y)$.
 1. A set $H\subseteq\mathcal{F}(X,Y)$ carries the induced uniformities. For a topological space $X$, $C(X,Y)$ is
-   the set of the continuous maps $X\to Y$, and $C_u(X,Y)$, $C_{\mathfrak{S}}(X,Y)$, $C_p(X,Y)$ and $C_c(X,Y)$ are this
+   the set of the continuous maps $X\to Y$, and $C_u(X,Y)$, $C_{\mathfrak{S}}(X,Y)$, $C_p(X,Y)$, and $C_c(X,Y)$ are this
    set with the uniformities induced by those of $\mathcal{F}_u(X,Y)$, $\mathcal{F}_{\mathfrak{S}}(X,Y)$,
-   $\mathcal{F}_p(X,Y)$ and $\mathcal{F}_c(X,Y)$.
+   $\mathcal{F}_p(X,Y)$, and $\mathcal{F}_c(X,Y)$.
 
 :::
 
@@ -48,7 +48,7 @@ uniformity of uniform convergence.
 :::{prf:proposition} Entourages and convergence
 :label: prop-s-convergence
 
-Let $X$ be a set, $Y$ a uniform space and $\mathfrak{S}$ a set of subsets of $X$.
+Let $X$ be a set, $Y$ a uniform space, and $\mathfrak{S}$ a set of subsets of $X$.
 
 1. The sets $W(X,V)$ for the entourages $V$ of $Y$ form a fundamental system of entourages of a uniformity on
    $\mathcal{F}(X,Y)$. If $\mathcal{B}$ is a fundamental system of entourages of $Y$, the finite intersections of the
@@ -70,7 +70,7 @@ Let $X$ be a set, $Y$ a uniform space and $\mathfrak{S}$ a set of subsets of $X$
 :::
 
 :::{prf:proof}
-(1) For entourages $V$ and $V'$ of $Y$ we have $W(X,V\cap V')=W(X,V)\cap W(X,V')$, $W(X,V^{-1})=W(X,V)^{-1}$ and
+(1) For entourages $V$ and $V'$ of $Y$ we have $W(X,V\cap V')=W(X,V)\cap W(X,V')$, $W(X,V^{-1})=W(X,V)^{-1}$, and
 $W(X,V)\circ W(X,V)\subseteq W(X,V\circ V)$, and $W(X,V)$ contains the diagonal. So the first claim follows from
 {prf:ref}`prop-entourage-bases`. The inverse image in $\mathcal{F}(X,Y)\times\mathcal{F}(X,Y)$ of the entourage
 $W(A,V)$ of $\mathcal{F}_u(A,Y)$ is the set $W(A,V)$, and $W(A,V)\subseteq W(A,V')$ if $V\subseteq V'$. So the second
@@ -135,7 +135,7 @@ $W(A_n,V_{1/m})\subseteq W(A,V_{1/m})$, so the countably many sets $W(A_n,V_{1/m
 :::{prf:proposition} Maps between spaces of maps
 :label: prop-s-convergence-maps
 
-Let $X$ be a set, $Y$ a uniform space and $\mathfrak{S}$ a set of subsets of $X$.
+Let $X$ be a set, $Y$ a uniform space, and $\mathfrak{S}$ a set of subsets of $X$.
 
 1. Let $Y$ carry the initial uniformity for a family $(h_j\colon Y\to Y_j)_{j\in J}$ of maps into uniform spaces.
    Then $\mathcal{F}_{\mathfrak{S}}(X,Y)$ carries the initial uniformity for the maps
@@ -155,7 +155,7 @@ Let $X$ be a set, $Y$ a uniform space and $\mathfrak{S}$ a set of subsets of $X$
 :::
 
 :::{prf:proof}
-Let $h\colon Y\to Y'$ be a map to a uniform space, $V'$ an entourage of $Y'$ and $A\subseteq X$. For
+Let $h\colon Y\to Y'$ be a map to a uniform space, $V'$ an entourage of $Y'$, and $A\subseteq X$. For
 $u,v\in\mathcal{F}(X,Y)$ we have
 $$
 (u,v)\in W\bigl(A,(h\times h)^{-1}(V')\bigr)\quad\text{if and only if}\quad(h\circ u,h\circ v)\in W(A,V').
@@ -181,7 +181,7 @@ entourage of $Y$. If $(u,v)\in W(A_k,V)$ for all $k$, then $(u\circ g,v\circ g)\
 :::{prf:theorem} Completeness of spaces of maps
 :label: thm-function-space-complete
 
-Let $X$ be a set, $Y$ a uniform space and $\mathfrak{S}$ a set of subsets of $X$.
+Let $X$ be a set, $Y$ a uniform space, and $\mathfrak{S}$ a set of subsets of $X$.
 
 1. If $Y$ is complete, then $\mathcal{F}_{\mathfrak{S}}(X,Y)$ is complete.
 1. Let $X$ be a topological space. The set of the maps $X\to Y$ whose restriction to every $A\in\mathfrak{S}$ is
@@ -222,7 +222,7 @@ set of the compact subsets. For the examples see {prf:ref}`thm-compactly-coheren
 :::{prf:proposition} Continuity of the evaluation map
 :label: prop-evaluation-continuity
 
-Let $X$ be a topological space, $Y$ a uniform space and $\mathfrak{S}$ a set of subsets of $X$ such that every point of
+Let $X$ be a topological space, $Y$ a uniform space, and $\mathfrak{S}$ a set of subsets of $X$ such that every point of
 $X$ has a neighbourhood that belongs to $\mathfrak{S}$. The map
 $$
 \mathcal{F}_{\mathfrak{S}}(X,Y)\times X\to Y,\qquad(u,x)\mapsto u(x),
@@ -243,7 +243,7 @@ weakly locally compact, for the set of the compact subsets, the condition on $\m
 :::{prf:example}
 :label: ex-function-space-uniformities
 
-1. On $C([0,1),\mathbb{R})$ the topologies of pointwise, compact and uniform convergence are pairwise different.
+1. On $C([0,1),\mathbb{R})$ the topologies of pointwise, compact, and uniform convergence are pairwise different.
    The functions $x\mapsto x^n$ converge to $0$ in the topology of compact convergence, but not in the topology of
    uniform convergence ({prf:ref}`ex-uniform-convergence`(1)). The restrictions to $[0,1)$ of the functions $u_n$ of
    {prf:ref}`ex-uniform-convergence`(3) converge to $0$ pointwise, but not uniformly on the compact set

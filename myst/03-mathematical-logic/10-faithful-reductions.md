@@ -28,7 +28,7 @@ $G$-embedding of $X$ into $Y$ is a faithful Borel reduction of $E^X_G$ to $E^Y_G
 :::{prf:theorem}
 :label: thm-orbit-reductions-faithful
 
-Let $G$ be a Polish group, $X$ a Borel $G$-space and $F$ a Borel equivalence
+Let $G$ be a Polish group, $X$ a Borel $G$-space, and $F$ a Borel equivalence
 relation on a standard Borel space $Y$. Every Borel reduction of $E^X_G$ to $F$
 is faithful. Consequently, if $f$ is a Borel
 reduction of $E^X_G$ to $F$ with $[f(X)]_F=Y$, then $E^X_G\sim_BF$.

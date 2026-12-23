@@ -20,7 +20,7 @@ subgroup of the next. The *final topology* on $G=\bigcup_nK_n$ declares
 $A\subseteq G$ open if and only if $A\cap K_n$ is open in $K_n$ for every $n$.
 It is a Hausdorff group topology. For the standard block embeddings
 $u\mapsto\mathrm{diag}(u,1)$ this defines the groups $SU(\infty)$,
-$SO(\infty)$, $Sp(\infty)$, $U(\infty)$ and $O(\infty)$.
+$SO(\infty)$, $Sp(\infty)$, $U(\infty)$, and $O(\infty)$.
 :::
 
 For a compact Lie group $K$, write $K^0$ for its identity component. Since
@@ -28,7 +28,7 @@ $K/K^0$ is finite and an abelian identity component is a torus (the trivial
 group allowed as a zero-dimensional torus), a compact Lie group $K$ is solvable
 exactly when $K^0$ is abelian and $K/K^0$ is solvable. The symbols
 $\operatorname{SU}(\infty)$, $\operatorname{SO}(\infty)$, $\operatorname{Sp}(\infty)$,
-$\operatorname{U}(\infty)$ and $\operatorname{O}(\infty)$ denote the increasing unions
+$\operatorname{U}(\infty)$, and $\operatorname{O}(\infty)$ denote the increasing unions
 $\varinjlim\operatorname{SU}(n)$, and so on, with the final topology for the
 standard block embeddings ({prf:ref}`def-final-topology`), unless another
 topology is specified.
@@ -357,12 +357,12 @@ elementary reason specific to the standard embeddings.
 :label: cor-lupini-inductive
 
 With the final topology, none of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$,
-$U(\infty)$ and $O(\infty)$ is extremely amenable.
+$U(\infty)$, and $O(\infty)$ is extremely amenable.
 :::
 
 :::{prf:proof}
 {prf:ref}`cor-ind-semisimple-classical` covers $\varinjlim\operatorname{SU}(n)$,
-$\varinjlim\operatorname{SO}(n)$ and $\varinjlim\operatorname{Sp}(n)$, and
+$\varinjlim\operatorname{SO}(n)$, and $\varinjlim\operatorname{Sp}(n)$, and
 {prf:ref}`prop-ind-determinants` covers $\varinjlim\operatorname{U}(n)$ and
 $\varinjlim\operatorname{O}(n)$.
 :::
@@ -691,10 +691,10 @@ nonmetrizable, so no compact metrizable space can contain it.
 :::{prf:theorem} Nonmetrizable universal minimal flows
 :label: thm-lupini-inductive-umf
 
-For each of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$, $U(\infty)$ and
+For each of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$, $U(\infty)$, and
 $O(\infty)$, with the final topology, the universal minimal flow contains a
 homeomorphic copy of $\beta\mathbb{N}$, and is therefore not metrizable. The
-Bohr compactifications of $SU(\infty)$, $SO(\infty)$ and $Sp(\infty)$ are
+Bohr compactifications of $SU(\infty)$, $SO(\infty)$, and $Sp(\infty)$ are
 trivial, and those of $U(\infty)$ and $O(\infty)$ are $\mathbb{T}$ and
 $\{1,-1\}$, through the determinant.
 :::
@@ -1067,7 +1067,7 @@ dense by minimality.
 :::{prf:theorem} Freeness of the universal minimal flows
 :label: thm-lupini-inductive-free
 
-Let $G$ be one of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$, $U(\infty)$ and
+Let $G$ be one of $SU(\infty)$, $SO(\infty)$, $Sp(\infty)$, $U(\infty)$, and
 $O(\infty)$, with the final topology. Every continuous action of $G$ on a
 nonempty compact Hausdorff space has a point fixed by an element of order
 two; in particular, $G$ admits no free action on a nonempty compact space, and the
@@ -1250,7 +1250,7 @@ topology, Cacciatori and Ursino noted in 2023 that the determinant excludes extr
 {cite:p}`CacciatoriUrsino2023`.
 
 Both questions have a negative answer, by {prf:ref}`thm-lupini-inductive` and
-{prf:ref}`thm-lupini-inductive-free`. The results of the section are due to Codenotti, Geiß and
+{prf:ref}`thm-lupini-inductive-free`. The results of the section are due to Codenotti, Geiß, and
 Lupini. They come from a preprint posted on Zenodo, which has not been refereed; its posted
 version, of 13 September 2026, lists Codenotti and Lupini as its authors
 {cite:p}`LupiniInductive2026`. The question in {prf:ref}`rem-ind-solvable-stages` is theirs.
@@ -1278,4 +1278,4 @@ finite-dimensional complex is weakly contractible {cite:p}`Miller1984`. McGibbon
 this in 1996 the statement on infinite loop spaces used here (Theorem 3 of
 {cite}`McGibbon1996`), which Kihara and Oda also record (Example 1.6(iii), p. 68 of
 {cite}`KiharaOda2012`). The Zabrodsky lemma in the form {eq}`eq-ind-zabrodsky-mapping` is taken
-from Cencelj, Dydak, Smrekar, Vavpetič and Virk (Lemma 2.1 of {cite}`CenceljEtAl2007`).
+from Cencelj, Dydak, Smrekar, Vavpetič, and Virk (Lemma 2.1 of {cite}`CenceljEtAl2007`).

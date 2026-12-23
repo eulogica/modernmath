@@ -44,7 +44,7 @@ positive.
 
 Let $A$ be a C*-algebra and $u\colon A\to B(H)$ a linear map. Then $u$ is
 completely positive if and only if there are a Hilbert space $K$, a
-$*$-homomorphism $\pi\colon A\to B(K)$ (unital if $A$ is unital) and a bounded
+$*$-homomorphism $\pi\colon A\to B(K)$ (unital if $A$ is unital), and a bounded
 operator $V\colon H\to K$ such that
 $$
 u(a)=V^*\pi(a)V\quad\text{for all }a\in A.

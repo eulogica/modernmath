@@ -8,7 +8,7 @@ description: "Order, lattices, and ordered algebraic structures, including parti
 This area of [ModernMath](#sec-modernmath) is the area 06-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat ordered algebraic
 structures, in the sub-area 06Fxx Ordered structures: partially ordered,
-bi-ordered and lattice-ordered groups, ordered rings and lattice-ordered rings.
+bi-ordered, and lattice-ordered groups, ordered rings, and lattice-ordered rings.
 Permanent tags assigned in this area begin with A; items that already had a
 tag keep it.
 
@@ -18,7 +18,7 @@ the [tree of ModernMath](https://modernmath.com/msc/06-XX/) shows the area
 with its sub-areas and subjects. *06Fxx Ordered structures* runs from
 [partially ordered groups](#sec-po-groups) through
 [bi-orderable groups](#sec-bi-orderable),
-[Archimedean groups](#sec-archimedean) and
+[Archimedean groups](#sec-archimedean), and
 [convex subgroups and Hahn's embedding theorem](#sec-convex-subgroups) to
 [lattice-ordered groups](#sec-l-groups), and then treats
 [ordered rings](#sec-ordered-rings) and
@@ -67,7 +67,7 @@ of 1939 {cite:p}`Lorenzen1939` and Clifford's paper on partially ordered abelian
 {cite:p}`Riesz1940` and Kantorovich {cite:p}`Kantorovich1937` came from functional analysis. In
 1942 Birkhoff gave the general theory of lattice-ordered groups {cite:p}`Birkhoff1942`. Ordered
 groups that need not be commutative were studied in the same decade by Levi {cite:p}`Levi1942`,
-Šimbireva {cite:p}`Simbireva1947`, Iwasawa {cite:p}`Iwasawa1948` and B. H. Neumann
+Šimbireva {cite:p}`Simbireva1947`, Iwasawa {cite:p}`Iwasawa1948`, and B. H. Neumann
 {cite:p}`Neumann1949`. In 1963 Holland represented the lattice-ordered groups by permutations of
 chains {cite:p}`Holland1963`. The orders of fields had been treated by Artin and Schreier in
 1927 {cite:p}`ArtinSchreier1927`, and lattice-ordered rings by Birkhoff and Pierce in 1956

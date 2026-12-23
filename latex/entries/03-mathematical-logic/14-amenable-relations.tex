@@ -12,7 +12,7 @@ hyperfinite (Theorem~\ref{thm:e-infinity-not-hyperfinite}).
 \uses{def:countable-er}
 \source{\cite[Definition~7.4.1]{Gao2009}}
 A \emph{finitely additive probability measure} on a set $X$ is a map
-$\mu$ from the subsets of $X$ to $[0,1]$ with $\mu(\emptyset)=0$, $\mu(X)=1$ and
+$\mu$ from the subsets of $X$ to $[0,1]$ with $\mu(\emptyset)=0$, $\mu(X)=1$, and
 $\mu(A\cup B)=\mu(A)+\mu(B)$ for disjoint $A,B$. A countable group $G$ is
 \emph{amenable} if there is such a measure on $G$ that is left invariant:
 $\mu(gA)=\mu(A)$ for all $g\in G$ and $A\subseteq G$.
@@ -40,7 +40,7 @@ both conditions are in fact equivalent to amenability.
 
 \begin{example}\label{ex:amenable-groups}
 \uses{def:amenable-group, def:folner}
-\source{\cite[Exercises~7.4.1, 7.4.3 and~7.4.4]{Gao2009}}
+\source{\cite[Exercises~7.4.1, 7.4.3, and~7.4.4]{Gao2009}}
 Finite groups are amenable, the groups $\mathbb{Z}^n$ satisfy the Reiter
 condition, and the Reiter condition passes to products of two groups.
 \end{example}
@@ -64,7 +64,7 @@ them sum to at most $1$, a contradiction.
 \begin{definition}[Amenable equivalence relations]\label{def:amenable-er}
 \uses{def:countable-er}
 \source{\cite[Definition~7.4.5]{Gao2009}}
-Let $X$ be a standard Borel space, $\mu$ a Borel probability measure on $X$ and
+Let $X$ be a standard Borel space, $\mu$ a Borel probability measure on $X$, and
 $E$ a countable Borel equivalence relation on $X$. Then $E$ is
 \emph{$\mu$-amenable} if there are Borel functions $\varphi_n\colon E\to\mathbb{R}_{\geq0}$
 such that $\sum_{y\mathrel{E}x}\varphi_n(x,y)=1$ for all $x\in X$ and $n$, and
@@ -77,7 +77,7 @@ $(x,x')\in E\cap(A\times A)$.
 \uses{def:amenable-er, def:folner}
 \source{\cite[Proposition~7.4.6]{Gao2009}}
 Let $G$ be a countable group that satisfies the Reiter condition, $X$ a Borel
-$G$-space and $\mu$ a Borel probability measure on $X$. Then $E^X_G$ is
+$G$-space, and $\mu$ a Borel probability measure on $X$. Then $E^X_G$ is
 $\mu$-amenable.
 \end{proposition}
 
@@ -127,14 +127,14 @@ equivalent to amenability \cite{Reiter1965}. These dates are taken from the hist
 Bühler and Kaimanovich \cite[Section~1]{BuhlerKaimanovich2021}.
 
 Zimmer extended amenability to ergodic actions and to equivalence relations with a measure
-\cite{Zimmer1977}, by a fixed point property for cocycles. Connes, Feldman and Weiss proved in 1981 that a
+\cite{Zimmer1977}, by a fixed point property for cocycles. Connes, Feldman, and Weiss proved in 1981 that a
 countable Borel equivalence relation that is $\mu$-amenable is hyperfinite after removal of a set of measure
 zero \cite{ConnesFeldmanWeiss1981}. A definition by families of probability measures on the classes that are
 asymptotically invariant, as in Definition~\ref{def:amenable-er}, was studied by Kaimanovich in 1997
 \cite{Kaimanovich1997}.
 
 Kechris brought amenability into the descriptive theory of equivalence relations in 1991, in order to answer
-a question of Slaman and Steel on Turing degrees \cite{Kechris1991}. Jackson, Kechris and Louveau replaced the
+a question of Slaman and Steel on Turing degrees \cite{Kechris1991}. Jackson, Kechris, and Louveau replaced the
 notion in 2002 by one that involves only Borel functions \cite[Section~2.4]{JacksonKechrisLouveau2002}. Whether
 every amenable relation in this sense is hyperfinite was left open there. Their paper also contains
 Theorem~\ref{thm:amenable-er-group} \cite[Proposition~2.5]{JacksonKechrisLouveau2002}. The text follows

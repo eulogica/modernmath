@@ -40,7 +40,7 @@ const NODES = [
   ["CMS", 330, 315, 74, "open", ["≅", "_CMS"], "conjugacy of Cantor minimal systems"],
   ["meas", 820, 315, 60, "borel", ["≡", "_m"], "measure equivalence"],
   ["plus3", 450, 260, 60, "borel", ["=", "^3+"], "=³⁺"],
-  ["graphs", 500, 205, 236, "nonborel", ["≅", "_graphs", " ∼ ≅", "_LO", " ∼ ≅", "_TFA"], "isomorphism of countable graphs, linear orders and torsion-free abelian groups"],
+  ["graphs", 500, 205, 236, "nonborel", ["≅", "_graphs", " ∼ ≅", "_LO", " ∼ ≅", "_TFA"], "isomorphism of countable graphs, linear orders, and torsion-free abelian groups"],
   ["iso0", 520, 150, 58, "nonborel", ["≅", "_i", "^0"], "isometry of zero-dimensional Polish metric spaces"],
   ["Elinf", 120, 95, 66, "borel", ["E", "_ℓ∞"], "E_ℓ∞"],
   ["orb", 640, 95, 60, "nonborel", ["E", "_orb"], "E_orb"],

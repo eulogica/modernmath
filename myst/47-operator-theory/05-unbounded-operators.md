@@ -46,7 +46,7 @@ Let $X$ and $Y$ be vector spaces over $\mathbb{F}$. A *partially defined
 operator* $T$ from $X$ to $Y$ is a pair of a subspace $D(T)$ of $X$, the
 *domain* of $T$, and a linear map $T\colon D(T)\to Y$; two partially defined
 operators are equal if they have the same domain and the same values on it. The
-*graph*, the *range* and the *kernel* of $T$ are
+*graph*, the *range*, and the *kernel* of $T$ are
 $$
 \begin{aligned}
 G(T)&=\{(x,Tx):x\in D(T)\}\subseteq X\times Y,\\
@@ -175,7 +175,7 @@ Let $X$ and $Y$ be normed spaces over $\mathbb{F}$, and give $X\times Y$ the pro
 topology, which is the topology of the norm $\|(x,y)\|=\max\{\|x\|,\|y\|\}$. A
 partially defined operator $T$ from $X$ to $Y$ is *closed* if its graph $G(T)$
 is closed in $X\times Y$; since $X\times Y$ is a metric space, this means that
-whenever $x_n\in D(T)$, $x_n\to x$ in $X$ and $Tx_n\to y$ in $Y$, then $x\in D(T)$
+whenever $x_n\in D(T)$, $x_n\to x$ in $X$, and $Tx_n\to y$ in $Y$, then $x\in D(T)$
 and $Tx=y$. It is *closable* if the closure $\overline{G(T)}$ of its graph is
 the graph of a partially defined operator from $X$ to $Y$. This operator is unique
 by {prf:ref}`prop-partially-defined-graph`(3); it is the *closure*
@@ -192,7 +192,7 @@ Let $X$ and $Y$ be normed spaces over $\mathbb{F}$, and let $T$ and $S$ be parti
 defined operators from $X$ to $Y$.
 
 1. $T$ is closable if and only if $(0,y)\in\overline{G(T)}$ implies $y=0$, that
-   is, if and only if $x_n\in D(T)$, $x_n\to0$ and $Tx_n\to y$ imply $y=0$.
+   is, if and only if $x_n\in D(T)$, $x_n\to0$, and $Tx_n\to y$ imply $y=0$.
 1. If $T$ is closed, then $T$ is closable and $\overline{T}=T$.
 1. If $T$ is closable, then $T\subseteq\overline{T}$, the closure $\overline{T}$
    is closed, and $\overline{T}\subseteq R$ for every closed extension $R$ of $T$:
@@ -293,7 +293,7 @@ $(0,x)\in G(\overline{T^{-1}})$, and $x=0$ by
 :label: def-formal-adjoint
 
 Let $H$ and $K$ be inner product spaces over $\mathbb{F}$, $T$ a partially defined
-operator from $H$ to $K$ and $S$ a partially defined operator from $K$ to $H$. The
+operator from $H$ to $K$, and $S$ a partially defined operator from $K$ to $H$. The
 operator $S$ is a *formal adjoint* of $T$ if
 $\langle Tx,y\rangle=\langle x,Sy\rangle$ for all $x\in D(T)$ and $y\in D(S)$. The
 relation is symmetric: taking complex conjugates gives
@@ -315,7 +315,7 @@ has this property, then $\langle x,z-z'\rangle=0$ for all $x$ in the dense subsp
 $D(T)$, hence, as $x\mapsto\langle x,z-z'\rangle$ is continuous by the
 Cauchy–Schwarz inequality, for $x=z-z'$, and $z=z'$. The domain $D(T^*)$ is a
 subspace and $T^*$ is linear: $0\in D(T^*)$, with $z=0$, and for
-$y,y'\in D(T^*)$, $\lambda\in\mathbb{F}$ and $x\in D(T)$,
+$y,y'\in D(T^*)$, $\lambda\in\mathbb{F}$, and $x\in D(T)$,
 $$
 \langle Tx,y+\lambda y'\rangle=\langle x,T^*y\rangle+\bar\lambda\langle x,T^*y'\rangle
 \quad\text{and}\quad\bar\lambda\langle x,T^*y'\rangle=\langle x,\lambda T^*y'\rangle,
@@ -489,9 +489,9 @@ A symmetric operator that is defined on the whole of a Hilbert space is bounded
 theory from bounded to unbounded operators therefore considers operators with a domain
 {cite:p}`vonNeumann1929Operators`. It calls Hermitian the symmetric operators whose domain spans
 a dense subspace, compares them by extension, and calls hypermaximal those that are called
-self-adjoint here, a notion that it credits to E. Schmidt (Definitions 6, 7 and 9 of
+self-adjoint here, a notion that it credits to E. Schmidt (Definitions 6, 7, and 9 of
 {cite}`vonNeumann1929Operators`). The book of Stone of 1932 gives a systematic exposition
-{cite:p}`Stone1932`. Schmüdgen counts the papers of Carleman, von Neumann and Stone among the
+{cite:p}`Stone1932`. Schmüdgen counts the papers of Carleman, von Neumann, and Stone among the
 pioneering works on unbounded symmetric and self-adjoint operators (Section 3.6 of
 {cite}`Schmudgen2012`).
 
@@ -503,7 +503,7 @@ adjoint is found from the orthogonal complement of a graph, as in
 
 The text follows the books of Weidmann (Chapters 4 and 5 of {cite}`Weidmann1980`) and Schmüdgen
 (Chapters 1 and 3 of {cite}`Schmudgen2012`). Both treat operators between Hilbert spaces; the
-results on closed operators, closures and cores are stated here for normed spaces. In the
+results on closed operators, closures, and cores are stated here for normed spaces. In the
 terminology of Weidmann an operator is Hermitian if it satisfies the identity of
 {prf:ref}`def-unbounded-self-adjoint`, and symmetric if it is also densely defined (Section 4.4
 of {cite}`Weidmann1980`); Schmüdgen calls it symmetric in both cases (Definition 3.1 of

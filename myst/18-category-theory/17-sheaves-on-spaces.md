@@ -4,7 +4,7 @@
 A presheaf on a topological space assigns to each open set a set of
 “sections”, with restriction maps to smaller open sets; it is a sheaf when
 sections are determined by their restrictions to an open cover and compatible
-local sections glue. Continuous functions, continuous sections of a map and
+local sections glue. Continuous functions, continuous sections of a map, and
 locally constant functions form sheaves, and the stalks of a sheaf at the
 points of the space determine its morphisms. The sheaf
 condition says that a presheaf sends the colimits that express open sets as

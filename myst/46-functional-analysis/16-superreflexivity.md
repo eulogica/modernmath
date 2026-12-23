@@ -84,7 +84,7 @@ so it is not superreflexive.
 
 Reflexivity cannot be read off from the finite-dimensional subspaces of a space. James isolated
 the part of it that can, in papers of 1972 that go back to a lecture of 1967. There James
-introduced finite representability, the finite tree property and superreflexivity
+introduced finite representability, the finite tree property, and superreflexivity
 ({cite}`James1972SelfDual`; {cite}`James1972SuperReflexive`); see Section 11.1 of
 {cite}`AlbiacKalton2006`. This continued the work of 1964 on uniformly non-square spaces
 {cite:p}`James1964NonSquare`. James showed that a uniformly non-square space does not have the

@@ -32,7 +32,7 @@ faithful and essentially surjective functor is part of an equivalence.
 :::
 
 :::{prf:proof}
-Let $F$, $G$, $\eta$ and $\epsilon$ form an equivalence. The isomorphisms
+Let $F$, $G$, $\eta$, and $\epsilon$ form an equivalence. The isomorphisms
 $\epsilon_d\colon FGd\to d$ show that $F$ is essentially surjective. Since
 $GFf=\eta_{c'}f\eta_c^{-1}$ for $f\colon c\to c'$, the functor $F$ is faithful,
 and by symmetry so is $G$. Given $k\colon Fc\to Fc'$, put
@@ -89,9 +89,9 @@ so two categories are equivalent if and only if their skeletons are isomorphic.
 :label: rem-equivalence-invariance
 
 Notions defined by composition and by the existence of morphisms, such as
-isomorphisms, monomorphisms, epimorphisms and the limits and colimits of
+isomorphisms, monomorphisms, epimorphisms, and the limits and colimits of
 [](#sec-limits), are invariant under equivalence: an equivalence
-preserves, reflects and creates all limits and colimits
+preserves, reflects, and creates all limits and colimits
 ({prf:ref}`prop-creation`). Every equivalence can be made into an adjoint equivalence
 ({prf:ref}`prop-adjoint-equivalence`).
 Properties that depend on the objects themselves, such as having exactly one

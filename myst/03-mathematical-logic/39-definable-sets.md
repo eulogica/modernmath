@@ -14,7 +14,7 @@ operations under which they are closed. After the dependence on the parameters a
 language ({prf:ref}`prop-definable-parameters`) come the Boolean operations
 ({prf:ref}`prop-definable-sets-boolean-algebra`), the changes of variables
 ({prf:ref}`prop-definable-substitution`), points and diagonals
-({prf:ref}`prop-definable-points`) and the projections
+({prf:ref}`prop-definable-points`), and the projections
 ({prf:ref}`thm-definable-projection`), which correspond to quantifiers. Two criteria
 show that a set is not definable: definable sets are invariant under automorphisms
 ({prf:ref}`prop-definable-automorphisms` and
@@ -42,7 +42,7 @@ is the disjoint union of any two sets.
 :::{prf:definition} Definable set
 :label: def-definable-set
 
-Let $M$ be an $L$-structure, $A\subseteq M$ and $I$ a set. A subset $D$ of $M^I$ is
+Let $M$ be an $L$-structure, $A\subseteq M$, and $I$ a set. A subset $D$ of $M^I$ is
 *$A$-definable*, or *definable over $A$*, if there is an $L(A)$-formula
 $\varphi$, with free variables among $(x_i)_{i\in I}$, such that
 $$
@@ -80,7 +80,7 @@ $x_1=0\vee\exists y\,(x_1\cdot y=1)$, since the units of $F[X]$ are the nonzero 
 :::{prf:proposition} Parameters and language
 :label: prop-definable-parameters
 
-Let $M$ be an $L$-structure, $A\subseteq M$, $I$ a set and $D\subseteq M^I$.
+Let $M$ be an $L$-structure, $A\subseteq M$, $I$ a set, and $D\subseteq M^I$.
 
 1. The set $D$ is $\emptyset$-definable if and only if $D=\{b:M\models\varphi[b]\}$
    for an $L$-formula $\varphi$ with free variables among $(x_i)_{i\in I}$.
@@ -123,21 +123,21 @@ the argument of (4). The converse is (4).
 :::{prf:proposition} Boolean operations
 :label: prop-definable-sets-boolean-algebra
 
-Let $M$ be an $L$-structure, $A\subseteq M$ and $I$ a set.
+Let $M$ be an $L$-structure, $A\subseteq M$, and $I$ a set.
 
 1. The sets $\emptyset$ and $M^I$ are $A$-definable subsets of $M^I$. If
    $D,E\subseteq M^I$ are $A$-definable, so are $D\cap E$, $D\cup E$, $M^I\setminus D$,
-   $D\setminus E$ and $(M^I\setminus D)\cup E$.
+   $D\setminus E$, and $(M^I\setminus D)\cup E$.
 1. The intersection and the union of finitely many $A$-definable subsets of $M^I$ are
    $A$-definable, where the intersection of no subsets is $M^I$.
-1. With the operations $\cap$, $\cup$ and $D\mapsto M^I\setminus D$, the set of the
+1. With the operations $\cap$, $\cup$, and $D\mapsto M^I\setminus D$, the set of the
    $A$-definable subsets of $M^I$ is a Boolean algebra.
 :::
 
 :::{prf:proof}
 (1) By {prf:ref}`prop-satisfaction-basic`(2), the formulas $\bot$ and $\top$
 define $\emptyset$ and $M^I$. If $\varphi$ and $\psi$ define $D$ and $E$, then
-$\varphi\wedge\psi$, $\varphi\vee\psi$, $\neg\varphi$, $\varphi\wedge\neg\psi$ and
+$\varphi\wedge\psi$, $\varphi\vee\psi$, $\neg\varphi$, $\varphi\wedge\neg\psi$, and
 $\varphi\to\psi$ define the five sets, in this order. (2) follows from (1) by induction
 on the number of sets. (3) By (1) the $A$-definable subsets form a subalgebra of the
 Boolean algebra of all subsets of $M^I$.
@@ -200,7 +200,7 @@ Let $M$ be an $L$-structure, $A\subseteq M$, and let $I$ and $J$ be sets.
    $$
    are $A$-definable. The first one is the image of $D$ under the projection
    $M^{I\sqcup J}\to M^I$.
-1. If $I$ and $J$ are finite, $f\colon I\to J$ is a map and $E\subseteq M^J$ is
+1. If $I$ and $J$ are finite, $f\colon I\to J$ is a map, and $E\subseteq M^J$ is
    $A$-definable, then $\{c\circ f:c\in E\}\subseteq M^I$ is $A$-definable.
 
 :::
@@ -219,7 +219,7 @@ D=\{(b,c)\in M^{I\sqcup J}:c\in E\text{ and }b_i=c_{f(i)}\text{ for all }i\in I\
 $$
 is the intersection of the preimage of $E$ under the projection to $M^J$ with the
 finitely many sets $\{(b,c):b_i=c_{f(i)}\}$, $i\in I$. It is $A$-definable by
-{prf:ref}`prop-definable-substitution`(1), {prf:ref}`prop-definable-points`(2)
+{prf:ref}`prop-definable-substitution`(1), {prf:ref}`prop-definable-points`(2),
 and {prf:ref}`prop-definable-sets-boolean-algebra`(2). Its image under the projection to $M^I$
 is $\{c\circ f:c\in E\}$, so (1) applies.
 :::
@@ -227,7 +227,7 @@ is $\{c\circ f:c\in E\}$, so (1) applies.
 :::{prf:proposition} Automorphisms
 :label: prop-definable-automorphisms
 
-Let $M$ be an $L$-structure, $A\subseteq M$, $I$ a set and $D\subseteq M^I$ an
+Let $M$ be an $L$-structure, $A\subseteq M$, $I$ a set, and $D\subseteq M^I$ an
 $A$-definable set. If $\sigma$ is an automorphism of $M$ with $\sigma(a)=a$ for all
 $a\in A$, then $\sigma(D)=D$, where $\sigma(b)=(\sigma(b_i))_{i\in I}$ for $b\in M^I$.
 :::
@@ -261,7 +261,7 @@ not a definable subset of the field $\mathbb{C}$.
 :::{prf:proposition} Number of definable sets
 :label: prop-number-of-definable-sets
 
-Let $M$ be an $L$-structure, $A\subseteq M$ and $n\in\mathbb{N}$.
+Let $M$ be an $L$-structure, $A\subseteq M$, and $n\in\mathbb{N}$.
 
 1. At most $\max(\aleph_0,|L|,|A|)$ subsets of $M^n$ are $A$-definable.
 1. If $M$ is infinite and $|L|\leq|M|$, then some subset of $M$ is not definable.
@@ -282,7 +282,7 @@ $2^{|M|}>|M|$ subsets, by Cantor's theorem ({prf:ref}`thm-cantor-cardinality`).
 :::{prf:definition} Definable function
 :label: def-definable-function
 
-Let $M$ be an $L$-structure, $A\subseteq M$ and $I$ a set, and let $I_*=I\cup\{*\}$ for an
+Let $M$ be an $L$-structure, $A\subseteq M$, and $I$ a set, and let $I_*=I\cup\{*\}$ for an
 element $*\notin I$. A function $f\colon M^I\to M$ is *$A$-definable* if its graph
 $\{(b,y)\in M^{I_*}:y=f(b)\}$ is an $A$-definable subset of $M^{I_*}$, where $b\in M^I$ and
 $y$ is the coordinate with index $*$. For a set $J$, a map $F\colon M^I\to M^J$ is
@@ -293,7 +293,7 @@ $A$-definable. As for sets, *definable* means $M$-definable.
 :::{prf:proposition} Graph of a definable map
 :label: prop-definable-map-graph
 
-Let $M$ be an $L$-structure, $A\subseteq M$, $I$ a set and $J$ a finite set. A map
+Let $M$ be an $L$-structure, $A\subseteq M$, $I$ a set, and $J$ a finite set. A map
 $F\colon M^I\to M^J$ is $A$-definable if and only if its graph
 $\{(b,c):c=F(b)\}\subseteq M^{I\sqcup J}$ is $A$-definable.
 :::
@@ -324,11 +324,11 @@ Let $M$ be an $L$-structure, $A\subseteq M$, and let $I$ and $J$ be sets.
 1. For a function symbol $f$ of $L$ of arity $n$, $f^M\colon M^n\to M$ is
    $\emptyset$-definable. For an $L$-term $t$ with variables among $(x_i)_{i\in I}$, the
    function $t^M\colon M^I\to M$ is $\emptyset$-definable.
-1. If $J$ is finite, $F\colon M^I\to M^J$ is $A$-definable and $D\subseteq M^J$ is
+1. If $J$ is finite, $F\colon M^I\to M^J$ is $A$-definable, and $D\subseteq M^J$ is
    $A$-definable, then $F^{-1}(D)\subseteq M^I$ is $A$-definable.
 1. If $J$ is finite, and $F\colon M^I\to M^J$ and $g\colon M^J\to M$ are $A$-definable,
    then $g\circ F$ is $A$-definable.
-1. If $D\subseteq M^I$, $f\colon M^I\to M$ and $g\colon M^I\to M$ are $A$-definable, then
+1. If $D\subseteq M^I$, $f\colon M^I\to M$, and $g\colon M^I\to M$ are $A$-definable, then
    so is the function that is equal to $f$ on $D$ and to $g$ on $M^I\setminus D$.
 1. If $f,g\colon M^I\to M$ are $A$-definable and $a\in A$, then
    $\{b\in M^I:f(b)=g(b)\}$ and $\{b\in M^I:f(b)=a\}$ are $A$-definable.
@@ -377,7 +377,7 @@ set is the case where $g$ is the constant function with value $a$, by (2).
 :::{prf:corollary} Images
 :label: cor-definable-images
 
-Let $M$ be an $L$-structure, $A\subseteq M$, let $I$ and $J$ be finite sets and
+Let $M$ be an $L$-structure, $A\subseteq M$, let $I$ and $J$ be finite sets, and
 $F\colon M^I\to M^J$ an $A$-definable map.
 
 1. If $D\subseteq M^I$ is $A$-definable, then $F(D)\subseteq M^J$ is $A$-definable.
@@ -400,7 +400,7 @@ $A$-definable by {prf:ref}`prop-definable-map-graph`.
 :::{prf:definition} Function given by a term
 :label: def-term-definable-function
 
-Let $M$ be an $L$-structure, $A\subseteq M$ and $I$ a set. A function
+Let $M$ be an $L$-structure, $A\subseteq M$, and $I$ a set. A function
 $f\colon M^I\to M$ is *$A$-term-definable* if there is an $L(A)$-term $t$, with
 variables among $(x_i)_{i\in I}$, such that $f(b)$ is the value of $t$ in $M_A$ when each
 $x_i$ has the value $b_i$, for all $b\in M^I$; that is, $f=t^{M_A}$.
@@ -431,7 +431,7 @@ Let $M$ be an $L$-structure, $A\subseteq M$, and let $I$ and $J$ be sets.
 (1) If $f=t^{M_A}$, the graph of $f$ is defined by the $L(A)$-formula $x_*=t$.
 
 (2) An $L(A)$-term is an $L(B)$-term and an $L'(A)$-term, and it has the same value in
-$M_A$, in $M_B$ and in $M'_A$, by {prf:ref}`prop-satisfaction-expansion`(1). The
+$M_A$, in $M_B$, and in $M'_A$, by {prf:ref}`prop-satisfaction-expansion`(1). The
 last statement holds because $L(A)(\emptyset)=L(A)$.
 
 (3) The term $c$ gives the function.
@@ -456,7 +456,7 @@ induction on $t$, the values of $t$ in $M_A$ and of $t'$ in $M'_A$ are the same.
 :::{prf:proposition} Zero sets of polynomials
 :label: prop-polynomial-zero-sets-definable
 
-Let $K$ be a field, regarded as a structure in the language of rings, let $I$ be a set and
+Let $K$ be a field, regarded as a structure in the language of rings, let $I$ be a set, and
 $S$ a finite set of polynomials over $K$ in the variables $(X_i)_{i\in I}$, and let
 $A\subseteq K$ be the set of the nonzero coefficients of the members of $S$. The set
 $\{b\in K^I:p(b)=0\text{ for all }p\in S\}$ is $A$-definable.
@@ -513,5 +513,5 @@ The statements on this page are formalised in Mathlib, in the files
 `Mathlib/ModelTheory/Definability.lean` (by Aaron Anderson) and
 `Mathlib/ModelTheory/Algebra/Ring/Definability.lean` (by Chris Hughes). Not in
 Mathlib are {prf:ref}`prop-definable-automorphisms`,
-{prf:ref}`prop-number-of-definable-sets` and {prf:ref}`prop-definable-map-graph`,
+{prf:ref}`prop-number-of-definable-sets`, and {prf:ref}`prop-definable-map-graph`,
 {prf:ref}`cor-definable-images`, and the examples.

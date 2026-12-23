@@ -2,7 +2,7 @@
 # Locally compact groups
 
 Locally compact groups are the Hausdorff groups with a compact neighbourhood
-of the identity. They are stable under closed subgroups, quotients and finite
+of the identity. They are stable under closed subgroups, quotients, and finite
 products, they are complete, an open mapping theorem holds for them, and they
 carry Haar measures, unique up to a constant: on every locally compact group
 there is a non-zero translation-invariant integral of the continuous functions
@@ -99,7 +99,7 @@ Let $G$ be a topological group.
 1. If some point of $G$ has a compact neighbourhood, then every
    neighbourhood of every point of $G$ contains a compact neighbourhood of that
    point.
-1. Let $X$ be a $T_1$ space, $0$ a point of $X$ and $f\colon G\to X$ a
+1. Let $X$ be a $T_1$ space, $0$ a point of $X$, and $f\colon G\to X$ a
    continuous map such that $\{x\in G:f(x)\neq0\}$ is contained in a compact
    subset of $G$; for instance, $f$ may be a continuous function with compact
    support. Then either $f(x)=0$ for every $x\in G$, or every neighbourhood of
@@ -110,7 +110,7 @@ Let $G$ be a topological group.
 :::
 
 :::{prf:proof}
-(i) Let $K$ be a compact neighbourhood of $x\in G$, let $y\in G$ and let $U$
+(i) Let $K$ be a compact neighbourhood of $x\in G$, let $y\in G$, and let $U$
 be a neighbourhood of $y$. The set $yx^{-1}K$ is compact and a neighbourhood of
 $y$, since left translations are homeomorphisms
 ({prf:ref}`prop-translations`). As $G$ is regular
@@ -193,7 +193,7 @@ is a left Haar integral on $G$.
 
 :::{prf:proof}
 By {prf:ref}`prop-short-exact-sequence-quotient` we may assume that $A$
-is a closed normal subgroup of $G$, $\varphi$ the inclusion, $C=G/A$ and $\psi$
+is a closed normal subgroup of $G$, $\varphi$ the inclusion, $C=G/A$, and $\psi$
 the canonical projection. If $\psi(g)=\psi(g')$, then $g'=gb$ with $b\in A$, and
 $\int_Af(gba)\,d\alpha(a)=\int_Af(ga)\,d\alpha(a)$, since $\alpha$ is left
 invariant. The function $f_C$ is continuous, its support is contained in the
@@ -227,7 +227,7 @@ quotient.
 :label: thm-positive-haar-measure
 
 Let $G$ be a locally compact group, $I$ a left Haar integral on $G$
-({prf:ref}`thm-haar-integral`) and $\lambda$ the left Haar measure that $I$
+({prf:ref}`thm-haar-integral`), and $\lambda$ the left Haar measure that $I$
 defines on the Borel sets of $G$: for every open set $U\subseteq G$,
 
 $$
@@ -279,7 +279,7 @@ distances between the points of two measurable sets of positive measure contain 
 of Hewitt and Ross, from which the statement and the counterexample are taken (Notes to Section
 20 of {cite}`HewittRoss1979`).
 
-The text follows mainly Chapters 8 and 12 of the book of Außenhofer, Dikranjan and Giordano
+The text follows mainly Chapters 8 and 12 of the book of Außenhofer, Dikranjan, and Giordano
 Bruno {cite:p}`AussenhoferDikranjanGiordanoBruno2022`, where the Haar integral is constructed
 for abelian groups and Hewitt and Ross are cited for the general case. The general results on
 quotients by compact subgroups come from the treatise of Bourbaki {cite:p}`Bourbaki1989`, and
@@ -292,7 +292,7 @@ The statements on translates of compact sets and on compact neighbourhoods
 {prf:ref}`prop-one-compact-neighbourhood`) are formalised in Mathlib, in the files
 `Mathlib/Topology/Algebra/Group/Basic.lean` and
 `Mathlib/Topology/Algebra/Group/Pointwise.lean` (Johannes Hölzl, Mario
-Carneiro and Patrick Massot). For the integral of
+Carneiro, and Patrick Massot). For the integral of
 {prf:ref}`prop-haar-integral-extension`, see
 `Mathlib/MeasureTheory/Measure/Haar/Extension.lean` (Thomas Browning).
 The Haar measures of Mathlib are in the files

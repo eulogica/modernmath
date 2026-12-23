@@ -393,7 +393,7 @@ $\|q(\varphi)-q(\psi)\|<1$ if $\|\varphi-\psi\|<\delta$. The segment between two
 and $\psi$ can be divided into at most $2\|\varphi-\psi\|/\delta+1$ parts of length less than
 $\delta$, so $\|q(\varphi)-q(\psi)\|\leq2\|\varphi-\psi\|/\delta+1$.
 
-(3) implies (4): suppose that $M$ is not subhomogeneous, and let $q$, $a$ and $b$ be as in (3). By
+(3) implies (4): suppose that $M$ is not subhomogeneous, and let $q$, $a$, and $b$ be as in (3). By
 {prf:ref}`prop-vn-subhomogeneous`, $M$ has a C*-subalgebra isomorphic to $M_n$ for every
 $n\geq2$. Let $\iota$ and $P$ be as in {prf:ref}`lem-matrix-units-predual-retract`. The map
 $q_n=Pq\iota$ is a majorant on $\mathcal{T}_n$, since $P$ is positive and $P\iota(A)=A$, and
@@ -434,7 +434,7 @@ constant of $q$ is $c_d$.
 
 Let $H$ be an infinite-dimensional Hilbert space, and let $X$ be the real Banach space of the
 self-adjoint trace-class operators on $H$, with the trace norm and the cone $C$ of the positive
-operators. The cone $C$ is closed, pointed, generating and normal, but there are no Lipschitz maps
+operators. The cone $C$ is closed, pointed, generating, and normal, but there are no Lipschitz maps
 $p,n\colon X\to C$, and not even uniformly continuous ones, with $A=p(A)-n(A)$ for every $A\in X$.
 :::
 
@@ -517,7 +517,7 @@ Andô proved in 1962 that a closed generating cone gives decompositions of bound
 Messerschmidt conjectured that they cannot always be chosen Lipschitz (Conjecture 1.6 of
 {cite}`Messerschmidt2018`), and a second paper, of 2019, states this as the Lipschitz
 decomposition problem (Problem 1.1 of {cite}`Messerschmidt2019`). In 2024 Laustsen,
-Messerschmidt and Wortel showed that a Banach space can be the sum of two closed subspaces
+Messerschmidt, and Wortel showed that a Banach space can be the sum of two closed subspaces
 without a Lipschitz choice of the summands, and mentioned the problem again (Question 1.8 of
 {cite}`LaustsenMesserschmidtWortel2024`).
 

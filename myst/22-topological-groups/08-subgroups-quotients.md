@@ -1,5 +1,5 @@
 (sec-subgroups-quotients)=
-# Subgroups, quotients and homomorphisms
+# Subgroups, quotients, and homomorphisms
 
 A subgroup of a Polish group is Polish in the relative topology exactly when it
 is closed, and the quotient of a Polish group by a closed subgroup is a Polish
@@ -49,7 +49,7 @@ it is a subgroup of $\mathbb{R}$ that is not closed.
 :::{prf:theorem} Open images of Polish spaces
 :label: thm-sierpinski
 
-Let $X$ be a Polish space, $Y$ a metrizable space and $\pi\colon X\to Y$ a
+Let $X$ be a Polish space, $Y$ a metrizable space, and $\pi\colon X\to Y$ a
 continuous open surjection. Then $Y$ is Polish.
 :::
 

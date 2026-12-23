@@ -22,7 +22,7 @@ The following spaces are Polish.
 
 1. Every countable set with the discrete topology, in particular $\mathbb{N}$.
 1. $\mathbb{R}^n$, $\mathbb{C}^n$, $\mathbb{R}^{\mathbb{N}}$, the unit
-   interval $[0,1]$ and the Hilbert cube $[0,1]^{\mathbb{N}}$.
+   interval $[0,1]$, and the Hilbert cube $[0,1]^{\mathbb{N}}$.
 1. The Baire space $\mathcal{N}=\mathbb{N}^{\mathbb{N}}$. A compatible
    complete metric is $d(x,y)=2^{-n-1}$, where $n$ is least with
    $x(n)\neq y(n)$, and $d(x,x)=0$.
@@ -195,5 +195,5 @@ numbers ({cite}`Sierpinski1921`; Theorem 1.3.15 of {cite}`Engelking1978`).
 Bourbaki calls separable completely metrizable spaces Polish (Chapter IX, §6, no. 1 of
 {cite}`Bourbaki1989b`), and remarks that the development of the theory of metric spaces after
 1910 was largely the work of the Russian and Polish schools (Historical Note to Chapter IX of
-{cite}`Bourbaki1989b`). The text follows Kechris (Sections 3, 4, 7 and 8 of {cite}`Kechris1995`)
+{cite}`Bourbaki1989b`). The text follows Kechris (Sections 3, 4, 7, and 8 of {cite}`Kechris1995`)
 and Gao (Section 1.1 of {cite}`Gao2009`).

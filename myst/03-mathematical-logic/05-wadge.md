@@ -104,7 +104,7 @@ If $A$ is $\boldsymbol{\Sigma}^0_\xi$-hard, it is not $\boldsymbol{\Pi}^0_\xi$:
 otherwise every $\boldsymbol{\Sigma}^0_\xi$ subset of $\mathcal{N}$ would be
 $\boldsymbol{\Pi}^0_\xi$, by {prf:ref}`prop-hierarchy-closure`, against
 {prf:ref}`thm-hierarchy-proper`. Conversely, let $A$ be Borel and not
-$\boldsymbol{\Pi}^0_\xi$, let $Y$ be zero-dimensional Polish and let
+$\boldsymbol{\Pi}^0_\xi$, let $Y$ be zero-dimensional Polish, and let
 $B\subseteq Y$ be $\boldsymbol{\Sigma}^0_\xi$. By
 {prf:ref}`thm-wadge-lemma`, $A\leq_WY\setminus B$ or $B\leq_WA$. The first
 alternative would make $A$ a $\boldsymbol{\Pi}^0_\xi$ set, so $B\leq_WA$.
@@ -144,7 +144,7 @@ obtained before the theorem itself, such a proof cannot do without the axiom of 
 {cite:p}`Friedman1971`.
 
 The Wadge game was considered by Wadge in 1968 (Section 3.5 of {cite}`Larson2012`). The
-reducibility, the lemma ({prf:ref}`thm-wadge-lemma`) and the description of the complete sets
+reducibility, the lemma ({prf:ref}`thm-wadge-lemma`), and the description of the complete sets
 ({prf:ref}`thm-wadge-complete`) are from that work, which became a dissertation at Berkeley with
 the title “Reducibility and determinateness on the Baire space”. For a long time little of it
 was in print. Wadge published a survey of it in 2012 {cite:p}`Wadge2012`, and an early account

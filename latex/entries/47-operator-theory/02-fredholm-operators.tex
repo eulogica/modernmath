@@ -154,7 +154,7 @@ $\delta=(1+\|\hat T^{-1}\|)^{-1}>0$ and take $S\in B(X,Y)$ with
 $\|S-T\|<\delta$. Define $\hat S(v,w)=Sv+w$. Then
 $\|\hat S-\hat T\|\leq\|S-T\|$ and
 $\|\hat T^{-1}\|\,\|\hat S-\hat T\|<1$, so $\hat S$ is invertible by
-Proposition~\ref{prop:neumann-series}. Hence $S$ is injective on $V$, $SV$ is closed and
+Proposition~\ref{prop:neumann-series}. Hence $S$ is injective on $V$, $SV$ is closed, and
 $Y=SV\oplus W$. So $\dim Y/SX\leq\dim Y/SV=\dim W$, and since $\ker S\cap V=\{0\}$ the
 quotient map $X\to X/V$ is injective on $\ker S$, so $\dim\ker S\leq\dim X/V=\dim N$.
 Thus $S$ is Fredholm.
@@ -192,7 +192,7 @@ subsets; the image of $[0,1]$ under a continuous map is connected.
 \source{\cite[Proposition~5.3.4]{Davidson2025};
   \cite[Comments on Chapter~6, item~1]{Brezis2011};
   \cite[Chapter~III, Section~5, Corollary~2 of Theorem~3]{Bourbaki2023Spectral}}
-Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$. Then $\lambda I-K$
+Let $X$ be a Banach space, $K\in B(X)$ compact, and $\lambda\neq0$. Then $\lambda I-K$
 is a Fredholm operator of index $0$. More generally,
 an operator between Hausdorff locally convex spaces is Fredholm
 of index $0$ if and only if it differs from an isomorphism by a compact operator; this is not proved here.
@@ -215,7 +215,7 @@ decomposition of $X$ into the kernel and the range of a power of $\lambda I-K$.
 \source{\cite[Theorem~5.3.11]{Davidson2025};
   \cite[Comments on Chapter~6, item~1(d)]{Brezis2011}; \cite[Theorem~II]{Atkinson1951};
   \cite[Chapter~III, Section~3, no.~3, formula~(2)]{Bourbaki2023Spectral}}
-Let $X$, $Y$ and $Z$ be Banach spaces, and let $T\in B(X,Y)$ and $S\in B(Y,Z)$ be
+Let $X$, $Y$, and $Z$ be Banach spaces, and let $T\in B(X,Y)$ and $S\in B(Y,Z)$ be
 Fredholm operators. Then $ST$ is a Fredholm operator and
 $\operatorname{ind}(ST)=\operatorname{ind}S+\operatorname{ind}T$.
 \end{theorem}
@@ -224,7 +224,7 @@ $\operatorname{ind}(ST)=\operatorname{ind}S+\operatorname{ind}T$.
 \uses{thm:fredholm-characterisations}
 \source{\cite[proof of Theorem~5.3.11]{Davidson2025}}
 By Theorem~\ref{thm:fredholm-characterisations} there are $T'$ and $S'$ with
-$I_X-T'T$, $I_Y-TT'$, $I_Y-S'S$ and $I_Z-SS'$ of finite rank. Then
+$I_X-T'T$, $I_Y-TT'$, $I_Y-S'S$, and $I_Z-SS'$ of finite rank. Then
 $I_X-T'S'ST=(I_X-T'T)+T'(I_Y-S'S)T$ and $I_Z-STT'S'=(I_Z-SS')+S(I_Y-TT')S'$ have
 finite rank, so $ST$ is Fredholm by Theorem~\ref{thm:fredholm-characterisations}.
 
@@ -246,7 +246,7 @@ $\dim Y/R=\dim Y/(R+N)+\dim(R+N)/R$. Combining these identities,
 \source{\cite[Corollary~5.3.9]{Davidson2025};
   \cite[Comments on Chapter~6, item~1(c)]{Brezis2011}; \cite[Theorem~III]{Atkinson1951};
   \cite[Chapter~III, Section~5, Theorem~3]{Bourbaki2023Spectral}}
-Let $X$ and $Y$ be Banach spaces, $T\in B(X,Y)$ a Fredholm operator and $K\in B(X,Y)$
+Let $X$ and $Y$ be Banach spaces, $T\in B(X,Y)$ a Fredholm operator, and $K\in B(X,Y)$
 compact. Then $T+K$ is a Fredholm operator and $\operatorname{ind}(T+K)=\operatorname{ind}T$.
 \end{corollary}
 
@@ -276,7 +276,7 @@ Nikolskii characterised in 1943 the Fredholm operators of index zero \cite{Nikol
 perturbations of small norm \cite{Dieudonne1943}, and the quotient by the compact operators had been
 studied by Calkin in 1941 for Hilbert spaces \cite{Calkin1941}. According to Bourbaki the general
 notion took shape around 1950 in works of Atkinson \cite{Atkinson1951}, Gohberg \cite{Gohberg1951},
-Mikhlin \cite{Mikhlin1947} and Yood \cite{Yood1951} on compact perturbations \cite[Historical note,
+Mikhlin \cite{Mikhlin1947}, and Yood \cite{Yood1951} on compact perturbations \cite[Historical note,
 pp.~V.523--V.525]{Bourbaki2023Spectral}.
 
 Atkinson's paper, submitted in 1948 and published in 1951, treats operators from a complex Banach
@@ -298,17 +298,17 @@ the opposite sign \cite[Chapter~III, Section~3]{Bourbaki2023Spectral}.
 
 The formalisation links on this page point to Mathlib's Fredholm theory, including
 \texttt{Basic.lean} (by Jon Bannon, Anatole Dedecker, Yongxi Lin, Patrick Massot, Oliver
-Nash and Filippo A. E. Nuccio) and \texttt{Open.lean} (by Anatole Dedecker) of the
+Nash, and Filippo A. E. Nuccio) and \texttt{Open.lean} (by Anatole Dedecker) of the
 directory \texttt{Mathlib/Analysis/Normed/Operator/Fredholm}, and, where Mathlib does not
 state a result, to the files \texttt{ClosedRange.lean}, \texttt{CompactPerturbation.lean},
-\texttt{Calkin.lean} and \texttt{ContinuousFamily.lean} (by the Tau Ceti contributors) of
+\texttt{Calkin.lean}, and \texttt{ContinuousFamily.lean} (by the Tau Ceti contributors) of
 the directory \texttt{TauCeti/Analysis/Fredholm} and \texttt{Index.lean} (by the Tau Ceti
 contributors) of the directory \texttt{TauCeti/Topology/Algebra/Module/ContinuousLinearMap}
 of Tau Ceti. The header of Mathlib's
 \texttt{Basic.lean} attributes its treatment to Bourbaki's \emph{Th\'eories spectrales}. Mathlib's definition
-additionally requires closed range, complemented kernel and openness onto the range.
+additionally requires closed range, complemented kernel, and openness onto the range.
 For real or complex Banach spaces these
-follow from Definition~\ref{def:fredholm-operator}, Proposition~\ref{prop:fredholm-closed-range}
+follow from Definition~\ref{def:fredholm-operator}, Proposition~\ref{prop:fredholm-closed-range},
 and the open mapping theorem; Tau Ceti proves that the two definitions agree there, and
 the links to results stated with Mathlib's definition rest on this. For
 Theorem~\ref{thm:fredholm-characterisations}, Mathlib covers the finite-rank conditions and

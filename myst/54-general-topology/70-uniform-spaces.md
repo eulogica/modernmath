@@ -3,7 +3,7 @@
 
 A uniformity on a set $X$ ({prf:ref}`def-uniform-structure`) says when two points of $X$ are close to each
 other, in a way that can be compared at different points of $X$. It defines a topology, and uniform continuity,
-completeness and total boundedness are defined for it. This page describes uniformities by fundamental systems of
+completeness, and total boundedness are defined for it. This page describes uniformities by fundamental systems of
 entourages ({prf:ref}`prop-entourage-bases`), the topology of a uniformity
 ({prf:ref}`prop-uniform-topology` and {prf:ref}`prop-uniform-separation`), the initial uniformities, which include
 the uniformities of subspaces and products ({prf:ref}`prop-initial-uniformity`), and the uniform embeddings
@@ -34,7 +34,7 @@ $\mathcal{B}\subseteq\mathcal{U}$ such that every entourage contains a set of $\
 
 1. Let $X$ be a set and $\mathcal{B}$ a nonempty set of subsets of $X\times X$. There is a uniformity on $X$ with
    the fundamental system of entourages $\mathcal{B}$ if and only if every set of $\mathcal{B}$ contains the diagonal and
-   for all $V,V'\in\mathcal{B}$ there are $W_1,W_2,W_3\in\mathcal{B}$ with $W_1\subseteq V\cap V'$, $W_2\subseteq V^{-1}$
+   for all $V,V'\in\mathcal{B}$ there are $W_1,W_2,W_3\in\mathcal{B}$ with $W_1\subseteq V\cap V'$, $W_2\subseteq V^{-1}$,
    and $W_3\circ W_3\subseteq V$. This uniformity is then unique, and its entourages are the subsets of $X\times X$ that
    contain a set of $\mathcal{B}$.
 1. Let $V$ be an entourage of a uniformity $\mathcal{U}$ and $n\ge1$. There is a symmetric entourage $W$ with
@@ -49,7 +49,7 @@ $\mathcal{B}\subseteq\mathcal{U}$ such that every entourage contains a set of $\
 :::{prf:proof}
 (1) Let $\mathcal{B}$ be a fundamental system of entourages of a uniformity, and $V,V'\in\mathcal{B}$. Then $V\cap V'$
 and $V^{-1}$ are entourages, and there is an entourage $W$ with $W\circ W\subseteq V$. Each of the three entourages
-$V\cap V'$, $V^{-1}$ and $W$ contains a set of $\mathcal{B}$, and if $W_3\subseteq W$, then
+$V\cap V'$, $V^{-1}$, and $W$ contains a set of $\mathcal{B}$, and if $W_3\subseteq W$, then
 $W_3\circ W_3\subseteq W\circ W\subseteq V$. Conversely, let $\mathcal{B}$ have the stated properties, and let
 $\mathcal{U}$ be the set of the subsets of $X\times X$ that contain a set of $\mathcal{B}$. It is a filter, since
 $\mathcal{B}$ is nonempty and the intersection of two sets of $\mathcal{B}$ contains a third one. The other properties
@@ -71,7 +71,7 @@ entourage of $Y$ contains a set of $\mathcal{C}$.
 :::{prf:proposition} Topology of a uniform space
 :label: prop-uniform-topology
 
-Let $X$ be a uniform space, $\mathcal{B}$ a fundamental system of entourages of $X$ and $A\subseteq X$.
+Let $X$ be a uniform space, $\mathcal{B}$ a fundamental system of entourages of $X$, and $A\subseteq X$.
 
 1. For $x\in X$ the sets $V(x)$ with $V\in\mathcal{B}$ form a fundamental system of neighbourhoods of $x$. The
    interior of $A$ is the set of the points $x\in X$ with $V(x)\subseteq A$ for some $V\in\mathcal{B}$, and $A$ is open
@@ -102,7 +102,7 @@ system of neighbourhoods of $(x,y)$ ({prf:ref}`prop-product-topology`). Such a s
 there is $(p,q)\in M$ with $(x,p)\in V$ and $(q,y)\in V$, that is, if $(x,y)\in V\circ M\circ V$.
 
 (3) Let $V$ be an entourage and $W$ a symmetric entourage with $W^3\subseteq V$
-({prf:ref}`prop-entourage-bases`). If $(x,y)\in W$, $p\in W(x)$ and $q\in W(y)$, then $(p,x)$, $(x,y)$ and
+({prf:ref}`prop-entourage-bases`). If $(x,y)\in W$, $p\in W(x)$, and $q\in W(y)$, then $(p,x)$, $(x,y)$, and
 $(y,q)$ belong to $W$, so $(p,q)\in W^3$. So $W(x)\times W(y)\subseteq V$, and $W$ is contained in the interior of
 $V$. Hence the interior $V_0$ of $V$ is an entourage. It contains the diagonal, so $V$ is a neighbourhood of the
 diagonal. As the map $(x,y)\mapsto(y,x)$ is a homeomorphism of $X\times X$, the set $V_0\cap V_0^{-1}$ is an open
@@ -120,7 +120,7 @@ Let $X$ be a uniform space and let $N\subseteq X\times X$ be the intersection of
    $N(x)$.
 1. The space $X$ is regular. It is a $T_0$ space if and only if it is a Hausdorff space, and if and only if $N$ is
    the diagonal of $X\times X$.
-1. Let $X$ be a Hausdorff space, $V$ an entourage and $S\subseteq X$ a set with $(x,y)\notin V$ for all $x,y\in S$
+1. Let $X$ be a Hausdorff space, $V$ an entourage, and $S\subseteq X$ a set with $(x,y)\notin V$ for all $x,y\in S$
    with $x\ne y$. Then $S$ is closed in $X$.
 
 :::
@@ -260,7 +260,7 @@ Let $f\colon X\to Y$ and $g\colon Y\to Z$ be maps of uniform spaces.
 :::{prf:proof}
 (1) If $f$ is uniformly inducing, it is uniformly continuous and inducing by
 {prf:ref}`prop-initial-uniformity`. Uniformly continuous maps are continuous, so uniform isomorphisms are
-homeomorphisms. Let $f$ be uniformly inducing, $X$ a $T_0$ space and $f(x)=f(y)$. Then $(x,y)\in(f\times f)^{-1}(V)$
+homeomorphisms. Let $f$ be uniformly inducing, $X$ a $T_0$ space, and $f(x)=f(y)$. Then $(x,y)\in(f\times f)^{-1}(V)$
 for every entourage $V$ of $Y$, so $(x,y)$ belongs to all entourages of $X$, and $x=y$ by
 {prf:ref}`prop-uniform-separation`(2).
 
@@ -301,7 +301,7 @@ Let $X$ be a set.
    two partitions form a partition. Its topology is the discrete topology: for the partition of $X$ into $\{x\}$ and
    $X\setminus\{x\}$ we have $V_\varpi(x)=\{x\}$. If $X$ is infinite, no $V_\varpi$ is the diagonal, so this uniformity
    is strictly coarser than the discrete uniformity. Hence different uniformities can have the same topology.
-1. Let $K$ be an ordered field and $d\colon X\times X\to K$ a map with $d(x,x)=0$, $d(x,y)=d(y,x)$ and
+1. Let $K$ be an ordered field and $d\colon X\times X\to K$ a map with $d(x,x)=0$, $d(x,y)=d(y,x)$, and
    $d(x,z)\le d(x,y)+d(y,z)$ for all $x,y,z\in X$. The sets $\{(x,y):d(x,y)<\varepsilon\}$ with $\varepsilon\in K$ and
    $\varepsilon>0$ form a fundamental system of entourages of a uniformity on $X$, since $d(x,z)<\varepsilon$ if
    $d(x,y)<\frac\varepsilon2$ and $d(y,z)<\frac\varepsilon2$. For $K=\mathbb{R}$ this is the uniformity of the
@@ -321,7 +321,7 @@ theory in another, equivalent form ({cite}`Weil1937`; notes to Section 8.1 of
 maps and the uniform isomorphisms, and the subspaces and products of uniform spaces (notes to
 Sections 8.1 and 8.2 of {cite}`Engelking1989`). Until then the notions and results on uniformity
 were available only for metric spaces (Historical Note to Chapter II, p. 217 of
-{cite}`Bourbaki1989`). L. W. Cohen, Graves and Kurepa also studied notions of uniformity in 1936
+{cite}`Bourbaki1989`). L. W. Cohen, Graves, and Kurepa also studied notions of uniformity in 1936
 and 1937 (notes to Section 8.1 of {cite}`Engelking1989`).
 
 Bourbaki gave the first systematic exposition of the theory in 1940 {cite:p}`Bourbaki1940`. In the
@@ -339,9 +339,9 @@ there are Hausdorff spaces.
 % formalisation-note
 
 Most of the statements are formalised in Mathlib, in the folder `Topology/UniformSpace`: in the files
-`Defs.lean` and `Basic.lean` (by Johannes Hölzl, Mario Carneiro and Patrick Massot),
-`Separation.lean` (by Johannes Hölzl, Patrick Massot and Yury Kudryashov), `Pi.lean` (by Patrick Massot),
-`UniformEmbedding.lean` (by Johannes Hölzl, Sébastien Gouëzel and Patrick Massot), `Equiv.lean` (by Johannes
-Hölzl, Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, Reid Barton and Anatole Dedecker), `DiscreteUniformity.lean` (by Johannes
-Hölzl, Mario Carneiro, Antoine Chambert-Loir and María Inés de Frutos Fernández), `OfFun.lean` (by Yury Kudryashov)
+`Defs.lean` and `Basic.lean` (by Johannes Hölzl, Mario Carneiro, and Patrick Massot),
+`Separation.lean` (by Johannes Hölzl, Patrick Massot, and Yury Kudryashov), `Pi.lean` (by Patrick Massot),
+`UniformEmbedding.lean` (by Johannes Hölzl, Sébastien Gouëzel, and Patrick Massot), `Equiv.lean` (by Johannes
+Hölzl, Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, Reid Barton, and Anatole Dedecker), `DiscreteUniformity.lean` (by Johannes
+Hölzl, Mario Carneiro, Antoine Chambert-Loir, and María Inés de Frutos Fernández), `OfFun.lean` (by Yury Kudryashov),
 and `AbsoluteValue.lean` (by Patrick Massot).

@@ -3,7 +3,7 @@ description: "The unitary group U(n) of unitary matrices and U(H) of a Hilbert s
 ---
 
 (sec-unitary-duals)=
-# Unitary groups, representations and the unitary dual
+# Unitary groups, representations, and the unitary dual
 
 For $n\geq1$, the *unitary group* $U(n)$ is the group of unitary $n\times n$
 matrices: the complex matrices $u$ with $u^*u=uu^*=1$, where $u^*$ is the conjugate
@@ -23,7 +23,7 @@ examples on the page about Polish groups ([](#sec-polish-groups)).
 
 This page contains:
 
-- {prf:ref}`def-unitary-representation`: unitary representations, irreducibility and
+- {prf:ref}`def-unitary-representation`: unitary representations, irreducibility, and
   equivalence;
 - {prf:ref}`def-group-cstar-algebra`: the group C*-algebra;
 - {prf:ref}`thm-unitary-dual`: the unitary dual and the Fell topology;
@@ -36,7 +36,7 @@ nondegenerate representation of its group C*-algebra. The dual of the group, the
 set of its irreducible unitary representations up to equivalence, is therefore the
 spectrum of a C*-algebra, and it carries the topology of that spectrum, which can be
 described through weak containment. This page fixes these notions and collects the
-facts on restriction, induction and products of groups that are used for Moore
+facts on restriction, induction, and products of groups that are used for Moore
 groups in [](#sec-moore-groups) and [](#sec-ranks-moore-groups).
 
 :::{prf:definition} Unitary representations
@@ -76,7 +76,7 @@ Let $G$ be a locally compact group.
 
 1. The extension $\pi\mapsto(f\mapsto\pi(f))$ is a bijection from the unitary
    representations of $G$ onto the nondegenerate representations of $C^*(G)$ on the same
-   spaces, which preserves closed invariant subspaces, irreducibility and equivalence. Thus
+   spaces, which preserves closed invariant subspaces, irreducibility, and equivalence. Thus
    $\widehat G$ is the set of classes of irreducible representations of $C^*(G)$.
 2. A unitary representation $\pi$ of $G$ is *weakly contained* in a set $S$ of
    unitary representations if $\ker\pi\supseteq\bigcap_{\sigma\in S}\ker\sigma$ as
@@ -119,7 +119,7 @@ finite index, then $\dim\operatorname{Ind}_K^GL=[G:K]\dim L$.
 Let $G_1$ and $G_2$ be locally compact groups. Then
 $C^*(G_1\times G_2)\cong C^*(G_1)\otimes_{\max}C^*(G_2)$,
 and the map $(\pi_1,\pi_2)\mapsto\pi_1\otimes\pi_2$ from
-$\widehat{G_1}\times\widehat{G_2}$ to $(G_1\times G_2)^\wedge$ is injective, continuous
+$\widehat{G_1}\times\widehat{G_2}$ to $(G_1\times G_2)^\wedge$ is injective, continuous,
 and relatively open. If $G_1$ or
 $G_2$ is of type I, it is surjective, hence a homeomorphism.
 :::
@@ -146,7 +146,7 @@ with them. Fell deduced from it that the topology which the dual of a group inhe
 group C*-algebra is the one of Godement, and introduced weak containment. A second paper treated
 weak containment for induced representations {cite:p}`Fell1962Induced`. The text follows Fell
 and the book of Dixmier {cite:p}`Dixmier1977`, where weak containment is defined by kernels as
-here, while Bekka, de la Harpe and Valette define it by functions of positive type
+here, while Bekka, de la Harpe, and Valette define it by functions of positive type
 {cite:p}`BekkaHarpeValette2008`. The two operator topologies on the unitary group are compared
 in the book of Blackadar {cite:p}`Blackadar2006`, and C*-algebras of type I are treated by
 Pedersen {cite:p}`Pedersen2018`; the notation for multiplicities is that of Archbold and Kaniuth

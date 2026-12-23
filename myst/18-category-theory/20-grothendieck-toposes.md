@@ -1,5 +1,5 @@
 ---
-description: "Grothendieck toposes as categories of sheaves on sites, the associated sheaf functor, Giraud's theorem and Grothendieck abelian categories."
+description: "Grothendieck toposes as categories of sheaves on sites, the associated sheaf functor, Giraud's theorem, and Grothendieck abelian categories."
 ---
 
 (sec-grothendieck-toposes)=
@@ -67,7 +67,7 @@ category has finite limits.
 :::{prf:theorem}
 :label: thm-abelian-sheaves-site
 
-Let $X$ be a site with small underlying category, $k$ a commutative ring and
+Let $X$ be a site with small underlying category, $k$ a commutative ring, and
 $\mathcal{R}$ a sheaf of $k$-algebras on $X$. The sheaves of
 $\mathcal{R}$-modules form an abelian category; the associated sheaf functor
 from presheaves of $\mathcal{R}$-modules to sheaves of $\mathcal{R}$-modules
@@ -113,7 +113,7 @@ associated sheaf functor preserves finite limits, built it by applying the funct
 have enough injectives.
 
 Toposes were developed in the seminar SGA 4, held by Grothendieck in 1963–64 with Artin, Giraud,
-Verdier and others and published in enlarged form in 1972. The theorem of Giraud was among its
+Verdier, and others and published in enlarged form in 1972. The theorem of Giraud was among its
 results. It showed that the categories of sheaves matter more than the sites that define them,
 and the name topos was given to the categories that satisfy its conditions (Introduction of
 {cite}`Johnstone1977`). The exposé of Grothendieck and Verdier attributes the theorem to Giraud

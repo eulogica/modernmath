@@ -119,7 +119,7 @@ The Brauer group of a finite field is trivial by Wedderburn's little theorem
 ({prf:ref}`thm-wedderburn-little`). The Brauer group of $\mathbb{R}$ has
 two elements, $[\mathbb{R}]$ and $[\mathbb{H}]$: by Frobenius's theorem
 ({prf:ref}`thm-frobenius`) the finite-dimensional division algebras over
-$\mathbb{R}$ are $\mathbb{R}$, $\mathbb{C}$ and $\mathbb{H}$, and $\mathbb{C}$
+$\mathbb{R}$ are $\mathbb{R}$, $\mathbb{C}$, and $\mathbb{H}$, and $\mathbb{C}$
 is not central; so $\mathrm{Br}(\mathbb{R})\cong\mathbb{Z}/2\mathbb{Z}$. The
 Brauer group of a non-archimedean local field, such as the field $\mathbb{Q}_p$
 of the $p$-adic numbers, is $\mathbb{Q}/\mathbb{Z}$, as a
@@ -162,7 +162,7 @@ the theorems of Frobenius and Wedderburn which give the groups of {prf:ref}`ex-b
 {cite:p}`Brauer1929`. Farb and Dennis date the definition of the group to 1929 (Chapter 4 of
 {cite}`FarbDennis1993`). In 1932 Brauer treated the group of the division algebras with a given
 perfect centre, in which the inverse is given by the opposite algebra and every element has
-finite order {cite:p}`Brauer1932`. In the same year Brauer, Hasse and Noether proved together
+finite order {cite:p}`Brauer1932`. In the same year Brauer, Hasse, and Noether proved together
 that every central division algebra over a number field is cyclic
 {cite:p}`BrauerHasseNoether1932`; Roquette's book tells the history of this theorem from letters
 and other documents {cite:p}`Roquette2005`. Hasse had determined the $p$-adic division algebras
@@ -180,5 +180,5 @@ Skolem–Noether theorem, Lam's book {cite:p}`Lam2001` for the cyclic algebras, 
 algebras, but the proof uses that $A$ is central; Farb and Dennis (Theorem 3.14 of
 {cite}`FarbDennis1993`) and Pierce (Section 12.6 of {cite}`Pierce1982`) prove it for
 homomorphisms of a simple algebra into $A$. Milne multiplies the classes of division algebras,
-as in {prf:ref}`def-brauer-group`; Serre, Pierce and Farb and Dennis take the classes of all
+as in {prf:ref}`def-brauer-group`; Serre, Pierce, and Farb and Dennis take the classes of all
 central simple algebras, and Serre defines the Brauer group by cohomology.

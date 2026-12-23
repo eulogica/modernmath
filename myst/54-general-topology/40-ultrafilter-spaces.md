@@ -9,7 +9,7 @@ therefore the Stone–Čech compactification of the discrete space $X$ ({prf:ref
 Stone–Čech compactification of any topological space is a quotient of such a space
 ({prf:ref}`def-stone-cech-compactification`).
 
-Filters, ultrafilters and their images are those of {prf:ref}`def-ultrafilter` and {prf:ref}`def-filter-convergence` and
+Filters, ultrafilters, and their images are those of {prf:ref}`def-ultrafilter` and {prf:ref}`def-filter-convergence` and
 of {prf:ref}`prop-ultrafilter-images`; compact sets are those of {prf:ref}`def-compact-space`. The number of
 the points of the space is computed in {prf:ref}`thm-number-of-ultrafilters`.
 
@@ -33,7 +33,7 @@ ultrafilter at $x$; this defines a map $\pi_X\colon X\to\operatorname{Ult}(X)$.
 Let $X$ be a set.
 
 1. For all $A,B\subseteq X$ we have $\widehat{A\cap B}=\widehat{A}\cap\widehat{B}$,
-   $\widehat{A\cup B}=\widehat{A}\cup\widehat{B}$ and $\widehat{X\setminus A}=\operatorname{Ult}(X)\setminus\widehat{A}$. Every
+   $\widehat{A\cup B}=\widehat{A}\cup\widehat{B}$, and $\widehat{X\setminus A}=\operatorname{Ult}(X)\setminus\widehat{A}$. Every
    set $\widehat{A}$ is clopen, and $\pi_X^{-1}(\widehat{A})=A$.
 1. The map $\pi_X$ is a dense embedding of the discrete space $X$ in $\operatorname{Ult}(X)$, and
    $\overline{\pi_X(A)}=\widehat{A}$ for every $A\subseteq X$.
@@ -84,7 +84,7 @@ assertion follows from {prf:ref}`thm-compact-criteria` and {prf:ref}`thm-hausdor
 :::{prf:theorem} Extension of maps to ultrafilter spaces
 :label: thm-ultrafilter-extension
 
-Let $X$ be a set, $Y$ a compact Hausdorff space and $f\colon X\to Y$ a map. For every ultrafilter $u$ on $X$ the map $f$ has
+Let $X$ be a set, $Y$ a compact Hausdorff space, and $f\colon X\to Y$ a map. For every ultrafilter $u$ on $X$ the map $f$ has
 exactly one limit $\widehat{f}(u)$ along $u$. The map $\widehat{f}\colon\operatorname{Ult}(X)\to Y$ is continuous, it satisfies
 $\widehat{f}\circ\pi_X=f$, and it is the only continuous map with this property.
 :::

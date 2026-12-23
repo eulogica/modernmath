@@ -6,7 +6,7 @@ generically Fréchet differentiable. They are characterized by
 a dentability property of their duals, and the duals with
 the Radon–Nikodým property are characterized by separability of the duals of separable
 subspaces. Together these results tie differentiability, the geometry of dual
-balls and separability.
+balls, and separability.
 
 :::{prf:definition} Asplund space
 :label: def-asplund
@@ -21,7 +21,7 @@ Asplund space is invariant under isomorphisms.
 :label: def-weak-star-dentable
 
 For $C\subseteq E^*$, a *weak\* slice* of $C$ is a set
-$\{f\in C:f(x)>\sup_{g\in C}g(x)-\alpha\}$ with $x\in E$, $\|x\|=1$ and
+$\{f\in C:f(x)>\sup_{g\in C}g(x)-\alpha\}$ with $x\in E$, $\|x\|=1$, and
 $\alpha>0$; $C$ is *weak\* dentable* if it has weak\* slices of arbitrarily
 small norm diameter.
 :::
@@ -136,7 +136,7 @@ that Morris had proved this for weakly compactly generated spaces (p. 749 of
 
 The text follows the original papers and the lecture notes of Phelps {cite:p}`Phelps1993`, where
 the Radon–Nikodým property is defined by dentability (Definition 5.2 of {cite}`Phelps1993`).
-Hájek, Montesinos, Vanderwerff and Zizler define Asplund spaces by the separability of the duals
+Hájek, Montesinos, Vanderwerff, and Zizler define Asplund spaces by the separability of the duals
 of separable subspaces (Section 2.2, p. 53 of {cite}`HajekMontesinosVanderwerffZizler2008`), and
 note the characterisation by condition (4) of {prf:ref}`thm-namioka-phelps` (Section 2.4, p. 63
 of {cite}`HajekMontesinosVanderwerffZizler2008`).

@@ -109,7 +109,7 @@ For a locally compact Hausdorff space $X$ the following conditions are equivalen
 :::
 
 :::{prf:proof}
-{prf:ref}`prop-totally-separated-spaces` shows that (a) implies (b) and that (b) implies (c). Let $X$ be totally disconnected, $x\in X$ and $U$ a
+{prf:ref}`prop-totally-separated-spaces` shows that (a) implies (b) and that (b) implies (c). Let $X$ be totally disconnected, $x\in X$, and $U$ a
 neighbourhood of $x$. There is a compact neighbourhood $K$ of $x$ with $K\subseteq U$ ({prf:ref}`def-locally-compact-space`). Let $W$ be the interior of
 $K$ in $X$. The space $K$ is a compact Hausdorff space, and it is totally disconnected ({prf:ref}`prop-totally-disconnected-spaces`), so $\{x\}$ is
 one of its components, and $W$ is an open subset of $K$ that contains it. So there is a clopen subset $D$ of $K$ with $x\in D\subseteq W$
@@ -117,7 +117,7 @@ one of its components, and $W$ is an open subset of $K$ that contains it. So the
 ({prf:ref}`prop-subspaces`). So every neighbourhood of $x$ contains a clopen set that contains $x$, and $X$ is zero-dimensional.
 :::
 
-A compact Hausdorff space with these properties is also called a *profinite space*, a *Stone space* or a *Boolean space*.
+A compact Hausdorff space with these properties is also called a *profinite space*, a *Stone space*, or a *Boolean space*.
 
 :::{prf:proposition} Totally disconnected sets of real numbers
 :label: prop-totally-disconnected-line
@@ -154,7 +154,7 @@ Let $E$ be the set of the sequences $x=(x_n)_{n\in\mathbb{N}}$ of rational numbe
 $\|x\|^2=\sum_nx_n^2<\infty$, a subspace of the Hilbert space $\ell^2$. The space $E$, called
 *Erdős space*, is totally separated but not zero-dimensional; its dimension is $1$. If
 $x\neq y$, say $x_n<y_n$, there is an irrational number $t$ with $x_n<t<y_n$, and the set of the
-$z\in E$ with $z_n<t$ is clopen, contains $x$ and does not contain $y$. Suppose that $E$ is
+$z\in E$ with $z_n<t$ is clopen, contains $x$, and does not contain $y$. Suppose that $E$ is
 zero-dimensional. Then there is a clopen set $D$ with $0\in D$ and $\|x\|<1$ for every $x\in D$.
 We define rational numbers $a_0,a_1,\dots$ such that the sequence
 $a^{(n)}=(a_0,\dots,a_{n-1},0,0,\dots)$ belongs to $D$ for every $n$ and has a distance at most
@@ -206,7 +206,7 @@ components see also the Stacks Project (Tag 0900 of {cite}`StacksProject`).
 
 The names of the two notions, totally disconnected and totally separated, are those of Mathlib.
 The statements are formalised in Mathlib, in the files
-`Topology/Connected/TotallyDisconnected.lean`, by Kenny Lau, Patrick Massot and Yury Kudryashov,
+`Topology/Connected/TotallyDisconnected.lean`, by Kenny Lau, Patrick Massot, and Yury Kudryashov,
 `Topology/Separation/Regular.lean` and `Topology/Separation/Connected.lean`, by Johannes Hölzl
-and Mario Carneiro, `Topology/Order/IntermediateValue.lean`, by Yury Kudryashov, Alistair Tucker
+and Mario Carneiro, `Topology/Order/IntermediateValue.lean`, by Yury Kudryashov, Alistair Tucker,
 and Wen Yang, and other files.

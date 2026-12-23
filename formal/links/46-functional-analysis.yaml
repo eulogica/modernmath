@@ -75,7 +75,7 @@ def:banach-algebra:
       Mathlib has no single class of Banach algebras. A unital complex Banach
       algebra is a NormedRing A with NormedAlgebra ℂ A and CompleteSpace A; a
       non-unital one is a NonUnitalNormedRing A with NormedSpace ℂ A,
-      IsScalarTower ℂ A A, SMulCommClass ℂ A A and CompleteSpace A. Both ring
+      IsScalarTower ℂ A A, SMulCommClass ℂ A A, and CompleteSpace A. Both ring
       classes ask for ‖ab‖ ≤ ‖a‖ ‖b‖, and NormedAlgebra only for
       ‖c • a‖ ≤ ‖c‖ ‖a‖; none asks for ‖1‖ = 1, which is NormOneClass A. A
       Banach *-algebra adds StarRing A, an additive involution with
@@ -215,7 +215,7 @@ thm:gelfand-transform:
       the characters, since characters that agree everywhere are equal. A
       non-unit is sent to zero by some character, so σ(a) is the set of values
       φ(a), and the Gelfand transform of a has spectrum σ(a). Not part of these
-      declarations: the non-unital case, the bound ‖â‖∞ ≤ ‖a‖ and the equality
+      declarations: the non-unital case, the bound ‖â‖∞ ≤ ‖a‖, and the equality
       ‖â‖∞ = r(a).
     checked: 2026-12-21
 
@@ -338,7 +338,7 @@ thm:finite-dimensional-norms:
       For Hausdorff topological vector spaces over a complete nontrivially
       normed field: every linear map from a finite-dimensional space is
       continuous, so linear equivalences are homeomorphisms (equivalence of
-      norms), finite-dimensional spaces are complete and their subspaces closed.
+      norms), finite-dimensional spaces are complete, and their subspaces closed.
     checked: 2026-12-21
 
 lem:riesz-lemma:
@@ -381,7 +381,7 @@ def:hilbert-space:
   - decl: [PreInnerProductSpace.Core, InnerProductSpace.Core, InnerProductSpace, HilbertSpace]
     match: definition
     note: >-
-      PreInnerProductSpace.Core is a semi-inner product (Hermitian, additive and
+      PreInnerProductSpace.Core is a semi-inner product (Hermitian, additive, and
       conjugate linear in the first variable, re ⟪x, x⟫ ≥ 0) and
       InnerProductSpace.Core adds definiteness. The class InnerProductSpace 𝕜 E
       is stated on a space that already carries a (semi)norm, with
@@ -488,7 +488,7 @@ prop:orthogonality:
       le_orthogonal_orthogonal, triorthogonal_eq_orthogonal, inf_orthogonal_eq_bot,
       top_orthogonal_eq_bot, with ext_inner_left for two vectors and Dense.eq_zero_of_inner_left
       for any dense set. In item (3), linearIndependent_of_ne_zero_of_inner_eq_zero,
-      Orthonormal.inner_sum (⟪∑ l₁ i • v i, ∑ l₂ i • v i⟫ = ∑ conj (l₁ i) l₂ i) and
+      Orthonormal.inner_sum (⟪∑ l₁ i • v i, ∑ l₂ i • v i⟫ = ∑ conj (l₁ i) l₂ i), and
       Orthonormal.linearIndependent; the Pythagorean identity for n pairwise orthogonal vectors
       is in Mathlib only for two vectors and for orthogonal families of isometries
       (OrthogonalFamily.norm_sum).
@@ -504,7 +504,7 @@ thm:gram-schmidt:
       projections onto the lines spanned by the earlier vectors, which is zero for
       a zero vector; gramSchmidt_def'' writes f n as u_n plus the sum of
       (⟪u_i, f n⟫/‖u_i‖²) u_i over i < n, and ⟪u_i, f n⟫ = ⟨x_n, u_i⟩. Item (1) is
-      gramSchmidt_orthogonal, span_gramSchmidt_Iic and span_gramSchmidt; item (2)
+      gramSchmidt_orthogonal, span_gramSchmidt_Iic, and span_gramSchmidt; item (2)
       gramSchmidt_of_orthogonal; item (3) gramSchmidtNormed_orthonormal' (the
       normalised vectors that are nonzero) with span_gramSchmidtNormed; item (4)
       gramSchmidt_ne_zero and gramSchmidtNormed_orthonormal.
@@ -550,7 +550,7 @@ prop:hilbert-completion:
       For a seminormed inner product space E (a semi-inner product), the
       completion Completion E is an inner product space with
       ⟪(a : Completion E), (b : Completion E)⟫ = ⟪a, b⟫ (inner_coe); the map
-      toComplₗᵢ is linear and isometric, its range is dense (denseRange_coe) and
+      toComplₗᵢ is linear and isometric, its range is dense (denseRange_coe), and
       the completion is complete. Mathlib builds the completion from Cauchy
       filters, not Cauchy sequences.
     checked: 2026-12-17
@@ -580,7 +580,7 @@ prop:orthogonal-complement:
       decomposition is unique), norm_sq_eq_add_norm_sq_starProjection with
       starProjection_orthogonal (Kᗮ.starProjection = id − K.starProjection) for
       the Pythagorean identity, starProjection_minimal for the nearest point,
-      orthogonal_orthogonal and orthogonal_eq_bot_iff. Item (4) is
+      orthogonal_orthogonal, and orthogonal_eq_bot_iff. Item (4) is
       orthogonal_orthogonal_eq_closure and topologicalClosure_eq_top_iff, for a
       complete space E.
     checked: 2026-12-17
@@ -601,7 +601,7 @@ prop:orthogonal-projection:
     note: >-
       For K with K.HasOrthogonalProjection in an inner product space. (1)
       starProjection is a continuous linear map, with
-      norm_sq_eq_add_norm_sq_starProjection, starProjection_norm_le and
+      norm_sq_eq_add_norm_sq_starProjection, starProjection_norm_le, and
       norm_starProjection (‖P‖ = 1 for K ≠ ⊥). (2) isIdempotentElem_starProjection,
       range_starProjection, starProjection_eq_self_iff, ker_starProjection. (3)
       starProjection_minimal; for uniqueness, norm_eq_iInf_iff_inner_eq_zero (any
@@ -636,7 +636,7 @@ prop:reflection:
       For K with K.HasOrthogonalProjection. reflection K is a linear isometric
       equivalence of E onto E with reflection K p = 2 • K.starProjection p − p
       (reflection_apply) and reflection_reflection. Item (2) is
-      reflection_eq_self_iff, reflection_mem_subspace_orthogonalComplement_eq_neg
+      reflection_eq_self_iff, reflection_mem_subspace_orthogonalComplement_eq_neg,
       and reflection_orthogonal_apply (Kᗮ.reflection v = −K.reflection v). Item (3)
       is reflection_sub, for a real inner product space: ‖v‖ = ‖w‖ implies
       reflection (ℝ ∙ (v − w))ᗮ v = w.
@@ -695,9 +695,9 @@ thm:orthonormal-basis-characterisation:
       dense span (dense_span). (2) ⇔ (3) is maximal_orthonormal_iff_orthogonalComplement_eq_bot
       (for orthonormal sets), and (3) gives a HilbertBasis by mkOfOrthogonalEqBot. For a
       HilbertBasis b, (4) is hasSum_repr with repr_apply_apply (b.repr x i = ⟪b i, x⟫ = ⟨x,
-      e_i⟩), (5) is hasSum_norm_inner_sq and (6) is hasSum_inner_mul_inner, ⟪x, y⟫ = ∑ ⟪x, b i⟫
-      ⟪b i, y⟫, which is (6) for the pair (y, x). The converses, from (4), (5) or (6) back to
-      (1), (2) or (3), are not stated in Mathlib; each of the three gives (3) at once, since a
+      e_i⟩), (5) is hasSum_norm_inner_sq, and (6) is hasSum_inner_mul_inner, ⟪x, y⟫ = ∑ ⟪x, b i⟫
+      ⟪b i, y⟫, which is (6) for the pair (y, x). The converses, from (4), (5), or (6) back to
+      (1), (2), or (3), are not stated in Mathlib; each of the three gives (3) at once, since a
       vector x orthogonal to every e_α is then 0 (in (6) take y = x). The isometric isomorphism
       onto ℓ²(A) is b.repr itself, which maps b i to lp.single 2 i 1 (repr_self) and preserves
       inner products (LinearIsometryEquiv.inner_map_map), and toSchauderBasis and
@@ -866,7 +866,7 @@ thm:rkhs-continuous-kernel:
     match: same
     note: >-
       For a TopologicalSpace X and complete H and V. continuous_kernel_tfae says that the
-      continuity of p ↦ kernel H p.1 p.2 on X × X, of kerFun H and of x ↦ eval H x are
+      continuity of p ↦ kernel H p.1 p.2 on X × X, of kerFun H, and of x ↦ eval H x are
       equivalent, the spaces of continuous linear maps carrying their norm topologies; the three
       iff declarations are pairs of these, and continuous_of_continuous_kernel gives the
       continuity of every f ∈ H from the continuity of the kernel.
@@ -948,7 +948,7 @@ prop:rkhs-same-kernel:
   - decl: [RKHS.equiv, RKHS.coe_equiv, RKHS.equiv_kerFun, RKHS.ext]
     match: same
     note: >-
-      For reproducing kernel Hilbert spaces H and H' with complete H, H' and V, and
+      For reproducing kernel Hilbert spaces H and H' with complete H, H', and V, and
       h : kernel H = kernel H', RKHS.equiv h is a linear isometric equivalence H ≃ₗᵢ[𝕜] H';
       coe_equiv says that it preserves functions and equiv_kerFun that it maps kerFun H x v to
       kerFun H' x v. Its uniqueness follows from RKHS.ext, the injectivity of the coercion to
@@ -968,7 +968,7 @@ thm:moore-aronszajn:
       in V, and kernel_ofKernel says that its kernel is K. The construction differs from that of the proof here, which completes the
       span of the functions K(·, x)v. The uniqueness is RKHS.equiv with coe_equiv
       (Proposition~\ref{prop:rkhs-same-kernel}); the description of the kernel functions, their
-      density and their inner products are kerFun_apply, kerFun_dense and kernel_inner, whose
+      density, and their inner products are kerFun_apply, kerFun_dense, and kernel_inner, whose
       ⟪x, y⟫ is ⟨y, x⟩ here.
     checked: 2026-12-17
 
@@ -1033,10 +1033,10 @@ thm:rkhs-sum:
       linear isometry Π, with range N^⊥ (range_projection), and mk_projection says that QΠ is
       the identity. Item (2) is exists_eq_add_and_norm_sq_eq_add with norm_sq_le, for complete H
       and H' (V need not be complete); that Π f gives f₁ and f₂ follows from mk_projection,
-      mk_eq and the norm of WithLp 2 (H × H'), as in the proof of
+      mk_eq, and the norm of WithLp 2 (H × H'), as in the proof of
       exists_eq_add_and_norm_sq_eq_add. Item (3) is kerFun_mem_orthogonal, kerFun_apply_eq_mk,
-      projection_kerFun and norm_sq_kerFun_add, and item (4) is kernel_sum_eq_sum_of_kernel, for
-      complete H, H' and V.
+      projection_kerFun, and norm_sq_kerFun_add, and item (4) is kernel_sum_eq_sum_of_kernel, for
+      complete H, H', and V.
     checked: 2026-12-23
 
 cor:rkhs-kernel-sum:
@@ -1094,9 +1094,9 @@ def:balanced-hull:
   - decl: [balancedHull, balancedCore, absConvexHull, closedAbsConvexHull]
     match: definition
     note: >-
-      balancedHull, absConvexHull and closedAbsConvexHull are closure
+      balancedHull, absConvexHull, and closedAbsConvexHull are closure
       operators on the subsets of E, giving the smallest balanced, absolutely
-      convex and closed absolutely convex superset; balancedCore is the union
+      convex, and closed absolutely convex superset; balancedCore is the union
       of the balanced subsets.
     checked: 2026-12-21
 
@@ -1152,7 +1152,7 @@ prop:seminorm-properties:
     note: >-
       (1) as |p x − p y| ≤ p (x − y), from which p 0 = 0 and p ≥ 0 follow by
       taking y = 0 and x = y. In (2) the ball is balanced over a seminormed
-      ring, convex over ℝ and absorbent over a normed division ring; in (3)
+      ring, convex over ℝ, and absorbent over a normed division ring; in (3)
       the radius is positive.
     checked: 2026-12-21
 
@@ -1287,7 +1287,7 @@ prop:tvs-bounded-sets:
     match: same
     note: >-
       Images are under continuous semilinear maps; cB is the image under
-      multiplication by c. Finite sets, sums and compact sets need a normed
+      multiplication by c. Finite sets, sums, and compact sets need a normed
       field and continuous addition or a topological vector space.
     checked: 2026-12-21
 
@@ -1423,7 +1423,7 @@ cor:separating-dual:
     note: >-
       Over ℝ or ℂ (RCLike 𝕜, with E also a real module through
       IsScalarTower), for a topological additive group E with
-      ContinuousSMul 𝕜 E, LocallyConvexSpace ℝ E and T1Space E: E has a
+      ContinuousSMul 𝕜 E, LocallyConvexSpace ℝ E, and T1Space E: E has a
       separating dual. A topological vector space that is T1 is Hausdorff,
       and the T1 hypothesis is weaker than the statement's. Mathlib has the
       real case as an unnamed instance in
@@ -1450,7 +1450,7 @@ cor:absolutely-convex-separation:
     source: tauceti
     match: partial
     note: >-
-      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E and
+      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E, and
       LocallyConvexSpace ℝ E: if s is non-empty and absolutely convex and x
       lies outside the closure of s, some f in StrongDual.polar 𝕜 s, so with
       ‖f y‖ ≤ 1 on s, has ‖f x‖ > 1. This is the last clause of the
@@ -1532,7 +1532,7 @@ prop:polar-properties:
     note: >-
       Over a normed commutative ring unless said otherwise. (1) is
       subset_bipolar and tripolar_eq_polar; (2) is polar_antitone and
-      polar_iUnion. (3) is polar_AbsConvex, over ℝ or ℂ, zero_mem_polar and
+      polar_iUnion. (3) is polar_AbsConvex, over ℝ or ℂ, zero_mem_polar, and
       polar_isClosed, which is closedness in WeakBilin B.flip, that is for
       σ(F,E). (4) is polar_empty, polar_zero, polar_subMulAction, which over
       a nontrivially normed field computes the polar of any set closed under
@@ -1546,7 +1546,7 @@ thm:bipolar:
     source: tauceti
     match: same
     note: >-
-      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E and
+      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E, and
       LocallyConvexSpace ℝ E. bipolar_eq_closedAbsConvexHull: the bipolar of
       any s ⊆ E, the empty set included, is closedAbsConvexHull 𝕜 (insert 0 s).
       bipolar_eq_closure: the bipolar of a non-empty absolutely convex s is
@@ -1576,7 +1576,7 @@ thm:locally-convex-mazur:
   - decl: Convex.toWeakSpace_closure
     match: same
     note: >-
-      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E and
+      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E, and
       LocallyConvexSpace ℝ E: for a convex s, toWeakSpace maps the closure of
       s onto the closure of its image in WeakSpace 𝕜 E, that is its weak
       closure. Convexity is over ℝ, which is convexity over 𝕜.
@@ -1587,7 +1587,7 @@ cor:weak-convex-combinations:
     source: tauceti
     match: general
     note: >-
-      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E and
+      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E, and
       LocallyConvexSpace ℝ E, and a sequence u converging weakly to x, that
       is with toWeakSpace 𝕜 E ∘ u converging to toWeakSpace 𝕜 E x, when 𝓝 x
       is countably generated: there are finite sets s n and real weights
@@ -1614,7 +1614,7 @@ prop:barrels:
     note: >-
       These give (1): for a seminorm p, closedBall p 0 1 is {p ≤ 1}, it is
       closed when p is lower semicontinuous, and it is convex (over ℝ),
-      balanced and absorbent. (2) and (3) are not stated: Mathlib defines
+      balanced, and absorbent. (2) and (3) are not stated: Mathlib defines
       barrelled spaces by seminorms and has no barrels.
     checked: 2026-12-21
 
@@ -1670,7 +1670,7 @@ def:s-topology:
       written E →SLᵤ[σ, 𝔖] F, is a type copy of E →SL[σ] F with the topology
       of uniform convergence on the members of 𝔖, induced from UniformOnFun,
       for any family 𝔖 and any topological additive group F; Mathlib does not
-      ask 𝔖 to be non-empty, directed or made of bounded sets.
+      ask 𝔖 to be non-empty, directed, or made of bounded sets.
       PointwiseConvergenceCLM (E →SLₚₜ[σ] F) and CompactConvergenceCLM
       (E →SL_c[σ] F) take for 𝔖 the finite and the compact sets. The instance
       ContinuousLinearMap.topologicalSpace gives E →SL[σ] F itself, and so

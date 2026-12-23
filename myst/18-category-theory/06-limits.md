@@ -1,8 +1,8 @@
 (sec-limits)=
 # Limits and colimits
 
-Products, kernels, inverse limits and intersections are limits; coproducts,
-cokernels, direct limits and unions are colimits. A limit of a diagram is a
+Products, kernels, inverse limits, and intersections are limits; coproducts,
+cokernels, direct limits, and unions are colimits. A limit of a diagram is a
 universal cone over it, and the universal property says that morphisms into
 the limit are the same as compatible families of morphisms into the diagram,
 so that limits are defined representably by limits of sets.
@@ -58,8 +58,8 @@ the diagrams with finitely many morphisms.
    of the ordered set $\omega$, a tower $\cdots\to F_2\to F_1\to F_0$; for topological groups, see also
    {prf:ref}`def-inverse-limit`.
 1. Dually, a *coproduct* $\coprod_jF_j$, an *initial object*, a
-   *coequaliser* and a *pushout* are colimits of diagrams indexed by
-   a discrete category, by the empty category, by a parallel pair and by
+   *coequaliser*, and a *pushout* are colimits of diagrams indexed by
+   a discrete category, by the empty category, by a parallel pair, and by
    $\bullet\leftarrow\bullet\to\bullet$.
 1. In a category with a zero object, the *kernel* of a morphism
    $f\colon A\to B$ is an equaliser of $f$ and the zero morphism $A\to B$, and

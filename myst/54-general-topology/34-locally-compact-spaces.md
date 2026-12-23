@@ -53,7 +53,7 @@ and therefore $y\in U$. So $N\subseteq U$. Hence $X$ is locally compact, and it 
 :::{prf:proposition} Neighbourhoods of compact sets
 :label: prop-compact-neighbourhoods
 
-Let $X$ be a topological space, $K\subseteq X$ a compact set and $U\subseteq X$ an open set with
+Let $X$ be a topological space, $K\subseteq X$ a compact set, and $U\subseteq X$ an open set with
 $K\subseteq U$.
 
 1. If $X$ is weakly locally compact, there is a compact set $L\subseteq X$ whose interior contains $K$.
@@ -77,7 +77,7 @@ open set $U$ contains the compact set $L$.
 :::{prf:proposition} Constructions of locally compact spaces
 :label: prop-locally-compact-constructions
 
-1. Let $X$ be a locally compact space, $Y$ a topological space and $f\colon Y\to X$ an
+1. Let $X$ be a locally compact space, $Y$ a topological space, and $f\colon Y\to X$ an
    inducing map whose image is locally closed in $X$. Then $Y$ is locally compact. In
    particular every locally closed subspace of $X$ is locally compact, and so is every open
    and every closed subspace.
@@ -98,7 +98,7 @@ $K\subseteq W\cap O$ be a compact neighbourhood of $f(y)$. Then $f(f^{-1}(K))=K\
 so $f^{-1}(K)$ is compact ({prf:ref}`prop-compact-sets`). It is a neighbourhood of $y$, because $f$ is
 continuous, and it is contained in $V$.
 
-(2) If $A\subseteq X$ is closed, $x\in A$ and $K$ is a compact neighbourhood of $x$ in $X$, then $K\cap A$ is
+(2) If $A\subseteq X$ is closed, $x\in A$, and $K$ is a compact neighbourhood of $x$ in $X$, then $K\cap A$ is
 a compact neighbourhood of $x$ in $A$ ({prf:ref}`prop-compact-sets`).
 
 (3) Let $x=(x_i)_{i\in I}$ be a point of the product and $V$ a neighbourhood of $x$. There are a finite set
@@ -143,7 +143,7 @@ $\operatorname{supp}(f)$ is compact.
 :label: thm-urysohn-locally-compact
 
 Let $X$ be a locally compact regular space, for example a locally compact Hausdorff space, let
-$K\subseteq X$ be a compact set and $F\subseteq X$ a closed set with $K\cap F=\emptyset$.
+$K\subseteq X$ be a compact set, and $F\subseteq X$ a closed set with $K\cap F=\emptyset$.
 
 1. There is a continuous function $f\colon X\to[0,1]$ with compact support such that $f(x)=1$ for every
    $x\in K$ and $\operatorname{supp}(f)\cap F=\emptyset$; in particular $f(x)=0$ for every $x\in F$.
@@ -178,13 +178,13 @@ $f_n(x)=0$ and $f(x)<1$. So $f^{-1}(\{1\})=K$, and $\operatorname{supp}(f)$ is a
 set $\overline{V}$, which does not meet $F$.
 
 (3) If $F\subseteq X$ is closed and $x\in X\setminus F$, let $f$ be as in (1) for $K=\{x\}$. The function $1-f$ is
-continuous, equal to $0$ at $x$ and equal to $1$ on $F$.
+continuous, equal to $0$ at $x$, and equal to $1$ on $F$.
 :::
 
 :::{prf:theorem} Shrinking covers of compact sets
 :label: thm-shrinking-locally-compact
 
-Let $X$ be a locally compact Hausdorff space, $K\subseteq X$ a compact set and $U_1,\dots,U_n$ open sets with
+Let $X$ be a locally compact Hausdorff space, $K\subseteq X$ a compact set, and $U_1,\dots,U_n$ open sets with
 $K\subseteq U_1\cup\dots\cup U_n$. Then there are open sets $V_1,\dots,V_n$ with
 $K\subseteq V_1\cup\dots\cup V_n$ such that $\overline{V_i}$ is compact and $\overline{V_i}\subseteq U_i$ for every
 $i$.
@@ -228,7 +228,7 @@ history is in [](#sec-urysohn-tietze).
 
 The names of the two notions of local compactness are those of Mathlib. The statements are
 formalised in Mathlib, in the files `Topology/Compactness/LocallyCompact.lean`, by Johannes
-Hölzl, Mario Carneiro and Yury Kudryashov, `Topology/Separation/Basic.lean` and
+Hölzl, Mario Carneiro, and Yury Kudryashov, `Topology/Separation/Basic.lean` and
 `Topology/Separation/Regular.lean`, by Johannes Hölzl and Mario Carneiro,
 `Topology/UrysohnsLemma.lean`, by Yury Kudryashov, and `Topology/ShrinkingLemma.lean`, by Yury
 Kudryashov and Reid Barton.

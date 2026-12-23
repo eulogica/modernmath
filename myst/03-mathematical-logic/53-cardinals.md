@@ -8,17 +8,17 @@ ordinals, and they are compared as ordinals; the Schröder–Bernstein theorem s
 comparison is the one given by injective functions. This page proves that theorem without the
 axiom of choice ({prf:ref}`thm-schroeder-bernstein`), defines cardinality
 ({prf:ref}`def-cardinality` and {prf:ref}`prop-cardinality-basic`), shows that the cardinals are
-well-ordered ({prf:ref}`thm-cardinal-comparability`), and introduces the sum, the product and
+well-ordered ({prf:ref}`thm-cardinal-comparability`), and introduces the sum, the product, and
 the power of cardinals, with infinite sums and products ({prf:ref}`def-cardinal-operations` and
 {prf:ref}`prop-cardinality-set-operations` and {prf:ref}`prop-cardinal-operations-laws`). It
 proves the two classical strict inequalities, Cantor's theorem
 ({prf:ref}`thm-cantor-cardinality` and {prf:ref}`cor-cardinals-unbounded`) and König's theorem
-({prf:ref}`thm-koenig-sum-product`); it defines successor, limit and strong limit cardinals and
+({prf:ref}`thm-koenig-sum-product`); it defines successor, limit, and strong limit cardinals and
 the weak powers $\kappa^{<\lambda}$ ({prf:ref}`def-successor-cardinal`,
-{prf:ref}`def-strong-limit-cardinal` and {prf:ref}`def-weak-cardinal-power` and
+{prf:ref}`def-strong-limit-cardinal`, and {prf:ref}`def-weak-cardinal-power` and
 {prf:ref}`prop-limit-cardinals` and {prf:ref}`prop-weak-cardinal-power`); and it treats the
 finite cardinals, which are the natural numbers ({prf:ref}`prop-finite-cardinals`,
-{prf:ref}`def-number-of-elements` and {prf:ref}`prop-number-of-elements` and
+{prf:ref}`def-number-of-elements`, and {prf:ref}`prop-number-of-elements` and
 {prf:ref}`prop-extending-finite-injections`), and the countable sets
 ({prf:ref}`prop-countable-sets`). {prf:ref}`rem-choice-cardinals` says where the axiom of choice
 is used.
@@ -75,7 +75,7 @@ $\alpha<\kappa$. Cardinals are compared as ordinals, by $\leq$ and $<$.
 A set is *finite* if it is equinumerous with some $n\in\mathbb{N}$, and
 *infinite* otherwise; it is *countable* if it is finite or equinumerous
 with $\mathbb{N}$, and *uncountable* otherwise. A cardinal is finite, infinite,
-countable or uncountable if it is so as a set. The cardinality of $\mathbb{N}$ is
+countable, or uncountable if it is so as a set. The cardinality of $\mathbb{N}$ is
 $\aleph_0$.
 :::
 
@@ -144,7 +144,7 @@ linearly ordered.
 
 1. For any two sets $X$ and $Y$ there is an injective function $X\to Y$ or an
    injective function $Y\to X$, and exactly one of the relations $|X|<|Y|$,
-   $|X|=|Y|$ and $|Y|<|X|$ holds.
+   $|X|=|Y|$, and $|Y|<|X|$ holds.
 1. For every nonempty family $(X_i)_{i\in I}$ of sets there is an $i\in I$ such
    that for every $j\in I$ there is an injective function $X_i\to X_j$. In other
    words, every nonempty set of cardinals has a least element.
@@ -169,11 +169,11 @@ contradiction. So $\sigma$ is a cardinal, and it is the least ordinal, hence the
 least cardinal, that bounds $A$.
 :::
 
-:::{prf:definition} Sums, products and powers of cardinals
+:::{prf:definition} Sums, products, and powers of cardinals
 :label: def-cardinal-operations
 
 Let $\kappa$ and $\lambda$ be cardinals and $(\kappa_i)_{i\in I}$ a family of
-cardinals. The *sum*, the *product* and the *power* of $\kappa$ and
+cardinals. The *sum*, the *product*, and the *power* of $\kappa$ and
 $\lambda$ are
 $$
 \kappa+\lambda=|(\{0\}\times\kappa)\cup(\{1\}\times\lambda)|,\qquad
@@ -188,9 +188,9 @@ $$
 f(i)\in\kappa_i\text{ for all }i\in I\}|.
 $$
 
-For cardinals, the symbols $\kappa+\lambda$, $\kappa\cdot\lambda$ and $\kappa^{\lambda}$ always
+For cardinals, the symbols $\kappa+\lambda$, $\kappa\cdot\lambda$, and $\kappa^{\lambda}$ always
 denote these operations, and not those of ordinal arithmetic, unless it is said otherwise. The
-ordinals $0$, $1$ and $2$ are cardinals, since no two of them are equinumerous.
+ordinals $0$, $1$, and $2$ are cardinals, since no two of them are equinumerous.
 :::
 
 :::{prf:proposition}
@@ -201,7 +201,7 @@ Let $X$ and $Y$ be sets and $(X_i)_{i\in I}$ a family of sets.
 1. $|X\cup Y|+|X\cap Y|=|X|+|Y|$. In particular
    $|X\cup Y|\leq|X|+|Y|$, with equality if $X\cap Y=\emptyset$, and
    $|A|+|X\setminus A|=|X|$ for every $A\subseteq X$.
-1. $|X\times Y|=|X|\cdot|Y|$, $|{}^{Y}X|=|X|^{|Y|}$ and
+1. $|X\times Y|=|X|\cdot|Y|$, $|{}^{Y}X|=|X|^{|Y|}$, and
    $|\mathcal{P}(X)|=2^{|X|}$.
 1. $|\{(i,x):i\in I,\ x\in X_i\}|=\sum_{i\in I}|X_i|$ and
    $|\prod_{i\in I}X_i|=\prod_{i\in I}|X_i|$, where $\prod_{i\in I}X_i$ is the set of
@@ -216,7 +216,7 @@ Let $X$ and $Y$ be sets and $(X_i)_{i\in I}$ a family of sets.
 :::{prf:proof}
 (1) to (3). Bijections $X\to|X|$ and $Y\to|Y|$ induce bijections of
 $(\{0\}\times X)\cup(\{1\}\times Y)$ onto
-$(\{0\}\times|X|)\cup(\{1\}\times|Y|)$, of $X\times Y$ onto $|X|\times|Y|$ and of
+$(\{0\}\times|X|)\cup(\{1\}\times|Y|)$, of $X\times Y$ onto $|X|\times|Y|$, and of
 ${}^{Y}X$ onto ${}^{|Y|}|X|$. Choosing a bijection $X_i\to|X_i|$ for every $i\in I$,
 we get in the same way bijections of $\{(i,x):i\in I,\ x\in X_i\}$ onto
 $\{(i,\xi):i\in I,\ \xi\in|X_i|\}$ and of $\prod_{i\in I}X_i$ onto
@@ -259,15 +259,15 @@ $(\lambda_i)_{i\in I}$ families of cardinals.
 
 1. Addition and multiplication of cardinals are commutative and associative,
    $\kappa\cdot(\lambda+\mu)=\kappa\cdot\lambda+\kappa\cdot\mu$,
-   $\kappa+0=\kappa$, $\kappa\cdot1=\kappa$ and $\kappa\cdot0=0$; and
+   $\kappa+0=\kappa$, $\kappa\cdot1=\kappa$, and $\kappa\cdot0=0$; and
    $\kappa\cdot\lambda=0$ if and only if $\kappa=0$ or $\lambda=0$.
 1. $\kappa^{\lambda+\mu}=\kappa^{\lambda}\cdot\kappa^{\mu}$,
-   $(\kappa\cdot\lambda)^{\mu}=\kappa^{\mu}\cdot\lambda^{\mu}$ and
+   $(\kappa\cdot\lambda)^{\mu}=\kappa^{\mu}\cdot\lambda^{\mu}$, and
    $(\kappa^{\lambda})^{\mu}=\kappa^{\lambda\cdot\mu}$; moreover $\kappa^{0}=1$,
    $\kappa^{1}=\kappa$, $1^{\kappa}=1$, and $0^{\kappa}=0$ if $\kappa\neq0$.
 1. If $\kappa\leq\kappa'$ and $\lambda\leq\lambda'$, then
    $\kappa+\lambda\leq\kappa'+\lambda'$,
-   $\kappa\cdot\lambda\leq\kappa'\cdot\lambda'$ and
+   $\kappa\cdot\lambda\leq\kappa'\cdot\lambda'$, and
    $\kappa^{\lambda}\leq\kappa'^{\lambda}$; if also $\kappa\neq0$, then
    $\kappa^{\lambda}\leq\kappa^{\lambda'}$. Moreover $\kappa\leq\lambda$ if and only if
    $\lambda=\kappa+\nu$ for some cardinal $\nu$.
@@ -283,7 +283,7 @@ $(\lambda_i)_{i\in I}$ families of cardinals.
 :::
 
 :::{prf:proof}
-By {prf:ref}`prop-cardinality-set-operations`(1) to (3), the sum, the product
+By {prf:ref}`prop-cardinality-set-operations`(1) to (3), the sum, the product,
 and the power of $|X|$ and $|Y|$ may be computed with the sets $X$ and $Y$, and sums
 of families with disjoint sets of the given cardinalities; write
 $X\sqcup Y=(\{0\}\times X)\cup(\{1\}\times Y)$. So each equality follows from a
@@ -293,7 +293,7 @@ bijection, and each inequality from an injective function
 (1) The bijections are $(0,x)\mapsto(1,x)$, $(1,y)\mapsto(0,y)$ of $X\sqcup Y$ onto
 $Y\sqcup X$; the bijections of $(X\sqcup Y)\sqcup Z$ and of $X\sqcup(Y\sqcup Z)$ onto
 $(\{0\}\times X)\cup(\{1\}\times Y)\cup(\{2\}\times Z)$ that keep the elements of $X$,
-$Y$ and $Z$ and change the labels;
+$Y$, and $Z$ and change the labels;
 $(x,y)\mapsto(y,x)$; $((x,y),z)\mapsto(x,(y,z))$;
 $(x,(0,y))\mapsto(0,(x,y))$, $(x,(1,z))\mapsto(1,(x,z))$ of $X\times(Y\sqcup Z)$ onto
 $(X\times Y)\sqcup(X\times Z)$; $x\mapsto(0,x)$ of $X$ onto $X\sqcup\emptyset$; and
@@ -410,7 +410,7 @@ would be a surjective function $S\to P$ by
 {prf:ref}`thm-cardinal-comparability`(1).
 :::
 
-Cantor's inequality $\kappa<2^{\kappa}$ is the case $I=\kappa$, $\kappa_i=1$ and
+Cantor's inequality $\kappa<2^{\kappa}$ is the case $I=\kappa$, $\kappa_i=1$, and
 $\lambda_i=2$ of {prf:ref}`thm-koenig-sum-product`, and the empty family gives
 $0<1$.
 
@@ -436,7 +436,7 @@ $2^{\kappa}<\lambda$ for every cardinal $\kappa<\lambda$.
 :::{prf:proposition}
 :label: prop-finite-cardinals
 
-Let $X$ and $Y$ be sets, $n\in\mathbb{N}$ and $\kappa,\lambda$ cardinals.
+Let $X$ and $Y$ be sets, $n\in\mathbb{N}$, and $\kappa,\lambda$ cardinals.
 
 1. The natural numbers and $\omega$ are cardinals, so $\aleph_0=\omega$. The
    natural numbers are the finite cardinals, and $\aleph_0$ is the least infinite
@@ -451,7 +451,7 @@ Let $X$ and $Y$ be sets, $n\in\mathbb{N}$ and $\kappa,\lambda$ cardinals.
    subset of $X$ has at most $n$ elements.
 1. If $X$ and $Y$ are finite and $|X|=|Y|$, a function $f\colon X\to Y$ is
    injective if and only if it is surjective, and if and only if it is bijective.
-1. For $m,n\in\mathbb{N}$ the cardinals $m+n$, $m\cdot n$ and $m^{n}$ are the
+1. For $m,n\in\mathbb{N}$ the cardinals $m+n$, $m\cdot n$, and $m^{n}$ are the
    natural numbers denoted by the same symbols. The cardinal $\kappa+\lambda$ is finite
    if and only if $\kappa$ and $\lambda$ are finite; $\kappa\cdot\lambda$ is finite if
    and only if $\kappa=0$, or $\lambda=0$, or $\kappa$ and $\lambda$ are finite; and
@@ -579,7 +579,7 @@ $0^{0}=1$ and, for $0<\mu<\lambda$, over $0^{\mu}=0$, by
 :::{prf:definition} Number of elements
 :label: def-number-of-elements
 
-Extend the order, the addition and the multiplication of $\mathbb{N}$ to
+Extend the order, the addition, and the multiplication of $\mathbb{N}$ to
 $\mathbb{N}\cup\{\infty\}$ by letting $\infty$ be the greatest element,
 $a+\infty=\infty+a=\infty$ for every $a$, $a\cdot\infty=\infty\cdot a=\infty$ for
 $a\neq0$, and $0\cdot\infty=\infty\cdot0=0$. For a cardinal $\kappa$ let
@@ -591,7 +591,7 @@ of a set $X$ is $\#X=\varepsilon(|X|)\in\mathbb{N}\cup\{\infty\}$.
 :::{prf:proposition}
 :label: prop-number-of-elements
 
-Let $\kappa$ and $\lambda$ be cardinals, $n\in\mathbb{N}$ and let $X$ and $Y$ be sets.
+Let $\kappa$ and $\lambda$ be cardinals, $n\in\mathbb{N}$, and let $X$ and $Y$ be sets.
 
 1. If $\kappa\leq\lambda$, then $\varepsilon(\kappa)\leq\varepsilon(\lambda)$.
    Moreover $\varepsilon(\kappa+\lambda)=\varepsilon(\kappa)+\varepsilon(\lambda)$ and
@@ -618,7 +618,7 @@ operations on $\mathbb{N}\cup\{\infty\}$ are defined.
 $n\leq\infty$ and $n\leq\kappa$ hold, and $\infty\leq n$ and $\kappa\leq n$ fail.
 (3) The cardinals $\kappa\leq\aleph_0$ are the natural numbers, which $\varepsilon$
 fixes, and $\aleph_0$, the greatest of them, with $\varepsilon(\aleph_0)=\infty$.
-(4) This follows from (1), {prf:ref}`prop-cardinality-basic`(2) and
+(4) This follows from (1), {prf:ref}`prop-cardinality-basic`(2), and
 {prf:ref}`prop-cardinality-set-operations`(1) and (2).
 :::
 
@@ -720,7 +720,7 @@ each other one to one {cite:p}`Cantor1878`. {prf:ref}`thm-cantor-cardinality` is
 paper of 1892, which introduced the diagonal argument and treated, instead of the subsets of a
 set, the functions on it with two values. It states the theorem for every set, and proves it for
 the interval $[0,1]$ (p. 77 of {cite}`Cantor1892`). The calculus of cardinals was set out in
-1895, with their order, their sums, products and powers and the notation $\aleph_0$
+1895, with their order, their sums, products, and powers, and the notation $\aleph_0$
 {cite:p}`Cantor1895`.
 
 Cantor stated there, without a direct proof, that two sets are equinumerous if each of them is
@@ -750,11 +750,11 @@ p. 146 of {cite}`Enderton1977`).
 
 The statements on this page are formalised in Mathlib, in files of the directory
 `Mathlib/SetTheory/Cardinal`. These are `Defs.lean`,
-`Order.lean` and `Basic.lean` (by Johannes Hölzl, Mario Carneiro and
+`Order.lean`, and `Basic.lean` (by Johannes Hölzl, Mario Carneiro, and
 Floris van Doorn), `SchroederBernstein.lean` (by Johannes Hölzl and Mario
 Carneiro), `Finite.lean` and `ToNat.lean` (by Aaron Anderson),
 `NatCard.lean` (by Kyle Miller), `ENat.lean` (by Yury Kudryashov),
-`Embedding.lean` (by Antoine Chambert-Loir) and `Rat.lean` (by Chris
+`Embedding.lean` (by Antoine Chambert-Loir), and `Rat.lean` (by Chris
 Hughes and Floris van Doorn). There a cardinal is a class of equinumerous types of a
 fixed universe, not an ordinal; the cardinals of this page are the least ordinals of
 given cardinality, which Mathlib treats in the file

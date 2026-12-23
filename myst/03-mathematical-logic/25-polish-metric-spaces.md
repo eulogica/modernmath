@@ -28,7 +28,7 @@ isometry group $\mathrm{Iso}(\mathbb{U})$ is a universal Polish group
 :label: def-metric-codes
 
 Let $\mathcal{X}\subseteq[0,\infty)^{\mathbb{N}\times\mathbb{N}}$ consist of the
-pseudometrics $r=(r_{i,j})$, where $r_{i,i}=0$, $r_{i,j}=r_{j,i}$ and
+pseudometrics $r=(r_{i,j})$, where $r_{i,i}=0$, $r_{i,j}=r_{j,i}$, and
 $r_{i,j}\leq r_{i,k}+r_{k,j}$ for all $i,j,k$. These are closed conditions in the
 product topology, so $\mathcal{X}$ is Polish. For $r\in\mathcal{X}$, let $X_r$
 be the completion of the metric quotient of $\mathbb{N}$ by the relation
@@ -134,10 +134,10 @@ with $E_\infty$.
 :label: def-metric-equivalences
 
 Metric spaces $X$ and $Y$ are *homeomorphic*, *uniformly
-homeomorphic* or *Lipschitz isomorphic* if there is a bijection $f\colon X\to Y$
-such that $f$ and $f^{-1}$ are continuous, uniformly continuous or Lipschitz, and
+homeomorphic*, or *Lipschitz isomorphic* if there is a bijection $f\colon X\to Y$
+such that $f$ and $f^{-1}$ are continuous, uniformly continuous, or Lipschitz, and
 *isometrically biembeddable* if each embeds isometrically into the other. On the space of codes of Polish metric spaces,
-uniform homeomorphism, Lipschitz isomorphism and isometric biembeddability are
+uniform homeomorphism, Lipschitz isomorphism, and isometric biembeddability are
 analytic equivalence relations.
 :::
 
@@ -586,7 +586,7 @@ $(z,t,v)\mapsto(V(z,t),v)$ maps $Z_K$ homeomorphically onto $Z_L$, and $\Phi(K)$
 $\Phi(L)$ are homeomorphic.
 
 *Continuity of $\Phi$.* Use on $H\times[0,3]\times D$ the sum of the metric of $H$,
-the usual metric of $[0,3]$ and a compatible metric of $D$. Let $K,L\in K(Q)$ and let
+the usual metric of $[0,3]$, and a compatible metric of $D$. Let $K,L\in K(Q)$ and let
 $\delta$ be the Hausdorff distance between $\widehat{K}$ and $\widehat{L}$ in $H$. For
 $z\in H$ the distances from $z$ to $\widehat{K}$ and to $\widehat{L}$ differ by at most
 $\delta$ and are at most $\operatorname{diam}(H)\leq1$, so
@@ -692,12 +692,12 @@ locally connected continua in $K(Q)$ with the upper reduction of
 
 The space of {prf:ref}`def-urysohn-space` was constructed by Urysohn, whose full account
 appeared in 1927 {cite:p}`Urysohn1927`. That isometry of compact metric spaces is smooth is
-credited by Clemens, Gao and Kechris to Gromov's book on metric structures {cite:p}`Gromov1999`;
+credited by Clemens, Gao, and Kechris to Gromov's book on metric structures {cite:p}`Gromov1999`;
 they state it as concrete classifiability (Theorem 3.9 of {cite}`ClemensGaoKechris2001`).
 Vershik remarked in 1998 that isometry of all Polish metric spaces is not smooth
 {cite:p}`Vershik1998`, and this remark led to the determination of its exact complexity.
 
-{prf:ref}`thm-clemens-gao-kechris` was announced in 2001 by Clemens, Gao and Kechris (Theorem
+{prf:ref}`thm-clemens-gao-kechris` was announced in 2001 by Clemens, Gao, and Kechris (Theorem
 2.1 of {cite}`ClemensGaoKechris2001`). Gao and Kechris proved both reductions (Lemma 2.2 and
 Theorem 2.1 of {cite}`GaoKechris2003`). Clemens proved independently, by another method, that
 every orbit equivalence relation is reducible to isometry; the proof is in a thesis of 2001 and
@@ -707,7 +707,7 @@ on zero-dimensional locally compact spaces are due to Gao and Kechris, the one o
 zero-dimensional spaces to Clemens, and the one on connected locally compact spaces to Hjorth
 (Section 3 of {cite}`ClemensGaoKechris2001`).
 
-For homeomorphism, Gao attributes the bound $\boldsymbol{\Sigma}^1_2$ to Ferenczi, Louveau and
+For homeomorphism, Gao attributes the bound $\boldsymbol{\Sigma}^1_2$ to Ferenczi, Louveau, and
 Rosendal, and the proof given in the book to Kechris (Section 14.4 of {cite}`Gao2009`). Kechris
 and Solecki found the upper bound for compact spaces, by means of $Z$-sets in the Hilbert cube,
 and Hjorth proved that the relation is strictly above isomorphism of countable graphs (Exercises

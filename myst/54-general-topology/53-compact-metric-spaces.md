@@ -2,7 +2,7 @@
 # Compact metric spaces
 
 A set in a pseudometric space is totally bounded if, for every $\varepsilon>0$, it is covered by finitely many balls of radius $\varepsilon$ ({prf:ref}`def-totally-bounded`). This holds if and only if every sequence in the set has a Cauchy
-subsequence ({prf:ref}`thm-totally-bounded-criteria`). For sets in pseudometric spaces compactness, countable compactness and sequential compactness are equivalent, and they mean that the set is complete and totally bounded
+subsequence ({prf:ref}`thm-totally-bounded-criteria`). For sets in pseudometric spaces compactness, countable compactness, and sequential compactness are equivalent, and they mean that the set is complete and totally bounded
 ({prf:ref}`thm-compact-metric-spaces`). Every open cover of a compact set has a Lebesgue number ({prf:ref}`thm-lebesgue-number`).
 
 :::{prf:definition} Totally bounded set
@@ -18,7 +18,7 @@ bounded.
 Let $X$ be a pseudometric space and $A\subseteq X$.
 
 1. If $A$ is totally bounded, then for every $\varepsilon>0$ there is a finite set $F\subseteq A$ with $A\subseteq\bigcup_{x\in F}B(x,\varepsilon)$. So $A$ is a totally bounded set if and only if the subspace $A$ is totally bounded.
-1. Subsets, closures and finite unions of totally bounded sets are totally bounded.
+1. Subsets, closures, and finite unions of totally bounded sets are totally bounded.
 1. Compact sets are totally bounded. Totally bounded sets are bounded and separable.
 1. If $f\colon X\to Y$ is a uniformly continuous map to a pseudometric space $Y$ and $A$ is totally bounded, then $f(A)$ is totally bounded.
 1. Let $(X_i)_{i\in I}$ be a finite nonempty family of pseudometric spaces, and let $A_i\subseteq X_i$ be nonempty for every $i\in I$. The set $\prod_{i\in I}A_i$ is totally bounded in $\prod_{i\in I}X_i$ if and only if every $A_i$ is totally bounded.
@@ -80,7 +80,7 @@ Let $X$ be a pseudometric space. For a set $A\subseteq X$ the following are equi
 - (c) $A$ is sequentially compact;
 - (d) $A$ is complete and totally bounded.
 
-In particular every compact pseudometric space is complete, totally bounded and second countable.
+In particular every compact pseudometric space is complete, totally bounded, and second countable.
 :::
 
 :::{prf:proof}
@@ -109,7 +109,7 @@ metric space and $A$ is compact, then $A$ is complete, hence closed ({prf:ref}`p
 :::{prf:theorem} Lebesgue numbers
 :label: thm-lebesgue-number
 
-Let $X$ be a pseudometric space, $K\subseteq X$ a compact set and $(U_i)_{i\in I}$ a family of open subsets of $X$ with $K\subseteq\bigcup_{i\in I}U_i$. There is $\varepsilon>0$ such that for every $x\in K$ there is $i\in I$ with $B(x,\varepsilon)\subseteq U_i$. In particular every set
+Let $X$ be a pseudometric space, $K\subseteq X$ a compact set, and $(U_i)_{i\in I}$ a family of open subsets of $X$ with $K\subseteq\bigcup_{i\in I}U_i$. There is $\varepsilon>0$ such that for every $x\in K$ there is $i\in I$ with $B(x,\varepsilon)\subseteq U_i$. In particular every set
 $A\subseteq X$ that meets $K$ and has a diameter less than $\varepsilon$ is contained in some $U_i$.
 :::
 
@@ -159,4 +159,4 @@ spaces are extended to pseudometric spaces.
 % formalisation-note
 
 The statements are formalised in Mathlib, in the folders `Topology/UniformSpace` and `Topology/MetricSpace` and in the file `Topology/Sequences.lean`. The authors are Jeremy Avigad, Robert Y. Lewis, Johannes Hölzl, Mario Carneiro,
-Sébastien Gouëzel, Jan-David Salchow, Patrick Massot and Yury Kudryashov. Mathlib treats total boundedness and most of the results for uniform spaces.
+Sébastien Gouëzel, Jan-David Salchow, Patrick Massot, and Yury Kudryashov. Mathlib treats total boundedness and most of the results for uniform spaces.

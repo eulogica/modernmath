@@ -84,7 +84,7 @@ Murray and von Neumann determined the factors of type I in 1936. They call a fac
 is the algebra of all operators on one factor of a tensor product, and prove that a factor is
 direct if and only if it contains a minimal projection (Lemma 5.3.1 and Theorem IV of
 {cite}`MurrayvonNeumann1936`). For a finite-dimensional space they derive the statement from the
-theorems of Burnside, Frobenius and Schur on matrix representations of groups.
+theorems of Burnside, Frobenius, and Schur on matrix representations of groups.
 
 The algebras of type I that are not factors were studied around 1950, and in several ways. Von
 Neumann's reduction theory describes them as direct integrals of factors, when the Hilbert space

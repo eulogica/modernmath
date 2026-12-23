@@ -225,7 +225,7 @@ The following topological rings $A$ are Gelfand rings.
 \item Hausdorff topological division rings, and discrete rings.
 \item Rings whose topology is given by a complete norm, that is, by a complete
   metric $(x,y)\mapsto N(x-y)$, where the function $N$ with values in $[0,\infty)$
-  vanishes only at $0$ and satisfies $N(-x)=N(x)$, $N(x+y)\leq N(x)+N(y)$ and
+  vanishes only at $0$ and satisfies $N(-x)=N(x)$, $N(x+y)\leq N(x)+N(y)$, and
   $N(xy)\leq N(x)N(y)$.
 \item Locally compact Hausdorff rings in which $A^\times$ is open.
 \item Products of finitely many Gelfand rings.
@@ -251,7 +251,7 @@ radical of $A$. With the $I$-adic topology, $A$ is a Gelfand ring.
 \begin{proof}
 If $x\in I$, then $1+x$ lies in no maximal ideal, since $x$ lies in all of them,
 so $1+x$ is a unit. Hence $1+I\subseteq A^\times$, and $A^\times$ is open by
-Proposition~\ref{prop:open-units-criterion}. Let $u\in A^\times$, $n\geq1$ and
+Proposition~\ref{prop:open-units-criterion}. Let $u\in A^\times$, $n\geq1$, and
 $x\in I^n$. Then $u+x=u(1+u^{-1}x)$ is a unit and
 $(u+x)^{-1}-u^{-1}=-(u+x)^{-1}xu^{-1}\in I^n$, so inversion is continuous at $u$.
 \end{proof}
@@ -370,7 +370,7 @@ $g^{-1}=(h^{-1}g)^{-1}h^{-1}$ for $g\in hV$, so inversion is continuous on
 $\mathrm{GL}_n(A)$.
 \end{proof}
 
-\begin{example}[Matrix groups over fields, compact rings and the integers]\label{ex:matrix-groups}
+\begin{example}[Matrix groups over fields, compact rings, and the integers]\label{ex:matrix-groups}
 \uses{prop:matrix-gelfand, prop:gelfand-ring-examples, prop:units-closed-embedding, prop:units-products, prop:special-linear-groups, prop:general-linear-groups, ex:topological-groups}
 \source{\cite[Section~3.1]{PlatonovRapinchuk1994}}
 (i) The fields $\mathbb{R}$ and $\mathbb{C}$ are Gelfand rings, so the topologies
@@ -436,5 +436,5 @@ Most statements on this page are formalised in Mathlib, in the files
 \texttt{Mathlib/Topology/Algebra/Group/Units.lean} (Ruben Van de Velde and David
 Ledvinka), \texttt{Mathlib/Topology/Algebra/GroupWithZero.lean} (Yury
 Kudryashov), \texttt{Mathlib/Topology/Algebra/IsOpenUnits.lean} (Andrew Yang),
-\texttt{Mathlib/Analysis/Normed/Ring/Units.lean} (Heather Macbeth)
+\texttt{Mathlib/Analysis/Normed/Ring/Units.lean} (Heather Macbeth),
 and \texttt{Mathlib/Topology/Algebra/Group/Matrix.lean} (David Loeffler).

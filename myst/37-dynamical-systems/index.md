@@ -40,7 +40,7 @@ groups of [zero-dimensional spaces](#sec-zero-dim) and of
 [discrete groups](#sec-discrete). It ends with groups from analysis and
 operator algebras: [a catalogue of extremely amenable groups](#sec-ea-catalogue),
 [groups of continuous maps](#sec-maps-transformations),
-[automorphism groups of C\*-algebras](#sec-operator-algebras) and
+[automorphism groups of C\*-algebras](#sec-operator-algebras), and
 [inductive limits of compact Lie groups](#sec-inductive-limits), and closes
 with the Borel complexity of
 [topological conjugacy of subshifts](#sec-subshift-conjugacy) and with
@@ -93,19 +93,19 @@ method, the concentration of measure, which applies to the unitary group of a Hi
 {cite:p}`GromovMilman1983`. Giordano and Pestov applied it to groups from operator algebras and
 ergodic theory {cite:p}`GiordanoPestov2007`. Pestov showed in 1998 how Ramsey's theorem leads to
 further examples {cite:p}`Pestov1998`, Glasner and Weiss described the universal minimal flow of
-$S_\infty$ in 2002 {cite:p}`GlasnerWeiss2002`, and Kechris, Pestov and Todorcevic explained both
+$S_\infty$ in 2002 {cite:p}`GlasnerWeiss2002`, and Kechris, Pestov, and Todorcevic explained both
 results in 2005 by a correspondence with structural Ramsey theory {cite:p}`KPT2005`. Ben Yaacov,
-Melleray and Tsankov proved in 2017 that a metrizable universal minimal flow of a Polish group
+Melleray, and Tsankov proved in 2017 that a metrizable universal minimal flow of a Polish group
 has a comeagre orbit {cite:p}`BYMT2017`.
 
 In ergodic theory Halmos asked in 1956 when two measure-preserving transformations are conjugate
-{cite:p}`Halmos1956`. Foreman, Rudolph and Weiss showed in 2011 that conjugacy of ergodic
+{cite:p}`Halmos1956`. Foreman, Rudolph, and Weiss showed in 2011 that conjugacy of ergodic
 transformations is not Borel {cite:p}`ForemanRudolphWeiss2011`. The coarser relation of orbit
 equivalence was introduced by Dye in 1959 {cite:p}`Dye1959`. Topological entropy was defined in
-1965 by Adler, Konheim and McAndrew {cite:p}`AdlerKonheimMcAndrew1965`, and Clemens determined
+1965 by Adler, Konheim, and McAndrew {cite:p}`AdlerKonheimMcAndrew1965`, and Clemens determined
 the complexity of conjugacy of subshifts over the integers in 2009 {cite:p}`Clemens2009`.
 
 Many results of the last pages, on groups of continuous and of measurable maps, automorphism
-groups of C*-algebras, inductive limits, wreath products and minimal homeomorphisms of the
+groups of C*-algebras, inductive limits, wreath products, and minimal homeomorphisms of the
 infinite torus, come from manuscripts of 2026 that have not been refereed. The Histories of
 these pages name them and their authors.

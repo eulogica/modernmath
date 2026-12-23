@@ -86,7 +86,7 @@ A compact Hausdorff space is a $T_4$ space ({prf:ref}`thm-compact-normal`), so i
 ({prf:ref}`cor-normal-completely-regular`). This applies to $\beta X$ ({prf:ref}`thm-stone-cech-universal`).
 
 (1) If $i_X$ is inducing, $X$ is completely regular ({prf:ref}`prop-completely-regular`). Conversely, let $X$ be completely
-regular, $x\in X$ and $V$ an open set that contains $x$. There is a continuous function $f\colon X\to[0,1]$ with $f(x)=0$ and
+regular, $x\in X$, and $V$ an open set that contains $x$. There is a continuous function $f\colon X\to[0,1]$ with $f(x)=0$ and
 $f(y)=1$ for every $y\in X\setminus V$. The interval $[0,1]$ is a compact Hausdorff space, so there is a continuous function
 $g\colon\beta X\to[0,1]$ with $g\circ i_X=f$ ({prf:ref}`thm-stone-cech-universal`). The set $U=g^{-1}([0,1))$ is a neighbourhood of
 $i_X(x)$, and $i_X^{-1}(U)=f^{-1}([0,1))\subseteq V$. Since $i_X$ is continuous, it is inducing
@@ -165,7 +165,7 @@ space {cite:p}`Wallman1938`. For normal spaces it is again $\beta X$ (Corollary 
 The text constructs $\beta X$ for every topological space. This generality is that of Riehl's
 book, where the existence of $\beta X$ is an application of the general theory of adjoint
 functors (Example 4.6.12 of {cite}`Riehl2016`). Engelking (Section 3.6 of
-{cite}`Engelking1989`), Willard (Section 19 of {cite}`Willard1970`) and Kelley (Chapter 5, p.
+{cite}`Engelking1989`), Willard (Section 19 of {cite}`Willard1970`), and Kelley (Chapter 5, p.
 152 of {cite}`Kelley1975`) treat Tychonoff spaces, and construct $\beta X$ as Čech did or as a
 largest compactification. The construction with ultrafilters agrees for discrete spaces with
 that of Bourbaki (Chapter I, §9, Exercise 25 of {cite}`Bourbaki1989`); for other spaces Bourbaki

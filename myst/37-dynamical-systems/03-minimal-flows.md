@@ -141,7 +141,7 @@ with the existence of a dense orbit and with the property that every orbit is de
 of {cite}`GottschalkHedlund1955`).
 
 The proof of {prf:ref}`prop-minimal-subflow` is the usual one by Zorn's lemma; the statement is
-recalled in the paper of Kechris, Pestov and Todorcevic (Section 1(A) of {cite}`KPT2005`).
+recalled in the paper of Kechris, Pestov, and Todorcevic (Section 1(A) of {cite}`KPT2005`).
 
 % formalisation-note
 

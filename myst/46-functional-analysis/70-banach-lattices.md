@@ -3,7 +3,7 @@
 
 In the spaces $C(K)$ and $L^p(\mu)$ any two functions have a pointwise maximum, and the norm of
 a function depends only on its absolute value. Banach lattices are the abstract form of this
-situation. This page treats their order structure, positive operators and the lattice structure
+situation. This page treats their order structure, positive operators, and the lattice structure
 of the dual, Kakutani's representation of the AM-spaces by continuous functions and the calculus
 of homogeneous functions that it gives, complex Banach lattices, order continuous norms,
 $p$-convexity and $p$-concavity, and the eigenvectors of positive contractions. Ordered Banach
@@ -28,7 +28,7 @@ $$
  x^+=x\vee0,\qquad x^-=(-x)\vee0,\qquad |x|=x\vee(-x)
 $$
 
-are the *positive part*, the *negative part* and the *modulus* of $x$. Two
+are the *positive part*, the *negative part*, and the *modulus* of $x$. Two
 elements $x,y$ are *disjoint*, written $x\perp y$, if $|x|\wedge|y|=0$. For $x\leq y$ the
 set $[x,y]=\{z\in E:x\leq z\leq y\}$ is an *order interval*, and a subset of $E$ is
 *order bounded* if it is contained in an order interval. For a net $(x_i)$ we write
@@ -53,9 +53,9 @@ existing suprema, and the maps $y\mapsto x+y$ and $y\mapsto x\vee y$ all existin
 
 Let $E$ be a vector lattice and $x,y,z\in E$.
 
-1. $x+y=x\vee y+x\wedge y$, $x=x^+-x^-$, $|x|=x^++x^-$ and $x^+\wedge x^-=0$. If $x=u-v$ with
+1. $x+y=x\vee y+x\wedge y$, $x=x^+-x^-$, $|x|=x^++x^-$, and $x^+\wedge x^-=0$. If $x=u-v$ with
    $u\wedge v=0$, then $u=x^+$ and $v=x^-$.
-2. $|ax|=|a|\,|x|$ for $a\in\mathbb{R}$, $|x+y|\leq|x|+|y|$ and $|\,|x|-|y|\,|\leq|x-y|$.
+2. $|ax|=|a|\,|x|$ for $a\in\mathbb{R}$, $|x+y|\leq|x|+|y|$, and $|\,|x|-|y|\,|\leq|x-y|$.
 3. $|x-y|=x\vee y-x\wedge y=|x\vee z-y\vee z|+|x\wedge z-y\wedge z|$.
 4. If $x,y,z\geq0$, then $(x+y)\wedge z\leq x\wedge z+y\wedge z$.
 5. $x\perp y$ if and only if $|x|\vee|y|=|x|+|y|$, and then $|x+y|=|x|+|y|$.
@@ -88,7 +88,7 @@ which by (1) is $(x\vee y+z)-(x\wedge y+z)=|x-y|$.
 $w\leq z\leq z+x\wedge z$. Hence $w\leq y\wedge z+x\wedge z$.
 
 (5) The equivalence follows from (1). Let $x\perp y$. By (4), $(x^++y^+)\wedge(x^-+y^-)$ is at
-most the sum of $x^+\wedge x^-$, $x^+\wedge y^-$, $y^+\wedge x^-$ and $y^+\wedge y^-$, all of
+most the sum of $x^+\wedge x^-$, $x^+\wedge y^-$, $y^+\wedge x^-$, and $y^+\wedge y^-$, all of
 which are $0$. By (1), $(x+y)^+=x^++y^+$ and $(x+y)^-=x^-+y^-$, and the sum of these is
 $|x|+|y|$.
 
@@ -100,7 +100,7 @@ $x_j=z_j-y_j$.
 $s+x^+=\sup_n(n+1)x^+\leq s$, so $x^+\leq0$ and $x\leq0$.
 :::
 
-:::{prf:definition} Sublattices, ideals and bands
+:::{prf:definition} Sublattices, ideals, and bands
 :label: def-vector-lattice-ideal
 
 Let $E$ be a vector lattice. A linear subspace $U$ of $E$ is a *vector sublattice* if it
@@ -145,7 +145,7 @@ $0\leq s^-\leq d^-$ for any $d\in D$. So $s^+$ and $s^-$ belong to $A^\perp$, an
 $|b|\in B$, $|c|\in B^\perp$. So $P|x|=|b|=|Px|$. If $x\geq0$, this gives $Px=|b|\geq0$ and
 $x-Px=|c|\geq0$.
 
-(3) Let $x\in E_+$. Then $s=\sup([0,x]\cap B)$ exists, belongs to $B$ and satisfies
+(3) Let $x\in E_+$. Then $s=\sup([0,x]\cap B)$ exists, belongs to $B$, and satisfies
 $0\leq s\leq x$. Let $z=x-s$ and $y\in B$, and put $v=z\wedge|y|$. Then $v\in B$, so $s+v\in B$,
 and $0\leq s+v\leq x$. Hence $s+v\leq s$ and $v=0$. So $z\in B^\perp$ and $x=s+z\in B+B^\perp$.
 Since $E=E_+-E_+$, the assertion follows.
@@ -173,7 +173,7 @@ Let $E$ be a normed vector lattice.
 2. $E_+$ is closed and $E$ is Archimedean. A Banach lattice with the cone $E_+$ is an ordered
    Banach space whose cone is normal with constant $1$.
 3. If an increasing net $(x_i)$ converges in norm to $x$, then $x_i\uparrow x$.
-4. The closure of a solid set, of an ideal or of a vector sublattice is again solid, an ideal
+4. The closure of a solid set, of an ideal, or of a vector sublattice is again solid, an ideal,
    or a vector sublattice. Every band is closed.
 :::
 
@@ -189,10 +189,10 @@ $n$ and $x^+=0$. The rest is clear.
 (3) For $i\leq j$ we have $x_j-x_i\in E_+$, and the limit over $j$ gives $x\geq x_i$, since
 $E_+$ is closed. If $z\geq x_i$ for all $i$, then $z-x=\lim_i(z-x_i)\geq0$.
 
-(4) Let $A$ be solid, $|x|\leq|y|$ and $y=\lim y_n$ with $y_n\in A$. Then
+(4) Let $A$ be solid, $|x|\leq|y|$, and $y=\lim y_n$ with $y_n\in A$. Then
 $x_n=(x\wedge|y_n|)\vee(-|y_n|)$ satisfies $|x_n|\leq|y_n|$, so $x_n\in A$, and
 $x_n\to(x\wedge|y|)\vee(-|y|)=x$. The statement on sublattices follows from (1), and that on
-ideals from the one on solid sets. Let $B$ be a band, $x_n\in B$ and $x_n\to x$. Then
+ideals from the one on solid sets. Let $B$ be a band, $x_n\in B$, and $x_n\to x$. Then
 $y_n=|x|\wedge(|x_1|\vee\dots\vee|x_n|)$ belongs to $B$, the sequence $(y_n)$ is increasing, and
 $|x|\wedge|x_n|\leq y_n\leq|x|$. So $y_n\to|x|$ and $|x|=\sup_ny_n\in B$ by (3). Hence $x\in B$.
 :::
@@ -202,7 +202,7 @@ $|x|\wedge|x_n|\leq y_n\leq|x|$. So $y_n\to|x|$ and $|x|=\sup_ny_n\in B$ by (3).
 
 The real spaces $C(K)$, for $K$ compact Hausdorff, with the pointwise order, and $L^p(\mu)$,
 $1\leq p\leq\infty$, with the order almost everywhere, are Banach lattices; so are the sequence
-spaces $\ell^p$, $c$ and $c_0$ with the coordinatewise order.
+spaces $\ell^p$, $c$, and $c_0$ with the coordinatewise order.
 
 The space $c_0$ is a closed ideal of $\ell^\infty$, but not a band, since
 $e_1+\dots+e_n\uparrow(1,1,\dots)$ in $\ell^\infty$. The space $c$ is a closed vector sublattice
@@ -239,7 +239,7 @@ $Tx_i\downarrow0$ in $F$.
 :::{prf:proposition} Continuity of positive operators
 :label: prop-positive-operators
 
-Let $E$ be a Banach lattice, $F$ a normed vector lattice and $T\colon E\to F$ a positive linear
+Let $E$ be a Banach lattice, $F$ a normed vector lattice, and $T\colon E\to F$ a positive linear
 map. Then $|Tx|\leq T|x|$ for every $x\in E$, the map $T$ is bounded, and
 $\|T\|=\sup\{\|Tx\|:x\in E_+,\ \|x\|\leq1\}$. Hence any two complete lattice norms on a vector
 lattice are equivalent.
@@ -263,7 +263,7 @@ For a linear map $T\colon E\to F$ between vector lattices the following are equi
 2. $|Tx|=T|x|$ for every $x\in E$.
 3. $Tx\wedge Ty=0$ whenever $x,y\in E$ and $x\wedge y=0$.
 
-A lattice homomorphism is positive, its kernel is an ideal and its range is a vector sublattice.
+A lattice homomorphism is positive, its kernel is an ideal, and its range is a vector sublattice.
 A linear bijection $T$ is a lattice isomorphism if and only if $T$ and $T^{-1}$ are positive.
 :::
 
@@ -274,7 +274,7 @@ $Tx$, so $|Tx|=Tx^++Tx^-=T|x|$ by {prf:ref}`prop-vector-lattice-rules`(1). Suppo
 Rules (1) and (3) give $x\vee y=\frac12(x+y+|x-y|)$ and $x\wedge y=\frac12(x+y-|x-y|)$, so (1)
 holds.
 
-If $T$ is a lattice homomorphism, $Ty=0$ and $|x|\leq|y|$, then $|Tx|=T|x|\leq T|y|=|Ty|=0$. If
+If $T$ is a lattice homomorphism, $Ty=0$, and $|x|\leq|y|$, then $|Tx|=T|x|\leq T|y|=|Ty|=0$. If
 $T$ is bijective and $T$ and $T^{-1}$ are positive, then $T$ is an isomorphism of ordered sets,
 so it preserves suprema and infima. Conversely, the inverse of a lattice isomorphism is a
 lattice homomorphism, hence positive.
@@ -321,7 +321,7 @@ $T\colon E\to F$, namely $Tx=Sx^+-Sx^-$.
 
 :::{prf:proof}
 An extension must have this form. The map $S$ is increasing, since $x\leq y$ implies
-$Sy=Sx+S(y-x)\geq Sx$, and $S(rx)=rSx$ for rational $r\geq0$. Let $a\geq0$ be real, $x\in E_+$
+$Sy=Sx+S(y-x)\geq Sx$, and $S(rx)=rSx$ for rational $r\geq0$. Let $a\geq0$ be real, $x\in E_+$,
 and $n\in\mathbb{N}$, and choose rational $r,s$ with $0\leq r\leq a\leq s\leq r+\frac1n$. Then
 $S(ax)$ and $aSx$ both lie in $[rSx,sSx]$, so $|S(ax)-aSx|\leq\frac1nSx$. Since $n$ is arbitrary
 and $F$ is Archimedean, $S(ax)=aSx$. If $x=u-v$ with $u,v\in E_+$, then $x^++v=u+x^-$, so
@@ -441,7 +441,7 @@ We regard $E$ as a vector sublattice of $E^{**}$ through $J$.
 (sec-am-spaces)=
 ## AM-spaces and Kakutani's theorem
 
-:::{prf:definition} AM-spaces, AL-spaces and units
+:::{prf:definition} AM-spaces, AL-spaces, and units
 :label: def-am-space
 
 A Banach lattice $E$ is an *AM-space* if $\|x\vee y\|=\max\{\|x\|,\|y\|\}$ for all
@@ -556,7 +556,7 @@ separates the points of $K$. By {prf:ref}`lem-lattice-stone-weierstrass`, $R(E)=
 *Homomorphisms.* First let $\chi\colon C(K)\to\mathbb{R}$ be a lattice homomorphism with
 $\chi(1)=1$. We claim that $\chi$ is the evaluation at a point of $K$. Otherwise for each
 $s\in K$ there is $f_s\in C(K)$ with $\chi(f_s)\neq f_s(s)$, and $g_s=|f_s-\chi(f_s)1|$
-satisfies $\chi(g_s)=0$, $g_s\geq0$ and $g_s(s)>0$. By compactness a finite sum $g$ of such
+satisfies $\chi(g_s)=0$, $g_s\geq0$, and $g_s(s)>0$. By compactness a finite sum $g$ of such
 functions is strictly positive on $K$, so $g\geq\varepsilon1$ for some $\varepsilon>0$, and
 $0=\chi(g)\geq\varepsilon$, a contradiction. The point is unique, since $C(K)$ separates points.
 Now let $T$ be as in the statement. For $t\in L$ the map $f\mapsto(Tf)(t)$ is such a
@@ -728,7 +728,7 @@ $\zeta\in\mathbb{R}$.
 :::{prf:lemma} Sums of powers in the dual
 :label: lem-dual-p-sums
 
-Let $E$ be a Banach lattice, $1\leq p,q\leq\infty$ with $1/p+1/q=1$, $x_1,\dots,x_n\in E$ and
+Let $E$ be a Banach lattice, $1\leq p,q\leq\infty$ with $1/p+1/q=1$, $x_1,\dots,x_n\in E$, and
 $f_1,\dots,f_n\in E^*$. Put $s=(\sum_i|x_i|^p)^{1/p}$ in $E$ and $g=(\sum_i|f_i|^q)^{1/q}$ in
 $E^*$.
 
@@ -814,7 +814,7 @@ complex functions with their usual modulus and norm.
 :::{prf:proposition} The modulus
 :label: prop-complex-banach-lattice
 
-Let $E$ and $F$ be Banach lattices, $z,w\in E_{\mathbb{C}}$ and $a\in\mathbb{C}$.
+Let $E$ and $F$ be Banach lattices, $z,w\in E_{\mathbb{C}}$, and $a\in\mathbb{C}$.
 
 1. $|az|=|a|\,|z|$ and $|z+w|\leq|z|+|w|$, and $|z|=0$ only for $z=0$. If $z=x+iy$ with
    $x,y\in E$, then $|x|\vee|y|\leq|z|\leq|x|+|y|$. With its norm $E_{\mathbb{C}}$ is a complex
@@ -942,7 +942,7 @@ net is $0$. By (1), for $\varepsilon>0$ there are $y\in D$ and $n$ with
 $\|y-x_n\|\leq\varepsilon$, and then $\|x_m-x_n\|\leq\varepsilon$ for $m\geq n$. So $(x_n)$ is a
 Cauchy sequence.
 
-(2) *implies* (1), (4) *and the last statement.* Let $(x_i)$ be an increasing order
+(2) *implies* (1), (4), *and the last statement.* Let $(x_i)$ be an increasing order
 bounded net. If it were not a Cauchy net, there would be $\varepsilon>0$ and indices
 $i_1\leq i_2\leq\dots$ with $\|x_{i_{n+1}}-x_{i_n}\|\geq\varepsilon$ for all $n$, against (2).
 So it converges in norm, and the limit is its supremum ({prf:ref}`prop-lattice-norm`(3)).
@@ -1173,7 +1173,7 @@ $\{0,1,2,\dots,\infty\}$, where $\infty$ is the dimension of every infinite-dime
 :::
 
 Let $E$ be a complex Banach lattice, $T\colon E\to E$ a positive linear map,
-$\lambda\in\mathbb{T}$ and $k\in\mathbb{Z}$. If $T$ is a lattice homomorphism, then
+$\lambda\in\mathbb{T}$, and $k\in\mathbb{Z}$. If $T$ is a lattice homomorphism, then
 
 $$
  \dim\ker(\lambda-T)\leq\dim\ker(\lambda^k-T)
@@ -1422,11 +1422,11 @@ $k\in\mathbb{Z}$.
 :::
 
 :::{prf:proof}
-(1) Apply {prf:ref}`thm-peripheral-dimension` to $S=\mathbb{N}$, $G=\mathbb{Z}$, $T_n=T^n$
+(1) Apply {prf:ref}`thm-peripheral-dimension` to $S=\mathbb{N}$, $G=\mathbb{Z}$, $T_n=T^n$,
 and $\chi(n)=\lambda^n$. The second statement is the case $k=0$.
 
 (2) Let $(T_s)_{s\geq0}$ be the semigroup. Apply {prf:ref}`thm-peripheral-dimension` to
-$S=[0,\infty)$, $G=\mathbb{R}$ and $\chi(s)=e^{i\beta s}$. We have to show that
+$S=[0,\infty)$, $G=\mathbb{R}$, and $\chi(s)=e^{i\beta s}$. We have to show that
 $E_\chi=\ker(i\beta-A)$; the same is then true for $k\beta$ in place of $\beta$. If
 $T_sx=e^{i\beta s}x$ for all $s\geq0$, then $x\in D(A)$ and $Ax=i\beta x$. Conversely, let
 $Ax=i\beta x$. The contractions $U_s=e^{-i\beta s}T_s$ satisfy $U_{s+t}=U_sU_t$ and
@@ -1496,7 +1496,7 @@ $$
 \end{aligned}
 $$
 
-maps $E$ into $E$. If $f(-2)=1$, $f(-1)=-1$ and $f(n)=0$ for $n\geq0$, then $Tf=-f$. If $Tf=f$,
+maps $E$ into $E$. If $f(-2)=1$, $f(-1)=-1$, and $f(n)=0$ for $n\geq0$, then $Tf=-f$. If $Tf=f$,
 then all values of $f$ are equal, so $f=0$. There is also
 an example of a positive contraction on a space $C(K)$ that has the eigenvalue $i$ and not the
 eigenvalue $-1$.
@@ -1550,10 +1550,10 @@ space of the continuous functions on a compact Hausdorff space by its order and 
 abstract $(M)$-spaces {cite:p}`Kakutani1941M`. Kakutani also represented the abstract
 $(L)$-spaces, which are the AL-spaces, as spaces $L^1(\mu)$ and deduced an ergodic theorem
 {cite:p}`Kakutani1941`. Bohnenblust had in 1940 characterised, among the separable spaces, the
-$L^p$-spaces with $p<\infty$, the space $c_0$ and the finite-dimensional AM-spaces
+$L^p$-spaces with $p<\infty$, the space $c_0$, and the finite-dimensional AM-spaces
 $\mathbb{R}^n$ by the condition that the norm of a sum of two disjoint elements depends only on
 their norms {cite:p}`Bohnenblust1940`. {prf:ref}`thm-abstract-lp` is attributed to Kakutani,
-Bohnenblust and Nakano, whose paper on normed partially ordered modules is of 1941
+Bohnenblust, and Nakano, whose paper on normed partially ordered modules is of 1941
 {cite:p}`Nakano1941`. The definitions of AM- and AL-spaces that are used here are those of
 Schaefer {cite:p}`Schaefer1974`; Aliprantis and Burkinshaw (Definition 4.20, Theorems 4.27 and
 4.29 of {cite}`AliprantisBurkinshaw2006`) and Lindenstrauss and Tzafriri (Definition 1.b.1 and
@@ -1570,14 +1570,14 @@ other names, and Maurey extended the definition in the same seminar {cite:p}`Mau
 Remark 3.3 of {cite}`GarciaSanchez2026` for the changes of terminology. The passage from one
 exponent to another in [](#sec-p-convex-lattices) is Proposition 1.d.5 of
 {cite}`LindenstraussTzafriri1979`. For parts (2) and (4) of {prf:ref}`thm-homogeneous-calculus`
-see also Jardón-Sánchez, Laustsen, Taylor, Tradacete and Troitsky (Corollaries 2.3 and 2.5 of
+see also Jardón-Sánchez, Laustsen, Taylor, Tradacete, and Troitsky (Corollaries 2.3 and 2.5 of
 {cite}`JardonSanchezEtAl2022`). Meyer-Nieberg characterised topological and order properties of
 Banach lattices by disjoint sequences in 1973 {cite:p}`MeyerNieberg1973`. The $k$-disjoint
 sequences in the proof of {prf:ref}`lem-disjoint-sequences` are due to Fremlin; the proof is
 that of Aliprantis and Burkinshaw (Theorem 4.12 of {cite}`AliprantisBurkinshaw2006`). The basic
 theory follows the books of Meyer-Nieberg {cite:p}`MeyerNieberg1991`, Aliprantis and Burkinshaw
 {cite:p}`AliprantisBurkinshaw2006`, Lindenstrauss and Tzafriri
-{cite:p}`LindenstraussTzafriri1979` and Schaefer. The two characterisations of KB-spaces after
+{cite:p}`LindenstraussTzafriri1979`, and Schaefer. The two characterisations of KB-spaces after
 {prf:ref}`thm-kb-space` are in Theorem 4.60 of {cite}`AliprantisBurkinshaw2006`.
 
 On eigenvectors of positive maps, the book of Arendt and others of 1986 has a statement similar
@@ -1587,11 +1587,11 @@ KB-spaces that with $i\beta$ all numbers $ik\beta$ are eigenvalues of the genera
 C-III.4.3 of {cite}`ArendtEtAl1986`). A paper of Glück of 2016 compares the dimensions for
 powers of $\lambda$. {prf:ref}`lem-phase-powers` for one lattice homomorphism of a Dedekind
 complete space is from this paper (Proposition 3.1 and Lemma A.4 of {cite}`Gluck2016`), as are
-the cases listed at the beginning of [](#sec-positive-contractions) (Theorems 5.1, 5.2, 5.3 and
+the cases listed at the beginning of [](#sec-positive-contractions) (Theorems 5.1, 5.2, 5.3, and
 5.5 of {cite}`Gluck2016`), where for KB-spaces and for adjoints a condition weaker than power
 boundedness suffices. A preprint of Glück of 2021 contains {prf:ref}`thm-fixed-space-lattice`,
 the fixed vector $f\geq|x|$ (Theorem 3.1 and Remark 3.2(e) of {cite}`Gluck2021`), the inequality
-for positive contractions and roots of unity $\lambda$ (Corollary 3.3 of {cite}`Gluck2021`) and,
+for positive contractions and roots of unity $\lambda$ (Corollary 3.3 of {cite}`Gluck2021`), and,
 for semigroups of positive contractions, the statement that all $ik\beta$ are eigenvalues with
 $i\beta$, with the suggestion that the dimensions can be compared as well (Corollary 3.5 of
 {cite}`Gluck2021`). It asks whether the inequality holds for all $\lambda\in\mathbb{T}$ (Open

@@ -9,13 +9,13 @@ uniform spaces to uniform spaces are uniformly continuous ({prf:ref}`thm-heine-c
 lemma on open coverings ({prf:ref}`thm-lebesgue-uniform`), which for pseudometric spaces is Lebesgue's covering
 lemma ({prf:ref}`thm-lebesgue-number`).
 
-We use the notation $V\circ W$, $V(x)$ and $V(M)$ of {prf:ref}`def-entourage-base`. Compact spaces and uniform
+We use the notation $V\circ W$, $V(x)$, and $V(M)$ of {prf:ref}`def-entourage-base`. Compact spaces and uniform
 spaces need not be Hausdorff spaces.
 
 :::{prf:theorem} Lebesgue's covering lemma
 :label: thm-lebesgue-uniform
 
-Let $X$ be a uniform space, $K\subseteq X$ a compact set and $(U_i)_{i\in I}$ a family of open subsets of $X$ with
+Let $X$ be a uniform space, $K\subseteq X$ a compact set, and $(U_i)_{i\in I}$ a family of open subsets of $X$ with
 $K\subseteq\bigcup_{i\in I}U_i$. There is an entourage $V$ such that for every $x\in K$ there is $i\in I$ with
 $V(x)\subseteq U_i$.
 :::
@@ -69,10 +69,10 @@ $\mathcal{U}$ be the initial uniformity on $X$ for the functions $f\in C$ and th
 $[0,1]$. Its topology $\mathcal{T}'$ is the initial topology for the functions $f\in C$
 ({prf:ref}`prop-initial-uniformity`), so it is coarser than the topology $\mathcal{T}$ of $X$. Let
 $U\in\mathcal{T}$ and $x\in U$. There is $f\in C$ with $f(x)=0$ and $f(y)=1$ for all $y\in X\setminus U$. The set
-$\{y:f(y)<\frac12\}$ belongs to $\mathcal{T}'$, contains $x$ and is contained in $U$. So $U\in\mathcal{T}'$, and
+$\{y:f(y)<\frac12\}$ belongs to $\mathcal{T}'$, contains $x$, and is contained in $U$. So $U\in\mathcal{T}'$, and
 $\mathcal{T}'=\mathcal{T}$.
 
-Conversely, let $X$ carry the topology of a uniformity $\mathcal{U}$, let $F\subseteq X$ be closed and
+Conversely, let $X$ carry the topology of a uniformity $\mathcal{U}$, let $F\subseteq X$ be closed, and
 $x\in X\setminus F$. There is $V_0\in\mathcal{U}$ with $V_0(x)\cap F=\emptyset$
 ({prf:ref}`prop-uniform-topology`). By {prf:ref}`prop-entourage-bases` there are symmetric entourages
 $V_1,V_2,\dots$ in $\mathcal{U}$ with $V_{n+1}\circ V_{n+1}\subseteq V_n$ for all $n\ge0$. The sets $V_n$ with $n\ge1$
@@ -124,7 +124,7 @@ Let $X$ and $Y$ be uniform spaces.
 1. Let $K\subseteq X$ be compact and let $f\colon X\to Y$ be a map that is continuous at every point of $K$. For
    every entourage $V'$ of $Y$ there is an entourage $V$ of $X$ with $(f(x),f(y))\in V'$ for all $x\in K$ and
    $y\in V(x)$.
-1. Let $X$ be compact, $A\subseteq X$ dense and $Y$ a complete Hausdorff space. A map $f\colon A\to Y$ is the
+1. Let $X$ be compact, $A\subseteq X$ dense, and $Y$ a complete Hausdorff space. A map $f\colon A\to Y$ is the
    restriction of a continuous map $X\to Y$ if and only if it is uniformly continuous for the uniformity induced on $A$.
 
 :::
@@ -191,7 +191,7 @@ completely regular extends an unpublished argument of Pontryagin for topological
 Sections 8.1 and 8.3 of {cite}`Engelking1989`).
 
 The text follows Bourbaki (Chapter II, §4 of {cite}`Bourbaki1989`), Kelley (Chapter 6 of
-{cite}`Kelley1975`) and Engelking (Chapter 8 of {cite}`Engelking1989`). The first and the last
+{cite}`Kelley1975`), and Engelking (Chapter 8 of {cite}`Engelking1989`). The first and the last
 treat compact Hausdorff spaces, and Kelley treats compact regular spaces, which are the compact
 $R_1$ spaces of {prf:ref}`thm-compact-uniformity`(2) (Chapter 6, Theorems 29 and 30 of
 {cite}`Kelley1975`).
@@ -199,5 +199,5 @@ $R_1$ spaces of {prf:ref}`thm-compact-uniformity`(2) (Chapter 6, Theorems 29 and
 % formalisation-note
 
 Most of the statements are formalised in Mathlib, in the files `Basic.lean` and `Compact.lean` (by Johannes Hölzl, Mario
-Carneiro and Patrick Massot), `HeineCantor.lean` and `OfCompactT2.lean` (by Patrick Massot and Yury Kudryashov) and
+Carneiro, and Patrick Massot), `HeineCantor.lean` and `OfCompactT2.lean` (by Patrick Massot and Yury Kudryashov), and
 `Uniformizable.lean` (by Aaron Liu) of the folder `Topology/UniformSpace`.

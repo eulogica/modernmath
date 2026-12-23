@@ -94,7 +94,7 @@ AREAS = "% areas-of-modernmath"
 # artwork (images/modernmath/art; see AGENTS.md): title, address, image, one line.
 EXPLORE = [
     ("Search", f"{SITE}/search/", "explore-search.jpg",
-     "Statements by title, tag, number or the words of their text; pages, areas "
+     "Statements by title, tag, number, or the words of their text; pages, areas, "
      "and classes of MSC2020."),
     ("Dependency graphs", f"{SITE}/depgraph/", "explore-dependency-graphs.jpg",
      "For each area: its pages, one page, or one statement with what it rests on "
@@ -105,7 +105,7 @@ EXPLORE = [
      "Every statement on one map: what is formalised at the centre, the rest farther "
      "out the more of what it rests on remains to be formalised."),
     ("LaTeX version and PDF", f"{SITE}/latex/", "explore-latex.jpg",
-     "A permanent tag for every definition, theorem and remark, and a PDF of the "
+     "A permanent tag for every definition, theorem, and remark, and a PDF of the "
      "whole work."),
     ("Formalisation", f"{SITE}/latex/formalisation.html", "explore-formalisation.jpg",
      "The statements linked to the declarations of Mathlib, the Lean library, that "
@@ -261,7 +261,7 @@ class Context:
         figs = [f"[Fig. {f['num']}](#{myst_label(f['label'])})"
                 for f in self.illustrated.get(label, [])]
         if figs:
-            last.insert(0, "Illustrated in " + " and ".join([", ".join(figs[:-1]), figs[-1]] if len(figs) > 1 else figs))
+            last.insert(0, "Illustrated in " + layout.series(figs))
         last.append(f"[Proof tree]({SITE}/proof-tree/#tree={label})")
         file = self.st.get(label, {}).get("file")
         if file and depgraph.has_graph(file):

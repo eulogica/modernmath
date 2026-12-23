@@ -46,10 +46,10 @@ equator.
 :::{figure} ../../figures/sphere-concentration.svg
 :name: fig-sphere-concentration
 :figclass: enc-figure
-:alt: A hemisphere of the sphere and its epsilon-neighbourhood, and the distribution of the latitude of a random point of the n-sphere for n = 2, 10 and 100
+:alt: A hemisphere of the sphere and its epsilon-neighbourhood, and the distribution of the latitude of a random point of the n-sphere for n = 2, 10, and 100
 :width: 100%
 
-{prf:ref}`rem-sphere-concentration`. (a) A hemisphere $H$ of $\mathbb{S}^n$ and its $\varepsilon$-neighbourhood $H_\varepsilon$ in the geodesic distance. (b) The distribution of the latitude of a random point of $\mathbb{S}^n$, its geodesic distance from the equator taken with a sign, for $n=2$, $10$ and $100$; the three curves enclose the same area. As $n$ grows, almost all of the measure lies within $\varepsilon$ of the equator.
+{prf:ref}`rem-sphere-concentration`. (a) A hemisphere $H$ of $\mathbb{S}^n$ and its $\varepsilon$-neighbourhood $H_\varepsilon$ in the geodesic distance. (b) The distribution of the latitude of a random point of $\mathbb{S}^n$, its geodesic distance from the equator taken with a sign, for $n=2$, $10$, and $100$; the three curves enclose the same area. As $n$ grows, almost all of the measure lies within $\varepsilon$ of the equator.
 :::
 
 % history
@@ -64,7 +64,7 @@ Gromov and Milman defined Lévy families of metric spaces with probability measu
 proved a fixed point theorem with them (Theorem 7.1 of {cite}`GromovMilman1983`). It concerns
 increasing unions of compact groups whose normalised Haar measures form a Lévy family and which
 act equicontinuously on a compact space. They applied it to the union of the groups $SO(n)$, to
-the group of finitary permutations of $\mathbb{N}$ and to the union of the groups
+the group of finitary permutations of $\mathbb{N}$, and to the union of the groups
 $(\mathbb{Z}/2\mathbb{Z})^n$, each with a suitable metric, and answered in this way questions of
 Furstenberg. Glasner observed that equicontinuity is not needed for an action of a Lévy group,
 and gave a short proof (Theorem 1.2 of {cite}`Glasner1998`). That paper contains another

@@ -5,7 +5,7 @@ Every Polish group has a compatible left-invariant metric and a compatible
 complete metric, but not always one metric with both properties. The groups
 that have one are called CLI. For them completeness does not depend on the
 choice of the left-invariant metric. The class contains the TSI, the locally
-compact and the solvable Polish groups and is closed under extensions; it
+compact, and the solvable Polish groups and is closed under extensions; it
 excludes $S_\infty$ and $H([0,1])$, and it has no weakly
 universal element.
 
@@ -96,7 +96,7 @@ segments of $\mathbb{N}$, ordered by reverse inclusion, has no infinite branch.
 
 Let $G$ be a Polish group of isometries of a complete separable metric space
 $(X,\rho)$, and $d$ a compatible left-invariant metric on $G$. Then $G$ is not
-CLI if and only if there are $\varepsilon>0$, a point $x_1\in X$ and a sequence
+CLI if and only if there are $\varepsilon>0$, a point $x_1\in X$, and a sequence
 $(g_n)$ in $G$ with $d(g_n,1_G)<2^{-n}$ such that the points
 $x_{n+1}=g_n(x_n)$ satisfy $\rho(x_n,x_m)>\varepsilon$ for all $n\neq m$. By {prf:ref}`lem-isometry-embedding`, this
 characterises CLI groups among all Polish groups.
@@ -113,7 +113,7 @@ universal and no surjectively universal CLI group.
 :::{figure} ../../figures/polish-classes.svg
 :name: fig-polish-classes
 :figclass: enc-figure
-:alt: Inclusions among classes of Polish groups: abelian and compact groups are TSI; TSI, locally compact and solvable groups are CLI. The group SL(2,R) is locally compact but not TSI, and the symmetric group S-infinity is not CLI
+:alt: Inclusions among classes of Polish groups: abelian and compact groups are TSI; TSI, locally compact, and solvable groups are CLI. The group SL(2,R) is locally compact but not TSI, and the symmetric group S-infinity is not CLI
 :width: 100%
 
 Classes of Polish groups. An arrow from one class to another means that every group of the first class belongs to the second: abelian and compact groups are TSI ({prf:ref}`prop-tsi-examples`), TSI groups are CLI ({prf:ref}`prop-cli-classes`), and so are locally compact groups ({prf:ref}`prop-lc-cli`) and solvable groups ({prf:ref}`cor-solvable-cli`). The group $\mathrm{SL}(2,\mathbb{R})$ is locally compact but not TSI; $S_\infty$ is non-Archimedean but not CLI.

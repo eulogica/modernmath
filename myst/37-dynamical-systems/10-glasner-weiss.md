@@ -59,6 +59,6 @@ symposium of 2001 {cite:p}`Glasner2002Orders`.
 The shorter proof from the extreme amenability of $\mathrm{Aut}(\mathbb{Q},<)$ is due to Pestov
 {cite:p}`PestovRemarks2002`, and is repeated in the monograph of 2006 (Section 6.3 of
 {cite}`Pestov2006`), where it is remarked that it applies to the permutation group of any
-infinite set. It is one of the models for the theory of Kechris, Pestov and Todorcevic
+infinite set. It is one of the models for the theory of Kechris, Pestov, and Todorcevic
 {cite:p}`KPT2005`, which computes the universal minimal flows of many automorphism groups as
 spaces of linear orders ([](#sec-kpt)).

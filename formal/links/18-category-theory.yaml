@@ -63,7 +63,7 @@ def:abelian-category:
     match: definition
     note: >-
       Mathlib takes the second description: a preadditive category with finite
-      products, kernels and cokernels in which every monomorphism and every
+      products, kernels, and cokernels in which every monomorphism and every
       epimorphism is normal. Abelian.ofCoimageImageComparisonIsIso builds an
       abelian category from Grothendieck's description.
     checked: 2026-11-29

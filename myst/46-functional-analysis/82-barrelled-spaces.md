@@ -5,7 +5,7 @@ Barrelled spaces are the locally convex spaces in which the uniform boundedness 
 holds: every pointwise bounded family of continuous linear maps on them is equicontinuous. Baire
 spaces, and so Banach and Fréchet spaces, are barrelled. Spaces of continuous linear maps
 carry the topologies of uniform convergence on families of bounded sets, among them the
-topologies of pointwise, compact and bounded convergence; on spaces with the Heine–Borel
+topologies of pointwise, compact, and bounded convergence; on spaces with the Heine–Borel
 property the last two agree. For Banach spaces the Banach–Steinhaus theorem below is
 {prf:ref}`thm-uniform-boundedness`.
 
@@ -21,7 +21,7 @@ This page contains barrels and barrelled spaces ({prf:ref}`def-barrelled-space` 
 ({prf:ref}`cor-barrelled-pointwise-limit`); the topologies of uniform convergence on spaces
 of operators ({prf:ref}`def-s-topology` and {prf:ref}`prop-s-topology`); and the
 Heine–Borel property and Montel spaces ({prf:ref}`def-montel-space` and
-{prf:ref}`prop-heine-borel-normed`, {prf:ref}`prop-heine-borel-permanence`
+{prf:ref}`prop-heine-borel-normed`, {prf:ref}`prop-heine-borel-permanence`,
 and {prf:ref}`prop-montel-compact-convergence`).
 
 :::{prf:definition} Barrels and barrelled spaces
@@ -121,8 +121,8 @@ non-empty family of bounded subsets of $E$ that is directed, that is, any two me
 $\mathfrak{S}$ are contained in a third. For $A\in\mathfrak{S}$ and a neighbourhood $V$ of $0$ in
 $G$, let $N(A,V)=\{T\in L(E,G):T(A)\subseteq V\}$. The *topology of uniform convergence* on $\mathfrak{S}$ is the topology on $L(E,G)$ in which a set $\mathcal{O}$ is open if and only if
 for every $T_0\in\mathcal{O}$ there are $A\in\mathfrak{S}$ and $V$ with
-$T_0+N(A,V)\subseteq\mathcal{O}$. For the families of finite subsets, of compact subsets and of
-bounded subsets of $E$ it is the topology of *pointwise*, of *compact* and of
+$T_0+N(A,V)\subseteq\mathcal{O}$. For the families of finite subsets, of compact subsets, and of
+bounded subsets of $E$ it is the topology of *pointwise*, of *compact*, and of
 *bounded convergence*; the space $E^*$ with the topology of bounded convergence is the
 *strong dual* of $E$. The topology of uniform convergence on
 $\mathfrak{S}$ is also called the $\mathfrak{S}$-topology, and pointwise convergence is also
@@ -261,7 +261,7 @@ is finite-dimensional (Theorem 1.23 of {cite}`Rudin1991`).
 The text follows the books of Osborne {cite:p}`Osborne2014` and Bourbaki
 {cite:p}`Bourbaki1987TVS` for barrelled spaces and topologies on spaces of operators, with
 statements also from those of Köthe {cite:p}`Koethe1969`, Meise and Vogt
-{cite:p}`MeiseVogt1997`, Trèves {cite:p}`Treves1967` and Rudin {cite:p}`Rudin1991`. Most of
+{cite:p}`MeiseVogt1997`, Trèves {cite:p}`Treves1967`, and Rudin {cite:p}`Rudin1991`. Most of
 these authors assume that the spaces are locally convex or Hausdorff where the statements here
 do not. Bourbaki adds to {prf:ref}`cor-barrelled-pointwise-limit` that the convergence is
 uniform on totally bounded sets (Chapter III, §4, no. 2 of {cite}`Bourbaki1987TVS`).
@@ -272,8 +272,8 @@ The formalisation links on this page point to Mathlib, including the files
 `Barrelled.lean` and `StrongTopology.lean` (by Anatole Dedecker) and
 `Montel.lean` (by Moritz Doll) of the directory `Mathlib/Analysis/LocallyConvex`,
 and `UniformConvergenceCLM.lean` and `ContinuousLinearMap.lean` (by Anatole
-Dedecker and Yury Kudryashov), `PointwiseConvergenceCLM.lean` (by Moritz Doll) and
-`CompactConvergenceCLM.lean` (by Anatole Dedecker, Yury Kudryashov and Moritz Doll) of the
+Dedecker and Yury Kudryashov), `PointwiseConvergenceCLM.lean` (by Moritz Doll), and
+`CompactConvergenceCLM.lean` (by Anatole Dedecker, Yury Kudryashov, and Moritz Doll) of the
 directory `Mathlib/Topology/Algebra/Module/Spaces`; and to the file `Montel.lean`
 of the directory `TauCeti/Analysis/LocallyConvex` of Tau Ceti. Mathlib defines barrelled
 spaces by lower semicontinuous seminorms, over any non-trivially normed field, and does not

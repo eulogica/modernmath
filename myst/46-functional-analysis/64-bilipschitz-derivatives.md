@@ -17,7 +17,7 @@ $\boldsymbol{\Pi}^0_3$ set of real numbers is the trace of such a set on a line.
 :label: def-gateaux-derivative
 
 Let $X$ and $Y$ be real Banach spaces, $W\subseteq X$ an open set, $F\colon W\to Y$ a map,
-$x\in W$ and $u\in X$. The *directional derivative* of $F$ at $x$ in the direction $u$,
+$x\in W$, and $u\in X$. The *directional derivative* of $F$ at $x$ in the direction $u$,
 and the *one-sided directional derivative*, are the limits
 
 $$
@@ -256,7 +256,7 @@ for the inverses is the same.
 :::{prf:lemma}
 :label: lem-radius-dependence
 
-Let $p$ be a triple of distinct indices, $r,s\geq0$ and $v\in H$. Then
+Let $p$ be a triple of distinct indices, $r,s\geq0$, and $v\in H$. Then
 $\|T_{p,r}(v)-T_{p,s}(v)\|\leq10|r-s|$, and the same holds for the inverses. If $\mathbf{r}$ and
 $\mathbf{s}$ are sequences in $[0,\infty)$, then
 
@@ -529,7 +529,7 @@ if $z\in A$.
 :::{prf:proof}
 Let $E$ and $g$ be as in {prf:ref}`def-line-trace-map`, and let $\Omega$ be the set of the vectors
 $u=(u_0,(u_m)_{m\geq1},\alpha,\beta,\gamma)$ of $E$ with $|\langle u_0,e_1\rangle|<|\alpha|$ and $\beta\neq0$.
-It is open, nonempty and invariant under multiplication by positive numbers, and it does not depend on $A$.
+It is open, nonempty, and invariant under multiplication by positive numbers, and it does not depend on $A$.
 
 Consider a point $y=(x_0,(x_m)_{m\geq1},\rho,\sigma,z)$ with $x_m=0$ for every $m\geq0$. There $k_m=0$, the
 operator $L_0$ is $S$, and for $m\geq1$ the operator $L_m$ is a permutation of the coordinates if
@@ -598,7 +598,7 @@ therefore $\boldsymbol{\Pi}^0_3$-hard. It is $\boldsymbol{\Pi}^0_3$ by
 :::{prf:remark}
 :label: rem-derivative-range-carrier
 
-Let $g$, $\Omega$ and $\ell_u$ be as in {prf:ref}`thm-pi03-line-traces`, for $A=\mathbb{Q}$. Then the set
+Let $g$, $\Omega$, and $\ell_u$ be as in {prf:ref}`thm-pi03-line-traces`, for $A=\mathbb{Q}$. Then the set
 $R_u(g)\cap C_g$ is not $\boldsymbol{\Pi}^0_2$, for every $u\in\Omega$, because its
 preimage under $\ell_u$ is $\mathbb{Q}$, which is not a $G_\delta$ set in $\mathbb{R}$ by the Baire
 category theorem ({prf:ref}`thm-baire-category`). On the other hand, for
@@ -640,6 +640,6 @@ has not been refereed {cite:p}`LupiniLineTraces2026`. They are the equivalence o
 {prf:ref}`prop-inverse-directional-derivative`, the bound $\boldsymbol{\Pi}^0_3$ of
 {prf:ref}`prop-directional-derivative-pi03`, the maps that depend on a real parameter (Sections
 3.1 and 3.2 of {cite}`LupiniLineTraces2026`), {prf:ref}`thm-pi03-line-traces` (Theorem 1.1 of
-{cite}`LupiniLineTraces2026`) and its corollary (Corollary 5.2 of {cite}`LupiniLineTraces2026`).
+{cite}`LupiniLineTraces2026`), and its corollary (Corollary 5.2 of {cite}`LupiniLineTraces2026`).
 The preprint also notes that the three-cycles are of class $C^1$. The proofs given here are
 those of the preprint.

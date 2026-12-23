@@ -47,7 +47,7 @@ disc.
 
 Riemann surfaces are named after Riemann, whose paper of 1857 on Abelian functions rests on them
 {cite:p}`Riemann1857`. The basic theorem on them is the uniformisation theorem: a simply
-connected Riemann surface is conformally equivalent to the sphere, the plane or the disc.
+connected Riemann surface is conformally equivalent to the sphere, the plane, or the disc.
 Poincaré had stated in 1883 that every analytic function can be uniformised, with a proof that
 had gaps, and the theorem was proved in 1907 by Koebe {cite:p}`Koebe1907` and by Poincaré
 {cite:p}`Poincare1907`. Its history up to that year is told in the book of de Saint-Gervais
@@ -55,7 +55,7 @@ had gaps, and the theorem was proved in 1907 by Koebe {cite:p}`Koebe1907` and by
 by a discrete group of conformal maps.
 
 How complicated the invariants of a classification have to be is a question of logic. Becker,
-Henson and Rubel considered it for plane domains in 1980 {cite:p}`BeckerHensonRubel1980`, and
+Henson, and Rubel considered it for plane domains in 1980 {cite:p}`BeckerHensonRubel1980`, and
 Hjorth and Kechris answered it for all Riemann surfaces in 2000 within the theory of Borel
 reducibility {cite:p}`HjorthKechris2000`. Their proof starts from the uniformisation theorem.
 [](#sec-riemann-surfaces-classification) follows their paper.

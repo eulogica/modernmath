@@ -14,7 +14,7 @@ simplest case is that of infinite sets without further structure
 ({prf:ref}`prop-empty-language-categorical` and {prf:ref}`prop-infinite-sets-complete` and
 {prf:ref}`ex-categorical-not-complete`). The main example of the page is the theory of dense
 linear orders without endpoints. The page introduces the language of orders and the theories of
-preorders, partial orders and linear orders ({prf:ref}`def-order-language` and
+preorders, partial orders, and linear orders ({prf:ref}`def-order-language` and
 {prf:ref}`prop-models-of-order-theories` and {prf:ref}`prop-order-theories-universal`) and the
 theory $\mathrm{DLO}$ ({prf:ref}`def-dense-linear-order-theory` and
 {prf:ref}`prop-models-of-dlo`). The method of back and forth rests on two lemmas on finite sets
@@ -143,8 +143,8 @@ isomorphisms are the isomorphisms of linearly ordered sets.
 :label: prop-models-of-order-theories
 
 Let $L$ be a language that contains the symbol $\le$, and let $M$ be an $L$-structure.
-The structure $M$ is a model of the theory of preorders, of partial orders or of linear
-orders if and only if the relation $\le^M$ is, respectively, a preorder, a partial order
+The structure $M$ is a model of the theory of preorders, of partial orders, or of linear
+orders if and only if the relation $\le^M$ is, respectively, a preorder, a partial order,
 or a linear order on the set $M$.
 :::
 
@@ -157,7 +157,7 @@ $a\le^Mb$ or $b\le^Ma$ for all $a,b\in M$.
 :::{prf:proposition}
 :label: prop-order-theories-universal
 
-The theories of preorders, of partial orders and of linear orders consist of universal
+The theories of preorders, of partial orders, and of linear orders consist of universal
 sentences. If $L$ is a language that contains the symbol $\le$, $M$ is an $L$-structure
 that is a model of one of these three theories, and $f\colon N\to M$ is an embedding of
 $L$-structures, then $N$ is a model of the same theory. In particular every
@@ -232,7 +232,7 @@ element. If both are empty, any $q\in Q$ will do, and $Q$ is not empty.
 :::{prf:lemma}
 :label: lem-one-point-extension-orders
 
-Let $P$ be a linearly ordered set, $S\subseteq P$ a finite subset and $p\in P$, and
+Let $P$ be a linearly ordered set, $S\subseteq P$ a finite subset, and $p\in P$, and
 let $Q$ be a nonempty dense linear order without endpoints. Every strictly increasing
 map $f\colon S\to Q$ extends to a strictly increasing map $g\colon S\cup\{p\}\to Q$.
 :::
@@ -260,7 +260,7 @@ $p_0,p_1,\dots$ be a sequence that contains every element of $P$ and $q_0,q_1,\d
 a sequence that contains every element of $Q$; repetitions are allowed. We construct
 finite sets $\emptyset=S_0\subseteq S_1\subseteq\cdots$ of elements of $P$ and
 strictly increasing maps $f_n\colon S_n\to Q$ such that $f_{n+1}$ extends $f_n$,
-$p_n\in S_{2n+1}$ and $q_n\in f_{2n+2}(S_{2n+2})$ for every $n$.
+$p_n\in S_{2n+1}$, and $q_n\in f_{2n+2}(S_{2n+2})$ for every $n$.
 
 Let $f_0$ be the empty map. Given $f_{2n}$,
 {prf:ref}`lem-one-point-extension-orders` gives a strictly increasing extension
@@ -401,7 +401,7 @@ $\kappa$ (p. 43 of {cite}`Hodges1993`). The theorem on countable dense orders is
 % formalisation-note
 
 The statements on this page are formalised in Mathlib, in the files
-`Mathlib/ModelTheory/Order.lean`, `Mathlib/ModelTheory/Complexity.lean`
+`Mathlib/ModelTheory/Order.lean`, `Mathlib/ModelTheory/Complexity.lean`,
 and `Mathlib/ModelTheory/Satisfiability.lean`, all by Aaron Anderson, and, for the
 theorems on countable orders, in the file
 `Mathlib/Order/CountableDenseLinearOrder.lean`, by David Wärn.

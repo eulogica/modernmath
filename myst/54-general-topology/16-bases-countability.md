@@ -1,17 +1,17 @@
 (sec-bases-countability)=
-# Bases, countability axioms and separable spaces
+# Bases, countability axioms, and separable spaces
 
 A base of a topology is a set of open sets of which every open set is a union
 ({prf:ref}`def-topological-basis`); the open sets, the neighbourhoods, the
-closures, the dense sets, the continuous maps and the open maps can all be recognised
+closures, the dense sets, the continuous maps, and the open maps can all be recognised
 from a base ({prf:ref}`prop-topological-basis`), and bases pass to subspaces,
-products, sums and open quotients ({prf:ref}`prop-basis-constructions`). A space
+products, sums, and open quotients ({prf:ref}`prop-basis-constructions`). A space
 is separable if it has a countable dense subset ({prf:ref}`def-separable`), first
 countable if every point has a countable fundamental system of neighbourhoods, and
 second countable if its topology has a countable base
 ({prf:ref}`def-countability-axioms`). The page gives the basic theory of these
 notions ({prf:ref}`prop-separable-spaces`, {prf:ref}`prop-separable-sets`,
-{prf:ref}`prop-first-countable` and {prf:ref}`prop-second-countable`).
+{prf:ref}`prop-first-countable`, and {prf:ref}`prop-second-countable`).
 
 A set is countable if it is finite or equinumerous with $\mathbb{N}$
 ({prf:ref}`def-cardinality`). Subbases are the sets that generate a topology
@@ -96,7 +96,7 @@ topology of $X$ is the coarsest such topology
 ({prf:ref}`prop-generated-topology`).
 :::
 
-:::{prf:proposition} Bases of subspaces, products, sums and quotients
+:::{prf:proposition} Bases of subspaces, products, sums, and quotients
 :label: prop-basis-constructions
 
 1. Let $f\colon X\to Y$ be an inducing map of topological spaces and $\mathcal{B}$ a
@@ -256,7 +256,7 @@ with $V_i$ a neighbourhood of $x_i$ and $V_i=X_i$ for $i$ outside a finite set $
 ({prf:ref}`prop-product-topology`); choosing $y_j\in V_j\cap C_j$ for $j\in J$,
 which is possible because $x_j\in\overline{C_j}$, and $y_i=c_i$ otherwise gives a point
 of $C\cap W$. So $\prod_iA_i\subseteq\overline{C}$ ({prf:ref}`prop-closure`).
-The last statement is the case $A=X$, $B=Y$ and $A_i=X_i$.
+The last statement is the case $A=X$, $B=Y$, and $A_i=X_i$.
 
 (5) Let $C\subseteq D$ be countable and dense in the subspace $D$. Then
 $D\subseteq\overline{C}$ ({prf:ref}`prop-subspace-closure`), so $\overline{C}$
@@ -391,7 +391,7 @@ countable, as in {prf:ref}`prop-separable-spaces` (notes to Section 2.3 of
 {cite}`Engelking1989`).
 
 The text follows the first chapter of Kelley's book {cite:p}`Kelley1975` and Engelking (Sections
-1.1, 1.3 and 2.3 of {cite}`Engelking1989`). Engelking's neighbourhoods are open, and Engelking
+1.1, 1.3, and 2.3 of {cite}`Engelking1989`). Engelking's neighbourhoods are open, and Engelking
 calls a set separable when it is a separable subspace; the wider notion of
 {prf:ref}`def-separable` is that of Mathlib.
 
@@ -399,5 +399,5 @@ calls a set separable when it is a separable subspace; the wider notion of
 
 The statements are formalised in Mathlib, in the file `Topology/Bases.lean`, by Johannes Hölzl
 and Mario Carneiro. The decreasing fundamental systems of {prf:ref}`prop-first-countable` are in
-the file `Order/Filter/CountablyGenerated.lean`, by Gabriel Ebner, Yury Kudryashov and Patrick
+the file `Order/Filter/CountablyGenerated.lean`, by Gabriel Ebner, Yury Kudryashov, and Patrick
 Massot.

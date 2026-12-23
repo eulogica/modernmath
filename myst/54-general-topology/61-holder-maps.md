@@ -8,7 +8,7 @@ a metric is a metric with the same topology, and the maps that are Hölder with 
 :::{prf:definition} Hölder map
 :label: def-holder-map
 
-Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map, $r>0$ and $C\ge0$. The map $f$ is *$r$-Hölder with constant $C$* if
+Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map, $r>0$, and $C\ge0$. The map $f$ is *$r$-Hölder with constant $C$* if
 $$
 d(f(x),f(x'))\le C\,d(x,x')^r\qquad\text{for all }x,x'\in X.
 $$
@@ -18,13 +18,13 @@ It is *$r$-Hölder* if it is $r$-Hölder with some constant, and $r$ is called i
 :::{prf:proposition} Hölder maps
 :label: prop-holder-maps
 
-Let $X$, $Y$ and $Z$ be pseudometric spaces, and let $f\colon X\to Y$ be $r$-Hölder with constant $C$.
+Let $X$, $Y$, and $Z$ be pseudometric spaces, and let $f\colon X\to Y$ be $r$-Hölder with constant $C$.
 
 1. The map $f$ is uniformly continuous, and so it is continuous.
 1. If $A\subseteq X$ is bounded, then $f(A)$ is bounded and $\operatorname{diam}f(A)\le C(\operatorname{diam}A)^r$.
 1. If $g\colon Y\to Z$ is $s$-Hölder with constant $D$, then $g\circ f$ is $rs$-Hölder with constant $DC^s$.
 1. A map is $1$-Hölder with constant $C$ if and only if it is $C$-Lipschitz.
-1. Let $Y$ be a normed space, $g\colon X\to Y$ an $r$-Hölder map with constant $C'$ and $a$ a scalar. Then $f+g$ is $r$-Hölder with constant $C+C'$, and $af$ is $r$-Hölder with constant $|a|C$.
+1. Let $Y$ be a normed space, $g\colon X\to Y$ an $r$-Hölder map with constant $C'$, and $a$ a scalar. Then $f+g$ is $r$-Hölder with constant $C+C'$, and $af$ is $r$-Hölder with constant $|a|C$.
 
 :::
 
@@ -41,11 +41,11 @@ Let $X$, $Y$ and $Z$ be pseudometric spaces, and let $f\colon X\to Y$ be $r$-Hö
 :::{prf:proposition} Exponents of Hölder maps
 :label: prop-holder-exponents
 
-Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map and $r,s>0$.
+Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map, and $r,s>0$.
 
 1. If $f$ is $r$-Hölder with constant $C$ and $s$-Hölder with constant $D$, and $t=\lambda r+(1-\lambda)s$ with $0\le\lambda\le1$, then $f$ is $t$-Hölder with constant $C^\lambda D^{1-\lambda}$. In particular, for every $C$, the set of the exponents
    $r$ such that $f$ is $r$-Hölder with constant $C$ is an interval, and so is the set of the exponents $r$ such that $f$ is $r$-Hölder.
-1. If $f$ is $r$-Hölder with constant $C$, $s\le r$ and $d(x,x')\le D$ for all $x,x'\in X$, then $f$ is $s$-Hölder with constant $CD^{r-s}$. So, on a bounded space, an $r$-Hölder map is $s$-Hölder for every $s\in(0,r]$.
+1. If $f$ is $r$-Hölder with constant $C$, $s\le r$, and $d(x,x')\le D$ for all $x,x'\in X$, then $f$ is $s$-Hölder with constant $CD^{r-s}$. So, on a bounded space, an $r$-Hölder map is $s$-Hölder for every $s\in(0,r]$.
 
 :::
 
@@ -58,13 +58,13 @@ Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map and $r,s>0$.
 :::{prf:definition} Hölder seminorm
 :label: def-holder-seminorm
 
-Let $X$ and $Y$ be metric spaces, $r>0$ and $f\colon X\to Y$ an $r$-Hölder map. The *Hölder seminorm* $[f]_r$ of $f$ is the infimum of the numbers $C\ge0$ such that $f$ is $r$-Hölder with constant $C$.
+Let $X$ and $Y$ be metric spaces, $r>0$, and $f\colon X\to Y$ an $r$-Hölder map. The *Hölder seminorm* $[f]_r$ of $f$ is the infimum of the numbers $C\ge0$ such that $f$ is $r$-Hölder with constant $C$.
 :::
 
 :::{prf:proposition} Properties of the Hölder seminorm
 :label: prop-holder-seminorm
 
-Let $X$ and $Y$ be metric spaces, $r>0$ and $f\colon X\to Y$ an $r$-Hölder map.
+Let $X$ and $Y$ be metric spaces, $r>0$, and $f\colon X\to Y$ an $r$-Hölder map.
 
 1. The map $f$ is $r$-Hölder with constant $[f]_r$. So $[f]_r$ is the least constant with which $f$ is $r$-Hölder.
 1. We have $[f]_r=0$ if and only if $f$ is constant.
@@ -77,7 +77,7 @@ Let $X$ and $Y$ be metric spaces, $r>0$ and $f\colon X\to Y$ an $r$-Hölder map.
 
 (2) By (1), if $[f]_r=0$, then $d(f(x),f(x'))=0$ for all $x,x'\in X$, and $f$ is constant, because $Y$ is a metric space. A constant map is $r$-Hölder with constant $0$.
 
-(3) By (1) and {prf:ref}`prop-holder-maps`(5) the map $f+g$ is $r$-Hölder with constant $[f]_r+[g]_r$, and $af$ is $r$-Hölder with constant $|a|\,[f]_r$. This proves the first claim, the first inequality and $[af]_r\le|a|\,[f]_r$. If $a\ne0$, then also
+(3) By (1) and {prf:ref}`prop-holder-maps`(5) the map $f+g$ is $r$-Hölder with constant $[f]_r+[g]_r$, and $af$ is $r$-Hölder with constant $|a|\,[f]_r$. This proves the first claim, the first inequality, and $[af]_r\le|a|\,[f]_r$. If $a\ne0$, then also
 $[f]_r=[a^{-1}(af)]_r\le|a|^{-1}[af]_r$. If $a=0$, both sides of the last equality are $0$.
 :::
 

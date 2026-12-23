@@ -17,7 +17,7 @@ hyperfinite ({prf:ref}`thm-e-infinity-not-hyperfinite`).
 :label: def-amenable-group
 
 A *finitely additive probability measure* on a set $X$ is a map
-$\mu$ from the subsets of $X$ to $[0,1]$ with $\mu(\emptyset)=0$, $\mu(X)=1$ and
+$\mu$ from the subsets of $X$ to $[0,1]$ with $\mu(\emptyset)=0$, $\mu(X)=1$, and
 $\mu(A\cup B)=\mu(A)+\mu(B)$ for disjoint $A,B$. A countable group $G$ is
 *amenable* if there is such a measure on $G$ that is left invariant:
 $\mu(gA)=\mu(A)$ for all $g\in G$ and $A\subseteq G$.
@@ -69,7 +69,7 @@ them sum to at most $1$, a contradiction.
 :::{prf:definition} Amenable equivalence relations
 :label: def-amenable-er
 
-Let $X$ be a standard Borel space, $\mu$ a Borel probability measure on $X$ and
+Let $X$ be a standard Borel space, $\mu$ a Borel probability measure on $X$, and
 $E$ a countable Borel equivalence relation on $X$. Then $E$ is
 *$\mu$-amenable* if there are Borel functions $\varphi_n\colon E\to\mathbb{R}_{\geq0}$
 such that $\sum_{y\mathrel{E}x}\varphi_n(x,y)=1$ for all $x\in X$ and $n$, and
@@ -82,7 +82,7 @@ $(x,x')\in E\cap(A\times A)$.
 :label: prop-reiter-amenable-er
 
 Let $G$ be a countable group that satisfies the Reiter condition, $X$ a Borel
-$G$-space and $\mu$ a Borel probability measure on $X$. Then $E^X_G$ is
+$G$-space, and $\mu$ a Borel probability measure on $X$. Then $E^X_G$ is
 $\mu$-amenable.
 :::
 
@@ -134,7 +134,7 @@ historical survey in a paper by Bühler and Kaimanovich (Section 1 of
 {cite}`BuhlerKaimanovich2021`).
 
 Zimmer extended amenability to ergodic actions and to equivalence relations with a measure
-{cite:p}`Zimmer1977`, by a fixed point property for cocycles. Connes, Feldman and Weiss proved
+{cite:p}`Zimmer1977`, by a fixed point property for cocycles. Connes, Feldman, and Weiss proved
 in 1981 that a countable Borel equivalence relation that is $\mu$-amenable is hyperfinite after
 removal of a set of measure zero {cite:p}`ConnesFeldmanWeiss1981`. A definition by families of
 probability measures on the classes that are asymptotically invariant, as in
@@ -142,7 +142,7 @@ probability measures on the classes that are asymptotically invariant, as in
 
 Kechris brought amenability into the descriptive theory of equivalence relations in 1991, in
 order to answer a question of Slaman and Steel on Turing degrees {cite:p}`Kechris1991`. Jackson,
-Kechris and Louveau replaced the notion in 2002 by one that involves only Borel functions
+Kechris, and Louveau replaced the notion in 2002 by one that involves only Borel functions
 (Section 2.4 of {cite}`JacksonKechrisLouveau2002`). Whether every amenable relation in this
 sense is hyperfinite was left open there. Their paper also contains
 {prf:ref}`thm-amenable-er-group` (Proposition 2.5 of {cite}`JacksonKechrisLouveau2002`). The

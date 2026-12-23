@@ -27,7 +27,7 @@ Let $X$ be a topological space.
 
 1. If the topology of $X$ has a base that consists of clopen sets, or if every point of $X$ has a fundamental system of
    neighbourhoods that consists of clopen sets, then $X$ is zero-dimensional.
-1. Discrete spaces, indiscrete spaces and the ultrafilter spaces of all sets are zero-dimensional.
+1. Discrete spaces, indiscrete spaces, and the ultrafilter spaces of all sets are zero-dimensional.
 1. If there is an inducing map from $X$ to a zero-dimensional space, $X$ is zero-dimensional; in particular subspaces of
    zero-dimensional spaces are zero-dimensional. Products and sums of zero-dimensional
    spaces are zero-dimensional.
@@ -53,7 +53,7 @@ subsets of the $X_i$ form a base of the sum ({prf:ref}`prop-basis-constructions`
 
 (4) Let $F\subseteq X$ be closed and $x\in X\setminus F$. There is a clopen set $C$ with $x\in C\subseteq X\setminus F$. The
 function that is $0$ on $C$ and $1$ on $X\setminus C$ is continuous, because the inverse image of every set is $\emptyset$, $C$,
-$X\setminus C$ or $X$, and it is $0$ at $x$ and $1$ on $F$.
+$X\setminus C$, or $X$, and it is $0$ at $x$ and $1$ on $F$.
 :::
 
 :::{prf:proposition} Completely regular spaces with few points
@@ -65,7 +65,7 @@ $X\setminus C$ or $X$, and it is $0$ at $x$ and $1$ on $F$.
 :::
 
 :::{prf:proof}
-(1) Let $X$ be such a space, $x\in X$ and $U$ an open set that contains $x$. There is a continuous function
+(1) Let $X$ be such a space, $x\in X$, and $U$ an open set that contains $x$. There is a continuous function
 $f\colon X\to[0,1]$ with $f(x)=0$ and $f(y)=1$ for every $y\in X\setminus U$. The interval $(0,1)$ has cardinality $2^{\aleph_0}$
 ({prf:ref}`thm-continuum-cardinality`), and $f(X)$ has at most as many elements as $X$, so there is a number $r\in(0,1)$ that
 is not a value of $f$. The set $f^{-1}([0,r))=f^{-1}([0,r])$ is clopen, it contains $x$, and it is contained in $U$.
@@ -82,7 +82,7 @@ assertion follows from (1).
 
 Let $X$ be a compact zero-dimensional space.
 
-1. If $F\subseteq X$ is closed, $U\subseteq X$ is open and $F\subseteq U$, there is a clopen set $C$ with
+1. If $F\subseteq X$ is closed, $U\subseteq X$ is open, and $F\subseteq U$, there is a clopen set $C$ with
    $F\subseteq C\subseteq U$.
 1. Let $Z_1,\dots,Z_n$ be pairwise disjoint closed subsets of $X$ and $D_1,\dots,D_n$ clopen subsets with
    $Z_i\subseteq D_i$ for every $i$. Then there are pairwise disjoint clopen sets $C_1,\dots,C_n$ with
@@ -110,7 +110,7 @@ cover $X$. Those that are not empty form the partition.
 :::{prf:proposition} Approximation by locally constant maps
 :label: prop-locally-constant-approximation
 
-Let $X$ be a compact Hausdorff zero-dimensional space, $V$ a topological space, $f\colon X\to V$ a continuous map and
+Let $X$ be a compact Hausdorff zero-dimensional space, $V$ a topological space, $f\colon X\to V$ a continuous map, and
 $S\subseteq V\times V$ a neighbourhood of the diagonal $\{(v,v):v\in V\}$.
 
 1. There is a partition of $X$ into finitely many nonempty clopen sets $D_1,\dots,D_n$ such that $(f(x),f(x'))\in S$
@@ -134,7 +134,7 @@ of the open sets $D_i$, which cover $X$, so it is continuous ({prf:ref}`prop-pas
 (3) Every $x\in X$ belongs to exactly one $D_i$, so $g_1(x)+\dots+g_n(x)=v_i=g(x)$.
 :::
 
-For example, if $V$ is a normed space, $\varepsilon>0$ and $S$ is the set of the pairs $(v,w)$ with $\|v-w\|<\varepsilon$, the
+For example, if $V$ is a normed space, $\varepsilon>0$, and $S$ is the set of the pairs $(v,w)$ with $\|v-w\|<\varepsilon$, the
 proposition gives a map $g=v_1\mathbf{1}_{D_1}+\dots+v_n\mathbf{1}_{D_n}$ with $\|f(x)-g(x)\|<\varepsilon$ for every $x\in X$.
 
 % history
@@ -168,6 +168,6 @@ for the permanence properties and for the countable spaces (Section 6.2 of
 % formalisation-note
 
 The statements are formalised in Mathlib, in the files `Topology/InductiveDimension/Classes.lean`, by Fernando Chu,
-Andrew Yang and Felix Pernegger, `Topology/Separation/CompletelyRegular.lean`, by Matias Heikkilä, and
+Andrew Yang, and Felix Pernegger, `Topology/Separation/CompletelyRegular.lean`, by Matias Heikkilä, and
 `Topology/Separation/DisjointCover.lean`, by David Loeffler. Mathlib defines the zero-dimensional spaces as the spaces
 of small inductive dimension at most $0$.

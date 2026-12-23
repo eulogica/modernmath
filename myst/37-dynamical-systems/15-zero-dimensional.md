@@ -110,7 +110,7 @@ nonseparated points; the terms proximal and distal were proposed by Gottschalk, 
 Section 10 of their book record {cite:p}`GottschalkHedlund1955`. Glasner's lectures of 1976 are
 devoted to proximal flows {cite:p}`Glasner1976`.
 
-Kechris, Pestov and Todorcevic obtained the flow in 2005 in the second form of
+Kechris, Pestov, and Todorcevic obtained the flow in 2005 in the second form of
 {prf:ref}`rem-stone-duality`, from natural orders on the Boolean algebra of clopen sets, and
 gave an explicit isomorphism between the two (Theorem 8.3 of {cite}`KPT2005`). Glasner and
 Gutman extended the theorem to all h-homogeneous spaces in 2012 {cite:p}`GlasnerGutman2012`.

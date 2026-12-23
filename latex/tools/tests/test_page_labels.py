@@ -32,7 +32,7 @@ class PageLabels(unittest.TestCase):
     def test_the_example_of_the_rule(self):
         stem = "18-category-theory/01-categories"
         entry = next(e for e in self.src["entries"] if e["file"] == stem)
-        self.assertEqual((entry["page"], entry["title"]), ("18A05.1", "Categories, objects and morphisms"))
+        self.assertEqual((entry["page"], entry["title"]), ("18A05.1", "Categories, objects, and morphisms"))
 
     def test_a_label_is_the_primary_code_and_a_number_from_one(self):
         numbers = defaultdict(list)

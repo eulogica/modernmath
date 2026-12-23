@@ -78,7 +78,7 @@ In an exact category:
    ambient category; for example, the
    categories of projective or of injective objects of an exact category, with
    the split exact structure.
-1. The categories of Banach spaces, of Fréchet spaces and of abelian
+1. The categories of Banach spaces, of Fréchet spaces, and of abelian
    Polish groups, with the continuous linear maps or homomorphisms, are
    quasi-abelian, hence exact, by the open mapping theorem; for topological groups, see
    [](#sec-categories-abelian-groups).

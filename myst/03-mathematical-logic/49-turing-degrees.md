@@ -10,12 +10,12 @@ functions that are recursive in a set of oracles, as the least class that contai
 oracles and some simple functions and is closed under the operations of the theory of
 partial recursive functions ({prf:ref}`def-recursive-in`). It proves the basic
 properties of this notion ({prf:ref}`prop-recursive-in-basic`), definition by
-cases for partial functions ({prf:ref}`prop-relative-cases`) and the fact that
+cases for partial functions ({prf:ref}`prop-relative-cases`), and the fact that
 only countably many functions are recursive in countably many oracles
 ({prf:ref}`prop-oracles-finite-countable`). Turing reducibility and Turing
 equivalence are introduced in {prf:ref}`def-turing-reducibility` and are shown to
 be a preorder and an equivalence relation ({prf:ref}`thm-turing-preorder`);
-{prf:ref}`prop-turing-sets-functions` compares functions, their graphs, sets and
+{prf:ref}`prop-turing-sets-functions` compares functions, their graphs, sets, and
 many-one reducibility, and {prf:ref}`rem-turing-total-functions` compares the
 equivalence with that of [](#sec-computability-relations). The Turing degrees
 ({prf:ref}`def-turing-degree`) form a partially ordered set with a least element
@@ -44,7 +44,7 @@ Let $\mathcal{O}$ be a set of partial functions $\subseteq\mathbb{N}\to\mathbb{N
 *oracles*. The class of the partial functions $\subseteq\mathbb{N}\to\mathbb{N}$ that
 are *recursive in* $\mathcal{O}$ is the least class of partial functions
 $\subseteq\mathbb{N}\to\mathbb{N}$ that contains the elements of $\mathcal{O}$, the
-function with the constant value $0$, the successor function $n\mapsto n+1$ and the two
+function with the constant value $0$, the successor function $n\mapsto n+1$, and the two
 projections $\langle m,n\rangle\mapsto m$ and $\langle m,n\rangle\mapsto n$, and that
 contains, with $f$ and $h$, the following partial functions.
 
@@ -107,7 +107,7 @@ $\mathbb{N}\to\mathbb{N}$. By {prf:ref}`thm-index-existence`(2), every partial r
 function $\subseteq\mathbb{N}\to\mathbb{N}$ is one of the partial functions $\varphi_e$ of
 {prf:ref}`def-recursive-index`. We show $\varphi_e\in C$ by induction on $e$. In the cases
 (1) to (4) of that definition, $\varphi_e$ is an initial function, or it arises from some
-$\varphi_a$ and $\varphi_b$ with $a,b<e$ by pairing, primitive recursion or composition. In case
+$\varphi_a$ and $\varphi_b$ with $a,b<e$ by pairing, primitive recursion, or composition. In case
 (5) there is $a<e$ such that $\varphi_e(z)\simeq(z)_1+m(z)$, where $m(z)$ is the least $n$ with
 $\varphi_a(\langle(z)_0,(z)_1+n\rangle)=0$ such that
 $\varphi_a(\langle(z)_0,(z)_1+i\rangle)\downarrow$ for every $i<n$. The partial function $m$ arises
@@ -146,7 +146,7 @@ apply may be undefined.
 :label: prop-relative-cases
 
 Let $\mathcal{O}$ be a set of partial functions $\subseteq\mathbb{N}\to\mathbb{N}$, let
-$f,g\colon\subseteq\mathbb{N}\to\mathbb{N}$ be recursive in $\mathcal{O}$ and let
+$f,g\colon\subseteq\mathbb{N}\to\mathbb{N}$ be recursive in $\mathcal{O}$, and let
 $p\colon\mathbb{N}\to\mathbb{N}$ be a total function that is computable in $\mathcal{O}$.
 The partial function $c$ with
 $$
@@ -249,7 +249,7 @@ definition.
 (3) and (4) are parts (3) and (5) of {prf:ref}`prop-recursive-in-basic`.
 :::
 
-:::{prf:proposition} Functions, graphs and sets
+:::{prf:proposition} Functions, graphs, and sets
 :label: prop-turing-sets-functions
 
 Let $A,B\subseteq\mathbb{N}$.
@@ -446,7 +446,7 @@ degrees {cite:p}`KleenePost1954`. It contains the results on the order for total
 develops the properties of the jump (Section 17.5.4 of {cite}`Soare2016`). Post's question was
 answered by Muchnik in 1956 {cite:p}`Muchnik1956` and by Friedberg in 1957
 {cite:p}`Friedberg1957`, independently: there are enumerable sets neither of which is recursive
-in the other. That two degrees need not have a greatest lower bound is a theorem of Kleene, Post
+in the other. That two degrees need not have a greatest lower bound is a theorem of Kleene, Post,
 and Spector (Theorem V.4.7 of {cite}`Odifreddi1989`).
 
 The definition of Turing reducibility for partial functions follows Odifreddi, who first treats
@@ -466,7 +466,7 @@ and its proof. For {prf:ref}`prop-turing-sets-functions` see also Section 11.8 o
 The definitions and the statements on reducibility of this page are formalised in Mathlib, in
 the files `Mathlib/Computability/RecursiveIn.lean` and `Mathlib/Computability/TuringDegree.lean`
 (by Tanner Duve and Elan Roth). There, as on this page, the oracles and the functions compared
-may be partial. {prf:ref}`prop-relative-cases`, {prf:ref}`prop-oracles-finite-countable` and
-{prf:ref}`prop-turing-sets-functions`, {prf:ref}`thm-turing-join` and
+may be partial. {prf:ref}`prop-relative-cases`, {prf:ref}`prop-oracles-finite-countable`, and
+{prf:ref}`prop-turing-sets-functions`, {prf:ref}`thm-turing-join`, and
 {prf:ref}`cor-turing-degrees-size` are not in Mathlib, and neither is the jump of
 {prf:ref}`rem-turing-degrees-history`.

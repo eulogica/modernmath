@@ -3,21 +3,21 @@
 A locally convex space is a topological vector space in which every point has a
 base of convex neighbourhoods; over the real or complex numbers these are exactly
 the spaces whose topology is defined by a family of seminorms. Normed spaces,
-products of copies of the scalar field and the weak topologies of
+products of copies of the scalar field, and the weak topologies of
 Page~\ref{sec:dual-pairs} are examples.
 
 On this page and in the three that follow it
-(Pages~\ref{sec:bounded-sets}, \ref{sec:dual-pairs}
+(Pages~\ref{sec:bounded-sets}, \ref{sec:dual-pairs},
 and~\ref{sec:barrelled-spaces}) a \emph{topological vector space} need not be
 Hausdorff; the Hausdorff property is assumed where it is needed. The scalar field
 $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, and the \emph{dual} $E^*$ of a
 topological vector space $E$ is the space of continuous linear functionals on $E$.
 
 This page contains topological vector spaces
-(Definition~\ref{def:topological-vector-space}); balanced, absorbent and absolutely
+(Definition~\ref{def:topological-vector-space}); balanced, absorbent, and absolutely
 convex sets (Definition~\ref{def:balanced-absorbent} and
 Proposition~\ref{prop:balanced-sets}), their hulls and cores
-(Definition~\ref{def:balanced-hull} and Proposition~\ref{prop:balanced-hulls}) and
+(Definition~\ref{def:balanced-hull} and Proposition~\ref{prop:balanced-hulls}), and
 the balanced neighbourhoods of the origin
 (Proposition~\ref{prop:balanced-neighbourhoods}); locally convex spaces and their
 bases of absolutely convex neighbourhoods (Definition~\ref{def:locally-convex-space}
@@ -48,7 +48,7 @@ $U-x$ is a neighbourhood of $0$. A complex topological vector space is a real
 topological vector space by restriction of scalars.
 \end{definition}
 
-\begin{definition}[Balanced, absorbent and absolutely convex sets]\label{def:balanced-absorbent}
+\begin{definition}[Balanced, absorbent, and absolutely convex sets]\label{def:balanced-absorbent}
 \uses{}
 \source{\cite[Definition~2.4 and Section~3.1]{Osborne2014}}
 Let $E$ be a vector space over $\mathbb{F}$ and let $A,B\subseteq E$. The set $A$ is
@@ -61,7 +61,7 @@ balanced.
 
 \begin{proposition}[Operations on balanced sets]\label{prop:balanced-sets}
 \uses{def:balanced-absorbent, def:topological-vector-space}
-\source{\cite[Proposition~2.5(a)--(c), the remark after Definition~2.4 and the remark after Proposition~2.7]{Osborne2014}}
+\source{\cite[Proposition~2.5(a)--(c), the remark after Definition~2.4, and the remark after Proposition~2.7]{Osborne2014}}
 Let $E$ and $F$ be vector spaces over $\mathbb{F}$.
 \begin{enumerate}
 \item Intersections and unions of balanced subsets of $E$ are balanced. If
@@ -135,7 +135,7 @@ Let $E$ be a vector space over $\mathbb{F}$ and $A\subseteq E$.
 with $|ba|\leq1$ when $|a|,|b|\leq1$; every balanced set containing $A$ contains each
 $aA$. (2) If $0\notin A$, no non-empty balanced set lies in $A$, by
 Proposition~\ref{prop:balanced-sets}(2). Let $0\in A$ and $V=\bigcap_{|r|\geq1}rA$. Then
-$V\subseteq A$ (take $r=1$) and $0\in V$. If $x\in V$, $0<|a|\leq1$ and $|r|\geq1$, then
+$V\subseteq A$ (take $r=1$) and $0\in V$. If $x\in V$, $0<|a|\leq1$, and $|r|\geq1$, then
 $|r/a|\geq1$, so $x\in(r/a)A$ and $ax\in rA$; so $ax\in V$, and $0x=0\in V$. Hence $V$ is
 balanced. If $B\subseteq A$ is balanced and $|r|\geq1$, then $B=r(r^{-1}B)\subseteq
 rB\subseteq rA$, so $B\subseteq V$. Thus $V$ is the largest balanced subset of $A$. (3)
@@ -166,7 +166,7 @@ closed balanced neighbourhoods of $0$.
 Let $U$ be a neighbourhood of $0$. Scalar multiplication is continuous at $(0,0)$, so
 there are an open neighbourhood $W$ of $0$ and $\delta>0$ with $cW\subseteq U$ whenever
 $|c|<\delta$. The set $B=\bigcup_{0<|c|<\delta}cW$ is open, as a union of open sets,
-contains $0$ and lies in $U$. It is balanced: if $x\in cW$ with $0<|c|<\delta$ and
+contains $0$, and lies in $U$. It is balanced: if $x\in cW$ with $0<|c|<\delta$ and
 $0<|a|\leq1$, then $ax\in(ac)W$ with $0<|ac|<\delta$, and $0x=0\in B$. So $B$ lies in the
 balanced core of $U$, which is therefore a neighbourhood of $0$, and the open balanced
 neighbourhoods of $0$ form a base. For closed ones, choose a neighbourhood $V$ of $0$
@@ -207,10 +207,10 @@ U$ a convex neighbourhood of $0$. Its interior is convex and contains $0$. By
 Proposition~\ref{prop:balanced-neighbourhoods} there is an open balanced set $W$ with
 $0\in W$ contained in the interior of $C$. The convex hull $V$ of $W$ lies in the
 interior of $C$, is a neighbourhood of $0$, and is balanced, as in the proof of
-Proposition~\ref{prop:balanced-hulls}(3). Its interior is then open, convex and, by
+Proposition~\ref{prop:balanced-hulls}(3). Its interior is then open, convex, and, by
 Proposition~\ref{prop:balanced-sets}(3), balanced, and it contains $W$. So the open
 absolutely convex neighbourhoods of $0$ form a base. The closure of an open
-absolutely convex neighbourhood $V'$ of $0$ is closed, convex and balanced; choosing
+absolutely convex neighbourhood $V'$ of $0$ is closed, convex, and balanced; choosing
 $V'$ inside a closed neighbourhood of $0$ contained in $U$, as in the proof of
 Proposition~\ref{prop:balanced-neighbourhoods}, its closure lies in $U$.
 \end{proof}
@@ -283,7 +283,7 @@ absorbent.
 \uses{prop:seminorm-properties}
 \source{\cite[proofs of Theorems~1.34 and~1.35]{Rudin1991}}
 Since $A$ is absorbent, $0\in A$, and by convexity $sA\subseteq tA$ for $0<s\leq t$. (1)
-Let $\varepsilon>0$, $s=g_A(x)+\varepsilon$ and $t=g_A(y)+\varepsilon$. Then $x\in sA$ and
+Let $\varepsilon>0$, $s=g_A(x)+\varepsilon$, and $t=g_A(y)+\varepsilon$. Then $x\in sA$ and
 $y\in tA$, so
 \[
 \frac{x+y}{s+t}=\frac s{s+t}\cdot\frac xs+\frac t{s+t}\cdot\frac yt\in A,
@@ -338,7 +338,7 @@ space to be Hausdorff.
 
 \begin{proposition}[Topologies defined by seminorms]\label{prop:seminorm-topology}
 \uses{def:seminorm-topology, prop:seminorm-properties, def:locally-convex-space}
-\source{\cite[Theorem~3.2, Definition~3.32 and the remarks after Corollary~3.34]{Osborne2014};
+\source{\cite[Theorem~3.2, Definition~3.32, and the remarks after Corollary~3.34]{Osborne2014};
   \cite[Theorem~3.1.3 and Examples~3.1.4(1)]{Davidson2025}}
 Let $E$ be a vector space over $\mathbb{F}$ with the topology defined by a family
 $(p_i)_{i\in I}$ of seminorms.
@@ -365,7 +365,7 @@ $B_{p_F}(y,s)\subseteq B_{p_F}(x,r)$ by the triangle inequality. So they form a 
 neighbourhoods of $x$, and the topology is invariant under translation. (2) and (3):
 $|p_F(y)-p_F(x)|\leq p_F(y-x)<r$ on $B_{p_F}(x,r)$, so $p_F$ is continuous; a net converges
 to $x$ if and only if it is eventually in every $B_{p_F}(x,r)$, that is, if and only if $p_i(x_\lambda-x)\to0$ for every
-$i$. (1) If $x_\lambda\to x$, $y_\lambda\to y$ and $a_\lambda\to a$, then
+$i$. (1) If $x_\lambda\to x$, $y_\lambda\to y$, and $a_\lambda\to a$, then
 $p_i(x_\lambda+y_\lambda-x-y)\leq p_i(x_\lambda-x)+p_i(y_\lambda-y)\to0$ and
 $p_i(a_\lambda x_\lambda-ax)\leq|a_\lambda|p_i(x_\lambda-x)+|a_\lambda-a|p_i(x)\to0$, so the
 operations are continuous by (3). (4) A set is open in the topology defined by $p_i$
@@ -558,11 +558,11 @@ Definition~\ref{def:balanced-hull} are the envelopes and the core of Bourbaki
 % formalisation-note
 
 The formalisation links on this page point to Mathlib, including the files
-\texttt{Basic.lean} (by Jean Lo, Bhavik Mehta and Ya\"el Dillies),
-\texttt{BalancedCoreHull.lean}, \texttt{AbsConvex.lean} and \texttt{AbsConvexOpen.lean}
-(by Moritz Doll) and \texttt{WithSeminorms.lean} (by Moritz Doll and Anatole Dedecker) of
+\texttt{Basic.lean} (by Jean Lo, Bhavik Mehta, and Ya\"el Dillies),
+\texttt{BalancedCoreHull.lean}, \texttt{AbsConvex.lean}, and \texttt{AbsConvexOpen.lean}
+(by Moritz Doll), and \texttt{WithSeminorms.lean} (by Moritz Doll and Anatole Dedecker) of
 the directory \texttt{Mathlib/Analysis/LocallyConvex}, \texttt{Basic.lean} (by Jean Lo,
-Ya\"el Dillies and Moritz Doll) of the directory
+Ya\"el Dillies, and Moritz Doll) of the directory
 \texttt{Mathlib/Analysis/Normed/Module/Seminorm}, \texttt{Gauge.lean} (by Ya\"el Dillies
 and Bhavik Mehta) of the directory \texttt{Mathlib/Analysis/Convex}, and
 \texttt{LocallyConvex.lean} (by Anatole Dedecker) of the directory
@@ -570,7 +570,7 @@ and Bhavik Mehta) of the directory \texttt{Mathlib/Analysis/Convex}, and
 the directory \texttt{TauCeti/Analysis/LocallyConvex} of Tau Ceti, for the metric of
 Theorem~\ref{thm:locally-convex-metrizable}. Mathlib has no class of Fr\'echet spaces
 (Definition~\ref{def:frechet-space}): it assumes \texttt{LocallyConvexSpace},
-\texttt{CompleteSpace} and \texttt{MetrizableSpace} together. Mathlib expresses convergence with filters
+\texttt{CompleteSpace}, and \texttt{MetrizableSpace} together. Mathlib expresses convergence with filters
 rather than nets. Its Minkowski functional is defined for every set, with the value $0$
 where the infimum is over the empty set, and its results on it are stated for real vector
 spaces, which covers complex ones by restriction of scalars. Its separation statement for

@@ -11,7 +11,7 @@ The covering and packing numbers take values in $\mathbb{N}\cup\{\infty\}$, and 
 \uses{def:metric-space, def:metric-topology}
 \source{\cite[Definition~2, p.~5]{KolmogorovTikhomirov1959};
   \cite[Definition~3, p.~5]{KolmogorovTikhomirov1959}}
-Let $X$ be a pseudometric space, $A,C,S\subseteq X$ and $\varepsilon\ge0$.
+Let $X$ be a pseudometric space, $A,C,S\subseteq X$, and $\varepsilon\ge0$.
 \begin{enumerate}
 \item The set $C$ is an \emph{$\varepsilon$-net} for $A$ if for every $a\in A$ there is $c\in C$ with $d(a,c)\le\varepsilon$, that is, if $A\subseteq\bigcup_{c\in C}B[c,\varepsilon]$.
 \item The set $S$ is \emph{$\varepsilon$-separated} if $d(s,t)>\varepsilon$ for all distinct $s,t\in S$.
@@ -20,9 +20,9 @@ Let $X$ be a pseudometric space, $A,C,S\subseteq X$ and $\varepsilon\ge0$.
 
 \begin{proposition}[Nets and separated sets]\label{prop:nets}
 \uses{def:net-separated, def:lipschitz-map, def:isometric-map, def:totally-bounded, def:proper-metric-space, def:compact-space}
-Let $X$ and $Y$ be pseudometric spaces, $A,C,S\subseteq X$, $\varepsilon\ge0$ and $f\colon X\to Y$ a map.
+Let $X$ and $Y$ be pseudometric spaces, $A,C,S\subseteq X$, $\varepsilon\ge0$, and $f\colon X\to Y$ a map.
 \begin{enumerate}
-\item The set $A$ is an $\varepsilon$-net for $A$. If $C$ is an $\varepsilon$-net for $A$, $A'\subseteq A$, $C\subseteq C'$ and $\varepsilon\le\varepsilon'$, then $C'$ is an $\varepsilon'$-net for $A'$. Subsets of $\varepsilon$-separated sets are
+\item The set $A$ is an $\varepsilon$-net for $A$. If $C$ is an $\varepsilon$-net for $A$, $A'\subseteq A$, $C\subseteq C'$, and $\varepsilon\le\varepsilon'$, then $C'$ is an $\varepsilon'$-net for $A'$. Subsets of $\varepsilon$-separated sets are
 $\varepsilon$-separated. If $\operatorname{diam}(A)\le\varepsilon$ and $a\in A$, then $\{a\}$ is an $\varepsilon$-net for $A$.
 \item If $f$ is $K$-Lipschitz and $C$ is an $\varepsilon$-net for $A$, then $f(C)$ is a $K\varepsilon$-net for $f(A)$. If $f$ is $K$-antilipschitz, $K>0$, and $S$ is $\varepsilon$-separated, then $f(S)$ is $\frac\varepsilon K$-separated.
 \item If $f$ is isometric, then $C$ is an $\varepsilon$-net for $A$ if and only if $f(C)$ is an $\varepsilon$-net for $f(A)$.
@@ -48,7 +48,7 @@ $A$ if and only if $A\subseteq B[C,\varepsilon]$. This set is closed (Propositio
 \begin{proposition}[Maximal separated sets]\label{prop:maximal-separated-sets}
 \uses{def:net-separated}
 \source{\cite[Theorem~IV, p.~8]{KolmogorovTikhomirov1959}}
-Let $X$ be a pseudometric space, $A\subseteq X$ and $\varepsilon\ge0$. Every maximal $\varepsilon$-separated subset of $A$ is an $\varepsilon$-net for $A$.
+Let $X$ be a pseudometric space, $A\subseteq X$, and $\varepsilon\ge0$. Every maximal $\varepsilon$-separated subset of $A$ is an $\varepsilon$-net for $A$.
 \end{proposition}
 
 \begin{proof}
@@ -61,7 +61,7 @@ an $\varepsilon$-separated $\varepsilon$-net for $A$.
 \begin{definition}[Covering number, packing number]\label{def:covering-number}
 \uses{def:net-separated}
 \source{\cite[\S1, pp.~5--6]{KolmogorovTikhomirov1959}}
-Let $X$ be a pseudometric space, $A\subseteq X$ and $\varepsilon\ge0$.
+Let $X$ be a pseudometric space, $A\subseteq X$, and $\varepsilon\ge0$.
 \begin{enumerate}
 \item The \emph{covering number} $N_\varepsilon(A)$ is the minimum of $|C|$ over all $\varepsilon$-nets $C\subseteq A$ for $A$.
 \item The \emph{external covering number} $N^{\mathrm{ext}}_\varepsilon(A)$ is the minimum of $|C|$ over all $\varepsilon$-nets $C\subseteq X$ for $A$.
@@ -73,7 +73,7 @@ The number $\log_2N^{\mathrm{ext}}_\varepsilon(A)$ is called the \emph{$\varepsi
 \begin{theorem}[Covering and packing numbers]\label{thm:covering-packing}
 \uses{def:covering-number}
 \source{\cite[Theorem~IV, p.~8]{KolmogorovTikhomirov1959}}
-Let $X$ be a pseudometric space, $A\subseteq X$ and $\varepsilon\ge0$. Then
+Let $X$ be a pseudometric space, $A\subseteq X$, and $\varepsilon\ge0$. Then
 \[
 M_{2\varepsilon}(A)\le N^{\mathrm{ext}}_\varepsilon(A)\le N_\varepsilon(A)\le M_\varepsilon(A).
 \]
@@ -89,9 +89,9 @@ $\varepsilon$-net for $A$ (Proposition~\ref{prop:maximal-separated-sets}), and $
 
 \begin{proposition}[Properties of covering numbers]\label{prop:covering-numbers}
 \uses{def:covering-number, def:isometric-map, def:bounded-set}
-Let $X$ be a pseudometric space, $A,B\subseteq X$ and $\varepsilon,\delta\ge0$.
+Let $X$ be a pseudometric space, $A,B\subseteq X$, and $\varepsilon,\delta\ge0$.
 \begin{enumerate}
-\item Each of the numbers $N_\varepsilon(A)$, $N^{\mathrm{ext}}_\varepsilon(A)$ and $M_\varepsilon(A)$ is at most $|A|$, and it is $0$ if and only if $A$ is empty. If $A$ is nonempty and $\operatorname{diam}(A)\le\varepsilon$, then
+\item Each of the numbers $N_\varepsilon(A)$, $N^{\mathrm{ext}}_\varepsilon(A)$, and $M_\varepsilon(A)$ is at most $|A|$, and it is $0$ if and only if $A$ is empty. If $A$ is nonempty and $\operatorname{diam}(A)\le\varepsilon$, then
 $N_\varepsilon(A)=N^{\mathrm{ext}}_\varepsilon(A)=1$. If $X$ is a metric space, then $N_0(A)=N^{\mathrm{ext}}_0(A)=M_0(A)=|A|$.
 \item If $\varepsilon\le\delta$, then $N_\delta(A)\le N_\varepsilon(A)$ and $N^{\mathrm{ext}}_\delta(A)\le N^{\mathrm{ext}}_\varepsilon(A)$.
 \item If $A\subseteq B$, then $N^{\mathrm{ext}}_\varepsilon(A)\le N^{\mathrm{ext}}_\varepsilon(B)$ and $N_\varepsilon(A)\le N_{\varepsilon/2}(B)$.
@@ -126,7 +126,7 @@ $B\subseteq A$ is a set with $d(b,b')\ge\varepsilon$ for all distinct $b,b'\in B
 
 \begin{definition}[Covering exponent]\label{def:covering-exponent}
 \uses{def:covering-number, def:bounded-set}
-Let $X$ be a pseudometric space, $A\subseteq X$ a bounded set and $s,c\ge0$ real numbers. The set $A$ has \emph{covering exponent $s$ with constant $c$} if $N_\varepsilon(A)\le c\,\varepsilon^{-s}$ for all $\varepsilon\in(0,\operatorname{diam}(A)]$.
+Let $X$ be a pseudometric space, $A\subseteq X$ a bounded set, and $s,c\ge0$ real numbers. The set $A$ has \emph{covering exponent $s$ with constant $c$} if $N_\varepsilon(A)\le c\,\varepsilon^{-s}$ for all $\varepsilon\in(0,\operatorname{diam}(A)]$.
 \end{definition}
 
 For a set $A$ of positive diameter with this property we have $\limsup_{\varepsilon\to0}\log N_\varepsilon(A)/\log\frac1\varepsilon\le s$. The upper limit on the left is called the \emph{upper metric dimension} of $A$.
@@ -184,5 +184,5 @@ Mathlib.
 % formalisation-note
 
 The statements are formalised in Mathlib, in files of the folder \texttt{Topology/MetricSpace}. Nets and separated sets are treated in \texttt{Cover.lean}, by Yaël Dillies, and \texttt{MetricSeparated.lean}, by Yury Kudryashov and Yaël
-Dillies. Covering and packing numbers are treated in \texttt{CoveringNumbers.lean}, by Rémy Degenne, Markus Himmel, Lorenzo Luccioli, Alessio Rondelli and Etienne Marion, and covering exponents in \texttt{CoveringExponent.lean}, by Rémy
+Dillies. Covering and packing numbers are treated in \texttt{CoveringNumbers.lean}, by Rémy Degenne, Markus Himmel, Lorenzo Luccioli, Alessio Rondelli, and Etienne Marion, and covering exponents in \texttt{CoveringExponent.lean}, by Rémy
 Degenne.

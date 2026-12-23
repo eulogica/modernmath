@@ -185,7 +185,7 @@ automorphisms form a closed set {cite:p}`KadisonLanceRingrose1967`.
 Sakai proved in 1968 that the derivations of a simple C*-algebra with unit are inner
 {cite:p}`Sakai1968`, and in 1971 that those of any simple C*-algebra come from multipliers
 {cite:p}`Sakai1971Derivations`. For homogeneous C*-algebras the result is from Sproston's thesis
-of the same year {cite:p}`Sproston1976`. Akemann, Elliott, Pedersen and Tomiyama took
+of the same year {cite:p}`Sproston1976`. Akemann, Elliott, Pedersen, and Tomiyama took
 multipliers as the general substitute for a unit, and treated the algebras with continuous trace
 {cite:p}`AkemannElliottPedersenTomiyama1976`. Elliott then characterised the separable
 C*-algebras with only such derivations by means of central sequences {cite:p}`Elliott1977`, and

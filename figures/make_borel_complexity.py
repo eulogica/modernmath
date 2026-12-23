@@ -145,8 +145,8 @@ def benchmarks():
     return svg(820, 620, "\n".join(body),
                "The benchmark equivalence relations from id(1) to the universal orbit equivalence "
                "relation, with an arrow from each relation to the relations strictly above it: "
-               "the identity relations, E0, then three branches, E-infinity, =+ and isomorphism of "
-               "countable graphs; E-l1, E-lp and E-lq; and E1")
+               "the identity relations, E0, then three branches, E-infinity, =+, and isomorphism of "
+               "countable graphs; E-l1, E-lp, and E-lq; and E1")
 
 
 # --- A map of Borel reducibility ---------------------------------------------

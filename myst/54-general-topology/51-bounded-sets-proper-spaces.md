@@ -22,12 +22,12 @@ and $\operatorname{diam}(\emptyset)=0$. The set $A$ is *bounded* if $\operatorna
 :::{prf:proposition} Bounded sets
 :label: prop-bounded-sets
 
-Let $X$ be a pseudometric space, $A,B\subseteq X$ and $x\in X$.
+Let $X$ be a pseudometric space, $A,B\subseteq X$, and $x\in X$.
 
 1. If $A\subseteq B$, then $\operatorname{diam}(A)\le\operatorname{diam}(B)$. Moreover $\operatorname{diam}(\overline{A})=\operatorname{diam}(A)$, and
    $\operatorname{diam}(B[x,r])\le2r$ for $r\ge0$. If $a\in A$ and $b\in B$, then $\operatorname{diam}(A\cup B)\le\operatorname{diam}(A)+d(a,b)+\operatorname{diam}(B)$.
 1. The set $A$ is bounded if and only if $A\subseteq B[x,r]$ for some $r\in\mathbb{R}$, and if and only if $A\subseteq B(x,r)$ for some $r\in\mathbb{R}$.
-1. Subsets, closures and finite unions of bounded sets are bounded.
+1. Subsets, closures, and finite unions of bounded sets are bounded.
 1. Every compact subset of $X$ is bounded. The set of the terms of a convergent sequence is bounded.
 1. Let $(X_i)_{i\in I}$ be a finite nonempty family of pseudometric spaces, and let $A_i\subseteq X_i$ be nonempty for every $i\in I$. The set $\prod_{i\in I}A_i$ is bounded in $\prod_{i\in I}X_i$ if and only if every $A_i$ is bounded.
 
@@ -52,7 +52,7 @@ limit form a compact set ({prf:ref}`prop-compact-sets`(7)).
 :::{prf:theorem} Extreme values
 :label: thm-extreme-values
 
-Let $X$ be a topological space, $K\subseteq X$ a nonempty compact set and $f\colon X\to\mathbb{R}$ a function that is continuous on $K$. Then there are $x,y\in K$ with $f(x)\le f(z)\le f(y)$ for all $z\in K$.
+Let $X$ be a topological space, $K\subseteq X$ a nonempty compact set, and $f\colon X\to\mathbb{R}$ a function that is continuous on $K$. Then there are $x,y\in K$ with $f(x)\le f(z)\le f(y)$ for all $z\in K$.
 :::
 
 :::{prf:proof}
@@ -120,7 +120,7 @@ Let $X$ be a pseudometric space.
 1. If $X$ is nonempty, the following are equivalent: $X$ is proper; there are $x\in X$ and a sequence $(r_n)$ of real numbers with $r_n\to\infty$ such that $B[x,r_n]$ is compact for every $n$; there is $x\in X$ such that the map $X\to\mathbb{R}$, $y\mapsto d(x,y)$, is
    proper. If they hold, this map is proper for every $x\in X$.
 1. If $X$ is a compact space, it is proper.
-1. If $X$ is proper, it is locally compact, $\sigma$-compact and second countable.
+1. If $X$ is proper, it is locally compact, $\sigma$-compact, and second countable.
 1. Closed subspaces of proper spaces and products of finite nonempty families of proper spaces are proper.
 
 :::
@@ -143,7 +143,7 @@ $f^{-1}(K)$ is a closed subset of $B[x,r]$, hence compact. So $f$ is proper, for
 :::{prf:proposition} Bounded sequences in proper spaces
 :label: prop-bounded-sequences
 
-Let $X$ be a proper pseudometric space, $A\subseteq X$ a bounded set and $(x_n)$ a sequence in $X$ with $x_n\in A$ for infinitely many $n$. Then $(x_n)$ has a subsequence that converges to a point of $\overline{A}$. In particular every
+Let $X$ be a proper pseudometric space, $A\subseteq X$ a bounded set, and $(x_n)$ a sequence in $X$ with $x_n\in A$ for infinitely many $n$. Then $(x_n)$ has a subsequence that converges to a point of $\overline{A}$. In particular every
 bounded sequence in $\mathbb{R}^n$ has a convergent subsequence.
 :::
 
@@ -173,7 +173,7 @@ Apply (1).
 :::{prf:example}
 :label: ex-proper-spaces
 
-1. An infinite set $X$ with the discrete metric of {prf:ref}`ex-metric-spaces` is locally compact, closed and bounded in itself, but it is not compact. So it is not proper.
+1. An infinite set $X$ with the discrete metric of {prf:ref}`ex-metric-spaces` is locally compact, closed, and bounded in itself, but it is not compact. So it is not proper.
 1. The interval $(0,1)$ with the metric $|x-y|$ is closed and bounded in itself, and it is not compact. So it is not proper, although it is homeomorphic to the proper space $\mathbb{R}$.
 1. The metric $\min(1,|x-y|)$ on $\mathbb{R}$ defines the usual topology ({prf:ref}`prop-extended-pseudometrics`(1)). All subsets of $\mathbb{R}$ are bounded for this metric, and $\mathbb{R}$ is not proper for it.
 
@@ -210,5 +210,5 @@ Harpe (Remark 2.A.8(6) of {cite}`CornulierHarpe2016`) for proper spaces.
 
 % formalisation-note
 
-The statements are formalised in Mathlib, in the folder `Topology/MetricSpace`: in the files `Bounded.lean`, by Jeremy Avigad, Robert Y. Lewis, Johannes Hölzl, Mario Carneiro and Sébastien Gouëzel, and
+The statements are formalised in Mathlib, in the folder `Topology/MetricSpace`: in the files `Bounded.lean`, by Jeremy Avigad, Robert Y. Lewis, Johannes Hölzl, Mario Carneiro, and Sébastien Gouëzel, and
 `ProperSpace.lean`, by Sébastien Gouëzel.

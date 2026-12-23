@@ -32,7 +32,7 @@ $(N,+)$ is an *ideal* of $N$ if $IN\subseteq I$ and
 $n(n'+i)-nn'\in I$ for all $n,n'\in N$ and $i\in I$; it is a *right
 ideal* if the first condition holds and a *left ideal* if the second
 does. A normal subgroup $A$ of $\Gamma$ is an *ideal* of $\Gamma$ if
-$n(\gamma+\delta)-n\gamma\in A$ for all $n\in N$, $\gamma\in\Gamma$ and
+$n(\gamma+\delta)-n\gamma\in A$ for all $n\in N$, $\gamma\in\Gamma$, and
 $\delta\in A$. The left ideals of $N$ are
 the ideals of the $N$-group $N$, and a subgroup is an ideal exactly when
 congruence modulo it is compatible with the operations, so that factor

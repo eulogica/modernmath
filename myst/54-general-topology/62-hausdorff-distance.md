@@ -29,7 +29,7 @@ Let $X$ be a pseudometric space and let $A,C,E\subseteq X$ be nonempty sets.
    so every point of one of the two sets has distance less than $r$ from some point of the
    other. Hence $d_H(A,C)$ is the infimum of all $r>0$ with $A\subseteq B(C,r)$ and
    $C\subseteq B(A,r)$.
-1. We have $d_H(A,A)=0$, $d_H(A,C)=d_H(C,A)$ and $d_H(A,E)\le d_H(A,C)+d_H(C,E)$.
+1. We have $d_H(A,A)=0$, $d_H(A,C)=d_H(C,A)$, and $d_H(A,E)\le d_H(A,C)+d_H(C,E)$.
 1. We have $d_H(A,C)=0$ if and only if $\overline{A}=\overline{C}$. Moreover
    $d_H(\overline{A},\overline{C})=d_H(A,C)$.
 1. If $A$ and $C$ are bounded, then $d_H(A,C)\le\operatorname{diam}(A\cup C)<\infty$.
@@ -196,7 +196,7 @@ compact space (Chapter VIII, §6, pp. 294–295 of {cite}`Hausdorff1914`).
 For the completeness of the space of closed bounded sets Engelking refers to a work of Hahn of
 1932, and for that of the space of compact sets and for the isometric map of
 {prf:ref}`prop-hausdorff-distance-functions` to works of Kuratowski of 1956 and 1948 (Problem
-4.5.23(c), (d) and (f) of {cite}`Engelking1989`). Gromov used the compactness of the space of
+4.5.23(c), (d), and (f) of {cite}`Engelking1989`). Gromov used the compactness of the space of
 compact subsets of a compact space in 1981 in the proof of the criterion of
 [](#sec-gromov-hausdorff) (§6, p. 65 of {cite}`Gromov1981`).
 

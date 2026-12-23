@@ -16,14 +16,14 @@ realised in an elementary extension
 Example~\ref{ex:types-natural-numbers}). The second part is on the type space
 (Definition~\ref{def:type-space}) and the subsets of it that are given by formulas
 (Propositions~\ref{prop:type-sets} and~\ref{prop:type-space-basis}). The space is compact,
-totally separated and a Baire space (Theorem~\ref{thm:type-space-compact}), and its closed
+totally separated, and a Baire space (Theorem~\ref{thm:type-space-compact}), and its closed
 and clopen subsets are described by sets of formulas and by single formulas
 (Proposition~\ref{prop:clopen-sets-type-space}). The last part treats isolated types
 (Definition~\ref{def:isolated-type} and Proposition~\ref{prop:isolated-types}) and deduces
 the omitting types theorem from the Baire property
 (Theorem~\ref{thm:omitting-types} and Remark~\ref{rem:omitting-types}).
 
-Throughout, $L$ is a first-order language, $T$ is an $L$-theory and $I$ is a set, with a
+Throughout, $L$ is a first-order language, $T$ is an $L$-theory, and $I$ is a set, with a
 family $(x_i)_{i\in I}$ of distinct variables. A \emph{formula in the variables
 $(x_i)_{i\in I}$} is an $L$-formula whose free variables are among the $x_i$. The set $I$
 may be infinite, but a formula contains only finitely many variables. For an $L$-structure
@@ -59,7 +59,7 @@ elements of $A$ as constants (Definition~\ref{def:language-expansion}).
 \begin{proposition}[Type of a tuple]\label{prop:type-of-tuple}
 \uses{def:complete-type}
 Let $T$ be an $L$-theory, $(x_i)_{i\in I}$ a family of distinct variables, $M$ a nonempty
-model of $T$ and $b\in M^I$. Let
+model of $T$, and $b\in M^I$. Let
 \[
 \mathrm{tp}^M(b)=\{\varphi:\varphi\text{ is a formula in the variables }(x_i)_{i\in I}
 \text{ and }M\models\varphi[b]\}.
@@ -209,7 +209,7 @@ $(c^p_i)_{i\in I}$, for every $p\in S$.
 \begin{corollary}[Types over a set of parameters]\label{cor:types-realised-elementary-extension}
 \uses{def:complete-type, def:elementary-map}
 \source{\cite[Proposition~4.1.3]{Marker2002}}
-Let $M$ be a nonempty $L$-structure, $A\subseteq M$ and $(x_i)_{i\in I}$ a family of distinct
+Let $M$ be a nonempty $L$-structure, $A\subseteq M$, and $(x_i)_{i\in I}$ a family of distinct
 variables.
 \begin{enumerate}
 \item If $h\colon M\to N$ is an elementary embedding, then $h$ is an elementary embedding of
@@ -225,7 +225,7 @@ variables.
 
 \begin{proof}
 \uses{cor:all-types-realised, thm:types-realised, prop:satisfaction-expansion}
-(1) Let $\varphi(x_1,\dots,x_n,y_1,\dots,y_m)$ be an $L$-formula, $\bar a\in A^n$ and
+(1) Let $\varphi(x_1,\dots,x_n,y_1,\dots,y_m)$ be an $L$-formula, $\bar a\in A^n$, and
 $\bar b\in M^m$. By Proposition~\ref{prop:satisfaction-expansion}(3), the $L(A)$-formula
 $\varphi(\bar a,\bar y)$ is satisfied by $\bar b$ in $M_A$ if and only if
 $M\models\varphi[\bar a,\bar b]$, and it is satisfied by $h(\bar b)$ in $(N,h|_A)$ if and only
@@ -284,7 +284,7 @@ Let $T$ be an $L$-theory, let $(x_i)_{i\in I}$ be a family of distinct variables
 $\varphi$ and $\psi$ be formulas and $\Phi$ a set of formulas in these variables.
 \begin{enumerate}
 \item $[\varphi\wedge\psi]=[\varphi]\cap[\psi]$,
-  $[\neg\varphi]=S_I(T)\setminus[\varphi]$ and $[\top]=S_I(T)$. If $\varphi\in T$, then
+  $[\neg\varphi]=S_I(T)\setminus[\varphi]$, and $[\top]=S_I(T)$. If $\varphi\in T$, then
   $[\varphi]=S_I(T)$.
 \item The set $\{p\in S_I(T):\Phi\subseteq p\}$ is empty if and only if the $L(c)$-theory
   $T\cup\Phi(c)$ is not satisfiable, that is, if and only if no nonempty model of $T$ realises
@@ -343,7 +343,7 @@ $[\varphi]$ is open by definition, and closed since its complement is $[\neg\var
 \source{\cite[Lemma~4.2.2 and Exercise~4.2.3]{TentZiegler2012};
   \cite[Lemma~4.1.8]{Marker2002}}
 Let $T$ be an $L$-theory and $I$ a set. The space $S_I(T)$ is compact. Any two distinct
-points $p$ and $q$ of it are separated by a set that is open and closed, contains $p$
+points $p$ and $q$ of it are separated by a set that is open and closed, contains $p$,
 and does not contain $q$; in particular $S_I(T)$ is a Hausdorff space. The space
 $S_I(T)$ is a Baire space.
 \end{theorem}
@@ -501,7 +501,7 @@ Proposition~\ref{prop:satisfaction-basic}(1) and
 Lemma~\ref{lem:renaming-bound-variables}(2), and
 $\mathrm{tp}^M(b')\in[\psi]\cap H_{\varphi,v}$.
 
-Let $k\in\mathbb{N}$, $n=n_k$ and $s=(s_1,\dots,s_n)\in\mathbb{N}^n$. For $\theta\in\Phi_k$ let
+Let $k\in\mathbb{N}$, $n=n_k$, and $s=(s_1,\dots,s_n)\in\mathbb{N}^n$. For $\theta\in\Phi_k$ let
 $\theta(z_s)$ be the formula obtained by substituting $z_{s_l}$ for $x_l$, $1\leq l\leq n$,
 and let
 \[

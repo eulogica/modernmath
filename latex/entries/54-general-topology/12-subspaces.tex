@@ -2,7 +2,7 @@
 
 A subset of a topological space carries the coarsest topology for which its inclusion
 is continuous, whose open sets are the traces of the open sets of the space
-(Definition~\ref{def:subspace}). Closed sets, neighbourhoods and closures in a
+(Definition~\ref{def:subspace}). Closed sets, neighbourhoods, and closures in a
 subspace are traced in the same way (Propositions~\ref{prop:subspaces}
 and~\ref{prop:subspace-closure}), and a map into a subspace is continuous if and only
 if it is continuous as a map into the whole space
@@ -87,7 +87,7 @@ in $A$ if and only if its closure in $A$, which is $A\cap\overline{B}$, is $A$.
 \begin{proposition}[Maps into and from subspaces]\label{prop:subspace-maps}
 \uses{def:subspace, def:continuous-map, def:relative-continuity, prop:initial-topologies}
 \source{\cite[Chapter~I, \S3, no.~2]{Bourbaki1989}; \cite[Section~2.1]{Engelking1989}}
-Let $X$, $Y$ and $Z$ be topological spaces, $A\subseteq X$ and $B\subseteq Y$.
+Let $X$, $Y$, and $Z$ be topological spaces, $A\subseteq X$, and $B\subseteq Y$.
 \begin{enumerate}
 \item The inclusion $\iota_A$ is continuous, and a map $g\colon Z\to A$ is continuous if
   and only if $\iota_A\circ g$ is continuous. In particular, if $f\colon Z\to X$ is
@@ -133,7 +133,7 @@ onto a subspace $L$ of $Y$ with the inclusion of $L$ (cf. Proposition~\ref{prop:
 \source{\cite[Chapter~I, \S2, no.~3, Example~1]{Bourbaki1989};
   \cite[Chapter~I, \S2, no.~3, Proposition~4]{Bourbaki1989};
   \cite[Section~2.1]{Engelking1989}}
-Let $X$, $Y$, $Z$ and $W$ be topological spaces and $f\colon X\to Y$ and
+Let $X$, $Y$, $Z$, and $W$ be topological spaces and $f\colon X\to Y$ and
 $g\colon Y\to Z$ maps.
 \begin{enumerate}
 \item The map $f$ is inducing if and only if for every $x\in X$ a set $V\subseteq X$ is
@@ -182,7 +182,7 @@ is a homeomorphism (Proposition~\ref{prop:homeomorphisms}).
 \begin{definition}[Locally closed set]\label{def:locally-closed}
 \uses{def:subspace, prop:subspaces, def:neighbourhood, prop:open-closed-sets}
 \source{\cite[Chapter~I, \S3, no.~3, Definition~2 and Proposition~5]{Bourbaki1989}}
-Let $X$ be a topological space, $L\subseteq X$ and $x\in X$. The set $L$ is
+Let $X$ be a topological space, $L\subseteq X$, and $x\in X$. The set $L$ is
 \emph{locally closed at} $x$ if there are a neighbourhood $V$ of $x$ and a closed set
 $F\subseteq X$ with $V\cap L=V\cap F$, that is, if $V\cap L$ is closed in the subspace
 $V$ (Proposition~\ref{prop:subspaces}). The set $L$ is \emph{locally closed} if it is
@@ -256,12 +256,12 @@ word ``inducing'' is that of Mathlib.
 
 The statements on this page are formalised in Mathlib. In the folder
 \texttt{Mathlib/Topology} they are in the files \texttt{Defs/Basic.lean},
-\texttt{Defs/Filter.lean}, \texttt{Defs/Induced.lean} and \texttt{Basic.lean} (by
-Johannes Hölzl, Mario Carneiro and Jeremy Avigad), \texttt{Constructions.lean} and
-\texttt{Maps/Basic.lean} (by Johannes Hölzl, Mario Carneiro and Patrick Massot),
+\texttt{Defs/Filter.lean}, \texttt{Defs/Induced.lean}, and \texttt{Basic.lean} (by
+Johannes Hölzl, Mario Carneiro, and Jeremy Avigad), \texttt{Constructions.lean} and
+\texttt{Maps/Basic.lean} (by Johannes Hölzl, Mario Carneiro, and Patrick Massot),
 \texttt{Order.lean} (by Johannes Hölzl and Mario Carneiro), \texttt{ContinuousOn.lean}
 (by Sébastien Gouëzel), \texttt{Homeomorph/Defs.lean} and \texttt{Homeomorph/Lemmas.lean}
-(by Johannes Hölzl, Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton)
+(by Johannes Hölzl, Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, and Reid Barton),
 and \texttt{LocallyClosed.lean} (by Andrew Yang and Anatole Dedecker).
 Mathlib describes a subspace as the subtype of a set, a type of its own whose
 elements are the points of the set, and its inclusion as the coercion

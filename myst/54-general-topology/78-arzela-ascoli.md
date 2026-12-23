@@ -7,15 +7,15 @@ bounded sets of maps ({prf:ref}`thm-totally-bounded-maps`). In the classical cas
 equicontinuous sequence of functions on a compact space has a uniformly convergent subsequence
 ({prf:ref}`cor-arzela-ascoli-sequences`).
 
-We use the notation $\mathcal{F}_{\mathfrak{S}}(X,Y)$, $C_{\mathfrak{S}}(X,Y)$ and $C_c(X,Y)$ of
+We use the notation $\mathcal{F}_{\mathfrak{S}}(X,Y)$, $C_{\mathfrak{S}}(X,Y)$, and $C_c(X,Y)$ of
 {prf:ref}`def-s-convergence`. For a set $H$ of maps $X\to Y$ and $x\in X$ we put $H(x)=\{u(x):u\in H\}$. Compact
-spaces, locally compact spaces and uniform spaces need not be Hausdorff spaces. In a uniform space, a set is contained
+spaces, locally compact spaces, and uniform spaces need not be Hausdorff spaces. In a uniform space, a set is contained
 in a compact set if and only if its closure is compact ({prf:ref}`prop-compact-sets-r1`).
 
 :::{prf:theorem} Totally bounded sets of maps
 :label: thm-totally-bounded-maps
 
-Let $X$ be a topological space, $\mathfrak{S}$ a covering of $X$ by compact sets, $Y$ a uniform space and $H$ a set of
+Let $X$ be a topological space, $\mathfrak{S}$ a covering of $X$ by compact sets, $Y$ a uniform space, and $H$ a set of
 maps $X\to Y$ whose restrictions to the sets of $\mathfrak{S}$ are continuous. Then $H$ is totally bounded in
 $\mathcal{F}_{\mathfrak{S}}(X,Y)$ if and only if $H$ is equicontinuous on every $A\in\mathfrak{S}$ and $H(x)$ is
 totally bounded for every $x\in X$.
@@ -29,7 +29,7 @@ $W$ a symmetric entourage with $W\circ W\circ W\subseteq V$. There are $u_1,\dot
 $u\in H$ there is $k$ with $(u_k,u)\in W(A,W)$ ({prf:ref}`prop-totally-bounded-uniform`). As the restrictions of
 $u_1,\dots,u_n$ to $A$ are continuous, $a$ has a neighbourhood $U$ in $A$ with $(u_k(a),u_k(y))\in W$ for all $y\in U$
 and all $k$. Let $u\in H$ and $y\in U$, and choose $k$ with $(u_k,u)\in W(A,W)$. The pairs $(u(a),u_k(a))$,
-$(u_k(a),u_k(y))$ and $(u_k(y),u(y))$ belong to $W$, so $(u(a),u(y))\in V$. Hence $H$ is equicontinuous on $A$.
+$(u_k(a),u_k(y))$, and $(u_k(y),u(y))$ belong to $W$, so $(u(a),u(y))\in V$. Hence $H$ is equicontinuous on $A$.
 
 Conversely, let $H$ be equicontinuous on every $A\in\mathfrak{S}$, and let all sets $H(x)$ be totally bounded. The
 uniformity of pointwise convergence is the product uniformity ({prf:ref}`prop-s-convergence`(5)), so $H$ is
@@ -102,7 +102,7 @@ $K$ are neighbourhoods of $x$ in $X$, $H$ is equicontinuous at $x$. The converse
 1. Let $X$ be a compact space and $(f_n)$ an equicontinuous sequence of functions $X\to\mathbb{C}$ such that the set
    $\{f_n(x):n\in\mathbb{N}\}$ is bounded for every $x\in X$. Then there is $M$ with $|f_n(x)|\le M$ for all $n$ and all
    $x\in X$, and $(f_n)$ has a uniformly convergent subsequence.
-1. Let $X$ be a compact space, $Y$ a pseudometric space and $H\subseteq C(X,Y)$ a set such that every sequence in $H$
+1. Let $X$ be a compact space, $Y$ a pseudometric space, and $H\subseteq C(X,Y)$ a set such that every sequence in $H$
    has a uniformly convergent subsequence. Then $H$ is equicontinuous, and $H(x)$ is contained in a compact subset of $Y$
    for every $x\in X$.
 
@@ -166,7 +166,7 @@ $k$-spaces, for which Kelley proved it in 1955 (notes to Section 8.2 of {cite}`E
 Chapter 7, Theorem 18 of {cite}`Kelley1975`).
 
 The text follows Bourbaki (Chapter X, §2, no. 5 of {cite}`Bourbaki1989b`). There
-{prf:ref}`thm-totally-bounded-maps` is the main form of the theorem. Bourbaki, Kelley and
+{prf:ref}`thm-totally-bounded-maps` is the main form of the theorem. Bourbaki, Kelley, and
 Engelking assume that $Y$ is a Hausdorff space in the statements on compact sets.
 {prf:ref}`cor-arzela-ascoli-sequences`(2) is the form that Rudin gives for complex functions on a
 compact metric space (Theorem 7.25 of {cite}`Rudin1976`).
@@ -174,6 +174,6 @@ compact metric space (Theorem 7.25 of {cite}`Rudin1976`).
 % formalisation-note
 
 The theorem is formalised in Mathlib, in the files `UniformSpace/Ascoli.lean` (by Anatole Dedecker) and
-`ContinuousMap/Bounded/ArzelaAscoli.lean` (by Sébastien Gouëzel, Mario Carneiro, Yury Kudryashov and Heather Macbeth) of the
+`ContinuousMap/Bounded/ArzelaAscoli.lean` (by Sébastien Gouëzel, Mario Carneiro, Yury Kudryashov, and Heather Macbeth) of the
 folder `Topology`. {prf:ref}`thm-totally-bounded-maps` and the necessity of the conditions in {prf:ref}`thm-arzela-ascoli` are
 not in these files.

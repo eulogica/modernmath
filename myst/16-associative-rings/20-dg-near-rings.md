@@ -108,7 +108,7 @@ are called
 *invariantly simple*), $A(\Gamma)=M_0(\Gamma)$ if and only if $\Gamma$ is
 characteristically simple, and $I(\Gamma)=M_0(\Gamma)$ if and only if
 $\Gamma$ is simple; equivalently, every map $\Gamma\to\Gamma$ fixing $o$
-is a sum of endomorphisms, automorphisms or inner automorphisms and their
+is a sum of endomorphisms, automorphisms, or inner automorphisms and their
 negatives, respectively. Every distributive near-ring
 embeds in some $E(\Gamma)$.
 :::
@@ -130,7 +130,7 @@ the ideals {cite:p}`Froehlich1958a`, and the second the representations
 third paper of 1958 proves that for a finite simple non-abelian group $\Gamma$ the inner
 automorphisms generate all of $M_0(\Gamma)$ {cite:p}`Froehlich1958b`. The three criteria for
 finite groups in {prf:ref}`rem-dg-history` are generalisations, by Pilz, of results of Fröhlich,
-M. Johnson and Maxson (Section 7c of {cite}`Pilz1983`). That every distributive near-ring embeds
+M. Johnson, and Maxson (Section 7c of {cite}`Pilz1983`). That every distributive near-ring embeds
 in some $E(\Gamma)$ is a result of Heatherly (Remark 1.90 of {cite}`Pilz1983`).
 
 Fröhlich saw that {prf:ref}`thm-frohlich-ideals` needs a hypothesis on the $N$-group. A result

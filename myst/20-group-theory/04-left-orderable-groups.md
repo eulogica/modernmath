@@ -37,7 +37,7 @@ $gf\prec hf$. Since $1<g$ if and only if $g^{-1}<1$, the positive cones agree.
 :label: thm-left-cone
 
 A group $G$ is left-orderable if and only if it has a subset $P$ such that
-$PP\subseteq P$ and every $g\in G$ satisfies exactly one of $g=1$, $g\in P$
+$PP\subseteq P$ and every $g\in G$ satisfies exactly one of $g=1$, $g\in P$,
 and $g^{-1}\in P$. The left order is then $g<h$ if and only if $g^{-1}h\in P$,
 and $P=\{g : 1<g\}$ is its *positive cone*. The order is a bi-order if and only if
 moreover $gPg^{-1}\subseteq P$ for all $g\in G$.
@@ -139,13 +139,13 @@ group is torsion-free (Section 2 of {cite}`Conrad1959`). Conditions of the kind 
 2.1 of {cite}`Conrad1959`). The same paper shows that every group of order-preserving
 permutations of a totally ordered set can be right-ordered, and that every right-ordered group
 is isomorphic to such a group (Section 5 of {cite}`Conrad1959`). Botto Mura and Rhemtulla credit
-this characterisation to Cohn, to Conrad and to Zaĭtseva (Theorem 7.1.2 of
+this characterisation to Cohn, to Conrad, and to Zaĭtseva (Theorem 7.1.2 of
 {cite}`BottoMuraRhemtulla1977`).
 
 Hölder described the Archimedean ordered groups in 1901 {cite:p}`Hoelder1901`. That an
 Archimedean order which is invariant on one side is a bi-order,
 {prf:ref}`lem-archimedean-left-bi`, is due to Conrad {cite:p}`Conrad1959`; Clay and Rolfsen
-(Lemma 2.2 of {cite}`ClayRolfsen2016`), Glass (Corollary 4.1.3 of {cite}`Glass1999`) and Botto
+(Lemma 2.2 of {cite}`ClayRolfsen2016`), Glass (Corollary 4.1.3 of {cite}`Glass1999`), and Botto
 Mura and Rhemtulla (Theorem 7.2.1 of {cite}`BottoMuraRhemtulla1977`) all give this credit. The
 group $\widetilde{\mathrm{PSL}}(2,\mathbb{R})$ of {prf:ref}`ex-psl2-tilde` served Bergman in
 1991 as an example of a right-orderable group that is not locally indicable

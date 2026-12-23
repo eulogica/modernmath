@@ -82,7 +82,7 @@ is a sequential space.
 :::
 
 :::{prf:proof}
-Let $X$ be first countable, $A\subseteq X$ and $x\in\overline{A}$. By
+Let $X$ be first countable, $A\subseteq X$, and $x\in\overline{A}$. By
 {prf:ref}`prop-first-countable`, $x$ has a fundamental system of neighbourhoods
 $V_0\supseteq V_1\supseteq\cdots$. Every $V_n$ meets $A$
 ({prf:ref}`prop-closure`); choose $x_n\in V_n\cap A$. Every neighbourhood of $x$
@@ -97,7 +97,7 @@ so $A$ is closed ({prf:ref}`prop-closure`).
 :::{prf:proposition} Fréchet–Urysohn spaces
 :label: prop-frechet-urysohn
 
-Let $X$ be a Fréchet–Urysohn space, $A\subseteq X$ and $x\in X$.
+Let $X$ be a Fréchet–Urysohn space, $A\subseteq X$, and $x\in X$.
 
 1. The point $x$ belongs to $\overline{A}$ if and only if some sequence of points of
    $A$ converges to $x$; that is, $[A]_{\mathrm{seq}}=\overline{A}$.
@@ -139,7 +139,7 @@ inclusion of a subspace is an embedding, hence inducing ({prf:ref}`prop-embeddin
 1. Let $X$ be a sequential space. A subset of $X$ is closed if and only if it is
    sequentially closed, and a map $f\colon X\to Y$ to a topological space is continuous
    if and only if it is sequentially continuous.
-1. Let $X$ be a sequential space, $S$ a set and $f\colon X\to S$ a map. Then $S$ with
+1. Let $X$ be a sequential space, $S$ a set, and $f\colon X\to S$ a map. Then $S$ with
    the topology coinduced by $f$ is a sequential space. In particular, if
    $f\colon X\to Y$ is a quotient map of topological spaces, then $Y$ is a sequential
    space,
@@ -228,7 +228,7 @@ finitely many $x_{j_n}$ lie in $V$ and $n_k\geq k$.
 The study of abstract spaces began with sequences. In 1906 Fréchet considered sets on which
 certain sequences have a limit, subject to the two conditions that a constant sequence converge
 to its value and that every subsequence of a convergent sequence have the same limit; closed
-sets, derived sets and continuity are defined there by sequences {cite:p}`Frechet1906`. Urysohn
+sets, derived sets, and continuity are defined there by sequences {cite:p}`Frechet1906`. Urysohn
 showed, in a note written in 1922 or 1923 and published in 1926, which convergences can be
 recovered from the derived sets that they define: those for which a sequence converges to a
 point as soon as each of its subsequences has a subsequence converging to the point
@@ -261,5 +261,5 @@ the one used in Mathlib.
 
 The statements are formalised in Mathlib, in the files
 `Topology/Defs/Sequences.lean` and `Topology/Sequences.lean`, by
-Jan-David Salchow, Patrick Massot and Yury Kudryashov, and, for subsequences, in
+Jan-David Salchow, Patrick Massot, and Yury Kudryashov, and, for subsequences, in
 `Topology/Bases.lean`, by Johannes Hölzl and Mario Carneiro.

@@ -139,7 +139,7 @@ def:fredholm-operator:
       vector spaces over a nontrivially normed field. Besides a
       finite-dimensional kernel and a range of finite codimension
       (Submodule.CoFG), it requires strictness (openness onto the range), closed
-      range and complemented kernel. For real or complex Banach spaces these
+      range, and complemented kernel. For real or complex Banach spaces these
       follow from Proposition~\ref{prop:fredholm-closed-range} and the open
       mapping theorem; Mathlib does not prove this, Tau Ceti does (next link).
       LinearMap.index is the dimension of the kernel minus that of the cokernel,
@@ -191,7 +191,7 @@ thm:fredholm-characterisations:
   - decl: ContinuousLinearMap.isFredholm_tfae
     match: partial
     note: >-
-      The equivalence of (1), (2) and (3) between Hausdorff topological vector
+      The equivalence of (1), (2), and (3) between Hausdorff topological vector
       spaces over a complete nontrivially normed field, with Mathlib's definition
       of a Fredholm operator and quasi-inverses modulo linear maps with
       noetherian range, which over a field are the maps of finite rank; a fourth
@@ -398,7 +398,7 @@ lem:hilbert-adjoint-existence:
     note: >-
       For complete inner product spaces E and F over RCLike 𝕜. The adjoint A† is
       constructed as a conjugate-linear isometric equivalence of E →L[𝕜] F onto
-      F →L[𝕜] E, which gives existence, linearity and the bound. adjoint_inner_right
+      F →L[𝕜] E, which gives existence, linearity, and the bound. adjoint_inner_right
       is ⟪x, A† y⟫ = ⟪A x, y⟫ in Mathlib's notation, that is,
       ⟨A†y, x⟩ = ⟨y, Ax⟩, the complex conjugate of the identity of the page, and
       eq_adjoint_iff is the characterisation (with the operators in the other
@@ -424,7 +424,7 @@ prop:hilbert-adjoint:
     note: >-
       For complete inner product spaces over RCLike 𝕜. Items (1) and (2): adjoint
       is a LinearIsometryEquiv for the conjugation (≃ₗᵢ⋆[𝕜]), so it is additive,
-      conjugate homogeneous, isometric and onto; adjoint_adjoint, adjoint_comp and
+      conjugate homogeneous, isometric, and onto; adjoint_adjoint, adjoint_comp, and
       adjoint_id give the other formulas. Item (3): norm_adjoint_comp_self,
       ‖A† ∘L A‖ = ‖A‖ * ‖A‖, and adjoint_comp_self_eq_zero_iff. Item (4):
       orthogonal_range is (range T)ᗮ = ker T† and orthogonal_ker is
@@ -462,8 +462,8 @@ prop:bh-cstar-algebra:
       for complete E (instCompleteSpace, stated for the topology of uniform convergence on
       bounded sets, which is that of the operator norm), the involution (star_eq_adjoint), which
       is a conjugate linear isometric equivalence (adjoint), its algebra (adjoint_comp,
-      adjoint_adjoint, adjoint_id) and the C* identity ‖T*T‖ = ‖T‖² (norm_adjoint_comp_self).
-      That E →L[𝕜] E is a StarRing, a CStarRing and, for 𝕜 = ℂ and complete E, a CStarAlgebra
+      adjoint_adjoint, adjoint_id), and the C* identity ‖T*T‖ = ‖T‖² (norm_adjoint_comp_self).
+      That E →L[𝕜] E is a StarRing, a CStarRing, and, for 𝕜 = ℂ and complete E, a CStarAlgebra
       are instances without a name, in Mathlib/Analysis/InnerProductSpace/Adjoint.lean and
       Mathlib/Analysis/CStarAlgebra/ContinuousLinearMap.lean, which cannot be linked here.
     checked: 2026-12-23
@@ -502,7 +502,7 @@ prop:adjoint-finite-dimensional:
       conjugate transpose; toMatrixOrthonormal is the star algebra equivalence with
       the square matrices, with entries ⟪v i, f (v j)⟫ = ⟨f v_j, v_i⟩. Item (3):
       orthogonal_ker ((ker A)ᗮ = range A†), orthogonal_range, range_adjoint_comp_self,
-      range_self_comp_adjoint and finrank_range_adjoint.
+      range_self_comp_adjoint, and finrank_range_adjoint.
     checked: 2026-12-17
 
 def:self-adjoint-operator:
@@ -511,7 +511,7 @@ def:self-adjoint-operator:
     note: >-
       IsSymmetric T says ⟪T x, y⟫ = ⟪x, T y⟫, for linear maps of an inner product
       space over RCLike 𝕜 that need not be complete. IsSelfAdjoint, IsStarNormal,
-      unitary (the submonoid of elements u with star u * u = u * star u = 1) and
+      unitary (the submonoid of elements u with star u * u = u * star u = 1), and
       IsStarProjection (idempotent and self-adjoint) are the general notions for
       star rings, applied to E →L[𝕜] E, whose star is the adjoint
       (ContinuousLinearMap.star_eq_adjoint). Isometries are linear isometries
@@ -884,7 +884,7 @@ prop:extension-order:
       and orderBot, whose ⊥ is the zero map on the submodule ⊥. Item (3):
       f.sup g h takes a proof h that f and g agree where both are defined; its
       domain is f.domain ⊔ g.domain (domain_sup), sup_apply gives its values,
-      and left_le_sup, right_le_sup and sup_le say that it is the least upper
+      and left_le_sup, right_le_sup, and sup_le say that it is the least upper
       bound. Its map is chosen with Classical.choose, which does not matter, as
       it is unique; the uniqueness of a common extension with this domain
       follows from sup_le and eq_of_le_of_domain_eq. Item (4):
@@ -903,7 +903,7 @@ def:partially-defined-inverse:
     note: >-
       LinearPMap.inverse f is defined for every f, as Submodule.toLinearPMap of the image of
       f.graph under the swap E × F → F × E; its domain is always the range of f
-      (inverse_domain). For injective f, stated as f.ker = ⊥, inverse_graph, inverse_range and
+      (inverse_domain). For injective f, stated as f.ker = ⊥, inverse_graph, inverse_range, and
       inverse_apply_eq give the description here. That the inverse is injective is not stated in
       Mathlib; it follows from inverse_domain and inverse_apply_eq. When f is not injective, the
       swapped graph is not a graph and the inverse is the zero map on the range of f, a
@@ -944,7 +944,7 @@ prop:operator-closure:
       closure in a metric space (mem_closure_iff_seq_limit, for Fréchet–Urysohn
       spaces, which metric spaces are). Item (2) is IsClosed.isClosable, and the closure
       of a closed f is f by IsClosed.submodule_topologicalClosure_eq,
-      graph_closure_eq_closure_graph and eq_of_eq_graph. Item (3) is le_closure
+      graph_closure_eq_closure_graph, and eq_of_eq_graph. Item (3) is le_closure
       and IsClosable.closure_isClosed (with closureIsClosable); the minimality,
       which the module docstring of the file states for LinearPMap.closure but
       no theorem does,
@@ -1078,7 +1078,7 @@ prop:symmetric-operators:
       IsClosable.closure_mono gives T.closure ≤ T†.closure, which is T†: the
       closure of the closed operator T† is T† by IsClosed.isClosable,
       IsClosed.submodule_topologicalClosure_eq,
-      IsClosable.graph_closure_eq_closure_graph and eq_of_eq_graph, as in
+      IsClosable.graph_closure_eq_closure_graph, and eq_of_eq_graph, as in
       Proposition~\ref{prop:operator-closure}(2). Item (3) follows from (1), as
       IsSelfAdjoint T is T† = T (isSelfAdjoint_def).
     checked: 2026-12-17

@@ -1,7 +1,7 @@
 \section{Locally compact groups}\label{sec:locally-compact-groups}
 
 Locally compact groups are the Hausdorff groups with a compact neighbourhood
-of the identity. They are stable under closed subgroups, quotients and finite
+of the identity. They are stable under closed subgroups, quotients, and finite
 products, they are complete, an open mapping theorem holds for them, and they
 carry Haar measures, unique up to a constant: on every locally compact group
 there is a non-zero translation-invariant integral of the continuous functions
@@ -45,7 +45,7 @@ Let $G$ be a topological group and $C,K$ closed subsets of $G$.
 \source{\cite[Remark~8.2.4]{AussenhoferDikranjanGiordanoBruno2022};
   \cite[Lemma~8.2.5]{AussenhoferDikranjanGiordanoBruno2022};
   \cite[Chapter~III, \S4, no.~6, Proposition~13]{Bourbaki1989};
-  \cite[Lemma~8.3.2, Corollary~8.3.3 and the proof of Theorem~12.2.9]{AussenhoferDikranjanGiordanoBruno2022};
+  \cite[Lemma~8.3.2, Corollary~8.3.3, and the proof of Theorem~12.2.9]{AussenhoferDikranjanGiordanoBruno2022};
   \cite[Examples~8.1.5 and~8.1.6]{AussenhoferDikranjanGiordanoBruno2022}}
 Let $G$ be a locally compact group.
 \begin{enumerate}
@@ -104,7 +104,7 @@ Let $G$ be a topological group.
 \item If some point of $G$ has a compact neighbourhood, then every
   neighbourhood of every point of $G$ contains a compact neighbourhood of that
   point.
-\item Let $X$ be a $T_1$ space, $0$ a point of $X$ and $f\colon G\to X$ a
+\item Let $X$ be a $T_1$ space, $0$ a point of $X$, and $f\colon G\to X$ a
   continuous map such that $\{x\in G:f(x)\neq0\}$ is contained in a compact
   subset of $G$; for instance, $f$ may be a continuous function with compact
   support. Then either $f(x)=0$ for every $x\in G$, or every neighbourhood of
@@ -116,7 +116,7 @@ Let $G$ be a topological group.
 \end{proposition}
 
 \begin{proof}
-(i) Let $K$ be a compact neighbourhood of $x\in G$, let $y\in G$ and let $U$
+(i) Let $K$ be a compact neighbourhood of $x\in G$, let $y\in G$, and let $U$
 be a neighbourhood of $y$. The set $yx^{-1}K$ is compact and a neighbourhood of
 $y$, since left translations are homeomorphisms
 (Proposition~\ref{prop:translations}). As $G$ is regular
@@ -204,7 +204,7 @@ is a left Haar integral on $G$.
 \begin{proof}
 \source{\cite[Section~2.6, formula~(2.45) and Proposition~2.48]{Folland1995}}
 By Proposition~\ref{prop:short-exact-sequence-quotient} we may assume that $A$
-is a closed normal subgroup of $G$, $\varphi$ the inclusion, $C=G/A$ and $\psi$
+is a closed normal subgroup of $G$, $\varphi$ the inclusion, $C=G/A$, and $\psi$
 the canonical projection. If $\psi(g)=\psi(g')$, then $g'=gb$ with $b\in A$, and
 $\int_Af(gba)\,d\alpha(a)=\int_Af(ga)\,d\alpha(a)$, since $\alpha$ is left
 invariant. The function $f_C$ is continuous, its support is contained in the
@@ -238,11 +238,11 @@ quotient.
 
 \begin{theorem}[Sets of positive Haar measure]\label{thm:positive-haar-measure}
 \uses{def:locally-compact-group, thm:haar-integral}
-\source{\cite[(11.11), (11.17)(i), (11.20), (11.22) and (15.8)]{HewittRoss1979};
+\source{\cite[(11.11), (11.17)(i), (11.20), (11.22), and (15.8)]{HewittRoss1979};
   \cite[(20.17)]{HewittRoss1979};
   \cite[the footnote to the proof of (20.17)]{HewittRoss1979}}
 Let $G$ be a locally compact group, $I$ a left Haar integral on $G$
-(Theorem~\ref{thm:haar-integral}) and $\lambda$ the left Haar measure that $I$
+(Theorem~\ref{thm:haar-integral}), and $\lambda$ the left Haar measure that $I$
 defines on the Borel sets of $G$: for every open set $U\subseteq G$,
 \[
 \lambda(U)=\sup\{I(f):f\in C_0(G),\ 0\leq f\leq\mathbf{1}_U\},
@@ -286,7 +286,7 @@ the points of two measurable sets of positive measure contain a whole interval \
 locally compact groups is credited to Weil in the book of Hewitt and Ross, from which the statement and the
 counterexample are taken \cite[Notes to Section~20]{HewittRoss1979}.
 
-The text follows mainly Chapters~8 and~12 of the book of Außenhofer, Dikranjan and Giordano Bruno
+The text follows mainly Chapters~8 and~12 of the book of Außenhofer, Dikranjan, and Giordano Bruno
 \cite{AussenhoferDikranjanGiordanoBruno2022}, where the Haar integral is constructed for abelian groups and Hewitt and Ross
 are cited for the general case. The general results on quotients by compact subgroups come from the treatise
 of Bourbaki \cite{Bourbaki1989}, and the integral of an extension from that of Folland \cite{Folland1995}.
@@ -298,7 +298,7 @@ The statements on translates of compact sets and on compact neighbourhoods
 and~\ref{prop:one-compact-neighbourhood}) are formalised in Mathlib, in the files
 \texttt{Mathlib/Topology/Algebra/Group/Basic.lean} and
 \texttt{Mathlib/Topology/Algebra/Group/Pointwise.lean} (Johannes Hölzl, Mario
-Carneiro and Patrick Massot). For the integral of
+Carneiro, and Patrick Massot). For the integral of
 Proposition~\ref{prop:haar-integral-extension}, see
 \texttt{Mathlib/MeasureTheory/Measure/Haar/Extension.lean} (Thomas Browning).
 The Haar measures of Mathlib are in the files

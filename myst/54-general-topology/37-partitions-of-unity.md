@@ -58,7 +58,7 @@ open and $h_i$ is continuous on $U_i$, then $h_i$ is continuous at every point o
 :::{prf:theorem} Partitions of unity on normal spaces
 :label: thm-partition-of-unity-normal
 
-Let $X$ be a normal space, $F\subseteq X$ a closed set and $(U_i)_{i\in I}$ a family of open sets with
+Let $X$ be a normal space, $F\subseteq X$ a closed set, and $(U_i)_{i\in I}$ a family of open sets with
 $F\subseteq\bigcup_{i\in I}U_i$.
 
 1. If the family $(U_i)_{i\in I}$ is locally finite, there is a partition of unity
@@ -93,7 +93,7 @@ subordinate to $(U_i)$. A paracompact Hausdorff space is normal ({prf:ref}`thm-p
 :::{prf:theorem} Partitions of unity on locally compact spaces
 :label: thm-partition-of-unity-locally-compact
 
-Let $X$ be a locally compact Hausdorff space, $K\subseteq X$ a compact set and $(U_i)_{i\in I}$ a finite, or more generally a locally
+Let $X$ be a locally compact Hausdorff space, $K\subseteq X$ a compact set, and $(U_i)_{i\in I}$ a finite, or more generally a locally
 finite, family of open sets with $K\subseteq\bigcup_{i\in I}U_i$. Then there is a partition of unity $(f_i)_{i\in I}$ on $K$ in $X$ that
 is subordinate to $(U_i)_{i\in I}$ such that every $f_i$ has compact support. In particular, if $U_1,\dots,U_n$ are open sets with
 $K\subseteq U_1\cup\dots\cup U_n$, there are continuous functions $f_1,\dots,f_n\colon X\to[0,1]$ with compact support such that
@@ -134,7 +134,7 @@ partitions of unity on paracompact spaces seemed to be known; the converse is th
 
 The theorem of Michael is Theorem 5.1.9 of {cite}`Engelking1989`, and the statement for locally
 finite covers of normal spaces is a problem in Kelley's book (Chapter 5, Problem W of
-{cite}`Kelley1975`); see also Problem 20C of {cite}`Willard1970`. For Michael, Kelley and
+{cite}`Kelley1975`); see also Problem 20C of {cite}`Willard1970`. For Michael, Kelley, and
 Engelking the functions have sum $1$ on the whole space, and a partition of unity is subordinate
 to a cover if each function vanishes outside some set of the cover. The text works with
 partitions of unity on a closed set and with supports, and the proof of

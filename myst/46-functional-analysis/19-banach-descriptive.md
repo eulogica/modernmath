@@ -219,7 +219,7 @@ from this work, and the note of 1993 already contains the second one and the fac
 isomorphism relation is analytic and not Borel. The text on these subjects follows the lecture
 notes of Dodos {cite:p}`Dodos2010`.
 
-Ferenczi, Louveau and Rosendal proved {prf:ref}`thm-flr-complete` in 2009, which solved a
+Ferenczi, Louveau, and Rosendal proved {prf:ref}`thm-flr-complete` in 2009, which solved a
 problem of Godefroy {cite:p}`FerencziLouveauRosendal2009`; the proof uses the amalgamation
 technique of Argyros and Dodos. Melleray proved {prf:ref}`thm-melleray-isometry` in 2007
 {cite:p}`Melleray2007`, using results of Mayer-Wolf {cite:p}`MayerWolf1981` and of Weaver

@@ -4,7 +4,7 @@ Barrelled spaces are the locally convex spaces in which the uniform boundedness 
 holds: every pointwise bounded family of continuous linear maps on them is equicontinuous. Baire
 spaces, and so Banach and Fr\'echet spaces, are barrelled. Spaces of continuous linear maps
 carry the topologies of uniform convergence on families of bounded sets, among them the
-topologies of pointwise, compact and bounded convergence; on spaces with the Heine--Borel
+topologies of pointwise, compact, and bounded convergence; on spaces with the Heine--Borel
 property the last two agree. For Banach spaces the Banach--Steinhaus theorem below is
 Theorem~\ref{thm:uniform-boundedness}.
 
@@ -20,7 +20,7 @@ Proposition~\ref{prop:barrels}); the theorem that Baire spaces are barrelled
 (Corollary~\ref{cor:barrelled-pointwise-limit}); the topologies of uniform convergence on spaces
 of operators (Definition~\ref{def:s-topology} and Proposition~\ref{prop:s-topology}); and the
 Heine--Borel property and Montel spaces (Definition~\ref{def:montel-space} and
-Propositions~\ref{prop:heine-borel-normed}, \ref{prop:heine-borel-permanence}
+Propositions~\ref{prop:heine-borel-normed}, \ref{prop:heine-borel-permanence},
 and~\ref{prop:montel-compact-convergence}).
 
 \begin{definition}[Barrels and barrelled spaces]\label{def:barrelled-space}
@@ -139,8 +139,8 @@ $\mathfrak{S}$ are contained in a third. For $A\in\mathfrak{S}$ and a neighbourh
 $G$, let $N(A,V)=\{T\in L(E,G):T(A)\subseteq V\}$. The \emph{topology of uniform
 convergence} on $\mathfrak{S}$ is the topology on $L(E,G)$ in which a set $\mathcal{O}$ is open if and only if
 for every $T_0\in\mathcal{O}$ there are $A\in\mathfrak{S}$ and $V$ with
-$T_0+N(A,V)\subseteq\mathcal{O}$. For the families of finite subsets, of compact subsets and of
-bounded subsets of $E$ it is the topology of \emph{pointwise}, of \emph{compact} and of
+$T_0+N(A,V)\subseteq\mathcal{O}$. For the families of finite subsets, of compact subsets, and of
+bounded subsets of $E$ it is the topology of \emph{pointwise}, of \emph{compact}, and of
 \emph{bounded convergence}; the space $E^*$ with the topology of bounded convergence is the
 \emph{strong dual} of $E$. The topology of uniform convergence on
 $\mathfrak{S}$ is also called the $\mathfrak{S}$-topology, and pointwise convergence is also
@@ -283,7 +283,7 @@ in which $0$ has a bounded neighbourhood is finite-dimensional \cite[Theorem~1.2
 
 The text follows the books of Osborne \cite{Osborne2014} and Bourbaki \cite{Bourbaki1987TVS} for
 barrelled spaces and topologies on spaces of operators, with statements also from those of K\"othe
-\cite{Koethe1969}, Meise and Vogt \cite{MeiseVogt1997}, Tr\`eves \cite{Treves1967} and Rudin
+\cite{Koethe1969}, Meise and Vogt \cite{MeiseVogt1997}, Tr\`eves \cite{Treves1967}, and Rudin
 \cite{Rudin1991}. Most of these authors assume that the spaces are locally convex or Hausdorff where the
 statements here do not. Bourbaki adds to Corollary~\ref{cor:barrelled-pointwise-limit} that the
 convergence is uniform on totally bounded sets \cite[Chapter~III, \S4, no.~2]{Bourbaki1987TVS}.
@@ -294,8 +294,8 @@ The formalisation links on this page point to Mathlib, including the files
 \texttt{Barrelled.lean} and \texttt{StrongTopology.lean} (by Anatole Dedecker) and
 \texttt{Montel.lean} (by Moritz Doll) of the directory \texttt{Mathlib/Analysis/LocallyConvex},
 and \texttt{UniformConvergenceCLM.lean} and \texttt{ContinuousLinearMap.lean} (by Anatole
-Dedecker and Yury Kudryashov), \texttt{PointwiseConvergenceCLM.lean} (by Moritz Doll) and
-\texttt{CompactConvergenceCLM.lean} (by Anatole Dedecker, Yury Kudryashov and Moritz Doll) of the
+Dedecker and Yury Kudryashov), \texttt{PointwiseConvergenceCLM.lean} (by Moritz Doll), and
+\texttt{CompactConvergenceCLM.lean} (by Anatole Dedecker, Yury Kudryashov, and Moritz Doll) of the
 directory \texttt{Mathlib/Topology/Algebra/Module/Spaces}; and to the file \texttt{Montel.lean}
 of the directory \texttt{TauCeti/Analysis/LocallyConvex} of Tau Ceti. Mathlib defines barrelled
 spaces by lower semicontinuous seminorms, over any non-trivially normed field, and does not

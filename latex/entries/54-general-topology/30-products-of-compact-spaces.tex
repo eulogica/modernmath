@@ -14,7 +14,7 @@ spaces.
 \begin{theorem}[Tube lemma]\label{thm:tube-lemma}
 \uses{def:compact-space, def:product-topology, def:neighbourhood}
 \source{\cite[Chapter~5, Theorem~12]{Kelley1975}; \cite[Theorem~3.2.10]{Engelking1989}}
-Let $X$ and $Y$ be topological spaces, $A\subseteq X$ and $B\subseteq Y$ compact sets and
+Let $X$ and $Y$ be topological spaces, $A\subseteq X$ and $B\subseteq Y$ compact sets, and
 $W\subseteq X\times Y$ a neighbourhood of $A\times B$. Then there are open sets $U\supseteq A$
 of $X$ and $V\supseteq B$ of $Y$ with $U\times V\subseteq W$. In particular,
 if $W$ is a neighbourhood of $\{x\}\times B$ for a point $x\in X$, there is a neighbourhood $U$
@@ -26,7 +26,7 @@ of $x$ with $U\times B\subseteq W$.
 Let $x\in A$. For every $y\in B$ there are open sets $P_y\ni x$ and $Q_y\ni y$ with
 $P_y\times Q_y\subseteq W$ (Proposition~\ref{prop:product-topology}). Since $B$ is compact, there
 is a finite set $E\subseteq B$ with $B\subseteq\bigcup_{y\in E}Q_y$. The sets
-$U_x=\bigcap_{y\in E}P_y$ and $V_x=\bigcup_{y\in E}Q_y$ are open, $x\in U_x$, $B\subseteq V_x$
+$U_x=\bigcap_{y\in E}P_y$ and $V_x=\bigcup_{y\in E}Q_y$ are open, $x\in U_x$, $B\subseteq V_x$,
 and $U_x\times V_x\subseteq W$. Since $A$ is compact, there is a finite set $D\subseteq A$ with
 $A\subseteq\bigcup_{x\in D}U_x$. Put $U=\bigcup_{x\in D}U_x$ and $V=\bigcap_{x\in D}V_x$. These
 sets are open, they contain $A$ and $B$, and $U\times V\subseteq W$. The last assertion is the
@@ -66,7 +66,7 @@ compact by Proposition~\ref{prop:compact-sets}, since the projections are contin
 \begin{proposition}[Compact subsets of products]\label{prop:compact-sets-in-products}
 \uses{def:compact-space, def:product-topology}
 \source{\cite[Chapter~I, \S9, no.~5, Corollary to Theorem~3]{Bourbaki1989}}
-Let $X$, $Y$ and $(X_i)_{i\in I}$ be topological spaces.
+Let $X$, $Y$, and $(X_i)_{i\in I}$ be topological spaces.
 \begin{enumerate}
 \item If $A\subseteq X$ and $B\subseteq Y$ are compact, then $A\times B$ is a compact subset of
   $X\times Y$. The space $X\times Y$ is compact if and only if $X$ or $Y$ is empty or both $X$
@@ -145,7 +145,7 @@ Proposition~\ref{prop:cluster-points}, $\mathcal{U}$ converges to $x$.
 \begin{proposition}[Maps with closed graph]\label{prop:closed-graph}
 \uses{def:compact-space, def:continuous-map, def:product-topology, def:hausdorff-space}
 \source{\cite[Exercise~3.1.D(a)]{Engelking1989}}
-Let $X$ be a topological space, $Y$ a compact space and $f\colon X\to Y$ a map with graph
+Let $X$ be a topological space, $Y$ a compact space, and $f\colon X\to Y$ a map with graph
 $G=\{(x,f(x)):x\in X\}$.
 \begin{enumerate}
 \item If $G$ is closed in $X\times Y$, then $f$ is continuous.
@@ -192,7 +192,7 @@ are closed was proved by Kuratowski in 1931 for metric spaces \cite{Kuratowski19
 \cite{Mrowka1959}, \cite[p.~133]{Engelking1989}.
 
 The text follows Bourbaki \cite[Chapter~I, \S\S9--10]{Bourbaki1989}, Chapter~5 of Kelley's book
-\cite{Kelley1975} and Engelking \cite[Sections~3.1 and~3.2]{Engelking1989}. Engelking states
+\cite{Kelley1975}, and Engelking \cite[Sections~3.1 and~3.2]{Engelking1989}. Engelking states
 Theorem~\ref{thm:closed-projection} for Hausdorff spaces, and extends it to all spaces at the end of
 Section~3.1; in Bourbaki it is a special case of the theorem on proper maps
 \cite[Chapter~I, \S10, no.~2, Corollaries~1 and~5 to Theorem~1]{Bourbaki1989}.
@@ -202,6 +202,6 @@ Proposition~\ref{prop:closed-graph} is an exercise in Engelking's book
 % formalisation-note
 
 The statements are formalised in Mathlib, in the files
-\texttt{Topology/Compactness/Compact.lean}, by Johannes Hölzl, Mario Carneiro and Yury
+\texttt{Topology/Compactness/Compact.lean}, by Johannes Hölzl, Mario Carneiro, and Yury
 Kudryashov, and \texttt{Topology/Maps/Proper/Basic.lean} and
 \texttt{Topology/Maps/Proper/UniversallyClosed.lean}, by Anatole Dedecker and Etienne Marion.

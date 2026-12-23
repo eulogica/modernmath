@@ -1,9 +1,9 @@
 \section{Metric spaces}\label{sec:metric-spaces}
 
 A pseudometric assigns to any two points of a set a distance in $[0,\infty)$ (Definition~\ref{def:metric-space}), and it defines a topology, whose open sets are the unions of open
-balls (Definition~\ref{def:metric-topology}). This page treats balls, convergence and continuity (Propositions~\ref{prop:metric-balls} and~\ref{prop:metric-convergence}), the distance
-to a set (Proposition~\ref{prop:distance-to-set}), and the pseudometrics on subsets, separation quotients, finite products and sums. Pseudometric spaces are perfectly normal
-(Theorem~\ref{thm:metric-perfectly-normal}) and paracompact (Theorem~\ref{thm:stone-paracompact}), and for them separability, second countability and the Lindelöf property are
+balls (Definition~\ref{def:metric-topology}). This page treats balls, convergence, and continuity (Propositions~\ref{prop:metric-balls} and~\ref{prop:metric-convergence}), the distance
+to a set (Proposition~\ref{prop:distance-to-set}), and the pseudometrics on subsets, separation quotients, finite products, and sums. Pseudometric spaces are perfectly normal
+(Theorem~\ref{thm:metric-perfectly-normal}) and paracompact (Theorem~\ref{thm:stone-paracompact}), and for them separability, second countability, and the Lindelöf property are
 equivalent (Theorem~\ref{thm:separable-metric-spaces}).
 
 The results are stated for pseudometrics where this is possible; they hold in particular for metrics. In a pseudometric space two different points can have distance $0$, and then they
@@ -33,19 +33,19 @@ B[x,r]&=\{y\in X:d(x,y)\le r\},\\
 S(x,r)&=\{y\in X:d(x,y)=r\}
 \end{aligned}
 \]
-are the \emph{open ball}, the \emph{closed ball} and the \emph{sphere} with centre $x$ and radius $r$. The \emph{topology of $d$} is the topology on $X$ in which a set $U$ is open if and only if for every
+are the \emph{open ball}, the \emph{closed ball}, and the \emph{sphere} with centre $x$ and radius $r$. The \emph{topology of $d$} is the topology on $X$ in which a set $U$ is open if and only if for every
 $x\in U$ there is $r>0$ with $B(x,r)\subseteq U$. A pseudometric space carries the topology of its pseudometric.
 \end{definition}
 
 \begin{proposition}[Balls]\label{prop:metric-balls}
 \uses{def:metric-topology, def:neighbourhood, def:topological-basis, def:countability-axioms, def:interior-closure, def:uniform-structure}
 \source{\cite[Section~4.1, p.~249]{Engelking1989}}
-Let $X$ be a pseudometric space, $x,y\in X$ and $r,s\in\mathbb{R}$.
+Let $X$ be a pseudometric space, $x,y\in X$, and $r,s\in\mathbb{R}$.
 \begin{enumerate}
 \item If $d(x,y)+s\le r$, then $B(y,s)\subseteq B(x,r)$ and $B[y,s]\subseteq B[x,r]$. In particular, if $y\in B(x,r)$, then $B(y,r-d(x,y))\subseteq B(x,r)$. So open balls are open sets.
 \item The sets $B(x,r)$ with $r>0$ form a fundamental system of neighbourhoods of $x$, and so do the sets $B(x,\frac1n)$ with $n\ge1$ and the sets $B[x,r]$ with $r>0$. In particular the open
 balls form a base of the topology, and $X$ is first countable.
-\item Closed balls and spheres are closed sets. So $\overline{B(x,r)}\subseteq B[x,r]$, $\partial B(x,r)\subseteq S(x,r)$ and $\partial B[x,r]\subseteq S(x,r)$.
+\item Closed balls and spheres are closed sets. So $\overline{B(x,r)}\subseteq B[x,r]$, $\partial B(x,r)\subseteq S(x,r)$, and $\partial B[x,r]\subseteq S(x,r)$.
 \item If $r+s\le d(x,y)$, then $B(x,r)\cap B(y,s)=\emptyset$; if $r+s<d(x,y)$, then $B[x,r]\cap B[y,s]=\emptyset$. Moreover $B[x,r]=\bigcap_{t>r}B(x,t)$ and $X=\bigcup_{n\in\mathbb{N}}B(x,n)$.
 \item The sets $\{(a,b)\in X\times X:d(a,b)<\varepsilon\}$ with $\varepsilon>0$ form a fundamental system of entourages of a uniformity on $X$, the \emph{uniformity of $d$}. Its topology is the topology of $d$.
 \end{enumerate}
@@ -125,7 +125,7 @@ let $\mathcal{T}$ be a topology on $X$ for which all these functions are continu
 \begin{definition}[Distance to a set]\label{def:distance-to-set}
 \uses{def:metric-space}
 \source{\cite[Section~4.1, p.~253]{Engelking1989}}
-Let $X$ be a pseudometric space, $x\in X$ and $A\subseteq X$ a nonempty set. The \emph{distance of $x$ to $A$} is
+Let $X$ be a pseudometric space, $x\in X$, and $A\subseteq X$ a nonempty set. The \emph{distance of $x$ to $A$} is
 \[
 d(x,A)=\inf\{d(x,a):a\in A\}.
 \]
@@ -135,7 +135,7 @@ d(x,A)=\inf\{d(x,a):a\in A\}.
 \uses{def:distance-to-set, def:metric-topology, def:interior-closure, def:continuous-map}
 \source{\cite[Proposition~4.1.9 and Theorem~4.1.10]{Engelking1989};
   \cite[Corollary~4.1.11]{Engelking1989}}
-Let $X$ be a pseudometric space, $A\subseteq X$ a nonempty set and $x,y\in X$.
+Let $X$ be a pseudometric space, $A\subseteq X$ a nonempty set, and $x,y\in X$.
 \begin{enumerate}
 \item We have $|d(x,A)-d(y,A)|\le d(x,y)$. In particular the function $x\mapsto d(x,A)$ is continuous on $X$.
 \item We have $\overline{A}=\{x\in X:d(x,A)=0\}$ and $d(x,\overline{A})=d(x,A)$.
@@ -188,13 +188,13 @@ metric, and its topology is the topology of $X_0$.
 \uses{thm:metric-perfectly-normal, prop:distance-function, thm:separation-quotient, prop:metric-balls}
 If $\pi(x)=\pi(x')$ and $\pi(y)=\pi(y')$, then $d(x,x')=d(y,y')=0$ by Theorem~\ref{thm:metric-perfectly-normal}(2), and $d(x,y)=d(x',y')$ by Proposition~\ref{prop:distance-function}(1). So $d_0$ is well
 defined, and it is unique because $\pi$ is surjective. It is clearly a pseudometric, and if $d_0(\pi(x),\pi(y))=0$, then $x$ and $y$ are inseparable and $\pi(x)=\pi(y)$. The inverse images under $\pi$
-of the open balls of $d_0$ are the open balls of $X$, and $\pi(B(x,r))$ is the open ball with centre $\pi(x)$ and radius $r$. As $\pi$ is continuous, open and surjective
+of the open balls of $d_0$ are the open balls of $X$, and $\pi(B(x,r))$ is the open ball with centre $\pi(x)$ and radius $r$. As $\pi$ is continuous, open, and surjective
 (Theorem~\ref{thm:separation-quotient}(1)), a set $V\subseteq X_0$ is open in $X_0$ if and only if $\pi^{-1}(V)$ is open, and this is the case if and only if $V$ is open for $d_0$.
 \end{proof}
 
 \begin{proposition}[Induced pseudometrics]\label{prop:induced-pseudometric}
 \uses{def:metric-space, def:metric-topology, def:induced-coinduced, def:subspace, def:embedding}
-Let $X$ be a pseudometric space, $S$ a set and $f\colon S\to X$ a map.
+Let $X$ be a pseudometric space, $S$ a set, and $f\colon S\to X$ a map.
 \begin{enumerate}
 \item The map $(s,t)\mapsto d(f(s),f(t))$ is a pseudometric on $S$, and its topology is the topology induced by $f$. If $X$ is a metric space and $f$ is injective, it is a metric.
 \item If $S$ is a topological space and $f$ is an inducing map, the topology of $S$ is the topology of this pseudometric. In particular the restriction of $d$ to $A\times A$, for a set $A\subseteq X$, is a pseudometric whose
@@ -253,20 +253,20 @@ $(x,y)$ if $x$ and $y$ lie in different spaces, is an extended pseudometric. Its
 
 (2) By the triangle inequality the relation is transitive. The class of $x$ contains $B(y,1)$ for each of its points $y$, so it is open. The complement of a class is a union of classes, so the classes are closed.
 
-(3) The triangle inequality $d(x,z)\le d(x,y)+d(y,z)$ is clear if $x$, $y$ and $z$ lie in the same space, and otherwise the right-hand side is $\infty$. For $x\in X_i$ and $r\in\mathbb{R}$ the open ball with centre
+(3) The triangle inequality $d(x,z)\le d(x,y)+d(y,z)$ is clear if $x$, $y$, and $z$ lie in the same space, and otherwise the right-hand side is $\infty$. For $x\in X_i$ and $r\in\mathbb{R}$ the open ball with centre
 $x$ and radius $r$ is that of $X_i$. So a set $U$ is open if and only if $U\cap X_i$ is open in $X_i$ for every $i\in I$.
 \end{proof}
 
 \begin{proposition}[Uniformly discrete sets]\label{prop:uniformly-discrete}
 \uses{def:metric-topology, def:subspace, def:embedding}
-Let $X$ be a pseudometric space, $\varepsilon>0$ and $A\subseteq X$ a set with $d(a,b)\ge\varepsilon$ for all distinct $a,b\in A$. Then the subspace topology of $A$ is discrete. If $X$ is a metric space, $A$ is a closed subset
+Let $X$ be a pseudometric space, $\varepsilon>0$, and $A\subseteq X$ a set with $d(a,b)\ge\varepsilon$ for all distinct $a,b\in A$. Then the subspace topology of $A$ is discrete. If $X$ is a metric space, $A$ is a closed subset
 of $X$. So, if $S$ is a discrete space and $f\colon S\to X$ is a map to a metric space with $d(f(s),f(t))\ge\varepsilon$ for all $s\ne t$, then $f$ is a closed embedding.
 \end{proposition}
 
 \begin{proof}
 \uses{prop:metric-convergence}
 For $a\in A$ we have $B(a,\varepsilon)\cap A=\{a\}$, so $A$ is discrete. Let $X$ be a metric space and $x\in\overline{A}$. There is $a\in A$ with $d(x,a)<\frac\varepsilon2$. If $b\in A$ satisfies
-$d(x,b)<\frac\varepsilon2$, then $d(a,b)<\varepsilon$ and $b=a$. So $d(x,a)<\delta$ for every $\delta\in(0,\frac\varepsilon2)$ (Proposition~\ref{prop:metric-convergence}(2)), $d(x,a)=0$ and $x=a\in A$. The last claim
+$d(x,b)<\frac\varepsilon2$, then $d(a,b)<\varepsilon$ and $b=a$. So $d(x,a)<\delta$ for every $\delta\in(0,\frac\varepsilon2)$ (Proposition~\ref{prop:metric-convergence}(2)), $d(x,a)=0$, and $x=a\in A$. The last claim
 follows, because $f$ is injective, all subsets of $f(S)$ are closed in $X$ by the claim for sets, and $f(S)$ is discrete.
 \end{proof}
 
@@ -334,15 +334,15 @@ $D_{n,i}$ for $i\in I$: the set $D_{n,i}$ is the union of the balls $B(x,2^{-n})
 \end{enumerate}
 The sets $D_{n,i}$ are open, and $D_{n,i}\subseteq U_i$ by (b).
 
-They cover $X$: let $x\in X$ and choose $n$ with $B(x,3\cdot2^{-n})\subseteq U_{i(x)}$. Then either $x\in D_{m,j}$ for some $m<n$ and $j\in I$, or $x$ satisfies (a), (b) and (c) for $i=i(x)$ and $x\in D_{n,i(x)}$.
+They cover $X$: let $x\in X$ and choose $n$ with $B(x,3\cdot2^{-n})\subseteq U_{i(x)}$. Then either $x\in D_{m,j}$ for some $m<n$ and $j\in I$, or $x$ satisfies (a), (b), and (c) for $i=i(x)$ and $x\in D_{n,i(x)}$.
 
-The family $(D_{n,i})$ is locally finite: let $x\in X$. There are $n$, $i$ and $k$ with $B(x,2^{-k})\subseteq D_{n,i}$. Let $W=B(x,2^{-n-k-1})$. We show that $W$ is disjoint from $D_{m,j}$ for all $m>n+k$ and $j\in I$, and that for every
+The family $(D_{n,i})$ is locally finite: let $x\in X$. There are $n$, $i$, and $k$ with $B(x,2^{-k})\subseteq D_{n,i}$. Let $W=B(x,2^{-n-k-1})$. We show that $W$ is disjoint from $D_{m,j}$ for all $m>n+k$ and $j\in I$, and that for every
 $m\le n+k$ it meets $D_{m,j}$ for at most one $j\in I$.
 
-Let $m>n+k$ and let $y$ satisfy (a), (b) and (c) for $m$ and $j$. As $m>n$, we have $y\notin D_{n,i}$ by (c), so $d(x,y)\ge2^{-k}$. As $2^{-n-k-1}+2^{-m}\le2^{-n-k}\le2^{-k}$, the balls $W$ and $B(y,2^{-m})$ are disjoint
+Let $m>n+k$ and let $y$ satisfy (a), (b), and (c) for $m$ and $j$. As $m>n$, we have $y\notin D_{n,i}$ by (c), so $d(x,y)\ge2^{-k}$. As $2^{-n-k-1}+2^{-m}\le2^{-n-k}\le2^{-k}$, the balls $W$ and $B(y,2^{-m})$ are disjoint
 (Proposition~\ref{prop:metric-balls}(4)). So $W\cap D_{m,j}=\emptyset$.
 
-Let $m\le n+k$, let $p\in D_{m,j}$ and $q\in D_{m,j'}$ with $j<j'$. There are $y$ and $z$ with $p\in B(y,2^{-m})$, $q\in B(z,2^{-m})$, $i(y)=j$, $i(z)=j'$ and $B(y,3\cdot2^{-m})\subseteq U_j$. As $i(z)>j$, we have $z\notin U_j$, so
+Let $m\le n+k$, let $p\in D_{m,j}$, and $q\in D_{m,j'}$ with $j<j'$. There are $y$ and $z$ with $p\in B(y,2^{-m})$, $q\in B(z,2^{-m})$, $i(y)=j$, $i(z)=j'$, and $B(y,3\cdot2^{-m})\subseteq U_j$. As $i(z)>j$, we have $z\notin U_j$, so
 $d(y,z)\ge3\cdot2^{-m}$ and $d(p,q)>2^{-m}\ge2^{-n-k}$. But any two points of $W$ have a distance less than $2^{-n-k}$. So $p$ and $q$ do not both lie in $W$.
 \end{proof}
 
@@ -378,4 +378,4 @@ Proposition~\ref{prop:distance-function}(3) is stated by Cornulier and de la Har
 % formalisation-note
 
 The statements are formalised in Mathlib, in the files of the folders \texttt{Topology/MetricSpace} and \texttt{Topology/EMetricSpace}. The basic files are by Jeremy Avigad, Robert Y. Lewis,
-Johannes Hölzl, Mario Carneiro and Sébastien Gouëzel, and the file \texttt{Paracompact.lean} of the second folder is by Yury Kudryashov.
+Johannes Hölzl, Mario Carneiro, and Sébastien Gouëzel, and the file \texttt{Paracompact.lean} of the second folder is by Yury Kudryashov.

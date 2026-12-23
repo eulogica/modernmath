@@ -17,7 +17,7 @@ invariant subspace ({prf:ref}`prop-compact-restriction`), and the key lemma on
 chains of subspaces ({prf:ref}`lem-key-lemma`). From these it proves that for
 $\lambda\neq0$ the operator $\lambda I-K$ has a finite-dimensional kernel and a closed
 range of finite codimension ({prf:ref}`thm-riesz-compact`), the Fredholm alternative
-({prf:ref}`thm-fredholm-alternative`, {prf:ref}`prop-fredholm-alternative-converse`
+({prf:ref}`thm-fredholm-alternative`, {prf:ref}`prop-fredholm-alternative-converse`,
 and {prf:ref}`cor-compact-bounded-below`), and the description of the spectrum of a
 compact operator ({prf:ref}`thm-compact-operator-spectrum`). The theory continues
 with the Fredholm operators ([](#sec-fredholm-operators)), of which $\lambda
@@ -26,7 +26,7 @@ I-K$ is the first example.
 :::{prf:proposition} Compact operators form an ideal
 :label: prop-compact-operator-ideal
 
-Let $W$, $X$, $Y$ and $Z$ be Banach spaces, $K\in B(X,Y)$ compact, $R\in B(W,X)$ and
+Let $W$, $X$, $Y$, and $Z$ be Banach spaces, $K\in B(X,Y)$ compact, $R\in B(W,X)$, and
 $S\in B(Y,Z)$. Then $SK$ and $KR$ are compact. Hence the compact operators on $X$ form a
 norm-closed two-sided ideal of $B(X)$.
 :::
@@ -54,7 +54,7 @@ $K$ is compact and invertible, then $I=K^{-1}K$ is compact by
 :::{prf:proposition} Restriction to an invariant subspace
 :label: prop-compact-restriction
 
-Let $X$ be a Banach space, $K\in B(X)$ compact and $V$ a closed subspace of $X$ with
+Let $X$ be a Banach space, $K\in B(X)$ compact, and $V$ a closed subspace of $X$ with
 $K(V)\subseteq V$. Then the restriction of $K$ to $V$ is a compact operator on $V$.
 :::
 
@@ -91,7 +91,7 @@ contradiction.
 :::{prf:theorem} Kernel and range of $\lambda I-K$
 :label: thm-riesz-compact
 
-Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$. Then
+Let $X$ be a Banach space, $K\in B(X)$ compact, and $\lambda\neq0$. Then
 $\ker(\lambda I-K)$ is finite-dimensional, and the range of $\lambda I-K$ is closed and
 has finite codimension.
 :::
@@ -119,7 +119,7 @@ finite codimension.
 :::{prf:theorem} Fredholm alternative
 :label: thm-fredholm-alternative
 
-Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$. If $\lambda I-K$ is
+Let $X$ be a Banach space, $K\in B(X)$ compact, and $\lambda\neq0$. If $\lambda I-K$ is
 injective, then it is invertible. That is, either $\lambda$ is an eigenvalue of $K$, or
 $\lambda$ lies in the resolvent set of $K$.
 :::
@@ -146,7 +146,7 @@ compactness of $K$. Hence $A$ is surjective, and invertible by
 :::{prf:proposition} Surjective $\lambda I-K$ is injective
 :label: prop-fredholm-alternative-converse
 
-Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$. If $\lambda I-K$ is
+Let $X$ be a Banach space, $K\in B(X)$ compact, and $\lambda\neq0$. If $\lambda I-K$ is
 surjective, then it is injective, hence invertible. So $\lambda I-K$ is injective if and
 only if it is surjective.
 :::
@@ -166,7 +166,7 @@ from the case of injective operators by duality.
 :::{prf:corollary}
 :label: cor-compact-bounded-below
 
-Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$ a scalar that is not
+Let $X$ be a Banach space, $K\in B(X)$ compact, and $\lambda\neq0$ a scalar that is not
 an eigenvalue of $K$. Then $\lambda I-K$ is bounded below.
 :::
 
@@ -240,7 +240,7 @@ and 5.1.3 of {cite}`Davidson2025`; Section 6.3, Remark 7 of {cite}`Brezis2011`).
 
 The formalisation links on this page point to the Mathlib files
 `Basic.lean` (by Anatole Dedecker), `FiniteDimension.lean` (by Anatole
-Dedecker, Bhavik Mehta and Thomas Browning) and `FredholmAlternative.lean` (by
+Dedecker, Bhavik Mehta, and Thomas Browning), and `FredholmAlternative.lean` (by
 Bhavik Mehta) of the directory `Mathlib/Analysis/Normed/Operator/Compact`, and to
 the files `RieszTheory.lean` and `Spectrum.lean` (by the Tau Ceti
 contributors) of the directory `TauCeti/Analysis/Normed/Operator/Compact` of Tau

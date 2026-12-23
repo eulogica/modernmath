@@ -140,10 +140,10 @@ topology {cite:p}`Kallman1979`, which is {prf:ref}`thm-kallman`. The derivation 
 from that of Gaughan is due to Becker and Kechris (Section 1.5 of {cite}`BeckerKechris1996`);
 Gao gives the theorem as an exercise with another proof (Exercise 2.3.9 of {cite}`Gao2009`).
 
-The small index property of $S_\infty$ was announced by Semmes in 1981, and Dixon, Neumann and
+The small index property of $S_\infty$ was announced by Semmes in 1981, and Dixon, Neumann, and
 Thomas published a proof in 1986 ({cite}`DixonNeumannThomas1986`; Section 4.8 of
 {cite}`Cameron1990`); Becker and Kechris attribute the result to Rabinovich (Section 1.5 of
-{cite}`BeckerKechris1996`). Hodges, Hodkinson, Lascar and Shelah proved the property in 1993 for
+{cite}`BeckerKechris1996`). Hodges, Hodkinson, Lascar, and Shelah proved the property in 1993 for
 the automorphism groups of the random graph and of the structures that are both $\omega$-stable
 and $\omega$-categorical {cite:p}`HodgesHodkinsonLascarShelah1993`.
 

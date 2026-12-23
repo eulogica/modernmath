@@ -128,7 +128,7 @@ map. By {prf:ref}`lem-free-lattice-extension`, for every bounded linear map $v$ 
 $\ell^1(\Gamma)$ into a Banach lattice there is a unique lattice homomorphism $\widehat{v}$ on
 $L$ with $\widehat{v}j=v$, and $\|\widehat{v}\|=\|v\|$.
 
-(1) Let $q\colon E\to F$ be a lattice quotient map, $T\colon L\to F$ a lattice homomorphism and
+(1) Let $q\colon E\to F$ be a lattice quotient map, $T\colon L\to F$ a lattice homomorphism, and
 $\lambda>1$. For $\gamma\in\Gamma$ there is an $x_\gamma\in E$ with $qx_\gamma=Tje_\gamma$ and
 $\|x_\gamma\|\leq\lambda\|T\|$. The linear map $v\colon\ell^1(\Gamma)\to E$ with
 $v(a)=\sum_\gamma a_\gamma x_\gamma$ has norm at most $\lambda\|T\|$, and $q\widehat{v}j=qv=Tj$.
@@ -180,7 +180,7 @@ value $1$ at the constant function $1$, so it is the evaluation at a unique poin
 continuous, so $r$ is continuous. If $t\in K$, then $f(r(t))=f(t)$ for all $f$, so $r(t)=t$.
 
 Suppose (3). We first show the following. *Let $L$ be a compact Hausdorff space,
-$L_0\subseteq L$ a closed set and $\varphi\colon L_0\to K$ a continuous map. Then $\varphi$
+$L_0\subseteq L$ a closed set, and $\varphi\colon L_0\to K$ a continuous map. Then $\varphi$
 extends to a continuous map $\theta\colon U\to K$ on an open set $U\supseteq L_0$.* We can
 suppose that $K$ is a subspace of a product $P=[0,1]^\Gamma$. Let $r\colon W\to K$ be a
 continuous map on an open set $W\subseteq P$ with $K\subseteq W$ and $r(t)=t$ for $t\in K$. By
@@ -311,7 +311,7 @@ are infinitely many such $n$.
 (sec-semiprojective-lattices)=
 ## Semiprojective Banach lattices
 
-:::{prf:definition} Semiprojective, $\ell$-open and $\ell$-closed Banach lattices
+:::{prf:definition} Semiprojective, $\ell$-open, and $\ell$-closed Banach lattices
 :label: def-semiprojective-banach-lattice
 
 Let $A$ be a Banach lattice.
@@ -346,7 +346,7 @@ For a Banach lattice $A$ the following are equivalent.
 1. $A$ is semiprojective.
 2. $A$ is $1^+$-projective for separable Banach lattices.
 3. $A$ is $\ell$-open.
-4. Let $B$, $I_n$, $I$ and $\pi_n$ be as in
+4. Let $B$, $I_n$, $I$, and $\pi_n$ be as in
    {prf:ref}`def-semiprojective-banach-lattice`(1). For every contractive lattice
    homomorphism $T\colon A\to B/I$ and every $\varepsilon>0$ there are an $n\in\mathbb{N}$ and a
    lattice homomorphism $S\colon A\to B/I_n$ with $\pi_nS=T$ and $\|S\|\leq1+\varepsilon$.
@@ -356,15 +356,15 @@ If these conditions hold, then $A$ is $\ell$-closed.
 
 :::{prf:proof}
 Clearly (1) implies (4). Suppose (4). Let $q\colon E\to F$ be a lattice quotient map with $E$
-separable, $T\colon A\to F$ a lattice homomorphism with $\|T\|=1$ and $\varepsilon>0$.
-{prf:ref}`prop-quotient-tower`, which is proved below, gives $B$, $I_n$, $I$ and $\pi_n$
+separable, $T\colon A\to F$ a lattice homomorphism with $\|T\|=1$, and $\varepsilon>0$.
+{prf:ref}`prop-quotient-tower`, which is proved below, gives $B$, $I_n$, $I$, and $\pi_n$
 as in {prf:ref}`def-semiprojective-banach-lattice`(1), an isometric lattice isomorphism
-$V$ of $F$ onto $B/I$ and contractive lattice homomorphisms $p_n\colon B/I_n\to E$ with
+$V$ of $F$ onto $B/I$, and contractive lattice homomorphisms $p_n\colon B/I_n\to E$ with
 $Vqp_n=\pi_n$. By (4) there are an $n$ and a lattice homomorphism $S'\colon A\to B/I_n$ with
 $\pi_nS'=VT$ and $\|S'\|\leq1+\varepsilon$. Let $S=p_nS'$. Then $VqS=\pi_nS'=VT$, so $qS=T$, and
 $\|S\|\leq1+\varepsilon$. This proves (2).
 
-Suppose (2), and let $B$, $I_n$, $I$, $\pi_n$ and $T$ be as in the definition of
+Suppose (2), and let $B$, $I_n$, $I$, $\pi_n$, and $T$ be as in the definition of
 semiprojectivity. For every $\varepsilon>0$ there is a lift $S'\colon A\to B$ of $T$ with
 $\|S'\|\leq1+\varepsilon$. Its composition with the quotient map $B\to B/I_1$ is a lift to
 $B/I_1$. So (1) holds with $n=1$. Moreover, every contractive lattice homomorphism $A\to F$ is
@@ -428,7 +428,7 @@ $x\in J_j$, and for all $x\in J$, because the maps $M_n$ are contractions.
 :::{prf:proposition} Quotient maps and increasing sequences of ideals
 :label: prop-quotient-tower
 
-Let $q\colon E\to F$ be a lattice quotient map with $E$ separable. There are $B$, $I_n$, $I$ and
+Let $q\colon E\to F$ be a lattice quotient map with $E$ separable. There are $B$, $I_n$, $I$, and
 $\pi_n$ as in {prf:ref}`def-semiprojective-banach-lattice`(1), an isometric lattice
 isomorphism $V$ of $F$ onto $B/I$, and for every $n$ a contractive lattice homomorphism
 $p_n\colon B/I_n\to E$ with $Vqp_n=\pi_n$.
@@ -543,9 +543,9 @@ the lemma to $h_i=|x_i|$ and take $(x_i^+\wedge c_i)-(x_i^-\wedge c_i)$ as a lif
 
 Let $q\colon E\to F$ be a lattice quotient map, and let $S_i\colon A_i\to E$, $i\in\mathbb{N}$,
 be lattice homomorphisms on Banach lattices $A_i$ such that $qS_ix\perp qS_ly$ for $i\neq l$,
-$x\in A_i$ and $y\in A_l$. Suppose that $E$ is separable, or that $(A_i)_+$ has a quasi-interior
+$x\in A_i$, and $y\in A_l$. Suppose that $E$ is separable, or that $(A_i)_+$ has a quasi-interior
 point for every $i$. Then there are lattice homomorphisms $R_i\colon A_i\to E$ with $qR_i=qS_i$
-and $|R_ix|\leq|S_ix|$ for all $x\in A_i$, such that $R_ix\perp R_ly$ for $i\neq l$, $x\in A_i$
+and $|R_ix|\leq|S_ix|$ for all $x\in A_i$, such that $R_ix\perp R_ly$ for $i\neq l$, $x\in A_i$,
 and $y\in A_l$. In particular $\|R_i\|\leq\|S_i\|$.
 :::
 
@@ -579,7 +579,7 @@ $A=(\bigoplus_{\gamma\in\Gamma}A_\gamma)_{\ell^1}$.
 :::
 
 :::{prf:proof}
-Let $q\colon E\to F$ be a lattice quotient map, $T\colon A\to F$ a lattice homomorphism and
+Let $q\colon E\to F$ be a lattice quotient map, $T\colon A\to F$ a lattice homomorphism, and
 $\lambda>1$. For (2) we suppose that $E$ is separable and that every $A_\gamma$ is
 semiprojective. Let $T_\gamma$ be the restriction of $T$ to $A_\gamma$, where $A_\gamma$ is
 regarded as a closed ideal of $A$. Elements of different summands are disjoint in $A$, so their
@@ -626,10 +626,10 @@ $\gamma\in\Gamma_0$ such that $N_\gamma\cap N_\delta$ is finite for $\gamma\neq\
 example, replace $\mathbb{N}$ by the countable set of the finite sequences in $\{0,1\}$ and take
 the sets of the initial segments of different infinite sequences. The images $u_\gamma$ of the
 characteristic functions of the sets $N_\gamma$ in $\ell^\infty/c_0$ are positive, pairwise
-disjoint and of norm $1$. So $Ta=\sum_{\gamma\in\Gamma_0}a_\gamma u_\gamma$ defines a lattice
+disjoint, and of norm $1$. So $Ta=\sum_{\gamma\in\Gamma_0}a_\gamma u_\gamma$ defines a lattice
 homomorphism $T\colon\ell^1(\Gamma)\to\ell^\infty/c_0$. If $S\colon\ell^1(\Gamma)\to\ell^\infty$
 were a lattice homomorphism that lifts $T$, then the elements $Se_\gamma$ with
-$\gamma\in\Gamma_0$ would be nonzero, positive and pairwise disjoint. Each of them has a nonzero
+$\gamma\in\Gamma_0$ would be nonzero, positive, and pairwise disjoint. Each of them has a nonzero
 coordinate, and two of them cannot have a common one. So $\Gamma_0$ would be countable.
 :::
 
@@ -654,11 +654,11 @@ is not true for arbitrary Banach lattices.
 :label: thm-maximum-sums
 
 Let $A$ and $A'$ be Banach lattices. Suppose that there are a nonzero lattice homomorphism
-$\varphi\colon A\to\mathbb{R}$, a contractive lattice homomorphism $\varrho\colon A'\to c_0$ and
+$\varphi\colon A\to\mathbb{R}$, a contractive lattice homomorphism $\varrho\colon A'\to c_0$, and
 elements $x_1,x_2,\dots\in A'_+$ with $\|x_k\|\leq1$ such that the $k$-th coordinate of
 $\varrho x_k$ is $1$ for every $k$. Then $A\oplus_\infty A'$ is not $\lambda$-projective for
 separable Banach lattices if $1<\lambda<2$. It is neither semiprojective nor $\ell$-closed. More
-precisely, there are $B$, $I_n$, $I$ and $\pi_n$ as in
+precisely, there are $B$, $I_n$, $I$, and $\pi_n$ as in
 {prf:ref}`def-semiprojective-banach-lattice`(1) and a contractive lattice homomorphism
 $T\colon A\oplus_\infty A'\to B/I$ such that $\|S\|\geq2$ for every $n$ and every positive
 linear map $S\colon A\oplus_\infty A'\to B/I_n$ with $\pi_nS=T$.
@@ -819,7 +819,7 @@ Corollaries 10.4 and 10.7, Theorem 11.1 of {cite}`DePagterWickstead2015`) and pa
 and showed that $K$ is an absolute neighbourhood retract if $C(K)$ is $1^+$-projective
 (Proposition 11.7 of {cite}`DePagterWickstead2015`). Absolute neighbourhood retracts had been
 defined by Borsuk for compact metric spaces in 1932 {cite:p}`Borsuk1932`. Avilés,
-Martínez-Cervantes and Rodríguez Abellán proved the converse in 2020 (Theorem 1.4 of
+Martínez-Cervantes, and Rodríguez Abellán proved the converse in 2020 (Theorem 1.4 of
 {cite}`AvilesMartinezCervantesRodriguezAbellan2020`); the constant $\lambda$ in the definition
 is also from their paper (Definition 1.1 of
 {cite}`AvilesMartinezCervantesRodriguezAbellan2020`). They also proved a theorem on bounded
@@ -839,7 +839,7 @@ metrisable spaces $K$ for which the $C^*$-algebra of continuous functions is sem
 Blackadar in 2016 {cite:p}`Blackadar2016`; Oyetunbi and Tikuisis proved the conjectures of
 Blackadar that $\ell$-open $C^*$-algebras are $\ell$-closed and that for commutative unital
 $C^*$-algebras $\ell$-openness is the same as semiprojectivity (Corollary 3.12 and Theorem 5.3
-of {cite}`OyetunbiTikuisis2026`). Kania and Niwiński introduced semiprojective, $\ell$-open and
+of {cite}`OyetunbiTikuisis2026`). Kania and Niwiński introduced semiprojective, $\ell$-open, and
 $\ell$-closed Banach lattices in a preprint of 2026 (Definitions 2.1 and 7.1 of
 {cite}`KaniaNiwinski2026`), with the examples of {prf:ref}`cor-semiprojective-examples`. The
 definition for separable Banach lattices in which $n$ may depend on $\varepsilon$ is in the
@@ -854,7 +854,7 @@ whether semiprojectivity passes to finite sums with the $\ell^1$-norm or the max
 second version asks about countable $\ell^1$-sums (Question 8.2 of {cite}`KaniaNiwinski2026`). A
 preprint of Lupini of 2026, posted on Zenodo, answers these questions
 {cite:p}`LupiniSemiprojectivity2026`. {prf:ref}`thm-semiprojective-characterisation`,
-{prf:ref}`cor-separable-semiprojective` and part (2) of {prf:ref}`thm-ell-one-sums` are from it,
+{prf:ref}`cor-separable-semiprojective`, and part (2) of {prf:ref}`thm-ell-one-sums` are from it,
 and so are {prf:ref}`prop-quotient-tower` and, for separable $E$,
 {prf:ref}`lem-disjoint-ranges`, whose proof is close to that of Theorem 11.11 of
 {cite}`DePagterWickstead2015`; for {prf:ref}`lem-lattice-multipliers` see Kalton and Saab (Lemma
@@ -865,13 +865,13 @@ for summands that are $1^+$-projective for separable Banach lattices (Theorems 4
 {cite}`KaniaNiwinski2026`), and the statement that $A\oplus_\infty A'$ in
 {prf:ref}`thm-maximum-sums` is not semiprojective (Theorem 6.9 of {cite}`KaniaNiwinski2026`),
 which the preprint of Lupini has for $\ell^1\oplus_\infty\mathbb{R}$ (Theorem 5.2, Proposition
-5.4 and Corollary 5.5 of {cite}`LupiniSemiprojectivity2026`). In place of the construction of
+5.4, and Corollary 5.5 of {cite}`LupiniSemiprojectivity2026`). In place of the construction of
 {prf:ref}`prop-quotient-tower` it uses continuous functions $[0,1]\to E$ (Proposition 3.3 of
 {cite}`KaniaNiwinski2026`). None of these preprints has been refereed.
 
 {prf:ref}`cor-semiprojective-extensions` answers a question of Buskes on sums with the maximum
 norm (Question 12.13 of {cite}`DePagterWickstead2015`), and {prf:ref}`cor-ell-one-maximum-sum`
-gives an example that Avilés, Martínez-Cervantes and Rodríguez Abellán had asked for Section 4,
+gives an example that Avilés, Martínez-Cervantes, and Rodríguez Abellán had asked for Section 4,
 Problem 1 of {cite}`AvilesMartinezCervantesRodriguezAbellan2020`. The preprint of Lupini leaves
 the case $\lambda=2$ of the corollary open. The question whether every $\infty$-projective
 Banach lattice is lattice isomorphic to a $1^+$-projective one is due to de Pagter and Wickstead
