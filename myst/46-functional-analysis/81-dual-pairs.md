@@ -395,4 +395,6 @@ the directory `TauCeti/Analysis/LocallyConvex` of Tau Ceti. Mathlib writes $E^*$
 topologies as the types `WeakBilin`, `WeakSpace`, and `WeakDual`. Its
 separation theorems are stated for convex sets in the real sense, with real parts of
 functionals, and their complex forms ask $E$ to be locally convex as a real space, which is the
-same condition. Mathlib proves the Banach–Alaoglu theorem only for normed spaces.
+same condition. Mathlib proves the Banach–Alaoglu theorem only for seminormed spaces; for
+topological vector spaces it is in the file `BanachAlaoglu.lean` of the directory
+`TauCeti/Analysis/LocallyConvex/WeakDual` of Tau Ceti.

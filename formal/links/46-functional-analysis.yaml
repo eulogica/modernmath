@@ -1562,6 +1562,15 @@ thm:tvs-banach-alaoglu:
       neighbourhood of 0 in E is compact. Topological vector spaces that are
       not normed are not covered.
     checked: 2026-12-21
+  - decl: WeakDual.isCompact_polar_of_mem_nhds
+    source: tauceti
+    match: general
+    note: >-
+      Over any nontrivially normed field with ProperSpace 𝕜, such as ℝ or ℂ,
+      for E with IsTopologicalAddGroup and ContinuousSMul 𝕜 E: the polar in
+      WeakDual 𝕜 E of a neighbourhood of 0 in E is compact. Neither local
+      convexity nor a Hausdorff topology is assumed.
+    checked: 2026-12-23
 
 thm:locally-convex-mazur:
   - decl: Convex.toWeakSpace_closure
