@@ -101,7 +101,7 @@ the front matter 0. The build works the labels out from `msc/entries.tsv` and th
 `part.tex` files (`page_labels()` in `latex/tools/layout.py`; `menu.py` writes them for LaTeX
 in `latex/_pagelabels.tex`), so never write one in the sources. They change when a page with
 the same code is added before others, or when a primary code changes; tags do not, so cite by
-tag. Nothing shown to readers says how many main results a page has. The programs and
+tag. Nothing shown to readers says how many main results a page or an area has. The programs and
 their data still call a page an "entry" (`msc/entries.tsv`, `latex/entries/`, `#entry=<stem>`
 in addresses, the keys `entries` and `entry` of the data): these names are part of addresses
 and formats, and stay.

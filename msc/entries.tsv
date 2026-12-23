@@ -75,6 +75,12 @@ stem	primary	secondary	note
 05-combinatorics/07-kruskal-katona-theorem	05D05	06A07	the colexicographic order (06A07)
 05-combinatorics/08-intersecting-families	05D05	05A20 06D99	correlation inequalities (05A20); the four functions theorem for distributive lattices (06D99)
 05-combinatorics/09-vapnik-chervonenkis-dimension	05D05	68Q32	the Vapnik-Chervonenkis dimension of a class of sets (68Q32)
+05-combinatorics/10-graphs-and-degrees	05C07	05C60	homomorphisms, embeddings, and isomorphisms of graphs (05C60)
+05-combinatorics/11-walks-paths-cycles	05C38	05C50	the adjacency matrix and its powers (05C50)
+05-combinatorics/12-connected-graphs	05C40		
+05-combinatorics/13-eulerian-trails	05C45		
+05-combinatorics/14-trees-and-forests	05C05		
+05-combinatorics/15-distance-in-graphs	05C12	05C38	the girth and the diameter (05C38)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian

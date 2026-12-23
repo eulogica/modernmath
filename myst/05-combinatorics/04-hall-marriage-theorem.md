@@ -55,14 +55,12 @@ compact, there is an element $f$ that belongs to $C_F$ for every finite set $F\s
 :label: thm-de-bruijn-erdos
 
 Let $G$ be a graph with vertex set $V$ and let $k\in\mathbb{N}$. Suppose that for every finite set
-$F\subseteq V$ the graph with vertex set $F$ whose edges are the edges of $G$ contained in $F$ has a
-colouring with $k$ colours, as in {prf:ref}`prop-countable-graph-colouring`. Then $G$ has a colouring
-with $k$ colours.
+$F\subseteq V$ the induced subgraph $G[F]$ has a colouring with $k$ colours, as in
+{prf:ref}`prop-countable-graph-colouring`. Then $G$ has a colouring with $k$ colours.
 :::
 
 :::{prf:proof}
-For every finite set $F\subseteq V$ let $f_F\colon F\to\{1,\dots,k\}$ be a colouring of the graph with vertex
-set $F$. Let $f\colon V\to\{1,\dots,k\}$ be the function that {prf:ref}`thm-rado-selection` gives. If $v$ and
+For every finite set $F\subseteq V$ let $f_F\colon F\to\{1,\dots,k\}$ be a colouring of $G[F]$. Let $f\colon V\to\{1,\dots,k\}$ be the function that {prf:ref}`thm-rado-selection` gives. If $v$ and
 $w$ are adjacent vertices, there is a finite set $G'\supseteq\{v,w\}$ of vertices such that $f$ and $f_{G'}$
 agree on $\{v,w\}$. So $f(v)=f_{G'}(v)\neq f_{G'}(w)=f(w)$.
 :::
@@ -168,8 +166,7 @@ $(x,h(x))\in R$ for every $x\in X$.
 
 A *matching* of a graph is a set $M$ of edges such that every vertex belongs to at most one edge in $M$.
 It *covers* a vertex that belongs to an edge in $M$, and it is *perfect* if it covers every vertex.
-Let $G$ be a locally finite graph whose vertex set is the union of disjoint sets $X$ and $Y$ such that every
-edge contains an element of $X$ and an element of $Y$. For a set $F$ of vertices let $N(F)$ be the set of the
+Let $G$ be a locally finite bipartite graph with the bipartition $(X,Y)$. For a set $F$ of vertices let $N(F)$ be the set of the
 vertices that are adjacent to an element of $F$.
 
 1. There is a matching of $G$ that covers every vertex in $X$ if and only if $|N(F)|\geq|F|$ for every

@@ -45,7 +45,7 @@ class FrontMapTest(unittest.TestCase):
         self.assertEqual({e["title"]: e["page"] for e in data["entries"]}["Categories, objects, and morphisms"],
                          "18A05.1")
         self.assertIn("const pageName = n => `Page ${entries.get(n).page}`;", WIDGET)
-        self.assertNotRegex(WIDGET, r"SECTION|MAIN RESULT|Section \$\{|e\.mains\}")
+        self.assertNotRegex(WIDGET, r"SECTION|MAIN RESULT|Section \$\{|\bmains\}|\} main result")
 
     def test_the_data_are_written_as_they_are(self):
         data = {"title": "\\1 \\g<0> \"S∞\" \n;"}
