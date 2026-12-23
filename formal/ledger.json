@@ -59822,6 +59822,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "R1Space.quasiSober",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Sober.lean",
+  "kind": "instance",
+  "line": 245,
+  "labels": [
+   "prop:sober-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "R1Space.t2Space_iff_t0Space",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",

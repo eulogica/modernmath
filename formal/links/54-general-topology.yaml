@@ -6259,7 +6259,7 @@ def:generic-point:
 
 prop:generic-points:
   - decl: [IsGenericPoint.isClosed, IsGenericPoint.isIrreducible, IsGenericPoint.mem, isGenericPoint_iff_specializes, IsGenericPoint.mem_open_set_iff, IsGenericPoint.mem_closed_set_iff, IsGenericPoint.inseparable, IsGenericPoint.eq, IsGenericPoint.image]
-    match: same
+    match: partial
     note: >-
       The first four declarations are item (1), the next two are item (2), the next two are item (3), and
       the last one is item (4). Mathlib states only one direction of the equivalence in item (3). The
@@ -6280,6 +6280,14 @@ prop:sober-criteria:
     note: >-
       For quasi-sober T0 spaces, the bijection of item (1) as an isomorphism of ordered sets. The points
       carry the specialisation order. Item (2) is not in Mathlib.
+    checked: 2026-12-23
+
+prop:sober-separation:
+  - decl: R1Space.quasiSober
+    match: partial
+    note: >-
+      The first claim, that every R1 space is quasi-sober. The other claims follow from it, because
+      Mathlib has no class of sober spaces: Hausdorff spaces are R1 spaces and T0 spaces.
     checked: 2026-12-23
 
 prop:sober-permanence:

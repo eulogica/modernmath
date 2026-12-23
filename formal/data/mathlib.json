@@ -36260,6 +36260,14 @@
    "start": 1125,
    "kind": "theorem"
   },
+  "R1Space.quasiSober": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 245,
+   "end": 252,
+   "start": 240,
+   "kind": "instance"
+  },
   "R1Space.t2Space_iff_t0Space": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
    "module": "Mathlib.Topology.Separation.Hausdorff",

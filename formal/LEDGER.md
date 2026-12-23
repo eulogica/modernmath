@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 7359 | 93 | 0 | 7452 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 7360 | 93 | 0 | 7453 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -4596,6 +4596,7 @@ group.
 | `R0Space.closure_singleton` | Mathlib | lemma | `Mathlib/Topology/Separation/Basic.lean`, line 325 | `prop:r0-spaces` | Mathlib |  |
 | `R1Space` | Mathlib | class | `Mathlib/Topology/Separation/Basic.lean`, line 949 | `def:hausdorff-space` | Mathlib |  |
 | `R1Space.iInf` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1125 | `prop:hausdorff-permanence` | Mathlib |  |
+| `R1Space.quasiSober` | Mathlib | instance | `Mathlib/Topology/Sober.lean`, line 245 | `prop:sober-separation` | Mathlib |  |
 | `R1Space.t2Space_iff_t0Space` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 134 | `thm:hausdorff-criteria` | Mathlib |  |
 | `RCLike.geometric_hahn_banach_closed_compact` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Separation.lean`, line 347 | `thm:separation` | Mathlib |  |
 | `RCLike.geometric_hahn_banach_compact_closed` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Separation.lean`, line 339 | `thm:locally-convex-separation` | Mathlib |  |
