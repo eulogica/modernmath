@@ -32,7 +32,8 @@ groups.
 Cauchy's textbook of 1821 calls a function of a real variable continuous between two limits if there an infinitely small
 increment of the variable always produces an infinitely small increment of the function (Chapter II, §2 of
 {cite}`Cauchy1821`). The intermediate value theorem is deduced from the picture of a curve that meets a line (Chapter II, §2,
-Theorem 4 of {cite}`Cauchy1821`). The book also determines the continuous additive functions (Chapter V, §1, Problem 1 of
+Theorem 4 of {cite}`Cauchy1821`), and a note at the end of the book proves it by repeated subdivision of the interval (Note III,
+Theorem 1 of {cite}`Cauchy1821`). The book also determines the continuous additive functions (Chapter V, §1, Problem 1 of
 {cite}`Cauchy1821`), and it states a criterion for the convergence of series with the largest limit of a sequence, which is now
 called its limit superior (Chapter VI, §2, Theorem 1 of {cite}`Cauchy1821`).
 
