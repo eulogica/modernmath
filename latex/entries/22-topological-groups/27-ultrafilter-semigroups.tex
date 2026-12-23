@@ -1,0 +1,229 @@
+\section{Semigroups of ultrafilters}\label{sec:ultrafilter-semigroups}
+
+The ultrafilters on a semigroup form a semigroup themselves: a set belongs to the product of
+two ultrafilters $p$ and $q$ if, for $p$-almost all elements $x$ and then for $q$-almost all
+elements $y$, it contains $xy$. For example, the product of the principal ultrafilters at $x$ and at
+$y$ is the principal ultrafilter at $xy$, so the new semigroup contains the given one. In the
+topology of the space of ultrafilters (Definition~\ref{def:ultrafilter-space}) it is compact, and
+multiplication by a fixed ultrafilter on the right is continuous. Such a semigroup contains an
+idempotent, that is, an element $e$ with $ee=e$. Idempotent ultrafilters are not visible in the
+given semigroup, and they are the main tool in the proof of Hindman's theorem
+(Section~\ref{sec:hindman-theorem}).
+
+This entry contains the following statements.
+\begin{itemize}
+\item Theorem~\ref{thm:compact-semigroup-idempotent}: a compact Hausdorff semigroup in which the
+  product is continuous in the left factor contains an idempotent.
+\item Corollary~\ref{cor:compact-subsemigroup-idempotent}: the same for compact subsemigroups.
+\item Definition~\ref{def:ultrafilter-product}: the product of two ultrafilters.
+\item Proposition~\ref{prop:ultrafilter-semigroup}: the product is associative and continuous in
+  the left factor.
+\item Proposition~\ref{prop:ultrafilter-product-unique}: the product is determined by its
+  continuity and by the products of principal ultrafilters.
+\item Corollary~\ref{cor:idempotent-ultrafilter}: every nonempty semigroup has an idempotent
+  ultrafilter.
+\item Example~\ref{ex:positive-integer-ultrafilters}: for the sum of positive integers, an
+  idempotent ultrafilter contains the multiples of every integer, and the sum of ultrafilters
+  is not commutative.
+\end{itemize}
+
+A \emph{semigroup} is a set with an associative operation. Another convention for the product of
+ultrafilters exchanges the roles of the two factors, and then multiplication by a fixed ultrafilter on the
+left is continuous. Theorem~\ref{thm:compact-semigroup-idempotent} and its corollary are also called the
+Ellis--Numakura lemma. Compact semigroups in which the product is continuous in the left factor
+are also used in topological dynamics (Section~\ref{sec:semigroup}).
+
+\begin{theorem}[Idempotents in compact semigroups]\label{thm:compact-semigroup-idempotent}
+\uses{def:rt-semigroup, def:compact-space, def:hausdorff-space, def:continuous-map}
+\origin{\cite[Lemma~1]{Ellis1958}; \cite[Theorem~2.5]{HindmanStrauss2012}}
+Let $S$ be a nonempty semigroup with a compact Hausdorff topology in which the map
+$p\mapsto pq$ is continuous for every $q\in S$. Then $S$ contains an idempotent.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:zorn-lemma, thm:compact-criteria, prop:compact-sets, thm:compact-sets-hausdorff, thm:continuity-criteria}
+Let $\mathcal{A}$ be the set of the nonempty closed sets $A\subseteq S$ such that $yz\in A$ for all
+$y,z\in A$. It contains $S$. The intersection of a nonempty chain of elements of $\mathcal{A}$ is
+closed under products, it is a closed set, and it is nonempty because $S$ is compact
+(Theorem~\ref{thm:compact-criteria}). By Zorn's lemma (Theorem~\ref{thm:zorn-lemma}), applied to
+$\mathcal{A}$ with the reverse inclusion, there is a set $A\in\mathcal{A}$ that contains no other
+element of $\mathcal{A}$.
+
+Let $x\in A$. The set $Ax=\{yx:y\in A\}$ is the image of the compact set $A$ under a continuous map,
+so it is compact (Proposition~\ref{prop:compact-sets}) and therefore closed
+(Theorem~\ref{thm:compact-sets-hausdorff}). It is nonempty and contained in $A$, and
+$(yx)(zx)=(yxz)x\in Ax$ for all $y,z\in A$. Hence $Ax\in\mathcal{A}$ and $Ax=A$. So the set
+$B=\{y\in A:yx=x\}$ is nonempty. It is closed, because it is the intersection of $A$ with the inverse
+image of the closed set $\{x\}$ under a continuous map (Theorem~\ref{thm:continuity-criteria}), and
+$(yz)x=y(zx)=yx=x$ for all $y,z\in B$. Hence $B\in\mathcal{A}$ and $B=A$. So $x\in B$, that is,
+$xx=x$.
+\end{proof}
+
+\begin{corollary}[Idempotents in compact subsemigroups]\label{cor:compact-subsemigroup-idempotent}
+\uses{def:rt-semigroup, def:compact-space, def:hausdorff-space, def:continuous-map}
+Let $S$ be a semigroup with a Hausdorff topology in which the map $p\mapsto pq$ is continuous for
+every $q\in S$. Let $T\subseteq S$ be a nonempty compact set such that $pq\in T$ for all $p,q\in T$.
+Then $T$ contains an idempotent.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:compact-semigroup-idempotent, prop:compact-sets, prop:hausdorff-permanence, prop:subspace-maps}
+The set $T$ is a semigroup. As a subspace of $S$ it is a compact Hausdorff space
+(Propositions~\ref{prop:compact-sets} and~\ref{prop:hausdorff-permanence}), and the map
+$p\mapsto pq$ from $T$ to $T$ is continuous for every $q\in T$ (Proposition~\ref{prop:subspace-maps}).
+So Theorem~\ref{thm:compact-semigroup-idempotent} applies to $T$.
+\end{proof}
+
+\begin{definition}[Product of ultrafilters]\label{def:ultrafilter-product}
+\uses{def:ultrafilter}
+\origin{\cite[Theorem~4.12]{HindmanStrauss2012}}
+Let $S$ be a semigroup. For $x\in S$ and $A\subseteq S$ let
+\[
+x^{-1}A=\{y\in S:xy\in A\};
+\]
+the element $x$ need not have an inverse. The \emph{product} of two ultrafilters $p$ and $q$ on $S$
+is
+\[
+p\cdot q=\bigl\{A\subseteq S:\{x\in S:x^{-1}A\in q\}\in p\bigr\}.
+\]
+If the operation of $S$ is written as an addition, we write
+$-x+A$ for $x^{-1}A$ and $p+q$ for the product, which is then called the \emph{sum} of $p$ and $q$.
+\end{definition}
+
+\begin{proposition}[The semigroup of ultrafilters]\label{prop:ultrafilter-semigroup}
+\uses{def:ultrafilter-product, def:ultrafilter, def:ultrafilter-space, def:rt-semigroup, def:continuous-map, def:compact-space, def:hausdorff-space}
+\origin{\cite[Theorem~4.4]{HindmanStrauss2012}; \cite[Theorem~4.1]{HindmanStrauss2012}}
+Let $S$ be a semigroup.
+\begin{enumerate}
+\item Let $p$ and $q$ be ultrafilters on $S$. Then $p\cdot q$ is an ultrafilter on $S$. A property of
+  the elements of $S$ holds for $p\cdot q$-almost all elements if and only if, for $p$-almost all $x$, it
+  holds for $xy$ for $q$-almost all $y$.
+\item The product of ultrafilters is associative. So $\operatorname{Ult}(S)$ is a semigroup.
+\item For every ultrafilter $q$ on $S$ the map $p\mapsto p\cdot q$ from $\operatorname{Ult}(S)$ to itself is
+  continuous. So $\operatorname{Ult}(S)$ is a compact right
+  topological semigroup, and its topology is Hausdorff.
+\item Let $x\in S$ and let $q$ be an ultrafilter on $S$. The product $\pi_S(x)\cdot q$ of the principal
+  ultrafilter at $x$ with $q$ is the image of $q$ under the map $y\mapsto xy$. In particular
+  $\pi_S(x)\cdot\pi_S(y)=\pi_S(xy)$ for all $x,y\in S$, and the map $q\mapsto\pi_S(x)\cdot q$ from
+  $\operatorname{Ult}(S)$ to itself is continuous for every $x\in S$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:ultrafilter-properties, prop:ultrafilter-images, thm:ultrafilter-space-compact, thm:continuity-criteria}
+(1) For $A\subseteq S$ let $A_q=\{x\in S:x^{-1}A\in q\}$, so that $A\in p\cdot q$ means $A_q\in p$. For all
+$x\in S$ and $A,B\subseteq S$ we have $x^{-1}S=S$, $x^{-1}(A\cap B)=x^{-1}A\cap x^{-1}B$, and
+$x^{-1}(S\setminus A)=S\setminus x^{-1}A$. Since $q$ is an ultrafilter, it follows that $S_q=S$,
+$(A\cap B)_q=A_q\cap B_q$, and $(S\setminus A)_q=S\setminus A_q$
+(Proposition~\ref{prop:ultrafilter-properties}). Since $p$ is an ultrafilter, $S\in p\cdot q$; the set
+$A\cap B$ belongs to $p\cdot q$ if and only if both $A$ and $B$ do; and exactly one of $A$ and
+$S\setminus A$ belongs to $p\cdot q$. So $p\cdot q$ is an ultrafilter; if $A\in p\cdot q$ and
+$A\subseteq B$, then $B\in p\cdot q$, because $A=A\cap B$. For the last assertion let $A$ be the set of the
+elements that have the property.
+
+(2) Let $p$, $q$, and $r$ be ultrafilters on $S$ and $A\subseteq S$. By (1), used twice, $A$ belongs to
+$(p\cdot q)\cdot r$ if and only if for $p$-almost all $x$, for $q$-almost all $y$, and for $r$-almost
+all $z$ we have $(xy)z\in A$, and $A$ belongs to $p\cdot(q\cdot r)$ if and only if the same holds with
+$x(yz)\in A$.
+
+(3) Let $A\subseteq S$. With the notation of (1), the inverse image of $\widehat{A}$ under $p\mapsto p\cdot q$ is
+$\widehat{A_q}$, which is open. The sets $\widehat{A}$ form a base of the topology of
+$\operatorname{Ult}(S)$, so the map is continuous (Theorem~\ref{thm:continuity-criteria}). The space
+$\operatorname{Ult}(S)$ is a compact Hausdorff space by Theorem~\ref{thm:ultrafilter-space-compact}.
+
+(4) A set $A\subseteq S$ belongs to $\pi_S(x)\cdot q$ if and only if $x\in A_q$, that is, if and only if
+$x^{-1}A\in q$, and $x^{-1}A$ is the inverse image of $A$ under the map $y\mapsto xy$. So
+$\pi_S(x)\cdot q$ is the image of $q$ under this map. The image of the principal ultrafilter at $y$ is the
+principal ultrafilter at $xy$ (Proposition~\ref{prop:ultrafilter-images}). The inverse image of
+$\widehat{A}$ under $q\mapsto\pi_S(x)\cdot q$ is the open set $\widehat{x^{-1}A}$.
+\end{proof}
+
+\begin{proposition}[Uniqueness of the product]\label{prop:ultrafilter-product-unique}
+\uses{def:ultrafilter-product, def:ultrafilter-space, def:continuous-map}
+\origin{\cite[Theorem~4.1]{HindmanStrauss2012}}
+Let $S$ be a semigroup, and let $*$ be a binary operation on $\operatorname{Ult}(S)$ such that
+$\pi_S(x)*\pi_S(y)=\pi_S(xy)$ for all $x,y\in S$, the map $p\mapsto p*q$ is continuous for every
+$q\in\operatorname{Ult}(S)$, and the map $q\mapsto\pi_S(x)*q$ is continuous for every $x\in S$. Then
+$p*q=p\cdot q$ for all $p,q\in\operatorname{Ult}(S)$.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:ultrafilter-semigroup, prop:ultrafilter-space, thm:ultrafilter-space-compact, prop:closed-conditions-dense}
+The set $\pi_S(S)$ is dense in $\operatorname{Ult}(S)$ (Proposition~\ref{prop:ultrafilter-space}), which is a
+Hausdorff space. So two continuous maps from $\operatorname{Ult}(S)$ to itself are equal if they agree on
+$\pi_S(S)$ (Proposition~\ref{prop:closed-conditions-dense}). By
+Proposition~\ref{prop:ultrafilter-semigroup} this applies, for every $x\in S$, to the maps
+$q\mapsto\pi_S(x)*q$ and $q\mapsto\pi_S(x)\cdot q$. Then it applies, for every
+$q\in\operatorname{Ult}(S)$, to the maps $p\mapsto p*q$ and $p\mapsto p\cdot q$.
+\end{proof}
+
+\begin{corollary}[Idempotent ultrafilters]\label{cor:idempotent-ultrafilter}
+\uses{def:ultrafilter-product, def:ultrafilter-space}
+\origin{\cite[Section~4.1, after Definition~4.13]{HindmanStrauss2012}}
+Let $S$ be a semigroup. An ultrafilter $p$ on $S$ is \emph{idempotent} if $p\cdot p=p$.
+\begin{enumerate}
+\item Let $T\subseteq\operatorname{Ult}(S)$ be a nonempty closed set such that $p\cdot q\in T$ for all
+  $p,q\in T$. Then $T$ contains an idempotent ultrafilter. In particular there is an idempotent
+  ultrafilter on $S$ if $S$ is nonempty.
+\item An ultrafilter $p$ on $S$ is idempotent if and only if $\{x\in S:x^{-1}A\in p\}\in p$ for every
+  $A\in p$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\uses{cor:compact-subsemigroup-idempotent, prop:ultrafilter-semigroup, thm:ultrafilter-space-compact, prop:compact-sets, prop:ultrafilter-properties}
+(1) A closed subset of the compact space $\operatorname{Ult}(S)$ is compact
+(Proposition~\ref{prop:compact-sets}), so Corollary~\ref{cor:compact-subsemigroup-idempotent} applies to $T$ by
+Proposition~\ref{prop:ultrafilter-semigroup}. If $S$ is nonempty, we may take
+$T=\operatorname{Ult}(S)$, which contains the principal ultrafilters.
+
+(2) The condition says that $p\subseteq p\cdot p$. Since $p$ is a maximal proper filter
+(Proposition~\ref{prop:ultrafilter-properties}) and $p\cdot p$ is a proper filter, this is equivalent to
+$p=p\cdot p$.
+\end{proof}
+
+\begin{example}[Ultrafilters on the positive integers]\label{ex:positive-integer-ultrafilters}
+\uses{cor:idempotent-ultrafilter, def:ultrafilter-product, prop:ultrafilter-semigroup, prop:ultrafilter-properties, lem:ultrafilter-lemma}
+Let $S$ be the semigroup of the positive integers with addition.
+\begin{enumerate}
+\item Let $p$ be an idempotent ultrafilter on $S$. The sum of the principal ultrafilter at $n$ with
+  itself is the principal ultrafilter at $2n$, so $p$ is nonprincipal. For every $k\geq1$ the set of the
+  multiples of $k$ belongs to $p$. Indeed $S$ is the union of the $k$ residue classes modulo $k$, so one
+  of them, say the class $R$ of $r$, belongs to $p$. If $x\in R$, then $x+y$ belongs to the class $R'$ of
+  $2r$ for every $y\in R$. So $R\subseteq-x+R'$ for every $x\in R$, hence $R'\in p+p=p$. Different
+  classes are disjoint, so $R'=R$, that is, $k$ divides $2r-r=r$.
+\item The sum of ultrafilters on $S$ is not commutative. Let $X=\{2^a:a\text{ even}\}$ and
+  $Y=\{2^b:b\text{ odd}\}$, and let $p$ and $q$ be nonprincipal ultrafilters on $S$ with $X\in p$ and
+  $Y\in q$. They exist by the ultrafilter lemma (Lemma~\ref{lem:ultrafilter-lemma}), because the sets
+  $X\setminus F$ with $F$ finite have the finite intersection property, and so have the sets
+  $Y\setminus F$. Let $A$ be the set of the numbers $2^a+2^b$ with $a$ even, $b$ odd, and $a<b$, and let
+  $B$ be the set of those with $a$ even, $b$ odd, and $b<a$. By the uniqueness of binary expansions
+  $A\cap B=\emptyset$. For every $x\in X$ the set $-x+A$ contains all but finitely many elements of
+  $Y$, so it belongs to $q$, and hence $A\in p+q$. In the same way $B\in q+p$. So $p+q\neq q+p$.
+\end{enumerate}
+\end{example}
+
+\history
+
+Idempotents in compact semigroups were first found for semigroups whose product is continuous as a map of two
+variables, by Numakura in 1952 \cite{Numakura1952} and by Wallace. The first proof that uses continuity in
+one factor only seems to be that of Ellis, in a paper of 1958 on distal transformation groups
+\cite[Lemma~1]{Ellis1958}. This is the account that Hindman and Strauss give in the notes to the second
+chapter of their book \cite[Section~2.6]{HindmanStrauss2012}.
+
+The space of ultrafilters on a set $S$ is the Stone--Čech compactification of the discrete space $S$, and is
+often written $\beta S$. Hindman and Strauss report that Day was the first to extend the operation of a
+semigroup $S$ to $\beta S$, implicitly, with methods of Arens, and that Civin and Yood seem to have been the first
+to state it. They regarded $\beta S$ as a subspace of the dual of a space of functions. For groups, the extension
+to $\beta S$ as a space of ultrafilters is in the lectures of Ellis on topological dynamics of 1969
+\cite[Chapter~8]{Ellis1969}, \cite[Section~4.6]{HindmanStrauss2012}.
+
+The text follows the book of Hindman and Strauss \cite[Chapters~2 and~4]{HindmanStrauss2012}.
+
+% formalisation-note
+
+The theorem on idempotents and its version for compact subsemigroups are formalised in Mathlib, in the
+file \texttt{Mathlib/Topology/Algebra/Semigroup.lean}, and the product of ultrafilters in the file
+\texttt{Mathlib/Combinatorics/Hindman.lean}, both by David Wärn. Both files have versions for
+additive semigroups. Proposition~\ref{prop:ultrafilter-product-unique} and
+Example~\ref{ex:positive-integer-ultrafilters} are not in Mathlib.

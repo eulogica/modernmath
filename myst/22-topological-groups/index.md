@@ -12,7 +12,7 @@ topological groups whose topology is separable and completely metrizable, and
 their main classes; locally compact groups, Pontryagin duality, and
 categories of topological abelian groups; unitary representations of locally
 compact groups and Moore groups; topological groupoids and their
-cohomology; and the properly discontinuous actions of discrete groups. Permanent tags assigned in this area
+cohomology; semigroups of ultrafilters; and the properly discontinuous actions of discrete groups. Permanent tags assigned in this area
 begin with F; items that already had a tag keep it.
 
 Its entries are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
@@ -30,7 +30,9 @@ linear groups. It then turns to [Polish groups and their metrics](#sec-polish-gr
 [subgroups, quotients, and homomorphisms](#sec-subgroups-quotients), and
 [universal Polish groups](#sec-universal), and takes up the main classes of Polish groups in
 turn: [non-Archimedean groups](#sec-non-archimedean), [TSI groups](#sec-tsi),
-[CLI groups](#sec-cli), and [abelian groups](#sec-abelian). It ends with
+[CLI groups](#sec-cli), and [abelian groups](#sec-abelian). It treats the
+idempotents of compact semigroups and the
+[semigroup of the ultrafilters on a semigroup](#sec-ultrafilter-semigroups). It ends with
 [topological groupoids and their continuous cohomology](#sec-topological-groupoids), the
 [cohomological length of groupoids](#sec-cohomological-length-groupoids), and the equivalence of
 [exactness and amenability at infinity](#sec-exactness-amenability-groupoids) for étale

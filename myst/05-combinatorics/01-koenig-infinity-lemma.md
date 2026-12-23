@@ -215,6 +215,9 @@ restriction to $V_n$ is $c_n$ for every $n$. Two adjacent vertices belong to a c
 $V_n$, so they have different colours.
 :::
 
+The same holds for graphs with an arbitrary set of vertices, by the De Bruijn–Erdős theorem
+({prf:ref}`thm-de-bruijn-erdos`).
+
 % history
 
 Infinite graphs were introduced by Dénes Kőnig in a paper of 1916 on graphs and their

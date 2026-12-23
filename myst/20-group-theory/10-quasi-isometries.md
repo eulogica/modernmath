@@ -62,22 +62,14 @@ point $x_0\in X$, the map $\gamma\mapsto\gamma\cdot x_0$ is a quasi-isometry fro
 $\Gamma$, with a word metric, to $X$.
 :::
 
-:::{prf:theorem} Hall's selection theorem
-:label: thm-hall-selection
-
-Let $A$ and $B$ be sets and let $\alpha$ assign to each $a\in A$ a finite subset
-$\alpha(a)$ of $B$. There is an injective map $f\colon A\to B$ with $f(a)\in\alpha(a)$
-for every $a\in A$ if and only if
-$|S|\leq\bigl|\bigcup_{s\in S}\alpha(s)\bigr|$ for every finite subset $S$ of $A$.
-:::
-
 :::{prf:theorem} Bi-Lipschitz equivalence of nonamenable groups
 :label: thm-whyte-bilipschitz
 
 Quasi-isometric finitely generated nonamenable groups are bi-Lipschitz equivalent. More precisely, if $f$ is a quasi-isometry
 between finitely generated nonamenable groups with word metrics, then there is a
 bi-Lipschitz bijection at bounded distance from $f$. The injection at bounded distance from $f$ on
-which the proof rests is obtained from Hall's selection theorem.
+which the proof rests is obtained from Hall's selection theorem
+({prf:ref}`thm-hall-selection`).
 :::
 
 % history
@@ -103,8 +95,7 @@ a homology theory of Block and Weinberger that vanishes in degree zero for nonam
 the hypothesis of nonamenability it fails: Dymarz found in 2010 finitely generated groups that
 are quasi-isometric but not bi-Lipschitz equivalent {cite:p}`Dymarz2010`.
 
-Hall's selection theorem is due to Philip Hall for finite families of sets, in 1935
-{cite:p}`Hall1935`, and to Marshall Hall for infinite families of finite sets, in 1948
-{cite:p}`Hall1948`. The definitions follow the book of Bridson and Haefliger
-{cite:p}`BridsonHaefliger1999`, and the last two theorems the paper of Whyte
+The history of Hall's selection theorem is told with
+[Hall's marriage theorem](#sec-hall-marriage-theorem). The definitions follow the book of Bridson
+and Haefliger {cite:p}`BridsonHaefliger1999`, and the last theorem the paper of Whyte
 {cite:p}`Whyte1999`.
