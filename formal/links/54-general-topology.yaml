@@ -4748,3 +4748,320 @@ thm:hausdorff-alexandroff:
       Mathlib states the theorem for a nonempty compact metric space. The second declaration is the
       retraction onto a closed subset that the proof uses.
     checked: 2026-12-22
+
+# Uniform spaces: topology, completeness, completions, compactness and non-Archimedean uniformities.
+
+def:entourage-base:
+  - decl: [SetRel.inv, SetRel.comp, SetRel.IsSymm, SetRel.ball]
+    match: definition
+    note: >-
+      Mathlib writes a fundamental system of entourages as a basis of the filter of entourages. Its
+      composite is written in the other order, so SetRel.comp A B is B∘A here, and SetRel.ball A x is
+      the set of the points y with (y,x) in A.
+    checked: 2026-12-23
+
+prop:entourage-bases:
+  - decl: [UniformSpace.Core.mkOfBasis, UniformSpace.hasBasis_symmetric, eventually_uniformity_iterate_comp_subset, Filter.HasBasis.uniformContinuous_iff]
+    match: partial
+    note: >-
+      The first declaration constructs the uniformity of item (1), the next two are the first claims of
+      item (2), and the last one is item (3). The converse in item (1) and the claim on the powers of a
+      fundamental system are not stated.
+    checked: 2026-12-23
+
+prop:uniform-topology:
+  - decl: [nhds_basis_uniformity, isOpen_iff_ball_subset, Filter.HasBasis.biInter_biUnion_ball, Dense.biUnion_uniformity_ball, closure_eq_uniformity, nhdsSet_diagonal_le_uniformity, uniformity_hasBasis_open_symmetric, uniformity_hasBasis_closed, Filter.HasBasis.uniformity_closure]
+    match: partial
+    note: >-
+      The first two declarations are item (1), the next three are item (2) and the last four are item
+      (3). The closure in the product is stated for the system of all symmetric entourages, and the
+      closed entourages of item (3) are not stated to be symmetric.
+    checked: 2026-12-23
+
+prop:uniform-separation:
+  - decl: [inseparable_iff_ker_uniformity, UniformSpace.to_regularSpace, t0Space_iff_ker_uniformity, isClosed_of_spaced_out]
+    match: partial
+    note: >-
+      The first declaration is item (1), the next two are item (2) and the last one is item (3). The
+      formula for the closure of a point is not stated, and that a regular T₀ space is a Hausdorff space
+      is a general result of Mathlib.
+    checked: 2026-12-23
+
+def:initial-uniformity:
+  - decl: [UniformSpace.comap, UniformSpace.le_def, instUniformSpaceSubtype, Pi.uniformSpace, UniformSpace.isGLB_sInf]
+    match: definition
+    note: >-
+      Mathlib has the inverse image of a uniformity and the least upper bound of a family of
+      uniformities, and the initial uniformity is the least upper bound of the inverse images. In its
+      order finer uniformities are smaller, so the least upper bound is written as an infimum.
+    checked: 2026-12-23
+
+prop:initial-uniformity:
+  - decl: [uniformContinuous_iInf_rng, "uniformContinuous_comap'", uniformContinuous_pi, UniformSpace.toTopologicalSpace_iInf, UniformSpace.toTopologicalSpace_comap, toTopologicalSpace_subtype, UniformSpace.comap_iInf, UniformSpace.comap_comap, UniformSpace.toTopologicalSpace_mono]
+    match: same
+    note: >-
+      The first three declarations are item (1), the next three are item (2), then two are item (3) and
+      one is item (4). Items (1) to (3) follow by writing the initial uniformity as the infimum of the
+      inverse images.
+    checked: 2026-12-23
+
+def:uniform-embedding:
+  - decl: [UniformEquiv, IsUniformInducing, IsUniformEmbedding]
+    match: definition
+    note: >-
+      A uniform isomorphism is a map with a given inverse in Mathlib.
+    checked: 2026-12-23
+
+prop:uniform-embeddings:
+  - decl: [IsUniformInducing.uniformContinuous, IsUniformInducing.isInducing, IsUniformInducing.isUniformEmbedding, IsUniformEmbedding.isEmbedding, UniformEquiv.isUniformEmbedding, IsUniformInducing.uniformContinuous_iff, IsUniformInducing.of_comp_iff, IsUniformInducing.of_comp, UniformEquiv.ofIsUniformEmbedding, Equiv.toUniformEquivOfIsUniformInducing, IsUniformInducing.prod]
+    match: partial
+    note: >-
+      The first five declarations are item (1), the next three are item (2), then two are item (3) and
+      one is item (4) for the product of two maps.
+    checked: 2026-12-23
+
+ex:uniformities:
+  - decl: [DiscreteUniformity, discreteUniformity_iff_setRelId_mem_uniformity, DiscreteUniformity.uniformContinuous, top_uniformity, UniformSpace.toTopologicalSpace_top, UniformSpace.ofFun, UniformSpace.hasBasis_ofFun, AbsoluteValue.uniformSpace]
+    match: partial
+    note: >-
+      The first three declarations are item (1), the next two are item (2) and the last three are item
+      (4), where Mathlib has distances with values in ordered monoids. Items (3) and (5) are not stated.
+    checked: 2026-12-23
+
+def:cauchy-filter:
+  - decl: [Cauchy, CauchySeq, cauchySeq_iff, IsComplete, CompleteSpace]
+    match: definition
+    note: >-
+      Mathlib defines a Cauchy filter by the condition that the product of the filter with itself is
+      finer than the filter of entourages. The declaration CauchySeq is for families indexed by a
+      preordered set.
+    checked: 2026-12-23
+
+prop:cauchy-filters:
+  - decl: [Filter.HasBasis.cauchy_iff, Cauchy.mono, cauchy_nhds, le_nhds_iff_adhp_of_cauchy, Cauchy.map, "cauchy_iInf_uniformSpace'", cauchy_comap_uniformSpace, IsUniformInducing.cauchy_map_iff, "cauchy_pi_iff'"]
+    match: same
+    note: >-
+      The first two declarations are item (1), the next two are item (2), then one is item (3) and the
+      last four are item (4). That a filter with a limit is a Cauchy filter follows from the second and
+      the third declaration.
+    checked: 2026-12-23
+
+thm:complete-uniform-criteria:
+  - decl: [isComplete_iff_clusterPt, "isComplete_iff_ultrafilter'", completeSpace_coe_iff_isComplete, cauchySeq_tendsto_of_isComplete, completeSpace_iff_ultrafilter]
+    match: partial
+    note: >-
+      Mathlib states that (a) is equivalent to (b), (c) and (e), and that (a) implies (d). The last
+      declaration is the criterion (c) for the whole space. That (d) implies (a) and the criterion by
+      closed sets are not stated.
+    checked: 2026-12-23
+
+prop:complete-uniform-permanence:
+  - decl: [IsClosed.isComplete, IsComplete.isClosed, IsComplete.union, isCompact_iff_totallyBounded_isComplete, IsUniformInducing.isComplete_iff, IsUniformInducing.completeSpace_congr, completeSpace_extension, Pi.complete, completeSpace_prod_of_nonempty]
+    match: partial
+    note: >-
+      The first two declarations are item (1) for closed subsets of a complete space, the next two are
+      item (2), then two are item (3), one is item (4) and two are item (5). The converse in item (5) is
+      stated for two factors.
+    checked: 2026-12-23
+
+thm:sequential-completeness:
+  - decl: [UniformSpace.complete_of_convergent_controlled_sequences, UniformSpace.complete_of_cauchySeq_tendsto, cauchySeq_tendsto_of_complete]
+    match: same
+    note: >-
+      The first declaration is the second claim of the theorem, and the other two are the first claim.
+    checked: 2026-12-23
+
+def:totally-bounded-uniform:
+  - decl: [TotallyBounded]
+    match: definition
+    checked: 2026-12-23
+
+prop:totally-bounded-uniform:
+  - decl: [totallyBounded_iff_subset, TotallyBounded.subset, TotallyBounded.closure, totallyBounded_iUnion, TotallyBounded.image, totallyBounded_image_iff, totallyBounded_iff_ultrafilter, totallyBounded_iff_filter, CauchySeq.totallyBounded_range]
+    match: partial
+    note: >-
+      The first declaration is part of item (1), the next three are item (2), then two are item (3) for
+      one map, two are item (4) and one is item (5). Initial uniformities of families of maps and
+      products are not treated, nor are the unions of small sets in item (1).
+    checked: 2026-12-23
+
+thm:compact-uniform:
+  - decl: [isCompact_iff_totallyBounded_isComplete]
+    match: same
+    checked: 2026-12-23
+
+cor:compact-closure-uniform:
+  - decl: [TotallyBounded.isCompact_of_isClosed, isCompact_closure_interUnionBalls]
+    match: partial
+    note: >-
+      The first declaration is item (1) for closed sets, and it gives one direction of item (1) because
+      the closure of a totally bounded set is totally bounded. The second one is item (2).
+    checked: 2026-12-23
+
+ex:complete-uniform-spaces:
+  - decl: [DiscreteUniformity.eq_pure_of_cauchy]
+    match: partial
+    note: >-
+      This is the first claim of item (1).
+    checked: 2026-12-23
+
+prop:uniform-separation-quotient:
+  - decl: [SeparationQuotient.uniformity_eq, SeparationQuotient.isUniformInducing_mk, SeparationQuotient.uniformContinuous_dom, "SeparationQuotient.lift'", "SeparationQuotient.lift'_mk", "SeparationQuotient.uniformContinuous_lift'", SeparationQuotient.map, SeparationQuotient.map_mk, SeparationQuotient.uniformContinuous_map, SeparationQuotient.map_unique]
+    match: partial
+    note: >-
+      The first two declarations are item (1), and the other ones are item (2). In Mathlib the maps of
+      item (2) are defined for all maps, with junk values if the map is not uniformly continuous. The
+      uniqueness in item (1) and item (3) are not stated.
+    checked: 2026-12-23
+
+prop:extension-cauchy:
+  - decl: [IsDenseInducing.continuous_extend_of_cauchy]
+    match: partial
+    note: >-
+      Mathlib states that the extension is continuous if the images of the filters are Cauchy filters,
+      and its extension is the map that takes the limits of these filters. The converse is not stated.
+    checked: 2026-12-23
+
+thm:uniform-space-extension:
+  - decl: [uniformly_extend_spec, uniformly_extend_of_ind, uniformContinuous_uniformly_extend, uniformly_extend_unique, IsDenseInducing.isUniformInducing_extend]
+    match: partial
+    note: >-
+      The first four declarations are item (1), and the last one is the first claim of item (2). The
+      uniform isomorphism of item (2) is stated for completions only, see the link of
+      Theorem~\ref{thm:uniform-completion}.
+    checked: 2026-12-23
+
+def:uniform-completion:
+  - decl: [UniformSpace.Completion, UniformSpace.Completion.cPkg]
+    match: definition
+    note: >-
+      Mathlib has the conditions of this definition as the structure AbstractCompletion, with a T₀
+      space, which is the same as a Hausdorff space here. The second declaration says that its
+      completion of a uniform space has this structure.
+    checked: 2026-12-23
+
+thm:uniform-completion:
+  - decl: [UniformSpace.Completion, UniformSpace.Completion.cPkg, UniformSpace.Completion.isUniformInducing_coe, UniformSpace.Completion.denseRange_coe, CauchyFilter, AbstractCompletion.extend_coe, AbstractCompletion.uniformContinuous_extend, AbstractCompletion.extend_unique, AbstractCompletion.compareEquiv, AbstractCompletion.compare_coe]
+    match: partial
+    note: >-
+      The first five declarations are item (1), with the space of Cauchy filters that is used in the
+      proof, the next three are item (2), and the last two are item (3). The uniqueness in item (2) is
+      stated for uniformly continuous maps. Item (4) is not stated.
+    checked: 2026-12-23
+
+prop:uniform-completion-maps:
+  - decl: [AbstractCompletion.map, AbstractCompletion.uniformContinuous_map, AbstractCompletion.map_coe, AbstractCompletion.map_unique, AbstractCompletion.map_id, AbstractCompletion.map_comp, AbstractCompletion.isUniformInducing_extend, AbstractCompletion.mapEquiv, UniformSpace.Completion.completionSeparationQuotientEquiv, UniformSpace.Completion.uniformContinuous_completionSeparationQuotientEquiv, UniformSpace.Completion.uniformContinuous_completionSeparationQuotientEquiv_symm, AbstractCompletion.prod, AbstractCompletion.extend₂, AbstractCompletion.extension₂_coe_coe, AbstractCompletion.uniformContinuous_extension₂]
+    match: partial
+    note: >-
+      The first eight declarations are item (1), where a uniform isomorphism of the completions is
+      stated for uniform isomorphisms of the spaces only, the next three are item (2), then one is item
+      (3) for two factors, and the last three are item (5). Item (4) is not stated.
+    checked: 2026-12-23
+
+prop:uniform-completion-properties:
+  - decl: [completeSpace_iff_isComplete_range, AbstractCompletion.ofComplete, UniformSpace.Completion.UniformCompletion.completeEquivSelf]
+    match: partial
+    note: >-
+      These declarations are parts of item (1): a space is complete if and only if its image under a
+      uniformly inducing map is complete, and a complete T₀ space is its own completion. Item (2) is not
+      stated.
+    checked: 2026-12-23
+
+ex:completion-rationals:
+  - decl: [Rat.uniformSpace_eq, rationalCauSeqPkg, CompareReals.bourbakiPkg, CompareReals.compareEquiv, CompareReals.compare_uc, CompareReals.compare_uc_symm]
+    match: same
+    note: >-
+      The first declaration compares the uniformity of the absolute value with values in the rational
+      numbers with that of the metric, and the other ones compare Mathlib's real numbers, which are
+      classes of Cauchy sequences, with the completion of the rational numbers by Cauchy filters.
+    checked: 2026-12-23
+
+thm:lebesgue-uniform:
+  - decl: [lebesgue_number_lemma, lebesgue_number_lemma_sUnion, lebesgue_number_lemma_nhds]
+    match: same
+    note: >-
+      The second declaration is for a set of open sets, and the third one is for a family of
+      neighbourhoods of the points.
+    checked: 2026-12-23
+
+prop:compact-thickenings:
+  - decl: [IsCompact.nhdsSet_basis_uniformity, lebesgue_number_of_compact_open, Disjoint.exists_uniform_thickening]
+    match: same
+    note: >-
+      The first two declarations are item (1), and the last one is item (2).
+    checked: 2026-12-23
+
+def:uniformisable-space:
+  - decl: [completelyRegularSpace_iff_exists_uniformSpace]
+    match: definition
+    note: >-
+      Mathlib has no name for uniformisable spaces. It writes the property as the existence of a uniform
+      space whose topology is the given one.
+    checked: 2026-12-23
+
+thm:uniformisable-spaces:
+  - decl: [completelyRegularSpace_iff_exists_uniformSpace, UniformSpace.toCompletelyRegularSpace, CompletelyRegularSpace.exists_uniformSpace]
+    match: same
+    note: >-
+      The second and the third declaration are the two directions. The proof in Mathlib does not use
+      pseudometrics: it applies the method of Urysohn's lemma to entourages, and it embeds a completely
+      regular space into its Stone--Čech compactification.
+    checked: 2026-12-23
+
+thm:compact-uniformity:
+  - decl: [nhdsSet_diagonal_eq_uniformity, unique_uniformity_of_compact, uniformSpaceOfCompactR1]
+    match: same
+    note: >-
+      The first two declarations are item (1), and the last one is item (2). The completeness and the
+      total boundedness are in the link of Theorem~\ref{thm:compact-uniform}.
+    checked: 2026-12-23
+
+thm:heine-cantor:
+  - decl: [CompactSpace.uniformContinuous_of_continuous, IsCompact.uniformContinuousOn_of_continuous, IsCompact.uniformContinuousAt_of_continuousAt]
+    match: partial
+    note: >-
+      The first declaration is item (1), the second one is item (1) for compact subsets, and the third
+      one is item (2). Item (3) is not stated.
+    checked: 2026-12-23
+
+prop:uniform-continuity-compact:
+  - decl: [Continuous.uniformContinuous_of_tendsto_cocompact, HasCompactMulSupport.uniformContinuous_of_continuous, IsCompact.mem_uniformity_of_prod]
+    match: general
+    note: >-
+      The declarations are the items (1), (2) and (3). Mathlib states item (2) for maps into uniform
+      spaces with a distinguished element, which is written as 1 or 0, and item (3) for maps that are
+      continuous on the product of a set and a compact set.
+    checked: 2026-12-23
+
+def:non-archimedean-uniformity:
+  - decl: [IsUltraUniformity]
+    match: definition
+    note: >-
+      Mathlib asks for a fundamental system of symmetric and transitive entourages. As entourages
+      contain the diagonal, these are equivalence relations.
+    checked: 2026-12-23
+
+prop:non-archimedean-balls:
+  - decl: [UniformSpace.isClopen_ball_of_isSymm_of_isTrans_of_mem_uniformity, UniformSpace.nhds_basis_clopens, TopologicalSpace.isTopologicalBasis_clopens]
+    match: partial
+    note: >-
+      The first declaration is item (1) for the equivalence classes, and the other two are item (2).
+      That the equivalence relation is open and closed in the product and item (3) are not stated.
+    checked: 2026-12-23
+
+prop:non-archimedean-permanence:
+  - decl: [IsUltraUniformity.comap, IsUltraUniformity.iInf, IsUltraUniformity.inf, IsUltraUniformity.prod, IsUltraUniformity.pi, IsUniformInducing.isUltraUniformity, IsUltraUniformity.cauchyFilter_iff, IsUltraUniformity.separationQuotient_iff, IsUltraUniformity.completion_iff]
+    match: partial
+    note: >-
+      The first five declarations are item (1), the next one is one direction of item (2), and the last
+      two are item (3). For the other direction of item (2) Mathlib has the case of the map from a space
+      to its space of Cauchy filters.
+    checked: 2026-12-23
+
+thm:zero-dimensional-uniformisable:
+  - decl: [TopologicalSpace.isTopologicalBasis_clopens]
+    match: partial
+    note: >-
+      Mathlib states that the topology of a non-Archimedean uniformity has a basis of open and closed
+      sets. The converse is not stated.
+    checked: 2026-12-23

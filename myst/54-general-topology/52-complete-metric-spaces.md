@@ -6,7 +6,7 @@ A pseudometric space is complete if every Cauchy sequence in it converges ({prf:
 space the complete subspaces are the closed ones ({prf:ref}`prop-complete-subspaces`). Completeness depends on the metric, and not only on its topology ({prf:ref}`ex-complete-metric-spaces`).
 
 Topological spaces that have a complete metric are studied in the section on Polish spaces ({prf:ref}`def-polish-space`). Complete topological groups are treated with their uniformities
-({prf:ref}`def-cauchy-nets`). Completions are treated in a section of their own ({prf:ref}`def-metric-completion`), and complete uniform spaces are not treated here.
+({prf:ref}`def-cauchy-nets`). Completions are treated in a section of their own ({prf:ref}`def-metric-completion`), and complete uniform spaces in [](#sec-complete-uniform-spaces).
 
 :::{prf:definition} Cauchy sequence, complete space
 :label: def-cauchy-sequence

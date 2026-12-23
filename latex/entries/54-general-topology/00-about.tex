@@ -15,7 +15,8 @@ spaces, locally constant maps, zero-dimensional
 and extremally disconnected spaces, scattered spaces, metric spaces, bounded sets, proper, complete and
 compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, completions,
 thickenings, covering numbers, Hölder maps, the Hausdorff distance and the Vietoris
-topology, gluing of metric spaces, the Gromov--Hausdorff distance, metrizable spaces, Baire
+topology, gluing of metric spaces, the Gromov--Hausdorff distance, metrizable spaces, uniform spaces
+and their completions, Baire
 category and Baire spaces, spaces of sequences and trees, Polish and completely metrizable spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -94,7 +95,12 @@ ultrametric spaces (Section~\ref{sec:ultrametric-spaces}); completions of metric
 (Section~\ref{sec:gluing-metric-spaces}); the Gromov--Hausdorff distance
 (Section~\ref{sec:gromov-hausdorff}); metrizable spaces
 (Section~\ref{sec:metrizable-spaces}), with Urysohn's metrisation theorem and the
-metrisation of uniformities; Baire category
+metrisation of uniformities; uniform spaces (Section~\ref{sec:uniform-spaces}), complete
+and totally bounded uniform spaces (Section~\ref{sec:complete-uniform-spaces}), completions
+of uniform spaces (Section~\ref{sec:uniform-completion}), compact uniform spaces and
+uniformisable spaces (Section~\ref{sec:compact-uniform-spaces}), with the Heine--Cantor
+theorem, and non-Archimedean uniformities
+(Section~\ref{sec:non-archimedean-uniformities}); Baire category
 (Section~\ref{sec:baire-category}): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; spaces of sequences and trees (Section~\ref{sec:sequence-spaces}): the
@@ -160,6 +166,11 @@ and~\ref{sec:metric-completion} follow Chapter~4 of \cite{Engelking1989}, as do
 Sections~\ref{sec:metrizable-spaces} and~\ref{sec:completely-metrizable-spaces}, with
 Chapter~6 of \cite{Kelley1975} for uniformities, and
 Section~\ref{sec:covering-numbers} follows \S1 of \cite{KolmogorovTikhomirov1959}.
+Sections~\ref{sec:uniform-spaces}, \ref{sec:complete-uniform-spaces},
+\ref{sec:uniform-completion} and~\ref{sec:compact-uniform-spaces} follow Chapter~II of
+\cite{Bourbaki1989}, with Chapter~6 of \cite{Kelley1975} and Chapter~8 of
+\cite{Engelking1989}, and Section~\ref{sec:non-archimedean-uniformities} follows
+\cite{vanRooij1970} and \cite{Windisch2021}.
 Section~\ref{sec:cantor-bendixson} follows Section~6.C of \cite{Kechris1995}.
 Section~\ref{sec:vietoris-topology} follows \cite{Michael1951}, and
 Section~\ref{sec:gromov-hausdorff} follows \S6 of \cite{Gromov1981} and Chapter~I.5 of
@@ -186,7 +197,7 @@ with the topology inherited from their targets.
 improper, and of two topologies on one set the finer has more open sets.
 Regular, completely regular and normal spaces need not be $T_1$ spaces, and compact,
 countably compact, sequentially compact, locally compact and paracompact spaces need not
-be Hausdorff spaces.
+be Hausdorff spaces. Uniform spaces need not be Hausdorff spaces, either.
 Lindelöf spaces need not be regular spaces. Countable sets are finite or equinumerous
 with $\mathbb{N}$ (Definition~\ref{def:cardinality}), and sequences are indexed by
 $\mathbb{N}$.

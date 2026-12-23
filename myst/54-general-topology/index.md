@@ -1,5 +1,5 @@
 ---
-description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected and totally disconnected spaces, locally constant maps, extremally disconnected spaces, metric spaces, complete and compact metric spaces, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
+description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected and totally disconnected spaces, locally constant maps, extremally disconnected spaces, metric spaces, complete and compact metric spaces, uniform spaces and their completions, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
 ---
 
 (sec-about-general-topology)=
@@ -20,7 +20,8 @@ spaces, locally constant maps, zero-dimensional
 and extremally disconnected spaces, scattered spaces, metric spaces, bounded sets, proper, complete and
 compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, completions,
 thickenings, covering numbers, Hölder maps, the Hausdorff distance and the Vietoris
-topology, gluing of metric spaces, the Gromov–Hausdorff distance, metrizable spaces, Baire
+topology, gluing of metric spaces, the Gromov–Hausdorff distance, metrizable spaces, uniform spaces
+and their completions, Baire
 category and Baire spaces, spaces of sequences and trees, Polish and completely metrizable spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -95,7 +96,12 @@ Lipschitz functions; [isometries, dilations and similarities](#sec-isometries);
 [gluings, sums and direct limits of metric spaces](#sec-gluing-metric-spaces);
 [the Gromov–Hausdorff distance](#sec-gromov-hausdorff);
 [metrizable spaces](#sec-metrizable-spaces), with Urysohn's metrisation theorem and the
-metrisation of uniformities; [Baire category](#sec-baire-category): $G_\delta$ sets,
+metrisation of uniformities; [uniform spaces](#sec-uniform-spaces), [complete
+and totally bounded uniform spaces](#sec-complete-uniform-spaces), [completions
+of uniform spaces](#sec-uniform-completion), [compact uniform spaces and
+uniformisable spaces](#sec-compact-uniform-spaces), with the Heine–Cantor
+theorem, and [non-Archimedean uniformities](#sec-non-archimedean-uniformities);
+[Baire category](#sec-baire-category): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; [spaces of sequences and trees](#sec-sequence-spaces): the
 metric of first differences on products of discrete spaces, retractions onto
@@ -160,6 +166,11 @@ and [](#sec-metric-completion) follow Chapter 4 of {cite}`Engelking1989`, as do
 [](#sec-metrizable-spaces) and [](#sec-completely-metrizable-spaces), with Chapter 6 of
 {cite}`Kelley1975` for uniformities, and
 [](#sec-covering-numbers) follows §1 of {cite}`KolmogorovTikhomirov1959`.
+[](#sec-uniform-spaces), [](#sec-complete-uniform-spaces),
+[](#sec-uniform-completion) and [](#sec-compact-uniform-spaces) follow Chapter II of
+{cite}`Bourbaki1989`, with Chapter 6 of {cite}`Kelley1975` and Chapter 8 of
+{cite}`Engelking1989`, and [](#sec-non-archimedean-uniformities) follows
+{cite}`vanRooij1970` and {cite}`Windisch2021`.
 [](#sec-cantor-bendixson) follows Section 6.C of {cite}`Kechris1995`.
 [](#sec-vietoris-topology) follows {cite}`Michael1951`, and
 [](#sec-gromov-hausdorff) follows §6 of {cite}`Gromov1981` and Chapter I.5 of
@@ -185,7 +196,7 @@ foundations, seen with the topology inherited from their targets.
 improper, and of two topologies on one set the finer has more open sets.
 Regular, completely regular and normal spaces need not be $T_1$ spaces, and compact,
 countably compact, sequentially compact, locally compact and paracompact spaces need not
-be Hausdorff spaces.
+be Hausdorff spaces. Uniform spaces need not be Hausdorff spaces, either.
 Lindelöf spaces need not be regular spaces. Countable sets are finite or equinumerous
 with $\mathbb{N}$ ({prf:ref}`def-cardinality`), and sequences are indexed by
 $\mathbb{N}$.

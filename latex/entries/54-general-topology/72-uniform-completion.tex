@@ -1,0 +1,288 @@
+\section{Completions of uniform spaces}\label{sec:uniform-completion}
+
+Every uniform space $X$ has a Hausdorff completion, a complete Hausdorff uniform space with a uniformly inducing map from
+$X$ that has a dense image (Definition~\ref{def:uniform-completion}). It is unique up to a unique uniform isomorphism, and
+every uniformly continuous map from $X$ to a complete Hausdorff uniform space factors through it in exactly one way
+(Theorem~\ref{thm:uniform-completion}). This rests on the extension of uniformly continuous maps from a dense subspace
+(Theorem~\ref{thm:uniform-space-extension}). For metric spaces the completion is that of
+Definition~\ref{def:metric-completion}. Completions of topological groups are treated in Section~\ref{sec:group-completions}.
+
+Uniform spaces need not be Hausdorff spaces. We therefore begin with the Hausdorff uniform space that is associated with a
+uniform space (Proposition~\ref{prop:uniform-separation-quotient}). The points of the completion of $X$ are given by the
+Cauchy filters on $X$. For this reason this section uses the results of Section~\ref{sec:complete-uniform-spaces}.
+
+\begin{proposition}[Associated Hausdorff uniform space]\label{prop:uniform-separation-quotient}
+\uses{def:uniform-structure, def:separation-quotient, def:uniform-embedding, def:hausdorff-space}
+Let $X$ be a uniform space, $X_0$ its separation quotient and $\pi\colon X\to X_0$ the canonical map.
+\begin{enumerate}
+\item There is exactly one uniformity on $X_0$ for which $\pi$ is uniformly inducing. Its entourages are the sets
+$(\pi\times\pi)(V)$ for the entourages $V$ of $X$, its topology is the quotient topology of $X_0$, and $X_0$ is a Hausdorff
+space. The uniform space $X_0$ is the \emph{Hausdorff uniform space associated with} $X$ \cite[Chapter~II, \S3, no.~8,
+Definition~5]{Bourbaki1989}.
+\item For every uniformly continuous map $f$ from $X$ to a Hausdorff uniform space $Y$ there is exactly one map
+$\bar f\colon X_0\to Y$ with $\bar f\circ\pi=f$, and it is uniformly continuous \cite[Chapter~II, \S3, no.~8,
+Proposition~16]{Bourbaki1989}. So for every uniformly continuous map $f\colon X\to Y$ to a uniform space $Y$ there is
+exactly one map $f_0\colon X_0\to Y_0$ with $f_0\circ\pi=\pi_Y\circ f$, where $\pi_Y\colon Y\to Y_0$ is the canonical map,
+and $f_0$ is uniformly continuous \cite[Chapter~II, \S3, no.~8, Corollary to Proposition~16]{Bourbaki1989}.
+\item If $f$ is a surjective and uniformly inducing map from $X$ to a Hausdorff uniform space $Y$, then $\bar f$ is a
+uniform isomorphism \cite[Chapter~II, \S3, no.~8, Proposition~17]{Bourbaki1989}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:uniform-separation, prop:entourage-bases, thm:separation-quotient, prop:uniform-embeddings, def:quotient-space}
+Let $N$ be the intersection of all entourages of $X$. By Proposition~\ref{prop:uniform-separation}, two points $x,y\in X$ are
+inseparable if and only if $(x,y)\in N$, and then $\pi(x)=\pi(y)$. Put $\pi^{(2)}=\pi\times\pi$.
+
+(1) For a set $W\subseteq X\times X$ we have $(\pi^{(2)})^{-1}(\pi^{(2)}(W))=N\circ W\circ N$, and
+$\pi^{(2)}(W)\circ\pi^{(2)}(W)=\pi^{(2)}(W\circ N\circ W)$. Let $V$ be an entourage of $X$, and let $W$ be an entourage with
+$W^3\subseteq V$. As $N\subseteq W$, we get
+\[
+W\subseteq(\pi^{(2)})^{-1}(\pi^{(2)}(W))\subseteq V\qquad\text{and}\qquad
+\pi^{(2)}(W)\circ\pi^{(2)}(W)\subseteq\pi^{(2)}(V).
+\]
+Moreover $\pi^{(2)}(V)$ contains the diagonal, because $\pi$ is surjective, $\pi^{(2)}(V)^{-1}=\pi^{(2)}(V^{-1})$, and
+$\pi^{(2)}(V\cap V')\subseteq\pi^{(2)}(V)\cap\pi^{(2)}(V')$. So the sets $\pi^{(2)}(V)$ form a fundamental system of
+entourages of a uniformity on $X_0$ (Proposition~\ref{prop:entourage-bases}). A set $U$ that contains $\pi^{(2)}(V)$ is
+$\pi^{(2)}((\pi^{(2)})^{-1}(U))$, and $(\pi^{(2)})^{-1}(U)\supseteq V$ is an entourage. So every entourage is of this form.
+By the first inclusions the uniformity of $X$ is the inverse image of this uniformity under $\pi$.
+
+Let $\mathcal{U}_1$ and $\mathcal{U}_2$ be uniformities on $X_0$ for which $\pi$ is uniformly inducing, and
+$U\in\mathcal{U}_1$. Then $(\pi^{(2)})^{-1}(U)$ is an entourage of $X$, so it contains $(\pi^{(2)})^{-1}(U')$ for some
+$U'\in\mathcal{U}_2$. As $\pi$ is surjective, $U'\subseteq U$, and so $U\in\mathcal{U}_2$. Hence
+$\mathcal{U}_1=\mathcal{U}_2$.
+
+The map $\pi$ is surjective, and it is inducing for the topology $\mathcal{T}_1$ of the uniformity
+(Proposition~\ref{prop:uniform-embeddings}) and for the quotient topology $\mathcal{T}_2$
+(Theorem~\ref{thm:separation-quotient}). For $O\in\mathcal{T}_1$ the set $\pi^{-1}(O)$ is open in $X$, so it is
+$\pi^{-1}(O')$ for some $O'\in\mathcal{T}_2$, and $O=O'$ because $\pi$ is surjective. The same holds with $\mathcal{T}_1$ and
+$\mathcal{T}_2$ exchanged. So $\mathcal{T}_1=\mathcal{T}_2$. As $X_0$ is a $T_0$ space (Theorem~\ref{thm:separation-quotient}),
+it is a Hausdorff space (Proposition~\ref{prop:uniform-separation}).
+
+(2) If $(x,y)\in N$, then $(f(x),f(y))$ belongs to all entourages of $Y$, so $f(x)=f(y)$
+(Proposition~\ref{prop:uniform-separation}). So there is exactly one map $\bar f$ with $\bar f\circ\pi=f$. It is uniformly
+continuous: for an entourage $U$ of $Y$ the set $V=(f\times f)^{-1}(U)=(\pi^{(2)})^{-1}((\bar f\times\bar f)^{-1}(U))$ is an
+entourage of $X$, and $(\bar f\times\bar f)^{-1}(U)=\pi^{(2)}(V)$. The second claim is the first one for the map $\pi_Y\circ f$.
+
+(3) The map $\bar f$ is surjective. By (2) it is uniformly continuous, and $\bar f\circ\pi=f$ is uniformly inducing. Let $U$ be an
+entourage of $X_0$. Then $(\pi^{(2)})^{-1}(U)$ is an entourage of $X$, so it contains
+$(f\times f)^{-1}(U')=(\pi^{(2)})^{-1}((\bar f\times\bar f)^{-1}(U'))$ for some entourage $U'$ of $Y$, and
+$(\bar f\times\bar f)^{-1}(U')\subseteq U$. So $\bar f$ is uniformly inducing. As $X_0$ is a $T_0$ space, $\bar f$ is a uniform
+embedding, and since it is surjective, it is a uniform isomorphism (Proposition~\ref{prop:uniform-embeddings}).
+\end{proof}
+
+\begin{proposition}[Extension by continuity to complete spaces]\label{prop:extension-cauchy}
+\uses{def:dense-embedding, def:cauchy-filter, def:hausdorff-space, def:neighbourhood, def:continuous-map}
+Let $i\colon X\to Z$ be a dense inducing map of topological spaces, $Y$ a complete Hausdorff uniform space and
+$f\colon X\to Y$ a map. For $z\in Z$ let $\mathcal{F}_z$ be the filter on $X$ that consists of the sets that contain
+$i^{-1}(U)$ for some neighbourhood $U$ of $z$. There is a continuous map $g\colon Z\to Y$ with $g\circ i=f$ if and only if
+$f_*(\mathcal{F}_z)$ is a Cauchy filter for every $z\in Z$. This map $g$ is then unique, and $g(z)$ is the limit of
+$f_*(\mathcal{F}_z)$. For the inclusion of a dense subspace this is \cite[Chapter~II, \S3, no.~6,
+Proposition~11]{Bourbaki1989}.
+\end{proposition}
+
+\begin{proof}
+\uses{cor:extension-dense-inducing, prop:uniform-separation, prop:cauchy-filters}
+The filter $\mathcal{F}_z$ is proper, because $i(X)$ is dense. So $f_*(\mathcal{F}_z)$ is a proper filter on the complete space
+$Y$, and it converges if and only if it is a Cauchy filter (Proposition~\ref{prop:cauchy-filters}). It converges to $y$ if and
+only if every neighbourhood of $y$ contains $f(i^{-1}(U))$ for some neighbourhood $U$ of $z$. As $Y$ is a $T_3$ space
+(Proposition~\ref{prop:uniform-separation}), the claim is Corollary~\ref{cor:extension-dense-inducing}.
+\end{proof}
+
+\begin{theorem}[Extension of uniformly continuous maps]\label{thm:uniform-space-extension}
+\uses{def:uniform-embedding, def:dense, def:cauchy-filter, def:hausdorff-space, def:continuous-map}
+Let $i\colon X\to Z$ be a uniformly inducing map of uniform spaces whose image is dense in $Z$, $Y$ a complete Hausdorff
+uniform space and $f\colon X\to Y$ a uniformly continuous map.
+\begin{enumerate}
+\item There is exactly one continuous map $g\colon Z\to Y$ with $g\circ i=f$, and it is uniformly continuous. For the
+inclusion of a dense subspace this is \cite[Chapter~II, \S3, no.~6, Theorem~2]{Bourbaki1989},
+\cite[Theorem~8.3.10]{Engelking1989} and \cite[Chapter~6, Theorem~26]{Kelley1975}.
+\item If $f$ is uniformly inducing, then $g$ is uniformly inducing. If moreover $Z$ is a complete Hausdorff space and $f(X)$
+is dense in $Y$, then $g$ is a uniform isomorphism. For dense subspaces this is \cite[Chapter~II, \S3, no.~6, Corollary to
+Theorem~2]{Bourbaki1989} and \cite[Corollary~8.3.11]{Engelking1989}.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:extension-cauchy, prop:cauchy-filters, prop:uniform-topology, prop:uniform-embeddings, prop:product-closure, prop:dense, prop:complete-uniform-permanence, prop:uniform-separation}
+(1) The map $i$ is inducing (Proposition~\ref{prop:uniform-embeddings}), so it is dense inducing. Let $z\in Z$ and let
+$\mathcal{F}_z$ be the filter of Proposition~\ref{prop:extension-cauchy}. The proper filter $i_*(\mathcal{F}_z)$ is finer than
+the filter of neighbourhoods of $z$, so it is a Cauchy filter. Hence $\mathcal{F}_z$ is a Cauchy filter, because $i$ is
+uniformly inducing, and so is $f_*(\mathcal{F}_z)$, because $f$ is uniformly continuous (Proposition~\ref{prop:cauchy-filters}).
+By Proposition~\ref{prop:extension-cauchy} there is exactly one continuous map $g$ with $g\circ i=f$.
+
+Let $V'$ be a closed entourage of $Y$. The set $(f\times f)^{-1}(V')$ is an entourage of $X$, so there is an entourage $V$ of
+$Z$ with $(i\times i)^{-1}(V)\subseteq(f\times f)^{-1}(V')$, and we can choose $V$ open in $Z\times Z$
+(Proposition~\ref{prop:uniform-topology}). The set $D=i(X)\times i(X)$ is dense in $Z\times Z$
+(Proposition~\ref{prop:product-closure}), and $V$ is open, so $V\subseteq\overline{V\cap D}$. The continuous map $g\times g$
+sends $V\cap D$ into $V'$: if $(i(x),i(x'))\in V$, then $(f(x),f(x'))\in V'$. As $V'$ is closed, $(g\times g)(V)\subseteq V'$.
+Since the closed entourages form a fundamental system of entourages of $Y$, the map $g$ is uniformly continuous.
+
+(2) Let $f$ be uniformly inducing and $V$ a closed entourage of $Z$. The set $(i\times i)^{-1}(V)$ is an entourage of $X$, so
+there is an open entourage $V'$ of $Y$ with $(f\times f)^{-1}(V')\subseteq(i\times i)^{-1}(V)$. The set
+$U=(g\times g)^{-1}(V')$ is open in $Z\times Z$, so $U\subseteq\overline{U\cap D}$. If $(i(x),i(x'))\in U$, then
+$(f(x),f(x'))\in V'$, so $(i(x),i(x'))\in V$. Hence $U\cap D\subseteq V$, and $U\subseteq V$ because $V$ is closed. So $g$ is
+uniformly inducing. If $Z$ is a Hausdorff space, $g$ is a uniform embedding (Proposition~\ref{prop:uniform-embeddings}). If $Z$
+is also complete, then $g(Z)$ is complete, so it is closed in $Y$ (Proposition~\ref{prop:complete-uniform-permanence}). It
+contains $f(X)$. If $f(X)$ is dense, then $g(Z)=Y$, and $g$ is a uniform isomorphism.
+\end{proof}
+
+\begin{definition}[Hausdorff completion]\label{def:uniform-completion}
+\uses{def:uniform-embedding, def:cauchy-filter, def:hausdorff-space, def:dense}
+Let $X$ be a uniform space. A \emph{Hausdorff completion} of $X$ is a complete Hausdorff uniform space $\widehat{X}$ with a
+uniformly inducing map $\iota\colon X\to\widehat{X}$ whose image is dense in $\widehat{X}$.
+\end{definition}
+
+Bourbaki calls the space of Theorem~\ref{thm:uniform-completion}(1) the Hausdorff completion \cite[Chapter~II, \S3, no.~7,
+Definition~4 and Proposition~12]{Bourbaki1989}, and by Theorem~\ref{thm:uniform-completion}(3) every other Hausdorff completion
+is isomorphic to it. If $X$ is a Hausdorff space, $\iota$ is a uniform embedding (Proposition~\ref{prop:uniform-embeddings}).
+Then $\widehat{X}$ is called the \emph{completion} of $X$ \cite[Section~8.3]{Engelking1989}, and $X$ is often identified with its
+image.
+
+\begin{theorem}[Existence and universal property of the completion]\label{thm:uniform-completion}
+\uses{def:uniform-completion, def:uniform-embedding, def:metric-completion, def:cauchy-filter, def:hausdorff-space, def:continuous-map}
+Let $X$ be a uniform space.
+\begin{enumerate}
+\item The space $X$ has a Hausdorff completion \cite[Chapter~II, \S3, no.~7, Theorem~3 and Proposition~12]{Bourbaki1989},
+\cite[Theorem~8.3.12]{Engelking1989}.
+\item Let $\iota\colon X\to\widehat{X}$ be a Hausdorff completion of $X$. For every uniformly continuous map $f$ from $X$ to a
+complete Hausdorff uniform space $Y$ there is exactly one continuous map $g\colon\widehat{X}\to Y$ with $g\circ\iota=f$, and it
+is uniformly continuous \cite[Chapter~II, \S3, no.~7, Theorem~3]{Bourbaki1989}.
+\item Let $\iota\colon X\to\widehat{X}$ and $\kappa\colon X\to\widetilde{X}$ be Hausdorff completions of $X$. There is exactly one
+continuous map $\varphi\colon\widehat{X}\to\widetilde{X}$ with $\varphi\circ\iota=\kappa$, and it is a uniform isomorphism
+\cite[Chapter~II, \S3, no.~7, Theorem~3]{Bourbaki1989}.
+\item If $X$ is a pseudometric space, every completion of $X$ in the sense of Definition~\ref{def:metric-completion} is a
+Hausdorff completion of the uniform space $X$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:uniform-space-extension, prop:uniform-separation-quotient, prop:entourage-bases, prop:uniform-topology, prop:cauchy-filters, prop:cluster-points, prop:complete-uniform-permanence, prop:uniform-embeddings, prop:closure-filters, thm:complete-criteria, thm:metric-perfectly-normal, prop:dense}
+(2) and (3) follow from Theorem~\ref{thm:uniform-space-extension}.
+
+(1) Let $C$ be the set of the Cauchy filters on $X$. For an entourage $V$ of $X$ let $\widetilde{V}$ be the set of the pairs
+$(\mathcal{F},\mathcal{G})\in C\times C$ such that $M\times N\subseteq V$ for some $M\in\mathcal{F}$ and $N\in\mathcal{G}$. Then
+$(\mathcal{F},\mathcal{F})\in\widetilde{V}$ for $\mathcal{F}\in C$, because $\mathcal{F}$ contains a $V$-small set. We have
+$\widetilde{V}^{-1}=\widetilde{V^{-1}}$ and $\widetilde{V\cap V'}\subseteq\widetilde{V}\cap\widetilde{V'}$. If
+$M\times N\subseteq W$ and $N'\times P\subseteq W$ with $M\in\mathcal{F}$, $N,N'\in\mathcal{G}$ and $P\in\mathcal{H}$, then
+$N\cap N'\neq\emptyset$ and $M\times P\subseteq W\circ W$. So $\widetilde{W}\circ\widetilde{W}\subseteq\widetilde{W\circ W}$. By
+Proposition~\ref{prop:entourage-bases} the sets $\widetilde{V}$ form a fundamental system of entourages of a uniformity on $C$.
+
+For $x\in X$ the filter $j(x)$ of the neighbourhoods of $x$ belongs to $C$ (Proposition~\ref{prop:cauchy-filters}). We have
+$(j(x),j(y))\in\widetilde{V}$ if and only if $(x,y)$ belongs to the interior of $V$ in $X\times X$. As the interiors of the
+entourages of $X$ form a fundamental system of entourages (Proposition~\ref{prop:uniform-topology}), the map $j\colon X\to C$ is
+uniformly inducing.
+
+For every $\mathcal{F}\in C$ the filter $j_*(\mathcal{F})$ converges to the point $\mathcal{F}$ of $C$. Namely, let $V$ be
+an entourage of $X$, let $W$ be an entourage with $W\circ W\subseteq V$, and let $M\in\mathcal{F}$ be $W$-small. For $x\in M$
+we have $M\times W(x)\subseteq W\circ W\subseteq V$, so $(\mathcal{F},j(x))\in\widetilde{V}$. Hence
+$j(M)\subseteq\widetilde{V}(\mathcal{F})$, and this neighbourhood of $\mathcal{F}$ belongs to $j_*(\mathcal{F})$. In particular
+$j(X)$ is dense in $C$.
+
+We show that $C$ is complete. By Proposition~\ref{prop:complete-uniform-permanence}(4) it is enough to consider a Cauchy filter
+$\mathcal{G}$ on $C$ that contains $j(X)$. The sets $j^{-1}(A)$ with $A\in\mathcal{G}$ are nonempty and generate a proper
+filter $\mathcal{F}$ on $X$, and $j_*(\mathcal{F})$ is finer than $\mathcal{G}$. So $j_*(\mathcal{F})$ is a Cauchy filter, and
+$\mathcal{F}$ is a Cauchy filter because $j$ is uniformly inducing (Proposition~\ref{prop:cauchy-filters}), that is,
+$\mathcal{F}\in C$. As $j_*(\mathcal{F})$ converges to the point $\mathcal{F}$, this point is a cluster point of the coarser
+filter $\mathcal{G}$ (Proposition~\ref{prop:cluster-points}), and the Cauchy filter $\mathcal{G}$ converges to it.
+
+Let $\widehat{X}$ be the Hausdorff uniform space associated with $C$, let $\pi\colon C\to\widehat{X}$ be the canonical map, which is
+surjective and uniformly inducing (Proposition~\ref{prop:uniform-separation-quotient}), and let $\iota=\pi\circ j$. Then $\iota$ is
+uniformly inducing (Proposition~\ref{prop:uniform-embeddings}), and $\widehat{X}$ is complete
+(Proposition~\ref{prop:complete-uniform-permanence}(3)). The set $\iota(X)=\pi(j(X))$ is dense in $\widehat{X}$, because
+$\pi^{-1}(U)$ is a nonempty open set for every nonempty open set $U\subseteq\widehat{X}$, so it meets $j(X)$.
+
+(4) Let $\iota\colon X\to\widehat{X}$ be such a completion. The map $\iota$ is isometric, so it is uniformly inducing, and its image
+is dense. The metric space $\widehat{X}$ is a Hausdorff space (Theorem~\ref{thm:metric-perfectly-normal}), and its uniformity is
+complete by Theorem~\ref{thm:complete-criteria}.
+\end{proof}
+
+\begin{proposition}[Completion of maps and products]\label{prop:uniform-completion-maps}
+\uses{def:uniform-completion, def:uniform-embedding, def:initial-uniformity, prop:uniform-separation-quotient, def:interior-closure, def:hausdorff-space, def:continuous-map, def:dense, def:subspace}
+For a uniform space $X$ let $\iota_X\colon X\to\widehat{X}$ be a Hausdorff completion.
+\begin{enumerate}
+\item For every uniformly continuous map $f\colon X\to Y$ of uniform spaces there is exactly one continuous map
+$\widehat{f}\colon\widehat{X}\to\widehat{Y}$ with $\widehat{f}\circ\iota_X=\iota_Y\circ f$, and it is uniformly continuous
+\cite[Chapter~II, \S3, no.~7, Proposition~15]{Bourbaki1989}. We have $\widehat{\mathrm{id}_X}=\mathrm{id}_{\widehat{X}}$ and
+$\widehat{g\circ f}=\widehat{g}\circ\widehat{f}$ for uniformly continuous maps $f\colon X\to Y$ and $g\colon Y\to Z$. If $f$ is
+uniformly inducing, then $\widehat{f}$ is a uniform embedding, and if moreover $f(X)$ is dense in $Y$, then $\widehat{f}$ is a
+uniform isomorphism.
+\item Let $\pi\colon X\to X_0$ be the canonical map to the associated Hausdorff uniform space and $\iota\colon X_0\to\widehat{X_0}$ a
+completion. Then $\iota\circ\pi\colon X\to\widehat{X_0}$ is a Hausdorff completion of $X$ \cite[Chapter~II, \S3,
+no.~8]{Bourbaki1989}.
+\item If $(X_i)_{i\in I}$ is a family of uniform spaces, the map $\prod_{i\in I}X_i\to\prod_{i\in I}\widehat{X_i}$ with the
+components $\iota_{X_i}$ is a Hausdorff completion of $\prod_{i\in I}X_i$ \cite[Chapter~II, \S3, no.~9, Corollary~2 to
+Proposition~18]{Bourbaki1989}.
+\item If $A$ is a subspace of $X$, then $\iota_X$ defines a Hausdorff completion $A\to\overline{\iota_X(A)}$ of $A$
+\cite[Chapter~II, \S3, no.~9, Corollary~1 to Proposition~18]{Bourbaki1989}.
+\item Let $f\colon X\times Y\to Z$ be a uniformly continuous map to a complete Hausdorff uniform space. There is exactly one
+continuous map $g\colon\widehat{X}\times\widehat{Y}\to Z$ with $g(\iota_X(x),\iota_Y(y))=f(x,y)$ for all $x\in X$ and $y\in Y$, and
+it is uniformly continuous.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:uniform-completion, thm:uniform-space-extension, prop:uniform-embeddings, prop:complete-uniform-permanence, prop:product-closure, prop:hausdorff-permanence, prop:uniform-separation-quotient, prop:initial-uniformity, prop:dense}
+(1) The first claim is Theorem~\ref{thm:uniform-completion}(2) for the map $\iota_Y\circ f$. The maps $\mathrm{id}_{\widehat{X}}$ and
+$\widehat{g}\circ\widehat{f}$ are continuous and have the properties that determine $\widehat{\mathrm{id}_X}$ and
+$\widehat{g\circ f}$. If $f$ is uniformly inducing, so is $\iota_Y\circ f$, and $\widehat{f}$ is uniformly inducing by
+Theorem~\ref{thm:uniform-space-extension}(2). As $\widehat{X}$ is a Hausdorff space, it is a uniform embedding. If $f(X)$ is dense in
+$Y$, then $\iota_Y(f(X))$ is dense in $\widehat{Y}$, since its closure contains $\iota_Y(\overline{f(X)})=\iota_Y(Y)$. So
+$\widehat{f}$ is a uniform isomorphism by the same theorem.
+
+(2) The map $\iota\circ\pi$ is uniformly inducing (Proposition~\ref{prop:uniform-embeddings}), and it has the same image as $\iota$.
+
+(3) A product of uniformly inducing maps is uniformly inducing (Proposition~\ref{prop:uniform-embeddings}), and a product of dense
+sets is dense (Proposition~\ref{prop:product-closure}). The product of the spaces $\widehat{X_i}$ is complete
+(Proposition~\ref{prop:complete-uniform-permanence}), and it is a Hausdorff space (Proposition~\ref{prop:hausdorff-permanence}).
+
+(4) The composite of the inclusion of $A$ with $\iota_X$ is uniformly inducing, and so is the map $A\to\overline{\iota_X(A)}$
+(Proposition~\ref{prop:uniform-embeddings}). Its image is dense, and the closed subset $\overline{\iota_X(A)}$ of $\widehat{X}$ is
+complete (Proposition~\ref{prop:complete-uniform-permanence}).
+
+(5) This is Theorem~\ref{thm:uniform-completion}(2) for the completion of $X\times Y$ of (3).
+\end{proof}
+
+\begin{proposition}[Complete and totally bounded spaces]\label{prop:uniform-completion-properties}
+\uses{def:uniform-completion, def:cauchy-filter, def:totally-bounded-uniform, def:compact-space, def:hausdorff-space}
+Let $\iota\colon X\to\widehat{X}$ be a Hausdorff completion of a uniform space $X$.
+\begin{enumerate}
+\item The space $X$ is complete if and only if $\iota$ is surjective. It is a complete Hausdorff space if and only if $\iota$ is a
+uniform isomorphism.
+\item The space $\widehat{X}$ is compact if and only if $X$ is totally bounded \cite[Corollary~8.3.17]{Engelking1989},
+\cite[Chapter~II, \S4, no.~2, Theorem~3]{Bourbaki1989}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:complete-uniform-permanence, prop:uniform-embeddings, prop:totally-bounded-uniform, cor:compact-closure-uniform}
+(1) By Proposition~\ref{prop:complete-uniform-permanence}(3), $X$ is complete if and only if $\iota(X)$ is complete. A complete
+subset of $\widehat{X}$ is closed, and $\iota(X)$ is dense, so if $\iota(X)$ is complete, then $\iota(X)=\widehat{X}$. The converse is
+clear. If $X$ is a complete Hausdorff space, $\iota$ is a surjective uniform embedding, so it is a uniform isomorphism
+(Proposition~\ref{prop:uniform-embeddings}). The converse is clear.
+
+(2) As $\iota$ is uniformly inducing, $X$ is totally bounded if and only if $\iota(X)$ is totally bounded
+(Proposition~\ref{prop:totally-bounded-uniform}(3)). By Corollary~\ref{cor:compact-closure-uniform} this holds if and only if
+$\widehat{X}=\overline{\iota(X)}$ is compact.
+\end{proof}
+
+\begin{example}[The real numbers]\label{ex:completion-rationals}
+\uses{def:uniform-completion, thm:uniform-completion, ex:uniformities}
+On $\mathbb{Q}$ the sets $\{(x,y):|x-y|<\varepsilon\}$ with $\varepsilon\in\mathbb{Q}$ and $\varepsilon>0$ form a fundamental system of
+entourages of a uniformity (Example~\ref{ex:uniformities}(4) with $K=\mathbb{Q}$). It is the uniformity induced by that of
+$\mathbb{R}$, because for every real number $\delta>0$ there is a rational number $\varepsilon$ with $0<\varepsilon\le\delta$. As
+$\mathbb{R}$ is a complete Hausdorff space and $\mathbb{Q}$ is dense in it, the inclusion $\mathbb{Q}\to\mathbb{R}$ is a completion.
+Bourbaki defines $\mathbb{R}$ as the completion of the additive group $\mathbb{Q}$ \cite[Chapter~IV, \S1, no.~3,
+Definition~2]{Bourbaki1989}.
+
+So a construction of the real numbers by Cauchy sequences of rational numbers and the construction of $\widehat{\mathbb{Q}}$ by Cauchy
+filters give uniform spaces between which there is exactly one uniform isomorphism that is the identity on $\mathbb{Q}$
+(Theorem~\ref{thm:uniform-completion}(3)).
+\end{example}
+
+% formalisation-note
+
+Most of the statements are formalised in Mathlib, in the folder \texttt{Topology/UniformSpace}: in the files \texttt{Separation.lean} (by
+Johannes Hölzl, Patrick Massot and Yury Kudryashov), \texttt{UniformEmbedding.lean} (by Johannes Hölzl, Sébastien Gouëzel and Patrick
+Massot), \texttt{CompleteSeparated.lean} (by Sébastien Gouëzel), \texttt{Completion.lean} (by Patrick Massot and Johannes Hölzl),
+\texttt{AbstractCompletion.lean} and \texttt{CompareReals.lean} (by Patrick Massot).
