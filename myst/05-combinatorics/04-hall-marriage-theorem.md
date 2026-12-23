@@ -157,7 +157,8 @@ $(x,y)\in R$ for some $y\in H$. Suppose that $R(\{x\})$ is finite for every $x\i
    $|R(F)|\geq|F|$ for every finite set $F\subseteq X$ (Theorem 4.3 of {cite}`Whyte1999`).
 1. Suppose that $R^{-1}(\{y\})$ is also finite for every $y\in Y$. There is a bijection $h\colon X\to Y$ with
    $(x,h(x))\in R$ for every $x\in X$ if and only if $|R(F)|\geq|F|$ for every finite set $F\subseteq X$ and
-   $|R^{-1}(H)|\geq|H|$ for every finite set $H\subseteq Y$.
+   $|R^{-1}(H)|\geq|H|$ for every finite set $H\subseteq Y$
+   (Theorem H.3.6 of {cite}`CeccheriniSilbersteinCoornaert2010`).
 :::
 
 :::{prf:proof}
@@ -179,16 +180,17 @@ edge contains an element of $X$ and an element of $Y$. For a set $F$ of vertices
 vertices that are adjacent to an element of $F$.
 
 1. There is a matching of $G$ that covers every vertex in $X$ if and only if $|N(F)|\geq|F|$ for every
-   finite set $F\subseteq X$.
-1. There is a perfect matching of $G$ if and only if $|N(F)|\geq|F|$ for every finite set $F$ of vertices.
+   finite set $F\subseteq X$ (Theorem H.3.2 of {cite}`CeccheriniSilbersteinCoornaert2010`).
+1. There is a perfect matching of $G$ if and only if $|N(F)|\geq|F|$ for every finite set $F$ of vertices
+   (Theorem H.3.6 of {cite}`CeccheriniSilbersteinCoornaert2010`).
 :::
 
 :::{prf:proof}
 Let $R$ be the set of the pairs $(x,y)\in X\times Y$ such that $x$ and $y$ are adjacent. If
 $f\colon X\to Y$ is an injective map with $(x,f(x))\in R$ for every $x\in X$, the sets $\{x,f(x)\}$ form a
 matching that covers every vertex in $X$. Every matching that covers every vertex in $X$ arises in this way,
-because each of its edges contains an element of $X$, and it is perfect if and only if $f$ is bijective. For $F\subseteq X$ and $H\subseteq Y$ we have $N(F)=R(F)$ and $N(H)=R^{-1}(H)$. So (1) and
-one direction of (2) follow from {prf:ref}`cor-hall-relations`. For the other direction let $M$ be a
+because each of its edges contains an element of $X$, and it is perfect if and only if $f$ is bijective. For
+$F\subseteq X$ and $H\subseteq Y$ we have $N(F)=R(F)$ and $N(H)=R^{-1}(H)$. So (1) and one direction of (2) follow from {prf:ref}`cor-hall-relations`. For the other direction let $M$ be a
 perfect matching and $F$ a finite set of vertices. The map that sends $v\in F$ to the other element of the
 edge in $M$ that contains $v$ is injective, and its values belong to $N(F)$.
 :::
