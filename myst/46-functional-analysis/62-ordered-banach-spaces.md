@@ -8,11 +8,6 @@ converge weakly converge in norm. This entry treats normal cones and their
 duality, the ordered spaces in which Dini's theorem holds for sequences, and the spaces
 in which every element is the difference of two positive ones that depend on it in a
 Lipschitz way.
-Most of the results on Dini's theorem in [](#sec-sequential-dini),
-[](#sec-dini-ell1) and [](#sec-dini-function-spaces) are from a preprint of
-Lupini posted on Zenodo {cite}`LupiniDini2026`, and some of the results on Lipschitz
-decompositions in [](#sec-lipschitz-decompositions) are from another
-{cite}`LupiniPreduals2026`. Neither has been refereed; the results are proved here by their arguments.
 
 :::{prf:definition} Ordered Banach space
 :label: def-ordered-banach-space
@@ -38,7 +33,7 @@ $$
 $$
 
 Both are closed under sums and under multiplication by non-negative scalars, but
-they need not be pointed; see Section 1 and Examples 5.3 of {cite}`Gluck2025`.
+they need not be pointed.
 :::
 
 :::{prf:lemma} The distance to the cone
@@ -51,8 +46,7 @@ $$
  \operatorname{dist}(x,-C)=\max_{f\in H}f(x);
 $$
 
-see Theorem 2.1 and Lemma 2.2 of {cite}`RobinsonYamamuro1983`. Hence $x\in C$ if and only if
-$f(x)\geq0$ for every $f\in C^*$, and
+Hence $x\in C$ if and only if $f(x)\geq0$ for every $f\in C^*$, and
 
 $$
  q_C(x)=\max\{\operatorname{dist}(x,C),\operatorname{dist}(x,-C)\}
@@ -84,7 +78,7 @@ $0\leq f(x)\leq f(y)$ for every $f\in H$, so $q_C(x)\leq q_C(y)$.
 :::
 
 The function $x\mapsto\operatorname{dist}(x,-C)=\inf_{c\in C}\|x+c\|$ is the
-*canonical half-norm* of the ordered space (introduction of {cite}`RobinsonYamamuro1983`),
+*canonical half-norm* of the ordered space,
 and $q_C$ is its symmetrisation. In general $X$ is not complete for $q_C$.
 
 (sec-normal-cones)=
@@ -94,8 +88,7 @@ and $q_C$ is its symmetrisation. In general $X$ is not complete for $q_C$.
 :label: def-normal-cone
 
 The cone $C$ of an ordered Banach space is *normal* if there is a constant
-$N\geq0$ such that $0\leq x\leq y$ implies $\|x\|\leq N\|y\|$
-(Section 1 of {cite}`Gluck2025`); we then say that $C$ is normal with constant $N$.
+$N\geq0$ such that $0\leq x\leq y$ implies $\|x\|\leq N\|y\|$; we then say that $C$ is normal with constant $N$.
 :::
 
 For instance, the cone of the non-negative functions in $C(K)$ or in $L^p(\mu)$,
@@ -108,12 +101,11 @@ The cone $C$ of an ordered Banach space $X$ is normal if and only if the norm $q
 {prf:ref}`lem-order-distance-norm` is equivalent to the norm of $X$. More precisely,
 if $C$ is normal with constant $N$, then $\|x\|\leq(2N+1)q_C(x)$ for every $x\in X$;
 and if $M\geq0$ and $\|x\|\leq Mq_C(x)$ for every $x\in X$, then $C$ is normal with
-constant $M$ (proof of Proposition 3.1 of {cite}`LupiniDini2026`). For $N=1$ the first
-inequality is contained in Theorem 3.8 of {cite}`RobinsonYamamuro1983`.
+constant $M$.
 :::
 
 :::{prf:proof}
-The argument is the one given for $N=1$ in Theorem 3.8 of {cite}`RobinsonYamamuro1983`. Let $C$ be normal with constant $N$, let $x\in X$ and
+Let $C$ be normal with constant $N$, let $x\in X$ and
 $\varepsilon>0$, and choose $a,b\in C$ with $\|a-x\|\leq q_C(x)+\varepsilon$ and
 $\|b+x\|\leq q_C(x)+\varepsilon$. Since $0\leq a\leq a+b$ and
 $a+b=(a-x)+(b+x)$,
@@ -127,7 +119,7 @@ $0\leq x\leq y$, then $\|x\|\leq Mq_C(x)\leq M\|y\|$ by
 {prf:ref}`lem-order-distance-norm`.
 :::
 
-:::{prf:theorem} Grosberg–Krein
+:::{prf:theorem} Grosberg–Krein theorem
 :label: thm-grosberg-krein
 
 For the cone $C$ of an ordered Banach space $X$ the following are equivalent.
@@ -137,9 +129,6 @@ For the cone $C$ of an ordered Banach space $X$ the following are equivalent.
    positive ones.
 3. If $0\leq x_n\leq y_n$ for every $n$ and $\|y_n\|\to0$, then $\|x_n\|\to0$.
 
-The equivalence of (1) and (2) is in Section 1 of {cite}`Gluck2025`, and with constants, as
-a theorem of Grosberg and Krein, in Section 1 of {cite}`RobinsonYamamuro1983`; the
-equivalence of (1) and (3) is in Proposition 5.1 of {cite}`Gluck2025`.
 :::
 
 :::{prf:proof}
@@ -171,11 +160,11 @@ $\|y_n\|<1/n$, so (3) fails.
 In finite dimension every closed pointed convex cone is normal, because $q_C$ is then
 equivalent to the norm. In every other Banach space there are cones that are not normal.
 
-:::{prf:proposition} Németh
+:::{prf:proposition} Cones that are not normal
 :label: prop-nonnormal-cone-exists
 
 Every infinite-dimensional real Banach space contains a closed pointed convex cone
-that is not normal (Lemma 1 of {cite}`Nemeth1988`).
+that is not normal.
 :::
 
 :::{prf:proof}
@@ -202,20 +191,18 @@ $$
  +(n+1)e_{2n}^*(x)\bigl((n+1)^{-1}e_{2n}-e_{2n-1}\bigr)\Bigr),
 $$
 
-and these sums converge to $x$; this is how Németh defines it in Lemma 1 of {cite}`Nemeth1988`.
+and these sums converge to $x$.
 :::
 
 :::{prf:theorem} Dini's theorem for normal cones
 :label: thm-dini-normal-cone
 
 Let $X$ be an ordered Banach space with normal cone. Every increasing sequence of $X$
-that converges weakly converges in norm; see p. 477 of {cite}`Weston1957` and
-Theorem 1 of {cite}`WongNg1975`. The same holds for increasing nets; see
-Corollary 4.2 of {cite}`Gluck2025`.
+that converges weakly converges in norm. The same holds for increasing nets.
 :::
 
 :::{prf:proof}
-The following argument is from {cite}`Weston1957`. Let the cone $C$ be normal with
+Let the cone $C$ be normal with
 constant $N$, and let $(x_i)$ be an increasing net with weak limit $x$. The cone is
 weakly closed ({prf:ref}`thm-mazur`) and contains $x_j-x_i$ for $j\geq i$, so it
 contains $y_i=x-x_i$. Let $\varepsilon>0$. The point $0$ is in the weak closure of the
@@ -225,10 +212,8 @@ $i\geq i_1,\dots,i_m$, then $y_i\leq y_{i_k}$ for every $k$, so $0\leq y_i\leq v
 $\|x-x_i\|\leq N\varepsilon$.
 :::
 
-Wong and Ng attribute the theorem to Krein and Bonsall
-(discussion before Theorem 1 of {cite}`WongNg1975`). For the cone of the non-negative functions
-in $C(K)$, where a bounded sequence converges weakly if and only if it converges pointwise
-to a continuous function, it is Dini's classical theorem.
+For the cone of the non-negative functions in $C(K)$, where a bounded sequence converges weakly
+if and only if it converges pointwise to a continuous function, it is Dini's classical theorem.
 
 (sec-sequential-dini)=
 ## The sequential Dini property
@@ -237,25 +222,20 @@ to a continuous function, it is Dini's classical theorem.
 :label: def-sequential-dini
 
 An ordered Banach space $X$, or its cone $C$, has the *sequential Dini property* if
-every increasing sequence of $X$ that converges weakly converges in norm
-(Section 1 of {cite}`LupiniDini2026`). Equivalently, every decreasing sequence of $C$ that
+every increasing sequence of $X$ that converges weakly converges in norm. Equivalently, every decreasing sequence of $C$ that
 converges weakly to $0$ converges to $0$ in norm: if $(x_n)$ is increasing and
 $x_n\rightharpoonup x$, then $(x-x_n)$ is a decreasing sequence in $C$, since $C$ is
 weakly closed ({prf:ref}`thm-mazur`); and if $(y_n)$ is a decreasing sequence in $C$,
-then $(-y_n)$ is increasing. Wong and Ng call this the *Dini property*
-(Theorem 2 of {cite}`WongNg1975`).
+then $(-y_n)$ is increasing. This property is also called the *Dini property*.
 :::
 
-A normal cone has this property, by {prf:ref}`thm-dini-normal-cone`. The converse fails:
-in a space with the Schur property ({prf:ref}`prop-ell1`), such as $\ell^1$, every
-closed pointed convex cone has it, whether normal or not. Wong and Ng observed this for
-$\ell^1$ in the discussion after Theorem 1 of {cite}`WongNg1975`, and Németh for all such spaces in
-Section 3 of {cite}`Nemeth1988`; see also Section 6 of {cite}`Gluck2025`. Glück asks for a characterisation of the ordered Banach
-spaces with this property (Open problem 6.5 of {cite}`Gluck2025`). Wong and Ng had shown that it
-is enough to consider the decreasing weakly null sequences of $C$ that have a subsequence
-converging to $0$ in norm (Theorem 2 of {cite}`WongNg1975`). The criteria of
-{prf:ref}`thm-dini-criteria` concern weakly null sequences that need not be monotone, and
-compare the norm with the norm $q_C$. Their proof rests on the following construction.
+A normal cone has this property, by {prf:ref}`thm-dini-normal-cone`. The converse fails: in a
+space with the Schur property ({prf:ref}`prop-ell1`), such as $\ell^1$, every closed pointed
+convex cone has it, whether normal or not. To decide whether a cone has it, it is enough to
+consider the decreasing weakly null sequences of $C$ that have a subsequence converging to $0$
+in norm. The criteria of {prf:ref}`thm-dini-criteria` concern weakly null sequences that need
+not be monotone, and compare the norm with the norm $q_C$. Their proof rests on the following
+construction.
 
 :::{prf:lemma}
 :label: lem-dini-dominated-sequence
@@ -265,7 +245,7 @@ with $x_n\rightharpoonup0$ and $q_C(x_n)\to0$, where $q_C$ is the norm of
 {prf:ref}`lem-order-distance-norm`. Then there are $u\in C$, a subsequence
 $(x_{n_k})_{k\geq1}$ and a decreasing sequence $(z_k)_{k\geq1}$ in $C$ with
 $0\leq z_k\leq2\cdot4^{-k}u$ for every $k$ and $\|z_k-x_{n_k}\|\to0$; in particular
-$z_k\rightharpoonup0$ (proof of Theorem 2.1 of {cite}`LupiniDini2026`).
+$z_k\rightharpoonup0$.
 :::
 
 :::{prf:proof}
@@ -309,8 +289,6 @@ Let $X$ be an ordered Banach space with cone $C$, and let $q_C$ be the norm of
 5. On every weakly compact subset of $X$ the norm $q_C$ induces the norm topology.
 6. For every non-empty weakly compact set $K\subseteq X$, the supremum $\omega_K(t)$ of
    $\|x-y\|$ over the $x,y\in K$ with $q_C(x-y)\leq t$ tends to $0$ as $t\to0$, $t>0$.
-
-This is Theorem 2.1 of {cite}`LupiniDini2026`.
 :::
 
 :::{prf:proof}
@@ -332,8 +310,7 @@ $x\in X$. The cone is weakly closed ({prf:ref}`thm-mazur`) and contains $x_n$ an
 $y_n-x_n$, so it contains $x$ and $-x$, and $x=0$. By {prf:ref}`lem-order-distance-norm`,
 $q_C(x_n)\leq\|y_n\|\to0$, and (2) gives $\|x_n\|\to0$, a contradiction.
 
-(4) implies (1): the argument is adapted from p. 477 of {cite}`Weston1957` and
-Theorem 2 of {cite}`WongNg1975`. Suppose that $(y_n)$ is a decreasing sequence in $C$ with
+(4) implies (1): suppose that $(y_n)$ is a decreasing sequence in $C$ with
 $y_n\rightharpoonup0$ that does not converge to $0$ in norm. Passing to a subsequence, we
 may assume that $\|y_n\|\geq\delta>0$ for every $n$. By {prf:ref}`thm-mazur` there is,
 for every $j\geq1$, a convex combination $v_j$ of finitely many of the $y_n$ with
@@ -378,7 +355,6 @@ if and only if the following holds for every $u\in C$: if $z_n\rightharpoonup0$ 
 $0\leq z_n\leq\varepsilon_nu$ for every $n$, where $\varepsilon_n\geq0$ and
 $\varepsilon_n\to0$, then $\|z_n\|\to0$. If $C$ has an interior point $u_0$, it is enough
 that this holds for $u=u_0$.
-This is Corollary 2.2 of {cite}`LupiniDini2026`, with the discussion after it.
 :::
 
 :::{prf:proof}
@@ -397,16 +373,15 @@ $0\leq z_n\leq\varepsilon_nr^{-1}\|u\|u_0$, and the condition for $u_0$ implies 
 condition for $u$.
 :::
 
-:::{prf:corollary} Glück
+:::{prf:corollary} Spaces with pointed bidual wedge
 :label: cor-dini-bidual-pointed
 
 Let $X$ be an ordered Banach space whose bidual wedge is pointed; for example, let $X$ be
-reflexive. Then $X$ has the sequential Dini property if and only if its cone is normal
-(Corollary 4.2, Example 5.3(a) and Theorem 6.3 of {cite}`Gluck2025`).
+reflexive. Then $X$ has the sequential Dini property if and only if its cone is normal.
 :::
 
 :::{prf:proof}
-The following argument is from Corollary 3.2 of {cite}`LupiniDini2026`. Let $C$ be the cone. If
+Let $C$ be the cone. If
 $X$ is reflexive and $\Phi$ and $-\Phi$ are in $C^{**}$, then $\Phi$ is the evaluation at
 some $x\in X$ with $f(x)=0$ for every $f\in C^*$, so $x\in C\cap(-C)$ by
 {prf:ref}`lem-order-distance-norm` and $\Phi=0$. So $C^{**}$ is pointed if $X$ is
@@ -436,8 +411,6 @@ Let $X$ be an ordered Banach space with cone $C$, and let $q_C$ be the norm of
    subsequence, that is, a subsequence along which $f(x_n)$ converges for every $f\in X^*$.
 3. Every sequence $(x_n)$ of unit vectors of $X$ with $q_C(x_n)\to0$ has a subsequence
    equivalent to the unit vector basis of $\ell^1$.
-
-This is Theorem 3.3 of {cite}`LupiniDini2026`.
 :::
 
 :::{prf:proof}
@@ -463,8 +436,7 @@ $x_{n_k}\rightharpoonup0$. So (3) fails.
 :label: cor-dini-no-ell1
 
 Let $X$ be an ordered Banach space that contains no subspace isomorphic to $\ell^1$. Then $X$
-has the sequential Dini property if and only if its cone is normal
-(Corollary 3.4 of {cite}`LupiniDini2026`).
+has the sequential Dini property if and only if its cone is normal.
 :::
 
 :::{prf:proof}
@@ -481,7 +453,7 @@ had the property, then a subsequence would be equivalent to the basis of $\ell^1
 Let $X$ be an ordered Banach space with cone $C$, and let $q_C$ be the norm of
 {prf:ref}`lem-order-distance-norm`. Suppose that $S$ is a closed subspace of $X$ with the
 Schur property and that there is $M$ with $\operatorname{dist}(x,S)\leq Mq_C(x)$ for every
-$x\in X$. Then $C$ has the sequential Dini property (Corollary 3.6 of {cite}`LupiniDini2026`).
+$x\in X$. Then $C$ has the sequential Dini property.
 :::
 
 :::{prf:proof}
@@ -514,15 +486,14 @@ non-negative terms. Then $C$ is not normal, and $X$ contains $\ell^2$, so it fai
 property. An increasing sequence of $X$ that converges weakly has increasing and weakly
 convergent components. The component in $Y$ converges in norm by the Schur property, and the
 component in $\ell^2$ by {prf:ref}`thm-dini-normal-cone`, since $\ell^2_+$ is normal with
-constant $1$. So $C$ has the sequential Dini property (Example 3.7 of {cite}`LupiniDini2026`).
+constant $1$. So $C$ has the sequential Dini property.
 :::
 
 :::{prf:corollary}
 :label: cor-dini-nonnormal-exists
 
 A real Banach space $X$ contains a closed pointed convex cone that has the sequential Dini
-property and is not normal if and only if $X$ contains a subspace isomorphic to $\ell^1$
-(Corollary 3.5 of {cite}`LupiniDini2026`).
+property and is not normal if and only if $X$ contains a subspace isomorphic to $\ell^1$.
 :::
 
 :::{prf:proof}
@@ -549,8 +520,7 @@ one with the sequential Dini property.
 
 Let $k\geq1$, and let $C^k[-1,1]$ be the Banach space of the $k$ times continuously differentiable
 real functions on $[-1,1]$ with the norm $\max_{0\leq j\leq k}\|f^{(j)}\|_\infty$ and the cone of
-the non-negative functions. This cone does not have the sequential Dini property
-(Example 4.1 of {cite}`LupiniDini2026`). To see this, let $\varphi$ be a smooth function on
+the non-negative functions. This cone does not have the sequential Dini property. To see this, let $\varphi$ be a smooth function on
 $\mathbb{R}$, not identically $0$, with $0\leq\varphi\leq1$ and compact support contained in
 $(-1,1)$. Then $\varphi^{(k)}$ is not identically $0$. Let $\delta_n=2^{-(n+2)}$ and
 
@@ -581,8 +551,7 @@ $C^k[-1,1]$ ({prf:ref}`prop-weak-continuity-operators`), and the condition of
 
 Let $W^{1,1}(-1,1)$ be the Banach space of the real functions $f\in L^1(-1,1)$ with weak derivative
 $f'\in L^1(-1,1)$, with the norm $\|f\|_1+\|f'\|_1$ and the cone of the functions that are
-non-negative almost everywhere. This cone does not have the sequential Dini property
-(Example 4.2 of {cite}`LupiniDini2026`). To see this, let
+non-negative almost everywhere. This cone does not have the sequential Dini property. To see this, let
 
 $$
  z_n(t)=\frac{1+\sin(nt)}{2n},\qquad n\geq1.
@@ -597,10 +566,9 @@ whole space ({prf:ref}`thm-hahn-banach`); so $z_n\rightharpoonup0$ in $W^{1,1}(-
 condition of {prf:ref}`cor-dini-principal-ideal` fails when $u$ is the constant function $1$.
 :::
 
-For the corresponding spaces on the intervals $[0,1]$ and $(0,1)$ Glück shows that the bidual wedge is not
-pointed (Examples 5.3(c) and 5.3(d) of {cite}`Gluck2025`), so that
-{prf:ref}`cor-dini-bidual-pointed` does not apply to them. In the next example the bidual wedge
-is not pointed either, but {prf:ref}`cor-dini-no-ell1` applies.
+For the corresponding spaces on the intervals $[0,1]$ and $(0,1)$ the bidual wedge is not
+pointed, so that {prf:ref}`cor-dini-bidual-pointed` does not apply to them. In the next example
+the bidual wedge is not pointed either, but {prf:ref}`cor-dini-no-ell1` applies.
 
 :::{prf:example}
 :label: ex-ramp-cone
@@ -634,29 +602,27 @@ $$
 $$
 
 and letting $N\to\infty$ we get $\sum_nh_n=0$. So the element $((1,1,\dots),0)$ of
-$X^{**}=\ell^\infty\oplus_\infty\mathbb{R}$ and its negative are both in $C^{**}$
-(Example 4.3 of {cite}`LupiniDini2026`).
+$X^{**}=\ell^\infty\oplus_\infty\mathbb{R}$ and its negative are both in $C^{**}$.
 :::
 
 (sec-lipschitz-decompositions)=
 ## Lipschitz decompositions
 
 If every element of an ordered Banach space is a difference of two positive ones, one can ask how
-regularly the two depend on the element. They can be chosen continuously, by the theorem of
-Andô and of de Jeu and Messerschmidt below, but in general not as Lipschitz functions: a
+regularly the two depend on the element. They can be chosen continuously, by
+{prf:ref}`thm-klee-ando`, but in general not as Lipschitz functions: a
 counterexample, the space of the self-adjoint trace-class operators, is in
-[](#sec-positive-decompositions-preduals). The results below on retracts,
-on normalisation and on open sets are from the preprint {cite}`LupiniPreduals2026`.
+[](#sec-positive-decompositions-preduals).
 
 :::{prf:definition} Decompositions and majorants
 :label: def-lipschitz-decomposition
 
 Let $X$ be an ordered Banach space with cone $C$. The cone is *generating* if $X=C-C$. The space
 $X$ has the *Lipschitz decomposition property* if there are Lipschitz maps $p,n\colon X\to C$ with
-$x=p(x)-n(x)$ for every $x\in X$ (Definition 1.2 of {cite}`Messerschmidt2019`). A *majorant* on $X$ is a
+$x=p(x)-n(x)$ for every $x\in X$. A *majorant* on $X$ is a
 map $q\colon X\to X$ with $q(x)\geq x$ and $q(x)\geq-x$ for every $x\in X$. The *majorant
 constant* $\lambda(X)$ is the infimum of the Lipschitz constants of the Lipschitz majorants on $X$, and
-$\lambda(X)=\infty$ if there are none (Section 1 of {cite}`LupiniPreduals2026`).
+$\lambda(X)=\infty$ if there are none.
 
 Majorants and decompositions correspond to each other: if $p,n\colon X\to C$ are maps with
 $x=p(x)-n(x)$ for every $x\in X$, then $q=p+n$ is a majorant, since $q(x)-x=2n(x)$ and $q(x)+x=2p(x)$; and if $q$ is a majorant, then
@@ -665,20 +631,20 @@ Lipschitz decomposition property if and only if $\lambda(X)<\infty$. The values 
 positive, because $2q(x)=(q(x)-x)+(q(x)+x)$.
 :::
 
-:::{prf:theorem} Andô; de Jeu–Messerschmidt
+:::{prf:theorem} Klee–Andô theorem, continuous form
 :label: thm-klee-ando
 
-Let $X$ be an ordered Banach space with a generating cone $C$. By
-Corollary 4.2 of {cite}`deJeuMesserschmidt2014` there are a constant $K>0$ and continuous maps
-$p,n\colon X\to C$ such that, for every $x\in X$ and $t\geq0$,
+Let $X$ be an ordered Banach space with a generating cone $C$. There are a constant $K>0$ and
+continuous maps $p,n\colon X\to C$ such that, for every $x\in X$ and $t\geq0$,
 
 $$
  x=p(x)-n(x),\qquad\|p(x)\|+\|n(x)\|\leq K\|x\|,
 $$
 
 and $p(tx)=tp(x)$ and $n(tx)=tn(x)$. Without the continuity and
-the homogeneity of $p$ and $n$ this is due to Andô (Lemma 1 of {cite}`Ando1962`), and is known as the
-Klee–Andô theorem (Theorem 1.3 of {cite}`Messerschmidt2018`).
+the homogeneity of $p$ and $n$ this is the
+Klee–Andô theorem. The theorem is given here without
+proof.
 :::
 
 :::{prf:proposition}
@@ -687,7 +653,7 @@ Klee–Andô theorem (Theorem 1.3 of {cite}`Messerschmidt2018`).
 Let $X$ be an ordered Banach space whose cone contains the closed ball of centre $u$ and radius $r>0$.
 Then $x\mapsto r^{-1}\|x\|u$ is a majorant on $X$ with Lipschitz constant $r^{-1}\|u\|$, so $X$ has the
 Lipschitz decomposition property. In particular, every finite-dimensional ordered Banach space with a
-generating cone has it (Proposition 3.2 of {cite}`Messerschmidt2019`).
+generating cone has it.
 :::
 
 :::{prf:proof}
@@ -696,7 +662,7 @@ finite-dimensional space contains a basis of the space, hence a ball around the 
 :::
 
 A Banach lattice also has the Lipschitz decomposition property, with the positive and negative parts of
-its elements (Proposition 3.1 of {cite}`Messerschmidt2019`).
+its elements.
 
 :::{prf:proposition}
 :label: prop-decomposition-retract
@@ -705,7 +671,7 @@ Let $X$ and $Y$ be ordered Banach spaces, and let $\iota\colon Y\to X$ and $P\co
 linear maps that map positive elements to positive elements, with $P\iota(y)=y$ for every $y\in Y$. If
 $q$ is a majorant on $X$, then $y\mapsto Pq(\iota(y))$ is a majorant on $Y$, and
 $\lambda(Y)\leq\|P\|\,\|\iota\|\,\lambda(X)$ if $Y\neq0$. In particular, $Y$ has the Lipschitz decomposition
-property if $X$ has it (Propositions 4.1 and 4.5 of {cite}`LupiniPreduals2026`).
+property if $X$ has it.
 :::
 
 :::{prf:proof}
@@ -723,8 +689,7 @@ $$
  \|q(x)-q(y)\|\leq a\|x-y\|+b\qquad\text{for all }x,y\in E.
 $$
 
-Then there is a majorant $\tilde q$ on $E$ with $\tilde q(0)=0$ and Lipschitz constant at most $a$
-(Lemma 4.3 of {cite}`LupiniPreduals2026`).
+Then there is a majorant $\tilde q$ on $E$ with $\tilde q(0)=0$ and Lipschitz constant at most $a$.
 :::
 
 :::{prf:proof}
@@ -746,7 +711,7 @@ $\|\tilde q(x)\|\leq a\|x\|$.
 
 Let $X$ be an ordered Banach space with cone $C$. If there are a non-empty open set $U\subseteq X$ and
 Lipschitz maps $p,n\colon U\to C$ with $x=p(x)-n(x)$ for every $x\in U$, then $X$ has the Lipschitz
-decomposition property (Proposition 6.1 of {cite}`LupiniPreduals2026`).
+decomposition property.
 :::
 
 :::{prf:proof}
@@ -780,3 +745,58 @@ $$
 
 The right side is at most $(2L+r^{-1}B)\|x-y\|$. So $\lambda(X)<\infty$.
 :::
+
+% history
+
+Dini's theorem is in Dini's book of 1878: if the terms of a series are positive continuous
+functions on an interval and the sum is continuous, the series converges uniformly
+{cite:p}`Dini1878`. Its extension to ordered Banach spaces needed the notion of a normal cone,
+which comes from duality. In 1939 Grosberg and Krein considered the cones for which
+$y\leq x\leq z$ and $\|y\|,\|z\|\leq1$ imply $\|x\|\leq K$, with a constant $K$, and showed that
+this holds if and only if every bounded functional $f$ is a difference of positive functionals
+$g$ and $h$ with $\|g\|+\|h\|\leq K\|f\|$ {cite:p}`GrosbergKrein1939`. In 1940 Krein called a
+cone normal when the norms of the sums of two unit vectors of the cone are bounded away from
+$0$, and proved that the normal cones are those for which every functional is a difference of
+positive ones {cite:p}`Krein1940`. The form with constants is also given by Robinson and
+Yamamuro (Section 1 of {cite}`RobinsonYamamuro1983`), whose canonical half-norm is the distance
+to $-C$ (introduction of {cite}`RobinsonYamamuro1983`); {prf:ref}`lem-order-distance-norm` is
+theirs, and they have the inequality of {prf:ref}`prop-normal-cone-norm` for $N=1$ (Theorems 2.1
+and 3.8, Lemma 2.2 of {cite}`RobinsonYamamuro1983`). Németh showed in 1988 that every
+infinite-dimensional space has a cone that is not normal (Lemma 1 of {cite}`Nemeth1988`); there
+the cone is defined as the closed cone generated by the vectors of the proof of
+{prf:ref}`prop-nonnormal-cone-exists`.
+
+Wong and Ng attribute Dini's theorem for normal cones to Krein and Bonsall (discussion before
+Theorem 1 of {cite}`WongNg1975`). The proof given here is that of Weston, of 1957 (p. 477 of
+{cite}`Weston1957`); for nets see Glück (Corollary 4.2 of {cite}`Gluck2025`). In 1975 Wong and
+Ng considered the converse. They observed that in $\ell^1$ every closed cone has the property
+(the discussion after Theorem 1 of {cite}`WongNg1975`), a remark that Glück takes up (Section 6
+of {cite}`Gluck2025`), and showed that it is enough to test decreasing weakly null sequences
+with a subsequence that converges in norm (Theorem 2 of {cite}`WongNg1975`). Németh extended the
+remark on $\ell^1$ to all spaces with the Schur property (Section 3 of {cite}`Nemeth1988`).
+Glück proved that in a reflexive space, and more generally when the bidual wedge is pointed,
+Dini's theorem holds only for normal cones (Corollary 4.2, Example 5.3(a) and Theorem 6.3 of
+{cite}`Gluck2025`), and asked for a characterisation of the ordered Banach spaces in which it
+holds (Open problem 6.5 of {cite}`Gluck2025`). The remark that the bidual wedges of the spaces
+of differentiable functions and of Sobolev functions are not pointed is also Glück's (Examples
+5.3(c) and 5.3(d) of {cite}`Gluck2025`).
+
+The criteria of {prf:ref}`thm-dini-criteria`, their consequences, the relation with copies of
+$\ell^1$ and the examples of [](#sec-dini-ell1) and [](#sec-dini-function-spaces) are from a
+preprint of Lupini of 2026, posted on Zenodo, which has not been refereed
+{cite:p}`LupiniDini2026`. So is the proof given for {prf:ref}`cor-dini-bidual-pointed`. The step
+from (4) to (1) in {prf:ref}`thm-dini-criteria` adapts the arguments of Weston and of Wong and
+Ng. The name “sequential Dini property” is that of the preprint; Wong and Ng say “Dini
+property”.
+
+That a generating cone gives decompositions $x=p-n$ with $\|p\|+\|n\|\leq K\|x\|$ was proved by
+Andô in 1962 (Lemma 1 of {cite}`Ando1962`), with an open mapping theorem that Klee had published
+in 1955 {cite:p}`Klee1955`. De Jeu and Messerschmidt showed in 2014 that $p$ and $n$ can be
+chosen continuous and positively homogeneous (Corollary 4.2 of {cite}`deJeuMesserschmidt2014`);
+the name of the theorem is used by Messerschmidt (Theorem 1.3 of {cite}`Messerschmidt2018`), who
+conjectured that a Lipschitz choice is not always possible (Conjecture 1.6 of
+{cite}`Messerschmidt2018`) and studied the Lipschitz decomposition property in 2019 (Definition
+1.2, Propositions 3.1 and 3.2 of {cite}`Messerschmidt2019`). The results on majorants, retracts,
+normalisation and open sets, and the counterexample of
+[](#sec-positive-decompositions-preduals), are from a second preprint of Lupini of 2026, also
+not refereed {cite:p}`LupiniPreduals2026`.

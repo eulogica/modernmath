@@ -13,21 +13,19 @@ separated space determines the measurable sets of that space
 :label: def-analytic
 
 Let $X$ be a Polish space. A set $A\subseteq X$ is *analytic* if there are
-a Polish space $Y$ and a continuous map $f\colon Y\to X$ with $f(Y)=A$
-(Definition 14.1 of {cite}`Kechris1995`). The class of analytic subsets of $X$ is
+a Polish space $Y$ and a continuous map $f\colon Y\to X$ with $f(Y)=A$. The class of analytic subsets of $X$ is
 denoted by $\boldsymbol{\Sigma}^1_1(X)$. A set is *coanalytic* if its
 complement is analytic; these sets form the class
 $\boldsymbol{\Pi}^1_1(X)$, and
 $\boldsymbol{\Delta}^1_1(X)=\boldsymbol{\Sigma}^1_1(X)\cap\boldsymbol{\Pi}^1_1(X)$.
 In a standard Borel space $X$, the analytic sets are the images of standard
-Borel spaces under Borel maps into $X$ (Exercise 14.6 of {cite}`Kechris1995`).
+Borel spaces under Borel maps into $X$.
 :::
 
 :::{prf:proposition}
 :label: prop-analytic-projections
 
-Let $X$ be a Polish space and $A\subseteq X$. The following are equivalent
-(Exercise 14.3 of {cite}`Kechris1995`).
+Let $X$ be a Polish space and $A\subseteq X$. The following are equivalent.
 
 1. $A$ is analytic.
 1. There are a Polish space $Y$ and a Borel set $B\subseteq X\times Y$ with
@@ -42,16 +40,14 @@ Let $X$ be a Polish space and $A\subseteq X$. The following are equivalent
 Let $X,Y$ be Polish spaces. Countable unions and countable intersections of
 analytic subsets of $X$ are analytic. If $f\colon X\to Y$ is Borel and
 $A\subseteq X$, $B\subseteq Y$ are analytic, then $f(A)$ and $f^{-1}(B)$ are
-analytic (Proposition 14.4 of {cite}`Kechris1995`). Every Borel set is analytic
-(Section 14.A of {cite}`Kechris1995`).
+analytic. Every Borel set is analytic.
 :::
 
-:::{prf:theorem} Souslin
+:::{prf:theorem} Analytic sets that are not Borel
 :label: thm-analytic-not-borel
 
 Let $X$ be an uncountable Polish space. Then there is an analytic subset of
-$X$ that is not Borel, that is, $\mathbf{B}(X)\subsetneq\boldsymbol{\Sigma}^1_1(X)$
-(Theorem 14.2 of {cite}`Kechris1995`).
+$X$ that is not Borel, that is, $\mathbf{B}(X)\subsetneq\boldsymbol{\Sigma}^1_1(X)$.
 :::
 
 :::{prf:theorem} Lusin separation theorem
@@ -59,15 +55,15 @@ $X$ that is not Borel, that is, $\mathbf{B}(X)\subsetneq\boldsymbol{\Sigma}^1_1(
 
 Let $X$ be a standard Borel space and $A,B\subseteq X$ disjoint analytic sets.
 Then there is a Borel set $C\subseteq X$ separating $A$ from $B$, that is,
-$A\subseteq C$ and $C\cap B=\emptyset$ (Theorem 14.7 of {cite}`Kechris1995`).
+$A\subseteq C$ and $C\cap B=\emptyset$.
 :::
 
-:::{prf:theorem} Souslin
+:::{prf:theorem} Souslin's theorem
 :label: thm-souslin
 
 Let $X$ be a standard Borel space. Then
 $\mathbf{B}(X)=\boldsymbol{\Delta}^1_1(X)$: a subset of $X$ is Borel if and
-only if it is both analytic and coanalytic (Theorem 14.11 of {cite}`Kechris1995`).
+only if it is both analytic and coanalytic.
 :::
 
 :::{prf:proof}
@@ -83,7 +79,7 @@ $A\subseteq C$ and $C\cap(X\setminus A)=\emptyset$, so $A=C$.
 Let $X,Y$ be standard Borel spaces and $f\colon X\to Y$. The following are
 equivalent: $f$ is Borel; the graph of $f$ is Borel; the graph of $f$ is
 analytic. In particular, every Borel bijection between standard Borel spaces
-is a Borel isomorphism (Theorem 14.12 of {cite}`Kechris1995`).
+is a Borel isomorphism.
 :::
 
 :::{prf:proof}
@@ -109,14 +105,12 @@ $\mathcal{T}|f(X)=\{T\cap f(X):T\in\mathcal{T}\}$, is countably separated.
    and only if the restriction of $g$ to $f(X)$ is measurable. So if $f$ is surjective,
    $g\circ f$ is measurable if and only if $g$ is measurable.
 
-If $\mathcal{T}|f(X)$ is countably generated, (1) follows from Blackwell's theorem
-(Theorem 8.6.7 of {cite}`Cohn2013`), which Srivastava calls the Blackwell–Mackey theorem
-(Theorem 4.5.7 of {cite}`Srivastava1998`): a Borel set that is a union of atoms of a countably
+If $\mathcal{T}|f(X)$ is countably generated, (1) follows from Blackwell's theorem: a Borel set that is a union of atoms of a countably
 generated $\sigma$-algebra $\mathcal{A}$ of Borel sets belongs to $\mathcal{A}$.
 :::
 
 :::{prf:proof}
-The argument is that of the proof of Theorem 8.6.7 of {cite}`Cohn2013`. (1) As
+(1) As
 $f^{-1}(S)=f^{-1}(S\cap f(X))$, we may replace $Z$ by $f(X)$ and assume that $f$ is surjective
 and $Z$ is countably separated. If $S\in\mathcal{T}$, then $f^{-1}(S)$ is Borel, as $f$ is
 measurable. Conversely, let $f^{-1}(S)$ be Borel. By
@@ -135,6 +129,40 @@ measurable sets $B\subseteq W$.
 :label: thm-perfect-set-analytic
 
 Let $X$ be a Polish space and $A\subseteq X$ an analytic set. Either $A$ is
-countable or $A$ contains a homeomorphic copy of $2^{\mathbb{N}}$. Kechris
-attributes the theorem to Souslin (Exercise 14.13 of {cite}`Kechris1995`).
+countable or $A$ contains a homeomorphic copy of $2^{\mathbb{N}}$.
 :::
+
+% history
+
+Analytic sets were found through a mistake. In the memoir of 1905 on the functions that can be
+represented analytically, Lebesgue asserted that the projection of a Borel set of the plane is a
+Borel set of the line {cite:p}`Lebesgue1905`. Souslin, then a student of Lusin in Moscow, saw
+that the proof was wrong. Souslin's note of 1917 introduces the sets obtained from closed
+intervals by the operation now called the Souslin operation, shows that they include the
+projections of the Borel sets, and announces that some of them are not Borel
+({prf:ref}`thm-analytic-not-borel`) and that a set is Borel exactly when it and its complement
+are both of this kind ({prf:ref}`thm-souslin`) {cite:p}`Souslin1917`. It was the only
+publication of Souslin, who died of typhus in 1919, at the age of 25 (Section 2.5 of
+{cite}`Kanamori2012Cantor`).
+
+Lusin added in a companion note that these sets are Lebesgue measurable, and credited to Souslin
+the theorem that an uncountable one contains a perfect set ({prf:ref}`thm-perfect-set-analytic`)
+{cite:p}`Lusin1917`. The first published proof of {prf:ref}`thm-souslin` is in a joint paper of
+Lusin and Sierpiński of 1918 {cite:p}`LusinSierpinski1918`, and another followed in 1923
+{cite:p}`LusinSierpinski1923`. Lusin's memoir of 1927 contains the separation theorem in the
+general form of {prf:ref}`thm-lusin-separation`, and shows that Lebesgue's assertions on
+implicitly defined functions were true although their proof was not {cite:p}`Lusin1927`. The use
+of separation to prove that a function with a Borel graph is Borel, as in
+{prf:ref}`thm-borel-graph`, belongs to the same circle of ideas; see the historical remarks of
+Moschovakis (Section 2I of {cite}`Moschovakis1980`). Blackwell studied countably generated
+$\sigma$-algebras of Borel sets in 1956 {cite:p}`Blackwell1956`. The theorem on unions of atoms
+mentioned in {prf:ref}`thm-borel-surjection` is called Blackwell's theorem by Cohn, whose proof
+the text adapts (Theorem 8.6.7 of {cite}`Cohn2013`), and the Blackwell–Mackey theorem by
+Srivastava (Theorem 4.5.7 of {cite}`Srivastava1998`).
+
+The sets were first called sets (A) or Souslin sets. The name analytic set was traced by Lusin
+to Lebesgue's memoir, where an example of a non-Borel set turned out to be analytic (Section 2.5
+of {cite}`Kanamori2012Cantor`). Continuous images and closed projections as definitions, as in
+{prf:ref}`def-analytic` and {prf:ref}`prop-analytic-projections`, are equivalent to the
+operation of Souslin. The text follows Section 14 of the book of Kechris {cite:p}`Kechris1995`;
+in the notation of logic used there, the analytic sets are the class $\boldsymbol{\Sigma}^1_1$.

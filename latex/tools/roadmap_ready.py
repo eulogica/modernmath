@@ -109,7 +109,8 @@ def items(latex_dir):
             label = labels[-1] if labels else None
             last = label or last
             out.append(dict(file=stem, kind=env, label=label, title=title, uses=uses, refs=refs,
-                            body=body, text=re.sub(r"\\(label|uses)\{[^}]*\}", "", body)))
+                            body=body,
+                            text=re.sub(r"\\(label|uses)\{[^}]*\}", "", site_map.without_literature(body))))
     return out
 
 
@@ -172,6 +173,7 @@ def check(latex_dir):
         if layout.is_intro(stem):
             continue
         text = re.sub(r"(?<!\\)%.*", "", (latex_dir / "entries" / f"{stem}.tex").read_text(encoding="utf-8"))
+        text = site_map.without_literature(text)
         text = re.sub(r"\\(cite|ref|label|uses|eqref)[a-z]*\*?(\[[^\]]*\])*\{[^}]*\}", "", text)
         for m in SCOPE.finditer(text):
             line = text.count("\n", 0, m.start()) + 1

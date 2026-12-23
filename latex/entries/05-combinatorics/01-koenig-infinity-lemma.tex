@@ -21,20 +21,15 @@ This entry contains the following statements.
 \item Corollary~\ref{cor:koenig-inverse-sequences}: the lemma for sequences of nonempty
   sets connected by maps with finite fibres.
 \item Corollary~\ref{cor:koenig-finite-sets}: the lemma for sequences of finite sets
-  connected by relations, which is Kőnig's Lemma~A.
+  connected by relations.
 \item Proposition~\ref{prop:koenig-trees}: the lemma for trees of finite sequences.
 \item Proposition~\ref{prop:countable-graph-colouring}: a countable graph has a colouring
   with $k$ colours if its finite subgraphs have one.
 \end{itemize}
 
-The lemma is due to Dénes Kőnig. In the paper \cite{Koenig1927}, which is devoted to it, he
-writes that he was led to it by analysing a proof in set theory that he had given with
-Stephan Valkó, and he refers to an earlier paper of his \cite[p.~121]{Koenig1927}. He
-applies the lemma to a generalisation of Borel's covering theorem, to the colouring of
-infinite maps, to lines of descent and, in an application that he owes to von Neumann, to
-games such as chess \cite[\S\S2--5]{Koenig1927}. The theorem of Julius Kőnig on sums and
-products of cardinals (Theorem~\ref{thm:koenig-sum-product}) is a different result. The
-proofs below use the axiom of choice to make infinitely many choices one after the other.
+Kőnig's theorem on sums and products of cardinals (Theorem~\ref{thm:koenig-sum-product}) is a
+different result. The proofs below use the axiom of choice to make infinitely many choices one
+after the other.
 
 \begin{definition}[Graph, path, ray, locally finite graph]\label{def:locally-finite-graph}
 In this entry a \emph{graph} $G$ consists of a set $V$, whose elements are the
@@ -82,8 +77,8 @@ required properties.
 
 \begin{theorem}[Kőnig's infinity lemma]\label{thm:koenig-infinity-lemma}
 \uses{def:locally-finite-graph}
-Every infinite, connected and locally finite graph contains a ray
-\cite[\S1, p.~122]{Koenig1927}. More precisely, for every vertex $v$ of such a graph there
+\source{\cite[\S1, p.~122]{Koenig1927}}
+Every infinite, connected and locally finite graph contains a ray. More precisely, for every vertex $v$ of such a graph there
 is a ray from $v$.
 \end{theorem}
 
@@ -108,6 +103,7 @@ path. Hence $(v_n)_{n\in\mathbb{N}}$ is a ray from $v$.
 
 \begin{example}[The hypotheses are needed]\label{ex:koenig-hypotheses}
 \uses{def:locally-finite-graph, def:tree, prop:koenig-trees}
+\source{\cite[Chapter~12, Example~3.2(d)]{HrbacekJech1999}; \cite[\S1, p.~122]{Koenig1927}}
 \begin{enumerate}
 \item Let $V=\mathbb{N}$ and let the edges be the sets $\{0,n\}$ for $n\geq1$. This graph, a
   star, is infinite and connected, and it contains no ray, since a path in it has at most
@@ -119,12 +115,9 @@ path. Hence $(v_n)_{n\in\mathbb{N}}$ is a ray from $v$.
 \item Let $T$ be the set of all strictly decreasing finite sequences of natural numbers, a
   tree on $\mathbb{N}$ in the sense of Definition~\ref{def:tree}. It is infinite and has no
   infinite branch, because there is no infinite strictly decreasing sequence of natural
-  numbers. The empty sequence has infinitely many extensions by one term
-  \cite[Chapter~12, Example~3.2(d)]{HrbacekJech1999}. So the hypothesis on $T$ in
+  numbers. The empty sequence has infinitely many extensions by one term. So the hypothesis on $T$ in
   Proposition~\ref{prop:koenig-trees} is needed.
 \end{enumerate}
-The star and the disjoint union of polygons are the examples of
-\cite[\S1, p.~122]{Koenig1927}.
 \end{example}
 
 \begin{corollary}[Kőnig's infinity lemma for sequences of sets]\label{cor:koenig-inverse-sequences}
@@ -155,11 +148,12 @@ Its terms are of the form $(n,a_n)$ with $a_n\in E_n$ and $p_n(a_{n+1})=a_n$.
 \end{proof}
 
 \begin{corollary}[Kőnig's infinity lemma for sequences of finite sets]\label{cor:koenig-finite-sets}
+\source{\cite[\S1, Lemma~A, p.~121]{Koenig1927}}
 Let $(E_n)_{n\in\mathbb{N}}$ be a sequence of finite nonempty sets, and for every
 $n\in\mathbb{N}$ let $R_n\subseteq E_n\times E_{n+1}$ be a relation such that for every
 $y\in E_{n+1}$ there is $x\in E_n$ with $(x,y)\in R_n$. Then there is a sequence
 $(a_n)_{n\in\mathbb{N}}$ with $a_n\in E_n$ and $(a_n,a_{n+1})\in R_n$ for every
-$n\in\mathbb{N}$ \cite[\S1, Lemma~A, p.~121]{Koenig1927}.
+$n\in\mathbb{N}$.
 \end{corollary}
 
 \begin{proof}
@@ -172,9 +166,10 @@ $(a_n,a_{n+1})=(p_n(a_{n+1}),a_{n+1})\in R_n$.
 
 \begin{proposition}[Kőnig's lemma for trees]\label{prop:koenig-trees}
 \uses{def:tree}
+\source{\cite[Chapter~12, Lemma~3.3]{HrbacekJech1999}}
 Let $T$ be a tree on a set $A$ such that for every $s\in T$ there are only finitely many
 $a\in A$ with $s^\frown a\in T$. Then $T$ has an infinite branch if and only if $T$ is
-infinite \cite[Chapter~12, Lemma~3.3]{HrbacekJech1999}. More precisely, if $s\in T$ is an
+infinite. More precisely, if $s\in T$ is an
 initial segment of infinitely many elements of $T$, then $s$ is an initial segment of an
 infinite branch of $T$.
 \end{proposition}
@@ -207,8 +202,8 @@ has a colouring with $k$ colours. Then $G$ has a colouring with $k$ colours.
 
 \begin{proof}
 \uses{cor:koenig-inverse-sequences}
-The argument is that of \cite[\S3]{Koenig1927}, where the countries of an infinite map on a
-surface are coloured. If $V$ is finite, take $F=V$. Otherwise let $v_0,v_1,v_2,\dots$ be an
+\source{\cite[\S3]{Koenig1927}}
+If $V$ is finite, take $F=V$. Otherwise let $v_0,v_1,v_2,\dots$ be an
 enumeration of $V$ without repetitions. For $n\in\mathbb{N}$ let $V_n=\{v_i:i<n\}$, and let
 $E_n$ be the set of the colourings with $k$ colours of the graph with vertex set $V_n$ whose
 edges are the edges of $G$ contained in $V_n$. The set $E_n$ is finite, and by hypothesis it
@@ -218,6 +213,30 @@ restriction of $c_{n+1}$ for every $n$. Let $c\colon V\to\{1,\dots,k\}$ be the m
 restriction to $V_n$ is $c_n$ for every $n$. Two adjacent vertices belong to a common set
 $V_n$, so they have different colours.
 \end{proof}
+
+\history
+
+Infinite graphs were introduced by Dénes Kőnig in a paper of 1916 on graphs and their applications to
+determinants and to set theory \cite[\S3]{Koenig1916}. The infinity lemma came out of the analysis of a proof in set
+theory that Kőnig had given together with Stephan Valkó \cite{KoenigValko1926}. It first appeared in 1926, in a paper on
+correspondences between sets \cite[\S3]{Koenig1926}, and a paper of 1927 is devoted to it \cite{Koenig1927}. This
+account of the origin of the lemma is Kőnig's own \cite[p.~121]{Koenig1927}.
+
+The paper of 1927 begins with the statement for sequences of finite sets, called Lemma~A there, which is
+Corollary~\ref{cor:koenig-finite-sets}. It deduces the lemma for graphs,
+Theorem~\ref{thm:koenig-infinity-lemma}, and shows with a star and with a disjoint union of polygons, as in
+Example~\ref{ex:koenig-hypotheses}, that neither of the two hypotheses can be left out. The other sections give four applications
+\cite[\S\S2--5]{Koenig1927}. The first is a generalisation of Borel's covering theorem. The second reduces the
+colouring of infinite maps to the colouring of finite ones, a result that L.~H. Thomas had found shortly before; the
+proof of Proposition~\ref{prop:countable-graph-colouring} is the same argument, with a graph in the place of the map. The
+third is on lines of descent. The fourth, which Kőnig owed to von Neumann, is on games such as chess: for every
+position from which a player can force a win there is a number of moves within which the win can be forced. An addendum contains proofs by
+Zermelo, who had lectured on the theory of chess in 1912.
+
+The lemma for trees of finite sequences, Proposition~\ref{prop:koenig-trees}, is stated in this form by Hrbacek and Jech
+\cite[Chapter~12, Lemma~3.3]{HrbacekJech1999}, whose book also has the tree without an infinite branch of
+Example~\ref{ex:koenig-hypotheses} \cite[Chapter~12, Example~3.2(d)]{HrbacekJech1999}. The theorem on sums and products
+of cardinals mentioned at the beginning is due to Julius Kőnig; its history is in Section~\ref{sec:cardinals}.
 
 % formalisation-note
 

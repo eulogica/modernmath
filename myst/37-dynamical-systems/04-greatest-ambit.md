@@ -28,9 +28,8 @@ form a unital C*-subalgebra $\mathrm{RUC}_b(G)$ of $\ell^\infty(G)$.
 
 These are the functions that are uniformly continuous for the uniform structure
 with basic entourages $\{(x,y) : xy^{-1}\in V\}$. This structure is called the
-right uniformity by Bourbaki and Pestov and the left uniformity by Ellis and
-several other authors, so the same algebra appears in the literature under
-both names. Check each source's convention before comparing statements.
+right uniformity here. Elsewhere it is also called the left uniformity, so the same algebra appears under
+both names, and the convention has to be checked before statements are compared.
 :::
 
 :::{prf:definition} Samuel compactification
@@ -60,7 +59,7 @@ $|f(vx)-f(x)|<\varepsilon$ for all $x\in X$ and $v\in V$. Hence
 $g\mapsto f(gx_0)$ lies in $\mathrm{RUC}_b(G)$. This defines a unital
 *-homomorphism $C(X)\to\mathrm{RUC}_b(G)=C(S(G))$, whose dual map
 $S(G)\to X$ is the required morphism. Uniqueness holds because $G$ is dense in
-$S(G)$. See {cite}`Auslander1988,Pestov2006`.
+$S(G)$.
 :::
 
 :::{figure} ../../figures/greatest-ambit.svg
@@ -71,3 +70,25 @@ $S(G)$. See {cite}`Auslander1988,Pestov2006`.
 
 {prf:ref}`prop-greatest-ambit`: $G$ is dense in $S(G)$, and the morphism of ambits $(S(G),1)\to(X,x_0)$ sends each $g\in G$ to $gx_0$. It is unique because $G$ is dense in $S(G)$.
 :::
+
+% history
+
+Samuel constructed in 1948, in a dissertation at Princeton, a compact space in which a given
+uniform space is dense, by means of ultrafilters and without real-valued functions
+{cite:p}`Samuel1948`. The description of the same space by characters, used in
+{prf:ref}`def-samuel`, rests on Gelfand's theory of normed rings of 1941 {cite:p}`Gelfand1941`.
+Teleman applied such compactifications to topological groups in 1957 {cite:p}`Teleman1957`:
+every topological group embeds, by its action on the space $S(G)$, into the group of
+homeomorphisms of a compact space, as Pestov records (Proposition 1.1 of {cite}`Pestov1998`).
+
+For a discrete group the greatest ambit is the Stone–Čech compactification, and there Ellis
+proved the universal property of {prf:ref}`prop-greatest-ambit` in 1960, on the way to the
+universal minimal flow (Lemma 1 of {cite}`Ellis1960`). Ellis's lectures of 1969 are built on
+this space {cite:p}`Ellis1969`. Brook gave a construction for topological groups in 1970
+{cite:p}`Brook1970`, which became the usual reference. According to Pestov the essentials are
+already in Teleman's paper, and it is hard to say who first had the notion (Remarks 2.1.12 of
+{cite}`Pestov2006`). For the proof of {prf:ref}`prop-greatest-ambit` see the books of Auslander
+{cite:p}`Auslander1988` and Pestov {cite:p}`Pestov2006`.
+
+The uniform structure with entourages $\{(x,y):xy^{-1}\in V\}$ is the right one for Bourbaki and
+Pestov, and the left one for Ellis and several other authors.

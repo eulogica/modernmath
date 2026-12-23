@@ -54,9 +54,7 @@ $(x_i)_{i\in I}$. For $I=\{1,\dots,n\}$ it is called a *complete $n$-type* of $T
 
 Let $M$ be a nonempty $L$-structure and $A\subseteq M$. The *complete types over $A$*
 are the complete types of the $L(A)$-theory $\mathrm{Th}(M_A)$, where $M_A$ is $M$ with the
-elements of $A$ as constants ({prf:ref}`def-language-expansion`). See
-Definitions 4.1.1 and 4.1.2 of {cite}`Marker2002` for types over a set, and
-Section 4.2 of {cite}`TentZiegler2012` for types of a theory.
+elements of $A$ as constants ({prf:ref}`def-language-expansion`).
 :::
 
 :::{prf:proposition} Type of a tuple
@@ -173,8 +171,7 @@ $N$, and $\mathrm{tp}^N(b')$ is a complete type of $T$ that contains $\Phi$, by
 
 Let $T$ be a complete $L$-theory and $(x_i)_{i\in I}$ a family of distinct variables.
 There is a nonempty model of $T$ in which every complete type of $T$ in
-the variables $(x_i)_{i\in I}$ is realised. For a single variable this is contained in
-Corollary 2.2.9 of {cite}`TentZiegler2012`.
+the variables $(x_i)_{i\in I}$ is realised.
 :::
 
 :::{prf:proof}
@@ -219,8 +216,6 @@ variables.
    every complete type over $A$ in the variables $(x_i)_{i\in I}$ is realised in
    $(N,h|_A)$.
 
-For a single type over $A$ with finitely many variables, (2) is
-Proposition 4.1.3 of {cite}`Marker2002`.
 :::
 
 :::{prf:proof}
@@ -275,7 +270,7 @@ $$
 The *type space* of $T$ in these variables is the set $S_I(T)$ with the topology generated
 by the sets $[\varphi]$, that is, the coarsest topology in which they are open. For a nonempty
 $L$-structure $M$ and $A\subseteq M$, the space $S_I(\mathrm{Th}(M_A))$ of the complete types
-over $A$ is also written $S_I(A)$ (Section 4.1 of {cite}`Marker2002`; Section 4.2 of {cite}`TentZiegler2012`).
+over $A$ is also written $S_I(A)$.
 :::
 
 :::{prf:proposition} Sets of types
@@ -342,7 +337,7 @@ $[\varphi]$ is open by definition, and closed since its complement is $[\neg\var
 Let $T$ be an $L$-theory and $I$ a set. The space $S_I(T)$ is compact. Any two distinct
 points $p$ and $q$ of it are separated by a set that is open and closed, contains $p$
 and does not contain $q$; in particular $S_I(T)$ is a Hausdorff space. The space
-$S_I(T)$ is a Baire space (Lemma 4.2.2 and Exercise 4.2.3 of {cite}`TentZiegler2012`; Lemma 4.1.8 of {cite}`Marker2002`).
+$S_I(T)$ is a Baire space.
 :::
 
 :::{prf:proof}
@@ -373,12 +368,10 @@ Let $T$ be an $L$-theory, let $(x_i)_{i\in I}$ be a family of distinct variables
 $\varphi$ and $\psi$ be formulas in these variables.
 
 1. $[\varphi]\subseteq[\psi]$ if and only if $T\models\varphi\to\psi$, and
-   $[\varphi]=[\psi]$ if and only if $\varphi$ and $\psi$ are equivalent modulo $T$
-   (Lemma 4.2.1 of {cite}`TentZiegler2012`).
+   $[\varphi]=[\psi]$ if and only if $\varphi$ and $\psi$ are equivalent modulo $T$.
 1. The closed subsets of $S_I(T)$ are the sets $\{p:\Phi\subseteq p\}$, where $\Phi$ is a
    set of formulas in the variables $(x_i)_{i\in I}$.
-1. The subsets of $S_I(T)$ that are open and closed are the sets $[\varphi]$
-   (Lemma 4.2.3 of {cite}`TentZiegler2012`).
+1. The subsets of $S_I(T)$ that are open and closed are the sets $[\varphi]$.
 :::
 
 :::{prf:proof}
@@ -406,9 +399,8 @@ $C=[\varphi_1\vee\dots\vee\varphi_n]$ by {prf:ref}`prop-complete-type-membership
 By {prf:ref}`prop-clopen-sets-type-space`(1) and (3) the formulas in the variables
 $(x_i)_{i\in I}$ up to equivalence modulo $T$ form a Boolean algebra that is isomorphic to the
 algebra of the open and closed subsets of $S_I(T)$, and $S_I(T)$ is the Stone space of this
-algebra (p. 49 of {cite}`TentZiegler2012`; Theorem 6.3.3 of {cite}`Hodges1993`). See also
-{prf:ref}`rem-stone-duality`. Hodges suggests that the first systematic treatment of
-types was given by Vaught, in 1961 (p. 320 of {cite}`Hodges1993`).
+algebra. See also
+{prf:ref}`rem-stone-duality`.
 :::
 
 :::{prf:definition} Isolated type
@@ -418,7 +410,7 @@ Let $n\in\mathbb{N}$, and let $\Phi$ be a set of formulas in the variables $x_1,
 formula $\theta$ in these variables *isolates* $\Phi$ over $T$ if the theory
 $T\cup\{\exists x_1\dots\exists x_n\,\theta\}$ is satisfiable and $T\models\theta\to\varphi$
 for every $\varphi\in\Phi$. The set $\Phi$ is *isolated* over $T$ if some formula
-isolates it (Definition 4.1.1 of {cite}`TentZiegler2012`). In p. 333 of {cite}`Hodges1993` the formula
+isolates it. Elsewhere the formula
 $\theta$ is called a support of $\Phi$.
 :::
 
@@ -429,10 +421,9 @@ Let $T$ be an $L$-theory and $n\in\mathbb{N}$.
 
 1. For $p\in S_n(T)$ the following are equivalent: $p$ is isolated over $T$;
    $[\theta]=\{p\}$ for some formula $\theta$ in the variables $x_1,\dots,x_n$; and $p$ is an
-   isolated point of the space $S_n(T)$ (Lemma 4.2.6 of {cite}`TentZiegler2012`).
+   isolated point of the space $S_n(T)$.
 1. Let $T$ be complete, and let $\Phi$ be a set of formulas in the variables
-   $x_1,\dots,x_n$ that is isolated over $T$. Every nonempty model of $T$ realises $\Phi$
-   (Proposition 4.2.2 of {cite}`Marker2002`).
+   $x_1,\dots,x_n$ that is isolated over $T$. Every nonempty model of $T$ realises $\Phi$.
 :::
 
 :::{prf:proof}
@@ -460,7 +451,7 @@ is a nonempty model of $T$, there is $\bar b\in M^n$ with $M\models\theta[\bar b
 Let $L$ have at most countably many symbols and let $T$ be a satisfiable $L$-theory. For
 $k\in\mathbb{N}$ let $\Phi_k$ be a set of formulas in the variables $x_1,\dots,x_{n_k}$, with
 $n_k\in\mathbb{N}$, that is not isolated over $T$. There is a nonempty countable model of $T$
-that omits all the sets $\Phi_k$ (Theorem 7.2.1 of {cite}`Hodges1993`; Theorem 4.1.2 and Corollary 4.1.3 of {cite}`TentZiegler2012`).
+that omits all the sets $\Phi_k$.
 :::
 
 :::{prf:proof}
@@ -535,12 +526,10 @@ substructure. So $\bar e$ does not realise $\Phi_k$ in $N$, and $N$ omits $\Phi_
 :label: rem-omitting-types
 
 By {prf:ref}`prop-isolated-types`(2), for a complete theory $T$ only sets of formulas
-that are not isolated can be omitted in a nonempty model of $T$. Hodges attributes
-{prf:ref}`thm-omitting-types`, for complete types of a complete theory, to Ehrenfeucht, as
-reported in a paper of Vaught of 1961, and he notes that it is an application of the Baire
-category theorem for compact Hausdorff spaces (p. 358 of {cite}`Hodges1993`); the proof above
-follows Exercise 4.2.3 of {cite}`TentZiegler2012`. The theorem fails for uncountable languages
-(pp. 127–128 of {cite}`Marker2002`): let the symbols of $L$ be the constants of two disjoint sets
+that are not isolated can be omitted in a nonempty model of $T$. The proof above applies the Baire
+category theorem to a compact Hausdorff space of types.
+
+The theorem fails for uncountable languages: let the symbols of $L$ be the constants of two disjoint sets
 $C$ and $D$, where $C$ is uncountable and $D$ is countably infinite, let $T$ be the set of the
 sentences $\neg(c=d)$ for distinct $c,d\in C$, and let $\Phi=\{\neg(x_1=d):d\in D\}$. Every
 model of $T$ is uncountable, so it realises $\Phi$. But $\Phi$ is not isolated over $T$. For
@@ -549,6 +538,45 @@ of $T$, choose $d\in D$ that does not occur in $\theta$, and change the interpre
 to $a$. The structure obtained is a model of $T$ in which $a$ satisfies $\theta$ and $x_1=d$,
 so that $T\models\theta\to\neg(x_1=d)$ is false.
 :::
+
+% history
+
+Tarski attached Boolean algebras to theories in the calculus of deductive systems of 1935 and
+1936 ({cite}`Tarski1935Systemenkalkuel`; p. 319 of {cite}`Hodges1993`). Mostowski, Tarski's
+student, continued this in 1937. The complete extensions of a theory are identified there with
+the prime ideals of its Boolean algebra, a topological space is formed from the prime ideals of
+any Boolean algebra, and the possible numbers of complete extensions are studied
+{cite:p}`Mostowski1937`. These algebras were later named after Lindenbaum (pp. 319–320 of
+{cite}`Hodges1993`). In a lecture of 1950 Tarski pointed out that the complete theories in a
+language form a topological space, and that the compactness theorem of first-order logic says
+exactly that this space is compact ({cite}`Tarski1952`; Appendix of
+{cite}`FrayneMorelScott1962`). The spaces of complete theories are the case of no variables in
+{prf:ref}`thm-type-space-compact`.
+
+Types in several variables were perhaps first treated systematically by Vaught, in a paper for a
+symposium of 1959 on the countable models of complete theories ({cite}`Vaught1961`; p. 320 of
+{cite}`Hodges1993`). Morley's paper of 1965 on categoricity in uncountable cardinals
+{cite:p}`Morley1965` gave further conditions under which there are many types or many isolated
+types, in terms of the rank that is now called Morley rank (p. 320 of {cite}`Hodges1993`).
+
+The omitting types theorem is due to Ehrenfeucht, for complete types of a complete theory, and
+was published in Vaught's paper ({cite}`Vaught1961`; p. 358 of {cite}`Hodges1993`). The Baire
+category theorem had been used for a similar purpose in 1950, when Rasiowa and Sikorski derived
+from it the completeness theorem for a countable first-order language
+({cite}`RasiowaSikorski1950`; p. 358 of {cite}`Hodges1993`). Hodges remarks that the omitting
+types theorem is itself an application of the Baire theorem for compact Hausdorff spaces (p. 358
+of {cite}`Hodges1993`). The proof given here is of this kind and follows an exercise of Tent and
+Ziegler (Exercise 4.2.3 of {cite}`TentZiegler2012`).
+
+The general part follows the fourth chapters of Marker {cite:p}`Marker2002` and of Tent and
+Ziegler {cite:p}`TentZiegler2012`. Marker starts from types over a set of parameters in a
+structure (Definitions 4.1.1 and 4.1.2 of {cite}`Marker2002`), and Tent and Ziegler from types
+of a theory (Section 4.2 of {cite}`TentZiegler2012`); both use finitely many variables. The
+realisation of all types in one model is stated by Tent and Ziegler for one variable (Corollary
+2.2.9 of {cite}`TentZiegler2012`), and Marker realises a single type with finitely many
+variables over a set in an elementary extension (Proposition 4.1.3 of {cite}`Marker2002`). A
+formula that isolates a set of formulas is called a support of it by Hodges (p. 333 of
+{cite}`Hodges1993`).
 
 % formalisation-note
 

@@ -1,16 +1,13 @@
 (sec-wreath-umf)=
 # Universal minimal flows of wreath products
 
-The universal minimal flow of a wreath product $F^\Omega\rtimes\mathrm{Sym}(\Omega)$
-of a Polish group $F$ by the symmetric group of a countable set $\Omega$, and of its
-measurable analogues, is computed from that of $F$: the fibres contribute a power
-of $M(F)$, and the permutations a space of linear orders
-({prf:ref}`thm-lupini-wreath`). The results of this entry are from a preprint of
-Lupini posted on Zenodo {cite}`LupiniPointwise2026`, which has not been refereed; it
-claims no priority for the method or the formulas, which rest on the
-co-precompact-stabiliser method of Ben Yaacov, Melleray and Tsankov
-({prf:ref}`thm-bymt`), the decompositions of [](#sec-measurable-umf) and
-the Ramsey results cited with each statement.
+The universal minimal flow of a wreath product $F^\Omega\rtimes\mathrm{Sym}(\Omega)$ of a Polish
+group $F$ by the symmetric group of a countable set $\Omega$, and of its measurable analogues,
+is computed from that of $F$: the fibres contribute a power of $M(F)$, and the permutations a
+space of linear orders ({prf:ref}`thm-lupini-wreath`). The proofs use co-precompact extremely
+amenable subgroups ({prf:ref}`thm-bymt` and {prf:ref}`prop-coprecompact-ea`), the decompositions
+of [](#sec-measurable-umf) into atomic and atomless parts, and universal minimal flows computed
+with Ramsey theorems ({prf:ref}`ex-kpt-computations`).
 
 (sec-pw-wreath)=
 ## Measurable wreath products
@@ -33,7 +30,7 @@ $$
 \end{aligned}
 $$
 
-:::{prf:theorem} Theorem 4.1 of {cite}`LupiniPointwise2026`
+:::{prf:theorem}
 :label: thm-pw-measurable-wreath-umf
 
 There are natural isomorphisms of flows
@@ -89,27 +86,28 @@ $$
 \end{aligned}
 $$
 
-Each first factor is extremely amenable: its $L^0$-kernel is extremely
-amenable by Theorem 1.1 of {cite}`PestovSchneider2017`, its quotient is extremely amenable by
-Theorem 4.2 and Theorem 6.1 of {cite}`GiordanoPestov2007`, and
-{prf:ref}`prop-ea-normal` applies twice.
+Each first factor is extremely amenable: its $L^0$-kernel is extremely amenable by
+{prf:ref}`prop-pw-l0-umf`, its quotient is extremely amenable by
+{prf:ref}`thm-lupini-aut-measure`, and {prf:ref}`prop-ea-normal` applies twice.
 
 The second factor in the measure-preserving decomposition is compact, which
 gives {eq}`eq-pw-preserving-wreath-umf`. In the nonsingular case,
-$K^{A_\mu}$ is compact and normal. The semidirect-product formula
-(Proposition 6.1 of {cite}`KechrisSokic2012`), together with
-$M(\operatorname{Sym}(A_\mu))=\operatorname{LO}(A_\mu)$ from {cite}`GlasnerWeiss2002`,
+$K^{A_\mu}$ is compact and normal. The semidirect-product formula says that
+$M(C\rtimes H)\cong C\times M(H)$, with the skew action, when the normal factor $C$ is
+compact; it is given here without proof. Together with
+$M(\operatorname{Sym}(A_\mu))=\operatorname{LO}(A_\mu)$
+({prf:ref}`thm-glasner-weiss`), it
 gives the phase space and the stated skew action in
 {eq}`eq-pw-nonsingular-wreath-umf`. The extension splits, so no cocycle
 correction is needed here: the skew action is the one produced by the
-splitting, as in the proof of Proposition 6.1 of {cite}`KechrisSokic2012`. The extremely amenable direct factors do
+splitting. The extremely amenable direct factors do
 not change either universal minimal flow.
 :::
 
 The compact fibre in {prf:ref}`thm-pw-measurable-wreath-umf` can be replaced by a much larger
 class without changing the form of the answer.
 
-:::{prf:definition} Definition 4.2 of {cite}`LupiniPointwise2026`
+:::{prf:definition}
 :label: def-pw-ea-by-compact
 
 A Polish group $F$ is *extremely-amenable-by-compact* if it has a closed
@@ -122,7 +120,7 @@ $$
 is compact.
 :::
 
-:::{prf:theorem} Theorem 4.3 of {cite}`LupiniPointwise2026`
+:::{prf:theorem}
 :label: thm-pw-ea-compact-measurable-wreath
 
 Let $F$ be extremely-amenable-by-compact and give $L^0(Y,\mu;F)$
@@ -160,16 +158,16 @@ extremely amenable when $\mu$ is atomless.
 
 :::{prf:proof}
 The group $F$ is amenable, since both $F_0$ and its compact quotient are
-amenable.  On the nonatomic part, Pestov and Schneider's theorem therefore
-makes $L^0(Y_{\mathrm c},\mu;F)$ extremely amenable
-(Theorem 1.1 of {cite}`PestovSchneider2017`).  On the atoms, the closed normal subgroup
+amenable.  On the nonatomic part, the group $L^0(Y_{\mathrm c},\mu;F)$ is therefore extremely amenable, as is every group of
+measurable maps from an atomless probability space to an amenable topological group;
+this is given here without proof.  On the atoms, the closed normal subgroup
 $F_0^{A_\mu}$ is extremely amenable and the quotient is the compact group
 $Q_F^{A_\mu}$.  Restriction to the two parts, followed by
 {prf:ref}`prop-ea-normal`, proves {eq}`eq-pw-ea-compact-l0-umf`.
 
 After adjoining measure-space transformations, the nonatomic semidirect
 factor is still extremely amenable: its kernel is the preceding measurable-map
-group and its quotient is extremely amenable by {cite}`GiordanoPestov2007`.  On the atomic
+group and its quotient is extremely amenable by {prf:ref}`thm-lupini-aut-measure`.  On the atomic
 part, divide first by $F_0^{A_\mu}$.  In the measure-preserving case the
 remaining group is the compact group displayed in
 {eq}`eq-pw-ea-compact-preserving-wreath`.  In the nonsingular case it is
@@ -178,15 +176,15 @@ $$
  Q_F^{A_\mu}\rtimes\operatorname{Sym}(A_\mu).
 $$
 
-The compact-normal-subgroup formula (Proposition 6.1 of {cite}`KechrisSokic2012`) and the
-Glasner–Weiss computation {cite}`GlasnerWeiss2002` give
+The semidirect-product formula used in the proof of
+{prf:ref}`thm-pw-measurable-wreath-umf` and {prf:ref}`thm-glasner-weiss` give
 {eq}`eq-pw-ea-compact-nonsingular-wreath` and its skew action.
 :::
 
 The same compact-extension argument gives a general supply of examples over
 countable structures.
 
-:::{prf:corollary} Corollary 4.4 of {cite}`LupiniPointwise2026`
+:::{prf:corollary}
 :label: cor-pw-nonarch-wreath-umf
 
 Let $\Omega$ be countable, let
@@ -212,36 +210,32 @@ where $\mathcal R$ is the countable random graph.
 :::
 
 :::{prf:proof}
-The group $K^\Omega$ is compact and normal, so the first formula is
-Proposition 6.1 of {cite}`KechrisSokic2012`. The group
-$\operatorname{Aut}(\mathbb Q,<)$ is extremely amenable, while the universal
+The group $K^\Omega$ is compact and normal, so the first formula is the
+semidirect-product formula used in the proof of
+{prf:ref}`thm-pw-measurable-wreath-umf`. The group
+$\operatorname{Aut}(\mathbb Q,<)$ is extremely amenable
+({prf:ref}`thm-pestov-ea`), while the universal
 minimal flow of $\operatorname{Aut}(\mathcal R)$ is the space of all linear
-orders on its vertex set; both statements follow from the Ramsey-theoretic
-computations in {cite}`KPT2005`.
+orders on its vertex set ({prf:ref}`ex-kpt-computations`).
 :::
 
 (sec-metrizable-wreath-umf)=
 ## Wreath products with a metrizable universal minimal flow
 
-The compactness of the fibre in {prf:ref}`cor-pw-nonarch-wreath-umf` is
-unnecessary when its universal minimal flow is metrizable.  This gives a
-wreath-product construction which is not restricted to compact homogeneous
-spaces. Sokić's relational composition theorem (Theorem 6.5(v) of {cite}`Sokic2013`)
-identifies the universal flow with admissible convex orders: the fibre class
-has strong amalgamation, at least one class has strong joint embedding, and
-the reasonable ordered expansions have the Ramsey and ordering properties. With finite
-sets as the quotient class, a convex order consists of an order on the
-quotient and an admissible order in each fibre; the automorphism group and
-flow are respectively $F^{\mathbb N}\rtimes\operatorname{Sym}(\mathbb N)$ and
-$M(F)^{\mathbb N}\times\operatorname{LO}(\mathbb N)$. Compositions of more general
-expansions are treated in Proposition 2.2 of the 2017 preprint of {cite}`PawliukSokic2020`.
-Jahel and Zucker's (Theorem 5.1 of {cite}`JahelZucker2026`) instead establishes metrizability
-and unique ergodicity for Polish wreath products. {prf:ref}`thm-lupini-wreath` gives the
-explicit flow for arbitrary Polish fibres with metrizable flow, using the
-standard co-precompact stabiliser construction; it does not require an ordered
-relational presentation of the fibre group.
+The compactness of the fibre in {prf:ref}`cor-pw-nonarch-wreath-umf` is unnecessary when its
+universal minimal flow is metrizable. This gives a wreath-product construction which is not
+restricted to compact homogeneous spaces. When the groups are automorphism groups of homogeneous
+relational structures, the universal minimal flow of the composition of two classes is a space
+of admissible convex orders, provided that the fibre class has strong amalgamation, at least one
+class has strong joint embedding, and the reasonable ordered expansions have the Ramsey and
+ordering properties. With finite sets as the quotient class, a convex order consists of an order
+on the quotient and an admissible order in each fibre; the automorphism group and flow are
+respectively $F^{\mathbb N}\rtimes\operatorname{Sym}(\mathbb N)$ and
+$M(F)^{\mathbb N}\times\operatorname{LO}(\mathbb N)$. {prf:ref}`thm-lupini-wreath` gives the
+explicit flow for arbitrary Polish fibres with metrizable flow, by means of the stabiliser of a
+point; it does not require an ordered relational presentation of the fibre group.
 
-:::{prf:theorem} Wreath products, Theorem 4.5 of {cite}`LupiniPointwise2026`
+:::{prf:theorem} Wreath products
 :label: thm-lupini-wreath
 
 Let $F$ be a Polish group whose universal minimal flow $X=M(F)$ is
@@ -258,7 +252,7 @@ $((f_a)_a,\sigma)\cdot((x_a)_a,<)=((f_a x_{\sigma^{-1}(a)})_a,\sigma\cdot{<})$.
 :::
 
 :::{prf:proof}
-By Theorem 1.1 of {cite}`BYMT2017`, there are a point $x_0\in X$ and a closed
+By {prf:ref}`thm-bymt`, there are a point $x_0\in X$ and a closed
 extremely amenable co-precompact subgroup
 
 $$
@@ -318,7 +312,7 @@ coordinate sets.
 
 By the choice of $F^*$, the completion of $F/F^*$ is $X$. The completion
 of $\operatorname{Sym}(\Omega)/\operatorname{Aut}(\Omega,<_0)$ is
-$\operatorname{LO}(\Omega)$, by the Glasner–Weiss computation (and by
+$\operatorname{LO}(\Omega)$, by {prf:ref}`thm-glasner-weiss` (and by
 finiteness when $\Omega$ is finite). The finite-coordinate description
 therefore shows that $H$ is co-precompact and that $\Theta$ extends to a
 $G$-isomorphism
@@ -331,21 +325,18 @@ The displayed skew action is minimal: first use a permutation to meet any
 prescribed finite order condition and then use the independent $F$-coordinates
 and minimality of $X$ to meet any prescribed finite family of open subsets of
 $X$. An extremely amenable co-precompact subgroup makes every minimal
-subflow of $\widehat{G/H}$ a copy of $M(G)$, as recalled in the introduction
-of {cite}`BYMT2017`; the minimality just proved therefore gives the formula.
+subflow of $\widehat{G/H}$ a copy of $M(G)$
+({prf:ref}`prop-coprecompact-ea`); the minimality just proved therefore gives the formula.
 :::
 
 :::{prf:remark}
 :label: rem-lupini-wreath
 
-The formula follows from the co-precompact-stabiliser method of Ben Yaacov,
-Melleray and Tsankov: {prf:ref}`thm-bymt` provides a co-precompact
-extremely amenable subgroup $F^*\leq F$, and
+{prf:ref}`thm-bymt` provides a co-precompact
+extremely amenable subgroup $F^*\leq F$, the stabiliser of a point, and
 $(F^*)^\Omega\rtimes\mathrm{Aut}(\Omega,<_0)$, for an order $<_0$ of type
 $\mathbb{Q}$, is a co-precompact extremely amenable subgroup of the wreath
-product. The formulation with an arbitrary Polish fibre group is that of
-Theorem 4.5 of {cite}`LupiniPointwise2026`, which makes no separate claim of
-priority for the method or the formulas.
+product.
 :::
 
 This produces concrete examples from functional analysis that are not
@@ -354,7 +345,7 @@ the Gurarij Banach space and the noncommutative Gurarij operator space.  Let
 $\mathbb P$ be the Poulsen simplex, and let $\mathbb{NP}_1$ be the compact
 space of scalar states of the noncommutative Poulsen simplex.
 
-:::{prf:corollary} Corollary 4.6 of {cite}`LupiniPointwise2026`
+:::{prf:corollary}
 :label: cor-pw-gurarij-poulsen-wreath-umf
 
 For every countable $\Omega$,
@@ -383,11 +374,10 @@ $\mathbb P$, and matrix-affine homeomorphisms for $\mathbb{NP}$.
 
 :::{prf:proof}
 The groups $\operatorname{Aut}(\mathbb G)$ and
-$\operatorname{Aut}(\mathbb{NG})$ are extremely amenable
-{cite}`BartosovaLopezAbadLupiniMbombo2022,BartosovaLopezAbadLupiniMbombo2021`.  The canonical actions on $\mathbb P$ and
+$\operatorname{Aut}(\mathbb{NG})$ are extremely amenable.  The canonical actions on $\mathbb P$ and
 $\mathbb{NP}_1$ are the respective universal minimal flows of
-$\operatorname{Aut}(\mathbb P)$ and $\operatorname{Aut}(\mathbb{NP})$,
-again by {cite}`BartosovaLopezAbadLupiniMbombo2022,BartosovaLopezAbadLupiniMbombo2021`.  Apply
+$\operatorname{Aut}(\mathbb P)$ and $\operatorname{Aut}(\mathbb{NP})$.  These four facts are
+given here without proof.  Apply
 {prf:ref}`thm-lupini-wreath`.
 :::
 
@@ -397,7 +387,7 @@ again by {cite}`BartosovaLopezAbadLupiniMbombo2022,BartosovaLopezAbadLupiniMbomb
 Compact labels along a measured equivalence relation give semidirect products of
 the same kind. With the notation of [](#sec-full-groups-umf):
 
-:::{prf:corollary} Corollary 4.8 of {cite}`LupiniPointwise2026`
+:::{prf:corollary}
 :label: cor-pw-decorated-full-group-umf
 
 Let $K$ be compact metrizable and retain the assumption of
@@ -434,14 +424,14 @@ $$
 $$
 
 and the displayed atomic group. The first factor is extremely amenable: its
-measurable-map kernel is extremely amenable by Theorem 1.1 of {cite}`PestovSchneider2017`, its
+measurable-map kernel is extremely amenable by {prf:ref}`prop-pw-l0-umf`, its
 quotient is extremely amenable by assumption, and fixed points lift through
 extensions. On the atomic factor, $K^{A_\mu}$ is compact and normal.
 {prf:ref}`thm-pw-full-group-atomic-umf` and the compact semidirect-product
-formula (Proposition 6.1 of {cite}`KechrisSokic2012`) give the result.
+formula give the result.
 :::
 
-:::{prf:corollary} Corollary 4.9 of {cite}`LupiniPointwise2026`
+:::{prf:corollary}
 :label: cor-pw-ea-compact-full-group-umf
 
 Let $F$ be extremely-amenable-by-compact and retain the hypothesis on
@@ -468,6 +458,39 @@ kernel acts trivially.
 The nonatomic semidirect factor is extremely amenable, as in the proof of
 {prf:ref}`thm-pw-ea-compact-measurable-wreath`.  On the atomic part, divide by
 the extremely amenable normal subgroup $F_0^{A_\mu}$, then apply the compact
-semidirect-product formula (Proposition 6.1 of {cite}`KechrisSokic2012`) and
+semidirect-product formula and
 {prf:ref}`thm-pw-full-group-atomic-umf`.
 :::
+
+% history
+
+Glasner and Weiss showed in 2002 that the universal minimal flow of the infinite symmetric group
+is the space of linear orders {cite:p}`GlasnerWeiss2002`. Kechris, Pestov and Todorcevic
+computed in 2005 the universal minimal flows of the automorphism groups of many countable
+homogeneous structures from Ramsey theorems, among them that of the random graph
+{cite:p}`KPT2005`. Kechris and Sokić gave in 2012 the formula for a semidirect product whose
+normal factor is compact, with its skew action (Proposition 6.1 of {cite}`KechrisSokic2012`).
+
+For relational structures, wreath products arise by putting a structure on each class of an
+equivalence relation. Sokić studied such compositions in 2013 and identified the universal
+minimal flow with the admissible convex orders described in [](#sec-metrizable-wreath-umf)
+(Theorem 6.5(v) of {cite}`Sokic2013`). Pawliuk and Sokić treated compositions of more general
+expansions (Proposition 2.2 of the 2017 preprint of {cite}`PawliukSokic2020`). Jahel and Zucker
+proved that an extension of Polish groups with metrizable universal minimal flows has a
+metrizable universal minimal flow, and that unique ergodicity passes to such an extension; their
+examples include Polish wreath products (Theorem 5.1 of {cite}`JahelZucker2026`).
+
+The statements of this entry are taken from a preprint of Lupini of 2026, which has not been
+refereed {cite:p}`LupiniPointwise2026`; for these formulas the preprint makes no separate claim
+of priority. {prf:ref}`thm-lupini-wreath` is formulated there for an arbitrary Polish fibre
+group with metrizable universal minimal flow (Theorem 4.5 of {cite}`LupiniPointwise2026`), and
+its proof uses the stabilisers provided by the theorem of Ben Yaacov, Melleray and Tsankov
+(Theorem 1.1 of {cite}`BYMT2017`). The measurable wreath products rest on the theorem of Pestov
+and Schneider on groups of measurable maps (Theorem 1.1 of {cite}`PestovSchneider2017`) and on
+the theorems of Giordano and Pestov on automorphisms of measure spaces (Theorems 4.2 and 6.1 of
+{cite}`GiordanoPestov2007`). The groups in {prf:ref}`cor-pw-gurarij-poulsen-wreath-umf` were
+treated by Bartošová, López-Abad, Lupini and Mbombo, who proved that the automorphism group of
+the Gurarij space is extremely amenable and that the universal minimal flow of the automorphism
+group of the Poulsen simplex is the simplex itself {cite:p}`BartosovaLopezAbadLupiniMbombo2022`,
+and gave the noncommutative versions of both results in a second paper
+{cite:p}`BartosovaLopezAbadLupiniMbombo2021`.

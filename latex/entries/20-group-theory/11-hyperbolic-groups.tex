@@ -5,56 +5,53 @@ and hyperbolic groups are the finitely generated groups whose Cayley graphs are
 hyperbolic. Quasi-geodesics in a hyperbolic space stay close to geodesics, so
 hyperbolicity is a quasi-isometry invariant and quasiconvex subgroups are
 quasi-isometrically embedded. The fundamental groups of closed hyperbolic manifolds
-are hyperbolic; in dimension three they are large, by Agol's theorem, and Schwartz's
-pattern rigidity recognises an isometry of hyperbolic space from the way it moves a
-symmetric pattern of geodesics. The notation is that of Dru\c{t}u and Kapovich
-\cite{DrutuKapovich2018}.
+are hyperbolic; in dimension three they are large. Pattern rigidity recognises an
+isometry of hyperbolic space from the way it moves a symmetric pattern of geodesics.
 
 \begin{definition}[Hyperbolic spaces and groups]\label{def:gromov-hyperbolic}
 \uses{def:word-metric, def:quasi-isometry}
+\source{\cite[Definition~11.24]{DrutuKapovich2018};
+  \cite[Definition~11.120]{DrutuKapovich2018}; \cite[Definition~11.47]{DrutuKapovich2018};
+  \cite[\S11.14, after Remark~11.128]{DrutuKapovich2018}}
 Let $(X,d)$ be a metric space. The \emph{Gromov product} of $x,y\in X$ with respect
 to $p\in X$ is $(x,y)_p=\frac12\bigl(d(x,p)+d(y,p)-d(x,y)\bigr)$. For $\delta\geq0$,
 $X$ is \emph{$\delta$-hyperbolic} if
-$(x,y)_p\geq\min\bigl((x,z)_p,(y,z)_p\bigr)-\delta$ for all $x,y,z,p\in X$
-\cite[Definition~11.24]{DrutuKapovich2018}, and \emph{hyperbolic} if it is
+$(x,y)_p\geq\min\bigl((x,z)_p,(y,z)_p\bigr)-\delta$ for all $x,y,z,p\in X$, and \emph{hyperbolic} if it is
 $\delta$-hyperbolic for some $\delta$. A finitely generated group is \emph{hyperbolic}
 if one of its Cayley graphs is hyperbolic, and a hyperbolic group is
-\emph{elementary} if it is virtually cyclic
-\cite[Definition~11.120]{DrutuKapovich2018}. A
+\emph{elementary} if it is virtually cyclic. A
 \emph{$(\lambda,\varepsilon)$-quasi-geodesic} in $X$ is a
 $(\lambda,\varepsilon)$-quasi-isometric embedding of an interval of $\mathbb R$
 (Definition~\ref{def:quasi-isometry}). If $X$ is geodesic, the \emph{quasiconvex hull}
 of a subset $Y$ is the union of all geodesics with end-points in $Y$, and $Y$ is
 \emph{$R$-quasiconvex} if its quasiconvex hull lies in the closed $R$-neighbourhood
-of $Y$, and \emph{quasiconvex} if it is $R$-quasiconvex for some $R<\infty$
-\cite[Definition~11.47]{DrutuKapovich2018}. A subgroup of a hyperbolic group is
-\emph{quasiconvex} if it is a quasiconvex subset of a Cayley graph of the group
-\cite[\S11.14, after Remark~11.128]{DrutuKapovich2018}. A subgroup $H$ of a group $G$
+of $Y$, and \emph{quasiconvex} if it is $R$-quasiconvex for some $R<\infty$. A subgroup of a hyperbolic group is
+\emph{quasiconvex} if it is a quasiconvex subset of a Cayley graph of the group. A subgroup $H$ of a group $G$
 is \emph{malnormal} if $gHg^{-1}\cap H=\{1\}$ for every $g\in G\setminus H$.
 \end{definition}
 
 \begin{theorem}[Morse lemma]\label{thm:morse-lemma}
 \uses{def:gromov-hyperbolic}
+\source{\cite[Theorem~11.40]{DrutuKapovich2018};
+  \cite[Chapter~III.H, Theorem~1.7]{BridsonHaefliger1999}}
 For all $\delta\geq0$, $\lambda\geq1$ and $\varepsilon\geq0$ there is a constant
 $D=D(\lambda,\varepsilon,\delta)$ such that, if $X$ is a $\delta$-hyperbolic geodesic
 space, the image of every $(\lambda,\varepsilon)$-quasi-geodesic $f\colon[a,b]\to X$
-lies within Hausdorff distance $D$ of every geodesic segment from $f(a)$ to $f(b)$
-\cite[Theorem~11.40]{DrutuKapovich2018},
-\cite[Chapter~III.H, Theorem~1.7]{BridsonHaefliger1999}.
+lies within Hausdorff distance $D$ of every geodesic segment from $f(a)$ to $f(b)$.
 \end{theorem}
 
 \begin{theorem}\label{thm:hyperbolicity-qi-invariant}
 \uses{def:gromov-hyperbolic, def:quasi-isometry}
+\source{\cite[Chapter~III.H, Theorem~1.9]{BridsonHaefliger1999}}
 Let $X$ and $X'$ be geodesic metric spaces and $f\colon X'\to X$ a quasi-isometric
-embedding. If $X$ is hyperbolic, then so is $X'$
-\cite[Chapter~III.H, Theorem~1.9]{BridsonHaefliger1999}. In particular, a finitely
+embedding. If $X$ is hyperbolic, then so is $X'$. In particular, a finitely
 generated group quasi-isometric to a hyperbolic group is hyperbolic, and every Cayley
 graph of a hyperbolic group, with respect to a finite generating set, is hyperbolic.
 \end{theorem}
 
 \begin{proof}
 \uses{def:word-metric, prop:word-metrics-equivalent}
-(Added for the encyclopaedia.) The Cayley graph of a group with respect to a finite
+The Cayley graph of a group with respect to a finite
 generating set is a geodesic space, and the inclusion of the group with its word
 metric is a quasi-isometry onto it, since every point of the graph lies within
 distance $\frac12$ of a vertex (Definition~\ref{def:word-metric}). A quasi-isometry
@@ -67,27 +64,29 @@ quasi-isometric. The first assertion then gives the other two.
 
 \begin{theorem}\label{thm:quasiconvex-subgroups}
 \uses{def:gromov-hyperbolic}
+\source{\cite[\S11.14, after Remark~11.128, and Theorem~11.50]{DrutuKapovich2018}}
 A quasiconvex subgroup $H$ of a hyperbolic group $G$ is quasi-isometrically embedded in
-$G$ and is itself hyperbolic \cite[\S11.14, after Remark~11.128, and
-Theorem~11.50]{DrutuKapovich2018}.
+$G$ and is itself hyperbolic.
 \end{theorem}
 
 \begin{theorem}\label{thm:negatively-curved-hyperbolic}
 \uses{def:gromov-hyperbolic}
+\source{\cite[\S11.14, after Definition~11.126]{DrutuKapovich2018}}
 The fundamental group of a compact Riemannian manifold of negative sectional curvature
-is hyperbolic \cite[\S11.14, after Definition~11.126]{DrutuKapovich2018}. In
+is hyperbolic. In
 particular, the fundamental group of a closed hyperbolic manifold, a compact
 Riemannian manifold of constant sectional curvature $-1$, is hyperbolic.
 \end{theorem}
 
-\begin{theorem}[Agol]\label{thm:agol-virtual-fibering}
+\begin{theorem}[Virtual fibering]\label{thm:agol-virtual-fibering}
+\source{\cite[Theorem~9.2 and the definition before Theorem~9.1]{Agol2013}}
 Let $M$ be a closed hyperbolic $3$-manifold. Then $M$ has a finite-sheeted cover that
 fibres over the circle, and $\pi_1(M)$ is LERF and \emph{large}: it has a
-finite-index subgroup that surjects onto the free group $\mathbb Z*\mathbb Z$
-\cite[Theorem~9.2 and the definition before Theorem~9.1]{Agol2013}.
+finite-index subgroup that surjects onto the free group $\mathbb Z*\mathbb Z$.
 \end{theorem}
 
 \begin{definition}[Symmetric patterns of geodesics]\label{def:symmetric-pattern}
+\source{\cite[\S1 and \S1.1]{Schwartz1997}}
 A \emph{symmetric pattern of geodesics} in $\mathbb H^n$ is a countable collection
 $\Sigma$ of geodesics such that the group of isometries of $\mathbb H^n$ that preserve
 $\Sigma$ is a cocompact lattice in $\operatorname{Isom}(\mathbb H^n)$, the stabiliser of
@@ -102,13 +101,43 @@ $\delta_2(\phi(s),\phi(s'))\leq n$ implies $\delta_1(s,s')\leq p(n)$, for all
 $s,s'\in S_1$ and $n\in\mathbb N$; a map between sets of geodesics is uniformly proper
 if it is so with respect to $(\delta,\delta)$. A set of geodesics has \emph{bounded
 geometry} if every point of $\mathbb H^n$ is within some uniform distance of one of
-them \cite[\S1 and \S1.1]{Schwartz1997}.
+them.
 \end{definition}
 
-\begin{theorem}[Schwartz]\label{thm:schwartz-pattern-rigidity}
+\begin{theorem}[Pattern rigidity]\label{thm:schwartz-pattern-rigidity}
 \uses{def:symmetric-pattern}
+\source{\cite[Theorem~1.1]{Schwartz1997}}
 Let $n\geq3$, let $\Sigma_1$ and $\Sigma_2$ be symmetric patterns of geodesics in
 $\mathbb H^n$, and let $G_j\subseteq\Sigma_j$ have bounded geometry, for $j=1,2$. Then
 every uniformly proper bijection from $G_1$ to $G_2$ is induced by an isometry of
-$\mathbb H^n$ \cite[Theorem~1.1]{Schwartz1997}.
+$\mathbb H^n$.
 \end{theorem}
+
+\history
+
+Dehn solved the word problem and the conjugacy problem for surface groups with arguments from the
+geometry of the hyperbolic plane \cite{Dehn1911}, \cite{Dehn1912}. Cannon showed in 1984 that these solutions
+have simple geometric interpretations, and that they hold for all cocompact discrete groups of isometries of
+hyperbolic space \cite{Cannon1984}. Gromov introduced hyperbolic groups in a long essay of 1987, with several
+equivalent definitions, and with the fundamental groups of closed negatively curved manifolds among the
+examples \cite{Gromov1987}. The definition by thin triangles is attributed by Gromov to Rips, as Dru\c{t}u and
+Kapovich report \cite[Section~11.1]{DrutuKapovich2018}.
+
+The Morse lemma has a longer history, which Dru\c{t}u and Kapovich describe
+\cite[Remark~11.41]{DrutuKapovich2018}. Morse proved in 1924 that on a closed surface of genus greater than one
+the geodesics of two metrics stay close to each other in the universal cover \cite{Morse1924}. Mostow gave a version
+for quasi-geodesics in symmetric spaces of negative curvature \cite{Mostow1973}, and Gromov proved it
+for hyperbolic geodesic spaces in general \cite{Gromov1987}.
+
+Thurston asked in 1982 whether every closed hyperbolic $3$-manifold has a finite cover that fibres over the
+circle \cite{Thurston1982}. Agol answered this in 2013, together with the virtual Haken conjecture of
+Waldhausen \cite{Agol2013}. The proof shows that hyperbolic groups that act properly and cocompactly on
+cube complexes of non-positive curvature are virtually special, and rests on the immersed surfaces of Kahn and
+Markovic \cite{KahnMarkovic2012} and on the work of Wise and others on cube complexes.
+Theorem~\ref{thm:schwartz-pattern-rigidity} was proved by Schwartz in 1997, as a version of
+Mostow's rigidity theorem without equivariance, and was used there to classify pseudo-Anosov automorphisms of
+surface groups by the large scale geometry of their orbits \cite{Schwartz1997}.
+
+The definitions follow the book of Dru\c{t}u and Kapovich \cite{DrutuKapovich2018}. The invariance under
+quasi-isometry, Theorem~\ref{thm:hyperbolicity-qi-invariant}, is taken from the book of Bridson and
+Haefliger \cite{BridsonHaefliger1999}; the argument for its consequences for groups was written for this text.

@@ -30,13 +30,13 @@ $u\mid v$ means that $v=uw$ for an integer $w$, and $u\equiv v\pmod c$ means $c\
 includes $c=0$, where $u\equiv v\pmod0$ if and only if $u=v$. The convention $0^0=1$ is used.
 
 \begin{definition}[Diophantine set, Diophantine function]\label{def:diophantine-set}
+\source{\cite[Definition~4.3.7]{Downey2024}}
 Let $n\in\mathbb{N}$. A set $S\subseteq\mathbb{N}^n$ is \emph{Diophantine} if there are
 $m\in\mathbb{N}$ and a polynomial $P\in\mathbb{Z}[X_1,\dots,X_n,Y_1,\dots,Y_m]$ such that, for
 every $x\in\mathbb{N}^n$,
 \[
-x\in S\quad\text{if and only if}\quad P(x,y)=0\text{ for some }y\in\mathbb{N}^m
-\]
-\cite[Definition~4.3.7]{Downey2024}. A relation between $n$ natural numbers is Diophantine if
+x\in S\quad\text{if and only if}\quad P(x,y)=0\text{ for some }y\in\mathbb{N}^m.
+\] A relation between $n$ natural numbers is Diophantine if
 the set of the sequences in $\mathbb{N}^n$ that satisfy it is Diophantine. A function
 $f\colon\mathbb{N}^n\to\mathbb{N}$ is \emph{Diophantine} if its graph
 $\{(x,z)\in\mathbb{N}^{n+1}:f(x)=z\}$ is Diophantine.
@@ -454,42 +454,60 @@ $m=n^k$ is Diophantine.
 Diophantine, and Proposition~\ref{prop:diophantine-closure}(4) applies.
 \end{proof}
 
-Theorem~\ref{thm:matiyasevich-exponentiation}(1) is due to Matiyasevich
-\cite[Theorem~2, p.~23]{Matijasevic1971}, where variables range over the positive integers. His
-proof is similar in structure. It first shows, with the Fibonacci numbers $\varphi_n$ and the
-solutions of the equations $x^2-mxy+y^2=1$, that the relation $v=\varphi_{2u}$ is Diophantine
-\cite[Theorem~1]{Matijasevic1971}. He then shows that the graphs of sequences defined by a
-linear recurrence are Diophantine, and notes that the sequences of the solutions of the Pell
-equation are of this kind \cite[Theorem~3 and p.~26]{Matijasevic1971}. The argument of this
-entry uses the Pell equation from the beginning, and it is the one that is formalised in
-Mathlib.
 
 \begin{remark}[Enumerable sets and Hilbert's tenth problem]\label{rem:enumerable-diophantine}
 \uses{thm:matiyasevich-exponentiation, def:enumerable-set, def:diophantine-set, thm:halting-problem}
+\source{\cite[p.~279]{Matiyasevich1970}; \cite[p.~3]{Matijasevic1971}; \cite[Theorem~4.3.9]{Downey2024};
+  \cite[Section~1]{Matijasevic1971}; \cite[Theorem~4.3.10]{Downey2024}}
 A Diophantine set $S\subseteq\mathbb{N}^n$ is enumerable, since one can search through all
 sequences $y\in\mathbb{N}^m$ for a solution of $P(x,y)=0$. The converse is also true: every
-enumerable set is Diophantine \cite[p.~279]{Matiyasevich1970}, \cite[p.~3]{Matijasevic1971},
-\cite[Theorem~4.3.9]{Downey2024}. As
+enumerable set is Diophantine. As
 there are enumerable sets that are not computable
 (Theorem~\ref{thm:halting-problem}), there is no algorithm that decides for every
 polynomial with integer coefficients whether it has a zero in
-natural numbers, and the tenth problem of Hilbert, which asks for such an algorithm for zeros in
+natural numbers, and Hilbert's tenth problem, which asks for such an algorithm for zeros in
 integers, has a negative answer as well: every natural number is a sum of four squares, so the
 solvability of an equation in natural numbers can be expressed as the solvability of
 another one in integers. The proof combines Theorem~\ref{thm:matiyasevich-exponentiation}
-with an earlier theorem of Davis, Putnam and Robinson, by which every enumerable set is
+with the theorem that every enumerable set is
 exponential Diophantine, that is, defined as in Definition~\ref{def:diophantine-set} with
-equations in which variables may also occur in exponents
-\cite[Section~1]{Matijasevic1971}, \cite[Theorem~4.3.10]{Downey2024}. Robinson had shown
-before that exponentiation is Diophantine if some Diophantine relation has exponential
-growth \cite[Section~1]{Matijasevic1971}. In 1970 Matiyasevich completed
-the proof with the relation $v=\varphi_{2u}$, which has exponential growth
-\cite[pp.~279 and~282]{Matiyasevich1970}. The theorem that every enumerable set is
-Diophantine is not formalised in Mathlib, where it is mentioned as an aim.
+equations in which variables may also occur in exponents. For exponentiation to be
+Diophantine it is enough that some Diophantine relation has exponential growth.
 \end{remark}
+
+\history
+
+In the address to the congress in Paris in 1900 Hilbert asked, as the tenth of a list of problems, for a
+procedure that decides in finitely many steps whether a polynomial equation with integer
+coefficients is solvable in integers \cite{Hilbert1900}. That there is none was proved in 1970, in
+steps due to Davis, Robinson, Putnam and Matiyasevich. Around 1950 Davis conjectured that every
+enumerable set is Diophantine, and came close to it with a representation in which a single bounded
+universal quantifier is needed besides the existential ones \cite{Davis1953}. At the same time
+Robinson studied the sets that existential formulas define in arithmetic, and showed that
+exponentiation is Diophantine if some Diophantine relation has exponential growth
+\cite{Robinson1952}. In 1961 Davis, Putnam and Robinson proved that every enumerable set is
+exponential Diophantine \cite{DavisPutnamRobinson1961}. The last step is
+Theorem~\ref{thm:matiyasevich-exponentiation}(1), which Matiyasevich announced in 1970
+\cite{Matiyasevich1970} and proved in full in \cite[Theorem~2, p.~23]{Matijasevic1971}. The theorem
+that the enumerable sets are the Diophantine ones is often named after all four.
+
+Matiyasevich lets the variables range over the positive integers. The full proof has a structure similar
+to that of the text. It first shows, with the Fibonacci numbers $\varphi_n$ and the solutions of the
+equations $x^2-mxy+y^2=1$, that the relation $v=\varphi_{2u}$ is Diophantine; as this relation has exponential growth, this
+completes the proof already in the announcement \cite[pp.~279 and~282]{Matiyasevich1970}. It then shows that the graphs
+of sequences defined by a linear recurrence are Diophantine, and notes that the sequences of the
+solutions of the Pell equation are of this kind \cite[Theorem~3 and p.~26]{Matijasevic1971}. An
+account of the whole solution by Davis uses the Pell equation from the beginning \cite{Davis1973}.
+The proof in the text is that of Davis, in the form in which Carneiro formalised it
+\cite{Carneiro2018}.
+
+The definition of Diophantine sets, and the consequences drawn in
+Remark~\ref{rem:enumerable-diophantine}, are also in Downey's book
+\cite[Definition~4.3.7 and Theorems~4.3.9 and~4.3.10]{Downey2024}.
 
 % formalisation-note
 
 The statements of this entry are formalised in Mathlib, in the files
 \texttt{Mathlib/NumberTheory/Dioph.lean} and
-\texttt{Mathlib/NumberTheory/PellMatiyasevic.lean} (by Mario Carneiro).
+\texttt{Mathlib/NumberTheory/PellMatiyasevic.lean} (by Mario Carneiro). The theorem that every
+enumerable set is Diophantine is not formalised there; it is mentioned as an aim.

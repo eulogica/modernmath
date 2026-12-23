@@ -5,7 +5,7 @@ equivalence relation among a few benchmark relations, which mark the
 \emph{Borel complexity degrees}, the classes of $\sim_B$. This entry collects
 the reductions and non-reductions between the benchmarks of the previous
 entries. Above $E_0$ the order is not linear, and in general it is far from
-understood \cite[Section~15.2]{Gao2009}.
+understood.
 
 \begin{figure}[htbp]
 \centering
@@ -29,11 +29,11 @@ Theorem~\ref{thm:universal-orbit-er}. Then:
 \end{theorem}
 
 \begin{proof}
+\source{\cite[Exercise~8.3.3]{Gao2009}}
 (1) is Corollary~\ref{cor:e0-successor}, and $E_0<_BE_\infty$ is
 Theorem~\ref{thm:e-infinity-not-hyperfinite}. By
 Proposition~\ref{prop:countable-below-jump}, $E_\infty\leq_B{=^+}$; the
-reduction is strict since ${=^+}\sim_BE_\infty^+$
-\cite[Exercise~8.3.3]{Gao2009} and $E_\infty<_BE_\infty^+$ by
+reduction is strict since ${=^+}\sim_BE_\infty^+$ and $E_\infty<_BE_\infty^+$ by
 Theorem~\ref{thm:jump-increases}. By Remark~\ref{rem:jump-orbit}, ${=^+}$ is
 reducible to an orbit equivalence relation of a Borel action of $S_\infty$, hence to
 $\cong_{\mathrm{graphs}}$ by Theorem~\ref{thm:graphs-complete}; the converse
@@ -60,13 +60,13 @@ Theorem~\ref{thm:dougherty-hjorth} and the argument above.
 
 \begin{proposition}\label{prop:benchmark-nonreductions}
 \uses{thm:benchmark-reductions, cor:ellp-not-classifiable, thm:e-infinity-not-hyperfinite, def:e1, thm:djk, thm:e1-orbit, thm:e1-not-countable}
+\source{\cite[Theorem~10.6.1]{Gao2009}; \cite{KechrisLouveau1997};
+  \cite[Theorem~8.1.6]{Gao2009}}
 \begin{enumerate}
 \item $E_1$ is not Borel reducible to any orbit equivalence relation of a Borel
   action of a Polish group, in particular not to $E_{\mathrm{orb}}$ or to any
-  other relation of Theorem~\ref{thm:benchmark-reductions}
-  \cite[Theorem~10.6.1]{Gao2009}, \cite{KechrisLouveau1997}. It is not Borel
-  reducible to any countable Borel equivalence relation
-  \cite[Theorem~8.1.6]{Gao2009}.
+  other relation of Theorem~\ref{thm:benchmark-reductions}. It is not Borel
+  reducible to any countable Borel equivalence relation.
 \item For $1\leq p<\infty$, $E_{\ell^p}$ is not Borel reducible to
   ${=^+}$, to $E_\infty$ or to $\cong_{\mathrm{graphs}}$.
 \item $E_\infty$ is not Borel reducible to $E_1$.
@@ -74,28 +74,28 @@ Theorem~\ref{thm:dougherty-hjorth} and the argument above.
 \end{proposition}
 
 \begin{proof}
+\source{\cite[Theorem~8.1.5]{Gao2009}}
 (2) follows from Corollary~\ref{cor:ellp-not-classifiable}, since $E_\infty$
 and ${=^+}$ are below $\cong_{\mathrm{graphs}}$, which is the orbit equivalence
 relation of the logic action of $S_\infty$. (3) If $E_\infty\leq_BE_1$, then
 $E_\infty$ would be hypersmooth (Definition~\ref{def:e1}), hence hyperfinite,
-since a countable Borel equivalence relation that is hypersmooth is hyperfinite
-\cite[Theorem~8.1.5]{Gao2009}; this contradicts
+since a countable Borel equivalence relation that is hypersmooth is hyperfinite; this contradicts
 Theorem~\ref{thm:e-infinity-not-hyperfinite}.
 \end{proof}
 
 \begin{remark}\label{rem:roadmap}
 \uses{thm:benchmark-reductions, thm:adams-kechris, thm:rosendal, prop:pi03-reductions, thm:clemens-gao-kechris}
+\source{\cite[Theorem~8.4.2]{Gao2009}; \cite[Section~8.5]{Gao2009};
+  \cite[Figure~15.1]{Gao2009}; \cite{AdamsKechris2000}}
 Many more benchmarks are known, among them the relation $E_{\ell^\infty}$,
 to which every $K_\sigma$ equivalence relation is Borel reducible
-(Theorem~\ref{thm:rosendal}) \cite[Theorem~8.4.2]{Gao2009}, the relation
+(Theorem~\ref{thm:rosendal}), the relation
 $E_{c_0}$, the countable power $E_0^{\mathbb{N}}$ and the measure equivalence
-relation $\equiv_m$ (Proposition~\ref{prop:pi03-reductions})
-\cite[Section~8.5]{Gao2009}, and isometry of Polish metric spaces, which is
+relation $\equiv_m$ (Proposition~\ref{prop:pi03-reductions}), and isometry of Polish metric spaces, which is
 Borel bireducible with $E_{\mathrm{orb}}$
-(Theorem~\ref{thm:clemens-gao-kechris}); Gao's roadmap of the Borel reductions
-among them is \cite[Figure~15.1]{Gao2009}. Among countable Borel equivalence relations
+(Theorem~\ref{thm:clemens-gao-kechris}). Among countable Borel equivalence relations
 alone, $\leq_B$ contains every Borel partial order
-(Theorem~\ref{thm:adams-kechris}) \cite{AdamsKechris2000}.
+(Theorem~\ref{thm:adams-kechris}).
 \end{remark}
 
 \begin{remark}[Benchmarks in mathematics]\label{rem:benchmarks-in-mathematics}
@@ -118,3 +118,32 @@ spaces (Theorem~\ref{thm:melleray-isometry}) are Borel bireducible with
 $E_{\mathrm{orb}}$, while conjugacy of ergodic measure-preserving
 transformations is not Borel (Theorem~\ref{thm:conjugacy-not-borel}).
 \end{remark}
+
+\history
+
+The first benchmarks came from two dichotomies. Silver proved in 1980 that a coanalytic equivalence relation
+has either countably many classes or at least as many as $\mathrm{id}(2^{\mathbb{N}})$ \cite{Silver1980}, and
+Harrington, Kechris and Louveau proved in 1990 that $E_0$ is reducible to every Borel equivalence relation
+that is not smooth \cite{HKL1990}. In the meantime Friedman and Stanley had introduced the jump and
+compared classes of countable structures, among which isomorphism of countable graphs is the most complicated
+\cite{FriedmanStanley1989}. The universal countable relation $E_\infty$ and the theorem that a countable
+hypersmooth relation is hyperfinite, used in Proposition~\ref{prop:benchmark-nonreductions}, are from the
+paper of Dougherty, Jackson and Kechris of 1994 \cite{DJK1994}. The relation $E_{\mathrm{orb}}$ is due to
+Becker and Kechris \cite{BeckerKechris1996}.
+
+That $E_1$ is not reducible to an orbit equivalence relation is a theorem of Kechris and Louveau of 1997
+\cite{KechrisLouveau1997}; see also \cite[Theorem~10.6.1]{Gao2009}. Dougherty and Hjorth proved in 1999 that the relations $E_{\ell^p}$ increase
+strictly with $p$ \cite{DoughertyHjorth1999}. Their position relative to isomorphism of countable
+structures is an application of Hjorth's theory of turbulence \cite{Hjorth2000}. Rosendal showed that
+$E_{\ell^\infty}$ is the most complicated $K_\sigma$ equivalence relation \cite{Rosendal2005}.
+
+Louveau and Veli\v{c}kovi\'c showed in 1994 that the order $\leq_B$ is complicated, by embedding in it the
+inclusion of sets of natural numbers modulo finite sets
+\cite{LouveauVelickovic1994}. Adams and Kechris showed in 2000, by the ergodic theory of linear algebraic
+groups, that the countable Borel equivalence relations alone are already as complicated as the
+inclusion of Borel sets of reals \cite{AdamsKechris2000}.
+
+The text gathers results that are proved in earlier sections, where their history is told. The choice of the
+benchmarks is close to that of Gao, whose book ends with a chapter on them. The remark that the order is not
+linear above $E_0$ and is far from understood is made there \cite[Section~15.2]{Gao2009}, with a roadmap of
+the Borel reductions known at the time \cite[Figure~15.1]{Gao2009}.

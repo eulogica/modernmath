@@ -4,26 +4,29 @@ The Hausdorff distance of two nonempty sets in a pseudometric space is at most $
 set of nonempty closed bounded subsets of a metric space $X$ (Definition~\ref{def:hausdorff-metric}), and this space of subsets is complete, or totally bounded, if $X$ is (Theorems~\ref{thm:hausdorff-metric-complete}
 and~\ref{thm:hausdorff-metric-compact}). On the set of nonempty compact subsets the topology of the Hausdorff metric depends only on the topology of $X$ (Theorem~\ref{thm:hausdorff-vietoris}).
 
-Hausdorff defined the distance in \cite[Chapter~VIII, \S6, p.~293]{Hausdorff1914}. Pompeiu had used the sum of the two suprema of the definition before, by the remark in \cite[Problem~4.5.23(a)]{Engelking1989}. As in Definitions~\ref{def:distance-to-set}
+As in Definitions~\ref{def:distance-to-set}
 and~\ref{def:thickening} we write $d(x,A)$ for the distance of a point to a nonempty set, and $B(A,r)$ and $B[A,r]$ for the open and the closed $r$-thickening. The Hausdorff distance is used only for nonempty sets.
 
 \begin{definition}[Hausdorff distance]\label{def:hausdorff-distance}
 \uses{def:distance-to-set}
+\source{\cite[Chapter~VIII, \S6, p.~293]{Hausdorff1914};
+  \cite[Problem~4.5.23]{Engelking1989}}
 Let $A$ and $C$ be nonempty subsets of a pseudometric space $X$. The \emph{Hausdorff distance} of $A$ and $C$ is
 \[
-d_H(A,C)=\max\Bigl\{\sup_{a\in A}d(a,C),\ \sup_{c\in C}d(c,A)\Bigr\}\in[0,\infty]
+d_H(A,C)=\max\Bigl\{\sup_{a\in A}d(a,C),\ \sup_{c\in C}d(c,A)\Bigr\}\in[0,\infty].
 \]
-\cite[Chapter~VIII, \S6, p.~293]{Hausdorff1914}, \cite[Problem~4.5.23]{Engelking1989}.
 \end{definition}
 
 \begin{proposition}[Hausdorff distance]\label{prop:hausdorff-distance}
 \uses{def:hausdorff-distance, def:thickening, def:bounded-set, def:isometric-map, def:interior-closure, prop:finite-product-metric}
+\source{\cite[Chapter~I.5, Definition~5.30]{BridsonHaefliger1999};
+  see also \cite[Chapter~VIII, \S6, p.~294]{Hausdorff1914}}
 Let $X$ be a pseudometric space and let $A,C,E\subseteq X$ be nonempty sets.
 \begin{enumerate}
 \item For $r\ge0$ we have $d_H(A,C)\le r$ if and only if $A\subseteq B[C,r]$ and $C\subseteq B[A,r]$. If $d_H(A,C)<r$, then $A\subseteq B(C,r)$ and $C\subseteq B(A,r)$, so every point of one of the two sets has distance less than $r$ from some point of the other. Hence
-$d_H(A,C)$ is the infimum of all $r>0$ with $A\subseteq B(C,r)$ and $C\subseteq B(A,r)$, which is the definition in \cite[Chapter~I.5, Definition~5.30]{BridsonHaefliger1999}. See also \cite[Chapter~VIII, \S6, p.~294]{Hausdorff1914}.
-\item We have $d_H(A,A)=0$, $d_H(A,C)=d_H(C,A)$ and $d_H(A,E)\le d_H(A,C)+d_H(C,E)$ \cite[Chapter~VIII, \S6, p.~294]{Hausdorff1914}.
-\item We have $d_H(A,C)=0$ if and only if $\overline{A}=\overline{C}$ \cite[Chapter~VIII, \S6, p.~294]{Hausdorff1914}. Moreover $d_H(\overline{A},\overline{C})=d_H(A,C)$.
+$d_H(A,C)$ is the infimum of all $r>0$ with $A\subseteq B(C,r)$ and $C\subseteq B(A,r)$.
+\item We have $d_H(A,A)=0$, $d_H(A,C)=d_H(C,A)$ and $d_H(A,E)\le d_H(A,C)+d_H(C,E)$.
+\item We have $d_H(A,C)=0$ if and only if $\overline{A}=\overline{C}$. Moreover $d_H(\overline{A},\overline{C})=d_H(A,C)$.
 \item If $A$ and $C$ are bounded, then $d_H(A,C)\le\operatorname{diam}(A\cup C)<\infty$.
 \item For every $x\in X$ we have $d(x,C)\le d(x,A)+d_H(A,C)$.
 \item If $f$ is an isometric map from $X$ to a pseudometric space, then $d_H(f(A),f(C))=d_H(A,C)$. For $x,y\in X$ we have $d_H(\{x\},\{y\})=d(x,y)$.
@@ -53,16 +56,17 @@ $d(a',c')<r$, so $(a,a')$ has distance less than $r$ from $(c,c')$. The two sets
 
 \begin{definition}[Hausdorff metric]\label{def:hausdorff-metric}
 \uses{def:hausdorff-distance, prop:hausdorff-distance, def:metric-space, def:bounded-set, def:compact-space}
+\source{\cite[Problem~4.5.23]{Engelking1989}; \cite[Section~4.F]{Kechris1995}}
 Let $X$ be a metric space. We write $\mathcal{F}(X)$ for the set of nonempty closed bounded subsets of $X$, and $\mathcal{K}(X)$ for the set of nonempty compact subsets of $X$. Compact sets are closed and bounded, so $\mathcal{K}(X)\subseteq\mathcal{F}(X)$. By
-Proposition~\ref{prop:hausdorff-distance}(2)--(4) the Hausdorff distance is a metric on $\mathcal{F}(X)$. It is called the \emph{Hausdorff metric}, and $\mathcal{F}(X)$ and $\mathcal{K}(X)$ are metric spaces with it \cite[Problem~4.5.23]{Engelking1989}. In
-\cite[Section~4.F]{Kechris1995} the empty set is added to $\mathcal{K}(X)$ as an isolated point.
+Proposition~\ref{prop:hausdorff-distance}(2)--(4) the Hausdorff distance is a metric on $\mathcal{F}(X)$. It is called the \emph{Hausdorff metric}, and $\mathcal{F}(X)$ and $\mathcal{K}(X)$ are metric spaces with it.
 \end{definition}
 
 \begin{proposition}[Maps between spaces of subsets]\label{prop:hausdorff-metric-maps}
 \uses{def:hausdorff-metric, def:lipschitz-map, def:isometric-map, prop:finite-product-metric}
+\source{\cite[Problem~4.5.23(a)]{Engelking1989}; \cite[Exercise~4.27]{Kechris1995}}
 Let $X$ and $Y$ be metric spaces.
 \begin{enumerate}
-\item The map $x\mapsto\{x\}$ from $X$ to $\mathcal{K}(X)$ is isometric, and its image is closed \cite[Problem~4.5.23(a)]{Engelking1989}, \cite[Exercise~4.27]{Kechris1995}.
+\item The map $x\mapsto\{x\}$ from $X$ to $\mathcal{K}(X)$ is isometric, and its image is closed.
 \item For $x,y\in X$ and $A,C\in\mathcal{F}(X)$ we have $|d(x,A)-d(y,C)|\le d(x,y)+d_H(A,C)$. So $(x,A)\mapsto d(x,A)$ is a $2$-Lipschitz function on $X\times\mathcal{F}(X)$.
 \item The map $(A,C)\mapsto A\cup C$ from $\mathcal{F}(X)\times\mathcal{F}(X)$ to $\mathcal{F}(X)$ is $1$-Lipschitz, and it maps $\mathcal{K}(X)\times\mathcal{K}(X)$ to $\mathcal{K}(X)$.
 \item The map $(A,C)\mapsto A\times C$ from $\mathcal{F}(X)\times\mathcal{F}(Y)$ to $\mathcal{F}(X\times Y)$ is $1$-Lipschitz, and it maps $\mathcal{K}(X)\times\mathcal{K}(Y)$ to $\mathcal{K}(X\times Y)$.
@@ -84,11 +88,12 @@ The sets can be exchanged, and hence $d_H(f(K),f(L))\le\varepsilon$. The last cl
 
 \begin{proposition}[Hausdorff metric and distance functions]\label{prop:hausdorff-distance-functions}
 \uses{def:hausdorff-metric, def:isometric-map, def:continuous-map}
+\source{\cite[Problem~4.5.23(f)]{Engelking1989}}
 Let $X$ be a metric space and $A,C\in\mathcal{F}(X)$. Then
 \[
 d_H(A,C)=\sup_{x\in X}|d(x,A)-d(x,C)|.
 \]
-So for every $x_0\in X$ the map that sends $A$ to the function $x\mapsto d(x,A)-d(x,x_0)$ is an isometric map from $\mathcal{F}(X)$ to the space of bounded continuous real-valued functions on $X$ with the supremum metric \cite[Problem~4.5.23(f)]{Engelking1989}.
+So for every $x_0\in X$ the map that sends $A$ to the function $x\mapsto d(x,A)-d(x,x_0)$ is an isometric map from $\mathcal{F}(X)$ to the space of bounded continuous real-valued functions on $X$ with the supremum metric.
 \end{proposition}
 
 \begin{proof}
@@ -99,10 +104,12 @@ $x\mapsto d(x,A)-d(x,x_0)$ is continuous by Proposition~\ref{prop:distance-to-se
 
 \begin{theorem}[Completeness of the Hausdorff metric]\label{thm:hausdorff-metric-complete}
 \uses{def:hausdorff-metric, def:cauchy-sequence}
+\source{\cite[Problem~4.5.23(c)]{Engelking1989}; \cite[Problem~4.5.23(d)]{Engelking1989};
+  \cite[Theorem~4.25]{Kechris1995}}
 Let $X$ be a metric space.
 \begin{enumerate}
-\item If $X$ is complete, then $\mathcal{F}(X)$ is complete \cite[Problem~4.5.23(c)]{Engelking1989}.
-\item If $X$ is complete, then $\mathcal{K}(X)$ is a closed subset of $\mathcal{F}(X)$, and $\mathcal{K}(X)$ is complete \cite[Problem~4.5.23(d)]{Engelking1989}, \cite[Theorem~4.25]{Kechris1995}.
+\item If $X$ is complete, then $\mathcal{F}(X)$ is complete.
+\item If $X$ is complete, then $\mathcal{K}(X)$ is a closed subset of $\mathcal{F}(X)$, and $\mathcal{K}(X)$ is complete.
 \item If $\mathcal{K}(X)$ is complete, then $X$ is complete.
 \end{enumerate}
 \end{theorem}
@@ -124,11 +131,15 @@ $2\varepsilon$ with the same centres. So $L$ is totally bounded. It is a closed 
 
 \begin{theorem}[Compactness and separability]\label{thm:hausdorff-metric-compact}
 \uses{def:hausdorff-metric, def:totally-bounded, def:separable, def:compact-space, def:dense}
+\source{\cite[Chapter~VIII, \S6, p.~295]{Hausdorff1914};
+  see also \cite[Theorem~4.22]{Kechris1995}; \cite[Problem~4.5.23(b)]{Engelking1989};
+  \cite[Chapter~I.5, Lemma~5.31]{BridsonHaefliger1999};
+  see also \cite[\S6, p.~65]{Gromov1981}; see also \cite[Theorem~4.26]{Kechris1995}}
 Let $X$ be a metric space.
 \begin{enumerate}
-\item If $D$ is dense in $X$, the nonempty finite subsets of $D$ are dense in $\mathcal{K}(X)$ \cite[Chapter~VIII, \S6, p.~295]{Hausdorff1914}. The space $\mathcal{K}(X)$ is separable if and only if $X$ is separable; see also \cite[Theorem~4.22]{Kechris1995}.
-\item If $X$ is totally bounded, then $\mathcal{F}(X)$ and $\mathcal{K}(X)$ are totally bounded \cite[Problem~4.5.23(b)]{Engelking1989}.
-\item The space $\mathcal{K}(X)$ is compact if and only if $X$ is compact. If $X$ is compact, then $\mathcal{F}(X)=\mathcal{K}(X)$ \cite[Chapter~I.5, Lemma~5.31]{BridsonHaefliger1999}. See also \cite[\S6, p.~65]{Gromov1981} and \cite[Theorem~4.26]{Kechris1995}.
+\item If $D$ is dense in $X$, the nonempty finite subsets of $D$ are dense in $\mathcal{K}(X)$. The space $\mathcal{K}(X)$ is separable if and only if $X$ is separable.
+\item If $X$ is totally bounded, then $\mathcal{F}(X)$ and $\mathcal{K}(X)$ are totally bounded.
+\item The space $\mathcal{K}(X)$ is compact if and only if $X$ is compact. If $X$ is compact, then $\mathcal{F}(X)=\mathcal{K}(X)$.
 \end{enumerate}
 \end{theorem}
 
@@ -147,13 +158,14 @@ Conversely, if $\mathcal{K}(X)$ is compact, then $X$ is compact, because it is i
 
 \begin{example}\label{ex:hausdorff-distance}
 \uses{def:hausdorff-distance, def:hausdorff-metric}
+\source{\cite[Exercise~4.28]{Kechris1995}; see also \cite[Problem~4.5.23(a)]{Engelking1989}}
 \begin{enumerate}
 \item For closed bounded intervals $[a,b]$ and $[a',b']$ of $\mathbb{R}$ the Hausdorff distance is $\max\{|a-a'|,|b-b'|\}$.
 \item In $\mathbb{R}$ we have $d_H(\mathbb{Z},\mathbb{R})=\frac12$ and $d_H(\{0\},\mathbb{R})=\infty$, and the Hausdorff distance of $\mathbb{Q}\cap[0,1]$ and $[0,1]$ is $0$.
-\item Let $K_0\supseteq K_1\supseteq\dots$ be nonempty compact subsets of a metric space. Then $(K_n)$ converges to $\bigcap_{n\in\mathbb{N}}K_n$ in the Hausdorff metric \cite[Exercise~4.28]{Kechris1995}. For example, the unions of $2^n$ intervals of length $3^{-n}$ in the construction of the
+\item Let $K_0\supseteq K_1\supseteq\dots$ be nonempty compact subsets of a metric space. Then $(K_n)$ converges to $\bigcap_{n\in\mathbb{N}}K_n$ in the Hausdorff metric. For example, the unions of $2^n$ intervals of length $3^{-n}$ in the construction of the
 Cantor set converge to the Cantor set.
 \item Two metrics on a set can define the same topology and the same nonempty closed bounded subsets, but Hausdorff metrics with different topologies. On $\mathbb{N}$ let $d(m,n)=1$ for $m\ne n$ and $d'(m,n)=|2^{-m}-2^{-n}|$. For both metrics the topology is discrete and all subsets are closed and bounded. The
-sets $A_n=\{0,1,\dots,n\}$ converge to $\mathbb{N}$ for $d'_H$, but not for $d_H$. See also \cite[Problem~4.5.23(a)]{Engelking1989}.
+sets $A_n=\{0,1,\dots,n\}$ converge to $\mathbb{N}$ for $d'_H$, but not for $d_H$.
 \end{enumerate}
 \end{example}
 
@@ -168,6 +180,21 @@ $d_H(K,K_m)\le\varepsilon$ for $m\ge n$.
 
 (4) For $k>n$ we have $d'(k,A_n)\le2^{-n}$ and $d(k,A_n)=1$. So $d'_H(A_n,\mathbb{N})\le2^{-n}$ and $d_H(A_n,\mathbb{N})=1$.
 \end{proof}
+
+\history
+
+In 1905 Pompeiu studied the convergence of bounded closed sets of the plane, with the sum of the two suprema of Definition~\ref{def:hausdorff-distance} as their distance
+\cite{Pompeiu1905}, \cite[Problem~4.5.23(a)]{Engelking1989}. Hausdorff asked in 1914 whether the sets of a metric space can be given distances that
+satisfy the axioms of a metric, and answered the question by the larger of the two suprema
+\cite[Chapter~VIII, \S6, p.~293]{Hausdorff1914}. The same section treats the first properties of the distance and the sets of subsets of a totally bounded or compact space \cite[Chapter~VIII, \S6, pp.~294--295]{Hausdorff1914}.
+
+For the completeness of the space of closed bounded sets Engelking refers to a work of Hahn of 1932, and for that of the space of compact sets and for the isometric map of
+Proposition~\ref{prop:hausdorff-distance-functions} to works of Kuratowski of 1956 and 1948 \cite[Problem~4.5.23(c), (d) and~(f)]{Engelking1989}. Gromov used the compactness of the space of compact
+subsets of a compact space in 1981 in the proof of the criterion of Section~\ref{sec:gromov-hausdorff} \cite[\S6, p.~65]{Gromov1981}.
+
+The text follows the problems of Engelking \cite[Problem~4.5.23]{Engelking1989} and the section of Kechris on spaces of compact sets, where the empty set is
+added as an isolated point \cite[Section~4.F]{Kechris1995}. Bridson and Haefliger define the distance by the neighbourhoods of the two sets, as in
+Proposition~\ref{prop:hausdorff-distance}(1), and prove that the space of closed subsets of a compact metric space is compact \cite[Chapter~I.5, Definition~5.30 and Lemma~5.31]{BridsonHaefliger1999}.
 
 % formalisation-note
 

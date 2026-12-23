@@ -13,8 +13,8 @@ The covering and packing numbers take values in $\mathbb{N}\cup\{\infty\}$, and 
 
 Let $X$ be a pseudometric space, $A,C,S\subseteq X$ and $\varepsilon\ge0$.
 
-1. The set $C$ is an *$\varepsilon$-net* for $A$ if for every $a\in A$ there is $c\in C$ with $d(a,c)\le\varepsilon$, that is, if $A\subseteq\bigcup_{c\in C}B[c,\varepsilon]$ (Definition 2, p. 5 of {cite}`KolmogorovTikhomirov1959`).
-1. The set $S$ is *$\varepsilon$-separated* if $d(s,t)>\varepsilon$ for all distinct $s,t\in S$ (Definition 3, p. 5 of {cite}`KolmogorovTikhomirov1959`).
+1. The set $C$ is an *$\varepsilon$-net* for $A$ if for every $a\in A$ there is $c\in C$ with $d(a,c)\le\varepsilon$, that is, if $A\subseteq\bigcup_{c\in C}B[c,\varepsilon]$.
+1. The set $S$ is *$\varepsilon$-separated* if $d(s,t)>\varepsilon$ for all distinct $s,t\in S$.
 
 :::
 
@@ -48,8 +48,7 @@ $A$ if and only if $A\subseteq B[C,\varepsilon]$. This set is closed ({prf:ref}`
 :::{prf:proposition} Maximal separated sets
 :label: prop-maximal-separated-sets
 
-Let $X$ be a pseudometric space, $A\subseteq X$ and $\varepsilon\ge0$. Every maximal $\varepsilon$-separated subset of $A$ is an $\varepsilon$-net for $A$. For finite sets this is contained in the proof of
-Theorem IV, p. 8 of {cite}`KolmogorovTikhomirov1959`.
+Let $X$ be a pseudometric space, $A\subseteq X$ and $\varepsilon\ge0$. Every maximal $\varepsilon$-separated subset of $A$ is an $\varepsilon$-net for $A$.
 :::
 
 :::{prf:proof}
@@ -68,17 +67,19 @@ Let $X$ be a pseudometric space, $A\subseteq X$ and $\varepsilon\ge0$.
 1. The *external covering number* $N^{\mathrm{ext}}_\varepsilon(A)$ is the minimum of $|C|$ over all $\varepsilon$-nets $C\subseteq X$ for $A$.
 1. The *packing number* $M_\varepsilon(A)$ is the supremum of $|S|$ over all $\varepsilon$-separated sets $S\subseteq A$.
 
-Kolmogorov and Tikhomirov call $\log_2N^{\mathrm{ext}}_\varepsilon(A)$ the *$\varepsilon$-entropy* of $A$ relative to $X$ and $\log_2M_\varepsilon(A)$ the *$\varepsilon$-capacity* of $A$ (§1, pp. 5–6 of {cite}`KolmogorovTikhomirov1959`).
+The number $\log_2N^{\mathrm{ext}}_\varepsilon(A)$ is called the *$\varepsilon$-entropy* of $A$ relative to $X$, and $\log_2M_\varepsilon(A)$ the *$\varepsilon$-capacity* of $A$.
 :::
 
 :::{prf:theorem} Covering and packing numbers
 :label: thm-covering-packing
 
 Let $X$ be a pseudometric space, $A\subseteq X$ and $\varepsilon\ge0$. Then
+
 $$
 M_{2\varepsilon}(A)\le N^{\mathrm{ext}}_\varepsilon(A)\le N_\varepsilon(A)\le M_\varepsilon(A).
 $$
-In particular $N_{2\varepsilon}(A)\le N^{\mathrm{ext}}_\varepsilon(A)$. For totally bounded sets in metric spaces and $\varepsilon>0$ the inequalities are (Theorem IV, p. 8 of {cite}`KolmogorovTikhomirov1959`).
+
+In particular $N_{2\varepsilon}(A)\le N^{\mathrm{ext}}_\varepsilon(A)$.
 :::
 
 :::{prf:proof}
@@ -115,8 +116,7 @@ $\varepsilon$-net for $f(A)$.
 :::{prf:theorem} Covering numbers and total boundedness
 :label: thm-covering-totally-bounded
 
-Let $X$ be a pseudometric space and $A\subseteq X$. The set $A$ is totally bounded if and only if $N_\varepsilon(A)<\infty$ for every $\varepsilon>0$, and if and only if $M_\varepsilon(A)<\infty$ for every $\varepsilon>0$. For metric spaces this is
-Theorem I, p. 5 of {cite}`KolmogorovTikhomirov1959`.
+Let $X$ be a pseudometric space and $A\subseteq X$. The set $A$ is totally bounded if and only if $N_\varepsilon(A)<\infty$ for every $\varepsilon>0$, and if and only if $M_\varepsilon(A)<\infty$ for every $\varepsilon>0$.
 :::
 
 :::{prf:proof}
@@ -130,8 +130,9 @@ $B\subseteq A$ is a set with $d(b,b')\ge\varepsilon$ for all distinct $b,b'\in B
 Let $X$ be a pseudometric space, $A\subseteq X$ a bounded set and $s,c\ge0$ real numbers. The set $A$ has *covering exponent $s$ with constant $c$* if $N_\varepsilon(A)\le c\,\varepsilon^{-s}$ for all $\varepsilon\in(0,\operatorname{diam}(A)]$.
 :::
 
-For a set $A$ of positive diameter with this property we have $\limsup_{\varepsilon\to0}\log N_\varepsilon(A)/\log\frac1\varepsilon\le s$. The upper limit on the left is the upper metric dimension of $A$ of
-§3, p. 21 of {cite}`KolmogorovTikhomirov1959`.
+For a set $A$ of positive diameter with this property we have
+$\limsup_{\varepsilon\to0}\log N_\varepsilon(A)/\log\frac1\varepsilon\le s$. The upper limit on
+the left is called the *upper metric dimension* of $A$.
 
 :::{prf:proposition} Covering exponents
 :label: prop-covering-exponents
@@ -149,7 +150,7 @@ So, by {prf:ref}`thm-covering-totally-bounded`, sets with a covering exponent ar
 :::{prf:example}
 :label: ex-covering-numbers
 
-1. Let $J\subseteq\mathbb{R}$ be a compact interval of length $\ell>0$ and $\varepsilon>0$. Then $M_{2\varepsilon}(J)=N^{\mathrm{ext}}_\varepsilon(J)=N_\varepsilon(J)=\lceil\frac{\ell}{2\varepsilon}\rceil$ (§2, no. 1, p. 10 of {cite}`KolmogorovTikhomirov1959`). So $J$ has covering
+1. Let $J\subseteq\mathbb{R}$ be a compact interval of length $\ell>0$ and $\varepsilon>0$. Then $M_{2\varepsilon}(J)=N^{\mathrm{ext}}_\varepsilon(J)=N_\varepsilon(J)=\lceil\frac{\ell}{2\varepsilon}\rceil$. So $J$ has covering
    exponent $1$ with constant $\frac{3\ell}2$.
 1. Let $A=\{e_n:n\in\mathbb{N}\}$ be the set of the unit vectors in the Hilbert space $\ell^2$. The points of $A$ have distance $1$ from $0$ and pairwise distance $\sqrt2$. So $N^{\mathrm{ext}}_1(A)=1$, but $N_1(A)=\infty$. Moreover
    $N_1(A\cup\{0\})=1$, so $A\subseteq B$ does not imply $N_\varepsilon(A)\le N_\varepsilon(B)$.
@@ -163,6 +164,29 @@ the equalities follow from {prf:ref}`thm-covering-packing`. For $0<\varepsilon\l
 
 (2) A $1$-net $C\subseteq A$ for $A$ contains every $e_n$, because the other points of $A$ have distance $\sqrt2$ from it.
 :::
+
+% history
+
+Hausdorff described totally bounded sets in 1914 ({cite}`Hausdorff1914`; notes to Section 4.3 of
+{cite}`Engelking1989`), and measured the size of sets by coverings with small sets in the paper
+of 1919 on measures of fractional order {cite:p}`Hausdorff1919`. The idea of measuring a set in
+a metric space by the growth of the number of elements of its most economical coverings was
+developed by Pontrjagin and Schnirelmann in 1932, who obtained the topological dimension from it
+({cite}`PontrjaginSchnirelmann1932`; p. 4 of {cite}`KolmogorovTikhomirov1959`).
+
+In the 1950s Vitushkin estimated these numbers for sets of differentiable functions, in the
+proof of a theorem on the representation of functions of several variables by functions of fewer
+variables. Kolmogorov simplified the proof, and, also led by the ideas of information theory,
+set out a programme for the study of the $\varepsilon$-entropy and the $\varepsilon$-capacity.
+The survey of Kolmogorov and Tikhomirov, of 1959, presents this theory and its beginnings (pp.
+3–4 of {cite}`KolmogorovTikhomirov1959`).
+
+The text follows the first section of the survey, which treats totally bounded sets in metric
+spaces and positive $\varepsilon$: {prf:ref}`thm-covering-totally-bounded` is contained in
+Theorem I there, and {prf:ref}`thm-covering-packing` and {prf:ref}`prop-maximal-separated-sets`
+in Theorem IV and its proof (§1, pp. 5–8 of {cite}`KolmogorovTikhomirov1959`). The upper metric
+dimension is defined in its §3 (§3, p. 21 of {cite}`KolmogorovTikhomirov1959`). The covering
+exponents and the values $\varepsilon=0$ and $\infty$ are treated as in Mathlib.
 
 % formalisation-note
 

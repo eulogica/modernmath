@@ -41,28 +41,26 @@ the complete lattice of the topologies on a set; and
 general topology* treats [subspaces and embeddings](#sec-subspaces), with locally
 closed sets; [products and sums](#sec-products-and-sums);
 [quotient spaces and quotient maps](#sec-quotient-spaces), with open quotient maps;
-[coherent topologies, open covers and gluing](#sec-gluing); and the
-[Vietoris topology](#sec-vietoris-topology) on spaces of compact sets.
-*54Cxx Maps and general types of
-topological spaces defined by maps* treats [continuous maps](#sec-continuous-maps):
-the criteria for continuity, continuity relative to a set and pasting, and initial
-and final topologies;
-[homeomorphisms, open maps and closed maps](#sec-open-closed-maps), with open and
-closed embeddings; [strict maps](#sec-strict-maps);
+[coherent topologies, open covers and gluing](#sec-gluing); and the Vietoris topology on spaces
+of compact sets ([](#sec-vietoris-topology)). *54Cxx Maps and general types of topological
+spaces defined by maps* treats [continuous maps](#sec-continuous-maps): the criteria for
+continuity, continuity relative to a set and pasting, and initial and final topologies;
+[homeomorphisms, open maps and closed maps](#sec-open-closed-maps), with open and closed
+embeddings; [strict maps](#sec-strict-maps);
 [partial and local homeomorphisms](#sec-local-homeomorphisms);
 [separated and locally injective maps](#sec-separated-maps);
 [dense embeddings and extension by continuity](#sec-dense-embeddings); and
 [proper maps](#sec-proper-maps). *54Dxx Fairly general properties of topological spaces* treats
 [bases, first and second countable spaces and separable spaces](#sec-bases-countability);
-[sequential and Fréchet–Urysohn spaces](#sec-sequential-spaces), with subsequences
-converging to cluster points; [Lindelöf spaces](#sec-lindelof-spaces), with
-Lindelöf's theorem; the separation axioms:
+[sequential and Fréchet–Urysohn spaces](#sec-sequential-spaces), with subsequences converging to
+cluster points; [Lindelöf spaces](#sec-lindelof-spaces), with Lindelöf's theorem; the separation
+axioms:
 [inseparable points, $T_0$ and $T_1$ spaces and the separation quotient](#sec-t0-t1-spaces),
 [Hausdorff spaces](#sec-hausdorff-spaces),
 [regular and completely regular spaces](#sec-regular-spaces),
 [normal, completely normal and perfectly normal spaces](#sec-normal-spaces), and
-[Urysohn's lemma, Tietze's extension theorem and the shrinking lemma](#sec-urysohn-tietze);
-and compactness: [compact spaces and Alexander's subbase theorem](#sec-compact-spaces),
+[Urysohn's lemma, Tietze's extension theorem and the shrinking lemma](#sec-urysohn-tietze); and
+compactness: [compact spaces and Alexander's subbase theorem](#sec-compact-spaces),
 [products of compact spaces](#sec-products-of-compact-spaces), with Tychonoff's theorem,
 [compact sets in Hausdorff and regular spaces](#sec-compact-hausdorff-spaces),
 [countably compact and sequentially compact spaces](#sec-countably-compact-spaces),
@@ -70,8 +68,8 @@ and compactness: [compact spaces and Alexander's subbase theorem](#sec-compact-s
 [$\sigma$-compact spaces and exhaustions by compact sets](#sec-sigma-compact-spaces),
 [locally finite families and paracompact spaces](#sec-paracompact-spaces),
 [partitions of unity](#sec-partitions-of-unity),
-[compactly generated spaces and $k$-spaces](#sec-compactly-generated-spaces),
-the [one-point compactification](#sec-one-point-compactification),
+[compactly generated spaces and $k$-spaces](#sec-compactly-generated-spaces), the
+[one-point compactification](#sec-one-point-compactification),
 [spaces of ultrafilters](#sec-ultrafilter-spaces), and the
 [Stone–Čech compactification](#sec-stone-cech-compactification); and connectedness:
 [connected spaces](#sec-connected-spaces),
@@ -112,85 +110,34 @@ theorem; [completely metrizable spaces](#sec-completely-metrizable-spaces); and 
 where homeomorphism is a complete orbit equivalence relation. *54Fxx Special properties of
 topological spaces* treats [zero-dimensional spaces](#sec-zero-dimensional-spaces), with the
 partitions of compact ones into clopen sets. *54Gxx Peculiar topological spaces* treats
-[extremally disconnected spaces](#sec-extremally-disconnected-spaces), with Gleason's theorem
-on projective compact Hausdorff spaces, and
+[extremally disconnected spaces](#sec-extremally-disconnected-spaces), which among the
+compact Hausdorff spaces are the projective ones, and
 [scattered spaces with the Cantor–Bendixson derivatives](#sec-cantor-bendixson). *54Hxx Connections of general topology with other structures,
 applications* treats [perfect sets](#sec-perfect-sets), with the
 Cantor–Bendixson theorem, the embedding of the Cantor space into nonempty perfect
 complete metric spaces, the ternary Cantor set and the Hausdorff–Alexandroff theorem;
 [Baire category and automatic continuity](#sec-automatic-continuity) for
 Polish groups, with the open mapping theorem for Polish groups; the
-[topology of operator images](#sec-operator-image-topology): their absolute Borel
-classes, $Z$-sets, strong universality and absorbing spaces, with universal operator
-images of $\ell^1$ in every additive class; and
-[contractions of metric spaces](#sec-contracting-maps), with Banach's fixed-point theorem.
+[topology of operator images](#sec-operator-image-topology): their absolute Borel classes,
+$Z$-sets, strong universality and absorbing spaces, with universal operator images of $\ell^1$
+in every additive class; and contractions of metric spaces ([](#sec-contracting-maps)), with
+Banach's fixed-point theorem.
 
-[](#sec-topological-spaces), [](#sec-filter-convergence),
-[](#sec-comparison-of-topologies) and [](#sec-continuous-maps) follow Chapter I of
-{cite}`Bourbaki1989`, and they use the [filters and ultrafilters](#sec-ultraproducts-compactness)
-of the area Mathematical logic and foundations.
-[](#sec-subspaces), [](#sec-products-and-sums), [](#sec-quotient-spaces)
-and [](#sec-open-closed-maps) follow the same chapter together with Sections 1.4
-and 2.1–2.4 of {cite}`Engelking1989`.
-[](#sec-bases-countability), [](#sec-sequential-spaces)
-and [](#sec-lindelof-spaces) follow Chapters 1 and 2 of {cite}`Kelley1975` and
-Sections 1.1–1.6 and 2.1–2.4 of {cite}`Engelking1989`.
-[](#sec-t0-t1-spaces), [](#sec-hausdorff-spaces), [](#sec-regular-spaces),
-[](#sec-normal-spaces) and [](#sec-urysohn-tietze) follow Sections 13–15 of
-{cite}`Willard1970`, with Chapter I of {cite}`Bourbaki1989`, Chapter 4 of
-{cite}`Kelley1975` and Section 1.5 of {cite}`Engelking1989`.
-[](#sec-strict-maps), [](#sec-dense-embeddings) and [](#sec-gluing) follow Chapter I of
-{cite}`Bourbaki1989`, and [](#sec-separated-maps) begins as the section on separated
-maps of {cite}`StacksProject`.
-[](#sec-compact-spaces), [](#sec-products-of-compact-spaces),
-[](#sec-compact-hausdorff-spaces) and [](#sec-proper-maps) follow Chapter I of
-{cite}`Bourbaki1989`, with Chapter 5 of {cite}`Kelley1975` and Chapter 3 of
-{cite}`Engelking1989`, which [](#sec-countably-compact-spaces) follows.
-[](#sec-locally-compact-spaces), [](#sec-sigma-compact-spaces),
-[](#sec-paracompact-spaces), [](#sec-partitions-of-unity)
-and [](#sec-compactly-generated-spaces) follow these books, with Sections 18, 20 and 43 of
-{cite}`Willard1970`; [](#sec-paracompact-spaces) begins with {cite}`Dieudonne1944`.
-[](#sec-one-point-compactification), [](#sec-ultrafilter-spaces)
-and [](#sec-stone-cech-compactification) follow Chapter 5 of {cite}`Kelley1975`, Section 19
-of {cite}`Willard1970` and Chapter I of {cite}`Bourbaki1989`,
-[](#sec-connected-spaces), [](#sec-connected-components),
-[](#sec-totally-disconnected-spaces) and [](#sec-locally-connected-spaces) follow
-Chapter I, §11, of {cite}`Bourbaki1989`, Chapter VII, §7, of {cite}`Hausdorff1914` and
-Chapter 6 of {cite}`Engelking1989`, [](#sec-path-connected-spaces) follows
-Section 27 of {cite}`Willard1970`,
-[](#sec-zero-dimensional-spaces) follows Section 6.2 of {cite}`Engelking1989`, and
-[](#sec-extremally-disconnected-spaces) follows {cite}`Gleason1958`.
-[](#sec-metric-spaces), [](#sec-bounded-sets-proper-spaces),
-[](#sec-complete-metric-spaces), [](#sec-compact-metric-spaces)
-and [](#sec-metric-completion) follow Chapter 4 of {cite}`Engelking1989`, as do
-[](#sec-metrizable-spaces) and [](#sec-completely-metrizable-spaces), with Chapter 6 of
-{cite}`Kelley1975` for uniformities, and
-[](#sec-covering-numbers) follows §1 of {cite}`KolmogorovTikhomirov1959`.
-[](#sec-uniform-spaces), [](#sec-complete-uniform-spaces),
-[](#sec-uniform-completion) and [](#sec-compact-uniform-spaces) follow Chapter II of
-{cite}`Bourbaki1989`, with Chapter 6 of {cite}`Kelley1975` and Chapter 8 of
-{cite}`Engelking1989`, and [](#sec-non-archimedean-uniformities) follows
-{cite}`vanRooij1970` and {cite}`Windisch2021`.
-[](#sec-cantor-bendixson) follows Section 6.C of {cite}`Kechris1995`.
-[](#sec-vietoris-topology) follows {cite}`Michael1951`, and
-[](#sec-gromov-hausdorff) follows §6 of {cite}`Gromov1981` and Chapter I.5 of
-{cite}`BridsonHaefliger1999`.
-[](#sec-baire-category), [](#sec-sequence-spaces), [](#sec-polish-spaces)
-and [](#sec-perfect-sets) set up the spaces and the
-notions of size of descriptive set theory, in the
-area [Mathematical logic and foundations](#sec-about-mathematical-logic), and
+The entries on convergence and compactness use the
+[filters and ultrafilters](#sec-ultraproducts-compactness) of the area Mathematical logic and
+foundations. [](#sec-baire-category), [](#sec-sequence-spaces), [](#sec-polish-spaces) and
+[](#sec-perfect-sets) set up the spaces and the notions of size of descriptive set theory, in
+the area [Mathematical logic and foundations](#sec-about-mathematical-logic), and
 [](#sec-automatic-continuity) belongs with the Polish groups of the area
 [Topological groups, Lie groups](#sec-about-topological-groups). The area
-[Functional analysis](#sec-about-functional-analysis) uses the Baire category
-theorem ({prf:ref}`thm-baire-category`), and the open mapping theorem for
-Polish groups ({prf:ref}`cor-open-mapping`) contains the open mapping theorem
-for separable Banach spaces.
-[](#sec-compact-metrizable-classification) measures homeomorphism by the
-Borel reducibility of the area Mathematical logic and foundations, and it
-continues the [classification of Polish metric spaces](#sec-polish-metric-spaces)
-there. The operator images of [](#sec-operator-image-topology) are the
-[Fréchet subspaces](#sec-operator-ranges) of the area Mathematical logic and
-foundations, seen with the topology inherited from their targets.
+[Functional analysis](#sec-about-functional-analysis) uses the Baire category theorem
+({prf:ref}`thm-baire-category`), and the open mapping theorem for Polish groups
+({prf:ref}`cor-open-mapping`) contains the open mapping theorem for separable Banach spaces.
+[](#sec-compact-metrizable-classification) measures homeomorphism by the Borel reducibility of
+the area Mathematical logic and foundations, and it continues the
+[classification of Polish metric spaces](#sec-polish-metric-spaces) there. The operator images
+of [](#sec-operator-image-topology) are the [Fréchet subspaces](#sec-operator-ranges) of the
+area Mathematical logic and foundations, seen with the topology inherited from their targets.
 
 **Conventions.** Filters are as in {prf:ref}`def-ultrafilter` and may be
 improper, and of two topologies on one set the finer has more open sets.
@@ -205,8 +152,7 @@ $\mathbb{N}^{\mathbb{N}}$ carries the product of the discrete topologies. A
 Polish space is a separable, completely metrizable topological space.
 Topological groups are Hausdorff. In [](#sec-automatic-continuity), the
 identity of a group $G$ is $1_G$, and an isomorphism of topological groups is
-an algebraic isomorphism that is also a homeomorphism (Section 1.2 of
-{cite}`BeckerKechris1996`).
+an algebraic isomorphism that is also a homeomorphism.
 
 ```{toctree}
 :maxdepth: 1
@@ -214,3 +160,77 @@ an algebraic isomorphism that is also a homeomorphism (Section 1.2 of
 
 [0-9]*
 ```
+
+% history
+
+Limit points and closed sets were first studied by Cantor, for sets of points of Euclidean
+spaces, and perfect sets were defined in 1883 {cite:p}`Cantor1883`. The decomposition of a
+closed set into a perfect and a countable set, with the derived sets iterated along the
+ordinals, took its final form in the same year with a correction by Bendixson
+{cite:p}`Bendixson1883`. In 1906 Fréchet passed to abstract sets with convergent sequences or
+with a distance {cite:p}`Frechet1906`. Topological spaces are due to Hausdorff, who founded them
+in 1914 on axioms for the neighbourhoods of points and developed with them the theory of
+subspaces, continuous maps, countability and connectedness {cite:p}`Hausdorff1914`. Kuratowski
+gave axioms for the closure in 1922 {cite:p}`Kuratowski1922Closure`, and Alexandroff for the
+open sets in 1925 {cite:p}`Alexandroff1925`. Tychonoff introduced the product topology for
+infinitely many factors, in papers of 1930 {cite:p}`Tychonoff1930` and 1935
+{cite:p}`Tychonoff1935Fixpunkt`, Baer and Levi defined quotient spaces in general in 1932
+{cite:p}`BaerLevi1932`, and Cartan introduced filters in 1937 {cite:p}`Cartan1937`. The first
+edition of Bourbaki's book, of 1940, built the theory on these notions {cite:p}`Bourbaki1940`.
+
+Compact spaces, as they are defined here, were found independently by Vietoris in 1921
+{cite:p}`Vietoris1921` and by Alexandroff and Urysohn in 1923 {cite:p}`AlexandroffUrysohn1923`.
+Separation became a subject of its own in the same years: Tietze stated the axiom of normality
+in 1923 {cite:p}`Tietze1923`, and Urysohn's lemma appeared in 1925 {cite:p}`Urysohn1925`. Čech
+{cite:p}`Cech1937` and M. H. Stone {cite:p}`Stone1937` constructed the largest compactification
+of a completely regular space in 1937, and Dieudonné introduced paracompact spaces in 1944
+{cite:p}`Dieudonne1944`.
+
+Osgood in 1897 {cite:p}`Osgood1897` and Baire in 1899 {cite:p}`Baire1899` proved the category
+theorem for the line and for Euclidean spaces, and Hausdorff proved it for complete metric
+spaces in 1914. Alexandroff described the completely metrizable subspaces in 1924, for separable
+spaces {cite:p}`Alexandroff1924Premiere`. Urysohn determined the metrizable spaces among the
+compact Hausdorff spaces in 1924, as the second countable ones {cite:p}`Urysohn1924`, and among
+the second countable Hausdorff spaces in a paper of 1925, as the normal ones
+{cite:p}`Urysohn1925a`; Tychonoff showed that regularity is enough {cite:p}`Tychonoff1926`.
+Banach proved the open mapping theorem for Polish groups in 1931 {cite:p}`Banach1931`, and
+Pettis proved in 1950 the theorem on sets with the Baire property from which automatic
+continuity follows {cite:p}`Pettis1950`. Gleason determined the projective compact Hausdorff
+spaces in 1958 {cite:p}`Gleason1958`. Later subjects are the topology of operator images, which
+Banakh, Dobrowolski and Plichko studied in 2000 {cite:p}`BDP2000` and Lupini in a preprint of
+2026 that has not been refereed {cite:p}`LupiniOperatorImages2026`, and the complexity of
+homeomorphism of compact metrizable spaces, which Zielinski determined in 2016
+{cite:p}`Zielinski2016`.
+
+In the theory of metric spaces Hausdorff also introduced, in 1914, the completion and a distance
+for the sets of a space {cite:p}`Hausdorff1914`, and Vietoris defined in 1922 a topology on sets
+of closed subsets {cite:p}`Vietoris1922`, which Michael studied in general in 1951
+{cite:p}`Michael1951`. The survey of Kolmogorov and Tikhomirov of 1959 presents the theory of
+covering numbers {cite:p}`KolmogorovTikhomirov1959`. A distance between compact metric spaces
+was defined by Edwards in 1975 {cite:p}`Edwards1975` and, in another form, by Gromov in 1981
+{cite:p}`Gromov1981`. Uniform spaces, which extend uniform continuity and completeness beyond
+metric spaces, are due to Weil, in a note of 1936 {cite:p}`Weil1936` and a memoir of 1937
+({cite}`Weil1937`; notes to Section 8.1 of {cite}`Engelking1989`). Monna introduced
+non-Archimedean uniformities in 1950 ({cite}`Monna1950`; p. 21 of {cite}`vanRooij1970`).
+
+The entries on spaces, maps and constructions follow mainly Bourbaki (Chapter I of
+{cite}`Bourbaki1989`) and Engelking (Sections 1.1–1.6 and 2.1–2.4 of {cite}`Engelking1989`).
+Those on countability, separation, compactness and compactifications also use Kelley (Chapters
+1, 2, 4 and 5 of {cite}`Kelley1975`), Willard (Sections 13–15, 18–20 and 43 of
+{cite}`Willard1970`) and Engelking (Chapter 3 of {cite}`Engelking1989`), and
+[](#sec-separated-maps) begins as in the Stacks Project {cite:p}`StacksProject`. The entries on
+connectedness follow Bourbaki (Chapter I, §11 of {cite}`Bourbaki1989`), Hausdorff (Chapter VII,
+§7 of {cite}`Hausdorff1914`), Willard (Section 27 of {cite}`Willard1970`) and Engelking (Chapter
+6 of {cite}`Engelking1989`), whose Section 6.2 is also the source for zero-dimensional spaces.
+[](#sec-metric-spaces), [](#sec-bounded-sets-proper-spaces), [](#sec-complete-metric-spaces),
+[](#sec-compact-metric-spaces), [](#sec-metric-completion), [](#sec-metrizable-spaces) and
+[](#sec-completely-metrizable-spaces) follow Chapter 4 of Engelking's book, the first of the
+last two also Chapter 6 of Kelley's, and [](#sec-derived-sets) follows Section 1.3 of
+Engelking's. [](#sec-cantor-bendixson) follows Section 6.C of the book of Kechris
+{cite:p}`Kechris1995`. [](#sec-gluing-metric-spaces) and [](#sec-gromov-hausdorff) follow
+Chapter I.5 of the book of Bridson and Haefliger {cite:p}`BridsonHaefliger1999`. The meaning of
+an isomorphism of topological groups is as in Becker and Kechris (Section 1.2 of
+{cite}`BeckerKechris1996`). The entries on uniform spaces follow Bourbaki (Chapter II of
+{cite}`Bourbaki1989`), Kelley (Chapter 6 of {cite}`Kelley1975`) and Engelking (Chapter 8 of
+{cite}`Engelking1989`), and [](#sec-non-archimedean-uniformities) follows papers of van Rooij
+{cite:p}`vanRooij1970` and Windisch {cite:p}`Windisch2021`. Each entry gives its own history.

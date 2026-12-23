@@ -10,6 +10,8 @@ Section~\ref{sec:cstar-algebras} on.
 
 \begin{definition}[Inner products and Hilbert spaces]\label{def:hilbert-space}
 \uses{def:normed-space}
+\source{\cite[Example~2.1.5]{Davidson2025}; \cite[Section~2.3]{Davidson2025};
+  \cite[Section~5.1]{Brezis2011}}
 An \emph{inner product} on a vector space $V$ over $\mathbb{F}$ is a map
 $\langle\cdot,\cdot\rangle\colon V\times V\to\mathbb{F}$, linear in the first
 variable, with $\langle y,x\rangle=\overline{\langle x,y\rangle}$ and
@@ -18,56 +20,57 @@ variable. Then $\|x\|=\langle x,x\rangle^{1/2}$ is a norm, the
 \emph{Cauchy--Schwarz inequality} $|\langle x,y\rangle|\leq\|x\|\,\|y\|$ holds,
 and a \emph{Hilbert space} is an inner product space complete for this norm.
 Examples are $\ell^2$, and $L^2(\mu)$ with
-$\langle f,g\rangle=\int f\bar g\,d\mu$ \cite[Example~2.1.5]{Davidson2025}.
+$\langle f,g\rangle=\int f\bar g\,d\mu$.
 The inner product is recovered from the norm by the polarization identities
 $\langle x,y\rangle=\frac14\sum_{\varepsilon\in\{\pm1,\pm i\}}\varepsilon\|x+\varepsilon y\|^2$
 (complex case) and $\langle x,y\rangle=\frac12(\|x+y\|^2-\|x\|^2-\|y\|^2)$
-(real case) \cite[Section~2.3]{Davidson2025}, and the norm satisfies the
+(real case), and the norm satisfies the
 \emph{parallelogram law}
-$\|\frac{a+b}{2}\|^2+\|\frac{a-b}{2}\|^2=\frac12(\|a\|^2+\|b\|^2)$
-\cite[Section~5.1]{Brezis2011}.
+$\|\frac{a+b}{2}\|^2+\|\frac{a-b}{2}\|^2=\frac12(\|a\|^2+\|b\|^2)$.
 \end{definition}
 
 \begin{theorem}[Projection onto a closed convex set]\label{thm:closed-convex-projection}
 \uses{def:hilbert-space}
+\source{\cite[Theorem~5.2, Proposition~5.3, Corollary~5.4 and Proposition~11.26]{Brezis2011}}
 Let $K$ be a non-empty closed convex subset of a Hilbert space $H$. For every
 $f\in H$ there is a unique $u\in K$ with $\|f-u\|=\operatorname{dist}(f,K)$,
 and $u$ is characterized by $u\in K$ and
 $\operatorname{Re}\langle f-u,v-u\rangle\leq0$ for all $v\in K$. The map
 $P_K\colon f\mapsto u$ satisfies $\|P_Kf_1-P_Kf_2\|\leq\|f_1-f_2\|$. If $K=M$ is
 a closed subspace, $u=P_Mf$ is characterized by $u\in M$ and $f-u\perp M$, and
-$P_M$ is a linear operator, the \emph{orthogonal projection} onto $M$
-\cite[Theorem~5.2, Proposition~5.3, Corollary~5.4 and
-Proposition~11.26]{Brezis2011}.
+$P_M$ is a linear operator, the \emph{orthogonal projection} onto $M$.
 \end{theorem}
 
 \begin{proof}
 \uses{def:hilbert-space}
+\source{\cite[proof of Theorem~5.2]{Brezis2011}}
 For existence, let $v_n\in K$ with $d_n=\|f-v_n\|\to d=\operatorname{dist}(f,K)$.
 The parallelogram law applied to $f-v_n$ and $f-v_m$, together with
 $(v_n+v_m)/2\in K$, gives
 $\|(v_n-v_m)/2\|^2\leq\frac12(d_n^2+d_m^2)-d^2$, so $(v_n)$ is Cauchy and its
 limit is a nearest point. Comparing $u$ with the points $(1-t)u+tw$, $w\in K$,
 $t\to0$, gives the variational inequality, and adding the inequalities for two
-nearest points shows uniqueness
-\cite[proof of Theorem~5.2]{Brezis2011}.
+nearest points shows uniqueness.
 \end{proof}
 
 \begin{definition}[Orthonormal sets and bases]\label{def:orthonormal-basis}
 \uses{def:hilbert-space}
+\source{\cite[Definitions~2.3.1 and~2.3.4]{Davidson2025};
+  \cite[Definition~2.3.2]{Davidson2025}}
 Vectors $x,y$ of an inner product space are \emph{orthogonal}, $x\perp y$, if
 $\langle x,y\rangle=0$, and $S^\perp=\{x:x\perp y\text{ for all }y\in S\}$. A
 family $\{e_\alpha:\alpha\in A\}$ is \emph{orthonormal} if
 $\langle e_\alpha,e_\beta\rangle=\delta_{\alpha\beta}$, and an
 \emph{orthonormal basis} of a Hilbert space $H$ is an orthonormal family whose
-closed linear span is $H$ \cite[Definitions~2.3.1 and~2.3.4]{Davidson2025}. A
+closed linear span is $H$. A
 sum $\sum_{\alpha\in A}x_\alpha$ converges \emph{unconditionally} if the net of
-finite partial sums, indexed by the finite subsets of $A$, converges
-\cite[Definition~2.3.2]{Davidson2025}.
+finite partial sums, indexed by the finite subsets of $A$, converges.
 \end{definition}
 
 \begin{theorem}\label{thm:orthonormal-sets}
 \uses{def:orthonormal-basis}
+\source{\cite[Theorem~2.3.3]{Davidson2025}; \cite[Proposition~2.3.5]{Davidson2025};
+  \cite[Theorem~5.11]{Brezis2011}; \cite[Corollary~5.10]{Brezis2011}}
 Let $\{e_\alpha:\alpha\in A\}$ be an orthonormal family in a Hilbert space $H$
 and $M$ its closed linear span.
 \begin{enumerate}
@@ -81,45 +84,86 @@ and $M$ its closed linear span.
 \item (Parseval's identity) $\|y\|^2=\sum_\alpha|\langle y,e_\alpha\rangle|^2$
   for $y\in M$.
 \end{enumerate}
-\cite[Theorem~2.3.3]{Davidson2025}. Every Hilbert space has an orthonormal
-basis, by Zorn's lemma \cite[Proposition~2.3.5]{Davidson2025}; a separable
-one has a countable orthonormal basis, obtained by the Gram--Schmidt process
-\cite[Theorem~5.11]{Brezis2011}. If $(e_n)$ is an orthonormal basis, then
+Every Hilbert space has an orthonormal basis, by Zorn's lemma; a separable one has a countable
+orthonormal basis, obtained by the Gram--Schmidt process. If $(e_n)$ is an orthonormal basis, then
 $u=\sum_n\langle u,e_n\rangle e_n$ for every $u\in H$, and every square
-summable sequence of coefficients occurs \cite[Corollary~5.10]{Brezis2011}.
+summable sequence of coefficients occurs.
 \end{theorem}
 
 \begin{theorem}[Riesz--Fr\'echet representation theorem]\label{thm:riesz-frechet}
 \uses{thm:orthonormal-sets, def:operator-norm}
+\source{\cite[Theorem~2.3.6]{Davidson2025};
+  \cite[Theorem~5.5 and Proposition~11.27]{Brezis2011}}
 For every $f\in H^*$ there is a unique $y\in H$ with $f(x)=\langle x,y\rangle$
 for all $x\in H$, and $\|y\|=\|f\|$. The map $f\mapsto y$ is a conjugate
 linear isometry of $H^*$ onto $H$, and $H^*$ is a Hilbert space for the
-transported inner product \cite[Theorem~2.3.6]{Davidson2025},
-\cite[Theorem~5.5 and Proposition~11.27]{Brezis2011}.
+transported inner product.
 \end{theorem}
 
 \begin{proposition}[Dimension]\label{prop:hilbert-dimension}
 \uses{thm:orthonormal-sets}
+\source{\cite[Definition~2.3.7, Propositions~2.3.8 and~2.3.9, Definition~2.3.11]{Davidson2025};
+  \cite[Section~5.4, Remark~10]{Brezis2011}; \cite[Remark~2.3.10]{Davidson2025}}
 All orthonormal bases of a Hilbert space $H$ have the same cardinality, the
 \emph{dimension} of $H$, and two Hilbert spaces are isometrically isomorphic,
 that is, \emph{unitarily equivalent}, if and only if they have the same
-dimension \cite[Definition~2.3.7, Propositions~2.3.8 and~2.3.9,
-Definition~2.3.11]{Davidson2025}. In particular every separable
-infinite-dimensional Hilbert space is isometric to $\ell^2$
-\cite[Section~5.4, Remark~10]{Brezis2011}. For Hilbert spaces $H$ and $K$, the
-direct sum $H\oplus_2K$ is a Hilbert space in which $H$ and $K$ are orthogonal
-complements \cite[Remark~2.3.10]{Davidson2025}.
+dimension. In particular every separable infinite-dimensional Hilbert space is isometric to
+$\ell^2$. For Hilbert spaces $H$ and $K$, the direct sum $H\oplus_2K$ is a Hilbert space in which
+$H$ and $K$ are orthogonal complements.
 \end{proposition}
 
 \begin{remark}[Recognising Hilbert spaces]\label{rem:hilbert-characterisations}
 \uses{def:hilbert-space, def:complemented-subspace}
-A norm that satisfies the parallelogram law comes from an inner product, a
-theorem of Fr\'echet, von Neumann and Jordan as attributed in
-\cite[Comments on Chapter~5, item~1, Theorem~5.12]{Brezis2011}. Lindenstrauss
-and Tzafriri proved that a Banach space in which every closed subspace has a
-closed complement (Definition~\ref{def:complemented-subspace}) is isomorphic
-to a Hilbert space \cite[Theorem~1]{LindenstraussTzafriri1971},
-\cite[Comments on Chapter~5, item~1, Theorem~5.15]{Brezis2011},
-\cite[Theorem~12.4.4]{AlbiacKalton2006}; so every Banach space not isomorphic
-to a Hilbert space has uncomplemented closed subspaces.
+\source{\cite[Comments on Chapter~5, item~1, Theorem~5.12]{Brezis2011};
+  \cite[Theorem~1]{LindenstraussTzafriri1971};
+  \cite[Comments on Chapter~5, item~1, Theorem~5.15]{Brezis2011};
+  \cite[Theorem~12.4.4]{AlbiacKalton2006}}
+A norm that satisfies the parallelogram law comes from an inner product. A
+Banach space in which every closed subspace has a closed complement
+(Definition~\ref{def:complemented-subspace}) is isomorphic to a Hilbert space;
+so every Banach space not isomorphic to a Hilbert space has uncomplemented
+closed subspaces.
 \end{remark}
+
+\history
+
+Hilbert spaces come from the theory of integral equations, which Hilbert based in 1906 on
+quadratic forms in infinitely many variables whose squares have a convergent sum
+\cite{Hilbert1906}. Schmidt studied the space $\ell^2$ of these sequences in 1908 with its inner
+product and norm \cite{Schmidt1908}. The orthogonalisation process is in a paper of Schmidt of
+1907 \cite{Schmidt1907}, who regarded it as essentially the same as a procedure published by Gram
+in 1883 \cite{Gram1883}; a related algorithm of Laplace is of 1820, see the survey by Leon,
+Bj\"orck and Gander \cite{LeonBjorckGander2013}. For $L^2$, Riesz proved in 1907 that every square
+summable sequence is the sequence of coefficients of a function with respect to a given
+orthonormal system
+\cite{Riesz1907Orthogonal}, and Fischer, independently and at about the same time, that $L^2$ is
+complete
+\cite{Fischer1907}. The representation of continuous linear functionals on $L^2$ by functions in
+$L^2$ was stated by Riesz \cite{Riesz1907Geometry} and by Fr\'echet \cite{Frechet1907} in two
+notes that appeared on the same day of that year.
+
+The abstract definition is due to von Neumann, who introduced it in work on the foundations of quantum
+mechanics in 1927 \cite{vonNeumann1927Quantum} and used it for the theory of unbounded operators
+in 1929
+\cite{vonNeumann1929Operators}. In these papers a Hilbert space is separable and
+infinite-dimensional, which is not assumed here. L\"owig studied complete inner product spaces of
+arbitrary dimension in 1934, proved the representation theorem for them and classified them by the
+cardinality of an orthonormal basis \cite{Loewig1934}; Rellich, in the same year, carried the
+spectral theory over to spaces that are not separable \cite{Rellich1934}. The representation
+theorem had usually been proved by means of a countable orthonormal basis. Riesz deduced it in
+1934 from the existence of a vector orthogonal to a given subspace that is not dense, which was
+proved without separability by an argument that Levi had used for Dirichlet's principle
+\cite{Riesz1934,Levi1906}.
+
+Fr\'echet proved in 1935 that a separable complete normed space can be identified with Hilbert
+space if and only if this is so for its three-dimensional subspaces and the three-dimensional
+Euclidean space \cite{Frechet1935}. Jordan and von Neumann showed that two-dimensional subspaces
+suffice, by means of the parallelogram law
+\cite{JordanVonNeumann1935}. The first statement of Remark~\ref{rem:hilbert-characterisations} is
+therefore attributed to Fr\'echet, von Neumann and Jordan
+\cite[Comments on Chapter~5, item~1, Theorem~5.12]{Brezis2011}. The second is a theorem of
+Lindenstrauss and Tzafriri of 1971 \cite[Theorem~1]{LindenstraussTzafriri1971}; there is an
+account in the book of Albiac and Kalton
+\cite[Theorem~12.4.4]{AlbiacKalton2006}. The text follows the books of Davidson
+\cite{Davidson2025} and Brezis
+\cite{Brezis2011}.

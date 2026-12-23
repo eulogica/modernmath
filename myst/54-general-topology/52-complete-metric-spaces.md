@@ -12,7 +12,7 @@ Topological spaces that have a complete metric are studied in the section on Pol
 :label: def-cauchy-sequence
 
 Let $X$ be a pseudometric space. A sequence $(x_n)$ in $X$ is a *Cauchy sequence* if for every $\varepsilon>0$ there is $N\in\mathbb{N}$ with $d(x_m,x_n)<\varepsilon$ for all $m,n\ge N$. The space $X$ is *complete* if every Cauchy
-sequence in $X$ converges (Section 4.3 of {cite}`Engelking1989`; no. 37 of {cite}`Frechet1906`; p. 315 of {cite}`Hausdorff1914`). A set $A\subseteq X$ is *complete* if the subspace $A$ is complete.
+sequence in $X$ converges. A set $A\subseteq X$ is *complete* if the subspace $A$ is complete.
 :::
 
 :::{prf:proposition} Cauchy sequences
@@ -58,7 +58,6 @@ For a pseudometric space $X$ the following are equivalent:
 - (b) every sequence $(x_n)$ in $X$ with $\sum_{n=0}^\infty d(x_n,x_{n+1})<\infty$ converges;
 - (c) every proper filter on $X$ that contains, for every $\varepsilon>0$, a set of diameter less than $\varepsilon$ converges.
 
-The equivalence of (a) and (c) is Chapter 6, Theorem 24, with the footnote to Theorem 23 of {cite}`Kelley1975`.
 :::
 
 :::{prf:proof}
@@ -82,8 +81,7 @@ For a pseudometric space $X$ the following are equivalent:
 - (b) if $F_0\supseteq F_1\supseteq F_2\supseteq\cdots$ are nonempty closed subsets of $X$ and $\operatorname{diam}(F_n)\to0$, then $\bigcap_{n\in\mathbb{N}}F_n\ne\emptyset$;
 - (c) if a set $\mathcal{C}$ of closed subsets of $X$ has the finite intersection property and contains, for every $\varepsilon>0$, a set of diameter less than $\varepsilon$, then $\bigcap\mathcal{C}\ne\emptyset$.
 
-If $X$ is a metric space, the intersections in (b) and (c) have at most one point. For metric spaces the equivalence of (a) and (b) is Theorem 4.3.9 of {cite}`Engelking1989`, and that of (a) and (c) is
-Theorem 4.3.10 of {cite}`Engelking1989`, and for pseudometric spaces it is contained in Chapter 6, Theorems 23 and 24 of {cite}`Kelley1975`; that (a) implies (b) is proved in Theorem I, p. 318 of {cite}`Hausdorff1914`.
+If $X$ is a metric space, the intersections in (b) and (c) have at most one point.
 :::
 
 :::{prf:proof}
@@ -103,8 +101,8 @@ If $x$ and $y$ lie in such an intersection, then $d(x,y)<\varepsilon$ for every 
 
 Let $X$ be a pseudometric space.
 
-1. If $X$ is complete, every closed subset of $X$ is complete (Theorem 4.3.11 of {cite}`Engelking1989`).
-1. If $X$ is a metric space, every complete subset of $X$ is closed (Theorem 4.3.11 of {cite}`Engelking1989`). So a subset of a complete metric space is complete if and only if it is closed.
+1. If $X$ is complete, every closed subset of $X$ is complete.
+1. If $X$ is a metric space, every complete subset of $X$ is closed. So a subset of a complete metric space is complete if and only if it is closed.
 1. The union of finitely many complete subsets of $X$ is complete.
 1. The product of a finite nonempty family $(X_i)_{i\in I}$ of nonempty pseudometric spaces is complete if and only if every $X_i$ is complete.
 
@@ -126,8 +124,7 @@ sequence in the product. It converges, and so does $(y_n)$.
 :::{prf:proposition} Spaces with compact balls are complete
 :label: prop-compact-balls-complete
 
-Let $X$ be a pseudometric space. If there is $r>0$ such that the closed ball $B[x,r]$ is compact for every $x\in X$, then $X$ is complete. In particular proper spaces and compact pseudometric spaces are complete. For compact metric spaces this is
-Theorem 4.3.28 of {cite}`Engelking1989`.
+Let $X$ be a pseudometric space. If there is $r>0$ such that the closed ball $B[x,r]$ is compact for every $x\in X$, then $X$ is complete. In particular proper spaces and compact pseudometric spaces are complete.
 :::
 
 :::{prf:proof}
@@ -139,11 +136,36 @@ converges by {prf:ref}`prop-cauchy-sequences`(2). Compact pseudometric spaces ar
 :label: ex-complete-metric-spaces
 
 1. The spaces $\mathbb{R}^n$ with the Euclidean metric are proper ({prf:ref}`thm-heine-borel`), so they are complete.
-1. The subspaces $\mathbb{Q}$ and $(0,1)$ of $\mathbb{R}$ are not closed, so they are not complete. As $(0,1)$ is homeomorphic to $\mathbb{R}$, completeness is not a property of the topology (Examples 4.3.7 of {cite}`Engelking1989`).
+1. The subspaces $\mathbb{Q}$ and $(0,1)$ of $\mathbb{R}$ are not closed, so they are not complete. As $(0,1)$ is homeomorphic to $\mathbb{R}$, completeness is not a property of the topology.
 1. Let $X$ be a metric space such that for some $\varepsilon>0$ different points have distance at least $\varepsilon$. Then every Cauchy sequence in $X$ is eventually constant, and $X$ is complete. In particular the discrete metric is complete. The metric
    $|x-y|$ on $\{\frac1n:n\ge1\}$ also defines the discrete topology, and it is not complete, because $(\frac1n)$ is a Cauchy sequence without a limit in this set.
 
 :::
+
+% history
+
+The construction of the real numbers from sequences of rational numbers, by Cantor and Méray,
+rests on the condition of Cauchy for the convergence of a sequence (pp. 18–19 of
+{cite}`Engelking1989`). In the thesis of 1906 Fréchet carried this condition over to abstract
+spaces, and distinguished the classes in which it implies convergence (no. 37 of
+{cite}`Frechet1906`); the rational numbers are the example of a class in which it does not (no.
+38 of {cite}`Frechet1906`). Hausdorff introduced the word complete in 1914 for the metric spaces
+in which every Cauchy sequence converges, and showed that every metric space is contained in a
+complete one, by the method of Cantor and Méray (p. 315 of {cite}`Hausdorff1914`). Weil extended
+the notion to uniform spaces in 1937 {cite:p}`Weil1937`.
+
+Cantor proved {prf:ref}`thm-cantor-intersection` for the line, in 1880. For complete metric
+spaces the implication from (a) to (b) was proved by Hausdorff (Theorem I, p. 318 of
+{cite}`Hausdorff1914`). Kuratowski observed in 1930 that the condition also suffices for
+completeness, and proved the equivalence with (c) in a book of 1933
+({cite}`Kuratowski1930Complets`; notes to Section 4.3 of {cite}`Engelking1989`). That compact
+metric spaces are complete, as in {prf:ref}`prop-compact-balls-complete`, was proved by Fréchet
+in 1910 ({cite}`Frechet1910Abstraits`; notes to Section 4.3 of {cite}`Engelking1989`).
+
+The text follows Engelking (Section 4.3 of {cite}`Engelking1989`) for metric spaces, and the
+sixth chapter of Kelley's book {cite:p}`Kelley1975` for pseudometrics and for the description of
+completeness by filters. The equivalence of (a) and (c) in {prf:ref}`thm-complete-criteria` is
+Kelley's Theorem 24.
 
 % formalisation-note
 

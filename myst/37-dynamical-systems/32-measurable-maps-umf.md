@@ -1,22 +1,17 @@
 (sec-measurable-umf)=
 # Universal minimal flows of groups of measurable maps and of measure-space transformations
 
-Groups of measurable maps with convergence in measure, and groups of
-transformations of a standard probability space, are extremely amenable when the
-measure has no atoms ({prf:ref}`thm-giordano-pestov`). In the presence of atoms,
-the atomless part contributes an extremely amenable factor, which can be divided
-out ({prf:ref}`prop-ea-normal`), and the atoms contribute compact coordinates
-and permutations, which make the universal minimal flow explicit. This entry
-computes it for groups of measurable maps and sections ([](#sec-pw-measure)),
-for groups of smooth maps with mixed sampling topologies
-([](#sec-mixed-sampling-umf)), for the automorphism groups of a standard
-probability space and the isometry groups of its $L^p$-spaces
-([](#sec-measure-aut-umf)), and for full groups of measured equivalence
-relations ([](#sec-full-groups-umf)). The results are from a preprint of
-Lupini posted on Zenodo {cite}`LupiniPointwise2026`, which has not been refereed.
-Groups of continuous maps with the pointwise topology are treated in
-[](#sec-maps-transformations), and wreath products in
-[](#sec-wreath-umf).
+Groups of measurable maps with convergence in measure, and groups of transformations of a
+standard probability space, are extremely amenable when the measure has no atoms
+({prf:ref}`thm-giordano-pestov`). In the presence of atoms, the atomless part contributes an
+extremely amenable factor, which can be divided out ({prf:ref}`prop-ea-normal`), and the atoms
+contribute compact coordinates and permutations, which make the universal minimal flow explicit.
+This entry computes it for groups of measurable maps and sections ([](#sec-pw-measure)), for
+groups of smooth maps with mixed sampling topologies ([](#sec-mixed-sampling-umf)), for the
+automorphism groups of a standard probability space and the isometry groups of its $L^p$-spaces
+([](#sec-measure-aut-umf)), and for full groups of measured equivalence relations
+([](#sec-full-groups-umf)). Groups of continuous maps with the pointwise topology are treated in
+[](#sec-maps-transformations), and wreath products in [](#sec-wreath-umf).
 
 (sec-pw-measure)=
 ## Groups of measurable maps
@@ -29,7 +24,7 @@ $$
 
 be its at most countable set of atomic points.
 
-:::{prf:proposition} Proposition 3.1 of {cite}`LupiniPointwise2026`
+:::{prf:proposition}
 :label: prop-pw-l0-umf
 
 For every compact metrizable group $K$, with $L^0(Y,\mu;K)$ carrying
@@ -59,10 +54,10 @@ $$
 \sum_{a\in A_\mu}\mu(\{a\})d_K(k_a,\ell_a),
 $$
 
-which induces the product topology. For the compact target used here, extreme amenability of the atomless
-$L^0$-group is already (Theorem 2.20 of {cite}`GiordanoPestov2007`); the circle case appears
-in Theorems 1.2–1.3 of {cite}`Glasner1998`. Pestov and Schneider prove the more
-general amenable-target theorem (Theorem 1.1 of {cite}`PestovSchneider2017`). If $\mu(Y_{\mathrm c})>0$, normalise the
+which induces the product topology. For an atomless measure, the
+$L^0$-group is extremely amenable, for $K$ and more generally for every topological
+group that is amenable; this is given here without
+proof. If $\mu(Y_{\mathrm c})>0$, normalise the
 restriction of $\mu$ to $Y_{\mathrm c}$, which does not change the
 convergence-in-measure topology; the resulting standard atomless probability
 space is isomorphic modulo null sets to the standard model. If
@@ -78,7 +73,7 @@ $Y=\bigsqcup_jY_j$ and compact metrizable groups $H_j$ such that
 $\mathcal H|_{Y_j}$ is Borel-isomorphic, as a group bundle, to
 $Y_j\times H_j$.
 
-:::{prf:theorem} Theorem 3.2 of {cite}`LupiniPointwise2026`
+:::{prf:theorem}
 :label: thm-pw-measurable-bundle-umf
 
 Let $(Y,\mu)$ be a standard probability space and let
@@ -101,14 +96,14 @@ displayed compact product. Its kernel is the measurable-section group over
 $Y\setminus A_\mu$. After applying the countable trivializing partition,
 this kernel is a product of groups of the form
 $L^0(Y_j\setminus A_\mu,\mu;H_j)$. Each nontrivial factor is extremely
-amenable by Theorem 1.1 of {cite}`PestovSchneider2017`, and products of extremely amenable
+amenable by {prf:ref}`prop-pw-l0-umf`, and products of extremely amenable
 groups are extremely amenable. Here convergence in measure gives the product
 topology on the partitioned group: after finitely many pieces the remaining
 total measure is arbitrarily small. {prf:ref}`prop-ea-normal` now
 identifies the universal minimal flow with the compact quotient.
 :::
 
-:::{prf:corollary} Corollary 3.3 of {cite}`LupiniPointwise2026`
+:::{prf:corollary}
 :label: cor-pw-measurable-gauge-umf
 
 Let $Y$ be a compact manifold with a regular Borel probability measure
@@ -137,12 +132,19 @@ shows that $\operatorname{Ad}(P)$ is countably trivializable. Apply
 {prf:ref}`thm-pw-measurable-bundle-umf`.
 :::
 
-:::{prf:corollary} Corollary 3.4 of {cite}`LupiniPointwise2026`
+The next corollary concerns groups attached to a compact Lie group $K$ and a class of regularity
+that contains the smooth maps. A path group consists of the paths in $K$ whose pair of endpoints
+lies in a closed subgroup of $K\times K$; among them are the loop groups and the loop groups
+twisted by an automorphism of $K$. A finite endpoint pullback consists of finite families of
+paths, together with an auxiliary coordinate in a compact group, subject to a closed relation
+between this coordinate and the endpoints. A one-dimensional gauge group consists of the gauge
+transformations of a principal $K$-bundle over a one-dimensional manifold.
+
+:::{prf:corollary}
 :label: cor-pw-measure-topology-umf
 
-Suppose that $K$ is connected. Equip any of the path, loop, twisted loop, finite
-endpoint-pullback or one-dimensional gauge groups of
-Section 2.1 of {cite}`LupiniPointwise2026` with the
+Suppose that $K$ is connected. Equip any of these path, loop, twisted loop, finite
+endpoint-pullback or one-dimensional gauge groups with the
 coarser topology induced solely by convergence of its map or section
 coordinate in normalised volume measure. If this topology does not separate
 auxiliary coordinates of a pullback, take its Hausdorff quotient. Then the
@@ -166,7 +168,7 @@ derivative-matching, twisting, and framing conditions can be repaired on
 neighbourhoods whose measures tend to zero. Thus the completion is an
 atomless $L^0$-group, which is extremely amenable by
 {prf:ref}`prop-pw-l0-umf`. Universal minimal flows are unchanged on
-passing to a dense completion by Fact 2.3 of {cite}`BassoZucker2021`.
+passing to a dense completion.
 :::
 
 Only the map or section coordinate enters this corollary. For example, in an
@@ -193,8 +195,7 @@ $$
 
 For a finite endpoint pullback with convergence in Lebesgue measure, the
 completion has an extremely amenable normal $L^0(I,K_0)$-kernel and compact
-quotient $C_L$, and hence its universal minimal flow is $C_L$. By
-Fact 2.3 of {cite}`BassoZucker2021`, the original dense endpoint pullback has the same
+quotient $C_L$, and hence its universal minimal flow is $C_L$. The original dense endpoint pullback has the same
 universal minimal flow. Thus unbased paths and ordinary loops give $C$,
 based groups give a point, and an $\alpha$-twisted loop group gives
 $\operatorname{Fix}(\pi_0(\alpha))$.
@@ -218,7 +219,7 @@ $$
 
 Full support makes this homomorphism injective.
 
-:::{prf:theorem} Theorem 3.6 of {cite}`LupiniPointwise2026`
+:::{prf:theorem}
 :label: thm-pw-mixed-sampling-umf
 
 For every $D\subseteq X$,
@@ -249,7 +250,7 @@ $$
 L^0(X,\mu;K)\times K^D.
 $$
 
-The first factor is extremely amenable by Theorem 1.1 of {cite}`PestovSchneider2017`; it is a
+The first factor is extremely amenable by {prf:ref}`prop-pw-l0-umf`; it is a
 closed normal subgroup and the quotient is the compact group $K^D$.
 {prf:ref}`prop-ea-normal` gives the formula.
 :::
@@ -269,7 +270,7 @@ and write $G_{\mu,D}(K)$ for its image with the subspace topology.
 Equivalently, this is the Hausdorff quotient of $\mathcal M(Y,K)$ by maps
 which equal the identity almost everywhere and at every point of $D$.
 
-:::{prf:theorem} Theorem 3.7 of {cite}`LupiniPointwise2026`
+:::{prf:theorem}
 :label: thm-pw-sampled-measurable-umf
 
 Let $(Y,\mu)$ be a standard probability space, let $K$ be a compact
@@ -303,7 +304,7 @@ coordinates in $D$; changing the representative at the non-atomic points
 among them does not alter its $L^0$-class, while compatibility at the atomic
 points is already part of the definition of the closed subgroup.
 
-By Theorem 1.1 of {cite}`PestovSchneider2017`, the first factor is extremely amenable. Projection
+By {prf:ref}`prop-pw-l0-umf`, the first factor is extremely amenable. Projection
 onto $K^{A_\mu\cup D}$ therefore has an extremely amenable kernel and compact
 quotient. {prf:ref}`prop-ea-normal`, together with invariance under
 two-sided completion, proves the formula.
@@ -342,10 +343,10 @@ $$
 $$
 
 in the strong operator topology of $L^p(Y,\mu)$, for one (and hence every)
-$1\leq p<\infty$; see Section 6.2 of {cite}`GiordanoPestov2007`. The same convention applies to
+$1\leq p<\infty$. The same convention applies to
 vector-valued quasi-regular representations.
 
-:::{prf:theorem} Theorem 3.8 of {cite}`LupiniPointwise2026`
+:::{prf:theorem}
 :label: thm-lupini-aut-measure
 
 Let $(Y,\mu)$ be a standard probability space, let $A_\mu$ be its at most
@@ -392,14 +393,12 @@ The product topology on the atomic coordinates is the induced weak topology:
 control of finitely many positive-mass atoms gives a basic coordinate
 condition, and the remaining atomic mass can be made arbitrarily small.
 
-Giordano and Pestov prove that both nonatomic factors above are extremely
-amenable, already in Theorems 2.1 and 2.4 of {cite}`GiordanoPestov2002`; see also the fuller
-proofs in Theorem 4.2 and Theorem 6.1 of {cite}`GiordanoPestov2007`. The remaining factor in the
+Both nonatomic factors above are extremely
+amenable; this is given here without proof, compare {prf:ref}`thm-giordano-pestov` for the first. The remaining factor in the
 first decomposition is compact, which proves
-{eq}`eq-pw-measure-preserving-aut-umf`. If $A_\mu$ is countably infinite,
-Glasner and Weiss compute
+{eq}`eq-pw-measure-preserving-aut-umf`. If $A_\mu$ is countably infinite, then
 $M(\operatorname{Sym}(A_\mu))=\operatorname{LO}(A_\mu)$
-{cite}`GlasnerWeiss2002`. For finite $A_\mu$, the permutation action on its linear orders
+by {prf:ref}`thm-glasner-weiss`. For finite $A_\mu$, the permutation action on its linear orders
 is simply transitive, so it is the compact group's own universal minimal flow.
 {prf:ref}`prop-ea-normal` proves
 {eq}`eq-pw-nonsingular-aut-umf` in every case.
@@ -422,7 +421,7 @@ $$
 \mathbb S_{\mathbb R}=\{-1,1\}.
 $$
 
-:::{prf:theorem} Theorem 4.10 of {cite}`LupiniPointwise2026`
+:::{prf:theorem}
 :label: thm-lupini-lp
 
 Let $(Y,\mu)$ be a standard probability space with set of atoms $A_\mu$, let
@@ -439,8 +438,7 @@ atoms.
 :::
 
 :::{prf:proof}
-The Banach–Lamperti description, in the topological form used in
-Section 6.2 of {cite}`GiordanoPestov2007`, preserves the atomic and nonatomic bands and gives
+The Banach–Lamperti description of the isometries preserves the atomic and nonatomic bands and gives
 
 $$
 \operatorname{Iso}(L^p(Y,\mu;\mathbb F))
@@ -450,14 +448,14 @@ $$
 $$
 
 Here $E_{\mathrm c}$ is the isometry group of the nonatomic summand and is
-extremely amenable by Theorem 6.6 of {cite}`GiordanoPestov2007`. On the atomic summand, after
+extremely amenable by {prf:ref}`thm-giordano-pestov`. On the atomic summand, after
 normalising the characteristic function of every atom, the strong operator
 topology is the product topology on the scalar coordinates together with
 pointwise convergence on the permutation coordinate.
 
 The group $\mathbb S_{\mathbb F}^{A_\mu}$ is compact and normal. The
 semidirect-product formula for universal minimal flows with a compact normal
-factor (Proposition 6.1 of {cite}`KechrisSokic2012`), together with {prf:ref}`thm-lupini-aut-measure`,
+factor, together with {prf:ref}`thm-lupini-aut-measure`,
 identifies the phase space with
 $\mathbb S_{\mathbb F}^{A_\mu}\times\operatorname{LO}(A_\mu)$ and supplies
 the stated skew action. The extremely amenable direct factor does not change
@@ -467,9 +465,8 @@ the universal minimal flow by {prf:ref}`prop-ea-normal`.
 :::{prf:remark}
 :label: rem-lupini-lp
 
-For purely atomic $\mu$ the formula was stated by Pestov
-(Theorem 4.13 and Remark 4.14 of {cite}`PestovRemarks2002`); {prf:ref}`thm-lupini-lp` combines it
-with the theorem of Giordano and Pestov for the atomless part.
+{prf:ref}`thm-lupini-lp` combines the formula for purely atomic $\mu$
+with the extreme amenability of the isometry group of the atomless part.
 :::
 
 (sec-full-groups-umf)=
@@ -492,7 +489,7 @@ $$
 be the countable family of $\mathcal R$-classes contained in the atomic
 part. We regard $\operatorname{LO}(C)$ as a singleton when $|C|\leq1$.
 
-:::{prf:theorem} Theorem 4.7 of {cite}`LupiniPointwise2026`
+:::{prf:theorem}
 :label: thm-pw-full-group-atomic-umf
 
 Assume that $[\mathcal R_{\mathrm c}]$, with the uniform topology, is
@@ -540,25 +537,58 @@ $$
 is extremely amenable by the Ramsey theorem and closure of extreme amenability
 under products. It is co-precompact in $H$, the completion of $H/H^*$ is
 $\prod_C\operatorname{LO}(C)$, and the resulting action is minimal. The
-co-precompact-subgroup description of universal minimal flows
-(Theorem 1.1 of {cite}`BYMT2017`) therefore gives
+co-precompact-subgroup description of universal minimal flows therefore gives
 
 $$
  M(H)=\prod_C\operatorname{LO}(C);
 $$
 
-equivalently, this is the coordinatewise product of the Glasner–Weiss
-calculation {cite}`GlasnerWeiss2002`. The extremely amenable first direct factor does not
+equivalently, this is the coordinatewise product of the flows of
+{prf:ref}`thm-glasner-weiss`. The extremely amenable first direct factor does not
 change the universal minimal flow by {prf:ref}`prop-ea-normal`.
 
 If $\mathcal R$ is measure preserving, atoms in the same class have equal
 mass. Such a class is finite, and the action of $\operatorname{Sym}(C)$ on
-$\operatorname{LO}(C)$ is simply transitive. Finally, Giordano and Pestov
-prove the asserted extreme amenability when $\mathcal R_{\mathrm c}$ is
-ergodic and amenable (Theorem 5.7 of {cite}`GiordanoPestov2007`).
+$\operatorname{LO}(C)$ is simply transitive. Finally, the asserted extreme amenability when $\mathcal R_{\mathrm c}$ is
+ergodic and amenable is part of
+{prf:ref}`thm-giordano-pestov`.
 :::
 
 The extreme amenability of the full group of the atomless part, assumed in
-{prf:ref}`thm-pw-full-group-atomic-umf`, holds in the cases treated by Giordano
-and Pestov; retaining the atoms exposes the order flows of the individual atomic
-equivalence classes.
+{prf:ref}`thm-pw-full-group-atomic-umf`, holds when the equivalence relation there is amenable
+({prf:ref}`thm-giordano-pestov`); retaining the atoms exposes the order flows of the individual
+atomic equivalence classes.
+
+% history
+
+In the notation of {prf:ref}`prop-pw-l0-umf`, the extreme amenability of the group of measurable
+maps from the unit interval to the circle was proved by Glasner, whose proof appeared in 1998
+(Theorems 1.2–1.3 of {cite}`Glasner1998`), and independently by Furstenberg and Weiss, who did
+not publish it. Giordano and Pestov credit them also with the case of compact target groups. For
+target groups that are locally compact and amenable the result is Pestov's of 2002
+{cite:p}`Pestov2002`, and a proof is sketched by Giordano and Pestov (Theorem 2.20 of
+{cite}`GiordanoPestov2007`), who asked whether local compactness is needed. Pestov and Schneider
+showed in 2017 that it is not (Theorem 1.1 of {cite}`PestovSchneider2017`), and the proofs in
+[](#sec-measurable-umf) use their theorem.
+
+The groups of automorphisms of an atomless measure space, preserving the measure or only its
+null sets, were shown to be extremely amenable by Giordano and Pestov in 2002 (Theorems 2.1 and
+2.4 of {cite}`GiordanoPestov2002`), with fuller proofs in 2007 (Theorems 4.2 and 6.1 of
+{cite}`GiordanoPestov2007`). The second paper also treats the full groups of ergodic amenable
+equivalence relations (Theorem 5.7 of {cite}`GiordanoPestov2007`) and the isometry groups of
+atomless $L^p$-spaces (Section 6.2 and Theorem 6.6 of {cite}`GiordanoPestov2007`). The
+description of the isometries of $L^p$ was stated by Banach {cite:p}`Banach1932`; according to
+Giordano and Pestov, the first available proof, of a more general result, is Lamperti's of 1958
+{cite:p}`Lamperti1958`. For purely atomic measures the formula of {prf:ref}`thm-lupini-lp` was
+stated by Pestov (Theorem 4.13 and Remark 4.14 of {cite}`PestovRemarks2002`). The contribution
+of the atoms to the other formulas rests on the theorem of Glasner and Weiss on the infinite
+symmetric group {cite:p}`GlasnerWeiss2002`.
+
+The formulas that keep the atoms, and the results on topologies that combine convergence in
+measure with evaluation at points, are taken from a preprint of Lupini of 2026, which has not
+been refereed {cite:p}`LupiniPointwise2026`. Its proofs use the formula of Kechris and Sokić for
+semidirect products with a compact normal subgroup (Proposition 6.1 of
+{cite}`KechrisSokic2012`), the theorem of Ben Yaacov, Melleray and Tsankov on metrizable
+universal minimal flows (Theorem 1.1 of {cite}`BYMT2017`), and the invariance of the universal
+minimal flow under dense completions, in the form given by Basso and Zucker (Fact 2.3 of
+{cite}`BassoZucker2021`).

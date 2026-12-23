@@ -1,38 +1,32 @@
 (sec-well-founded-relations)=
 # Well-founded relations and confluence
 
-A relation is well-founded if every nonempty set has a minimal element for it.
-This is what is needed to prove a property of all points by induction, from the
-points below a given one, and to define a function by recursion in the same way. It
-is also what is needed to show that a process of successive steps must stop. The
-entry defines well-founded relations ({prf:ref}`def-well-founded-relation`)
-and the accessible points of an arbitrary relation
-({prf:ref}`def-accessible-point`), and shows that a relation is well-founded
-if and only if it has no infinite descending sequence
-({prf:ref}`prop-accessible-points`). It proves the principles of induction
-and recursion ({prf:ref}`thm-well-founded-induction`), gives the constructions
-that preserve well-foundedness ({prf:ref}`prop-well-founded-constructions`
-and {prf:ref}`lem-transitive-closure-well-founded`), and treats the special case
-of the well-orderings ({prf:ref}`prop-comparable-well-founded`
-and {prf:ref}`prop-increasing-well-ordered`). Every point of a well-founded relation has a
-rank, which is an ordinal ({prf:ref}`def-rank-function-relation`,
-{prf:ref}`thm-rank-function-properties`,
-{prf:ref}`cor-ordinal-valued-well-founded` and
-{prf:ref}`ex-rank-divisibility`). The second half of the entry concerns the
-reflexive, transitive and equivalence closures of a relation
-({prf:ref}`def-relation-closures` and
-{prf:ref}`prop-relation-closures`) and the relations of reduction, where the
-question is whether two reductions that start at the same point can be brought
-together again ({prf:ref}`def-confluent-relation` and
-{prf:ref}`prop-confluence-conversion`). Two criteria answer it: the local
-condition of {prf:ref}`thm-church-rosser`, and the lemma of Newman for reductions
-that terminate ({prf:ref}`lem-newman-diamond`); {prf:ref}`ex-locally-confluent`
-shows that termination is needed in the second. The last theorem,
-{prf:ref}`thm-hydra`, says that a finite multiset of points can be reduced only
-finitely often when a step replaces one point by finitely many smaller ones
-({prf:ref}`def-multiset-move`), and {prf:ref}`cor-multiset-ordering`
-deduces that the multiset ordering is well-founded. {prf:ref}`rem-hydra-game`
-compares the theorem with the game of Hercules and the Hydra.
+A relation is well-founded if every nonempty set has a minimal element for it. This is what is
+needed to prove a property of all points by induction, from the points below a given one, and to
+define a function by recursion in the same way. It is also what is needed to show that a process
+of successive steps must stop. The entry defines well-founded relations
+({prf:ref}`def-well-founded-relation`) and the accessible points of an arbitrary relation
+({prf:ref}`def-accessible-point`), and shows that a relation is well-founded if and only if it
+has no infinite descending sequence ({prf:ref}`prop-accessible-points`). It proves the
+principles of induction and recursion ({prf:ref}`thm-well-founded-induction`), gives the
+constructions that preserve well-foundedness ({prf:ref}`prop-well-founded-constructions` and
+{prf:ref}`lem-transitive-closure-well-founded`), and treats the special case of the
+well-orderings ({prf:ref}`prop-comparable-well-founded` and
+{prf:ref}`prop-increasing-well-ordered`). Every point of a well-founded relation has a rank,
+which is an ordinal ({prf:ref}`def-rank-function-relation`,
+{prf:ref}`thm-rank-function-properties`, {prf:ref}`cor-ordinal-valued-well-founded` and
+{prf:ref}`ex-rank-divisibility`). The second half of the entry concerns the reflexive,
+transitive and equivalence closures of a relation ({prf:ref}`def-relation-closures` and
+{prf:ref}`prop-relation-closures`) and the relations of reduction, where the question is whether
+two reductions that start at the same point can be brought together again
+({prf:ref}`def-confluent-relation` and {prf:ref}`prop-confluence-conversion`). Two criteria
+answer it: the local condition of {prf:ref}`thm-church-rosser`, and Newman's lemma for
+reductions that terminate ({prf:ref}`lem-newman-diamond`); {prf:ref}`ex-locally-confluent` shows
+that termination is needed in the second. The last theorem, {prf:ref}`thm-hydra`, says that a
+finite multiset of points can be reduced only finitely often when a step replaces one point by
+finitely many smaller ones ({prf:ref}`def-multiset-move`), and {prf:ref}`cor-multiset-ordering`
+deduces that the multiset ordering is well-founded. {prf:ref}`rem-hydra-game` compares the
+theorem with the game of Hercules and the Hydra.
 
 A *relation* on a set $X$ is a subset $R$ of $X\times X$, and $x\mathrel{R}y$
 means $(x,y)\in R$. The *converse* of $R$ is the relation
@@ -49,7 +43,7 @@ $y$”. The supremum of a set of ordinals is as in
 Let $R$ be a relation on a set $X$ and $S\subseteq X$. A point $m\in S$ is an
 *$R$-minimal element* of $S$ if there is no $x\in S$ with $x\mathrel{R}m$. The
 relation $R$ is *well-founded* if every nonempty subset of $X$ has an
-$R$-minimal element (p. 25 of {cite}`Jech2003`).
+$R$-minimal element.
 :::
 
 :::{prf:definition} Accessible point
@@ -117,9 +111,8 @@ $S$ by (1), and $x\in A$. So $A$ is $R$-inductive and contains every point that 
 accessible for $R$.
 :::
 
-The equivalence of well-foundedness with the absence of descending sequences is
-Lemma 5.5(ii) of {cite}`Jech2003`; one direction uses the axiom of choice, in the form
-of the principle of dependent choices.
+One direction of the equivalence of well-foundedness with the absence of descending sequences
+uses the axiom of choice, in the form of the principle of dependent choices.
 
 :::{prf:theorem} Induction and recursion
 :label: thm-well-founded-induction
@@ -172,7 +165,7 @@ $f$ required.
 :::
 
 Both parts hold, with the same proofs, when $X$ is a proper class and the predecessors
-of every point form a set (Theorems 6.10 and 6.11 of {cite}`Jech2003`). The existence of the
+of every point form a set. The existence of the
 set of all $h_x$ in the proof of (2) rests on the axiom of replacement.
 
 :::{prf:proposition} Constructions
@@ -261,7 +254,7 @@ Let $(X,<)$ be a well-ordered set. A map $f$ from $X$ to a partially ordered set
 :::
 
 :::{prf:proof}
-(1) We show that $x\leq f(x)$ for every $x\in X$ (Lemma 2.4 of {cite}`Jech2003`). Otherwise
+(1) We show that $x\leq f(x)$ for every $x\in X$. Otherwise
 the set $\{x\in X:f(x)<x\}$ has a least element $m$. From $f(m)<m$ one gets
 $f(f(m))<f(m)$, so $f(m)$ is an element of this set below $m$, a contradiction. Suppose
 that $X$ has no largest element, let $a\in X$ and choose $b\in X$ with $a<b$. Since
@@ -278,16 +271,16 @@ gets $f(a)<g(a)$, a contradiction.
 
 Let $R$ be a well-founded relation on a set $X$. The *rank function* of $R$ is the
 unique function $\rho_R$ from $X$ to the ordinals with
+
 $$
-\rho_R(x)=\sup\{\rho_R(y)+1:y\in X,\ y\mathrel{R}x\}\quad\text{for every }x\in X
+\rho_R(x)=\sup\{\rho_R(y)+1:y\in X,\ y\mathrel{R}x\}\quad\text{for every }x\in X.
 $$
-(Theorem 2.27 of {cite}`Jech2003`). It exists and is unique by
-{prf:ref}`thm-well-founded-induction`(2), applied to the rule $G$ for which $G(x,g)$
-is the supremum of the ordinals $g(y)+1$ if all values of $g$ are ordinals, and $0$
-otherwise; the values of the function that this rule defines are ordinals. The ordinal
-$\rho_R(x)$ is the *rank* of $x$. Thus the rank of $x$ is the least ordinal larger
-than the ranks of all predecessors of $x$, and the points of rank $0$ are those without
-predecessors.
+
+It exists and is unique by {prf:ref}`thm-well-founded-induction`(2), applied to the rule $G$ for
+which $G(x,g)$ is the supremum of the ordinals $g(y)+1$ if all values of $g$ are ordinals, and
+$0$ otherwise; the values of the function that this rule defines are ordinals. The ordinal
+$\rho_R(x)$ is the *rank* of $x$. Thus the rank of $x$ is the least ordinal larger than the
+ranks of all predecessors of $x$, and the points of rank $0$ are those without predecessors.
 :::
 
 :::{prf:theorem} Properties of the rank
@@ -321,8 +314,7 @@ larger than all its elements, so $\tau(x)=\sup\{\tau(y)+1:y<x\}$. As $\rho_R$ is
 function with this property, $\tau=\rho_R$.
 :::
 
-The ordinal formed by the values of $\rho_R$ is the *height* of $R$
-(Theorem 2.27 of {cite}`Jech2003`).
+The ordinal formed by the values of $\rho_R$ is the *height* of $R$.
 
 :::{prf:corollary} Ordinal-valued functions
 :label: cor-ordinal-valued-well-founded
@@ -335,7 +327,6 @@ Let $R$ be a relation on a set $X$.
 1. If $R$ is well-founded and $\sigma$ is a function as in (1), then
    $\rho_R(x)\leq\sigma(x)$ for every $x\in X$.
 
-Both parts are stated in Appendix B, p. 352 of {cite}`Kechris1995`.
 :::
 
 :::{prf:proof}
@@ -459,7 +450,7 @@ $(z_m,\dots,z_n)$ is a chain from $y$ to $z$.
 :label: lem-transitive-closure-well-founded
 
 Let $R$ be a relation on a set $X$. The relation $R$ is well-founded if and only if its
-transitive closure $R^{+}$ is well-founded (Lemma 2.1, p. 17 of {cite}`Wirth2004`). If $R$ is well-founded, then there is no
+transitive closure $R^{+}$ is well-founded. If $R$ is well-founded, then there is no
 $x\in X$ with $x\mathrel{R^{+}}x$; in particular, there are no $x,y,z\in X$ with
 $x\mathrel{R}x$, or with $x\mathrel{R}y$ and $y\mathrel{R}x$, or with $x\mathrel{R}y$,
 $y\mathrel{R}z$ and $z\mathrel{R}x$.
@@ -500,11 +491,9 @@ $\leftrightarrow^{*}$ be its reflexive, reflexive transitive and equivalence clo
    $(a_n)_{n\in\mathbb{N}}$ in $X$ with $a_n\to a_{n+1}$ for every $n\in\mathbb{N}$. A
    point $a\in X$ is a *normal form* if there is no $b\in X$ with $a\to b$.
 
-The first four are the notions of
-Definitions 5.2, 5.3 and 5.12 of {cite}`DershowitzPlaisted2001`.
 :::
 
-In Section 13.2 of {cite}`Avigad2023` confluence itself is also called the Church–Rosser
+Elsewhere confluence itself is also called the Church–Rosser
 property. The next proposition shows that the two properties are equivalent.
 
 :::{prf:proposition} Confluence and conversion
@@ -517,7 +506,6 @@ Let $\to$ be a relation on a set $X$. The following are equivalent.
 1. Two points $b,c\in X$ are joinable if and only if $b\leftrightarrow^{*}c$.
 1. The relation $\to$ has the Church–Rosser property.
 
-The equivalence of (1) and (4) is Theorem 5.4 of {cite}`DershowitzPlaisted2001`.
 :::
 
 :::{prf:proof}
@@ -543,8 +531,7 @@ $c$ are joinable.
 If $\to$ is confluent, then two normal forms $b$ and $c$ with $b\leftrightarrow^{*}c$ are
 equal, since a normal form reduces only to itself. If $\to$ is also terminating, then every
 point reduces to exactly one normal form, and two points are related by
-$\leftrightarrow^{*}$ if and only if they have the same normal form (compare
-Proposition 13.2.2 of {cite}`Avigad2023`).
+$\leftrightarrow^{*}$ if and only if they have the same normal form.
 
 :::{prf:theorem} A criterion for the Church–Rosser property
 :label: thm-church-rosser
@@ -571,15 +558,10 @@ $b'\to^{*}e$ and $c\to^{*}e$. By the first part, applied to $b'\to b$ and $b'\to
 there is $d$ with $b\to^{*}d$ and $e\to^{=}d$. Hence $c\to^{*}e\to^{*}d$.
 :::
 
-The special case in which $b\to^{=}d$ and $c\to^{=}d$ is
-Theorem 5.8 of {cite}`DershowitzPlaisted2001`, which is attributed there to Newman.
-
 :::{prf:lemma} Newman's lemma
 :label: lem-newman-diamond
 
-A terminating relation on a set is confluent if and only if it is locally confluent. This
-is Lemma 5.13 of {cite}`DershowitzPlaisted2001`, attributed there to Newman, and
-Lemma 13.3.1 of {cite}`Avigad2023`.
+A terminating relation on a set is confluent if and only if it is locally confluent.
 :::
 
 :::{prf:proof}
@@ -641,8 +623,6 @@ Let $R$ be a relation on a set $X$.
    in which each $s_{n+1}$ arises from $s_n$ by replacing one occurrence of a point by
    finitely many of its predecessors.
 
-For a strict partial order $R$, (2) is contained in
-Theorem 4.10 of {cite}`DershowitzPlaisted2001`, a theorem of Dershowitz and Manna.
 :::
 
 :::{prf:proof}
@@ -696,9 +676,11 @@ that for every $b\in w$ there is $a\in v$ with $b<a$.
 multisets as in the definition of $\ll$. For $f,g\in\mathcal{M}(X)$ let
 $f\wedge g$ be the pointwise minimum of $f$ and $g$, and $f\setminus g$ the pointwise
 maximum of $f-g$ and $0$; so $(f\wedge g)+(f\setminus g)=f$. Put
+
 $$
 u=u_1\wedge u_2,\qquad w=w_1+(w_2\setminus v_1),\qquad v=v_2+(v_1\setminus w_2).
 $$
+
 Since $u_1-u_2=w_2-v_1$, we have $w_2\setminus v_1=u_1\setminus u_2$ and
 $v_1\setminus w_2=u_2\setminus u_1$. So $u+w=w_1+u_1=r$ and $u+v=v_2+u_2=q$, and
 $v\neq0$, as $v_2\neq0$. Let $b\in w$. If $b\in w_2\setminus v_1$, then $b\in w_2$ and
@@ -711,9 +693,11 @@ $r\ll q$.
 $v=[a_1]+\dots+[a_k]$ with $k\geq1$. Assigning to every element of $w$, counted with
 multiplicity, an index $i$ such that the element is smaller than $a_i$, we can write
 $w=t_1+\dots+t_k$ with $b<a_i$ for every $b\in t_i$. For $0\leq i\leq k$ let
+
 $$
 s_i=u+t_1+\dots+t_i+[a_{i+1}]+\dots+[a_k].
 $$
+
 Then $s_0=s$, $s_k=s'$, and $s_i+[a_i]=s_{i-1}+t_i$ for $1\leq i\leq k$, so $s_i$ arises
 from $s_{i-1}$ by replacing one occurrence of $a_i$ by the elements of $t_i$. Hence $s'$
 is related to $s$ by the transitive closure of the relation $\prec_{R}$ of
@@ -723,15 +707,13 @@ well-founded. So is $\ll$, which is contained in it, by
 {prf:ref}`prop-well-founded-constructions`(1).
 :::
 
-Part (2) is one direction of a theorem of Dershowitz and Manna
-(Theorem 4.10 of {cite}`DershowitzPlaisted2001`). The other direction holds as well: if $<$
-has an infinite descending sequence $x_0>x_1>\dots$, then
-$[x_0]\gg[x_1]\gg\dots$ is one for $\ll$.
+The converse of (2) holds as well: if $<$ has an infinite descending sequence $x_0>x_1>\dots$,
+then $[x_0]\gg[x_1]\gg\dots$ is one for $\ll$.
 
 :::{prf:remark} Hercules and the Hydra
 :label: rem-hydra-game
 
-In the game of Hercules and the Hydra (Example 1.1 of {cite}`DershowitzPlaisted2001`) the
+In the game of Hercules and the Hydra the
 positions are finite trees. Hercules cuts off a head, and the Hydra grows finitely many
 copies of a part of what is left. {prf:ref}`thm-hydra` concerns a flat form of the
 game. A position is a finite multiset of heads, which are points of a set with a
@@ -741,24 +723,61 @@ rank $0$, the number of moves is the number of heads. As soon as a head $a$ of p
 rank is present, the numbers of moves in the possible plays are unbounded, since $a$ can
 be replaced by any number of copies of a predecessor. The game on trees is not covered
 by {prf:ref}`thm-hydra`; its termination can be proved with an ordering of terms that
-is built from the multiset ordering (p. 555 of {cite}`DershowitzPlaisted2001`), and it is not
-formalised in Mathlib.
+is built from the multiset ordering.
 :::
+
+% history
+
+Well-foundedness was first studied for the membership relation between sets. The rank of a set
+appears in a paper of Mirimanoff on the antinomies of set theory from 1917
+{cite:p}`Mirimanoff1917`. The axiom of regularity, by which the membership relation is
+well-founded, was introduced by von Neumann in 1925 {cite:p}`vonNeumann1925`. Zermelo included
+it in the system of axioms of 1930 in order to exclude sets that begin an infinite descending
+sequence $m\ni m_1\ni m_2\ni\cdots$, and divided the universe of sets into layers numbered by
+ordinals {cite:p}`Zermelo1930`. The principles of induction and recursion for an arbitrary
+well-founded relation were formulated by Montague in 1955 (p. 71 of {cite}`Jech2003`). Proofs
+for relations on a proper class are in Theorems 6.10 and 6.11 of {cite}`Jech2003`. The principle
+of dependent choices, on which {prf:ref}`prop-accessible-points` depends, goes back to Bernays
+{cite:p}`Bernays1942`.
+
+The study of confluence began in logic. In 1936 Church and Rosser proved, for the calculus of
+lambda conversion, that two expressions which can be converted into each other can be reduced to
+a common one {cite:p}`ChurchRosser1936`. In a paper of 1942 Newman treated theories in which
+equivalence is defined by combinatorial moves, without reference to a particular calculus
+{cite:p}`Newman1942`. It contains {prf:ref}`lem-newman-diamond` and the special case of
+{prf:ref}`thm-church-rosser` in which $b\to^{=}d$ and $c\to^{=}d$ (Theorem 5.8 and Lemma 5.13 of
+{cite}`DershowitzPlaisted2001`). Huet showed in 1980 that a slightly weaker hypothesis than that
+of the special case suffices, in a study of confluence for the rewriting of terms
+{cite:p}`Huet1980`.
+
+The multiset ordering was introduced by Dershowitz and Manna in 1979 as a means to prove that
+programs terminate. They showed that it is well-founded if and only if the given ordering is
+{cite:p}`DershowitzManna1979`. The game of Hercules and the Hydra is due to Kirby and Paris, who
+proved in 1982 that Hercules always wins and that this cannot be proved in Peano arithmetic
+{cite:p}`KirbyParis1982`.
+
+For well-founded relations and the rank the text follows Jech's book (p. 25, Lemma 2.4 and
+Theorem 2.27 of {cite}`Jech2003`); see also Appendix B, p. 352 of {cite}`Kechris1995` and Lemma
+2.1, p. 17 of {cite}`Wirth2004` for the transitive closure. The notions of
+{prf:ref}`def-confluent-relation` are those of Dershowitz and Plaisted (Definitions 5.2, 5.3 and
+5.12 of {cite}`DershowitzPlaisted2001`). Avigad calls confluence itself the Church–Rosser
+property (Section 13.2 of {cite}`Avigad2023`); for the uniqueness of normal forms compare
+Proposition 13.2.2 of {cite}`Avigad2023`. Dershowitz and Plaisted state {prf:ref}`thm-hydra`(2)
+for orderings (Theorem 4.10 of {cite}`DershowitzPlaisted2001`), and prove the termination of the
+game on trees with an ordering of terms (p. 555 of {cite}`DershowitzPlaisted2001`).
 
 % formalisation-note
 
 The statements of this entry are formalised in Mathlib, in the files
 `Mathlib/Order/WellFounded.lean` (by Jeremy Avigad and Mario Carneiro),
-`Mathlib/Order/RelClasses.lean` (by Jeremy Avigad, Mario Carneiro and Yury
-Kudryashov), `Mathlib/Order/GameAdd.lean` and
-`Mathlib/Logic/Hydra.lean` (by Junyan Xu),
-`Mathlib/SetTheory/Ordinal/Rank.lean` (by Yaël Dillies),
-`Mathlib/Logic/Relation.lean` (by Johannes Hölzl) and
-`Mathlib/Data/Multiset/DershowitzManna.lean` (by Haitian Wang and Malvin
-Gattinger). The notions of a well-founded relation and of an accessible point and
-the theorem that the transitive closure of a well-founded relation is well-founded
-belong to the core library of Lean. The minimality in
-{prf:ref}`cor-ordinal-valued-well-founded`, the general form of
-{prf:ref}`lem-newman-diamond`, the implication from (4) to (1) in
-{prf:ref}`prop-confluence-conversion` and part (1) of {prf:ref}`thm-hydra` for
-relations that are not irreflexive are not stated in Mathlib.
+`Mathlib/Order/RelClasses.lean` (by Jeremy Avigad, Mario Carneiro and Yury Kudryashov),
+`Mathlib/Order/GameAdd.lean` and `Mathlib/Logic/Hydra.lean` (by Junyan Xu),
+`Mathlib/SetTheory/Ordinal/Rank.lean` (by Yaël Dillies), `Mathlib/Logic/Relation.lean` (by
+Johannes Hölzl) and `Mathlib/Data/Multiset/DershowitzManna.lean` (by Haitian Wang and Malvin
+Gattinger). The notions of a well-founded relation and of an accessible point and the theorem
+that the transitive closure of a well-founded relation is well-founded belong to the core
+library of Lean. The minimality in {prf:ref}`cor-ordinal-valued-well-founded`, the general form
+of {prf:ref}`lem-newman-diamond`, the implication from (4) to (1) in
+{prf:ref}`prop-confluence-conversion` and part (1) of {prf:ref}`thm-hydra` for relations that
+are not irreflexive are not stated in Mathlib. The game on trees of {prf:ref}`rem-hydra-game` is
+not formalised there.

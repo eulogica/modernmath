@@ -2,15 +2,11 @@
 # Comparison of projections in von Neumann algebras
 
 In a von Neumann algebra, Murray–von Neumann equivalence of projections
-({prf:ref}`def-mvn-equivalence`) behaves like equality of cardinality
-of sets: it is countably, indeed completely, additive, it satisfies a
-Schröder–Bernstein theorem, and in a factor any two projections are
-comparable. Murray and von Neumann proved these facts for factors, comparing
-them with the equivalence and comparability theorems of set theory
-(Section 6.1 and Lemmas 6.1.3 and 6.2.3 of {cite}`MurrayvonNeumann1936`); in a
-general von Neumann algebra comparability holds after cutting by a central
-projection. [](#sec-hereditary-subalgebras) treats the comparison of
-projections in C*-algebras, where these theorems fail.
+({prf:ref}`def-mvn-equivalence`) behaves like equality of cardinality of sets: it is countably,
+indeed completely, additive, it satisfies a Schröder–Bernstein theorem, and in a factor any two
+projections are comparable. In a general von Neumann algebra comparability holds after cutting
+by a central projection. [](#sec-hereditary-subalgebras) treats the comparison of projections in
+C*-algebras, where these theorems fail.
 
 :::{prf:definition} Factor
 :label: def-factor
@@ -18,12 +14,10 @@ projections in C*-algebras, where these theorems fail.
 A von Neumann algebra $M$ is a *factor* if its centre
 $Z(M)=M\cap M'$ consists of the scalar multiples of the identity. For example
 $B(H)$ is a factor; $M$ is a factor if and only if $M'$ is, and if $M$ is a
-factor and $p$ is a projection in $M$ or in $M'$, then $pMp$ is a factor
-(I.9.1.5 of {cite}`Blackadar2006`). Murray and von Neumann introduced factors as
-the rings $M$ for which $M$ and $M'$ together generate $B(H)$, equivalently
-whose centre is trivial (Section 3.1 of {cite}`MurrayvonNeumann1936`). A von
+factor and $p$ is a projection in $M$ or in $M'$, then $pMp$ is a factor.
+Equivalently, $M$ is a factor if and only if $M$ and $M'$ together generate the von Neumann algebra $B(H)$. A von
 Neumann algebra $M$ is a factor if and only if for all nonzero $x,y\in M$
-there is $z\in M$ with $xzy\neq0$ (I.1.4, Proposition 7, Corollary 3 of {cite}`Dixmier1981`).
+there is $z\in M$ with $xzy\neq0$.
 :::
 
 :::{prf:proposition}
@@ -35,13 +29,13 @@ Let $M$ be a von Neumann algebra.
    projections of $M$ with $p_i\sim q_i$ for all $i$, then
    $\sum_ip_i\sim\sum_iq_i$; similarly, $p_i\precsim q_i$ for all $i$ implies
    $\sum_ip_i\precsim\sum_iq_i$. The partial isometries can be added in the
-   strong operator topology (III.1.1.2 of {cite}`Blackadar2006`; III.1.1 of {cite}`Dixmier1981`).
+   strong operator topology.
 1. If $x\in M$, its right and left support projections, the source and
    range projections $u^*u$ and $uu^*$ of the partial isometry $u$ in its polar
-   decomposition $x=u|x|$, are equivalent in $M$ (III.1.1.2 of {cite}`Blackadar2006`; III.1.1, Proposition 2 of {cite}`Dixmier1981`).
+   decomposition $x=u|x|$, are equivalent in $M$.
 1. For projections $p$, $q$ of $M$,
    $(p\vee q)-p\sim q-(p\wedge q)$: they are the source and range projections
-   of $q(1-p)$ (III.1.1.3 of {cite}`Blackadar2006`; III.1.1, Proposition 2, Corollary 1 of {cite}`Dixmier1981`).
+   of $q(1-p)$.
 :::
 
 :::{prf:definition} Central support
@@ -50,8 +44,7 @@ Let $M$ be a von Neumann algebra.
 The *central support* (or *central carrier*) of a projection $p$ in
 a von Neumann algebra $M$ is the smallest projection $z_p$ in the centre
 $Z(M)$ such that $p\leq z_p$. If $M$ acts on $H$, $z_p$ is the projection onto
-the closed linear span of $M(pH)$ (I.1.4, Proposition 7, Corollary 1 of {cite}`Dixmier1981`), and $1-z_p=\bigvee\{q\in M:qMp=0\}$
-(III.1.1.5 of {cite}`Blackadar2006`).
+the closed linear span of $M(pH)$, and $1-z_p=\bigvee\{q\in M:qMp=0\}$.
 :::
 
 :::{prf:proposition}
@@ -60,22 +53,18 @@ the closed linear span of $M(pH)$ (I.1.4, Proposition 7, Corollary 1 of {cite}`D
 Let $p$, $q$ be projections in a von Neumann algebra $M$.
 
 1. If $qMp\neq0$, there are nonzero projections $p'\leq p$ and $q'\leq q$
-   with $p'\sim q'$ (III.1.1.4 of {cite}`Blackadar2006`); hence $p$ and $q$ have
-   nonzero equivalent subprojections if and only if $z_pz_q\neq0$
-  (III.1.1.5 of {cite}`Blackadar2006`; III.1.2, Lemma 1 of {cite}`Dixmier1981`).
-1. If $p\precsim q$, then $z_p\leq z_q$, and if $p\sim q$, then $z_p=z_q$
-  (III.1.1 of {cite}`Dixmier1981`).
+   with $p'\sim q'$; hence $p$ and $q$ have
+   nonzero equivalent subprojections if and only if $z_pz_q\neq0$.
+1. If $p\precsim q$, then $z_p\leq z_q$, and if $p\sim q$, then $z_p=z_q$.
 1. If $x,y\in M$ and $yMx=0$, there is a central projection $z$ with $xz=x$
-   and $yz=0$ (III.1.1.7 of {cite}`Blackadar2006`).
+   and $yz=0$.
 :::
 
-:::{prf:theorem} Schröder–Bernstein for projections
+:::{prf:theorem} Schröder–Bernstein theorem for projections
 :label: thm-vn-schroeder-bernstein
 
 Let $p$, $q$ be projections in a von Neumann algebra $M$. If $p\precsim q$ and
-$q\precsim p$, then $p\sim q$ (III.1.1.9 of {cite}`Blackadar2006`; III.1.1, Proposition 1 of {cite}`Dixmier1981`). Murray and von Neumann proved it
-for factors, as an analogue of the Cantor–Bernstein theorem
-(Lemma 6.1.3 of {cite}`MurrayvonNeumann1936`).
+$q\precsim p$, then $p\sim q$.
 :::
 
 :::{prf:proof}
@@ -92,16 +81,14 @@ $$
 and $u$ implements $e_n-e_{n+1}\sim e_{n+2}-e_{n+3}$. Pairing the terms
 $e_{2k}-e_{2k+1}$ of $p$ with the terms $e_{2k+2}-e_{2k+3}$ of $p_1$, and each
 other term with itself, the additivity of equivalence
-({prf:ref}`prop-equivalence-additive`) gives $p\sim p_1$
-(proof of III.1.1, Proposition 1 of {cite}`Dixmier1981`).
+({prf:ref}`prop-equivalence-additive`) gives $p\sim p_1$.
 :::
 
 :::{prf:theorem} Comparison theorem
 :label: thm-comparison-theorem
 
 Let $p$, $q$ be projections in a von Neumann algebra $M$. There is a central
-projection $z$ of $M$ such that $pz\precsim qz$ and $q(1-z)\precsim p(1-z)$
-(III.1.1.10 of {cite}`Blackadar2006`; III.1.2, Theorem 1 of {cite}`Dixmier1981`).
+projection $z$ of $M$ such that $pz\precsim qz$ and $q(1-z)\precsim p(1-z)$.
 :::
 
 :::{prf:proof}
@@ -112,17 +99,15 @@ the $q_i$ mutually orthogonal. Put $p'=\sum_ip_i$, $q'=\sum_iq_i$, $r=p-p'$
 and $s=q-q'$. By maximality and
 {prf:ref}`prop-central-support-equivalence`, $sMr=0$, so there is a
 central projection $z$ with $rz=0$ and $sz=s$. Then
-$pz=p'z\sim q'z\leq qz$ and $q(1-z)=q'(1-z)\sim p'(1-z)\leq p(1-z)$
-(proof of III.1.1.10 of {cite}`Blackadar2006`).
+$pz=p'z\sim q'z\leq qz$ and $q(1-z)=q'(1-z)\sim p'(1-z)\leq p(1-z)$.
 :::
 
 :::{prf:corollary} Comparability in factors
 :label: cor-factor-comparability
 
 If $p$ and $q$ are projections in a factor, then $p\precsim q$ or
-$q\precsim p$ (III.1.1.11 of {cite}`Blackadar2006`; III.1.2, Theorem 1, Corollary 1 of {cite}`Dixmier1981`). For factors, Murray and von Neumann proved
-that $\precsim$ is a total preorder whose associated equivalence relation is
-$\sim$ (Lemma 6.2.3 and Theorem VI of {cite}`MurrayvonNeumann1936`).
+$q\precsim p$. Thus, in a factor, $\precsim$ is a total preorder whose associated equivalence relation is
+$\sim$.
 :::
 
 :::{prf:proposition} Weakly closed ideals
@@ -133,5 +118,28 @@ weak (or $\sigma$-weak, or strong) operator topology are the ideals $Mz$ with
 $z$ a central projection, and then $M\cong Mz\oplus M(1-z)$; the weakly closed
 left ideals are the ideals $Mp$ with $p$ a projection of $M$. Norm-closed
 ideals need not be weakly closed: $\mathcal{K}(H)$ is a norm-closed ideal of
-$B(H)$ (III.1.1.13 of {cite}`Blackadar2006`).
+$B(H)$.
 :::
+
+% history
+
+Factors were introduced by Murray and von Neumann in 1936. They looked for the rings of
+operators $M$ for which $M$ and $M'$ together generate $B(H)$, and proved that these are the
+rings with trivial centre (Section 3.1 of {cite}`MurrayvonNeumann1936`). The reasons they gave
+are the calculus of rings of operators, unitary representations of groups, and quantum
+mechanics, where such a pair $M$, $M'$ corresponds to a division of a system into two parts.
+
+The comparison of projections in a factor is in the same paper. It is modelled on Cantor's
+theory of cardinal numbers. The authors prove additivity, an analogue of the equivalence theorem
+of Cantor and Bernstein, and an analogue of the comparability theorem of set theory (Section 6.1
+and Lemmas 6.1.3 and 6.2.3 of {cite}`MurrayvonNeumann1936`). They note that the second of these
+is a case of a generalisation of the equivalence theorem due to Kuratowski and Tarski. They
+compare closed subspaces instead of projections, and assume that the Hilbert space is separable.
+
+Dixmier proved the comparison theorem in an arbitrary von Neumann algebra in 1949, without
+separability, in the paper on the trace {cite:p}`Dixmier1949`. In place of central projections
+it speaks of closed subspaces invariant under $M$ and $M'$. Kaplansky extended the theory in
+1951 to AW*-algebras, where weak limits are not available and only suprema of projections can be
+used {cite:p}`Kaplansky1951Projections`.
+
+The text follows the books of Blackadar and Dixmier {cite:p}`Blackadar2006, Dixmier1981`.

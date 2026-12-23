@@ -9,8 +9,8 @@ relative to $A$ at every point of $X$, and the extension is then unique
 
 Regular spaces need not be Hausdorff spaces, and the regular spaces that are Hausdorff are
 the $T_3$ spaces ({prf:ref}`def-regular-space` and
-{prf:ref}`prop-regular-hierarchy`); the regular spaces of {cite}`Bourbaki1989` are the
-$T_3$ spaces of this section.
+{prf:ref}`prop-regular-hierarchy`); elsewhere the word regular is often reserved for the
+$T_3$ spaces.
 
 :::{prf:definition} Dense inducing map, dense embedding
 :label: def-dense-embedding
@@ -125,8 +125,7 @@ Let $X$ and $Y$ be topological spaces, $A\subseteq B\subseteq X$, $f\colon B\to 
 $x\in X$. A point $y\in Y$ is a *limit of $f$ at $x$ relative to* $A$ if for every
 neighbourhood $W$ of $y$ there is a neighbourhood $V$ of $x$ with $f(V\cap A)\subseteq W$.
 This says that the restriction $f|_A\colon A\to Y$ has limit $y$ along the filter on $A$ that
-consists of the sets $V\cap A$ with $V\in\mathcal{N}(x)$
-(Chapter I, §7, no. 5 of {cite}`Bourbaki1989`).
+consists of the sets $V\cap A$ with $V\in\mathcal{N}(x)$.
 :::
 
 :::{prf:theorem} Extension by continuity
@@ -140,8 +139,7 @@ Let $X$ and $Y$ be topological spaces, $A\subseteq X$ and $f\colon A\to Y$ a map
 1. Let $Y$ be a $T_3$ space and let $A$ be dense in $X$. There is a continuous map
    $g\colon X\to Y$ with $g(x)=f(x)$ for every $x\in A$ if and only if $f$ has a limit at $x$
    relative to $A$ for every $x\in X$. This map $g$ is then unique, and for every $x\in X$ the
-   point $g(x)$ is the only limit of $f$ at $x$ relative to $A$
-   (Chapter I, §8, no. 5, Theorem 1 of {cite}`Bourbaki1989`).
+   point $g(x)$ is the only limit of $f$ at $x$ relative to $A$.
 
 :::
 
@@ -193,6 +191,28 @@ limit at every $y\in Y$ relative to $A$. By {prf:ref}`thm-extension-by-continuit
 a continuous map $g\colon Y\to Z$ that extends $h$, so $g\circ i=f$, and $g(y)$ is the only
 limit of $h$ at $y$ relative to $A$.
 :::
+
+% history
+
+The theorem on extension by continuity is due to Bourbaki and Dieudonné. In a note of 1939 they
+proved that a map from a dense subset of a space to a regular space extends to a continuous map
+on the whole space if it has a limit at every point, and that regular spaces are characterised
+by this property; as a second application of regularity the note treats double limits
+{cite:p}`BourbakiDieudonne1939`. The theorem entered the first edition of Bourbaki's book in
+1940 {cite:p}`Bourbaki1940`.
+
+Extensions from a dense subspace also occur in the theory of compactifications, where a space is
+embedded as a dense subspace of a compact Hausdorff space. Čech {cite:p}`Cech1937` and Stone
+{cite:p}`Stone1937` constructed in 1937 the compactification to which every bounded continuous
+real function extends ([](#sec-stone-cech-compactification)).
+
+The text follows Bourbaki for the limits relative to a subset (Chapter I, §7, no. 5 of
+{cite}`Bourbaki1989`) and for {prf:ref}`thm-extension-by-continuity` (Chapter I, §8, no. 5,
+Theorem 1 of {cite}`Bourbaki1989`), where regular spaces are Hausdorff by definition. The first
+part of the theorem dispenses with this assumption, and gives up the uniqueness of the
+extension. The dense inducing maps, which need not be injective, and the extension along them
+are taken from Mathlib; they serve in particular for the completion of spaces that are not
+Hausdorff.
 
 % formalisation-note
 

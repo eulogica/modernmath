@@ -6,22 +6,22 @@ an exhaustion by compact sets, that is, a sequence of compact sets, each contain
 next, whose union is the space (Theorem~\ref{thm:locally-compact-sigma-compact}). Every compact set is then
 contained in some set of the sequence (Proposition~\ref{prop:compact-exhaustions}).
 
-No separation axiom and no local compactness is part of the definition, as in
-\cite[Chapter~5, Problem~Y]{Kelley1975}. In \cite[Chapter~I, \S9, no.~9]{Bourbaki1989} a $\sigma$-compact space is
-moreover a locally compact Hausdorff space, and in \cite[Section~3.8]{Engelking1989} a Hausdorff space. Locally
+No separation axiom and no local compactness is part of the definition. Elsewhere a $\sigma$-compact space is
+sometimes required to be a Hausdorff space, or a locally compact Hausdorff space. Locally
 compact spaces are in Section~\ref{sec:locally-compact-spaces} and Lindelöf spaces in
 Section~\ref{sec:lindelof-spaces}.
 
 \begin{definition}[$\sigma$-compact set, $\sigma$-compact space]\label{def:sigma-compact}
 \uses{def:compact-space}
+\source{\cite[Chapter~5, Problem~Y(b)]{Kelley1975}; \cite[Problem~17I]{Willard1970}}
 Let $X$ be a topological space. A set $A\subseteq X$ is \emph{$\sigma$-compact} if there is a sequence
 $(K_n)_{n\in\mathbb{N}}$ of compact subsets of $X$ with $A=\bigcup_{n\in\mathbb{N}}K_n$. The space $X$ is a
-\emph{$\sigma$-compact space} if the set $X$ is $\sigma$-compact \cite[Chapter~5, Problem~Y(b)]{Kelley1975},
-\cite[Problem~17I]{Willard1970}.
+\emph{$\sigma$-compact space} if the set $X$ is $\sigma$-compact.
 \end{definition}
 
 \begin{proposition}[$\sigma$-compact sets]\label{prop:sigma-compact-sets}
 \uses{def:sigma-compact, def:compact-space, def:relative-continuity, def:embedding, def:subspace, def:lindelof}
+\source{\cite[Chapter~5, Problem~Y(b)]{Kelley1975}}
 Let $X$ and $Y$ be topological spaces.
 \begin{enumerate}
 \item Every compact subset of $X$ is $\sigma$-compact, and the union of a countable family of $\sigma$-compact
@@ -32,8 +32,7 @@ Let $X$ and $Y$ be topological spaces.
   $f(A)$ is $\sigma$-compact.
 \item A set $A\subseteq X$ is $\sigma$-compact if and only if the subspace $A$ is a $\sigma$-compact space. If
   $f\colon X\to Y$ is inducing, a set $A\subseteq X$ is $\sigma$-compact if and only if $f(A)$ is $\sigma$-compact.
-\item Every $\sigma$-compact set is Lindelöf; in particular every $\sigma$-compact space is a Lindelöf space
-  \cite[Chapter~5, Problem~Y(b)]{Kelley1975}.
+\item Every $\sigma$-compact set is Lindelöf; in particular every $\sigma$-compact space is a Lindelöf space.
 \end{enumerate}
 \end{proposition}
 
@@ -56,8 +55,8 @@ assertion is the case of the inclusion of the subspace $A$.
 
 \begin{proposition}[Products and sums of $\sigma$-compact spaces]\label{prop:sigma-compact-products}
 \uses{def:sigma-compact, def:product-topology, def:sum-topology}
-The product of a finite family of $\sigma$-compact spaces is a $\sigma$-compact space
-\cite[Problem~17I]{Willard1970}, and so is the sum of a countable family of $\sigma$-compact spaces.
+\source{\cite[Problem~17I]{Willard1970}}
+The product of a finite family of $\sigma$-compact spaces is a $\sigma$-compact space, and so is the sum of a countable family of $\sigma$-compact spaces.
 \end{proposition}
 
 \begin{proof}
@@ -77,13 +76,13 @@ $\bigcup_{n\in\mathbb{N}}K_n=X$.
 
 \begin{proposition}[Properties of exhaustions]\label{prop:compact-exhaustions}
 \uses{def:compact-exhaustion, def:locally-compact-space, def:compact-space, def:neighbourhood, def:interior-closure}
+\source{\cite[Chapter~I, \S9, no.~9, Corollary~1 to Proposition~15]{Bourbaki1989}}
 Let $(K_n)_{n\in\mathbb{N}}$ be an exhaustion of a topological space $X$ by compact sets.
 \begin{enumerate}
 \item If $m<n$, then $K_m$ is contained in the interior of $K_n$.
 \item For every $x\in X$ there is $n$ such that $K_n$ is a neighbourhood of $x$. In particular $X$ is weakly locally
   compact.
-\item Every compact subset of $X$ is contained in $K_n$ for some $n$. For locally compact Hausdorff spaces see
-  \cite[Chapter~I, \S9, no.~9, Corollary~1 to Proposition~15]{Bourbaki1989}.
+\item Every compact subset of $X$ is contained in $K_n$ for some $n$.
 \end{enumerate}
 \end{proposition}
 
@@ -96,11 +95,11 @@ one of them (Proposition~\ref{prop:compact-intersections}).
 
 \begin{theorem}[Exhaustions of locally compact spaces]\label{thm:locally-compact-sigma-compact}
 \uses{def:locally-compact-space, def:sigma-compact, def:compact-exhaustion, def:countability-axioms}
+\source{\cite[Chapter~I, \S9, no.~9, Proposition~15]{Bourbaki1989};
+  \cite[no.~5]{Dieudonne1944}}
 \begin{enumerate}
-\item A weakly locally compact space has an exhaustion by compact sets if and only if it is $\sigma$-compact. For
-  Hausdorff spaces this is contained in \cite[Chapter~I, \S9, no.~9, Proposition~15]{Bourbaki1989}.
-\item Every locally compact second countable space is $\sigma$-compact. For Hausdorff spaces this is proved in
-  \cite[no.~5]{Dieudonne1944}.
+\item A weakly locally compact space has an exhaustion by compact sets if and only if it is $\sigma$-compact.
+\item Every locally compact second countable space is $\sigma$-compact.
 \end{enumerate}
 \end{theorem}
 
@@ -117,8 +116,8 @@ them cover the space.
 
 \begin{proposition}[Locally compact Lindelöf spaces]\label{prop:locally-compact-lindelof}
 \uses{def:locally-compact-space, def:sigma-compact, def:lindelof}
-A weakly locally compact space is $\sigma$-compact if and only if it is a Lindelöf space. For Hausdorff spaces this is
-contained in \cite[Exercise~3.8.C(b)]{Engelking1989}.
+\source{\cite[Exercise~3.8.C(b)]{Engelking1989}}
+A weakly locally compact space is $\sigma$-compact if and only if it is a Lindelöf space.
 \end{proposition}
 
 \begin{proof}
@@ -127,6 +126,30 @@ A $\sigma$-compact space is a Lindelöf space by Proposition~\ref{prop:sigma-com
 weakly locally compact Lindelöf space. The interiors of the compact subsets of $X$ cover $X$, so countably many
 compact sets cover $X$.
 \end{proof}
+
+\history
+
+Locally compact Hausdorff spaces that are countable unions of compact sets were called
+\emph{dénombrables à l'infini}, countable at infinity. Dieudonné recalled the notion in 1944 and
+referred for it to the book in which Weil introduced uniform spaces in 1937 \cite{Weil1937}. Dieudonné
+covered such a space by relatively compact open sets, each of which contains the closure of the
+preceding one, in order to show that it is paracompact, and remarked that the argument is close to
+Weil's; the same place contains the second part of Theorem~\ref{thm:locally-compact-sigma-compact} for
+Hausdorff spaces \cite[no.~5]{Dieudonne1944}.
+
+A related notion does not need local compactness. In 1946 Arens studied, in connection with topologies
+on sets of maps, the spaces with a sequence of compact sets such that every compact set is contained
+in one of them \cite{Arens1946Topology}, \cite[Exercise~3.4.E]{Engelking1989}. They are called hemicompact. By
+Proposition~\ref{prop:compact-exhaustions} a space with an exhaustion by compact sets is hemicompact,
+and for locally compact Hausdorff spaces the two properties are equivalent to $\sigma$-compactness and
+to the Lindelöf property \cite[Exercise~3.8.C(b)]{Engelking1989}.
+
+The text takes the definition from the problems in the books of Kelley
+\cite[Chapter~5, Problem~Y]{Kelley1975} and Willard \cite[Problem~17I]{Willard1970}, where the spaces
+are arbitrary. For Bourbaki a $\sigma$-compact space, or space countable at infinity, is moreover a
+locally compact Hausdorff space \cite[Chapter~I, \S9, no.~9]{Bourbaki1989}, and for Engelking a
+Hausdorff space \cite[Section~3.8]{Engelking1989}. The results on exhaustions are given by Bourbaki
+for locally compact Hausdorff spaces \cite[Chapter~I, \S9, no.~9, Proposition~15]{Bourbaki1989}.
 
 % formalisation-note
 

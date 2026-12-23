@@ -19,8 +19,7 @@ convex subset of $\mathbb{R}$, bounded or not; it may consist of one point.
 
 Let $X$ be a normal space, $A,B\subseteq X$ disjoint closed sets and $a\leq b$ real numbers.
 There is a continuous function $f\colon X\to[a,b]$ with $f(x)=a$ for every $x\in A$ and
-$f(x)=b$ for every $x\in B$ (Chapter 4, Lemma 4 of {cite}`Kelley1975`; Theorem 1.5.11 of {cite}`Engelking1989`). For Hausdorff spaces it is proved in
-Section 25, p. 290 of {cite}`Urysohn1925`.
+$f(x)=b$ for every $x\in B$.
 :::
 
 :::{prf:proof}
@@ -56,14 +55,13 @@ $f(x)\geq r>s$.
 
 Conversely, a space in which any two disjoint closed sets $A$ and $B$ admit a continuous
 function $f\colon X\to[0,1]$ with $f=0$ on $A$ and $f=1$ on $B$ is normal, since the sets
-$\{f<\frac12\}$ and $\{f>\frac12\}$ are open and disjoint
-(Section 28, p. 295 of {cite}`Urysohn1925`; Theorem 15.6 of {cite}`Willard1970`).
+$\{f<\frac12\}$ and $\{f>\frac12\}$ are open and disjoint.
 
 :::{prf:corollary} Normal spaces and complete regularity
 :label: cor-normal-completely-regular
 
 Every normal $R_0$ space is completely regular. In particular every $T_4$ space is a
-Tychonoff space (Chapter 4, p. 117 of {cite}`Kelley1975`; Corollary 15.7 of {cite}`Willard1970`).
+Tychonoff space.
 :::
 
 :::{prf:proof}
@@ -84,11 +82,7 @@ Let $X$ be a normal space, $A\subseteq X$ a closed set and $f\colon A\to\mathbb{
 continuous function. If $J\subseteq\mathbb{R}$ is an interval with $f(A)\subseteq J$, there
 is a continuous function $g\colon X\to\mathbb{R}$ with $g|_A=f$ and $g(X)\subseteq J$. In
 particular $f$ has a continuous extension $X\to\mathbb{R}$, and if $f$ is bounded and $A$
-is not empty, it has one with $\sup_{x\in X}|g(x)|=\sup_{x\in A}|f(x)|$
-(Theorem 2.1.8 of {cite}`Engelking1989`; Theorem 15.8 of {cite}`Willard1970`). For bounded
-functions the theorem is proved for metric spaces in
-Theorem 3 of {cite}`Tietze1915` and for normal Hausdorff spaces in
-Section 28, p. 293 of {cite}`Urysohn1925`.
+is not empty, it has one with $\sup_{x\in X}|g(x)|=\sup_{x\in A}|f(x)|$.
 :::
 
 :::{prf:proof}
@@ -124,7 +118,7 @@ If $f$ is bounded and $A\neq\emptyset$, take $J=[-c,c]$ with $c=\sup_{x\in A}|f(
 A topological space $Y$ has the *Tietze extension property* if for every normal space
 $X$, every closed set $A\subseteq X$ and every continuous map $f\colon A\to Y$ there is a
 continuous map $g\colon X\to Y$ with $g|_A=f$. Spaces with this property for the $T_4$
-spaces $X$ are called absolute retracts in Problem 15D of {cite}`Willard1970`.
+spaces $X$ are sometimes called absolute retracts.
 :::
 
 :::{prf:proposition} Spaces with the Tietze extension property
@@ -132,8 +126,7 @@ spaces $X$ are called absolute retracts in Problem 15D of {cite}`Willard1970`.
 
 1. The space $\mathbb{R}$ and every interval of $\mathbb{R}$, in particular $[0,\infty)$
    and every space with one point, have the Tietze extension property.
-1. Products of spaces with the Tietze extension property have it
-   (Problem 15D.5 of {cite}`Willard1970`). In particular $\mathbb{R}^n$ and $[0,1]^I$ have it, for
+1. Products of spaces with the Tietze extension property have it. In particular $\mathbb{R}^n$ and $[0,1]^I$ have it, for
    every $n\geq0$ and every set $I$.
 1. Let $Z$ be a space with the Tietze extension property and $s\colon Y\to Z$ and
    $r\colon Z\to Y$ continuous maps with $r(s(y))=y$ for every $y\in Y$. Then $Y$ has the
@@ -164,9 +157,7 @@ it has a continuous extension $g$ to $X$.
 :label: thm-perfectly-normal-zero-sets
 
 A topological space $X$ is perfectly normal if and only if for every closed set
-$F\subseteq X$ there is a continuous function $f\colon X\to[0,1]$ with $F=f^{-1}(0)$. For
-$T_1$ spaces this is due to Vedenissoff (Theorem 1.5.19 of {cite}`Engelking1989`); see also
-Chapter 4, Problems J and K of {cite}`Kelley1975`.
+$F\subseteq X$ there is a continuous function $f\colon X\to[0,1]$ with $F=f^{-1}(0)$.
 :::
 
 :::{prf:proof}
@@ -192,8 +183,6 @@ sets such that $F\subseteq\bigcup_{i\in I}U_i$ and every $x\in F$ belongs to $U_
 finitely many $i$. Then there are open sets $V_i$ ($i\in I$) with
 $F\subseteq\bigcup_{i\in I}V_i$ and $\overline{V_i}\subseteq U_i$ for every $i$. In
 particular there are closed sets $K_i\subseteq U_i$ with $F\subseteq\bigcup_{i\in I}K_i$.
-For $F=X$ this is Théorème 6 of {cite}`Dieudonne1944`,
-Theorem 1.5.18 of {cite}`Engelking1989` and Theorem 15.10 of {cite}`Willard1970`.
 :::
 
 :::{prf:proof}
@@ -221,6 +210,45 @@ $P$ with first component $J\cup\{j\}$ that is larger than $(J,(V_i))$, a contrad
 $J=I$, and the sets $V_i$ have the required properties. For the last assertion take
 $K_i=\overline{V_i}$.
 :::
+
+% history
+
+The extension theorem is older than normal spaces. Lebesgue extended continuous functions from
+closed subsets of the plane in 1907, in a paper on Dirichlet's problem
+{cite:p}`Lebesgue1907Dirichlet`. In 1915 Tietze proved the theorem for bounded functions on
+closed subsets of arbitrary metric spaces (Theorem 3 of {cite}`Tietze1915`). Brouwer gave an
+elementary proof for closed subsets of Euclidean spaces in 1918, and added in a supplement that
+Tietze had been the first to state the theorem {cite:p}`Brouwer1918`. In 1919 Hausdorff derived
+it, for metric spaces, from the approximation of semicontinuous functions by continuous ones
+{cite:p}`Hausdorff1919`.
+
+Urysohn's lemma appeared in 1925 in Urysohn's paper on the cardinality of connected sets
+(Section 25, p. 290 of {cite}`Urysohn1925`). It served there to treat a question of Fréchet: in
+which spaces are there continuous functions that are not constant? The paper deduces the
+extension theorem for bounded functions on closed subsets of normal Hausdorff spaces (Section
+28, p. 293 of {cite}`Urysohn1925`), and notes that the existence of the separating functions in
+turn implies normality (Section 28, p. 295 of {cite}`Urysohn1925`). In the same volume Urysohn
+used these functions to metrise the normal spaces with a countable base
+{cite:p}`Urysohn1925Metrisation`. Tychonoff observed in 1930 that normal Hausdorff spaces are
+completely regular {cite:p}`Tychonoff1930`.
+
+In 1936 Vedenissoff determined when the function of Urysohn's lemma can be chosen to take the
+values $0$ and $1$ on the given closed sets only {cite:p}`Vedenissoff1936`.
+{prf:ref}`thm-perfectly-normal-zero-sets` goes back to this paper (p. 47 of
+{cite}`Engelking1989`); in Kelley's book it is contained in two problems (Chapter 4, Problems J
+and K of {cite}`Kelley1975`). The shrinking lemma is in Lefschetz's book of 1942
+{cite:p}`Lefschetz1942`, and in the paper of Dieudonné that introduced paracompact spaces
+(Théorème 6 of {cite}`Dieudonne1944`). Absolute retracts were defined by Borsuk in 1931, for
+separable metrisable spaces, as the spaces that are retracts of all the spaces of this kind that
+contain them {cite:p}`Borsuk1931`.
+
+The text follows Section 15 of Willard's book {cite:p}`Willard1970`, where the converse of
+Urysohn's lemma is part of the statement (Theorem 15.6 of {cite}`Willard1970`) and absolute
+retracts are the spaces with the Tietze extension property for $T_4$ spaces (Problem 15D of
+{cite}`Willard1970`). The proofs of Urysohn's lemma, of the extension theorem and of the
+shrinking lemma can also be found in the books of Kelley (Chapter 4, Lemma 4 of
+{cite}`Kelley1975`) and Engelking (Theorems 1.5.11, 1.5.18, 1.5.19 and 2.1.8 of
+{cite}`Engelking1989`).
 
 % formalisation-note
 

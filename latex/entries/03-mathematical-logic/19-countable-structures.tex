@@ -11,77 +11,76 @@ Above every Borel equivalence relation sits its Friedman--Stanley jump.
 
 \begin{definition}[Classification by countable structures]\label{def:classifiable}
 \uses{def:logic-action, def:borel-reduction}
+\source{\cite[Definition~2.38]{Hjorth2000}}
 An equivalence relation $E$ \emph{admits classification by countable
-structures} if $E\leq_B{\cong_L}$ for some countable language $L$
-\cite[Definition~2.38]{Hjorth2000}.
+structures} if $E\leq_B{\cong_L}$ for some countable language $L$.
 \end{definition}
 
-\begin{theorem}[Becker--Kechris]\label{thm:non-archimedean-classifiable}
+\begin{theorem}[Actions of closed subgroups of $S_\infty$]\label{thm:non-archimedean-classifiable}
 \uses{def:classifiable, thm:non-archimedean, thm:logic-action-universal}
+\source{\cite[Theorem~2.39]{Hjorth2000}}
 Let $G$ be a closed subgroup of $S_\infty$ and $X$ a Polish $G$-space. Then
-$E^X_G$ admits classification by countable structures
-\cite[Theorem~2.39]{Hjorth2000}.
+$E^X_G$ admits classification by countable structures.
 \end{theorem}
 
 \begin{definition}[Borel complete classes]\label{def:borel-complete}
 \uses{def:classifiable, thm:universal-g-space}
+\source{\cite[Definition~13.1.1]{Gao2009}; \cite[Definition~3]{FriedmanStanley1989}}
 A class $\mathcal{C}$ of countable structures that is an invariant Borel subset
 of $\mathrm{Mod}(L)$ is \emph{Borel complete} if isomorphism on $\mathcal{C}$
 is Borel bireducible with the universal orbit equivalence relation of Borel
-$S_\infty$-spaces \cite[Definition~13.1.1]{Gao2009}; Friedman and Stanley
-call $\mathcal{C}$ Borel complete if every invariant Borel class of countable
-structures is Borel reducible to it \cite[Definition~3]{FriedmanStanley1989}.
+$S_\infty$-spaces. Elsewhere $\mathcal{C}$ is called Borel complete if every
+invariant Borel class of countable structures is Borel reducible to it.
 \end{definition}
 
 \begin{theorem}\label{thm:graphs-complete}
 \uses{def:borel-complete, thm:logic-action-universal}
-The class of countable graphs is Borel complete
-\cite[Theorem~13.1.2]{Gao2009}.
+\source{\cite[Theorem~13.1.2]{Gao2009}}
+The class of countable graphs is Borel complete.
 \end{theorem}
 
-\begin{theorem}[Friedman--Stanley \cite{FriedmanStanley1989}]\label{thm:friedman-stanley-complete}
+\begin{theorem}[Trees, linear orders, groups and fields]\label{thm:friedman-stanley-complete}
 \uses{def:borel-complete, thm:graphs-complete}
+\origin{\cite{FriedmanStanley1989}}
+\source{\cite[Theorems~1 and~3]{FriedmanStanley1989}; \cite[Theorems~13.2.1 and~13.3.2]{Gao2009};
+  \cite[Theorems~7 and~10]{FriedmanStanley1989}}
 The classes of countable trees and of countable linear orders are Borel
-complete \cite[Theorems~1 and~3]{FriedmanStanley1989},
-\cite[Theorems~13.2.1 and~13.3.2]{Gao2009}. So are the class of countable
-groups, by a theorem of Mekler, and the class of countable fields of
-characteristic $0$ \cite[Theorems~7 and~10]{FriedmanStanley1989}. Friedman
-and Stanley state the same for fields of prime characteristic; a note added in
-proof records that this case needs further arguments
-\cite{FriedmanStanley1989}.
+complete. So are the class of countable
+groups and the class of countable fields of characteristic $0$.
 \end{theorem}
 
-\begin{theorem}[Friedman--Stanley \cite{FriedmanStanley1989}]\label{thm:complete-analytic}
+\begin{theorem}[Complexity of isomorphism]\label{thm:complete-analytic}
 \uses{thm:friedman-stanley-complete, thm:analytic-not-borel, def:complete-set}
-The isomorphism relation of a Borel complete class is a complete analytic set
-\cite[Theorem~4]{FriedmanStanley1989}. In particular, isomorphism of countable
+\origin{\cite{FriedmanStanley1989}}
+\source{\cite[Theorem~4]{FriedmanStanley1989}}
+The isomorphism relation of a Borel complete class is a complete analytic set. In particular, isomorphism of countable
 graphs is analytic but not Borel.
 \end{theorem}
 
 \begin{definition}[The Friedman--Stanley jump]\label{def:jump}
 \uses{def:borel-reduction}
+\source{\cite[Definition~8.3.1]{Gao2009}; \cite[Section~8.5]{Gao2009}}
 Let $E$ be a Borel equivalence relation on a standard Borel space $X$. Its
 \emph{jump} $E^+$ is the equivalence relation on $X^{\mathbb{N}}$ given by
 $(x_n)\mathrel{E^+}(y_n)$ if and only if
-$\{[x_n]_E : n\in\mathbb{N}\}=\{[y_n]_E : n\in\mathbb{N}\}$
-\cite[Definition~8.3.1]{Gao2009}. It is Borel, and $E\leq_BE^+$. We write
+$\{[x_n]_E : n\in\mathbb{N}\}=\{[y_n]_E : n\in\mathbb{N}\}$. It is Borel, and $E\leq_BE^+$. We write
 ${=^+}$ for $\mathrm{id}(2^{\mathbb{N}})^+$, which identifies two sequences of
-points of $2^{\mathbb{N}}$ when they enumerate the same set
-\cite[Section~8.5]{Gao2009}.
+points of $2^{\mathbb{N}}$ when they enumerate the same set.
 \end{definition}
 
-\begin{theorem}[Friedman--Stanley]\label{thm:jump-increases}
+\begin{theorem}[Jumps are strictly more complicated]\label{thm:jump-increases}
 \uses{def:jump, thm:borel-determinacy}
+\source{\cite[Theorem~8.3.6]{Gao2009}; \cite[Section~8.3]{Gao2009}}
 If $E$ is a Borel equivalence relation with more than one class, then
-$E<_BE^+$ \cite[Theorem~8.3.6]{Gao2009}. Gao gives Harrington's proof of a
-theorem of Friedman on Borel diagonalisation, which uses Borel determinacy
-\cite[Section~8.3]{Gao2009}.
+$E<_BE^+$. The proof, by Borel diagonalisation, uses Borel determinacy
+(Theorem~\ref{thm:borel-determinacy}).
 \end{theorem}
 
 \begin{proposition}\label{prop:countable-below-jump}
 \uses{def:jump, thm:feldman-moore, thm:isomorphism-theorem}
+\source{\cite[Exercise~8.3.3]{Gao2009}}
 Every countable Borel equivalence relation is Borel reducible to ${=^+}$; in
-particular $E_\infty\leq_B{=^+}$ \cite[Exercise~8.3.3]{Gao2009}.
+particular $E_\infty\leq_B{=^+}$.
 \end{proposition}
 
 \begin{proof}
@@ -96,9 +95,52 @@ and only if $f(x)\mathrel{=^+}f(y)$.
 
 \begin{remark}\label{rem:jump-orbit}
 \uses{def:jump, thm:non-archimedean-classifiable}
+\source{\cite[Lemma~10.3.4]{Gao2009}}
 On the set of injective sequences in $(2^{\mathbb{N}})^{\mathbb{N}}$, ${=^+}$
 is the orbit equivalence relation of $S_\infty$ permuting the coordinates, and
-${=^+}$ is Borel bireducible with its restriction to that set
-\cite[Lemma~10.3.4]{Gao2009}. So ${=^+}$ admits classification by countable
+${=^+}$ is Borel bireducible with its restriction to that set. So ${=^+}$ admits classification by countable
 structures.
 \end{remark}
+
+\history
+
+In 1974 Vaught studied the Borel sets of countable structures that are invariant under isomorphism as a
+case of the invariant sets of a group action \cite{Vaught1974}. The comparison of classes of
+countable structures by Borel maps begins with the paper of Friedman and Stanley of 1989
+\cite{FriedmanStanley1989}, one of the two papers from which the theory of Borel reducibility started,
+independently of each other; the other is that of Harrington, Kechris and Louveau \cite{HKL1990},
+\cite[p.~61]{Friedman2000}. Friedman and Stanley wished to measure how complicated a class of structures is, and called
+an invariant Borel class complete when every other such class has a Borel map into it that is
+well defined and injective on isomorphism types. They used without proof that the class of
+binary relations is complete, and showed that trees and linear orders are complete
+\cite[Theorems~1 and~3]{FriedmanStanley1989}, and that isomorphism on a complete class is a complete
+analytic set \cite[Theorem~4]{FriedmanStanley1989}. For groups they refer to Mekler, who had coded
+graphs into nilpotent groups of class $2$ and prime exponent in 1981, for the purposes of stability
+theory \cite{Mekler1981}. They stated the completeness of the class of fields for every characteristic
+\cite[Theorem~10]{FriedmanStanley1989}, with a proof in characteristic $0$; a note added in proof
+records that the case of prime characteristic needs further arguments, and refers to Shapiro
+\cite{Shapiro1990}. They conjectured that the torsion-free abelian groups are Borel complete too, which
+Paolini and Shelah proved in 2024 \cite{PaoliniShelah2024}.
+
+The jump also goes back to Friedman and Stanley. They compared the classes of well-founded trees of
+bounded rank by a theorem that they called Cantor's theorem for Borel equivalence relations
+\cite[Section~1.2]{FriedmanStanley1989}, from which Theorem~\ref{thm:jump-increases} is taken. It rests
+on Friedman's results on Borel diagonalisation, which belong to the study of statements of analysis
+whose proofs need strong set-theoretic axioms \cite{Friedman1981}. According to Gao, the original proof
+uses forcing and Borel determinacy; Gao gives a proof due to Harrington, by Borel determinacy and
+effective descriptive set theory \cite[Section~8.3]{Gao2009}.
+
+Becker and Kechris proved in their book of 1996 that the logic action of a language with relation symbols
+of unbounded arity is a universal Borel $S_\infty$-space
+\cite[Theorem~2.7.3]{BeckerKechris1996}. Theorem~\ref{thm:non-archimedean-classifiable} is derived from
+it. In the same year Hjorth and Kechris studied the countable models of a sentence whose isomorphism
+relation is Borel reducible to a countable Borel equivalence relation \cite{HjorthKechris1996}.
+Hjorth then asked of arbitrary equivalence relations whether they admit classification by countable
+structures. The book of 2000 gives the definition used here \cite[Definition~2.38]{Hjorth2000}, and a
+criterion for an orbit equivalence relation to have no such classification, which is the subject of
+Section~\ref{sec:turbulence}.
+
+The text follows the books of Hjorth \cite{Hjorth2000} and Gao
+\cite[Chapters~8, 10 and~13]{Gao2009}. Definition~\ref{def:borel-complete} is that of Gao; the other
+definition mentioned there is that of Friedman and Stanley
+\cite[Definition~3]{FriedmanStanley1989}.

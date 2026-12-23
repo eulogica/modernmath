@@ -59,10 +59,10 @@ countable set is finite or countably infinite.
 For distinct $x,y\in X$, the *first difference* $\Delta(x,y)$ of $x$ and $y$ is
 the least $n$ with $x(n)\neq y(n)$; by convention $\Delta(x,x)=0$. For $x\in X$ and
 $n\in\mathbb{N}$, the *cylinder* of length $n$ around $x$ is
+
 $$
 N_n(x)=\{y\in X:y(i)=x(i)\text{ for all }i<n\}=\{y\in X:y|n=x|n\},
 $$
-the set written $N_{x|n}$ in Section 2.B of {cite}`Kechris1995`.
 :::
 
 :::{prf:proposition}
@@ -76,7 +76,7 @@ Let $x,y,z\in X$ and $m,n\in\mathbb{N}$.
    $n\leq\Delta(x,y)$. If $x\neq z$, then $\min(\Delta(x,y),\Delta(y,z))\leq
    \Delta(x,z)$.
 1. If each $E_n$ is discrete, every cylinder is open, and the cylinders form a
-   basis of the topology of $X$ (Section 2.B of {cite}`Kechris1995`).
+   basis of the topology of $X$.
 :::
 
 :::{prf:proof}
@@ -97,11 +97,13 @@ is contained in $U_i$.
 :label: def-first-difference-metric
 
 The *metric of first differences* on $X$ is
+
 $$
 d(x,y)=2^{-\Delta(x,y)}\quad(x\neq y),\qquad d(x,x)=0.
 $$
-On $A^{\mathbb{N}}$, Section 2.B of {cite}`Kechris1995` uses $2^{-\Delta(x,y)-1}$,
-which differs from $d$ by a factor $1/2$.
+
+The metric with $2^{-\Delta(x,y)-1}$ in place of $2^{-\Delta(x,y)}$ is also in use;
+it differs from $d$ by a factor $1/2$.
 :::
 
 :::{prf:proposition}
@@ -114,7 +116,6 @@ which differs from $d$ by a factor $1/2$.
 1. If each $E_n$ is discrete, $d$ is compatible with the topology of $X$, and
    $(X,d)$ is complete.
 
-For $A^{\mathbb{N}}$, compare Section 2.B and Exercise 2.2 of {cite}`Kechris1995`.
 :::
 
 :::{prf:proof}
@@ -157,12 +158,11 @@ $n=\Delta(x,y)$: then $y\in N_n(x)$, so $\rho(f(x),f(y))\leq2^{-n}=d(x,y)$.
 Suppose that each $E_n$ is discrete, and let $F\subseteq X$ be a nonempty closed
 set. There is a map $r\colon X\to F$ with $r(x)=x$ for every $x\in F$ and
 $d(r(x),r(y))\leq d(x,y)$ for all $x,y\in X$; in particular $r$ is continuous, and
-$F$ is a retract of $X$. For $X=A^{\mathbb{N}}$, that $F$ is a retract of $X$ is Proposition 2.8 of
-{cite}`Kechris1995`.
+$F$ is a retract of $X$.
 :::
 
 :::{prf:proof}
-We follow the proof of Proposition 2.8 of {cite}`Kechris1995`. Let $S$ be the set of
+Let $S$ be the set of
 finite sequences $x|n$ with $x\in F$ and $n\in\mathbb{N}$. Every element of $S$ is a
 proper initial segment of another element of $S$, and every initial segment of an
 element of $S$ is in $S$. For every finite sequence $s$ with $s(i)\in E_i$ for all
@@ -211,9 +211,9 @@ With the notation of {prf:ref}`def-countable-product-metric`:
 1. $d$ is compatible with the product topology. In particular a countable
    product of metrizable spaces is metrizable.
 
-Compare Section 1.B of {cite}`Kechris1995`, which uses the metric
-$\sum_n2^{-n-1}d_n(x(n),y(n))/(1+d_n(x(n),y(n)))$ on a product of a sequence of
-metric spaces $(Y_n,d_n)$.
+On a product of a sequence of
+metric spaces $(Y_n,d_n)$ the metric
+$\sum_n2^{-n-1}d_n(x(n),y(n))/(1+d_n(x(n),y(n)))$ is also in use.
 :::
 
 :::{prf:proof}
@@ -254,8 +254,7 @@ carried over to $Z$ by $F$. (2) The coordinates of $F$ are the continuous maps
 $f_i$, so $F$ is continuous for the product topology, which is the topology of $d$
 ({prf:ref}`prop-countable-product-metric`(2)). If $Z$ is compact, a
 continuous injection of $Z$ into the metrizable, hence Hausdorff, space
-$\prod_iY_i$ is a homeomorphism onto its image
-(Proposition 4.1(v) of {cite}`Kechris1995`), and $d_Z$ corresponds to the metric of the
+$\prod_iY_i$ is a homeomorphism onto its image, and $d_Z$ corresponds to the metric of the
 image.
 :::
 
@@ -268,8 +267,7 @@ $s\in T$; equivalently, $s\in T$ whenever $s^\frown a\in T$ for some $a\in A$. T
 elements of $T$ are its *nodes*. An *infinite branch* of $T$ is an
 $x\in A^{\mathbb{N}}$ with $x|n\in T$ for every $n$, and the *body* of $T$ is
 the set $[T]$ of its infinite branches. The tree $T$ is *pruned* if every
-$s\in T$ is a proper initial segment of some $t\in T$
-(Definition 2.1 of {cite}`Kechris1995`).
+$s\in T$ is a proper initial segment of some $t\in T$.
 :::
 
 :::{prf:proposition}
@@ -280,7 +278,7 @@ Let $A$ be a set with the discrete topology.
 1. For every tree $T$ on $A$, the body $[T]$ is closed in $A^{\mathbb{N}}$.
 1. The map $T\mapsto[T]$ is a bijection from the pruned trees on $A$ onto the
    closed subsets of $A^{\mathbb{N}}$, whose inverse sends $F$ to its tree
-   $T_F=\{x|n:x\in F,\ n\in\mathbb{N}\}$ (Proposition 2.4 of {cite}`Kechris1995`).
+   $T_F=\{x|n:x\in F,\ n\in\mathbb{N}\}$.
 :::
 
 :::{prf:proof}
@@ -305,8 +303,7 @@ maps are inverse to each other.
 :label: def-tree-operations
 
 Let $T$ be a tree on a set $A$ and $s\in A^{<\mathbb{N}}$. The
-*subtree of $T$ at $s$* is $T_s=\{t\in A^{<\mathbb{N}}:s^\frown t\in T\}$
-(Section 2.B of {cite}`Kechris1995`). The tree $T$ *grafted at $s$*, written
+*subtree of $T$ at $s$* is $T_s=\{t\in A^{<\mathbb{N}}:s^\frown t\in T\}$. The tree $T$ *grafted at $s$*, written
 $s^\frown T$, is the set of $u\in A^{<\mathbb{N}}$ such that the initial segment of
 $u$ of length $\min(\operatorname{length}(u),\operatorname{length}(s))$ is an initial
 segment of $s$ and the rest of $u$, after its first $\operatorname{length}(s)$
@@ -349,6 +346,34 @@ $s^\frown(T_s)\subseteq T$. Finally, if $s^\frown S\subseteq T$, then
 $S=(s^\frown S)_s\subseteq T_s$ by (2); and if $S\subseteq T_s$, then
 $s^\frown S\subseteq s^\frown(T_s)\subseteq T$.
 :::
+
+% history
+
+Cantor gave the set of the numbers in the unit interval whose ternary expansion needs only the
+digits $0$ and $2$ as an example of a perfect set that is dense in no interval, in the fifth
+part of the study of linear sets of points {cite:p}`Cantor1883`; the history of this set and of
+its characterisation is in [](#sec-perfect-sets). The space of the sequences of natural numbers
+was introduced by Baire in the second part of a paper on the representation of discontinuous
+functions, published in 1909 {cite:p}`Baire1909`. Baire observed that sets of points are often
+described most simply by sequences of whole numbers, as with decimal expansions and continued
+fractions, and developed a theory of such sequences for its own sake. A sequence of them
+converges when, for every $n$, its members agree with the limit in the first $n$ terms from some
+index on, and with this notion the theorems on closed and perfect sets and on the classes of
+functions carry over from the line. Baire also showed that the space is homeomorphic to the
+space of irrational numbers (Exercise 4.3.G of {cite}`Engelking1989`). In 1910 Fréchet called
+the result Baire's space of dimension zero, and compared its dimension with those of other sets
+{cite:p}`Frechet1910`.
+
+Products of two abstract spaces were first considered by Fréchet, in the same paper of 1910;
+those of a sequence of metric spaces were in common use in the nineteen twenties (notes to
+Section 2.3 of {cite}`Engelking1989`).
+
+That a closed subset of a sequence space is a retract ({prf:ref}`thm-retraction`) is attributed
+by Engelking to Sierpiński, for zero-dimensional separable metric spaces, as contained
+implicitly in a paper of 1928 on the projections of sets ({cite}`Sierpinski1928`; Problem 1.3.C
+of {cite}`Engelking1978`). The proof given here, by means of the tree of the closed set, is that
+of Kechris's book, which the text follows also for the metrics and the trees (Sections 1.B, 2
+and 4 of {cite}`Kechris1995`).
 
 % formalisation-note
 

@@ -19,8 +19,7 @@ and for $\delta\ge0$ the *closed $\delta$-thickening* of $A$ is
 $$
 B[A,\delta]=\{x\in X:d(x,A)\le\delta\}.
 $$
-The thickenings of the empty set are empty. The set $B(A,\delta)$ is called the $\delta$-ball about $A$ in Section 4.1, p. 249 of {cite}`Engelking1989`, and the $\delta$-neighbourhood of $A$ in
-Chapter I.5, Definition 5.30 of {cite}`BridsonHaefliger1999`.
+The thickenings of the empty set are empty. The set $B(A,\delta)$ is also called the *$\delta$-ball about $A$* or the *$\delta$-neighbourhood of $A$*.
 :::
 
 :::{prf:proposition} Thickenings
@@ -88,8 +87,7 @@ $\varepsilon\in S$. For $\delta=0$ we have $B[A,0]=\overline{A}$ ({prf:ref}`prop
 Let $X$ be a pseudometric space and $K\subseteq X$ a compact set.
 
 1. If $F\subseteq X$ is closed and disjoint from $K$, there is $\delta>0$ such that $B[K,\delta]$ and $B[F,\delta]$ are disjoint.
-1. If $U\subseteq X$ is open and $K\subseteq U$, there is $\delta>0$ with $B[K,\delta]\subseteq U$. So the sets $B(K,\delta)$ with $\delta>0$ form a fundamental system of neighbourhoods of $K$, and so do the sets $B[K,\delta]$ with $\delta>0$
-   (Corollary 4.1.14 of {cite}`Engelking1989`).
+1. If $U\subseteq X$ is open and $K\subseteq U$, there is $\delta>0$ with $B[K,\delta]\subseteq U$. So the sets $B(K,\delta)$ with $\delta>0$ form a fundamental system of neighbourhoods of $K$, and so do the sets $B[K,\delta]$ with $\delta>0$.
 1. Let $K$ be nonempty, and let $f\colon I\to X$ be a map of a set $I$ with a filter $\mathcal{F}$. Then $f^{-1}(U)\in\mathcal{F}$ for every neighbourhood $U$ of $K$ if and only if $i\mapsto d(f(i),K)$ converges to $0$ along $\mathcal{F}$.
 1. Let $Y$ be a pseudometric space, $f\colon X\to Y$ a map that is continuous at every point of $K$, and $U\subseteq Y$ an open set with $f(K)\subseteq U$. Then there are $\varepsilon>0$ and a neighbourhood $V$ of $K$ with
    $B(f(V),\varepsilon)\subseteq U$.
@@ -141,7 +139,7 @@ $$
 $$
 has the following properties.
 
-1. It is $\frac1\delta$-Lipschitz. It is equal to $1$ on $\overline{A}$ and equal to $0$ outside $B(A,\delta)$. So $1_{\overline{A}}\le\varphi_{A,\delta}\le1_{B(A,\delta)}$ for the indicator functions (Section 1, p. 8, (1.1) of {cite}`Billingsley1999`).
+1. It is $\frac1\delta$-Lipschitz. It is equal to $1$ on $\overline{A}$ and equal to $0$ outside $B(A,\delta)$. So $1_{\overline{A}}\le\varphi_{A,\delta}\le1_{B(A,\delta)}$ for the indicator functions.
 1. If $\emptyset\ne A\subseteq A'$ and $\delta\le\delta'$, then $\varphi_{A,\delta}\le\varphi_{A',\delta'}$.
 1. If $(\delta_n)$ is a sequence of positive real numbers with $\delta_n\to0$, then $\varphi_{A,\delta_n}(x)\to1_{\overline{A}}(x)$ for every $x\in X$. The indicator functions of $B(A,\delta_n)$ and of $B[A,\delta_n]$ converge to $1_{\overline{A}}$ in the same way.
 
@@ -191,6 +189,23 @@ $d(a,b)\ge r$ for all $a\in A$ and $b\in B$, then no point has distance less tha
    separated, and none of the thickenings of the line is contained in the complement of the hyperbola.
 
 :::
+
+% history
+
+The thickenings of a set measure how far another set is from it. In this way they lie behind the
+distance that Hausdorff defined in 1914 for the sets of a metric space (Chapter VIII, §6, p. 293
+of {cite}`Hausdorff1914`): two sets are close if each of them lies in a small thickening of the
+other ([](#sec-hausdorff-distance)). Bridson and Haefliger define the distance by the open
+thickenings, which they call neighbourhoods (Chapter I.5, Definition 5.30 of
+{cite}`BridsonHaefliger1999`).
+
+Engelking calls the open thickening of a set a ball about the set, and proves that every
+neighbourhood of a compact set contains one (Section 4.1, p. 249, and Corollary 4.1.14 of
+{cite}`Engelking1989`). The functions of {prf:ref}`prop-thickened-indicator` are used in
+probability theory, where Billingsley shows with them that a probability measure on a metric
+space is determined by the integrals of the bounded uniformly continuous functions (Section 1,
+p. 8 of {cite}`Billingsley1999`). The word thickening, the statements on intersections and the
+positively separated sets follow Mathlib.
 
 % formalisation-note
 

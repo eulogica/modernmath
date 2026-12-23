@@ -6,8 +6,7 @@ bijection is a homeomorphism. Continuous open maps, continuous closed maps, quot
 embeddings are strict; quotient maps are the surjective strict maps, and embeddings the
 injective ones (Proposition~\ref{prop:strict-surjective-injective}). For homomorphisms of
 topological groups, strict maps are the strict morphisms of
-Proposition~\ref{prop:strict-morphisms}, the setting in which Bourbaki uses the word
-\cite[Chapter~III, \S2, no.~8, Definition~1]{Bourbaki1989}.
+Proposition~\ref{prop:strict-morphisms}.
 
 For a map $f\colon X\to Y$, the relation $f(x)=f(x')$ on $X$ is written $E(f)$, as in
 Section~\ref{sec:quotient-spaces}, and $\bar f\colon X/E(f)\to f(X)$ is the bijection that
@@ -21,6 +20,7 @@ $x\mapsto f(x)$ from $X$ onto the subspace $f(X)$ of $Y$ is a quotient map.
 
 \begin{theorem}[Characterisations of strict maps]\label{thm:strict-map-criteria}
 \uses{def:strict-map, def:quotient-space, def:homeomorphism, def:embedding, def:continuous-map}
+\source{\cite[Chapter~I, \S3, no.~5, Proposition~8]{Bourbaki1989}}
 Every strict map is continuous. Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a
 continuous map. The following are equivalent:
 \begin{enumerate}
@@ -33,8 +33,7 @@ continuous map. The following are equivalent:
 \item[(e)] $f(F)$ is closed in the subspace $f(X)$ for every closed set $F\subseteq X$ with
   $f^{-1}(f(F))=F$.
 \end{enumerate}
-The equivalence of (b), (d) and (e) is
-\cite[Chapter~I, \S3, no.~5, Proposition~8]{Bourbaki1989}.
+
 \end{theorem}
 
 \begin{proof}
@@ -135,6 +134,26 @@ bijective. If it were strict, it would be a homeomorphism, and the image $B$ of 
 $[0,\frac12)$ of $[0,1)$ would be open. But
 $\pi^{-1}(B)=\bigcup_{n\in\mathbb{Z}}[n,n+\frac12)$ is not open in $\mathbb{R}$.
 \end{example}
+
+\history
+
+Whether a continuous map determines the topology of its image was first settled for special maps. In
+1927 Alexandroff answered the question for the closed ones: such a map identifies its image with the
+space of its fibres \cite{Alexandroff1927}. In 1932 Baer and Levi showed that this holds for a map
+onto a space exactly when the topology of the image is the finest one for which the map is
+continuous \cite{BaerLevi1932}. For topological groups, van Dantzig asserted in 1932 that every
+continuous homomorphism arises from a quotient \cite{VanDantzig1932}; Freudenthal pointed out in
+1936 that this fails in general, and proved it for open homomorphisms of separable groups
+\cite{Freudenthal1936}.
+
+The criterion of Theorem~\ref{thm:strict-map-criteria} by open and by closed sets is a proposition
+of Bourbaki \cite[Chapter~I, \S3, no.~5, Proposition~8]{Bourbaki1989}, who decomposes every
+continuous map into a surjection onto a quotient space, a bijection, and the inclusion of a
+subspace. Bourbaki gives no name to the maps whose bijection is a homeomorphism, but calls the
+continuous homomorphisms of topological groups with this property strict morphisms
+\cite[Chapter~III, \S2, no.~8, Definition~1]{Bourbaki1989}. The use of the word for maps between
+arbitrary topological spaces, which the text adopts, is that of Mathlib, as is the division of the
+results into Propositions~\ref{prop:strict-map-examples} to~\ref{prop:strict-map-composition}.
 
 % formalisation-note
 

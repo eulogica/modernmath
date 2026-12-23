@@ -52,7 +52,7 @@ such $y$.
 
 The class of *partial recursive functions* is the smallest class $\mathcal{P}$ of
 partial functions $f\colon\subseteq\mathbb{N}^n\to\mathbb{N}$, $n\in\mathbb{N}$, with
-the following properties (Definition II.1.1 of {cite}`Odifreddi1989`).
+the following properties.
 
 1. $\mathcal{P}$ contains the function of $0$ variables with value $0$, the
    successor function $x\mapsto x+1$ and the projections $(x_1,\dots,x_n)\mapsto x_i$,
@@ -95,10 +95,9 @@ recursive*, if it is partial recursive as a partial function with domain
 $X_1\times\dots\times X_n$.
 :::
 
-Some authors define the recursive functions without partial functions, with
+The computable functions on $\mathbb{N}$ can also be defined without partial functions, with
 $\mu$-recursion restricted to functions $g$ such that for every $\bar x$ there is a
-$y$ with $g(y,\bar x)=0$. This gives the same class
-(Corollary II.1.3 of {cite}`Odifreddi1989`).
+$y$ with $g(y,\bar x)=0$. This gives the same class.
 
 :::{prf:proposition} Closure properties
 :label: prop-partial-recursive-closure
@@ -229,11 +228,9 @@ $$
 $$
 :::
 
-An index is a program written as a number. Other systems of indices, coming from
-other models of computation, are used in the literature, for instance in
-Definition II.1.4 of {cite}`Odifreddi1989` and, with Turing programs,
-(Definition 1.5.1 of {cite}`Soare2016`); they lead to the same theorems. The next statement
-says that functions defined by recursion on indices are as simple as the operations
+An index is a program written as a number. Other systems of indices come from other models of
+computation, for instance from Turing machines; they lead to the same theorems. The next
+statement says that functions defined by recursion on indices are as simple as the operations
 that define them.
 
 :::{prf:proposition} Recursion on indices
@@ -390,8 +387,8 @@ We write $\varphi_{e,s}(x)\downarrow$ if $\varphi_{e,s}(x)\neq{\uparrow}$.
 :::
 
 The stage bounds the arguments and the number of nested steps of recursion and search.
-Soare uses the number of steps of a Turing machine, and bounds the index, the argument
-and the value by the stage (Definition 1.6.17 of {cite}`Soare2016`); the properties in the
+One can also take the number of steps of a Turing machine, and bound the index, the argument
+and the value by the stage; the properties in the
 next proposition are the same.
 
 :::{prf:proposition}
@@ -538,12 +535,12 @@ functions ({prf:ref}`prop-primitive-recursive-encoded`(3)).
    otherwise $\varphi_e(x)\uparrow$.
 1. For every $n\geq1$ the partial function
    $(e,x_1,\dots,x_n)\mapsto\varphi_e(x_1,\dots,x_n)$ from $\mathbb{N}^{n+1}$ to
-   $\mathbb{N}$ is partial recursive (Theorem II.1.5 of {cite}`Odifreddi1989`).
+   $\mathbb{N}$ is partial recursive.
 1. The partial recursive function $(e,x)\mapsto\varphi_e(x)$ is universal: for
    every $n\geq1$ and every partial recursive function
    $f\colon\subseteq\mathbb{N}^n\to\mathbb{N}$ there is an $e\in\mathbb{N}$ with
    $f(x_1,\dots,x_n)\simeq\varphi_e(\langle x_1,\dots,x_n\rangle)$ for all
-   $x_1,\dots,x_n\in\mathbb{N}$ (Theorem II.1.8 of {cite}`Odifreddi1989`).
+   $x_1,\dots,x_n\in\mathbb{N}$.
 :::
 
 :::{prf:proof}
@@ -561,9 +558,6 @@ with a primitive recursive function
 (3) is {prf:ref}`thm-index-existence`(2).
 :::
 
-Odifreddi attributes the enumeration theorem and the universal function to Post,
-Turing and Kleene.
-
 :::{prf:theorem} Kleene's normal form
 :label: thm-kleene-normal-form
 
@@ -574,7 +568,7 @@ $$
 \varphi_e(x)\simeq U(\mu w\,T(e,x,w)),
 $$
 where $\mu w\,T(e,x,w)$ is the least $w$ with $T(e,x,w)$, and is undefined if there is
-none (Theorem II.1.2 of {cite}`Odifreddi1989`; Theorem 17.2.5 of {cite}`Soare2016`).
+none.
 :::
 
 :::{prf:proof}
@@ -588,7 +582,7 @@ $\varphi_e(x)\downarrow$, and then every such $w$, in particular the least one, 
 $U(w)=\varphi_e(x)$.
 :::
 
-Odifreddi attributes the normal form to Kleene. It shows that unbounded search is
+{prf:ref}`thm-kleene-normal-form` shows that unbounded search is
 needed only once, and only for total functions:
 
 :::{prf:proposition} Search on total functions
@@ -651,9 +645,8 @@ There is an injective primitive recursive function $S\colon\mathbb{N}^2\to\mathb
 such that for all $e,x\in\mathbb{N}$, all $n\geq1$ and all
 $y_1,\dots,y_n\in\mathbb{N}$
 $$
-\varphi_{S(e,x)}(y_1,\dots,y_n)\simeq\varphi_e(x,y_1,\dots,y_n)
+\varphi_{S(e,x)}(y_1,\dots,y_n)\simeq\varphi_e(x,y_1,\dots,y_n).
 $$
-(Proposition II.1.7 of {cite}`Odifreddi1989`; Theorem 1.5.5 of {cite}`Soare2016`).
 :::
 
 :::{prf:proof}
@@ -689,8 +682,7 @@ y_1,\dots,y_n\rangle\rangle=\langle x,y_1,\dots,y_n\rangle$.
 1. For all $m,n\geq1$ there is an injective primitive recursive function
    $S^m_n\colon\mathbb{N}^{m+1}\to\mathbb{N}$ with $\varphi_{S^m_n(e,\bar x)}(\bar
   y)\simeq\varphi_e(x_1,\dots,x_m,y_1,\dots,y_n)$ for all $e\in\mathbb{N}$,
-   $\bar x\in\mathbb{N}^m$ and $\bar y\in\mathbb{N}^n$
-   (Proposition II.1.7 of {cite}`Odifreddi1989`).
+   $\bar x\in\mathbb{N}^m$ and $\bar y\in\mathbb{N}^n$.
 :::
 
 :::{prf:proof}
@@ -713,11 +705,10 @@ y)\simeq\varphi_e(x_1,\dots,x_m,y_1,\dots,y_n)$. This function is partial recurs
 :label: thm-recursion-theorem
 
 1. For every computable function $f\colon\mathbb{N}\to\mathbb{N}$ there is an
-   $e\in\mathbb{N}$ with $\varphi_e=\varphi_{f(e)}$
-   (Theorem II.2.10 of {cite}`Odifreddi1989`; Theorem 2.2.1 of {cite}`Soare2016`).
+   $e\in\mathbb{N}$ with $\varphi_e=\varphi_{f(e)}$.
 1. For every partial recursive function $g\colon\subseteq\mathbb{N}^2\to\mathbb{N}$
    there is an $e\in\mathbb{N}$ with $\varphi_e(x)\simeq g(e,x)$ for all
-   $x\in\mathbb{N}$ (Theorem II.2.13 of {cite}`Odifreddi1989`).
+   $x\in\mathbb{N}$.
 :::
 
 :::{prf:proof}
@@ -741,9 +732,8 @@ $x,y\in\mathbb{N}$. By (1) there is an $e$ with $\varphi_e=\varphi_{f(e)}$, and
 $\varphi_{f(e)}(x)\simeq g(e,x)$ for all $x$.
 :::
 
-Both parts of {prf:ref}`thm-recursion-theorem` are attributed to Kleene by
-Odifreddi. Part (2) says that in the definition of a partial recursive function one
-may use an index of the function that is being defined.
+Part (2) of {prf:ref}`thm-recursion-theorem` says that in the definition of a partial recursive
+function one may use an index of the function that is being defined.
 
 :::{prf:proposition}
 :label: prop-ackermann-computable
@@ -786,15 +776,49 @@ Thus $A(m,n)=\varphi_{c(m)}(n)$, and $A$ is partial recursive by
 By {prf:ref}`thm-ackermann-not-primitive-recursive` the Ackermann function is thus
 a computable function that is not primitive recursive.
 
+% history
+
+Until the 1930s the functions called recursive were those that are now called primitive
+recursive. Ackermann showed in 1928 that recursions of a more general kind lead beyond them:
+Ackermann's function grows faster than all of them {cite:p}`Ackermann1928`. In lectures at
+Princeton in 1934 Gödel, refining a suggestion of Herbrand, defined the general recursive
+functions by systems of equations from which their values can be derived (Section 17.2.4 of
+{cite}`Soare2016`). Kleene studied this notion in 1936 by numbering the formulas. Kleene proved
+that a total function is general recursive exactly when it is obtained from two primitive
+recursive functions by one search for a least number, as in {prf:ref}`thm-kleene-normal-form`
+{cite:p}`Kleene1936`. In the same year Church proposed to identify the effectively calculable
+functions with the recursive ones, and gave a function of number theory that is not among them
+{cite:p}`Church1936`.
+
+These functions were total. Kleene was the first to consider partial recursive functions
+(Section 17.2.4 of {cite}`Soare2016`), in a paper of 1938 on notations for ordinal numbers
+{cite:p}`Kleene1938`. Odifreddi traces to this paper {prf:ref}`def-partial-recursive`, the
+normal form of partial functions, the $s$-$m$-$n$ theorem and both parts of
+{prf:ref}`thm-recursion-theorem` (Sections II.1 and II.2 of {cite}`Odifreddi1989`). The
+enumeration theorem and the universal function ({prf:ref}`thm-universal-function`) are
+attributed there also to Post, for work of 1922 that was printed only in 1965, and to Turing
+(Theorems II.1.5 and II.1.8 of {cite}`Odifreddi1989`), who constructed in 1936 a machine that
+imitates all the others {cite:p}`Turing1936`.
+
+The definition of the indices by pairing, composition, recursion and search on functions of one
+variable, the evaluation at a stage of {prf:ref}`def-stage-evaluation` and the proof that it is
+primitive recursive are those of Carneiro's formalisation of the theory {cite:p}`Carneiro2019`.
+For the statements the text follows the books of Odifreddi {cite:p}`Odifreddi1989` and Soare
+{cite:p}`Soare2016`. There the indices are different: Odifreddi numbers the definitions of
+functions of several variables (Definition II.1.4 of {cite}`Odifreddi1989`), and Soare numbers
+Turing programs (Definition 1.5.1 of {cite}`Soare2016`) and evaluates them for a bounded number
+of steps (Definition 1.6.17 of {cite}`Soare2016`). Rogers studied in 1958 the numberings that
+can be translated effectively into the standard one and back {cite:p}`Rogers1958`; they are
+those for which the enumeration theorem and the $s$-$m$-$n$ theorem hold (Proposition II.5.3 of
+{cite}`Odifreddi1989`). That the total functions among the partial recursive ones are those
+obtained by search on total functions alone is Corollary II.1.3 of {cite}`Odifreddi1989`.
+
 % formalisation-note
 
 The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/Computability/Partrec.lean`,
-`Mathlib/Computability/PartrecBasis.lean`,
-`Mathlib/Computability/PartrecCode.lean` and
-`Mathlib/Computability/RE.lean` (by Mario Carneiro) and, for the Ackermann
-function, `Mathlib/Computability/Ackermann.lean` (by Violeta Hernández
-Palacios). The normal form of {prf:ref}`thm-kleene-normal-form` and the version
-with several parameters of the $s$-$m$-$n$ theorem,
-{prf:ref}`cor-smn-parameters`, are not stated there. Carneiro describes
-the design of this development in {cite}`Carneiro2019`.
+`Mathlib/Computability/Partrec.lean`, `Mathlib/Computability/PartrecBasis.lean`,
+`Mathlib/Computability/PartrecCode.lean` and `Mathlib/Computability/RE.lean` (by Mario Carneiro)
+and, for the Ackermann function, `Mathlib/Computability/Ackermann.lean` (by Violeta Hernández
+Palacios). The normal form of {prf:ref}`thm-kleene-normal-form` and the version with several
+parameters of the $s$-$m$-$n$ theorem, {prf:ref}`cor-smn-parameters`, are not stated there.
+Carneiro describes the design of this development in {cite}`Carneiro2019`.

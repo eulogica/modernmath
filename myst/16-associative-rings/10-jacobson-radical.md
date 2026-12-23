@@ -7,23 +7,20 @@ zero radical, the J-semisimple rings, generalise the semisimple rings to rings
 without chain conditions, and a ring is semisimple exactly when it is
 J-semisimple and left artinian. Nakayama's lemma, the most used property of
 the radical, says that the radical cannot cover a non-zero finitely generated
-module. Lam places Jacobson's paper of 1945 at the origin of the general
-theory (p. 49 of {cite}`Lam2001`).
+module.
 
 :::{prf:definition} Jacobson radical
 :label: def-jacobson-radical
 
 The *Jacobson radical* $\mathrm{rad}\,R$ of a non-zero ring $R$ is the
-intersection of all maximal left ideals of $R$; for $R=0$ it is $0$
-(p. 50 of {cite}`Lam2001`). The *annihilator* of a left $R$-module $M$ is the
-ideal $\mathrm{ann}\,M=\{r\in R:rM=0\}$ (p. 50 of {cite}`Lam2001`).
+intersection of all maximal left ideals of $R$; for $R=0$ it is $0$. The *annihilator* of a left $R$-module $M$ is the
+ideal $\mathrm{ann}\,M=\{r\in R:rM=0\}$.
 :::
 
 :::{prf:lemma}
 :label: lem-jacobson-radical
 
-For an element $y$ of a ring $R$ the following are equivalent
-(Lemmas 4.1 and 4.3 of {cite}`Lam2001`):
+For an element $y$ of a ring $R$ the following are equivalent:
 
 1. $y\in\mathrm{rad}\,R$;
 1. $1-xy$ has a left inverse for every $x\in R$;
@@ -41,7 +38,7 @@ so $y\in\mathfrak{m}$. By (1)$\Leftrightarrow$(3), $\mathrm{rad}\,R$ is the
 intersection of the annihilators of the simple modules, hence an ideal. So
 (1) gives $yz,xyz\in\mathrm{rad}\,R$; by (2) there is $u$ with
 $u(1-xyz)=1$, and $u=1+uxyz$ has a left inverse too, so $u$ and $1-xyz$ are
-units (Lemmas 4.1 and 4.3, and Corollary 4.2 of {cite}`Lam2001`).
+units.
 :::
 
 :::{prf:corollary}
@@ -50,27 +47,26 @@ units (Lemmas 4.1 and 4.3, and Corollary 4.2 of {cite}`Lam2001`).
 For every ring $R$, $\mathrm{rad}\,R$ is the intersection of the annihilators
 of the simple left $R$-modules; in particular it is an ideal. It is the
 largest left ideal $\mathfrak{A}$ with $1+\mathfrak{A}$ contained in the group
-of units, and it is also the intersection of the maximal right ideals of $R$
-(Corollaries 4.2 and 4.5 of {cite}`Lam2001`).
+of units, and it is also the intersection of the maximal right ideals of $R$.
 :::
 
 :::{prf:definition} J-semisimple ring
 :label: def-j-semisimple
 
 A ring $R$ is *Jacobson semisimple*, or *J-semisimple*, or
-*semiprimitive*, if $\mathrm{rad}\,R=0$ (Definition 4.7 of {cite}`Lam2001`).
+*semiprimitive*, if $\mathrm{rad}\,R=0$.
 If $\mathfrak{A}$ is an ideal contained in $\mathrm{rad}\,R$, then
 $\mathrm{rad}(R/\mathfrak{A})=(\mathrm{rad}\,R)/\mathfrak{A}$; in particular
 $R/\mathrm{rad}\,R$ is J-semisimple, and it has the same simple left modules
-as $R$ (Propositions 4.6 and 4.8 of {cite}`Lam2001`).
+as $R$.
 :::
 
 :::{prf:remark}
 :label: rem-semisimple-terminology
 
-Lam warns that many books and papers call J-semisimple rings semisimple; in
-the entries on rings and modules, as in his book, a semisimple ring is one whose modules are all
-semisimple ({prf:ref}`def-semisimple-ring`) (p. 52 of {cite}`Lam2001`). The
+The word *semisimple* is also used for J-semisimple rings. In
+the entries on rings and modules a semisimple ring is one whose modules are all
+semisimple ({prf:ref}`def-semisimple-ring`). The
 entries on C*-algebras use the other convention: {prf:ref}`cor-semisimple`
 there says that the kernels of the algebraically irreducible representations
 of a C*-algebra intersect in $0$. For a unital C*-algebra $A$ it follows that
@@ -86,10 +82,9 @@ algebraically irreducible representation, by
 
 A one-sided ideal is *nil* if all its elements are nilpotent, and
 *nilpotent* if $\mathfrak{A}^n=0$ for some $n$, that is, if all products
-of $n$ of its elements vanish (Definition 4.9 of {cite}`Lam2001`). Every nil left
-or right ideal is contained in $\mathrm{rad}\,R$ (Lemma 4.11 of {cite}`Lam2001`).
-A finite sum of nilpotent left ideals is nilpotent
-(Lemma 4.10 of {cite}`Lam2001`).
+of $n$ of its elements vanish. Every nil left
+or right ideal is contained in $\mathrm{rad}\,R$.
+A finite sum of nilpotent left ideals is nilpotent.
 :::
 
 :::{prf:proof}
@@ -100,15 +95,13 @@ right ideals are handled by the left-right symmetry of
 {prf:ref}`cor-jacobson-radical`. If $\mathfrak{A}^n=\mathfrak{B}^n=0$,
 every product of $2n$ elements of $\mathfrak{A}+\mathfrak{B}$ expands into
 products with at least $n$ factors from $\mathfrak{A}$ or $n$ factors from
-$\mathfrak{B}$, which vanish since these are left ideals
-(Lemmas 4.10 and 4.11 of {cite}`Lam2001`).
+$\mathfrak{B}$, which vanish since these are left ideals.
 :::
 
 :::{prf:theorem} Nakayama's lemma
 :label: thm-nakayama
 
-For a left ideal $J$ of a ring $R$ the following are equivalent
-(Lemma 4.22 of {cite}`Lam2001`):
+For a left ideal $J$ of a ring $R$ the following are equivalent:
 
 1. $J\subseteq\mathrm{rad}\,R$;
 1. for every finitely generated left $R$-module $M$, $JM=M$ implies
@@ -116,10 +109,6 @@ For a left ideal $J$ of a ring $R$ the following are equivalent
 1. for all left $R$-modules $N\subseteq M$ with $M/N$ finitely generated,
    $N+JM=M$ implies $N=M$.
 
-Lam reports that the idea goes back to W. Krull in the commutative case, with
-the module-theoretic forms due to G. Azumaya and T. Nakayama, and that
-Nakayama himself suggested the names Krull–Azumaya and Jacobson–Azumaya
-for the commutative and noncommutative cases (p. 61 of {cite}`Lam2001`).
 :::
 
 :::{prf:proof}
@@ -130,15 +119,13 @@ JR\subseteq\mathrm{rad}\,R$, since $\mathrm{rad}\,R$ is an ideal
 $m_1\in Rm_2+\dots+Rm_k$, a contradiction. Applying
 (2) to $M/N$ gives (3). For (3)$\Rightarrow$(1), if $y\in J$ lies outside a
 maximal left ideal $\mathfrak{m}$, then $\mathfrak{m}+JR=R$, and (3) with
-$M=R$ and $N=\mathfrak{m}$ gives $\mathfrak{m}=R$, a contradiction
-(Lemma 4.22 of {cite}`Lam2001`).
+$M=R$ and $N=\mathfrak{m}$ gives $\mathfrak{m}=R$, a contradiction.
 :::
 
 :::{prf:theorem}
 :label: thm-semisimple-j-semisimple
 
-For a ring $R$ the following are equivalent
-(Theorem 4.14 of {cite}`Lam2001`):
+For a ring $R$ the following are equivalent:
 
 1. $R$ is semisimple;
 1. $R$ is J-semisimple and left artinian;
@@ -154,34 +141,32 @@ and $\mathrm{rad}\,R=0$, the descending chain condition makes $0$ the
 intersection of finitely many maximal left ideals
 $\mathfrak{m}_1,\dots,\mathfrak{m}_n$, so $R$ embeds in the semisimple module
 $\bigoplus_iR/\mathfrak{m}_i$ and is semisimple by
-{prf:ref}`prop-semisimple-module`. Lam also proves (3)$\Rightarrow$(1)
-(Theorem 4.14 and p. 55 of {cite}`Lam2001`).
+{prf:ref}`prop-semisimple-module`. The implication (3)$\Rightarrow$(1) is given here
+without proof.
 :::
 
 :::{prf:proposition}
 :label: prop-regular-j-semisimple
 
-Von Neumann regular rings are J-semisimple (Corollary 4.24 of {cite}`Lam2001`). A ring is semisimple if and only
-if it is left noetherian and von Neumann regular (Theorem 4.25 of {cite}`Lam2001`).
+Von Neumann regular rings are J-semisimple. A ring is semisimple if and only
+if it is left noetherian and von Neumann regular.
 For a semisimple right module $M$ over a ring $k$, the ring $\mathrm{End}(M_k)$
-is von Neumann regular (Proposition 4.27 of {cite}`Lam2001`); for instance, the
+is von Neumann regular; for instance, the
 endomorphism ring of an infinite-dimensional vector space is von Neumann
-regular but not semisimple (p. 63 of {cite}`Lam2001`).
+regular but not semisimple.
 :::
 
 :::{prf:proof}
 If $a=axa$ and $a\in\mathrm{rad}\,R$, then $a(1-xa)=0$ with $1-xa$ a unit,
-so $a=0$ (Corollary 4.24 of {cite}`Lam2001`). In a left noetherian von Neumann
+so $a=0$. In a left noetherian von Neumann
 regular ring every left ideal is finitely generated, hence generated by an
-idempotent and a direct summand of ${}_RR$ (Theorems 4.23
-and 4.25 of {cite}`Lam2001`).
+idempotent and a direct summand of ${}_RR$.
 :::
 
 :::{prf:example}
 :label: ex-radicals
 
-The following computations are in (pp. 56–58 and Corollaries 4.16
-and 4.17 of {cite}`Lam2001`).
+The radicals of some rings are as follows.
 
 1. The ring $\mathbb{Z}$ is J-semisimple, and so is every simple ring.
 1. If $k$ is a division ring and $R$ is the ring of upper triangular
@@ -201,10 +186,9 @@ and 4.17 of {cite}`Lam2001`).
 Let $R$ be an algebra over a field $k$. An element of $\mathrm{rad}\,R$ is
 algebraic over $k$ if and only if it is nilpotent; hence if every element of
 $R$ is algebraic over $k$, then $\mathrm{rad}\,R$ is the largest nil ideal of
-$R$ (Proposition 4.18 and Corollary 4.19 of {cite}`Lam2001`). The same conclusion
+$R$. The same conclusion
 holds whenever $\dim_kR$ is smaller than the cardinality of $k$, for instance
-for countably generated algebras over uncountable fields; Lam attributes this
-to Amitsur (Theorem 4.20 and Corollary 4.21 of {cite}`Lam2001`).
+for countably generated algebras over uncountable fields.
 :::
 
 :::{prf:proof}
@@ -212,6 +196,41 @@ If $x\in\mathrm{rad}\,R$ satisfies $x^r+a_1x^{r+1}+\dots+a_nx^{r+n}=0$, then
 $x^r(1+a_1x+\dots+a_nx^n)=0$, and the second factor is a unit by
 {prf:ref}`lem-jacobson-radical`, so $x^r=0$. For an algebraic algebra the
 radical is therefore nil, and it contains every nil ideal by
-{prf:ref}`lem-nil-radical` (Proposition 4.18 and
-Corollary 4.19 of {cite}`Lam2001`).
+{prf:ref}`lem-nil-radical`.
 :::
+
+% history
+
+The radical of a ring was at first its largest nilpotent ideal. Lam tells how this notion came
+about (pp. 48–49 of {cite}`Lam2001`). Cartan had defined the radical of a Lie algebra as its
+largest solvable ideal, and Wedderburn gave the structure theory of associative algebras of
+finite dimension with the largest nilpotent ideal in its place {cite:p}`Wedderburn1908`. In 1927
+Artin extended the theory to rings with chain conditions {cite:p}`Artin1927Hyperkomplex`. For
+rings without such conditions a largest nilpotent ideal need not exist. In 1930 Köthe therefore
+gave the name to a largest nil ideal which contains all one-sided nil ideals, and studied the
+rings that have one with a completely reducible quotient {cite:p}`Koethe1930`.
+
+Perlis characterised the radical of an algebra of finite dimension by its units in 1942: it
+consists of the elements $z$ such that $u+z$ is a unit for every unit $u$ {cite:p}`Perlis1942`.
+Jacobson defined the radical of an arbitrary ring in 1945, as the sum of the right ideals $I$
+such that $1+z$ has a right inverse for all $z\in I$, and proved that the definition is
+symmetric and gives the intersection of the maximal right ideals {cite:p}`Jacobson1945Radical`.
+Lam places this paper at the origin of the general theory (p. 49 of {cite}`Lam2001`). The
+history of these results, with the places in the papers, is in the notes of Goodearl and
+Warfield (Chapter 3, Notes of {cite}`GoodearlWarfield2004`). That a ring is semisimple if and
+only if it is artinian without nilpotent ideals other than zero, a form of
+{prf:ref}`thm-semisimple-j-semisimple`, goes back to Noether {cite:p}`Noether1929`.
+
+Nakayama's lemma was first proved by Jacobson, for right ideals of the ring that are contained
+in the radical. Azumaya carried the proof over to finitely generated modules in 1951
+{cite:p}`Azumaya1951`, and Nakayama derived it from a more general result in the same year
+{cite:p}`Nakayama1951`. For ideals of commutative rings it was used before by Krull (p. 61 of
+{cite}`Lam2001`). Lam reports that Nakayama proposed to name it after Krull and Azumaya in the
+commutative case, and after Jacobson and Azumaya otherwise.
+
+The second part of {prf:ref}`prop-algebraic-radical`, on algebras whose dimension is smaller
+than the cardinality of the field, is due to Amitsur {cite:p}`Amitsur1956`. The text follows
+Section 4 of Lam's book, where J-semisimple rings are kept apart from semisimple rings; Lam
+warns that many books and papers call the former semisimple (p. 52 of {cite}`Lam2001`). The
+regular rings of {prf:ref}`prop-regular-j-semisimple` come from von Neumann
+([](#sec-regular-rings)).

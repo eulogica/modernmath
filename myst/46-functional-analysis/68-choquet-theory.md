@@ -10,11 +10,10 @@ extreme point. The sets in which every point has exactly one maximal representin
 simplices. They are characterised by order properties of the space of continuous affine functions, and they include the
 spaces of probability measures on compact spaces.
 
-The first two subsections prove the representation theorem of Choquet, Bishop and de Leeuw. The third one is about simplices:
-the separation theorem of Edwards, closed faces and retractions onto them, and inverse limits. The last one
-transfers the representation theorem to spaces of continuous functions on a compact space. The theory is presented
-in the books of Alfsen {cite}`Alfsen1971` and of Lukeš, Malý, Netuka and Spurný {cite}`LukesMalyNetukaSpurny2010` and in the
-survey of Fonf, Lindenstrauss and Phelps {cite}`FonfLindenstraussPhelps2001`.
+The first two subsections prove the Choquet–Bishop–de Leeuw theorem. The third one is about
+simplices: Edwards's separation theorem, closed faces and retractions onto them, and inverse
+limits. The last one transfers the representation theorem to spaces of continuous functions on a
+compact space.
 
 (sec-barycentres)=
 ## Barycentres and envelopes
@@ -36,14 +35,14 @@ $\mu(f)=\int f\,d\mu$, and $\delta_t$ is the point mass at $t\in K$. A Borel set
 $|\mu|(K\setminus B)=0$. The set $P(K)$ has the weak* topology. It is convex and compact by
 {prf:ref}`thm-banach-alaoglu`, since it consists of the $\mu$ in the unit ball of $M(K)$ with $\mu(1)=1$ and
 $\mu(f)\geq0$ for $f\geq0$. If $L$ is a closed subset of $K$, then $P(L)$ is identified with the set of the
-$\mu\in P(K)$ that are carried by $L$. See Sections I.1 and I.2 of {cite}`Alfsen1971`.
+$\mu\in P(K)$ that are carried by $L$.
 :::
 
 :::{prf:definition} Baire sets
 :label: def-baire-sets
 
 The *Baire sets* of a compact Hausdorff space $K$ are the elements of the smallest $\sigma$-algebra on $K$ for which all functions in $C(K)$ are
-measurable. The closed $G_\delta$ sets generate this $\sigma$-algebra (Section I.2 of {cite}`Alfsen1971`). So if $K$ is metrizable, the Baire sets are the Borel sets.
+measurable. The closed $G_\delta$ sets generate this $\sigma$-algebra. So if $K$ is metrizable, the Baire sets are the Borel sets.
 :::
 
 :::{prf:lemma}
@@ -55,8 +54,6 @@ Let $K$ be a compact Hausdorff space and $\mu\in M^+(K)$.
    $\mu(u)=\inf\{\mu(g):g\in\mathcal{D}\}$. In particular $\mu(u)=\inf\{\mu(g):g\in C(K),\ g\geq u\}$ for every bounded upper semicontinuous function $u$
    on $K$.
 2. For every Baire set $B$ the number $\mu(B)$ is the supremum of the numbers $\mu(F)$, where $F$ is a closed $G_\delta$ set contained in $B$.
-
-See Theorem A.84 and Lemma A.89 of {cite}`LukesMalyNetukaSpurny2010`.
 :::
 
 :::{prf:proof}
@@ -84,8 +81,6 @@ Let $X$ be a compact convex set.
    $X$ with $u(x)<v(x)$ for all $x\in X$. Then there is $a\in A(X)$ with $u(x)<a(x)<v(x)$ for all $x\in X$.
 3. Let $v$ be a bounded lower semicontinuous convex function on $X$, $x_0\in X$ and $s<v(x_0)$. Then there is
    $a\in A(X)$ with $a(x_0)>s$ and $a(x)<v(x)$ for all $x\in X$.
-
-See Propositions I.1.1 and I.1.2 of {cite}`Alfsen1971`.
 :::
 
 :::{prf:proof}
@@ -121,8 +116,6 @@ Let $X$ be a compact convex set.
 2. The map $r\colon P(X)\to X$ is continuous, it preserves convex combinations, and $r(\delta_x)=x$ for $x\in X$.
 3. If $L$ is a nonempty closed subset of $X$, then the closed convex hull of $L$ is the set of the barycentres of the
    $\mu\in P(X)$ that are carried by $L$.
-
-See Propositions I.2.1 and I.2.2 of {cite}`Alfsen1971`, Propositions 2.38 and 2.39 of {cite}`LukesMalyNetukaSpurny2010`.
 If $r(\mu)=x$, one says that $\mu$ *represents* $x$.
 :::
 
@@ -151,8 +144,7 @@ applied to $C$. Since the restrictions to $C$ of the functions in $A(X)$ are in 
 :label: lem-simple-measures
 
 Let $X$ be a compact convex set, $\mu\in P(X)$, $g\in C(X)$ and $\varepsilon>0$. There are points $x_1,\dots,x_n$ of $X$ and
-$t_1,\dots,t_n>0$ with $\sum_jt_j=1$, $\sum_jt_jx_j=r(\mu)$ and $|\sum_jt_jg(x_j)-\mu(g)|\leq\varepsilon$
-(Proposition I.2.3 of {cite}`Alfsen1971`).
+$t_1,\dots,t_n>0$ with $\sum_jt_j=1$, $\sum_jt_jx_j=r(\mu)$ and $|\sum_jt_jg(x_j)-\mu(g)|\leq\varepsilon$.
 :::
 
 :::{prf:proof}
@@ -163,11 +155,11 @@ $x_j=r(\mu_j)$. By {prf:ref}`thm-barycentre`(3), $x_j\in W_j$, so $|g(x_j)-\mu_j
 $\mu=\sum_jt_j\mu_j$, the assertion follows from {prf:ref}`thm-barycentre`(2).
 :::
 
-:::{prf:theorem} Bauer
+:::{prf:theorem} Bauer's characterisation of extreme points
 :label: thm-bauer-extreme-points
 
 A point $x$ of a compact convex set $X$ is an extreme point of $X$ if and only if $\delta_x$ is the only probability measure on $X$
-with barycentre $x$ (Corollary I.2.4 of {cite}`Alfsen1971`), Theorem 2.40 of {cite}`LukesMalyNetukaSpurny2010`.
+with barycentre $x$.
 :::
 
 :::{prf:proof}
@@ -191,7 +183,7 @@ $$
 \end{aligned}
 $$
 
-So $\check f=-\widehat{(-f)}$ and $\check f\leq f\leq\hat f$ (Section I.1 of {cite}`Alfsen1971`).
+So $\check f=-\widehat{(-f)}$ and $\check f\leq f\leq\hat f$.
 :::
 
 :::{prf:lemma}
@@ -211,8 +203,6 @@ Let $X$ be a compact convex set and $f$ and $g$ bounded functions on $X$.
 
    where the supremum is over all $n\geq1$, $x_j\in X$ and $t_j\geq0$ with $\sum_jt_j=1$ and $\sum_jt_jx_j=x$.
 4. A point $x\in X$ is extreme if and only if $\hat h(x)=h(x)$ for all $h\in C(X)$.
-
-See Proposition I.1.6, Corollary I.3.6 and Proposition I.4.1 of {cite}`Alfsen1971`.
 :::
 
 :::{prf:proof}
@@ -237,8 +227,7 @@ and let $r(\mu)=x$. Then $\mu(h)\leq\hat h(x)=h(x)$ for $h$ and for $-h$, so $\m
 :label: prop-semicontinuous-barycentre
 
 Let $X$ be a compact convex set, $\mu\in P(X)$ and $f$ a bounded convex function on $X$ that is lower semicontinuous or upper
-semicontinuous. Then $f(r(\mu))\leq\mu(f)$. If moreover $f$ is affine, then $f(r(\mu))=\mu(f)$
-(Proposition 4.7 of {cite}`LukesMalyNetukaSpurny2010`).
+semicontinuous. Then $f(r(\mu))\leq\mu(f)$. If moreover $f$ is affine, then $f(r(\mu))=\mu(f)$.
 :::
 
 :::{prf:proof}
@@ -255,7 +244,7 @@ The infimum of the numbers $\mu(g)$ is $\mu(f)$ by {prf:ref}`lem-regular-measure
 
 Semicontinuity cannot be omitted. The function that assigns to a probability measure on $[0,1]$ the total mass of its atoms is affine
 and of the second Baire class. It is $1$ at the point masses and $0$ at Lebesgue measure, which is the barycentre of the image of
-Lebesgue measure under $t\mapsto\delta_t$ (Example I.2.10 of {cite}`Alfsen1971`).
+Lebesgue measure under $t\mapsto\delta_t$.
 
 :::{prf:lemma}
 :label: lem-affine-dual
@@ -266,8 +255,6 @@ Let $X$ be a compact convex set.
    one $x\in X$ with $\varphi(a)=a(x)$ for all $a\in A(X)$.
 2. For every $\varphi\in A(X)^*$ there are $x,y\in X$ and $s,t\geq0$ with $\varphi(a)=sa(x)-ta(y)$ for all $a\in A(X)$.
 3. A linear subspace of $A(X)$ that contains the constants and separates the points of $X$ is dense in $A(X)$.
-
-Compare Corollary I.1.5 of {cite}`Alfsen1971`, Proposition 2.8 of {cite}`FonfLindenstraussPhelps2001`.
 :::
 
 :::{prf:proof}
@@ -289,7 +276,7 @@ $$
 \operatorname{ext}X=\{x\in X:\hat f(x)=f(x)\}.
 $$
 
-In particular $\operatorname{ext}X$ is a $G_\delta$ subset of $X$ (Theorem I.4.3 and Corollary I.4.4 of {cite}`Alfsen1971`).
+In particular $\operatorname{ext}X$ is a $G_\delta$ subset of $X$.
 :::
 
 :::{prf:proof}
@@ -313,8 +300,7 @@ $\hat f-f\geq0$ is upper semicontinuous, so the set of its zeros is the intersec
 
 Let $X$ be a compact convex set. For $\mu,\nu\in M^+(X)$ one writes $\mu\prec\nu$ if $\mu(f)\leq\nu(f)$ for every continuous
 convex function $f$ on $X$. This relation is the *Choquet order*. A measure $\mu\in M^+(X)$ is *maximal* if
-$\mu\prec\nu$ implies $\nu=\mu$ for all $\nu\in M^+(X)$, and $\mu\in M(X)$ is a *boundary measure* if $|\mu|$ is maximal
-(Sections I.3 and I.4 of {cite}`Alfsen1971`), Definitions 3.19 and 3.57 of {cite}`LukesMalyNetukaSpurny2010`.
+$\mu\prec\nu$ implies $\nu=\mu$ for all $\nu\in M^+(X)$, and $\mu\in M(X)$ is a *boundary measure* if $|\mu|$ is maximal.
 :::
 
 :::{prf:lemma}
@@ -326,8 +312,6 @@ Let $X$ be a compact convex set and $\mu,\nu\in M^+(X)$.
    $\mu(X)=\nu(X)$. For $x\in X$ and $\nu\in P(X)$ the relation $\delta_x\prec\nu$ is equivalent to $r(\nu)=x$.
 2. If $\mu\prec\nu$ and $f\in C(X)$, then $\nu(f)\leq\mu(\hat f)$.
 3. For every $f\in C(X)$ there is $\nu\in M^+(X)$ with $\mu\prec\nu$ and $\nu(f)=\mu(\hat f)$.
-
-See Propositions I.3.1 and I.3.5 of {cite}`Alfsen1971`.
 :::
 
 :::{prf:proof}
@@ -347,7 +331,7 @@ $$
 continuous and convex, then $\widehat{-g}=-g$ by {prf:ref}`lem-envelopes`(1), so $-\nu(g)\leq\mu(\widehat{-g})=-\mu(g)$. Hence $\mu\prec\nu$.
 :::
 
-:::{prf:theorem} Mokobodzki
+:::{prf:theorem} Mokobodzki's characterisation of maximal measures
 :label: thm-mokobodzki
 
 For a compact convex set $X$ and $\mu\in M^+(X)$ the following are equivalent:
@@ -355,8 +339,6 @@ For a compact convex set $X$ and $\mu\in M^+(X)$ the following are equivalent:
 1. $\mu$ is maximal;
 2. $\mu(\hat f)=\mu(f)$ for every $f\in C(X)$;
 3. $\mu(\hat f)=\mu(f)$ for every continuous convex function $f$ on $X$.
-
-See Proposition I.4.5 of {cite}`Alfsen1971`, Theorem 3.58 of {cite}`LukesMalyNetukaSpurny2010`.
 :::
 
 :::{prf:proof}
@@ -376,8 +358,6 @@ Let $X$ be a compact convex set.
 4. The boundary measures form a linear subspace of $M(X)$ that contains with $\mu$ the measures $|\mu|$, $\mu^+$ and $\mu^-$.
 5. If $\theta\colon X\to Y$ is an affine homeomorphism, then $\mu\in M^+(X)$ is maximal if and only if its image
    $B\mapsto\mu(\theta^{-1}(B))$ is a maximal measure on $Y$.
-
-See Corollaries 3.59 and 3.60, Proposition 3.69 and Theorem 3.70 of {cite}`LukesMalyNetukaSpurny2010`.
 :::
 
 :::{prf:proof}
@@ -391,8 +371,7 @@ functions, so (5) is clear.
 :label: thm-maximal-existence
 
 Let $X$ be a compact convex set. For every $\mu\in M^+(X)$ there is a maximal measure $\nu$ with $\mu\prec\nu$. In particular every
-point of $X$ is the barycentre of a maximal probability measure
-(Lemma I.4.7 and Theorem I.4.8 of {cite}`Alfsen1971`), Theorem 3.65 of {cite}`LukesMalyNetukaSpurny2010`.
+point of $X$ is the barycentre of a maximal probability measure.
 :::
 
 :::{prf:proof}
@@ -403,12 +382,12 @@ an element of $M^+(X)$, and it is an upper bound of $\mathcal{C}$. So there is a
 statement is the case $\mu=\delta_x$, by {prf:ref}`lem-choquet-order`(1).
 :::
 
-:::{prf:theorem} Choquet
+:::{prf:theorem} Choquet's theorem
 :label: thm-choquet-representation
 
 Let $X$ be a metrizable compact convex set. A measure $\mu\in M^+(X)$ is maximal if and only if
 $\mu(X\setminus\operatorname{ext}X)=0$. So for every $x\in X$ there is a probability measure $\mu$ on $X$ with
-$\mu(\operatorname{ext}X)=1$ and barycentre $x$ (Corollary I.4.9 of {cite}`Alfsen1971`), Corollary 3.62 of {cite}`LukesMalyNetukaSpurny2010`.
+$\mu(\operatorname{ext}X)=1$ and barycentre $x$.
 :::
 
 :::{prf:proof}
@@ -417,16 +396,14 @@ $\mu$ is carried by $\{\hat f=f\}=\operatorname{ext}X$. The converse is {prf:ref
 statement follows from {prf:ref}`thm-maximal-existence`.
 :::
 
-In a compact convex set that is not metrizable the set $\operatorname{ext}X$ need not be a Borel set
-(Section VII of {cite}`BishopDeLeeuw1959`), Section 2 of {cite}`FonfLindenstraussPhelps2001`. The following lemma reduces statements about sequences
-of functions to the metrizable case.
+In a compact convex set that is not metrizable the set $\operatorname{ext}X$ need not be a Borel
+set. The following lemma reduces statements about sequences of functions to the metrizable case.
 
 :::{prf:lemma}
 :label: lem-sequence-maximum
 
 Let $(f_n)$ be a sequence of bounded lower semicontinuous convex functions on a compact convex set $X$ that is uniformly bounded
-above, and let $c\in\mathbb{R}$. If $\limsup_nf_n(x)\leq c$ for all $x\in\operatorname{ext}X$, then $\limsup_nf_n(x)\leq c$ for all $x\in X$
-(Proposition I.4.10 of {cite}`Alfsen1971`).
+above, and let $c\in\mathbb{R}$. If $\limsup_nf_n(x)\leq c$ for all $x\in\operatorname{ext}X$, then $\limsup_nf_n(x)\leq c$ for all $x\in X$.
 :::
 
 :::{prf:proof}
@@ -448,7 +425,7 @@ $$
 $$
 :::
 
-:::{prf:theorem} Choquet–Bishop–de Leeuw
+:::{prf:theorem} Choquet–Bishop–de Leeuw theorem
 :label: thm-choquet-bishop-de-leeuw
 
 Let $\mu$ be a maximal measure on a compact convex set $X$.
@@ -458,9 +435,7 @@ Let $\mu$ be a maximal measure on a compact convex set $X$.
 2. $\mu(B)=0$ for every Baire set $B\subseteq X$ that contains no extreme point of $X$.
 3. $\mu$ is carried by the closure of $\operatorname{ext}X$.
 
-So every point of $X$ is the barycentre of a probability measure with these properties
-(Proposition I.4.6, Theorem I.4.8 and Corollary I.4.12 with its Remark of {cite}`Alfsen1971`),
-Theorem 3.79 of {cite}`LukesMalyNetukaSpurny2010`.
+So every point of $X$ is the barycentre of a probability measure with these properties.
 :::
 
 :::{prf:proof}
@@ -482,14 +457,15 @@ $\operatorname{ext}X$. The set $\{g=1\}$ is a closed $G_\delta$ set without extr
 regular, and the last statement follows from {prf:ref}`thm-maximal-existence`.
 :::
 
-Bishop and de Leeuw prove the last statement of the theorem with other maximal measures (Theorems 5.3 and 5.6 of {cite}`BishopDeLeeuw1959`). In their preorder $\nu$ is above $\mu$ if
-$\mu(a)=\nu(a)$ and $\mu(a^2)\leq\nu(a^2)$ for all $a\in A(X)$, and $\mu$ is maximal if $\mu(a^2)=\nu(a^2)$ for every $\nu$ above $\mu$ and all $a\in A(X)$.
+The last statement of the theorem also holds with the maximal measures of another preorder, in
+which $\nu$ is above $\mu$ if $\mu(a)=\nu(a)$ and $\mu(a^2)\leq\nu(a^2)$ for all $a\in A(X)$,
+and $\mu$ is maximal if $\mu(a^2)=\nu(a^2)$ for every $\nu$ above $\mu$ and all $a\in A(X)$.
 Every measure that is maximal for this preorder is maximal in the sense of
-{prf:ref}`def-choquet-order` (Exercise 3.117 of {cite}`LukesMalyNetukaSpurny2010`).
+{prf:ref}`def-choquet-order`.
 
 Baire sets cannot be replaced by Borel sets in part (2) of the theorem. For some compact convex sets $X$ the set $\operatorname{ext}X$ is a Borel set and there is a
-maximal probability measure on $X$ that is not carried by it (Propositions I.4.15 and I.4.16 of {cite}`Alfsen1971`). It can even happen that a maximal
-measure is carried by a compact set without extreme points (Example 3.82 and Proposition 4.28 of {cite}`LukesMalyNetukaSpurny2010`).
+maximal probability measure on $X$ that is not carried by it. It can even happen that a maximal
+measure is carried by a compact set without extreme points.
 
 :::{prf:corollary}
 :label: cor-boundary-trace
@@ -501,8 +477,6 @@ $\tilde\mu(B\cap\operatorname{ext}X)=\mu(B)$ for all Baire sets $B$, and
 $$
 \int_{\operatorname{ext}X}f\,d\tilde\mu=\int_Xf\,d\mu\qquad(f\in C(X)).
 $$
-
-See Corollary I.4.13 and Theorem I.4.14 of {cite}`Alfsen1971`, and compare Corollary 5.4 of {cite}`BishopDeLeeuw1959`.
 :::
 
 :::{prf:proof}
@@ -526,12 +500,13 @@ $$
 \Delta_n=\{(t_0,\dots,t_n)\in\mathbb{R}^{n+1}:t_0,\dots,t_n\geq0,\ t_0+\cdots+t_n=1\},
 $$
 
-and its vertices are the unit vectors $v_0,\dots,v_n$ (Definitions 6.1 and 6.36 of {cite}`LukesMalyNetukaSpurny2010`).
+and its vertices are the unit vectors $v_0,\dots,v_n$.
 :::
 
-Alfsen defines simplices by a lattice property, which is equivalent by {prf:ref}`thm-simplex-order`. If $X$ is a metrizable Choquet
-simplex, $\mu_x$ is by {prf:ref}`thm-choquet-representation` the only probability measure with barycentre $x$ that gives
-$\operatorname{ext}X$ full mass.
+Simplices can also be defined by a lattice property, which is equivalent by
+{prf:ref}`thm-simplex-order`. If $X$ is a metrizable Choquet simplex, $\mu_x$ is by
+{prf:ref}`thm-choquet-representation` the only probability measure with barycentre $x$ that
+gives $\operatorname{ext}X$ full mass.
 
 :::{prf:proposition}
 :label: prop-finite-simplices
@@ -541,8 +516,6 @@ $\operatorname{ext}X$ full mass.
 2. For a Choquet simplex $X$ the following are equivalent: $\operatorname{ext}X$ is finite; $X$ is contained in an affine subspace of
    finite dimension; $X$ is affinely homeomorphic to $\Delta_n$ for some $n$.
 3. The standard simplices are Choquet simplices.
-
-See Exercises 6.74 and 6.75 of {cite}`LukesMalyNetukaSpurny2010`.
 :::
 
 :::{prf:proof}
@@ -557,7 +530,7 @@ $(t_j)\mapsto\sum_jt_jx_j$ is a continuous bijection of $\Delta_n$ onto $X$, so 
 {prf:ref}`thm-choquet-representation`, and its barycentre $(t_0,\dots,t_n)$ determines it.
 :::
 
-:::{prf:theorem} Choquet–Meyer
+:::{prf:theorem} Choquet–Meyer theorem
 :label: thm-choquet-meyer
 
 For a compact convex set $X$ the following are equivalent:
@@ -567,8 +540,7 @@ For a compact convex set $X$ the following are equivalent:
 3. $\widehat{f+g}=\hat f+\hat g$ for all continuous convex functions $f$ and $g$ on $X$.
 
 If $X$ is a Choquet simplex, then $\hat f(x)=\mu_x(f)$ for every continuous convex function $f$, and
-$\mu_{tx+(1-t)y}=t\mu_x+(1-t)\mu_y$ for $x,y\in X$ and $0\leq t\leq1$
-(Theorem II.3.7 of {cite}`Alfsen1971`), Lemma 6.4 and Theorem 6.5 of {cite}`LukesMalyNetukaSpurny2010`.
+$\mu_{tx+(1-t)y}=t\mu_x+(1-t)\mu_y$ for $x,y\in X$ and $0\leq t\leq1$.
 :::
 
 :::{prf:proof}
@@ -593,7 +565,7 @@ $C(X)$, which is a probability measure. If $\mu$ is a maximal probability measur
 $\mu(f)\leq\hat f(x)=m(f)$ for all continuous convex $f$ by {prf:ref}`lem-envelopes`(3), so $\mu\prec m$ and $\mu=m$. So (1) holds.
 :::
 
-:::{prf:theorem} Edwards
+:::{prf:theorem} Edwards's separation theorem
 :label: thm-edwards
 
 Let $X$ be a Choquet simplex, $u$ a bounded upper semicontinuous convex function and $v$ a bounded lower semicontinuous concave function
@@ -601,8 +573,6 @@ on $X$.
 
 1. If $u(x)<v(x)$ for all $x\in X$, then there is $a\in A(X)$ with $u(x)<a(x)<v(x)$ for all $x\in X$.
 2. If $u\leq v$, then there is $a\in A(X)$ with $u\leq a\leq v$.
-
-See Corollary II.3.9 and Theorem II.3.10 of {cite}`Alfsen1971`, Theorem 6.6 of {cite}`LukesMalyNetukaSpurny2010`.
 :::
 
 :::{prf:proof}
@@ -641,8 +611,6 @@ For a compact convex set $X$ the following are equivalent:
 2. for all $a_1,a_2,b_1,b_2\in A(X)$ with $a_i(x)<b_j(x)$ for $x\in X$ and $i,j\in\{1,2\}$ there is $c\in A(X)$ with
    $a_i(x)<c(x)<b_j(x)$ for $x\in X$ and $i,j\in\{1,2\}$;
 3. the space $A(X)^*$, ordered by $\varphi\leq\psi$ if $\varphi(a)\leq\psi(a)$ for all $a\geq0$ in $A(X)$, is a vector lattice.
-
-See Theorem II.3.6 and Corollary II.3.11 of {cite}`Alfsen1971`, Theorem 6.16 of {cite}`LukesMalyNetukaSpurny2010`.
 :::
 
 :::{prf:proof}
@@ -688,8 +656,7 @@ $$
 \mu_{r(\nu)}(f)=\int_X\mu_x(f)\,d\nu(x).
 $$
 
-If $X$ is metrizable, all this except the approximation holds for every bounded Borel function $f$ on $X$
-(Proposition II.3.14 of {cite}`Alfsen1971`), Theorem 6.8 of {cite}`LukesMalyNetukaSpurny2010`.
+If $X$ is metrizable, all this except the approximation holds for every bounded Borel function $f$ on $X$.
 :::
 
 :::{prf:proof}
@@ -703,7 +670,7 @@ uniformly bounded sequences, and the statements pass to such limits.
 :label: prop-probability-simplex
 
 Let $K$ be a nonempty compact Hausdorff space. Then $P(K)$ is a Bauer simplex, and $t\mapsto\delta_t$ is a homeomorphism of $K$ onto
-$\operatorname{ext}P(K)$ (Proposition 6.38 of {cite}`LukesMalyNetukaSpurny2010`).
+$\operatorname{ext}P(K)$.
 :::
 
 :::{prf:proof}
@@ -722,7 +689,7 @@ $\mu(f)=\int\nu(f)\,d\lambda(\nu)=m(f)$. So $m=\mu$, and $\mu$ determines $\lamb
 
 Let $X$ be a Choquet simplex and $L$ a nonempty compact subset of $\operatorname{ext}X$. The barycentre map is an affine homeomorphism of
 $P(L)$ onto the closed convex hull of $L$, and this hull is a face of $X$. In particular a Bauer simplex $X$ is affinely homeomorphic to
-$P(\operatorname{ext}X)$ (Proposition 6.39 and Exercise 6.84 of {cite}`LukesMalyNetukaSpurny2010`).
+$P(\operatorname{ext}X)$.
 :::
 
 :::{prf:proof}
@@ -744,9 +711,6 @@ Let $F$ be a nonempty closed convex face of a compact convex set $X$.
 3. Let $X$ be a Choquet simplex, $a\in A(F)$ and $w_1,\dots,w_n\in A(X)$, $n\geq1$, with $w_i\geq0$ on $X$ and $0\leq a\leq w_i$ on $F$ for
    all $i$. Then $a$ has an extension $b\in A(X)$ with $0\leq b\leq w_i$ for all $i$. So every $a\in A(F)$ has an extension
    $b\in A(X)$ with $\min a\leq b\leq\max a$.
-
-See Proposition 2.86 and Exercises 6.83 and 6.85 of {cite}`LukesMalyNetukaSpurny2010`, Corollary 3.3 of {cite}`FonfLindenstraussPhelps2001`,
-Theorem II.3.10 of {cite}`Alfsen1971`.
 :::
 
 :::{prf:proof}
@@ -777,8 +741,7 @@ $$
 \varprojlim X_n=\Bigl\{(x_n)\in\prod_{n\geq0}X_n:\pi_n(x_{n+1})=x_n\text{ for all }n\Bigr\}
 $$
 
-is a Choquet simplex, and its coordinate maps to the $X_n$ are surjective. If every $X_n$ is metrizable, then so is the inverse limit
-(Corollary 12.35 of {cite}`LukesMalyNetukaSpurny2010`).
+is a Choquet simplex, and its coordinate maps to the $X_n$ are surjective. If every $X_n$ is metrizable, then so is the inverse limit.
 :::
 
 :::{prf:proof}
@@ -790,21 +753,18 @@ $a_i'+\delta<b_j'-\delta$ on $X_n$. By {prf:ref}`thm-simplex-order` there is $c\
 $a_i<c\circ\rho_n<b_j$, and $X$ is a Choquet simplex by {prf:ref}`thm-simplex-order`.
 :::
 
-:::{prf:theorem} Lazar–Lindenstrauss
+:::{prf:theorem} Lazar–Lindenstrauss theorem
 :label: thm-lazar-lindenstrauss
 
 Every metrizable Choquet simplex $X$ that is not contained in an affine subspace of finite dimension is affinely homeomorphic to the inverse limit of a sequence
-$\pi_n\colon\Delta_{n+1}\to\Delta_n$, $n\geq0$, of surjective maps that preserve convex combinations
-(Corollary to Theorem 5.2 of {cite}`LazarLindenstrauss1971`), Theorem 12.45 of {cite}`LukesMalyNetukaSpurny2010`,
-Theorem 3.22 of {cite}`FonfLindenstraussPhelps2001`.
+$\pi_n\colon\Delta_{n+1}\to\Delta_n$, $n\geq0$, of surjective maps that preserve convex combinations.
 :::
 
-:::{prf:theorem} Lazar
+:::{prf:theorem} Retractions onto metrizable faces
 :label: thm-face-retraction
 
 Let $X$ be a Choquet simplex and $F$ a nonempty closed convex face of $X$ that is metrizable. There is a continuous map $q\colon X\to F$ that preserves
-convex combinations and satisfies $q(x)=x$ for all $x\in F$ (Theorem 3.6 of {cite}`Lazar1968`),
-Corollary 3.20 and the Remark after it of {cite}`FonfLindenstraussPhelps2001`.
+convex combinations and satisfies $q(x)=x$ for all $x\in F$.
 :::
 
 :::{prf:proof}
@@ -830,8 +790,7 @@ If $F$ is contained in an affine subspace of finite dimension, we may assume tha
 maps $\pi_n\colon\Delta_{n+1}\to\Delta_n$ with $\pi_n(v_i)=v_i$ for $i\leq n$ and $\pi_n(v_{n+1})=v_n$, $n<m$, and $q=q_m$.
 :::
 
-Lazar deduces the theorem from a selection theorem. It can fail if $F$ is not metrizable
-(Remark after Corollary 3.20 of {cite}`FonfLindenstraussPhelps2001`).
+The theorem can fail if $F$ is not metrizable.
 
 (sec-choquet-function-spaces)=
 ## Function spaces
@@ -850,8 +809,7 @@ with the weak* topology. A measure $\mu\in P(K)$ *represents* $\varphi\in S(H)$ 
 Hahn–Banach theorem and {prf:ref}`thm-riesz-representation` every $\varphi\in S(H)$ is the restriction to $H$ of some $\mu\in M(K)$ with
 $|\mu|(K)=1=\mu(K)$, so it is represented by an element of $P(K)$. Hence $S(H)$ is the image of $P(K)$ under the restriction map, and it is a compact convex set. For $t\in K$ let
 $\varepsilon_t\in S(H)$ be the evaluation $h\mapsto h(t)$. The *Choquet boundary* $\operatorname{Ch}_H(K)$ is the set of the
-points $t\in K$ such that $\delta_t$ is the only element of $P(K)$ that represents $\varepsilon_t$
-(Definitions 3.1, 3.4 and 4.25 of {cite}`LukesMalyNetukaSpurny2010`).
+points $t\in K$ such that $\delta_t$ is the only element of $P(K)$ that represents $\varepsilon_t$.
 :::
 
 For a compact convex set $X$ the space $A(X)$ is a function space on $X$. By {prf:ref}`lem-affine-dual`(1), $x\mapsto\varepsilon_x$ is an affine homeomorphism of $X$ onto
@@ -868,8 +826,6 @@ Let $H$ be a function space on a nonempty compact Hausdorff space $K$.
    from $\operatorname{Ch}_H(K)$. If $K$ is metrizable, then $\operatorname{Ch}_H(K)$ is a $G_\delta$ set and $\mu(\operatorname{Ch}_H(K))=1$.
 3. Every $h\in H$ attains its maximum on $K$ at a point of $\operatorname{Ch}_H(K)$.
 
-See Theorems 5.3 and 5.5 of {cite}`BishopDeLeeuw1959` and, also for the other parts, the book of Lukeš and others
-(Lemma 3.13, Propositions 3.15 and 4.26, Theorems 3.79 and 3.81 of {cite}`LukesMalyNetukaSpurny2010`).
 :::
 
 :::{prf:proof}
@@ -892,3 +848,57 @@ $\operatorname{ext}S(H)$ is a $G_\delta$ set by {prf:ref}`prop-extreme-points-gd
 (3) The set of the $\varphi\in S(H)$ at which $\varphi\mapsto\varphi(h)$ attains its maximum is a closed convex face of $S(H)$. By {prf:ref}`thm-krein-milman` it contains
 an extreme point of $S(H)$, which is $\varepsilon_t$ for some $t\in\operatorname{Ch}_H(K)$ by (1). Then $h(t)\geq\varepsilon_s(h)=h(s)$ for all $s\in K$.
 :::
+
+% history
+
+Choquet announced the theory in three notes of 1956 on convex cones with a compact base, one on
+the uniqueness and two on the existence of integral representations by extreme points
+({cite}`Choquet1956Unicite`; {cite}`Choquet1956Existence`). They treated under one point of view
+several representations known from analysis, such as those of completely monotone functions, of
+continuous positive definite functions and of positive harmonic functions. Among the motives was
+Martin's representation of positive harmonic functions (Section 3.12 of
+{cite}`LukesMalyNetukaSpurny2010`). The notes also contain the general notion of a simplex,
+defined by intersections of homothetic copies, and the theorem that in a simplex the
+representing measure on the extreme points is unique. The proof of
+{prf:ref}`thm-choquet-representation` by a strictly convex continuous function, with
+{prf:ref}`prop-extreme-points-gdelta`, is Hervé's, of 1961 {cite:p}`Herve1961`. That extreme
+points are the points with only one representing measure was announced by Bauer in 1958
+{cite:p}`Bauer1958`; the characterisation of the simplices with a closed set of extreme points
+is also due to Bauer, in 1961 {cite:p}`Bauer1961`. For these credits see the notes to Sections
+I.2, I.4, II.3 and II.4 in the book of Alfsen {cite:p}`Alfsen1971`.
+
+Bishop and de Leeuw removed the hypothesis of metrizability in 1959. They introduced maximal
+measures, obtained from Zorn's lemma, for the preorder given by the squares of continuous affine
+functions (Theorems 5.3 and 5.6 of {cite}`BishopDeLeeuw1959`), and they defined the Choquet
+boundary of a space of continuous functions. Every measure that is maximal for their preorder is
+maximal for the order of {prf:ref}`def-choquet-order` (Exercise 3.117 of
+{cite}`LukesMalyNetukaSpurny2010`), which was introduced by Choquet in 1960
+{cite:p}`Choquet1960`. {prf:ref}`thm-mokobodzki` is due to Mokobodzki {cite:p}`Mokobodzki1962`,
+and {prf:ref}`lem-sequence-maximum` to Meyer (Section I.4 of {cite}`Alfsen1971`).
+
+Bishop and de Leeuw also gave examples in which the extreme points do not form a Borel set
+(Section VII of {cite}`BishopDeLeeuw1959`; Section 2 of {cite}`FonfLindenstraussPhelps2001`).
+From their idea come the maximal measures that are not carried by a Borel set of extreme points
+(Propositions I.4.15 and I.4.16 of {cite}`Alfsen1971`) and those that are carried by a compact
+set without extreme points (Example 3.82 and Proposition 4.28 of
+{cite}`LukesMalyNetukaSpurny2010`). The affine function of the second Baire class for which the
+barycentre formula fails is an example of Choquet (Example I.2.10 of {cite}`Alfsen1971`).
+
+The characterisation of simplices by envelopes, {prf:ref}`thm-choquet-meyer`, was published by
+Choquet and Meyer in 1963, after seminar notes of both {cite:p}`ChoquetMeyer1963`. Edwards proved
+{prf:ref}`thm-edwards` in 1965 {cite:p}`Edwards1965`. The weaker interpolation property in
+{prf:ref}`thm-simplex-order` had been shown to characterise simplices by Lindenstrauss in 1964
+and, independently, by Semadeni in 1965 ({cite}`Lindenstrauss1964`; {cite}`Semadeni1965`).
+Inverse limits of simplices were studied in 1968 by Jellett and by Davies and Vincent-Smith
+({cite}`Jellett1968`; {cite}`DaviesVincentSmith1968`). In the same year Lazar obtained the
+retractions of {prf:ref}`thm-face-retraction` from a theorem on affine selections
+{cite:p}`Lazar1968`; a face that is not metrizable need not have one (Remark after Corollary
+3.20 of {cite}`FonfLindenstraussPhelps2001`). Lazar and Lindenstrauss represented the metrizable
+simplices as inverse limits in 1971, in a study of the Banach spaces whose duals are $L^1$
+spaces {cite:p}`LazarLindenstrauss1971`.
+
+The text follows the book of Alfsen {cite:p}`Alfsen1971` and the more general account for
+function spaces by Lukeš, Malý, Netuka and Spurný {cite:p}`LukesMalyNetukaSpurny2010`; for
+simplices see also the survey of Fonf, Lindenstrauss and Phelps
+{cite:p}`FonfLindenstraussPhelps2001`. Alfsen defines a simplex by the lattice property of
+{prf:ref}`thm-simplex-order`(3).

@@ -4,116 +4,142 @@ Von Neumann algebras can be characterised without reference to a Hilbert
 space: by Sakai's theorem they are exactly the C*-algebras that are dual
 Banach spaces. Every C*-algebra $A$ sits as a weakly dense subalgebra in a
 von Neumann algebra, its enveloping von Neumann algebra, which is the second
-dual $A^{**}$ and through which every representation of $A$ factors. This
-section follows Sakai's book \cite{Sakai1971}, Pedersen's book
-\cite{Pedersen2018} and Blackadar's book \cite{Blackadar2006}.
+dual $A^{**}$ and through which every representation of $A$ factors.
 
 \begin{definition}[W*-algebra]\label{def:w-star-algebra}
 \uses{def:cstar-algebra, def:predual}
+\source{\cite[Definition~1.1.2]{Sakai1971}}
 A \emph{W*-algebra} is a C*-algebra $M$ that is a dual space as a Banach
 space, that is, for which there is a Banach space $M_*$, a \emph{predual} of
-$M$, whose dual is isometrically isomorphic to $M$
-\cite[Definition~1.1.2]{Sakai1971}. Every von Neumann algebra is a
+$M$, whose dual is isometrically isomorphic to $M$. Every von Neumann algebra is a
 W*-algebra, with predual the space of normal functionals
 (Definition~\ref{def:predual}).
 \end{definition}
 
-\begin{theorem}[Sakai]\label{thm:sakai-w-star}
+\begin{theorem}[Sakai's theorem]\label{thm:sakai-w-star}
 \uses{def:w-star-algebra, thm:normal-functionals}
+\source{\cite[Theorem~3.9.8]{Pedersen2018}; \cite[Theorem~1.16.7]{Sakai1971};
+  \cite[3.9.9]{Pedersen2018}; \cite[III.2.4]{Blackadar2006}}
 Let $A$ be a C*-algebra and $V$ a Banach space such that $A$ is isomorphic, as
 a Banach space, to the dual of $V$. Then $A$ has a faithful representation as
 a von Neumann algebra, in which the elements of $V$ are the normal
-functionals \cite[Theorem~3.9.8]{Pedersen2018},
-\cite[Theorem~1.16.7]{Sakai1971}. Thus the W*-algebras are, up to
-isomorphism, the von Neumann algebras. Pedersen and Blackadar attribute the
-theorem to Sakai \cite[3.9.9]{Pedersen2018}, \cite[III.2.4]{Blackadar2006}.
+functionals. Thus the W*-algebras are, up to
+isomorphism, the von Neumann algebras.
 \end{theorem}
 
 \begin{theorem}[Uniqueness of the predual]\label{thm:predual-unique}
 \uses{thm:sakai-w-star, def:predual}
+\source{\cite[III.2.4.1]{Blackadar2006}; \cite[Corollary~1.13.3]{Sakai1971};
+  \cite[Theorem~1.13.2 and Concluding remarks on~1.13]{Sakai1971}}
 A W*-algebra $M$ has a unique predual: if $X$ is a Banach space whose dual is
 isometrically isomorphic to $M$, then, regarded as a subspace of
-$X^{**}\cong M^*$, $X$ is the space $M_*$ of normal functionals
-\cite[III.2.4.1]{Blackadar2006}, \cite[Corollary~1.13.3]{Sakai1971}. In
+$X^{**}\cong M^*$, $X$ is the space $M_*$ of normal functionals. In
 particular the $\sigma$-weak topology of a von Neumann algebra, which is the
 weak* topology for this duality, depends only on its structure as a
-C*-algebra; Sakai attributes the equivalence of normality and
-$\sigma(M,M_*)$-continuity of positive functionals to Dixmier
-\cite[Theorem~1.13.2 and Concluding remarks on~1.13]{Sakai1971}.
+C*-algebra.
 \end{theorem}
 
 \begin{theorem}\label{thm:w-star-monotone}
 \uses{thm:sakai-w-star, def:normal-functional}
+\source{\cite[3.9.2 and Theorem~3.9.3]{Pedersen2018}; \cite[III.2.4.5]{Blackadar2006};
+  \cite[3.9.9]{Pedersen2018}; \cite[3.9.7]{Pedersen2018}}
 A C*-algebra $A$ is \emph{monotone complete} if every bounded increasing net in
 $A_{\mathrm{sa}}$ has a least upper bound in $A_{\mathrm{sa}}$. A monotone
 complete C*-algebra with a separating family of normal states has a normal
-isomorphism onto a von Neumann algebra \cite[3.9.2 and
-Theorem~3.9.3]{Pedersen2018}, and a C*-algebra is a W*-algebra if and only if
+isomorphism onto a von Neumann algebra, and a C*-algebra is a W*-algebra if and only if
 every maximal commutative C*-subalgebra of it is monotone complete and it has
-a separating family of normal states \cite[III.2.4.5]{Blackadar2006}.
-Pedersen attributes the first statement to Kadison \cite[3.9.9]{Pedersen2018}.
-The hypothesis on normal states cannot be omitted: Dixmier showed that the
+a separating family of normal states.
+The hypothesis on normal states cannot be omitted: the
 algebra of bounded Borel functions on $\mathbb{R}$ modulo those vanishing
 outside a set of first category is a commutative monotone complete C*-algebra
-with no nonzero normal functionals \cite[3.9.7]{Pedersen2018}.
+with no nonzero normal functionals.
 \end{theorem}
 
 \begin{definition}[Enveloping von Neumann algebra]\label{def:enveloping-von-neumann}
 \uses{rem:universal-representation, def:von-neumann-algebra}
+\source{\cite[3.7.6]{Pedersen2018}; \cite[III.5.2.5]{Blackadar2006}}
 Let $A$ be a C*-algebra and $\pi_u$ its universal representation
 (Remark~\ref{rem:universal-representation}), on the universal Hilbert space
 $H_u$. The \emph{enveloping von Neumann algebra} of $A$ is the strong closure
 of $\pi_u(A)$, the von Neumann algebra $\pi_u(A)''$; since $\pi_u$ is
-faithful, $A$ is regarded as a weakly dense C*-subalgebra of it
-\cite[3.7.6]{Pedersen2018}, \cite[III.5.2.5]{Blackadar2006}.
+faithful, $A$ is regarded as a weakly dense C*-subalgebra of it.
 \end{definition}
 
 \begin{theorem}[The second dual]\label{thm:second-dual}
 \uses{def:enveloping-von-neumann, thm:kaplansky-density, thm:normal-functionals}
+\source{\cite[III.5.2.6 and~III.5.2.7]{Blackadar2006};
+  \cite[Proposition~3.7.8]{Pedersen2018}; \cite[III.5.2.8]{Blackadar2006};
+  \cite[Theorem~1.17.2 and Concluding remarks on~1.17]{Sakai1971};
+  \cite[p.~470]{Sherman1950}}
 Let $A$ be a C*-algebra and $M$ its enveloping von Neumann algebra.
 Restriction to $A$ is an isometric isomorphism of $M_*$ onto $A^*$, and its
-transpose is an isometric isomorphism of $M$ onto $A^{**}$
-\cite[III.5.2.6 and~III.5.2.7]{Blackadar2006},
-\cite[Proposition~3.7.8]{Pedersen2018}. Thus $A^{**}$ carries a product,
-extending that of $A$, that makes it a W*-algebra; Blackadar notes that it is
-the Arens product \cite[III.5.2.8]{Blackadar2006}. Sakai attributes the theorem
-that $A^{**}$ is a W*-algebra containing $A$ to Sherman, and its first
-complete proofs to Takeda and to Grothendieck \cite[Theorem~1.17.2 and
-Concluding remarks on~1.17]{Sakai1971}. Sherman stated, without proof, that for
-a unital C*-algebra $A$ the Banach space $A^{**}$ is isomorphic to that of a
-von Neumann algebra \cite[p.~470]{Sherman1950}.
+transpose is an isometric isomorphism of $M$ onto $A^{**}$. Thus $A^{**}$ carries a product,
+extending that of $A$, that makes it a W*-algebra; this product is
+the Arens product.
 \end{theorem}
 
 \begin{theorem}\label{thm:normal-extension-representation}
 \uses{thm:second-dual, def:representation}
+\source{\cite[Theorem~3.7.7]{Pedersen2018}; \cite[III.5.2.9]{Blackadar2006};
+  \cite[3.8.1 and proof of Theorem~3.8.11]{Pedersen2018}}
 For every nondegenerate representation $\pi$ of a C*-algebra $A$ on a Hilbert
 space $H$ there is a unique normal $*$-homomorphism $\pi''$ of the enveloping
-von Neumann algebra of $A$ onto $\pi(A)''$ that extends $\pi$
-\cite[Theorem~3.7.7]{Pedersen2018}, \cite[III.5.2.9]{Blackadar2006}. Its
+von Neumann algebra of $A$ onto $\pi(A)''$ that extends $\pi$. Its
 kernel is $A^{**}(1-c(\pi))$ for a unique central projection $c(\pi)$ of
-$A^{**}$, the \emph{central cover} of $\pi$, and $A^{**}c(\pi)\cong\pi(A)''$
-\cite[3.8.1 and proof of Theorem~3.8.11]{Pedersen2018}.
+$A^{**}$, the \emph{central cover} of $\pi$, and $A^{**}c(\pi)\cong\pi(A)''$.
 \end{theorem}
 
 \begin{theorem}\label{thm:central-cover-representations}
 \uses{thm:normal-extension-representation}
+\source{\cite[3.3.6]{Pedersen2018}; \cite[Theorem~3.8.2]{Pedersen2018};
+  \cite[Theorem~3.8.11]{Pedersen2018}; \cite[3.8.13]{Pedersen2018}}
 Two nondegenerate representations $\pi_1$ and $\pi_2$ of a C*-algebra $A$ are
 \emph{quasi-equivalent} if there is an isomorphism $\rho$ of $\pi_1(A)''$ onto
-$\pi_2(A)''$ with $\rho\circ\pi_1=\pi_2$ \cite[3.3.6]{Pedersen2018}. They are
+$\pi_2(A)''$ with $\rho\circ\pi_1=\pi_2$. They are
 quasi-equivalent if and only if $c(\pi_1)=c(\pi_2)$, and $\pi\mapsto c(\pi)$
 induces a bijection between the quasi-equivalence classes of nondegenerate
-representations of $A$ and the nonzero central projections of $A^{**}$
-\cite[Theorem~3.8.2]{Pedersen2018}. Moreover, $c(\pi_1)c(\pi_2)=0$ if and only if
-$\pi_1$ and $\pi_2$ have no nonzero unitarily equivalent subrepresentations
-\cite[Theorem~3.8.11]{Pedersen2018}, and $\pi$ is a \emph{factor
+representations of $A$ and the nonzero central projections of $A^{**}$. Moreover, $c(\pi_1)c(\pi_2)=0$ if and only if
+$\pi_1$ and $\pi_2$ have no nonzero unitarily equivalent subrepresentations, and $\pi$ is a \emph{factor
 representation}, that is, $\pi(A)''$ is a factor, if and only if $c(\pi)$ is a
-minimal projection in the centre of $A^{**}$ \cite[3.8.13]{Pedersen2018}.
+minimal projection in the centre of $A^{**}$.
 \end{theorem}
 
 \begin{proposition}\label{prop:bidual-ideals}
 \uses{thm:second-dual, thm:quotients-cs}
+\source{\cite[III.5.2.11]{Blackadar2006}}
 If $J$ is a closed ideal of a C*-algebra $A$, then $J^{**}$ is a weakly closed
 ideal of $A^{**}$, of the form $pA^{**}$ for a central projection $p$, the
 strong limit of an increasing approximate unit of $J$, and
-$A^{**}\cong J^{**}\oplus(A/J)^{**}$ \cite[III.5.2.11]{Blackadar2006}.
+$A^{**}\cong J^{**}\oplus(A/J)^{**}$.
 \end{proposition}
+
+\history
+
+The name W*-algebra was suggested by Segal for the weakly closed algebras of operators. Kaplansky
+pointed out in 1951 that no axioms were known for the C*-algebras with a faithful weakly closed
+representation. As a substitute Kaplansky introduced the AW*-algebras, defined by algebraic
+conditions on projections, in continuation of a study begun by Rickart in 1946
+\cite{Kaplansky1951Projections,Rickart1946}. In the same year Dixmier showed that these conditions are not enough. The
+example is the algebra in Theorem~\ref{thm:w-star-monotone}, of Borel functions modulo those that
+vanish outside a set of first category \cite{Dixmier1951}, \cite[3.9.7]{Pedersen2018}. What was
+missing was the existence of normal functionals.
+
+Two characterisations appeared in 1956. Kadison proved that a monotone complete C*-algebra with a
+separating family of normal states is isomorphic to a von Neumann algebra \cite{Kadison1956}. Sakai
+proved that the von Neumann algebras are the C*-algebras that are dual Banach spaces
+\cite{Sakai1956}. The version of Theorem~\ref{thm:w-star-monotone} in terms of maximal commutative
+subalgebras is due to Pedersen, in 1972 \cite{Pedersen1972}. For the uniqueness of the predual
+Sakai's book uses the theorem of Dixmier that a positive functional is normal if and only if it is
+continuous for the $\sigma$-weak topology \cite[Concluding remarks on~1.13]{Sakai1971}.
+
+Sherman stated in 1950, without proof, that for a unital C*-algebra $A$ the Banach space $A^{**}$ is
+isomorphic to that of a von Neumann algebra \cite[p.~470]{Sherman1950}. The first complete proofs
+are those of Takeda in 1954 and of Grothendieck in 1957 \cite{Takeda1954,Grothendieck1957Dual},
+\cite[Concluding remarks on~1.17]{Sakai1971}. The Arens product goes back to a paper of 1951 on
+extensions of bilinear operations \cite{Arens1951}, \cite[III.5.2.8]{Blackadar2006}. The
+correspondence between classes of representations and central projections goes back to Dixmier's
+note of 1954 on normal homomorphisms \cite{Dixmier1954}, \cite[3.8.14]{Pedersen2018}.
+
+The text follows the books of Sakai, Pedersen and Blackadar
+\cite{Sakai1971,Pedersen2018,Blackadar2006}. Sakai takes the dual space condition as the definition
+of a W*-algebra, as is done here.

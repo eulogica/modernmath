@@ -40,6 +40,30 @@ of one kind and follow the same rules: an entry treats one topic, and the theore
 of a preprint go into the entries of their topics, with adapted proofs (AGENTS.md,
 "Results from preprints").
 
+### People, works and links
+
+The text of an entry is mathematics. It names people only in the names of mathematical
+objects (Glimm's theorem, a Borel set), cites no work, and links only to other pages of
+modernmath.com. Credits and the literature have a place of their own:
+
+* the **History** of the entry, a dropdown at the foot of the page, tells where its notions
+  and results come from: who introduced and proved them, when, and in which works. In the
+  sources it is the text after the line `\history` (LaTeX) or `% history` (MyST) at the end of
+  the entry;
+* the dropdown after it, **Source, licence, and references**, lists the works, with links to
+  them. When the entry has a note on its formalisation, the dropdown opens with it, with the
+  links to Mathlib and other libraries, and is called **Formalisation, source, licence, and
+  references**;
+* in the LaTeX file, the lines `\origin{...}` and `\source{...}` of a statement or a proof
+  record the exact places in the literature. They print nothing: the flags of the results and
+  the proof trees are read off them.
+
+[AGENTS.md](AGENTS.md) ("People, works and links") gives the rules in full. To check an entry:
+
+```sh
+python3 latex/tools/house_style.py 54-general-topology/19-t0-t1-spaces
+```
+
 ### The dropdown under the title of an entry
 
 Right under the title of every entry, on both sites, the build puts a folded dropdown,
@@ -82,7 +106,7 @@ specification and the programs that write the dropdown.
 2. Make the change on GitHub. Make the same change in the twin file of the
    other version.
 3. Choose **Propose changes**, then **Create pull request**. Describe what you
-   changed and why, with references for any new mathematical claim.
+   changed and why, with references for any new mathematical or historical claim.
 
 If you are not a collaborator, GitHub first makes a copy (a fork) of the
 repository under your account, and the pull request comes from there.
@@ -138,7 +162,8 @@ old ones, help them find the right page and understand it.
   title, up to about 300 characters. If it needs formulas that plain text cannot write, or
   refers to a numbered statement, add a `description` to the front matter of the MyST file.
 * **Name the results that have a name** ("Hopkins–Levitzki theorem"), in the usual
-  spelling, on one line. The search of the site puts names first, and only the tag pages of
+  spelling, on one line; the title of any other says what the result is about, not whose it
+  is. The search of the site puts names first, and only the tag pages of
   named statements are shown to search engines.
 * **Link with words that say where the link goes**: "[compact operators](...)", not "here".
   Link to the entry of a notion where the notion first appears.

@@ -11,7 +11,8 @@ equivalently, the orbit $Gx$ is dense in $X$ for every $x\in X$.
 
 \begin{proposition}\label{prop:minimal-subflow}
 \uses{def:minimal}
-Every $G$-flow contains a minimal subflow \cite[Section~1(A)]{KPT2005}.
+\source{\cite[Section~1(A)]{KPT2005}}
+Every $G$-flow contains a minimal subflow.
 \end{proposition}
 
 \begin{proof}
@@ -36,8 +37,7 @@ is dense.
 \end{figure}
 
 Minimality and topological transitivity make sense for an action of any monoid on
-any topological space, with no continuity or compactness assumed; Mathlib states
-them in this generality. Here a set $K$ is \emph{compact} if every cover of $K$ by
+any topological space, with no continuity or compactness assumed. Here a set $K$ is \emph{compact} if every cover of $K$ by
 open sets has a finite subcover, with no separation axiom assumed.
 
 \begin{definition}[Minimal and topologically transitive actions]\label{def:minimal-action}
@@ -113,3 +113,33 @@ transitive by (1).
 (3) By Proposition~\ref{prop:minimal-action}~(2), for every nonempty open set $U$
 the sets $m^{-1}(U)$ cover $X$, so their union is dense; apply (1).
 \end{proof}
+
+\history
+
+Minimal sets were defined by Birkhoff in 1912, for the flows given by systems of differential
+equations \cite{Birkhoff1912}. The paper studies the motions that it calls recurrent, which come back
+near each of their positions within a bounded time, and proves the existence of
+minimal sets in a compact space, the case of Proposition~\ref{prop:minimal-subflow} for one-parameter
+groups. Gottschalk and Hedlund attribute the notion and this existence theorem to Birkhoff in the
+notes to Section~2 of their book \cite{GottschalkHedlund1955}, where minimal sets and orbit closures are
+treated for actions of arbitrary topological groups. Gottschalk's survey of 1958 collects examples of
+minimal sets and the questions of the time \cite{Gottschalk1958}. In 1960 Ellis made the class of all minimal flows
+of a group an object of study, with the universal minimal flow of Section~\ref{sec:umf}
+\cite{Ellis1960}. The structure of minimal flows is the subject of Auslander's book
+\cite{Auslander1988}.
+
+Topological transitivity, in the form of Definition~\ref{def:minimal-action}, is the notion for which
+Birkhoff used the word ``transitive'' in 1920, in a study of transformations of surfaces
+\cite{Birkhoff1920}. Gottschalk and Hedlund call it regional transitivity, and compare it with the
+existence of a dense orbit and with the property that every orbit is dense \cite[Section~9]{GottschalkHedlund1955}.
+
+The proof of Proposition~\ref{prop:minimal-subflow} is the usual one by Zorn's lemma; the statement is
+recalled in the paper of Kechris, Pestov and Todorcevic \cite[Section~1(A)]{KPT2005}.
+
+% formalisation-note
+
+Mathlib states minimality and topological transitivity for actions of monoids on topological spaces,
+in the generality of Definition~\ref{def:minimal-action}. The definition and
+Propositions~\ref{prop:minimal-action} and~\ref{prop:topologically-transitive} are formalised in the files
+\texttt{Mathlib/Dynamics/Minimal.lean}, by Yury Kudryashov, and
+\texttt{Mathlib/Dynamics/Transitive.lean}, by Daniel Figueroa.

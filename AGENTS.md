@@ -91,31 +91,29 @@ by its label instead of stating it again. Before adding a definition or theorem,
 search the whole encyclopaedia for it (`grep -rn "label{" latex/entries`).
 
 **One kind of entry.** All entries are of one kind and follow the same rules. An
-entry treats one topic: it states the definitions and results of that topic, with
-the works they come from, and proves them. Entries are divided by topic, never by
+entry treats one topic: it states the definitions and results of that topic, proves
+them, and at its end tells their history, with the works they come from ("People, works
+and links"). Entries are divided by topic, never by
 source: the structure of ModernMath does not follow the papers and preprints it
 draws on, and no entry reproduces one of them.
 
 **Results from preprints.** The theorems of a preprint (or of a paper) go into the
-entries of their topics. Each is stated where its subject is, with its hypotheses,
-credited to the preprint (rule 6) and with the preprint's locator in its statement,
-so a preprint whose theorems span several topics is spread over several entries,
-existing ones where the topic already has an entry. Each is proved under its
-statement by the preprint's argument adapted to ModernMath: written in the entry's
-conventions and notation, resting on statements of ModernMath that its `\uses`
-lists, and filling in what the preprint leaves to the reader. A lemma goes, just
-before the result that uses it, into that result's entry, or into the entry of its
-own topic when results of several entries use it; a lemma that serves one proof
-only may become part of that proof. A preprint's remarks and examples are kept
-where they say something about their topic. A result that ModernMath already
-states is not stated again: the preprint is cited in its proof, not in its
-statement, so that the result keeps the flag of its published sources ("Flags of
-the results"), and the preprint's argument replaces the existing proof only where
-it is more complete. The opening
-paragraph of an entry names the preprints its results come from and says that they
-have not been refereed. A retired label keeps its tag and is recorded in
-`legacy/merged-labels.tsv` (old label, label that holds it), so that its tag page
-names the statement that holds it.
+entries of their topics. Each is stated where its subject is, with its hypotheses, and with the
+preprint's locator in its `\origin` line; the History of the entry credits it to the preprint
+(rule 6). So a preprint whose theorems span several topics is spread over several entries,
+existing ones where the topic already has an entry. Each is proved under its statement by the
+preprint's argument adapted to ModernMath: written in the entry's conventions and notation,
+resting on statements of ModernMath that its `\uses` lists, and filling in what the preprint
+leaves to the reader. A lemma goes, just before the result that uses it, into that result's
+entry, or into the entry of its own topic when results of several entries use it; a lemma that
+serves one proof only may become part of that proof. A preprint's remarks and examples are kept
+where they say something about their topic. A result that ModernMath already states is not
+stated again: the preprint goes into the `\source` line of its proof, not into its statement,
+so that the result keeps the flag of its published sources ("Flags of the results"), and the
+preprint's argument replaces the existing proof only where it is more complete. The History of
+an entry names the preprints its results come from and says that they have not been refereed. A
+retired label keeps its tag and is recorded in `legacy/merged-labels.tsv` (old label, label
+that holds it), so that its tag page names the statement that holds it.
 
 **Reproduced preprints.** Before 12 December 2026 an entry could reproduce the
 preprints its results come from, at its end, each in a part that opened with a
@@ -135,7 +133,10 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
 1. **Never invent mathematics or attributions.** Every theorem attributed to
    someone must be checked against the original paper (statement, hypotheses,
    year) and cited with a key from the bibliography. If you cannot check a
-   claim, do not add it; write it in an issue instead.
+   claim, do not add it; write it in an issue instead. The same holds for every
+   sentence of a History: who introduced a notion, who proved a result first, when and
+   in what generality are claims to check in the original work, in its review at zbMATH
+   or MathSciNet, or in a historical account, which is then cited.
 2. **Bibliography.** Add a BibTeX entry only after checking it against the
    publisher, MathSciNet, zbMATH or arXiv. Give a DOI only if you confirmed it.
    Put it in `references/shared.bib` when entries of several of the former parts
@@ -156,7 +157,7 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    uniformities as in the definition of right uniformly continuous functions
    (`def:ruc` / `def-ruc`).
 6. The editor of ModernMath is LogicArtificialis. Never call Martino Lupini
-   "the editor": name him as the entry's attributions do (Lupini, or
+   "the editor": name him in the History of an entry as its attributions do (Lupini, or
    LogicArtificialis for the preprints whose results are credited to it).
    The introductions of the areas carry no status notes on the entries.
 7. **Write every entry so that it can become a roadmap for Tau Ceti** (LEAN-PLAN.md,
@@ -172,7 +173,7 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    result uses, statements that depend on themselves through `\uses`: a roadmap is
    built in layers, so the dependencies have no cycles, and a proof never lists its
    own statement). A result taken from a preprint meets this rule like any other:
-   a source the preprint names in its text goes into the statement's header, an
+   a source the preprint names in its text goes into the statement's `\source` line, an
    argument it gives in its text becomes the proof, a deduction it leaves out is
    written out, a statement states its hypotheses or uses a definition instead of
    leaning on the text around it, a reference that only points to another statement
@@ -181,6 +182,76 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    split in two. The export keeps the tree of
    ModernMath: the MSC2020 codes, not Tau Ceti's list of roadmaps, decide where an
    entry lies.
+
+## People, works and links
+
+The text of an entry is mathematics. People, credits and the literature have a place of
+their own, the entry's **History**. `python3 latex/tools/house_style.py [ENTRY ...]` checks
+these rules in both versions, and the build fails when an entry breaks one.
+
+1. **People are named only in the names of mathematical objects.** The text (the opening,
+   the statements and their titles, the proofs, the remarks and the prose between them,
+   the captions, the `description` in the front matter) says "Glimm's theorem", "a Borel
+   set", "the Effros–Borel structure", when that is what the object is called. It never says
+   who proved, introduced, asked, observed or credited something, nor "a theorem of Glimm",
+   "following Kechris", "in the notation of Gao", "Pedersen's proof". Do not coin a name to
+   keep a person in the text: a result without an established name is described by what it
+   says, or by its reference (Theorem~\ref{...}).
+2. **The text cites no work and speaks of none**: no `\cite`, no "in the paper", "the
+   preprint", "the Stacks Project defines", no "see [12] for more". Where an argument rests
+   on a result that ModernMath does not state, the text states that result, and the
+   `\source` line gives the place. A proof that is left out is said to be left out ("The
+   remaining equivalences are given here without proof"), and its `\source` line says where it
+   is. Where authors use a word in different ways, the text says
+   which meaning it takes and what the others are, without saying whose they are.
+3. **The title of a statement says what the statement is about**: its established name
+   ("Hopkins–Levitzki theorem") or a short description ("Closed subgroups of Polish groups"),
+   never only the name of its authors ("Kechris") or a place in a work ("Theorem 2.1"). A
+   statement with neither has no title.
+4. **The literature of a statement or a proof is given in the LaTeX version, in lines that
+   print nothing**, after `\label` and `\uses`:
+   * `\origin{\cite[Theorem~2.1]{Key}; ...}`, in a statement: where the statement itself is
+     from;
+   * `\source{\cite[Lemma~3.2]{Key}; ...}`, in a statement or a proof: the results of other
+     works that it relies on, or, for a statement given here without proof, where its proof is.
+
+   They hold only citations, each with its locator, separated by "; " (and "see also" before a
+   mere pointer). The flags of the results, the proof trees, the data of the statements and the
+   roadmaps read them, so give them for every result, exactly.
+5. **The History** ends the entry: in the LaTeX version after a line `\history`, in the MyST
+   version after a line `% history`, just before the note on the formalisation if there is one.
+   The build shows it, folded, in a dropdown "History" at the foot of the page, right before
+   "Source, licence, and references". Every entry has one, and so has the introduction of every
+   area that holds entries. It is running text in one to about six paragraphs, without
+   headings, lists, displays, labels or statements, and it
+   * outlines where the notions and the main results of the page come from, in the order of
+     time: who introduced the notion, in what form and for what purpose; who proved each main
+     result, when, and in what generality; the steps that led to the form given here;
+   * credits the original authors, and not only the textbook or the survey that the text
+     follows, and names the main contributors to the topic;
+   * cites the works, with locators where they help the reader: every work of an `\origin` or
+     `\source` line of the entry is cited in it, so that the reader finds it in the
+     references, and an original work that is not yet in the bibliography is added (rule 2
+     of "Rules for content");
+   * says what the entry follows, where the definitions or the terminology of the literature
+     differ, and which results come from preprints that have not been refereed;
+   * points to statements of ModernMath by their references, as the text does.
+
+   It says only what has been checked (rule 1 of "Rules for content"). When the origin of a
+   notion could not be established, the History says what is known, or leaves it out: never
+   "folklore" or "well known" for want of a source.
+6. **Every link of a page goes to another page of modernmath.com**, but for two kinds:
+   * links to the literature stand in the list "References", in the dropdown "Source, licence,
+     and references". A citation, in the History or in the note on the formalisation, leads to
+     that list: never write the address of a paper in an entry;
+   * links to formalisations (Mathlib and other libraries) stand in the dropdown "Dependencies
+     and links" of a statement, from `formal/links/`, and in the dropdown at the foot of the
+     page, from the note on the formalisation. The list "Mathlib in this area" of the
+     introductions is written there too (`msc/tools/mathlib.py`).
+
+   The links that the build adds to every page (the source on GitHub, the licence) are in the
+   same dropdown at the foot. The front matter and the guide, which are about ModernMath and
+   not about mathematics, may link to the editor's site, the repository and the licence.
 
 ## Entries that readers find
 
@@ -289,15 +360,17 @@ subsection instead of its statements), and the context of the entry. Keep that l
 step with the statements.
 Where an entry is formalised, the note that says where (the files of Mathlib or another
 library, their authors, what is not formalised) is not in the opening: it ends the entry,
-in both sources, after a line `% formalisation-note`. On both sites the build puts it, folded,
-in the dropdown at the foot of the page ("Formalisation, source, licence and references"),
-with the source links, the date, the copies for programs and the licence, and the references
-of the page open and close with it: `myst/tools/source_links.py` on the MyST site, where the
-theme writes the references, and `page_foot()` in `latex/tools/postprocess.py` on the LaTeX
-site, which lists the works that the page cites. The two write the same rows in the same
-words: change both at once. In the PDF the note is the last paragraph of the entry.
-See `msc/README.md`, which also
-gives the licence of MSC2020 (CC BY-NC-SA 4.0).
+in both sources, after a line `% formalisation-note`, which follows the History. On both sites
+the build puts it, folded, in the dropdown at the foot of the page, which is then called
+"Formalisation, source, licence, and references" (without a note, "Source, licence, and
+references"), with the source links, the date, the copies for programs and the licence, and the
+references of the page open and close with it: `myst/tools/source_links.py` on the MyST site,
+where the theme writes the references, and `page_foot()` in `latex/tools/postprocess.py` on the
+LaTeX site, which lists the works that the page cites. The same two programs write the dropdown
+"History" right before it, from the History of the entry ("People, works and links"). The two
+write the same rows in the same words: change both at once. In the PDF, which has no dropdowns,
+the History and then the note are the last paragraphs of the entry. See `msc/README.md`, which
+also gives the licence of MSC2020 (CC BY-NC-SA 4.0).
 
 Search engines are told which pages to show. The sitemap lists the classes that hold an
 entry, the areas and the subject hubs (`Tree.is_hub` and `SUBJECT_HUBS` in
@@ -320,8 +393,8 @@ Every theorem, proposition, lemma and corollary is flagged on the sites as
 (light green) or *only in preprints* (orange). The flags are read off the sources
 by `latex/tools/status.py`; keep them true by keeping the sources exact:
 
-1. Cite in each result's header or statement the works it comes from. A result
-   whose statement cites a preprint is flagged orange, even if it also cites
+1. Give in the `\origin` or `\source` line of each result the works it comes from. A result
+   whose statement has a preprint there is flagged orange, even if it also cites
    published works, since part of it then rests on the preprint.
 2. Enter a preprint or a manuscript (arXiv, Zenodo, a manuscript sent by its
    author) as `@misc` or `@unpublished`, and a published work by its type
@@ -389,10 +462,13 @@ way upstream").
   after `\label`, and a proof lists what it uses with its own `\uses` (after
   `\proves{label}` when it does not follow its statement). These build the
   dependency graph and, on tag pages, the "Uses / Used by" lists and the
-  proof tree. The proof tree also shows the results of other works that a
-  statement or proof cites with a locator, as in `\cite[Theorem~2.1]{Key}`;
+  proof tree.
+* The works that a statement or a proof comes from follow, in `\origin{...}` (where the
+  statement is from) and `\source{...}` (what it relies on), which print nothing ("People,
+  works and links"); no other `\cite` stands before the History. The proof tree shows the
+  results of other works of the `\source` lines with a locator, as in `\cite[Theorem~2.1]{Key}`;
   a citation after "see also" or "compare" counts as a pointer and is left
-  out. The same data build the interactive proof tree of the whole
+  out, and so is `\origin`. The same data build the interactive proof tree of the whole
   encyclopaedia at `/proof-tree/` (`latex/tools/proof_tree_page.py`, called by
   `postprocess.py`), and the page `/proof-tree/main/` of the proof trees of the
   main results, the theorems that no other statement uses. A theorem that is
@@ -470,7 +546,10 @@ way upstream").
   else it ends the outer block. Labels use the LaTeX label
   with `-` instead of `:` (`thm-ellis`).
 * Cross-references: ``{prf:ref}`thm-ellis` `` for statements, `[](#sec-umf)`
-  for sections. Citations: ``{cite}`Ellis1960` ``.
+  for sections. Citations stand only in the History and in the note on the formalisation:
+  ``{cite:p}`Ellis1960` `` after what the work is cited for, ``(Theorem 2.1 of
+  {cite}`Ellis1960`)`` with a locator. The `\origin` and `\source` lines of the LaTeX version
+  have no counterpart here.
 * Math between `$...$` or `$$...$$`, standard LaTeX only.
 * There are no dependency lists or permanent tags in this version.
 * Do not write numbers in the MyST files. Before `myst build`,

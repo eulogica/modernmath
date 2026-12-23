@@ -81,7 +81,7 @@ def bibliography(pages):
 
 
 def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs, myst_dir, kind_abbr,
-          trees=None, legend="", sections=None, formal_of=None, status_of=None, too_large=None):
+          trees=None, legend="", sections=None, formal_of=None, status_of=None, too_large=None, quoted=()):
     """items: label -> dict(tag, page, kind, num, title); uses_*: label -> [labels];
     cites: label -> [(key, locator)]; bib_links: key -> (href, number). With trees, also
     write main/index.html beside out_file; legend is the key to the trees' colours and
@@ -89,7 +89,8 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
     (status, phrase, links): how the statement is formalised ("yes" or "partial"), in
     words, and links to the declarations. status_of(label) is the flag of a result
     (status.py): "certified", "published", "preprint" or None. too_large(label) says
-    whether trees(label) leaves the tree undrawn because it rests on too many statements."""
+    whether trees(label) leaves the tree undrawn because it rests on too many statements.
+    quoted has the labels of the statements that say where they are from (\\origin)."""
     slugs = myst_slugs(myst_dir)
     bib_text = bibliography(pages)
     keep = [l for l, it in items.items() if it["kind"] in FAMILY]
@@ -135,7 +136,7 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
             if body:
                 proof_html, proved = clean(body, ids)[:20000], True
         fam = FAMILY[it["kind"]]
-        cited = bool(el and el.select_one('[class$="_thmtitle"] .cite'))
+        cited = label in quoted
         mlabel = label.replace(":", "-", 1)
         links = []
         if mlabel in slugs:

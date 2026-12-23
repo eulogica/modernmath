@@ -9,8 +9,7 @@ notions give the limits and cluster points of maps along filters, which include
 the limits of sequences, of nets and of maps at a point. Ultrafilters reduce
 cluster points to limits: a point is a cluster point of a filter if and only if
 some ultrafilter finer than the filter converges to it
-({prf:ref}`prop-cluster-points`). The treatment follows Chapter I, §6
-and §7 of {cite}`Bourbaki1989`.
+({prf:ref}`prop-cluster-points`).
 
 This entry contains the criteria for convergence
 ({prf:ref}`prop-filter-convergence`), the characterisations of cluster
@@ -22,11 +21,10 @@ point, which is a limit, is in [](#sec-continuous-maps). Filters,
 principal filters, ultrafilters and the ultrafilter lemma are in
 [](#sec-ultraproducts-compactness).
 
-Filters may be improper ({prf:ref}`def-ultrafilter`): the improper filter
-converges to every point and has no cluster point. Bourbaki's filters are always
-proper; where one of his statements needs this, the hypothesis is stated. A
-cluster point of the principal filter of a set $A$ is a point of
-$\overline{A}$, not necessarily an accumulation point of $A$
+Filters may be improper ({prf:ref}`def-ultrafilter`): the improper filter converges to every
+point and has no cluster point. Elsewhere filters are often required to be proper; where a
+statement needs this, the hypothesis is stated. A cluster point of the principal filter of a set
+$A$ is a point of $\overline{A}$, not necessarily an accumulation point of $A$
 ({prf:ref}`def-accumulation-point`).
 
 :::{prf:definition} Finer filter, image of a filter, convergence
@@ -34,27 +32,24 @@ $\overline{A}$, not necessarily an accumulation point of $A$
 
 Let $I$ be a set and $\mathcal{F}$, $\mathcal{G}$ filters on $I$. The filter
 $\mathcal{F}$ is *finer* than $\mathcal{G}$, and $\mathcal{G}$ is *coarser*
-than $\mathcal{F}$, if $\mathcal{G}\subseteq\mathcal{F}$
-(Chapter I, §6, no. 2, Definition 2 of {cite}`Bourbaki1989`). For a map $f\colon I\to J$,
+than $\mathcal{F}$, if $\mathcal{G}\subseteq\mathcal{F}$. For a map $f\colon I\to J$,
 the *image* of $\mathcal{F}$ is the filter
-$f_*(\mathcal{F})=\{Y\subseteq J:f^{-1}(Y)\in\mathcal{F}\}$ on $J$
-(Chapter I, §6, no. 6 of {cite}`Bourbaki1989`). If $D$ is a nonempty set with a
+$f_*(\mathcal{F})=\{Y\subseteq J:f^{-1}(Y)\in\mathcal{F}\}$ on $J$. If $D$ is a nonempty set with a
 preorder $\leq$ in which every two elements have a common upper bound, the sets that
 contain $\{e\in D:e\geq d\}$ for some $d\in D$ form a proper filter on $D$, the
 *filter of sections* of $D$; for $\mathbb{N}$ it is the cofinite filter.
 
 Let $X$ be a topological space. A filter $\mathcal{F}$ on $X$ *converges* to a
 point $x\in X$, and $x$ is a *limit* of $\mathcal{F}$, if $\mathcal{F}$ is finer
-than $\mathcal{N}(x)$ (Chapter I, §7, no. 1, Definition 1 of {cite}`Bourbaki1989`). A map
+than $\mathcal{N}(x)$. A map
 $f\colon I\to X$ *has limit* $x$ along a filter $\mathcal{F}$ on $I$, or $f(i)$
 *tends to* $x$ as $i$ tends along $\mathcal{F}$, if $f_*(\mathcal{F})$ converges
-to $x$, that is, if $f^{-1}(V)\in\mathcal{F}$ for every neighbourhood $V$ of $x$
-(Chapter I, §7, no. 3, Definition 3 and Proposition 7 of {cite}`Bourbaki1989`). A
+to $x$, that is, if $f^{-1}(V)\in\mathcal{F}$ for every neighbourhood $V$ of $x$. A
 *net* in $X$ is a map $f\colon D\to X$ from a nonempty preordered set $D$ in which
 every two elements have a common upper bound; it converges to $x$ if it has limit $x$
 along the filter of sections of $D$. For $D=\mathbb{N}$, a sequence
 $(x_n)$ converges to $x$ if and only if, for every neighbourhood $V$ of $x$, $x_n\in V$
-for all but finitely many $n$ (Chapter I, §7, no. 3, Examples of {cite}`Bourbaki1989`).
+for all but finitely many $n$.
 :::
 
 :::{prf:proposition} Convergence of filters
@@ -65,13 +60,11 @@ Let $X$ be a topological space, $x\in X$ and $\mathcal{F}$ a filter on $X$.
 1. If $\mathcal{F}$ converges to $x$, then every filter finer than $\mathcal{F}$
    converges to $x$.
 1. Let $\mathcal{B}$ be a fundamental system of neighbourhoods of $x$. Then
-   $\mathcal{F}$ converges to $x$ if and only if $\mathcal{B}\subseteq\mathcal{F}$
-   (Chapter I, §7, no. 1, Proposition 1 of {cite}`Bourbaki1989`). In particular,
+   $\mathcal{F}$ converges to $x$ if and only if $\mathcal{B}\subseteq\mathcal{F}$. In particular,
    $\mathcal{F}$ converges to $x$ if and only if it contains every open set
    containing $x$.
 1. The filter $\mathcal{F}$ converges to $x$ if and only if every ultrafilter finer
-   than $\mathcal{F}$ converges to $x$
-   (Chapter I, §7, no. 1, Proposition 2 of {cite}`Bourbaki1989`).
+   than $\mathcal{F}$ converges to $x$.
 1. The principal ultrafilter at $x$ converges to $x$, and so does the improper
    filter $\mathcal{P}(X)$.
 
@@ -86,9 +79,8 @@ sets containing $x$ form a fundamental system of neighbourhoods of $x$
 part. Conversely, suppose that every ultrafilter finer than $\mathcal{F}$ converges to
 $x$, and let $V\in\mathcal{N}(x)$. Then $V$ belongs to every ultrafilter that contains
 $\mathcal{F}$, so $V\in\mathcal{F}$ by the ultrafilter lemma
-({prf:ref}`lem-ultrafilter-lemma`); this is Bourbaki's argument, which writes
-$\mathcal{F}$ as the intersection of the ultrafilters finer than it
-(Chapter I, §7, no. 1 of {cite}`Bourbaki1989`). Finally, every neighbourhood of $x$
+({prf:ref}`lem-ultrafilter-lemma`); in other words,
+$\mathcal{F}$ is the intersection of the ultrafilters finer than it. Finally, every neighbourhood of $x$
 contains $x$ ({prf:ref}`prop-neighbourhood-axioms`), so it belongs to the
 principal ultrafilter at $x$, and it belongs to $\mathcal{P}(X)$.
 :::
@@ -98,10 +90,9 @@ principal ultrafilter at $x$, and it belongs to $\mathcal{P}(X)$.
 
 Let $X$ be a topological space and $\mathcal{F}$ a filter on $X$. A point $x\in X$ is
 a *cluster point* of $\mathcal{F}$ if $x$ belongs to the closure of every set of
-$\mathcal{F}$ (Chapter I, §7, no. 2, Definition 2 of {cite}`Bourbaki1989`). For a map
+$\mathcal{F}$. For a map
 $f\colon I\to X$ and a filter $\mathcal{F}$ on $I$, a point $x$ is a cluster point of
-$f$ along $\mathcal{F}$ if it is a cluster point of $f_*(\mathcal{F})$
-(Chapter I, §7, no. 3, Definition 3 of {cite}`Bourbaki1989`); a cluster point of a net
+$f$ along $\mathcal{F}$ if it is a cluster point of $f_*(\mathcal{F})$; a cluster point of a net
 $f\colon D\to X$, or of a sequence, is a cluster point of it along the filter of
 sections of $D$.
 :::
@@ -113,21 +104,18 @@ Let $X$ be a topological space, $\mathcal{F}$ a filter on $X$ and $x\in X$.
 
 1. The following are equivalent:
    - (a) $x$ is a cluster point of $\mathcal{F}$;
-   - (b) every neighbourhood of $x$ meets every set of $\mathcal{F}$
-      (Chapter I, §7, no. 2, Proposition 3 of {cite}`Bourbaki1989`);
+   - (b) every neighbourhood of $x$ meets every set of $\mathcal{F}$;
    - (c) the filter generated by $\mathcal{N}(x)\cup\mathcal{F}$ is proper;
-   - (d) some proper filter finer than $\mathcal{F}$ converges to $x$
-      (Chapter I, §7, no. 2, Proposition 4 of {cite}`Bourbaki1989`);
+   - (d) some proper filter finer than $\mathcal{F}$ converges to $x$;
    - (e) some ultrafilter finer than $\mathcal{F}$ converges to $x$.
 1. If $\mathcal{F}$ is proper and converges to $x$, then $x$ is a cluster point of
    $\mathcal{F}$.
 1. An ultrafilter on $X$ converges to $x$ if and only if $x$ is a cluster point of
-   it (Chapter I, §7, no. 2, Corollary to Proposition 4 of {cite}`Bourbaki1989`).
+   it.
 1. A cluster point of $\mathcal{F}$ is a cluster point of every filter coarser than
    $\mathcal{F}$.
 1. The set of the cluster points of $\mathcal{F}$ is
-   $\bigcap_{M\in\mathcal{F}}\overline{M}$, and it is closed
-   (Chapter I, §7, no. 2, Proposition 5 of {cite}`Bourbaki1989`).
+   $\bigcap_{M\in\mathcal{F}}\overline{M}$, and it is closed.
 
 :::
 
@@ -142,7 +130,7 @@ lemma ({prf:ref}`lem-ultrafilter-lemma`) gives an ultrafilter containing
 $\mathcal{N}(x)\cup\mathcal{F}$, which is (e); (e) implies (d); and if a proper
 filter $\mathcal{G}$ contains $\mathcal{N}(x)\cup\mathcal{F}$, then $V\cap M\in
 \mathcal{G}$ is nonempty for all $V\in\mathcal{N}(x)$ and $M\in\mathcal{F}$, which is
-(b) (Chapter I, §7, no. 2 of {cite}`Bourbaki1989`). The second part is (d) with
+(b). The second part is (d) with
 $\mathcal{F}$ itself. For the third, if $x$ is a cluster point of an ultrafilter
 $\mathcal{U}$, then by (e) some ultrafilter $\mathcal{U}'\supseteq\mathcal{U}$
 converges to $x$, and $\mathcal{U}'=\mathcal{U}$ because ultrafilters are maximal
@@ -161,8 +149,7 @@ equivalent:
 - (a) $x\in\overline{A}$;
 - (b) $x$ is a cluster point of the principal filter $\{S\subseteq X:A\subseteq S\}$;
 - (c) the filter $\mathcal{N}_A(x)$ is proper;
-- (d) some proper filter on $X$ that contains $A$ converges to $x$
-   (Chapter I, §7, no. 2, Proposition 6 of {cite}`Bourbaki1989`);
+- (d) some proper filter on $X$ that contains $A$ converges to $x$;
 - (e) some ultrafilter on $X$ that contains $A$ converges to $x$.
 
 Consequently, $A$ is closed if and only if $x\in A$ whenever an ultrafilter containing
@@ -193,10 +180,10 @@ $f\colon I\to X$ a map and $y\in X$.
 
 1. Let $\mathcal{B}$ be a fundamental system of neighbourhoods of $y$. Then $f$ has
    limit $y$ along $\mathcal{F}$ if and only if $f^{-1}(V)\in\mathcal{F}$ for every
-   $V\in\mathcal{B}$ (Chapter I, §7, no. 3, Proposition 7 of {cite}`Bourbaki1989`).
+   $V\in\mathcal{B}$.
 1. The point $y$ is a cluster point of $f$ along $\mathcal{F}$ if and only if, for
    every neighbourhood $V$ of $y$ and every $M\in\mathcal{F}$, there is $i\in M$ with
-   $f(i)\in V$ (Chapter I, §7, no. 3, Proposition 7 of {cite}`Bourbaki1989`).
+   $f(i)\in V$.
 1. The point $y$ is a cluster point of $f$ along $\mathcal{F}$ if and only if $f$
    has limit $y$ along some ultrafilter on $I$ finer than $\mathcal{F}$.
 1. If $\mathcal{F}$ is proper and $f$ has limit $y$ along $\mathcal{F}$, then $y$ is
@@ -205,8 +192,7 @@ $f\colon I\to X$ a map and $y\in X$.
    upper bound. A point $y$ is a cluster point of a net $g\colon D\to X$ if and only if
    $y\in\overline{g(\{e\in D:e\geq d\})}$ for every $d\in D$. In particular, $y$ is a
    cluster point of a sequence $(x_n)$ in $X$ if and only if, for every neighbourhood
-   $V$ of $y$ and every $n_0$, there is $n\geq n_0$ with $x_n\in V$
-   (Chapter I, §7, no. 3, Example 1 of {cite}`Bourbaki1989`).
+   $V$ of $y$ and every $n_0$, there is $n\geq n_0$ with $x_n\in V$.
 
 :::
 
@@ -224,9 +210,8 @@ cluster point of $f$ along $\mathcal{F}$, then by the second part the sets
 $M\cap f^{-1}(V)$ with $M\in\mathcal{F}$ and $V\in\mathcal{N}(y)$ are nonempty; they are
 closed under finite intersections, so they lie in an ultrafilter $\mathcal{U}$ on $I$
 ({prf:ref}`lem-ultrafilter-lemma`), which is finer than $\mathcal{F}$ and along which
-$f$ has limit $y$. This follows Bourbaki's proof that $y$ is then the limit of $f$
-along a filter finer than $\mathcal{F}$
-(Chapter I, §7, no. 3, Proposition 8 of {cite}`Bourbaki1989`). The fourth part is the
+$f$ has limit $y$. In particular $y$ is then the limit of $f$
+along a filter finer than $\mathcal{F}$. The fourth part is the
 second part of {prf:ref}`prop-cluster-points` for the proper filter
 $f_*(\mathcal{F})$. For the fifth, the images $g(\{e\in D:e\geq d\})$ form a base of
 the image of the filter of sections: every set of the image contains one of them, and
@@ -235,6 +220,34 @@ definition of a cluster point. For a sequence, $y\in\overline{\{x_n:n\geq n_0\}}
 and only if every neighbourhood of $y$ contains some $x_n$ with $n\geq n_0$
 ({prf:ref}`prop-closure`).
 :::
+
+% history
+
+Sequences describe closures and continuity in metric spaces, but not in general spaces, and two
+notions were introduced to replace them. In 1922 E. H. Moore and H. L. Smith defined limits
+along directed sets, for functions with numerical values {cite:p}`MooreSmith1922`. In 1937
+Birkhoff used directed sets of points to describe arbitrary topological spaces
+{cite:p}`Birkhoff1937`. Birkhoff replaced subsequences by the restrictions to cofinal subsets,
+which made the theory limited and complicated; Kelley gave the theory of nets its present form
+in 1950 {cite:p}`Kelley1950` (notes to Section 1.6 of {cite}`Engelking1989`).
+
+Filters were introduced by Cartan, with finer filters and the cluster points of a filter, in two
+notes of 1937 {cite:p}`Cartan1937`; the second note characterises the compact spaces as those in
+which every ultrafilter converges, and describes continuous maps by filters
+{cite:p}`Cartan1937Ultrafilters`. Families of sets of this kind had been used before. They occur
+in Riesz's address of 1908 {cite:p}`Riesz1909`, as Engelking notes, and in 1921 Vietoris worked
+with bases of filters, and with systems of sets indexed by directed sets, in a study of continua
+{cite:p}`Vietoris1921`; Reitberger describes this work and its neglect (Section 1 of
+{cite}`Reitberger1997`). The convergence of filters became the basis of general topology in the
+first edition of Bourbaki's book, in 1940 {cite:p}`Bourbaki1940`. Bartle compared nets and
+filters in 1955 {cite:p}`Bartle1955`: a net converges as its filter of sections does
+({prf:ref}`def-filter-convergence`).
+
+The text follows §6 and §7 of Chapter I of Bourbaki {cite:p}`Bourbaki1989`, where filters are
+always proper. Two of the arguments are taken from there: the proof of the third part of
+{prf:ref}`prop-filter-convergence`, which writes a filter as the intersection of the
+ultrafilters finer than it, and the proof that a cluster point of a map along a filter is a
+limit along a finer filter ({prf:ref}`prop-map-limits`).
 
 % formalisation-note
 

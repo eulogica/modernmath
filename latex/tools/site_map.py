@@ -43,6 +43,7 @@ USES = re.compile(r"\\uses\{([^}]*)\}")
 PROVES = re.compile(r"\\proves\{([^}]*)\}")
 FIGURE = re.compile(r"\\begin\{figure\}(.*?)\\end\{figure\}", re.S)
 ILLUSTRATES = re.compile(r"\\illustrates\{([^}]*)\}")
+LITERATURE = re.compile(r"\\(?:origin|source)(?=\{)")
 IMAGE = re.compile(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}")
 SUBSECTION = re.compile(r"\\subsection\{")
 NESTED = re.compile(r"\\begin\{")
@@ -52,6 +53,28 @@ CITE = re.compile(r"\\cite[a-zA-Z]*\*?(?:\[[^\]]*\])*\{([^}]*)\}")
 def cite_keys(text):
     """The keys that text cites, in order."""
     return list(dict.fromkeys(k.strip() for c in CITE.findall(text) for k in c.split(",") if k.strip()))
+
+
+def without_literature(text):
+    """text without its \\origin{...} and \\source{...}, which print nothing."""
+    out, at = [], 0
+    for m in LITERATURE.finditer(text):
+        if m.start() >= at:
+            out.append(text[at:m.start()])
+            at = balanced(text, m.end())[1]
+    return "".join(out) + text[at:]
+
+
+def literature(text):
+    """The works that text gives in \\origin{...} and \\source{...}, each with its locator as
+    plain text ("" for none), in order: [(key, "Theorem 2.1")]."""
+    out = []
+    for m in LITERATURE.finditer(text):
+        inner = balanced(text, m.end())[0]
+        for c in re.finditer(r"\\cite(?:\[((?:[^\[\]]|\[[^\]]*\])*)\])?\{([^}]*)\}", inner):
+            out += [(k.strip(), plain(re.sub(r"\\S(?![A-Za-z])\s*", "§", " ".join((c.group(1) or "").split()))))
+                    for k in c.group(2).split(",") if k.strip()]
+    return list(dict.fromkeys(out))
 
 
 def balanced(text, i):
@@ -252,7 +275,7 @@ def read(latex_dir):
                 aliases[other] = label
             raw.append((label, "statement", USES.findall(own), section))
             statements.append(dict(label=label, kind=env, num=f"{section}.{counter}",
-                                   title=plain(title), cited="\\cite" in title,
+                                   title=plain(title), cited="\\origin{" in own,
                                    cites=cite_keys(title + body), text=body,
                                    section=section, file=stem,
                                    subsection=subsection_at(m.start())))

@@ -11,10 +11,10 @@ countably compact, and in first countable spaces the two notions agree
 compact and a Lindelöf space, so in second countable spaces all three notions agree
 ({prf:ref}`thm-compact-countably-compact`).
 
-The section follows Section 3.10 of {cite}`Engelking1989` and Chapter 5 of {cite}`Kelley1975`. Engelking's
-countably compact and sequentially compact spaces are Hausdorff spaces; here no separation axiom is
-assumed. Cluster points of sequences are in {prf:ref}`def-cluster-point`, and accumulation points
-of sets in {prf:ref}`def-accumulation-point`.
+Elsewhere countably compact and sequentially compact spaces are often required to be Hausdorff
+spaces; here no separation axiom is assumed. Cluster points of sequences are in
+{prf:ref}`def-cluster-point`, and accumulation points of sets in
+{prf:ref}`def-accumulation-point`.
 
 :::{prf:definition} Countably compact set, countably compact space
 :label: def-countably-compact
@@ -23,7 +23,7 @@ Let $X$ be a topological space. A set $A\subseteq X$ is *countably compact* if e
 cover of $A$ has a finite subcover: for every countable set $I$ and every family $(U_i)_{i\in I}$ of open
 subsets of $X$ with $A\subseteq\bigcup_{i\in I}U_i$ there is a finite set $J\subseteq I$ with
 $A\subseteq\bigcup_{i\in J}U_i$. The space $X$ is a *countably compact space* if the set $X$ is
-countably compact (Section 3.10 of {cite}`Engelking1989`).
+countably compact.
 :::
 
 :::{prf:theorem} Characterisations of countably compact sets
@@ -41,8 +41,7 @@ $T_1$ space, the converse holds, and so
 
 - (d) every infinite subset of $A$ has an accumulation point in $A$
 
-is equivalent to (a), (b) and (c). For Hausdorff spaces the equivalence of (a) and (d) is
-Theorem 3.10.3 of {cite}`Engelking1989`; see also Chapter 5, Lemma 3 and Theorem 5 of {cite}`Kelley1975`.
+is equivalent to (a), (b) and (c).
 :::
 
 :::{prf:proof}
@@ -84,10 +83,9 @@ Let $X$ and $Y$ be topological spaces.
 1. Every compact subset of $X$ is countably compact, and the union of a finite family of countably compact
    subsets of $X$ is countably compact.
 1. If $A\subseteq X$ is countably compact, every closed subset of $X$ contained in $A$ is countably
-   compact. In particular closed subsets of countably compact spaces are countably compact
-   (Theorem 3.10.4 of {cite}`Engelking1989`).
+   compact. In particular closed subsets of countably compact spaces are countably compact.
 1. If $A\subseteq X$ is countably compact and $f\colon X\to Y$ is continuous, then $f(A)$ is countably
-   compact (Theorem 3.10.5 of {cite}`Engelking1989`).
+   compact.
 1. A set $A\subseteq X$ is countably compact if and only if the subspace $A$ is a countably compact space.
    If $f\colon X\to Y$ is inducing, a set $A\subseteq X$ is countably compact if and only if $f(A)$ is
    countably compact.
@@ -114,7 +112,7 @@ is the case of the inclusion of the subspace $A$.
 
 Let $X$ be a topological space. A set $A\subseteq X$ is *sequentially compact* if every sequence of points
 of $A$ has a subsequence that converges to a point of $A$. The space $X$ is a *sequentially compact space*
-if the set $X$ is sequentially compact (Section 3.10 of {cite}`Engelking1989`).
+if the set $X$ is sequentially compact.
 :::
 
 :::{prf:proposition} Sequentially compact sets
@@ -125,7 +123,7 @@ Let $X$ and $Y$ be topological spaces and $A\subseteq X$.
 1. If $A$ is sequentially compact and $(x_n)$ is a sequence in $X$ with $x_n\in A$ for infinitely many $n$,
    then $(x_n)$ has a subsequence that converges to a point of $A$.
 1. If $A$ is sequentially compact and $f\colon X\to Y$ is sequentially continuous, in particular if $f$ is
-   continuous, then $f(A)$ is sequentially compact (Theorem 3.10.32 of {cite}`Engelking1989`).
+   continuous, then $f(A)$ is sequentially compact.
 1. The set $A$ is sequentially compact if and only if the subspace $A$ is a sequentially compact space. If
    $f\colon X\to Y$ is inducing, $A$ is sequentially compact if and only if $f(A)$ is sequentially compact.
 
@@ -151,9 +149,8 @@ inclusion of the subspace $A$.
 
 Let $X$ be a topological space and $A\subseteq X$.
 
-1. If $A$ is sequentially compact, it is countably compact (Theorem 3.10.30 of {cite}`Engelking1989`).
-1. If $X$ is first countable, $A$ is sequentially compact if and only if it is countably compact
-   (Theorem 3.10.31 of {cite}`Engelking1989`; Chapter 5, Theorem 5 of {cite}`Kelley1975`). In particular every compact
+1. If $A$ is sequentially compact, it is countably compact.
+1. If $X$ is first countable, $A$ is sequentially compact if and only if it is countably compact. In particular every compact
    subset of a first countable space is sequentially compact.
 
 :::
@@ -175,10 +172,10 @@ $n$, so $x$ is a cluster point of $(x_n)$. So $A$ is countably compact by
 Let $X$ be a topological space and $A\subseteq X$.
 
 1. The set $A$ is compact if and only if it is countably compact and Lindelöf. In particular $X$ is a compact
-   space if and only if it is a countably compact Lindelöf space (Theorem 3.10.1 of {cite}`Engelking1989`).
+   space if and only if it is a countably compact Lindelöf space.
 1. If $X$ is hereditarily Lindelöf, $A$ is compact if and only if it is countably compact.
 1. If $X$ is second countable, the following are equivalent: $A$ is compact; $A$ is countably compact; $A$ is
-   sequentially compact (Chapter 5, Theorem 5 of {cite}`Kelley1975`).
+   sequentially compact.
 
 :::
 
@@ -192,6 +189,32 @@ be countably compact and Lindelöf. An open cover of $A$ has a countable subcove
 countable ({prf:ref}`prop-second-countable`). So the first two conditions are equivalent by (2), and the last
 two by {prf:ref}`thm-sequentially-countably-compact`.
 :::
+
+% history
+
+The notions of this section are older than compactness in the present sense. In 1906 Fréchet
+called a set compact if each of its infinite subsets has a limit point, for a general class of
+sets with convergent sequences {cite:p}`Frechet1906`, and Engelking takes this as the
+introduction of countably compact spaces. In 1914 Hausdorff proved that accumulation points of
+infinite sets and finite subcovers of countable open covers give the same spaces, and that in
+metric spaces this is also equivalent to the existence of convergent subsequences
+({cite}`Hausdorff1914`; pp. 210–211 of {cite}`Engelking1989`). In the memoir of Alexandroff and
+Urysohn, written in 1923, compact still means countably compact, and the spaces in which every
+open cover has a finite subcover are called bicompact {cite:p}`AlexandroffUrysohn1929`. The
+present names became usual later, when compactness was understood by means of all open covers
+([](#sec-compact-spaces)).
+
+According to Engelking the notion of a sequentially compact space has no single origin, and
+comes from the characterisation of compact metric spaces by convergent subsequences. Franklin
+proved in 1965 that sequential and countable compactness agree in all sequential spaces, and so
+in all first countable ones ({cite}`Franklin1965`; p. 211 of {cite}`Engelking1989`);
+{prf:ref}`thm-sequentially-countably-compact` is the second case. Without such a condition even
+a compact space need not be sequentially compact (p. 209 of {cite}`Engelking1989`).
+
+The text follows Engelking (Section 3.10 of {cite}`Engelking1989`), where these spaces are
+Hausdorff spaces by definition, and Kelley (Chapter 5 of {cite}`Kelley1975`), where no
+separation axiom is assumed. {prf:ref}`thm-countably-compact-criteria` is stated for Hausdorff
+spaces in Engelking's book (Theorem 3.10.3 of {cite}`Engelking1989`).
 
 % formalisation-note
 

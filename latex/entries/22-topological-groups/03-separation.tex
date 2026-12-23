@@ -10,33 +10,35 @@ reflection, which shares most of its properties.
 
 \begin{proposition}\label{prop:separation-axioms}
 \uses{prop:closures-in-groups}
+\source{\cite[Proposition~3.1.15]{AussenhoferDikranjanGiordanoBruno2022};
+  \cite[Corollary~3.1.16]{AussenhoferDikranjanGiordanoBruno2022};
+  \cite[Chapter~III, \S1, no.~2, Proposition~2 and its Corollary]{Bourbaki1989}}
 Every topological group $G$ is a regular space, and the following are
 equivalent: $G$ is $T_0$; $G$ is $T_1$; $G$ is Hausdorff; $G$ is regular and
-$T_1$ \cite[Proposition~3.1.15]{AussenhoferDikranjanGiordanoBruno2022}.
+$T_1$.
 Moreover $G$ is
 Hausdorff if and only if $\{e_G\}$ is closed, if and only if
-$\bigcap\mathcal{V}(e_G)=\{e_G\}$
-\cite[Corollary~3.1.16]{AussenhoferDikranjanGiordanoBruno2022},
-\cite[Chapter~III, \S1, no.~2, Proposition~2 and its Corollary]{Bourbaki1989}.
+$\bigcap\mathcal{V}(e_G)=\{e_G\}$.
 \end{proposition}
 
 \begin{proof}
+\source{\cite[Proposition~3.1.15]{AussenhoferDikranjanGiordanoBruno2022}}
 By homogeneity it suffices to find, inside each $U\in\mathcal{V}(e_G)$, a
 closed neighbourhood of $e_G$: if $VV\subseteq U$, the closure of $V$ is
 contained in $VV$ by Proposition~\ref{prop:closures-in-groups}. If $G$ is
 $T_0$ and $N$ is the closure of $\{e_G\}$, an element $x\in N$ other than
 $e_G$ would have closure $xN=N\ni e_G$, which is impossible, so $\{e_G\}$ and
-therefore every singleton is closed
-\cite[Proposition~3.1.15]{AussenhoferDikranjanGiordanoBruno2022}.
+therefore every singleton is closed.
 \end{proof}
 
 \begin{lemma}[Continuous pseudonorms]\label{lem:continuous-pseudonorm}
 \uses{prop:closures-in-groups}
+\source{\cite[Definition~5.2.1, Remarks~5.2.2 and 5.2.5]{AussenhoferDikranjanGiordanoBruno2022};
+  \cite[Lemma~5.2.13 and Corollary~5.2.15]{AussenhoferDikranjanGiordanoBruno2022}}
 A \emph{pseudonorm} on a group $G$ is a function $v\colon G\to\mathbb{R}$
 with $v(e_G)=0$, $v(x^{-1})=v(x)$ and $v(xy)\leq v(x)+v(y)$ for all $x,y$; it
 takes non-negative values, and $d_v(x,y)=v(x^{-1}y)$ is a left-invariant
-pseudometric \cite[Definition~5.2.1, Remarks~5.2.2 and
-5.2.5]{AussenhoferDikranjanGiordanoBruno2022}. Let $G$ be a topological
+pseudometric. Let $G$ be a topological
 group and $U_0\supseteq U_1\supseteq\cdots$ symmetric neighbourhoods of $e_G$
 with $U_{n+1}U_{n+1}\subseteq U_n$ for all $n$. Then there is a continuous
 pseudonorm $v\colon G\to[0,1]$ such that
@@ -44,31 +46,31 @@ pseudonorm $v\colon G\to[0,1]$ such that
 \{x:v(x)<2^{-n}\}\subseteq U_n\subseteq\{x:v(x)<2^{-n+2}\}
 \qquad(n\geq1),
 \]
-and $H=\bigcap_nU_n$ is a closed subgroup with $H=\{x:v(x)=0\}$
-\cite[Lemma~5.2.13 and Corollary~5.2.15]{AussenhoferDikranjanGiordanoBruno2022}.
+and $H=\bigcap_nU_n$ is a closed subgroup with $H=\{x:v(x)=0\}$.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Lemma~5.2.13]{AussenhoferDikranjanGiordanoBruno2022}}
 For dyadic rationals $r=2^{-l_1}+\cdots+2^{-l_n}$ with $0<l_1<\cdots<l_n$ put
 $V_r=U_{l_1}\cdots U_{l_n}$, and $V_1=U_0$ and $V_r=G$ for $r>1$; these sets
 increase with
 $r$. Let $f(x)=\inf\{r:x\in V_r\}$ and $v(x)=\sup_{z\in G}|f(zx)-f(z)|$. Then
 $v$ is a pseudonorm, $v\geq f$ gives the first inclusion, and the estimate
 $f(zu)-f(z)\leq3\cdot2^{-n}$ for $u\in U_n$ gives the second; the inequality
-$|v(x)-v(y)|\leq v(xy^{-1})$ and the two inclusions give continuity
-\cite[Lemma~5.2.13]{AussenhoferDikranjanGiordanoBruno2022}.
+$|v(x)-v(y)|\leq v(xy^{-1})$ and the two inclusions give continuity.
 \end{proof}
 
 \begin{theorem}\label{thm:groups-completely-regular}
 \uses{lem:continuous-pseudonorm, prop:separation-axioms}
+\source{\cite[Theorem~5.2.14]{AussenhoferDikranjanGiordanoBruno2022}}
 Every Hausdorff topological group is a Tychonoff space, that is, a
-completely regular $T_1$ space
-\cite[Theorem~5.2.14]{AussenhoferDikranjanGiordanoBruno2022}. Hence, by
+completely regular $T_1$ space. Hence, by
 Proposition~\ref{prop:separation-axioms}, every $T_0$ topological group is
 completely regular.
 \end{theorem}
 
 \begin{proof}
+\source{\cite[Theorem~5.2.14]{AussenhoferDikranjanGiordanoBruno2022}}
 Singletons are closed because $G$ is Hausdorff, and by homogeneity it
 suffices to separate $e_G$ from a closed set $F$ not containing it. Choose a
 chain $U_0\supseteq U_1\supseteq\cdots$ of symmetric open neighbourhoods of
@@ -76,49 +78,75 @@ $e_G$ as in Lemma~\ref{lem:continuous-pseudonorm} with $U_0\cap F=\emptyset$,
 and let $v$ be the continuous pseudonorm given by the lemma. Since $v(x)<1/2$
 implies $x\in U_1\subseteq U_0$, the continuous function $\min\{1,2v\}$
 vanishes at $e_G$ and equals $1$ on $F$. In fact the construction of $v$ gives
-$v=1$ on $F$ \cite[Theorem~5.2.14]{AussenhoferDikranjanGiordanoBruno2022}.
+$v=1$ on $F$.
 \end{proof}
 
 \begin{remark}\label{rem:birkhoff-kakutani-pseudonorm}
 \uses{lem:continuous-pseudonorm, thm:birkhoff-kakutani}
+\source{\cite[Theorem~5.2.17]{AussenhoferDikranjanGiordanoBruno2022};
+  \cite[Corollary~5.2.19 and the remark after it]{AussenhoferDikranjanGiordanoBruno2022}}
 If $e_G$ has a countable basis of neighbourhoods and $G$ is Hausdorff, the
 chain of Lemma~\ref{lem:continuous-pseudonorm} can be taken to be a basis
 with trivial intersection, and $d_v$ is then a compatible left-invariant
 metric: this is the Birkhoff--Kakutani theorem
-(Theorem~\ref{thm:birkhoff-kakutani})
-\cite[Theorem~5.2.17]{AussenhoferDikranjanGiordanoBruno2022}. Applied to all
+(Theorem~\ref{thm:birkhoff-kakutani}). Applied to all
 the open neighbourhoods of $0$, the lemma shows that every Hausdorff abelian
 group embeds in a product of metrizable abelian groups; this fails for
-non-abelian groups
-\cite[Corollary~5.2.19 and the remark after it]{AussenhoferDikranjanGiordanoBruno2022}.
+non-abelian groups.
 \end{remark}
 
 \begin{proposition}[Hausdorff reflection]\label{prop:hausdorff-reflection}
 \uses{prop:closures-in-groups, prop:quotient-groups, prop:separation-axioms}
+\source{\cite[Lemma~3.4.1 and Proposition~3.4.2]{AussenhoferDikranjanGiordanoBruno2022};
+  \cite[Chapter~III, \S2, no.~6]{Bourbaki1989};
+  \cite[Corollary~6.1.3]{AussenhoferDikranjanGiordanoBruno2022};
+  \cite[Chapter~8, introduction]{AussenhoferDikranjanGiordanoBruno2022}}
 Let $G$ be a topological group, $N$ the closure of $\{e_G\}$ and
 $q\colon G\to G/N$ the canonical projection. Then $N$ is a closed normal
 subgroup carrying the indiscrete topology, $G/N$ is Hausdorff, every open
 subset of $G$ is a union of cosets of $N$, so that the topology of $G$ is the
 inverse image of that of $G/N$, and every continuous homomorphism from $G$ to
 a Hausdorff group factors uniquely as $f_1\circ q$ with $f_1$ a continuous
-homomorphism \cite[Lemma~3.4.1 and
-Proposition~3.4.2]{AussenhoferDikranjanGiordanoBruno2022}. Bourbaki calls
-$G/N$ the \emph{Hausdorff group associated with} $G$
-\cite[Chapter~III, \S2, no.~6]{Bourbaki1989}. The group $G$ is connected if
-and only if $G/N$ is \cite[Corollary~6.1.3]{AussenhoferDikranjanGiordanoBruno2022},
+homomorphism. The group $G/N$ is also called the \emph{Hausdorff group associated with} $G$.
+The group $G$ is connected if and only if $G/N$ is,
 and its underlying space is compact (respectively, locally compact) if and
-only if that of $G/N$ is
-\cite[Chapter~8, introduction]{AussenhoferDikranjanGiordanoBruno2022}.
+only if that of $G/N$ is.
 \end{proposition}
 
 \begin{example}\label{ex:hausdorff-linear-topologies}
 \uses{prop:separation-axioms, ex:linear-topologies}
+\source{\cite[Proposition~3.1.21]{AussenhoferDikranjanGiordanoBruno2022};
+  \cite[Proposition~6.1.7, Remark~3.1.18 and Exercise~3.5.8]{AussenhoferDikranjanGiordanoBruno2022}}
 The profinite topology of a group is Hausdorff if and only if the group is
-residually finite
-\cite[Proposition~3.1.21]{AussenhoferDikranjanGiordanoBruno2022}.
+residually finite.
 Countable Hausdorff groups are zero-dimensional and normal as topological
 spaces, while uncountable Hausdorff groups need not be normal: the product
-$\mathbb{Z}^{\aleph_1}$ of discrete groups is not
-\cite[Proposition~6.1.7, Remark~3.1.18 and
-Exercise~3.5.8]{AussenhoferDikranjanGiordanoBruno2022}.
+$\mathbb{Z}^{\aleph_1}$ of discrete groups is not.
 \end{example}
+
+\history
+
+Van Dantzig proved in 1932 that topological groups with a countable base are regular
+\cite{VanDantzig1932}. Weil showed in 1937 that every uniform space is completely regular, and treated
+topological groups as uniform spaces \cite{Weil1937}. In the historical comments of their book,
+Arhangel'skii and Tkachenko attribute the regularity of all topological groups to Kolmogorov, on the
+word of Pontrjagin, and their complete regularity (Theorem~\ref{thm:groups-completely-regular}) to
+Pontrjagin's book \cite{Pontrjagin1939}, \cite[Sections~1.10 and~3.9]{ArhangelskiiTkachenko2008}.
+
+Metrics on groups that are invariant on both sides were studied by van Dantzig \cite{VanDantzig1932}. In
+1936 Birkhoff and Kakutani showed that a Hausdorff group is metrizable when it satisfies the first
+axiom of countability. Kakutani stated that the metric can be taken to be invariant under translations
+on one side \cite{Kakutani1936}; Birkhoff did not mention the invariance of the metric constructed
+there from a chain of neighbourhoods \cite{Birkhoff1936}. Pseudonorms on groups are due to
+Markov, who used families of them in 1945 to describe the topologies of groups and to construct free
+topological groups \cite{Markoff1945}. In 1953 Kac determined the groups that embed in a
+product of metrizable groups, as the abelian groups of Remark~\ref{rem:birkhoff-kakutani-pseudonorm} do
+\cite{Kac1953}, \cite[Theorem~3.4.22]{ArhangelskiiTkachenko2008}. That the product of uncountably many
+infinite cyclic groups in Example~\ref{ex:hausdorff-linear-topologies} is not normal was found by
+A.~H.~Stone in 1948 \cite{StoneAH1948}, \cite[Problem~1.7.A]{ArhangelskiiTkachenko2008}.
+
+The text follows the book of Außenhofer, Dikranjan and Giordano Bruno
+\cite{AussenhoferDikranjanGiordanoBruno2022}, from which the construction of
+Lemma~\ref{lem:continuous-pseudonorm} is taken, and Chapter~III of Bourbaki, where the Hausdorff
+reflection is called the Hausdorff group associated with $G$ \cite[Chapter~III, \S2,
+no.~6]{Bourbaki1989}.

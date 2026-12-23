@@ -2,20 +2,20 @@
 
 Let $H$ be a space of continuous scalar functions on a compact space $K$ that separates the points of $K$. Every bounded linear
 functional on $H$ is the integral against a measure on $K$ of the same norm, and Choquet theory provides such a measure near the Choquet boundary
-of $H$. If $H$ contains the constants, this measure vanishes on every closed $G_\delta$ set that does not meet the Choquet boundary; see Theorem~\ref{thm:choquet-boundary} and \cite{Hustad1971}.
+of $H$. If $H$ contains the constants, this measure vanishes on every closed $G_\delta$ set that does not meet the Choquet boundary; see Theorems~\ref{thm:choquet-boundary} and~\ref{thm:boundary-representation}.
 If it does not, the passage from the dual unit ball of $H$ to $K$ involves a choice of scalars of modulus one, and a measure that comes from a maximal measure on the ball can live on a closed $G_\delta$ set disjoint
-from the Choquet boundary. Kalenda and Spurn\'{y} asked whether there is always a better choice, and they gave a complex counterexample under the Continuum Hypothesis \cite[Question~3.13 and Example~6.17]{KalendaSpurny2025}.
+from the Choquet boundary. The question is then whether there is always a better choice. Under the Continuum Hypothesis there is a complex counterexample.
 
 The first two subsections treat this question. For real scalars the answer is positive. For complex scalars it is positive if almost every point of the ball comes
 from countably many scalars. The last two subsections show that the general complex case depends on a property of product measures, that they can be extended to any given sequence of
-subsets. This property is refuted by the Continuum Hypothesis and it holds in a model of Carlson, so the general complex case is independent of the axioms of set theory. The examples
-are function spaces on porcupines over the graph of a function. The results that are not attributed to other authors are from a preprint of Lupini posted on Zenodo
-\cite{LupiniBoundaryMeasures2026}, some of them in a more general form. The preprint has not been refereed.
+subsets. This property is refuted by the Continuum Hypothesis and it holds in a model obtained by adding random reals, so the general complex case is independent of the axioms of set theory. The examples
+are function spaces on porcupines over the graph of a function.
 
 \subsection{Function spaces without constants}\label{sec:spaces-without-constants}
 
 \begin{definition}[Separating subspaces and their boundary measures]\label{def:separating-subspace}
 \uses{ex:continuous-function-spaces, thm:riesz-representation, thm:hahn-banach, thm:banach-alaoglu, def:affine-functions, def:choquet-order, def:extreme-point}
+\source{\cite[Definition~7.1]{FuhrPhelps1973}; \cite[Section~3]{KalendaSpurny2025}}
 Let $\mathbb{F}$ be $\mathbb{R}$ or $\mathbb{C}$, $S_{\mathbb{F}}=\{\alpha\in\mathbb{F}:|\alpha|=1\}$, and let $K$ be a nonempty compact Hausdorff space. Let
 $C(K,\mathbb{F})$ be the space of the continuous functions $K\to\mathbb{F}$, and $M(K,\mathbb{F})=C(K,\mathbb{F})^*$ the space of the regular Borel measures on $K$ with values
 in $\mathbb{F}$ (Theorem~\ref{thm:riesz-representation}). The image of a measure $\mu$ under a continuous map $f$ is denoted by $f_*\mu$.
@@ -27,15 +27,16 @@ closure have the same dual space, and on $X$ the same weak* topology, $X$ is a c
 \]
 For $\psi\in H^*$ let $M_\psi(H)$ be the set of the $\mu\in M(K,\mathbb{F})$ with $\|\mu\|=\|\psi\|$ and $\mu(h)=\psi(h)$ for all $h\in H$. It is not empty, by the Hahn--Banach theorem.
 The \emph{Choquet boundary} of $H$ is the set $\operatorname{Ch}_H(K)=\{t\in K:\varphi(t)\in\operatorname{ext}X\}$, and $\mu\in M(K,\mathbb{F})$ is an \emph{$H$-boundary} measure if
-$\varphi_*|\mu|$ is a maximal measure on $X$ \cite[Definition~7.1]{FuhrPhelps1973}, \cite[Section~3]{KalendaSpurny2025}.
+$\varphi_*|\mu|$ is a maximal measure on $X$.
 \end{definition}
 
 If $\mathbb{F}=\mathbb{R}$ and $H$ contains the constants, then $\operatorname{Ch}_H(K)$ is the Choquet boundary of Definition~\ref{def:function-space}, and for $t\in K$ the set $M_{\varphi(t)}(H)$ consists of the probability measures that
-represent the evaluation at $t$ \cite[Remark~3.2]{KalendaSpurny2025}. Without constants, $\varphi(t)$ can have norm smaller than one, and $\theta$ need not be injective. For
-$H=\{h\in C([0,1],\mathbb{F}):h(1)=-h(0)\}$ we have $\theta(1,1)=\theta(-1,0)$, although all points of $[0,1]$ are in the Choquet boundary \cite[Example~3.4(2)]{KalendaSpurny2025}.
+represent the evaluation at $t$. Without constants, $\varphi(t)$ can have norm smaller than one, and $\theta$ need not be injective. For
+$H=\{h\in C([0,1],\mathbb{F}):h(1)=-h(0)\}$ we have $\theta(1,1)=\theta(-1,0)$, although all points of $[0,1]$ are in the Choquet boundary.
 
 \begin{lemma}\label{lem:phase-map}
 \uses{def:separating-subspace}
+\source{\cite[Lemmas~3.1 and~3.3 and Remark~3.7]{KalendaSpurny2025}}
 Let $H$ be a separating subspace of $C(K,\mathbb{F})$.
 \begin{enumerate}
 \item $\varphi$ is a homeomorphism of $K$ onto a compact subset of $X$, $\theta$ is continuous, and $X$ is the closed convex hull of $\theta(S_{\mathbb{F}}\times K)$.
@@ -43,7 +44,6 @@ Let $H$ be a separating subspace of $C(K,\mathbb{F})$.
 \item Let $L\subseteq K$ be a nonempty closed set, and let $\nu\in P(X)$ be carried by $\theta(S_{\mathbb{F}}\times L)$. Then $\nu=\theta_*\lambda$ for some $\lambda\in P(S_{\mathbb{F}}\times K)$ that is carried by
   $S_{\mathbb{F}}\times L$.
 \end{enumerate}
-See \cite[Lemmas~3.1 and~3.3 and Remark~3.7]{KalendaSpurny2025}.
 \end{lemma}
 
 \begin{proof}
@@ -60,12 +60,12 @@ $\lambda$ of norm one on $C(S_{\mathbb{F}}\times L)$. Since $\lambda(1)=1$, it i
 
 \begin{lemma}\label{lem:invariant-maximality}
 \uses{def:choquet-order, def:envelopes, thm:banach-alaoglu}
+\source{\cite[Fact~2.1(c)]{KalendaSpurny2025}}
 Let $E$ be a normed space over $\mathbb{F}$ and $X$ the closed unit ball of $E^*$ with the weak* topology. Call $c\in C(X)$ \emph{invariant} if $c(\alpha y)=c(y)$ for all $\alpha\in S_{\mathbb{F}}$ and $y\in X$. Let $\mu,\nu\in M^+(X)$.
 \begin{enumerate}
 \item If $\mu(c)=\nu(c)$ for every invariant $c\in C(X)$, then $\mu$ is maximal if and only if $\nu$ is maximal.
 \item $\mu$ is maximal if and only if $\mu(\hat c)=\mu(c)$ for every invariant continuous convex function $c$ on $X$.
 \end{enumerate}
-See \cite[Fact~2.1(c)]{KalendaSpurny2025} for (2).
 \end{lemma}
 
 \begin{proof}
@@ -86,6 +86,7 @@ Stone--Weierstrass theorem on the space of the orbits they are dense in the spac
 
 \begin{lemma}[Phase lifts]\label{lem:phase-lift}
 \uses{def:separating-subspace, thm:barycentre}
+\source{\cite[Lemmas~3.6 and~3.8]{KalendaSpurny2025}}
 Let $H$ be a separating subspace of $C(K,\mathbb{F})$ and $\lambda\in P(S_{\mathbb{F}}\times K)$. Let $\nu=\theta_*\lambda\in P(X)$, let $\psi\in X$ be the barycentre of $\nu$, let $\eta\in P(K)$ be the image of $\lambda$ under the
 projection to $K$, and let $\mu\in M(K,\mathbb{F})$ be the measure
 \[
@@ -98,7 +99,6 @@ projection to $K$, and let $\mu\in M(K,\mathbb{F})$ be the measure
 \item For every $\mu\in M(K,\mathbb{F})$ with $\|\mu\|=1$ there is exactly one $\lambda\in P(S_{\mathbb{F}}\times K)$ that satisfies the displayed formula. If $a\colon K\to S_{\mathbb{F}}$ is a Borel function with $d\mu=a\,d|\mu|$, then
   $\lambda(u)=\int_Ku(a(t),t)\,d|\mu|(t)$ for $u\in C(S_{\mathbb{F}}\times K)$.
 \end{enumerate}
-See \cite[Lemmas~3.6 and~3.8]{KalendaSpurny2025}.
 \end{lemma}
 
 \begin{proof}
@@ -114,11 +114,13 @@ probability measures, so $|\mu|=\eta$. The formula extends to bounded Borel func
 $\lambda(u)=\int u(a(t),t)\,d\eta(t)=\int u(a(t),t)\,d|\mu|(t)$.
 \end{proof}
 
-\begin{theorem}[Hustad, Fuhr--Phelps]\label{thm:boundary-representation}
+\begin{theorem}[Representation by boundary measures]\label{thm:boundary-representation}
 \uses{def:separating-subspace}
-Let $H$ be a separating subspace of $C(K,\mathbb{F})$. For every $\psi\in H^*$ the set $M_\psi(H)$ contains an $H$-boundary measure
-\cite[Theorem~7.3]{FuhrPhelps1973}, \cite[Proposition~3.5]{KalendaSpurny2025}. For complex spaces that contain the constants, Hustad obtained a measure in $M_\psi(H)$ that vanishes on the closed $G_\delta$ sets disjoint from
-$\operatorname{Ch}_H(K)$ \cite[Section~1]{Hustad1971}.
+\source{\cite[Theorem~7.3]{FuhrPhelps1973}; \cite[Proposition~3.5]{KalendaSpurny2025};
+  \cite[Section~1]{Hustad1971}}
+Let $H$ be a separating subspace of $C(K,\mathbb{F})$. For every $\psi\in H^*$ the set $M_\psi(H)$ contains an $H$-boundary measure.
+For complex spaces that contain the constants, there is a measure in $M_\psi(H)$ that vanishes on the closed $G_\delta$ sets disjoint from
+$\operatorname{Ch}_H(K)$.
 \end{theorem}
 
 \begin{proof}
@@ -130,7 +132,8 @@ properties.
 
 \begin{lemma}\label{lem:maximal-norm-one}
 \uses{def:choquet-order, thm:banach-alaoglu}
-Let $E\neq0$ be a normed space and $X$ the closed unit ball of $E^*$ with the weak* topology. Every maximal measure on $X$ is carried by the set $\{y\in X:\|y\|=1\}$ \cite[Lemma~4.4]{KalendaSpurny2025}.
+\source{\cite[Lemma~4.4]{KalendaSpurny2025}}
+Let $E\neq0$ be a normed space and $X$ the closed unit ball of $E^*$ with the weak* topology. Every maximal measure on $X$ is carried by the set $\{y\in X:\|y\|=1\}$.
 \end{lemma}
 
 \begin{proof}
@@ -147,18 +150,20 @@ So $\mu(rX)=0$. The set $\{\|y\|<1\}$ is the union of the sets $rX$ for $r=1-1/n
 
 \begin{definition}[Pseudosupport]\label{def:pseudosupport}
 \uses{def:separating-subspace}
+\source{\cite[Question~3.13]{KalendaSpurny2025}}
 Let $H$ be a separating subspace of $C(K,\mathbb{F})$. A measure $\mu\in M(K,\mathbb{F})$ is \emph{pseudosupported} by $\operatorname{Ch}_H(K)$ if $|\mu|(F)=0$ for every closed $G_\delta$ set $F\subseteq K$ that is disjoint from
-$\operatorname{Ch}_H(K)$ \cite[Question~3.13]{KalendaSpurny2025}.
+$\operatorname{Ch}_H(K)$.
 \end{definition}
 
 By Lemma~\ref{lem:regular-measures}(2) such a measure also vanishes on the Baire sets disjoint from $\operatorname{Ch}_H(K)$. If $K$ is metrizable, then $\operatorname{Ch}_H(K)$ is a $G_\delta$ set, and both the $H$-boundary measures and the
-pseudosupported measures are those that are carried by it \cite[Observation~3.9]{KalendaSpurny2025}. For general $K$ an $H$-boundary measure need not be pseudosupported by $\operatorname{Ch}_H(K)$ (Example~\ref{ex:boundary-measure-off-boundary}). A single
+pseudosupported measures are those that are carried by it. For general $K$ an $H$-boundary measure need not be pseudosupported by $\operatorname{Ch}_H(K)$ (Example~\ref{ex:boundary-measure-off-boundary}). A single
 $G_\delta$ set can always be avoided.
 
 \begin{proposition}\label{prop:single-gdelta}
 \uses{def:pseudosupport}
+\source{\cite[Lemma~3.15 and Corollary~3.16]{KalendaSpurny2025}}
 Let $H$ be a separating subspace of $C(K,\mathbb{F})$ and $\psi\in H^*$. For every $G_\delta$ set $G\subseteq K$ disjoint from $\operatorname{Ch}_H(K)$ there is an $H$-boundary measure $\mu\in M_\psi(H)$ with $|\mu|(G)=0$. So if
-$M_\psi(H)$ contains only one $H$-boundary measure, this measure is pseudosupported by $\operatorname{Ch}_H(K)$ \cite[Lemma~3.15 and Corollary~3.16]{KalendaSpurny2025}.
+$M_\psi(H)$ contains only one $H$-boundary measure, this measure is pseudosupported by $\operatorname{Ch}_H(K)$.
 \end{proposition}
 
 \begin{proof}
@@ -173,11 +178,11 @@ For the question whether one measure in $M_\psi(H)$ avoids all these sets we nee
 
 \begin{lemma}\label{lem:lindelof-carrier}
 \uses{def:baire-sets, def:choquet-order, def:extreme-point}
+\source{\cite[Theorems~3.79(b) and~A.111]{LukesMalyNetukaSpurny2010}}
 \begin{enumerate}
 \item Every Baire subset of a compact Hausdorff space is Lindel\"of.
 \item Let $\mu$ be a maximal measure on a compact convex set $X$, and let $Z\subseteq X$ be a Lindel\"of set that contains $\operatorname{ext}X$. Then $\mu(C)=0$ for every compact set $C\subseteq X\setminus Z$.
 \end{enumerate}
-See \cite[Theorems~3.79(b) and~A.111]{LukesMalyNetukaSpurny2010}.
 \end{lemma}
 
 \begin{proof}
@@ -190,10 +195,11 @@ closed subset $\{(t,y):(f(t),y)\in F\}$ of $K\times\mathbb{N}^{\mathbb{N}}$. The
 Theorem~\ref{thm:choquet-bishop-de-leeuw}(2).
 \end{proof}
 
-\begin{proposition}[Lupini]\label{prop:lindelof-pseudosupport}
+\begin{proposition}[One-point fibres over a Lindel\"of set]\label{prop:lindelof-pseudosupport}
 \uses{def:pseudosupport}
+\source{\cite[Proposition~8.3]{LupiniBoundaryMeasures2026}}
 Let $H$ be a separating subspace of $C(K,\mathbb{F})$. Suppose that there is a Lindel\"of set $Z$ with $\operatorname{ext}X\subseteq Z\subseteq\theta(S_{\mathbb{F}}\times K)$ such that $\theta^{-1}(z)$ has exactly one element for every $z\in Z$. Then every $H$-boundary measure is
-pseudosupported by $\operatorname{Ch}_H(K)$ \cite[Proposition~8.3]{LupiniBoundaryMeasures2026}.
+pseudosupported by $\operatorname{Ch}_H(K)$.
 \end{proposition}
 
 \begin{proof}
@@ -203,18 +209,19 @@ the sets $Z\cap\theta(S_{\mathbb{F}}\times K_n)$, which are closed in $Z$. So $Z
 $|\mu|(F)\leq(\varphi_*|\mu|)(C)=0$ by Lemma~\ref{lem:lindelof-carrier}(2).
 \end{proof}
 
-If $\theta$ is injective, the proposition applies to the compact set $Z=\theta(S_{\mathbb{F}}\times K)$. This case is due to Kalenda and Spurn\'{y} \cite[Proposition~3.14]{KalendaSpurny2025}. In general one has to choose the measure.
+If $\theta$ is injective, the proposition applies to the compact set $Z=\theta(S_{\mathbb{F}}\times K)$. In general one has to choose the measure.
 The following lemma constructs it from a map that selects a point in almost every fibre of $\theta$.
 
 \begin{lemma}\label{lem:section-lift}
 \uses{def:pseudosupport, thm:barycentre}
+\source{see also \cite[Section~5]{LupiniBoundaryMeasures2026}}
 Let $H$ be a separating subspace of $C(K,\mathbb{F})$ and $\nu$ a maximal probability measure on $X$ whose barycentre $\psi$ has norm one. Let $(\Omega,\Sigma,p)$ be a probability space, and let $a\colon\Omega\to S_{\mathbb{F}}$ and $\tau\colon\Omega\to K$ be maps such that
 \begin{enumerate}
 \item $a$ is $\Sigma$-measurable, and for every $c\in C(X)$ the function $c(a\,\varphi(\tau))$ on $\Omega$ is $\Sigma$-measurable and its integral is $\nu(c)$;
 \item $\{\omega\in\Omega:\tau(\omega)\in F\}$ is contained in a set of measure zero for every closed $G_\delta$ set $F\subseteq K$ disjoint from $\operatorname{Ch}_H(K)$.
 \end{enumerate}
 Then there is exactly one $\lambda\in P(S_{\mathbb{F}}\times K)$ such that $u(a,\tau)$ is $\Sigma$-measurable and $\lambda(u)=\int u(a,\tau)\,dp$ for every $u\in C(S_{\mathbb{F}}\times K)$. It satisfies $\theta_*\lambda=\nu$, and $\lambda(S_{\mathbb{F}}\times F)=0$ for every
-set $F$ as in (2). The measure $\mu(f)=\int\alpha f(t)\,d\lambda(\alpha,t)$ is an $H$-boundary measure in $M_\psi(H)$ that is pseudosupported by $\operatorname{Ch}_H(K)$. Compare \cite[Section~5]{LupiniBoundaryMeasures2026}.
+set $F$ as in (2). The measure $\mu(f)=\int\alpha f(t)\,d\lambda(\alpha,t)$ is an $H$-boundary measure in $M_\psi(H)$ that is pseudosupported by $\operatorname{Ch}_H(K)$.
 \end{lemma}
 
 \begin{proof}
@@ -233,8 +240,9 @@ by (2) and the dominated convergence theorem. By Lemma~\ref{lem:phase-lift}(3), 
 By Corollary~\ref{cor:boundary-trace} a maximal probability measure $\nu$ on $X$ induces a probability measure $\tilde\nu$ on the traces of the Baire sets on $\operatorname{ext}X$. Every $y\in\operatorname{ext}X$ has the form $a(y)\varphi(\tau(y))$ with
 $a(y)\in S_{\mathbb{F}}$ and $\tau(y)\in\operatorname{Ch}_H(K)$. For any such choice of $a$ and $\tau$ the second condition of the lemma holds, and the only obstacle is the measurability of $a$. For real scalars $a$ has only two values.
 
-\begin{lemma}[Łoś--Marczewski]\label{lem:one-set-extension}
-Let $(\Omega,\Sigma,p)$ be a probability space and $A\subseteq\Omega$. There is a probability measure on the $\sigma$-algebra generated by $\Sigma$ and $A$ that extends $p$ \cite[Theorems~1 and~4]{LosMarczewski1949}.
+\begin{lemma}[Extension of a measure by one set]\label{lem:one-set-extension}
+\source{\cite[Theorems~1 and~4]{LosMarczewski1949}}
+Let $(\Omega,\Sigma,p)$ be a probability space and $A\subseteq\Omega$. There is a probability measure on the $\sigma$-algebra generated by $\Sigma$ and $A$ that extends $p$.
 \end{lemma}
 
 \begin{proof}
@@ -246,9 +254,10 @@ If $B_1\cap A=B_2\cap A$, then the symmetric difference of $B_1\cap A^*$ and $B_
 disjoint, then the sets $B_n\cap A^*$ are disjoint up to sets of measure zero; if the sets $B_n'\setminus A$ are disjoint, so are the sets $B_n'\setminus A^*$. So $\bar p$ is countably additive, and it extends $p$.
 \end{proof}
 
-\begin{theorem}[Lupini]\label{thm:real-pseudosupport}
+\begin{theorem}[Pseudosupported measures for real scalars]\label{thm:real-pseudosupport}
 \uses{def:pseudosupport}
-Let $H$ be a separating subspace of $C(K,\mathbb{R})$. For every $\psi\in H^*$ the set $M_\psi(H)$ contains an $H$-boundary measure that is pseudosupported by $\operatorname{Ch}_H(K)$ \cite[Theorem~1.1]{LupiniBoundaryMeasures2026}.
+\source{\cite[Theorem~1.1]{LupiniBoundaryMeasures2026}}
+Let $H$ be a separating subspace of $C(K,\mathbb{R})$. For every $\psi\in H^*$ the set $M_\psi(H)$ contains an $H$-boundary measure that is pseudosupported by $\operatorname{Ch}_H(K)$.
 \end{theorem}
 
 \begin{proof}
@@ -259,14 +268,14 @@ extension $p$ of $\tilde\nu$ to the $\sigma$-algebra generated by $\mathcal{B}$ 
 $\tau$ has its values in $\operatorname{Ch}_H(K)$.
 \end{proof}
 
-The preprint contains another proof, which does not use the induced measure on $\operatorname{ext}X$ but the weak* compactness of the set of the densities in $L^\infty(\nu)$ that divide $\nu$ between $\varphi(K)$ and $-\varphi(K)$
-\cite[Section~3]{LupiniBoundaryMeasures2026}. For complex scalars the following theorem has a condition on the fibres of $\theta$, which is void for real scalars.
+There is another proof, which does not use the induced measure on $\operatorname{ext}X$ but the weak* compactness of the set of the densities in $L^\infty(\nu)$ that divide $\nu$ between $\varphi(K)$ and $-\varphi(K)$. For complex scalars the following theorem has a condition on the fibres of $\theta$, which is void for real scalars.
 
-\begin{theorem}[Lupini]\label{thm:countable-phase-fibres}
+\begin{theorem}[Pseudosupported measures for countable fibres]\label{thm:countable-phase-fibres}
 \uses{def:pseudosupport, thm:barycentre}
+\source{\cite[Theorem~1.2]{LupiniBoundaryMeasures2026}}
 Let $H$ be a separating subspace of $C(K,\mathbb{F})$, $\psi\in H^*$ with $\|\psi\|=1$, and $\nu$ a maximal probability measure on $X$ with barycentre $\psi$. Suppose that $\theta^{-1}(y)$ is countable for $\nu$-almost every $y\in X$. Then there is
 $\lambda\in P(S_{\mathbb{F}}\times K)$ with $\theta_*\lambda=\nu$ such that $\lambda(S_{\mathbb{F}}\times F)=0$ for every closed $G_\delta$ set $F\subseteq K$ disjoint from $\operatorname{Ch}_H(K)$. The measure $\mu(f)=\int\alpha f(t)\,d\lambda(\alpha,t)$ is an $H$-boundary measure in
-$M_\psi(H)$ that is pseudosupported by $\operatorname{Ch}_H(K)$ \cite[Theorem~1.2]{LupiniBoundaryMeasures2026}.
+$M_\psi(H)$ that is pseudosupported by $\operatorname{Ch}_H(K)$.
 \end{theorem}
 
 \begin{proof}
@@ -302,10 +311,10 @@ For $y\in Y'$ let $n$ be the least number with $\tau_n(y)\notin B$, and let $a(y
 the sets $E_n(F)\setminus\bigcup_jE_n(F_{n,j})$, so it has measure zero. Hence Lemma~\ref{lem:section-lift} applies to $Y'$ with the restriction of $\nu$ and to $a$ and $\tau$.
 \end{proof}
 
-\begin{corollary}[Lupini]\label{cor:countable-phase-fibres}
+\begin{corollary}\label{cor:countable-phase-fibres}
 \uses{def:pseudosupport}
-Let $H$ be a separating subspace of $C(K,\mathbb{C})$ such that $\theta^{-1}(y)$ is countable for every $y\neq0$. Then for every $\psi\in H^*$ the set $M_\psi(H)$ contains an $H$-boundary measure that is pseudosupported by $\operatorname{Ch}_H(K)$
-\cite[Corollary~3.1]{LupiniBoundaryMeasures2026}.
+\source{\cite[Corollary~3.1]{LupiniBoundaryMeasures2026}}
+Let $H$ be a separating subspace of $C(K,\mathbb{C})$ such that $\theta^{-1}(y)$ is countable for every $y\neq0$. Then for every $\psi\in H^*$ the set $M_\psi(H)$ contains an $H$-boundary measure that is pseudosupported by $\operatorname{Ch}_H(K)$.
 \end{corollary}
 
 \begin{proof}
@@ -317,6 +326,7 @@ We may suppose that $\|\psi\|=1$. A maximal probability measure $\nu$ on $X$ wit
 
 \begin{definition}[Porcupine over a graph]\label{def:graph-porcupine}
 \uses{def:separating-subspace}
+\source{\cite[Sections~9 and~11]{LupiniBoundaryMeasures2026}}
 Let $L$ be a nonempty compact Hausdorff space, $\Gamma$ a closed subgroup of $S_{\mathbb{F}}$, and $g\colon L\to\Gamma$ any function. Let
 \[
 K_g=\{(t,s,0):t\in L,\ s\in\Gamma\}\cup\{(t,g(t),j):t\in L,\ j\in\{1,-1\}\}.
@@ -329,14 +339,15 @@ form a base of neighbourhoods of $(t,s,0)$, where $U$ runs through the open neig
 \[
 h(t,s,0)=s\,h(t,1,0),\qquad h(t,g(t),0)=\tfrac12\bigl(h(t,g(t),1)+h(t,g(t),-1)\bigr)
 \]
-for all $t\in L$ and $s\in\Gamma$ \cite[Sections~9 and~11]{LupiniBoundaryMeasures2026}.
+for all $t\in L$ and $s\in\Gamma$.
 \end{definition}
 
-The porcupine topology is due to Bishop and de Leeuw \cite[Section~VII]{BishopDeLeeuw1959}. If $\Gamma=\{1\}$, the spaces $H_g$ contain the constants, and they belong to a family of examples that Kalenda and Spurn\'{y} studied \cite[Section~6.2]{KalendaSpurny2025}, after a construction of Stacey \cite[Theorem~3]{Stacey1979}. Kalenda
-and Spurn\'{y} used the case where $L=S_{\mathbb{C}}$, $\Gamma=S_{\mathbb{C}}$ and the Continuum Hypothesis provides a suitable $g$, following an idea of Marciszewski and Plebanek \cite[Section~6.3]{KalendaSpurny2025}.
+If $\Gamma=\{1\}$, the spaces $H_g$ contain the constants. An important case is $L=\Gamma=S_{\mathbb{C}}$, where the Continuum Hypothesis provides a function $g$ and a functional on $H_g$ that has no representing measure as in Theorem~\ref{thm:real-pseudosupport}.
 
 \begin{proposition}\label{prop:graph-porcupine}
 \uses{def:graph-porcupine}
+\source{see also \cite[Proposition~6.13, Examples~6.14 and~6.17]{KalendaSpurny2025};
+  \cite[Sections~9 and~11]{LupiniBoundaryMeasures2026}}
 Let $L$, $\Gamma$ and $g$ be as in Definition~\ref{def:graph-porcupine}.
 \begin{enumerate}
 \item $K_g$ is a compact Hausdorff space, the map $(t,s,j)\mapsto(t,s)$ from $K_g$ to $L\times\Gamma$ is continuous, and it maps the base, which is closed, homeomorphically onto $L\times\Gamma$. If $f\in C(K_g,\mathbb{F})$ vanishes on the base, then $\{x\in K_g:|f(x)|\geq\varepsilon\}$ is finite
@@ -345,7 +356,6 @@ Let $L$, $\Gamma$ and $g$ be as in Definition~\ref{def:graph-porcupine}.
 \item $\operatorname{Ch}_{H_g}(K_g)$ is the set of the spikes.
 \item A measure $\mu\in M(K_g,\mathbb{F})$ is an $H_g$-boundary measure if and only if $|\mu|(\{t\}\times\Gamma\times\{0\})=0$ for every $t\in L$.
 \end{enumerate}
-Compare \cite[Proposition~6.13, Examples~6.14 and~6.17]{KalendaSpurny2025}, \cite[Sections~9 and~11]{LupiniBoundaryMeasures2026}.
 \end{proposition}
 
 \begin{proof}
@@ -385,21 +395,22 @@ The set $\{y\in X:c(y)\leq b(y)\}$ is closed and convex, so $c\leq b$ on $X$ by 
 
 \begin{example}\label{ex:boundary-measure-off-boundary}
 \uses{def:graph-porcupine, def:pseudosupport, prop:graph-porcupine}
+\source{\cite[Example~6.14]{KalendaSpurny2025}}
 Let $L=[0,1]$, $\Gamma=\{1,-1\}$ and $g=1$. The set $F=\{(t,-1,0):t\in[0,1]\}$ is open and closed in $K_g$, and it does not meet the Choquet boundary of $H_g$. By Proposition~\ref{prop:graph-porcupine}(4), Lebesgue measure on $F$ is an $H_g$-boundary measure. So it is not
-pseudosupported by $\operatorname{Ch}_{H_g}(K_g)$ \cite[Example~6.14]{KalendaSpurny2025}.
+pseudosupported by $\operatorname{Ch}_{H_g}(K_g)$.
 \end{example}
 
-The pseudosupported measures on $K_g$ are related to extensions of measures. The relation between measures on a product for which a graph has outer measure one and extensions of a measure on the first factor goes back to Kodaira and Kakutani, who used it to extend Lebesgue measure
-\cite[Sections~4, 6 and~8]{KodairaKakutani1950}; see also \cite[Lemma~3]{Kharazishvili2006}.
+The pseudosupported measures on $K_g$ are related to extensions of measures, by the relation between the measures on a product for which a graph has outer measure one and the extensions of a measure on the first factor.
 
 \begin{lemma}\label{lem:graph-extension}
 \uses{def:baire-sets, def:affine-functions}
+\source{see also \cite[552M]{Fremlin2015};
+  see also \cite[Propositions~5.2 and~5.3]{LupiniBoundaryMeasures2026}}
 Let $L$ be a compact Hausdorff space, $\beta\in P(L)$, $Z$ a compact metrizable space and $g\colon L\to Z$ a map with graph $G=\{(t,g(t)):t\in L\}$. The following are equivalent:
 \begin{enumerate}
 \item there is a probability measure on the $\sigma$-algebra generated by the Baire sets of $L$ and the sets $g^{-1}(B)$, $B\subseteq Z$ Borel, that agrees with $\beta$ on the Baire sets;
 \item there is $\lambda\in P(L\times Z)$ whose image under the projection to $L$ is $\beta$ such that $\lambda(B)=0$ for every Baire set $B\subseteq L\times Z$ disjoint from $G$.
 \end{enumerate}
-Compare \cite[552M]{Fremlin2015}, \cite[Propositions~5.2 and~5.3]{LupiniBoundaryMeasures2026}.
 \end{lemma}
 
 \begin{proof}
@@ -414,8 +425,9 @@ Suppose (1), and let $p$ be such a measure. For $u\in C(L\times Z)$ the function
 every continuous function. So $\lambda(B)=0$ if $B$ is disjoint from $G$. The image of $\lambda$ in $L$ is $\beta$, since $\lambda(b)=\int b\,dp=\beta(b)$ for $b\in C(L)$.
 \end{proof}
 
-\begin{theorem}[Lupini]\label{thm:graph-measures}
+\begin{theorem}[Representing measures on porcupines]\label{thm:graph-measures}
 \uses{def:graph-porcupine, def:pseudosupport, def:baire-sets}
+\source{\cite[Lemma~11.1, Theorem~11.2 and Proposition~5.2]{LupiniBoundaryMeasures2026}}
 Let $L$, $\Gamma$ and $g$ be as in Definition~\ref{def:graph-porcupine}, let $\beta\in P(L)$ with $\beta(\{t\})=0$ for all $t\in L$, and let $\psi_\beta\in H_g^*$ be the functional $\psi_\beta(h)=\int_Lh(t,1,0)\,d\beta(t)$.
 For $\lambda\in P(L\times\Gamma)$ let $\mu_\lambda\in M(K_g,\mathbb{F})$ be the measure
 \[
@@ -427,7 +439,6 @@ For $\lambda\in P(L\times\Gamma)$ let $\mu_\lambda\in M(K_g,\mathbb{F})$ be the 
 \item $M_{\psi_\beta}(H_g)$ contains a measure that is pseudosupported by $\operatorname{Ch}_{H_g}(K_g)$ if and only if there is a probability measure on the $\sigma$-algebra generated by the Baire sets of $L$ and the sets $g^{-1}(B)$, $B\subseteq\Gamma$ Borel, that agrees
   with $\beta$ on the Baire sets.
 \end{enumerate}
-The preprint states this for the Haar measure of $L=S_{\mathbb{C}}$ and uses it for products of two-point spaces \cite[Lemma~11.1, Theorem~11.2 and Proposition~5.2]{LupiniBoundaryMeasures2026}.
 \end{theorem}
 
 \begin{proof}
@@ -460,6 +471,7 @@ By Lemma~\ref{lem:one-set-extension} a probability measure can be extended to fi
 
 \begin{lemma}\label{lem:countable-extension}
 \uses{def:countable-extension}
+\source{see also \cite[Lemmas~12.1 and~12.2]{LupiniBoundaryMeasures2026}}
 Let $(\Omega,\Sigma,p)$ be a probability space.
 \begin{enumerate}
 \item $(\Omega,\Sigma,p)$ has the countable extension property if and only if for every map $a\colon\Omega\to S_{\mathbb{C}}$ there is a probability measure on the $\sigma$-algebra generated by $\Sigma$ and the sets $a^{-1}(B)$, $B\subseteq S_{\mathbb{C}}$ Borel, that
@@ -467,7 +479,6 @@ Let $(\Omega,\Sigma,p)$ be a probability space.
 \item Let $(\Omega',\Sigma',p')$ be a probability space and $q\colon\Omega\to\Omega'$ a map such that for every $B\in\Sigma'$ the set $q^{-1}(B)$ is measurable for the completion of $p$ and has measure $p'(B)$. If $(\Omega,\Sigma,p)$ has the countable extension property, so has $(\Omega',\Sigma',p')$.
 \item If Lebesgue measure on $[0,1]$ has the countable extension property, so has every Borel probability measure on a compact metrizable space.
 \end{enumerate}
-Compare \cite[Lemmas~12.1 and~12.2]{LupiniBoundaryMeasures2026}.
 \end{lemma}
 
 \begin{proof}
@@ -484,9 +495,10 @@ $\Sigma'$ and the sets $A_n$, and $D\mapsto\bar p(q^{-1}(D))$ is an extension of
 
 The map $(z_n)\mapsto\sum_{n\geq1}z_n2^{-n}$ maps $m_{\mathbb{N}}$ to Lebesgue measure. So $m_{\mathbb{N}}$ has the countable extension property if and only if Lebesgue measure on $[0,1]$ has it.
 
-\begin{proposition}[Banach--Kuratowski]\label{prop:banach-kuratowski}
+\begin{proposition}[Banach--Kuratowski theorem]\label{prop:banach-kuratowski}
 \uses{def:countable-extension}
-Assume the Continuum Hypothesis. Then Lebesgue measure on $[0,1]$ does not have the countable extension property. Carlson attributes this to Banach and Kuratowski \cite[abstract]{Carlson1984}.
+\source{\cite[abstract]{Carlson1984}}
+Assume the Continuum Hypothesis. Then Lebesgue measure on $[0,1]$ does not have the countable extension property.
 \end{proposition}
 
 \begin{proof}
@@ -496,15 +508,15 @@ every $\beta\leq\alpha$ there is $n$ with $g_\alpha(n)>f_\beta(n)$. Let $A_{n,k}
 the set $A=\bigcap_nA_{n,f(n)}$ has positive measure. Let $f=f_\beta$. If $x_\alpha\in A$, then $g_\alpha(n)\leq f_\beta(n)$ for all $n$, so $\alpha<\beta$. Hence $A$ is countable and $p(A)=0$, a contradiction.
 \end{proof}
 
-\begin{theorem}[Lupini]\label{thm:metrizable-graphs}
+\begin{theorem}[Porcupines over metrizable spaces]\label{thm:metrizable-graphs}
 \uses{def:countable-extension, def:graph-porcupine, def:pseudosupport}
+\source{\cite[Theorem~1.10, Lemma~12.1 and Theorem~12.3]{LupiniBoundaryMeasures2026}}
 Let $\mathbb{F}=\mathbb{C}$ and $\Gamma=S_{\mathbb{C}}$. The following are equivalent:
 \begin{enumerate}
 \item Lebesgue measure on $[0,1]$ has the countable extension property;
 \item for every compact metrizable space $L$, every function $g\colon L\to S_{\mathbb{C}}$ and every $\psi\in H_g^*$, the set $M_\psi(H_g)$ contains an $H_g$-boundary measure that is pseudosupported by $\operatorname{Ch}_{H_g}(K_g)$;
 \item for every function $g\colon S_{\mathbb{C}}\to S_{\mathbb{C}}$ the set $M_\psi(H_g)$ contains a measure that is pseudosupported by $\operatorname{Ch}_{H_g}(K_g)$, where $\psi(h)=\int_{S_{\mathbb{C}}}h(t,1,0)\,dt$ for the normalised Haar measure $dt$.
 \end{enumerate}
-The preprint states this with $L=S_{\mathbb{C}}$ in (2) \cite[Theorem~1.10, Lemma~12.1 and Theorem~12.3]{LupiniBoundaryMeasures2026}.
 \end{theorem}
 
 \begin{proof}
@@ -523,41 +535,44 @@ Then $\mu(h)=\int h(t,1,0)\,d\gamma(t)+\mu_2(h)=\mu_0(h)=\psi(h)$ for $h\in H_g$
 $G_\delta$ set without spikes. As in the proof of Theorem~\ref{thm:graph-measures}(2), $F=C\times\{0\}$ where $C$ is closed and $(t,g(t))\in C$ for countably many $t$ only. So $|\mu|(F)=\lambda(C)=0$.
 \end{proof}
 
-Under the Continuum Hypothesis the properties in the theorem fail by Proposition~\ref{prop:banach-kuratowski}. Kalenda and Spurn\'{y} proved this directly. In their example $g$ is a bijection whose graph has a countable intersection with every Cantor set in
-$S_{\mathbb{C}}\times S_{\mathbb{C}}$ \cite[Example~6.17 and Lemma~6.18]{KalendaSpurny2025}.
+Under the Continuum Hypothesis the properties in the theorem fail by Proposition~\ref{prop:banach-kuratowski}. This can also be proved directly, with a bijection $g$ whose graph has a countable intersection with every Cantor set in
+$S_{\mathbb{C}}\times S_{\mathbb{C}}$.
 
 \subsection{The complex case and the axioms of set theory}\label{sec:complex-pseudosupport}
 
 \begin{lemma}\label{lem:boundary-trace-extension}
 \uses{def:countable-extension, cor:boundary-trace, def:choquet-order}
+\source{\cite[Lemmas~4.1 and~4.2]{LupiniBoundaryMeasures2026}}
 Let $\nu$ be a maximal probability measure on a compact convex set $X$, and let $\tilde\nu$ be the measure that it induces on the $\sigma$-algebra $\mathcal{B}$ of the traces of the Baire sets on $\operatorname{ext}X$ (Corollary~\ref{cor:boundary-trace}).
 \begin{enumerate}
 \item There are a set $I$ and a map $q\colon\{0,1\}^I\to\operatorname{ext}X$ such that for every $D\in\mathcal{B}$ the set $q^{-1}(D)$ is measurable for the completion of $m_I$ and has measure $\tilde\nu(D)$.
 \item If $m_I$ has the countable extension property for every set $I$, so has $(\operatorname{ext}X,\mathcal{B},\tilde\nu)$.
 \end{enumerate}
-See \cite[Lemmas~4.1 and~4.2]{LupiniBoundaryMeasures2026}.
 \end{lemma}
 
 \begin{proof}
 \uses{lem:countable-extension, cor:boundary-trace, thm:barycentre}
+\source{\cite[Propositions~9.4(b) and~9.14(a)]{LukesMalyNetukaSpurny2010};
+  \cite[342A]{Fremlin2002}; \cite[332N]{Fremlin2002}; \cite[343B]{Fremlin2002};
+  see also \cite[552M]{Fremlin2015}}
 (1) Call a closed set $C\subseteq X$ \emph{extremal} if every $\mu\in P(X)$ whose barycentre is in $C$ is carried by $C$. Let $\mathcal{C}$ be the set of the sets $C\cap\operatorname{ext}X$, where $C$ is a closed extremal $G_\delta$ set. Every closed extremal set $C\neq\emptyset$ contains an extreme point of
-$X$, and $\nu(B)$ is for every Baire set $B\subseteq X$ the supremum of the numbers $\nu(C)$, where $C\subseteq B$ is a closed extremal $G_\delta$ set \cite[Propositions~9.4(b) and~9.14(a)]{LukesMalyNetukaSpurny2010}. So $\tilde\nu(D)$ is the supremum of the numbers $\tilde\nu(C')$,
+$X$, and $\nu(B)$ is for every Baire set $B\subseteq X$ the supremum of the numbers $\nu(C)$, where $C\subseteq B$ is a closed extremal $G_\delta$ set. So $\tilde\nu(D)$ is the supremum of the numbers $\tilde\nu(C')$,
 $C'\in\mathcal{C}$, $C'\subseteq D$, for every $D\in\mathcal{B}$.
 
 Let $\mathcal{C}'\subseteq\mathcal{C}$ be a family such that the intersection of finitely many of its elements is never empty, and let $C$ be the intersection of the corresponding closed extremal sets $C_i$. It is not empty, as $X$ is compact. If the barycentre of $\mu\in P(X)$ is in $C$, then $\mu(X\setminus C_i)=0$ for all $i$. A compact subset of
 $X\setminus C$ is covered by finitely many of the sets $X\setminus C_i$, so $\mu(X\setminus C)=0$. Hence $C$ is extremal. So it contains an extreme point, and the intersection of $\mathcal{C}'$ is not empty.
 
-This means that $\tilde\nu$ is a compact measure in the sense of Fremlin \cite[342A]{Fremlin2002}. The measure algebra of every probability space has a measure preserving embedding into that of $m_I$ for some set $I$ \cite[332N]{Fremlin2002}, and if the measure is compact, every such embedding is given by a map $q$ as in (1)
-\cite[343B]{Fremlin2002}; see also the proof of \cite[552M]{Fremlin2015}.
+This means that $\tilde\nu$ is a compact measure, that is, a measure with such approximations by a family of sets with this intersection property. The measure algebra of every probability space has a measure preserving embedding into that of $m_I$ for some set $I$, and if the measure is compact, every such embedding is given by a map $q$ as in (1).
 
 (2) follows from (1) and Lemma~\ref{lem:countable-extension}(2).
 \end{proof}
 
-\begin{theorem}[Lupini]\label{thm:complex-pseudosupport}
+\begin{theorem}[Pseudosupported measures for complex scalars]\label{thm:complex-pseudosupport}
 \uses{def:countable-extension, def:pseudosupport, thm:barycentre}
+\source{\cite[Theorem~1.3]{LupiniBoundaryMeasures2026}}
 Assume that $m_I$ has the countable extension property for every set $I$. Let $H$ be a separating subspace of $C(K,\mathbb{C})$, $\psi\in H^*$ with $\|\psi\|=1$, and $\nu$ a maximal probability measure on $X$ with barycentre $\psi$. Then there is $\lambda\in P(S_{\mathbb{C}}\times K)$ with
 $\theta_*\lambda=\nu$ such that $\lambda(S_{\mathbb{C}}\times F)=0$ for every closed $G_\delta$ set $F\subseteq K$ disjoint from $\operatorname{Ch}_H(K)$. The measure $\mu(f)=\int\alpha f(t)\,d\lambda(\alpha,t)$ is an $H$-boundary measure in $M_\psi(H)$ that is pseudosupported by
-$\operatorname{Ch}_H(K)$ \cite[Theorem~1.3]{LupiniBoundaryMeasures2026}.
+$\operatorname{Ch}_H(K)$.
 \end{theorem}
 
 \begin{proof}
@@ -567,9 +582,10 @@ Lemmas~\ref{lem:boundary-trace-extension}(2) and~\ref{lem:countable-extension}(1
 $\operatorname{Ch}_H(K)$.
 \end{proof}
 
-\begin{proposition}[Lupini]\label{prop:cube-reflection}
+\begin{proposition}[Reduction to the cardinality of the continuum]\label{prop:cube-reflection}
 \uses{def:countable-extension}
-If $m_I$ has the countable extension property for one set $I$ of cardinality $2^{\aleph_0}$, then it has this property for every set $I$ \cite[Proposition~5.3]{LupiniBoundaryMeasures2026}.
+\source{\cite[Proposition~5.3]{LupiniBoundaryMeasures2026}}
+If $m_I$ has the countable extension property for one set $I$ of cardinality $2^{\aleph_0}$, then it has this property for every set $I$.
 \end{proposition}
 
 \begin{proof}
@@ -591,8 +607,9 @@ Baire sets disjoint from the graph of $a_*$. Then $\eta_*=\zeta\otimes m_{I_*\se
 $(x',z)\in B(J,\zeta)$, so $z\neq a(x')=a_*(x)$. So $B$ is disjoint from the graph of $a_*$, a contradiction.
 \end{proof}
 
-\begin{theorem}[Lupini]\label{thm:pseudosupport-equivalence}
+\begin{theorem}[Pseudosupported measures and measure extensions]\label{thm:pseudosupport-equivalence}
 \uses{def:countable-extension, def:pseudosupport}
+\source{\cite[Theorem~1.3 and Propositions~5.2 and~5.3]{LupiniBoundaryMeasures2026}}
 The following are equivalent:
 \begin{enumerate}
 \item $m_I$ has the countable extension property for every set $I$;
@@ -600,7 +617,6 @@ The following are equivalent:
 \item for every compact Hausdorff space $K$, every separating subspace $H$ of $C(K,\mathbb{C})$ and every $\psi\in H^*$ the set $M_\psi(H)$ contains an $H$-boundary measure that is pseudosupported by $\operatorname{Ch}_H(K)$;
 \item for every compact Hausdorff space $K$, every separating subspace $H$ of $C(K,\mathbb{C})$ and every $\psi\in H^*$ the set $M_\psi(H)$ contains a measure that is pseudosupported by $\operatorname{Ch}_H(K)$.
 \end{enumerate}
-See \cite[Theorem~1.3 and Propositions~5.2 and~5.3]{LupiniBoundaryMeasures2026}.
 \end{theorem}
 
 \begin{proof}
@@ -610,24 +626,82 @@ $\{0,1\}^I$ are Baire sets. If $I$ is infinite, all points of $L=\{0,1\}^I$ have
 from Lemma~\ref{lem:countable-extension}(1).
 \end{proof}
 
-\begin{corollary}[Lupini]\label{cor:pseudosupport-independence}
+\begin{corollary}[Independence from the axioms of set theory]\label{cor:pseudosupport-independence}
 \uses{thm:pseudosupport-equivalence, thm:metrizable-graphs}
+\source{\cite[Corollary~1.4 and Theorem~1.10]{LupiniBoundaryMeasures2026};
+  \cite[Section~8]{KalendaSpurny2025}}
 If ZFC is consistent, then so are the theories that one obtains from ZFC by adding
 \begin{enumerate}
 \item the properties in Theorem~\ref{thm:pseudosupport-equivalence} and those in Theorem~\ref{thm:metrizable-graphs};
 \item the negations of these properties.
 \end{enumerate}
-So over ZFC it is undecidable whether $M_\psi(H)$ contains a measure pseudosupported by $\operatorname{Ch}_H(K)$ for all separating subspaces $H$ of the spaces $C(K,\mathbb{C})$ and all $\psi\in H^*$ \cite[Corollary~1.4 and Theorem~1.10]{LupiniBoundaryMeasures2026}. This answers a question of
-Kalenda and Spurn\'{y} \cite[Section~8]{KalendaSpurny2025}.
+So over ZFC it is undecidable whether $M_\psi(H)$ contains a measure pseudosupported by $\operatorname{Ch}_H(K)$ for all separating subspaces $H$ of the spaces $C(K,\mathbb{C})$ and all $\psi\in H^*$.
 \end{corollary}
 
 \begin{proof}
 \uses{thm:pseudosupport-equivalence, thm:metrizable-graphs, prop:banach-kuratowski, lem:countable-extension}
-If $m_{\mathbb{N}}$ has the countable extension property, then so has Lebesgue measure, its image under the map $(z_n)\mapsto\sum_nz_n2^{-n}$. So the properties in Theorem~\ref{thm:pseudosupport-equivalence} imply those in Theorem~\ref{thm:metrizable-graphs}. By a theorem of G\"odel, if ZFC is consistent, so is ZFC with the Generalised Continuum Hypothesis. In a
-model of this theory all the properties fail by Proposition~\ref{prop:banach-kuratowski}. Carlson proved that if one adds $\aleph_2$ random reals to such a model, then in the extension $m_I$ has the countable extension property for a set $I$ of cardinality $\aleph_2$ \cite[Section~4]{Carlson1984}, \cite[552N]{Fremlin2015}. In the extension
-$2^{\aleph_0}=\aleph_2$ \cite[552B]{Fremlin2015}. So Theorem~\ref{thm:pseudosupport-equivalence}(2) holds there.
+\source{\cite[Section~4]{Carlson1984}; \cite[552N]{Fremlin2015}; \cite[552B]{Fremlin2015}}
+If $m_{\mathbb{N}}$ has the countable extension property, then so has Lebesgue measure, its image under the map $(z_n)\mapsto\sum_nz_n2^{-n}$. So the properties in Theorem~\ref{thm:pseudosupport-equivalence} imply those in Theorem~\ref{thm:metrizable-graphs}. If ZFC is consistent, so is ZFC with the Generalised Continuum Hypothesis. In a
+model of this theory all the properties fail by Proposition~\ref{prop:banach-kuratowski}. If one adds $\aleph_2$ random reals to such a model, then in the extension $m_I$ has the countable extension property for a set $I$ of cardinality $\aleph_2$. In the extension
+$2^{\aleph_0}=\aleph_2$. So Theorem~\ref{thm:pseudosupport-equivalence}(2) holds there.
 \end{proof}
 
-That Lebesgue measure has an extension to all subsets of $\mathbb{R}$ is a stronger assumption than the countable extension property of Lebesgue measure: Solovay proved that it is equiconsistent with the existence of a measurable cardinal \cite[Theorem~2]{Solovay1971}. The product measure extension axiom says
-that for every $I$ the measure $m_I$ can be extended to all subsets of $\{0,1\}^I$ so that the extension is additive for families of fewer than $2^{\aleph_0}$ disjoint sets \cite[545A and~545B]{Fremlin2015}. It implies the property in Theorem~\ref{thm:pseudosupport-equivalence}(1), and so does its version for
-countably additive extensions. Bagaria and da Silva proved that the second version holds after the addition of $\kappa$ random reals, if $\kappa$ is an $\omega_1$-strongly compact cardinal \cite[Definition~2.6 and Theorem~2.10]{BagariaDaSilva2023}.
+That Lebesgue measure has an extension to all subsets of $\mathbb{R}$ is a stronger assumption than the countable extension property of Lebesgue measure: it is equiconsistent with the existence of a measurable cardinal. The product measure extension axiom says
+that for every $I$ the measure $m_I$ can be extended to all subsets of $\{0,1\}^I$ so that the extension is additive for families of fewer than $2^{\aleph_0}$ disjoint sets. It implies the property in Theorem~\ref{thm:pseudosupport-equivalence}(1), and so does its version for
+countably additive extensions. The second version holds after the addition of $\kappa$ random reals, if $\kappa$ is an $\omega_1$-strongly compact cardinal.
+
+\history
+
+For complex function spaces that contain the constants, Hustad proved in 1971 that every functional is
+represented by a measure of the same norm that vanishes on the closed $G_\delta$ sets disjoint from the
+Choquet boundary \cite{Hustad1971}. Hirsberg observed in 1972 that the method gives a boundary measure
+\cite{Hirsberg1972}, \cite[Section~8]{KalendaSpurny2025}. Fuhr and Phelps treated spaces without
+constants in 1973; they defined boundary measures by means of the evaluation map, as in
+Definition~\ref{def:separating-subspace}, and proved the first statement of
+Theorem~\ref{thm:boundary-representation} \cite{FuhrPhelps1973}.
+
+Whether such a measure can be chosen to be pseudosupported by the Choquet boundary was asked by Kalenda and
+Spurn\'{y}, in a paper published in 2025 \cite[Question~3.13]{KalendaSpurny2025}. The first two subsections
+follow this paper in many points: the comparison with spaces that contain the constants
+\cite[Remark~3.2]{KalendaSpurny2025}, the example of a map $\theta$ that is not injective
+\cite[Example~3.4(2)]{KalendaSpurny2025}, the metrizable case
+\cite[Observation~3.9]{KalendaSpurny2025}, and Proposition~\ref{prop:lindelof-pseudosupport} for an injective
+$\theta$ \cite[Proposition~3.14]{KalendaSpurny2025}. Kalenda and Spurn\'{y} also gave a complex
+counterexample under the Continuum Hypothesis
+\cite[Question~3.13 and Example~6.17]{KalendaSpurny2025}, with an idea of Marciszewski and Plebanek
+\cite[Section~6.3]{KalendaSpurny2025}. It is the space of Definition~\ref{def:graph-porcupine} for
+$L=\Gamma=S_{\mathbb{C}}$ and a bijection whose graph has a countable intersection with every Cantor set
+\cite[Example~6.17 and Lemma~6.18]{KalendaSpurny2025}. The porcupine topology comes from the paper of Bishop
+and de Leeuw of 1959 \cite[Section~VII]{BishopDeLeeuw1959}. The spaces for $\Gamma=\{1\}$ belong to a family
+studied by Kalenda and Spurn\'{y} \cite[Section~6.2]{KalendaSpurny2025} after a construction of Stacey
+\cite[Theorem~3]{Stacey1979}.
+
+The results for real scalars, for countable fibres and for complex scalars, the reduction to measure
+extensions and the independence from the axioms of set theory
+(Theorems~\ref{thm:real-pseudosupport}, \ref{thm:countable-phase-fibres}, \ref{thm:graph-measures},
+\ref{thm:metrizable-graphs}, \ref{thm:complex-pseudosupport} and~\ref{thm:pseudosupport-equivalence},
+Propositions~\ref{prop:lindelof-pseudosupport} and~\ref{prop:cube-reflection} and
+Corollaries~\ref{cor:countable-phase-fibres} and~\ref{cor:pseudosupport-independence}) are due to Lupini, in a preprint of
+2026 that has not been refereed \cite{LupiniBoundaryMeasures2026}. They answer the question of Kalenda and
+Spurn\'{y}. Some of them are more general here: the preprint states Theorem~\ref{thm:graph-measures} for the
+Haar measure of $S_{\mathbb{C}}$ and uses it for products of two-point spaces, and it states
+Theorem~\ref{thm:metrizable-graphs} with $L=S_{\mathbb{C}}$ in part~(2). It also contains the other proof
+of Theorem~\ref{thm:real-pseudosupport} that is mentioned after the theorem.
+
+The extension of measures by additional sets has a longer history. Banach and Kuratowski proved in 1929,
+under the Continuum Hypothesis, that a countably additive measure on all subsets of an interval that vanishes at
+the points is zero. The proof uses only countably many sets, which gives
+Proposition~\ref{prop:banach-kuratowski} \cite{BanachKuratowski1929}, \cite{Carlson1984}. That a
+measure can always be extended to one more set is contained in the paper of \L{}o\'{s} and Marczewski of 1949
+on extensions of measures \cite{LosMarczewski1949}. Kodaira and Kakutani used graphs of outer measure one in 1950 to extend
+Lebesgue measure \cite[Sections~4, 6 and~8]{KodairaKakutani1950}; see also
+\cite[Lemma~3]{Kharazishvili2006}. The countable extension property is consistent with ZFC by a theorem of
+Carlson of 1984 \cite{Carlson1984}, and the Generalised Continuum Hypothesis by a theorem announced by
+G\"odel in 1938 \cite{Godel1938}. Solovay proved that an extension of Lebesgue measure to all sets of real
+numbers is equiconsistent with a measurable cardinal \cite[Theorem~2]{Solovay1971}. For the product
+measure extension axiom see the treatise of Fremlin \cite[545A and~545B]{Fremlin2015}, which with its third volume
+\cite{Fremlin2002} is also the source for compact measures and for measure algebras; its
+consistency was derived by Kunen from a strongly compact cardinal, and the version for countably additive
+extensions was studied by Bagaria and da Silva
+\cite[Definition~2.6 and Theorem~2.10]{BagariaDaSilva2023}. The facts on maximal measures are taken from
+the book of Luke\v{s}, Mal\'{y}, Netuka and Spurn\'{y} \cite{LukesMalyNetukaSpurny2010}.

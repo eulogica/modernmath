@@ -389,7 +389,7 @@ version:
 | `## Layer k: …`, in build order, each with its `### Dependencies` | the subsections of the entry, in the order of the dependency graph (`\uses`) where it differs from theirs; each definition and result is a section `### k.i`, with a `*Needs:*` paragraph from the `\uses` of its statement and proof, and the remarks, tables and prose between them stay in their layer |
 | `## Worked examples` | the entry's examples that no statement uses (an example that one uses is a section) |
 | `## Scope and ownership`, `## Exact supplier contracts` (`### From …`) | the links to Mathlib and Tau Ceti (match `same`, `general` or `definition`) of the statements used: such a statement is not a target, and is cited by its declarations; and the sections needed from the other roadmaps |
-| `## Provenance`, kept secondary | the entry, and each section's statement in it, with its tag |
+| `## Provenance`, kept secondary | the entry, and each section's statement in it, with its tag and the works it comes from (its `\origin` and `\source` lines) |
 | `## References` | the works the roadmap cites, from the bibliography |
 | `Suggested.lean`, opened with Tau Ceti's standard note that the `README.md` is definitive | the entry's statement file, with the ModernMath declarations it uses written in place, so that it imports only Mathlib and Tau Ceti, in the namespace `TauCetiRoadmap.<Roadmap>.<Entry>` |
 | `metadata.toml`, `topic` (an arXiv class), for the sub-area's roadmap only | the sub-area, by the table `TOPIC` of the tool: for instance 03Exx → math.LO, 37Bxx → math.DS, 46Bxx → math.FA, 46Lxx → math.OA, 22Axx → math.GR, 18Axx → math.CT, 16Dxx → math.RA, 54Hxx → math.GN |
@@ -400,9 +400,9 @@ with `--name`), and the roadmap of an entry after the entry's file name
 the name of one of its entries, the table `NAME` of the tool names it instead, by what
 MSC2020 puts under it: 12Jxx is `TopologicalFieldsAndValuations` and 30Fxx
 `RiemannSurfaceTheory`, beside their entries `TopologicalFields` and `RiemannSurfaces`. A section takes its heading from the
-statement's title, or, when the title only attributes the statement (`Becker–Kechris`,
-`Lemma 5.1 of …`), from its label (`Topological realisation (Becker–Kechris)`): such
-headings are to be read, and improved where the label is terse. For example:
+statement's title, or, when it has none, from its label: such headings are to be read, and
+improved where the label is terse. (Titles that only attribute the statement, such as
+`Becker–Kechris`, are no longer written: AGENTS.md, "People, works and links".) For example:
 
     python3 formal/tools/roadmap.py --list
     python3 formal/tools/roadmap.py 03Exx --entries polish-group-actions vaught-transforms \

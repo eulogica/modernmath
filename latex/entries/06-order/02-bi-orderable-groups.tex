@@ -5,48 +5,45 @@ groups admitting one are restricted in their algebra: they have no torsion, no
 generalised torsion and unique roots. Orderability is a local property, decided
 by finite sets of elements, so that the torsion-free abelian groups, the
 torsion-free nilpotent groups and the free groups are all bi-orderable.
-The last subsection, on Chehata's group, takes most of its results from a
-preprint of Lupini posted on Zenodo \cite{LupiniChehata2026}, whose proofs
-adapt those of another \cite{LupiniThompson2026}; neither has been refereed.
+The last subsection treats Chehata's group, a bi-orderable group that is simple, and
+determines its bi-orders.
 
 \begin{definition}[Bi-order]\label{def:bi-order}
 \uses{def:po-group}
+\source{\cite[Section~1.1]{ClayRolfsen2016}; \cite[Chapter~III, Section~2]{Fuchs1963};
+  \cite[Section~1.2]{Glass1999}}
 A \emph{bi-order} of a group $G$ is a strict total order $<$ of $G$ such that
 $g<h$ implies $fg<fh$ and $gf<hf$ for all $f,g,h\in G$; the group is
 \emph{bi-orderable} if it admits one, and $(G,<)$ is then an \emph{ordered
-group} \cite[Section~1.1]{ClayRolfsen2016}. Historically the bi-orderable
-groups were called simply orderable \cite[Section~1.1]{ClayRolfsen2016};
-Fuchs calls them O-groups and the ordered groups fully ordered
-\cite[Chapter~III, Section~2]{Fuchs1963}, and Glass calls the latter totally
-ordered groups, or ordered groups \cite[Section~1.2]{Glass1999}.
+group}. The bi-orderable groups are also called orderable groups, or O-groups
+(Definition~\ref{def:o-group}), and the ordered groups are also called fully ordered or totally
+ordered groups.
 \end{definition}
 
 \begin{proposition}\label{prop:bi-order-cone}
 \uses{def:bi-order, thm:po-positive-cone}
+\source{\cite[Theorem~1.24 and Problem~1.26]{ClayRolfsen2016}}
 A group $G$ is bi-orderable if and only if it has a subset $P$ such that
 $PP\subseteq P$, $gPg^{-1}\subseteq P$ for all $g\in G$, and every $g\in G$
-satisfies exactly one of $g=1$, $g\in P$ and $g^{-1}\in P$
-\cite[Theorem~1.24 and Problem~1.26]{ClayRolfsen2016}. The bi-order is then
+satisfies exactly one of $g=1$, $g\in P$ and $g^{-1}\in P$. The bi-order is then
 $g<h$ if and only if $g^{-1}h\in P$, and $P=\{g : g>1\}$ is its positive cone.
 \end{proposition}
 
 \begin{proposition}\label{prop:bi-order-properties}
 \uses{def:bi-order}
+\source{\cite[Problem~1.19]{ClayRolfsen2016}; \cite[Proposition~1.3]{ClayRolfsen2016};
+  \cite[Problem~1.20]{ClayRolfsen2016}; \cite[Lemma~2.1.4]{Glass1999};
+  \cite[Chapter~III, Proposition~9]{Fuchs1963}; \cite[Problem~1.21]{ClayRolfsen2016};
+  \cite[Chapter~III, Proposition~10]{Fuchs1963}; \cite[Problem~1.22]{ClayRolfsen2016}}
 Let $G$ be a bi-ordered group and $g,h,g_1,g_2,h_1,h_2\in G$.
 \begin{enumerate}
-\item If $g_1<h_1$ and $g_2<h_2$, then $g_1g_2<h_1h_2$
-\cite[Problem~1.19]{ClayRolfsen2016}.
-\item $G$ is torsion-free \cite[Proposition~1.3]{ClayRolfsen2016}.
-\item $G$ has unique roots: if $g^n=h^n$ for some $n>0$, then $g=h$
-\cite[Problem~1.20]{ClayRolfsen2016}, \cite[Lemma~2.1.4]{Glass1999}. Fuchs
-attributes this to Levi \cite[Chapter~III, Proposition~9]{Fuchs1963}.
+\item If $g_1<h_1$ and $g_2<h_2$, then $g_1g_2<h_1h_2$.
+\item $G$ is torsion-free.
+\item $G$ has unique roots: if $g^n=h^n$ for some $n>0$, then $g=h$.
 \item If $g^m$ and $h^n$ commute for some non-zero integers $m$ and $n$, then
-$g$ and $h$ commute \cite[Problem~1.21]{ClayRolfsen2016},
-\cite[Chapter~III, Proposition~10]{Fuchs1963}; both books attribute this to
-B.~H.~Neumann.
+$g$ and $h$ commute.
 \item $G$ has no generalised torsion: a product of conjugates of an element
-$g\neq1$ is never $1$; in particular $x^{-1}yx=y^{-1}$ implies $y=1$
-\cite[Problem~1.22]{ClayRolfsen2016}.
+$g\neq1$ is never $1$; in particular $x^{-1}yx=y^{-1}$ implies $y=1$.
 \end{enumerate}
 \end{proposition}
 
@@ -59,57 +56,58 @@ $g>1$ then all its conjugates are positive, and so is their product, by (1).
 
 \begin{example}[The Klein bottle group]\label{ex:klein-bottle}
 \uses{prop:bi-order-properties}
+\source{\cite[Example~1.9 and Problem~1.10]{ClayRolfsen2016};
+  \cite[Problems~1.30 and~1.31]{ClayRolfsen2016}}
 The fundamental group of the Klein bottle,
 $K=\langle x,y\mid xyx^{-1}=y^{-1}\rangle$, is torsion-free but not
-bi-orderable: its defining relation is a generalised torsion relation
-\cite[Example~1.9 and Problem~1.10]{ClayRolfsen2016}. It is isomorphic to
+bi-orderable: its defining relation is a generalised torsion relation. It is isomorphic to
 $\langle a,b\mid a^2=b^2\rangle$, in which $a\neq b$ but $a^2=b^2$, so it does
-not have unique roots either \cite[Problems~1.30 and~1.31]{ClayRolfsen2016}.
+not have unique roots either.
 Section~\ref{sec:left-orderable} shows that it is left-orderable.
 \end{example}
 
 \begin{theorem}[Ohnishi's criterion]\label{thm:ohnishi}
 \uses{prop:bi-order-cone}
+\source{\cite[Lemma~2.2.1]{Glass1999}; \cite[Chapter~III, Theorem~2]{Fuchs1963}}
 A group $G$ is bi-orderable if and only if for every finite subset
 $\{g_1,\dots,g_n\}$ of $G\setminus\{1\}$ there are signs
 $\varepsilon_1,\dots,\varepsilon_n\in\{1,-1\}$ such that $1$ does not belong
 to the normal subsemigroup of $G$ generated by
-$g_1^{\varepsilon_1},\dots,g_n^{\varepsilon_n}$
-\cite[Lemma~2.2.1]{Glass1999}. Glass attributes this criterion to Ohnishi,
-and Fuchs to Łoś and Ohnishi \cite[Chapter~III, Theorem~2]{Fuchs1963}.
+$g_1^{\varepsilon_1},\dots,g_n^{\varepsilon_n}$.
 \end{theorem}
 
 \begin{corollary}\label{cor:bi-orderable-local}
 \uses{thm:ohnishi}
+\source{\cite[Chapter~III, Corollary~4]{Fuchs1963}}
 A group is bi-orderable if and only if each of its finitely generated
-subgroups is bi-orderable \cite[Chapter~III, Corollary~4]{Fuchs1963}. Fuchs
-attributes this to B.~H.~Neumann.
+subgroups is bi-orderable.
 \end{corollary}
 
 \begin{theorem}\label{thm:abelian-bi-orderable}
 \uses{cor:bi-orderable-local, prop:bi-order-properties}
-An abelian group is bi-orderable if and only if it is torsion-free
-\cite[Theorem~1.47]{ClayRolfsen2016}. Fuchs attributes this theorem to Levi
-\cite[Chapter~III, Corollary~5]{Fuchs1963}.
+\source{\cite[Theorem~1.47]{ClayRolfsen2016}; \cite[Chapter~III, Corollary~5]{Fuchs1963}}
+An abelian group is bi-orderable if and only if it is torsion-free.
 \end{theorem}
 
 \begin{proof}
+\source{\cite[Theorem~1.47]{ClayRolfsen2016}}
 A bi-orderable group is torsion-free by
 Proposition~\ref{prop:bi-order-properties}. Conversely, a finitely generated
 torsion-free abelian group is isomorphic to $\mathbb{Z}^n$, which the
 lexicographic order bi-orders, and Corollary~\ref{cor:bi-orderable-local}
-applies \cite[Theorem~1.47]{ClayRolfsen2016}.
+applies.
 \end{proof}
 
 \begin{example}[Orders of $\mathbb{Z}^2$]\label{ex:orders-z2}
 \uses{def:bi-order}
+\source{\cite[Examples~1.7 and~1.27]{ClayRolfsen2016}}
 If $v\in\mathbb{R}^2$ has irrational slope, then $m<n$ if and only if $m\cdot
 v<n\cdot v$ is a bi-order of $\mathbb{Z}^2$, whose positive cone consists of
 the points of $\mathbb{Z}^2$ on one side of the line orthogonal to $v$;
 different directions $v$ give different orders, so $\mathbb{Z}^2$ has
 uncountably many. If $v$ has rational slope, one compares first by the dot
 product with $v$ and then by the dot product with a fixed vector orthogonal
-to $v$ \cite[Examples~1.7 and~1.27]{ClayRolfsen2016}. The lexicographic order
+to $v$. The lexicographic order
 is one of the latter.
 \end{example}
 
@@ -126,96 +124,90 @@ $\mathbb{Z}^2$ and its positive half is added to the cone.}\label{fig:z2-orders}
 
 \begin{theorem}\label{thm:central-series}
 \uses{thm:abelian-bi-orderable}
+\source{\cite[Chapter~IV, Section~2 and Theorem~6]{Fuchs1963};
+  \cite[Chapter~IV, Corollary~7]{Fuchs1963}; \cite[Problem~3.5]{ClayRolfsen2016}}
 If a group $G$ has a descending central series $G=C_0\supseteq
 C_1\supseteq\cdots$, transfinite, with
 $C_\lambda=\bigcap_{\alpha<\lambda}C_\alpha$ for every limit ordinal $\lambda$,
 and ending with $\{1\}$, all of whose factors
-$C_\alpha/C_{\alpha+1}$ are torsion-free, then $G$ is bi-orderable
-\cite[Chapter~IV, Section~2 and Theorem~6]{Fuchs1963}. In particular, if the lower central
+$C_\alpha/C_{\alpha+1}$ are torsion-free, then $G$ is bi-orderable. In particular, if the lower central
 series of $G$ has trivial intersection and torsion-free factors, then $G$ is
-bi-orderable \cite[Chapter~IV, Corollary~7]{Fuchs1963},
-\cite[Problem~3.5]{ClayRolfsen2016}. Fuchs attributes the theorem to
-Šimbireva and to B.~H.~Neumann, and the corollary to Neumann.
+bi-orderable.
 \end{theorem}
 
 \begin{proof}
 \uses{prop:bi-order-cone}
+\source{\cite[Chapter~IV, Theorem~6]{Fuchs1963}}
 Bi-order each factor $C_\alpha/C_{\alpha+1}$, which is abelian, by
 Theorem~\ref{thm:abelian-bi-orderable}, and declare $g\neq1$ positive if its
 image in $C_\alpha/C_{\alpha+1}$ is positive, where $\alpha$ is the ordinal
 with $g\in C_\alpha\setminus C_{\alpha+1}$; since the series is central, this
-set is a normal subsemigroup as in Proposition~\ref{prop:bi-order-cone}
-\cite[Chapter~IV, Theorem~6]{Fuchs1963}.
+set is a normal subsemigroup as in Proposition~\ref{prop:bi-order-cone}.
 \end{proof}
 
 \begin{corollary}\label{cor:nilpotent-bi-orderable}
 \uses{thm:central-series}
+\source{\cite[Example~1.3.23]{Glass1999}}
 Every torsion-free nilpotent group is bi-orderable: the factors of its upper
-central series are torsion-free, and one orders it from them
-\cite[Example~1.3.23]{Glass1999}.
+central series are torsion-free, and one orders it from them.
 \end{corollary}
 
 \begin{theorem}[Free groups]\label{thm:free-bi-orderable}
 \uses{thm:central-series}
-Every free group is bi-orderable \cite[Theorem~3.4]{ClayRolfsen2016}. Fuchs
-attributes this to Birkhoff, Iwasawa and Neumann, and derives it from
-Theorem~\ref{thm:central-series} and the theorem of Magnus and Witt on the
-lower central series of a free group \cite[Chapter~IV, Theorem~8]{Fuchs1963}.
+\source{\cite[Theorem~3.4]{ClayRolfsen2016}; \cite[Chapter~IV, Theorem~8]{Fuchs1963}}
+Every free group is bi-orderable. This follows from Theorem~\ref{thm:central-series}, since the
+lower central series of a free group has trivial intersection and torsion-free factors.
 \end{theorem}
 
 \begin{remark}[The Magnus order]\label{rem:magnus-order}
 \uses{thm:free-bi-orderable}
+\source{\cite[Section~3.2, Lemmas~3.2 and~3.3]{ClayRolfsen2016};
+  \cite[Problem~3.8]{ClayRolfsen2016}}
 An explicit bi-order of the free group $F$ on $x_1,x_2,\dots$ comes from the
 \emph{Magnus expansion}, the homomorphism $\mu$ from $F$ to the units of the
 ring $\mathbb{Z}[[X_1,X_2,\dots]]$ of formal power series in non-commuting
 variables given by $\mu(x_i)=1+X_i$. It is injective, and ordering power series
 by the coefficient of their first differing term, with terms listed by degree
-and, within each degree, in a fixed order (Clay and Rolfsen take the
+and, within each degree, in a fixed order (for example the
 lexicographic order of the subscripts), bi-orders the group $1+O(1)$ of series
 with constant term $1$; one sets $v<w$ in $F$ if
-$\mu(v)<\mu(w)$ \cite[Section~3.2, Lemmas~3.2 and~3.3]{ClayRolfsen2016}.
-Every bi-order of a free group of rank at least two is dense
-\cite[Problem~3.8]{ClayRolfsen2016}.
+$\mu(v)<\mu(w)$.
+Every bi-order of a free group of rank at least two is dense.
 \end{remark}
 
 \begin{theorem}\label{thm:iwasawa}
 \uses{thm:free-bi-orderable}
+\source{\cite[Chapter~IV, Theorem~9]{Fuchs1963}}
 Every ordered group is the image of an ordered free group under an
-order-preserving homomorphism \cite[Chapter~IV, Theorem~9]{Fuchs1963}. Fuchs
-attributes this theorem to Iwasawa and to Neumann.
+order-preserving homomorphism.
 \end{theorem}
 
 \begin{theorem}[Surface groups]\label{thm:surface-groups}
 \uses{thm:free-bi-orderable}
+\source{\cite[Theorem~3.11]{ClayRolfsen2016}}
 If $\Sigma$ is a surface other than the projective plane and the Klein
-bottle, then $\pi_1(\Sigma)$ is bi-orderable
-\cite[Theorem~3.11]{ClayRolfsen2016}.
+bottle, then $\pi_1(\Sigma)$ is bi-orderable.
 \end{theorem}
 
 \subsection{Chehata's group}\label{sec:chehata-group}
 
-Chehata constructed his group as an example of an algebraically simple ordered
-group, at a time when no such group was known
-\cite[Introduction, p.~183]{Chehata1952}. Over the real field it consists of
+Chehata's group is an ordered group that is simple as an abstract group. Over the real field it
+consists of
 the increasing piecewise-linear homeomorphisms of the line with finitely many
-pieces and bounded support. Whether it is an O*-group
-(Definition~\ref{def:o-group}) is Problem~3.22 of the list of Bludov, Glass,
-Kopytov and Medvedev \cite[p.~17]{BludovGlassKopytovMedvedev2009}. Apart from
-Theorem~\ref{thm:chehata-simple} and Lemma~\ref{lem:chehata-width}, which
-follow from published work, the results below are from a preprint of Lupini
-posted on Zenodo \cite{LupiniChehata2026}, which has not been refereed; they answer
-the question for the real field and for each of its subfields: a set of
+pieces and bounded support. Over every subfield of $\mathbb{R}$, with the induced order, it is an
+O*-group (Definition~\ref{def:o-group}): a set of
 elements generates a normal semigroup containing the identity exactly when the
 logarithms of its initial slopes and those of its final slopes each have a
 vanishing sum (Theorem~\ref{thm:chehata-normal-identities}), and every partial
 order extends to an order read off at the first or at the last point of the
-support (Theorem~\ref{thm:chehata-orders}). The positive factorisation behind
-them (Theorem~\ref{thm:chehata-absorption}) transfers an argument from another
-preprint of Lupini, on Thompson's group $F'$ \cite{LupiniThompson2026}, which
-has not been refereed either.
+support (Theorem~\ref{thm:chehata-orders}). Behind
+both is a positive factorisation (Theorem~\ref{thm:chehata-absorption}).
 
 \begin{definition}[Chehata's group]\label{def:chehata-group}
 \uses{def:bi-order}
+\source{\cite[Chapter~I, Section~1, pp.~183--185]{Chehata1952};
+  \cite[Chapter~I, Section~3, p.~187]{Chehata1952};
+  \cite[Chapter~I, Lemmas~9 and~10, pp.~188--189]{Chehata1952}}
 Let $F$ be an ordered field. \emph{Chehata's group} $G(F)$ is the group, under
 composition, of the increasing bijections $f\colon F\to F$ for which there are
 $\lambda<\mu$ in $F$ such that $f(x)=x$ whenever $x\leq\lambda$ or $x\geq\mu$
@@ -224,15 +216,13 @@ in $F$ on each of which
 $f$ is affine. It is bi-ordered by $f<g$ if there is $a\in F$ such that
 $f(x)=g(x)$ for $x<a$ and $f(a+\varepsilon)<g(a+\varepsilon)$ for every
 sufficiently small $\varepsilon>0$ in $F$; thus $f>1$ exactly when the first
-slope of $f$ different from $1$ is greater than $1$
-\cite[Chapter~I, Section~1, pp.~183--185]{Chehata1952}. For $\alpha<\beta$ in
+slope of $f$ different from $1$ is greater than $1$. For $\alpha<\beta$ in
 $F$, $G((\alpha,\beta))$ is the subgroup of the maps that are the identity
-outside a closed interval contained in $(\alpha,\beta)$
-\cite[Chapter~I, Section~3, p.~187]{Chehata1952}. Chehata proves that the
+outside a closed interval contained in $(\alpha,\beta)$. The
 ordered groups $G(\mathbb{R})$ and $G((0,1))$ of the real field are
 isomorphic, and more generally that $G(F)$ and $G((\alpha,\beta))$ are
 isomorphic as ordered groups whenever $F$ has an increasing sequence that is
-unbounded in $F$ \cite[Chapter~I, Lemmas~9 and~10, pp.~188--189]{Chehata1952}.
+unbounded in $F$.
 
 For an ordered subfield $F$ of $\mathbb{R}$ we use the interval model:
 $C_F$ is the group of the increasing homeomorphisms $f$ of $\mathbb{R}$ that
@@ -255,6 +245,7 @@ $(\mathbb{R},+)$ with $\Lambda_{\mathbb{R}}=\mathbb{R}$.
 
 \begin{definition}[Endpoint data]\label{def:chehata-endpoint-data}
 \uses{def:chehata-group, def:bi-order}
+\source{\cite[Section~1 and Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$. For $f\in C_F$ with $f\neq1$,
 let $\operatorname{supp}(f)=\{x : f(x)\neq x\}$, $a(f)=\inf\operatorname{supp}(f)$
 and $b(f)=\sup\operatorname{supp}(f)$, and let
@@ -281,17 +272,17 @@ P_{L,\prec}=\{f\in C_F\setminus\{1\} : 0\prec\ell(f)\},\qquad
 P_{R,\prec}=\{f\in C_F\setminus\{1\} : 0\prec r(f)\}.
 \]
 Here $\ell(f)$ and $r(f)$ lie in $\Lambda_F$, since the one-sided derivatives
-of $f$ are slopes of its affine pieces, which lie in $F$
-\cite[Section~1 and Corollary~6.2]{LupiniChehata2026}.
+of $f$ are slopes of its affine pieces, which lie in $F$.
 \end{definition}
 
-\begin{theorem}[Chehata]\label{thm:chehata-simple}
+\begin{theorem}[Simplicity of Chehata's group]\label{thm:chehata-simple}
 \uses{def:chehata-group}
+\source{\cite[Chapter~II, Theorem, p.~190]{Chehata1952};
+  \cite[Chapter~II, p.~197]{Chehata1952}}
 Let $F$ be an ordered field and $\alpha<\beta$ in $F$. The group
 $G((\alpha,\beta))$ is simple, and it is the commutator subgroup of the group
-of the maps in $G(F)$ that are the identity outside $[\alpha,\beta]$
-\cite[Chapter~II, Theorem, p.~190]{Chehata1952}, and $G(F)$ is simple as
-well, as Chehata concludes \cite[Chapter~II, p.~197]{Chehata1952}. In
+of the maps in $G(F)$ that are the identity outside $[\alpha,\beta]$, and $G(F)$ is simple as
+well. In
 particular, by the identification in Definition~\ref{def:chehata-group}, if $F$ is an
 ordered subfield of $\mathbb{R}$ and $c<d$ lie in $F\cap[0,1]$, then
 $C_F((c,d))$ is simple.
@@ -299,6 +290,7 @@ $C_F((c,d))$ is simple.
 
 \begin{lemma}[Finite interpolation]\label{lem:chehata-interpolation}
 \uses{def:chehata-group}
+\source{\cite[Lemma~2.1]{LupiniChehata2026}; \cite[Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$, let $c<d$ lie in
 $F\cap[0,1]$ and let $J=(c,d)$.
 \begin{enumerate}
@@ -309,11 +301,10 @@ neighbourhood of $x$, affine with coefficients in $F$ on each side of $x$,
 with $\varphi(x)\in J$, then some $g\in C_F(J)$ agrees with $\varphi$ on a
 neighbourhood of $x$.
 \end{enumerate}
-This is \cite[Lemma~2.1]{LupiniChehata2026} for $F=\mathbb{R}$, and holds
-over $F$ by the proof of \cite[Corollary~6.2]{LupiniChehata2026}.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Lemma~2.1]{LupiniChehata2026}}
 The field $F$ contains $\mathbb{Q}$, so it is dense in $\mathbb{R}$, and an
 affine map sending two points of $F$ to two points of $F$ has coefficients in
 $F$. For (1), choose $p,q\in F$ with $c<p<\min\{x_1,y_1\}$ and
@@ -327,12 +318,12 @@ Choose $p,q\in J\cap F$ with $p<\min\{x-\delta,\varphi(x-\delta)\}$ and
 $q>\max\{x+\delta,\varphi(x+\delta)\}$. Let $g$ be the identity outside
 $[p,q]$, equal to $\varphi$ on $[x-\delta,x+\delta]$, and affine from
 $[p,x-\delta]$ onto $[p,\varphi(x-\delta)]$ and from $[x+\delta,q]$ onto
-$[\varphi(x+\delta),q]$. Each construction uses finitely many pieces
-\cite[Lemma~2.1]{LupiniChehata2026}.
+$[\varphi(x+\delta),q]$. Each construction uses finitely many pieces.
 \end{proof}
 
 \begin{lemma}[Endpoint slopes]\label{lem:chehata-endpoint-invariance}
 \uses{def:chehata-endpoint-data}
+\source{\cite[Sections~1 and~2, equations~(7) and~(8), and the proof of Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$ and let $g\in C_F$ with
 $g\neq1$.
 \begin{enumerate}
@@ -343,10 +334,10 @@ moreover $\ell(g^{-1})=-\ell(g)$ and $r(g^{-1})=-r(g)$.
 \item $\ell(g)>0$ if and only if the first bump of $g$ is right-moving, and
 $r(g)<0$ if and only if the last bump of $g$ is right-moving.
 \end{enumerate}
-\cite[Sections~1 and~2, equations~(7) and~(8), and the proof of Corollary~6.2]{LupiniChehata2026}.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Section~2]{LupiniChehata2026}}
 On each of its finitely many affine pieces, a map different from the identity
 has at most one fixed point, so $\operatorname{supp}(g)$ is a finite union of
 open intervals. The set $\operatorname{supp}(g)$ is open, so $a=a(g)$ is fixed
@@ -367,21 +358,23 @@ one-sided derivatives at $a(g)$ and $b(g)$ are the inverses of those of $g$.
 For (3), on $(a,a+\delta)$ we have $g(x)>x$ if and only if $\rho>1$, and this
 interval lies in the first bump. Near $b=b(g)$, $g(x)=b+\sigma(x-b)$ with
 $\sigma=g'_-(b)$, and for $x<b$ this exceeds $x$ if and only if $\sigma<1$,
-that is, $r(g)<0$ \cite[Section~2]{LupiniChehata2026}.
+that is, $r(g)<0$.
 \end{proof}
 
 \begin{lemma}[Local commutator width]\label{lem:chehata-width}
 \uses{def:chehata-group, def:chehata-endpoint-data, thm:chehata-simple}
+\source{\cite[Chapter~II, Theorem, p.~190]{Chehata1952};
+  \cite[Theorem~3.1 and Remark~3.5]{GalGismatullin2017}}
 Let $F$ be an ordered subfield of $\mathbb{R}$ and let $c<d$ lie in
 $F\cap[0,1]$. The group $C_F((c,d))$ is perfect, and each of its elements is a
 product of at most two commutators $h^{-1}k^{-1}hk$ with $h,k\in C_F((c,d))$.
-This follows from Chehata's simplicity theorem
-\cite[Chapter~II, Theorem, p.~190]{Chehata1952} and a theorem of Gal and
-Gismatullin, which they note applies to Chehata's groups
-\cite[Theorem~3.1 and Remark~3.5]{GalGismatullin2017}.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Chapter~I, Lemma~1, p.~185]{Chehata1952};
+  \cite[Remark~3.5, p.~118]{GalGismatullin2017};
+  \cite[Theorem~3.1, p.~117]{GalGismatullin2017}; \cite[Section~2]{GalGismatullin2017};
+  \cite[Lemma~2.2 and the proof of Corollary~6.2]{LupiniChehata2026}}
 Put $J=(c,d)$ and $\Gamma=C_F(J)$. The group $\Gamma$ is simple by
 Theorem~\ref{thm:chehata-simple}. It is not abelian: if $p<q<s<t$ lie in
 $J\cap F$, let $g_1$ be the identity outside $[p,s]$ and affine on $[p,x]$
@@ -399,32 +392,28 @@ element is the identity outside some $[p,q]$ with $p<q$ in $I$; and it is
 proximal: given $u<v$ and $s<t$ in $I$, choose $s'<s$ and $t'>t$ in $I$, and
 $\lambda<\min\{u,s'\}$ and $\mu>\max\{v,t'\}$ in $I$; the map that is the
 identity outside $[\lambda,\mu]$ and sends $\lambda,u,v,\mu$ to
-$\lambda,s',t',\mu$, affine in between, is the conjugator in the proof of
-Chehata's Lemma~1 \cite[Chapter~I, Lemma~1, p.~185]{Chehata1952}. It lies in
+$\lambda,s',t',\mu$, affine in between, lies in
 $\Gamma$ and maps the interval of $I$ between $u$ and $v$ onto the one between
-$s'$ and $t'$, which contains the interval between $s$ and $t$. Gal and
-Gismatullin call this action of Chehata's groups doubly transitive
-\cite[Remark~3.5, p.~118]{GalGismatullin2017}. By a theorem of Gal and
-Gismatullin, the commutator subgroup of such a group has commutator width at
-most two \cite[Theorem~3.1, p.~117]{GalGismatullin2017}: each element of its
-commutator subgroup is a product of at most two commutators of its elements
-\cite[Section~2]{GalGismatullin2017}. As $\Gamma$ is perfect, this applies to
-$\Gamma$ itself; their commutator $ghg^{-1}h^{-1}$ is $h'^{-1}k'^{-1}h'k'$
-for $h'=g^{-1}$ and $k'=h^{-1}$. The argument is
-\cite[Lemma~2.2 and the proof of Corollary~6.2]{LupiniChehata2026}.
+$s'$ and $t'$, which contains the interval between $s$ and $t$. The commutator subgroup of a group
+with such an action has commutator width at
+most two: each element of its
+commutator subgroup is a product of at most two commutators of its elements. As $\Gamma$ is perfect, this applies to
+$\Gamma$ itself; a commutator $ghg^{-1}h^{-1}$ is $h'^{-1}k'^{-1}h'k'$
+for $h'=g^{-1}$ and $k'=h^{-1}$.
 \end{proof}
 
 \begin{lemma}[Endpoint orders]\label{lem:chehata-endpoint-cones}
 \uses{def:chehata-endpoint-data, lem:chehata-endpoint-invariance, prop:bi-order-cone}
+\source{\cite[Lemma~2.3]{LupiniChehata2026}; \cite[Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$ and $\prec$ a bi-order of
 $\Lambda_F$. Each of $P_{L,\prec}$ and $P_{R,\prec}$ is the positive cone of a
 bi-order of $C_F$: it is closed under products and under conjugation by
 $C_F$, and every $g\in C_F$ satisfies exactly one of $g=1$, $g\in P$ and
-$g^{-1}\in P$. This is \cite[Lemma~2.3]{LupiniChehata2026} for
-$F=\mathbb{R}$, and \cite[Corollary~6.2]{LupiniChehata2026} for every $F$.
+$g^{-1}\in P$.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Lemma~2.3]{LupiniChehata2026}}
 By Lemma~\ref{lem:chehata-endpoint-invariance}, $\ell$ is invariant under
 conjugation, and $\ell(g)$ is a non-zero element of $\Lambda_F$ with
 $\ell(g^{-1})=-\ell(g)$ for $g\neq1$; this gives invariance under conjugation
@@ -437,11 +426,12 @@ logarithm $\ell(f)+\ell(g)$ is $\prec$-positive, hence non-zero; so $a$ is
 still the first point of the support of $fg$, and $fg\in P_{L,\prec}$. For
 $P_{R,\prec}$, use the larger of $b(f)$ and $b(g)$ when they differ, and the
 sum $r(f)+r(g)$ when they agree. Proposition~\ref{prop:bi-order-cone} turns
-these cones into bi-orders \cite[Lemma~2.3]{LupiniChehata2026}.
+these cones into bi-orders.
 \end{proof}
 
 \begin{lemma}[Creation of an endpoint germ]\label{lem:chehata-creation}
 \uses{def:chehata-endpoint-data, lem:chehata-interpolation, lem:chehata-endpoint-invariance}
+\source{\cite[Lemma~3.1]{LupiniChehata2026}; \cite[Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$, and let
 $x_1,\dots,x_n\in C_F\setminus\{1\}$ satisfy $\ell(x_1)+\dots+\ell(x_n)=0$.
 For every $s\in\Lambda_F\setminus\{0\}$ there are $h_1,\dots,h_n\in C_F$ such
@@ -449,12 +439,11 @@ that
 \[
 w=h_1x_1h_1^{-1}\cdots h_nx_nh_n^{-1}\neq1\quad\text{and}\quad\ell(w)=s.
 \]
-The same holds with $r$ in place of $\ell$. This is
-\cite[Lemma~3.1]{LupiniChehata2026} for $F=\mathbb{R}$, and holds over $F$
-by the proof of \cite[Corollary~6.2]{LupiniChehata2026}.
+The same holds with $r$ in place of $\ell$.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Lemma~3.1]{LupiniChehata2026}}
 Fix $a\in(0,1)\cap F$. Since each $a(x_i)$ lies in $F$, by
 Lemma~\ref{lem:chehata-endpoint-invariance}, Lemma~\ref{lem:chehata-interpolation}
 gives conjugates $y_i=h_ix_ih_i^{-1}$ with $a(y_i)=a$, and
@@ -485,11 +474,12 @@ For $r$, conjugate by the reflection $\iota(x)=1-x$: it maps $C_F$ onto
 itself by conjugation, and the chain rule gives
 $\ell(\iota g\iota)=r(g)$ and $r(\iota g\iota)=\ell(g)$. Apply the first part
 to $\iota x_1\iota,\dots,\iota x_n\iota$ and conjugate the resulting word back
-by $\iota$ \cite[Lemma~3.1]{LupiniChehata2026}.
+by $\iota$.
 \end{proof}
 
 \begin{lemma}[One-copy bridge]\label{lem:chehata-bridge}
 \uses{def:chehata-endpoint-data, lem:chehata-interpolation, lem:chehata-endpoint-invariance}
+\source{\cite[Lemma~3.2]{LupiniChehata2026}; \cite[Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$, let $u,v\in C_F$ be such that
 the first bump of $u$ and the last bump of $v$ are right-moving, and let
 $\alpha<\zeta$ lie in $(0,1)\cap F$. There are conjugates $U$ of $u$ and $V$
@@ -497,12 +487,11 @@ of $v$ by elements of $C_F$ such that $VU$ is a right-moving one-bump map with
 support $(\alpha,\zeta)$, $\ell(VU)=\ell(u)$ and $r(VU)=r(v)$. If instead the
 first bump of $u$ and the last bump of $v$ are left-moving, there are such
 conjugates with $UV$ a left-moving one-bump map with support
-$(\alpha,\zeta)$, $\ell(UV)=\ell(u)$ and $r(UV)=r(v)$. This is
-\cite[Lemma~3.2]{LupiniChehata2026} for $F=\mathbb{R}$, and holds over $F$ by
-the proof of \cite[Corollary~6.2]{LupiniChehata2026}.
+$(\alpha,\zeta)$, $\ell(UV)=\ell(u)$ and $r(UV)=r(v)$.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Lemma~3.2]{LupiniChehata2026}}
 Choose $\alpha<\beta<\gamma<\delta<\varepsilon<\zeta$ in $F$. In the first
 bump of $u$ choose $x,y\in F$ with $a(u)<x<u(x)<y$, and choose
 $t\in(\gamma,\delta)\cap F$. By Lemma~\ref{lem:chehata-interpolation}, a
@@ -530,11 +519,12 @@ logarithms. In the left-moving case, apply this to $u^{-1}$ and $v^{-1}$,
 whose first and last bumps are right-moving, and invert the product: the
 inverse of $V'U'$ is $U'^{-1}V'^{-1}$, a product of a conjugate of $u$ and a
 conjugate of $v$, with the endpoint logarithms of $u$ and $v$ by
-Lemma~\ref{lem:chehata-endpoint-invariance} \cite[Lemma~3.2]{LupiniChehata2026}.
+Lemma~\ref{lem:chehata-endpoint-invariance}.
 \end{proof}
 
 \begin{definition}[Conjugacy corrections]\label{def:chehata-corrections}
 \uses{def:chehata-endpoint-data}
+\source{\cite[Section~4, equations~(10) and~(13)]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$ and let $f\in C_F$ be a
 right-moving one-bump map with support $(a,b)$. For $h\in H_F[a,b]$ the
 \emph{correction} of $h$ is $c_h=f^{-1}hfh^{-1}$; let
@@ -546,12 +536,12 @@ products of exactly $m$ elements of $\mathcal{K}_f$, and let
 Every power $f^L$ with $L\geq1$ is again a right-moving one-bump map with
 support $(a,b)$, so $\mathcal{K}_{f^L}$ is defined with the same conjugators.
 For $x_0\in(a,b)\cap F$, the \emph{orbit grid} of $f$ is $x_j=f^j(x_0)$ for
-$j\in\mathbb{Z}$, with cells $D_j=(x_j,x_{j+1})$
-\cite[Section~4, equations~(10) and~(13)]{LupiniChehata2026}.
+$j\in\mathbb{Z}$, with cells $D_j=(x_j,x_{j+1})$.
 \end{definition}
 
 \begin{lemma}[Corrections]\label{lem:chehata-corrections}
 \uses{def:chehata-corrections}
+\source{\cite[Lemma~4.2]{LupiniChehata2026}; \cite[Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$ and let $f\in C_F$ be a
 right-moving one-bump map with support $(a,b)$.
 \begin{enumerate}
@@ -563,11 +553,10 @@ $\mathcal{K}_{f^L}\subseteq\mathcal{K}_f^L$ for every $L\geq1$.
 $V$ of open intervals contained in $(a,b)$ with $V\cap f^{-1}(V)=\varnothing$,
 then $h^{-1}k^{-1}hk=c_hc_kc_{(hk)^{-1}}\in\mathcal{K}_f^3$.
 \end{enumerate}
-This is \cite[Lemma~4.2]{LupiniChehata2026} for $F=\mathbb{R}$, and holds
-over $F$ by the proof of \cite[Corollary~6.2]{LupiniChehata2026}.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Lemmas~4.2 and~4.5]{LupiniThompson2026}; \cite[Lemma~4.2]{LupiniChehata2026}}
 For (1), $h$ and $f$ fix $a$ and are affine just to its right, and affine
 maps fixing $a$ commute, so $c_h$ is the identity near $a$; similarly near
 $b$, and $c_h$ is the identity outside $(a,b)$. Also $c_1=1$, and
@@ -588,22 +577,20 @@ $c_k=k^*k^{-1}$, $c_{(hk)^{-1}}=(h^*k^*)^{-1}hk$, and
 \[
 c_hc_kc_{(hk)^{-1}}=h^*h^{-1}k^*k^{-1}k^{*-1}h^{*-1}hk=h^{-1}k^{-1}hk.
 \]
-Here $h,k\in H_F[a,b]$. These are the normal-form and displacement
-calculations of \cite[Lemmas~4.2 and~4.5]{LupiniThompson2026}, as
-\cite[Lemma~4.2]{LupiniChehata2026} records.
+Here $h,k\in H_F[a,b]$.
 \end{proof}
 
 \begin{lemma}[Correction on the cells]\label{lem:chehata-packing}
 \uses{def:chehata-corrections, lem:chehata-corrections, lem:chehata-width}
+\source{\cite[Lemma~4.3]{LupiniChehata2026}; \cite[Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$, let $f\in C_F$ be a
 right-moving one-bump map with support $(a,b)$, and let $(x_j)$ be an orbit
 grid of $f$. If $w\in C_F((a,b))$ is the identity on a neighbourhood of every
-$x_j$, then $w\in\mathcal{K}_f^{12}$. This is
-\cite[Lemma~4.3]{LupiniChehata2026} for $F=\mathbb{R}$, and holds over $F$ by
-the proof of \cite[Corollary~6.2]{LupiniChehata2026}.
+$x_j$, then $w\in\mathcal{K}_f^{12}$.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Lemma~4.8]{LupiniThompson2026}; \cite[Lemma~4.3]{LupiniChehata2026}}
 The sequence $(x_j)$ is increasing, since $f$ moves points of $(a,b)$ to the
 right, and it tends to $a$ as $j\to-\infty$ and to $b$ as $j\to+\infty$, since
 a limit inside $(a,b)$ would be a fixed point of $f$. So a compact subset of
@@ -624,22 +611,20 @@ $w$ is the product of these four packed commutators. The union $V$ of the
 cells of one parity satisfies $V\cap f^{-1}(V)=\varnothing$, since
 $f^{-1}(D_j)=D_{j-1}$, and the entries are the identity outside a compact
 subset of $V$. Part (3) of Lemma~\ref{lem:chehata-corrections} puts each
-packed commutator in $\mathcal{K}_f^3$, so $w\in\mathcal{K}_f^{12}$. This
-is the packing argument of \cite[Lemma~4.8]{LupiniThompson2026}, as
-\cite[Lemma~4.3]{LupiniChehata2026} records.
+packed commutator in $\mathcal{K}_f^3$, so $w\in\mathcal{K}_f^{12}$.
 \end{proof}
 
 \begin{lemma}[Grid correction]\label{lem:chehata-grid}
 \uses{def:chehata-corrections, lem:chehata-corrections, lem:chehata-packing, lem:chehata-width, lem:chehata-interpolation}
+\source{\cite[Lemma~4.4]{LupiniChehata2026}; \cite[Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$, let $f\in C_F$ be a
 right-moving one-bump map with support $(a,b)$, and let $(x_j)$ be an orbit
 grid of $f$. If $u\in C_F((a,b))$ satisfies $x_{j-1}<u(x_j)<x_{j+1}$ for
-every $j\in\mathbb{Z}$, then $u\in\mathcal{K}_f^{60}$. This is
-\cite[Lemma~4.4]{LupiniChehata2026} for $F=\mathbb{R}$, and holds over $F$ by
-the proof of \cite[Corollary~6.2]{LupiniChehata2026}.
+every $j\in\mathbb{Z}$, then $u\in\mathcal{K}_f^{60}$.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Theorem~5.1]{LupiniThompson2026}; \cite[Lemma~4.4]{LupiniChehata2026}}
 Choose $t_j\in F$ with
 $\max\{x_j,u(x_j)\}<t_j<\min\{x_{j+1},u(x_{j+1})\}$: the inequalities
 $u(x_j)<x_{j+1}$ and $x_j<u(x_{j+1})$ are hypotheses, and the others hold as
@@ -663,19 +648,17 @@ commutators with entries that are the identity outside a compact subset of
 $U$. Part (3) of Lemma~\ref{lem:chehata-corrections}, for the right-moving
 one-bump map $f^2$, puts their product in $\mathcal{K}_{f^2}^6$, which lies in
 $\mathcal{K}_f^{12}$ by part (2). The $v_j$ commute, so $v\in\mathcal{K}_f^{48}$
-and $u=vw\in\mathcal{K}_f^{60}$. This transfers the proof of
-\cite[Theorem~5.1]{LupiniThompson2026}, as
-\cite[Lemma~4.4]{LupiniChehata2026} records.
+and $u=vw\in\mathcal{K}_f^{60}$.
 \end{proof}
 
 \begin{corollary}[Sparse grid]\label{cor:chehata-sparse-grid}
 \uses{lem:chehata-grid, lem:chehata-corrections}
+\source{\cite[Section~4, equation~(15), and the proof of Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$, let $f\in C_F$ be a
 right-moving one-bump map with support $(a,b)$, let $x_0\in(a,b)\cap F$, let
 $L\geq1$ and $X_j=f^{Lj}(x_0)$ for $j\in\mathbb{Z}$. If $u\in C_F((a,b))$
 satisfies $X_{j-1}<u(X_j)<X_{j+1}$ for every $j$, then
-$u\in\mathcal{K}_f^{60L}$
-\cite[Section~4, equation~(15), and the proof of Corollary~6.2]{LupiniChehata2026}.
+$u\in\mathcal{K}_f^{60L}$.
 \end{corollary}
 
 \begin{proof}
@@ -687,6 +670,8 @@ Lemma~\ref{lem:chehata-corrections}.
 
 \begin{theorem}[Equal-germ absorption]\label{thm:chehata-absorption}
 \uses{def:chehata-corrections, lem:chehata-corrections, cor:chehata-sparse-grid}
+\source{\cite[Theorem~4.1]{LupiniChehata2026}; \cite[Corollary~6.2]{LupiniChehata2026};
+  \cite[Theorem~1.2]{LupiniThompson2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$ and let $f,g\in C_F$ be
 right-moving one-bump maps with the same support $(a,b)$. The following are
 equivalent:
@@ -696,12 +681,11 @@ equivalent:
 by elements of $H_F[a,b]$, that is, $g^m\in\Gamma_m(f)$;
 \item $g^m\in\Gamma_m(f)$ for every sufficiently large $m$.
 \end{enumerate}
-This is \cite[Theorem~4.1]{LupiniChehata2026} for $F=\mathbb{R}$, and holds
-over $F$ by the proof of \cite[Corollary~6.2]{LupiniChehata2026}; it is the
-analogue for $C$ of \cite[Theorem~1.2]{LupiniThompson2026}.
 \end{theorem}
 
 \begin{proof}
+\source{\cite[Lemma~6.1 and Theorem~6.3]{LupiniThompson2026};
+  \cite[Theorem~4.1]{LupiniChehata2026}}
 Assume (1). Choose $x_0\in(a,b)\cap F$ and an increasing homeomorphism
 $\theta\colon(a,b)\to\mathbb{R}$ with $\theta(x_0)=0$ and
 $\theta f\theta^{-1}(t)=t+1$: take any increasing homeomorphism of
@@ -736,24 +720,22 @@ right derivative $f'_+(a)$ at $a$; one-sided derivatives at the common fixed
 point $a$ multiply, so every element of $\Gamma_m(f)$ has right derivative
 $f'_+(a)^m$ at $a$, and similarly $f'_-(b)^m$ at $b$. If $g^m\in\Gamma_m(f)$,
 then $g'_+(a)^m=f'_+(a)^m$ and $g'_-(b)^m=f'_-(b)^m$, and taking positive
-$m$-th roots gives (1). The argument is the orbit-drift argument of
-\cite[Lemma~6.1 and Theorem~6.3]{LupiniThompson2026}, as
-\cite[Theorem~4.1]{LupiniChehata2026} records.
+$m$-th roots gives (1).
 \end{proof}
 
 \begin{theorem}[Normal identities]\label{thm:chehata-normal-identities}
 \uses{def:chehata-endpoint-data, def:chehata-corrections, lem:chehata-endpoint-invariance, lem:chehata-creation, lem:chehata-bridge, thm:chehata-absorption}
+\source{\cite[Theorem~1.1]{LupiniChehata2026}; \cite[Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$. For every subset $X$ of
 $C_F\setminus\{1\}$,
 \[
 1\in\mathcal{N}_F(X)\iff 0\in\Sigma(\ell(X))\ \text{and}\
 0\in\Sigma(r(X)).
 \]
-This is \cite[Theorem~1.1]{LupiniChehata2026} for $F=\mathbb{R}$, and
-\cite[Corollary~6.2]{LupiniChehata2026} for every $F$.
 \end{theorem}
 
 \begin{proof}
+\source{\cite[Section~5, proof of Theorem~1.1]{LupiniChehata2026}}
 Suppose that $1=y_1\cdots y_n$, where each $y_i$ is a conjugate of some
 $x_i\in X$, and let $a=\min_ia(y_i)$. Every $y_i$ fixes $a$; those with
 $a(y_i)>a$ are the identity near $a$, and the others, a non-empty set,
@@ -780,12 +762,12 @@ $\ell(q)=-\log2$ and $r(q)=\log2$. Then $p$ and $q^{-1}$ are right-moving
 one-bump maps with support $(a,b)$ and the same endpoint slopes $2$ and
 $1/2$, so Theorem~\ref{thm:chehata-absorption} gives
 $q^{-m}\in\Gamma_m(p)\subseteq\mathcal{N}_F(\{p\})\subseteq S$ for some $m$.
-As $q^m\in S$, we get $1=q^mq^{-m}\in S$
-\cite[Section~5, proof of Theorem~1.1]{LupiniChehata2026}.
+As $q^m\in S$, we get $1=q^mq^{-m}\in S$.
 \end{proof}
 
 \begin{theorem}[Bi-orders of Chehata's group]\label{thm:chehata-orders}
 \uses{def:chehata-endpoint-data, def:o-group, lem:chehata-creation, thm:chehata-normal-identities, lem:chehata-endpoint-cones, lem:chehata-endpoint-invariance, thm:abelian-o-star, thm:po-positive-cone, prop:bi-order-cone}
+\source{\cite[Theorem~1.2]{LupiniChehata2026}; \cite[Corollary~6.2]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$.
 \begin{enumerate}
 \item If $P\subseteq C_F$ satisfies $PP\subseteq P$, $hPh^{-1}\subseteq P$
@@ -799,11 +781,10 @@ $P_{R,\prec'}$.
 \item $C_F$ is an O*-group and has exactly $2^{|F|}$ bi-orders; in
 particular $C$ has exactly $2^{2^{\aleph_0}}$.
 \end{enumerate}
-This is \cite[Theorem~1.2]{LupiniChehata2026} for $F=\mathbb{R}$, and
-\cite[Corollary~6.2]{LupiniChehata2026} for every $F$.
 \end{theorem}
 
 \begin{proof}
+\source{\cite[Section~5, proof of Theorem~1.2, and proof of Corollary~6.2]{LupiniChehata2026}}
 (1) The set $P$ equals $\mathcal{N}_F(P)$ and does not contain $1$, so by
 Theorem~\ref{thm:chehata-normal-identities} one of the subsemigroups
 $M=\Sigma(\ell(P))$ and $\Sigma(r(P))$ of $\Lambda_F$ avoids $0$; say $M$
@@ -850,21 +831,18 @@ declare a non-zero $w\in W$ positive if its coefficient at the largest basis
 element $e$ with non-zero coefficient has the sign of $\epsilon(e)$. This is a
 bi-order of $W$, and distinct $\epsilon$ give distinct restrictions to
 $\Lambda_F\supseteq B$. So $\Lambda_F$ has exactly $2^{|F|}$ bi-orders, and so
-does $C_F$; for $F=\mathbb{R}$, $2^{|\mathbb{R}|}=2^{2^{\aleph_0}}$
-\cite[Section~5, proof of Theorem~1.2, and proof of Corollary~6.2]{LupiniChehata2026}.
+does $C_F$; for $F=\mathbb{R}$, $2^{|\mathbb{R}|}=2^{2^{\aleph_0}}$.
 \end{proof}
 
 \begin{proposition}[Prescribed inequalities]\label{prop:chehata-prescribed-inequalities}
 \uses{thm:chehata-normal-identities, thm:chehata-orders, thm:abelian-o-star, thm:po-positive-cone}
+\source{\cite[Section~6, equivalence~(17)]{LupiniChehata2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$. A subset $X$ of
 $C_F\setminus\{1\}$ is contained in the positive cone of a bi-order of $C_F$
 if and only if $0\notin\Sigma(\ell(X))$ or $0\notin\Sigma(r(X))$. For a
 finite $X=\{x_1,\dots,x_k\}$, the first condition fails exactly when
 $n_1\ell(x_1)+\dots+n_k\ell(x_k)=0$ for some non-negative integers
-$n_1,\dots,n_k$, not all zero, and similarly for the second. This is
-\cite[Section~6, equivalence~(17)]{LupiniChehata2026} for $F=\mathbb{R}$;
-for every $F$ it follows from Theorems~\ref{thm:chehata-normal-identities}
-and~\ref{thm:chehata-orders}, as the proof shows.
+$n_1,\dots,n_k$, not all zero, and similarly for the second.
 \end{proposition}
 
 \begin{proof}
@@ -882,17 +860,16 @@ terms.
 
 \begin{example}[Incommensurable slopes]\label{ex:chehata-incommensurable}
 \uses{prop:chehata-prescribed-inequalities, lem:chehata-endpoint-invariance}
+\source{\cite[Example~6.1]{LupiniChehata2026}; \cite[Section~6]{LupiniChehata2026};
+  \cite[Corollary~6.7]{LupiniThompson2026}}
 Let $F$ be an ordered subfield of $\mathbb{R}$, and let $p,q\in C_F$ be
 right-moving one-bump maps with the same support, each with two affine
 pieces, of slopes $2$ and $1/2$ for $p$ and $3$ and $1/3$ for $q$. Then
 $\mathcal{N}_F(\{p\})\cap\mathcal{N}_F(\{q\})=\varnothing$, and nevertheless
 $\{p,q^{-1}\}$ is contained in the positive cone of a bi-order of $C_F$.
-This is \cite[Example~6.1]{LupiniChehata2026} for $F=\mathbb{R}$; for every
-$F$ it follows from Proposition~\ref{prop:chehata-prescribed-inequalities},
-as the proof shows. So in $C_F$ the normal semigroups of
-two right-moving one-bump maps need not meet \cite[Section~6]{LupiniChehata2026},
-whereas in Thompson's group $F'$ they always do
-\cite[Corollary~6.7]{LupiniThompson2026}.
+So in $C_F$ the normal semigroups of
+two right-moving one-bump maps need not meet,
+whereas in Thompson's group $F'$ they always do.
 \end{example}
 
 \begin{proof}
@@ -912,15 +889,69 @@ Proposition~\ref{prop:chehata-prescribed-inequalities} applies.
 
 \begin{remark}[Non-Archimedean fields]\label{rem:chehata-non-archimedean}
 \uses{thm:chehata-orders, prop:archimedean-fields, def:chehata-group}
+\source{\cite[Section~6]{LupiniChehata2026}}
 Every Archimedean ordered field is order-isomorphic to a subfield of
 $\mathbb{R}$ (Proposition~\ref{prop:archimedean-fields}), so
 Theorem~\ref{thm:chehata-orders} covers Chehata's groups $G((0,1))$ of all
-Archimedean ordered fields, and their groups $G(F)$ as well, which Chehata
-identifies with $G((0,1))$ since the positive integers are unbounded in such a
+Archimedean ordered fields, and their groups $G(F)$ as well, which are
+isomorphic to $G((0,1))$ since the positive integers are unbounded in such a
 field (Definition~\ref{def:chehata-group}). The proof uses the finiteness of the pieces,
 which provides the two extreme germs and keeps the local corrections in the
 group, and the compactness of real intervals, which gives the uniform drift
 bound in the proof of Theorem~\ref{thm:chehata-absorption}. Whether Chehata's
 groups over non-Archimedean ordered fields are O*-groups is not settled by
-this argument \cite[Section~6]{LupiniChehata2026}.
+this argument.
 \end{remark}
+
+\history
+
+Fuchs attributes the theorem that a torsion-free abelian group is bi-orderable
+(Theorem~\ref{thm:abelian-bi-orderable}) to a paper of Levi of 1913 \cite{Levi1913}. Levi came back to
+ordered groups in 1942, now without commutativity \cite{Levi1942}; the uniqueness of roots in
+Proposition~\ref{prop:bi-order-properties} is attributed to that paper
+\cite[Chapter~III, Corollary~5 and Proposition~9]{Fuchs1963}.
+
+Most of the theory of this section dates from the years 1947 to 1954. Fuchs attributes the first
+statement of Theorem~\ref{thm:central-series} to \v{S}imbireva \cite{Simbireva1947} and B.~H.~Neumann
+\cite{Neumann1949}, and the second, for the lower central series, to Neumann, who also treated the
+upper central series, as in Corollary~\ref{cor:nilpotent-bi-orderable}. That powers commute only when
+the elements do is Neumann's as well \cite[Chapter~III, Proposition~10]{Fuchs1963}. The theorem on free
+groups goes back to three authors \cite[Chapter~IV, Section~2]{Fuchs1963}: Birkhoff, who noted it in a
+review, Iwasawa \cite{Iwasawa1948} and Neumann \cite{Neumann1949}. It rests on the work of Magnus
+\cite{Magnus1935} and Witt \cite{Witt1937} on the lower central series of a free group. Magnus had
+embedded the free group into the units of a ring of power series, and Clay and Rolfsen follow this
+embedding for the explicit order of Remark~\ref{rem:magnus-order} \cite[Section~3.2]{ClayRolfsen2016}.
+Theorem~\ref{thm:iwasawa} is attributed to Iwasawa and to Neumann
+\cite[Chapter~IV, Theorem~9]{Fuchs1963}.
+
+The criterion of Theorem~\ref{thm:ohnishi} bears the name of Ohnishi, to whom Glass attributes it
+\cite[Lemma~2.2.1]{Glass1999}; the paper is from 1952 \cite{Ohnishi1952}. Fuchs names {\L}o\'s
+\cite{Los1954} beside Ohnishi, and gives an equivalent criterion of Lorenzen \cite{Lorenzen1950}, in
+terms of intersections of normal semigroups \cite[Chapter~III, Theorems~2 and~3]{Fuchs1963}. Fuchs
+attributes Corollary~\ref{cor:bi-orderable-local} to Neumann \cite{Neumann1954}. Rolfsen and Wiest
+proved in 2001 that the fundamental group of a closed surface other than the projective plane and the
+Klein bottle is bi-orderable \cite{RolfsenWiest2001}. For orientable surfaces this was known before:
+Clay and Rolfsen mention a proof of Baumslag by residual freeness
+\cite[Section~3.3]{ClayRolfsen2016}.
+
+Chehata constructed the group of Section~\ref{sec:chehata-group} in 1952 as an example of an
+algebraically simple ordered group, at a time when no such group was known
+\cite[Introduction, p.~183]{Chehata1952}. Lemma~\ref{lem:chehata-width} follows from its simplicity
+and from a theorem of Gal and Gismatullin on groups with a proximal action on a linearly ordered set.
+They note that the theorem applies to Chehata's groups, whose action they call doubly transitive
+\cite[Theorem~3.1 and Remark~3.5]{GalGismatullin2017}. Whether Chehata's group is an O*-group is
+Problem~3.22 of the list of Bludov, Glass, Kopytov and Medvedev
+\cite[p.~17]{BludovGlassKopytovMedvedev2009}. Lupini answers the question for the real field and for its
+subfields in a preprint that has not been refereed \cite{LupiniChehata2026}. The results of
+Section~\ref{sec:chehata-group}, apart from Theorem~\ref{thm:chehata-simple} and
+Lemma~\ref{lem:chehata-width}, are from this preprint, which proves them for the real field and then, in
+its Corollary~6.2, for the subfields. Theorem~\ref{thm:chehata-absorption} and the lemmas on
+corrections transfer the arguments of another preprint of Lupini, also not refereed, on Thompson's
+group $F'$ \cite{LupiniThompson2026}; Theorem~\ref{thm:chehata-absorption} is the analogue of its
+Theorem~1.2.
+
+For the rest the text follows the books of Clay and Rolfsen \cite{ClayRolfsen2016}, Fuchs
+\cite{Fuchs1963} and Glass \cite{Glass1999}. The names differ: Clay and Rolfsen remark that the
+bi-orderable groups used to be called just orderable \cite[Section~1.1]{ClayRolfsen2016}; Fuchs calls
+them O-groups and the ordered groups fully ordered \cite[Chapter~III, Section~2]{Fuchs1963}; Glass calls
+the latter totally ordered groups, or ordered groups \cite[Section~1.2]{Glass1999}.

@@ -19,7 +19,7 @@ Let $X$ be a topological space and $\mathcal{S}$ a set of subsets of $X$. The to
 *coherent with* $\mathcal{S}$ if every set $U\subseteq X$ such that $U\cap S$ is open in the
 subspace $S$ for every $S\in\mathcal{S}$ is open in $X$. Since $U\cap S$ is open in $S$ for every
 open set $U$, this says that $U$ is open in $X$ if and only if $U\cap S$ is open in $S$ for every
-$S\in\mathcal{S}$ (Problem 9M of {cite}`Willard1970`).
+$S\in\mathcal{S}$.
 :::
 
 :::{prf:proposition} Characterisations of coherent topologies
@@ -34,7 +34,6 @@ equivalent:
 - (c) for every topological space $Y$, a map $f\colon X\to Y$ is continuous if and only if it is
    continuous on every $S\in\mathcal{S}$.
 
-The criterion (b) is in Problem 9M of {cite}`Willard1970`.
 :::
 
 :::{prf:proof}
@@ -61,8 +60,7 @@ Let $X$ be a topological space and $\mathcal{S}$ and $\mathcal{T}$ sets of subse
 
 1. If every point of $X$ has a neighbourhood that belongs to $\mathcal{S}$, the topology of $X$ is
    coherent with $\mathcal{S}$. In particular, it is coherent with $\mathcal{S}$ if the sets of
-   $\mathcal{S}$ are open and their union is $X$
-   (Chapter I, §3, no. 1, Proposition 3 of {cite}`Bourbaki1989`; Problem 9M of {cite}`Willard1970`).
+   $\mathcal{S}$ are open and their union is $X$.
 1. If the topology of $X$ is coherent with $\mathcal{S}$ and every set of $\mathcal{S}$ is contained
    in a set of $\mathcal{T}$, then it is coherent with $\mathcal{T}$. In particular this holds if
    $\mathcal{S}\subseteq\mathcal{T}$.
@@ -98,14 +96,12 @@ subsets of $Y$ whose union is $Y$. For $i\in I$ let $f_i\colon f^{-1}(V_i)\to V_
 subspaces that agrees with $f$.
 
 1. A set $B\subseteq Y$ is open, or closed, or locally closed in $Y$ if and only if $B\cap V_i$ is
-   open, or closed, or locally closed in the subspace $V_i$ for every $i\in I$. For open and for
-   closed sets see also Chapter I, §3, no. 1, Proposition 3 of {cite}`Bourbaki1989`.
-1. The map $f$ is open, or closed, if and only if $f_i$ is for every $i\in I$
-   (Chapter I, §5, no. 1, Proposition 2 of {cite}`Bourbaki1989`), and $f(X)$ is dense in $Y$ if and only if
+   open, or closed, or locally closed in the subspace $V_i$ for every $i\in I$.
+1. The map $f$ is open, or closed, if and only if $f_i$ is for every $i\in I$, and $f(X)$ is dense
+   in $Y$ if and only if
    the image of $f_i$ is dense in $V_i$ for every $i\in I$.
 1. If $f$ is continuous, then $f$ is an inducing map, an embedding, an open embedding, a closed
-   embedding or a homeomorphism if and only if $f_i$ is one for every $i\in I$. For homeomorphisms see
-   also Chapter I, §5, no. 1, Corollary of Proposition 2 of {cite}`Bourbaki1989`.
+   embedding or a homeomorphism if and only if $f_i$ is one for every $i\in I$.
 
 :::
 
@@ -149,8 +145,7 @@ is $X$.
 1. A map $f\colon X\to Y$ is open if and only if its restriction $f|_{U_i}\colon U_i\to Y$ is open
    for every $i\in I$.
 1. If $\mathcal{B}_i$ is a base of the topology of the subspace $U_i$ for every $i\in I$, then
-   $\bigcup_{i\in I}\mathcal{B}_i$ is a base of the topology of $X$
-   (Chapter I, §3, no. 1, Remark of {cite}`Bourbaki1989`).
+   $\bigcup_{i\in I}\mathcal{B}_i$ is a base of the topology of $X$.
 
 :::
 
@@ -174,8 +169,7 @@ such that
 - (ii) for all $i,j,k\in I$ and every $x\in X_{ij}\cap X_{ik}$, one has $h_{ij}(x)\in X_{jk}$ and
    $h_{jk}(h_{ij}(x))=h_{ik}(x)$.
 
-Bourbaki considers these data for arbitrary subsets $X_{ij}$ and maps $h_{ij}$
-(Chapter I, §2, no. 5 of {cite}`Bourbaki1989`). The equality in (ii) is called the *cocycle
+The equality in (ii) is called the *cocycle
 condition*.
 :::
 
@@ -187,7 +181,7 @@ Let $(X_i)$, $(X_{ij})$, $(h_{ij})$ be gluing data with index set $I$.
 1. For all $i,j\in I$, $h_{ij}$ is a homeomorphism of $X_{ij}$ onto $X_{ji}$ with inverse $h_{ji}$.
 1. For $x\in X_i$ and $y\in X_j$, considered as elements of the disjoint union
    $\bigsqcup_{i\in I}X_i$, let $x\sim y$ if $x\in X_{ij}$ and $h_{ij}(x)=y$. This is an equivalence
-   relation on $\bigsqcup_{i\in I}X_i$ (Chapter I, §2, no. 5 of {cite}`Bourbaki1989`).
+   relation on $\bigsqcup_{i\in I}X_i$.
 
 :::
 
@@ -208,7 +202,7 @@ Let $(X_i)$, $(X_{ij})$, $(h_{ij})$ be gluing data with index set $I$. The space
 gluing* the spaces $X_i$ along the $X_{ij}$ by means of the $h_{ij}$ is the quotient space $X$ of the
 sum $\bigsqcup_{i\in I}X_i$ by the equivalence relation $\sim$ of {prf:ref}`lem-gluing-relation`. The
 composite of the injection of $X_i$ in the sum and the canonical map onto $X$ is written
-$\varphi_i\colon X_i\to X$ (Chapter I, §2, no. 5 of {cite}`Bourbaki1989`).
+$\varphi_i\colon X_i\to X$.
 :::
 
 :::{prf:theorem} Gluing along open sets
@@ -222,8 +216,7 @@ obtained by gluing, with the maps $\varphi_i\colon X_i\to X$.
 1. The space $X$ is the union of the sets $\varphi_i(X_i)$. For $x\in X_i$ and $y\in X_j$ one has
    $\varphi_i(x)=\varphi_j(y)$ if and only if $x\in X_{ij}$ and $h_{ij}(x)=y$. In particular
    $\varphi_i(X_i)\cap\varphi_j(X_j)=\varphi_i(X_{ij})$.
-1. Every $\varphi_i$ is an open embedding
-   (Chapter I, §2, no. 5, Proposition 9 of {cite}`Bourbaki1989`).
+1. Every $\varphi_i$ is an open embedding.
 
 :::
 
@@ -280,6 +273,33 @@ injective and open, hence an open embedding ({prf:ref}`prop-open-closed-embeddin
 is $\bigcup_iU_i$. A surjective embedding is a homeomorphism
 ({prf:ref}`prop-homeomorphism-criteria`).
 :::
+
+% history
+
+In topology, spaces are glued together in several ways. In 1935 Borsuk attached a compact metric
+space to another one by a continuous map from a closed subset, as a decomposition space of their
+union {cite:p}`Borsuk1935`. Gluing along open sets is the way in which a manifold is built from
+its charts, and Weil followed this model in the book of 1946, which defines abstract varieties
+by gluing affine ones {cite:p}`Weil1946`. Steenrod's book of 1951 constructs fibre bundles from
+coordinate transformations that satisfy a cocycle condition {cite:p}`Steenrod1951`.
+{prf:ref}`thm-gluing` is the topological part of these constructions, in the form given by
+Bourbaki (Chapter I, §2, no. 5, Proposition 9 of {cite}`Bourbaki1989`).
+
+The coherent topologies were known at first as weak topologies. J. H. C. Whitehead required the
+topology of a CW complex to be coherent with the closed cells in 1949 {cite:p}`Whitehead1949`.
+In 1950 Gale studied the spaces whose topology is coherent with the compact subsets, an idea
+ascribed there to Hurewicz {cite:p}`Gale1950` (notes to Section 3.3 of {cite}`Engelking1989`).
+Morita {cite:p}`Morita1953` considered spaces with the weak topology with respect to a closed
+covering, and Cohen {cite:p}`Cohen1954` the topologies determined by a given family of
+subspaces.
+
+The text takes coherent topologies from a problem in Willard's book, which contains the
+criterion (b) of {prf:ref}`prop-coherent-criteria` (Problem 9M of {cite}`Willard1970`), and the
+gluing of spaces from Bourbaki (Chapter I, §2, no. 5 of {cite}`Bourbaki1989`), where the data
+are considered for arbitrary subsets $X_{ij}$ and maps $h_{ij}$ before they are restricted to
+open sets. Parts of {prf:ref}`prop-local-on-the-target` are also in Bourbaki: for open and
+closed sets (Chapter I, §3, no. 1, Proposition 3 of {cite}`Bourbaki1989`), and for
+homeomorphisms (Chapter I, §5, no. 1, Corollary of Proposition 2 of {cite}`Bourbaki1989`).
 
 % formalisation-note
 

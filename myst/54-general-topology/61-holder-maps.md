@@ -12,7 +12,7 @@ Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map, $r>0$ and $C\ge0
 $$
 d(f(x),f(x'))\le C\,d(x,x')^r\qquad\text{for all }x,x'\in X.
 $$
-It is *$r$-Hölder* if it is $r$-Hölder with some constant, and $r$ is called its *exponent* (Chapter 1, Section 1, p. 11 of {cite}`BenyaminiLindenstrauss2000`). It is $r$-Hölder on a set $A\subseteq X$ if its restriction to $A$ is $r$-Hölder.
+It is *$r$-Hölder* if it is $r$-Hölder with some constant, and $r$ is called its *exponent*. It is $r$-Hölder on a set $A\subseteq X$ if its restriction to $A$ is $r$-Hölder.
 :::
 
 :::{prf:proposition} Hölder maps
@@ -86,7 +86,7 @@ If $X$ has at least two points, $[f]_r$ is the supremum of the quotients $d(f(x)
 :::{prf:definition} Snowflake metric
 :label: def-snowflake
 
-Let $X$ be a pseudometric space with the pseudometric $d$, and let $0<r\le1$. The *snowflake* of $X$ with exponent $r$ is the set $X$ with the pseudometric $d^r$, where $d^r(x,y)=d(x,y)^r$ (Section 3, p. 180 of {cite}`Kalton2004`).
+Let $X$ be a pseudometric space with the pseudometric $d$, and let $0<r\le1$. The *snowflake* of $X$ with exponent $r$ is the set $X$ with the pseudometric $d^r$, where $d^r(x,y)=d(x,y)^r$.
 :::
 
 :::{prf:proposition} Snowflakes
@@ -111,9 +111,12 @@ $d(x,z)^r\le(d(x,y)+d(y,z))^r\le d(x,y)^r+d(y,z)^r$. The other properties are cl
 numbers $d(x,y)$.
 :::
 
-A map $f$ from $X$ to a pseudometric space is $r$-Hölder with constant $C$ if and only if it is a $C$-Lipschitz map on $X_r$, because both conditions say that $d(f(x),f(y))\le C\,d(x,y)^r$ for all $x,y\in X$. So results on Lipschitz maps can be applied to Hölder maps
-with an exponent $r\le1$. For example, by {prf:ref}`thm-lipschitz-extension`, a real-valued function that is $r$-Hölder with constant $C$ on a nonempty subset of $X$ extends to a function on $X$ that is
-$r$-Hölder with constant $C$. See also Lemma 1.1(ii) of {cite}`BenyaminiLindenstrauss2000`.
+A map $f$ from $X$ to a pseudometric space is $r$-Hölder with constant $C$ if and only if it is
+a $C$-Lipschitz map on $X_r$, because both conditions say that $d(f(x),f(y))\le C\,d(x,y)^r$ for
+all $x,y\in X$. So results on Lipschitz maps can be applied to Hölder maps with an exponent
+$r\le1$. For example, by {prf:ref}`thm-lipschitz-extension`, a real-valued function that is
+$r$-Hölder with constant $C$ on a nonempty subset of $X$ extends to a function on $X$ that is
+$r$-Hölder with constant $C$.
 
 :::{prf:example}
 :label: ex-holder-maps
@@ -135,6 +138,23 @@ $n\to\infty$. For integers $x\ne y$ we have $|x-y|\ge1$, so $K|x-y|\le K|x-y|^r$
 
 (3) A $K$-Lipschitz map $f$ from an interval to $\mathbb{R}$ with the metric $|x-y|^r$ satisfies $|f(x)-f(y)|\le K^{1/r}|x-y|^{1/r}$, so it is $\frac1r$-Hölder for the usual metric, and it is constant by (2).
 :::
+
+% history
+
+Hölder maps are named after a condition in Hölder's dissertation of 1882 on potential theory
+{cite:p}`Hoelder1882`. There it is a condition on the density of a volume, which ensures that
+the potential of the volume has second derivatives. For the exponent $1$ it is the condition
+that Lipschitz had used in 1868 for differential equations ([](#sec-lipschitz-maps)).
+
+That an $r$-Hölder map with $r\le1$ is a Lipschitz map for the $r$-th power of the metric
+({prf:ref}`prop-snowflake`) makes the theory of Lipschitz maps available for Hölder maps. Kalton
+studied the spaces of Lipschitz and of Hölder functions in this way in 2004, and mentions the
+name snowflaking for the change of the metric (pp. 172 and 180 of {cite}`Kalton2004`). The
+extension of real Hölder functions from a subset is contained in a lemma in the book of
+Benyamini and Lindenstrauss (Lemma 1.1(ii) of {cite}`BenyaminiLindenstrauss2000`), from which
+the definition is also taken (Chapter 1, Section 1, p. 11 of
+{cite}`BenyaminiLindenstrauss2000`). The statements on exponents and on the Hölder seminorm are
+arranged as in Mathlib.
 
 % formalisation-note
 

@@ -334,7 +334,7 @@ def mathlib_html(t, code, lib):
     def paths(ps):
         return ", ".join(f'<a href="{esc(mathlib.source_url(p))}"><code>{esc(p)}</code></a>' for p in ps)
     partial = " " + esc(mathlib.PARTIAL) if f"{code[:2]}-XX" in mathlib.PAGES_ONLY else ""
-    out = ('<section class="kids mathlib"><h2>In Mathlib</h2><p class="sub">Folders and files of '
+    out = ('<section class="kids mathlib"><details><summary>Formalisation in Mathlib</summary><p class="sub">Folders and files of '
            'Mathlib mainly about this class, at the commit pinned by ModernMath, each under the most '
            'specific class it fits (msc/mathlib.yaml). ' + esc(mathlib.SCOPE) + partial + '</p>')
     out += (f'<ul class="list">' + "".join(f"<li>{paths([p])}</li>" for p in own) + "</ul>" if own
@@ -343,7 +343,7 @@ def mathlib_html(t, code, lib):
         out += (f'<h3>Under the classes below it ({len(below)})</h3><ul class="list">'
                 + "".join("<li>" + link(t, c) + f'<span class="n">{paths(lib[c])}</span></li>' for c in below)
                 + "</ul>")
-    return out + "</section>"
+    return out + "</details></section>"
 
 
 def page(t, code, guide=None, lib=None):

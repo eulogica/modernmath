@@ -2,126 +2,163 @@
 
 Ergodic theory classifies measure-preserving actions up to conjugacy, and, more
 coarsely, up to orbit equivalence. Some classes have concrete invariants: the
-entropy for Bernoulli shifts (Ornstein) and the set of eigenvalues for
-transformations with discrete spectrum (Halmos and von Neumann). In general,
-conjugacy of ergodic transformations is not even Borel (Foreman, Rudolph and
-Weiss), and for every nonamenable group conjugacy and orbit equivalence of its
-free ergodic actions are not Borel (Gardella and Lupini).
+entropy for Bernoulli shifts and the set of eigenvalues for
+transformations with discrete spectrum. In general,
+conjugacy of ergodic transformations is not even Borel, and for every nonamenable
+group conjugacy and orbit equivalence of its free ergodic actions are not Borel.
 
 \begin{definition}[Spaces of measure-preserving actions]\label{def:pmp-actions}
 \uses{def:polish-group, def:orbits}
+\source{\cite[Section~1.2]{GardellaLupini2026}; \cite[Chapter~1]{GardellaLupini2026};
+  \cite[Section~1.3]{GardellaLupini2026}}
 Let $(X,\mu)$ be the standard atomless probability space and $\Gamma$ a countable
 group. A measure-preserving (pmp) action of $\Gamma$ on $(X,\mu)$ is
 \emph{ergodic} if every invariant measurable set is null or co-null, and
-\emph{free} if for every $g\neq1$ the set of points fixed by $g$ is null
-\cite[Section~1.2]{GardellaLupini2026}. The pmp actions of $\Gamma$ on $(X,\mu)$
+\emph{free} if for every $g\neq1$ the set of points fixed by $g$ is null. The pmp actions of $\Gamma$ on $(X,\mu)$
 form a Polish space with the weak topology, in which the free ergodic actions
-form a $G_\delta$ subset $\mathrm{FE}_\Gamma(X,\mu)$, again Polish
-\cite[Section~1.2]{GardellaLupini2026}. Two actions are \emph{conjugate} if a
-measure-preserving bijection carries one to the other
-\cite[Chapter~1]{GardellaLupini2026}, and \emph{orbit equivalent} if a
-measure-preserving bijection carries orbits to orbits almost everywhere
-\cite[Section~1.3]{GardellaLupini2026}. The conjugacy classes
+form a $G_\delta$ subset $\mathrm{FE}_\Gamma(X,\mu)$, again Polish. Two actions are \emph{conjugate} if a
+measure-preserving bijection carries one to the other, and \emph{orbit equivalent} if a
+measure-preserving bijection carries orbits to orbits almost everywhere. The conjugacy classes
 in $\mathrm{FE}_\Gamma(X,\mu)$ are the orbits of the Polish group
-$\mathrm{Aut}(X,\mu)$ of measure-preserving transformations, acting by conjugation
-\cite[Section~1.3]{GardellaLupini2026}.
+$\mathrm{Aut}(X,\mu)$ of measure-preserving transformations, acting by conjugation.
 \end{definition}
 
-\begin{theorem}[Ornstein]\label{thm:ornstein}
+\begin{theorem}[Ornstein isomorphism theorem]\label{thm:ornstein}
 \uses{def:smooth, def:pmp-actions}
+\source{\cite[Theorem~15.1.5]{Gao2009}; \cite[Section~15.1]{Gao2009};
+  \cite[Section~1.1]{GardellaLupini2026}}
 Two Bernoulli shifts of $\mathbb{Z}$ are isomorphic if and only if they have the
-same entropy \cite[Theorem~15.1.5]{Gao2009}. Since the entropy is a real
-number, Gao observes, this shows that isomorphism of Bernoulli shifts is smooth
-\cite[Section~15.1]{Gao2009}.
-Through work of Ornstein and Weiss, Bowen, Kerr and Li, and Seward, Bernoulli
-shifts of a sofic group are classified up to conjugacy by their sofic entropy
-\cite[Section~1.1]{GardellaLupini2026}.
+same entropy. Since the entropy is a real
+number, isomorphism of Bernoulli shifts is therefore smooth. More generally, Bernoulli
+shifts of a sofic group are classified up to conjugacy by their sofic entropy.
 \end{theorem}
 
 \begin{remark}[Discrete spectrum]\label{rem:halmos-von-neumann}
 \uses{thm:ornstein, thm:riemann-countable-invariants}
+\source{\cite[Section~1]{HjorthKechris2000}}
 An ergodic measure-preserving transformation with discrete spectrum is
 classified up to isomorphism by the countable subset of $\mathbb{C}$ formed by
-its eigenvalues, by a theorem of Halmos and von Neumann that Hjorth and Kechris
-recall \cite[Section~1]{HjorthKechris2000}. They compare it with their
+its eigenvalues; this is the Halmos--von Neumann theorem. Compare the
 classification of Riemann surfaces by countable subsets of $\mathbb{C}$
 (Theorem~\ref{thm:riemann-countable-invariants}): in both cases the invariant is a
-countable set of points rather than a single point
-\cite[Section~1]{HjorthKechris2000}.
+countable set of points rather than a single point.
 \end{remark}
 
-\begin{theorem}[Foreman--Rudolph--Weiss, Gardella--Lupini]\label{thm:conjugacy-not-borel}
+\begin{theorem}[Conjugacy is not Borel]\label{thm:conjugacy-not-borel}
 \uses{def:pmp-actions, def:complete-set, rem:paolini-shelah-history}
-Halmos asked when two measure-preserving transformations are conjugate, and
-Kechris reformulated the question as whether conjugacy of free ergodic pmp
-actions of a countable group $\Gamma$ is Borel
-\cite[Section~1.2 and Question~1.1]{GardellaLupini2026}.
+\source{\cite[Section~1.2 and Question~1.1]{GardellaLupini2026};
+  \cite[Section~1.2]{GardellaLupini2026}; \cite[Corollary~8]{ForemanRudolphWeiss2011};
+  \cite[Theorem~A]{GardellaLupini2026}; \cite[Conjecture~1.2]{GardellaLupini2026}}
+Let $\Gamma$ be a countable group.
 \begin{enumerate}
 \item For $\Gamma=\mathbb{Z}$, conjugacy of free ergodic pmp transformations is not
-  Borel, by a theorem of Foreman, Rudolph and Weiss, later strengthened by Gerber
-  and Kunde \cite[Section~1.2]{GardellaLupini2026}. Foreman, Rudolph and Weiss
-  show that the pairs of conjugate ergodic transformations form a complete
-  analytic set \cite[Corollary~8]{ForemanRudolphWeiss2011}.
+  Borel. The pairs of conjugate ergodic transformations form a complete
+  analytic set.
 \item If $\Gamma$ is nonamenable, conjugacy of free ergodic pmp actions of
   $\Gamma$ on $(X,\mu)$ is not Borel, and the same holds for free weakly mixing
-  actions \cite[Theorem~A]{GardellaLupini2026}. Gardella and Lupini reduce
-  isomorphism of countable abelian groups to this conjugacy relation, which is
-  therefore a complete analytic set \cite[Section~1.2]{GardellaLupini2026}, by a
-  theorem of Downey and Montal\'ban (Remark~\ref{rem:paolini-shelah-history}).
+  actions. Isomorphism of countable abelian groups, which is a complete analytic set
+  (Remark~\ref{rem:paolini-shelah-history}), is Borel reducible to this conjugacy relation,
+  which is therefore a complete analytic set as well.
 \end{enumerate}
-Gardella and Lupini conjecture that conjugacy of free ergodic pmp actions is not
-Borel for every infinite amenable group either \cite[Conjecture~1.2]{GardellaLupini2026}.
+It is conjectured that conjugacy of free ergodic pmp actions is not
+Borel for every infinite amenable group either.
 \end{theorem}
 
-\begin{theorem}[Gardella--Lupini]\label{thm:orbit-equivalence-not-borel}
+\begin{theorem}[Orbit equivalence is not Borel]\label{thm:orbit-equivalence-not-borel}
 \uses{def:pmp-actions, thm:conjugacy-not-borel}
+\source{\cite[Theorem~B and Corollary~C]{GardellaLupini2026};
+  \cite[Corollary~D]{GardellaLupini2026}; \cite[Theorem~G]{GardellaLupini2026};
+  \cite[Section~1.3]{GardellaLupini2026}}
 Let $\Gamma$ be a countable group and ${\sim_{OE}}$ orbit equivalence of free
 ergodic pmp actions of $\Gamma$ on $(X,\mu)$.
 \begin{enumerate}
 \item $\Gamma$ is amenable if and only if ${\sim_{OE}}$ has a single class, and
-  $\Gamma$ is nonamenable if and only if ${\sim_{OE}}$ is not Borel
-  \cite[Theorem~B and Corollary~C]{GardellaLupini2026}.
+  $\Gamma$ is nonamenable if and only if ${\sim_{OE}}$ is not Borel.
 \item If $\Gamma$ is nonamenable, both ${\sim_{OE}}$ and conjugacy have
   uncountably many classes, all of them Borel, without a uniform bound on their
-  Borel complexity \cite[Corollary~D]{GardellaLupini2026}.
+  Borel complexity.
 \item For a nonamenable locally compact second countable unimodular group, the
   relations of conjugacy, orbit equivalence, stable orbit equivalence, von
   Neumann equivalence and stable von Neumann equivalence of its free ergodic pmp
-  actions are not Borel \cite[Theorem~G]{GardellaLupini2026}.
+  actions are not Borel.
 \end{enumerate}
-The first statement combines the theorem of Dye and of Ornstein and Weiss, that
+The first statement combines the non-Borel part with the fact that
 any two free ergodic pmp actions of countably infinite amenable groups are orbit
-equivalent, with the non-Borel part \cite[Section~1.3]{GardellaLupini2026}.
+equivalent.
 \end{theorem}
 
 \begin{remark}\label{rem:orbit-equivalence-history}
 \uses{thm:orbit-equivalence-not-borel}
-Gardella and Lupini survey the results that preceded Theorem~B
-\cite[Section~1.3]{GardellaLupini2026}. Connes and Weiss, and Schmidt, showed that
-a nonamenable group without property (T) has two free ergodic pmp actions that
-are not orbit equivalent, and Hjorth that a countably infinite group with
-property (T) has $2^{\aleph_0}$ such actions, pairwise not orbit equivalent
-\cite[Theorems~1.3 and~1.4]{Hjorth2005Dye}.
-Gaboriau and Popa proved that the free groups $F_n$,
-$n\geq2$, have uncountably many free ergodic pmp actions up to orbit
-equivalence; Ioana extended this to all groups that contain $F_2$, and Moroz
-(formerly Epstein) to all nonamenable groups. That orbit equivalence is not
-Borel had been shown for groups with property (T): Gardella and Lupini credit
-this to Hjorth \cite[Section~1.3]{GardellaLupini2026}, while Moroz and T\"ornquist
-cite T\"ornquist's proof that, for groups with the relative property (T),
+\source{\cite[Section~1.3]{GardellaLupini2026}; \cite[Theorems~1.3 and~1.4]{Hjorth2005Dye};
+  \cite[Section~1]{MorozTornquist2021}; \cite[Theorems~1.2 and~1.3]{MorozTornquist2021}}
+A nonamenable group without property (T) has two free ergodic pmp actions that
+are not orbit equivalent, and a countably infinite group with
+property (T) has $2^{\aleph_0}$ such actions, pairwise not orbit equivalent.
+The free groups $F_n$, $n\geq2$, have uncountably many free ergodic pmp actions up to orbit
+equivalence, and so do all groups that contain $F_2$ and, more generally,
+all nonamenable groups. For groups with the relative property (T),
 conjugacy and orbit equivalence of weakly mixing free pmp actions are complete
-analytic \cite[Section~1]{MorozTornquist2021}. For groups that contain a
-nonamenable free group $F_n$, $2\leq n\leq\infty$, as a normal subgroup, Moroz and
-T\"ornquist proved that orbit equivalence of weakly mixing free pmp actions is
-not Borel, and that their conjugacy is a complete analytic set
-\cite[Theorems~1.2 and~1.3]{MorozTornquist2021}.
+analytic. For groups that contain a
+nonamenable free group $F_n$, $2\leq n\leq\infty$, as a normal subgroup, orbit equivalence of
+weakly mixing free pmp actions is
+not Borel, and their conjugacy is a complete analytic set.
 \end{remark}
 
 \begin{remark}[Kakutani equivalence]\label{rem:kakutani}
 \uses{thm:conjugacy-not-borel, def:complete-set}
+\source{\cite[Theorem~20]{GerberKunde2021}; \cite[Question~1.18]{BuzziEtAl2023}}
 Kakutani equivalence of ergodic measure-preserving transformations is a complete
-analytic set, and hence not Borel, by a theorem of Gerber and Kunde
-\cite[Theorem~20]{GerberKunde2021}. Where it lies among the analytic equivalence
+analytic set, and hence not Borel. Where it lies among the analytic equivalence
 relations, and whether it is Borel reducible to an orbit equivalence relation of
-$S_\infty$, are open \cite[Question~1.18]{BuzziEtAl2023}.
+$S_\infty$, are open.
 \end{remark}
+
+\history
+
+Halmos and von Neumann showed in 1942 that an ergodic transformation with discrete spectrum is
+determined up to conjugacy by its eigenvalues \cite{HalmosVonNeumann1942}. In the 1940s von Neumann
+also asked whether the Bernoulli shifts of $\mathbb{Z}$ over two and over three equally likely points
+are conjugate, as Gardella and Lupini recall \cite[Section~1.1]{GardellaLupini2026}. Kolmogorov
+\cite{Kolmogorov1958} and Sinai answered no at the end of the 1950s by means of a new invariant, the
+entropy. Ornstein proved in 1970 that Bernoulli shifts of $\mathbb{Z}$ with the same entropy are
+isomorphic \cite{Ornstein1970}, and extended the theorem with Weiss to a large class of amenable groups
+\cite{OrnsteinWeiss1987}. Bowen \cite{Bowen2010} and then Kerr and Li \cite{KerrLi2011} defined an
+entropy for actions of sofic groups and showed that conjugate Bernoulli shifts have the same entropy.
+The converse, that Bernoulli shifts over bases of equal entropy are isomorphic for every
+countably infinite group, was completed by Seward \cite{Seward2022}. The remark that Ornstein's theorem
+makes isomorphism of Bernoulli shifts smooth is in Gao's book \cite[Section~15.1]{Gao2009}. Hjorth and
+Kechris compared the theorem of Halmos and von Neumann with their classification of Riemann surfaces
+\cite[Section~1]{HjorthKechris2000}.
+
+In lectures of 1956 Halmos asked when two measure-preserving transformations are conjugate
+\cite{Halmos1956}. Kechris made the question precise in the book on the space of actions of a countable
+group \cite{Kechris2010}: is conjugacy of the free ergodic actions a Borel set, or a complete
+analytic one? Hjorth had shown in 2001 that isomorphism of all transformations, ergodic or not, is not
+Borel \cite{Hjorth2001}. Foreman, Rudolph and Weiss settled the ergodic case in 2011
+\cite{ForemanRudolphWeiss2011}. Gerber and Kunde strengthened their theorem in a preprint of 2021, which
+proves the corresponding statement for Kakutani equivalence and is the source of
+Remark~\ref{rem:kakutani} \cite{GerberKunde2021}. That relation goes back to a paper of Kakutani on
+induced transformations \cite{Kakutani1943}; the open problems on it are taken from a list compiled by
+Buzzi and others \cite[Question~1.18]{BuzziEtAl2023}.
+
+Orbit equivalence was introduced by Dye in 1959, with the theorem that any two ergodic
+transformations are orbit equivalent \cite{Dye1959}. In 1980 Ornstein and Weiss extended this to
+actions of all countably infinite amenable groups \cite{OrnsteinWeiss1980}, while Connes and Weiss
+\cite{ConnesWeiss1980} and Schmidt \cite{Schmidt1980} found two actions that are not orbit equivalent for
+every nonamenable group without property (T). Hjorth supplied the groups with property (T)
+\cite[Theorems~1.3 and~1.4]{Hjorth2005Dye}, so that amenability is characterised by orbit equivalence.
+Uncountably many actions, pairwise not orbit equivalent, were found by Gaboriau and Popa for the free
+groups \cite{GaboriauPopa2005}, by Ioana for the groups that contain $F_2$ \cite{Ioana2011}, and by
+Epstein, who later published as Moroz, for all nonamenable groups, in a preprint of 2007
+\cite{Epstein2007}.
+
+T\"ornquist proved that conjugacy and orbit equivalence are complete analytic for groups with the
+relative property (T) \cite{Tornquist2009}; Gardella and Lupini credit the case of property (T) to
+Hjorth \cite[Section~1.3]{GardellaLupini2026}. Moroz and T\"ornquist treated the groups that contain a
+nonamenable free group as a normal subgroup \cite[Theorems~1.2 and~1.3]{MorozTornquist2021}. Gardella and
+Lupini proved the results for all nonamenable groups, that is, part~(2) of
+Theorem~\ref{thm:conjugacy-not-borel} and Theorem~\ref{thm:orbit-equivalence-not-borel}
+\cite[Theorems~A, B and~G]{GardellaLupini2026}. The conjecture on infinite amenable groups is theirs
+\cite[Conjecture~1.2]{GardellaLupini2026}. For conjugacy they reduce the isomorphism of countable abelian
+groups, which is complete analytic by a theorem of Downey and Montalb\'an \cite{DowneyMontalban2008}.
+The text follows the introduction of their memoir and the account of Moroz and T\"ornquist.

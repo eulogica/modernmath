@@ -6,22 +6,23 @@ ideal on $\mathbb{N}$ gives a more flexible kind of coordinate system. A biortho
 $\widehat{a}=(a_n,a_n^*)$, whose coordinate functionals need not be continuous, is an
 $\mathcal{I}$-Schauder basis if every vector $x$ is the $\mathcal{I}$-limit of its partial sums
 $S_nx=\sum_{j\leq n}a_j^*(x)a_j$ and these coefficients are unique, and it is an ideal Schauder
-basis if this holds for a proper ideal ({prf:ref}`def-ideal-schauder-basis`). The error
-sets $\{n:\|x-S_nx\|\geq\varepsilon\}$ generate the critical ideal
-$\mathcal{CR}(X,\widehat{a})$, which is the smallest ideal along which an ideal Schauder basis is
-a basis ({prf:ref}`lem-continuous-coordinates`). With continuous coordinates the
-critical ideal is $\boldsymbol{\Sigma}^0_4$, and the critical ideal of an ideal Schauder basis is
-analytic only when the coordinates are continuous (Corollaries {prf:ref}`cor-critical-ideal-sigma-four` and {prf:ref}`cor-analytic-critical-borel`);
-in reflexive spaces, in suitable dual spaces and, for the bases assembled from bases of the
-summands, in $\ell^p$-sums of finite-dimensional spaces it is $\boldsymbol{\Sigma}^0_2$ ({prf:ref}`thm-reflexive-critical-fsigma` and
-{prf:ref}`cor-sum-compact`). Every member of the critical ideal is covered, up to a finite
-set, by the error sets of finitely many vectors, and the covering widths, the numbers of vectors
+basis if this holds for a proper ideal ({prf:ref}`def-ideal-schauder-basis`). The error sets
+$\{n:\|x-S_nx\|\geq\varepsilon\}$ generate the critical ideal $\mathcal{CR}(X,\widehat{a})$,
+which is the smallest ideal along which an ideal Schauder basis is a basis
+({prf:ref}`lem-continuous-coordinates`). With continuous coordinates the critical ideal is
+$\boldsymbol{\Sigma}^0_4$, and the critical ideal of an ideal Schauder basis is analytic only
+when the coordinates are continuous (Corollaries {prf:ref}`cor-critical-ideal-sigma-four` and
+{prf:ref}`cor-analytic-critical-borel`); in reflexive spaces, in suitable dual spaces and, for
+the bases assembled from bases of the summands, in $\ell^p$-sums of finite-dimensional spaces it
+is $\boldsymbol{\Sigma}^0_2$ ({prf:ref}`thm-reflexive-critical-fsigma` and
+{prf:ref}`cor-sum-compact`). Every member of the critical ideal is covered, up to a finite set,
+by the error sets of finitely many vectors, and the covering widths, the numbers of vectors
 needed, decide the P-property: the critical ideal is a P-ideal exactly when they are bounded
-({prf:ref}`thm-global-width-criterion`). For bases assembled from finite-dimensional blocks
-the widths are computed by finite-dimensional covering costs
-({prf:ref}`prop-block-witness-criterion`). The results headed Lupini are from the preprint {cite}`LupiniCriticalIdeals2026` of Lupini, posted on Zenodo, which has not been refereed.
+({prf:ref}`thm-global-width-criterion`). For bases assembled from finite-dimensional blocks the
+widths are computed by finite-dimensional covering costs
+({prf:ref}`prop-block-witness-criterion`).
 
-In this entry $\mathbb{N}=\{1,2,\dots\}$, as in {cite}`LupiniCriticalIdeals2026`. Ideals on
+In this entry $\mathbb{N}=\{1,2,\dots\}$. Ideals on
 $\mathbb{N}$, P-ideals, tall ideals, the relation $\subseteq^*$ and the topology of
 $\mathcal{P}(\mathbb{N})=2^{\mathbb{N}}$ are as in {prf:ref}`def-ideal-countable-set`, which
 applies to every countably infinite set, and $\mathrm{Fin}$ is the ideal of finite subsets of
@@ -54,8 +55,7 @@ This entry contains:
 Let $\mathcal{I}$ be an ideal on $\mathbb{N}$. A sequence $(x_n)$ in a metric space $(Z,d)$
 *$\mathcal{I}$-converges* to $x\in Z$, and $x$ is an *$\mathcal{I}$-limit* of
 $(x_n)$, if $\{n\in\mathbb{N}:d(x_n,x)\geq\varepsilon\}\in\mathcal{I}$ for every
-$\varepsilon>0$. For $\mathcal{I}=\mathrm{Fin}$ this is ordinary convergence
-(Section 1.3 of {cite}`KwelaSwaczyna2025`; Section 1.1 of {cite}`LupiniCriticalIdeals2026`).
+$\varepsilon>0$. For $\mathcal{I}=\mathrm{Fin}$ this is ordinary convergence.
 :::
 
 :::{prf:definition} Biorthogonal systems
@@ -68,8 +68,7 @@ $a_n^*\colon X\to\mathbb{F}$, not necessarily continuous, with $a_n^*(a_m)=\delt
 $S_nx=\sum_{j\leq n}a_j^*(x)a_j$ and $R_n=I-S_n$, and its *error sets* are
 $D(x,\varepsilon)=\{n:\|R_nx\|\geq\varepsilon\}$ for $x\in X$ and $\varepsilon>0$. It has
 *continuous coordinates* if $a_n^*\in X^*$ for every $n$; then every $S_n$ and every
-$R_n$ is bounded (Section 2.1 of {cite}`KwelaSwaczyna2025`;
-Section 1.1 and Definition 2.1 of {cite}`LupiniCriticalIdeals2026`).
+$R_n$ is bounded.
 :::
 
 :::{prf:definition} Error ideals and covering widths
@@ -88,9 +87,7 @@ $A\subseteq^*\{n:\max_{i\leq m}\|R_nx_i\|\geq1\}$. For $m\geq1$ the *global cove
 level* $\mathcal{G}_m(R)$ is the family of sets covered by some $m$ vectors, and the
 *minimum covering width* of $(R_n)$ is the least $m$ with $\mathcal{G}_m(R)=\mathcal{E}(R)$,
 or $\infty$ if there is none. For a biorthogonal system $\widehat{a}$ these notions refer to its
-remainders, and we write $\mathcal{G}_m(\widehat{a})$ for the levels
-(Section 1.2, Theorem 2.2, Definition 3.1 and Theorem 3.3 of {cite}`LupiniCriticalIdeals2026`); the
-minimum covering width of a block basis is Definition 3.9 of {cite}`LupiniCriticalIdeals2026`.
+remainders, and we write $\mathcal{G}_m(\widehat{a})$ for the levels.
 :::
 
 :::{prf:definition} Ideal Schauder bases, critical and compatible ideals
@@ -105,11 +102,8 @@ $\mathcal{I}$-Schauder basis for some proper ideal $\mathcal{I}$, and an ideal $
 *compatible* with $\widehat{a}$ if $\widehat{a}$ is an $\mathcal{I}$-Schauder basis. The
 *critical ideal* $\mathcal{CR}(X,\widehat{a})$ is the error ideal of the remainders of
 $\widehat{a}$ if $\widehat{a}$ is an ideal Schauder basis, and $\mathcal{P}(\mathbb{N})$
-otherwise (Section 1.1 and Definition 2.1 of {cite}`LupiniCriticalIdeals2026`). In
-Section 2.1 of {cite}`KwelaSwaczyna2025` an $\mathcal{I}$-Schauder basis is defined by the
-convergence condition alone, and the critical ideal is introduced in
-Section 2.2 of {cite}`KwelaSwaczyna2025`; compatible filters are defined in
-Definition 1.15 of {cite}`AvilesRosendalTaylorTradacete2026`.
+otherwise. Sometimes an $\mathcal{I}$-Schauder basis is defined by the
+convergence condition alone.
 :::
 
 :::{prf:lemma} Ideal limits
@@ -148,10 +142,6 @@ error ideal of its remainders.
    containing $\mathcal{E}$, and $\widehat{a}$ is an ideal Schauder basis if and only if
    $\mathcal{E}$ is proper. In this case the remainders are operators eventually null on the dense
    subspace $\operatorname{span}\{a_j\}$.
-
-See Section 2 and proof of Corollary 2.5 of {cite}`LupiniCriticalIdeals2026`. For ideal Schauder
-bases with continuous coordinates, the uniqueness in (3) is also
-Proposition 2.2 of {cite}`KwelaSwaczyna2025`.
 :::
 
 :::{prf:proof}
@@ -185,8 +175,7 @@ isomorphism onto a Banach space $Z$. Then $T\widehat{a}=(Ta_n,a_n^*\circ T^{-1})
 biorthogonal system in $Z$, it has continuous coordinates if and only if $\widehat{a}$ has, it is
 an ideal Schauder basis if and only if $\widehat{a}$ is, and
 $\mathcal{CR}(Z,T\widehat{a})=\mathcal{CR}(X,\widehat{a})$. In particular the critical ideal does
-not change when the norm of $X$ is replaced by an equivalent norm
-(proof of Corollary 2.7 of {cite}`LupiniCriticalIdeals2026`).
+not change when the norm of $X$ is replaced by an equivalent norm.
 :::
 
 :::{prf:proof}
@@ -215,9 +204,6 @@ and $\mathcal{G}_m=\mathcal{G}_m(R)$.
 3. $\mathcal{E}=\bigcup_{m\geq1}\mathcal{G}_m$.
 4. If $\mathcal{G}_m=\mathcal{G}_{m+1}$ for some $m$, then $\mathcal{G}_m=\mathcal{E}$.
 
-For ideal Schauder bases with continuous coordinates, (1) and (3) are
-Section 1.2 and Definition 3.1 of {cite}`LupiniCriticalIdeals2026`; for block bases, (2) and (4) are
-Proposition 3.10 of {cite}`LupiniCriticalIdeals2026`, whose argument is the one given here.
 :::
 
 :::{prf:proof}
@@ -247,13 +233,7 @@ $r\geq0$. By (1) and (3), $\mathcal{E}=\mathcal{G}_m$.
 Let $X$ be a separable Banach space, $Y$ a Banach space and $R_n\colon X\to Y$ operators. Then
 every level $\mathcal{G}_m(R)$ and the error ideal $\mathcal{E}(R)$ are analytic subsets of
 $2^{\mathbb{N}}$. In particular the critical ideal of an ideal Schauder basis with continuous
-coordinates is analytic. For filter bases with continuous coordinates the corresponding filter is
-shown to be analytic in proof of Theorem B of {cite}`DeRancourtKaniaSwaczyna2023`; for biorthogonal
-systems with continuous coordinates the analyticity of the critical ideal is
-Section 2 of {cite}`LupiniCriticalIdeals2026`, and that of the levels
-(Remark 3.2 of {cite}`LupiniCriticalIdeals2026`); compare
-Theorem 1.18 of {cite}`AvilesRosendalTaylorTradacete2026`. The argument applies to operators as
-written.
+coordinates is analytic.
 :::
 
 :::{prf:proof}
@@ -302,7 +282,6 @@ $u_m(A,N)=\sup\{c_m(E):E\subseteq A\cap[N,\infty)\text{ finite}\}$.
 4. $\mathcal{G}_m(R)\subseteq\{A:\lim_Nu_m(A,N)=0\}\subseteq\mathcal{G}_{2m}(R)$; hence
    $A\in\mathcal{E}(R)$ if and only if $\lim_Nu_m(A,N)=0$ for some $m$.
 
-The argument is that of proofs of Theorems 2.2 and 3.3 of {cite}`LupiniCriticalIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -343,12 +322,12 @@ finite changes ({prf:ref}`lem-global-width-levels`(1)). The last assertion follo
 {prf:ref}`lem-global-width-levels`(3).
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Error ideals are $\boldsymbol{\Sigma}^0_4$
 :label: thm-error-ideal-sigma-four
 
 Let $X$ and $Y$ be Banach spaces and $R_n\colon X\to Y$ operators eventually null on a dense
 subspace. Then the error ideal $\mathcal{E}(R)$ is $\boldsymbol{\Sigma}^0_4$ in
-$2^{\mathbb{N}}$ (Theorem 2.2 of {cite}`LupiniCriticalIdeals2026`).
+$2^{\mathbb{N}}$.
 :::
 
 :::{prf:proof}
@@ -362,7 +341,7 @@ a countable union of countable intersections of countable unions of closed sets
 ({prf:ref}`prop-hierarchy-closure`).
 :::
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} Bidual vectors and proper error ideals
 :label: lem-proper-bidual-bounded
 
 Let $X$ and $Y$ be Banach spaces and $R_n\colon X\to Y$ operators eventually null on a dense
@@ -371,8 +350,6 @@ subspace, with proper error ideal $\mathcal{E}(R)$. Then for all $w_1,\dots,w_s\
 $$
 \liminf_{n\to\infty}\max_{i\leq s}\|R_n^{**}w_i\|<\infty
 $$
-
-Lemma 2.3 of {cite}`LupiniCriticalIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -393,12 +370,11 @@ nonincreasing, $\lim_Nu_s(\mathbb{N},N)=0$, and {prf:ref}`lem-tail-costs`(4) giv
 $\mathbb{N}\in\mathcal{E}(R)$, a contradiction.
 :::
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Critical ideals are $\boldsymbol{\Sigma}^0_4$
 :label: cor-critical-ideal-sigma-four
 
 The critical ideal of an ideal Schauder basis with continuous coordinates of a Banach space is
-$\boldsymbol{\Sigma}^0_4$; in particular it is not analytic without being Borel
-(Corollary 2.4, first and third sentences of {cite}`LupiniCriticalIdeals2026`).
+$\boldsymbol{\Sigma}^0_4$; in particular it is not analytic without being Borel.
 :::
 
 :::{prf:proof}
@@ -407,27 +383,23 @@ remainders, which are operators eventually null on a dense subspace. Apply
 {prf:ref}`thm-error-ideal-sigma-four`.
 :::
 
-:::{prf:theorem} de Rancourt–Kania–Swaczyna
+:::{prf:theorem} Continuity of the coordinates for analytic ideals
 :label: thm-analytic-ideal-continuity
 
 Let $\mathcal{I}$ be a proper analytic ideal on $\mathbb{N}$. Then every $\mathcal{I}$-Schauder
-basis of a Banach space has continuous coordinates. This is
-Theorem A of {cite}`DeRancourtKaniaSwaczyna2023`, stated there for the filter
+basis of a Banach space has continuous coordinates. The statement may also be given for the filter
 $\{\mathbb{N}\setminus A:A\in\mathcal{I}\}$, which is analytic as the image of $\mathcal{I}$
 under the homeomorphism $A\mapsto\mathbb{N}\setminus A$ ({prf:ref}`prop-analytic-closure`),
-and for which convergence along the filter is $\mathcal{I}$-convergence.
+and for which convergence along the filter is $\mathcal{I}$-convergence. This theorem is given
+here without proof.
 :::
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Analytic critical ideals
 :label: cor-analytic-critical-borel
 
 For an ideal Schauder basis of a Banach space the following are equivalent: its critical ideal
 is analytic; its critical ideal is Borel; its critical ideal is $\boldsymbol{\Sigma}^0_4$; its
-coordinates are continuous. Consequently no critical ideal is analytic without being Borel,
-which answers (Question 11.4 of {cite}`KwelaSwaczyna2025`) in the negative
-(Corollary 2.5 of {cite}`LupiniCriticalIdeals2026`). For real scalars, compare
-Theorem 1.18 and Lemma 3.1 of {cite}`AvilesRosendalTaylorTradacete2026`, where continuity of the
-coordinates is shown to be equivalent to analyticity of the smallest compatible filter.
+coordinates are continuous. Consequently no critical ideal is analytic without being Borel.
 :::
 
 :::{prf:proof}
@@ -440,15 +412,13 @@ If the critical ideal is analytic, it is proper and compatible with the basis
 critical ideal $\mathcal{P}(\mathbb{N})$, which is Borel.
 :::
 
-:::{prf:proposition} de Rancourt–Kania–Swaczyna; Lupini
+:::{prf:proposition} Bounded partial sums
 :label: prop-bounded-partial-sums-classical
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space $X$
 such that $\sup_n\|S_nx\|<\infty$ for every $x\in X$. Then $S_nx\to x$ for every $x$, the
 critical ideal is $\mathrm{Fin}$, and $(a_n)$ is a Schauder basis of $X$ with biorthogonal
-functionals $a_n^*$. That a filter basis with uniformly bounded basis projections is a Schauder
-basis is observed in Section 4 of {cite}`DeRancourtKaniaSwaczyna2023`; this form is
-Proposition 2.8 of {cite}`LupiniCriticalIdeals2026`.
+functionals $a_n^*$.
 :::
 
 :::{prf:proof}
@@ -487,8 +457,6 @@ $x_1,\dots,x_m\in B_X$ with $\max_i\|Q_nx_i\|\geq1$ for every $n\in A$.
    suppose that $B_X$ carries a compact topology for which the restriction of every $a_n^*$ to
    $B_X$ is continuous. Then $\mathcal{CR}(X,\widehat{a})$ is $\boldsymbol{\Sigma}^0_2$.
 
-The argument is that of proofs of Theorem 2.6 and
-Proposition 15.5 of {cite}`LupiniCriticalIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -515,7 +483,7 @@ $\|R_nx\|\geq\|S_nx\|-\|x\|\geq1$, and $\|R_nx\|\geq3$ gives $\|S_nx\|\geq2$. Th
 is the error ideal of the remainders ({prf:ref}`lem-continuous-coordinates`(1)).
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Critical ideals in reflexive and dual spaces
 :label: thm-reflexive-critical-fsigma
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space $X$,
@@ -525,8 +493,7 @@ and suppose that one of the following holds:
 2. $X=Y^*$ for a Banach space $Y$, and every $a_n^*$ is weak* continuous.
 
 Then $\mathcal{CR}(X,\widehat{a})$ is $\boldsymbol{\Sigma}^0_2$, and hence
-$\boldsymbol{\Sigma}^0_2$-complete
-(Theorem 2.6 and the discussion after it of {cite}`LupiniCriticalIdeals2026`).
+$\boldsymbol{\Sigma}^0_2$-complete.
 :::
 
 :::{prf:proof}
@@ -541,7 +508,7 @@ $\boldsymbol{\Sigma}^0_2$-complete by {prf:ref}`prop-proper-ideal-not-gdelta`.
 (sec-isb-covering-widths)=
 ## Covering widths and the P-property
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Width criterion for the P-property
 :label: thm-global-width-criterion
 
 Let $X$ and $Y$ be Banach spaces, $R_n\colon X\to Y$ operators eventually null on a dense
@@ -553,8 +520,6 @@ $\mathcal{G}_m=\mathcal{G}_m(R)$.
 2. More generally, for $H\subseteq\mathbb{N}$ with $H\notin\mathcal{I}$, the ideal
    $\mathcal{I}\upharpoonright H$ on $H$ is a P-ideal if and only if
    $\mathcal{I}\cap\mathcal{P}(H)\subseteq\mathcal{G}_m$ for some $m$.
-
-See Theorem 3.3 of {cite}`LupiniCriticalIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -575,7 +540,7 @@ For each $l$, every element of $A_l\cap[N_l,\infty)$ lies in some $[N_j,N_{j+1})
 hence in $B_j\cap[N_j,N_{j+1})\subseteq A$. So $A_l\subseteq^*A$ for every $l$.
 :::
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Critical ideals that are P-ideals
 :label: cor-critical-p-ideal-width
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space, with
@@ -583,8 +548,7 @@ critical ideal $\mathcal{C}$. Then $\mathcal{C}$ is a P-ideal if and only if
 $\mathcal{C}=\mathcal{G}_m(\widehat{a})$ for some $m$, that is, if and only if the minimum
 covering width of $\widehat{a}$ is finite; for $H\notin\mathcal{C}$, the ideal
 $\mathcal{C}\upharpoonright H$ is a P-ideal if and only if
-$\mathcal{C}\cap\mathcal{P}(H)\subseteq\mathcal{G}_m(\widehat{a})$ for some $m$
-(Theorem C and Theorem 3.3 of {cite}`LupiniCriticalIdeals2026`).
+$\mathcal{C}\cap\mathcal{P}(H)\subseteq\mathcal{G}_m(\widehat{a})$ for some $m$.
 :::
 
 :::{prf:proof}
@@ -593,7 +557,7 @@ the remainders, which are operators eventually null on a dense subspace. Apply
 {prf:ref}`thm-global-width-criterion`.
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Baire category of the width levels
 :label: prop-width-levels-baire
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space, with
@@ -604,8 +568,6 @@ critical ideal $\mathcal{C}$, and write $\mathcal{G}_m=\mathcal{G}_m(\widehat{a}
 3. Let $C\in\mathcal{C}$ be infinite and let $w$ be the least $m$ with $C\in\mathcal{G}_m$.
    Then the least $m$ for which $\mathcal{G}_m\cap\mathcal{P}(C)$ is non-meagre in
    $\mathcal{P}(C)$ satisfies $w/2\leq m\leq w$.
-
-See Remark 3.2 of {cite}`LupiniCriticalIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -651,20 +613,17 @@ $C\in\mathcal{G}_{2m}$ by {prf:ref}`lem-global-width-levels`(1) and (2), and $w\
 
 A *finite-dimensional decomposition* (FDD) of a Banach space $X$ is a sequence $(X_k)_{k\geq1}$
 of finite-dimensional subspaces such that every $x\in X$ has a unique representation
-$x=\sum_kx_k$, the series converging in norm, with $x_k\in X_k$
-(Section 9 of {cite}`KwelaSwaczyna2025`). The maps $P_k\colon x\mapsto x_k$ are linear, by uniqueness.
+$x=\sum_kx_k$, the series converging in norm, with $x_k\in X_k$. The maps $P_k\colon x\mapsto x_k$ are linear, by uniqueness.
 If every $X_k$ is nonzero, ordered bases $(e_{k,1},\dots,e_{k,d_k})$ of the $X_k$, with dual
 functionals $e_{k,r}^*$ on $X_k$, give the *concatenation* $(a_n,a_n^*)$: with $D_0=0$ and
 $D_k=d_1+\dots+d_k$, for $n=D_{k-1}+r$ and $1\leq r\leq d_k$ put $a_n=e_{k,r}$ and
-$a_n^*=e_{k,r}^*\circ P_k$ (proof of Proposition 9.2 of {cite}`KwelaSwaczyna2025`).
+$a_n^*=e_{k,r}^*\circ P_k$.
 :::
 
 :::{prf:lemma} Bounded projections of an FDD
 :label: lem-fdd-projections-bounded
 
-Let $(X_k)$ be an FDD of a Banach space $X$, with maps $P_k$. Then every $P_k$ is bounded. That
-these projections are continuous is also observed in Remark 9.3 of {cite}`KwelaSwaczyna2025`, by way
-of Theorem A of {cite}`DeRancourtKaniaSwaczyna2023`.
+Let $(X_k)$ be an FDD of a Banach space $X$, with maps $P_k$. Then every $P_k$ is bounded.
 :::
 
 :::{prf:proof}
@@ -681,7 +640,7 @@ $|||\cdot|||$ is complete, and by {prf:ref}`cor-inverse-mapping`(3) there is $K$
 $|||x|||\leq K\|x\|$; hence $\|P_kx\|\leq2K\|x\|$.
 :::
 
-:::{prf:proposition} Kwela–Swaczyna
+:::{prf:proposition} Critical ideals that are not tall
 :label: prop-nontall-fdd
 
 Let $\widehat{a}$ be an ideal Schauder basis with continuous coordinates of a Banach space $X$
@@ -689,8 +648,7 @@ whose critical ideal is not tall. Then there are $n_1<n_2<\cdots$ with $S_{n_k}x
 $x\in X$, and with $n_0=0$ the spaces $X_k=\operatorname{span}\{a_n:n_{k-1}<n\leq n_k\}$ form an
 FDD of $X$. Conversely, the concatenation of ordered bases of the spaces of an FDD with nonzero
 spaces has continuous coordinates and is an ideal Schauder basis, and its critical ideal is
-proper and not tall (Propositions 9.2 and 9.4, Remark 9.3 and Theorem 9.5 of {cite}`KwelaSwaczyna2025`;
-Proposition 3.4 of {cite}`LupiniCriticalIdeals2026`).
+proper and not tall.
 :::
 
 :::{prf:proof}
@@ -725,8 +683,7 @@ $\|x\|=\sup_k\|x_k\|$; these norms are the norms of $\ell^p$ and $c_0$
 ({prf:ref}`ex-sequence-spaces`) applied to $(\|x_k\|)_k$. Write
 $\pi_k(x)=x_k$, and $\iota_k\colon E_k\to(\bigoplus_lE_l)$ for the map placing a vector in the
 $k$th coordinate; $x$ is *finitely supported* if $x_k=0$ for all but finitely many $k$. For
-$j\geq1$, $\ell_2^j$ is $\mathbb{R}^j$ with the Euclidean norm
-(Sections 3 and 15 of {cite}`LupiniCriticalIdeals2026`).
+$j\geq1$, $\ell_2^j$ is $\mathbb{R}^j$ with the Euclidean norm.
 :::
 
 :::{prf:lemma} Duality of sums of finite-dimensional spaces
@@ -781,7 +738,7 @@ $f\in E_k^*$, $f(x_k)=\Phi(x)(\iota_kf)$ is the evaluation at a point of $Y$, wh
 continuous ({prf:ref}`def-weak-star-topology`).
 :::
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Bases of $\ell^p$-sums of finite-dimensional spaces
 :label: cor-sum-compact
 
 Let $1\leq p<\infty$, let $(E_k)$ be nonzero finite-dimensional normed spaces with ordered bases
@@ -791,8 +748,7 @@ $\{(k,r):k\geq1,\ 1\leq r\leq d_k\}$. Then $a_n=\iota_{k_n}e_{k_n,r_n}$ and
 $a_n^*(x)=e_{k_n,r_n}^*(x_{k_n})$ define a biorthogonal system $\widehat{a}$ with continuous
 coordinates. If $\mathcal{CR}(X,\widehat{a})$ is proper, it is $\boldsymbol{\Sigma}^0_2$-complete,
 and so is $\mathcal{CR}(Z,T\widehat{a})=\mathcal{CR}(X,\widehat{a})$ for every isomorphism $T$
-of $X$ onto a Banach space $Z$, in particular for every equivalent norm on $X$
-(Corollary 2.7 and the discussion after Theorem 2.6 of {cite}`LupiniCriticalIdeals2026`).
+of $X$ onto a Banach space $Z$, in particular for every equivalent norm on $X$.
 :::
 
 :::{prf:proof}
@@ -817,11 +773,10 @@ subsets of $\mathbb{N}$ are subsets of $\Lambda=\{(k,r):1\leq r\leq d_k\}$. The 
 is $a_{k,r}=\iota_ke_{k,r}$, $a_{k,r}^*(x)=e_{k,r}^*(x_k)$. In $E_k$ put
 $P_{k,r}=\sum_{s\leq r}e_{k,s}^*(\cdot)e_{k,s}$, $R_{k,r}=\mathrm{id}_{E_k}-P_{k,r}$ and
 $b_{k,r}=\max\{1,\|R_{k,r}\|\}$. The *section* of $A\subseteq\Lambda$ in the $k$th block is
-$A_k=\{r:(k,r)\in A\}$, and the pairs $(k,d_k)$ are the *block endpoints*
-(Theorem 3.5 and Proposition 3.6 of {cite}`LupiniCriticalIdeals2026`).
+$A_k=\{r:(k,r)\in A\}$, and the pairs $(k,d_k)$ are the *block endpoints*.
 :::
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Critical ideals of block bases
 :label: thm-block-critical-ideals
 
 Let $\widehat{a}$ be a block basis of $X$ as in {prf:ref}`def-block-basis`, with critical
@@ -841,8 +796,6 @@ $A(x,\varepsilon)=\{(k,r):\|R_{k,r}x_k\|\geq\varepsilon\}$. Moreover:
 4. in the cases (2) and (3), $\mathcal{C}=\mathcal{G}_d(\widehat{a})$ and $\mathcal{C}$ is a
    P-ideal, which is $\boldsymbol{\Sigma}^0_2$ in case (2) and $\boldsymbol{\Pi}^0_3$ in
    case (3); in particular it is an analytic P-ideal.
-
-See Theorem 3.5 of {cite}`LupiniCriticalIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -901,11 +854,10 @@ $\max_i\|R_{k,r}v_i\|\geq1$ for every $r\in B$, with $\inf\varnothing=\infty$; s
 $c_{m,k}(\varnothing)=0$, and $c_{m,k}(B)=\infty$ if $d_k\in B$. Put
 $\theta_{m,k}(B)=\min\{1,c_{m,k}(B)\}$ and let $\mathcal{C}_m$ be
 $\{A\subseteq\Lambda:\sum_k\theta_{m,k}(A_k)<\infty\}$ in the $\ell^p$ case and
-$\{A\subseteq\Lambda:\theta_{m,k}(A_k)\to0\}$ in the $c_0$ case
-(Proposition 3.6 of {cite}`LupiniCriticalIdeals2026`).
+$\{A\subseteq\Lambda:\theta_{m,k}(A_k)\to0\}$ in the $c_0$ case.
 :::
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} Global and local covering
 :label: lem-global-local-covering
 
 For a block basis $\widehat{a}$ of $X$, $m\geq1$ and $A\subseteq\Lambda$, the following are
@@ -917,7 +869,7 @@ equivalent:
 3. $A\in\mathcal{G}_m(\widehat{a})$.
 
 In particular $\mathcal{C}_m=\mathcal{G}_m(\widehat{a})$, and the critical ideal is
-$\bigcup_m\mathcal{C}_m$ (Lemma 3.8 of {cite}`LupiniCriticalIdeals2026`).
+$\bigcup_m\mathcal{C}_m$.
 :::
 
 :::{prf:proof}
@@ -940,14 +892,13 @@ The last assertion follows from {prf:ref}`lem-global-width-levels`(3), the criti
 the error ideal of the remainders ({prf:ref}`thm-block-critical-ideals`).
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} P-property of block bases
 :label: prop-block-witness-criterion
 
 Let $\widehat{a}$ be a block basis with critical ideal $\mathcal{C}$, where the dimensions $d_k$
 need not be bounded. Then $\mathcal{C}=\bigcup_m\mathcal{C}_m$, and $\mathcal{C}$ is a P-ideal if
 and only if $\mathcal{C}=\mathcal{C}_m$ for some $m$. In the $c_0$ case every $\mathcal{C}_m$ is
-$\boldsymbol{\Pi}^0_3$, and $\mathcal{C}$ is $\boldsymbol{\Sigma}^0_4$
-(Proposition 3.6 of {cite}`LupiniCriticalIdeals2026`).
+$\boldsymbol{\Pi}^0_3$, and $\mathcal{C}$ is $\boldsymbol{\Sigma}^0_4$.
 :::
 
 :::{prf:proof}
@@ -961,7 +912,7 @@ $\mathcal{C}=\bigcup_m\mathcal{C}_m$ is $\boldsymbol{\Sigma}^0_4$
 ({prf:ref}`prop-hierarchy-closure`).
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Stabilisation of the width levels
 :label: prop-width-stabilization
 
 Let $\widehat{a}$ be a block basis in $(\bigoplus_kE_k)_{\ell^p}$ with critical ideal
@@ -974,8 +925,7 @@ $$
 $$
 
 for all $k$ and all $B\subseteq\{1,\dots,d_k\}$. If $d=\sup_kd_k<\infty$, then
-$\mathcal{C}=\mathcal{C}_d$, so the condition holds with $m=d$
-(Remark 3.7 of {cite}`LupiniCriticalIdeals2026`).
+$\mathcal{C}=\mathcal{C}_d$, so the condition holds with $m=d$.
 :::
 
 :::{prf:proof}
@@ -1004,7 +954,7 @@ contradiction. If $d<\infty$, {prf:ref}`thm-block-critical-ideals`(4) and
 {prf:ref}`lem-global-local-covering` give $\mathcal{C}=\mathcal{G}_d(\widehat{a})=\mathcal{C}_d$.
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Calculus of covering widths
 :label: prop-width-calculus
 
 Let $\widehat{a}$ be a block basis in $X=(\bigoplus_kE_k)_{\ell^p}$ or
@@ -1032,8 +982,6 @@ $X=(\bigoplus_kE_k)_{c_0}$, with critical ideal $\mathcal{C}$.
    $r<\infty$, that of $\widehat{a}^{\mathbb{C}}$ is $\lceil r/2\rceil$, and they are infinite
    together. In particular $\mathcal{C}_2\neq\mathcal{C}_3$ if and only if
    $\mathcal{C}_1^{\mathbb{C}}\neq\mathcal{C}_2^{\mathbb{C}}$.
-
-See Proposition 3.10 of {cite}`LupiniCriticalIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -1070,7 +1018,7 @@ $\mathcal{C}_2=\mathcal{C}_4$ if and only if $\mathcal{C}_2=\mathcal{C}_3$, by (
 monotonicity.
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Comparison of two width levels
 :label: prop-quantitative-width-gap
 
 Let $\widehat{a}$ be a block basis and $1\leq m<l$.
@@ -1081,8 +1029,6 @@ Let $\widehat{a}$ be a block basis and $1\leq m<l$.
 2. In the $\ell^p$ case, put
    $e_k(C)=\max_{B\subseteq\{1,\dots,d_k\}}(\theta_{m,k}(B)-C\theta_{l,k}(B))^+$. Then
    $\mathcal{C}_m=\mathcal{C}_l$ if and only if $\sum_ke_k(C)<\infty$ for some integer $C\geq1$.
-
-See Proposition 3.11 of {cite}`LupiniCriticalIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -1107,26 +1053,23 @@ $\sum_k\theta_{l,k}<\infty$ and $\sum_k\theta_{m,k}=\infty$.
 (sec-isb-weaker-hypotheses)=
 ## Weaker approximation hypotheses
 
-Kwela and Swaczyna ask whether a sequence in $c_0$ or $\ell^p$ along which every vector has a
-unique coordinatewise expansion must be an $\mathcal{I}$-Schauder basis for some ideal
-(Question 11.1 of {cite}`KwelaSwaczyna2025`). Read with the coefficient $\alpha_n$ inside the sum over
-$n$, as in {prf:ref}`def-coordinatewise-expansion`, the question is answered in the negative
-by {prf:ref}`prop-coordinatewise-not-ideal-basis` and {prf:ref}`prop-dense-l1-no-ideal-basis`
-(Section 15 of {cite}`LupiniCriticalIdeals2026`). The second is an explicit system in $\ell^1$ with
-dense span; that such systems exist is implicit in the non-strong Markushevich bases of Plichko and
-Razenkov ({prf:ref}`thm-non-strong-m-bases`), whose construction can be carried out with
-finitely supported vectors (Section 1.8 and Remark 15.3 of {cite}`LupiniCriticalIdeals2026`).
+A sequence in $c_0$ or $\ell^p$ along which every vector has a unique coordinatewise expansion,
+as in {prf:ref}`def-coordinatewise-expansion`, need not be an $\mathcal{I}$-Schauder basis for
+any proper ideal $\mathcal{I}$, as is shown by {prf:ref}`prop-coordinatewise-not-ideal-basis`
+and {prf:ref}`prop-dense-l1-no-ideal-basis`. The second is an explicit system in $\ell^1$ with
+dense span. Further systems with dense span that are not ideal Schauder bases are the
+Markushevich bases that are not strong ({prf:ref}`thm-non-strong-m-bases` and
+{prf:ref}`prop-ideal-basis-strong-m-basis`).
 
 :::{prf:definition} Coordinatewise expansions
 :label: def-coordinatewise-expansion
 
 Let $(a_n)$ be a sequence of scalar sequences $a_n=((a_n)_k)_{k\geq1}$ such that for each $k$ only
 finitely many $n$ have $(a_n)_k\neq0$. A *coordinatewise expansion* of a scalar sequence $x$
-along $(a_n)$ is a scalar sequence $(\alpha_n)$ with $x_k=\sum_n\alpha_n(a_n)_k$ for every $k$
-(Section 15 of {cite}`LupiniCriticalIdeals2026`).
+along $(a_n)$ is a scalar sequence $(\alpha_n)$ with $x_k=\sum_n\alpha_n(a_n)_k$ for every $k$.
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Coordinatewise expansions that do not converge
 :label: prop-coordinatewise-not-ideal-basis
 
 Let $X=c_0$ or $X=\ell^p$ with $1\leq p<\infty$, with unit vectors $e_n$, and let
@@ -1135,7 +1078,7 @@ $\alpha_n=a_n^*(x)=\sum_{j\leq n}(-1)^{n-j}x_j$; the $a_n^*$ are continuous and
 $(a_n,a_n^*)$ is biorthogonal. For no proper ideal $\mathcal{I}$ and no scalars $\beta_n$ do the
 sums $\sum_{n\leq N}\beta_na_n$ $\mathcal{I}$-converge to $e_1$; so the critical ideal of
 $(a_n,a_n^*)$ is $\mathcal{P}(\mathbb{N})$. The span of the $a_n$ is dense in $c_0$ and in
-$\ell^p$ for $1<p<\infty$, but not in $\ell^1$ (Proposition 15.1 of {cite}`LupiniCriticalIdeals2026`).
+$\ell^p$ for $1<p<\infty$, but not in $\ell^1$.
 :::
 
 :::{prf:proof}
@@ -1155,7 +1098,7 @@ and the span is dense by {prf:ref}`cor-density-criterion`. In $\ell^1$ the nonze
 functional given by $((-1)^n)\in\ell^\infty$ vanishes on every $a_n$.
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} A system in $\ell^1$ with dense span
 :label: prop-dense-l1-no-ideal-basis
 
 In $\ell^1$ put $\delta_k=2^{-k}$, $v_1=e_1$, $v_{2k}=\delta_ke_{2k}-e_{2k+1}$ and
@@ -1170,7 +1113,7 @@ $$
 The $a_n$ are finitely supported, their span is dense, the $a_n^*$ are continuous and
 $(a_n,a_n^*)$ is biorthogonal; but for no proper ideal $\mathcal{I}$ and no scalars $\beta_n$ do
 the sums $\sum_{n\leq N}\beta_na_n$ $\mathcal{I}$-converge to $e_1$, so the critical ideal is
-$\mathcal{P}(\mathbb{N})$ (Proposition 15.2 of {cite}`LupiniCriticalIdeals2026`).
+$\mathcal{P}(\mathbb{N})$.
 :::
 
 :::{prf:proof}
@@ -1199,26 +1142,25 @@ hence $\beta_n=1$ for all $n$, contradicting the estimate.
 A biorthogonal system $(a_n,a_n^*)$ with continuous coordinates in a Banach space $X$ is a
 *Markushevich basis* if the span of the $a_n$ is dense and the $a_n^*$ are total, that is,
 $x=0$ whenever $a_n^*(x)=0$ for every $n$. It is *strong* if
-$x\in\overline{\operatorname{span}}\{a_n:a_n^*(x)\neq0\}$ for every $x\in X$
-(p. 228 of {cite}`PlichkoRazenkov1996`; Remark 15.3 of {cite}`LupiniCriticalIdeals2026`).
+$x\in\overline{\operatorname{span}}\{a_n:a_n^*(x)\neq0\}$ for every $x\in X$.
 :::
 
-:::{prf:theorem} Plichko–Razenkov
+:::{prf:theorem} Markushevich bases that are not strong
 :label: thm-non-strong-m-bases
 
 Let $H$ be a Banach space whose norm comes from an inner product, and let $X$ be a separable
 Banach space that is a dense linear subspace of $H$, different from $H$, with
 $\|x\|_H\leq C\|x\|_X$ for all $x\in X$ and some constant $C$. Then $X$ has a Markushevich basis
-$(a_n,a_n^*)$ that is not strong and whose vectors $a_n$ are pairwise orthogonal in $H$
-(Proposition 1 of {cite}`PlichkoRazenkov1996`).
+$(a_n,a_n^*)$ that is not strong and whose vectors $a_n$ are pairwise orthogonal in $H$. This
+theorem is given here without proof.
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Ideal Schauder bases are strong Markushevich bases
 :label: prop-ideal-basis-strong-m-basis
 
 Every ideal Schauder basis with continuous coordinates is a strong Markushevich basis. The system
 of {prf:ref}`prop-dense-l1-no-ideal-basis` is a Markushevich basis of $\ell^1$ that is not
-strong (Remark 15.3 of {cite}`LupiniCriticalIdeals2026`); compare {prf:ref}`thm-non-strong-m-bases`,
+strong; compare {prf:ref}`thm-non-strong-m-bases`,
 which applies to $\ell^1\subseteq\ell^2$.
 :::
 
@@ -1237,7 +1179,7 @@ $f(e_{2k})=0$. Then $f(a_{2k+1})=(-1)^k+(-1)^{k+1}=0$ for $k\geq0$, while $f(x)=
 in the closed span of $\{a_n:a_n^*(x)\neq0\}=\{a_{2k+1}:k\geq0\}$.
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} An error ideal that is not a P-ideal
 :label: prop-non-p-operator-errors
 
 Fix a bijection $s\mapsto(j_s,k_s)$ of $\mathbb{N}$ onto $\mathbb{N}\times\mathbb{N}$, and let $H$
@@ -1247,7 +1189,7 @@ $\langle x,y\rangle=\sum_{j,k}\langle x_{j,k},y_{j,k}\rangle$. Put $r_k=2^k$ and
 $r_k^{-2}$-nets $V_{j,k}$ in the unit sphere of $\ell_2^j$. Let $(L_n)$ enumerate the functionals
 $L_{j,k,v}(x)=r_k\langle v,x_{j,k}\rangle$, $v\in V_{j,k}$, block by block in the order of $s$.
 Then $(L_n)$ is eventually null on a dense subspace, and $\mathcal{E}(L)$ is proper and
-$\boldsymbol{\Sigma}^0_2$ but not a P-ideal (Proposition 15.5 of {cite}`LupiniCriticalIdeals2026`).
+$\boldsymbol{\Sigma}^0_2$ but not a P-ideal.
 :::
 
 :::{prf:proof}
@@ -1269,14 +1211,14 @@ closed unit ball of $H$ carries a compact topology for which every $L_n$ is cont
 $\boldsymbol{\Sigma}^0_2$.
 :::
 
-:::{prf:corollary} Lupini
+:::{prf:corollary} Increasing projections and P-ideals
 :label: cor-non-p-increasing-projections
 
 There are finite-rank projections $S_n$ on a separable real Banach space whose norm comes from an
 inner product, with increasing ranges whose union is dense, such that each vector of a dense subspace is
 fixed by all sufficiently late $S_n$, and $S_mS_n=S_n$ for $m\geq n$, but the error ideal of the
 operators $I-S_n$ is proper and $\boldsymbol{\Sigma}^0_2$ and not a P-ideal; moreover
-$S_mS_n\neq S_nS_m$ for some $m<n$ (Corollary 15.6 of {cite}`LupiniCriticalIdeals2026`).
+$S_mS_n\neq S_nS_m$ for some $m<n$.
 :::
 
 :::{prf:proof}
@@ -1298,3 +1240,61 @@ An $r_k^{-2}$-net of a unit sphere has at least two points, since antipodal poin
 $2$. If $m<n$ index two different functionals of the same block, then $P_m=P_n$, so $S_nS_m=S_m$
 while $S_mS_n=S_n$; and $S_m\neq S_n$ because $L_m\neq L_n$.
 :::
+
+% history
+
+Systems in which a vector is determined by its coordinates, without a convergent expansion, are
+older than filter bases. In 1943 Markushevich introduced Markushevich bases under the name of
+bases in the wide sense, and showed that every separable Banach space has one
+{cite:p}`Markushevich1943`. Ruckle introduced the strong ones in 1970 {cite:p}`Ruckle1970`, and
+Johnson found that every separable Banach space also has a Markushevich basis that is not strong
+(Section 1.5 and Proposition 1.34 of {cite}`HajekMontesinosVanderwerffZizler2008`).
+{prf:ref}`thm-non-strong-m-bases` was proved by Plichko and Razenkov in 1996, in connection with
+a problem of Mazur in the Scottish Book (Proposition 1 of {cite}`PlichkoRazenkov1996`).
+
+Bases with respect to a filter grew out of statistical convergence, the convergence along the
+sets of density one. Connor, Ganichev and Kadets described in 2000 a basis of $\ell^2$ in this
+sense that is not a Schauder basis (Example 1 of {cite}`ConnorGanichevKadets2000`), and a year
+later Ganichev and Kadets defined bases with respect to an arbitrary filter
+{cite:p}`GanichevKadets2001`. Kadets asked whether the coordinate functionals are always
+continuous, a question that is open in general (Question 1 of
+{cite}`DeRancourtKaniaSwaczyna2023`). Kochanek proved in 2012 that they are if the filter has a
+countable base {cite:p}`Kochanek2012`, and Kania and Swaczyna in 2021 that they are if it is
+projective, assuming a supercompact cardinal {cite:p}`KaniaSwaczyna2021`.
+{prf:ref}`thm-analytic-ideal-continuity`, without such an assumption, is due to de Rancourt,
+Kania and Swaczyna (Theorem A of {cite}`DeRancourtKaniaSwaczyna2023`). The proof of
+{prf:ref}`lem-critical-ideal-analytic` follows the one of their Theorem B, and
+{prf:ref}`prop-bounded-partial-sums-classical` is one of their closing remarks (Section 4 of
+{cite}`DeRancourtKaniaSwaczyna2023`).
+
+Avilés, Rosendal, Taylor and Tradacete defined compatible filters, for real spaces, and proved
+that the coordinates are continuous if and only if the smallest compatible filter is analytic,
+if and only if some compatible filter is Borel (Theorem 1.18 and Lemma 3.1 of
+{cite}`AvilesRosendalTaylorTradacete2026`). They also noted that a finite-dimensional
+decomposition gives a filter basis, so that a space of Szarek {cite:p}`Szarek1987` has a filter
+basis but no Schauder basis (Example 1.14 of {cite}`AvilesRosendalTaylorTradacete2026`). Kwela
+and Swaczyna, whose paper appeared in 2025, introduced the critical ideal (Section 2.2 of
+{cite}`KwelaSwaczyna2025`), and proved that a Banach space has a basis with respect to an ideal
+that is not tall if and only if it has a finite-dimensional decomposition (Theorem 9.5 of
+{cite}`KwelaSwaczyna2025`); {prf:ref}`prop-nontall-fdd` is a form of this. They also observed
+that the critical ideal is $\boldsymbol{\Sigma}^0_2$ for a class of bases of $\ell^p$ close to
+the unit vector basis (Remark 6.6 of {cite}`KwelaSwaczyna2025`).
+
+The results on Borel classes, covering widths and block bases are due to Lupini and come from a
+preprint of 2026, posted on Zenodo, which has not been refereed
+{cite:p}`LupiniCriticalIdeals2026`. Some of them are stated here for sequences of operators,
+where the preprint treats bases. Two answer questions of Kwela and Swaczyna in the negative. One
+question was whether a critical ideal can be analytic without being Borel (Question 11.4 of
+{cite}`KwelaSwaczyna2025`), which is settled by {prf:ref}`cor-analytic-critical-borel`. The
+other was whether a sequence in $c_0$ or $\ell^p$ along which every vector has a unique
+coordinatewise expansion is a basis with respect to some ideal (Question 11.1 of
+{cite}`KwelaSwaczyna2025`). When the coefficient is read with the index of the sum, it is
+settled by {prf:ref}`prop-coordinatewise-not-ideal-basis` and
+{prf:ref}`prop-dense-l1-no-ideal-basis`. That such systems with dense span exist in $\ell^1$ was
+implicit in the work of Plichko and Razenkov, whose construction can be carried out with
+finitely supported vectors (Section 1.8 and Remark 15.3 of {cite}`LupiniCriticalIdeals2026`).
+
+Kwela and Swaczyna make the functionals part of the data and, in the version of their paper
+followed here, define a basis by the convergence of the partial sums alone (Section 2.1 of
+{cite}`KwelaSwaczyna2025`); the journal version adds the uniqueness of the coefficients. Their
+ideals live on $\{0,1,2,\dots\}$ and may be the whole power set.

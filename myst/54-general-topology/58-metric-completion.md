@@ -13,8 +13,10 @@ treated in the section on them ({prf:ref}`def-cauchy-nets`).
 
 Let $X$ and $Z$ be pseudometric spaces, $\iota\colon X\to Z$ an isometric map with dense image, $Y$ a complete metric space and $f\colon X\to Y$ a uniformly continuous map.
 
-1. There is exactly one continuous map $g\colon Z\to Y$ with $g(\iota(x))=f(x)$ for all $x\in X$, and it is uniformly continuous. For the inclusion of a dense subset of a metric space this is Theorem 4.3.17 of {cite}`Engelking1989`.
-1. If $(x_n)$ is a sequence in $X$ such that $(\iota(x_n))$ converges to $z\in Z$, then $(f(x_n))$ converges to $g(z)$.
+1. There is exactly one continuous map $g\colon Z\to Y$ with $g(\iota(x))=f(x)$ for all $x\in X$,
+   and it is uniformly continuous.
+1. If $(x_n)$ is a sequence in $X$ such that $(\iota(x_n))$ converges to $z\in Z$, then $(f(x_n))$
+   converges to $g(z)$.
 
 :::
 
@@ -34,7 +36,7 @@ that $g$ is uniformly continuous.
 :::{prf:definition} Completion
 :label: def-metric-completion
 
-Let $X$ be a pseudometric space. A *completion* of $X$ is a complete metric space $\widehat{X}$ with an isometric map $\iota\colon X\to\widehat{X}$ whose image is dense in $\widehat{X}$ (Section 4.3, p. 273 of {cite}`Engelking1989`).
+Let $X$ be a pseudometric space. A *completion* of $X$ is a complete metric space $\widehat{X}$ with an isometric map $\iota\colon X\to\widehat{X}$ whose image is dense in $\widehat{X}$.
 :::
 
 If $X$ is a metric space, $\iota$ is injective, and one often identifies $X$ with its image, a dense subspace of $\widehat{X}$.
@@ -56,7 +58,7 @@ are preserved.
 :label: thm-metric-completion
 
 Every pseudometric space $X$ has a completion. If $\iota\colon X\to\widehat{X}$ and $\kappa\colon X\to\widetilde{X}$ are completions of $X$, there is exactly one continuous map $\varphi\colon\widehat{X}\to\widetilde{X}$ with
-$\varphi\circ\iota=\kappa$, and $\varphi$ is an isometry. For metric spaces this is Theorem 4.3.19 of {cite}`Engelking1989`, and the existence is due to Hausdorff (pp. 315–316 of {cite}`Hausdorff1914`).
+$\varphi\circ\iota=\kappa$, and $\varphi$ is an isometry.
 :::
 
 :::{prf:proof}
@@ -76,10 +78,12 @@ $\psi\circ\varphi=\mathrm{id}$ and $\varphi\circ\psi=\mathrm{id}$. So $\varphi$ 
 
 Let $\iota_X\colon X\to\widehat{X}$, $\iota_Y\colon Y\to\widehat{Y}$ and $\iota_Z\colon Z\to\widehat{Z}$ be completions of pseudometric spaces, and let $f\colon X\to Y$ and $g\colon Y\to Z$ be uniformly continuous maps.
 
-1. There is exactly one continuous map $\widehat{f}\colon\widehat{X}\to\widehat{Y}$ with $\widehat{f}\circ\iota_X=\iota_Y\circ f$, and it is uniformly continuous.
-1. We have $\widehat{g\circ f}=\widehat{g}\circ\widehat{f}$ and $\widehat{\mathrm{id}_X}=\mathrm{id}_{\widehat{X}}$.
-1. If $f$ is $K$-Lipschitz, then $\widehat{f}$ is $K$-Lipschitz. If $f$ is isometric, then $\widehat{f}$ is isometric. If $f$ is an isometry, then $\widehat{f}$ is an isometry; for dense subsets of complete metric spaces this is
-   Corollary 4.3.18 of {cite}`Engelking1989`.
+1. There is exactly one continuous map $\widehat{f}\colon\widehat{X}\to\widehat{Y}$ with
+   $\widehat{f}\circ\iota_X=\iota_Y\circ f$, and it is uniformly continuous.
+1. We have $\widehat{g\circ f}=\widehat{g}\circ\widehat{f}$ and
+   $\widehat{\mathrm{id}_X}=\mathrm{id}_{\widehat{X}}$.
+1. If $f$ is $K$-Lipschitz, then $\widehat{f}$ is $K$-Lipschitz. If $f$ is isometric, then
+   $\widehat{f}$ is isometric. If $f$ is an isometry, then $\widehat{f}$ is an isometry.
 
 :::
 
@@ -115,10 +119,12 @@ $\iota(X)$.
 
 Let $\iota\colon X\to\widehat{X}$ be a completion of a pseudometric space $X$.
 
-1. If $Z$ is a complete metric space and $A\subseteq Z$, the closure $\overline{A}$ with the inclusion $A\to\overline{A}$ is a completion of $A$.
-1. The space $\widehat{X}$ is separable if and only if $X$ is separable. This is contained in Theorem 4.3.19 of {cite}`Engelking1989`.
-1. The space $\widehat{X}$ is compact if and only if $X$ is totally bounded (Corollary 4.3.30 of {cite}`Engelking1989`).
-1. We have $\operatorname{diam}(\widehat{X})=\operatorname{diam}(X)$. If $X$ is connected, then $\widehat{X}$ is connected.
+1. If $Z$ is a complete metric space and $A\subseteq Z$, the closure $\overline{A}$ with the
+   inclusion $A\to\overline{A}$ is a completion of $A$.
+1. The space $\widehat{X}$ is separable if and only if $X$ is separable.
+1. The space $\widehat{X}$ is compact if and only if $X$ is totally bounded.
+1. We have $\operatorname{diam}(\widehat{X})=\operatorname{diam}(X)$. If $X$ is connected, then
+   $\widehat{X}$ is connected.
 
 :::
 
@@ -137,16 +143,40 @@ $\widehat{X}$ ({prf:ref}`prop-totally-bounded-sets`). As $\widehat{X}$ is comple
 :::{prf:example}
 :label: ex-metric-completions
 
-1. The set $\mathbb{Q}$ is dense in the complete metric space $\mathbb{R}$. So $\mathbb{R}$ is a completion of $\mathbb{Q}$ with the metric $|x-y|$. Hausdorff's construction of the completion follows the construction
-   of the real numbers from Cauchy sequences of rational numbers by Cantor and Méray (p. 315 of {cite}`Hausdorff1914`). For the same reason $[0,1]$ is a completion of $(0,1)$.
-1. The spaces $(0,1)$ and $\mathbb{R}$ are homeomorphic, but their completions $[0,1]$ and $\mathbb{R}$ are not. So the topology of the completion depends on the metric.
-1. If $X$ is the set $\{\frac1n:n\ge1\}$ with the metric $|x-y|$, then $X\cup\{0\}$ is a completion of $X$. With the discrete metric the same set is complete.
+1. The set $\mathbb{Q}$ is dense in the complete metric space $\mathbb{R}$. So $\mathbb{R}$ is a
+   completion of $\mathbb{Q}$ with the metric $|x-y|$. For the same reason $[0,1]$ is a completion
+   of $(0,1)$.
+1. The spaces $(0,1)$ and $\mathbb{R}$ are homeomorphic, but their completions $[0,1]$ and
+   $\mathbb{R}$ are not. So the topology of the completion depends on the metric.
+1. If $X$ is the set $\{\frac1n:n\ge1\}$ with the metric $|x-y|$, then $X\cup\{0\}$ is a
+   completion of $X$. With the discrete metric the same set is complete.
 
 :::
 
 :::{prf:proof}
 (1) and (3) follow from {prf:ref}`prop-completion-properties`(1), because $\mathbb{R}$ is complete. In (2) the space $[0,1]$ is compact and $\mathbb{R}$ is not ({prf:ref}`thm-heine-borel`).
 :::
+
+% history
+
+Cantor and Méray constructed the real numbers from sequences of rational numbers that satisfy
+the condition of Cauchy. In 1914 Hausdorff applied their method to an arbitrary metric space,
+and so obtained a complete metric space that contains it as a dense subset (Chapter VIII, §6,
+pp. 315–316 of {cite}`Hausdorff1914`). That this space is unique was noted in Hausdorff's book
+of 1927 ({cite}`Hausdorff1927`; notes to Section 4.3 of {cite}`Engelking1989`). Weil extended
+the theory to uniform spaces in 1937 {cite:p}`Weil1937`.
+
+The proof of {prf:ref}`thm-metric-completion` does not use classes of Cauchy sequences. It takes
+the closure of the space in a space of bounded functions, by the embedding of
+{prf:ref}`thm-kuratowski-embedding`, which goes back to a paper of Kuratowski of 1935
+{cite:p}`Kuratowski1935`.
+
+The statements follow Engelking, who proves them for metric spaces and for the inclusions of
+dense subsets (Section 4.3 of {cite}`Engelking1989`): the extension of uniformly continuous maps
+is Theorem 4.3.17 there, the extension of isometries Corollary 4.3.18, the existence and
+uniqueness of the completion Theorem 4.3.19, and the compactness of the completion of a totally
+bounded space Corollary 4.3.30. The completion of a pseudometric space, in which points at
+distance zero are identified, is arranged as in Mathlib.
 
 % formalisation-note
 
