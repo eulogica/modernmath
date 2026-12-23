@@ -3598,8 +3598,8 @@ The successor additive classes and the difference classes at limit levels are re
 There is a single Banach space whose images in every infinite-dimensional separable Banach
 space under injective operators
 have unbounded Borel complexity:
-for every separable nonquasireflexive Banach space $X$, every separable Banach
-space $Y$ and every $\alpha<\omega_1$ there is a compact injective dense
+for every separable nonquasireflexive Banach space $X$, every infinite-dimensional
+separable Banach space $Y$ and every $\alpha<\omega_1$ there is a compact injective dense
 operator $T\colon X\to Y$ with
 $T(X)\in\boldsymbol{\Pi}^0_{1+\alpha+2}(Y)\setminus\boldsymbol{\Pi}^0_{1+\alpha+1}(Y)$. This
 is given here without proof; for the domain $\ell^1$ see

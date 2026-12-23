@@ -1112,8 +1112,10 @@ $E=\ell^1\oplus\ell^2$ the subspace it supplies may be reflexive,
 as explained in {prf:ref}`rem-wsd-silber-remaining-case`.
 Corollaries {prf:ref}`cor-wsd-silber-limit` and
 {prf:ref}`cor-wsd-silber-hilbert-sum` give two families of positive
-limit examples.  The fixed-$\ell^1$ additive realisations use
-different geometric properties.
+limit examples. By {prf:ref}`cor-wsd-schur-no-dense-derivative`, no such example
+has the predual $\ell^1$. The operators of {prf:ref}`thm-toi-all-additive-universal`,
+which are defined on $\ell^1$ and whose ranges realise every additive class
+$\boldsymbol\Sigma^0_{1+\alpha+1}$, are therefore constructed in a different way.
 
 :::{prf:lemma} Thickening a subspace
 :label: lem-wsd-derived-tube

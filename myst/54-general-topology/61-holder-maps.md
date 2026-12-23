@@ -150,7 +150,8 @@ That an $r$-Hölder map with $r\le1$ is a Lipschitz map for the $r$-th power of 
 ({prf:ref}`prop-snowflake`) makes the theory of Lipschitz maps available for Hölder maps. Kalton
 studied the spaces of Lipschitz and of Hölder functions in this way in 2004, and mentions the
 name snowflaking for the change of the metric (pp. 172 and 180 of {cite}`Kalton2004`). The
-extension of real Hölder functions from a subset is contained in a lemma in the book of
+extension of real Hölder functions from a subset of a metric space is due to McShane, in 1934
+(Corollary 1 to Theorem 2 of {cite}`McShane1934`). It is contained in a lemma in the book of
 Benyamini and Lindenstrauss (Lemma 1.1(ii) of {cite}`BenyaminiLindenstrauss2000`), from which
 the definition is also taken (Chapter 1, Section 1, p. 11 of
 {cite}`BenyaminiLindenstrauss2000`). The statements on exponents and on the Hölder seminorm are

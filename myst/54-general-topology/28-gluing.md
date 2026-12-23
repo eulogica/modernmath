@@ -288,10 +288,10 @@ Bourbaki (Chapter I, §2, no. 5, Proposition 9 of {cite}`Bourbaki1989`).
 The coherent topologies were known at first as weak topologies. J. H. C. Whitehead required the
 topology of a CW complex to be coherent with the closed cells in 1949 {cite:p}`Whitehead1949`.
 In 1950 Gale studied the spaces whose topology is coherent with the compact subsets, an idea
-ascribed there to Hurewicz {cite:p}`Gale1950` (notes to Section 3.3 of {cite}`Engelking1989`).
-Morita {cite:p}`Morita1953` considered spaces with the weak topology with respect to a closed
-covering, and Cohen {cite:p}`Cohen1954` the topologies determined by a given family of
-subspaces.
+ascribed there to Hurewicz (p. 303 of {cite}`Gale1950`; notes to Section 3.3 of
+{cite}`Engelking1989`). Morita {cite:p}`Morita1953` considered spaces with the weak topology
+with respect to a closed covering, and Cohen {cite:p}`Cohen1954` the topologies determined by a
+given family of subspaces.
 
 The text takes coherent topologies from a problem in Willard's book, which contains the
 criterion (b) of {prf:ref}`prop-coherent-criteria` (Problem 9M of {cite}`Willard1970`), and the

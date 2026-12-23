@@ -24,7 +24,8 @@ $i_X\colon X\to\beta X$ sends $x$ to the image $q_X(\pi_X(x))$ of the principal 
 \uses{def:stone-cech-compactification, def:compact-space, def:hausdorff-space, def:continuous-map, def:dense, def:homeomorphism}
 \source{\cite[Example~4.6.12]{Riehl2016}; \cite[Theorem~3.6.1]{Engelking1989};
   \cite[Theorem~19.5 and Corollary~19.10]{Willard1970};
-  \cite[Chapter~5, Theorem~24]{Kelley1975}; \cite[Chapter~II, pp.~831--832]{Cech1937}}
+  \cite[Chapter~5, Theorem~24]{Kelley1975}; \cite[Chapter~II, pp.~831--832]{Cech1937};
+  \cite[Theorems~79 and~88]{Stone1937}}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item The space $\beta X$ is a compact Hausdorff space, and $i_X$ is continuous with dense image.
@@ -71,7 +72,8 @@ continuous map with $h\circ i_X=j$.
 
 \begin{theorem}[Embedding in the Stone--Čech compactification]\label{thm:stone-cech-embedding}
 \uses{def:stone-cech-compactification, def:completely-regular, def:embedding, def:dense-embedding, def:compact-space, def:hausdorff-space}
-\source{\cite[Chapter~II, p.~831]{Cech1937}; \cite[Theorem~3.2.6]{Engelking1989}}
+\source{\cite[Satz~II, p.~545]{Tychonoff1930}; \cite[Chapter~II, p.~831]{Cech1937};
+  \cite[Theorem~3.2.6]{Engelking1989}}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item The space $X$ is completely regular if and only if $i_X$ is inducing.
@@ -142,14 +144,17 @@ $\operatorname{Ult}(X)$ (Proposition~\ref{prop:closed-conditions-dense}). So $q_
 \history
 
 Tychonoff proved in 1930 that the completely regular Hausdorff spaces are exactly the subspaces of
-compact Hausdorff spaces, by embedding such a space in a cube, a product of intervals
-\cite{Tychonoff1930}. The compactification $\beta X$ was introduced in 1937 in two papers. Čech
+compact Hausdorff spaces, by embedding such a space in a cube, a product of intervals \cite[Satz~II,
+p.~545]{Tychonoff1930}. The compactification $\beta X$ was introduced in 1937 in two papers. Čech
 embedded $X$ in the cube with one factor for every continuous function from $X$ to $[0,1]$, as in
 Proposition~\ref{prop:stone-cech-cube}, characterised the closure of $X$ by the extension of bounded
-continuous functions, and showed that the space is determined by this property
-\cite[Chapter~II, pp.~831--832]{Cech1937}. M. H. Stone obtained the same space from the ring of the
-bounded continuous functions on $X$, in a long paper that applies the theory of Boolean rings to
-topology \cite{Stone1937}.
+continuous functions, and showed that the space is determined by this property \cite[Chapter~II,
+pp.~831--832]{Cech1937}. M. H. Stone, in a long paper that applies the theory of Boolean rings to
+topology, obtained a compact space whose points correspond to the maximal ideals of the ring of the
+bounded continuous real functions on $X$, as a quotient of the space of the prime ideals of a
+Boolean ring of subsets of $X$ \cite[Theorem~78]{Stone1937}. Stone proved that every function of the
+ring extends to this space \cite[Theorem~79]{Stone1937}, and that the space maps continuously onto
+every other compactification of $X$ \cite[Theorem~88]{Stone1937}.
 
 Čech credited the proof of the existence of $\beta X$ to Tychonoff \cite[pp.~823 and~831]{Cech1937}.
 Herrlich and Strecker remark that this is too generous: Tychonoff kept the number of factors small,

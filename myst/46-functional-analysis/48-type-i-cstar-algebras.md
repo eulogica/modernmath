@@ -27,8 +27,7 @@ liminal closed ideal. The algebra $A$ is *bidual type I* if
 $\pi(A)''$ is a von Neumann algebra of type I for every representation $\pi$ of
 $A$; such algebras are often simply called of type I.
 The algebra $A$ is *antiliminal* if it has no nonzero abelian elements.
-The name GCR is also used for the postliminal algebras; {prf:ref}`thm-glimm-type-i` shows that this makes no
-difference for separable algebras.
+The name GCR is also used for the postliminal algebras, which makes no difference for separable algebras (see also {prf:ref}`thm-glimm-type-i`).
 :::
 
 :::{prf:theorem} Structure of liminal and postliminal algebras

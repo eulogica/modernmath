@@ -558,11 +558,13 @@ the condition that the homomorphism is open, and asked when the isomorphisms of
 1940 gives the homomorphism theorems without assumptions of countability {cite:p}`Weil1940`.
 
 The product topology on an arbitrary family of spaces, which {prf:ref}`prop-product-groups`
-uses, was defined by Tychonoff in 1930 {cite:p}`Tychonoff1930`. In 1935 Freudenthal defined the
-limit of a sequence of topological groups and continuous homomorphisms
-{cite:p}`Freudenthal1935`. The projective limits of arbitrary systems of groups are treated at
-length in Weil's book {cite:p}`Weil1940`. Around 1950 Nagao {cite:p}`Nagao1949` and Calabi
-{cite:p}`Calabi1951` studied the extensions of topological groups.
+uses, is due to Tychonoff, who defined it in 1930 for the powers of the unit interval (p. 546
+of {cite}`Tychonoff1930`) and in 1935 for all families of spaces (p. 772 of
+{cite}`Tychonoff1935Fixpunkt`). In 1935 Freudenthal defined the limit of a sequence of
+topological groups and continuous homomorphisms {cite:p}`Freudenthal1935`. The projective
+limits of arbitrary systems of groups are treated at length in Weil's book {cite:p}`Weil1940`.
+Around 1950 Nagao {cite:p}`Nagao1949` and Calabi {cite:p}`Calabi1951` studied the extensions of
+topological groups.
 
 The text follows the book of Außenhofer, Dikranjan and Giordano Bruno
 {cite:p}`AussenhoferDikranjanGiordanoBruno2022`, where {prf:ref}`thm-first-isomorphism-theorem`
