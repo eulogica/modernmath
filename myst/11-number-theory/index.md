@@ -32,8 +32,8 @@ area of combinatorics, and so is the [triangle removal lemma](#sec-triangle-remo
 
 The theorem on sums of residue classes modulo a prime number is due to Cauchy, who proved it in 1813, on the way to a simple
 proof of a theorem of Lagrange {cite:p}`Cauchy1813`. It is told on the page about the [Cauchy–Davenport theorem](#sec-cauchy-davenport-theorem) how it was
-found again. Schnirelmann introduced his density of a set of natural numbers in 1933, in a paper on additive properties of numbers
-{cite:p}`Schnirelmann1933`.
+found again. Schnirelmann introduced his density of a set of natural numbers in 1930 {cite:p}`Youschkevitch2008`. His paper on
+additive properties of numbers appeared in Russian in that year and in German in 1933 {cite:p}`Schnirelmann1933`.
 
 Erdős and Turán asked in 1936 how many of the numbers $1,\dots,n$ can be chosen without three terms of an arithmetic progression
 {cite:p}`ErdosTuran1936`. Salem and Spencer in 1942 {cite:p}`SalemSpencer1942` and Behrend in 1946 {cite:p}`Behrend1946` found large sets of
