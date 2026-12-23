@@ -7,7 +7,7 @@ description: "General topology, including topological spaces, filters, subspaces
 
 This area of [ModernMath](#sec-modernmath) is the area 54-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat topological spaces, limits
-and cluster points of filters, the comparison of topologies, subspaces, products, sums and quotient spaces,
+and cluster points of filters, the comparison of topologies, derived sets and discrete subsets, subspaces, products, sums and quotient spaces,
 gluing, continuous maps, homeomorphisms and open and closed maps, strict maps, local
 homeomorphisms, separated maps, extension by continuity, bases, the countability
 axioms and separable spaces, sequential spaces, Lindelöf spaces, the separation axioms,
@@ -17,11 +17,11 @@ paracompact spaces, partitions of unity, compactly generated spaces, the one-poi
 Stone–Čech compactifications, spaces of ultrafilters, connected spaces and
 connected components, totally disconnected and locally connected spaces, path-connected
 spaces, locally constant maps, zero-dimensional
-and extremally disconnected spaces, metric spaces, bounded sets, proper, complete and
+and extremally disconnected spaces, scattered spaces, metric spaces, bounded sets, proper, complete and
 compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, completions,
 thickenings, covering numbers, Hölder maps, the Hausdorff distance and the Vietoris
-topology, gluing of metric spaces, the Gromov–Hausdorff distance, Baire
-category and Baire spaces, spaces of sequences and trees, Polish spaces, the classification of compact metrizable spaces by Borel
+topology, gluing of metric spaces, the Gromov–Hausdorff distance, metrizable spaces, Baire
+category and Baire spaces, spaces of sequences and trees, Polish and completely metrizable spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
 in this area begin with J; items that already had a tag keep it.
@@ -33,9 +33,10 @@ with its sub-areas and subjects. *54Axx Generalities in topology* treats
 [topological spaces](#sec-topological-spaces): open and closed sets,
 neighbourhoods, interiors, closures, frontiers and dense sets;
 [limits and cluster points of filters](#sec-filter-convergence), with the
-description of closures by ultrafilters; and the
+description of closures by ultrafilters; the
 [comparison of topologies](#sec-comparison-of-topologies): generated topologies and
-the complete lattice of the topologies on a set. *54Bxx Basic constructions in
+the complete lattice of the topologies on a set; and
+[derived sets, discrete subsets and codiscrete sets](#sec-derived-sets). *54Bxx Basic constructions in
 general topology* treats [subspaces and embeddings](#sec-subspaces), with locally
 closed sets; [products and sums](#sec-products-and-sums);
 [quotient spaces and quotient maps](#sec-quotient-spaces), with open quotient maps;
@@ -92,22 +93,25 @@ Lipschitz functions; [isometries, dilations and similarities](#sec-isometries);
 [Hölder maps and snowflakes](#sec-holder-maps);
 [the Hausdorff distance of sets](#sec-hausdorff-distance);
 [gluings, sums and direct limits of metric spaces](#sec-gluing-metric-spaces);
-[the Gromov–Hausdorff distance](#sec-gromov-hausdorff); [Baire category](#sec-baire-category): $G_\delta$ sets,
+[the Gromov–Hausdorff distance](#sec-gromov-hausdorff);
+[metrizable spaces](#sec-metrizable-spaces), with Urysohn's metrisation theorem and the
+metrisation of uniformities; [Baire category](#sec-baire-category): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; [spaces of sequences and trees](#sec-sequence-spaces): the
 metric of first differences on products of discrete spaces, retractions onto
 their closed sets, metrics on countable products, and trees and their bodies;
 [Polish spaces](#sec-polish-spaces), with the Baire category
-theorem; and the
+theorem; [completely metrizable spaces](#sec-completely-metrizable-spaces); and the
 [classification of compact metrizable spaces](#sec-compact-metrizable-classification),
 where homeomorphism is a complete orbit equivalence relation. *54Fxx Special properties of
 topological spaces* treats [zero-dimensional spaces](#sec-zero-dimensional-spaces), with the
 partitions of compact ones into clopen sets. *54Gxx Peculiar topological spaces* treats
 [extremally disconnected spaces](#sec-extremally-disconnected-spaces), with Gleason's theorem
-on projective compact Hausdorff spaces. *54Hxx Connections of general topology with other structures,
+on projective compact Hausdorff spaces, and
+[scattered spaces with the Cantor–Bendixson derivatives](#sec-cantor-bendixson). *54Hxx Connections of general topology with other structures,
 applications* treats [perfect sets](#sec-perfect-sets), with the
 Cantor–Bendixson theorem, the embedding of the Cantor space into nonempty perfect
-complete metric spaces and the ternary Cantor set;
+complete metric spaces, the ternary Cantor set and the Hausdorff–Alexandroff theorem;
 [Baire category and automatic continuity](#sec-automatic-continuity) for
 Polish groups, with the open mapping theorem for Polish groups; the
 [topology of operator images](#sec-operator-image-topology): their absolute Borel
@@ -152,8 +156,11 @@ Section 27 of {cite}`Willard1970`,
 [](#sec-extremally-disconnected-spaces) follows {cite}`Gleason1958`.
 [](#sec-metric-spaces), [](#sec-bounded-sets-proper-spaces),
 [](#sec-complete-metric-spaces), [](#sec-compact-metric-spaces)
-and [](#sec-metric-completion) follow Chapter 4 of {cite}`Engelking1989`, and
+and [](#sec-metric-completion) follow Chapter 4 of {cite}`Engelking1989`, as do
+[](#sec-metrizable-spaces) and [](#sec-completely-metrizable-spaces), with Chapter 6 of
+{cite}`Kelley1975` for uniformities, and
 [](#sec-covering-numbers) follows §1 of {cite}`KolmogorovTikhomirov1959`.
+[](#sec-cantor-bendixson) follows Section 6.C of {cite}`Kechris1995`.
 [](#sec-vietoris-topology) follows {cite}`Michael1951`, and
 [](#sec-gromov-hausdorff) follows §6 of {cite}`Gromov1981` and Chapter I.5 of
 {cite}`BridsonHaefliger1999`.

@@ -45,14 +45,56 @@ The following spaces are Polish \cite[Section~3.A]{Kechris1995}, \cite[Example~1
 This is \cite[Proposition~3.3]{Kechris1995}.
 \end{proposition}
 
+\begin{proof}
+\uses{prop:completely-metrizable-permanence, prop:separable-pseudometrizable, prop:second-countable}
+By Proposition~\ref{prop:separable-pseudometrizable}(1) a metrizable space is
+separable if and only if it is second countable.
+(1) The completion is a complete metric space with a dense separable subspace, and so
+it is separable.
+(2) A closed subspace of a completely metrizable space is completely metrizable by
+Proposition~\ref{prop:completely-metrizable-permanence}(1), and subspaces of second
+countable spaces are second countable (Proposition~\ref{prop:second-countable}(3)).
+(3) Products and sums are completely metrizable by
+Proposition~\ref{prop:completely-metrizable-permanence}(2) and (3). A countable
+product of second countable spaces is second countable
+(Proposition~\ref{prop:second-countable}(3)), and in a sum of a sequence of separable
+spaces the union of countable dense subsets of the summands is dense.
+\end{proof}
+
 \begin{theorem}\label{thm:gdelta-polish}
-\uses{def:polish-space}
+\uses{def:polish-space, def:gdelta}
 If $X$ is metrizable and $Y\subseteq X$ is completely metrizable, then $Y$ is
 a $G_\delta$ subset of $X$. Conversely, if $X$ is completely metrizable and
 $Y\subseteq X$ is $G_\delta$, then $Y$ is completely metrizable. In
 particular, a subspace of a Polish space is Polish if and only if it is a
 $G_\delta$ subset \cite[Theorem~3.11]{Kechris1995}.
 \end{theorem}
+
+\begin{proof}
+\uses{prop:closed-gdelta, prop:gdelta-operations, lem:gdelta-closed-embedding, prop:completely-metrizable-permanence, prop:second-countable, prop:separable-pseudometrizable}
+Let $d$ be a compatible metric on $X$ and $e$ a compatible complete metric on $Y$.
+For $n\geq1$ let $W_n$ be the union of all open sets $U\subseteq X$ such that
+$e(y,y')\leq\frac1n$ for all $y,y'\in U\cap Y$. We show that
+$Y=\overline{Y}\cap\bigcap_{n\geq1}W_n$. If $y\in Y$, the ball of radius $\frac1{2n}$
+about $y$ for $e$ is open in $Y$, so it is $U\cap Y$ for some open set
+$U\subseteq X$, and $y\in U\subseteq W_n$. Conversely, let $x$ belong to the right
+side. For every $n\geq1$ there is an open set $U_n$ with $x\in U_n$ such that
+$e(y,y')\leq\frac1n$ for all $y,y'\in U_n\cap Y$. As $x\in\overline{Y}$, there is
+$y_n\in Y\cap U_1\cap\dots\cap U_n$ with $d(x,y_n)<\frac1n$. Then
+$e(y_m,y_n)\leq\frac1k$ for $m,n\geq k$, so $(y_n)$ is a Cauchy sequence for $e$ and
+converges to a point $y\in Y$. It also converges to $x$ in $X$, and so $x=y\in Y$. The
+closed set $\overline{Y}$ is a $G_\delta$ set (Proposition~\ref{prop:closed-gdelta}),
+and hence $Y$ is one (Proposition~\ref{prop:gdelta-operations}).
+
+Now let $X$ be completely metrizable and $Y$ the intersection of a sequence of open
+sets. By Lemma~\ref{lem:gdelta-closed-embedding} there is a closed embedding of $Y$
+into $X\times[0,\infty)^{\mathbb{N}}$, which is completely metrizable by
+Proposition~\ref{prop:completely-metrizable-permanence}(2). So $Y$ is completely
+metrizable by Proposition~\ref{prop:completely-metrizable-permanence}(1). The last
+claim follows, because subspaces of separable metrizable spaces are separable
+(Propositions~\ref{prop:separable-pseudometrizable}(1)
+and~\ref{prop:second-countable}(3)).
+\end{proof}
 
 \begin{theorem}\label{thm:hilbert-cube}
 \uses{thm:gdelta-polish, ex:polish-spaces}
@@ -61,6 +103,15 @@ cube $[0,1]^{\mathbb{N}}$. Hence the Polish spaces are, up to homeomorphism,
 exactly the $G_\delta$ subspaces of $[0,1]^{\mathbb{N}}$
 \cite[Theorem~4.14]{Kechris1995}.
 \end{theorem}
+
+\begin{proof}
+\uses{thm:urysohn-metrization, prop:separable-pseudometrizable, thm:gdelta-polish, ex:polish-spaces}
+A separable metrizable space is second countable
+(Proposition~\ref{prop:separable-pseudometrizable}(1)), and so the first claim is
+part of Theorem~\ref{thm:urysohn-metrization}(2). The Hilbert cube is a Polish space
+(Example~\ref{ex:polish-spaces}). So the second claim follows from the first one and
+Theorem~\ref{thm:gdelta-polish}.
+\end{proof}
 
 \begin{remark}\label{rem:polish-quotient}
 \uses{def:polish-space}

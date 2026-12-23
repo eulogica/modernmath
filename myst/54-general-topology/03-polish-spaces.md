@@ -47,6 +47,21 @@ The following spaces are Polish (Section 3.A of {cite}`Kechris1995`; Example 1.1
 This is Proposition 3.3 of {cite}`Kechris1995`.
 :::
 
+:::{prf:proof}
+By {prf:ref}`prop-separable-pseudometrizable`(1) a metrizable space is
+separable if and only if it is second countable.
+(1) The completion is a complete metric space with a dense separable subspace, and so
+it is separable.
+(2) A closed subspace of a completely metrizable space is completely metrizable by
+{prf:ref}`prop-completely-metrizable-permanence`(1), and subspaces of second
+countable spaces are second countable ({prf:ref}`prop-second-countable`(3)).
+(3) Products and sums are completely metrizable by
+{prf:ref}`prop-completely-metrizable-permanence`(2) and (3). A countable
+product of second countable spaces is second countable
+({prf:ref}`prop-second-countable`(3)), and in a sum of a sequence of separable
+spaces the union of countable dense subsets of the summands is dense.
+:::
+
 :::{prf:theorem}
 :label: thm-gdelta-polish
 
@@ -57,6 +72,31 @@ particular, a subspace of a Polish space is Polish if and only if it is a
 $G_\delta$ subset (Theorem 3.11 of {cite}`Kechris1995`).
 :::
 
+:::{prf:proof}
+Let $d$ be a compatible metric on $X$ and $e$ a compatible complete metric on $Y$.
+For $n\geq1$ let $W_n$ be the union of all open sets $U\subseteq X$ such that
+$e(y,y')\leq\frac1n$ for all $y,y'\in U\cap Y$. We show that
+$Y=\overline{Y}\cap\bigcap_{n\geq1}W_n$. If $y\in Y$, the ball of radius $\frac1{2n}$
+about $y$ for $e$ is open in $Y$, so it is $U\cap Y$ for some open set
+$U\subseteq X$, and $y\in U\subseteq W_n$. Conversely, let $x$ belong to the right
+side. For every $n\geq1$ there is an open set $U_n$ with $x\in U_n$ such that
+$e(y,y')\leq\frac1n$ for all $y,y'\in U_n\cap Y$. As $x\in\overline{Y}$, there is
+$y_n\in Y\cap U_1\cap\dots\cap U_n$ with $d(x,y_n)<\frac1n$. Then
+$e(y_m,y_n)\leq\frac1k$ for $m,n\geq k$, so $(y_n)$ is a Cauchy sequence for $e$ and
+converges to a point $y\in Y$. It also converges to $x$ in $X$, and so $x=y\in Y$. The
+closed set $\overline{Y}$ is a $G_\delta$ set ({prf:ref}`prop-closed-gdelta`),
+and hence $Y$ is one ({prf:ref}`prop-gdelta-operations`).
+
+Now let $X$ be completely metrizable and $Y$ the intersection of a sequence of open
+sets. By {prf:ref}`lem-gdelta-closed-embedding` there is a closed embedding of $Y$
+into $X\times[0,\infty)^{\mathbb{N}}$, which is completely metrizable by
+{prf:ref}`prop-completely-metrizable-permanence`(2). So $Y$ is completely
+metrizable by {prf:ref}`prop-completely-metrizable-permanence`(1). The last
+claim follows, because subspaces of separable metrizable spaces are separable
+({prf:ref}`prop-separable-pseudometrizable`(1)
+and {prf:ref}`prop-second-countable`(3)).
+:::
+
 :::{prf:theorem}
 :label: thm-hilbert-cube
 
@@ -64,6 +104,14 @@ Every separable metrizable space is homeomorphic to a subspace of the Hilbert
 cube $[0,1]^{\mathbb{N}}$. Hence the Polish spaces are, up to homeomorphism,
 exactly the $G_\delta$ subspaces of $[0,1]^{\mathbb{N}}$
 (Theorem 4.14 of {cite}`Kechris1995`).
+:::
+
+:::{prf:proof}
+A separable metrizable space is second countable
+({prf:ref}`prop-separable-pseudometrizable`(1)), and so the first claim is
+part of {prf:ref}`thm-urysohn-metrization`(2). The Hilbert cube is a Polish space
+({prf:ref}`ex-polish-spaces`). So the second claim follows from the first one and
+{prf:ref}`thm-gdelta-polish`.
 :::
 
 :::{prf:remark}
