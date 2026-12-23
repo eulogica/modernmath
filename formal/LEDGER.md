@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 5653 | 92 | 0 | 5745 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 5802 | 92 | 0 | 5894 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -130,11 +130,28 @@ group.
 | Declaration | Library | Kind | File | ModernMath statements | Review | Upstream |
 |---|---|---|---|---|---|---|
 | `AbsConvex` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/AbsConvex.lean`, line 54 | `def:balanced-absorbent` | Mathlib |  |
+| `AbsoluteValue.uniformSpace` | Mathlib | def | `Mathlib/Topology/UniformSpace/AbsoluteValue.lean`, line 42 | `ex:uniformities` | Mathlib |  |
 | `Absorbent` | Mathlib | def | `Mathlib/Topology/Bornology/Absorbs.lean`, line 59 | `def:balanced-absorbent` | Mathlib |  |
 | `Absorbent.interior_nonempty` | Mathlib | theorem | `Mathlib/Topology/Baire/Absorbent.lean`, line 34 | `thm:baire-barrelled` | Mathlib |  |
 | `Absorbs` | Mathlib | def | `Mathlib/Topology/Bornology/Absorbs.lean`, line 55 | `def:balanced-absorbent` | Mathlib |  |
-| `AbstractCompletion.compareEquiv` | Mathlib | def | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 279 | `thm:metric-completion` | Mathlib |  |
-| `AbstractCompletion.compare_coe` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 267 | `thm:metric-completion` | Mathlib |  |
+| `AbstractCompletion.compareEquiv` | Mathlib | def | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 279 | `thm:metric-completion`, `thm:uniform-completion` | Mathlib |  |
+| `AbstractCompletion.compare_coe` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 267 | `thm:metric-completion`, `thm:uniform-completion` | Mathlib |  |
+| `AbstractCompletion.extend_coe` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 136 | `thm:uniform-completion` | Mathlib |  |
+| `AbstractCompletion.extend_unique` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 162 | `thm:uniform-completion` | Mathlib |  |
+| `AbstractCompletion.extend₂` | Mathlib | def | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 366 | `prop:uniform-completion-maps` | Mathlib |  |
+| `AbstractCompletion.extension₂_coe_coe` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 373 | `prop:uniform-completion-maps` | Mathlib |  |
+| `AbstractCompletion.isUniformInducing_extend` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 155 | `prop:uniform-completion-maps` | Mathlib |  |
+| `AbstractCompletion.map` | Mathlib | def | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 184 | `prop:uniform-completion-maps` | Mathlib |  |
+| `AbstractCompletion.mapEquiv` | Mathlib | def | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 234 | `prop:uniform-completion-maps` | Mathlib |  |
+| `AbstractCompletion.map_coe` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 202 | `prop:uniform-completion-maps` | Mathlib |  |
+| `AbstractCompletion.map_comp` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 229 | `prop:uniform-completion-maps` | Mathlib |  |
+| `AbstractCompletion.map_id` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 214 | `prop:uniform-completion-maps` | Mathlib |  |
+| `AbstractCompletion.map_unique` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 205 | `prop:uniform-completion-maps` | Mathlib |  |
+| `AbstractCompletion.ofComplete` | Mathlib | def | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 90 | `prop:uniform-completion-properties` | Mathlib |  |
+| `AbstractCompletion.prod` | Mathlib | def | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 342 | `prop:uniform-completion-maps` | Mathlib |  |
+| `AbstractCompletion.uniformContinuous_extend` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 143 | `thm:uniform-completion` | Mathlib |  |
+| `AbstractCompletion.uniformContinuous_extension₂` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 385 | `prop:uniform-completion-maps` | Mathlib |  |
+| `AbstractCompletion.uniformContinuous_map` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/AbstractCompletion.lean`, line 192 | `prop:uniform-completion-maps` | Mathlib |  |
 | `Acc.cutExpand` | Mathlib | theorem | `Mathlib/Logic/Hydra.lean`, line 168 | `thm:hydra` | Mathlib |  |
 | `Acc.of_fibration` | Mathlib | theorem | `Mathlib/Logic/Relation.lean`, line 200 | `prop:accessible-points` | Mathlib |  |
 | `AccPt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 289 | `def:accumulation-point` | Mathlib |  |
@@ -547,9 +564,13 @@ group.
 | `CategoryTheory.coyonedaEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 991 | `thm:yoneda` | Mathlib |  |
 | `CategoryTheory.yonedaEquiv` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 717 | `thm:yoneda` | Mathlib |  |
 | `CategoryTheory.yonedaLemma` | Mathlib | def | `Mathlib/CategoryTheory/Yoneda.lean`, line 831 | `thm:yoneda` | Mathlib |  |
-| `CauchySeq` | Mathlib | def | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 185 | `def:cauchy-sequence` | Mathlib |  |
+| `Cauchy` | Mathlib | def | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 30 | `def:cauchy-filter` | Mathlib |  |
+| `Cauchy.map` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 152 | `prop:cauchy-filters` | Mathlib |  |
+| `Cauchy.mono` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 71 | `prop:cauchy-filters` | Mathlib |  |
+| `CauchyFilter` | Mathlib | def | `Mathlib/Topology/UniformSpace/Completion.lean`, line 60 | `thm:uniform-completion` | Mathlib |  |
+| `CauchySeq` | Mathlib | def | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 185 | `def:cauchy-filter`, `def:cauchy-sequence` | Mathlib |  |
 | `CauchySeq.isBounded_range` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 251 | `prop:cauchy-sequences` | Mathlib |  |
-| `CauchySeq.totallyBounded_range` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 771 | `prop:quasi-complete`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
+| `CauchySeq.totallyBounded_range` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 771 | `prop:quasi-complete`, `prop:totally-bounded-uniform`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
 | `Classical.allZFSetDefinable` | Mathlib | def | `Mathlib/SetTheory/ZFC/Basic.lean`, line 154 | `rem:zfset-mathlib` | Mathlib |  |
 | `ClusterPt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 279 | `def:cluster-point` | Mathlib |  |
 | `ClusterPt.exists_seq_tendsto` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 751 | `thm:cluster-point-subsequence` | Mathlib |  |
@@ -578,6 +599,7 @@ group.
 | `CompactSpace` | Mathlib | class | `Mathlib/Topology/Defs/Filter.lean`, line 301 | `def:compact-space` | Mathlib |  |
 | `CompactSpace.lebesgue_number_lemma` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 688 | `thm:lebesgue-number` | Mathlib |  |
 | `CompactSpace.nonempty_sInter` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 308 | `thm:compact-criteria` | Mathlib |  |
+| `CompactSpace.uniformContinuous_of_continuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 41 | `thm:heine-cantor` | Mathlib |  |
 | `CompactT2.ExtremallyDisconnected.projective` | Mathlib | theorem | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 257 | `thm:gleason-projective` | Mathlib |  |
 | `CompactT2.Projective` | Mathlib | def | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 78 | `def:projective-compact-space` | Mathlib |  |
 | `CompactT2.Projective.extremallyDisconnected` | Mathlib | theorem | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 97 | `thm:gleason-projective` | Mathlib |  |
@@ -592,9 +614,13 @@ group.
 | `CompactlyGeneratedSpace` | Mathlib | abbrev | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 239 | `def:compactly-generated-space` | Mathlib |  |
 | `CompactlyGeneratedSpace.isClosed'` | Mathlib | theorem | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 271 | `prop:compactly-generated-criteria` | Mathlib |  |
 | `CompactlyGeneratedSpace.isOpen'` | Mathlib | theorem | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 294 | `prop:compactly-generated-criteria` | Mathlib |  |
+| `CompareReals.bourbakiPkg` | Mathlib | def | `Mathlib/Topology/UniformSpace/CompareReals.lean`, line 101 | `ex:completion-rationals` | Mathlib |  |
+| `CompareReals.compareEquiv` | Mathlib | def | `Mathlib/Topology/UniformSpace/CompareReals.lean`, line 105 | `ex:completion-rationals` | Mathlib |  |
+| `CompareReals.compare_uc` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompareReals.lean`, line 108 | `ex:completion-rationals` | Mathlib |  |
+| `CompareReals.compare_uc_symm` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompareReals.lean`, line 111 | `ex:completion-rationals` | Mathlib |  |
 | `CompleteLattice` | Mathlib | class | `Mathlib/Order/CompleteLattice/Defs.lean`, line 142 | `def:lattice`, `def:transfinite-iteration` | Mathlib |  |
 | `CompletePseudometrizable.iInf` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 104 | `lem:join-polish-topologies` | Mathlib |  |
-| `CompleteSpace` | Mathlib | class | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 369 | `def:banach-algebra`, `def:cauchy-sequence` | Mathlib |  |
+| `CompleteSpace` | Mathlib | class | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 369 | `def:banach-algebra`, `def:cauchy-filter`, `def:cauchy-sequence` | Mathlib |  |
 | `CompleteType.isClopen_typesWith` | Mathlib | lemma | `Mathlib/ModelTheory/Topology/Types.lean`, line 57 | `prop:type-space-basis`, `thm:type-space-compact` | Mathlib |  |
 | `CompleteType.isClosed_typesWith` | Mathlib | lemma | `Mathlib/ModelTheory/Topology/Types.lean`, line 54 | `prop:type-space-basis` | Mathlib |  |
 | `CompleteType.isOpen_typesWith` | Mathlib | lemma | `Mathlib/ModelTheory/Topology/Types.lean`, line 51 | `prop:type-space-basis` | Mathlib |  |
@@ -602,6 +628,7 @@ group.
 | `CompletelyNormalSpace` | Mathlib | class | `Mathlib/Topology/Separation/Regular.lean`, line 666 | `def:completely-normal` | Mathlib |  |
 | `CompletelyNormalSpace.of_regularSpace_secondCountableTopology` | Mathlib | instance | `Mathlib/Topology/Separation/Regular.lean`, line 742 | `thm:regular-lindelof-normal` | Mathlib |  |
 | `CompletelyRegularSpace` | Mathlib | class | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 69 | `def:completely-regular` | Mathlib |  |
+| `CompletelyRegularSpace.exists_uniformSpace` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Uniformizable.lean`, line 115 | `thm:uniformisable-spaces` | Mathlib |  |
 | `CompletelyRegularSpace.instRegularSpace` | Mathlib | instance | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 85 | `prop:completely-regular` | Mathlib |  |
 | `CompletelyRegularSpace.of_isTopologicalBasis_clopens` | Mathlib | theorem | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 204 | `prop:zero-dimensional-spaces` | Mathlib |  |
 | `CompletelyRegularSpace.zeroDimensionalSpace_of_cardinalMk_lt_continuum` | Mathlib | theorem | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 210 | `prop:small-completely-regular`, `prop:totally-separated-spaces` | Mathlib |  |
@@ -717,6 +744,7 @@ group.
 | `Continuous.seqContinuous` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 212 | `prop:sequential-closure` | Mathlib |  |
 | `Continuous.specialLinearGroup_map` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 96 | `prop:special-linear-groups` | Mathlib |  |
 | `Continuous.subtype_mk` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 431 | `prop:subspace-maps` | Mathlib |  |
+| `Continuous.uniformContinuous_of_tendsto_cocompact` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 76 | `prop:uniform-continuity-compact` | Mathlib |  |
 | `ContinuousAt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 182 | `def:continuous-map` | Mathlib |  |
 | `ContinuousAt.comp` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 128 | `prop:continuous-composition` | Mathlib |  |
 | `ContinuousAt.continuousWithinAt` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 337 | `prop:relative-continuity` | Mathlib |  |
@@ -819,6 +847,7 @@ group.
 | `DFA.union` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 289 | `prop:regular-language-closure` | Mathlib |  |
 | `DeltaGeneratedSpace` | Mathlib | abbrev | `Mathlib/Topology/Compactness/DeltaGeneratedSpace.lean`, line 44 | `def:delta-generated-space` | Mathlib |  |
 | `Dense` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 149 | `def:dense` | Mathlib |  |
+| `Dense.biUnion_uniformity_ball` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 273 | `prop:uniform-topology` | Mathlib |  |
 | `Dense.continuous_extend` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 263 | `thm:extension-by-continuity` | Mathlib |  |
 | `Dense.exists_countable_dense_subset` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 672 | `prop:separable-sets` | Mathlib |  |
 | `Dense.extend_eq_of_tendsto` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 237 | `thm:extension-by-continuity` | Mathlib |  |
@@ -922,8 +951,12 @@ group.
 | `DiscreteTopology` | Mathlib | class | `Mathlib/Topology/Order.lean`, line 309 | `def:finer-topology` | Mathlib |  |
 | `DiscreteTopology.of_forall_le_dist` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 980 | `prop:uniformly-discrete` | Mathlib |  |
 | `DiscreteTopology.toT2Space` | Mathlib | instance | `Mathlib/Topology/Separation/Hausdorff.lean`, line 344 | `prop:hausdorff-hierarchy` | Mathlib |  |
+| `DiscreteUniformity` | Mathlib | class | `Mathlib/Topology/UniformSpace/DiscreteUniformity.lean`, line 26 | `ex:uniformities` | Mathlib |  |
+| `DiscreteUniformity.eq_pure_of_cauchy` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 459 | `ex:complete-uniform-spaces` | Mathlib |  |
+| `DiscreteUniformity.uniformContinuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/DiscreteUniformity.lean`, line 74 | `ex:uniformities` | Mathlib |  |
 | `Disjoint.exists_cthickenings` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Thickening.lean`, line 419 | `thm:compact-thickenings` | Mathlib |  |
 | `Disjoint.exists_thickenings` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Thickening.lean`, line 402 | `prop:distance-to-compact` | Mathlib |  |
+| `Disjoint.exists_uniform_thickening` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Compact.lean`, line 141 | `prop:compact-thickenings` | Mathlib |  |
 | `Disjoint.hasSeparatingCover_closed_gdelta_right` | Mathlib | theorem | `Mathlib/Topology/Separation/GDelta.lean`, line 69 | `prop:perfectly-normal` | Mathlib |  |
 | `DistribLattice` | Mathlib | class | `Mathlib/Order/Defs/Lattice.lean`, line 293 | `def:lattice` | Mathlib |  |
 | `DistribLattice.prime_ideal_of_disjoint_filter_ideal` | Mathlib | theorem | `Mathlib/Order/PrimeSeparator.lean`, line 46 | `lem:prime-filter` | Mathlib |  |
@@ -1006,6 +1039,7 @@ group.
 | `Equiv.inducedStructure` | Mathlib | def | `Mathlib/ModelTheory/Basic.lean`, line 811 | `prop:transport-of-structure` | Mathlib |  |
 | `Equiv.inducedStructureEquiv` | Mathlib | def | `Mathlib/ModelTheory/Basic.lean`, line 815 | `prop:transport-of-structure` | Mathlib |  |
 | `Equiv.polishSpace_induced` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 94 | `def:standard-borel` | Mathlib |  |
+| `Equiv.toUniformEquivOfIsUniformInducing` | Mathlib | def | `Mathlib/Topology/UniformSpace/Equiv.lean`, line 431 | `prop:uniform-embeddings` | Mathlib |  |
 | `Equivalence.eqvGen_eq` | Mathlib | theorem | `Mathlib/Logic/Relation.lean`, line 1036 | `prop:relation-closures` | Mathlib |  |
 | `ExtremallyDisconnected` | Mathlib | class | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 45 | `def:extremally-disconnected` | Mathlib |  |
 | `ExtremallyDisconnected.disjoint_closure_of_disjoint_isOpen` | Mathlib | lemma | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 209 | `prop:extremally-disconnected-criteria` | Mathlib |  |
@@ -1019,12 +1053,16 @@ group.
 | `Filter.Germ.instIsStrictOrderedRing` | Mathlib | instance | `Mathlib/Order/Filter/FilterProduct.lean`, line 95 | `prop:hyperreals-ordered-field` | Mathlib |  |
 | `Filter.Germ.instLinearOrder` | Mathlib | instance | `Mathlib/Order/Filter/FilterProduct.lean`, line 92 | `prop:hyperreals-ordered-field` | Mathlib |  |
 | `Filter.HasBasis` | Mathlib | structure | `Mathlib/Order/Filter/Bases/Basic.lean`, line 206 | `def:neighbourhood` | Mathlib |  |
+| `Filter.HasBasis.biInter_biUnion_ball` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Defs.lean`, line 649 | `prop:uniform-topology` | Mathlib |  |
+| `Filter.HasBasis.cauchy_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 38 | `prop:cauchy-filters` | Mathlib |  |
 | `Filter.HasBasis.ge_iff` | Mathlib | theorem | `Mathlib/Order/Filter/Bases/Basic.lean`, line 367 | `prop:filter-convergence` | Mathlib |  |
 | `Filter.HasBasis.hasBasis_of_isDenseInducing` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 386 | `prop:dense-inducing-neighbourhoods` | Mathlib |  |
 | `Filter.HasBasis.iInter_mul_left_eq_closure` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 334 | `prop:closures-in-groups` | Mathlib |  |
 | `Filter.HasBasis.iInter_mul_right_eq_closure` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 319 | `prop:closures-in-groups` | Mathlib |  |
 | `Filter.HasBasis.specializes_iff` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 133 | `prop:specialisation-criteria` | Mathlib |  |
 | `Filter.HasBasis.tendsto_right_iff` | Mathlib | theorem | `Mathlib/Order/Filter/Bases/Basic.lean`, line 663 | `prop:continuity-at-point`, `prop:map-limits` | Mathlib |  |
+| `Filter.HasBasis.uniformContinuous_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Defs.lean`, line 716 | `prop:entourage-bases` | Mathlib |  |
+| `Filter.HasBasis.uniformity_closure` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 219 | `prop:uniform-topology` | Mathlib |  |
 | `Filter.NeBot` | Mathlib | class | `Mathlib/Order/Filter/Defs.lean`, line 271 | `def:ultrafilter` | Mathlib |  |
 | `Filter.Product` | Mathlib | def | `Mathlib/Order/Filter/Germ/Basic.lean`, line 91 | `def:ultraproduct` | Mathlib |  |
 | `Filter.Tendsto` | Mathlib | def | `Mathlib/Order/Filter/Defs.lean`, line 416 | `def:filter-convergence`, `def:relative-limit` | Mathlib |  |
@@ -1713,6 +1751,7 @@ group.
 | `GδEmbedding.range_gδEmbedding` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 284 | `lem:gdelta-closed-embedding` | Mathlib |  |
 | `HasCardinalLT.exists_regular_cardinal_forall` | Mathlib | lemma | `Mathlib/SetTheory/Cardinal/HasCardinalLT.lean`, line 218 | `thm:successor-cardinal-regular` | Mathlib |  |
 | `HasCompactMulSupport` | Mathlib | def | `Mathlib/Topology/Algebra/Support.lean`, line 215 | `def:function-support` | Mathlib |  |
+| `HasCompactMulSupport.uniformContinuous_of_continuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 93 | `prop:uniform-continuity-compact` | Mathlib |  |
 | `HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 510 | `prop:one-compact-neighbourhood` | Mathlib |  |
 | `HasCountableSeparatingOn` | Mathlib | class | `Mathlib/Order/Filter/CountableSeparatingOn.lean`, line 87 | `def:countably-generated` | Mathlib |  |
 | `HasSeparatingCover` | Mathlib | def | `Mathlib/Topology/Separation/SeparatedNhds.lean`, line 57 | `lem:separating-sequences` | Mathlib |  |
@@ -1844,7 +1883,7 @@ group.
 | `IsClosed.isClosedMap_subtypeVal` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 417 | `prop:open-closed-maps` | Mathlib |  |
 | `IsClosed.isClosed_eq` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 498 | `prop:coincidence-set` | Mathlib |  |
 | `IsClosed.isCompact` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 861 | `prop:compact-sets` | Mathlib |  |
-| `IsClosed.isComplete` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 448 | `prop:complete-subspaces`, `prop:completion-properties` | Mathlib |  |
+| `IsClosed.isComplete` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 448 | `prop:complete-subspaces`, `prop:complete-uniform-permanence`, `prop:completion-properties` | Mathlib |  |
 | `IsClosed.isCompletelyMetrizableSpace` | Mathlib | theorem | `Mathlib/Topology/Metrizable/CompletelyMetrizable.lean`, line 299 | `prop:completely-metrizable-permanence` | Mathlib |  |
 | `IsClosed.isCompletelyPseudoMetrizableSpace` | Mathlib | theorem | `Mathlib/Topology/Metrizable/CompletelyMetrizable.lean`, line 148 | `prop:completely-metrizable-permanence` | Mathlib |  |
 | `IsClosed.isCountablyCompact` | Mathlib | theorem | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 82 | `prop:countably-compact-sets` | Mathlib |  |
@@ -1941,8 +1980,10 @@ group.
 | `IsCompact.lift'_closure_nhdsSet` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 202 | `prop:compact-sets-regular` | Mathlib |  |
 | `IsCompact.locallyCompactSpace_of_mem_nhds_of_group` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 480 | `prop:one-compact-neighbourhood` | Mathlib |  |
 | `IsCompact.mem_closure_iff_exists_inseparable` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1007 | `prop:compact-sets-r1` | Mathlib |  |
+| `IsCompact.mem_uniformity_of_prod` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 120 | `prop:uniform-continuity-compact` | Mathlib |  |
 | `IsCompact.mul` | Mathlib | theorem | `Mathlib/Topology/Algebra/Monoid.lean`, line 672 | `prop:compact-sets-in-groups` | Mathlib |  |
 | `IsCompact.nhdsKer_iff` | Mathlib | theorem | `Mathlib/Topology/Compactness/NhdsKer.lean`, line 27 | `prop:compact-sets` | Mathlib |  |
+| `IsCompact.nhdsSet_basis_uniformity` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Compact.lean`, line 125 | `prop:compact-thickenings` | Mathlib |  |
 | `IsCompact.nhdsSet_inter_eq` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 204 | `thm:compact-sets-hausdorff` | Mathlib |  |
 | `IsCompact.nhdsSet_prod_eq` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 707 | `thm:tube-lemma` | Mathlib |  |
 | `IsCompact.nhds_hausdorff_eq_nhds_vietoris` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Closeds.lean`, line 319 | `thm:hausdorff-vietoris` | Mathlib |  |
@@ -1956,6 +1997,8 @@ group.
 | `IsCompact.tendsto_nhdsSet_of_mapClusterPt` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 172 | `prop:compact-cluster-points` | Mathlib |  |
 | `IsCompact.tendsto_nhds_of_unique_mapClusterPt` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 180 | `prop:compact-cluster-points` | Mathlib |  |
 | `IsCompact.totallyBounded` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 736 | `cor:closed-convex-hull-compact`, `prop:totally-bounded-sets`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
+| `IsCompact.uniformContinuousAt_of_continuousAt` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 61 | `thm:heine-cantor` | Mathlib |  |
+| `IsCompact.uniformContinuousOn_of_continuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 50 | `thm:heine-cantor` | Mathlib |  |
 | `IsCompactOperator` | Mathlib | def | `Mathlib/Analysis/Normed/Operator/Compact/Basic.lean`, line 69 | `def:compact-operator` | Mathlib |  |
 | `IsCompactOperator.antilipschitz_of_not_hasEigenvalue` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Compact/FredholmAlternative.lean`, line 55 | `cor:compact-bounded-below` | Mathlib |  |
 | `IsCompactOperator.clm_comp` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Compact/Basic.lean`, line 285 | `prop:compact-identity`, `prop:compact-operator-ideal` | Mathlib |  |
@@ -1964,10 +2007,10 @@ group.
 | `IsCompactOperator.hasEigenvalue_or_mem_resolventSet` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Compact/FredholmAlternative.lean`, line 165 | `thm:fredholm-alternative` | Mathlib |  |
 | `IsCompactOperator.restrict` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Compact/Basic.lean`, line 331 | `prop:compact-restriction` | Mathlib |  |
 | `IsCompl` | Mathlib | structure | `Mathlib/Order/Disjoint.lean`, line 312 | `def:lattice` | Mathlib |  |
-| `IsComplete` | Mathlib | def | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 35 | `def:cauchy-sequence`, `def:quasi-complete` | Mathlib |  |
-| `IsComplete.isClosed` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompleteSeparated.lean`, line 29 | `prop:complete-subspaces` | Mathlib |  |
+| `IsComplete` | Mathlib | def | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 35 | `def:cauchy-filter`, `def:cauchy-sequence`, `def:quasi-complete` | Mathlib |  |
+| `IsComplete.isClosed` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompleteSeparated.lean`, line 29 | `prop:complete-subspaces`, `prop:complete-uniform-permanence` | Mathlib |  |
 | `IsComplete.nonempty_iInter_of_nonempty_biInter` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 558 | `thm:cantor-intersection` | Mathlib |  |
-| `IsComplete.union` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 339 | `prop:complete-subspaces` | Mathlib |  |
+| `IsComplete.union` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 339 | `prop:complete-subspaces`, `prop:complete-uniform-permanence` | Mathlib |  |
 | `IsConnected` | Mathlib | def | `Mathlib/Topology/Connected/Basic.lean`, line 55 | `def:connected-space` | Mathlib |  |
 | `IsConnected.closure` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 287 | `prop:connected-closure` | Mathlib |  |
 | `IsConnected.image` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 312 | `thm:connected-image` | Mathlib |  |
@@ -1988,6 +2031,7 @@ group.
 | `IsDenseInducing` | Mathlib | structure | `Mathlib/Topology/DenseEmbedding.lean`, line 36 | `def:dense-embedding` | Mathlib |  |
 | `IsDenseInducing.closure_image_mem_nhds` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 65 | `prop:dense-inducing-neighbourhoods` | Mathlib |  |
 | `IsDenseInducing.continuous_extend` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 212 | `cor:extension-dense-inducing` | Mathlib |  |
+| `IsDenseInducing.continuous_extend_of_cauchy` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompleteSeparated.lean`, line 49 | `prop:extension-cauchy` | Mathlib |  |
 | `IsDenseInducing.dense_image` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 74 | `prop:dense-embeddings` | Mathlib |  |
 | `IsDenseInducing.extend` | Mathlib | def | `Mathlib/Topology/DenseEmbedding.lean`, line 138 | `cor:extension-dense-inducing` | Mathlib |  |
 | `IsDenseInducing.extend_Z_bilin` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`, line 551 | `thm:bilinear-extension` | Mathlib |  |
@@ -1995,6 +2039,7 @@ group.
 | `IsDenseInducing.extend_eq_of_tendsto` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 150 | `cor:extension-dense-inducing` | Mathlib |  |
 | `IsDenseInducing.extend_unique` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 186 | `cor:extension-dense-inducing` | Mathlib |  |
 | `IsDenseInducing.interior_compact_eq_empty` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 81 | `prop:dense-compact-interior` | Mathlib |  |
+| `IsDenseInducing.isUniformInducing_extend` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 560 | `thm:uniform-space-extension` | Mathlib |  |
 | `IsDenseInducing.mk'` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 216 | `prop:dense-embeddings` | Mathlib |  |
 | `IsDenseInducing.nhds_eq_comap` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 52 | `prop:dense-embeddings` | Mathlib |  |
 | `IsDenseInducing.prodMap` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 91 | `prop:dense-embeddings` | Mathlib |  |
@@ -2274,6 +2319,15 @@ group.
 | `IsTotallyDisconnected` | Mathlib | def | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 43 | `def:totally-disconnected` | Mathlib |  |
 | `IsTotallySeparated` | Mathlib | def | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 196 | `def:totally-separated` | Mathlib |  |
 | `IsTotallySeparated.isTotallyDisconnected` | Mathlib | alias | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 216 | `prop:totally-separated-spaces` | Mathlib |  |
+| `IsUltraUniformity` | Mathlib | class | `Mathlib/Topology/UniformSpace/Ultra/Basic.lean`, line 85 | `def:non-archimedean-uniformity` | Mathlib |  |
+| `IsUltraUniformity.cauchyFilter_iff` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Ultra/Completion.lean`, line 46 | `prop:non-archimedean-permanence` | Mathlib |  |
+| `IsUltraUniformity.comap` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Ultra/Constructions.lean`, line 39 | `prop:non-archimedean-permanence` | Mathlib |  |
+| `IsUltraUniformity.completion_iff` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Ultra/Completion.lean`, line 75 | `prop:non-archimedean-permanence` | Mathlib |  |
+| `IsUltraUniformity.iInf` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Ultra/Constructions.lean`, line 65 | `prop:non-archimedean-permanence` | Mathlib |  |
+| `IsUltraUniformity.inf` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Ultra/Constructions.lean`, line 48 | `prop:non-archimedean-permanence` | Mathlib |  |
+| `IsUltraUniformity.pi` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Ultra/Constructions.lean`, line 77 | `prop:non-archimedean-permanence` | Mathlib |  |
+| `IsUltraUniformity.prod` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Ultra/Constructions.lean`, line 60 | `prop:non-archimedean-permanence` | Mathlib |  |
+| `IsUltraUniformity.separationQuotient_iff` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Ultra/Completion.lean`, line 70 | `prop:non-archimedean-permanence` | Mathlib |  |
 | `IsUltrametricDist` | Mathlib | class | `Mathlib/Topology/MetricSpace/Ultra/Basic.lean`, line 50 | `def:ultrametric-space` | Mathlib |  |
 | `IsUltrametricDist.ball_eq_of_mem` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Ultra/Basic.lean`, line 77 | `prop:ultrametric-balls` | Mathlib |  |
 | `IsUltrametricDist.ball_eq_or_disjoint` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Ultra/Basic.lean`, line 93 | `prop:ultrametric-balls` | Mathlib |  |
@@ -2289,6 +2343,8 @@ group.
 | `IsUltrametricDist.isClopen_sphere` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Ultra/Basic.lean`, line 173 | `prop:ultrametric-balls` | Mathlib |  |
 | `IsUltrametricDist.subtype` | Mathlib | instance | `Mathlib/Topology/MetricSpace/Ultra/Basic.lean`, line 74 | `prop:ultrametric-products` | Mathlib |  |
 | `IsUniformAddGroup` | Mathlib | class | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 204 | `def:uniform-group` | Mathlib |  |
+| `IsUniformEmbedding` | Mathlib | structure | `Mathlib/Topology/UniformSpace/Defs.lean`, line 742 | `def:uniform-embedding` | Mathlib |  |
+| `IsUniformEmbedding.isEmbedding` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 215 | `prop:uniform-embeddings` | Mathlib |  |
 | `IsUniformGroup` | Mathlib | class | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 189 | `def:uniform-group` | Mathlib |  |
 | `IsUniformGroup.isLeftUniformGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 404 | `prop:uniform-groups` | Mathlib |  |
 | `IsUniformGroup.isRightUniformGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 395 | `prop:uniform-groups` | Mathlib |  |
@@ -2298,8 +2354,18 @@ group.
 | `IsUniformGroup.of_left_right` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 481 | `prop:uniform-groups` | Mathlib |  |
 | `IsUniformGroup.rightUniformSpace_eq` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 731 | `prop:uniform-groups` | Mathlib |  |
 | `IsUniformGroup.uniformContinuous_iff_isOpen_ker` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 573 | `cor:uniform-homomorphisms` | Mathlib |  |
-| `IsUniformInducing.cauchy_map_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 73 | `prop:bi-lipschitz-maps` | Mathlib |  |
-| `IsUniformInducing.isComplete_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 271 | `prop:bi-lipschitz-maps` | Mathlib |  |
+| `IsUniformInducing` | Mathlib | structure | `Mathlib/Topology/UniformSpace/Defs.lean`, line 734 | `def:uniform-embedding` | Mathlib |  |
+| `IsUniformInducing.cauchy_map_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 73 | `prop:bi-lipschitz-maps`, `prop:cauchy-filters` | Mathlib |  |
+| `IsUniformInducing.completeSpace_congr` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 299 | `prop:complete-uniform-permanence` | Mathlib |  |
+| `IsUniformInducing.isComplete_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 271 | `prop:bi-lipschitz-maps`, `prop:complete-uniform-permanence` | Mathlib |  |
+| `IsUniformInducing.isInducing` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 98 | `prop:uniform-embeddings` | Mathlib |  |
+| `IsUniformInducing.isUltraUniformity` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Ultra/Completion.lean`, line 29 | `prop:non-archimedean-permanence` | Mathlib |  |
+| `IsUniformInducing.isUniformEmbedding` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 187 | `prop:uniform-embeddings` | Mathlib |  |
+| `IsUniformInducing.of_comp` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 77 | `prop:uniform-embeddings` | Mathlib |  |
+| `IsUniformInducing.of_comp_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 62 | `prop:uniform-embeddings` | Mathlib |  |
+| `IsUniformInducing.prod` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 102 | `prop:uniform-embeddings` | Mathlib |  |
+| `IsUniformInducing.uniformContinuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 84 | `prop:uniform-embeddings` | Mathlib |  |
+| `IsUniformInducing.uniformContinuous_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 87 | `prop:uniform-embeddings` | Mathlib |  |
 | `IsWellOrder` | Mathlib | class | `Mathlib/Order/RelClasses.lean`, line 272 | `def:well-order` | Mathlib |  |
 | `Isometry` | Mathlib | def | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 39 | `def:isometric-map` | Mathlib |  |
 | `Isometry.antilipschitzWith` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Isometry.lean`, line 87 | `prop:isometric-maps` | Mathlib |  |
@@ -3590,7 +3656,7 @@ group.
 | `PerfectlyNormalSpace` | Mathlib | class | `Mathlib/Topology/Separation/GDelta.lean`, line 65 | `def:perfectly-normal`, `prop:closed-gdelta` | Mathlib |  |
 | `PerfectlyNormalSpace.toCompletelyNormalSpace` | Mathlib | instance | `Mathlib/Topology/Separation/GDelta.lean`, line 97 | `prop:perfectly-normal` | Mathlib |  |
 | `Pi.compactSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/Compact.lean`, line 1177 | `thm:tychonoff` | Mathlib |  |
-| `Pi.complete` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Pi.lean`, line 108 | `prop:complete-subspaces` | Mathlib |  |
+| `Pi.complete` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Pi.lean`, line 108 | `prop:complete-subspaces`, `prop:complete-uniform-permanence` | Mathlib |  |
 | `Pi.exists_compact_superset_iff` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 1189 | `prop:compact-sets-in-products` | Mathlib |  |
 | `Pi.instHeytingAlgebra` | Mathlib | instance | `Mathlib/Order/Heyting/Basic.lean`, line 741 | `prop:heyting-examples` | Mathlib |  |
 | `Pi.instIsUltrametricDist` | Mathlib | instance | `Mathlib/Topology/MetricSpace/Ultra/Pi.lean`, line 26 | `prop:ultrametric-products` | Mathlib |  |
@@ -3606,6 +3672,7 @@ group.
 | `Pi.t2Space` | Mathlib | instance | `Mathlib/Topology/Separation/Hausdorff.lean`, line 393 | `prop:hausdorff-permanence` | Mathlib |  |
 | `Pi.topologicalSpace` | Mathlib | instance | `Mathlib/Topology/Constructions.lean`, line 64 | `def:product-topology` | Mathlib |  |
 | `Pi.totallyDisconnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 67 | `prop:totally-disconnected-spaces` | Mathlib |  |
+| `Pi.uniformSpace` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Pi.lean`, line 29 | `def:initial-uniformity` | Mathlib |  |
 | `Pi.wellQuasiOrderedLE` | Mathlib | instance | `Mathlib/Order/WellQuasiOrder.lean`, line 212 | `lem:minimal-elements-natural-tuples` | Mathlib |  |
 | `PiCountable.dist` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 923 | `def:countable-product-metric` | Mathlib |  |
 | `PiCountable.dist_eq_tsum` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 928 | `def:countable-product-metric` | Mathlib |  |
@@ -3818,6 +3885,7 @@ group.
 | `RCLike.geometric_hahn_banach_open` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Separation.lean`, line 270 | `thm:locally-convex-separation`, `thm:separation` | Mathlib |  |
 | `RCLike.iInter_halfSpaces_eq'` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Separation.lean`, line 383 | `thm:locally-convex-separation` | Mathlib |  |
 | `REPred` | Mathlib | def | `Mathlib/Computability/RE.lean`, line 160 | `def:enumerable-set` | Mathlib |  |
+| `Rat.uniformSpace_eq` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompareReals.lean`, line 61 | `ex:completion-rationals` | Mathlib |  |
 | `Real.ball_eq_Ioo` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1181 | `ex:metric-spaces` | Mathlib |  |
 | `Real.closedBall_eq_Icc` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1189 | `ex:metric-spaces` | Mathlib |  |
 | `Real.dist_eq` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Defs.lean`, line 1164 | `ex:metric-spaces` | Mathlib |  |
@@ -3924,9 +3992,15 @@ group.
 | `SeparationQuotient.isClosedMap_mk` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 659 | `thm:separation-quotient` | Mathlib |  |
 | `SeparationQuotient.isInducing_mk` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 655 | `thm:separation-quotient` | Mathlib |  |
 | `SeparationQuotient.isOpenQuotientMap_mk` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 647 | `thm:separation-quotient` | Mathlib |  |
+| `SeparationQuotient.isUniformInducing_mk` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 113 | `prop:uniform-separation-quotient` | Mathlib |  |
 | `SeparationQuotient.lift` | Mathlib | def | `Mathlib/Topology/Inseparable.lean`, line 708 | `thm:separation-quotient` | Mathlib |  |
+| `SeparationQuotient.lift'` | Mathlib | def | `Mathlib/Topology/UniformSpace/Separation.lean`, line 301 | `prop:uniform-separation-quotient` | Mathlib |  |
+| `SeparationQuotient.lift'_mk` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Separation.lean`, line 305 | `prop:uniform-separation-quotient` | Mathlib |  |
 | `SeparationQuotient.lift_comp_mk` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 716 | `thm:separation-quotient` | Mathlib |  |
+| `SeparationQuotient.map` | Mathlib | def | `Mathlib/Topology/UniformSpace/Separation.lean`, line 316 | `prop:uniform-separation-quotient` | Mathlib |  |
+| `SeparationQuotient.map_mk` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Separation.lean`, line 318 | `prop:uniform-separation-quotient` | Mathlib |  |
 | `SeparationQuotient.map_mk_nhds` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 672 | `thm:separation-quotient` | Mathlib |  |
+| `SeparationQuotient.map_unique` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Separation.lean`, line 325 | `prop:uniform-separation-quotient` | Mathlib |  |
 | `SeparationQuotient.preimage_image_mk_closed` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 650 | `thm:separation-quotient` | Mathlib |  |
 | `SeparationQuotient.preimage_image_mk_open` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 639 | `thm:separation-quotient` | Mathlib |  |
 | `SeparationQuotient.preimage_mk_closure` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 681 | `thm:separation-quotient` | Mathlib |  |
@@ -3934,6 +4008,10 @@ group.
 | `SeparationQuotient.preimage_mk_interior` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 684 | `thm:separation-quotient` | Mathlib |  |
 | `SeparationQuotient.t1Space_iff` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 856 | `prop:r0-spaces` | Mathlib |  |
 | `SeparationQuotient.t2Space_iff` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 122 | `prop:hausdorff-quotients` | Mathlib |  |
+| `SeparationQuotient.uniformContinuous_dom` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Separation.lean`, line 275 | `prop:uniform-separation-quotient` | Mathlib |  |
+| `SeparationQuotient.uniformContinuous_lift'` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Separation.lean`, line 309 | `prop:uniform-separation-quotient` | Mathlib |  |
+| `SeparationQuotient.uniformContinuous_map` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Separation.lean`, line 322 | `prop:uniform-separation-quotient` | Mathlib |  |
+| `SeparationQuotient.uniformity_eq` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Separation.lean`, line 269 | `prop:uniform-separation-quotient` | Mathlib |  |
 | `SeqCompactSpace` | Mathlib | class | `Mathlib/Topology/Defs/Sequences.lean`, line 79 | `def:sequentially-compact` | Mathlib |  |
 | `SeqContinuous` | Mathlib | def | `Mathlib/Topology/Defs/Sequences.lean`, line 66 | `def:sequential-closure` | Mathlib |  |
 | `SeqContinuous.continuous` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 216 | `prop:sequential-spaces` | Mathlib |  |
@@ -4023,6 +4101,10 @@ group.
 | `Set.isCompact_sigma` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 1114 | `prop:compact-sums` | Mathlib |  |
 | `Set.termDefinable_empty_withConstants_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 615 | `prop:term-definable-functions` | Mathlib |  |
 | `Set.termDefinable₁_iff_exists_term` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 656 | `def:term-definable-function` | Mathlib |  |
+| `SetRel.IsSymm` | Mathlib | abbrev | `Mathlib/Basic/Rel.lean`, line 445 | `def:entourage-base` | Mathlib |  |
+| `SetRel.ball` | Mathlib | def | `Mathlib/Basic/Rel.lean`, line 358 | `def:entourage-base` | Mathlib |  |
+| `SetRel.comp` | Mathlib | def | `Mathlib/Basic/Rel.lean`, line 150 | `def:entourage-base` | Mathlib |  |
+| `SetRel.inv` | Mathlib | def | `Mathlib/Basic/Rel.lean`, line 98 | `def:entourage-base` | Mathlib |  |
 | `Sigma.instSequentialSpace` | Mathlib | instance | `Mathlib/Topology/Sequences.lean`, line 258 | `prop:sequential-spaces` | Mathlib |  |
 | `Sigma.isConnected_iff` | Mathlib | theorem | `Mathlib/Topology/Connected/Clopen.lean`, line 42 | `prop:connected-sums` | Mathlib |  |
 | `Sigma.locallyPathConnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 299 | `prop:locally-path-connected-permanence` | Mathlib |  |
@@ -4355,6 +4437,7 @@ group.
 | `TopologicalSpace.isOpen_top_iff` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 288 | `prop:lattice-of-topologies` | Mathlib |  |
 | `TopologicalSpace.isSeparable_closure` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 532 | `prop:separable-sets` | Mathlib |  |
 | `TopologicalSpace.isSeparable_univ_iff` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 591 | `prop:separable-sets` | Mathlib |  |
+| `TopologicalSpace.isTopologicalBasis_clopens` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Ultra/Basic.lean`, line 141 | `prop:non-archimedean-balls`, `thm:zero-dimensional-uniformisable` | Mathlib |  |
 | `TopologicalSpace.isTopologicalBasis_of_isOpen_of_nhds` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 120 | `prop:topological-basis` | Mathlib |  |
 | `TopologicalSpace.isTopologicalBasis_of_subbasis` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 84 | `prop:generated-topology` | Mathlib |  |
 | `TopologicalSpace.isTopologicalBasis_opens` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 249 | `prop:topological-basis` | Mathlib |  |
@@ -4522,16 +4605,16 @@ group.
 | `Topology.isStrictMap_iff_isEmbedding_kerLift` | Mathlib | theorem | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 77 | `thm:strict-map-criteria` | Mathlib |  |
 | `Topology.isStrictMap_iff_isHomeomorph_quotientKerEquivRange` | Mathlib | theorem | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 59 | `thm:strict-map-criteria` | Mathlib |  |
 | `Topology.isStrictMap_iff_isQuotientMap_rangeFactorization` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 53 | `thm:strict-map-criteria` | Mathlib |  |
-| `TotallyBounded` | Mathlib | def | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 484 | `def:quasi-complete`, `def:totally-bounded` | Mathlib |  |
-| `TotallyBounded.closure` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 563 | `prop:totally-bounded-sets`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
+| `TotallyBounded` | Mathlib | def | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 484 | `def:quasi-complete`, `def:totally-bounded`, `def:totally-bounded-uniform` | Mathlib |  |
+| `TotallyBounded.closure` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 563 | `prop:totally-bounded-sets`, `prop:totally-bounded-uniform`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
 | `TotallyBounded.convexHull` | Mathlib | lemma | `Mathlib/Analysis/Convex/TotallyBounded.lean`, line 36 | `cor:closed-convex-hull-compact`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
-| `TotallyBounded.image` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 666 | `prop:totally-bounded-sets` | Mathlib |  |
+| `TotallyBounded.image` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 666 | `prop:totally-bounded-sets`, `prop:totally-bounded-uniform` | Mathlib |  |
 | `TotallyBounded.isBounded` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 189 | `prop:totally-bounded-sets` | Mathlib |  |
-| `TotallyBounded.isCompact_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 750 | `cor:compact-closure-complete` | Mathlib |  |
+| `TotallyBounded.isCompact_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 750 | `cor:compact-closure-complete`, `cor:compact-closure-uniform` | Mathlib |  |
 | `TotallyBounded.isCompact_of_isComplete` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 747 | `prop:tvs-totally-bounded-sets` | Mathlib |  |
 | `TotallyBounded.isSeparable` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 984 | `prop:totally-bounded-sets` | Mathlib |  |
 | `TotallyBounded.isVonNBounded` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 421 | `prop:quasi-complete`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
-| `TotallyBounded.subset` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 540 | `prop:totally-bounded-sets`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
+| `TotallyBounded.subset` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 540 | `prop:totally-bounded-sets`, `prop:totally-bounded-uniform`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
 | `TotallyBounded.union` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 639 | `prop:tvs-totally-bounded-sets` | Mathlib |  |
 | `TotallyDisconnectedSpace` | Mathlib | class | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 54 | `def:totally-disconnected` | Mathlib |  |
 | `TotallyDisconnectedSpace.eq_of_continuous` | Mathlib | lemma | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 137 | `prop:totally-disconnected-spaces` | Mathlib |  |
@@ -4663,22 +4746,26 @@ group.
 | `UniformConvergenceCLM.t2Space` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean`, line 218 | `prop:s-topology` | Mathlib |  |
 | `UniformConvergenceCLM.tendsto_iff_tendstoUniformlyOn` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean`, line 355 | `prop:s-topology` | Mathlib |  |
 | `UniformConvergenceCLM.topologicalSpace_mono` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Spaces/UniformConvergenceCLM.lean`, line 408 | `prop:s-topology` | Mathlib |  |
+| `UniformEquiv` | Mathlib | structure | `Mathlib/Topology/UniformSpace/Equiv.lean`, line 34 | `def:uniform-embedding` | Mathlib |  |
 | `UniformEquiv.inv` | Mathlib | def | `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`, line 359 | `prop:uniformities-properties` | Mathlib |  |
+| `UniformEquiv.isUniformEmbedding` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Equiv.lean`, line 219 | `prop:uniform-embeddings` | Mathlib |  |
+| `UniformEquiv.ofIsUniformEmbedding` | Mathlib | def | `Mathlib/Topology/UniformSpace/Equiv.lean`, line 225 | `prop:uniform-embeddings` | Mathlib |  |
 | `UniformSpace` | Mathlib | class | `Mathlib/Topology/UniformSpace/Defs.lean`, line 195 | `def:uniform-structure` | Mathlib |  |
-| `UniformSpace.Completion` | Mathlib | def | `Mathlib/Topology/UniformSpace/Completion.lean`, line 292 | `def:metric-completion` | Mathlib |  |
-| `UniformSpace.Completion.UniformCompletion.completeEquivSelf` | Mathlib | def | `Mathlib/Topology/UniformSpace/Completion.lean`, line 373 | `prop:completion-map` | Mathlib |  |
+| `UniformSpace.Completion` | Mathlib | def | `Mathlib/Topology/UniformSpace/Completion.lean`, line 292 | `def:metric-completion`, `def:uniform-completion`, `thm:uniform-completion` | Mathlib |  |
+| `UniformSpace.Completion.UniformCompletion.completeEquivSelf` | Mathlib | def | `Mathlib/Topology/UniformSpace/Completion.lean`, line 373 | `prop:completion-map`, `prop:uniform-completion-properties` | Mathlib |  |
 | `UniformSpace.Completion.addGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 147 | `thm:raikov-completion`, `thm:weil-completion` | Mathlib |  |
+| `UniformSpace.Completion.cPkg` | Mathlib | def | `Mathlib/Topology/UniformSpace/Completion.lean`, line 331 | `def:uniform-completion`, `thm:uniform-completion` | Mathlib |  |
 | `UniformSpace.Completion.coe_isometry` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Completion.lean`, line 163 | `thm:metric-completion` | Mathlib |  |
 | `UniformSpace.Completion.completeSpace` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Completion.lean`, line 302 | `def:metric-completion`, `thm:metric-completion` | Mathlib |  |
-| `UniformSpace.Completion.completionSeparationQuotientEquiv` | Mathlib | def | `Mathlib/Topology/UniformSpace/Completion.lean`, line 530 | `prop:completion-map` | Mathlib |  |
-| `UniformSpace.Completion.denseRange_coe` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Completion.lean`, line 326 | `def:metric-completion`, `thm:metric-completion` | Mathlib |  |
+| `UniformSpace.Completion.completionSeparationQuotientEquiv` | Mathlib | def | `Mathlib/Topology/UniformSpace/Completion.lean`, line 530 | `prop:completion-map`, `prop:uniform-completion-maps` | Mathlib |  |
+| `UniformSpace.Completion.denseRange_coe` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Completion.lean`, line 326 | `def:metric-completion`, `thm:metric-completion`, `thm:uniform-completion` | Mathlib |  |
 | `UniformSpace.Completion.dist_eq` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Completion.lean`, line 59 | `def:metric-completion` | Mathlib |  |
 | `UniformSpace.Completion.extension_unique` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Completion.lean`, line 461 | `thm:metric-completion` | Mathlib |  |
 | `UniformSpace.Completion.instAddCommGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 188 | `thm:weil-completion` | Mathlib |  |
 | `UniformSpace.Completion.isDenseInducing_toCompl` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 179 | `thm:raikov-completion`, `thm:weil-completion` | Mathlib |  |
 | `UniformSpace.Completion.isUniformAddGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 156 | `thm:raikov-completion`, `thm:weil-completion` | Mathlib |  |
 | `UniformSpace.Completion.isUniformEmbedding_coe` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Completion.lean`, line 356 | `prop:completion-map`, `thm:weil-completion` | Mathlib |  |
-| `UniformSpace.Completion.isUniformInducing_coe` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Completion.lean`, line 318 | `prop:completion-map` | Mathlib |  |
+| `UniformSpace.Completion.isUniformInducing_coe` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Completion.lean`, line 318 | `prop:completion-map`, `thm:uniform-completion` | Mathlib |  |
 | `UniformSpace.Completion.map` | Mathlib | def | `Mathlib/Topology/UniformSpace/Completion.lean`, line 478 | `prop:completion-maps` | Mathlib |  |
 | `UniformSpace.Completion.mapEquiv` | Mathlib | def | `Mathlib/Topology/UniformSpace/Completion.lean`, line 512 | `prop:completion-maps` | Mathlib |  |
 | `UniformSpace.Completion.map_coe` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Completion.lean`, line 489 | `prop:completion-maps` | Mathlib |  |
@@ -4686,16 +4773,34 @@ group.
 | `UniformSpace.Completion.map_id` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Completion.lean`, line 497 | `prop:completion-maps` | Mathlib |  |
 | `UniformSpace.Completion.map_unique` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Completion.lean`, line 492 | `prop:completion-maps` | Mathlib |  |
 | `UniformSpace.Completion.separableSpace_completion` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Completion.lean`, line 378 | `prop:completion-map`, `prop:completion-properties` | Mathlib |  |
-| `UniformSpace.Completion.uniformContinuous_completionSeparationQuotientEquiv` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Completion.lean`, line 544 | `prop:completion-map` | Mathlib |  |
-| `UniformSpace.Completion.uniformContinuous_completionSeparationQuotientEquiv_symm` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Completion.lean`, line 549 | `prop:completion-map` | Mathlib |  |
+| `UniformSpace.Completion.uniformContinuous_completionSeparationQuotientEquiv` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Completion.lean`, line 544 | `prop:completion-map`, `prop:uniform-completion-maps` | Mathlib |  |
+| `UniformSpace.Completion.uniformContinuous_completionSeparationQuotientEquiv_symm` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Completion.lean`, line 549 | `prop:completion-map`, `prop:uniform-completion-maps` | Mathlib |  |
 | `UniformSpace.Completion.uniformContinuous_map` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Completion.lean`, line 482 | `prop:completion-maps` | Mathlib |  |
+| `UniformSpace.Core.mkOfBasis` | Mathlib | def | `Mathlib/Topology/UniformSpace/Defs.lean`, line 157 | `prop:entourage-bases` | Mathlib |  |
+| `UniformSpace.comap` | Mathlib | abbrev | `Mathlib/Topology/UniformSpace/Basic.lean`, line 486 | `def:initial-uniformity` | Mathlib |  |
+| `UniformSpace.comap_comap` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 515 | `prop:initial-uniformity` | Mathlib |  |
+| `UniformSpace.comap_iInf` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 524 | `prop:initial-uniformity` | Mathlib |  |
+| `UniformSpace.complete_of_cauchySeq_tendsto` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 911 | `thm:sequential-completeness` | Mathlib |  |
+| `UniformSpace.complete_of_convergent_controlled_sequences` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 898 | `thm:sequential-completeness` | Mathlib |  |
+| `UniformSpace.hasBasis_ofFun` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/OfFun.lean`, line 51 | `ex:uniformities` | Mathlib |  |
+| `UniformSpace.hasBasis_symmetric` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Defs.lean`, line 366 | `prop:entourage-bases` | Mathlib |  |
+| `UniformSpace.isClopen_ball_of_isSymm_of_isTrans_of_mem_uniformity` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Ultra/Basic.lean`, line 124 | `prop:non-archimedean-balls` | Mathlib |  |
+| `UniformSpace.isGLB_sInf` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 424 | `def:initial-uniformity` | Mathlib |  |
+| `UniformSpace.le_def` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 325 | `def:initial-uniformity` | Mathlib |  |
 | `UniformSpace.metricSpace` | Mathlib | abbrev | `Mathlib/Topology/Metrizable/Uniformity.lean`, line 252 | `thm:metrizable-uniformity` | Mathlib |  |
 | `UniformSpace.metrizableSpace` | Mathlib | theorem | `Mathlib/Topology/Metrizable/Uniformity.lean`, line 258 | `thm:metrizable-uniformity` | Mathlib |  |
 | `UniformSpace.metrizable_uniformity` | Mathlib | theorem | `Mathlib/Topology/Metrizable/Uniformity.lean`, line 179 | `thm:metrizable-uniformity` | Mathlib |  |
+| `UniformSpace.nhds_basis_clopens` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Ultra/Basic.lean`, line 131 | `prop:non-archimedean-balls` | Mathlib |  |
+| `UniformSpace.ofFun` | Mathlib | def | `Mathlib/Topology/UniformSpace/OfFun.lean`, line 36 | `ex:uniformities` | Mathlib |  |
 | `UniformSpace.pseudoMetricSpace` | Mathlib | abbrev | `Mathlib/Topology/Metrizable/Uniformity.lean`, line 245 | `thm:metrizable-uniformity` | Mathlib |  |
 | `UniformSpace.pseudoMetrizableSpace` | Mathlib | instance | `Mathlib/Topology/Metrizable/Basic.lean`, line 47 | `thm:metrizable-uniformity` | Mathlib |  |
 | `UniformSpace.secondCountable_of_separable` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 926 | `thm:separable-metric-spaces` | Mathlib |  |
-| `UniformSpace.toCompletelyRegularSpace` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Uniformizable.lean`, line 81 | `thm:groups-completely-regular` | Mathlib |  |
+| `UniformSpace.toCompletelyRegularSpace` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Uniformizable.lean`, line 81 | `thm:groups-completely-regular`, `thm:uniformisable-spaces` | Mathlib |  |
+| `UniformSpace.toTopologicalSpace_comap` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 615 | `prop:initial-uniformity` | Mathlib |  |
+| `UniformSpace.toTopologicalSpace_iInf` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 632 | `prop:initial-uniformity` | Mathlib |  |
+| `UniformSpace.toTopologicalSpace_mono` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 611 | `prop:initial-uniformity` | Mathlib |  |
+| `UniformSpace.toTopologicalSpace_top` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 630 | `ex:uniformities` | Mathlib |  |
+| `UniformSpace.to_regularSpace` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Separation.lean`, line 116 | `prop:uniform-separation` | Mathlib |  |
 | `Unique.instTietzeExtension` | Mathlib | instance | `Mathlib/Topology/TietzeExtension.lean`, line 136 | `prop:tietze-extension-property` | Mathlib |  |
 | `Units.continuous_iff` | Mathlib | theorem | `Mathlib/Topology/Algebra/Constructions.lean`, line 158 | `prop:unit-topology-maps` | Mathlib |  |
 | `Units.continuous_map` | Mathlib | lemma | `Mathlib/Topology/Algebra/Constructions.lean`, line 169 | `prop:unit-topology-maps` | Mathlib |  |
@@ -4932,9 +5037,15 @@ group.
 | `cantorToHilbert_surjective` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean`, line 69 | `lem:binary-expansions` | Mathlib |  |
 | `cantorToTernary` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 245 | `thm:cantor-set-ternary` | Mathlib |  |
 | `cantorToTernary_ne_one` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 252 | `thm:cantor-set-ternary` | Mathlib |  |
+| `cauchySeq_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 237 | `def:cauchy-filter` | Mathlib |  |
 | `cauchySeq_iff_le_tendsto_0` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Cauchy.lean`, line 125 | `prop:cauchy-sequences` | Mathlib |  |
 | `cauchySeq_of_summable_dist` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/Real.lean`, line 37 | `prop:cauchy-sequences` | Mathlib |  |
-| `cauchySeq_tendsto_of_complete` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 430 | `def:cauchy-sequence`, `thm:complete-criteria` | Mathlib |  |
+| `cauchySeq_tendsto_of_complete` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 430 | `def:cauchy-sequence`, `thm:complete-criteria`, `thm:sequential-completeness` | Mathlib |  |
+| `cauchySeq_tendsto_of_isComplete` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 435 | `thm:complete-uniform-criteria` | Mathlib |  |
+| `cauchy_comap_uniformSpace` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 108 | `prop:cauchy-filters` | Mathlib |  |
+| `cauchy_iInf_uniformSpace'` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 103 | `prop:cauchy-filters` | Mathlib |  |
+| `cauchy_nhds` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 77 | `prop:cauchy-filters` | Mathlib |  |
+| `cauchy_pi_iff'` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Pi.lean`, line 99 | `prop:cauchy-filters` | Mathlib |  |
 | `closedAbsConvexHull` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/AbsConvex.lean`, line 156 | `def:balanced-hull` | Mathlib |  |
 | `closedAbsConvexHull_eq_closure_absConvexHull` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/AbsConvex.lean`, line 197 | `prop:balanced-hulls` | Mathlib |  |
 | `closedBall_pi'` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Pseudo/Pi.lean`, line 149 | `prop:finite-product-metric` | Mathlib |  |
@@ -4950,6 +5061,7 @@ group.
 | `closure_eq_iff_isClosed` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 272 | `prop:closure` | Mathlib |  |
 | `closure_eq_interior_union_frontier` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 617 | `prop:frontier` | Mathlib |  |
 | `closure_eq_self_union_derivedSet` | Mathlib | lemma | `Mathlib/Topology/DerivedSet.lean`, line 84 | `prop:derived-sets` | Mathlib |  |
+| `closure_eq_uniformity` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 198 | `prop:uniform-topology` | Mathlib |  |
 | `closure_indiscrete` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 298 | `prop:discrete-indiscrete` | Mathlib |  |
 | `closure_minimal` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 202 | `prop:closure` | Mathlib |  |
 | `closure_mono` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 251 | `prop:closure` | Mathlib |  |
@@ -4992,12 +5104,16 @@ group.
 | `compl_sup_compl_le` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 690 | `prop:pseudocomplement-rules` | Mathlib |  |
 | `compl_sup_le_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 556 | `prop:pseudocomplement-rules` | Mathlib |  |
 | `compl_top` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 641 | `prop:pseudocomplement-rules` | Mathlib |  |
-| `completeSpace_coe_iff_isComplete` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 317 | `def:cauchy-sequence` | Mathlib |  |
-| `completeSpace_prod_of_nonempty` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 406 | `prop:complete-subspaces` | Mathlib |  |
+| `completeSpace_coe_iff_isComplete` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 317 | `def:cauchy-sequence`, `thm:complete-uniform-criteria` | Mathlib |  |
+| `completeSpace_extension` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 333 | `prop:complete-uniform-permanence` | Mathlib |  |
+| `completeSpace_iff_isComplete_range` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 286 | `prop:uniform-completion-properties` | Mathlib |  |
+| `completeSpace_iff_ultrafilter` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 417 | `thm:complete-uniform-criteria` | Mathlib |  |
+| `completeSpace_prod_of_nonempty` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 406 | `prop:complete-subspaces`, `prop:complete-uniform-permanence` | Mathlib |  |
 | `complete_of_proper` | Mathlib | instance | `Mathlib/Topology/MetricSpace/ProperSpace.lean`, line 104 | `prop:compact-balls-complete` | Mathlib |  |
 | `completelyNormalSpace_iff_forall_isOpen_normalSpace` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 702 | `thm:completely-normal` | Mathlib |  |
 | `completelyNormalSpace_iff_forall_normalSpace` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 732 | `thm:completely-normal` | Mathlib |  |
 | `completelyRegularSpace_iInf` | Mathlib | lemma | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 130 | `prop:completely-regular` | Mathlib |  |
+| `completelyRegularSpace_iff_exists_uniformSpace` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Uniformizable.lean`, line 119 | `def:uniformisable-space`, `thm:uniformisable-spaces` | Mathlib |  |
 | `completelyRegularSpace_iff_isInducing_stoneCechUnit` | Mathlib | lemma | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 191 | `thm:stone-cech-embedding` | Mathlib |  |
 | `completelyRegularSpace_induced` | Mathlib | lemma | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 125 | `prop:completely-regular` | Mathlib |  |
 | `computable₂_ack` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 387 | `prop:ackermann-computable` | Mathlib |  |
@@ -5116,6 +5232,7 @@ group.
 | `discreteTopology_iff_locallyInjective` | Mathlib | theorem | `Mathlib/Topology/SeparatedMap.lean`, line 159 | `prop:locally-injective-maps` | Mathlib |  |
 | `discreteTopology_iff_nhds` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 386 | `prop:discrete-indiscrete` | Mathlib |  |
 | `discreteTopology_of_noAccPts` | Mathlib | lemma | `Mathlib/Topology/DiscreteSubset.lean`, line 58 | `prop:discrete-subsets` | Mathlib |  |
+| `discreteUniformity_iff_setRelId_mem_uniformity` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/DiscreteUniformity.lean`, line 49 | `ex:uniformities` | Mathlib |  |
 | `disjoin_le` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 265 | `prop:many-one-join` | Mathlib |  |
 | `disjoin_manyOneReducible` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 258 | `prop:many-one-join` | Mathlib |  |
 | `disjoint_interior_frontier` | Mathlib | lemma | `Mathlib/Topology/Closure.lean`, line 514 | `prop:frontier` | Mathlib |  |
@@ -5137,6 +5254,7 @@ group.
 | `eventually_mem_nhds_iff` | Mathlib | theorem | `Mathlib/Topology/Neighborhoods.lean`, line 143 | `prop:neighbourhood-axioms` | Mathlib |  |
 | `eventually_residual` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 187 | `prop:baire-comeagre` | Mathlib |  |
 | `eventually_residual_irrational` | Mathlib | theorem | `Mathlib/Topology/Instances/Irrational.lean`, line 55 | `prop:irrational-numbers-gdelta` | Mathlib |  |
+| `eventually_uniformity_iterate_comp_subset` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 91 | `prop:entourage-bases` | Mathlib |  |
 | `exists_bounded_mem_Icc_of_closed_of_le` | Mathlib | theorem | `Mathlib/Topology/UrysohnsBounded.lean`, line 50 | `thm:urysohn-lemma` | Mathlib |  |
 | `exists_clopen_of_closed_subset_open` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Classes.lean`, line 187 | `thm:clopen-partitions` | Mathlib |  |
 | `exists_clopen_partition_of_clopen_cover` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Classes.lean`, line 202 | `thm:clopen-partitions` | Mathlib |  |
@@ -5236,6 +5354,7 @@ group.
 | `inseparable_iff_closure_eq` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 486 | `prop:inseparable-points`, `prop:t0-criteria` | Mathlib |  |
 | `inseparable_iff_forall_isClosed` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 478 | `prop:inseparable-points` | Mathlib |  |
 | `inseparable_iff_forall_isOpen` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 470 | `prop:inseparable-points` | Mathlib |  |
+| `inseparable_iff_ker_uniformity` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Separation.lean`, line 169 | `prop:uniform-separation` | Mathlib |  |
 | `inseparable_iff_mem_closure` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 482 | `prop:inseparable-points` | Mathlib |  |
 | `inseparable_iff_specializes_and` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 460 | `prop:inseparable-points` | Mathlib |  |
 | `inseparable_pi` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 508 | `prop:specialisation-maps` | Mathlib |  |
@@ -5249,6 +5368,7 @@ group.
 | `instTopologicalSpaceSubtype` | Mathlib | instance | `Mathlib/Topology/Defs/Induced.lean`, line 78 | `def:subspace` | Mathlib |  |
 | `instTopologicalSpaceSum` | Mathlib | instance | `Mathlib/Topology/Constructions/SumProd.lean`, line 50 | `def:sum-topology` | Mathlib |  |
 | `instUniformSpaceProd` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Basic.lean`, line 880 | `def:uniform-structure` | Mathlib |  |
+| `instUniformSpaceSubtype` | Mathlib | instance | `Mathlib/Topology/UniformSpace/Basic.lean`, line 780 | `def:initial-uniformity` | Mathlib |  |
 | `interior` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 122 | `def:interior-closure` | Mathlib |  |
 | `interior_biUnion_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 160 | `prop:baire-countable` | Mathlib |  |
 | `interior_compl` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 345 | `prop:closure`, `thm:open-sets-heyting` | Mathlib |  |
@@ -5289,6 +5409,7 @@ group.
 | `isClosed_iff_ultrafilter` | Mathlib | theorem | `Mathlib/Topology/Ultrafilter.lean`, line 49 | `prop:closure-filters` | Mathlib |  |
 | `isClosed_induced_iff` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 416 | `prop:initial-topologies`, `prop:subspaces` | Mathlib |  |
 | `isClosed_isNowhereDense_iff_compl` | Mathlib | lemma | `Mathlib/Topology/GDelta/Basic.lean`, line 256 | `prop:nowhere-dense` | Mathlib |  |
+| `isClosed_of_spaced_out` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Separation.lean`, line 219 | `prop:uniform-separation` | Mathlib |  |
 | `isClosed_of_subset_discrete_closed` | Mathlib | theorem | `Mathlib/Topology/DiscreteSubset.lean`, line 96 | `prop:closed-discrete-subsets` | Mathlib |  |
 | `isClosed_preCantorSet` | Mathlib | lemma | `Mathlib/Topology/Instances/CantorSet.lean`, line 121 | `prop:cantor-set-basic` | Mathlib |  |
 | `isClosed_property` | Mathlib | theorem | `Mathlib/Topology/DenseEmbedding.lean`, line 335 | `prop:closed-conditions-dense` | Mathlib |  |
@@ -5307,6 +5428,7 @@ group.
 | `isCompactOperator_id_iff_finiteDimensional` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Compact/FiniteDimension.lean`, line 29 | `prop:compact-identity` | Mathlib |  |
 | `isCompactOperator_iff_isCompact_closure_image_ball` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Compact/Basic.lean`, line 184 | `def:compact-operator` | Mathlib |  |
 | `isCompact_cantorSet` | Mathlib | lemma | `Mathlib/Topology/Instances/CantorSet.lean`, line 136 | `prop:cantor-set-basic` | Mathlib |  |
+| `isCompact_closure_interUnionBalls` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 803 | `cor:compact-closure-uniform` | Mathlib |  |
 | `isCompact_closure_of_totallyBounded_quasiComplete` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 582 | `cor:closed-convex-hull-compact`, `thm:quasi-complete-compact` | Mathlib |  |
 | `isCompact_generateFrom` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 556 | `prop:compact-bases`, `thm:alexander-subbase` | Mathlib |  |
 | `isCompact_iff_compactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 1053 | `prop:compact-sets` | Mathlib |  |
@@ -5314,12 +5436,14 @@ group.
 | `isCompact_iff_finite_subcover` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 387 | `def:compact-space`, `thm:compact-criteria` | Mathlib |  |
 | `isCompact_iff_finite_subfamily_closed` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 394 | `thm:compact-criteria` | Mathlib |  |
 | `isCompact_iff_isSeqCompact` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 415 | `prop:metrizable-spaces`, `thm:compact-metric-spaces` | Mathlib |  |
-| `isCompact_iff_totallyBounded_isComplete` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 723 | `prop:completion-properties`, `thm:compact-metric-spaces` | Mathlib |  |
+| `isCompact_iff_totallyBounded_isComplete` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 723 | `prop:complete-uniform-permanence`, `prop:completion-properties`, `thm:compact-metric-spaces`, `thm:compact-uniform` | Mathlib |  |
 | `isCompact_iff_ultrafilter_le_nhds` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 137 | `thm:compact-criteria` | Mathlib |  |
 | `isCompact_isClosed_basis_nhds` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1199 | `prop:locally-compact-r1` | Mathlib |  |
 | `isCompact_open_iff_eq_finite_iUnion_of_isTopologicalBasis` | Mathlib | theorem | `Mathlib/Topology/Compactness/Bases.lean`, line 59 | `prop:compact-bases` | Mathlib |  |
 | `isCompact_pi_infinite` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 1163 | `thm:tychonoff` | Mathlib |  |
 | `isCompact_univ_pi` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 1174 | `thm:tychonoff` | Mathlib |  |
+| `isComplete_iff_clusterPt` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 323 | `thm:complete-uniform-criteria` | Mathlib |  |
+| `isComplete_iff_ultrafilter'` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 335 | `thm:complete-uniform-criteria` | Mathlib |  |
 | `isConnected_connectedComponent` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 541 | `prop:connected-components` | Mathlib |  |
 | `isConnected_iff_connectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 808 | `def:connected-space` | Mathlib |  |
 | `isConnected_univ_pi` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 483 | `thm:products-connected-spaces` | Mathlib |  |
@@ -5384,6 +5508,7 @@ group.
 | `isOpen_empty` | Mathlib | theorem | `Mathlib/Topology/Basic.lean`, line 90 | `prop:open-closed-sets` | Mathlib |  |
 | `isOpen_iSup_iff` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 1036 | `prop:final-topologies`, `prop:lattice-of-topologies` | Mathlib |  |
 | `isOpen_iUnion` | Mathlib | theorem | `Mathlib/Topology/Basic.lean`, line 74 | `prop:open-closed-sets` | Mathlib |  |
+| `isOpen_iff_ball_subset` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Defs.lean`, line 547 | `prop:uniform-topology` | Mathlib |  |
 | `isOpen_iff_mem_nhds` | Mathlib | theorem | `Mathlib/Topology/Neighborhoods.lean`, line 263 | `prop:neighbourhoods` | Mathlib |  |
 | `isOpen_iff_ultrafilter` | Mathlib | theorem | `Mathlib/Topology/Ultrafilter.lean`, line 39 | `prop:closure-filters` | Mathlib |  |
 | `isOpen_induced_iff` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 412 | `prop:initial-topologies` | Mathlib |  |
@@ -5456,8 +5581,13 @@ group.
 | `le_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 206 | `prop:implication-rules` | Mathlib |  |
 | `le_himp_iff` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 193 | `def:heyting-algebra`, `prop:heyting-adjunction` | Mathlib |  |
 | `le_iff_nhds` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 672 | `prop:finer-topology` | Mathlib |  |
+| `le_nhds_iff_adhp_of_cauchy` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 148 | `prop:cauchy-filters` | Mathlib |  |
 | `le_nhds_of_cauchy_adhp` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 140 | `prop:cauchy-sequences` | Mathlib |  |
+| `lebesgue_number_lemma` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Compact.lean`, line 35 | `thm:lebesgue-uniform` | Mathlib |  |
+| `lebesgue_number_lemma_nhds` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Compact.lean`, line 58 | `thm:lebesgue-uniform` | Mathlib |  |
 | `lebesgue_number_lemma_of_metric` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Pseudo/Lemmas.lean`, line 123 | `thm:lebesgue-number` | Mathlib |  |
+| `lebesgue_number_lemma_sUnion` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Compact.lean`, line 115 | `thm:lebesgue-uniform` | Mathlib |  |
+| `lebesgue_number_of_compact_open` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Compact.lean`, line 164 | `prop:compact-thickenings` | Mathlib |  |
 | `lindelofSpace_of_countable_subfamily_closed` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 510 | `thm:lindelof-criteria` | Mathlib |  |
 | `lipschitzWith_iff_dist_le_mul` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Lipschitz.lean`, line 44 | `def:lipschitz-map` | Mathlib |  |
 | `lipschitzWith_thickenedIndicator` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/ThickenedIndicator.lean`, line 257 | `prop:thickened-indicator` | Mathlib |  |
@@ -5524,6 +5654,8 @@ group.
 | `nhdsKer_prod` | Mathlib | lemma | `Mathlib/Topology/NhdsKer.lean`, line 121 | `prop:neighbourhood-kernel` | Mathlib |  |
 | `nhdsKer_subset_nhdsKer_iff_nhdsSet` | Mathlib | lemma | `Mathlib/Topology/NhdsKer.lean`, line 84 | `prop:neighbourhood-kernel` | Mathlib |  |
 | `nhdsSet` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 164 | `def:neighbourhood` | Mathlib |  |
+| `nhdsSet_diagonal_eq_uniformity` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Compact.lean`, line 173 | `thm:compact-uniformity` | Mathlib |  |
+| `nhdsSet_diagonal_le_uniformity` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 180 | `prop:uniform-topology` | Mathlib |  |
 | `nhdsSet_nhdsKer` | Mathlib | lemma | `Mathlib/Topology/NhdsKer.lean`, line 110 | `prop:neighbourhood-kernel` | Mathlib |  |
 | `nhdsWithin` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 141 | `def:neighbourhood`, `def:relative-limit` | Mathlib |  |
 | `nhdsWithin_le_nhds` | Mathlib | theorem | `Mathlib/Topology/NhdsWithin.lean`, line 190 | `prop:neighbourhood-axioms` | Mathlib |  |
@@ -5533,6 +5665,7 @@ group.
 | `nhds_basis_isClopen` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Classes.lean`, line 146 | `prop:zero-dimensional-spaces` | Mathlib |  |
 | `nhds_basis_open_balanced` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean`, line 328 | `prop:balanced-neighbourhoods` | Mathlib |  |
 | `nhds_basis_opens` | Mathlib | theorem | `Mathlib/Topology/Neighborhoods.lean`, line 36 | `prop:filter-convergence`, `prop:neighbourhoods` | Mathlib |  |
+| `nhds_basis_uniformity` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Defs.lean`, line 529 | `prop:uniform-topology` | Mathlib |  |
 | `nhds_discrete` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 346 | `prop:discrete-indiscrete` | Mathlib |  |
 | `nhds_hasBasis_absConvex` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/AbsConvex.lean`, line 247 | `prop:locally-convex-bases` | Mathlib |  |
 | `nhds_hasBasis_absConvex_closed` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/AbsConvex.lean`, line 261 | `prop:locally-convex-bases` | Mathlib |  |
@@ -5609,6 +5742,7 @@ group.
 | `quarter_mem_cantorSet` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 80 | `prop:cantor-set-basic` | Mathlib |  |
 | `r1Space_iff_inseparable_or_disjoint_nhds` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 969 | `def:hausdorff-space` | Mathlib |  |
 | `range_stereographic_symm` | Mathlib | theorem | `Mathlib/Geometry/Manifold/Instances/Sphere.lean`, line 299 | `thm:one-point-sphere` | Mathlib |  |
+| `rationalCauSeqPkg` | Mathlib | def | `Mathlib/Topology/UniformSpace/CompareReals.lean`, line 69 | `ex:completion-rationals` | Mathlib |  |
 | `recursiveIn_empty_iff` | Mathlib | lemma | `Mathlib/Computability/RecursiveIn.lean`, line 229 | `prop:recursive-in-basic` | Mathlib |  |
 | `refinement_of_locallyCompact_sigmaCompact_of_nhds_basis` | Mathlib | theorem | `Mathlib/Topology/Compactness/Paracompact.lean`, line 273 | `thm:locally-compact-paracompact` | Mathlib |  |
 | `refinement_of_locallyCompact_sigmaCompact_of_nhds_basis_set` | Mathlib | theorem | `Mathlib/Topology/Compactness/Paracompact.lean`, line 207 | `thm:locally-compact-paracompact` | Mathlib |  |
@@ -5680,6 +5814,7 @@ group.
 | `sup_himp_distrib` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 280 | `prop:implication-rules` | Mathlib |  |
 | `t0Space_iff_exists_isOpen_xor_mem` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 135 | `def:t0-t1-spaces`, `prop:t0-criteria` | Mathlib |  |
 | `t0Space_iff_inseparable` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 78 | `prop:t0-criteria` | Mathlib |  |
+| `t0Space_iff_ker_uniformity` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Separation.lean`, line 191 | `prop:uniform-separation` | Mathlib |  |
 | `t0Space_iff_nhds_injective` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 106 | `prop:t0-criteria` | Mathlib |  |
 | `t0Space_iff_or_notMem_closure` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 229 | `prop:t0-criteria` | Mathlib |  |
 | `t0Space_of_injective_of_continuous` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 214 | `prop:t0-t1-permanence` | Mathlib |  |
@@ -5720,11 +5855,18 @@ group.
 | `toNat_manyOneEquiv` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 297 | `prop:many-one-natural-numbers` | Mathlib |  |
 | `toNat_manyOneReducible` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 282 | `prop:many-one-natural-numbers` | Mathlib |  |
 | `toTopologicalSpace_prod` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 1014 | `def:uniform-structure` | Mathlib |  |
+| `toTopologicalSpace_subtype` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 1097 | `prop:initial-uniformity` | Mathlib |  |
 | `toWeakSpace` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean`, line 259 | `def:weak-topology` | Mathlib |  |
 | `toWeakSpaceCLM` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean`, line 323 | `prop:weak-topology` | Mathlib |  |
 | `to_compactlyCoherentSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 365 | `prop:compactly-generated-criteria` | Mathlib |  |
 | `top_himp` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 250 | `prop:implication-rules` | Mathlib |  |
+| `top_uniformity` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Basic.lean`, line 471 | `ex:uniformities` | Mathlib |  |
 | `totallyBounded_closure` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 568 | `prop:completion-properties` | Mathlib |  |
+| `totallyBounded_iUnion` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 592 | `prop:totally-bounded-uniform` | Mathlib |  |
+| `totallyBounded_iff_filter` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 715 | `prop:totally-bounded-uniform` | Mathlib |  |
+| `totallyBounded_iff_subset` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 518 | `prop:totally-bounded-uniform` | Mathlib |  |
+| `totallyBounded_iff_ultrafilter` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 719 | `prop:totally-bounded-uniform` | Mathlib |  |
+| `totallyBounded_image_iff` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 391 | `prop:totally-bounded-uniform` | Mathlib |  |
 | `totallyBounded_union` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 633 | `prop:totally-bounded-sets` | Mathlib |  |
 | `totallyDisconnectedSpace_iff_connectedComponent_singleton` | Mathlib | theorem | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 114 | `def:totally-disconnected` | Mathlib |  |
 | `totallyDisconnectedSpace_iff_totallySeparatedSpace` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 944 | `thm:locally-compact-totally-disconnected` | Mathlib |  |
@@ -5742,18 +5884,25 @@ group.
 | `ultrafilter_extend_pure` | Mathlib | lemma | `Mathlib/Topology/Compactification/StoneCech.lean`, line 186 | `thm:ultrafilter-extension` | Mathlib |  |
 | `ultrafilter_isClosed_basic` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 75 | `prop:ultrafilter-space` | Mathlib |  |
 | `ultrafilter_isOpen_basic` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 71 | `prop:ultrafilter-space` | Mathlib |  |
+| `uniformContinuous_comap'` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 550 | `prop:initial-uniformity` | Mathlib |  |
 | `uniformContinuous_dist` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean`, line 238 | `prop:distance-function` | Mathlib |  |
+| `uniformContinuous_iInf_rng` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 731 | `prop:initial-uniformity` | Mathlib |  |
 | `uniformContinuous_inv` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 234 | `prop:uniform-groups` | Mathlib |  |
 | `uniformContinuous_monoidHom_of_continuous` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 584 | `cor:uniform-homomorphisms` | Mathlib |  |
 | `uniformContinuous_mul` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 255 | `prop:uniform-groups` | Mathlib |  |
 | `uniformContinuous_of_continuousAt_one` | Mathlib | theorem | `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean`, line 558 | `cor:uniform-homomorphisms` | Mathlib |  |
+| `uniformContinuous_pi` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Pi.lean`, line 49 | `prop:initial-uniformity` | Mathlib |  |
 | `uniformContinuous_prodMk` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 992 | `def:uniform-structure` | Mathlib |  |
-| `uniformContinuous_uniformly_extend` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 474 | `thm:uniform-extension` | Mathlib |  |
+| `uniformContinuous_uniformly_extend` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 474 | `thm:uniform-extension`, `thm:uniform-space-extension` | Mathlib |  |
+| `uniformSpaceOfCompactR1` | Mathlib | def | `Mathlib/Topology/UniformSpace/OfCompactT2.lean`, line 44 | `thm:compact-uniformity` | Mathlib |  |
 | `uniformity_eq_of_bilipschitz` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Bilipschitz.lean`, line 61 | `prop:bi-lipschitz-maps` | Mathlib |  |
+| `uniformity_hasBasis_closed` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 205 | `prop:uniform-topology` | Mathlib |  |
+| `uniformity_hasBasis_open_symmetric` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 302 | `prop:uniform-topology` | Mathlib |  |
 | `uniformity_prod` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 888 | `def:uniform-structure` | Mathlib |  |
-| `uniformly_extend_of_ind` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 503 | `thm:uniform-extension` | Mathlib |  |
-| `uniformly_extend_spec` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 469 | `thm:uniform-extension` | Mathlib |  |
-| `uniformly_extend_unique` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 506 | `thm:uniform-extension` | Mathlib |  |
+| `uniformly_extend_of_ind` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 503 | `thm:uniform-extension`, `thm:uniform-space-extension` | Mathlib |  |
+| `uniformly_extend_spec` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 469 | `thm:uniform-extension`, `thm:uniform-space-extension` | Mathlib |  |
+| `uniformly_extend_unique` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformEmbedding.lean`, line 506 | `thm:uniform-extension`, `thm:uniform-space-extension` | Mathlib |  |
+| `unique_uniformity_of_compact` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Compact.lean`, line 189 | `thm:compact-uniformity` | Mathlib |  |
 | `upgradeStandardBorel` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 101 | `def:standard-borel` | Mathlib |  |
 | `wellFounded_iff_isEmpty_descending_chain` | Mathlib | theorem | `Mathlib/Order/WellFounded.lean`, line 51 | `prop:accessible-points` | Mathlib |  |
 | `withSeminorms_iff_mem_nhds_isVonNBounded` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 722 | `thm:kolmogorov-normability` | Mathlib |  |

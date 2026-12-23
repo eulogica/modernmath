@@ -1457,6 +1457,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AbsoluteValue.uniformSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbsoluteValue.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "ex:uniformities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Absorbent",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bornology/Absorbs.lean",
@@ -1502,7 +1515,8 @@
   "kind": "def",
   "line": 279,
   "labels": [
-   "thm:metric-completion"
+   "thm:metric-completion",
+   "thm:uniform-completion"
   ],
   "sha256": null,
   "group": 2,
@@ -1515,7 +1529,216 @@
   "kind": "theorem",
   "line": 267,
   "labels": [
-   "thm:metric-completion"
+   "thm:metric-completion",
+   "thm:uniform-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.extend_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "thm:uniform-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.extend_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "thm:uniform-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.extend₂",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "def",
+  "line": 366,
+  "labels": [
+   "prop:uniform-completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.extension₂_coe_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "prop:uniform-completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.isUniformInducing_extend",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "prop:uniform-completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "def",
+  "line": 184,
+  "labels": [
+   "prop:uniform-completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.mapEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "def",
+  "line": 234,
+  "labels": [
+   "prop:uniform-completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.map_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:uniform-completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.map_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:uniform-completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.map_id",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "theorem",
+  "line": 214,
+  "labels": [
+   "prop:uniform-completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.map_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:uniform-completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.ofComplete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "def",
+  "line": 90,
+  "labels": [
+   "prop:uniform-completion-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "def",
+  "line": 342,
+  "labels": [
+   "prop:uniform-completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.uniformContinuous_extend",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "thm:uniform-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.uniformContinuous_extension₂",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "theorem",
+  "line": 385,
+  "labels": [
+   "prop:uniform-completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AbstractCompletion.uniformContinuous_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/AbstractCompletion.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:uniform-completion-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -6897,12 +7120,65 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Cauchy",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "def",
+  "line": 30,
+  "labels": [
+   "def:cauchy-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Cauchy.map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 152,
+  "labels": [
+   "prop:cauchy-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Cauchy.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:cauchy-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CauchyFilter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "thm:uniform-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CauchySeq",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
   "kind": "def",
   "line": 185,
   "labels": [
+   "def:cauchy-filter",
    "def:cauchy-sequence"
   ],
   "sha256": null,
@@ -6930,6 +7206,7 @@
   "line": 771,
   "labels": [
    "prop:quasi-complete",
+   "prop:totally-bounded-uniform",
    "prop:tvs-totally-bounded-sets"
   ],
   "sha256": null,
@@ -7301,6 +7578,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CompactSpace.uniformContinuous_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/HeineCantor.lean",
+  "kind": "theorem",
+  "line": 41,
+  "labels": [
+   "thm:heine-cantor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CompactT2.ExtremallyDisconnected.projective",
   "source": "mathlib",
   "file": "Mathlib/Topology/ExtremallyDisconnected.lean",
@@ -7483,6 +7773,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CompareReals.bourbakiPkg",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/CompareReals.lean",
+  "kind": "def",
+  "line": 101,
+  "labels": [
+   "ex:completion-rationals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompareReals.compareEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/CompareReals.lean",
+  "kind": "def",
+  "line": 105,
+  "labels": [
+   "ex:completion-rationals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompareReals.compare_uc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/CompareReals.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "ex:completion-rationals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompareReals.compare_uc_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/CompareReals.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "ex:completion-rationals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "CompleteLattice",
   "source": "mathlib",
   "file": "Mathlib/Order/CompleteLattice/Defs.lean",
@@ -7517,6 +7859,7 @@
   "line": 369,
   "labels": [
    "def:banach-algebra",
+   "def:cauchy-filter",
    "def:cauchy-sequence"
   ],
   "sha256": null,
@@ -7612,6 +7955,19 @@
   "line": 69,
   "labels": [
    "def:completely-regular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompletelyRegularSpace.exists_uniformSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Uniformizable.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:uniformisable-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -9114,6 +9470,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.uniformContinuous_of_tendsto_cocompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/HeineCantor.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:uniform-continuity-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousAt",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -10439,6 +10808,19 @@
   "line": 149,
   "labels": [
    "def:dense"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Dense.biUnion_uniformity_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 273,
+  "labels": [
+   "prop:uniform-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -11787,6 +12169,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "DiscreteUniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/DiscreteUniformity.lean",
+  "kind": "class",
+  "line": 26,
+  "labels": [
+   "ex:uniformities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteUniformity.eq_pure_of_cauchy",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 459,
+  "labels": [
+   "ex:complete-uniform-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DiscreteUniformity.uniformContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/DiscreteUniformity.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "ex:uniformities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Disjoint.exists_cthickenings",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
@@ -11807,6 +12228,19 @@
   "line": 402,
   "labels": [
    "prop:distance-to-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Disjoint.exists_uniform_thickening",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Compact.lean",
+  "kind": "theorem",
+  "line": 141,
+  "labels": [
+   "prop:compact-thickenings"
   ],
   "sha256": null,
   "group": 2,
@@ -12879,6 +13313,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Equiv.toUniformEquivOfIsUniformInducing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Equiv.lean",
+  "kind": "def",
+  "line": 431,
+  "labels": [
+   "prop:uniform-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Equivalence.eqvGen_eq",
   "source": "mathlib",
   "file": "Mathlib/Logic/Relation.lean",
@@ -13048,6 +13495,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Filter.HasBasis.biInter_biUnion_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Defs.lean",
+  "kind": "theorem",
+  "line": 649,
+  "labels": [
+   "prop:uniform-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.HasBasis.cauchy_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 38,
+  "labels": [
+   "prop:cauchy-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Filter.HasBasis.ge_iff",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Bases/Basic.lean",
@@ -13121,6 +13594,32 @@
   "labels": [
    "prop:continuity-at-point",
    "prop:map-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.HasBasis.uniformContinuous_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Defs.lean",
+  "kind": "theorem",
+  "line": 716,
+  "labels": [
+   "prop:entourage-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.HasBasis.uniformity_closure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "prop:uniform-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -22118,6 +22617,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "HasCompactMulSupport.uniformContinuous_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/HeineCantor.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "prop:uniform-continuity-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Group/Pointwise.lean",
@@ -23832,6 +24344,7 @@
   "line": 448,
   "labels": [
    "prop:complete-subspaces",
+   "prop:complete-uniform-permanence",
    "prop:completion-properties"
   ],
   "sha256": null,
@@ -25091,6 +25604,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCompact.mem_uniformity_of_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/HeineCantor.lean",
+  "kind": "lemma",
+  "line": 120,
+  "labels": [
+   "prop:uniform-continuity-compact"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsCompact.mul",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Monoid.lean",
@@ -25111,6 +25637,19 @@
   "line": 27,
   "labels": [
    "prop:compact-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.nhdsSet_basis_uniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Compact.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "prop:compact-thickenings"
   ],
   "sha256": null,
   "group": 2,
@@ -25288,6 +25827,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsCompact.uniformContinuousAt_of_continuousAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/HeineCantor.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "thm:heine-cantor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsCompact.uniformContinuousOn_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/HeineCantor.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:heine-cantor"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsCompactOperator",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/Compact/Basic.lean",
@@ -25399,6 +25964,7 @@
   "kind": "def",
   "line": 35,
   "labels": [
+   "def:cauchy-filter",
    "def:cauchy-sequence",
    "def:quasi-complete"
   ],
@@ -25413,7 +25979,8 @@
   "kind": "theorem",
   "line": 29,
   "labels": [
-   "prop:complete-subspaces"
+   "prop:complete-subspaces",
+   "prop:complete-uniform-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -25439,7 +26006,8 @@
   "kind": "theorem",
   "line": 339,
   "labels": [
-   "prop:complete-subspaces"
+   "prop:complete-subspaces",
+   "prop:complete-uniform-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -25706,6 +26274,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsDenseInducing.continuous_extend_of_cauchy",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/CompleteSeparated.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "prop:extension-cauchy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsDenseInducing.dense_image",
   "source": "mathlib",
   "file": "Mathlib/Topology/DenseEmbedding.lean",
@@ -25792,6 +26373,19 @@
   "line": 81,
   "labels": [
    "prop:dense-compact-interior"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsDenseInducing.isUniformInducing_extend",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "lemma",
+  "line": 560,
+  "labels": [
+   "thm:uniform-space-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -29439,6 +30033,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsUltraUniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Ultra/Basic.lean",
+  "kind": "class",
+  "line": 85,
+  "labels": [
+   "def:non-archimedean-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltraUniformity.cauchyFilter_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Ultra/Completion.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "prop:non-archimedean-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltraUniformity.comap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Ultra/Constructions.lean",
+  "kind": "lemma",
+  "line": 39,
+  "labels": [
+   "prop:non-archimedean-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltraUniformity.completion_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Ultra/Completion.lean",
+  "kind": "lemma",
+  "line": 75,
+  "labels": [
+   "prop:non-archimedean-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltraUniformity.iInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Ultra/Constructions.lean",
+  "kind": "lemma",
+  "line": 65,
+  "labels": [
+   "prop:non-archimedean-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltraUniformity.inf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Ultra/Constructions.lean",
+  "kind": "lemma",
+  "line": 48,
+  "labels": [
+   "prop:non-archimedean-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltraUniformity.pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Ultra/Constructions.lean",
+  "kind": "instance",
+  "line": 77,
+  "labels": [
+   "prop:non-archimedean-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltraUniformity.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Ultra/Constructions.lean",
+  "kind": "instance",
+  "line": 60,
+  "labels": [
+   "prop:non-archimedean-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUltraUniformity.separationQuotient_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Ultra/Completion.lean",
+  "kind": "lemma",
+  "line": 70,
+  "labels": [
+   "prop:non-archimedean-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsUltrametricDist",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Ultra/Basic.lean",
@@ -29635,6 +30346,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsUniformEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Defs.lean",
+  "kind": "structure",
+  "line": 742,
+  "labels": [
+   "def:uniform-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformEmbedding.isEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "lemma",
+  "line": 215,
+  "labels": [
+   "prop:uniform-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsUniformGroup",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean",
@@ -29753,13 +30490,40 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsUniformInducing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Defs.lean",
+  "kind": "structure",
+  "line": 734,
+  "labels": [
+   "def:uniform-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsUniformInducing.cauchy_map_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
   "kind": "theorem",
   "line": 73,
   "labels": [
-   "prop:bi-lipschitz-maps"
+   "prop:bi-lipschitz-maps",
+   "prop:cauchy-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformInducing.completeSpace_congr",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "prop:complete-uniform-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -29772,7 +30536,112 @@
   "kind": "theorem",
   "line": 271,
   "labels": [
-   "prop:bi-lipschitz-maps"
+   "prop:bi-lipschitz-maps",
+   "prop:complete-uniform-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformInducing.isInducing",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:uniform-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformInducing.isUltraUniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Ultra/Completion.lean",
+  "kind": "lemma",
+  "line": 29,
+  "labels": [
+   "prop:non-archimedean-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformInducing.isUniformEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:uniform-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformInducing.of_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:uniform-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformInducing.of_comp_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:uniform-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformInducing.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "prop:uniform-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformInducing.uniformContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:uniform-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUniformInducing.uniformContinuous_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:uniform-embeddings"
   ],
   "sha256": null,
   "group": 2,
@@ -46641,7 +47510,8 @@
   "kind": "instance",
   "line": 108,
   "labels": [
-   "prop:complete-subspaces"
+   "prop:complete-subspaces",
+   "prop:complete-uniform-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -46839,6 +47709,19 @@
   "line": 67,
   "labels": [
    "prop:totally-disconnected-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.uniformSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Pi.lean",
+  "kind": "instance",
+  "line": 29,
+  "labels": [
+   "def:initial-uniformity"
   ],
   "sha256": null,
   "group": 2,
@@ -49626,6 +50509,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Rat.uniformSpace_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/CompareReals.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "ex:completion-rationals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.ball_eq_Ioo",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
@@ -51005,6 +51901,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SeparationQuotient.isUniformInducing_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "lemma",
+  "line": 113,
+  "labels": [
+   "prop:uniform-separation-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SeparationQuotient.lift",
   "source": "mathlib",
   "file": "Mathlib/Topology/Inseparable.lean",
@@ -51012,6 +51921,32 @@
   "line": 708,
   "labels": [
    "thm:separation-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.lift'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Separation.lean",
+  "kind": "def",
+  "line": 301,
+  "labels": [
+   "prop:uniform-separation-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.lift'_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Separation.lean",
+  "kind": "theorem",
+  "line": 305,
+  "labels": [
+   "prop:uniform-separation-quotient"
   ],
   "sha256": null,
   "group": 2,
@@ -51031,6 +51966,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SeparationQuotient.map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Separation.lean",
+  "kind": "def",
+  "line": 316,
+  "labels": [
+   "prop:uniform-separation-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.map_mk",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Separation.lean",
+  "kind": "theorem",
+  "line": 318,
+  "labels": [
+   "prop:uniform-separation-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SeparationQuotient.map_mk_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Inseparable.lean",
@@ -51038,6 +51999,19 @@
   "line": 672,
   "labels": [
    "thm:separation-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.map_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Separation.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "prop:uniform-separation-quotient"
   ],
   "sha256": null,
   "group": 2,
@@ -51129,6 +52103,58 @@
   "line": 122,
   "labels": [
    "prop:hausdorff-quotients"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.uniformContinuous_dom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Separation.lean",
+  "kind": "theorem",
+  "line": 275,
+  "labels": [
+   "prop:uniform-separation-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.uniformContinuous_lift'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Separation.lean",
+  "kind": "theorem",
+  "line": 309,
+  "labels": [
+   "prop:uniform-separation-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.uniformContinuous_map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Separation.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "prop:uniform-separation-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeparationQuotient.uniformity_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Separation.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "prop:uniform-separation-quotient"
   ],
   "sha256": null,
   "group": 2,
@@ -52290,6 +53316,58 @@
   "line": 656,
   "labels": [
    "def:term-definable-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SetRel.IsSymm",
+  "source": "mathlib",
+  "file": "Mathlib/Basic/Rel.lean",
+  "kind": "abbrev",
+  "line": 445,
+  "labels": [
+   "def:entourage-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SetRel.ball",
+  "source": "mathlib",
+  "file": "Mathlib/Basic/Rel.lean",
+  "kind": "def",
+  "line": 358,
+  "labels": [
+   "def:entourage-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SetRel.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Basic/Rel.lean",
+  "kind": "def",
+  "line": 150,
+  "labels": [
+   "def:entourage-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SetRel.inv",
+  "source": "mathlib",
+  "file": "Mathlib/Basic/Rel.lean",
+  "kind": "def",
+  "line": 98,
+  "labels": [
+   "def:entourage-base"
   ],
   "sha256": null,
   "group": 2,
@@ -56636,6 +57714,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalSpace.isTopologicalBasis_clopens",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 141,
+  "labels": [
+   "prop:non-archimedean-balls",
+   "thm:zero-dimensional-uniformisable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace.isTopologicalBasis_of_isOpen_of_nhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -58820,7 +59912,8 @@
   "line": 484,
   "labels": [
    "def:quasi-complete",
-   "def:totally-bounded"
+   "def:totally-bounded",
+   "def:totally-bounded-uniform"
   ],
   "sha256": null,
   "group": 2,
@@ -58834,6 +59927,7 @@
   "line": 563,
   "labels": [
    "prop:totally-bounded-sets",
+   "prop:totally-bounded-uniform",
    "prop:tvs-totally-bounded-sets"
   ],
   "sha256": null,
@@ -58861,7 +59955,8 @@
   "kind": "theorem",
   "line": 666,
   "labels": [
-   "prop:totally-bounded-sets"
+   "prop:totally-bounded-sets",
+   "prop:totally-bounded-uniform"
   ],
   "sha256": null,
   "group": 2,
@@ -58887,7 +59982,8 @@
   "kind": "theorem",
   "line": 750,
   "labels": [
-   "cor:compact-closure-complete"
+   "cor:compact-closure-complete",
+   "cor:compact-closure-uniform"
   ],
   "sha256": null,
   "group": 2,
@@ -58941,6 +60037,7 @@
   "line": 540,
   "labels": [
    "prop:totally-bounded-sets",
+   "prop:totally-bounded-uniform",
    "prop:tvs-totally-bounded-sets"
   ],
   "sha256": null,
@@ -60665,6 +61762,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UniformEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Equiv.lean",
+  "kind": "structure",
+  "line": 34,
+  "labels": [
+   "def:uniform-embedding"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "UniformEquiv.inv",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean",
@@ -60672,6 +61782,32 @@
   "line": 359,
   "labels": [
    "prop:uniformities-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformEquiv.isUniformEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Equiv.lean",
+  "kind": "lemma",
+  "line": 219,
+  "labels": [
+   "prop:uniform-embeddings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformEquiv.ofIsUniformEmbedding",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Equiv.lean",
+  "kind": "def",
+  "line": 225,
+  "labels": [
+   "prop:uniform-embeddings"
   ],
   "sha256": null,
   "group": 2,
@@ -60697,7 +61833,9 @@
   "kind": "def",
   "line": 292,
   "labels": [
-   "def:metric-completion"
+   "def:metric-completion",
+   "def:uniform-completion",
+   "thm:uniform-completion"
   ],
   "sha256": null,
   "group": 2,
@@ -60710,7 +61848,8 @@
   "kind": "def",
   "line": 373,
   "labels": [
-   "prop:completion-map"
+   "prop:completion-map",
+   "prop:uniform-completion-properties"
   ],
   "sha256": null,
   "group": 2,
@@ -60725,6 +61864,20 @@
   "labels": [
    "thm:raikov-completion",
    "thm:weil-completion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Completion.cPkg",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Completion.lean",
+  "kind": "def",
+  "line": 331,
+  "labels": [
+   "def:uniform-completion",
+   "thm:uniform-completion"
   ],
   "sha256": null,
   "group": 2,
@@ -60764,7 +61917,8 @@
   "kind": "def",
   "line": 530,
   "labels": [
-   "prop:completion-map"
+   "prop:completion-map",
+   "prop:uniform-completion-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -60778,7 +61932,8 @@
   "line": 326,
   "labels": [
    "def:metric-completion",
-   "thm:metric-completion"
+   "thm:metric-completion",
+   "thm:uniform-completion"
   ],
   "sha256": null,
   "group": 2,
@@ -60872,7 +62027,8 @@
   "kind": "theorem",
   "line": 318,
   "labels": [
-   "prop:completion-map"
+   "prop:completion-map",
+   "thm:uniform-completion"
   ],
   "sha256": null,
   "group": 2,
@@ -60977,7 +62133,8 @@
   "kind": "theorem",
   "line": 544,
   "labels": [
-   "prop:completion-map"
+   "prop:completion-map",
+   "prop:uniform-completion-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -60990,7 +62147,8 @@
   "kind": "theorem",
   "line": 549,
   "labels": [
-   "prop:completion-map"
+   "prop:completion-map",
+   "prop:uniform-completion-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -61004,6 +62162,149 @@
   "line": 482,
   "labels": [
    "prop:completion-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.Core.mkOfBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Defs.lean",
+  "kind": "def",
+  "line": 157,
+  "labels": [
+   "prop:entourage-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.comap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "abbrev",
+  "line": 486,
+  "labels": [
+   "def:initial-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.comap_comap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 515,
+  "labels": [
+   "prop:initial-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.comap_iInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 524,
+  "labels": [
+   "prop:initial-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.complete_of_cauchySeq_tendsto",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 911,
+  "labels": [
+   "thm:sequential-completeness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.complete_of_convergent_controlled_sequences",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 898,
+  "labels": [
+   "thm:sequential-completeness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.hasBasis_ofFun",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/OfFun.lean",
+  "kind": "theorem",
+  "line": 51,
+  "labels": [
+   "ex:uniformities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.hasBasis_symmetric",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Defs.lean",
+  "kind": "theorem",
+  "line": 366,
+  "labels": [
+   "prop:entourage-bases"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.isClopen_ball_of_isSymm_of_isTrans_of_mem_uniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 124,
+  "labels": [
+   "prop:non-archimedean-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.isGLB_sInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "def:initial-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.le_def",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 325,
+  "labels": [
+   "def:initial-uniformity"
   ],
   "sha256": null,
   "group": 2,
@@ -61043,6 +62344,32 @@
   "line": 179,
   "labels": [
    "thm:metrizable-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.nhds_basis_clopens",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Ultra/Basic.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:non-archimedean-balls"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.ofFun",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/OfFun.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "ex:uniformities"
   ],
   "sha256": null,
   "group": 2,
@@ -61094,7 +62421,73 @@
   "kind": "instance",
   "line": 81,
   "labels": [
-   "thm:groups-completely-regular"
+   "thm:groups-completely-regular",
+   "thm:uniformisable-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.toTopologicalSpace_comap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 615,
+  "labels": [
+   "prop:initial-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.toTopologicalSpace_iInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 632,
+  "labels": [
+   "prop:initial-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.toTopologicalSpace_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 611,
+  "labels": [
+   "prop:initial-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.toTopologicalSpace_top",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 630,
+  "labels": [
+   "ex:uniformities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UniformSpace.to_regularSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Separation.lean",
+  "kind": "instance",
+  "line": 116,
+  "labels": [
+   "prop:uniform-separation"
   ],
   "sha256": null,
   "group": 2,
@@ -64201,6 +65594,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "cauchySeq_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "def:cauchy-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "cauchySeq_iff_le_tendsto_0",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Cauchy.lean",
@@ -64234,7 +65640,73 @@
   "line": 430,
   "labels": [
    "def:cauchy-sequence",
-   "thm:complete-criteria"
+   "thm:complete-criteria",
+   "thm:sequential-completeness"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cauchySeq_tendsto_of_isComplete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 435,
+  "labels": [
+   "thm:complete-uniform-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cauchy_comap_uniformSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "lemma",
+  "line": 108,
+  "labels": [
+   "prop:cauchy-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cauchy_iInf_uniformSpace'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "prop:cauchy-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cauchy_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "prop:cauchy-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "cauchy_pi_iff'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Pi.lean",
+  "kind": "lemma",
+  "line": 99,
+  "labels": [
+   "prop:cauchy-filters"
   ],
   "sha256": null,
   "group": 2,
@@ -64430,6 +65902,19 @@
   "line": 84,
   "labels": [
    "prop:derived-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "closure_eq_uniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:uniform-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -64990,7 +66475,47 @@
   "kind": "theorem",
   "line": 317,
   "labels": [
-   "def:cauchy-sequence"
+   "def:cauchy-sequence",
+   "thm:complete-uniform-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "completeSpace_extension",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 333,
+  "labels": [
+   "prop:complete-uniform-permanence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "completeSpace_iff_isComplete_range",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "prop:uniform-completion-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "completeSpace_iff_ultrafilter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 417,
+  "labels": [
+   "thm:complete-uniform-criteria"
   ],
   "sha256": null,
   "group": 2,
@@ -65003,7 +66528,8 @@
   "kind": "lemma",
   "line": 406,
   "labels": [
-   "prop:complete-subspaces"
+   "prop:complete-subspaces",
+   "prop:complete-uniform-permanence"
   ],
   "sha256": null,
   "group": 2,
@@ -65056,6 +66582,20 @@
   "line": 130,
   "labels": [
    "prop:completely-regular"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "completelyRegularSpace_iff_exists_uniformSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Uniformizable.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "def:uniformisable-space",
+   "thm:uniformisable-spaces"
   ],
   "sha256": null,
   "group": 2,
@@ -66598,6 +68138,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "discreteUniformity_iff_setRelId_mem_uniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/DiscreteUniformity.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "ex:uniformities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "disjoin_le",
   "source": "mathlib",
   "file": "Mathlib/Computability/Reduce.lean",
@@ -66865,6 +68418,19 @@
   "line": 55,
   "labels": [
    "prop:irrational-numbers-gdelta"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eventually_uniformity_iterate_comp_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 91,
+  "labels": [
+   "prop:entourage-bases"
   ],
   "sha256": null,
   "group": 2,
@@ -68162,6 +69728,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "inseparable_iff_ker_uniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Separation.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "prop:uniform-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "inseparable_iff_mem_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Inseparable.lean",
@@ -68325,6 +69904,19 @@
   "line": 880,
   "labels": [
    "def:uniform-structure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "instUniformSpaceSubtype",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "instance",
+  "line": 780,
+  "labels": [
+   "def:initial-uniformity"
   ],
   "sha256": null,
   "group": 2,
@@ -68853,6 +70445,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isClosed_of_spaced_out",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Separation.lean",
+  "kind": "theorem",
+  "line": 219,
+  "labels": [
+   "prop:uniform-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClosed_of_subset_discrete_closed",
   "source": "mathlib",
   "file": "Mathlib/Topology/DiscreteSubset.lean",
@@ -69088,6 +70693,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isCompact_closure_interUnionBalls",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 803,
+  "labels": [
+   "cor:compact-closure-uniform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isCompact_closure_of_totallyBounded_quasiComplete",
   "source": "mathlib",
   "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
@@ -69189,8 +70807,10 @@
   "kind": "theorem",
   "line": 723,
   "labels": [
+   "prop:complete-uniform-permanence",
    "prop:completion-properties",
-   "thm:compact-metric-spaces"
+   "thm:compact-metric-spaces",
+   "thm:compact-uniform"
   ],
   "sha256": null,
   "group": 2,
@@ -69256,6 +70876,32 @@
   "line": 1174,
   "labels": [
    "thm:tychonoff"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isComplete_iff_clusterPt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 323,
+  "labels": [
+   "thm:complete-uniform-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isComplete_iff_ultrafilter'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 335,
+  "labels": [
+   "thm:complete-uniform-criteria"
   ],
   "sha256": null,
   "group": 2,
@@ -70093,6 +71739,19 @@
   "line": 74,
   "labels": [
    "prop:open-closed-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isOpen_iff_ball_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Defs.lean",
+  "kind": "lemma",
+  "line": 547,
+  "labels": [
+   "prop:uniform-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -71042,6 +72701,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "le_nhds_iff_adhp_of_cauchy",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:cauchy-filters"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "le_nhds_of_cauchy_adhp",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
@@ -71055,6 +72727,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "lebesgue_number_lemma",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Compact.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "thm:lebesgue-uniform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lebesgue_number_lemma_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Compact.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "thm:lebesgue-uniform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "lebesgue_number_lemma_of_metric",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Lemmas.lean",
@@ -71062,6 +72760,32 @@
   "line": 123,
   "labels": [
    "thm:lebesgue-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lebesgue_number_lemma_sUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Compact.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:lebesgue-uniform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "lebesgue_number_of_compact_open",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Compact.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:compact-thickenings"
   ],
   "sha256": null,
   "group": 2,
@@ -71928,6 +73652,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "nhdsSet_diagonal_eq_uniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Compact.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "thm:compact-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhdsSet_diagonal_le_uniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "prop:uniform-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "nhdsSet_nhdsKer",
   "source": "mathlib",
   "file": "Mathlib/Topology/NhdsKer.lean",
@@ -72041,6 +73791,19 @@
   "labels": [
    "prop:filter-convergence",
    "prop:neighbourhoods"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "nhds_basis_uniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Defs.lean",
+  "kind": "theorem",
+  "line": 529,
+  "labels": [
+   "prop:uniform-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -73037,6 +74800,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "rationalCauSeqPkg",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/CompareReals.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "ex:completion-rationals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "recursiveIn_empty_iff",
   "source": "mathlib",
   "file": "Mathlib/Computability/RecursiveIn.lean",
@@ -73965,6 +75741,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "t0Space_iff_ker_uniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Separation.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:uniform-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "t0Space_iff_nhds_injective",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -74486,6 +76275,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "toTopologicalSpace_subtype",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 1097,
+  "labels": [
+   "prop:initial-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "toWeakSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean",
@@ -74538,6 +76340,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "top_uniformity",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "lemma",
+  "line": 471,
+  "labels": [
+   "ex:uniformities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "totallyBounded_closure",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
@@ -74545,6 +76360,71 @@
   "line": 568,
   "labels": [
    "prop:completion-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "totallyBounded_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "lemma",
+  "line": 592,
+  "labels": [
+   "prop:totally-bounded-uniform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "totallyBounded_iff_filter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 715,
+  "labels": [
+   "prop:totally-bounded-uniform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "totallyBounded_iff_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 518,
+  "labels": [
+   "prop:totally-bounded-uniform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "totallyBounded_iff_ultrafilter",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
+  "kind": "theorem",
+  "line": 719,
+  "labels": [
+   "prop:totally-bounded-uniform"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "totallyBounded_image_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/UniformEmbedding.lean",
+  "kind": "lemma",
+  "line": 391,
+  "labels": [
+   "prop:totally-bounded-uniform"
   ],
   "sha256": null,
   "group": 2,
@@ -74773,6 +76653,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "uniformContinuous_comap'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 550,
+  "labels": [
+   "prop:initial-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "uniformContinuous_dist",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Pseudo/Constructions.lean",
@@ -74780,6 +76673,19 @@
   "line": 238,
   "labels": [
    "prop:distance-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformContinuous_iInf_rng",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 731,
+  "labels": [
+   "prop:initial-uniformity"
   ],
   "sha256": null,
   "group": 2,
@@ -74838,6 +76744,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "uniformContinuous_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Pi.lean",
+  "kind": "theorem",
+  "line": 49,
+  "labels": [
+   "prop:initial-uniformity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "uniformContinuous_prodMk",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Basic.lean",
@@ -74857,7 +76776,21 @@
   "kind": "theorem",
   "line": 474,
   "labels": [
-   "thm:uniform-extension"
+   "thm:uniform-extension",
+   "thm:uniform-space-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformSpaceOfCompactR1",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/OfCompactT2.lean",
+  "kind": "def",
+  "line": 44,
+  "labels": [
+   "thm:compact-uniformity"
   ],
   "sha256": null,
   "group": 2,
@@ -74871,6 +76804,32 @@
   "line": 61,
   "labels": [
    "prop:bi-lipschitz-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformity_hasBasis_closed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:uniform-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "uniformity_hasBasis_open_symmetric",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Basic.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "prop:uniform-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -74896,7 +76855,8 @@
   "kind": "theorem",
   "line": 503,
   "labels": [
-   "thm:uniform-extension"
+   "thm:uniform-extension",
+   "thm:uniform-space-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -74909,7 +76869,8 @@
   "kind": "theorem",
   "line": 469,
   "labels": [
-   "thm:uniform-extension"
+   "thm:uniform-extension",
+   "thm:uniform-space-extension"
   ],
   "sha256": null,
   "group": 2,
@@ -74922,7 +76883,21 @@
   "kind": "theorem",
   "line": 506,
   "labels": [
-   "thm:uniform-extension"
+   "thm:uniform-extension",
+   "thm:uniform-space-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "unique_uniformity_of_compact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/Compact.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "thm:compact-uniformity"
   ],
   "sha256": null,
   "group": 2,

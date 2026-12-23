@@ -1,0 +1,207 @@
+\section{Compact uniform spaces and uniformisable spaces}\label{sec:compact-uniform-spaces}
+
+This section compares uniformities with topologies. The topology of a uniformity is completely regular, and every
+completely regular topology is the topology of a uniformity (Theorem~\ref{thm:uniformisable-spaces}). In general there
+are several such uniformities, but a compact Hausdorff space has exactly one, whose entourages are the neighbourhoods
+of the diagonal (Theorem~\ref{thm:compact-uniformity}). By the Heine--Cantor theorem, continuous maps from compact
+uniform spaces to uniform spaces are uniformly continuous (Theorem~\ref{thm:heine-cantor}). These results rest on a
+lemma on open coverings (Theorem~\ref{thm:lebesgue-uniform}), which for pseudometric spaces is Lebesgue's covering
+lemma (Theorem~\ref{thm:lebesgue-number}).
+
+We use the notation $V\circ W$, $V(x)$ and $V(M)$ of Definition~\ref{def:entourage-base}. Compact spaces and uniform
+spaces need not be Hausdorff spaces.
+
+\begin{theorem}[Lebesgue's covering lemma]\label{thm:lebesgue-uniform}
+\uses{def:uniform-structure, def:entourage-base, def:compact-space}
+\source{\cite[Chapter~6, Theorem~33]{Kelley1975}}
+Let $X$ be a uniform space, $K\subseteq X$ a compact set and $(U_i)_{i\in I}$ a family of open subsets of $X$ with
+$K\subseteq\bigcup_{i\in I}U_i$. There is an entourage $V$ such that for every $x\in K$ there is $i\in I$ with
+$V(x)\subseteq U_i$.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:uniform-topology, prop:entourage-bases}
+For $x\in K$ choose $i(x)\in I$ with $x\in U_{i(x)}$ and an entourage $W_x$ with $(W_x\circ W_x)(x)\subseteq U_{i(x)}$
+(Propositions~\ref{prop:uniform-topology} and~\ref{prop:entourage-bases}). The interiors of the sets $W_x(x)$ cover
+$K$, so there are $x_1,\dots,x_n\in K$ with $K\subseteq\bigcup_{k=1}^nW_{x_k}(x_k)$. Let $V=\bigcap_{k=1}^nW_{x_k}$.
+For $x\in K$ there is $k$ with $x\in W_{x_k}(x_k)$, and $V(x)\subseteq W_{x_k}(W_{x_k}(x_k))\subseteq U_{i(x_k)}$.
+\end{proof}
+
+\begin{proposition}[Neighbourhoods of compact sets]\label{prop:compact-thickenings}
+\uses{def:uniform-structure, def:entourage-base, def:compact-space, def:neighbourhood}
+\source{\cite[Chapter~II, \S4, no.~3, Corollary to Proposition~4]{Bourbaki1989};
+  \cite[Lemma~8.2.5]{Engelking1989}; \cite[Chapter~II, \S4, no.~3, Proposition~4]{Bourbaki1989}}
+Let $X$ be a uniform space and $K\subseteq X$ a compact set.
+\begin{enumerate}
+\item The sets $V(K)$ for the entourages $V$ of $X$ form a fundamental system of neighbourhoods of $K$.
+\item If $F\subseteq X$ is closed and $K\cap F=\emptyset$, there is an entourage $V$ with $V(K)\cap V(F)=\emptyset$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:lebesgue-uniform, prop:neighbourhoods, prop:entourage-bases}
+(1) The set $V(K)$ is a neighbourhood of every point of $K$, so it is a neighbourhood of $K$
+(Proposition~\ref{prop:neighbourhoods}). Let $U$ be an open set with $K\subseteq U$. By
+Theorem~\ref{thm:lebesgue-uniform}, for the family with the one member $U$, there is an entourage $V$ with
+$V(x)\subseteq U$ for all $x\in K$, that is, $V(K)\subseteq U$.
+
+(2) By (1) there is an entourage $U$ with $U(K)\subseteq X\setminus F$. Let $V$ be a symmetric entourage with
+$V\circ V\subseteq U$ (Proposition~\ref{prop:entourage-bases}). If $z\in V(k)\cap V(y)$ with $k\in K$ and $y\in F$,
+then $(k,z)$ and $(z,y)$ belong to $V$, so $y\in U(k)$, a contradiction.
+\end{proof}
+
+\begin{definition}[Uniformisable space]\label{def:uniformisable-space}
+\uses{def:uniform-structure}
+\source{\cite[Chapter~II, \S4, no.~1, Definition~1]{Bourbaki1989}}
+A uniformity on a topological space $X$ is \emph{compatible with the topology} of $X$ if this topology is the topology
+of the uniformity. The space $X$ is \emph{uniformisable} if there is a uniformity on $X$ that is compatible with its
+topology.
+\end{definition}
+
+\begin{theorem}[Uniformisable spaces]\label{thm:uniformisable-spaces}
+\uses{def:uniformisable-space, def:completely-regular, def:t0-t1-spaces}
+\source{\cite[Chapter~6, Corollary~17]{Kelley1975}; \cite[Theorem~8.1.20]{Engelking1989}}
+A topological space is uniformisable if and only if it is completely regular. In particular, a topological space has a
+compatible uniformity and is a $T_0$ space if and only if it is a Tychonoff space.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:initial-uniformity, prop:entourage-bases, prop:uniform-topology, thm:metrizable-uniformity, prop:metric-balls, prop:distance-function}
+Let $X$ be completely regular, and let $C$ be the set of all continuous functions $f\colon X\to[0,1]$. Let
+$\mathcal{U}$ be the initial uniformity on $X$ for the functions $f\in C$ and the uniformity of the metric $|s-t|$ on
+$[0,1]$. Its topology $\mathcal{T}'$ is the initial topology for the functions $f\in C$
+(Proposition~\ref{prop:initial-uniformity}), so it is coarser than the topology $\mathcal{T}$ of $X$. Let
+$U\in\mathcal{T}$ and $x\in U$. There is $f\in C$ with $f(x)=0$ and $f(y)=1$ for all $y\in X\setminus U$. The set
+$\{y:f(y)<\frac12\}$ belongs to $\mathcal{T}'$, contains $x$ and is contained in $U$. So $U\in\mathcal{T}'$, and
+$\mathcal{T}'=\mathcal{T}$.
+
+Conversely, let $X$ carry the topology of a uniformity $\mathcal{U}$, let $F\subseteq X$ be closed and
+$x\in X\setminus F$. There is $V_0\in\mathcal{U}$ with $V_0(x)\cap F=\emptyset$
+(Proposition~\ref{prop:uniform-topology}). By Proposition~\ref{prop:entourage-bases} there are symmetric entourages
+$V_1,V_2,\dots$ in $\mathcal{U}$ with $V_{n+1}\circ V_{n+1}\subseteq V_n$ for all $n\ge0$. The sets $V_n$ with $n\ge1$
+are decreasing, so they form a fundamental system of entourages of a uniformity $\mathcal{U}'\subseteq\mathcal{U}$. By
+Theorem~\ref{thm:metrizable-uniformity} it is the uniformity of a pseudometric $d$ on $X$. The topology of $X$ is
+finer than the topology of $d$ (Proposition~\ref{prop:initial-uniformity}(4)), so the function $y\mapsto d(x,y)$ on
+$X$ is continuous (Proposition~\ref{prop:distance-function}). There is $\varepsilon>0$ with
+$\{(a,b):d(a,b)<\varepsilon\}\subseteq V_1\subseteq V_0$. The function $f(y)=\min(1,\frac1\varepsilon d(x,y))$ is
+continuous, $f(x)=0$, and if $y\in F$, then $y\notin V_0(x)$, so $d(x,y)\ge\varepsilon$ and $f(y)=1$. So $X$ is
+completely regular.
+
+The last claim follows, since a Tychonoff space is a completely regular $T_0$ space.
+\end{proof}
+
+\begin{theorem}[Uniformity of a compact space]\label{thm:compact-uniformity}
+\uses{def:uniformisable-space, def:compact-space, def:hausdorff-space, def:neighbourhood, def:product-topology, def:cauchy-filter, def:totally-bounded-uniform}
+\source{\cite[Chapter~II, \S4, no.~1, Theorem~1]{Bourbaki1989}; \cite[Theorem~8.3.13]{Engelking1989};
+  \cite[Chapter~6, Theorems~29 and~30]{Kelley1975}}
+Let $X$ be a compact space.
+\begin{enumerate}
+\item If a uniformity on $X$ is compatible with the topology, its entourages are the neighbourhoods of the diagonal in
+$X\times X$. So there is at most one such uniformity, and with it $X$ is complete and totally bounded.
+\item If $X$ is an $R_1$ space, for example a Hausdorff space, the neighbourhoods of the diagonal are the entourages
+of a uniformity that is compatible with the topology.
+\end{enumerate}
+So a compact Hausdorff space has exactly one compatible uniformity.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:lebesgue-uniform, prop:uniform-topology, thm:compact-uniform, prop:compact-sets-r1, prop:compact-sets, prop:hausdorff-hierarchy, cor:normal-completely-regular, thm:uniformisable-spaces, def:normal-space}
+(1) Every entourage is a neighbourhood of the diagonal (Proposition~\ref{prop:uniform-topology}). Let $W$ be a
+neighbourhood of the diagonal. For every $x\in X$ there is an open set $O_x$ with $x\in O_x$ and
+$O_x\times O_x\subseteq W$. By Theorem~\ref{thm:lebesgue-uniform} there is an entourage $V$ such that every set $V(y)$
+is contained in some $O_x$. If $(y,z)\in V$, then $y,z\in V(y)\subseteq O_x$ for some $x$, so $(y,z)\in W$. Hence
+$V\subseteq W$, and $W$ is an entourage. The space $X$ is complete and totally bounded by
+Theorem~\ref{thm:compact-uniform}.
+
+(2) Closed subsets of $X$ are compact (Proposition~\ref{prop:compact-sets}), so disjoint closed subsets of $X$ are
+separated by neighbourhoods (Proposition~\ref{prop:compact-sets-r1}), that is, $X$ is normal. As $X$ is an $R_1$
+space, it is an $R_0$ space (Proposition~\ref{prop:hausdorff-hierarchy}), so it is completely regular
+(Corollary~\ref{cor:normal-completely-regular}). By Theorem~\ref{thm:uniformisable-spaces} there is a compatible
+uniformity, and its entourages are the neighbourhoods of the diagonal by (1).
+\end{proof}
+
+\begin{theorem}[Heine--Cantor theorem]\label{thm:heine-cantor}
+\uses{def:uniform-structure, def:entourage-base, def:compact-space, def:continuous-map, def:cauchy-filter, def:hausdorff-space, def:dense, def:initial-uniformity}
+\source{\cite[Chapter~II, \S4, no.~1, Theorem~2]{Bourbaki1989}; \cite[Chapter~6, Theorem~31]{Kelley1975};
+  \cite[Part~B, \S3, Lehrsatz~6, p.~188]{Heine1872};
+  \cite[Chapter~II, \S4, no.~1, Corollary to Theorem~2]{Bourbaki1989}}
+Let $X$ and $Y$ be uniform spaces.
+\begin{enumerate}
+\item If $X$ is compact, every continuous map $f\colon X\to Y$ is uniformly continuous.
+\item Let $K\subseteq X$ be compact and let $f\colon X\to Y$ be a map that is continuous at every point of $K$. For
+every entourage $V'$ of $Y$ there is an entourage $V$ of $X$ with $(f(x),f(y))\in V'$ for all $x\in K$ and
+$y\in V(x)$.
+\item Let $X$ be compact, $A\subseteq X$ dense and $Y$ a complete Hausdorff space. A map $f\colon A\to Y$ is the
+restriction of a continuous map $X\to Y$ if and only if it is uniformly continuous for the uniformity induced on $A$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:lebesgue-uniform, prop:entourage-bases, prop:uniform-topology, thm:uniform-space-extension}
+(2) Let $W'$ be a symmetric entourage of $Y$ with $W'\circ W'\subseteq V'$. As $f$ is continuous at the points of $K$,
+every point $x\in K$ has an open neighbourhood $O_x$ with $f(O_x)\subseteq W'(f(x))$. By
+Theorem~\ref{thm:lebesgue-uniform} there is an entourage $V$ of $X$ such that for every $x\in K$ there is $p\in K$
+with $V(x)\subseteq O_p$. For $x\in K$ and $y\in V(x)$ we have $x,y\in O_p$ for such a point $p$, so $(f(x),f(p))$ and
+$(f(p),f(y))$ belong to $W'$, and $(f(x),f(y))\in V'$.
+
+(1) is the case $K=X$ of (2).
+
+(3) If $f$ is the restriction of a continuous map, which is uniformly continuous by (1), then $f$ is uniformly
+continuous. The converse is Theorem~\ref{thm:uniform-space-extension} for the inclusion $A\to X$.
+\end{proof}
+
+\begin{proposition}[Uniform continuity and compact sets]\label{prop:uniform-continuity-compact}
+\uses{def:uniform-structure, def:compact-space, def:continuous-map, def:function-support, def:product-topology, def:neighbourhood}
+Let $X$ and $Y$ be uniform spaces.
+\begin{enumerate}
+\item Let $f\colon X\to Y$ be a continuous map and $y\in Y$ a point such that for every neighbourhood $U$ of $y$ there
+is a compact set $K\subseteq X$ with $f(X\setminus K)\subseteq U$. Then $f$ is uniformly continuous.
+\item Every continuous function $f\colon X\to\mathbb{R}$ with compact support is uniformly continuous.
+\item Let $T$ and $K$ be topological spaces, let $K$ be compact, and let $f\colon T\times K\to Y$ be a continuous map.
+For every $t_0\in T$ and every entourage $V$ of $Y$ there is a neighbourhood $U$ of $t_0$ with
+$(f(t_0,x),f(t,x))\in V$ for all $t\in U$ and $x\in K$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:heine-cantor, prop:entourage-bases, prop:uniform-topology, thm:tube-lemma, prop:product-continuity}
+(1) Let $V$ be a symmetric entourage of $Y$ and $W$ a symmetric entourage with $W\circ W\subseteq V$. Let
+$K\subseteq X$ be a compact set with $f(X\setminus K)\subseteq W(y)$. By Theorem~\ref{thm:heine-cantor}(2) there is a
+symmetric entourage $U$ of $X$ with $(f(x),f(z))\in V$ for all $x\in K$ and $z\in U(x)$. Let $(x,z)\in U$. If
+$x\in K$, then $(f(x),f(z))\in V$. If $z\in K$, the same holds because $U$ and $V$ are symmetric. If neither $x$ nor
+$z$ belongs to $K$, then $f(x)$ and $f(z)$ belong to $W(y)$, so $(f(x),f(z))\in W\circ W\subseteq V$. As the symmetric
+entourages form a fundamental system of entourages, $f$ is uniformly continuous.
+
+(2) This is (1) for $y=0$, because $f$ is $0$ outside the support.
+
+(3) Let $V_0$ be an open entourage of $Y$ with $V_0\subseteq V$ (Proposition~\ref{prop:uniform-topology}). The map
+$(t,x)\mapsto(f(t_0,x),f(t,x))$ from $T\times K$ to $Y\times Y$ is continuous. The inverse image of $V_0$ is open and
+contains $\{t_0\}\times K$. By Theorem~\ref{thm:tube-lemma} it contains $U\times K$ for some neighbourhood $U$ of
+$t_0$.
+\end{proof}
+
+\history
+
+According to Bourbaki, Heine was the first to define uniform continuity for functions of real variables, in work
+inspired by the ideas of Weierstrass and Cantor \cite[Historical Note to Chapter~II, p.~217]{Bourbaki1989}. In 1872
+Heine proved that a continuous function on a closed bounded interval is uniformly continuous
+\cite[Part~B, \S3, Lehrsatz~6, p.~188]{Heine1872}. The proof can also serve, with some modifications, to show that
+such an interval is compact \cite[Historical Note to Chapter~II, p.~217]{Bourbaki1989}. Lebesgue's covering lemma goes
+back to a paper of 1921 \cite{Lebesgue1921}, and its history is in Section~\ref{sec:compact-metric-spaces}.
+
+The results on uniform spaces are due to Weil. A note of 1936 announced that a compact Hausdorff space has exactly one
+uniformity that induces its topology, and that the topology of a Hausdorff uniform space is a Tychonoff topology
+\cite{Weil1936}. The memoir of 1937 contains the proofs, and the converse of the second theorem \cite{Weil1937}. The
+proof that these topologies are completely regular extends an unpublished argument of Pontryagin for topological
+groups \cite[notes to Sections~8.1 and~8.3]{Engelking1989}.
+
+The text follows Bourbaki \cite[Chapter~II, \S4]{Bourbaki1989}, Kelley \cite[Chapter~6]{Kelley1975} and Engelking
+\cite[Chapter~8]{Engelking1989}. The first and the last treat compact Hausdorff spaces, and Kelley treats compact
+regular spaces, which are the compact $R_1$ spaces of Theorem~\ref{thm:compact-uniformity}(2)
+\cite[Chapter~6, Theorems~29 and~30]{Kelley1975}.
+
+% formalisation-note
+
+Most of the statements are formalised in Mathlib, in the files \texttt{Basic.lean} and \texttt{Compact.lean} (by Johannes Hölzl, Mario
+Carneiro and Patrick Massot), \texttt{HeineCantor.lean} and \texttt{OfCompactT2.lean} (by Patrick Massot and Yury Kudryashov) and
+\texttt{Uniformizable.lean} (by Aaron Liu) of the folder \texttt{Topology/UniformSpace}.
