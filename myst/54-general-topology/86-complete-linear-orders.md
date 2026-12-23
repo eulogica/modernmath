@@ -259,11 +259,15 @@ inverse image of $(\leftarrow,(p,t))$ is $(\leftarrow,p)$ if $t=0$, and it is $(
 % history
 
 In 1817 Bolzano proved the intermediate value theorem for real functions, as Bourbaki reports in
-the historical note on real numbers (Chapter IV, Historical Note of {cite}`Bourbaki1989`).
-Engelking credits a paper of Haar and König of 1910 with the characterisation of the compact
-linearly ordered spaces (Problem 3.12.3(a) of {cite}`Engelking1989`). Willard credits a part of it
-to the same paper and the characterisation by suprema and infima to a paper of Frink on topologies
-in lattices (notes to Section 17 of {cite}`Willard1970`).
+the historical note on real numbers (Chapter IV, Historical Note of {cite}`Bourbaki1989`). In 1911
+Haar and König extended the theorem of Heine and Borel to linearly ordered sets. Let $N$ be a
+linearly ordered set without gaps, that is, a complete one, and let $M\subseteq N$ be a closed
+set. Then every cover of $M$ by open rays and open intervals of $N$ contains a finite cover
+(Theorem B, pp. 20–21 of {cite}`HaarKonig1911`). They mention that these conditions are also
+necessary, and that F. Riesz had proved the theorem in the case in which $N$ is perfect and
+connected and $M$ is an interval. Willard credits a paper of Frink on topologies in lattices with
+the compactness of the linearly ordered spaces in which all nonempty sets have a supremum and an
+infimum (notes to Section 17 of {cite}`Willard1970`).
 
 The page follows Munkres (Sections 24 and 27 of {cite}`Munkres2000`), Bourbaki (Chapter IV, §2,
 Exercises 6 to 8, and §5, Exercise 7 of {cite}`Bourbaki1989`), Engelking (Problem 3.12.3 of

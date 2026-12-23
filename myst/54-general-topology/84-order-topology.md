@@ -245,15 +245,17 @@ countable by {prf:ref}`prop-second-countable`(1).
 
 % history
 
-In 1914 Hausdorff gave the linearly ordered sets without least and greatest elements, with the
-open intervals that contain a point as the neighbourhoods of this point, as an example of his
-topological spaces (Chapter VII, p. 214 of {cite}`Hausdorff1914`). Engelking credits Birkhoff's
-book on lattice theory of 1940 with the normality of linearly ordered spaces and Bourbaki with
-their hereditary normality (Problems 1.7.4(d) and 2.7.5(c) of {cite}`Engelking1989`). He credits a
-paper of Skula of 1965 with the result that the density of a linearly ordered space is equal to
-the least upper bound of the densities of its subspaces, which contains
-{prf:ref}`thm-order-topology-countability`(1), and Alexandroff and Urysohn with the two arrows
-space (Problem 3.12.4(c) and Exercise 3.10.C of {cite}`Engelking1989`).
+In 1911 Haar and König extended theorems on sets of real numbers to linearly ordered sets. They
+called the open rays and the open intervals that contain an element its neighbourhoods (p. 18 of
+{cite}`HaarKonig1911`). In 1914 Hausdorff gave the linearly ordered sets without least and
+greatest elements, with the open intervals that contain a point as the neighbourhoods of this
+point, as an example of his topological spaces (Chapter VII, p. 214 of {cite}`Hausdorff1914`).
+Engelking credits Birkhoff's book on lattice theory of 1940 with the normality of linearly ordered
+spaces and Bourbaki with their hereditary normality (Problems 1.7.4(d) and 2.7.5(c) of
+{cite}`Engelking1989`). He credits Alexandroff and Urysohn with the two arrows space (Exercise
+3.10.C of {cite}`Engelking1989`). \v{C}ech asked whether the subspaces of a separable linearly
+ordered space are separable, and he asked the same for sets of larger cardinality in place of
+countable sets. Skula proved this in 1965 (Theorem 7 of {cite}`Skula1965`).
 
 The page follows Munkres (Sections 14 and 16 of {cite}`Munkres2000`), Engelking (Problems 1.7.4
 and 2.7.5 of {cite}`Engelking1989`), Bourbaki (Chapter I, §2, Exercise 5 of {cite}`Bourbaki1989`),
