@@ -8,9 +8,11 @@ called orthogonal when the scalars are real.
 
 For instance, the rotation of the Euclidean plane $\mathbb{R}^2$ by the angle $t$ has in the
 standard basis the matrix
+
 $$
 \begin{pmatrix}\cos t&-\sin t\\ \sin t&\cos t\end{pmatrix},
 $$
+
 which is orthogonal: its columns are the images of the two standard vectors, and they form an
 orthonormal basis of $\mathbb{R}^2$.
 

@@ -364,7 +364,7 @@ operator topology, where $P_\lambda$ and $P$ are projections. A projection $Q$ i
 ({prf:ref}`prop-orthogonal-projection`(4)). Hence for $x\in H$
 $$
 \|P_\lambda x-Px\|^2=\langle P_\lambda x,x\rangle-2\operatorname{Re}\langle P_\lambda x,Px\rangle
-+\langle Px,x\rangle\to2\langle Px,x\rangle-2\|Px\|^2=0.\qedhere
++\langle Px,x\rangle\to2\langle Px,x\rangle-2\|Px\|^2=0.
 $$
 :::
 
