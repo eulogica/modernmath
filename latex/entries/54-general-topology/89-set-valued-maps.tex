@@ -1,0 +1,330 @@
+\section{Set-valued maps and continuous selections}\label{sec:set-valued-maps}
+
+A set-valued map $F$ from $X$ to $Y$ assigns a subset $F(x)$ of $Y$ to every point $x$ of $X$. For such maps continuity splits into two conditions, upper and lower
+hemicontinuity (Definition~\ref{def:hemicontinuous}). For the map $y\mapsto f^{-1}(y)$ given by a map $f$, they say that $f$ is closed and that $f$ is open
+(Proposition~\ref{prop:hemicontinuous-inverse}). If $Y$ is a compact Hausdorff space, the set-valued maps to $Y$ with closed graph are the upper hemicontinuous ones with closed
+values (Theorem~\ref{thm:set-valued-closed-graph}).
+
+A selection of $F$ is a map $f\colon X\to Y$ with $f(x)\in F(x)$ for all $x\in X$. The main result of the page is Michael's selection theorem: if $X$ is a paracompact Hausdorff space, $Y$ is a Banach
+space or a Fréchet space, and $F$ is a lower hemicontinuous map whose values are nonempty closed convex sets, then $F$ has a continuous selection
+(Theorem~\ref{thm:michael-selection}). So continuous selections on closed sets can be extended (Corollary~\ref{cor:selection-extension}), and continuous maps can be lifted
+along surjective continuous linear maps of Banach spaces (Corollary~\ref{cor:continuous-lifting}).
+
+A subset $C$ of a real or complex vector space is convex if $tx+(1-t)y\in C$ for all $x,y\in C$ and $t\in[0,1]$. Topological vector spaces and Fréchet spaces are on
+Page~\ref{sec:locally-convex-spaces}, and paracompact spaces and partitions of unity on Pages~\ref{sec:paracompact-spaces} and~\ref{sec:partitions-of-unity}.
+
+\begin{definition}[Set-valued map, graph, selection]\label{def:set-valued-map}
+\uses{def:topological-space, def:product-topology}
+\origin{\cite[Definition~17.1, pp.~556--557, and Definition~17.62]{AliprantisBorder2006}}
+Let $X$ and $Y$ be sets. A \emph{set-valued map} from $X$ to $Y$ is a map $F\colon X\to\mathcal{P}(Y)$ to the set of the subsets of $Y$. Its \emph{graph} is the set
+$\operatorname{Gr}(F)=\{(x,y)\in X\times Y:y\in F(x)\}$. For $B\subseteq Y$ let
+\[
+F^{\mathrm{u}}(B)=\{x\in X:F(x)\subseteq B\}\qquad\text{and}\qquad F^{\ell}(B)=\{x\in X:F(x)\cap B\neq\emptyset\}.
+\]
+These are the \emph{upper} and the \emph{lower inverse image} of $B$. They satisfy $F^{\ell}(Y\setminus B)=X\setminus F^{\mathrm{u}}(B)$. The sets
+$F^{\ell}(\{y\})=\{x\in X:y\in F(x)\}$ with $y\in Y$ are the \emph{lower sections} of $F$. A \emph{selection} of $F$ is a map $f\colon X\to Y$ with $f(x)\in F(x)$ for all $x\in X$.
+
+Let $X$ and $Y$ be topological spaces. The map $F$ has \emph{open lower sections} if all its lower sections are open in $X$, and it has an \emph{open graph}, or a \emph{closed graph}, if
+$\operatorname{Gr}(F)$ is open, or closed, in $X\times Y$.
+\end{definition}
+
+\begin{definition}[Upper and lower hemicontinuity]\label{def:hemicontinuous}
+\uses{def:set-valued-map, def:neighbourhood}
+\origin{\cite[Definition~17.2]{AliprantisBorder2006}; \cite[p.~362, footnote~2, and p.~365]{Michael1956}; \cite[Problem~1.7.17]{Engelking1989}}
+Let $X$ and $Y$ be topological spaces, $F$ a set-valued map from $X$ to $Y$, and $x\in X$. The map $F$ is \emph{upper hemicontinuous at} $x$ if $F^{\mathrm{u}}(U)$ is a neighbourhood of $x$
+for every open set $U\subseteq Y$ with $F(x)\subseteq U$, and \emph{lower hemicontinuous at} $x$ if $F^{\ell}(U)$ is a neighbourhood of $x$ for every open set $U\subseteq Y$ with
+$F(x)\cap U\neq\emptyset$. It is \emph{upper hemicontinuous}, or \emph{lower hemicontinuous}, if it is so at every point of $X$. These maps are also called upper and lower
+\emph{semicontinuous}. Elsewhere the values of $F$ are often required to be nonempty, closed, or compact.
+\end{definition}
+
+\begin{proposition}[Criteria for hemicontinuity]\label{prop:hemicontinuity-criteria}
+\uses{def:hemicontinuous, def:continuous-map, def:vietoris-topology, def:compact-space}
+\origin{\cite[Lemmas~17.4--17.6 and Theorem~17.15]{AliprantisBorder2006}; \cite[Problem~1.7.17(a)]{Engelking1989}; \cite[Proposition~2.1]{Michael1956}}
+Let $X$ and $Y$ be topological spaces and $F$ a set-valued map from $X$ to $Y$.
+\begin{enumerate}
+\item The map $F$ is upper hemicontinuous if and only if $F^{\mathrm{u}}(U)$ is open for every open set $U\subseteq Y$, and if and only if $F^{\ell}(C)$ is closed for every closed set
+$C\subseteq Y$.
+\item The map $F$ is lower hemicontinuous if and only if $F^{\ell}(U)$ is open for every open set $U\subseteq Y$, and if and only if $F^{\mathrm{u}}(C)$ is closed for every closed set
+$C\subseteq Y$.
+\item Let $f\colon X\to Y$ be a map, $F(x)=\{f(x)\}$ for all $x\in X$, and $x_0\in X$. The map $F$ is upper hemicontinuous at $x_0$ if and only if $f$ is continuous at $x_0$, and if and only
+if $F$ is lower hemicontinuous at $x_0$.
+\item Let all values of $F$ be nonempty compact sets. Then $F$ is upper hemicontinuous and lower hemicontinuous if and only if it is continuous as a map from $X$ to the set
+$\mathcal{K}(Y)$ of nonempty compact subsets of $Y$ with the Vietoris topology.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:neighbourhoods, prop:open-closed-sets, thm:continuity-criteria, prop:generated-topology}
+(1) Let $F$ be upper hemicontinuous and $U$ open. The set $F^{\mathrm{u}}(U)$ is a neighbourhood of each of its points, so it is open (Proposition~\ref{prop:neighbourhoods}). The converse
+is clear. The second equivalence holds because $F^{\ell}(Y\setminus U)=X\setminus F^{\mathrm{u}}(U)$. The proof of (2) is the same with $F^{\ell}$ and $F^{\mathrm{u}}$ exchanged.
+
+(3) Here $F^{\mathrm{u}}(U)=F^{\ell}(U)=f^{-1}(U)$ for all $U\subseteq Y$, and the conditions $F(x_0)\subseteq U$ and $F(x_0)\cap U\neq\emptyset$ both say that $f(x_0)\in U$.
+
+(4) The Vietoris topology is generated by the sets of the $K\in\mathcal{K}(Y)$ with $K\subseteq U$ and the sets of the $K\in\mathcal{K}(Y)$ with $K\cap U\neq\emptyset$, where $U$ is open. Their
+inverse images under $F$ are $F^{\mathrm{u}}(U)$ and $F^{\ell}(U)$. The open sets of $\mathcal{K}(Y)$ are the unions of finite intersections of such sets
+(Proposition~\ref{prop:generated-topology}(2)). So $F$ is continuous if and only if all these inverse images are open (Theorem~\ref{thm:continuity-criteria}), and the claim follows from
+(1) and (2).
+\end{proof}
+
+\begin{proposition}[Inverse images of points]\label{prop:hemicontinuous-inverse}
+\uses{def:hemicontinuous, def:open-closed-map}
+\origin{\cite[Theorem~17.7]{AliprantisBorder2006}; \cite[Problem~1.7.17(a)]{Engelking1989}; \cite[Example~1.1*]{Michael1956}}
+Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map, and let $F$ be the set-valued map $y\mapsto f^{-1}(y)$ from $Y$ to $X$. The map $f$ is closed if and only if $F$ is upper
+hemicontinuous, and $f$ is open if and only if $F$ is lower hemicontinuous.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:hemicontinuity-criteria}
+For $A\subseteq X$ we have $F^{\ell}(A)=\{y\in Y:f^{-1}(y)\cap A\neq\emptyset\}=f(A)$. By Proposition~\ref{prop:hemicontinuity-criteria}, $F$ is upper hemicontinuous if and only if $f(A)$ is
+closed for every closed set $A$, and lower hemicontinuous if and only if $f(A)$ is open for every open set $A$.
+\end{proof}
+
+\begin{proposition}[Operations on set-valued maps]\label{prop:hemicontinuous-operations}
+\uses{def:hemicontinuous, def:continuous-map, def:subspace}
+\origin{\cite[Theorems~17.23 and~17.27]{AliprantisBorder2006}; \cite[Problem~1.7.17(b)]{Engelking1989}}
+Let $X$, $Y$, and $Z$ be topological spaces and $x\in X$.
+\begin{enumerate}
+\item Let $F$ be a set-valued map from $X$ to $Y$ and $g\colon Z\to X$ a map that is continuous at a point $z$ with $g(z)=x$. If $F$ is upper, or lower, hemicontinuous at $x$, then
+$F\circ g$ is upper, or lower, hemicontinuous at $z$.
+\item Let $F$ be a set-valued map from $X$ to $Y$ and $G$ a set-valued map from $Y$ to $Z$. If both are upper, or both are lower, hemicontinuous, then so is the set-valued map
+$x\mapsto\bigcup_{y\in F(x)}G(y)$ from $X$ to $Z$.
+\item If two set-valued maps $F$ and $G$ from $X$ to $Y$ are upper hemicontinuous at $x$, so is $x'\mapsto F(x')\cup G(x')$. If all maps of a family $(F_i)_{i\in I}$ of set-valued maps from $X$ to $Y$ are lower
+hemicontinuous at $x$, so is $x'\mapsto\bigcup_{i\in I}F_i(x')$.
+\item Let $F$ be a set-valued map from $X$ to $Y$ that is upper hemicontinuous at $x$, and let $C\subseteq Y$ be closed. Then $x'\mapsto F(x')\cap C$ is upper hemicontinuous at $x$, as a map from $X$
+to $Y$ and as a map from $X$ to the subspace $C$.
+\item Let $F$ be a set-valued map from $X$ to $Y$. The set $\{x'\in X:F(x')\neq\emptyset\}$ is closed if $F$ is upper hemicontinuous, and open if $F$ is lower hemicontinuous.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:hemicontinuity-criteria, prop:open-closed-sets}
+(1) We have $(F\circ g)^{\mathrm{u}}(U)=g^{-1}(F^{\mathrm{u}}(U))$ and $(F\circ g)^{\ell}(U)=g^{-1}(F^{\ell}(U))$ for $U\subseteq Y$, and the inverse image of a neighbourhood of $x$ under $g$ is
+a neighbourhood of $z$.
+
+(2) Let $H$ be the map in question and $U\subseteq Z$. Then $H^{\mathrm{u}}(U)=F^{\mathrm{u}}(G^{\mathrm{u}}(U))$ and $H^{\ell}(U)=F^{\ell}(G^{\ell}(U))$. So the claim follows from
+Proposition~\ref{prop:hemicontinuity-criteria}.
+
+(3) The upper inverse image of $U$ under $x'\mapsto F(x')\cup G(x')$ is $F^{\mathrm{u}}(U)\cap G^{\mathrm{u}}(U)$, and the lower inverse image of $U$ under $x'\mapsto\bigcup_iF_i(x')$ is
+$\bigcup_iF_i^{\ell}(U)$. If $\bigcup_iF_i(x)$ meets $U$, then $F_i(x)$ meets $U$ for some $i$, and $F_i^{\ell}(U)$ is a neighbourhood of $x$.
+
+(4) Every open set of $C$ is $U\cap C$ for an open set $U\subseteq Y$, and $F(x')\cap C\subseteq U\cap C$ if and only if $F(x')\subseteq U\cup(Y\setminus C)$. The set $U\cup(Y\setminus C)$ is open.
+
+(5) The set is $F^{\ell}(Y)$, and $Y$ is open and closed. So the claim follows from Proposition~\ref{prop:hemicontinuity-criteria}.
+\end{proof}
+
+\begin{proposition}[Hemicontinuity and limits]\label{prop:hemicontinuity-limits}
+\uses{def:hemicontinuous, def:regular-space, def:filter-convergence, def:sequentially-compact, def:neighbourhood, def:cardinality}
+\origin{\cite[Theorems~17.10, 17.16, and~17.19--17.21]{AliprantisBorder2006}}
+Let $X$ and $Y$ be topological spaces, $F$ a set-valued map from $X$ to $Y$, and $x\in X$.
+\begin{enumerate}
+\item Let $Y$ be a regular space, let $F$ be upper hemicontinuous at $x$, and let $F(x)$ be closed. If $(x_i)$ is a net in $X$ that converges to $x$ and $(y_i)$ is a net in $Y$ with
+the same index set that converges to a point $y$, and if $y_i\in F(x_i)$ for all $i$, then $y\in F(x)$. In particular, an upper hemicontinuous map with closed values to a regular space
+has a closed graph.
+\item Let $x$ have a countable fundamental system of neighbourhoods, and let $K\subseteq Y$ be a sequentially compact set such that $F^{\mathrm{u}}(K)$ is a neighbourhood of $x$. Suppose that for
+every sequence $(x_n)$ in $X$ that converges to $x$ and every sequence $(y_n)$ with $y_n\in F(x_n)$ for all $n$, all limits of $(y_n)$ belong to $F(x)$. Then $F$ is upper hemicontinuous at $x$.
+\item Let $x$ and all points of $F(x)$ have countable fundamental systems of neighbourhoods. The map $F$ is lower hemicontinuous at $x$ if and only if for every sequence $(x_n)$ in $X$ that
+converges to $x$ and every $y\in F(x)$ there is a sequence $(y_n)$ in $Y$ that converges to $y$ with $y_n\in F(x_n)$ for all sufficiently large $n$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:first-countable, prop:product-topology, prop:open-closed-sets}
+(1) Suppose that $y\notin F(x)$. As $Y$ is regular, there are disjoint open sets $V\ni y$ and $W\supseteq F(x)$. The set $F^{\mathrm{u}}(W)$ is a neighbourhood of $x$. For sufficiently large $i$ we have
+$x_i\in F^{\mathrm{u}}(W)$ and $y_i\in V$, and so $y_i\in F(x_i)\subseteq W$, a contradiction. The set $F^{\mathrm{u}}(W)\times V$ is a neighbourhood of $(x,y)$ that does not meet $\operatorname{Gr}(F)$. This
+shows that the graph is closed if the assumptions hold at every point $x$.
+
+(2) Let $V_0\supseteq V_1\supseteq\cdots$ be a fundamental system of neighbourhoods of $x$ (Proposition~\ref{prop:first-countable}(1)). We may assume that $V_0\subseteq F^{\mathrm{u}}(K)$. Suppose that there is an open set
+$U\supseteq F(x)$ such that $F^{\mathrm{u}}(U)$ is not a neighbourhood of $x$. For every $n$ there are $x_n\in V_n\setminus F^{\mathrm{u}}(U)$ and $y_n\in F(x_n)\setminus U$. The sequence $(x_n)$ converges to
+$x$, and $y_n\in K$ for all $n$. So a subsequence of $(y_n)$ converges to a point $y\in K$, and $y\in F(x)\subseteq U$ by the assumption, applied to this subsequence. But $y$ belongs to the closed set $Y\setminus U$, a contradiction.
+
+(3) Suppose that $F$ is not lower hemicontinuous at $x$. There are an open set $U$ and a point $y\in F(x)\cap U$ such that $F^{\ell}(U)$ is not a neighbourhood of $x$. With $V_n$ as above there are
+$x_n\in V_n\setminus F^{\ell}(U)$. The sequence $(x_n)$ converges to $x$, and $F(x_n)\cap U=\emptyset$ for all $n$. So no sequence $(y_n)$ as in the condition converges to $y$.
+
+Conversely, let $F$ be lower hemicontinuous at $x$, let $(x_n)$ converge to $x$, and let $y\in F(x)$. Let $U_0\supseteq U_1\supseteq\cdots$ be a fundamental system of open neighbourhoods of $y$. For every $k$
+there is $n_k$ with $F(x_n)\cap U_k\neq\emptyset$ for all $n\ge n_k$, and we can choose the $n_k$ strictly increasing. Choose $y_n\in F(x_n)\cap U_k$ for $n_k\le n<n_{k+1}$ and $y_n\in Y$ arbitrary for
+$n<n_0$. The sequence $(y_n)$ converges to $y$.
+\end{proof}
+
+\begin{theorem}[Set-valued maps with closed graph]\label{thm:set-valued-closed-graph}
+\uses{def:set-valued-map, def:hemicontinuous, def:compact-space, def:hausdorff-space}
+\origin{\cite[Theorem~17.11]{AliprantisBorder2006}; see also \cite[Lemma, p.~285]{Browder1968}}
+Let $X$ be a topological space, $Y$ a compact space, and $F$ a set-valued map from $X$ to $Y$.
+\begin{enumerate}
+\item If $F$ has a closed graph, then $F$ is upper hemicontinuous and all its values are closed.
+\item If $Y$ is a compact Hausdorff space, then $F$ has a closed graph if and only if $F$ is upper hemicontinuous and all its values are closed.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{thm:closed-projection, prop:hemicontinuity-criteria, prop:hemicontinuity-limits, thm:compact-normal, prop:product-closure, prop:product-continuity, prop:normal-permanence}
+(1) Let $C\subseteq Y$ be closed. The set $\operatorname{Gr}(F)\cap(X\times C)$ is closed in $X\times Y$ (Proposition~\ref{prop:product-closure}), and $F^{\ell}(C)$ is its projection to $X$. This set is closed
+because $Y$ is compact (Theorem~\ref{thm:closed-projection}). So $F$ is upper hemicontinuous (Proposition~\ref{prop:hemicontinuity-criteria}(1)). The set $F(x)$ is the inverse image of
+$\operatorname{Gr}(F)$ under the continuous map $y\mapsto(x,y)$, so it is closed.
+
+(2) A compact Hausdorff space is a $T_4$ space (Theorem~\ref{thm:compact-normal}), and therefore regular (Proposition~\ref{prop:normal-permanence}). So the converse of (1) follows from
+Proposition~\ref{prop:hemicontinuity-limits}(1).
+\end{proof}
+
+\begin{proposition}[Open graphs and open lower sections]\label{prop:open-lower-sections}
+\uses{def:set-valued-map, def:hemicontinuous, def:topological-vector-space}
+\origin{\cite[Lemma~17.12]{AliprantisBorder2006}; see also \cite[Lemma~17.65]{AliprantisBorder2006}; \cite[Proposition~2.5]{Michael1956}}
+Let $X$ and $Y$ be topological spaces and let $F$ and $G$ be set-valued maps from $X$ to $Y$.
+\begin{enumerate}
+\item If $F$ has an open graph, it has open lower sections, and if $F$ has open lower sections, it is lower hemicontinuous.
+\item If $F$ and $G$ have open graphs, or open lower sections, so has $x\mapsto F(x)\cap G(x)$. If $F$ is lower hemicontinuous and $G$ has an open graph, then $x\mapsto F(x)\cap G(x)$ is lower hemicontinuous.
+\item Let $Y$ be a topological vector space, let $F$ be lower hemicontinuous, and let $G$ have an open graph. Then $x\mapsto F(x)+G(x)$ has an open graph. In particular $x\mapsto F(x)+V$ has an open graph for every
+open set $V\subseteq Y$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:hemicontinuity-criteria, prop:product-topology, prop:product-continuity, prop:open-closed-sets, prop:neighbourhoods}
+(1) The lower section of $F$ at $y$ is the inverse image of $\operatorname{Gr}(F)$ under the continuous map $x\mapsto(x,y)$. If all lower sections are open and $U\subseteq Y$ is a set, then
+$F^{\ell}(U)=\bigcup_{y\in U}F^{\ell}(\{y\})$ is open, and Proposition~\ref{prop:hemicontinuity-criteria}(2) applies.
+
+(2) The graph of $x\mapsto F(x)\cap G(x)$ is $\operatorname{Gr}(F)\cap\operatorname{Gr}(G)$, and its lower section at $y$ is the intersection of the lower sections of $F$ and $G$ at $y$. Now let $F$ be lower
+hemicontinuous, let $G$ have an open graph, let $U\subseteq Y$ be open, and let $y\in F(x)\cap G(x)\cap U$. There are open sets $A\ni x$ and $B\ni y$ with $A\times B\subseteq\operatorname{Gr}(G)$ and
+$B\subseteq U$ (Proposition~\ref{prop:product-topology}). The set $A\cap F^{\ell}(B)$ is a neighbourhood of $x$. If $x'$ belongs to it, there is $y'\in F(x')\cap B$, and $y'\in G(x')\cap U$.
+
+(3) Let $y\in F(x)$, $z\in G(x)$, and $w=y+z$. There are open sets $A\ni x$ and $C\ni z$ with $A\times C\subseteq\operatorname{Gr}(G)$. As $w-y=z$ and subtraction is continuous, there are open sets $B\ni y$ and
+$W\ni w$ with $w'-y'\in C$ for all $w'\in W$ and $y'\in B$. The set $A\cap F^{\ell}(B)$ is a neighbourhood of $x$. If $x'$ belongs to it and $w'\in W$, there is $y'\in F(x')\cap B$, and
+$w'-y'\in C\subseteq G(x')$. So $w'\in F(x')+G(x')$. This shows that the graph of $x\mapsto F(x)+G(x)$ is a neighbourhood of $(x,w)$. For the last claim let $G(x)=V$ for all $x\in X$. The graph of this map is $X\times V$.
+\end{proof}
+
+\begin{proposition}[Uniform limits of set-valued maps]\label{prop:set-valued-uniform-limits}
+\uses{def:hemicontinuous, def:entourage-base, def:uniform-structure, def:compact-space, def:filter-convergence}
+Let $X$ be a topological space, $Y$ a uniform space, $\mathcal{F}$ a proper filter on a set $I$, and let $F$ and $F_i$ with $i\in I$ be set-valued maps from $X$ to $Y$. Suppose that for every entourage $V$ of $Y$
+there is $M\in\mathcal{F}$ with
+\[
+F_i(x)\subseteq V(F(x))\quad\text{and}\quad F(x)\subseteq V(F_i(x))\qquad\text{for all }i\in M\text{ and }x\in X,
+\]
+where $V(A)=\{z\in Y:(y,z)\in V\text{ for some }y\in A\}$ for $A\subseteq Y$, as in Definition~\ref{def:entourage-base}.
+\begin{enumerate}
+\item If all $F_i$ are lower hemicontinuous, then $F$ is lower hemicontinuous.
+\item If all $F_i$ are upper hemicontinuous and all values of $F$ are compact, then $F$ is upper hemicontinuous.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:compact-thickenings, prop:interior, prop:entourage-bases}
+Let $x\in X$. For every entourage $W$ there is a symmetric entourage $V$ with $V\circ V\circ V\subseteq W$ (Proposition~\ref{prop:entourage-bases}(2)), and then $V(V(V(A)))\subseteq W(A)$ for all $A\subseteq Y$. Choose $i\in I$ for which the
+two inclusions of the assumption hold for this $V$ and all $x'\in X$.
+
+(1) Let $U\subseteq Y$ be open and $y\in F(x)\cap U$. Let $W$ be an entourage with $W(y)\subseteq U$, and let $V$ and $i$ be as above. There is $y_1\in F_i(x)$ with $(y_1,y)\in V$. The interior of $V(y_1)$ contains $y_1$. So the set
+of the $x'\in X$ for which $F_i(x')$ meets $V(y_1)$ is a neighbourhood of $x$. If $x'$ belongs to it, choose $z\in F_i(x')\cap V(y_1)$ and $w\in F(x')$ with $(w,z)\in V$. As $V$ is symmetric, $y_1\in V(y)$, $z\in V(y_1)$, and $w\in V(z)$. So
+$w\in W(y)\subseteq U$, and $F(x')$ meets $U$.
+
+(2) Let $U\subseteq Y$ be open with $F(x)\subseteq U$. As $F(x)$ is compact, there is an entourage $W$ with $W(F(x))\subseteq U$ (Proposition~\ref{prop:compact-thickenings}(1)). Let $V$ and $i$ be as above. Then $F_i(x)\subseteq V(F(x))$, and
+$V(V(F(x)))$ is a neighbourhood of every point of $V(F(x))$. So the set of the $x'\in X$ with $F_i(x')\subseteq V(V(F(x)))$ is a neighbourhood of $x$. For these $x'$ we have
+$F(x')\subseteq V(F_i(x'))\subseteq V(V(V(F(x))))\subseteq W(F(x))\subseteq U$.
+\end{proof}
+
+\begin{theorem}[Selections of maps with open lower sections]\label{thm:selection-open-lower-sections}
+\uses{def:set-valued-map, def:paracompact-space, def:normal-space, def:hausdorff-space, def:topological-vector-space, def:continuous-map}
+\origin{\cite[Theorem~17.63]{AliprantisBorder2006}; see also \cite[proof of Theorem~1, pp.~285--286]{Browder1968}}
+Let $X$ be a paracompact normal space, for example a paracompact Hausdorff space, $E$ a topological vector space, and $F$ a set-valued map from $X$ to $E$ with open lower sections, whose values are nonempty convex sets. Then $F$ has a continuous
+selection.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:partition-of-unity-normal, thm:paracompact-normal, def:partition-of-unity, prop:relative-continuity}
+A paracompact Hausdorff space is normal (Theorem~\ref{thm:paracompact-normal}). For $y\in E$ let $U_y=\{x\in X:y\in F(x)\}$. These sets are open, and they cover $X$ because the values of $F$ are not empty. There is a partition of unity
+$(\varphi_y)_{y\in E}$ on $X$ that is subordinate to the family $(U_y)_{y\in E}$ (Theorem~\ref{thm:partition-of-unity-normal}(2)). Let
+\[
+f(x)=\sum_{y\in E}\varphi_y(x)\,y\qquad\text{for }x\in X.
+\]
+Every point of $X$ has a neighbourhood on which all but finitely many of the functions $\varphi_y$ are zero. There $f$ is a finite sum of continuous maps. So $f$ is continuous. For $x\in X$ the point $f(x)$ is a convex combination of the finitely many
+points $y$ with $\varphi_y(x)\neq0$. For these $y$ we have $x\in U_y$, that is, $y\in F(x)$. As $F(x)$ is convex, $f(x)\in F(x)$.
+\end{proof}
+
+\begin{theorem}[Michael's selection theorem]\label{thm:michael-selection}
+\uses{def:hemicontinuous, def:set-valued-map, def:paracompact-space, def:normal-space, def:hausdorff-space, def:frechet-space, def:continuous-map}
+\origin{\cite[Theorem~3.2'' and p.~364]{Michael1956}; \cite[Theorem~17.66]{AliprantisBorder2006}}
+Let $X$ be a paracompact normal space, for example a paracompact Hausdorff space, $E$ a Fréchet space, for example a Banach space, and $F$ a lower hemicontinuous set-valued map from $X$ to $E$ whose values are nonempty closed convex sets. Then $F$ has a
+continuous selection.
+\end{theorem}
+
+\begin{proof}
+\uses{thm:selection-open-lower-sections, prop:open-lower-sections, prop:hemicontinuity-criteria, thm:locally-convex-metrizable, thm:uniform-limits, thm:paracompact-normal}
+The topology of $E$ is defined by a sequence of seminorms $(p_n)_{n\in\mathbb{N}}$, and we may assume that $p_n\le p_{n+1}$ for all $n$, because we can replace $p_n$ by $\max(p_0,\dots,p_n)$. The metric
+$d(v,w)=\sum_n2^{-n}\min(1,p_n(v-w))$ defines the topology of $E$ (Theorem~\ref{thm:locally-convex-metrizable}). It is translation-invariant, so its Cauchy sequences are determined by the neighbourhoods of $0$, and
+$E$ is complete for it, as it is complete for some translation-invariant metric that defines its topology. Let $V_n=\{v\in E:p_n(v)<2^{-n}\}$. This is an open convex set with $-V_n=V_n$ and $0\in V_n$.
+
+We construct continuous maps $f_n\colon X\to E$ for $n\in\mathbb{N}$ such that for all $n\in\mathbb{N}$ and $x\in X$ we have
+\[
+f_n(x)\in F(x)+V_n\qquad\text{and}\qquad f_{n+1}(x)\in f_n(x)+V_n.
+\]
+
+The map $x\mapsto F(x)+V_0$ has an open graph (Proposition~\ref{prop:open-lower-sections}(3)), so it has open lower sections, and its values are nonempty convex sets. Let $f_0$ be a continuous selection of it
+(Theorem~\ref{thm:selection-open-lower-sections}). Let $f_n$ be given, and let
+\[
+G(x)=(F(x)+V_{n+1})\cap(f_n(x)+V_n).
+\]
+The map $x\mapsto\{f_n(x)\}$ is lower hemicontinuous (Proposition~\ref{prop:hemicontinuity-criteria}(3)). So $G$ has an open graph by Proposition~\ref{prop:open-lower-sections}(2) and~(3). Its values are convex. They are not empty: there is
+$y\in F(x)$ with $f_n(x)\in y+V_n$, and then $y\in f_n(x)+V_n$ and $y\in F(x)+V_{n+1}$. Let $f_{n+1}$ be a continuous selection of $G$.
+
+For $k\le n\le m$ and $x\in X$ we have
+\[
+p_k(f_m(x)-f_n(x))\le\sum_{j=n}^{m-1}p_j(f_{j+1}(x)-f_j(x))\le\sum_{j=n}^{m-1}2^{-j}\le2^{1-n}.
+\]
+So $(f_n(x))$ is a Cauchy sequence for $d$. Let $f(x)$ be its limit. Then $p_k(f(x)-f_n(x))\le2^{1-n}$ for all $k\le n$ and $x\in X$. So $(f_n)$ converges to $f$ uniformly for the metric $d$, and $f$ is continuous
+(Theorem~\ref{thm:uniform-limits}). Let $x\in X$. For every $n$ there is $y_n\in F(x)$ with $f_n(x)-y_n\in V_n$. For $k\le n$ we have $p_k(f(x)-y_n)\le2^{1-n}+2^{-n}$. So $(y_n)$ converges to $f(x)$. As $F(x)$ is closed, $f(x)\in F(x)$.
+\end{proof}
+
+\begin{corollary}[Extension of continuous selections]\label{cor:selection-extension}
+\uses{thm:michael-selection, def:hemicontinuous, def:relative-continuity}
+\origin{\cite[Example~1.3*, Proposition~1.4, and Theorem~3.2'']{Michael1956}}
+Let $X$, $E$, and $F$ be as in Theorem~\ref{thm:michael-selection}, let $A\subseteq X$ be a closed set, and let $g\colon A\to E$ be a continuous map with $g(x)\in F(x)$ for all $x\in A$. There is a continuous selection $f$ of $F$ with
+$f(x)=g(x)$ for all $x\in A$. In particular every continuous map from $A$ to $E$ extends to a continuous map from $X$ to $E$.
+\end{corollary}
+
+\begin{proof}
+\uses{prop:open-closed-sets}
+Let $G(x)=\{g(x)\}$ for $x\in A$ and $G(x)=F(x)$ for $x\in X\setminus A$. The values of $G$ are nonempty closed convex sets. We show that $G$ is lower hemicontinuous. Then a continuous selection of $G$ is a map $f$ as required. Let $U\subseteq E$ be open and
+$x\in X$ with $G(x)\cap U\neq\emptyset$. If $x\notin A$, then $G^{\ell}(U)$ contains the neighbourhood $F^{\ell}(U)\setminus A$ of $x$. If $x\in A$, then $g(x)\in F(x)\cap U$. As $g$ is continuous on $A$, there is a neighbourhood $V$ of $x$ with
+$g(V\cap A)\subseteq U$, and $G^{\ell}(U)$ contains the neighbourhood $V\cap F^{\ell}(U)$ of $x$. For the last claim let $F(x)=E$ for all $x\in X$.
+\end{proof}
+
+\begin{corollary}[Lifting of continuous maps]\label{cor:continuous-lifting}
+\uses{thm:michael-selection, def:open-closed-map, def:frechet-space, def:topological-vector-space, def:hausdorff-space, def:paracompact-space, def:normal-space, def:continuous-map}
+\origin{\cite[Theorem~4, p.~404, and Corollary, p.~407]{BartleGraves1952}; \cite[p.~364]{Michael1956}; \cite[Corollary~17.67]{AliprantisBorder2006}}
+Let $E$ be a Fréchet space, $E'$ a Hausdorff topological vector space, and $T\colon E\to E'$ a surjective continuous linear map that is open. Let $X$ be a paracompact normal space and $g\colon X\to E'$ a continuous map. There is a continuous map
+$f\colon X\to E$ with $T\circ f=g$. In particular, if $E$ and $E'$ are Banach spaces and $T\in B(E,E')$ is surjective, there is a continuous map $s\colon E'\to E$ with $T(s(y))=y$ for all $y\in E'$, which need not be linear.
+\end{corollary}
+
+\begin{proof}
+\uses{prop:hemicontinuous-inverse, prop:hemicontinuous-operations, thm:open-mapping, thm:stone-paracompact}
+Let $F(x)=T^{-1}(g(x))$ for $x\in X$. These sets are nonempty, because $T$ is surjective, and convex, because $T$ is linear. They are closed, because $T$ is continuous and the sets with one point are closed in $E'$. The set-valued map $y\mapsto T^{-1}(y)$ is lower
+hemicontinuous (Proposition~\ref{prop:hemicontinuous-inverse}), and so is $F$ (Proposition~\ref{prop:hemicontinuous-operations}(1)). A continuous selection $f$ of $F$ satisfies $T\circ f=g$. A surjective bounded linear map of Banach spaces is open
+(Theorem~\ref{thm:open-mapping}), and metric spaces are paracompact (Theorem~\ref{thm:stone-paracompact}). So the last claim is the case $X=E'$ and $g(y)=y$.
+\end{proof}
+
+\begin{example}\label{ex:set-valued-maps}
+\uses{def:hemicontinuous, thm:michael-selection, prop:hemicontinuous-operations, thm:set-valued-closed-graph, prop:hemicontinuous-inverse}
+\origin{\cite[Examples~17.3 and~17.26]{AliprantisBorder2006}}
+\begin{enumerate}
+\item Let $F(0)=[0,1]$ and $F(x)=\{0\}$ for $x\in\mathbb{R}\setminus\{0\}$. This set-valued map from $\mathbb{R}$ to $\mathbb{R}$ is upper hemicontinuous. It is not lower hemicontinuous at $0$. Let $G(0)=\{0\}$ and $G(x)=[0,1]$ for $x\in\mathbb{R}\setminus\{0\}$. This map is lower
+hemicontinuous, and it is not upper hemicontinuous at $0$.
+\item Let $F(x)=\{0\}$ for $x<0$, $F(0)=[0,1]$, and $F(x)=\{1\}$ for $x>0$. This set-valued map from $\mathbb{R}$ to $[0,1]$ has a closed graph, so it is upper hemicontinuous (Theorem~\ref{thm:set-valued-closed-graph}). Its values are nonempty compact convex sets. But it has no
+continuous selection. So in Theorem~\ref{thm:michael-selection} lower hemicontinuity cannot be replaced by upper hemicontinuity.
+\item Let $S=\{z\in\mathbb{C}:|z|=1\}$ and $F(z)=\{w\in S:w^2=z\}$ for $z\in S$. The map $w\mapsto w^2$ from $S$ to $S$ is open and closed, so $F$ is lower and upper hemicontinuous (Proposition~\ref{prop:hemicontinuous-inverse}). Its values are sets with two points. Suppose that $F$ has
+a continuous selection $s$. The function $t\mapsto s(e^{it})e^{-it/2}$ on $[0,2\pi]$ is continuous and has values in $\{-1,1\}$, so it is constant. But its value at $2\pi$ is $-s(1)$, and its value at $0$ is $s(1)$, a contradiction. So Theorem~\ref{thm:michael-selection} does not hold without the assumption
+that the values are convex.
+\item Let $F(x)=\{x\}$ and $G(x)=\{1-x\}$ for $x\in[0,1]$. Both set-valued maps from $[0,1]$ to $[0,1]$ are lower hemicontinuous. The set $F(x)\cap G(x)$ is empty for $x\neq\frac12$ and equal to $\{\frac12\}$ for $x=\frac12$. So $x\mapsto F(x)\cap G(x)$ is not lower hemicontinuous
+(Proposition~\ref{prop:hemicontinuous-operations}(5)).
+\end{enumerate}
+\end{example}
+
+\history
+
+The page follows Chapter~17 of the book of Aliprantis and Border \cite{AliprantisBorder2006}, who call set-valued maps correspondences and say that their theory was first codified by Berge \cite[p.~556]{AliprantisBorder2006}. Michael calls them carriers and speaks of lower semicontinuous
+carriers \cite[p.~362]{Michael1956}. For maps whose values are closed sets, Engelking refers for the two notions of semicontinuity to works of Kuratowski of 1932 and 1963 \cite[Problem~1.7.17]{Engelking1989}.
+
+Michael published Theorem~\ref{thm:michael-selection} in 1956. He stated it for Banach spaces, with the remark that the proof gives it for Fréchet spaces too, and proved that it characterises paracompact spaces: if a $T_1$ space $X$ has the property that every lower hemicontinuous map from $X$ to a Banach
+space whose values are nonempty closed convex sets has a continuous selection, then $X$ is paracompact \cite[Theorem~3.2'' and p.~364]{Michael1956}. Aliprantis and Border credit Theorem~\ref{thm:selection-open-lower-sections} to Browder \cite[p.~587]{AliprantisBorder2006}. He proved it in 1968 for compact convex sets $X$, as a step in the proof of a fixed point theorem \cite[proof of Theorem~1, pp.~285--286]{Browder1968}; his paper also has Theorem~\ref{thm:set-valued-closed-graph}(2) for compact spaces $X$ \cite[Lemma, p.~285]{Browder1968}. The last part of
+Corollary~\ref{cor:continuous-lifting} is a theorem of Bartle and Graves of 1952 \cite[Theorem~4, p.~404, and Corollary, p.~407]{BartleGraves1952}. Michael derived it from his theorem \cite[p.~364]{Michael1956}.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the following files of the folder \texttt{Topology/Semicontinuity}: \texttt{Defs.lean} (by Sébastien Gouëzel, Antoine Chambert-Loir, Anatole Dedecker, and Jireh Loreaux), \texttt{Hemicontinuity.lean} (Jireh Loreaux), and \texttt{Michael.lean} (Kevin H.
+Wilson). Mathlib derives semicontinuity and hemicontinuity from one notion, the semicontinuity of a relation between points of $X$ and elements of a set. Theorem~\ref{thm:set-valued-closed-graph} and the two corollaries of Michael's theorem are not in Mathlib.

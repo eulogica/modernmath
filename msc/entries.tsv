@@ -84,6 +84,12 @@ stem	primary	secondary	note
 05-combinatorics/16-cliques-and-independent-sets	05C69		
 05-combinatorics/17-graph-colourings	05C15	05C38	the chromatic number of paths and cycles (05C38)
 05-combinatorics/18-matchings-and-tutte-theorem	05C70	05C38	alternating cycles (05C38)
+05-combinatorics/19-turan-theorem	05C35	05C07	a bound for the minimum degree (05C07)
+05-combinatorics/20-andrasfai-erdos-sos-theorem	05C35	05C15	colourings of graphs of large minimum degree (05C15)
+05-combinatorics/21-erdos-stone-theorem	05C35	05C15	the chromatic number and the Turán density (05C15)
+05-combinatorics/22-zarankiewicz-problem	05C35		
+05-combinatorics/23-szemeredi-regularity-lemma	05C35	05C42	the edge density (05C42)
+05-combinatorics/24-triangle-removal-lemma	05C35	05C42	the edge density (05C42)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
@@ -325,6 +331,8 @@ stem	primary	secondary	note
 54-general-topology/81-bounded-continuous-maps	54C35	46E15 54D35 40A30	spaces of bounded continuous maps and of maps vanishing at infinity (54C35, 46E15); the one-point compactification (54D35); normally convergent series of maps (40A30)
 54-general-topology/82-stone-weierstrass	54C40	41A65 41A10 46E25	dense algebras of continuous functions (54C40, 46E25); approximation by the elements of an algebra or a lattice of functions (41A65); approximation by polynomials (41A10)
 54-general-topology/83-ideals-continuous-functions	54C40	46J10 46J20 54D35	ideals and homomorphisms of algebras of continuous functions (54C40, 46J10); maximal ideals (46J20); the Stone--\v{C}ech compactification (54D35)
+54-general-topology/88-semicontinuous-functions	54C30	26A15 54D30	semicontinuous functions with values in the real numbers or a linearly ordered set (54C30, 26A15); least values on compact sets (54D30)
+54-general-topology/89-set-valued-maps	54C60	54C65 54C20	upper and lower hemicontinuous set-valued maps (54C60); continuous selections (54C65); extension and lifting of continuous maps (54C20)
 54-general-topology/16-bases-countability	54D70	54D65	bases and subbases, first and second countability (54D70); separable spaces and separable sets (54D65)
 54-general-topology/17-sequential-spaces	54D55	54A20	sequential closure, Fréchet–Urysohn spaces and sequential spaces (54D55); cluster points and subsequences in first countable spaces (54A20)
 54-general-topology/18-lindelof-spaces	54D20		Lindelöf and hereditarily Lindelöf sets and spaces, and Lindelöf's theorem
@@ -345,6 +353,13 @@ stem	primary	secondary	note
 54-general-topology/39-one-point-compactification	54D35	54D45	the one-point compactification of a space (54D35); locally compact Hausdorff spaces (54D45)
 54-general-topology/40-ultrafilter-spaces	54D80	54D30 54C10	spaces of ultrafilters (54D80); their compactness (54D30); proper maps (54C10)
 54-general-topology/41-stone-cech-compactification	54D35	54D15 54C45	the Stone--Čech compactification (54D35); completely regular spaces (54D15); extension of bounded functions (54C45)
+54-general-topology/84-order-topology	54F05	54D15 06F30	linearly ordered topological spaces (54F05); hereditary normality of linearly ordered spaces (54D15); order topologies (06F30)
+54-general-topology/85-closed-orders	54F05	06F30	topological spaces with a closed preorder or partial order (54F05, 06F30)
+54-general-topology/86-complete-linear-orders	54F05	54D05 54D30 54D35	compactness and connectedness of linearly ordered spaces (54F05, 54D05, 54D30); order completions (54D35)
+54-general-topology/87-monotone-maps	54F05	26A48 26A15 40A05	monotone maps between linearly ordered spaces (54F05, 26A48); one-sided limits and points of discontinuity (26A15); monotone convergence, limit superior and limit inferior (40A05)
+54-general-topology/90-topologies-preordered-sets	54F05	06F30 54D10 06B15	topologies on preordered and partially ordered sets (54F05, 06F30); T_0 topologies and specialisation (54D10); lattices represented by sets of meet-prime elements (06B15)
+54-general-topology/91-scott-lawson-topologies	54F05	06B35 06F30 54D30	Scott and Lawson topologies of partially ordered sets (54F05, 06F30), as in the theory of continuous lattices (06B35); compactness of the Lawson topology (54D30)
+54-general-topology/92-priestley-spaces	54F05	06D50 06E15 54D30	compact spaces with a partial order separated by clopen upper sets (54F05, 54D30); representation and duality of bounded distributive lattices (06D50, 06E15)
 54-general-topology/42-zero-dimensional-spaces	54F45	54D30 54D15	zero-dimensional spaces (54F45); compact zero-dimensional spaces (54D30); completely regular spaces (54D15)
 54-general-topology/43-extremally-disconnected-spaces	54G05	54D30 54D35	extremally disconnected spaces (54G05); projective compact Hausdorff spaces (54D30); compactifications of discrete spaces (54D35)
 54-general-topology/44-connected-spaces	54D05	54D10 54D35	connected spaces (54D05); connected spaces with separation axioms (54D10); connected compactifications (54D35)
@@ -360,6 +375,7 @@ stem	primary	secondary	note
 54-general-topology/54-lipschitz-maps	54E40	54C20 26A16 51F30	Lipschitz and bi-Lipschitz maps between metric spaces (54E40); extension of Lipschitz functions (54C20)
 54-general-topology/55-isometries	54E40	54C25 51K05	isometries, dilations and similarities (54E40); isometric embeddings into spaces of bounded functions (54C25); congruent families of points (51K05)
 54-general-topology/56-contracting-maps	54H25	47H10 54E40 54E50	Banach's fixed-point theorem for contractions of complete metric spaces
+54-general-topology/93-topological-lattices	54H12	06B30 54F05 54D30	topological lattices and semilattices (54H12, 06B30); closed orders (54F05); compact topological semilattices (54D30)
 54-general-topology/57-ultrametric-spaces	54E35	54F45 26E30	ultrametrics and their balls (54E35); zero-dimensionality (54F45)
 54-general-topology/58-metric-completion	54E50	54E35 54C20	completions of metric spaces (54E50); extension of uniformly continuous maps from dense subsets (54C20)
 54-general-topology/59-thickenings	54E35	54E45	open and closed thickenings of sets in metric spaces (54E35), and of compact sets (54E45)

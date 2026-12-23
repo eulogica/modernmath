@@ -1,5 +1,5 @@
 ---
-description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact, and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected, and totally disconnected spaces, locally constant maps, extremally disconnected spaces, metric spaces, complete and compact metric spaces, uniform spaces and their completions, uniform convergence, equicontinuity and compact sets of continuous maps, the compact-open topology, the Stone–Weierstrass theorem, ideals of continuous functions, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
+description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact, and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected, and totally disconnected spaces, locally constant maps, linearly ordered spaces, closed orders, monotone maps, the Scott and Lawson topologies, Priestley spaces, topological lattices, extremally disconnected spaces, metric spaces, complete and compact metric spaces, uniform spaces and their completions, uniform convergence, equicontinuity and compact sets of continuous maps, the compact-open topology, the Stone–Weierstrass theorem, ideals of continuous functions, semicontinuous functions, set-valued maps and continuous selections, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
 ---
 
 (sec-about-general-topology)=
@@ -16,12 +16,12 @@ compact spaces, Tychonoff's theorem, proper maps, locally compact, $\sigma$-comp
 paracompact spaces, partitions of unity, compactly generated spaces, the one-point and
 Stone–Čech compactifications, spaces of ultrafilters, connected spaces and
 connected components, totally disconnected and locally connected spaces, path-connected
-spaces, locally constant maps, zero-dimensional
+spaces, locally constant maps, linearly ordered spaces, closed orders, monotone maps, the Scott and Lawson topologies, Priestley spaces, topological lattices, zero-dimensional
 and extremally disconnected spaces, scattered spaces, metric spaces, bounded sets, proper, complete, and
 compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, completions,
 thickenings, covering numbers, Hölder maps, the Hausdorff distance and the Vietoris
 topology, gluing of metric spaces, the Gromov–Hausdorff distance, metrizable spaces, uniform spaces
-and their completions, uniform convergence, equicontinuity and the Arzelà–Ascoli theorem, the compact-open topology, the Stone–Weierstrass theorem, ideals of continuous functions, Baire
+and their completions, uniform convergence, equicontinuity and the Arzelà–Ascoli theorem, the compact-open topology, the Stone–Weierstrass theorem, ideals of continuous functions, semicontinuous functions, set-valued maps and continuous selections, Baire
 category and Baire spaces, spaces of sequences and trees, Polish and completely metrizable spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -59,7 +59,9 @@ embeddings; [strict maps](#sec-strict-maps);
 [exponential law](#sec-exponential-law),
 [bounded continuous maps and maps vanishing at infinity](#sec-bounded-continuous-maps), the
 [Stone–Weierstrass theorem](#sec-stone-weierstrass), and the
-[ideals of algebras of continuous functions](#sec-ideals-continuous-functions). *54Dxx Fairly general properties of topological spaces* treats
+[ideals of algebras of continuous functions](#sec-ideals-continuous-functions);
+[semicontinuous functions](#sec-semicontinuous-functions); and
+[set-valued maps](#sec-set-valued-maps), with Michael's selection theorem. *54Dxx Fairly general properties of topological spaces* treats
 [bases, first and second countable spaces, and separable spaces](#sec-bases-countability);
 [sequential and Fréchet–Urysohn spaces](#sec-sequential-spaces), with subsequences converging to
 cluster points; [Lindelöf spaces](#sec-lindelof-spaces), with Lindelöf's theorem; the separation
@@ -117,7 +119,14 @@ their closed sets, metrics on countable products, and trees and their bodies;
 theorem; [completely metrizable spaces](#sec-completely-metrizable-spaces); and the
 [classification of compact metrizable spaces](#sec-compact-metrizable-classification),
 where homeomorphism is a complete orbit equivalence relation. *54Fxx Special properties of
-topological spaces* treats [zero-dimensional spaces](#sec-zero-dimensional-spaces), with the
+topological spaces* treats [linearly ordered spaces and their subspaces](#sec-order-topology),
+[topological spaces with a closed order](#sec-closed-orders),
+[compactness and connectedness of linearly ordered spaces](#sec-complete-linear-orders), with the
+intermediate value theorem, [monotone maps and limits](#sec-monotone-maps), the
+[upper and lower topologies of preordered sets](#sec-topologies-preordered-sets), the
+[Scott and Lawson topologies](#sec-scott-lawson-topologies),
+[Priestley spaces and the representation of distributive lattices](#sec-priestley-spaces), and
+[zero-dimensional spaces](#sec-zero-dimensional-spaces), with the
 partitions of compact ones into clopen sets. *54Gxx Peculiar topological spaces* treats
 [extremally disconnected spaces](#sec-extremally-disconnected-spaces), which among the
 compact Hausdorff spaces are the projective ones, and
@@ -129,8 +138,9 @@ complete metric spaces, the ternary Cantor set, and the Hausdorff–Alexandroff 
 Polish groups, with the open mapping theorem for Polish groups; the
 [topology of operator images](#sec-operator-image-topology): their absolute Borel classes,
 $Z$-sets, strong universality, and absorbing spaces, with universal operator images of $\ell^1$
-in every additive class; and contractions of metric spaces ([](#sec-contracting-maps)), with
-Banach's fixed-point theorem.
+in every additive class; contractions of metric spaces ([](#sec-contracting-maps)), with
+Banach's fixed-point theorem; and [topological lattices](#sec-topological-lattices), with the
+completeness of the compact Hausdorff ones.
 
 The pages on convergence and compactness use the
 [filters and ultrafilters](#sec-ultraproducts-compactness) of the area Mathematical logic and
@@ -227,7 +237,14 @@ of {cite}`Bourbaki1989b`). Fox defined the compact-open topology in 1945 ({cite}
 to Section 3.4 of {cite}`Engelking1989`). In 1937 Stone extended Weierstrass's theorem of 1885 on
 the approximation of functions by polynomials {cite:p}`Weierstrass1885` to compact Hausdorff
 spaces, and determined the closed ideals of their rings of continuous functions (Theorems 82 and
-85 of {cite}`Stone1937`).
+85 of {cite}`Stone1937`). Linearly ordered sets are examples of topological spaces in Hausdorff's
+book of 1914 (Chapter VII, p. 214 of {cite}`Hausdorff1914`). Topological spaces with a closed order
+were studied by Nachbin, in notes of 1948 and a thesis of 1950 {cite:p}`Nachbin1965`. Baire introduced semicontinuous
+functions in 1899, for real functions of several real variables (§§5–7, pp. 6–7 of
+{cite}`Baire1899`), and Michael proved the theorem on continuous selections of set-valued maps in
+1956 (Theorem 3.2'' of {cite}`Michael1956`). Priestley represented distributive lattices by ordered
+topological spaces in 1970 {cite:p}`Priestley1970`, and Scott defined his topology in a
+paper of 1972 on continuous lattices {cite:p}`Scott1972`.
 
 The pages on spaces, maps, and constructions follow mainly Bourbaki (Chapter I of
 {cite}`Bourbaki1989`) and Engelking (Sections 1.1–1.6 and 2.1–2.4 of {cite}`Engelking1989`).
@@ -251,6 +268,10 @@ an isomorphism of topological groups is as in Becker and Kechris (Section 1.2 of
 {cite}`Engelking1989`), those on uniform convergence and spaces of maps follow Bourbaki (Chapter
 X of {cite}`Bourbaki1989b`), Kelley (Chapter 7 of {cite}`Kelley1975`), and Engelking (Section
 3.4 of {cite}`Engelking1989`), those on algebras of continuous functions also use Conway
-{cite:p}`Conway1985`, and
+{cite:p}`Conway1985`, those on linearly ordered spaces follow Munkres (Sections 14, 16, 24, and 27
+of {cite}`Munkres2000`), Engelking, and Bourbaki, those on topologies defined by an order and
+on topological lattices follow Gierz, Hofmann, Keimel, Lawson, Mislove, and Scott
+{cite:p}`GierzEtAl2003`, the one on set-valued maps follows Aliprantis
+and Border (Chapter 17 of {cite}`AliprantisBorder2006`), and
 [](#sec-non-archimedean-uniformities) follows papers of van Rooij
 {cite:p}`vanRooij1970` and Windisch {cite:p}`Windisch2021`. Each page gives its own history.
