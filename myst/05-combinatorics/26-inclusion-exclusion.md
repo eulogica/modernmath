@@ -206,8 +206,8 @@ Bernoulli. It is sometimes called Poincaré's theorem. The first statement of th
 and it is sometimes attributed to Sylvester (Chapter 2, notes of {cite}`Stanley2012`). We have not seen the works of these authors.
 
 Stanley's book presents the principle as the computation of the inverse of a matrix, and this is
-{prf:ref}`thm-inclusion-exclusion-inversion` (Section 2.1 of {cite}`Stanley2012`). The inversion of sums over partially ordered sets is a
-common generalisation of this theorem and of the Möbius inversion of number theory (Chapter 21,
+{prf:ref}`thm-inclusion-exclusion-inversion` (Section 2.1 of {cite}`Stanley2012`). The
+[inversion of sums over partially ordered sets](#sec-incidence-algebras) is a common generalisation of this theorem and of the Möbius inversion of number theory (Chapter 21,
 Section 13 of {cite}`HandbookCombinatorics1995`). In probability and in analytic combinatorics the principle is stated for additive measures
 (Section III.7.4 of {cite}`FlajoletSedgewick2009`).
 

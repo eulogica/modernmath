@@ -50,7 +50,8 @@ $S(n,k)$ partitions with $k$ blocks, and a partition of a set with $n$ elements 
 
 A multiset $m$ of positive integers is a finite collection of positive integers in which an integer may occur several times. For an
 integer $j\geq1$ let $a_j$ be the number of times that $j$ occurs in $m$. The sum of $m$ is $\sum_{j\geq1}ja_j$. The sizes of the blocks
-of a partition of a set with $n$ elements form a multiset with the sum $n$.
+of a partition of a set with $n$ elements form a multiset with the sum $n$. Such a multiset is also called a partition of the integer
+$n$, see the page about [partitions of integers](#sec-integer-partitions).
 
 :::{prf:definition} The numbers $b(m)$
 :label: def-partition-type-number

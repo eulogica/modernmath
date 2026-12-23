@@ -2648,6 +2648,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ArithmeticFunction.sum_eq_iff_sum_mul_moebius_eq",
+  "source": "mathlib",
+  "file": "Mathlib/NumberTheory/ArithmeticFunction/Moebius.lean",
+  "kind": "theorem",
+  "line": 265,
+  "labels": [
+   "ex:moebius-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ArzelaAscoli.compactSpace_of_closed_inducing'",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Ascoli.lean",
@@ -8855,6 +8868,279 @@
   "line": 56,
   "labels": [
    "thm:lefschetz-principle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "structure",
+  "line": 101,
+  "labels": [
+   "def:integer-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.append",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "def",
+  "line": 604,
+  "labels": [
+   "prop:composition-join-reverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.card_boundaries_eq_succ_length",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "theorem",
+  "line": 272,
+  "labels": [
+   "thm:compositions-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.disjoint_range",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "theorem",
+  "line": 371,
+  "labels": [
+   "prop:composition-blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.embedding",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "def",
+  "line": 294,
+  "labels": [
+   "prop:composition-blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.eq_ones_iff_length",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "theorem",
+  "line": 503,
+  "labels": [
+   "prop:composition-extreme"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.eq_single_iff_length",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "theorem",
+  "line": 551,
+  "labels": [
+   "prop:composition-extreme"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.length",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "abbrev",
+  "line": 147,
+  "labels": [
+   "def:integer-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.length_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "theorem",
+  "line": 194,
+  "labels": [
+   "prop:composition-blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.mem_range_embedding",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "theorem",
+  "line": 386,
+  "labels": [
+   "prop:composition-blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.ones",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "def",
+  "line": 457,
+  "labels": [
+   "prop:composition-extreme"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.reverse",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "def",
+  "line": 614,
+  "labels": [
+   "prop:composition-join-reverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.reverse_append",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "lemma",
+  "line": 647,
+  "labels": [
+   "prop:composition-join-reverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.reverse_involutive",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "lemma",
+  "line": 623,
+  "labels": [
+   "prop:composition-join-reverse"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.single",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "def",
+  "line": 528,
+  "labels": [
+   "prop:composition-extreme"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.sizeUpTo",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "def",
+  "line": 217,
+  "labels": [
+   "def:integer-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.sizeUpTo_length",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:composition-blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.sizeUpTo_strict_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "prop:composition-blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.sizeUpTo_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "theorem",
+  "line": 221,
+  "labels": [
+   "prop:composition-blocks"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Composition.toCompositionAsSet_boundaries",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "theorem",
+  "line": 1015,
+  "labels": [
+   "thm:compositions-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CompositionAsSet",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "structure",
+  "line": 118,
+  "labels": [
+   "thm:compositions-subsets"
   ],
   "sha256": null,
   "group": 2,
@@ -30659,6 +30945,279 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IncidenceAlgebra",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "structure",
+  "line": 80,
+  "labels": [
+   "def:incidence-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.algebraRight",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "instance",
+  "line": 291,
+  "labels": [
+   "prop:incidence-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.eulerChar_orderDual",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 530,
+  "labels": [
+   "prop:moebius-function-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.eulerChar_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 656,
+  "labels": [
+   "thm:moebius-function-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.instRing",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "instance",
+  "line": 242,
+  "labels": [
+   "prop:incidence-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.moebius_inversion_bot",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 576,
+  "labels": [
+   "thm:order-moebius-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.moebius_inversion_top",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 540,
+  "labels": [
+   "thm:order-moebius-inversion"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.mu",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "def",
+  "line": 372,
+  "labels": [
+   "def:order-moebius-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.mu_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 383,
+  "labels": [
+   "def:order-moebius-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.mu_eq_neg_sum_Ico_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 388,
+  "labels": [
+   "def:order-moebius-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.mu_eq_neg_sum_Ioc_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 491,
+  "labels": [
+   "thm:order-moebius-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.mu_mul_zeta",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 470,
+  "labels": [
+   "thm:order-moebius-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.mu_prod_mu",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 650,
+  "labels": [
+   "thm:moebius-function-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.mu_toDual",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 506,
+  "labels": [
+   "prop:moebius-function-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.mul_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 212,
+  "labels": [
+   "def:incidence-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.one_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 197,
+  "labels": [
+   "def:incidence-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.sum_Icc_mu_left",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 497,
+  "labels": [
+   "thm:order-moebius-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.sum_Icc_mu_right",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 400,
+  "labels": [
+   "thm:order-moebius-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.zeta",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "def",
+  "line": 333,
+  "labels": [
+   "def:order-zeta-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.zeta_mul_mu",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 494,
+  "labels": [
+   "thm:order-moebius-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IncidenceAlgebra.zeta_mul_zeta",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/IncidenceAlgebra.lean",
+  "kind": "lemma",
+  "line": 343,
+  "labels": [
+   "prop:zeta-function-counting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IndiscreteTopology",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order.lean",
@@ -43435,6 +43994,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "List.flatten_splitWrtComposition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "theorem",
+  "line": 793,
+  "labels": [
+   "prop:splitting-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.map_length_splitWrtComposition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "theorem",
+  "line": 737,
+  "labels": [
+   "prop:splitting-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.splitWrtComposition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "def",
+  "line": 707,
+  "labels": [
+   "prop:splitting-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "List.splitWrtComposition_flatten",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "theorem",
+  "line": 800,
+  "labels": [
+   "prop:splitting-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Lists",
   "source": "mathlib",
   "file": "Mathlib/SetTheory/Lists.lean",
@@ -43924,6 +44535,19 @@
   "line": 43,
   "labels": [
    "prop:locally-finite-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyFiniteOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Interval/Finset/Defs.lean",
+  "kind": "class",
+  "line": 108,
+  "labels": [
+   "def:locally-finite-order"
   ],
   "sha256": null,
   "group": 2,
@@ -49828,6 +50452,215 @@
   "line": 1224,
   "labels": [
    "thm:ordinal-notation-arithmetic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/Basic.lean",
+  "kind": "structure",
+  "line": 52,
+  "labels": [
+   "def:integer-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.card_odds_eq_card_distincts",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/Glaisher.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "cor:euler-odd-distinct"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.card_restricted_eq_card_countRestricted",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/Glaisher.lean",
+  "kind": "theorem",
+  "line": 156,
+  "labels": [
+   "thm:glaisher"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.coeff_genFun",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/GenFun.lean",
+  "kind": "lemma",
+  "line": 60,
+  "labels": [
+   "thm:partition-weights"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.countRestricted",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/Basic.lean",
+  "kind": "def",
+  "line": 209,
+  "labels": [
+   "thm:restricted-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.distincts",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/Basic.lean",
+  "kind": "def",
+  "line": 218,
+  "labels": [
+   "cor:euler-odd-distinct"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.genFun",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/GenFun.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "thm:partition-weights"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.genFun_eq_tprod",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/GenFun.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "thm:partition-weights"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.hasProd_genFun",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/GenFun.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "thm:partition-weights"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.hasProd_powerSeriesMk_card_countRestricted",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/Glaisher.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:restricted-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.hasProd_powerSeriesMk_card_restricted",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/Glaisher.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "cor:partition-generating-function",
+   "thm:restricted-partitions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.odds",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/Basic.lean",
+  "kind": "def",
+  "line": 214,
+  "labels": [
+   "cor:euler-odd-distinct"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.ofComposition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/Basic.lean",
+  "kind": "def",
+  "line": 71,
+  "labels": [
+   "prop:partitions-compositions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.ofComposition_surj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/Basic.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "prop:partitions-compositions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.partitionWithPartEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/Basic.lean",
+  "kind": "def",
+  "line": 233,
+  "labels": [
+   "prop:partition-remove-part"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.Partition.restricted",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Partition/Basic.lean",
+  "kind": "def",
+  "line": 205,
+  "labels": [
+   "thm:restricted-partitions"
   ],
   "sha256": null,
   "group": 2,
@@ -61035,6 +61868,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PowerSeries.WithPiTopology.hasProd_one_sub_X_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "thm:pentagonal-number-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PowerSeries.WithPiTopology.hasSum_pentagonalSeries",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "thm:pentagonal-number-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PowerSeries.catalanSeries",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/PowerSeries/Catalan.lean",
@@ -61061,6 +61920,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PowerSeries.coeff_prod_one_sub_X_pow_eventually_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "thm:pentagonal-number-theorem"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "PowerSeries.largeSchroderSeries",
   "source": "mathlib",
   "file": "Mathlib/RingTheory/PowerSeries/Schroder.lean",
@@ -61081,6 +61953,19 @@
   "line": 100,
   "labels": [
    "thm:schroeder-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PowerSeries.pentagonalSeries",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/PowerSeries.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "thm:pentagonal-number-theorem"
   ],
   "sha256": null,
   "group": 2,
@@ -89163,6 +90048,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "compositionAsSetEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "def",
+  "line": 818,
+  "labels": [
+   "thm:compositions-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "compositionEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "def",
+  "line": 1020,
+  "labels": [
+   "thm:compositions-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "composition_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Composition.lean",
+  "kind": "theorem",
+  "line": 1033,
+  "labels": [
+   "thm:number-of-compositions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "computable₂_ack",
   "source": "mathlib",
   "file": "Mathlib/Computability/Ackermann.lean",
@@ -91284,6 +92208,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "eulerFunction",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "thm:pentagonal-number-theorem-analytic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eulerFunction_eq_tprod",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean",
+  "kind": "theorem",
+  "line": 134,
+  "labels": [
+   "thm:pentagonal-number-theorem-analytic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "eventually_mem_nhds_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Neighborhoods.lean",
@@ -92651,6 +93601,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "hasProd_eulerFunction",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean",
+  "kind": "theorem",
+  "line": 151,
+  "labels": [
+   "thm:pentagonal-number-theorem-analytic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "hasSeparatingCovers_iff_separatedNhds",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
@@ -92671,6 +93634,19 @@
   "line": 67,
   "labels": [
    "prop:ind-basic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "hasSum_eulerFunction_pentagonal",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:pentagonal-number-theorem-analytic"
   ],
   "sha256": null,
   "group": 2,
@@ -99045,6 +100021,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "pentagonal",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/Basic.lean",
+  "kind": "def",
+  "line": 33,
+  "labels": [
+   "def:pentagonal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "pentagonal_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/Basic.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "prop:pentagonal-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "pentagonal_lt_pentagonal_neg",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/Basic.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "prop:pentagonal-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "pentagonal_neg_lt_pentagonal_add_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/Basic.lean",
+  "kind": "theorem",
+  "line": 62,
+  "labels": [
+   "prop:pentagonal-numbers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "perfectSpace_iff_forall_not_isolated",
   "source": "mathlib",
   "file": "Mathlib/Topology/Perfect.lean",
@@ -101856,6 +102884,19 @@
   "line": 430,
   "labels": [
    "prop:neumann-series"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "two_mul_natCast_pentagonal",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Pentagonal/Basic.lean",
+  "kind": "theorem",
+  "line": 43,
+  "labels": [
+   "def:pentagonal-number"
   ],
   "sha256": null,
   "group": 2,
