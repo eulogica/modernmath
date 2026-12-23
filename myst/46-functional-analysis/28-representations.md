@@ -40,7 +40,7 @@ hence a non-trivial projection ({prf:ref}`thm-projections-von-neumann`).
 :label: thm-kadison-transitivity
 
 Let $\pi$ be a topologically irreducible representation of a C*-algebra $A$
-on $H$. For every $T\in B(H)$, every finite-dimensional subspace $K\subseteq H$
+on $H$. For every $T\in B(H)$, every finite-dimensional subspace $K\subseteq H$,
 and every $\varepsilon>0$ there is $a\in A$ such that $\pi(a)|_K=T|_K$ and
 $\|a\|<\|T\|+\varepsilon$.
 Compare the Jacobson density theorem, {prf:ref}`thm-jacobson-density`.

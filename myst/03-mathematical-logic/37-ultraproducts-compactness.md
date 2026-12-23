@@ -9,15 +9,15 @@ $I$ that count as large, and the ultraproduct glues a family of structures index
 $I$ into one structure, in which a sentence holds exactly when it holds in a large set
 of the given structures, by the theorem of Łoś ({prf:ref}`thm-los`). The page
 begins with filters and ultrafilters ({prf:ref}`def-ultrafilter` and
-{prf:ref}`prop-filter-generation`, {prf:ref}`prop-ultrafilter-properties`
+{prf:ref}`prop-filter-generation`, {prf:ref}`prop-ultrafilter-properties`,
 and {prf:ref}`prop-ultrafilter-images`), their existence
-({prf:ref}`lem-ultrafilter-lemma` and {prf:ref}`rem-ultrafilter-choice`) and their
+({prf:ref}`lem-ultrafilter-lemma` and {prf:ref}`rem-ultrafilter-choice`), and their
 number ({prf:ref}`thm-number-of-ultrafilters` and
 {prf:ref}`rem-number-of-ultrafilters`). It then defines ultraproducts
-({prf:ref}`lem-ultraproduct-relation`, {prf:ref}`def-ultraproduct` and
+({prf:ref}`lem-ultraproduct-relation`, {prf:ref}`def-ultraproduct`, and
 {prf:ref}`ex-principal-ultraproduct`) and proves the theorem of Łoś
 ({prf:ref}`lem-ultraproduct-terms`, {prf:ref}`thm-los`,
-{prf:ref}`rem-los-empty-factor`, {prf:ref}`cor-ultrapower-elementary` and
+{prf:ref}`rem-los-empty-factor`, {prf:ref}`cor-ultrapower-elementary`, and
 {prf:ref}`ex-ultraproduct-finite-fields`). The third part treats satisfiable
 theories ({prf:ref}`prop-satisfiable-theories`), the compactness theorem
 ({prf:ref}`thm-compactness-first-order` and {prf:ref}`rem-compactness-history`),
@@ -25,7 +25,7 @@ its forms for consequences and for unions of theories
 ({prf:ref}`cor-compactness-consequence` and {prf:ref}`cor-compactness-unions`), and
 the models of large cardinality that it produces
 ({prf:ref}`lem-distinct-constants`, {prf:ref}`thm-large-models`,
-{prf:ref}`cor-finiteness-not-axiomatisable` and
+{prf:ref}`cor-finiteness-not-axiomatisable`, and
 {prf:ref}`ex-nonstandard-arithmetic`). The last part describes complete theories
 ({prf:ref}`prop-complete-theories`) and maximal theories
 ({prf:ref}`def-maximal-theory` and {prf:ref}`prop-maximal-theories`), and
@@ -128,7 +128,7 @@ Let $I$ be a set.
 
 :::{prf:proof}
 (1) Let $\mathcal{F}$ be an ultrafilter, $\mathcal{G}\supseteq\mathcal{F}$ a proper
-filter and $X\in\mathcal{G}$. If $X\notin\mathcal{F}$, then
+filter, and $X\in\mathcal{G}$. If $X\notin\mathcal{F}$, then
 $I\setminus X\in\mathcal{F}\subseteq\mathcal{G}$, so
 $\emptyset=X\cap(I\setminus X)\in\mathcal{G}$, a contradiction. Hence
 $\mathcal{G}=\mathcal{F}$. Conversely, let $\mathcal{F}$ be maximal and let
@@ -320,7 +320,7 @@ nonempty.
 :label: lem-ultraproduct-relation
 
 Let $I$ be a set, $\mathcal{U}$ an ultrafilter on $I$, $(M_i)_{i\in I}$ a family of
-$L$-structures and $P=\prod_{i\in I}M_i$. For $a,b\in P$ write
+$L$-structures, and $P=\prod_{i\in I}M_i$. For $a,b\in P$ write
 $a\sim_{\mathcal{U}}b$ if $\{i\in I:a(i)=b(i)\}\in\mathcal{U}$.
 
 1. The relation $\sim_{\mathcal{U}}$ is an equivalence relation on $P$.
@@ -353,7 +353,7 @@ and the $b_k$.
 :::{prf:definition} Ultraproduct
 :label: def-ultraproduct
 
-Let $I$ be a set, $\mathcal{U}$ an ultrafilter on $I$ and $(M_i)_{i\in I}$ a family of
+Let $I$ be a set, $\mathcal{U}$ an ultrafilter on $I$, and $(M_i)_{i\in I}$ a family of
 $L$-structures. The *ultraproduct* $\prod_{i\in I}M_i/\mathcal{U}$ is the
 $L$-structure $M$ defined as follows. Its underlying set is the set of the classes $[a]$
 of the elements $a\in\prod_{i\in I}M_i$ under the equivalence relation
@@ -408,7 +408,7 @@ $i\mapsto f^{M_i}(b_1(i),\dots,b_n(i))=t^{M_i}((a_j(i))_{j\in J})$.
 :label: thm-los
 
 Let $I$ be a set, $\mathcal{U}$ an ultrafilter on $I$, $(M_i)_{i\in I}$ a family of
-nonempty $L$-structures and $M=\prod_{i\in I}M_i/\mathcal{U}$.
+nonempty $L$-structures, and $M=\prod_{i\in I}M_i/\mathcal{U}$.
 
 1. For every $L$-formula $\varphi$ whose free variables are among $(x_j)_{j\in J}$
    and all $a_j\in\prod_{i\in I}M_i$, $j\in J$,
@@ -483,7 +483,7 @@ $M\equiv M^I/\mathcal{U}$.
 :::
 
 :::{prf:proof}
-Let $d$ be the diagonal map, $\varphi(x_1,\dots,x_n)$ an $L$-formula and
+Let $d$ be the diagonal map, $\varphi(x_1,\dots,x_n)$ an $L$-formula, and
 $m_1,\dots,m_n\in M$. By {prf:ref}`thm-los`(1), applied to the constant functions with
 values $m_1,\dots,m_n$, $M^I/\mathcal{U}\models\varphi[d(m_1),\dots,d(m_n)]$ if and only
 if the set of the $i\in I$ with $M\models\varphi[m_1,\dots,m_n]$ belongs to
@@ -495,7 +495,7 @@ otherwise. So $d$ is elementary, and the case $n=0$ is the second claim.
 :label: ex-ultraproduct-finite-fields
 
 Let $I$ be the set of the prime numbers, $\mathcal{U}$ a nonprincipal ultrafilter on $I$
-({prf:ref}`lem-ultrafilter-lemma`(4)) and $\mathbb{F}_p$ the field with $p$ elements, as
+({prf:ref}`lem-ultrafilter-lemma`(4)), and $\mathbb{F}_p$ the field with $p$ elements, as
 a structure in the language of rings ({prf:ref}`def-language-of-rings`). The
 ultraproduct $K=\prod_{p}\mathbb{F}_p/\mathcal{U}$ is an infinite field of
 characteristic $0$. The field axioms are first-order sentences that hold in every
@@ -690,7 +690,7 @@ structures, the models of $\{\neg\varphi\}$ would be exactly the finite ones.
 :::{prf:example} Nonstandard models of arithmetic
 :label: ex-nonstandard-arithmetic
 
-Let $L$ have the binary function symbols $+$ and $\cdot$, the binary relation symbol $<$
+Let $L$ have the binary function symbols $+$ and $\cdot$, the binary relation symbol $<$,
 and the constants $0$ and $1$, and let $\mathrm{Th}(\mathbb{N})$ be the set of all
 $L$-sentences that hold in $\mathbb{N}$. Let $\underline{0}$ be the term $0$ and
 $\underline{n+1}$ the term $\underline{n}+1$. There is a model $M$ of
@@ -817,10 +817,10 @@ nonstandard models of arithmetic are due to Skolem, who showed in 1934 that no f
 countable set of sentences about numbers characterises the natural numbers {cite:p}`Skolem1934`.
 
 Special cases or variants of ultraproducts appear in that paper of Skolem, in Hewitt's study of
-rings of continuous functions {cite:p}`Hewitt1948` and in Arrow's paper on social welfare
+rings of continuous functions {cite:p}`Hewitt1948`, and in Arrow's paper on social welfare
 {cite:p}`Arrow1950`. The general construction and {prf:ref}`thm-los` are due to Łoś, in 1955
 {cite:p}`Los1955`; see p. 475 of {cite}`Hodges1993`. Tarski suggested that they could prove the
-compactness theorem, and the proof given here is that of Frayne, Morel and Scott, in a paper of
+compactness theorem, and the proof given here is that of Frayne, Morel, and Scott, in a paper of
 1962 which also shows that a structure embeds elementarily into its ultrapowers (p. 195 and
 Theorems 2.10 and 2.11 of {cite}`FrayneMorelScott1962`). They call the ultraproducts prime
 reduced products (pp. 195 and 199 of {cite}`FrayneMorelScott1962`). Ultraproducts of finite
@@ -840,13 +840,13 @@ The statements on this page are formalised in Mathlib. In the folder
 `Mathlib/ModelTheory` they are in the files `Ultraproducts.lean` and
 `Satisfiability.lean` (by Aaron Anderson) and, for
 {prf:ref}`lem-distinct-constants`(1), in `Semantics.lean` (by Aaron Anderson,
-Jesse Michael Han and Floris van Doorn). Filters and ultrafilters are in the folder
-`Mathlib/Order/Filter`, in the files `Defs.lean`, `Basic.lean` and
+Jesse Michael Han, and Floris van Doorn). Filters and ultrafilters are in the folder
+`Mathlib/Order/Filter`, in the files `Defs.lean`, `Basic.lean`, and
 `Finite.lean` (by Johannes Hölzl and Jeremy Avigad), `Cofinite.lean`,
-`Ultrafilter/Defs.lean` and `Ultrafilter/Basic.lean` (by Johannes Hölzl,
-Jeremy Avigad and Yury Kudryashov), `Bases/Finite.lean` (by Yury Kudryashov,
-Johannes Hölzl, Mario Carneiro and Patrick Massot), `Germ/Basic.lean` (by Yury
-Kudryashov and Abhimanyu Pallavi Sudhir) and `Ultrafilter/Cardinality.lean` (by
+`Ultrafilter/Defs.lean`, and `Ultrafilter/Basic.lean` (by Johannes Hölzl,
+Jeremy Avigad, and Yury Kudryashov), `Bases/Finite.lean` (by Yury Kudryashov,
+Johannes Hölzl, Mario Carneiro, and Patrick Massot), `Germ/Basic.lean` (by Yury
+Kudryashov and Abhimanyu Pallavi Sudhir), and `Ultrafilter/Cardinality.lean` (by
 Aaron Liu). Not in
 Mathlib are {prf:ref}`cor-ultrapower-elementary`
 and {prf:ref}`cor-finiteness-not-axiomatisable`, the examples, and the part of

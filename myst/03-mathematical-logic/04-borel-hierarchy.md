@@ -30,7 +30,7 @@ $\boldsymbol{\Sigma}^0_1$ and $\boldsymbol{\Pi}^0_1$ are the open and the
 closed sets, and $\boldsymbol{\Delta}^0_1$ the clopen sets;
 $\boldsymbol{\Sigma}^0_2$ consists of the $F_\sigma$ sets,
 $\boldsymbol{\Pi}^0_2$ of the $G_\delta$ sets, $\boldsymbol{\Sigma}^0_3$ of
-the $G_{\delta\sigma}$ sets and $\boldsymbol{\Pi}^0_3$ of the
+the $G_{\delta\sigma}$ sets, and $\boldsymbol{\Pi}^0_3$ of the
 $F_{\sigma\delta}$ sets.
 :::
 
@@ -51,10 +51,10 @@ $$
 :label: prop-hierarchy-closure
 
 For each $\xi\geq1$, the classes $\boldsymbol{\Sigma}^0_\xi$,
-$\boldsymbol{\Pi}^0_\xi$ and $\boldsymbol{\Delta}^0_\xi$ are closed under
-finite intersections, finite unions and continuous preimages. Moreover,
+$\boldsymbol{\Pi}^0_\xi$, and $\boldsymbol{\Delta}^0_\xi$ are closed under
+finite intersections, finite unions, and continuous preimages. Moreover,
 $\boldsymbol{\Sigma}^0_\xi$ is closed under countable unions,
-$\boldsymbol{\Pi}^0_\xi$ under countable intersections and
+$\boldsymbol{\Pi}^0_\xi$ under countable intersections, and
 $\boldsymbol{\Delta}^0_\xi$ under complements.
 :::
 
@@ -122,11 +122,11 @@ of families of functions instead of sets in a product (Section 1H of {cite}`Mosc
 Kuratowski and Tarski observed in 1931 that the operations on sets correspond to the connectives
 and quantifiers of logic {cite:p}`KuratowskiTarski1931`, and Kuratowski used this to compute the
 Borel class of many sets from the form of their definitions {cite:p}`Kuratowski1931`. The
-notation $\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$ and $\boldsymbol{\Delta}^0_\xi$
+notation $\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$, and $\boldsymbol{\Delta}^0_\xi$
 comes from logic as well. Addison proposed it in 1959, in a paper on the analogy between these
 classes and the hierarchies of recursion theory {cite:p}`Addison1959`. In older works the
 classes are named by the letters F and G with indices, as in {prf:ref}`ex-borel-hierarchy-low`,
-or are called the additive, the multiplicative and the ambiguous classes, as in the book of
+or are called the additive, the multiplicative, and the ambiguous classes, as in the book of
 Kuratowski {cite:p}`Kuratowski1966`.
 
 The text follows Sections 11 and 22 of the book of Kechris {cite:p}`Kechris1995`.

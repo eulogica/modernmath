@@ -23,8 +23,8 @@ projection, and for $J\subseteq I$ and sets $A_j\subseteq X_j$ ($j\in J$) the se
 $\{x:x_j\in A_j\text{ for }j\in J\}$ is written $\prod_{j\in J}A_j\times\prod_{i\notin
 J}X_i$. The sum $\bigsqcup_{i\in I}X_i$ is the set of pairs $(i,x)$ with $i\in I$ and
 $x\in X_i$, with the injections $\mathrm{in}_i\colon x\mapsto(i,x)$; for two sets it is
-written $X\sqcup Y$. Embeddings, homeomorphisms and open maps are those of
-Definitions~\ref{def:embedding}, \ref{def:homeomorphism} and~\ref{def:open-closed-map}.
+written $X\sqcup Y$. Embeddings, homeomorphisms, and open maps are those of
+Definitions~\ref{def:embedding}, \ref{def:homeomorphism}, and~\ref{def:open-closed-map}.
 
 \begin{definition}[Product topology]\label{def:product-topology}
 \uses{def:topological-space, def:induced-coinduced, prop:initial-topologies}
@@ -111,13 +111,13 @@ second part follows, since the components of the product map are the maps
 $g_i\circ\mathrm{pr}_i$ (Proposition~\ref{prop:continuous-composition}).
 \end{proof}
 
-\begin{proposition}[Graphs, slices and projections]\label{prop:product-sections}
+\begin{proposition}[Graphs, slices, and projections]\label{prop:product-sections}
 \uses{def:product-topology, def:subspace, def:homeomorphism, def:embedding, def:open-closed-map, prop:product-continuity}
 \source{\cite[Chapter~I, \S4, no.~1, Corollary~2 to Proposition~1]{Bourbaki1989};
   \cite[Chapter~I, \S4, no.~2, Proposition~4]{Bourbaki1989};
   \cite[Chapter~I, \S4, no.~2, Proposition~6]{Bourbaki1989};
   \cite[Chapter~I, \S4, no.~2, Proposition~5, and \S5, no.~1, Example~4]{Bourbaki1989}}
-Let $X$, $Y$ and $Z$ be topological spaces.
+Let $X$, $Y$, and $Z$ be topological spaces.
 \begin{enumerate}
 \item If $f\colon X\to Y$ is continuous, the map $x\mapsto(x,f(x))$ is a homeomorphism
   of $X$ onto the graph of $f$, a subspace of $X\times Y$; so it is an
@@ -156,7 +156,7 @@ projection of every open set is open (Proposition~\ref{prop:product-topology}).
   \cite[Chapter~I, \S4, no.~1, Proposition~2]{Bourbaki1989};
   \cite[Proposition~2.3.7]{Engelking1989}}
 \begin{enumerate}
-\item Let $X$, $Y$ and $Z$ be topological spaces. The map $(x,y)\mapsto(y,x)$ is a
+\item Let $X$, $Y$, and $Z$ be topological spaces. The map $(x,y)\mapsto(y,x)$ is a
   homeomorphism of $X\times Y$ onto $Y\times X$, and $((x,y),z)\mapsto(x,(y,z))$ is a
   homeomorphism of $(X\times Y)\times Z$ onto $X\times(Y\times Z)$.
 \item Let $(X_i)_{i\in I}$ be a family of topological spaces and $\sigma$ a permutation
@@ -182,7 +182,7 @@ is itself a product: their components are projections or composites of projectio
   \cite[Chapter~I, \S4, no.~1, Corollary to Proposition~3]{Bourbaki1989};
   \cite[Proposition~2.3.2]{Engelking1989}}
 \begin{enumerate}
-\item Let $X$ be a set, $(Y_i)_{i\in I}$ a family of topological spaces and
+\item Let $X$ be a set, $(Y_i)_{i\in I}$ a family of topological spaces, and
   $f_i\colon X\to Y_i$ maps. The initial topology on $X$ for the family $(f_i)_{i\in I}$
   is the inverse image of the product topology under the map
   $x\mapsto(f_i(x))_{i\in I}$ of $X$ into $\prod_{i\in I}Y_i$; that is, for this
@@ -221,7 +221,7 @@ The third part is the second for the inclusions of $A$ and $B$.
 \uses{def:product-topology, def:interior-closure, def:dense, prop:product-topology}
 \source{\cite[Chapter~I, \S4, no.~3, Proposition~7 and Corollary]{Bourbaki1989};
   \cite[Proposition~2.3.3 and Corollaries~2.3.4--2.3.5]{Engelking1989}}
-Let $(X_i)_{i\in I}$ be a family of topological spaces, $J\subseteq I$ and
+Let $(X_i)_{i\in I}$ be a family of topological spaces, $J\subseteq I$, and
 $A_j\subseteq X_j$ for $j\in J$. The closure of $\prod_{j\in J}A_j\times\prod_{i\notin
 J}X_i$ in $\prod_{i\in I}X_i$ is $\prod_{j\in J}\overline{A_j}\times\prod_{i\notin
 J}X_i$; in particular the closure of $\prod_{i\in I}A_i$ is $\prod_{i\in I}\overline{A_i}$,
@@ -262,7 +262,7 @@ $X\sqcup Y$.
   \cite[Section~2.2 and Corollary~2.2.2]{Engelking1989};
   \cite[Chapter~I, \S2, no.~4, Proposition~6]{Bourbaki1989};
   \cite[Proposition~2.2.6]{Engelking1989}}
-Let $(X_i)_{i\in I}$ be a family of topological spaces, $X=\bigsqcup_{i\in I}X_i$ and $Z$
+Let $(X_i)_{i\in I}$ be a family of topological spaces, $X=\bigsqcup_{i\in I}X_i$, and $Z$
 a topological space.
 \begin{enumerate}
 \item A set $U\subseteq X$ is open, or closed, if and only if $\mathrm{in}_i^{-1}(U)$ is
@@ -315,11 +315,11 @@ Engelking \cite[Sections~2.2 and~2.3]{Engelking1989}.
 
 The statements on this page are formalised in Mathlib. In the folder
 \texttt{Mathlib/Topology} they are in the files \texttt{Constructions.lean} and
-\texttt{Constructions/SumProd.lean} (by Johannes Hölzl, Mario Carneiro and Patrick
+\texttt{Constructions/SumProd.lean} (by Johannes Hölzl, Mario Carneiro, and Patrick
 Massot), \texttt{Bases.lean} (by Johannes Hölzl and Mario Carneiro),
-\texttt{NhdsWithin.lean} (by Jeremy Avigad and Sébastien Gouëzel) and
+\texttt{NhdsWithin.lean} (by Jeremy Avigad and Sébastien Gouëzel), and
 \texttt{Homeomorph/Lemmas.lean} (by Johannes Hölzl, Patrick Massot, Sébastien Gouëzel,
-Zhouhang Zhou and Reid Barton).
+Zhouhang Zhou, and Reid Barton).
 Mathlib treats the product of a family, a type of dependent functions, and the product
 $X\times Y$ of two spaces, a type of pairs, separately, and most statements on this
 page have a version for each; the same holds for the sum of a family, a type

@@ -15,7 +15,7 @@ spaces.
 :::{prf:theorem} Tube lemma
 :label: thm-tube-lemma
 
-Let $X$ and $Y$ be topological spaces, $A\subseteq X$ and $B\subseteq Y$ compact sets and
+Let $X$ and $Y$ be topological spaces, $A\subseteq X$ and $B\subseteq Y$ compact sets, and
 $W\subseteq X\times Y$ a neighbourhood of $A\times B$. Then there are open sets $U\supseteq A$
 of $X$ and $V\supseteq B$ of $Y$ with $U\times V\subseteq W$. In particular,
 if $W$ is a neighbourhood of $\{x\}\times B$ for a point $x\in X$, there is a neighbourhood $U$
@@ -26,7 +26,7 @@ of $x$ with $U\times B\subseteq W$.
 Let $x\in A$. For every $y\in B$ there are open sets $P_y\ni x$ and $Q_y\ni y$ with
 $P_y\times Q_y\subseteq W$ ({prf:ref}`prop-product-topology`). Since $B$ is compact, there
 is a finite set $E\subseteq B$ with $B\subseteq\bigcup_{y\in E}Q_y$. The sets
-$U_x=\bigcap_{y\in E}P_y$ and $V_x=\bigcup_{y\in E}Q_y$ are open, $x\in U_x$, $B\subseteq V_x$
+$U_x=\bigcap_{y\in E}P_y$ and $V_x=\bigcup_{y\in E}Q_y$ are open, $x\in U_x$, $B\subseteq V_x$,
 and $U_x\times V_x\subseteq W$. Since $A$ is compact, there is a finite set $D\subseteq A$ with
 $A\subseteq\bigcup_{x\in D}U_x$. Put $U=\bigcup_{x\in D}U_x$ and $V=\bigcap_{x\in D}V_x$. These
 sets are open, they contain $A$ and $B$, and $U\times V\subseteq W$. The last assertion is the
@@ -64,7 +64,7 @@ compact by {prf:ref}`prop-compact-sets`, since the projections are continuous
 :::{prf:proposition} Compact subsets of products
 :label: prop-compact-sets-in-products
 
-Let $X$, $Y$ and $(X_i)_{i\in I}$ be topological spaces.
+Let $X$, $Y$, and $(X_i)_{i\in I}$ be topological spaces.
 
 1. If $A\subseteq X$ and $B\subseteq Y$ are compact, then $A\times B$ is a compact subset of
    $X\times Y$. The space $X\times Y$ is compact if and only if $X$ or $Y$ is empty or both $X$
@@ -139,7 +139,7 @@ set of $\mathcal{U}$, and $x$ is a cluster point of $\mathcal{U}$. By
 :::{prf:proposition} Maps with closed graph
 :label: prop-closed-graph
 
-Let $X$ be a topological space, $Y$ a compact space and $f\colon X\to Y$ a map with graph
+Let $X$ be a topological space, $Y$ a compact space, and $f\colon X\to Y$ a map with graph
 $G=\{(x,f(x)):x\in X\}$.
 
 1. If $G$ is closed in $X\times Y$, then $f$ is continuous.
@@ -186,7 +186,7 @@ spaces {cite:p}`Kuratowski1931` and by Bourbaki in 1940 for topological spaces; 
 {cite}`Engelking1989`).
 
 The text follows Bourbaki (Chapter I, §§9–10 of {cite}`Bourbaki1989`), Chapter 5 of Kelley's
-book {cite:p}`Kelley1975` and Engelking (Sections 3.1 and 3.2 of {cite}`Engelking1989`).
+book {cite:p}`Kelley1975`, and Engelking (Sections 3.1 and 3.2 of {cite}`Engelking1989`).
 Engelking states {prf:ref}`thm-closed-projection` for Hausdorff spaces, and extends it to all
 spaces at the end of Section 3.1; in Bourbaki it is a special case of the theorem on proper maps
 (Chapter I, §10, no. 2, Corollaries 1 and 5 to Theorem 1 of {cite}`Bourbaki1989`).
@@ -196,6 +196,6 @@ spaces at the end of Section 3.1; in Bourbaki it is a special case of the theore
 % formalisation-note
 
 The statements are formalised in Mathlib, in the files
-`Topology/Compactness/Compact.lean`, by Johannes Hölzl, Mario Carneiro and Yury
+`Topology/Compactness/Compact.lean`, by Johannes Hölzl, Mario Carneiro, and Yury
 Kudryashov, and `Topology/Maps/Proper/Basic.lean` and
 `Topology/Maps/Proper/UniversallyClosed.lean`, by Anatole Dedecker and Etienne Marion.

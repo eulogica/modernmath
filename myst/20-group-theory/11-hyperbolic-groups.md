@@ -32,7 +32,7 @@ is *malnormal* if $gHg^{-1}\cap H=\{1\}$ for every $g\in G\setminus H$.
 :::{prf:theorem} Morse lemma
 :label: thm-morse-lemma
 
-For all $\delta\geq0$, $\lambda\geq1$ and $\varepsilon\geq0$ there is a constant
+For all $\delta\geq0$, $\lambda\geq1$, and $\varepsilon\geq0$ there is a constant
 $D=D(\lambda,\varepsilon,\delta)$ such that, if $X$ is a $\delta$-hyperbolic geodesic
 space, the image of every $(\lambda,\varepsilon)$-quasi-geodesic $f\colon[a,b]\to X$
 lies within Hausdorff distance $D$ of every geodesic segment from $f(a)$ to $f(b)$.

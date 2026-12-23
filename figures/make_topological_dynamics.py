@@ -597,7 +597,7 @@ def sphere_concentration():
                      15, color=SOFT))
     return svg(680, 280, "\n".join(body),
                "A hemisphere of the sphere and its epsilon-neighbourhood, and the distribution of the "
-               "latitude of a random point of the n-sphere for n = 2, 10 and 100")
+               "latitude of a random point of the n-sphere for n = 2, 10, and 100")
 
 
 # --- Definition 10.1: transporting a linear order by a permutation -------------------------
@@ -682,7 +682,7 @@ def convex_orders():
                              color=BLUE))
     body.append(text(x0 + dx * 8 + 30, 30, "least → greatest", 13, anchor="end", color=SOFT))
     return svg(680, 270, "\n".join(body),
-               "Nine points in three classes, drawn as circles, squares and triangles, in an order where "
+               "Nine points in three classes, drawn as circles, squares, and triangles, in an order where "
                "each class is an interval and in an order where it is not")
 
 

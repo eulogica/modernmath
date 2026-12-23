@@ -24,7 +24,7 @@ ideal.
 
 Let $A$ be a non-degenerate C*-subalgebra of $B(H)$. A *double
 centralizer* of $A$ is a pair $(\rho_1,\rho_2)$ of linear maps $A\to A$ with
-$\rho_1(xy)=x\rho_1(y)$, $\rho_2(xy)=\rho_2(x)y$ and $\rho_1(x)y=x\rho_2(y)$
+$\rho_1(xy)=x\rho_1(y)$, $\rho_2(xy)=\rho_2(x)y$, and $\rho_1(x)y=x\rho_2(y)$
 for all $x,y\in A$. There is a bijective correspondence between double
 centralizers of $A$ and multipliers of $A$ in $A''$, and similarly for left
 and right centralizers and multipliers.
@@ -195,7 +195,7 @@ refers to Halmos {cite:p}`Halmos1961`. That an index of this kind is a winding n
 by Fritz Noether in 1920, for singular integral equations {cite:p}`NoetherF1920`.
 
 The extensions of commutative C*-algebras by the compact operators became a theory of their own
-in the work of Brown, Douglas and Fillmore, who made them into a homology theory for compact
+in the work of Brown, Douglas, and Fillmore, who made them into a homology theory for compact
 spaces {cite:p}`BrownDouglasFillmore1977`. Quasicentral approximate units
 ({prf:ref}`thm-quasicentral`) appeared in 1977 in papers of Arveson {cite:p}`Arveson1977` and of
 Akemann and Pedersen {cite:p}`AkemannPedersen1977`, and were used by Arveson in the study of

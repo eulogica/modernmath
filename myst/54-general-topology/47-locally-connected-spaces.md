@@ -107,13 +107,13 @@ contains $z$. So $X_i$ is locally connected.
 :::{prf:example} Locally connected spaces
 :label: ex-locally-connected
 
-1. Discrete spaces, $\mathbb{R}^n$ and all open subsets of $\mathbb{R}^n$ are locally connected
+1. Discrete spaces, $\mathbb{R}^n$, and all open subsets of $\mathbb{R}^n$ are locally connected
    ({prf:ref}`thm-connected-subsets-line`
    and {prf:ref}`thm-products-locally-connected`).
 1. A totally disconnected space is locally connected if and only if it is discrete, because its
    components are its points
    ({prf:ref}`prop-locally-connected-components`). So $\mathbb{Q}$ is not locally connected.
-1. Let $X\subseteq\mathbb{R}^2$ be the union of $[0,1]\times\{0\}$, $\{0\}\times[0,1]$ and
+1. Let $X\subseteq\mathbb{R}^2$ be the union of $[0,1]\times\{0\}$, $\{0\}\times[0,1]$, and
    the segments $\{1/n\}\times[0,1]$ with $n\ge1$. The space $X$ is connected and compact,
    but it is not locally connected: the set $\{(s,t)\in X:t>0\}$ is open, its component that
    contains $(0,1)$ is $\{0\}\times(0,1]$, and this set is not open in $X$.
@@ -124,7 +124,7 @@ contains $z$. So $X_i$ is locally connected.
 
 Local connectedness was found as the property that singles out the continuous images of a
 segment. In 1914 Hahn announced that a set in the plane is such an image if and only if it is
-bounded, closed, connected and “connected im kleinen”: for every point $P$ of the set and every
+bounded, closed, connected, and “connected im kleinen”: for every point $P$ of the set and every
 $\varepsilon>0$ there is $\eta>0$ such that each point of the set at distance less than $\eta$
 from $P$ lies together with $P$ in a closed connected part of the set within distance
 $\varepsilon$ of $P$ {cite:p}`Hahn1914`. Mazurkiewicz had obtained a theorem of this kind
@@ -139,7 +139,7 @@ page follow. The definition for all topological spaces is given here as in Bourb
 §11, no. 6 of {cite}`Bourbaki1989`), and the theorems on quotients and on products are also
 taken from there.
 
-The text follows Bourbaki, Section 27 of Willard's book {cite:p}`Willard1970` and Problems 6.3.3
+The text follows Bourbaki, Section 27 of Willard's book {cite:p}`Willard1970`, and Problems 6.3.3
 and 6.3.4 of Engelking's {cite:p}`Engelking1989`. Engelking's connected neighbourhoods need not
 be open, and those of Willard are Definition 27.7 of {cite}`Willard1970`. The third space of
 {prf:ref}`ex-locally-connected` is of the same kind as one in Examples 27.8 of

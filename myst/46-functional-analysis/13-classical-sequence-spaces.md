@@ -53,7 +53,7 @@ the other. If $X\cong X\oplus X$ and $Y\cong Y\oplus Y$, or if $X$ is isomorphic
 to the $c_0$-sum or to the $\ell^p$-sum of countably many copies of itself for
 some $1\leq p<\infty$, then $X\cong Y$.
 The method also applies when $X$ is one of the spaces $c_0$, $\ell^p$
-($1\leq p<\infty$) and $\ell^\infty$, each of which is isomorphic to the sum of
+($1\leq p<\infty$), and $\ell^\infty$, each of which is isomorphic to the sum of
 countably many copies of itself in its own norm: a complemented subspace $Y$ of
 such an $X$ that has a complemented subspace isomorphic to $X$ is isomorphic to
 $X$.
@@ -169,7 +169,7 @@ Whitley {cite:p}`Whitley1966`. Albiac and Kalton name the theorem after Phillips
 Pełczyński determined the complemented subspaces of these spaces in 1960. The paper proves
 {prf:ref}`prop-sequence-space-subspaces` for $\ell^p$, $1\leq p<\infty$, with the remark that
 the proofs for $c_0$ are analogous (Section 2, Lemmas 1 and 2 of {cite}`Pelczynski1960`),
-introduces the decomposition method for the spaces $c_0$, $\ell^p$ and $\ell^\infty$
+introduces the decomposition method for the spaces $c_0$, $\ell^p$, and $\ell^\infty$
 (Propositions 3 and 4 of {cite}`Pelczynski1960`), and deduces that $c_0$ and $\ell^p$ are prime
 (Theorem 1 of {cite}`Pelczynski1960`). It leaves the case of $\ell^\infty$ open, which
 Lindenstrauss settled in 1967 {cite:p}`Lindenstrauss1967`. Gowers and Maurey constructed a prime

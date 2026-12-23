@@ -2,7 +2,7 @@
 # Homeomorphism groups of continua
 
 For connected spaces the flow of all maximal chains is not minimal. For the
-interval, the circle and the Lelek fan, the universal minimal flow of the
+interval, the circle, and the Lelek fan, the universal minimal flow of the
 homeomorphism group can be realised as a flow of connected chains, while for
 manifolds of dimension at least two it is not metrizable. A *continuum* is a compact connected metrizable space;
 homeomorphism groups of compact metrizable spaces carry the compact-open
@@ -139,7 +139,7 @@ in 1990 {cite:p}`BulaOversteegen1990`. Irwin and Solecki introduced projective F
 2006, with the pseudo-arc as their example {cite:p}`IrwinSolecki2006`, and Bartošová and
 Kwiatkowska obtained the Lelek fan in this way {cite:p}`BartosovaKwiatkowska2015`. In 2019 they
 proved {prf:ref}`thm-lelek` {cite:p}`BartosovaKwiatkowska2019`, by the method that Kechris,
-Pestov and Todorcevic had found for automorphism groups {cite:p}`KPT2005` and with a new Ramsey
+Pestov, and Todorcevic had found for automorphism groups {cite:p}`KPT2005` and with a new Ramsey
 theorem.
 
 Ważewski proved in 1924 that there is a dendrite which contains copies of all others
@@ -150,7 +150,7 @@ Duchesne and Monod {cite:p}`DuchesneMonod2019`. Kwiatkowska proved {prf:ref}`thm
 answer to a question that Duchesne had asked in a lecture in 2017; for the comeagre orbit in
 part (2) the paper uses a theorem from Zucker's thesis {cite:p}`Kwiatkowska2018`. Duchesne found
 the flow for $P=\{\omega\}$ independently {cite:p}`Duchesne2020`. The remark that part (2)
-refutes the converse of {prf:ref}`thm-bymt` is also made by Gutman, Tsankov and Zucker
+refutes the converse of {prf:ref}`thm-bymt` is also made by Gutman, Tsankov, and Zucker
 {cite:p}`GutmanTsankovZucker2021`.
 
 Uspenskij asked in 2000 whether the universal minimal flow is metrizable for the Hilbert cube,

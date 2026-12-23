@@ -3,13 +3,13 @@
 
 Hausdorff abelian topological groups and continuous homomorphisms form an
 additive category in which kernels are closed subgroups and cokernels are
-quotients by the closure of the image. The Hausdorff, the locally compact and the Polish
+quotients by the closure of the image. The Hausdorff, the locally compact, and the Polish
 abelian groups form quasi-abelian categories that are not abelian, and many
 classes of abelian Polish groups form thick subcategories of the last one. We
 write $\mathbf{TAb}$ for the category of Hausdorff abelian topological groups,
 $\mathbf{LCAb}$ for its full subcategory of locally compact groups,
 $\mathbf{PAb}$ for the category of abelian Polish groups
-([](#sec-abelian)) and $\mathbf{LCPAb}$ for that of locally compact
+([](#sec-abelian)), and $\mathbf{LCPAb}$ for that of locally compact
 abelian Polish groups, all with the continuous homomorphisms as morphisms. The
 left heart of $\mathbf{PAb}$ is the subject of
 [](#sec-left-heart-polish).
@@ -165,7 +165,7 @@ composites, so $D$ and its opposite are quasi-inverse equivalences. (2) An
 equivalence carries kernels to kernels and cokernels to cokernels; the kernels
 of $\mathbf{LCAb}^{\mathrm{op}}$ are the cokernels of $\mathbf{LCAb}$, and
 conversely. So $D$ carries kernel–cokernel pairs to kernel–cokernel pairs,
-with the arrows reversed, and preserves images, coimages and hence strictness.
+with the arrows reversed, and preserves images, coimages, and hence strictness.
 (3) A Hausdorff locally compact group is Polish if and only if it is
 metrizable and $\sigma$-compact ({prf:ref}`prop-lc-polish`), and
 duality exchanges these two properties
@@ -237,7 +237,7 @@ second.
 
 Let $\mathbb{Z}^{(\omega)}$ be the free abelian group of countable rank, with
 the discrete topology, and let exponents $\alpha,\beta,\gamma\in\omega+1$
-denote products of $\alpha$, $\beta$ or $\gamma$ copies.
+denote products of $\alpha$, $\beta$, or $\gamma$ copies.
 
 1. In the category of pro-Lie abelian Polish groups, the projective objects
    are the groups isomorphic to
@@ -305,8 +305,8 @@ subcategories, in order to describe their left hearts {cite:p}`Lupini2024Heart`.
 {prf:ref}`prop-polish-abelian-quasi-abelian` comes from this paper, where the first assertion
 and items (1) and (2) are proved for the Polish modules over a Polish ring and (3) is observed
 in the introduction. Items (1)–(9) of {prf:ref}`thm-thick-subcategories-pab` are the items (1),
-(2), (3), (7), (8), (9), (10), (11) and (12) of Theorem 6.18 of {cite}`Lupini2024Heart` for the
-ring $\mathbb{Z}$. Item (10) is due to Casarosa, Codenotti and Lupini
+(2), (3), (7), (8), (9), (10), (11), and (12) of Theorem 6.18 of {cite}`Lupini2024Heart` for the
+ring $\mathbb{Z}$. Item (10) is due to Casarosa, Codenotti, and Lupini
 {cite:p}`CasarosaCodenottiLupini2026`, whose paper on the pro-Lie abelian Polish groups also
 contains {prf:ref}`thm-projectives-injectives-pab`. Its introduction records the results on
 locally compact groups that are recalled in {prf:ref}`rem-locally-compact-projectives`; those on
@@ -315,5 +315,5 @@ of {cite}`CasarosaCodenottiLupini2026`).
 
 The equivalence of {prf:ref}`thm-pontryagin-duality-equivalence` restates the duality theorem of
 Pontryagin and van Kampen, whose history is told in [](#sec-pontryagin-duality); the functorial
-statements are taken from the book of Außenhofer, Dikranjan and Giordano Bruno
+statements are taken from the book of Außenhofer, Dikranjan, and Giordano Bruno
 {cite:p}`AussenhoferDikranjanGiordanoBruno2022`.

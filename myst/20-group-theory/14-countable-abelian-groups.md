@@ -14,7 +14,7 @@ arbitrary rank are as complicated to classify as countable graphs.
 
 A finitely generated abelian group is isomorphic to a unique direct sum
 $\mathbb{Z}/p_1^{r_1}\mathbb{Z}\oplus\cdots\oplus\mathbb{Z}/p_n^{r_n}\mathbb{Z}\oplus\mathbb{Z}^m$,
-up to the order of the summands, with $m,n\in\mathbb{N}$, primes $p_1,\dots,p_n$
+up to the order of the summands, with $m,n\in\mathbb{N}$, primes $p_1,\dots,p_n$,
 and $r_1,\dots,r_n\geq1$. Hence isomorphism of finitely generated abelian groups
 is Borel bireducible with $\mathrm{id}(\mathbb{N})$.
 :::
@@ -23,7 +23,7 @@ is Borel bireducible with $\mathrm{id}(\mathbb{N})$.
 :label: thm-ulm-classification
 
 Let $p$ be a prime and $A$ a countable abelian group. Put $p^0A=A$,
-$p^{\alpha+1}A=p(p^\alpha A)$ and $p^\lambda A=\bigcap_{\alpha<\lambda}p^\alpha A$
+$p^{\alpha+1}A=p(p^\alpha A)$, and $p^\lambda A=\bigcap_{\alpha<\lambda}p^\alpha A$
 for a limit $\lambda$. If $A$ is $p$-torsion, its $\alpha$-th *Ulm invariant*
 $f_\alpha(A)\in\mathbb{N}\cup\{\infty\}$ is the dimension over $\mathbb{Z}/p\mathbb{Z}$
 of $(p^\alpha A)[p]/(p^{\alpha+1}A)[p]$, where $B[p]=\{b\in B : pb=0\}$. Two

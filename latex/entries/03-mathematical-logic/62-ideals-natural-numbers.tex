@@ -3,9 +3,9 @@
 An ideal on a countably infinite set is a family of subsets that contains the finite sets
 and is closed under subsets and finite unions. Identified with the set of characteristic functions
 of its members, it is a subset of a Cantor space, and so it has a place in the Borel
-hierarchy. The ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$ and
+hierarchy. The ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$, and
 $\mathrm{Fin}\otimes\mathrm{Fin}$ are complete for the classes
-$\boldsymbol{\Sigma}^0_2$, $\boldsymbol{\Pi}^0_3$ and $\boldsymbol{\Sigma}^0_4$
+$\boldsymbol{\Sigma}^0_2$, $\boldsymbol{\Pi}^0_3$, and $\boldsymbol{\Sigma}^0_4$
 (Example~\ref{ex:complete-sets} and Proposition~\ref{prop:fin-fin-complete}). Lower
 semicontinuous submeasures describe two large classes of ideals: by Mazur's theorem the
 $\boldsymbol{\Sigma}^0_2$ ideals are the ideals $\mathrm{Fin}(\varphi)$
@@ -27,12 +27,12 @@ theorem on meagre hereditary families
 
 This page contains:
 \begin{itemize}
-\item Section~\ref{sec:ideals-borel-classes}: ideals, P-ideals and tall ideals, the ideals
-  $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$ and their
+\item Section~\ref{sec:ideals-borel-classes}: ideals, P-ideals, and tall ideals, the ideals
+  $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$, and $\mathrm{Fin}\otimes\mathrm{Fin}$ and their
   Borel classes, and ideals that are the intersection of a $\boldsymbol{\Sigma}^0_2$ set and a
   $\boldsymbol{\Pi}^0_2$ set;
 \item Section~\ref{sec:ideals-submeasures}: lower semicontinuous submeasures, Mazur's theorem and
-  Solecki's theorem, the $\boldsymbol{\Sigma}^0_2$ P-ideals and the density-zero ideal;
+  Solecki's theorem, the $\boldsymbol{\Sigma}^0_2$ P-ideals, and the density-zero ideal;
 \item Section~\ref{sec:ideals-finite-cells}: P$^+$-ideals, finite-cell schemes, the Jalali-Naini--Talagrand
   theorem, and partitions into finite cells of meagre hereditary
   families.
@@ -57,15 +57,15 @@ $A\in\mathcal{I}$ with $A_n\subseteq^*A$ for every $n$. It is \emph{tall}
 if every infinite subset of $M$ has an infinite subset that belongs to $\mathcal{I}$.
 
 Identifying each subset of $M$ with its characteristic function identifies $\mathcal{P}(M)$
-with the space $2^M$, the product of the discrete topologies, which is compact, metrizable
+with the space $2^M$, the product of the discrete topologies, which is compact, metrizable,
 and zero-dimensional. With this topology a family of subsets of $M$ is open, closed,
-$\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$ or analytic if it is so as a subset of
+$\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$, or analytic if it is so as a subset of
 $2^M$. A map from $\mathcal{P}(M)$ to
 $\mathcal{P}(M')$, for a countable set $M'$, is continuous if and only if for each $m\in M'$
 the set of $A$ whose image contains $m$ is clopen.
 \end{definition}
 
-\begin{definition}[The ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$]\label{def:fin-ideals}
+\begin{definition}[The ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$, and $\mathrm{Fin}\otimes\mathrm{Fin}$]\label{def:fin-ideals}
 \uses{def:ideal-countable-set, ex:complete-sets}
 \source{\cite[Section~1.2]{LupiniCriticalIdeals2026}; \cite[p.~340]{Solecki1996}}
 The ideal of finite subsets of $\mathbb{N}$ is denoted by $\mathrm{Fin}$. For
@@ -511,7 +511,7 @@ Let $\mathcal{J}$ be a family of subsets of $\mathbb{N}$ that contains every sub
 \item The family $\mathcal{J}$ is not meagre in $2^{\mathbb{N}}$ if and only if for every sequence
   $(s_i)_{i\geq1}$ of disjoint finite subsets of $\mathbb{N}$ there is an infinite set $a\subseteq\mathbb{N}$ with
   $\bigcup_{i\in a}s_i\in\mathcal{J}$.
-\item If moreover $\mathcal{J}$ contains all finite sets, is closed under finite unions and does not contain
+\item If moreover $\mathcal{J}$ contains all finite sets, is closed under finite unions, and does not contain
   $\mathbb{N}$, then $\mathcal{J}$ is meagre if and only if it has the Baire property{}.
 \end{enumerate}
 \end{theorem}
@@ -539,7 +539,7 @@ are empty, since the union of infinitely many empty ones is $\emptyset\in\mathca
 $t_0,t_1,\dots$ be the nonempty sets $s_i$, in their order, and let $r_0,r_1,\dots$ be the
 elements of $\mathbb{N}$ outside $\bigcup_it_i$, finitely or infinitely many. Put
 $F_j=\{a_k:k\in t_j\}\cup\{a_{r_j}\}$ if $r_j$ is defined, and
-$F_j=\{a_k:k\in t_j\}$ otherwise. The sets $F_j$, $j\in\mathbb{N}$, are nonempty, finite and
+$F_j=\{a_k:k\in t_j\}$ otherwise. The sets $F_j$, $j\in\mathbb{N}$, are nonempty, finite, and
 pairwise disjoint, and they cover $A$. A union of infinitely many of them contains the set
 $\{a_k:k\in t_j\text{ for some }j\in J\}$ for an infinite set $J$, which does not belong to
 $\mathcal{H}$; since $\mathcal{H}$ is closed under subsets, neither does the union.
@@ -639,20 +639,20 @@ Solecki proved that they are the analytic P-ideals, and that both classes come f
 (Theorem~\ref{thm:solecki-analytic-p-ideals}). Solecki's paper of 1996 announces this, together
 with the dichotomy and the bound on the Borel class
 \cite[Theorems~3.1 and~3.3, and Corollary~3.4]{Solecki1996}; the proofs followed in 1999
-\cite{SoleckiAnalyticIdeals1999}. The submeasures, the ideal $\mathrm{Fin}^{\omega}$ and the
+\cite{SoleckiAnalyticIdeals1999}. The submeasures, the ideal $\mathrm{Fin}^{\omega}$, and the
 relation $\leq_f$ are defined as in the paper of 1996 \cite[pp.~339--340]{Solecki1996}, where the
 ideals in the first condition are called Polishable. That $\boldsymbol{\Sigma}^0_2$ ideals are
 P$^+$-ideals is attributed to Just and Krawczyk \cite{JustKrawczyk1984} by Hru\v{s}\'ak,
-Meza-Alc\'antara, Th\"ummel and Uzc\'ategui \cite[Lemma~3.3]{HrusakMezaThummelUzcategui2017}. The
+Meza-Alc\'antara, Th\"ummel, and Uzc\'ategui \cite[Lemma~3.3]{HrusakMezaThummelUzcategui2017}. The
 properties of the density-zero ideal are recalled by Kwela and Swaczyna
 \cite[Example~1.3]{KwelaSwaczyna2025}.
 
 Van Engelen described in 1994 the homogeneous Borel spaces of first category that are homeomorphic
 to an ideal \cite{VanEngelen1994}. The list contains $\mathbb{Q}\times\mathcal{N}$, which
 Corollary~\ref{cor:ideal-not-rationals-baire} excludes; Lupini locates the gap in the argument
-\cite[Remark~5.24]{LupiniCriticalIdeals2026}. That corollary, Theorem~\ref{thm:ideal-fsigma-gdelta}
+\cite[Remark~5.24]{LupiniCriticalIdeals2026}. That corollary, Theorem~\ref{thm:ideal-fsigma-gdelta},
 and Lemma~\ref{lem:finite-cells-p-plus} are due to Lupini
-\cite[Theorem~5.22, Corollary~5.23 and Lemma~5.11]{LupiniCriticalIdeals2026}. They come from a
+\cite[Theorem~5.22, Corollary~5.23, and Lemma~5.11]{LupiniCriticalIdeals2026}. They come from a
 preprint of 2026, posted on Zenodo, which has not been refereed. The text follows this preprint for
 the terminology \cite[Section~1.2]{LupiniCriticalIdeals2026} and for
 Propositions~\ref{prop:fin-fin-complete} and~\ref{prop:proper-ideal-not-gdelta} and

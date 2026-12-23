@@ -72,7 +72,7 @@ $q\precsim p$, then $p\sim q$.
 Let $p\sim q_1\leq q$ and $q\sim p_1\leq p$. The partial isometry from $q$ to
 $p_1$ carries $q_1$ to a projection $p_2\leq p_1$ with $q_1\sim p_2$, so
 $p\sim p_2\leq p_1\leq p$, and it suffices to show $p\sim p_1$. Let $u\in M$
-with $u^*u=p$ and $uu^*=p_2$, and put $e_0=p$, $e_1=p_1$ and
+with $u^*u=p$ and $uu^*=p_2$, and put $e_0=p$, $e_1=p_1$, and
 $e_{n+2}=ue_nu^*$. Since $u$ maps $pH$ isometrically onto $p_2H$, the sequence
 $(e_n)$ is decreasing; let $e=\bigwedge_ne_n$. Then
 $$
@@ -94,8 +94,8 @@ projection $z$ of $M$ such that $pz\precsim qz$ and $q(1-z)\precsim p(1-z)$.
 :::{prf:proof}
 
 Let $\{(p_i,q_i)\}$ be a maximal family of pairs of projections with
-$p_i\leq p$, $q_i\leq q$, $p_i\sim q_i$, the $p_i$ mutually orthogonal and
-the $q_i$ mutually orthogonal. Put $p'=\sum_ip_i$, $q'=\sum_iq_i$, $r=p-p'$
+$p_i\leq p$, $q_i\leq q$, $p_i\sim q_i$, the $p_i$ mutually orthogonal, and
+the $q_i$ mutually orthogonal. Put $p'=\sum_ip_i$, $q'=\sum_iq_i$, $r=p-p'$,
 and $s=q-q'$. By maximality and
 {prf:ref}`prop-central-support-equivalence`, $sMr=0$, so there is a
 central projection $z$ with $rz=0$ and $sz=s$. Then

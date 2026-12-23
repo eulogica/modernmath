@@ -6,7 +6,7 @@ $\mathcal{C}$ a monad, an endofunctor with a unit and an associative
 multiplication. Conversely every monad arises from an adjunction, in a
 smallest way, through its Kleisli category, and in a largest way, through its
 category of algebras. A functor is monadic when its domain is the category of
-algebras of the induced monad; groups, rings and modules are monadic over
+algebras of the induced monad; groups, rings, and modules are monadic over
 sets, and so, less obviously, are compact Hausdorff spaces.
 
 :::{prf:definition} Monad
@@ -25,7 +25,7 @@ on $\mathcal{C}$ is a monad on $\mathcal{C}^{\mathrm{op}}$.
 :::{prf:proposition}
 :label: prop-monad-from-adjunction
 
-An adjunction $F\dashv U$, with $F\colon\mathcal{C}\to\mathcal{D}$, unit $\eta$
+An adjunction $F\dashv U$, with $F\colon\mathcal{C}\to\mathcal{D}$, unit $\eta$,
 and counit $\epsilon$, induces a monad $(UF,\eta,U\epsilon F)$ on $\mathcal{C}$.
 :::
 
@@ -85,8 +85,8 @@ instance, the inclusion of a reflective subcategory is monadic.
 :label: def-split-coequaliser
 
 A *split coequaliser* consists of morphisms $f,g\colon x\to y$,
-$h\colon y\to z$, $s\colon z\to y$ and $t\colon y\to x$ with $hf=hg$,
-$hs=1_z$, $gt=1_y$ and $ft=sh$; then $h$ is a coequaliser of $f$ and $g$, and
+$h\colon y\to z$, $s\colon z\to y$, and $t\colon y\to x$ with $hf=hg$,
+$hs=1_z$, $gt=1_y$, and $ft=sh$; then $h$ is a coequaliser of $f$ and $g$, and
 every functor preserves this coequaliser. For a functor $U\colon\mathcal{D}\to\mathcal{C}$, a
 *$U$-split pair* is a pair $f,g\colon x\to y$ in $\mathcal{D}$ whose image
 under $U$ extends to a split coequaliser in $\mathcal{C}$, and $U$ *creates
@@ -107,7 +107,7 @@ monadic if and only if it creates coequalisers of $U$-split pairs.
 :label: ex-monadic-functors
 
 1. The forgetful functors to $\mathbf{Set}$ from monoids, groups, abelian
-   groups, rings, modules over a ring, lattices, pointed sets and $G$-sets are
+   groups, rings, modules over a ring, lattices, pointed sets, and $G$-sets are
    monadic.
 1. The underlying set functor from compact Hausdorff spaces to sets is monadic. The induced
    monad sends a set to the underlying set of the Stone–Čech compactification of the
@@ -132,7 +132,7 @@ Let $U\colon\mathcal{A}\to\mathcal{C}$ be monadic.
 1. $U$ creates all limits that $\mathcal{C}$ has, and the colimits that
    $\mathcal{C}$ has and that $T$ and $T^2$ preserve; in particular, every category monadic over
    $\mathbf{Set}$ is complete.
-1. If $T$ is a finitary monad on a locally small, complete and cocomplete
+1. If $T$ is a finitary monad on a locally small, complete, and cocomplete
    category, then the category of $T$-algebras is complete and cocomplete.
 
 :::

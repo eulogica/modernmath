@@ -170,5 +170,5 @@ That every bounded functional is a linear combination of states follows from the
 of a self-adjoint functional into a positive and a negative part, which generalises the Jordan
 decomposition of a measure and was found by Grothendieck in 1957 ({cite}`Grothendieck1957Dual`;
 3.2.7 of {cite}`Pedersen2018`). The text follows Section I.9 of Davidson's book, whose notes
-contain the credits to Gelfand, Naimark and Segal (Chapter I, Notes and Remarks of
+contain the credits to Gelfand, Naimark, and Segal (Chapter I, Notes and Remarks of
 {cite}`Davidson1996`).

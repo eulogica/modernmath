@@ -157,6 +157,6 @@ Borel sets (Section 10, Example (iii) of {cite}`Kechris2002`).
 {prf:ref}`cor-cc-translation-dichotomy`, which characterises the closed ranges of operators, is
 from a preprint of Lupini of 2026, posted on Zenodo, which has not been refereed (Corollary 8.4
 of {cite}`LupiniOperatorImages2026`), and is proved here by its arguments. For the rest the text
-follows Hjorth's book {cite:p}`Hjorth2000` and Sections 8.2, 8.4 and 10.2 to 10.5 of Gao's book
+follows Hjorth's book {cite:p}`Hjorth2000` and Sections 8.2, 8.4, and 10.2 to 10.5 of Gao's book
 {cite:p}`Gao2009`, where the Polish subgroups of {prf:ref}`def-ellp` are called Polishable
 (Definition 8.2.3 of {cite}`Gao2009`).

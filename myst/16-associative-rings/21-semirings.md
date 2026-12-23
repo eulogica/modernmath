@@ -3,7 +3,7 @@
 
 A semiring is a ring without subtraction: addition is only a commutative
 monoid. Semirings include the natural numbers, the non-negative cones of
-ordered rings, bounded distributive lattices and the max-plus and tropical
+ordered rings, bounded distributive lattices, and the max-plus and tropical
 algebras of optimisation and automata theory. The two extreme kinds are the
 additively idempotent semirings, as far from rings as possible, and the
 additively cancellative ones, which are exactly the subsemirings of rings.
@@ -27,11 +27,11 @@ identity or even an additive zero, and sometimes required to have a
 commutative multiplication. The absorption law $0r=0=r0$
 does not follow from the other conditions.
 Subsemirings contain $0$ and $1$, and morphisms of semirings preserve both
-operations, $0$ and $1$. Every hemiring
+operations, $0$, and $1$. Every hemiring
 $R$ embeds in the semiring $R\times\mathbb{N}$, its Dorroh extension.
 :::
 
-:::{prf:definition} Idempotent, zerosumfree and cancellative semirings
+:::{prf:definition} Idempotent, zerosumfree, and cancellative semirings
 :label: def-semiring-types
 
 A semiring $R$ is *additively idempotent* if $r+r=r$ for all $r$, which
@@ -59,12 +59,12 @@ $a=0$.
 :label: ex-semirings
 
 1. Rings are semirings. The non-negative integers
-     $\mathbb{N}$, rationals $\mathbb{Q}^+$ and reals $\mathbb{R}^+$ are
+     $\mathbb{N}$, rationals $\mathbb{Q}^+$, and reals $\mathbb{R}^+$ are
      commutative, zerosumfree semirings without zero divisors that are not
      additively idempotent; $\mathbb{N}$ is
      cancellative.
 1. If $S$ is a non-zero commutative ring and $P\subseteq S$ satisfies $P\cap-P=
-     \{0\}$, $P+P\subseteq P$, $PP\subseteq P$ and $s^2\in P$ for all $s\in
+     \{0\}$, $P+P\subseteq P$, $PP\subseteq P$, and $s^2\in P$ for all $s\in
      S$, then $P$ is a commutative zerosumfree semiring. By {prf:ref}`thm-ring-positive-cone` and
      {prf:ref}`prop-rule-of-signs`, this applies to the positive cone
      of every non-zero commutative ordered ring with identity
@@ -108,7 +108,7 @@ cancellative.
 
 Semirings occurred in several places before they had a name. Golan points to Dedekind, who
 observed in 1894 that the ideals of a ring form a semiring under addition and multiplication of
-ideals, and to the later work of Macaulay, Krull, Noether and Lorenzen on ideals; and to Hilbert
+ideals, and to the later work of Macaulay, Krull, Noether, and Lorenzen on ideals; and to Hilbert
 in 1899 and Huntington in 1902, in the axioms for the natural and the non-negative rational
 numbers (p. x of {cite}`Golan1999`). Semirings as such were first considered by Vandiver in
 1934, also in connection with the axioms of arithmetic {cite:p}`Vandiver1934`. Vandiver's

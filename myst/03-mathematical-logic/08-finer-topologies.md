@@ -28,7 +28,7 @@ spaces are Baire spaces.
 :::{prf:theorem} Choquet's theorem
 :label: thm-choquet
 
-A topological space is Polish if and only if it is second countable, $T_3$ and
+A topological space is Polish if and only if it is second countable, $T_3$, and
 strong Choquet. A subspace of a Polish space is
 strong Choquet if and only if it is Polish.
 :::
@@ -79,7 +79,7 @@ is clopen in $\tau'$.
 :::{prf:theorem}
 :label: thm-change-of-topology
 
-Let $X$ be a Polish space, $1\leq\alpha<\omega_1$ and $\mathcal{A}$ a countable
+Let $X$ be a Polish space, $1\leq\alpha<\omega_1$, and $\mathcal{A}$ a countable
 family of $\boldsymbol{\Sigma}^0_\alpha$ subsets of $X$. There is a countable
 family $\mathcal{B}\supseteq\mathcal{A}$ of $\boldsymbol{\Sigma}^0_\alpha$ sets
 that generates a Polish topology finer than the topology of $X$. In particular, for every countable family of
@@ -103,7 +103,7 @@ is Borel by {prf:ref}`thm-change-of-topology`.
 :::{prf:theorem}
 :label: thm-borel-continuous
 
-Let $(X,\tau)$ be a Polish space, $Y$ a second countable space and
+Let $(X,\tau)$ be a Polish space, $Y$ a second countable space, and
 $f\colon X\to Y$ a Borel map. There is a Polish topology $\tau_f\supseteq\tau$
 with $\mathbf{B}(\tau_f)=\mathbf{B}(\tau)$ for which $f$ is continuous.
 :::
@@ -138,7 +138,7 @@ countable strong Choquet topology finer than $\tau$.
 
 Let $G$ be a Polish group, $(X,\tau)$ a Polish $G$-space,
 $1\leq\alpha<\omega_1$, $\mathcal{A}$ a countable family of
-$\boldsymbol{\Sigma}^0_\alpha$ subsets of $(X,\tau)$ and $\mathcal{U}$ a
+$\boldsymbol{\Sigma}^0_\alpha$ subsets of $(X,\tau)$, and $\mathcal{U}$ a
 countable family of nonempty open subsets of $G$. There is a Polish topology
 $\sigma\supseteq\tau$, all of whose open sets are
 $\boldsymbol{\Sigma}^0_\alpha$ with respect to $\tau$, such that $(X,\sigma)$
@@ -149,7 +149,7 @@ $A\in\mathcal{A}$ and $U\in\mathcal{U}$.
 :::{prf:corollary} Invariant Borel sets made open
 :label: cor-invariant-borel-open
 
-Let $G$ be a Polish group, $(X,\tau)$ a Polish $G$-space and $A\subseteq X$ an
+Let $G$ be a Polish group, $(X,\tau)$ a Polish $G$-space, and $A\subseteq X$ an
 invariant Borel set. There is a Polish topology $\sigma\supseteq\tau$ such that
 $(X,\sigma)$ is a Polish $G$-space and $A$ is $\sigma$-open. More generally, for every Borel set
 $B\subseteq X$ there is such a topology $\sigma$, all of whose open sets are

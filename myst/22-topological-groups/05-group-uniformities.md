@@ -37,7 +37,7 @@ topology is the product topology, and a map into $X\times Y$ is uniformly
 continuous if and only if its two components are.
 :::
 
-:::{prf:definition} Left, right, two-sided and Roelcke uniformities
+:::{prf:definition} Left, right, two-sided, and Roelcke uniformities
 :label: def-group-uniformities
 
 Let $G$ be a topological group. The *right uniformity* of $G$ is the
@@ -50,8 +50,8 @@ upper bound of the two is again compatible with the topology; it is the
 *two-sided uniformity*. The greatest lower bound of
 the two is the *Roelcke uniformity*, also called the *lower
 uniformity*; for $U\in\mathcal{V}(e_G)$, the covers
-$\{xU:x\in G\}$, $\{Ux:x\in G\}$, $\{xU\cap Ux:x\in G\}$ and
-$\{UxU:x\in G\}$ are uniform for the left, right, two-sided and Roelcke
+$\{xU:x\in G\}$, $\{Ux:x\in G\}$, $\{xU\cap Ux:x\in G\}$, and
+$\{UxU:x\in G\}$ are uniform for the left, right, two-sided, and Roelcke
 uniformities respectively and generate them.
 A bounded function $f\colon G\to\mathbb{C}$ is right uniformly continuous in
 the sense of {prf:ref}`def-ruc` if and only if it is uniformly
@@ -105,7 +105,7 @@ For metrizable groups, compare condition (ii) with Klee's theorem
 The group $\mathrm{GL}(2,\mathbb{R})$, with the sets $V_n$ of
 matrices
 $\begin{pmatrix}x&y\\z&t\end{pmatrix}$ with $|x-1|<1/n$, $|y|<1/n$,
-$|z|<1/n$ and $|t-1|<1/n$ as a basis of neighbourhoods of the identity, is a
+$|z|<1/n$, and $|t-1|<1/n$ as a basis of neighbourhoods of the identity, is a
 locally compact group whose left and right uniformities are distinct. The left and right
 uniformities of a product of topological groups coincide if and only if they
 coincide on each factor.
@@ -310,10 +310,10 @@ Uniform structures
 and their products are defined in Mathlib, in the files
 `Mathlib/Topology/UniformSpace/Defs.lean` and
 `Mathlib/Topology/UniformSpace/Basic.lean` (Johannes Hölzl, Mario
-Carneiro and Patrick Massot); the left and right uniformities and uniform
+Carneiro, and Patrick Massot); the left and right uniformities and uniform
 groups are defined, and the statements on them that are formalised are
 proved, in the files
 `Mathlib/Topology/Algebra/IsUniformGroup/Defs.lean` (Patrick Massot,
-Johannes Hölzl and Anatole Dedecker) and
+Johannes Hölzl, and Anatole Dedecker) and
 `Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean` (Patrick Massot
 and Johannes Hölzl).

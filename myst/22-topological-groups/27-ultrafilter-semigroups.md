@@ -112,17 +112,17 @@ Let $S$ be a semigroup.
 
 :::{prf:proof}
 (1) For $A\subseteq S$ let $A_q=\{x\in S:x^{-1}A\in q\}$, so that $A\in p\cdot q$ means $A_q\in p$. For all
-$x\in S$ and $A,B\subseteq S$ we have $x^{-1}S=S$, $x^{-1}(A\cap B)=x^{-1}A\cap x^{-1}B$ and
+$x\in S$ and $A,B\subseteq S$ we have $x^{-1}S=S$, $x^{-1}(A\cap B)=x^{-1}A\cap x^{-1}B$, and
 $x^{-1}(S\setminus A)=S\setminus x^{-1}A$. Since $q$ is an ultrafilter, it follows that $S_q=S$,
-$(A\cap B)_q=A_q\cap B_q$ and $(S\setminus A)_q=S\setminus A_q$
+$(A\cap B)_q=A_q\cap B_q$, and $(S\setminus A)_q=S\setminus A_q$
 ({prf:ref}`prop-ultrafilter-properties`). Since $p$ is an ultrafilter, $S\in p\cdot q$; the set
 $A\cap B$ belongs to $p\cdot q$ if and only if both $A$ and $B$ do; and exactly one of $A$ and
 $S\setminus A$ belongs to $p\cdot q$. So $p\cdot q$ is an ultrafilter; if $A\in p\cdot q$ and
 $A\subseteq B$, then $B\in p\cdot q$, because $A=A\cap B$. For the last assertion let $A$ be the set of the
 elements that have the property.
 
-(2) Let $p$, $q$ and $r$ be ultrafilters on $S$ and $A\subseteq S$. By (1), used twice, $A$ belongs to
-$(p\cdot q)\cdot r$ if and only if for $p$-almost all $x$, for $q$-almost all $y$ and for $r$-almost
+(2) Let $p$, $q$, and $r$ be ultrafilters on $S$ and $A\subseteq S$. By (1), used twice, $A$ belongs to
+$(p\cdot q)\cdot r$ if and only if for $p$-almost all $x$, for $q$-almost all $y$, and for $r$-almost
 all $z$ we have $(xy)z\in A$, and $A$ belongs to $p\cdot(q\cdot r)$ if and only if the same holds with
 $x(yz)\in A$.
 
@@ -194,8 +194,8 @@ Let $S$ be the semigroup of the positive integers with addition.
    $Y=\{2^b:b\text{ odd}\}$, and let $p$ and $q$ be nonprincipal ultrafilters on $S$ with $X\in p$ and
    $Y\in q$. They exist by the ultrafilter lemma ({prf:ref}`lem-ultrafilter-lemma`), because the sets
    $X\setminus F$ with $F$ finite have the finite intersection property, and so have the sets
-   $Y\setminus F$. Let $A$ be the set of the numbers $2^a+2^b$ with $a$ even, $b$ odd and $a<b$, and let
-   $B$ be the set of those with $a$ even, $b$ odd and $b<a$. By the uniqueness of binary expansions
+   $Y\setminus F$. Let $A$ be the set of the numbers $2^a+2^b$ with $a$ even, $b$ odd, and $a<b$, and let
+   $B$ be the set of those with $a$ even, $b$ odd, and $b<a$. By the uniqueness of binary expansions
    $A\cap B=\emptyset$. For every $x\in X$ the set $-x+A$ contains all but finitely many elements of
    $Y$, so it belongs to $q$, and hence $A\in p+q$. In the same way $B\in q+p$. So $p+q\neq q+p$.
 :::

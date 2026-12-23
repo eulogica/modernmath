@@ -8,7 +8,7 @@ description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with Kőni
 This area of [ModernMath](#sec-modernmath) is the area 05-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat, in the sub-area 05Cxx Graph theory,
 [Kőnig's infinity lemma](#sec-koenig-infinity-lemma) for graphs, ordered
-sets, trees and sequences of finite sets; and, in the sub-area 05Dxx Extremal combinatorics,
+sets, trees, and sequences of finite sets; and, in the sub-area 05Dxx Extremal combinatorics,
 [Hindman's theorem](#sec-hindman-theorem) on finite sums and products,
 the [Hales–Jewett theorem](#sec-hales-jewett-theorem) with van der Waerden's theorem on arithmetic
 progressions, [Hall's marriage theorem](#sec-hall-marriage-theorem) with Rado's selection
@@ -41,7 +41,7 @@ Infinite graphs were introduced by Dénes Kőnig in 1916, in a paper on graphs a
 applications to determinants and to set theory {cite:p}`Koenig1916`. The infinity lemma, which
 passes from the finite to the infinite, appeared in a paper of 1926 {cite:p}`Koenig1926` and is
 the subject of one of 1927, which applies it to covering theorems, to the colouring of infinite
-maps, to lines of descent and to games such as chess {cite:p}`Koenig1927`. Its history is told in
+maps, to lines of descent, and to games such as chess {cite:p}`Koenig1927`. Its history is told in
 [](#sec-koenig-infinity-lemma).
 
 Hall's marriage theorem was found by Philip Hall in 1935 for finitely many sets
@@ -50,7 +50,7 @@ Hall's marriage theorem was found by Philip Hall in 1935 for finitely many sets
 {cite:p}`HalesJewett1963`. Hindman's theorem on finite sums is from 1974 {cite:p}`Hindman1974`.
 The histories of these theorems are told on the pages about
 [Hall's marriage theorem](#sec-hall-marriage-theorem),
-[the Hales–Jewett theorem](#sec-hales-jewett-theorem) and
+[the Hales–Jewett theorem](#sec-hales-jewett-theorem), and
 [Hindman's theorem](#sec-hindman-theorem).
 
 The first result of extremal set theory is Sperner's theorem of 1928 {cite:p}`Sperner1928`. Erdős,

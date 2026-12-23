@@ -8,13 +8,13 @@ uniform spaces to uniform spaces are uniformly continuous (Theorem~\ref{thm:hein
 lemma on open coverings (Theorem~\ref{thm:lebesgue-uniform}), which for pseudometric spaces is Lebesgue's covering
 lemma (Theorem~\ref{thm:lebesgue-number}).
 
-We use the notation $V\circ W$, $V(x)$ and $V(M)$ of Definition~\ref{def:entourage-base}. Compact spaces and uniform
+We use the notation $V\circ W$, $V(x)$, and $V(M)$ of Definition~\ref{def:entourage-base}. Compact spaces and uniform
 spaces need not be Hausdorff spaces.
 
 \begin{theorem}[Lebesgue's covering lemma]\label{thm:lebesgue-uniform}
 \uses{def:uniform-structure, def:entourage-base, def:compact-space}
 \source{\cite[Chapter~6, Theorem~33]{Kelley1975}}
-Let $X$ be a uniform space, $K\subseteq X$ a compact set and $(U_i)_{i\in I}$ a family of open subsets of $X$ with
+Let $X$ be a uniform space, $K\subseteq X$ a compact set, and $(U_i)_{i\in I}$ a family of open subsets of $X$ with
 $K\subseteq\bigcup_{i\in I}U_i$. There is an entourage $V$ such that for every $x\in K$ there is $i\in I$ with
 $V(x)\subseteq U_i$.
 \end{theorem}
@@ -72,10 +72,10 @@ $\mathcal{U}$ be the initial uniformity on $X$ for the functions $f\in C$ and th
 $[0,1]$. Its topology $\mathcal{T}'$ is the initial topology for the functions $f\in C$
 (Proposition~\ref{prop:initial-uniformity}), so it is coarser than the topology $\mathcal{T}$ of $X$. Let
 $U\in\mathcal{T}$ and $x\in U$. There is $f\in C$ with $f(x)=0$ and $f(y)=1$ for all $y\in X\setminus U$. The set
-$\{y:f(y)<\frac12\}$ belongs to $\mathcal{T}'$, contains $x$ and is contained in $U$. So $U\in\mathcal{T}'$, and
+$\{y:f(y)<\frac12\}$ belongs to $\mathcal{T}'$, contains $x$, and is contained in $U$. So $U\in\mathcal{T}'$, and
 $\mathcal{T}'=\mathcal{T}$.
 
-Conversely, let $X$ carry the topology of a uniformity $\mathcal{U}$, let $F\subseteq X$ be closed and
+Conversely, let $X$ carry the topology of a uniformity $\mathcal{U}$, let $F\subseteq X$ be closed, and
 $x\in X\setminus F$. There is $V_0\in\mathcal{U}$ with $V_0(x)\cap F=\emptyset$
 (Proposition~\ref{prop:uniform-topology}). By Proposition~\ref{prop:entourage-bases} there are symmetric entourages
 $V_1,V_2,\dots$ in $\mathcal{U}$ with $V_{n+1}\circ V_{n+1}\subseteq V_n$ for all $n\ge0$. The sets $V_n$ with $n\ge1$
@@ -131,7 +131,7 @@ Let $X$ and $Y$ be uniform spaces.
 \item Let $K\subseteq X$ be compact and let $f\colon X\to Y$ be a map that is continuous at every point of $K$. For
 every entourage $V'$ of $Y$ there is an entourage $V$ of $X$ with $(f(x),f(y))\in V'$ for all $x\in K$ and
 $y\in V(x)$.
-\item Let $X$ be compact, $A\subseteq X$ dense and $Y$ a complete Hausdorff space. A map $f\colon A\to Y$ is the
+\item Let $X$ be compact, $A\subseteq X$ dense, and $Y$ a complete Hausdorff space. A map $f\colon A\to Y$ is the
 restriction of a continuous map $X\to Y$ if and only if it is uniformly continuous for the uniformity induced on $A$.
 \end{enumerate}
 \end{theorem}
@@ -195,7 +195,7 @@ uniformity that induces its topology, and that the topology of a Hausdorff unifo
 proof that these topologies are completely regular extends an unpublished argument of Pontryagin for topological
 groups \cite[notes to Sections~8.1 and~8.3]{Engelking1989}.
 
-The text follows Bourbaki \cite[Chapter~II, \S4]{Bourbaki1989}, Kelley \cite[Chapter~6]{Kelley1975} and Engelking
+The text follows Bourbaki \cite[Chapter~II, \S4]{Bourbaki1989}, Kelley \cite[Chapter~6]{Kelley1975}, and Engelking
 \cite[Chapter~8]{Engelking1989}. The first and the last treat compact Hausdorff spaces, and Kelley treats compact
 regular spaces, which are the compact $R_1$ spaces of Theorem~\ref{thm:compact-uniformity}(2)
 \cite[Chapter~6, Theorems~29 and~30]{Kelley1975}.
@@ -203,5 +203,5 @@ regular spaces, which are the compact $R_1$ spaces of Theorem~\ref{thm:compact-u
 % formalisation-note
 
 Most of the statements are formalised in Mathlib, in the files \texttt{Basic.lean} and \texttt{Compact.lean} (by Johannes Hölzl, Mario
-Carneiro and Patrick Massot), \texttt{HeineCantor.lean} and \texttt{OfCompactT2.lean} (by Patrick Massot and Yury Kudryashov) and
+Carneiro, and Patrick Massot), \texttt{HeineCantor.lean} and \texttt{OfCompactT2.lean} (by Patrick Massot and Yury Kudryashov), and
 \texttt{Uniformizable.lean} (by Aaron Liu) of the folder \texttt{Topology/UniformSpace}.

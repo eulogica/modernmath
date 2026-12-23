@@ -11,27 +11,27 @@ the spaces on which the operators of the pages on C\*-algebras act, from
 
 This page sets out inner products and Hilbert spaces
 ({prf:ref}`def-hilbert-space`) with the Cauchy–Schwarz inequality, the
-polarization identities and the parallelogram law
-({prf:ref}`prop-cauchy-schwarz`, {prf:ref}`prop-polarization`
+polarization identities, and the parallelogram law
+({prf:ref}`prop-cauchy-schwarz`, {prf:ref}`prop-polarization`,
 and {prf:ref}`prop-parallelogram-law`), which make an inner product space a normed
 space ({prf:ref}`prop-inner-product-norm`) and characterise the norms
 that come from inner products ({prf:ref}`thm-jordan-von-neumann` and
-{prf:ref}`rem-hilbert-characterisations`); orthogonality, orthonormal families
+{prf:ref}`rem-hilbert-characterisations`); orthogonality, orthonormal families,
 and unconditional sums ({prf:ref}`def-orthonormal-basis`,
-{prf:ref}`lem-unconditional-cauchy` and {prf:ref}`prop-orthogonality`)
+{prf:ref}`lem-unconditional-cauchy`, and {prf:ref}`prop-orthogonality`)
 and the Gram–Schmidt process ({prf:ref}`thm-gram-schmidt`); Hilbert sums,
-the basic examples and completions ({prf:ref}`def-hilbert-sum`,
-{prf:ref}`prop-hilbert-sum`, {prf:ref}`ex-hilbert-spaces` and
+the basic examples, and completions ({prf:ref}`def-hilbert-sum`,
+{prf:ref}`prop-hilbert-sum`, {prf:ref}`ex-hilbert-spaces`, and
 {prf:ref}`prop-hilbert-completion`); nearest points in complete convex sets
-({prf:ref}`thm-closed-convex-projection`), orthogonal complements and
+({prf:ref}`thm-closed-convex-projection`), orthogonal complements, and
 orthogonal projections ({prf:ref}`prop-orthogonal-complement`,
 {prf:ref}`prop-orthogonal-projection`, {prf:ref}`prop-projection-limits`,
-{prf:ref}`prop-reflection` and {prf:ref}`prop-orthogonal-decomposition` and
+{prf:ref}`prop-reflection`, and {prf:ref}`prop-orthogonal-decomposition` and
 {prf:ref}`def-orthogonal-projection`); orthogonal families of subspaces,
-orthonormal families and orthonormal bases
+orthonormal families, and orthonormal bases
 ({prf:ref}`prop-orthogonal-family`,
-{prf:ref}`thm-orthonormal-sets`, {prf:ref}`thm-orthonormal-basis-characterisation`
-and {prf:ref}`thm-orthonormal-basis-existence` and
+{prf:ref}`thm-orthonormal-sets`, {prf:ref}`thm-orthonormal-basis-characterisation`,
+and {prf:ref}`thm-orthonormal-basis-existence`, and
 {prf:ref}`cor-separable-orthonormal-basis`) and the dimension of a Hilbert
 space ({prf:ref}`prop-hilbert-dimension`); the representation of
 continuous linear functionals and of bounded sesquilinear forms
@@ -45,7 +45,7 @@ Throughout, $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, a *subspace* is a
 linear subspace, and $\operatorname{span}S$ is the linear span of a set $S$.
 Inner products are linear in the first variable and conjugate linear in the
 second ({prf:ref}`def-hilbert-space`). Operators, the spaces $B(X,Y)$ and
-$B(X)$ and the dual space $X^*$ are as in {prf:ref}`def-operator-norm`,
+$B(X)$, and the dual space $X^*$ are as in {prf:ref}`def-operator-norm`,
 isomorphisms and isometries as in {prf:ref}`def-equivalent-norms`, and an
 *isometric isomorphism* is a linear isometry onto. For a family $(t_i)_{i\in I}$ of numbers in $[0,\infty]$,
 $\sum_{i\in I}t_i$ is the supremum of the finite partial sums
@@ -224,7 +224,7 @@ For existence, regard $X$ first as a real normed space and set
 $\langle x,y\rangle_{\mathbb{R}}=\frac14(\|x+y\|^2-\|x-y\|^2)$. Then
 $\langle y,x\rangle_{\mathbb{R}}=\langle x,y\rangle_{\mathbb{R}}$,
 $\langle x,x\rangle_{\mathbb{R}}=\frac14\|2x\|^2=\|x\|^2$,
-$\langle-x,y\rangle_{\mathbb{R}}=-\langle x,y\rangle_{\mathbb{R}}$ and
+$\langle-x,y\rangle_{\mathbb{R}}=-\langle x,y\rangle_{\mathbb{R}}$, and
 $\langle0,y\rangle_{\mathbb{R}}=0$. The parallelogram law for the pairs
 $(u+w,v)$ and $(u-w,v)$ gives
 $\|u+v+w\|^2+\|u-v+w\|^2=2\|u+w\|^2+2\|v\|^2$ and
@@ -246,7 +246,7 @@ case. If $\mathbb{F}=\mathbb{C}$, set
 $\langle x,y\rangle=\langle x,y\rangle_{\mathbb{R}}
 +i\langle x,iy\rangle_{\mathbb{R}}$, which is the stated sum. It is additive and
 real linear in $x$. Since multiplication by $i$ preserves the norm,
-$\|ix+y\|=\|x-iy\|$, $\|ix-y\|=\|x+iy\|$ and $\|ix\pm iy\|=\|x\pm y\|$, so
+$\|ix+y\|=\|x-iy\|$, $\|ix-y\|=\|x+iy\|$, and $\|ix\pm iy\|=\|x\pm y\|$, so
 $\langle ix,y\rangle_{\mathbb{R}}=-\langle x,iy\rangle_{\mathbb{R}}$ and
 $\langle ix,iy\rangle_{\mathbb{R}}=\langle x,y\rangle_{\mathbb{R}}$. Hence
 $\langle ix,y\rangle=-\langle x,iy\rangle_{\mathbb{R}}
@@ -262,7 +262,7 @@ $\langle x,x\rangle=\|x\|^2$. Its norm is the given norm, so $X$ is a Hilbert
 space when it is complete.
 :::
 
-:::{prf:definition} Orthogonality, orthonormal sets and bases
+:::{prf:definition} Orthogonality, orthonormal sets, and bases
 :label: def-orthonormal-basis
 
 Vectors $x,y$ of an inner product space $V$ are *orthogonal*, $x\perp y$,
@@ -574,7 +574,7 @@ closed subspace of a Hilbert space.
 :::
 
 :::{prf:proof}
-(1) $M$ is nonempty, complete and convex; let $y=P_Mx$ be the nearest point of
+(1) $M$ is nonempty, complete, and convex; let $y=P_Mx$ be the nearest point of
 {prf:ref}`thm-closed-convex-projection` and $z=x-y$, which lies in
 $M^\perp$ by {prf:ref}`thm-closed-convex-projection`(4). If $x=y'+z'$ is a
 second such decomposition, then $y-y'=z'-z\in M\cap M^\perp=\{0\}$ by
@@ -795,7 +795,7 @@ and $M$ its closed linear span.
    converges unconditionally to a vector $x$ with
    $\|x\|^2=\sum_\alpha|a_\alpha|^2$ and $\langle x,e_\alpha\rangle=a_\alpha$.
 1. $Px=\sum_\alpha\langle x,e_\alpha\rangle e_\alpha$ is the orthogonal
-   projection onto $M$, $\ker P=M^\perp$ and $H=M+M^\perp$.
+   projection onto $M$, $\ker P=M^\perp$, and $H=M+M^\perp$.
 1. (Parseval's identity) $\|y\|^2=\sum_\alpha|\langle y,e_\alpha\rangle|^2$
    for $y\in M$.
 :::
@@ -1014,7 +1014,7 @@ satisfies $f=f_y$. If $f_y=f_{y'}$, then $y-y'\in H^\perp=\{0\}$
 ({prf:ref}`prop-orthogonality`(2)). So $f\mapsto y$ is the inverse of
 $y\mapsto f_y$, a conjugate linear isometry of $H^*$ onto $H$. The form
 $\langle f_y,f_z\rangle=\langle z,y\rangle$ is then linear in $f_y$, since
-$\lambda f_y=f_{\overline{\lambda}y}$, conjugate symmetric and positive
+$\lambda f_y=f_{\overline{\lambda}y}$, conjugate symmetric, and positive
 definite, with $\langle f_y,f_y\rangle=\|y\|^2=\|f_y\|^2$; so its norm is the
 norm of $H^*$, which is complete because $H$ is.
 :::
@@ -1130,7 +1130,7 @@ quadratic forms in infinitely many variables whose squares have a convergent sum
 inner product and norm {cite:p}`Schmidt1908`. The orthogonalisation process is in a paper of
 Schmidt of 1907 {cite:p}`Schmidt1907`, who regarded it as essentially the same as a procedure
 published by Gram in 1883 {cite:p}`Gram1883`; a related algorithm of Laplace is of 1820, see the
-survey by Leon, Björck and Gander {cite:p}`LeonBjorckGander2013`. For $L^2$, Riesz proved in
+survey by Leon, Björck, and Gander {cite:p}`LeonBjorckGander2013`. For $L^2$, Riesz proved in
 1907 that every square summable sequence is the sequence of coefficients of a function with
 respect to a given orthonormal system {cite:p}`Riesz1907Orthogonal`, and Fischer, independently
 and at about the same time, that $L^2$ is complete {cite:p}`Fischer1907`. The representation of
@@ -1142,7 +1142,7 @@ The abstract definition is due to von Neumann, who introduced it in work on the 
 quantum mechanics in 1927 {cite:p}`vonNeumann1927Quantum` and used it for the theory of
 unbounded operators in 1929 {cite:p}`vonNeumann1929Operators`. In these papers a Hilbert space
 is separable and infinite-dimensional, which is not assumed here. Löwig studied complete inner
-product spaces of arbitrary dimension in 1934, proved the representation theorem for them and
+product spaces of arbitrary dimension in 1934, proved the representation theorem for them, and
 classified them by the cardinality of an orthonormal basis {cite:p}`Loewig1934`; Rellich, in the
 same year, carried the spectral theory over to spaces that are not separable
 {cite:p}`Rellich1934`. The representation theorem had usually been proved by means of a
@@ -1154,7 +1154,7 @@ Fréchet proved in 1935 that a separable complete normed space can be identified
 space if and only if this is so for its three-dimensional subspaces and the three-dimensional
 Euclidean space {cite:p}`Frechet1935`. Jordan and von Neumann showed that two-dimensional
 subspaces suffice, by means of the parallelogram law {cite:p}`JordanVonNeumann1935`.
-{prf:ref}`thm-jordan-von-neumann` is therefore attributed to Fréchet, von Neumann and Jordan
+{prf:ref}`thm-jordan-von-neumann` is therefore attributed to Fréchet, von Neumann, and Jordan
 (Comments on Chapter 5, item 1, Theorem 5.12 of {cite}`Brezis2011`). The second statement of
 {prf:ref}`rem-hilbert-characterisations` is a theorem of Lindenstrauss and Tzafriri of 1971
 (Theorem 1 of {cite}`LindenstraussTzafriri1971`); there is an account in the book of Albiac and
@@ -1169,7 +1169,7 @@ the direct product (Chapter II of {cite}`MurrayvonNeumann1936`). The inner produ
 is not completed here.
 
 The text follows the books of Davidson {cite:p}`Davidson2025` and Brezis {cite:p}`Brezis2011`.
-Inner product spaces that need not be complete, Hilbert sums and orthogonal families of
+Inner product spaces that need not be complete, Hilbert sums, and orthogonal families of
 subspaces are treated in the chapter on Hilbert spaces of Bourbaki (Chapter V of
 {cite}`Bourbaki1987TVS`), whose prehilbertian spaces carry what is called here a semi-inner
 product, and orthogonal projections also in the books of Rudin (Chapter 12 of {cite}`Rudin1991`)
@@ -1181,18 +1181,18 @@ are linear in the second variable and conjugate linear in the first.
 The statements on this page are formalised in Mathlib, most of them completely,
 in the files `Defs.lean`, `Basic.lean`, `Continuous.lean`,
 `Orthogonal.lean`, `Orthonormal.lean`, `Subspace.lean`,
-`Convex.lean`, `LinearMap.lean` and `Completion.lean` (by
-Zhouhang Zhou, Sébastien Gouëzel and Frédéric Dupuis) of the folder
+`Convex.lean`, `LinearMap.lean`, and `Completion.lean` (by
+Zhouhang Zhou, Sébastien Gouëzel, and Frédéric Dupuis) of the folder
 `Mathlib/Analysis/InnerProductSpace`, and in its files
 `Projection/Minimal.lean`, `Projection/Basic.lean`,
-`Projection/Submodule.lean`, `Projection/Reflection.lean` and
-`Projection/FiniteDimensional.lean` (by Zhouhang Zhou, Frédéric Dupuis
+`Projection/Submodule.lean`, `Projection/Reflection.lean`, and
+`Projection/FiniteDimensional.lean` (by Zhouhang Zhou, Frédéric Dupuis,
 and Heather Macbeth), `Dual.lean` (by Frédéric Dupuis),
 `l2Space.lean` and `OfNorm.lean` (by Heather Macbeth),
-`GramSchmidtOrtho.lean` (by Jiale Miao, Kevin Buzzard and Alexander
+`GramSchmidtOrtho.lean` (by Jiale Miao, Kevin Buzzard, and Alexander
 Bentkamp), `ProdL2.lean` (by Moritz Doll), `PiL2.lean` (by Joseph
-Myers, Sébastien Gouëzel and Heather Macbeth), `TensorProduct.lean` (by
-Monica Omar) and `LaxMilgram.lean` (by Daniel Roca González). Mathlib
+Myers, Sébastien Gouëzel, and Heather Macbeth), `TensorProduct.lean` (by
+Monica Omar), and `LaxMilgram.lean` (by Daniel Roca González). Mathlib
 often allows a semi-inner product, or an incomplete space where this page
 assumes a Hilbert space; the links of the statements say so. Its inner product
 is conjugate linear in the first variable, so that the inner product of $x$ and

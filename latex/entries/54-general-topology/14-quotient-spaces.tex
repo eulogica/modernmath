@@ -17,8 +17,8 @@ continuous open surjections, are stable under products
 For an equivalence relation $R$ on a set $X$, $X/R$ is the set of its classes and
 $\pi\colon X\to X/R$ the canonical map; a set $A\subseteq X$ is \emph{saturated} if it is
 a union of classes. For a map $f\colon X\to Y$, $E(f)$ is the equivalence relation
-$f(x)=f(x')$ on $X$. Homeomorphisms, products and open and closed maps are those of
-Definitions~\ref{def:homeomorphism}, \ref{def:product-topology}
+$f(x)=f(x')$ on $X$. Homeomorphisms, products, and open and closed maps are those of
+Definitions~\ref{def:homeomorphism}, \ref{def:product-topology},
 and~\ref{def:open-closed-map}.
 
 \begin{definition}[Quotient space]\label{def:quotient-space}
@@ -80,7 +80,7 @@ inverse images of open sets are open exactly for open sets
 \source{\cite[Chapter~I, \S3, no.~4, Proposition~6]{Bourbaki1989};
   \cite[Proposition~2.4.2]{Engelking1989};
   \cite[Chapter~I, \S3, no.~4, Corollary to Proposition~6]{Bourbaki1989}}
-Let $X$, $Y$ and $Z$ be topological spaces.
+Let $X$, $Y$, and $Z$ be topological spaces.
 \begin{enumerate}
 \item If $f\colon X\to Y$ is a quotient map, a map $g\colon Y\to Z$ is continuous if and
   only if $g\circ f$ is continuous.
@@ -109,7 +109,7 @@ so $h$ is continuous by the first part.
 \uses{def:quotient-map, def:homeomorphism, def:continuous-map}
 \source{\cite[Corollary~2.4.4]{Engelking1989}; \cite[Corollary~2.4.5]{Engelking1989};
   \cite[Corollary~2.4.7]{Engelking1989}}
-Let $X$, $Y$ and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$
+Let $X$, $Y$, and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$
 maps.
 \begin{enumerate}
 \item If $f$ and $g$ are quotient maps, so is $g\circ f$.
@@ -169,7 +169,7 @@ hence in $U$; the map is surjective because $f$ is, and continuous.
 \source{\cite[Chapter~I, \S5, no.~2, Definition~2]{Bourbaki1989};
   \cite[Section~2.4]{Engelking1989}}
 Let $X$ and $Y$ be topological spaces. A map $f\colon X\to Y$ is an
-\emph{open quotient map} if it is surjective, continuous and open. An equivalence relation $R$ on $X$ is
+\emph{open quotient map} if it is surjective, continuous, and open. An equivalence relation $R$ on $X$ is
 \emph{open} if the canonical map $\pi\colon X\to X/R$ is open, that is, if $\pi$ is an
 open quotient map.
 \end{definition}
@@ -177,7 +177,7 @@ open quotient map.
 \begin{proposition}[Open quotient maps]\label{prop:open-quotient-maps}
 \uses{def:open-quotient-map, def:quotient-map, def:product-topology}
 \source{\cite[Chapter~I, \S5, no.~3, Proposition~8 and Corollary]{Bourbaki1989}}
-Let $X$, $Y$ and $Z$ be topological spaces.
+Let $X$, $Y$, and $Z$ be topological spaces.
 \begin{enumerate}
 \item Every open quotient map is a quotient map, and if $f\colon X\to Y$ and
   $g\colon Y\to Z$ are open quotient maps, so is $g\circ f$.
@@ -195,7 +195,7 @@ Let $X$, $Y$ and $Z$ be topological spaces.
   \cite[Chapter~I, \S5, no.~3, Corollary to Proposition~8]{Bourbaki1989};
   \cite[Proposition~2.4.19]{Engelking1989}}
 An open quotient map is a quotient map by Proposition~\ref{prop:quotient-criteria}, and
-composites of surjective, continuous and open maps are surjective, continuous and open
+composites of surjective, continuous, and open maps are surjective, continuous, and open
 (Propositions~\ref{prop:continuous-composition} and~\ref{prop:open-closed-maps}). In the
 second part the product map is surjective and continuous
 (Proposition~\ref{prop:product-continuity}). The image of an elementary set
@@ -241,12 +241,12 @@ proves the equivalence with Definition~\ref{def:quotient-map}
 
 The statements on this page are formalised in Mathlib. In the folder
 \texttt{Mathlib/Topology} they are in the files \texttt{Defs/Basic.lean} and
-\texttt{Defs/Induced.lean} (by Johannes Hölzl, Mario Carneiro and Jeremy Avigad),
-\texttt{Constructions.lean}, \texttt{Constructions/SumProd.lean} and
-\texttt{Maps/Basic.lean} (by Johannes Hölzl, Mario Carneiro and Patrick Massot),
+\texttt{Defs/Induced.lean} (by Johannes Hölzl, Mario Carneiro, and Jeremy Avigad),
+\texttt{Constructions.lean}, \texttt{Constructions/SumProd.lean}, and
+\texttt{Maps/Basic.lean} (by Johannes Hölzl, Mario Carneiro, and Patrick Massot),
 \texttt{Homeomorph/Defs.lean} and \texttt{Homeomorph/Lemmas.lean} (by Johannes Hölzl,
-Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton),
-\texttt{ContinuousMap/Basic.lean} (by Nicolò Cavalleri) and
+Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, and Reid Barton),
+\texttt{ContinuousMap/Basic.lean} (by Nicolò Cavalleri), and
 \texttt{Maps/OpenQuotient.lean} (by Yury Kudryashov).
 Mathlib describes an equivalence relation on a type as a \emph{setoid}, and the
 canonical map onto the quotient as \texttt{Quotient.mk'}; the relation $E(f)$ is the

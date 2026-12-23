@@ -1,5 +1,5 @@
 ---
-description: "The Pedersen length, the Pedersen rank and the Fell rank of the C*-algebra of a second countable Moore group, and which pairs of Fell and Pedersen ranks occur."
+description: "The Pedersen length, the Pedersen rank, and the Fell rank of the C*-algebra of a second countable Moore group, and which pairs of Fell and Pedersen ranks occur."
 ---
 
 (sec-ranks-moore-groups)=
@@ -7,13 +7,13 @@ description: "The Pedersen length, the Pedersen rank and the Fell rank of the C*
 
 The group C*-algebra of a second countable Moore group is a separable preliminary C*-algebra
 ({prf:ref}`thm-moore-groups`), so its dual carries the dimension weight, and the Pedersen
-length, the Pedersen rank and the Fell rank of [](#sec-spectral-ranks) measure how the dimension
+length, the Pedersen rank, and the Fell rank of [](#sec-spectral-ranks) measure how the dimension
 of the irreducible representations drops in the limit. For C*-algebras in general these
 invariants take arbitrarily large countable values; for Moore groups the structure theory of
 [](#sec-moore-groups) confines them below $\omega^2$ and ties them together. The results of this
 page determine exactly which pairs of Fell and Pedersen ranks occur: they are the pairs
 $(\omega m+1,\beta)$ with $m\geq0$ an integer and $\omega m+(m+1)\leq\beta<\omega^2$. Every pair
-is realised by a finite product of finite groups, $SU(2)$, infinite dihedral groups and
+is realised by a finite product of finite groups, $SU(2)$, infinite dihedral groups, and
 semidirect products $\mathbb C^d\rtimes F$ with $F$ finite.
 
 :::{prf:definition} Ranks of Moore groups
@@ -23,7 +23,7 @@ Let $G$ be a second countable Moore group and $A=C^*(G)$. Identify $\widehat G$ 
 $\widehat A$ and with $\operatorname{Prim}(A)$ ({prf:ref}`thm-moore-groups`), and give
 it the *dimension weight* $w_G(\pi)=\dim\pi$, which makes it a preliminary space
 ({prf:ref}`def-la-spr-weighted-space`). The *Pedersen length*, the
-*Pedersen rank* and the *Fell rank* of $G$ are those of $A$
+*Pedersen rank*, and the *Fell rank* of $G$ are those of $A$
 ({prf:ref}`def-la-spr-ranks`):
 
 $$
@@ -32,7 +32,7 @@ $$
 $$
 
 and at a point $t\in\widehat G$ put $\ell_P(t,G)=o_{w_G}(t)$,
-$\operatorname{rk}_P(t,G)=\omega\,\ell_P(t,G)+w_G(t)$ and
+$\operatorname{rk}_P(t,G)=\omega\,\ell_P(t,G)+w_G(t)$, and
 $\operatorname{rk}_F(t,G)=\operatorname{rk}_F(t,A)$.
 :::
 
@@ -85,7 +85,7 @@ Let $A$ be a C*-algebra.
 A (closed, two-sided) ideal of $A$ is *primitive* if it is the kernel of an irreducible representation of $A$; the set of primitive ideals is denoted by $\mathrm{Prim}(A)$ and is called the primitive dual of $A$.
 
 Given a set of representations $\mathcal{S}$ of $A$, and a representation $\pi$ of $A$, we say that $\pi$ is weakly contained in $\mathcal{S}$ if $\ker(\pi)\supseteq\cap_{\sigma \in \mathcal{S}}\ker(\sigma)$, as ideals of $A$.
-This relation defines a closure operation and, thus, a topology, both on the unitary dual $\widehat{A}$ and the primitive dual $\mathrm{Prim}(A)$. The natural map $\widehat{A}\to\mathrm{Prim}(A)$ sending (an equivalence class of) an irreducible representation $\pi$ to its kernel is, by construction, continuous, surjective and open.
+This relation defines a closure operation and, thus, a topology, both on the unitary dual $\widehat{A}$ and the primitive dual $\mathrm{Prim}(A)$. The natural map $\widehat{A}\to\mathrm{Prim}(A)$ sending (an equivalence class of) an irreducible representation $\pi$ to its kernel is, by construction, continuous, surjective, and open.
 
 In turn, this gives a topology to $\widehat{G}$ for any locally compact group, by taking
 $A = C^*(G)$. Weak containment of representations can be also defined in a purely group
@@ -101,7 +101,7 @@ injective. Type I C*-algebras are also known as postliminary (or postliminal) or
 
 If every irreducible representation of $A$ is finite dimensional, then $A$ is called preliminary (such algebras have also been called FDI, for finite-dimensional irreducible); every preliminary C*-algebra is Type I.
 
-A Moore group is a locally compact group whose irreducible unitary representations are all finite dimensional; thus, a locally compact group $G$ is Moore if and only if $C^*(G)$ is preliminary. In particular, in this case $A = C^*(G)$ is Type I, and we have natural identifications between $\widehat{G}$, $\widehat{A}$ and $\mathrm{Prim}(A)$.
+A Moore group is a locally compact group whose irreducible unitary representations are all finite dimensional; thus, a locally compact group $G$ is Moore if and only if $C^*(G)$ is preliminary. In particular, in this case $A = C^*(G)$ is Type I, and we have natural identifications between $\widehat{G}$, $\widehat{A}$, and $\mathrm{Prim}(A)$.
 
 (sec-mgr-weights)=
 ## Weighted spaces and ranks
@@ -117,7 +117,7 @@ the local sections of {prf:ref}`def-la-spr-ranks`.
 (sec-mgr-fell-spaces-and-weights)=
 ### Fell spaces and weights
 
-Fell spaces, weights and preliminary spaces are those of {prf:ref}`def-fpr-fell-space`. A Fell space weakens the property of being a
+Fell spaces, weights, and preliminary spaces are those of {prf:ref}`def-fpr-fell-space`. A Fell space weakens the property of being a
 locally compact Polish space: the Hausdorff property is not enforced. Both open and closed
 subsets of a Fell space are Fell themselves, with the subspace topology. The *support*
 of a weight $w$ on $X$ is $\{x\in X\mid w(x)>0\}$, so that $w$ is fully supported when its
@@ -156,7 +156,7 @@ For $x\in X$, the *order* $o_X(x)$ is the ordinal $\alpha$ with $x\in\sigma_\alp
 the *rank* is $r_X(x)=\omega o_X(x)+w_X(x)$; the order $o(X)$ of $X$ is the least
 $\alpha$ with $\partial_\alpha X=\emptyset$, and its rank is $r(X)=\sup_{x\in X}r_X(x)$. These
 are the invariants of {prf:ref}`def-fpr-canonical-space-rank`, written there
-$o_{(X,w_X)}(x)$, $r_{(X,w_X)}(x)$, $o(X,w_X)$ and $r(X,w_X)$, where $o(X,w_X)$ is called the
+$o_{(X,w_X)}(x)$, $r_{(X,w_X)}(x)$, $o(X,w_X)$, and $r(X,w_X)$, where $o(X,w_X)$ is called the
 length.
 
 It follows from the second countability assumption of $X$ that orders and ranks are countable ordinals.
@@ -218,7 +218,7 @@ is a Fell space.
 For a separable preliminary C*-algebra $A$, the *Pedersen weight*
 $w_A([\pi])=\dim(\pi)$ is a fully supported finite weight on $\widehat A$, making
 $\widehat A$ a preliminary space; the Pedersen length $\ell_\mathrm{P}(A)=o(\widehat A)$, the
-Pedersen rank $\mathrm{rk}_\mathrm{P}(A)=r(\widehat A)$ and their values
+Pedersen rank $\mathrm{rk}_\mathrm{P}(A)=r(\widehat A)$, and their values
 $\ell_\mathrm{P}(t,A)=o_{\widehat A}(t)$ and $\mathrm{rk}_\mathrm{P}(t,A)=r_{\widehat A}(t)$ at
 $t\in\widehat A$ are those of {prf:ref}`def-fpr-pedersen`.
 
@@ -500,7 +500,7 @@ Item (1) is {prf:ref}`prop-mgr-mu-rank`. In item (2), the bound on the Fell rank
 a point is {eq}`eq-mgr-bound-with-dim`, proved in the proof of
 {prf:ref}`prop-mgr-fell-constraint`; the form of the Fell rank of $G$ is the
 paragraph before {prf:ref}`prop-mgr-fell-constraint`, which uses
-{prf:ref}`prop-fpr-fell-locality`, {prf:ref}`thm-mgr-pedersen-rank-bound` and
+{prf:ref}`prop-fpr-fell-locality`, {prf:ref}`thm-mgr-pedersen-rank-bound`, and
 {prf:ref}`cor-fpr-fell-point-form`; and the lower bound on the Pedersen rank is
 {prf:ref}`prop-mgr-fell-constraint`.
 :::
@@ -653,7 +653,7 @@ with $i+j=k$.
 3. The dual of the infinite dihedral group
    $D_\infty=\langle t,r\mid r^2,\,rtrt\rangle$ is a non-Hausdorff segment whose two
    endpoints are doubled, with dimension two inside and one at the four endpoints; so
-   $\ell_P(D_\infty)=2$, $\operatorname{rk}_P(D_\infty)=\omega+1$ and
+   $\ell_P(D_\infty)=2$, $\operatorname{rk}_P(D_\infty)=\omega+1$, and
    $\operatorname{rk}_F(D_\infty)=1$.
 4. For all integers $m\geq0$ and $k\geq1$ the groups $D_\infty^m\times SU(2)$ and
    $D_\infty^m\times\Gamma_k$ have Fell rank one and Pedersen ranks $\omega(m+1)$ and
@@ -1015,7 +1015,7 @@ On the other hand, $\mathrm{rk}_\mathrm{F}(B_m) \ge \mathrm{rk}_\mathrm{F}(A_{m,
 :::{prf:proposition} Moore groups of higher Fell rank
 :label: prop-la-mgr-higher
 
-Let $m\geq1$ and $k>m$ be integers, $p$ a prime with $p\equiv1\pmod k$ and $r$ an element
+Let $m\geq1$ and $k>m$ be integers, $p$ a prime with $p\equiv1\pmod k$, and $r$ an element
 of order $k$ of $\mathbb F_p^\times$. Let $N=\mathbb F_p^m$ and
 $F=N\rtimes\langle b\rangle$, where $b$ has order $k^2$ and
 $bnb^{-1}=(rn_1,r^2n_2,\ldots,r^mn_m)$. With
@@ -1036,10 +1036,10 @@ the dual $\mathbb C^k$ of the normal subgroup is this one.
    with $N$ acting trivially and $b$ by $e^{2\pi i/k}$ on the last coordinate, and let
    $B_m=\mathbb C^{k+1}\rtimes F$. Then $\operatorname{rk}_P(B_m)=\omega(m+1)+1$ and
    $\operatorname{rk}_F(B_m)=\omega m+1$.
-3. For $m\geq1$, $k>m$, $n\geq0$ and $l\geq1$ the pairs
+3. For $m\geq1$, $k>m$, $n\geq0$, and $l\geq1$ the pairs
    $(\operatorname{rk}_F,\operatorname{rk}_P)$ of $A_{m,k}\times SU(2)$,
-   $B_m\times D_\infty^n\times SU(2)$ and $B_m\times D_\infty^n\times\Gamma_l$ are
-   $(\omega m+1,\omega(m+1))$, $(\omega m+1,\omega(m+n+2))$ and
+   $B_m\times D_\infty^n\times SU(2)$, and $B_m\times D_\infty^n\times\Gamma_l$ are
+   $(\omega m+1,\omega(m+1))$, $(\omega m+1,\omega(m+n+2))$, and
    $(\omega m+1,\omega(m+n+1)+l)$.
 :::
 
@@ -1048,7 +1048,7 @@ Item (1) is {prf:ref}`prop-mgr-first-family-pedersen`
 and {prf:ref}`prop-mgr-first-family-fell`, and item (2) is
 {prf:ref}`prop-mgr-second-family`. Item (3) is the table at the end of
 Subsection [](#sec-mgr-higher-fell-ranks), obtained from these propositions, the groups of
-Subsection [](#sec-mgr-examples-with-fell-rank-1) and
+Subsection [](#sec-mgr-examples-with-fell-rank-1), and
 {prf:ref}`lem-mgr-product-f` and {prf:ref}`lem-mgr-product-p`.
 :::
 
@@ -1093,7 +1093,7 @@ $$
 $$
 
 Every such pair is realised by a finite direct product of finite groups, $SU(2)$,
-infinite dihedral groups and semidirect products $\mathbb C^d\rtimes F$ with $F$ finite. In particular the Pedersen ranks of
+infinite dihedral groups, and semidirect products $\mathbb C^d\rtimes F$ with $F$ finite. In particular the Pedersen ranks of
 second countable Moore groups are exactly the nonzero ordinals below $\omega^2$, and
 their Fell ranks are exactly the ordinals $\omega m+1$ with $m\geq0$ an integer.
 :::
@@ -1126,7 +1126,7 @@ the Fell rank and the lower bound on the Pedersen rank. Conversely, the groups o
 {prf:ref}`prop-la-mgr-fell-one` realise every pair with Fell rank one, those of
 {prf:ref}`prop-la-mgr-higher` the pairs $(\omega m+1,\omega m+k)$ with $k>m$ and the
 pair $(\omega m+1,\omega(m+1)+1)$, and their products with $SU(2)$, with powers of the
-infinite dihedral group and with finite groups, computed with
+infinite dihedral group, and with finite groups, computed with
 {prf:ref}`prop-la-mgr-products`, realise the others.
 
 % history
@@ -1135,7 +1135,7 @@ The dual of a C*-algebra, with the topology given by weak containment, was studi
 1960 (Theorem 1.2 and Section 3 of {cite}`Fell1960`). In 1994 Archbold introduced upper and
 lower multiplicities, which measure how far an irreducible representation is from satisfying
 Fell's condition {cite:p}`Archbold1994`. The characterisation of upper multiplicity by local
-sections in {prf:ref}`thm-mgr-upper-multiplicity` was proved by Archbold, Somerset and Spielberg
+sections in {prf:ref}`thm-mgr-upper-multiplicity` was proved by Archbold, Somerset, and Spielberg
 in 1997 (Theorem 2.5 of {cite}`ArchboldSomersetSpielberg1997`). In 1999 Archbold and Kaniuth
 computed the multiplicities for Moore groups (Theorem 2.1 of {cite}`ArchboldKaniuth1999`).
 
@@ -1145,7 +1145,7 @@ characteristic subgroup of finite index whose derived group has compact closure 
 {cite}`Robertson1969`). The decomposition of the dual of such a subgroup is due to Pahor
 {cite:p}`Pahor1993`. [](#sec-moore-groups) gives more on these results.
 
-The canonical stratification of a weighted space, the Pedersen length and the Pedersen and Fell
+The canonical stratification of a weighted space, the Pedersen length, and the Pedersen and Fell
 ranks were introduced by LogicArtificialis in an arXiv preprint (Sections 2–4 of
 {cite}`LupiniPreliminary2026`). The stratification and its basic properties are in Section 2
 there, with the Polish strata in Lemma 2.2 of {cite}`LupiniPreliminary2026` and the countable
@@ -1154,14 +1154,14 @@ C*-algebra is treated as a Fell space in Section 3 of {cite}`LupiniPreliminary20
 preprint shows that the ranks take arbitrarily large countable values on separable preliminary
 C*-algebras (Corollaries 7.4 and 7.5 of {cite}`LupiniPreliminary2026`).
 
-The bounds for Moore groups, the examples and the classification of the pairs of ranks in
+The bounds for Moore groups, the examples, and the classification of the pairs of ranks in
 {prf:ref}`thm-la-mgr-classification` are due to LogicArtificialis, with Alessandro Codenotti and
 Francesco Milizia, in a preprint posted on Zenodo (Theorem 1.1 of
 {cite}`CodenottiLupiniMilizia2026`). The text follows it closely. Neither preprint has been
 refereed. The proof of {prf:ref}`lem-mgr-order-rank-bounds` and the last paragraph of the proof
 of {prf:ref}`thm-la-mgr-classification` were added here. The preprint recalls the notions and
 facts that the text takes from [](#sec-spectral-ranks): weighted spaces and their ranks
-(Definitions 3.1, 3.2 and 3.4 of {cite}`CodenottiLupiniMilizia2026`; Definition 3.5 of
+(Definitions 3.1, 3.2, and 3.4 of {cite}`CodenottiLupiniMilizia2026`; Definition 3.5 of
 {cite}`CodenottiLupiniMilizia2026`), the behaviour of the rank on subspaces and for weights of
 finite range (Lemma 3.7 and Remark 3.8 of {cite}`CodenottiLupiniMilizia2026`; Lemma 3.9 of
 {cite}`CodenottiLupiniMilizia2026`; Lemma 3.10 of {cite}`CodenottiLupiniMilizia2026`), the
@@ -1179,4 +1179,4 @@ type I in IV.1 of {cite}`Blackadar2006`; for the latter see also Section 9.1 of
 restriction are treated in Definition F.1.1 and Proposition F.3.4 of
 {cite}`BekkaHarpeValette2008`. Frobenius reciprocity is used in the form given by Moore in 1962
 (Section 4, p. 365 of {cite}`Moore1962`). For C*-algebras and duals of direct products see
-Remark 2.14, Proposition A.1 and Remark A.3 of {cite}`Choi2023`.
+Remark 2.14, Proposition A.1, and Remark A.3 of {cite}`Choi2023`.

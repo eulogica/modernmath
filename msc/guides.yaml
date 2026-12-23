@@ -42,17 +42,17 @@
           about: Why every C*-algebra is an algebra of operators on a Hilbert space.
         - entry: 46-functional-analysis/41-af-algebras
           text: AF algebras and their classification
-          about: Limits of finite-dimensional C*-algebras, Bratteli diagrams and Elliott's theorem.
+          about: Limits of finite-dimensional C*-algebras, Bratteli diagrams, and Elliott's theorem.
     - heading: Von Neumann algebras
       entries:
         - entry: 46-functional-analysis/27-von-neumann
           text: Von Neumann algebras and the double commutant theorem
-          about: The weak and strong operator topologies, the definition and the density theorems.
+          about: The weak and strong operator topologies, the definition, and the density theorems.
         - entry: 46-functional-analysis/30-spectral-theorem
           text: The spectral theorem and the Borel functional calculus
           about: Normal operators as integrals against projection-valued measures.
         - entry: 46-functional-analysis/35-type-classification
-          text: The types I, II and III of von Neumann algebras
+          text: The types I, II, and III of von Neumann algebras
           about: The classification by types, from the comparison of projections.
         - entry: 46-functional-analysis/39-factors
           text: Examples of factors

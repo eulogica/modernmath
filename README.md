@@ -18,7 +18,7 @@ its place in the graph of its area and in the atlas, and the introduction of eac
 that holds pages opens with the same for the area (see [CONTRIBUTING.md](CONTRIBUTING.md)
 and [AGENTS.md](AGENTS.md)); the atlas, every statement on one map by how much of what
 it rests on remains to be formalised, is at <https://modernmath.com/atlas/>; the search of
-all of them, statements by title or text, pages, areas and classes of MSC2020, is at
+all of them, statements by title or text, pages, areas, and classes of MSC2020, is at
 <https://modernmath.com/search/>, and in a box or the menu of every page). Every page
 links to its source file in
 this repository. To propose a change, see [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -41,11 +41,11 @@ can be compared before one is chosen:
   four-character tag (Stacks project style), a tag page with its dependencies
   and its proof tree, and a node in the dependency graph.
 * `myst/`: MyST Markdown source, built into the website with mystmd and
-  checked with Sphinx, myst-parser and sphinx-proof. Cross-references show a
+  checked with Sphinx, myst-parser, and sphinx-proof. Cross-references show a
   preview when you hover over them.
 
 Every result is flagged as certified by a proof assistant, published in the
-literature or only in preprints (<https://modernmath.com/latex/status.html>).
+literature, or only in preprints (<https://modernmath.com/latex/status.html>).
 Statements that have been formalised are linked to the declarations of Mathlib
 (the Lean library) that formalise them, which the site links to, at a pinned commit, and
 marks in the proof trees; see [formal/README.md](formal/README.md) and
@@ -71,7 +71,7 @@ name in both; the list of pages is the table of contents of the website.
 For a citation or a reading list, link directly to the page or to the
 statement's permanent tag. For example, the
 [characterisation of profinite groups (701W)](https://modernmath.com/latex/tag/701W.html)
-gives its hypotheses, source references and links to the proof and its
+gives its hypotheses, source references, and links to the proof and its
 dependencies. The [Lean formalisation index](https://modernmath.com/latex/formalisation.html)
 links ModernMath statements to the corresponding Mathlib declarations.
 
@@ -103,11 +103,11 @@ build at the root and the LaTeX build under `/latex/`.
 
 ## Licence
 
-The text, the figures and the data of ModernMath are under the Creative Commons
+The text, the figures, and the data of ModernMath are under the Creative Commons
 Attribution 4.0 International licence, [CC BY 4.0](LICENSE): the pages in `latex/` and
 `myst/`, the figures in `figures/`, the [PDF](https://modernmath.com/latex/modernmath.pdf),
-the Markdown copies and the [data of the statements](https://modernmath.com/data/statements.json).
-Anyone may copy, share and adapt them, for any purpose, with credit: name ModernMath and its
+the Markdown copies, and the [data of the statements](https://modernmath.com/data/statements.json).
+Anyone may copy, share, and adapt them, for any purpose, with credit: name ModernMath and its
 editor, LogicArtificialis, link to the page (or to the tag of the statement) and to the
 licence, and say whether you changed anything. For example:
 
@@ -115,20 +115,20 @@ licence, and say whether you changed anything. For example:
 > <https://modernmath.com/functional-analysis/duality/>, CC BY 4.0.
 
 The programs of ModernMath are under the [Apache License 2.0](LICENSE-APACHE): the scripts,
-style sheets, page templates and configuration that build and check the site and draw its
+style sheets, page templates, and configuration that build and check the site and draw its
 figures (`latex/build.sh`, `latex/depgraph.sty`, `latex/tools/`, `myst/tools/`,
-`myst/widgets/`, `msc/tools/`, `formal/tools/`, `tools/`, `figures/*.py`, `.github/` and
+`myst/widgets/`, `msc/tools/`, `formal/tools/`, `tools/`, `figures/*.py`, `.github/`, and
 the like), and ModernMath's own Lean code (`formal/lean/`, [its copy of the
 licence](formal/lean/LICENSE)). What they write keeps the licence of what it is made from.
 
 Neither licence covers:
 
-* the code, docstrings and lists taken from Mathlib and other libraries, each under its own
+* the code, docstrings, and lists taken from Mathlib and other libraries, each under its own
   licence ([formal/README.md](formal/README.md), "Credits and licences");
 * the classes of MSC2020 and the files made from them, under CC BY-NC-SA 4.0
   ([msc/README.md](msc/README.md), "Licence");
 * passages quoted from other works, which remain their authors';
-* the logos, emblems and artwork in `images/`, for which no licence has been chosen yet.
+* the logos, emblems, and artwork in `images/`, for which no licence has been chosen yet.
 
 ## Contributing
 
@@ -136,4 +136,4 @@ Changes are proposed by pull request and reviewed by the editor; see
 [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow and for how to compare
 revisions. Read [AGENTS.md](AGENTS.md) first. It gives the rules for content
 (no unverified attributions; people and works only in the History of a page), labels,
-dependencies, permanent tags and bibliography, for human and AI contributors alike.
+dependencies, permanent tags, and bibliography, for human and AI contributors alike.

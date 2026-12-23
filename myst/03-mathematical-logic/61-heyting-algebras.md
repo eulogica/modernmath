@@ -4,8 +4,8 @@
 A Heyting algebra is a lattice with a least element in which, for any two elements $a$
 and $b$, there is a largest element $a\Rightarrow b$ whose meet with $a$ lies below $b$.
 Heyting algebras are to intuitionistic propositional logic what Boolean algebras are to
-classical propositional logic: meet, join and $\Rightarrow$ interpret conjunction,
-disjunction and implication, and the pseudocomplement $\neg a=a\Rightarrow0$ interprets
+classical propositional logic: meet, join, and $\Rightarrow$ interpret conjunction,
+disjunction, and implication, and the pseudocomplement $\neg a=a\Rightarrow0$ interprets
 negation. The open subsets of a topological space $X$ form a Heyting algebra, in which
 $U\Rightarrow V$ is the interior of $(X\setminus U)\cup V$ and $\neg U$ is the interior of
 $X\setminus U$. In the real line, for example, the open set $U=\mathbb{R}\setminus\{0\}$
@@ -18,7 +18,7 @@ This page defines lattices and Boolean algebras ({prf:ref}`def-lattice`) and Hey
 ({prf:ref}`def-heyting-algebra`). It shows that the implication is determined by the order and
 that Heyting algebras are distributive lattices ({prf:ref}`prop-heyting-adjunction`), and it
 gives the rules of computation of the implication ({prf:ref}`prop-implication-rules`) and of the
-pseudocomplement ({prf:ref}`prop-pseudocomplement-rules`). Boolean algebras, bounded chains and
+pseudocomplement ({prf:ref}`prop-pseudocomplement-rules`). Boolean algebras, bounded chains, and
 products of Heyting algebras are Heyting algebras ({prf:ref}`prop-heyting-examples`), and a
 Heyting algebra is a Boolean algebra exactly when $a\vee\neg a=1$ for every $a$, or
 $\neg\neg a=a$ for every $a$ ({prf:ref}`thm-boolean-heyting`). The complete Heyting algebras are
@@ -121,9 +121,9 @@ bounded by (2).
 
 Let $H$ be a Heyting algebra and let $a,a',b,b',c\in H$.
 
-1. $b\leq a\Rightarrow b$, $a\wedge(a\Rightarrow b)=a\wedge b$ and
+1. $b\leq a\Rightarrow b$, $a\wedge(a\Rightarrow b)=a\wedge b$, and
    $(a\Rightarrow b)\wedge b=b$.
-1. $1\Rightarrow b=b$, $a\Rightarrow1=1$ and $0\Rightarrow b=1$.
+1. $1\Rightarrow b=b$, $a\Rightarrow1=1$, and $0\Rightarrow b=1$.
 1. $a\Rightarrow(b\wedge c)=(a\Rightarrow b)\wedge(a\Rightarrow c)$ and
    $(a\vee b)\Rightarrow c=(a\Rightarrow c)\wedge(b\Rightarrow c)$.
 1. $a\Rightarrow(b\Rightarrow c)=(a\wedge b)\Rightarrow c$.
@@ -170,10 +170,10 @@ $a\Rightarrow b\leq a'\Rightarrow b'$.
 
 Let $H$ be a Heyting algebra and let $a,b\in H$.
 
-1. $a\wedge\neg a=0$, $\neg0=1$ and $\neg1=0$.
+1. $a\wedge\neg a=0$, $\neg0=1$, and $\neg1=0$.
 1. If $a\leq b$, then $\neg b\leq\neg a$. Moreover $a\leq\neg\neg a$ and
    $\neg\neg\neg a=\neg a$.
-1. $\neg(a\vee b)=\neg a\wedge\neg b$, $\neg a\vee\neg b\leq\neg(a\wedge b)$ and
+1. $\neg(a\vee b)=\neg a\wedge\neg b$, $\neg a\vee\neg b\leq\neg(a\wedge b)$, and
    $\neg a\vee b\leq a\Rightarrow b$.
 1. $\neg\neg(a\wedge b)=\neg\neg a\wedge\neg\neg b$ and
    $\neg\neg(a\Rightarrow b)=\neg\neg a\Rightarrow\neg\neg b$.
@@ -252,7 +252,7 @@ $c\wedge a\leq c\leq b$, and if $b<c$, then $c\wedge a$ is one of $c$ and $a$, b
 than $b$. So $c\wedge a\leq b$ if and only if $c\leq b=a\Rightarrow b$. The pseudocomplement
 $\neg a=a\Rightarrow0$ is $1$ if $a\leq0$, that is, $a=0$, and $0$ otherwise.
 
-(3) In the product, the join, the meet and the least element are coordinatewise, and for
+(3) In the product, the join, the meet, and the least element are coordinatewise, and for
 $a,b,c$ in the product, $c\leq a\Rightarrow b$ means $c_i\leq a_i\Rightarrow b_i$, that is,
 $c_i\wedge a_i\leq b_i$, for every $i\in I$, which means $c\wedge a\leq b$.
 :::
@@ -400,7 +400,7 @@ A *homomorphism* of Heyting algebras $f\colon H\to K$ is a lattice homomorphism 
 $f(0)=0$ and $f(a\Rightarrow b)=f(a)\Rightarrow f(b)$ for all $a,b\in H$; it then
 satisfies $f(1)=f(0\Rightarrow0)=1$ and $f(\neg a)=\neg f(a)$. An *embedding* is an
 injective homomorphism. A *Heyting subalgebra* of $K$ is a subset that contains $0$
-and is closed under $\wedge$, $\vee$ and $\Rightarrow$; it is a Heyting algebra with the
+and is closed under $\wedge$, $\vee$, and $\Rightarrow$; it is a Heyting algebra with the
 restricted order and operations, and the image of a homomorphism into $K$ is a Heyting
 subalgebra of $K$. A *frame homomorphism* is a map between frames that preserves
 finite meets and arbitrary joins; frame homomorphisms need not preserve the implication.
@@ -424,7 +424,7 @@ Let $H$ be a Heyting algebra.
    the element $\neg\neg a$ is the least regular element above $a$.
 1. The set $\mathrm{Reg}(H)$, ordered as $H$, is a Boolean algebra, in which the meet
    of $a$ and $b$ is $a\wedge b$, their join is $\neg\neg(a\vee b)$, the implication is
-   $\Rightarrow$ and the complement of $a$ is $\neg a$.
+   $\Rightarrow$, and the complement of $a$ is $\neg a$.
 1. The map $r\colon H\to\mathrm{Reg}(H)$, $r(a)=\neg\neg a$, is a surjective
    homomorphism of Heyting algebras.
 
@@ -432,7 +432,7 @@ Let $H$ be a Heyting algebra.
 
 :::{prf:proof}
 (1) By {prf:ref}`prop-pseudocomplement-rules`, $\neg\neg0=\neg1=0$,
-$\neg\neg1=\neg0=1$ and $\neg\neg(\neg a)=\neg a$. If $a$ and $b$ are regular, then
+$\neg\neg1=\neg0=1$, and $\neg\neg(\neg a)=\neg a$. If $a$ and $b$ are regular, then
 $\neg\neg(a\wedge b)=\neg\neg a\wedge\neg\neg b=a\wedge b$. If $b$ is regular, then
 $\neg\neg(a\Rightarrow b)=\neg\neg a\Rightarrow\neg\neg b=\neg\neg a\Rightarrow b$, which
 is at most $a\Rightarrow b$ by {prf:ref}`prop-implication-rules`(6), since
@@ -454,7 +454,7 @@ complement of $a$.
 
 (4) By (1), $r(a)$ is regular, and $r(b)=b$ for regular $b$, so $r$ is surjective. By (1)
 and {prf:ref}`prop-pseudocomplement-rules`(4), $r(0)=0$,
-$r(a\wedge b)=r(a)\wedge r(b)$ and $r(a\Rightarrow b)=r(a)\Rightarrow r(b)$. By
+$r(a\wedge b)=r(a)\wedge r(b)$, and $r(a\Rightarrow b)=r(a)\Rightarrow r(b)$. By
 {prf:ref}`prop-pseudocomplement-rules`(3) and (2),
 $\neg(\neg\neg a\vee\neg\neg b)=\neg\neg\neg a\wedge\neg\neg\neg b=\neg a\wedge\neg b
 =\neg(a\vee b)$, so the join $\neg\neg(r(a)\vee r(b))$ of $r(a)$ and $r(b)$ in
@@ -468,7 +468,7 @@ Let $X$ be a topological space. For $U\in\mathcal{O}(X)$,
 $\neg\neg U=\operatorname{int}(\overline{U})$. The *regular open* sets of $X$, the
 open sets $U$ with $U=\operatorname{int}(\overline{U})$, ordered by inclusion, form a
 Boolean algebra, in which the meet of $U$ and $V$ is $U\cap V$, their join is
-$\operatorname{int}(\overline{U\cup V})$ and the complement of $U$ is
+$\operatorname{int}(\overline{U\cup V})$, and the complement of $U$ is
 $X\setminus\overline{U}$.
 :::
 
@@ -600,11 +600,11 @@ frames in 1966 {cite:p}`DowkerPapert1966`.
 The text follows Rasiowa's book {cite:p}`Rasiowa1974` for lattices and Heyting algebras, and
 Johnstone's book (Section C1.1 of {cite}`Johnstone2002Vol2`) for frames. Rasiowa speaks of
 pseudo-Boolean algebras, and mentions the names Heyting algebra and pseudocomplemented lattice
-(pp. 52, 62 and 64 of {cite}`Rasiowa1974`). There a Boolean algebra is a pseudo-Boolean algebra
+(pp. 52, 62, and 64 of {cite}`Rasiowa1974`). There a Boolean algebra is a pseudo-Boolean algebra
 in which $a\vee\neg a=1$ for every $a$, and this is shown to agree with {prf:ref}`def-lattice`
 (Theorem VI.1.4, p. 112 of {cite}`Rasiowa1974`). The rules of {prf:ref}`prop-implication-rules`
 and {prf:ref}`prop-pseudocomplement-rules` are taken from this book, except the rules for
-$0\Rightarrow b$, for monotonicity and for the double negation. The representation theorem is
+$0\Rightarrow b$, for monotonicity, and for the double negation. The representation theorem is
 Theorem IV.6.7, p. 65 of {cite}`Rasiowa1974`, which also shows that the space is compact and
 $T_0$, and derives the result from Theorem IV.3.1, pp. 57–58 of {cite}`Rasiowa1974`. The
 algebraic characterisation of intuitionistic logic is the subject of Chapter X of
@@ -613,13 +613,13 @@ algebraic characterisation of intuitionistic logic is the subject of Chapter X o
 % formalisation-note
 
 The statements on this page are formalised in Mathlib: in the files `Basic`,
-`Regular` and `Hom` of the directory `Mathlib/Order/Heyting` (by Yaël
+`Regular`, and `Hom` of the directory `Mathlib/Order/Heyting` (by Yaël
 Dillies); `Defs` and `Basic` of `Mathlib/Order/BooleanAlgebra` (by
 Johannes Hölzl and Bryan Gin-ge Chen); `CompleteBooleanAlgebra` (by Johannes Hölzl
 and Yaël Dillies), `PFilter` (by Mathieu Guay-Paquet), `PrimeIdeal` (by Noam
-Atar) and `PrimeSeparator` (by Sam van Gool) of `Mathlib/Order`;
+Atar), and `PrimeSeparator` (by Sam van Gool) of `Mathlib/Order`;
 `Order` of `Mathlib/Data/Fintype` (by Peter Nelson and Yaël Dillies); and
-`Opens` of `Mathlib/Topology/Sets` (by Johannes Hölzl, Mario Carneiro and
+`Opens` of `Mathlib/Topology/Sets` (by Johannes Hölzl, Mario Carneiro, and
 Floris van Doorn). Lattices are defined in `Lattice` of `Mathlib/Order/Defs`
 (by Johannes Hölzl). Mathlib calls the implication `himp` and the pseudocomplement
 `compl`, and writes $\bot$ and $\top$ for $0$ and $1$. Its Heyting algebras carry

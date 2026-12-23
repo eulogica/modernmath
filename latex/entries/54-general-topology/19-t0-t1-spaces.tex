@@ -3,7 +3,7 @@
 Two points of a topological space are inseparable if they have the same
 neighbourhoods, and one specialises to the other if every neighbourhood of the second
 contains the first (Definition~\ref{def:specialisation}). These relations are described
-by open sets, closed sets and closures of points
+by open sets, closed sets, and closures of points
 (Propositions~\ref{prop:specialisation-criteria} and~\ref{prop:inseparable-points}). The
 $T_0$ spaces are those in which inseparable points are equal, the $T_1$ spaces those in
 which specialisation is equality, and the $R_0$ spaces those in which specialisation is
@@ -201,7 +201,7 @@ Let $X$ be a topological space and $x,y\in X$.
 \uses{prop:specialisation-criteria, thm:continuity-criteria}
 (1) Conditions (a) and (b) are equivalent by the definition. By
 Proposition~\ref{prop:specialisation-criteria}, applied to $(x,y)$ and to $(y,x)$,
-condition (b) is equivalent to each of (c), (d), (e) and (f).
+condition (b) is equivalent to each of (c), (d), (e), and (f).
 
 (2) If every set of $\mathcal{B}$ contains both points or neither, the same holds for
 every union of sets of $\mathcal{B}$, that is, for every open set.
@@ -211,7 +211,7 @@ every union of sets of $\mathcal{B}$, that is, for every open set.
 (4) By (c), $f^{-1}(U)=g^{-1}(U)$ for every open set $U\subseteq X$.
 \end{proof}
 
-\begin{proposition}[Maps, subspaces and products]\label{prop:specialisation-maps}
+\begin{proposition}[Maps, subspaces, and products]\label{prop:specialisation-maps}
 \uses{def:specialisation, def:continuous-map, def:embedding, def:subspace, def:product-topology}
 Let $X$ and $Y$ be topological spaces and $x,y\in X$.
 \begin{enumerate}
@@ -248,7 +248,7 @@ $x\in\ker(\{y\})=\prod_{i\in I}\ker(\{y_i\})$, that is, if and only if
 $x_i\rightsquigarrow y_i$ for every $i$.
 \end{proof}
 
-\begin{definition}[$T_0$, $R_0$ and $T_1$ spaces]\label{def:t0-t1-spaces}
+\begin{definition}[$T_0$, $R_0$, and $T_1$ spaces]\label{def:t0-t1-spaces}
 \uses{def:topological-space, def:specialisation}
 \source{\cite[Definition~13.1]{Willard1970};
   \cite[Chapter~I, \S1, Exercise~2(b)]{Bourbaki1989}; \cite[Tag~004X]{StacksProject};
@@ -286,7 +286,7 @@ Let $X$ be a topological space. The following are equivalent:
 \uses{prop:inseparable-points, prop:specialisation-criteria}
 By Proposition~\ref{prop:inseparable-points}, two points are inseparable if and only if no
 open set contains exactly one of them, if and only if their closures are equal, and if and
-only if each belongs to the closure of the other. So each of (a), (c) and (d) says that
+only if each belongs to the closure of the other. So each of (a), (c), and (d) says that
 distinct points are not inseparable, which is (b). Since $\rightsquigarrow$ is reflexive
 and transitive (Proposition~\ref{prop:specialisation-criteria}), it is a partial order if
 and only if $x\rightsquigarrow y$ and $y\rightsquigarrow x$ imply $x=y$, which is again
@@ -375,7 +375,7 @@ Let $X$ be a $T_1$ space.
 \item If no point of $X$ is isolated, then $D\setminus F$ is dense for every dense set
   $D\subseteq X$ and every finite set $F$. If $X$ is infinite, every dense subset of $X$
   is infinite.
-\item Let $Y$ be a topological space, $f\colon Y\to X$ a map, $y\in Y$ and $a\in X$. If
+\item Let $Y$ be a topological space, $f\colon Y\to X$ a map, $y\in Y$, and $a\in X$. If
   $f$ has limit $a$ along $\mathcal{N}(y)$, then $a=f(y)$, and $f$ is continuous at $y$.
 \end{enumerate}
 \end{proposition}
@@ -400,7 +400,7 @@ Theorem~\ref{thm:t1-criteria}. So $f$ has limit $f(y)$ along $\mathcal{N}(y)$, t
 is continuous at $y$.
 \end{proof}
 
-\begin{proposition}[Permanence of $T_0$, $R_0$ and $T_1$]\label{prop:t0-t1-permanence}
+\begin{proposition}[Permanence of $T_0$, $R_0$, and $T_1$]\label{prop:t0-t1-permanence}
 \uses{def:t0-t1-spaces, def:continuous-map, def:embedding, def:subspace, def:product-topology, def:finer-topology}
 \source{\cite[Chapter~I, \S8, Exercise~4]{Bourbaki1989}; \cite[Problem~13B.1]{Willard1970};
   \cite[Problem~13B.2]{Willard1970}}
@@ -435,7 +435,7 @@ Proposition~\ref{prop:specialisation-maps}.
 (3) By Proposition~\ref{prop:specialisation-maps}, specialisation and inseparability in a
 product are the corresponding relations in every factor. So the assertions follow from
 the descriptions of the three classes by these relations
-(Proposition~\ref{prop:t0-criteria}, Definition~\ref{def:t0-t1-spaces} and
+(Proposition~\ref{prop:t0-criteria}, Definition~\ref{def:t0-t1-spaces}, and
 Theorem~\ref{thm:t1-criteria}).
 
 (4) Let $x$ and $y$ be inseparable and let $U$ be an open neighbourhood of $x$ that is a
@@ -458,17 +458,17 @@ $\overline{\{x\}}=\overline{\{y\}}$, it is also called the
 \uses{def:separation-quotient, def:t0-t1-spaces, def:embedding, def:open-closed-map, def:open-quotient-map, def:specialisation, def:continuous-map, def:interior-closure, def:filter-convergence}
 \source{\cite[Theorem~2.2]{AullThron1962}; \cite[Problem~13C]{Willard1970};
   \cite[Exercise~2.4.A]{Engelking1989}; \cite[Chapter~I, \S8, Exercise~27(a)]{Bourbaki1989}}
-Let $X$ be a topological space, $X_0$ its separation quotient and $\pi\colon X\to X_0$ the
+Let $X$ be a topological space, $X_0$ its separation quotient, and $\pi\colon X\to X_0$ the
 canonical map.
 \begin{enumerate}
 \item If $A\subseteq X$ is open or closed, then $\pi^{-1}(\pi(A))=A$. The map $\pi$ is
-  continuous, surjective, open, closed and inducing. So $U\mapsto\pi(U)$ is a bijection of
+  continuous, surjective, open, closed, and inducing. So $U\mapsto\pi(U)$ is a bijection of
   the set of open subsets of $X$ onto the set of open subsets of $X_0$, with inverse
   $V\mapsto\pi^{-1}(V)$.
 \item $X_0$ is a $T_0$ space.
 \item For $x\in X$ one has $\pi_*(\mathcal{N}(x))=\mathcal{N}(\pi(x))$, and
   for $B\subseteq X_0$ one has $\pi^{-1}(\overline{B})=\overline{\pi^{-1}(B)}$,
-  $\pi^{-1}(\operatorname{int}(B))=\operatorname{int}(\pi^{-1}(B))$ and
+  $\pi^{-1}(\operatorname{int}(B))=\operatorname{int}(\pi^{-1}(B))$, and
   $\pi^{-1}(\partial B)=\partial(\pi^{-1}(B))$. For $A\subseteq X$ one has
   $\pi(\overline{A})=\overline{\pi(A)}$.
 \item Let $f\colon X\to Y$ be a map to a topological space $Y$ that takes equal values at
@@ -546,14 +546,14 @@ $T_0$-identification \cite[13.2(c)]{Willard1970} and Engelking treats in an exer
 
 The spaces in which specialisation is symmetric were introduced by Shanin in 1943
 \cite{Shanin1943}. Davis found them again in 1961, defined them by equivalent conditions on
-systems of neighbourhoods and gave them the name $R_0$
+systems of neighbourhoods, and gave them the name $R_0$
 \cite[Theorem~2, p.~888]{Davis1961}. In the following year Aull and Thron studied the axioms
 between $T_0$ and $T_1$ \cite{AullThron1962}: the kernel of a point is theirs, and so are the
 description of $T_0$ spaces by closures of points and the statement that the separation
 quotient of every space is a $T_0$ space with the same lattice of open sets.
 
 The text follows Section~13 of Willard's book \cite{Willard1970}, the exercises of Chapter~I
-of Bourbaki \cite{Bourbaki1989} and, for further properties of $T_0$ and $T_1$ spaces, the
+of Bourbaki \cite{Bourbaki1989}, and, for further properties of $T_0$ and $T_1$ spaces, the
 books of Kelley \cite{Kelley1975} and Engelking \cite{Engelking1989}. The language of
 specialisations and generalisations comes from algebraic geometry, and is used here as in the
 Stacks Project \cite[Tag~0060]{StacksProject}.

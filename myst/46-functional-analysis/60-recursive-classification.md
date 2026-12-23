@@ -2571,15 +2571,15 @@ $$
 \mathcal H_{\mathrm{PF}}(X,w)
 $$
 
-If $w\equiv n$, then $X$ is locally compact Hausdorff, descent admissibility is automatic and
+If $w\equiv n$, then $X$ is locally compact Hausdorff, descent admissibility is automatic, and
 $\mathcal H_{\mathrm{PF}}(X,n)\cong\check H^1(X,\mathcal{PU}(n))$; for a finite CW complex $X$
 of dimension at most three and $n\geq2$ this is $H^2(X,\mathbb Z/n)$, and for the spheres
-$S^1,S^2,S^3,S^4$ it is $\{*\}$, $\mathbb Z/n$, $\{*\}$ and $\mathbb Z$.
+$S^1,S^2,S^3,S^4$ it is $\{*\}$, $\mathbb Z/n$, $\{*\}$, and $\mathbb Z$.
 :::
 
 :::{prf:proof}
 The bijection is {prf:ref}`def-rcl-admissible-cocycle`,
-{prf:ref}`lem-rcl-admissibility-invariant` and {prf:ref}`thm-rcl-complete-cech`;
+{prf:ref}`lem-rcl-admissibility-invariant`, and {prf:ref}`thm-rcl-complete-cech`;
 the homogeneous case is {prf:ref}`prop-rcl-homogeneous` and
 {prf:ref}`cor-rcl-homogeneous-computations`.
 :::
@@ -2593,7 +2593,7 @@ reconstructs the charts by {prf:ref}`thm-la-rcl-recursive` and glues them by
 the homogeneous case a presentation is a matrix bundle and a cocycle is a family of
 transition functions with values in $\operatorname{PU}(n)$. The computations use the
 isomorphisms $\pi_1(\operatorname{PU}(n))\cong\mathbb Z/n$,
-$\pi_2(\operatorname{PU}(n))=0$ and $\pi_3(\operatorname{PU}(n))\cong\mathbb Z$.
+$\pi_2(\operatorname{PU}(n))=0$, and $\pi_3(\operatorname{PU}(n))\cong\mathbb Z$.
 
 :::{prf:example} Explicit sphere bundles and forgetting the marking
 :label: ex-rcl-sphere-explicit
@@ -3794,7 +3794,7 @@ ranks $1\leq r_n\leq n$ let $A_r=\bigoplus_nM_n+\mathbb C(p_n)_n\subseteq\prod_n
 
 :::{prf:proof}
 Items (1)–(3) are {prf:ref}`prop-rcl-convergent-moduli`,
-{prf:ref}`prop-rcl-convergent-structure` and {prf:ref}`prop-rcl-ranks-convergent`.
+{prf:ref}`prop-rcl-convergent-structure`, and {prf:ref}`prop-rcl-ranks-convergent`.
 :::
 
 *Proof summary.* The first layer is $I=\bigoplus_nM_n$ and the second is $\mathbb C$,
@@ -4289,10 +4289,10 @@ That upper multiplicity one is equivalent to Fell's condition was proved by Arch
 
 The results of this page are due to LogicArtificialis, in a preprint posted on Zenodo in
 October 2026 {cite:p}`LupiniRecursive2026`, which the text follows. It has not been refereed.
-{prf:ref}`thm-rcl-cover-gluing`, {prf:ref}`thm-rcl-recursive` and
-{prf:ref}`thm-rcl-complete-cech` are its three main theorems, there called Theorems A, B and C,
+{prf:ref}`thm-rcl-cover-gluing`, {prf:ref}`thm-rcl-recursive`, and
+{prf:ref}`thm-rcl-complete-cech` are its three main theorems, there called Theorems A, B, and C,
 and the question in {prf:ref}`rem-la-rcl-comparisons` is Problem 11.1 of
-{cite}`LupiniRecursive2026`. The weighted spaces, their stratification and the ranks come from
+{cite}`LupiniRecursive2026`. The weighted spaces, their stratification, and the ranks come from
 another preprint of LogicArtificialis (Definition 2.1 of {cite}`LupiniPreliminary2026`;
 Definition 4.1 of {cite}`LupiniPreliminary2026`), and from a third with Codenotti and Milizia,
 where a single weight is used (Definition 3.4 of {cite}`CodenottiLupiniMilizia2026`). The
@@ -4309,9 +4309,9 @@ either. The hyperspace in the proof of {prf:ref}`lem-rcl-weight-basic` is that o
 note of Hofmann (Proposition 1.8 and Corollary 1.9 of {cite}`Hofmann1980`), as is the statement
 on prime ideals (Corollary 1.10 of {cite}`Hofmann1980`); the theorem behind
 {prf:ref}`prop-rcl-canonical-filtration` is attributed there to Isbell (Theorem F (Isbell), p.
-267 of {cite}`Hofmann1980`). For the other facts on spectra, multipliers and hereditary
+267 of {cite}`Hofmann1980`). For the other facts on spectra, multipliers, and hereditary
 subalgebras see Proposition II.6.5.6 and Corollary II.6.5.7 of {cite}`Blackadar2006`, Theorem
-II.7.3.9 of {cite}`Blackadar2006` and Section II.7.6, especially II.7.6.14 of
+II.7.3.9 of {cite}`Blackadar2006`, and Section II.7.6, especially II.7.6.14 of
 {cite}`Blackadar2006`. The formalism of ideals and subquotients is that of Meyer and Nest for
 algebras over a topological space (Lemma 2.15 of {cite}`MeyerNest2009`).
 
@@ -4325,8 +4325,8 @@ proved in 2010 that the multipliers of a sum are the pullback of the multipliers
 bounded families, with the mixed identity in Lemma 3.3 (Proposition 3.4 and Remark 3.5 of
 {cite}`AraMathieu2010`). They attribute to Somerset the example with sequences in $M_2$ (Remark
 6.8, p. 33 of {cite}`AraMathieu2010`). Pushouts along an ideal were studied in 1999, by Pedersen
-(Theorem 5.3 and Example 5.4, pp. 278–280 of {cite}`Pedersen1999`) and by Eilers, Loring and
-Pedersen (Section 2.1, Proposition 4.2 and Corollary 4.3, pp. 79–80, 88–90 of
+(Theorem 5.3 and Example 5.4, pp. 278–280 of {cite}`Pedersen1999`) and by Eilers, Loring, and
+Pedersen (Section 2.1, Proposition 4.2, and Corollary 4.3, pp. 79–80, 88–90 of
 {cite}`EilersLoringPedersen1999`), for a nondegenerate map; the second article also describes
 arbitrary homomorphisms into a fixed algebra by the idealizer of the image, in Theorem 2.4.
 
@@ -4335,7 +4335,7 @@ The terms of descent are those of Giraud's book. Isomorphisms form sheaves in a 
 II.1.4.5, and II.2.1.3–II.2.1.3.2, pp. 72–77 of {cite}`Giraud1971` and II.2.2.3–II.2.2.5, pp.
 79–81 of {cite}`Giraud1971`, and the objects locally isomorphic to a given one are classified by
 torsors (III.2.5.1–III.2.5.2, pp. 151–152 of {cite}`Giraud1971`); for torsors and cocycles see
-III.2.3.1.1, pp. 140–141 of {cite}`Giraud1971`, III.2.4.2, p. 148 of {cite}`Giraud1971` and
+III.2.3.1.1, pp. 140–141 of {cite}`Giraud1971`, III.2.4.2, p. 148 of {cite}`Giraud1971`, and
 III.3.6.3–III.3.6.5, pp. 172–174 of {cite}`Giraud1971`. The Stacks Project has the same notions
 (Tags 003S and 0049 of {cite}`StacksProject`; Tag 02ZI of {cite}`StacksProject`), with the
 construction by covers (Tag 02ZN, in Section 02ZM of {cite}`StacksProject`; Tags 02ZC, 02ZM, and
@@ -4344,14 +4344,14 @@ follow Husemoller (Chapter 5, Definition 2.6 and Theorems 2.7 and 3.2; Chapter 4
 10.5 and Theorems 12.2 and 12.4 of {cite}`Husemoller1994`; Chapter 4, p. 50 and Corollary 10.3,
 p. 53 of {cite}`Husemoller1994`). The comparison with limits of Banach bundles is with theorems
 of Galanis and Vassiliou of 2004 (pp. 24–29 of {cite}`GalanisVassiliou2004`). Polish covers are
-taken from two articles of Bergfalk, Lupini and Panagiotopoulos (Section 1.1 of
+taken from two articles of Bergfalk, Lupini, and Panagiotopoulos (Section 1.1 of
 {cite}`BergfalkLupiniPanagiotopoulos2024a`; Definition 2.11 of
 {cite}`BergfalkLupiniPanagiotopoulos2024b`), the second of which treats Čech cohomology
 (Proposition 2.7, Definition 2.11, Theorem 2.12, and Corollary 5.8 of
 {cite}`BergfalkLupiniPanagiotopoulos2024b`).
 
 For the multipliers of a homogeneous algebra as bounded sections the text uses results of
-Magajna of 2009 (Lemma 3.2, Remark 3.3 and Lemma 3.4 of {cite}`Magajna2009`). Two arXiv
+Magajna of 2009 (Lemma 3.2, Remark 3.3, and Lemma 3.4 of {cite}`Magajna2009`). Two arXiv
 preprints of Chirvasitu of 2026, which have not been refereed, characterise bundles of finite
 type by embeddings and by extension to compactifications (Theorems 2.4–2.5 of
 {cite}`ChirvasituObstructed2026`; Theorem 0.1 of {cite}`ChirvasituCompactifications2026`), and
@@ -4373,12 +4373,12 @@ The algebra generated by two projections was treated by Pedersen in the 1960s, a
 (Example after Theorem 1.4, pp. 134–135 of {cite}`Pedersen1966`) and with a description by
 functions into matrices (Section 3, pp. 71–73 of {cite}`Pedersen1968`). Raeburn and Sinclair,
 who credit the description to Pedersen, identified it with the C*-algebra of the infinite
-dihedral group (Proposition 1.1, Theorem 1.3 and its proof, pp. 279–280 of
+dihedral group (Proposition 1.1, Theorem 1.3, and its proof, pp. 279–280 of
 {cite}`RaeburnSinclair1989`). For groups with an open normal abelian subgroup of finite index,
 Raeburn described in 1982 the convergence in the dual (Proposition 1, pp. 631–633 of
 {cite}`Raeburn1982`), and gave the examples of the bundle on the torus (Proposition 7 and the
 following Remark, pp. 635–637 of {cite}`Raeburn1982`) and of the triangle (Proposition 8, pp.
-637–643 of {cite}`Raeburn1982`). The ranks of the infinite dihedral group, of $SU(2)$ and of
+637–643 of {cite}`Raeburn1982`). The ranks of the infinite dihedral group, of $SU(2)$, and of
 their products with compact groups were computed in the preprint with Codenotti and Milizia
 (Sections 3 and 6.2 of {cite}`CodenottiLupiniMilizia2026`; Section 6.2 of
 {cite}`CodenottiLupiniMilizia2026`), which also has the calculation for finite actions (Lemmas

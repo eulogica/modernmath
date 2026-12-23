@@ -42,7 +42,7 @@ class FrontMapTest(unittest.TestCase):
     def test_a_page_is_named_by_its_label_and_not_by_the_number_of_its_main_results(self):
         """SECTION 108 · 3 MAIN RESULTS was the old name of Page 18A05.1."""
         data = site_map.map_data(site_map.read(ROOT / "latex"), "myst")
-        self.assertEqual({e["title"]: e["page"] for e in data["entries"]}["Categories, objects and morphisms"],
+        self.assertEqual({e["title"]: e["page"] for e in data["entries"]}["Categories, objects, and morphisms"],
                          "18A05.1")
         self.assertIn("const pageName = n => `Page ${entries.get(n).page}`;", WIDGET)
         self.assertNotRegex(WIDGET, r"SECTION|MAIN RESULT|Section \$\{|e\.mains\}")

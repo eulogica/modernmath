@@ -33,7 +33,7 @@ therefore every singleton is closed.
 :label: lem-continuous-pseudonorm
 
 A *pseudonorm* on a group $G$ is a function $v\colon G\to\mathbb{R}$
-with $v(e_G)=0$, $v(x^{-1})=v(x)$ and $v(xy)\leq v(x)+v(y)$ for all $x,y$; it
+with $v(e_G)=0$, $v(x^{-1})=v(x)$, and $v(xy)\leq v(x)+v(y)$ for all $x,y$; it
 takes non-negative values, and $d_v(x,y)=v(x^{-1}y)$ is a left-invariant
 pseudometric. Let $G$ be a topological
 group and $U_0\supseteq U_1\supseteq\cdots$ symmetric neighbourhoods of $e_G$
@@ -92,7 +92,7 @@ non-abelian groups.
 :::{prf:proposition} Hausdorff reflection
 :label: prop-hausdorff-reflection
 
-Let $G$ be a topological group, $N$ the closure of $\{e_G\}$ and
+Let $G$ be a topological group, $N$ the closure of $\{e_G\}$, and
 $q\colon G\to G/N$ the canonical projection. Then $N$ is a closed normal
 subgroup carrying the indiscrete topology, $G/N$ is Hausdorff, every open
 subset of $G$ is a union of cosets of $N$, so that the topology of $G$ is the
@@ -139,7 +139,7 @@ uncountably many infinite cyclic groups in {prf:ref}`ex-hausdorff-linear-topolog
 normal was found by A. H. Stone in 1948 (Theorem 3 of {cite}`StoneAH1948`; Problem 1.7.A of
 {cite}`ArhangelskiiTkachenko2008`).
 
-The text follows the book of Außenhofer, Dikranjan and Giordano Bruno
+The text follows the book of Außenhofer, Dikranjan, and Giordano Bruno
 {cite:p}`AussenhoferDikranjanGiordanoBruno2022`, from which the construction of
 {prf:ref}`lem-continuous-pseudonorm` is taken, and Chapter III of Bourbaki, where the Hausdorff
 reflection is called the Hausdorff group associated with $G$ (Chapter III, §2, no. 6 of

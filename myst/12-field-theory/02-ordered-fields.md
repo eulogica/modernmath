@@ -25,7 +25,7 @@ smaller than every positive real number: a polynomial
 $a_nX^n+\dots+a_kX^k$ with $a_k\neq0$ is positive if and only if $a_k>0$. This
 ordering is not Archimedean. Every ordering of $\mathbb{R}(X)$ is determined
 by the cut that $X$ makes in $\mathbb{R}$, and the orderings correspond to the
-cuts $a_-$, $a_+$ ($a\in\mathbb{R}$), $-\infty$ and $+\infty$; for the
+cuts $a_-$, $a_+$ ($a\in\mathbb{R}$), $-\infty$, and $+\infty$; for the
 ordering $a_-$, the sign of $f$ is its sign on a small interval
 $]a-\varepsilon,a[$.
 :::
@@ -43,7 +43,7 @@ The orderings of $\mathbb{R}(X)$ of {prf:ref}`ex-orderings-rx`, as the places wh
 :label: def-cone
 
 A *cone* of a field $F$ is a subset $P$ with $P+P\subseteq P$,
-$PP\subseteq P$ and $x^2\in P$ for every $x\in F$; it is *proper* if
+$PP\subseteq P$, and $x^2\in P$ for every $x\in F$; it is *proper* if
 $-1\notin P$. The set $\sum F^2$
 of sums of squares is a cone, contained in every cone.
 :::
@@ -141,12 +141,12 @@ elements that no ordering makes negative, which is the last statement of
 {cite:p}`Artin1927`.
 
 The theorem that a division ring can be ordered if and only if it is formally real is attributed
-by Fuchs to Artin and Schreier, to Pickert {cite:p}`Pickert1951` and to Szele
+by Fuchs to Artin and Schreier, to Pickert {cite:p}`Pickert1951`, and to Szele
 {cite:p}`Szele1952` (Chapter VII, Corollary 11 of {cite}`Fuchs1963`). B. H. Neumann studied
 ordered division rings in 1949 {cite:p}`Neumann1949b`. To Neumann and to Hahn Fuchs credits the
 first statement of {prf:ref}`thm-power-series-fields`, and to Hilbert the embedding of ordered
 groups into ordered division rings (Chapter VIII, Section 5 of {cite}`Fuchs1963`).
 
-The text follows the book of Bochnak, Coste and Roy {cite:p}`BochnakCosteRoy1998`, which
+The text follows the book of Bochnak, Coste, and Roy {cite:p}`BochnakCosteRoy1998`, which
 presents the theory of Artin and Schreier through cones, and for Archimedean fields and power
 series the book of Fuchs {cite:p}`Fuchs1963`, who uses the word field for a division ring.

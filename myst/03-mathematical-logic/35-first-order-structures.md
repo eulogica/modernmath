@@ -3,11 +3,11 @@
 
 A first-order language is a list of symbols for functions and relations, and a
 structure for the language is a set on which these symbols are interpreted. Groups,
-rings, ordered sets and graphs are structures for suitable languages, and the notions
-of homomorphism, substructure, generated substructure and quotient can be set up once
+rings, ordered sets, and graphs are structures for suitable languages, and the notions
+of homomorphism, substructure, generated substructure, and quotient can be set up once
 for all of them. This page defines languages and structures
 ({prf:ref}`def-first-order-language` and {prf:ref}`def-first-order-structure` and
-{prf:ref}`ex-first-order-structures`), homomorphisms, embeddings and isomorphisms
+{prf:ref}`ex-first-order-structures`), homomorphisms, embeddings, and isomorphisms
 ({prf:ref}`def-structure-homomorphism`,
 {prf:ref}`prop-structure-homomorphisms-basic`
 and {prf:ref}`prop-transport-of-structure`), also for the empty language
@@ -72,7 +72,7 @@ relation symbol $E$. A graph, given by a set $V$ of vertices and a symmetric irr
 adjacency relation on $V$, is an $L$-structure, with $E$ interpreted by adjacency. A
 partially ordered set is an $L$-structure, with $E$ interpreted by the order; one then
 writes $\leq$ for $E$. Groups are structures for the language with a binary function
-symbol for the product, a unary function symbol for the inverse and a constant for the
+symbol for the product, a unary function symbol for the inverse, and a constant for the
 identity; not every structure for this language is a group.
 
 Every nonempty set $M$ carries an $L$-structure for every language $L$: fix $m\in M$, let
@@ -87,7 +87,7 @@ Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures, and let
 $h\colon M\to N$ be a map between the underlying sets.
 
 1. The map $h$ is a *homomorphism* if, for every $n\in\mathbb{N}$, every
-   $n$-ary function symbol $f$, every $n$-ary relation symbol $R$ and every
+   $n$-ary function symbol $f$, every $n$-ary relation symbol $R$, and every
    $\bar a\in M^n$,
    $$
    h\bigl(f^M(\bar a)\bigr)=f^N\bigl(h(\bar a)\bigr)
@@ -106,7 +106,7 @@ $h\colon M\to N$ be a map between the underlying sets.
 :::{prf:proposition} Basic properties of homomorphisms
 :label: prop-structure-homomorphisms-basic
 
-Let $L$ be a first-order language and let $M$, $N$ and $P$ be $L$-structures.
+Let $L$ be a first-order language and let $M$, $N$, and $P$ be $L$-structures.
 
 1. The identity map of $M$ is an automorphism of $M$. If $g\colon M\to N$ and
    $h\colon N\to P$ are homomorphisms, so is $h\circ g$; if both are embeddings, so is
@@ -145,7 +145,7 @@ embedding is empty.
 :::{prf:proposition} Transport of structure
 :label: prop-transport-of-structure
 
-Let $L$ be a first-order language, $M$ an $L$-structure, $X$ a set and $e\colon M\to X$ a
+Let $L$ be a first-order language, $M$ an $L$-structure, $X$ a set, and $e\colon M\to X$ a
 bijection. The interpretations
 $$
 f^X(\bar x)=e\bigl(f^M(e^{-1}(\bar x))\bigr)
@@ -174,7 +174,7 @@ Let $L$ be the empty language and let $M$ and $N$ be sets, regarded as $L$-struc
 
 :::{prf:proof}
 Since $L$ has no symbols, every map $M\to N$ is a homomorphism, the embeddings are the
-injective maps and the isomorphisms are the bijections. An injection $M\to N$ exists if
+injective maps, and the isomorphisms are the bijections. An injection $M\to N$ exists if
 and only if $|M|\leq|N|$, and a bijection exists if and only if $|M|=|N|$.
 :::
 
@@ -183,7 +183,7 @@ and only if $|M|\leq|N|$, and a bijection exists if and only if $|M|=|N|$.
 
 Let $L$ be a first-order language and $M$ an $L$-structure. A subset $S\subseteq M$ is
 *closed* under the functions of $M$ if $f^M(\bar a)\in S$ for every
-$n\in\mathbb{N}$, every $n$-ary function symbol $f$ of $L$ and every $\bar a\in S^n$; in
+$n\in\mathbb{N}$, every $n$-ary function symbol $f$ of $L$, and every $\bar a\in S^n$; in
 particular $S$ contains $c^M$ for every constant $c$. A *substructure* of $M$ is a
 subset $S$ of $M$ that is closed under the functions of $M$, with the $L$-structure given
 by
@@ -244,7 +244,7 @@ only if it contains every $\langle A_i\rangle$. So
 $\langle\bigcup_iA_i\rangle$ is the least upper bound of the $\langle A_i\rangle$. For
 $A_i=S_i$ this is the second statement, since $\langle S_i\rangle=S_i$.
 
-(4) Let $S=\bigcup_iS_i$, let $f$ be an $n$-ary function symbol and
+(4) Let $S=\bigcup_iS_i$, let $f$ be an $n$-ary function symbol, and
 $\bar a=(a_1,\dots,a_n)\in S^n$. Choose $i_1,\dots,i_n\in I$ with $a_j\in S_{i_j}$. Since
 $I$ is nonempty and the family is directed, induction on $n$ gives $k\in I$ with
 $S_{i_1}\cup\dots\cup S_{i_n}\subseteq S_k$; for $n=0$ any $k\in I$ will do. So
@@ -265,7 +265,7 @@ $\langle A\rangle$, that is, $h(\langle A\rangle)\subseteq\langle h(A)\rangle$.
 :::{prf:proposition} Homomorphisms and substructures
 :label: prop-substructures-and-homomorphisms
 
-Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures and let
+Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures, and let
 $h\colon M\to N$ be a homomorphism.
 
 1. If $g\colon M\to N$ is a homomorphism, then $\{x\in M:g(x)=h(x)\}$ is a
@@ -281,7 +281,7 @@ $h\colon M\to N$ be a homomorphism.
 :::
 
 :::{prf:proof}
-(1) Let $E=\{x\in M:g(x)=h(x)\}$, let $f$ be an $n$-ary function symbol and
+(1) Let $E=\{x\in M:g(x)=h(x)\}$, let $f$ be an $n$-ary function symbol, and
 $\bar a\in E^n$. Since $g(\bar a)=h(\bar a)$,
 $g(f^M(\bar a))=f^N(g(\bar a))=f^N(h(\bar a))=h(f^M(\bar a))$, so $f^M(\bar a)\in E$. If
 $A\subseteq E$, then $\langle A\rangle\subseteq E$ by
@@ -303,7 +303,7 @@ By (2), applied twice, $h$ restricts to an embedding $S\to h(S)$, which is surje
 :::{prf:theorem} Generated substructures
 :label: thm-generated-substructure-cardinality
 
-Let $L$ be a first-order language, $M$ an $L$-structure and $A\subseteq M$. Let $F$ be
+Let $L$ be a first-order language, $M$ an $L$-structure, and $A\subseteq M$. Let $F$ be
 the set of function symbols of $L$. The substructure generated by $A$ satisfies
 $$
 |\langle A\rangle|\leq\max(|A|,|F|,\aleph_0)\leq\max(|A|,|L|,\aleph_0).
@@ -425,7 +425,7 @@ Let $\varphi\colon L\to L'$ be a language map and $M'$ an $L'$-structure. The
 set and with $f^M=\varphi(f)^{M'}$ and $R^M=\varphi(R)^{M'}$ for all symbols $f$ and $R$
 of $L$. If $L\subseteq L'$, it is written $M'|L$. An *expansion* of an $L$-structure
 $M$ along $\varphi$ is an $L'$-structure whose reduct along $\varphi$ is $M$. A map that
-is a homomorphism, an embedding or an isomorphism of $L'$-structures is one of their
+is a homomorphism, an embedding, or an isomorphism of $L'$-structures is one of their
 reducts, since every symbol of $L$ is interpreted in the reduct by the interpretation of
 a symbol of $L'$.
 
@@ -456,7 +456,7 @@ map $L(A)\to L'(A)$ that sends every constant $a\in A$ to itself.
 :::{prf:proposition} Expansions and parameters
 :label: prop-language-expansion-basic
 
-Let $L$ and $L'$ be first-order languages, $\varphi\colon L\to L'$ a language map and $M$
+Let $L$ and $L'$ be first-order languages, $\varphi\colon L\to L'$ a language map, and $M$
 an $L$-structure.
 
 1. If $\varphi$ is injective and $M$ is nonempty, then $M$ has an expansion along
@@ -467,7 +467,7 @@ an $L$-structure.
 1. Let $A\subseteq M$. The substructures of $M_A$ are the substructures of $M$ that
    contain $A$. For every $B\subseteq M$, the substructure of $M_A$ generated by $B$ is the
    substructure $\langle A\cup B\rangle$ of $M$ generated by $A\cup B$.
-1. Let $A\subseteq M$, let $N$ be an $L$-structure and $h\colon M\to N$ an embedding of
+1. Let $A\subseteq M$, let $N$ be an $L$-structure, and $h\colon M\to N$ an embedding of
    $L$-structures. The map $h$ is an embedding of $L(A)$-structures from $M_A$ to
    $(N,h|_A)$.
 :::
@@ -500,10 +500,10 @@ new relation symbols.
 :::{prf:definition} Congruence, quotient structure
 :label: def-structure-congruence
 
-Let $L$ be a first-order language, $M$ an $L$-structure and $\sim$ an equivalence relation
+Let $L$ be a first-order language, $M$ an $L$-structure, and $\sim$ an equivalence relation
 on $M$. For $\bar a,\bar b\in M^n$ write $\bar a\sim\bar b$ if $a_i\sim b_i$ for
 $1\leq i\leq n$. The relation $\sim$ is a *congruence* of $M$ if for every
-$n\in\mathbb{N}$, all $n$-ary symbols $f$ and $R$ of $L$ and all $\bar a,\bar b\in M^n$
+$n\in\mathbb{N}$, all $n$-ary symbols $f$ and $R$ of $L$, and all $\bar a,\bar b\in M^n$
 with $\bar a\sim\bar b$,
 $$
 f^M(\bar a)\sim f^M(\bar b)\qquad\text{and}\qquad
@@ -523,7 +523,7 @@ which do not depend on the choice of the representatives
 :::{prf:proposition} Quotient structures
 :label: prop-quotient-structure
 
-Let $L$ be a first-order language, $M$ an $L$-structure and $\sim$ a congruence of $M$.
+Let $L$ be a first-order language, $M$ an $L$-structure, and $\sim$ a congruence of $M$.
 The interpretations of the symbols of $L$ in the quotient structure $M/{\sim}$ are well
 defined. The quotient map $\pi\colon M\to M/{\sim}$, $\pi(a)=[a]$, is a surjective
 homomorphism, and $R^{M/{\sim}}(\pi(\bar a))$ holds if and only if $R^M(\bar a)$ holds,
@@ -574,8 +574,8 @@ first chapter of Tent and Ziegler (Lemma 1.1.7 and Corollary 1.2.7 of {cite}`Ten
 
 The statements on this page are formalised in Mathlib, in the files
 `Mathlib/ModelTheory/Basic.lean` and `Mathlib/ModelTheory/LanguageMap.lean` (by Aaron Anderson,
-Jesse Michael Han and Floris van Doorn), `Mathlib/ModelTheory/Substructures.lean` (by Aaron
+Jesse Michael Han, and Floris van Doorn), `Mathlib/ModelTheory/Substructures.lean` (by Aaron
 Anderson and Gabin Kolly), and `Mathlib/ModelTheory/Bundled.lean`,
-`Mathlib/ModelTheory/FinitelyGenerated.lean` and `Mathlib/ModelTheory/Quotients.lean` (by Aaron
+`Mathlib/ModelTheory/FinitelyGenerated.lean`, and `Mathlib/ModelTheory/Quotients.lean` (by Aaron
 Anderson). As the reference for `Basic.lean` Mathlib names the work of Han and van Doorn, who
 set up languages and structures in this way (Section 2 of {cite}`HanVanDoorn2019`).

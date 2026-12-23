@@ -14,7 +14,7 @@ automorphisms of C*-algebras.
 :label: rem-cstar-parametrisation
 
 There is a standard Borel structure on the space of separable
-C*-algebras, which provides a setting for the study of their isomorphism relation. Separable C*-algebras, operator spaces and operator systems can also be coded
+C*-algebras, which provides a setting for the study of their isomorphism relation. Separable C*-algebras, operator spaces, and operator systems can also be coded
 as *Polish structures*: separable complete metric spaces with closed
 relations, parametrised by the closed subsets of the Urysohn space.
 :::
@@ -75,7 +75,7 @@ can be proved through compact metrizable structures
 :label: rem-von-neumann-classification
 
 By the theory of turbulence, the
-separable von Neumann factors of each of the types II$_1$, II$_\infty$ and
+separable von Neumann factors of each of the types II$_1$, II$_\infty$, and
 III$_\lambda$, $0\leq\lambda\leq1$, are not classifiable by countable structures,
 and neither are the injective factors of type III$_0$. Isomorphism of II$_1$ factors is
 moreover Borel complete for countable structures, that is, isomorphism on every
@@ -125,7 +125,7 @@ complete for countable structures and is not a Borel set (Theorem 3 and abstract
 {cite:p}`SasykTornquist2010`. Moroz and Törnquist proved in 2021 that isomorphism is not Borel
 for the other types of {prf:ref}`rem-von-neumann-classification` (Theorem 1.4 of
 {cite}`MorozTornquist2021`). For irreducible representations of C*-algebras the result was
-obtained by Kerr, Li and Pichot {cite:p}`KerrLiPichot2010`, and independently by Farah
+obtained by Kerr, Li, and Pichot {cite:p}`KerrLiPichot2010`, and independently by Farah
 {cite:p}`Farah2012`.
 
 Elliott's classification of AF algebras {cite:p}`Elliott1976` is one by countable structures.
@@ -133,7 +133,7 @@ That it cannot be improved in this respect was proved by Camerlo and Gao in 2001
 application of their theorem on countable Boolean algebras: the commutative AF algebras are
 already Borel complete (Theorem 7 of {cite}`CamerloGao2001`), and the consequences in
 {prf:ref}`thm-af-borel-complete` are Corollary 8 of {cite}`CamerloGao2001`, Corollary 9 of
-{cite}`CamerloGao2001` and Theorem 10 of {cite}`CamerloGao2001`. Farah, Toms and Törnquist
+{cite}`CamerloGao2001`, and Theorem 10 of {cite}`CamerloGao2001`. Farah, Toms, and Törnquist
 showed that the invariants of $K$-theory can be computed in a Borel way
 {cite:p}`FarahTomsTornquist2013`, and began the study of Borel reducibility for separable
 C*-algebras in an article published in 2014. Its main result is the first part of
@@ -144,10 +144,10 @@ on bi-embeddability are Theorem 1.3 of {cite}`FarahTomsTornquist2014` and Theore
 {cite}`FarahTomsTornquist2014`. For Kirchberg's theorem see also {cite}`KirchbergPhillips2000`.
 
 The upper bound for all separable C*-algebras was found shortly afterwards by Elliott, Farah,
-Paulsen, Rosendal, Toms and Törnquist, whose article appeared in 2013 (Theorem 1.1 of
+Paulsen, Rosendal, Toms, and Törnquist, whose article appeared in 2013 (Theorem 1.1 of
 {cite}`ElliottEtAl2013`). Its Polish structures (Section 2 of {cite}`ElliottEtAl2013`) avoid the
 structure theory of nuclear algebras, and the part on operator spaces and operator systems
-answers in part a question of Effros (Section 1 of {cite}`ElliottEtAl2013`). Farah, Toms and
+answers in part a question of Effros (Section 1 of {cite}`ElliottEtAl2013`). Farah, Toms, and
 Törnquist had asked for the exact complexity of these relations. Sabok proved in 2016 that it is
 the greatest possible, already for simple AI algebras, by coding metric spaces in the affine
 structure of Choquet simplices {cite:p}`Sabok2016`. Rosendal and Zielinski gave in 2018 a
@@ -156,7 +156,7 @@ simpler proof through compact metrizable structures (Section 1 and abstract of
 
 Automorphisms were considered next. Lupini proved in 2014 the first part of
 {prf:ref}`thm-automorphisms-classification` (Theorem 1.1 of {cite}`Lupini2014`), and Kerr,
-Lupini and Phillips proved the second in 2015 {cite:p}`KerrLupiniPhillips2015`. The question
+Lupini, and Phillips proved the second in 2015 {cite:p}`KerrLupiniPhillips2015`. The question
 whether unitary equivalence can be classifiable by countable structures without being smooth,
 when the algebra has no unit, is taken up in [](#sec-spectral-ranks). The text follows the
 articles named here.

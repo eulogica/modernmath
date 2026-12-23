@@ -96,7 +96,7 @@ subsets of $\{0,1\}^{\mathfrak{c}}$.
 Ellis studied the universal minimal flows of discrete groups from 1960, as minimal subsets of
 the Stone–Čech compactification {cite:p}`Ellis1960, Ellis1969`. That they are not metrizable for
 infinite groups is credited to Ellis by Glasner and Gutman, who attribute the extension to
-locally compact groups that are not compact to Kechris, Pestov and Todorcevic
+locally compact groups that are not compact to Kechris, Pestov, and Todorcevic
 {cite:p}`GlasnerGutman2012`; it is proved in the second appendix of the paper of the latter
 {cite:p}`KPT2005`. The fact is also recalled in {cite}`GlasnerWeiss2003, GiordanoPestov2007`.
 
@@ -111,7 +111,7 @@ the description of the minimal subflows of $\beta\mathbb{Z}$ in {prf:ref}`ex-umf
 {cite:p}`BartosovaKwiatkowska2019`. {prf:ref}`cor-discrete-cohen`, for all countable groups, is
 stated by Balcar and Franek, who treat countable semigroups in the same theorem (Theorem 6.6 of
 {cite}`BalcarFranek1997`). That the cardinal $\kappa$ is the continuum was proved by Turek in
-1991 for countable abelian groups {cite:p}`Turek1991`, and by Glasner, Tsankov, Weiss and Zucker
+1991 for countable abelian groups {cite:p}`Turek1991`, and by Glasner, Tsankov, Weiss, and Zucker
 in 2021 for all countable infinite groups (Corollary 1.3 of {cite}`GTWZ2021`).
 
 In 1994 Turek gave a direct proof of a related theorem of Bandlow: a minimal flow of an

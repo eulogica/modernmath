@@ -73,7 +73,7 @@ ergodic pmp actions of $\Gamma$ on $(X,\mu)$.
    Borel complexity.
 1. For a nonamenable locally compact second countable unimodular group, the
    relations of conjugacy, orbit equivalence, stable orbit equivalence, von
-   Neumann equivalence and stable von Neumann equivalence of its free ergodic pmp
+   Neumann equivalence, and stable von Neumann equivalence of its free ergodic pmp
    actions are not Borel.
 
 The first statement combines the non-Borel part with the fact that
@@ -127,7 +127,7 @@ In lectures of 1956 Halmos asked when two measure-preserving transformations are
 {cite:p}`Halmos1956`. Kechris made the question precise in the book on the space of actions of a
 countable group {cite:p}`Kechris2010`: is conjugacy of the free ergodic actions a Borel set, or
 a complete analytic one? Hjorth had shown in 2001 that isomorphism of all transformations,
-ergodic or not, is not Borel {cite:p}`Hjorth2001`. Foreman, Rudolph and Weiss settled the
+ergodic or not, is not Borel {cite:p}`Hjorth2001`. Foreman, Rudolph, and Weiss settled the
 ergodic case in 2011 {cite:p}`ForemanRudolphWeiss2011`. Gerber and Kunde strengthened their
 theorem in a preprint of 2021, which proves the corresponding statement for Kakutani equivalence
 and is the source of {prf:ref}`rem-kakutani` {cite:p}`GerberKunde2021`. That relation goes back
@@ -151,7 +151,7 @@ relative property (T) {cite:p}`Tornquist2009`; Gardella and Lupini credit the ca
 groups that contain a nonamenable free group as a normal subgroup (Theorems 1.2 and 1.3 of
 {cite}`MorozTornquist2021`). Gardella and Lupini proved the results for all nonamenable groups,
 that is, part (2) of {prf:ref}`thm-conjugacy-not-borel` and
-{prf:ref}`thm-orbit-equivalence-not-borel` (Theorems A, B and G of {cite}`GardellaLupini2026`).
+{prf:ref}`thm-orbit-equivalence-not-borel` (Theorems A, B, and G of {cite}`GardellaLupini2026`).
 The conjecture on infinite amenable groups is theirs (Conjecture 1.2 of
 {cite}`GardellaLupini2026`). For conjugacy they reduce the isomorphism of countable abelian
 groups, which is complete analytic by a theorem of Downey and Montalbán

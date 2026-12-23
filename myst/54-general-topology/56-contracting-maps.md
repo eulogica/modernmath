@@ -54,7 +54,7 @@ estimate, and it implies the first one.
 :::{prf:corollary} Maps with a contracting iterate
 :label: cor-contracting-iterate
 
-Let $X$ be a nonempty complete metric space, $f\colon X\to X$ a map and $m\ge1$ a number such that $f^m$ is a contraction. The fixed point of $f^m$ is the only fixed point of $f$.
+Let $X$ be a nonempty complete metric space, $f\colon X\to X$ a map, and $m\ge1$ a number such that $f^m$ is a contraction. The fixed point of $f^m$ is the only fixed point of $f$.
 :::
 
 :::{prf:proof}
@@ -78,7 +78,7 @@ Let $X$ be a nonempty complete metric space and $0\le K<1$. For a contraction $f
 :::{prf:proposition} Invariant complete sets and extended metrics
 :label: prop-extended-fixed-point
 
-Let $d$ be an extended metric on a set $X$, let $A\subseteq X$ be a set and $f\colon X\to X$ a map with $f(A)\subseteq A$ and $d(f(x),f(y))\le K\,d(x,y)$ for all $x,y\in A$, where $0\le K<1$. Suppose that every Cauchy sequence in $A$ converges to a point of $A$. Let
+Let $d$ be an extended metric on a set $X$, let $A\subseteq X$ be a set, and $f\colon X\to X$ a map with $f(A)\subseteq A$ and $d(f(x),f(y))\le K\,d(x,y)$ for all $x,y\in A$, where $0\le K<1$. Suppose that every Cauchy sequence in $A$ converges to a point of $A$. Let
 $x\in A$ be a point with $d(x,f(x))<\infty$. Then there is exactly one fixed point $p\in A$ of $f$ with $d(x,p)<\infty$. The sequence $(f^n(x))$ converges to $p$, and $d(f^n(x),p)\le\frac{K^n}{1-K}\,d(x,f(x))$ for every $n\in\mathbb{N}$.
 
 In particular, if $X$ is a metric space, $A\subseteq X$ is a nonempty complete set with $f(A)\subseteq A$, and $f|_A$ is a contraction, then $f$ has exactly one fixed point in $A$.
@@ -97,7 +97,7 @@ $d(x,f(y))\le d(x,f(x))+K\,d(x,y)<\infty$. So $f(A_x)\subseteq A_x$, and we can 
    converge to $\sqrt2$.
 1. The space $X$ must be complete. The map $x\mapsto\frac x2$ from $(0,1]$ to itself is a contraction, and it has no fixed point.
 1. It is not enough that $d(f(x),f(y))<d(x,y)$ for all $x\ne y$. The map $f(x)=x+\frac1x$ from $[1,\infty)$ to itself satisfies $f(x)-f(y)=(x-y)\bigl(1-\frac{1}{xy}\bigr)$, and it has no fixed point.
-1. Let $X$ be a nonempty complete metric space, $T$ a topological space and $(f_t)_{t\in T}$ a family of contractions of $X$ with a common constant $K<1$ such that the map $t\mapsto f_t(x)$ is continuous for every $x\in X$. Then the fixed point $p_t$ of $f_t$ depends
+1. Let $X$ be a nonempty complete metric space, $T$ a topological space, and $(f_t)_{t\in T}$ a family of contractions of $X$ with a common constant $K<1$ such that the map $t\mapsto f_t(x)$ is continuous for every $x\in X$. Then the fixed point $p_t$ of $f_t$ depends
    continuously on $t$. For {prf:ref}`prop-fixed-point-dependence`(2) gives $d(p_t,p_s)\le\frac{1}{1-K}\,d(f_t(p_s),f_s(p_s))$, and the right-hand side tends to $0$ for $t\to s$.
 
 :::
@@ -117,8 +117,8 @@ Caccioppoli.
 Engelking gives the theorem for metric spaces as an exercise, with a reference to Banach
 (Exercise 4.3.J of {cite}`Engelking1989`), and Benyamini and Lindenstrauss prove it as Theorem
 3.2 of {cite}`BenyaminiLindenstrauss2000`. The estimates, the version for extended metrics in
-{prf:ref}`prop-extended-fixed-point` and the statement on iterates are arranged as in Mathlib.
+{prf:ref}`prop-extended-fixed-point`, and the statement on iterates are arranged as in Mathlib.
 
 % formalisation-note
 
-The statements are formalised in Mathlib, in the file `Contracting.lean` of the folder `Topology/MetricSpace`, by Rohan Mitta, Kevin Buzzard, Alistair Tucker, Johannes Hölzl and Yury Kudryashov. Mathlib states them for extended metrics, as in {prf:ref}`prop-extended-fixed-point`, and then for metric spaces.
+The statements are formalised in Mathlib, in the file `Contracting.lean` of the folder `Topology/MetricSpace`, by Rohan Mitta, Kevin Buzzard, Alistair Tucker, Johannes Hölzl, and Yury Kudryashov. Mathlib states them for extended metrics, as in {prf:ref}`prop-extended-fixed-point`, and then for metric spaces.

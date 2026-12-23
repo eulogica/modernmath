@@ -63,7 +63,7 @@ There is a universal abelian non-Archimedean Polish group, namely the product
 $A_\infty^{\mathbb{N}}$ of countably many copies of the universal countable
 abelian group $A_\infty=\bigl(\bigoplus_p\mathbb{Z}[p^\infty]^{(\mathbb{N})}\bigr)
 \oplus\mathbb{Q}^{(\mathbb{N})}$, where $p$ ranges over the primes,
-$\mathbb{Z}[p^\infty]$ is the quasicyclic $p$-group and $B^{(\mathbb{N})}$ is
+$\mathbb{Z}[p^\infty]$ is the quasicyclic $p$-group, and $B^{(\mathbb{N})}$ is
 the direct sum of countably many copies of $B$.
 There is also a surjectively universal abelian non-Archimedean Polish group.
 :::
@@ -77,7 +77,7 @@ consequence for linear metric spaces in {prf:ref}`thm-klee-abelian` is the answe
 question of Banach ((2.4) and (2.6) of {cite}`Klee1952`).
 
 Kechris asked in 1994 whether some Polish group has every Polish group as a quotient
-{cite:p}`Kechris1994`. Shakhmatov, Pelant and Watson proved in 1995 that this holds within the
+{cite:p}`Kechris1994`. Shakhmatov, Pelant, and Watson proved in 1995 that this holds within the
 class of abelian groups, also for complete metric groups of a given weight
 {cite:p}`ShakhmatovPelantWatson1995`. Shkarin constructed in 1999 an abelian group that contains
 every separable metrizable abelian group as a subgroup {cite:p}`Shkarin1999`. For the statement

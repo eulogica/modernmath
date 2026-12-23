@@ -8,7 +8,7 @@ coboundaries. This information is kept when the cohomology is regarded as a grou
 cover and measured by its phantom length ({prf:ref}`def-la-phantom-length`), a countable,
 possibly fractional, ordinal. This page compares three versions of this length for a locally
 compact Polish groupoid with compact unit space: with real coefficients, with bounded real
-coefficients and with coefficients in the circle. Passing from real to circle coefficients
+coefficients, and with coefficients in the circle. Passing from real to circle coefficients
 preserves the length exactly; the bounded real length differs from it only in three low pairs of
 values, two of which cannot occur when the source map is open, in particular for étale groupoids
 and so for the Weyl groupoids of Cartan pairs. For these, once the circle length is at least
@@ -731,7 +731,7 @@ This is {prf:ref}`prop-gcl-first-uniform-solecki-subgroups`.
 
 *Proof summary.* A bounded cocycle $c$ has the potential $h=(p+q)/2$, where
 $p$ and $q$ are the supremum and the infimum of $c$ on the range fibres: $h$ is
-universally measurable, $\|h\|_\infty\leq\|c\|_\infty/2$ and $c=h\circ r-h\circ s$.
+universally measurable, $\|h\|_\infty\leq\|c\|_\infty/2$, and $c=h\circ r-h\circ s$.
 Integrating $h$ against the measures that represent continuous functionals,
 the Hahn–Banach theorem places $c$ in the compact-open closure of the
 coboundaries of continuous functions of norm at most $\|c\|_\infty/2$. The
@@ -3091,7 +3091,7 @@ $$ (eq-gcl-groupoid-terminal-norm-estimate)
 :::
 
 :::{prf:proof}
-The disks $D_{\gamma,a}$ are closed, balanced and convex, and
+The disks $D_{\gamma,a}$ are closed, balanced, and convex, and
 $D_{\gamma,a}=aD_{\gamma,1}$. For every continuous seminorm $h$ of
 $E_\gamma$, continuity of $N\to E_\gamma$ gives a constant $C_h$ with
 $h(b)\leq C_h\|b\|_N$ on $N$. Taking closures and then gauges gives
@@ -3917,7 +3917,7 @@ Let $G$ be a locally compact Polish groupoid with compact unit space and open
 source map. If $H^1_{\mathrm b}(G;\mathbb{R})\neq0$, then neither
 $B^1(G;\mathbb{R})$ nor $B^1(G;\mathbb{T})$ is $\boldsymbol{\Sigma}^0_3$ in the
 corresponding cocycle group. In particular $\ell^1(G;\mathbb{R})\geq1$ and
-$\ell^1(G;\mathbb{T})\geq1$. No assumption of effectiveness, étaleness or a Haar
+$\ell^1(G;\mathbb{T})\geq1$. No assumption of effectiveness, étaleness, or a Haar
 system is needed.
 :::
 
@@ -4626,7 +4626,7 @@ values.
 :label: ex-la-gcl-rotation
 
 Let $\vartheta$ be irrational, let $T$ be the rotation of the circle $X=\mathbb{T}$ by
-$e^{2\pi i\vartheta}$ and let $G=X\rtimes_T\mathbb{Z}$. Then
+$e^{2\pi i\vartheta}$, and let $G=X\rtimes_T\mathbb{Z}$. Then
 $\ell^1_{\mathrm b}(G;\mathbb{R})=0$ and
 $\ell^1(G;\mathbb{R})=\ell^1(G;\mathbb{T})=\tfrac12$, which realizes the pair
 $(0,\tfrac12)$. Indeed $G$ is
@@ -4809,7 +4809,7 @@ compact because $D$ is unital. Being Hausdorff and topologically principal, it i
 effective ({prf:ref}`prop-effective-topologically-principal`). The
 groupoid assertions are {prf:ref}`thm-la-gcl-value-pairs`, and the
 operator-algebraic equalities follow from the comparison of cohomological,
-derivation and automorphism lengths
+derivation, and automorphism lengths
 together with {prf:ref}`thm-la-gcl-coefficients`.
 
 :::{prf:remark} Exactness of the additional initial test
@@ -4859,7 +4859,7 @@ $\beta+1$.
 :::
 
 :::{prf:proof}
-Put $K=G^{(0)}$, $I=C(K,\mathbb R)^G$ and $U=C(K,\mathbb R)/I$, a separable Banach
+Put $K=G^{(0)}$, $I=C(K,\mathbb R)^G$, and $U=C(K,\mathbb R)/I$, a separable Banach
 space with the quotient norm, and let $N=B^1(G;\mathbb R)$, a Banach space for the
 norm $\|\partial f\|_N=\operatorname{dist}(f,I)$ that gives its Polish topology.
 The coboundary map induces an isometric isomorphism $U\to N$.
@@ -4972,14 +4972,14 @@ studied in 1958 the cohomology of a space with values in a sheaf of groupoids
 {cite:p}`Westman1969`. Feldman and Moore applied such a theory in 1977 to measured equivalence
 relations and their von Neumann algebras {cite:p}`FeldmanMoore1977`, and Renault in 1980 to the
 C*-algebras of locally compact groupoids. For the general theory of groupoids see Chapter I,
-Sections 1 and 2 of {cite}`Renault1980`, Section 2.2 of {cite}`Paterson1999` and Chapter 8 of
+Sections 1 and 2 of {cite}`Renault1980`, Section 2.2 of {cite}`Paterson1999`, and Chapter 8 of
 {cite}`Sims2020`. Tu gave in 2006 a common framework (Propositions 6.2 and 7.1 of
 {cite}`Tu2006`) for the cohomology of étale groupoids with coefficients in sheaves, due to
 Haefliger {cite:p}`Haefliger1979`, and the cohomology of locally compact groups studied by Moore
 {cite:p}`Moore1976`. Tu also identified the group in degree two with a group of extensions and
 with the Brauer group (Proposition 5.6 of {cite}`Tu2006`; Corollary 5.9 of {cite}`Tu2006`).
 Crainic and Moerdijk constructed the sheaf homology of étale groupoids in 2000 (Section 3,
-Corollary 4.6 and Section 5 of {cite}`CrainicMoerdijk2000`). Matui developed the homology with
+Corollary 4.6, and Section 5 of {cite}`CrainicMoerdijk2000`). Matui developed the homology with
 constant coefficients in 2012 and studied it in examples from Cantor dynamics (Definition 3.1
 and Subsection 4.2 of {cite}`Matui2012`).
 
@@ -4995,7 +4995,7 @@ comparison for paracompact spaces and Eilenberg–MacLane spaces was published b
 Solecki constructed in 1999 the transfinite sequence of Polish subgroups that approximate a
 given Polish subgroup (Theorem 2.1 and Remark 2.2 of {cite}`Solecki1999`). For the topology of
 its terms see Theorem 2.1 and its proof of {cite}`Solecki1999`, and for the first term (Lemma
-2.3 of {cite}`Solecki1999`). Bergfalk, Lupini and Panagiotopoulos introduced groups with a
+2.3 of {cite}`Solecki1999`). Bergfalk, Lupini, and Panagiotopoulos introduced groups with a
 Polish cover, in order to keep the information that is lost in the quotients of homological
 algebra {cite:p}`BergfalkLupiniPanagiotopoulos2024a`. Lupini related the sequence of Solecki to
 the Borel classes of Polish subgroups (Theorem 6.1 of {cite}`LupiniJEMS2026`). An erratum
@@ -5037,7 +5037,7 @@ Holkar {cite:p}`Holkar2017`, the extension of cochains on a theorem of Michael o
 {cite:p}`Michael1953`, and the choice of disjoint blocks on a lemma of Rosenthal of 1970
 {cite:p}`Rosenthal1970`. The example of the irrational rotation uses the theorem of Gottschalk
 and Hedlund {cite:p}`GottschalkHedlund1955` and the form for groupoids due to Renault
-{cite:p}`Renault2012`. The theorem on scattered unit spaces uses a result of Lotz, Peck and
+{cite:p}`Renault2012`. The theorem on scattered unit spaces uses a result of Lotz, Peck, and
 Porta on subspaces of spaces of continuous functions {cite:p}`LotzPeckPorta1979`. For the
 Bockstein homomorphism see {cite}`Hatcher2002`, and for the facts on Borel sets and Polish
 groups (Theorems 9.10 and 15.1 of {cite}`Kechris1995`).

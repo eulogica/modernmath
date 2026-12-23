@@ -12,7 +12,7 @@ this holds in all $R_1$ spaces, with inseparable points in place of equal points
 
 Compact sets are those of {prf:ref}`def-compact-space`; no separation axiom is part of the
 definition. Hausdorff and $R_1$ spaces are in [](#sec-hausdorff-spaces), regular spaces
-in [](#sec-regular-spaces) and normal spaces in [](#sec-normal-spaces).
+in [](#sec-regular-spaces), and normal spaces in [](#sec-normal-spaces).
 
 :::{prf:proposition} Compact sets in $R_1$ spaces
 :label: prop-compact-sets-r1
@@ -135,13 +135,13 @@ By Urysohn's lemma, a compact Hausdorff space is therefore a Tychonoff space
 :::{prf:theorem} Maps from compact spaces to Hausdorff spaces
 :label: thm-compact-to-hausdorff
 
-Let $X$ be a compact space, $Y$ a Hausdorff space and $f\colon X\to Y$ a continuous map.
+Let $X$ be a compact space, $Y$ a Hausdorff space, and $f\colon X\to Y$ a continuous map.
 
 1. The map $f$ is closed, and $f^{-1}(B)$ is compact for every compact set $B\subseteq Y$.
 1. If $f$ is injective, it is a closed embedding; if $f$ is surjective, it is a quotient map; if
    $f$ is bijective, it is a homeomorphism.
 1. A Hausdorff topology on the set $X$ that is coarser than the topology of $X$ is equal to it.
-1. Let $Z$ be a topological space, $A\subseteq Z$ a set with compact closure and
+1. Let $Z$ be a topological space, $A\subseteq Z$ a set with compact closure, and
    $g\colon Z\to Y$ a map that is continuous on $\overline{A}$. Then
    $g(\overline{A})=\overline{g(A)}$.
 
@@ -153,7 +153,7 @@ and therefore closed ({prf:ref}`thm-compact-sets-hausdorff`). A compact set $B\s
 closed, so $f^{-1}(B)$ is a closed subset of the compact space $X$.
 
 (2) By (1) the map $f$ is continuous and closed, and the assertions are in
-{prf:ref}`prop-open-closed-embeddings`, {prf:ref}`prop-quotient-criteria`
+{prf:ref}`prop-open-closed-embeddings`, {prf:ref}`prop-quotient-criteria`,
 and {prf:ref}`prop-homeomorphism-criteria`.
 
 (3) The identity map from $X$ to the set $X$ with the coarser topology is continuous and bijective
@@ -169,7 +169,7 @@ contains $g(A)$, so it contains $\overline{g(A)}$.
 :::{prf:proposition} Decomposition of compact sets
 :label: prop-compact-decomposition
 
-Let $X$ be an $R_1$ space, $K\subseteq X$ a compact set and $U_1,\dots,U_n$ open subsets of $X$ with
+Let $X$ be an $R_1$ space, $K\subseteq X$ a compact set, and $U_1,\dots,U_n$ open subsets of $X$ with
 $K\subseteq U_1\cup\dots\cup U_n$. Then there are compact sets $K_1,\dots,K_n$ with
 $K_i\subseteq U_i$ for every $i$ and $K=K_1\cup\dots\cup K_n$.
 :::
@@ -187,7 +187,7 @@ compact, $K_1\subseteq U_1$ and $K_2\subseteq U_2$, and $K_1\cup K_2=K\setminus(
 :::{prf:proposition} Maps injective near a compact set
 :label: prop-injective-near-compact
 
-Let $X$ be a topological space, $Y$ a Hausdorff space, $K\subseteq X$ a compact set and
+Let $X$ be a topological space, $Y$ a Hausdorff space, $K\subseteq X$ a compact set, and
 $f\colon X\to Y$ a map that is continuous at every point of $K$. If $f$ is injective on $K$, and
 every point of $K$ has a neighbourhood on which $f$ is injective, then $f$ is injective on some
 neighbourhood of $K$.
@@ -240,15 +240,15 @@ into closed sets, and also shows that the first assertion fails for spaces that 
 Hausdorff.
 
 The text follows Bourbaki (Chapter I, §9 of {cite}`Bourbaki1989`), Engelking (Section 3.1 of
-{cite}`Engelking1989`) and Kelley (Chapter 5 of {cite}`Kelley1975`). In the first two, compact
+{cite}`Engelking1989`), and Kelley (Chapter 5 of {cite}`Kelley1975`). In the first two, compact
 spaces are Hausdorff spaces by definition. The extension of these results to $R_1$ spaces
 replaces equal points by inseparable ones; for the axiom $R_1$ see [](#sec-hausdorff-spaces).
 
 % formalisation-note
 
 The statements on $R_1$ spaces are as in Mathlib. The statements are formalised in Mathlib, in
-the files `Topology/Separation/Basic.lean`, `Topology/Separation/Hausdorff.lean` and
+the files `Topology/Separation/Basic.lean`, `Topology/Separation/Hausdorff.lean`, and
 `Topology/Separation/Regular.lean`, by Johannes Hölzl and Mario Carneiro,
-`Topology/DenseEmbedding.lean`, by Johannes Hölzl, Mario Carneiro and Patrick Massot, and
+`Topology/DenseEmbedding.lean`, by Johannes Hölzl, Mario Carneiro, and Patrick Massot, and
 `Topology/Homeomorph/Lemmas.lean`, by Johannes Hölzl, Patrick Massot, Sébastien Gouëzel,
-Zhouhang Zhou and Reid Barton.
+Zhouhang Zhou, and Reid Barton.

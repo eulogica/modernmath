@@ -116,7 +116,7 @@ Polish $S_\infty$-space $Y$, and the theorem that $E_1$ is not reducible to an o
 
 Glimm in 1961 {cite:p}`Glimm1961Transformation` and Effros in 1965 {cite:p}`Effros1965`
 determined when the orbit space of an action has a well-behaved Borel structure, and Harrington,
-Kechris and Louveau extended their dichotomy to all Borel equivalence relations in 1990
+Kechris, and Louveau extended their dichotomy to all Borel equivalence relations in 1990
 {cite:p}`HKL1990`. Hjorth remarks that the results on invariant maps in
 {prf:ref}`thm-invariant-maps-constant` and {prf:ref}`lem-dense-orbits-gdelta` are implicit in
 classical papers, such as that of Glimm, and appeared independently in several places (Section

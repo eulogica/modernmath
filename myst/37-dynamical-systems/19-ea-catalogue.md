@@ -17,7 +17,7 @@ such a space, and so
 every topological group embeds into an extremely amenable group.
 :::
 
-:::{prf:theorem} Automorphism groups, isometry groups, full groups and unitary groups
+:::{prf:theorem} Automorphism groups, isometry groups, full groups, and unitary groups
 :label: thm-giordano-pestov
 
 1. The group of measure-preserving automorphisms of a standard Lebesgue
@@ -156,7 +156,7 @@ The next lemma collects two standard facts.
 Let $(S,d)$ be a metric space.
 
 1. If $S$ is separable, $\mu,\eta$ are Borel probability measures on $S$ with
-   finite first moment and $F\colon S\to\mathbb{R}$ is bounded and
+   finite first moment, and $F\colon S\to\mathbb{R}$ is bounded and
    $L$-Lipschitz, then $|\int F\,d\mu-\int F\,d\eta|\leq L\,W_{1,d}(\mu,\eta)$.
 2. If $\mathcal{F}$ is a uniformly bounded and uniformly equicontinuous
    family of real functions on $S$, then for every $\varepsilon>0$ there is
@@ -246,7 +246,7 @@ $\operatorname{Var}(F(Z))=\mathbb{E}|M_n-M_0|^2=\sum_i\mathbb{E}|M_i-M_{i-1}|^2\
 :::{prf:definition}
 :label: def-wlp-cubes
 
-Let $0<p<1$, $k\geq1$, $n_k=2^k$ and $R>0$. The *cube measure*
+Let $0<p<1$, $k\geq1$, $n_k=2^k$, and $R>0$. The *cube measure*
 $\mu_{k,R}$ is the distribution on $G_p$ of
 $X_{k,R}=\sum_{i=1}^{n_k}\xi_i\mathbf{1}_{I_{k,i}}$, where
 $\xi_1,\ldots,\xi_{n_k}$ are independent and uniform on $[0,R)$. For
@@ -264,7 +264,7 @@ first moment.
 :::{prf:proposition}
 :label: prop-wlp-cube-variance
 
-Let $0<p<1$, $k\geq1$ and $R>0$. For every bounded $L$-Lipschitz
+Let $0<p<1$, $k\geq1$, and $R>0$. For every bounded $L$-Lipschitz
 $F\colon(G_p,d_p)\to\mathbb{R}$,
 $\operatorname{Var}_{\mu_{k,R}}(F)\leq L^2R^{2p}/2^k$.
 :::
@@ -279,7 +279,7 @@ $\operatorname{Var}\leq n_k(LR^p/n_k)^2=L^2R^{2p}/n_k$.
 :::{prf:proposition} The modular coupling
 :label: prop-wlp-coupling
 
-Let $0<p<1$, $k\geq1$, $h\in\mathcal{D}_k$ and $R>\|h\|_\infty$, and write
+Let $0<p<1$, $k\geq1$, $h\in\mathcal{D}_k$, and $R>\|h\|_\infty$, and write
 $T_g(x)=x+g$. Then
 $W_{1,d_p}((T_h)_*\mu_{k,R},\mu_{k,R})\leq R^{p-1}\|h\|_1$, and
 $W_{1,d_p}((T_g)_*\mu_{k,R},\mu_{k,R})\leq d_p(g,h)+R^{p-1}\|h\|_1$ for every
@@ -324,7 +324,7 @@ Put $a_k=R_k^{2p}/2^k$, so that every bounded $1$-Lipschitz function has
 variance at most $a_k$ under $\mu_k$ ({prf:ref}`prop-wlp-cube-variance`).
 Let $A_k$ be Borel sets with $\liminf_k\mu_k(A_k)>0$; choose $b>0$ with
 $\mu_k(A_k)\geq b$ for all large $k$, and fix $\varepsilon>0$. The function
-$F_k(x)=\min\{\varepsilon,d_p(x,A_k)\}$ is bounded, $1$-Lipschitz and zero on
+$F_k(x)=\min\{\varepsilon,d_p(x,A_k)\}$ is bounded, $1$-Lipschitz, and zero on
 $A_k$, so with $m_k=\int F_k\,d\mu_k$,
 
 $$
@@ -358,7 +358,7 @@ This agrees with the use of the term in [](#sec-st-dynamics).
 :label: lem-wlp-orbit-functions
 
 Let $A$ be an abelian metrizable topological group with a compatible
-translation-invariant metric $d$, let $K$ be an $A$-flow and let
+translation-invariant metric $d$, let $K$ be an $A$-flow, and let
 $\varphi\colon K\to\mathbb{R}$ be continuous. Then the functions
 $F_x(a)=\varphi(a\cdot x)$, for $x\in K$, form a uniformly bounded and
 uniformly equicontinuous family on $(A,d)$.
@@ -432,7 +432,7 @@ $$
 
 The set where the continuous function $|\varphi(g\cdot y)-\varphi(y)|$ is
 positive is open and $\nu$-null, hence disjoint from the support of $\nu$. So
-$\varphi(g\cdot y)=\varphi(y)$ for all $y$ in the support, all $g\in A$ and all
+$\varphi(g\cdot y)=\varphi(y)$ for all $y$ in the support, all $g\in A$, and all
 continuous $\varphi$; as continuous functions separate the points of $K$, the
 support consists of $A$-fixed points.
 :::
@@ -754,7 +754,7 @@ $2^{\mathbb{N}}$.
 By Brouwer's theorem, every nonempty compact
 metrizable zero-dimensional space without isolated points is homeomorphic to
 $2^{\mathbb{N}}$. The space $\{0,1\}^{\mathbb{N}\times\mathbb{N}}$ is compact,
-metrizable and zero-dimensional, and these properties pass to its closed subspace
+metrizable, and zero-dimensional, and these properties pass to its closed subspace
 $\mathrm{LO}(\mathbb{N})$ ({prf:ref}`def-lo`), which is nonempty since it
 contains the usual order. A basic neighbourhood of an order ${<}$ in
 $\mathrm{LO}(\mathbb{N})$ consists of the linear orders that agree with ${<}$ on
@@ -769,7 +769,7 @@ no isolated points.
 :::{prf:corollary}
 :label: cor-wlp-product-permutation
 
-Let $0<p<1$, give $G_p^{\mathbb{N}}$ the product topology and let $S_\infty$
+Let $0<p<1$, give $G_p^{\mathbb{N}}$ the product topology, and let $S_\infty$
 permute the coordinates. Then $M(G_p^{\mathbb{N}}\rtimes S_\infty)$, with
 $G_p^{\mathbb{N}}\rtimes S_\infty$ as in {prf:ref}`lem-wlp-semidirect`, is
 $\mathrm{LO}(\mathbb{N})$, with $(v,\sigma)$ acting as $\sigma$.
@@ -1200,14 +1200,14 @@ Glasner's proof appeared in 1998 {cite:p}`Glasner1998, Pestov2006`.
 conjectured it for the Urysohn space {cite:p}`Pestov2002`. The embedding of topological groups
 into isometry groups of generalised Urysohn spaces is due to Uspenskij {cite:p}`Uspenskij2008`,
 who had treated the groups with a countable base in 1990 {cite:p}`Uspenskij1990`. A second proof
-for the Urysohn space, by Kechris, Pestov and Todorcevic {cite:p}`KPT2005`, uses the theorem of
+for the Urysohn space, by Kechris, Pestov, and Todorcevic {cite:p}`KPT2005`, uses the theorem of
 Nešetřil that finite ordered metric spaces have the Ramsey property {cite:p}`Nesetril2007`.
 {prf:ref}`thm-giordano-pestov` is due to Giordano and Pestov {cite:p}`GiordanoPestov2007`, who
 had announced some of their results in 2002 {cite:p}`GiordanoPestov2002`. Its last part
 strengthens a result of de la Harpe, by which an approximately finite-dimensional von Neumann
 algebra is recognised from the amenability of its unitary group.
 
-Whirly actions of Polish groups on measure spaces were studied in 2005 by Glasner, Tsirelson and
+Whirly actions of Polish groups on measure spaces were studied in 2005 by Glasner, Tsirelson, and
 Weiss, who showed that every invariant probability measure on a flow of a Polish Lévy group is
 supported on fixed points {cite:p}`GlasnerTsirelsonWeiss2005`. Pestov called a Polish group
 whirly amenable when it is amenable and has this property, and derived it from nets of measures
@@ -1227,12 +1227,12 @@ question to this dissertation and answers it (Question 1.1 of {cite}`LupiniLp202
 of [](#sec-wlp) are from this preprint, with its proofs, also for the standard facts in
 {prf:ref}`lem-wlp-lipschitz` and {prf:ref}`lem-wlp-bounded-differences`. Its version of
 {prf:ref}`lem-wlp-uniform-transfer` does not assume that the group is separable. The method of
-{prf:ref}`rem-wlp-coprecompact` was used by Ben Yaacov, Melleray and Tsankov {cite:p}`BYMT2017`.
+{prf:ref}`rem-wlp-coprecompact` was used by Ben Yaacov, Melleray, and Tsankov {cite:p}`BYMT2017`.
 The characterisation of the Cantor space in {prf:ref}`prop-wlp-lo-cantor` is Brouwer's, and is
 taken from the book of Kechris {cite:p}`Kechris1995`.
 
 Gromov and Milman had obtained the Lévy property for the groups $\operatorname{SU}(n)$ with the
 Hilbert–Schmidt metric {cite:p}`GromovMilman1983`. {prf:ref}`thm-lupini-trace-class`, for the
-trace norm, and the rest of [](#sec-ind-trace-ea) are due to Codenotti, Geiß and Lupini. They
+trace norm, and the rest of [](#sec-ind-trace-ea) are due to Codenotti, Geiß, and Lupini. They
 are from a preprint of 2026, which has not been refereed {cite:p}`LupiniInductive2026`; its
 version of 13 September 2026 lists Codenotti and Lupini as its authors.

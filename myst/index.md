@@ -1,5 +1,5 @@
 ---
-description: A living encyclopaedia of modern mathematics, with linked definitions, theorems, proofs and a subject index based on the Mathematics Subject Classification.
+description: A living encyclopaedia of modern mathematics, with linked definitions, theorems, proofs, and a subject index based on the Mathematics Subject Classification.
 thumbnail: ../images/modernmath/art/social-card.jpg
 # The map of the areas runs into the right margin (tools/site_map.py).
 site:
@@ -33,14 +33,14 @@ site:
 Some pages and subjects to begin with:
 
 - groups and symmetry: [automorphism groups of countable structures](#sec-automorphism-groups),
-  [topological groups](#sec-topological-groups) and [profinite groups](#sec-profinite);
+  [topological groups](#sec-topological-groups), and [profinite groups](#sec-profinite);
 - representations: [unitary groups and their representations](#sec-unitary-duals) and
   [group rings and Maschke's theorem](#sec-maschke);
 - operator algebras: [C\*-algebras](#sec-cstar-algebras),
-  [von Neumann algebras](#sec-von-neumann) and
+  [von Neumann algebras](#sec-von-neumann), and
   [a guide to operator algebras](https://modernmath.com/msc/46Lxx/);
 - descriptive set theory: [standard Borel spaces](#sec-standard-borel),
-  [Borel reducibility](#sec-borel-reducibility) and
+  [Borel reducibility](#sec-borel-reducibility), and
   [a guide to descriptive set theory](https://modernmath.com/msc/03E15/).
 
 ## Views of ModernMath
@@ -59,7 +59,7 @@ definitions it rests on. ModernMath is meant to grow: pages are added and
 revised over time, and pages in further areas are in preparation.
 
 The [guide to ModernMath](guide.md) explains how to read the pages, their
-flags and the graphs, and describes each area.
+flags, and the graphs, and describes each area.
 
 % map-of-the-encyclopaedia
 
@@ -72,7 +72,7 @@ hold pages so far; they are listed above, under "Browse by subject", and
 the [guide](guide.md) describes them.
 Each page of ModernMath is placed under the subject of its primary MSC2020
 code, which begins its label, as in Page 18A05.1; its other codes are cross-references.
-Every area, sub-area and subject can be opened too, and lists all its children, and each
+Every area, sub-area, and subject can be opened too, and lists all its children, and each
 page shows, under its title, the path to it from the root.
 MSC2020 also points from one class to others ("see also", "see mainly", "for
 …, see"): added to the tree as edges, these cross-references make the

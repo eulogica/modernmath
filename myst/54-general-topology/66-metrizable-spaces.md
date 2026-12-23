@@ -22,7 +22,7 @@ Let $X$ be a topological space.
    compatible pseudometric on $X$ is a metric. In particular metrizable spaces are Hausdorff
    spaces.
 1. $X$ is pseudometrizable if and only if its separation quotient is metrizable.
-1. If $X$ is pseudometrizable, it is first countable, regular, perfectly normal and paracompact.
+1. If $X$ is pseudometrizable, it is first countable, regular, perfectly normal, and paracompact.
 1. If $X$ is pseudometrizable, a subset of $X$ is compact if and only if it is sequentially
    compact. In particular $X$ is a compact space if and only if every sequence in $X$ has a
    convergent subsequence.
@@ -35,7 +35,7 @@ Let $X$ be a topological space.
 (2) If $d$ is a compatible pseudometric on $X$, the separation quotient $X_0$ has a compatible metric by {prf:ref}`prop-metric-identification`. Conversely the canonical map $X\to X_0$ is inducing ({prf:ref}`thm-separation-quotient`(1)), and so a compatible metric on $X_0$ gives a
 compatible pseudometric on $X$ ({prf:ref}`prop-induced-pseudometric`(2)).
 
-(3) The space is first countable by {prf:ref}`prop-metric-balls`(2), perfectly normal by {prf:ref}`thm-metric-perfectly-normal`(1) and paracompact by {prf:ref}`thm-stone-paracompact`. It is regular, because the closed balls about a point are closed neighbourhoods that form a fundamental system of
+(3) The space is first countable by {prf:ref}`prop-metric-balls`(2), perfectly normal by {prf:ref}`thm-metric-perfectly-normal`(1), and paracompact by {prf:ref}`thm-stone-paracompact`. It is regular, because the closed balls about a point are closed neighbourhoods that form a fundamental system of
 neighbourhoods ({prf:ref}`prop-metric-balls`(2) and (3)).
 
 (4) is contained in {prf:ref}`thm-compact-metric-spaces`.
@@ -86,7 +86,7 @@ over all $n\ge1$ and all finite sequences $x_0,\dots,x_n$ in $X$ with $x_0=x$ an
 (1) The sequence $x,y$ gives $d(x,y)\le r(x,y)$, and so $d(x,x)=0$. A sequence from $x$ to $y$, read backwards, is a sequence from $y$ to $x$ with the same sum. A sequence from $x$ to $y$ and one from $y$ to $z$ give together a sequence from $x$ to $z$, whose sum is the sum of the two sums. So $d$ is symmetric and
 the triangle inequality holds.
 
-(2) Let $x_0,\dots,x_n$ be a finite sequence in $X$ with $n\ge1$, put $a_i=r(x_i,x_{i+1})$ and $S=a_0+\dots+a_{n-1}$. We show that $r(x_0,x_n)\le2S$ by induction on $n$. This is clear for $n=1$. Let $n\ge2$, and let $m$ be the largest number in $\{0,\dots,n-1\}$ with $a_0+\dots+a_{m-1}\le\frac12S$. The number
+(2) Let $x_0,\dots,x_n$ be a finite sequence in $X$ with $n\ge1$, put $a_i=r(x_i,x_{i+1})$, and $S=a_0+\dots+a_{n-1}$. We show that $r(x_0,x_n)\le2S$ by induction on $n$. This is clear for $n=1$. Let $n\ge2$, and let $m$ be the largest number in $\{0,\dots,n-1\}$ with $a_0+\dots+a_{m-1}\le\frac12S$. The number
 $m=0$ has this property, because the empty sum is $0$. If $m<n-1$, then $a_0+\dots+a_m>\frac12S$, and hence $a_{m+1}+\dots+a_{n-1}<\frac12S$. If $m=n-1$, the last sum is empty. By the induction hypothesis $r(x_0,x_m)\le S$ and $r(x_{m+1},x_n)\le S$; if $m=0$, or if $m=n-1$, one of the two numbers is $0$. Moreover
 $r(x_m,x_{m+1})=a_m\le S$. The assumption gives $r(x_0,x_n)\le2S$.
 :::
@@ -113,7 +113,7 @@ U_n\circ U_n\circ U_n\subseteq U_{n-1}\qquad\text{and}\qquad U_n\subseteq V_n
 $$
 for all $n\ge1$. As every $U_n$ contains the diagonal, $U_n\subseteq U_{n-1}$. For $x,y\in X$ let $r(x,y)$ be the infimum of the numbers $2^{-n}$ with $(x,y)\in U_n$. Then $r(x,y)\le2^{-n}$ if and only if $(x,y)\in U_n$. The map $r$ is symmetric, and $r(x,x)=0$.
 
-Let $w,x,y,z\in X$ and let $t$ be the maximum of $r(w,x)$, $r(x,y)$ and $r(y,z)$. If $t=2^{-n}$ with $n\ge1$, the three pairs lie in $U_n$. So $(w,z)\in U_{n-1}$ and $r(w,z)\le2t$. If $t=0$, the same argument for all $n$ gives $r(w,z)=0$. If $t=1$, then $r(w,z)\le1\le2t$. By {prf:ref}`lem-chain-pseudometric` there is a
+Let $w,x,y,z\in X$ and let $t$ be the maximum of $r(w,x)$, $r(x,y)$, and $r(y,z)$. If $t=2^{-n}$ with $n\ge1$, the three pairs lie in $U_n$. So $(w,z)\in U_{n-1}$ and $r(w,z)\le2t$. If $t=0$, the same argument for all $n$ gives $r(w,z)=0$. If $t=1$, then $r(w,z)\le1\le2t$. By {prf:ref}`lem-chain-pseudometric` there is a
 pseudometric $d$ on $X$ with $\frac12r\le d\le r$. Hence
 $$
 \{d<2^{-n-1}\}\subseteq U_n\subseteq\{d\le2^{-n}\}
@@ -269,4 +269,4 @@ paper of Sorgenfrey of 1947 ({cite}`Sorgenfrey1947`; p. 23 of {cite}`Engelking19
 
 % formalisation-note
 
-Most of the statements are formalised in Mathlib, in the files `Basic.lean`, `Uniformity.lean` and `Urysohn.lean` of the folder `Topology/Metrizable`, by Yury Kudryashov, and `Topology/Sequences.lean`, by Jan-David Salchow, Patrick Massot and Yury Kudryashov. Of {prf:ref}`thm-compact-metrizable` Mathlib has one implication, in `Topology/MetricSpace/PiNat.lean`, by Sébastien Gouëzel.
+Most of the statements are formalised in Mathlib, in the files `Basic.lean`, `Uniformity.lean`, and `Urysohn.lean` of the folder `Topology/Metrizable`, by Yury Kudryashov, and `Topology/Sequences.lean`, by Jan-David Salchow, Patrick Massot, and Yury Kudryashov. Of {prf:ref}`thm-compact-metrizable` Mathlib has one implication, in `Topology/MetricSpace/PiNat.lean`, by Sébastien Gouëzel.

@@ -68,7 +68,7 @@ surfaces (compare {prf:ref}`thm-riemann-countable-invariants`).
 
 % history
 
-Becker, Henson and Rubel studied the conformal invariants of plane domains with the means of
+Becker, Henson, and Rubel studied the conformal invariants of plane domains with the means of
 logic in 1980 {cite:p}`BeckerHensonRubel1980`. They proved that no reasonable assignment of
 single points classifies the domains, which is {prf:ref}`thm-brh-domains`, and asked whether it
 is consistent with the axioms of set theory that countable sets of complex numbers, assigned to
@@ -83,7 +83,7 @@ compare the result with the theorem of Halmos and von Neumann of 1942
 {cite:p}`HalmosVonNeumann1942`, in which the countable set of eigenvalues classifies the ergodic
 transformations with discrete spectrum. The exact complexity in {prf:ref}`thm-riemann-universal`
 comes from the same paper. The conjugacy of discrete subgroups of $PSL_2(\mathbb{R})$ had been
-considered by Becker, Henson and Rubel as well, whose argument shows that it is not smooth
+considered by Becker, Henson, and Rubel as well, whose argument shows that it is not smooth
 (Section 5.D of {cite}`HjorthKechris2000`).
 
 For complex manifolds of dimension two or more Hjorth and Kechris gave the negative answer of

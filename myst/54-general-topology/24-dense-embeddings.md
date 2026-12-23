@@ -24,7 +24,7 @@ inducing and injective.
 :::{prf:proposition} Dense embeddings
 :label: prop-dense-embeddings
 
-Let $X$, $Y$, $Z$ and $W$ be topological spaces and $f\colon X\to Y$ a map.
+Let $X$, $Y$, $Z$, and $W$ be topological spaces and $f\colon X\to Y$ a map.
 
 1. The inclusion of a dense subspace of $X$ in $X$ is a dense embedding; in particular
    the identity of $X$ is a dense embedding.
@@ -71,7 +71,7 @@ is dense in the subspace $\overline{f(A)}$ by {prf:ref}`prop-subspace-closure`.
 :::{prf:proposition} Dense inducing maps and neighbourhoods
 :label: prop-dense-inducing-neighbourhoods
 
-Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a dense inducing map and $x\in X$.
+Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a dense inducing map, and $x\in X$.
 
 1. If $V$ is a neighbourhood of $x$, then $\overline{f(V)}$ is a neighbourhood of $f(x)$.
 1. If $Y$ is regular and $\mathcal{B}$ is a fundamental system of neighbourhoods of $x$,
@@ -96,7 +96,7 @@ $f(x)$ by (1).
 :::{prf:proposition} Closed conditions on a dense set
 :label: prop-closed-conditions-dense
 
-Let $S$ be a set, $Y$ a topological space and $f\colon S\to Y$ a map whose image is dense in
+Let $S$ be a set, $Y$ a topological space, and $f\colon S\to Y$ a map whose image is dense in
 $Y$.
 
 1. If $C\subseteq Y$ is closed and $f(s)\in C$ for every $s\in S$, then $C=Y$.
@@ -121,7 +121,7 @@ $(s_1,\dots,s_n)\mapsto(f(s_1),\dots,f(s_n))$ from $S^n$ to $Y^n$.
 :::{prf:definition} Limit relative to a set
 :label: def-relative-limit
 
-Let $X$ and $Y$ be topological spaces, $A\subseteq B\subseteq X$, $f\colon B\to Y$ a map and
+Let $X$ and $Y$ be topological spaces, $A\subseteq B\subseteq X$, $f\colon B\to Y$ a map, and
 $x\in X$. A point $y\in Y$ is a *limit of $f$ at $x$ relative to* $A$ if for every
 neighbourhood $W$ of $y$ there is a neighbourhood $V$ of $x$ with $f(V\cap A)\subseteq W$.
 This says that the restriction $f|_A\colon A\to Y$ has limit $y$ along the filter on $A$ that
@@ -131,7 +131,7 @@ consists of the sets $V\cap A$ with $V\in\mathcal{N}(x)$.
 :::{prf:theorem} Extension by continuity
 :label: thm-extension-by-continuity
 
-Let $X$ and $Y$ be topological spaces, $A\subseteq X$ and $f\colon A\to Y$ a map.
+Let $X$ and $Y$ be topological spaces, $A\subseteq X$, and $f\colon A\to Y$ a map.
 
 1. Let $Y$ be regular and $B\subseteq\overline{A}$, and let $f$ have a limit at $x$ relative
    to $A$ for every $x\in B$. Then there is a continuous map $g\colon B\to Y$ on the subspace $B$
@@ -171,7 +171,7 @@ $Y\setminus\{f(x)\}$ is open ({prf:ref}`thm-t1-criteria`), it follows that $g(x)
 :label: cor-extension-dense-inducing
 
 Let $X$ and $Y$ be topological spaces, $i\colon X\to Y$ a dense inducing map, $Z$ a $T_3$
-space and $f\colon X\to Z$ a map. There is a continuous map $g\colon Y\to Z$ with
+space, and $f\colon X\to Z$ a map. There is a continuous map $g\colon Y\to Z$ with
 $g\circ i=f$ if and only if for every $y\in Y$ there is $z\in Z$ such that every
 neighbourhood of $z$ contains $f(i^{-1}(V))$ for some neighbourhood $V$ of $y$. This map $g$
 is then unique, and $g(y)=z$ for every such pair $(y,z)$.
@@ -217,5 +217,5 @@ Hausdorff.
 % formalisation-note
 
 The statements are formalised in Mathlib, in the files
-`Topology/DenseEmbedding.lean`, by Johannes Hölzl, Mario Carneiro and Patrick
+`Topology/DenseEmbedding.lean`, by Johannes Hölzl, Mario Carneiro, and Patrick
 Massot, and `Topology/ExtendFrom.lean`, by Patrick Massot and Anatole Dedecker.

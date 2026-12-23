@@ -29,14 +29,14 @@ Let $X$ be a topological space.
 1. The space $X$ is normal if and only if, for all closed sets $A,B\subseteq X$, every
    neighbourhood of $A\cap B$ contains $U\cap V$ for some neighbourhood $U$ of $A$ and some
    neighbourhood $V$ of $B$.
-1. Let $X$ be normal, $F\subseteq X$ closed and $U$ an open set that contains $F$. Then
+1. Let $X$ be normal, $F\subseteq X$ closed, and $U$ an open set that contains $F$. Then
    there is an open set $V$ with $F\subseteq V\subseteq\overline{V}\subseteq U$. So the closed neighbourhoods of $F$ form a
    fundamental system of neighbourhoods of $F$.
 
 :::
 
 :::{prf:proof}
-(1) Let $X$ be normal, $A$ and $B$ closed and $W$ an open set that contains $A\cap B$. The
+(1) Let $X$ be normal, $A$ and $B$ closed, and $W$ an open set that contains $A\cap B$. The
 closed sets $A\setminus W$ and $B\setminus W$ are disjoint, so they are contained in
 disjoint open sets $U'$ and $V'$. Then $U=U'\cup W$ and $V=V'\cup W$ are neighbourhoods of
 $A$ and $B$ with $U\cap V=(U'\cap V')\cup W=W$. Conversely, if the condition holds and $A$
@@ -62,7 +62,7 @@ $V$ and $X\setminus\overline{V}$ are disjoint open sets that contain $A$ and $B$
 :::
 
 :::{prf:proof}
-(1) Let $f\colon X\to Y$ be a closed embedding, $Y$ normal and $A,B\subseteq X$ closed and
+(1) Let $f\colon X\to Y$ be a closed embedding, $Y$ normal, and $A,B\subseteq X$ closed and
 disjoint. The sets $f(A)$ and $f(B)$ are closed ({prf:ref}`prop-open-closed-embeddings`)
 and disjoint, so they are separated by neighbourhoods, and so are their inverse images $A$
 and $B$ ({prf:ref}`prop-separated-by-neighbourhoods`). If $Y$ is $T_1$, so is $X$ by
@@ -214,7 +214,7 @@ is. The assertion on $T_6$ spaces follows from {prf:ref}`prop-t0-t1-permanence`.
 :::{prf:theorem} Jones' lemma
 :label: thm-jones-lemma
 
-Let $X$ be a normal space, $D\subseteq X$ a dense set and $S\subseteq X$ a closed set that is
+Let $X$ be a normal space, $D\subseteq X$ a dense set, and $S\subseteq X$ a closed set that is
 discrete as a subspace.
 
 1. $2^{|S|}\leq2^{|D|}$, and in particular $|S|<2^{|D|}$.
@@ -270,7 +270,7 @@ all normal Moore spaces are metrisable; Rudin describes the long history of this
 The text follows Section 15 of Willard's book {cite:p}`Willard1970` and Chapter 4 of Kelley's
 book {cite:p}`Kelley1975`, where normal spaces need not be $T_1$ spaces. Willard defines the
 completely normal spaces by the normality of all subspaces. The separation by sequences of open
-sets, the characterisation of completely normal spaces by their open subspaces and the
+sets, the characterisation of completely normal spaces by their open subspaces, and the
 permanence of perfect normality are taken from Engelking's book, where normal spaces are $T_1$
 spaces (Sections 1.5 and 2.1 of {cite}`Engelking1989`).
 
@@ -278,6 +278,6 @@ spaces (Sections 1.5 and 2.1 of {cite}`Engelking1989`).
 
 The statements are formalised in Mathlib, in the files
 `Topology/Separation/SeparatedNhds.lean`,
-`Topology/Separation/Regular.lean` and `Topology/Separation/GDelta.lean`, by
+`Topology/Separation/Regular.lean`, and `Topology/Separation/GDelta.lean`, by
 Johannes Hölzl and Mario Carneiro, and `Topology/Separation/NotNormal.lean`, by Yury
 Kudryashov and Tian Chen.

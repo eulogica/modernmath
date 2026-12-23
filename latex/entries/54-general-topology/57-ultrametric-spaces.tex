@@ -26,7 +26,7 @@ called non-Archimedean metrics.
 Let $X$ be a pseudometric space with the strong triangle inequality.
 \begin{enumerate}
 \item If $n\ge1$ and $x_0,\dots,x_n\in X$, then $d(x_0,x_n)\le\max_{0\le i<n}d(x_i,x_{i+1})$.
-\item Let $x,y,z\in X$. If $d(x,y)\ne d(y,z)$, then $d(x,z)=\max(d(x,y),d(y,z))$. So at least two of the three distances between $x$, $y$ and $z$ are equal, and the third one is not larger than these two.
+\item Let $x,y,z\in X$. If $d(x,y)\ne d(y,z)$, then $d(x,z)=\max(d(x,y),d(y,z))$. So at least two of the three distances between $x$, $y$, and $z$ are equal, and the third one is not larger than these two.
 \item A sequence $(x_n)$ in $X$ is a Cauchy sequence if and only if $d(x_n,x_{n+1})\to0$.
 \end{enumerate}
 \end{proposition}
@@ -53,7 +53,7 @@ The first claim is clear. Let $x,y,z\in\prod_{i\in I}X_i$. For every $i\in I$ we
 \uses{def:ultrametric-space, def:metric-topology, def:interior-closure}
 \source{\cite[p.~434]{Krasner1944};
   see also \cite[Chapter~2, Section~1.1, Lemmas~1 and~3]{Robert2000}}
-Let $X$ be a pseudometric space with the strong triangle inequality, $x,y\in X$ and $r,s\in\mathbb{R}$.
+Let $X$ be a pseudometric space with the strong triangle inequality, $x,y\in X$, and $r,s\in\mathbb{R}$.
 \begin{enumerate}
 \item If $y\in B(x,r)$, then $B(y,r)=B(x,r)$. If $y\in B[x,r]$, then $B[y,r]=B[x,r]$.
 \item If $B(x,r)$ and $B(y,s)$ have a common point, one of them is contained in the other, and the same holds for $B[x,r]$ and $B[y,s]$. In particular two open balls of the same radius are equal or disjoint, and so are two closed balls of the same radius.
@@ -109,9 +109,9 @@ The spaces whose topology is defined by an ultrametric were determined in terms 
 spaces of large inductive dimension $0$, apart from the empty space, is credited by Engelking to Hausdorff, in a paper of
 1934 \cite{Hausdorff1934}, and to de Groot \cite{deGroot1956}, \cite[Exercise~7.3.F]{Engelking1989}.
 
-The statements on triangles, Cauchy sequences and balls are also in Robert's book on $p$-adic analysis
+The statements on triangles, Cauchy sequences, and balls are also in Robert's book on $p$-adic analysis
 \cite[Chapter~2, Section~1.1]{Robert2000}.
 
 % formalisation-note
 
-The statements are formalised in Mathlib, in the files \texttt{Basic.lean}, \texttt{Pi.lean} and \texttt{TotallySeparated.lean} of the folder \texttt{Topology/MetricSpace/Ultra}, by Yakov Pechersky and David Loeffler.
+The statements are formalised in Mathlib, in the files \texttt{Basic.lean}, \texttt{Pi.lean}, and \texttt{TotallySeparated.lean} of the folder \texttt{Topology/MetricSpace/Ultra}, by Yakov Pechersky and David Loeffler.

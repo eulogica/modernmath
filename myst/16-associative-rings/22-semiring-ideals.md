@@ -1,5 +1,5 @@
 (sec-semiring-ideals)=
-# Ideals, congruences and semimodules
+# Ideals, congruences, and semimodules
 
 In a ring, ideals and congruences determine each other. In a semiring they
 do not: an ideal $I$ still defines a congruence, the Bourne congruence,
@@ -62,7 +62,7 @@ Let $I$ be an ideal of a semiring $R$.
 :::
 
 :::{prf:proof}
-For (2): if $I=\ker\gamma$, $a\in I$ and $a+b\in I$, then
+For (2): if $I=\ker\gamma$, $a\in I$, and $a+b\in I$, then
 $0=\gamma(a+b)=\gamma(a)+\gamma(b)=\gamma(b)$, so $b\in I$. Conversely, if
 $I$ is subtractive, let $\gamma\colon R\to R/I$ be the quotient map. Then
 $I\subseteq\ker\gamma$, and if $\gamma(r)=0$ there are $a,a'\in I$ with
@@ -74,7 +74,7 @@ $r+a=0+a'\in I$, so $r\in I$.
 
 Let $R$ be a semiring. A *left $R$-semimodule* is a commutative monoid
 $(M,+)$ with identity $0_M$ and a map $R\times M\to M$, $(r,m)\mapsto rm$,
-such that $(rr')m=r(r'm)$, $r(m+m')=rm+rm'$, $(r+r')m=rm+r'm$, $1m=m$ and
+such that $(rr')m=r(r'm)$, $r(m+m')=rm+rm'$, $(r+r')m=rm+r'm$, $1m=m$, and
 $r0_M=0_M=0m$ for all $r,r'\in R$ and $m,m'\in M$. A *subsemimodule* is a subset closed under
 addition and scalar multiplication. A semimodule in which every element has
 an additive inverse is an $R$-module.
@@ -112,5 +112,5 @@ year is devoted to the ideals {cite:p}`NoronhaGalvao1978`. The semiring with thr
 
 The text follows Golan's book {cite:p}`Golan1999`, where ideals are proper by definition and
 semirings have $1\neq0$. The example of signals at the end is one of the applications given
-there. For its analysis Golan refers to the book of Baccelli, Cohen, Olsder and Quadrat of 1992
+there. For its analysis Golan refers to the book of Baccelli, Cohen, Olsder, and Quadrat of 1992
 (Application 14.5 of {cite}`Golan1999`).

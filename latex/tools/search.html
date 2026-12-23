@@ -51,7 +51,7 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
   <form role="search" action="./" method="get" onsubmit="return false">
     <input type="search" id="q" name="q" placeholder="A title, a tag, a label, Theorem 18A40.1.3, a page, an area, 46B20…" aria-label="Search ModernMath" autofocus autocomplete="off">
   </form>
-  <p class="note">The search finds statements by title, tag, label, kind and number
+  <p class="note">The search finds statements by title, tag, label, kind, and number
   (“Theorem 18A40.1.3”, “000I”, “thm:ellis”) and by the words of their text and of their
   proofs, pages by title or label (“18A05.1”), the areas, and the classes of MSC2020 by code or
   title. Every word of the query must begin a word of the title or of the name of a
@@ -59,7 +59,7 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
   compared without accents, and Greek letters may be written as words (“K sigma” finds
   K<sub>σ</sub>). Each result links to
   every view that shows it: its page, its tag page, its proof tree, its place in the
-  dependency graph of its area, in the tree of ModernMath and in the atlas. The search
+  dependency graph of its area, in the tree of ModernMath, and in the atlas. The search
   box on every page of ModernMath uses the same index (key <kbd>/</kbd>, or <kbd>Ctrl</kbd>
   <kbd>K</kbd> or <kbd>⌘</kbd> <kbd>K</kbd>). A query that finds nothing is tried again without
   its small words, and then with the nearest words that ModernMath has in place of those it
@@ -101,7 +101,7 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
     ask();
     if (!MMSearch.data()) { out.innerHTML = failure ? `<p>${esc(failure.message)}</p>` : '<p class="note">Loading the index…</p>'; return; }
     const all = MMSearch.find(v);
-    const lost = failure ? `<p class="note">${esc(failure.message)} The results are those found by title, tag, label, number, page, area or code.</p>` : "";
+    const lost = failure ? `<p class="note">${esc(failure.message)} The results are those found by title, tag, label, number, page, area, or code.</p>` : "";
     if (!all.length) { out.innerHTML = `<p>Nothing in ModernMath matches “${esc(v)}”.</p>` + lost; return; }
     const texts = all.filter((r) => r.via).length;
     let h = `<p class="note">${all.length} result${all.length === 1 ? "" : "s"} for “${esc(all.query || v)}”` +

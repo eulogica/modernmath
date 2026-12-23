@@ -5,7 +5,7 @@ A division ring is a non-zero ring in which every non-zero element is
 invertible. The real quaternions are the first example. Wedderburn's little
 theorem says that a finite division ring is commutative, and Frobenius's
 theorem that the only algebraic division algebras over the real numbers are
-$\mathbb{R}$, $\mathbb{C}$ and the quaternions. The Cartan–Brauer–Hua
+$\mathbb{R}$, $\mathbb{C}$, and the quaternions. The Cartan–Brauer–Hua
 theorem shows how rigid the multiplicative structure of a division ring is.
 
 :::{prf:example} Quaternions
@@ -28,7 +28,7 @@ Every finite division ring is a field.
 :::
 
 :::{prf:proof}
-Let $D$ be a finite division ring with centre $F$, $|F|=q$ and $n=\dim_FD$,
+Let $D$ be a finite division ring with centre $F$, $|F|=q$, and $n=\dim_FD$,
 and suppose $n>1$. The class equation of the group $D^*$ of non-zero elements
 reads
 $$
@@ -79,7 +79,7 @@ commutator $ab-ba$ satisfies $(ab-ba)^{m}=ab-ba$ for some $m>1$ is a field; this
 
 Let $D$ be a division algebra over $\mathbb{R}$ in which every element is
 algebraic over $\mathbb{R}$. Then $D$ is isomorphic, as an $\mathbb{R}$-algebra,
-to $\mathbb{R}$, $\mathbb{C}$ or $\mathbb{H}$. The theorem remains
+to $\mathbb{R}$, $\mathbb{C}$, or $\mathbb{H}$. The theorem remains
 valid over every real closed field $k$, a field with $\sqrt{-1}\notin k$ such
 that $k(\sqrt{-1})$ is algebraically closed; these are
 the real closed fields of {prf:ref}`def-real-closed`, by
@@ -127,7 +127,7 @@ $$
 a\bigl(a^{-1}ca-b^{-1}cb\bigr)=c-b^{-1}cb\neq0 .
 $$
 Suppose $K\neq D$, and let $a\in D\setminus K$ and $c\in K$. If $a$ and $c$
-did not commute, then $a^{-1}ca$, $b^{-1}cb$ and $c$ would lie in $K$, and the
+did not commute, then $a^{-1}ca$, $b^{-1}cb$, and $c$ would lie in $K$, and the
 identity would give $a\in K$; so $a$ commutes with $c$. For $c'\in K^*$ the
 elements $a$ and $ac'$ also lie outside $K$, so both commute with every $c\in
 K$, and hence so does $c'=a^{-1}(ac')$. Thus every $c\in K$ commutes with all

@@ -6,7 +6,7 @@ class reflected in the intrinsic topology? The Solecki rank of a Polish
 subgroup determines the least multiplicative class containing it
 ({prf:ref}`thm-cc-solecki-minimality` and {prf:ref}`thm-farah-solecki`). At a
 successor rank three complexity classes remain possible, an additive, a
-difference and a multiplicative one, and the classification decides among them by examining
+difference, and a multiplicative one, and the classification decides among them by examining
 the subgroup inside its last two Solecki subgroups. The classes that occur form
 a single increasing scale, which is indexed by fractional ordinals: each nonopen Polish
 subgroup receives one fractional index, its Borel index, which records its complexity
@@ -16,7 +16,7 @@ Listed rank by rank, the possible complexity classes of nonopen Polish
 subgroups form one increasing sequence of cumulative classes:
 $\boldsymbol{\Pi}^0_{1+\lambda}$ at a rank $\lambda$ that is zero or a limit,
 followed at the rank $\lambda+1$ by $\boldsymbol{\Sigma}^0_{1+\lambda+1}$,
-$D(\boldsymbol{\Pi}^0_{1+\lambda+1})$ and $\boldsymbol{\Pi}^0_{1+\lambda+2}$.
+$D(\boldsymbol{\Pi}^0_{1+\lambda+1})$, and $\boldsymbol{\Pi}^0_{1+\lambda+2}$.
 At a rank $\sigma+1$ with $\sigma$ a successor the additive class
 $\boldsymbol{\Sigma}^0_{1+\sigma+1}$ is not comparable with the multiplicative
 class $\boldsymbol{\Pi}^0_{1+\sigma+1}$ of the rank $\sigma$, so the sequence
@@ -45,7 +45,7 @@ $$
 
 The indices are the *ordinals* $\alpha$, the *half-stage* values
 $\alpha+\tfrac12$, the *upper fractional* values
-$\alpha+\tfrac12+\varepsilon$ and the *lower fractional* values
+$\alpha+\tfrac12+\varepsilon$, and the *lower fractional* values
 $\sigma+\tfrac12-\varepsilon$, $\sigma$ a successor. These are formal symbols,
 not ordinal fractions or real perturbations; the
 symbol $\varepsilon$ occurs only as part of them. Addition on the left by a
@@ -962,7 +962,7 @@ $\rho=\lambda+n$, where $\lambda$ is zero or a countable limit and $n<\omega$.
 1. If $n=0$, that is, if $\rho$ is zero or a limit, the complexity class of
    $H$ is $\boldsymbol{\Pi}^0_{1+\rho}$.
 2. If $n\geq1$, that is, if $\rho$ is a successor, the complexity class of
-   $H$ is one of $\boldsymbol{\Sigma}^0_{1+\rho}$, $D(\boldsymbol{\Pi}^0_{1+\rho})$
+   $H$ is one of $\boldsymbol{\Sigma}^0_{1+\rho}$, $D(\boldsymbol{\Pi}^0_{1+\rho})$,
    and $\boldsymbol{\Pi}^0_{1+\rho+1}$. Put $S=s^H_{\rho-1}(G)$, with its own
    Polish group topology. The complexity class of $H$ is
    $\boldsymbol{\Pi}^0_{1+\rho+1}$ if $H\notin D(\boldsymbol{\Pi}^0_2)(S)$. If
@@ -1655,7 +1655,7 @@ $$
 \boldsymbol\Sigma^0_{\lambda+1},\ \boldsymbol\Pi^0_{\lambda+n},\ D(\boldsymbol\Pi^0_{\lambda+n})
 $$
 
-for $3\leq m<\omega$, $2\leq n<\omega$ and countable limit ordinals $\lambda$, ordered by inclusion;
+for $3\leq m<\omega$, $2\leq n<\omega$, and countable limit ordinals $\lambda$, ordered by inclusion;
 here $\bigoplus_{\alpha<\lambda}\boldsymbol\Pi^0_\alpha$ is the class of the subsets $A$ of a Polish
 space $X$ for which $X$ has a countable partition into clopen sets $X_k$ such that every
 $A\cap X_k$ is $\boldsymbol\Pi^0_\alpha$ for some $\alpha<\lambda$.
@@ -2781,14 +2781,14 @@ $\boldsymbol\Sigma^0_2$ (Proposition 4.6 of {cite}`Tsankov2006`). The proof of
 {prf:ref}`thm-cc-saint-raymond-rank` adapts this argument, and the neighbourhood basis of
 {prf:ref}`prop-cc-pi3-local` also follows from Tsankov's paper. For ranges of injective
 operators between separable Fréchet spaces, the last assertion of that proposition and
-{prf:ref}`lem-cc-delta-complexity2` had been proved by Banakh, Dobrowolski and Plichko in 2000
+{prf:ref}`lem-cc-delta-complexity2` had been proved by Banakh, Dobrowolski, and Plichko in 2000
 (Theorem 1.3 of {cite}`BDP2000`).
 
-Hjorth, Kechris and Louveau determined in 1998 the potential classes of the Borel equivalence
+Hjorth, Kechris, and Louveau determined in 1998 the potential classes of the Borel equivalence
 relations induced by Borel actions of closed subgroups of $S_\infty$; they are the classes
 listed in {prf:ref}`thm-allison-spectrum`. For non-Archimedean subgroups the list of
 {prf:ref}`thm-cc-classifiable-classes` is implicit in their results, with realisations in
-$\mathbb{Z}_2^{\mathbb{N}}$ (Theorem 1, Propositions 5.1–5.2 and Section 5 of {cite}`HKL1998`).
+$\mathbb{Z}_2^{\mathbb{N}}$ (Theorem 1, Propositions 5.1–5.2, and Section 5 of {cite}`HKL1998`).
 The collapse of potential classes is Theorem 4.1(ii),(iii) of {cite}`HKL1998`. For positive
 limits {prf:ref}`thm-hkl-nonarchimedean` follows from it; the case $\lambda=0$ and the proof
 given here are Lupini's (Proposition 6.6 of {cite}`LupiniPolishSubgroupsArXiv2026`). Allison
@@ -2799,7 +2799,7 @@ to which every Borel relation classifiable by countable structures reduces (Theo
 {cite}`Friedman2000`), a theorem of Kechris and Macdonald on idealistic relations
 {cite:p}`KechrisMacdonald2016`, and results on Borel actions in the book of Becker and Kechris
 {cite:p}`BeckerKechris1996`. The theorem of Kechris and Macdonald also enters
-{prf:ref}`cor-cc-coset-bijection`, in the form given to it by Bergfalk, Lupini and
+{prf:ref}`cor-cc-coset-bijection`, in the form given to it by Bergfalk, Lupini, and
 Panagiotopoulos {cite:p}`BergfalkLupiniPanagiotopoulos2024b`.
 
 Lupini classified the complexity classes of all Polish subgroups in an article posted on arXiv
@@ -2831,7 +2831,7 @@ metric (for this class of groups see also Malicki {cite:p}`Malicki2011`), and th
 potential class of the coset relation is Theorem 3.3 of {cite}`LupiniPolishSubgroupsArXiv2026`.
 The fractional ordinals come from a preprint of LogicArtificialis on $C^*$-algebras (Sections
 2.1–2.2 of {cite}`LupiniDerivationLength2026`), where the Borel index is called the Borel class.
-The Corrigendum, the second arXiv version and the preprints of Lupini and Allison have not been
+The Corrigendum, the second arXiv version, and the preprints of Lupini and Allison have not been
 refereed.
 
 Farah and Solecki asked whether every uncountable Polish group contains Polish subgroups of

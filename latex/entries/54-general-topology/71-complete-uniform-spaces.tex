@@ -2,14 +2,14 @@
 
 A Cauchy filter on a uniform space is a proper filter that contains arbitrarily small sets, and a uniform space is
 complete if every Cauchy filter converges (Definition~\ref{def:cauchy-filter}). Completeness can also be tested with
-ultrafilters, with nets and with families of closed sets (Theorem~\ref{thm:complete-uniform-criteria}), and with
+ultrafilters, with nets, and with families of closed sets (Theorem~\ref{thm:complete-uniform-criteria}), and with
 sequences if the uniformity has a countable fundamental system of entourages
 (Theorem~\ref{thm:sequential-completeness}). A set is totally bounded if it is a finite union of arbitrarily small
 sets. The main result is that a set is compact if and only if it is complete and totally bounded
 (Theorem~\ref{thm:compact-uniform}). For pseudometric spaces these notions agree with those of
 Definitions~\ref{def:cauchy-sequence} and~\ref{def:totally-bounded}.
 
-We use the notation $V\circ W$, $V(x)$ and $V(M)$ of Definition~\ref{def:entourage-base}. Uniform spaces need not be
+We use the notation $V\circ W$, $V(x)$, and $V(M)$ of Definition~\ref{def:entourage-base}. Uniform spaces need not be
 Hausdorff spaces.
 
 \begin{definition}[Cauchy filter, complete set]\label{def:cauchy-filter}
@@ -56,7 +56,7 @@ images under the projections are Cauchy filters.
 \uses{prop:entourage-bases, prop:cluster-points, prop:filter-convergence, prop:uniform-topology}
 (1) If $V\subseteq V'$, every $V$-small set is $V'$-small. This gives the first claim, and the second one is clear.
 
-(2) Let $\mathcal{F}$ converge to $x$, let $V$ be an entourage and $W$ a symmetric entourage with
+(2) Let $\mathcal{F}$ converge to $x$, let $V$ be an entourage, and $W$ a symmetric entourage with
 $W\circ W\subseteq V$ (Proposition~\ref{prop:entourage-bases}). Then $W(x)\in\mathcal{F}$, and $W(x)$ is $V$-small.
 Now let $x$ be a cluster point of a Cauchy filter $\mathcal{F}$, let $V$ and $W$ be as before, and let
 $M\in\mathcal{F}$ be $W$-small. There is $p\in M\cap W(x)$ (Proposition~\ref{prop:cluster-points}). For every $q\in M$
@@ -101,7 +101,7 @@ converges to a point $x\in A$, and $x$ is a cluster point of $\mathcal{F}$ (Prop
 (a)$\Rightarrow$(d): The image of the filter of sections of a Cauchy net in $A$ is a Cauchy filter that contains $A$.
 
 (d)$\Rightarrow$(b): Let $\mathcal{F}$ be a Cauchy filter that contains $A$. Let $D$ be the set of the pairs $(M,x)$
-with $M\in\mathcal{F}$, $M\subseteq A$ and $x\in M$, with $(M,x)\le(M',x')$ if $M'\subseteq M$. Two elements $(M,x)$
+with $M\in\mathcal{F}$, $M\subseteq A$, and $x\in M$, with $(M,x)\le(M',x')$ if $M'\subseteq M$. Two elements $(M,x)$
 and $(M',x')$ have the upper bounds $(M\cap M',y)$ with $y\in M\cap M'$. Let $f\colon D\to X$ be the net $f(M,x)=x$.
 For an entourage $V$ there is a $V$-small set $M\in\mathcal{F}$ with $M\subseteq A$, and $f(M',x')\in M$ for all
 $(M',x')\ge(M,x)$. So $f$ is a Cauchy net, and it converges to a point $a\in A$. Let $U$ be a neighbourhood of $a$ and
@@ -124,7 +124,7 @@ M}\subseteq V$ (Proposition~\ref{prop:product-closure}). As every entourage cont
 $\bigcap_{M\in\mathcal{F}}\overline{M}$ is a cluster point of $\mathcal{F}$. So (b) holds for $A=X$.
 \end{proof}
 
-\begin{proposition}[Subsets, images and products]\label{prop:complete-uniform-permanence}
+\begin{proposition}[Subsets, images, and products]\label{prop:complete-uniform-permanence}
 \uses{def:cauchy-filter, def:initial-uniformity, def:uniform-embedding, def:hausdorff-space, def:compact-space, def:dense}
 \source{\cite[Chapter~II, \S3, no.~4, Proposition~8]{Bourbaki1989}; \cite[Theorem~8.3.6]{Engelking1989};
   \cite[Chapter~6, Theorem~22]{Kelley1975}; \cite[Chapter~II, \S3, no.~4, Proposition~9]{Bourbaki1989};
@@ -147,7 +147,7 @@ complete, all its factors are complete.
 \begin{proof}
 \uses{prop:cauchy-filters, thm:complete-uniform-criteria, prop:cluster-points, prop:closure-filters, prop:filter-generation, thm:hausdorff-criteria, thm:compact-criteria, prop:ultrafilter-properties, prop:initial-topologies, prop:initial-uniformity, prop:entourage-bases, prop:uniform-topology, prop:dense, prop:product-topology}
 (1) Let $\mathcal{F}$ be a Cauchy filter that contains $A\cap B$. It converges to a point $x\in A$, and
-$x\in\overline{B}=B$ (Proposition~\ref{prop:closure-filters}). Let $X$ be a Hausdorff space, $A$ complete and
+$x\in\overline{B}=B$ (Proposition~\ref{prop:closure-filters}). Let $X$ be a Hausdorff space, $A$ complete, and
 $x\in\overline{A}$. There is a proper filter that contains $A$ and converges to $x$
 (Proposition~\ref{prop:closure-filters}). It is a Cauchy filter, so it converges to a point $a\in A$. As limits are
 unique (Theorem~\ref{thm:hausdorff-criteria}), $x=a\in A$.
@@ -172,7 +172,7 @@ and~\ref{prop:cauchy-filters}).
 $V(M)\cap V'(M')$ contains $(V\cap V')(M\cap M')$. So the sets that contain $V(M)$ for an entourage $V$ and some
 $M\in\mathcal{F}$ form a filter $\mathcal{G}$. As $M\subseteq V(M)$, it is coarser than $\mathcal{F}$. It is a Cauchy
 filter: for an entourage $V$ choose a symmetric entourage $W$ with $W^3\subseteq V$ and a $W$-small set
-$M\in\mathcal{F}$. If $p\in W(m)$ and $q\in W(m')$ with $m,m'\in M$, then $(p,m)$, $(m,m')$ and $(m',q)$ belong to
+$M\in\mathcal{F}$. If $p\in W(m)$ and $q\in W(m')$ with $m,m'\in M$, then $(p,m)$, $(m,m')$, and $(m',q)$ belong to
 $W$. So $W(M)$ is $V$-small. Each set $V(M)$ is a neighbourhood of the points of the nonempty set $M$, so it meets the
 dense set $A$. Hence $\mathcal{G}$ and $A$ generate a proper filter $\mathcal{H}$. It is a Cauchy filter that contains
 $A$, and by assumption it converges to a point $x\in X$. So $x$ is a cluster point of $\mathcal{G}$, the filter
@@ -181,7 +181,7 @@ $\mathcal{G}$ converges to $x$, and so does the finer filter $\mathcal{F}$.
 (5) Let $X=\prod_{i\in I}X_i$ with complete uniform spaces $X_i$, and let $\mathcal{F}$ be a Cauchy filter on $X$. Its
 images under the projections are Cauchy filters, so $(\mathrm{pr}_i)_*(\mathcal{F})$ converges to a point $x_i$. Then
 $\mathcal{F}$ contains $\mathrm{pr}_i^{-1}(U)$ for every $i$ and every neighbourhood $U$ of $x_i$, and it converges to
-$(x_i)_{i\in I}$ (Proposition~\ref{prop:product-topology}). Conversely, let $X$ be complete and nonempty, $p\in X$ and
+$(x_i)_{i\in I}$ (Proposition~\ref{prop:product-topology}). Conversely, let $X$ be complete and nonempty, $p\in X$, and
 $j\in I$. Let $s\colon X_j\to X$ be the map for which $s(y)$ has the $j$th coordinate $y$ and the $i$th coordinate
 $p_i$ for $i\ne j$. If $\mathcal{F}$ is a Cauchy filter on $X_j$, then $s_*(\mathcal{F})$ is a Cauchy filter, because
 $s$ is uniformly continuous. It converges to a point $q\in X$, and $\mathcal{F}=(\mathrm{pr}_j\circ s)_*(\mathcal{F})$
@@ -235,7 +235,7 @@ Let $X$ be a uniform space and $A\subseteq X$.
 \item The following are equivalent: $A$ is totally bounded; for every entourage $V$ the set $A$ is a finite union of
 $V$-small sets; for every entourage $V$ there is a finite set $F\subseteq A$ with $A\subseteq V(F)$. So $A$ is totally
 bounded if and only if the uniform subspace $A$ is totally bounded.
-\item Subsets, closures and finite unions of totally bounded sets are totally bounded.
+\item Subsets, closures, and finite unions of totally bounded sets are totally bounded.
 \item If $A$ is totally bounded and $f\colon X\to Y$ is uniformly continuous, then $f(A)$ is totally bounded. If $X$
 carries the initial uniformity for a family of maps $f_i\colon X\to Y_i$, then $A$ is totally bounded if and only if
 all sets $f_i(A)$ are totally bounded. In particular, a product of nonempty uniform spaces is totally bounded if and
@@ -268,7 +268,7 @@ union $f_{i_k}(A)$. The sets $A\cap\bigcap_{k=1}^nf_{i_k}^{-1}(P_k)$ with $P_k\i
 are finitely many of them, and their union is $A$. The last claim follows with $A=X$, since the projections of a
 nonempty product are surjective.
 
-(4) Let $A$ be totally bounded, $\mathcal{U}$ an ultrafilter that contains $A$ and $V$ an entourage. One of finitely
+(4) Let $A$ be totally bounded, $\mathcal{U}$ an ultrafilter that contains $A$, and $V$ an entourage. One of finitely
 many $V$-small sets with the union $A$ belongs to $\mathcal{U}$ (Proposition~\ref{prop:ultrafilter-properties}). So
 $\mathcal{U}$ is a Cauchy filter. The second condition implies the third one, because every proper filter is contained
 in an ultrafilter (Lemma~\ref{lem:ultrafilter-lemma}). Suppose that the third condition holds and that $A$ is not
@@ -305,7 +305,7 @@ Let $X$ be a complete uniform space.
 \begin{enumerate}
 \item A set $A\subseteq X$ is totally bounded if and only if $\overline{A}$ is compact.
 \item Let $(V_n)_{n\in\mathbb{N}}$ be a sequence of entourages whose terms form a fundamental system of entourages,
-$(x_m)_{m\in\mathbb{N}}$ a sequence in $X$ and $u\colon\mathbb{N}\to\mathbb{N}$ a map. Then the closure of the set
+$(x_m)_{m\in\mathbb{N}}$ a sequence in $X$, and $u\colon\mathbb{N}\to\mathbb{N}$ a map. Then the closure of the set
 \[
 \bigcap_{n\in\mathbb{N}}\ \bigcup_{m\le u(n)}V_n(x_m)
 \]
@@ -366,4 +366,4 @@ agree \cite[Chapter~II, \S4, no.~2, Definition~2 and Theorem~3]{Bourbaki1989}.
 
 Most of the statements are formalised in Mathlib, in the folder \texttt{Topology/UniformSpace}: in the files
 \texttt{Cauchy.lean} (by Johannes Hölzl and Mario Carneiro), \texttt{UniformEmbedding.lean} (by Johannes Hölzl, Sébastien
-Gouëzel and Patrick Massot), \texttt{Pi.lean} (by Patrick Massot) and \texttt{CompleteSeparated.lean} (by Sébastien Gouëzel).
+Gouëzel, and Patrick Massot), \texttt{Pi.lean} (by Patrick Massot), and \texttt{CompleteSeparated.lean} (by Sébastien Gouëzel).

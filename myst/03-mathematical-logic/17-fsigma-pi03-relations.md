@@ -20,7 +20,7 @@ set of bounded sequences in $\mathbb{R}^{\mathbb{N}}$. For $1\leq p\leq\infty$,
 $\ell^p$ is an $F_\sigma$ subgroup of $\mathbb{R}^{\mathbb{N}}$, and its coset
 equivalence relation $x\mathrel{E_{\ell^p}}y\iff x-y\in\ell^p$ is an $F_\sigma$
 equivalence relation on $\mathbb{R}^{\mathbb{N}}$.
-The relations $E_0$ on $2^{\mathbb{N}}$, $E_\infty$ on $2^{F_2}$ and $E_1$ on
+The relations $E_0$ on $2^{\mathbb{N}}$, $E_\infty$ on $2^{F_2}$, and $E_1$ on
 $(2^{\mathbb{N}})^{\mathbb{N}}$ are $K_\sigma$.
 :::
 

@@ -79,7 +79,7 @@ transitively on $X\setminus\{x\}$, which has at least two points, so the root
 of $f(x)$ is $x$. The chain $\{\{x\},X\}$ is not maximal, since a set
 $\{x,y\}$ with $y\neq x$ can be added to it; so $f(x)$ has a member $F$ with
 $\{x\}\subsetneq F\subsetneq X$. Pick $y\in F\setminus\{x\}$ and
-$z\in X\setminus F$, and $g\in G$ with $g(x)=x$, $g(y)=z$ and $g(z)=y$. Then
+$z\in X\setminus F$, and $g\in G$ with $g(x)=x$, $g(y)=z$, and $g(z)=y$. Then
 $gF\in gf(x)=f(x)$, but $z\in gF\setminus F$ and $y\in F\setminus gF$, so $F$
 and $gF$ are not comparable, a contradiction.
 :::
@@ -122,7 +122,7 @@ exactly two maximal chains.
 :label: rem-not-natural-action
 
 Consequently, if $X$ is a compact manifold of dimension greater than one, the
-Hilbert cube or the Cantor set, the universal minimal flow of
+Hilbert cube, or the Cantor set, the universal minimal flow of
 $\mathrm{Homeo}(X)$ is not the natural action on $X$. This is the result recalled in
 {prf:ref}`rem-uspenskij`.
 :::
@@ -133,7 +133,7 @@ $\mathrm{Homeo}(X)$ is not the natural action on $X$. This is the result recalle
 If $X$ is connected and has more than one point, the connected maximal chains
 form a nonempty, closed,
 invariant subset of $\Phi(X)$, so $\Phi(X)$ is not minimal. For the interval,
-the circle and the Lelek fan, the universal minimal flow of the homeomorphism
+the circle, and the Lelek fan, the universal minimal flow of the homeomorphism
 group can be realised inside this subspace; see
 [](#sec-continua). For zero-dimensional spaces, $\Phi(X)$ itself can
 be the universal minimal flow; see [](#sec-zero-dim).
@@ -150,7 +150,7 @@ homeomorphism group of the circle with the circle and had asked for the Hilbert 
 1.1 of {cite}`Uspenskij2000`). Its proof is the one described in {prf:ref}`rem-uspenskij-proof`,
 and the example of the circle is given there (Proposition 2.2 and Example 2.3 of
 {cite}`Uspenskij2000`). {prf:ref}`thm-uspenskij-chains` separates the argument from the
-universal minimal flow. This formulation is that of Gutman, Tsankov and Zucker
+universal minimal flow. This formulation is that of Gutman, Tsankov, and Zucker
 {cite:p}`GutmanTsankovZucker2021`.
 
 Glasner and Weiss showed in 2003 that for the Cantor set the space of maximal chains is itself
@@ -159,6 +159,6 @@ section of that paper contains the facts about maximal chains collected in
 {prf:ref}`prop-maximal-chains`, with a reference to Uspenskij for part (2). The description of
 the flow for the Hilbert cube and for manifolds of dimension at least two remained open; Pestov
 repeated the question in the monograph of 2006 (Section 6.4 of {cite}`Pestov2006`). Gutman,
-Tsankov and Zucker proved in 2021 that these flows are not metrizable.
+Tsankov, and Zucker proved in 2021 that these flows are not metrizable.
 {prf:ref}`rem-connected-chains` on connected chains follows the introduction of their paper
 {cite:p}`GutmanTsankovZucker2021`.

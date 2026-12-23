@@ -11,7 +11,7 @@ underlies the use of pure states in the theory of C\*-algebras
 :label: def-extreme-point
 
 A subset $F$ of a convex set $K$ is a *face* if whenever $x,y\in K$,
-$0<t<1$ and $tx+(1-t)y\in F$, then $x,y\in F$. A point $x\in K$ is an
+$0<t<1$, and $tx+(1-t)y\in F$, then $x,y\in F$. A point $x\in K$ is an
 *extreme point* of $K$ if $\{x\}$ is a face, that is, if $x$ is not a proper
 convex combination of two distinct points of $K$; the set of extreme points is
 denoted $\operatorname{ext}K$.

@@ -126,12 +126,12 @@ Van Dantzig proved in 1932, for groups with a countable basis, that a two-sided 
 exists if and only if $y_ix_iy_i^{-1}\to1$ whenever $x_i\to1$, and noted that commutative and
 compact groups have this property {cite:p}`VanDantzig1932`. The form of {prf:ref}`thm-klee`,
 with neighbourhoods that are invariant under conjugation, and the completeness of the metric are
-due to Klee {cite:p}`Klee1952`, who refers to the work of van Dantzig, Birkhoff and Kakutani,
+due to Klee {cite:p}`Klee1952`, who refers to the work of van Dantzig, Birkhoff, and Kakutani,
 and answered with the second result a question of Banach on linear metric spaces.
 
 Graev extended a metric on a set to a two-sided invariant metric on the free group in 1948
 {cite:p}`Graev1948`, on the basis of the earlier work of Markoff on free topological groups
-({cite}`Markoff1945`; Section 2.6 of {cite}`Gao2009`). Shakhmatov, Pelant and Watson proved in
+({cite}`Markoff1945`; Section 2.6 of {cite}`Gao2009`). Shakhmatov, Pelant, and Watson proved in
 1995 that there is a surjectively universal group for the Polish groups with a two-sided
 invariant metric {cite:p}`ShakhmatovPelantWatson1995`. The version for the free group on the
 Baire space is that of Gao (Theorem 2.6.8 of {cite}`Gao2009`), who credits the result to them.

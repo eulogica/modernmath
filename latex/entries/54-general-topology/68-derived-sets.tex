@@ -1,6 +1,6 @@
 \section{Derived sets and discrete subsets}\label{sec:derived-sets}
 
-The derived set of a set $A$ consists of the accumulation points of $A$ (Definition~\ref{def:derived-set}). It describes the closure of $A$, and it tells whether $A$ is closed, preperfect or perfect (Proposition~\ref{prop:derived-sets}). At the other extreme are the discrete subsets, which contain none of their accumulation points
+The derived set of a set $A$ consists of the accumulation points of $A$ (Definition~\ref{def:derived-set}). It describes the closure of $A$, and it tells whether $A$ is closed, preperfect, or perfect (Proposition~\ref{prop:derived-sets}). At the other extreme are the discrete subsets, which contain none of their accumulation points
 (Definition~\ref{def:discrete-subset}), and the closed discrete subsets, which have no accumulation points at all (Proposition~\ref{prop:closed-discrete-subsets}). The sets with a closed discrete complement form a filter, the codiscrete filter (Definition~\ref{def:codiscrete-set}). Statements that hold away from a closed discrete set can be expressed with it.
 
 No separation axiom is assumed unless it is stated. The iteration of the derived set is treated on Page~\ref{sec:cantor-bendixson}.
@@ -83,7 +83,7 @@ Let $X$ be a topological space and $S\subseteq X$.
 
 \begin{proof}
 \uses{prop:discrete-indiscrete, prop:subspaces, prop:closure, prop:locally-closed}
-(1) The open sets of the subspace $S$ are the sets $U\cap S$ with $U$ open in $X$, and its closed sets are the sets $F\cap S$ with $F$ closed in $X$. A space is discrete if and only if all its subsets are open, if and only if all its subsets are closed, and if and only if all its singletons are open. So (a), (b), (d) and (e) are equivalent.
+(1) The open sets of the subspace $S$ are the sets $U\cap S$ with $U$ open in $X$, and its closed sets are the sets $F\cap S$ with $F$ closed in $X$. A space is discrete if and only if all its subsets are open, if and only if all its subsets are closed, and if and only if all its singletons are open. So (a), (b), (d), and (e) are equivalent.
 Condition (c) says that every $x\in S$ has a neighbourhood $U$ with $U\cap S\subseteq\{x\}$, which is (b).
 
 (2) follows from (1).
@@ -96,7 +96,7 @@ Condition (c) says that every $x\in S$ has a neighbourhood $U$ with $U\cap S\sub
 Let $f\colon X\to Y$ be a map of topological spaces.
 \begin{enumerate}
 \item Let $S\subseteq X$ be discrete. If $f$ is inducing, or if $f$ is injective and open, then $f(S)$ is discrete. If $S$ is open and $f$ is open, then $f(S)$ is discrete. In particular $f(X)$ is discrete if $X$ is a discrete space and $f$ is inducing or open.
-\item Let $S\subseteq Y$ be discrete, $f$ continuous and $f^{-1}(y)$ discrete for every $y\in Y$. Then $f^{-1}(S)$ is discrete. In particular the inverse image of a discrete subset under an injective continuous map is discrete.
+\item Let $S\subseteq Y$ be discrete, $f$ continuous, and $f^{-1}(y)$ discrete for every $y\in Y$. Then $f^{-1}(S)$ is discrete. In particular the inverse image of a discrete subset under an injective continuous map is discrete.
 \end{enumerate}
 \end{proposition}
 
@@ -194,4 +194,4 @@ The statements on derived sets are in Engelking's book \cite[Section~1.3]{Engelk
 
 % formalisation-note
 
-The statements are formalised in Mathlib, in the files \texttt{Topology/DerivedSet.lean} by Daniel Weber and \texttt{Topology/DiscreteSubset.lean} by Oliver Nash, Bhavik Mehta, Daniel Weber and Stefan Kebekus.
+The statements are formalised in Mathlib, in the files \texttt{Topology/DerivedSet.lean} by Daniel Weber and \texttt{Topology/DiscreteSubset.lean} by Oliver Nash, Bhavik Mehta, Daniel Weber, and Stefan Kebekus.

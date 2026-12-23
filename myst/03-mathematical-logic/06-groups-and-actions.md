@@ -15,7 +15,7 @@ complexity rely.
 topology is Polish ({prf:ref}`def-polish-group`). Countable discrete
 groups, separable Banach spaces, the unitary group of a separable Hilbert
 space, the symmetric group $S_\infty$, the isometry group of a complete
-separable metric space and the homeomorphism group of a compact metrizable
+separable metric space, and the homeomorphism group of a compact metrizable
 space are Polish groups
 ({prf:ref}`ex-polish-groups`). A subgroup of a Polish group is Polish in
 the relative topology exactly when it is closed
@@ -32,7 +32,7 @@ Polish group topology of their own, possibly finer than the relative
 topology, are the Polish subgroups of [](#sec-polish-subgroups).
 
 **Polish group actions.** Polish and Borel $G$-spaces are defined in
-{prf:ref}`def-g-space`, and orbits, stabilisers and the orbit
+{prf:ref}`def-g-space`, and orbits, stabilisers, and the orbit
 equivalence relation $E^X_G$ in {prf:ref}`def-orbits`. For a Borel
 $G$-space, stabilisers are closed and orbits are Borel
 ({prf:ref}`thm-miller`), and $E^X_G$ is analytic, and Borel if the action is
@@ -62,8 +62,8 @@ countable graphs is an example ({prf:ref}`thm-complete-analytic`).
 % history
 
 Borel actions of groups were first studied for second countable locally compact groups, in
-ergodic theory, in operator algebras and in the theory of unitary representations. Mackey
-{cite:p}`Mackey1962`, Varadarajan {cite:p}`Varadarajan1963` and Glimm
+ergodic theory, in operator algebras, and in the theory of unitary representations. Mackey
+{cite:p}`Mackey1962`, Varadarajan {cite:p}`Varadarajan1963`, and Glimm
 {cite:p}`Glimm1961Transformation` are the early works from which later ones on Polish groups set
 out. Such groups have a Haar measure, which other Polish groups lack; Baire category takes its
 place there. Effros used it in 1965 for actions of Polish groups on Polish spaces, with

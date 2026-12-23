@@ -141,7 +141,7 @@ ring has a classical right ring of quotients if and only if its non-zero-divisor
 Ore condition {cite:p}`Asano1939`, and in 1949 the same for a multiplicative set of
 non-zero-divisors {cite:p}`Asano1949`. The general form of {prf:ref}`thm-ore`, with the
 condition of reversibility for sets that contain zero divisors, was given by Gabriel in 1962
-{cite:p}`Gabriel1962`. These origins are recorded by Goodearl and Warfield (Chapters 2, 4, 6 and
+{cite:p}`Gabriel1962`. These origins are recorded by Goodearl and Warfield (Chapters 2, 4, 6, and
 10, Notes of {cite}`GoodearlWarfield2004`). That a right noetherian domain is a right Ore domain
 is also a consequence of Goldie's theorem of 1958 ([](#sec-goldie)).
 

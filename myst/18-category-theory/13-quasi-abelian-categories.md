@@ -5,7 +5,7 @@ In an additive category with kernels and cokernels, a morphism is strict when th
 morphism from its coimage to its image is an isomorphism; the abelian categories are those in
 which every morphism is strict. In a quasi-abelian category, kernels are stable under pushouts
 and cokernels under pullbacks, but a morphism that is monic and epic need not be an isomorphism.
-Banach spaces, Fréchet spaces and Hausdorff, locally compact or Polish abelian groups form
+Banach spaces, Fréchet spaces, and Hausdorff, locally compact, or Polish abelian groups form
 quasi-abelian categories that are not abelian. A quasi-abelian category has a canonical
 completion to an abelian category, its left heart, with the same derived category. The notions
 of this page are applied to topological groups in [](#sec-left-heart-polish).
@@ -82,7 +82,7 @@ open mapping theorem; in the category of Banach spaces, the epimorphisms
 are the maps with dense range, so
 an injective map with dense range that is not surjective is monic and epic
 without being an isomorphism. The
-categories of Hausdorff abelian groups, of locally compact abelian groups and of Polish abelian groups are
+categories of Hausdorff abelian groups, of locally compact abelian groups, and of Polish abelian groups are
 quasi-abelian and not abelian
 ({prf:ref}`prop-hausdorff-abelian-quasi-abelian`
 and {prf:ref}`prop-polish-abelian-quasi-abelian`).
@@ -100,7 +100,7 @@ kernel of $F(B)\to F(C)$; it is *right exact* if $F(B)\to F(C)$ is a
 cokernel of $F(A)\to F(B)$ for every such sequence; and it is *exact* if
 it is both.
 Such a functor is exact and
-finitely continuous if and only if it is additive, exact and preserves
+finitely continuous if and only if it is additive, exact, and preserves
 monomorphisms. On this page and on the
 pages about topological groups that use it, “left exact” and “right exact”
 have this meaning, which differs from the
@@ -178,7 +178,7 @@ Let $\mathcal{A}$ be a quasi-abelian category and
 $I\colon\mathcal{A}\to\mathrm{LH}(\mathcal{A})$ the inclusion functor.
 
 1. $\mathrm{LH}(\mathcal{A})$ is an abelian category, and $I$ is fully
-   faithful, finitely continuous and exact.
+   faithful, finitely continuous, and exact.
 1. The essential image of $I$ is closed under extensions and under
    subobjects in $\mathrm{LH}(\mathcal{A})$.
 1. Every object $M$ of $\mathrm{LH}(\mathcal{A})$ has a presentation by a
@@ -223,7 +223,7 @@ the left heart is the category of abelian groups with a Polish cover
 
 Raikov {cite:p}`Raikov1969` described a class of additive categories that contains the abelian
 ones and keeps the properties of these that are used in homological algebra. Topological abelian
-groups, locally convex spaces, Banach spaces and filtered modules were the examples. Raikov
+groups, locally convex spaces, Banach spaces, and filtered modules were the examples. Raikov
 called these categories semiabelian. Rump (pp. 171–172 of {cite}`Rump2001`) showed that they are
 the categories of {prf:ref}`def-quasi-abelian-category`, which Rump called almost abelian. The
 name quasi-abelian and the axioms by strict morphisms are due to Schneiders
@@ -238,7 +238,7 @@ algebra. Hoffmann and Spitzweck {cite:p}`HoffmannSpitzweck2007` proved that the 
 abelian groups and the locally compact abelian groups form quasi-abelian categories.
 
 For the category of Banach spaces the left heart occurs already in the work of Waelbroeck
-{cite:p}`Waelbroeck1972` on quotients, before Beilinson, Bernstein and Deligne
+{cite:p}`Waelbroeck1972` on quotients, before Beilinson, Bernstein, and Deligne
 {cite:p}`BeilinsonBernsteinDeligne1982` introduced truncation structures on triangulated
 categories and their hearts, and noted that these give back the construction of Waelbroeck
 (Section 1 of {cite}`HenrardKvammeVanRoosmalenWegner2023`). Schneiders (Section 1.2 of
@@ -247,7 +247,7 @@ of {prf:ref}`thm-left-heart`, with the first statement of item (5). The left abe
 Rump {cite:p}`Rump2001` and the right abelian envelope of Bodzenta and Bondal
 {cite:p}`BodzentaBondal2024` are defined for wider classes of categories and agree with it here.
 
-The text follows the formulations of Lupini {cite:p}`Lupini2024Heart` and of Casarosa, Codenotti
+The text follows the formulations of Lupini {cite:p}`Lupini2024Heart` and of Casarosa, Codenotti,
 and Lupini {cite:p}`CasarosaCodenottiLupini2026`, who apply these notions to topological groups.
 The meaning of left and right exact in {prf:ref}`def-exact-functors` is that of Lupini (Section
 2.3 of {cite}`Lupini2024Heart`), where it is stated for functors to an abelian category and

@@ -54,7 +54,7 @@ real algebra, such as those of Rolle and Sturm, hold in it {cite:p}`ArtinSchreie
 next paper of the same volume Artin applied this to the seventeenth problem of Hilbert's address
 of 1900: whether a rational function that is nowhere negative is a sum of squares of rational
 functions {cite:p}`Artin1927`. [](#sec-real-closed) and [](#sec-ordered-fields) tell the theory
-as the book of Bochnak, Coste and Roy does {cite:p}`BochnakCosteRoy1998`, with results on
+as the book of Bochnak, Coste, and Roy does {cite:p}`BochnakCosteRoy1998`, with results on
 ordered division rings from the book of Fuchs {cite:p}`Fuchs1963`. Fuchs says “field” for a
 division ring, and does not assume the rings to be associative (Chapter VI, Section 1 of
 {cite}`Fuchs1963`).
@@ -64,7 +64,7 @@ absolute values of the rational numbers among the examples {cite:p}`Kuerschak191
 later Ostrowski determined all the absolute values of the rational numbers, and showed that a
 field with an Archimedean absolute value embeds into the complex numbers, with a power of the
 usual absolute value {cite:p}`Ostrowski1916`. Pontryagin found the connected locally compact
-division rings in 1932: they are the real numbers, the complex numbers and the quaternions
+division rings in 1932: they are the real numbers, the complex numbers, and the quaternions
 {cite:p}`Pontrjagin1932`. Jacobson treated the totally disconnected ones in 1936
 {cite:p}`Jacobson1936`. [](#sec-topological-fields) follows Bourbaki {cite:p}`Bourbaki1989` and,
 for absolute values, the book of Engler and Prestel {cite:p}`EnglerPrestel2005`.

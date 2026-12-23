@@ -154,5 +154,5 @@ of {cite}`Bourbaki1989`).
 % formalisation-note
 
 The statements are formalised in Mathlib, in the files
-`Topology/Compactness/SigmaCompact.lean`, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov, and
+`Topology/Compactness/SigmaCompact.lean`, by Johannes Hölzl, Mario Carneiro, and Yury Kudryashov, and
 `Topology/Compactness/Lindelof.lean`, by Josha Dekker.

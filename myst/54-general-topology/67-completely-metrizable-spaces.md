@@ -72,7 +72,7 @@ $(x_n)$ converges to $x$ for $d'$.
 :::{prf:lemma} $G_\delta$ sets as closed subspaces
 :label: lem-gdelta-closed-embedding
 
-Let $X$ be a metric space, $(U_i)_{i\in I}$ a family of open subsets of $X$ and $G=\bigcap_{i\in I}U_i$. For $x\in G$ let $h_i(x)=1/d(x,X\setminus U_i)$ if $U_i\ne X$, and $h_i(x)=0$ if $U_i=X$. The map
+Let $X$ be a metric space, $(U_i)_{i\in I}$ a family of open subsets of $X$, and $G=\bigcap_{i\in I}U_i$. For $x\in G$ let $h_i(x)=1/d(x,X\setminus U_i)$ if $U_i\ne X$, and $h_i(x)=0$ if $U_i=X$. The map
 
 $$
 G\to X\times[0,\infty)^I,\qquad x\mapsto\bigl(x,(h_i(x))_{i\in I}\bigr)
@@ -132,4 +132,4 @@ the statements on pseudometrics are obtained from those with the separation quot
 
 % formalisation-note
 
-The statements are formalised in Mathlib, in the files `Topology/Metrizable/CompletelyMetrizable.lean` by Etienne Marion, `Topology/MetricSpace/Polish.lean` by Sébastien Gouëzel and Justin Palumbo and `Topology/Instances/Irrational.lean` by Yury Kudryashov.
+The statements are formalised in Mathlib, in the files `Topology/Metrizable/CompletelyMetrizable.lean` by Etienne Marion, `Topology/MetricSpace/Polish.lean` by Sébastien Gouëzel and Justin Palumbo, and `Topology/Instances/Irrational.lean` by Yury Kudryashov.

@@ -170,6 +170,6 @@ records (6.10.4 of {cite}`Pedersen2018`).
 
 The text follows Chapter V and Section VIII.5 of Davidson's book {cite:p}`Davidson1996`, whose
 Notes and Remarks to Chapter V are the source of the attributions to Paschke, Salinas, Pimsner,
-Popa and Cuntz. Two statements on matrix algebras over $\mathcal{O}_n$ in
+Popa, and Cuntz. Two statements on matrix algebras over $\mathcal{O}_n$ in
 {prf:ref}`rem-cuntz-k-theory` are exercises there. For the nuclearity of the Cuntz algebras see
 also Pisier's book (Remark 4.10 of {cite}`Pisier2020`).

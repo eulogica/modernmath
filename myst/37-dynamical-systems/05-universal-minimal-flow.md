@@ -73,5 +73,5 @@ In the same lectures Ellis asked whether the greatest ambit is isomorphic to the
 semigroup of the universal minimal flow {cite:p}`Ellis1969`. Pestov observed in 1998 that
 extremely amenable groups answer the question in the negative {cite:p}`Pestov1998`; so does the
 group of integers, by a theorem that Glasner proved about the same time {cite:p}`Glasner1998`.
-{prf:ref}`cor-umf-in-ambit` is stated as in the paper of Kechris, Pestov and Todorcevic
+{prf:ref}`cor-umf-in-ambit` is stated as in the paper of Kechris, Pestov, and Todorcevic
 (Corollary 1.4 of {cite}`KPT2005`).

@@ -11,14 +11,14 @@ embeddings (Definition~\ref{def:elementary-map} and
 Proposition~\ref{prop:elementary-embeddings-basic}) and elementary substructures
 (Definition~\ref{def:elementary-substructure},
 Propositions~\ref{prop:elementary-substructures-basic}
-and~\ref{prop:elementary-extensions} and Example~\ref{ex:elementary-substructures}).
+and~\ref{prop:elementary-extensions}, and Example~\ref{ex:elementary-substructures}).
 The Tarski--Vaught test recognises them by looking only at the large structure
 (Theorem~\ref{thm:tarski-vaught}). Unions of directed families of elementary
 substructures are treated in Theorem~\ref{thm:elementary-directed-unions}. The
 elementary diagram of a structure is a theory whose models are the targets of
 elementary embeddings (Definition~\ref{def:elementary-diagram} and
 Lemma~\ref{lem:elementary-diagram}). Skolem functions
-(Definition~\ref{def:skolem-functions}, Proposition~\ref{prop:skolem-expansion} and
+(Definition~\ref{def:skolem-functions}, Proposition~\ref{prop:skolem-expansion}, and
 Remark~\ref{rem:skolemisation}) lead to the downward Löwenheim--Skolem theorem
 (Theorem~\ref{thm:downward-lowenheim-skolem} and
 Corollary~\ref{cor:small-elementary-substructure}), and the compactness theorem leads
@@ -28,7 +28,7 @@ and~\ref{cor:lowenheim-skolem-theories} on the possible cardinalities of models,
 consequences in Remark~\ref{rem:lowenheim-skolem-consequences} and special cases in
 Remark~\ref{rem:lowenheim-skolem-history}.
 
-Languages, structures, formulas and satisfaction are those of
+Languages, structures, formulas, and satisfaction are those of
 Pages~\ref{sec:first-order-structures} and~\ref{sec:first-order-formulas}.
 Structures may be empty, and constants are function symbols of arity $0$. The
 cardinality $|L|$ of a language is the number of its symbols and may be finite. For a
@@ -41,7 +41,7 @@ $(\bar a,b)\in M^{n+1}$ is the tuple $\bar a$ followed by $b$.
 \source{\cite[p.~54]{Hodges1993}; \cite[Definition~2.3.1]{Marker2002}}
 Let $L$ be a first-order language and let $M$ and $N$ be $L$-structures. A map
 $h\colon M\to N$ is an \emph{elementary embedding}, or an \emph{elementary map}, if,
-for every $n\in\mathbb{N}$, every $L$-formula $\varphi(x_1,\dots,x_n)$ and every
+for every $n\in\mathbb{N}$, every $L$-formula $\varphi(x_1,\dots,x_n)$, and every
 $\bar a\in M^n$,
 \[
 M\models\varphi[\bar a]\quad\Longleftrightarrow\quad N\models\varphi[h(\bar a)].
@@ -54,7 +54,7 @@ $M\not\models\varphi[\bar a]$ means $M\models\neg\varphi[\bar a]$
 \begin{proposition}[Properties of elementary embeddings]\label{prop:elementary-embeddings-basic}
 \uses{def:elementary-map, def:structure-homomorphism, def:elementary-equivalence,
 def:language-expansion}
-Let $L$ be a first-order language and let $M$, $N$ and $P$ be $L$-structures.
+Let $L$ be a first-order language and let $M$, $N$, and $P$ be $L$-structures.
 
 \begin{enumerate}
 \item Every elementary embedding $M\to N$ is an embedding; in particular it is
@@ -97,14 +97,14 @@ elementary.
 \begin{definition}[Elementary substructure]\label{def:elementary-substructure}
 \uses{def:elementary-map, def:substructure}
 \source{\cite[p.~54]{Hodges1993}; \cite[Definition~2.3.1]{Marker2002}}
-Let $L$ be a first-order language, $N$ an $L$-structure and $M$ a substructure of $N$.
+Let $L$ be a first-order language, $N$ an $L$-structure, and $M$ a substructure of $N$.
 If the inclusion map $M\to N$ is an elementary embedding, then $M$ is an
 \emph{elementary substructure} of $N$, and $N$ is an \emph{elementary extension} of
 $M$; this is written $M\preceq N$. Explicitly, $M\preceq N$ if and only if
 \[
 M\models\varphi[\bar a]\quad\Longleftrightarrow\quad N\models\varphi[\bar a]
 \]
-for every $n\in\mathbb{N}$, every $L$-formula $\varphi(x_1,\dots,x_n)$ and every
+for every $n\in\mathbb{N}$, every $L$-formula $\varphi(x_1,\dots,x_n)$, and every
 $\bar a\in M^n$.
 \end{definition}
 
@@ -128,11 +128,11 @@ The last statement is Example~\ref{ex:cardinality-sentences}(2).
 \begin{proposition}[Elementary embeddings and extensions]\label{prop:elementary-extensions}
 \uses{def:elementary-substructure, def:structure-homomorphism}
 \source{\cite[Exercise~2.5.9]{Marker2002}}
-Let $L$ be a first-order language and let $M$, $N$ and $P$ be $L$-structures.
+Let $L$ be a first-order language and let $M$, $N$, and $P$ be $L$-structures.
 
 \begin{enumerate}
 \item If $M\preceq N$ and $N\preceq P$, then $M\preceq P$.
-\item If $M\preceq P$, $N\preceq P$ and $M\subseteq N$, then $M\preceq N$.
+\item If $M\preceq P$, $N\preceq P$, and $M\subseteq N$, then $M\preceq N$.
 \item A map $h\colon M\to N$ is an elementary embedding if and only if its image $h(M)$
 is an elementary substructure of $N$ and $h$ is an isomorphism from $M$ to $h(M)$.
 \item If $h\colon M\to N$ is an elementary embedding, there are an elementary extension
@@ -183,12 +183,12 @@ Let $L$ be a first-order language.
 \begin{enumerate}
 \item Let $M$ and $N$ be $L$-structures. An embedding $h\colon M\to N$ is an elementary
 embedding if and only if the following condition is satisfied: for every
-$n\in\mathbb{N}$, every $L$-formula $\varphi(x_1,\dots,x_n,y)$, every $\bar a\in M^n$
+$n\in\mathbb{N}$, every $L$-formula $\varphi(x_1,\dots,x_n,y)$, every $\bar a\in M^n$,
 and every $c\in N$ with $N\models\varphi[h(\bar a),c]$ there is $b\in M$ with
 $N\models\varphi[h(\bar a),h(b)]$.
 \item Let $S$ be a substructure of an $L$-structure $N$. Then $S\preceq N$ if and only
 if, for every $n\in\mathbb{N}$, every $L$-formula $\varphi(x_1,\dots,x_n,y)$, every
-$\bar a\in S^n$ and every $c\in N$ with $N\models\varphi[\bar a,c]$, there is $b\in S$
+$\bar a\in S^n$, and every $c\in N$ with $N\models\varphi[\bar a,c]$, there is $b\in S$
 with $N\models\varphi[\bar a,b]$.
 \item Let $N$ be an $L$-structure and $A$ a subset of $N$. The set $A$ is the
 underlying set of an elementary substructure of $N$ if and only if
@@ -245,7 +245,7 @@ Conversely, let $A$ meet every nonempty $A$-definable subset of $N$. If $f$ is a
 $n$-ary function symbol and $\bar a\in A^n$, then $\{f^N(\bar a)\}$ is defined by the
 formula $y=f(\bar a)$, so it meets $A$, that is, $f^N(\bar a)\in A$. Hence $A$ is a
 substructure of $N$. If $\varphi(x_1,\dots,x_n,y)$ is an $L$-formula, $\bar a\in A^n$,
-$c\in N$ and $N\models\varphi[\bar a,c]$, then $D=\{b\in N:N\models\varphi[\bar a,b]\}$
+$c\in N$, and $N\models\varphi[\bar a,c]$, then $D=\{b\in N:N\models\varphi[\bar a,b]\}$
 is nonempty and $A$-definable, so there is $b\in A\cap D$. By (2), $A\preceq N$.
 \end{proof}
 
@@ -259,7 +259,7 @@ substructure of $N$: the formula $\exists y\,(y<x)$ is satisfied by $1$ in $N$ a
 in $M$.
 
 (2) Let $S$ be a substructure of an $L$-structure $N$ with the following property: for
-all $n\in\mathbb{N}$, $\bar a\in S^n$ and $c\in N$ there is an automorphism $\alpha$ of
+all $n\in\mathbb{N}$, $\bar a\in S^n$, and $c\in N$ there is an automorphism $\alpha$ of
 $N$ with $\alpha(\bar a)=\bar a$ and $\alpha(c)\in S$. Then $S\preceq N$. Indeed, if $N\models\varphi[\bar a,c]$, then
 $N\models\varphi[\bar a,\alpha(c)]$ by
 Proposition~\ref{prop:satisfaction-isomorphism}(1), and
@@ -288,7 +288,7 @@ Let $f$ and $R$ be $n$-ary symbols and $\bar a\in M^n$. Since $I$ is nonempty an
 directed, there is $i\in I$ with $\bar a\in M_i^n$. If also $\bar a\in M_j^n$, choose
 $k\in I$ with $i,j\leq k$. As $M_i$ and $M_j$ are substructures of $M_k$,
 $f^{M_i}(\bar a)=f^{M_k}(\bar a)=f^{M_j}(\bar a)$, and $R^{M_i}(\bar a)$,
-$R^{M_k}(\bar a)$ and $R^{M_j}(\bar a)$ are equivalent. So
+$R^{M_k}(\bar a)$, and $R^{M_j}(\bar a)$ are equivalent. So
 $f^M(\bar a)=f^{M_i}(\bar a)$, and $R^M(\bar a)$ if and only if $R^{M_i}(\bar a)$,
 defines an $L$-structure on $M$. Every $M_i$ is a substructure of it, and it is the
 only structure with this property.
@@ -323,7 +323,7 @@ set that generates $M$ are named.
 \begin{lemma}[Elementary diagram lemma]\label{lem:elementary-diagram}
 \uses{def:elementary-diagram, def:elementary-map}
 \source{\cite[Lemma~2.5.3]{Hodges1993}; \cite[Lemma~2.1.1]{TentZiegler2012}}
-Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures and let
+Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures, and let
 $h\colon M\to N$ be a map. The $L(M)$-structure $(N,h)$, which expands $N$ and in which
 every constant $a\in M$ is interpreted by $h(a)$, is a model of the elementary diagram
 $\mathrm{Th}(M_M)$ if and only if $h$ is an elementary embedding. In particular, if
@@ -401,7 +401,7 @@ all function symbols of $L^{\mathrm{Sk}}$ has at most $\kappa$ elements.
 
 (3) Let $S$ be a substructure of $M'$. By
 Proposition~\ref{prop:language-expansion-basic}(2) it is a substructure of $M$. Let
-$\varphi(x_1,\dots,x_n,y)$ be an $L$-formula, $\bar a\in S^n$ and $c\in M$ with
+$\varphi(x_1,\dots,x_n,y)$ be an $L$-formula, $\bar a\in S^n$, and $c\in M$ with
 $M\models\varphi[\bar a,c]$. Let $\varphi(v_0,\dots,v_n)$ be obtained from $\varphi$ by
 substituting $v_0,\dots,v_{n-1}$ for $x_1,\dots,x_n$ and $v_n$ for $y$, after renaming
 bound variables if necessary, and let $\psi$ be obtained from $\varphi(v_0,\dots,v_n)$
@@ -428,7 +428,7 @@ one step is enough.
 \begin{theorem}[Downward Löwenheim--Skolem theorem]\label{thm:downward-lowenheim-skolem}
 \uses{def:elementary-substructure, def:cardinality}
 \source{\cite[Corollary~3.1.5]{Hodges1993}; \cite[Theorem~2.3.1]{TentZiegler2012}}
-Let $L$ be a first-order language, $M$ an $L$-structure, $A$ a subset of $M$ and
+Let $L$ be a first-order language, $M$ an $L$-structure, $A$ a subset of $M$, and
 $\kappa$ an infinite cardinal with
 \[
 |A|\leq\kappa,\qquad |L|\leq\kappa\qquad\text{and}\qquad \kappa\leq|M|.
@@ -447,7 +447,7 @@ substructure of $M'$ generated by $A'$
 (Proposition~\ref{prop:substructure-lattice}(2)). By
 Proposition~\ref{prop:skolem-expansion}(3), $S$ is an elementary substructure of $M$,
 and it contains $A$. By Theorem~\ref{thm:generated-substructure-cardinality}, $|S|$ is
-at most the maximum of $|A'|$, $\aleph_0$ and the number of function symbols of
+at most the maximum of $|A'|$, $\aleph_0$, and the number of function symbols of
 $L^{\mathrm{Sk}}$, and this maximum is at most $\kappa$ by
 Proposition~\ref{prop:skolem-expansion}(2). Finally $\kappa=|B|\leq|S|$ because
 $B\subseteq S$. So $|S|=\kappa$ by Theorem~\ref{thm:schroeder-bernstein}.
@@ -484,7 +484,7 @@ the theory.
 \begin{theorem}[Upward Löwenheim--Skolem theorem]\label{thm:upward-lowenheim-skolem}
 \uses{def:elementary-map, def:cardinality}
 \source{\cite[Corollary~6.1.4]{Hodges1993}; \cite[Theorem~2.3.4]{Marker2002}}
-Let $L$ be a first-order language, $M$ an infinite $L$-structure and $\kappa$ a
+Let $L$ be a first-order language, $M$ an infinite $L$-structure, and $\kappa$ a
 cardinal with $\kappa\geq|M|$ and $\kappa\geq|L|$. There are an $L$-structure $N$ of
 cardinality $\kappa$ and an elementary embedding $M\to N$. In other words, $M$ has an
 elementary extension of cardinality $\kappa$.
@@ -511,7 +511,7 @@ Proposition~\ref{prop:elementary-extensions}(4).
 
 \begin{corollary}[Structures of given cardinality]\label{cor:lowenheim-skolem-any-cardinal}
 \uses{def:elementary-map, def:elementary-equivalence, def:cardinality}
-Let $L$ be a first-order language, $M$ an infinite $L$-structure and $\kappa$ a
+Let $L$ be a first-order language, $M$ an infinite $L$-structure, and $\kappa$ a
 cardinal with $\kappa\geq\max(|L|,\aleph_0)$. There is an $L$-structure $N$ of
 cardinality $\kappa$ such that there is an elementary embedding $N\to M$ or an
 elementary embedding $M\to N$. In both cases $N\equiv M$.
@@ -600,7 +600,7 @@ most of the general results are Tarski's, and had been discussed in a seminar at
 the theorem on directed unions, the comparison of structures with constants for all elements, which is
 the content of Lemma~\ref{lem:elementary-diagram}, and both Löwenheim--Skolem theorems in the form for
 elementary substructures and extensions that is given here
-\cite[Theorems~1.9, 1.10, 1.11, 2.1 and~2.2]{TarskiVaught1957}. It proves the downward theorem by
+\cite[Theorems~1.9, 1.10, 1.11, 2.1, and~2.2]{TarskiVaught1957}. It proves the downward theorem by
 closing a set under witnesses for formulas, without Skolem functions. The results are written out for
 structures with one ternary relation \cite[p.~84]{TarskiVaught1957}, and the theorem on unions is stated for
 nonempty families in which any two structures have a common elementary extension that belongs to the family
@@ -623,8 +623,8 @@ sentences that hold in $M$ and the negations of those that do not
 The statements on this page are formalised in Mathlib, in the files
 \texttt{Mathlib/ModelTheory/ElementaryMaps.lean},
 \texttt{Mathlib/ModelTheory/ElementarySubstructures.lean},
-\texttt{Mathlib/ModelTheory/Skolem.lean} and
+\texttt{Mathlib/ModelTheory/Skolem.lean}, and
 \texttt{Mathlib/ModelTheory/Satisfiability.lean} (by Aaron Anderson).
 Proposition~\ref{prop:elementary-extensions},
-Example~\ref{ex:elementary-substructures}, Theorem~\ref{thm:elementary-directed-unions}
+Example~\ref{ex:elementary-substructures}, Theorem~\ref{thm:elementary-directed-unions},
 and the remarks are not in Mathlib.

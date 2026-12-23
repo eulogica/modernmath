@@ -91,7 +91,7 @@ aspherical in that sense.
 
 % history
 
-Small cancellation goes back to Dehn, who posed the word problem, the conjugacy problem and the
+Small cancellation goes back to Dehn, who posed the word problem, the conjugacy problem, and the
 isomorphism problem for finitely presented groups {cite:p}`Dehn1911`, and who solved the first
 two for the fundamental groups of closed surfaces with a simple algorithm {cite:p}`Dehn1912`.
 The algorithm for the word problem rests on the fact that a nontrivial word that is trivial in
@@ -116,7 +116,7 @@ according to Gruber, {prf:ref}`thm-gruber-aspherical` had been stated before, bu
 been published (Theorem 2.18 of {cite}`Gruber2015`). For the classical result on $C(6)$
 presentations without proper powers, in {prf:ref}`rem-classical-asphericity`, Gruber refers to
 Ol'shanskiĭ, who works with diagrams (Theorem 13.3 of {cite}`Olshanskii1991`), and to Chiswell,
-Collins and Huebschmann {cite:p}`ChiswellCollinsHuebschmann1981`.
+Collins, and Huebschmann {cite:p}`ChiswellCollinsHuebschmann1981`.
 
 The text follows the fifth chapter of the book of Lyndon and Schupp {cite:p}`LyndonSchupp2001`
 for the classical conditions and the paper of Gruber {cite:p}`Gruber2015` for the graphical

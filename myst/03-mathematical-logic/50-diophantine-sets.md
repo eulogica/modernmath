@@ -3,18 +3,18 @@
 
 A set of natural numbers, or of finite sequences of natural numbers, is Diophantine if
 membership in it can be expressed by the solvability of a polynomial equation with integer
-coefficients, in which the element to be tested is a parameter. Order, divisibility and
+coefficients, in which the element to be tested is a parameter. Order, divisibility, and
 congruence can be expressed in this way with little effort. For the exponential function this
 is a theorem, which was the last step in the proof that Hilbert's tenth problem has no
 algorithmic solution. The page defines Diophantine sets and functions
 ({prf:ref}`def-diophantine-set`), and proves that they are closed under unions,
-intersections, projections and substitution ({prf:ref}`prop-diophantine-closure`) and
+intersections, projections, and substitution ({prf:ref}`prop-diophantine-closure`) and
 that the arithmetical operations and relations are Diophantine
 ({prf:ref}`prop-diophantine-arithmetic`). {prf:ref}`ex-diophantine-sets` gives some
 sets. The larger part of the page is a complete proof that the relation $m=n^k$ is
 Diophantine ({prf:ref}`thm-matiyasevich-exponentiation`). It is based on the equation of
 Pell $x^2-(a^2-1)y^2=1$, whose solutions are given by two sequences of exponential growth,
-$x_n(a)$ and $y_n(a)$ ({prf:ref}`def-pell-sequences`, {prf:ref}`prop-pell-basic`
+$x_n(a)$ and $y_n(a)$ ({prf:ref}`def-pell-sequences`, {prf:ref}`prop-pell-basic`,
 and {prf:ref}`thm-pell-solutions`). Their congruence and divisibility properties
 ({prf:ref}`prop-pell-congruences` and {prf:ref}`lem-pell-index`) make it possible to
 recover the index $n$ from the numbers $x_n(a)$ and $y_n(a)$ by polynomial conditions
@@ -93,11 +93,11 @@ $\{(x,w,z):z-w=0\}$.
 
 1. For every polynomial $P\in\mathbb{Z}[X_1,\dots,X_n]$ the set
    $\{x\in\mathbb{N}^n:P(x)=0\}$ and the function $x\mapsto|P(x)|$ on $\mathbb{N}^n$ are
-   Diophantine. In particular, the constant functions, the coordinate functions and the functions
+   Diophantine. In particular, the constant functions, the coordinate functions, and the functions
    $(x,y)\mapsto x+y$ and $(x,y)\mapsto xy$ are Diophantine.
-1. The relations $x=y$, $x\leq y$, $x<y$, $x\neq y$ and $x\mid y$ between $x,y\in\mathbb{N}$
+1. The relations $x=y$, $x\leq y$, $x<y$, $x\neq y$, and $x\mid y$ between $x,y\in\mathbb{N}$
    and the relation $x\equiv y\pmod z$ between $x,y,z\in\mathbb{N}$ are Diophantine.
-1. The functions $(x,y)\mapsto\max(x-y,0)$, $(x,y)\mapsto q(x,y)$ and
+1. The functions $(x,y)\mapsto\max(x-y,0)$, $(x,y)\mapsto q(x,y)$, and
    $(x,y)\mapsto r(x,y)$ on $\mathbb{N}^2$ are Diophantine, where $q(x,y)$ and $r(x,y)$ are the
    quotient and the remainder of the division of $x$ by $y$ if $y\geq1$, and $q(x,0)=0$ and
    $r(x,0)=x$.
@@ -133,7 +133,7 @@ z=q(x,y)&\iff y=0\text{ and }z=0\text{, or }zy\leq x\text{ and }x<(z+1)y.
 \end{aligned}
 $$
 
-The conditions on the right are Diophantine, by (1), (2) and
+The conditions on the right are Diophantine, by (1), (2), and
 {prf:ref}`prop-diophantine-closure`(1) and (3).
 :::
 
@@ -152,7 +152,7 @@ is the projection of the set $\{(x,k):x=2^k\}$, which is Diophantine by
 :label: def-pell-sequences
 
 Let $a\geq2$ be a natural number and $d=a^2-1$. The sequences $x_n=x_n(a)$ and $y_n=y_n(a)$ of
-natural numbers are defined by $x_0=1$, $y_0=0$ and, for $n\in\mathbb{N}$,
+natural numbers are defined by $x_0=1$, $y_0=0$, and, for $n\in\mathbb{N}$,
 
 $$
 x_{n+1}=ax_n+dy_n,\qquad y_{n+1}=x_n+ay_n .
@@ -172,13 +172,13 @@ since $(x_n+y_n\sqrt d)(a+\sqrt d)=(ax_n+dy_n)+(x_n+ay_n)\sqrt d$.
 :::{prf:proposition} Basic properties of the Pell sequences
 :label: prop-pell-basic
 
-Let $a\geq2$, $d=a^2-1$, $x_n=x_n(a)$ and $y_n=y_n(a)$, and let $m,n\in\mathbb{N}$.
+Let $a\geq2$, $d=a^2-1$, $x_n=x_n(a)$, and $y_n=y_n(a)$, and let $m,n\in\mathbb{N}$.
 
 1. $x_n^2-dy_n^2=1$; in particular, $x_n$ and $y_n$ are coprime.
 1. $x_{m+n}=x_mx_n+dy_my_n$ and $y_{m+n}=x_my_n+y_mx_n$. If $n\leq m$, then
    $x_{m-n}=x_mx_n-dy_my_n$ and $y_{m-n}=y_mx_n-x_my_n$.
 1. $x_{n+2}=2ax_{n+1}-x_n$ and $y_{n+2}=2ay_{n+1}-y_n$.
-1. The sequences $(x_n)$ and $(y_n)$ are strictly increasing, $x_n\geq a^n>n$ and
+1. The sequences $(x_n)$ and $(y_n)$ are strictly increasing, $x_n\geq a^n>n$, and
    $y_n\geq n$. Also $x_{n+1}\geq ax_n$.
 1. $y_n\equiv n\pmod{a-1}$ and $y_n\equiv n\pmod2$.
 1. If $b\geq2$ and $c$ are natural numbers with $a\equiv b\pmod c$, then
@@ -187,7 +187,7 @@ Let $a\geq2$, $d=a^2-1$, $x_n=x_n(a)$ and $y_n=y_n(a)$, and let $m,n\in\mathbb{N
 
 :::{prf:proof}
 Let $\omega=a+\sqrt d$ and $\bar\omega=a-\sqrt d$, so that $\omega\bar\omega=a^2-d=1$,
-$x_n+y_n\sqrt d=\omega^n$ and, in the same way, $x_n-y_n\sqrt d=\bar\omega^n$.
+$x_n+y_n\sqrt d=\omega^n$, and, in the same way, $x_n-y_n\sqrt d=\bar\omega^n$.
 
 (1) The product of $\omega^n$ and $\bar\omega^n$ is $1$. A common divisor of $x_n$ and $y_n$
 divides $1$.
@@ -206,7 +206,7 @@ $(n)$ satisfies the same recurrence, and $y_0=0$ and $y_1=1$, so $y_n\equiv n$ b
 Modulo $2$, (3) gives $y_{n+2}\equiv y_n$, so $y_n\equiv n$ by induction.
 
 (6) This follows by induction on $n$ from the definition, since $x_{n+1}$ and $y_{n+1}$ are
-obtained from $x_n$, $y_n$ and $a$ by additions, subtractions and multiplications.
+obtained from $x_n$, $y_n$, and $a$ by additions, subtractions, and multiplications.
 :::
 
 :::{prf:theorem} Solutions of the Pell equation
@@ -234,7 +234,7 @@ x'+y'\sqrt d=(x+y\sqrt d)(a-\sqrt d).
 $$
 
 In the same way $x'-y'\sqrt d=(x-y\sqrt d)(a+\sqrt d)$, and multiplication gives
-$x'^2-dy'^2=(x^2-dy^2)(a^2-d)=1$. From $x^2=dy^2+1$, $d=a^2-1$ and $y\geq1$ we get three
+$x'^2-dy'^2=(x^2-dy^2)(a^2-d)=1$. From $x^2=dy^2+1$, $d=a^2-1$, and $y\geq1$ we get three
 inequalities. First, $x^2=dy^2+1\leq dy^2+y^2=a^2y^2$, so $x\leq ay$ and $y'\geq0$. Second,
 $(a-1)^2y^2\leq dy^2<x^2$, so $(a-1)y<x$ and $y'<y$. Third,
 $a^2x^2=(d+1)(dy^2+1)>d^2y^2$, so $ax>dy$ and $x'>0$. By the induction hypothesis there is $n$
@@ -245,7 +245,7 @@ $x+y\sqrt d=(x_n+y_n\sqrt d)(a+\sqrt d)=x_{n+1}+y_{n+1}\sqrt d$, so $(x,y)=(x_{n
 :::{prf:proposition} Divisibility and congruences
 :label: prop-pell-congruences
 
-Let $a\geq2$, $x_n=x_n(a)$ and $y_n=y_n(a)$, and let $n,j,t\in\mathbb{N}$.
+Let $a\geq2$, $x_n=x_n(a)$, and $y_n=y_n(a)$, and let $n,j,t\in\mathbb{N}$.
 
 1. $y_n\mid y_t$ if and only if $n\mid t$.
 1. If $k\geq1$, then $x_{nk}\equiv x_n^k\pmod{y_n^2}$ and
@@ -334,13 +334,13 @@ and only if $k\leq y$ and one of the following two conditions is satisfied.
    x^2-(a^2-1)y^2=1,\qquad u^2-(a^2-1)v^2=1,\qquad s^2-(b^2-1)t^2=1,
    $$
 
-   $y^2\mid v$, $b\equiv1\pmod{4y}$, $b\equiv a\pmod u$, $s\equiv x\pmod u$ and
+   $y^2\mid v$, $b\equiv1\pmod{4y}$, $b\equiv a\pmod u$, $s\equiv x\pmod u$, and
    $t\equiv k\pmod{4y}$.
 :::
 
 :::{prf:proof}
 Suppose that $x=x_k(a)$ and $y=y_k(a)$. By {prf:ref}`prop-pell-basic`(4), $k\leq y$. If
-$k=0$, then (1) holds. Let $k\geq1$, so that $y\geq1$. We show (2). Let $m=2ky$, $u=x_m(a)$ and
+$k=0$, then (1) holds. Let $k\geq1$, so that $y\geq1$. We show (2). Let $m=2ky$, $u=x_m(a)$, and
 $v=y_m(a)$. The first two equations hold by {prf:ref}`prop-pell-basic`(1), and $v>0$. By
 {prf:ref}`prop-pell-congruences`(3), $y^2\mid y_{ky}(a)$, and $y_{ky}(a)\mid y_m(a)=v$ by
 {prf:ref}`prop-pell-congruences`(1). So $y^2\mid v$. By
@@ -393,8 +393,8 @@ are Diophantine.
 
 :::{prf:proof}
 By {prf:ref}`thm-pell-index-criterion`, the first set is described by polynomial equations in
-$a,k,x,y$ and further variables $u,v,s,t,b$, and by inequalities, divisibilities and congruences
-between such variables, the constant $1$ and the functions $y^2$ and $4y$. These conditions are
+$a,k,x,y$ and further variables $u,v,s,t,b$, and by inequalities, divisibilities, and congruences
+between such variables, the constant $1$, and the functions $y^2$ and $4y$. These conditions are
 combined by “and” and “or”, and the further variables are bound by “there are”.
 Each single condition is Diophantine by {prf:ref}`prop-diophantine-arithmetic` and
 {prf:ref}`prop-diophantine-closure`(3), and the combination is Diophantine by
@@ -409,8 +409,8 @@ Let $m,n,k\in\mathbb{N}$. The equation $m=n^k$ holds if and only if one of the f
 conditions is satisfied.
 
 1. $k=0$ and $m=1$.
-1. $k>0$, $n=0$ and $m=0$.
-1. $k>0$, $n>0$, and there are $w,a,t,z\in\mathbb{N}$ with $a>1$, $n\leq w$, $k\leq w$ and
+1. $k>0$, $n=0$, and $m=0$.
+1. $k>0$, $n>0$, and there are $w,a,t,z\in\mathbb{N}$ with $a>1$, $n\leq w$, $k\leq w$, and
 
    $$
    a^2-((w+1)^2-1)(wz)^2=1,\qquad 2an=t+n^2+1,\qquad m<t,
@@ -473,7 +473,7 @@ and the additional condition that $(a,k,p,q)$ belongs to the first set of
 {prf:ref}`cor-pell-diophantine`. The congruence can be written without subtraction,
 as $p+qn\equiv qa+m\pmod t$. So the third condition states the existence of
 $w,a,t,z,p,q\in\mathbb{N}$ with properties that are Diophantine by
-{prf:ref}`prop-diophantine-arithmetic`, {prf:ref}`cor-pell-diophantine` and
+{prf:ref}`prop-diophantine-arithmetic`, {prf:ref}`cor-pell-diophantine`, and
 {prf:ref}`prop-diophantine-closure`(3). By
 {prf:ref}`prop-diophantine-closure`(1) and (2) the set of the $(m,n,k)$ with
 $m=n^k$ is Diophantine.
@@ -506,12 +506,12 @@ growth.
 In the address to the congress in Paris in 1900 Hilbert asked, as the tenth of a list of
 problems, for a procedure that decides in finitely many steps whether a polynomial equation with
 integer coefficients is solvable in integers {cite:p}`Hilbert1900`. That there is none was
-proved in 1970, in steps due to Davis, Robinson, Putnam and Matiyasevich. Around 1950 Davis
+proved in 1970, in steps due to Davis, Robinson, Putnam, and Matiyasevich. Around 1950 Davis
 conjectured that every enumerable set is Diophantine, and came close to it with a representation
 in which a single bounded universal quantifier is needed besides the existential ones
 {cite:p}`Davis1953`. At the same time Robinson studied the sets that existential formulas define
 in arithmetic, and showed that exponentiation is Diophantine if some Diophantine relation has
-exponential growth {cite:p}`Robinson1952`. In 1961 Davis, Putnam and Robinson proved that every
+exponential growth {cite:p}`Robinson1952`. In 1961 Davis, Putnam, and Robinson proved that every
 enumerable set is exponential Diophantine {cite:p}`DavisPutnamRobinson1961`. The last step is
 {prf:ref}`thm-matiyasevich-exponentiation`(1), which Matiyasevich announced in 1970
 {cite:p}`Matiyasevich1970` and proved in full in Theorem 2, p. 23 of {cite}`Matijasevic1971`.
