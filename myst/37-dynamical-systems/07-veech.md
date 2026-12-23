@@ -20,6 +20,9 @@ $g\neq 1$. In particular, $G$ acts freely on $M(G)$
 free action on a nonempty compact space.
 :::
 
+This does not extend to all increasing unions of compact groups, nor to all abelian groups with a
+topology determined by a sequence of compact sets, as is shown in [](#sec-torsion-fixed-points).
+
 :::{prf:corollary}
 :label: cor-lc-not-ea
 

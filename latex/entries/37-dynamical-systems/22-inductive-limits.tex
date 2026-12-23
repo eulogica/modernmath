@@ -20,6 +20,10 @@ $u\mapsto\mathrm{diag}(u,1)$ this defines the groups $SU(\infty)$,
 $SO(\infty)$, $Sp(\infty)$, $U(\infty)$, and $O(\infty)$.
 \end{definition}
 
+Theorem~\ref{thm:union-locally-compact-groups} proves that the final topology is a Hausdorff
+group topology, more generally for increasing unions of locally compact groups. The groups
+of Definition~\ref{def:final-topology} are $k_\omega$-groups in the sense of Page~\ref{sec:k-omega-groups}.
+
 For a compact Lie group $K$, write $K^0$ for its identity component. Since
 $K/K^0$ is finite and an abelian identity component is a torus (the trivial
 group allowed as a zero-dimensional torus), a compact Lie group $K$ is solvable
@@ -49,6 +53,7 @@ $K_n$-equivariant. If every $X_n$ is metrizable, so is $X$.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Lemma~2.1]{CodenottiGeissLupini2026}}
 The compatibility equations $p_n(x_{n+1})=x_n$ define closed subsets
 of the compact product $\prod_nX_n$. Every finite collection of these
 equations is satisfiable: choose the largest relevant coordinate and
@@ -157,7 +162,8 @@ $D_L\to D_K$.
 \begin{proof}
 \uses{lem:ind-inverse-action}
 \source{\cite[Section~7, especially Theorem~7.1 and Corollary~7.2]{Illman1983};
-  \cite[Remark~6.2]{Illman1983}}
+  \cite[Remark~6.2]{Illman1983};
+  \cite[Proposition~4.1]{CodenottiGeissLupini2026}}
 The restricted smooth action of $K$ on $D_L$ admits a $K$-CW
 structure, by equivariant triangulation for smooth compact Lie group
 actions, including the boundary case.
@@ -209,6 +215,7 @@ particular, $G$ is not extremely amenable.
 
 \begin{proof}
 \uses{lem:ind-bonding, lem:ind-inverse-action}
+\source{\cite[Theorem~4.3]{CodenottiGeissLupini2026}}
 Discarding the finitely many stages before $K_j$ does not change the
 union or its final topology. Choose $D_n=D_{K_n}$ for $n\ge j$.
 Lemma~\ref{lem:ind-bonding} provides $K_n$-equivariant maps
@@ -293,6 +300,7 @@ $\operatorname{Sp}(1)$-fixed point, respectively.
 
 \begin{proof}
 \uses{thm:lupini-inductive}
+\source{\cite[Corollary~4.4]{CodenottiGeissLupini2026}}
 The compact Lie groups $\operatorname{SU}(2)$, $\operatorname{SO}(3)$, and
 $\operatorname{Sp}(1)\cong\operatorname{SU}(2)$ are connected and nonabelian. Apply
 Theorem~\ref{thm:lupini-inductive} at these stages. The real and quaternionic block
@@ -353,7 +361,8 @@ Hausdorff group $bG$ with a continuous homomorphism $\eta_G:G\to bG$
 having dense image, such that every continuous homomorphism from $G$
 to a compact Hausdorff group factors uniquely through $\eta_G$ by a
 continuous homomorphism. A group with $bG=\{1\}$ is called
-\emph{minimally almost periodic}.
+\emph{minimally almost periodic}. These notions are treated on
+Page~\ref{sec:bohr-compactification}.
 
 \begin{lemma}\label{lem:ind-no-finite-representations}
 \origin{\cite[Lemma~5.1]{LupiniInductive2026}}
@@ -394,6 +403,7 @@ The last two Bohr maps are the determinants.
 
 \begin{proof}
 \uses{lem:ind-no-finite-representations}
+\source{\cite[Proposition~A.1]{CodenottiGeissLupini2026}}
 If $G$ is one of the first three groups and $\phi:G\to C$ is a
 continuous homomorphism to a compact Hausdorff group, compose $\phi$
 with every finite-dimensional continuous unitary representation of
@@ -424,7 +434,8 @@ is the minimal flow admitting a continuous equivariant surjection onto
 every minimal $G$-flow; it exists and is unique up to isomorphism.
 We prove that the classical groups considered here have universal
 minimal flows containing $\beta\mathbb N$. The embedding is topological;
-no prescribed action on $\beta\mathbb N$ is asserted.
+no prescribed action on $\beta\mathbb N$ is asserted. Page~\ref{sec:meagre-orbits}
+gives the same conclusion for all $k_\omega$-groups that have a minimal flow with a meagre orbit.
 
 
 \subsubsection{Finite-stage orbits and commuting tails}
@@ -438,6 +449,7 @@ topology, is a compact group isomorphic to $N_K(L)/L$.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[Lemma~4.5]{CodenottiGeissLupini2026}}
 A $K$-equivariant homeomorphism is determined by the image $aL$ of
 $L$. Since a bijective equivariant map preserves stabilisers, we have
 $aLa^{-1}=L$, so $a\in N_K(L)$. Conversely, each $a\in N_K(L)$
@@ -475,6 +487,7 @@ Then $K_ny$ is nowhere dense in $Y$ for every $n$ and $y\in Y$.
 
 \begin{proof}
 \uses{lem:ind-compact-centralizer, prop:ind-bohr-classical}
+\source{\cite[Propositions~4.6 and~4.15]{CodenottiGeissLupini2026}}
 Suppose $A=\operatorname{Int}(K_ny)$ is nonempty. Minimality implies
 that the translates $gA$, $g\in G$, cover $Y$. Choose a finite
 subcover $g_1A,\ldots,g_rA$, and a stage $K_N$ containing $K_n$ and
@@ -633,6 +646,7 @@ nonmetrizable.
 
 \begin{proof}
 \uses{lem:ind-final-open-separation, lem:ind-semisimple-witness, lem:ind-stage-orbits-nowhere-dense, prop:ind-basso-zucker}
+\source{\cite[Corollary~4.13 and Theorem~4.16]{CodenottiGeissLupini2026}}
 Choose the compact metrizable minimal flow $Y$ from
 Lemma~\ref{lem:ind-semisimple-witness}. Its subgroup $G_{\mathrm{ss}}$ acts nontrivially,
 since $L_0\le G_{\mathrm{ss}}$ and $Y^{L_0}=\varnothing$. Thus every finite-stage
@@ -703,6 +717,9 @@ then
 \end{equation}
 is a weak equivalence.
 This formulation requires neither $B$ nor $Y$ to be simply connected.
+Page~\ref{sec:infinite-loop-spaces} treats these facts in more detail, and
+Page~\ref{sec:torsion-fixed-points} uses them for elements of all prime orders and for
+other groups that are infinite loop spaces.
 
 \begin{lemma}\label{lem:ind-no-odd-stable-su}
 \origin{\cite[Lemma~7.2]{LupiniInductive2026}}
@@ -799,6 +816,7 @@ their universal minimal actions are nonfree.
 
 \begin{proof}
 \uses{lem:ind-no-odd-stable-su}
+\source{\cite[Corollary~5.11]{CodenottiGeissLupini2026}}
 Let $Z$ be a nonempty compact $\operatorname{SU}(\infty)$-flow and suppose $Z^a$ is
 empty. Continuous real functions separate points. Compactness
 therefore supplies $u_1,\ldots,u_r\in C(Z,\mathbb R)$ such that
@@ -826,14 +844,15 @@ minimal flow of each group.
 \end{proof}
 
 \begin{remark}\label{rem:ind-pestov-question-four}
-\uses{prop:ind-involution-fixed}
+\uses{prop:ind-involution-fixed, thm:abelian-k-omega-ea}
 \source{\cite[p.~440]{Pestov2007}}
 The final-topology group $\operatorname{SU}(\infty)=\bigcup_n\operatorname{SU}(n)$ is a
 $k_\omega$-space, since the stages are compact and determine its closed
 sets. By Proposition~\ref{prop:ind-involution-fixed}, this
 $k_\omega$-group admits no free action on a nonempty compact Hausdorff
 space. The proof gives the same conclusion for all five classical
-limits.
+limits. There are also abelian $k_\omega$-groups without free actions on nonempty compact
+spaces, by Theorem~\ref{thm:abelian-k-omega-ea}.
 \end{remark}
 
 
@@ -1161,7 +1180,11 @@ Both questions have a negative answer, by Theorems~\ref{thm:lupini-inductive}
 and~\ref{thm:lupini-inductive-free}. The results of the section are due to Codenotti, Gei{\ss}, and Lupini.
 They come from a preprint posted on Zenodo, which has not been refereed; its posted version, of
 13 September 2026, lists Codenotti and Lupini as its authors \cite{LupiniInductive2026}. The question in
-Remark~\ref{rem:ind-solvable-stages} is theirs.
+Remark~\ref{rem:ind-solvable-stages} is theirs. A manuscript of the three authors of December 2026, which has
+not been refereed either, contains a part of these results with variants of the proofs, extends
+them to other groups with a topology determined by compact sets, and shows that there are abelian groups of this kind
+without free actions on compact spaces \cite{CodenottiGeissLupini2026}. The new results are on
+Pages~\ref{sec:torsion-fixed-points} and~\ref{sec:meagre-orbits}.
 
 The actions without fixed points start from work of Oliver of 1976. Oliver determined the families of
 subgroups of a compact Lie group for which there is a smooth action on a disk such that the fixed-point

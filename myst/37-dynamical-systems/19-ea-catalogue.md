@@ -44,6 +44,9 @@ group, with the topology of convergence in measure, is extremely amenable.
 infinite monothetic extremely amenable Polish group.
 :::
 
+There are also extremely amenable abelian groups whose topology is determined by a sequence of
+compact sets ({prf:ref}`thm-abelian-k-omega-ea`); each of their elements has order at most $2$.
+
 (sec-wlp)=
 ## Additive groups of $L^p$ for $0<p<1$
 

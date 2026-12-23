@@ -1,5 +1,5 @@
 ---
-description: "Topological and Polish groups, locally compact groups, Pontryagin duality, unitary representations, topological groupoids, and properly discontinuous actions."
+description: "Topological and Polish groups, locally compact groups, Pontryagin duality, Bohr compactifications, free Boolean groups, unitary representations, topological groupoids, and properly discontinuous actions."
 ---
 
 (sec-about-topological-groups)=
@@ -12,7 +12,7 @@ topological groups whose topology is separable and completely metrizable, and
 their main classes; locally compact groups, Pontryagin duality, and
 categories of topological abelian groups; unitary representations of locally
 compact groups and Moore groups; topological groupoids and their
-cohomology; semigroups of ultrafilters; and the properly discontinuous actions of discrete groups. Permanent tags assigned in this area
+cohomology; semigroups of ultrafilters; increasing unions of groups, free Boolean groups, and Bohr compactifications; and the properly discontinuous actions of discrete groups. Permanent tags assigned in this area
 begin with F; items that already had a tag keep it.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
@@ -30,7 +30,10 @@ linear groups. It then turns to [Polish groups and their metrics](#sec-polish-gr
 [subgroups, quotients, and homomorphisms](#sec-subgroups-quotients), and
 [universal Polish groups](#sec-universal), and takes up the main classes of Polish groups in
 turn: [non-Archimedean groups](#sec-non-archimedean), [TSI groups](#sec-tsi),
-[CLI groups](#sec-cli), and [abelian groups](#sec-abelian). It treats the
+[CLI groups](#sec-cli), and [abelian groups](#sec-abelian). It treats increasing unions of groups and
+[the groups whose topology is determined by a sequence of compact sets](#sec-k-omega-groups),
+[free Boolean topological groups](#sec-free-boolean-groups), the
+[Bohr compactification](#sec-bohr-compactification) with the minimally almost periodic groups, and the
 idempotents of compact semigroups and the
 [semigroup of the ultrafilters on a semigroup](#sec-ultrafilter-semigroups). It ends with
 [topological groupoids and their continuous cohomology](#sec-topological-groupoids), the
@@ -88,7 +91,8 @@ of their group C*-algebras, defined in the same area
 
 **Conventions.** The pages on topological groups in general, from
 [](#sec-topological-groups) to [](#sec-groups-of-units) and from
-[](#sec-pontryagin-duality) to [](#sec-van-dantzig), and
+[](#sec-pontryagin-duality) to [](#sec-van-dantzig), from
+[](#sec-k-omega-groups) to [](#sec-bohr-compactification), and
 [](#sec-properly-discontinuous-actions)
 do not assume that topological groups are Hausdorff; locally compact and
 compact groups are. The identity of a group $G$ is $e_G$, or $e$, and

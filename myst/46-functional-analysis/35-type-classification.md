@@ -55,9 +55,55 @@ of *type II$_\infty$* if it is moreover properly infinite, and of
 *type III* if it is purely infinite. For a cardinal $n$, finite or infinite, a type I
 von Neumann algebra is of *type I$_n$* if its unit is the sum of $n$
 equivalent abelian projections. A von Neumann algebra is of type I, of type II, or
-of type III if and only if its commutant is of the
-same one of these three types;
-the subscripts may differ.
+of type III if and only if its commutant is of the same one of these three types,
+but the subscripts of the two algebras need not agree (see also {prf:ref}`ex-commutant-types`).
+:::
+
+:::{prf:example} Types of commutants
+:label: ex-commutant-types
+
+The subscripts of a von Neumann algebra and of its commutant can differ, in type I and in type II.
+
+1. Let $H$ and $K$ be Hilbert spaces of dimensions $n,k\geq1$, finite or infinite. On
+   $H\otimes K$ the factor $B(H)\otimes1$ is of type I$_n$, and its commutant
+   $1\otimes B(K)$ is of type I$_k$. For example, $M_2(\mathbb{C})\otimes1_3$, which acts on
+   $\mathbb{C}^2\otimes\mathbb{C}^3$, is of type I$_2$, and its commutant
+   $1_2\otimes M_3(\mathbb{C})$ is of type I$_3$.
+1. Let $N$ be a factor of type II$_1$ with its faithful normal tracial state $\tau$. In the
+   *standard representation*, $N$ acts by left multiplication on $L^2(N,\tau)$, the
+   completion of $N$ in the norm $\|x\|_2=\tau(x^*x)^{1/2}$, and its commutant $N'$ is also a
+   factor of type II$_1$. Let $K$ be a Hilbert space. The amplification $N\otimes1$ on
+   $L^2(N,\tau)\otimes K$ is isomorphic to $N$, hence of type II$_1$, and its commutant
+   $N'\mathbin{\bar\otimes}B(K)$ is of type II$_1$ if $K$ is finite-dimensional and nonzero, and
+   of type II$_\infty$ if $K$ is infinite-dimensional.
+:::
+
+:::{prf:proof}
+The commutants of the amplifications are given by
+{prf:ref}`prop-amplification-commutant`. The unit of $B(H)$ is the sum of $n$ equivalent
+projections of rank one, which are abelian, and (1) follows. In (2) the types of
+$N'\mathbin{\bar\otimes}B(K)$ follow from the type of $N'$ by {prf:ref}`thm-tensor-types`.
+
+The algebra $N'$ is a factor, since its centre is that of $N$, and it is of type II because
+$N$ is ({prf:ref}`def-vn-types`). It remains to show that $N'$ is finite. Let
+$\hat1\in L^2(N,\tau)$ be the class of the unit, a cyclic vector for $N$, and let $J$ be the
+conjugate-linear isometry of $L^2(N,\tau)$ with $J(y\hat1)=y^*\hat1$ for $y\in N$, so that
+$\langle J\xi,\eta\rangle=\langle J\eta,\xi\rangle$. For $a\in N'$ and $y\in N$,
+
+$$
+\langle Ja\hat1,y\hat1\rangle=\langle y^*\hat1,a\hat1\rangle=\langle a^*y^*\hat1,\hat1\rangle
+=\langle y^*a^*\hat1,\hat1\rangle=\langle a^*\hat1,y\hat1\rangle,
+$$
+
+so $Ja\hat1=a^*\hat1$. Hence, for $a,b\in N'$,
+
+$$
+\langle ab\hat1,\hat1\rangle=\langle b\hat1,Ja\hat1\rangle=\langle a\hat1,Jb\hat1\rangle
+=\langle ba\hat1,\hat1\rangle.
+$$
+
+So $a\mapsto\langle a\hat1,\hat1\rangle$ is a tracial state on the factor $N'$, that is, a
+centre-valued trace, and $N'$ is finite by {prf:ref}`prop-centre-valued-trace-finite`.
 :::
 
 :::{prf:theorem} Type decomposition

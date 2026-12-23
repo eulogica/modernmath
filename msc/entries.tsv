@@ -169,6 +169,9 @@ stem	primary	secondary	note
 22-topological-groups/11-tsi-groups	22A05	54H11	
 22-topological-groups/12-cli-groups	22A05	54H11 03E15	
 22-topological-groups/13-abelian	22A05	20K45 54H11	
+22-topological-groups/28-k-omega-groups	22A05	54D50 54B15 54H11	spaces and groups determined by a sequence of compact sets (54D50); final topologies (54B15)
+22-topological-groups/29-free-boolean-groups	22A05	54H11 20K45 55P10	free Boolean topological groups and their contractibility (55P10)
+22-topological-groups/30-bohr-compactification	22A05	43A60 22C05 22B05	Bohr compactifications, minimally almost periodic groups (43A60); compact groups (22C05); the dual of a locally compact abelian group (22B05)
 22-topological-groups/14-topological-groupoids	22A22	20L05 37B05	
 22-topological-groups/15-cohomological-length-groupoids	22A22	03E15 18G99 46L40 46L57 54H05	
 22-topological-groups/16-exactness-amenability-groupoids	22A22	46L55 46L06 43A07	
@@ -211,6 +214,9 @@ stem	primary	secondary	note
 37-dynamical-systems/31-fixed-infinite-torus-conjugacy	37B05	03E15	conjugacy of minimal homeomorphisms of the fixed infinite torus
 37-dynamical-systems/32-measurable-maps-umf	37B05	37A15 22A05	
 37-dynamical-systems/33-wreath-products-umf	37B05	22A05	
+37-dynamical-systems/34-fixed-points-of-torsion-elements	37B05	22A05 55M20 22C05	flows without free points (37B05); theorems of Borsuk-Ulam type (55M20)
+37-dynamical-systems/35-meagre-orbits	37B05	22A05 54H11 54E52	minimal flows with meagre orbits (54E52)
+37-dynamical-systems/36-bohr-recurrence	37B20	11B05 05C15 22A05	difference sets of syndetic sets (11B05); chromatic numbers of Cayley graphs of the integers (05C15); monothetic groups (22A05)
 37-dynamical-systems/30-periodic-points	37C25	37B02	
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
@@ -397,3 +403,7 @@ stem	primary	secondary	note
 54-general-topology/05-perfect-sets	54H05	03E15 54E50	perfect sets, the Cantor-Bendixson theorem and Cantor sets, as in descriptive set theory; schemes in complete metric spaces (54E50)
 54-general-topology/06-automatic-continuity	54H11	22A05 54E52	
 54-general-topology/07-operator-image-topology	54H05	57N20 46A04 47A05 47B10	absolute Borel classes of operator images and their universality (54H05); Z-sets, strong universality and absorbing spaces (57N20); operator images of Fréchet spaces (46A04, 47A05); nuclear operators (47B10)
+55-algebraic-topology/01-borsuk-ulam	55M20	55M35 57S17	coincidences of maps and Lefschetz numbers (55M20); actions of finite groups on spheres (55M35, 57S17)
+55-algebraic-topology/02-equivariant-cw-complexes	55P91	57S15 55N91	equivariant homotopy theory (55P91); compact Lie groups of transformations (57S15)
+55-algebraic-topology/03-infinite-loop-spaces	55P47	55S37 55P60 55R35	maps from infinite loop spaces to finite complexes (55S37); profinite completions (55P60); classifying spaces of groups (55R35)
+55-algebraic-topology/04-homotopy-groups-cw-complexes	55Q05	55P10 58B05	homotopy equivalences (55P10); the unitary group of a Hilbert space (58B05)
