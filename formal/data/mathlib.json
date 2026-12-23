@@ -307,6 +307,30 @@
    "start": 407,
    "kind": "lemma"
   },
+  "AlexandrovDiscrete": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 36,
+   "end": 39,
+   "start": 33,
+   "kind": "class"
+  },
+  "AlexandrovDiscrete.toFirstCountable": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 204,
+   "end": 205,
+   "start": 204,
+   "kind": "instance"
+  },
+  "AlexandrovDiscrete.toLocallyCompactSpace": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 207,
+   "end": 210,
+   "start": 207,
+   "kind": "instance"
+  },
   "AlgHom.norm_toStrongDual_toNonUnitalAlgHom": {
    "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
@@ -8478,6 +8502,14 @@
    "start": 978,
    "kind": "lemma"
   },
+  "DiscreteTopology.toAlexandrovDiscrete": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 54,
+   "end": 55,
+   "start": 54,
+   "kind": "instance"
+  },
   "DiscreteTopology.toT2Space": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
    "module": "Mathlib.Topology.Separation.Hausdorff",
@@ -9878,6 +9910,14 @@
    "line": 840,
    "end": 841,
    "start": 840,
+   "kind": "instance"
+  },
+  "Finite.toAlexandrovDiscrete": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 57,
+   "end": 58,
+   "start": 57,
    "kind": "instance"
   },
   "Finite.toSecondCountableTopology": {
@@ -17107,6 +17147,14 @@
    "start": 727,
    "kind": "theorem"
   },
+  "IndiscreteTopology.toAlexandrovDiscrete": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 51,
+   "end": 52,
+   "start": 51,
+   "kind": "instance"
+  },
   "Infinite.natEmbedding": {
    "file": "Mathlib/Data/Fintype/EquivFin.lean",
    "module": "Mathlib.Data.Fintype.EquivFin",
@@ -17524,6 +17572,17 @@
    "end": 193,
    "start": 186,
    "kind": "theorem"
+  },
+  "IrreducibleSpace": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 170,
+   "end": 171,
+   "start": 167,
+   "kind": "class",
+   "stacks": [
+    "004V"
+   ]
   },
   "IsAddFreimanHom": {
    "file": "Mathlib/Combinatorics/Additive/FreimanHom.lean",
@@ -19318,6 +19377,81 @@
    "start": 564,
    "kind": "theorem"
   },
+  "IsGenericPoint": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 38,
+   "end": 39,
+   "start": 36,
+   "kind": "def",
+   "stacks": [
+    "004X"
+   ]
+  },
+  "IsGenericPoint.eq": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 78,
+   "end": 79,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "IsGenericPoint.image": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 90,
+   "end": 92,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "IsGenericPoint.inseparable": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 73,
+   "end": 75,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "IsGenericPoint.isClosed": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 67,
+   "end": 68,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "IsGenericPoint.isIrreducible": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 70,
+   "end": 71,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "IsGenericPoint.mem": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 64,
+   "end": 65,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "IsGenericPoint.mem_closed_set_iff": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 87,
+   "end": 88,
+   "start": 87,
+   "kind": "theorem"
+  },
+  "IsGenericPoint.mem_open_set_iff": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 81,
+   "end": 82,
+   "start": 81,
+   "kind": "theorem"
+  },
   "IsGreatest.csSup_eq": {
    "file": "Mathlib/Order/ConditionallyCompletePartialOrder/Basic.lean",
    "module": "Mathlib.Order.ConditionallyCompletePartialOrder.Basic",
@@ -19547,6 +19681,44 @@
    "end": 111,
    "start": 108,
    "kind": "lemma"
+  },
+  "IsHomeomorph.topologicalKrullDim_eq": {
+   "file": "Mathlib/Topology/KrullDimension.lean",
+   "module": "Mathlib.Topology.KrullDimension",
+   "line": 51,
+   "end": 57,
+   "start": 50,
+   "kind": "theorem"
+  },
+  "IsIrreducible": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 48,
+   "end": 49,
+   "start": 45,
+   "kind": "def",
+   "stacks": [
+    "004V"
+   ]
+  },
+  "IsIrreducible.image": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 223,
+   "end": 225,
+   "start": 222,
+   "kind": "theorem",
+   "stacks": [
+    "0379"
+   ]
+  },
+  "IsIrreducible.isConnected": {
+   "file": "Mathlib/Topology/Connected/Basic.lean",
+   "module": "Mathlib.Topology.Connected.Basic",
+   "line": 67,
+   "end": 68,
+   "start": 67,
+   "kind": "theorem"
   },
   "IsLUB.exists_seq_monotone_tendsto": {
    "file": "Mathlib/Topology/Order/IsLUB.lean",
@@ -21051,6 +21223,33 @@
    "start": 122,
    "kind": "theorem"
   },
+  "IsPreirreducible": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 42,
+   "end": 43,
+   "start": 41,
+   "kind": "def"
+  },
+  "IsPreirreducible.preimage_of_dense_isPreirreducible_fiber": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 408,
+   "end": 418,
+   "start": 407,
+   "kind": "lemma",
+   "stacks": [
+    "004Z"
+   ]
+  },
+  "IsPreirreducible.subset_irreducible": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 379,
+   "end": 393,
+   "start": 378,
+   "kind": "theorem"
+  },
   "IsProperLinearSet": {
    "file": "Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean",
    "module": "Mathlib.ModelTheory.Arithmetic.Presburger.Semilinear.Defs",
@@ -22380,6 +22579,49 @@
    "end": 459,
    "start": 456,
    "kind": "def"
+  },
+  "JacobsonSpace": {
+   "file": "Mathlib/Topology/JacobsonSpace.lean",
+   "module": "Mathlib.Topology.JacobsonSpace",
+   "line": 70,
+   "end": 71,
+   "start": 67,
+   "kind": "class",
+   "stacks": [
+    "005U"
+   ]
+  },
+  "JacobsonSpace.closure_inter_closedPoints_eq_closure": {
+   "file": "Mathlib/Topology/JacobsonSpace.lean",
+   "module": "Mathlib.Topology.JacobsonSpace",
+   "line": 109,
+   "end": 117,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "JacobsonSpace.discreteTopology": {
+   "file": "Mathlib/Topology/JacobsonSpace.lean",
+   "module": "Mathlib.Topology.JacobsonSpace",
+   "line": 149,
+   "end": 161,
+   "start": 149,
+   "kind": "lemma"
+  },
+  "JacobsonSpace.of_isClosedEmbedding": {
+   "file": "Mathlib/Topology/JacobsonSpace.lean",
+   "module": "Mathlib.Topology.JacobsonSpace",
+   "line": 141,
+   "end": 147,
+   "start": 141,
+   "kind": "lemma"
+  },
+  "JacobsonSpace.of_isOpenEmbedding": {
+   "file": "Mathlib/Topology/JacobsonSpace.lean",
+   "module": "Mathlib.Topology.JacobsonSpace",
+   "line": 133,
+   "end": 139,
+   "start": 133,
+   "kind": "lemma"
   },
   "Joined": {
    "file": "Mathlib/Topology/Connected/PathConnected.lean",
@@ -34500,6 +34742,14 @@
    "start": 1189,
    "kind": "lemma"
   },
+  "Pi.instAlexandrovDiscreteOfFinite": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 229,
+   "end": 233,
+   "start": 229,
+   "kind": "instance"
+  },
   "Pi.instHeytingAlgebra": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
@@ -35203,6 +35453,14 @@
    "end": 36,
    "start": 32,
    "kind": "theorem"
+  },
+  "PreirreducibleSpace": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 163,
+   "end": 165,
+   "start": 161,
+   "kind": "class"
   },
   "Preorder.topology": {
    "file": "Mathlib/Topology/Order/Basic.lean",
@@ -36207,6 +36465,17 @@
    "start": 567,
    "kind": "class"
   },
+  "QuasiSober": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 108,
+   "end": 109,
+   "start": 106,
+   "kind": "class",
+   "stacks": [
+    "004X"
+   ]
+  },
   "Quotient.compactSpace": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
    "module": "Mathlib.Topology.Compactness.Compact",
@@ -36374,6 +36643,14 @@
    "end": 1127,
    "start": 1125,
    "kind": "theorem"
+  },
+  "R1Space.quasiSober": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 245,
+   "end": 252,
+   "start": 240,
+   "kind": "instance"
   },
   "R1Space.t2Space_iff_t0Space": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -41704,6 +41981,14 @@
    "start": 118,
    "kind": "theorem"
   },
+  "Specialization.isOpen_toEquiv_preimage": {
+   "file": "Mathlib/Topology/Specialization.lean",
+   "module": "Mathlib.Topology.Specialization",
+   "line": 73,
+   "end": 74,
+   "start": 73,
+   "kind": "lemma"
+  },
   "Specializes": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
    "module": "Mathlib.Topology.Defs.Filter",
@@ -43938,6 +44223,14 @@
    "start": 112,
    "kind": "instance"
   },
+  "TopologicalSpace.IrreducibleCloseds.orderIsoOfIsOpenEmbedding": {
+   "file": "Mathlib/Topology/Sets/Closeds.lean",
+   "module": "Mathlib.Topology.Sets.Closeds",
+   "line": 517,
+   "end": 535,
+   "start": 517,
+   "kind": "def"
+  },
   "TopologicalSpace.IsCompletelyMetrizableSpace": {
    "file": "Mathlib/Topology/Metrizable/CompletelyMetrizable.lean",
    "module": "Mathlib.Topology.Metrizable.CompletelyMetrizable",
@@ -44168,6 +44461,22 @@
    "line": 64,
    "end": 67,
    "start": 64,
+   "kind": "lemma"
+  },
+  "TopologicalSpace.IsOpenCover.jacobsonSpace_iff": {
+   "file": "Mathlib/Topology/JacobsonSpace.lean",
+   "module": "Mathlib.Topology.JacobsonSpace",
+   "line": 169,
+   "end": 192,
+   "start": 169,
+   "kind": "lemma"
+  },
+  "TopologicalSpace.IsOpenCover.quasiSober_iff_forall": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 213,
+   "end": 228,
+   "start": 213,
    "kind": "lemma"
   },
   "TopologicalSpace.IsSeparable": {
@@ -44433,6 +44742,76 @@
    "end": 150,
    "start": 149,
    "kind": "instance"
+  },
+  "TopologicalSpace.NoetherianSpace": {
+   "file": "Mathlib/Topology/NoetherianSpace.lean",
+   "module": "Mathlib.Topology.NoetherianSpace",
+   "line": 51,
+   "end": 51,
+   "start": 50,
+   "kind": "abbrev"
+  },
+  "TopologicalSpace.NoetherianSpace.discrete": {
+   "file": "Mathlib/Topology/NoetherianSpace.lean",
+   "module": "Mathlib.Topology.NoetherianSpace",
+   "line": 140,
+   "end": 141,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "TopologicalSpace.NoetherianSpace.exists_finite_set_isClosed_irreducible": {
+   "file": "Mathlib/Topology/NoetherianSpace.lean",
+   "module": "Mathlib.Topology.NoetherianSpace",
+   "line": 176,
+   "end": 184,
+   "start": 175,
+   "kind": "theorem"
+  },
+  "TopologicalSpace.NoetherianSpace.exists_isOpen_nonempty_subset_irreducibleComponent": {
+   "file": "Mathlib/Topology/NoetherianSpace.lean",
+   "module": "Mathlib.Topology.NoetherianSpace",
+   "line": 203,
+   "end": 213,
+   "start": 202,
+   "kind": "theorem",
+   "stacks": [
+    "0052"
+   ]
+  },
+  "TopologicalSpace.NoetherianSpace.finite": {
+   "file": "Mathlib/Topology/NoetherianSpace.lean",
+   "module": "Mathlib.Topology.NoetherianSpace",
+   "line": 146,
+   "end": 147,
+   "start": 145,
+   "kind": "theorem"
+  },
+  "TopologicalSpace.NoetherianSpace.finite_coheight_one_of_closure_ne_univ": {
+   "file": "Mathlib/Topology/KrullDimension.lean",
+   "module": "Mathlib.Topology.KrullDimension",
+   "line": 131,
+   "end": 141,
+   "start": 126,
+   "kind": "lemma"
+  },
+  "TopologicalSpace.NoetherianSpace.finite_irreducibleComponents": {
+   "file": "Mathlib/Topology/NoetherianSpace.lean",
+   "module": "Mathlib.Topology.NoetherianSpace",
+   "line": 193,
+   "end": 200,
+   "start": 192,
+   "kind": "theorem",
+   "stacks": [
+    "0052"
+   ]
+  },
+  "TopologicalSpace.NoetherianSpace.iUnion": {
+   "file": "Mathlib/Topology/NoetherianSpace.lean",
+   "module": "Mathlib.Topology.NoetherianSpace",
+   "line": 132,
+   "end": 137,
+   "start": 132,
+   "kind": "theorem"
   },
   "TopologicalSpace.NonemptyCompacts.closure_finite_subsets": {
    "file": "Mathlib/Topology/Sets/VietorisTopology.lean",
@@ -45172,6 +45551,22 @@
    "start": 121,
    "kind": "theorem"
   },
+  "TopologicalSpace.noetherianSpace_of_surjective": {
+   "file": "Mathlib/Topology/NoetherianSpace.lean",
+   "module": "Mathlib.Topology.NoetherianSpace",
+   "line": 109,
+   "end": 112,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "TopologicalSpace.noetherianSpace_tfae": {
+   "file": "Mathlib/Topology/NoetherianSpace.lean",
+   "module": "Mathlib.Topology.NoetherianSpace",
+   "line": 80,
+   "end": 90,
+   "start": 80,
+   "kind": "theorem"
+  },
   "TopologicalSpace.ofClosed": {
    "file": "Mathlib/Topology/Basic.lean",
    "module": "Mathlib.Topology.Basic",
@@ -45451,6 +45846,22 @@
    "end": 91,
    "start": 82,
    "kind": "theorem"
+  },
+  "Topology.IsClosedEmbedding.preimage_closedPoints": {
+   "file": "Mathlib/Topology/JacobsonSpace.lean",
+   "module": "Mathlib.Topology.JacobsonSpace",
+   "line": 50,
+   "end": 53,
+   "start": 50,
+   "kind": "lemma"
+  },
+  "Topology.IsClosedEmbedding.quasiSober": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 180,
+   "end": 188,
+   "start": 180,
+   "kind": "lemma"
   },
   "Topology.IsClosedEmbedding.sigmaMk": {
    "file": "Mathlib/Topology/Constructions.lean",
@@ -45804,6 +46215,14 @@
    "start": 130,
    "kind": "structure"
   },
+  "Topology.IsInducing.alexandrovDiscrete": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 118,
+   "end": 124,
+   "start": 118,
+   "kind": "lemma"
+  },
   "Topology.IsInducing.closure_eq_preimage_closure_image": {
    "file": "Mathlib/Topology/Maps/Basic.lean",
    "module": "Mathlib.Topology.Maps.Basic",
@@ -46012,6 +46431,14 @@
    "start": 208,
    "kind": "theorem"
   },
+  "Topology.IsInducing.noetherianSpace": {
+   "file": "Mathlib/Topology/NoetherianSpace.lean",
+   "module": "Mathlib.Topology.NoetherianSpace",
+   "line": 70,
+   "end": 72,
+   "start": 70,
+   "kind": "theorem"
+  },
   "Topology.IsInducing.of_comp_iff": {
    "file": "Mathlib/Topology/Maps/Basic.lean",
    "module": "Mathlib.Topology.Maps.Basic",
@@ -46092,6 +46519,14 @@
    "start": 369,
    "kind": "lemma"
   },
+  "Topology.IsInducing.topologicalKrullDim_le": {
+   "file": "Mathlib/Topology/KrullDimension.lean",
+   "module": "Mathlib.Topology.KrullDimension",
+   "line": 46,
+   "end": 48,
+   "start": 45,
+   "kind": "theorem"
+  },
   "Topology.IsLawson.isTopologicalBasis": {
    "file": "Mathlib/Topology/Order/LawsonTopology.lean",
    "module": "Mathlib.Topology.Order.LawsonTopology",
@@ -46131,6 +46566,14 @@
    "end": 124,
    "start": 97,
    "kind": "theorem"
+  },
+  "Topology.IsOpenEmbedding.coheight_map": {
+   "file": "Mathlib/Topology/KrullDimension.lean",
+   "module": "Mathlib.Topology.KrullDimension",
+   "line": 73,
+   "end": 79,
+   "start": 73,
+   "kind": "lemma"
   },
   "Topology.IsOpenEmbedding.comp": {
    "file": "Mathlib/Topology/Maps/Basic.lean",
@@ -46186,6 +46629,22 @@
    "line": 1012,
    "end": 1014,
    "start": 1011,
+   "kind": "theorem"
+  },
+  "Topology.IsOpenEmbedding.preimage_closedPoints": {
+   "file": "Mathlib/Topology/JacobsonSpace.lean",
+   "module": "Mathlib.Topology.JacobsonSpace",
+   "line": 125,
+   "end": 131,
+   "start": 125,
+   "kind": "lemma"
+  },
+  "Topology.IsOpenEmbedding.quasiSober": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 190,
+   "end": 211,
+   "start": 190,
    "kind": "theorem"
   },
   "Topology.IsOpenEmbedding.separableSpace": {
@@ -46595,6 +47054,14 @@
    "end": 267,
    "start": 266,
    "kind": "lemma"
+  },
+  "Topology.IsUpperSet.toAlexandrovDiscrete": {
+   "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+   "module": "Mathlib.Topology.Order.UpperLowerSetTopology",
+   "line": 243,
+   "end": 244,
+   "start": 243,
+   "kind": "instance"
   },
   "Topology.IsUpperSet.upperSet_le_upper": {
    "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
@@ -50725,6 +51192,46 @@
    "start": 156,
    "kind": "theorem"
   },
+  "alexDiscEquivPreord": {
+   "file": "Mathlib/Topology/Order/Category/AlexDisc.lean",
+   "module": "Mathlib.Topology.Order.Category.AlexDisc",
+   "line": 82,
+   "end": 89,
+   "start": 80,
+   "kind": "def"
+  },
+  "alexandrovDiscrete_coinduced": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 199,
+   "end": 202,
+   "start": 199,
+   "kind": "lemma"
+  },
+  "alexandrovDiscrete_iSup": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 134,
+   "end": 139,
+   "start": 134,
+   "kind": "lemma"
+  },
+  "alexandrovDiscrete_iff_isClosed": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 45,
+   "end": 49,
+   "start": 45,
+   "kind": "lemma"
+  },
+  "alexandrovDiscrete_iff_nhds": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 188,
+   "end": 197,
+   "start": 188,
+   "kind": "lemma"
+  },
   "antilipschitzWith_iff_le_mul_dist": {
    "file": "Mathlib/Topology/MetricSpace/Antilipschitz.lean",
    "module": "Mathlib.Topology.MetricSpace.Antilipschitz",
@@ -51174,6 +51681,14 @@
    "start": 351,
    "kind": "theorem"
   },
+  "closedPoints": {
+   "file": "Mathlib/Topology/JacobsonSpace.lean",
+   "module": "Mathlib.Topology.JacobsonSpace",
+   "line": 36,
+   "end": 36,
+   "start": 35,
+   "kind": "def"
+  },
   "closed_nhdsSet_basis": {
    "file": "Mathlib/Topology/Separation/Regular.lean",
    "module": "Mathlib.Topology.Separation.Regular",
@@ -51296,6 +51811,14 @@
    "start": 198,
    "kind": "theorem"
   },
+  "closure_iUnion": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 109,
+   "end": 111,
+   "start": 109,
+   "kind": "lemma"
+  },
   "closure_indiscrete": {
    "file": "Mathlib/Topology/Order.lean",
    "module": "Mathlib.Topology.Order",
@@ -51342,6 +51865,14 @@
    "line": 77,
    "end": 81,
    "start": 77,
+   "kind": "theorem"
+  },
+  "closure_sUnion_irreducibleComponents_sdiff_singleton": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 361,
+   "end": 376,
+   "start": 361,
    "kind": "theorem"
   },
   "closure_subtype": {
@@ -53351,6 +53882,17 @@
    "start": 628,
    "kind": "theorem"
   },
+  "exists_mem_irreducibleComponents_subset_of_isIrreducible": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 124,
+   "end": 128,
+   "start": 123,
+   "kind": "lemma",
+   "stacks": [
+    "004W"
+   ]
+  },
   "exists_mem_nhdsSet_isCompact_mapsTo": {
    "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
    "module": "Mathlib.Topology.Compactness.LocallyCompact",
@@ -53766,6 +54308,38 @@
    "end": 1019,
    "start": 1017,
    "kind": "theorem"
+  },
+  "genericPoints": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 287,
+   "end": 287,
+   "start": 286,
+   "kind": "def"
+  },
+  "genericPoints.closure": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 334,
+   "end": 338,
+   "start": 334,
+   "kind": "lemma"
+  },
+  "genericPoints.component_surjective": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 322,
+   "end": 323,
+   "start": 322,
+   "kind": "lemma"
+  },
+  "genericPoints.equiv": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 331,
+   "end": 332,
+   "start": 331,
+   "kind": "def"
   },
   "geom_series_eq_inverse": {
    "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
@@ -54310,6 +54884,14 @@
    "start": 67,
    "kind": "theorem"
   },
+  "interior_iInter": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 102,
+   "end": 104,
+   "start": 102,
+   "kind": "lemma"
+  },
   "interior_iUnion_eq_empty_of_isClosed_nat": {
    "file": "Mathlib/Topology/Baire/Lemmas.lean",
    "module": "Mathlib.Topology.Baire.Lemmas",
@@ -54397,6 +54979,44 @@
    "end": 79,
    "start": 72,
    "kind": "theorem"
+  },
+  "irreducibleComponents": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 103,
+   "end": 104,
+   "start": 101,
+   "kind": "def",
+   "stacks": [
+    "004V"
+   ]
+  },
+  "irreducibleComponentsEquivOfIsPreirreducibleFiber": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 500,
+   "end": 517,
+   "start": 497,
+   "kind": "def",
+   "stacks": [
+    "037A"
+   ]
+  },
+  "irreducibleComponents_eq_maximals_closed": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 112,
+   "end": 121,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "irreducibleSetEquivPoints": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 159,
+   "end": 174,
+   "start": 158,
+   "kind": "def"
   },
   "isBounded_iff_of_bilipschitz": {
    "file": "Mathlib/Topology/MetricSpace/Bilipschitz.lean",
@@ -54638,6 +55258,17 @@
    "start": 535,
    "kind": "theorem"
   },
+  "isClosed_of_mem_irreducibleComponents": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 107,
+   "end": 110,
+   "start": 106,
+   "kind": "theorem",
+   "stacks": [
+    "004W"
+   ]
+  },
   "isClosed_of_spaced_out": {
    "file": "Mathlib/Topology/UniformSpace/Separation.lean",
    "module": "Mathlib.Topology.UniformSpace.Separation",
@@ -54741,6 +55372,14 @@
    "end": 1266,
    "start": 1265,
    "kind": "theorem"
+  },
+  "isClosed_singleton_of_isLocallyClosed_singleton": {
+   "file": "Mathlib/Topology/JacobsonSpace.lean",
+   "module": "Mathlib.Topology.JacobsonSpace",
+   "line": 119,
+   "end": 123,
+   "start": 119,
+   "kind": "lemma"
   },
   "isClosed_sum_iff": {
    "file": "Mathlib/Topology/Constructions/SumProd.lean",
@@ -55125,6 +55764,14 @@
    "start": 33,
    "kind": "theorem"
   },
+  "isGenericPoint_iff_specializes": {
+   "file": "Mathlib/Topology/Sober.lean",
+   "module": "Mathlib.Topology.Sober",
+   "line": 53,
+   "end": 54,
+   "start": 53,
+   "kind": "theorem"
+  },
   "isGreatest_mapClusterPt_limsup": {
    "file": "Mathlib/Topology/Order/LiminfLimsup.lean",
    "module": "Mathlib.Topology.Order.LiminfLimsup",
@@ -55188,6 +55835,49 @@
    "end": 184,
    "start": 169,
    "kind": "lemma"
+  },
+  "isIrreducible_iff_closure": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 75,
+   "end": 76,
+   "start": 74,
+   "kind": "theorem",
+   "stacks": [
+    "004W"
+   ]
+  },
+  "isIrreducible_iff_irreducibleSpace": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 250,
+   "end": 252,
+   "start": 250,
+   "kind": "theorem"
+  },
+  "isIrreducible_iff_sInter": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 279,
+   "end": 292,
+   "start": 275,
+   "kind": "theorem"
+  },
+  "isIrreducible_iff_sUnion_isClosed": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 307,
+   "end": 317,
+   "start": 305,
+   "kind": "theorem"
+  },
+  "isIrreducible_iff_singleton": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 712,
+   "end": 714,
+   "start": 712,
+   "kind": "theorem"
   },
   "isLUB_of_mem_closure": {
    "file": "Mathlib/Topology/Order/IsLUB.lean",
@@ -55493,6 +56183,14 @@
    "start": 546,
    "kind": "lemma"
   },
+  "isOpen_iff_forall_specializes": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 183,
+   "end": 185,
+   "start": 183,
+   "kind": "lemma"
+  },
   "isOpen_iff_mem_nhds": {
    "file": "Mathlib/Topology/Neighborhoods.lean",
    "module": "Mathlib.Topology.Neighborhoods",
@@ -55540,6 +56238,14 @@
    "end": 593,
    "start": 590,
    "kind": "theorem"
+  },
+  "isOpen_nhdsKer": {
+   "file": "Mathlib/Topology/AlexandrovDiscrete.lean",
+   "module": "Mathlib.Topology.AlexandrovDiscrete",
+   "line": 145,
+   "end": 146,
+   "start": 145,
+   "kind": "lemma"
   },
   "isOpen_pi_iff": {
    "file": "Mathlib/Topology/Constructions.lean",
@@ -55715,6 +56421,30 @@
    "line": 457,
    "end": 480,
    "start": 457,
+   "kind": "theorem"
+  },
+  "isPreirreducible_iff_forall_mem_subset_closure_singleton": {
+   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
+   "module": "Mathlib.Topology.Separation.Hausdorff",
+   "line": 693,
+   "end": 701,
+   "start": 693,
+   "kind": "theorem"
+  },
+  "isPreirreducible_iff_isClosed_union_isClosed": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 296,
+   "end": 303,
+   "start": 294,
+   "kind": "theorem"
+  },
+  "isPreirreducible_iff_subset_closure_inter_open": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 329,
+   "end": 339,
+   "start": 327,
    "kind": "theorem"
   },
   "isProperLinearSet_iff": {
@@ -56036,6 +56766,14 @@
    "end": 53,
    "start": 50,
    "kind": "theorem"
+  },
+  "jacobsonSpace_iff_locallyClosed": {
+   "file": "Mathlib/Topology/JacobsonSpace.lean",
+   "module": "Mathlib.Topology.JacobsonSpace",
+   "line": 80,
+   "end": 103,
+   "start": 80,
+   "kind": "lemma"
   },
   "jacobson_density": {
    "file": "Mathlib/RingTheory/SimpleModule/Basic.lean",
@@ -56721,6 +57459,14 @@
    "line": 85,
    "end": 86,
    "start": 85,
+   "kind": "theorem"
+  },
+  "mem_of_subset_sUnion_irreducibleComponents": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 352,
+   "end": 359,
+   "start": 352,
    "kind": "theorem"
   },
   "mem_residual": {
@@ -57629,6 +58375,22 @@
    "start": 685,
    "kind": "theorem"
   },
+  "preimage_mem_irreducibleComponents": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 468,
+   "end": 472,
+   "start": 468,
+   "kind": "lemma"
+  },
+  "preirreducibleSpace_iff_open_dense": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 342,
+   "end": 346,
+   "start": 341,
+   "kind": "theorem"
+  },
   "preperfect_iff_eq_relDerivedSet": {
    "file": "Mathlib/Topology/DerivedSet.lean",
    "module": "Mathlib.Topology.DerivedSet",
@@ -57951,6 +58713,14 @@
    "end": 525,
    "start": 524,
    "kind": "lemma"
+  },
+  "sUnion_irreducibleComponents": {
+   "file": "Mathlib/Topology/Irreducible.lean",
+   "module": "Mathlib.Topology.Irreducible",
+   "line": 348,
+   "end": 350,
+   "start": 348,
+   "kind": "theorem"
   },
   "schnirelmannDensity": {
    "file": "Mathlib/Combinatorics/Schnirelmann.lean",
@@ -59071,6 +59841,30 @@
    "end": 471,
    "start": 471,
    "kind": "lemma"
+  },
+  "topologicalKrullDim": {
+   "file": "Mathlib/Topology/KrullDimension.lean",
+   "module": "Mathlib.Topology.KrullDimension",
+   "line": 37,
+   "end": 38,
+   "start": 33,
+   "kind": "def"
+  },
+  "topologicalKrullDim_subspace_le": {
+   "file": "Mathlib/Topology/KrullDimension.lean",
+   "module": "Mathlib.Topology.KrullDimension",
+   "line": 61,
+   "end": 63,
+   "start": 59,
+   "kind": "theorem"
+  },
+  "topologicalKrullDim_zero_of_discreteTopology": {
+   "file": "Mathlib/Topology/KrullDimension.lean",
+   "module": "Mathlib.Topology.KrullDimension",
+   "line": 65,
+   "end": 71,
+   "start": 65,
+   "kind": "theorem"
   },
   "totallyBounded_closure": {
    "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",

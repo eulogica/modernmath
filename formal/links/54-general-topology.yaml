@@ -6168,3 +6168,272 @@ prop:lower-topology-meet:
       The declarations are instances for complete lattices. The second one is the dual statement, for joins and
       the upper topology.
     checked: 2026-12-23
+
+def:irreducible-space:
+  - decl: [IsPreirreducible, IsIrreducible, PreirreducibleSpace, IrreducibleSpace]
+    match: definition
+    note: >-
+      Mathlib defines the notions for subsets by means of the open sets of the whole space, and calls a
+      space irreducible if the set of all its points is. The theorem isIrreducible_iff_irreducibleSpace
+      states that a subset is irreducible if and only if it is an irreducible space.
+    checked: 2026-12-23
+  - decl: isIrreducible_iff_irreducibleSpace
+    match: related
+    note: >-
+      A subset is irreducible if and only if it is so as a subspace. This is the last claim of the
+      definition.
+    checked: 2026-12-23
+
+prop:irreducible-criteria:
+  - decl: [isIrreducible_iff_sInter, isIrreducible_iff_sUnion_isClosed, isPreirreducible_iff_isClosed_union_isClosed, isPreirreducible_iff_subset_closure_inter_open, preirreducibleSpace_iff_open_dense]
+    match: partial
+    note: >-
+      The first two declarations are the equivalence of (a) with (b) and with (c). The other three are
+      the versions of (d) and (e) for preirreducible sets, which can be empty. Condition (f) is not in
+      Mathlib.
+    checked: 2026-12-23
+  - decl: IsIrreducible.isConnected
+    match: partial
+    note: The last claim, that every irreducible set is connected.
+    checked: 2026-12-23
+
+prop:irreducible-closure:
+  - decl: [isIrreducible_iff_closure, IsPreirreducible.subset_irreducible, TopologicalSpace.IrreducibleCloseds.orderIsoOfIsOpenEmbedding]
+    match: partial
+    note: >-
+      The three declarations correspond to the three items. The second one is stated for sets between a
+      nonempty open set of the space and a preirreducible set that contains it. The third one is an
+      isomorphism of ordered sets for an open embedding instead of an open subset.
+    checked: 2026-12-23
+
+prop:irreducible-images:
+  - decl: [IsIrreducible.image, IsPreirreducible.preimage_of_dense_isPreirreducible_fiber]
+    match: partial
+    note: >-
+      The first declaration is item (1), for maps that are continuous on the set. The second one is item
+      (3) for preirreducible sets and fibres. The statement on products is not in Mathlib.
+    checked: 2026-12-23
+
+prop:irreducible-hausdorff:
+  - decl: [isPreirreducible_iff_forall_mem_subset_closure_singleton, isIrreducible_iff_singleton]
+    match: partial
+    note: >-
+      The first declaration is the second equivalence of item (1), for preirreducible sets, and the
+      second one is item (2). Item (3) is not stated in Mathlib.
+    checked: 2026-12-23
+
+def:irreducible-component:
+  - decl: irreducibleComponents
+    match: definition
+    note: The set of the irreducible components of a space, defined as the set of the maximal irreducible subsets.
+    checked: 2026-12-23
+
+thm:irreducible-components:
+  - decl: [exists_mem_irreducibleComponents_subset_of_isIrreducible, sUnion_irreducibleComponents, isClosed_of_mem_irreducibleComponents, irreducibleComponents_eq_maximals_closed]
+    match: partial
+    note: >-
+      The first two declarations are item (1), and the other two are item (2). Items (3) and (4) are not
+      stated in Mathlib.
+    checked: 2026-12-23
+
+prop:finitely-many-components:
+  - decl: [mem_of_subset_sUnion_irreducibleComponents, closure_sUnion_irreducibleComponents_sdiff_singleton]
+    match: same
+    note: The two declarations are the two items.
+    checked: 2026-12-23
+
+prop:irreducible-components-maps:
+  - decl: [preimage_mem_irreducibleComponents, irreducibleComponentsEquivOfIsPreirreducibleFiber]
+    match: partial
+    note: >-
+      The first declaration states, for an open embedding instead of an open subset, that the map in item
+      (1) has values in the set of the irreducible components. The second one is item (3), as an
+      isomorphism of ordered sets. Item (2) is not in Mathlib.
+    checked: 2026-12-23
+
+def:generic-point:
+  - decl: IsGenericPoint
+    match: definition
+    note: The same definition.
+    checked: 2026-12-23
+
+prop:generic-points:
+  - decl: [IsGenericPoint.isClosed, IsGenericPoint.isIrreducible, IsGenericPoint.mem, isGenericPoint_iff_specializes, IsGenericPoint.mem_open_set_iff, IsGenericPoint.mem_closed_set_iff, IsGenericPoint.inseparable, IsGenericPoint.eq, IsGenericPoint.image]
+    match: partial
+    note: >-
+      The first four declarations are item (1), the next two are item (2), the next two are item (3), and
+      the last one is item (4). Mathlib states only one direction of the equivalence in item (3). The
+      other direction follows from the definition.
+    checked: 2026-12-23
+
+def:sober-space:
+  - decl: QuasiSober
+    match: definition
+    note: >-
+      The class of the quasi-sober spaces. Mathlib has no class of sober spaces: its theorems assume
+      that the space is quasi-sober and a T0 space.
+    checked: 2026-12-23
+
+prop:sober-criteria:
+  - decl: irreducibleSetEquivPoints
+    match: partial
+    note: >-
+      For quasi-sober T0 spaces, the bijection of item (1) as an isomorphism of ordered sets. The points
+      carry the specialisation order. Item (2) is not in Mathlib.
+    checked: 2026-12-23
+
+prop:sober-separation:
+  - decl: R1Space.quasiSober
+    match: partial
+    note: >-
+      The first claim, that every R1 space is quasi-sober. The other claims follow from it, because
+      Mathlib has no class of sober spaces: Hausdorff spaces are R1 spaces and T0 spaces.
+    checked: 2026-12-23
+
+prop:sober-permanence:
+  - decl: [Topology.IsOpenEmbedding.quasiSober, Topology.IsClosedEmbedding.quasiSober, TopologicalSpace.IsOpenCover.quasiSober_iff_forall]
+    match: partial
+    note: >-
+      The first two declarations give item (1) for quasi-sober spaces, in the form of open and closed
+      embeddings. The third one is item (2) for quasi-sober spaces. The statement on products is not in
+      Mathlib.
+    checked: 2026-12-23
+
+prop:generic-points-components:
+  - decl: [genericPoints, genericPoints.component_surjective, genericPoints.equiv, genericPoints.closure]
+    match: partial
+    note: >-
+      The first declaration is the set G, the next two are item (1), and the last one is the first claim
+      of item (2). Item (3) is not stated in Mathlib.
+    checked: 2026-12-23
+
+def:jacobson-space:
+  - decl: [JacobsonSpace, closedPoints]
+    match: definition
+    note: The same definition, and the set of the closed points of a space.
+    checked: 2026-12-23
+
+prop:jacobson-criteria:
+  - decl: [jacobsonSpace_iff_locallyClosed, JacobsonSpace.closure_inter_closedPoints_eq_closure, isClosed_singleton_of_isLocallyClosed_singleton]
+    match: partial
+    note: >-
+      The first declaration is the equivalence of (a) and (b), the second one is the implication from (a)
+      to (c), and the third one is the last claim. Conditions (d) and (e) are not in Mathlib.
+    checked: 2026-12-23
+
+prop:jacobson-permanence:
+  - decl: [JacobsonSpace.of_isOpenEmbedding, JacobsonSpace.of_isClosedEmbedding, Topology.IsOpenEmbedding.preimage_closedPoints, Topology.IsClosedEmbedding.preimage_closedPoints, TopologicalSpace.IsOpenCover.jacobsonSpace_iff, JacobsonSpace.discreteTopology]
+    match: same
+    note: >-
+      The first four declarations give item (1), in the form of open and closed embeddings, and the last
+      two are items (2) and (3).
+    checked: 2026-12-23
+
+def:noetherian-space:
+  - decl: TopologicalSpace.NoetherianSpace
+    match: definition
+    note: >-
+      Mathlib defines Noetherian spaces by the condition that the relation of strict inclusion on the open
+      sets is well-founded in the increasing direction, that is, by the ascending chain condition for open
+      sets.
+    checked: 2026-12-23
+
+thm:noetherian-criteria:
+  - decl: TopologicalSpace.noetherianSpace_tfae
+    match: partial
+    note: >-
+      The equivalence of the ascending chain condition for open sets, the descending chain condition for
+      closed sets, and conditions (d) and (e). The chain conditions are stated as the well-foundedness of
+      strict inclusion.
+    checked: 2026-12-23
+
+prop:noetherian-permanence:
+  - decl: [Topology.IsInducing.noetherianSpace, TopologicalSpace.noetherianSpace_of_surjective, TopologicalSpace.NoetherianSpace.iUnion]
+    match: partial
+    note: >-
+      The declarations are items (2), (3), and (4). The statement on finite spaces is an unnamed instance
+      in Mathlib. The statement on products is not in Mathlib.
+    checked: 2026-12-23
+
+thm:noetherian-decomposition:
+  - decl: [TopologicalSpace.NoetherianSpace.exists_finite_set_isClosed_irreducible, TopologicalSpace.NoetherianSpace.finite_irreducibleComponents, TopologicalSpace.NoetherianSpace.exists_isOpen_nonempty_subset_irreducibleComponent]
+    match: partial
+    note: >-
+      The first declaration is item (1), and the other two are item (3). Items (2) and (4) are not stated
+      in Mathlib.
+    checked: 2026-12-23
+
+cor:noetherian-hausdorff:
+  - decl: [TopologicalSpace.NoetherianSpace.finite, TopologicalSpace.NoetherianSpace.discrete]
+    match: partial
+    note: The statements for Hausdorff spaces.
+    checked: 2026-12-23
+
+def:krull-dimension:
+  - decl: topologicalKrullDim
+    match: definition
+    note: >-
+      The Krull dimension of the ordered set of the irreducible closed subsets, an element of the extended
+      natural numbers with a least element added, which plays the role of the value for the empty space.
+    checked: 2026-12-23
+
+prop:krull-dimension:
+  - decl: [Topology.IsInducing.topologicalKrullDim_le, IsHomeomorph.topologicalKrullDim_eq, topologicalKrullDim_subspace_le]
+    match: partial
+    note: The three declarations are item (1). The other items are not in Mathlib.
+    checked: 2026-12-23
+
+prop:krull-dimension-zero:
+  - decl: topologicalKrullDim_zero_of_discreteTopology
+    match: partial
+    note: The Krull dimension of a discrete space is at most 0. Mathlib has no statement for Hausdorff spaces.
+    checked: 2026-12-23
+
+prop:codimension:
+  - decl: [Topology.IsOpenEmbedding.coheight_map, TopologicalSpace.NoetherianSpace.finite_coheight_one_of_closure_ne_univ]
+    match: partial
+    note: >-
+      The codimension of an irreducible closed set is its coheight in the ordered set of these sets. The
+      first declaration is item (3), for open embeddings. The second one is the last claim of item (4) for
+      sober spaces: it is stated for the points of a Noetherian sober subspace that is not dense, with
+      their coheights in the specialisation order.
+    checked: 2026-12-23
+
+def:alexandrov-discrete-space:
+  - decl: AlexandrovDiscrete
+    match: definition
+    note: The same definition.
+    checked: 2026-12-23
+
+thm:alexandrov-discrete-criteria:
+  - decl: [alexandrovDiscrete_iff_isClosed, alexandrovDiscrete_iff_nhds, isOpen_nhdsKer, isOpen_iff_forall_specializes, closure_iUnion, interior_iInter]
+    match: partial
+    note: >-
+      The first two declarations are the equivalence of (a) with (b) and with (d). The others state that
+      Alexandrov-discrete spaces satisfy (c), (e), (f), and (g), without the converse.
+    checked: 2026-12-23
+
+thm:alexandrov-preorders:
+  - decl: [Topology.IsUpperSet.toAlexandrovDiscrete, Specialization.isOpen_toEquiv_preimage, alexDiscEquivPreord]
+    match: partial
+    note: >-
+      The first declaration is the first claim of item (1). The second one states that the open sets of an
+      Alexandrov-discrete space are the upper sets of its specialisation order. The third one is the
+      equivalence between the category of the Alexandrov-discrete spaces and the category of the
+      preordered sets. Items (2) and (3) are not stated in Mathlib.
+    checked: 2026-12-23
+
+prop:alexandrov-constructions:
+  - decl: [Finite.toAlexandrovDiscrete, DiscreteTopology.toAlexandrovDiscrete, IndiscreteTopology.toAlexandrovDiscrete, Topology.IsInducing.alexandrovDiscrete, alexandrovDiscrete_coinduced, alexandrovDiscrete_iSup, Pi.instAlexandrovDiscreteOfFinite]
+    match: partial
+    note: >-
+      The first three declarations are item (1) for finite, discrete, and indiscrete spaces, the fourth
+      one is item (2), the next two give item (3), and the last one is the first claim of item (4). The
+      statement on infinite products is not in Mathlib.
+    checked: 2026-12-23
+
+prop:alexandrov-properties:
+  - decl: [AlexandrovDiscrete.toFirstCountable, AlexandrovDiscrete.toLocallyCompactSpace]
+    match: partial
+    note: The first two claims of item (1). The other statements are not in Mathlib.
+    checked: 2026-12-23
