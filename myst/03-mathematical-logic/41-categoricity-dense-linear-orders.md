@@ -356,7 +356,9 @@ behaviour: it is categorical in all uncountable cardinals, compare
 
 Hodges attributes {prf:ref}`thm-cantor-dense-orders` to a paper of Cantor of 1895,
 and its proof by back and forth to Huntington (1904) and Hausdorff (1914)
-(p. 128 of {cite}`Hodges1993`). The notion of categoricity in a cardinal goes back,
+(p. 128 of {cite}`Hodges1993`). The proof is in Huntington's paper of 1905, with a reference to
+Cantor's paper: it assigns a partner in turn to the next element of the one order and to the
+next element of the other (§45, p. 178 of {cite}`Huntington1905`). The notion of categoricity in a cardinal goes back,
 according to the same book, to two papers of Łoś and of Vaught, both of 1954
 (p. 650 of {cite}`Hodges1993`). Vaught states that {prf:ref}`thm-vaught-test` was
 pointed out in papers of Łoś and of himself (p. 315, footnote 17 of {cite}`Vaught1961`).
