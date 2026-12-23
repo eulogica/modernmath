@@ -814,6 +814,12 @@ def:matrix-groups:
       Mathlib/Topology/Algebra/Group/Matrix.lean). The indices run over any finite
       type n.
     checked: 2026-12-15
+  - decl: [Matrix.topologicalRing, Continuous.matrix_mul, Continuous.matrix_det]
+    match: partial
+    note: >-
+      The ring of matrices is a topological ring, and products and determinants of matrices depend
+      continuously on them. The topology of the ring of matrices is an instance without a name.
+    checked: 2026-12-23
 
 prop:general-linear-groups:
   - decl: [Matrix.GeneralLinearGroup.continuous_det, Continuous.generalLinearGroup_map, Topology.IsEmbedding.generalLinearGroup_map, Topology.IsClosedEmbedding.generalLinearGroup_map]
@@ -990,4 +996,123 @@ cor:idempotent-ultrafilter:
       The first assertion is the first declaration for the semigroup of ultrafilters, whose hypothesis on
       continuity is the second declaration. The proofs in the file on Hindman's theorem use it in this
       way. The second assertion is not stated in Mathlib.
+    checked: 2026-12-23
+
+def:circle-group:
+  - decl: [AddCircle]
+    match: definition
+    note: >-
+      Defined for every element p of an abelian group in place of the real numbers.
+    checked: 2026-12-23
+
+thm:circle-topology:
+  - decl: [AddCircle.openPartialHomeomorphCoe]
+    match: partial
+    note: >-
+      The last claim of item (1): the projection gives a homeomorphism of the open interval onto an
+      open set.
+    checked: 2026-12-23
+  - decl: [AddCircle.compactSpace, AddCircle.pathConnectedSpace]
+    match: partial
+    note: >-
+      Item (2), without the Hausdorff property, which holds for quotients by closed subgroups.
+    checked: 2026-12-23
+  - decl: [AddCircle.equivIco, AddCircle.continuous_equivIco_symm, AddCircle.continuousAt_equivIco, AddCircle.coe_equivIco_mk_apply]
+    match: partial
+    note: >-
+      Item (3): the bijection with the half-open interval, its continuity, the continuity of the
+      inverse at the other points, and the formula for a = 0. The discontinuity is not stated.
+    checked: 2026-12-23
+  - decl: [AddCircle.homeoIccQuot]
+    match: partial
+    note: >-
+      The second claim of item (4).
+    checked: 2026-12-23
+
+prop:circle-metric:
+  - decl: [AddCircle.norm_eq, AddCircle.norm_coe_eq_abs_iff, AddCircle.norm_le_half_period, AddCircle.norm_half_period_eq, AddCircle.closedBall_eq_univ_of_half_period_le]
+    match: partial
+    note: >-
+      Mathlib gives the group the quotient norm, whose metric is d. The first declaration describes
+      the minimum by the nearest integer, the second one is the equality in item (2), and the other
+      three are item (3).
+    checked: 2026-12-23
+
+prop:periodic-maps:
+  - decl: [Function.Periodic.lift, Function.Periodic.lift_coe]
+    match: partial
+    note: >-
+      The first claim of item (1): a periodic map gives a map on the quotient.
+    checked: 2026-12-23
+  - decl: [AddCircle.liftIco, AddCircle.liftIco_continuous]
+    match: partial
+    note: >-
+      Item (2), for maps on the quotient.
+    checked: 2026-12-23
+  - decl: [Function.Periodic.compact_of_continuous, Function.Periodic.isBounded_of_continuous]
+    match: partial
+    note: >-
+      The first two claims of item (3).
+    checked: 2026-12-23
+
+thm:circle-isomorphism:
+  - decl: [AddCircle.homeomorphCircle, AddCircle.homeomorphCircle_apply, AddCircle.toCircle_add]
+    match: partial
+    note: >-
+      Item (1): the homeomorphism, and the statement that it is given by a homomorphism.
+    checked: 2026-12-23
+  - decl: [AddCircle.equivAddCircle, AddCircle.homeomorphAddCircle]
+    match: partial
+    note: >-
+      Item (2): the isomorphism of groups and the homeomorphism.
+    checked: 2026-12-23
+
+prop:circle-torsion:
+  - decl: [AddCircle.isOfFinAddOrder_iff_exists_rat_eq_div, AddCircle.addOrderOf_div_of_gcd_eq_one']
+    match: partial
+    note: >-
+      The two claims of item (1).
+    checked: 2026-12-23
+  - decl: [AddCircle.nsmul_eq_zero_iff, ZMod.toAddCircle, ZMod.toAddCircle_injective, AddCircle.card_addOrderOf_eq_totient]
+    match: partial
+    note: >-
+      Item (2). The homomorphism of the integers modulo n is defined for p = 1.
+    checked: 2026-12-23
+  - decl: [AddCircle.exists_norm_eq_of_isOfFinAddOrder, AddCircle.le_add_order_smul_norm_of_isOfFinAddOrder]
+    match: partial
+    note: >-
+      Item (3), without the conditions on the integer k.
+    checked: 2026-12-23
+
+prop:powers-compact-groups:
+  - decl: [mapClusterPt_atTop_pow_tfae, mapClusterPt_atTop_pow_iff_mem_topologicalClosure_zpowers, denseRange_zpow_iff_pow]
+    match: partial
+    note: >-
+      Item (1).
+    checked: 2026-12-23
+  - decl: [closure_submonoidClosure_eq_closure_subgroupClosure, topologicalClosure_subgroupClosure_toSubmonoid]
+    match: partial
+    note: >-
+      The first claim of item (2).
+    checked: 2026-12-23
+
+thm:circle-dense-subgroups:
+  - decl: [AddCircle.dense_addSubgroup_iff_ne_zmultiples]
+    match: partial
+    note: >-
+      Item (1) in another form: a subgroup is dense if and only if it is not generated by one element
+      of finite order.
+    checked: 2026-12-23
+  - decl: [AddCircle.denseRange_zsmul_coe_iff, AddCircle.denseRange_zsmul_iff]
+    match: partial
+    note: >-
+      The equivalence of (a), (b), and (c) in item (2).
+    checked: 2026-12-23
+
+prop:circle-cut-points:
+  - decl: [Circle.isPathConnected_compl_singleton, Circle.not_isPreconnected_compl_pair]
+    match: partial
+    note: >-
+      The second claim of item (1) and the first claim of item (2), for the circle group of the
+      complex numbers of absolute value 1.
     checked: 2026-12-23

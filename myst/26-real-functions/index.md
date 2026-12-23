@@ -1,19 +1,24 @@
 ---
-description: "Real functions, the area 26-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Real functions, the area 26-XX of MSC2020 in ModernMath: the topology of the real line and the extended real numbers."
 ---
 
 (sec-about-real-functions)=
 # Real functions
 
 This area of [ModernMath](#sec-modernmath) is the area 26-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
+Mathematics Subject Classification. Its pages treat, in the sub-area 26Axx Functions of one variable,
+[the topology of the real line](#sec-topology-of-the-line), with the rational and the irrational numbers, the subgroups of the
+line, and the closed subfields of the complex numbers, and [the extended real numbers](#sec-extended-real-numbers), with the
+continuity of their operations and the rules for limits superior. Permanent tags assigned in this area begin
 with R.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/26-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects. [The connected sets of real numbers](#sec-connected-spaces),
+[monotone functions](#sec-monotone-maps), and [semicontinuous functions](#sec-semicontinuous-functions) are treated in the area
+of general topology, and [the group of real numbers modulo a period](#sec-circle-group) in the area of topological
+groups.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +26,20 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+Cauchy's textbook of 1821 calls a function of a real variable continuous between two limits if there an infinitely small
+increment of the variable always produces an infinitely small increment of the function (Chapter II, §2 of
+{cite}`Cauchy1821`). The intermediate value theorem is deduced from the picture of a curve that meets a line (Chapter II, §2,
+Theorem 4 of {cite}`Cauchy1821`). The book also determines the continuous additive functions (Chapter V, §1, Problem 1 of
+{cite}`Cauchy1821`), and it states a criterion for the convergence of series with the largest limit of a sequence, which is now
+called its limit superior (Chapter VI, §2, Theorem 1 of {cite}`Cauchy1821`).
+
+Functions with many discontinuities appeared as examples in the theory of the integral. Thomae's book of 1875 contains an
+integrable function that is discontinuous at every rational number (§20 of {cite}`Thomae1875`). Kronecker studied in 1884 how
+well linear equations can be solved approximately in integers, and his first case shows when the integral combinations of two
+real numbers are dense (§1 of {cite}`Kronecker1884`). More is said on [](#sec-topology-of-the-line).
 
 % formalisation-note
 
