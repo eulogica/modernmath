@@ -57,9 +57,9 @@ left ideal $S(G)x=\rho_x(S(G))$, which is closed, so minimal left ideals are
 closed and are the minimal subflows. They are isomorphic to $M(G)$ by
 {prf:ref}`cor-umf-in-ambit`.
 
-(2) A minimal left ideal $M$ is a closed subsemigroup, and every compact right
-topological semigroup contains an idempotent, by a theorem of Ellis; see
-Theorem 3.2 of {cite}`Uspenskij2000` for a short proof. Let $u\in M$ be an idempotent. Then
+(2) A minimal left ideal $M$ is a closed subsemigroup, so it contains an idempotent, by
+a theorem of Ellis ({prf:ref}`cor-compact-subsemigroup-idempotent`); see also
+Theorem 3.2 of {cite}`Uspenskij2000`. Let $u\in M$ be an idempotent. Then
 $S(G)u$ is a left ideal contained in $M$, so $M=S(G)u$, and $pu=p$ for every
 $p=qu\in M$. The map $p\mapsto pu$ is continuous, and it is a $G$-map by
 associativity.

@@ -225,6 +225,9 @@ restriction to $V_n$ is $c_n$ for every $n$. Two adjacent vertices belong to a c
 $V_n$, so they have different colours.
 :::
 
+The same holds for graphs with an arbitrary set of vertices, by the theorem of De Bruijn and Erdős
+({prf:ref}`thm-de-bruijn-erdos`).
+
 % formalisation-note
 
 The versions of the lemma for ordered sets ({prf:ref}`thm-koenig-ordered-sets`) and for

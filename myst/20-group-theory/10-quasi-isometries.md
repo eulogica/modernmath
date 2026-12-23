@@ -66,16 +66,6 @@ $\Gamma$, with a word metric, to $X$
 (Chapter I.8, Proposition 8.19 of {cite}`BridsonHaefliger1999`).
 :::
 
-:::{prf:theorem} Hall's selection theorem
-:label: thm-hall-selection
-
-Let $A$ and $B$ be sets and let $\alpha$ assign to each $a\in A$ a finite subset
-$\alpha(a)$ of $B$. There is an injective map $f\colon A\to B$ with $f(a)\in\alpha(a)$
-for every $a\in A$ if and only if
-$|S|\leq\bigl|\bigcup_{s\in S}\alpha(s)\bigr|$ for every finite subset $S$ of $A$
-(Theorem 4.3 of {cite}`Whyte1999`).
-:::
-
 :::{prf:theorem} Whyte
 :label: thm-whyte-bilipschitz
 
@@ -84,6 +74,6 @@ Quasi-isometric finitely generated nonamenable groups are bi-Lipschitz equivalen
 between finitely generated nonamenable groups with word metrics, then there is a
 bi-Lipschitz bijection at bounded distance from $f$
 (Theorems 1.1 and 7.1 of {cite}`Whyte1999`). The injection at bounded distance from $f$ on
-which the proof rests is obtained from Hall's selection theorem
+which the proof rests is obtained from Hall's selection theorem ({prf:ref}`thm-hall-selection`)
 (Lemma 4.2 and its proof of {cite}`Whyte1999`).
 :::

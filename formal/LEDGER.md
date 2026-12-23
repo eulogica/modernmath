@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 5653 | 92 | 0 | 5745 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 5699 | 92 | 0 | 5791 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -555,6 +555,22 @@ group.
 | `ClusterPt.exists_seq_tendsto` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 751 | `thm:cluster-point-subsequence` | Mathlib |  |
 | `ClusterPt.mono` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 113 | `prop:cluster-points` | Mathlib |  |
 | `ClusterPt.of_le_nhds` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 103 | `prop:cluster-points` | Mathlib |  |
+| `Combinatorics.Line` | Mathlib | structure | `Mathlib/Combinatorics/HalesJewett.lean`, line 175 | `def:combinatorial-line` | Mathlib |  |
+| `Combinatorics.Line.IsMono` | Mathlib | def | `Mathlib/Combinatorics/HalesJewett.lean`, line 205 | `def:combinatorial-line` | Mathlib |  |
+| `Combinatorics.Line.coe_injective` | Mathlib | lemma | `Mathlib/Combinatorics/HalesJewett.lean`, line 195 | `prop:combinatorial-lines` | Mathlib |  |
+| `Combinatorics.Line.exists_mono_in_high_dimension` | Mathlib | theorem | `Mathlib/Combinatorics/HalesJewett.lean`, line 448 | `thm:hales-jewett` | Mathlib |  |
+| `Combinatorics.Line.horizontal` | Mathlib | def | `Mathlib/Combinatorics/HalesJewett.lean`, line 294 | `prop:combinatorial-lines` | Mathlib |  |
+| `Combinatorics.Line.prod` | Mathlib | def | `Mathlib/Combinatorics/HalesJewett.lean`, line 299 | `prop:combinatorial-lines` | Mathlib |  |
+| `Combinatorics.Line.toFun` | Mathlib | def | `Mathlib/Combinatorics/HalesJewett.lean`, line 187 | `def:combinatorial-line` | Mathlib |  |
+| `Combinatorics.Line.toSubspace` | Mathlib | def | `Mathlib/Combinatorics/HalesJewett.lean`, line 223 | `prop:combinatorial-lines` | Mathlib |  |
+| `Combinatorics.Line.vertical` | Mathlib | def | `Mathlib/Combinatorics/HalesJewett.lean`, line 289 | `prop:combinatorial-lines` | Mathlib |  |
+| `Combinatorics.Subspace` | Mathlib | structure | `Mathlib/Combinatorics/HalesJewett.lean`, line 91 | `def:combinatorial-line` | Mathlib |  |
+| `Combinatorics.Subspace.IsMono` | Mathlib | def | `Mathlib/Combinatorics/HalesJewett.lean`, line 139 | `def:combinatorial-line` | Mathlib |  |
+| `Combinatorics.Subspace.coe_injective` | Mathlib | lemma | `Mathlib/Combinatorics/HalesJewett.lean`, line 113 | `prop:combinatorial-lines` | Mathlib |  |
+| `Combinatorics.Subspace.exists_mono_in_high_dimension` | Mathlib | theorem | `Mathlib/Combinatorics/HalesJewett.lean`, line 492 | `thm:hales-jewett-multidimensional` | Mathlib |  |
+| `Combinatorics.Subspace.exists_mono_in_high_dimension_fin` | Mathlib | theorem | `Mathlib/Combinatorics/HalesJewett.lean`, line 504 | `thm:hales-jewett-multidimensional` | Mathlib |  |
+| `Combinatorics.Subspace.toFun` | Mathlib | def | `Mathlib/Combinatorics/HalesJewett.lean`, line 106 | `def:combinatorial-line` | Mathlib |  |
+| `Combinatorics.exists_mono_homothetic_copy` | Mathlib | theorem | `Mathlib/Combinatorics/HalesJewett.lean`, line 459 | `cor:homothetic-copies`, `thm:van-der-waerden` | Mathlib |  |
 | `CompHaus.projectivePresentation` | Mathlib | def | `Mathlib/Topology/Category/CompHaus/Projective.lean`, line 60 | `prop:projective-compact-spaces` | Mathlib |  |
 | `CompHaus.projective_ultrafilter` | Mathlib | instance | `Mathlib/Topology/Category/CompHaus/Projective.lean`, line 39 | `prop:projective-compact-spaces` | Mathlib |  |
 | `CompactCoherentification` | Mathlib | def | `Mathlib/Topology/Compactness/CompactlyCoherentSpace.lean`, line 123 | `def:compact-coherentification` | Mathlib |  |
@@ -1069,7 +1085,13 @@ group.
 | `FiniteDimensional.of_isCompact_closedBall₀` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/FiniteDimension.lean`, line 474 | `thm:riesz-compact-ball` | Mathlib |  |
 | `FiniteDimensional.proper` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/FiniteDimension.lean`, line 552 | `thm:riesz-compact-ball` | Mathlib |  |
 | `FiniteDimensional.proper_rclike` | Mathlib | theorem | `Mathlib/Analysis/RCLike/Lemmas.lean`, line 72 | `thm:heine-borel` | Mathlib |  |
+| `Finset.all_card_le_biUnion_card_iff_existsInjective'` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Finite.lean`, line 242 | `lem:hall-finite` | Mathlib |  |
+| `Finset.all_card_le_biUnion_card_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 116 | `thm:hall-selection` | Mathlib |  |
+| `Finset.rado_selection` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 67 | `thm:rado-selection` | Mathlib |  |
+| `Finset.rado_selection_subtype` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 91 | `thm:rado-selection` | Mathlib |  |
 | `Finsets` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 413 | `def:hereditarily-finite-list` | Mathlib |  |
+| `Fintype.all_card_le_filter_rel_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 198 | `cor:hall-relations` | Mathlib |  |
+| `Fintype.all_card_le_rel_image_card_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 176 | `cor:hall-relations` | Mathlib |  |
 | `Fintype.toBoundedOrder` | Mathlib | abbrev | `Mathlib/Data/Fintype/Order.lean`, line 77 | `cor:finite-distributive-heyting` | Mathlib |  |
 | `Fintype.toCompleteDistribLattice` | Mathlib | abbrev | `Mathlib/Data/Fintype/Order.lean`, line 116 | `cor:finite-distributive-heyting` | Mathlib |  |
 | `FirstCountableTopology` | Mathlib | class | `Mathlib/Topology/Bases.lean`, line 715 | `def:countability-axioms` | Mathlib |  |
@@ -1737,6 +1759,17 @@ group.
 | `HeytingAlgebra` | Mathlib | class | `Mathlib/Order/Heyting/Basic.lean`, line 112 | `def:heyting-algebra` | Mathlib |  |
 | `HeytingHom` | Mathlib | structure | `Mathlib/Order/Heyting/Hom.lean`, line 41 | `def:heyting-homomorphism` | Mathlib |  |
 | `HeytingHomClass` | Mathlib | class | `Mathlib/Order/Heyting/Hom.lean`, line 69 | `def:heyting-homomorphism` | Mathlib |  |
+| `Hindman.FP` | Mathlib | inductive | `Mathlib/Combinatorics/Hindman.lean`, line 97 | `def:finite-products` | Mathlib |  |
+| `Hindman.FP.finsetProd` | Mathlib | theorem | `Mathlib/Combinatorics/Hindman.lean`, line 239 | `prop:finite-products` | Mathlib |  |
+| `Hindman.FP.mul` | Mathlib | theorem | `Mathlib/Combinatorics/Hindman.lean`, line 106 | `prop:finite-products` | Mathlib |  |
+| `Hindman.FP.mul_two` | Mathlib | theorem | `Mathlib/Combinatorics/Hindman.lean`, line 227 | `prop:finite-products` | Mathlib |  |
+| `Hindman.FP.singleton` | Mathlib | theorem | `Mathlib/Combinatorics/Hindman.lean`, line 221 | `prop:finite-products` | Mathlib |  |
+| `Hindman.FP_drop_subset_FP` | Mathlib | theorem | `Mathlib/Combinatorics/Hindman.lean`, line 212 | `prop:finite-products` | Mathlib |  |
+| `Hindman.FP_partition_regular` | Mathlib | theorem | `Mathlib/Combinatorics/Hindman.lean`, line 193 | `thm:hindman-partition-regular` | Mathlib |  |
+| `Hindman.FS` | Mathlib | inductive | `Mathlib/Combinatorics/Hindman.lean`, line 89 | `def:finite-products` | Mathlib |  |
+| `Hindman.exists_FP_of_finite_cover` | Mathlib | theorem | `Mathlib/Combinatorics/Hindman.lean`, line 204 | `cor:hindman-integers`, `thm:hindman-semigroups` | Mathlib |  |
+| `Hindman.exists_FP_of_large` | Mathlib | theorem | `Mathlib/Combinatorics/Hindman.lean`, line 153 | `thm:idempotent-finite-products` | Mathlib |  |
+| `Hindman.exists_idempotent_ultrafilter_le_FP` | Mathlib | theorem | `Mathlib/Combinatorics/Hindman.lean`, line 123 | `lem:idempotent-finite-products`, `thm:idempotent-finite-products` | Mathlib |  |
 | `HolderOnWith` | Mathlib | def | `Mathlib/Topology/MetricSpace/Holder.lean`, line 56 | `def:holder-map` | Mathlib |  |
 | `HolderWith` | Mathlib | def | `Mathlib/Topology/MetricSpace/Holder.lean`, line 50 | `def:holder-map` | Mathlib |  |
 | `HolderWith.add` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Holder.lean`, line 418 | `prop:holder-maps` | Mathlib |  |
@@ -3989,6 +4022,8 @@ group.
 | `Set.Finite.isLindelof` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 366 | `prop:lindelof-sets` | Mathlib |  |
 | `Set.Finite.isOpen_sInter` | Mathlib | theorem | `Mathlib/Topology/Basic.lean`, line 93 | `prop:open-closed-sets` | Mathlib |  |
 | `Set.Finite.isVonNBounded` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 289 | `prop:tvs-bounded-sets` | Mathlib |  |
+| `Set.Finite.rado_selection` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 107 | `thm:rado-selection` | Mathlib |  |
+| `Set.Finite.rado_selection_subtype` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 122 | `thm:rado-selection` | Mathlib |  |
 | `Set.Finite.t2_separation` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 109 | `prop:hausdorff-finite-sets` | Mathlib |  |
 | `Set.Infinite.exists_accPt_cofinite_inf_principal_of_subset_isCompact` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 914 | `prop:compact-cluster-points` | Mathlib |  |
 | `Set.Infinite.exists_accPt_of_subset_isCompact` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 921 | `prop:compact-cluster-points` | Mathlib |  |
@@ -4039,10 +4074,14 @@ group.
 | `SimpleGraph` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Basic.lean`, line 93 | `def:locally-finite-graph` | Mathlib |  |
 | `SimpleGraph.Connected` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean`, line 359 | `def:locally-finite-graph` | Mathlib |  |
 | `SimpleGraph.LocallyFinite` | Mathlib | abbrev | `Mathlib/Combinatorics/SimpleGraph/Finite.lean`, line 383 | `def:locally-finite-graph` | Mathlib |  |
+| `SimpleGraph.Subgraph.IsMatching` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 67 | `cor:hall-matchings` | Mathlib |  |
+| `SimpleGraph.Subgraph.IsPerfectMatching` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Matching.lean`, line 236 | `cor:hall-matchings` | Mathlib |  |
 | `SimpleGraph.Walk` | Mathlib | inductive | `Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean`, line 55 | `def:locally-finite-graph` | Mathlib |  |
 | `SimpleGraph.Walk.IsPath` | Mathlib | structure | `Mathlib/Combinatorics/SimpleGraph/Paths.lean`, line 73 | `def:locally-finite-graph` | Mathlib |  |
+| `SimpleGraph.exists_isMatching_of_forall_ncard_le` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Hall.lean`, line 64 | `cor:hall-matchings` | Mathlib |  |
+| `SimpleGraph.exists_isPerfectMatching_of_forall_ncard_le` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Hall.lean`, line 120 | `cor:hall-matchings` | Mathlib |  |
 | `SimpleGraph.nonempty_ends_of_infinite` | Mathlib | lemma | `Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean`, line 48 | `thm:koenig-infinity-lemma` | Mathlib |  |
-| `SimpleGraph.nonempty_hom_of_forall_finite_subgraph_hom` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean`, line 157 | `prop:countable-graph-colouring` | Mathlib |  |
+| `SimpleGraph.nonempty_hom_of_forall_finite_subgraph_hom` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean`, line 157 | `prop:countable-graph-colouring`, `thm:de-bruijn-erdos` | Mathlib |  |
 | `SimpleGraph.structure` | Mathlib | def | `Mathlib/ModelTheory/Graph.lean`, line 57 | `ex:first-order-structures` | Mathlib |  |
 | `Specializes` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 210 | `def:specialisation` | Mathlib |  |
 | `Specializes.joinedIn` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 246 | `prop:paths` | Mathlib |  |
@@ -4630,9 +4669,11 @@ group.
 | `Ultrafilter.comap` | Mathlib | def | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 201 | `prop:ultrafilter-images` | Mathlib |  |
 | `Ultrafilter.compl_mem_iff_notMem` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 120 | `prop:ultrafilter-properties` | Mathlib |  |
 | `Ultrafilter.compl_notMem_iff` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 108 | `def:ultrafilter`, `prop:ultrafilter-properties` | Mathlib |  |
+| `Ultrafilter.continuous_mul_left` | Mathlib | theorem | `Mathlib/Combinatorics/Hindman.lean`, line 80 | `cor:idempotent-ultrafilter`, `prop:ultrafilter-semigroup` | Mathlib |  |
 | `Ultrafilter.eq_pure_of_finite` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Basic.lean`, line 59 | `prop:ultrafilter-properties` | Mathlib |  |
 | `Ultrafilter.eq_pure_of_finite_mem` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Basic.lean`, line 54 | `prop:ultrafilter-properties` | Mathlib |  |
 | `Ultrafilter.eventually_imp` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 171 | `prop:ultrafilter-properties` | Mathlib |  |
+| `Ultrafilter.eventually_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Hindman.lean`, line 62 | `def:ultrafilter-product`, `prop:ultrafilter-semigroup` | Mathlib |  |
 | `Ultrafilter.exists_le` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 296 | `lem:ultrafilter-lemma` | Mathlib |  |
 | `Ultrafilter.exists_ultrafilter_of_finite_inter_nonempty` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Basic.lean`, line 71 | `lem:ultrafilter-lemma` | Mathlib |  |
 | `Ultrafilter.extend` | Mathlib | def | `Mathlib/Topology/Compactification/StoneCech.lean`, line 173 | `thm:ultrafilter-extension` | Mathlib |  |
@@ -4645,10 +4686,12 @@ group.
 | `Ultrafilter.mem_comap` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 209 | `prop:ultrafilter-images` | Mathlib |  |
 | `Ultrafilter.mem_map` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 183 | `prop:ultrafilter-images` | Mathlib |  |
 | `Ultrafilter.mem_pure` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 238 | `def:ultrafilter` | Mathlib |  |
+| `Ultrafilter.mul` | Mathlib | def | `Mathlib/Combinatorics/Hindman.lean`, line 54 | `def:ultrafilter-product` | Mathlib |  |
 | `Ultrafilter.ofComapInfPrincipal` | Mathlib | def | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 376 | `prop:ultrafilter-images` | Mathlib |  |
 | `Ultrafilter.ofComapInfPrincipal_eq_of_map` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 385 | `prop:ultrafilter-images` | Mathlib |  |
 | `Ultrafilter.ofComapInfPrincipal_mem` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 379 | `prop:ultrafilter-images` | Mathlib |  |
 | `Ultrafilter.ofComplNotMemIff` | Mathlib | def | `Mathlib/Order/Filter/Ultrafilter/Defs.lean`, line 129 | `def:ultrafilter`, `prop:ultrafilter-properties` | Mathlib |  |
+| `Ultrafilter.semigroup` | Mathlib | def | `Mathlib/Combinatorics/Hindman.lean`, line 70 | `prop:ultrafilter-semigroup` | Mathlib |  |
 | `Ultrafilter.t2Space` | Mathlib | instance | `Mathlib/Topology/Compactification/StoneCech.lean`, line 99 | `thm:ultrafilter-space-compact` | Mathlib |  |
 | `Ultrafilter.tendsto_pure_self` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 117 | `prop:ultrafilter-space` | Mathlib |  |
 | `Ultrafilter.topologicalSpace` | Mathlib | instance | `Mathlib/Topology/Compactification/StoneCech.lean`, line 59 | `def:ultrafilter-space` | Mathlib |  |
@@ -5158,6 +5201,8 @@ group.
 | `exists_extension_norm_eq` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/HahnBanach.lean`, line 43 | `thm:hahn-banach` | Mathlib |  |
 | `exists_iUnion_eq_closed_subset` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 254 | `thm:shrinking-lemma` | Mathlib |  |
 | `exists_iUnion_eq_closure_subset` | Mathlib | theorem | `Mathlib/Topology/ShrinkingLemma.lean`, line 245 | `thm:shrinking-lemma` | Mathlib |  |
+| `exists_idempotent_in_compact_subsemigroup` | Mathlib | theorem | `Mathlib/Topology/Algebra/Semigroup.lean`, line 81 | `cor:compact-subsemigroup-idempotent`, `cor:idempotent-ultrafilter` | Mathlib |  |
+| `exists_idempotent_of_compact_t2_of_continuous_mul_left` | Mathlib | theorem | `Mathlib/Topology/Algebra/Semigroup.lean`, line 28 | `thm:compact-semigroup-idempotent` | Mathlib |  |
 | `exists_isClopen_mem_of_isOpen` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Classes.lean`, line 155 | `prop:zero-dimensional-spaces` | Mathlib |  |
 | `exists_isCompact_superset_iff` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1045 | `prop:compact-sets-r1` | Mathlib |  |
 | `exists_isOpen_singleton_of_isOpen_finite` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 191 | `prop:t0-spaces` | Mathlib |  |
@@ -5207,6 +5252,7 @@ group.
 | `groupFilterBasisOfComm` | Mathlib | def | `Mathlib/Topology/Algebra/FilterBasis.lean`, line 74 | `thm:identity-neighbourhoods` | Mathlib |  |
 | `group_inseparable_iff` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 417 | `prop:closures-in-groups` | Mathlib |  |
 | `hahnEmbedding_isOrderedAddMonoid` | Mathlib | theorem | `Mathlib/RingTheory/HahnSeries/HahnEmbedding.lean`, line 58 | `thm:hahn` | Mathlib |  |
+| `hallMatchingsOn` | Mathlib | def | `Mathlib/Combinatorics/Hall/Basic.lean`, line 59 | `def:distinct-representatives` | Mathlib |  |
 | `hasBasis_nhds_closure` | Mathlib | theorem | `Mathlib/Topology/Separation/Regular.lean`, line 186 | `thm:regular-criteria` | Mathlib |  |
 | `hasCardinalLT_iUnion` | Mathlib | lemma | `Mathlib/SetTheory/Cardinal/HasCardinalLT.lean`, line 176 | `prop:regular-singular-cardinals` | Mathlib |  |
 | `hasSeparatingCovers_iff_separatedNhds` | Mathlib | theorem | `Mathlib/Topology/Separation/SeparatedNhds.lean`, line 62 | `lem:separating-sequences` | Mathlib |  |

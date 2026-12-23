@@ -492,3 +492,6 @@
 /latex/sec-dynamical-length-cartan-pairs.html	/latex/sec-relative-lengths-cartan-pairs.html	thm:dlc-relative-canonical-first-stage-comparison
 /latex/sec-dynamical-length-cartan-pairs.html	/latex/sec-relative-lengths-cartan-pairs.html	thm:dlc-relative-first-dichotomy
 /latex/sec-dynamical-length-cartan-pairs.html	/latex/sec-relative-lengths-cartan-pairs.html	thm:dlc-relative-forward-comparison
+# Hall's theorem left the entry on quasi-isometries for the entry of its subject (issue 313).
+/group-theory/quasi-isometries/	/combinatorics/hall-marriage-theorem/	thm-hall-selection
+/latex/sec-quasi-isometries.html	/latex/sec-hall-marriage-theorem.html	thm:hall-selection
