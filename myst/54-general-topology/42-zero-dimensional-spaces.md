@@ -142,10 +142,14 @@ proposition gives a map $g=v_1\mathbf{1}_{D_1}+\dots+v_n\mathbf{1}_{D_n}$ with $
 The first space to be described as having dimension zero was the space of sequences of natural
 numbers, introduced by Baire in 1909 {cite:p}`Baire1909`. In 1910 Fréchet compared the
 dimensions of abstract sets by means of embeddings, and identified Baire's space of dimension
-zero among the types below the line {cite:p}`Frechet1910`. Zero-dimensional spaces in general
-were defined by Sierpiński in 1921, before the beginnings of dimension theory, in the paper on
-connected and disconnected sets that also compares them with the totally separated spaces
-({cite}`Sierpinski1921`; notes to Section 6.2 of {cite}`Engelking1989`). In the dimension theory
+zero among the types below the line {cite:p}`Frechet1910`. Sierpiński considered in 1921, without
+giving them a name, the subsets of Euclidean spaces in which every point has arbitrarily small
+neighbourhoods that are open and closed in the set, and proved that they are, among the sets that
+contain no continuum with more than one point, those homeomorphic to a set of real numbers (§2,
+p. 89 of {cite}`Sierpinski1921`). The paper also contains a totally separated subset of the plane
+that is not of this kind (p. 94 of {cite}`Sierpinski1921`). Engelking credits Sierpiński with the
+definition of zero-dimensional spaces, before the beginnings of dimension theory (notes to
+Section 6.2 of {cite}`Engelking1989`). In the dimension theory
 of Menger {cite:p}`Menger1923` and Urysohn {cite:p}`Urysohn1925Cantoriennes` they became the
 spaces of dimension zero. Alexandroff and Urysohn devoted a paper to them in 1928, in which the
 space of irrational numbers is characterised among the separable completely metrizable ones as

@@ -233,10 +233,16 @@ used these functions to metrise the normal spaces with a countable base
 completely regular (p. 545 of {cite}`Tychonoff1930`).
 
 In 1936 Vedenissoff determined when the function of Urysohn's lemma can be chosen to take the
-values $0$ and $1$ on the given closed sets only {cite:p}`Vedenissoff1936`.
-{prf:ref}`thm-perfectly-normal-zero-sets` goes back to this paper (p. 47 of
-{cite}`Engelking1989`); in Kelley's book it is contained in two problems (Chapter 4, Problems J
-and K of {cite}`Kelley1975`). The shrinking lemma is in Lefschetz's book of 1942
+values $0$ and $1$ on the given closed sets only: this is possible for all pairs of disjoint
+closed sets if and only if the space is perfectly normal (Théorème, p. 235 of
+{cite}`Vedenissoff1936`). {prf:ref}`thm-perfectly-normal-zero-sets` goes back to this paper (p. 47
+of {cite}`Engelking1989`). A lemma there shows that every closed set of a perfectly normal space is
+the zero set of a continuous function with values in $[0,1]$ (Lemme, p. 235 of
+{cite}`Vedenissoff1936`). The converse, in which only one closed set is given at a time, is stated
+there for the spaces that were then called compact and bicompact (pp. 237–238 of
+{cite}`Vedenissoff1936`), and for all $T_1$ spaces by Engelking (Theorem 1.5.19 of
+{cite}`Engelking1989`). In Kelley's book the theorem is contained in two problems (Chapter 4,
+Problems J and K of {cite}`Kelley1975`). The shrinking lemma is in Lefschetz's book of 1942
 {cite:p}`Lefschetz1942`, and in the paper of Dieudonné that introduced paracompact spaces
 (Théorème 6 of {cite}`Dieudonne1944`). Absolute retracts were defined by Borsuk in 1931, for
 separable metrisable spaces, as the spaces that are retracts of all the spaces of this kind that

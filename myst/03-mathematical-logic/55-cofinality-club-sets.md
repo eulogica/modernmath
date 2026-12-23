@@ -722,8 +722,10 @@ Alexandroff and Urysohn proved in their memoir on compact spaces, printed in 192
 regressive functions that is a precursor of Fodor's theorem {cite:p}`AlexandroffUrysohn1929`.
 Generalisations of it were given by Neumer in 1951 {cite:p}`Neumer1951` and by Fodor in 1955
 {cite:p}`Fodor1955`. Bloch defined stationary sets of ordinals in 1953 {cite:p}`Bloch1953`, and
-Fodor proved {prf:ref}`thm-fodor` in 1956 {cite:p}`Fodor1956`. For these credits see p. 105 of
-{cite}`Jech2003`.
+Fodor proved {prf:ref}`thm-fodor` in 1956 (Satz 2, p. 141 of {cite}`Fodor1956`). For these credits
+see p. 105 of {cite}`Jech2003`. Fodor deduced the theorem from a result on all limit ordinals of
+uncountable cofinality: a regressive function on a stationary set is bounded on a stationary subset
+(Satz 1, p. 141 of {cite}`Fodor1956`).
 
 The text follows Jech's book {cite:p}`Jech2003`, in particular its chapter on closed unbounded
 and stationary sets (Chapter 8 of {cite}`Jech2003`). There the cofinality is defined for limit
