@@ -58,7 +58,7 @@ and $|c|\geq r$. Then $|c_0/c|\leq1$, so $c_0W=c(c_0/c)W\subseteq cW\subseteq cV
 
 Let $E$ and $G$ be topological vector spaces over $\mathbb{F}$.
 
-1. Subsets of bounded sets, finite unions of bounded sets and finite sets are bounded.
+1. Subsets of bounded sets, finite unions of bounded sets, and finite sets are bounded.
 1. If $A,B\subseteq E$ are bounded, then so are $A+B$ and $-A$.
 1. Compact subsets of $E$ are bounded.
 1. If $T\colon E\to G$ is linear and continuous and $B\subseteq E$ is bounded, then
@@ -237,7 +237,7 @@ Let $E$ be a Hausdorff locally convex space over $\mathbb{F}$.
 1. Compact subsets of $E$ are totally bounded, and the range of a Cauchy sequence is
    totally bounded.
 1. Totally bounded sets are bounded.
-1. Closures, subsets, finite unions and convex hulls of totally bounded sets are
+1. Closures, subsets, finite unions, and convex hulls of totally bounded sets are
    totally bounded.
 1. A complete totally bounded subset of $E$ is compact.
 :::
@@ -327,7 +327,7 @@ The formalisation links in this entry point to Mathlib, including the files
 Hoskin) of the directory `Mathlib/Analysis/Convex`, and `Cauchy.lean` of the
 directory `Mathlib/Topology/UniformSpace`. Mathlib's bounded sets are absorbed in the
 sense of {prf:ref}`def-balanced-absorbent` by every neighbourhood of $0$; its totally
-bounded sets, Cauchy nets and completeness are those of a uniform space, with filters in
+bounded sets, Cauchy nets, and completeness are those of a uniform space, with filters in
 place of nets, and for the uniformity of the additive group they agree with
 {prf:ref}`def-quasi-complete`. Most of its results on totally bounded sets and
 quasi-completeness need neither the Hausdorff property nor local convexity. Kolmogorov's

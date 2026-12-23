@@ -76,7 +76,7 @@ and $M$ its closed linear span.
    converges unconditionally to a vector $x$ with
    $\|x\|^2=\sum_\alpha|a_\alpha|^2$ and $\langle x,e_\alpha\rangle=a_\alpha$.
 1. $Px=\sum_\alpha\langle x,e_\alpha\rangle e_\alpha$ is the orthogonal
-   projection onto $M$, $\ker P=M^\perp$ and $H=M+M^\perp$.
+   projection onto $M$, $\ker P=M^\perp$, and $H=M+M^\perp$.
 1. (Parseval's identity) $\|y\|^2=\sum_\alpha|\langle y,e_\alpha\rangle|^2$
    for $y\in M$.Every Hilbert space has an orthonormal
 basis, by Zorn's lemma; a separable
@@ -123,7 +123,7 @@ quadratic forms in infinitely many variables whose squares have a convergent sum
 inner product and norm {cite:p}`Schmidt1908`. The orthogonalisation process is in a paper of
 Schmidt of 1907 {cite:p}`Schmidt1907`, who regarded it as essentially the same as a procedure
 published by Gram in 1883 {cite:p}`Gram1883`; a related algorithm of Laplace is of 1820, see the
-survey by Leon, Björck and Gander {cite:p}`LeonBjorckGander2013`. For $L^2$, Riesz proved in
+survey by Leon, Björck, and Gander {cite:p}`LeonBjorckGander2013`. For $L^2$, Riesz proved in
 1907 that every square summable sequence is the sequence of coefficients of a function with
 respect to a given orthonormal system {cite:p}`Riesz1907Orthogonal`, and Fischer, independently
 and at about the same time, that $L^2$ is complete {cite:p}`Fischer1907`. The representation of
@@ -135,7 +135,7 @@ The abstract definition is due to von Neumann, who introduced it in work on the 
 quantum mechanics in 1927 {cite:p}`vonNeumann1927Quantum` and used it for the theory of
 unbounded operators in 1929 {cite:p}`vonNeumann1929Operators`. In these papers a Hilbert space
 is separable and infinite-dimensional, which is not assumed here. Löwig studied complete inner
-product spaces of arbitrary dimension in 1934, proved the representation theorem for them and
+product spaces of arbitrary dimension in 1934, proved the representation theorem for them, and
 classified them by the cardinality of an orthonormal basis {cite:p}`Loewig1934`; Rellich, in the
 same year, carried the spectral theory over to spaces that are not separable
 {cite:p}`Rellich1934`. The representation theorem had usually been proved by means of a
@@ -148,7 +148,7 @@ space if and only if this is so for its three-dimensional subspaces and the thre
 Euclidean space {cite:p}`Frechet1935`. Jordan and von Neumann showed that two-dimensional
 subspaces suffice, by means of the parallelogram law {cite:p}`JordanVonNeumann1935`. The first
 statement of {prf:ref}`rem-hilbert-characterisations` is therefore attributed to Fréchet, von
-Neumann and Jordan (Comments on Chapter 5, item 1, Theorem 5.12 of {cite}`Brezis2011`). The
+Neumann, and Jordan (Comments on Chapter 5, item 1, Theorem 5.12 of {cite}`Brezis2011`). The
 second is a theorem of Lindenstrauss and Tzafriri of 1971 (Theorem 1 of
 {cite}`LindenstraussTzafriri1971`); there is an account in the book of Albiac and Kalton
 (Theorem 12.4.4 of {cite}`AlbiacKalton2006`). The text follows the books of Davidson

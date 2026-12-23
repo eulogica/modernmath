@@ -6,7 +6,7 @@ can take any finitely many prescribed values, so the group $C_p(X,K)$ of continu
 the topology of pointwise convergence is dense in $K^X$, and its universal minimal flow is $K^X$
 ({prf:ref}`prop-ea-normal`). This entry treats this computation ({prf:ref}`thm-lupini-cp`) and
 its variants: maps vanishing on a closed set, compact Lie groups that are not connected,
-projective quotients, sections of bundles, real-analytic, Lipschitz, compactly supported and
+projective quotients, sections of bundles, real-analytic, Lipschitz, compactly supported, and
 holomorphic maps, and the unitary groups of one-dimensional NCCW algebras. Groups of measurable
 maps, with convergence in measure, are treated in [](#sec-measurable-umf).
 
@@ -41,7 +41,7 @@ whose topology induces the pointwise topology, and part (2) of
 :label: rem-lupini-cp
 
 The argument of {prf:ref}`thm-lupini-cp` computes, for the pointwise topology,
-the universal minimal flows of path, loop and gauge groups of compact Lie groups;
+the universal minimal flows of path, loop, and gauge groups of compact Lie groups;
 in the finer natural topologies of path and loop groups the same compact group is
 still a factor of the universal minimal flow, which is therefore not metrizable
 when the target group has nontrivial identity component.
@@ -468,7 +468,7 @@ is recorded in a preprint of Lupini posted on Zenodo in 2026, which has not been
 {cite:p}`LupiniPointwise2026`. The proof given here is that of Theorem 2.7 of
 {cite}`LupiniPointwise2026`. All the other computations of this section, from maps that vanish
 on a closed set to holomorphic maps and unitary groups, are from the same preprint, with the
-path, loop and gauge groups of {prf:ref}`rem-lupini-cp` (Section 2.1 of
+path, loop, and gauge groups of {prf:ref}`rem-lupini-cp` (Section 2.1 of
 {cite}`LupiniPointwise2026`). They rest on the interpolation of finitely many values. The
 preprint claims neither a new principle of interpolation nor priority for every formulation.
 
@@ -479,7 +479,7 @@ from closed complex subvarieties of Stein manifolds in 2001 (Theorem 1.1 of
 {cite}`ForstnericPrezelj2001`), generalising results of Grauert and of Forster and Ramspott;
 this is the more general route mentioned in the proof of
 {prf:ref}`thm-pw-holomorphic-mapping-umf`. The one-dimensional NCCW algebras of
-[](#sec-nccw-umf) are C*-algebras with a cell structure. Eilers, Loring and Pedersen proved in
+[](#sec-nccw-umf) are C*-algebras with a cell structure. Eilers, Loring, and Pedersen proved in
 1998 that they are semiprojective {cite:p}`EilersLoringPedersen1998`; the pullbacks of
 C*-algebras, by which they are defined, are the subject of a paper of Pedersen of 1999
 {cite:p}`Pedersen1999`.

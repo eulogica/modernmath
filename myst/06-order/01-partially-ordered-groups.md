@@ -4,7 +4,7 @@
 A partially ordered group is a group with a partial order that both
 multiplications preserve. The order is determined by its positive elements,
 which form a normal subsemigroup meeting its inverse only in the identity, and
-the classes of directed, lattice-ordered and totally ordered groups are
+the classes of directed, lattice-ordered, and totally ordered groups are
 singled out by properties of this semigroup. The totally ordered groups are
 the subject of the next entries, and the lattice-ordered groups of
 [](#sec-l-groups).
@@ -28,7 +28,7 @@ $G$.
 :label: thm-po-positive-cone
 
 A subset $P$ of a group $G$ is the positive cone of a partial order making $G$
-a partially ordered group if and only if $P\cap P^{-1}=\{1\}$, $PP\subseteq P$
+a partially ordered group if and only if $P\cap P^{-1}=\{1\}$, $PP\subseteq P$,
 and $xPx^{-1}\subseteq P$ for all $x\in G$. The order is then given by $f\leq g$
 if and only if $f^{-1}g\in P$.
 :::
@@ -36,9 +36,9 @@ if and only if $f^{-1}g\in P$.
 :::{prf:proof}
 If $G$ is a partially ordered group, then $f\leq g$ if and only if
 $1\leq f^{-1}g$, by invariance; the three conditions on $P=G^+$ follow from
-antisymmetry, transitivity and invariance under conjugation. Conversely, the
+antisymmetry, transitivity, and invariance under conjugation. Conversely, the
 three conditions make the relation $f^{-1}g\in P$ reflexive, antisymmetric,
-transitive and invariant under multiplication on both sides; since
+transitive, and invariant under multiplication on both sides; since
 $gf^{-1}=f(f^{-1}g)f^{-1}$ and $P$ is normal, $f^{-1}g\in P$ if and only if
 $gf^{-1}\in P$.
 :::
@@ -71,13 +71,13 @@ h)^{-1}$ whenever $g\wedge h$ exists.
 :::{prf:example}
 :label: ex-po-groups
 
-1. The additive groups $\mathbb{Z}$, $\mathbb{Q}$ and $\mathbb{R}$ are
+1. The additive groups $\mathbb{Z}$, $\mathbb{Q}$, and $\mathbb{R}$ are
    totally ordered groups under their usual orders.
 1. The cartesian product of a family of partially ordered groups, ordered
    coordinatewise (the *cardinal order*), is a partially ordered group, and
    it is directed or lattice-ordered if all the factors are. The group of all
    real sequences is lattice-ordered in this way, and so are its subgroups of the
-   bounded, the convergent and the eventually zero sequences.
+   bounded, the convergent, and the eventually zero sequences.
 1. The additive group of all polynomial functions on $[0,1]$ with real
    coefficients, with the functions that are non-negative on $[0,1]$ as positive
    cone, is directed but not lattice-ordered.

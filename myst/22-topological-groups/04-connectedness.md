@@ -3,9 +3,9 @@
 
 The connected component of the identity of a topological group is a closed
 normal subgroup, and the quotient by it has only trivial connected subsets.
-Three further subgroups, the arc component, the quasicomponent and the
+Three further subgroups, the arc component, the quasicomponent, and the
 intersection of all open subgroups, refine the picture; for locally compact
-groups the identity component, the quasicomponent and the intersection of all
+groups the identity component, the quasicomponent, and the intersection of all
 open subgroups coincide ({prf:ref}`prop-lc-identity-component`).
 In the entries on topological groups in general a space is *totally
 disconnected* if its connected components are its points, as in
@@ -116,7 +116,7 @@ locally compact groups the component of the identity is therefore the intersecti
 subgroups; the group $\mathbb{Q}/\mathbb{Z}$ of {prf:ref}`def-four-components` shows that local
 compactness is needed.
 
-The text follows Chapter 6 of the book of Außenhofer, Dikranjan and Giordano Bruno
+The text follows Chapter 6 of the book of Außenhofer, Dikranjan, and Giordano Bruno
 {cite:p}`AussenhoferDikranjanGiordanoBruno2022`, which brings together the four components, and
 Chapter III, §2 of Bourbaki {cite:p}`Bourbaki1989`. In the former a space whose components are
 points is called hereditarily disconnected, and a totally disconnected space is one whose

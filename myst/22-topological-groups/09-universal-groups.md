@@ -97,7 +97,7 @@ group of the Urysohn space is universal too {cite:p}`Uspenskij1990`.
 
 Kechris raised in 1994 the question whether some Polish group maps onto every Polish group
 {cite:p}`Kechris1994`, and it was asked again in the book of Becker and Kechris (Open problem
-1.4.2 of {cite}`BeckerKechris1996`). Shakhmatov, Pelant and Watson gave in 1995 a positive
+1.4.2 of {cite}`BeckerKechris1996`). Shakhmatov, Pelant, and Watson gave in 1995 a positive
 answer for the abelian groups and for the groups with a two-sided invariant metric
 {cite:p}`ShakhmatovPelantWatson1995`. Ding and Gao introduced new metrics on free groups, which
 generalise those of Graev, and with them Ding answered the question of Kechris in 2012

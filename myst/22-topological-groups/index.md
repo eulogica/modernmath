@@ -9,7 +9,7 @@ This area of [ModernMath](#sec-modernmath) is the area 22-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat topological groups: their
 general theory, without assuming them metrizable; Polish groups, the
 topological groups whose topology is separable and completely metrizable, and
-their main classes; locally compact groups, Pontryagin duality and
+their main classes; locally compact groups, Pontryagin duality, and
 categories of topological abelian groups; unitary representations of locally
 compact groups and Moore groups; topological groupoids and their
 cohomology; and the properly discontinuous actions of discrete groups. Permanent tags assigned in this area
@@ -20,32 +20,32 @@ the [front page](#sec-modernmath) shows these groups, and the
 [tree of ModernMath](https://modernmath.com/msc/22-XX/) shows the area with its sub-areas and
 subjects. *22Axx Topological and differentiable algebraic systems* covers
 [group topologies and the neighbourhoods of the identity](#sec-topological-groups),
-[subgroups, quotients, products, inverse limits, the isomorphism theorems and short exact sequences](#sec-subgroups-quotients-products),
+[subgroups, quotients, products, inverse limits, the isomorphism theorems, and short exact sequences](#sec-subgroups-quotients-products),
 [separation](#sec-separation), where a $T_0$ group turns out to be completely regular,
 [the connected component and its relatives](#sec-connectedness), the
-[left, right, two-sided and Roelcke uniformities and uniform groups](#sec-group-uniformities),
-the [Raikov and Weil completions](#sec-group-completions) and the
+[left, right, two-sided, and Roelcke uniformities and uniform groups](#sec-group-uniformities),
+the [Raikov and Weil completions](#sec-group-completions), and the
 [groups of units](#sec-groups-of-units) of topological rings, with the general and special
 linear groups. It then turns to [Polish groups and their metrics](#sec-polish-groups),
-[subgroups, quotients and homomorphisms](#sec-subgroups-quotients) and
+[subgroups, quotients, and homomorphisms](#sec-subgroups-quotients), and
 [universal Polish groups](#sec-universal), and takes up the main classes of Polish groups in
 turn: [non-Archimedean groups](#sec-non-archimedean), [TSI groups](#sec-tsi),
-[CLI groups](#sec-cli) and [abelian groups](#sec-abelian). It ends with
+[CLI groups](#sec-cli), and [abelian groups](#sec-abelian). It ends with
 [topological groupoids and their continuous cohomology](#sec-topological-groupoids), the
 [cohomological length of groupoids](#sec-cohomological-length-groupoids), and the equivalence of
 [exactness and amenability at infinity](#sec-exactness-amenability-groupoids) for étale
 groupoids. *22Bxx Locally compact abelian groups (LCA groups)* treats
 [Pontryagin duality](#sec-pontryagin-duality), and shows that
-[the Hausdorff, the locally compact and the Polish abelian groups](#sec-categories-abelian-groups)
+[the Hausdorff, the locally compact, and the Polish abelian groups](#sec-categories-abelian-groups)
 form quasi-abelian categories that are not abelian, with many thick subcategories, Pontryagin
-duality as an equivalence and the known projective and injective objects. *22Dxx Locally compact
+duality as an equivalence, and the known projective and injective objects. *22Dxx Locally compact
 groups and their algebras* treats
-[locally compact groups, the open mapping theorem and Haar
+[locally compact groups, the open mapping theorem, and Haar
 measure](#sec-locally-compact-groups),
 [van Dantzig's theorem on totally disconnected groups](#sec-van-dantzig),
 [locally compact Polish groups](#sec-locally-compact),
 [unitary representations,
-group C*-algebras and the dual of a locally compact group](#sec-unitary-duals),
+group C*-algebras, and the dual of a locally compact group](#sec-unitary-duals),
 and [Moore groups](#sec-moore-groups), whose irreducible unitary representations are all
 finite-dimensional. It also determines
 [the pairs of Fell and Pedersen
@@ -102,7 +102,7 @@ components are points; elsewhere such spaces are also called hereditarily discon
 groups of [](#sec-categories-abelian-groups) the morphisms are the continuous
 homomorphisms, and a Polish subgroup is as in
 {prf:ref}`def-cc-polish-subgroup`; elsewhere these subgroups are called
-Polishable. Exact, left exact and right exact functors between quasi-abelian
+Polishable. Exact, left exact, and right exact functors between quasi-abelian
 categories are as in {prf:ref}`def-exact-functors`; the entries on category theory also use
 *left exact* for functors that preserve finite limits
 ({prf:ref}`def-preserve-reflect-create`).
@@ -115,7 +115,7 @@ isomorphism that is also a homeomorphism, and *isomorphic* always means isomorph
 topological groups. A metric $d$ on $G$ is left-invariant if $d(gh,gk)=d(h,k)$, right-invariant
 if $d(hg,kg)=d(h,k)$, and two-sided invariant if it is both. For a closed subgroup $H$ of $G$,
 $G/H$ is the space of left cosets $gH$; elsewhere right cosets are used, and the results hold
-for either. We write *non-Archimedean*, *TSI* and *CLI*; elsewhere *cli* is also written.
+for either. We write *non-Archimedean*, *TSI*, and *CLI*; elsewhere *cli* is also written.
 
 The entries on groupoids, [](#sec-topological-groupoids) and
 [](#sec-cohomological-length-groupoids), write $s$ and $r$ for the source and range maps, let
@@ -176,14 +176,14 @@ C*-algebras {cite:p}`Renault1980`. The results on the cohomological length of gr
 refereed. Discontinuous groups were studied by Poincaré in 1882, as groups of motions of the
 half-plane {cite:p}`Poincare1882`.
 
-The entries on topological groups in general follow the book of Außenhofer, Dikranjan and
+The entries on topological groups in general follow the book of Außenhofer, Dikranjan, and
 Giordano Bruno {cite:p}`AussenhoferDikranjanGiordanoBruno2022` and the treatise of Bourbaki
 {cite:p}`Bourbaki1989`. The left and right uniformities are as in Chapter III, §3, no. 1 of
 {cite}`Bourbaki1989`, and the two notions of completeness as in Chapter 7 of
 {cite}`AussenhoferDikranjanGiordanoBruno2022`; the complete groups of Bourbaki are the Weil
 complete ones. Totally disconnected spaces are defined as by Bourbaki (Chapter I, §11, no. 5 of
 {cite}`Bourbaki1989`) and by Engler and Prestel (Section 5.1 of {cite}`EnglerPrestel2005`);
-Außenhofer, Dikranjan and Giordano Bruno call them hereditarily disconnected. The exact functors
+Außenhofer, Dikranjan, and Giordano Bruno call them hereditarily disconnected. The exact functors
 are those of Section 2.3 of {cite}`Lupini2024Heart`. The entries on Polish groups follow the
 books of Becker and Kechris (Section 1.2 of {cite}`BeckerKechris1996`) and of Gao
 {cite:p}`Gao2009`. Gao works with right cosets (Section 2.2 of {cite}`Gao2009`) and writes cli

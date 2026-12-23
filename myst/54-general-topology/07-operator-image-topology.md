@@ -3,9 +3,9 @@
 
 An operator image is the range of an injective continuous linear map between separable Fréchet
 spaces, with the topology inherited from the target. This entry studies operator images with the
-tools of infinite-dimensional topology: $Z$-sets, strong universality and absorbing spaces. A
+tools of infinite-dimensional topology: $Z$-sets, strong universality, and absorbing spaces. A
 noncomplete operator image is a countable union of $Z$-sets, is strongly universal for the
-$\sigma$-compact spaces and is not countable dense homogeneous; when it belongs to, and is
+$\sigma$-compact spaces, and is not countable dense homogeneous; when it belongs to, and is
 universal for, one of the absolute Borel classes, it is determined up to homeomorphism by that
 class ([](#sec-toi-smallness)). For every countable ordinal $\alpha$, some operator image of
 $\ell^1$ is an absorbing space for the absolute class $\boldsymbol\Sigma^0_{1+\alpha+1}$, while
@@ -102,7 +102,7 @@ $\max(\eta_n,2)<\theta$; so $B\in\boldsymbol\Sigma^0_\theta(Y')$.
 By Lavrentiev's theorem, $h$ extends to a
 homeomorphism $\tilde h\colon G\to G'$ between $G_\delta$ subsets $G\supseteq Z$
 of $Y$ and $G'\supseteq Z'$ of $Y'$. If $Z$ belongs to one of the classes
-$\boldsymbol\Pi^0_\theta(Y)$, $\mathrm D(\boldsymbol\Pi^0_\theta)(Y)$ and
+$\boldsymbol\Pi^0_\theta(Y)$, $\mathrm D(\boldsymbol\Pi^0_\theta)(Y)$, and
 $\boldsymbol\Sigma^0_\theta(Y)$, then $Z=Z\cap G$ belongs to the same class
 relative to $G$, by taking traces. The homeomorphism $\tilde h$ carries the
 classes of $G$ onto those of $G'$, so $Z'=\tilde h(Z)$ belongs to the same class
@@ -143,7 +143,7 @@ Let $1\leq\alpha<\omega_1$, let $Y$ be a Polish space, and let
 $Z\in\mathrm D(\boldsymbol\Pi^0_{1+\alpha})(Y)$. Then every subset of $Z$ that is
 closed in $Z$ belongs to $\mathrm D(\boldsymbol\Pi^0_{1+\alpha})(Y)$. Consequently,
 the absolute classes $\mathrm D(\boldsymbol\Pi^0_{1+\alpha})$,
-$\boldsymbol\Pi^0_{1+\alpha}$ and $\boldsymbol\Sigma^0_{1+\alpha+1}$ are closed under
+$\boldsymbol\Pi^0_{1+\alpha}$, and $\boldsymbol\Sigma^0_{1+\alpha+1}$ are closed under
 passing to closed subspaces.
 :::
 
@@ -250,7 +250,7 @@ $\sigma\mathcal F_{\mathrm{tb}}(N)$. As $N$ is an infinite-dimensional separable
 metrizable locally convex space that is a countable union of $Z$-sets, it is strongly
 $\sigma\mathcal F_{\mathrm{tb}}(N)$-universal, which is given here without proof. Hence $N$ is strongly universal for the
 $\sigma$-compact spaces. Since $\Sigma$ is $\sigma$-compact, applying strong
-universality with $P=\Sigma$, $B=\emptyset$ and a constant map $f$ gives a
+universality with $P=\Sigma$, $B=\emptyset$, and a constant map $f$ gives a
 $Z$-embedding of $\Sigma$ into $N$.
 :::
 
@@ -463,7 +463,7 @@ For every countable ordinal $\alpha$ and every $0<\eta<1$ there are a separable
 Banach space $E_{\alpha,\eta}$, a countable product $V_{\alpha,\eta}$ of copies of
 $\mathbb K$, a compact injective operator
 $T_{\alpha,\eta}\colon E_{\alpha,\eta}\to V_{\alpha,\eta}$, a functional
-$e_{\alpha,\eta}\in E_{\alpha,\eta}^*$ and a vector $u_{\alpha,\eta}\in E_{\alpha,\eta}$
+$e_{\alpha,\eta}\in E_{\alpha,\eta}^*$, and a vector $u_{\alpha,\eta}\in E_{\alpha,\eta}$
 such that
 
 $$
@@ -505,7 +505,7 @@ the following hold.
 :::
 
 :::{prf:proof}
-The construction, the Borel assertions and the estimate on the kernels are proved
+The construction, the Borel assertions, and the estimate on the kernels are proved
 together by transfinite induction on $\alpha$, for all $0<\eta<1$ at once. For
 $\alpha=0$ set
 
@@ -650,7 +650,7 @@ $$
  r_0+\sum_{n\in I}w_nr_n>M,
 $$
 
-over $s\geq1$, finite $I\subseteq\mathbb N$ and rational thresholds, which may be
+over $s\geq1$, finite $I\subseteq\mathbb N$, and rational thresholds, which may be
 negative. Each such condition implies the strict inequality, and conversely a
 large enough finite partial sum and rational thresholds close enough from below
 give such a condition whenever the strict inequality holds. If
@@ -755,7 +755,7 @@ sequence of copies of $\ell^1$, so $E_\alpha\cong\ell^1$.
 :::{prf:lemma} Simultaneous compact tests for a range and its ball
 :label: lem-toi-bv-compact-tests
 
-Let $0<\alpha<\omega_1$ and $0<\eta<1$, and let $E_\alpha$, $V_\alpha$, $T_\alpha$ and
+Let $0<\alpha<\omega_1$ and $0<\eta<1$, and let $E_\alpha$, $V_\alpha$, $T_\alpha$, and
 $M_\alpha$ be as in {prf:ref}`lem-toi-bv-characteristic-coding` for these
 parameters. There are an enumeration of the coordinates of $V_\alpha$ as
 $\mathbb K^{\{1,2,\dots\}}$ and finite constants $c_j\geq0$ such that the following
@@ -785,7 +785,7 @@ $$ (eq-toi-bv-compact-ball-hull)
 We use the notation of the proof of {prf:ref}`lem-toi-bv-characteristic-coding`:
 the ordinals $\beta_n$, the weights $w_n$, and the objects for the $\beta_n$. Write
 $A=\bigcup_{m\geq1}A_m$ with $A_m\subseteq A_{m+1}$,
-$A_m\in\boldsymbol\Pi^0_{1+\alpha}(K)$ and $P\subseteq A_1$; the last condition is
+$A_m\in\boldsymbol\Pi^0_{1+\alpha}(K)$, and $P\subseteq A_1$; the last condition is
 arranged by adding $P$ to every term. Put $Q_m=K\setminus A_m$.
 
 Suppose first that $\alpha=\beta+1$. Choose increasing sequences of sets
@@ -847,7 +847,7 @@ $\boldsymbol\Sigma^0_{1+\beta}(K)$ and take finite intersections, using
 with $D_m\in\boldsymbol\Sigma^0_{\zeta_m}(K)$ and $\zeta_m<\alpha$, let $h(n)$ be the
 largest $h\leq n$ with $\zeta_m\leq1+\beta_n$ for all $m\leq h$, or $0$ if there is
 none, and put $B_n=\bigcap_{m\leq h(n)}D_m$, the empty intersection being $K$. Both
-schedules use only the ordinals $\beta_n$, chosen before $K$, $P$ and $A$.
+schedules use only the ordinals $\beta_n$, chosen before $K$, $P$, and $A$.
 
 Let $y_n(t)$ be the lift of a code for $B_n$, so that $\|y_n(t)\|\leq2$ and
 $e_{\beta_n}(y_n(t))=\mathbf1_{B_n}(t)$, and put
@@ -893,7 +893,7 @@ Finally, enumerate the coordinates of $V_\alpha$. If the $j$th coordinate belong
 to the factor $V_{\beta_{n(j)}}$, let $\lambda_j$ be the norm of the corresponding
 coordinate functional composed with $T_{\beta_{n(j)}}$, and put
 $c_j=2(n(j)+4)\lambda_j$. The bounds $\|x_n(t)\|\leq2n+8$ and $\|x_0(t)\|\leq2$ give
-$|f(t)_j|\leq c_j$, with constants that do not depend on $K$, $P$ and $A$.
+$|f(t)_j|\leq c_j$, with constants that do not depend on $K$, $P$, and $A$.
 :::
 
 :::{prf:theorem} Universal additive images on $\ell^1$
@@ -941,7 +941,7 @@ that:
 :::
 
 :::{prf:proof}
-Let $E_\alpha$, $V_\alpha$, $T_\alpha$, $M_\alpha$ and $e_\alpha$ be the objects of
+Let $E_\alpha$, $V_\alpha$, $T_\alpha$, $M_\alpha$, and $e_\alpha$ be the objects of
 {prf:ref}`lem-toi-bv-characteristic-coding` for $\eta=1/2$. By
 {prf:ref}`lem-toi-bv-characteristic-coding`(v), choose an isomorphism of the usual
 $\ell^1$ onto $E_\alpha$, and use it to identify $E_\alpha$ with $\ell^1$ with an
@@ -1018,7 +1018,7 @@ $$ (eq-toi-bv-additive-upper)
 If $\alpha>0$, then $1+\alpha+1\geq3$, and $S_\alpha(\ell^1)$ belongs to the absolute
 class $\boldsymbol\Sigma^0_{1+\alpha+1}$ ({prf:ref}`def-toi-absolute-class`).
 
-Let $\alpha>0$, and let $K$, $P$ and $A$ be as in (vi), with the embedding $f$ of
+Let $\alpha>0$, and let $K$, $P$, and $A$ be as in (vi), with the embedding $f$ of
 {prf:ref}`lem-toi-bv-compact-tests`. The series
 $\Phi(t)=\sum_{j\geq1}\delta_jf(t)_jy_j$ converges uniformly in norm, as
 $\sum_j\delta_jc_j\|y_j\|<\infty$, so $\Phi\colon K\to F$ is continuous. Since
@@ -1118,7 +1118,7 @@ are not homeomorphic.
 :label: rem-toi-homomorphic-universality
 
 Universality for continuous homomorphic preimages is a stronger requirement on the test maps. If $G$ and $F$ are
-real Banach spaces, $N\subseteq F$ is a linear subspace and $f\colon G\to F$ is a
+real Banach spaces, $N\subseteq F$ is a linear subspace, and $f\colon G\to F$ is a
 continuous additive map, then $f$ is rationally homogeneous, hence real homogeneous by
 continuity, so $f^{-1}(N)$ is a real linear subspace of $G$; it is never the cyclic
 subgroup $\mathbb Zx$ of a vector $x\neq0$. So a linear range is not universal for
@@ -1144,7 +1144,7 @@ $\sum_j\|f_j\|<\infty$.
 :::
 
 :::{prf:proof}
-Let $E_\alpha$, $V_\alpha=\mathbb K^{\{1,2,\dots\}}$ and $T_\alpha$ be as in the proof of
+Let $E_\alpha$, $V_\alpha=\mathbb K^{\{1,2,\dots\}}$, and $T_\alpha$ be as in the proof of
 {prf:ref}`thm-toi-all-additive-universal`, with $E_\alpha$ identified with
 $\ell^1$. Write $t_j$ for the coordinate functionals of $T_\alpha$ and $L_j$ for
 their norms for the usual norm of $\ell^1$. Let $c_j$ be the constants of
@@ -1190,7 +1190,7 @@ $$
  \sum_j2^j\delta_jL_j<\infty,
 $$
 
-and put $Sx=(\delta_jt_j(x))_j$. The first estimates give continuity, compactness
+and put $Sx=(\delta_jt_j(x))_j$. The first estimates give continuity, compactness,
 and the convergence of the maps $\Phi$. The family $(2^{-j}e_j)_j$ of multiples of the unit
 vectors is bounded in $\mathfrak s$, since $j^m2^{-j}$ is bounded in $j$ for each $m$,
 and with the summable functionals $2^j\delta_jt_j$ it gives nuclearity. Division of the coordinates by the $\delta_j$ defines the continuous
@@ -1286,7 +1286,7 @@ by summing the coding blocks of the next lemma.
 For every countable successor ordinal $\beta\geq1$ there are a countable locally compact
 metrizable space $K_\beta$, the real Banach space $E_\beta=C_0(K_\beta)$, which has
 separable dual, a separable Banach space $Y_\beta$, an injective operator
-$U_\beta\colon E_\beta\to Y_\beta$ with dense range and a nuclear representation
+$U_\beta\colon E_\beta\to Y_\beta$ with dense range, and a nuclear representation
 $U_\beta=\sum_jf_j\otimes y_j$ with $\sum_j\|f_j\|\|y_j\|\leq1$, and an evaluation
 functional $e_\beta\in E_\beta^*$ of norm one, such that $U_\beta^{-1}$ is Borel of class
 at most $\beta$ and the following holds: for every compact metrizable space $K$ and every
@@ -1322,7 +1322,7 @@ gives $U_\beta(E_\beta)\in\boldsymbol\Pi^0_{1+\beta+1}(Y_\beta)$, and
 :::{prf:lemma} Finite-support coding below a limit
 :label: lem-toi-limit-finite-support
 
-Let $\lambda$ be a nonzero countable limit ordinal, $K$ a compact metrizable space and
+Let $\lambda$ be a nonzero countable limit ordinal, $K$ a compact metrizable space, and
 $P\in\boldsymbol\Sigma^0_{1+\lambda+1}(K)$. There are functions $h_j\colon K\to\{0,1\}$,
 $j\geq1$, each of Borel class below $\lambda$, such that $P$ is the set of $t\in K$ with
 $h_j(t)=1$ for only finitely many $j$.
@@ -1406,7 +1406,7 @@ with dense range homeomorphic to $N$, which has the same properties.
 :::
 
 Over $\mathbb C$ the same holds with the complexified blocks of
-{prf:ref}`lem-toi-sr-coding`, $e_n$ the complex evaluation and
+{prf:ref}`lem-toi-sr-coding`, $e_n$ the complex evaluation, and
 $q_n=|e_n|+2^{-n}\|\cdot\|$: the coding vectors lie in the real parts, and the Borel bounds
 on the finite products are preserved, as the complexification is, as a real operator, the
 product of two copies of the original.
@@ -1482,7 +1482,7 @@ contains. The next proposition determines which exact classes are empty.
 :::{prf:proposition} Nonempty classes
 :label: prop-toi-census
 
-For $1\leq\alpha<\omega_1$, let $m_\alpha$, $a_\alpha$ and $d_\alpha$ be the numbers of
+For $1\leq\alpha<\omega_1$, let $m_\alpha$, $a_\alpha$, and $d_\alpha$ be the numbers of
 homeomorphism types of infinite-dimensional operator images of separable Fréchet
 spaces in the differences of absolute classes
 
@@ -1511,7 +1511,7 @@ The lower bounds are not asserted to be sharp.
 
 :::{prf:proof}
 The first row, with the models $s=(-1,1)^{\mathbb N}$,
-$\Sigma$ and $\Sigma\times s$, all of which are ranges of operators between Banach
+$\Sigma$, and $\Sigma\times s$, all of which are ranges of operators between Banach
 spaces, and the bound $m_2\geq2$ are given here without proof. For $\alpha\geq1$, a
 subspace of a Polish space belongs to one of these absolute classes exactly when it
 belongs to the corresponding class of the Polish space, by
@@ -1548,7 +1548,7 @@ of class $\boldsymbol\Pi^0_4\setminus\boldsymbol\Sigma^0_4$ does not show $m_3\g
 topological invariant that separates it from the universal one.
 
 (sec-toi-prehilbert)=
-## Pairs, factors and pre-Hilbert models
+## Pairs, factors, and pre-Hilbert models
 
 A *pre-Hilbert space* is a real or complex inner product space, not necessarily complete, with
 its norm topology. It is not known whether every operator image between separable Banach spaces
@@ -1564,7 +1564,7 @@ Banach space and $N_i\subseteq F_i$ a dense noncomplete range of a compact opera
 separable Banach space, with $N_i\in\Gamma$ and $N_i$ universal for $\Gamma$. Then:
 
 - (i) for every compact metrizable space $K$, every $P\in\Gamma(K)$, every closed
-  $B\subseteq K$, every open cover $\mathcal U$ of $F_i$ and every continuous map
+  $B\subseteq K$, every open cover $\mathcal U$ of $F_i$, and every continuous map
   $f\colon K\to F_i$ such that $f|_B$ is a $Z$-embedding with
   $(f|_B)^{-1}(N_i)=B\cap P$, there is a $Z$-embedding $g\colon K\to F_i$ extending
   $f|_B$, with $g^{-1}(N_i)=P$, such that $f(t)$ and $g(t)$ lie in a common member of
@@ -1583,7 +1583,7 @@ continuous maps $p_n\colon F_i\to N_i$ with $\|p_n(x)-x\|<2^{-n}$, and interpola
 between $p_n$ and $p_{n+1}$ on $[2^{-n-1},2^{-n}]$, using $p_1$ on $[1/2,1]$ and the
 identity at time $0$, gives a homotopy that is continuous at time $0$ by the uniform
 estimates and maps into $N_i$ at positive times, by linearity of $N_i$. The class $\Gamma$ is
-closed under homeomorphisms, closed subspaces and products with $[0,1]$ and $2^{\mathbb N}$,
+closed under homeomorphisms, closed subspaces, and products with $[0,1]$ and $2^{\mathbb N}$,
 each of its members lies in a compact metrizable space of $\Gamma$, and adding a
 $\sigma$-compact subset to a subset of $\Gamma$ of a compact metrizable space stays in
 $\Gamma$, also for $\alpha=0$. For classes with these properties, and as $F_i$ is a Polish absolute retract containing
@@ -1625,7 +1625,7 @@ $N^{\mathbb N}$ satisfies $R\times N^{\mathbb N}\cong N^{\mathbb N}$.
 :::
 
 :::{prf:proof}
-The space $N^{\mathbb N}$ is separable, metrizable and locally convex, hence an absolute
+The space $N^{\mathbb N}$ is separable, metrizable, and locally convex, hence an absolute
 retract. Write $N=\bigcup_mZ_m$ with $Z_m$ a $Z_\omega$-set
 ({prf:ref}`prop-toi-operator-small-universal`). The closed sets
 $Z_m\times N^{\mathbb N\setminus\{0\}}$ cover $N^{\mathbb N}$ and are $Z_\omega$-sets: change
@@ -1674,7 +1674,7 @@ $K$, or (iv) $X$ is a Banach lattice and $T$ is weakly compact.
 A closed range is homeomorphic to a Euclidean space or to $\ell^2$. Otherwise replace $Y$ by
 $\overline{TX}$. If $T$ is a $G_\delta$-embedding, that is, if the images of the closed
 bounded sets are $G_\delta$ sets, its
-range is in $\mathrm D(\boldsymbol\Pi^0_2)$ and is homeomorphic to $\ell^2$, $\Sigma$ or
+range is in $\mathrm D(\boldsymbol\Pi^0_2)$ and is homeomorphic to $\ell^2$, $\Sigma$, or
 $\Sigma\times\ell^2$, which have pre-Hilbert models. If not, the range is homeomorphic to
 $\Sigma^{\mathbb N}$ in each of the cases (i)– (iv). Both facts are given here without proof. The space $\Sigma^{\mathbb N}$ is homeomorphic to a
 pre-Hilbert space, by {prf:ref}`prop-toi-square-stable-prehilbert` applied to an
@@ -1686,7 +1686,7 @@ operator image homeomorphic to $\Sigma$, such as the range $S_0(\ell^1)$ of
 :label: prop-toi-range-topological-splitting
 
 Let $T\colon X\to Y$ be an injective operator between separable Banach spaces, $X_1$ a closed
-subspace of $X$ and $q\colon X\to X/X_1$ the quotient map, and suppose that
+subspace of $X$, and $q\colon X\to X/X_1$ the quotient map, and suppose that
 $\|qx\|\leq C\|Tx\|$ for all $x\in X$ and some $C<\infty$. Then, with the topologies induced
 by $Y$, $T(X)$ is homeomorphic to $T(X_1)\times(X/X_1)$. Consequently, if $T(X_1)$ is
 homeomorphic to a pre-Hilbert space, so is $T(X)$; this holds in particular if $T|_{X_1}$ is
@@ -1738,7 +1738,7 @@ and only if $|y^*(y)|\leq\|S^*y^*\|$ for every $y^*$; scaling gives the formula 
 countable union of closed sets. So a relative $G_\delta$ subset of $Z_T$ is in
 $\mathrm D(\boldsymbol\Pi^0_2)(Y)$. Conversely, let $H=S(E)=A\cap G$ with $G$ a $G_\delta$ set
 and $A=\bigcup_nF_n$, the $F_n$ closed. The closed sets $S^{-1}(F_n)$ cover $E$, so by the
-Baire category theorem $x_0+\rho B_E\subseteq S^{-1}(F_n)$ for some $x_0$, $\rho>0$ and $n$,
+Baire category theorem $x_0+\rho B_E\subseteq S^{-1}(F_n)$ for some $x_0$, $\rho>0$, and $n$,
 and $Sx_0+\rho C_T\subseteq F_n$. Let
 $G_m=(Y\setminus mC_T)\cup\{y:Sx_0+(\rho/m)y\in G\}$ and $\widetilde G=\bigcap_mG_m$, a
 $G_\delta$ set. By linearity $H\subseteq Z_T\cap\widetilde G$; and if $y$ lies in the right
@@ -1860,7 +1860,7 @@ $\boldsymbol\Sigma^0_2$.
 :::{prf:definition} The split-point test space
 :label: def-toi-split-test-space
 
-For $x=(x_n)_{n\geq1}\in c_0$, put $y_0(x)=0$, $y_n(x)=nx_n$ and
+For $x=(x_n)_{n\geq1}\in c_0$, put $y_0(x)=0$, $y_n(x)=nx_n$, and
 $\delta_n(x)=y_n(x)-y_{n-1}(x)$ for $n\geq1$, and let
 
 $$
@@ -1885,7 +1885,7 @@ $x\mapsto(\delta_n(x))_n$ is an isomorphism onto the closed hyperplane
 $\{a\in\ell^1:\sum_na_n=0\}$, with inverse $x_n=n^{-1}\sum_{k\leq n}a_k$; so $\mathcal H$ is a
 separable Banach space continuously included in $c_0$. If $\mathcal H$ were a countable union
 of closed subsets of $c_0$, the Baire category theorem in $\mathcal H$ would give a closed
-$F\subseteq\mathcal H$ of $c_0$, $h\in\mathcal H$ and $r>0$ with $h+B_{\mathcal H}(r)\subseteq F$.
+$F\subseteq\mathcal H$ of $c_0$, $h\in\mathcal H$, and $r>0$ with $h+B_{\mathcal H}(r)\subseteq F$.
 The sequences $x^{(N)}$ with $x^{(N)}_n=1/n$ for $n\leq N$ and $0$ otherwise have
 $\|x^{(N)}\|_{\mathcal H}\leq4$, so $(r/8)x^{(N)}\in F-h$; they converge in $c_0$ to
 $(r/(8n))_n\notin\mathcal H$, contrary to the closedness of $F-h$. The finitely supported
@@ -1971,7 +1971,7 @@ $\mathrm D(\boldsymbol\Pi^0_2)$.
 :::{prf:definition} One-chain suspensions
 :label: def-toi-one-chain
 
-Let $Y$ be a nonzero separable Banach space, $E\subseteq Y$ a closed subspace and $B\subseteq E$
+Let $Y$ be a nonzero separable Banach space, $E\subseteq Y$ a closed subspace, and $B\subseteq E$
 a proper dense Banach subspace. For $d=(d_k)\in c_0(\mathbb N;Y)$ put $S_0(d)=0$ and
 $S_n(d)=\sum_{k<n}d_k$, and let
 
@@ -2005,7 +2005,7 @@ continuous; $d\mapsto(d,g_d)$ identifies $N(B)$ with the closed subspace
 $\{(d,b):\Lambda(d)=b\}$ of $P(E)\times B$. The uniform Cauchy condition on $(S_n(d))$ and
 $\operatorname{dist}(S_n(d),E)\to0$ show that $P(E)\in\boldsymbol\Pi^0_3(X(Y))$. The range
 $N(B)$ is dense in $X(Y)$: keep the coordinates of $d$ below $m$, add $L$ copies of
-$-S_m(d)/L$ and then zeros; the result has sum $0$, lies in $N(B)$, and tends to $d$ as $m$
+$-S_m(d)/L$, and then zeros; the result has sum $0$, lies in $N(B)$, and tends to $d$ as $m$
 and then $L$ grow. The same return ramps give
 $B_{P(E)}(r)\subseteq\overline{B_{N(B)}(r)}$, the closure in $X(Y)$, for every $r>0$. Also
 $N(B)$ is dense in $P(E)$: if $b_j\to g_d$ with $b_j\in B$, then
@@ -2063,7 +2063,7 @@ integers $n_k$ with $|1-e^{2\pi in_k\theta}|\geq1$ and $f_k(z)=\operatorname{Re}
 classes of the $f_k$ have norm one, and the $n_k$th Fourier coefficient of $D_{\mathbb R}f_k$ has
 modulus at least $1/2$, so no subsequence of $(D_{\mathbb R}f_k)$ converges uniformly, by the
 Riemann–Lebesgue lemma. If $M_{\mathbb R}$ were a countable union of compact sets $K_j$, the
-Baire category theorem would give $x$, $r>0$ and $j$ with
+Baire category theorem would give $x$, $r>0$, and $j$ with
 $\overline D_{\mathbb R}(x+rB_0)\subseteq K_j$, $B_0$ the unit ball, and $\overline D_{\mathbb R}$
 would be compact. So $M_{\mathbb R}$ is not $\sigma$-compact, and neither is $N_{\mathbb R}$,
 which contains the closed copy $\iota(M_{\mathbb R})=\iota(E_{\mathbb R})\cap N_{\mathbb R}$. As
@@ -2126,7 +2126,7 @@ inverse of a complex-linear bijection is complex-linear.
 
 Choose pairwise distinct positive integers $N_n$ and $N_{n,k}$, $n,k\geq1$, and put
 $g_n=\varepsilon_0+\tfrac1n\varepsilon_{N_n}$ and $g_{n,k}=g_n+e^{nN_{n,k}}\varepsilon_{N_{n,k}}$. Let
-$U$ be the set of $j\in\mathbb N$ other than $0$, the $N_n$ and the $N_{n,k}$, let $M_2$ be the
+$U$ be the set of $j\in\mathbb N$ other than $0$, the $N_n$, and the $N_{n,k}$, let $M_2$ be the
 span of the $g_{n,k}$ and of the $\varepsilon_j$ with $j\in U$, enumerate these generators as
 $(f_j)_{j\in\mathbb N}$, and let
 
@@ -2148,7 +2148,7 @@ dual is $\bigcup_mD_m$, with $D_m$ the space of sequences $u$ with
 $\|u\|_m^*=\sup_j|u_j|e^{-mj}<\infty$. If $u_i\to u$ weak-star, the uniform boundedness
 principle gives $m$ and $C$ with $\|u_i\|_m^*,\|u\|_m^*\leq C$, and then
 $|(u_i)_j-u_j|e^{-(m+1)j}\leq2Ce^{-j}$ gives $\|u_i-u\|_{m+1}^*\to0$; conversely, convergence in
-some $D_m$ implies weak-star convergence. Put $\beta_\varnothing(u)=u_0$, $\beta_n(u)=nu_{N_n}$
+some $D_m$ implies weak-star convergence. Put $\beta_\varnothing(u)=u_0$, $\beta_n(u)=nu_{N_n}$,
 and $\beta_{n,k}(u)=e^{-nN_{n,k}}u_{N_{n,k}}$. Every $u\in M_2$ satisfies
 
 $$
@@ -2271,7 +2271,7 @@ bounded closed subsets {cite:p}`BanakhCauty1997`. In 2000 they treated pairs of 
 
 The images of operators between separable Fréchet spaces were studied for their Borel classes by
 Saint Raymond in 1976 {cite:p}`SaintRaymond1976`; see the History of [](#sec-operator-ranges).
-Banakh, Dobrowolski and Plichko brought the two subjects together in 2000. They asked whether
+Banakh, Dobrowolski, and Plichko brought the two subjects together in 2000. They asked whether
 the Borel type of an infinite-dimensional operator image determines its topology, and how many
 homeomorphism types each exact class contains (Section 1 of {cite}`BDP2000`). They proved that
 there is one type in each of the three classes in the first row of {prf:ref}`prop-toi-census`
@@ -2280,12 +2280,12 @@ $\boldsymbol\Pi^0_3\setminus\boldsymbol\Sigma^0_3$ (Theorem 3.7 of {cite}`BDP200
 coverings by $Z$-sets and the transfer of compact operators in
 {prf:ref}`lem-toi-nuclear-transfer` are also from that paper (Propositions 2.2 and 3.6 of
 {cite}`BDP2000`). A companion paper of Banakh identifies many operator images with
-$\Sigma^{\mathbb N}$ {cite:p}`Banakh2000`. A problem list of Banakh, Cauty and Zarichnyi of 2007
+$\Sigma^{\mathbb N}$ {cite:p}`Banakh2000`. A problem list of Banakh, Cauty, and Zarichnyi of 2007
 took up the subject {cite:p}`BanakhCautyZarichnyi2007`.
 
 The results of this entry are due to Lupini and come from a preprint of 2026, posted on Zenodo,
 which has not been refereed {cite:p}`LupiniOperatorImages2026`; they are proved here by its
-arguments. {prf:ref}`thm-toi-all-additive-universal` answers a question of Banakh, Dobrowolski
+arguments. {prf:ref}`thm-toi-all-additive-universal` answers a question of Banakh, Dobrowolski,
 and Plichko, who knew the case $\alpha=0$ (Question 2.12 of {cite}`BDP2000`); the coding blocks
 used at the limit levels are those of Saint Raymond (Théorème 21 of {cite}`SaintRaymond1976`).
 The complex case at these levels is in Remark 4.11 of {cite}`LupiniOperatorImages2026`.
@@ -2300,10 +2300,10 @@ of {cite}`Kechris1995`, whose theorems on Borel sets are used in several proofs.
 {prf:ref}`prop-toi-one-chain-suspension` uses a lemma from Lupini's paper on Polishable
 subgroups {cite:p}`LupiniJEMS2026`.
 
-Banakh, Dobrowolski and Plichko also asked whether every operator image between separable Banach
+Banakh, Dobrowolski, and Plichko also asked whether every operator image between separable Banach
 spaces is homeomorphic to a pre-Hilbert space (Question 2.3 of {cite}`BDP2000`). The results of
 [](#sec-toi-prehilbert) leave this open (Remark 4.28 of {cite}`LupiniOperatorImages2026`). They
-rest on a criterion for spaces homeomorphic to their square in the book of Banakh, Radul and
+rest on a criterion for spaces homeomorphic to their square in the book of Banakh, Radul, and
 Zarichnyi {cite:p}`BanakhRadulZarichnyi1996`, whose electronic edition is cited here, and on the
 factor theorem of Dobrowolski and Marciszewski {cite:p}`DobrowolskiMarciszewski2002`. The two
 direct criteria at the end of that section are due to Cauty (Théorème 6 of {cite}`Cauty1993`)
@@ -2319,9 +2319,9 @@ showed that the complement of a nonclosed operator range is spaceable
 {cite}`LupiniOperatorImages2026`. Haar-meagre sets were studied by Darji in 2013
 {cite:p}`Darji2013`, and Banakh and Jabłońska found the subspace mentioned after
 {prf:ref}`prop-toi-haar-meager-obstruction` {cite:p}`BanakhJablonska2024`. That countable dense
-homogeneous topological vector spaces are Baire spaces is a theorem of Dobrowolski, Krupski and
+homogeneous topological vector spaces are Baire spaces is a theorem of Dobrowolski, Krupski, and
 Marciszewski {cite:p}`DobrowolskiKrupskiMarciszewski2021`. The smooth norms of
-{prf:ref}`cor-toi-bv-smooth-lp` were constructed by Dantas, Hájek and Russo
+{prf:ref}`cor-toi-bv-smooth-lp` were constructed by Dantas, Hájek, and Russo
 {cite:p}`DantasHajekRusso2024`. Universality under homomorphisms, the subject of
 {prf:ref}`rem-toi-homomorphic-universality`, was studied for Polish groups by Beros
 ({cite}`Beros2014`; {cite}`Beros2018`).

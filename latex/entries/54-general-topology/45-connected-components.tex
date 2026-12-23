@@ -52,7 +52,7 @@ both, and $C(x)=C(y)$.
 (4) The set $f(C(x))$ is connected (Theorem~\ref{thm:connected-image}) and contains $f(x)$.
 
 (5) The component of $x$ in $S$ is a connected subset of $T$ that contains $x$, since a subset of $S$ has the same topology as a subspace
-of $S$, of $T$ and of $X$ (Proposition~\ref{prop:subspaces}).
+of $S$, of $T$, and of $X$ (Proposition~\ref{prop:subspaces}).
 
 (6) If $x\in D$, the connected set $C(x)$ meets the clopen set $D$, so $C(x)\subseteq D$ (Proposition~\ref{prop:connected-subsets}(3)).
 So $D$ is the union of the sets $C(x)$ with $x\in D$, and $C(x)$ is contained in the component of $x$ in $D$. The other inclusion is (5).
@@ -145,7 +145,7 @@ contained in $U$ (Proposition~\ref{prop:compact-intersections}).
 \source{\cite[Chapter~VII, \S7]{Hausdorff1914};
   see also \cite[Example~6.1.24]{Engelking1989}}
 Let $X$ be the subspace of $\mathbb{R}^2$ that consists of the segments $\{1/n\}\times[0,1]$ with $n\ge1$ and the points $p=(0,0)$ and
-$q=(0,1)$. The connected components of $X$ are the segments, $\{p\}$ and $\{q\}$, because each segment is connected and clopen in $X$, and the
+$q=(0,1)$. The connected components of $X$ are the segments, $\{p\}$, and $\{q\}$, because each segment is connected and clopen in $X$, and the
 remaining set $\{p,q\}$ is discrete. A clopen set $D$ that contains $p$ contains the points $(1/n,0)$ for all large $n$, so it contains the
 segments through these points, and $q\in D$ because $D$ is closed. So $Q(p)=\{p,q\}$, while $C(p)=\{p\}$.
 \end{example}
@@ -284,8 +284,8 @@ gives the bijection between the sets of components, and the second is stated for
 % formalisation-note
 
 The statements are formalised in Mathlib, in the files \texttt{Topology/Connected/Basic.lean} and
-\texttt{Topology/Connected/Clopen.lean}, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov,
-\texttt{Topology/Connected/TotallyDisconnected.lean}, by Kenny Lau, Patrick Massot and Yury Kudryashov,
+\texttt{Topology/Connected/Clopen.lean}, by Johannes Hölzl, Mario Carneiro, and Yury Kudryashov,
+\texttt{Topology/Connected/TotallyDisconnected.lean}, by Kenny Lau, Patrick Massot, and Yury Kudryashov,
 \texttt{Topology/Connected/CardComponents.lean}, by Christian Merten, \texttt{Topology/Homeomorph/Lemmas.lean}, by Johannes Hölzl,
-Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton, and \texttt{Topology/Separation/Regular.lean}, by Johannes Hölzl
+Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, and Reid Barton, and \texttt{Topology/Separation/Regular.lean}, by Johannes Hölzl
 and Mario Carneiro.

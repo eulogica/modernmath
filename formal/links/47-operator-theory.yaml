@@ -139,7 +139,7 @@ def:fredholm-operator:
       vector spaces over a nontrivially normed field. Besides a
       finite-dimensional kernel and a range of finite codimension
       (Submodule.CoFG), it requires strictness (openness onto the range), closed
-      range and complemented kernel. For real or complex Banach spaces these
+      range, and complemented kernel. For real or complex Banach spaces these
       follow from Proposition~\ref{prop:fredholm-closed-range} and the open
       mapping theorem; Mathlib does not prove this, Tau Ceti does (next link).
       LinearMap.index is the dimension of the kernel minus that of the cokernel,
@@ -191,7 +191,7 @@ thm:fredholm-characterisations:
   - decl: ContinuousLinearMap.isFredholm_tfae
     match: partial
     note: >-
-      The equivalence of (1), (2) and (3) between Hausdorff topological vector
+      The equivalence of (1), (2), and (3) between Hausdorff topological vector
       spaces over a complete nontrivially normed field, with Mathlib's definition
       of a Fredholm operator and quasi-inverses modulo linear maps with
       noetherian range, which over a field are the maps of finite rank; a fourth

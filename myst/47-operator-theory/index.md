@@ -1,5 +1,5 @@
 ---
-description: "Operator theory: invertible operators, left and right inverses, the spectrum of an operator, Fredholm operators and their index, compact operators and the Fredholm alternative."
+description: "Operator theory: invertible operators, left and right inverses, the spectrum of an operator, Fredholm operators and their index, compact operators, and the Fredholm alternative."
 ---
 
 (sec-about-operator-theory)=
@@ -15,12 +15,12 @@ Its entries are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/47-XX/) shows the area
 with its sub-areas and subjects. *47Axx General theory of linear operators* treats
-[invertible operators, left and right inverses and the spectrum of an operator](#sec-invertible-operators),
+[invertible operators, left and right inverses, and the spectrum of an operator](#sec-invertible-operators),
 and [Fredholm operators](#sec-fredholm-operators), with Atkinson's
-theorem, the openness of the set of Fredholm operators and the stability and additivity
+theorem, the openness of the set of Fredholm operators, and the stability and additivity
 of the index. *47Bxx Special classes of linear
 operators* treats [compact operators](#sec-compact-operator-theory): the Riesz theory of
-$\lambda I-K$, the Fredholm alternative and the spectrum of a compact operator.
+$\lambda I-K$, the Fredholm alternative, and the spectrum of a compact operator.
 
 The area rests on the basic theory of Banach spaces in the area
 [Functional analysis](#sec-about-functional-analysis):

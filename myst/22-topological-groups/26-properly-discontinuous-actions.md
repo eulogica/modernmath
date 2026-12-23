@@ -106,7 +106,7 @@ $\gamma U\cap U\subseteq\gamma K\cap K=\varnothing$.
 Let a group $\Gamma$ act by homeomorphisms on a topological space $X$, and give
 $\Gamma\backslash X$ the quotient topology.
 
-1. The projection $p\colon X\to\Gamma\backslash X$ is continuous, open and
+1. The projection $p\colon X\to\Gamma\backslash X$ is continuous, open, and
    surjective. If $X$ has a countable basis of open sets, so does
    $\Gamma\backslash X$.
 1. If $X$ is locally compact and the action is properly discontinuous, then
@@ -178,7 +178,7 @@ images of $L\times K$.
 :::{prf:theorem} Discrete subgroups and homogeneous spaces
 :label: thm-discrete-subgroups-homogeneous
 
-Let $G$ be a locally compact group, $K$ a compact subgroup and $\Gamma$ a
+Let $G$ be a locally compact group, $K$ a compact subgroup, and $\Gamma$ a
 subgroup of $G$. Then $\Gamma$ is discrete if and only if $\Gamma$ acts properly
 discontinuously on the space $G/K$ by left translations. One implication is a
 case of a more general fact: the closed subgroups of $G$ act properly on $G/K$.
@@ -278,7 +278,7 @@ $\gamma\neq e_\Gamma$. Then the translates of $U$ are pairwise disjoint. Let
 $p\colon X\to\Gamma\backslash X$ be the projection and $W=p(U)$, which is open, since $p$
 is open ({prf:ref}`prop-properly-discontinuous-quotient`(i)). The inverse
 image of $W$ is the union of the sets $\gamma U$, and the restriction of $p$ to
-$\gamma U$ is continuous, open, injective and onto $W$, so it is a homeomorphism
+$\gamma U$ is continuous, open, injective, and onto $W$, so it is a homeomorphism
 onto $W$.
 :::
 
@@ -321,7 +321,7 @@ of {prf:ref}`prop-discrete-subgroups-half-plane`.
 
 Free actions came from the study of the spaces of constant curvature. In 1893 Killing reduced
 the determination of the manifolds that are now called Clifford–Klein space forms to that of the
-discontinuous groups of motions without fixed points of Euclidean, hyperbolic and spherical
+discontinuous groups of motions without fixed points of Euclidean, hyperbolic, and spherical
 space {cite:p}`Killing1893`. Hopf gave a new account of this in 1925, by means of the universal
 covering space of a manifold and the group of its covering transformations {cite:p}`Hopf1925`.
 The relation between free actions and covering maps used there is the subject of
@@ -353,15 +353,15 @@ Most statements of this entry are
 formalised in Mathlib, in the files
 `Mathlib/Topology/Algebra/ConstMulAction.lean` (Alex Kontorovich and
 Heather Macbeth), `Mathlib/Topology/Algebra/Group/Subgroup.lean`
-(Johannes Hölzl, Mario Carneiro and Patrick Massot),
+(Johannes Hölzl, Mario Carneiro, and Patrick Massot),
 `Mathlib/Topology/Algebra/OpenSubgroup.lean` (Johan Commelin, Nailin Guan,
-Yi Song and Xuchun Li),
+Yi Song, and Xuchun Li),
 `Mathlib/Topology/Algebra/ProperAction/Basic.lean` (Anatole Dedecker,
-Etienne Marion, Florestan Martin-Baillon and Vincent Guirardel),
+Etienne Marion, Florestan Martin-Baillon, and Vincent Guirardel),
 `Mathlib/Topology/Algebra/ProperAction/CompactlyGenerated.lean` (Etienne
 Marion), `Mathlib/Topology/Covering/Basic.lean` (Thomas Browning),
 `Mathlib/Topology/Covering/Quotient.lean` (Junyan Xu), and
 `Mathlib/Topology/Algebra/Group/DiscontinuousSubgroup.lean`,
-`Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean` and
+`Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean`, and
 `Mathlib/NumberTheory/ModularForms/ProperlyDiscontinuous.lean` (David
 Loeffler).

@@ -10,11 +10,11 @@ every AF algebra can be obtained from the paths in one of its Bratteli diagrams 
 certain chosen vertices.
 
 This entry treats such models for directed graphs that need not be divided into levels: a
-Bratteli graph is a countable, locally finite and well-founded directed graph. Its paths form an
+Bratteli graph is a countable, locally finite, and well-founded directed graph. Its paths form an
 inverse semigroup, whose tight groupoid is an approximately finite groupoid; every AF algebra
-arises in this way; and the ideals, the primitive ideal space, the type and the ordered
+arises in this way; and the ideals, the primitive ideal space, the type, and the ordered
 $K_0$-group of the algebra can be read from the graph. The first subsection collects the
-definitions of inverse semigroups, of their groupoids of germs and of their tight spectra. The
+definitions of inverse semigroups, of their groupoids of germs, and of their tight spectra. The
 proofs compute with matrix units at the finite stages of the graph.
 
 (sec-inverse-semigroups)=
@@ -146,7 +146,7 @@ Let $\Gamma$ be a Bratteli graph.
 1. A path does not pass through a vertex twice, and $\leq$ is a partial order.
 2. For every vertex $v$ the set $\{w:w\leq v\}$ is finite, and $\mathcal{P}_v$ is finite and nonempty.
 3. Every vertex $v$ lies on a path of $\Gamma_\infty$.
-4. The space $\Gamma_\infty$ is locally compact, second countable, Hausdorff and totally disconnected, and the sets
+4. The space $\Gamma_\infty$ is locally compact, second countable, Hausdorff, and totally disconnected, and the sets
    $U_\alpha$ are compact and open. It is compact if and only if $\Gamma$ has only finitely many minimal vertices.
 :::
 
@@ -255,7 +255,7 @@ increasing sequence of open elementary subgroupoids with the same unit space as 
 
 AF groupoids are principal and amenable. A C*-algebra is AF if and only if it is the
 C*-algebra of an AF groupoid, and the groupoid is then unique up to isomorphism. Another notion of elementary groupoid leads to the same AF
-groupoids: an étale groupoid with a locally compact Hausdorff, second countable and totally disconnected unit space is an AF
+groupoids: an étale groupoid with a locally compact Hausdorff, second countable, and totally disconnected unit space is an AF
 groupoid if it is an increasing union of open subgroupoids with the same unit space, each isomorphic to the groupoid of the
 pairs $(x,y)$ with $\psi(x)=\psi(y)$ for some surjective local homeomorphism $\psi$ onto a space of the same kind, and
 conversely.
@@ -279,7 +279,7 @@ $s(e)=v$ and $r(e)\in\Lambda$, so it is compact and open in $\Gamma_\infty$.
 Let $H_\Lambda$ be the union of the unit space of $\mathcal{G}_\Gamma$ and the sets $Z(\alpha,\beta)$ with
 $r(\alpha)=r(\beta)\in\Lambda$. If $(x,y)=(\alpha z,\beta z)\in Z(\alpha,\beta)$, then the longest initial segment $\mu$ of $z$ that
 ends in $\Lambda$ gives $x_\Lambda=\alpha\mu$ and $y_\Lambda=\beta\mu$, and the rest of the two paths is the same. So $H_\Lambda$
-consists of the units and of the pairs $(\alpha z,\beta z)$ with $\alpha,\beta\in\mathcal{P}_v$, $v\in\Lambda$ and
+consists of the units and of the pairs $(\alpha z,\beta z)$ with $\alpha,\beta\in\mathcal{P}_v$, $v\in\Lambda$, and
 $z\in X_v^\Lambda$. Give $X_v^\Lambda$ the topology in which $z\mapsto\alpha z$ is a homeomorphism onto its image for one, and so for
 every, $\alpha\in\mathcal{P}_v$. Then $H_\Lambda$ is the disjoint union of the open subgroupoids
 $(\mathcal{P}_v\times\mathcal{P}_v)\times X_v^\Lambda$, for $v\in\Lambda$, and of the space of the paths that start outside
@@ -406,7 +406,7 @@ characteristic functions of the sets $Z(\alpha,\beta)$ form a $\Gamma$-system in
 $C^*(\mathcal{G}_\Gamma)$ as well, and by the argument in (1) they have a dense linear span there. The resulting homomorphism
 $A_\Gamma\to C^*(\mathcal{G}_\Gamma)$ is the inverse of the canonical map. If $\sigma$ is a tight representation of
 $B_\Gamma$, then the operators $\sigma(\alpha,\beta)$ form a $\Gamma$-system: if $r(\alpha)$ is not a sink, tightness for
-$X=\{(\alpha,\alpha)\}$, $Y=\emptyset$ and the cover by the idempotents $(\alpha e,\alpha e)$ with $s(e)=r(\alpha)$ is condition (2) of
+$X=\{(\alpha,\alpha)\}$, $Y=\emptyset$, and the cover by the idempotents $(\alpha e,\alpha e)$ with $s(e)=r(\alpha)$ is condition (2) of
 {prf:ref}`def-bratteli-graph-algebra` for $\alpha=\beta$, and the general case follows by multiplication with
 $\sigma(\alpha,\beta)$. The converse for non-degenerate representations is in {prf:ref}`thm-exel-tight`, by
 {prf:ref}`prop-bratteli-tight-groupoid`.
@@ -593,8 +593,8 @@ $e_{\alpha_v\gamma''',\alpha_{w'}\delta'''}$ for similar reasons. Hence $BJ_LB\s
 contains all the minimal vertices of $L$, so $L'=L$. Thus $B$ is full, and {prf:ref}`thm-brown-stable-isomorphism` applies.
 :::
 
-The algebras $A_L$ and $J_L$ need not be isomorphic. If $\Gamma$ consists of three vertices $u$, $v$ and $w$, of one edge from $v$ to $u$ and
-of two edges from $v$ to $w$, then $L=\{w\}$ is an ideal of $\Gamma$, $J_L\cong M_2$ and $A_L=\mathbb{C}$.
+The algebras $A_L$ and $J_L$ need not be isomorphic. If $\Gamma$ consists of three vertices $u$, $v$, and $w$, of one edge from $v$ to $u$, and
+of two edges from $v$ to $w$, then $L=\{w\}$ is an ideal of $\Gamma$, $J_L\cong M_2$, and $A_L=\mathbb{C}$.
 
 :::{prf:lemma}
 :label: lem-bratteli-path-representations
@@ -701,7 +701,7 @@ $v\in\mathord{\downarrow}z$, or $w\in\mathord{\downarrow}z$. They are disjoint, 
 :::
 
 (sec-bratteli-graph-type)=
-## Scattered, elementary, liminal and postliminal algebras
+## Scattered, elementary, liminal, and postliminal algebras
 
 :::{prf:theorem} Scattered and elementary ideals
 :label: thm-bratteli-graph-scattered
@@ -789,7 +789,7 @@ $\pi(A_\Gamma)$ contains nonzero compact operators.
 
 By (3) of {prf:ref}`thm-bratteli-graph-spectrum`, the condition that $x\asymp y$ whenever every initial segment of
 $x$ is an initial segment of some $z\asymp y$ says that the points of $\operatorname{Prim}(A_\Gamma)$ are closed. The
-elementary, liminal and postliminal AF algebras can also be characterised by conditions on a Bratteli diagram of the algebra in which multiplicities occur, that is, numbers of paths
+elementary, liminal, and postliminal AF algebras can also be characterised by conditions on a Bratteli diagram of the algebra in which multiplicities occur, that is, numbers of paths
 between two vertices; for elementary algebras, any two vertices must also have a common upper bound. The condition of this kind for liminal algebras with Hausdorff spectrum is about common upper bounds, like (3) of {prf:ref}`prop-bratteli-graph-hausdorff`. The conditions with
 multiplicities describe the same properties of the algebras as those given here, but they should not be compared clause by clause: in a rooted binary tree, with the
 edges directed away from the root, there is at most one path between two vertices, while $\Gamma_\infty$ is homeomorphic to the Cantor set. In this case every $\mathcal{P}_v$ has one
@@ -860,23 +860,23 @@ group that acts on its spectrum. They read the closed ideals off the invariant o
 primitive ideals off the closures of the orbits (Theorem I.2.4 and Sections I.2.9 and I.2.11 of
 {cite}`StratilaVoiculescu1975`). Renault put groupoids in the place of the group in 1980,
 defined the approximately finite ones, and showed that their C*-algebras are exactly the AF
-algebras (Definition III.1.1, Remarks III.1.2 and Proposition III.1.15 of {cite}`Renault1980`).
-Another definition of these groupoids came into use later; Clark, an Huef, Lima and Sehnem
+algebras (Definition III.1.1, Remarks III.1.2, and Proposition III.1.15 of {cite}`Renault1980`).
+Another definition of these groupoids came into use later; Clark, an Huef, Lima, and Sehnem
 proved in 2025 that the two agree, although they are built on different notions of an elementary
 groupoid (Definition 3.1 and Theorem 4.6 of {cite}`ClarkanHuefLimaSehnem2025`).
 
 Lazar and Taylor studied in 1980 how an AF algebra is reflected in its Bratteli diagrams. They
 described its closed ideals and quotients (Proposition 2.14 of {cite}`LazarTaylor1980Diagrams`),
-and characterised the elementary, liminal and postliminal algebras and the liminal ones with
-Hausdorff spectrum (Corollary 3.7 and Theorems 3.8, 3.11 and 3.13 of
+and characterised the elementary, liminal, and postliminal algebras and the liminal ones with
+Hausdorff spectrum (Corollary 3.7 and Theorems 3.8, 3.11, and 3.13 of
 {cite}`LazarTaylor1980Diagrams`). For ideals, and for the inductive limits in the last
 subsection, see also Davidson's book (Lemma III.4.1, Theorems III.4.2 and IV.3.3 of
 {cite}`Davidson1996`).
 
 The C*-algebras of graphs grew out of those that Cuntz and Krieger attached in 1980 to matrices
-of zeros and ones {cite:p}`CuntzKrieger1980`. Kumjian, Pask, Raeburn and Renault treated locally
+of zeros and ones {cite:p}`CuntzKrieger1980`. Kumjian, Pask, Raeburn, and Renault treated locally
 finite graphs in 1997, by the groupoid of the infinite paths
-{cite:p}`KumjianPaskRaeburnRenault1997`, and in 1998 Kumjian, Pask and Raeburn proved that the
+{cite:p}`KumjianPaskRaeburnRenault1997`, and in 1998 Kumjian, Pask, and Raeburn proved that the
 algebra of a graph is AF if and only if the graph has no loops {cite:p}`KumjianPaskRaeburn1998`.
 The definition used here is in Section 1 of {cite}`BatesPaskRaeburnSzymanski2000`. Drinen showed
 in 2000 that every AF algebra comes from a graph obtained from one of its Bratteli diagrams, and
@@ -885,12 +885,12 @@ and 2 of {cite}`Drinen2000`). Up to the number of new vertices, the graph in the
 {prf:ref}`thm-bratteli-graph-realisation` is one that Drinen attributes to Kumjian (end of
 Section 3 of {cite}`Drinen2000`). The $K$-theory of graph C*-algebras is due to Raeburn and
 Szymański (Theorem 3.2 of {cite}`RaeburnSzymanski2004`), and the description of the monoid of
-projections to Ara, Moreno and Pardo (Theorem 7.1 of {cite}`AraMorenoPardo2007`).
+projections to Ara, Moreno, and Pardo (Theorem 7.1 of {cite}`AraMorenoPardo2007`).
 
 Inverse semigroups were defined by Vagner in 1952, under the name of generalised groups
 {cite:p}`Vagner1952`, and by Preston in 1954 {cite:p}`Preston1954`. The graph inverse semigroup
 in the form used here is that of Paterson (Section 3 of {cite}`Paterson2002`). Tight
-representations, the tight spectrum and {prf:ref}`thm-exel-tight` are due to Exel, in a paper of
+representations, the tight spectrum, and {prf:ref}`thm-exel-tight` are due to Exel, in a paper of
 2008 {cite:p}`Exel2008`, which the first subsection follows. There the tight spectrum is defined
 by the tightness condition, and the ultrafilters are shown to be dense in it (Theorem 12.9 of
 {cite}`Exel2008`).
@@ -899,6 +899,6 @@ Bratteli graphs that need not be divided into levels, and the results on them, a
 Lupini. They come from a preprint of 2026, posted on Zenodo, which has not been refereed
 {cite:p}`LupiniBratteliGraphs2026`. The preprint mostly applies general theorems on groupoids
 and on graph C*-algebras, and derives {prf:ref}`thm-bratteli-graph-k-theory` from the results of
-Raeburn and Szymański and of Ara, Moreno and Pardo, while the proofs given here compute with
+Raeburn and Szymański and of Ara, Moreno, and Pardo, while the proofs given here compute with
 matrix units. It also compares its conditions with those of Lazar and Taylor (Remark 8.15 of
 {cite}`LupiniBratteliGraphs2026`).

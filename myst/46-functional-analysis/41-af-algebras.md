@@ -209,7 +209,7 @@ equivalence classes of their projections {cite:p}`Elliott1976`. As Davidson note
 does not mention the enveloping group; Elliott brought $K_0$ into the subject at a conference of
 1978, and observed that the ordered groups of AF algebras have the Riesz property
 {cite:p}`Elliott1979`. Which ordered groups arise in this way was settled in 1980 by Effros,
-Handelman and Shen {cite:p}`EffrosHandelmanShen1980`. {prf:ref}`thm-af-approximately-inner` is
+Handelman, and Shen {cite:p}`EffrosHandelmanShen1980`. {prf:ref}`thm-af-approximately-inner` is
 due to Blackadar, who proved it in 1980 in the construction of a simple C*-algebra without
 non-trivial projections {cite:p}`Blackadar1980`. These attributions follow Davidson's book
 (Chapter IV, Notes and Remarks of {cite}`Davidson1996`).

@@ -225,7 +225,7 @@ The following topological rings $A$ are Gelfand rings.
 1. Hausdorff topological division rings, and discrete rings.
 1. Rings whose topology is given by a complete norm, that is, by a complete
    metric $(x,y)\mapsto N(x-y)$, where the function $N$ with values in $[0,\infty)$
-   vanishes only at $0$ and satisfies $N(-x)=N(x)$, $N(x+y)\leq N(x)+N(y)$ and
+   vanishes only at $0$ and satisfies $N(-x)=N(x)$, $N(x+y)\leq N(x)+N(y)$, and
    $N(xy)\leq N(x)N(y)$.
 1. Locally compact Hausdorff rings in which $A^\times$ is open.
 1. Products of finitely many Gelfand rings.
@@ -251,7 +251,7 @@ radical of $A$. With the $I$-adic topology, $A$ is a Gelfand ring.
 :::{prf:proof}
 If $x\in I$, then $1+x$ lies in no maximal ideal, since $x$ lies in all of them,
 so $1+x$ is a unit. Hence $1+I\subseteq A^\times$, and $A^\times$ is open by
-{prf:ref}`prop-open-units-criterion`. Let $u\in A^\times$, $n\geq1$ and
+{prf:ref}`prop-open-units-criterion`. Let $u\in A^\times$, $n\geq1$, and
 $x\in I^n$. Then $u+x=u(1+u^{-1}x)$ is a unit and
 $(u+x)^{-1}-u^{-1}=-(u+x)^{-1}xu^{-1}\in I^n$, so inversion is continuous at $u$.
 :::
@@ -372,7 +372,7 @@ $g^{-1}=(h^{-1}g)^{-1}h^{-1}$ for $g\in hV$, so inversion is continuous on
 $\mathrm{GL}_n(A)$.
 :::
 
-:::{prf:example} Matrix groups over fields, compact rings and the integers
+:::{prf:example} Matrix groups over fields, compact rings, and the integers
 :label: ex-matrix-groups
 
 (i) The fields $\mathbb{R}$ and $\mathbb{C}$ are Gelfand rings, so the topologies
@@ -440,5 +440,5 @@ Most statements of this entry are formalised in Mathlib, in the files
 `Mathlib/Topology/Algebra/Group/Units.lean` (Ruben Van de Velde and David
 Ledvinka), `Mathlib/Topology/Algebra/GroupWithZero.lean` (Yury
 Kudryashov), `Mathlib/Topology/Algebra/IsOpenUnits.lean` (Andrew Yang),
-`Mathlib/Analysis/Normed/Ring/Units.lean` (Heather Macbeth)
+`Mathlib/Analysis/Normed/Ring/Units.lean` (Heather Macbeth),
 and `Mathlib/Topology/Algebra/Group/Matrix.lean` (David Loeffler).

@@ -24,8 +24,8 @@ projection, and for $J\subseteq I$ and sets $A_j\subseteq X_j$ ($j\in J$) the se
 $\{x:x_j\in A_j\text{ for }j\in J\}$ is written $\prod_{j\in J}A_j\times\prod_{i\notin
 J}X_i$. The sum $\bigsqcup_{i\in I}X_i$ is the set of pairs $(i,x)$ with $i\in I$ and
 $x\in X_i$, with the injections $\mathrm{in}_i\colon x\mapsto(i,x)$; for two sets it is
-written $X\sqcup Y$. Embeddings, homeomorphisms and open maps are those of
-{prf:ref}`def-embedding`, {prf:ref}`def-homeomorphism` and {prf:ref}`def-open-closed-map`.
+written $X\sqcup Y$. Embeddings, homeomorphisms, and open maps are those of
+{prf:ref}`def-embedding`, {prf:ref}`def-homeomorphism`, and {prf:ref}`def-open-closed-map`.
 
 :::{prf:definition} Product topology
 :label: def-product-topology
@@ -104,10 +104,10 @@ second part follows, since the components of the product map are the maps
 $g_i\circ\mathrm{pr}_i$ ({prf:ref}`prop-continuous-composition`).
 :::
 
-:::{prf:proposition} Graphs, slices and projections
+:::{prf:proposition} Graphs, slices, and projections
 :label: prop-product-sections
 
-Let $X$, $Y$ and $Z$ be topological spaces.
+Let $X$, $Y$, and $Z$ be topological spaces.
 
 1. If $f\colon X\to Y$ is continuous, the map $x\mapsto(x,f(x))$ is a homeomorphism
    of $X$ onto the graph of $f$, a subspace of $X\times Y$; so it is an
@@ -140,7 +140,7 @@ projection of every open set is open ({prf:ref}`prop-product-topology`).
 :::{prf:proposition} Associativity and commutativity of products
 :label: prop-product-associativity
 
-1. Let $X$, $Y$ and $Z$ be topological spaces. The map $(x,y)\mapsto(y,x)$ is a
+1. Let $X$, $Y$, and $Z$ be topological spaces. The map $(x,y)\mapsto(y,x)$ is a
    homeomorphism of $X\times Y$ onto $Y\times X$, and $((x,y),z)\mapsto(x,(y,z))$ is a
    homeomorphism of $(X\times Y)\times Z$ onto $X\times(Y\times Z)$.
 1. Let $(X_i)_{i\in I}$ be a family of topological spaces and $\sigma$ a permutation
@@ -161,7 +161,7 @@ is itself a product: their components are projections or composites of projectio
 :::{prf:proposition} Initial topologies and subspaces of products
 :label: prop-product-subspaces
 
-1. Let $X$ be a set, $(Y_i)_{i\in I}$ a family of topological spaces and
+1. Let $X$ be a set, $(Y_i)_{i\in I}$ a family of topological spaces, and
    $f_i\colon X\to Y_i$ maps. The initial topology on $X$ for the family $(f_i)_{i\in I}$
    is the inverse image of the product topology under the map
    $x\mapsto(f_i(x))_{i\in I}$ of $X$ into $\prod_{i\in I}Y_i$; that is, for this
@@ -197,7 +197,7 @@ The third part is the second for the inclusions of $A$ and $B$.
 :::{prf:proposition} Closure in a product
 :label: prop-product-closure
 
-Let $(X_i)_{i\in I}$ be a family of topological spaces, $J\subseteq I$ and
+Let $(X_i)_{i\in I}$ be a family of topological spaces, $J\subseteq I$, and
 $A_j\subseteq X_j$ for $j\in J$. The closure of $\prod_{j\in J}A_j\times\prod_{i\notin
 J}X_i$ in $\prod_{i\in I}X_i$ is $\prod_{j\in J}\overline{A_j}\times\prod_{i\notin
 J}X_i$; in particular the closure of $\prod_{i\in I}A_i$ is $\prod_{i\in I}\overline{A_i}$,
@@ -231,7 +231,7 @@ $X\sqcup Y$.
 :::{prf:proposition} Sums
 :label: prop-sum-topology
 
-Let $(X_i)_{i\in I}$ be a family of topological spaces, $X=\bigsqcup_{i\in I}X_i$ and $Z$
+Let $(X_i)_{i\in I}$ be a family of topological spaces, $X=\bigsqcup_{i\in I}X_i$, and $Z$
 a topological space.
 
 1. A set $U\subseteq X$ is open, or closed, if and only if $\mathrm{in}_i^{-1}(U)$ is
@@ -283,11 +283,11 @@ Engelking (Sections 2.2 and 2.3 of {cite}`Engelking1989`).
 
 The statements of this entry are formalised in Mathlib. In the folder
 `Mathlib/Topology` they are in the files `Constructions.lean` and
-`Constructions/SumProd.lean` (by Johannes Hölzl, Mario Carneiro and Patrick
+`Constructions/SumProd.lean` (by Johannes Hölzl, Mario Carneiro, and Patrick
 Massot), `Bases.lean` (by Johannes Hölzl and Mario Carneiro),
-`NhdsWithin.lean` (by Jeremy Avigad and Sébastien Gouëzel) and
+`NhdsWithin.lean` (by Jeremy Avigad and Sébastien Gouëzel), and
 `Homeomorph/Lemmas.lean` (by Johannes Hölzl, Patrick Massot, Sébastien Gouëzel,
-Zhouhang Zhou and Reid Barton).
+Zhouhang Zhou, and Reid Barton).
 Mathlib treats the product of a family, a type of dependent functions, and the product
 $X\times Y$ of two spaces, a type of pairs, separately, and most statements of this
 entry have a version for each; the same holds for the sum of a family, a type

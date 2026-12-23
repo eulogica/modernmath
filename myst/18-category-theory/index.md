@@ -7,9 +7,9 @@ description: "Category theory and homological algebra, including functors, the Y
 
 This area of [ModernMath](#sec-modernmath) is the area 18-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat the fundamentals of
-category theory: categories, functors and natural transformations, the Yoneda
-lemma, limits and colimits, adjunctions and monads, additive, abelian, exact
-and quasi-abelian categories and their non-additive analogues, with their
+category theory: categories, functors, and natural transformations, the Yoneda
+lemma, limits and colimits, adjunctions and monads, additive, abelian, exact,
+and quasi-abelian categories, and their non-additive analogues, with their
 application to categories of Polish groups, and sheaves on a space and on a
 site. The other areas use its language, such as the categories of modules of
 the area [Associative rings and algebras](#sec-about-associative-rings) and the
@@ -21,38 +21,38 @@ Its entries are grouped by the sub-areas of MSC2020 that hold their primary code
 the [front page](#sec-modernmath) shows these groups, and the
 [tree of ModernMath](https://modernmath.com/msc/18-XX/) shows the area with its sub-areas and
 subjects. *18Axx General theory of categories and functors* gives the definitions of
-[categories](#sec-categories), [functors](#sec-functors) and
+[categories](#sec-categories), [functors](#sec-functors), and
 [natural transformations](#sec-natural-transformations), with examples, duality, isomorphisms,
-monomorphisms and epimorphisms, the passage of natural isomorphisms to limits, and
+monomorphisms, and epimorphisms, the passage of natural isomorphisms to limits, and
 [equivalences of categories](#sec-equivalences); it proves the [Yoneda lemma](#sec-yoneda) and
-treats universal properties, [limits and colimits](#sec-limits), their
+treats universal properties, [limits, and colimits](#sec-limits), their
 [construction from products and equalisers, their preservation](#sec-constructing-limits), the
 commutation of filtered colimits with finite limits of sets, [adjunctions](#sec-adjunctions),
 their units and counits, reflective subcategories, and the
 [preservation of limits by right adjoints, the general and special adjoint functor theorems](#sec-adjoint-functor-theorems)
 with the Stone–Čech compactification. *18Cxx Categories and theories* treats
-[monads](#sec-monads), their Eilenberg–Moore and Kleisli categories and Beck's monadicity
+[monads](#sec-monads), their Eilenberg–Moore and Kleisli categories, and Beck's monadicity
 theorem. *18Exx Categorical algebra* treats
 [additive and abelian categories](#sec-abelian-categories), Grothendieck categories and their
 injective objects, [exact categories](#sec-exact-categories),
 [quasi-abelian categories](#sec-quasi-abelian-categories), strict morphisms, exact functors,
-thick subcategories and the left heart, and
-[regular, Barr-exact, homological and semi-abelian categories](#sec-regular-categories) and the
+thick subcategories, and the left heart, and
+[regular, Barr-exact, homological, and semi-abelian categories](#sec-regular-categories) and the
 exact completion of a regular category; it then describes the
 [left heart of the category of abelian Polish groups](#sec-left-heart-polish) as the category of
 abelian groups with a Polish cover and Borel-definable homomorphisms, and the
 [exact completion of the category of all Polish groups](#sec-exact-completion-polish) in the
 same way. *18Fxx Categories in geometry and topology* treats
 [presheaves and sheaves on a topological space](#sec-sheaves-on-spaces), stalks,
-[the associated sheaf, sheaves of abelian groups and étale spaces](#sec-sheafification),
+[the associated sheaf, sheaves of abelian groups, and étale spaces](#sec-sheafification),
 [Grothendieck topologies and sites](#sec-sites), and
-[sheaves on a site, Grothendieck toposes and Giraud's theorem](#sec-grothendieck-toposes).
+[sheaves on a site, Grothendieck toposes, and Giraud's theorem](#sec-grothendieck-toposes).
 
 [](#sec-quasi-abelian-categories) and [](#sec-regular-categories) are applied to categories of
 topological groups in [](#sec-left-heart-polish) and [](#sec-exact-completion-polish), and in
 [](#sec-categories-abelian-groups), in the area
 [Topological groups, Lie groups](#sec-about-topological-groups), which shows that the Hausdorff,
-the locally compact and the Polish abelian groups form quasi-abelian categories that are not
+the locally compact, and the Polish abelian groups form quasi-abelian categories that are not
 abelian. These entries use the Polish subgroups of the area
 [Mathematical logic and foundations](#sec-about-mathematical-logic) ([](#sec-polish-subgroups)).
 
@@ -87,7 +87,7 @@ groups are the continuous homomorphisms, and a Polish subgroup is as in
 
 % history
 
-Categories, functors and natural transformations were introduced by Eilenberg and Mac Lane, for
+Categories, functors, and natural transformations were introduced by Eilenberg and Mac Lane, for
 groups in a note of 1942 {cite:p}`EilenbergMacLane1942` and in general in a paper of 1945
 {cite:p}`EilenbergMacLane1945`. Eilenberg and Steenrod {cite:p}`EilenbergSteenrod1952` stated
 the axioms of homology in this language. Kan {cite:p}`Kan1958` introduced adjoint functors and

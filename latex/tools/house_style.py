@@ -19,7 +19,9 @@ For every entry, in both versions, this script checks that
   year;
 * name: people are named only in the names of mathematical objects. This is a check of the
   words around each surname. An object whose name it takes for a person goes into NAMED
-  below, with the reason.
+  below, with the reason;
+* comma: a list of three or more surnames, in the text or in the History, has the serial comma
+  ("Rules for content", 4): "Gao, Jackson, and Seward". Other lists are for the reader to check.
 
 Entries of PENDING are reported and do not fail the check: those written before 22 December
 2026 in pull requests that were open then. Take an entry off the list when it is brought in line.
@@ -161,6 +163,16 @@ class Names:
         z = "\u200b*"
         name = "(?:" + "|".join(z.join(map(re.escape, n)) for n in sorted(names, key=len, reverse=True)) + ")" + z
         self.chain = re.compile(rf"(?<![\w-])(?:{name})(?:(?:\s*--?-?\s*|\s*[,/]\s+|\s*,?\s+and\s+)(?:{name}))*(?![\w])")
+        self.closing = re.compile(rf",\s+(?:{name})\s+(?:and|or)\s+(?:{name})(?![\w])")
+        self.last = re.compile(rf"(?<![\w-])(?:{name})$")
+
+    def commas(self, text):
+        """The lists "A, B and C" of surnames, without the comma before the last. In "according
+        to A, B and C" the comma may end a clause."""
+        for m in self.closing.finditer(text):
+            before = self.last.search(text, max(0, m.start() - 60), m.start())
+            if before and not re.search(r"\baccording to\s+$", text[:before.start()][-30:]):
+                yield before.start(), text[before.start():m.end()].replace("\u200b", "")
 
     def credits(self, text):
         for m in self.chain.finditer(text):
@@ -256,6 +268,9 @@ def check(stem, names):
     for m in () if seed else WORKS.finditer(text):   # these introductions point to the list of Mathlib
         words = " ".join(text[max(0, m.start() - 40):m.end() + 25].replace("\u200b", "").split())
         add("work", tex_rel, text, m.start(), words)
+    for rel, whole in ((tex_rel, words_of(tex)), (myst_rel, myst)):
+        for at, words in people.commas(whole):
+            add("comma", rel, whole, at, words)
     front = re.search(r"\A---\n(.*?)\n---\n", myst, re.S)
     if front:
         for _, words in people.credits(blank(OBJECTS, front.group(1))):
@@ -283,7 +298,8 @@ def main(argv):
     if pending:
         print(f"{sum(pending.values())} findings in {len(PENDING)} pending entries, not counted")
     if bad:
-        sys.exit("AGENTS.md, \"People, works and links\": " + ", ".join(f"{n} {r}" for r, n in bad.most_common()))
+        sys.exit("AGENTS.md, \"People, works and links\" (comma: \"Rules for content\", 4): "
+                 + ", ".join(f"{n} {r}" for r, n in bad.most_common()))
     print(f"People, works and links: {len(argv or stems)} entries in line")
 
 

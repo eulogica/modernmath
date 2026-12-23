@@ -179,7 +179,7 @@ Let $X$ be a Polish space and $1\leq\xi<\omega_1$. The class
 $D(\boldsymbol{\Pi}^0_\xi)(X)$ consists of the differences $A\setminus B$ of
 two $\boldsymbol{\Pi}^0_\xi$ subsets of $X$, that is, of the intersections of
 a $\boldsymbol{\Pi}^0_\xi$ set with a $\boldsymbol{\Sigma}^0_\xi$ set. For
-$\Gamma$ one of $\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$ and
+$\Gamma$ one of $\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$, and
 $D(\boldsymbol{\Pi}^0_\xi)$, a set $A\subseteq X$ has *complexity class*
 $\Gamma$ if $A\in\Gamma(X)$ and $X\setminus A\notin\Gamma(X)$, that is, if it
 belongs to $\Gamma$ and not to the dual class. A proper open subgroup of a
@@ -192,7 +192,7 @@ Polish group is clopen, so the classification of
 
 Let $\Gamma$ be a class of sets in Polish spaces closed under continuous
 preimages, such as one of the classes $\boldsymbol{\Sigma}^0_\xi$,
-$\boldsymbol{\Pi}^0_\xi$ or $D(\boldsymbol{\Pi}^0_\xi)$ of
+$\boldsymbol{\Pi}^0_\xi$, or $D(\boldsymbol{\Pi}^0_\xi)$ of
 {prf:ref}`def-cc-complexity-class`. An equivalence relation $E$ on a
 Polish space $X$ is *potentially* $\Gamma$ if there is a Polish topology
 on $X$, with the same Borel sets as the given one, in which $E$ belongs to
@@ -725,7 +725,7 @@ whether every uncountable Polish group has Polish subgroups that are arbitrarily
 {cite:p}`Hjorth2006`. Solecki proved in 2009 that an abelian Borel subgroup is a Polish subgroup
 unless $E_1$ embeds in its coset relation {cite:p}`Solecki2009`.
 
-Potential classes were introduced by Louveau {cite:p}`Louveau1994`. Hjorth, Kechris and Louveau
+Potential classes were introduced by Louveau {cite:p}`Louveau1994`. Hjorth, Kechris, and Louveau
 showed in 1998 that, from the third level of the hierarchy on, the potential class of the coset
 relation of a Polish subgroup is the class of the subgroup (Propositions 5.1–5.2 of
 {cite}`HKL1998`).
@@ -733,7 +733,7 @@ relation of a Polish subgroup is the class of the subgroup (Propositions 5.1–5
 Lupini determined in an article published in 2026 which classes occur for Polish subgroups
 {cite:p}`LupiniJEMS2026`. {prf:ref}`lem-cc-intersection-polishable`,
 {prf:ref}`lem-cc-difference`, {prf:ref}`lem-cc-non-archimedean-solecki`,
-{prf:ref}`lem-cc-characterize-solecki` and {prf:ref}`lem-cc-characterize-solecki-product` and
+{prf:ref}`lem-cc-characterize-solecki`, and {prf:ref}`lem-cc-characterize-solecki-product` and
 {prf:ref}`thm-cc-solecki-minimality` are in the published article, as are parts (1) and (3) of
 {prf:ref}`thm-cc-polishable-complexity`, the latter without the class $\boldsymbol\Sigma^0_2$.
 The article states the last assertion of {prf:ref}`lem-cc-intersection-polishable` without the

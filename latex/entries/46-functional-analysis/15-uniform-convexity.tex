@@ -11,7 +11,7 @@ uniformly non-square spaces give a common weakening of both.
 \source{\cite[Section~3.7, Definition]{Brezis2011}; \cite[introduction]{James1964NonSquare};
   \cite[Section~3.7, Remark~21]{Brezis2011}}
 A Banach space $X$ is \emph{uniformly convex} if for every $\varepsilon>0$ there
-is $\delta>0$ such that $\|x\|\leq1$, $\|y\|\leq1$ and $\|x-y\|>\varepsilon$ imply
+is $\delta>0$ such that $\|x\|\leq1$, $\|y\|\leq1$, and $\|x-y\|>\varepsilon$ imply
 $\|(x+y)/2\|<1-\delta$. Uniform convexity is a property of
 the norm, not of the isomorphism class.
 \end{definition}
@@ -41,7 +41,7 @@ Every uniformly convex Banach space is reflexive.
 \begin{proof}
 \uses{def:uniformly-convex, thm:goldstine, def:reflexive}
 \source{\cite[proof of Theorem~3.31]{Brezis2011}}
-Let $\xi\in X^{**}$ with $\|\xi\|=1$, let $\varepsilon>0$ and let $\delta$ be as
+Let $\xi\in X^{**}$ with $\|\xi\|=1$, let $\varepsilon>0$, and let $\delta$ be as
 in Definition~\ref{def:uniformly-convex}. Choose $f\in X^*$ with $\|f\|=1$ and
 $\xi(f)>1-\delta/2$, and let $V=\{\eta:|(\eta-\xi)(f)|<\delta/2\}$, a weak*
 neighbourhood of $\xi$. By Theorem~\ref{thm:goldstine} there is $x\in B_X$ with

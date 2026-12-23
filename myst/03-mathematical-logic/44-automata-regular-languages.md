@@ -1,5 +1,5 @@
 (sec-automata)=
-# Automata, regular languages and context-free grammars
+# Automata, regular languages, and context-free grammars
 
 A formal language is a set of finite sequences of letters. A finite automaton reads a word
 letter by letter, with a finite memory that does not grow with the word, and accepts or rejects
@@ -8,13 +8,13 @@ languages has several descriptions, which this entry proves equivalent: by deter
 automata, by automata that may choose between several moves or move without reading
 ({prf:ref}`thm-subset-construction`), by regular expressions
 ({prf:ref}`thm-kleene-regular-languages`), and by the finiteness of a set of left quotients, the
-Myhill–Nerode theorem ({prf:ref}`thm-myhill-nerode`). The entry begins with words, languages
-and the Kleene star ({prf:ref}`def-formal-language`, {prf:ref}`prop-language-operations` and
+Myhill–Nerode theorem ({prf:ref}`thm-myhill-nerode`). The entry begins with words, languages,
+and the Kleene star ({prf:ref}`def-formal-language`, {prf:ref}`prop-language-operations`, and
 {prf:ref}`thm-arden-lemma`). It then treats deterministic automata and their runs
 ({prf:ref}`def-finite-automaton` and {prf:ref}`prop-automaton-runs`), the pumping lemma
 ({prf:ref}`lem-pumping` and {prf:ref}`cor-pumping-nondeterministic`), regular languages and
 their closure properties ({prf:ref}`def-regular-language` and
-{prf:ref}`prop-regular-language-closure`, {prf:ref}`prop-regular-reversal` and
+{prf:ref}`prop-regular-language-closure`, {prf:ref}`prop-regular-reversal`, and
 {prf:ref}`prop-regular-concatenation-star`), nondeterministic automata with and without
 $\varepsilon$-moves ({prf:ref}`def-nondeterministic-automaton` and
 {prf:ref}`def-epsilon-automaton` and {prf:ref}`prop-nondeterministic-runs`), regular expressions
@@ -25,7 +25,7 @@ automaton ({prf:ref}`def-left-quotient` and {prf:ref}`cor-minimal-automaton`). T
 on context-free grammars, which generate all regular languages over a finite alphabet and, if it
 has at least two letters, also languages that are not regular
 ({prf:ref}`def-context-free-grammar`, {prf:ref}`prop-context-free-derivations` and
-{prf:ref}`prop-regular-context-free`, {prf:ref}`thm-context-free-reversal` and
+{prf:ref}`prop-regular-context-free`, {prf:ref}`thm-context-free-reversal`, and
 {prf:ref}`ex-equal-blocks-language`).
 
 An *alphabet* is a set $A$, whose elements are called letters; it may be infinite,
@@ -58,10 +58,10 @@ $f\colon A\to B$, $f[L]=\{f(w):w\in L\}$ is the image of $L$, a language over $B
 :::{prf:proposition}
 :label: prop-language-operations
 
-Let $A$ and $B$ be sets, $f\colon A\to B$ a map, $K$, $L$ and $M$ languages over $A$
+Let $A$ and $B$ be sets, $f\colon A\to B$ a map, $K$, $L$, and $M$ languages over $A$,
 and $(L_i)_{i\in I}$ a family of languages over $A$.
 
-1. $(KL)M=K(LM)$, $\{\varepsilon\}L=L=L\{\varepsilon\}$ and
+1. $(KL)M=K(LM)$, $\{\varepsilon\}L=L=L\{\varepsilon\}$, and
    $\emptyset L=\emptyset=L\emptyset$.
 1. $K\bigcup_iL_i=\bigcup_iKL_i$ and $\bigl(\bigcup_iL_i\bigr)K=\bigcup_iL_iK$. If
    $L\subseteq M$, then $KL\subseteq KM$ and $LK\subseteq MK$.
@@ -71,7 +71,7 @@ and $(L_i)_{i\in I}$ a family of languages over $A$.
 1. $LL^*=L^*L$ and $L^*=\{\varepsilon\}\cup LL^*=\{\varepsilon\}\cup L^*L$.
 1. If $KM\subseteq M$, then $K^*M\subseteq M$. If $MK\subseteq M$, then
    $MK^*\subseteq M$.
-1. $f[KL]=f[K]f[L]$, $f[K\cup L]=f[K]\cup f[L]$ and $f[L^*]=f[L]^*$.
+1. $f[KL]=f[K]f[L]$, $f[K\cup L]=f[K]\cup f[L]$, and $f[L^*]=f[L]^*$.
 1. $(L^R)^R=L$, $(KL)^R=L^RK^R$, $\bigl(\bigcup_iL_i\bigr)^R=\bigcup_iL_i^R$,
    $\bigl(\bigcap_iL_i\bigr)^R=\bigcap_iL_i^R$ for $I\neq\emptyset$, and
    $(L^*)^R=(L^R)^*$.
@@ -98,7 +98,7 @@ with unions. By the same rule, $f(w_1\cdots w_n)=f(w_1)\cdots f(w_n)$ and
 $f(\varepsilon)=\varepsilon$, so $f[L^*]$ consists of the products of finitely many
 words of $f[L]$.
 (7) The map $w\mapsto w^R$ is a bijection of $A^*$ onto itself that is its own inverse,
-which gives the equalities for $(L^R)^R$, unions and intersections. As $(uv)^R=v^Ru^R$,
+which gives the equalities for $(L^R)^R$, unions, and intersections. As $(uv)^R=v^Ru^R$,
 also $(KL)^R=L^RK^R$. Finally $(w_1\cdots w_n)^R=w_n^R\cdots w_1^R$, so the reversals
 of the products of finitely many words of $L$ are the products of finitely many words
 of $L^R$.
@@ -109,14 +109,14 @@ The next theorem solves linear equations between languages.
 :::{prf:theorem} Arden's lemma
 :label: thm-arden-lemma
 
-Let $K$, $L$ and $M$ be languages over a set $A$, with $\varepsilon\notin K$. Then
+Let $K$, $L$, and $M$ be languages over a set $A$, with $\varepsilon\notin K$. Then
 $L=KL\cup M$ if and only if $L=K^*M$.
 :::
 
 :::{prf:proof}
 The language $L=K^*M$ is a solution, because
 $K^*M=(\{\varepsilon\}\cup KK^*)M=M\cup K(K^*M)$ by
-{prf:ref}`prop-language-operations`(1), (2) and (4).
+{prf:ref}`prop-language-operations`(1), (2), and (4).
 
 Conversely, let $L=KL\cup M$. As $KL\subseteq L$,
 {prf:ref}`prop-language-operations`(5) gives $K^*L\subseteq L$, and as
@@ -133,10 +133,10 @@ induction hypothesis, and $w\in KK^*M\subseteq K^*M$.
 Let $A$ be a set. A *deterministic automaton* over $A$ is a quadruple
 $M=(Q,\delta,q_0,F)$, where $Q$ is a set, whose elements are called states,
 $\delta\colon Q\times A\to Q$ is a map, the transition function, $q_0\in Q$ is the
-initial state and $F\subseteq Q$ is the set of accepting states. It is a
+initial state, and $F\subseteq Q$ is the set of accepting states. It is a
 *deterministic finite automaton* if $Q$ is finite. The transition function is
 extended to words by $\delta(q,\varepsilon)=q$ and $\delta(q,aw)=\delta(\delta(q,a),w)$
-for $q\in Q$, $a\in A$ and $w\in A^*$. For $q\in Q$ put
+for $q\in Q$, $a\in A$, and $w\in A^*$. For $q\in Q$ put
 $L_q(M)=\{w\in A^*:\delta(q,w)\in F\}$. The language *accepted* by $M$ is
 $L(M)=L_{q_0}(M)$.
 :::
@@ -149,9 +149,9 @@ Let $M=(Q,\delta,q_0,F)$ be a deterministic automaton over a set $A$ and $q\in Q
 1. $\delta(q,uv)=\delta(\delta(q,u),v)$ for all $u,v\in A^*$.
 1. If $w\in A^*$ and $\delta(q,w)=q$, then $\delta(q,w^n)=q$ for every
    $n\in\mathbb{N}$, where $w^n$ is the product of $n$ copies of $w$.
-1. If $Q$ is finite and $w\in A^*$ has length $|w|\geq|Q|$, there are words $x,y,z$
+1. If $Q$ is finite and $w\in A^*$ has length $|w|\geq|Q|$, there are words $x,y,z$,
    and a state $p$ such that $w=xyz$, $|xy|\leq|Q|$, $y\neq\varepsilon$,
-   $\delta(q,x)=p$, $\delta(p,y)=p$ and $\delta(p,z)=\delta(q,w)$.
+   $\delta(q,x)=p$, $\delta(p,y)=p$, and $\delta(p,z)=\delta(q,w)$.
 :::
 
 :::{prf:proof}
@@ -163,9 +163,9 @@ $\delta(q,au'v)=\delta(\delta(q,a),u'v)=\delta(\delta(\delta(q,a),u'),v)
 $\delta(q,w^{n+1})=\delta(\delta(q,w),w^n)=\delta(q,w^n)=q$ by (1).
 (3) Let $w=a_1\cdots a_m$ and $N=|Q|\leq m$. Among the $N+1$ states
 $p_i=\delta(q,a_1\cdots a_i)$, $0\leq i\leq N$, two are equal, say $p_i=p_j=p$ with
-$0\leq i<j\leq N$. Put $x=a_1\cdots a_i$, $y=a_{i+1}\cdots a_j$ and
+$0\leq i<j\leq N$. Put $x=a_1\cdots a_i$, $y=a_{i+1}\cdots a_j$, and
 $z=a_{j+1}\cdots a_m$. Then $|xy|=j\leq N$ and $y\neq\varepsilon$. By (1),
-$\delta(q,x)=p$, $\delta(p,y)=\delta(q,xy)=p$ and
+$\delta(q,x)=p$, $\delta(p,y)=\delta(q,xy)=p$, and
 $\delta(p,z)=\delta(q,xyz)=\delta(q,w)$.
 :::
 
@@ -173,7 +173,7 @@ $\delta(p,z)=\delta(q,xyz)=\delta(q,w)$.
 :label: lem-pumping
 
 Let $M$ be a deterministic finite automaton over a set $A$ with $N$ states, and let
-$w\in L(M)$ with $|w|\geq N$. There are words $x,y,z\in A^*$ with $w=xyz$, $|xy|\leq N$
+$w\in L(M)$ with $|w|\geq N$. There are words $x,y,z\in A^*$ with $w=xyz$, $|xy|\leq N$,
 and $y\neq\varepsilon$ such that $xy^nz\in L(M)$ for every $n\in\mathbb{N}$.
 :::
 
@@ -230,10 +230,10 @@ $B$ accepts $\{w\in B^*:f(w)\in L\}$.
 
 Let $A$ be a set. A *nondeterministic automaton* over $A$ is a quadruple
 $N=(Q,\Delta,I,F)$, where $Q$ is a set of states, $\Delta\subseteq Q\times A\times Q$ is
-the set of transitions, $I\subseteq Q$ is the set of initial states and $F\subseteq Q$
+the set of transitions, $I\subseteq Q$ is the set of initial states, and $F\subseteq Q$
 the set of accepting states; it is finite if $Q$ is finite. A *run* of $N$ on the
 word $a_1\cdots a_n$ from $p$ to $q$ is a sequence $(q_0,q_1,\dots,q_n)$ of states with
-$q_0=p$, $q_n=q$ and $(q_{i-1},a_i,q_i)\in\Delta$ for $1\leq i\leq n$. For
+$q_0=p$, $q_n=q$, and $(q_{i-1},a_i,q_i)\in\Delta$ for $1\leq i\leq n$. For
 $S\subseteq Q$ and $w\in A^*$, $\Delta(S,w)$ is the set of the states $q$ for which
 there is a run of $N$ on $w$ from some element of $S$ to $q$. The language accepted by
 $N$ is $L(N)=\{w\in A^*:\Delta(I,w)\cap F\neq\emptyset\}$: a word is accepted if there
@@ -247,7 +247,7 @@ Let $A$ be a set. A *nondeterministic automaton with $\varepsilon$-moves* over $
 is a quadruple $N=(Q,\Delta,I,F)$ as in
 {prf:ref}`def-nondeterministic-automaton`, except that
 $\Delta\subseteq Q\times(A\cup\{\varepsilon\})\times Q$. A *run* of $N$ from $p$ to
-$q$ is a sequence $(q_0,x_1,q_1,\dots,x_n,q_n)$, $n\geq0$, with $q_0=p$, $q_n=q$ and
+$q$ is a sequence $(q_0,x_1,q_1,\dots,x_n,q_n)$, $n\geq0$, with $q_0=p$, $q_n=q$, and
 $(q_{i-1},x_i,q_i)\in\Delta$ for $1\leq i\leq n$. Its *label* is the word
 $x_1x_2\cdots x_n\in A^*$, in which the moves with $x_i=\varepsilon$ leave no trace. For
 $S\subseteq Q$ and $w\in A^*$, $\Delta(S,w)$ is the set of the states $q$ for which
@@ -260,7 +260,7 @@ accepted by $N$ is $L(N)=\{w\in A^*:\Delta(I,w)\cap F\neq\emptyset\}$.
 :label: prop-nondeterministic-runs
 
 1. Let $N=(Q,\Delta,I,F)$ be a nondeterministic automaton over a set $A$. For
-   $S\subseteq Q$, a family $(S_i)_i$ of subsets of $Q$, $a\in A$ and $u,v,w\in A^*$,
+   $S\subseteq Q$, a family $(S_i)_i$ of subsets of $Q$, $a\in A$, and $u,v,w\in A^*$,
    $$
    \begin{aligned}
    \Delta(S,\varepsilon)&=S,&\qquad
@@ -291,7 +291,7 @@ that starts in $S$ lie in $T$, by induction along the run; so $E(S)\subseteq T$.
 last equality, let $(q_0,x_1,q_1,\dots,x_n,q_n)$ be a run with label $wa$ and let $x_i$
 be the last of $x_1,\dots,x_n$ that is not $\varepsilon$. Then $x_i=a$, the part of the
 run up to $q_{i-1}$ has label $w$, and the part from $q_i$ on has label $\varepsilon$.
-Conversely, a run with label $w$ from $S$ to $p$, a transition $(p,a,q)$ and a run with
+Conversely, a run with label $w$ from $S$ to $p$, a transition $(p,a,q)$, and a run with
 label $\varepsilon$ that starts at $q$ can be joined to a run with label $wa$.
 :::
 
@@ -358,7 +358,7 @@ regular.
 
 Let $N$ be a nondeterministic automaton with $\varepsilon$-moves over a set $A$, with a
 finite set $Q$ of states, and let $w\in L(N)$ with $|w|\geq|Q|$. There are words
-$x,y,z\in A^*$ with $w=xyz$, $|xy|\leq|Q|$ and $y\neq\varepsilon$ such that
+$x,y,z\in A^*$ with $w=xyz$, $|xy|\leq|Q|$, and $y\neq\varepsilon$ such that
 $xy^nz\in L(N)$ for every $n\in\mathbb{N}$.
 :::
 
@@ -368,7 +368,7 @@ without $\varepsilon$-moves, with the same set $Q$ of states, that accepts $L(N)
 $w=a_1\cdots a_m$ and let $(q_0,\dots,q_m)$ be a run of $N'$ on $w$ from an initial
 state to an accepting state. Since $m\geq|Q|$, two of the $|Q|+1$ states
 $q_0,\dots,q_{|Q|}$ are equal, say $q_i=q_j$ with $0\leq i<j\leq|Q|$. Put
-$x=a_1\cdots a_i$, $y=a_{i+1}\cdots a_j$ and $z=a_{j+1}\cdots a_m$. The part
+$x=a_1\cdots a_i$, $y=a_{i+1}\cdots a_j$, and $z=a_{j+1}\cdots a_m$. The part
 $(q_i,\dots,q_j)$ is a run on $y$ from $q_i$ to itself, and it can be left out or
 repeated: for every $n\geq0$ there is a run of $N'$ on $xy^nz$ from $q_0$ to $q_m$.
 :::
@@ -413,7 +413,7 @@ language.
 that accept $K$ and $L$; renaming states, we may assume $Q_1\cap Q_2=\emptyset$. Let $N$
 have the states $Q_1\cup Q_2$, the transitions
 $\Delta_1\cup\Delta_2\cup\{(p,\varepsilon,q):p\in F_1,\ q\in I_2\}$, the initial states
-$I_1$ and the accepting states $F_2$. No transition leads from $Q_2$ to $Q_1$, so a run
+$I_1$, and the accepting states $F_2$. No transition leads from $Q_2$ to $Q_1$, so a run
 of $N$ from $I_1$ to $F_2$ uses exactly one $\varepsilon$-move $(p,\varepsilon,q)$. It
 is a run of $N_1$ from $I_1$ to $p\in F_1$, followed by this move and by a run of $N_2$
 from $q\in I_2$ to $F_2$, so its label lies in $KL$. Conversely, such runs of $N_1$ on
@@ -425,12 +425,12 @@ transitions
 $\Delta_2\cup\{(s,\varepsilon,q):q\in I_2\}\cup\{(q,\varepsilon,s):q\in F_2\}$, and $s$
 as its only initial and only accepting state. A run of $N'$ from $s$ to $s$ is cut by
 its visits to $s$ into parts, each of which consists of a move from $s$ to some
-$q\in I_2$, a run of $N_2$ from $q$ to some $q'\in F_2$ and the move from $q'$ to $s$.
+$q\in I_2$, a run of $N_2$ from $q$ to some $q'\in F_2$, and the move from $q'$ to $s$.
 So its label is a product of words of $L$, the empty product $\varepsilon$ when there is
 no part. Conversely, every product $w_1\cdots w_n$ of words of $L$ is the label of such
 a run. Hence $L(N')=L^*$.
 
-(2) The automaton with states $\{0,1\}$, the transition $(0,a,1)$, initial state $0$ and
+(2) The automaton with states $\{0,1\}$, the transition $(0,a,1)$, initial state $0$, and
 accepting state $1$ accepts $\{a\}$, for $a\in A$. An automaton with one state, which is
 initial, and without transitions accepts $\{\varepsilon\}$ or $\emptyset$, according as
 the state is accepting or not. By (1), $\{a_1\cdots a_n\}=\{a_1\}\cdots\{a_n\}$ is
@@ -450,7 +450,7 @@ on a word $w$ with $f(w)=b_1\cdots b_n$. Hence $L(N_f)=f[L]$.
 
 Let $A$ be a set. The *regular expressions* over $A$ are the formal expressions
 built from the constants $0$ and $1$ and the letters $a\in A$ by the operations $R+S$,
-$RS$ and $R^*$. The language $L(R)$ of a regular expression $R$ is defined by recursion:
+$RS$, and $R^*$. The language $L(R)$ of a regular expression $R$ is defined by recursion:
 $$
 \begin{aligned}
 L(0)&=\emptyset,&\qquad L(1)&=\{\varepsilon\},&\qquad L(a)&=\{a\},\\
@@ -471,7 +471,7 @@ $L(R^n)=L(R)^n$ for every $n\in\mathbb{N}$, and $L(f(R))=f[L(R)]$.
 
 :::{prf:proof}
 The first equality follows by induction on $n$ from the recursions for $R^n$ and for
-$L(R)^n$. The second is proved by induction on $R$. It is immediate for $0$, $1$ and
+$L(R)^n$. The second is proved by induction on $R$. It is immediate for $0$, $1$, and
 letters. If it holds for $R$ and $S$, then, by
 {prf:ref}`prop-language-operations`(6),
 $$
@@ -550,10 +550,10 @@ the regular expressions.
 :::
 
 :::{prf:proof}
-(1) Induction on $R$: the languages $\emptyset$, $\{\varepsilon\}$ and $\{a\}$ are
+(1) Induction on $R$: the languages $\emptyset$, $\{\varepsilon\}$, and $\{a\}$ are
 regular by {prf:ref}`prop-regular-concatenation-star`(2), and the regular
 languages are closed under union
-({prf:ref}`prop-regular-language-closure`(2)), product and star
+({prf:ref}`prop-regular-language-closure`(2)), product, and star
 ({prf:ref}`prop-regular-concatenation-star`(1)).
 
 (2) Let $M=(Q,\delta,q_0,F)$ be a deterministic automaton over $A$ with
@@ -570,7 +570,7 @@ Indeed, let $w=a_1\cdots a_m\in L^{k+1}_{ij}$ and let $l_1<\dots<l_r$ be the ind
 with $0<l<m$ and $\delta(i,a_1\cdots a_l)=k+1$. If there are none, $w\in L^k_{ij}$.
 Otherwise cut $w$ after the letters with the indices $l_1,\dots,l_r$: by
 {prf:ref}`prop-automaton-runs`(1) the first part lies in $L^k_{i,k+1}$, the last
-in $L^k_{k+1,j}$ and the others in $L^k_{k+1,k+1}$. Conversely, a product of such words
+in $L^k_{k+1,j}$, and the others in $L^k_{k+1,k+1}$. Conversely, a product of such words
 leads from $i$ to $j$, and every state strictly between the ends is either a state
 $\leq k$ inside a factor or the state $k+1$ at a cut; so the product lies in
 $L^{k+1}_{ij}$. Hence the claim for $k$ implies the claim for $k+1$. Finally,
@@ -644,7 +644,7 @@ $|Q|$ left quotients.
 
 Let $A$ be a set. A *context-free grammar* over $A$ is a triple $G=(V,S,P)$, where
 $V$ is a set disjoint from $A$, whose elements are called nonterminals, $S\in V$ is the
-initial nonterminal and $P$ is a finite set of pairs $(X,\gamma)$ with $X\in V$ and
+initial nonterminal, and $P$ is a finite set of pairs $(X,\gamma)$ with $X\in V$ and
 $\gamma\in(A\cup V)^*$, called rules and written $X\to\gamma$. For words
 $\alpha,\beta\in(A\cup V)^*$ write $\alpha\Rightarrow\beta$ if there are a rule
 $X\to\gamma$ in $P$ and words $\mu,\nu\in(A\cup V)^*$ with $\alpha=\mu X\nu$ and
@@ -743,7 +743,7 @@ The study of finite automata began with McCulloch and Pitts, who described the b
 of idealised nerve cells by logical means in 1943 ({cite}`McCullochPitts1943`; p. 81 of
 {cite}`HopcroftMotwaniUllman2001`). Kleene studied these nets in the summer of 1951. The report
 was printed in 1956 {cite:p}`Kleene1956`. It defines the regular events by expressions with
-three operations, a sum, a product and an iteration, and proves that they are exactly the events
+three operations, a sum, a product, and an iteration, and proves that they are exactly the events
 that a finite automaton can represent (Theorems 3 and 5 of {cite}`Kleene1956`). This is
 {prf:ref}`thm-kleene-regular-languages`, which is attributed to Kleene in Section 2.6 of
 {cite}`Downey2024`. The deterministic automaton in the present form was proposed independently
@@ -770,7 +770,7 @@ describe natural languages, and showed that finite automata are not sufficient f
 the regular ones were found by Chomsky and Miller in 1958 ({cite}`ChomskyMiller1958`; Exercise
 VIII.1.10 of {cite}`Odifreddi1999`); the grammars in the proof of
 {prf:ref}`prop-regular-context-free` are of this kind. The pumping lemma goes back to a paper of
-Bar-Hillel, Perles and Shamir of 1961, which proves a corresponding theorem for context-free
+Bar-Hillel, Perles, and Shamir of 1961, which proves a corresponding theorem for context-free
 languages (Theorem 4.1, pp. 154–156 of {cite}`BarHillelPerlesShamir1961`; p. 166 of
 {cite}`HopcroftMotwaniUllman2001`): a long enough word of such a language can be written as
 $xuwvy$ with $uv\neq\varepsilon$ so that all words $xu^nwv^ny$, $n\geq1$, belong to it.
@@ -784,15 +784,15 @@ Spanier (p. 289 of {cite}`GinsburgSpanier1966`).
 % formalisation-note
 
 The statements of this entry are formalised in Mathlib, in the files
-`Language.lean` (by Fox Thomson, Martin Dvorak and Rudy Peterson),
-`DFA.lean` (by Fox Thomson, Chris Wong and Rudy Peterson), `NFA.lean` (by
-Fox Thomson, Maja Kądziołka, Chris Wong and Rudy Peterson), `EpsilonNFA.lean` (by
-Fox Thomson, Yaël Dillies and Anthony DeRossi), `RegularExpressions.lean` (by Fox
-Thomson), `MyhillNerode.lean` (by Chris Wong) and `ContextFreeGrammar.lean`
+`Language.lean` (by Fox Thomson, Martin Dvorak, and Rudy Peterson),
+`DFA.lean` (by Fox Thomson, Chris Wong, and Rudy Peterson), `NFA.lean` (by
+Fox Thomson, Maja Kądziołka, Chris Wong, and Rudy Peterson), `EpsilonNFA.lean` (by
+Fox Thomson, Yaël Dillies, and Anthony DeRossi), `RegularExpressions.lean` (by Fox
+Thomson), `MyhillNerode.lean` (by Chris Wong), and `ContextFreeGrammar.lean`
 (by Martin Dvorak) of the directory `Mathlib/Computability`. Not in
 Mathlib are the closure of the regular languages under concatenation and star
 ({prf:ref}`prop-regular-concatenation-star`), Kleene's theorem
 ({prf:ref}`thm-kleene-regular-languages`), the minimality statement of
-{prf:ref}`cor-minimal-automaton`, {prf:ref}`prop-regular-context-free` and
+{prf:ref}`cor-minimal-automaton`, {prf:ref}`prop-regular-context-free`, and
 {prf:ref}`ex-equal-blocks-language`; and the bound of
 {prf:ref}`cor-pumping-nondeterministic` is weaker there.

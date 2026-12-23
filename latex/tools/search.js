@@ -573,7 +573,7 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
         (all.length > results.length ? `All ${all.length} results for “${esc(q)}”` : "Open the search page") + " →</a>";
       pop.innerHTML = results.length
         ? `${instead}<ul>${results.map((r, i) => `<li class="mm-s-item" role="option" id="${id}-${i}" data-i="${i}">${html(r, Object.assign({ query: all.query || q }, opts))}</li>`).join("")}</ul>${more}`
-        : `<div class="mm-s-note">${TEXT || textFailed ? `Nothing in ModernMath matches “${esc(q)}”. The search finds statements by title, tag, label, number or text, entries, areas and classes of MSC2020.` : "Reading the text of the statements…"}</div>${more}`;
+        : `<div class="mm-s-note">${TEXT || textFailed ? `Nothing in ModernMath matches “${esc(q)}”. The search finds statements by title, tag, label, number, or text, entries, areas, and classes of MSC2020.` : "Reading the text of the statements…"}</div>${more}`;
       open();
       mark(results.length ? 0 : -1);
     }
@@ -641,7 +641,7 @@ form.mm-search input{box-sizing:border-box;width:100%;font:inherit;font-size:14p
       dialog.className = "mm-s-dialog";
       dialog.setAttribute("aria-label", "Search ModernMath");
       dialog.innerHTML = `<form class="mm-s-form" action="${esc(BASE)}" role="search"><input type="search" name="q" ` +
-        `placeholder="A title, a tag, Theorem 5.2, an entry, an area, 46B20…" aria-label="Search ModernMath: statements, entries, areas and classes of MSC2020">` +
+        `placeholder="A title, a tag, Theorem 5.2, an entry, an area, 46B20…" aria-label="Search ModernMath: statements, entries, areas, and classes of MSC2020">` +
         `<button type="button" class="mm-s-close">Close</button></form><div class="mm-s-into"></div>` +
         (themeButton() ? `<button type="button" class="mm-s-words">Search the words of the pages instead</button>` : "");
       document.body.appendChild(dialog);

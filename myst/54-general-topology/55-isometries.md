@@ -24,11 +24,11 @@ Let $X$ and $Y$ be pseudometric spaces and $f\colon X\to Y$ a map.
 :::{prf:proposition} Isometric maps
 :label: prop-isometric-maps
 
-Let $X$, $Y$ and $Z$ be pseudometric spaces and $f\colon X\to Y$ an isometric map.
+Let $X$, $Y$, and $Z$ be pseudometric spaces and $f\colon X\to Y$ an isometric map.
 
 1. The map $f$ is $1$-Lipschitz and $1$-antilipschitz. It is uniformly continuous and inducing. If $X$ is a metric space, $f$ is an embedding; if moreover $X$ is complete and $Y$ is a metric space, $f$ is a closed embedding.
 1. If $g\colon Y\to Z$ is isometric, so is $g\circ f$. If $h\colon Y\to X$ is a map with $f(h(y))=y$ for all $y\in Y$, then $h$ is isometric.
-1. For $x\in X$ and $r\in\mathbb{R}$ the inverse images under $f$ of $B(f(x),r)$, $B[f(x),r]$ and $S(f(x),r)$ are $B(x,r)$, $B[x,r]$ and $S(x,r)$. For $A\subseteq X$ we have $\operatorname{diam}f(A)=\operatorname{diam}A$.
+1. For $x\in X$ and $r\in\mathbb{R}$ the inverse images under $f$ of $B(f(x),r)$, $B[f(x),r]$, and $S(f(x),r)$ are $B(x,r)$, $B[x,r]$, and $S(x,r)$. For $A\subseteq X$ we have $\operatorname{diam}f(A)=\operatorname{diam}A$.
 1. A map $g$ from a topological space $T$ to $X$ is continuous if and only if $f\circ g$ is continuous, and a sequence $(x_n)$ in $X$ converges to $x$ if and only if $(f(x_n))$ converges to $f(x)$.
 1. Let $(f_i\colon X_i\to Y_i)_{i\in I}$ be a finite nonempty family of isometric maps. The map $(x_i)\mapsto(f_i(x_i))$ from $\prod_{i\in I}X_i$ to $\prod_{i\in I}Y_i$ is isometric for the maximum pseudometrics.
 
@@ -57,7 +57,7 @@ By {prf:ref}`prop-isometric-maps`(2) the inverse of an isometry and the composit
 :::{prf:theorem} Kuratowski embedding
 :label: thm-kuratowski-embedding
 
-Let $X$ be a pseudometric space, $x_0\in X$ and $(a_i)_{i\in I}$ a family of points whose set is dense in $X$. For $x\in X$ let $\Phi(x)$ be the function $i\mapsto d(x,a_i)-d(x_0,a_i)$ on $I$. Then $\Phi$ is an isometric map from $X$ to the metric
+Let $X$ be a pseudometric space, $x_0\in X$, and $(a_i)_{i\in I}$ a family of points whose set is dense in $X$. For $x\in X$ let $\Phi(x)$ be the function $i\mapsto d(x,a_i)-d(x_0,a_i)$ on $I$. Then $\Phi$ is an isometric map from $X$ to the metric
 space $\ell^\infty(I)$ of bounded functions $u\colon I\to\mathbb{R}$, with $d(u,v)=\sup_{i\in I}|u(i)-v(i)|$.
 
 So every metric space $X$ is isometric to a subset of $\ell^\infty(X)$, and every separable metric space is isometric to a subset of $\ell^\infty(\mathbb{N})$.
@@ -78,10 +78,10 @@ isometric to the empty subset.
 :::{prf:proposition} Dilations
 :label: prop-dilations
 
-Let $X$, $Y$ and $Z$ be pseudometric spaces and $f\colon X\to Y$ a dilation of ratio $r$.
+Let $X$, $Y$, and $Z$ be pseudometric spaces and $f\colon X\to Y$ a dilation of ratio $r$.
 
 1. The map $f$ is $r$-Lipschitz and $r^{-1}$-antilipschitz. So it is uniformly continuous and inducing. If $X$ is a metric space, $f$ is an embedding; if moreover $X$ is complete and $Y$ is a metric space, $f$ is a closed embedding.
-1. If $A\subseteq X$, then $\operatorname{diam}f(A)=r\operatorname{diam}A$. For $x\in X$ and $s\in\mathbb{R}$ the map $f$ sends $B(x,s)$, $B[x,s]$ and $S(x,s)$ into $B(f(x),rs)$, $B[f(x),rs]$ and $S(f(x),rs)$.
+1. If $A\subseteq X$, then $\operatorname{diam}f(A)=r\operatorname{diam}A$. For $x\in X$ and $s\in\mathbb{R}$ the map $f$ sends $B(x,s)$, $B[x,s]$, and $S(x,s)$ into $B(f(x),rs)$, $B[f(x),rs]$, and $S(f(x),rs)$.
 1. If there are $x,x'\in X$ with $d(x,x')\ne0$, then $f$ has only one ratio. If $g\colon Y\to Z$ is a dilation of ratio $s$, then $g\circ f$ is a dilation of ratio $sr$.
 1. If $f$ is a similarity, then $f^{-1}$ is a similarity of ratio $r^{-1}$. The similarities of $X$ onto itself form a group under composition. If there are $x,x'\in X$ with $d(x,x')\ne0$, the ratio is a homomorphism from this group to the multiplicative group of
    the positive real numbers, and its kernel is $\operatorname{Isom}(X)$.
@@ -95,7 +95,7 @@ Let $X$, $Y$ and $Z$ be pseudometric spaces and $f\colon X\to Y$ a dilation of r
 
 (3) If $d(x,x')\ne0$, then $r=d(f(x),f(x'))/d(x,x')$. The second claim is clear.
 
-(4) Let $x,x'\in X$, $y=f(x)$ and $y'=f(x')$. Then $d(f^{-1}(y),f^{-1}(y'))=d(x,x')=r^{-1}d(y,y')$. This is the first claim, because $f$ is surjective. The other claims follow from it and from (3), because the similarities of ratio $1$ are the isometries.
+(4) Let $x,x'\in X$, $y=f(x)$, and $y'=f(x')$. Then $d(f^{-1}(y),f^{-1}(y'))=d(x,x')=r^{-1}d(y,y')$. This is the first claim, because $f$ is surjective. The other claims follow from it and from (3), because the similarities of ratio $1$ are the isometries.
 :::
 
 :::{prf:definition} Congruent and similar families
@@ -108,7 +108,7 @@ is a real number $r>0$ with $d(v_i,v_j)=r\,d(w_i,w_j)$ for all $i,j\in I$.
 :::{prf:proposition} Congruent and similar families
 :label: prop-congruent-families
 
-Let $X$, $Y$ and $Z$ be pseudometric spaces and $I$ a set.
+Let $X$, $Y$, and $Z$ be pseudometric spaces and $I$ a set.
 
 1. Congruence and similarity are equivalence relations between families with index set $I$ in pseudometric spaces. Congruent families are similar.
 1. If $(v_i)_{i\in I}$ and $(w_i)_{i\in I}$ are congruent, then so are $(v_{s(j)})_{j\in J}$ and $(w_{s(j)})_{j\in J}$ for every map $s\colon J\to I$. The same holds for similar families.

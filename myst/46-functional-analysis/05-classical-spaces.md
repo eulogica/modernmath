@@ -1,12 +1,12 @@
 ---
-description: "The classical sequence and function spaces in Banach space theory, including ℓᵖ, c₀, Lᵖ and C(K), with their norms and separability."
+description: "The classical sequence and function spaces in Banach space theory, including ℓᵖ, c₀, Lᵖ, and C(K), with their norms and separability."
 ---
 
 (sec-classical-spaces)=
 # The classical spaces
 
 The sequence spaces $\ell^p$ and $c_0$, the spaces $L^p(\mu)$ of integrable
-functions and the spaces $C(K)$ of continuous functions are the basic examples
+functions, and the spaces $C(K)$ of continuous functions are the basic examples
 of Banach spaces; most of the theory was developed to understand them. This
 entry defines them and records which of them are separable. Their duals are
 described in [](#sec-duality), and their isomorphic structure in
@@ -77,7 +77,7 @@ that this map is onto is Tietze's extension theorem.
 :::{prf:proposition} Separability
 :label: prop-separability-classical
 
-1. The spaces $c_0$, $c$ and $\ell^p$, $1\leq p<\infty$, are separable, and
+1. The spaces $c_0$, $c$, and $\ell^p$, $1\leq p<\infty$, are separable, and
    $\ell^\infty$ is not.
 1. If $\mu$ is $\sigma$-finite and the $\sigma$-algebra of $(\Omega,\mathcal{M},\mu)$ is
    countably generated, then $L^p(\mu)$ is separable for $1\leq p<\infty$; for example

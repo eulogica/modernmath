@@ -16,7 +16,7 @@ invariant subspace (Proposition~\ref{prop:compact-restriction}), and the key lem
 chains of subspaces (Lemma~\ref{lem:key-lemma}). From these it proves that for
 $\lambda\neq0$ the operator $\lambda I-K$ has a finite-dimensional kernel and a closed
 range of finite codimension (Theorem~\ref{thm:riesz-compact}), the Fredholm alternative
-(Theorem~\ref{thm:fredholm-alternative}, Proposition~\ref{prop:fredholm-alternative-converse}
+(Theorem~\ref{thm:fredholm-alternative}, Proposition~\ref{prop:fredholm-alternative-converse},
 and Corollary~\ref{cor:compact-bounded-below}), and the description of the spectrum of a
 compact operator (Theorem~\ref{thm:compact-operator-spectrum}). The theory continues
 with the Fredholm operators (Section~\ref{sec:fredholm-operators}), of which $\lambda
@@ -25,7 +25,7 @@ I-K$ is the first example.
 \begin{proposition}[Compact operators form an ideal]\label{prop:compact-operator-ideal}
 \uses{def:compact-operator, prop:compact-operators}
 \source{\cite[Theorem~5.1.2]{Davidson2025}; \cite[Proposition~6.3]{Brezis2011}}
-Let $W$, $X$, $Y$ and $Z$ be Banach spaces, $K\in B(X,Y)$ compact, $R\in B(W,X)$ and
+Let $W$, $X$, $Y$, and $Z$ be Banach spaces, $K\in B(X,Y)$ compact, $R\in B(W,X)$, and
 $S\in B(Y,Z)$. Then $SK$ and $KR$ are compact. Hence the compact operators on $X$ form a
 norm-closed two-sided ideal of $B(X)$.
 \end{proposition}
@@ -57,7 +57,7 @@ Proposition~\ref{prop:compact-operator-ideal}, so $X$ is finite-dimensional.
 \begin{proposition}[Restriction to an invariant subspace]\label{prop:compact-restriction}
 \uses{def:compact-operator}
 \source{\cite[proof of Theorem~6.6(c)]{Brezis2011}}
-Let $X$ be a Banach space, $K\in B(X)$ compact and $V$ a closed subspace of $X$ with
+Let $X$ be a Banach space, $K\in B(X)$ compact, and $V$ a closed subspace of $X$ with
 $K(V)\subseteq V$. Then the restriction of $K$ to $V$ is a compact operator on $V$.
 \end{proposition}
 
@@ -97,7 +97,7 @@ contradiction.
 \begin{theorem}[Kernel and range of $\lambda I-K$]\label{thm:riesz-compact}
 \uses{def:compact-operator}
 \source{\cite[Theorem~5.2.3]{Davidson2025}; \cite[Theorems~6.4 and~6.6(a), (b)]{Brezis2011}}
-Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$. Then
+Let $X$ be a Banach space, $K\in B(X)$ compact, and $\lambda\neq0$. Then
 $\ker(\lambda I-K)$ is finite-dimensional, and the range of $\lambda I-K$ is closed and
 has finite codimension.
 \end{theorem}
@@ -127,7 +127,7 @@ finite codimension.
 \begin{theorem}[Fredholm alternative]\label{thm:fredholm-alternative}
 \uses{def:compact-operator, def:operator-spectrum}
 \source{\cite[Theorem~6.6(c) and Section~6.2, Remark~4]{Brezis2011}}
-Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$. If $\lambda I-K$ is
+Let $X$ be a Banach space, $K\in B(X)$ compact, and $\lambda\neq0$. If $\lambda I-K$ is
 injective, then it is invertible. That is, either $\lambda$ is an eigenvalue of $K$, or
 $\lambda$ lies in the resolvent set of $K$.
 \end{theorem}
@@ -156,7 +156,7 @@ Proposition~\ref{prop:invertibility-criteria}.
 \begin{proposition}[Surjective $\lambda I-K$ is injective]\label{prop:fredholm-alternative-converse}
 \uses{def:compact-operator}
 \source{\cite[Theorem~6.6(c)]{Brezis2011}}
-Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$. If $\lambda I-K$ is
+Let $X$ be a Banach space, $K\in B(X)$ compact, and $\lambda\neq0$. If $\lambda I-K$ is
 surjective, then it is injective, hence invertible. So $\lambda I-K$ is injective if and
 only if it is surjective.
 \end{proposition}
@@ -177,7 +177,7 @@ from the case of injective operators by duality.
 
 \begin{corollary}\label{cor:compact-bounded-below}
 \uses{def:compact-operator, def:operator-spectrum}
-Let $X$ be a Banach space, $K\in B(X)$ compact and $\lambda\neq0$ a scalar that is not
+Let $X$ be a Banach space, $K\in B(X)$ compact, and $\lambda\neq0$ a scalar that is not
 an eigenvalue of $K$. Then $\lambda I-K$ is bounded below.
 \end{corollary}
 
@@ -256,7 +256,7 @@ and~5.1.3]{Davidson2025}, \cite[Section~6.3, Remark~7]{Brezis2011}.
 
 The formalisation links in this entry point to the Mathlib files
 \texttt{Basic.lean} (by Anatole Dedecker), \texttt{FiniteDimension.lean} (by Anatole
-Dedecker, Bhavik Mehta and Thomas Browning) and \texttt{FredholmAlternative.lean} (by
+Dedecker, Bhavik Mehta, and Thomas Browning), and \texttt{FredholmAlternative.lean} (by
 Bhavik Mehta) of the directory \texttt{Mathlib/Analysis/Normed/Operator/Compact}, and to
 the files \texttt{RieszTheory.lean} and \texttt{Spectrum.lean} (by the Tau Ceti
 contributors) of the directory \texttt{TauCeti/Analysis/Normed/Operator/Compact} of Tau

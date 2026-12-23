@@ -144,7 +144,7 @@ transformations of a principal $K$-bundle over a compact one-dimensional manifol
 :label: cor-pw-measure-topology-umf
 
 Suppose that $K$ is connected. Equip any of these path, loop, twisted loop, finite
-endpoint-pullback or one-dimensional gauge groups with the
+endpoint-pullback, or one-dimensional gauge groups with the
 coarser topology induced solely by convergence of its map or section
 coordinate in normalised volume measure. If this topology does not separate
 auxiliary coordinates of a pullback, take its Hausdorff quotient. Then the
@@ -410,7 +410,7 @@ is simply transitive, so it is the compact group's own universal minimal flow.
 :alt: A measure space split into its atomless part and its atoms, grouped by mass; measure-preserving automorphisms permute atoms of equal mass, nonsingular ones may permute all atoms
 :width: 100%
 
-The decompositions in the proofs of {prf:ref}`prop-pw-l0-umf` and {prf:ref}`thm-lupini-aut-measure`. A standard probability space $(Y,\mu)$ is the union of its atomless part $Y_{\mathrm c}$ and its set $A_\mu$ of atomic points, which is the union of the finite sets $A_r$ of atoms of mass $r\in R_\mu$. (a) A measure-preserving automorphism preserves atom masses, so it permutes each $A_r$. (b) A nonsingular automorphism may permute all the atoms. Since the factors on $Y_{\mathrm c}$ are extremely amenable, the universal minimal flows are $K^{A_\mu}$, $\prod_{r\in R_\mu}\operatorname{Sym}(A_r)$ and $\operatorname{LO}(A_\mu)$. (Illustration added for the encyclopaedia.)
+The decompositions in the proofs of {prf:ref}`prop-pw-l0-umf` and {prf:ref}`thm-lupini-aut-measure`. A standard probability space $(Y,\mu)$ is the union of its atomless part $Y_{\mathrm c}$ and its set $A_\mu$ of atomic points, which is the union of the finite sets $A_r$ of atoms of mass $r\in R_\mu$. (a) A measure-preserving automorphism preserves atom masses, so it permutes each $A_r$. (b) A nonsingular automorphism may permute all the atoms. Since the factors on $Y_{\mathrm c}$ are extremely amenable, the universal minimal flows are $K^{A_\mu}$, $\prod_{r\in R_\mu}\operatorname{Sym}(A_r)$, and $\operatorname{LO}(A_\mu)$. (Illustration added for the encyclopaedia.)
 :::
 
 For the isometry groups of $L^p$-spaces, put
@@ -588,7 +588,7 @@ The formulas that keep the atoms, and the results on topologies that combine con
 measure with evaluation at points, are taken from a preprint of Lupini of 2026, which has not
 been refereed {cite:p}`LupiniPointwise2026`. Its proofs use the formula of Kechris and Sokić for
 semidirect products with a compact normal subgroup (Proposition 6.1 of
-{cite}`KechrisSokic2012`), the theorem of Ben Yaacov, Melleray and Tsankov on metrizable
+{cite}`KechrisSokic2012`), the theorem of Ben Yaacov, Melleray, and Tsankov on metrizable
 universal minimal flows (Theorem 1.1 of {cite}`BYMT2017`), and the invariance of the universal
 minimal flow under dense completions, in the form given by Basso and Zucker (Fact 2.3 of
 {cite}`BassoZucker2021`).

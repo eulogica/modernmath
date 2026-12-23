@@ -82,8 +82,8 @@ def works():
 
 def names(people):
     """"Becker, Howard and Kechris, Alexander S." as "Howard Becker and Alexander S. Kechris"."""
-    out = [" ".join(reversed([x.strip() for x in p.split(",", 1)])) for p in people.split(" and ")]
-    return out[0] if len(out) == 1 else ", ".join(out[:-1]) + " and " + out[-1]
+    return layout.series(" ".join(reversed([x.strip() for x in p.split(",", 1)]))
+                         for p in people.split(" and "))
 
 
 def work(fields):

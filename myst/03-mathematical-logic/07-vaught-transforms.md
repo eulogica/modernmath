@@ -32,7 +32,7 @@ Let $X$ be a topological space.
 1. A set $A\subseteq X$ has the Baire property if and only if there is a Borel
    set $B\subseteq X$ such that the symmetric difference of $A$ and $B$ is meagre.
 1. If $Y$ is a topological space, $f\colon X\to Y$ is continuous and open (it
-   maps open sets to open sets) and $B\subseteq Y$ has the Baire property, then
+   maps open sets to open sets), and $B\subseteq Y$ has the Baire property, then
    $f^{-1}(B)$ has the Baire property.
 :::
 
@@ -40,7 +40,7 @@ Let $X$ be a topological space.
 Write $A=^*B$ if the symmetric difference $A\triangle B$ is meagre. Since the
 meagre sets form a $\sigma$-ideal ({prf:ref}`prop-meagre` (1)) and
 $A\triangle C\subseteq(A\triangle B)\cup(B\triangle C)$,
-$(X\setminus A)\triangle(X\setminus B)=A\triangle B$ and
+$(X\setminus A)\triangle(X\setminus B)=A\triangle B$, and
 $(\bigcup_nA_n)\triangle(\bigcup_nB_n)\subseteq\bigcup_n(A_n\triangle B_n)$, this
 is an equivalence relation that respects complements and countable unions.
 (1) Open sets have the Baire property, and so do meagre sets $M$, as $M=^*\emptyset$.
@@ -72,7 +72,7 @@ $$
 :::{prf:corollary}
 :label: cor-comeagre-translates
 
-Let $G$ be a Polish group, $X$ a Polish $G$-space and $A\subseteq X$ a comeagre
+Let $G$ be a Polish group, $X$ a Polish $G$-space, and $A\subseteq X$ a comeagre
 set. Then $\forall^*x\in X\,\forall^*g\in G\,(g\cdot x\in A)$.
 :::
 
@@ -87,7 +87,7 @@ $\forall^*x\,\forall^*g\,(g\cdot x\in A)$.
 :::{prf:definition} Vaught transforms
 :label: def-vaught-transform
 
-Let $G$ be a topological group, $X$ a $G$-space, $A\subseteq X$ and
+Let $G$ be a topological group, $X$ a $G$-space, $A\subseteq X$, and
 $V\subseteq G$ a nonempty open set. The *Vaught transforms* of $A$ are
 
 $$
@@ -123,7 +123,7 @@ $V,U\subseteq G$ be nonempty open sets.
 
 1. (Monotonicity) If $A\subseteq B$ and $V\subseteq U$, then
    $A^{*V}\subseteq A^{\triangle V}$, $A^{\triangle V}\subseteq A^{\triangle U}$,
-   $A^{*U}\subseteq A^{*V}$, $A^{\triangle V}\subseteq B^{\triangle V}$ and
+   $A^{*U}\subseteq A^{*V}$, $A^{\triangle V}\subseteq B^{\triangle V}$, and
    $A^{*V}\subseteq B^{*V}$.
 1. (De Morgan's laws) $X\setminus A^{\triangle V}=(X\setminus A)^{*V}$ and
    $X\setminus A^{*V}=(X\setminus A)^{\triangle V}$.
@@ -143,7 +143,7 @@ By (2),
 :::{prf:proposition}
 :label: prop-vaught-duality
 
-Let $G$ be a Polish group, $X$ a Polish $G$-space, $A\subseteq X$ a Borel set
+Let $G$ be a Polish group, $X$ a Polish $G$-space, $A\subseteq X$ a Borel set,
 and $V\subseteq G$ a nonempty open set. Then
 
 $$
@@ -165,7 +165,7 @@ first by De Morgan's laws.
 :::{prf:theorem} Borel classes of the Vaught transforms
 :label: thm-vaught
 
-Let $G$ be a Polish group, $X$ a Polish $G$-space, $A\subseteq X$ and
+Let $G$ be a Polish group, $X$ a Polish $G$-space, $A\subseteq X$, and
 $V\subseteq G$ a nonempty open set.
 
 1. For $1\leq\alpha<\omega_1$, if $A$ is $\boldsymbol{\Sigma}^0_\alpha$

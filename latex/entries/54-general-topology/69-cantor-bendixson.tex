@@ -127,7 +127,7 @@ Theorem~\ref{thm:perfect-cantor}.
 \begin{example}\label{ex:cantor-bendixson-derivatives}
 \uses{def:cantor-bendixson-derivative, def:perfect-kernel, def:scattered-space, prop:scattered-sets}
 \begin{enumerate}
-\item Let $A=\{0\}\cup\{\frac1n:n\ge1\}\cup\{\frac1n+\frac1m:n,m\ge1\}\subseteq\mathbb{R}$. Then $A^{(1)}=\{0\}\cup\{\frac1n:n\ge1\}$, $A^{(2)}=\{0\}$ and $A^{(3)}=\emptyset$. So $A$ is a scattered compact space of Cantor--Bendixson rank $3$.
+\item Let $A=\{0\}\cup\{\frac1n:n\ge1\}\cup\{\frac1n+\frac1m:n,m\ge1\}\subseteq\mathbb{R}$. Then $A^{(1)}=\{0\}\cup\{\frac1n:n\ge1\}$, $A^{(2)}=\{0\}$, and $A^{(3)}=\emptyset$. So $A$ is a scattered compact space of Cantor--Bendixson rank $3$.
 \item The set $\mathbb{Q}\subseteq\mathbb{R}$ is preperfect. So $\mathbb{Q}^{(\alpha)}=\mathbb{Q}$ for all $\alpha$, and the rank is $0$. The countable space $\mathbb{Q}$ is not scattered, and in Proposition~\ref{prop:scattered-sets}(4) the condition that the subset is closed cannot be omitted.
 \item For $A=[0,1]\cup\mathbb{Z}\subseteq\mathbb{R}$ we have $A^{(1)}=[0,1]=\mathrm{K}(A)$, and the rank is $1$.
 \end{enumerate}
@@ -157,4 +157,4 @@ problem \cite[Problem~1.7.10]{Engelking1989}.
 
 % formalisation-note
 
-Definition~\ref{def:cantor-bendixson-derivative}, Proposition~\ref{prop:cantor-bendixson-derivatives}, the perfect kernel and Theorem~\ref{thm:perfect-kernel} are formalised in Mathlib, in the file \texttt{Topology/CantorBendixson.lean} by Zikang Yu.
+Definition~\ref{def:cantor-bendixson-derivative}, Proposition~\ref{prop:cantor-bendixson-derivatives}, the perfect kernel, and Theorem~\ref{thm:perfect-kernel} are formalised in Mathlib, in the file \texttt{Topology/CantorBendixson.lean} by Zikang Yu.

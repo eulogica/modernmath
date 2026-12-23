@@ -12,7 +12,7 @@ ways.
 
 This entry contains the following statements.
 
-* {prf:ref}`def-locally-finite-graph`: graphs, paths, rays and locally finite
+* {prf:ref}`def-locally-finite-graph`: graphs, paths, rays, and locally finite
   graphs.
 * {prf:ref}`thm-koenig-ordered-sets`: the lemma for partially ordered sets, from
   which the other versions are deduced.
@@ -48,7 +48,7 @@ is a sequence $(v_n)_{n\in\mathbb{N}}$ of pairwise different vertices with $v_0=
 that $v_n$ and $v_{n+1}$ are adjacent for every $n\in\mathbb{N}$.
 :::
 
-These graphs have no loops, no multiple edges and no orientation. The graphs of
+These graphs have no loops, no multiple edges, and no orientation. The graphs of
 {prf:ref}`def-serre-graph`, which are used for groups acting on trees, may have loops
 and multiple edges, and each of their edges comes with its two orientations.
 
@@ -82,7 +82,7 @@ required properties.
 :::{prf:theorem} Kőnig's infinity lemma
 :label: thm-koenig-infinity-lemma
 
-Every infinite, connected and locally finite graph contains a ray. More precisely, for every vertex $v$ of such a graph there
+Every infinite, connected, and locally finite graph contains a ray. More precisely, for every vertex $v$ of such a graph there
 is a ray from $v$.
 :::
 

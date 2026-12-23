@@ -135,7 +135,7 @@ into $\mathrm{Mod}(L)$.
 :::{prf:theorem} Extension of an action to a larger group
 :label: thm-mackey-hjorth
 
-Let $H$ be a Polish group, $G$ a closed subgroup of $H$ and $X$ a Polish
+Let $H$ be a Polish group, $G$ a closed subgroup of $H$, and $X$ a Polish
 $G$-space. There is a Polish $H$-space $Y$ that contains $X$ as a closed subset,
 on which the action of $H$ extends that of $G$, and in which every $H$-orbit
 contains exactly one $G$-orbit of $X$. For Borel
@@ -185,4 +185,4 @@ Hjorth and was published by Becker and Kechris (Theorem 2.3.5 of {cite}`BeckerKe
 
 The text follows Chapter 3 of Gao's book {cite:p}`Gao2009` and Chapters 2 and 5 of the book of
 Becker and Kechris {cite:p}`BeckerKechris1996`. For {prf:ref}`thm-separate-continuity` and
-{prf:ref}`thm-miller` see also Theorems 9.14, 9.17 and 15.14 of {cite}`Kechris1995`.
+{prf:ref}`thm-miller` see also Theorems 9.14, 9.17, and 15.14 of {cite}`Kechris1995`.

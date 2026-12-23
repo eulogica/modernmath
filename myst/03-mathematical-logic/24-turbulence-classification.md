@@ -124,7 +124,7 @@ unitary group was treated by Kechris and Sofronidis, in a paper that appeared in
 {cite}`Hjorth2000`); there it is recalled that Choksi and Nadkarni had shown before that the
 orbits are meagre and that some orbit is dense.
 
-The dichotomies in the last remark have an older model, the theorem of Harrington, Kechris and
+The dichotomies in the last remark have an older model, the theorem of Harrington, Kechris, and
 Louveau on $E_0$ and the Borel equivalence relations {cite:p}`HKL1990`. Hjorth and Kechris
 proved a version for analytic equivalence relations in 1995, with reductions to bounded subsets
 of $\omega_1$ {cite:p}`HjorthKechris1995`; Hjorth credits the case of orbit equivalence

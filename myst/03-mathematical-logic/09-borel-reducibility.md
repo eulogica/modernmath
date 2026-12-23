@@ -73,7 +73,7 @@ reduction of $\mathrm{id}(2^{\mathbb{N}})$ to $E$.
 $E$ is injective, with pairwise $E$-inequivalent values, so $f(Y)$ is an
 uncountable analytic subset of $X$ ({prf:ref}`prop-analytic-closure`).
 By {prf:ref}`thm-perfect-set-analytic` it contains a homeomorphic copy $A$
-of $2^{\mathbb{N}}$, which is compact, hence closed in $X$, nonempty and
+of $2^{\mathbb{N}}$, which is compact, hence closed in $X$, nonempty, and
 without isolated points: a nonempty perfect set as in (1).
 :::
 
@@ -215,7 +215,7 @@ measure exists exactly when the orbit equivalence relation is not smooth; so
 
 Borel reductions between equivalence relations were introduced at the end of the 1980s, from two
 sides. Friedman and Stanley compared in 1989 the isomorphism relations of classes of countable
-structures {cite:p}`FriedmanStanley1989`. Harrington, Kechris and Louveau defined reductions and
+structures {cite:p}`FriedmanStanley1989`. Harrington, Kechris, and Louveau defined reductions and
 embeddings of arbitrary Borel equivalence relations in 1990, and showed that $E_0$ embeds into
 every one of them that is not smooth {cite:p}`HKL1990`. The reading of the order as a comparison
 of Borel cardinalities is explained by Adams and Kechris {cite:p}`AdamsKechris2000`.
@@ -223,6 +223,6 @@ of Borel cardinalities is explained by Adams and Kechris {cite:p}`AdamsKechris20
 action of the homeomorphism group of the Hilbert cube, by the extension of actions from closed
 subgroups (Section 3.5 of {cite}`BeckerKechris1996`).
 
-The text follows Sections 5.1, 5.4 and 6.1 of Gao's book {cite:p}`Gao2009`. Some authors write
+The text follows Sections 5.1, 5.4, and 6.1 of Gao's book {cite:p}`Gao2009`. Some authors write
 $\leq$ for $\leq_B$ and $\sqsubseteq$ for $\sqsubseteq_B$, and Becker and Kechris speak of
 embeddings of equivalence relations.

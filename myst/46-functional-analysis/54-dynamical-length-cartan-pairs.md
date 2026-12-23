@@ -13,10 +13,10 @@ C*-algebra, rigidity results for residually topologically principal Weyl groupoi
 under groupoid equivalence, and the answers to two questions on cohomological lengths of
 groupoids ({prf:ref}`rem-la-gcl-open-problems`). It rests on the relative lengths of a
 subalgebra ({prf:ref}`def-la-dlc-relative-lengths`), the phantom scale
-([](#sec-dlc-part-two-input)) and the cocycle–operator-algebra dictionary
+([](#sec-dlc-part-two-input)), and the cocycle–operator-algebra dictionary
 ([](#sec-dlc-cohomological-dictionary)) of [](#sec-relative-lengths-cartan-pairs).
 
-The cohomological lengths $\ell^1(G;\mathbb{R})$, $\ell^1(G;\mathbb{T})$ and
+The cohomological lengths $\ell^1(G;\mathbb{R})$, $\ell^1(G;\mathbb{T})$, and
 $\ell^1_{\mathrm b}(G;\mathbb{R})$ of a groupoid are those of
 {prf:ref}`def-la-cohomological-length`
 and {prf:ref}`def-la-bounded-cohomological-length`, and the derivation and
@@ -351,7 +351,7 @@ $D=C(G^{(0)})$.
      (0,\tfrac12,0,\tfrac12,\tfrac12),\ (0,\tfrac12,1,\tfrac12,1),\ (1,1,1,1,1),
    $$
 
-   the first three when $\tau=0$, the next two when $\tau=\tfrac12$ and the last
+   the first three when $\tau=0$, the next two when $\tau=\tfrac12$, and the last
    when $\tau=1$; and the five coordinates exceed $1$ together.
 5. If $\ell^1(G;\mathbb{T})=L\geq1$, then $\ell(A,D)=(L,L,L,L,L)$.
 6. No coordinate of $\ell(A,D)$ is a nonzero limit ordinal, equals
@@ -367,7 +367,7 @@ Items (1)–(6) are the assertions of
 {prf:ref}`thm-dlc-five-length-comparison`: (1) is
 {eq}`eq-dlc-five-length-dictionary`; (2) combines
 {eq}`eq-dlc-five-unconditional-cohomological-order`,
-{eq}`eq-dlc-five-length-automorphism-chain` and
+{eq}`eq-dlc-five-length-automorphism-chain`, and
 {eq}`eq-dlc-five-length-zero-endpoint`; (3) is
 {eq}`eq-dlc-five-length-derivation-alternative`; (4) is
 {eq}`eq-dlc-five-length-complete-low-table` with
@@ -376,7 +376,7 @@ Items (1)–(6) are the assertions of
 theorem. For a separable unital Cartan pair $(A,D)$, Renault's theorem
 ({prf:ref}`thm-renault-cartan`) identifies $(A,D)$ with
 $(C^*_{\mathrm r}(G;\Sigma),C(G^{(0)}))$ for its Weyl twist $\Sigma\to G$, where
-$G$ is second countable, locally compact, Hausdorff, topologically principal and
+$G$ is second countable, locally compact, Hausdorff, topologically principal, and
 étale, hence Polish and effective; its unit space, the spectrum of $D$, is compact
 because $D$ contains the unit of $A$.
 :::
@@ -384,8 +384,8 @@ because $D$ contains the unit of $A$.
 *Proof summary.* A bounded real cocycle $c$ on $G$ acts on the sections of
 the line bundle of the twist by multiplication by $ic$; this is a $*$-derivation
 vanishing on $D$, and the map $c\mapsto D_c$ identifies the bounded cocycles,
-the coboundaries and the norm closure of the coboundaries with
-$\operatorname{aut}(A|D)$, $\operatorname{inn}(A|D)$ and its closure, because $G$
+the coboundaries, and the norm closure of the coboundaries with
+$\operatorname{aut}(A|D)$, $\operatorname{inn}(A|D)$, and its closure, because $G$
 is effective. Multiplication by circle cocycles identifies $Z^1(G;\mathbb{T})$
 with $\operatorname{Aut}^D(A)$ as Polish groups, carrying $B^1(G;\mathbb{T})$ onto
 $\operatorname{Inn}^D(A)$. This gives (1). The remaining comparisons combine this
@@ -393,7 +393,7 @@ dictionary with the relative comparison theorems for Cartan inclusions of
 [](#sec-relative-lengths-cartan-pairs) (the relative first dichotomy and the threshold above
 which relative and absolute lengths agree), the absolute comparison of derivation
 and automorphism lengths ({prf:ref}`thm-la-der-equality`), the comparison of
-coefficients ({prf:ref}`thm-la-gcl-coefficients`) and the zero–half
+coefficients ({prf:ref}`thm-la-gcl-coefficients`), and the zero–half
 equivalence ({prf:ref}`prop-la-gcl-zero-half`). The excluded values in (6)
 come from the same sources and from
 {prf:ref}`thm-la-dlc-successor-exclusion`. That all six quintuples in (4)
@@ -498,7 +498,7 @@ This is {prf:ref}`thm-dlc-five-small-value-realization-rigidity` with
 :::
 
 *Proof summary.* The derivation and automorphism lengths of these algebras,
-absolute and relative, are computed in {prf:ref}`prop-dlc-reflection-lengths`, {prf:ref}`prop-dlc-countable-reflection-lengths` and {prf:ref}`prop-dlc-five-small-value-realizations`. For the two reflection pairs the relative
+absolute and relative, are computed in {prf:ref}`prop-dlc-reflection-lengths`, {prf:ref}`prop-dlc-countable-reflection-lengths`, and {prf:ref}`prop-dlc-five-small-value-realizations`. For the two reflection pairs the relative
 derivation and pointwise relative automorphism lengths vanish, so the dictionary
 of {prf:ref}`thm-la-dlc-comparison`(1) gives $\rho=\tau=0$. The quintuple
 $(0,\tfrac12,1,\tfrac12,1)$ comes from the direct-sum formula of
@@ -1322,7 +1322,7 @@ only if it has continuous trace for every twist.
 These are the assertions
 {eq}`eq-dlc-five-geometric-absolute-automorphism-formula`,
 {eq}`eq-dlc-five-four-twist-independent-coordinates`,
-{eq}`eq-dlc-five-only-twist-sensitive-sheets` and
+{eq}`eq-dlc-five-only-twist-sensitive-sheets`, and
 {eq}`eq-dlc-five-continuous-trace-twist-independence` of
 {prf:ref}`cor-dlc-five-zero-derivation-twist-rigidity`, together with the
 statement there that $p_\Sigma=\tau$ outside the displayed sheet.
@@ -2748,7 +2748,7 @@ Let $G$ be a residually topologically principal locally compact Polish étale
 groupoid with compact unit space. For every twist $\Sigma\to G$, writing
 $\ell(C^*_{\mathrm r}(G;\Sigma),C(G^{(0)}))=(\rho,\tau,d,p,q)$, one has $\rho=d$
 and $\tau=p=q$; at or below the first level the dynamical length is
-$(0,0,0,0,0)$, $(0,\tfrac12,0,\tfrac12,\tfrac12)$ or $(1,1,1,1,1)$, and if $d>0$
+$(0,0,0,0,0)$, $(0,\tfrac12,0,\tfrac12,\tfrac12)$, or $(1,1,1,1,1)$, and if $d>0$
 all five coordinates agree. No exactness hypothesis is needed, and the dynamical
 length does not depend on the twist.
 :::
@@ -4112,7 +4112,7 @@ themselves or the ordinary and upper half-values.
 ## Further rigidity and invariance
 
 For the operator-algebraic statements in this section, let $G$ be effective,
-locally compact Polish and étale, with compact unit space. For a twist
+locally compact Polish, and étale, with compact unit space. For a twist
 $\Sigma\to G$, we write
 
 $$
@@ -4492,7 +4492,7 @@ The assertion about dynamical lengths is the minimal case of
 :::{prf:corollary} Both low pairs occur
 :label: cor-dlc-effective-low-pairs
 
-Let $G$, $\rho$ and $\tau$ be as in {prf:ref}`thm-dlc-effective-low-endpoint`. If $G$ is
+Let $G$, $\rho$, and $\tau$ be as in {prf:ref}`thm-dlc-effective-low-endpoint`. If $G$ is
 finite and principal, then $(\rho,\tau)=(0,0)$; if $G$ is minimal and its
 unit space is infinite, then $(\rho,\tau)=(0,\tfrac12)$. Thus both pairs in
 {eq}`eq-dlc-value-effective-low-candidates` occur.
@@ -5428,7 +5428,7 @@ hypotheses.
 :label: cor-dlc-five-morita-kakutani-invariance
 
 Let $G$ and $H$ be locally compact Polish ample groupoids. If they are Morita equivalent,
-Kakutani equivalent or weakly Kakutani equivalent, three conditions that coincide for them, then
+Kakutani equivalent, or weakly Kakutani equivalent, three conditions that coincide for them, then
 
 $$
 \bigl(\ell^1(G;\mathbb{R}),\ell^1(G;\mathbb{T})\bigr) =\bigl(\ell^1(H;
@@ -5466,7 +5466,7 @@ topologically principal.
 
 :::{prf:proof}
 For ample groupoids with $\sigma$-compact unit spaces, as here, Morita equivalence, Kakutani
-equivalence and weak Kakutani equivalence coincide. Hence there are full clopen subsets $U\subseteq
+equivalence, and weak Kakutani equivalence coincide. Hence there are full clopen subsets $U\subseteq
 G^{(0)}$ and $V\subseteq H^{(0)}$ such that $G|_U\cong H|_V$. Apply
 {prf:ref}`cor-dlc-five-full-open-cohomological-invariance` on both sides and
 {prf:ref}`thm-dlc-five-categorical-equivalence-invariance` to the isomorphism
@@ -5491,7 +5491,7 @@ associated Cartan pairs also on the exceptional sheet.
 :label: cor-la-dlc-morita-kakutani
 
 The conclusions of {prf:ref}`thm-la-dlc-categorical-invariance` hold for locally
-compact Polish ample groupoids that are Morita equivalent, Kakutani equivalent or
+compact Polish ample groupoids that are Morita equivalent, Kakutani equivalent, or
 weakly Kakutani equivalent.
 :::
 
@@ -6783,7 +6783,7 @@ exclusion above nor the open-source exclusion of {prf:ref}`thm-la-gcl-open-sourc
 % history
 
 The comparison rests on two older theories. The first is that of the derivations of a
-C*-algebra. Kadison, Lance and Ringrose showed in 1967 that the inner derivations are norm
+C*-algebra. Kadison, Lance, and Ringrose showed in 1967 that the inner derivations are norm
 closed if and only if the inner automorphisms are so (Theorem 5.3 of
 {cite}`KadisonLanceRingrose1967`). In the following year Sakai proved that every derivation of a
 simple unital C*-algebra is inner (Theorem, p. 205 of {cite}`Sakai1968`). Elliott
@@ -6795,7 +6795,7 @@ the closure of its inner automorphisms modulo the inner ones is not countably se
 to Somerset, who proved in 1993 that it is finite exactly when the inner derivations are closed
 (Corollary 4.6 of {cite}`Somerset1993`), and in 1994 the estimate for weakly central algebras
 used in {prf:ref}`prop-dlc-five-weak-central-first-band` (Theorem 4.1 and the remarks following
-it of {cite}`Somerset1994`). For the relations between weak centrality, the Dixmier property and
+it of {cite}`Somerset1994`). For the relations between weak centrality, the Dixmier property, and
 the centre-quotient property see Theorem 2.6 of {cite}`ArchboldRobertTikuisis2017` and Corollary
 3.9 of {cite}`ArchboldGogic2022`.
 
@@ -6803,12 +6803,12 @@ The second theory describes Cartan subalgebras by groupoids. Feldman and Moore d
 Neumann algebras in 1977 {cite:p}`FeldmanMoore1977II`, Kumjian for diagonals of C*-algebras in
 1986 {cite:p}`Kumjian1986`, and Renault for the Cartan subalgebras of C*-algebras in 2008
 (Theorems 5.2 and 5.9 of {cite}`Renault2008`); for the unique extension of pure states and the
-isotropy of the Weyl groupoid see Propositions 3.6, 5.11 and 6.1 of {cite}`Renault2008`. Muhly
+isotropy of the Weyl groupoid see Propositions 3.6, 5.11, and 6.1 of {cite}`Renault2008`. Muhly
 and Williams proved in 1990 that the C*-algebra of a principal groupoid has continuous trace if
 and only if the groupoid is proper {cite:p}`MuhlyWilliams1990`, and in 1992 treated twisted
 algebras (Theorems 4.2 and 4.3 of {cite}`MuhlyWilliams1992`). Full and reduced algebras are
 compared in Theorem 1 and Lemma 9 of {cite}`SimsWilliams2013`, by means of the amenability
-studied in Corollary 2.1.17, Definition 2.2.8 and Proposition 3.3.5 of
+studied in Corollary 2.1.17, Definition 2.2.8, and Proposition 3.3.5 of
 {cite}`AnantharamanDelarocheRenault2000`. Takeishi proved in 2014 that the algebra of a twist is
 nuclear if and only if the groupoid is amenable (Theorem 5.4 of {cite}`Takeishi2014`), and
 Armstrong proved in 2022 the uniqueness theorem for twisted groupoid C*-algebras and a criterion
@@ -6829,7 +6829,7 @@ call it essential principality (Theorem 3.4(ii) of {cite}`VanWykWilliams2024`). 
 relative lengths asked whether the equivalences of {prf:ref}`cor-la-dlc-outer-vanishing` hold
 without an exact reference twist (Problem 7.18 of {cite}`LupiniNormalizer2026`), and the
 corollary answers this. The preprint on groupoids left open whether two exceptional pairs of
-lengths occur (Question 3.44, Remark 4.7 and Problem 4.8 of {cite}`LupiniGroupoidLength2026`):
+lengths occur (Question 3.44, Remark 4.7, and Problem 4.8 of {cite}`LupiniGroupoidLength2026`):
 one occurs ({prf:ref}`thm-la-dlc-exceptional-pair`), the other does not
 ({prf:ref}`cor-la-dlc-no-lower-pair`). The common values above the first level are realised in a
 further preprint of LogicArtificialis (Theorem 1.4(i), (iii), and Corollaries 8.19 and 9.15 of
@@ -6845,20 +6845,20 @@ Theorems 1.1 and 6.1, and Theorem 21 of {cite}`LupiniCorrigendum2026`). The regu
 Urysohn lemma of Ben Yaacov (Definitions 0.1 and 1.2, and Theorem 1.6, p. 6 of
 {cite}`BenYaacov2013`), and the extension of functions on Dugundji's theorem of 1951 (Theorem
 5.1, p. 360, and paragraph 4.3, pp. 358–359 of {cite}`Dugundji1951`). The arguments on
-$c_0$-saturated spaces use results of Lotz, Peck and Porta (Main Theorem 11, pp. 237–238 of
+$c_0$-saturated spaces use results of Lotz, Peck, and Porta (Main Theorem 11, pp. 237–238 of
 {cite}`LotzPeckPorta1979`) and of Banakh (Lemma 1.10, p. 65 of {cite}`Banakh2000`). For Borel
 injections see Theorem 15.1 and Corollary 15.2, p. 89 of {cite}`Kechris1995`.
 
 The conditions of {prf:ref}`cor-dlc-five-sources-residual-collapse` come from several sources.
-Guentner, Willett and Yu introduced the dynamic asymptotic dimension in 2017
-{cite:p}`GuentnerWillettYu2017`, and Wang, Wang, Zhang and Zhou studied its growth, for coarse
+Guentner, Willett, and Yu introduced the dynamic asymptotic dimension in 2017
+{cite:p}`GuentnerWillettYu2017`, and Wang, Wang, Zhang, and Zhou studied its growth, for coarse
 groupoids also in a subexponential form (Definition 4.6, Theorems 6.3 and 6.4, and Corollary
 4.21 of {cite}`WangWangZhangZhou2026`). Topological weak amenability is as in a preprint of
 Pacheco (Definition 5.5 and Proposition 5.10 of {cite}`Pacheco2025`), and the coarse length
 functions are those of a preprint of Austad and Bönicke (Definitions 2.2 and 2.4, and Theorem
 3.5 of {cite}`AustadBonicke2026`). For exactness of groupoids the text follows
-Anantharaman-Delaroche (Definitions 1.25, 1.29, 6.1 and 8.3, Propositions 6.8, 6.12 and 9.2, and
-Lemma 6.15 of {cite}`AnantharamanDelaroche2026`) and LaLonde (Theorems 3.6(ii), 4.14, 5.4 and
+Anantharaman-Delaroche (Definitions 1.25, 1.29, 6.1, and 8.3, Propositions 6.8, 6.12, and 9.2, and
+Lemma 6.15 of {cite}`AnantharamanDelaroche2026`) and LaLonde (Theorems 3.6(ii), 4.14, 5.4, and
 5.5, and Corollary 4.15 of {cite}`LaLonde2019`), who also proved that equivalence of groupoids
 preserves it (Theorem 4.9 of {cite}`LaLonde2016`). The primitive ideal spaces are computed by
 the theory of Kwaśniewski and Meyer (Definition 5.3 and Corollary 5.10 of
@@ -6871,7 +6871,7 @@ and only if it is periodic (Theorem A of {cite}`Kocsard2013`). Petković's prepr
 extends this to finitely generated groups (Theorem A of {cite}`Petkovic2026`), for the topology
 of Remark 2.2 and Definition 2.3 of {cite}`Petkovic2026`. The finiteness of groupoids with
 property (T) in {prf:ref}`cor-dlc-five-property-t-zero-rigidity` is a theorem of Dell'Aiera and
-Willett (Theorem 6.1 of {cite}`DellAieraWillett2022`). Farsi, Kumjian, Pask and Sims showed in
+Willett (Theorem 6.1 of {cite}`DellAieraWillett2022`). Farsi, Kumjian, Pask, and Sims showed in
 2019 that several notions of equivalence coincide for ample groupoids (Theorem 3.12 of
 {cite}`FarsiKumjianPaskSims2019`). The Morita invariance of sheaf and Čech cohomology is in
 Proposition 8.1 of {cite}`Tu2006`. Quasi-bases and the index of a conditional expectation of

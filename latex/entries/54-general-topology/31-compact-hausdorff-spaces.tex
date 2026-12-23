@@ -11,7 +11,7 @@ this holds in all $R_1$ spaces, with inseparable points in place of equal points
 
 Compact sets are those of Definition~\ref{def:compact-space}; no separation axiom is part of the
 definition. Hausdorff and $R_1$ spaces are in Section~\ref{sec:hausdorff-spaces}, regular spaces
-in Section~\ref{sec:regular-spaces} and normal spaces in Section~\ref{sec:normal-spaces}.
+in Section~\ref{sec:regular-spaces}, and normal spaces in Section~\ref{sec:normal-spaces}.
 
 \begin{proposition}[Compact sets in $R_1$ spaces]\label{prop:compact-sets-r1}
 \uses{def:compact-space, def:hausdorff-space, def:specialisation, def:separated-by-neighbourhoods, def:interior-closure}
@@ -143,13 +143,13 @@ By Urysohn's lemma, a compact Hausdorff space is therefore a Tychonoff space
 \source{\cite[Chapter~I, \S9, no.~4, Corollary~2 to Theorem~2]{Bourbaki1989};
   \cite[Theorems~3.1.12 and~3.1.13]{Engelking1989};
   \cite[Chapter~I, \S9, no.~4, Corollary~3 to Theorem~2]{Bourbaki1989}}
-Let $X$ be a compact space, $Y$ a Hausdorff space and $f\colon X\to Y$ a continuous map.
+Let $X$ be a compact space, $Y$ a Hausdorff space, and $f\colon X\to Y$ a continuous map.
 \begin{enumerate}
 \item The map $f$ is closed, and $f^{-1}(B)$ is compact for every compact set $B\subseteq Y$.
 \item If $f$ is injective, it is a closed embedding; if $f$ is surjective, it is a quotient map; if
   $f$ is bijective, it is a homeomorphism.
 \item A Hausdorff topology on the set $X$ that is coarser than the topology of $X$ is equal to it.
-\item Let $Z$ be a topological space, $A\subseteq Z$ a set with compact closure and
+\item Let $Z$ be a topological space, $A\subseteq Z$ a set with compact closure, and
   $g\colon Z\to Y$ a map that is continuous on $\overline{A}$. Then
   $g(\overline{A})=\overline{g(A)}$.
 \end{enumerate}
@@ -162,7 +162,7 @@ and therefore closed (Theorem~\ref{thm:compact-sets-hausdorff}). A compact set $
 closed, so $f^{-1}(B)$ is a closed subset of the compact space $X$.
 
 (2) By (1) the map $f$ is continuous and closed, and the assertions are in
-Propositions~\ref{prop:open-closed-embeddings}, \ref{prop:quotient-criteria}
+Propositions~\ref{prop:open-closed-embeddings}, \ref{prop:quotient-criteria},
 and~\ref{prop:homeomorphism-criteria}.
 
 (3) The identity map from $X$ to the set $X$ with the coarser topology is continuous and bijective
@@ -177,7 +177,7 @@ contains $g(A)$, so it contains $\overline{g(A)}$.
 
 \begin{proposition}[Decomposition of compact sets]\label{prop:compact-decomposition}
 \uses{def:compact-space, def:hausdorff-space}
-Let $X$ be an $R_1$ space, $K\subseteq X$ a compact set and $U_1,\dots,U_n$ open subsets of $X$ with
+Let $X$ be an $R_1$ space, $K\subseteq X$ a compact set, and $U_1,\dots,U_n$ open subsets of $X$ with
 $K\subseteq U_1\cup\dots\cup U_n$. Then there are compact sets $K_1,\dots,K_n$ with
 $K_i\subseteq U_i$ for every $i$ and $K=K_1\cup\dots\cup K_n$.
 \end{proposition}
@@ -195,7 +195,7 @@ compact, $K_1\subseteq U_1$ and $K_2\subseteq U_2$, and $K_1\cup K_2=K\setminus(
 
 \begin{proposition}[Maps injective near a compact set]\label{prop:injective-near-compact}
 \uses{def:compact-space, def:hausdorff-space, def:continuous-map, def:neighbourhood}
-Let $X$ be a topological space, $Y$ a Hausdorff space, $K\subseteq X$ a compact set and
+Let $X$ be a topological space, $Y$ a Hausdorff space, $K\subseteq X$ a compact set, and
 $f\colon X\to Y$ a map that is continuous at every point of $K$. If $f$ is injective on $K$, and
 every point of $K$ has a neighbourhood on which $f$ is injective, then $f$ is injective on some
 neighbourhood of $K$.
@@ -247,14 +247,14 @@ bijective \cite{Alexandroff1927}. The paper relates these maps to decompositions
 closed sets, and also shows that the first assertion fails for spaces that are not Hausdorff.
 
 The text follows Bourbaki \cite[Chapter~I, \S9]{Bourbaki1989}, Engelking
-\cite[Section~3.1]{Engelking1989} and Kelley \cite[Chapter~5]{Kelley1975}. In the first two, compact
+\cite[Section~3.1]{Engelking1989}, and Kelley \cite[Chapter~5]{Kelley1975}. In the first two, compact
 spaces are Hausdorff spaces by definition. The extension of these results to $R_1$ spaces replaces
 equal points by inseparable ones; for the axiom $R_1$ see Section~\ref{sec:hausdorff-spaces}.
 
 % formalisation-note
 
 The statements on $R_1$ spaces are as in Mathlib. The statements are formalised in Mathlib, in the files \texttt{Topology/Separation/Basic.lean},
-\texttt{Topology/Separation/Hausdorff.lean} and \texttt{Topology/Separation/Regular.lean}, by
+\texttt{Topology/Separation/Hausdorff.lean}, and \texttt{Topology/Separation/Regular.lean}, by
 Johannes Hölzl and Mario Carneiro, \texttt{Topology/DenseEmbedding.lean}, by Johannes Hölzl, Mario
-Carneiro and Patrick Massot, and \texttt{Topology/Homeomorph/Lemmas.lean}, by Johannes Hölzl,
-Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton.
+Carneiro, and Patrick Massot, and \texttt{Topology/Homeomorph/Lemmas.lean}, by Johannes Hölzl,
+Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, and Reid Barton.

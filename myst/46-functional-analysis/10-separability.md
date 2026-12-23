@@ -55,7 +55,7 @@ bounded set it defines the weak\* topology.
 :label: thm-banach-mazur-universal
 
 Every separable Banach space $X$ is isometrically isomorphic to a closed
-subspace of $C(2^{\mathbb{N}})$, of $C[0,1]$ and of $\ell^\infty$. The *Banach–Mazur theorem* is the embedding into $C[0,1]$.
+subspace of $C(2^{\mathbb{N}})$, of $C[0,1]$, and of $\ell^\infty$. The *Banach–Mazur theorem* is the embedding into $C[0,1]$.
 :::
 
 :::{prf:proof}

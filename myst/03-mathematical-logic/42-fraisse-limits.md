@@ -10,7 +10,7 @@ finitely generated structures that embed in it ({prf:ref}`def-age`). Fraïssé's
 ({prf:ref}`thm-fraisse-theorem`) characterises, for an arbitrary first-order language, the
 classes $\mathcal{K}$ that are ages of countable ultrahomogeneous structures
 ({prf:ref}`def-ultrahomogeneous-structure`), namely the nonempty classes of countable finitely
-generated structures with the hereditary property, the joint embedding property and the
+generated structures with the hereditary property, the joint embedding property, and the
 amalgamation property that have only countably many isomorphism types
 ({prf:ref}`def-amalgamation-class`). The theorem also says that the structure is determined by
 $\mathcal{K}$ up to isomorphism; it is the Fraïssé limit of $\mathcal{K}$. If the language has
@@ -23,7 +23,7 @@ The entry has four parts. The first treats direct limits of systems of embedding
 two structures, the property that such isomorphisms can be extended by one point, and the method
 of back and forth in its general form ({prf:ref}`def-partial-equivalence-structures` and
 {prf:ref}`def-extension-pair`, {prf:ref}`prop-partial-equivalence-basic` and
-{prf:ref}`prop-extension-pair-equivalent` and {prf:ref}`thm-back-and-forth-structures`). The
+{prf:ref}`prop-extension-pair-equivalent`, and {prf:ref}`thm-back-and-forth-structures`). The
 third contains the basic properties of ages ({prf:ref}`prop-age-properties`) and the
 characterisation of the ages of countable structures ({prf:ref}`thm-countable-age`), with
 {prf:ref}`ex-joint-embedding-independent` on the joint embedding property. The last part
@@ -33,7 +33,7 @@ necessary ({prf:ref}`thm-fraisse-necessity`) and that the limit is unique
 ({prf:ref}`thm-fraisse-uniqueness`), and then proves the theorem itself. The finite sets and the
 finite linear orders are examples ({prf:ref}`prop-fraisse-finite-sets` and
 {prf:ref}`thm-fraisse-linear-orders`); {prf:ref}`rem-fraisse-history` is on further examples,
-the countability hypotheses and the terminology.
+the countability hypotheses, and the terminology.
 
 In this entry, $L$ is a first-order language and structures are $L$-structures, which
 may be empty. For a subset $A$ of a structure $M$, $\langle A\rangle$ is the
@@ -56,7 +56,7 @@ $g_n\colon G_n\to G_{n+1}$, for $n\in\mathbb{N}$, determines a directed system o
 $\mathbb{N}$, with $f_{mn}=g_{n-1}\circ\dots\circ g_m$ for $m\le n$.
 
 On the set of pairs $(i,a)$ with $i\in I$ and $a\in G_i$, let $(i,a)\sim(j,b)$ if
-there is $k\in I$ with $i\le k$, $j\le k$ and $f_{ik}(a)=f_{jk}(b)$. This is an
+there is $k\in I$ with $i\le k$, $j\le k$, and $f_{ik}(a)=f_{jk}(b)$. This is an
 equivalence relation. The *direct limit* $G=\varinjlim G_i$ is the set of
 equivalence classes $[i,a]$ with the following structure. Any finite number of
 elements of $G$ can be written as $[k,b_1],\dots,[k,b_n]$ with the same $k$. For
@@ -74,7 +74,7 @@ see also {prf:ref}`prop-direct-limit-basic`(1). Elsewhere the maps $f_{ij}$ may 
 :label: prop-direct-limit-basic
 
 Let $(G_i,f_{ij})$ be a directed system of embeddings over a nonempty directed
-preordered set $I$, let $G$ be its direct limit and $f_i\colon G_i\to G$ the
+preordered set $I$, let $G$ be its direct limit, and $f_i\colon G_i\to G$ the
 canonical maps.
 
 1. The relation $\sim$ is an equivalence relation, and $[i,a]=[j,b]$ if and only
@@ -250,7 +250,7 @@ $m\in\operatorname{dom}q$.
 Let $M$ and $N$ be structures.
 
 1. The pair $(M,N)$ is an extension pair if and only if for every finitely generated
-   substructure $S$ of $M$, every embedding $f\colon S\to N$ and every $m\in M$ there is an
+   substructure $S$ of $M$, every embedding $f\colon S\to N$, and every $m\in M$ there is an
    embedding $g\colon\langle S\cup\{m\}\rangle\to N$ that extends $f$.
 1. The pair $(M,N)$ is an extension pair if and only if for every finitely
    generated partial equivalence $p$ from $N$ to $M$ and every $m\in M$ there is a
@@ -259,7 +259,7 @@ Let $M$ and $N$ be structures.
 :::
 
 :::{prf:proof}
-(1) Let $(M,N)$ be an extension pair, and let $S$, $f$ and $m$ be given. The
+(1) Let $(M,N)$ be an extension pair, and let $S$, $f$, and $m$ be given. The
 embedding $f$ is a finitely generated partial equivalence. Let $q$ be a partial
 equivalence that extends $f$ with $m\in\operatorname{dom}q$. The substructure
 $\operatorname{dom}q$ contains $S\cup\{m\}$, hence $\langle S\cup\{m\}\rangle$, and
@@ -338,7 +338,7 @@ Let $\mathcal{K}$ be a class of structures.
    with $f'\circ f=g'\circ g$.
 1. $\mathcal{K}$ is a *Fraïssé class*, or an *amalgamation class*, if it
    is nonempty, consists of finitely generated structures, has countably many
-   isomorphism types, and has the hereditary property, the joint embedding property
+   isomorphism types, and has the hereditary property, the joint embedding property,
    and the amalgamation property.
 
 A class of finitely generated structures with the hereditary property contains with a
@@ -365,7 +365,7 @@ Let $M$ be a structure.
 :::{prf:proof}
 Compositions of embeddings are embeddings
 ({prf:ref}`prop-structure-homomorphisms-basic`(1)). This gives (2), the
-hereditary property of the age and the last statement of (1), since a structure
+hereditary property of the age, and the last statement of (1), since a structure
 isomorphic to a finitely generated structure is finitely generated
 ({prf:ref}`prop-finitely-generated-structures`(2)).
 
@@ -433,7 +433,7 @@ structure is a set together with a truth value for $P$, and the embeddings are t
 injective maps between structures with the same truth value. Let $\mathcal{K}$ be the
 class of all finite structures. It has the hereditary property. It has the
 amalgamation property: if $f\colon A\to B$ and $g\colon A\to C$ are embeddings, then
-$A$, $B$ and $C$ have the same truth value. Let $D$ be the quotient of the disjoint
+$A$, $B$, and $C$ have the same truth value. Let $D$ be the quotient of the disjoint
 union of $B$ and $C$ in which $f(a)$ is identified with $g(a)$ for every $a\in A$,
 with this truth value. The maps $B\to D$ and $C\to D$ are injective, because $f$ and
 $g$ are, and they agree on $A$. But a structure in which $P$ is true and one in which
@@ -464,7 +464,7 @@ structure whose age is $\mathcal{K}$.
 
 Let $M$ be a structure.
 
-1. Let $M$ be ultrahomogeneous, let $S$ be a finitely generated structure and let
+1. Let $M$ be ultrahomogeneous, let $S$ be a finitely generated structure, and let
    $g\colon S\to T$ be an embedding in a structure $T$ that embeds in $M$. For every
    embedding $f\colon S\to M$ there is an embedding $f'\colon T\to M$ with
    $f'\circ g=f$.
@@ -480,7 +480,7 @@ $f\circ h^{-1}\colon h(S)\to M$ extends to an automorphism $\alpha$ of $M$. The
 embedding $f'=\alpha\circ t$ satisfies $f'\circ g=\alpha\circ h=f$.
 
 (2) Let $M$ be ultrahomogeneous, let $S$ be a finitely generated substructure of $M$,
-$f\colon S\to M$ an embedding and $m\in M$. An automorphism of $M$ that extends $f$
+$f\colon S\to M$ an embedding, and $m\in M$. An automorphism of $M$ that extends $f$
 restricts to an embedding of $\langle S\cup\{m\}\rangle$ in $M$ that extends $f$. So
 $(M,M)$ is an extension pair by {prf:ref}`prop-extension-pair-equivalent`(1).
 Conversely, if $(M,M)$ is an extension pair, then
@@ -498,7 +498,7 @@ Let $M$ be an ultrahomogeneous structure.
 :::
 
 :::{prf:proof}
-(1) Let $A$, $B$ and $C$ belong to the age of $M$, and let $f\colon A\to B$ and
+(1) Let $A$, $B$, and $C$ belong to the age of $M$, and let $f\colon A\to B$ and
 $g\colon A\to C$ be embeddings. Let $f'\colon B\to M$ be an embedding. The structure
 $C$ embeds in $M$, so {prf:ref}`prop-ultrahomogeneous-extension`(1), for the
 embeddings $g\colon A\to C$ and $f'\circ f\colon A\to M$, gives an embedding
@@ -525,7 +525,7 @@ of $\mathcal{K}$.
 
 :::{prf:proof}
 (1) Let $S$ be a finitely generated substructure of $M$, $f\colon S\to N$ an
-embedding and $m\in M$. The substructure $T=\langle S\cup\{m\}\rangle$ of $M$ is
+embedding, and $m\in M$. The substructure $T=\langle S\cup\{m\}\rangle$ of $M$ is
 finitely generated, so it belongs to the age $\mathcal{K}$ of $M$, which is also the
 age of $N$. Hence $T$ embeds in $N$. By
 {prf:ref}`prop-ultrahomogeneous-extension`(1), for the ultrahomogeneous
@@ -617,14 +617,14 @@ Step 4: ultrahomogeneity. The structure $D$ is countable, hence countably genera
 By {prf:ref}`prop-ultrahomogeneous-extension`(2)
 and {prf:ref}`prop-extension-pair-equivalent`(1) it suffices to prove the following. Let
 $S$ be a finitely generated substructure of $D$, $h\colon S\to D$ an embedding,
-$m\in D$ and $T=\langle S\cup\{m\}\rangle$; then $h$ extends to an embedding
+$m\in D$, and $T=\langle S\cup\{m\}\rangle$; then $h$ extends to an embedding
 $T\to D$. The substructure $h(S)$ of $D$ is finitely generated, so by
 {prf:ref}`prop-direct-limit-basic`(3) it is contained in $h_k(D_k)$ for some
 $k$. Hence $h=h_k\circ h'$ for an embedding $h'\colon S\to D_k$. The structures $S$
 and $T$ are finitely generated substructures of $D$, so they belong to $\mathcal{K}$,
 and there are $A,B\in\mathcal{K}_0$ and isomorphisms $\alpha\colon A\to S$ and
 $\beta\colon B\to T$. Let $\iota\colon S\to T$ be the inclusion,
-$e=\beta^{-1}\circ\iota\circ\alpha\colon A\to B$ and
+$e=\beta^{-1}\circ\iota\circ\alpha\colon A\to B$, and
 $f=h'\circ\alpha\colon A\to D_k$. The quadruple $(A,e,B,f)$ is a task for $D_k$, so
 it is $\tau_{k,j}$ for some $j$. Let $n=\pi(k,j)$ and let $v'\colon B\to D_{n+1}$ be
 as in property (2). The map $h^*=h_{n+1}\circ v'\circ\beta^{-1}\colon T\to D$ is an
@@ -645,7 +645,7 @@ sets is a Fraïssé class, and every countably infinite set is a Fraïssé limit
 
 :::{prf:proof}
 Every subset of a set is a substructure, so the finitely generated structures are the
-finite sets, the embeddings are the injective maps and the isomorphisms are the
+finite sets, the embeddings are the injective maps, and the isomorphisms are the
 bijections. Let $M$ be a countably infinite set. Every finite set embeds in $M$, so
 the age of $M$ is the class of finite sets. Let $S\subseteq M$ be finite and
 $f\colon S\to M$ injective. The sets $M\setminus S$ and $M\setminus f(S)$ are both
@@ -676,7 +676,7 @@ $\langle S\cup\{m\}\rangle=S\cup\{m\}$
 and {prf:ref}`prop-finitely-generated-structures`(3)). The embeddings between linearly
 ordered sets are the strictly increasing maps.
 
-(1) Let $S\subseteq P$ be finite, $f\colon S\to Q$ strictly increasing and $p\in P$. By
+(1) Let $S\subseteq P$ be finite, $f\colon S\to Q$ strictly increasing, and $p\in P$. By
 {prf:ref}`lem-one-point-extension-orders`, $f$ extends to a strictly increasing map
 $S\cup\{p\}\to Q$. So $(P,Q)$ is an extension pair by
 {prf:ref}`prop-extension-pair-equivalent`(1).
@@ -694,7 +694,7 @@ is a Fraïssé limit of this class, which is a Fraïssé class by
 {prf:ref}`thm-fraisse-necessity`(2).
 :::
 
-:::{prf:remark} Examples, countability and terminology
+:::{prf:remark} Examples, countability, and terminology
 :label: rem-fraisse-history
 
 {prf:ref}`thm-fraisse-linear-orders`(3) and the uniqueness of Fraïssé limits
@@ -771,7 +771,7 @@ extensions are absorbed is close to the one of Kubiś (Corollary 3.8 of {cite}`K
 The statements of this entry are formalised in Mathlib, in the files
 `Mathlib/ModelTheory/DirectLimit.lean` and
 `Mathlib/ModelTheory/Fraisse.lean`, by Aaron Anderson and Gabin Kolly,
-`Mathlib/ModelTheory/PartialEquiv.lean`, by Aaron Anderson, Gabin Kolly and
+`Mathlib/ModelTheory/PartialEquiv.lean`, by Aaron Anderson, Gabin Kolly, and
 David Wärn, and, for linear orders, `Mathlib/ModelTheory/Order.lean`, by Aaron
 Anderson. The exceptions are the existence of the limit in
 {prf:ref}`thm-fraisse-theorem` and {prf:ref}`ex-joint-embedding-independent`,

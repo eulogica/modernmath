@@ -11,7 +11,7 @@ understood.
 :::{figure} ../../figures/benchmarks.svg
 :name: fig-benchmarks
 :figclass: enc-figure
-:alt: The benchmark equivalence relations from id(1) to the universal orbit equivalence relation, with an arrow from each relation to the relations strictly above it: the identity relations, E0, then three branches, E-infinity, =+ and isomorphism of countable graphs; E-l1, E-lp and E-lq; and E1
+:alt: The benchmark equivalence relations from id(1) to the universal orbit equivalence relation, with an arrow from each relation to the relations strictly above it: the identity relations, E0, then three branches, E-infinity, =+, and isomorphism of countable graphs; E-l1, E-lp, and E-lq; and E1
 :width: 100%
 
 The benchmark equivalence relations of {prf:ref}`thm-benchmark-reductions`. An arrow runs from a relation to a relation strictly above it in $\leq_B$; reductions obtained by composing arrows are not drawn. All the relations drawn are Borel except $\cong_{\mathrm{graphs}}$ and $E_{\mathrm{orb}}$. {prf:ref}`prop-benchmark-nonreductions` shows that $E_1$ is not below $E_{\mathrm{orb}}$, and that $E_{\ell^p}$ is not below $\cong_{\mathrm{graphs}}$.
@@ -68,7 +68,7 @@ $E_{\ell^1}$ is not below $\cong_{\mathrm{graphs}}$
    other relation of {prf:ref}`thm-benchmark-reductions`. It is not Borel
    reducible to any countable Borel equivalence relation.
 1. For $1\leq p<\infty$, $E_{\ell^p}$ is not Borel reducible to
-   ${=^+}$, to $E_\infty$ or to $\cong_{\mathrm{graphs}}$.
+   ${=^+}$, to $E_\infty$, or to $\cong_{\mathrm{graphs}}$.
 1. $E_\infty$ is not Borel reducible to $E_1$.
 :::
 
@@ -87,7 +87,7 @@ since a countable Borel equivalence relation that is hypersmooth is hyperfinite;
 Many more benchmarks are known, among them the relation $E_{\ell^\infty}$,
 to which every $K_\sigma$ equivalence relation is Borel reducible
 ({prf:ref}`thm-rosendal`), the relation
-$E_{c_0}$, the countable power $E_0^{\mathbb{N}}$ and the measure equivalence
+$E_{c_0}$, the countable power $E_0^{\mathbb{N}}$, and the measure equivalence
 relation $\equiv_m$ ({prf:ref}`prop-pi03-reductions`), and isometry of Polish metric spaces, which is
 Borel bireducible with $E_{\mathrm{orb}}$
 ({prf:ref}`thm-clemens-gao-kechris`). Among countable Borel equivalence relations
@@ -103,7 +103,7 @@ Isomorphism of torsion-free abelian groups of rank one is Borel bireducible with
 $E_0$ ({prf:ref}`thm-baer-rank-one`), and isomorphism of finitely generated
 groups ({prf:ref}`thm-thomas-velickovic`), topological conjugacy of subshifts
 of $k^{\mathbb{Z}}$ ({prf:ref}`thm-subshift-dichotomy`), conformal equivalence of
-Riemann surfaces ({prf:ref}`thm-riemann-universal`) and arithmetical
+Riemann surfaces ({prf:ref}`thm-riemann-universal`), and arithmetical
 equivalence ({prf:ref}`thm-computability-universal`) are Borel bireducible with
 $E_\infty$. Between them lie the isomorphism relations of torsion-free abelian
 groups of finite rank, which form a strictly increasing sequence
@@ -111,7 +111,7 @@ groups of finite rank, which form a strictly increasing sequence
 groups is Borel complete ({prf:ref}`thm-paolini-shelah`), as is isomorphism of
 AF algebras ({prf:ref}`thm-af-borel-complete`). Isomorphism of separable
 C*-algebras ({prf:ref}`thm-sabok`), homeomorphism of compact metrizable
-spaces ({prf:ref}`thm-zielinski-compact-homeomorphism`) and linear isometry of separable Banach
+spaces ({prf:ref}`thm-zielinski-compact-homeomorphism`), and linear isometry of separable Banach
 spaces ({prf:ref}`thm-melleray-isometry`) are Borel bireducible with
 $E_{\mathrm{orb}}$, while conjugacy of ergodic measure-preserving
 transformations is not Borel ({prf:ref}`thm-conjugacy-not-borel`).
@@ -121,13 +121,13 @@ transformations is not Borel ({prf:ref}`thm-conjugacy-not-borel`).
 
 The first benchmarks came from two dichotomies. Silver proved in 1980 that a coanalytic
 equivalence relation has either countably many classes or at least as many as
-$\mathrm{id}(2^{\mathbb{N}})$ {cite:p}`Silver1980`, and Harrington, Kechris and Louveau proved
+$\mathrm{id}(2^{\mathbb{N}})$ {cite:p}`Silver1980`, and Harrington, Kechris, and Louveau proved
 in 1990 that $E_0$ is reducible to every Borel equivalence relation that is not smooth
 {cite:p}`HKL1990`. In the meantime Friedman and Stanley had introduced the jump and compared
 classes of countable structures, among which isomorphism of countable graphs is the most
 complicated {cite:p}`FriedmanStanley1989`. The universal countable relation $E_\infty$ and the
 theorem that a countable hypersmooth relation is hyperfinite, used in
-{prf:ref}`prop-benchmark-nonreductions`, are from the paper of Dougherty, Jackson and Kechris of
+{prf:ref}`prop-benchmark-nonreductions`, are from the paper of Dougherty, Jackson, and Kechris of
 1994 {cite:p}`DJK1994`. The relation $E_{\mathrm{orb}}$ is due to Becker and Kechris
 {cite:p}`BeckerKechris1996`.
 

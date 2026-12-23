@@ -17,11 +17,11 @@ The *quantifier rank* $\mathrm{qr}(\varphi)$ of an $L_{\omega_1\omega}$
 formula is $0$ for atomic formulas, unchanged by negation, the supremum of the
 ranks of the members for countable conjunctions and disjunctions, and increased
 by $1$ by a quantifier. For
-$M,N\in\mathrm{Mod}(L)$, tuples $a,b$ of the same length and $\alpha<\omega_1$,
+$M,N\in\mathrm{Mod}(L)$, tuples $a,b$ of the same length, and $\alpha<\omega_1$,
 $(M,a)\equiv_\alpha(N,b)$ if $M\models\varphi[a]\iff N\models\varphi[b]$ for every
 formula $\varphi$ with $\mathrm{qr}(\varphi)\leq\alpha$; $M\equiv_\alpha N$ is the
 case of empty tuples, and $(M,a)\equiv_\infty(N,b)$ means
-$(M,a)\equiv_\alpha(N,b)$ for all $\alpha<\omega_1$. For each $M$, $a$ and $\alpha$
+$(M,a)\equiv_\alpha(N,b)$ for all $\alpha<\omega_1$. For each $M$, $a$, and $\alpha$
 there is a *canonical Scott formula* $\varphi^{M,a}_\alpha$ of rank $\alpha$
 such that $(M,a)\equiv_\alpha(N,b)$ if and only if $N\models\varphi^{M,a}_\alpha[b]$.
 :::
@@ -177,7 +177,7 @@ Borel equivalence relations that admit classification by countable structures
 
 Potential Borel classes appear in a paper of Louveau of 1994, which gives an elementary proof of
 a theorem of Harrington: for every Borel class there is a Borel equivalence relation that is not
-Borel reducible to one in that class {cite:p}`Louveau1994`. Hjorth, Kechris and Louveau
+Borel reducible to one in that class {cite:p}`Louveau1994`. Hjorth, Kechris, and Louveau
 determined the potential classes of the Borel orbit equivalence relations of closed subgroups of
 $S_\infty$ in 1998, together with the invariants that classify them {cite:p}`HKL1998`.
 {prf:ref}`thm-hkl-potential` gives the lowest cases. The case of $\boldsymbol{\Sigma}^0_2$ was

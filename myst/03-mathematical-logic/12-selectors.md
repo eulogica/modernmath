@@ -1,5 +1,5 @@
 (sec-selectors)=
-# Selectors, transversals and smoothness
+# Selectors, transversals, and smoothness
 
 A smooth equivalence relation is one whose classes can be told apart by countably many Borel
 sets. A stronger property is to have a Borel selector, which picks a point in each class in a
@@ -190,7 +190,7 @@ for the ideals, which {prf:ref}`def-idealistic` does not.
 
 {prf:ref}`thm-dense-orbit-e0` is due to Becker and Kechris (Theorem 3.4.5 of
 {cite}`BeckerKechris1996`). The equivalences with universally measurable maps, with measurable
-selectors and with ergodic measures in {prf:ref}`thm-smooth-characterisations` and
-{prf:ref}`thm-e0-characterisations` were stated by Harrington, Kechris and Louveau together with
-their dichotomy (Section 1 of {cite}`HKL1990`). The text follows Sections 3.4, 5.4, 6.2 and 6.4
+selectors, and with ergodic measures in {prf:ref}`thm-smooth-characterisations` and
+{prf:ref}`thm-e0-characterisations` were stated by Harrington, Kechris, and Louveau together with
+their dichotomy (Section 1 of {cite}`HKL1990`). The text follows Sections 3.4, 5.4, 6.2, and 6.4
 of Gao's book {cite:p}`Gao2009`.

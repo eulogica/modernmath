@@ -4,8 +4,8 @@
 An ideal on a countably infinite set is a family of subsets that contains the finite sets and is
 closed under subsets and finite unions. Identified with the set of characteristic functions of
 its members, it is a subset of a Cantor space, and so it has a place in the Borel hierarchy. The
-ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$ are
-complete for the classes $\boldsymbol{\Sigma}^0_2$, $\boldsymbol{\Pi}^0_3$ and
+ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$, and $\mathrm{Fin}\otimes\mathrm{Fin}$ are
+complete for the classes $\boldsymbol{\Sigma}^0_2$, $\boldsymbol{\Pi}^0_3$, and
 $\boldsymbol{\Sigma}^0_4$ ({prf:ref}`ex-complete-sets` and {prf:ref}`prop-fin-fin-complete`).
 Lower semicontinuous submeasures describe two large classes of ideals: by Mazur's theorem the
 $\boldsymbol{\Sigma}^0_2$ ideals are the ideals $\mathrm{Fin}(\varphi)$
@@ -25,12 +25,12 @@ Jalali-Naini–Talagrand theorem on meagre hereditary families
 
 This entry contains:
 
-- [](#sec-ideals-borel-classes): ideals, P-ideals and tall ideals, the ideals
-  $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$ and their
+- [](#sec-ideals-borel-classes): ideals, P-ideals, and tall ideals, the ideals
+  $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$, and $\mathrm{Fin}\otimes\mathrm{Fin}$ and their
   Borel classes, and ideals that are the intersection of a $\boldsymbol{\Sigma}^0_2$ set and a
   $\boldsymbol{\Pi}^0_2$ set;
 - [](#sec-ideals-submeasures): lower semicontinuous submeasures, Mazur's theorem and
-  Solecki's theorem, the $\boldsymbol{\Sigma}^0_2$ P-ideals and the density-zero ideal;
+  Solecki's theorem, the $\boldsymbol{\Sigma}^0_2$ P-ideals, and the density-zero ideal;
 - [](#sec-ideals-finite-cells): P$^+$-ideals, finite-cell schemes, the
   Jalali-Naini–Talagrand theorem, and partitions into finite cells of meagre hereditary families.
 
@@ -54,15 +54,15 @@ $A\in\mathcal{I}$ with $A_n\subseteq^*A$ for every $n$. It is *tall*
 if every infinite subset of $M$ has an infinite subset that belongs to $\mathcal{I}$.
 
 Identifying each subset of $M$ with its characteristic function identifies $\mathcal{P}(M)$
-with the space $2^M$, the product of the discrete topologies, which is compact, metrizable
+with the space $2^M$, the product of the discrete topologies, which is compact, metrizable,
 and zero-dimensional. With this topology a family of subsets of $M$ is open, closed,
-$\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$ or analytic if it is so as a subset of
+$\boldsymbol{\Sigma}^0_\xi$, $\boldsymbol{\Pi}^0_\xi$, or analytic if it is so as a subset of
 $2^M$. A map from $\mathcal{P}(M)$ to
 $\mathcal{P}(M')$, for a countable set $M'$, is continuous if and only if for each $m\in M'$
 the set of $A$ whose image contains $m$ is clopen.
 :::
 
-:::{prf:definition} The ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$
+:::{prf:definition} The ideals $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$, and $\mathrm{Fin}\otimes\mathrm{Fin}$
 :label: def-fin-ideals
 
 The ideal of finite subsets of $\mathbb{N}$ is denoted by $\mathrm{Fin}$. For
@@ -515,7 +515,7 @@ Let $\mathcal{J}$ be a family of subsets of $\mathbb{N}$ that contains every sub
 1. The family $\mathcal{J}$ is not meagre in $2^{\mathbb{N}}$ if and only if for every sequence
    $(s_i)_{i\geq1}$ of disjoint finite subsets of $\mathbb{N}$ there is an infinite set $a\subseteq\mathbb{N}$ with
    $\bigcup_{i\in a}s_i\in\mathcal{J}$.
-2. If moreover $\mathcal{J}$ contains all finite sets, is closed under finite unions and does not contain
+2. If moreover $\mathcal{J}$ contains all finite sets, is closed under finite unions, and does not contain
    $\mathbb{N}$, then $\mathcal{J}$ is meagre if and only if it has the Baire property.
 :::
 
@@ -541,7 +541,7 @@ are empty, since the union of infinitely many empty ones is $\emptyset\in\mathca
 $t_0,t_1,\dots$ be the nonempty sets $s_i$, in their order, and let $r_0,r_1,\dots$ be the
 elements of $\mathbb{N}$ outside $\bigcup_it_i$, finitely or infinitely many. Put
 $F_j=\{a_k:k\in t_j\}\cup\{a_{r_j}\}$ if $r_j$ is defined, and
-$F_j=\{a_k:k\in t_j\}$ otherwise. The sets $F_j$, $j\in\mathbb{N}$, are nonempty, finite and
+$F_j=\{a_k:k\in t_j\}$ otherwise. The sets $F_j$, $j\in\mathbb{N}$, are nonempty, finite, and
 pairwise disjoint, and they cover $A$. A union of infinitely many of them contains the set
 $\{a_k:k\in t_j\text{ for some }j\in J\}$ for an infinite set $J$, which does not belong to
 $\mathcal{H}$; since $\mathcal{H}$ is closed under subsets, neither does the union.
@@ -644,11 +644,11 @@ lemma. Kechris and Louveau were the first to study the ideals that carry a Polis
 classes come from submeasures ({prf:ref}`thm-solecki-analytic-p-ideals`). Solecki's paper of
 1996 announces this, together with the dichotomy and the bound on the Borel class (Theorems 3.1
 and 3.3, and Corollary 3.4 of {cite}`Solecki1996`); the proofs followed in 1999
-{cite:p}`SoleckiAnalyticIdeals1999`. The submeasures, the ideal $\mathrm{Fin}^{\omega}$ and the
+{cite:p}`SoleckiAnalyticIdeals1999`. The submeasures, the ideal $\mathrm{Fin}^{\omega}$, and the
 relation $\leq_f$ are defined as in the paper of 1996 (pp. 339–340 of {cite}`Solecki1996`),
 where the ideals in the first condition are called Polishable. That $\boldsymbol{\Sigma}^0_2$
 ideals are P$^+$-ideals is attributed to Just and Krawczyk {cite:p}`JustKrawczyk1984` by Hrušák,
-Meza-Alcántara, Thümmel and Uzcátegui (Lemma 3.3 of {cite}`HrusakMezaThummelUzcategui2017`). The
+Meza-Alcántara, Thümmel, and Uzcátegui (Lemma 3.3 of {cite}`HrusakMezaThummelUzcategui2017`). The
 properties of the density-zero ideal are recalled by Kwela and Swaczyna (Example 1.3 of
 {cite}`KwelaSwaczyna2025`).
 
@@ -656,8 +656,8 @@ Van Engelen described in 1994 the homogeneous Borel spaces of first category tha
 homeomorphic to an ideal {cite:p}`VanEngelen1994`. The list contains
 $\mathbb{Q}\times\mathcal{N}$, which {prf:ref}`cor-ideal-not-rationals-baire` excludes; Lupini
 locates the gap in the argument (Remark 5.24 of {cite}`LupiniCriticalIdeals2026`). That
-corollary, {prf:ref}`thm-ideal-fsigma-gdelta` and {prf:ref}`lem-finite-cells-p-plus` are due to
-Lupini (Theorem 5.22, Corollary 5.23 and Lemma 5.11 of {cite}`LupiniCriticalIdeals2026`). They
+corollary, {prf:ref}`thm-ideal-fsigma-gdelta`, and {prf:ref}`lem-finite-cells-p-plus` are due to
+Lupini (Theorem 5.22, Corollary 5.23, and Lemma 5.11 of {cite}`LupiniCriticalIdeals2026`). They
 come from a preprint of 2026, posted on Zenodo, which has not been refereed. The text follows
 this preprint for the terminology (Section 1.2 of {cite}`LupiniCriticalIdeals2026`) and for
 {prf:ref}`prop-fin-fin-complete` and {prf:ref}`prop-proper-ideal-not-gdelta` and

@@ -179,7 +179,7 @@ image of a compact set under a continuous map is compact, and they are inverse t
 :::{prf:theorem} Uniqueness of the one-point compactification
 :label: thm-one-point-uniqueness
 
-Let $Y$ be a compact Hausdorff space, $y\in Y$, $X$ a topological space and $j\colon X\to Y$ an embedding with
+Let $Y$ be a compact Hausdorff space, $y\in Y$, $X$ a topological space, and $j\colon X\to Y$ an embedding with
 $j(X)=Y\setminus\{y\}$. Then the map $X^{+}\to Y$ that agrees with $j$ on $X$ and sends $\infty$ to $y$ is a homeomorphism.
 
 Consequently, for a weakly locally compact Hausdorff space $X$, the space $X^{+}$ is a compact Hausdorff space that contains
@@ -217,7 +217,7 @@ not homeomorphic to $X^{+}$.
 :label: thm-one-point-sphere
 
 1. Let $E$ be a finite-dimensional real inner product space, $v\in E$ a vector with $\|v\|=1$, $H=\{x\in E:\langle
-   x,v\rangle=0\}$ and $S=\{x\in E:\|x\|=1\}$. The map
+   x,v\rangle=0\}$, and $S=\{x\in E:\|x\|=1\}$. The map
 
    $$
    \sigma\colon H\to S,\qquad \sigma(h)=\frac{2h+(\|h\|^2-1)v}{\|h\|^2+1},

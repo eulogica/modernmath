@@ -19,7 +19,7 @@ $G$-flow.
 :::{prf:proposition}
 :label: prop-coprecompact-ea
 
-If $H\leq G$ is closed, co-precompact and extremely amenable, then every
+If $H\leq G$ is closed, co-precompact, and extremely amenable, then every
 minimal subflow of $\widehat{G/H}$ is isomorphic to $M(G)$.
 :::
 
@@ -55,7 +55,7 @@ $\mathrm{LO}(\mathbb{N})$, which is minimal. This recovers
 :label: thm-mnt
 
 Let $G$ be a Polish group. If $M(G)$ is metrizable and contains a $G_\delta$
-orbit $Gx_0$, then the stabiliser $G_{x_0}$ is closed, co-precompact and
+orbit $Gx_0$, then the stabiliser $G_{x_0}$ is closed, co-precompact, and
 extremely amenable, and $M(G)$ is isomorphic to $\widehat{G/G_{x_0}}$.
 :::
 
@@ -86,15 +86,15 @@ The proof given here follows the monograph of 2006 (Theorem 6.2.9 of {cite}`Pest
 states the result for the universal equivariant compactification of $G/H$, which is
 $\widehat{G/H}$ when $H$ is co-precompact (Lemma 6.3.5 of {cite}`Pestov2006`).
 
-Kechris, Pestov and Todorcevic began the systematic study of metrizable universal minimal flows,
+Kechris, Pestov, and Todorcevic began the systematic study of metrizable universal minimal flows,
 for automorphism groups of countable structures {cite:p}`KPT2005`, and Nguyen Van Thé extended
 their framework to all precompact expansions in 2013 {cite:p}`NguyenVanThe2013`. In 2014 Angel,
-Kechris and Lyons asked whether a Polish group with metrizable universal minimal flow always has
+Kechris, and Lyons asked whether a Polish group with metrizable universal minimal flow always has
 a comeagre orbit in it, the Generic Point Problem (Question 15.2 of
-{cite}`AngelKechrisLyons2014`). Melleray, Nguyen Van Thé and Tsankov proved {prf:ref}`thm-mnt`,
+{cite}`AngelKechrisLyons2014`). Melleray, Nguyen Van Thé, and Tsankov proved {prf:ref}`thm-mnt`,
 which describes the flow when there is such an orbit {cite:p}`MNT2016`. At the same time, and
 independently, Zucker solved the problem for the closed subgroups of $S_\infty$ and
 characterised by finite Ramsey degrees when their universal minimal flows are metrizable
-{cite:p}`Zucker2016`. Ben Yaacov, Melleray and Tsankov answered the question for all Polish
+{cite:p}`Zucker2016`. Ben Yaacov, Melleray, and Tsankov answered the question for all Polish
 groups in 2017 with {prf:ref}`thm-bymt` {cite:p}`BYMT2017`. Zucker then gave a second, direct
 proof {cite:p}`Zucker2018`.

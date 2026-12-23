@@ -12,11 +12,11 @@ compares, in this way, the cohomological lengths of the Weyl groupoid
 (Section~\ref{sec:cohomological-length-groupoids}) with the derivation and
 automorphism lengths of the algebra
 (Section~\ref{sec:derivation-automorphism-length}). The second part of this section treats the unitary normalisers of a maximal abelian subalgebra,
-metric normality, local closure and normaliser correction
+metric normality, local closure, and normaliser correction
 (Section~\ref{sec:cp-normaliser-correction}).
 
 Groupoids, their unit space $G^{(0)}$, range and source maps $r$ and $s$, and the
-notions of étale, effective and topologically principal groupoids are as in
+notions of étale, effective, and topologically principal groupoids are as in
 Section~\ref{sec:topological-groupoids}. A \emph{bisection} of an étale groupoid
 is an open set on which $r$ and $s$ are injective. A groupoid is
 \emph{principal} if every isotropy group is trivial.
@@ -87,7 +87,7 @@ $n^*bn(x)=b(\alpha_n(x))\,n^*n(x)$ for all $b\in B$ and $x\in\operatorname{dom}(
 $X$, the \emph{Weyl pseudogroup}, and the \emph{Weyl groupoid} $G(B)$ is its
 groupoid of germs. The \emph{Weyl twist}
 $\Sigma(B)$ is the groupoid of classes $[x,n,y]$ of triples with $n\in N(B)$,
-$n^*n(y)>0$ and $x=\alpha_n(y)$, where $(x,n,y)\sim(x',n',y')$ if $y=y'$ and
+$n^*n(y)>0$, and $x=\alpha_n(y)$, where $(x,n,y)\sim(x',n',y')$ if $y=y'$ and
 $nb=n'b'$ for some $b,b'\in B$ with $b(y),b'(y)>0$; if $B$ is maximal abelian,
 $\mathbb{T}\times X\to\Sigma(B)\to G(B)$ is an extension.
 \end{definition}
@@ -154,7 +154,7 @@ automorphism of the ambient algebra, but an AF algebra may contain other Cartan
 subalgebras, some without the unique extension property.
 \end{example}
 
-\subsection{Normalisers, metric normality and normaliser correction}\label{sec:cp-normaliser-correction}
+\subsection{Normalisers, metric normality, and normaliser correction}\label{sec:cp-normaliser-correction}
 
 This subsection measures how a maximal abelian subalgebra sits among the
 symmetries of the ambient algebra. Its unitary normalisers fall into sheets at
@@ -176,7 +176,7 @@ N(A|B)=\{n\in A:n^*Bn\subseteq B,\ nBn^*\subseteq B\},\qquad
 N_{\mathrm f}(A|B)=\{n\in N(A|B):n^2=0\},\\
 U(A|B)=N(A|B)\cap U(A)=\{u\in U(A):uBu^*=B\},
 \end{gather*}
-the \emph{normalisers}, \emph{free normalisers} and \emph{unitary normalisers} of
+the \emph{normalisers}, \emph{free normalisers}, and \emph{unitary normalisers} of
 $B$, and
 \begin{gather*}
 \operatorname{Aut}(A|B)=\{\alpha\in\operatorname{Aut}(A):\alpha(B)=B\},\qquad
@@ -692,7 +692,7 @@ to the uniform topology.
 \begin{lemma}\label{lem:cp-rectify}
 \origin{\cite[Lemma~3.11]{LupiniNormalizer2026}}
 Let $D\subseteq A$ be a C*-subalgebra with $1\in D$, let 
-$c\in U(A)$ and let $0<t\leq 1/8$. If $\mathrm{dist}(c,D)<t$, then there is $d\in U(D)$ with $\Vert c-d\Vert \leq 4t$.
+$c\in U(A)$, and let $0<t\leq 1/8$. If $\mathrm{dist}(c,D)<t$, then there is $d\in U(D)$ with $\Vert c-d\Vert \leq 4t$.
 \end{lemma}
 
 \begin{proof}
@@ -1062,7 +1062,7 @@ preceding factorisation to $\gamma =\mathrm{Ad}(u)\circ \beta $. Then
 \uses{def:cp-normalizer-correction}
 \origin{\cite[Proposition~4.19]{LupiniNormalizer2026}}
 Let $A$ be a unital C*-algebra and let $B\subseteq A$ be a unital finite-dimensional abelian C*-subalgebra. Then $B$
-satisfies \textup{(NC)}. More precisely, if $0<\delta <1$, $u\in U(A)$ and $\beta \in\mathrm{Aut}(A|B)$ satisfy 
+satisfies \textup{(NC)}. More precisely, if $0<\delta <1$, $u\in U(A)$, and $\beta \in\mathrm{Aut}(A|B)$ satisfy 
 \begin{equation*}
 \Vert \mathrm{Ad}(u)\circ \beta -\mathrm{id}_{A}\Vert <\delta ,
 \end{equation*}then there is $w\in U(A|B)$ such that $\Vert u-w\Vert <2\delta $.
@@ -1222,7 +1222,7 @@ Let $G$ be a second-countable locally compact
 Hausdorff effective \'{e}tale groupoid with compact unit space $X$, let $\Sigma $ be a twist over $G$, and put 
 \begin{equation*}
 A=C_{r}^{\ast }(G;\Sigma ),\qquad D=C(X).
-\end{equation*}If $0<\delta <1$, $u\in U(A)$ and $\beta \in \mathrm{Aut}(A|D)$ satisfy 
+\end{equation*}If $0<\delta <1$, $u\in U(A)$, and $\beta \in \mathrm{Aut}(A|D)$ satisfy 
 \begin{equation*}
 \Vert \mathrm{Ad}(u)\circ \beta -\mathrm{id}_{A}\Vert <\delta ,
 \end{equation*}then there is $n\in U(A|D)$ such that 
@@ -1391,7 +1391,7 @@ by reflection $z\mapsto \overline{z}$. Form the product of the two
 transformation groupoids: 
 \begin{equation*}
 G:=\bigl(\mathbb{Z}\ltimes \mathbb{T}\bigr)\times \bigl((\mathbb{Z}/2\mathbb{Z})\ltimes \mathbb{T}\bigr).
-\end{equation*}Then $G$ is second-countable, locally compact, Hausdorff, effective and \'{e}tale, with compact unit space $\mathbb{T}^{2}$. It is nonproper because its
+\end{equation*}Then $G$ is second-countable, locally compact, Hausdorff, effective, and \'{e}tale, with compact unit space $\mathbb{T}^{2}$. It is nonproper because its
 first factor is nonproper. Its isotropy is trivial away from the two
 reflection-fixed circles and has order two on those circles. Thus 
 \begin{equation*}
@@ -1555,7 +1555,7 @@ conclusion thus follows from Theorem~\ref{thm:cp-derivation-closed}.
 
 Averages over the unitary group go back to Dixmier's approximation theorem of 1949 \cite{Dixmier1949}. The property
 named after Dixmier was studied for C*-algebras by Haagerup and Zsid\'o, who proved it for simple unital algebras with at
-most one tracial state \cite{HaagerupZsido1984}, and by Archbold, Robert and Tikuisis
+most one tracial state \cite{HaagerupZsido1984}, and by Archbold, Robert, and Tikuisis
 \cite{ArchboldRobertTikuisis2017}. Conditional expectations of operator algebras were studied by Umegaki in 1954
 \cite{Umegaki1954}, and projections of norm one by Tomiyama in 1957 \cite{Tomiyama1957}; the definition given here is that
 of Frank and Kirchberg \cite[p.~87]{FrankKirchberg1998}.
@@ -1565,7 +1565,7 @@ Vershik introduced Cartan subalgebras of von Neumann algebras in 1971 \cite{Vers
 \cite[p.~29 and Definition~2.1]{Renault2008}. For C*-algebras, Zeller-Meier had found in 1968 when a commutative algebra
 is maximal abelian in its reduced crossed product by a discrete group \cite[Proposition~4.14]{ZellerMeier1968}, and
 the diagonalisation of AF algebras is a method of Str\u{a}til\u{a} and Voiculescu
-\cite{StratilaVoiculescu1975}. Kumjian introduced the normaliser, regular subalgebras and C*-diagonals in 1986 and showed
+\cite{StratilaVoiculescu1975}. Kumjian introduced the normaliser, regular subalgebras, and C*-diagonals in 1986 and showed
 that the diagonals of separable C*-algebras correspond to the twists over principal groupoids \cite{Kumjian1986}. The
 original definition \cite[Definition~3$^{\circ}$]{Kumjian1986} uses free normalisers, as
 Definition~\ref{def:cp-kumjian-diagonal} does, and is equivalent to the later ones \cite[p.~359]{Pitts2017}. Renault
@@ -1573,30 +1573,30 @@ extended the theory in 2008 to topologically principal groupoids, with the defin
 and proved Theorem~\ref{thm:renault-cartan} \cite[Theorems~5.2 and~5.9]{Renault2008}. Principal groupoids are defined there in
 \cite[Definition~3.5]{Renault2008}, regular subalgebras in \cite[Definition~4.5(ii)]{Renault2008}, and the
 expectation onto a Cartan subalgebra is identified by means of
-\cite[Proposition~4.7, Corollary~5.6(ii) and Theorem~5.9]{Renault2008}. The remark that the algebra of a minimal
+\cite[Proposition~4.7, Corollary~5.6(ii), and Theorem~5.9]{Renault2008}. The remark that the algebra of a minimal
 homeomorphism of the Cantor set may have uncountably many Cartan subalgebras, no two of them conjugate, is credited to Putnam in
 \cite[Section~6.1]{Renault2008}. Regular subalgebras are defined by the dense span of their normalisers in
 \cite[Definition~3.8 and Remark~3.9]{BrownFullerPittsReznikoff2024}.
 
 The unique extension of pure states was introduced as a property of subalgebras by Anderson in 1979 \cite{Anderson1979}.
-Archbold, Bunce and Gregson characterised it in 1982 by averages over the unitary group
+Archbold, Bunce, and Gregson characterised it in 1982 by averages over the unitary group
 \cite[Corollary~2.7]{ArchboldBunceGregson1982}; see also \cite[Theorem~3.7]{DonsigPitts2008}. Pitts and Zarikian
 studied unique extensions and unique expectations for general inclusions \cite{PittsZarikian2015}. Pseudo-expectations
 of regular inclusions were studied by Pitts, who proved that a regular maximal abelian subalgebra has only one
 \cite[Theorem~3.5 and Remark~3.8]{Pitts2017}, that it is covariant
 \cite[Proposition~3.14 and the discussion preceding it]{Pitts2017}, and that regularity alone gives no conditional
 expectation \cite[Example~1.2]{Pitts2017}. Examples of expectations that are not faithful are in
-\cite[Corollary~2.9, Theorem~3.1 and Remark~3.2]{ExelPittsZarikian2023} and in
+\cite[Corollary~2.9, Theorem~3.1, and Remark~3.2]{ExelPittsZarikian2023} and in
 \cite[Examples~3.15(ii)(c)]{BrownFullerPittsReznikoff2024}. The name invariant conditional expectation is that
-of Brown, Fuller, Pitts and Reznikoff \cite[Definition~3.13]{BrownFullerPittsReznikoff2024},
+of Brown, Fuller, Pitts, and Reznikoff \cite[Definition~3.13]{BrownFullerPittsReznikoff2024},
 \cite[Example~3.8 and the discussion following Notation~3.9]{BrownFullerPittsReznikoff2025}; Crytser and Nagy say that
 the expectation is normalised \cite[Definition~2.5 and Theorem~2.7]{CrytserNagy2017}. The Weyl group of an expectation of von
 Neumann algebras is due to Argerami and Stojanoff \cite[Definition~2.1 and Proposition~2.6]{ArgeramiStojanoff1999}.
 
-The unitary normalisers, local closure, normaliser correction and the results on them are due to
+The unitary normalisers, local closure, normaliser correction, and the results on them are due to
 LogicArtificialis. They come from a preprint of 2026, posted on Zenodo, which has not been refereed
 \cite{LupiniNormalizer2026}; the comparison of the two definitions of a C*-diagonal is also in
-\cite[Proposition~4.16]{LupiniNormalizer2026}. The proofs use \cite[Theorem~2.1]{Effros1965}, \cite[Section~2.2]{Gao2009} and
+\cite[Proposition~4.16]{LupiniNormalizer2026}. The proofs use \cite[Theorem~2.1]{Effros1965}, \cite[Section~2.2]{Gao2009}, and
 \cite[Lemma~7.2]{LupiniDerivationLength2026v3}. That the units with trivial isotropy are dense in an effective groupoid is also
 \cite[Lemma~3.1]{BrownClarkFarthingSims2014}. Metric normality was defined by Hadwin and Shen in 2014
 \cite[p.~530]{HadwinShen2014}. They proved it for the maximal abelian subalgebras of a von Neumann algebra, with constant at most
@@ -1612,17 +1612,17 @@ Kadison and Kastler defined the distance between operator algebras in 1972
 \cite[Definition~A, p.~39]{KadisonKastler1972} and conjectured that close algebras are unitarily conjugate. This question
 was taken up by Christensen \cite{Christensen1977Perturbation}, whose paper of 1980 treats near inclusions of injective von
 Neumann algebras \cite[Theorem~4.3, p.~256]{Christensen1980}, of finite-dimensional C*-algebras
-\cite[Theorem~5.3, pp.~259--260]{Christensen1980} and of finite subspaces of AF algebras
+\cite[Theorem~5.3, pp.~259--260]{Christensen1980}, and of finite subspaces of AF algebras
 \cite[Proposition~6.6, p.~264]{Christensen1980}. Phillips and Raeburn answered it for continuous trace in 1981
-\cite[Theorem~4.22, p.~69]{PhillipsRaeburn1981}, and Christensen, Sinclair, Smith, White and Winter for separable nuclear
+\cite[Theorem~4.22, p.~69]{PhillipsRaeburn1981}, and Christensen, Sinclair, Smith, White, and Winter for separable nuclear
 C*-algebras in 2012 \cite{ChristensenSinclairSmithWhiteWinter2012}; for the stability of invariants see
 \cite{ChristensenSinclairSmithWhite2010}, and for Cartan subalgebras of factors of type~$\mathrm{II}_1$ see
 \cite[Theorem~2.1]{CameronChristensenSinclairSmithWhiteWiggins2017}. The estimates in the $2$-norm are due to Sinclair and
-Smith \cite{SinclairSmith2001} and to Popa, Sinclair and Smith \cite{PopaSinclairSmith2004}. White and Willett proved the
+Smith \cite{SinclairSmith2001} and to Popa, Sinclair, and Smith \cite{PopaSinclairSmith2004}. White and Willett proved the
 uniqueness of Roe Cartan subalgebras in 2020 \cite{WhiteWillett2020}; for the rigidity of uniform Roe algebras see
 \cite{BaudierBragaFarahKhukhroVignatiWillett2022}. Intermediate subalgebras of finite index were compared by Ino and
 Watatani \cite{InoWatatani2014} and by Dickson \cite{Dickson2014}, and the hyperreflexivity of masa-bimodules is in
 \cite{EleftherakisLeveneTodorov2016}. The supports of normalisers were described by Renault
 \cite[Propositions~4.8 and~4.13]{Renault2008}; that this characterises effective groupoids was proved in 2023 by Armstrong,
-Brown, Clark, Courtney, Lin, McCormick and Ramagge
+Brown, Clark, Courtney, Lin, McCormick, and Ramagge
 \cite[Theorem~3.1]{ArmstrongBrownClarkCourtneyLinMcCormickRamagge2023}.

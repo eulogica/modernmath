@@ -28,7 +28,7 @@ called non-Archimedean metrics.
 Let $X$ be a pseudometric space with the strong triangle inequality.
 
 1. If $n\ge1$ and $x_0,\dots,x_n\in X$, then $d(x_0,x_n)\le\max_{0\le i<n}d(x_i,x_{i+1})$.
-1. Let $x,y,z\in X$. If $d(x,y)\ne d(y,z)$, then $d(x,z)=\max(d(x,y),d(y,z))$. So at least two of the three distances between $x$, $y$ and $z$ are equal, and the third one is not larger than these two.
+1. Let $x,y,z\in X$. If $d(x,y)\ne d(y,z)$, then $d(x,z)=\max(d(x,y),d(y,z))$. So at least two of the three distances between $x$, $y$, and $z$ are equal, and the third one is not larger than these two.
 1. A sequence $(x_n)$ in $X$ is a Cauchy sequence if and only if $d(x_n,x_{n+1})\to0$.
 
 :::
@@ -55,7 +55,7 @@ The first claim is clear. Let $x,y,z\in\prod_{i\in I}X_i$. For every $i\in I$ we
 :::{prf:proposition} Balls
 :label: prop-ultrametric-balls
 
-Let $X$ be a pseudometric space with the strong triangle inequality, $x,y\in X$ and $r,s\in\mathbb{R}$.
+Let $X$ be a pseudometric space with the strong triangle inequality, $x,y\in X$, and $r,s\in\mathbb{R}$.
 
 1. If $y\in B(x,r)$, then $B(y,r)=B(x,r)$. If $y\in B[x,r]$, then $B[y,r]=B[x,r]$.
 1. If $B(x,r)$ and $B(y,s)$ have a common point, one of them is contained in the other, and the same holds for $B[x,r]$ and $B[y,s]$. In particular two open balls of the same radius are equal or disjoint, and so are two closed balls of the same radius.
@@ -111,9 +111,9 @@ That they are the metrizable spaces of large inductive dimension $0$, apart from
 space, is credited by Engelking to Hausdorff, in a paper of 1934 {cite:p}`Hausdorff1934`, and to
 de Groot ({cite}`deGroot1956`; Exercise 7.3.F of {cite}`Engelking1989`).
 
-The statements on triangles, Cauchy sequences and balls are also in Robert's book on $p$-adic
+The statements on triangles, Cauchy sequences, and balls are also in Robert's book on $p$-adic
 analysis (Chapter 2, Section 1.1 of {cite}`Robert2000`).
 
 % formalisation-note
 
-The statements are formalised in Mathlib, in the files `Basic.lean`, `Pi.lean` and `TotallySeparated.lean` of the folder `Topology/MetricSpace/Ultra`, by Yakov Pechersky and David Loeffler.
+The statements are formalised in Mathlib, in the files `Basic.lean`, `Pi.lean`, and `TotallySeparated.lean` of the folder `Topology/MetricSpace/Ultra`, by Yakov Pechersky and David Loeffler.

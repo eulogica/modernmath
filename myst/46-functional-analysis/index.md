@@ -1,5 +1,5 @@
 ---
-description: "Functional analysis, including Banach and Hilbert spaces, Banach algebras, von Neumann algebras, and the lengths, ranks and classification of C*-algebras."
+description: "Functional analysis, including Banach and Hilbert spaces, Banach algebras, von Neumann algebras, and the lengths, ranks, and classification of C*-algebras."
 ---
 
 (sec-about-functional-analysis)=
@@ -8,7 +8,7 @@ description: "Functional analysis, including Banach and Hilbert spaces, Banach a
 This area of [ModernMath](#sec-modernmath) is the area 46-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat the fundamentals of the
 theory of Banach spaces and some of the main classes of Banach spaces, Hilbert
-spaces, and the fundamentals of the theory of Banach algebras, C\*-algebras
+spaces, and the fundamentals of the theory of Banach algebras, C\*-algebras,
 and von Neumann algebras. Permanent tags assigned in this area begin with H; items that
 already had a tag keep it.
 
@@ -22,18 +22,18 @@ forms](#sec-hahn-banach),
 and complemented subspaces](#sec-baire-principles),
 seminorms and locally convex spaces ([](#sec-locally-convex-spaces)), bounded sets in
 topological vector spaces ([](#sec-bounded-sets)), the duality of locally convex spaces, with
-the separation theorems, polars and the bipolar theorem ([](#sec-dual-pairs)), barrelled spaces,
-the Banach–Steinhaus theorem and the topologies on spaces of operators
+the separation theorems, polars, and the bipolar theorem ([](#sec-dual-pairs)), barrelled spaces,
+the Banach–Steinhaus theorem, and the topologies on spaces of operators
 ([](#sec-barrelled-spaces)), [the Krein–Milman theorem](#sec-extreme-points),
 [Choquet theory, with integral representations and simplices](#sec-choquet-theory),
 [the boundary measures of function spaces without constants](#sec-boundary-measures), and
 [simplicial function spaces and their dilations](#sec-simplicial-function-spaces). *46Bxx Normed
 linear spaces and Banach spaces; Banach lattices* introduces
-[normed spaces, bounded operators, quotients and direct sums](#sec-normed-spaces),
-[the classical sequence and function spaces](#sec-classical-spaces) and
+[normed spaces, bounded operators, quotients, and direct sums](#sec-normed-spaces),
+[the classical sequence and function spaces](#sec-classical-spaces), and
 [finite-dimensional spaces and Riesz's lemma](#sec-finite-dimension). It treats
 [the duals of the classical spaces and adjoint operators](#sec-duality),
-[the weak and weak\* topologies, with the Banach–Alaoglu theorem, Goldstine's theorem
+[the weak and weak\* topologies, with the Banach–Alaoglu theorem, Goldstine's theorem,
 and the Krein–Šmulian theorem](#sec-weak-topologies),
 [reflexivity, with the Eberlein–Šmulian theorem and James's theorem](#sec-reflexivity), and
 [separable spaces and universal spaces](#sec-separability); then
@@ -43,7 +43,7 @@ basis](#sec-schauder-bases),
 [the subspaces and complemented subspaces of $c_0$ and
 $\ell^p$](#sec-sequence-spaces-structure),
 and
-[Rosenthal's $\ell^1$ theorem, Tsirelson's space and hereditarily indecomposable
+[Rosenthal's $\ell^1$ theorem, Tsirelson's space, and hereditarily indecomposable
 spaces](#sec-subspace-structure);
 and finally classes of Banach spaces:
 [uniformly convex and uniformly smooth spaces and the Milman–Pettis
@@ -57,13 +57,13 @@ Amir–Lindenstrauss theorem](#sec-wcg-wld),
 [Asplund spaces and the Radon–Nikodým property](#sec-asplund-rnp),
 [the standard Borel space of separable Banach spaces](#sec-banach-descriptive), with the
 complexity of isomorphism and of linear isometry,
-[ideal Schauder bases, the Borel classes of their critical ideals and the covering widths that
+[ideal Schauder bases, the Borel classes of their critical ideals, and the covering widths that
 decide the P-property](#sec-ideal-schauder-bases),
 [the trichotomy for the Borel classes of critical ideals](#sec-borel-complexity-critical-ideals),
-[ordered Banach spaces, normal cones, the sequential Dini property and Lipschitz
+[ordered Banach spaces, normal cones, the sequential Dini property, and Lipschitz
 decompositions](#sec-ordered-banach-spaces),
 [Banach lattices, Kakutani's representation theorem, order continuous norms,
-$p$-convexity and eigenvectors of positive contractions](#sec-banach-lattices),
+$p$-convexity, and eigenvectors of positive contractions](#sec-banach-lattices),
 [free Banach lattices, their norms for classes defined by homogeneous
 inequalities, and nonisomorphic spaces with isomorphic free
 lattices](#sec-free-banach-lattices),
@@ -82,10 +82,10 @@ of the set of points at which the range of the derivative contains a given vecto
 [the C\*-identity](#sec-cstar-algebras) through
 [commutative C\*-algebras and the functional calculus](#sec-commutative) and
 [positivity](#sec-positivity) to [ideals and quotients](#sec-ideals) and to
-[hereditary subalgebras, $\sigma$-unital algebras and the comparison of
+[hereditary subalgebras, $\sigma$-unital algebras, and the comparison of
 projections and positive elements](#sec-hereditary-subalgebras);
 it treats [von Neumann algebras and the density theorems](#sec-von-neumann),
-[irreducible representations](#sec-representations) and
+[irreducible representations](#sec-representations), and
 [states and the Gelfand–Naimark theorem](#sec-states). The theory of von Neumann algebras
 continues with [the spectral theorem and the Borel functional
 calculus](#sec-spectral-theorem),
@@ -101,13 +101,13 @@ classification](#sec-type-classification),
 [tensor products](#sec-von-neumann-tensor-products),
 [algebras of type I](#sec-type-i-von-neumann),
 [traces and Dixmier's
-approximation theorem](#sec-traces-von-neumann) and
+approximation theorem](#sec-traces-von-neumann), and
 [examples of factors, among
 them the hyperfinite factor of type II$_1$](#sec-factors). The
 entries then treat [compact operators](#sec-compact-operators),
 [symmetric operator ideals, with Lipschitz embeddings of their unit balls into Hilbert space](#sec-symmetric-operator-ideals),
 [AF algebras](#sec-af-algebras), [multiplier algebras and extensions](#sec-multipliers),
-[completely positive maps](#sec-completely-positive), [tensor products](#sec-tensor-products)
+[completely positive maps](#sec-completely-positive), [tensor products](#sec-tensor-products),
 and [Cuntz algebras](#sec-cuntz-algebras). The primitive ideal space and the classes of
 C*-algebras defined by their irreducible representations ([](#sec-primitive-ideal-space)) lead
 to [the Pedersen ideal and prime and simple
@@ -115,7 +115,7 @@ C\*-algebras](#sec-dense-ideals-prime-simple), to
 [C\*-algebras of type I and
 Glimm's theorem](#sec-type-i-cstar-algebras), to
 [crossed products by actions of
-locally compact groups](#sec-crossed-products) and to the
+locally compact groups](#sec-crossed-products), and to the
 classical results on derivations and automorphisms ([](#sec-derivations-automorphisms)). The
 ideals of the corona and multiplier algebras of simple AF algebras are studied with traces
 ([](#sec-corona-ideals)). Two further entries treat the derivation length and automorphism
@@ -126,16 +126,16 @@ Cartan pair, which grade its derivations and automorphisms that preserve the dia
 ([](#sec-relative-lengths-cartan-pairs)), and to its dynamical length, which compares the
 cohomological lengths of its Weyl groupoid with these lengths
 ([](#sec-dynamical-length-cartan-pairs)). Fell algebras, subhomogeneous and scattered
-C*-algebras and the standard diagonals of AF algebras ([](#sec-fell-algebras)) lead to the
+C*-algebras, and the standard diagonals of AF algebras ([](#sec-fell-algebras)) lead to the
 dynamical spectra of AF algebras, which already contain every dynamical length of a separable
 unital C*-algebra, and of scattered algebras ([](#sec-dynamical-spectra-af)). The subhomogeneous
 von Neumann algebras are also those whose self-adjoint normal functionals are differences of
 positive ones in a Lipschitz way ([](#sec-positive-decompositions-preduals)). The next entry
 treats the C*-algebras and factors that are not isomorphic to their opposite algebras
 ([](#sec-opposite-algebras)), with a simple nuclear example generated by uncountably many
-unitaries. The entry after it describes AF algebras, their ideals, their type and their
+unitaries. The entry after it describes AF algebras, their ideals, their type, and their
 $K_0$-groups by the paths in directed graphs ([](#sec-graph-models-af)). The structure of
-homogeneous algebras, the topology of the primitive ideal space of a separable C*-algebra and
+homogeneous algebras, the topology of the primitive ideal space of a separable C*-algebra, and
 Hilbert modules ([](#sec-homogeneous-algebras)) lead to the Fell and Pedersen ranks of
 preliminary algebras and their joint classification with the automorphism length
 ([](#sec-spectral-ranks)). Matrix bundles and their classification by nonabelian Čech
@@ -248,13 +248,13 @@ Bratteli introduced AF algebras in 1972 {cite:p}`Bratteli1972`, which Elliott cl
 
 Several entries present results from preprints of 2026, which have not been refereed. Those on
 derivation and automorphism lengths, their dependence on the primitive ideal space, Cartan
-pairs, dynamical spectra, spectral ranks and recursive classification are due to
+pairs, dynamical spectra, spectral ranks, and recursive classification are due to
 LogicArtificialis
 {cite:p}`LupiniDerivationLength2026, LupiniPrimitive2026, LupiniNormalizer2026, LupiniCartanLength2026, LupiniAFSpectra2026, LupiniSpectralRanks2026, LupiniRecursive2026`.
 Those on critical ideals of bases {cite:p}`LupiniCriticalIdeals2026`, bi-Lipschitz maps
 {cite:p}`LupiniLineTraces2026`, operator ideals {cite:p}`LupiniSymmetricIdeals2026`, preduals
 {cite:p}`LupiniPreduals2026`, opposite algebras {cite:p}`LupiniOpposite2026`, graphs
-{cite:p}`LupiniBratteliGraphs2026` and corona algebras {cite:p}`LupiniNonmeagre2026` are due to
+{cite:p}`LupiniBratteliGraphs2026`, and corona algebras {cite:p}`LupiniNonmeagre2026` are due to
 Lupini. A preprint of OpenAI proves that a space with the approximation property is $K$-convex
 when the space and its dual have finite cotype {cite:p}`OpenAI2026`, and one of Lupini gives the
 polynomial bounds {cite:p}`LupiniKConvexity2026`. The entry on bi-Lipschitz maps also contains
@@ -262,14 +262,14 @@ work of Ives and Preiss {cite:p}`IvesPreiss2000`. The Histories of the single en
 other preprints.
 
 The entries on Banach spaces follow in the main the books of Brezis {cite:p}`Brezis2011`, Albiac
-and Kalton {cite:p}`AlbiacKalton2006` and Davidson {cite:p}`Davidson2025`. Brezis works over the
+and Kalton {cite:p}`AlbiacKalton2006`, and Davidson {cite:p}`Davidson2025`. Brezis works over the
 real numbers and explains the changes for complex scalars in a separate section (Section 11.4 of
 {cite}`Brezis2011`); Albiac and Kalton assume that Banach spaces are real unless stated
 otherwise, and note that almost all their results hold equally for complex scalars (Preface of
 {cite}`AlbiacKalton2006`). The entries on operator algebras follow the books of Davidson
 {cite:p}`Davidson1996`, whose convention on inner products is used here, of Blackadar
-{cite:p}`Blackadar2006`, of Pedersen {cite:p}`Pedersen2018` and of Dixmier
+{cite:p}`Blackadar2006`, of Pedersen {cite:p}`Pedersen2018`, and of Dixmier
 {cite:p}`Dixmier1977, Dixmier1981`. The books of Blackadar and Pedersen and Dixmier's book on
 C*-algebras {cite:p}`Dixmier1977` are cited by their numbered paragraphs, and Dixmier's book on
-von Neumann algebras {cite:p}`Dixmier1981` by part, chapter and section, so that III.1.2 is Part
+von Neumann algebras {cite:p}`Dixmier1981` by part, chapter, and section, so that III.1.2 is Part
 III, Chapter 1, Section 2.

@@ -23,8 +23,8 @@ $G$ on $N$ by conjugation is continuous for the Polish topology of $N$, and the
 coset equivalence relation $E^G_N$ is a Polish subgroup of $G\times G$. Let $G/N$ and $H/M$ be groups
 with a Polish cover and $f\colon G/N\to H/M$ a homomorphism. A lift of $f$ is
 a function $F\colon G\to H$ with $f(gN)=F(g)M$; the homomorphism $f$ is
-*liftable*, *Borel-definable* or *continuously definable* if it
-has a lift that is a continuous homomorphism, a Borel function or a
+*liftable*, *Borel-definable*, or *continuously definable* if it
+has a lift that is a continuous homomorphism, a Borel function, or a
 continuous function, and it is a *homomorphism with a Polish cover* if
 its lifted graph $\{(g,h)\in G\times H:f(gN)=hM\}$ is a Polish subgroup of
 $G\times H$. We write
@@ -68,7 +68,7 @@ the following are equivalent:
 1. $\varphi$ is Borel-definable;
 1. $\varphi$ is a homomorphism with a Polish cover;
 1. there are a group with a Polish cover $Z/L$, a liftable homomorphism
-   $\psi\colon Z/L\to H/M$ and a bijective liftable homomorphism
+   $\psi\colon Z/L\to H/M$, and a bijective liftable homomorphism
    $\rho\colon Z/L\to G/N$ that lifts to a surjective continuous homomorphism
    $Z\to G$, with $\varphi=\psi\circ\rho^{-1}$.
 
@@ -120,10 +120,10 @@ elementary totally disconnected locally compact Polish groups; the real Lie
 groups; the compact pro-$\mathcal{F}$ groups, for an extension-closed variety
 $\mathcal{F}$ of finite groups; and the pro-Lie abelian, the compactly
 generated locally compact abelian, the locally compact abelian topological
-torsion, the locally compact abelian topological $p$-groups and the locally
+torsion, the locally compact abelian topological $p$-groups, and the locally
 compact abelian groups of finite ranks. The TSI
 Polish groups, the non-Archimedean TSI Polish groups, the pro-Lie Polish
-groups, the pro-Lie TSI Polish groups and the additive groups of separable real
+groups, the pro-Lie TSI Polish groups, and the additive groups of separable real
 Hilbert spaces form regular subcategories of $\mathbf{P}$ that are not thick;
 for the last, the Kalton–Peck space, a twisted sum of two Hilbert spaces, gives the
 counterexample.
@@ -169,7 +169,7 @@ These statements are given here without proof.
 % history
 
 The Borel-definable homomorphisms between groups with a Polish cover were introduced by
-Bergfalk, Lupini and Panagiotopoulos {cite:p}`BergfalkLupiniPanagiotopoulos2024a`. Lupini
+Bergfalk, Lupini, and Panagiotopoulos {cite:p}`BergfalkLupiniPanagiotopoulos2024a`. Lupini
 {cite:p}`Lupini2024Heart` described with them the left heart of the category of abelian Polish
 groups, as in [](#sec-left-heart-polish).
 
@@ -190,5 +190,5 @@ after Moore had studied such cocycles for locally compact groups.
 
 The space in {prf:ref}`thm-thick-subcategories-polish` that contains a Hilbert space with
 quotient a Hilbert space, without being isomorphic to one, was constructed by Kalton and Peck
-{cite:p}`KaltonPeck1979`. They note that Enflo, Lindenstrauss and Pisier had already settled
+{cite:p}`KaltonPeck1979`. They note that Enflo, Lindenstrauss, and Pisier had already settled
 whether such spaces exist.

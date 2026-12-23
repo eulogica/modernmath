@@ -40,7 +40,7 @@ of $x$ on which $f$ is constant, for every $x\in X$. The last assertions follow 
 :::{prf:proposition} Operations on locally constant maps
 :label: prop-locally-constant-maps
 
-Let $X$ and $Y$ be topological spaces, $S$ and $T$ sets and $f\colon X\to S$ a map.
+Let $X$ and $Y$ be topological spaces, $S$ and $T$ sets, and $f\colon X\to S$ a map.
 
 1. Constant maps are locally constant, and so are all maps on a discrete space.
 1. If $f$ is locally constant, $g\circ f$ is locally constant for every map $g\colon S\to T$. If $g\circ f$ is locally constant for some injective map
@@ -52,7 +52,7 @@ Let $X$ and $Y$ be topological spaces, $S$ and $T$ sets and $f\colon X\to S$ a m
 :::
 
 :::{prf:proof}
-(1), (2) and (3) follow from the definition; if $f$ and $h$ are constant on the neighbourhoods $U$ and $V$ of $x$, the map of (3) is constant on $U\cap V$.
+(1), (2), and (3) follow from the definition; if $f$ and $h$ are constant on the neighbourhoods $U$ and $V$ of $x$, the map of (3) is constant on $U\cap V$.
 
 (4) This follows from condition (b) of {prf:ref}`prop-locally-constant-criteria`, because $(f\circ u)^{-1}(T)=u^{-1}(f^{-1}(T))$ for $T\subseteq S$.
 
@@ -63,7 +63,7 @@ Let $X$ and $Y$ be topological spaces, $S$ and $T$ sets and $f\colon X\to S$ a m
 :::{prf:proposition} Locally constant maps and connected sets
 :label: prop-locally-constant-connected
 
-Let $X$ be a topological space, $S$ a set and $f\colon X\to S$ a map.
+Let $X$ be a topological space, $S$ a set, and $f\colon X\to S$ a map.
 
 1. If $f$ is locally constant, it is constant on every preconnected subset of $X$. So if $X$ is preconnected, $f$ is locally constant if and only if it is
    constant.
@@ -153,7 +153,7 @@ homeomorphism ({prf:ref}`thm-compact-to-hausdorff`).
 :::{prf:theorem} Clopen subsets of products
 :label: thm-clopen-boxes
 
-Let $X$ be a topological space, $Y$ a compact space and $W$ a clopen subset of $X\times Y$.
+Let $X$ be a topological space, $Y$ a compact space, and $W$ a clopen subset of $X\times Y$.
 
 1. For every $(a,b)\in W$ there are clopen sets $U\subseteq X$ and $V\subseteq Y$ with $(a,b)\in U\times V\subseteq W$.
 1. If $X$ is also compact, there are clopen sets $U_1,\dots,U_n\subseteq X$ and $V_1,\dots,V_n\subseteq Y$ with
@@ -177,7 +177,7 @@ the set of its finite subsets ({prf:ref}`prop-countable-sets`).
 :::
 
 Without a compact factor (1) is not true: there are a locally compact subspace $X$ of
-$\mathbb{R}^2$, a countable subspace $Z$ of $\mathbb{R}$ and a clopen subset of $X\times Z$ that
+$\mathbb{R}^2$, a countable subspace $Z$ of $\mathbb{R}$, and a clopen subset of $X\times Z$ that
 is not a union of products of clopen sets. This is given here without proof.
 
 :::{prf:proposition} Spaces with countably many clopen subsets

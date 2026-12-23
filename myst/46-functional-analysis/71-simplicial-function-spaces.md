@@ -20,7 +20,7 @@ counterexamples are function spaces on the porcupines of [](#sec-graph-porcupine
 
 Throughout the section $K$ is a nonempty compact Hausdorff space and $\mathbb{F}$ is
 $\mathbb{R}$ or $\mathbb{C}$. For a separating subspace $H$ of $C(K,\mathbb{F})$ we use the
-notation $X$, $\varphi$, $\theta$, $M_\psi(H)$ and $\operatorname{Ch}_H(K)$ of
+notation $X$, $\varphi$, $\theta$, $M_\psi(H)$, and $\operatorname{Ch}_H(K)$ of
 {prf:ref}`def-separating-subspace`.
 
 (sec-dilations)=
@@ -85,7 +85,7 @@ Let $H\neq0$ be a simplicial subspace of $C(K,\mathbb{F})$.
 
 :::{prf:proof}
 Since $X\neq\{0\}$, the extreme points of $X$ have norm one. If $s,t\in\operatorname{Ch}_H(K)$,
-$\gamma\in S_{\mathbb{F}}$ and $\gamma\varphi(t)=\varphi(s)$, then
+$\gamma\in S_{\mathbb{F}}$, and $\gamma\varphi(t)=\varphi(s)$, then
 $\gamma\delta_t\in M_{\varphi(s)}(H)$, and $\gamma\delta_t$ is an $H$-boundary measure, since
 the point mass at an extreme point is maximal by {prf:ref}`prop-maximal-measures`(3). So
 $\gamma\delta_t=\omega_s$. With $t=s$ and $\gamma=1$ this is (1), and in general
@@ -104,7 +104,7 @@ $\mathcal{F}$ contains every bounded Baire function.
 
 :::{prf:proof}
 Let $\mathcal{D}$ be the set of the Baire sets whose indicator function is in $\mathcal{F}$. It
-contains $K$, the complements of its elements and the countable unions of its disjoint elements.
+contains $K$, the complements of its elements, and the countable unions of its disjoint elements.
 For $f\in C(K,\mathbb{F})$ the indicator function of $\{f\neq0\}$ is the limit of the functions
 $\min(1,n|f|)$, so $\{f\neq0\}\in\mathcal{D}$. These sets are closed under finite intersections
 and generate the $\sigma$-algebra of the Baire sets. So $\mathcal{D}$ contains all Baire sets,
@@ -366,7 +366,7 @@ $$
 If (1) holds, then $t\mapsto\overline{u_j(t)}\,D(fh_j)(t)$ with $j=j_n(t)$ is $\mu$-measurable
 on $K_0$, so its limit $\tilde Df$ is $\mu$-measurable. As $\mu$ is arbitrary, (2) follows, and
 in the same way (2) implies (1). Clearly (3) implies (1). If (1) and (2) hold,
-$\mu\in M_{\varphi(t)}(H)$ and $f$ is a bounded Baire function, then $Df$ and $\tilde Df$ are
+$\mu\in M_{\varphi(t)}(H)$, and $f$ is a bounded Baire function, then $Df$ and $\tilde Df$ are
 universally measurable and $\mu(Df)=(D^*\mu)(f)=\omega_t(f)=Df(t)$ by
 {prf:ref}`prop-dilation-measures`. So $Df$ is $H$-affine.
 :::
@@ -562,7 +562,7 @@ Baire functions.
 :::{prf:lemma}
 :label: lem-lindelof-extension
 
-Let $T$ be a compact Hausdorff space, $Z\subseteq T$ a Lindelöf subspace and
+Let $T$ be a compact Hausdorff space, $Z\subseteq T$ a Lindelöf subspace, and
 $u\colon Z\to\mathbb{F}$ a bounded continuous function. There is a bounded Baire function $U$ on
 $T$ that agrees with $u$ on $Z$.
 :::
@@ -607,7 +607,7 @@ $Z$ with $\operatorname{ext}X\subseteq Z\subseteq\theta(S_{\mathbb{F}}\times K)$
 $\theta^{-1}(z)$ has exactly one element for every $z\in Z$.
 
 1. For every bounded Baire function $f$ on $K$ the functions $Df$ and $\tilde Df$ are Borel
-   functions, $Df$ is $H$-affine, $D(Df)=Df$ and $\tilde D(\tilde Df)=\tilde Df$.
+   functions, $Df$ is $H$-affine, $D(Df)=Df$, and $\tilde D(\tilde Df)=\tilde Df$.
 2. The maps $D^*$ and $\tilde D^*$ of {prf:ref}`prop-dilation-measures` are
    projections of $M(K,\mathbb{F})$ onto the subspace of the $H$-boundary measures. So for
    $\mu\in M(K,\mathbb{F})$ each of the equations $D^*\mu=\mu$ and $\tilde D^*\mu=\mu$ holds if and
@@ -693,7 +693,7 @@ Lindelöf, and so is its image $\operatorname{ext}X$ under $\theta$; see
 ## Dilations on porcupines
 
 We compute the dilations for the spaces $H_g$ of {prf:ref}`def-graph-porcupine`. Recall
-that $L$ is a compact Hausdorff space, $\Gamma$ a closed subgroup of $S_{\mathbb{F}}$ and
+that $L$ is a compact Hausdorff space, $\Gamma$ a closed subgroup of $S_{\mathbb{F}}$, and
 $g\colon L\to\Gamma$ any function. For a bounded function $f$ on $K_g$ and $t\in L$ let
 
 $$
@@ -705,13 +705,13 @@ be the mean of $f$ at the two spikes over $t$.
 :::{prf:proposition}
 :label: prop-porcupine-simplicial
 
-Let $L$, $\Gamma$ and $g$ be as in {prf:ref}`def-graph-porcupine`.
+Let $L$, $\Gamma$, and $g$ be as in {prf:ref}`def-graph-porcupine`.
 
 1. If $x$ is a spike, then $M_{\varphi(x)}(H_g)$ contains only the point mass at $x$, which
    is an $H_g$-boundary measure. If $x=(t,s,0)$, then $M_{\varphi(x)}(H_g)$ consists of the
    measures $\mu$ with
    $\mu(f)=s\int_\Gamma\overline{s'}f(t,s',0)\,d\lambda(s')+c\,s\,\overline{g(t)}\,m_f(t)$ for
-   $f\in C(K_g,\mathbb{F})$, where $\lambda\in M^+(\Gamma)$, $c\geq0$ and $\lambda(\Gamma)+c=1$.
+   $f\in C(K_g,\mathbb{F})$, where $\lambda\in M^+(\Gamma)$, $c\geq0$, and $\lambda(\Gamma)+c=1$.
    Among them the only $H_g$-boundary measure is the one with $\lambda=0$.
 2. $H_g$ is simplicial, and $A_c(H_g)=H_g$. If $f$ is a bounded universally measurable
    function on $K_g$, then
@@ -725,7 +725,7 @@ Let $L$, $\Gamma$ and $g$ be as in {prf:ref}`def-graph-porcupine`.
 3. If $f\in C(K_g,\mathbb{F})$, then $m_f(t)=f(t,g(t),0)$ for all but countably many
    $t\in L$.
 4. Let $K_1$ and $H_1$ be the porcupine and the function space for the same space $L$, the
-   trivial group and the constant function $1$. The formula $(Jh)(t,s,j)=s\,h(t,1,j)$ defines an
+   trivial group, and the constant function $1$. The formula $(Jh)(t,s,j)=s\,h(t,1,j)$ defines an
    isometric linear map $J$ of $H_1$ onto $H_g$.
 5. Let $\alpha\in S_{\mathbb{F}}$ and $y=\theta(\alpha,x)$. If $x$ is a spike, then
    $(\alpha,x)$ is the only element of $\theta^{-1}(y)$. If $x=(t,s,0)$, then $\theta^{-1}(y)$
@@ -735,7 +735,7 @@ Let $L$, $\Gamma$ and $g$ be as in {prf:ref}`def-graph-porcupine`.
 
 :::{prf:proof}
 We use the functions $h_u(t,s,j)=s\,u(t)$, $u\in C(L,\mathbb{F})$, and the function $v_t$ that
-is $1$ at $(t,g(t),1)$, $-1$ at $(t,g(t),-1)$ and $0$ elsewhere. They are in $H_g$. By
+is $1$ at $(t,g(t),1)$, $-1$ at $(t,g(t),-1)$, and $0$ elsewhere. They are in $H_g$. By
 {prf:ref}`prop-graph-porcupine`(2) every evaluation has norm one.
 
 (1) Let $x=(t,g(t),j)$ be a spike. The function $h=\frac12(\overline{g(t)}\,h_1+j\,v_t)$ is $1$
@@ -778,14 +778,14 @@ $Jh=k$.
 (5) Let $\alpha\varphi(x)=\beta\varphi(x')$ with $x=(t,s,j)$ and $x'=(t',s',j')$. The functions
 $h_u$ give $\alpha s\,u(t)=\beta s'\,u(t')$ for all $u\in C(L,\mathbb{F})$, so $t=t'$ and
 $\alpha s=\beta s'$. If $j\neq0$, then $s=g(t)$ and $\beta v_t(x')=\alpha v_t(x)=\alpha j\neq0$.
-So $x'$ is a spike over $t$, $s'=g(t)$, $\alpha=\beta$ and $j=j'$. If $j=0$, then $j'=0$ by
+So $x'$ is a spike over $t$, $s'=g(t)$, $\alpha=\beta$, and $j=j'$. If $j=0$, then $j'=0$ by
 symmetry. Conversely $\varphi(t,s,0)=s\,\overline{s'}\,\varphi(t,s',0)$.
 :::
 
 :::{prf:theorem} Dilations on porcupines
 :label: thm-porcupine-dilations
 
-Let $L$, $\Gamma$ and $g$ be as in {prf:ref}`def-graph-porcupine`.
+Let $L$, $\Gamma$, and $g$ be as in {prf:ref}`def-graph-porcupine`.
 
 1. The following are equivalent: $g$ is a Borel function; $Df$ is a Borel function for every
    $f\in C(K_g,\mathbb{F})$; $\tilde Df$ is a Borel function for every $f\in C(K_g,\mathbb{F})$.
@@ -833,7 +833,7 @@ not Borel functions, and $Df$ is not $H$-affine.
 
 :::{prf:proof}
 Let $L=[0,1]$ and $\Gamma=\{1,-1\}$, let $A\subseteq[0,1]$ be a set that is not Lebesgue
-measurable, and let $g$ be $1$ on $A$ and $-1$ on its complement. Let $K=K_g$, $H=H_g$ and
+measurable, and let $g$ be $1$ on $A$ and $-1$ on its complement. Let $K=K_g$, $H=H_g$, and
 $f(t,s,j)=\frac12(1+s)$. By {prf:ref}`prop-graph-porcupine`(2)
 and {prf:ref}`prop-porcupine-simplicial`(2), $H$ has the stated properties, and the two dilations of
 $f$ at $(t,1,0)$ are $g(t)m_f(t)$ and $m_f(t)$. Both numbers are $1$ if $t\in A$ and $0$ if
@@ -866,7 +866,7 @@ injective.
 :::{prf:example}
 :label: ex-one-extra-point
 
-Let $K_1$ and $H_1$ be the porcupine and the function space for $L=[0,1]$, $\Gamma=\{1\}$ and
+Let $K_1$ and $H_1$ be the porcupine and the function space for $L=[0,1]$, $\Gamma=\{1\}$, and
 $g=1$, and let $x_0=(0,1,0)$. Let $K$ be the disjoint union of $K_1$ and a point $x_1$, and let
 
 $$
@@ -942,7 +942,7 @@ $\varphi_*|\mu|=R_*\sigma$. Suppose that $R_*\sigma$ is maximal and $\sigma\prec
 $X_i$. If $c$ is a continuous convex function on $X$, then so is $c\circ R$ on $X_i$. So
 $R_*\sigma\prec R_*\sigma'$, hence $R_*\sigma=R_*\sigma'$, and $\sigma=\sigma'$ because
 $E\circ R$ is the identity. Conversely suppose that $\sigma$ is maximal and $R_*\sigma\prec\nu$
-on $X$. The function $y\mapsto|y(k_i)|$ on $X$ is continuous, convex and at most $1$, and it is
+on $X$. The function $y\mapsto|y(k_i)|$ on $X$ is continuous, convex, and at most $1$, and it is
 $1$ on $R(\varphi_i(K_i))$. So its integral with respect to $\nu$ is at least
 $\sigma(X_i)=\nu(X)$, and $\nu$ is carried by the set where it is $1$, which is contained in the
 compact set $R(X_i)$. Hence $\nu=R_*\nu'$ for $\nu'=E_*\nu$. If $c$ is a continuous convex
@@ -969,7 +969,7 @@ function $Df$ is $H$-affine, and in particular it is universally measurable.
 For $1\leq\xi<\omega_1$ let $A_\xi\subseteq[0,1]$ be a Borel set that is not in
 $\boldsymbol{\Delta}^0_\xi([0,1])$, which exists by {prf:ref}`thm-hierarchy-proper`. Let
 $g_\xi$ be $1$ on $A_\xi$ and $-1$ on its complement. Let $K_\xi$ and $H_\xi$ be the porcupine
-and the function space for $L=[0,1]$, $\Gamma=\{1,-1\}$ and $g_\xi$. The function
+and the function space for $L=[0,1]$, $\Gamma=\{1,-1\}$, and $g_\xi$. The function
 $(t,s,j)\mapsto s$ is in $H_\xi$, and $H_\xi$ is simplicial with $A_c(H_\xi)=H_\xi$ by
 {prf:ref}`prop-porcupine-simplicial`. Let $K$ and $H$ be as in
 {prf:ref}`lem-sum-simplicial`. Since all functions in $H$ vanish at $\infty$, $H$ contains no
@@ -1045,7 +1045,7 @@ function $\tilde Df$ is a Borel function, and whether for real scalars $Df$ is a
 and $H$-affine (Question 7.10 of {cite}`KalendaSpurny2025`).
 {prf:ref}`cor-nonmeasurable-dilations` answers these questions in the negative. It is due to
 Lupini, as are {prf:ref}`thm-dilation-measurability`, {prf:ref}`thm-signed-to-total`,
-{prf:ref}`thm-regular-dilations`, {prf:ref}`thm-porcupine-dilations` and
+{prf:ref}`thm-regular-dilations`, {prf:ref}`thm-porcupine-dilations`, and
 {prf:ref}`thm-total-not-signed`. They are from a preprint of 2026 that has not been refereed
 {cite:p}`LupiniBoundaryMeasures2026`. Some of them are more general here; the preprint states
 {prf:ref}`thm-porcupine-dilations` for $L=[0,1]$ and $\Gamma=\{1,-1\}$.
@@ -1060,7 +1060,7 @@ one that the set of the points with a unique boundary measure need not be univer
 (Example 4.1 and Remark 4.2(a) of {cite}`Kraus2011`). Rondoš and Spurný constructed a bounded
 continuous function on the extreme points of a simplex that has no affine Borel extension
 (Example 4.1 of {cite}`RondosSpurny2021`). The continuous functions and several classes of
-measurable functions on porcupines with $\Gamma=\{1\}$ were described by Kalenda, Rondoš and
+measurable functions on porcupines with $\Gamma=\{1\}$ were described by Kalenda, Rondoš, and
 Spurný (Proposition 14.1 of {cite}`KalendaRondosSpurny2025`).
 
 The dilation of functions on the dual ball of a predual of $L_1(m)$, at the end of the section,

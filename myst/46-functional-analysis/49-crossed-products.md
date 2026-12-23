@@ -16,7 +16,7 @@ dual action.
 :label: def-cstar-dynamical-system
 
 A *C\*-dynamical system*, or *covariant system*, $(A,G,\alpha)$
-consists of a C*-algebra $A$, a locally compact group $G$ and a homomorphism
+consists of a C*-algebra $A$, a locally compact group $G$, and a homomorphism
 $\alpha\colon G\to\operatorname{Aut}(A)$, $t\mapsto\alpha_t$, continuous for
 the point-norm topology; it is *separable* if $A$ is separable and $G$ is
 second countable. A *covariant
@@ -127,7 +127,7 @@ Crossed products of C*-algebras by discrete groups were introduced by Turumaru i
 {cite:p}`Turumaru1958`. Glimm considered the C*-algebras of transformation groups in 1962
 {cite:p}`Glimm1962Induced`, and Effros and Hahn studied them in detail in a memoir of 1967
 {cite:p}`EffrosHahn1967`. The crossed product by a general locally compact group is due to
-Doplicher, Kastler and Robinson, whose motives came from quantum field theory and statistical
+Doplicher, Kastler, and Robinson, whose motives came from quantum field theory and statistical
 mechanics; the correspondence of {prf:ref}`thm-covariant-representations` is in the same article
 {cite:p}`DoplicherKastlerRobinson1966`. Zeller-Meier defined the reduced crossed product for
 discrete groups in the thesis, and proved there that it is the full one when the group is

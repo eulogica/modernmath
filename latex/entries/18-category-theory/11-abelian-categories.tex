@@ -24,7 +24,7 @@ object is initial if and only if it is terminal, in which case it is a
 groups $\mathrm{Hom}(A,B)$; and a product of two objects $A,B$ exists if and
 only if their coproduct exists, both being given by an object $A\oplus B$ with
 morphisms $p_A,p_B$ out of it and $s_A,s_B$ into it such that $p_As_A=1_A$,
-$p_Bs_B=1_B$, $p_As_B=0$, $p_Bs_A=0$ and $s_Ap_A+s_Bp_B=1_{A\oplus B}$, a
+$p_Bs_B=1_B$, $p_As_B=0$, $p_Bs_A=0$, and $s_Ap_A+s_Bp_B=1_{A\oplus B}$, a
 \emph{biproduct}. An \emph{additive category} is a
 preadditive category with a zero object $0$ in which every pair of objects
 $A,B$ has a biproduct $A\oplus B$.
@@ -123,7 +123,7 @@ Let $\mathcal{A}$ be an abelian category.
 
 \begin{definition}[Exact sequences]\label{def:exact-sequence}
 \uses{thm:abelian-properties}
-\source{\cite[Definitions~1.8.1, 1.8.4 and~1.8.6]{Borceux1994Vol2};
+\source{\cite[Definitions~1.8.1, 1.8.4, and~1.8.6]{Borceux1994Vol2};
   \cite[Proposition~1.8.5]{Borceux1994Vol2};
   \cite[Proposition~1.8.7 and Definition~1.8.8]{Borceux1994Vol2}}
 In an abelian category, a composable pair $A\xrightarrow{f}B\xrightarrow{g}C$
@@ -141,7 +141,7 @@ inverse, equivalently if $B\cong A\oplus C$ compatibly with $f$ and $g$.
 \uses{def:exact-sequence}
 \source{\cite[Lemmas~1.10.3--1.10.9]{Borceux1994Vol2}; \cite[Section~1.9]{Borceux1994Vol2}}
 In an abelian category the five lemma, the short five lemma, the nine lemma,
-the Noether isomorphism theorems and the snake lemma hold. They can be proved with
+the Noether isomorphism theorems, and the snake lemma hold. They can be proved with
 pseudo-elements, morphisms into an object used in place of its elements.
 \end{theorem}
 
@@ -171,7 +171,7 @@ right exact and a right adjoint is left exact.
 \uses{def:exact-functor-abelian, def:full-faithful}
 \source{\cite[Theorem~1.14.9]{Borceux1994Vol2}; \cite[Theorem~E.5.2]{Riehl2016};
   \cite[pp.~xi and~86]{Borceux1994Vol2}}
-Every small abelian category has a full, faithful and exact embedding in the
+Every small abelian category has a full, faithful, and exact embedding in the
 category of modules over some ring.
 It allows diagram lemmas in a small abelian
 category to be proved by chasing elements of modules.
@@ -234,7 +234,7 @@ definition, and developed the theory to unite the cohomology of sheaves
 with the derived functors of functors of modules. Riehl \cite[p.~223]{Riehl2016} also credits
 Buchsbaum with the notion and Grothendieck with its development, and gives as the aim a uniform
 treatment of the coefficients of the cohomology theories of the time.
-The definition by kernels, cokernels and the
+The definition by kernels, cokernels, and the
 comparison of coimage and image, which Definition~\ref{def:abelian-category} follows, is the one
 given there, by the axioms AB~1) and AB~2). The name abelian, which goes back to Mac Lane,
 prevailed \cite[Appendix]{Freyd1964}. Heller \cite{Heller1958} used it for a wider class of
@@ -242,7 +242,7 @@ categories.
 
 Grothendieck also introduced the axioms AB~3) to AB~6) and generators, with the examples and
 counterexamples of Example~\ref{ex:grothendieck-axioms}, and noted that Hausdorff topological
-modules do not form an abelian category \cite[\S\S1.4, 1.5 and~1.9]{Grothendieck1957}. The proof
+modules do not form an abelian category \cite[\S\S1.4, 1.5, and~1.9]{Grothendieck1957}. The proof
 there of Theorem~\ref{thm:grothendieck-injectives} extends an argument of Baer \cite{Baer1940},
 who had embedded every abelian group with a ring of operators in one that is a direct summand of
 every group containing it \cite[Appendix]{Freyd1964}. The name Grothendieck category came later;
@@ -251,7 +251,7 @@ Kashiwara and Schapira
 injectives.
 
 Exact embeddings of small abelian categories in the category of abelian groups were obtained about
-1960 by Freyd, Heron and Lubkin, by different proofs \cite{Lubkin1960}, \cite[Introduction and
+1960 by Freyd, Heron, and Lubkin, by different proofs \cite{Lubkin1960}, \cite[Introduction and
 Appendix]{Freyd1964}. Mitchell \cite{Mitchell1964} proved that a full, exact embedding in a
 category of modules exists, which is Theorem~\ref{thm:freyd-mitchell}, and observed that
 statements on the existence of morphisms can then be transferred as well. The book of Freyd
@@ -264,5 +264,5 @@ Proposition~\ref{prop:additive-structure-unique} the text follows Borceux
 isomorphic. The rest also follows mainly Chapter~1 of that book \cite{Borceux1994Vol2}, with
 pseudo-elements for the diagram lemmas. The book of Riehl \cite{Riehl2016} is used for adjoint
 functors and for the name of the embedding theorem, and the terms for additive categories agree
-with those of Schneiders \cite{Schneiders1999}, Lupini \cite{Lupini2024Heart} and Casarosa,
-Codenotti and Lupini \cite{CasarosaCodenottiLupini2026}.
+with those of Schneiders \cite{Schneiders1999}, Lupini \cite{Lupini2024Heart}, and Casarosa,
+Codenotti, and Lupini \cite{CasarosaCodenottiLupini2026}.

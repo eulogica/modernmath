@@ -2,11 +2,11 @@
 
 A first-order language is a list of symbols for functions and relations, and a
 structure for the language is a set on which these symbols are interpreted. Groups,
-rings, ordered sets and graphs are structures for suitable languages, and the notions
-of homomorphism, substructure, generated substructure and quotient can be set up once
+rings, ordered sets, and graphs are structures for suitable languages, and the notions
+of homomorphism, substructure, generated substructure, and quotient can be set up once
 for all of them. This entry defines languages and structures
 (Definitions~\ref{def:first-order-language} and~\ref{def:first-order-structure} and
-Example~\ref{ex:first-order-structures}), homomorphisms, embeddings and isomorphisms
+Example~\ref{ex:first-order-structures}), homomorphisms, embeddings, and isomorphisms
 (Definition~\ref{def:structure-homomorphism},
 Propositions~\ref{prop:structure-homomorphisms-basic}
 and~\ref{prop:transport-of-structure}), also for the empty language
@@ -71,7 +71,7 @@ relation symbol $E$. A graph, given by a set $V$ of vertices and a symmetric irr
 adjacency relation on $V$, is an $L$-structure, with $E$ interpreted by adjacency. A
 partially ordered set is an $L$-structure, with $E$ interpreted by the order; one then
 writes $\leq$ for $E$. Groups are structures for the language with a binary function
-symbol for the product, a unary function symbol for the inverse and a constant for the
+symbol for the product, a unary function symbol for the inverse, and a constant for the
 identity; not every structure for this language is a group.
 
 Every nonempty set $M$ carries an $L$-structure for every language $L$: fix $m\in M$, let
@@ -87,7 +87,7 @@ $h\colon M\to N$ be a map between the underlying sets.
 
 \begin{enumerate}
 \item The map $h$ is a \emph{homomorphism} if, for every $n\in\mathbb{N}$, every
-$n$-ary function symbol $f$, every $n$-ary relation symbol $R$ and every
+$n$-ary function symbol $f$, every $n$-ary relation symbol $R$, and every
 $\bar a\in M^n$,
 \[
 h\bigl(f^M(\bar a)\bigr)=f^N\bigl(h(\bar a)\bigr)
@@ -107,7 +107,7 @@ $M\cong N$. An \emph{automorphism} of $M$ is an isomorphism $M\to M$.
 \begin{proposition}[Basic properties of homomorphisms]\label{prop:structure-homomorphisms-basic}
 \uses{def:structure-homomorphism}
 \source{\cite[Theorem~1.2.1]{Hodges1993}}
-Let $L$ be a first-order language and let $M$, $N$ and $P$ be $L$-structures.
+Let $L$ be a first-order language and let $M$, $N$, and $P$ be $L$-structures.
 
 \begin{enumerate}
 \item The identity map of $M$ is an automorphism of $M$. If $g\colon M\to N$ and
@@ -146,7 +146,7 @@ embedding is empty.
 
 \begin{proposition}[Transport of structure]\label{prop:transport-of-structure}
 \uses{def:structure-homomorphism}
-Let $L$ be a first-order language, $M$ an $L$-structure, $X$ a set and $e\colon M\to X$ a
+Let $L$ be a first-order language, $M$ an $L$-structure, $X$ a set, and $e\colon M\to X$ a
 bijection. The interpretations
 \[
 f^X(\bar x)=e\bigl(f^M(e^{-1}(\bar x))\bigr)
@@ -177,7 +177,7 @@ Let $L$ be the empty language and let $M$ and $N$ be sets, regarded as $L$-struc
 \begin{proof}
 \uses{def:cardinality}
 Since $L$ has no symbols, every map $M\to N$ is a homomorphism, the embeddings are the
-injective maps and the isomorphisms are the bijections. An injection $M\to N$ exists if
+injective maps, and the isomorphisms are the bijections. An injection $M\to N$ exists if
 and only if $|M|\leq|N|$, and a bijection exists if and only if $|M|=|N|$.
 \end{proof}
 
@@ -186,7 +186,7 @@ and only if $|M|\leq|N|$, and a bijection exists if and only if $|M|=|N|$.
 \source{\cite[Lemma~1.2.2]{Hodges1993}}
 Let $L$ be a first-order language and $M$ an $L$-structure. A subset $S\subseteq M$ is
 \emph{closed} under the functions of $M$ if $f^M(\bar a)\in S$ for every
-$n\in\mathbb{N}$, every $n$-ary function symbol $f$ of $L$ and every $\bar a\in S^n$; in
+$n\in\mathbb{N}$, every $n$-ary function symbol $f$ of $L$, and every $\bar a\in S^n$; in
 particular $S$ contains $c^M$ for every constant $c$. A \emph{substructure} of $M$ is a
 subset $S$ of $M$ that is closed under the functions of $M$, with the $L$-structure given
 by
@@ -248,7 +248,7 @@ only if it contains every $\langle A_i\rangle$. So
 $\langle\bigcup_iA_i\rangle$ is the least upper bound of the $\langle A_i\rangle$. For
 $A_i=S_i$ this is the second statement, since $\langle S_i\rangle=S_i$.
 
-(4) Let $S=\bigcup_iS_i$, let $f$ be an $n$-ary function symbol and
+(4) Let $S=\bigcup_iS_i$, let $f$ be an $n$-ary function symbol, and
 $\bar a=(a_1,\dots,a_n)\in S^n$. Choose $i_1,\dots,i_n\in I$ with $a_j\in S_{i_j}$. Since
 $I$ is nonempty and the family is directed, induction on $n$ gives $k\in I$ with
 $S_{i_1}\cup\dots\cup S_{i_n}\subseteq S_k$; for $n=0$ any $k\in I$ will do. So
@@ -269,7 +269,7 @@ $\langle A\rangle$, that is, $h(\langle A\rangle)\subseteq\langle h(A)\rangle$.
 \begin{proposition}[Homomorphisms and substructures]\label{prop:substructures-and-homomorphisms}
 \uses{prop:substructure-lattice, def:structure-homomorphism}
 \source{\cite[Lemma~1.1.7]{TentZiegler2012}}
-Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures and let
+Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures, and let
 $h\colon M\to N$ be a homomorphism.
 
 \begin{enumerate}
@@ -288,7 +288,7 @@ surjective, then $h(h^{-1}(T))=T$ for every $T\leq N$.
 
 \begin{proof}
 \uses{prop:substructure-lattice, prop:structure-homomorphisms-basic}
-(1) Let $E=\{x\in M:g(x)=h(x)\}$, let $f$ be an $n$-ary function symbol and
+(1) Let $E=\{x\in M:g(x)=h(x)\}$, let $f$ be an $n$-ary function symbol, and
 $\bar a\in E^n$. Since $g(\bar a)=h(\bar a)$,
 $g(f^M(\bar a))=f^N(g(\bar a))=f^N(h(\bar a))=h(f^M(\bar a))$, so $f^M(\bar a)\in E$. If
 $A\subseteq E$, then $\langle A\rangle\subseteq E$ by
@@ -310,7 +310,7 @@ By (2), applied twice, $h$ restricts to an embedding $S\to h(S)$, which is surje
 \begin{theorem}[Generated substructures]\label{thm:generated-substructure-cardinality}
 \uses{prop:substructure-lattice, def:cardinality}
 \source{\cite[Theorem~1.2.3]{Hodges1993}; \cite[Corollary~1.2.7]{TentZiegler2012}}
-Let $L$ be a first-order language, $M$ an $L$-structure and $A\subseteq M$. Let $F$ be
+Let $L$ be a first-order language, $M$ an $L$-structure, and $A\subseteq M$. Let $F$ be
 the set of function symbols of $L$. The substructure generated by $A$ satisfies
 \[
 |\langle A\rangle|\leq\max(|A|,|F|,\aleph_0)\leq\max(|A|,|L|,\aleph_0).
@@ -437,7 +437,7 @@ Let $\varphi\colon L\to L'$ be a language map and $M'$ an $L'$-structure. The
 set and with $f^M=\varphi(f)^{M'}$ and $R^M=\varphi(R)^{M'}$ for all symbols $f$ and $R$
 of $L$. If $L\subseteq L'$, it is written $M'|L$. An \emph{expansion} of an $L$-structure
 $M$ along $\varphi$ is an $L'$-structure whose reduct along $\varphi$ is $M$. A map that
-is a homomorphism, an embedding or an isomorphism of $L'$-structures is one of their
+is a homomorphism, an embedding, or an isomorphism of $L'$-structures is one of their
 reducts, since every symbol of $L$ is interpreted in the reduct by the interpretation of
 a symbol of $L'$.
 
@@ -467,7 +467,7 @@ map $L(A)\to L'(A)$ that sends every constant $a\in A$ to itself.
 
 \begin{proposition}[Expansions and parameters]\label{prop:language-expansion-basic}
 \uses{def:language-expansion, prop:substructure-lattice, def:cardinal-operations}
-Let $L$ and $L'$ be first-order languages, $\varphi\colon L\to L'$ a language map and $M$
+Let $L$ and $L'$ be first-order languages, $\varphi\colon L\to L'$ a language map, and $M$
 an $L$-structure.
 
 \begin{enumerate}
@@ -479,7 +479,7 @@ substructure of $M$.
 \item Let $A\subseteq M$. The substructures of $M_A$ are the substructures of $M$ that
 contain $A$. For every $B\subseteq M$, the substructure of $M_A$ generated by $B$ is the
 substructure $\langle A\cup B\rangle$ of $M$ generated by $A\cup B$.
-\item Let $A\subseteq M$, let $N$ be an $L$-structure and $h\colon M\to N$ an embedding of
+\item Let $A\subseteq M$, let $N$ be an $L$-structure, and $h\colon M\to N$ an embedding of
 $L$-structures. The map $h$ is an embedding of $L(A)$-structures from $M_A$ to
 $(N,h|_A)$.
 \end{enumerate}
@@ -513,10 +513,10 @@ new relation symbols.
 
 \begin{definition}[Congruence, quotient structure]\label{def:structure-congruence}
 \uses{def:first-order-structure}
-Let $L$ be a first-order language, $M$ an $L$-structure and $\sim$ an equivalence relation
+Let $L$ be a first-order language, $M$ an $L$-structure, and $\sim$ an equivalence relation
 on $M$. For $\bar a,\bar b\in M^n$ write $\bar a\sim\bar b$ if $a_i\sim b_i$ for
 $1\leq i\leq n$. The relation $\sim$ is a \emph{congruence} of $M$ if for every
-$n\in\mathbb{N}$, all $n$-ary symbols $f$ and $R$ of $L$ and all $\bar a,\bar b\in M^n$
+$n\in\mathbb{N}$, all $n$-ary symbols $f$ and $R$ of $L$, and all $\bar a,\bar b\in M^n$
 with $\bar a\sim\bar b$,
 \[
 f^M(\bar a)\sim f^M(\bar b)\qquad\text{and}\qquad
@@ -535,7 +535,7 @@ which do not depend on the choice of the representatives
 
 \begin{proposition}[Quotient structures]\label{prop:quotient-structure}
 \uses{def:structure-congruence, def:structure-homomorphism}
-Let $L$ be a first-order language, $M$ an $L$-structure and $\sim$ a congruence of $M$.
+Let $L$ be a first-order language, $M$ an $L$-structure, and $\sim$ a congruence of $M$.
 The interpretations of the symbols of $L$ in the quotient structure $M/{\sim}$ are well
 defined. The quotient map $\pi\colon M\to M/{\sim}$, $\pi(a)=[a]$, is a surjective
 homomorphism, and $R^{M/{\sim}}(\pi(\bar a))$ holds if and only if $R^M(\bar a)$ holds,
@@ -587,10 +587,10 @@ the first chapter of Tent and Ziegler \cite[Lemma~1.1.7 and Corollary~1.2.7]{Ten
 
 The statements of this entry are formalised in Mathlib, in the files
 \texttt{Mathlib/ModelTheory/Basic.lean} and
-\texttt{Mathlib/ModelTheory/LanguageMap.lean} (by Aaron Anderson, Jesse Michael Han
+\texttt{Mathlib/ModelTheory/LanguageMap.lean} (by Aaron Anderson, Jesse Michael Han,
 and Floris van Doorn), \texttt{Mathlib/ModelTheory/Substructures.lean} (by Aaron
 Anderson and Gabin Kolly), and \texttt{Mathlib/ModelTheory/Bundled.lean},
-\texttt{Mathlib/ModelTheory/FinitelyGenerated.lean} and
+\texttt{Mathlib/ModelTheory/FinitelyGenerated.lean}, and
 \texttt{Mathlib/ModelTheory/Quotients.lean} (by Aaron Anderson). As the reference for
 \texttt{Basic.lean} Mathlib names the work of Han and van Doorn, who set up languages and
 structures in this way \cite[Section~2]{HanVanDoorn2019}.

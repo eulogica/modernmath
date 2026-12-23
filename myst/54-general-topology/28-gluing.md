@@ -1,5 +1,5 @@
 (sec-gluing)=
-# Coherent topologies, open covers and gluing
+# Coherent topologies, open covers, and gluing
 
 The topology of a space is often determined by subspaces. It is coherent with a set
 $\mathcal{S}$ of subsets if a set is open as soon as its trace on every member of $\mathcal{S}$
@@ -49,7 +49,7 @@ $S$, and $f^{-1}(W)$ is open. So $f$ is continuous ({prf:ref}`thm-continuity-cri
 (c) implies (a): let $U\subseteq X$ be a set such that $U\cap S$ is open in $S$ for every
 $S\in\mathcal{S}$. Let $Y=\{0,1\}$ with the topology $\{\emptyset,\{1\},Y\}$ and let $f\colon X\to Y$
 take the value $1$ on $U$ and $0$ on $X\setminus U$. For $S\in\mathcal{S}$ the sets
-$(f|_S)^{-1}(\emptyset)=\emptyset$, $(f|_S)^{-1}(\{1\})=U\cap S$ and $(f|_S)^{-1}(Y)=S$ are open in
+$(f|_S)^{-1}(\emptyset)=\emptyset$, $(f|_S)^{-1}(\{1\})=U\cap S$, and $(f|_S)^{-1}(Y)=S$ are open in
 $S$, so $f$ is continuous on $S$. By (c), $f$ is continuous, and $U=f^{-1}(\{1\})$ is open.
 :::
 
@@ -91,7 +91,7 @@ $x\in F$. Thus $F$ is sequentially closed, and it is closed because $X$ is a seq
 :::{prf:proposition} Properties local on the target
 :label: prop-local-on-the-target
 
-Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map and $(V_i)_{i\in I}$ a family of open
+Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map, and $(V_i)_{i\in I}$ a family of open
 subsets of $Y$ whose union is $Y$. For $i\in I$ let $f_i\colon f^{-1}(V_i)\to V_i$ be the map of
 subspaces that agrees with $f$.
 
@@ -101,7 +101,7 @@ subspaces that agrees with $f$.
    in $Y$ if and only if
    the image of $f_i$ is dense in $V_i$ for every $i\in I$.
 1. If $f$ is continuous, then $f$ is an inducing map, an embedding, an open embedding, a closed
-   embedding or a homeomorphism if and only if $f_i$ is one for every $i\in I$.
+   embedding, or a homeomorphism if and only if $f_i$ is one for every $i\in I$.
 
 :::
 
@@ -125,7 +125,7 @@ $W\cap V_i$ meets $f(X)$. So $f(X)$ is dense ({prf:ref}`prop-dense`).
 
 (3) Let $f$ be inducing. The open sets of $f^{-1}(V_i)$ are the sets
 $f^{-1}(W)\cap f^{-1}(V_i)=f_i^{-1}(W\cap V_i)$ with $W\subseteq Y$ open, so $f_i$ is inducing.
-Conversely, let $f$ be continuous, let every $f_i$ be inducing and let $U\subseteq X$ be open. For
+Conversely, let $f$ be continuous, let every $f_i$ be inducing, and let $U\subseteq X$ be open. For
 every $i$ there is an open set $W_i$ of $V_i$ with $U\cap f^{-1}(V_i)=f_i^{-1}(W_i)=f^{-1}(W_i)$. The
 set $W=\bigcup_iW_i$ is open in $Y$, and $U=f^{-1}(W)$. So $f$ is inducing.
 
@@ -190,7 +190,7 @@ Let $(X_i)$, $(X_{ij})$, $(h_{ij})$ be gluing data with index set $I$.
 $h_{ji}(h_{ij}(x))=h_{ii}(x)=x$. So $h_{ji}\circ h_{ij}$ is the identity of $X_{ij}$, and by symmetry
 $h_{ij}\circ h_{ji}$ is that of $X_{ji}$. Both maps are continuous.
 
-(2) The relation is reflexive by (i) and symmetric by (1). Let $x\in X_i$, $y\in X_j$ and $z\in X_k$
+(2) The relation is reflexive by (i) and symmetric by (1). Let $x\in X_i$, $y\in X_j$, and $z\in X_k$
 with $x\sim y$ and $y\sim z$. Then $y\in X_{ji}\cap X_{jk}$ and $h_{ji}(y)=x$, so by (ii) for the
 indices $j,i,k$, $x\in X_{ik}$ and $h_{ik}(x)=h_{jk}(y)=z$. So $x\sim z$.
 :::
@@ -232,7 +232,7 @@ $\varphi_i(x)=\varphi_j(h_{ij}(x))$ for $x\in X_{ij}$.
 identity. Let $U\subseteq X_i$ be open. By (2), $\varphi_j^{-1}(\varphi_i(U))=h_{ij}(U\cap X_{ij})$ for
 every $j\in I$. This set is open in $X_{ji}$, because $h_{ij}$ is a homeomorphism of $X_{ij}$ onto
 $X_{ji}$ ({prf:ref}`lem-gluing-relation`), hence open in $X_j$. So $\varphi_i(U)$ is open by (1). The
-continuous, injective and open map $\varphi_i$ is an open embedding
+continuous, injective, and open map $\varphi_i$ is an open embedding
 ({prf:ref}`prop-open-closed-embeddings`).
 :::
 
@@ -257,7 +257,7 @@ because $X$ is the union of the sets $\varphi_i(X_i)$ ({prf:ref}`thm-gluing`).
 :label: prop-gluing-open-cover
 
 Let $Y$ be a topological space and $(U_i)_{i\in I}$ a family of open subsets of $Y$. The subspaces
-$U_i$, the sets $U_{ij}=U_i\cap U_j$ and the identity maps $h_{ij}\colon U_i\cap U_j\to U_j\cap U_i$
+$U_i$, the sets $U_{ij}=U_i\cap U_j$, and the identity maps $h_{ij}\colon U_i\cap U_j\to U_j\cap U_i$
 are gluing data. Let $X$ be the space obtained by gluing. The map $f\colon X\to Y$ with
 $f(\varphi_i(x))=x$ for $i\in I$ and $x\in U_i$ is an open embedding with image $\bigcup_iU_i$. In
 particular, if $\bigcup_iU_i=Y$, it is a homeomorphism of $X$ onto $Y$.
@@ -269,7 +269,7 @@ inclusions $U_i\to Y$, the map $f$ exists and is continuous. If $x\in U_i$ and $
 $f(\varphi_i(x))=f(\varphi_j(y))$, then $x=y\in U_i\cap U_j$, so $\varphi_i(x)=\varphi_j(y)$ by
 {prf:ref}`thm-gluing`. So $f$ is injective. If $W\subseteq X$ is open, then $\varphi_i^{-1}(W)$ is
 open in $U_i$, hence in $Y$, and $f(W)=\bigcup_i\varphi_i^{-1}(W)$ is open. So $f$ is continuous,
-injective and open, hence an open embedding ({prf:ref}`prop-open-closed-embeddings`). Its image
+injective, and open, hence an open embedding ({prf:ref}`prop-open-closed-embeddings`). Its image
 is $\bigcup_iU_i$. A surjective embedding is a homeomorphism
 ({prf:ref}`prop-homeomorphism-criteria`).
 :::

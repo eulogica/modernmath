@@ -63,7 +63,7 @@ Let $M$ be a von Neumann algebra on a Hilbert space $H$ and $\varphi$ a bounded
 linear functional on $M$. The following are equivalent:
 
 1. there are sequences $(\xi_n)$ and $(\eta_n)$ in $H$ with
-   $\sum_n\|\xi_n\|^2<\infty$, $\sum_n\|\eta_n\|^2<\infty$ and
+   $\sum_n\|\xi_n\|^2<\infty$, $\sum_n\|\eta_n\|^2<\infty$, and
    $\varphi(x)=\sum_n\langle x\xi_n,\eta_n\rangle$ for all $x\in M$;
 1. $\varphi$ is $\sigma$-weakly continuous;
 1. $\varphi$ is $\sigma$-strongly continuous;

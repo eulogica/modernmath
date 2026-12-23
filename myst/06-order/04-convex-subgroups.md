@@ -26,7 +26,7 @@ Let $<$ be an order of a group $G$.
 1. The convex subgroups of $G$ are totally ordered by inclusion.
 1. Every union and every intersection of convex subgroups is a convex
    subgroup.
-1. If $C$ is a convex subgroup, $g\in G$ and $g^n\in C$ for some $n\neq0$,
+1. If $C$ is a convex subgroup, $g\in G$, and $g^n\in C$ for some $n\neq0$,
    then $g\in C$.
 :::
 
@@ -51,7 +51,7 @@ If the order is Archimedean and $C\neq\{1\}$ is a convex subgroup, choose
 $g>1$ in $C$; every $h>1$ satisfies $1<h<g^n$ for some $n$, so $h\in C$. If it
 is not Archimedean, choose $g,h>1$ with $g^n\leq h$ for all $n$; then
 $\{f : g^{-k}<f<g^k \text{ for some } k\}$ is a subgroup, because the order is
-invariant on both sides, it is convex, contains $g$ and does not contain $h$.
+invariant on both sides, it is convex, contains $g$, and does not contain $h$.
 :::
 
 :::{prf:definition} Locally indicable group
@@ -145,7 +145,7 @@ elements of the Hahn groups of {prf:ref}`def-hahn-group`. Fuchs remarks that the
 was very long, and that shorter ones appeared in the 1950s (Chapter IV, Section 5 of
 {cite}`Fuchs1963`). Hausner and Wendel proved the theorem for ordered vector spaces over the
 real numbers {cite:p}`HausnerWendel1952`, and Clifford observed that their method applies in
-general {cite:p}`Clifford1954`; the proof in Fuchs's book rests on it. In 1963 Conrad, Harvey
+general {cite:p}`Clifford1954`; the proof in Fuchs's book rests on it. In 1963 Conrad, Harvey,
 and Holland extended the theorem to abelian lattice-ordered groups
 {cite:p}`ConradHarveyHolland1963`.
 

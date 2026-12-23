@@ -5,7 +5,7 @@ For a discrete group, three conditions coincide: the reduced group C*-algebra is
 exact, reduced crossed products preserve equivariant short exact sequences, and the
 group acts amenably on a compact space. For a locally compact groupoid $G$
 ([](#sec-topological-groupoids)) the three become C*-exactness, that is,
-exactness of $C^*_{\mathrm{r}}(G)$, Kirchberg–Wassermann exactness and amenability
+exactness of $C^*_{\mathrm{r}}(G)$, Kirchberg–Wassermann exactness, and amenability
 at infinity ({prf:ref}`def-gex-exact` and {prf:ref}`def-gex-amenable-at-infinity`).
 Amenability at infinity implies KW-exactness, which implies C*-exactness. For second-countable étale
 groupoids all three conditions are equivalent, and equivalent to exactness of the
@@ -53,7 +53,7 @@ $G$, where $\gamma m$ is the image of a measure $m$ on $G^{s(\gamma)}$ under lef
 translation by $\gamma$. A
 *left $G$-space* is a locally compact Hausdorff space $Y$ with a continuous
 *anchor* $p\colon Y\to X$ and a continuous action $(g,y)\mapsto gy$, defined when
-$s(g)=p(y)$, with $p(gy)=r(g)$, $p(y)y=y$ and $g(hy)=(gh)y$. Its *transformation groupoid* is
+$s(g)=p(y)$, with $p(gy)=r(g)$, $p(y)y=y$, and $g(hy)=(gh)y$. Its *transformation groupoid* is
 
 $$
 Y\rtimes G=\{(y,g):p(y)=r(g)\},\qquad r(y,g)=y,\qquad s(y,g)=g^{-1}y,
@@ -648,7 +648,7 @@ is a contradiction.
 (sec-gex-property-a-of-the-range-fibers)=
 ### Property A of the range fibres
 
-Let $G$ be second-countable, locally compact, Hausdorff and étale,
+Let $G$ be second-countable, locally compact, Hausdorff, and étale,
 and set $X=G^{(0)}$. Regard its arrow set $S=G$ temporarily as
 discrete. For a compact symmetric $K\subseteq G$, put
 
@@ -814,7 +814,7 @@ or either weighted inequality persists along finitely many local
 range sections. Distinct indices stay distinct on smaller
 disjoint charts, so the off-diagonal qualification causes no
 problem. Each fibre is nonempty because $k_0^x$ is admissible.
-Properness, countability and local compactness follow. Translation
+Properness, countability, and local compactness follow. Translation
 preserves the differences $a^{-1}b$, hence preserves the space
 and acts continuously. It remains to prove openness.
 
@@ -967,7 +967,7 @@ $\phi_n\in C_c(G,[0,1])$ equal to one on $C_n\cup C_n^{-1}$,
 and $\varepsilon_n\downarrow0$. Let $\mathcal F_n$ and $\psi_n$ be
 given by {prf:ref}`lem-gex-open-kernel-space`. The countable
 fibre product $Z=\prod_X\mathcal F_n$ is second countable,
-locally compact and Hausdorff, and its anchor $\pi$ is proper:
+locally compact, and Hausdorff, and its anchor $\pi$ is proper:
 over each compact subset of $X$ it is a closed subspace of a
 countable product of compact spaces. It is surjective because
 each factor fibre is nonempty. It is open because the image
@@ -1565,7 +1565,7 @@ and $C*_dW$ is compact since $a$ is proper. Hence $p$
 is proper and onto.
 
 We detail amenability of the induced action, including the
-nonmetrizable case. Put $P=S\rtimes L$, $Q=W\rtimes N$ and
+nonmetrizable case. Put $P=S\rtimes L$, $Q=W\rtimes N$, and
 $U=T*_dW$. This is a $(P,Q)$-equivalence. Its map to $S$
 is a base change of $b$, under the homeomorphism
 
@@ -2979,7 +2979,7 @@ first. Thus they generate a free subgroup.
 For primes $p\geq5$ take the Cayley graph of
 their images in the subgroup they generate in
 $\operatorname{SL}_2(\mathbb F_p)$. It is finite,
-connected, simple and four-regular. Its order
+connected, simple, and four-regular. Its order
 is less than $p^3$. The row-sum norms of
 $U,V$ and their inverses are at most $3$.
 A nonempty reduced word of length $L$ which
@@ -3108,7 +3108,7 @@ a countable basis. Multiplication and inversion
 are continuous because on word sections they
 are given by word multiplication and inversion.
 Thus $\mathcal G$ is locally compact Hausdorff,
-second countable and étale, with counting
+second countable, and étale, with counting
 Haar system and compact unit space.
 All its groups are exact, since the isolated
 ones are hyperbolic and the limit is free.
@@ -3196,14 +3196,14 @@ discrete group is exact if and only if its action on its Stone–Čech compactif
 {cite:p}`Ozawa2000`, and Guentner and Kaminker related exactness to the uniform Roe algebra
 {cite:p}`GuentnerKaminker2002`. Anantharaman-Delaroche extended these equivalences in 2002 to
 the locally compact groups that are inner amenable {cite:p}`AnantharamanDelaroche2002`, and
-Brodzki, Cave and Li proved in 2017 that KW-exactness and amenability at infinity coincide for
+Brodzki, Cave, and Li proved in 2017 that KW-exactness and amenability at infinity coincide for
 all second-countable locally compact groups (Theorem A of {cite}`BrodzkiCaveLi2017`). The
 introduction of {cite}`AnantharamanDelaroche2026` gives an account of this development.
 
 The amenability of groupoids is the subject of the book of Anantharaman-Delaroche and Renault
 {cite:p}`AnantharamanDelarocheRenault2000`, which contains its invariance under equivalence
 (Chapter 2, p. 32, and Theorem 2.2.17 of {cite}`AnantharamanDelarocheRenault2000`), used here
-without Haar systems. Higson, Lafforgue and Skandalis used bundles of groups in 2002 for which
+without Haar systems. Higson, Lafforgue, and Skandalis used bundles of groups in 2002 for which
 the passage to reduced C*-algebras does not preserve exact sequences, and obtained
 counterexamples to the Baum–Connes conjecture for groupoids
 {cite:p}`HigsonLafforgueSkandalis2002`. In 2015 Willett used such bundles to give a groupoid
@@ -3215,7 +3215,7 @@ survey {cite:p}`AnantharamanDelaroche2023`. There the three conditions are shown
 equivalent for inner amenable étale groupoids (Theorem 10.8 of
 {cite}`AnantharamanDelaroche2026`), strong amenability at infinity is described by positive
 definite kernels (Theorem 6.22 of {cite}`AnantharamanDelaroche2026`), and the inclusions of the
-closed subgroupoids with open range are treated in Example 1.30(a), Proposition 1.34 and
+closed subgroupoids with open range are treated in Example 1.30(a), Proposition 1.34, and
 Proposition 4.8 of {cite}`AnantharamanDelaroche2026`. The first version asked whether
 C*-exactness implies KW-exactness and whether KW-exactness implies amenability at infinity
 (Section 9(3), p. 49 of {cite}`AnantharamanDelaroche2016`). LaLonde proved the permanence of
@@ -3247,13 +3247,13 @@ of {cite}`Sako2014`) and proved that it is equivalent to the exactness of the un
 algebra (Theorem 1.1 of {cite}`Sako2020`). Nishikawa proved the corresponding statement for the
 algebra generated by partial translations (Proposition 19 of {cite}`Nishikawa2025`); the
 smoothing of ghost vectors (Lemma 5 and Proposition 6 of {cite}`Nishikawa2025`), the
-approximation of states (Lemma 7 of {cite}`Nishikawa2025`) and the colouring of edges (Lemma 17
+approximation of states (Lemma 7 of {cite}`Nishikawa2025`), and the colouring of edges (Lemma 17
 of {cite}`Nishikawa2025`) are taken from that paper.
 
 For discrete groups, {prf:ref}`thm-gex-furstenberg-boundary` is due to Kalantar and Kennedy, who
 identified the Furstenberg boundary with an injective envelope (Lemma 4.4 and Theorem 4.5 of
 {cite}`KalantarKennedy2017`). Borys constructed the boundary of an étale groupoid (Theorem 4.11
-of {cite}`Borys2020`). The text uses the definition of Kennedy, Kim, Li, Raum and Ursu (Theorems
+of {cite}`Borys2020`). The text uses the definition of Kennedy, Kim, Li, Raum, and Ursu (Theorems
 4.9 and 4.19 of {cite}`KennedyKimLiRaumUrsu2024`), who showed that the two agree (Theorem 4.20
 of {cite}`KennedyKimLiRaumUrsu2024`). Fibrewise probability measures were used in a similar way
 by Bönicke and Proietti (Section 4.3, pp. 2354–2355 of {cite}`BonickeProietti2024`). The

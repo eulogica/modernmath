@@ -3,7 +3,7 @@
 
 A continuous map $f\colon X\to Y$ induces a continuous bijection from the quotient space of
 $X$ by the relation $f(x)=f(x')$ onto the subspace $f(X)$ of $Y$. The map is strict if this
-bijection is a homeomorphism. Continuous open maps, continuous closed maps, quotient maps and
+bijection is a homeomorphism. Continuous open maps, continuous closed maps, quotient maps, and
 embeddings are strict; quotient maps are the surjective strict maps, and embeddings the
 injective ones ({prf:ref}`prop-strict-surjective-injective`). For homomorphisms of
 topological groups, strict maps are the strict morphisms of
@@ -60,7 +60,7 @@ with closed sets, so (a) and (e) are equivalent.
 Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a map.
 
 1. If $f$ is continuous and open, or continuous and closed, then $f$ is strict.
-1. If $f$ is a quotient map, an embedding or a homeomorphism, then $f$ is strict. In
+1. If $f$ is a quotient map, an embedding, or a homeomorphism, then $f$ is strict. In
    particular, the identity of $X$ is strict.
 
 :::
@@ -88,7 +88,7 @@ Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a map.
 :::
 
 :::{prf:proof}
-Quotient maps are surjective, embeddings are injective and homeomorphisms are bijective, and
+Quotient maps are surjective, embeddings are injective, and homeomorphisms are bijective, and
 they are strict by {prf:ref}`prop-strict-map-examples`. Conversely, let $f$ be strict,
 so that the map $q\colon X\to f(X)$, $x\mapsto f(x)$, is a quotient map. If $f$ is surjective,
 then $f=q$ is a quotient map. If $f$ is injective, then $q$ is an injective quotient map, hence
@@ -100,7 +100,7 @@ $q$ and the inclusion of $f(X)$ in $Y$, which is an embedding by
 :::{prf:proposition} Composition with quotient maps and embeddings
 :label: prop-strict-map-composition
 
-Let $X$, $Y$ and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$ maps.
+Let $X$, $Y$, and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$ maps.
 
 1. If $f$ is a quotient map, then $g\circ f$ is strict if and only if $g$ is strict.
 1. If $g$ is an embedding, then $g\circ f$ is strict if and only if $f$ is strict.

@@ -115,7 +115,7 @@ space of {prf:ref}`def-etale-space`. Godement (Théorème 1.2.1 of {cite}`Godeme
 that every sheaf of sets is isomorphic to the sheaf of sections of an étale space, unique up to
 isomorphism, which is the correspondence of {prf:ref}`thm-sheaves-etale` on objects.
 
-Serre {cite:p}`Serre1955` treated subsheaves, quotient sheaves and exact sequences of sheaves of
+Serre {cite:p}`Serre1955` treated subsheaves, quotient sheaves, and exact sequences of sheaves of
 modules, stalk by stalk. Grothendieck {cite:p}`Grothendieck1957` regarded the sheaves of abelian
 groups on a space as an abelian category. The aim of that paper was a common framework for the
 cohomology of a space with coefficients in a sheaf and for the derived functors of functors of

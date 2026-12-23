@@ -5,7 +5,7 @@ A real closed field is a real field with no proper real algebraic extension.
 Such a field has a unique ordering, its positive elements are the squares, and
 adjoining a square root of $-1$ makes it algebraically closed; polynomials
 over it behave as real polynomials do, with the intermediate value property,
-Rolle's theorem and Sturm's count of roots. Every ordered field has a real
+Rolle's theorem, and Sturm's count of roots. Every ordered field has a real
 closure, unique up to a unique isomorphism, and the Tarski–Seidenberg
 principle transfers elementary statements between real closed fields. The theory
 answers Hilbert's 17th problem: a polynomial that is nowhere negative is a sum of squares of
@@ -41,7 +41,7 @@ closed field of complex Puiseux series.
 :::{prf:proposition} Intermediate values
 :label: prop-ivt
 
-Let $R$ be a real closed field, $f\in R[X]$ and $a<b$ in $R$. If
+Let $R$ be a real closed field, $f\in R[X]$, and $a<b$ in $R$. If
 $f(a)f(b)<0$, then $f$ has a root in $]a,b[$. If $f(a)=f(b)=0$, then $f'$ has
 a root in $]a,b[$; hence there
 is $c\in\,]a,b[$ with $f(b)-f(a)=(b-a)f'(c)$, and $f$ is strictly increasing on
@@ -59,7 +59,7 @@ factor $g$, whose root lies in $]a,b[$.
 :label: thm-sturm
 
 Let $R$ be a real closed field and $f\in R[X]$. The *Sturm sequence* of
-$f$ is $f_0=f$, $f_1=f'$ and $f_i=f_{i-1}q_i-f_{i-2}$ with
+$f$ is $f_0=f$, $f_1=f'$, and $f_i=f_{i-1}q_i-f_{i-2}$ with
 $\deg f_i<\deg f_{i-1}$, until $f_k$ is a greatest common divisor of $f$ and
 $f'$. If $a<b$ are not roots of $f$, then the number of roots of $f$ in
 $]a,b[$ is $v(a)-v(b)$, where $v(x)$ is the number of sign changes in the
@@ -150,7 +150,7 @@ elementary algebra of the real numbers was announced in 1931 and published in 19
 Robinson derived the solution of Hilbert's problem from the logical properties of real closed
 fields that follow from this method {cite:p}`Robinson1955`.
 
-The text follows the book of Bochnak, Coste and Roy {cite:p}`BochnakCosteRoy1998`. Their proof
+The text follows the book of Bochnak, Coste, and Roy {cite:p}`BochnakCosteRoy1998`. Their proof
 of {prf:ref}`thm-hilbert-17` is in essence that of Robinson: the Artin–Lang homomorphism theorem
 is deduced from the Tarski–Seidenberg principle, and they took the idea of the proof of the
 principle from Hörmander (Bibliographic Notes of Chapters 1 and 4, Section 6.6 of

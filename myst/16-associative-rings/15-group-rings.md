@@ -72,7 +72,7 @@ conjecture holds for left-orderable groups.
 
 :::{prf:proof}
 Write a product as $\bigl(\sum_ir_ig_i\bigr)\bigl(\sum_js_jh_j\bigr)$ with
-non-zero coefficients, distinct $g_i$ and $h_1<\dots<h_n$. A minimal product
+non-zero coefficients, distinct $g_i$, and $h_1<\dots<h_n$. A minimal product
 $g_ih_j$ must have $j=1$, since $g_ih_1<g_ih_j$ for $j>1$, and the $g_ih_1$
 are distinct; so exactly one product $g_ih_j$ is minimal, and similarly
 exactly one is maximal. Their coefficients $r_is_j\neq0$ survive cancellation,

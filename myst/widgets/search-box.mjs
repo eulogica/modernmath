@@ -19,7 +19,7 @@ export default {
     form.setAttribute("role", "search");
     form.innerHTML = `<style>${CSS}</style><input type="search" name="q" ` +
       `placeholder="Search ModernMath: a title, a tag, Theorem 5.2, an entry, an area, 46B20… (/)" ` +
-      `aria-label="Search ModernMath: statements, entries, areas and classes of MSC2020">`;
+      `aria-label="Search ModernMath: statements, entries, areas, and classes of MSC2020">`;
     el.appendChild(form);
     const input = form.querySelector("input");
     if (window.MMSearch) { window.MMSearch.attach(input, {}); return; }

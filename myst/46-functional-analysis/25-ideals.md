@@ -1,5 +1,5 @@
 (sec-ideals)=
-# Ideals, quotients and homomorphisms
+# Ideals, quotients, and homomorphisms
 
 Closed ideals of C*-algebras are automatically self-adjoint, and the quotient
 by a closed ideal is again a C*-algebra. It follows that $*$-homomorphisms
@@ -30,7 +30,7 @@ Since $x^*e_\lambda\in J$ and $J$ is closed, $x^*\in J$.
 :label: def-hereditary
 
 A subalgebra $B$ of a C*-algebra $A$ is *hereditary* if $a\in B$
-whenever $a\in A$, $b\in B$ is positive and $0\leq a\leq b$. A *hereditary C\*-subalgebra* is a
+whenever $a\in A$, $b\in B$ is positive, and $0\leq a\leq b$. A *hereditary C\*-subalgebra* is a
 C*-subalgebra that is hereditary.
 :::
 

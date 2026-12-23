@@ -3,9 +3,9 @@
 
 The locally compact Polish groups are the Hausdorff, second countable, locally
 compact groups, among them the second countable Lie groups, the countable
-discrete groups and the compact metrizable groups. They carry Haar
+discrete groups, and the compact metrizable groups. They carry Haar
 measures, they are $\sigma$-compact, and they are CLI. Many of the groups of
-descriptive set theory, such as $S_\infty$, $U(H)$ and $\mathbb{Z}^{\mathbb{N}}$,
+descriptive set theory, such as $S_\infty$, $U(H)$, and $\mathbb{Z}^{\mathbb{N}}$,
 are not locally compact.
 
 :::{prf:proposition}
@@ -23,7 +23,7 @@ $\sigma$-compact, that is, a countable union of compact sets.
 Countable discrete groups, $\mathbb{R}^n$, $\mathbb{T}$, the matrix groups
 $\mathrm{GL}(n,\mathbb{K})$ and $\mathrm{SL}(n,\mathbb{K})$, and all second
 countable Lie groups are locally compact Polish groups; $U(n)$, $O(n)$,
-$SU(n)$, $SO(n)$ and the Cantor group are compact. If $(X,d)$ is a compact metric space, then
+$SU(n)$, $SO(n)$, and the Cantor group are compact. If $(X,d)$ is a compact metric space, then
 $\mathrm{Iso}(X,d)$ is a compact subgroup of $H(X)$, and the automorphism group of
 a locally finite graph-theoretic tree is locally compact. A product of locally compact spaces
 is locally compact if and only if all but finitely many of the factors are
@@ -65,7 +65,7 @@ one seem to be open problems.
 :label: rem-lc-actions
 
 Borel actions of locally compact
-Polish groups are studied in ergodic theory, operator algebras and
+Polish groups are studied in ergodic theory, operator algebras, and
 representation theory, where Haar measure is a main tool. A Polish group that is
 not locally compact has no Haar measure, and its actions call for other methods, such as Baire category. The orbit equivalence relations of
 locally compact Polish groups are the subject of {prf:ref}`thm-kechris` and
@@ -81,7 +81,7 @@ uniqueness in the same generality in 1936 {cite:p}`vonNeumann1936Haar`. Weil the
 the countable basis {cite:p}`Weil1940`; see the History of [](#sec-locally-compact-groups).
 
 Second countability remained the natural assumption in ergodic theory and in the theory of group
-representations, where the Borel structure of the group is used. Feldman, Hahn and Moore studied
+representations, where the Borel structure of the group is used. Feldman, Hahn, and Moore studied
 the orbits of the actions of these groups in the presence of a measure in 1978
 {cite:p}`FeldmanHahnMoore1978`, and Kechris without one in 1992 {cite:p}`Kechris1992`. Becker
 and Kechris describe in the introduction of their book of 1996 how the interest then widened to

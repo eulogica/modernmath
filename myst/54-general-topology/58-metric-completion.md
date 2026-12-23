@@ -11,7 +11,7 @@ treated in the section on them ({prf:ref}`def-cauchy-nets`).
 :::{prf:theorem} Extension of uniformly continuous maps
 :label: thm-uniform-extension
 
-Let $X$ and $Z$ be pseudometric spaces, $\iota\colon X\to Z$ an isometric map with dense image, $Y$ a complete metric space and $f\colon X\to Y$ a uniformly continuous map.
+Let $X$ and $Z$ be pseudometric spaces, $\iota\colon X\to Z$ an isometric map with dense image, $Y$ a complete metric space, and $f\colon X\to Y$ a uniformly continuous map.
 
 1. There is exactly one continuous map $g\colon Z\to Y$ with $g(\iota(x))=f(x)$ for all $x\in X$,
    and it is uniformly continuous.
@@ -44,7 +44,7 @@ If $X$ is a metric space, $\iota$ is injective, and one often identifies $X$ wit
 :::{prf:proposition} Extension to the completion
 :label: prop-completion-extension
 
-Let $\iota\colon X\to\widehat{X}$ be a completion of a pseudometric space $X$, $Y$ a complete metric space and $f\colon X\to Y$ a uniformly continuous map, and let $g\colon\widehat{X}\to Y$ be the continuous map with $g\circ\iota=f$. If $f$ is
+Let $\iota\colon X\to\widehat{X}$ be a completion of a pseudometric space $X$, $Y$ a complete metric space, and $f\colon X\to Y$ a uniformly continuous map, and let $g\colon\widehat{X}\to Y$ be the continuous map with $g\circ\iota=f$. If $f$ is
 $K$-Lipschitz, then $g$ is $K$-Lipschitz. If $f$ is isometric, then $g$ is isometric.
 :::
 
@@ -76,7 +76,7 @@ $\psi\circ\varphi=\mathrm{id}$ and $\varphi\circ\psi=\mathrm{id}$. So $\varphi$ 
 :::{prf:proposition} Completion of maps
 :label: prop-completion-maps
 
-Let $\iota_X\colon X\to\widehat{X}$, $\iota_Y\colon Y\to\widehat{Y}$ and $\iota_Z\colon Z\to\widehat{Z}$ be completions of pseudometric spaces, and let $f\colon X\to Y$ and $g\colon Y\to Z$ be uniformly continuous maps.
+Let $\iota_X\colon X\to\widehat{X}$, $\iota_Y\colon Y\to\widehat{Y}$, and $\iota_Z\colon Z\to\widehat{Z}$ be completions of pseudometric spaces, and let $f\colon X\to Y$ and $g\colon Y\to Z$ be uniformly continuous maps.
 
 1. There is exactly one continuous map $\widehat{f}\colon\widehat{X}\to\widehat{Y}$ with
    $\widehat{f}\circ\iota_X=\iota_Y\circ f$, and it is uniformly continuous.
@@ -181,5 +181,5 @@ distance zero are identified, is arranged as in Mathlib.
 % formalisation-note
 
 Most of the statements are formalised in Mathlib, which constructs the completion of a uniform space. The construction is in the file `Topology/UniformSpace/Completion.lean`, by Patrick Massot and Johannes Hölzl, the extension of
-uniformly continuous maps is in the file `UniformEmbedding.lean` of the same folder, by Johannes Hölzl, Sébastien Gouëzel and Patrick Massot, and the metric of the completion is in the file
+uniformly continuous maps is in the file `UniformEmbedding.lean` of the same folder, by Johannes Hölzl, Sébastien Gouëzel, and Patrick Massot, and the metric of the completion is in the file
 `Topology/MetricSpace/Completion.lean`, by Sébastien Gouëzel.

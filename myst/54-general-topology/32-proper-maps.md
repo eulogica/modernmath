@@ -58,7 +58,7 @@ for every $M\in\mathcal{F}$, that is, a cluster point of $\mathcal{F}$ with $f(x
 ({prf:ref}`prop-cluster-points`) and $f_*(\mathcal{U})$ is an ultrafilter
 ({prf:ref}`prop-ultrafilter-images`).
 
-(d) implies (a): let $Z$ be a topological space, $F\subseteq X\times Z$ a closed set and $(y,z)$ a
+(d) implies (a): let $Z$ be a topological space, $F\subseteq X\times Z$ a closed set, and $(y,z)$ a
 point of the closure of $(f\times\mathrm{id}_Z)(F)$. By {prf:ref}`prop-closure-filters` there is
 an ultrafilter $\mathcal{V}$ on $Y\times Z$ that contains $(f\times\mathrm{id}_Z)(F)$ and converges to
 $(y,z)$, and by {prf:ref}`prop-ultrafilter-images` there is an ultrafilter $\mathcal{W}$ on

@@ -5,7 +5,7 @@ An algebraically closed field is determined up to isomorphism by its characteris
 its transcendence degree. If the field is uncountable, the transcendence degree is equal
 to the cardinality of the field, so that the characteristic and the cardinality
 determine the field. This theorem has strong consequences for the sentences
-that can be written with the symbols $+$, $\cdot$, $-$, $0$ and $1$: two algebraically
+that can be written with the symbols $+$, $\cdot$, $-$, $0$, and $1$: two algebraically
 closed fields of the same characteristic satisfy the same sentences, and a sentence that
 is true in $\mathbb{C}$ is true in all algebraically closed fields of characteristic
 $p$, for all but finitely many prime numbers $p$. In this way a statement about
@@ -52,10 +52,10 @@ $\bar X^e=X_1^{e_1}\cdots X_n^{e_n}$.
 :label: def-language-of-rings
 
 The *language of rings* $L_{\mathrm{ring}}$ has the binary function symbols $+$
-and $\cdot$, the unary function symbol $-$ and the constants $0$ and $1$. It has no
+and $\cdot$, the unary function symbol $-$, and the constants $0$ and $1$. It has no
 relation symbols, and $|L_{\mathrm{ring}}|=5$. Every ring $R$ is an
 $L_{\mathrm{ring}}$-structure, in which the symbols denote the addition, the
-multiplication, the map $a\mapsto-a$ and the two distinguished elements of $R$. The
+multiplication, the map $a\mapsto-a$, and the two distinguished elements of $R$. The
 substructures of $R$ are its subrings, and the homomorphisms of
 $L_{\mathrm{ring}}$-structures between two rings are the homomorphisms of rings,
 because a homomorphism $h$ of rings satisfies $h(-a)=-h(a)$.
@@ -80,8 +80,8 @@ for what can be expressed.
 
 :::{prf:proof}
 (1) Let $h$ be a bijection. If $h$ is an isomorphism of structures, it preserves sums,
-products and $1$, so it is an isomorphism of rings. Conversely, an isomorphism of rings
-preserves $0$, $1$, sums and products, and $h(-a)=-h(a)$, since
+products, and $1$, so it is an isomorphism of rings. Conversely, an isomorphism of rings
+preserves $0$, $1$, sums, and products, and $h(-a)=-h(a)$, since
 $h(-a)+h(a)=h(0)=0$. There are no relation symbols, so $h$ is an isomorphism of
 structures.
 
@@ -132,7 +132,7 @@ $$
 :::
 
 :::{prf:proof}
-(1) The sentences say that $M$ with the interpretations of $+$, $0$ and $-$ is an
+(1) The sentences say that $M$ with the interpretations of $+$, $0$, and $-$ is an
 abelian group, that the multiplication is associative and commutative with unit
 element $1$ and distributes over the addition, that $0\neq1$, and that every element
 other than $0$ has an inverse. So $M$ is a field, and the structure $M$ is the
@@ -493,7 +493,7 @@ itself, is injective, and does not have the value $1$ on $S$. So
 {prf:ref}`thm-ax-grothendieck`(1) fails for the field $\mathbb{R}$.
 
 (3) In $\mathbb{C}$ the map $x\mapsto x+1$ sends the subset $\mathbb{N}$ to itself,
-is injective and does not have the value $0$ on $\mathbb{N}$. So it is essential in
+is injective, and does not have the value $0$ on $\mathbb{N}$. So it is essential in
 {prf:ref}`thm-ax-grothendieck`(1) that $S$ is definable, and it follows that
 $\mathbb{N}$ is not a definable subset of the field $\mathbb{C}$.
 
@@ -575,7 +575,7 @@ $\mathbb{C}^n$ (Theorem 2.2.11 of {cite}`Marker2002`).
 % formalisation-note
 
 The statements of this entry are formalised in Mathlib (by Chris Hughes), in the files
-`Ring/Basic.lean`, `Ring/FreeCommRing.lean`, `Field/Basic.lean`, `Field/CharP.lean` and
+`Ring/Basic.lean`, `Ring/FreeCommRing.lean`, `Field/Basic.lean`, `Field/CharP.lean`, and
 `Field/IsAlgClosed.lean` of the folder `Mathlib/ModelTheory/Algebra`, and in the files
 `AxGrothendieck.lean` and `IsAlgClosed/Classification.lean` of the folder `Mathlib/FieldTheory`.
 Part (1) of {prf:ref}`thm-ax-grothendieck`, for definable sets, is stated in the form in which

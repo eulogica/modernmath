@@ -3,7 +3,7 @@
 
 A topological space is connected if it is not empty and cannot be divided into two disjoint nonempty open sets
 ({prf:ref}`def-connected-space`). Continuous images ({prf:ref}`thm-connected-image`), closures
-({prf:ref}`prop-connected-closure`), unions of sets that meet ({prf:ref}`prop-connected-unions`) and products
+({prf:ref}`prop-connected-closure`), unions of sets that meet ({prf:ref}`prop-connected-unions`), and products
 ({prf:ref}`thm-products-connected-spaces`) of connected sets are connected, and the connected sets of real numbers are the
 nonempty intervals ({prf:ref}`thm-connected-subsets-line`).
 
@@ -36,7 +36,7 @@ For a topological space $X$ the following conditions are equivalent.
 :::
 
 :::{prf:proof}
-The complements of two disjoint sets with union $X$ are the same two sets, so (1), (2) and (3) are equivalent. A set has an empty
+The complements of two disjoint sets with union $X$ are the same two sets, so (1), (2), and (3) are equivalent. A set has an empty
 frontier if and only if it is clopen ({prf:ref}`prop-frontier`), so (3) and (4) are equivalent.
 
 (3) implies (5). Let $f$ be a continuous map from $X$ to a discrete space and $x\in X$. The set $f^{-1}(\{f(x)\})$ is clopen and
@@ -78,7 +78,7 @@ the frontier of $A$.
 :::
 
 :::{prf:proof}
-The space $X$ is the disjoint union of the interior of $A$, the interior of $X\setminus A$ and the frontier of $A$
+The space $X$ is the disjoint union of the interior of $A$, the interior of $X\setminus A$, and the frontier of $A$
 ({prf:ref}`prop-frontier`). If $S$ does not meet the frontier, it is contained in the union of the two interiors, which are
 open and disjoint, so it is contained in one of them ({prf:ref}`prop-connected-subsets`(2)). Then $S\subseteq A$ or
 $S\subseteq X\setminus A$, contrary to the hypothesis.
@@ -119,7 +119,7 @@ applies to closed sets $U$ and $V$.
 :label: prop-connected-closure
 
 Let $S\subseteq T\subseteq\overline{S}$ be subsets of a topological space. If $S$ is connected, $T$ is connected. In particular the closure of a connected set is connected, and a space with a
-connected dense subset is connected; so if $X$ is a connected space, $Y$ is a topological space and there is a continuous map
+connected dense subset is connected; so if $X$ is a connected space, $Y$ is a topological space, and there is a continuous map
 $X\to Y$ with dense image, $Y$ is connected. The same is true with “preconnected” in the place of “connected”.
 :::
 
@@ -150,7 +150,7 @@ Let $X$ be a topological space and $(S_i)_{i\in I}$ a family of preconnected sub
 set $T\subseteq S$ that contains $x$ and $y$. Then $T\cap U\cap V$ is not empty ({prf:ref}`prop-connected-subsets`(1)), and
 neither is $S\cap U\cap V$.
 
-(1) Let $S$ be the union, $x$ a common point of the $S_i$ and $U$, $V$ open sets that meet $S$, with $S\subseteq U\cup V$. If
+(1) Let $S$ be the union, $x$ a common point of the $S_i$, and $U$, $V$ open sets that meet $S$, with $S\subseteq U\cup V$. If
 $S\cap U\cap V$ is empty, every $S_i$ is contained in $U$ or in $V$ ({prf:ref}`prop-connected-subsets`(2)). The set $U$ or $V$
 that contains $x$ then contains all the $S_i$, and the other one does not meet $S$, a contradiction.
 
@@ -234,7 +234,7 @@ $y\mathrel{R}z$, then $V\subseteq C$, because $R$ is transitive. So $C$ is open.
 of $y$, no point $z$ of $V$ belongs to $C$, because $x\mathrel{R}z$ and $z\mathrel{R}y$ would give $x\mathrel{R}y$. So $C$ is
 closed. It contains $x$, because $x$ belongs to its neighbourhoods, so $C=X$ ({prf:ref}`prop-connected-criteria`).
 
-(2) Let $X$ be preconnected, $(U_i)_{i\in I}$ a family as in the statement and $i\in I$. Let $J$ be the set of the $j\in I$ that can be
+(2) Let $X$ be preconnected, $(U_i)_{i\in I}$ a family as in the statement, and $i\in I$. Let $J$ be the set of the $j\in I$ that can be
 reached from $i$ by a finite sequence as in the statement. If $j\in J$ and $U_j$ meets $U_k$, then $k\in J$. So the open sets
 $\bigcup_{j\in J}U_j$ and $\bigcup_{k\in I\setminus J}U_k$ are disjoint. Their union is $X$ and the first one is not empty, so the second
 one is empty. Since the $U_k$ are not empty, $J=I$.
@@ -268,11 +268,11 @@ $a,b\in S$ with $a\le b$. In particular $\mathbb{R}$ and $[0,1]$ are connected.
 :::
 
 :::{prf:proof}
-Let $S$ be preconnected, $a,b\in S$ and $a<c<b$. If $c\notin S$, the disjoint open sets $\{t:t<c\}$ and $\{t:t>c\}$ cover $S$ and both
+Let $S$ be preconnected, $a,b\in S$, and $a<c<b$. If $c\notin S$, the disjoint open sets $\{t:t<c\}$ and $\{t:t>c\}$ cover $S$ and both
 meet $S$, a contradiction ({prf:ref}`prop-connected-subsets`(1)). So $[a,b]\subseteq S$.
 
 For the converse it suffices to show that $[a,b]$ is preconnected for $a<b$ ({prf:ref}`prop-connected-unions`(2)). Let
-$[a,b]=A\cup B$ with $A$ and $B$ closed, disjoint and nonempty. Choose $x\in A$ and $y\in B$. We may assume that $x<y$. Let $s$ be the
+$[a,b]=A\cup B$ with $A$ and $B$ closed, disjoint, and nonempty. Choose $x\in A$ and $y\in B$. We may assume that $x<y$. Let $s$ be the
 least upper bound of $A\cap[x,y]$. Since $A$ is closed, $s\in A$, so $s<y$. The points $t$ with $s<t\le y$ belong to $B$. Since $B$ is
 closed, $s\in B$, a contradiction.
 :::
@@ -333,7 +333,7 @@ not only to compact ones (p. 24 of {cite}`Thron1997`). That of Riesz is for abst
 with limit points as the primitive notion (pp. 320–321 of {cite}`Riesz1907`). That of Lennes,
 also in terms of limit points, is for sets of points of a plane (Section 3, p. 303 of
 {cite}`Lennes1911`). Hausdorff came to the same notion in 1914 and began its systematic study:
-the results on unions, on closures and on frontiers are in the *Grundzüge* (Chapter VII, §7 of
+the results on unions, on closures, and on frontiers are in the *Grundzüge* (Chapter VII, §7 of
 {cite}`Hausdorff1914`), and that a connected space with at least two points has no isolated
 point is proved there for Hausdorff spaces (Chapter VII, §7, Theorem VI of
 {cite}`Hausdorff1914`). That unions of connected sets with a common point are connected is
@@ -347,7 +347,7 @@ and as a class of maps by Whyburn in 1934 {cite:p}`Whyburn1934`. These credits a
 Engelking (p. 359 of {cite}`Engelking1989`).
 
 Hausdorff requires a connected set to be nonempty, as the text does. For Engelking (Section 6.1
-of {cite}`Engelking1989`), Bourbaki (Chapter I, §11 of {cite}`Bourbaki1989`) and Willard
+of {cite}`Engelking1989`), Bourbaki (Chapter I, §11 of {cite}`Bourbaki1989`), and Willard
 (Section 26 of {cite}`Willard1970`) the empty space is connected. The text follows these books;
 {prf:ref}`prop-connected-fibres` is also in the Stacks Project (Tag 0377 of
 {cite}`StacksProject`), and the statement on the Stone–Čech compactification is Engelking's
@@ -357,5 +357,5 @@ theorem for Tychonoff spaces (Theorem 6.1.14 of {cite}`Engelking1989`).
 
 The convention that a connected space is not empty is that of Mathlib. The statements are
 formalised in Mathlib, in the files `Topology/Connected/Basic.lean` and
-`Topology/Connected/Clopen.lean`, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov, and
-`Topology/Order/IntermediateValue.lean`, by Yury Kudryashov, Alistair Tucker and Wen Yang.
+`Topology/Connected/Clopen.lean`, by Johannes Hölzl, Mario Carneiro, and Yury Kudryashov, and
+`Topology/Order/IntermediateValue.lean`, by Yury Kudryashov, Alistair Tucker, and Wen Yang.

@@ -5,14 +5,14 @@ A point is periodic under a map when some iterate of the map returns it to
 itself, and fixed when the map itself does. This entry collects the elementary
 theory of fixed and periodic points of maps of sets: the
 minimal period of a point and the periods it determines
-({prf:ref}`thm-minimal-period`), the minimal periods of iterates, composites
+({prf:ref}`thm-minimal-period`), the minimal periods of iterates, composites,
 and products ({prf:ref}`prop-minimal-period-operations`), periodic points
 of maps of finite sets ({prf:ref}`prop-periodic-finite`) and of the maps
 $x\mapsto mx$ of a monoid action ({prf:ref}`prop-action-period`), the
-fixed points of continuous maps and the fixed support of a map of a topological
+fixed points of continuous maps, and the fixed support of a map of a topological
 space ({prf:ref}`prop-fixed-points` and {prf:ref}`prop-fixed-support`).
 
-In this entry $\mathbb{N}=\{0,1,2,\dots\}$, $f^0$ is the identity and
+In this entry $\mathbb{N}=\{0,1,2,\dots\}$, $f^0$ is the identity, and
 $f^{k+1}=f\circ f^k$; maps $f$ and $g$ of a set into itself *commute* if
 $f\circ g=g\circ f$. A map $\varphi\colon X\to Y$ *semiconjugates*
 $f\colon X\to X$ to $g\colon Y\to Y$ if $\varphi\circ f=g\circ\varphi$; then
@@ -22,10 +22,10 @@ is *compact* if every cover of $K$ by open sets has a finite subcover: unlike
 the other entries of this area ([](#sec-about-dynamical-systems)), this
 entry assumes no separation axiom for compact sets.
 
-:::{prf:definition} Fixed points, periodic points and minimal period
+:::{prf:definition} Fixed points, periodic points, and minimal period
 :label: def-periodic-point
 
-Let $X$ be a set, $f\colon X\to X$ a map, $x\in X$ and $n\in\mathbb{N}$. The point
+Let $X$ be a set, $f\colon X\to X$ a map, $x\in X$, and $n\in\mathbb{N}$. The point
 $x$ is a *fixed point* of $f$ if $f(x)=x$, and a *periodic point of
 period $n$* of $f$ if $f^n(x)=x$; every point is a periodic point of period $0$, and
 the fixed points are the periodic points of period $1$. We write
@@ -53,7 +53,7 @@ Let $X$ and $Y$ be sets and $f,g\colon X\to X$ maps.
    the restriction of $u$.
 5. If $X$ is a Hausdorff topological space and $f$ is continuous, then
    $\mathrm{Fix}(f)$ is closed. If $X$ is Hausdorff, $x,y\in X$, the sequence
-   $(f^n(x))_n$ converges to $y$ and $f$ is continuous at $y$, then $f(y)=y$.
+   $(f^n(x))_n$ converges to $y$, and $f$ is continuous at $y$, then $f(y)=y$.
 :::
 
 :::{prf:proof}
@@ -112,7 +112,7 @@ support.
 :::{prf:proposition}
 :label: prop-periodic-points
 
-Let $X$ and $Y$ be sets, $f,g\colon X\to X$ maps, $x\in X$ and $m,n\in\mathbb{N}$.
+Let $X$ and $Y$ be sets, $f,g\colon X\to X$ maps, $x\in X$, and $m,n\in\mathbb{N}$.
 
 1. If $x\in\mathrm{Per}_m(f)\cap\mathrm{Per}_n(f)$, then $x$ lies in
    $\mathrm{Per}_{m+n}(f)$, in $\mathrm{Per}_{km}(f)$ for every $k\in\mathbb{N}$, in
@@ -123,10 +123,10 @@ Let $X$ and $Y$ be sets, $f,g\colon X\to X$ maps, $x\in X$ and $m,n\in\mathbb{N}
 3. If $\varphi\colon X\to Y$ semiconjugates $f$ to $h\colon Y\to Y$, then
    $\varphi(\mathrm{Per}_n(f))\subseteq\mathrm{Per}_n(h)$ and
    $\varphi(\mathrm{Per}(f))\subseteq\mathrm{Per}(h)$.
-4. If $x\in\mathrm{Per}_m(f)$, $y\in\mathrm{Per}_n(f)$, $m,n\geq1$ and
+4. If $x\in\mathrm{Per}_m(f)$, $y\in\mathrm{Per}_n(f)$, $m,n\geq1$, and
    $f(x)=f(y)$, then $x=y$. For $n\geq1$, $f$ maps $\mathrm{Per}_n(f)$ bijectively
    onto itself, and it maps $\mathrm{Per}(f)$ bijectively onto itself.
-5. If $f$ and $g$ commute, $x\in\mathrm{Per}_m(f)$ and $x\in\mathrm{Per}_n(g)$,
+5. If $f$ and $g$ commute, $x\in\mathrm{Per}_m(f)$, and $x\in\mathrm{Per}_n(g)$,
    then $x\in\mathrm{Per}_{\mathrm{lcm}(m,n)}(f\circ g)$.
 :::
 
@@ -153,7 +153,7 @@ commute, $(f\circ g)^l=f^l\circ g^l$, so $(f\circ g)^l(x)=x$.
 :::{prf:theorem} Minimal period
 :label: thm-minimal-period
 
-Let $X$ be a set, $f\colon X\to X$ a map and $x\in X$, and let $p=p_f(x)$.
+Let $X$ be a set, $f\colon X\to X$ a map, and $x\in X$, and let $p=p_f(x)$.
 
 1. For $n\in\mathbb{N}$, $x\in\mathrm{Per}_n(f)$ if and only if $p$ divides $n$.
 2. $p\geq1$ if and only if $x\in\mathrm{Per}(f)$, and $p=1$ if and only if
@@ -189,7 +189,7 @@ divides $p_f(y)$ by (1). Hence $p_f(y)=p$.
 :::{prf:proposition}
 :label: prop-minimal-period-operations
 
-Let $X$ and $Y$ be sets, $f,g\colon X\to X$ and $h\colon Y\to Y$ maps, $x\in X$ and
+Let $X$ and $Y$ be sets, $f,g\colon X\to X$ and $h\colon Y\to Y$ maps, $x\in X$, and
 $y\in Y$.
 
 1. If $n\geq1$, then $p_{f^n}(x)=p_f(x)/\gcd(p_f(x),n)$.
@@ -213,7 +213,7 @@ exactly when the claimed number divides $k$, except in the first half of (2).
 coprime. For $k\in\mathbb{N}$, $(f^n)^k(x)=f^{nk}(x)$, so $x\in\mathrm{Per}_k(f^n)$ if
 and only if $p$ divides $nk$, that is, $p/d$ divides $(n/d)k$, that is, $p/d$
 divides $k$.
-(2) Let $a=p_f(x)$, $b=p_g(x)$ and $c=p_{f\circ g}(x)$. By
+(2) Let $a=p_f(x)$, $b=p_g(x)$, and $c=p_{f\circ g}(x)$. By
 {prf:ref}`thm-minimal-period` (1), $x\in\mathrm{Per}_a(f)\cap\mathrm{Per}_b(g)$, so
 $x\in\mathrm{Per}_{\mathrm{lcm}(a,b)}(f\circ g)$ by
 {prf:ref}`prop-periodic-points` (5), and $c$ divides $\mathrm{lcm}(a,b)$.
@@ -269,7 +269,7 @@ $j$ if and only if it divides $-j$.
 :::{prf:proposition}
 :label: prop-invariant-under-power-preimage
 
-Let $G$ be a commutative group, $n\in\mathbb{Z}$ and $S\subseteq G$ a set such that
+Let $G$ be a commutative group, $n\in\mathbb{Z}$, and $S\subseteq G$ a set such that
 $\{x\in G:x^n\in S\}=S$. If $g\in G$ and $g^{n^j}=1$ for some $j\in\mathbb{N}$, then
 $gS=S$.
 :::

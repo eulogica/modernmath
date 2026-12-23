@@ -18,7 +18,7 @@ object is initial if and only if it is terminal, in which case it is a
 groups $\mathrm{Hom}(A,B)$; and a product of two objects $A,B$ exists if and
 only if their coproduct exists, both being given by an object $A\oplus B$ with
 morphisms $p_A,p_B$ out of it and $s_A,s_B$ into it such that $p_As_A=1_A$,
-$p_Bs_B=1_B$, $p_As_B=0$, $p_Bs_A=0$ and $s_Ap_A+s_Bp_B=1_{A\oplus B}$, a
+$p_Bs_B=1_B$, $p_As_B=0$, $p_Bs_A=0$, and $s_Ap_A+s_Bp_B=1_{A\oplus B}$, a
 *biproduct*. An *additive category* is a
 preadditive category with a zero object $0$ in which every pair of objects
 $A,B$ has a biproduct $A\oplus B$.
@@ -125,7 +125,7 @@ inverse, equivalently if $B\cong A\oplus C$ compatibly with $f$ and $g$.
 :label: thm-diagram-lemmas
 
 In an abelian category the five lemma, the short five lemma, the nine lemma,
-the Noether isomorphism theorems and the snake lemma hold. They can be proved with
+the Noether isomorphism theorems, and the snake lemma hold. They can be proved with
 pseudo-elements, morphisms into an object used in place of its elements.
 :::
 
@@ -153,7 +153,7 @@ right exact and a right adjoint is left exact.
 :::{prf:theorem} Freyd–Mitchell embedding theorem
 :label: thm-freyd-mitchell
 
-Every small abelian category has a full, faithful and exact embedding in the
+Every small abelian category has a full, faithful, and exact embedding in the
 category of modules over some ring. It allows diagram lemmas in a small abelian
 category to be proved by chasing elements of modules.
 :::
@@ -210,7 +210,7 @@ called exact there. Grothendieck {cite:p}`Grothendieck1957` introduced them sepa
 definition, and developed the theory to unite the cohomology of sheaves with the derived
 functors of functors of modules. Riehl (p. 223 of {cite}`Riehl2016`) also credits Buchsbaum with
 the notion and Grothendieck with its development, and gives as the aim a uniform treatment of
-the coefficients of the cohomology theories of the time. The definition by kernels, cokernels
+the coefficients of the cohomology theories of the time. The definition by kernels, cokernels,
 and the comparison of coimage and image, which {prf:ref}`def-abelian-category` follows, is the
 one given there, by the axioms AB 1) and AB 2). The name abelian, which goes back to Mac Lane,
 prevailed (Appendix of {cite}`Freyd1964`). Heller {cite:p}`Heller1958` used it for a wider class
@@ -218,7 +218,7 @@ of categories.
 
 Grothendieck also introduced the axioms AB 3) to AB 6) and generators, with the examples and
 counterexamples of {prf:ref}`ex-grothendieck-axioms`, and noted that Hausdorff topological
-modules do not form an abelian category (§§1.4, 1.5 and 1.9 of {cite}`Grothendieck1957`). The
+modules do not form an abelian category (§§1.4, 1.5, and 1.9 of {cite}`Grothendieck1957`). The
 proof there of {prf:ref}`thm-grothendieck-injectives` extends an argument of Baer
 {cite:p}`Baer1940`, who had embedded every abelian group with a ring of operators in one that is
 a direct summand of every group containing it (Appendix of {cite}`Freyd1964`). The name
@@ -226,7 +226,7 @@ Grothendieck category came later; Kashiwara and Schapira {cite:p}`KashiwaraSchap
 attribute to Grothendieck the theorem that such a category has enough injectives.
 
 Exact embeddings of small abelian categories in the category of abelian groups were obtained
-about 1960 by Freyd, Heron and Lubkin, by different proofs ({cite}`Lubkin1960`; Introduction and
+about 1960 by Freyd, Heron, and Lubkin, by different proofs ({cite}`Lubkin1960`; Introduction and
 Appendix of {cite}`Freyd1964`). Mitchell {cite:p}`Mitchell1964` proved that a full, exact
 embedding in a category of modules exists, which is {prf:ref}`thm-freyd-mitchell`, and observed
 that statements on the existence of morphisms can then be transferred as well. The book of Freyd
@@ -239,5 +239,5 @@ found the idea already in Mac Lane (Appendix of {cite}`Freyd1964`). For
 also follows mainly Chapter 1 of that book {cite:p}`Borceux1994Vol2`, with pseudo-elements for
 the diagram lemmas. The book of Riehl {cite:p}`Riehl2016` is used for adjoint functors and for
 the name of the embedding theorem, and the terms for additive categories agree with those of
-Schneiders {cite:p}`Schneiders1999`, Lupini {cite:p}`Lupini2024Heart` and Casarosa, Codenotti
+Schneiders {cite:p}`Schneiders1999`, Lupini {cite:p}`Lupini2024Heart`, and Casarosa, Codenotti,
 and Lupini {cite:p}`CasarosaCodenottiLupini2026`.

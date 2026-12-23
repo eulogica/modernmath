@@ -39,7 +39,7 @@ infinite-dimensional Fr\'echet spaces, and let $\alpha<\omega_1$.
 \item If $\alpha$ is zero or a limit and
 $T(X)\in\boldsymbol{\Pi}^0_{1+\alpha+1}(Y)$, then
 $T(X)\in\boldsymbol{\Pi}^0_{1+\alpha}(Y)$.
-\item If moreover $X$ is a Banach space, $\alpha$ is a positive limit and
+\item If moreover $X$ is a Banach space, $\alpha$ is a positive limit, and
 $T(X)\in\boldsymbol{\Pi}^0_{\alpha+1}(Y)$, then
 $T(X)\in\boldsymbol{\Pi}^0_{1+\xi}(Y)$ for some $\xi<\alpha$.
 \item If $T(X)\in\boldsymbol{\Pi}^0_{1+\alpha+1}(Y)\cap\boldsymbol{\Sigma}^0_{1+\alpha+1}(Y)$,
@@ -113,13 +113,13 @@ space.
 
 \begin{proof}
 \source{\cite[Theorem~1.1]{BDP2000};
-  \cite[Proposition~19, Th\'eor\`emes~31, 44, 47 and~54, and Corollaire~45]{SaintRaymond1976};
+  \cite[Proposition~19, Th\'eor\`emes~31, 44, 47, and~54, and Corollaire~45]{SaintRaymond1976};
   \cite[Th\'eor\`eme~31]{SaintRaymond1976};
   \cite[Th\'eor\`eme~25 and Corollaire~26]{SaintRaymond1976};
   \cite[Th\'eor\`eme~36]{SaintRaymond1976}; \cite[Th\'eor\`eme~38]{SaintRaymond1976};
   \cite[Theorem~1.10]{BDP2000}; \cite[Theorem~2.9]{LupiniOperatorImages2026}}
 The theorem is given here without proof. For $\beta=0$ one may
-take $N_0=\overline{TX}$, $r_0=T$ and $v_{0,0}$ the inclusion. In general $r_\beta$ is
+take $N_0=\overline{TX}$, $r_0=T$, and $v_{0,0}$ the inclusion. In general $r_\beta$ is
 the canonical injection of $X$ into the model of order $\beta$, and the identity
 $r_\beta^*(N_\beta^*)=(T^*Y^*)_{(\beta)}$ is the description of the space of linear
 forms of linear class $\beta$: these are $T^*Y^*$ for $\beta=0$, the pointwise
@@ -2131,7 +2131,7 @@ $\overline{T_\beta(X_\beta)}$ of $\ell_2$ makes the range in
 Theorem~\ref{thm:cc-additive-ranges} dense without changing its Borel
 complexity.
 
-\begin{remark}[Norm closedness, balls and bipolars]\label{rem:cc-additive-bdp}
+\begin{remark}[Norm closedness, balls, and bipolars]\label{rem:cc-additive-bdp}
 \uses{cor:cc-additive-successor-bidual, lem:cc-additive-seed, thm:cc-additive-ranges, lem:cc-additive-gdelta, lem:cc-additive-quotient}
 \origin{\cite{BDP2000}}
 \source{\cite[Theorem~2.7]{BDP2000}; \cite[Theorem~2.6]{BDP2000}; \cite[Theorem~1.10]{BDP2000};
@@ -2262,7 +2262,7 @@ $H'=\{h\in L^\perp:(0,h)\in W\}$ is closed.
 Let $J$ be James space over $\mathbb K=\mathbb R$ or $\mathbb C$, and
 $E_{\mathrm J}=(\bigoplus_nJ)_{\ell^2}$, a Banach space with separable fourth dual.
 For every countable ordinal $\eta\geq1$, every infinite-dimensional separable
-Banach space $F$ over $\mathbb K$ and every sequence of positive numbers
+Banach space $F$ over $\mathbb K$, and every sequence of positive numbers
 $\varepsilon_n\downarrow0$, there is an injective nuclear operator
 $S\colon E_{\mathrm J}\to F$ with dense range such that
 \[
@@ -2286,7 +2286,7 @@ $T(E_{\mathrm J})\in\boldsymbol\Pi^0_{1+\eta+2}(Y)\setminus\boldsymbol\Pi^0_{1+\
 In the proof of Proposition~\ref{prop:cc-additive-extension}, the extension is
 $\widetilde E=Z/K$, where $K=\ker r^{**}$ and $Z=(r^{**})^{-1}(N_\eta)$ are
 norm-closed subspaces of $E_{\mathrm J}^{**}$ with $K\cap E_{\mathrm J}=\{0\}$,
-$E_{\mathrm J}+K$ norm closed and $E_{\mathrm J}+K\subseteq Z$. By
+$E_{\mathrm J}+K$ norm closed, and $E_{\mathrm J}+K\subseteq Z$. By
 Lemma~\ref{lem:cc-hilbert-defect-quotient}, $\widetilde E\cong E_{\mathrm J}\oplus H'$
 for a separable Hilbert space $H'$. This Hilbert summand is absorbed: a bounded
 projection onto a one-dimensional subspace gives $J\cong\mathbb K\oplus J_0$, whence
@@ -2297,7 +2297,7 @@ Proposition~\ref{prop:cc-additive-extension} with an isomorphism
 $E_{\mathrm J}\to\widetilde E$ gives a compact injection on $E_{\mathrm J}$ with range
 $\widetilde T(\widetilde E)\in\boldsymbol\Sigma^0_{1+\eta+1}(Y)\setminus\boldsymbol\Pi^0_{1+\eta+1}(Y)$.
 Lemma~\ref{lem:toi-nuclear-transfer} gives an injective nuclear operator
-$S\colon E_{\mathrm J}\to F$ with dense range, the prescribed approximation numbers
+$S\colon E_{\mathrm J}\to F$ with dense range, the prescribed approximation numbers,
 and a homeomorphic range, which lies in the same classes of $F$ by
 Remark~\ref{rem:toi-nuclear-complexity}, as $1+\eta+1\geq3$.
 \end{proof}
@@ -2329,7 +2329,7 @@ has the same complexity class.
 \begin{proof}
 The subspace $K=\ker r^{**}$ is weak-star closed in $E^{**}$. For
 $z+K\in B_{\widetilde E}$, the sets $(z+K)\cap(1+1/n)B_{E^{**}}$, $n\geq1$, are
-nonempty, weak-star compact and decreasing, so their intersection is nonempty; its
+nonempty, weak-star compact, and decreasing, so their intersection is nonempty; its
 points lie in $z+K\subseteq Z$ and have norm at most one. So the quotient map
 $Z\to Z/K$ maps $Z\cap B_{E^{**}}$ onto $B_{\widetilde E}$, which proves the identity.
 The upper bound is the bound on $v_\eta(F_1)$ in the proof of
@@ -2854,7 +2854,7 @@ infinity of $\mathbb N$, and, for $\theta\in K_\alpha$ and $n\in\mathbb N$,
  u_{\alpha+1}(x)(n)=\frac12\Bigl(\frac{x(n)}{n^2}-\frac{x(a_\alpha,n)}{n}\Bigr),
 \]
 and $u_{\alpha+1}(x)(a_{\alpha+1})=0$. If $\alpha$ is a limit, let
-$(\beta_k)_{k\in\mathbb N}$ be a fixed increasing sequence cofinal in $\alpha$, and put $H_k=K_{\beta_k+1}$, $v_k=u_{\beta_k+1}$ and
+$(\beta_k)_{k\in\mathbb N}$ be a fixed increasing sequence cofinal in $\alpha$, and put $H_k=K_{\beta_k+1}$, $v_k=u_{\beta_k+1}$, and
 $b_k=a_{\beta_k+1}$. Then $K_{\alpha+1}$ is the disjoint sum of the
 spaces $H_k$ and $\mathbb N$, $a_{\alpha+1}$ is the point at infinity of $\mathbb N$,
 and
@@ -3308,7 +3308,7 @@ fixing the other indices. Realisation theorems that prescribe complexity classes
 such as Theorem~\ref{thm:cc-frechet-classification}, do not decide which of the two
 indices above a successor is attained. Grouped by unit intervals, the complexity
 classes of nonclosed Fr\'echet subspaces fall into three kinds: the indices $\xi$ with $\alpha<\xi\leq\alpha+1$ carry exactly the classes
-$\boldsymbol\Sigma^0_{1+\alpha+1}$, $\mathrm D(\boldsymbol\Pi^0_{1+\alpha+1})$ and
+$\boldsymbol\Sigma^0_{1+\alpha+1}$, $\mathrm D(\boldsymbol\Pi^0_{1+\alpha+1})$, and
 $\boldsymbol\Pi^0_{1+\alpha+2}$, the lower fractional index
 $\alpha+\tfrac12-\varepsilon$, present when $\alpha$ is a successor, carrying the
 additive class.
@@ -3325,7 +3325,7 @@ Theorems~\ref{thm:cc-successor-additive} and~\ref{thm:cc-bdp-question}.
 There is a single Banach space whose images in every infinite-dimensional separable Banach
 space under injective operators have unbounded Borel complexity:
 for every separable nonquasireflexive Banach space $X$, every infinite-dimensional
-separable Banach space $Y$ and every $\alpha<\omega_1$ there is a compact injective dense
+separable Banach space $Y$, and every $\alpha<\omega_1$ there is a compact injective dense
 operator $T\colon X\to Y$ with
 $T(X)\in\boldsymbol{\Pi}^0_{1+\alpha+2}(Y)\setminus\boldsymbol{\Pi}^0_{1+\alpha+1}(Y)$. This
 is given here without proof; for the domain $\ell^1$ see
@@ -3886,10 +3886,10 @@ segment with the coded nodes is empty or the image of a segment of $T$, and the 
 hulls of disjoint segments of $T$ are disjoint: if two hulls meet, their first nodes are
 comparable, and the later one lies in the earlier segment. So the norms
 \eqref{eq:cc-jt-infty-norm} give an isometric embedding of $JT_\infty$ into the binary
-James tree space $JT$. The unit vector basis of $JT$ is normalised, monotone and
+James tree space $JT$. The unit vector basis of $JT$ is normalised, monotone, and
 boundedly complete, and $JT$ contains no copy of $\ell^1$. Enumerating $T$ in the
 order induced by the code, the basis $(e_t)$ of $Z$ is a subsequence of that basis, so it
-is normalised, monotone and boundedly complete, and $\ell^1$ does not embed into $Z$.
+is normalised, monotone, and boundedly complete, and $\ell^1$ does not embed into $Z$.
 
 Let $Y=B_\infty$ and let $P_n$ be the basis projections of $Z$. The restrictions of the
 $P_n^*$ to $Y$ converge pointwise to the identity, so $(e_t^*)$ is a basis of $Y$. The
@@ -4051,7 +4051,7 @@ $\sup\{|f(x)|:f\in M,\ \|f\|\leq1\}\geq c\|x\|$ for all $x\in L$.
 \source{\cite[Section~7.2]{LupiniOperatorImages2026}}
 Let $E$ be a separable real Banach space admitting a surjective strictly singular
 operator onto a nonquasireflexive Banach space. For every countable ordinal $\alpha$,
-every infinite-dimensional separable real Banach space $F$ and every positive
+every infinite-dimensional separable real Banach space $F$, and every positive
 $\varepsilon_n\downarrow0$, there is an injective operator $T\colon E\to F$ with dense
 range, $r$-nuclear for every $0<r\leq1$, with $a_n(T)\leq\varepsilon_n$, such that
 $(T^*F^*)_{(\alpha+1)}=E^*$ and $(T^*F^*)_{(\beta)}$ is nowhere norming for
@@ -4078,7 +4078,7 @@ decreasing to $0$. Then each power $T^k$, $k\geq1$, is injective with dense rang
 $\overline{(T^k)^*(E^*)}=Z$ and $((T^k)^*(E^*))_{(\gamma)}=Z_{(\gamma)}$ for
 $0<\gamma<\omega_1$; so all these powers have ranges of the same Solecki rank, and
 inverses of the same least Borel class. Over $\mathbb C$ the same holds for $f(T)$
-whenever $f$ is holomorphic on a neighbourhood of the spectrum of $T$, $f(0)=0$ and
+whenever $f$ is holomorphic on a neighbourhood of the spectrum of $T$, $f(0)=0$, and
 $f(a_n)\neq0$ for every $n$. These operators are $r$-nuclear for every $0<r\leq1$.
 \end{corollary}
 
@@ -4091,7 +4091,7 @@ $\mathbb C$, the spectrum of $T$ is $\{0\}\cup\{a_n:n\geq1\}$: a nonzero spectra
 the compact operator $T$ is an eigenvalue, and if $Tx=bx$ with $x\neq0$, totality gives
 $z_n(x)\neq0$ for some $n$, whence $b=a_n$; the eigenvectors give the converse, and $0$ is
 in the spectrum as $E$ is infinite-dimensional. Writing $f(t)=tg(t)$, the holomorphic
-functional calculus gives $f(T)=Tg(T)$, $f(T)x_n=f(a_n)x_n$ and
+functional calculus gives $f(T)=Tg(T)$, $f(T)x_n=f(a_n)x_n$, and
 $f(T)^*z_n=f(a_n)z_n$, and the same argument applies. The equality of the Solecki ranks
 and of the inverse classes follows from Theorem~\ref{thm:cc-oi-saint-raymond} and
 Corollary~\ref{cor:cc-oi-solecki-models}; composing an $r$-nuclear operator with a
@@ -4107,7 +4107,7 @@ they do not assert that the ranges have the same complexity class.
 \origin{\cite[Corollary~7.22]{LupiniOperatorImages2026}}
 Let $E$ be an infinite-dimensional separable real Banach space and $T\colon E\to E$ an
 operator with proper dense range. There is a closed infinite-dimensional subspace
-$W\subseteq E$ with $W\cap T(E)=\{0\}$, $W^\perp\cap T^*(E^*)=\{0\}$ and
+$W\subseteq E$ with $W\cap T(E)=\{0\}$, $W^\perp\cap T^*(E^*)=\{0\}$, and
 $\overline{T(W)}=E$.
 \end{corollary}
 
@@ -4145,7 +4145,7 @@ Lemma~\ref{lem:cc-separable-dual-model} and Proposition~\ref{prop:cc-profile} gi
 injective nuclear operator $T\colon E\to F$ with dense range and
 $(T^*F^*)_{(\alpha)}\neq E^*=(T^*F^*)_{(\alpha+1)}$, and
 Theorem~\ref{thm:cc-oi-saint-raymond} with Corollary~\ref{cor:cc-oi-solecki-models}
-give the rank, the inverse class and the classes of the range. For rank $1$, on any
+give the rank, the inverse class, and the classes of the range. For rank $1$, on any
 $E$, apply Lemma~\ref{lem:cc-separable-dual-model} to $Z=E^*$ and
 Proposition~\ref{prop:cc-profile} to the resulting $Z_0$, with $(Z_0)_{(1)}=E^*$: the
 adjoint range $M$ satisfies $M_{(1)}=E^*$ and $M\neq E^*$, as the compact operator $T^*$
@@ -4279,7 +4279,7 @@ give the topology of the subspace \cite[Th\'eor\`eme~9, p.~215]{SaintRaymond1976
 each model is the smallest subspace of its class \cite[Corollaire~53]{SaintRaymond1976}. The paper
 also constructs normed subspaces of $c_0(K)$, with $K$ countable, of arbitrarily high class; they
 are the ranges of the operators in Lemma~\ref{lem:cc-limit-sr-compact}
-\cite[Th\'eor\`emes~21 and~23, and Corollaire~24]{SaintRaymond1976}. In 2000 Banakh, Dobrowolski
+\cite[Th\'eor\`emes~21 and~23, and Corollaire~24]{SaintRaymond1976}. In 2000 Banakh, Dobrowolski,
 and Plichko gave the criterion the form of Theorem~\ref{thm:cc-oi-saint-raymond}, whose condition
 (3) is their condition (5) \cite[Theorem~1.1, p.~39]{BDP2000}. They proved the restrictions of
 Theorem~\ref{thm:bdp-restrictions}, of which the first two go back to Saint Raymond, and the
@@ -4304,7 +4304,7 @@ extended version of Lupini's paper \cite{LupiniPolishSubgroupsArXiv2026}, which 
 Question~2.11 (Theorem~\ref{thm:cc-bdp-question}), as already its Corrigendum did
 \cite[Section~7.5]{LupiniCorrigendum2026}; for nuclear operators see
 \cite[Theorem~B(4), Sections~4.1 and~4.5]{LupiniOperatorImages2026}. The problem list of Banakh,
-Cauty and Zarichnyi of 2007 states that all these classes contain operator images
+Cauty, and Zarichnyi of 2007 states that all these classes contain operator images
 \cite[p.~615]{BanakhCautyZarichnyi2007}, but \cite{BDP2000}, which it cites, gives no construction
 for the classes of that question.
 
@@ -4316,7 +4316,7 @@ identity of Remark~\ref{rem:cc-additive-bdp}(2) is used; the step (3) of that re
 (Proposition~\ref{prop:cc-case2-never}), and proved the theorem by quotient norms and saturated
 fibres \cite[Theorem~12.1]{LupiniPolishSubgroupsArXiv2026},
 \cite[Section~6]{LupiniOperatorImages2026}. This does not recover \cite[Theorem~1.10(2)]{BDP2000}
-when only the bidual is separable. The theorem answers a question of Hjorth, Kechris and Louveau
+when only the bidual is separable. The theorem answers a question of Hjorth, Kechris, and Louveau
 (Corollary~\ref{cor:cc-hkl-question}). In a paper received in December 1996 they found the
 potential classes for closed subgroups of $S_\infty$, and showed that from the third level on the
 potential class of a coset relation is the class of the subgroup
@@ -4341,7 +4341,7 @@ implication of Theorem~\ref{thm:cc-schauder-c0-criterion} is a case of Ma's resu
 \cite{GhoussoubMaureySchachermayer1987}. For weak unit balls and the James tree space see also
 \cite[Theorem~1.27(3) and Section~2.II]{Banakh2000WeakBalls} and
 \cite[Section~3.1 and Theorem~3.7]{ArgyrosGonzalezMotakis2026}, and for filter bases the paper of
-Avil\'es, Rosendal, Taylor and Tradacete
+Avil\'es, Rosendal, Taylor, and Tradacete
 \cite[Theorem~1.18 and Remark~3.2]{AvilesRosendalTaylorTradacete2026}.
 
 Section~\ref{sec:cc-adjoint-profiles} rests on theorems of Ostrovskii: the dual of a separable
@@ -4359,11 +4359,11 @@ Corollary~\ref{cor:cc-simultaneous-avoidance} uses
 \cite[Example, p.~523]{James1950}, and the biorthogonal systems from \cite{OvsepianPelczynski1975}.
 
 The results on canonical models as Solecki subspaces, on closed ranges, phantom lengths, nuclear
-operators, the fixed James-space sum, bounded sets, projections, Schauder bases and adjoint ranges
+operators, the fixed James-space sum, bounded sets, projections, Schauder bases, and adjoint ranges
 come from a preprint of Lupini on Zenodo \cite{LupiniOperatorImages2026}. The bounded sets concern
 \cite[Question~1.9]{BDP2000}, answered there for $\alpha=0$, and the projections
 \cite[Problems~1007 and~1008]{BanakhCautyZarichnyi2007}; for these see also the paper of Fonf,
-Lajara, Troyanski and Zanco \cite{FonfLajaraTroyanskiZanco2019}. Every infinite-dimensional
+Lajara, Troyanski, and Zanco \cite{FonfLajaraTroyanskiZanco2019}. Every infinite-dimensional
 separable Banach space has the image of a nuclear operator in
 $\boldsymbol\Sigma^0_3\setminus\boldsymbol\Pi^0_3$ \cite[Corollary~4.2]{LupiniOperatorImages2026};
 whether two operator images in this class must be homeomorphic is \cite[Question~3.8]{BDP2000}.
@@ -4378,4 +4378,4 @@ from a paper of 1952 \cite{BartleGraves1952}, its homogeneous form from
 of Kechris \cite{Kechris1995}, and for locally convex spaces to the book of Osborne
 \cite[Proposition~3.33 and Corollary~3.36]{Osborne2014}; the uniqueness of a Fr\'echet topology is
 in \cite[Corollary~4.38 and Example~5, p.~117]{Osborne2014}. The arXiv version of Lupini's paper,
-the Corrigendum and the two preprints have not been refereed.
+the Corrigendum, and the two preprints have not been refereed.

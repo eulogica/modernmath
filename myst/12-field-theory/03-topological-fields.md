@@ -45,7 +45,7 @@ topological field is complete, then its multiplicative group is complete.
 
 An *absolute value* on a field $K$ is a map
 $|\cdot|\colon K\to\mathbb{R}$ such that $|x|>0$ for $x\neq0$, $|0|=0$,
-$|xy|=|x||y|$ and $|x+y|\leq|x|+|y|$ for all $x,y\in K$; the *trivial*
+$|xy|=|x||y|$, and $|x+y|\leq|x|+|y|$ for all $x,y\in K$; the *trivial*
 absolute value has $|x|=1$ for all $x\neq0$; an absolute value is
 *non-Archimedean* if $|x+y|\leq\max\{|x|,|y|\}$ for all $x,y$, and
 *Archimedean* otherwise. The metric $|x-y|$ defines the topology of the
@@ -181,12 +181,12 @@ in their paper of 1945 on the characterisation of fields by the product formula
 Topological algebra as a subject starts with van Dantzig's thesis of 1931
 {cite:p}`VanDantzig1931`, which treats the completion of topological rings and determines the
 locally compact fields that are not discrete. Pontryagin proved in 1932 that the connected
-locally compact division rings are the real numbers, the complex numbers and the quaternions
+locally compact division rings are the real numbers, the complex numbers, and the quaternions
 {cite:p}`Pontrjagin1932`. Jacobson studied the totally disconnected ones in 1936
 {cite:p}`Jacobson1936`.
 
 The text follows Bourbaki on topological division rings and their completions
 {cite:p}`Bourbaki1989`, the book of Engler and Prestel on absolute values
-{cite:p}`EnglerPrestel2005`, and that of Außenhofer, Dikranjan and Giordano Bruno on locally
+{cite:p}`EnglerPrestel2005`, and that of Außenhofer, Dikranjan, and Giordano Bruno on locally
 compact fields {cite:p}`AussenhoferDikranjanGiordanoBruno2022`, who attribute the theorem on the
 connected ones to Pontryagin.

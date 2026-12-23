@@ -5,7 +5,7 @@ def:dynamical-entourage:
   - decl: Dynamics.dynEntourage
     match: definition
     note: >-
-      For a map T, a relation U (a SetRel X X, that is, a set of pairs) and
+      For a map T, a relation U (a SetRel X X, that is, a set of pairs), and
       n : ℕ, dynEntourage T U n is the intersection over k < n of the preimages
       of U under the k-th iterate of T × T: the pairs (x, y) with
       (T^k x, T^k y) ∈ U for all k < n (Dynamics.mem_dynEntourage).
@@ -38,7 +38,7 @@ prop:cover-numbers:
   - decl: [Dynamics.coverMincard_monotone_time, Dynamics.coverMincard_antitone, Dynamics.coverMincard_monotone_subset, Dynamics.netMaxcard_monotone_time, Dynamics.netMaxcard_antitone, Dynamics.netMaxcard_monotone_subset, Dynamics.coverMincard_eq_zero_iff, Dynamics.netMaxcard_eq_zero_iff, Dynamics.coverMincard_zero, Dynamics.coverMincard_univ, Dynamics.netMaxcard_zero, Dynamics.netMaxcard_univ, Dynamics.coverMincard_union_le]
     match: same
     note: >-
-      Mathlib states the monotonicity in the time, in the relation and in the
+      Mathlib states the monotonicity in the time, in the relation, and in the
       subset separately, which together give (1); the remaining declarations
       are (2) and (3).
     checked: 2026-12-10

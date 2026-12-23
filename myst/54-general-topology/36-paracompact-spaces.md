@@ -59,7 +59,7 @@ inverse images of the $A_i$ under the projection of $X\times Y$ to $X$, which is
 :::{prf:proposition} Pasting along locally finite closed covers
 :label: prop-locally-finite-pasting
 
-Let $X$ and $Y$ be topological spaces, $(A_i)_{i\in I}$ a locally finite family of closed subsets of $X$ and
+Let $X$ and $Y$ be topological spaces, $(A_i)_{i\in I}$ a locally finite family of closed subsets of $X$, and
 $f\colon X\to Y$ a map that is continuous on $A_i$ for every $i\in I$. Then $f$ is continuous on
 $\bigcup_{i\in I}A_i$. In particular $f$ is continuous if $\bigcup_{i\in I}A_i=X$.
 :::
@@ -102,7 +102,7 @@ open refinement* of $(U_i)$.
 :::{prf:proposition} Precise refinements
 :label: prop-paracompact-refinements
 
-Let $X$ be a paracompact space, $F\subseteq X$ a closed set and $(U_i)_{i\in I}$ a family of open sets with
+Let $X$ be a paracompact space, $F\subseteq X$ a closed set, and $(U_i)_{i\in I}$ a family of open sets with
 $F\subseteq\bigcup_{i\in I}U_i$. Then there is a locally finite family $(V_i)_{i\in I}$ of open sets, with the same
 index set, such that $V_i\subseteq U_i$ for every $i\in I$ and $F\subseteq\bigcup_{i\in I}V_i$.
 :::
@@ -248,4 +248,4 @@ theorem.
 The statements are formalised in Mathlib, in the files `Topology/LocallyFinite.lean` and
 `Topology/Compactness/LocallyFinite.lean`, by Yury Kudryashov,
 `Topology/Compactness/Paracompact.lean`, by Reid Barton and Yury Kudryashov, and
-`Topology/Compactness/SigmaCompact.lean`, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov.
+`Topology/Compactness/SigmaCompact.lean`, by Johannes Hölzl, Mario Carneiro, and Yury Kudryashov.

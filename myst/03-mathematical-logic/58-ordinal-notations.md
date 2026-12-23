@@ -14,19 +14,19 @@ values ({prf:ref}`def-ordinal-notation` and
 ({prf:ref}`prop-ordinal-notation-comparison`); their arithmetic
 ({prf:ref}`prop-cantor-normal-form-arithmetic`,
 {prf:ref}`def-ordinal-notation-arithmetic`,
-{prf:ref}`thm-ordinal-notation-arithmetic` and
+{prf:ref}`thm-ordinal-notation-arithmetic`, and
 {prf:ref}`ex-ordinal-notation`); fundamental sequences of arbitrary ordinals
 ({prf:ref}`def-fundamental-sequence` and {prf:ref}`thm-fundamental-sequences`)
 and the standard ones below $\varepsilon_0$
 ({prf:ref}`def-fundamental-sequence-cantor`,
-{prf:ref}`thm-fundamental-sequence-cantor` and
+{prf:ref}`thm-fundamental-sequence-cantor`, and
 {prf:ref}`prop-fundamental-sequence-notation`); and the fast-growing hierarchy
 ({prf:ref}`def-fast-growing-hierarchy`,
 {prf:ref}`prop-fast-growing-values`,
-{prf:ref}`thm-fast-growing-domination` and
+{prf:ref}`thm-fast-growing-domination`, and
 {prf:ref}`rem-fast-growing-conventions`).
 
-Greek letters denote ordinals, and their sums, products and powers are those of ordinal
+Greek letters denote ordinals, and their sums, products, and powers are those of ordinal
 arithmetic ({prf:ref}`def-ordinal-arithmetic`). Every ordinal $\alpha\geq1$ has
 exactly one representation $\alpha=\omega^\gamma n+\rho$ with $1\leq n<\omega$ and
 $\rho<\omega^\gamma$, where $\gamma=\log_\omega\alpha$
@@ -109,7 +109,7 @@ notation $\langle e,n,a\rangle$ has a value $\geq\omega^{\operatorname{val}(e)}\
 $0$ is the only notation with the value $0$. Let $\langle e,n,a\rangle$ and
 $\langle f,m,b\rangle$ be in normal form with the same value. By the uniqueness in
 {prf:ref}`thm-ordinal-division`(3),
-$\operatorname{val}(e)=\operatorname{val}(f)$, $n=m$ and
+$\operatorname{val}(e)=\operatorname{val}(f)$, $n=m$, and
 $\operatorname{val}(a)=\operatorname{val}(b)$. By the induction hypothesis $e=f$ and
 $a=b$.
 
@@ -125,10 +125,10 @@ Let $a$ and $b$ be notations in normal form.
 1. If $a=0$, then $\operatorname{val}(a)<\operatorname{val}(b)$ if and only if
    $b\neq0$. If $a=\langle e,n,a'\rangle$ and $b=\langle f,m,b'\rangle$, then
    $\operatorname{val}(a)<\operatorname{val}(b)$ if and only if
-   $\operatorname{val}(e)<\operatorname{val}(f)$, or $e=f$ and $n<m$, or $e=f$, $n=m$ and
+   $\operatorname{val}(e)<\operatorname{val}(f)$, or $e=f$ and $n<m$, or $e=f$, $n=m$, and
    $\operatorname{val}(a')<\operatorname{val}(b')$.
 1. Exactly one of the three relations
-   $\operatorname{val}(a)<\operatorname{val}(b)$, $a=b$ and
+   $\operatorname{val}(a)<\operatorname{val}(b)$, $a=b$, and
    $\operatorname{val}(b)<\operatorname{val}(a)$ holds. By (1) it is found by a recursion on
    the two expressions, without computing ordinals.
 1. Let $c$ and $d$ be notations and $k\geq1$. The notation $\langle c,k,d\rangle$ is in
@@ -165,7 +165,7 @@ $\operatorname{val}(f)<\operatorname{val}(c)$ is decided by (2).
 :label: prop-cantor-normal-form-arithmetic
 
 Let $\alpha=\omega^\varepsilon n+\rho$ and $\beta=\omega^\varphi m+\sigma$ with ordinals
-$\varepsilon$ and $\varphi$, natural numbers $n,m\geq1$, $\rho<\omega^\varepsilon$ and
+$\varepsilon$ and $\varphi$, natural numbers $n,m\geq1$, $\rho<\omega^\varepsilon$, and
 $\sigma<\omega^\varphi$.
 
 1. If $\varepsilon<\varphi$, then $\alpha+\beta=\beta$. If $\varepsilon=\varphi$, then
@@ -202,7 +202,7 @@ $\beta+(\rho-\sigma)=\omega^\varepsilon n+\rho=\alpha$.
 
 (3) By absorption $\rho+\omega^\varepsilon n=\omega^\varepsilon n$, so the first equality
 is {prf:ref}`prop-limit-ordinal-arithmetic`(4) for the ordinals
-$\omega^\varepsilon n$, $\rho$ and $k-1$. For the second let $\gamma=1+\gamma'$. Since
+$\omega^\varepsilon n$, $\rho$, and $k-1$. For the second let $\gamma=1+\gamma'$. Since
 $(n+1)\omega=\omega$ by {prf:ref}`prop-omega-arithmetic`(2),
 $(n+1)\omega^\gamma=\omega^\gamma$. As
 $\omega^\varepsilon\leq\alpha\leq\omega^\varepsilon(n+1)$,
@@ -234,7 +234,7 @@ then $\omega^\gamma\leq\alpha$, hence $\gamma\leq\log_\omega\alpha=\varepsilon$ 
 :::{prf:definition} Arithmetic of notations
 :label: def-ordinal-notation-arithmetic
 
-For notations $a$ and $b$ the notations $a+b$, $a-b$ and $a\cdot b$ are defined by recursion
+For notations $a$ and $b$ the notations $a+b$, $a-b$, and $a\cdot b$ are defined by recursion
 on the construction, and so is $a^b$ if $a$ and $b$ are in normal form. If $a$ and $b$ are
 in normal form, then so are all notations that occur, see also
 {prf:ref}`thm-ordinal-notation-arithmetic`, and their values are compared by means of
@@ -297,7 +297,7 @@ The factors in the last line are multiplied one after the other, from the left.
 :::{prf:theorem} Correctness of the arithmetic of notations
 :label: thm-ordinal-notation-arithmetic
 
-Let $a$ and $b$ be notations in normal form. The notations $a+b$, $a-b$, $a\cdot b$ and
+Let $a$ and $b$ be notations in normal form. The notations $a+b$, $a-b$, $a\cdot b$, and
 $a^b$ are in normal form. One has
 $$
 \operatorname{val}(a+b)=\operatorname{val}(a)+\operatorname{val}(b),\qquad
@@ -411,7 +411,7 @@ Let $\delta$ be an ordinal.
    $\sup_{\xi<\gamma}s(\xi)=\delta$.
 1. If $s$ is a fundamental sequence for $\delta$ and $t$ is a fundamental sequence for
    $\operatorname{cf}(\delta)$, then $s\circ t$ is a fundamental sequence for $\delta$.
-1. If $\delta$ is a limit ordinal, $s$ is a fundamental sequence for $\delta$ and $F$ is
+1. If $\delta$ is a limit ordinal, $s$ is a fundamental sequence for $\delta$, and $F$ is
    a normal function, then $F\circ s$ is a fundamental sequence for $F(\delta)$.
 :::
 
@@ -474,7 +474,7 @@ $$
 In the second case $\gamma<\lambda$: one has
 $\gamma\leq\omega^\gamma\leq\lambda<\varepsilon_0$, and $\gamma=\omega^\gamma$ is
 impossible by {prf:ref}`prop-epsilon-numbers`(3). For example
-$\omega[i]=i+1$, $\omega^2[i]=\omega(i+1)$ and $\omega^\omega[i]=\omega^{i+1}$.
+$\omega[i]=i+1$, $\omega^2[i]=\omega(i+1)$, and $\omega^\omega[i]=\omega^{i+1}$.
 :::
 
 :::{prf:theorem} Standard sequences are fundamental
@@ -526,7 +526,7 @@ Let $a^-$ be $\langle e,n-1,0\rangle$ if $n\geq2$, and $0$ if $n=1$.
 
 The notations $\langle e,n,c\rangle$ in (1) are in normal form. So there is a recursive
 computation that decides for every notation $a$ in normal form whether its value is $0$, a
-successor ordinal or a limit ordinal, and that yields the notation of the predecessor, or,
+successor ordinal, or a limit ordinal, and that yields the notation of the predecessor, or,
 given $i\in\mathbb{N}$, the notation of $\operatorname{val}(a)[i]$.
 :::
 
@@ -578,16 +578,16 @@ of the ordinals $\tau_n$ is $\varepsilon_0$. Other conventions are in use, see a
 :::{prf:proposition} First functions of the hierarchy
 :label: prop-fast-growing-values
 
-For every $n\in\mathbb{N}$, $f_1(n)=2n$, $f_2(n)=2^nn$ and $f_\omega(n)=f_{n+1}(n)$. The
-first values of $f_{\varepsilon_0}$ are $f_{\varepsilon_0}(0)=1$, $f_{\varepsilon_0}(1)=2$
+For every $n\in\mathbb{N}$, $f_1(n)=2n$, $f_2(n)=2^nn$, and $f_\omega(n)=f_{n+1}(n)$. The
+first values of $f_{\varepsilon_0}$ are $f_{\varepsilon_0}(0)=1$, $f_{\varepsilon_0}(1)=2$,
 and $f_{\varepsilon_0}(2)=2048$.
 :::
 
 :::{prf:proof}
 One has $f_1(n)=f_0^n(n)=n+n$. Hence $f_1^k(n)=2^kn$ for every $k$, and
 $f_2(n)=f_1^n(n)=2^nn$. As $\omega[n]=n+1$, $f_\omega(n)=f_{n+1}(n)$. With
-$\tau_0=0$, $\tau_1=1$ and $\tau_2=\omega$ it follows that
-$f_{\varepsilon_0}(0)=f_0(0)=1$, $f_{\varepsilon_0}(1)=f_1(1)=2$ and
+$\tau_0=0$, $\tau_1=1$, and $\tau_2=\omega$ it follows that
+$f_{\varepsilon_0}(0)=f_0(0)=1$, $f_{\varepsilon_0}(1)=f_1(1)=2$, and
 $f_{\varepsilon_0}(2)=f_\omega(2)=f_3(2)=f_2(f_2(2))=f_2(8)=2^8\cdot8=2048$.
 :::
 
@@ -723,7 +723,7 @@ valid for all $\beta$ with $\alpha<\beta\leq\varepsilon_0$.
 Even for $\beta=\varepsilon_0$ alone, the condition $n\geq c(\alpha)$
 cannot be dropped in general. For any $n\geq2$, take $\alpha=\tau_n[n]$.
 From $\tau_2[n]=n+1$ and $\tau_{j+1}[n]=\omega^{\tau_j[n]}$ for $j\geq2$,
-we obtain $h(\alpha)=n-1$, $c(\alpha)=n+1$ and
+we obtain $h(\alpha)=n-1$, $c(\alpha)=n+1$, and
 $f_\alpha(n)=f_{\tau_n}(n)=f_{\varepsilon_0}(n)$.
 
 :::
@@ -763,7 +763,7 @@ consistency proof for arithmetic attaches to every derivation a finite decimal f
 set that is well-ordered in the order type $\varepsilon_0$ {cite:p}`Gentzen1936`. Church and
 Kleene treated effective definitions of ordinals and their functions in 1937
 {cite:p}`ChurchKleene1937`. A year later Kleene gave a system of notations that reaches far
-beyond $\varepsilon_0$, in which one can decide whether a number is zero, a successor or a
+beyond $\varepsilon_0$, in which one can decide whether a number is zero, a successor, or a
 limit, and find its predecessor or a sequence that converges to it {cite:p}`Kleene1938`. For
 $\varepsilon_0$ this is {prf:ref}`prop-fundamental-sequence-notation`.
 

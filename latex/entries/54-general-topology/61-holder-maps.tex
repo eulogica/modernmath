@@ -7,7 +7,7 @@ a metric is a metric with the same topology, and the maps that are Hölder with 
 \begin{definition}[Hölder map]\label{def:holder-map}
 \uses{def:metric-space}
 \source{\cite[Chapter~1, Section~1, p.~11]{BenyaminiLindenstrauss2000}}
-Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map, $r>0$ and $C\ge0$. The map $f$ is \emph{$r$-Hölder with constant $C$} if
+Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map, $r>0$, and $C\ge0$. The map $f$ is \emph{$r$-Hölder with constant $C$} if
 \[
 d(f(x),f(x'))\le C\,d(x,x')^r\qquad\text{for all }x,x'\in X.
 \]
@@ -16,13 +16,13 @@ It is \emph{$r$-Hölder} if it is $r$-Hölder with some constant, and $r$ is cal
 
 \begin{proposition}[Hölder maps]\label{prop:holder-maps}
 \uses{def:holder-map, def:lipschitz-map, def:bounded-set}
-Let $X$, $Y$ and $Z$ be pseudometric spaces, and let $f\colon X\to Y$ be $r$-Hölder with constant $C$.
+Let $X$, $Y$, and $Z$ be pseudometric spaces, and let $f\colon X\to Y$ be $r$-Hölder with constant $C$.
 \begin{enumerate}
 \item The map $f$ is uniformly continuous, and so it is continuous.
 \item If $A\subseteq X$ is bounded, then $f(A)$ is bounded and $\operatorname{diam}f(A)\le C(\operatorname{diam}A)^r$.
 \item If $g\colon Y\to Z$ is $s$-Hölder with constant $D$, then $g\circ f$ is $rs$-Hölder with constant $DC^s$.
 \item A map is $1$-Hölder with constant $C$ if and only if it is $C$-Lipschitz.
-\item Let $Y$ be a normed space, $g\colon X\to Y$ an $r$-Hölder map with constant $C'$ and $a$ a scalar. Then $f+g$ is $r$-Hölder with constant $C+C'$, and $af$ is $r$-Hölder with constant $|a|C$.
+\item Let $Y$ be a normed space, $g\colon X\to Y$ an $r$-Hölder map with constant $C'$, and $a$ a scalar. Then $f+g$ is $r$-Hölder with constant $C+C'$, and $af$ is $r$-Hölder with constant $|a|C$.
 \end{enumerate}
 \end{proposition}
 
@@ -38,11 +38,11 @@ Let $X$, $Y$ and $Z$ be pseudometric spaces, and let $f\colon X\to Y$ be $r$-Hö
 
 \begin{proposition}[Exponents of Hölder maps]\label{prop:holder-exponents}
 \uses{def:holder-map}
-Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map and $r,s>0$.
+Let $X$ and $Y$ be pseudometric spaces, $f\colon X\to Y$ a map, and $r,s>0$.
 \begin{enumerate}
 \item If $f$ is $r$-Hölder with constant $C$ and $s$-Hölder with constant $D$, and $t=\lambda r+(1-\lambda)s$ with $0\le\lambda\le1$, then $f$ is $t$-Hölder with constant $C^\lambda D^{1-\lambda}$. In particular, for every $C$, the set of the exponents
 $r$ such that $f$ is $r$-Hölder with constant $C$ is an interval, and so is the set of the exponents $r$ such that $f$ is $r$-Hölder.
-\item If $f$ is $r$-Hölder with constant $C$, $s\le r$ and $d(x,x')\le D$ for all $x,x'\in X$, then $f$ is $s$-Hölder with constant $CD^{r-s}$. So, on a bounded space, an $r$-Hölder map is $s$-Hölder for every $s\in(0,r]$.
+\item If $f$ is $r$-Hölder with constant $C$, $s\le r$, and $d(x,x')\le D$ for all $x,x'\in X$, then $f$ is $s$-Hölder with constant $CD^{r-s}$. So, on a bounded space, an $r$-Hölder map is $s$-Hölder for every $s\in(0,r]$.
 \end{enumerate}
 \end{proposition}
 
@@ -54,12 +54,12 @@ $r$ such that $f$ is $r$-Hölder with constant $C$ is an interval, and so is the
 
 \begin{definition}[Hölder seminorm]\label{def:holder-seminorm}
 \uses{def:holder-map}
-Let $X$ and $Y$ be metric spaces, $r>0$ and $f\colon X\to Y$ an $r$-Hölder map. The \emph{Hölder seminorm} $[f]_r$ of $f$ is the infimum of the numbers $C\ge0$ such that $f$ is $r$-Hölder with constant $C$.
+Let $X$ and $Y$ be metric spaces, $r>0$, and $f\colon X\to Y$ an $r$-Hölder map. The \emph{Hölder seminorm} $[f]_r$ of $f$ is the infimum of the numbers $C\ge0$ such that $f$ is $r$-Hölder with constant $C$.
 \end{definition}
 
 \begin{proposition}[Properties of the Hölder seminorm]\label{prop:holder-seminorm}
 \uses{def:holder-seminorm}
-Let $X$ and $Y$ be metric spaces, $r>0$ and $f\colon X\to Y$ an $r$-Hölder map.
+Let $X$ and $Y$ be metric spaces, $r>0$, and $f\colon X\to Y$ an $r$-Hölder map.
 \begin{enumerate}
 \item The map $f$ is $r$-Hölder with constant $[f]_r$. So $[f]_r$ is the least constant with which $f$ is $r$-Hölder.
 \item We have $[f]_r=0$ if and only if $f$ is constant.
@@ -73,7 +73,7 @@ Let $X$ and $Y$ be metric spaces, $r>0$ and $f\colon X\to Y$ an $r$-Hölder map.
 
 (2) By (1), if $[f]_r=0$, then $d(f(x),f(x'))=0$ for all $x,x'\in X$, and $f$ is constant, because $Y$ is a metric space. A constant map is $r$-Hölder with constant $0$.
 
-(3) By (1) and Proposition~\ref{prop:holder-maps}(5) the map $f+g$ is $r$-Hölder with constant $[f]_r+[g]_r$, and $af$ is $r$-Hölder with constant $|a|\,[f]_r$. This proves the first claim, the first inequality and $[af]_r\le|a|\,[f]_r$. If $a\ne0$, then also
+(3) By (1) and Proposition~\ref{prop:holder-maps}(5) the map $f+g$ is $r$-Hölder with constant $[f]_r+[g]_r$, and $af$ is $r$-Hölder with constant $|a|\,[f]_r$. This proves the first claim, the first inequality, and $[af]_r\le|a|\,[f]_r$. If $a\ne0$, then also
 $[f]_r=[a^{-1}(af)]_r\le|a|^{-1}[af]_r$. If $a=0$, both sides of the last equality are $0$.
 \end{proof}
 

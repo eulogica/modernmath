@@ -18,13 +18,13 @@ additive groups $\mathbb{R}^n$ and the general linear groups are further example
 
 This entry contains:
 
-- {prf:ref}`def-topological-group`: group topologies, topological groups and their
+- {prf:ref}`def-topological-group`: group topologies, topological groups, and their
   isomorphisms;
 - {prf:ref}`ex-topological-groups`: first examples;
 - {prf:ref}`prop-translations`: translations and homogeneity;
 - {prf:ref}`thm-identity-neighbourhoods`: the group topologies described by the
   neighbourhoods of the identity;
-- {prf:ref}`ex-linear-topologies`: linear, profinite and $p$-adic topologies;
+- {prf:ref}`ex-linear-topologies`: linear, profinite, and $p$-adic topologies;
 - {prf:ref}`prop-continuous-homomorphisms`: continuous and open homomorphisms;
 - {prf:ref}`rem-lattice-group-topologies` and {prf:ref}`prop-final-group-topology`:
   the lattice of group topologies and the final group topology.
@@ -77,7 +77,7 @@ opposite group of $G$.
 
 Let $G$ be a topological group and $a\in G$. The left translation
 $x\mapsto ax$, the right translation $x\mapsto xa$, the inner automorphism
-$x\mapsto axa^{-1}$ and the inversion $x\mapsto x^{-1}$ are homeomorphisms of
+$x\mapsto axa^{-1}$, and the inversion $x\mapsto x^{-1}$ are homeomorphisms of
 $G$, and the neighbourhoods of $a$ are the sets $aV$, and also the sets $Va$,
 for $V\in\mathcal{V}(e_G)$. If $A\subseteq G$ is
 open and $B\subseteq G$ is arbitrary, then $AB$ and $BA$ are open. In particular $G$ is
@@ -115,8 +115,8 @@ in general.
 :::
 
 :::{prf:proof}
-Conditions (i), (ii) and (iii) express the continuity at $e_G$ of the
-multiplication, of the inversion and of the inner automorphisms. Conversely,
+Conditions (i), (ii), and (iii) express the continuity at $e_G$ of the
+multiplication, of the inversion, and of the inner automorphisms. Conversely,
 declare open the sets $O$ such that every $x\in O$ has $xV\subseteq O$ for some
 $V\in\mathcal{V}$; condition (i) shows that the neighbourhood filter of $g$ in
 this topology is $g\mathcal{V}$, and, given $U\in\mathcal{V}$, condition (iii)
@@ -167,7 +167,7 @@ topology.
 :::{prf:proposition} Final group topology
 :label: prop-final-group-topology
 
-Let $X$ be a topological space, $G$ a group and $f\colon X\to G$ a map. Among
+Let $X$ be a topological space, $G$ a group, and $f\colon X\to G$ a map. Among
 the group topologies on $G$ for which $f$ is continuous there is a finest one,
 the *final group topology* of $f$. It is the supremum, in the lattice of
 all topologies on $G$, of the group topologies for which $f$ is continuous, and
@@ -221,7 +221,7 @@ Markov announced in 1941 {cite:p}`Markoff1941`: the topology of the free topolog
 completely regular space $X$ is the finest group topology that induces on $X$ its own topology
 (Corollary 7.1.8 of {cite}`ArhangelskiiTkachenko2008`).
 
-The text follows the book of Außenhofer, Dikranjan and Giordano Bruno
+The text follows the book of Außenhofer, Dikranjan, and Giordano Bruno
 {cite:p}`AussenhoferDikranjanGiordanoBruno2022` and Chapter III of Bourbaki
 {cite:p}`Bourbaki1989`. For families of homomorphisms the final group topology is the final
 topology of the former (Definition 3.3.9 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
@@ -230,4 +230,4 @@ topology of the former (Definition 3.3.9 of {cite}`AussenhoferDikranjanGiordanoB
 
 The final group topology of a map is defined in
 Mathlib, in the file `Mathlib/Topology/Algebra/Group/GroupTopology.lean`
-(by Johannes Hölzl, Mario Carneiro and Patrick Massot).
+(by Johannes Hölzl, Mario Carneiro, and Patrick Massot).

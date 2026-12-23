@@ -169,7 +169,7 @@ that is not normal.
 
 :::{prf:proof}
 Let $(e_i)$ be a basic sequence in the space $X$ ({prf:ref}`thm-basic-sequences-exist`),
-normalised so that $\|e_i\|=1$ for every $i$, $E$ its closed linear span and
+normalised so that $\|e_i\|=1$ for every $i$, $E$ its closed linear span, and
 $e_i^*\in E^*$ its biorthogonal functionals. Put
 
 $$
@@ -243,7 +243,7 @@ construction.
 Let $X$ be an ordered Banach space with cone $C$, and let $(x_n)$ be a sequence in $X$
 with $x_n\rightharpoonup0$ and $q_C(x_n)\to0$, where $q_C$ is the norm of
 {prf:ref}`lem-order-distance-norm`. Then there are $u\in C$, a subsequence
-$(x_{n_k})_{k\geq1}$ and a decreasing sequence $(z_k)_{k\geq1}$ in $C$ with
+$(x_{n_k})_{k\geq1}$, and a decreasing sequence $(z_k)_{k\geq1}$ in $C$ with
 $0\leq z_k\leq2\cdot4^{-k}u$ for every $k$ and $\|z_k-x_{n_k}\|\to0$; in particular
 $z_k\rightharpoonup0$.
 :::
@@ -285,7 +285,7 @@ Let $X$ be an ordered Banach space with cone $C$, and let $q_C$ be the norm of
 3. If $x_n\rightharpoonup0$ in $X$ and $\|x_n\|=1$ for every $n$, then
    $\liminf_nq_C(x_n)>0$.
 4. If $0\leq x_n\leq y_n$ for every $n$, the set $\{x_n:n\geq1\}$ is relatively weakly
-   compact and $\|y_n\|\to0$, then $\|x_n\|\to0$.
+   compact, and $\|y_n\|\to0$, then $\|x_n\|\to0$.
 5. On every weakly compact subset of $X$ the norm $q_C$ induces the norm topology.
 6. For every non-empty weakly compact set $K\subseteq X$, the supremum $\omega_K(t)$ of
    $\|x-y\|$ over the $x,y\in K$ with $q_C(x-y)\leq t$ tends to $0$ as $t\to0$, $t>0$.
@@ -293,13 +293,13 @@ Let $X$ be an ordered Banach space with cone $C$, and let $q_C$ be the norm of
 
 :::{prf:proof}
 (1) implies (2): if (2) fails, there are $\delta>0$ and a sequence with
-$x_n\rightharpoonup0$, $q_C(x_n)\to0$ and $\|x_n\|\geq\delta$ for every $n$.
+$x_n\rightharpoonup0$, $q_C(x_n)\to0$, and $\|x_n\|\geq\delta$ for every $n$.
 {prf:ref}`lem-dini-dominated-sequence` gives a decreasing sequence $(z_k)$ in $C$ with
 $z_k\rightharpoonup0$ and $\liminf_k\|z_k\|\geq\delta$, so (1) fails.
 
 (2) and (3) are equivalent: if (3) fails, a sequence of unit vectors with
 $x_n\rightharpoonup0$ has a subsequence along which $q_C(x_n)\to0$, so (2) fails. If (2)
-fails, there are $\delta>0$ and a sequence with $x_n\rightharpoonup0$, $q_C(x_n)\to0$ and
+fails, there are $\delta>0$ and a sequence with $x_n\rightharpoonup0$, $q_C(x_n)\to0$, and
 $\|x_n\|\geq\delta$ for every $n$. The unit vectors $x_n/\|x_n\|$ converge weakly to $0$,
 and $q_C(x_n/\|x_n\|)\leq\delta^{-1}q_C(x_n)\to0$, so (3) fails.
 
@@ -362,7 +362,7 @@ If $C$ has the property and $(z_n)$ is as in the condition, then
 $q_C(z_n)\leq\varepsilon_n\|u\|\to0$ by {prf:ref}`lem-order-distance-norm`, so
 $\|z_n\|\to0$ by {prf:ref}`thm-dini-criteria`. If $C$ does not have the property, then by
 {prf:ref}`thm-dini-criteria` there are $\delta>0$ and a sequence with
-$x_n\rightharpoonup0$, $q_C(x_n)\to0$ and $\|x_n\|\geq\delta$ for every $n$. The sequence
+$x_n\rightharpoonup0$, $q_C(x_n)\to0$, and $\|x_n\|\geq\delta$ for every $n$. The sequence
 $(z_k)$ of {prf:ref}`lem-dini-dominated-sequence` violates the condition, with
 $\varepsilon_k=2\cdot4^{-k}$.
 
@@ -476,7 +476,7 @@ $$
 
 This is a closed pointed convex cone. Let $y_j\in Y$ have $j$-th term $(1/j,0)$, let
 $x_j\in Y$ have $j$-th term $(1/(2j),1/2)$, and let all their other terms be $0$. Then
-$0\leq x_j\leq y_j$, $\|y_j\|=1/j$ and $\|x_j\|\geq1/2$, so $K$ is not normal. But $K$ has the
+$0\leq x_j\leq y_j$, $\|y_j\|=1/j$, and $\|x_j\|\geq1/2$, so $K$ is not normal. But $K$ has the
 sequential Dini property, because $\ell^1$ has the Schur property
 ({prf:ref}`prop-ell1`).
 
@@ -775,14 +775,14 @@ of {cite}`Gluck2025`), and showed that it is enough to test decreasing weakly nu
 with a subsequence that converges in norm (Theorem 2 of {cite}`WongNg1975`). Németh extended the
 remark on $\ell^1$ to all spaces with the Schur property (Section 3 of {cite}`Nemeth1988`).
 Glück proved that in a reflexive space, and more generally when the bidual wedge is pointed,
-Dini's theorem holds only for normal cones (Corollary 4.2, Example 5.3(a) and Theorem 6.3 of
+Dini's theorem holds only for normal cones (Corollary 4.2, Example 5.3(a), and Theorem 6.3 of
 {cite}`Gluck2025`), and asked for a characterisation of the ordered Banach spaces in which it
 holds (Open problem 6.5 of {cite}`Gluck2025`). The remark that the bidual wedges of the spaces
 of differentiable functions and of Sobolev functions are not pointed is also Glück's (Examples
 5.3(c) and 5.3(d) of {cite}`Gluck2025`).
 
 The criteria of {prf:ref}`thm-dini-criteria`, their consequences, the relation with copies of
-$\ell^1$ and the examples of [](#sec-dini-ell1) and [](#sec-dini-function-spaces) are from a
+$\ell^1$, and the examples of [](#sec-dini-ell1) and [](#sec-dini-function-spaces) are from a
 preprint of Lupini of 2026, posted on Zenodo, which has not been refereed
 {cite:p}`LupiniDini2026`. So is the proof given for {prf:ref}`cor-dini-bidual-pointed`. The step
 from (4) to (1) in {prf:ref}`thm-dini-criteria` adapts the arguments of Weston and of Wong and
@@ -797,6 +797,6 @@ the name of the theorem is used by Messerschmidt (Theorem 1.3 of {cite}`Messersc
 conjectured that a Lipschitz choice is not always possible (Conjecture 1.6 of
 {cite}`Messerschmidt2018`) and studied the Lipschitz decomposition property in 2019 (Definition
 1.2, Propositions 3.1 and 3.2 of {cite}`Messerschmidt2019`). The results on majorants, retracts,
-normalisation and open sets, and the counterexample of
+normalisation, and open sets, and the counterexample of
 [](#sec-positive-decompositions-preduals), are from a second preprint of Lupini of 2026, also
 not refereed {cite:p}`LupiniPreduals2026`.

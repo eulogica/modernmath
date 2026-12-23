@@ -12,7 +12,7 @@ are the closed subspaces that split off as direct summands.
 :::{prf:theorem} Uniform boundedness principle
 :label: thm-uniform-boundedness
 
-Let $X$ be a Banach space, $Y$ a normed space and $\mathcal{A}\subseteq B(X,Y)$.
+Let $X$ be a Banach space, $Y$ a normed space, and $\mathcal{A}\subseteq B(X,Y)$.
 If $\sup_{T\in\mathcal{A}}\|Tx\|<\infty$ for every $x\in X$, then
 $\sup_{T\in\mathcal{A}}\|T\|<\infty$. If $\sup_{T\in\mathcal{A}}\|T\|=\infty$, the
 set of $x\in X$ with $\sup_{T\in\mathcal{A}}\|Tx\|<\infty$ is meagre.
@@ -31,7 +31,7 @@ points with bounded orbit is the meagre set $\bigcup_nX_n$.
 :label: cor-banach-steinhaus
 
 Let $X$ and $Y$ be Banach spaces and $T_n\in B(X,Y)$. If $Tx=\lim_nT_nx$
-exists for every $x\in X$, then $\sup_n\|T_n\|<\infty$, $T\in B(X,Y)$ and
+exists for every $x\in X$, then $\sup_n\|T_n\|<\infty$, $T\in B(X,Y)$, and
 $\|T\|\leq\liminf_n\|T_n\|$. The convergence $T_n\to T$ need not hold
 in norm.
 :::
@@ -64,7 +64,7 @@ Since $Y=\bigcup_n\overline{T(B_X(0,n))}$, {prf:ref}`thm-baire-category`
 shows that $\overline{T(B_X(0,1))}$ has interior; as it is convex and
 symmetric, it contains a ball $B_Y(0,r)$. Given $y$ with $\|y\|<r$ and
 $\varepsilon>0$, choose recursively $x_k$ with $\|x_1\|<1$,
-$\|x_k\|<2^{1-k}\varepsilon$ for $k\geq2$ and
+$\|x_k\|<2^{1-k}\varepsilon$ for $k\geq2$, and
 $\|y-\sum_{k\leq n}Tx_k\|<2^{-n}\varepsilon r$; then $x=\sum_kx_k$ satisfies
 $\|x\|<1+\varepsilon$ and $Tx=y$. Rescaling gives
 $B_Y(0,r)\subseteq T(B_X(0,1))$.
@@ -199,5 +199,5 @@ $\ell^\infty$ {cite:p}`Phillips1940`. It had long been conjectured that only the
 isomorphic to a Hilbert space have all their closed subspaces complemented when Lindenstrauss
 and Tzafriri proved it in 1971 (Theorem 1 of {cite}`LindenstraussTzafriri1971`).
 
-The text follows Chapter 2 of the book of Brezis {cite:p}`Brezis2011` and Sections 2.4, 2.7 and
+The text follows Chapter 2 of the book of Brezis {cite:p}`Brezis2011` and Sections 2.4, 2.7, and
 5.2 of the book of Davidson {cite:p}`Davidson2025`.

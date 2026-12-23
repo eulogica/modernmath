@@ -4,19 +4,19 @@
 A locally convex space is a topological vector space in which every point has a
 base of convex neighbourhoods; over the real or complex numbers these are exactly
 the spaces whose topology is defined by a family of seminorms. Normed spaces,
-products of copies of the scalar field and the weak topologies of
+products of copies of the scalar field, and the weak topologies of
 [](#sec-dual-pairs) are examples.
 
-In this entry and in the three that follow it ([](#sec-bounded-sets), [](#sec-dual-pairs) and
+In this entry and in the three that follow it ([](#sec-bounded-sets), [](#sec-dual-pairs), and
 [](#sec-barrelled-spaces)) a *topological vector space* need not be Hausdorff; the Hausdorff
 property is assumed where it is needed. The scalar field $\mathbb{F}$ is $\mathbb{R}$ or
 $\mathbb{C}$, and the *dual* $E^*$ of a topological vector space $E$ is the space of continuous
 linear functionals on $E$.
 
 This entry contains topological vector spaces ({prf:ref}`def-topological-vector-space`);
-balanced, absorbent and absolutely convex sets ({prf:ref}`def-balanced-absorbent` and
+balanced, absorbent, and absolutely convex sets ({prf:ref}`def-balanced-absorbent` and
 {prf:ref}`prop-balanced-sets`), their hulls and cores ({prf:ref}`def-balanced-hull` and
-{prf:ref}`prop-balanced-hulls`) and the balanced neighbourhoods of the origin
+{prf:ref}`prop-balanced-hulls`), and the balanced neighbourhoods of the origin
 ({prf:ref}`prop-balanced-neighbourhoods`); locally convex spaces and their bases of absolutely
 convex neighbourhoods ({prf:ref}`def-locally-convex-space` and
 {prf:ref}`prop-locally-convex-bases`); seminorms ({prf:ref}`def-seminorm` and
@@ -43,7 +43,7 @@ $U-x$ is a neighbourhood of $0$. A complex topological vector space is a real
 topological vector space by restriction of scalars.
 :::
 
-:::{prf:definition} Balanced, absorbent and absolutely convex sets
+:::{prf:definition} Balanced, absorbent, and absolutely convex sets
 :label: def-balanced-absorbent
 
 Let $E$ be a vector space over $\mathbb{F}$ and let $A,B\subseteq E$. The set $A$ is
@@ -120,7 +120,7 @@ Let $E$ be a vector space over $\mathbb{F}$ and $A\subseteq E$.
 with $|ba|\leq1$ when $|a|,|b|\leq1$; every balanced set containing $A$ contains each
 $aA$. (2) If $0\notin A$, no non-empty balanced set lies in $A$, by
 {prf:ref}`prop-balanced-sets`(2). Let $0\in A$ and $V=\bigcap_{|r|\geq1}rA$. Then
-$V\subseteq A$ (take $r=1$) and $0\in V$. If $x\in V$, $0<|a|\leq1$ and $|r|\geq1$, then
+$V\subseteq A$ (take $r=1$) and $0\in V$. If $x\in V$, $0<|a|\leq1$, and $|r|\geq1$, then
 $|r/a|\geq1$, so $x\in(r/a)A$ and $ax\in rA$; so $ax\in V$, and $0x=0\in V$. Hence $V$ is
 balanced. If $B\subseteq A$ is balanced and $|r|\geq1$, then $B=r(r^{-1}B)\subseteq
 rB\subseteq rA$, so $B\subseteq V$. Thus $V$ is the largest balanced subset of $A$. (3)
@@ -149,7 +149,7 @@ closed balanced neighbourhoods of $0$.
 Let $U$ be a neighbourhood of $0$. Scalar multiplication is continuous at $(0,0)$, so
 there are an open neighbourhood $W$ of $0$ and $\delta>0$ with $cW\subseteq U$ whenever
 $|c|<\delta$. The set $B=\bigcup_{0<|c|<\delta}cW$ is open, as a union of open sets,
-contains $0$ and lies in $U$. It is balanced: if $x\in cW$ with $0<|c|<\delta$ and
+contains $0$, and lies in $U$. It is balanced: if $x\in cW$ with $0<|c|<\delta$ and
 $0<|a|\leq1$, then $ax\in(ac)W$ with $0<|ac|<\delta$, and $0x=0\in B$. So $B$ lies in the
 balanced core of $U$, which is therefore a neighbourhood of $0$, and the open balanced
 neighbourhoods of $0$ form a base. For closed ones, choose a neighbourhood $V$ of $0$
@@ -190,7 +190,7 @@ interior of $C$, is a neighbourhood of $0$, and is balanced, as in the proof of
 {prf:ref}`prop-balanced-hulls`(3). Its interior is then open, convex and, by
 {prf:ref}`prop-balanced-sets`(3), balanced, and it contains $W$. So the open
 absolutely convex neighbourhoods of $0$ form a base. The closure of an open
-absolutely convex neighbourhood $V'$ of $0$ is closed, convex and balanced; choosing
+absolutely convex neighbourhood $V'$ of $0$ is closed, convex, and balanced; choosing
 $V'$ inside a closed neighbourhood of $0$ contained in $U$, as in the proof of
 {prf:ref}`prop-balanced-neighbourhoods`, its closure lies in $U$.
 :::
@@ -256,7 +256,7 @@ absorbent.
 
 :::{prf:proof}
 Since $A$ is absorbent, $0\in A$, and by convexity $sA\subseteq tA$ for $0<s\leq t$. (1)
-Let $\varepsilon>0$, $s=g_A(x)+\varepsilon$ and $t=g_A(y)+\varepsilon$. Then $x\in sA$ and
+Let $\varepsilon>0$, $s=g_A(x)+\varepsilon$, and $t=g_A(y)+\varepsilon$. Then $x\in sA$ and
 $y\in tA$, so
 $$
 \frac{x+y}{s+t}=\frac s{s+t}\cdot\frac xs+\frac t{s+t}\cdot\frac yt\in A,
@@ -331,7 +331,7 @@ B_{p_{F\cup G}}(x,\min(r,s))$; so they form a base of neighbourhoods of $x$, and
 topology is invariant under translation. (2) and (3): $|p_F(y)-p_F(x)|\leq p_F(y-x)<r$ on
 $B_{p_F}(x,r)$, so $p_F$ is continuous; a net converges to $x$ if and only if it is
 eventually in every $B_{p_F}(x,r)$, that is, if and only if $p_i(x_\lambda-x)\to0$ for every
-$i$. (1) If $x_\lambda\to x$, $y_\lambda\to y$ and $a_\lambda\to a$, then
+$i$. (1) If $x_\lambda\to x$, $y_\lambda\to y$, and $a_\lambda\to a$, then
 $p_i(x_\lambda+y_\lambda-x-y)\leq p_i(x_\lambda-x)+p_i(y_\lambda-y)\to0$ and
 $p_i(a_\lambda x_\lambda-ax)\leq|a_\lambda|p_i(x_\lambda-x)+|a_\lambda-a|p_i(x)\to0$, so the
 operations are continuous by (3). (4) A set is open in the topology defined by $p_i$
@@ -510,11 +510,11 @@ and the core of Bourbaki {cite:p}`Bourbaki1987TVS`.
 % formalisation-note
 
 The formalisation links in this entry point to Mathlib, including the files
-`Basic.lean` (by Jean Lo, Bhavik Mehta and Yaël Dillies),
-`BalancedCoreHull.lean`, `AbsConvex.lean` and `AbsConvexOpen.lean`
-(by Moritz Doll) and `WithSeminorms.lean` (by Moritz Doll and Anatole Dedecker) of
+`Basic.lean` (by Jean Lo, Bhavik Mehta, and Yaël Dillies),
+`BalancedCoreHull.lean`, `AbsConvex.lean`, and `AbsConvexOpen.lean`
+(by Moritz Doll), and `WithSeminorms.lean` (by Moritz Doll and Anatole Dedecker) of
 the directory `Mathlib/Analysis/LocallyConvex`, `Basic.lean` (by Jean Lo,
-Yaël Dillies and Moritz Doll) of the directory
+Yaël Dillies, and Moritz Doll) of the directory
 `Mathlib/Analysis/Normed/Module/Seminorm`, `Gauge.lean` (by Yaël Dillies
 and Bhavik Mehta) of the directory `Mathlib/Analysis/Convex`, and
 `LocallyConvex.lean` (by Anatole Dedecker) of the directory
@@ -522,7 +522,7 @@ and Bhavik Mehta) of the directory `Mathlib/Analysis/Convex`, and
 the directory `TauCeti/Analysis/LocallyConvex` of Tau Ceti, for the metric of
 {prf:ref}`thm-locally-convex-metrizable`. Mathlib has no class of Fréchet spaces
 ({prf:ref}`def-frechet-space`): it assumes `LocallyConvexSpace`,
-`CompleteSpace` and `MetrizableSpace` together. Mathlib expresses convergence with filters
+`CompleteSpace`, and `MetrizableSpace` together. Mathlib expresses convergence with filters
 rather than nets. Its Minkowski functional is defined for every set, with the value $0$
 where the infimum is over the empty set, and its results on it are stated for real vector
 spaces, which covers complex ones by restriction of scalars. Its separation statement for

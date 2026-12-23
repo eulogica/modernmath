@@ -3,7 +3,7 @@
 The Hahn--Banach theorems give a locally convex space enough continuous linear
 functionals to extend functionals from subspaces, to separate convex sets and, in the
 Hausdorff case, to separate points. Pairing a space with its dual leads to the weak
-topologies and to polars, with the bipolar theorem, the Banach--Alaoglu theorem and Mazur's
+topologies and to polars, with the bipolar theorem, the Banach--Alaoglu theorem, and Mazur's
 theorem on convex sets.
 
 The conventions are those of Section~\ref{sec:locally-convex-spaces}: topological vector
@@ -93,7 +93,7 @@ non-empty convex sets.
 \begin{enumerate}
 \item If $A$ is open, there are $f\in E^*$ and $\alpha\in\mathbb{R}$ with
   $\operatorname{Re}f(a)<\alpha\leq\operatorname{Re}f(b)$ for all $a\in A$ and $b\in B$.
-\item If $E$ is locally convex, $A$ is compact and $B$ is closed, there are $f\in E^*$ and
+\item If $E$ is locally convex, $A$ is compact, and $B$ is closed, there are $f\in E^*$ and
   $\alpha<\beta$ in $\mathbb{R}$ with $\operatorname{Re}f(a)<\alpha$ and
   $\operatorname{Re}f(b)>\beta$ for all $a\in A$ and $b\in B$.
 \item If $E$ is locally convex, every closed convex subset $C$ of $E$ is the intersection of
@@ -111,7 +111,7 @@ $\operatorname{Re}f=h$. (1) Choose $a_0\in A$ and $b_0\in B$, and put $x_0=b_0-a
 $C=A-B+x_0$. Then $C$ is an open convex neighbourhood of $0$, and $x_0\notin C$ because $A$ and
 $B$ are disjoint. By Propositions~\ref{prop:minkowski-functionals}
 and~\ref{prop:minkowski-functional-continuity} the Minkowski functional $g_C$ is sublinear,
-continuous and $C=\{g_C<1\}$, so $g_C(x_0)\geq1$. The functional $tx_0\mapsto t$ on
+continuous, and $C=\{g_C<1\}$, so $g_C(x_0)\geq1$. The functional $tx_0\mapsto t$ on
 $\mathbb{R}x_0$ is dominated by $g_C$, and Theorem~\ref{thm:hahn-banach-sublinear} extends it
 to a linear $h$ with $h\leq g_C$. Then $|h(x)|\leq\max(g_C(x),g_C(-x))$, so $h$ is continuous
 at $0$ and hence continuous. For $a\in A$ and $b\in B$, $h(a)-h(b)+1=h(a-b+x_0)<1$, so
@@ -120,7 +120,7 @@ open, and $\alpha=\sup h(A)$ satisfies $h(a)<\alpha\leq h(b)$ for $a\in A$ and $
 there is a neighbourhood $V_x$ of $0$ with $(x+V_x+V_x)\cap B=\emptyset$, since the
 complement of $B$ is open and addition is continuous. Finitely many sets $x_i+V_{x_i}$ cover
 $A$, and by Proposition~\ref{prop:locally-convex-bases} there is an open convex neighbourhood
-$V$ of $0$ inside every $V_{x_i}$. Then $A+V$ is open, convex, contains $A$ and is disjoint
+$V$ of $0$ inside every $V_{x_i}$. Then $A+V$ is open, convex, contains $A$, and is disjoint
 from $B$, and (1) gives $h$ and $\gamma$ with $h<\gamma$ on $A+V$ and $h\geq\gamma$ on $B$.
 The continuous function $h$ attains its maximum $m$ on the compact set $A$, and $m<\gamma$;
 any $\alpha<\beta$ in the interval $(m,\gamma)$ will do. (3) Each such half-space contains $C$. If $x_0\notin C$, apply (2)
@@ -133,7 +133,7 @@ $\{\operatorname{Re}(-f)\leq-\beta\}$ contains $C$ but not $x_0$.
 \uses{thm:locally-convex-separation, def:balanced-absorbent}
 \source{\cite[Corollary~3.15]{Osborne2014}}
 Let $E$ be a locally convex space over $\mathbb{F}$, $B\subseteq E$ a non-empty closed
-absolutely convex set and $x_0\in E\setminus B$. There is $f\in E^*$ with $|f(x)|\leq1$ for
+absolutely convex set, and $x_0\in E\setminus B$. There is $f\in E^*$ with $|f(x)|\leq1$ for
 $x\in B$ and $\operatorname{Re}f(x_0)>1$; in particular $|f(x_0)|>1$.
 \end{corollary}
 
@@ -281,7 +281,7 @@ and let $A,A_i\subseteq E$.
 \item $A\subseteq A^{\circ\circ}$, and $A^{\circ\circ\circ}=A^\circ$.
 \item If $A_1\subseteq A_2$, then $A_2^\circ\subseteq A_1^\circ$, and
   $(\bigcup_iA_i)^\circ=\bigcap_iA_i^\circ$.
-\item $A^\circ$ is absolutely convex, contains $0$ and is closed for $\sigma(F,E)$.
+\item $A^\circ$ is absolutely convex, contains $0$, and is closed for $\sigma(F,E)$.
 \item $\emptyset^\circ=\{0\}^\circ=F$; if $A$ is a linear subspace, $A^\circ=\{y\in
   F:\langle x,y\rangle=0\text{ for every }x\in A\}$; and if the pairing separates the points of
   $F$, then $E^\circ=\{0\}$.
@@ -296,7 +296,7 @@ A^{\circ\circ}$. By (2) applied to $A\subseteq A^{\circ\circ}$, $A^{\circ\circ\c
 A^\circ$, and $A^\circ\subseteq(A^\circ)^{\circ\circ}$ by the first part. (2) follows from the
 definition. (3) $A^\circ=\bigcap_{x\in A}\{y:|\langle x,y\rangle|\leq1\}$, an intersection of
 preimages of the closed unit disc under the $\sigma(F,E)$-continuous linear maps
-$y\mapsto\langle x,y\rangle$; each such preimage is closed, convex, balanced and contains $0$.
+$y\mapsto\langle x,y\rangle$; each such preimage is closed, convex, balanced, and contains $0$.
 (4) The first part is clear. If $A$ is a subspace and $y\in A^\circ$, then
 $|t\langle x,y\rangle|=|\langle tx,y\rangle|\leq1$ for all $t\in\mathbb{F}$ and $x\in A$, so
 $\langle x,y\rangle=0$. Taking $A=E$ gives the last part.
@@ -318,11 +318,11 @@ $B^{\circ\circ}=B$ for every non-empty closed absolutely convex set $B\subseteq 
 \source{\cite[proof of Theorem~3.20]{Osborne2014}}
 Let $H$ be the closed absolutely convex hull of $A\cup\{0\}$. By
 Proposition~\ref{prop:polar-properties}, $A^{\circ\circ}$ contains $A$ and $0$, is absolutely
-convex and is closed for $\sigma(E,E^*)$, hence closed in $E$, by
+convex, and is closed for $\sigma(E,E^*)$, hence closed in $E$, by
 Proposition~\ref{prop:weak-topology}; so $H\subseteq A^{\circ\circ}$. If $x_0\notin H$,
 Corollary~\ref{cor:absolutely-convex-separation} gives $f\in E^*$ with $|f|\leq1$ on $H$,
 so $f\in A^\circ$, and $|f(x_0)|>1$, so $x_0\notin A^{\circ\circ}$. If $B$ is non-empty,
-closed and absolutely convex, it contains $0$ and is its own closed absolutely convex hull.
+closed, and absolutely convex, it contains $0$ and is its own closed absolutely convex hull.
 \end{proof}
 
 \begin{theorem}[Banach--Alaoglu theorem]\label{thm:tvs-banach-alaoglu}
@@ -422,13 +422,13 @@ $A$ is the weakly closed convex hull of $A\cup\{0\}$ \cite[Chapter~IV, \S1, Theo
 The formalisation links in this entry point to Mathlib, including the files
 \texttt{HahnBanach.lean} (by Yongxi Lin), \texttt{Separation.lean} (by Bhavik Mehta and
 Ya\"el Dillies), \texttt{Polar.lean} (by Moritz Doll and Kalle Kyt\"ol\"a),
-\texttt{WeakDual.lean} (by Moritz Doll) and \texttt{WeakSpace.lean} (by Jireh Loreaux) of the
+\texttt{WeakDual.lean} (by Moritz Doll), and \texttt{WeakSpace.lean} (by Jireh Loreaux) of the
 directory \texttt{Mathlib/Analysis/LocallyConvex}, and \texttt{WeakBilin.lean} (by Kalle
 Kyt\"ol\"a and Moritz Doll) of the directory \texttt{Mathlib/Topology/Algebra/Module/Spaces};
-and to the files \texttt{Separation.lean}, \texttt{Bipolar.lean} and \texttt{Mazur.lean} of
+and to the files \texttt{Separation.lean}, \texttt{Bipolar.lean}, and \texttt{Mazur.lean} of
 the directory \texttt{TauCeti/Analysis/LocallyConvex} of Tau Ceti. Mathlib writes $E^*$ as
 \texttt{StrongDual}, a pairing as a bilinear map $E\to F\to\mathbb{F}$, and the weak
-topologies as the types \texttt{WeakBilin}, \texttt{WeakSpace} and \texttt{WeakDual}. Its
+topologies as the types \texttt{WeakBilin}, \texttt{WeakSpace}, and \texttt{WeakDual}. Its
 separation theorems are stated for convex sets in the real sense, with real parts of
 functionals, and their complex forms ask $E$ to be locally convex as a real space, which is the
 same condition. Mathlib proves the Banach--Alaoglu theorem only for normed spaces.

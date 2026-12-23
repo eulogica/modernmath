@@ -15,13 +15,13 @@ copy of $2^{\mathbb{N}}$ and so has the cardinality of the continuum
 isolated points ({prf:ref}`def-accumulation-point`), preperfect and perfect
 sets and perfect spaces ({prf:ref}`def-preperfect`
 and {prf:ref}`def-perfect-set`, {prf:ref}`prop-preperfect-basic`
-and {prf:ref}`prop-perfect-space` and {prf:ref}`thm-preperfect-iff-perfect-closure`),
+and {prf:ref}`prop-perfect-space`, and {prf:ref}`thm-preperfect-iff-perfect-closure`),
 the splitting of perfect sets ({prf:ref}`lem-perfect-splitting`
 and {prf:ref}`lem-perfect-small-diam-splitting`), the schemes of sets indexed by
 finite sequences and the maps they induce ({prf:ref}`def-scheme`
 and {prf:ref}`def-induced-map` and {prf:ref}`prop-induced-map`), and the
 ternary Cantor set, which is homeomorphic to the Cantor space
-({prf:ref}`def-cantor-set`, {prf:ref}`prop-cantor-set-basic` and
+({prf:ref}`def-cantor-set`, {prf:ref}`prop-cantor-set-basic`, and
 {prf:ref}`thm-cantor-set-ternary` and {prf:ref}`thm-cantor-set-homeomorphic`), as
 the Cantor space is to its own countable power
 ({prf:ref}`prop-cantor-space-power`). Every nonempty compact metrizable
@@ -48,7 +48,7 @@ $\operatorname{diam}(\emptyset)=0$ ({prf:ref}`def-bounded-set`).
 :::{prf:definition} Accumulation point, isolated point
 :label: def-accumulation-point
 
-Let $X$ be a topological space, $C\subseteq X$ and $x\in X$. The point $x$ is an
+Let $X$ be a topological space, $C\subseteq X$, and $x\in X$. The point $x$ is an
 *accumulation point* of $C$ if every neighbourhood of $x$ contains a point of
 $C$ different from $x$. The point $x$ is *isolated* in $X$ if $\{x\}$ is open. A point of $X$ that is not isolated is a
 *limit point* of $X$; thus $x$ is a limit point of $X$ if and only if it is an
@@ -86,7 +86,7 @@ Let $X$ be a topological space and $C\subseteq X$.
 1. If $C$ is preperfect and $U\subseteq X$ is open, then $U\cap C$ is
    preperfect.
 1. If $C$ is preperfect, then $\overline{C}$ is perfect.
-1. If $C$ is perfect, $U\subseteq X$ is open and $U\cap C\neq\emptyset$, then
+1. If $C$ is perfect, $U\subseteq X$ is open, and $U\cap C\neq\emptyset$, then
    $\overline{U\cap C}$ is a nonempty perfect subset of $C$.
 :::
 
@@ -170,7 +170,7 @@ $C$, and $C_0\cap C_1\subseteq\overline{U}\cap\overline{V}=\emptyset$.
 :::{prf:lemma}
 :label: lem-perfect-small-diam-splitting
 
-Let $(X,d)$ be a metric space, $C\subseteq X$ a nonempty perfect set and
+Let $(X,d)$ be a metric space, $C\subseteq X$ a nonempty perfect set, and
 $\varepsilon>0$. There are nonempty perfect sets $C_0,C_1\subseteq C$ with
 $C_0\cap C_1=\emptyset$ and $\operatorname{diam}(C_0),\operatorname{diam}(C_1)\leq
 \varepsilon$.
@@ -236,16 +236,16 @@ $D$ and induced map $f\colon D\to X$.
    antitone scheme of closed sets is closure-antitone.
 1. If the scheme is disjoint, $f$ is injective.
 1. If $(X,d)$ is a metric space, $\beta$ has the discrete topology, $D$ has the
-   relative topology of $\beta^{\mathbb{N}}$ and the scheme has vanishing diameter,
+   relative topology of $\beta^{\mathbb{N}}$, and the scheme has vanishing diameter,
    then $f$ is continuous.
 1. If $(X,d)$ is a complete metric space and the scheme is closure-antitone, has
-   vanishing diameter and consists of nonempty sets, then $D=\beta^{\mathbb{N}}$.
+   vanishing diameter, and consists of nonempty sets, then $D=\beta^{\mathbb{N}}$.
 :::
 
 :::{prf:proof}
 (1) $A_{s^\frown a}\subseteq\overline{A_{s^\frown a}}$; and if $A_{s^\frown a}$ is
 closed, $\overline{A_{s^\frown a}}=A_{s^\frown a}$.
-(2) Let $x\neq y$ in $D$, let $n$ be least with $x(n)\neq y(n)$ and put
+(2) Let $x\neq y$ in $D$, let $n$ be least with $x(n)\neq y(n)$, and put
 $s=x|n=y|n$. Then $f(x)\in A_{x|n+1}=A_{s^\frown x(n)}$ and
 $f(y)\in A_{s^\frown y(n)}$, which are disjoint, so $f(x)\neq f(y)$.
 (3) Let $x\in D$ and $\varepsilon>0$, and choose $n$ with
@@ -593,7 +593,7 @@ continuum {cite:p}`Young1903`, and in 1916 Hausdorff {cite:p}`Hausdorff1916` and
 {prf:ref}`thm-hausdorff-alexandroff` dates from 1927, when both Hausdorff, in the second edition
 of the book {cite:p}`Hausdorff1927`, and Alexandroff published proofs
 {cite:p}`DreherSamuel2014`. Alexandroff showed that every compact metrizable space is a
-continuous image of a bounded, closed and nowhere dense set of real numbers (Satz VII, p. 563 of
+continuous image of a bounded, closed, and nowhere dense set of real numbers (Satz VII, p. 563 of
 {cite}`Alexandroff1927`), and concluded that the compact metrizable spaces are exactly the
 Hausdorff continuous images of Cantor's set, as in {prf:ref}`cor-images-of-cantor-space` (p. 567
 of {cite}`Alexandroff1927`). The proof given here, which passes through the Hilbert cube, is the
@@ -608,13 +608,13 @@ space.
 
 The statements of this entry are formalised in Mathlib, in the files
 `Mathlib/Topology/Perfect.lean`,
-`Mathlib/Topology/MetricSpace/Perfect.lean` and
+`Mathlib/Topology/MetricSpace/Perfect.lean`, and
 `Mathlib/Topology/MetricSpace/CantorScheme.lean` (by Felix Weilacher) and
 `Mathlib/Topology/Instances/CantorSet.lean` (by Artur Szafarczyk, Suraj
 Krishna M S, Jean-Baptiste Stiegler, Isabelle Dubois, Tomáš Jakl, Lorenzo
-Zanichelli, Alina Yan, Emilie Uthaiwat, Jana Göken and Filippo A. E. Nuccio), with
+Zanichelli, Alina Yan, Emilie Uthaiwat, Jana Göken, and Filippo A. E. Nuccio), with
 accumulation points in `Mathlib/Topology/Defs/Filter.lean` and
-`Mathlib/Topology/ClusterPt.lean` (by Johannes Hölzl, Mario Carneiro and
+`Mathlib/Topology/ClusterPt.lean` (by Johannes Hölzl, Mario Carneiro, and
 Jeremy Avigad) and ternary expansions in
 `Mathlib/Analysis/Real/OfDigits.lean` and the Hausdorff–Alexandroff theorem in
 `Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean` (by Vasilii Nesterov).

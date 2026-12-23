@@ -320,7 +320,7 @@ Let $A$ be a set, $S$ and $T$ trees on $A$, and $s,t\in A^{<\mathbb{N}}$.
 1. The intersection and the union of any family of trees on $A$ are trees, and
    $T$ is empty if and only if the empty sequence is not in $T$.
 1. $T_s$ and $s^\frown T$ are trees. $T_\emptyset=T$, $(T_s)_t=T_{s^\frown t}$,
-   $\emptyset^\frown T=T$ and $s^\frown(t^\frown T)=(s^\frown t)^\frown T$; and if $S\subseteq T$, then $S_s\subseteq T_s$ and
+   $\emptyset^\frown T=T$, and $s^\frown(t^\frown T)=(s^\frown t)^\frown T$; and if $S\subseteq T$, then $S_s\subseteq T_s$ and
    $s^\frown S\subseteq s^\frown T$.
 1. $(s^\frown T)_s=T$ and $s^\frown(T_s)\subseteq T$. Hence
    $s^\frown S\subseteq T$ if and only if $S\subseteq T_s$.
@@ -372,7 +372,7 @@ That a closed subset of a sequence space is a retract ({prf:ref}`thm-retraction`
 by Engelking to Sierpiński, for zero-dimensional separable metric spaces, as contained
 implicitly in a paper of 1928 on the projections of sets ({cite}`Sierpinski1928`; Problem 1.3.C
 of {cite}`Engelking1978`). The proof given here, by means of the tree of the closed set, is that
-of Kechris's book, which the text follows also for the metrics and the trees (Sections 1.B, 2
+of Kechris's book, which the text follows also for the metrics and the trees (Sections 1.B, 2,
 and 4 of {cite}`Kechris1995`).
 
 % formalisation-note

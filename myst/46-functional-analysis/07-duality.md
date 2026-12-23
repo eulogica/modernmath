@@ -37,7 +37,7 @@ $\sum_{j\leq n}(\overline{y_j}/|y_j|)e_j$.
 :::{prf:theorem} Duals of $L^p$-spaces
 :label: thm-lp-duals
 
-Let $(\Omega,\mu)$ be a measure space, $1\leq p<\infty$ and $1/p+1/q=1$. If
+Let $(\Omega,\mu)$ be a measure space, $1\leq p<\infty$, and $1/p+1/q=1$. If
 $p>1$, or if $p=1$ and $\mu$ is $\sigma$-finite, then every $\varphi\in(L^p)^*$
 is of the form $f\mapsto\int uf\,d\mu$ for a unique $u\in L^q$, and
 $\|u\|_q=\|\varphi\|$; so $(L^p)^*\cong L^q$.
@@ -80,7 +80,7 @@ space adjoint by conjugate-linear identifications (compare
 :::{prf:proposition}
 :label: prop-adjoint-properties
 
-Let $X$, $Y$ and $Z$ be Banach spaces, $T\in B(X,Y)$ and $S\in B(Y,Z)$. The map
+Let $X$, $Y$, and $Z$ be Banach spaces, $T\in B(X,Y)$, and $S\in B(Y,Z)$. The map
 $T\mapsto T^*$ is linear, $I_X^*=I_{X^*}$, $(ST)^*=T^*S^*$, $T^{**}$ restricts
 to $T$ on $X\subseteq X^{**}$, and $\|T^*\|=\|T\|$. Moreover
 $\ker T^*=(\operatorname{ran}T)^\perp$ and

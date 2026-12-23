@@ -465,7 +465,7 @@ semidirect-product formula and
 % history
 
 Glasner and Weiss showed in 2002 that the universal minimal flow of the infinite symmetric group
-is the space of linear orders {cite:p}`GlasnerWeiss2002`. Kechris, Pestov and Todorcevic
+is the space of linear orders {cite:p}`GlasnerWeiss2002`. Kechris, Pestov, and Todorcevic
 computed in 2005 the universal minimal flows of the automorphism groups of many countable
 homogeneous structures from Ramsey theorems, among them that of the random graph
 {cite:p}`KPT2005`. Kechris and Sokić gave in 2012 the formula for a semidirect product whose
@@ -484,12 +484,12 @@ The statements of this entry are taken from a preprint of Lupini of 2026, which 
 refereed {cite:p}`LupiniPointwise2026`; for these formulas the preprint makes no separate claim
 of priority. {prf:ref}`thm-lupini-wreath` is formulated there for an arbitrary Polish fibre
 group with metrizable universal minimal flow (Theorem 4.5 of {cite}`LupiniPointwise2026`), and
-its proof uses the stabilisers provided by the theorem of Ben Yaacov, Melleray and Tsankov
+its proof uses the stabilisers provided by the theorem of Ben Yaacov, Melleray, and Tsankov
 (Theorem 1.1 of {cite}`BYMT2017`). The measurable wreath products rest on the theorem of Pestov
 and Schneider on groups of measurable maps (Theorem 1.1 of {cite}`PestovSchneider2017`) and on
 the theorems of Giordano and Pestov on automorphisms of measure spaces (Theorems 4.2 and 6.1 of
 {cite}`GiordanoPestov2007`). The groups in {prf:ref}`cor-pw-gurarij-poulsen-wreath-umf` were
-treated by Bartošová, López-Abad, Lupini and Mbombo, who proved that the automorphism group of
+treated by Bartošová, López-Abad, Lupini, and Mbombo, who proved that the automorphism group of
 the Gurarij space is extremely amenable and that the universal minimal flow of the automorphism
 group of the Poulsen simplex is the simplex itself {cite:p}`BartosovaLopezAbadLupiniMbombo2022`,
 and gave the noncommutative versions of both results in a second paper

@@ -301,7 +301,7 @@ prop:baire-property:
       BaireMeasurableSet is the σ-algebra of sets that agree with a Borel set up
       to a meagre set, so (2) is its definition together with
       BaireMeasurableSet.iff_residualEq_isOpen; the closure properties of (1)
-      and the facts that open, meagre and Borel sets are Baire measurable are
+      and the facts that open, meagre, and Borel sets are Baire measurable are
       the next five declarations. The minimality in (1), which is not stated in
       Mathlib, follows at once: a set equal to an open set U up to a meagre set
       M is U △ M. BaireMeasurableSet.preimage is (3).
@@ -447,7 +447,7 @@ def:borel-reduction:
     note: >-
       E ≤_B F (Setoid.BorelReducible) and E ∼_B F (Setoid.BorelBireducible),
       for equivalence relations on any measurable spaces. Borel and continuous
-      embeddings, continuous reductions and <_B are not defined there.
+      embeddings, continuous reductions, and <_B are not defined there.
     checked: 2026-12-08
 
 prop:perfectly-many-classes:
@@ -681,7 +681,7 @@ def:infinitary-logic:
     note: >-
       The formulas of L_ω₁ω are those of BoundedFormulaInf with conjunctions and
       disjunctions indexed by ℕ, built from falsum, equations, relations,
-      implication and universal quantification; negation and existential
+      implication, and universal quantification; negation and existential
       quantification are defined from these. modelsOf φ is Mod(φ), for
       sentences only, and it is Borel. The sets Mod(φ, a) for formulas with
       free variables are not defined there.
@@ -730,7 +730,7 @@ def:first-order-language:
     note: >-
       A FirstOrder.Language is a pair of families of types indexed by the arity n,
       Functions n and Relations n, so that a symbol carries its kind and its arity.
-      Constants is Functions 0, IsRelational says that there are no function symbols
+      Constants is Functions 0, IsRelational says that there are no function symbols,
       and IsAlgebraic that there are no relation symbols, and card is the cardinality
       of the type Symbols of all symbols, as in the entry (no maximum with aleph_0 is
       taken).
@@ -766,7 +766,7 @@ def:structure-homomorphism:
       Hom, written M →[L] N, commutes with functions and sends related tuples to related
       tuples; Embedding, M ↪[L] N, is an injective map that commutes with functions and for
       which RelMap r (f ∘ x) ↔ RelMap r x; Equiv, M ≃[L] N, is a bijection with the same two
-      properties. These are the homomorphisms, embeddings and isomorphisms of the entry.
+      properties. These are the homomorphisms, embeddings, and isomorphisms of the entry.
       Automorphisms are the case N = M of Equiv.
     checked: 2026-12-17
 
@@ -774,9 +774,9 @@ prop:structure-homomorphisms-basic:
   - decl: [FirstOrder.Language.Hom.id, FirstOrder.Language.Hom.comp, FirstOrder.Language.Embedding.refl, FirstOrder.Language.Embedding.comp, FirstOrder.Language.Equiv.refl, FirstOrder.Language.Equiv.comp, FirstOrder.Language.Equiv.symm, FirstOrder.Language.Equiv.comp_assoc, FirstOrder.Language.Equiv.self_comp_symm, FirstOrder.Language.Equiv.symm_comp_self, FirstOrder.Language.equivSetoid, FirstOrder.Language.Embedding.ofInjective, FirstOrder.Language.HomClass.strongHomClassOfIsAlgebraic, FirstOrder.Language.StrongHomClass.toEquiv]
     match: same
     note: >-
-      Item (1) is the construction of the identities and composites as Hom, Embedding and
+      Item (1) is the construction of the identities and composites as Hom, Embedding, and
       Equiv. Item (2) is Equiv.symm; equivSetoid states that isomorphism is an equivalence
-      relation on the L-structures of a universe, and comp_assoc, self_comp_symm and
+      relation on the L-structures of a universe, and comp_assoc, self_comp_symm, and
       symm_comp_self are the group laws for automorphisms (Mathlib does not bundle them as a
       Group). Item (3) is Embedding.ofInjective, for IsAlgebraic languages, and, for
       bijective homomorphisms, strongHomClassOfIsAlgebraic with StrongHomClass.toEquiv.
@@ -812,10 +812,10 @@ prop:substructure-lattice:
     note: >-
       The generated substructure is closure L A. Item (1) is the complete lattice of
       substructures with coe_sInf; item (2) is mem_closure, subset_closure, closure_le,
-      closure_eq and closure_mono; item (3) is closure_iUnion and iSup_eq_closure; item (4)
+      closure_eq, and closure_mono; item (3) is closure_iUnion and iSup_eq_closure; item (4)
       is mem_iSup_of_directed, which says that the supremum of a nonempty directed family has
       the union as underlying set; item (5) is mem_closed_iff, whose condition is empty for an
-      IsRelational language, and closure_eq_of_isRelational; item (6) is map, comap and
+      IsRelational language, and closure_eq_of_isRelational; item (6) is map, comap, and
       map_closure.
     checked: 2026-12-17
 
@@ -853,8 +853,8 @@ prop:finitely-generated-structures:
     match: same
     note: >-
       Item (1) is FG.sup and CG.sup; item (2) is FG.map, FG.of_map_embedding, CG.map,
-      CG.of_map_embedding, Equiv.fg_iff and Equiv.cg_iff; item (3) is FG.of_finite,
-      cg_of_countable and fg_iff_finite (for IsRelational languages); item (4) is FG.cg and
+      CG.of_map_embedding, Equiv.fg_iff, and Equiv.cg_iff; item (3) is FG.of_finite,
+      cg_of_countable, and fg_iff_finite (for IsRelational languages); item (4) is FG.cg and
       cg_iff_countable, under the hypothesis that the type of function symbols is countable;
       item (5) is FG.countable_hom and FG.countable_embedding; item (6) is the last
       declaration.
@@ -932,11 +932,11 @@ def:first-order-formula:
     match: definition
     note: >-
       BoundedFormula α n is the inductive type of formulas with free variables indexed by
-      α and by Fin n, built from falsum, equal, rel, imp and all; quantification binds the
+      α and by Fin n, built from falsum, equal, rel, imp, and all; quantification binds the
       last variable of Fin (n + 1), so that bound variables have no names, and formulas
       correspond to those of the entry up to renaming of bound variables. Formula α is
-      BoundedFormula α 0 and Sentence is Formula Empty. The connectives not, ex and iff,
-      and ⊤, ⊓ and ⊔, are defined by the same abbreviations as in the entry; iInf and iSup
+      BoundedFormula α 0 and Sentence is Formula Empty. The connectives not, ex, and iff,
+      and ⊤, ⊓, and ⊔, are defined by the same abbreviations as in the entry; iInf and iSup
       are the finite conjunctions and disjunctions. subst is the substitution of terms for the
       free variables, and relabel is the case in which variables are substituted for them;
       BoundedFormula.relabel may turn a free variable into one of the variables of Fin n.
@@ -945,7 +945,7 @@ def:first-order-formula:
     match: related
     note: >-
       Tools for formulas whose bound variables have no names, without a counterpart in the
-      entry: mapTermRel is the recursion by which relabel, liftAt and similar functions are
+      entry: mapTermRel is the recursion by which relabel, liftAt, and similar functions are
       defined, castLE views a formula with variables in Fin m as one with variables in Fin n
       for m ≤ n, and liftAt shifts the variables of Fin n from a given index on.
     checked: 2026-12-22
@@ -1006,7 +1006,7 @@ def:quantifier-free-formula:
   - decl: [FirstOrder.Language.BoundedFormula.IsAtomic, FirstOrder.Language.BoundedFormula.IsQF, FirstOrder.Language.BoundedFormula.IsPrenex, FirstOrder.Language.BoundedFormula.IsUniversal, FirstOrder.Language.BoundedFormula.IsExistential]
     match: definition
     note: >-
-      IsQF is generated by falsum, the atomic formulas and implication; IsPrenex by the
+      IsQF is generated by falsum, the atomic formulas, and implication; IsPrenex by the
       quantifier-free formulas and the two quantifiers; IsUniversal and IsExistential by
       the quantifier-free formulas and one of the quantifiers.
     checked: 2026-12-17
@@ -1016,8 +1016,8 @@ prop:satisfaction-isomorphism:
     match: same
     note: >-
       Item (1) is realize_formula, whose class assumptions (EquivLike and StrongHomClass)
-      describe isomorphisms. Items (2), (3) and (4) are the theorems realize_embedding for
-      IsQF, IsExistential and IsUniversal, for embeddings. The last statement is (2) for
+      describe isomorphisms. Items (2), (3), and (4) are the theorems realize_embedding for
+      IsQF, IsExistential, and IsUniversal, for embeddings. The last statement is (2) for
       the inclusion FirstOrder.Language.Substructure.subtype.
     checked: 2026-12-17
 
@@ -1046,7 +1046,7 @@ prop:models-of-theories:
       model_iff_subset_completeTheory; item (3) is realize_iff_of_model_completeTheory for
       one direction and, for the other, model_completeTheory with the definition of
       elementary equivalence as equality of complete theories; item (4) is
-      ElementarilyEquivalent.symm, trans and theory_model_iff (reflexivity is the
+      ElementarilyEquivalent.symm, trans, and theory_model_iff (reflexivity is the
       reflexivity of equality); item (5) is StrongHomClass.elementarilyEquivalent.
     checked: 2026-12-17
 
@@ -1084,8 +1084,8 @@ prop:equivalence-modulo-theory:
   - decl: [FirstOrder.Language.Theory.iffSetoid, FirstOrder.Language.Theory.iff_iff_imp_and_imp, FirstOrder.Language.Theory.Iff.realize_iff, FirstOrder.Language.Theory.Iff.not, FirstOrder.Language.Theory.Iff.imp, FirstOrder.Language.Theory.Iff.all, FirstOrder.Language.Theory.Iff.ex, FirstOrder.Language.BoundedFormula.iff_not_not, FirstOrder.Language.BoundedFormula.imp_iff_not_sup, FirstOrder.Language.BoundedFormula.sup_iff_not_inf_not, FirstOrder.Language.BoundedFormula.inf_iff_not_sup_not, FirstOrder.Language.BoundedFormula.all_iff_not_ex_not, FirstOrder.Language.BoundedFormula.ex_iff_not_all_not, FirstOrder.Language.BoundedFormula.inf_not_iff_bot, FirstOrder.Language.BoundedFormula.sup_not_iff_top, FirstOrder.Language.Theory.sup_imp_iff, FirstOrder.Language.Theory.imp_inf_iff, FirstOrder.Language.Theory.bot_imp, FirstOrder.Language.Theory.imp_top]
     match: same
     note: >-
-      Item (1) is iffSetoid, iff_iff_imp_and_imp and Iff.realize_iff; item (2) is Iff.not,
-      Iff.imp, Iff.all and Iff.ex; item (3) is the list from iff_not_not to
+      Item (1) is iffSetoid, iff_iff_imp_and_imp, and Iff.realize_iff; item (2) is Iff.not,
+      Iff.imp, Iff.all, and Iff.ex; item (3) is the list from iff_not_not to
       sup_not_iff_top, stated modulo every theory; item (4) is the last four declarations.
     checked: 2026-12-17
 
@@ -1121,7 +1121,7 @@ prop:satisfaction-expansion:
   - decl: [FirstOrder.Language.LHom.onTerm, FirstOrder.Language.LHom.onFormula, FirstOrder.Language.LHom.onTheory, FirstOrder.Language.LHom.realize_onTerm, FirstOrder.Language.LHom.realize_onFormula, FirstOrder.Language.LHom.onTheory_model, FirstOrder.Language.Theory.isSatisfiable_onTheory_iff, FirstOrder.Language.BoundedFormula.constantsVarsEquiv, FirstOrder.Language.BoundedFormula.realize_constantsVarsEquiv, FirstOrder.Language.Formula.equivSentence, FirstOrder.Language.Formula.realize_equivSentence, FirstOrder.Language.Formula.realize_equivSentence_symm, FirstOrder.Language.Theory.models_formula_iff_onTheory_models_equivSentence]
     match: same
     note: >-
-      Item (1) is realize_onTerm, realize_onFormula and onTheory_model, for structures
+      Item (1) is realize_onTerm, realize_onFormula, and onTheory_model, for structures
       with IsExpansionOn. Item (2) is isSatisfiable_onTheory_iff. Items (3) and (4) are
       constantsVarsEquiv, a bijection between the L(A)-formulas and the L-formulas with
       additional free variables indexed by A, with realize_constantsVarsEquiv; for
@@ -1175,7 +1175,7 @@ prop:filter-generation:
     note: >-
       Item (1) is mem_generate_iff, which describes the members of Filter.generate, and le_generate_iff, which
       says that it is the smallest filter containing the given sets (Mathlib's order on filters is reverse
-      inclusion). Items (2), (3) and (4) are generate_neBot_iff, eq_principal_of_finite and
+      inclusion). Items (2), (3), and (4) are generate_neBot_iff, eq_principal_of_finite, and
       cofinite_eq_bot_iff, where the filter written as bottom is the improper one. Finitely many sets are given
       by a finite subset instead of a finite sequence.
     checked: 2026-12-17
@@ -1186,16 +1186,16 @@ prop:ultrafilter-properties:
     note: >-
       Item (1): Mathlib defines ultrafilters by maximality, and compl_notMem_iff and ofComplNotMemIff give the
       equivalence with the condition on complements, which is the definition of the entry. Item (2) is
-      compl_mem_iff_notMem, inter_mem_iff, union_mem_iff and eventually_imp, the last one stated for
+      compl_mem_iff_notMem, inter_mem_iff, union_mem_iff, and eventually_imp, the last one stated for
       predicates. Item (3) is finite_sUnion_mem_iff, and finite_biUnion_mem_iff for families. Item (4) is
-      eq_pure_of_finite_mem, le_cofinite_or_eq_pure and eq_pure_of_finite.
+      eq_pure_of_finite_mem, le_cofinite_or_eq_pure, and eq_pure_of_finite.
     checked: 2026-12-17
 
 lem:ultrafilter-lemma:
   - decl: [Ultrafilter.exists_le, Ultrafilter.exists_ultrafilter_of_finite_inter_nonempty, Filter.mem_iff_ultrafilter, Filter.hyperfilter, Filter.hyperfilter_le_cofinite, Filter.notMem_hyperfilter_of_finite]
     match: same
     note: >-
-      Items (1), (2) and (3) are exists_le, exists_ultrafilter_of_finite_inter_nonempty and
+      Items (1), (2), and (3) are exists_le, exists_ultrafilter_of_finite_inter_nonempty, and
       mem_iff_ultrafilter; that an ultrafilter contains a filter is written with the reverse order. In item (4)
       the ultrafilter is Filter.hyperfilter, on an infinite type: it contains the cofinite sets by
       hyperfilter_le_cofinite, and it is not principal since it contains no finite set
@@ -1206,7 +1206,7 @@ prop:ultrafilter-images:
   - decl: [Ultrafilter.map, Ultrafilter.mem_map, Ultrafilter.map_pure, Ultrafilter.map_map, Ultrafilter.comap, Ultrafilter.mem_comap, Ultrafilter.ofComapInfPrincipal, Ultrafilter.ofComapInfPrincipal_mem, Ultrafilter.ofComapInfPrincipal_eq_of_map]
     match: same
     note: >-
-      Item (1) is map with mem_map, map_pure and map_map. Item (2) is comap, defined for an injective map whose
+      Item (1) is map with mem_map, map_pure, and map_map. Item (2) is comap, defined for an injective map whose
       range belongs to the ultrafilter, with mem_comap. Item (3) is ofComapInfPrincipal with its two properties.
     checked: 2026-12-17
 
@@ -1349,7 +1349,7 @@ prop:elementary-embeddings-basic:
   - decl: [FirstOrder.Language.ElementaryEmbedding.toEmbedding, FirstOrder.Language.ElementaryEmbedding.injective, FirstOrder.Language.ElementaryEmbedding.map_fun, FirstOrder.Language.ElementaryEmbedding.map_rel, FirstOrder.Language.Equiv.toElementaryEmbedding, FirstOrder.Language.ElementaryEmbedding.refl, FirstOrder.Language.ElementaryEmbedding.comp, FirstOrder.Language.ElementaryEmbedding.elementarilyEquivalent, FirstOrder.Language.ElementaryEmbedding.theory_model_iff, FirstOrder.Language.ElementaryEmbedding.liftWithConstants]
     match: same
     note: >-
-      Item (1) is toEmbedding, with injective, map_fun and map_rel. Item (2) is
+      Item (1) is toEmbedding, with injective, map_fun, and map_rel. Item (2) is
       Equiv.toElementaryEmbedding and comp. Item (3) is elementarilyEquivalent and
       theory_model_iff. Item (4) is liftWithConstants, where the target is the structure N
       with the constants of A interpreted through the embedding.
@@ -1537,7 +1537,7 @@ prop:definable-functions:
     match: same
     note: >-
       Item (1) is the first two declarations, item (2) the next three, item (3) the next two, item (4)
-      preimage_map, item (5) comp, item (6) ite and item (7) the last two. The finiteness hypotheses are the
+      preimage_map, item (5) comp, item (6) ite, and item (7) the last two. The finiteness hypotheses are the
       same as in the entry.
     checked: 2026-12-17
 
@@ -1553,7 +1553,7 @@ prop:term-definable-functions:
   - decl: [Set.TermDefinable.definable_tupleGraph, Set.TermDefinable.mono, Set.TermDefinable.map_expansion, Set.termDefinable_empty_withConstants_iff, Set.TermDefinable.const, Set.TermDefinable.comp, Set.TermDefinable.trans]
     match: same
     note: >-
-      Item (1) is the first declaration, item (2) the next three, and items (3), (4) and (5) are const, comp and
+      Item (1) is the first declaration, item (2) the next three, and items (3), (4), and (5) are const, comp, and
       trans. In trans the second language has its own structure on the same type, as in the entry. Mathlib also
       states these facts for functions of one variable (TermDefinable₁).
     checked: 2026-12-17
@@ -1624,7 +1624,7 @@ prop:type-sets:
     match: same
     note: >-
       Item (1) is the first four declarations, item (2) the fifth, item (3) the next two, item (4)
-      iInter_setOfPred_subset and item (5) nonempty_iff. Formulas are sentences in the language with a constant
+      iInter_setOfPred_subset, and item (5) nonempty_iff. Formulas are sentences in the language with a constant
       for each variable, and consequence of the theory is taken in this language, which is the same thing by
       models_formula_iff_onTheory_models_equivSentence.
     checked: 2026-12-17
@@ -1641,7 +1641,7 @@ thm:type-space-compact:
     match: partial
     note: >-
       The whole theorem is proved in Mathlib/ModelTheory/Topology/Types.lean, but as unnamed instances
-      (TotallySeparatedSpace, CompactSpace and BaireSpace for the type of complete types), which cannot be
+      (TotallySeparatedSpace, CompactSpace, and BaireSpace for the type of complete types), which cannot be
       named here. The declarations named give only the clopen basis used in the proof. Mathlib deduces
       compactness from the convergence of ultrafilters, and the entry from the compactness theorem directly.
     checked: 2026-12-17
@@ -1663,7 +1663,7 @@ thm:vaught-test:
   - decl: Cardinal.Categorical.isComplete
     match: same
     note: >-
-      The hypotheses are ℵ₀ ≤ κ, |L| ≤ κ, T.IsSatisfiable and the infinity of all
+      The hypotheses are ℵ₀ ≤ κ, |L| ≤ κ, T.IsSatisfiable, and the infinity of all
       members of T.ModelType, that is, of all nonempty models (in the universe
       max u v of the language); the conclusion is T.IsComplete.
     checked: 2026-12-17
@@ -1713,10 +1713,10 @@ prop:models-of-order-theories:
   - decl: [FirstOrder.Language.model_preorder, FirstOrder.Language.model_partialOrder, FirstOrder.Language.model_linearOrder, FirstOrder.Language.leOfStructure, FirstOrder.Language.preorderOfModels, FirstOrder.Language.partialOrderOfModels, FirstOrder.Language.linearOrderOfModels]
     match: same
     note: >-
-      The first three declarations say that preorders, partial orders and linear
+      The first three declarations say that preorders, partial orders, and linear
       orders are models of the corresponding theories, in every ordered language;
       the last four turn a model of one of the theories into a preorder, a partial
-      order or a linear order, whose relation is the interpretation of the symbol ≤
+      order, or a linear order, whose relation is the interpretation of the symbol ≤
       (leOfStructure). linearOrderOfModels assumes that this relation is decidable,
       as a LinearOrder in Mathlib includes the decidability of the order; this holds
       classically.
@@ -1740,7 +1740,7 @@ def:dense-linear-order-theory:
     note: >-
       dlo is the theory of linear orders together with the three sentences of the
       entry, in the same form, for every ordered language. The properties of ordered
-      sets are the classes DenselyOrdered, NoTopOrder and NoBotOrder; in a linear
+      sets are the classes DenselyOrdered, NoTopOrder, and NoBotOrder; in a linear
       order the last two are equivalent to NoMaxOrder and NoMinOrder, the absence of
       a greatest and of a least element.
     checked: 2026-12-17
@@ -1776,7 +1776,7 @@ thm:cantor-dense-orders:
   - decl: Order.iso_of_countable_dense
     match: same
     note: >-
-      Any two countable nonempty linear orders with DenselyOrdered, NoMinOrder and
+      Any two countable nonempty linear orders with DenselyOrdered, NoMinOrder, and
       NoMaxOrder are order isomorphic. The case of ℚ is a special case. Mathlib
       takes a sufficiently generic ideal of finite partial isomorphisms in place of
       the increasing sequence of the entry.
@@ -1823,9 +1823,9 @@ prop:direct-limit-basic:
     match: same
     note: >-
       Item (1) is the equivalence proof inside setoid, equiv_iff (equivalence of two
-      pairs can be tested in any component above both) and the two unify lemmas
+      pairs can be tested in any component above both), and the two unify lemmas
       (independence of the interpretations from the common component). Item (2) is
-      of, of_f, exists_of and iSup_range_of_eq_top. Item (3) is
+      of, of_f, exists_of, and iSup_range_of_eq_top. Item (3) is
       exists_fg_substructure_in_Sigma, which gives T with image S, and
       Substructure.FG.of_map_embedding, by which T is finitely generated. Item (4) is
       cg.
@@ -1835,10 +1835,10 @@ prop:direct-limit-universal:
   - decl: [FirstOrder.Language.DirectLimit.lift, FirstOrder.Language.DirectLimit.lift_of, FirstOrder.Language.DirectLimit.lift_unique, FirstOrder.Language.DirectLimit.range_lift, FirstOrder.Language.DirectLimit.equiv_lift, FirstOrder.Language.DirectLimit.equiv_lift_of, FirstOrder.Language.DirectLimit.liftInclusion, FirstOrder.Language.DirectLimit.liftInclusion_of, FirstOrder.Language.DirectLimit.rangeLiftInclusion, FirstOrder.Language.DirectLimit.Equiv_iSup]
     match: same
     note: >-
-      Item (1) is lift, lift_of, lift_unique and range_lift, with the supremum of the
+      Item (1) is lift, lift_of, lift_unique, and range_lift, with the supremum of the
       ranges as a substructure in place of their union; the two are equal for a
       directed family. Item (2) is equiv_lift with equiv_lift_of. Item (3) is
-      liftInclusion, rangeLiftInclusion and the resulting isomorphism Equiv_iSup, for
+      liftInclusion, rangeLiftInclusion, and the resulting isomorphism Equiv_iSup, for
       a monotone map from ι to the substructures of M.
     checked: 2026-12-17
 
@@ -1846,7 +1846,7 @@ def:partial-equivalence-structures:
   - decl: [FirstOrder.Language.PartialEquiv, FirstOrder.Language.PartialEquiv.le_def, FirstOrder.Language.PartialEquiv.cod_le_cod, FirstOrder.Language.PartialEquiv.symm, FirstOrder.Language.FGEquiv, FirstOrder.Language.PartialEquiv.toEmbedding, FirstOrder.Language.Embedding.toPartialEquiv, FirstOrder.Language.PartialEquiv.toEmbeddingOfEqTop, FirstOrder.Language.PartialEquiv.toEquivOfEqTop]
     match: definition
     note: >-
-      PartialEquiv L M N is a structure with fields dom, cod and toEquiv; le_def is
+      PartialEquiv L M N is a structure with fields dom, cod, and toEquiv; le_def is
       the order by extension, symm the inverse, and FGEquiv the subtype of the partial
       equivalences with finitely generated domain. The remaining declarations pass
       between embeddings or isomorphisms and partial equivalences with full domain, or
@@ -1913,7 +1913,7 @@ prop:age-properties:
     match: same
     note: >-
       Item (1) is the first four declarations, item (2) the next two, for structures in
-      the same universe, item (3) is age.countable_quotient and item (4) is
+      the same universe, item (3) is age.countable_quotient, and item (4) is
       age_directLimit, whose index set lies in a universe not larger than that of the
       structures.
     checked: 2026-12-17
@@ -1983,7 +1983,7 @@ thm:fraisse-linear-orders:
   - decl: [FirstOrder.Language.dlo_isExtensionPair, FirstOrder.Language.dlo_age, FirstOrder.Language.isFraisseLimit_of_countable_nonempty_dlo, FirstOrder.Language.isFraisse_finite_linear_order]
     match: same
     note: >-
-      Item (1) is dlo_isExtensionPair, item (2) is dlo_age and item (3) the last two
+      Item (1) is dlo_isExtensionPair, item (2) is dlo_age, and item (3) the last two
       declarations. Ordered sets are given as models of linearOrderTheory and of dlo in
       the language with the symbol ≤. The class of finite linear orders is taken in the
       lowest universe in isFraisse_finite_linear_order and in the universe of the limit
@@ -1997,8 +1997,8 @@ def:language-of-rings:
     match: definition
     note: >-
       Language.ring has the function symbols add and mul (binary), neg (unary),
-      zero and one, given by the inductive type ringFunc, and no relation symbols;
-      addFunc, mulFunc, negFunc, zeroFunc and oneFunc are these five symbols;
+      zero, and one, given by the inductive type ringFunc, and no relation symbols;
+      addFunc, mulFunc, negFunc, zeroFunc, and oneFunc are these five symbols;
       card_ring says that it has five symbols. CompatibleRing R is a structure for
       this language on R whose symbols are interpreted by the operations of R, and
       compatibleRingOfRing is the structure attached to a ring.
@@ -2045,7 +2045,7 @@ prop:models-of-acf:
       structure, compatibleRingOfModelField for a model). (2) is
       realize_genericMonicPolyHasRoot. (3) A model of ACF p is a field
       (modelField_of_modelACF, fieldOfModelACF), algebraically closed
-      (isAlgClosed_of_model_ACF) and of characteristic p
+      (isAlgClosed_of_model_ACF), and of characteristic p
       (charP_of_model_fieldOfChar). Conversely, a field of characteristic p is a
       model of fieldOfChar p (model_fieldOfChar_of_charP), and by (2) an
       algebraically closed field satisfies the remaining axioms; this converse is
@@ -2116,7 +2116,7 @@ lem:polynomial-maps-locally-finite:
     match: same
     note: >-
       K is a finite field, R a commutative ring that is an algebraic K-algebra, ι a
-      finite type and S any subset of ι → R. If the polynomial map maps S to S and
+      finite type, and S any subset of ι → R. If the polynomial map maps S to S and
       is injective on S, then S is contained in the image of S.
     checked: 2026-12-17
 
@@ -2135,7 +2135,7 @@ thm:ax-grothendieck:
   - decl: [ax_grothendieck_of_definable, ax_grothendieck_zeroLocus, ax_grothendieck_univ, FirstOrder.ACF_models_genericPolyMapSurjOnOfInjOn_of_prime, FirstOrder.ACF_models_genericPolyMapSurjOnOfInjOn_of_prime_or_zero]
     match: same
     note: >-
-      The first three declarations are (1), (2) and (3). In (2) the set S is the
+      The first three declarations are (1), (2), and (3). In (2) the set S is the
       zero locus of an ideal; the zero set of a set of polynomials is the zero locus
       of the ideal that it generates. The last two declarations say that the
       sentences of the previous lemma are consequences of ACF p for p prime and for
@@ -2149,8 +2149,8 @@ def:formal-language:
     match: definition
     note: >-
       Language α is the type of sets of lists over α, the words of the entry, for
-      an arbitrary type α. Union, concatenation, the empty language and {ε} are
-      written +, *, 0 and 1, the powers are those of the semiring, and l∗ is the
+      an arbitrary type α. Union, concatenation, the empty language, and {ε} are
+      written +, *, 0, and 1, the powers are those of the semiring, and l∗ is the
       Kleene star: the set of the concatenations of finite lists of words of l.
       Language.reverse l is the set of the words whose reversal is in l, which is
       the image of l under reversal (Language.reverse_eq_image), and Language.map f
@@ -2182,7 +2182,7 @@ def:finite-automaton:
   - decl: [DFA, DFA.evalFrom, DFA.eval, DFA.acceptsFrom, DFA.accepts]
     match: definition
     note: >-
-      DFA α σ has a transition function, an initial state and a set of accepting
+      DFA α σ has a transition function, an initial state, and a set of accepting
       states, for an arbitrary type σ of states; finiteness of σ is a separate
       hypothesis, as in the entry. evalFrom s x is δ(s, x), acceptsFrom s is
       the language L_s(M).
@@ -2192,7 +2192,7 @@ prop:automaton-runs:
   - decl: [DFA.evalFrom_of_append, DFA.evalFrom_of_pow, DFA.evalFrom_split]
     match: same
     note: >-
-      Items (1), (2) and (3). In (2) Mathlib takes any word of the language
+      Items (1), (2), and (3). In (2) Mathlib takes any word of the language
       {x}∗, that is, any power of x.
     checked: 2026-12-17
 
@@ -2218,7 +2218,7 @@ prop:regular-language-closure:
     match: same
     note: >-
       Item (1) is IsRegular_compl and item (2) is IsRegular.add and IsRegular.inf,
-      with the automata Mᶜ, DFA.union and DFA.inter; the last two have the pairs of
+      with the automata Mᶜ, DFA.union, and DFA.inter; the last two have the pairs of
       states as states. For (3), DFA.accepts_comap
       says that the automaton M.comap f, with the same states as M, accepts the
       preimage of the language of M under the letterwise action of f.
@@ -2261,7 +2261,7 @@ thm:subset-construction:
   - decl: [NFA.toDFA, NFA.toDFA_correct, εNFA.toNFA, εNFA.toNFA_correct, DFA.toNFA, DFA.toNFA_correct, NFA.toεNFA, NFA.toεNFA_correct, Language.isRegular_iff]
     match: same
     note: >-
-      Item (1) is toDFA_correct, item (2) is εNFA.toNFA_correct and item (3) the two
+      Item (1) is toDFA_correct, item (2) is εNFA.toNFA_correct, and item (3) the two
       statements DFA.toNFA_correct and NFA.toεNFA_correct, for the automata
       DFA.toNFA and NFA.toεNFA with the same states. Item (4) is the
       combination of the four with Language.isRegular_iff, since the first
@@ -2289,7 +2289,7 @@ def:regular-expression:
   - decl: [RegularExpression, RegularExpression.matches', RegularExpression.map]
     match: definition
     note: >-
-      An inductive type with the constructors zero, epsilon, char, plus, comp and
+      An inductive type with the constructors zero, epsilon, char, plus, comp, and
       star; matches' P is the language of P.
     checked: 2026-12-17
 
@@ -2391,8 +2391,8 @@ prop:pairing-function-basic:
       Item (1) is Nat.unpair_pair and Nat.pair_unpair, with the bijection
       Nat.pairEquiv; item (2) is Nat.pair_lt_pair_left and
       Nat.pair_lt_pair_right; item (3) is Nat.max_sq_add_min_le_pair,
-      Nat.pair_lt_max_add_one_sq and Nat.add_le_pair; item (4) is
-      Nat.unpair_add_le, Nat.unpair_lt (for n at least 1) and Nat.unpair_zero.
+      Nat.pair_lt_max_add_one_sq, and Nat.add_le_pair; item (4) is
+      Nat.unpair_add_le, Nat.unpair_lt (for n at least 1), and Nat.unpair_zero.
     checked: 2026-12-17
 
 def:primitive-recursive:
@@ -2401,7 +2401,7 @@ def:primitive-recursive:
     note: >-
       Nat.Primrec' is the inductive class of primitive recursive functions of n
       variables, with a vector of length n as argument: the constant 0 of no
-      variables, successor, projections, composition and primitive recursion on
+      variables, successor, projections, composition, and primitive recursion on
       the first variable. An encoded set is a type with a Primcodable instance.
       There the inverse of the coding is a given partial function decode, which
       may be defined outside the image of the coding, and the condition is that
@@ -2412,8 +2412,8 @@ def:primitive-recursive:
       encoded types, says that the function sending n to 0 if decode n is
       undefined and to the code of f (decode n) plus 1 otherwise belongs to the
       unary class Nat.Primrec; compare the second item of the proposition on
-      encoded sets. Primrec₂, PrimrecPred and PrimrecRel are the versions for
-      functions of two variables, for sets and for binary relations, with
+      encoded sets. Primrec₂, PrimrecPred, and PrimrecRel are the versions for
+      functions of two variables, for sets, and for binary relations, with
       relations given by decidable characteristic functions into Bool.
     checked: 2026-12-17
 
@@ -2423,9 +2423,9 @@ prop:primitive-recursive-closure:
     note: >-
       Mathlib states these facts for functions on encoded types, and
       Nat.Primrec'.prim_iff identifies Primrec on vectors of length n with the
-      class of functions of n variables. Item (1) is Nat.Primrec'.const, comp'
-      and prec'. Item (2) is Nat.Primrec'.add, mul, pred and sub,
-      Nat.Primrec.pow (through the pairing function), Primrec.nat_min and
+      class of functions of n variables. Item (1) is Nat.Primrec'.const, comp',
+      and prec'. Item (2) is Nat.Primrec'.add, mul, pred, and sub,
+      Nat.Primrec.pow (through the pairing function), Primrec.nat_min, and
       nat_max. Item (3) is Primrec.eq, nat_lt, nat_le, PrimrecPred.not, and, or
       and comp; a finite set is the set of terms of a constant list, for which
       membership is PrimrecRel.exists_mem_list applied to equality. Item (4) is
@@ -2434,7 +2434,7 @@ prop:primitive-recursive-closure:
       PrimrecRel.exists_lt and forall_lt. Item (7) is Primrec.list_findIdx
       applied to the list of 0, ..., y-1, whose value is the length y if no term
       satisfies the condition, and Primrec.nat_findGreatest. Item (8) is
-      Primrec.of_graph. Item (9) is Primrec.nat_div, nat_mod, nat_sqrt, unpair
+      Primrec.of_graph. Item (9) is Primrec.nat_div, nat_mod, nat_sqrt, unpair,
       and Primrec₂.natPair; in Mathlib too x / 0 = 0 and x % 0 = x.
     checked: 2026-12-17
 
@@ -2454,11 +2454,11 @@ prop:primitive-recursive-encoded:
   - decl: [Primrec.id, Primrec.const, Primrec.comp, Primrec₂.comp, Primrec.encode, Primrec.encode_iff, Primrec.nat_iff, PrimrecPred.not, PrimrecPred.and, PrimrecPred.or, PrimrecPred.comp, Primrec.eq, Primrec.ite, Primrec.nat_rec, PrimrecRel.exists_lt, PrimrecRel.forall_lt, Primrec.list_findIdx, Primrec.list_range, Primrec.of_graph]
     match: same
     note: >-
-      Item (1) is Primrec.id, const, comp and Primrec₂.comp; functions of more
+      Item (1) is Primrec.id, const, comp, and Primrec₂.comp; functions of more
       variables are functions on products in Mathlib. Item (2) is
-      Primrec.encode, encode_iff and the definition of Primrec, for a type whose
+      Primrec.encode, encode_iff, and the definition of Primrec, for a type whose
       decoding function is undefined at the numbers that are not codes. Item (3)
-      is PrimrecPred.not, and, or, comp, Primrec.eq and Primrec.ite. Item (4) is
+      is PrimrecPred.not, and, or, comp, Primrec.eq, and Primrec.ite. Item (4) is
       Primrec.nat_rec. Item (5) is PrimrecRel.exists_lt and forall_lt, and
       Primrec.list_findIdx on the list 0, ..., n-1. Item (6) is
       Primrec.of_graph.
@@ -2468,7 +2468,7 @@ def:standard-codings:
   - decl: [Primcodable.prod, Primcodable.sum, Primcodable.option, Primcodable.subtype, Primcodable.list, Encodable.encode_prod_val, Encodable.encode_inl, Encodable.encode_inr, Encodable.encode_none, Encodable.encode_some, Encodable.encode_list_nil, Encodable.encode_list_cons]
     match: definition
     note: >-
-      The codings of α × β, α ⊕ β, Option α, a subtype and List α, with the
+      The codings of α × β, α ⊕ β, Option α, a subtype, and List α, with the
       same formulas: pairs go to Nat.pair, the two summands to 2n and 2n+1,
       none to 0 and some a to the code of a plus 1, the empty list to 0 and
       a :: l to the pair of the codes of a and l plus 1. The set X with the
@@ -2481,8 +2481,8 @@ prop:standard-codings-products:
     note: >-
       In order: the instances say that the sets are encoded sets. In item (1)
       the second sentence is the definition of Primrec₂, and the rest is
-      Primrec.fst, snd and pair. Item (2) is Primrec.sumInl, sumInr and
-      sumCasesOn, item (3) is Primrec.option_some, option_casesOn and decode,
+      Primrec.fst, snd, and pair. Item (2) is Primrec.sumInl, sumInr, and
+      sumCasesOn, item (3) is Primrec.option_some, option_casesOn, and decode,
       item (4) is Primrec.subtypeVal and subtypeVal_iff, and item (5) is
       Primrec.dom_finite. The converse directions of the equivalences are
       composites. Mathlib's decode may take values also outside the image of the
@@ -2497,9 +2497,9 @@ prop:finite-sequences-primitive-recursive:
       Denumerable.denumerableList. Item (2) is Primrec.list_length,
       list_getElem? and list_getD. Item (3) is Primrec.list_rec and list_foldl.
       Item (4) is Primrec.list_cons, list_concat, list_append, list_reverse,
-      list_take, list_drop and list_flatten. Item (5) is Primrec.list_map and
+      list_take, list_drop, and list_flatten. Item (5) is Primrec.list_map and
       PrimrecRel.listFilter. Item (6) is PrimrecRel.exists_mem_list,
-      forall_mem_list and Primrec.list_sum. Item (7) is Primrec.list_map applied
+      forall_mem_list, and Primrec.list_sum. Item (7) is Primrec.list_map applied
       to Primrec.list_range.
     checked: 2026-12-17
 
@@ -2533,7 +2533,7 @@ prop:ackermann-function-basic:
   - decl: [ack_one, ack_two, ack_three, add_lt_ack, ack_strictMono_right, ack_strictMono_left, ack_succ_right_le_ack_succ_left, ack_ack_lt_ack_max_add_two, ack_add_one_sq_lt_ack_add_three, ack_pair_lt]
     match: same
     note: >-
-      Item (1) is ack_one, ack_two and ack_three, item (2) is add_lt_ack, item
+      Item (1) is ack_one, ack_two, and ack_three, item (2) is add_lt_ack, item
       (3) is ack_strictMono_right and ack_strictMono_left, and items (4) to (7)
       are the last four declarations in order.
     checked: 2026-12-17
@@ -2580,8 +2580,8 @@ def:partial-recursive:
     note: >-
       Nat.Partrec is the class of partial recursive functions of one variable,
       with several variables coded by the pairing function: it contains 0,
-      successor and the two components, and it is closed under pairing,
-      composition, primitive recursion and the search for the least n with
+      successor, and the two components, and it is closed under pairing,
+      composition, primitive recursion, and the search for the least n with
       f (a, n) = 0, all earlier values being defined. Nat.rfind is this search,
       for a partial function with Boolean values in place of the condition
       f (a, n) = 0. Partrec f, for a partial
@@ -2606,11 +2606,11 @@ prop:partial-recursive-closure:
   - decl: [Primrec.to_comp, Partrec.none, Partrec.nat_iff, Partrec.bind_decode₂_iff, Partrec.comp, Partrec₂.comp, Partrec.bind, Partrec.map, Computable.comp, Computable₂.comp, Computable.fst, Computable.snd, Computable.pair, Partrec.nat_rec, Computable.nat_rec, Computable.cond, Computable.nat_casesOn, Computable.nat_strong_rec, Partrec.rfind, Nat.rfindOpt, Partrec.rfindOpt, PFun.fix, Partrec.fix]
     match: same
     note: >-
-      Item (1) is Primrec.to_comp, Partrec.none and Partrec.bind_decode₂_iff.
-      Item (2) is Partrec.comp, Partrec₂.comp and Partrec.bind (composition with
+      Item (1) is Primrec.to_comp, Partrec.none, and Partrec.bind_decode₂_iff.
+      Item (2) is Partrec.comp, Partrec₂.comp, and Partrec.bind (composition with
       partial arguments), Computable.comp and Computable₂.comp; a function of
       several variables is by definition a function on the product, and
-      Computable.fst, snd and pair handle its variables. Item (3) is
+      Computable.fst, snd, and pair handle its variables. Item (3) is
       Partrec.nat_rec and Computable.nat_rec, item (4) is Computable.cond or
       Computable.nat_casesOn, item (5) is Computable.nat_strong_rec, item (6) is
       Partrec.rfind, with a Boolean condition in place of g = 0, item (7) is
@@ -2624,10 +2624,10 @@ def:recursive-index:
     match: definition
     note: >-
       Nat.Partrec.Code is the type of codes built from zero, succ, left, right,
-      pair, comp, prec and rfind', and eval gives the partial function of a code,
+      pair, comp, prec, and rfind', and eval gives the partial function of a code,
       by the formulas of the entry. encodeCode numbers the codes as in the
       entry: zero, succ, left, right are 0 to 3, and pair a b, prec a b,
-      comp a b and rfind' a are 4⟨a,b⟩+4, 4⟨a,b⟩+5, 4⟨a,b⟩+6 and 4a+7; ofNatCode
+      comp a b, and rfind' a are 4⟨a,b⟩+4, 4⟨a,b⟩+5, 4⟨a,b⟩+6, and 4a+7; ofNatCode
       is its inverse. The index e of the entry is the number of the code.
     checked: 2026-12-17
 
@@ -2664,7 +2664,7 @@ prop:stage-evaluation-basic:
   - decl: [Nat.Partrec.Code.evaln_bound, Nat.Partrec.Code.evaln_mono, Nat.Partrec.Code.evaln_sound, Nat.Partrec.Code.evaln_complete]
     match: same
     note: >-
-      Items (1), (2) and (3) are evaln_bound, evaln_mono and evaln_complete;
+      Items (1), (2), and (3) are evaln_bound, evaln_mono, and evaln_complete;
       evaln_sound is one implication of (3).
     checked: 2026-12-17
 
@@ -2875,7 +2875,7 @@ def:turing-computable-words:
     match: related
     note: >-
       For stack machines and total functions only. TM2Computable ea eb f consists of a stack machine
-      with finitely many labels, states and stacks and a proof that, started with the word ea a on its input
+      with finitely many labels, states, and stacks and a proof that, started with the word ea a on its input
       stack, it stops with the word eb (f a) on its output stack, where ea and eb encode the arguments and
       the values as words. The output stack may differ from the input stack, and the machine
       has to stop in its initial state, neither of which is in the entry. TM2Outputs is the
@@ -2907,7 +2907,7 @@ def:sequence-functions:
     note: >-
       The class of the entry consists of the partial functions Code.eval c for c in
       the inductive type Code, whose constructors zero', succ, tail, cons, comp,
-      case and fix correspond to the functions and operations of the definition.
+      case, and fix correspond to the functions and operations of the definition.
     checked: 2026-12-17
 
 thm:partial-recursive-sequence-functions:
@@ -2953,7 +2953,7 @@ prop:encodings-examples:
   - decl: [Computability.encodingNatBool, Computability.unaryEncodingNat, Computability.encodingBoolBool, Computability.encodingList, Computability.encodingProd, Computability.Encoding.card_le_aleph0]
     match: same
     note: >-
-      The first four are the encodings of (1), encodingProd is (2) and
+      The first four are the encodings of (1), encodingProd is (2), and
       card_le_aleph0 is (3).
     checked: 2026-12-17
 
@@ -2961,9 +2961,9 @@ def:polynomial-time-computable:
   - decl: [Turing.FinTM2, Turing.initList, Turing.haltList, Turing.TM2OutputsInTime, Turing.TM2ComputableInTime, Turing.TM2ComputableInPolyTime]
     match: definition
     note: >-
-      The structures contain the machine, the time function and the proof that the
+      The structures contain the machine, the time function, and the proof that the
       machine computes the function in this time. FinTM2 is a stack machine with
-      finitely many stacks, labels and values of the variable; of the alphabets only
+      finitely many stacks, labels, and values of the variable; of the alphabets only
       that of the input stack is required to be finite. The alphabets of the input
       and output stack are related to those of the encodings by bijections, and the
       encodings need not be injective.
@@ -3006,7 +3006,7 @@ prop:computable-set-closure:
     note: >-
       The first statement of (1) is PrimrecPred.computablePred, complements in (2)
       are ComputablePred.not, item (4) is ComputablePred.ite, stated for functions
-      on ℕ, and item (5) is Computable.find. Intersections, unions and inverse
+      on ℕ, and item (5) is Computable.find. Intersections, unions, and inverse
       images are not stated for ComputablePred.
     checked: 2026-12-17
 
@@ -3023,7 +3023,7 @@ prop:enumerable-set-closure:
     note: >-
       Items (1) and (2) are Partrec.dom_re and ComputablePred.to_re. Items (3) to
       (6) are not stated for REPred; they follow from Nat.Partrec.Code.exists_code,
-      Nat.Partrec.Code.eval_part, Partrec.comp, Partrec.bind and Partrec.merge'.
+      Nat.Partrec.Code.eval_part, Partrec.comp, Partrec.bind, and Partrec.merge'.
     checked: 2026-12-17
 
 thm:post-complementation:
@@ -3062,7 +3062,7 @@ prop:many-one-preorder:
     note: >-
       Item (1) is given by the two statements of reflexivity, item (2) by the two
       statements of transitivity, item (3) by the two statements to_many_one,
-      item (4) by the two statements on equivalence relations and item (5) by the
+      item (4) by the two statements on equivalence relations, and item (5) by the
       four statements le_congr.
     checked: 2026-12-17
 
@@ -3081,7 +3081,7 @@ prop:many-one-bijection:
       Equiv.Computable says that a bijection and its inverse are computable. Item
       (1) is OneOneEquiv.of_equiv and ManyOneEquiv.of_equiv, item (2) is
       Computable.eqv, for types whose coding is a bijection to ℕ (Denumerable);
-      products, sums and lists over such types have instances of Denumerable.
+      products, sums, and lists over such types have instances of Denumerable.
     checked: 2026-12-17
 
 prop:many-one-natural-numbers:
@@ -3127,7 +3127,7 @@ thm:many-one-semilattice:
     match: same
     note: >-
       Item (1) is of_eq_of and of_le_of, item (2) is the partial order, and item
-      (3) is add_of with le_add_left, le_add_right and add_le; the degree of the
+      (3) is add_of with le_add_left, le_add_right, and add_le; the degree of the
       join is the sum of the degrees and the supremum of the semilattice.
     checked: 2026-12-17
 
@@ -3218,8 +3218,8 @@ prop:diophantine-arithmetic:
   - decl: [Dioph.of_no_dummies, Dioph.abs_poly_dioph, Dioph.const_dioph, Dioph.proj_dioph, Dioph.add_dioph, Dioph.mul_dioph, Dioph.eq_dioph, Dioph.le_dioph, Dioph.lt_dioph, Dioph.ne_dioph, Dioph.dvd_dioph, Dioph.modEq_dioph, Dioph.sub_dioph, Dioph.div_dioph, Dioph.mod_dioph]
     match: general
     note: >-
-      (1) is the first six declarations, (2) the next six and (3) the last three. Mathlib states them with
-      Diophantine functions in the place of the variables. Subtraction, quotient and remainder are
+      (1) is the first six declarations, (2) the next six, and (3) the last three. Mathlib states them with
+      Diophantine functions in the place of the variables. Subtraction, quotient, and remainder are
       the operations of the natural numbers in Lean, with the values of the entry in the case of the
       divisor 0.
     checked: 2026-12-17
@@ -3229,7 +3229,7 @@ def:pell-sequences:
     match: definition
     note: >-
       Pell.pell is the sequence of the pairs, for a natural number a with 1 < a, and Pell.xn and
-      Pell.yn are its components. Pell.pellZd, Pell.pellZd_succ and Pell.pellZd_add express the power
+      Pell.yn are its components. Pell.pellZd, Pell.pellZd_succ, and Pell.pellZd_add express the power
       of a + sqrt d in the ring of the numbers x + y sqrt d.
     checked: 2026-12-17
 
@@ -3412,7 +3412,7 @@ prop:relation-closures:
   - decl: [Relation.reflGen_minimal, Relation.transGen_minimal, Relation.reflTransGen_le_of_le, Relation.eqvGen_le, Relation.EqvGen.equivalence, Relation.reflGen_eq_self, Relation.transGen_eq_self, Relation.reflTransGen_eq_self, Equivalence.eqvGen_eq, Relation.reflTransGen_iff_eq_or_transGen, Relation.reflGen_transGen, Relation.transGen_reflGen, Relation.reflTransGen_reflGen, Relation.reflTransGen_transGen, Relation.TransGen.head'_iff, Relation.TransGen.tail'_iff, Relation.transGen_swap, Relation.reflTransGen_swap, Relation.TransGen.lift, Relation.ReflTransGen.lift, Relation.ReflTransGen.total_of_right_unique]
     match: same
     note: >-
-      (1) the four minimality lemmas, EqvGen.equivalence and the four statements that a relation
+      (1) the four minimality lemmas, EqvGen.equivalence, and the four statements that a relation
       with the property is its own closure; (2) the five identities between the closures;
       (3) TransGen.head'_iff and TransGen.tail'_iff; (4) the lemmas on swap; (5) the lemmas lift;
       (6) ReflTransGen.total_of_right_unique.
@@ -3434,7 +3434,7 @@ def:confluent-relation:
     note: >-
       Relation.Join r relates two points if both are related by r to a common point; joinability in
       the entry is Join (ReflTransGen r). Confluence, local confluence, the Church--Rosser
-      property and termination have no names in Mathlib.
+      property, and termination have no names in Mathlib.
     checked: 2026-12-17
 
 prop:confluence-conversion:
@@ -3512,7 +3512,7 @@ prop:well-order-rigidity:
     match: same
     note: >-
       (1) is StrictMono.le_apply, (2) is InitialSeg.eq_or_principal for the inclusion of an
-      initial segment, (3) is InitialSeg.eq and (4) is PrincipalSeg.irrefl. The uniqueness in
+      initial segment, (3) is InitialSeg.eq, and (4) is PrincipalSeg.irrefl. The uniqueness in
       (2) and item (5) are PrincipalSeg.top_eq, which says that the top of a principal segment
       is determined by the isomorphism type of its domain.
     checked: 2026-12-17
@@ -3592,7 +3592,7 @@ prop:order-type-comparison:
   - decl: [Ordinal.type_eq, Ordinal.type_lt_iff, Ordinal.type_le_iff, "Ordinal.type_le_iff'", Ordinal.type_set_le, Ordinal.typein_lt_type, Ordinal.typein_lt_typein, Ordinal.typein_surj]
     match: same
     note: >-
-      (1), (2) and (3) are the first five declarations, for well-ordered types of one universe;
+      (1), (2), and (3) are the first five declarations, for well-ordered types of one universe;
       (4) is the last three, typein r a being the order type of the elements below a.
     checked: 2026-12-17
 
@@ -3688,7 +3688,7 @@ prop:ordinal-arithmetic-laws:
   - decl: [Ordinal.addMonoidWithOne, Ordinal.instAddLeftStrictMono, Ordinal.instAddLeftReflectLT, Ordinal.canonicallyOrderedAdd, Ordinal.instAddRightMono, Ordinal.monoidWithZero, Ordinal.noZeroDivisors, Ordinal.leftDistribClass, Ordinal.isNormal_mul_right, Ordinal.mulRightMono, Ordinal.le_mul_left, Ordinal.le_mul_right]
     match: same
     note: >-
-      Items (1) to (5). The associative laws, the laws for 0 and 1 and the order properties are
+      Items (1) to (5). The associative laws, the laws for 0 and 1, and the order properties are
       carried by the algebraic instances on the type of ordinals: a monoid under addition and
       under multiplication with zero, left distributivity, and the monotonicity classes. The
       strict inequality for products is the strict monotonicity in Ordinal.isNormal_mul_right.
@@ -3702,7 +3702,7 @@ thm:ordinal-division:
   - decl: [Ordinal.add_sub_cancel_of_le, Ordinal.add_sub_cancel, Ordinal.div_add_mod, Ordinal.mod_lt, Ordinal.div_eq_iff, Ordinal.mul_add_mod_self, Ordinal.mod_eq_of_lt, Ordinal.log, Ordinal.opow_le_iff_le_log, Ordinal.div_opow_log_pos, Ordinal.div_opow_log_lt, Ordinal.log_eq_iff]
     match: same
     note: >-
-      The difference, quotient, remainder and logarithm are total operations in Mathlib: a - b is
+      The difference, quotient, remainder, and logarithm are total operations in Mathlib: a - b is
       0 if a < b, a / 0 is 0, a % 0 is a, and the logarithm is 0 for base at most 1 or argument
       0. The first two declarations are (1), the next five are (2) with the uniqueness, and the
       last five give (3) by division of the ordinal by the power of b with exponent log b x.
@@ -3712,8 +3712,8 @@ prop:ordinal-division-rules:
   - decl: [Ordinal.le_sub_of_le, Ordinal.lt_sub, Ordinal.add_sub_cancel, Ordinal.sub_sub, Ordinal.mul_le_iff_le_div, Ordinal.mul_add_div, Ordinal.mul_add_mod_self, Ordinal.dvd_iff_mod_eq_zero, Ordinal.dvd_add_iff, Ordinal.le_of_dvd, Ordinal.dvd_antisymm]
     match: same
     note: >-
-      Items (1) to (3): the first four declarations are (1), the next three are (2) and the last
-      four are (3). Subtraction, division and remainder are total operations in Mathlib.
+      Items (1) to (3): the first four declarations are (1), the next three are (2), and the last
+      four are (3). Subtraction, division, and remainder are total operations in Mathlib.
     checked: 2026-12-17
   - decl: [Ordinal.opow_le_iff_le_log, Ordinal.log_le_self, Ordinal.log_opow, Ordinal.log_mono_right, Ordinal.add_log_le_log_mul, Ordinal.log_opow_mul_add, Ordinal.opow_mul_add_lt_opow]
     match: same
@@ -3802,7 +3802,7 @@ thm:zorn-lemma:
   - decl: ["zorn_le_nonempty₀", zorn_le_nonempty, zorn_subset_nonempty, zorn_superset_nonempty]
     match: general
     note: >-
-      The first two declarations are (1), for preorders, the next is (2) and the last is (3). In
+      The first two declarations are (1), for preorders, the next is (2), and the last is (3). In
       (2) and (3) Mathlib asks only for some element of the family that contains, or is contained
       in, all members of the chain, in place of the union or the intersection.
     checked: 2026-12-17
@@ -3831,8 +3831,8 @@ def:cardinality:
       Cardinal is the quotient of the types of a universe by equinumerosity, and Cardinal.mk sends a type to its
       class. Cardinal.ord sends a class to the least ordinal that is the order type of a well-order on one of its
       types; its values are the ordinals with IsInitial, and these are the cardinals of the entry. The entry
-      identifies a class with its initial ordinal. Finite, infinite and countable types are the classes Finite,
-      Infinite and Countable.
+      identifies a class with its initial ordinal. Finite, infinite, and countable types are the classes Finite,
+      Infinite, and Countable.
     checked: 2026-12-17
 
 prop:cardinality-basic:
@@ -3858,7 +3858,7 @@ def:cardinal-operations:
   - decl: [Cardinal.add_def, Cardinal.mul_def, Cardinal.power_def, Cardinal.sum, Cardinal.prod]
     match: definition
     note: >-
-      The operations are defined on classes of types by the disjoint union, the product and the type of functions,
+      The operations are defined on classes of types by the disjoint union, the product, and the type of functions,
       and for families by the disjoint union and the product of the family.
     checked: 2026-12-17
 
@@ -3866,7 +3866,7 @@ prop:cardinality-set-operations:
   - decl: [Cardinal.mk_union_add_mk_inter, Cardinal.mk_union_le, Cardinal.mk_union_of_disjoint, Cardinal.mk_sum_compl, Cardinal.mk_prod, Cardinal.mk_arrow, Cardinal.mk_set, Cardinal.mk_sigma, Cardinal.mk_pi, Cardinal.mk_iUnion_le_sum_mk, Cardinal.mk_iUnion_eq_sum_mk, Cardinal.sum_le_mk_mul_iSup, Cardinal.mk_iUnion_le, Cardinal.mk_le_mk_mul_of_mk_preimage_le]
     match: same
     note: >-
-      The product, the type of functions and the disjoint union of a family are stated with lifts, for types of
+      The product, the type of functions, and the disjoint union of a family are stated with lifts, for types of
       different universes. In the bounds with a supremum the index type lies in the universe of the sets.
     checked: 2026-12-17
 
@@ -4042,7 +4042,7 @@ prop:cardinal-divisibility:
   - decl: [Cardinal.le_of_dvd, Cardinal.dvd_of_le_of_aleph0_le, Cardinal.natCast_dvd_iff, Cardinal.prime_of_aleph0_le, Cardinal.prime_iff, Cardinal.isPrimePow_iff, Cardinal.not_irreducible_of_aleph0_le]
     match: same
     note: >-
-      Divisibility, prime and irreducible elements and prime powers are the notions for a commutative monoid with
+      Divisibility, prime and irreducible elements, and prime powers are the notions for a commutative monoid with
       zero, applied to the multiplication of cardinals; its only unit is 1. (4) is the statement that an infinite
       cardinal is not irreducible.
     checked: 2026-12-17
@@ -4156,7 +4156,7 @@ def:regular-cardinal:
   - decl: [Cardinal.IsRegular, Cardinal.IsSingular, Cardinal.IsInaccessible]
     match: definition
     note: >-
-      Regular and singular cardinals are infinite, and inaccessible cardinals are uncountable, regular and strong
+      Regular and singular cardinals are infinite, and inaccessible cardinals are uncountable, regular, and strong
       limit cardinals, as in the entry.
     checked: 2026-12-17
 
@@ -4311,7 +4311,7 @@ def:derivative-normal-function:
   - decl: [Ordinal.deriv, Ordinal.deriv_eq_enumOrd, Ordinal.derivFamily, Ordinal.derivFamily_eq_enumOrd]
     match: definition
     note: >-
-      Mathlib defines the derivative of a family by recursion, by its values at 0, at successors
+      Mathlib defines the derivative of a family by recursion, by its values at 0, at successors,
       and at limits, for arbitrary functions; the theorems
       ending in eq_enumOrd say that for normal functions it is the enumerating function of the
       common fixed points.
@@ -4340,7 +4340,7 @@ def:principal-ordinal:
     match: definition
     note: >-
       As in the entry, the operation is arbitrary and 0 is principal. The additively,
-      multiplicatively and exponentially principal ordinals are the cases of the operations +, *
+      multiplicatively, and exponentially principal ordinals are the cases of the operations +, *,
       and ^.
     checked: 2026-12-17
 
@@ -4348,14 +4348,14 @@ prop:principal-ordinals:
   - decl: [Ordinal.isPrincipal_one_iff, Ordinal.IsPrincipal.sSup, Ordinal.IsPrincipal.iSup, Ordinal.not_bddAbove_setOfPred_isPrincipal, Ordinal.op_eq_self_of_isPrincipal]
     match: same
     note: >-
-      (1) is the first declaration, (2) the next two, (3) the fourth and (4) the last.
+      (1) is the first declaration, (2) the next two, (3) the fourth, and (4) the last.
     checked: 2026-12-17
 
 thm:additively-principal:
   - decl: [Ordinal.isPrincipal_add_iff_add_left_eq_self, Ordinal.isPrincipal_add_iff_add_self_lt, Ordinal.isPrincipal_add_iff_zero_or_omega0_opow, Ordinal.isPrincipal_add_iff_add_lt_ne_self]
     match: same
     note: >-
-      The equivalences of (1) with (2), (3), (4) and with the condition that the ordinal is not a
+      The equivalences of (1) with (2), (3), (4), and with the condition that the ordinal is not a
       sum of two smaller ordinals, in this order. Mathlib includes the ordinal 0, for which all
       conditions but (4) hold.
     checked: 2026-12-17
@@ -4389,7 +4389,7 @@ thm:cantor-normal-form:
     note: >-
       Ordinal.CNF b o is the list of the pairs (exponent, coefficient) of the normal form of o to
       the base b. Its value is o (CNF.foldr), the exponents are strictly decreasing
-      (CNF.sortedGT) and the coefficients are between 0 and b (CNF.snd_pos, CNF.snd_lt). The
+      (CNF.sortedGT), and the coefficients are between 0 and b (CNF.snd_pos, CNF.snd_lt). The
       uniqueness is stated for the finitely supported function Ordinal.CNF.coeff b o that maps an
       exponent to its coefficient: CNF.eval_coeff and CNF.coeff_eval say that it is the only such
       function with values smaller than b and with value o. The first exponent is log b o
@@ -4478,7 +4478,7 @@ prop:order-topology-ordinals:
   - decl: [SuccOrder.isOpen_singleton_iff, SuccOrder.isOpen_iff, Ordinal.mem_closure_tfae, Ordinal.mem_closure_iff_iSup, SuccOrder.accPt_principal, AccPt.isSuccLimit, Ordinal.isClosed_iff_iSup]
     match: same
     note: >-
-      (1) is the first two declarations, (2) the next two, (3) the next two and (4) the last. The
+      (1) is the first two declarations, (2) the next two, (3) the next two, and (4) the last. The
       declarations of the namespace SuccOrder are for linear orders in which every element that is
       not maximal has a successor, so they apply to every ordinal. Ordinal.mem_closure_tfae and
       Ordinal.isClosed_iff_iSup are stated for the space of all ordinals; since the ordinal δ is
@@ -4506,7 +4506,7 @@ thm:fixed-points-iteration:
     match: same
     note: >-
       The first four declarations are (1), the next two are (2), the next two are (3), the next
-      four are (4) and the last four are (5), the last two without naming the ordinal. The ordinal κ of the entry is ord (succ #α). The
+      four are (4), and the last four are (5), the last two without naming the ordinal. The ordinal κ of the entry is ord (succ #α). The
       declarations with gfpApprox in place of lfpApprox are the statements for the downward
       iterates.
     checked: 2026-12-22
@@ -4579,7 +4579,7 @@ prop:von-neumann-ordinals:
   - decl: [ZFSet.isOrdinal_iff_forall_mem_isTransitive, ZFSet.isOrdinal_iff_forall_mem_isOrdinal, ZFSet.isOrdinal_iff_trichotomous, ZFSet.isOrdinal_iff_isWellOrder]
     match: same
     note: >-
-      The equivalence of (1) with (2), (3), (4) and (5), respectively.
+      The equivalence of (1) with (2), (3), (4), and (5), respectively.
     checked: 2026-12-17
 
 prop:ordinals-hierarchy:
@@ -4599,7 +4599,7 @@ prop:ordinals-order-types:
       on the ordinals, Ordinal.mem_toZFSet_iff, but not the function on a well-ordered set W and not
       its uniqueness. (2) is ZFSet.isOrdinal_iff_mem_range_toZFSet. (3) follows from
       Ordinal.toZFSet_injective and Ordinal.toZFSet_mem_toZFSet_iff with Ordinal.type_eq and
-      Ordinal.type_lt_iff, and (4) is given by Ordinal.card_toZFSet, Ordinal.card_type and
+      Ordinal.type_lt_iff, and (4) is given by Ordinal.card_toZFSet, Ordinal.card_type, and
       Ordinal.rank_toZFSet. Ordinal.toZFSetIso is the order isomorphism with the von Neumann ordinals.
     checked: 2026-12-17
 
@@ -4741,7 +4741,7 @@ prop:hereditarily-finite-lists:
     match: same
     note: >-
       (1) is given by the first two declarations, reflexivity being part of the definition; (2) by
-      Lists.Equiv.antisymm_iff, Lists'.subset_def and Lists'.mem_of_subset; (3) by the last two. Lists.Equiv.decidable is
+      Lists.Equiv.antisymm_iff, Lists'.subset_def, and Lists'.mem_of_subset; (3) by the last two. Lists.Equiv.decidable is
       the decision procedure that is mentioned after the proposition.
     checked: 2026-12-17
 
@@ -4780,7 +4780,7 @@ prop:cantor-normal-form-arithmetic:
   - decl: [Ordinal.add_of_omega0_opow_le, Ordinal.add_mul_add_one, Ordinal.add_mul_of_isSuccLimit, Ordinal.natCast_opow_omega0, ONote.repr_opow_aux₁, ONote.NF.of_dvd_omega0_opow]
     match: partial
     note: >-
-      The rules behind (1) and (3), the case of the exponent ω in (4) and one direction of (5).
+      The rules behind (1) and (3), the case of the exponent ω in (4), and one direction of (5).
       ONote.repr_opow_aux₁ states (ω ^ ε * n + ρ) ^ ω = (ω ^ ε) ^ ω for ε ≠ 0, where ε is the value
       of a notation. The formulas themselves are not separate statements in Mathlib: they occur
       in the proofs of the correctness of the operations on notations.
@@ -4790,7 +4790,7 @@ def:ordinal-notation-arithmetic:
   - decl: [ONote.add, ONote.addAux, ONote.sub, ONote.mul, ONote.oadd_mul, "ONote.split'", ONote.split, ONote.scale, ONote.mulNat, ONote.opowAux, ONote.opowAux2, ONote.opow]
     match: definition
     note: >-
-      The sum, the difference and the product are defined in the same way, where Mathlib uses
+      The sum, the difference, and the product are defined in the same way, where Mathlib uses
       ONote.cmp for the comparison of the exponents. ONote.split' b is the pair (q, k) of the
       entry and ONote.split b is the pair (b₀, k). For an infinite base and k ≥ 1 ONote.opow
       writes down the terms of the product in place of multiplying k times; the value is the
@@ -4825,7 +4825,7 @@ thm:fundamental-sequences:
   - decl: [Ordinal.exists_isFundamentalSeq, Ordinal.IsFundamentalSeq.zero, Ordinal.IsFundamentalSeq.add_one, Ordinal.IsFundamentalSeq.id, Ordinal.IsFundamentalSeq.ord_cof, Ordinal.IsFundamentalSeq.iSup_add_one_eq, Ordinal.IsFundamentalSeq.iSup_eq, Ordinal.IsFundamentalSeq.comp, Ordinal.IsFundamentalSeq.comp_isNormal]
     match: same
     note: >-
-      The first four declarations are (1), the next three (2) and the last two (3) and (4).
+      The first four declarations are (1), the next three (2), and the last two (3) and (4).
       Ordinal.IsFundamentalSeq.iSup_eq has the hypothesis that the length is greater than 1,
       which holds for limit ordinals, whose cofinality is infinite.
     checked: 2026-12-17
@@ -4907,8 +4907,8 @@ prop:semilinear-basic:
     match: same
     note: >-
       Item (1) is given by the first two declarations, item (2) by the next five,
-      item (3) by IsLinearSet.vadd, add and image, item (4) by the statements on
-      semilinear sets from union to proj, item (5) by isSemilinearSet_image_iff and
+      item (3) by IsLinearSet.vadd, add, and image, item (4) by the statements on
+      semilinear sets from union to proj, item (5) by isSemilinearSet_image_iff, and
       item (6) by closure.
     checked: 2026-12-17
 
@@ -4952,9 +4952,9 @@ thm:semilinear-closure:
   - decl: [IsSemilinearSet.inter, IsSemilinearSet.sdiff, IsSemilinearSet.compl, IsSemilinearSet.sInter, IsSemilinearSet.iInter, IsSemilinearSet.biInter]
     match: same
     note: >-
-      Items (1), (2) and (3) in order; the last three declarations are the finite
+      Items (1), (2), and (3) in order; the last three declarations are the finite
       intersections in (3). The Boolean algebra is not stated in Mathlib; it is the
-      combination of inter, compl and IsSemilinearSet.union. The lemma on the
+      combination of inter, compl, and IsSemilinearSet.union. The lemma on the
       complement of a proper linear set is private in Mathlib.
     checked: 2026-12-17
 
@@ -4969,7 +4969,7 @@ def:presburger-arithmetic:
   - decl: [FirstOrder.presburgerFunc, FirstOrder.Language.presburger, Set.Definable]
     match: definition
     note: >-
-      Mathlib has the language, an unnamed instance that makes every type with 0, 1
+      Mathlib has the language, an unnamed instance that makes every type with 0, 1,
       and + a structure, and definability in a structure. It does not define the
       theory, the set of true sentences.
     checked: 2026-12-17
@@ -4979,7 +4979,7 @@ lem:presburger-terms:
     match: same
     note: >-
       The first declaration is the first statement. The others compute the values of
-      the terms for k, for sums of two terms, for multiples of a term and for finite
+      the terms for k, for sums of two terms, for multiples of a term, and for finite
       sums of terms, from which the term of the second statement is built.
     checked: 2026-12-17
 
@@ -5023,10 +5023,10 @@ prop:finite-elements:
     match: general
     note: >-
       In terms of the Archimedean class (see Definition~\ref{def:infinitesimal}), Mathlib
-      proves that mk (x * y) = mk x + mk y, mk x⁻¹ = -mk x and mk (x + y) ≥ min (mk x)
+      proves that mk (x * y) = mk x + mk y, mk x⁻¹ = -mk x, and mk (x + y) ≥ min (mk x)
       (mk y), the axioms of the valuation addValuation; the rules of (2) to (4) follow at
       once. FiniteElement K is a valuation subring, by an unnamed instance, its units are
-      the x with mk x = 0 and its non-units those with 0 < mk x, the infinitesimals.
+      the x with mk x = 0, and its non-units those with 0 < mk x, the infinitesimals.
       exists_nat_ge_of_mk_nonneg bounds a finite element by a natural number, and
       mk_ratCast and mk_ratCast_nonneg give the class of a rational number.
     checked: 2026-12-19
@@ -5099,11 +5099,11 @@ prop:hyperreals-ordered-field:
   - decl: [Filter.Germ.instField, Filter.Germ.instLinearOrder, Filter.Germ.instIsStrictOrderedRing, Filter.Germ.coe_lt, Hyperreal.ofSeq_lt_ofSeq, Hyperreal.coeRingHom, Hyperreal.coe_eq_coe, Hyperreal.coe_le_coe, Hyperreal.coe_lt_coe]
     match: same
     note: >-
-      The instances on germs along an ultrafilter give a field, a linear order and a
+      The instances on germs along an ultrafilter give a field, a linear order, and a
       strictly ordered ring, which ℝ* inherits through unnamed instances; Germ.coe_lt and
       ofSeq_lt_ofSeq are the description of the strict order in (1). coeRingHom is the
       diagonal embedding as an order-preserving ring homomorphism, and coe_eq_coe,
-      coe_le_coe and coe_lt_coe say that it is injective and reflects the order.
+      coe_le_coe, and coe_lt_coe say that it is injective and reflects the order.
     checked: 2026-12-19
 
 prop:omega-epsilon:
@@ -5157,7 +5157,7 @@ def:heyting-algebra:
     match: definition
     note: >-
       Mathlib's Heyting algebra is a lattice with a greatest element, an implication himp
-      (written ⇨) with le_himp_iff, a least element and a pseudocomplement compl with
+      (written ⇨) with le_himp_iff, a least element, and a pseudocomplement compl with
       himp_bot: a ⇨ ⊥ = aᶜ. The greatest element is part of the structure, whereas the
       entry derives it in Proposition~\ref{prop:heyting-adjunction}.
     checked: 2026-12-19
@@ -5204,8 +5204,8 @@ thm:boolean-heyting:
     note: >-
       BooleanAlgebra.ofRegular makes a Heyting algebra in which every a ⊔ aᶜ is regular a
       Boolean algebra with the same pseudocomplement, which gives (1) from (2) or from (3).
-      In a Boolean algebra, isRegular_of_boolean, sup_compl_eq_top and himp_eq give (2),
-      (3) and a ⇒ b = ¬a ∨ b. Mathlib does not state that every complement of a is ¬a in
+      In a Boolean algebra, isRegular_of_boolean, sup_compl_eq_top, and himp_eq give (2),
+      (3), and a ⇒ b = ¬a ∨ b. Mathlib does not state that every complement of a is ¬a in
       a Heyting algebra.
     checked: 2026-12-19
 
@@ -5275,7 +5275,7 @@ thm:regular-boolean:
       The first five declarations give (1), except that IsRegular.himp asks that both a
       and b be regular. gi is the Galois insertion of (2), with toRegular, the map
       a ↦ aᶜᶜ, as its lower adjoint. Mathlib makes Regular α a Boolean algebra through an
-      unnamed instance, whose operations are those of (3) by coe_inf, coe_sup, coe_himp
+      unnamed instance, whose operations are those of (3) by coe_inf, coe_sup, coe_himp,
       and coe_compl. With compl_compl_inf_distrib and compl_compl_himp_distrib, toRegular
       preserves meets and implications, but Mathlib does not state (4) as a homomorphism
       of Heyting algebras.
@@ -5285,7 +5285,7 @@ def:lattice-filter:
   - decl: [Order.PFilter, Order.PFilter.IsPrime]
     match: definition
     note: >-
-      A PFilter is a nonempty, downward directed and upward closed subset, which in a
+      A PFilter is a nonempty, downward directed, and upward closed subset, which in a
       lattice is the same as a filter of the entry. A PFilter is prime (IsPrime) if its
       complement is an ideal, which in a lattice means that it is a prime filter.
     checked: 2026-12-19

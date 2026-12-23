@@ -12,14 +12,14 @@ continuous cocycles of the Weyl groupoid, modulo the coboundaries, correspond to
 derivations of $A$ that vanish on $D$ and to the automorphisms that fix $D$
 pointwise, modulo the inner ones ([](#sec-dlc-cohomological-dictionary)).
 This section treats the relative lengths of a subalgebra and their comparison with
-the absolute lengths, the outer derivations of Cartan pairs with exact twists and
+the absolute lengths, the outer derivations of Cartan pairs with exact twists, and
 the diagonal Akemann–Pedersen–Elliott property, the small values of the relative
 lengths, and this cocycle–operator-algebra dictionary.
 [](#sec-dynamical-length-cartan-pairs) combines the relative lengths with
 the cohomological lengths of the Weyl groupoid in the dynamical length of a Cartan
 pair.
 
-The cohomological lengths $\ell^1(G;\mathbb{R})$, $\ell^1(G;\mathbb{T})$ and
+The cohomological lengths $\ell^1(G;\mathbb{R})$, $\ell^1(G;\mathbb{T})$, and
 $\ell^1_{\mathrm b}(G;\mathbb{R})$ of a groupoid are those of
 {prf:ref}`def-la-cohomological-length`
 and {prf:ref}`def-la-bounded-cohomological-length`, and the derivation and
@@ -507,14 +507,14 @@ liftable topological full group $[[G]]_\Sigma$ is the image there of $\operatorn
 The covered-pair identifications are proved in {prf:ref}`prop-dlc-cohomological` and
 {prf:ref}`prop-dlc-cohomological-circle`, and the Weyl extensions in
 {prf:ref}`prop-dlc-twisted-weyl-extensions`. The cohomological comparisons and closed-range
-results are those of [](#sec-cohomological-length-groupoids). The exact twists, inner exactness
+results are those of [](#sec-cohomological-length-groupoids). The exact twists, inner exactness,
 and the diagonal Akemann–Pedersen–Elliott (APE) property are those of
 {prf:ref}`def-dlc-exact-twist` and {prf:ref}`def-dlc-diagonal-ape`. The groupoid $G$ is
 *residually topologically principal* when $G|_F$ is topologically principal for every closed
 invariant $F\subseteq G^{(0)}$; under the present second-countability hypotheses this is
 effectiveness of every such reduction. The diagonal APE property forces the Borel reductions of
 {prf:ref}`prop-dlc-diagonal-ape-complexity`. In particular, the cohomological inputs are
-{prf:ref}`thm-la-gcl-open-source`, {prf:ref}`thm-la-gcl-coefficients` and
+{prf:ref}`thm-la-gcl-open-source`, {prf:ref}`thm-la-gcl-coefficients`, and
 {prf:ref}`thm-la-gcl-value-pairs` and the groupoid-level assertions of
 {prf:ref}`cor-la-gcl-cartan`: ordinary real–circle coefficient stability, the
 bounded-real–circle value pairs, and exclusion of the exceptional low pairs for open source
@@ -2323,7 +2323,7 @@ _{\varphi }\mathbb{Z}\cong C(Y)\rtimes _{\psi }\mathbb{Z}$ carrying $C(X)$ onto
 $C(Y)$ exists, for topologically free homeomorphisms of compact Hausdorff spaces, if and only if
 there are decompositions of $X$ and $Y$ into invariant clopen pieces on which the homeomorphisms
 are conjugate or conjugate to each other's inverse. For Cantor minimal systems this reduces to
-flip conjugacy. For $\{0,1\}$-matrices $A$ and $B$ such that $A$, $B$, $A^{\mathrm{t}}$ and
+flip conjugacy. For $\{0,1\}$-matrices $A$ and $B$ such that $A$, $B$, $A^{\mathrm{t}}$, and
 $B^{\mathrm{t}}$ satisfy condition (I), the one-sided topological Markov shifts are
 topologically orbit equivalent if and only if there is an isomorphism of the Cuntz–Krieger
 algebras carrying the canonical masa onto the canonical masa. If $(G_i,c_i)$ are
@@ -5144,7 +5144,7 @@ $$
 :::{prf:proof}
 The action is topologically free, since the fixed-point set of its
 nonidentity element is the nonisolated singleton $\{0\}$. The masa,
-regularity, expectation and exactness checks are the same as for {eq}`eq-dlc-reflection-pair`. The matrix model is now
+regularity, expectation, and exactness checks are the same as for {eq}`eq-dlc-reflection-pair`. The matrix model is now
 
 $$
 A_0\cong\{(F_n):F_n\in M_2,\quad F_n\longrightarrow F_{\infty}\in
@@ -5247,7 +5247,7 @@ The following table gives the examples. Here $D_2$ is the diagonal masa of $M_2$
 
 The finite-dimensional row is immediate. The two reflection rows are
 {prf:ref}`prop-dlc-reflection-lengths` and {prf:ref}`prop-dlc-countable-reflection-lengths`. The
-CAR algebra is simple, unital and infinite-dimensional. Its bounded derivations are inner, and
+CAR algebra is simple, unital, and infinite-dimensional. Its bounded derivations are inner, and
 it is not continuous trace, so it has absolute automorphism length $1/2$ by
 {prf:ref}`thm-la-der-continuous-trace` and {prf:ref}`thm-la-der-unital`;
 {prf:ref}`prop-dlc-cartan-half-length-rigidity` then gives the same relative length.
@@ -5365,7 +5365,7 @@ and let $D\subseteq A$ be a Cartan subalgebra.
    $$
 
    The only pairs occurring in this class with the common length at most $1$
-   are $(0,0)$, $\left( 1/2,1/2\right)$ and $(1,1)$.
+   are $(0,0)$, $\left( 1/2,1/2\right)$, and $(1,1)$.
 :::
 
 :::{prf:proof}
@@ -6427,7 +6427,7 @@ Neumann algebra is inner {cite:p}`Sakai1966`; see also {cite}`KadisonRingrose196
 {prf:ref}`lem-dlc-bounded-inner-derivation-approximation` is in Theorem 8.6.5 of
 {cite}`Pedersen1979`, and the principal logarithm of an automorphism in Theorem 8.7.7 of
 {cite}`Pedersen1979`. {prf:ref}`lem-dlc-relative-exponential-identities` rests on a theorem of
-Kadison, Lance and Ringrose (Theorem 4.3 of {cite}`KadisonLanceRingrose1967`). Sakai treated
+Kadison, Lance, and Ringrose (Theorem 4.3 of {cite}`KadisonLanceRingrose1967`). Sakai treated
 simple C*-algebras in 1968 (Theorem, p. 205 of {cite}`Sakai1968`), and Stampfli computed the
 norm of an inner derivation in 1970 {cite:p}`Stampfli1970`. Johnson showed in 1972 that bounded
 derivations from an abelian C*-algebra into a dual bimodule are inner (Section 8, p. 85 of
@@ -6457,8 +6457,8 @@ The arguments with central sequences come from the study of the separable C*-alg
 whose derivations are inner. Elliott gave in 1977 the convexification argument (Lemma 6 of
 {cite}`Elliott1977`) of which {prf:ref}`lem-dlc-nested-diagonal-quasicentral-ai` is the diagonal
 form, and the norm-separability theorem (Section 3 of {cite}`Elliott1977`) behind
-{prf:ref}`cor-dlc-relative-elliott-dichotomy`. The facts (E1), (E2) and (E3) are taken from
-Lemma 14 of {cite}`Elliott1977`, Theorem 16 of {cite}`Elliott1977` and Lemma 12 of
+{prf:ref}`cor-dlc-relative-elliott-dichotomy`. The facts (E1), (E2), and (E3) are taken from
+Lemma 14 of {cite}`Elliott1977`, Theorem 16 of {cite}`Elliott1977`, and Lemma 12 of
 {cite}`Elliott1977`. The first of them is stated there for a positive element $h$, with the
 approximation measured after compression by $h$; here $h=1$. By Remark 15 of {cite}`Elliott1977`
 it extends to separated paracompact primitive spectra. The density of the separated points, used
@@ -6467,8 +6467,8 @@ of {cite}`Dixmier1961`). From the paper of Akemann and Pedersen of 1979 come the
 approximate identities (Lemma 1.1 of {cite}`AkemannPedersen1979`), the triviality of central
 sequences in algebras with continuous trace (Theorem 2.4 of {cite}`AkemannPedersen1979`), the
 theorem on inner derivations (Theorem 3.9 of {cite}`AkemannPedersen1979`), and the facts (AP1),
-(AP2) and (AP3), which are extracted from the proof of Lemma 3.4 of {cite}`AkemannPedersen1979`,
-the proof of Lemma 3.6 of {cite}`AkemannPedersen1979` and the proof of Proposition 3.8 of
+(AP2), and (AP3), which are extracted from the proof of Lemma 3.4 of {cite}`AkemannPedersen1979`,
+the proof of Lemma 3.6 of {cite}`AkemannPedersen1979`, and the proof of Proposition 3.8 of
 {cite}`AkemannPedersen1979`; the first of these three rests on a decomposition theorem of
 Pedersen {cite:p}`Pedersen1968Decomposition`. Phillips refined a remark of Elliott in 1987 and
 characterised the algebras whose inner automorphisms are closed (Theorem 3.1 and Remarks 3.3 of
@@ -6500,21 +6500,21 @@ Komura described the automorphisms that preserve $C_0(G^{(0)})$ by those of the 
 cocycles (Corollaries 2.2.2 and 2.2.6 of {cite}`Komura2026Homomorphisms`; Theorem 1.5.7 of
 {cite}`Komura2025`). Taylor obtained the description by twists for essential Cartan subalgebras
 (Theorem 5.10 of {cite}`Taylor2025`). For {prf:ref}`prop-dlc-twisted-weyl-extensions` see also a
-preprint of Komura (Theorems 2.1.15 and 2.1.16, Corollary 2.1.17 and Proposition 2.1.19 of
+preprint of Komura (Theorems 2.1.15 and 2.1.16, Corollary 2.1.17, and Proposition 2.1.19 of
 {cite}`Komura2026`).
 
 The rigidity theorems compare dynamical systems with operator algebras. Arveson encoded in 1967
 the conjugacy of ergodic measure-preserving automorphisms of the interval by the unitary
 equivalence of non-selfadjoint operator algebras (Theorem 1.8 of {cite}`Arveson1967`). Giordano,
-Putnam and Skau characterised the strong orbit equivalence of Cantor minimal systems in 1995
+Putnam, and Skau characterised the strong orbit equivalence of Cantor minimal systems in 1995
 (Theorem 2.1 of {cite}`GiordanoPutnamSkau1995`), and Boyle and Tomiyama proved in 1998 the
 theorem on topologically free homeomorphisms (Theorem 3.6 of {cite}`BoyleTomiyama1998`). For
 one-sided topological Markov shifts Matsumoto treated topological orbit equivalence in 2010
 (Theorem 1.1 of {cite}`Matsumoto2010`), and Matsumoto and Matui continuous orbit equivalence for
 irreducible non-permutation matrices in 2014 (Theorem 2.3 of {cite}`MatsumotoMatui2014`).
-Brownlowe, Carlsen and Whittaker treated graph C*-algebras
+Brownlowe, Carlsen, and Whittaker treated graph C*-algebras
 {cite:p}`BrownloweCarlsenWhittaker2017`, and Li topologically free actions of countable groups
-{cite:p}`Li2018`. The theorem on graded groupoids is that of Carlsen, Ruiz, Sims and Tomforde
+{cite:p}`Li2018`. The theorem on graded groupoids is that of Carlsen, Ruiz, Sims, and Tomforde
 (Theorem 6.2 of {cite}`CarlsenRuizSimsTomforde2021`); the proof of a lemma on isotropy (Lemma
 5.2 of {cite}`CarlsenRuizSimsTomforde2021`) was corrected in {cite}`CarlsenDuwenigRuizSims2025`.
 For uniform Roe algebras see {cite}`SpakulaWillett2013` and {cite}`WhiteWillett2020`; rigidity
@@ -6526,17 +6526,17 @@ problem (Definition 2.6 of {cite}`AnantharamanDelaroche2021`); amenable and mini
 have it (Examples 2.8 of {cite}`AnantharamanDelaroche2021`), and further examples are in Section
 2 of {cite}`BrixCarlsenSims2024`. It is a hypothesis in the work of Bönicke and Li on ideal
 structure and pure infiniteness (Theorem 3.10 and Section 4 of {cite}`BonickeLi2020`), and in
-that of Brix, Carlsen and Sims, who place every ideal between two ideals that come from the unit
+that of Brix, Carlsen, and Sims, who place every ideal between two ideals that come from the unit
 space (Lemma 3.4 and Theorem 3.7 of {cite}`BrixCarlsenSims2024`). LaLonde proved in 2019 that
 exactness of the groupoid makes separable Fell bundles over it exact (Theorem 4.14 and Corollary
 4.15 of {cite}`LaLonde2019`). The exactness of a single twist is a condition of Kwaśniewski and
 Meyer (Examples 4.18–4.19 of {cite}`KwasniewskiMeyer2023`). The term residually Cartan is also
 theirs, and their formulation by inverse semigroups gives the characterisation of
-{prf:ref}`prop-dlc-residually-cartan-characterization` through exactness, residual aperiodicity
+{prf:ref}`prop-dlc-residually-cartan-characterization` through exactness, residual aperiodicity,
 and separation of ideals (Example 4.18, Theorems 5.8–5.9, Proposition 5.12, and Corollary 5.14
 of {cite}`KwasniewskiMeyer2023`). The ideal-intersection theorem for twists is Armstrong's
 (Theorem 6.3 of {cite}`Armstrong2022`). Regular ideals and quotients of Cartan inclusions follow
-Brown, Fuller, Pitts and Reznikoff (Proposition 2.4, Remark 4.5, Example 4.6 and Theorem 4.8 of
+Brown, Fuller, Pitts, and Reznikoff (Proposition 2.4, Remark 4.5, Example 4.6, and Theorem 4.8 of
 {cite}`BrownFullerPittsReznikoff2024`), whose results on invariant expectations (Theorem 3.24
 and Proposition 5.4 of {cite}`BrownFullerPittsReznikoff2024`) include the generation of regular
 ideals by the diagonal for nuclear algebras (Theorem 5.6 and Remark 5.8 of
@@ -6548,7 +6548,7 @@ see Corollary 2.1.17 and Proposition 3.3.5 of {cite}`AnantharamanDelarocheRenaul
 characterised the twists with nuclear algebras in 2014 (Theorem 5.4 of {cite}`Takeishi2014`);
 see also Example 4.32 of {cite}`KwasniewskiMeyer2023`.
 
-The relative derivation and automorphism lengths, the diagonal APE property and the results up
+The relative derivation and automorphism lengths, the diagonal APE property, and the results up
 to the small values are due to LogicArtificialis. They come from a preprint of 2026
 {cite:p}`LupiniNormalizer2026`; the scale of lengths is recalled in Section 2 of
 {cite}`LupiniNormalizer2026`. The dictionary with cohomology is from a later one of the same
@@ -6557,17 +6557,17 @@ of {cite}`LupiniCartanLength2026`. The two preprints continue a third, on the ab
 {cite:p}`LupiniDerivationLength2026v3`: the approximation of derivations is in Section 6 of
 {cite}`LupiniDerivationLength2026v3`, the uniform topology in Lemma 7.2 of
 {cite}`LupiniDerivationLength2026v3`, the APE property and the first values in Section 8 of
-{cite}`LupiniDerivationLength2026v3`, with Theorems 8.1, 8.3 and 8.4, Corollary 8.5 and Lemma
+{cite}`LupiniDerivationLength2026v3`, with Theorems 8.1, 8.3, and 8.4, Corollary 8.5, and Lemma
 8.10 of {cite}`LupiniDerivationLength2026v3`, and the equality of the two lengths in Lemmas 9.4
-and 9.6, Proposition 9.28 and Theorem 9.29 of {cite}`LupiniDerivationLength2026v3`. A fourth
+and 9.6, Proposition 9.28, and Theorem 9.29 of {cite}`LupiniDerivationLength2026v3`. A fourth
 treats the cohomological lengths of groupoids (Sections 2–4 of
-{cite}`LupiniGroupoidLength2026`), with Theorems 3.6, 3.22, 3.42, 4.1 and 4.3, Propositions 3.3
+{cite}`LupiniGroupoidLength2026`), with Theorems 3.6, 3.22, 3.42, 4.1, and 4.3, Propositions 3.3
 and 3.23, and Corollary 4.6 of {cite}`LupiniGroupoidLength2026`. All of them are posted on
 Zenodo and have not been refereed.
 
 The canonical sequence of subgroups behind these lengths was defined by Solecki in 1999 (Lemma
 2.3 and p. 339 of {cite}`Solecki1999`). Lupini studied its Borel classes (Section 4, Corollary
-5.3 and Lemma 5.7 of {cite}`LupiniJEMS2026`), and the quotients by Polish subgroups in
+5.3, and Lemma 5.7 of {cite}`LupiniJEMS2026`), and the quotients by Polish subgroups in
 Proposition 4.14 of {cite}`Lupini2024Heart`; the terminology of covers is also in Sections
 2.1–2.3 and 2.4 of {cite}`LupiniDerivationLength2026`, and the comparison of lengths in
 Subsection 2.5 of {cite}`LupiniDerivationLength2026`. The classification of the Borel classes

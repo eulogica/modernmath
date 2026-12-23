@@ -157,7 +157,7 @@ is that of James, whose paper of 1950 contains most of the results of this secti
 {cite}`James1950`). Its principal aim was to refute the conjecture that a Banach space is
 reflexive when it is isomorphic to its bidual, or when its bidual is separable. The space
 constructed for this purpose is $J$ with an equivalent norm: it is separable, not reflexive,
-isomorphic to its bidual and isometric to a hyperplane of its bidual, and neither it nor its
+isomorphic to its bidual, and isometric to a hyperplane of its bidual, and neither it nor its
 dual has an unconditional basis (Example of {cite}`James1950`). In 1951 James changed the norm
 and obtained a non-reflexive space that is isometrically isomorphic to its bidual
 {cite:p}`James1951`; see also Section 3.5, Remark 14 of {cite}`Brezis2011` and Theorem 4.5.9 and
@@ -173,10 +173,10 @@ unconditional basis {cite:p}`Pelczynski1961`. The description of reflexivity by 
 was found by Singer in 1962 for the spaces with a basis (Theorem 2 and Corollary 1 of
 {cite}`Singer1962`); in the same volume Pełczyński extended it to all Banach spaces, in answer
 to a question of Singer (introduction and Theorem 2 of {cite}`Pelczynski1962`). Johnson,
-Rosenthal and Zippin proved in 1971 that a space whose dual has a basis has a shrinking basis;
+Rosenthal, and Zippin proved in 1971 that a space whose dual has a basis has a shrinking basis;
 this answered a question of Karlin (Theorem 1.4 and Section 1 of
 {cite}`JohnsonRosenthalZippin1971`).
 
-The text follows Chapters 2, 3 and 6 of the book of Albiac and Kalton {cite:p}`AlbiacKalton2006`
+The text follows Chapters 2, 3, and 6 of the book of Albiac and Kalton {cite:p}`AlbiacKalton2006`
 and, for {prf:ref}`thm-james-bases` and the James space, also Megginson's book
 {cite:p}`Megginson1998`.

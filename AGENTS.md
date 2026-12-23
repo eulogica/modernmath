@@ -150,7 +150,15 @@ note stays at the old place (see "MyST version" below). Do not copy a proof by h
    keys. Remove an entry as soon as its full text is readable in Zotero.
 3. **Keep the two versions in sync** while both exist: the same entry, the same
    statements, the same wording.
-4. Language: British English ("neighbourhood", "colouring", "encyclopaedia").
+4. Language: British English ("neighbourhood", "colouring", "encyclopaedia"), with the
+   **serial comma**: a list of three or more items has a comma before the "and" or "or" that
+   precedes its last item, in titles as in the text: "Categories, objects, and morphisms",
+   not "Categories, objects and morphisms". An item that itself consists of two things
+   joined by "and" has no comma inside it: "the teams are George and Mary, Mario and Maria,
+   and Marius and Marika". A comma that does not separate the items of a list does not call
+   for another one: "If $X$ is compact, $f$ and $g$ are bounded" is right. Titles that are
+   not ours, those of the classes of MSC2020 and of the works cited, stay as they are.
+   `latex/tools/house_style.py` checks the lists of surnames; the others are for you to check.
 5. Conventions are fixed in the introduction of each area, for the entries they
    concern; an entry that departs from them says so. In topological dynamics:
    topological groups and compact spaces are Hausdorff; actions are left actions;

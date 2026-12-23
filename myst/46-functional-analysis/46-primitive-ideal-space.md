@@ -107,7 +107,7 @@ abelian element, and *liminal* (or
 irreducible representation $(\pi,H)$ of $A$. An
 element $x\in A_+$ has *continuous trace* if the function
 $t\mapsto\operatorname{Tr}(\pi(x))$, for $(\pi,H)$ an irreducible
-representation of class $t$, is finite, bounded and continuous on the spectrum
+representation of class $t$, is finite, bounded, and continuous on the spectrum
 of $A$, and $A$ has *continuous trace* if such elements are dense in
 $A_+$. The algebra $A$ is *homogeneous of
 degree $n$*, or *$n$-homogeneous*, if all its irreducible representations

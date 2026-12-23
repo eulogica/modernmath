@@ -27,7 +27,7 @@ subset whose linear span is norm dense.
 1. If $\Gamma$ is uncountable, $\ell^1(\Gamma)$ is not WCG.
 1. A closed subspace of a WCG space need not be WCG.
 
-Statements (3), (4) and (5) are given here without proof.
+Statements (3), (4), and (5) are given here without proof.
 :::
 
 :::{prf:definition} Eberlein and Corson compacta
@@ -111,7 +111,7 @@ Lindenstrauss developed in the 1960s a method of building many projections with 
 on non-separable reflexive spaces {cite:p}`Lindenstrauss1966`. Amir and Lindenstrauss extended
 it in 1968 from reflexive spaces to the spaces that contain a weakly compact linearly dense set.
 They showed that such a space has a bounded injective operator into some $c_0(\Gamma)$, and
-deduced both parts of {prf:ref}`thm-amir-lindenstrauss` (introduction, Theorem 1 and Corollary 2
+deduced both parts of {prf:ref}`thm-amir-lindenstrauss` (introduction, Theorem 1, and Corollary 2
 of {cite}`AmirLindenstrauss1968`). That every weakly compact set embeds in some $c_0(\Gamma)$
 had been conjectured by Corson and Lindenstrauss {cite:p}`CorsonLindenstrauss1966`. The paper of
 1968 introduced the name Eberlein compact, for a space homeomorphic to a weakly compact subset
@@ -127,14 +127,14 @@ The larger class of weakly Lindelöf determined spaces is stable under subspaces
 spaces have a projectional resolution of the identity was proved by Valdivia
 {cite:p}`Valdivia1988` and independently by Argyros and Mercourakis
 {cite:p}`ArgyrosMercourakis1993`. The notion of projectional generator, which gives a common
-construction for all these classes, had forerunners in work of John and Zizler, of Vašák and of
+construction for all these classes, had forerunners in work of John and Zizler, of Vašák, and of
 Plichko; it is due to Valdivia {cite:p}`Valdivia1988`, and Orihuela and Valdivia developed it
 further {cite:p}`OrihuelaValdivia1989`. González and Montesinos showed in 2009 that the spaces
 with a full projectional generator are exactly the weakly Lindelöf determined ones (abstract of
-{cite}`GonzalezMontesinos2009`). An account of this circle of results is in Theorems 3.42, 5.36
+{cite}`GonzalezMontesinos2009`). An account of this circle of results is in Theorems 3.42, 5.36,
 and 5.44 and Proposition 3.43 of {cite}`HajekMontesinosVanderwerffZizler2008`.
 
-The text follows the monograph of Hájek, Montesinos, Vanderwerff and Zizler
+The text follows the monograph of Hájek, Montesinos, Vanderwerff, and Zizler
 {cite:p}`HajekMontesinosVanderwerffZizler2008`, and the proofs of (1) and (2) in
 {prf:ref}`ex-wcg-spaces` are also in Proposition 2.8.17 of {cite}`Megginson1998` and 2.42(a) of
 {cite}`Phelps1993`. In one point the text departs from the monograph. There the conditions on a

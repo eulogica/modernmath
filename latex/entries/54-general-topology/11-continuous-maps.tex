@@ -3,7 +3,7 @@
 A map between topological spaces is continuous at a point if it maps the points near
 the point to points near its image, and continuous if it is continuous at every
 point (Definition~\ref{def:continuous-map}). Continuity can be read off the open
-sets, the closed sets, the closures or the ultrafilters
+sets, the closed sets, the closures, or the ultrafilters
 (Theorem~\ref{thm:continuity-criteria}), and it is preserved by composition
 (Proposition~\ref{prop:continuous-composition}). Continuity relative to a subset
 (Definition~\ref{def:relative-continuity}) is continuity at the points of the subset
@@ -13,7 +13,7 @@ along covers by closed sets or by sets whose interiors cover the space
 defines a coarsest topology on its domain making the maps continuous, and a family
 of maps from topological spaces a finest topology on their common codomain
 (Propositions~\ref{prop:initial-topologies} and~\ref{prop:final-topologies}); the
-subspace, product, quotient and sum topologies are of this kind.
+subspace, product, quotient, and sum topologies are of this kind.
 
 This entry contains, besides these statements, the criteria for continuity at a
 point (Proposition~\ref{prop:continuity-at-point}), the comparison of continuity
@@ -27,7 +27,7 @@ coinduced topology of a single map (Definition~\ref{def:induced-coinduced}).
 \source{\cite[Chapter~I, \S2, no.~1, Definition~1]{Bourbaki1989};
   \cite[Chapter~I, \S7, no.~4, Proposition~9]{Bourbaki1989};
   \cite[Chapter~I, \S2, no.~1, Definition~2]{Bourbaki1989}}
-Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map and $x\in X$. The map $f$
+Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map, and $x\in X$. The map $f$
 is \emph{continuous at} $x$ if for every neighbourhood $W$ of $f(x)$ there is a
 neighbourhood $V$ of $x$ with $f(V)\subseteq W$, that is, if $f^{-1}(W)$ is a
 neighbourhood of $x$ for every neighbourhood $W$ of $f(x)$; in other words, $f(x')$
@@ -41,7 +41,7 @@ tends to $f(x)$ as $x'$ tends along $\mathcal{N}(x)$. The map $f$ is
   \cite[Chapter~I, \S2, no.~1, Proposition~1]{Bourbaki1989};
   \cite[Chapter~I, \S7, no.~4, Corollary~1 to Proposition~9]{Bourbaki1989};
   \cite[Chapter~I, \S7, no.~4, Corollary~2 to Proposition~9]{Bourbaki1989}}
-Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map and $x\in X$.
+Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map, and $x\in X$.
 \begin{enumerate}
 \item Let $\mathcal{B}$ be a fundamental system of neighbourhoods of $f(x)$. Then $f$
   is continuous at $x$ if and only if $f^{-1}(W)$ is a neighbourhood of $x$ for every
@@ -52,7 +52,7 @@ Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map and $x\in X$.
   $\mathcal{F}$ on $X$ that converges to $x$, $f_*(\mathcal{F})$ converges to $f(x)$;
   for every ultrafilter $\mathcal{U}$ on $X$ that converges to $x$,
   $f_*(\mathcal{U})$ converges to $f(x)$.
-\item Let $I$ be a set, $\mathcal{F}$ a filter on $I$ and $g\colon I\to X$ a map with
+\item Let $I$ be a set, $\mathcal{F}$ a filter on $I$, and $g\colon I\to X$ a map with
   limit $x$ along $\mathcal{F}$. If $f$ is continuous at $x$, then $f\circ g$ has limit
   $f(x)$ along $\mathcal{F}$.
 \end{enumerate}
@@ -113,7 +113,7 @@ Proposition~\ref{prop:continuity-at-point}.
 \source{\cite[Chapter~I, \S2, no.~1, Proposition~2]{Bourbaki1989};
   \cite[Chapter~I, \S2, no.~1, Theorem~2]{Bourbaki1989};
   \cite[Chapter~I, \S2, no.~1, Examples]{Bourbaki1989}}
-Let $X$, $Y$ and $Z$ be topological spaces.
+Let $X$, $Y$, and $Z$ be topological spaces.
 \begin{enumerate}
 \item Let $f\colon X\to Y$ and $g\colon Y\to Z$ be maps and $x\in X$. If $f$ is
   continuous at $x$ and $g$ is continuous at $f(x)$, then $g\circ f$ is continuous at
@@ -174,7 +174,7 @@ singletons decide continuity.
 \uses{def:neighbourhood, def:continuous-map}
 \source{\cite[Chapter~I, \S3, no.~1--2]{Bourbaki1989};
   \cite[Chapter~I, \S7, no.~5]{Bourbaki1989}}
-Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map, $A\subseteq X$ and
+Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map, $A\subseteq X$, and
 $x\in X$. The map $f$ is \emph{continuous at $x$ relative to} $A$ if $f$ has limit
 $f(x)$ along the neighbourhood filter $\mathcal{N}_A(x)$ of $x$ within $A$, that is,
 if for every neighbourhood $W$ of $f(x)$ there is a neighbourhood $V$ of $x$ with
@@ -188,7 +188,7 @@ $f$ at $x$ relative to $A$.
 \begin{proposition}[Continuity relative to a set]\label{prop:relative-continuity}
 \uses{def:relative-continuity, prop:neighbourhood-axioms, thm:continuity-criteria}
 \source{\cite[Chapter~I, \S3, no.~2]{Bourbaki1989}}
-Let $X$, $Y$ and $Z$ be topological spaces, $f\colon X\to Y$ a map, $A\subseteq X$ and
+Let $X$, $Y$, and $Z$ be topological spaces, $f\colon X\to Y$ a map, $A\subseteq X$, and
 $x\in X$.
 \begin{enumerate}
 \item The map $f$ is continuous on $X$ if and only if it is continuous. If $f$ is
@@ -204,7 +204,7 @@ $x\in X$.
   if for every closed set $F\subseteq Y$ there is a closed set $C\subseteq X$ with
   $f^{-1}(F)\cap A=C\cap A$.
 \item If $f$ is continuous on $A$, $g\colon Y\to Z$ is continuous on a set
-  $B\subseteq Y$ and $f(A)\subseteq B$, then $g\circ f$ is continuous on $A$.
+  $B\subseteq Y$, and $f(A)\subseteq B$, then $g\circ f$ is continuous on $A$.
 \end{enumerate}
 \end{proposition}
 
@@ -391,8 +391,8 @@ which in general spaces fails for sequences, was recovered with the filters of C
 Topologies defined by families of maps are a contribution of Bourbaki. The first edition, of 1940,
 builds the constructions of general topology on continuous maps, with initial and final topologies
 \cite{Bourbaki1940}, as Herrlich and Strecker emphasise \cite[p.~272]{HerrlichStrecker1997}.
-Particular cases are older, among them the subspaces of Hausdorff, the products of Tychonoff and the
-quotients of Baer and Levi (Sections~\ref{sec:subspaces}, \ref{sec:products-and-sums}
+Particular cases are older, among them the subspaces of Hausdorff, the products of Tychonoff, and the
+quotients of Baer and Levi (Sections~\ref{sec:subspaces}, \ref{sec:products-and-sums},
 and~\ref{sec:quotient-spaces}).
 
 The text follows Bourbaki \cite[Chapter~I, \S2, \S3, no.~2, and \S7, no.~4--5]{Bourbaki1989}, where
@@ -403,13 +403,13 @@ $A$; Definition~\ref{def:relative-continuity} expresses it by limits, and allows
 
 The statements of this entry are formalised in Mathlib. In the folder
 \texttt{Mathlib/Topology} they are in the files \texttt{Defs/Basic.lean},
-\texttt{Defs/Filter.lean}, \texttt{Defs/Induced.lean}, \texttt{Continuous.lean} and
-\texttt{Ultrafilter.lean} (by Johannes Hölzl, Mario Carneiro and Jeremy Avigad),
-\texttt{ContinuousOn.lean} and \texttt{Piecewise.lean} (by Sébastien Gouëzel) and
+\texttt{Defs/Filter.lean}, \texttt{Defs/Induced.lean}, \texttt{Continuous.lean}, and
+\texttt{Ultrafilter.lean} (by Johannes Hölzl, Mario Carneiro, and Jeremy Avigad),
+\texttt{ContinuousOn.lean} and \texttt{Piecewise.lean} (by Sébastien Gouëzel), and
 \texttt{Order.lean} (by Johannes Hölzl and Mario Carneiro), and in the folder
 \texttt{Mathlib/Order/Filter} in the files \texttt{Tendsto.lean} (by Johannes Hölzl and
 Jeremy Avigad) and \texttt{Bases/Basic.lean} (by Yury Kudryashov, Johannes Hölzl, Mario
-Carneiro and Patrick Massot).
+Carneiro, and Patrick Massot).
 Mathlib defines a continuous map by the
 condition on open sets of Theorem~\ref{thm:continuity-criteria}, continuity at a point
 by the limit of Definition~\ref{def:continuous-map}, and continuity on a set as here.

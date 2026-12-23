@@ -1,10 +1,10 @@
 (sec-topological-rings)=
 # Topological rings and modules
 
-A topological ring is a ring with a topology in which addition, negation and
+A topological ring is a ring with a topology in which addition, negation, and
 multiplication are continuous; its additive group is then an abelian
 topological group, and a filter of neighbourhoods of $0$ determines the
-topology. Ideals, quotients, products and completions behave as for groups:
+topology. Ideals, quotients, products, and completions behave as for groups:
 every Hausdorff topological ring is a dense subring of a complete one, unique
 up to isomorphism. Topological modules over a topological ring are defined in
 the same way. The invertible elements of a topological ring form a topological
@@ -45,7 +45,7 @@ neighbourhoods of $0$ for a unique ring topology on $A$.
 :::{prf:proof}
 The additive group topology exists by {prf:ref}`thm-identity-neighbourhoods`.
 For continuity of the multiplication at $(a,b)$, given $U\in\mathcal{V}$ choose
-$V$ with $V+V+V\subseteq U$ and then $W$ with $WW\subseteq V$, $aW\subseteq V$
+$V$ with $V+V+V\subseteq U$ and then $W$ with $WW\subseteq V$, $aW\subseteq V$,
 and $Wb\subseteq V$; then
 $(a+W)(b+W)\subseteq ab+aW+Wb+WW\subseteq ab+U$.
 :::
@@ -66,7 +66,7 @@ $k$ is finite.
 :::{prf:proposition}
 :label: prop-ring-ideals
 
-Let $A$ be a topological ring. The closure of a left, right or two-sided ideal
+Let $A$ be a topological ring. The closure of a left, right, or two-sided ideal
 is an ideal of the same kind; more generally, if $H$ is a dense subring of $A$,
 the closure in $A$ of a subring or ideal of $H$ is a subring or ideal of $A$ of
 the same kind. For a two-sided
@@ -182,6 +182,6 @@ beginning with one on compact rings; that of 1947 is cited in [](#sec-groups-of-
 {cite:p}`Kaplansky1947`.
 
 The text follows Section 6 of Chapter III of Bourbaki {cite:p}`Bourbaki1989` and Chapter 16 of
-the book of Außenhofer, Dikranjan and Giordano Bruno
+the book of Außenhofer, Dikranjan, and Giordano Bruno
 {cite:p}`AussenhoferDikranjanGiordanoBruno2022`. Warner's book {cite:p}`Warner1993` is a
 detailed account of the subject.

@@ -5,7 +5,7 @@ All limits can be built from products and equalisers, and all finite limits
 from pullbacks and a terminal object. Limits in functor categories are
 computed objectwise, representable functors preserve limits, and in the
 category of sets filtered colimits commute with finite limits. A functor
-*preserves*, *reflects* or *creates* limits according to how
+*preserves*, *reflects*, or *creates* limits according to how
 it transports limit cones.
 
 :::{prf:theorem}
@@ -39,7 +39,7 @@ equaliser is $\lim_j\mathcal{C}(X,Fj)$, the set of cones over $F$ with summit
 $X$; so the equaliser in $\mathcal{C}$ represents the cones over $F$.
 :::
 
-:::{prf:definition} Preservation, reflection and creation of limits
+:::{prf:definition} Preservation, reflection, and creation of limits
 :label: def-preserve-reflect-create
 
 A functor $F\colon\mathcal{C}\to\mathcal{D}$ *preserves* the limits of a
@@ -61,7 +61,7 @@ exact* (respectively, *right exact*) if it preserves finite limits
    diagrams and $\mathcal{D}$ has limits of these diagrams, then $\mathcal{C}$
    has these limits and $F$ preserves them.
 1. A fully faithful functor reflects all limits and colimits, and an
-   equivalence of categories preserves, reflects and creates all limits and
+   equivalence of categories preserves, reflects, and creates all limits and
    colimits.
 
 :::
@@ -104,7 +104,7 @@ exist.
 A category $\mathcal{J}$ is *filtered* if every diagram in $\mathcal{J}$
 with finitely many morphisms has a cone under it. The ordered set $\omega$ is
 filtered; a parallel pair of morphisms, the category
-$\bullet\leftarrow\bullet\to\bullet$ and a discrete category with more than
+$\bullet\leftarrow\bullet\to\bullet$, and a discrete category with more than
 one object are not. A
 colimit of a diagram indexed by a filtered category is a *filtered
 colimit*, and a functor is *finitary* if it preserves filtered colimits.

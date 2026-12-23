@@ -17,7 +17,7 @@ convex subset of $\mathbb{R}$, bounded or not; it may consist of one point.
 :::{prf:theorem} Urysohn's lemma
 :label: thm-urysohn-lemma
 
-Let $X$ be a normal space, $A,B\subseteq X$ disjoint closed sets and $a\leq b$ real numbers.
+Let $X$ be a normal space, $A,B\subseteq X$ disjoint closed sets, and $a\leq b$ real numbers.
 There is a continuous function $f\colon X\to[a,b]$ with $f(x)=a$ for every $x\in A$ and
 $f(x)=b$ for every $x\in B$.
 :::
@@ -65,7 +65,7 @@ Tychonoff space.
 :::
 
 :::{prf:proof}
-Let $X$ be a normal $R_0$ space, $F\subseteq X$ closed and $x\in X\setminus F$. If
+Let $X$ be a normal $R_0$ space, $F\subseteq X$ closed, and $x\in X\setminus F$. If
 $y\in\overline{\{x\}}$, then $x\rightsquigarrow y$
 ({prf:ref}`prop-specialisation-criteria`), hence $y\rightsquigarrow x$, and
 $y\notin F$, because the closed set $F$ is stable under specialisation
@@ -78,7 +78,7 @@ $f\colon X\to[0,1]$ with $f(x)=0$ and $f=1$ on $F$. A $T_4$ space is $T_0$ and $
 :::{prf:theorem} Tietze's extension theorem
 :label: thm-tietze-extension
 
-Let $X$ be a normal space, $A\subseteq X$ a closed set and $f\colon A\to\mathbb{R}$ a
+Let $X$ be a normal space, $A\subseteq X$ a closed set, and $f\colon A\to\mathbb{R}$ a
 continuous function. If $J\subseteq\mathbb{R}$ is an interval with $f(A)\subseteq J$, there
 is a continuous function $g\colon X\to\mathbb{R}$ with $g|_A=f$ and $g(X)\subseteq J$. In
 particular $f$ has a continuous extension $X\to\mathbb{R}$, and if $f$ is bounded and $A$
@@ -116,7 +116,7 @@ If $f$ is bounded and $A\neq\emptyset$, take $J=[-c,c]$ with $c=\sup_{x\in A}|f(
 :label: def-tietze-extension-property
 
 A topological space $Y$ has the *Tietze extension property* if for every normal space
-$X$, every closed set $A\subseteq X$ and every continuous map $f\colon A\to Y$ there is a
+$X$, every closed set $A\subseteq X$, and every continuous map $f\colon A\to Y$ there is a
 continuous map $g\colon X\to Y$ with $g|_A=f$. Spaces with this property for the $T_4$
 spaces $X$ are sometimes called absolute retracts.
 :::
@@ -178,7 +178,7 @@ $X$ is normal.
 :::{prf:theorem} Shrinking lemma
 :label: thm-shrinking-lemma
 
-Let $X$ be a normal space, $F\subseteq X$ a closed set and $(U_i)_{i\in I}$ a family of open
+Let $X$ be a normal space, $F\subseteq X$ a closed set, and $(U_i)_{i\in I}$ a family of open
 sets such that $F\subseteq\bigcup_{i\in I}U_i$ and every $x\in F$ belongs to $U_i$ for only
 finitely many $i$. Then there are open sets $V_i$ ($i\in I$) with
 $F\subseteq\bigcup_{i\in I}V_i$ and $\overline{V_i}\subseteq U_i$ for every $i$. In
@@ -245,15 +245,15 @@ contain them {cite:p}`Borsuk1931`.
 The text follows Section 15 of Willard's book {cite:p}`Willard1970`, where the converse of
 Urysohn's lemma is part of the statement (Theorem 15.6 of {cite}`Willard1970`) and absolute
 retracts are the spaces with the Tietze extension property for $T_4$ spaces (Problem 15D of
-{cite}`Willard1970`). The proofs of Urysohn's lemma, of the extension theorem and of the
+{cite}`Willard1970`). The proofs of Urysohn's lemma, of the extension theorem, and of the
 shrinking lemma can also be found in the books of Kelley (Chapter 4, Lemma 4 of
-{cite}`Kelley1975`) and Engelking (Theorems 1.5.11, 1.5.18, 1.5.19 and 2.1.8 of
+{cite}`Kelley1975`) and Engelking (Theorems 1.5.11, 1.5.18, 1.5.19, and 2.1.8 of
 {cite}`Engelking1989`).
 
 % formalisation-note
 
 The statements are formalised in Mathlib, in the files `Topology/UrysohnsLemma.lean`,
-`Topology/UrysohnsBounded.lean` and `Topology/TietzeExtension.lean`, by Yury
+`Topology/UrysohnsBounded.lean`, and `Topology/TietzeExtension.lean`, by Yury
 Kudryashov, `Topology/ShrinkingLemma.lean`, by Yury Kudryashov and Reid Barton,
 `Topology/Separation/CompletelyRegular.lean`, by Matias Heikkilä, and
 `Topology/Separation/PerfectlyNormal.lean`, by Yongxi Lin.

@@ -7,11 +7,11 @@ the identity relations and $E_{\omega_1}$, the isomorphism relations of torsion-
 groups of rank two and three, Turing equivalence, conjugacy of minimal subshifts, virtual
 isomorphism and quasi-isometry of finitely generated groups, the countable powers
 $E_0^{\mathbb{N}}$ and $E_\infty^{\mathbb{N}}$, the Friedman–Stanley jumps, measure equivalence,
-conjugacy of Cantor minimal systems and isometry of zero-dimensional Polish metric spaces. Each
+conjugacy of Cantor minimal systems, and isometry of zero-dimensional Polish metric spaces. Each
 arrow of the map is a statement of {prf:ref}`thm-map-reductions`, or, for three of the arrows,
 of {prf:ref}`thm-map-preprints` and {prf:ref}`thm-map-vi-qi`. Almost all of them follow by
 combining results of earlier entries; the new input is the upper bound for the relations on the
-space of marked groups and the reductions of $E_\infty$, $E_1$ and virtual isomorphism to
+space of marked groups and the reductions of $E_\infty$, $E_1$, and virtual isomorphism to
 quasi-isometry, which are proved in the entry on the classification of finitely generated groups
 ([](#sec-fg-groups-classification)).
 
@@ -42,7 +42,7 @@ Besides the relations named in earlier entries, the map uses the following ones.
    $(m+1)$-st generator makes this compact space a clopen subset of the next one,
    and their union is the locally compact Polish space $\mathcal{G}_{\mathrm{m}}$
    of marked groups. On $\mathcal{G}_{\mathrm{m}}$,
-   two marked groups are isomorphic, virtually isomorphic or quasi-isometric if their
+   two marked groups are isomorphic, virtually isomorphic, or quasi-isometric if their
    underlying groups are; we write ${\cong}$ and ${\sim_{\mathrm{QI}}}$ for the first
    and the last of these relations. On the space $\mathcal{G}$ of
    infinite finitely generated groups with universe $\mathbb{N}$
@@ -58,7 +58,7 @@ Besides the relations named in earlier entries, the map uses the following ones.
 :alt: A map of Borel reducibility: 32 equivalence relations, from id(1) at the bottom to the complete analytic equivalence relation at the top, with an arrow from a relation to each relation above it to which it is Borel reducible, solid when the reduction is strict, dashed when strictness is not asserted, and orange when it rests on a preprint
 :width: 100%
 
-The relations of {prf:ref}`def-map-relations` and of earlier entries, with an arrow from a relation to a relation above it whenever {prf:ref}`thm-map-reductions`, {prf:ref}`thm-map-preprints` or {prf:ref}`thm-map-vi-qi` gives a Borel reduction from the first to the second; reductions obtained by composing arrows of {prf:ref}`thm-map-reductions` are not drawn. An arrow is solid when the theorem states that the reduction is strict, and dashed when it does not. The three orange arrows are the following: those from $E_\infty$ and $E_1$ come from {prf:ref}`thm-map-preprints`, and the one from ${\approx}$ from {prf:ref}`thm-map-vi-qi`, by which ${\sim_{\mathrm{QI}}}$ is also Borel bireducible with $E_{\ell^\infty}$. The relations in blue boxes are Borel and those in grey boxes are not; the theorem says nothing about the Borelness of ${\cong_{\mathrm{CMS}}}$. The relations ${\cong^2_2}$ and ${\cong^3_2}$, and the relations $E_{\omega_1}$ and $\mathrm{id}(2^{\mathbb{N}})$, are incomparable.
+The relations of {prf:ref}`def-map-relations` and of earlier entries, with an arrow from a relation to a relation above it whenever {prf:ref}`thm-map-reductions`, {prf:ref}`thm-map-preprints`, or {prf:ref}`thm-map-vi-qi` gives a Borel reduction from the first to the second; reductions obtained by composing arrows of {prf:ref}`thm-map-reductions` are not drawn. An arrow is solid when the theorem states that the reduction is strict, and dashed when it does not. The three orange arrows are the following: those from $E_\infty$ and $E_1$ come from {prf:ref}`thm-map-preprints`, and the one from ${\approx}$ from {prf:ref}`thm-map-vi-qi`, by which ${\sim_{\mathrm{QI}}}$ is also Borel bireducible with $E_{\ell^\infty}$. The relations in blue boxes are Borel and those in grey boxes are not; the theorem says nothing about the Borelness of ${\cong_{\mathrm{CMS}}}$. The relations ${\cong^2_2}$ and ${\cong^3_2}$, and the relations $E_{\omega_1}$ and $\mathrm{id}(2^{\mathbb{N}})$, are incomparable.
 :::
 
 :::{prf:theorem}
@@ -72,18 +72,18 @@ The relations of {prf:ref}`def-map-relations` and of earlier entries, with an ar
    neither of ${\cong^2_2}$ and ${\cong^3_2}$ is Borel reducible to the other.
    Moreover $E_0<_B{\equiv_T}\leq_BE_\infty$ and
    $E_0\leq_B{\cong_{\mathrm{min}}}\leq_BE_\infty$.
-1. $E_0<_BE_1$, $E_\infty<_B{\approx}$ and $E_1<_B{\approx}<_BE_{\ell^\infty}$. On the
+1. $E_0<_BE_1$, $E_\infty<_B{\approx}$, and $E_1<_B{\approx}<_BE_{\ell^\infty}$. On the
    space of marked groups, $E_0\leq_B{\sim_{\mathrm{QI}}}\leq_BE_{\ell^\infty}$.
 1. $E_0<_BE_0^{\mathbb{N}}<_BE_{c_0}$ and
    $E_0^{\mathbb{N}}\leq_BE_\infty^{\mathbb{N}}$;
    $E_\infty<_BE_\infty^{\mathbb{N}}\leq_B{=^+}<_B{=^{2+}}<_B{=^{3+}}<_B{\cong_{\mathrm{graphs}}}$;
    ${=^+}\leq_B{\equiv_m}$; and
    ${=^+}\leq_B{\cong_{\mathrm{CMS}}}\leq_B{\cong_{\mathrm{graphs}}}$.
-1. $E_0<_BE_{\ell^1}<_BE_{\ell^2}<_BE_{\mathrm{orb}}$, $E_{\ell^2}<_BE_{\ell^\infty}$ and
+1. $E_0<_BE_{\ell^1}<_BE_{\ell^2}<_BE_{\mathrm{orb}}$, $E_{\ell^2}<_BE_{\ell^\infty}$, and
    $E_{c_0}<_BE_{\mathrm{orb}}$;
    ${\cong_{\mathrm{graphs}}}\sim_B{\cong_{\mathrm{LO}}}\sim_B{\cong_{\mathrm{TFA}}}$;
    and ${\cong_{\mathrm{graphs}}}<_B{\cong^0_i}\leq_BE_{\mathrm{orb}}$.
-1. $E_{\ell^\infty}<_BE_{\Sigma^1_1}$, ${\equiv_m}<_BE_{\Sigma^1_1}$ and
+1. $E_{\ell^\infty}<_BE_{\Sigma^1_1}$, ${\equiv_m}<_BE_{\Sigma^1_1}$, and
    $E_{\mathrm{orb}}<_BE_{\Sigma^1_1}$.
 :::
 
@@ -139,7 +139,7 @@ $0,\dots,n$. So the map sending $G$ to the marked group $(G,(0,1,\dots,n(G)))$,
 that is, to the kernel of the homomorphism from $F_{n(G)+1}$ onto $G$, is Borel.
 It does not change the underlying group, so it reduces ${\approx}$ to virtual
 isomorphism on $\mathcal{G}_{\mathrm{m}}$. We use without proof that isomorphism, virtual
-isomorphism and quasi-isometry are $K_\sigma$ equivalence relations on
+isomorphism, and quasi-isometry are $K_\sigma$ equivalence relations on
 $\mathcal{G}_{\mathrm{m}}$; so by
 {prf:ref}`thm-rosendal` virtual isomorphism on $\mathcal{G}_{\mathrm{m}}$, and
 hence ${\approx}$, is Borel reducible to $E_{\ell^\infty}$. If $E_{\ell^\infty}$ were
@@ -158,7 +158,7 @@ $E_0^{\mathbb{N}}$ is Borel reducible to neither of them; thus
 $E_0<_BE_0^{\mathbb{N}}$, and $E_\infty<_BE_\infty^{\mathbb{N}}$, the reduction
 $E_\infty\leq_BE_\infty^{\mathbb{N}}$ coming again from
 {prf:ref}`def-power`. {prf:ref}`prop-pi03-reductions` gives
-$E_0^{\mathbb{N}}\leq_BE_{c_0}$, $E_0^{\mathbb{N}}\leq_B{=^+}$ and
+$E_0^{\mathbb{N}}\leq_BE_{c_0}$, $E_0^{\mathbb{N}}\leq_B{=^+}$, and
 ${=^+}\leq_B{\equiv_m}$. The relation $=^+$ admits classification by countable
 structures ({prf:ref}`rem-jump-orbit`) and $E_{c_0}$ does not
 ({prf:ref}`cor-ellp-not-classifiable`), so $E_{c_0}\not\leq_BE_0^{\mathbb{N}}$.
@@ -335,7 +335,7 @@ groups is strictly Borel reducible to quasi-isometry of connected $4$-regular gr
 
 Friedman and Stanley compared classes of countable structures by Borel reductions in 1989, and
 showed that isomorphism of countable linear orders is as complicated as isomorphism of any class
-of countable structures {cite:p}`FriedmanStanley1989`. Harrington, Kechris and Louveau placed
+of countable structures {cite:p}`FriedmanStanley1989`. Harrington, Kechris, and Louveau placed
 $E_0$ directly above equality of real numbers among the Borel equivalence relations in 1990
 {cite:p}`HKL1990`. Most arrows of the map come from the papers that followed, and are credited
 in the entries to which the proof of {prf:ref}`thm-map-reductions` refers. The arrow to

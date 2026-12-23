@@ -5,13 +5,13 @@ The axiom of regularity says that membership is a well-founded relation. So sets
 studied by induction along $\in$, and every set is obtained from the empty set by iterating
 the power set operation transfinitely. The first part of the entry develops this picture. It
 contains induction on sets ({prf:ref}`thm-membership-induction`), transitive sets
-({prf:ref}`prop-transitive-sets`), the rank of a set and the cumulative hierarchy of the
+({prf:ref}`prop-transitive-sets`), the rank of a set, and the cumulative hierarchy of the
 sets $V_\alpha$ ({prf:ref}`def-von-neumann-hierarchy`, {prf:ref}`prop-rank-rules`,
-{prf:ref}`thm-von-neumann-hierarchy` and {prf:ref}`prop-hierarchy-cardinality`), the
+{prf:ref}`thm-von-neumann-hierarchy`, and {prf:ref}`prop-hierarchy-cardinality`), the
 characterisations of the ordinals among the transitive sets
-({prf:ref}`prop-von-neumann-ordinals`, {prf:ref}`prop-ordinals-hierarchy`
+({prf:ref}`prop-von-neumann-ordinals`, {prf:ref}`prop-ordinals-hierarchy`,
 and {prf:ref}`prop-ordinals-order-types`), ordered pairs and functions
-({prf:ref}`prop-kuratowski-pairs`) and hereditary properties
+({prf:ref}`prop-kuratowski-pairs`), and hereditary properties
 ({prf:ref}`prop-hereditary-classes`).
 
 The second part constructs a model of set theory from well-founded trees. Let $\kappa$ be an
@@ -29,7 +29,7 @@ the construction, the hereditarily finite lists with atoms
 ({prf:ref}`prop-hereditarily-finite-lists` and {prf:ref}`prop-lists-v-omega`).
 
 The axioms are those of Zermelo–Fraenkel set theory with the axiom of choice, ZFC:
-extensionality, pairing, separation, union, power set, infinity, replacement, regularity and
+extensionality, pairing, separation, union, power set, infinity, replacement, regularity, and
 choice. A class is a collection of sets that is defined by a property, possibly with sets as
 parameters. The power set of $x$ is denoted by $\mathcal{P}(x)$, and $\bigcup x$ is the union of
 the elements of $x$. Ordinals are denoted by $\alpha,\beta,\lambda$; as in
@@ -70,7 +70,7 @@ element $m$ of $S$ that has no element in common with $S$, by
 {prf:ref}`lem-least-transitive-set`(1). The elements of $m$ belong to $T_x$ because $T_x$ is
 transitive, and they do not belong to $S$. So they belong to $C$, and $m\in C$, a contradiction.
 
-(2) Each of the sets $\{x\}$, $\{x,y\}$ and $\{x_n:n\in\mathbb{N}\}$ would be nonempty
+(2) Each of the sets $\{x\}$, $\{x,y\}$, and $\{x_n:n\in\mathbb{N}\}$ would be nonempty
 without an $\in$-minimal element, against {prf:ref}`lem-least-transitive-set`(1).
 :::
 
@@ -82,7 +82,7 @@ Let $x$ and $y$ be sets.
 1. $x$ is transitive if and only if $\bigcup x\subseteq x$, and if and only if
    $x\subseteq\mathcal{P}(x)$.
 1. The empty set is transitive. If $x$ and $y$ are transitive, then so are $x\cap y$,
-   $x\cup y$, $\bigcup x$ and $\mathcal{P}(x)$. If all elements of $x$ are transitive, then
+   $x\cup y$, $\bigcup x$, and $\mathcal{P}(x)$. If all elements of $x$ are transitive, then
    $\bigcup x$ is transitive.
 :::
 
@@ -123,7 +123,7 @@ They form the *cumulative hierarchy*.
 :::{prf:proposition} Computation of ranks
 :label: prop-rank-rules
 
-Let $x$ and $y$ be sets, $(x_i)_{i\in I}$ a family of sets and $\alpha$ an ordinal.
+Let $x$ and $y$ be sets, $(x_i)_{i\in I}$ a family of sets, and $\alpha$ an ordinal.
 
 1. $\operatorname{rank}(x)\leq\alpha$ if and only if $\operatorname{rank}(y)<\alpha$
    for every $y\in x$.
@@ -206,8 +206,8 @@ $V_\beta\in V_\alpha$ by (1), and $\beta=\operatorname{rank}(V_\beta)<
 $x=V_\alpha$.
 :::
 
-The elements of $V_0$, $V_1$, $V_2$ and $V_3$ are easily listed: $V_0=\emptyset$,
-$V_1=\{\emptyset\}$, $V_2=\{\emptyset,\{\emptyset\}\}$ and
+The elements of $V_0$, $V_1$, $V_2$, and $V_3$ are easily listed: $V_0=\emptyset$,
+$V_1=\{\emptyset\}$, $V_2=\{\emptyset,\{\emptyset\}\}$, and
 $V_3=\{\emptyset,\{\emptyset\},\{\{\emptyset\}\},\{\emptyset,\{\emptyset\}\}\}$.
 
 :::{prf:definition} Von Neumann ordinal
@@ -225,7 +225,7 @@ For every set $x$ the following conditions are equivalent.
 1. $x$ is a von Neumann ordinal.
 1. $x$ and all elements of $x$ are transitive sets.
 1. $x$ is transitive, and all elements of $x$ are von Neumann ordinals.
-1. $x$ is transitive, and for all $u,v\in x$ one of $u\in v$, $u=v$ and $v\in u$ holds.
+1. $x$ is transitive, and for all $u,v\in x$ one of $u\in v$, $u=v$, and $v\in u$ holds.
 1. $x$ is an ordinal in the sense of {prf:ref}`def-ordinal`, that is, $x$ is transitive
    and well-ordered by $\in$.
 :::
@@ -326,7 +326,7 @@ classes and the von Neumann ordinals.
 :::{prf:proposition} Cardinality of $V_\alpha$
 :label: prop-hierarchy-cardinality
 
-1. For $n\in\mathbb{N}$ the set $V_n$ is finite, $|V_0|=0$ and $|V_{n+1}|=2^{|V_n|}$.
+1. For $n\in\mathbb{N}$ the set $V_n$ is finite, $|V_0|=0$, and $|V_{n+1}|=2^{|V_n|}$.
 1. $|V_{\omega+\alpha}|=\beth_\alpha$ for every ordinal $\alpha$. In particular,
    $|V_\omega|=\aleph_0$.
 :::
@@ -451,7 +451,7 @@ $|V_\kappa|\leq\kappa$ by {prf:ref}`thm-cardinal-absorption`(3). Finally
 $\kappa\leq|V_\kappa|$ by {prf:ref}`prop-ordinals-hierarchy`(2).
 
 (2) Let $x\in V_\kappa$ and $\alpha=\operatorname{rank}(x)$. By
-{prf:ref}`thm-von-neumann-hierarchy`, $x\subseteq V_\kappa$, $\alpha<\kappa$ and
+{prf:ref}`thm-von-neumann-hierarchy`, $x\subseteq V_\kappa$, $\alpha<\kappa$, and
 $x\subseteq V_\alpha$, so $|x|\leq|V_\alpha|<\kappa$ by (1). Conversely, let
 $x\subseteq V_\kappa$ and $|x|<\kappa$. The set $X=\{\operatorname{rank}(y):y\in x\}$ is
 a set of ordinals less than $\kappa$ with $|X|\leq|x|<\kappa=\operatorname{cf}(\kappa)$. So
@@ -638,7 +638,7 @@ Let $\kappa$ be an inaccessible cardinal and let $a,b\in M_\kappa$.
 1. (Empty set, pairing, union, power set) There are elements of $M_\kappa$ whose
    elements are, respectively: none; $a$ and $b$; the elements of the elements of $a$; the
    $c\in M_\kappa$ all of whose elements are elements of $a$. They are denoted by
-   $\emptyset$, $\{a,b\}$, $\bigcup a$ and $\mathcal{P}(a)$.
+   $\emptyset$, $\{a,b\}$, $\bigcup a$, and $\mathcal{P}(a)$.
 1. (Infinity) There is $w\in M_\kappa$ such that $\emptyset\in w$, and $c\in w$ implies
    $c\cup\{c\}\in w$, where $c\cup\{c\}=\bigcup\{c,\{c,c\}\}$.
 1. (Regularity) If $a\neq\emptyset$, then $a$ has an element that has no element in
@@ -686,8 +686,8 @@ models of ZFC.
 
 :::{prf:proof}
 By {prf:ref}`cor-model-collapse` it suffices to consider $M=M_\kappa$. The axioms of
-extensionality, empty set, pairing, union, power set, infinity, regularity and choice express the
-parts (1), (5), (6), (7) and (8) of {prf:ref}`thm-zfc-axioms-model`. For separation, let
+extensionality, empty set, pairing, union, power set, infinity, regularity, and choice express the
+parts (1), (5), (6), (7), and (8) of {prf:ref}`thm-zfc-axioms-model`. For separation, let
 $\varphi(u,\bar p)$ be a formula with a finite tuple $\bar p$ of parameters from $M$.
 Apply (3) to the set $A$ of all $u\in M$ with $M\models\varphi(u,\bar p)$. For
 replacement, let $a\in M$ and $\varphi(u,v,\bar p)$ be a formula with parameters such
@@ -712,7 +712,7 @@ for a given universe if and only if its cardinality, lifted to a common universe
 the cardinality of the type of all ordinals of the given universe.
 
 A *Grothendieck universe* is a transitive set $U$ closed under unordered
-pairs, power sets and unions of arbitrary families $(x_i)_{i\in I}$ of members of
+pairs, power sets, and unions of arbitrary families $(x_i)_{i\in I}$ of members of
 $U$ indexed by a set $I\in U$. These are external closure conditions: the family
 need not be definable over $U$. The empty set is a Grothendieck universe. In ZFC the
 nonempty Grothendieck universes are exactly the sets $V_\kappa$ for $\kappa=\omega$
@@ -723,7 +723,7 @@ artinian, are then in one-to-one correspondence with the strongly inaccessible c
 
 To prove the characterisation in ZFC, let $U$ be a nonempty Grothendieck universe and
 let $\kappa$ be the ordinal consisting of all the ordinals in $U$. Since $U$ is nonempty,
-transitive and closed under power sets, $\emptyset\in U$. The set $U$ is closed under
+transitive, and closed under power sets, $\emptyset\in U$. The set $U$ is closed under
 successors of ordinals by the pair and indexed union conditions.
 Hence $\kappa$ is a nonzero limit ordinal. By induction on sets, if $x\in U$ then
 $\operatorname{rank}(x)\in U$: each $y\in x$ is in $U$ by transitivity, and the
@@ -742,7 +742,7 @@ has $\mu\in U$ and therefore $\mathcal{P}(\mu)\in U$, so
 $2^\mu=|\mathcal{P}(\mu)|<\kappa$. So $\kappa$ is $\omega$ or an inaccessible cardinal, and $U=V_\kappa$.
 The converse for inaccessible $\kappa$ follows from {prf:ref}`prop-inaccessible-hierarchy`,
 and for $V_\omega$ it follows from {prf:ref}`ex-hereditarily-finite-sets`, since
-pairs, power sets and finite unions of hereditarily finite sets are hereditarily finite.
+pairs, power sets, and finite unions of hereditarily finite sets are hereditarily finite.
 
 Suppose that a set-theoretic interpretation of Lean's type theory sends the types of a universe
 to the elements of a Grothendieck universe $V_\kappa$ with $\omega\in V_\kappa$, and the
@@ -947,7 +947,7 @@ membership relation on a transitive set.
 % history
 
 Zermelo gave the first system of axioms in 1908: extensionality, the existence of the empty set,
-of singletons and of pairs, separation, power set, union, choice and infinity
+of singletons, and of pairs, separation, power set, union, choice, and infinity
 {cite:p}`Zermelo1908`. In 1922 Fraenkel {cite:p}`Fraenkel1922` and Skolem, in a lecture at
 Helsinki {cite:p}`Skolem1923`, pointed out that these axioms do not yield certain large sets.
 The axiom of replacement fills the gap; its history is told by Kanamori {cite:p}`Kanamori2012`.
@@ -959,7 +959,7 @@ infinite descending sequence under membership {cite:p}`Mirimanoff1917`. Mirimano
 ranks of these sets, and also the sets that are now called von Neumann ordinals, with a
 characterisation as in condition (4) of {prf:ref}`prop-von-neumann-ordinals` (Section 2 of
 {cite}`Kanamori2012`). Von Neumann defined the ordinals in 1923 as the sets of their
-predecessors (nos. 1, 2 and 5, pp. 200–202 of {cite}`vonNeumann1923`), and compared them there
+predecessors (nos. 1, 2, and 5, pp. 200–202 of {cite}`vonNeumann1923`), and compared them there
 as in {prf:ref}`prop-ordinals-order-types`(3) (nos. 14 and 15, p. 206 of
 {cite}`vonNeumann1923`). Condition (2) of the same proposition was proposed as the definition by
 Bernays, in a letter to Gödel of 1931 (p. 59 of {cite}`Kanamori2012`). An axiom of regularity
@@ -994,7 +994,7 @@ interpretation this compares universes of types with inaccessible cardinals
 Aczel's construction to functions on ordinals.
 
 For set theory in ZFC the text follows Jech's book: the axioms are those of the list on p. 3 of
-{cite}`Jech2003`, and the hierarchy, induction on sets and the collapse are treated in Chapter 6
+{cite}`Jech2003`, and the hierarchy, induction on sets, and the collapse are treated in Chapter 6
 of {cite}`Jech2003`. That $V_\kappa$ is a model of ZFC for an inaccessible $\kappa$ is Lemma
 12.13 of {cite}`Jech2003`. The equality $|V_\kappa|=\kappa$ is stated in the proof of this
 lemma, and part (4) of {prf:ref}`thm-zfc-axioms-model` follows from formula (12.21) there. The
@@ -1015,10 +1015,10 @@ isomorphism class of well-ordered types ({prf:ref}`prop-ordinals-order-types`), 
 hereditarily finite lists serve to decide the equivalence and the membership of finite sets.
 
 Many of the statements of this entry have counterparts in Mathlib, in the files
-`Mathlib/SetTheory/ZFC/PSet.lean`, `Basic.lean` and `Class.lean` and
+`Mathlib/SetTheory/ZFC/PSet.lean`, `Basic.lean`, and `Class.lean`, and
 `Mathlib/SetTheory/Lists.lean` (by Mario Carneiro), `Rank.lean` and `Cardinal.lean` (by Dexin
 Zhang), `Ordinal.lean` and `VonNeumann.lean` (by Violeta Hernández Palacios).
-{prf:ref}`prop-pre-set-equivalence`, {prf:ref}`thm-zfc-axioms-model` and
+{prf:ref}`prop-pre-set-equivalence`, {prf:ref}`thm-zfc-axioms-model`, and
 {prf:ref}`thm-classes-over-v-kappa` have counterparts there for a universe of types in the place
 of an inaccessible cardinal ({prf:ref}`rem-zfset-mathlib`). Not in Mathlib are the least
 transitive set in {prf:ref}`lem-least-transitive-set`, the uniqueness in

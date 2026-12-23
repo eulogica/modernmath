@@ -1149,7 +1149,7 @@ def main():
                              + lean_code_html(info, open_up_to=10 ** 6) + lean_credit(src, info))
         if not parts:
             return ""
-        where = " and ".join(dict.fromkeys(names))
+        where = layout.series(dict.fromkeys(names))
         return (f'<details class="lean-code-block mm-fold"><summary>Lean code in {html.escape(where)}</summary>'
                 '<div class="mm-body">' + "".join(parts) + "</div></details>")
 
@@ -1236,7 +1236,7 @@ def main():
         others = [k for k, v in (checks.get("kernels") or {}).items()
                   if v == "success" and not k.startswith("Lean")]
         names = [f"<code>{html.escape(a)}</code>" for a in c.get("axioms") or []]
-        axioms = " and ".join([", ".join(names[:-1]), names[-1]] if len(names) > 1 else names)
+        axioms = layout.series(names)
         out = ['<h2 id="certificate">Certificate</h2>',
                f'<p>{what}, and a machine checked the proof on {html.escape(c.get("issued", "")[:10])}: '
                f'<code>{html.escape(checks.get("tool", "lake comparator --paranoid"))}</code> verified that '
@@ -1287,16 +1287,16 @@ def main():
         name = c["url"].rsplit("/", 1)[-1]
         out.append(f'<p><a href="{html.escape(c["url"])}">The certificate</a> (JSON) is signed with '
                    'GitHub\'s build provenance. To check it again without installing anything, '
-                   f'<a href="{REPO}/fork">fork ModernMath</a> on GitHub, enable Actions in the fork and '
+                   f'<a href="{REPO}/fork">fork ModernMath</a> on GitHub, enable Actions in the fork, and '
                    f'run its workflow <a href="{REPO}/blob/main/.github/workflows/recheck.yml">Check a '
                    f'certificate again</a> with the tag {html.escape(items[label]["tag"])}: on GitHub\'s '
                    'machines, under your account, it checks the signature, checks out the files at '
-                   f'commit {html.escape(at[:7])} and runs the comparison again. To check only that '
+                   f'commit {html.escape(at[:7])}, and runs the comparison again. To check only that '
                    'this repository\'s workflow issued it, download it and run <code>gh attestation '
                    f'verify {html.escape(name)} --repo eulogica/modernmath</code>. To check the proof on '
                    'a Linux computer with bubblewrap, the sandbox of lake comparator, clone ModernMath '
                    f'at commit {html.escape(at[:7])} and, in <code>formal/lean</code>, run <code>lake '
-                   'update</code>, <code>lake exe cache get</code> and <code>lake comparator --config '
+                   'update</code>, <code>lake exe cache get</code>, and <code>lake comparator --config '
                    f'comparator/{html.escape(c.get("entry", ""))}.json --paranoid</code>. '
                    '<a href="formalisation.html#certificates">About the certificates</a>.</p>')
         return '<div class="formal certificate">' + "".join(out) + "</div>"
@@ -1671,10 +1671,10 @@ def main():
         '<p>ModernMath\'s own Lean proofs are checked by machine at every change to its Lean '
         'library: <code>lake comparator --paranoid</code> verifies that each Lean theorem of a '
         'proof file proves exactly its statement in the statement file, using only the axioms '
-        '<code>propext</code>, <code>Quot.sound</code> and <code>Classical.choice</code>, and '
+        '<code>propext</code>, <code>Quot.sound</code>, and <code>Classical.choice</code>, and '
         'Lean\'s kernel and the other checkers bundled with Lean accept it. Each result whose '
         'Lean statements pass gets a certificate, signed with GitHub\'s build provenance, that '
-        'records them, the checks and the commits it was issued at; its tag page shows it and '
+        'records them, the checks, and the commits it was issued at; its tag page shows it and '
         'says how to check it again, on a computer of your own or, without installing anything, '
         f'with the workflow <a href="{REPO}/blob/main/.github/workflows/recheck.yml">Check a '
         'certificate again</a> run from a fork of ModernMath on GitHub. A certificate makes the '
@@ -1708,7 +1708,7 @@ def main():
         f'{REPO}/blob/{BRANCH}/formal/lean/formalization.yaml">formal/lean/formalization.yaml</a>, '
         'in the <a href="https://github.com/mathlib-initiative/formalization.yaml">formalization.yaml'
         '</a> format: what it formalises, how much of it is proved, which axioms it uses, how it '
-        'was written and how far a person has reviewed it.</p>' + native_table +
+        'was written, and how far a person has reviewed it.</p>' + native_table +
         '<h2>Sources and credits</h2>'
         '<p>The links point to the following works, at the commits named. ModernMath copies '
         'none of their Lean code: each declaration is linked to its documentation and to its '
@@ -1777,8 +1777,8 @@ def main():
                       f'{html.escape(result_status.HELP[k])}.</li>' for k in result_status.ORDER)
     nodes = frag(
         '<h1>Flags of the results</h1>'
-        '<p>Every theorem, proposition, lemma and corollary carries a flag that says what evidence '
-        'there is for it. The flag stands next to the statement, on its tag page and in the map of '
+        '<p>Every theorem, proposition, lemma, and corollary carries a flag that says what evidence '
+        'there is for it. The flag stands next to the statement, on its tag page, and in the map of '
         'its sub-area, and colours its outline in the proof trees and the dependency graph:</p>'
         f'<ul>{meaning}</ul>'
         '<p>The flag is read off the sources at every build. A result is certified when one of its '
@@ -1787,7 +1787,7 @@ def main():
         '<a href="formalisation.html#certificates">certificate</a> whose Lean statements a person '
         'has reviewed. Otherwise the works its statement cites decide: if any of them is a preprint or '
         'a manuscript, the result is flagged as a preprint, since part of it is not yet published; '
-        'if they are all journal articles, books or chapters of books, it is flagged as published. '
+        'if they are all journal articles, books, or chapters of books, it is flagged as published. '
         'A result whose statement cites nothing takes the flag of the works its proof cites. A few '
         'short consequences proved here and attributed to no work have no flag. When a preprint is '
         'published, its bibliography entry becomes a journal article, and the results that rest on '
@@ -1924,7 +1924,7 @@ def main():
         figs = [f'<a href="{items[fig]["page"]}#{html.escape(fig)}">Fig.&nbsp;{items[fig]["num"]}</a>'
                 for fig in illustrated.get(label, [])]
         if figs:
-            last.insert(0, "Illustrated in " + " and ".join([", ".join(figs[:-1]), figs[-1]] if len(figs) > 1 else figs))
+            last.insert(0, "Illustrated in " + layout.series(figs))
         last.append(f'<a href="../proof-tree/#tree={html.escape(label)}">Proof tree</a>')
         if label in file_of and depgraph.has_graph(file_of[label]):
             last.append(f'<a href="{html.escape(depgraph.graph_url(file_of[label], label, base=".."))}">'

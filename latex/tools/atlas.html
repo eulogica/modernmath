@@ -84,7 +84,7 @@
   <div class="sub" id="source"></div>
 </header>
 <div class="bar">
-  <input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, entries, areas and classes of MSC2020">
+  <input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, entries, areas, and classes of MSC2020">
   <label><input type="checkbox" id="rems" checked> remarks and examples</label>
   <label><input type="checkbox" id="closure"> everything the selection rests on</label>
   <button class="b" id="home" type="button">Whole atlas</button>
@@ -443,7 +443,7 @@ function panel() {
     h = `<h2>${esc(e.n)}. ${esc(e.t)}</h2>
       <p>in <button class="lk" data-go="area=${a.slug}">${esc(a.title)}</button> › ${mscl(s.code)}</p>
       <p class="note">${workText(e.w, e.d)}, for all its statements together.</p>
-      <p>${e.c[3]} statements: ${e.c[0]} certified, ${e.c[1]} published and ${e.c[2]} only in preprints among the results.</p>
+      <p>${e.c[3]} statements: ${e.c[0]} certified, ${e.c[1]} published, and ${e.c[2]} only in preprints among the results.</p>
       <p class="links"><a href="${e.h}">Read it</a>${e.l ? `<a href="${e.l}">LaTeX version</a>` : ""}<a href="${a.graph}#entry=${esc(e.stem)}">Dependency graph</a></p>
       <h3>MSC2020</h3><ul>${e.m.map((c, k) => `<li>${mscl(c)}${k === 0 ? ' <span class="note">primary</span>' : ""}</li>`).join("")}</ul>
       <h3>Statements, nearest first</h3><ul class="rows">${[...members[state.i]].sort((x, y) => ST[x].d - ST[y].d).map(x => `<li>${sl(x)}</li>`).join("")}</ul>`;
@@ -474,7 +474,7 @@ function panel() {
       <h3>How it is drawn</h3>
       <p class="note">Each area is a sector, in the order of MSC2020 clockwise from the top, and each sub-area a narrower sector in it. Each entry is a ray: its statements lie along it at their distances, and the entry itself at the tip.</p>
       <p class="note">The <b>remaining work</b> of a statement counts one for itself and for each definition or result it rests on, directly or through others (the <code>\\uses</code> lists of statements and proofs), that is not yet formalised, and a half for one formalised in part; the count stops at a formalised statement, since its formalisation needs nothing more. The <b>distance</b> is 10 log(1 + work) / log(1 + ${DATA.largest}), ${DATA.largest} being the largest work of an entry, so the farthest entry lies at 10.</p>
-      <p class="note">Click a dot, an entry, an area or a sub-area, or search above; the address keeps the view, so it can be linked to. Zoom to read the names of the sub-areas and then of the entries.</p>
+      <p class="note">Click a dot, an entry, an area, or a sub-area, or search above; the address keeps the view, so it can be linked to. Zoom to read the names of the sub-areas and then of the entries.</p>
       <h3>Areas, nearest first</h3><ul class="rows">${ars.map(i => `<li><button class="lk" data-go="area=${AR[i].slug}">${esc(AR[i].title)}</button><span class="d">${AR[i].d}</span></li>`).join("")}</ul>
       <p class="note">The picture of a sun and of distances from it comes from the <a href="https://taucetiproject.org/atlas/">Tau Ceti Atlas</a>; the data and the code are ModernMath's own. Built on ${DATA.built} from commit ${DATA.commit}.</p>`;
   }

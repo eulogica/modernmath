@@ -3,7 +3,7 @@
 
 The critical ideal of an ideal Schauder basis with continuous coordinates is a
 $\boldsymbol{\Sigma}^0_4$ ideal on $\mathbb{N}$, and it is either
-$\boldsymbol{\Sigma}^0_2$-complete, $\boldsymbol{\Pi}^0_3$-complete or
+$\boldsymbol{\Sigma}^0_2$-complete, $\boldsymbol{\Pi}^0_3$-complete, or
 $\boldsymbol{\Sigma}^0_4$-complete ({prf:ref}`thm-critical-complexity-trichotomy`). For a
 Schauder basis the critical ideal is $\mathrm{Fin}$, which is
 $\boldsymbol{\Sigma}^0_2$-complete; some ideal Schauder basis has as its critical ideal a copy
@@ -30,12 +30,12 @@ ideals that are Polish subgroups, and the coefficient subgroups of bases
 In this entry $\mathbb{N}=\{1,2,\dots\}$, and the conventions and notation of
 [](#sec-ideal-schauder-bases) are used: $[1,N]=\{1,\dots,N\}$; Banach spaces are real or
 complex, with scalar field $\mathbb{F}$; operators are bounded linear maps; for a biorthogonal system
-$\widehat{a}=(a_n,a_n^*)$ in a Banach space $X$, $S_n$, $R_n$ and $D(x,\varepsilon)$ are its partial
-sums, remainders and error sets ({prf:ref}`def-biorthogonal-system`),
-$\mathcal{CR}(X,\widehat{a})$ is its critical ideal ({prf:ref}`def-ideal-schauder-basis`)
+$\widehat{a}=(a_n,a_n^*)$ in a Banach space $X$, $S_n$, $R_n$, and $D(x,\varepsilon)$ are its partial
+sums, remainders, and error sets ({prf:ref}`def-biorthogonal-system`),
+$\mathcal{CR}(X,\widehat{a})$ is its critical ideal ({prf:ref}`def-ideal-schauder-basis`),
 and $\mathcal{G}_m(\widehat{a})$ are its global covering width levels
 ({prf:ref}`def-error-ideal`). Ideals, P-ideals, tall ideals, restrictions
-$\mathcal{I}\upharpoonright A$ and the topology of power sets are as in
+$\mathcal{I}\upharpoonright A$, and the topology of power sets are as in
 {prf:ref}`def-ideal-countable-set`, the ideals $\mathrm{Fin}^{\omega}$ and
 $\mathrm{Fin}\otimes\mathrm{Fin}$ are taken on $\mathbb{N}\times\mathbb{N}$, with the rows $a_i$ of
 $a\subseteq\mathbb{N}\times\mathbb{N}$, as in {prf:ref}`def-fin-ideals`, and complexity
@@ -47,7 +47,7 @@ conventions of the area of mathematical logic. A bijection between countably inf
 $\mathcal{P}(M)$ onto $\mathcal{P}(M')$ that is an isomorphism of the groups
 $(\mathcal{P}(M),\triangle)$ and $(\mathcal{P}(M'),\triangle)$, where $\triangle$ is symmetric
 difference, and that preserves inclusion and finiteness; so it carries ideals, proper ideals,
-P-ideals, P$^+$-ideals, finite-cell schemes, Polish subgroups, analytic sets and the Borel classes
+P-ideals, P$^+$-ideals, finite-cell schemes, Polish subgroups, analytic sets, and the Borel classes
 of each space to those of the other, and lower semicontinuous submeasures to lower semicontinuous
 submeasures. Through the bijection $n\mapsto n-1$, and through bijections onto other countably
 infinite sets, those results are applied here without further comment.
@@ -64,7 +64,7 @@ This entry contains:
   $\boldsymbol{\Sigma}^0_2$ exactly when it is a P$^+$-ideal, and otherwise it carries a copy of
   $\mathrm{Fin}^{\omega}$ on finite cells and is not $\boldsymbol{\Sigma}^0_3$;
 - [](#sec-bcc-trichotomy): localised width growth, the trichotomy
-  $\boldsymbol{\Sigma}^0_2$-complete, $\boldsymbol{\Pi}^0_3$-complete or
+  $\boldsymbol{\Sigma}^0_2$-complete, $\boldsymbol{\Pi}^0_3$-complete, or
   $\boldsymbol{\Sigma}^0_4$-complete, the exclusion of the class $D(\boldsymbol{\Pi}^0_2)$, and
   critical ideals contained in no proper $\boldsymbol{\Sigma}^0_2$ ideal;
 - [](#sec-bcc-positive-restrictions): restrictions of critical ideals to positive sets;
@@ -86,7 +86,7 @@ $\widehat{a}$ be the concatenation of ordered bases $(e_{k,1},\dots,e_{k,d_k})$ 
 as in {prf:ref}`def-finite-dimensional-decomposition`, with critical ideal $\mathcal{C}$, and
 identify $n=D_{k-1}+r$, for $1\leq r\leq d_k$, with the pair $(k,r)$. For $1\leq r\leq d_k$ let
 $R_{k,r}=\mathrm{id}_{X_k}-\sum_{s\leq r}e_{k,s}^*(\cdot)e_{k,s}$ be the local remainders on
-$X_k$. For $A\subseteq\mathbb{N}$, $m\geq1$ and integers $1\leq p\leq q$ put
+$X_k$. For $A\subseteq\mathbb{N}$, $m\geq1$, and integers $1\leq p\leq q$ put
 
 $$
 \begin{aligned}
@@ -143,7 +143,7 @@ Schauder basis, so $\mathcal{C}$ is the error ideal of its remainders
 ({prf:ref}`lem-continuous-coordinates`(1)), and $\mathcal{C}=\bigcup_m\mathcal{G}_m(\widehat{a})$
 by {prf:ref}`lem-global-width-levels`(3).
 
-(3) For fixed $m$, $p$ and $q$, $\gamma_m(A;[p,q])$ depends only on the intersection of $A$ with
+(3) For fixed $m$, $p$, and $q$, $\gamma_m(A;[p,q])$ depends only on the intersection of $A$ with
 the finite set of pairs $(k,r)$ with $p\leq k\leq q$, so $\{A:\gamma_m(A;[p,q])\leq t\}$ is clopen.
 By (1),
 
@@ -171,7 +171,7 @@ $\boldsymbol{\Sigma}^0_4$ for all ideal Schauder bases with continuous coordinat
 Let $n_1<n_2<\cdots$ and $X_k=\operatorname{span}\{a_n:n_{k-1}<n\leq n_k\}$, with $n_0=0$, be as in
 {prf:ref}`prop-nontall-fdd`. By biorthogonality the vectors $a_n$, $n_{k-1}<n\leq n_k$, form
 an ordered basis $(e_{k,1},\dots,e_{k,d_k})$ of the nonzero space $X_k$, with
-$e_{k,r}=a_{n_{k-1}+r}$, $d_k=n_k-n_{k-1}$ and dual functionals the restrictions of the
+$e_{k,r}=a_{n_{k-1}+r}$, $d_k=n_k-n_{k-1}$, and dual functionals the restrictions of the
 $a_{n_{k-1}+r}^*$ to $X_k$. Since $x=\sum_k(S_{n_k}-S_{n_{k-1}})x$ with
 $(S_{n_k}-S_{n_{k-1}})x\in X_k$, uniqueness of the expansions gives $P_k=S_{n_k}-S_{n_{k-1}}$, and
 then $e_{k,r}^*(P_kx)=a_{n_{k-1}+r}^*(x)$. So the concatenation of these ordered bases is
@@ -227,7 +227,7 @@ $(B_1,\dots,B_r)\mapsto B_1\cup\dots\cup B_r$ is continuous, so $\mathcal{K}_\va
 the image of the compact set $\mathcal{K}_\varepsilon^r$, is compact, hence closed; it is closed
 under subsets, as $\mathcal{K}_\varepsilon$ is. Since $c_1(\varnothing)=0$, the empty set belongs
 to $\mathcal{K}_\varepsilon$, and the members of $\mathcal{J}_\varepsilon$ are the sets contained in
-$F\cup B_1\cup\dots\cup B_r$ for a finite set $F$, some $r\geq1$ and $B_i\in\mathcal{K}_\varepsilon$.
+$F\cup B_1\cup\dots\cup B_r$ for a finite set $F$, some $r\geq1$, and $B_i\in\mathcal{K}_\varepsilon$.
 If $F\subseteq[1,t]$, such a set $A$ has $A\setminus[1,t]\in\mathcal{K}_\varepsilon^{\vee r}$;
 conversely, a set $A$ with $A\setminus[1,t]\in\mathcal{K}_\varepsilon^{\vee r}$ is contained in
 $[1,t]$ and $r$ members of $\mathcal{K}_\varepsilon$. This is the displayed formula, and each
@@ -258,7 +258,7 @@ U_M=\{x\in X:\varphi(\{n:\|R_nx\|>1/2\})>M\}.
 $$
 
 If $x\in U_M$, lower semicontinuity gives $N$ such that $E=\{n\leq N:\|R_nx\|>1/2\}$ has
-$\varphi(E)>M$; the set of $x'$ with $\|R_nx'\|>1/2$ for every $n\in E$ is open, contains $x$ and
+$\varphi(E)>M$; the set of $x'$ with $\|R_nx'\|>1/2$ for every $n\in E$ is open, contains $x$, and
 lies in $U_M$, by monotonicity. So $U_M$ is open. It is dense: let $y\in X$ and $\delta>0$. Choose
 $\varepsilon<\delta$ and $A\in\mathcal{K}_\varepsilon$ with $\varphi(A)>2M$, then, by lower
 semicontinuity, a finite $E\subseteq A$ with $\varphi(E)>2M$, and, as $c_1(E)\leq\varepsilon<\delta$,
@@ -274,7 +274,7 @@ $\mathcal{J}_\varepsilon\subseteq\mathcal{J}$. Every $\mathcal{J}_\varepsilon$ i
 $\boldsymbol{\Sigma}^0_2$ ideal containing $\mathcal{E}$, which gives the last assertion.
 :::
 
-The criterion uses only the completeness of $X$, the continuity of the $R_n$ and the dense subspace
+The criterion uses only the completeness of $X$, the continuity of the $R_n$, and the dense subspace
 on which they eventually vanish. For critical ideals with continuous coordinates,
 {prf:ref}`thm-sigma-three-collapse` below shows that already a $\boldsymbol{\Sigma}^0_3$ critical
 ideal contains some $\mathcal{K}_\varepsilon$.
@@ -386,7 +386,7 @@ D^{**}(w,\delta)=\{n\in\mathbb{N}:\|R_n^{**}w\|\geq\delta\}\qquad(w\in X^{**},\ 
 $$
 
 For a biorthogonal system with continuous coordinates and $P_n=S_n$ we write
-$S_n^{**}$, $R_n^{**}$ and $D^{**}(w,\delta)$ accordingly.
+$S_n^{**}$, $R_n^{**}$, and $D^{**}(w,\delta)$ accordingly.
 :::
 
 :::{prf:lemma}
@@ -452,7 +452,7 @@ $R_n$.
 
 1. If $0<\varepsilon<1/2$ and $A\in\mathcal{K}_\varepsilon$ is infinite, then
    $A\subseteq D^{**}(w,1-2\varepsilon)$ for some $w\in X^{**}$ with $\|w\|\leq\varepsilon$.
-2. If $\varepsilon>0$, $w\in X^{**}$, $\|w\|\leq\varepsilon$ and $0<\delta<1$, then
+2. If $\varepsilon>0$, $w\in X^{**}$, $\|w\|\leq\varepsilon$, and $0<\delta<1$, then
    $D^{**}(w,1)\in\mathcal{K}_{\varepsilon/\delta}$.
 3. $\mathcal{E}$ is $\boldsymbol{\Sigma}^0_2$ if and only if there is $\varepsilon_0>0$ such that
    $D^{**}(w,1)\in\mathcal{E}$ for every $w\in X^{**}$ with $\|w\|\leq\varepsilon_0$.
@@ -594,7 +594,7 @@ vector of $X$; its error sets then contain prescribed finite cells.
 
 Let $(P_n)$ be a nested sequence of finite-rank projections on a Banach space $X$ that is
 eventually the identity on a dense subspace, with remainders $R_n$ and error ideal $\mathcal{E}$.
-Let $w\in X^{**}$, $M\geq0$ and $Q=\{n:\|R_n^{**}w\|\leq M\}$, and for $i,j\in\mathbb{N}$ let
+Let $w\in X^{**}$, $M\geq0$, and $Q=\{n:\|R_n^{**}w\|\leq M\}$, and for $i,j\in\mathbb{N}$ let
 $F_{i,j}\subseteq\mathbb{N}$ be nonempty finite sets and $p_{i,j},q_{i,j}\in Q$ numbers with
 $p_{i,j}<n<q_{i,j}$ for every $n\in F_{i,j}$ and $F_{i,j}\subseteq D^{**}(w,2^i(2M+2))$. If
 $a\subseteq\mathbb{N}\times\mathbb{N}$ has finite rows, then there is $y\in X$ with
@@ -610,7 +610,7 @@ $$
 z_i=P_{q_i}^{**}w-P_{p_i}^{**}w=R_{p_i}^{**}w-R_{q_i}^{**}w.
 $$
 
-By {prf:ref}`lem-nested-projections`, $z_i\in X$, $\|z_i\|\leq2M$ and
+By {prf:ref}`lem-nested-projections`, $z_i\in X$, $\|z_i\|\leq2M$, and
 $P_nz_i=P_{\min(n,q_i)}^{**}w-P_{\min(n,p_i)}^{**}w$. Hence $R_nz_i=z_i$ for $n<p_i$,
 $R_nz_i=R_n^{**}w-R_{q_i}^{**}w$ for $p_i\leq n<q_i$, and $R_nz_i=0$ for $n\geq q_i$. The series
 $y=\sum_{i\in I}2^{-i}z_i$ converges in $X$, and since $R_n$ is bounded,
@@ -622,7 +622,7 @@ e_n=\sum_{i\in I,\ n<p_i}2^{-i}z_i-\sum_{i\in I,\ p_i\leq n<q_i}2^{-i}R_{q_i}^{*
 \end{aligned}
 $$
 
-The two index sets in $e_n$ are disjoint, $\|z_i\|\leq2M$ and $\|R_{q_i}^{**}w\|\leq M$, so
+The two index sets in $e_n$ are disjoint, $\|z_i\|\leq2M$, and $\|R_{q_i}^{**}w\|\leq M$, so
 $\|e_n\|\leq2M\sum_i2^{-i}\leq2M$. If $n\in F_{i,j}$ with $j\in a_i$, then
 $p_i\leq p_{i,j}<n<q_{i,j}\leq q_i$, so $s_n\geq2^{-i}$, and $\|R_n^{**}w\|\geq2^i(2M+2)$. Therefore
 $\|R_ny\|\geq2(M+1)-2M=2$. Error sets belong to $\mathcal{E}$.
@@ -956,7 +956,7 @@ $\mathcal{C}$ complexity class $D(\boldsymbol{\Pi}^0_3)$.
 :::
 
 The proof uses neither non-tallness nor a proper $\boldsymbol{\Sigma}^0_2$ ideal containing the
-critical ideal. Properness, completeness and the dense subspace on which the remainders eventually
+critical ideal. Properness, completeness, and the dense subspace on which the remainders eventually
 vanish give the infinite set on which the bidual remainders of a vector are bounded
 ({prf:ref}`lem-proper-bidual-bounded`), and the nesting of the partial sums glues the finite-cell
 reductions ({prf:ref}`lem-window-gluing`).
@@ -1053,7 +1053,7 @@ $\mathcal{P}(\mathbb{N})$ onto $\mathcal{P}(H)$. Put $P_j=S_{h_j}$ and $T_j=I-P_
 it is eventually the identity on the dense subspace $\operatorname{span}\{a_n\}$. Its error sets
 are $D_T(x,\varepsilon)=\theta^{-1}(D(x,\varepsilon)\cap H)$. A set $B\subseteq H$ belongs to
 $\mathcal{C}$ if and only if $B\subseteq F\cup D(x_1,\varepsilon_1)\cup\dots\cup D(x_k,\varepsilon_k)$
-for a finite set $F$, vectors $x_i$ and numbers $\varepsilon_i>0$, and then
+for a finite set $F$, vectors $x_i$, and numbers $\varepsilon_i>0$, and then
 $B\subseteq(F\cap H)\cup\bigcup_i(D(x_i,\varepsilon_i)\cap H)$; so
 $\mathcal{E}(T)=\Theta^{-1}(\mathcal{C}\upharpoonright H)$, which is proper since $H\notin\mathcal{C}$.
 
@@ -1127,7 +1127,7 @@ $\varnothing$, and it is $\boldsymbol{\Sigma}^0_2$ ({prf:ref}`def-fin-ideals`), 
 ({prf:ref}`prop-analytic-closure`);
 so it is a Polish subgroup by {prf:ref}`thm-solecki-analytic-p-ideals`.
 
-The second example rests on a construction that is not carried out here. It gives a real Banach space $X$, vectors $b_k\in X$ and
+The second example rests on a construction that is not carried out here. It gives a real Banach space $X$, vectors $b_k\in X$, and
 continuous linear functionals $b_k^*$ on $X$, for $k\in\{0,1,2,\dots\}$, with $b_k^*(b_l)=\delta_{kl}$,
 such that the critical ideal $\mathcal{CR}(X,\widehat{b})$ on $\{0,1,2,\dots\}$ equals
 $\mathcal{Z}$. In this construction the unit vectors $e_k$ form a
@@ -1165,11 +1165,11 @@ is $\boldsymbol{\Pi}^0_3$ in $Y^{\mathbb{N}}$, with the product topology.
 :::{prf:proof}
 Write $\mathcal{J}=\bigcup_lF_l$ with closed sets $F_l\subseteq\mathcal{P}(\mathbb{N})$, and let $K_l$
 be the family of subsets of members of $F_l$; then $K_l\subseteq\mathcal{J}$, $K_l$ is closed under
-subsets and $\mathcal{J}=\bigcup_lK_l$. Each $K_l$ is closed: if $A_k\to A$ with $A_k\subseteq B_k\in F_l$,
+subsets, and $\mathcal{J}=\bigcup_lK_l$. Each $K_l$ is closed: if $A_k\to A$ with $A_k\subseteq B_k\in F_l$,
 by compactness of $\mathcal{P}(\mathbb{N})$ some subsequence of $(B_k)$ converges to some $B\in F_l$,
 and every $n\in A$ lies in $A_k$, hence in $B_k$, for all large $k$, so $n\in B$ and $A\subseteq B$.
 
-For $j\in\mathbb{N}$, $\varepsilon>0$ and $l$, the set $V=\{z\in Y^{\mathbb{N}}:\{n:d(z_n,z_j)>\varepsilon\}\in K_l\}$
+For $j\in\mathbb{N}$, $\varepsilon>0$, and $l$, the set $V=\{z\in Y^{\mathbb{N}}:\{n:d(z_n,z_j)>\varepsilon\}\in K_l\}$
 is closed. Indeed, let $z\notin V$. The set $B=\{n:d(z_n,z_j)>\varepsilon\}$ is the limit of the sets
 $B\cap[1,N]$, and the complement of $K_l$ is open, so some finite $E\subseteq B$ is not in $K_l$. The
 set of $z'$ with $d(z'_n,z'_j)>\varepsilon$ for every $n\in E$ is open, contains $z$, and is disjoint
@@ -1205,12 +1205,12 @@ H=\{(a_n^*(x))_{n\geq1}:x\in X\}
 $$
 
 is a Polish subgroup of the additive group $\mathbb{R}^{\mathbb{N}}$, with the product topology, and
-its complexity class is one of $\boldsymbol{\Sigma}^0_2$, $D(\boldsymbol{\Pi}^0_2)$ and
+its complexity class is one of $\boldsymbol{\Sigma}^0_2$, $D(\boldsymbol{\Pi}^0_2)$, and
 $\boldsymbol{\Pi}^0_3$. All three occur for Schauder bases: for the unit vector bases of $\ell^1$, of
 the space $bv_0$ of sequences $t\in\mathbb{R}^{\mathbb{N}}$ with $t_n\to0$ and
 $\|t\|_{\mathrm{var}}=\sum_n|t_n-t_{n+1}|<\infty$, normed by $\|\cdot\|_{\mathrm{var}}$, and of $c_0$,
-the coefficient subgroups are $\ell^1$, $bv_0$ and $c_0$, with complexity classes
-$\boldsymbol{\Sigma}^0_2$, $D(\boldsymbol{\Pi}^0_2)$ and $\boldsymbol{\Pi}^0_3$.
+the coefficient subgroups are $\ell^1$, $bv_0$, and $c_0$, with complexity classes
+$\boldsymbol{\Sigma}^0_2$, $D(\boldsymbol{\Pi}^0_2)$, and $\boldsymbol{\Pi}^0_3$.
 :::
 
 :::{prf:proof}
@@ -1263,7 +1263,7 @@ $\boldsymbol{\Sigma}^0_3$ ({prf:ref}`thm-wadge-complete`), so $c_0$ is not $\bol
 ({prf:ref}`prop-hierarchy-closure`), and its complexity class is $\boldsymbol{\Pi}^0_3$.
 
 For $bv_0$, the map sending $s\in\ell^1$ to $t$ with $t_n=\sum_{k\geq n}s_k$ is linear, has
-$t_n-t_{n+1}=s_n$, $t_n\to0$ and $\|t\|_{\mathrm{var}}=\|s\|_1$, and is onto $bv_0$, since for
+$t_n-t_{n+1}=s_n$, $t_n\to0$, and $\|t\|_{\mathrm{var}}=\|s\|_1$, and is onto $bv_0$, since for
 $t\in bv_0$ the sequence $s_n=t_n-t_{n+1}$ is in $\ell^1$ and $t_n=\sum_{k\geq n}s_k$ by telescoping, as
 $t_n\to0$. So $bv_0$, with $\|\cdot\|_{\mathrm{var}}$, is a Banach space isometric to $\ell^1$. The
 functionals $e_n^*(t)=t_n$ satisfy $|t_n|\leq\sum_{k\geq n}|t_k-t_{k+1}|\leq\|t\|_{\mathrm{var}}$, and
@@ -1293,13 +1293,13 @@ complexity class $D(\boldsymbol{\Pi}^0_2)$, which no critical ideal has
 % history
 
 Bases with respect to a filter grew out of statistical convergence, the convergence along the
-sets of density one. In 2000 Connor, Ganichev and Kadets described a sequence in $\ell^2$ whose
+sets of density one. In 2000 Connor, Ganichev, and Kadets described a sequence in $\ell^2$ whose
 expansions converge statistically although it is not a Schauder basis (Example 1 of
 {cite}`ConnorGanichevKadets2000`), and in 2001 Ganichev and Kadets defined bases with respect to
 an arbitrary filter {cite:p}`GanichevKadets2001`. Kadets asked whether the coordinate
 functionals of such a basis are always continuous. Kania and Swaczyna proved in 2021 that they
 are when the filter is projective, assuming that there is a supercompact cardinal
-{cite:p}`KaniaSwaczyna2021`. Two years later de Rancourt, Kania and Swaczyna removed this
+{cite:p}`KaniaSwaczyna2021`. Two years later de Rancourt, Kania, and Swaczyna removed this
 assumption for analytic filters (Theorem A of {cite}`DeRancourtKaniaSwaczyna2023`). They also
 showed that a basis with continuous coordinates with respect to any filter is a basis with
 respect to an analytic one (Theorem B of {cite}`DeRancourtKaniaSwaczyna2023`), and asked whether
@@ -1313,7 +1313,7 @@ them a critical ideal that is not $\boldsymbol{\Sigma}^0_2$ (Proposition 6.1 of
 {cite}`KwelaSwaczyna2025`), and realises every non-pathological analytic P-ideal as a critical
 ideal (Theorem 7.1 of {cite}`KwelaSwaczyna2025`). The case of the density-zero ideal is
 Corollary 7.2 of {cite}`KwelaSwaczyna2025`, which is used in
-{prf:ref}`cor-polishable-critical-spectrum`. Avilés, Rosendal, Taylor and Tradacete treated
+{prf:ref}`cor-polishable-critical-spectrum`. Avilés, Rosendal, Taylor, and Tradacete treated
 filter bases of real spaces: the smallest compatible filter is described in Lemma 3.1 of
 {cite}`AvilesRosendalTaylorTradacete2026`.
 
@@ -1340,6 +1340,6 @@ list of the complexity classes of the nonopen Polish subgroups of Polish groups 
 {cite}`LupiniCorrigendum2026`).
 
 The definition of an ideal Schauder basis, with unique coefficients, is that of de Rancourt,
-Kania and Swaczyna, who speak of filters. In the paper of Kwela and Swaczyna the functionals are
+Kania, and Swaczyna, who speak of filters. In the paper of Kwela and Swaczyna the functionals are
 part of the data and the basis is defined by the convergence of the partial sums alone; ideals
 there live on $\{0,1,2,\dots\}$ and may be the whole power set.

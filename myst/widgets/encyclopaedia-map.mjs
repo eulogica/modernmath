@@ -195,7 +195,7 @@ export default {
     const partName = i => esc(D.parts[i].title);
     const partNames = set => {
       const names = [...(set || [])].sort((x, y) => x - y).map(partName);
-      return names.length > 1 ? names.slice(0, -1).join(", ") + " and " + names[names.length - 1] : names.join("");
+      return names.length > 1 ? names.slice(0, -1).join(", ") + (names.length > 2 ? ", and " : " and ") + names[names.length - 1] : names.join("");
     };
     // Part p rests on part q when an entry of p uses a statement of an entry of q.
     const restsOn = new Map(), usedBy = new Map();

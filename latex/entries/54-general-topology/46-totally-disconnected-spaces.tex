@@ -118,7 +118,7 @@ For a locally compact Hausdorff space $X$ the following conditions are equivalen
 
 \begin{proof}
 \uses{prop:totally-separated-spaces, def:locally-compact-space, thm:compact-sets-hausdorff, prop:totally-disconnected-spaces, cor:clopen-neighbourhoods-components, prop:subspaces}
-Proposition~\ref{prop:totally-separated-spaces} shows that (a) implies (b) and that (b) implies (c). Let $X$ be totally disconnected, $x\in X$ and $U$ a
+Proposition~\ref{prop:totally-separated-spaces} shows that (a) implies (b) and that (b) implies (c). Let $X$ be totally disconnected, $x\in X$, and $U$ a
 neighbourhood of $x$. There is a compact neighbourhood $K$ of $x$ with $K\subseteq U$ (Definition~\ref{def:locally-compact-space}). Let $W$ be the interior of
 $K$ in $X$. The space $K$ is a compact Hausdorff space, and it is totally disconnected (Proposition~\ref{prop:totally-disconnected-spaces}), so $\{x\}$ is
 one of its components, and $W$ is an open subset of $K$ that contains it. So there is a clopen subset $D$ of $K$ with $x\in D\subseteq W$
@@ -126,7 +126,7 @@ one of its components, and $W$ is an open subset of $K$ that contains it. So the
 (Proposition~\ref{prop:subspaces}). So every neighbourhood of $x$ contains a clopen set that contains $x$, and $X$ is zero-dimensional.
 \end{proof}
 
-A compact Hausdorff space with these properties is also called a \emph{profinite space}, a \emph{Stone space} or a \emph{Boolean space}.
+A compact Hausdorff space with these properties is also called a \emph{profinite space}, a \emph{Stone space}, or a \emph{Boolean space}.
 
 \begin{proposition}[Totally disconnected sets of real numbers]\label{prop:totally-disconnected-line}
 \uses{def:totally-disconnected, def:zero-dimensional-space}
@@ -164,7 +164,7 @@ $S\cap(c,d)=S\cap[c,d]$ is clopen in $S$, and it contains $x$ and is contained i
   \cite[Problem~6.3.23]{Engelking1989}}
 Let $E$ be the set of the sequences $x=(x_n)_{n\in\mathbb{N}}$ of rational numbers with $\|x\|^2=\sum_nx_n^2<\infty$, a subspace of the Hilbert space $\ell^2$. The
 space $E$, called \emph{Erdős space}, is totally separated but not zero-dimensional; its dimension is $1$. If $x\neq y$, say
-$x_n<y_n$, there is an irrational number $t$ with $x_n<t<y_n$, and the set of the $z\in E$ with $z_n<t$ is clopen, contains $x$ and does not contain $y$. Suppose that
+$x_n<y_n$, there is an irrational number $t$ with $x_n<t<y_n$, and the set of the $z\in E$ with $z_n<t$ is clopen, contains $x$, and does not contain $y$. Suppose that
 $E$ is zero-dimensional. Then there is a clopen set $D$ with $0\in D$ and $\|x\|<1$ for every $x\in D$. We define rational numbers $a_0,a_1,\dots$ such that the
 sequence $a^{(n)}=(a_0,\dots,a_{n-1},0,0,\dots)$ belongs to $D$ for every $n$ and has a distance at most $1/(n+1)$ from some point of $E\setminus D$ for $n\ge1$. If
 $a^{(n)}$ is defined, let $k$ be the least natural number such that the sequence that is obtained from $a^{(n)}$ by changing the coordinate $n$ to $k/(n+2)$ does not
@@ -200,6 +200,6 @@ totally separated spaces totally disconnected. The text follows these three book
 
 % formalisation-note
 
-The names of the two notions, totally disconnected and totally separated, are those of Mathlib. The statements are formalised in Mathlib, in the files \texttt{Topology/Connected/TotallyDisconnected.lean}, by Kenny Lau, Patrick Massot and Yury
+The names of the two notions, totally disconnected and totally separated, are those of Mathlib. The statements are formalised in Mathlib, in the files \texttt{Topology/Connected/TotallyDisconnected.lean}, by Kenny Lau, Patrick Massot, and Yury
 Kudryashov, \texttt{Topology/Separation/Regular.lean} and \texttt{Topology/Separation/Connected.lean}, by Johannes Hölzl and Mario Carneiro,
-\texttt{Topology/Order/IntermediateValue.lean}, by Yury Kudryashov, Alistair Tucker and Wen Yang, and other files.
+\texttt{Topology/Order/IntermediateValue.lean}, by Yury Kudryashov, Alistair Tucker, and Wen Yang, and other files.

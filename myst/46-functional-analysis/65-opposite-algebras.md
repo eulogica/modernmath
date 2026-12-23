@@ -2,7 +2,7 @@
 # Opposite algebras
 
 The opposite of a C*-algebra is the same Banach space with the same involution and the product
-in the reverse order. Commutative C*-algebras, full matrix algebras and separable AF algebras
+in the reverse order. Commutative C*-algebras, full matrix algebras, and separable AF algebras
 are isomorphic to their opposites. There are separable simple C*-algebras that are not; those
 given here are not nuclear. Under Jensen's diamond principle, an additional axiom of set theory,
 there are nonseparable examples that are simple and nuclear, and hyperfinite factors of type
@@ -183,7 +183,7 @@ into $B(H_F)$, because $\delta_0\in H_F$. For $x\in\mathcal{M}_p$ let $c(x)=P_Fx
 then $c(W(v))=0$, because $v+w\notin V_F$ for $w\in V_F$; and $c(a)=\rho(a)$ for $a\in\mathcal{A}(F)$. Since
 $c$ is $\sigma$-weakly continuous and the range of $\rho$ is finite-dimensional, $c(x)$ is in the range of $\rho$
 for every $x\in\mathcal{M}_p$. The map $E_F=\rho^{-1}\circ c$ is a compression followed by a $*$-isomorphism,
-so it is normal, completely positive and of norm $1$, and it is the identity on $\mathcal{A}(F)$. Since
+so it is normal, completely positive, and of norm $1$, and it is the identity on $\mathcal{A}(F)$. Since
 $P_F$ commutes with $\mathcal{A}(F)$, we have $E_F(axb)=aE_F(x)b$. Finally
 $E_F(x)\delta_0=P_Fx\delta_0$, so $\tau(E_F(x))=\tau(x)$.
 
@@ -212,7 +212,7 @@ subalgebras that contain the unit, are isomorphic to full matrix algebras, and a
 :::{prf:proposition}
 :label: prop-ordered-commutation-cstar
 
-Let $p$ be an odd prime. The C*-algebra $\mathcal{A}_p$ is approximately matricial, simple and nuclear, has a
+Let $p$ be an odd prime. The C*-algebra $\mathcal{A}_p$ is approximately matricial, simple, and nuclear, has a
 unique tracial state, and has density character $\aleph_1$. If $(u'_\alpha)_{\alpha<\omega_1}$ is a family of
 unitaries of a unital C*-algebra $C\neq0$ that satisfies the relations {eq}`eq-ordered-relations`, then there
 is a unique unital $*$-homomorphism $\mathcal{A}_p\to C$ with $u_\alpha\mapsto u'_\alpha$, and it is injective.
@@ -319,7 +319,7 @@ In the situation of {prf:ref}`def-corrected-unitaries`, the following hold.
 :::{prf:proof}
 Write $Q(r)=\sum_{\alpha\in R}r(\alpha)$ for $r\in V_R$. Then $Q(t)=B(t,t)=0$. Since $R<P_i$, we have
 $B(s^{(i)},r)=-q(s)Q(r)$ for $r\in V_R$, so $B(s^{(i)}+q(s)t,r)=0$, and $T_i(s)$ commutes with $W(r)$. For $i<j$
-we have $B(s^{(i)},h^{(j)})=q(s)q(h)$, while $B(s^{(i)},t)=-q(s)Q(t)=0$, $B(t,h^{(j)})=Q(t)q(h)=0$ and
+we have $B(s^{(i)},h^{(j)})=q(s)q(h)$, while $B(s^{(i)},t)=-q(s)Q(t)=0$, $B(t,h^{(j)})=Q(t)q(h)=0$, and
 $B(t,t)=0$. So $B(s^{(i)}+q(s)t,h^{(j)}+q(h)t)=q(s)q(h)$, which proves (1).
 
 Every vector of $V_{R\cup P_i}$ is $r+s^{(i)}+q(s)t$ for unique $r\in V_R$ and $s\in G$, and
@@ -409,7 +409,7 @@ tail algebra of such a state only the degrees $k$ with $k^2\equiv0$ modulo the o
 :label: lem-delta-system
 
 Let $(S_\alpha)_{\alpha\in I}$ be a family of finite sets with an uncountable index set $I$. There are an
-uncountable set $I'\subseteq I$, a finite set $F$ and a number $n$ such that $S_\alpha$ has $n$ elements for
+uncountable set $I'\subseteq I$, a finite set $F$, and a number $n$ such that $S_\alpha$ has $n$ elements for
 every $\alpha\in I'$ and $S_\alpha\cap S_\beta=F$ for all distinct $\alpha,\beta\in I'$.
 :::
 
@@ -426,7 +426,7 @@ $F=\varnothing$.
 :::{prf:lemma}
 :label: lem-identical-templates
 
-Let $p$ be an odd prime, $(v_\alpha)_{\alpha<\omega_1}$ a family of contractions in $\mathcal{M}_p$ and
+Let $p$ be an odd prime, $(v_\alpha)_{\alpha<\omega_1}$ a family of contractions in $\mathcal{M}_p$, and
 $\varepsilon>0$. There are $\alpha_1<\alpha_2<\alpha_3<\omega_1$, sets $R,P_1,P_2,P_3$ as in
 {prf:ref}`def-corrected-unitaries`, and elements $(a_s)_{s\in G}$ of $D$ such that
 $x_i=\sum_sa_sT_i(s)$ is a contraction and $\|v_{\alpha_i}-x_i\|_2<\varepsilon$ for $i=1,2,3$.
@@ -435,7 +435,7 @@ $x_i=\sum_sa_sT_i(s)$ is a contraction and $\|v_{\alpha_i}-x_i\|_2<\varepsilon$ 
 :::{prf:proof}
 By (3) of {prf:ref}`prop-ordered-commutation-trace` there are finite sets $S_\alpha$ such that the
 contractions $y_\alpha=E_{S_\alpha}(v_\alpha)$ satisfy $\|v_\alpha-y_\alpha\|_2<\varepsilon/2$. By
-{prf:ref}`lem-delta-system` there are an uncountable $I\subseteq\omega_1$, a finite set $F$ and $m\geq0$ such
+{prf:ref}`lem-delta-system` there are an uncountable $I\subseteq\omega_1$, a finite set $F$, and $m\geq0$ such
 that the sets $P_\alpha=S_\alpha\setminus F$, $\alpha\in I$, have $m$ elements and are pairwise disjoint. Let
 $R=F$ if $F$ has an even number of elements, and otherwise let $R=F\cup\{\beta\}$, where $\beta$ is larger than
 every element of $F$. A countable subset of $\omega_1$ meets only countably many of the $P_\alpha$, and the
@@ -500,7 +500,7 @@ projection, and it is not $0$ because $\Phi(x)=\Phi(x)f$. The elements $v_\alpha
 $f\mathcal{M}_pf$, and applying $\Phi$ to the relations {eq}`eq-ordered-relations` gives
 $v_\beta v_\alpha=\zeta v_\alpha v_\beta$ for $\alpha<\beta$, which is {eq}`eq-reversed-relations`. This
 contradicts {prf:ref}`thm-no-reversed-family`. A nonzero $*$-antihomomorphism $\mathcal{M}_p\to\mathcal{M}_p$ is
-not $0$ at $1$, so its restriction to $\mathcal{A}_p$ is not $0$. Simplicity, nuclearity and the type are in
+not $0$ at $1$, so its restriction to $\mathcal{A}_p$ is not $0$. Simplicity, nuclearity, and the type are in
 {prf:ref}`prop-ordered-commutation-cstar` and {prf:ref}`prop-ordered-commutation-factor`.
 :::
 
@@ -558,7 +558,7 @@ system.
 :::
 
 :::{prf:proof}
-By (3), (4) and (5) of {prf:ref}`ex-self-opposite` these algebras are isomorphic to their opposites.
+By (3), (4), and (5) of {prf:ref}`ex-self-opposite` these algebras are isomorphic to their opposites.
 :::
 
 For odd $l$ the generalised Clifford algebra of the ordered set $\mathbb{R}$ with a primitive
@@ -614,7 +614,7 @@ the first simple separable example, by taking a separable subalgebra of a factor
 2013 (Proposition 5.5 and Theorem 5.6 of {cite}`PhillipsViola2013`), and asked whether a simple
 separable nuclear C*-algebra can fail to be isomorphic to its opposite (Question 8.3 of
 {cite}`PhillipsViola2013`). The nuclear algebras with an action of the circle in
-{prf:ref}`thm-separable-not-self-opposite` are of Dadarlat, Hirshberg and Phillips (Lemma 1.1
+{prf:ref}`thm-separable-not-self-opposite` are of Dadarlat, Hirshberg, and Phillips (Lemma 1.1
 and Theorem 3.1 of {cite}`DadarlatHirshbergPhillips2018`). Buss and Sims showed in 2021 that the
 C*-algebras of groupoids are isomorphic to their opposites, and described the opposites of the
 algebras of Fell bundles (Theorems 2.1 and 3.1, and Remark 3.2 of {cite}`BussSims2021`).
@@ -632,13 +632,13 @@ algebras was proved by Farah and Katsura in 2010 {cite:p}`FarahKatsura2010`, in 
 question of Dixmier {cite:p}`Dixmier1967`; for separable algebras this cannot happen, by a
 theorem of Glimm {cite:p}`Glimm1960`. Farah and Manhal studied in 2021 the algebras of canonical
 commutation relations, with their traces and conditional expectations (Definition 2.1,
-Proposition 2.4, Lemma 3.3 and Proposition 3.6 of {cite}`FarahManhal2021`), and suggested that a
+Proposition 2.4, Lemma 3.3, and Proposition 3.6 of {cite}`FarahManhal2021`), and suggested that a
 simple nuclear example without additional axioms may be found among them (pp. 2150094-1 and
 2150094-21 of {cite}`FarahManhal2021`). The same relations occur without a norm in the
 generalised Clifford algebras of Bezushchak and Oliynyk (p. 2050180-5 and Theorem 5(1) of
 {cite}`BezushchakOliynyk2020a`), who proved the statement on the ordered set $\mathbb{R}$
 (Theorem 3 of {cite}`BezushchakOliynyk2020b`), and as parafermions in papers of Jaffe and
-Janssens (Definition 3.10 of {cite}`JaffeJanssens2017`) and of Bu, Jaffe, Liu and Wu (Section 2,
+Janssens (Definition 3.10 of {cite}`JaffeJanssens2017`) and of Bu, Jaffe, Liu, and Wu (Section 2,
 and Section 4.2, Proposition 8 of {cite}`BuJaffeLiuWu2020`).
 
 The examples without additional axioms are due to Lupini. They come from a preprint of 2026,

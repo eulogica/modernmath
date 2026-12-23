@@ -85,7 +85,7 @@ the following are equivalent:
 1. the graph $\{(x,\varphi(x)):x\in G\}$ is a subgroup with a Polish cover of
    $G\oplus H$;
 1. there are an abelian group with a Polish cover $L$, a bijective liftable
-   homomorphism $\sigma\colon L\to G$ and a liftable homomorphism
+   homomorphism $\sigma\colon L\to G$, and a liftable homomorphism
    $\psi\colon L\to H$ with $\varphi=\psi\circ\sigma^{-1}$;
 1. the graph of $\varphi$ is an analytic subgroup of $G\oplus H$;
 1. $\varphi$ has a Baire measurable lift.
@@ -100,7 +100,7 @@ $\varphi$ being continuously definable.
 The category $\mathbf{M}$ of abelian groups with a Polish cover and
 Borel-definable homomorphisms is abelian. The inclusion functor
 $\mathbf{PAb}\to\mathbf{M}$, $\hat G\mapsto\hat G/\{0\}$, is fully faithful,
-exact and countably continuous, and it extends to an equivalence of
+exact, and countably continuous, and it extends to an equivalence of
 categories $\mathrm{LH}(\mathbf{PAb})\to\mathbf{M}$. The kernel of a morphism
 $\varphi\colon X\to Y$ of $\mathbf{M}$ is the inclusion of $\ker(\varphi)$ and
 its cokernel is the quotient map $Y\to Y/\varphi(X)$. The epimorphisms of $\mathbf{M}$
@@ -145,9 +145,9 @@ countable limits and its inclusion in $\mathbf{PAb}$ preserves them, then this
 category has countable limits and its inclusion in $\mathbf{M}$ preserves them. In
 particular this describes the left hearts of the categories of non-Archimedean,
 of locally compact, of finite-dimensional locally compact, of totally
-disconnected locally compact and of compactly generated abelian Polish groups,
+disconnected locally compact, and of compactly generated abelian Polish groups,
 of abelian real Lie groups, and of the locally compact abelian Polish groups
-that are topological torsion groups, topological $p$-groups or of finite ranks, and, since the pro-Lie abelian Polish
+that are topological torsion groups, topological $p$-groups, or of finite ranks, and, since the pro-Lie abelian Polish
 groups form a thick subcategory
 ({prf:ref}`thm-thick-subcategories-pab`), the left heart of the category of
 pro-Lie abelian Polish groups,
@@ -177,7 +177,7 @@ morphisms arise by formally inverting certain morphisms, as Lupini recalls (Sect
 {cite}`Lupini2024Heart`).
 
 Groups with a Polish cover and their Borel-definable homomorphisms were introduced by Bergfalk,
-Lupini and Panagiotopoulos {cite:p}`BergfalkLupiniPanagiotopoulos2024a`. They showed there that
+Lupini, and Panagiotopoulos {cite:p}`BergfalkLupiniPanagiotopoulos2024a`. They showed there that
 Ext of countable abelian groups and the first derived functor of the limit take values in them,
 and in a second paper {cite:p}`BergfalkLupiniPanagiotopoulos2024b` the same for Čech cohomology.
 
@@ -193,9 +193,9 @@ Polish unless $E_1$ embeds in its coset equivalence relation. This gives one hal
 equivalence relation of a Polish group.
 
 The text follows Lupini {cite:p}`Lupini2024Heart`, and for the definitions and the continuous
-lifts in {prf:ref}`thm-borel-definable-graph` also Bergfalk, Lupini and Panagiotopoulos
+lifts in {prf:ref}`thm-borel-definable-graph` also Bergfalk, Lupini, and Panagiotopoulos
 {cite:p}`BergfalkLupiniPanagiotopoulos2024a`. In both papers Polish subgroups are called
 Polishable. That the pro-Lie abelian Polish groups form a thick subcategory, and that their left
-heart has enough projectives and homological dimension $1$, was proved by Casarosa, Codenotti
+heart has enough projectives and homological dimension $1$, was proved by Casarosa, Codenotti,
 and Lupini {cite:p}`CasarosaCodenottiLupini2026`. The subgroups of
 {prf:ref}`rem-solecki-subfunctors` were defined by Solecki {cite:p}`Solecki1999`.

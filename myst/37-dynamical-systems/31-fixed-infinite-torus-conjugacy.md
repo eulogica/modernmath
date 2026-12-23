@@ -397,7 +397,7 @@ For each $j$, the compact sets $O_{j,k}=\{pu:p_j=k\}$, as $k$ varies, are pairwi
 Choose a continuous $a:[1,\tau_1]\to[0,\infty]$, finite for $r>1$, with $a(1)=\infty$ and tending to infinity as $r\downarrow1$. Make $a$ increase sufficiently slowly that whenever $a(r)>j$ for $j\ge0$, all of $1,\ldots,m_j$ are active whenever $r>1$. Impose the same condition for $a(r)=j>0$ with $m_{j-1}$. Shrinking thresholds and interpolating again suffices. We may choose $a=0$ near $\tau_1$.
 At $(x,z)$ set $s=\min(b(x),a(r(z)))$. For $j<s<j+1$ use the chart $G=g_{j,k_j(x),k_{j+1}(x)}(s-j)$, omitting $k_0$. At an integer $s=j$ use $g_{j,k_j(x)}$, with the identity at $0$. The endpoint convention makes this continuous for bounded $s$. Finitely many labels are involved near each such point. At transitions where $s=0$ the common endpoint suffices even where the first label is undefined.
 
-On a shell $r=r(z)>1$, apply $G$ or $G^{-1}$ to the normalised coordinates $z_i/(rc_i)$ for its finite active head, multiply the resulting coordinates by $rc_i$ and leave every other coordinate unchanged. Denote the resulting operations by $\Gamma_x$ and $\Gamma_x^{-1}$. They preserve the radius exactly. If some untouched coordinate attains the defining maximum for $r$, it continues to do so. Otherwise the normalised head belongs to the boundary of its finite cube, which $G$ and $G^{-1}$ preserve. This also covers a critical $r=\tau_i$, since that potentially identified coordinate is always untouched. Thus the formulas for $\Gamma$ and its inverse are genuinely inverse on each shell. At $r=1$, if $b(x)<\infty$, set $\Gamma_x=eGe^{-1}$ on $E$ and similarly for the inverse. For such $x$, $\Gamma_x$ is a homeomorphism of $V$; its dependence and that of its inverse are continuous near $(x,z)$. Indeed $s=b(x)$ for radii sufficiently close to $1$ locally in $x$, and only finitely many signed coordinates then enter. At $x\in O$ both shell operations remain continuous at every $z\notin E$: near such a point the radial depth imposes a finite cap, and all required horizontal labels are locally constant.
+On a shell $r=r(z)>1$, apply $G$ or $G^{-1}$ to the normalised coordinates $z_i/(rc_i)$ for its finite active head, multiply the resulting coordinates by $rc_i$, and leave every other coordinate unchanged. Denote the resulting operations by $\Gamma_x$ and $\Gamma_x^{-1}$. They preserve the radius exactly. If some untouched coordinate attains the defining maximum for $r$, it continues to do so. Otherwise the normalised head belongs to the boundary of its finite cube, which $G$ and $G^{-1}$ preserve. This also covers a critical $r=\tau_i$, since that potentially identified coordinate is always untouched. Thus the formulas for $\Gamma$ and its inverse are genuinely inverse on each shell. At $r=1$, if $b(x)<\infty$, set $\Gamma_x=eGe^{-1}$ on $E$ and similarly for the inverse. For such $x$, $\Gamma_x$ is a homeomorphism of $V$; its dependence and that of its inverse are continuous near $(x,z)$. Indeed $s=b(x)$ for radii sufficiently close to $1$ locally in $x$, and only finitely many signed coordinates then enter. At $x\in O$ both shell operations remain continuous at every $z\notin E$: near such a point the radial depth imposes a finite cap, and all required horizontal labels are locally constant.
 
 *The one-site map and its relative approximation.*
 Choose continuous $\eta:M\to[0,1]$, depending only on $d(x,O)$, with zero locus $O$, equal to $1$ off a neighbourhood of $O$. Define
@@ -510,7 +510,7 @@ which gives the converse.
 It follows from the compact quotient property that a conjugacy
 induces a homeomorphism of $B$ commuting with $R$ and preserving
 $\bigcup_i D_i$ in both directions. The image of $(u,0,0)$ is
-$R^i(pu,0,c)$ for some $p\in P$, $c\in L$ and $i\in\mathbb Z$. The induced map
+$R^i(pu,0,c)$ for some $p\in P$, $c\in L$, and $i\in\mathbb Z$. The induced map
 and $R^iA_{p,c}$ agree on the dense $R$-orbit of $(u,0,0)$, hence
 everywhere. Compose the conjugacy with $T^{-i}$ on the target.
 Its base map is now $A_{p,c}$, which preserves each $D_j$. Forgetting
@@ -705,8 +705,8 @@ expected. Li and Peng proved that conjugacy of all minimal systems on compact me
 cannot be classified by countable structures, and they record a conjecture of Sabok, that this
 relation has the universal degree of Polish group actions (Section 1 of
 {cite}`daiBorelComplexityConjugacy2026`). The conjecture concerns systems whose phase spaces
-vary. A preprint of Dai, Deng, Shi, Wu and Yang of December 2026 proves it, by means of
-equal-measure partitions, Hall's theorem and finite permutations (Theorem 1.1 and Lemma 3.6 of
+vary. A preprint of Dai, Deng, Shi, Wu, and Yang of December 2026 proves it, by means of
+equal-measure partitions, Hall's theorem, and finite permutations (Theorem 1.1 and Lemma 3.6 of
 {cite}`daiBorelComplexityConjugacy2026`).
 
 The question for a fixed space is due to Vejnar, who had proved with Bruin that conjugacy of all

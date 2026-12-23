@@ -11,7 +11,7 @@ uniformly non-square spaces give a common weakening of both.
 :label: def-uniformly-convex
 
 A Banach space $X$ is *uniformly convex* if for every $\varepsilon>0$ there
-is $\delta>0$ such that $\|x\|\leq1$, $\|y\|\leq1$ and $\|x-y\|>\varepsilon$ imply
+is $\delta>0$ such that $\|x\|\leq1$, $\|y\|\leq1$, and $\|x-y\|>\varepsilon$ imply
 $\|(x+y)/2\|<1-\delta$. Uniform convexity is a property of
 the norm, not of the isomorphism class.
 :::
@@ -36,7 +36,7 @@ Every uniformly convex Banach space is reflexive.
 :::
 
 :::{prf:proof}
-Let $\xi\in X^{**}$ with $\|\xi\|=1$, let $\varepsilon>0$ and let $\delta$ be as
+Let $\xi\in X^{**}$ with $\|\xi\|=1$, let $\varepsilon>0$, and let $\delta$ be as
 in {prf:ref}`def-uniformly-convex`. Choose $f\in X^*$ with $\|f\|=1$ and
 $\xi(f)>1-\delta/2$, and let $V=\{\eta:|(\eta-\xi)(f)|<\delta/2\}$, a weak\*
 neighbourhood of $\xi$. By {prf:ref}`thm-goldstine` there is $x\in B_X$ with

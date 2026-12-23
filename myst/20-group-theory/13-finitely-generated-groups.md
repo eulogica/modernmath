@@ -3,7 +3,7 @@
 
 The finitely generated groups with underlying set $\mathbb{N}$ form a standard Borel space, on
 which isomorphism is an essentially countable Borel equivalence relation. It is as complicated
-as such a relation can be. The coarser relations of commensurability, virtual isomorphism and
+as such a relation can be. The coarser relations of commensurability, virtual isomorphism, and
 quasi-isometry, which geometric group theory uses to compare finitely generated groups, are
 placed here in the same hierarchy of Borel reducibility. The results on quasi-isometry are
 proved in [](#sec-qo-main-results) to [](#sec-qk-vi-reduction).
@@ -107,9 +107,9 @@ groups continuous maps reduce $E_\infty$ to isomorphism and to quasi-isometry at
 and $E_1$ to quasi-isometry ({prf:ref}`thm-qo-continuous`). Hence isomorphism is
 strictly Borel reducible to quasi-isometry, and quasi-isometry
 is not Borel reducible to the orbit equivalence relation of a Borel action of a Polish
-group ({prf:ref}`thm-qo-main`). The groups, spaces and theorems
+group ({prf:ref}`thm-qo-main`). The groups, spaces, and theorems
 of geometric group theory on which the proofs rest are those of the entries on trees,
-small cancellation, quasi-isometries and hyperbolic groups of this area
+small cancellation, quasi-isometries, and hyperbolic groups of this area
 ([](#sec-about-group-theory)), and these subsections fix their own
 conventions in [](#sec-qo-background).
 
@@ -447,7 +447,7 @@ $$
  \qquad \beta\alpha\simeq_{\mathrm{proper}}\iota.
 $$
 
-All enlargement bounds depend only on $r$, the fixed triangulations and the properness controls. No raw metric neighbourhood is being assumed to be a subcomplex.
+All enlargement bounds depend only on $r$, the fixed triangulations, and the properness controls. No raw metric neighbourhood is being assumed to be a subcomplex.
 
 Cohomology with compact supports is contravariant for proper maps and invariant under proper homotopy. Since the locally finite complex $B_s$ is one-dimensional, $H_c^2(B_s;\mathbb Z)=0$, and
 
@@ -827,7 +827,7 @@ where $\eta:P\to T$ is the epimorphism sending $a$ to $s$, $b$ to $u_0$, and $t_
 :::{prf:lemma}
 :label: lem-qo-normal-code
 
-With the notation of [](#sec-qo-background), [](#sec-qo-fixed) and [](#sec-qo-E1), the map $x\mapsto K_x$ is continuous, and each $K_x$ is a nontrivial infinitely generated normal subgroup of infinite index in $P$. Let $m$ denote the number of rows in which $x$ and $y$ differ, with $m=\infty$ if there are infinitely many. Then
+With the notation of [](#sec-qo-background), [](#sec-qo-fixed), and [](#sec-qo-E1), the map $x\mapsto K_x$ is continuous, and each $K_x$ is a nontrivial infinitely generated normal subgroup of infinite index in $P$. Let $m$ denote the number of rows in which $x$ and $y$ differ, with $m=\infty$ if there are infinitely many. Then
 
 $$
  [K_x:K_x\cap K_y]=[K_y:K_x\cap K_y]
@@ -871,7 +871,7 @@ This proves {eq}`eq-qo-common-overgroup`.
 :::{prf:lemma}
 :label: lem-qo-normal-reflection
 
-With the notation of [](#sec-qo-background), [](#sec-qo-fixed) and [](#sec-qo-E1), the $\Gamma$ cosets of each $K_x$ satisfy {eq}`eq-qo-antichain`. If $q\in Q$ and $qK_xq^{-1}$ is commensurable with $K_y$, then $x\mathrel E_1y$.
+With the notation of [](#sec-qo-background), [](#sec-qo-fixed), and [](#sec-qo-E1), the $\Gamma$ cosets of each $K_x$ satisfy {eq}`eq-qo-antichain`. If $q\in Q$ and $qK_xq^{-1}$ is commensurable with $K_y$, then $x\mathrel E_1y$.
 :::
 
 :::{prf:proof}
@@ -1038,7 +1038,7 @@ We use the space $\mathcal G=\bigsqcup_{d\ge1}\mathcal G_d$ of marked groups of
 group occurs in each $\mathcal G_d$, and every finite group occurs in some $\mathcal G_d$ and in
 every higher component by padding its marking. A Borel map defined on each $\mathcal G_d$ is
 Borel on $\mathcal G$, and a map that is continuous on each $\mathcal G_d$ is continuous on
-$\mathcal G$. Isomorphism, virtual isomorphism and quasi-isometry compare the underlying groups.
+$\mathcal G$. Isomorphism, virtual isomorphism, and quasi-isometry compare the underlying groups.
 The space of {prf:ref}`def-fg-groups-space` consists of infinite finitely generated groups with
 universe $\mathbb N$; to obtain a marking, choose the first generating tuple in a fixed
 enumeration of finite tuples and take its relation kernel. Conversely, enumerate the elements of
@@ -1100,7 +1100,7 @@ A vertex map that sends adjacent vertices within distance $\rho$ of one another 
 :::{prf:lemma}
 :label: lem-qk-nonseparation
 
-With the notation of [](#sec-qk-coarse) and [](#sec-qk-nonseparation), let $Y$ be an admissible manifold homeomorphic to $\mathbb R^n$, with $n\ge3$, and let $Z$ be an admissible space of dimension at most $n-2$. Suppose $S\subseteq Y$ is coarsely equivalent to a subset of $Z$ with control data $c$. For every $r\ge0$ there is $R\ge r$, depending only on $r$, $c$, $Y$ and $Z$, such that $Y\setminus N_R(S)$ lies in a single path component of $Y\setminus N_r(S)$; this component contains points arbitrarily far from $S$. Moreover, there is no coarse embedding of $Y$ into an admissible space of dimension less than $n$.
+With the notation of [](#sec-qk-coarse) and [](#sec-qk-nonseparation), let $Y$ be an admissible manifold homeomorphic to $\mathbb R^n$, with $n\ge3$, and let $Z$ be an admissible space of dimension at most $n-2$. Suppose $S\subseteq Y$ is coarsely equivalent to a subset of $Z$ with control data $c$. For every $r\ge0$ there is $R\ge r$, depending only on $r$, $c$, $Y$, and $Z$, such that $Y\setminus N_R(S)$ lies in a single path component of $Y\setminus N_r(S)$; this component contains points arbitrarily far from $S$. Moreover, there is no coarse embedding of $Y$ into an admissible space of dimension less than $n$.
 :::
 
 :::{prf:proof}
@@ -1140,7 +1140,7 @@ Fix $s\in S$ and $\eta>0$. There are paths of length less than $r+\eta$ from $s$
 :::{prf:theorem} Confinement
 :label: thm-qk-confinement
 
-With the notation of [](#sec-qk-coarse)–[](#sec-qk-trees-of-spaces), let $X$ be a tree of spaces, and suppose that every midpoint fibre, with its induced metric, is coarsely equivalent to a subset of one of finitely many admissible spaces $Z_1,\ldots,Z_k$, with control data independent of the fibre. Let $Y$ be an admissible manifold homeomorphic to $\mathbb R^n$ with $n\ge3$ and $n\ge\max_j\dim Z_j+2$. For all $\lambda,\epsilon$ there is $D$, depending only on $\lambda,\epsilon$, $Y$, the spaces $Z_j$ and the control data, such that every $(\lambda,\epsilon)$ quasi-isometric embedding $F\colon Y\to X$ satisfies $F(Y)\subseteq N_D(X_v)$ for a vertex $v$ of $T$. The vertex $v$ is unique: $F(Y)$ is not contained in a finite neighbourhood of $X_w$ for any $w\ne v$.
+With the notation of [](#sec-qk-coarse)–[](#sec-qk-trees-of-spaces), let $X$ be a tree of spaces, and suppose that every midpoint fibre, with its induced metric, is coarsely equivalent to a subset of one of finitely many admissible spaces $Z_1,\ldots,Z_k$, with control data independent of the fibre. Let $Y$ be an admissible manifold homeomorphic to $\mathbb R^n$ with $n\ge3$ and $n\ge\max_j\dim Z_j+2$. For all $\lambda,\epsilon$ there is $D$, depending only on $\lambda,\epsilon$, $Y$, the spaces $Z_j$, and the control data, such that every $(\lambda,\epsilon)$ quasi-isometric embedding $F\colon Y\to X$ satisfies $F(Y)\subseteq N_D(X_v)$ for a vertex $v$ of $T$. The vertex $v$ is unique: $F(Y)$ is not contained in a finite neighbourhood of $X_w$ for any $w\ne v$.
 :::
 
 :::{prf:proof}
@@ -1162,7 +1162,7 @@ If an image point projects to $v$ or to the segment from $v$ to the midpoint of 
 (sec-qk-patterns)=
 ### Pattern rigidity
 
-Let $\Gamma_0<\operatorname{Isom}(\mathbb H^3)$ be a torsion-free uniform lattice, $c\in\Gamma_0$ a nontrivial element, $\ell$ its axis and $C=\operatorname{Stab}_{\Gamma_0}(\ell)$, which is infinite cyclic. The *pattern* of $\ell$ is $\mathcal J=\{g\ell:g\in\Gamma_0\}$, and $Q=\operatorname{Isom}(\mathbb H^3,\mathcal J)$ is its setwise stabiliser. Fix $o\in\ell$ and identify $\Gamma_0$ with the orbit $\Gamma_0o$; by the Švarc–Milnor lemma this is a quasi-isometry for any word metric.
+Let $\Gamma_0<\operatorname{Isom}(\mathbb H^3)$ be a torsion-free uniform lattice, $c\in\Gamma_0$ a nontrivial element, $\ell$ its axis, and $C=\operatorname{Stab}_{\Gamma_0}(\ell)$, which is infinite cyclic. The *pattern* of $\ell$ is $\mathcal J=\{g\ell:g\in\Gamma_0\}$, and $Q=\operatorname{Isom}(\mathbb H^3,\mathcal J)$ is its setwise stabiliser. Fix $o\in\ell$ and identify $\Gamma_0$ with the orbit $\Gamma_0o$; by the Švarc–Milnor lemma this is a quasi-isometry for any word metric.
 
 :::{prf:lemma}
 :label: lem-qk-pattern-group
@@ -1290,7 +1290,7 @@ This is a subgroup, as the graph of a homomorphism. It is normal in $V$, since c
 :::{prf:proposition}
 :label: prop-qk-period-cosets
 
-With the notation of [](#sec-qk-presentation) and [](#sec-qk-periods), if $\sup_i|x_i-y_i|<\infty$, there is a bi-Lipschitz bijection $B\colon V\to V$ such that $B(vM_x)=B(v)M_y$ for every $v\in V$ and $B(v(c^k,w))=B(v)(c^k,w)$ for all $v\in V$, $c\in\ker\pi$, $k\in\mathbb Z$ and $w\in\mathbb Z^5$. In particular $B$ maps each left coset of $\langle c\rangle\times\mathbb Z^5$, for $c\in\ker\pi$, onto itself.
+With the notation of [](#sec-qk-presentation) and [](#sec-qk-periods), if $\sup_i|x_i-y_i|<\infty$, there is a bi-Lipschitz bijection $B\colon V\to V$ such that $B(vM_x)=B(v)M_y$ for every $v\in V$ and $B(v(c^k,w))=B(v)(c^k,w)$ for all $v\in V$, $c\in\ker\pi$, $k\in\mathbb Z$, and $w\in\mathbb Z^5$. In particular $B$ maps each left coset of $\langle c\rangle\times\mathbb Z^5$, for $c\in\ker\pi$, onto itself.
 :::
 
 :::{prf:proof}
@@ -1359,12 +1359,12 @@ The fundamental group of a closed hyperbolic three-manifold is large by {prf:ref
 The group $Q$ is a cocompact lattice, hence hyperbolic, and acts acylindrically on its Cayley graph. We claim that $\ker\pi$ is a suitable subgroup of $Q$ in the sense of {prf:ref}`def-suitable-subgroup`. It is non-elementary. If it normalised a finite subgroup $K\le Q$, a finite-index subgroup of $\ker\pi$ would centralise $K$; that subgroup still has the whole sphere as limit set, so its attracting fixed points are dense and are fixed by every element of $K$, forcing $K=1$. By {prf:ref}`thm-hull-suitable` there are two noncommensurable loxodromic elements $h\in\ker\pi$ with maximal elementary subgroup $E_Q(h)=\langle h\rangle$. At most one of them is commensurable with $c_1$ in $Q$. Choose $c_2$ among them with no nonzero power conjugate in $Q$ to a power of $c_1$. This gives (1), and $\operatorname{Stab}_\Gamma(\ell_2)=E_Q(c_2)\cap\Gamma=C_2$. If $q\in Q$ preserves $\Gamma\ell_2$, then $q\ell_2=\gamma\ell_2$ for some $\gamma\in\Gamma$, and $\gamma^{-1}q$ preserves the endpoint pair of $c_2$, so $\gamma^{-1}q\in E_Q(c_2)=C_2\le\Gamma$. This proves (3).
 :::
 
-From now on we fix these data. We choose a finite symmetric generating set of $\Gamma$ containing $c_1^{\pm1},c_2^{\pm1}$, and we fix the presentation of [](#sec-qk-characters) in $F=F(a,b)$, the subgroup $\widetilde N=\pi^{-1}(N)$ and the subgroups $M_x\le V=\Gamma\times\mathbb Z^5$ of {eq}`eq-qk-period-subgroup`.
+From now on we fix these data. We choose a finite symmetric generating set of $\Gamma$ containing $c_1^{\pm1},c_2^{\pm1}$, and we fix the presentation of [](#sec-qk-characters) in $F=F(a,b)$, the subgroup $\widetilde N=\pi^{-1}(N)$, and the subgroups $M_x\le V=\Gamma\times\mathbb Z^5$ of {eq}`eq-qk-period-subgroup`.
 
 (sec-qk-groups-jx)=
 ### The groups $J_x$
 
-Put $A_1=C_1\times\mathbb Z^5$, $A_2=C_2\times\mathbb Z^5$ and $A_3=A_3^x=M_x$, all subgroups of $V$. Let $t_1=20$, $t_2=40$, $t_3=60$, and $D_j=\mathbb Z^{t_j}$. The group $J_x$ is the fundamental group of the star of groups with central vertex group $V$, three peripheral vertex groups $P_j=A_j\times D_j$, and edge groups $A_j$, included in $V$ as given and in $P_j$ as the first factor:
+Put $A_1=C_1\times\mathbb Z^5$, $A_2=C_2\times\mathbb Z^5$, and $A_3=A_3^x=M_x$, all subgroups of $V$. Let $t_1=20$, $t_2=40$, $t_3=60$, and $D_j=\mathbb Z^{t_j}$. The group $J_x$ is the fundamental group of the star of groups with central vertex group $V$, three peripheral vertex groups $P_j=A_j\times D_j$, and edge groups $A_j$, included in $V$ as given and in $P_j$ as the first factor:
 
 $$
  J_x=V*_{A_1}(A_1\times D_1)*_{A_2}(A_2\times D_2)*_{A_3}(A_3\times D_3).
@@ -1399,7 +1399,7 @@ Let $B$ be the bijection of {prf:ref}`prop-qk-period-cosets`. It maps every left
 (sec-qk-univ-model)=
 ### A tree-of-spaces model
 
-Let $T_x$ be the Bass–Serre tree of the star of groups. Its vertices are the left cosets of $V$ and of the $P_j$, and its edges the left cosets of the $A_j$. Build a graph $X_x$ as follows. At a vertex $gV$ place a copy of the Cayley graph of $V$ with vertices labelled by the elements of $gV$. At $gP_j$ with $j=1,2$ place the standard Cayley graph of $P_j\cong\mathbb Z^{6+t_j}$, generated by $c_j$, the basis of $\mathbb Z^5$ and the basis of $D_j$, with labels in $gP_j$. At $gP_3$ place the disjoint union of the lattice graphs $ghD_3$, $h\in M_x$, each a copy of the standard Cayley graph of $\mathbb Z^{60}$; these disjoint flats together form one vertex subset. For each edge $uA_j$ join the two copies of every element of $uA_j$ in the adjacent charts by a bridge of length one. The map to $T_x$ that collapses charts and sends bridges to edges makes $X_x$ a tree of spaces.
+Let $T_x$ be the Bass–Serre tree of the star of groups. Its vertices are the left cosets of $V$ and of the $P_j$, and its edges the left cosets of the $A_j$. Build a graph $X_x$ as follows. At a vertex $gV$ place a copy of the Cayley graph of $V$ with vertices labelled by the elements of $gV$. At $gP_j$ with $j=1,2$ place the standard Cayley graph of $P_j\cong\mathbb Z^{6+t_j}$, generated by $c_j$, the basis of $\mathbb Z^5$, and the basis of $D_j$, with labels in $gP_j$. At $gP_3$ place the disjoint union of the lattice graphs $ghD_3$, $h\in M_x$, each a copy of the standard Cayley graph of $\mathbb Z^{60}$; these disjoint flats together form one vertex subset. For each edge $uA_j$ join the two copies of every element of $uA_j$ in the adjacent charts by a bridge of length one. The map to $T_x$ that collapses charts and sends bridges to edges makes $X_x$ a tree of spaces.
 
 :::{prf:lemma}
 :label: lem-qk-univ-model
@@ -1407,7 +1407,7 @@ Let $T_x$ be the Bass–Serre tree of the star of groups. Its vertices are the l
 With the notation of [](#sec-qk-groups-jx) and [](#sec-qk-univ-model), uniformly in $x$:
 
 1. $X_x$ is a connected graph of bounded valence on whose vertices $J_x$ acts freely with finitely many orbits, and labels define a quasi-isometry $X_x\to J_x$ with constants independent of $x$.
-2. Central charts are isometrically embedded. The charts of $P_1,P_2$ and each flat $ghD_3$ are bi-Lipschitz embedded, with constants independent of $x$, and so are quasi-isometric to $\mathbb R^{26}$, $\mathbb R^{46}$ and $\mathbb R^{60}$, respectively. Two flats in the same $P_3$-vertex subset have finite Hausdorff distance.
+2. Central charts are isometrically embedded. The charts of $P_1,P_2$ and each flat $ghD_3$ are bi-Lipschitz embedded, with constants independent of $x$, and so are quasi-isometric to $\mathbb R^{26}$, $\mathbb R^{46}$, and $\mathbb R^{60}$, respectively. Two flats in the same $P_3$-vertex subset have finite Hausdorff distance.
 3. Each midpoint fibre over an edge of type $A_j$ is coarsely equivalent, with control data independent of $x$ and of the edge, to a subset of $\mathbb R^6$ if $j=1,2$ and of $\mathbb H^3\times\mathbb R$ if $j=3$.
 :::
 
@@ -1422,7 +1422,7 @@ With the notation of [](#sec-qk-groups-jx) and [](#sec-qk-univ-model), uniformly
 (sec-qk-recognition)=
 ### Recognition of the vertex spaces
 
-The admissible model spaces of the vertex charts are $\mathbb H^3\times\mathbb R^5$ for central charts, and $\mathbb R^{26}$, $\mathbb R^{46}$, $\mathbb R^{60}$ for $P_1$-charts, $P_2$-charts and flats in $P_3$-vertices. Their dimensions are $8,26,46,60$, while the midpoint fibres are modelled on spaces of dimension $6$ and $4$; so {prf:ref}`thm-qk-confinement` applies to all of them in $X_y$ for every $y$, with constants independent of $y$.
+The admissible model spaces of the vertex charts are $\mathbb H^3\times\mathbb R^5$ for central charts, and $\mathbb R^{26}$, $\mathbb R^{46}$, $\mathbb R^{60}$ for $P_1$-charts, $P_2$-charts, and flats in $P_3$-vertices. Their dimensions are $8,26,46,60$, while the midpoint fibres are modelled on spaces of dimension $6$ and $4$; so {prf:ref}`thm-qk-confinement` applies to all of them in $X_y$ for every $y$, with constants independent of $y$.
 
 :::{prf:proposition}
 :label: prop-qk-univ-matching
@@ -1431,7 +1431,7 @@ With the notation of [](#sec-qk-groups-jx) and [](#sec-qk-univ-model), let $f\co
 :::
 
 :::{prf:proof}
-Consider first a $P_3$-vertex subset $W$. By {prf:ref}`lem-qk-univ-model`(2) and {prf:ref}`thm-qk-confinement`, each flat in $W$ is mapped within a uniform distance of a unique vertex subset of $X_y$. That vertex subset cannot be central, of type $P_1$ or of type $P_2$, since otherwise $\mathbb R^{60}$ would coarsely embed into an admissible space of dimension $8$, $26$ or $46$, contradicting {prf:ref}`lem-qk-nonseparation`. All flats of $W$ have finite mutual Hausdorff distances, so uniqueness in {prf:ref}`thm-qk-confinement` assigns them the same target $W'$, and the uniform bound gives $f(W)\subseteq N_{R_1}(W')$ for a constant $R_1$. The same holds for $\bar f$. A $P_3$-vertex subset is not contained in a finite neighbourhood of a different vertex subset, since by {prf:ref}`lem-qk-cut` one of its flats would then lie near a midpoint fibre, contrary to {prf:ref}`lem-qk-nonseparation`. Comparing $\bar ff$ and $f\bar f$ with the identity shows that the two assignments of $P_3$-vertex subsets are inverse bijections with uniform Hausdorff bounds.
+Consider first a $P_3$-vertex subset $W$. By {prf:ref}`lem-qk-univ-model`(2) and {prf:ref}`thm-qk-confinement`, each flat in $W$ is mapped within a uniform distance of a unique vertex subset of $X_y$. That vertex subset cannot be central, of type $P_1$, or of type $P_2$, since otherwise $\mathbb R^{60}$ would coarsely embed into an admissible space of dimension $8$, $26$, or $46$, contradicting {prf:ref}`lem-qk-nonseparation`. All flats of $W$ have finite mutual Hausdorff distances, so uniqueness in {prf:ref}`thm-qk-confinement` assigns them the same target $W'$, and the uniform bound gives $f(W)\subseteq N_{R_1}(W')$ for a constant $R_1$. The same holds for $\bar f$. A $P_3$-vertex subset is not contained in a finite neighbourhood of a different vertex subset, since by {prf:ref}`lem-qk-cut` one of its flats would then lie near a midpoint fibre, contrary to {prf:ref}`lem-qk-nonseparation`. Comparing $\bar ff$ and $f\bar f$ with the identity shows that the two assignments of $P_3$-vertex subsets are inverse bijections with uniform Hausdorff bounds.
 
 Next let $U$ be a vertex subset of one of the other three types. By {prf:ref}`thm-qk-confinement`, $f(U)$ lies uniformly near a unique vertex subset $U'$. If $U'$ were of type $P_3$, then $U\subseteq N_{R_2}(\bar f(U'))$ for a constant $R_2$ and $\bar f(U')$ lies near a $P_3$-vertex subset of $X_x$, which is different from $U$; by {prf:ref}`lem-qk-cut`, $U$ would lie near a midpoint fibre, which is impossible. Arguing as before, the assignments are inverse bijections with uniform Hausdorff bounds, and restrictions to matched vertex subsets are quasi-isometries of the induced metrics. A quasi-isometry between charts of different types would give a coarse embedding of an admissible manifold into one of smaller dimension, so the types are preserved.
 :::
@@ -1449,7 +1449,7 @@ $$
 :::{prf:proof}
 Pass to the models and let $V_0$ be the central chart at the identity of $X_x$. Let $g_0V$ be the central chart matched with it by {prf:ref}`prop-qk-univ-matching`. Identifying $g_0V$ with $V$ by left translation and projecting to the chart, we obtain a quasi-isometry $f\colon V\to V$.
 
-*Step 1: peripheral cosets.* Let $aA_j\subseteq V$ be a left coset. Its points are at distance one from the adjacent peripheral vertex subset, so their images are uniformly close both to $g_0V$ and to the matched peripheral vertex subset $W'$, which has the same type. Let $e$ be the edge of $T_y$ on the geodesic from $g_0V$ to $W'$ that is incident to $W'$; its endpoint sets are copies of a coset $uA_j^y$. By {prf:ref}`lem-qk-cut`, $f(aA_j)$ lies uniformly close to the copy of $uA_j^y$. The normalised retraction $w\mapsto R_y(g_0^{-1}w)$ is $1$-Lipschitz, fixes the coordinates of $g_0V$ and maps the labels of that copy onto the coset $R_y(g_0^{-1}u)A_j^y$ of $V$. Hence $f(aA_j)$ lies within a uniform distance of a left coset of $A_j^y$ in $V$; the coset depends on $a$, the bound does not. For $j=3$ and $a=1$ this proves the assertion about $M_x$.
+*Step 1: peripheral cosets.* Let $aA_j\subseteq V$ be a left coset. Its points are at distance one from the adjacent peripheral vertex subset, so their images are uniformly close both to $g_0V$ and to the matched peripheral vertex subset $W'$, which has the same type. Let $e$ be the edge of $T_y$ on the geodesic from $g_0V$ to $W'$ that is incident to $W'$; its endpoint sets are copies of a coset $uA_j^y$. By {prf:ref}`lem-qk-cut`, $f(aA_j)$ lies uniformly close to the copy of $uA_j^y$. The normalised retraction $w\mapsto R_y(g_0^{-1}w)$ is $1$-Lipschitz, fixes the coordinates of $g_0V$, and maps the labels of that copy onto the coset $R_y(g_0^{-1}u)A_j^y$ of $V$. Hence $f(aA_j)$ lies within a uniform distance of a left coset of $A_j^y$ in $V$; the coset depends on $a$, the bound does not. For $j=3$ and $a=1$ this proves the assertion about $M_x$.
 
 *Step 2: the horizontal coordinate.* For $g\in\Gamma$, the fibre $\{g\}\times\mathbb Z^5$ lies in $gA_1\cap gA_2$, so by Step 1 the horizontal coordinates of its image lie within a uniform distance $R_0$ of a coset $h_1C_1$ and of a coset $h_2C_2$. We claim that $N_{R_0}(h_1C_1)\cap N_{R_0}(h_2C_2)$ has diameter bounded independently of $h_1,h_2$. Translating a point of the intersection to the identity leaves finitely many possibilities for the pair of cosets, so it suffices to show that each intersection is bounded. If one were unbounded, there would be infinitely many pairs $(m,n)$ with $h_1c_1^m$ and $h_2c_2^n$ within $2R_0$ of each other; two of these pairs would give the same element $(h_1c_1^m)^{-1}h_2c_2^n$, and then $c_1^{m'-m}=\gamma c_2^{n'-n}\gamma^{-1}$ with $\gamma=h_1^{-1}h_2$ and $m'\ne m$, contradicting {prf:ref}`lem-qk-lattice`(1). Consequently, with $f_0(g)=\operatorname{pr}_\Gamma f(g,0)$,
 
@@ -1627,7 +1627,7 @@ The realisation below must accommodate proper coarse inclusions among conjugates
 (sec-qk-vi-fixed)=
 ### The fixed geometric data
 
-The notation $\Gamma$, $\pi$, $C$ and $Q$ in this and the following subsections is independent of [](#sec-qk-universal). By the virtual fibring theorem, there exists a closed orientable hyperbolic three-manifold fibring over the circle. Let $\Gamma$ be its fundamental group and $\pi\colon\Gamma\to\mathbb Z$ its fibration homomorphism. Choose $c\in\Gamma$ with $\pi(c)=1$ and put $C=\langle c\rangle$. Generate $\Gamma$ by $c^{\pm1}$ and a finite symmetric generating set of the surface group $\ker\pi$. Then $\pi$ is $1$-Lipschitz and $|c^n|_\Gamma=|n|$ for every $n\in\mathbb Z$. In particular, $c$ is not a proper power. The stabiliser of its axis $\ell$ in the torsion-free lattice $\Gamma$ is cyclic, so it is $C$. Let $\mathcal J=\{g\ell:g\in\Gamma\}$ and $Q=\operatorname{Isom}(\mathbb H^3,\mathcal J)$. {prf:ref}`lem-qk-pattern-group` gives that $Q$ is discrete and $[Q:\Gamma]<\infty$.
+The notation $\Gamma$, $\pi$, $C$, and $Q$ in this and the following subsections is independent of [](#sec-qk-universal). By the virtual fibring theorem, there exists a closed orientable hyperbolic three-manifold fibring over the circle. Let $\Gamma$ be its fundamental group and $\pi\colon\Gamma\to\mathbb Z$ its fibration homomorphism. Choose $c\in\Gamma$ with $\pi(c)=1$ and put $C=\langle c\rangle$. Generate $\Gamma$ by $c^{\pm1}$ and a finite symmetric generating set of the surface group $\ker\pi$. Then $\pi$ is $1$-Lipschitz and $|c^n|_\Gamma=|n|$ for every $n\in\mathbb Z$. In particular, $c$ is not a proper power. The stabiliser of its axis $\ell$ in the torsion-free lattice $\Gamma$ is cyclic, so it is $C$. Let $\mathcal J=\{g\ell:g\in\Gamma\}$ and $Q=\operatorname{Isom}(\mathbb H^3,\mathcal J)$. {prf:ref}`lem-qk-pattern-group` gives that $Q$ is discrete and $[Q:\Gamma]<\infty$.
 
 :::{prf:lemma}
 :label: lem-qk-vi-malnormal
@@ -1779,7 +1779,7 @@ $$
  W_H=R_d\rtimes V,\qquad R_d=*_{q\in V/H}(K_m)_q\cong*_{j=1}^{2d}\mathbb Z^m ,
 $$ (eq-qk-semidirect)
 
-where $V$ permutes the factors by left translation on $V/H$: the copy of $k\in K_m$ in the factor $q=uH$ corresponds to $uku^{-1}$, which is independent of the representative because $H$ centralises $K_m$. Give each nontrivial $v\in V$ a generator of weight $|v|_G$ and the standard generators of the distinguished copy of $K_m$ weight one. In coordinates $(f,u)\in R_d\times V$ this weighted metric is bi-Lipschitz to $d_{R_d}(f,f')+|u^{-1}u'|_G$: right multiplication by an element of $V$ changes only the $V$-coordinate, right multiplication by a generator of $K_m$ changes $f$ by one standard generator in the factor $uH$, and conversely a standard generator in factor $q$ can be applied at coordinate $u$ by the word $r_{u^{-1}q}kr_{u^{-1}q}^{-1}$ for fixed coset representatives $r_q$. Let $b\colon R_d\to K_m$ be the bijection of {prf:ref}`lem-qk-freeproducts`. Then $(f,u)\mapsto(b(f),u)$ is a bi-Lipschitz bijection $W_H\to W_V=V\times K_m$ for the weighted metrics, which maps each left $V$-coset onto a left $V$-coset, fixes the distinguished coset pointwise and commutes with right multiplication by $V$.
+where $V$ permutes the factors by left translation on $V/H$: the copy of $k\in K_m$ in the factor $q=uH$ corresponds to $uku^{-1}$, which is independent of the representative because $H$ centralises $K_m$. Give each nontrivial $v\in V$ a generator of weight $|v|_G$ and the standard generators of the distinguished copy of $K_m$ weight one. In coordinates $(f,u)\in R_d\times V$ this weighted metric is bi-Lipschitz to $d_{R_d}(f,f')+|u^{-1}u'|_G$: right multiplication by an element of $V$ changes only the $V$-coordinate, right multiplication by a generator of $K_m$ changes $f$ by one standard generator in the factor $uH$, and conversely a standard generator in factor $q$ can be applied at coordinate $u$ by the word $r_{u^{-1}q}kr_{u^{-1}q}^{-1}$ for fixed coset representatives $r_q$. Let $b\colon R_d\to K_m$ be the bijection of {prf:ref}`lem-qk-freeproducts`. Then $(f,u)\mapsto(b(f),u)$ is a bi-Lipschitz bijection $W_H\to W_V=V\times K_m$ for the weighted metrics, which maps each left $V$-coset onto a left $V$-coset, fixes the distinguished coset pointwise, and commutes with right multiplication by $V$.
 
 Use Bass–Serre models of $G*_VW_H$ and $G*_VW_V$ whose points are the group elements of the charts, with generator steps of the prescribed weights and bridge steps of length one. Glue the maps just constructed to identity maps on $G$-charts, recursively from a root chart: at each nonroot chart choose the incoming coset as the distinguished $V$-coset, and on the next $G$-chart use the left translation determined by the matched incoming bridge points. Right $V$-equivariance ensures agreement along each attaching coset, so this defines a global bi-Lipschitz bijection with uniform constants. At every vertex the chart map bijects the incident $V$-cosets and matches the incoming coset. The inverse chart maps therefore give the inverse recursion and cover the entire target model. Finally, these weighted models are quasi-isometric to the groups: a weighted step of length $|v|_G$ is replaced by two bridges and a path of length $|v|_G$ in the adjacent $G$-chart, while the finite generators have bounded weighted length. Since $G*_VW_V=J_m^G(V)$, the proof is complete.
 :::
@@ -1803,7 +1803,7 @@ With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), uniformly o
 
    so each flat $\{h\}\times Z_i$ is isometric to $\mathbb Z^m$, and two flats in one $W_i$-chart have finite Hausdorff distance.
 3. Every midpoint fibre, with its induced metric, quasi-isometrically embeds into the Cayley tree $T_*$ of $P$ with uniform constants.
-4. There is a $1$-Lipschitz function $\chi\colon X_m(H)\to\mathbb R$, constant on every endpoint set of an $H$-edge and changing by one at each step along every endpoint line of a $C$-edge, such that for each such endpoint set $E$, each such endpoint line $\ell_C$ and each $r\ge0$,
+4. There is a $1$-Lipschitz function $\chi\colon X_m(H)\to\mathbb R$, constant on every endpoint set of an $H$-edge and changing by one at each step along every endpoint line of a $C$-edge, such that for each such endpoint set $E$, each such endpoint line $\ell_C$, and each $r\ge0$,
 
    $$
     \operatorname{diam}\bigl(N_r(E)\cap N_r(\ell_C)\bigr)\le6r+2 .
@@ -1811,15 +1811,15 @@ With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), uniformly o
 :::
 
 :::{prf:proof}
-(1) is proved as {prf:ref}`lem-qk-univ-model`(1). (2) The homomorphism $\rho_\Gamma\colon J_m(H)\to\Gamma$ that fixes $\Gamma$, projects $B$ to its first coordinate and kills $Z_1,Z_2$, and the analogous homomorphism to $B$ that uses $\pi$ on $\Gamma$, are $1$-Lipschitz on labels and give the isometric embeddings. In {eq}`eq-qk-W-metric`, $\rho_\Gamma$ bounds the first summand by the number of edges with labels in $L$, projection to $Z_i$ bounds the second by the number of $Z_i$-edges, and the upper bound uses two bridges and a path in the adjacent $\Gamma$-chart. (3) A midpoint fibre is within distance one half of its endpoint set in a $\Gamma$-chart. For an $H$-edge this set lies in a translate of $P$, which is quasiconvex in $\Gamma$, so its induced metric admits a quasi-isometric embedding into $T_*$; for a $C$-edge it is an isometric copy of $\mathbb Z$, which embeds isometrically in $T_*$. (4) The homomorphism $J_m(H)\to\mathbb Z$ given by $\pi$ on $\Gamma$, the first coordinate on $B$ and zero on $Z_1,Z_2$ is well defined because $H\le P\le\ker\pi$; extend it affinely over chart edges and constantly over bridges. It is constant on $H$-endpoint sets and changes by one along $C$-lines, which are isometric integer lines by $|c^n|_\Gamma=|n|$. If $E$ has height $k$ and $u,v\in N_r(E)\cap N_r(\ell_C)$, choose points $a,b\in\ell_C$ at distance less than $r+\eta$ from $u,v$, respectively, and points of $E$ within the same bound. Then $\chi(a)$ and $\chi(b)$ lie in $[k-2(r+\eta),k+2(r+\eta)]$. Along $\ell_C$ the height measures distance, so $d(u,v)\le6(r+\eta)$. Letting $\eta$ decrease to zero gives {eq}`eq-qk-height-intersection`.
+(1) is proved as {prf:ref}`lem-qk-univ-model`(1). (2) The homomorphism $\rho_\Gamma\colon J_m(H)\to\Gamma$ that fixes $\Gamma$, projects $B$ to its first coordinate, and kills $Z_1,Z_2$, and the analogous homomorphism to $B$ that uses $\pi$ on $\Gamma$, are $1$-Lipschitz on labels and give the isometric embeddings. In {eq}`eq-qk-W-metric`, $\rho_\Gamma$ bounds the first summand by the number of edges with labels in $L$, projection to $Z_i$ bounds the second by the number of $Z_i$-edges, and the upper bound uses two bridges and a path in the adjacent $\Gamma$-chart. (3) A midpoint fibre is within distance one half of its endpoint set in a $\Gamma$-chart. For an $H$-edge this set lies in a translate of $P$, which is quasiconvex in $\Gamma$, so its induced metric admits a quasi-isometric embedding into $T_*$; for a $C$-edge it is an isometric copy of $\mathbb Z$, which embeds isometrically in $T_*$. (4) The homomorphism $J_m(H)\to\mathbb Z$ given by $\pi$ on $\Gamma$, the first coordinate on $B$, and zero on $Z_1,Z_2$ is well defined because $H\le P\le\ker\pi$; extend it affinely over chart edges and constantly over bridges. It is constant on $H$-endpoint sets and changes by one along $C$-lines, which are isometric integer lines by $|c^n|_\Gamma=|n|$. If $E$ has height $k$ and $u,v\in N_r(E)\cap N_r(\ell_C)$, choose points $a,b\in\ell_C$ at distance less than $r+\eta$ from $u,v$, respectively, and points of $E$ within the same bound. Then $\chi(a)$ and $\chi(b)$ lie in $[k-2(r+\eta),k+2(r+\eta)]$. Along $\ell_C$ the height measures distance, so $d(u,v)\le6(r+\eta)$. Letting $\eta$ decrease to zero gives {eq}`eq-qk-height-intersection`.
 :::
 
-All midpoint fibres are modelled on the tree $T_*$, of dimension one, and the vertex charts on $\mathbb H^3$, $\mathbb R^3$ and $\mathbb R^m$. {prf:ref}`thm-qk-confinement` therefore applies to all of them, with constants independent of $H$.
+All midpoint fibres are modelled on the tree $T_*$, of dimension one, and the vertex charts on $\mathbb H^3$, $\mathbb R^3$, and $\mathbb R^m$. {prf:ref}`thm-qk-confinement` therefore applies to all of them, with constants independent of $H$.
 
 :::{prf:proposition}
 :label: prop-qk-vi-vertices
 
-With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), a quasi-isometry $f\colon X_m(H)\to X_m(K)$ induces a bijection of vertex subsets that preserves the types $\Gamma$, $B$ and $W$ (not necessarily the index $i$ of $W_i$) and moves each vertex subset within a uniform Hausdorff distance of its image.
+With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), a quasi-isometry $f\colon X_m(H)\to X_m(K)$ induces a bijection of vertex subsets that preserves the types $\Gamma$, $B$, and $W$ (not necessarily the index $i$ of $W_i$) and moves each vertex subset within a uniform Hausdorff distance of its image.
 :::
 
 :::{prf:proof}
@@ -1918,17 +1918,17 @@ isomorphism class
 
 % history
 
-Dougherty, Jackson and Kechris showed in 1994 that the shift of the free group $F_2$ gives a
+Dougherty, Jackson, and Kechris showed in 1994 that the shift of the free group $F_2$ gives a
 universal countable Borel equivalence relation (Proposition 1.8 of {cite}`DJK1994`). Thomas and
 Veličković proved in 1999 that isomorphism of finitely generated groups is equally complicated,
 as Hjorth and Kechris had conjectured, and that the same holds for conjugacy of subgroups of
 $F_2$ (Theorem 7, p. 371 of {cite}`ThomasVelickovic1999`). Stuck and Zimmer had shown that this
 conjugacy relation is not smooth {cite:p}`StuckZimmer1994`. Gao found a shorter proof, by the
 code described in [](#sec-qo-shift) (Lemma 2, pp. 654–656 of {cite}`Gao2000`), and Andretta,
-Camerlo and Hjorth extended the result to all countable groups that contain $F_2$
+Camerlo, and Hjorth extended the result to all countable groups that contain $F_2$
 {cite:p}`AndrettaCamerloHjorth2001`. The further examples of {prf:ref}`rem-fg-other-universal`
 are listed by Kechris {cite:p}`Kechris2024`: the one on $2$-generated groups is due to Hjorth,
-the one on fields to Thomas and Veličković, and the one on trees to Jackson, Kechris and Louveau
+the one on fields to Thomas and Veličković, and the one on trees to Jackson, Kechris, and Louveau
 {cite:p}`JacksonKechrisLouveau2002`. Williams proved the universality of embeddability in 2014
 {cite:p}`Williams2014`, in answer to a question of Louveau and Rosendal, who had studied such
 quasi-orders in {cite}`LouveauRosendal2005`.
@@ -1951,7 +1951,7 @@ and Louveau, who also characterised the hypersmooth relations as those reducible
 Thomas conjectured in 2003 that isomorphism is strictly Borel reducible to quasi-isometry, and
 asked whether virtual isomorphism is too (Conjecture 1.6 and Question 1.7 of
 {cite}`Thomas2003BLMS`). In 2008 Thomas proved that the three relations are $K_\sigma$ (Theorems
-3.1, 3.2 and 6.4 of {cite}`Thomas2008`) and that virtual isomorphism is not universal among the
+3.1, 3.2, and 6.4 of {cite}`Thomas2008`) and that virtual isomorphism is not universal among the
 $K_\sigma$ equivalence relations (Theorem 6.11 of {cite}`Thomas2008`), and conjectured that
 quasi-isometry is Conjecture 1.9 of {cite}`Thomas2008`. The paper rests on the universal
 $K_\sigma$ relation of Rosendal {cite:p}`Rosendal2005`, with the coordinate sets shifted by one
@@ -1973,7 +1973,7 @@ followed in the rest of the entry. A second proof of the theorem on selection (S
 Sections 7 and 8 of the preprint, on the Borel degree of virtual isomorphism and its relation to
 the summable ideal, are not used here.
 
-The proofs draw on geometric group theory. {prf:ref}`lem-qo-MSW` is a lemma of Mosher, Sageev
+The proofs draw on geometric group theory. {prf:ref}`lem-qo-MSW` is a lemma of Mosher, Sageev,
 and Whyte (Lemma 3.8 of {cite}`MosherSageevWhyte2011`). Its statement contains all three
 assertions, while the printed proof concentrates on the bound for components; the general case
 uses the coarse Alexander duality of Kapovich and Kleiner (Theorem 7.5, p. 318 of
@@ -1990,7 +1990,7 @@ predecessor in their gluing argument for groups with infinitely many ends (Lemma
 Kapovich proved that every nonelementary subgroup of a torsion-free hyperbolic group contains a
 free subgroup of rank two that is malnormal and quasiconvex in the whole group (Theorem 7.7 in
 arXiv v1 of {cite}`Kapovich1999`). The variant in {prf:ref}`lem-qo-free-subgroup` and
-{prf:ref}`lem-qk-vi-malnormal` is proved by a construction of Dahmani, Guirardel and Osin
+{prf:ref}`lem-qk-vi-malnormal` is proved by a construction of Dahmani, Guirardel, and Osin
 {cite:p}`DahmaniGuirardelOsin2017`, applied to elements supplied by a theorem of Hull
 {cite:p}`Hull2016`.
 
@@ -2000,7 +2000,7 @@ The codes have their own sources. The coding of eventual equality by central quo
 of Lemma 6.9, pp. 304–305 of {cite}`Thomas2008`. Asphericity in
 {prf:ref}`lem-qk-relation-module` is taken from Gruber {cite:p}`Gruber2015`; the classical
 argument with diagrams is due to Ol'shanskii {cite:p}`Olshanskii1991`, and the relation between
-asphericity of presentations and of their complexes is explained by Chiswell, Collins and
+asphericity of presentations and of their complexes is explained by Chiswell, Collins, and
 Huebschmann (Propositions 1.3 and 1.5, pp. 6–7 of {cite}`ChiswellCollinsHuebschmann1981`).
 Greendlinger's lemma is used as in the book of Lyndon and Schupp {cite:p}`LyndonSchupp2001`.
 {prf:ref}`lem-qk-lattice` rests on a theorem of Agol {cite:p}`Agol2013`, the code of

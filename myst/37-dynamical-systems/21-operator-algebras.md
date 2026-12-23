@@ -572,7 +572,7 @@ $$
 $$
 
 Consequently $a^*\theta_n(y)a\to y$ in norm for every $y\in\mathcal{E}$. The
-algebra $\mathcal{E}$ is separable, unital and nuclear.
+algebra $\mathcal{E}$ is separable, unital, and nuclear.
 :::
 
 :::{prf:proof}
@@ -1326,7 +1326,7 @@ for unit vectors $\xi,\eta$.
 :label: prop-cu-approx-alignment
 
 Let $A$ be simple, separable, unital, infinite
-dimensional and nuclear. Given finite $F\subset A$ and $\varepsilon>0$,
+dimensional, and nuclear. Given finite $F\subset A$ and $\varepsilon>0$,
 there are finite $E\subset A$ and $\delta>0$ with the following property. If
 pure states $\omega,\nu$ satisfy $\left|\omega(a)-\nu(a)\right|<\delta$ for $a\in E$, then for every finite $K\subset A$ and $t>0$ there is a unitary
 path $(u_s)_{0\leq s\leq1}$, starting at $1$, such that
@@ -1534,7 +1534,7 @@ Scaling handles finite sets outside the unit ball.
 :label: prop-cu-completion
 
 Let $A$ be simple, separable, unital, infinite
-dimensional and nuclear, let $\varphi$ be a pure state, and put $G=\mathrm{Aut}(A)$ and $H=H_\varphi=\mathrm{Aut}(A,\varphi)$. The orbit map
+dimensional, and nuclear, let $\varphi$ be a pure state, and put $G=\mathrm{Aut}(A)$ and $H=H_\varphi=\mathrm{Aut}(A,\varphi)$. The orbit map
 
 $$
 G/H\longrightarrow P(A),\qquad gH\longmapsto\varphi\circ g^{-1}
@@ -1621,7 +1621,7 @@ form one orbit.
 :label: thm-lupini-cuntz
 
 Let $\mathcal{O}_2$ be the Cuntz algebra, $\mathcal{K}$ the algebra of
-compact operators and $D=\mathcal{O}_2\otimes\mathcal{K}$, with minimal
+compact operators, and $D=\mathcal{O}_2\otimes\mathcal{K}$, with minimal
 unitisation $D^+$.
 
 1. The group $U_1(D)=\{u\in U(D^+) : u-1\in D\}$, with the norm topology,
@@ -1759,7 +1759,7 @@ above.
 (sec-cu-kirchberg)=
 ## Stable UCT Kirchberg automorphism groups
 
-A Kirchberg algebra is nonzero, separable, nuclear, simple and purely
+A Kirchberg algebra is nonzero, separable, nuclear, simple, and purely
 infinite. Here $B$ is stable and satisfies the universal coefficient theorem
 (UCT). Write $\underline K(B)$ for total $K$-theory: the ordinary graded
 groups, the groups with finite coefficients, and the coefficient and
@@ -2061,7 +2061,7 @@ as a translation flow. For $d=1$ this is $\mathbb{Z}_p^\times$.
 ## Minimal flows and whirly amenable kernels
 
 This subsection and the seven that follow prove {prf:ref}`thm-st-kk`,
-{prf:ref}`thm-st-nuclear-norm`, {prf:ref}`thm-st-geometric` and {prf:ref}`thm-st-stable-stabilizer`.
+{prf:ref}`thm-st-nuclear-norm`, {prf:ref}`thm-st-geometric`, and {prf:ref}`thm-st-stable-stabilizer`.
 
 All compact spaces are nonempty and Hausdorff. A $G$-flow is a compact space with a jointly continuous $G$-action. It is minimal
 if every orbit is dense. Every flow contains a minimal subflow, by
@@ -2080,7 +2080,7 @@ amenability.
 
 We use the following *dense-image principle*. If a continuous
 homomorphism $f:H\to G$ has dense image, then amenability, extreme
-amenability and whirliness pass from $H$ to $G$. Indeed, restrict
+amenability, and whirliness pass from $H$ to $G$. Indeed, restrict
 any compact $G$-flow to $H$. By continuity and density, every
 $H$-fixed point is $G$-fixed, and every $H$-invariant regular
 probability is $G$-invariant. These observations prove the first two
@@ -3183,7 +3183,7 @@ the multiplier algebra of $A$.
 
 1. The group $N_A$ is extremely amenable, and the map
    $\mathrm{Aut}(A)\to KL(A,A)^\times$ to the group of invertible elements of
-   $KL(A,A)$ is continuous, open and surjective, with kernel $N_A$. Hence
+   $KL(A,A)$ is continuous, open, and surjective, with kernel $N_A$. Hence
    $M(\mathrm{Aut}(A))$ is $M(KL(A,A)^\times)$ with $\mathrm{Aut}(A)$ acting
    through this map, and the two groups have the same Bohr compactification.
    No UCT assumption is needed.
@@ -3784,7 +3784,7 @@ induced homeomorphism of $X$. For finite $I$ this is the regular flow of
 $\operatorname{Sym}(I)$. For $I=\mathbb{N}$ and for the Cantor set it is $\operatorname{LO}(\mathbb{N})$ and
 $\Phi(X)$, by {prf:ref}`thm-glasner-weiss` and {prf:ref}`thm-gw-cantor`.
 The Bohr compactifications are computed in {prf:ref}`cor-st-geometric-bohr`, and
-amenability, unique ergodicity and nonamenability in
+amenability, unique ergodicity, and nonamenability in
 {prf:ref}`cor-st-geometric-amenability`. {prf:ref}`lem-st-unitization` and the paragraph
 following it give the statements after unitisation. The final assertions, for
 nonzero simple stable $C$, are {prf:ref}`cor-st-direct-sum-bohr-general`.
@@ -3970,7 +3970,7 @@ We use the following form of stable uniqueness.
 :::{prf:theorem} Stable uniqueness theorem
 :label: thm-st-de
 
-Let $E$ be separable, unital and residually finite dimensional, and
+Let $E$ be separable, unital, and residually finite dimensional, and
 let $D$ be unital. Choose separating finite-dimensional unital
 representations $\pi_k$ of $E$, each repeated infinitely often,
 and put $\gamma_n=\bigoplus_{k\leq n}\pi_k:E\to M_{r_n}(\mathbb C)$.
@@ -5010,7 +5010,7 @@ For $A=\mathcal{O}_2$ the group $Q^0_A$ is trivial, and
 $3\leq n\leq\infty$, and for every purely infinite strongly self-absorbing
 C*-algebra $A$: then $\mathrm{Aut}(A)=N^0_A$ and
 $M(\mathrm{Aut}(A))\cong S(A)$. For separable stable AF algebras $B$, the map
-$\mathrm{Aut}(B)\to\mathrm{Aut}(K_0(B),K_0(B)^+)$ is continuous, open and
+$\mathrm{Aut}(B)\to\mathrm{Aut}(K_0(B),K_0(B)^+)$ is continuous, open, and
 surjective with extremely amenable kernel, so $M(\mathrm{Aut}(B))$ is again
 computed from the ordered $K_0$-group; see also {prf:ref}`cor-af-automorphisms`. The proofs give more. In the AF case the unitary group, in the norm
 topology, and the inner automorphism group are *whirly amenable*, a
@@ -5490,7 +5490,7 @@ Represent $K_0$-classes by projections in matrix algebras over $A$.
 Sufficiently close projections are equivalent, so their classes are
 locally constant under point-norm changes in the automorphism.
 This proves continuity.
-The countable dimension group, with its addition, order and distinguished unit,
+The countable dimension group, with its addition, order, and distinguished unit,
 is a countable structure; its automorphism group is a closed
 permutation group. Surjectivity and the kernel description are
 the existence and uniqueness parts of AF classification. The
@@ -5509,7 +5509,7 @@ gives whirly amenability of $N_A$.
 :::{prf:theorem} Unital AF automorphisms
 :label: thm-un-main-af
 
-Suppose that $A$ is separable, unital and AF, and has no nonzero
+Suppose that $A$ is separable, unital, and AF, and has no nonzero
 finite-dimensional representations. Then $U(A)$ is whirly amenable
 in norm, $\overline{\operatorname{Inn}(A)}$ is whirly amenable in the point-norm
 topology, and
@@ -5529,7 +5529,7 @@ Combine {prf:ref}`prop-un-af-quotient` with
 {prf:ref}`prop-un-dynamical-inputs` (item 2);
 for the whirly-amenability criterion also use
 {prf:ref}`prop-un-dynamical-inputs` (item 4).
-If $A$ is simple, unital and infinite dimensional, any nonzero
+If $A$ is simple, unital, and infinite dimensional, any nonzero
 finite-dimensional representation would be injective, which is
 impossible; thus the representation hypothesis holds.
 :::
@@ -5776,9 +5776,9 @@ factor, and with it the universal minimal flows of [](#sec-pw-operator), in a pr
 is taken from Basso and Zucker (Fact 2.3 of {cite}`BassoZucker2021`).
 
 Two questions led to the results on the norm and point-norm topologies. Eagle, Farah, Hart,
-Kadets, Kalashnyk and Lupini proved in 2016 that the automorphism groups of UHF algebras are
+Kadets, Kalashnyk, and Lupini proved in 2016 that the automorphism groups of UHF algebras are
 extremely amenable (Proposition 5.1 of {cite}`EFHKKL2016`), and asked whether the same holds for
-every strongly self-absorbing C*-algebra. Alekseev, Schmidt and Thom conjectured that the
+every strongly self-absorbing C*-algebra. Alekseev, Schmidt, and Thom conjectured that the
 unitary group of a unital separable C*-algebra is amenable in the norm topology if and only if
 the algebra is nuclear and all its nonzero quotients have tracial states (Conjecture 1.1 of
 {cite}`AlekseevSchmidtThom2025`). They singled out $(\mathcal{O}_n\otimes\mathcal{K})^+$
@@ -5803,11 +5803,11 @@ classification of Kirchberg algebras is used in the form given by Phillips (Theo
 and 4.2.1 of {cite}`Phillips2000`) and in the book of Rørdam and Størmer
 {cite:p}`RordamStormer2002`. Zhang showed that a $\sigma$-unital purely infinite simple
 C*-algebra is unital or stable {cite:p}`Zhang1992`, and Brown that a full hereditary subalgebra
-is stably isomorphic to the whole algebra {cite:p}`Brown1977`. Kishimoto, Ozawa and Sakai proved
+is stably isomorphic to the whole algebra {cite:p}`Brown1977`. Kishimoto, Ozawa, and Sakai proved
 in 2003 that the pure states of a separable simple C*-algebra form one orbit of its automorphism
 group {cite:p}`KishimotoOzawaSakai2003`; for UHF algebras this goes back to Powers. The
 approximation of states by vector states is due to Glimm {cite:p}`Glimm1961`, and the excision
-of pure states to Akemann, Anderson and Pedersen {cite:p}`AkemannAndersonPedersen1986`. For real
+of pure states to Akemann, Anderson, and Pedersen {cite:p}`AkemannAndersonPedersen1986`. For real
 rank zero see also {cite}`BrownPedersen1991`, and for the standard facts Blackadar's books
 ({cite}`Blackadar2006`; Section 8.1 of {cite}`Blackadar1998`). For the crossed product of the
 free group acting on its boundary Lupini refers to a preprint of Robertson of 1990
@@ -5817,7 +5817,7 @@ free group acting on its boundary Lupini refers to a preprint of Robertson of 19
 The universal coefficient theorem of Rosenberg and Schochet dates from 1987
 {cite:p}`RosenbergSchochet1987`. Dadarlat and Loring refined it in 1996 to K-theory with
 coefficients {cite:p}`DadarlatLoring1996`; their sequence need not split, contrary to what is
-said there, as Eilers, Restorff and Ruiz record (discussion after Theorem 1.3 of
+said there, as Eilers, Restorff, and Ruiz record (discussion after Theorem 1.3 of
 {cite}`EilersRestorffRuiz2011`). Dadarlat studied the topology of the Kasparov groups in 2005.
 The facts used here are that $KL(A,A)$ is a Polish group with continuous products (Proposition
 2.8 and Theorems 3.3 and 3.5 of {cite}`Dadarlat2005`), that its topology is pointwise
@@ -5825,15 +5825,15 @@ convergence on total K-theory (Theorem 4.1 and p. 411 of {cite}`Dadarlat2005`), 
 $KL$-classes decide approximate unitary equivalence (Theorem 5.1(a) of {cite}`Dadarlat2005`). Ng
 and Ruiz identified the group $L_A$ of {prf:ref}`thm-un-uct`; Theorems 2 and 3 of their paper of
 2008 are Theorems 2.7 and 3.1 of its preprint of 2007 {cite:p}`NgRuiz2008`. Groups with a Polish
-cover were introduced by Bergfalk, Lupini and Panagiotopoulos
+cover were introduced by Bergfalk, Lupini, and Panagiotopoulos
 {cite:p}`BergfalkLupiniPanagiotopoulos2024a`, who developed them further in the second part of
 their work {cite:p}`BergfalkLupiniPanagiotopoulos2024b`. Lupini identified their categories with
 a left heart {cite:p}`Lupini2024Heart` and with an exact completion
 {cite:p}`LupiniExactCompletion2026`. The semidefinable sets, and the definable form of the
 Kasparov product, are those of a preprint of Lupini on K-homology (Sections 1.3–1.5, Definition
-1.6, Remark 1.17 and Section 5.6 of {cite}`LupiniDefinableKHomology2020`).
+1.6, Remark 1.17, and Section 5.6 of {cite}`LupiniDefinableKHomology2020`).
 
-Whirly actions were studied by Glasner, Tsirelson and Weiss in 2005, for actions on measure
+Whirly actions were studied by Glasner, Tsirelson, and Weiss in 2005, for actions on measure
 spaces; they showed that a Lévy group has only trivial spatial actions (Theorem 1.1 and Remark
 1.4 of {cite}`GlasnerTsirelsonWeiss2005`). Pestov defined whirly amenability for Polish groups
 in 2010 (Section 3 of {cite}`Pestov2010`), and Pestov and Schneider extended the definition to
@@ -5842,10 +5842,10 @@ all topological groups in 2017 (Definition 2.2 of {cite}`PestovSchneider2017`).
 {cite}`Schneider2019`); Höll and Schneider treat whirliness without amenability
 {cite:p}`HollSchneider2026`. The equivalence of amenability with finite matching criteria is due
 to Schneider and Thom {cite:p}`SchneiderThom2018`. The converse of
-{prf:ref}`lem-cu-completion-criterion` is a theorem of Melleray, Nguyen Van Thé and Tsankov
-(Theorem 1.2 of {cite}`MNT2016`). Kechris, Pestov and Todorčević proved in 2005 that a locally
+{prf:ref}`lem-cu-completion-criterion` is a theorem of Melleray, Nguyen Van Thé, and Tsankov
+(Theorem 1.2 of {cite}`MNT2016`). Kechris, Pestov, and Todorčević proved in 2005 that a locally
 compact Polish group with a metrizable universal minimal flow is compact {cite:p}`KPT2005`; Ben
-Yaacov, Melleray and Tsankov gave another proof, and treated groups with a two-sided invariant
+Yaacov, Melleray, and Tsankov gave another proof, and treated groups with a two-sided invariant
 metric (Corollaries 3.4 and 3.9 of {cite}`BYMT2017`). The flows of
 $\operatorname{Sym}(\mathbb{N})$ and $\operatorname{Homeo}(2^{\mathbb{N}})$ are due to Glasner
 and Weiss {cite:p}`GlasnerWeiss2002, GlasnerWeiss2003`, see also {cite}`Glasner2002Orders`, and

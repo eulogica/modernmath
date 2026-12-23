@@ -27,7 +27,7 @@ thm:koenig-infinity-lemma:
   - decl: SimpleGraph.nonempty_ends_of_infinite
     match: related
     note: >-
-      An infinite, connected and locally finite graph has an end, where an end is a compatible choice of a
+      An infinite, connected, and locally finite graph has an end, where an end is a compatible choice of a
       connected component of the complement of every finite set of vertices. The statement on rays is not
       in Mathlib, where Mathlib/Order/KonigLemma.lean lists it as still to be done.
     checked: 2026-12-22

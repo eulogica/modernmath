@@ -26,7 +26,7 @@ prop:gdelta-operations:
     match: same
     note: >-
       Items (1) to (4) in order. Mathlib states (2) for a family indexed by a
-      countable type, for a countable set of sets and for a family indexed by a
+      countable type, for a countable set of sets, and for a family indexed by a
       countable subset, and (3) for two sets and for finite families in the
       same three forms.
     checked: 2026-12-10
@@ -146,7 +146,7 @@ prop:baire-countable:
     match: same
     note: >-
       Items (1) to (3), each for a family indexed by ℕ or by a countable type,
-      for a countable set of sets and for a family indexed by a countable
+      for a countable set of sets, and for a family indexed by a countable
       subset. For (3) Mathlib states the density; that the intersection is Gδ
       is IsGδ.sInter, linked to Proposition~\ref{prop:gdelta-operations}.
     checked: 2026-12-10
@@ -166,7 +166,7 @@ thm:baire-closed-cover:
     match: same
     note: >-
       The first three declarations are the main statement, for families indexed
-      by a countable type, by a countable subset and by a countable set of
+      by a countable type, by a countable subset, and by a countable set of
       sets; the next three are the case of a cover of the whole space, and
       nonempty_interior_of_iUnion_of_closed the last assertion.
     checked: 2026-12-10
@@ -176,7 +176,7 @@ prop:baire-subspaces:
     match: same
     note: >-
       Items (1) to (3) in order. IsOpenQuotientMap f says that f is surjective,
-      continuous and open.
+      continuous, and open.
     checked: 2026-12-10
 
 thm:baire-locally-compact:
@@ -244,7 +244,7 @@ thm:retraction:
     match: same
     note: >-
       The retraction is a map f of the product into itself with f x = x on the
-      closed set, range f equal to the set and LipschitzWith 1 f; the second
+      closed set, range f equal to the set, and LipschitzWith 1 f; the second
       declaration gives a continuous map and the third a map onto the subtype.
       Mathlib's proof sends x outside the set to a point of the set that shares
       with x a longest possible initial segment (PiNat.longestPrefix), instead of
@@ -507,7 +507,7 @@ thm:cantor-bendixson-second-countable:
     match: same
     note: >-
       For a SecondCountableTopology and a closed set C, there are V and D with
-      V.Countable, Perfect D and C = V ∪ D.
+      V.Countable, Perfect D, and C = V ∪ D.
     checked: 2026-12-11
 
 cor:perfect-subset-closed:
@@ -555,7 +555,7 @@ prop:cantor-set-basic:
       Item (1) is preCantorSet_antitone and isClosed_preCantorSet (the inclusion
       of preCantorSet n in [0, 1] is a lemma preCantorSet_subset_unitInterval of
       the same file); item (2) is cantorSet_subset_unitInterval,
-      isClosed_cantorSet and isCompact_cantorSet; item (3) is
+      isClosed_cantorSet, and isCompact_cantorSet; item (3) is
       cantorSet_eq_union_halves; item (4) is zero_mem_cantorSet and
       quarter_mem_cantorSet.
     checked: 2026-12-11
@@ -603,7 +603,7 @@ def:topological-space:
     match: definition
     note: >-
       A TopologicalSpace X is the predicate IsOpen on sets of X with the axioms
-      that the whole space is open, the intersection of two open sets is open and
+      that the whole space is open, the intersection of two open sets is open, and
       the union ⋃₀ of every set of open sets is open; the empty intersection and
       the finite ones follow. IsClosed s says that the complement sᶜ is open, and
       IsClopen s says that s is closed and open.
@@ -658,7 +658,7 @@ prop:topology-from-neighbourhoods:
     match: same
     note: >-
       The neighbourhood systems are given as a map n from points to filters,
-      which includes (V_I), (V_II) and X ∈ n(x). The hypothesis pure ≤ n of
+      which includes (V_I), (V_II), and X ∈ n(x). The hypothesis pure ≤ n of
       nhds_mkOfNhds is (V_III), and its second hypothesis, that every s ∈ n a
       belongs to n y for y near a in n a, is (V_IV). The open sets of mkOfNhds n
       are those of the statement. TopologicalSpace.ext_iff_nhds is the
@@ -698,7 +698,7 @@ prop:frontier:
     match: same
     note: >-
       Items (1) to (4) in order. Item (3) is disjoint_interior_frontier,
-      closure_eq_interior_union_frontier and frontier_eq_inter_compl_interior,
+      closure_eq_interior_union_frontier, and frontier_eq_inter_compl_interior,
       which says that the frontier is the complement of the union of the
       interior and the exterior.
     checked: 2026-12-21
@@ -760,9 +760,9 @@ prop:cluster-points:
     match: same
     note: >-
       In item (1), (c) is the definition of ClusterPt, clusterPt_iff_nonempty is
-      (b) and clusterPt_iff_ultrafilter is (e); (d) lies between (e) and (b).
+      (b), and clusterPt_iff_ultrafilter is (e); (d) lies between (e) and (b).
       Items (2) to (5) are ClusterPt.of_le_nhds (for a filter with NeBot),
-      Ultrafilter.clusterPt_iff, ClusterPt.mono and
+      Ultrafilter.clusterPt_iff, ClusterPt.mono, and
       isClosed_setOfPred_clusterPt; the formula for the set of cluster points is
       clusterPt_iff_forall_mem_closure.
     checked: 2026-12-21
@@ -771,8 +771,8 @@ prop:closure-filters:
   - decl: [mem_closure_iff_clusterPt, mem_closure_iff_nhdsWithin_neBot, mem_closure_iff_ultrafilter, isClosed_iff_ultrafilter, isOpen_iff_ultrafilter]
     match: same
     note: >-
-      The equivalence of (a) with (b), (c) and (e) is mem_closure_iff_clusterPt
-      (with the principal filter 𝓟 s), mem_closure_iff_nhdsWithin_neBot and
+      The equivalence of (a) with (b), (c), and (e) is mem_closure_iff_clusterPt
+      (with the principal filter 𝓟 s), mem_closure_iff_nhdsWithin_neBot, and
       mem_closure_iff_ultrafilter; (d) lies between (e) and (c). The last two
       statements are isClosed_iff_ultrafilter and isOpen_iff_ultrafilter.
     checked: 2026-12-21
@@ -814,7 +814,7 @@ def:generated-topology:
     note: >-
       generateFrom g is the topology whose open sets are those of the inductive
       predicate GenerateOpen g: the sets of g, the whole space, intersections of
-      two of them and unions of sets of them. This is the smallest family of
+      two of them, and unions of sets of them. This is the smallest family of
       sets containing g that is a topology, as in the definition.
     checked: 2026-12-21
 
@@ -949,7 +949,7 @@ prop:initial-topologies:
     note: >-
       Item (1) is continuous_iff_le_induced and continuous_induced_dom; item (2)
       is continuous_induced_rng for one map and continuous_iInf_rng for the
-      infimum; item (3) is isOpen_induced_iff, isClosed_induced_iff and
+      infimum; item (3) is isOpen_induced_iff, isClosed_induced_iff, and
       nhds_induced, by which 𝓝 x is the inverse image filter comap f (𝓝 (f x));
       item (4) is induced_compose.
     checked: 2026-12-21
@@ -960,7 +960,7 @@ prop:final-topologies:
     note: >-
       Item (1) is isOpen_coinduced and isClosed_coinduced with isOpen_iSup_iff
       and isClosed_iSup_iff; item (2) is continuous_iff_coinduced_le,
-      coinduced_le_iff_le_induced and continuous_coinduced_rng; item (3) is
+      coinduced_le_iff_le_induced, and continuous_coinduced_rng; item (3) is
       continuous_coinduced_dom for one map and continuous_iSup_dom for the
       supremum; item (4) is coinduced_compose.
     checked: 2026-12-21
@@ -1043,7 +1043,7 @@ prop:locally-closed:
   - decl: [isLocallyClosed_tfae, IsOpen.isLocallyClosed, IsClosed.isLocallyClosed, IsLocallyClosed.inter, IsLocallyClosed.preimage]
     match: same
     note: >-
-      Conditions (a), (b) and (d) are the first, second and fourth of the six
+      Conditions (a), (b), and (d) are the first, second, and fourth of the six
       conditions of isLocallyClosed_tfae, and its fifth and sixth are the two
       forms of (c); its third asks that s be locally closed at each point of its
       coborder. The fourth says that coborder s, the complement of
@@ -1201,7 +1201,7 @@ def:open-quotient-map:
   - decl: [IsOpenQuotientMap]
     match: definition
     note: >-
-      IsOpenQuotientMap f asks that f be surjective, continuous and open, as in
+      IsOpenQuotientMap f asks that f be surjective, continuous, and open, as in
       the definition; an open equivalence relation is one whose canonical map is
       an open quotient map.
     checked: 2026-12-21
@@ -1220,7 +1220,7 @@ def:homeomorphism:
     note: >-
       Homeomorph X Y, written X ≃ₜ Y, bundles a bijection, given with its
       inverse, and the continuity of both, as in the definition. IsHomeomorph f
-      says that the map f is continuous, open and bijective, which is equivalent
+      says that the map f is continuous, open, and bijective, which is equivalent
       (Proposition~\ref{prop:homeomorphism-criteria}).
     checked: 2026-12-21
 
@@ -1228,7 +1228,7 @@ prop:homeomorphisms:
   - decl: [Homeomorph.refl, Homeomorph.symm, Homeomorph.trans, Homeomorph.isOpen_image, Homeomorph.isOpen_preimage, Homeomorph.isClosed_image, Homeomorph.isClosed_preimage, Homeomorph.image_closure, Homeomorph.image_interior, Homeomorph.image_frontier, Homeomorph.map_nhds_eq]
     match: same
     note: >-
-      Homeomorph.refl, symm and trans are the identity, the inverse and the
+      Homeomorph.refl, symm, and trans are the identity, the inverse, and the
       composite. map_nhds_eq says that the image of the neighbourhood filter of
       x is the neighbourhood filter of f(x).
     checked: 2026-12-21
@@ -1266,7 +1266,7 @@ prop:homeomorphism-criteria:
     match: same
     note: >-
       Condition (c) is Mathlib's definition of IsHomeomorph f. The lemmas
-      isHomeomorph_iff_* give its equivalence with (b), (d) and (e), and
+      isHomeomorph_iff_* give its equivalence with (b), (d), and (e), and
       Homeomorph.isHomeomorph and IsHomeomorph.homeomorph its equivalence with
       the bundled homeomorphisms of (a).
     checked: 2026-12-21
@@ -1304,7 +1304,7 @@ prop:topological-basis:
     note: >-
       Item (1) is isTopologicalBasis_of_isOpen_of_nhds and
       exists_subset_of_mem_open, with isTopologicalBasis_opens; item (2) is
-      open_eq_sUnion', mem_nhds_iff, mem_closure_iff and dense_iff; item (3) is
+      open_eq_sUnion', mem_nhds_iff, mem_closure_iff, and dense_iff; item (3) is
       continuous_iff and isOpenMap_iff. Item (4) is the structure
       IsTopologicalBasis itself, whose fields are the two properties and the
       equality of the topology with the generated one, together with
@@ -1733,7 +1733,7 @@ thm:hausdorff-quotient:
   - decl: [T2Quotient.lift, T2Quotient.lift_mk, T2Quotient.continuous_lift, T2Quotient.unique_lift]
     match: same
     note: >-
-      These are the map of (2), its defining property, its continuity and its
+      These are the map of (2), its defining property, its continuity, and its
       uniqueness. The instance that T2Quotient X is a Hausdorff space, item (1),
       stands in the same file without a name in the source.
     checked: 2026-12-22
@@ -1750,7 +1750,7 @@ thm:regular-criteria:
   - decl: [regularSpace_tfae, RegularSpace.of_hasBasis, hasBasis_nhds_closure, regularSpace_generateFrom]
     match: same
     note: >-
-      regularSpace_tfae contains (a), (b), (d) and (e); (c) is (b) stated with open
+      regularSpace_tfae contains (a), (b), (d), and (e); (c) is (b) stated with open
       sets. regularSpace_generateFrom is (f) for a set that generates the
       topology.
     checked: 2026-12-22
@@ -1793,7 +1793,7 @@ lem:continuous-real-functions:
     match: general
     note: >-
       The first three are stated for multiplicative topological groups; Mathlib
-      derives from them the additive forms Continuous.add, Continuous.sub and
+      derives from them the additive forms Continuous.add, Continuous.sub, and
       Continuous.abs, and Continuous.min from Continuous.max by duality.
       TendstoUniformly.continuous treats maps to a uniform space along a filter,
       and continuous_tsum series in a complete normed group.
@@ -2065,7 +2065,7 @@ prop:partial-homeomorphism-operations:
   - decl: [OpenPartialHomeomorph.homeomorphOfImageSubsetSource, OpenPartialHomeomorph.symm_symm, OpenPartialHomeomorph.trans_symm_eq_symm_trans_symm, OpenPartialHomeomorph.trans_assoc, OpenPartialHomeomorph.self_trans_symm, OpenPartialHomeomorph.symm_trans_self, OpenPartialHomeomorph.restr_trans, OpenPartialHomeomorph.trans_source, OpenPartialHomeomorph.trans_target, OpenPartialHomeomorph.restr_source']
     match: same
     note: >-
-      Assertion (2) is part of the definitions of symm, restr and trans. The two
+      Assertion (2) is part of the definitions of symm, restr, and trans. The two
       identities on e⁻¹ ∘ e and e ∘ e⁻¹ hold up to EqOnSource, with
       OpenPartialHomeomorph.ofSet for the identity of an open set.
     checked: 2026-12-22
@@ -2083,8 +2083,8 @@ prop:partial-homeomorphism-embeddings:
     match: same
     note: >-
       The last four declarations are constructions: of an open partial
-      homeomorphism from a map that is injective, continuous and open on an open
-      set, from an open embedding and from a homeomorphism, and of a homeomorphism
+      homeomorphism from a map that is injective, continuous, and open on an open
+      set, from an open embedding, and from a homeomorphism, and of a homeomorphism
       from an open partial homeomorphism defined everywhere.
     checked: 2026-12-22
 
@@ -2152,7 +2152,7 @@ thm:separated-map-criteria:
     match: same
     note: >-
       toPullbackDiag f is the map δ, and Function.pullbackDiagonal f its image.
-      The last three declarations are the equivalence of (a) with (b), (c) and (d).
+      The last three declarations are the equivalence of (a) with (b), (c), and (d).
     checked: 2026-12-22
 
 prop:separated-maps:
@@ -2174,7 +2174,7 @@ thm:locally-injective-criteria:
   - decl: [isLocallyInjective_iff_isOpen_diagonal, isLocallyInjective_iff_isOpenMap, IsLocallyInjective_iff_isOpenEmbedding]
     match: same
     note: >-
-      The declarations are the equivalence of (a) with (b), (c) and (d).
+      The declarations are the equivalence of (a) with (b), (c), and (d).
     checked: 2026-12-22
 
 prop:locally-injective-maps:
@@ -2303,7 +2303,7 @@ thm:compact-criteria:
     match: same
     note: >-
       Condition (c) is Mathlib's definition of IsCompact. The first three
-      declarations are its equivalence with (a), (b) and (d); the last three are
+      declarations are its equivalence with (a), (b), and (d); the last three are
       about compact spaces.
     checked: 2026-12-22
 
@@ -2328,7 +2328,7 @@ prop:compact-intersections:
   - decl: ["exists_subset_nhds_of_isCompact'", IsCompact.nonempty_iInter_of_directed_nonempty_isCompact_isClosed, IsCompact.nonempty_iInter_of_sequence_nonempty_isCompact_isClosed, IsCompact.elim_directed_cover]
     match: same
     note: >-
-      The first two declarations are (1), the third is (2) and the last is (3).
+      The first two declarations are (1), the third is (2), and the last is (3).
     checked: 2026-12-22
 
 thm:alexander-subbase:
@@ -2474,7 +2474,7 @@ thm:proper-map-criteria:
     match: same
     note: >-
       Condition (c) is Mathlib's definition of IsProperMap. The next three
-      declarations are its equivalence with (a), (b) and (d), and the last is the
+      declarations are its equivalence with (a), (b), and (d), and the last is the
       last assertion.
     checked: 2026-12-22
 
@@ -2488,7 +2488,7 @@ prop:proper-map-examples:
     match: same
     note: >-
       The first four declarations are (1), the next two are (2), and the last three
-      are (3), (4) and (5).
+      are (3), (4), and (5).
     checked: 2026-12-22
 
 prop:proper-map-products:
@@ -2581,7 +2581,7 @@ prop:locally-compact-constructions:
     match: same
     note: >-
       The first four declarations are item (1), the fifth is item (2), the next two are
-      item (3) and the last two are item (4). That a finite product of weakly locally
+      item (3), and the last two are item (4). That a finite product of weakly locally
       compact spaces is weakly locally compact is an instance of Mathlib without a name.
     checked: 2026-12-22
 
@@ -2631,7 +2631,7 @@ prop:sigma-compact-sets:
   - decl: [IsCompact.isSigmaCompact, isSigmaCompact_iUnion, IsSigmaCompact.of_isClosed_subset, IsClosed.sigmaCompactSpace, IsSigmaCompact.image_of_continuousOn, isSigmaCompact_iff_sigmaCompactSpace, Topology.IsInducing.isSigmaCompact_iff, IsSigmaCompact.isLindelof]
     match: same
     note: >-
-      The declarations are the items (1) to (5) in order; items (1), (2) and (4) have two
+      The declarations are the items (1) to (5) in order; items (1), (2), and (4) have two
       declarations each.
     checked: 2026-12-22
 
@@ -2685,7 +2685,7 @@ prop:locally-finite-families:
     match: same
     note: >-
       The first two declarations are item (1), the next two are item (2), the next three are
-      item (3) and the last three are item (4).
+      item (3), and the last three are item (4).
     checked: 2026-12-22
 
 prop:locally-finite-pasting:
@@ -2831,7 +2831,7 @@ prop:compact-coherentification:
   - decl: [CompactCoherentification.continuous_mk_symm, CompactCoherentification.isCompact_iff, CompactCoherentification.continuousOn_isCompact_mk, CompactCoherentification.instCompactlyCoherentSpace, CompactCoherentification.homeo, CompactCoherentification.t2space, CompactCoherentification.continuous_dom_iff, CompactCoherentification.continuous_map_of_continuousOn, CompactCoherentification.continuous_map_of_continuous]
     match: same
     note: >-
-      The first three declarations are item (1), the next three are item (2) and the last three
+      The first three declarations are item (1), the next three are item (2), and the last three
       are item (3).
     checked: 2026-12-22
 
@@ -2860,7 +2860,7 @@ prop:one-point-separation:
   - decl: [OnePoint.inseparable_coe, OnePoint.not_inseparable_infty_coe, OnePoint.inseparable_iff]
     match: partial
     note: >-
-      The declarations are item (1). That X⁺ is a T₀ space, a T₁ space or a normal space under
+      The declarations are item (1). That X⁺ is a T₀ space, a T₁ space, or a normal space under
       the hypotheses of items (2) and (3) is given by instances of Mathlib without a name.
       Mathlib does not state the converse in item (4).
     checked: 2026-12-22
@@ -3013,7 +3013,7 @@ prop:locally-constant-approximation:
   - decl: [ContinuousMap.exists_disjoint_nonempty_clopen_cover_of_mem_nhds_diagonal, ContinuousMap.exists_finite_approximation_of_mem_nhds_diagonal, ContinuousMap.exists_finite_sum_const_mulIndicator_approximation_of_mem_nhds_diagonal]
     match: same
     note: >-
-      The declarations are items (1), (2) and (3). They ask that the compact Hausdorff space X be
+      The declarations are items (1), (2), and (3). They ask that the compact Hausdorff space X be
       totally disconnected, which holds if X is zero-dimensional. The third one is written for a
       multiplicative monoid, and Mathlib derives the additive version from it.
     checked: 2026-12-22
@@ -3119,7 +3119,7 @@ thm:connected-image:
   - decl: [IsPreconnected.image, IsConnected.image, Function.Surjective.connectedSpace, Topology.IsInducing.isPreconnected_image, IsPreconnected.preimage_of_isOpenMap, IsPreconnected.preimage_of_isClosedMap, IsConnected.preimage_of_isOpenMap, IsConnected.preimage_of_isClosedMap]
     match: same
     note: >-
-      The first three declarations are item (1), the fourth is item (2) and the last four are
+      The first three declarations are item (1), the fourth is item (2), and the last four are
       item (3). That quotient spaces of connected spaces are connected is an instance of Mathlib
       without a name.
     checked: 2026-12-22
@@ -3213,7 +3213,7 @@ prop:connected-components:
     match: same
     note: >-
       The first four declarations are item (1), the fifth is item (2), the next two are item (3),
-      the eighth is item (4), the ninth is item (5) and the last two are item (6).
+      the eighth is item (4), the ninth is item (5), and the last two are item (6).
     checked: 2026-12-22
 
 prop:components-products:
@@ -3245,7 +3245,7 @@ prop:space-of-components:
   - decl: [ConnectedComponents.isQuotientMap_coe, connectedComponents_preimage_singleton, ConnectedComponents.discreteTopology_iff, Continuous.connectedComponentsMap, Continuous.connectedComponentsMap_mk, Continuous.connectedComponentsMap_continuous]
     match: same
     note: >-
-      The first two declarations are item (1), the third is item (2) and the last three are item
+      The first two declarations are item (1), the third is item (2), and the last three are item
       (4). The assertion on preconnected spaces in item (1), the discreteness for finitely many
       components in item (2), and item (3) are instances of Mathlib without a name.
     checked: 2026-12-22
@@ -3311,7 +3311,7 @@ thm:space-of-components:
   - decl: [ConnectedComponents.totallyDisconnectedSpace, Continuous.connectedComponentsLift, Continuous.connectedComponentsLift_continuous, Continuous.connectedComponentsLift_comp_coe, Continuous.connectedComponentsLift_unique, ConnectedComponents.t2]
     match: same
     note: >-
-      The first declaration is item (1), the next four are item (2) and the last one is the Hausdorff
+      The first declaration is item (1), the next four are item (2), and the last one is the Hausdorff
       property in item (3). That the space is compact is an instance of Mathlib without a name.
     checked: 2026-12-22
 
@@ -3346,7 +3346,7 @@ prop:locally-connected-criteria:
     match: same
     note: >-
       The declarations are, in this order, the equivalences of Mathlib's definition with (a), (b),
-      (c) and (d). In the third one the base consists of the preconnected open sets, so it also
+      (c), and (d). In the third one the base consists of the preconnected open sets, so it also
       contains the empty set.
     checked: 2026-12-22
 
@@ -3416,7 +3416,7 @@ prop:path-connected-spaces:
   - decl: [IsPathConnected.isConnected, "IsPathConnected.image'", IsPathConnected.image, Quotient.instPathConnectedSpace, IsPathConnected.union, IsPathConnected.pi, IsPathConnected.prod, IsPathConnected.exists_path_through_family]
     match: partial
     note: >-
-      The first declaration is item (1), the next three are item (2), the fifth is item (3) and the
+      The first declaration is item (1), the next three are item (2), the fifth is item (3), and the
       last one is item (5). The two others say that products of path-connected sets are path-connected.
       Mathlib does not state the converse in item (4), which follows from item (2).
     checked: 2026-12-22
@@ -3484,7 +3484,7 @@ prop:locally-constant-maps:
     match: same
     note: >-
       There are two declarations for each of the items (1) and (2), and one for each of the items (3),
-      (4) and (5). In the last one the set {0,1} is Mathlib's type Fin 2.
+      (4), and (5). In the last one the set {0,1} is Mathlib's type Fin 2.
     checked: 2026-12-22
 
 prop:locally-constant-connected:
@@ -3539,7 +3539,7 @@ def:metric-space:
   - decl: [PseudoMetricSpace, MetricSpace, PseudoEMetricSpace, EMetricSpace]
     match: definition
     note: >-
-      In Mathlib a pseudometric space also carries a uniformity, a topology and a bornology, together
+      In Mathlib a pseudometric space also carries a uniformity, a topology, and a bornology, together
       with the proofs that they are those of the distance. The last two classes are the extended
       pseudometrics and the extended metrics, with values in [0, ∞].
     checked: 2026-12-22
@@ -3779,7 +3779,7 @@ prop:complete-subspaces:
   - decl: [IsClosed.isComplete, IsComplete.isClosed, IsComplete.union, Pi.complete, completeSpace_prod_of_nonempty]
     match: partial
     note: >-
-      The declarations are items (1), (2) and (3) and the two directions of item (4), all for uniform
+      The declarations are items (1), (2), and (3) and the two directions of item (4), all for uniform
       spaces. Mathlib states the second direction only for products of two spaces.
     checked: 2026-12-22
 
@@ -3888,7 +3888,7 @@ prop:antilipschitz-maps:
   - decl: [AntilipschitzWith.injective, AntilipschitzWith.comp, AntilipschitzWith.to_rightInverse, LipschitzWith.to_rightInverse, AntilipschitzWith.isBounded_preimage, AntilipschitzWith.ediam_preimage_le, AntilipschitzWith.isInducing, AntilipschitzWith.isEmbedding, AntilipschitzWith.isComplete_range, AntilipschitzWith.isClosed_range, AntilipschitzWith.isClosedEmbedding, AntilipschitzWith.properSpace]
     match: same
     note: >-
-      Pairs of declarations are items (1), (2), (3) and (4), then three are item (5), and the last one
+      Pairs of declarations are items (1), (2), (3), and (4), then three are item (5), and the last one
       is item (6).
     checked: 2026-12-22
 
@@ -3898,7 +3898,7 @@ prop:bi-lipschitz-maps:
     note: >-
       Mathlib expresses the condition of item (1) by the two hypotheses that the map is Lipschitz and
       antilipschitz. The first three declarations are the claims of item (2) on the topology, on Cauchy
-      filters and on complete sets. The last three compare the uniformity and the bounded sets of X with
+      filters, and on complete sets. The last three compare the uniformity and the bounded sets of X with
       those that are induced by the map, which is item (3) and the claim on bounded sets in item (2).
     checked: 2026-12-22
 
@@ -4010,7 +4010,7 @@ prop:extended-fixed-point:
   - decl: ["ContractingWith.exists_fixedPoint'", ContractingWith.exists_fixedPoint, ContractingWith.eq_or_edist_eq_top_of_fixedPoints]
     match: same
     note: >-
-      The first two declarations are the existence, the convergence and the estimate, for an invariant
+      The first two declarations are the existence, the convergence, and the estimate, for an invariant
       complete set and for the whole space, and the last one is the uniqueness.
     checked: 2026-12-22
 
@@ -4113,7 +4113,7 @@ prop:completion-properties:
     note: >-
       Mathlib does not state these properties for completions. The first declaration is one direction of
       item (2), and the others are the results on dense subsets and on complete spaces from which items
-      (1), (3) and (4) follow.
+      (1), (3), and (4) follow.
     checked: 2026-12-22
 
 def:thickening:
@@ -4144,7 +4144,7 @@ thm:compact-thickenings:
   - decl: [Disjoint.exists_cthickenings, IsCompact.exists_cthickening_subset_open, Metric.hasBasis_nhdsSet_thickening, Metric.hasBasis_nhdsSet_cthickening, Metric.tendsto_nhdsSet, IsCompact.exists_thickening_image_subset, IsCompact.exists_isCompact_cthickening]
     match: same
     note: >-
-      The first declaration is item (1), the next three are item (2), and the others are items (3), (4)
+      The first declaration is item (1), the next three are item (2), and the others are items (3), (4),
       and (5).
     checked: 2026-12-22
 
@@ -4217,7 +4217,7 @@ prop:covering-numbers:
   - decl: [Metric.externalCoveringNumber_le_encard_self, Metric.coveringNumber_le_encard_self, Metric.packingNumber_le_encard_self, Metric.externalCoveringNumber_eq_zero, Metric.coveringNumber_eq_zero, Metric.packingNumber_eq_zero, Metric.coveringNumber_eq_one_of_ediam_le, Metric.externalCoveringNumber_eq_one_of_ediam_le, Metric.externalCoveringNumber_zero, Metric.coveringNumber_zero, Metric.packingNumber_zero, Metric.coveringNumber_anti, Metric.externalCoveringNumber_anti, Metric.externalCoveringNumber_mono_set, Metric.coveringNumber_subset_le, Isometry.coveringNumber_image]
     match: same
     note: >-
-      The first eleven declarations are item (1), and then two are item (2), two are item (3) and one is
+      The first eleven declarations are item (1), and then two are item (2), two are item (3), and one is
       item (4).
     checked: 2026-12-22
 
@@ -4255,7 +4255,7 @@ prop:holder-maps:
   - decl: [HolderWith.uniformContinuous, HolderWith.continuous, HolderWith.ediam_image_le, HolderWith.comp, holderWith_one, HolderWith.add, HolderWith.smul]
     match: same
     note: >-
-      The first two declarations are item (1), the next three are items (2), (3) and (4), and the last
+      The first two declarations are item (1), the next three are items (2), (3), and (4), and the last
       two are item (5).
     checked: 2026-12-22
 
@@ -4315,7 +4315,7 @@ prop:hausdorff-distance:
     match: same
     note: >-
       The first three declarations are item (1), the next three are item (2), then two are item (3), two
-      are item (4), one is item (5), two are item (6) and two are item (7).
+      are item (4), one is item (5), two are item (6), and two are item (7).
     checked: 2026-12-22
 
 def:hausdorff-metric:
@@ -4376,7 +4376,7 @@ prop:vietoris-maps:
     match: same
     note: >-
       The first two declarations are item (1), the next four are item (2), then two are item (3), one is
-      item (4), one is item (5) and two are item (6). The union, the map of item (4) and the criterion
+      item (4), one is item (5), and two are item (6). The union, the map of item (4), and the criterion
       of item (5) are stated for the Vietoris topology on the set of all subsets.
     checked: 2026-12-22
 
@@ -4412,7 +4412,7 @@ cor:hausdorff-vietoris:
     match: partial
     note: >-
       Mathlib does not state the result for metrizable spaces. It gives the metric for a given metric of
-      the space, and the declarations are the completeness, the separability and the embedding of the
+      the space, and the declarations are the completeness, the separability, and the embedding of the
       space that are used in the proof.
     checked: 2026-12-22
 
@@ -4612,7 +4612,7 @@ prop:completely-metrizable-permanence:
   - decl: [Topology.IsClosedEmbedding.IsCompletelyMetrizableSpace, IsClosed.isCompletelyMetrizableSpace, Topology.IsClosedEmbedding.IsCompletelyPseudoMetrizableSpace, IsClosed.isCompletelyPseudoMetrizableSpace, TopologicalSpace.IsCompletelyMetrizableSpace.pi_countable, TopologicalSpace.IsCompletelyMetrizableSpace.prod, TopologicalSpace.IsCompletelyPseudoMetrizableSpace.pi_countable, TopologicalSpace.IsCompletelyPseudoMetrizableSpace.prod, TopologicalSpace.IsCompletelyMetrizableSpace.sigma, TopologicalSpace.IsCompletelyMetrizableSpace.sum, TopologicalSpace.IsCompletelyPseudoMetrizableSpace.sum]
     match: same
     note: >-
-      The first four declarations are item (1), the next four are item (2) and the last three are item
+      The first four declarations are item (1), the next four are item (2), and the last three are item
       (3). For pseudometrics the sum is stated for two spaces only.
     checked: 2026-12-22
 
@@ -4700,7 +4700,7 @@ prop:codiscrete-sets:
     match: same
     note: >-
       The first four declarations are item (1), the next four are item (2), one is item (3), two are
-      item (4), two are item (5) and three are item (6).
+      item (4), two are item (5), and three are item (6).
     checked: 2026-12-22
 
 def:cantor-bendixson-derivative:
@@ -4715,7 +4715,7 @@ prop:cantor-bendixson-derivatives:
   - decl: [CantorBendixson.iteratedDerivedSet_antitone, CantorBendixson.iteratedDerivedSet_mono, CantorBendixson.isClosed_iteratedDerivedSet, CantorBendixson.iteratedDerivedSet_constant_iff_preperfect, CantorBendixson.mem_fixedPoints_of_iteratedDerivedSet_succ_eq, CantorBendixson.iteratedDerivedSet_mem_fixedPoints]
     match: same
     note: >-
-      The first two declarations are item (1), one is item (2), one is item (3) and two are item (4).
+      The first two declarations are item (1), one is item (2), one is item (3), and two are item (4).
       The second claim of item (2) is contained in the link of Proposition~\ref{prop:derived-sets}.
     checked: 2026-12-22
 
@@ -4773,7 +4773,7 @@ prop:uniform-topology:
   - decl: [nhds_basis_uniformity, isOpen_iff_ball_subset, Filter.HasBasis.biInter_biUnion_ball, Dense.biUnion_uniformity_ball, closure_eq_uniformity, nhdsSet_diagonal_le_uniformity, uniformity_hasBasis_open_symmetric, uniformity_hasBasis_closed, Filter.HasBasis.uniformity_closure]
     match: partial
     note: >-
-      The first two declarations are item (1), the next three are item (2) and the last four are item
+      The first two declarations are item (1), the next three are item (2), and the last four are item
       (3). The closure in the product is stated for the system of all symmetric entourages, and the
       closed entourages of item (3) are not stated to be symmetric.
     checked: 2026-12-23
@@ -4782,7 +4782,7 @@ prop:uniform-separation:
   - decl: [inseparable_iff_ker_uniformity, UniformSpace.to_regularSpace, t0Space_iff_ker_uniformity, isClosed_of_spaced_out]
     match: partial
     note: >-
-      The first declaration is item (1), the next two are item (2) and the last one is item (3). The
+      The first declaration is item (1), the next two are item (2), and the last one is item (3). The
       formula for the closure of a point is not stated, and that a regular T₀ space is a Hausdorff space
       is a general result of Mathlib.
     checked: 2026-12-23
@@ -4824,7 +4824,7 @@ ex:uniformities:
   - decl: [DiscreteUniformity, discreteUniformity_iff_setRelId_mem_uniformity, DiscreteUniformity.uniformContinuous, top_uniformity, UniformSpace.toTopologicalSpace_top, UniformSpace.ofFun, UniformSpace.hasBasis_ofFun, AbsoluteValue.uniformSpace]
     match: partial
     note: >-
-      The first three declarations are item (1), the next two are item (2) and the last three are item
+      The first three declarations are item (1), the next two are item (2), and the last three are item
       (4), where Mathlib has distances with values in ordered monoids. Items (3) and (5) are not stated.
     checked: 2026-12-23
 
@@ -4850,7 +4850,7 @@ thm:complete-uniform-criteria:
   - decl: [isComplete_iff_clusterPt, "isComplete_iff_ultrafilter'", completeSpace_coe_iff_isComplete, cauchySeq_tendsto_of_isComplete, completeSpace_iff_ultrafilter]
     match: partial
     note: >-
-      Mathlib states that (a) is equivalent to (b), (c) and (e), and that (a) implies (d). The last
+      Mathlib states that (a) is equivalent to (b), (c), and (e), and that (a) implies (d). The last
       declaration is the criterion (c) for the whole space. That (d) implies (a) and the criterion by
       closed sets are not stated.
     checked: 2026-12-23
@@ -4860,7 +4860,7 @@ prop:complete-uniform-permanence:
     match: partial
     note: >-
       The first two declarations are item (1) for closed subsets of a complete space, the next two are
-      item (2), then two are item (3), one is item (4) and two are item (5). The converse in item (5) is
+      item (2), then two are item (3), one is item (4), and two are item (5). The converse in item (5) is
       stated for two factors.
     checked: 2026-12-23
 
@@ -4881,7 +4881,7 @@ prop:totally-bounded-uniform:
     match: partial
     note: >-
       The first declaration is part of item (1), the next three are item (2), then two are item (3) for
-      one map, two are item (4) and one is item (5). Initial uniformities of families of maps and
+      one map, two are item (4), and one is item (5). Initial uniformities of families of maps and
       products are not treated, nor are the unions of small sets in item (1).
     checked: 2026-12-23
 
@@ -5028,7 +5028,7 @@ prop:uniform-continuity-compact:
   - decl: [Continuous.uniformContinuous_of_tendsto_cocompact, HasCompactMulSupport.uniformContinuous_of_continuous, IsCompact.mem_uniformity_of_prod]
     match: general
     note: >-
-      The declarations are the items (1), (2) and (3). Mathlib states item (2) for maps into uniform
+      The declarations are the items (1), (2), and (3). Mathlib states item (2) for maps into uniform
       spaces with a distinguished element, which is written as 1 or 0, and item (3) for maps that are
       continuous on the product of a set and a compact set.
     checked: 2026-12-23

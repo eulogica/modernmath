@@ -46,7 +46,7 @@ homomorphism between Banach lattices.
 Let $n\in\mathbb{N}$. A function $d\colon[0,\infty)^n\to\mathbb{R}$ is *increasing* if
 $d(r)\leq d(s)$ whenever $r_i\leq s_i$ for all $i$. A *convexity implication* in $n$
 variables is a triple $\alpha=(A,c,d)$ that consists of a set $A\subseteq H_n$, which may be
-empty or infinite, a function $c\in H_n$ and an increasing function
+empty or infinite, a function $c\in H_n$, and an increasing function
 $d\colon[0,\infty)^n\to\mathbb{R}$ with $d(0)=0$.
 
 Let $E$ be a Banach lattice and $z=(z_1,\dots,z_n)\in E^n$. We write
@@ -152,7 +152,7 @@ its value at $|c(Tz)|$.
 :label: lem-functional-cutoff
 
 Let $b,c\in H_n$ with $b\geq0$, and let $B,\varepsilon>0$. There is $\theta>0$, which depends
-only on $b$, $c$, $B$ and $\varepsilon$, with the following property. Let $T\colon E\to F$ be a
+only on $b$, $c$, $B$, and $\varepsilon$, with the following property. Let $T\colon E\to F$ be a
 contractive lattice homomorphism between Banach lattices, let $\varphi\in F^*$ be positive with
 $\|\varphi\|\leq1$, and let $z\in E^n$ satisfy $\|\,|z_1|\vee\dots\vee|z_n|\,\|\leq B$ and
 $\|b(Tz)\|<\theta$. Then there are finitely many pairwise disjoint positive elements of $E$, and
@@ -174,7 +174,7 @@ $|\xi-\eta|_\infty<2\delta$. By compactness there is $m>0$ with $b(\xi)\geq m$ f
 with $|\xi|_\infty=1$ and $\operatorname{dist}(\xi,Z)\geq\delta$. Let $\theta>0$ with
 $2M\theta/m<\varepsilon/3$.
 
-Let $T$, $\varphi$ and $z$ be as in the statement, and let $u=|z_1|\vee\dots\vee|z_n|$. If
+Let $T$, $\varphi$, and $z$ be as in the statement, and let $u=|z_1|\vee\dots\vee|z_n|$. If
 $u=0$, take $y=0$. Otherwise identify $E_u$ with a space $C(K)$ such that $u$ corresponds to $1$
 ({prf:ref}`prop-principal-ideals` and {prf:ref}`thm-kakutani-am`). Then $z$ is a
 continuous function from $K$ to $\mathbb{R}^n$ with $|z(t)|_\infty=1$ for all $t\in K$, and for
@@ -222,7 +222,7 @@ lattice is a finite-dimensional vector sublattice, since $|\sum_ja_jv_j|=\sum_j|
 Let $\alpha=(A,c,d)$ be a convexity implication in $n$ variables, $F$ a Banach lattice,
 $x\in F^n$ a tuple that is admissible for $\alpha$, and $r\in[0,\infty)^n$. Suppose that for
 every $\varepsilon>0$ there are a Banach lattice $E$, a contractive lattice homomorphism
-$T\colon E\to F$ and a tuple $z\in E^n$ with the following properties.
+$T\colon E\to F$, and a tuple $z\in E^n$ with the following properties.
 
 1. $\|Tz_i-x_i\|<\varepsilon$ and $\|z_i\|\leq r_i+\varepsilon$ for all $i$, and $z_i=0$ if
    $r_i=0$.
@@ -238,12 +238,12 @@ Let $S\neq\emptyset$, let $m$ be the smallest nonzero coordinate of $r$, and let
 the function of {prf:ref}`lem-admissible-distance` for $A$ and $S$. Then $b(x)=0$. By
 {prf:ref}`thm-dual-banach-lattice`(4) there is a positive $\varphi\in F^*$ with
 $\|\varphi\|\leq1$ and $\varphi(|c(x)|)=\|c(x)\|$. Let $0<\varepsilon<1$, and let $\theta$ be
-the number of {prf:ref}`lem-functional-cutoff` for $b$, $c$, $B=\sum_i(r_i+1)$ and
+the number of {prf:ref}`lem-functional-cutoff` for $b$, $c$, $B=\sum_i(r_i+1)$, and
 $\varepsilon$.
 
 The calculus is continuous. So there is $\varepsilon'$ with $0<\varepsilon'\leq\varepsilon$ such
 that $\|b(w)\|<\theta$ and $\|c(w)-c(x)\|<\varepsilon$ for all $w\in F^n$ with
-$\|w_i-x_i\|<\varepsilon'$ for all $i$. Let $E$, $T$ and $z$ be as in the assumption for
+$\|w_i-x_i\|<\varepsilon'$ for all $i$. Let $E$, $T$, and $z$ be as in the assumption for
 $\varepsilon'$. Then $\|b(Tz)\|<\theta$, and the norm of $|z_1|\vee\dots\vee|z_n|$ is at most
 $\sum_i\|z_i\|\leq B$. Let $y$ be the tuple given by {prf:ref}`lem-functional-cutoff`. It is
 admissible for $\alpha$ and $y_i=0$ for $i\notin S$, because $b(y)=0$. Its entries belong to a
@@ -299,7 +299,7 @@ $\|Q(c(y))\|\leq\|c(y)\|\leq d^\flat(\nu(y))$ for admissible $y\in E^n$.
 
 Finite-dimensional Banach lattices are projective. This
 means that for a finite-dimensional Banach lattice $P$, a closed ideal $J$ of a Banach lattice
-$E$, a lattice homomorphism $T\colon P\to E/J$ and $\varepsilon>0$ there is a lattice
+$E$, a lattice homomorphism $T\colon P\to E/J$, and $\varepsilon>0$ there is a lattice
 homomorphism $T'\colon P\to E$ with $QT'=T$ and $\|T'\|\leq(1+\varepsilon)\|T\|$. Statement (3) of
 {prf:ref}`thm-convexity-permanence` also follows from this result and (2). If $T$ is the
 inclusion of a finite-dimensional vector sublattice $P$ of $E/J$ and $x\in P^n$ is admissible,
@@ -337,7 +337,7 @@ $N$ and induces a contraction of $V/N$ into $F$, which is a lattice homomorphism
 uniquely to a contraction $T'$ on $V_p$. Since $|T'w|=T'|w|$ for the elements $w$ of a dense
 subset and the lattice operations are continuous, $T'$ is a lattice homomorphism.
 
-(2) The set $U$ is convex, $U=-U$ and $B_E\subseteq U$, so $p$ is a seminorm with
+(2) The set $U$ is convex, $U=-U$, and $B_E\subseteq U$, so $p$ is a seminorm with
 $p(x)\leq\|x\|$. It is a lattice seminorm because $U$ is solid. If $p(x)\leq1$, then
 $(1+\varepsilon)^{-1}x\in U$ for every $\varepsilon>0$, and so $x\in U$, since $U$ is closed.
 :::
@@ -399,7 +399,7 @@ use {prf:ref}`lem-scaled-bound`(3).
 vector sublattice, then so is $tz$ for $t>0$, and {prf:ref}`lem-scaled-bound`(3), applied to
 the seminorm $x\mapsto\|Tx\|$, gives $\|T(c(z))\|\leq d^\flat(\nu(z))$. Now let $z\in E^n$ be
 any admissible tuple. The tuple $x=Tz$ is admissible.
-{prf:ref}`prop-implication-transfer` with $r=\nu(z)$, and with the same $E$, $T$ and $z$
+{prf:ref}`prop-implication-transfer` with $r=\nu(z)$, and with the same $E$, $T$, and $z$
 for every $\varepsilon$, gives $\|T(c(z))\|=\|c(x)\|\leq d^\flat(\nu(z))\leq d(\nu(z))$. So the
 closed convex solid set $\{v\in E:\|Tv\|\leq1\}$ contains $G$ and hence $U$. It follows that
 $\|Tv\|\leq p_{\mathcal{D},E}(v)$ for all $v\in E$, and {prf:ref}`lem-seminorm-completion`(1)
@@ -657,7 +657,7 @@ contractive, and $\|Ru\|^p=\|Re\|^p=\mu(K)=\|u\|^p$.
 
 Let $p=\infty$. Then $F$ is an AM-space ({prf:ref}`ex-convexity-types`), and we can suppose
 that $\|u\|=1$. We claim that there is $t\in K$ with $y(t)\leq\|y\|$ for all $y\in F_e$ with
-$y\geq0$. Otherwise for every $t\in K$ there is $y_t\in F_e$ with $y_t\geq0$, $\|y_t\|<1$ and
+$y\geq0$. Otherwise for every $t\in K$ there is $y_t\in F_e$ with $y_t\geq0$, $\|y_t\|<1$, and
 $y_t(t)>1$. By compactness $1\leq y_{t_1}\vee\dots\vee y_{t_k}$ for suitable points, and so
 $\|u\|\leq\max_i\|y_{t_i}\|<1$, a contradiction. For such a point $t$ and $y\in F_+$ we have
 $(R_0y)(t)=\sup_n(y\wedge ne)(t)\leq\|y\|$. As before, $y\mapsto(R_0y)(t)$ extends to a
@@ -680,7 +680,7 @@ maxima. The functions $v$ with $\|v\|_{(p)}<\infty$ form a Banach lattice $\Lamb
 pointwise order. For $x\in X$ let $\delta_x(f)=f(x)$. The closed vector sublattice of $\Lambda$
 generated by the functions $\delta_x$, with the map $j(x)=\delta_x$, is the free $p$-convex
 Banach lattice $\mathrm{FBL}^{(p)}(X,C)$. Its elements $h(jx)$, where $m\in\mathbb{N}$,
-$h\in H_m$ and $x\in X^m$, form a dense vector sublattice.
+$h\in H_m$, and $x\in X^m$, form a dense vector sublattice.
 :::
 
 :::{prf:proof}
@@ -699,7 +699,7 @@ $\|\delta_x\|\leq\|x\|$ for $x\in X$, and $\delta_x\geq0$ for $x\in C$. So $j$ i
 contraction of $X$ into the closed vector sublattice $E$ of $\Lambda$ generated by the functions
 $\delta_x$, and $E$ is $p$-convex with constant $1$ by
 {prf:ref}`thm-convexity-permanence`(1). Let $V$ be the set of the elements $h(jx)$ of $E$,
-where $m\in\mathbb{N}$, $h\in H_m$ and $x=(x_1,\dots,x_m)\in X^m$. By
+where $m\in\mathbb{N}$, $h\in H_m$, and $x=(x_1,\dots,x_m)\in X^m$. By
 {prf:ref}`thm-homogeneous-calculus`(2), applied to the inclusion of $E$ in $\Lambda$ and to
 the evaluations $\Lambda\to\mathbb{R}$, they are the functions $f\mapsto h(f(x_1),\dots,f(x_m))$
 on $P$. By {prf:ref}`thm-homogeneous-calculus`(3), $V$ is a vector sublattice. It contains
@@ -712,7 +712,7 @@ $$
  \|h(Tx)\|\leq\|h(jx)\|\qquad(m\in\mathbb{N},\ h\in H_m,\ x\in X^m).
 $$
 
-The theorem follows. Let $h\in H_m$, $g\in H_k$, $x\in X^m$ and $y\in X^k$. Applied to the
+The theorem follows. Let $h\in H_m$, $g\in H_k$, $x\in X^m$, and $y\in X^k$. Applied to the
 function $h(\xi)-g(\eta)$ in $H_{m+k}$, the claim shows that $h(jx)=g(jy)$ implies
 $h(Tx)=g(Ty)$. So there is a well-defined map $\widehat{T}\colon V\to F$ with
 $\widehat{T}(h(jx))=h(Tx)$, and it is a contractive lattice homomorphism by
@@ -751,10 +751,10 @@ the functions $Sx_i$. Since the calculus is continuous and $h(Sx)=Ru$, the claim
 
 Let $(X,C)$ be a pre-ordered Banach space and $\mathcal{D}$ a convexity type. Let
 $E_0=\mathrm{FBL}(X,C)$ with the canonical map $j_0\colon X\to E_0$, and let $E_k$, $q_k$,
-$E_\omega$ and $q_\omega$ be as in {prf:ref}`thm-countable-reflection`. For $v\in E_0$ let
+$E_\omega$, and $q_\omega$ be as in {prf:ref}`thm-countable-reflection`. For $v\in E_0$ let
 $p_k(v)=\|q_kv\|$. Then $E_\omega$ with the map $j=q_\omega j_0$ is the free
 $\mathcal{D}$-convex Banach lattice $\mathrm{FBL}_{\mathcal{D}}(X,C)$. For $m\in\mathbb{N}$,
-$h\in H_m$ and $x\in X^m$,
+$h\in H_m$, and $x\in X^m$,
 
 $$
  \|h(jx)\|=\inf_{k\geq0}p_k(h(j_0x))=\max_T\|h(Tx)\|,
@@ -832,11 +832,11 @@ continuity.
 :label: ex-infinitely-many-steps
 
 Let $\mathcal{D}$ consist of the single implication $(\{a\},c,d)$ in two variables with
-$a(\xi)=|\xi_1|\wedge|\xi_2|$, $c(\xi)=|\xi_1|+|\xi_2|$ and $d(r)=\max\{r_1,r_2\}$. So $E$ is
+$a(\xi)=|\xi_1|\wedge|\xi_2|$, $c(\xi)=|\xi_1|+|\xi_2|$, and $d(r)=\max\{r_1,r_2\}$. So $E$ is
 $\mathcal{D}$-convex if and only if $\||z_1|+|z_2|\|\leq\max\{\|z_1\|,\|z_2\|\}$ for all
 disjoint $z_1,z_2\in E$. Since $|z_1|+|z_2|=|z_1|\vee|z_2|$ for disjoint elements, these are the
 AM-spaces by the remark after {prf:ref}`def-am-space`. Let $X=\ell^1$ with the wedge
-$C=\ell^1_+$ of the nonnegative sequences, and let $E_0$, $j_0$, $q_k$ and $p_k$ be as in
+$C=\ell^1_+$ of the nonnegative sequences, and let $E_0$, $j_0$, $q_k$, and $p_k$ be as in
 {prf:ref}`thm-free-norm`.
 
 The identity map of $\ell^1$ extends to a contractive lattice homomorphism
@@ -914,7 +914,7 @@ $\mathrm{FBL}_{\mathcal{D}}(X,C)$ with the canonical maps is the inductive limit
 system of the lattices $\mathrm{FBL}_\Sigma(F,C\cap F)$ in
 {prf:ref}`def-canonical-free-maps`, where $F$ runs over the finite-dimensional subspaces
 of $X$ and $\Sigma$ over the finite subsets of $\mathcal{D}$. So for $m\in\mathbb{N}$,
-$h\in H_m$ and $x\in X^m$
+$h\in H_m$, and $x\in X^m$
 
 $$
  \|h(j_{\mathcal{D},X}x)\|
@@ -975,8 +975,8 @@ equivalent.
 3. $j_{\Sigma,F}$ is isometric for every finite-dimensional subspace $F$ of $X$ and every
    finite set $\Sigma\subseteq\mathcal{D}$.
 
-Moreover, let $h\in H_m$, $x\in X^m$ and $a>0$ with $\|h(j_{\mathcal{D},X}x)\|<a$. Then there
-are a finite-dimensional subspace $F$ with $x\in F^m$, a finite set $\Sigma\subseteq\mathcal{D}$
+Moreover, let $h\in H_m$, $x\in X^m$, and $a>0$ with $\|h(j_{\mathcal{D},X}x)\|<a$. Then there
+are a finite-dimensional subspace $F$ with $x\in F^m$, a finite set $\Sigma\subseteq\mathcal{D}$,
 and an integer $k\geq0$ with $p_{\Sigma,F,k}(h(j_{0,F}x))<a$, in the notation of
 {prf:ref}`thm-local-free-norm`.
 :::
@@ -1066,7 +1066,7 @@ $\mathbb{R}^n$ with the coordinatewise order and the norm $\|\cdot\|_p$ of $\ell
 :label: prop-ell-one-type
 
 Let $\mathcal{D}$ be a convexity type such that $\ell^1_2$ is $\mathcal{D}$-convex, $(X,C)$ a
-pre-ordered Banach space and $j$ the canonical map of $X$ into
+pre-ordered Banach space, and $j$ the canonical map of $X$ into
 $\mathrm{FBL}_{\mathcal{D}}(X,C)$. Let $A$ be the set of the $f\in X^*$ with $\|f\|\leq1$ for
 which there is a $g\in P(X,C)$ with $|f(x)|\leq g(x)$ for all $x\in C$. Then
 $\|jx\|=\max_{f\in A}|f(x)|$ for $x\in X$, and $j$ is isometric if and only if $A=B_{X^*}$. In
@@ -1102,7 +1102,7 @@ If $X$ is a Banach lattice and $C=X_+$, then every $f\in B_{X^*}$ belongs to $A$
 :::{prf:example}
 :label: ex-isometric-with-constant
 
-Let $1<p\leq\infty$, $1/p+1/q=1$ and $M=2^{1/q}$. Let $\mathcal{D}$ be the type of the
+Let $1<p\leq\infty$, $1/p+1/q=1$, and $M=2^{1/q}$. Let $\mathcal{D}$ be the type of the
 $p$-convex Banach lattices with constant $M$. The Banach lattice $\ell^1_2$ is
 $\mathcal{D}$-convex. Indeed, for $y_1,\dots,y_n\in\ell^1_2$ with the coordinates $y_i(1)$ and
 $y_i(2)$ Hölder's inequality gives
@@ -1152,7 +1152,7 @@ $$
 $$
 
 There are $c_l\geq0$ with $\sum_{l\in I}c_l^q\leq1$, $\sum_{l\in I'}c_l^q\leq1$,
-$\sum_{l\in I}c_lf_l(x)=r$ and $\sum_{l\in I'}c_lf_l(x)=-r'$. Let $a=\sum_{l\in I}c_lf_l$ and
+$\sum_{l\in I}c_lf_l(x)=r$, and $\sum_{l\in I'}c_lf_l(x)=-r'$. Let $a=\sum_{l\in I}c_lf_l$ and
 $b=\sum_{l\in I'}c_lf_l$. By Hölder's inequality
 $|a(y)|^p+|b(y)|^p\leq\sum_l|f_l(y)|^p\leq\|y\|^p$ for $y\in X$, so $(a,b)$ is an allowed pair.
 Choose $\alpha,\beta\geq0$ with $\alpha^q+\beta^q=1$ and $\alpha r+\beta r'=(r^p+r'^p)^{1/p}$.
@@ -1179,14 +1179,14 @@ $$
 $$
 
 So $(a,b)$ is an allowed pair, and $\theta_1f_1+\theta_2f_2=\alpha a-\beta b\in A_p$. The set of
-the $(a,b,\alpha,\beta)$ with $(a,b)$ an allowed pair, $\alpha,\beta\geq0$ and
+the $(a,b,\alpha,\beta)$ with $(a,b)$ an allowed pair, $\alpha,\beta\geq0$, and
 $\alpha^q+\beta^q\leq1$ is a closed subset of $B_{X^*}\times B_{X^*}\times[0,1]^2$ for the weak*
 topology on $B_{X^*}$. Hence it is compact ({prf:ref}`thm-banach-alaoglu`), and $A_p$ is its
 image under the continuous map $(a,b,\alpha,\beta)\mapsto\alpha a-\beta b$.
 
 (3) By (1) we have $|f(x)|\leq\|jx\|\leq\|x\|$ for $f\in A_p$ and $x\in X$, so
 $A_p\subseteq B_{X^*}$. If $A_p=B_{X^*}$, then $j$ is isometric by (1). Suppose that there is an
-$f_0\in B_{X^*}$ that does not belong to $A_p$. By (2), {prf:ref}`thm-separation` and
+$f_0\in B_{X^*}$ that does not belong to $A_p$. By (2), {prf:ref}`thm-separation`, and
 {prf:ref}`prop-weak-continuous-functionals` there is an $x\in X$ with
 $f_0(x)>\max_{f\in A_p}f(x)=\|jx\|$. So $j$ is not isometric.
 :::
@@ -1232,7 +1232,7 @@ $H(s,t)\leq\rho s+\sigma t+\tau$ for all $s,t\geq0$ and equality at $(1,1)$. At 
 $(\lambda,\lambda)$ this says $\lambda H(1,1)\leq\lambda(\rho+\sigma)+\tau$ for $\lambda\geq0$,
 with equality for $\lambda=1$. Hence $\tau=0$ and $\rho+\sigma=H(1,1)=\|\,|f|\,\|^q\leq1$.
 Moreover $\rho\geq H(1,0)=\|u\|^q>0$ and $\sigma\geq\|v\|^q>0$. Let $\alpha=\rho^{1/q}$,
-$\beta=\sigma^{1/q}$, $a=\alpha^{-1}u$ and $b=\beta^{-1}v$. Then $f=\alpha a-\beta b$, and for
+$\beta=\sigma^{1/q}$, $a=\alpha^{-1}u$, and $b=\beta^{-1}v$. Then $f=\alpha a-\beta b$, and for
 $s,t\in\mathbb{R}$
 
 $$
@@ -1320,7 +1320,7 @@ each variable if the other two are fixed, but it is not concave.
 
 :::{prf:proof}
 Continuity at $0$ follows from $0\leq g(t)\leq4(t_1+t_2+t_3)$. Let $t\in[0,\infty)^3$ be
-nonzero, $s=t_1+t_2+t_3$, $x=(t_1-t_2)/s$ and $y=t_3/s$. Then $|x|\leq1-y\leq1$. A calculation
+nonzero, $s=t_1+t_2+t_3$, $x=(t_1-t_2)/s$, and $y=t_3/s$. Then $|x|\leq1-y\leq1$. A calculation
 gives
 
 $$
@@ -1580,7 +1580,7 @@ for $z\in Z$ and $x\in X$. So $ST$ and $TS$ are the identity maps, and $S=T^{-1}
 It remains to prove $\|T\|\geq\frac{m+3}{m+1}$ and $\|S\|\geq1$. Let $x\in X$ and $u\in X^*$
 with $\|x\|=\|u\|=u(x)=1$. Then $\|Sf(x,0)\|=\|ei(x)\|=1=\|f(x,0)\|$. Let $z=|i(x)|$, so that
 $\|z\|=1$. Let $u_+$ and $u_-$ be the contractive lattice homomorphisms $Z\to\mathbb{R}$ with
-$u_\pm i=\pm u$. The functional $\frac12(u_++u_-)$ has norm at most $1$, vanishes on $i(X)$ and
+$u_\pm i=\pm u$. The functional $\frac12(u_++u_-)$ has norm at most $1$, vanishes on $i(X)$, and
 has the value $1$ at $z$. So there is a $w\in Y^*$ with $\|w\|\leq1$ and $w(qz)=1$. In
 particular $\|qz\|=1$. The functional $(x',y')\mapsto u(x')+w(y')$ on $X\oplus_1Y$ is a
 contraction. Let $\omega$ be its extension to a contractive lattice homomorphism of
@@ -1622,7 +1622,7 @@ take $J=W$ and $R=W^{-1}P$. The last assertion is given here without proof.
 Let $M\neq\{0\}$ be a finite-dimensional subspace of $E$, let $G=J(M)$ and $0<\varepsilon<1$.
 
 *There are a Banach space $U$ with a finite unconditional basis of constant $1$ and linear
-maps $A\colon G\to U$ and $B\colon U\to L$ with $\|A\|\leq1+\varepsilon$, $\|B\|\leq1$ and
+maps $A\colon G\to U$ and $B\colon U\to L$ with $\|A\|\leq1+\varepsilon$, $\|B\|\leq1$, and
 $\|BAg-g\|\leq\varepsilon\|g\|$ for $g\in G$.* Let $u$ be the sum of the moduli of the elements
 of a basis of $G$. Then $G\subseteq L_u$. By {prf:ref}`prop-principal-ideals` and
 {prf:ref}`thm-kakutani-am` we can identify $L_u$ with a space $C(K)$ such that $u$ is the
@@ -1732,7 +1732,7 @@ The norms $\|J-Q_NJ\|$ decrease. Suppose that they do not tend to $0$. Then ther
 with $\|J-Q_NJ\|>2\eta$ for all $N$. Let $Q_0=0$ and $N_0=0$. By induction we find $x_r\in B_X$
 and $N_r>N_{r-1}$ for $r\geq1$ with $\|Jx_r-Q_{N_{r-1}}Jx_r\|>2\eta$ and $\|P_rJx_r\|>\eta$,
 where $P_r=Q_{N_r}-Q_{N_{r-1}}$. Let $\varphi_r\in W^*$ with $\|\varphi_r\|\leq1$,
-$\varphi_r=\varphi_rP_r$ and $\varphi_r(Jx_r)>\eta$. Since $\sum_r\|P_rw\|\leq\|w\|$ for
+$\varphi_r=\varphi_rP_r$, and $\varphi_r(Jx_r)>\eta$. Since $\sum_r\|P_rw\|\leq\|w\|$ for
 $w\in W$, the formula $Cw=(\varphi_r(w))_r$ defines a contraction $C\colon W\to\ell^1$. The unit
 ball $B_X$ is weakly compact ({prf:ref}`thm-kakutani`), so the set $CJ(B_X)$ is weakly
 compact in $\ell^1$, and it is norm compact by {prf:ref}`prop-ell1`. Hence the supremum
@@ -1750,7 +1750,7 @@ isomorphism of $X$ onto a complemented subspace of $Q_NW$.
 :label: lem-free-lattice-direct-sum
 
 Let $\mathcal{D}$ be a convexity type such that $\mathbb{R}$ is $\mathcal{D}$-convex, let $E$,
-$F$ and $H$ be Banach spaces and
+$F$, and $H$ be Banach spaces and
 $U\colon\mathrm{FBL}_{\mathcal{D}}[E]\to\mathrm{FBL}_{\mathcal{D}}[F]$ a lattice isomorphism.
 There is a lattice isomorphism
 
@@ -1793,7 +1793,7 @@ $\mathrm{FBL}^{(p)}[B]$ for all $p$ with $1\leq p\leq\infty$.
 
 :::{prf:proof}
 Let $X$ be the space of {prf:ref}`prop-reflexive-not-complemented`. Let
-$Z=\mathrm{FBL}[X]$, $Y$ and $Z_m$ be as in {prf:ref}`thm-free-lattice-splitting`, and let
+$Z=\mathrm{FBL}[X]$, $Y$, and $Z_m$ be as in {prf:ref}`thm-free-lattice-splitting`, and let
 $F=X\oplus_1Y$. Let
 
 $$
@@ -1833,10 +1833,10 @@ $\mathrm{FBL}^{(p)}[A]$ and $\mathrm{FBL}^{(p)}[B]$ are isometrically lattice is
 Free vector lattices are older than free Banach lattices: Baker described them in 1968 as
 lattices of continuous piecewise linear functions on powers of the real line
 {cite:p}`Baker1968`. De Pagter and Wickstead introduced the free Banach lattice over a set in
-2015 (Definition 4.1 of {cite}`DePagterWickstead2015`), and Avilés, Rodríguez and Tradacete the
+2015 (Definition 4.1 of {cite}`DePagterWickstead2015`), and Avilés, Rodríguez, and Tradacete the
 one over a Banach space in 2018, with the norm of {prf:ref}`thm-free-p-convex` for $p=1$ and
 $C=\{0\}$ (Theorem 2.5 of {cite}`AvilesRodriguezTradacete2018`). Troitsky gave short
-constructions of both {cite:p}`Troitsky2019`. In 2022 Jardón-Sánchez, Laustsen, Taylor, Tradacete
+constructions of both {cite:p}`Troitsky2019`. In 2022 Jardón-Sánchez, Laustsen, Taylor, Tradacete,
 and Troitsky showed that free lattices exist for classes given by further inequalities (Theorem
 3.3 of {cite}`JardonSanchezEtAl2022`) and found the norm for $p>1$ (Theorems 5.3 and 6.1 of
 {cite}`JardonSanchezEtAl2022`); for the definition by a supremum over a class of Banach lattices
@@ -1853,7 +1853,7 @@ and Nikishin (the proof of Theorem 6.1 of {cite}`JardonSanchezEtAl2022`; Proposi
 3.3 and the proof of Theorem 3.2 of {cite}`DeJeuJiang2026`); the argument given here is direct.
 
 The construction in countably many steps, the formula with the infimum, the reduction to
-finite-dimensional subspaces and the consequences of these results are from a preprint of Lupini
+finite-dimensional subspaces, and the consequences of these results are from a preprint of Lupini
 of 2026, posted on Zenodo {cite:p}`LupiniFreeNorm2026`. Some of its proofs are replaced here by
 shorter ones, based on {prf:ref}`prop-implication-transfer`, which is the common part of several
 of them. The preprint states {prf:ref}`prop-limits-convexity` and
@@ -1884,7 +1884,7 @@ necessary for the norm of an element $jx$ (Example 6.3 of {cite}`LupiniFreeNorm2
 De Jeu and Jiang proved {prf:ref}`prop-free-canonical-map` and raised two questions about it:
 for a convenient general criterion for $j$ to be isometric if $C\neq\{0\}$ (remark after
 Corollary 5.11 of {cite}`DeJeuJiang2026`), and whether $X$ is $\mathcal{D}$-convex if $X$ is a
-Banach lattice, $C=X_+$ and $j$ is isometric (Remark 5.15 of {cite}`DeJeuJiang2026`). A second
+Banach lattice, $C=X_+$, and $j$ is isometric (Remark 5.15 of {cite}`DeJeuJiang2026`). A second
 preprint of Lupini of 2026 answers the second question in the negative; it contains the results
 of [](#sec-isometric-canonical-maps) {cite:p}`LupiniIsometricMaps2026`. The formula with
 contractions into $\ell^p_2$ in {prf:ref}`thm-exact-dual-criterion` is the case $m=n=1$ of
@@ -1894,7 +1894,7 @@ oscillating term, homogeneous of degree $1$ and supported near the centre of the
 added to $(t_1^a+t_2^a+t_3^a)^{1/a}$ for some $a<1$ close to $1$ (Lemma 4.1 of
 {cite}`LupiniIsometricMaps2026`). For the duality of convexity and concavity see also
 García-Sánchez (Theorem 4.1 of {cite}`GarciaSanchez2026`). The space of
-{prf:ref}`ex-upper-estimate-not-isometric` was found by García-Sánchez, Leung, Taylor and
+{prf:ref}`ex-upper-estimate-not-isometric` was found by García-Sánchez, Leung, Taylor, and
 Tradacete (Example 3.4 of {cite}`GarciaSanchezEtAl2026`); an earlier paper states its property
 without proof (Remark 3.4 of {cite}`GarciaSanchezEtAl2025`).
 
@@ -1903,10 +1903,10 @@ isometrically isomorphic free complex Banach lattices (Proposition 4.1 and Corol
 {cite}`HeviaTradacete2023`); that the two spaces need not be isomorphic had been shown by
 Bourgain in 1986 {cite:p}`Bourgain1986`. They asked whether the free Banach lattice determines a
 real Banach space (Section 1 and Remark 4.3 of {cite}`HeviaTradacete2023`), a question repeated
-by García-Sánchez, de Hevia and Tradacete (the question after Theorem 4.4 of
-{cite}`GarciaSanchezHeviaTradacete2024`). Oikhberg, Taylor, Tradacete and Troitsky settled the
+by García-Sánchez, de Hevia, and Tradacete (the question after Theorem 4.4 of
+{cite}`GarciaSanchezHeviaTradacete2024`). Oikhberg, Taylor, Tradacete, and Troitsky settled the
 case $p=\infty$, raised the question for $1\leq p<\infty$ (Theorem 10.24 and Remark 10.25 of
-{cite}`OikhbergEtAl2026`) and proved the result on smooth dual spaces (Theorem 10.18 of
+{cite}`OikhbergEtAl2026`), and proved the result on smooth dual spaces (Theorem 10.18 of
 {cite}`OikhbergEtAl2026`). Laustsen and Tradacete asked the same question (Remark 6.12 of
 {cite}`LaustsenTradacete2026`) and showed how to pass from $p$ to larger exponents (Corollary
 6.8 of {cite}`LaustsenTradacete2026`). The negative answer of [](#sec-nonisomorphic-generators)
@@ -1914,17 +1914,17 @@ is from a third preprint of Lupini of 2026 {cite:p}`LupiniNonisomorphicSpaces202
 it for the types $\mathcal{D}_p$ with $1\leq p<\infty$ and leaves open whether the two lattices
 are isometrically lattice isomorphic. None of the three preprints has been refereed. For $m=0$
 and $\mathcal{D}=\mathcal{D}_1$ the homomorphism $b$ in the proof of
-{prf:ref}`thm-free-lattice-splitting` occurs in a paper of Avilés, Martínez-Cervantes, Rodríguez
+{prf:ref}`thm-free-lattice-splitting` occurs in a paper of Avilés, Martínez-Cervantes, Rodríguez,
 and Tradacete (the proof of Proposition 2.3 of {cite}`AvilesEtAl2022`). That $X$ is complemented
 in $\mathrm{FBL}[X]$ if it is isomorphic to a complemented subspace of a Banach lattice was
 shown by de Hevia and Tradacete (Proposition 3.1 of {cite}`HeviaTradacete2025`).
 
 Local unconditional structure is used here in the sense of Gordon and Lewis, who studied it in
 1974 {cite:p}`GordonLewis1974`. Its connection with complemented subspaces of Banach lattices is
-due to Figiel, Johnson and Tzafriri (Remark 2.3 of {cite}`FigielJohnsonTzafriri1975`). Kalton
+due to Figiel, Johnson, and Tzafriri (Remark 2.3 of {cite}`FigielJohnsonTzafriri1975`). Kalton
 and Peck constructed their spaces in 1979, in a study of twisted sums {cite:p}`KaltonPeck1979`,
-and Johnson, Lindenstrauss and Schechtman proved in 1980 that the infinite-dimensional space has
+and Johnson, Lindenstrauss, and Schechtman proved in 1980 that the infinite-dimensional space has
 infinite local unconditional constant {cite:p}`JohnsonLindenstraussSchechtman1980`. Gordon,
-Junge, Meyer and Reisner refined this proof to obtain
+Junge, Meyer, and Reisner refined this proof to obtain
 {prf:ref}`thm-kalton-peck-local-unconditional` in 2011 (Section 2 and Theorem 1 of
 {cite}`GordonEtAl2011`).

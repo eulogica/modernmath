@@ -18,8 +18,8 @@ continuous open surjections, are stable under products
 For an equivalence relation $R$ on a set $X$, $X/R$ is the set of its classes and
 $\pi\colon X\to X/R$ the canonical map; a set $A\subseteq X$ is *saturated* if it is
 a union of classes. For a map $f\colon X\to Y$, $E(f)$ is the equivalence relation
-$f(x)=f(x')$ on $X$. Homeomorphisms, products and open and closed maps are those of
-{prf:ref}`def-homeomorphism`, {prf:ref}`def-product-topology`
+$f(x)=f(x')$ on $X$. Homeomorphisms, products, and open and closed maps are those of
+{prf:ref}`def-homeomorphism`, {prf:ref}`def-product-topology`,
 and {prf:ref}`def-open-closed-map`.
 
 :::{prf:definition} Quotient space
@@ -75,7 +75,7 @@ inverse images of open sets are open exactly for open sets
 :::{prf:proposition} Maps from a quotient
 :label: prop-quotient-universal
 
-Let $X$, $Y$ and $Z$ be topological spaces.
+Let $X$, $Y$, and $Z$ be topological spaces.
 
 1. If $f\colon X\to Y$ is a quotient map, a map $g\colon Y\to Z$ is continuous if and
    only if $g\circ f$ is continuous.
@@ -102,7 +102,7 @@ so $h$ is continuous by the first part.
 :::{prf:proposition} Composites of quotient maps
 :label: prop-quotient-map-composition
 
-Let $X$, $Y$ and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$
+Let $X$, $Y$, and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$
 maps.
 
 1. If $f$ and $g$ are quotient maps, so is $g\circ f$.
@@ -154,7 +154,7 @@ hence in $U$; the map is surjective because $f$ is, and continuous.
 :label: def-open-quotient-map
 
 Let $X$ and $Y$ be topological spaces. A map $f\colon X\to Y$ is an
-*open quotient map* if it is surjective, continuous and open. An equivalence relation $R$ on $X$ is
+*open quotient map* if it is surjective, continuous, and open. An equivalence relation $R$ on $X$ is
 *open* if the canonical map $\pi\colon X\to X/R$ is open, that is, if $\pi$ is an
 open quotient map.
 :::
@@ -162,7 +162,7 @@ open quotient map.
 :::{prf:proposition} Open quotient maps
 :label: prop-open-quotient-maps
 
-Let $X$, $Y$ and $Z$ be topological spaces.
+Let $X$, $Y$, and $Z$ be topological spaces.
 
 1. Every open quotient map is a quotient map, and if $f\colon X\to Y$ and
    $g\colon Y\to Z$ are open quotient maps, so is $g\circ f$.
@@ -176,7 +176,7 @@ Let $X$, $Y$ and $Z$ be topological spaces.
 
 :::{prf:proof}
 An open quotient map is a quotient map by {prf:ref}`prop-quotient-criteria`, and
-composites of surjective, continuous and open maps are surjective, continuous and open
+composites of surjective, continuous, and open maps are surjective, continuous, and open
 ({prf:ref}`prop-continuous-composition` and {prf:ref}`prop-open-closed-maps`). In the
 second part the product map is surjective and continuous
 ({prf:ref}`prop-product-continuity`). The image of an elementary set
@@ -223,12 +223,12 @@ and proves the equivalence with {prf:ref}`def-quotient-map` (Proposition 2.4.3 o
 
 The statements of this entry are formalised in Mathlib. In the folder
 `Mathlib/Topology` they are in the files `Defs/Basic.lean` and
-`Defs/Induced.lean` (by Johannes Hölzl, Mario Carneiro and Jeremy Avigad),
-`Constructions.lean`, `Constructions/SumProd.lean` and
-`Maps/Basic.lean` (by Johannes Hölzl, Mario Carneiro and Patrick Massot),
+`Defs/Induced.lean` (by Johannes Hölzl, Mario Carneiro, and Jeremy Avigad),
+`Constructions.lean`, `Constructions/SumProd.lean`, and
+`Maps/Basic.lean` (by Johannes Hölzl, Mario Carneiro, and Patrick Massot),
 `Homeomorph/Defs.lean` and `Homeomorph/Lemmas.lean` (by Johannes Hölzl,
-Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton),
-`ContinuousMap/Basic.lean` (by Nicolò Cavalleri) and
+Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou, and Reid Barton),
+`ContinuousMap/Basic.lean` (by Nicolò Cavalleri), and
 `Maps/OpenQuotient.lean` (by Yury Kudryashov).
 Mathlib describes an equivalence relation on a type as a *setoid*, and the
 canonical map onto the quotient as `Quotient.mk'`; the relation $E(f)$ is the

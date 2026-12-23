@@ -1,5 +1,5 @@
 ---
-description: "Polish groups: definition, compatible and left-invariant metrics, metrizability, completion, and examples from permutations, isometries, homeomorphisms and unitary operators."
+description: "Polish groups: definition, compatible and left-invariant metrics, metrizability, completion, and examples from permutations, isometries, homeomorphisms, and unitary operators."
 ---
 
 (sec-polish-groups)=
@@ -65,7 +65,7 @@ The following are Polish groups.
    $\mathbb{T}$, and the additive group of a separable Banach space.
 1. The groups $\mathrm{GL}(n,\mathbb{K})$ and $\mathrm{SL}(n,\mathbb{K})$ for
    $\mathbb{K}=\mathbb{R}$ or $\mathbb{C}$, the compact groups $U(n)$, $O(n)$,
-   $SU(n)$ and $SO(n)$, and more generally all second countable Lie groups.
+   $SU(n)$, and $SO(n)$, and more generally all second countable Lie groups.
 1. The unitary group $U(H)$ of a separable infinite-dimensional complex
    Hilbert space $H$, with the strong (equivalently, the weak) operator
    topology. A compatible complete metric is
@@ -104,7 +104,7 @@ $\prod_nG_n$.
 :::{prf:remark}
 :label: rem-not-locally-compact
 
-The groups $U(H)$, $O(H)$ and $S_\infty$ are not locally compact, and neither is
+The groups $U(H)$, $O(H)$, and $S_\infty$ are not locally compact, and neither is
 $H([0,1])$. Locally compact
 Polish groups are the subject of [](#sec-locally-compact).
 :::
@@ -130,6 +130,6 @@ of measure-preserving transformations in 1944 {cite:p}`Halmos1944`.
 
 Descriptive set theory made Polish groups a subject in its own right. The entry follows the
 books of Kechris (Section 9 of {cite}`Kechris1995`), of Becker and Kechris (Chapter 1 of
-{cite}`BeckerKechris1996`) and of Gao (Chapter 2 of {cite}`Gao2009`). The completion of
+{cite}`BeckerKechris1996`), and of Gao (Chapter 2 of {cite}`Gao2009`). The completion of
 {prf:ref}`prop-completion` is stated in the last two; it is the completion for the two-sided
 uniformity of [](#sec-group-completions).

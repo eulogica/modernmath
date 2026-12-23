@@ -8,9 +8,9 @@ that holds on a comeagre set holds at some point: this is the source of the
 existence proofs by category. Completely metrizable spaces
 ({prf:ref}`thm-baire-category`) and locally compact Hausdorff spaces
 ({prf:ref}`thm-baire-locally-compact`) are Baire spaces. This entry sets out
-the $G_\delta$ sets ({prf:ref}`def-gdelta`), the nowhere dense, meagre and
+the $G_\delta$ sets ({prf:ref}`def-gdelta`), the nowhere dense, meagre, and
 comeagre sets ({prf:ref}`def-nowhere-dense` and
-{prf:ref}`prop-nowhere-dense`, {prf:ref}`prop-meagre` and {prf:ref}`prop-comeagre`)
+{prf:ref}`prop-nowhere-dense`, {prf:ref}`prop-meagre`, and {prf:ref}`prop-comeagre`),
 and the Baire spaces ({prf:ref}`def-baire-space`): their characterisations
 ({prf:ref}`prop-baire-space-equivalences`), their behaviour under countable
 operations ({prf:ref}`prop-baire-countable` and {prf:ref}`prop-baire-comeagre`),
@@ -105,7 +105,7 @@ $x\in F$, so $F=\bigcap_nB_n$.
 :::{prf:proposition}
 :label: prop-continuity-gdelta
 
-Let $X$ be a topological space, $Y$ a metrizable space and $f\colon X\to Y$ a map.
+Let $X$ be a topological space, $Y$ a metrizable space, and $f\colon X\to Y$ a map.
 The set of points of $X$ at which $f$ is continuous is a $G_\delta$ set.
 :::
 
@@ -363,7 +363,7 @@ nonempty. Dense $G_\delta$ sets are comeagre by {prf:ref}`prop-comeagre` (2).
 :::{prf:theorem}
 :label: thm-baire-closed-cover
 
-Let $X$ be a Baire space, $G\subseteq X$ a dense $G_\delta$ set and $(F_i)_{i\in I}$
+Let $X$ be a Baire space, $G\subseteq X$ a dense $G_\delta$ set, and $(F_i)_{i\in I}$
 a countable family of closed subsets of $X$ with $G\subseteq\bigcup_iF_i$. Then
 $\bigcup_i\operatorname{int}(F_i)$ is dense in $X$. In particular, if countably many
 closed sets cover $X$, the union of their interiors is dense, and if moreover $X$
@@ -494,9 +494,9 @@ The text follows Kechris's book on descriptive set theory (Sections 3 and 8 of
 The statements of this entry are formalised in Mathlib, in the files
 `Mathlib/Topology/GDelta/Basic.lean` (by Sébastien Gouëzel and Yury
 Kudryashov), `Mathlib/Topology/GDelta/MetrizableSpace.lean` (Gouëzel,
-Kudryashov and Aaron Liu), `Mathlib/Topology/Separation/GDelta.lean`
+Kudryashov, and Aaron Liu), `Mathlib/Topology/Separation/GDelta.lean`
 (Johannes Hölzl and Mario Carneiro), `Mathlib/Topology/Baire/Lemmas.lean`
 (Gouëzel), `Mathlib/Topology/Baire/LocallyCompactRegular.lean` (Damien
-Thomine) and `Mathlib/Topology/Baire/BaireMeasurable.lean` (Felix
+Thomine), and `Mathlib/Topology/Baire/BaireMeasurable.lean` (Felix
 Weilacher), with the class of Baire spaces in
-`Mathlib/Topology/Defs/Basic.lean` (Hölzl, Carneiro and Jeremy Avigad).
+`Mathlib/Topology/Defs/Basic.lean` (Hölzl, Carneiro, and Jeremy Avigad).

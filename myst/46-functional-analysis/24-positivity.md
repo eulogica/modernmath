@@ -19,7 +19,7 @@ $a^{1/2}$.
 
 :::{prf:proof}
 Let $f(t)=\sqrt t$ on $[0,\|a\|]\supseteq\sigma(a)$. Then $b=f(a)$ is
-self-adjoint, $\sigma(b)=f(\sigma(a))\subseteq[0,\infty)$ and $b^2=a$ by
+self-adjoint, $\sigma(b)=f(\sigma(a))\subseteq[0,\infty)$, and $b^2=a$ by
 {prf:ref}`cor-functional-calculus`. If $c$ is another positive square
 root of $a$, then $c=f(c^2)=f(a)=b$ by the same corollary.
 :::

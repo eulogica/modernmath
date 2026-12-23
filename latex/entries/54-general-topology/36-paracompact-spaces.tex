@@ -61,7 +61,7 @@ inverse images of the $A_i$ under the projection of $X\times Y$ to $X$, which is
 \uses{def:locally-finite-family, def:relative-continuity, def:continuous-map}
 \source{\cite[Chapter~I, \S3, no.~2, Proposition~4]{Bourbaki1989};
   \cite[Proposition~2.1.13]{Engelking1989}}
-Let $X$ and $Y$ be topological spaces, $(A_i)_{i\in I}$ a locally finite family of closed subsets of $X$ and
+Let $X$ and $Y$ be topological spaces, $(A_i)_{i\in I}$ a locally finite family of closed subsets of $X$, and
 $f\colon X\to Y$ a map that is continuous on $A_i$ for every $i\in I$. Then $f$ is continuous on
 $\bigcup_{i\in I}A_i$. In particular $f$ is continuous if $\bigcup_{i\in I}A_i=X$.
 \end{proposition}
@@ -107,7 +107,7 @@ open refinement} of $(U_i)$.
 \begin{proposition}[Precise refinements]\label{prop:paracompact-refinements}
 \uses{def:paracompact-space, def:locally-finite-family}
 \source{\cite[Remark~5.1.7]{Engelking1989}}
-Let $X$ be a paracompact space, $F\subseteq X$ a closed set and $(U_i)_{i\in I}$ a family of open sets with
+Let $X$ be a paracompact space, $F\subseteq X$ a closed set, and $(U_i)_{i\in I}$ a family of open sets with
 $F\subseteq\bigcup_{i\in I}U_i$. Then there is a locally finite family $(V_i)_{i\in I}$ of open sets, with the same
 index set, such that $V_i\subseteq U_i$ for every $i\in I$ and $F\subseteq\bigcup_{i\in I}V_i$.
 \end{proposition}
@@ -260,4 +260,4 @@ paracompact $R_1$ spaces; for Hausdorff spaces it is Dieudonné's first theorem.
 The statements are formalised in Mathlib, in the files \texttt{Topology/LocallyFinite.lean} and
 \texttt{Topology/Compactness/LocallyFinite.lean}, by Yury Kudryashov,
 \texttt{Topology/Compactness/Paracompact.lean}, by Reid Barton and Yury Kudryashov, and
-\texttt{Topology/Compactness/SigmaCompact.lean}, by Johannes Hölzl, Mario Carneiro and Yury Kudryashov.
+\texttt{Topology/Compactness/SigmaCompact.lean}, by Johannes Hölzl, Mario Carneiro, and Yury Kudryashov.

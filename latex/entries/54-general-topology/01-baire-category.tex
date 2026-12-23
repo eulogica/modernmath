@@ -7,9 +7,9 @@ that holds on a comeagre set holds at some point: this is the source of the
 existence proofs by category. Completely metrizable spaces
 (Theorem~\ref{thm:baire-category}) and locally compact Hausdorff spaces
 (Theorem~\ref{thm:baire-locally-compact}) are Baire spaces. This entry sets out
-the $G_\delta$ sets (Definition~\ref{def:gdelta}), the nowhere dense, meagre and
+the $G_\delta$ sets (Definition~\ref{def:gdelta}), the nowhere dense, meagre, and
 comeagre sets (Definition~\ref{def:nowhere-dense} and
-Propositions~\ref{prop:nowhere-dense}, \ref{prop:meagre} and~\ref{prop:comeagre})
+Propositions~\ref{prop:nowhere-dense}, \ref{prop:meagre}, and~\ref{prop:comeagre}),
 and the Baire spaces (Definition~\ref{def:baire-space}): their characterisations
 (Proposition~\ref{prop:baire-space-equivalences}), their behaviour under countable
 operations (Propositions~\ref{prop:baire-countable} and~\ref{prop:baire-comeagre}),
@@ -107,7 +107,7 @@ $x\in F$, so $F=\bigcap_nB_n$.
 \begin{proposition}\label{prop:continuity-gdelta}
 \uses{def:gdelta}
 \source{\cite[Proposition~3.6]{Kechris1995}}
-Let $X$ be a topological space, $Y$ a metrizable space and $f\colon X\to Y$ a map.
+Let $X$ be a topological space, $Y$ a metrizable space, and $f\colon X\to Y$ a map.
 The set of points of $X$ at which $f$ is continuous is a $G_\delta$ set.
 \end{proposition}
 
@@ -377,7 +377,7 @@ nonempty. Dense $G_\delta$ sets are comeagre by Proposition~\ref{prop:comeagre}~
 
 \begin{theorem}\label{thm:baire-closed-cover}
 \uses{def:baire-space, def:gdelta, prop:baire-countable, prop:nowhere-dense, prop:gdelta-operations}
-Let $X$ be a Baire space, $G\subseteq X$ a dense $G_\delta$ set and $(F_i)_{i\in I}$
+Let $X$ be a Baire space, $G\subseteq X$ a dense $G_\delta$ set, and $(F_i)_{i\in I}$
 a countable family of closed subsets of $X$ with $G\subseteq\bigcup_iF_i$. Then
 $\bigcup_i\operatorname{int}(F_i)$ is dense in $X$. In particular, if countably many
 closed sets cover $X$, the union of their interiors is dense, and if moreover $X$
@@ -503,9 +503,9 @@ The text follows Kechris's book on descriptive set theory \cite[Sections~3 and~8
 The statements of this entry are formalised in Mathlib, in the files
 \texttt{Mathlib/Topology/GDelta/Basic.lean} (by Sébastien Gouëzel and Yury
 Kudryashov), \texttt{Mathlib/Topology/GDelta/MetrizableSpace.lean} (Gouëzel,
-Kudryashov and Aaron Liu), \texttt{Mathlib/Topology/Separation/GDelta.lean}
+Kudryashov, and Aaron Liu), \texttt{Mathlib/Topology/Separation/GDelta.lean}
 (Johannes Hölzl and Mario Carneiro), \texttt{Mathlib/Topology/Baire/Lemmas.lean}
 (Gouëzel), \texttt{Mathlib/Topology/Baire/LocallyCompactRegular.lean} (Damien
-Thomine) and \texttt{Mathlib/Topology/Baire/BaireMeasurable.lean} (Felix
+Thomine), and \texttt{Mathlib/Topology/Baire/BaireMeasurable.lean} (Felix
 Weilacher), with the class of Baire spaces in
-\texttt{Mathlib/Topology/Defs/Basic.lean} (Hölzl, Carneiro and Jeremy Avigad).
+\texttt{Mathlib/Topology/Defs/Basic.lean} (Hölzl, Carneiro, and Jeremy Avigad).

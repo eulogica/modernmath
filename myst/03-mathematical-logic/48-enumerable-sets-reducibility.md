@@ -5,7 +5,7 @@ A set is computable if a computable function decides membership in it, and enume
 if it is the domain of a partial recursive function: for its elements a computation
 stops, for other elements it does not ({prf:ref}`def-computable-set`
 and {prf:ref}`def-enumerable-set`). After closure properties of the two classes
-({prf:ref}`prop-computable-set-closure`, {prf:ref}`prop-merging-partial-functions`
+({prf:ref}`prop-computable-set-closure`, {prf:ref}`prop-merging-partial-functions`,
 and {prf:ref}`prop-enumerable-set-closure`), the entry proves that a nonempty set is
 enumerable if and only if a computable function lists its elements
 ({prf:ref}`thm-enumerable-characterisation`), and that a set is computable if and
@@ -17,7 +17,7 @@ problem ({prf:ref}`thm-halting-problem`). Many-one reducibility compares decisio
 problems: $A$ is reducible to $B$ if a computable function translates questions about
 $A$ into questions about $B$ ({prf:ref}`def-many-one-reducibility`). Its basic
 properties are in {prf:ref}`prop-many-one-preorder`,
-{prf:ref}`prop-many-one-preserves` and {prf:ref}`prop-many-one-bijection`. The halting problem
+{prf:ref}`prop-many-one-preserves`, and {prf:ref}`prop-many-one-bijection`. The halting problem
 is the largest enumerable set in this comparison
 ({prf:ref}`prop-halting-complete`). Every subset of a nonempty encoded set is
 equivalent to a set of natural numbers
@@ -28,9 +28,9 @@ semilattice ({prf:ref}`def-many-one-degree`,
 {prf:ref}`thm-many-one-semilattice`), whose smallest elements are described in
 {prf:ref}`prop-many-one-computable-degrees`.
 
-In this entry $X$, $Y$ and $Z$ are encoded sets with codings
+In this entry $X$, $Y$, and $Z$ are encoded sets with codings
 $x\mapsto\ulcorner x\urcorner$ ({prf:ref}`def-primitive-recursive`), for
-instance $\mathbb{N}=\{0,1,2,\dots\}$, $\mathbb{N}^n$ or the set of finite sequences
+instance $\mathbb{N}=\{0,1,2,\dots\}$, $\mathbb{N}^n$, or the set of finite sequences
 of natural numbers. The notions of partial recursive and computable functions between
 encoded sets are those of {prf:ref}`def-partial-recursive`
 and {prf:ref}`def-computable-function`, $f\colon\subseteq X\to Y$ is a partial function
@@ -75,8 +75,8 @@ their union over all $s$ is $W_e$ (compare
 Let $X$ and $Y$ be encoded sets and let $A,B\subseteq X$ be computable.
 
 1. Every primitive recursive subset of $X$ is computable. In particular
-   $\emptyset$, $X$ and the finite subsets of $X$ are computable.
-1. The sets $X\setminus A$, $A\cap B$ and $A\cup B$ are computable.
+   $\emptyset$, $X$, and the finite subsets of $X$ are computable.
+1. The sets $X\setminus A$, $A\cap B$, and $A\cup B$ are computable.
 1. If $h\colon Y\to X$ is computable, then $h^{-1}(A)=\{y\in Y:h(y)\in A\}$ is
    computable.
 1. If $g,h\colon X\to Y$ are computable, then so is the function with value $g(x)$
@@ -91,11 +91,11 @@ Let $X$ and $Y$ be encoded sets and let $A,B\subseteq X$ be computable.
 (1) The characteristic function of a primitive recursive subset of $X$ is primitive
 recursive, so it is computable by {prf:ref}`prop-partial-recursive-closure`(1).
 For $a\in X$ the set $\{a\}=\{x\in X:x=a\}$ is primitive recursive, and so are finite
-unions of such sets, $X$ and $\emptyset=X\setminus X$, by
+unions of such sets, $X$, and $\emptyset=X\setminus X$, by
 {prf:ref}`prop-primitive-recursive-encoded`(3).
 
 (2) We have $\chi_{X\setminus A}(x)=1\mathbin{\dot-}\chi_A(x)$,
-$\chi_{A\cap B}(x)=\min(\chi_A(x),\chi_B(x))$ and
+$\chi_{A\cap B}(x)=\min(\chi_A(x),\chi_B(x))$, and
 $\chi_{A\cup B}(x)=\max(\chi_A(x),\chi_B(x))$, and
 {prf:ref}`prop-partial-recursive-closure`(2) applies.
 
@@ -231,7 +231,7 @@ enumerable ({prf:ref}`prop-enumerable-set-closure`(2)).
 implication from (1) to (2) for the encoded set $\mathbb{N}\times X$ and its subset
 $R$ gives a primitive recursive relation
 $Q\subseteq\mathbb{N}\times(\mathbb{N}\times X)$ such that $(n,x)\in R$ if and only if
-$(s,(n,x))\in Q$ for some $s$. For $m\in\mathbb{N}$ let $s=(m)_0$, $n=((m)_1)_0$ and
+$(s,(n,x))\in Q$ for some $s$. For $m\in\mathbb{N}$ let $s=(m)_0$, $n=((m)_1)_0$, and
 $i=((m)_1)_1$. Let $h(m)=x$ if $i$ is the code of an element $x\in X$ and
 $(s,(n,x))\in Q$, and let $h(m)=a$ otherwise. The function $h$ is primitive recursive:
 the function $\mathbb{N}\to X_\uparrow$ that maps $i=\ulcorner x\urcorner$ to $x$ and
@@ -259,7 +259,7 @@ $x\mapsto\mu m\,(1\mathbin{\dot-}\chi_Q(m,x)=0)$ is a partial recursive function
 :::{prf:corollary} Images
 :label: cor-enumerable-image
 
-Let $X$ and $Y$ be encoded sets, let $f\colon\subseteq X\to Y$ be partial recursive
+Let $X$ and $Y$ be encoded sets, let $f\colon\subseteq X\to Y$ be partial recursive,
 and let $A\subseteq X$ be enumerable. The set $f(A)=\{f(x):x\in A,\ f(x)\downarrow\}$
 is enumerable. In particular, if $R\subseteq Y\times X$ is enumerable, then the
 projection $\{x\in X:(y,x)\in R\text{ for some }y\in Y\}$ is enumerable.
@@ -307,7 +307,7 @@ computable.
 
 :::{prf:proof}
 (1) Let $I=\{e\in\mathbb{N}:\varphi_e\in\mathcal{C}\}$, let $f\in\mathcal{C}$ be
-partial recursive and let $g\colon\subseteq\mathbb{N}\to\mathbb{N}$ be partial
+partial recursive, and let $g\colon\subseteq\mathbb{N}\to\mathbb{N}$ be partial
 recursive. Let
 $$
 \psi(e,x)\simeq
@@ -365,7 +365,7 @@ $\varphi_e(x)\downarrow$, and for the input $x=e$, are in {prf:ref}`prop-halting
 :::{prf:definition} Many-one and one-one reducibility
 :label: def-many-one-reducibility
 
-Let $X$ and $Y$ be encoded sets, $A\subseteq X$ and $B\subseteq Y$.
+Let $X$ and $Y$ be encoded sets, $A\subseteq X$, and $B\subseteq Y$.
 
 1. $A$ is *many-one reducible* to $B$, written $A\leq_mB$, if there is a
    computable function $f\colon X\to Y$ such that for all $x\in X$
@@ -383,7 +383,7 @@ Let $X$ and $Y$ be encoded sets, $A\subseteq X$ and $B\subseteq Y$.
 :::{prf:proposition}
 :label: prop-many-one-preorder
 
-Let $X,Y,Z$ be encoded sets, $A\subseteq X$, $B\subseteq Y$ and $C\subseteq Z$.
+Let $X,Y,Z$ be encoded sets, $A\subseteq X$, $B\subseteq Y$, and $C\subseteq Z$.
 
 1. $A\leq_mA$ and $A\leq_1A$.
 1. If $A\leq_mB$ and $B\leq_mC$, then $A\leq_mC$. If $A\leq_1B$ and $B\leq_1C$,
@@ -451,8 +451,8 @@ H_x=\{e\in\mathbb{N}:\varphi_e(x)\downarrow\}\text{ for } x\in\mathbb{N}.
 $$
 
 1. If $X$ is an encoded set and $A\subseteq X$ is enumerable, then $A\leq_1K$,
-   $A\leq_1K_0$ and $A\leq_1H_x$ for every $x\in\mathbb{N}$.
-1. The sets $K$, $K_0$ and $H_x$, $x\in\mathbb{N}$, are enumerable, not computable,
+   $A\leq_1K_0$, and $A\leq_1H_x$ for every $x\in\mathbb{N}$.
+1. The sets $K$, $K_0$, and $H_x$, $x\in\mathbb{N}$, are enumerable, not computable,
    and one-one equivalent to each other, and their complements are not enumerable.
 1. A subset $A$ of an encoded set is enumerable if and only if $A\leq_mK$.
 
@@ -490,7 +490,7 @@ Let $X$ and $Y$ be encoded sets.
    For every $B\subseteq Y$ we have $h^{-1}(B)\equiv_1B$, and so $h^{-1}(B)\equiv_mB$.
 1. If the coding of $X$ is a bijection from $X$ to $\mathbb{N}$, then the coding
    and its inverse are computable. This is the case for $X=\mathbb{N}^n$ with $n\geq1$,
-   for $X=\mathbb{N}\sqcup\mathbb{N}$ and for the set $X=\mathbb{N}^{<\mathbb{N}}$ of
+   for $X=\mathbb{N}\sqcup\mathbb{N}$, and for the set $X=\mathbb{N}^{<\mathbb{N}}$ of
    finite sequences.
 :::
 
@@ -542,7 +542,7 @@ $A$.
 :::{prf:definition} Disjoint union of sets
 :label: def-many-one-join
 
-Let $X$ and $Y$ be encoded sets, $A\subseteq X$ and $B\subseteq Y$. The *disjoint
+Let $X$ and $Y$ be encoded sets, $A\subseteq X$, and $B\subseteq Y$. The *disjoint
 union*, or *join*, $A\oplus B$ is the subset of the encoded set $X\sqcup Y$ that
 consists of the copies of the elements of $A$ in $X$ and the copies of the elements of
 $B$ in $Y$. For $A,B\subseteq\mathbb{N}$ the coding of $\mathbb{N}\sqcup\mathbb{N}$
@@ -553,7 +553,7 @@ numbers.
 :::{prf:proposition} The join is a least upper bound
 :label: prop-many-one-join
 
-Let $X,Y,Z$ be encoded sets, $A\subseteq X$, $B\subseteq Y$ and $C\subseteq Z$.
+Let $X,Y,Z$ be encoded sets, $A\subseteq X$, $B\subseteq Y$, and $C\subseteq Z$.
 
 1. $A\leq_1A\oplus B$ and $B\leq_1A\oplus B$.
 1. $A\oplus B\leq_mC$ if and only if $A\leq_mC$ and $B\leq_mC$.
@@ -606,7 +606,7 @@ Let $A$ and $B$ be subsets of nonempty encoded sets.
 
 :::{prf:proof}
 (1) Let $A'\in\deg_m(A)$ and $B'\in\deg_m(B)$, so that $A',B'\subseteq\mathbb{N}$,
-$A'\equiv_mA$ and $B'\equiv_mB$. By {prf:ref}`prop-many-one-preorder`(5),
+$A'\equiv_mA$, and $B'\equiv_mB$. By {prf:ref}`prop-many-one-preorder`(5),
 $A'\leq_mB'$ if and only if $A\leq_mB$. This is the second statement. The first
 follows, since $\deg_m(A)=\deg_m(B)$ if and only if $A'\equiv_mB'$.
 
@@ -643,7 +643,7 @@ set $A\subseteq\mathbb{N}$ with $A\leq_m\emptyset$ is $\emptyset$, and the only 
 with $A\leq_m\mathbb{N}$ is $\mathbb{N}$.
 
 (2) Let $A\subseteq\mathbb{N}$ be computable and let $B\subseteq\mathbb{N}$,
-$B\neq\emptyset$ and $B\neq\mathbb{N}$. Choose $b\in B$ and
+$B\neq\emptyset$, and $B\neq\mathbb{N}$. Choose $b\in B$ and
 $c\in\mathbb{N}\setminus B$. The function with value $b$ on $A$ and $c$ outside $A$ is
 computable ({prf:ref}`prop-computable-set-closure`(4)), and it is a reduction
 of $A$ to $B$. So $A\leq_mB$. In particular, two computable sets other than
@@ -707,10 +707,10 @@ parts of {prf:ref}`prop-many-one-preserves` (Propositions 11.3.4 and 11.4.6 of
 % formalisation-note
 
 The statements of this entry are formalised in Mathlib, in the files
-`Mathlib/Computability/RE.lean`, `Mathlib/Computability/Halting.lean` (by Mario Carneiro) and
+`Mathlib/Computability/RE.lean`, `Mathlib/Computability/Halting.lean` (by Mario Carneiro), and
 `Mathlib/Computability/Reduce.lean` (by Minchao Wu and Mario Carneiro). Not in Mathlib are
-{prf:ref}`thm-enumerable-characterisation`, {prf:ref}`cor-enumerable-image` and
+{prf:ref}`thm-enumerable-characterisation`, {prf:ref}`cor-enumerable-image`, and
 {prf:ref}`prop-halting-complete` and {prf:ref}`prop-many-one-computable-degrees`, and parts of
-{prf:ref}`prop-computable-set-closure`, {prf:ref}`prop-enumerable-set-closure` and
+{prf:ref}`prop-computable-set-closure`, {prf:ref}`prop-enumerable-set-closure`, and
 {prf:ref}`prop-many-one-preserves`. Carneiro describes the design of this development in
 {cite}`Carneiro2019`.

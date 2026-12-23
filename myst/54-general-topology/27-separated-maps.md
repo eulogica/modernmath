@@ -26,7 +26,7 @@ $x\mapsto(x,x)$ from $X$ to the subspace $\{(x,x'):f(x)=f(x')\}$ of $X\times X$ 
 :::{prf:theorem} Characterisations of separated maps
 :label: thm-separated-map-criteria
 
-Let $X$ be a topological space, $Y$ a set and $f\colon X\to Y$ a map. Let
+Let $X$ be a topological space, $Y$ a set, and $f\colon X\to Y$ a map. Let
 $X\times_YX=\{(x,x')\in X\times X:f(x)=f(x')\}$, a subspace of $X\times X$, and let
 $\delta\colon X\to X\times_YX$ be the map $x\mapsto(x,x)$. Then $\delta$ is an embedding, and the
 following are equivalent:
@@ -59,7 +59,7 @@ Since $\delta$ is an embedding, (b) and (d) are equivalent by
 :::{prf:proposition} Separated maps
 :label: prop-separated-maps
 
-Let $X$ and $A$ be topological spaces, $Y$ and $Z$ sets and $f\colon X\to Y$ a map.
+Let $X$ and $A$ be topological spaces, $Y$ and $Z$ sets, and $f\colon X\to Y$ a map.
 
 1. If $X$ is a Hausdorff space, or if $f$ is injective, then $f$ is separated. A constant map on
    $X$ is separated if and only if $X$ is a Hausdorff space.
@@ -93,7 +93,7 @@ neighbourhood can then be taken open, since $f$ is injective on every subset of 
 :::{prf:theorem} Characterisations of locally injective maps
 :label: thm-locally-injective-criteria
 
-Let $X$ be a topological space, $Y$ a set and $f\colon X\to Y$ a map. Let
+Let $X$ be a topological space, $Y$ a set, and $f\colon X\to Y$ a map. Let
 $X\times_YX=\{(x,x')\in X\times X:f(x)=f(x')\}$, a subspace of $X\times X$, and let
 $\delta\colon X\to X\times_YX$ be the map $x\mapsto(x,x)$. The following are equivalent:
 
@@ -105,7 +105,7 @@ $\delta\colon X\to X\times_YX$ be the map $x\mapsto(x,x)$. The following are equ
 :::
 
 :::{prf:proof}
-Let $f$ be locally injective, let $x\in X$ and let $U$ be a neighbourhood of $x$ on which $f$ is
+Let $f$ be locally injective, let $x\in X$, and let $U$ be a neighbourhood of $x$ on which $f$ is
 injective. Then $(U\times U)\cap(X\times_YX)$ is a neighbourhood of $(x,x)$ in $X\times_YX$, and it is
 contained in $\delta(X)$. So $\delta(X)$ is open ({prf:ref}`prop-neighbourhoods`).
 Conversely, let $\delta(X)$ be open and $x\in X$. By {prf:ref}`prop-product-topology` there are
@@ -121,7 +121,7 @@ equivalent by {prf:ref}`def-open-closed-embedding`, and (c) and (d) by
 :::{prf:proposition} Locally injective maps
 :label: prop-locally-injective-maps
 
-Let $X$ and $A$ be topological spaces, $Y$ and $Z$ sets and $f\colon X\to Y$ a map.
+Let $X$ and $A$ be topological spaces, $Y$ and $Z$ sets, and $f\colon X\to Y$ a map.
 
 1. If $f$ is injective, it is locally injective. A constant map on $X$ is locally injective if and
    only if $X$ is discrete.
@@ -146,7 +146,7 @@ $U$ of $h(a)$, then $f\circ h$ is injective on the neighbourhood $h^{-1}(U)$ of 
 :::{prf:proposition} Coincidence of lifts
 :label: prop-coincidence-of-lifts
 
-Let $X$ and $A$ be topological spaces, $Y$ a set, $f\colon X\to Y$ a map and $g,h\colon A\to X$
+Let $X$ and $A$ be topological spaces, $Y$ a set, $f\colon X\to Y$ a map, and $g,h\colon A\to X$
 continuous maps with $f\circ g=f\circ h$. Let $C=\{a\in A:g(a)=h(a)\}$.
 
 1. If $f$ is separated, $C$ is closed in $A$.
@@ -181,7 +181,7 @@ diagonal is an open immersion; for morphisms locally of finite type this propert
 them (Tag 02GE of {cite}`StacksProject`).
 
 The text follows Mathlib in treating the two notions side by side. For continuous maps between
-topological spaces, the equivalence of the conditions (a), (b) and (c) of
+topological spaces, the equivalence of the conditions (a), (b), and (c) of
 {prf:ref}`thm-separated-map-criteria`, and the parts of {prf:ref}`prop-separated-maps` on
 Hausdorff spaces and on base change, are in the Stacks Project, which defines separated maps by
 the condition that the diagonal map is closed (Tag 0CY0 of {cite}`StacksProject`).

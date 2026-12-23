@@ -8,15 +8,15 @@ $I$ that count as large, and the ultraproduct glues a family of structures index
 $I$ into one structure, in which a sentence holds exactly when it holds in a large set
 of the given structures, by the theorem of Łoś (Theorem~\ref{thm:los}). The entry
 begins with filters and ultrafilters (Definition~\ref{def:ultrafilter} and
-Propositions~\ref{prop:filter-generation}, \ref{prop:ultrafilter-properties}
+Propositions~\ref{prop:filter-generation}, \ref{prop:ultrafilter-properties},
 and~\ref{prop:ultrafilter-images}), their existence
-(Lemma~\ref{lem:ultrafilter-lemma} and Remark~\ref{rem:ultrafilter-choice}) and their
+(Lemma~\ref{lem:ultrafilter-lemma} and Remark~\ref{rem:ultrafilter-choice}), and their
 number (Theorem~\ref{thm:number-of-ultrafilters} and
 Remark~\ref{rem:number-of-ultrafilters}). It then defines ultraproducts
-(Lemma~\ref{lem:ultraproduct-relation}, Definition~\ref{def:ultraproduct} and
+(Lemma~\ref{lem:ultraproduct-relation}, Definition~\ref{def:ultraproduct}, and
 Example~\ref{ex:principal-ultraproduct}) and proves the theorem of Łoś
 (Lemma~\ref{lem:ultraproduct-terms}, Theorem~\ref{thm:los},
-Remark~\ref{rem:los-empty-factor}, Corollary~\ref{cor:ultrapower-elementary} and
+Remark~\ref{rem:los-empty-factor}, Corollary~\ref{cor:ultrapower-elementary}, and
 Example~\ref{ex:ultraproduct-finite-fields}). The third part treats satisfiable
 theories (Proposition~\ref{prop:satisfiable-theories}), the compactness theorem
 (Theorem~\ref{thm:compactness-first-order} and Remark~\ref{rem:compactness-history}),
@@ -24,7 +24,7 @@ its forms for consequences and for unions of theories
 (Corollaries~\ref{cor:compactness-consequence} and~\ref{cor:compactness-unions}), and
 the models of large cardinality that it produces
 (Lemma~\ref{lem:distinct-constants}, Theorem~\ref{thm:large-models},
-Corollary~\ref{cor:finiteness-not-axiomatisable} and
+Corollary~\ref{cor:finiteness-not-axiomatisable}, and
 Example~\ref{ex:nonstandard-arithmetic}). The last part describes complete theories
 (Proposition~\ref{prop:complete-theories}) and maximal theories
 (Definition~\ref{def:maximal-theory} and Proposition~\ref{prop:maximal-theories}), and
@@ -129,7 +129,7 @@ Let $I$ be a set.
 \begin{proof}
 \uses{prop:filter-generation}
 (1) Let $\mathcal{F}$ be an ultrafilter, $\mathcal{G}\supseteq\mathcal{F}$ a proper
-filter and $X\in\mathcal{G}$. If $X\notin\mathcal{F}$, then
+filter, and $X\in\mathcal{G}$. If $X\notin\mathcal{F}$, then
 $I\setminus X\in\mathcal{F}\subseteq\mathcal{G}$, so
 $\emptyset=X\cap(I\setminus X)\in\mathcal{G}$, a contradiction. Hence
 $\mathcal{G}=\mathcal{F}$. Conversely, let $\mathcal{F}$ be maximal and let
@@ -327,7 +327,7 @@ nonempty.
 \begin{lemma}\label{lem:ultraproduct-relation}
 \uses{def:ultrafilter, def:first-order-structure}
 Let $I$ be a set, $\mathcal{U}$ an ultrafilter on $I$, $(M_i)_{i\in I}$ a family of
-$L$-structures and $P=\prod_{i\in I}M_i$. For $a,b\in P$ write
+$L$-structures, and $P=\prod_{i\in I}M_i$. For $a,b\in P$ write
 $a\sim_{\mathcal{U}}b$ if $\{i\in I:a(i)=b(i)\}\in\mathcal{U}$.
 \begin{enumerate}
 \item The relation $\sim_{\mathcal{U}}$ is an equivalence relation on $P$.
@@ -362,7 +362,7 @@ and the $b_k$.
 \begin{definition}[Ultraproduct]\label{def:ultraproduct}
 \uses{lem:ultraproduct-relation, def:ultrafilter, def:first-order-structure}
 \source{\cite[Section~12, p.~159]{Jech2003}; \cite[Section~9.5]{Hodges1993}}
-Let $I$ be a set, $\mathcal{U}$ an ultrafilter on $I$ and $(M_i)_{i\in I}$ a family of
+Let $I$ be a set, $\mathcal{U}$ an ultrafilter on $I$, and $(M_i)_{i\in I}$ a family of
 $L$-structures. The \emph{ultraproduct} $\prod_{i\in I}M_i/\mathcal{U}$ is the
 $L$-structure $M$ defined as follows. Its underlying set is the set of the classes $[a]$
 of the elements $a\in\prod_{i\in I}M_i$ under the equivalence relation
@@ -416,7 +416,7 @@ $i\mapsto f^{M_i}(b_1(i),\dots,b_n(i))=t^{M_i}((a_j(i))_{j\in J})$.
 \uses{def:ultraproduct, def:satisfaction, def:first-order-theory}
 \source{\cite[Theorem~9.5.1]{Hodges1993}; \cite[Theorem~12.3]{Jech2003}}
 Let $I$ be a set, $\mathcal{U}$ an ultrafilter on $I$, $(M_i)_{i\in I}$ a family of
-nonempty $L$-structures and $M=\prod_{i\in I}M_i/\mathcal{U}$.
+nonempty $L$-structures, and $M=\prod_{i\in I}M_i/\mathcal{U}$.
 \begin{enumerate}
 \item For every $L$-formula $\varphi$ whose free variables are among $(x_j)_{j\in J}$
   and all $a_j\in\prod_{i\in I}M_i$, $j\in J$,
@@ -494,7 +494,7 @@ $M\equiv M^I/\mathcal{U}$.
 
 \begin{proof}
 \uses{thm:los, def:elementary-map}
-Let $d$ be the diagonal map, $\varphi(x_1,\dots,x_n)$ an $L$-formula and
+Let $d$ be the diagonal map, $\varphi(x_1,\dots,x_n)$ an $L$-formula, and
 $m_1,\dots,m_n\in M$. By Theorem~\ref{thm:los}(1), applied to the constant functions with
 values $m_1,\dots,m_n$, $M^I/\mathcal{U}\models\varphi[d(m_1),\dots,d(m_n)]$ if and only
 if the set of the $i\in I$ with $M\models\varphi[m_1,\dots,m_n]$ belongs to
@@ -507,7 +507,7 @@ otherwise. So $d$ is elementary, and the case $n=0$ is the second claim.
 lem:ultrafilter-lemma, prop:ultrafilter-properties}
 \source{see also \cite[Exercise~2.5.21]{Marker2002}}
 Let $I$ be the set of the prime numbers, $\mathcal{U}$ a nonprincipal ultrafilter on $I$
-(Lemma~\ref{lem:ultrafilter-lemma}(4)) and $\mathbb{F}_p$ the field with $p$ elements, as
+(Lemma~\ref{lem:ultrafilter-lemma}(4)), and $\mathbb{F}_p$ the field with $p$ elements, as
 a structure in the language of rings (Definition~\ref{def:language-of-rings}). The
 ultraproduct $K=\prod_{p}\mathbb{F}_p/\mathcal{U}$ is an infinite field of
 characteristic $0$. The field axioms are first-order sentences that hold in every
@@ -711,7 +711,7 @@ structures, the models of $\{\neg\varphi\}$ would be exactly the finite ones.
 \begin{example}[Nonstandard models of arithmetic]\label{ex:nonstandard-arithmetic}
 \uses{thm:compactness-first-order, def:first-order-theory, prop:satisfaction-expansion}
 \source{\cite[Proposition~2.1.13]{Marker2002}}
-Let $L$ have the binary function symbols $+$ and $\cdot$, the binary relation symbol $<$
+Let $L$ have the binary function symbols $+$ and $\cdot$, the binary relation symbol $<$,
 and the constants $0$ and $1$, and let $\mathrm{Th}(\mathbb{N})$ be the set of all
 $L$-sentences that hold in $\mathbb{N}$. Let $\underline{0}$ be the term $0$ and
 $\underline{n+1}$ the term $\underline{n}+1$. There is a model $M$ of
@@ -841,10 +841,10 @@ extension (Theorem~\ref{thm:complete-extension}) is a lemma of Lindenbaum, which
 \cite{Skolem1934}.
 
 Special cases or variants of ultraproducts appear in that paper of Skolem, in Hewitt's study of rings
-of continuous functions \cite{Hewitt1948} and in Arrow's paper on social welfare \cite{Arrow1950}. The
+of continuous functions \cite{Hewitt1948}, and in Arrow's paper on social welfare \cite{Arrow1950}. The
 general construction and Theorem~\ref{thm:los} are due to Łoś, in 1955 \cite{Los1955};
 see \cite[p.~475]{Hodges1993}. Tarski suggested that they could prove the compactness theorem, and the
-proof given here is that of Frayne, Morel and Scott, in a paper of 1962 which also shows that a
+proof given here is that of Frayne, Morel, and Scott, in a paper of 1962 which also shows that a
 structure embeds elementarily into its ultrapowers
 \cite[p.~195 and Theorems~2.10 and~2.11]{FrayneMorelScott1962}. They call the ultraproducts prime reduced
 products \cite[pp.~195 and~199]{FrayneMorelScott1962}. Ultraproducts of finite fields, as in
@@ -864,13 +864,13 @@ The statements of this entry are formalised in Mathlib. In the folder
 \texttt{Mathlib/ModelTheory} they are in the files \texttt{Ultraproducts.lean} and
 \texttt{Satisfiability.lean} (by Aaron Anderson) and, for
 Lemma~\ref{lem:distinct-constants}(1), in \texttt{Semantics.lean} (by Aaron Anderson,
-Jesse Michael Han and Floris van Doorn). Filters and ultrafilters are in the folder
-\texttt{Mathlib/Order/Filter}, in the files \texttt{Defs.lean}, \texttt{Basic.lean} and
+Jesse Michael Han, and Floris van Doorn). Filters and ultrafilters are in the folder
+\texttt{Mathlib/Order/Filter}, in the files \texttt{Defs.lean}, \texttt{Basic.lean}, and
 \texttt{Finite.lean} (by Johannes Hölzl and Jeremy Avigad), \texttt{Cofinite.lean},
-\texttt{Ultrafilter/Defs.lean} and \texttt{Ultrafilter/Basic.lean} (by Johannes Hölzl,
-Jeremy Avigad and Yury Kudryashov), \texttt{Bases/Finite.lean} (by Yury Kudryashov,
-Johannes Hölzl, Mario Carneiro and Patrick Massot), \texttt{Germ/Basic.lean} (by Yury
-Kudryashov and Abhimanyu Pallavi Sudhir) and \texttt{Ultrafilter/Cardinality.lean} (by
+\texttt{Ultrafilter/Defs.lean}, and \texttt{Ultrafilter/Basic.lean} (by Johannes Hölzl,
+Jeremy Avigad, and Yury Kudryashov), \texttt{Bases/Finite.lean} (by Yury Kudryashov,
+Johannes Hölzl, Mario Carneiro, and Patrick Massot), \texttt{Germ/Basic.lean} (by Yury
+Kudryashov and Abhimanyu Pallavi Sudhir), and \texttt{Ultrafilter/Cardinality.lean} (by
 Aaron Liu). Not in
 Mathlib are Corollaries~\ref{cor:ultrapower-elementary}
 and~\ref{cor:finiteness-not-axiomatisable}, the examples, and the part of

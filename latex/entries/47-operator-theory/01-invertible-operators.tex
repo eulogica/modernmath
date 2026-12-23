@@ -93,7 +93,7 @@ Let $X$ be a Banach space and $A\in B(X)$ with $\|A\|<1$. Then $I-A$ is invertib
 \qquad
 \|(I-A)^{-1}\|\leq\frac1{1-\|A\|}.
 \]
-If $Y$ is a Banach space, $T\in B(X,Y)$ is invertible and $S\in B(X,Y)$ satisfies
+If $Y$ is a Banach space, $T\in B(X,Y)$ is invertible, and $S\in B(X,Y)$ satisfies
 $\|T^{-1}\|\,\|S-T\|<1$, then $S$ is invertible.
 \end{proposition}
 
@@ -144,7 +144,7 @@ $S\in B(Y,X)$ with $TS=I_Y$.
 
 \begin{proposition}[Properties of one-sided inverses]\label{prop:one-sided-inverses}
 \uses{def:one-sided-inverse, thm:finite-dimensional-norms}
-Let $X$, $Y$ and $Z$ be Banach spaces, $T\in B(X,Y)$ and $T'\in B(Y,Z)$.
+Let $X$, $Y$, and $Z$ be Banach spaces, $T\in B(X,Y)$, and $T'\in B(Y,Z)$.
 \begin{enumerate}
 \item If $T$ has a left inverse $S$, then $\|x\|\leq\|S\|\,\|Tx\|$ for all $x\in X$, so
   $T$ is injective, and the range of $T$ is closed. If $T$ has a right inverse, then
@@ -280,7 +280,7 @@ The formalisation links in this entry point to Mathlib, including the files
 \texttt{ContinuousInverse.lean} (by Michael Rothgang) of the directory
 \texttt{Mathlib/Analysis/Normed/Module}, \texttt{Complement.lean} (by Anatole Dedecker and
 Sharvil Kesarwani) of the directory \texttt{Mathlib/Topology/Algebra/Module},
-\texttt{Banach.lean} (by Sébastien Gouëzel) and
+\texttt{Banach.lean} (by Sébastien Gouëzel), and
 \texttt{BoundedLinearMaps.lean} (by Patrick Massot and Johannes Hölzl) of the directory
 \texttt{Mathlib/Analysis/Normed/Operator}, \texttt{Units.lean} (by Heather Macbeth) of
 the directory \texttt{Mathlib/Analysis/Normed/Ring}, and \texttt{Spectrum.lean} (by

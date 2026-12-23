@@ -17,7 +17,7 @@ convex subset of $\mathbb{R}$, bounded or not; it may consist of one point.
 \uses{def:normal-space, def:continuous-map}
 \source{\cite[Chapter~4, Lemma~4]{Kelley1975}; \cite[Theorem~1.5.11]{Engelking1989};
   \cite[Section~25, p.~290]{Urysohn1925}}
-Let $X$ be a normal space, $A,B\subseteq X$ disjoint closed sets and $a\leq b$ real numbers.
+Let $X$ be a normal space, $A,B\subseteq X$ disjoint closed sets, and $a\leq b$ real numbers.
 There is a continuous function $f\colon X\to[a,b]$ with $f(x)=a$ for every $x\in A$ and
 $f(x)=b$ for every $x\in B$.
 \end{theorem}
@@ -67,7 +67,7 @@ Tychonoff space.
 
 \begin{proof}
 \uses{thm:urysohn-lemma, prop:specialisation-criteria, prop:stable-under-specialisation, thm:t1-criteria}
-Let $X$ be a normal $R_0$ space, $F\subseteq X$ closed and $x\in X\setminus F$. If
+Let $X$ be a normal $R_0$ space, $F\subseteq X$ closed, and $x\in X\setminus F$. If
 $y\in\overline{\{x\}}$, then $x\rightsquigarrow y$
 (Proposition~\ref{prop:specialisation-criteria}), hence $y\rightsquigarrow x$, and
 $y\notin F$, because the closed set $F$ is stable under specialisation
@@ -81,7 +81,7 @@ Theorem~\ref{thm:t1-criteria}.
 \uses{def:normal-space, def:continuous-map, def:subspace}
 \source{\cite[Theorem~2.1.8]{Engelking1989}; \cite[Theorem~15.8]{Willard1970};
   \cite[Theorem~3]{Tietze1915}; \cite[Section~28, p.~293]{Urysohn1925}}
-Let $X$ be a normal space, $A\subseteq X$ a closed set and $f\colon A\to\mathbb{R}$ a
+Let $X$ be a normal space, $A\subseteq X$ a closed set, and $f\colon A\to\mathbb{R}$ a
 continuous function. If $J\subseteq\mathbb{R}$ is an interval with $f(A)\subseteq J$, there
 is a continuous function $g\colon X\to\mathbb{R}$ with $g|_A=f$ and $g(X)\subseteq J$. In
 particular $f$ has a continuous extension $X\to\mathbb{R}$, and if $f$ is bounded and $A$
@@ -120,7 +120,7 @@ If $f$ is bounded and $A\neq\emptyset$, take $J=[-c,c]$ with $c=\sup_{x\in A}|f(
 \uses{def:normal-space, def:continuous-map, def:subspace}
 \source{\cite[Problem~15D]{Willard1970}}
 A topological space $Y$ has the \emph{Tietze extension property} if for every normal space
-$X$, every closed set $A\subseteq X$ and every continuous map $f\colon A\to Y$ there is a
+$X$, every closed set $A\subseteq X$, and every continuous map $f\colon A\to Y$ there is a
 continuous map $g\colon X\to Y$ with $g|_A=f$. Spaces with this property for the $T_4$
 spaces $X$ are sometimes called absolute retracts.
 \end{definition}
@@ -187,7 +187,7 @@ $X$ is normal.
 \uses{def:normal-space, def:interior-closure}
 \source{\cite[Théorème~6]{Dieudonne1944}; \cite[Theorem~1.5.18]{Engelking1989};
   \cite[Theorem~15.10]{Willard1970}}
-Let $X$ be a normal space, $F\subseteq X$ a closed set and $(U_i)_{i\in I}$ a family of open
+Let $X$ be a normal space, $F\subseteq X$ a closed set, and $(U_i)_{i\in I}$ a family of open
 sets such that $F\subseteq\bigcup_{i\in I}U_i$ and every $x\in F$ belongs to $U_i$ for only
 finitely many $i$. Then there are open sets $V_i$ ($i\in I$) with
 $F\subseteq\bigcup_{i\in I}V_i$ and $\overline{V_i}\subseteq U_i$ for every $i$. In
@@ -252,14 +252,14 @@ metrisable spaces, as the spaces that are retracts of all the spaces of this kin
 The text follows Section~15 of Willard's book \cite{Willard1970}, where the converse of Urysohn's lemma
 is part of the statement \cite[Theorem~15.6]{Willard1970} and absolute retracts are the spaces with the
 Tietze extension property for $T_4$ spaces \cite[Problem~15D]{Willard1970}. The proofs of Urysohn's
-lemma, of the extension theorem and of the shrinking lemma can also be found in the books of Kelley
-\cite[Chapter~4, Lemma~4]{Kelley1975} and Engelking \cite[Theorems~1.5.11, 1.5.18, 1.5.19
+lemma, of the extension theorem, and of the shrinking lemma can also be found in the books of Kelley
+\cite[Chapter~4, Lemma~4]{Kelley1975} and Engelking \cite[Theorems~1.5.11, 1.5.18, 1.5.19,
 and~2.1.8]{Engelking1989}.
 
 % formalisation-note
 
 The statements are formalised in Mathlib, in the files \texttt{Topology/UrysohnsLemma.lean},
-\texttt{Topology/UrysohnsBounded.lean} and \texttt{Topology/TietzeExtension.lean}, by Yury
+\texttt{Topology/UrysohnsBounded.lean}, and \texttt{Topology/TietzeExtension.lean}, by Yury
 Kudryashov, \texttt{Topology/ShrinkingLemma.lean}, by Yury Kudryashov and Reid Barton,
 \texttt{Topology/Separation/CompletelyRegular.lean}, by Matias Heikkilä, and
 \texttt{Topology/Separation/PerfectlyNormal.lean}, by Yongxi Lin.

@@ -117,7 +117,7 @@ Let $X$ be a pseudometric space.
 (3) A Cauchy sequence in $A_1\cup\dots\cup A_k$ has a subsequence in some $A_j$. This subsequence is a Cauchy sequence, so it converges in $A_j$, and the whole sequence has the same limit ({prf:ref}`prop-cauchy-sequences`(2)).
 
 (4) A sequence in the product is a Cauchy sequence if and only if all its coordinates are Cauchy sequences, and it converges to $x$ if and only if every coordinate converges to the coordinate of $x$. This shows that the product is
-complete if all $X_i$ are. Conversely let the product be complete, $j\in I$ and $(y_n)$ a Cauchy sequence in $X_j$. Choose points $x_i\in X_i$ for $i\ne j$. The points with $j$-th coordinate $y_n$ and other coordinates $x_i$ form a Cauchy
+complete if all $X_i$ are. Conversely let the product be complete, $j\in I$, and $(y_n)$ a Cauchy sequence in $X_j$. Choose points $x_i\in X_i$ for $i\ne j$. The points with $j$-th coordinate $y_n$ and other coordinates $x_i$ form a Cauchy
 sequence in the product. It converges, and so does $(y_n)$.
 :::
 
@@ -169,5 +169,5 @@ Kelley's Theorem 24.
 
 % formalisation-note
 
-The statements are formalised in Mathlib, in the files `Cauchy.lean` of the folders `Topology/UniformSpace` and `Topology/MetricSpace`, by Jeremy Avigad, Robert Y. Lewis, Johannes Hölzl, Mario Carneiro and Sébastien Gouëzel.
+The statements are formalised in Mathlib, in the files `Cauchy.lean` of the folders `Topology/UniformSpace` and `Topology/MetricSpace`, by Jeremy Avigad, Robert Y. Lewis, Johannes Hölzl, Mario Carneiro, and Sébastien Gouëzel.
 In Mathlib a space is complete if every Cauchy filter on it converges; for pseudometric spaces this is condition (c) of {prf:ref}`thm-complete-criteria`.

@@ -59,7 +59,7 @@ The following countable Borel equivalence relations are universal.
    subsets of $\mathbb{N}$, that is $X=2$, is universal is open.
 1. Recursive isomorphism of permutations of $\mathbb{N}$ and of equivalence
    relations on $\mathbb{N}$, and of countable trees,
-   groups, Boolean algebras, fields and linear orders.
+   groups, Boolean algebras, fields, and linear orders.
 :::
 
 % history
@@ -69,19 +69,19 @@ Turing reducibility and its degrees come from papers of Turing {cite:p}`Turing19
 Martin's conjecture, a statement on the functions on degrees that was printed in a list of
 problems in 1978 and grew out of a question of Sacks on Post's problem (Section 1 of
 {cite}`MarksSlamanSteel2016`). Work on it led Slaman and Steel, in 1988, to the theorem that
-Turing equivalence is not hyperfinite (Section 3, Theorem 4 and its Corollary of
+Turing equivalence is not hyperfinite (Section 3, Theorem 4, and its Corollary of
 {cite}`SlamanSteel1988`). Kechris brought the methods of amenability to a question of theirs on
 linear orders of the degrees in 1991 {cite:p}`Kechris1991`; that Turing equivalence is not
 amenable is due to Kechris.
 
 The question which of the equivalence relations of computability theory are universal was
 surveyed by Dougherty and Kechris in 2000 {cite:p}`DoughertyKechris2000`, and by Jackson,
-Kechris and Louveau in 2002 (Sections 3.7 and 4.2 of {cite}`JacksonKechrisLouveau2002`), who
+Kechris, and Louveau in 2002 (Sections 3.7 and 4.2 of {cite}`JacksonKechrisLouveau2002`), who
 state the problem for Turing equivalence. Kechris conjectured that it is universal, which
 contradicts Martin's conjecture. The universality of arithmetical equivalence is an older
 theorem of Slaman and Steel; its proof was published in 2016, in a joint paper with Marks
 {cite:p}`MarksSlamanSteel2016`. For recursive isomorphism, Dougherty and Kechris proved
-universality on sequences of natural numbers, Andretta, Camerlo and Hjorth reduced the number of
+universality on sequences of natural numbers, Andretta, Camerlo, and Hjorth reduced the number of
 values to five in 2001 {cite:p}`AndrettaCamerloHjorth2001`, and Marks to three in 2017 (Theorem
 1.7 of {cite}`Marks2017`). Marks conjectures that with two values it is not universal, and shows
 that no measure can detect this (Theorem 1.8 and Conjecture 1.9 of {cite}`Marks2017`). The case
@@ -90,6 +90,6 @@ Turing equivalence to Marks {cite:p}`Marks2018`. In 2025 Lutz and Siskind proved
 Martin's conjecture for order-preserving functions, and deduced that Turing reducibility is not
 universal among the countable Borel quasi-orders (Section 4.4 of {cite}`LutzSiskind2025`).
 
-The text follows the paper of Jackson, Kechris and Louveau {cite:p}`JacksonKechrisLouveau2002`
-and Kechris's book, where the state of these problems is described (Sections 7.5, 11.2.1 and
+The text follows the paper of Jackson, Kechris, and Louveau {cite:p}`JacksonKechrisLouveau2002`
+and Kechris's book, where the state of these problems is described (Sections 7.5, 11.2.1, and
 11.2.7 of {cite}`Kechris2024`).

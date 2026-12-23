@@ -141,7 +141,7 @@ examples were the tensor product of abelian groups, left adjoint to the hom func
 of a space with the unit interval, left adjoint to the space of paths, and the realisation of
 simplicial sets, then called c.s.s. complexes, left adjoint to the singular functor (§1, pp.
 294–295 of {cite}`Kan1958`). Kan observed that each of two adjoint functors determines the other
-up to a unique natural equivalence (§1, p. 294 of {cite}`Kan1958`), and developed units, counits
+up to a unique natural equivalence (§1, p. 294 of {cite}`Kan1958`), and developed units, counits,
 and limits as adjoints. That a unit and a counit with the triangle identities determine an
 adjunction, which is {prf:ref}`thm-adjunction-unit-counit`, was stated by Huber (Theorem 4.1 of
 {cite}`Huber1961Homotopy`). According to Freyd (Appendix of {cite}`Freyd1964`), the name was

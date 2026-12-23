@@ -40,7 +40,7 @@ If $\varepsilon>0$, two different points have a positive distance. For $0<r\le\v
 \begin{definition}[Gluing of metric spaces]\label{def:glued-metric-space}
 \uses{def:glued-distance, prop:glued-distance, prop:metric-identification, def:isometric-map}
 \source{\cite[Chapter~I.5, Definition~5.23 and Lemma~5.24]{BridsonHaefliger1999}}
-Let $X$, $Y$ and $Z$ be metric spaces, where $Z$ is not empty, and let $\Phi\colon Z\to X$ and $\Psi\colon Z\to Y$ be isometric maps. The \emph{gluing} $X\sqcup_ZY$ of $X$ and $Y$ along $Z$ is the metric space that belongs to the pseudometric space $(X\sqcup Y,d_0)$ by Proposition~\ref{prop:metric-identification}, that is, the quotient
+Let $X$, $Y$, and $Z$ be metric spaces, where $Z$ is not empty, and let $\Phi\colon Z\to X$ and $\Psi\colon Z\to Y$ be isometric maps. The \emph{gluing} $X\sqcup_ZY$ of $X$ and $Y$ along $Z$ is the metric space that belongs to the pseudometric space $(X\sqcup Y,d_0)$ by Proposition~\ref{prop:metric-identification}, that is, the quotient
 of $X\sqcup Y$ in which points at distance $0$ are identified. Let $j_X\colon X\to X\sqcup_ZY$ and $j_Y\colon Y\to X\sqcup_ZY$ be the canonical maps.
 \end{definition}
 
@@ -95,7 +95,7 @@ In particular the sum of a family of metrizable spaces is metrizable.
 \end{theorem}
 
 \begin{proof}
-(1) Let $x\in X_i$, $y\in X_j$ and $z\in X_k$. If $i=j=k$, the triangle inequality is that of $X_i$. If $i=k\ne j$, then $d(x,z)\le d(x,a_i)+d(a_i,z)\le d(x,y)+d(y,z)$. If $i=j\ne k$, then $d(x,z)=d(x,a_i)+1+d(a_k,z)\le d(x,y)+d(y,a_i)+1+d(a_k,z)=d(x,y)+d(y,z)$, and the case $j=k\ne i$ is similar. If $i$, $j$ and $k$
+(1) Let $x\in X_i$, $y\in X_j$, and $z\in X_k$. If $i=j=k$, the triangle inequality is that of $X_i$. If $i=k\ne j$, then $d(x,z)\le d(x,a_i)+d(a_i,z)\le d(x,y)+d(y,z)$. If $i=j\ne k$, then $d(x,z)=d(x,a_i)+1+d(a_k,z)\le d(x,y)+d(y,a_i)+1+d(a_k,z)=d(x,y)+d(y,z)$, and the case $j=k\ne i$ is similar. If $i$, $j$, and $k$
 are different, then $d(x,z)\le d(x,a_i)+2+d(a_k,z)\le d(x,y)+d(y,z)$. The other properties of a metric are clear. For $0<r\le1$ the ball of radius $r$ about a point of $X_i$ is the ball in $X_i$. So a set $U$ is open if and only if $U\cap X_i$ is open in $X_i$ for every $i\in I$.
 
 (2) Almost all terms of a Cauchy sequence belong to the same $X_i$, because points of different spaces have distance at least $1$. So the sequence converges.
@@ -152,7 +152,7 @@ Two older constructions are special cases. Engelking credits Urysohn, in 1927, w
 \cite[\S6, p.~63]{Gromov1981}. Those of Definition~\ref{def:glued-distance} are examples.
 
 The gluing of metric spaces along isometric closed subspaces is presented by Bridson and Haefliger as a basic construction of metric geometry
-\cite[Chapter~I.5, Definition~5.23, Lemma~5.24 and Exercise~5.25(1)]{BridsonHaefliger1999}, together with sequences of gluings
+\cite[Chapter~I.5, Definition~5.23, Lemma~5.24, and Exercise~5.25(1)]{BridsonHaefliger1999}, together with sequences of gluings
 \cite[Chapter~I.5, 5.26]{BridsonHaefliger1999}. Here the subspaces need not be closed, and the distances on $Z$ need only agree up to $2\varepsilon$, as in Mathlib.
 
 % formalisation-note

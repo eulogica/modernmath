@@ -60,7 +60,7 @@ modernmath:
 
 1000-plus:
   name: 1000+ theorems
-  about: a list of more than a thousand named theorems, by Wikidata identifier, and of their formalisations in Lean, Isabelle, Rocq, Metamath and other systems
+  about: a list of more than a thousand named theorems, by Wikidata identifier, and of their formalisations in Lean, Isabelle, Rocq, Metamath, and other systems
   kind: list
   repository: https://github.com/1000-plus/1000-plus.github.io
   commit: 8e04b97dd24adc6e931be78a884da7e935bc8780

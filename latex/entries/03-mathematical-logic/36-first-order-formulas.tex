@@ -11,13 +11,13 @@ Lemma~\ref{lem:unique-readability}) and satisfaction
 everywhere (Propositions~\ref{prop:term-values} and~\ref{prop:satisfaction-basic} and
 Lemma~\ref{lem:renaming-bound-variables}). Homomorphisms and embeddings are described
 by the formulas that they preserve (Lemma~\ref{lem:homomorphisms-atomic-formulas},
-Definition~\ref{def:quantifier-free-formula} and
-Proposition~\ref{prop:satisfaction-isomorphism}). Theories, elementary equivalence and
+Definition~\ref{def:quantifier-free-formula}, and
+Proposition~\ref{prop:satisfaction-isomorphism}). Theories, elementary equivalence, and
 consequence are the subject of Definitions~\ref{def:first-order-theory},
 \ref{def:elementary-equivalence}, \ref{def:semantic-consequence},
-\ref{def:satisfiable-theory} and~\ref{def:complete-theory},
-Propositions~\ref{prop:models-of-theories}, \ref{prop:universal-theories}
-and~\ref{prop:equivalence-modulo-theory} and Example~\ref{ex:axioms-for-relations}.
+\ref{def:satisfiable-theory}, and~\ref{def:complete-theory},
+Propositions~\ref{prop:models-of-theories}, \ref{prop:universal-theories},
+and~\ref{prop:equivalence-modulo-theory}, and Example~\ref{ex:axioms-for-relations}.
 Every formula is equivalent, in nonempty structures, to a formula in which all
 quantifiers stand in front (Theorem~\ref{thm:prenex-normal-form} and
 Remark~\ref{rem:prenex-empty-structure}). Proposition~\ref{prop:satisfaction-expansion}
@@ -26,9 +26,9 @@ variables for constants, and Theorem~\ref{thm:number-of-formulas} counts the for
 of a language. Example~\ref{ex:cardinality-sentences} gives the sentences that say that
 a structure has at least $n$ elements.
 
-Languages, structures, homomorphisms and expansions are those of
+Languages, structures, homomorphisms, and expansions are those of
 Section~\ref{sec:first-order-structures}. In particular structures may be empty, and
-constants are function symbols of arity $0$. Only $\bot$, $\to$ and $\forall$ are basic
+constants are function symbols of arity $0$. Only $\bot$, $\to$, and $\forall$ are basic
 logical symbols besides equality; the other connectives and $\exists$ are
 abbreviations. An assignment gives values to the variables in a set that contains at
 least the free variables of the formula considered, so that no element of the structure
@@ -61,14 +61,14 @@ variables $x_1,\dots,x_n$ among which are all variables that occur in $t$.
 \uses{def:first-order-term}
 \source{\cite[Exercise~1.3.5]{Hodges1993}}
 Let $S$ be a set of symbols, each with an arity in $\mathbb{N}$. For every expression
-$w$ over $S$ there are exactly one $n\in\mathbb{N}$, one symbol $s\in S$ of arity $n$
+$w$ over $S$ there are exactly one $n\in\mathbb{N}$, one symbol $s\in S$ of arity $n$,
 and one sequence $w_1,\dots,w_n$ of expressions over $S$ with $w=s\,w_1\dots w_n$. In
 particular every term that is not a variable is $f(t_1,\dots,t_n)$ for exactly one
 function symbol $f$ and exactly one sequence of terms $t_1,\dots,t_n$.
 \end{lemma}
 
 \begin{proof}
-The existence of $n$, $s$ and $w_1,\dots,w_n$ is the definition of an expression. For
+The existence of $n$, $s$, and $w_1,\dots,w_n$ is the definition of an expression. For
 the uniqueness, the following claim is proved first: if $u$ and $u'$ are expressions
 and $u$ is an initial segment of $u'$, then $u=u'$. The proof is by induction on the
 length of $u$. Let $u=s\,u_1\dots u_n$ and $u'=s'\,u'_1\dots u'_{n'}$ with $s,s'\in S$
@@ -82,13 +82,13 @@ induction on $i$, $u_i=u'_i$ for all $i\leq n$, so $u=u'$.
 
 Now let $s\,w_1\dots w_n=s'\,w'_1\dots w'_{n'}$, with symbols $s$ and $s'$ of arities
 $n$ and $n'$ and expressions $w_i$ and $w'_i$. The argument just given, with the claim
-in place of the induction hypothesis, shows that $s=s'$, $n=n'$ and $w_i=w'_i$ for all
+in place of the induction hypothesis, shows that $s=s'$, $n=n'$, and $w_i=w'_i$ for all
 $i\leq n$.
 \end{proof}
 
 By Lemma~\ref{lem:unique-readability} a function on the expressions over $S$ can be
 defined by recursion: its value at $s\,w_1\dots w_n$ is prescribed in terms of $s$, of
-$w_1,\dots,w_n$ and of its values at $w_1,\dots,w_n$. A property of expressions can be
+$w_1,\dots,w_n$, and of its values at $w_1,\dots,w_n$. A property of expressions can be
 proved by induction in the same way.
 
 \begin{definition}[Formula]\label{def:first-order-formula}
@@ -134,7 +134,7 @@ every $y\in Y$ in $t$ by $\sigma(y)$. If no variable that is bound in $\varphi$ 
 in one of the terms $\sigma(y)$, then $\varphi^{\sigma}$ is obtained from $\varphi$ by
 replacing every free occurrence of every $y\in Y$ by $\sigma(y)$: in atomic formulas
 all terms $t$ are replaced by $t^\sigma$, and $\bot^\sigma=\bot$,
-$(\varphi\to\psi)^\sigma=\varphi^\sigma\to\psi^\sigma$ and
+$(\varphi\to\psi)^\sigma=\varphi^\sigma\to\psi^\sigma$, and
 $(\forall x\,\varphi)^\sigma=\forall x\,\varphi^{\sigma'}$, where $\sigma'$ is the
 restriction of $\sigma$ to $Y\setminus\{x\}$. To \emph{rename} a bound variable of
 $\varphi$ is to replace a formula $\forall x\,\psi$ that occurs in $\varphi$ by
@@ -176,7 +176,7 @@ satisfies $\varphi$ in $M$}, is defined by recursion on $\varphi$:
 $b\in M$.
 \end{enumerate}
 
-For a term $t(x_1,\dots,x_n)$, a formula $\varphi(x_1,\dots,x_n)$ and
+For a term $t(x_1,\dots,x_n)$, a formula $\varphi(x_1,\dots,x_n)$, and
 $\bar a=(a_1,\dots,a_n)\in M^n$, one writes $t^M(\bar a)$ and
 $M\models\varphi[\bar a]$, or $M\models\varphi(\bar a)$, for the value of $t$ and the
 satisfaction of $\varphi$ under the assignment $x_i\mapsto a_i$. If $\varphi$ is a
@@ -188,8 +188,8 @@ free variable other than $x$.
 
 \begin{proposition}[Values of terms]\label{prop:term-values}
 \uses{def:satisfaction, def:structure-homomorphism, prop:substructure-lattice}
-\source{\cite[Lemmas~1.2.3, 1.2.4, 1.2.5 and~1.2.6]{TentZiegler2012}}
-Let $L$ be a first-order language, $M$ an $L$-structure, $a\colon X\to M$ an assignment
+\source{\cite[Lemmas~1.2.3, 1.2.4, 1.2.5, and~1.2.6]{TentZiegler2012}}
+Let $L$ be a first-order language, $M$ an $L$-structure, $a\colon X\to M$ an assignment,
 and $t$ an $L$-term with variables in $X$.
 
 \begin{enumerate}
@@ -213,7 +213,7 @@ values of $a$ lie in $S$, then $t^S[a]=t^M[a]\in S$.
 
 \begin{proof}
 \uses{prop:substructure-lattice}
-Items (1), (2) and (3) are proved by induction on the term.
+Items (1), (2), and (3) are proved by induction on the term.
 
 (1) If $t$ is the variable $x$, then $t^M[a]=a(x)$. If $t=f(t_1,\dots,t_n)$, the
 variables of each $t_i$ occur in $t$, so the values $t_i^M[a]$ depend only on the
@@ -298,11 +298,11 @@ that $M\not\models\varphi[a(x/b)]$ for all $b\in M$.
 
 (3) This follows by induction on $n$ from the clause for $\forall$ and from (2).
 
-(4) The proof is by induction on $\varphi$, for all $X$, $Y$, $\sigma$ and $a$ at once.
+(4) The proof is by induction on $\varphi$, for all $X$, $Y$, $\sigma$, and $a$ at once.
 For atomic formulas the claim follows from Proposition~\ref{prop:term-values}(2), and
 for $\bot$ and implications it is immediate. Let $\varphi=\forall x\,\psi$ and let
 $\sigma'$ be the restriction of $\sigma$ to $Y\setminus\{x\}$. For $b\in M$, the
-induction hypothesis for $\psi$, $\sigma'$ and $a(x/b)$ says that
+induction hypothesis for $\psi$, $\sigma'$, and $a(x/b)$ says that
 $M\models\psi^{\sigma'}[a(x/b)]$ if and only if $M\models\psi[(a(x/b))^{\sigma'}]$. Now
 $(a(x/b))^{\sigma'}=a^\sigma(x/b)$: both send $x$ to $b$; at $y\in Y\setminus\{x\}$ the
 first has the value $\sigma(y)^M[a(x/b)]$, which is $\sigma(y)^M[a]=a^\sigma(y)$
@@ -314,7 +314,7 @@ $\forall x\,\psi$.
 \begin{lemma}[Renaming bound variables]\label{lem:renaming-bound-variables}
 \uses{def:satisfaction}
 \source{\cite[Lemma~1.2.13]{TentZiegler2012}}
-Let $L$ be a first-order language, $M$ an $L$-structure, $a\colon X\to M$ an assignment
+Let $L$ be a first-order language, $M$ an $L$-structure, $a\colon X\to M$ an assignment,
 and $\varphi$ an $L$-formula.
 
 \begin{enumerate}
@@ -340,9 +340,9 @@ replaced by $z$; so $\forall z\,\psi^\tau$ and $\forall x\,\psi$ have the same f
 variables. Let $c\colon X'\to M$ be an assignment whose domain contains them. By
 Proposition~\ref{prop:satisfaction-basic}(1) it may be assumed that $X'$ is the set of
 these free variables, so that $x,z\notin X'$. For $b\in M$,
-Proposition~\ref{prop:satisfaction-basic}(4), applied to $\psi$, $\tau$ and $c(z/b)$,
+Proposition~\ref{prop:satisfaction-basic}(4), applied to $\psi$, $\tau$, and $c(z/b)$,
 shows that $M\models\psi^\tau[c(z/b)]$ if and only if $M\models\psi[d]$, where
-$d(x)=b$, $d(z)=b$ and $d$ agrees with $c$ on $X'$. Since $z$ does not occur in $\psi$,
+$d(x)=b$, $d(z)=b$, and $d$ agrees with $c$ on $X'$. Since $z$ does not occur in $\psi$,
 the latter is equivalent to $M\models\psi[c(x/b)]$ by
 Proposition~\ref{prop:satisfaction-basic}(1). Quantifying over $b$ shows that
 $\forall z\,\psi^\tau$ and $\forall x\,\psi$ hold under the same assignments. By
@@ -361,7 +361,7 @@ $M\models\varphi[t_1^M[a],\dots,t_n^M[a]]$.
 \begin{lemma}[Homomorphisms and atomic formulas]\label{lem:homomorphisms-atomic-formulas}
 \uses{def:satisfaction, def:structure-homomorphism}
 \source{\cite[Theorem~1.3.1]{Hodges1993}}
-Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures and let
+Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures, and let
 $h\colon M\to N$ be a map.
 
 \begin{enumerate}
@@ -384,7 +384,7 @@ then $R^N$ holds of the image of this tuple under $h$, which is
 $(t_1^N(h(\bar a)),\dots,t_m^N(h(\bar a)))$, and the converse is true if $h$ is an
 embedding. This proves one direction of (1) and of (2).
 
-For the converse in (1), let $f$ be an $n$-ary function symbol, $\bar a\in M^n$ and
+For the converse in (1), let $f$ be an $n$-ary function symbol, $\bar a\in M^n$, and
 $b=f^M(\bar a)$. The atomic formula $f(x_1,\dots,x_n)=y$ holds in $M$ at $(\bar a,b)$,
 so it holds in $N$ at $(h(\bar a),h(b))$, that is, $f^N(h(\bar a))=h(f^M(\bar a))$. If
 $R$ is an $n$-ary relation symbol, the atomic formula $R(x_1,\dots,x_n)$ shows that
@@ -399,7 +399,7 @@ $a,b\in M$.
   see also \cite[Definition~2.3.8]{Marker2002}}
 Let $L$ be a first-order language. An $L$-formula is \emph{quantifier-free} if no
 quantifier $\forall x$ occurs in it, that is, if it is built from atomic formulas and
-$\bot$ by means of $\to$. Hence $\neg\varphi$, $\varphi\wedge\psi$, $\varphi\vee\psi$
+$\bot$ by means of $\to$. Hence $\neg\varphi$, $\varphi\wedge\psi$, $\varphi\vee\psi$,
 and $\varphi\leftrightarrow\psi$ are quantifier-free if $\varphi$ and $\psi$ are. A
 formula is \emph{prenex} if it has the form
 \[
@@ -420,16 +420,16 @@ conjunctions and disjunctions may stand outside the quantifiers.
 \source{\cite[Proposition~1.1.8 and Theorem~1.1.10]{Marker2002};
   \cite[Lemma~1.2.16]{TentZiegler2012}}
 Let $L$ be a first-order language, let $M$ and $N$ be $L$-structures, $h\colon M\to N$
-a map, $\varphi(x_1,\dots,x_n)$ an $L$-formula and $\bar a\in M^n$.
+a map, $\varphi(x_1,\dots,x_n)$ an $L$-formula, and $\bar a\in M^n$.
 
 \begin{enumerate}
 \item If $h$ is an isomorphism, then $M\models\varphi[\bar a]$ if and only if
 $N\models\varphi[h(\bar a)]$.
 \item If $h$ is an embedding and $\varphi$ is quantifier-free, then
 $M\models\varphi[\bar a]$ if and only if $N\models\varphi[h(\bar a)]$.
-\item If $h$ is an embedding, $\varphi$ is existential and $M\models\varphi[\bar a]$,
+\item If $h$ is an embedding, $\varphi$ is existential, and $M\models\varphi[\bar a]$,
 then $N\models\varphi[h(\bar a)]$.
-\item If $h$ is an embedding, $\varphi$ is universal and $N\models\varphi[h(\bar a)]$,
+\item If $h$ is an embedding, $\varphi$ is universal, and $N\models\varphi[h(\bar a)]$,
 then $M\models\varphi[\bar a]$.
 \end{enumerate}
 In particular, if $M$ is a substructure of $N$ and $\varphi$ is quantifier-free, then
@@ -491,7 +491,7 @@ $N\models\varphi$, for every $L$-sentence $\varphi$.
 
 \begin{proposition}[Models of theories]\label{prop:models-of-theories}
 \uses{def:first-order-theory, def:elementary-equivalence, def:structure-homomorphism}
-Let $L$ be a first-order language, let $T$ and $T'$ be $L$-theories and let $M$ and $N$
+Let $L$ be a first-order language, let $T$ and $T'$ be $L$-theories, and let $M$ and $N$
 be $L$-structures.
 
 \begin{enumerate}
@@ -507,7 +507,7 @@ $M\models T$ if and only if $N\models T$.
 
 \begin{proof}
 \uses{prop:satisfaction-isomorphism, prop:satisfaction-basic}
-(1), (2) and (4) are immediate from the definitions. (3) If $M\equiv N$, then
+(1), (2), and (4) are immediate from the definitions. (3) If $M\equiv N$, then
 $N\models\mathrm{Th}(N)=\mathrm{Th}(M)$. Conversely, let $N\models\mathrm{Th}(M)$ and
 let $\varphi$ be a sentence. If $M\models\varphi$, then $\varphi\in\mathrm{Th}(M)$, so
 $N\models\varphi$. If $M\not\models\varphi$, then $M\models\neg\varphi$ by
@@ -519,7 +519,7 @@ for sentences.
 \begin{proposition}[Universal theories and substructures]\label{prop:universal-theories}
 \uses{def:first-order-theory, def:quantifier-free-formula, def:substructure}
 \source{\cite[Corollary~2.4.2(b)]{Hodges1993}}
-Let $L$ be a first-order language, $T$ a universal $L$-theory, $N$ a model of $T$ and
+Let $L$ be a first-order language, $T$ a universal $L$-theory, $N$ a model of $T$, and
 $M$ an $L$-structure. If there is an embedding $M\to N$, then $M$ is a model of $T$. In
 particular every substructure of $N$ is a model of $T$.
 \end{proposition}
@@ -557,7 +557,7 @@ induced subgraph, is a graph.
 \uses{def:first-order-theory}
 \source{\cite[Definition~1.2.12]{Marker2002}; \cite[Definition~1.3.3]{TentZiegler2012};
   \cite[Section~2.3]{Hodges1993}}
-Let $L$ be a first-order language, $T$ an $L$-theory and $\varphi$ an $L$-formula. The
+Let $L$ be a first-order language, $T$ an $L$-theory, and $\varphi$ an $L$-formula. The
 formula $\varphi$ is a \emph{consequence} of $T$, written $T\models\varphi$, if
 $M\models\varphi[a]$ for every nonempty model $M$ of $T$ and every assignment $a$ in
 $M$ whose domain contains the free variables of $\varphi$. For a sentence $\varphi$
@@ -574,17 +574,17 @@ nonempty. Elsewhere empty models are admitted in the definition of consequence.
 \begin{proposition}[Laws of equivalence modulo a theory]\label{prop:equivalence-modulo-theory}
 \uses{def:semantic-consequence}
 Let $L$ be a first-order language, $T$ an $L$-theory, $x$ a variable, and let
-$\varphi$, $\varphi'$, $\psi$, $\psi'$ and $\chi$ be $L$-formulas.
+$\varphi$, $\varphi'$, $\psi$, $\psi'$, and $\chi$ be $L$-formulas.
 
 \begin{enumerate}
 \item Equivalence modulo $T$ is an equivalence relation on the set of $L$-formulas, and
 $\varphi$ and $\psi$ are $T$-equivalent if and only if $T\models\varphi\to\psi$ and
 $T\models\psi\to\varphi$. If $\varphi$ and $\psi$ are $T$-equivalent, $M$ is a nonempty
-model of $T$ and $a$ an assignment in $M$ whose domain contains their free variables,
+model of $T$, and $a$ an assignment in $M$ whose domain contains their free variables,
 then $M\models\varphi[a]$ if and only if $M\models\psi[a]$.
 \item If $\varphi$ is $T$-equivalent to $\varphi'$ and $\psi$ is $T$-equivalent to
 $\psi'$, then $\neg\varphi$ is $T$-equivalent to $\neg\varphi'$, $\varphi\to\psi$ to
-$\varphi'\to\psi'$, $\forall x\,\varphi$ to $\forall x\,\varphi'$ and
+$\varphi'\to\psi'$, $\forall x\,\varphi$ to $\forall x\,\varphi'$, and
 $\exists x\,\varphi$ to $\exists x\,\varphi'$.
 \item The following pairs of formulas are logically equivalent: $\varphi$ and
 $\neg\neg\varphi$; $\varphi\to\psi$ and $\neg\varphi\vee\psi$; $\varphi\vee\psi$ and
@@ -611,7 +611,7 @@ $\psi$ are $T$-equivalent if and only if, for every nonempty model $M$ of $T$ an
 such $a$, $M\models\varphi[a]$ is equivalent to $M\models\psi[a]$.
 
 (1) This is the characterisation just given, since the equivalence of two conditions is
-reflexive, symmetric and transitive, and is the conjunction of two implications.
+reflexive, symmetric, and transitive, and is the conjunction of two implications.
 
 (2) The truth of $\neg\varphi$ and of $\varphi\to\psi$ under $a$ depends only on the
 truth of $\varphi$ and $\psi$ under $a$. The truth of $\forall x\,\varphi$ and of
@@ -741,14 +741,14 @@ $\exists y\,\varphi^*$ if it does not. With relation symbols of arity $0$ this c
 def:semantic-consequence}
 \source{\cite[Lemma~2.3.2]{Hodges1993}}
 Let $L$ and $L'$ be first-order languages. For a language map $\lambda\colon L\to L'$,
-an $L$-term $t$, an $L$-formula $\varphi$ and an $L$-theory $T$, let $\lambda(t)$ and
+an $L$-term $t$, an $L$-formula $\varphi$, and an $L$-theory $T$, let $\lambda(t)$ and
 $\lambda(\varphi)$ be obtained from $t$ and $\varphi$ by replacing every symbol of $L$
 by its image under $\lambda$, and let $\lambda(T)=\{\lambda(\varphi):\varphi\in T\}$.
 If $L\subseteq L'$ and $\lambda$ is the inclusion, then $\lambda(t)=t$ and
 $\lambda(\varphi)=\varphi$.
 
 \begin{enumerate}
-\item Let $M'$ be an $L'$-structure, $M$ its reduct along $\lambda$ and $a$ an
+\item Let $M'$ be an $L'$-structure, $M$ its reduct along $\lambda$, and $a$ an
 assignment in $M$. For every $L$-term $t$ and every $L$-formula $\varphi$ whose free
 variables are in the domain of $a$, $\lambda(t)^{M'}[a]=t^M[a]$, and
 $M'\models\lambda(\varphi)[a]$ if and only if $M\models\varphi[a]$. Hence
@@ -756,7 +756,7 @@ $M'\models\lambda(T)$ if and only if $M\models T$.
 \item If $\lambda$ is injective, then $\lambda(T)$ is satisfiable if and only if $T$ is
 satisfiable.
 \item Let $M$ be an $L$-structure, $A$ a set, $g\colon A\to M$ a map,
-$\varphi(x_1,\dots,x_n,y_1,\dots,y_m)$ an $L$-formula, $\bar a\in A^n$ and
+$\varphi(x_1,\dots,x_n,y_1,\dots,y_m)$ an $L$-formula, $\bar a\in A^n$, and
 $\bar b\in M^m$. Let $\varphi(\bar a,\bar y)$ be the $L(A)$-formula obtained from
 $\varphi$ by substituting the constants $a_i$ for the variables $x_i$. In the expansion
 $(M,g)$ of $M$ to $L(A)$, $\varphi(\bar a,\bar y)$ is satisfied by $\bar b$ if and only
@@ -766,7 +766,7 @@ $L$-formula $\varphi(x_1,\dots,x_n)$ and every $\bar a\in A^n$.
 \item Let $A$ be a set. Every $L(A)$-formula $\psi(y_1,\dots,y_m)$ is
 $\varphi(\bar a,\bar y)$ for an $L$-formula $\varphi(x_1,\dots,x_n,y_1,\dots,y_m)$ and
 a tuple $\bar a$ of distinct elements of $A$.
-\item Let $T$ be an $L$-theory, $\varphi(x_1,\dots,x_n)$ an $L$-formula and
+\item Let $T$ be an $L$-theory, $\varphi(x_1,\dots,x_n)$ an $L$-formula, and
 $C=\{c_1,\dots,c_n\}$ a set of $n$ constants that are not in $L$. Then
 $T\models\varphi$ if and only if $T\models\varphi(c_1,\dots,c_n)$, where on the right
 $T$ is regarded as an $L(C)$-theory.
@@ -804,7 +804,7 @@ in it, $\varphi(\bar a,\bar y)=\psi$.
 $T$. It is $(M,g)$ for its reduct $M$ to $L$ and the map $g$ that sends each $c_i$ to
 its interpretation. By (1), $M$ is a model of $T$, so
 $M\models\varphi[g(c_1),\dots,g(c_n)]$, and $N\models\varphi(c_1,\dots,c_n)$ by (3).
-Conversely, let $T\models\varphi(c_1,\dots,c_n)$, let $M$ be a nonempty model of $T$
+Conversely, let $T\models\varphi(c_1,\dots,c_n)$, let $M$ be a nonempty model of $T$,
 and $\bar a\in M^n$. The constants $c_i$ are distinct, so there is a map
 $g\colon C\to M$ with $g(c_i)=a_i$. By (1), $(M,g)$ is a model of $T$, so
 $(M,g)\models\varphi(c_1,\dots,c_n)$ and $M\models\varphi[\bar a]$ by (3). By
@@ -815,7 +815,7 @@ tuples.
 \begin{theorem}[The number of terms and formulas]\label{thm:number-of-formulas}
 \uses{def:first-order-formula, def:cardinality}
 \source{\cite[Definition~1.3.6 and the proof of Corollary~2.1.3]{TentZiegler2012}}
-Let $L$ be a first-order language, let $X$ be a set of variables and $V$ a countably
+Let $L$ be a first-order language, let $X$ be a set of variables, and $V$ a countably
 infinite set of variables.
 
 \begin{enumerate}
@@ -910,7 +910,7 @@ finitely many relation symbols and no function symbols Tarski characterised in 1
 models of the universal theories \cite[Theorem~1.2, p.~578]{Tarski1954Models}.
 
 The text follows the first two sections of the book of Tent and Ziegler \cite{TentZiegler2012},
-the first chapter of Marker's book \cite{Marker2002} and, for preservation, prenex formulas and new
+the first chapter of Marker's book \cite{Marker2002} and, for preservation, prenex formulas, and new
 constants, the first two chapters of the book of Hodges \cite{Hodges1993}. The conventions of these
 books differ. Tent and Ziegler and Marker take $\exists$ as basic; Tent and Ziegler use the words
 universal and existential for the larger class of formulas mentioned in
@@ -922,10 +922,10 @@ empty models in the definition of consequence \cite[Section~2.3]{Hodges1993}.
 
 The statements of this entry are formalised in Mathlib, in the files
 \texttt{Mathlib/ModelTheory/Syntax.lean} and
-\texttt{Mathlib/ModelTheory/Semantics.lean} (by Aaron Anderson, Jesse Michael Han and
+\texttt{Mathlib/ModelTheory/Semantics.lean} (by Aaron Anderson, Jesse Michael Han, and
 Floris van Doorn), and \texttt{Mathlib/ModelTheory/Complexity.lean},
 \texttt{Mathlib/ModelTheory/Equivalence.lean},
-\texttt{Mathlib/ModelTheory/Encoding.lean}, \texttt{Mathlib/ModelTheory/Graph.lean} and
+\texttt{Mathlib/ModelTheory/Encoding.lean}, \texttt{Mathlib/ModelTheory/Graph.lean}, and
 \texttt{Mathlib/ModelTheory/Satisfiability.lean} (by Aaron Anderson). There the bound
 variables have no names, so that formulas are counted up to renaming of bound
 variables. Lemma~\ref{lem:unique-readability} is formalised only for terms and

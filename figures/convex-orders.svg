@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="680" height="270" viewBox="0 0 680 270" role="img" aria-label="Nine points in three classes, drawn as circles, squares and triangles, in an order where each class is an interval and in an order where it is not">
-<title>Nine points in three classes, drawn as circles, squares and triangles, in an order where each class is an interval and in an order where it is not</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="680" height="270" viewBox="0 0 680 270" role="img" aria-label="Nine points in three classes, drawn as circles, squares, and triangles, in an order where each class is an interval and in an order where it is not">
+<title>Nine points in three classes, drawn as circles, squares, and triangles, in an order where each class is an interval and in an order where it is not</title>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#25303b"/></marker></defs>
 <g font-family="'STIX Two Text','Times New Roman',Times,serif" font-size="17" fill="#25303b">
 <line x1="120.0" y1="80.0" x2="596.0" y2="80.0" stroke="#b7bfc6" stroke-width="1.2" marker-end="url(#arrow)"/>

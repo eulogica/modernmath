@@ -9,7 +9,7 @@ lattice-ordered group by order-preserving permutations of a chain; in
 particular every lattice-ordered group is right-orderable.
 
 Throughout, $G$ is a lattice-ordered group ({prf:ref}`def-po-group`),
-and for $g\in G$ we write $g^+=g\vee1$, $g^-=g^{-1}\vee1$ and
+and for $g\in G$ we write $g^+=g\vee1$, $g^-=g^{-1}\vee1$, and
 $|g|=g\vee g^{-1}$.
 
 :::{prf:example}
@@ -64,7 +64,7 @@ For all $f,g\in G$ and $n>0$:
 1. $|g|=g^+g^-\geq1$, and $|g|=1$ if and only if $g=1$;
 1. $g^+\wedge g^-=1$ and $g=g^+(g^-)^{-1}$;
 1. $(fg)^+\leq f^+g^+$;
-1. $(g^+)^n=(g^n)^+$, $(g^-)^n=(g^n)^-$ and $|g|^n=|g^n|$;
+1. $(g^+)^n=(g^n)^+$, $(g^-)^n=(g^n)^-$, and $|g|^n=|g^n|$;
 1. $|f\vee g|\leq|f|\vee|g|\leq|f||g|$ and $|fg|\leq|f||g||f|$.
 :::
 
@@ -116,7 +116,7 @@ space of continuous functions, and decomposed them by means of least upper bound
 functionals that are disjoint, in the sense that their minimum is zero {cite:p}`Riesz1930`. The
 property of {prf:ref}`lem-riesz` bears the name of Riesz, who took up the subject again in 1940
 {cite:p}`Riesz1940`. Fuchs attributes it, in the more general form that two factorisations of an
-element have a common refinement, to Riesz, Birkhoff and Lorenzen (Chapter V, Theorem 1 of
+element have a common refinement, to Riesz, Birkhoff, and Lorenzen (Chapter V, Theorem 1 of
 {cite}`Fuchs1963`; {cite}`Lorenzen1949`).
 
 The general theory of lattice-ordered groups, without commutativity, is the work of Birkhoff
@@ -126,8 +126,8 @@ special case, are defined there in general, and the abbreviation $\ell$-group is
 Holland proved {prf:ref}`thm-holland` in 1963, in a paper on the groups $A(\Omega)$
 {cite:p}`Holland1963`.
 
-The text follows Sections 2.1, 2.3 and 7.1 of the book of Glass {cite:p}`Glass1999`, where the
-elements $g^+$, $g^-$ and $|g|$ are defined as here (Section 2.3 of {cite}`Glass1999`). Fuchs
+The text follows Sections 2.1, 2.3, and 7.1 of the book of Glass {cite:p}`Glass1999`, where the
+elements $g^+$, $g^-$, and $|g|$ are defined as here (Section 2.3 of {cite}`Glass1999`). Fuchs
 writes $g^-$ for $g\wedge1$, which is the inverse of the element denoted by $g^-$ here (Chapter
 V, Section 4 of {cite}`Fuchs1963`). Glass calls the property of {prf:ref}`lem-riesz` the Riesz
 interpolation property (Lemma 2.3.10 of {cite}`Glass1999`), and calls {prf:ref}`thm-holland` the

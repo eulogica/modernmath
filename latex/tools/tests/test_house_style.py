@@ -132,6 +132,22 @@ class HouseStyleTest(unittest.TestCase):
                      "\\label{thm:kechris} \\uses{thm:Kechris}", "Effros Borel spaces"):
             self.assertEqual(list(people.credits(house_style.words_of(text))), [], text)
 
+    def test_a_list_of_surnames_has_the_serial_comma(self):
+        people = house_style.Names(NAMES)
+        for text in ("a lemma of Gao, Becker and Kechris", "the paper of Gao, Becker\nand Vaught",
+                     "sets of Glimm, Effros, Gao or Vaught"):
+            self.assertEqual(len(list(people.commas(house_style.words_of(text)))), 1, text)
+        for text in ("a lemma of Gao, Becker, and Kechris", "a lemma of Becker and Kechris",
+                     "according to Gao, Becker and Kechris proved it", "for Borel sets, Becker and Kechris prove it"):
+            self.assertEqual(list(people.commas(house_style.words_of(text))), [], text)
+        self.assertEqual([r for r, _ in found(TEX.replace("a lemma of Gao", "a lemma of Gao, Becker and Kechris"),
+                                              MYST.replace("a lemma of Gao", "a lemma of Gao, Becker and Kechris"))],
+                         ["comma", "comma"])
+
+    def test_the_tools_write_lists_with_the_serial_comma(self):
+        for items, said in (([], ""), (["A"], "A"), (["A", "B"], "A and B"), (["A", "B", "C"], "A, B, and C")):
+            self.assertEqual(layout.series(iter(items)), said)
+
 
 class LiteratureTest(unittest.TestCase):
     def test_the_lines_are_read_and_left_out_of_the_text(self):

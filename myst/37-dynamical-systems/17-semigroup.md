@@ -49,7 +49,7 @@ that is, $(yx)z=y(xz)$.
 
 :::{prf:proof}
 (1) A left ideal is invariant under left multiplication by $G$. Conversely, if
-$Y$ is a subflow, $x\in Y$ and $y=\lim g_i$ with $g_i\in G$, then
+$Y$ is a subflow, $x\in Y$, and $y=\lim g_i$ with $g_i\in G$, then
 $yx=\lim g_ix\in Y$, by continuity of $\rho_x$. Every left ideal contains a
 left ideal $S(G)x=\rho_x(S(G))$, which is closed, so minimal left ideals are
 closed and are the minimal subflows. They are isomorphic to $M(G)$ by
@@ -112,7 +112,7 @@ subgroup of a compact group.
 :::{prf:remark}
 :label: rem-pestov-conjecture
 
-If $G$ is precompact, $S(G)$, $M(G)$ and $E(M(G))$ are all isomorphic to the
+If $G$ is precompact, $S(G)$, $M(G)$, and $E(M(G))$ are all isomorphic to the
 completion of $G$, which is a compact group; compare
 {prf:ref}`ex-umf-compact`. So the conjecture concerns non-precompact
 groups. The canonical map is an isomorphism if and only if
@@ -166,5 +166,5 @@ flows (Section 1 of {cite}`GTWZ2021`).
 
 Bartošová and Zucker recall the criterion by retractions, which they attribute to Pestov, and
 proved {prf:ref}`thm-bartosova-zucker` in 2019 {cite:p}`BartosovaZucker2019`. For infinite
-discrete groups the conjecture was confirmed by Glasner, Tsankov, Weiss and Zucker, who show
+discrete groups the conjecture was confirmed by Glasner, Tsankov, Weiss, and Zucker, who show
 that the Bernoulli flow of such a group is disjoint from every minimal flow {cite:p}`GTWZ2021`.

@@ -5,23 +5,23 @@ A topology on a set is a family of subsets, the open sets, that contains the
 union of each of its subfamilies and the intersection of each of its finite
 subfamilies ({prf:ref}`def-topological-space`). The rest of general
 topology is built on the open sets: the neighbourhoods of a point, which form a
-filter ({prf:ref}`def-neighbourhood`), and the interior, the closure and the
+filter ({prf:ref}`def-neighbourhood`), and the interior, the closure, and the
 frontier of a set ({prf:ref}`def-interior-closure`). The neighbourhood
 filters satisfy four simple properties, and any assignment of filters to points
 with these properties is the system of neighbourhood filters of exactly one
 topology ({prf:ref}`prop-neighbourhood-axioms`
 and {prf:ref}`prop-topology-from-neighbourhoods`), so that a topology can be given by
-its open sets, by its closed sets ({prf:ref}`prop-open-closed-sets`) or by
+its open sets, by its closed sets ({prf:ref}`prop-open-closed-sets`), or by
 its neighbourhoods.
 
-This entry contains the properties of open, closed and clopen sets
+This entry contains the properties of open, closed, and clopen sets
 ({prf:ref}`prop-open-closed-sets`), the description of open sets and of
 the neighbourhoods of a set by the neighbourhoods of points
 ({prf:ref}`prop-neighbourhoods`), the properties of the neighbourhood
 filters ({prf:ref}`prop-neighbourhood-axioms`), the topology defined by a
 system of neighbourhoods ({prf:ref}`prop-topology-from-neighbourhoods`),
-the properties of interiors, closures and frontiers
-({prf:ref}`prop-interior`, {prf:ref}`prop-closure` and {prf:ref}`prop-frontier`),
+the properties of interiors, closures, and frontiers
+({prf:ref}`prop-interior`, {prf:ref}`prop-closure`, and {prf:ref}`prop-frontier`),
 and dense sets ({prf:ref}`def-dense` and {prf:ref}`prop-dense`).
 Limits and cluster points of filters, which describe closures once more, are in
 [](#sec-filter-convergence); the comparison of topologies on one set is
@@ -68,7 +68,7 @@ Let $X$ be a topological space.
 :::
 
 :::{prf:proof}
-The first part is the definition, applied to the empty family, to finite families
+The first part is the definition, applied to the empty family, to finite families,
 and to arbitrary families. The second follows by taking complements, since
 $X\setminus\bigcup_iU_i=\bigcap_i(X\setminus U_i)$ and
 $X\setminus\bigcap_iU_i=\bigcup_i(X\setminus U_i)$ for every family $(U_i)$ of subsets
@@ -105,7 +105,7 @@ $A$ of the neighbourhoods of $x$.
 :::{prf:proposition} Neighbourhoods and open sets
 :label: prop-neighbourhoods
 
-Let $X$ be a topological space, $A\subseteq X$ and $x\in X$.
+Let $X$ be a topological space, $A\subseteq X$, and $x\in X$.
 
 1. A subset of $X$ is a neighbourhood of $A$ if and only if it is a neighbourhood
    of every point of $A$. In particular, a subset of $X$ is open if and only if it is
@@ -204,7 +204,7 @@ is $\operatorname{int}(X\setminus A)$. Equivalently, an interior point of $A$ is
 point of which $A$ is a neighbourhood, the closure of $A$ is the set of the points
 every neighbourhood of which meets $A$, and the frontier of $A$ is the set of the
 points that are adherent to both $A$ and $X\setminus A$ (see also {prf:ref}`prop-interior`,
-{prf:ref}`prop-closure` and {prf:ref}`prop-frontier`).
+{prf:ref}`prop-closure`, and {prf:ref}`prop-frontier`).
 :::
 
 :::{prf:proposition} Interior
@@ -218,7 +218,7 @@ Let $X$ be a topological space and $A,B\subseteq X$.
 1. If $A\subseteq B$, then $\operatorname{int}(A)\subseteq\operatorname{int}(B)$.
    Moreover $\operatorname{int}(\operatorname{int}(A))=\operatorname{int}(A)$,
    $\operatorname{int}(A\cap B)=\operatorname{int}(A)\cap\operatorname{int}(B)$,
-   $\operatorname{int}(X)=X$ and $\operatorname{int}(\emptyset)=\emptyset$.
+   $\operatorname{int}(X)=X$, and $\operatorname{int}(\emptyset)=\emptyset$.
 1. A point $x\in X$ belongs to $\operatorname{int}(A)$ if and only if $A$ is a
    neighbourhood of $x$, and $A$ is a neighbourhood of $B$ if and only if
    $B\subseteq\operatorname{int}(A)$.
@@ -250,7 +250,7 @@ Let $X$ be a topological space and $A,B\subseteq X$.
 1. The set $A$ is closed if and only if $\overline{A}=A$.
 1. If $A\subseteq B$, then $\overline{A}\subseteq\overline{B}$. Moreover
    $\overline{\overline{A}}=\overline{A}$,
-   $\overline{A\cup B}=\overline{A}\cup\overline{B}$, $\overline{\emptyset}=\emptyset$
+   $\overline{A\cup B}=\overline{A}\cup\overline{B}$, $\overline{\emptyset}=\emptyset$,
    and $\overline{X}=X$.
 1. The complement of $\overline{A}$ is $\operatorname{int}(X\setminus A)$, and the
    complement of $\operatorname{int}(A)$ is $\overline{X\setminus A}$.
@@ -285,7 +285,7 @@ Let $X$ be a topological space and $A\subseteq X$.
    point $x$ belongs to $\partial A$ if and only if every neighbourhood of $x$ meets both
    $A$ and $X\setminus A$.
 1. The set $\partial A$ is closed, and $\partial(X\setminus A)=\partial A$.
-1. The sets $\operatorname{int}(A)$, $\partial A$ and $\operatorname{int}(X\setminus
+1. The sets $\operatorname{int}(A)$, $\partial A$, and $\operatorname{int}(X\setminus
    A)$ are pairwise disjoint and their union is $X$, and
    $\overline{A}=\operatorname{int}(A)\cup\partial A$.
 1. The set $A$ is closed if and only if $\partial A\subseteq A$.
@@ -340,7 +340,7 @@ $X=\overline{U}\subseteq\overline{U\cap D}$.
 
 % history
 
-Limit points, closed sets, dense sets and frontiers were first studied for sets of points of
+Limit points, closed sets, dense sets, and frontiers were first studied for sets of points of
 Euclidean spaces, by Cantor in papers of the years 1879 to 1884 (notes to Sections 1.1 and 1.3
 of {cite}`Engelking1989`). How open and closed sets and limit points came to be basic notions,
 first of analysis and then of topology, is the subject of an article by G. H. Moore
@@ -365,7 +365,7 @@ in 1940 {cite:p}`Bourbaki1940`. There a neighbourhood need not be open, so that 
 neighbourhoods of a point form a filter, and the properties $(V_{\mathrm{I}})$ to
 $(V_{\mathrm{IV}})$ of {prf:ref}`prop-neighbourhood-axioms` take the place of the axioms of
 Hausdorff (Chapter I, Historical Note, p. 166 of {cite}`Bourbaki1989`). Bourbaki defines
-interior points, closures and frontiers by neighbourhoods, as at the end of
+interior points, closures, and frontiers by neighbourhoods, as at the end of
 {prf:ref}`def-interior-closure`, and limits relative to a subset $A$ by the traces on $A$ of
 neighbourhoods (Chapter I, §7, no. 5 of {cite}`Bourbaki1989`).
 
@@ -374,15 +374,15 @@ neighbourhoods (Chapter I, §7, no. 5 of {cite}`Bourbaki1989`).
 The statements of this entry are formalised in Mathlib. In the folder
 `Mathlib/Topology` they are in the files `Defs/Basic.lean`,
 `Defs/Filter.lean`, `Basic.lean`, `Closure.lean`,
-`Neighborhoods.lean` and `ClusterPt.lean` (by Johannes Hölzl, Mario
-Carneiro and Jeremy Avigad), `NhdsSet.lean` (by Floris van Doorn and Patrick
+`Neighborhoods.lean`, and `ClusterPt.lean` (by Johannes Hölzl, Mario
+Carneiro, and Jeremy Avigad), `NhdsSet.lean` (by Floris van Doorn and Patrick
 Massot), `NhdsWithin.lean` (by Jeremy Avigad and Sébastien Gouëzel),
-`Clopen.lean` (by Johannes Hölzl, Mario Carneiro and Yury Kudryashov) and
+`Clopen.lean` (by Johannes Hölzl, Mario Carneiro, and Yury Kudryashov), and
 `Order.lean` (by Johannes Hölzl and Mario Carneiro), and fundamental systems of
 neighbourhoods are expressed with the file `Mathlib/Order/Filter/Bases/Basic.lean`
-(by Yury Kudryashov, Johannes Hölzl, Mario Carneiro and Patrick Massot).
+(by Yury Kudryashov, Johannes Hölzl, Mario Carneiro, and Patrick Massot).
 Mathlib states the axioms of a topology for $X$, for the
-intersection of two open sets and for unions, and it defines the neighbourhood
+intersection of two open sets, and for unions, and it defines the neighbourhood
 filter of a point as the filter generated by the open sets containing it; the
 neighbourhood filter of $x$ within $A$ is the infimum there of $\mathcal{N}(x)$ and the
 principal filter of $A$, the coarsest filter finer than $\mathcal{N}(x)$ that contains

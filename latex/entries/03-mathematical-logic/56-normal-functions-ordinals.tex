@@ -8,21 +8,21 @@ and the process can be repeated transfinitely often. This yields large countable
 ordinals such as $\varepsilon_0$, the least solution of $\omega^\varepsilon=\varepsilon$,
 and $\Gamma_0$. This entry sets out the fixed points of normal functions and the
 derivative (Theorem~\ref{thm:normal-function-fixed-points},
-Definition~\ref{def:derivative-normal-function}
+Definition~\ref{def:derivative-normal-function},
 and Propositions~\ref{prop:derivative-normal-function}
 and~\ref{prop:fixed-points-sum-product}); the ordinals closed under addition,
-multiplication or exponentiation (Definition~\ref{def:principal-ordinal},
+multiplication, or exponentiation (Definition~\ref{def:principal-ordinal},
 Proposition~\ref{prop:principal-ordinals}, Theorem~\ref{thm:additively-principal},
-Proposition~\ref{prop:additively-principal-rules} and
+Proposition~\ref{prop:additively-principal-rules}, and
 Theorems~\ref{thm:multiplicatively-principal} and~\ref{thm:exponentially-principal});
 the Cantor normal form (Theorem~\ref{thm:cantor-normal-form},
-Proposition~\ref{prop:cantor-normal-form-comparison} and
+Proposition~\ref{prop:cantor-normal-form-comparison}, and
 Example~\ref{ex:cantor-normal-form}); the Veblen functions and the ordinals
 $\varepsilon_\alpha$ and $\Gamma_\alpha$ (Definitions~\ref{def:veblen-functions}
 and~\ref{def:epsilon-gamma-numbers}, Propositions~\ref{prop:veblen-functions},
 \ref{prop:epsilon-numbers}, \ref{prop:gamma-numbers},
-\ref{prop:gamma-numbers-closed} and~\ref{prop:veblen-cardinality},
-Theorem~\ref{thm:veblen-normal-form} and Remark~\ref{rem:veblen-indexing}); the order
+\ref{prop:gamma-numbers-closed}, and~\ref{prop:veblen-cardinality},
+Theorem~\ref{thm:veblen-normal-form}, and Remark~\ref{rem:veblen-indexing}); the order
 topology of ordinals, in which the normal functions are the continuous strictly
 increasing functions (Definition~\ref{def:order-topology-ordinals} and
 Propositions~\ref{prop:order-topology-ordinals}
@@ -32,11 +32,11 @@ complete lattices, which are reached by transfinite iteration
 Theorem~\ref{thm:fixed-points-iteration}).
 
 Greek letters denote ordinals, $\mathrm{Ord}$ is the class of all ordinals, and the
-sums, products and powers of ordinals are those of ordinal arithmetic
+sums, products, and powers of ordinals are those of ordinal arithmetic
 (Definition~\ref{def:ordinal-arithmetic}); so $\alpha\beta$ is $\alpha$ repeated
 $\beta$ times. The natural numbers are the finite ordinals. The terms normal function,
-closed class, unbounded class and enumerating function are those of
-Definitions~\ref{def:normal-function}, \ref{def:enumerating-function}
+closed class, unbounded class, and enumerating function are those of
+Definitions~\ref{def:normal-function}, \ref{def:enumerating-function},
 and~\ref{def:supremum-ordinals}. For a function $F$ the $n$-th iterate is $F^n$, so that
 $F^0(\alpha)=\alpha$ and $F^{n+1}(\alpha)=F(F^n(\alpha))$.
 
@@ -104,7 +104,7 @@ $\beta\geq\alpha$ of the functions $F_i$.
   $D(\lambda)=\sup_{\xi<\lambda}D(\xi)$ for every limit ordinal $\lambda$.
 \end{enumerate}
 In particular, if $F$ is a normal function, then $F'$ is normal,
-$F'(0)=\sup_{n\in\mathbb{N}}F^n(0)$ and
+$F'(0)=\sup_{n\in\mathbb{N}}F^n(0)$, and
 $F'(\alpha+1)=\sup_{n\in\mathbb{N}}F^n(F'(\alpha)+1)$.
 \end{proposition}
 
@@ -123,7 +123,7 @@ Theorem~\ref{thm:normal-function-fixed-points}(3).
 
 \begin{proposition}\label{prop:fixed-points-sum-product}
 \uses{def:ordinal-arithmetic, def:derivative-normal-function}
-Let $\alpha$, $\beta$ and $\gamma$ be ordinals.
+Let $\alpha$, $\beta$, and $\gamma$ be ordinals.
 \begin{enumerate}
 \item $\alpha+\beta=\beta$ if and only if $\alpha\omega\leq\beta$. The derivative of the
   normal function $\xi\mapsto\alpha+\xi$ is $\xi\mapsto\alpha\omega+\xi$, and the least
@@ -177,8 +177,8 @@ The last statement is the case $\beta=0$, $\gamma=1$.
 Let $\circ$ be a binary operation on ordinals, that is, a class function that assigns an
 ordinal $\alpha\circ\beta$ to every pair $(\alpha,\beta)$ of ordinals. An ordinal
 $\delta$ is \emph{principal} for $\circ$ if $\alpha\circ\beta<\delta$ for all
-$\alpha,\beta<\delta$. It is \emph{additively}, \emph{multiplicatively} or
-\emph{exponentially principal} if it is principal for the sum, the product or the power
+$\alpha,\beta<\delta$. It is \emph{additively}, \emph{multiplicatively}, or
+\emph{exponentially principal} if it is principal for the sum, the product, or the power
 of ordinals. The ordinal $0$ is principal for every operation.
 
 Ordinals that are principal for the sum or the product are also called additively or
@@ -246,7 +246,7 @@ $\alpha+\rho<\delta$, $\rho=\delta$ and (2) holds. If (2) holds and $\alpha<\del
 $\alpha+\alpha<\alpha+\delta=\delta$, which is (3).
 
 Suppose (3). By Theorem~\ref{thm:ordinal-division}(3),
-$\delta=\omega^\beta n+\rho$ with $\beta\in\mathrm{Ord}$, $1\leq n<\omega$ and
+$\delta=\omega^\beta n+\rho$ with $\beta\in\mathrm{Ord}$, $1\leq n<\omega$, and
 $\rho<\omega^\beta$. If $\rho\geq1$, then $\alpha=\omega^\beta n<\delta$, and
 $\alpha+\alpha=\omega^\beta(2n)\geq\omega^\beta(n+1)>\delta$, against (3). So $\rho=0$.
 If $n\geq2$, then $\alpha=\omega^\beta(n-1)<\delta$, and
@@ -261,7 +261,7 @@ $\delta$; so (2) holds.
 
 \begin{proposition}\label{prop:additively-principal-rules}
 \uses{def:principal-ordinal, def:ordinal-arithmetic, thm:ordinal-division}
-Let $\alpha$, $\beta$, $\gamma$ and $\delta$ be ordinals.
+Let $\alpha$, $\beta$, $\gamma$, and $\delta$ be ordinals.
 \begin{enumerate}
 \item If $\alpha<\omega^\beta\leq\gamma$, then $\alpha+\gamma=\gamma$.
 \item Let $\delta$ be additively principal. If $\delta>1$, then $\delta$ is a limit
@@ -323,7 +323,7 @@ Let $\delta$ be an ordinal.
 \begin{proof}
 \uses{thm:additively-principal, prop:omega-arithmetic, prop:ordinal-arithmetic-laws,
   prop:principal-ordinals, prop:normal-function-basic, prop:limit-ordinal-arithmetic}
-(1) The ordinals $0$, $1$ and $2$ are multiplicatively principal, since $0\cdot0=0$ and
+(1) The ordinals $0$, $1$, and $2$ are multiplicatively principal, since $0\cdot0=0$ and
 $\alpha\beta\leq1$ for $\alpha,\beta\leq1$. Let $\delta=\omega^{\omega^\beta}$ and
 $\alpha,\alpha'<\delta$. If $\beta=0$, then $\delta=\omega$, and the product of two
 natural numbers is a natural number. Let $\beta\geq1$. Then $\omega^\beta$ is a limit
@@ -352,7 +352,7 @@ suppose that $\alpha\delta=\delta$ whenever $1\leq\alpha<\delta$, and let
 $\alpha,\alpha'<\delta$. If $\alpha=0$, then $\alpha\alpha'=0\leq\alpha'<\delta$.
 Otherwise $\alpha\alpha'<\alpha\delta=\delta$.
 
-(3) By (1), $\delta$ is $0$, $1=\omega^0$ or a power of $\omega$, and
+(3) By (1), $\delta$ is $0$, $1=\omega^0$, or a power of $\omega$, and
 Theorem~\ref{thm:additively-principal} applies.
 
 (4) By Theorem~\ref{thm:ordinal-division}(3) there is $\zeta$ with
@@ -403,7 +403,7 @@ $\alpha,2<\delta$, which is impossible. So $\delta$ is a limit ordinal. The func
 $\xi\mapsto\omega^\xi$ is normal and $\omega<\delta$, so $\omega^\delta=\delta$ by
 Proposition~\ref{prop:principal-ordinals}(4). This proves (1) and (2).
 
-(3) The ordinals $0$, $2$ and $\omega=\omega^{\omega^0}$ are multiplicatively principal by
+(3) The ordinals $0$, $2$, and $\omega=\omega^{\omega^0}$ are multiplicatively principal by
 Theorem~\ref{thm:multiplicatively-principal}(1), and for $\delta=\omega^\delta$ this was
 shown above.
 \end{proof}
@@ -452,7 +452,7 @@ Uniqueness is also shown by induction on $\alpha$. The value of a normal form wi
 $n\geq1$ is at least $\beta^{\gamma_1}\delta_1\geq1$, so $0$ has only the normal form with
 $n=0$. Let $\alpha\geq1$. By the first step every normal form with value $\alpha$ gives a
 representation $\alpha=\beta^{\gamma_1}\delta_1+\rho$ as in
-Theorem~\ref{thm:ordinal-division}(3), so that $\gamma_1=\log_\beta\alpha$, $\delta_1$
+Theorem~\ref{thm:ordinal-division}(3), so that $\gamma_1=\log_\beta\alpha$, $\delta_1$,
 and $\rho$ are determined by $\alpha$. As $\rho<\beta^{\gamma_1}\leq\alpha$, the normal
 form of $\rho$ is determined by the induction hypothesis. This proves (1) and the
 equality in (2). The other statements of (2) hold because
@@ -501,7 +501,7 @@ $\rho=\beta^{\gamma_i}\delta_i+\tau$ with $\tau<\beta^{\gamma_i}$, so
 \uses{thm:cantor-normal-form, prop:limit-ordinal-arithmetic, prop:omega-arithmetic}
 The Cantor normal form of a natural number to the base $10$ lists its nonzero decimal
 digits. To the base $\omega$ one has $\omega^{\omega}+\omega^23+5$ in normal form, with
-the exponents $\omega>2>0$ and the coefficients $1$, $3$ and $5$. The product
+the exponents $\omega>2>0$ and the coefficients $1$, $3$, and $5$. The product
 $(\omega+1)(\omega+1)$ is $\omega^2+\omega+1$, by
 Proposition~\ref{prop:limit-ordinal-arithmetic}(4) with $\alpha=\gamma=\omega$ and
 $\beta=1$. The first exponent $\gamma_1$ of $\alpha$ can be equal to $\alpha$: if
@@ -538,9 +538,9 @@ applies.
 
 \begin{proposition}[Properties of the Veblen functions]\label{prop:veblen-functions}
 \uses{def:veblen-functions, def:normal-function, def:derivative-normal-function}
-\source{\cite[Theorem~3.4.7, Lemma~3.4.8, Theorem~3.4.9 and Corollary~3.4.10]{Pohlers2009}}
+\source{\cite[Theorem~3.4.7, Lemma~3.4.8, Theorem~3.4.9, and Corollary~3.4.10]{Pohlers2009}}
 Let $F$ be a normal function and write $\varphi_\alpha$ for $\varphi^F_\alpha$. Let
-$\alpha$, $\alpha'$, $\beta$, $\beta'$ and $\gamma$ be ordinals.
+$\alpha$, $\alpha'$, $\beta$, $\beta'$, and $\gamma$ be ordinals.
 \begin{enumerate}
 \item $\varphi_\alpha$ is normal, and $\varphi_{\alpha+1}$ is the derivative of
   $\varphi_\alpha$. If $\alpha\geq1$, then $\gamma$ is a value of $\varphi_\alpha$ if and
@@ -675,7 +675,7 @@ Let $E(\beta)=\omega^\beta$, and let $\alpha$ and $\delta$ be ordinals.
   $E^n(0)<\varepsilon_0$ for every $n\in\mathbb{N}$. Here $E^0(0)=0$, $E^1(0)=1$,
   $E^2(0)=\omega$, $E^3(0)=\omega^\omega$, and so on.
 \item If $\omega^\delta\leq\delta$, then $\varepsilon_0\leq\delta$.
-\item The exponentially principal ordinals are $0$, $2$, $\omega$ and the epsilon
+\item The exponentially principal ordinals are $0$, $2$, $\omega$, and the epsilon
   numbers.
 \end{enumerate}
 \end{proposition}
@@ -754,14 +754,14 @@ $\delta\leq\varphi_\delta(0)$, $\delta$ is one of the ordinals $\Gamma_\alpha$.
 
 \begin{proposition}[Cardinality of the values]\label{prop:veblen-cardinality}
 \uses{def:epsilon-gamma-numbers, def:veblen-functions, def:cardinality}
-Let $\varphi_\alpha$ be the Veblen functions, let $\alpha$ and $\beta$ be ordinals and let
+Let $\varphi_\alpha$ be the Veblen functions, let $\alpha$ and $\beta$ be ordinals, and let
 $\kappa$ be an uncountable cardinal.
 \begin{enumerate}
 \item $|\varphi_\alpha(\beta)|\leq\max(|\alpha|,|\beta|,\aleph_0)$, with equality if
   $\alpha\geq1$ or $\beta\geq1$.
 \item $|\varepsilon_\alpha|=|\Gamma_\alpha|=\max(|\alpha|,\aleph_0)$.
 \item If $\alpha,\beta<\kappa$, then $\varphi_\alpha(\beta)<\kappa$,
-  $\varepsilon_\alpha<\kappa$ and $\Gamma_\alpha<\kappa$. In particular the ordinals
+  $\varepsilon_\alpha<\kappa$, and $\Gamma_\alpha<\kappa$. In particular the ordinals
   $\varepsilon_0$ and $\Gamma_0$ are countable.
 \end{enumerate}
 \end{proposition}
@@ -793,7 +793,7 @@ It follows by induction on $\alpha$ that $\varphi_\alpha(\beta)$ is small if $\a
 $\beta$ are small: for $\alpha=0$ this was shown, and for $\alpha\geq1$ the function
 $\varphi_\alpha$ is the derivative of the family $(\varphi_\xi)_{\xi<\alpha}$. With
 $\mu=\max(|\alpha|,|\beta|,\aleph_0)$ this is the inequality in (1). If $\alpha\geq1$,
-then $\varphi_\alpha(\beta)$ is at least $\alpha$, $\beta$ and
+then $\varphi_\alpha(\beta)$ is at least $\alpha$, $\beta$, and
 $\varphi_1(0)=\varepsilon_0>\omega$, by Proposition~\ref{prop:veblen-functions} and
 Proposition~\ref{prop:epsilon-numbers}(1); if $\beta\geq1$, then
 $\varphi_0(\beta)=\omega^\beta$ is at least $\beta$ and $\omega$. So equality holds in these
@@ -835,7 +835,7 @@ $(\beta,\alpha]=\{\xi:\beta<\xi\leq\alpha\}$.
 \begin{proposition}[The order topology of an ordinal]\label{prop:order-topology-ordinals}
 \uses{def:order-topology-ordinals, def:supremum-ordinals, def:enumerating-function}
 \source{\cite[Exercise~3.2.20(a)]{Pohlers2009}}
-Let $\delta$ be an ordinal with its order topology, let $A\subseteq\delta$ and let
+Let $\delta$ be an ordinal with its order topology, let $A\subseteq\delta$, and let
 $\alpha<\delta$.
 \begin{enumerate}
 \item The set $\{\alpha\}$ is open in $\delta$ if and only if $\alpha$ is not a limit
@@ -905,7 +905,7 @@ topologies of $\delta$ and $\delta'$.
 
 \begin{proof}
 \uses{prop:order-topology-ordinals, prop:supremum-ordinals}
-Let $F$ be normal, let $\alpha<\delta$ and let $V$ be an open set of $\delta'$ with
+Let $F$ be normal, let $\alpha<\delta$, and let $V$ be an open set of $\delta'$ with
 $F(\alpha)\in V$. A neighbourhood of $\alpha$ that $F$ maps into $V$ is required. If
 $\alpha$ is not a limit ordinal, then $\{\alpha\}$ is one by
 Proposition~\ref{prop:order-topology-ordinals}(1). Let $\alpha$ be a limit ordinal. The
@@ -916,7 +916,7 @@ Proposition~\ref{prop:order-topology-ordinals}(1) there is $\beta'<F(\alpha)$ wi
 $(\beta',F(\alpha)]\subseteq V$. There is $\beta<\alpha$ with $\beta'<F(\beta)$, and $F$
 maps the neighbourhood $(\beta,\alpha]$ of $\alpha$ into $(\beta',F(\alpha)]$.
 
-Conversely, let $F$ be continuous, let $\lambda<\delta$ be a limit ordinal and
+Conversely, let $F$ be continuous, let $\lambda<\delta$ be a limit ordinal, and
 $\sigma=\sup_{\xi<\lambda}F(\xi)$. Then $\sigma\leq F(\lambda)$. Suppose that
 $\sigma<F(\lambda)$. The set $\{\eta\in\delta':\eta>\sigma\}$ is open and contains
 $F(\lambda)$, so by Proposition~\ref{prop:order-topology-ordinals}(1) there is
@@ -932,7 +932,7 @@ is $\bot=\bigvee\emptyset$ and its greatest element is $\top=\bigwedge\emptyset$
 $x\vee y=\bigvee\{x,y\}$ and $x\wedge y=\bigwedge\{x,y\}$. A map $f\colon L\to L$ is
 \emph{monotone} if $x\leq y$ implies $f(x)\leq f(y)$.
 
-Let $L$ be a complete lattice, let $f\colon L\to L$ be monotone and let $x\in L$. The
+Let $L$ be a complete lattice, let $f\colon L\to L$ be monotone, and let $x\in L$. The
 \emph{transfinite iterates} of $f$ from $x$, upwards and downwards, are defined for every
 ordinal $\alpha$ by the recursions
 \[
@@ -947,14 +947,14 @@ a complete lattice on which $f$ is monotone.
 \uses{def:transfinite-iteration, def:successor-cardinal}
 \source{\cite[Corollary~3.3, p.~47]{CousotCousot1979}; \cite[Exercise~3.4.6]{Avigad2023};
   \cite[Exercise~1.2.3]{Avigad2023}}
-Let $L$ be a complete lattice, let $f\colon L\to L$ be monotone, let $x\in L$ and let
+Let $L$ be a complete lattice, let $f\colon L\to L$ be monotone, let $x\in L$, and let
 $\kappa=|L|^{+}$ be the least cardinal greater than $|L|$.
 \begin{enumerate}
 \item $f^{(0)}(x)=x$. If $\alpha\leq\beta$, then
   $f^{(\alpha)}(x)\leq f^{(\beta)}(x)$. If $\lambda$ is a limit ordinal, then
   $f^{(\lambda)}(x)=\bigvee_{\xi<\lambda}f^{(\xi)}(x)$. If $x\leq f(x)$, then
   $f^{(\alpha+1)}(x)=f(f^{(\alpha)}(x))$ for every ordinal $\alpha$.
-\item If $y\in L$, $x\leq y$, $g\colon L\to L$ is monotone and $f(z)\leq g(z)$ for every
+\item If $y\in L$, $x\leq y$, $g\colon L\to L$ is monotone, and $f(z)\leq g(z)$ for every
   $z\in L$, then $f^{(\alpha)}(x)\leq g^{(\alpha)}(y)$ for every ordinal $\alpha$.
 \item If $f^{(\alpha)}(x)$ is a fixed point of $f$, then
   $f^{(\beta)}(x)=f^{(\alpha)}(x)$ for every $\beta\geq\alpha$. If $x\leq f(x)$ and
@@ -988,7 +988,7 @@ $x_{\alpha+1}\leq f(x_\alpha)$.
 $f(f^{(\xi)}(x))\leq f(g^{(\xi)}(y))\leq g(g^{(\xi)}(y))$ for $\xi<\alpha$, and the
 inequality for $\alpha$ follows. So the statement holds by induction.
 
-(3) Let $f(x_\alpha)=x_\alpha$, let $\beta\geq\alpha$ and suppose that
+(3) Let $f(x_\alpha)=x_\alpha$, let $\beta\geq\alpha$, and suppose that
 $x_\xi=x_\alpha$ whenever $\alpha\leq\xi<\beta$. If $\xi<\alpha$, then
 $f(x_\xi)\leq x_\alpha$, and if $\alpha\leq\xi<\beta$, then
 $f(x_\xi)=f(x_\alpha)=x_\alpha$. Hence $x_\beta\leq x_\alpha$, and equality holds by (1).
@@ -1040,9 +1040,9 @@ Theorem~\ref{thm:fixed-points-iteration}(1) for successor and limit ordinals \ci
 p.~44]{CousotCousot1979}, and part (4) of the theorem is a corollary \cite[Corollary~3.3,
 p.~47]{CousotCousot1979}.
 
-The text follows Pohlers's book \cite{Pohlers2009} for derivatives, principal ordinals and the
+The text follows Pohlers's book \cite{Pohlers2009} for derivatives, principal ordinals, and the
 Veblen functions, and Jech's book \cite{Jech2003} for the fixed points of a single normal function
-\cite[Exercise~2.7]{Jech2003}, the normal form to the base $\omega$ \cite[Theorem~2.26]{Jech2003}
+\cite[Exercise~2.7]{Jech2003}, the normal form to the base $\omega$ \cite[Theorem~2.26]{Jech2003},
 and the number $\varepsilon_0$, which is obtained there by iteration from $\omega$
 \cite[Exercise~2.12]{Jech2003}. In Jech's book the powers of $\omega$ are characterised among the
 limit ordinals, by the second condition of Theorem~\ref{thm:additively-principal} and by the
@@ -1064,9 +1064,9 @@ is used \cite[Exercise~3.4.6]{Avigad2023}.
 
 The statements of this entry are formalised in Mathlib, in the following files of the
 directory \texttt{Mathlib/SetTheory/Ordinal}: \texttt{FixedPoint.lean} (by Violeta
-Hernández Palacios and Mario Carneiro), \texttt{Principal.lean}, \texttt{Veblen.lean}
+Hernández Palacios and Mario Carneiro), \texttt{Principal.lean}, \texttt{Veblen.lean},
 and \texttt{Topology.lean} (by Violeta Hernández Palacios),
-\texttt{CantorNormalForm.lean} (by Mario Carneiro and Violeta Hernández Palacios) and
+\texttt{CantorNormalForm.lean} (by Mario Carneiro and Violeta Hernández Palacios), and
 \texttt{FixedPointApproximants.lean} (by Ira Fesefeldt); the continuity of normal
 functions is in \texttt{Mathlib/Topology/Order/IsNormal.lean} (by Violeta Hernández
 Palacios). Proposition~\ref{prop:gamma-numbers-closed} and the comparison of Cantor

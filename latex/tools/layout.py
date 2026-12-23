@@ -110,6 +110,15 @@ INPUT = re.compile(r"^\s*\\input\{entries/([^}]+)\}", re.M)
 STRAND = re.compile(r"^%\s*strand:\s*(\S+)\s+(.+?)\s*$", re.M)
 
 
+def series(items):
+    """The items in words, with the serial comma (AGENTS.md, "Rules for content", 4):
+    "A", "A and B", "A, B, and C"."""
+    items = list(items)
+    if len(items) < 3:
+        return " and ".join(items)
+    return ", ".join(items[:-1]) + ", and " + items[-1]
+
+
 def part_files(latex_dir=LATEX):
     """The part.tex files, as stems ("polish-groups/part"), in document order."""
     main = (Path(latex_dir) / MAIN).read_text(encoding="utf-8")

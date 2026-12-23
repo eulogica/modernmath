@@ -75,7 +75,7 @@ def:banach-algebra:
       Mathlib has no single class of Banach algebras. A unital complex Banach
       algebra is a NormedRing A with NormedAlgebra ℂ A and CompleteSpace A; a
       non-unital one is a NonUnitalNormedRing A with NormedSpace ℂ A,
-      IsScalarTower ℂ A A, SMulCommClass ℂ A A and CompleteSpace A. Both ring
+      IsScalarTower ℂ A A, SMulCommClass ℂ A A, and CompleteSpace A. Both ring
       classes ask for ‖ab‖ ≤ ‖a‖ ‖b‖, and NormedAlgebra only for
       ‖c • a‖ ≤ ‖c‖ ‖a‖; none asks for ‖1‖ = 1, which is NormOneClass A. A
       Banach *-algebra adds StarRing A, an additive involution with
@@ -215,7 +215,7 @@ thm:gelfand-transform:
       the characters, since characters that agree everywhere are equal. A
       non-unit is sent to zero by some character, so σ(a) is the set of values
       φ(a), and the Gelfand transform of a has spectrum σ(a). Not part of these
-      declarations: the non-unital case, the bound ‖â‖∞ ≤ ‖a‖ and the equality
+      declarations: the non-unital case, the bound ‖â‖∞ ≤ ‖a‖, and the equality
       ‖â‖∞ = r(a).
     checked: 2026-12-21
 
@@ -338,7 +338,7 @@ thm:finite-dimensional-norms:
       For Hausdorff topological vector spaces over a complete nontrivially
       normed field: every linear map from a finite-dimensional space is
       continuous, so linear equivalences are homeomorphisms (equivalence of
-      norms), finite-dimensional spaces are complete and their subspaces closed.
+      norms), finite-dimensional spaces are complete, and their subspaces closed.
     checked: 2026-12-21
 
 lem:riesz-lemma:
@@ -419,9 +419,9 @@ def:balanced-hull:
   - decl: [balancedHull, balancedCore, absConvexHull, closedAbsConvexHull]
     match: definition
     note: >-
-      balancedHull, absConvexHull and closedAbsConvexHull are closure
+      balancedHull, absConvexHull, and closedAbsConvexHull are closure
       operators on the subsets of E, giving the smallest balanced, absolutely
-      convex and closed absolutely convex superset; balancedCore is the union
+      convex, and closed absolutely convex superset; balancedCore is the union
       of the balanced subsets.
     checked: 2026-12-21
 
@@ -477,7 +477,7 @@ prop:seminorm-properties:
     note: >-
       (1) as |p x − p y| ≤ p (x − y), from which p 0 = 0 and p ≥ 0 follow by
       taking y = 0 and x = y. In (2) the ball is balanced over a seminormed
-      ring, convex over ℝ and absorbent over a normed division ring; in (3)
+      ring, convex over ℝ, and absorbent over a normed division ring; in (3)
       the radius is positive.
     checked: 2026-12-21
 
@@ -612,7 +612,7 @@ prop:tvs-bounded-sets:
     match: same
     note: >-
       Images are under continuous semilinear maps; cB is the image under
-      multiplication by c. Finite sets, sums and compact sets need a normed
+      multiplication by c. Finite sets, sums, and compact sets need a normed
       field and continuous addition or a topological vector space.
     checked: 2026-12-21
 
@@ -748,7 +748,7 @@ cor:separating-dual:
     note: >-
       Over ℝ or ℂ (RCLike 𝕜, with E also a real module through
       IsScalarTower), for a topological additive group E with
-      ContinuousSMul 𝕜 E, LocallyConvexSpace ℝ E and T1Space E: E has a
+      ContinuousSMul 𝕜 E, LocallyConvexSpace ℝ E, and T1Space E: E has a
       separating dual. A topological vector space that is T1 is Hausdorff,
       and the T1 hypothesis is weaker than the statement's. Mathlib has the
       real case as an unnamed instance in
@@ -775,7 +775,7 @@ cor:absolutely-convex-separation:
     source: tauceti
     match: partial
     note: >-
-      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E and
+      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E, and
       LocallyConvexSpace ℝ E: if s is non-empty and absolutely convex and x
       lies outside the closure of s, some f in StrongDual.polar 𝕜 s, so with
       ‖f y‖ ≤ 1 on s, has ‖f x‖ > 1. This is the last clause of the
@@ -857,7 +857,7 @@ prop:polar-properties:
     note: >-
       Over a normed commutative ring unless said otherwise. (1) is
       subset_bipolar and tripolar_eq_polar; (2) is polar_antitone and
-      polar_iUnion. (3) is polar_AbsConvex, over ℝ or ℂ, zero_mem_polar and
+      polar_iUnion. (3) is polar_AbsConvex, over ℝ or ℂ, zero_mem_polar, and
       polar_isClosed, which is closedness in WeakBilin B.flip, that is for
       σ(F,E). (4) is polar_empty, polar_zero, polar_subMulAction, which over
       a nontrivially normed field computes the polar of any set closed under
@@ -871,7 +871,7 @@ thm:bipolar:
     source: tauceti
     match: same
     note: >-
-      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E and
+      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E, and
       LocallyConvexSpace ℝ E. bipolar_eq_closedAbsConvexHull: the bipolar of
       any s ⊆ E, the empty set included, is closedAbsConvexHull 𝕜 (insert 0 s).
       bipolar_eq_closure: the bipolar of a non-empty absolutely convex s is
@@ -892,7 +892,7 @@ thm:locally-convex-mazur:
   - decl: Convex.toWeakSpace_closure
     match: same
     note: >-
-      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E and
+      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E, and
       LocallyConvexSpace ℝ E: for a convex s, toWeakSpace maps the closure of
       s onto the closure of its image in WeakSpace 𝕜 E, that is its weak
       closure. Convexity is over ℝ, which is convexity over 𝕜.
@@ -903,7 +903,7 @@ cor:weak-convex-combinations:
     source: tauceti
     match: general
     note: >-
-      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E and
+      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E, and
       LocallyConvexSpace ℝ E, and a sequence u converging weakly to x, that
       is with toWeakSpace 𝕜 E ∘ u converging to toWeakSpace 𝕜 E x, when 𝓝 x
       is countably generated: there are finite sets s n and real weights
@@ -930,7 +930,7 @@ prop:barrels:
     note: >-
       These give (1): for a seminorm p, closedBall p 0 1 is {p ≤ 1}, it is
       closed when p is lower semicontinuous, and it is convex (over ℝ),
-      balanced and absorbent. (2) and (3) are not stated: Mathlib defines
+      balanced, and absorbent. (2) and (3) are not stated: Mathlib defines
       barrelled spaces by seminorms and has no barrels.
     checked: 2026-12-21
 
@@ -986,7 +986,7 @@ def:s-topology:
       written E →SLᵤ[σ, 𝔖] F, is a type copy of E →SL[σ] F with the topology
       of uniform convergence on the members of 𝔖, induced from UniformOnFun,
       for any family 𝔖 and any topological additive group F; Mathlib does not
-      ask 𝔖 to be non-empty, directed or made of bounded sets.
+      ask 𝔖 to be non-empty, directed, or made of bounded sets.
       PointwiseConvergenceCLM (E →SLₚₜ[σ] F) and CompactConvergenceCLM
       (E →SL_c[σ] F) take for 𝔖 the finite and the compact sets. The instance
       ContinuousLinearMap.topologicalSpace gives E →SL[σ] F itself, and so

@@ -80,7 +80,7 @@ $|d(x,x')-d(y,y')|\le2r$, and so $\frac12\operatorname{dis}(R)\le r$.
 :::{prf:proposition} Approximation by maps on subsets
 :label: prop-gromov-hausdorff-approximation
 
-Let $X$ and $Y$ be nonempty compact metric spaces, $S\subseteq X$ a set, $\Phi\colon S\to Y$ a map and $\varepsilon_1,\varepsilon_2,\varepsilon_3\ge0$. Suppose that
+Let $X$ and $Y$ be nonempty compact metric spaces, $S\subseteq X$ a set, $\Phi\colon S\to Y$ a map, and $\varepsilon_1,\varepsilon_2,\varepsilon_3\ge0$. Suppose that
 
 1. every $x\in X$ has distance at most $\varepsilon_1$ from some point of $S$;
 1. $|d(s,t)-d(\Phi(s),\Phi(t))|\le\varepsilon_2$ for all $s,t\in S$;
@@ -108,7 +108,7 @@ The map $d_{GH}$ is a metric on $\mathcal{GH}$. The metric space $\mathcal{GH}$ 
 :::
 
 :::{prf:proof}
-The map $d_{GH}$ is symmetric, and by {prf:ref}`thm-gromov-hausdorff-realised`(3) it is $0$ only for isometric spaces. Let $X$, $Y$ and $Z$ be nonempty compact metric spaces. By {prf:ref}`thm-gromov-hausdorff-realised`(1) there are a metric space $V$ that contains $X$ and $Y$ with $d_H(X,Y)=d_{GH}(X,Y)$, and a metric space $W$ that
+The map $d_{GH}$ is symmetric, and by {prf:ref}`thm-gromov-hausdorff-realised`(3) it is $0$ only for isometric spaces. Let $X$, $Y$, and $Z$ be nonempty compact metric spaces. By {prf:ref}`thm-gromov-hausdorff-realised`(1) there are a metric space $V$ that contains $X$ and $Y$ with $d_H(X,Y)=d_{GH}(X,Y)$, and a metric space $W$ that
 contains $Y$ and $Z$ with $d_H(Y,Z)=d_{GH}(Y,Z)$. In the gluing $V\sqcup_YW$, which contains $V$ and $W$ by {prf:ref}`prop-glued-metric-space`, we have $d_H(X,Z)\le d_H(X,Y)+d_H(Y,Z)$. So $d_{GH}(X,Z)\le d_{GH}(X,Y)+d_{GH}(Y,Z)$.
 
 *Completeness.* By {prf:ref}`prop-cauchy-sequences` it is enough to show that a sequence $(X_n)$ of nonempty compact metric spaces with $d_{GH}(X_n,X_{n+1})<2^{-n}$ for all $n$ converges. By {prf:ref}`thm-gromov-hausdorff-realised`(1) there are metric spaces $W_n$ that contain $X_n$ and $X_{n+1}$ with
@@ -194,5 +194,5 @@ twice the one used here (Chapter I.5, 5.33–5.36 of {cite}`BridsonHaefliger1999
 
 % formalisation-note
 
-The statements are formalised in Mathlib, in the files `Topology/MetricSpace/GromovHausdorff.lean` and `Topology/MetricSpace/GromovHausdorffRealized.lean` by Sébastien Gouëzel, except for {prf:ref}`prop-gromov-hausdorff-correspondences`. The metric, the completeness and the second countability of the space in {prf:ref}`thm-gromov-hausdorff-space` are instances without names in
+The statements are formalised in Mathlib, in the files `Topology/MetricSpace/GromovHausdorff.lean` and `Topology/MetricSpace/GromovHausdorffRealized.lean` by Sébastien Gouëzel, except for {prf:ref}`prop-gromov-hausdorff-correspondences`. The metric, the completeness, and the second countability of the space in {prf:ref}`thm-gromov-hausdorff-space` are instances without names in
 the first file.

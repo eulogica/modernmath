@@ -25,11 +25,11 @@ The thickenings of the empty set are empty. The set $B(A,\delta)$ is also called
 :::{prf:proposition} Thickenings
 :label: prop-thickenings
 
-Let $X$ be a pseudometric space, $A,A'\subseteq X$ and $\delta,\varepsilon>0$.
+Let $X$ be a pseudometric space, $A,A'\subseteq X$, and $\delta,\varepsilon>0$.
 
 1. We have $B(A,\delta)=\bigcup_{a\in A}B(a,\delta)$. In particular $B(\{x\},\delta)=B(x,\delta)$, and $B[\{x\},\delta]=B[x,\delta]$, for $x\in X$. The set $B(A,\delta)$ is open, the set $B[A,\delta]$ is closed, and $B[A,0]=\overline{A}$.
 1. If $A\subseteq A'$, then $B(A,\delta)\subseteq B(A',\delta)$ and $B[A,\delta]\subseteq B[A',\delta]$. We have $B(A,\delta)\subseteq B[A,\delta]$, and $B[A,\delta]\subseteq B(A,\varepsilon)$ if $\delta<\varepsilon$.
-1. We have $\overline{A}\subseteq B(A,\delta)$, $B(\overline{A},\delta)=B(A,\delta)$ and $B[\overline{A},\delta]=B[A,\delta]$. So $B(A,\delta)$ is a neighbourhood of $\overline{A}$.
+1. We have $\overline{A}\subseteq B(A,\delta)$, $B(\overline{A},\delta)=B(A,\delta)$, and $B[\overline{A},\delta]=B[A,\delta]$. So $B(A,\delta)$ is a neighbourhood of $\overline{A}$.
 1. We have $\overline{B(A,\delta)}\subseteq B[A,\delta]$ and $B(A,\delta)\subseteq\operatorname{int}B[A,\delta]$. If $A$ is not empty, the frontiers of $B(A,\delta)$ and of $B[A,\delta]$ are contained in $\{x\in X:d(x,A)=\delta\}$. In
    particular the frontiers of the sets $B(A,\delta)$ with $\delta>0$ are pairwise disjoint, and so are those of the sets $B[A,\delta]$.
 1. If $A=\bigcup_{i\in I}A_i$, then $B(A,\delta)=\bigcup_{i\in I}B(A_i,\delta)$. Moreover $B[A\cup A',\delta]=B[A,\delta]\cup B[A',\delta]$.
@@ -67,7 +67,7 @@ Let $X$ be a pseudometric space and $A\subseteq X$.
    \overline{A}=\bigcap_{\varepsilon>0}B(A,\varepsilon)=\bigcap_{\varepsilon>0}B[A,\varepsilon].
    $$
    It is enough to take the intersections over a set of numbers $\varepsilon>\delta$ with infimum $\delta$. So every closed set is the intersection of a sequence of open sets.
-1. For every $x\in X$ there is $\delta_0>0$ such that for all $\delta\in(0,\delta_0)$ the conditions $x\in B(A,\delta)$, $x\in B[A,\delta]$ and $x\in\overline{A}$ are equivalent.
+1. For every $x\in X$ there is $\delta_0>0$ such that for all $\delta\in(0,\delta_0)$ the conditions $x\in B(A,\delta)$, $x\in B[A,\delta]$, and $x\in\overline{A}$ are equivalent.
 1. If $B(A,\delta)\subseteq A$ for some $\delta>0$, then $A$ is open and closed.
 
 :::
@@ -113,7 +113,7 @@ $\varepsilon=\min(1,r_{x_1},\dots,r_{x_n})$. If $d(y,f(v))<\varepsilon$ with $v\
 :::{prf:proposition} Closed thickenings and closed balls
 :label: prop-closed-thickenings
 
-Let $X$ be a pseudometric space, $A\subseteq X$ and $\delta\ge0$.
+Let $X$ be a pseudometric space, $A\subseteq X$, and $\delta\ge0$.
 
 1. We have $\bigcup_{a\in A}B[a,\delta]\subseteq B[A,\delta]\subseteq\bigcup_{a\in A}B[a,\varepsilon]$ for every $\varepsilon>\delta$.
 1. If $A$ is compact, then $B[A,\delta]=\bigcup_{a\in A}B[a,\delta]$.
@@ -133,7 +133,7 @@ closed and bounded ({prf:ref}`prop-thickenings`), so it is compact ({prf:ref}`th
 :::{prf:proposition} Thickened indicator functions
 :label: prop-thickened-indicator
 
-Let $X$ be a pseudometric space, $A\subseteq X$ a nonempty set and $\delta>0$. The function
+Let $X$ be a pseudometric space, $A\subseteq X$ a nonempty set, and $\delta>0$. The function
 $$
 \varphi_{A,\delta}\colon X\to[0,1],\qquad\varphi_{A,\delta}(x)=\max\Bigl(0,1-\frac{d(x,A)}{\delta}\Bigr),
 $$
@@ -204,7 +204,7 @@ neighbourhood of a compact set contains one (Section 4.1, p. 249, and Corollary 
 {cite}`Engelking1989`). The functions of {prf:ref}`prop-thickened-indicator` are used in
 probability theory, where Billingsley shows with them that a probability measure on a metric
 space is determined by the integrals of the bounded uniformly continuous functions (Section 1,
-p. 8 of {cite}`Billingsley1999`). The word thickening, the statements on intersections and the
+p. 8 of {cite}`Billingsley1999`). The word thickening, the statements on intersections, and the
 positively separated sets follow Mathlib.
 
 % formalisation-note

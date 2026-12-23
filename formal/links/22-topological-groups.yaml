@@ -49,14 +49,14 @@ thm:identity-neighbourhoods:
   - decl: [exists_open_nhds_one_mul_subset, nhds_one_symm', IsTopologicalGroup.continuous_conj, exists_closed_nhds_one_inv_eq_mul_subset, GroupFilterBasis, GroupFilterBasis.topology, GroupFilterBasis.nhds_eq, GroupFilterBasis.isTopologicalGroup, IsTopologicalGroup.ext, groupFilterBasisOfComm]
     match: partial
     note: >-
-      Conditions (i), (ii) and (iii) for a group topology are
+      Conditions (i), (ii), and (iii) for a group topology are
       exists_open_nhds_one_mul_subset, nhds_one_symm' (the image of the
-      neighbourhood filter of the identity under inversion is itself) and the
+      neighbourhood filter of the identity under inversion is itself), and the
       continuity of conjugation. exists_closed_nhds_one_inv_eq_mul_subset gives,
       inside every neighbourhood U of the identity, a closed neighbourhood V
       with V⁻¹ = V and VV ⊆ U, so the symmetric neighbourhoods form a basis.
       The converse is stated for filter bases: a GroupFilterBasis is a filter
-      basis whose members contain the identity and which satisfies (i), (ii)
+      basis whose members contain the identity and which satisfies (i), (ii),
       and (iii) for its members (a filter satisfying (i) and (ii) has the
       identity in each member); GroupFilterBasis.topology is the topology it
       defines, GroupFilterBasis.nhds_eq says that the neighbourhoods of x are
@@ -235,7 +235,7 @@ prop:quotient-homomorphisms-open:
       MonoidHom.isOpenQuotientMap_iff_isQuotientMap: a homomorphism from a group
       with continuous multiplication to a group with any topology is an open
       quotient map if and only if it is a quotient map; IsOpenQuotientMap is
-      the structure of the three properties continuous, surjective and open, so
+      the structure of the three properties continuous, surjective, and open, so
       this is the statement. MonoidHom.isOpenQuotientMap_of_isQuotientMap is
       the forward direction, and IsOpenQuotientMap.isQuotientMap the converse,
       for any map.
@@ -281,7 +281,7 @@ prop:product-groups:
       A product of topological groups, with the product topology, is a
       topological group; the description of a basis of neighbourhoods of the
       identity is that of the product topology. The density of the elements of
-      finite support, the quotients of products and the characterisation as the
+      finite support, the quotients of products, and the characterisation as the
       coarsest group topology making the projections continuous are not stated.
     checked: 2026-12-14
 
@@ -291,7 +291,7 @@ prop:separation-axioms:
     note: >-
       Every topological group is a regular space (an instance), and a regular
       T0 space is T3 (instT3Space, for all topological spaces), so for a
-      topological group T0, T1, Hausdorff and T3 are equivalent. A topological
+      topological group T0, T1, Hausdorff, and T3 are equivalent. A topological
       group is Hausdorff if and only if the singleton of the identity is closed,
       and it is Hausdorff as soon as every element other than the identity lies
       outside some neighbourhood of the identity
@@ -320,7 +320,7 @@ prop:identity-component:
       Subgroup.connectedComponentOfOne is the connected component of the
       identity as a subgroup, and smul_connectedComponent says that the
       component of x is the translate x c(G). That it is closed (true of every
-      connected component), normal and invariant under automorphisms is not
+      connected component), normal, and invariant under automorphisms is not
       stated for groups.
     checked: 2026-12-14
 
@@ -377,7 +377,7 @@ prop:uniformities-properties:
       group, one in which multiplication and inversion are uniformly continuous,
       so that the two uniformities coincide; IsUniformGroup.of_compactSpace
       gives the same for compact groups. MonoidHom.uniformContinuous_of_continuousAt_one
-      is (iii) for uniform groups. Items (i), (iv) and (vi) are not stated.
+      is (iii) for uniform groups. Items (i), (iv), and (vi) are not stated.
     checked: 2026-12-14
 
 def:uniform-group:
@@ -400,7 +400,7 @@ prop:uniform-groups:
       IsLeftUniformGroup say that a group with a uniform structure is a
       topological group whose uniformity is its right, respectively left,
       uniformity; the instances IsUniformGroup.isTopologicalGroup,
-      isRightUniformGroup and isLeftUniformGroup give (i) ⇒ (iii), and
+      isRightUniformGroup, and isLeftUniformGroup give (i) ⇒ (iii), and
       IsUniformGroup.of_left_right gives (iii) ⇒ (i), which
       isUniformGroup_iff_left_right states as an equivalence (multiplicative
       notation only). The consequences follow at once: by
@@ -482,7 +482,7 @@ thm:raikov-completion:
       Hausdorff) uniform additive group to a homomorphism on the completion,
       which is continuous (AddMonoidHom.continuous_extension) and agrees with f
       on the group (AddMonoidHom.extension_coe). The uniqueness of the
-      extension and of the completion, the completion of products and the
+      extension and of the completion, the completion of products, and the
       metrizable case are not part of these declarations.
     checked: 2026-12-15
 
@@ -519,7 +519,7 @@ thm:bilinear-extension:
       α and γ complete or Hausdorff; its docstring notes that Bourbaki's
       additional hypotheses of completeness and Hausdorffness are not needed.
       That this
-      extension agrees with φ, is ℤ-bilinear and is unique is not part of the
+      extension agrees with φ, is ℤ-bilinear, and is unique is not part of the
       declaration.
     checked: 2026-12-15
 
@@ -603,7 +603,7 @@ thm:haar-integral:
       measure (isMulLeftInvariant_eq_smul_of_regular); and on a weakly locally
       compact group that is not compact, a left invariant measure that is
       positive on non-empty open sets has infinite total mass. Haar integrals,
-      right Haar measures, the finiteness of the measure of a compact group and
+      right Haar measures, the finiteness of the measure of a compact group, and
       its normalised two-sided invariant measure are not among these
       declarations.
     checked: 2026-12-15
@@ -618,7 +618,7 @@ thm:haar:
       second countable group, and in a second countable group every σ-finite
       left invariant measure μ equals μ K₀ times haarMeasure K₀. The right Haar
       measure, its equivalence with the left one, the coincidence of the two
-      for abelian and compact groups and the normalisation of the compact case
+      for abelian and compact groups, and the normalisation of the compact case
       are not among these declarations.
     checked: 2026-12-15
 
@@ -648,7 +648,7 @@ prop:locally-compact-permanence:
       N is locally compact (Mathlib needs only separately continuous
       multiplication).
       The converse for infinite products, the lifting of compact subsets of
-      G/H, paracompactness and items (iii) and (iv) are not among these
+      G/H, paracompactness, and items (iii) and (iv) are not among these
       declarations.
     checked: 2026-12-15
 
@@ -660,7 +660,7 @@ def:short-exact-sequence-topological-groups:
     match: definition
     note: >-
       IsSES φ ψ says that φ is a closed embedding, ψ an open quotient map (that
-      is, continuous, open and surjective) and that the range of φ is the kernel
+      is, continuous, open, and surjective), and that the range of φ is the kernel
       of ψ. TopologicalAddGroup.IsSES is the additive form.
     checked: 2026-12-15
 
@@ -790,7 +790,7 @@ prop:gelfand-ring-examples:
       The first declaration is item (ii) for a normed ring in which the geometric
       series of every element of norm less than 1 is summable, in particular for a
       complete one. The second is the embedding in item (i) for division rings.
-      That discrete monoids, Hausdorff division rings and finite products of
+      That discrete monoids, Hausdorff division rings, and finite products of
       monoids with open units satisfy IsOpenUnits are instances without names in
       the file Mathlib/Topology/Algebra/IsOpenUnits.lean, which cannot be linked
       here. Item (iii) is not among them.
@@ -888,7 +888,7 @@ prop:properly-discontinuous-subgroups:
   - decl: [Subgroup.properlyDiscontinuousSMul_of_le, Subgroup.properlyDiscontinuousSMul_iff_of_isFiniteRelIndex, Subgroup.Commensurable.properlyDiscontinuousSMul_iff]
     match: same
     note: >-
-      Items (i), (ii) and (iii), in this order.
+      Items (i), (ii), and (iii), in this order.
     checked: 2026-12-15
 
 prop:discrete-subgroup-translations:

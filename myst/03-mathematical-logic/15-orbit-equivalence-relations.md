@@ -2,8 +2,8 @@
 # Orbit equivalence relations and classes of groups
 
 The classes of Polish groups studied in the entries on Polish groups, such as the
-TSI, the CLI and the locally compact groups ([](#sec-tsi),
-[](#sec-cli) and [](#sec-locally-compact)), are reflected in the orbit
+TSI, the CLI, and the locally compact groups ([](#sec-tsi),
+[](#sec-cli), and [](#sec-locally-compact)), are reflected in the orbit
 equivalence relations of their actions. Actions of locally compact groups
 are essentially countable, those of CLI groups satisfy the Glimm–Effros
 dichotomy and the topological Vaught conjecture, and it is known exactly which
@@ -67,7 +67,7 @@ as that of $y$ lies in the orbit of $y$.
 :label: thm-ge-groups
 
 Locally compact Polish groups, TSI Polish groups, nilpotent Polish
-groups and countable products of locally compact Polish groups are GE groups. If $G$ is a GE group
+groups, and countable products of locally compact Polish groups are GE groups. If $G$ is a GE group
 and $X$ a Polish $G$-space, then exactly one of the following holds: $E^X_G$ is
 smooth, or $E_0$ embeds continuously into $E^X_G$.
 :::
@@ -107,7 +107,7 @@ group satisfies it is also called the topological Vaught conjecture.
 :label: thm-tvc-cli
 
 Every CLI Polish group satisfies the topological Vaught conjecture. This includes the abelian
-Polish groups, the nilpotent Polish groups and the TSI
+Polish groups, the nilpotent Polish groups, and the TSI
 Polish groups. Tame, in
 particular locally compact, Polish groups satisfy it as well, by Silver's theorem.
 :::
@@ -132,7 +132,7 @@ always Borel. The answer is negative, by {prf:ref}`thm-solecki`, which Solecki p
 {cite:p}`Solecki1995`. The word tame for such groups was introduced by Becker and Kechris
 (Section 7.4 of {cite}`BeckerKechris1996`).
 
-Feldman, Hahn and Moore showed in 1978 that an action of a locally compact group with a
+Feldman, Hahn, and Moore showed in 1978 that an action of a locally compact group with a
 quasi-invariant measure has a countable section that meets almost every orbit
 {cite:p}`FeldmanHahnMoore1978`. Kechris removed the measure in 1992 and obtained
 {prf:ref}`thm-kechris` {cite:p}`Kechris1992`. Kechris also conjectured the converse, as Hjorth
@@ -140,7 +140,7 @@ reports (Section 7.1 of {cite}`Hjorth2000`). Thompson proved in 2006 the partial
 {prf:ref}`rem-thompson` {cite:p}`Thompson2006`, for which the text follows the introduction of a
 paper by Malicki (Section 1 of {cite}`Malicki2011`). The converse was proved for the closed
 subgroups of isometry groups of locally compact metric spaces, among them all non-archimedean
-Polish groups, by Kechris, Malicki, Panagiotopoulos and Zielinski
+Polish groups, by Kechris, Malicki, Panagiotopoulos, and Zielinski
 {cite:p}`KechrisMalickiPanagiotopoulosZielinski2022`. The characterisation of compact groups in
 {prf:ref}`prop-lc-orbits` is due to Solecki, and answered a question of Kechris
 {cite:p}`Solecki2000Actions`.

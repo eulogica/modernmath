@@ -118,5 +118,5 @@ variables together, and the inversion is continuous {cite:p}`Montgomery1936`.
 
 The text follows Kechris {cite:p}`Kechris1995` and Gao {cite:p}`Gao2009`, where
 {prf:ref}`thm-pettis` already bears the name of Pettis. For the theorem, for automatic
-continuity and for the uniqueness of the Polish topology see also Becker and Kechris
+continuity, and for the uniqueness of the Polish topology see also Becker and Kechris
 {cite:p}`BeckerKechris1996`.

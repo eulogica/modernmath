@@ -1,5 +1,5 @@
 (sec-cofinality)=
-# Cofinality, regular cardinals and club sets
+# Cofinality, regular cardinals, and club sets
 
 The cofinality of an ordinal is the least number of steps in which it can be reached
 from below. A cardinal that cannot be reached in fewer steps than its own size is
@@ -8,10 +8,10 @@ size of their own, in which the large sets are the closed unbounded ones. This e
 defines the cofinality of an ordered set and of an ordinal
 ({prf:ref}`def-cofinality`) and gives its properties
 ({prf:ref}`prop-cofinality-orders` and {prf:ref}`prop-cofinality-ordinals`); it
-introduces regular, singular and inaccessible cardinals
+introduces regular, singular, and inaccessible cardinals
 ({prf:ref}`def-regular-cardinal`) and shows that successor cardinals are regular
 ({prf:ref}`thm-successor-cardinal-regular`), what regularity means for unions
-({prf:ref}`prop-regular-singular-cardinals` and {prf:ref}`prop-small-unions`) and
+({prf:ref}`prop-regular-singular-cardinals` and {prf:ref}`prop-small-unions`), and
 that an inaccessible cardinal is a fixed point of the aleph function and of the beth
 function ({prf:ref}`prop-inaccessible-cardinals` and
 {prf:ref}`rem-inaccessible-existence`). The consequences for the arithmetic of
@@ -20,14 +20,14 @@ cardinals are the inequality $\kappa<\kappa^{\operatorname{cf}\kappa}$
 cardinal ({prf:ref}`prop-strong-limit-small-subsets`); those for functions are
 the infinite pigeonhole principle ({prf:ref}`thm-infinite-pigeonhole`), the theorem
 that monotone functions with few values are eventually constant
-({prf:ref}`prop-eventually-constant`) and a bound for iterated functions
+({prf:ref}`prop-eventually-constant`), and a bound for iterated functions
 ({prf:ref}`prop-iteration-below-cofinality`). The second part treats closed
 unbounded and stationary sets ({prf:ref}`def-club-stationary`,
 {prf:ref}`prop-club-basics`), the correspondence between closed unbounded sets
 and normal functions ({prf:ref}`prop-club-enumeration`), the intersections of
 closed unbounded sets ({prf:ref}`thm-club-intersection` and
 {prf:ref}`prop-club-fixed-points`), the first properties of stationary sets
-({prf:ref}`prop-stationary-basics` and {prf:ref}`ex-stationary-cofinality`)
+({prf:ref}`prop-stationary-basics` and {prf:ref}`ex-stationary-cofinality`),
 and Fodor's theorem on regressive functions ({prf:ref}`thm-fodor`).
 
 Ordinals are von Neumann ordinals, $\alpha=\{\xi:\xi<\alpha\}$, and cardinals are
@@ -35,7 +35,7 @@ ordinals that are not equinumerous with a smaller ordinal
 ({prf:ref}`def-cardinality`); the letters $\kappa,\lambda,\mu$ stand for
 cardinals. A limit ordinal is an ordinal that is neither $0$ nor a successor. An ordinal
 is an ordered set with the order of its elements, and a subset of an ordered set carries
-the induced order. The operations $\kappa+\lambda$, $\kappa\cdot\lambda$ and
+the induced order. The operations $\kappa+\lambda$, $\kappa\cdot\lambda$, and
 $\kappa^{\lambda}$ are those of cardinals ({prf:ref}`def-cardinal-operations`),
 except in {prf:ref}`prop-cofinality-ordinals`(5). The rules for infinite cardinals
 of {prf:ref}`thm-cardinal-absorption` are used throughout; in particular, if $\mu$ is
@@ -61,7 +61,7 @@ of an increasing sequence with supremum $\alpha$; this is the same cardinal, see
 :::{prf:proposition}
 :label: prop-cofinality-orders
 
-Let $P$ and $Q$ be preordered sets and let $K$, $L$ and $W$ be linearly ordered sets.
+Let $P$ and $Q$ be preordered sets and let $K$, $L$, and $W$ be linearly ordered sets.
 
 1. $\operatorname{cf}(P)\leq|P|$; $\operatorname{cf}(P)=0$ if and only if
    $P=\emptyset$; and $\operatorname{cf}(P)=1$ if and only if there is $x\in P$ with
@@ -70,7 +70,7 @@ Let $P$ and $Q$ be preordered sets and let $K$, $L$ and $W$ be linearly ordered 
    $\operatorname{cf}(P)\leq\operatorname{cf}(Q)$.
 1. If $L$ is nonempty and has no greatest element, then
    $\operatorname{cf}(L)\geq\aleph_0$, and $\operatorname{cf}(L)=\aleph_0$ if $L$ is
-   moreover countable. So the cofinality of a linearly ordered set is $0$, $1$ or
+   moreover countable. So the cofinality of a linearly ordered set is $0$, $1$, or
    infinite.
 1. If $f\colon K\to L$ is strictly increasing and $f(K)$ is cofinal in $L$, then
    $\operatorname{cf}(K)=\operatorname{cf}(L)$. In particular
@@ -161,7 +161,7 @@ Let $\alpha$ and $\beta$ be ordinals.
 :::
 
 :::{prf:proof}
-(1) This is {prf:ref}`prop-cofinality-orders`(1), (2) and (5) for the ordered set
+(1) This is {prf:ref}`prop-cofinality-orders`(1), (2), and (5) for the ordered set
 $\alpha$, which has a greatest element if and only if $\alpha$ is a successor ordinal.
 
 (2) As $|X|<\operatorname{cf}(\alpha)$, the set $X$ is not cofinal in $\alpha$, so there
@@ -197,12 +197,12 @@ $\xi\mapsto\alpha\cdot\xi$ is a normal function
 ordinal; and $\alpha\cdot0=0$.
 :::
 
-:::{prf:definition} Regular, singular and inaccessible cardinals
+:::{prf:definition} Regular, singular, and inaccessible cardinals
 :label: def-regular-cardinal
 
 An infinite cardinal $\kappa$ is *regular* if $\operatorname{cf}(\kappa)=\kappa$, and
 *singular* if $\operatorname{cf}(\kappa)<\kappa$. A cardinal is
-*inaccessible* if it is uncountable, regular and a strong limit cardinal.
+*inaccessible* if it is uncountable, regular, and a strong limit cardinal.
 :::
 
 :::{prf:theorem}
@@ -385,7 +385,7 @@ most $\kappa$ such sets by (1), and the sets with one element are among them.
 :::{prf:theorem} Infinite pigeonhole principle
 :label: thm-infinite-pigeonhole
 
-Let $X$ be an infinite set, $Y$ a set and $f\colon X\to Y$ a function.
+Let $X$ be an infinite set, $Y$ a set, and $f\colon X\to Y$ a function.
 
 1. If $|Y|<\operatorname{cf}(|X|)$, there is $y\in Y$ with $|f^{-1}(\{y\})|=|X|$. More
    generally, if $\theta\leq|X|$ is an infinite cardinal and
@@ -491,7 +491,7 @@ those with odd index. Compare {prf:ref}`thm-club-intersection`.
 :::{prf:proposition}
 :label: prop-club-basics
 
-Let $\delta$ be an ordinal, $C$ and $D$ clubs in $\delta$ and $\gamma<\delta$.
+Let $\delta$ be an ordinal, $C$ and $D$ clubs in $\delta$, and $\gamma<\delta$.
 
 1. $\delta$ is a club in $\delta$, and so is $C\cup D$.
 1. $\{\xi\in C:\xi\geq\gamma\}$ is a club in $\delta$, and if $\delta$ is a limit
@@ -682,7 +682,7 @@ neither of them contains a club in $\aleph_2$.
 :::{prf:theorem} Fodor's theorem
 :label: thm-fodor
 
-Let $\kappa$ be a regular uncountable cardinal, $S$ a stationary subset of $\kappa$ and $f$ a
+Let $\kappa$ be a regular uncountable cardinal, $S$ a stationary subset of $\kappa$, and $f$ a
 function that sends every $\alpha\in S$ to an ordinal $f(\alpha)<\alpha$. There is
 $\gamma<\kappa$ such that $\{\alpha\in S:f(\alpha)=\gamma\}$ is stationary in $\kappa$.
 :::
@@ -735,9 +735,9 @@ of uncountable cofinality (p. 99 of {cite}`Jech2003`).
 
 The statements of this entry are formalised in Mathlib, in files of the directory
 `Mathlib/SetTheory/Cardinal`. These are `Cofinality/Basic.lean` and `Cofinality/Ordinal.lean`
-(by Mario Carneiro, Floris van Doorn and Violeta Hernández Palacios), `Cofinality/Enum.lean`,
-`Cofinality/Club.lean` and `EventuallyConst.lean` (by Violeta Hernández Palacios),
-`Regular.lean` (by Mario Carneiro, Floris van Doorn, Violeta Hernández Palacios and Nir Paz) and
+(by Mario Carneiro, Floris van Doorn, and Violeta Hernández Palacios), `Cofinality/Enum.lean`,
+`Cofinality/Club.lean`, and `EventuallyConst.lean` (by Violeta Hernández Palacios),
+`Regular.lean` (by Mario Carneiro, Floris van Doorn, Violeta Hernández Palacios, and Nir Paz), and
 `Pigeonhole.lean` (by Mario Carneiro and Floris van Doorn), and, for a statement on unions,
 `HasCardinalLT.lean` (by Joël Riou). The theorems on closed unbounded sets are stated there for
 a well-ordered set in place of an ordinal. {prf:ref}`prop-small-unions` and

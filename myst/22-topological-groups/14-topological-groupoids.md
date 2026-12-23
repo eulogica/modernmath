@@ -2,7 +2,7 @@
 # Topological groupoids and their cohomology
 
 A groupoid records symmetries that are defined only between specified points:
-group actions, equivalence relations and local symmetries all give groupoids,
+group actions, equivalence relations, and local symmetries all give groupoids,
 and topological groupoids serve as geometric models of many operator algebras.
 The first cohomology of a groupoid measures the obstruction to writing a
 function on its arrows, additive along composition, as the difference of a
@@ -21,7 +21,7 @@ A *groupoid* is a small category in which every morphism is an
 isomorphism ({prf:ref}`def-special-morphisms`). Concretely, it is a set
 $G$, whose elements are the *arrows*, with a subset
 $G^{(2)}\subseteq G\times G$ of *composable pairs*, a product
-$(\gamma,\delta)\mapsto\gamma\delta$ on $G^{(2)}$ and an inverse
+$(\gamma,\delta)\mapsto\gamma\delta$ on $G^{(2)}$, and an inverse
 $\gamma\mapsto\gamma^{-1}$ on $G$ that satisfy the associativity and inverse
 laws. The *range* and *source* of $\gamma$ are
 $r(\gamma)=\gamma\gamma^{-1}$ and $s(\gamma)=\gamma^{-1}\gamma$; they lie in the
@@ -40,7 +40,7 @@ $d$.
 A group is a groupoid with a single unit, and a set is a groupoid in which every
 arrow is a unit. If a group $H$ acts on a set $X$ on the left, the
 *transformation groupoid* $X\rtimes H$ has arrows $(x,h)$ from $x$ to $hx$,
-composition $(hx,k)(x,h)=(x,kh)$ and unit space $X$; its orbits are the orbits of
+composition $(hx,k)(x,h)=(x,kh)$, and unit space $X$; its orbits are the orbits of
 the action, and it is principal exactly when the action is free. Elsewhere right actions are used. The
 graph $R\subseteq X\times X$ of an equivalence relation is a principal groupoid
 with $(x,y)(y,z)=(x,z)$ and $(x,y)^{-1}=(y,x)$, whose units form the diagonal,

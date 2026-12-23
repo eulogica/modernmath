@@ -11,7 +11,7 @@ and more generally to initial topologies
 
 In this section regular and completely regular spaces need not be Hausdorff spaces;
 elsewhere they are often required to be. The regular spaces that are Hausdorff are called $T_3$
-spaces, and the completely regular ones Tychonoff spaces. The conditions $T_0$, $R_1$ and
+spaces, and the completely regular ones Tychonoff spaces. The conditions $T_0$, $R_1$, and
 $T_{2\frac12}$ are those of {prf:ref}`def-t0-t1-spaces`
 and {prf:ref}`def-hausdorff-space`. The set $\mathbb{R}$ and its subsets carry the usual
 topology.
@@ -73,7 +73,7 @@ $F$.
 :label: prop-regular-bases
 
 Let $X$ be a regular space, $\mathcal{B}$ a base of its topology, $U\subseteq X$ an open
-set and $x\in U$. Then there is $V\in\mathcal{B}$ with $x\in V$ and $\overline{V}\subseteq U$.
+set, and $x\in U$. Then there is $V\in\mathcal{B}$ with $x\in V$ and $\overline{V}\subseteq U$.
 Consequently, $U$ is the union of the sets $V\in\mathcal{B}$ with $\overline{V}\subseteq U$,
 and also the union of their closures.
 :::
@@ -139,7 +139,7 @@ subspaces and products of $T_0$ spaces are $T_0$ ({prf:ref}`prop-t0-t1-permanenc
 :::{prf:proposition} Points of relative continuity
 :label: prop-regular-continuity
 
-Let $X$ be a topological space, $Y$ a regular space, $f\colon X\to Y$ a map and
+Let $X$ be a topological space, $Y$ a regular space, $f\colon X\to Y$ a map, and
 $A\subseteq X$. Let $B$ be the set of the points $x\in\overline{A}$ at which $f$ is
 continuous relative to $A$. Then $f$ is continuous on $B$.
 :::
@@ -161,7 +161,7 @@ is continuous at $x$ relative to $B$.
 Let $X$ be a topological space.
 
 1. If $f,g\colon X\to\mathbb{R}$ are continuous, so are $f+g$, $f-g$, $fg$, $|f|$,
-   $\min(f,g)$ and $\max(f,g)$, and so is $f/g$ if $g(x)\neq0$ for every $x\in X$.
+   $\min(f,g)$, and $\max(f,g)$, and so is $f/g$ if $g(x)\neq0$ for every $x\in X$.
 1. Let $f,f_1,f_2,\dots\colon X\to\mathbb{R}$ be functions such that every $f_n$ is
    continuous and $\sup_{x\in X}|f(x)-f_n(x)|\to0$. Then $f$ is continuous.
 1. Let $f_1,f_2,\dots\colon X\to\mathbb{R}$ be continuous functions and $M_n\geq0$ real
@@ -177,12 +177,12 @@ $a$.
 
 (1) Let $a\in X$ and $0<\varepsilon\leq1$. In the neighbourhood of $a$ where
 $|f(x)-f(a)|<\varepsilon$ and $|g(x)-g(a)|<\varepsilon$ one has
-$|(f\pm g)(x)-(f\pm g)(a)|<2\varepsilon$, $\bigl||f(x)|-|f(a)|\bigr|<\varepsilon$ and
+$|(f\pm g)(x)-(f\pm g)(a)|<2\varepsilon$, $\bigl||f(x)|-|f(a)|\bigr|<\varepsilon$, and
 $$
 |f(x)g(x)-f(a)g(a)|\leq|f(x)-f(a)|\,|g(x)|+|f(a)|\,|g(x)-g(a)|
 \leq\varepsilon\,(|g(a)|+1+|f(a)|).
 $$
-So $f\pm g$, $|f|$ and $fg$ are continuous, and hence
+So $f\pm g$, $|f|$, and $fg$ are continuous, and hence
 $\max(f,g)=\frac12(f+g+|f-g|)$ and $\min(f,g)=\frac12(f+g-|f-g|)$ are. If $g$ has no
 zeros, $1/g$ is the composite of the continuous map $g\colon X\to\mathbb{R}\setminus\{0\}$
 and the continuous function $t\mapsto1/t$, and $f/g=f\cdot(1/g)$.
@@ -226,7 +226,7 @@ Let $X$ be a topological space.
 :::
 
 :::{prf:proof}
-(1) Let $F$ be closed, $x\notin F$ and $f\colon X\to[0,1]$ continuous with $f(x)=0$ and
+(1) Let $F$ be closed, $x\notin F$, and $f\colon X\to[0,1]$ continuous with $f(x)=0$ and
 $f=1$ on $F$. Then $\{z:f(z)<\frac12\}$ and $\{z:f(z)>\frac12\}$ are disjoint open sets that
 contain $x$ and $F$. So $X$ is regular. The other assertions follow from
 {prf:ref}`prop-regular-hierarchy`.
@@ -241,7 +241,7 @@ $x\in\bigcap_{k=1}^nf_{i_k}^{-1}(U_k)\subseteq X\setminus F$. For every $k$ ther
 continuous function $g_k\colon Y_{i_k}\to[0,1]$ with $g_k(f_{i_k}(x))=0$ and $g_k=1$ on
 $Y_{i_k}\setminus U_k$. The function
 $g=\max(0,g_1\circ f_{i_1},\dots,g_n\circ f_{i_n})$ is continuous by
-{prf:ref}`lem-continuous-real-functions`, has values in $[0,1]$ and satisfies $g(x)=0$. If
+{prf:ref}`lem-continuous-real-functions`, has values in $[0,1]$, and satisfies $g(x)=0$. If
 $n\geq1$ and $y\in F$, then $f_{i_k}(y)\notin U_k$ for some $k$, so $g(y)=1$. If $n=0$, then
 $F=\emptyset$ and there is nothing more to prove.
 

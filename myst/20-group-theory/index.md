@@ -7,8 +7,8 @@ description: "Group theory and geometric group theory, including profinite and h
 
 This area of [ModernMath](#sec-modernmath) is the area 20-XX of MSC2020, the
 Mathematics Subject Classification. Its entries treat automorphism groups of
-countable structures, profinite groups, groups acting on trees and one-sided orders on
-groups, the geometric group theory of small cancellation, quasi-isometries and
+countable structures, profinite groups, groups acting on trees, and one-sided orders on
+groups, the geometric group theory of small cancellation, quasi-isometries, and
 hyperbolic groups, and the classification of finitely generated groups and of
 countable abelian groups, measured by Borel reducibility.
 Permanent tags assigned in this area begin with E; items that already had a
@@ -21,17 +21,17 @@ subjects. *20Bxx Permutation groups* treats
 [automorphism groups of countable structures](#sec-automorphism-groups). *20Exx Structure and
 classification of infinite or finite groups* treats
 [groups acting on trees](#sec-groups-acting-on-trees), with amalgamated free products, HNN
-extensions and graphs of groups, and [profinite groups](#sec-profinite). *20Fxx Special aspects
+extensions, and graphs of groups, and [profinite groups](#sec-profinite). *20Fxx Special aspects
 of infinite or finite groups* turns to [left-orderable groups](#sec-left-orderable) and
 [the criteria for left-orderability](#sec-orderability-criteria), the
 [realisation of orders by actions on the line](#sec-dynamical-realisation),
-[Conradian orders](#sec-conradian) and [spaces of orders](#sec-spaces-of-orders); then to
+[Conradian orders](#sec-conradian), and [spaces of orders](#sec-spaces-of-orders); then to
 [small cancellation](#sec-small-cancellation),
 [quasi-isometries of finitely generated groups](#sec-quasi-isometries),
-[hyperbolic groups and patterns of geodesics](#sec-hyperbolic-groups) and
+[hyperbolic groups and patterns of geodesics](#sec-hyperbolic-groups), and
 [acylindrically hyperbolic groups](#sec-acylindrically-hyperbolic), and ends with the
 [classification of finitely generated groups](#sec-fg-groups-classification) up to isomorphism,
-commensurability, virtual isomorphism and quasi-isometry. *20Kxx Abelian groups* treats the
+commensurability, virtual isomorphism, and quasi-isometry. *20Kxx Abelian groups* treats the
 [classification of countable abelian groups](#sec-abelian-classification), from the Ulm
 invariants and the types of the groups of rank one to the torsion-free groups of finite rank and
 the Borel completeness of torsion-free abelian groups.
@@ -92,15 +92,15 @@ groups on trees {cite:p}`Serre1977`. The profinite groups come from the Galois t
 infinite extensions, which Krull developed in 1928 {cite:p}`Krull1928`; the book of Serre on
 Galois cohomology gave their theory a systematic form {cite:p}`Serre1964`. Groups with a
 one-sided order appear in papers of Cohn {cite:p}`Cohn1957` and Conrad {cite:p}`Conrad1959` of
-the late 1950s. Their links with local indicability, with actions on the line and with the
+the late 1950s. Their links with local indicability, with actions on the line, and with the
 topology of the space of orders were found from the 1970s on, by Burns and Hale
 {cite:p}`BurnsHale1972`, Brodskiĭ {cite:p}`Brodskii1984`, Sikora {cite:p}`Sikora2004`, Navas
-{cite:p}`Navas2010` and others.
+{cite:p}`Navas2010`, and others.
 
 Dehn stated the word problem in 1911 and solved it for surface groups by means of hyperbolic
 geometry ({cite}`Dehn1911`; {cite}`Dehn1912`). Small cancellation theory made the algebraic side
 of this method general, in the work of Tartakovskiĭ {cite:p}`Tartakovskii1949`, Greendlinger
-{cite:p}`Greendlinger1960` and Lyndon {cite:p}`Lyndon1966`. The geometric side became a subject
+{cite:p}`Greendlinger1960`, and Lyndon {cite:p}`Lyndon1966`. The geometric side became a subject
 of its own with Gromov, who made quasi-isometry the basic relation between finitely generated
 groups {cite:p}`Gromov1984` and introduced hyperbolic groups {cite:p}`Gromov1987`.
 Acylindrically hyperbolic groups, defined by Osin in 2016 {cite:p}`Osin2016`, extend many of the
@@ -115,7 +115,7 @@ Thomas and Veličković did this for finitely generated groups in 1999
 2024 {cite:p}`PaoliniShelah2024`. The proofs on quasi-isometry in
 [](#sec-fg-groups-classification), taken from preprints of LogicArtificialis that have not been
 refereed ({cite}`LupiniQuasiIsometry2026`; {cite}`LupiniQIKsigma2026`), combine this theory with
-small cancellation, hyperbolic groups and pattern rigidity.
+small cancellation, hyperbolic groups, and pattern rigidity.
 
 The sources differ in their conventions. Clay and Rolfsen use left orders
 {cite:p}`ClayRolfsen2016`, as these entries do, and Glass right orders {cite:p}`Glass1999`. The

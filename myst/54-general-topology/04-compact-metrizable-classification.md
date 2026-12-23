@@ -95,7 +95,7 @@ reductions; the history of the metric side is in [](#sec-polish-metric-spaces).
 
 Kechris and Solecki showed that homeomorphism of compact metrizable spaces is reducible to an
 orbit equivalence relation of a Polish group action, by means of $Z$-sets in the Hilbert cube
-(Exercise 4.21 of {cite}`Hjorth2000`). Farah, Toms and Törnquist proved this again in their work
+(Exercise 4.21 of {cite}`Hjorth2000`). Farah, Toms, and Törnquist proved this again in their work
 on nuclear C*-algebras (Theorem 1.4 of {cite}`FarahTomsTornquist2014`). Whether every such
 relation is in turn reducible to homeomorphism of compact metrizable spaces was asked, among
 others, by Gao and Kechris (Problem 10.3 of {cite}`GaoKechris2003`). Sabok proved in 2016 that
@@ -113,7 +113,7 @@ direction that does not use Sabok's construction, and recovered Sabok's theorem 
 compact metric spaces {cite:p}`Gromov1999`; the second extends a theorem that Rosendal proved
 for compact metric spaces in 2005 {cite:p}`Rosendal2005`. The last statement of
 {prf:ref}`rem-compact-structures-groups` was proved independently, by other means, by Kechris,
-Nies and Tent, who also showed that the bound is attained {cite:p}`KechrisNiesTent2018`.
+Nies, and Tent, who also showed that the bound is attained {cite:p}`KechrisNiesTent2018`.
 
 The text follows the papers of Zielinski and of Rosendal and Zielinski, and Gao's book
 {cite:p}`Gao2009` for the coding of the spaces and the example of surfaces.
