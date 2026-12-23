@@ -800,12 +800,12 @@ $\varphi^F_\eta(\gamma)=\varphi^F_\eta(\varphi^F_\beta(\gamma))=
 start with $\alpha\mapsto\varepsilon_\alpha$ are the functions $\varphi_{1+\alpha}$.
 :::
 
-:::{prf:definition} Order topology
+:::{prf:definition} Order topology of an ordinal
 :label: def-order-topology-ordinals
 
-Let $X$ be a linearly ordered set. The *order topology* on $X$ is the coarsest
-topology in which the sets $\{y\in X:y<x\}$ and $\{y\in X:y>x\}$ are open for every
-$x\in X$. Every ordinal $\delta$ is given this topology. For ordinals $\beta<\alpha$ let
+Every ordinal $\delta$ is given its order topology ({prf:ref}`def-order-topology`). This is the
+coarsest topology on $\delta$ in which the sets $\{\eta\in\delta:\eta<\xi\}$ and
+$\{\eta\in\delta:\eta>\xi\}$ are open for every $\xi\in\delta$. For ordinals $\beta<\alpha$ let
 $(\beta,\alpha]=\{\xi:\beta<\xi\leq\alpha\}$.
 :::
 
