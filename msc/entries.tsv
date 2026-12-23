@@ -241,6 +241,7 @@ stem	primary	secondary	note
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
 46-functional-analysis/79-locally-convex-spaces	46A03	46A04	
 46-functional-analysis/80-bounded-sets	46A17	46A03 46A50	von Neumann bounded sets, the bornology of a topological vector space
+46-functional-analysis/87-bornologies	46A17	54E35 54A05 54H11	bornologies, bornologous maps, and products (46A17); bornologies of the bounded sets of a metric (54E35); compact sets of topological spaces (54A05); bornological groups (54H11)
 46-functional-analysis/81-dual-pairs	46A20	46A22 46A55	
 46-functional-analysis/82-barrelled-spaces	46A08	46A32	Montel spaces have no class of their own
 46-functional-analysis/85-weak-operator-topology	46A32	47L05 46C05	spaces of continuous linear maps with the weak operator topology
@@ -318,6 +319,7 @@ stem	primary	secondary	note
 46-functional-analysis/65-opposite-algebras	46L05	03E05 46L10	after Cartan pairs, whose conditional expectations it uses
 46-functional-analysis/66-graph-models-af	46L05	20M18 22A22 46L80	after standard diagonals of AF algebras, which it uses
 46-functional-analysis/56-dynamical-spectra-af	46L40	46L57 46L35 22A22 03E15	
+46-functional-analysis/88-fractional-dynamical-lengths-af	46L40	46L57 46L35 46E15 03E15	
 46-functional-analysis/57-homogeneous-algebras	46L05	46L08 46L35 54E52	
 46-functional-analysis/58-spectral-ranks	46L40	46L05 46L35 46L57 03E15 54H05 54G12	
 46-functional-analysis/59-matrix-bundles	46L05	46L35 55R15 18F20	
@@ -355,6 +357,7 @@ stem	primary	secondary	note
 54-general-topology/82-stone-weierstrass	54C40	41A65 41A10 46E25	dense algebras of continuous functions (54C40, 46E25); approximation by the elements of an algebra or a lattice of functions (41A65); approximation by polynomials (41A10)
 54-general-topology/83-ideals-continuous-functions	54C40	46J10 46J20 54D35	ideals and homomorphisms of algebras of continuous functions (54C40, 46J10); maximal ideals (46J20); the Stone--\v{C}ech compactification (54D35)
 54-general-topology/88-semicontinuous-functions	54C30	26A15 54D30	semicontinuous functions with values in the real numbers or a linearly ordered set (54C30, 26A15); least values on compact sets (54D30)
+54-general-topology/101-locally-finite-support	54C30	06F20 14C25 54B40	functions with locally finite support (54C30); lattice-ordered groups of such functions (06F20); algebraic cycles (14C25); the sheaf of these functions (54B40)
 54-general-topology/89-set-valued-maps	54C60	54C65 54C20	upper and lower hemicontinuous set-valued maps (54C60); continuous selections (54C65); extension and lifting of continuous maps (54C20)
 54-general-topology/16-bases-countability	54D70	54D65	bases and subbases, first and second countability (54D70); separable spaces and separable sets (54D65)
 54-general-topology/17-sequential-spaces	54D55	54A20	sequential closure, Fréchet–Urysohn spaces and sequential spaces (54D55); cluster points and subsequences in first countable spaces (54A20)
