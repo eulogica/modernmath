@@ -788,7 +788,7 @@ def:finite-dimensional-singular-values:
       For a linear map T : E →ₗ[𝕜] F of finite-dimensional inner product spaces
       over RCLike 𝕜, singularValues T : ℕ →₀ ℝ is the sequence of the square roots
       of the eigenvalues of T† ∘ₗ T in decreasing order, followed by zeros. It is
-      indexed from 0: Mathlib's singularValues T k is the s_{k+1}(T) of the entry.
+      indexed from 0: Mathlib's singularValues T k is the sₖ₊₁(T) of the entry.
     checked: 2026-12-17
 
 prop:singular-values:
@@ -820,7 +820,7 @@ lem:mean-ergodic-normed:
       which for a linear map means ‖f x‖ ≤ ‖x‖; the projection g is a continuous
       linear map into the subspace eqLocus f 1 of fixed points, with g x = x on it
       and ker g contained in the closure of range (f - 1). birkhoffAverage 𝕜 f id N x
-      is (1/N) Σ_{n<N} f^n x, as here (with the value 0 for N = 0).
+      is (1/N) Σ fⁿ x, summed over n < N, as here (with the value 0 for N = 0).
     checked: 2026-12-17
 
 thm:mean-ergodic-hilbert:
