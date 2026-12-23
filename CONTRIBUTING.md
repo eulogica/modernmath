@@ -50,10 +50,11 @@ modernmath.com. Credits and the literature have a place of their own:
   and results come from: who introduced and proved them, when, and in which works. In the
   sources it is the text after the line `\history` (LaTeX) or `% history` (MyST) at the end of
   the page;
-* the dropdown after it, **Source, licence, and references**, lists the works, with links to
-  them. When the page has a note on its formalisation, the dropdown opens with it, with the
-  links to Mathlib and other libraries, and is called **Formalisation, source, licence, and
-  references**;
+* the dropdown after it, **References**, ends the page. It holds the note on the formalisation
+  of the page, if there is one, with the links to Mathlib and other libraries; the links to the
+  source files, the date of the last change, and the licence; and the **Bibliography**, the list
+  of the works that the page cites, with links to them. Every page uses these two names. The
+  build writes them, so do not write either heading in the source of a page;
 * in the LaTeX file, the lines `\origin{...}` and `\source{...}` of a statement or a proof
   record the exact places in the literature. They print nothing: the flags of the results and
   the proof trees are read off them.

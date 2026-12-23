@@ -59,8 +59,8 @@ AI assistance from the literature and still await expert review. The text of a p
 people only in the names of mathematical objects. Where its notions and results come from is
 told at its foot, under "History", which credits their authors and cites their works, as a rule
 with the number of the theorem or the section, so that the page can be compared with its
-sources; where the two differ, trust the source. The works are listed below it, under "Source,
-licence, and references". The flag of a result says what evidence there is for the result
+sources; where the two differ, trust the source. The works are listed below it, in the
+"Bibliography" under "References". The flag of a result says what evidence there is for the result
 itself, not that its wording here has been reviewed.
 
 The foot of each page gives the date when its text last changed, with links to its

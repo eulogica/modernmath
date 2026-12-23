@@ -182,8 +182,7 @@ class MystPageTest(unittest.TestCase):
                 self.assertNotIn("Glimm proved", body)
                 past, rest = foot.split("\n::::\n\n::::{dropdown} ")
                 self.assertTrue(past.startswith("Glimm proved this"))
-                self.assertTrue(rest.startswith(("Formalisation, source" if note else "Source")
-                                                + ", licence, and references\n"))
+                self.assertTrue(rest.startswith("References\n"))
                 self.assertEqual("[Mathlib]" in rest, note)
                 self.assertNotIn("% history", once)
 
@@ -200,6 +199,29 @@ class MystPageTest(unittest.TestCase):
         self.assertEqual(head_tags.cites_inside(made), made)
         alone = '<cite><a href="https://doi.org/2" class="hover-link">B</a></cite>'
         self.assertEqual(head_tags.cites_inside(alone), alone)  # a page without references
+
+    def test_the_list_of_works_is_called_bibliography(self):
+        """In the page and in the script of the theme alike, or React would draw the page anew."""
+        page = ('<section id="references"><header class="myst-bibliography-header group">References'
+                '<a href="#references" title="Link to References" aria-label="Link to References">¶</a></header>')
+        made = head_tags.bibliography_heading(page)
+        self.assertEqual(made, page.replace(">References<", ">Bibliography<").replace("to References", "to Bibliography"))
+        self.assertIn('id="references"', made)  # the anchor stays
+        script = ("(`section`,{id:`references`,children:[(0,B.jsxs)(`header`,{className:`myst-bibliography-header "
+                  "group`,children:[`References`,(0,B.jsx)(g,{id:`references`,title:`Link to References`,hover:!0})]})]})")
+        with tempfile.TemporaryDirectory() as tmp:
+            asset = Path(tmp) / "_assets" / "theme.js"
+            asset.parent.mkdir()
+            for text in (script, script.replace("`", '"')):
+                asset.write_text(text, encoding="utf-8")
+                for _ in range(2):  # the second time changes nothing
+                    self.assertTrue(head_tags.rename_bibliography(Path(tmp)))
+                    self.assertEqual(asset.read_text(encoding="utf-8"),
+                                     text.replace("References", "Bibliography"))
+            other = script.replace("children:[`References`", "children:[title")
+            asset.write_text(other, encoding="utf-8")
+            self.assertFalse(head_tags.rename_bibliography(Path(tmp)))
+            self.assertEqual(asset.read_text(encoding="utf-8"), other)
 
 
 if __name__ == "__main__":

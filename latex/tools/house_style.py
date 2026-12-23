@@ -12,7 +12,7 @@ For every entry, in both versions, this script checks that
   \\source{...} of the LaTeX version, which print nothing;
 * link: every other link of the text goes to modernmath.com;
 * history: the entry has a History, in paragraphs, that cites every work of its \\origin and
-  \\source lines, so that the reader finds them all in the references of the page. The
+  \\source lines, so that the reader finds them all in the Bibliography of the page. The
   introduction of an area without entries needs none;
 * title: the title of a statement says what it is about, and is not a name or a place in a book;
 * work: the text speaks of no work, published or not, of no library of formal proofs and of no
