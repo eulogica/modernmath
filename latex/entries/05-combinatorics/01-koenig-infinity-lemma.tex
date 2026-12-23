@@ -11,8 +11,7 @@ ways.
 
 This page contains the following statements.
 \begin{itemize}
-\item Definition~\ref{def:locally-finite-graph}: graphs, paths, rays, and locally finite
-  graphs.
+\item Definition~\ref{def:locally-finite-graph}: rays and locally finite graphs.
 \item Theorem~\ref{thm:koenig-ordered-sets}: the lemma for partially ordered sets, from
   which the other versions are deduced.
 \item Theorem~\ref{thm:koenig-infinity-lemma}: the lemma for graphs.
@@ -31,24 +30,18 @@ Kőnig's theorem on sums and products of cardinals (Theorem~\ref{thm:koenig-sum-
 different result. The proofs below use the axiom of choice to make infinitely many choices one
 after the other.
 
-\begin{definition}[Graph, path, ray, locally finite graph]\label{def:locally-finite-graph}
-On this page a \emph{graph} $G$ consists of a set $V$, whose elements are the
-\emph{vertices} of $G$, and of a set of subsets of $V$ with exactly two elements, the
-\emph{edges} of $G$. Two vertices $v$ and $w$ are \emph{neighbours}, or \emph{adjacent},
-if $\{v,w\}$ is an edge. The graph is \emph{infinite} if $V$ is infinite, and it is
-\emph{locally finite} if every vertex has only finitely many neighbours.
-
-A \emph{path} from $v$ to $w$ is a finite sequence $(v_0,\dots,v_n)$ of pairwise different
-vertices, where $n\geq0$, with $v_0=v$ and $v_n=w$, such that $v_i$ and $v_{i+1}$ are
-adjacent for all $i<n$. The graph is \emph{connected} if $V\neq\emptyset$ and there is a
-path from $v$ to $w$ for all vertices $v$ and $w$. A \emph{ray} from $v$, or infinite path,
-is a sequence $(v_n)_{n\in\mathbb{N}}$ of pairwise different vertices with $v_0=v$ such
-that $v_n$ and $v_{n+1}$ are adjacent for every $n\in\mathbb{N}$.
+\begin{definition}[Ray, locally finite graph]\label{def:locally-finite-graph}
+\uses{def:graph}
+A graph is \emph{infinite} if its set of vertices is infinite, and it is \emph{locally
+finite} if every vertex has only finitely many neighbours. A \emph{ray} from a vertex $v$, or
+infinite path, is a sequence $(v_n)_{n\in\mathbb{N}}$ of pairwise different vertices with
+$v_0=v$ such that $v_n$ and $v_{n+1}$ are adjacent for every $n\in\mathbb{N}$.
 \end{definition}
 
-These graphs have no loops, no multiple edges, and no orientation. The graphs of
-Definition~\ref{def:serre-graph}, which are used for groups acting on trees, may have loops
-and multiple edges, and each of their edges comes with its two orientations.
+Graphs are defined in Definition~\ref{def:graph}. They have no loops, no multiple edges, and no
+orientation. Paths are defined in Definition~\ref{def:graph-walk}, and connected graphs in
+Definition~\ref{def:connected-graph}: a graph is connected if it has a vertex and any two
+vertices are joined by a path.
 
 \begin{theorem}[Kőnig's infinity lemma for ordered sets]\label{thm:koenig-ordered-sets}
 Let $P$ be a partially ordered set. An element $c\in P$ \emph{covers} $a\in P$ if $a<c$ and
@@ -76,14 +69,14 @@ required properties.
 \end{proof}
 
 \begin{theorem}[Kőnig's infinity lemma]\label{thm:koenig-infinity-lemma}
-\uses{def:locally-finite-graph}
+\uses{def:locally-finite-graph, def:connected-graph}
 \source{\cite[\S1, p.~122]{Koenig1927}}
 Every infinite, connected, and locally finite graph contains a ray. More precisely, for every vertex $v$ of such a graph there
 is a ray from $v$.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:koenig-ordered-sets, def:locally-finite-graph}
+\uses{thm:koenig-ordered-sets, prop:walk-contains-path}
 Let $G$ be the graph and let $P$ be the set of all paths in $G$ that start at $v$. For
 $s,t\in P$ let $s\leq t$ if $s$ is an initial segment of $t$. This is a partial order. If
 $s<t$, then the initial segment of $t$ that has one vertex more than $s$ is a path $s'$ from
@@ -93,7 +86,7 @@ $(v_0,\dots,v_n,w)$ the vertex $w$ is a neighbour of $v_n$, so condition (2) hol
 $G$ is locally finite.
 
 The path $(v)$ is the least element of $P$. As $G$ is connected, every vertex is the last
-vertex of an element of $P$, and so $P$ is infinite. Theorem~\ref{thm:koenig-ordered-sets}
+vertex of an element of $P$ by Proposition~\ref{prop:walk-contains-path}, and so $P$ is infinite. Theorem~\ref{thm:koenig-ordered-sets}
 with $b=(v)$ gives paths $s_0,s_1,s_2,\dots$ in $P$ such that $s_0=(v)$ and $s_{n+1}$
 extends $s_n$ by one vertex. So there is a sequence $(v_n)_{n\in\mathbb{N}}$ of vertices with
 $s_n=(v_0,\dots,v_n)$ for every $n$. Any two terms of this sequence are terms of one path
@@ -102,7 +95,7 @@ path. Hence $(v_n)_{n\in\mathbb{N}}$ is a ray from $v$.
 \end{proof}
 
 \begin{example}[The hypotheses are needed]\label{ex:koenig-hypotheses}
-\uses{def:locally-finite-graph, def:tree, prop:koenig-trees}
+\uses{def:locally-finite-graph, def:connected-graph, def:tree, prop:koenig-trees}
 \source{\cite[Chapter~12, Example~3.2(d)]{HrbacekJech1999}; \cite[\S1, p.~122]{Koenig1927}}
 \begin{enumerate}
 \item Let $V=\mathbb{N}$ and let the edges be the sets $\{0,n\}$ for $n\geq1$. This graph, a
@@ -192,12 +185,12 @@ therefore belongs to $T$.
 \end{proof}
 
 \begin{proposition}[Colourings of countable graphs]\label{prop:countable-graph-colouring}
-\uses{def:locally-finite-graph}
+\uses{def:graph, def:subgraph}
 Let $k\in\mathbb{N}$. A \emph{colouring} with $k$ colours of a graph with vertex set $V$ is a
 map $c\colon V\to\{1,\dots,k\}$ with $c(v)\neq c(w)$ for all adjacent vertices $v$ and $w$.
 Let $G$ be a graph with a countable set $V$ of vertices. Suppose that for every finite set
-$F\subseteq V$ the graph with vertex set $F$ whose edges are the edges of $G$ contained in $F$
-has a colouring with $k$ colours. Then $G$ has a colouring with $k$ colours.
+$F\subseteq V$ the induced subgraph $G[F]$ of Definition~\ref{def:subgraph} has a colouring with $k$
+colours. Then $G$ has a colouring with $k$ colours.
 \end{proposition}
 
 \begin{proof}
@@ -205,8 +198,7 @@ has a colouring with $k$ colours. Then $G$ has a colouring with $k$ colours.
 \source{\cite[\S3]{Koenig1927}}
 If $V$ is finite, take $F=V$. Otherwise let $v_0,v_1,v_2,\dots$ be an
 enumeration of $V$ without repetitions. For $n\in\mathbb{N}$ let $V_n=\{v_i:i<n\}$, and let
-$E_n$ be the set of the colourings with $k$ colours of the graph with vertex set $V_n$ whose
-edges are the edges of $G$ contained in $V_n$. The set $E_n$ is finite, and by hypothesis it
+$E_n$ be the set of the colourings with $k$ colours of $G[V_n]$. The set $E_n$ is finite, and by hypothesis it
 is nonempty. The restriction to $V_n$ of a colouring in $E_{n+1}$ belongs to $E_n$. By
 Corollary~\ref{cor:koenig-inverse-sequences} there are $c_n\in E_n$ such that $c_n$ is the
 restriction of $c_{n+1}$ for every $n$. Let $c\colon V\to\{1,\dots,k\}$ be the map whose

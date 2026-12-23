@@ -316,15 +316,14 @@ export default {
       grid.className = "em-parts";
       const sizes = D.parts.map((p, i) => {
         const es = D.entries.filter(e => D.strands[e.strand].part === i);
-        return { entries: es.length, statements: es.reduce((t, e) => t + e.statements, 0), mains: es.reduce((t, e) => t + e.mains, 0) };
+        return { entries: es.length, statements: es.reduce((t, e) => t + e.statements, 0) };
       });
       D.parts.forEach((p, i) => {
         const z = sizes[i], card = document.createElement("div");
         card.className = "em-n em-part";
         card.dataset.id = String(i);
         card.innerHTML = `<h4><button type="button" data-go="p${i}">${esc(p.title)}</button></h4>` +
-          `<p class="meta">${z.entries} page${z.entries === 1 ? "" : "s"}, ${z.statements} statements` +
-          (z.mains ? `, ${z.mains} main result${z.mains > 1 ? "s" : ""}` : "") + "</p>" +
+          `<p class="meta">${z.entries} page${z.entries === 1 ? "" : "s"}, ${z.statements} statements</p>` +
           "<ul>" + p.strands.map(s => `<li><button type="button" data-go="s${s}">${esc(D.strands[s].title)}</button></li>`).join("") + "</ul>" +
           `<p class="meta">${restsOn.has(i) ? `Rests on ${partNames(restsOn.get(i))}.` : "Rests on no other area."} ` +
           `${usedBy.has(i) ? `Used by ${partNames(usedBy.get(i))}.` : "No other area uses it."}</p>` +

@@ -62954,7 +62954,20 @@
   "kind": "structure",
   "line": 93,
   "labels": [
-   "def:locally-finite-graph"
+   "def:graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Adj.diff_dist_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+  "kind": "theorem",
+  "line": 319,
+  "labels": [
+   "prop:graph-distance"
   ],
   "sha256": null,
   "group": 2,
@@ -62967,7 +62980,566 @@
   "kind": "structure",
   "line": 359,
   "labels": [
-   "def:locally-finite-graph"
+   "def:connected-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Connected.card_vert_le_card_edgeSet_add_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "lemma",
+  "line": 468,
+  "labels": [
+   "cor:connected-number-of-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Connected.exists_connected_induce_compl_singleton_of_finite_nontrivial",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "lemma",
+  "line": 555,
+  "labels": [
+   "prop:connected-enumeration"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Connected.exists_isTree_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "lemma",
+  "line": 463,
+  "labels": [
+   "thm:spanning-trees"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Connected.exists_isTree_le_of_le_of_isAcyclic",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "lemma",
+  "line": 456,
+  "labels": [
+   "thm:spanning-trees"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Connected.induce_compl_singleton_of_degree_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "lemma",
+  "line": 1080,
+  "labels": [
+   "prop:tree-leaves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Connected.map",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "prop:graph-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Connected.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "lemma",
+  "line": 379,
+  "labels": [
+   "prop:graph-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ConnectedComponent",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "def",
+  "line": 435,
+  "labels": [
+   "def:connected-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ConnectedComponent.connected_toSimpleGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "lemma",
+  "line": 757,
+  "labels": [
+   "prop:graph-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ConnectedComponent.maximal_connected_induce_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "theorem",
+  "line": 769,
+  "labels": [
+   "prop:graph-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ConnectedComponent.mem_supp_of_adj_mem_supp",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "lemma",
+  "line": 707,
+  "labels": [
+   "prop:graph-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ConnectedComponent.supp",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "def",
+  "line": 612,
+  "labels": [
+   "def:connected-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Copy.isoToSubgraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Copy.lean",
+  "kind": "def",
+  "line": 178,
+  "labels": [
+   "prop:graph-homomorphism-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Embedding",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
+  "kind": "abbrev",
+  "line": 404,
+  "labels": [
+   "def:graph-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Embedding.isoInduceRange",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
+  "kind": "def",
+  "line": 601,
+  "labels": [
+   "prop:graph-homomorphism-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Hom",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
+  "kind": "abbrev",
+  "line": 397,
+  "labels": [
+   "def:graph-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Hom.edist_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:graph-distance-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsAcyclic",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:graph-tree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsAcyclic.induce",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "lemma",
+  "line": 97,
+  "labels": [
+   "prop:tree-leaves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsAcyclic.isBipartite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "lemma",
+  "line": 619,
+  "labels": [
+   "cor:forest-bipartite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsAcyclic.ncard_edgeSet_add_card_connectedComponent",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "theorem",
+  "line": 492,
+  "labels": [
+   "thm:forest-number-of-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsBipartite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+  "kind": "abbrev",
+  "line": 288,
+  "labels": [
+   "def:bipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsBipartite.four_mul_encard_edgeSet_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+  "kind": "theorem",
+  "line": 522,
+  "labels": [
+   "cor:bipartite-number-of-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsBipartite.subgraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+  "kind": "lemma",
+  "line": 394,
+  "labels": [
+   "cor:bipartite-number-of-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsBipartiteWith",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+  "kind": "structure",
+  "line": 82,
+  "labels": [
+   "def:bipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsBipartiteWith.encard_edgeSet_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+  "kind": "theorem",
+  "line": 516,
+  "labels": [
+   "cor:bipartite-number-of-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsBridge",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "def",
+  "line": 854,
+  "labels": [
+   "def:bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsEdgeConnected",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "def:edge-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsEdgeConnected.le_degree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "prop:edge-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsEdgeReachable",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+  "kind": "def",
+  "line": 32,
+  "labels": [
+   "def:edge-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsEdgeReachable.anti",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+  "kind": "lemma",
+  "line": 64,
+  "labels": [
+   "prop:edge-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsEdgeReachable.le_degree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+  "kind": "lemma",
+  "line": 98,
+  "labels": [
+   "prop:edge-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsEdgeReachable.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "prop:edge-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsIsolated",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+  "kind": "def",
+  "line": 1058,
+  "labels": [
+   "def:vertex-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsRegularOfDegree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+  "kind": "def",
+  "line": 390,
+  "labels": [
+   "def:vertex-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsTree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "structure",
+  "line": 56,
+  "labels": [
+   "def:graph-tree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsTree.exists_ne_and_degree_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "theorem",
+  "line": 536,
+  "labels": [
+   "prop:tree-leaves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Iso",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
+  "kind": "abbrev",
+  "line": 411,
+  "labels": [
+   "def:graph-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Iso.card_edgeFinset_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+  "kind": "theorem",
+  "line": 648,
+  "labels": [
+   "prop:vertex-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Iso.degree_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+  "kind": "theorem",
+  "line": 653,
+  "labels": [
+   "prop:vertex-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Iso.edist_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+  "kind": "theorem",
+  "line": 192,
+  "labels": [
+   "prop:graph-distance-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Iso.maxDegree_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+  "kind": "theorem",
+  "line": 666,
+  "labels": [
+   "prop:vertex-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Iso.minDegree_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+  "kind": "theorem",
+  "line": 661,
+  "labels": [
+   "prop:vertex-degree"
   ],
   "sha256": null,
   "group": 2,
@@ -62981,6 +63553,71 @@
   "line": 383,
   "labels": [
    "def:locally-finite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Preconnected",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "def",
+  "line": 235,
+  "labels": [
+   "def:connected-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Preconnected.connected_deleteEdges_of_not_isBridge",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "theorem",
+  "line": 968,
+  "labels": [
+   "prop:bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Reachable",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:connected-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Reachable.reachable_deleteEdges_of_not_isBridge",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "theorem",
+  "line": 958,
+  "labels": [
+   "prop:bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Subgraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Subgraph.lean",
+  "kind": "structure",
+  "line": 61,
+  "labels": [
+   "def:subgraph"
   ],
   "sha256": null,
   "group": 2,
@@ -63013,13 +63650,93 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.Subgraph.IsSpanning",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Subgraph.lean",
+  "kind": "def",
+  "line": 154,
+  "labels": [
+   "def:subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.Walk",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean",
   "kind": "inductive",
   "line": 55,
   "labels": [
-   "def:locally-finite-graph"
+   "def:graph-walk"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.IsCircuit.isCycle_cycleBypass",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+  "kind": "lemma",
+  "line": 1067,
+  "labels": [
+   "prop:finding-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.IsCycle",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+  "kind": "structure",
+  "line": 83,
+  "labels": [
+   "def:graph-cycle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.IsEulerian",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Trails.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "def:eulerian-trail"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.IsEulerian.card_odd_degree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Trails.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:eulerian-trail-degrees",
+   "thm:euler-tours"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.IsEulerian.even_degree_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Trails.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:eulerian-trail-degrees",
+   "thm:euler-tours"
   ],
   "sha256": null,
   "group": 2,
@@ -63032,7 +63749,723 @@
   "kind": "structure",
   "line": 73,
   "labels": [
-   "def:locally-finite-graph"
+   "def:graph-walk"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.IsPath.exists_isCycle_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+  "kind": "theorem",
+  "line": 865,
+  "labels": [
+   "prop:finding-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.IsPath.length_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+  "kind": "theorem",
+  "line": 486,
+  "labels": [
+   "prop:walk-contains-path"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.IsTrail",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+  "kind": "structure",
+  "line": 68,
+  "labels": [
+   "def:graph-walk"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.append",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Operations.lean",
+  "kind": "def",
+  "line": 81,
+  "labels": [
+   "def:graph-walk"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.bypass_isPath",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+  "kind": "theorem",
+  "line": 932,
+  "labels": [
+   "prop:walk-contains-path"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.edges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean",
+  "kind": "def",
+  "line": 133,
+  "labels": [
+   "def:graph-walk"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.edges_bypass_subset_edges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+  "kind": "theorem",
+  "line": 985,
+  "labels": [
+   "prop:walk-contains-path"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.exists_boundary_dart",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean",
+  "kind": "theorem",
+  "line": 489,
+  "labels": [
+   "prop:connected-boundary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.isPath_map_iff_of_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+  "kind": "theorem",
+  "line": 1162,
+  "labels": [
+   "prop:walk-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.isPath_of_length_eq_dist",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "prop:graph-distance",
+   "prop:walk-contains-path"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.isTrail_map_iff_of_injective",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+  "kind": "theorem",
+  "line": 1146,
+  "labels": [
+   "prop:walk-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.length",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Basic.lean",
+  "kind": "def",
+  "line": 88,
+  "labels": [
+   "def:graph-walk"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.length_bypass_le_length",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+  "kind": "theorem",
+  "line": 990,
+  "labels": [
+   "prop:walk-contains-path"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.length_cycleBypass_le_length",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Paths.lean",
+  "kind": "lemma",
+  "line": 1064,
+  "labels": [
+   "prop:finding-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.length_map",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Maps.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:walk-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.map",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Maps.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "prop:walk-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Walk.reverse",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Walk/Operations.lean",
+  "kind": "def",
+  "line": 99,
+  "labels": [
+   "def:graph-walk"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.adjMatrix",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean",
+  "kind": "def",
+  "line": 236,
+  "labels": [
+   "def:adjacency-matrix"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.adjMatrix_mul_self_apply_self",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean",
+  "kind": "theorem",
+  "line": 382,
+  "labels": [
+   "thm:adjacency-matrix-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.adjMatrix_pow_apply_eq_card_walk",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean",
+  "kind": "theorem",
+  "line": 401,
+  "labels": [
+   "thm:adjacency-matrix-powers"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.card_connectedComponent_eq_one_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "theorem",
+  "line": 519,
+  "labels": [
+   "prop:graph-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.card_edgeFinset_le_card_choose_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+  "kind": "theorem",
+  "line": 145,
+  "labels": [
+   "prop:maximal-number-of-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.card_edgeFinset_top_eq_card_choose_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:maximal-number-of-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.center",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+  "kind": "def",
+  "line": 436,
+  "labels": [
+   "def:graph-diameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.compl_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+  "kind": "theorem",
+  "line": 249,
+  "labels": [
+   "def:graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.completeGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+  "kind": "abbrev",
+  "line": 325,
+  "labels": [
+   "def:graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.connected_iff_ediam_ne_top",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+  "kind": "lemma",
+  "line": 221,
+  "labels": [
+   "prop:radius-diameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.connected_of_ediam_ne_top",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+  "kind": "lemma",
+  "line": 196,
+  "labels": [
+   "prop:radius-diameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.connected_or_connected_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "theorem",
+  "line": 425,
+  "labels": [
+   "prop:connected-or-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.degree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+  "kind": "def",
+  "line": 242,
+  "labels": [
+   "def:vertex-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.degree_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+  "kind": "theorem",
+  "line": 299,
+  "labels": [
+   "prop:vertex-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.degree_le_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+  "kind": "lemma",
+  "line": 369,
+  "labels": [
+   "prop:vertex-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.degree_lt_card_verts",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+  "kind": "theorem",
+  "line": 374,
+  "labels": [
+   "prop:vertex-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.deleteEdges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/DeleteEdges.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.dist",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+  "kind": "def",
+  "line": 210,
+  "labels": [
+   "def:graph-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.eccent",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "def:graph-diameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edge",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Operations.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "def:subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edgeSet",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+  "kind": "abbrev",
+  "line": 476,
+  "labels": [
+   "def:graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ediam",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+  "kind": "def",
+  "line": 128,
+  "labels": [
+   "def:graph-diameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ediam_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+  "kind": "lemma",
+  "line": 239,
+  "labels": [
+   "prop:radius-diameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.ediam_le_two_mul_radius",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+  "kind": "lemma",
+  "line": 399,
+  "labels": [
+   "prop:radius-diameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edist",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+  "kind": "def",
+  "line": 54,
+  "labels": [
+   "def:graph-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edist_anti",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:graph-distance-homomorphism"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edist_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+  "kind": "theorem",
+  "line": 110,
+  "labels": [
+   "prop:graph-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edist_eq_one_iff_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+  "kind": "theorem",
+  "line": 131,
+  "labels": [
+   "prop:graph-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edist_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:graph-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edist_triangle",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "prop:graph-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.egirth",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
+  "kind": "def",
+  "line": 33,
+  "labels": [
+   "def:graph-cycle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.egirth_anti",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
+  "kind": "lemma",
+  "line": 61,
+  "labels": [
+   "prop:girth-diameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.egirth_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "prop:girth-diameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.egirth_le_two_mul_ediam_add_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
+  "kind": "lemma",
+  "line": 86,
+  "labels": [
+   "prop:girth-diameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.emptyGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+  "kind": "abbrev",
+  "line": 328,
+  "labels": [
+   "def:graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.even_card_odd_degree_vertices",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean",
+  "kind": "theorem",
+  "line": 125,
+  "labels": [
+   "cor:odd-degree-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.exists_isAcyclic_reachable_eq_le_of_le_of_isAcyclic",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "theorem",
+  "line": 443,
+  "labels": [
+   "thm:spanning-trees"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.exists_isCycle_of_card_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "cor:tree-number-of-edges"
   ],
   "sha256": null,
   "group": 2,
@@ -63059,6 +64492,396 @@
   "line": 120,
   "labels": [
    "cor:hall-matchings"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.exists_ne_odd_degree_of_exists_odd_degree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "cor:odd-degree-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.girth",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
+  "kind": "def",
+  "line": 117,
+  "labels": [
+   "def:graph-cycle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.iUnion_connectedComponentSupp",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "lemma",
+  "line": 826,
+  "labels": [
+   "prop:graph-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.induce",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
+  "kind": "abbrev",
+  "line": 313,
+  "labels": [
+   "def:subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.induce_sUnion_connected_of_pairwise_not_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Subgraph.lean",
+  "kind": "lemma",
+  "line": 647,
+  "labels": [
+   "prop:connected-union"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isAcyclic_iff_forall_isBridge",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:forest-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isAcyclic_iff_path_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "prop:forest-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isBipartiteWith_sum_degrees_eq_card_edges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "prop:bipartite-degree-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isBipartiteWith_sum_degrees_eq_card_edges'",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+  "kind": "theorem",
+  "line": 280,
+  "labels": [
+   "prop:bipartite-degree-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isBipartite_iff_exists_isBipartiteWith",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Bipartite.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "def:bipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isBipartite_iff_forall_walk_even_length",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean",
+  "kind": "lemma",
+  "line": 158,
+  "labels": [
+   "thm:bipartite-odd-cycles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isBridge_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "theorem",
+  "line": 857,
+  "labels": [
+   "def:bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isBridge_iff_forall_cycle_notMem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "theorem",
+  "line": 941,
+  "labels": [
+   "prop:bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isBridge_iff_forall_walk_mem_edges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "theorem",
+  "line": 884,
+  "labels": [
+   "prop:bridge"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isBridge_iff_not_isEdgeReachable_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+  "kind": "lemma",
+  "line": 135,
+  "labels": [
+   "prop:edge-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isContained_iff_exists_iso_subgraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Copy.lean",
+  "kind": "theorem",
+  "line": 308,
+  "labels": [
+   "prop:graph-homomorphism-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isEdgeConnected_add_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+  "kind": "lemma",
+  "line": 124,
+  "labels": [
+   "prop:edge-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isEdgeConnected_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "def:edge-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isEdgeConnected_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "prop:edge-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isEdgeConnected_two_iff_forall_not_isBridge",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/EdgeConnectivity.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:edge-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isTree_iff_connected_and_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "lemma",
+  "line": 479,
+  "labels": [
+   "cor:tree-number-of-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isTree_iff_existsUnique_path",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "theorem",
+  "line": 237,
+  "labels": [
+   "thm:tree-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isTree_iff_isAcyclic_and_ncard_edgeSet_add_one_eq_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "theorem",
+  "line": 511,
+  "labels": [
+   "cor:tree-number-of-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isTree_iff_maximal_isAcyclic",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "theorem",
+  "line": 437,
+  "labels": [
+   "thm:tree-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isTree_iff_minimal_connected",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "lemma",
+  "line": 355,
+  "labels": [
+   "thm:tree-characterisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.length_eq_dist_of_subwalk",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
+  "kind": "lemma",
+  "line": 360,
+  "labels": [
+   "prop:graph-distance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.maxDegree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+  "kind": "def",
+  "line": 491,
+  "labels": [
+   "def:vertex-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.maximal_isAcyclic_iff_reachable_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
+  "kind": "theorem",
+  "line": 406,
+  "labels": [
+   "thm:spanning-trees"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.minDegree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
+  "kind": "def",
+  "line": 442,
+  "labels": [
+   "def:vertex-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.neighborSet",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+  "kind": "def",
+  "line": 449,
+  "labels": [
+   "def:graph"
   ],
   "sha256": null,
   "group": 2,
@@ -63092,6 +64915,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.pairwise_disjoint_supp_connectedComponent",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "lemma",
+  "line": 817,
+  "labels": [
+   "prop:graph-components"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.radius",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+  "kind": "def",
+  "line": 341,
+  "labels": [
+   "def:graph-diameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.radius_le_ediam",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+  "kind": "lemma",
+  "line": 387,
+  "labels": [
+   "prop:radius-diameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.radius_ne_top_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Diam.lean",
+  "kind": "lemma",
+  "line": 366,
+  "labels": [
+   "prop:radius-diameter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.reachable_is_equivalence",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
+  "kind": "theorem",
+  "line": 171,
+  "labels": [
+   "def:connected-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.structure",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Graph.lean",
@@ -63099,6 +64987,32 @@
   "line": 57,
   "labels": [
    "ex:first-order-structures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.sum_degrees_eq_twice_card_edges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean",
+  "kind": "theorem",
+  "line": 101,
+  "labels": [
+   "thm:degree-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.three_le_egirth",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "prop:girth-diameter"
   ],
   "sha256": null,
   "group": 2,
@@ -78163,6 +80077,19 @@
   "line": 641,
   "labels": [
    "prop:pseudocomplement-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "completeBipartiteGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+  "kind": "def",
+  "line": 155,
+  "labels": [
+   "def:bipartite-graph"
   ],
   "sha256": null,
   "group": 2,

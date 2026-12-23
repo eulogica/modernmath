@@ -1,5 +1,5 @@
 ---
-description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, and extremal set theory."
+description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, and extremal set theory."
 ---
 
 (sec-about-combinatorics)=
@@ -7,6 +7,10 @@ description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with Kőni
 
 This area of [ModernMath](#sec-modernmath) is the area 05-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat, in the sub-area 05Cxx Graph theory,
+[graphs and the degrees](#sec-graphs-and-degrees) of their vertices,
+[walks, paths, and cycles](#sec-walks-paths-cycles) with Kőnig's characterisation of bipartite graphs,
+[connected graphs](#sec-connected-graphs) and bridges, [Eulerian trails](#sec-eulerian-trails),
+[trees and forests](#sec-trees-and-forests), [distances in graphs](#sec-distance-in-graphs), and
 [Kőnig's infinity lemma](#sec-koenig-infinity-lemma) for graphs, ordered
 sets, trees, and sequences of finite sets; and, in the sub-area 05Dxx Extremal combinatorics,
 [Hindman's theorem](#sec-hindman-theorem) on finite sums and products,
@@ -22,7 +26,7 @@ principle and the De Bruijn–Erdős theorem on colourings of infinite graphs, t
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/05-XX/) shows the area
-with its sub-areas and subjects. Trees on which groups act are treated in
+with its sub-areas and subjects. The graphs with loops and multiple edges and the trees on which groups act are treated in
 [groups acting on trees](#sec-groups-acting-on-trees), in the area of group theory, and trees of
 finite sequences in [sequence spaces](#sec-sequence-spaces), in the area of general topology. The
 [semigroups of ultrafilters](#sec-ultrafilter-semigroups) that are used for Hindman's theorem are
@@ -36,6 +40,11 @@ treated in the area of topological groups.
 ```
 
 % history
+
+The oldest theorem on graphs in this area is Euler's theorem on the bridges of Königsberg, printed in
+1741 {cite:p}`Euler1741`. It was proved completely by Hierholzer in 1873 {cite:p}`Hierholzer1873`. Trees
+got their name from Cayley in 1857 {cite:p}`Cayley1857`. The histories are told on the pages about
+[Eulerian trails](#sec-eulerian-trails) and [trees and forests](#sec-trees-and-forests).
 
 Infinite graphs were introduced by Dénes Kőnig in 1916, in a paper on graphs and their
 applications to determinants and to set theory {cite:p}`Koenig1916`. The infinity lemma, which
