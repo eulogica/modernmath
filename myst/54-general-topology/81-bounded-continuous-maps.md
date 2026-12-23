@@ -6,7 +6,7 @@ maps is the supremum of the distances of their values ({prf:ref}`def-bounded-con
 distance is uniform convergence, and the space is complete if the target is complete
 ({prf:ref}`prop-bounded-continuous-maps`). The bounded continuous maps into a Banach space form a Banach space
 ({prf:ref}`prop-bounded-continuous-normed`), and a series of maps converges in it if the series of the norms
-converges ({prf:ref}`thm-normal-convergence`). The second part of the section is about the continuous maps that vanish at
+converges ({prf:ref}`thm-normal-convergence`). The second part of the page is about the continuous maps that vanish at
 infinity ({prf:ref}`def-vanishing-at-infinity`). They form a closed subspace, in which the maps with compact support
 are dense ({prf:ref}`prop-vanishing-at-infinity`), and they are the continuous maps on the one-point
 compactification with the value $0$ at the point at infinity ({prf:ref}`prop-vanishing-one-point`).
@@ -289,7 +289,7 @@ proofs to the reader, as familiar from elementary analysis (Theorem 75 of {cite}
 maps into a complete metric space, Engelking credits the completeness of $C_b(X,Y)$ to
 Kuratowski's book of 1933 (notes to Section 4.3 of {cite}`Engelking1989`; {cite}`Kuratowski1933`).
 
-The section follows Bourbaki (Chapter X, §3, nos. 1 and 2 of {cite}`Bourbaki1989b`), where a
+The page follows Bourbaki (Chapter X, §3, nos. 1 and 2 of {cite}`Bourbaki1989b`), where a
 series that satisfies the condition of {prf:ref}`thm-normal-convergence`(1) is called *normally
 convergent*, Engelking (Sections 4.2 and 4.3 of {cite}`Engelking1989`), and Conway (Section III.1
 of {cite}`Conway1985`). In Rudin's book the case of a sequence of functions is a criterion for

@@ -288,7 +288,7 @@ for which the theorem holds in its original form is compact (Exercise 3.2.K of
 Krein–Milman theorem, which is the one in Conway's book (Theorem V.8.1 of {cite}`Conway1985`;
 {cite}`deBranges1959`).
 
-The section follows Bourbaki (Chapter X, §4 of {cite}`Bourbaki1989b`), Engelking (Section 3.2 of
+The page follows Bourbaki (Chapter X, §4 of {cite}`Bourbaki1989b`), Engelking (Section 3.2 of
 {cite}`Engelking1989`), and Rudin (Theorems 7.26 to 7.33 of {cite}`Rudin1976`). Kelley calls the
 theorem the most useful known result on the algebra $C(X,\mathbb{R})$ (Chapter 7, Problem R of
 {cite}`Kelley1975`).

@@ -74,7 +74,7 @@ locally compact Polish groups are the subject of {prf:ref}`thm-kechris` and
 
 % history
 
-The groups of this entry are those for which the general theory of locally compact groups was
+The groups of this page are those for which the general theory of locally compact groups was
 first developed. Haar constructed the invariant measure of {prf:ref}`thm-haar` in 1933 on
 locally compact groups with a countable basis {cite:p}`Haar1933`, and von Neumann proved its
 uniqueness in the same generality in 1936 {cite:p}`vonNeumann1936Haar`. Weil then dispensed with

@@ -1,7 +1,7 @@
 (sec-hilbert-space-operators)=
 # Operators on Hilbert spaces
 
-This entry treats bounded operators on Hilbert spaces through their adjoints. Every
+This page treats bounded operators on Hilbert spaces through their adjoints. Every
 operator $T$ from a Hilbert space $H$ to a Hilbert space $K$ has an adjoint $T^*$,
 characterised by $\langle Tx,y\rangle=\langle x,T^*y\rangle$
 ({prf:ref}`lem-hilbert-adjoint-existence` and {prf:ref}`def-hilbert-adjoint`).
@@ -14,7 +14,7 @@ least squares problems are solved through the adjoint
 ({prf:ref}`prop-least-squares`), the rank-one operators are the simplest
 operators ({prf:ref}`def-rank-one-operator` and
 {prf:ref}`prop-rank-one-operators`), and in finite dimension the adjoint is the
-conjugate transpose ({prf:ref}`prop-adjoint-finite-dimensional`). The entry then
+conjugate transpose ({prf:ref}`prop-adjoint-finite-dimensional`). The page then
 sets out symmetric, self-adjoint, normal and unitary operators and isometries
 ({prf:ref}`def-self-adjoint-operator` and
 {prf:ref}`prop-self-adjoint-symmetric`, {prf:ref}`prop-quadratic-form`,
@@ -1151,7 +1151,7 @@ and Weidmann calls non-negative the operators called positive here (Section 4.6 
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/Analysis/InnerProductSpace/LinearMap.lean` (by Zhouhang Zhou, Sébastien
 Gouëzel and Frédéric Dupuis), `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`
 (by Frédéric Dupuis and Heather Macbeth),
@@ -1175,5 +1175,5 @@ Renison), with the general theorems on C\*-algebras that give
 `Mathlib/Analysis/CStarAlgebra/Spectrum.lean` (by Jireh Loreaux) and
 `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`
 (by Frédéric Dupuis). Mathlib's inner product is linear in the second variable, so
-that its $\langle x,y\rangle$ is the $\langle y,x\rangle$ of this entry, and many of
+that its $\langle x,y\rangle$ is the $\langle y,x\rangle$ of this page, and many of
 its statements hold for inner product spaces that need not be complete.

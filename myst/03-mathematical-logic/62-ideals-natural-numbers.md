@@ -23,7 +23,7 @@ disjoint finite cells ({prf:ref}`lem-finite-cells-p-plus`); the cells come from 
 Jalali-Naini–Talagrand theorem on meagre hereditary families
 ({prf:ref}`thm-hereditary-nonmeagre`).
 
-This entry contains:
+This page contains:
 
 - [](#sec-ideals-borel-classes): ideals, P-ideals and tall ideals, the ideals
   $\mathrm{Fin}$, $\mathrm{Fin}^{\omega}$ and $\mathrm{Fin}\otimes\mathrm{Fin}$ and their

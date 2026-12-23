@@ -7,9 +7,12 @@ which runs before `myst build`, and the LaTeX version through postprocess.py. Th
 module reads latex/modernmath.tex and the entries of every part (standard library only, so it
 runs before anything is built) and returns:
 
-  * the entries, grouped into the strands below, with their section numbers;
-  * every statement with its LaTeX number (one counter for all statements of a
-    section), title, kind, source text and the section where its proof is;
+  * the pages ("entries", one \\section each), grouped into the strands below, with their
+    labels ("page": 18A05.1, see layout.page_labels()) and their places in the document
+    ("n", from 1), which order the pages and tell them apart in the code;
+  * every statement with its number (the label of its page, then one counter for all
+    statements of the page: 18A05.1.3), title, kind, source text and the page where its
+    proof is ("section" and "proved_in" give the place in the document of a page);
   * what each statement and each proof declares with \\uses;
   * the proofs in document order, with the statement each one proves, whether the
     proof comes straight after it, and their source text;
@@ -198,6 +201,7 @@ def read(latex_dir):
     """Entries, statements, dependencies and proof locations, from the LaTeX sources."""
     latex_dir = Path(latex_dir)
     files = layout.stems(latex_dir)
+    page = layout.page_labels(latex_dir)
     entries, statements, deps, proved_in, aliases, proofs = [], [], {}, {}, {}, []
     figures, subsections = [], []
     raw = []  # (label, where, uses) before aliases are resolved
@@ -205,18 +209,18 @@ def read(latex_dir):
     for stem in files:
         text = (latex_dir / "entries" / f"{stem}.tex").read_text(encoding="utf-8")
         text = re.sub(r"(?<!\\)%.*", "", text)
-        # Figures are numbered within their section, as \\numberwithin{figure}{section}.
+        # Figures are numbered within their page, as latex/modernmath.tex sets \\thefigure.
         for k, fm in enumerate(FIGURE.finditer(text), 1):
             body = fm.group(1)
             cap = body.find("\\caption{")
             caption = balanced(body, cap + len("\\caption"))[0] if cap >= 0 else ""
             lab, img, ill = LABEL.search(body), IMAGE.search(body), ILLUSTRATES.search(body)
-            figures.append(dict(label=lab.group(1) if lab else "", num=f"{section + 1}.{k}",
+            figures.append(dict(label=lab.group(1) if lab else "", num=f"{page[stem]}.{k}",
                                 file=stem, section=section + 1, caption=caption,
                                 image=img.group(1) if img else "",
                                 illustrates=[x.strip() for x in ill.group(1).split(",")
                                              if x.strip()] if ill else []))
-        # The subsections of the file, numbered within their section; the file's
+        # The subsections of the file, numbered within their page; the file's
         # section starts at its \\section, whose number is the one after the current.
         subs = []
         for k, sm in enumerate(SUBSECTION.finditer(text), 1):
@@ -225,7 +229,7 @@ def read(latex_dir):
             subs.append(sm.start())
             label = lab.group(1) if lab else ""
             subsections.append(dict(label=label, title=title.strip(),
-                                    num=f"{section + 1}.{k}", file=stem, section=section + 1))
+                                    num=f"{page[stem]}.{k}", file=stem, section=section + 1))
         first_sub = len(subsections) - len(subs)
 
         def subsection_at(pos):
@@ -241,7 +245,7 @@ def read(latex_dir):
                 counter = 0
                 prev_label = None
                 lab = LABEL.match(text, after)
-                entries.append(dict(file=stem, n=section, title=plain(title),
+                entries.append(dict(file=stem, n=section, page=page[stem], title=plain(title),
                                     label=lab.group(1) if lab else ""))
                 continue
             env = m.group(1)
@@ -274,7 +278,7 @@ def read(latex_dir):
             for other in labels[:-1]:
                 aliases[other] = label
             raw.append((label, "statement", USES.findall(own), section))
-            statements.append(dict(label=label, kind=env, num=f"{section}.{counter}",
+            statements.append(dict(label=label, kind=env, num=f"{page[stem]}.{counter}",
                                    title=plain(title), cited="\\origin{" in own,
                                    cites=cite_keys(title + body), text=body,
                                    section=section, file=stem,
@@ -438,7 +442,7 @@ def map_data(src, version):
             a, b = st[u]["section"], st[v]["section"]
             if a != b and a in strand_of and b in strand_of:
                 eedges.add((a, b))
-    entries = [dict(n=e["n"], title=e["title"], href=href(e), strand=strand_of[e["n"]],
+    entries = [dict(n=e["n"], page=e["page"], title=e["title"], href=href(e), strand=strand_of[e["n"]],
                     mains=sum(1 for l in main if st[l]["section"] == e["n"]),
                     statements=sum(1 for s in src["statements"] if s["section"] == e["n"]))
                for e in src["entries"] if e["n"] in strand_of]

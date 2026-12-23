@@ -7,7 +7,7 @@ subsets of a normal space extend to the whole space (Tietze's theorem,
 {prf:ref}`thm-tietze-extension`). So normal $T_1$ spaces are Tychonoff spaces
 ({prf:ref}`cor-normal-completely-regular`), and the perfectly normal spaces are those
 in which every closed set is the zero set of a continuous real function
-({prf:ref}`thm-perfectly-normal-zero-sets`). The section ends with the shrinking lemma
+({prf:ref}`thm-perfectly-normal-zero-sets`). The page ends with the shrinking lemma
 for point-finite open covers ({prf:ref}`thm-shrinking-lemma`).
 
 Normal spaces need not be $T_1$ spaces here ({prf:ref}`def-normal-space`), and

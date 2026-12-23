@@ -6,12 +6,12 @@ Hausdorff case, to separate points. Pairing a space with its dual leads to the w
 topologies and to polars, with the bipolar theorem, the Banach--Alaoglu theorem and Mazur's
 theorem on convex sets.
 
-The conventions are those of Section~\ref{sec:locally-convex-spaces}: topological vector
+The conventions are those of Page~\ref{sec:locally-convex-spaces}: topological vector
 spaces need not be Hausdorff, and the scalar field $\mathbb{F}$ is $\mathbb{R}$ or
-$\mathbb{C}$. For normed spaces, the weak topologies and several results of this entry are
-treated in Sections~\ref{sec:hahn-banach} and~\ref{sec:weak-topologies}.
+$\mathbb{C}$. For normed spaces, the weak topologies and several results of this page are
+treated on Pages~\ref{sec:hahn-banach} and~\ref{sec:weak-topologies}.
 
-This entry contains the dual of a topological vector space
+This page contains the dual of a topological vector space
 (Definition~\ref{def:topological-dual}); the Hahn--Banach extension theorem for locally
 convex spaces (Theorem~\ref{thm:locally-convex-hahn-banach}) and the separation of points
 in Hausdorff ones (Corollary~\ref{cor:separating-dual}); the separation of convex sets
@@ -31,7 +31,7 @@ Proposition~\ref{prop:polar-properties}) and the bipolar theorem
 The \emph{dual} $E^*$ of a topological vector space $E$ over $\mathbb{F}$ is the vector
 space of continuous linear functionals $f\colon E\to\mathbb{F}$. The dual \emph{separates
 the points} of $E$ if for every $x\neq0$ in $E$ there is $f\in E^*$ with $f(x)\neq0$. For a
-normed space $E$ this is the dual of Section~\ref{sec:hahn-banach}.
+normed space $E$ this is the dual of Page~\ref{sec:hahn-banach}.
 \end{definition}
 
 \begin{theorem}[Hahn--Banach extension theorem]\label{thm:locally-convex-hahn-banach}
@@ -160,7 +160,7 @@ which every map $x\mapsto\langle x,y\rangle$, $y\in F$, is continuous, and $\sig
 defined in the same way. For a topological vector space $E$ with the pairing
 $\langle x,f\rangle=f(x)$ of $E$ and $E^*$, the topology $\sigma(E,E^*)$ is the \emph{weak
 topology} of $E$, and $\sigma(E^*,E)$ is the \emph{weak* topology} of $E^*$. For normed spaces these are the weak and weak* topologies of
-Section~\ref{sec:weak-topologies}; compare Definitions~\ref{def:weak-topology}
+Page~\ref{sec:weak-topologies}; compare Definitions~\ref{def:weak-topology}
 and~\ref{def:weak-star-topology}.
 \end{definition}
 
@@ -385,8 +385,8 @@ countable base of neighbourhoods of $x$, choose $y_k\in C\cap V_k$; then $y_k\to
 
 \history
 
-The extension and separation theorems were first proved for normed spaces; their history is in
-Section~\ref{sec:hahn-banach}. The form with a sublinear function, which gives the theorem for
+The extension and separation theorems were first proved for normed spaces; their history is on
+Page~\ref{sec:hahn-banach}. The form with a sublinear function, which gives the theorem for
 seminorms, is due to Banach, in 1929 \cite{Banach1929II}, and the complex case to Bohnenblust and
 Sobczyk and to Soukhomlinoff, in 1938 \cite{BohnenblustSobczyk1938,Soukhomlinoff1938}. For the
 separation of a compact and a closed convex set Megginson refers to papers of Tukey, of 1942, and of
@@ -419,7 +419,7 @@ $A$ is the weakly closed convex hull of $A\cup\{0\}$ \cite[Chapter~IV, \S1, Theo
 
 % formalisation-note
 
-The formalisation links in this entry point to Mathlib, including the files
+The formalisation links on this page point to Mathlib, including the files
 \texttt{HahnBanach.lean} (by Yongxi Lin), \texttt{Separation.lean} (by Bhavik Mehta and
 Ya\"el Dillies), \texttt{Polar.lean} (by Moritz Doll and Kalle Kyt\"ol\"a),
 \texttt{WeakDual.lean} (by Moritz Doll) and \texttt{WeakSpace.lean} (by Jireh Loreaux) of the
@@ -431,4 +431,6 @@ the directory \texttt{TauCeti/Analysis/LocallyConvex} of Tau Ceti. Mathlib write
 topologies as the types \texttt{WeakBilin}, \texttt{WeakSpace} and \texttt{WeakDual}. Its
 separation theorems are stated for convex sets in the real sense, with real parts of
 functionals, and their complex forms ask $E$ to be locally convex as a real space, which is the
-same condition. Mathlib proves the Banach--Alaoglu theorem only for normed spaces.
+same condition. Mathlib proves the Banach--Alaoglu theorem only for seminormed spaces; for
+topological vector spaces it is in the file \texttt{BanachAlaoglu.lean} of the directory
+\texttt{TauCeti/Analysis/LocallyConvex/WeakDual} of Tau Ceti.

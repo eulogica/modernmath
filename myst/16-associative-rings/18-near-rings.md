@@ -127,7 +127,7 @@ distributive law in 1907 to construct finite projective planes in which the theo
 fails {cite:p}`VeblenWedderburn1907`. Zassenhaus determined all finite near-fields in 1935
 {cite:p}`Zassenhaus1935`.
 
-Axioms for systems like the near-rings of this section were considered in the 1930s by Ore, by
+Axioms for systems like the near-rings of this page were considered in the 1930s by Ore, by
 Furtwängler and Taussky, and by Taussky. Wielandt announced structure theorems in 1938 under the
 name *Stamm*. The name near-ring was used by Zassenhaus in 1936 and by Blackett and P. Jordan in
 1950 (Remarks 1.16 of {cite}`Pilz1983`). Most of the results of Wielandt remained unpublished

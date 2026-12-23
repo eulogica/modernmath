@@ -15,25 +15,34 @@
 \usepackage{msccontents}
 % Figures: one SVG file per figure in ../figures, drawn by figures/make_figures.py.
 % build.sh copies them into _figures/ as PDF (for pdflatex) and PNG (for plasTeX);
-% the website then shows the SVG. Figures are numbered within sections.
+% the website then shows the SVG. Figures are numbered within pages.
 % The editor's monogram and emblems are images in ../images/logicartificialis,
 % taken from https://logicartificialis.org; they are not numbered figures.
 \graphicspath{{_figures/}{../images/logicartificialis/}}
 \numberwithin{figure}{section}
+% A page of ModernMath is a \section. Its label is its primary MSC2020 code (msc/entries.tsv)
+% and its number among the pages with that code, as in "Page 18A05.1"; its statements, figures
+% and subsections are numbered within it: Theorem 18A40.1.3. tools/menu.py writes the labels.
+\IfFileExists{_pagelabels.tex}{}{%
+  \errmessage{No _pagelabels.tex, which has the labels of the pages: run python3 tools/menu.py contents}}
+\input{_pagelabels}
+\renewcommand{\thesection}{\csname page:\arabic{section}\endcsname}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thefigure}{\thesection.\arabic{figure}}
 % \illustrates{label,...}, inside a figure: the statements whose proofs it
 % illustrates. It prints nothing; on both websites their links name the figure.
 \newcommand{\illustrates}[1]{}
-% The literature of a statement or a proof prints nothing where it is given: the text of an
-% entry names no works, and the reader finds them in its History and in the references.
+% The literature of a statement or a proof prints nothing where it is given: the text of a
+% page names no works, and the reader finds them in its History and in the references.
 % \origin{\cite[Theorem~2.1]{Key}; ...}, in a statement: where the statement itself is from.
 % \source{\cite[Lemma~3.2]{Key}; ...}, in a statement or a proof: the results of other works
 % that it relies on, which its proof tree shows.
 \newcommand{\origin}[1]{}
 \newcommand{\source}[1]{}
-% \history, on a line of its own: the History of the entry follows, up to its end or to the
+% \history, on a line of its own: the History of the page follows, up to its end or to the
 % note on its formalisation. On both websites it is a dropdown at the foot of the page.
 \newcommand{\history}{\par\medskip\noindent\textbf{History.} \nopagebreak}
-% \emblem[height]{file}{alt text}: an image on the front page (Section~\ref{sec:modernmath})
+% \emblem[height]{file}{alt text}: an image on the front page (Page~\ref{sec:modernmath})
 % (the editor's emblems, 4.5cm high).
 \newcommand{\emblem}[3][4.5cm]{\includegraphics[height=#1,alt={#3}]{#2}}
 

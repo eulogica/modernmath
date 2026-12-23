@@ -9,7 +9,7 @@ nonempty intervals ({prf:ref}`thm-connected-subsets-line`).
 
 A connected space is not empty here; a space that is empty or connected is called preconnected.
 Elsewhere the empty space is often counted as connected, and then the connected spaces are the
-preconnected spaces of this entry. The propositions about preconnected sets also hold for
+preconnected spaces of this page. The propositions about preconnected sets also hold for
 connected sets when the sets in question are not empty.
 
 :::{prf:definition} Connected space

@@ -1,7 +1,7 @@
 (sec-compact-uniform-spaces)=
 # Compact uniform spaces and uniformisable spaces
 
-This section compares uniformities with topologies. The topology of a uniformity is completely regular, and every
+This page compares uniformities with topologies. The topology of a uniformity is completely regular, and every
 completely regular topology is the topology of a uniformity ({prf:ref}`thm-uniformisable-spaces`). In general there
 are several such uniformities, but a compact Hausdorff space has exactly one, whose entourages are the neighbourhoods
 of the diagonal ({prf:ref}`thm-compact-uniformity`). By the Heine–Cantor theorem, continuous maps from compact

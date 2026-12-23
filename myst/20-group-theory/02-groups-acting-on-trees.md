@@ -8,7 +8,7 @@ and HNN extensions are the groups that act on a tree with a segment or a loop as
 the fundamental group of a graph of groups is the group that acts on a tree with a given graph
 as quotient. Kurosh's theorem describes the subgroups of a free product, and counting edges and
 vertices of a quotient graph gives the rank of a free subgroup of finite index in a free product
-of two finite cyclic groups. The entries on coarse geometry ([](#sec-quasi-isometries)) build
+of two finite cyclic groups. The pages on coarse geometry ([](#sec-quasi-isometries)) build
 their trees of spaces on these trees.
 
 :::{prf:definition} Graphs and trees

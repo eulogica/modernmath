@@ -300,7 +300,7 @@ suitable topology, form the Stone–Čech compactification of $X$. Another one i
 Hausdorff space is determined by its ring of continuous functions (Problem 3.12.22 of
 {cite}`Engelking1989`; {cite}`GelfandKolmogorov1939`; {cite}`Hewitt1948`).
 
-The section follows Kelley (Chapter 7, Problem S of {cite}`Kelley1975`), Stone (Theorems 80 to 86
+The page follows Kelley (Chapter 7, Problem S of {cite}`Kelley1975`), Stone (Theorems 80 to 86
 of {cite}`Stone1937`), and Conway (Sections V.6, VII.3, VII.8, and IX.7 of {cite}`Conway1985`).
 Conway proves {prf:ref}`thm-characters-continuous` with measures. Kelley's proof of
 {prf:ref}`thm-closed-ideals` uses the Stone–Weierstrass theorem.

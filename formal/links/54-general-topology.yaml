@@ -74,7 +74,7 @@ prop:nowhere-dense:
       Items (1) to (5) in order. In (2) Mathlib states that the closure of a
       nowhere dense set is nowhere dense; the converse is the monotonicity of
       (1). Topology.IsInducing f says that the topology of the source is
-      induced by f, which is the inducing maps of this entry.
+      induced by f, which is the inducing maps of this page.
       isNowhereDense_iff_forall_notMem_nhds is (4) in terms of points: no point of A is interior to the
       closure of A.
     checked: 2026-12-22
@@ -86,7 +86,7 @@ prop:meagre:
       Items (1) to (5) in order. Mathlib defines IsMeagre s as sᶜ ∈ residual X;
       isMeagre_iff_countable_union_isNowhereDense, linked to
       Definition~\ref{def:baire-property}, shows that this is the definition of
-      this entry, and isMeagre_iff_eq_countable_union_isNowhereDense gives (2)
+      this page, and isMeagre_iff_eq_countable_union_isNowhereDense gives (2)
       with a countable set of nowhere dense sets in place of a sequence.
       IsMeagre.inter is the case of (1) of the intersection with a meagre set.
     checked: 2026-12-22

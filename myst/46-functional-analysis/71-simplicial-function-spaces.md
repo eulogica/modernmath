@@ -12,7 +12,7 @@ then the two functions are equal, and they are Borel functions if $f$ is continu
 without constants this remains true if $K$ is metrizable, and if every functional is the product
 of a scalar of modulus one and an evaluation in at most one way.
 
-In this section we show that the two dilations have the same behaviour with respect to universal
+On this page we show that the two dilations have the same behaviour with respect to universal
 measurability, that they are Borel functions for continuous $f$ under a condition that covers
 the two cases, and that in general they need not even be universally measurable. If $Df$ is a
 Borel function for every continuous $f$, then so is $\tilde Df$, but the converse is false. The
@@ -1026,7 +1026,7 @@ the values $1$ and $0$ at two points with opposite evaluations.
 
 For real function spaces that contain the constants, simpliciality and the dilation of functions
 are part of classical Choquet theory; see Theorem 6.8 of {cite}`LukesMalyNetukaSpurny2010`. For
-spaces without constants the notions of this section were introduced by Kalenda and Spurný, in a
+spaces without constants the notions of this page were introduced by Kalenda and Spurný, in a
 paper published in 2025. The dilations occur there in connection with the abstract Dirichlet
 problem (Section 7 of {cite}`KalendaSpurny2025`). Kalenda and Spurný settled the case of spaces
 with constants (Fact 7.3(a) and (d) of {cite}`KalendaSpurny2025`), noted that the dilation of a

@@ -8,7 +8,7 @@ unilateral shift $S(x_1,x_2,\dots)=(0,x_1,x_2,\dots)$ on $\ell^p$, $1\leq p<\inf
 isometry, and the backward shift $T(x_1,x_2,\dots)=(x_2,x_3,\dots)$ satisfies $TS=I$,
 while neither $S$ nor $T$ is invertible.
 
-This entry contains the definition of invertible and bounded below operators
+This page contains the definition of invertible and bounded below operators
 ({prf:ref}`def-invertible-operator`); the criteria for invertibility
 ({prf:ref}`prop-invertibility-criteria`) and the description of the injective
 operators with closed range as those bounded below
@@ -264,7 +264,7 @@ defined for complex Banach spaces by Davidson and for real ones by Brezis.
 
 % formalisation-note
 
-The formalisation links in this entry point to Mathlib, including the files
+The formalisation links on this page point to Mathlib, including the files
 `ContinuousInverse.lean` (by Michael Rothgang) of the directory
 `Mathlib/Analysis/Normed/Module`, `Complement.lean` (by Anatole Dedecker and
 Sharvil Kesarwani) of the directory `Mathlib/Topology/Algebra/Module`,

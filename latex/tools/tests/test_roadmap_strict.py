@@ -956,8 +956,8 @@ class NothingToFormalise(unittest.TestCase):
         self.assertEqual(status, 0, output)
         text = (out / "SetTheory" / "Alpha" / "README.md").read_text(encoding="utf-8")
         url = "https://modernmath.com/mathematical-logic/gamma/"
-        self.assertIn(f"As in the topic (the ModernMath entry [Gamma]({url})) and "
-                      f"the ModernMath entry [Gamma]({url}#rem-c); see thm:c (Mathlib "
+        self.assertIn(f"As in the topic (the ModernMath page [Gamma]({url})) and "
+                      f"the ModernMath page [Gamma]({url}#rem-c); see thm:c (Mathlib "
                       "`Fixture.proved`).",
                       text)
 

@@ -10,7 +10,7 @@ first failure is measured by the Pedersen rank and the Pedersen length, which
 record how often the dimension function must be stripped of its locus of local
 constancy, and by the Fell rank, which does the same for the ranks of positive
 elements and characterises liminal algebras. The second failure is measured by the
-automorphism length of [](#sec-derivation-automorphism-length). This section determines
+automorphism length of [](#sec-derivation-automorphism-length). This page determines
 exactly which triples of the three invariants occur: every ordinal and every
 half-stage value of the automorphism length already occurs for algebras whose
 irreducible representations all have dimension two, the upper fractional values
@@ -1812,7 +1812,7 @@ the non-Archimedean terminal restriction does.
 
 The exact forest calculation will be used in [](#sec-spr-homogeneous), where the trees are
 specified and realised by inverse towers. The canonical stages of the groups are those of
-{prf:ref}`thm-cc-complexitynap`; that section adds the C*-algebraic realisation and its exact
+{prf:ref}`thm-cc-complexitynap`; that page adds the C*-algebraic realisation and its exact
 transport of the denominator.
 
 :::{prf:lemma}

@@ -3,7 +3,7 @@
 
 In the spaces $C(K)$ and $L^p(\mu)$ any two functions have a pointwise maximum, and the norm of
 a function depends only on its absolute value. Banach lattices are the abstract form of this
-situation. This entry treats their order structure, positive operators and the lattice structure
+situation. This page treats their order structure, positive operators and the lattice structure
 of the dual, Kakutani's representation of the AM-spaces by continuous functions and the calculus
 of homogeneous functions that it gives, complex Banach lattices, order continuous norms,
 $p$-convexity and $p$-concavity, and the eigenvectors of positive contractions. Ordered Banach

@@ -70,6 +70,11 @@ stem	primary	secondary	note
 05-combinatorics/02-hindman-theorem	05D10	11B75 54D80 22A15	finite sums of integers (11B75); proof by idempotent ultrafilters (54D80, 22A15)
 05-combinatorics/03-hales-jewett-theorem	05D10	11B25 91A46	van der Waerden's theorem on arithmetic progressions (11B25); noughts and crosses in many dimensions (91A46)
 05-combinatorics/04-hall-marriage-theorem	05D15	05C70 05C15 05C63	matchings in bipartite graphs (05C70); the De Bruijn-Erdős theorem on colourings of infinite graphs (05C15, 05C63)
+05-combinatorics/05-pigeonhole-principle	05D99		
+05-combinatorics/06-sperner-theorem	05D05	06A07	antichains and maximal chains of subsets of a finite set (06A07)
+05-combinatorics/07-kruskal-katona-theorem	05D05	06A07	the colexicographic order (06A07)
+05-combinatorics/08-intersecting-families	05D05	05A20 06D99	correlation inequalities (05A20); the four functions theorem for distributive lattices (06D99)
+05-combinatorics/09-vapnik-chervonenkis-dimension	05D05	68Q32	the Vapnik-Chervonenkis dimension of a class of sets (68Q32)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian

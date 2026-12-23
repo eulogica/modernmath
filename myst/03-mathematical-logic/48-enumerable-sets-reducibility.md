@@ -6,7 +6,7 @@ if it is the domain of a partial recursive function: for its elements a computat
 stops, for other elements it does not ({prf:ref}`def-computable-set`
 and {prf:ref}`def-enumerable-set`). After closure properties of the two classes
 ({prf:ref}`prop-computable-set-closure`, {prf:ref}`prop-merging-partial-functions`
-and {prf:ref}`prop-enumerable-set-closure`), the entry proves that a nonempty set is
+and {prf:ref}`prop-enumerable-set-closure`), the page proves that a nonempty set is
 enumerable if and only if a computable function lists its elements
 ({prf:ref}`thm-enumerable-characterisation`), and that a set is computable if and
 only if the set and its complement are enumerable
@@ -28,7 +28,7 @@ semilattice ({prf:ref}`def-many-one-degree`,
 {prf:ref}`thm-many-one-semilattice`), whose smallest elements are described in
 {prf:ref}`prop-many-one-computable-degrees`.
 
-In this entry $X$, $Y$ and $Z$ are encoded sets with codings
+On this page $X$, $Y$ and $Z$ are encoded sets with codings
 $x\mapsto\ulcorner x\urcorner$ ({prf:ref}`def-primitive-recursive`), for
 instance $\mathbb{N}=\{0,1,2,\dots\}$, $\mathbb{N}^n$ or the set of finite sequences
 of natural numbers. The notions of partial recursive and computable functions between
@@ -706,7 +706,7 @@ parts of {prf:ref}`prop-many-one-preserves` (Propositions 11.3.4 and 11.4.6 of
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/Computability/RE.lean`, `Mathlib/Computability/Halting.lean` (by Mario Carneiro) and
 `Mathlib/Computability/Reduce.lean` (by Minchao Wu and Mario Carneiro). Not in Mathlib are
 {prf:ref}`thm-enumerable-characterisation`, {prf:ref}`cor-enumerable-image` and

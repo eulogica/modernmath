@@ -239,7 +239,7 @@ The word “inducing” is that of Mathlib.
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib. In the folder
+The statements on this page are formalised in Mathlib. In the folder
 `Mathlib/Topology` they are in the files `Defs/Basic.lean`,
 `Defs/Filter.lean`, `Defs/Induced.lean` and `Basic.lean` (by
 Johannes Hölzl, Mario Carneiro and Jeremy Avigad), `Constructions.lean` and

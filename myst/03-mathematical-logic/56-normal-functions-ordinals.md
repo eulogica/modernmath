@@ -10,7 +10,7 @@ $\beta\mapsto\omega^\beta$. Iterating a normal function $\omega$ times leads fro
 ordinal to a fixed point, the fixed points are enumerated by a normal function again,
 and the process can be repeated transfinitely often. This yields large countable
 ordinals such as $\varepsilon_0$, the least solution of $\omega^\varepsilon=\varepsilon$,
-and $\Gamma_0$. This entry sets out the fixed points of normal functions and the
+and $\Gamma_0$. This page sets out the fixed points of normal functions and the
 derivative ({prf:ref}`thm-normal-function-fixed-points`,
 {prf:ref}`def-derivative-normal-function`
 and {prf:ref}`prop-derivative-normal-function`
@@ -1039,7 +1039,7 @@ book {cite:p}`Avigad2023`, one on the lattice of the subsets of a set (Exercise 
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the following files of the
+The statements on this page are formalised in Mathlib, in the following files of the
 directory `Mathlib/SetTheory/Ordinal`: `FixedPoint.lean` (by Violeta
 Hernández Palacios and Mario Carneiro), `Principal.lean`, `Veblen.lean`
 and `Topology.lean` (by Violeta Hernández Palacios),

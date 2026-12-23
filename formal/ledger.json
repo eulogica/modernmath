@@ -1864,6 +1864,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AhlswedeZhang.IsAntichain.le_infSum",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "lemma",
+  "line": 370,
+  "labels": [
+   "cor:lym-deficiency"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AhlswedeZhang.infSum",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "def",
+  "line": 348,
+  "labels": [
+   "thm:ahlswede-zhang"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AhlswedeZhang.infSum_compls_add_supSum",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "lemma",
+  "line": 399,
+  "labels": [
+   "cor:ahlswede-zhang-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AhlswedeZhang.infSum_eq_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "lemma",
+  "line": 430,
+  "labels": [
+   "thm:ahlswede-zhang"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AhlswedeZhang.supSum",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "def",
+  "line": 353,
+  "labels": [
+   "cor:ahlswede-zhang-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "AhlswedeZhang.supSum_of_univ_notMem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "lemma",
+  "line": 407,
+  "labels": [
+   "cor:ahlswede-zhang-dual"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AlgHom.norm_toStrongDual_toNonUnitalAlgHom",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
@@ -14732,6 +14810,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Down.card_compression",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "prop:down-compression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Down.compression",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
+  "kind": "def",
+  "line": 215,
+  "labels": [
+   "def:down-compression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Down.compression_idem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:down-compression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Dynamics.IsDynCoverOf",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
@@ -16820,6 +16937,214 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.Colex.IsInitSeg",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "def",
+  "line": 420,
+  "labels": [
+   "def:initial-segment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Colex.IsInitSeg.shadow",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/KruskalKatona.lean",
+  "kind": "lemma",
+  "line": 106,
+  "labels": [
+   "prop:shadow-initial-segment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Colex.IsInitSeg.total",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "lemma",
+  "line": 428,
+  "labels": [
+   "prop:initial-segments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Colex.forall_lt_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "lemma",
+  "line": 160,
+  "labels": [
+   "prop:colex-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Colex.initSeg",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "def",
+  "line": 443,
+  "labels": [
+   "def:initial-segment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Colex.insert_lt_insert",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "lemma",
+  "line": 247,
+  "labels": [
+   "prop:colex-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Colex.instLE",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "instance",
+  "line": 78,
+  "labels": [
+   "def:colex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Colex.instLinearOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "instance",
+  "line": 267,
+  "labels": [
+   "prop:colex-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Colex.isInitSeg_iff_exists_initSeg",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "lemma",
+  "line": 473,
+  "labels": [
+   "prop:initial-segments"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Colex.shadow_initSeg",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/KruskalKatona.lean",
+  "kind": "lemma",
+  "line": 57,
+  "labels": [
+   "prop:shadow-initial-segment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Colex.toColex_image_lt_toColex_image",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "lemma",
+  "line": 395,
+  "labels": [
+   "prop:colex-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Colex.toColex_le_toColex_of_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "prop:colex-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Colex.toColex_lt_toColex_iff_exists_forall_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "lemma",
+  "line": 286,
+  "labels": [
+   "prop:colex-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Colex.toColex_lt_toColex_iff_max'_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "lemma",
+  "line": 315,
+  "labels": [
+   "def:colex"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Colex.toColex_sdiff_lt_toColex_sdiff'",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "lemma",
+  "line": 225,
+  "labels": [
+   "prop:colex-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.Shatters",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+  "kind": "def",
+  "line": 40,
+  "labels": [
+   "def:shattering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.all_card_le_biUnion_card_iff_existsInjective'",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Hall/Finite.lean",
@@ -16846,6 +17171,397 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.card_biUnion_le_of_intersecting",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Kleitman.lean",
+  "kind": "theorem",
+  "line": 39,
+  "labels": [
+   "thm:union-intersecting-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_le_card_diffs",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
+  "kind": "lemma",
+  "line": 399,
+  "labels": [
+   "cor:marica-schonheim"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_le_card_shatterer",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+  "kind": "lemma",
+  "line": 114,
+  "labels": [
+   "thm:number-shattered-sets",
+   "thm:sauer-shelah"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_memberSubfamily_add_card_nonMemberSubfamily",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
+  "kind": "theorem",
+  "line": 84,
+  "labels": [
+   "prop:down-compression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_shatterer_le_sum_vcDim",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+  "kind": "lemma",
+  "line": 197,
+  "labels": [
+   "thm:sauer-shelah"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_truncatedInf_union_add_card_truncatedInf_sups",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "lemma",
+  "line": 324,
+  "labels": [
+   "prop:truncated-infimum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_truncatedSup_union_add_card_truncatedSup_infs",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "lemma",
+  "line": 310,
+  "labels": [
+   "prop:truncated-infimum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.compl_truncatedSup",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "lemma",
+  "line": 300,
+  "labels": [
+   "prop:truncated-infimum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.dualFamily",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/DualVC.lean",
+  "kind": "def",
+  "line": 59,
+  "labels": [
+   "def:dual-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.erdos_ko_rado",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/KruskalKatona.lean",
+  "kind": "theorem",
+  "line": 346,
+  "labels": [
+   "thm:erdos-ko-rado"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.exists_shatters_of_dualFamily_shatters",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/DualVC.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "thm:dual-vc-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.falling",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
+  "kind": "def",
+  "line": 127,
+  "labels": [
+   "lem:sets-below-antichain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.geomSum_lt_geomSum_iff_toColex_lt_toColex",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "lemma",
+  "line": 507,
+  "labels": [
+   "prop:colex-binary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.isLowerSet_shatterer",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+  "kind": "lemma",
+  "line": 93,
+  "labels": [
+   "prop:shattering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.iterated_kk",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/KruskalKatona.lean",
+  "kind": "theorem",
+  "line": 286,
+  "labels": [
+   "cor:kruskal-katona-iterated"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.kruskal_katona",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/KruskalKatona.lean",
+  "kind": "theorem",
+  "line": 269,
+  "labels": [
+   "thm:kruskal-katona"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.kruskal_katona_lovasz_form",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/KruskalKatona.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "cor:kruskal-katona-lovasz"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.le_card_diffs_mul_card_diffs",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
+  "kind": "lemma",
+  "line": 387,
+  "labels": [
+   "cor:marica-schonheim"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.le_card_falling_div_choose",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "lem:sets-below-antichain"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.le_card_infs_mul_card_sups",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
+  "kind": "lemma",
+  "line": 338,
+  "labels": [
+   "cor:meets-and-joins"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.le_truncatedSup",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "lemma",
+  "line": 140,
+  "labels": [
+   "prop:truncated-infimum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.local_lubell_yamamoto_meshalkin_inequality_div",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "lem:local-lym"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.local_lubell_yamamoto_meshalkin_inequality_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "lem:local-lym"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.lubell_yamamoto_meshalkin_inequality_sum_card_div_choose",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "thm:lym"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.lubell_yamamoto_meshalkin_inequality_sum_inv_choose",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
+  "kind": "theorem",
+  "line": 220,
+  "labels": [
+   "thm:lym"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mem_shadow_iterate_iff_exists_sdiff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:shadow-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mem_upShadow_iterate_iff_exists_sdiff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+  "kind": "lemma",
+  "line": 248,
+  "labels": [
+   "prop:shadow-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.memberSubfamily",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:down-compression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.nonMemberSubfamily",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
+  "kind": "def",
+  "line": 47,
+  "labels": [
+   "def:down-compression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.orderIsoColex",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Colex.lean",
+  "kind": "def",
+  "line": 542,
+  "labels": [
+   "prop:colex-binary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.rado_selection",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Compactness.lean",
@@ -16866,6 +17582,305 @@
   "line": 91,
   "labels": [
    "thm:rado-selection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.shadow",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+  "kind": "def",
+  "line": 61,
+  "labels": [
+   "def:shadow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.shadow_compls",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+  "kind": "lemma",
+  "line": 303,
+  "labels": [
+   "prop:shadow-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.shadow_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "prop:shadow-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.shatterer",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "def:shattering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.shatterer_compress_subset_shatterer",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+  "kind": "lemma",
+  "line": 179,
+  "labels": [
+   "prop:shattering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.shatterer_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+  "kind": "lemma",
+  "line": 96,
+  "labels": [
+   "prop:shattering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.shatterer_idem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "prop:shattering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.shatterer_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "prop:shattering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.shatters_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "prop:shattering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.shatters_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+  "kind": "lemma",
+  "line": 75,
+  "labels": [
+   "prop:shattering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.slice",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Finset/Slice.lean",
+  "kind": "def",
+  "line": 116,
+  "labels": [
+   "def:set-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.truncatedInf",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "def",
+  "line": 200,
+  "labels": [
+   "def:truncated-infimum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.truncatedInf_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "lemma",
+  "line": 210,
+  "labels": [
+   "prop:truncated-infimum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.truncatedInf_of_isAntichain",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "lemma",
+  "line": 232,
+  "labels": [
+   "prop:truncated-infimum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.truncatedSup",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "def",
+  "line": 125,
+  "labels": [
+   "def:truncated-infimum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.truncatedSup_of_isAntichain",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "prop:truncated-infimum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.upShadow",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+  "kind": "def",
+  "line": 186,
+  "labels": [
+   "def:shadow"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.upShadow_compls",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+  "kind": "lemma",
+  "line": 309,
+  "labels": [
+   "prop:shadow-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.upShadow_monotone",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:shadow-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.vcDim",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+  "kind": "def",
+  "line": 186,
+  "labels": [
+   "def:vc-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.vcDim_compress_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+  "kind": "lemma",
+  "line": 193,
+  "labels": [
+   "prop:vc-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.vcDim_dualFamily_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/DualVC.lean",
+  "kind": "theorem",
+  "line": 159,
+  "labels": [
+   "thm:dual-vc-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.vcDim_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+  "kind": "lemma",
+  "line": 188,
+  "labels": [
+   "prop:vc-dimension"
   ],
   "sha256": null,
   "group": 2,
@@ -16905,6 +17920,136 @@
   "line": 176,
   "labels": [
    "cor:hall-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Fintype.card_numbering",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/KatonaCircle.lean",
+  "kind": "lemma",
+  "line": 34,
+  "labels": [
+   "prop:numbering-prefixes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Fintype.exists_card_fiber_le_of_card_le_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 446,
+  "labels": [
+   "thm:pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Fintype.exists_card_fiber_lt_of_card_lt_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 411,
+  "labels": [
+   "thm:pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Fintype.exists_le_card_fiber_of_mul_le_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 429,
+  "labels": [
+   "thm:pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Fintype.exists_le_sum_fiber_of_nsmul_le_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 350,
+  "labels": [
+   "prop:weighted-pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Fintype.exists_lt_card_fiber_of_mul_lt_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 391,
+  "labels": [
+   "thm:pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Fintype.exists_lt_sum_fiber_of_nsmul_lt_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 341,
+  "labels": [
+   "prop:weighted-pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Fintype.exists_ne_map_eq_of_card_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Fintype/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "thm:pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Fintype.exists_sum_fiber_le_of_sum_le_nsmul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 367,
+  "labels": [
+   "prop:weighted-pigeonhole"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Fintype.exists_sum_fiber_lt_of_sum_lt_nsmul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 359,
+  "labels": [
+   "prop:weighted-pigeonhole"
   ],
   "sha256": null,
   "group": 2,
@@ -27696,6 +28841,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsAntichain",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Antichain.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "def:set-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsAntichain.sperner",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
+  "kind": "theorem",
+  "line": 235,
+  "labels": [
+   "thm:sperner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
@@ -31459,6 +32630,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsLowerSet.card_inter_le_finset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean",
+  "kind": "theorem",
+  "line": 108,
+  "labels": [
+   "thm:kleitman-correlation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsLowerSet.le_card_inter_finset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean",
+  "kind": "theorem",
+  "line": 93,
+  "labels": [
+   "thm:kleitman-correlation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsMaxChain",
   "source": "mathlib",
   "file": "Mathlib/Order/Preorder/Chain.lean",
@@ -34538,6 +35735,45 @@
   "line": 749,
   "labels": [
    "prop:equicontinuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUpperSet",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Defs/Unbundled.lean",
+  "kind": "def",
+  "line": 274,
+  "labels": [
+   "def:set-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUpperSet.card_inter_le_finset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "thm:kleitman-correlation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsUpperSet.le_card_inter_finset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean",
+  "kind": "theorem",
+  "line": 115,
+  "labels": [
+   "thm:kleitman-correlation"
   ],
   "sha256": null,
   "group": 2,
@@ -44972,6 +46208,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.exists_lt_modEq_of_infinite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+  "kind": "theorem",
+  "line": 458,
+  "labels": [
+   "cor:pigeonhole-congruence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.hyperfilter_le_atTop",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Ultrafilter/Basic.lean",
@@ -45513,6 +46762,84 @@
   "line": 1131,
   "labels": [
    "ex:locally-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Numbering",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/KatonaCircle.lean",
+  "kind": "abbrev",
+  "line": 32,
+  "labels": [
+   "def:numbering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Numbering.IsPrefix",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/KatonaCircle.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "def:numbering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Numbering.IsPrefix.subset_of_card_le_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/KatonaCircle.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "prop:numbering-prefixes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Numbering.card_prefixed",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/KatonaCircle.lean",
+  "kind": "lemma",
+  "line": 111,
+  "labels": [
+   "prop:numbering-prefixes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Numbering.dens_prefixed",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/KatonaCircle.lean",
+  "kind": "lemma",
+  "line": 115,
+  "labels": [
+   "prop:numbering-prefixes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Numbering.disjoint_prefixed_prefixed",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/KatonaCircle.lean",
+  "kind": "lemma",
+  "line": 119,
+  "labels": [
+   "prop:numbering-prefixes"
   ],
   "sha256": null,
   "group": 2,
@@ -60208,6 +61535,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Set.Intersecting",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Intersecting.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:intersecting-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Intersecting.card_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Intersecting.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:intersecting-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Intersecting.compl_notMem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Intersecting.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:intersecting-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Intersecting.exists_card_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Intersecting.lean",
+  "kind": "theorem",
+  "line": 182,
+  "labels": [
+   "prop:intersecting-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Intersecting.isUpperSet'",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Intersecting.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:intersecting-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Intersecting.is_max_iff_card_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Intersecting.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:intersecting-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Set.PairwiseDisjoint.countable_of_isOpen",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bases.lean",
@@ -60228,6 +61633,58 @@
   "line": 1240,
   "labels": [
    "def:separating-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Sized",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Finset/Slice.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:set-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Sized.shadow_iterate",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+  "kind": "lemma",
+  "line": 158,
+  "labels": [
+   "prop:shadow-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Sized.upShadow",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+  "kind": "lemma",
+  "line": 267,
+  "labels": [
+   "prop:shadow-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Sized.uvCompression",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+  "kind": "lemma",
+  "line": 275,
+  "labels": [
+   "prop:compression-properties"
   ],
   "sha256": null,
   "group": 2,
@@ -69830,6 +71287,149 @@
   "review": "Mathlib"
  },
  {
+  "decl": "UV.IsCompressed",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+  "kind": "def",
+  "line": 131,
+  "labels": [
+   "def:compression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UV.card_compress",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "prop:compression-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UV.card_compression",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+  "kind": "theorem",
+  "line": 191,
+  "labels": [
+   "prop:compression-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UV.card_shadow_compression_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+  "kind": "theorem",
+  "line": 395,
+  "labels": [
+   "lem:shadow-compression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UV.compress",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+  "kind": "def",
+  "line": 82,
+  "labels": [
+   "def:compression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UV.compress_idem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:compression-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UV.compress_injOn",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+  "kind": "theorem",
+  "line": 135,
+  "labels": [
+   "prop:compression-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UV.compress_mem_compression_of_mem_compression",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+  "kind": "theorem",
+  "line": 173,
+  "labels": [
+   "prop:compression-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UV.compression",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+  "kind": "def",
+  "line": 122,
+  "labels": [
+   "def:compression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UV.compression_idem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "prop:compression-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "UV.shadow_compression_subset_compression_shadow",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+  "kind": "theorem",
+  "line": 289,
+  "labels": [
+   "lem:shadow-compression"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Ultrafilter",
   "source": "mathlib",
   "file": "Mathlib/Order/Filter/Ultrafilter/Defs.lean",
@@ -78752,6 +80352,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "fkg",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
+  "kind": "lemma",
+  "line": 370,
+  "labels": [
+   "thm:fkg"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "four_functions_theorem",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
+  "kind": "lemma",
+  "line": 303,
+  "labels": [
+   "thm:four-functions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "frontier",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -79228,6 +80854,19 @@
   "line": 81,
   "labels": [
    "prop:holder-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "holley",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
+  "kind": "lemma",
+  "line": 352,
+  "labels": [
+   "thm:holley"
   ],
   "sha256": null,
   "group": 2,
@@ -88650,6 +90289,19 @@
   "line": 76,
   "labels": [
    "def:e0"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "WeakDual.isCompact_polar_of_mem_nhds",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LocallyConvex/WeakDual/BanachAlaoglu.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "thm:tvs-banach-alaoglu"
   ],
   "sha256": null,
   "group": 2,

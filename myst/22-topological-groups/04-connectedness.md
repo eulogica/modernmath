@@ -7,7 +7,7 @@ Three further subgroups, the arc component, the quasicomponent and the
 intersection of all open subgroups, refine the picture; for locally compact
 groups the identity component, the quasicomponent and the intersection of all
 open subgroups coincide ({prf:ref}`prop-lc-identity-component`).
-In the entries on topological groups in general a space is *totally
+On the pages about topological groups in general a space is *totally
 disconnected* if its connected components are its points, as in
 {prf:ref}`def-totally-disconnected`
 ([](#sec-about-topological-groups)).
