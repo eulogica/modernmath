@@ -21,8 +21,8 @@ This page contains the following statements.
 * {prf:ref}`prop-energy-increment`: increasing the energy.
 * {prf:ref}`thm-szemeredi-regularity`: Szemerédi's regularity lemma.
 
-Graphs are defined in {prf:ref}`def-graph`. All graphs on this page are finite. The parts of a partition are
-nonempty and pairwise disjoint.
+Graphs are defined in {prf:ref}`def-graph`. All graphs on this page are finite. Partitions of a set are defined
+in {prf:ref}`def-set-partition`. Their blocks are called parts on this page.
 
 :::{prf:definition} Edge density
 :label: def-edge-density
