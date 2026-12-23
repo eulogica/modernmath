@@ -1824,6 +1824,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "AddDissociated.randomisation",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Randomisation.lean",
+  "kind": "lemma",
+  "line": 33,
+  "labels": [
+   "lem:dissociated-randomisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "AddMonoidHom.continuous_extension",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/GroupCompletion.lean",
@@ -14048,6 +14061,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "CovBySMul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/CovBySMul.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:covered-by-translates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CovBySMul.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/CovBySMul.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "prop:covered-by-translates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CovBySMul.of_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/CovBySMul.lean",
+  "kind": "lemma",
+  "line": 44,
+  "labels": [
+   "prop:covered-by-translates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CovBySMul.subset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/CovBySMul.lean",
+  "kind": "lemma",
+  "line": 80,
+  "labels": [
+   "prop:covered-by-translates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "CovBySMul.trans",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/CovBySMul.lean",
+  "kind": "lemma",
+  "line": 56,
+  "labels": [
+   "prop:covered-by-translates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "DFA",
   "source": "mathlib",
   "file": "Mathlib/Computability/DFA.lean",
@@ -18598,6 +18676,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.card_choose_two_lt_card_subsetSum_of_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "thm:subset-sums-positive"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_div_mul_le_card_div_mul_card_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+  "kind": "theorem",
+  "line": 210,
+  "labels": [
+   "thm:ruzsa-triangle-inequality-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_inter_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+  "kind": "lemma",
+  "line": 49,
+  "labels": [
+   "prop:representation-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_inv_mul_of_doubling_lt_three_halves",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+  "kind": "lemma",
+  "line": 289,
+  "labels": [
+   "thm:doubling-three-halves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.card_le_card_diffs",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
@@ -18664,6 +18794,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.card_mul_finset_lt_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+  "kind": "theorem",
+  "line": 723,
+  "labels": [
+   "thm:doubling-less-than-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.card_mul_le",
   "source": "mathlib",
   "file": "Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean",
@@ -18684,6 +18827,45 @@
   "line": 197,
   "labels": [
    "thm:sauer-shelah"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_smul_inter_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+  "kind": "lemma",
+  "line": 39,
+  "labels": [
+   "prop:representation-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_sq_le_card_mul_mulEnergy",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+  "kind": "lemma",
+  "line": 140,
+  "labels": [
+   "thm:energy-product-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_succ_choose_two_lt_card_subsetSum_of_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "thm:subset-sums-positive"
   ],
   "sha256": null,
   "group": 2,
@@ -18729,6 +18911,188 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.convolution",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+  "kind": "def",
+  "line": 36,
+  "labels": [
+   "def:representation-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.convolution_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+  "kind": "lemma",
+  "line": 100,
+  "labels": [
+   "prop:representation-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.convolution_le_card_left",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "prop:representation-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.convolution_le_card_right",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+  "kind": "lemma",
+  "line": 95,
+  "labels": [
+   "prop:representation-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.convolution_op_smul_eq_convolution_mul_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+  "kind": "lemma",
+  "line": 118,
+  "labels": [
+   "prop:representation-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.convolution_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "prop:representation-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.convolution_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+  "kind": "lemma",
+  "line": 131,
+  "labels": [
+   "prop:representation-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.divConst",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+  "kind": "def",
+  "line": 46,
+  "labels": [
+   "def:doubling-constant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.divConst_le_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "prop:doubling-constant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.divConst_le_inv_dens",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "prop:doubling-constant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.divConst_le_mulConst_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+  "kind": "lemma",
+  "line": 191,
+  "labels": [
+   "cor:doubling-and-difference"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.doubling_lt_golden_ratio",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+  "kind": "theorem",
+  "line": 378,
+  "labels": [
+   "thm:doubling-golden-ratio"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.doubling_lt_three_halves",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+  "kind": "theorem",
+  "line": 324,
+  "labels": [
+   "thm:doubling-three-halves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.doubling_lt_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+  "kind": "theorem",
+  "line": 790,
+  "labels": [
+   "thm:doubling-less-than-two"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.dualFamily",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SetFamily/DualVC.lean",
@@ -18768,6 +19132,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.exists_subset_mulSpan_card_le_of_forall_mulDissociated",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "thm:maximal-dissociated-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.falling",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
@@ -18788,6 +19165,45 @@
   "line": 507,
   "labels": [
    "prop:colex-binary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.invMulSubgroup",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+  "kind": "def",
+  "line": 155,
+  "labels": [
+   "thm:doubling-three-halves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.invMulSubgroup_eq_inv_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+  "kind": "lemma",
+  "line": 197,
+  "labels": [
+   "thm:doubling-three-halves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.invMulSubgroup_eq_mul_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+  "kind": "lemma",
+  "line": 199,
+  "labels": [
+   "thm:doubling-three-halves"
   ],
   "sha256": null,
   "group": 2,
@@ -18879,6 +19295,33 @@
   "line": 338,
   "labels": [
    "cor:meets-and-joins"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.le_card_mul_mul_mulEnergy",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+  "kind": "lemma",
+  "line": 152,
+  "labels": [
+   "cor:small-doubling-large-energy",
+   "thm:energy-product-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.le_mulEnergy",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "prop:additive-energy"
   ],
   "sha256": null,
   "group": 2,
@@ -19002,6 +19445,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.mulConst",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "def:doubling-constant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mulConst_inv_left",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+  "kind": "lemma",
+  "line": 208,
+  "labels": [
+   "prop:doubling-constant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mulConst_inv_right",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+  "kind": "lemma",
+  "line": 107,
+  "labels": [
+   "prop:doubling-constant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mulConst_le_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+  "kind": "lemma",
+  "line": 132,
+  "labels": [
+   "prop:doubling-constant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mulConst_le_divConst_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+  "kind": "lemma",
+  "line": 222,
+  "labels": [
+   "cor:doubling-and-difference"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mulConst_le_inv_dens",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+  "kind": "lemma",
+  "line": 150,
+  "labels": [
+   "prop:doubling-constant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.mulETransformLeft",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Additive/ETransform.lean",
@@ -19080,6 +19601,123 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.mulEnergy",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "def:additive-energy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mulEnergy_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+  "kind": "lemma",
+  "line": 167,
+  "labels": [
+   "prop:additive-energy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mulEnergy_eq_sum_sq'",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+  "kind": "lemma",
+  "line": 125,
+  "labels": [
+   "prop:additive-energy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mulEnergy_eq_zero_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+  "kind": "lemma",
+  "line": 111,
+  "labels": [
+   "prop:additive-energy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mulEnergy_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+  "kind": "lemma",
+  "line": 78,
+  "labels": [
+   "prop:additive-energy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mulEnergy_univ_left",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+  "kind": "lemma",
+  "line": 178,
+  "labels": [
+   "prop:additive-energy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mulEnergy_univ_right",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Energy.lean",
+  "kind": "lemma",
+  "line": 195,
+  "labels": [
+   "prop:additive-energy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mulSpan",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+  "kind": "def",
+  "line": 109,
+  "labels": [
+   "def:one-span"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.mul_inv_eq_inv_mul_of_doubling_lt_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+  "kind": "lemma",
+  "line": 139,
+  "labels": [
+   "lem:very-small-doubling"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.nonMemberSubfamily",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
@@ -19093,6 +19731,58 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.one_le_divConst",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+  "kind": "lemma",
+  "line": 124,
+  "labels": [
+   "prop:doubling-constant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.one_le_mulConst",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/DoublingConst.lean",
+  "kind": "lemma",
+  "line": 115,
+  "labels": [
+   "prop:doubling-constant"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.op_smul_convolution_eq_convolution_smul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "prop:representation-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.op_smul_stabilizer_of_no_doubling",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+  "kind": "lemma",
+  "line": 81,
+  "labels": [
+   "prop:no-doubling"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.orderIsoColex",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Colex.lean",
@@ -19100,6 +19790,72 @@
   "line": 542,
   "labels": [
    "prop:colex-binary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.pluennecke_petridis_inequality_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+  "kind": "theorem",
+  "line": 122,
+  "labels": [
+   "lem:plunnecke-petridis"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.pluennecke_ruzsa_inequality_pow_div",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+  "kind": "theorem",
+  "line": 268,
+  "labels": [
+   "thm:plunnecke-ruzsa"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.pluennecke_ruzsa_inequality_pow_div_pow_div",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+  "kind": "theorem",
+  "line": 255,
+  "labels": [
+   "thm:plunnecke-ruzsa"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.pluennecke_ruzsa_inequality_pow_div_pow_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+  "kind": "theorem",
+  "line": 236,
+  "labels": [
+   "cor:doubling-and-difference",
+   "thm:plunnecke-ruzsa"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.pluennecke_ruzsa_inequality_pow_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+  "kind": "theorem",
+  "line": 262,
+  "labels": [
+   "thm:plunnecke-ruzsa"
   ],
   "sha256": null,
   "group": 2,
@@ -19126,6 +19882,123 @@
   "line": 91,
   "labels": [
    "thm:rado-selection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.ruzsa_covering_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/RuzsaCovering.lean",
+  "kind": "theorem",
+  "line": 35,
+  "labels": [
+   "lem:ruzsa-covering"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.ruzsa_triangle_inequality_div_div_div",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "thm:ruzsa-triangle-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.ruzsa_triangle_inequality_div_mul_div",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "thm:ruzsa-triangle-inequality-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.ruzsa_triangle_inequality_invMul_invMul_invMul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "thm:ruzsa-triangle-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.ruzsa_triangle_inequality_invMul_mul_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+  "kind": "theorem",
+  "line": 96,
+  "labels": [
+   "thm:ruzsa-triangle-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.ruzsa_triangle_inequality_mulInv_mulInv_mulInv",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "thm:ruzsa-triangle-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.ruzsa_triangle_inequality_mulInv_mul_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+  "kind": "theorem",
+  "line": 90,
+  "labels": [
+   "thm:ruzsa-triangle-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.ruzsa_triangle_inequality_mul_div_div",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "thm:ruzsa-triangle-inequality-sums"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.ruzsa_triangle_inequality_mul_mul_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "thm:ruzsa-triangle-inequality-sums"
   ],
   "sha256": null,
   "group": 2,
@@ -19275,6 +20148,136 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.small_alternating_pow_of_small_tripling",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/SmallTripling.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "thm:small-tripling"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.small_pow_of_small_tripling",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/SmallTripling.lean",
+  "kind": "lemma",
+  "line": 178,
+  "labels": [
+   "thm:small-tripling"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.smul_convolution_eq_convolution_inv_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+  "kind": "lemma",
+  "line": 112,
+  "labels": [
+   "prop:representation-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.smul_inv_mul_eq_inv_mul_opSMul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+  "kind": "lemma",
+  "line": 294,
+  "labels": [
+   "thm:doubling-three-halves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.smul_inv_mul_opSMul_eq_mul_of_doubling_lt_three_halves",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+  "kind": "lemma",
+  "line": 285,
+  "labels": [
+   "thm:doubling-three-halves"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.smul_stabilizer_of_no_doubling",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
+  "kind": "lemma",
+  "line": 76,
+  "labels": [
+   "prop:no-doubling"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.subsetSum",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+  "kind": "def",
+  "line": 37,
+  "labels": [
+   "def:subset-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.subsetSum_erase_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+  "kind": "lemma",
+  "line": 53,
+  "labels": [
+   "prop:subset-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.subsetSum_mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+  "kind": "lemma",
+  "line": 50,
+  "labels": [
+   "prop:subset-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.subset_subsetSum",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "prop:subset-sum"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.truncatedInf",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
@@ -19340,6 +20343,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.univ_convolution",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Convolution.lean",
+  "kind": "lemma",
+  "line": 127,
+  "labels": [
+   "prop:representation-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.upShadow",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
@@ -19373,6 +20389,19 @@
   "line": 198,
   "labels": [
    "prop:shadow-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.vadd_finset_subsetSum_subset_subsetSum_insert",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+  "kind": "lemma",
+  "line": 59,
+  "labels": [
+   "prop:subset-sum"
   ],
   "sha256": null,
   "group": 2,
@@ -19425,6 +20454,19 @@
   "line": 188,
   "labels": [
    "prop:vc-dimension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.zero_mem_subsetSum",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/SubsetSum.lean",
+  "kind": "lemma",
+  "line": 42,
+  "labels": [
+   "prop:subset-sum"
   ],
   "sha256": null,
   "group": 2,
@@ -30626,6 +31668,123 @@
   "line": 235,
   "labels": [
    "thm:sperner"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsApproximateSubgroup",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+  "kind": "structure",
+  "line": 64,
+  "labels": [
+   "def:approximate-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsApproximateSubgroup.card_pow_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "prop:approximate-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsApproximateSubgroup.image",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "prop:approximate-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsApproximateSubgroup.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+  "kind": "lemma",
+  "line": 81,
+  "labels": [
+   "prop:approximate-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsApproximateSubgroup.of_small_tripling",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "thm:small-tripling-approximate"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsApproximateSubgroup.one_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+  "kind": "lemma",
+  "line": 74,
+  "labels": [
+   "prop:approximate-subgroup"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsApproximateSubgroup.pow_inter_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+  "kind": "lemma",
+  "line": 170,
+  "labels": [
+   "thm:approximate-subgroup-intersection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsApproximateSubgroup.pow_inter_pow_covBySMul_sq_inter_sq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+  "kind": "lemma",
+  "line": 142,
+  "labels": [
+   "thm:approximate-subgroup-intersection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsApproximateSubgroup.subgroup",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+  "kind": "lemma",
+  "line": 120,
+  "labels": [
+   "prop:approximate-subgroup"
   ],
   "sha256": null,
   "group": 2,
@@ -48415,6 +49574,45 @@
   "line": 505,
   "labels": [
    "prop:archimedean-infinitesimals"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulDissociated",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+  "kind": "def",
+  "line": 48,
+  "labels": [
+   "def:dissociated-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulDissociated.subset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+  "kind": "lemma",
+  "line": 55,
+  "labels": [
+   "prop:dissociated-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MulEquiv.mulDissociated_preimage",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+  "kind": "lemma",
+  "line": 83,
+  "labels": [
+   "prop:dissociated-set"
   ],
   "sha256": null,
   "group": 2,
@@ -66347,6 +67545,19 @@
   "line": 304,
   "labels": [
    "def:sumset"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.ruzsa_covering_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/RuzsaCovering.lean",
+  "kind": "lemma",
+  "line": 66,
+  "labels": [
+   "lem:ruzsa-covering"
   ],
   "sha256": null,
   "group": 2,
@@ -89694,6 +90905,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "covBySMul_zero",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/CovBySMul.lean",
+  "kind": "lemma",
+  "line": 50,
+  "labels": [
+   "prop:covered-by-translates"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "denseRange_pure",
   "source": "mathlib",
   "file": "Mathlib/Topology/Compactification/StoneCech.lean",
@@ -92883,6 +94107,19 @@
   "line": 159,
   "labels": [
    "prop:sober-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "isApproximateSubgroup_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean",
+  "kind": "lemma",
+  "line": 188,
+  "labels": [
+   "prop:approximate-subgroup"
   ],
   "sha256": null,
   "group": 2,
@@ -96987,6 +98224,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "mulDissociated_empty",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+  "kind": "lemma",
+  "line": 58,
+  "labels": [
+   "prop:dissociated-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mulDissociated_inv",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "prop:dissociated-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "mulDissociated_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+  "kind": "lemma",
+  "line": 62,
+  "labels": [
+   "prop:dissociated-set"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "mulRothNumber",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Additive/AP/Three/Defs.lean",
@@ -97777,6 +99053,19 @@
   "line": 293,
   "labels": [
    "prop:stationary-basics"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "not_mulDissociated_iff_exists_disjoint",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Additive/Dissociation.lean",
+  "kind": "lemma",
+  "line": 73,
+  "labels": [
+   "prop:dissociated-set"
   ],
   "sha256": null,
   "group": 2,
