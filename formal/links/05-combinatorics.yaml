@@ -70,7 +70,7 @@ prop:finite-products:
     note: >-
       FP_drop_subset_FP is the inclusion in the second assertion, and FP.mul is the fourth assertion. The third one
       is the definition in Mathlib. FP.singleton, FP.mul_two, and FP.finsetProd say that single terms,
-      products of two terms in their order and, in a commutative monoid, products over nonempty finite
+      products of two terms in their order, and, in a commutative monoid, products over nonempty finite
       sets of indices are finite products. The products a_F for sets F are not defined for semigroups
       that are not commutative.
     checked: 2026-12-23

@@ -152,7 +152,7 @@ is the projection of the set $\{(x,k):x=2^k\}$, which is Diophantine by
 :label: def-pell-sequences
 
 Let $a\geq2$ be a natural number and $d=a^2-1$. The sequences $x_n=x_n(a)$ and $y_n=y_n(a)$ of
-natural numbers are defined by $x_0=1$, $y_0=0$ and, for $n\in\mathbb{N}$,
+natural numbers are defined by $x_0=1$, $y_0=0$, and, for $n\in\mathbb{N}$,
 
 $$
 x_{n+1}=ax_n+dy_n,\qquad y_{n+1}=x_n+ay_n .
@@ -187,7 +187,7 @@ Let $a\geq2$, $d=a^2-1$, $x_n=x_n(a)$, and $y_n=y_n(a)$, and let $m,n\in\mathbb{
 
 :::{prf:proof}
 Let $\omega=a+\sqrt d$ and $\bar\omega=a-\sqrt d$, so that $\omega\bar\omega=a^2-d=1$,
-$x_n+y_n\sqrt d=\omega^n$ and, in the same way, $x_n-y_n\sqrt d=\bar\omega^n$.
+$x_n+y_n\sqrt d=\omega^n$, and, in the same way, $x_n-y_n\sqrt d=\bar\omega^n$.
 
 (1) The product of $\omega^n$ and $\bar\omega^n$ is $1$. A common divisor of $x_n$ and $y_n$
 divides $1$.

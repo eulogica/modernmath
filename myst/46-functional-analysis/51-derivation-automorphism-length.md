@@ -1668,7 +1668,7 @@ L\left( X\right) \right)$.
 ### Banach–Lie groups
 
 Recall that a *Banach manifold* is a Hausdorff topological space $X$ together
-with a Banach space $Z$, an open cover $\mathcal{U}$ of $X$ and, for $U\in
+with a Banach space $Z$, an open cover $\mathcal{U}$ of $X$, and, for $U\in
 \mathcal{U}$, a homeomorphism $\varphi _{U}$ (*chart*) between $U$ and
 an open subset $\varphi _{U}[U]$ of $Z$ such that, for $U,V\in \mathcal{U}$,
 the “change of coordinates” function

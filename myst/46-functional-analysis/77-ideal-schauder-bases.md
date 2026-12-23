@@ -12,7 +12,7 @@ which is the smallest ideal along which an ideal Schauder basis is a basis
 ({prf:ref}`lem-continuous-coordinates`). With continuous coordinates the critical ideal is
 $\boldsymbol{\Sigma}^0_4$, and the critical ideal of an ideal Schauder basis is analytic only
 when the coordinates are continuous (Corollaries {prf:ref}`cor-critical-ideal-sigma-four` and
-{prf:ref}`cor-analytic-critical-borel`); in reflexive spaces, in suitable dual spaces and, for
+{prf:ref}`cor-analytic-critical-borel`); in reflexive spaces, in suitable dual spaces, and, for
 the bases assembled from bases of the summands, in $\ell^p$-sums of finite-dimensional spaces it
 is $\boldsymbol{\Sigma}^0_2$ ({prf:ref}`thm-reflexive-critical-fsigma` and
 {prf:ref}`cor-sum-compact`). Every member of the critical ideal is covered, up to a finite set,

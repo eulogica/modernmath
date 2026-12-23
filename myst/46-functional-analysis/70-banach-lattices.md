@@ -1591,7 +1591,7 @@ the cases listed at the beginning of [](#sec-positive-contractions) (Theorems 5.
 5.5 of {cite}`Gluck2016`), where for KB-spaces and for adjoints a condition weaker than power
 boundedness suffices. A preprint of Glück of 2021 contains {prf:ref}`thm-fixed-space-lattice`,
 the fixed vector $f\geq|x|$ (Theorem 3.1 and Remark 3.2(e) of {cite}`Gluck2021`), the inequality
-for positive contractions and roots of unity $\lambda$ (Corollary 3.3 of {cite}`Gluck2021`) and,
+for positive contractions and roots of unity $\lambda$ (Corollary 3.3 of {cite}`Gluck2021`), and,
 for semigroups of positive contractions, the statement that all $ik\beta$ are eigenvalues with
 $i\beta$, with the suggestion that the dimensions can be compared as well (Corollary 3.5 of
 {cite}`Gluck2021`). It asks whether the inequality holds for all $\lambda\in\mathbb{T}$ (Open

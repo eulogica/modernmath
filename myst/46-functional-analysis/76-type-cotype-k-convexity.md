@@ -1135,7 +1135,7 @@ $|\widehat h(P)|\geq2^{-m^2}\gamma$.
 *Walsh factors.* Choose binary $m\times k$ matrices $I'$ and $J'$ with $I'^tPJ'$ the
 identity, for instance from an invertible $k\times k$ submatrix of $P$. For
 $\zeta=(\zeta_1,\dots,\zeta_k)$ and $\eta=(\eta_1,\dots,\eta_k)$ in $V_{n'}^k=V_{kn'}$ let
-$u_i'=\sum_lI'_{il}\zeta_l$, $v_j'=\sum_lJ'_{jl}\eta_l$, $U_i=(u'_i,e_i,0)$ and, for binary
+$u_i'=\sum_lI'_{il}\zeta_l$, $v_j'=\sum_lJ'_{jl}\eta_l$, $U_i=(u'_i,e_i,0)$, and, for binary
 $m\times m$ matrices $D$, $V(D)_j=(v_j',D_{:,j},e_j)$; these are frames with sign matrix
 $((-1)^{u_i'\cdot v_j'+D_{ij}})$. Translating the uniform variable $D$ by $(u_i'\cdot v_j')$,
 

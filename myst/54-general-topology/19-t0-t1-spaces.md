@@ -536,7 +536,7 @@ spaces by closures of points and the statement that the separation quotient of e
 $T_0$ space with the same lattice of open sets.
 
 The text follows Section 13 of Willard's book {cite:p}`Willard1970`, the exercises of Chapter I
-of Bourbaki {cite:p}`Bourbaki1989` and, for further properties of $T_0$ and $T_1$ spaces, the
+of Bourbaki {cite:p}`Bourbaki1989`, and, for further properties of $T_0$ and $T_1$ spaces, the
 books of Kelley {cite:p}`Kelley1975` and Engelking {cite:p}`Engelking1989`. The language of
 specialisations and generalisations comes from algebraic geometry, and is used here as in the
 Stacks Project (Tag 0060 of {cite}`StacksProject`).
