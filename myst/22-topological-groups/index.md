@@ -40,7 +40,8 @@ idempotents of compact semigroups and the
 [cohomological length of groupoids](#sec-cohomological-length-groupoids), and the equivalence of
 [exactness and amenability at infinity](#sec-exactness-amenability-groupoids) for étale
 groupoids. *22Bxx Locally compact abelian groups (LCA groups)* treats
-[Pontryagin duality](#sec-pontryagin-duality), and shows that
+[the group of real numbers modulo a period](#sec-circle-group), which is isomorphic to the circle group, with its dense
+subgroups, and [Pontryagin duality](#sec-pontryagin-duality), and shows that
 [the Hausdorff, the locally compact, and the Polish abelian groups](#sec-categories-abelian-groups)
 form quasi-abelian categories that are not abelian, with many thick subcategories, Pontryagin
 duality as an equivalence, and the known projective and injective objects. *22Dxx Locally compact

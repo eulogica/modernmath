@@ -224,6 +224,10 @@ categories that are not abelian; and topological groupoids and their
 continuous cohomology, with the cohomological length of groupoids, which
 compares real, bounded real, and circle coefficients.
 
+[Real functions](#sec-about-real-functions) treats the topology of the real line, with its subgroups and the
+closed subfields of the complex numbers, and the extended real numbers. Its introduction also lists the folders and files
+of Mathlib on the subjects of the area.
+
 [Functions of a complex variable](#sec-about-complex-variable) treats the
 classification of Riemann surfaces up to conformal equivalence: by a theorem of
 Hjorth and Kechris it is Borel bireducible with the universal countable Borel
@@ -297,14 +301,13 @@ The pages on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
 
-Thirty other areas of MSC2020 open with an introduction that lists the folders
+Twenty-nine other areas of MSC2020 open with an introduction that lists the folders
 and files of Mathlib on their subjects, by sub-area and subject:
 [Commutative
 algebra](#sec-about-commutative-algebra), [Algebraic
 geometry](#sec-about-algebraic-geometry), [Linear and multilinear algebra; matrix
 theory](#sec-about-linear-algebra), [Nonassociative rings and
-algebras](#sec-about-nonassociative-rings), [Real
-functions](#sec-about-real-functions), [Measure and
+algebras](#sec-about-nonassociative-rings), [Measure and
 integration](#sec-about-measure-and-integration), [Potential
 theory](#sec-about-potential-theory), [Several complex variables and analytic
 spaces](#sec-about-several-complex-variables), [Special

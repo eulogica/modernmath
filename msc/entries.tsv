@@ -198,6 +198,7 @@ stem	primary	secondary	note
 22-topological-groups/14-topological-groupoids	22A22	20L05 37B05	
 22-topological-groups/15-cohomological-length-groupoids	22A22	03E15 18G99 46L40 46L57 54H05	
 22-topological-groups/16-exactness-amenability-groupoids	22A22	46L55 46L06 43A07	
+22-topological-groups/31-circle-group	22B05	22C05 37B05 54F65	compact groups (22C05); minimal rotations (37B05); the circle as a topological space (54F65)
 22-topological-groups/17-pontryagin-duality	22B05	43A40 22D35	
 22-topological-groups/18-categories-abelian-groups	22B05	18E05 22D35	
 22-topological-groups/19-locally-compact-groups	22D05	28C10	
@@ -209,6 +210,8 @@ stem	primary	secondary	note
 22-topological-groups/25-groups-of-units	22A05	16W80 54H13	
 22-topological-groups/26-properly-discontinuous-actions	22F05	22E40 54H15 57S30	
 22-topological-groups/27-ultrafilter-semigroups	22A15	54D80 05D10	idempotents in compact right topological semigroups; the ultrafilters on a semigroup (54D80), used for Hindman's theorem (05D10)
+26-real-functions/01-topology-of-the-line	26A03	54F65 54D35 12J99 22B05	subspaces of the line (54F65); the one-point compactification of the rational numbers (54D35); closed subfields of the complex numbers (12J99); subgroups of the line (22B05)
+26-real-functions/02-extended-real-numbers	26A03	40A05 54F05 54E35	limits superior of sequences (40A05); order topologies (54F05); extended pseudometrics (54E35)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/02-flows	37B05	54H15	
