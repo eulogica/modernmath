@@ -5565,6 +5565,22 @@
    "start": 128,
    "kind": "theorem"
   },
+  "ContinuousAt.comp_lowerSemicontinuousAt": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 382,
+   "end": 385,
+   "start": 382,
+   "kind": "theorem"
+  },
+  "ContinuousAt.comp_lowerSemicontinuousAt_antitone": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 400,
+   "end": 403,
+   "start": 400,
+   "kind": "theorem"
+  },
   "ContinuousAt.continuousWithinAt": {
    "file": "Mathlib/Topology/ContinuousOn.lean",
    "module": "Mathlib.Topology.ContinuousOn",
@@ -15745,6 +15761,46 @@
    "start": 79,
    "kind": "class"
   },
+  "HasOpenCGraph": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 1053,
+   "end": 1053,
+   "start": 1051,
+   "kind": "abbrev"
+  },
+  "HasOpenCGraph.hasOpenLowerSections": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 1086,
+   "end": 1092,
+   "start": 1086,
+   "kind": "theorem"
+  },
+  "HasOpenLowerSections": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 974,
+   "end": 975,
+   "start": 971,
+   "kind": "abbrev"
+  },
+  "HasOpenLowerSections.exists_continuous_selection": {
+   "file": "Mathlib/Topology/Semicontinuity/Michael.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Michael",
+   "line": 67,
+   "end": 75,
+   "start": 64,
+   "kind": "lemma"
+  },
+  "HasOpenLowerSections.lowerHemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 1082,
+   "end": 1084,
+   "start": 1082,
+   "kind": "theorem"
+  },
   "HasSeparatingCover": {
    "file": "Mathlib/Topology/Separation/SeparatedNhds.lean",
    "module": "Mathlib.Topology.Separation.SeparatedNhds",
@@ -17656,6 +17712,14 @@
    "line": 151,
    "end": 152,
    "start": 150,
+   "kind": "theorem"
+  },
+  "IsClosed.upperSemicontinuous_indicator": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 773,
+   "end": 775,
+   "start": 773,
    "kind": "theorem"
   },
   "IsClosed.weaklyLocallyCompactSpace": {
@@ -19971,6 +20035,14 @@
    "line": 187,
    "end": 188,
    "start": 187,
+   "kind": "theorem"
+  },
+  "IsOpen.lowerSemicontinuous_indicator": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 125,
+   "end": 132,
+   "start": 125,
    "kind": "theorem"
   },
   "IsOpen.mono": {
@@ -24373,6 +24445,70 @@
    "start": 75,
    "kind": "theorem"
   },
+  "LowerHemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 633,
+   "end": 634,
+   "start": 631,
+   "kind": "abbrev"
+  },
+  "LowerHemicontinuous.exists_continuous_selection": {
+   "file": "Mathlib/Topology/Semicontinuity/Michael.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Michael",
+   "line": 108,
+   "end": 162,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "LowerHemicontinuous.hasOpenCGraph_of_add_hasOpenCGraph": {
+   "file": "Mathlib/Topology/Semicontinuity/Michael.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Michael",
+   "line": 39,
+   "end": 54,
+   "start": 39,
+   "kind": "lemma"
+  },
+  "LowerHemicontinuous.inter_hasOpenCGraph": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 488,
+   "end": 499,
+   "start": 486,
+   "kind": "lemma"
+  },
+  "LowerHemicontinuousAt": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 628,
+   "end": 629,
+   "start": 626,
+   "kind": "abbrev"
+  },
+  "LowerHemicontinuousAt.comp": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 812,
+   "end": 815,
+   "start": 812,
+   "kind": "theorem"
+  },
+  "LowerHemicontinuousAt.exists_seq_tendsto": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 424,
+   "end": 445,
+   "start": 418,
+   "kind": "lemma"
+  },
+  "LowerHemicontinuousAt.of_sequences": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 405,
+   "end": 416,
+   "start": 401,
+   "kind": "lemma"
+  },
   "LowerSemicontinuous": {
    "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
    "module": "Mathlib.Topology.Semicontinuity.Defs",
@@ -24387,6 +24523,70 @@
    "line": 237,
    "end": 239,
    "start": 237,
+   "kind": "theorem"
+  },
+  "LowerSemicontinuousAt": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 286,
+   "end": 287,
+   "start": 283,
+   "kind": "abbrev"
+  },
+  "LowerSemicontinuousAt.add": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 526,
+   "end": 528,
+   "start": 523,
+   "kind": "theorem"
+  },
+  "LowerSemicontinuousAt.comp": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 431,
+   "end": 434,
+   "start": 431,
+   "kind": "theorem"
+  },
+  "LowerSemicontinuousAt.inf": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 612,
+   "end": 616,
+   "start": 612,
+   "kind": "theorem"
+  },
+  "LowerSemicontinuousAt.sup": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 589,
+   "end": 593,
+   "start": 589,
+   "kind": "theorem"
+  },
+  "LowerSemicontinuousOn": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 280,
+   "end": 281,
+   "start": 277,
+   "kind": "abbrev"
+  },
+  "LowerSemicontinuousOn.exists_isMinOn": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 77,
+   "end": 103,
+   "start": 76,
+   "kind": "theorem"
+  },
+  "LowerSemicontinuousOn.isCompact_inter_preimage_Iic": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 308,
+   "end": 313,
+   "start": 307,
    "kind": "theorem"
   },
   "ManyOneDegree": {
@@ -39920,6 +40120,14 @@
    "start": 124,
    "kind": "theorem"
   },
+  "TendstoUniformly.lowerHemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 580,
+   "end": 583,
+   "start": 578,
+   "kind": "theorem"
+  },
   "TendstoUniformly.tendsto_of_eventually_tendsto": {
    "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
    "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
@@ -39934,6 +40142,14 @@
    "line": 222,
    "end": 226,
    "start": 221,
+   "kind": "theorem"
+  },
+  "TendstoUniformly.upperHemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 588,
+   "end": 593,
+   "start": 585,
    "kind": "theorem"
   },
   "TendstoUniformlyOn": {
@@ -45064,6 +45280,102 @@
    "start": 127,
    "kind": "instance"
   },
+  "UpperHemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 658,
+   "end": 659,
+   "start": 655,
+   "kind": "abbrev"
+  },
+  "UpperHemicontinuous.isClosed_domain": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 348,
+   "end": 353,
+   "start": 344,
+   "kind": "lemma"
+  },
+  "UpperHemicontinuousAt": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 652,
+   "end": 653,
+   "start": 650,
+   "kind": "abbrev"
+  },
+  "UpperHemicontinuousAt.comp": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 942,
+   "end": 945,
+   "start": 942,
+   "kind": "theorem"
+  },
+  "UpperHemicontinuousAt.inter": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 291,
+   "end": 294,
+   "start": 289,
+   "kind": "lemma"
+  },
+  "UpperHemicontinuousAt.isInducing_comp": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 328,
+   "end": 332,
+   "start": 326,
+   "kind": "lemma"
+  },
+  "UpperHemicontinuousAt.mem_of_tendsto": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 385,
+   "end": 399,
+   "start": 379,
+   "kind": "lemma"
+  },
+  "UpperHemicontinuousAt.of_sequences": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 364,
+   "end": 377,
+   "start": 357,
+   "kind": "lemma"
+  },
+  "UpperHemicontinuousAt.union": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 260,
+   "end": 264,
+   "start": 259,
+   "kind": "lemma"
+  },
+  "UpperSemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 316,
+   "end": 317,
+   "start": 313,
+   "kind": "abbrev"
+  },
+  "UpperSemicontinuousAt": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 310,
+   "end": 311,
+   "start": 307,
+   "kind": "abbrev"
+  },
+  "UpperSemicontinuousOn": {
+   "file": "Mathlib/Topology/Semicontinuity/Defs.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Defs",
+   "line": 304,
+   "end": 305,
+   "start": 301,
+   "kind": "abbrev"
+  },
   "WeakBilin": {
    "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean",
    "module": "Mathlib.Topology.Algebra.Module.Spaces.WeakBilin",
@@ -47754,6 +48066,14 @@
    "start": 174,
    "kind": "theorem"
   },
+  "continuousAt_iff_lower_upperSemicontinuousAt": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 1280,
+   "end": 1283,
+   "start": 1280,
+   "kind": "theorem"
+  },
   "continuousAt_iff_ultrafilter": {
    "file": "Mathlib/Topology/Ultrafilter.lean",
    "module": "Mathlib.Topology.Ultrafilter",
@@ -48048,6 +48368,14 @@
    "line": 768,
    "end": 770,
    "start": 768,
+   "kind": "theorem"
+  },
+  "continuous_iff_lower_upperSemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 1291,
+   "end": 1294,
+   "start": 1291,
    "kind": "theorem"
   },
   "continuous_iff_seqContinuous": {
@@ -48957,12 +49285,28 @@
     "Q1816967"
    ]
   },
+  "exists_countable_lowerSemicontinuous_isLUB": {
+   "file": "Mathlib/Topology/Semicontinuity/Lindelof.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Lindelof",
+   "line": 95,
+   "end": 98,
+   "start": 87,
+   "kind": "theorem"
+  },
   "exists_countable_union_perfect_of_isClosed": {
    "file": "Mathlib/Topology/Perfect.lean",
    "module": "Mathlib.Topology.Perfect",
    "line": 224,
    "end": 256,
    "start": 222,
+   "kind": "theorem"
+  },
+  "exists_countable_upperSemicontinuous_isGLB": {
+   "file": "Mathlib/Topology/Semicontinuity/Lindelof.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Lindelof",
+   "line": 58,
+   "end": 85,
+   "start": 50,
    "kind": "theorem"
   },
   "exists_disjoint_smul_of_isCompact": {
@@ -50249,6 +50593,14 @@
    "start": 599,
    "kind": "theorem"
   },
+  "isClosedMap_iff_upperHemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 117,
+   "end": 120,
+   "start": 117,
+   "kind": "lemma"
+  },
   "isClosedMap_snd_of_compactSpace": {
    "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
    "module": "Mathlib.Topology.Maps.Proper.Basic",
@@ -51176,6 +51528,14 @@
    "start": 514,
    "kind": "theorem"
   },
+  "isOpenMap_iff_lowerHemicontinuous": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 146,
+   "end": 149,
+   "start": 146,
+   "kind": "lemma"
+  },
   "isOpenMap_iff_nhds_le": {
    "file": "Mathlib/Topology/Maps/Basic.lean",
    "module": "Mathlib.Topology.Maps.Basic",
@@ -52046,12 +52406,84 @@
    "start": 206,
    "kind": "lemma"
   },
+  "lowerHemicontinuousAt_singleton_iff": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 222,
+   "end": 223,
+   "start": 221,
+   "kind": "lemma"
+  },
+  "lowerHemicontinuous_iff_isClosed_preimage_Iic": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 139,
+   "end": 144,
+   "start": 136,
+   "kind": "lemma"
+  },
+  "lowerHemicontinuous_iff_isOpen_inter_nonempty": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 122,
+   "end": 125,
+   "start": 122,
+   "kind": "lemma"
+  },
+  "lowerSemicontinuousAt_ciSup": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 654,
+   "end": 659,
+   "start": 654,
+   "kind": "theorem"
+  },
+  "lowerSemicontinuousAt_iSup": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 661,
+   "end": 663,
+   "start": 661,
+   "kind": "theorem"
+  },
+  "lowerSemicontinuousAt_iff_le_liminf": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 282,
+   "end": 285,
+   "start": 282,
+   "kind": "theorem"
+  },
+  "lowerSemicontinuousAt_tsum": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 713,
+   "end": 716,
+   "start": 713,
+   "kind": "theorem"
+  },
+  "lowerSemicontinuous_iff_isClosed_epigraph": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 353,
+   "end": 355,
+   "start": 353,
+   "kind": "theorem"
+  },
   "lowerSemicontinuous_iff_isClosed_preimage": {
    "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
    "module": "Mathlib.Topology.Semicontinuity.Basic",
    "line": 232,
    "end": 235,
    "start": 232,
+   "kind": "theorem"
+  },
+  "lowerSemicontinuous_iff_isOpen_preimage": {
+   "file": "Mathlib/Topology/Semicontinuity/Basic.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Basic",
+   "line": 175,
+   "end": 178,
+   "start": 175,
    "kind": "theorem"
   },
   "lp": {
@@ -54873,6 +55305,38 @@
    "line": 143,
    "end": 144,
    "start": 142,
+   "kind": "lemma"
+  },
+  "upperHemicontinuousAt_iff_forall_isOpen": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 53,
+   "end": 56,
+   "start": 53,
+   "kind": "lemma"
+  },
+  "upperHemicontinuousAt_singleton_iff": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 182,
+   "end": 184,
+   "start": 181,
+   "kind": "lemma"
+  },
+  "upperHemicontinuous_iff_isClosed_compl_preimage_Iic_compl": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 110,
+   "end": 115,
+   "start": 107,
+   "kind": "lemma"
+  },
+  "upperHemicontinuous_iff_isOpen_preimage_Iic": {
+   "file": "Mathlib/Topology/Semicontinuity/Hemicontinuity.lean",
+   "module": "Mathlib.Topology.Semicontinuity.Hemicontinuity",
+   "line": 99,
+   "end": 105,
+   "start": 96,
    "kind": "lemma"
   },
   "wellFounded_iff_isEmpty_descending_chain": {

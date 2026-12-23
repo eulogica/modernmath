@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 6799 | 93 | 0 | 6892 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 6857 | 93 | 0 | 6950 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -803,6 +803,8 @@ group.
 | `Continuous.uniformContinuous_of_tendsto_cocompact` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 76 | `prop:uniform-continuity-compact` | Mathlib |  |
 | `ContinuousAt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 182 | `def:continuous-map` | Mathlib |  |
 | `ContinuousAt.comp` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 128 | `prop:continuous-composition` | Mathlib |  |
+| `ContinuousAt.comp_lowerSemicontinuousAt` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 382 | `prop:semicontinuous-composition` | Mathlib |  |
+| `ContinuousAt.comp_lowerSemicontinuousAt_antitone` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 400 | `prop:semicontinuous-composition` | Mathlib |  |
 | `ContinuousAt.continuousWithinAt` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 337 | `prop:relative-continuity` | Mathlib |  |
 | `ContinuousAt.eventuallyEq_nhds_iff_eventuallyEq_nhdsNE` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 665 | `prop:coincidence-set` | Mathlib |  |
 | `ContinuousAt.ne_iff_eventually_ne` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 645 | `prop:coincidence-set` | Mathlib |  |
@@ -2061,6 +2063,11 @@ group.
 | `HasCompactMulSupport.uniformContinuous_of_continuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/HeineCantor.lean`, line 93 | `prop:uniform-continuity-compact` | Mathlib |  |
 | `HasCompactSupport.eq_zero_or_locallyCompactSpace_of_group` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 510 | `prop:one-compact-neighbourhood` | Mathlib |  |
 | `HasCountableSeparatingOn` | Mathlib | class | `Mathlib/Order/Filter/CountableSeparatingOn.lean`, line 87 | `def:countably-generated` | Mathlib |  |
+| `HasOpenCGraph` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 1053 | `def:set-valued-map` | Mathlib |  |
+| `HasOpenCGraph.hasOpenLowerSections` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 1086 | `prop:open-lower-sections` | Mathlib |  |
+| `HasOpenLowerSections` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 974 | `def:set-valued-map` | Mathlib |  |
+| `HasOpenLowerSections.exists_continuous_selection` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Michael.lean`, line 67 | `thm:selection-open-lower-sections` | Mathlib |  |
+| `HasOpenLowerSections.lowerHemicontinuous` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 1082 | `prop:open-lower-sections` | Mathlib |  |
 | `HasSeparatingCover` | Mathlib | def | `Mathlib/Topology/Separation/SeparatedNhds.lean`, line 57 | `lem:separating-sequences` | Mathlib |  |
 | `HereditarilyLindelof.to_Lindelof` | Mathlib | instance | `Mathlib/Topology/Compactness/Lindelof.lean`, line 715 | `prop:hereditarily-lindelof` | Mathlib |  |
 | `HereditarilyLindelofSpace` | Mathlib | class | `Mathlib/Topology/Compactness/Lindelof.lean`, line 705 | `def:lindelof` | Mathlib |  |
@@ -2296,6 +2303,7 @@ group.
 | `IsClosed.two_pow_mk_le_two_pow_mk_dense` | Mathlib | theorem | `Mathlib/Topology/Separation/NotNormal.lean`, line 33 | `thm:jones-lemma` | Mathlib |  |
 | `IsClosed.two_pow_mk_lt_continuum` | Mathlib | theorem | `Mathlib/Topology/Separation/NotNormal.lean`, line 61 | `thm:jones-lemma` | Mathlib |  |
 | `IsClosed.union` | Mathlib | theorem | `Mathlib/Topology/Basic.lean`, line 151 | `prop:open-closed-sets` | Mathlib |  |
+| `IsClosed.upperSemicontinuous_indicator` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 773 | `prop:semicontinuous-indicator` | Mathlib |  |
 | `IsClosed.weaklyLocallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 49 | `prop:locally-compact-constructions` | Mathlib |  |
 | `IsClosedMap` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 171 | `def:open-closed-map` | Mathlib |  |
 | `IsClosedMap.closure_image_eq_of_continuous` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 679 | `prop:open-map-criteria` | Mathlib |  |
@@ -2581,6 +2589,7 @@ group.
 | `IsOpen.locallyCompactSpace` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 239 | `prop:locally-compact-constructions` | Mathlib |  |
 | `IsOpen.locallyConnectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 149 | `prop:locally-connected-permanence` | Mathlib |  |
 | `IsOpen.locallyPathConnectedSpace` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 187 | `prop:locally-path-connected-permanence` | Mathlib |  |
+| `IsOpen.lowerSemicontinuous_indicator` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 125 | `prop:semicontinuous-indicator` | Mathlib |  |
 | `IsOpen.mono` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 229 | `prop:finer-topology` | Mathlib |  |
 | `IsOpen.mul_left` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 98 | `prop:translations` | Mathlib |  |
 | `IsOpen.mul_right` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Pointwise.lean`, line 124 | `prop:translations` | Mathlib |  |
@@ -3126,8 +3135,24 @@ group.
 | `LocallyPathConnectedSpace` | Mathlib | class | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 64 | `def:locally-path-connected-space` | Mathlib |  |
 | `LocallyPathConnectedSpace.coinduced` | Mathlib | lemma | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 235 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `LocallyPathConnectedSpace.of_bases` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 75 | `prop:locally-path-connected-criteria` | Mathlib |  |
-| `LowerSemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 292 | `def:barrelled-space` | Mathlib |  |
+| `LowerHemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 633 | `def:hemicontinuous` | Mathlib |  |
+| `LowerHemicontinuous.exists_continuous_selection` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Michael.lean`, line 108 | `thm:michael-selection` | Mathlib |  |
+| `LowerHemicontinuous.hasOpenCGraph_of_add_hasOpenCGraph` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Michael.lean`, line 39 | `prop:open-lower-sections` | Mathlib |  |
+| `LowerHemicontinuous.inter_hasOpenCGraph` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 488 | `prop:open-lower-sections` | Mathlib |  |
+| `LowerHemicontinuousAt` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 628 | `def:hemicontinuous` | Mathlib |  |
+| `LowerHemicontinuousAt.comp` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 812 | `prop:hemicontinuous-operations` | Mathlib |  |
+| `LowerHemicontinuousAt.exists_seq_tendsto` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 424 | `prop:hemicontinuity-limits` | Mathlib |  |
+| `LowerHemicontinuousAt.of_sequences` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 405 | `prop:hemicontinuity-limits` | Mathlib |  |
+| `LowerSemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 292 | `def:barrelled-space`, `def:semicontinuous` | Mathlib |  |
 | `LowerSemicontinuous.isClosed_preimage` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 237 | `prop:barrels` | Mathlib |  |
+| `LowerSemicontinuousAt` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 286 | `def:semicontinuous` | Mathlib |  |
+| `LowerSemicontinuousAt.add` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 526 | `prop:semicontinuous-operations` | Mathlib |  |
+| `LowerSemicontinuousAt.comp` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 431 | `prop:semicontinuous-composition` | Mathlib |  |
+| `LowerSemicontinuousAt.inf` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 612 | `prop:semicontinuous-operations` | Mathlib |  |
+| `LowerSemicontinuousAt.sup` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 589 | `prop:semicontinuous-operations` | Mathlib |  |
+| `LowerSemicontinuousOn` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 280 | `def:semicontinuous` | Mathlib |  |
+| `LowerSemicontinuousOn.exists_isMinOn` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 77 | `thm:semicontinuous-minimum` | Mathlib |  |
+| `LowerSemicontinuousOn.isCompact_inter_preimage_Iic` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 308 | `thm:semicontinuous-minimum` | Mathlib |  |
 | `ManyOneDegree` | Mathlib | def | `Mathlib/Computability/Reduce.lean`, line 306 | `def:many-one-degree` | Mathlib |  |
 | `ManyOneDegree.add_le` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 415 | `thm:many-one-semilattice` | Mathlib |  |
 | `ManyOneDegree.add_of` | Mathlib | theorem | `Mathlib/Computability/Reduce.lean`, line 405 | `def:many-one-join`, `thm:many-one-semilattice` | Mathlib |  |
@@ -5053,8 +5078,10 @@ group.
 | `TendstoLocallyUniformlyOn.tendsto_at` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/LocallyUniformConvergence.lean`, line 297 | `prop:uniform-convergence` | Mathlib |  |
 | `TendstoUniformly` | Mathlib | def | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 116 | `def:uniform-convergence` | Mathlib |  |
 | `TendstoUniformly.continuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformApproximation.lean`, line 125 | `lem:continuous-real-functions`, `thm:uniform-limits` | Mathlib |  |
+| `TendstoUniformly.lowerHemicontinuous` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 580 | `prop:set-valued-uniform-limits` | Mathlib |  |
 | `TendstoUniformly.tendsto_of_eventually_tendsto` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 626 | `thm:uniform-limits` | Mathlib |  |
 | `TendstoUniformly.uniformContinuous` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformApproximation.lean`, line 222 | `thm:uniform-limits` | Mathlib |  |
+| `TendstoUniformly.upperHemicontinuous` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 588 | `prop:set-valued-uniform-limits` | Mathlib |  |
 | `TendstoUniformlyOn` | Mathlib | def | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 90 | `def:uniform-convergence` | Mathlib |  |
 | `TendstoUniformlyOn.comp` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 233 | `prop:uniform-convergence` | Mathlib |  |
 | `TendstoUniformlyOn.mono` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 172 | `prop:uniform-convergence` | Mathlib |  |
@@ -5694,6 +5721,18 @@ group.
 | `Units.topology_eq_inf` | Mathlib | lemma | `Mathlib/Topology/Algebra/Constructions.lean`, line 121 | `prop:unit-topology-maps` | Mathlib |  |
 | `UpperHalfPlane.instContinuousSMulSL2R` | Mathlib | instance | `Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean`, line 45 | `prop:discrete-subgroups-half-plane` | Mathlib |  |
 | `UpperHalfPlane.instProperlyDiscontinuousSL2RSubgroup` | Mathlib | instance | `Mathlib/Analysis/Complex/UpperHalfPlane/ProperAction.lean`, line 128 | `prop:discrete-subgroups-half-plane` | Mathlib |  |
+| `UpperHemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 658 | `def:hemicontinuous` | Mathlib |  |
+| `UpperHemicontinuous.isClosed_domain` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 348 | `prop:hemicontinuous-operations` | Mathlib |  |
+| `UpperHemicontinuousAt` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 652 | `def:hemicontinuous` | Mathlib |  |
+| `UpperHemicontinuousAt.comp` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 942 | `prop:hemicontinuous-operations` | Mathlib |  |
+| `UpperHemicontinuousAt.inter` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 291 | `prop:hemicontinuous-operations` | Mathlib |  |
+| `UpperHemicontinuousAt.isInducing_comp` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 328 | `prop:hemicontinuous-operations` | Mathlib |  |
+| `UpperHemicontinuousAt.mem_of_tendsto` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 385 | `prop:hemicontinuity-limits` | Mathlib |  |
+| `UpperHemicontinuousAt.of_sequences` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 364 | `prop:hemicontinuity-limits` | Mathlib |  |
+| `UpperHemicontinuousAt.union` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 260 | `prop:hemicontinuous-operations` | Mathlib |  |
+| `UpperSemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 316 | `def:semicontinuous` | Mathlib |  |
+| `UpperSemicontinuousAt` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 310 | `def:semicontinuous` | Mathlib |  |
+| `UpperSemicontinuousOn` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 304 | `def:semicontinuous` | Mathlib |  |
 | `WeakBilin` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean`, line 66 | `def:dual-pair` | Mathlib |  |
 | `WeakBilin.locallyConvexSpace` | Mathlib | instance | `Mathlib/Analysis/LocallyConvex/WeakDual.lean`, line 232 | `prop:weak-topology` | Mathlib |  |
 | `WeakDual` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean`, line 56 | `def:dual-pair`, `def:weak-star-topology` | Mathlib |  |
@@ -6026,6 +6065,7 @@ group.
 | `continuousAt_const` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 159 | `prop:continuous-composition` | Mathlib |  |
 | `continuousAt_def` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 63 | `def:continuous-map` | Mathlib |  |
 | `continuousAt_id` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 174 | `prop:continuous-composition` | Mathlib |  |
+| `continuousAt_iff_lower_upperSemicontinuousAt` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 1280 | `prop:semicontinuity-criteria` | Mathlib |  |
 | `continuousAt_iff_ultrafilter` | Mathlib | theorem | `Mathlib/Topology/Ultrafilter.lean`, line 55 | `prop:continuity-at-point` | Mathlib |  |
 | `continuousAt_of_locally_uniform_approx_of_continuousAt` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformApproximation.lean`, line 59 | `thm:uniform-limits` | Mathlib |  |
 | `continuousAt_of_tendsto_nhds` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 813 | `prop:t1-spaces` | Mathlib |  |
@@ -6063,6 +6103,7 @@ group.
 | `continuous_iff_isClosed` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 184 | `thm:continuity-criteria` | Mathlib |  |
 | `continuous_iff_isClosed_graph` | Mathlib | theorem | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 362 | `prop:closed-graph` | Mathlib |  |
 | `continuous_iff_le_induced` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 768 | `prop:initial-topologies` | Mathlib |  |
+| `continuous_iff_lower_upperSemicontinuous` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 1291 | `prop:semicontinuity-criteria` | Mathlib |  |
 | `continuous_iff_seqContinuous` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 222 | `prop:sequential-spaces` | Mathlib |  |
 | `continuous_iff_ultrafilter` | Mathlib | theorem | `Mathlib/Topology/Ultrafilter.lean`, line 59 | `thm:continuity-criteria` | Mathlib |  |
 | `continuous_induced_dom` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 778 | `prop:initial-topologies` | Mathlib |  |
@@ -6176,7 +6217,9 @@ group.
 | `exists_continuous_one_zero_of_isCompact_of_isGδ` | Mathlib | theorem | `Mathlib/Topology/UrysohnsLemma.lean`, line 434 | `thm:urysohn-locally-compact` | Mathlib |  |
 | `exists_continuous_sum_one_of_isOpen_isCompact` | Mathlib | theorem | `Mathlib/Topology/PartitionOfUnity.lean`, line 650 | `thm:partition-of-unity-locally-compact` | Mathlib |  |
 | `exists_continuous_zero_one_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/UrysohnsLemma.lean`, line 323 | `thm:urysohn-lemma` | Mathlib |  |
+| `exists_countable_lowerSemicontinuous_isLUB` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Lindelof.lean`, line 95 | `thm:semicontinuous-countable-subfamily` | Mathlib |  |
 | `exists_countable_union_perfect_of_isClosed` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 224 | `thm:cantor-bendixson`, `thm:cantor-bendixson-second-countable` | Mathlib |  |
+| `exists_countable_upperSemicontinuous_isGLB` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Lindelof.lean`, line 58 | `thm:semicontinuous-countable-subfamily` | Mathlib |  |
 | `exists_disjoint_smul_of_isCompact` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 396 | `prop:translates-of-compact-sets` | Mathlib |  |
 | `exists_dual_vector` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/HahnBanach.lean`, line 66 | `cor:norming-functionals` | Mathlib |  |
 | `exists_dual_vector''` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/HahnBanach.lean`, line 85 | `cor:norming-functionals` | Mathlib |  |
@@ -6330,6 +6373,7 @@ group.
 | `isClopen_iff_frontier_eq_empty` | Mathlib | theorem | `Mathlib/Topology/Clopen.lean`, line 35 | `prop:connected-criteria` | Mathlib |  |
 | `isClopen_univ` | Mathlib | theorem | `Mathlib/Topology/Clopen.lean`, line 51 | `prop:open-closed-sets` | Mathlib |  |
 | `isClosedMap_iff_closure_image` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 599 | `prop:open-map-criteria` | Mathlib |  |
+| `isClosedMap_iff_upperHemicontinuous` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 117 | `prop:hemicontinuous-inverse` | Mathlib |  |
 | `isClosedMap_snd_of_compactSpace` | Mathlib | theorem | `Mathlib/Topology/Maps/Proper/Basic.lean`, line 337 | `thm:closed-projection` | Mathlib |  |
 | `isClosed_Icc` | Mathlib | theorem | `Mathlib/Topology/Order/OrderClosed.lean`, line 440 | `prop:closed-order-criteria`, `prop:order-topology-separation` | Mathlib |  |
 | `isClosed_and_discrete_iff` | Mathlib | theorem | `Mathlib/Topology/DiscreteSubset.lean`, line 222 | `prop:closed-discrete-subsets` | Mathlib |  |
@@ -6445,6 +6489,7 @@ group.
 | `isOpenMap_eval` | Mathlib | lemma | `Mathlib/Topology/Bases.lean`, line 658 | `prop:product-sections` | Mathlib |  |
 | `isOpenMap_fst` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 482 | `prop:product-sections` | Mathlib |  |
 | `isOpenMap_iff_image_interior` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 514 | `prop:open-map-criteria` | Mathlib |  |
+| `isOpenMap_iff_lowerHemicontinuous` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 146 | `prop:hemicontinuous-inverse` | Mathlib |  |
 | `isOpenMap_iff_nhds_le` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 502 | `prop:open-map-criteria` | Mathlib |  |
 | `isOpenMap_snd` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 500 | `prop:product-sections` | Mathlib |  |
 | `isOpen_coinduced` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 422 | `prop:final-topologies` | Mathlib |  |
@@ -6552,7 +6597,16 @@ group.
 | `locallyConvexSpace_iff_zero` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/LocallyConvex.lean`, line 94 | `prop:locally-convex-bases` | Mathlib |  |
 | `locallyFinite_of_finite` | Mathlib | theorem | `Mathlib/Topology/LocallyFinite.lean`, line 34 | `prop:locally-finite-families` | Mathlib |  |
 | `locallyPathConnectedSpace_iff_isOpen_pathComponentIn` | Mathlib | lemma | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 207 | `prop:locally-path-connected-criteria` | Mathlib |  |
-| `lowerSemicontinuous_iff_isClosed_preimage` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 232 | `def:barrelled-space` | Mathlib |  |
+| `lowerHemicontinuousAt_singleton_iff` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 222 | `prop:hemicontinuity-criteria` | Mathlib |  |
+| `lowerHemicontinuous_iff_isClosed_preimage_Iic` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 139 | `prop:hemicontinuity-criteria` | Mathlib |  |
+| `lowerHemicontinuous_iff_isOpen_inter_nonempty` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 122 | `prop:hemicontinuity-criteria` | Mathlib |  |
+| `lowerSemicontinuousAt_ciSup` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 654 | `thm:semicontinuous-suprema` | Mathlib |  |
+| `lowerSemicontinuousAt_iSup` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 661 | `thm:semicontinuous-suprema` | Mathlib |  |
+| `lowerSemicontinuousAt_iff_le_liminf` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 282 | `prop:semicontinuity-criteria` | Mathlib |  |
+| `lowerSemicontinuousAt_tsum` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 713 | `thm:semicontinuous-suprema` | Mathlib |  |
+| `lowerSemicontinuous_iff_isClosed_epigraph` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 353 | `prop:semicontinuity-criteria` | Mathlib |  |
+| `lowerSemicontinuous_iff_isClosed_preimage` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 232 | `def:barrelled-space`, `prop:semicontinuity-criteria` | Mathlib |  |
+| `lowerSemicontinuous_iff_isOpen_preimage` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 175 | `prop:semicontinuity-criteria` | Mathlib |  |
 | `lp` | Mathlib | def | `Mathlib/Analysis/Normed/Lp/lpSpace.lean`, line 378 | `def:hilbert-sum` | Mathlib |  |
 | `lp.completeSpace` | Mathlib | instance | `Mathlib/Analysis/Normed/Lp/lpSpace.lean`, line 1364 | `ex:hilbert-spaces`, `prop:hilbert-sum` | Mathlib |  |
 | `lp.hasSum_inner` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/l2Space.lean`, line 156 | `prop:hilbert-sum` | Mathlib |  |
@@ -6901,6 +6955,10 @@ group.
 | `unitary` | Mathlib | def | `Mathlib/Algebra/Star/Unitary.lean`, line 38 | `def:self-adjoint-operator` | Mathlib |  |
 | `upgradeStandardBorel` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 101 | `def:standard-borel` | Mathlib |  |
 | `upperBounds_closure` | Mathlib | lemma | `Mathlib/Topology/Order/OrderClosed.lean`, line 143 | `prop:suprema-closure` | Mathlib |  |
+| `upperHemicontinuousAt_iff_forall_isOpen` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 53 | `def:hemicontinuous` | Mathlib |  |
+| `upperHemicontinuousAt_singleton_iff` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 182 | `prop:hemicontinuity-criteria` | Mathlib |  |
+| `upperHemicontinuous_iff_isClosed_compl_preimage_Iic_compl` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 110 | `prop:hemicontinuity-criteria` | Mathlib |  |
+| `upperHemicontinuous_iff_isOpen_preimage_Iic` | Mathlib | lemma | `Mathlib/Topology/Semicontinuity/Hemicontinuity.lean`, line 99 | `prop:hemicontinuity-criteria` | Mathlib |  |
 | `wellFounded_iff_isEmpty_descending_chain` | Mathlib | theorem | `Mathlib/Order/WellFounded.lean`, line 51 | `prop:accessible-points` | Mathlib |  |
 | `withSeminorms_iff_mem_nhds_isVonNBounded` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 722 | `thm:kolmogorov-normability` | Mathlib |  |
 | `withSeminorms_pi` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 1280 | `ex:locally-convex-spaces` | Mathlib |  |
