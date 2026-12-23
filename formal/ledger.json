@@ -3028,6 +3028,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "BinaryTree",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Tree/Basic.lean",
+  "kind": "inductive",
+  "line": 31,
+  "labels": [
+   "def:binary-tree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BinaryTree.mem_treesOfNumNodesEq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Catalan/Tree.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "thm:catalan-binary-trees"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BinaryTree.numNodes",
+  "source": "mathlib",
+  "file": "Mathlib/Data/Tree/Basic.lean",
+  "kind": "def",
+  "line": 108,
+  "labels": [
+   "def:binary-tree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BinaryTree.treesOfNumNodesEq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Catalan/Tree.lean",
+  "kind": "def",
+  "line": 34,
+  "labels": [
+   "thm:catalan-binary-trees"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BinaryTree.treesOfNumNodesEq_card_eq_catalan",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Catalan/Tree.lean",
+  "kind": "theorem",
+  "line": 74,
+  "labels": [
+   "thm:catalan-binary-trees"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BooleanAlgebra",
   "source": "mathlib",
   "file": "Mathlib/Order/BooleanAlgebra/Defs.lean",
@@ -16333,6 +16398,292 @@
   "review": "Mathlib"
  },
  {
+  "decl": "DyckWord",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "structure",
+  "line": 65,
+  "labels": [
+   "def:dyck-word"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.card_dyckWord_semilength_eq_catalan",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "theorem",
+  "line": 545,
+  "labels": [
+   "cor:catalan-dyck-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.equivTree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "def",
+  "line": 518,
+  "labels": [
+   "thm:dyck-words-binary-trees"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.equivTreesOfNumNodesEq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "def",
+  "line": 538,
+  "labels": [
+   "cor:catalan-dyck-words"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.firstReturn",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "def",
+  "line": 256,
+  "labels": [
+   "thm:dyck-word-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.getLast_eq_D",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "lemma",
+  "line": 122,
+  "labels": [
+   "prop:dyck-word-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.head_eq_U",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "lemma",
+  "line": 114,
+  "labels": [
+   "prop:dyck-word-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.insidePart",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "def",
+  "line": 331,
+  "labels": [
+   "thm:dyck-word-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.insidePart_add",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "lemma",
+  "line": 354,
+  "labels": [
+   "thm:dyck-word-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.insidePart_nest",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "lemma",
+  "line": 368,
+  "labels": [
+   "thm:dyck-word-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.nest",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "def",
+  "line": 165,
+  "labels": [
+   "prop:dyck-word-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.nest_insidePart_add_outsidePart",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "theorem",
+  "line": 381,
+  "labels": [
+   "thm:dyck-word-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.numNodes_toTree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "lemma",
+  "line": 525,
+  "labels": [
+   "thm:dyck-words-binary-trees"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.ofTree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "def",
+  "line": 499,
+  "labels": [
+   "thm:dyck-words-binary-trees"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.outsidePart",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "def",
+  "line": 346,
+  "labels": [
+   "thm:dyck-word-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.outsidePart_add",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "lemma",
+  "line": 362,
+  "labels": [
+   "thm:dyck-word-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.outsidePart_nest",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "lemma",
+  "line": 374,
+  "labels": [
+   "thm:dyck-word-decomposition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.semilength",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "def",
+  "line": 235,
+  "labels": [
+   "def:dyck-word"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.semilength_add",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "lemma",
+  "line": 238,
+  "labels": [
+   "prop:dyck-word-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.semilength_nest",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "lemma",
+  "line": 239,
+  "labels": [
+   "prop:dyck-word-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.toTree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "def",
+  "line": 490,
+  "labels": [
+   "thm:dyck-words-binary-trees"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DyckWord.two_mul_semilength_eq_length",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DyckWord.lean",
+  "kind": "lemma",
+  "line": 245,
+  "labels": [
+   "def:dyck-word"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Dynamics.IsDynCoverOf",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
@@ -17432,6 +17783,19 @@
   "line": 177,
   "labels": [
    "prop:many-one-bijection"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Equiv.derangementsCongr",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Derangements/Basic.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "prop:derangements-fixed-points"
   ],
   "sha256": null,
   "group": 2,
@@ -18590,6 +18954,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finpartition",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Partition/Finpartition.lean",
+  "kind": "structure",
+  "line": 85,
+  "labels": [
+   "def:set-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finpartition.IsEquipartition",
   "source": "mathlib",
   "file": "Mathlib/Order/Partition/Equipartition.lean",
@@ -19045,6 +19422,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.bipartiteAbove",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "def",
+  "line": 60,
+  "labels": [
+   "def:elements-above-below"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.bipartiteBelow",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "def",
+  "line": 57,
+  "labels": [
+   "def:elements-above-below"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.card_biUnion_le_of_intersecting",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SetFamily/Kleitman.lean",
@@ -19149,6 +19552,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.card_le_card_of_forall_subsingleton",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "cor:double-counting-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_le_card_of_forall_subsingleton'",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 202,
+  "labels": [
+   "cor:double-counting-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.card_le_card_shatterer",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
@@ -19176,6 +19605,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.card_mul_eq_card_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 184,
+  "labels": [
+   "cor:double-counting-equality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.card_mul_finset_lt_two",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Additive/VerySmallDoubling.lean",
@@ -19196,6 +19638,110 @@
   "line": 348,
   "labels": [
    "prop:sumset-size"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_mul_le_card_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "cor:double-counting-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_mul_le_card_mul'",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "cor:double-counting-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_nsmul_le_card_nsmul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 98,
+  "labels": [
+   "cor:double-counting-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_nsmul_le_card_nsmul'",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "cor:double-counting-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_nsmul_lt_card_nsmul_of_le_of_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "cor:double-counting-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_nsmul_lt_card_nsmul_of_le_of_lt'",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 163,
+  "labels": [
+   "cor:double-counting-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_nsmul_lt_card_nsmul_of_lt_of_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "cor:double-counting-inequality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.card_nsmul_lt_card_nsmul_of_lt_of_le'",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "cor:double-counting-inequality"
   ],
   "sha256": null,
   "group": 2,
@@ -19547,6 +20093,71 @@
   "line": 507,
   "labels": [
    "prop:colex-binary"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.inclusion_exclusion_card_biUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/InclusionExclusion.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "thm:inclusion-exclusion-union"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.inclusion_exclusion_card_inf_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/InclusionExclusion.lean",
+  "kind": "theorem",
+  "line": 183,
+  "labels": [
+   "thm:inclusion-exclusion-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.inclusion_exclusion_sum_biUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/InclusionExclusion.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "thm:inclusion-exclusion-union"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.inclusion_exclusion_sum_inf_compl",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/InclusionExclusion.lean",
+  "kind": "theorem",
+  "line": 166,
+  "labels": [
+   "thm:inclusion-exclusion-complement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.indicator_biUnion_eq_sum_powerset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/InclusionExclusion.lean",
+  "kind": "lemma",
+  "line": 66,
+  "labels": [
+   "lem:inclusion-exclusion-indicator"
   ],
   "sha256": null,
   "group": 2,
@@ -20244,6 +20855,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.prod_prod_bipartiteAbove_eq_prod_prod_bipartiteBelow",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "thm:double-counting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.rado_selection",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Compactness.lean",
@@ -20660,6 +21284,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finset.sum_card_bipartiteAbove_eq_sum_card_bipartiteBelow",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "thm:double-counting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finset.sum_card_eq_sum_biUnion_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "lemma",
+  "line": 209,
+  "labels": [
+   "cor:double-counting-family"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.truncatedInf",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
@@ -20888,6 +21538,32 @@
   "line": 176,
   "labels": [
    "cor:hall-relations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Fintype.card_le_card_of_leftTotal_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 224,
+  "labels": [
+   "cor:double-counting-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Fintype.card_le_card_of_rightTotal_unique",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/DoubleCounting.lean",
+  "kind": "theorem",
+  "line": 228,
+  "labels": [
+   "cor:double-counting-unique"
   ],
   "sha256": null,
   "group": 2,
@@ -46810,6 +47486,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "MeasureTheory.integral_biUnion_eq_sum_powerset",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Bochner/Set.lean",
+  "kind": "theorem",
+  "line": 199,
+  "labels": [
+   "thm:inclusion-exclusion-integral"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "MeasureTheory.isClopenable_iff_measurableSet",
   "source": "mathlib",
   "file": "Mathlib/MeasureTheory/Constructions/Polish/Basic.lean",
@@ -46882,6 +47571,19 @@
   "line": 401,
   "labels": [
    "thm:lusin-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "MeasureTheory.measureReal_biUnion_eq_sum_powerset",
+  "source": "mathlib",
+  "file": "Mathlib/MeasureTheory/Integral/Bochner/Set.lean",
+  "kind": "theorem",
+  "line": 245,
+  "labels": [
+   "thm:inclusion-exclusion-integral"
   ],
   "sha256": null,
   "group": 2,
@@ -50694,6 +51396,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Multiset.bell",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Bell.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "def:partition-type-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Multiset.bell_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Bell.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "def:partition-type-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Multiset.bell_mul_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Bell.lean",
+  "kind": "theorem",
+  "line": 77,
+  "labels": [
+   "def:partition-type-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Multiset.wellFounded_isDershowitzMannaLT",
   "source": "mathlib",
   "file": "Mathlib/Data/Multiset/DershowitzManna.lean",
@@ -51719,6 +52460,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.bell",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Bell.lean",
+  "kind": "def",
+  "line": 201,
+  "labels": [
+   "def:bell-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.bell_eq_sum_erase",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Bell.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "prop:partition-type-recurrence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.bell_eq_sum_partition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Bell.lean",
+  "kind": "theorem",
+  "line": 256,
+  "labels": [
+   "thm:bell-number-sum-types"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.bell_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Bell.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "def:bell-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.bell_succ'",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Bell.lean",
+  "kind": "theorem",
+  "line": 209,
+  "labels": [
+   "def:bell-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.beta",
   "source": "mathlib",
   "file": "Mathlib/Logic/Godel/GodelBetaFunction.lean",
@@ -51784,6 +52590,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.even_largeSchroder",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Schroder.lean",
+  "kind": "theorem",
+  "line": 67,
+  "labels": [
+   "prop:large-schroeder-even"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.exists_lt_modEq_of_infinite",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Pigeonhole.lean",
@@ -51843,6 +52662,32 @@
   "line": 189,
   "labels": [
    "prop:linear-equations-semilinear"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.largeSchroder",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Schroder.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "def:large-schroeder-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.largeSchroder_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Schroder.lean",
+  "kind": "theorem",
+  "line": 63,
+  "labels": [
+   "def:large-schroeder-number"
   ],
   "sha256": null,
   "group": 2,
@@ -51940,6 +52785,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.pow_eq_sum_stirlingSecond_mul_descFactorial",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Stirling.lean",
+  "kind": "theorem",
+  "line": 179,
+  "labels": [
+   "thm:powers-falling-factorials"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.rfind",
   "source": "mathlib",
   "file": "Mathlib/Computability/Partrec.lean",
@@ -51966,6 +52824,188 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Nat.smallSchroder",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Schroder.lean",
+  "kind": "def",
+  "line": 79,
+  "labels": [
+   "def:small-schroeder-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.smallSchroder_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Schroder.lean",
+  "kind": "theorem",
+  "line": 94,
+  "labels": [
+   "prop:small-schroeder-recurrence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.smallSchroder_succ_eq_largeSchroder_div_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Schroder.lean",
+  "kind": "lemma",
+  "line": 87,
+  "labels": [
+   "def:small-schroeder-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.stirlingFirst",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Stirling.lean",
+  "kind": "def",
+  "line": 55,
+  "labels": [
+   "def:stirling-first"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.stirlingFirst_eq_zero_of_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Stirling.lean",
+  "kind": "theorem",
+  "line": 88,
+  "labels": [
+   "prop:stirling-first-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.stirlingFirst_one_right",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Stirling.lean",
+  "kind": "theorem",
+  "line": 106,
+  "labels": [
+   "prop:stirling-first-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.stirlingFirst_self",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Stirling.lean",
+  "kind": "theorem",
+  "line": 95,
+  "labels": [
+   "prop:stirling-first-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.stirlingFirst_succ_self_left",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Stirling.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:stirling-first-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.stirlingSecond",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Stirling.lean",
+  "kind": "def",
+  "line": 119,
+  "labels": [
+   "def:stirling-second"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.stirlingSecond_eq_zero_of_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Stirling.lean",
+  "kind": "theorem",
+  "line": 153,
+  "labels": [
+   "prop:stirling-second-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.stirlingSecond_one_right",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Stirling.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "prop:stirling-second-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.stirlingSecond_self",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Stirling.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:stirling-second-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.stirlingSecond_succ_self_left",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Stirling.lean",
+  "kind": "theorem",
+  "line": 169,
+  "labels": [
+   "prop:stirling-second-values"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.two_mul_smallSchroder_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Schroder.lean",
+  "kind": "lemma",
+  "line": 90,
+  "labels": [
+   "def:small-schroeder-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Nat.unbeta",
   "source": "mathlib",
   "file": "Mathlib/Logic/Godel/GodelBetaFunction.lean",
@@ -51973,6 +53013,71 @@
   "line": 95,
   "labels": [
    "thm:goedel-beta"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.uniformBell",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Bell.lean",
+  "kind": "def",
+  "line": 146,
+  "labels": [
+   "prop:uniform-bell-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.uniformBell_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Bell.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:uniform-bell-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.uniformBell_eq_div",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Bell.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "prop:uniform-bell-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.uniformBell_mul_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Bell.lean",
+  "kind": "theorem",
+  "line": 177,
+  "labels": [
+   "prop:uniform-bell-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Nat.uniformBell_succ_left",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Bell.lean",
+  "kind": "theorem",
+  "line": 165,
+  "labels": [
+   "prop:uniform-bell-number"
   ],
   "sha256": null,
   "group": 2,
@@ -62295,6 +63400,58 @@
   "line": 320,
   "labels": [
    "thm:locally-convex-seminorms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PowerSeries.catalanSeries",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/PowerSeries/Catalan.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "thm:catalan-generating-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PowerSeries.catalanSeries_sq_mul_X_add_one",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/PowerSeries/Catalan.lean",
+  "kind": "theorem",
+  "line": 50,
+  "labels": [
+   "thm:catalan-generating-function"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PowerSeries.largeSchroderSeries",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/PowerSeries/Schroder.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "thm:schroeder-functional-equation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PowerSeries.largeSchroderSeries_eq_one_add_X_mul_largeSchroderSeries_add_X_mul_largeSchroderSeries_sq",
+  "source": "mathlib",
+  "file": "Mathlib/RingTheory/PowerSeries/Schroder.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "thm:schroeder-functional-equation"
   ],
   "sha256": null,
   "group": 2,
@@ -89645,6 +90802,97 @@
   "review": "Mathlib"
  },
  {
+  "decl": "card_derangements_eq_numDerangements",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Derangements/Finite.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "def:derangement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "card_derangements_fin_add_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Derangements/Finite.lean",
+  "kind": "theorem",
+  "line": 46,
+  "labels": [
+   "thm:derangement-recurrence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "card_derangements_invariant",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Derangements/Finite.lean",
+  "kind": "theorem",
+  "line": 42,
+  "labels": [
+   "prop:derangements-fixed-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "catalan",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Catalan/Basic.lean",
+  "kind": "def",
+  "line": 52,
+  "labels": [
+   "def:catalan-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "catalan_eq_centralBinom_div",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Catalan/Basic.lean",
+  "kind": "theorem",
+  "line": 102,
+  "labels": [
+   "thm:catalan-binomial"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "catalan_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Catalan/Basic.lean",
+  "kind": "theorem",
+  "line": 61,
+  "labels": [
+   "def:catalan-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "catalan_succ'",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Catalan/Basic.lean",
+  "kind": "theorem",
+  "line": 64,
+  "labels": [
+   "def:catalan-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "cauchySeq_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
@@ -92379,6 +93627,71 @@
   "line": 227,
   "labels": [
    "thm:connected-linear-order"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "derangements",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Derangements/Basic.lean",
+  "kind": "def",
+  "line": 35,
+  "labels": [
+   "def:derangement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "derangements.atMostOneFixedPointEquivSum_derangements",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Derangements/Basic.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "thm:derangements-one-more-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "derangements.derangementsOptionEquivSigmaAtMostOneFixedPoint",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Derangements/Basic.lean",
+  "kind": "def",
+  "line": 172,
+  "labels": [
+   "thm:derangements-one-more-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "derangements.derangementsRecursionEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Derangements/Basic.lean",
+  "kind": "def",
+  "line": 186,
+  "labels": [
+   "thm:derangements-one-more-element"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "derangements.subtypeEquiv",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Derangements/Basic.lean",
+  "kind": "def",
+  "line": 53,
+  "labels": [
+   "prop:derangements-fixed-points"
   ],
   "sha256": null,
   "group": 2,
@@ -100329,6 +101642,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "numDerangements",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Derangements/Finite.lean",
+  "kind": "def",
+  "line": 66,
+  "labels": [
+   "def:derangement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "numDerangements_add_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Derangements/Finite.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "thm:derangement-recurrence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "numDerangements_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Derangements/Finite.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "thm:derangement-recurrence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "numDerangements_sum",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Derangements/Finite.lean",
+  "kind": "theorem",
+  "line": 107,
+  "labels": [
+   "thm:derangement-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "numDerangements_tendsto_inv_e",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Derangements/Exponential.lean",
+  "kind": "theorem",
+  "line": 31,
+  "labels": [
+   "thm:derangement-limit"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ofDigits_cantorToTernary",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -102357,6 +103735,19 @@
   "line": 182,
   "labels": [
    "prop:specialisation-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "succ_mul_catalan_eq_centralBinom",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/Enumerative/Catalan/Basic.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "thm:catalan-binomial"
   ],
   "sha256": null,
   "group": 2,

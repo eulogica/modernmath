@@ -1577,3 +1577,334 @@ thm:triangle-removal:
       The first two declarations are the two formulations. The number δ is triangleRemovalBound ε, and the
       last declaration says that it is positive.
     checked: 2026-12-23
+
+# 25 Double counting
+
+def:elements-above-below:
+  - decl: [Finset.bipartiteAbove, Finset.bipartiteBelow]
+    match: definition
+    note: >-
+      The set t.bipartiteAbove r a consists of the elements of t above a, and the set s.bipartiteBelow r b
+      consists of the elements of s below b.
+    checked: 2026-12-23
+
+thm:double-counting:
+  - decl: [Finset.sum_card_bipartiteAbove_eq_sum_card_bipartiteBelow, Finset.prod_prod_bipartiteAbove_eq_prod_prod_bipartiteBelow]
+    match: same
+    note: >-
+      The first declaration is (1), without the number |R| in the middle. The second one is (2) for
+      multiplicative notation, and the attribute to_additive derives the version with sums from it.
+    checked: 2026-12-23
+
+cor:double-counting-inequality:
+  - decl: [Finset.card_nsmul_le_card_nsmul, Finset.card_nsmul_le_card_nsmul', Finset.card_nsmul_lt_card_nsmul_of_lt_of_le, Finset.card_nsmul_lt_card_nsmul_of_lt_of_le', Finset.card_nsmul_lt_card_nsmul_of_le_of_lt, Finset.card_nsmul_lt_card_nsmul_of_le_of_lt', Finset.card_mul_le_card_mul, Finset.card_mul_le_card_mul']
+    match: general
+    note: >-
+      The numbers m and n are elements of an ordered semiring, which is strictly ordered for the strict
+      inequalities. The declarations with a prime have the roles of the two sets exchanged, and the last
+      two are for natural numbers.
+    checked: 2026-12-23
+
+cor:double-counting-equality:
+  - decl: Finset.card_mul_eq_card_mul
+    match: same
+    note: >-
+      The products are written with the numbers of elements on the left.
+    checked: 2026-12-23
+
+cor:double-counting-unique:
+  - decl: [Finset.card_le_card_of_forall_subsingleton, Finset.card_le_card_of_forall_subsingleton', Fintype.card_le_card_of_leftTotal_unique, Fintype.card_le_card_of_rightTotal_unique]
+    match: same
+    note: >-
+      The second declaration has the roles of the two sets exchanged. The last two are for relations
+      between finite types.
+    checked: 2026-12-23
+
+cor:double-counting-family:
+  - decl: Finset.sum_card_eq_sum_biUnion_card
+    match: same
+    note: >-
+      The family is indexed by a finite subset s of a finite type.
+    checked: 2026-12-23
+
+# 26 The inclusion-exclusion principle
+
+lem:inclusion-exclusion-indicator:
+  - decl: Finset.indicator_biUnion_eq_sum_powerset
+    match: same
+    note: >-
+      The function that agrees with f on A and is 0 elsewhere is Set.indicator A f. The declaration is the
+      equation at a point a.
+    checked: 2026-12-23
+
+thm:inclusion-exclusion-union:
+  - decl: [Finset.inclusion_exclusion_sum_biUnion, Finset.inclusion_exclusion_card_biUnion]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). The intersection of the sets with indices in a nonempty set t
+      is t.inf' S.
+    checked: 2026-12-23
+
+thm:inclusion-exclusion-complement:
+  - decl: [Finset.inclusion_exclusion_sum_inf_compl, Finset.inclusion_exclusion_card_inf_compl]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). The complement of the union is written as the intersection of
+      the complements.
+    checked: 2026-12-23
+
+thm:inclusion-exclusion-integral:
+  - decl: [MeasureTheory.integral_biUnion_eq_sum_powerset, MeasureTheory.measureReal_biUnion_eq_sum_powerset]
+    match: same
+    note: >-
+      The two declarations are (1) and (2). The integral is the Bochner integral, and measureReal is the
+      measure as a real number.
+    checked: 2026-12-23
+
+# 27 Derangements
+
+def:derangement:
+  - decl: [derangements, numDerangements, card_derangements_eq_numDerangements]
+    match: definition
+    note: >-
+      The number numDerangements n is defined by the recurrence of the theorem on recurrences, part (1),
+      and the last declaration says that it is the number of derangements of a finite type with n
+      elements.
+    checked: 2026-12-23
+
+prop:derangements-fixed-points:
+  - decl: [Equiv.derangementsCongr, card_derangements_invariant, derangements.subtypeEquiv]
+    match: same
+    note: >-
+      The first two declarations are (1), and the last one is (2). In (2) the set Y is given by a
+      predicate on X.
+    checked: 2026-12-23
+
+thm:derangements-one-more-element:
+  - decl: [derangements.derangementsOptionEquivSigmaAtMostOneFixedPoint, derangements.atMostOneFixedPointEquivSum_derangements, derangements.derangementsRecursionEquiv]
+    match: same
+    note: >-
+      The first two declarations are (1) and (2), and the last one joins them. The set X with one more
+      element is the type Option X.
+    checked: 2026-12-23
+
+thm:derangement-recurrence:
+  - decl: [numDerangements_add_two, card_derangements_fin_add_two, numDerangements_succ]
+    match: same
+    note: >-
+      The first declaration is (1) for the numbers, the second one is (1) for the sets of derangements,
+      and the last one is (2) as an equation of integers.
+    checked: 2026-12-23
+
+thm:derangement-formula:
+  - decl: numDerangements_sum
+    match: same
+    note: >-
+      The quotient n!/k! is written as the ascending factorial (k + 1)(k + 2)...n.
+    checked: 2026-12-23
+
+thm:derangement-limit:
+  - decl: numDerangements_tendsto_inv_e
+    match: partial
+    note: >-
+      The declaration is (1). Mathlib does not contain (2).
+    checked: 2026-12-23
+
+# 28 Stirling numbers
+
+def:stirling-first:
+  - decl: Nat.stirlingFirst
+    match: definition
+    note: >-
+      The definition is by the same recurrence.
+    checked: 2026-12-23
+
+def:stirling-second:
+  - decl: Nat.stirlingSecond
+    match: definition
+    note: >-
+      The definition is by the same recurrence.
+    checked: 2026-12-23
+
+def:set-partition:
+  - decl: Finpartition
+    match: related
+    note: >-
+      The structure is for partitions of an element of a lattice with a least element into finitely many
+      parts. For the lattice of the finite subsets of a set these are the partitions of finite sets.
+    checked: 2026-12-23
+
+prop:stirling-first-values:
+  - decl: [Nat.stirlingFirst_eq_zero_of_lt, Nat.stirlingFirst_self, Nat.stirlingFirst_succ_self_left, Nat.stirlingFirst_one_right]
+    match: same
+    note: >-
+      The declarations are the four assertions.
+    checked: 2026-12-23
+
+prop:stirling-second-values:
+  - decl: [Nat.stirlingSecond_eq_zero_of_lt, Nat.stirlingSecond_self, Nat.stirlingSecond_succ_self_left, Nat.stirlingSecond_one_right]
+    match: same
+    note: >-
+      The declarations are the four assertions.
+    checked: 2026-12-23
+
+thm:powers-falling-factorials:
+  - decl: Nat.pow_eq_sum_stirlingSecond_mul_descFactorial
+    match: same
+    note: >-
+      The falling factorial is Nat.descFactorial.
+    checked: 2026-12-23
+
+# 29 Bell numbers
+
+def:bell-number:
+  - decl: [Nat.bell, Nat.bell_succ, Nat.bell_succ']
+    match: definition
+    note: >-
+      The definition is by the same recurrence. The last declaration writes the sum over the pairs with
+      the sum n.
+    checked: 2026-12-23
+
+def:partition-type-number:
+  - decl: [Multiset.bell, Multiset.bell_mul_eq, Multiset.bell_eq]
+    match: definition
+    note: >-
+      The number is defined as a product of a multinomial coefficient and binomial coefficients, and the
+      last two declarations are the formula with factorials. The multiset may contain the number 0, which
+      does not change the value.
+    checked: 2026-12-23
+
+prop:partition-type-recurrence:
+  - decl: Nat.bell_eq_sum_erase
+    match: same
+    note: >-
+      The multisets of positive integers with the sum n + 1 are given by the type Nat.Partition (n + 1).
+    checked: 2026-12-23
+
+thm:bell-number-sum-types:
+  - decl: Nat.bell_eq_sum_partition
+    match: same
+    note: >-
+      The multisets of positive integers with the sum n are given by the type Nat.Partition n.
+    checked: 2026-12-23
+
+prop:uniform-bell-number:
+  - decl: [Nat.uniformBell, Nat.uniformBell_eq, Nat.uniformBell_mul_eq, Nat.uniformBell_eq_div, Nat.uniformBell_succ_left]
+    match: same
+    note: >-
+      The number is Nat.uniformBell r k. The second declaration is the product, and the next two are the
+      first formula.
+    checked: 2026-12-23
+
+# 30 Catalan numbers
+
+def:catalan-number:
+  - decl: [catalan, catalan_succ, catalan_succ']
+    match: definition
+    note: >-
+      The definition is by the same recurrence. The last declaration writes the sum over the pairs with
+      the sum n.
+    checked: 2026-12-23
+
+thm:catalan-binomial:
+  - decl: [succ_mul_catalan_eq_centralBinom, catalan_eq_centralBinom_div]
+    match: same
+    note: >-
+      The binomial coefficient is Nat.centralBinom n.
+    checked: 2026-12-23
+
+thm:catalan-generating-function:
+  - decl: [PowerSeries.catalanSeries, PowerSeries.catalanSeries_sq_mul_X_add_one]
+    match: partial
+    note: >-
+      The declarations are the power series and (1). Mathlib does not contain (2).
+    checked: 2026-12-23
+
+def:binary-tree:
+  - decl: [BinaryTree, BinaryTree.numNodes]
+    match: definition
+    note: >-
+      In Mathlib the nodes of a binary tree have labels in a type. The binary trees of this page are the
+      elements of BinaryTree Unit, with the only possible label at each node.
+    checked: 2026-12-23
+
+thm:catalan-binary-trees:
+  - decl: [BinaryTree.treesOfNumNodesEq, BinaryTree.mem_treesOfNumNodesEq, BinaryTree.treesOfNumNodesEq_card_eq_catalan]
+    match: same
+    note: >-
+      The first declaration is the finite set of the trees with n nodes.
+    checked: 2026-12-23
+
+def:dyck-word:
+  - decl: [DyckWord, DyckWord.semilength, DyckWord.two_mul_semilength_eq_length]
+    match: definition
+    note: >-
+      A Dyck word is a list of the letters U and D with the two properties.
+    checked: 2026-12-23
+
+prop:dyck-word-operations:
+  - decl: [DyckWord.nest, DyckWord.semilength_add, DyckWord.semilength_nest, DyckWord.head_eq_U, DyckWord.getLast_eq_D]
+    match: same
+    note: >-
+      Joining is written as addition, for which the Dyck words form a monoid with the empty word as 0. The
+      first declaration contains the proof that U w D is a Dyck word, and the last two are (3).
+    checked: 2026-12-23
+
+thm:dyck-word-decomposition:
+  - decl: [DyckWord.firstReturn, DyckWord.insidePart, DyckWord.outsidePart, DyckWord.nest_insidePart_add_outsidePart, DyckWord.insidePart_add, DyckWord.insidePart_nest, DyckWord.outsidePart_add, DyckWord.outsidePart_nest]
+    match: same
+    note: >-
+      The words x and y are insidePart and outsidePart. The fourth declaration is the existence, and the
+      last four together give the uniqueness.
+    checked: 2026-12-23
+
+thm:dyck-words-binary-trees:
+  - decl: [DyckWord.ofTree, DyckWord.toTree, DyckWord.equivTree, DyckWord.numNodes_toTree]
+    match: same
+    note: >-
+      The map of the theorem is ofTree. The declaration equivTree is the bijection in the other direction.
+    checked: 2026-12-23
+
+cor:catalan-dyck-words:
+  - decl: [DyckWord.card_dyckWord_semilength_eq_catalan, DyckWord.equivTreesOfNumNodesEq]
+    match: same
+    note: >-
+      The second declaration is the bijection for a fixed semilength.
+    checked: 2026-12-23
+
+# 31 Schröder numbers
+
+def:large-schroeder-number:
+  - decl: [Nat.largeSchroder, Nat.largeSchroder_succ]
+    match: definition
+    note: >-
+      The definition is by the same recurrence.
+    checked: 2026-12-23
+
+prop:large-schroeder-even:
+  - decl: Nat.even_largeSchroder
+    match: same
+    note: >-
+      The condition is that n is not 0.
+    checked: 2026-12-23
+
+def:small-schroeder-number:
+  - decl: [Nat.smallSchroder, Nat.two_mul_smallSchroder_succ, Nat.smallSchroder_succ_eq_largeSchroder_div_two]
+    match: definition
+    note: >-
+      In Mathlib there is also a number with the index 0, and its value is 1.
+    checked: 2026-12-23
+
+prop:small-schroeder-recurrence:
+  - decl: Nat.smallSchroder_succ
+    match: same
+    note: >-
+      The condition is 1 < n.
+    checked: 2026-12-23
+
+thm:schroeder-functional-equation:
+  - decl: [PowerSeries.largeSchroderSeries, PowerSeries.largeSchroderSeries_eq_one_add_X_mul_largeSchroderSeries_add_X_mul_largeSchroderSeries_sq]
+    match: same
+    note: >-
+      The first declaration is the power series, and the second one is the equation.
+    checked: 2026-12-23

@@ -21,8 +21,8 @@ This page contains the following statements.
 \item Theorem~\ref{thm:szemeredi-regularity}: Szemerédi's regularity lemma.
 \end{itemize}
 
-Graphs are defined in Definition~\ref{def:graph}. All graphs on this page are finite. The parts of a partition are
-nonempty and pairwise disjoint.
+Graphs are defined in Definition~\ref{def:graph}. All graphs on this page are finite. Partitions of a set are defined
+in Definition~\ref{def:set-partition}. Their blocks are called parts on this page.
 
 \begin{definition}[Edge density]\label{def:edge-density}
 \uses{def:graph}
@@ -40,7 +40,7 @@ If $A$ and $B$ are disjoint, then $e(A,B)$ is the number of edges with one end i
 with both ends in $A\cap B$ is counted twice.
 
 \begin{proposition}[Properties of the edge density]\label{prop:edge-density}
-\uses{def:edge-density}
+\uses{def:edge-density, def:set-partition}
 Let $A$ and $B$ be sets of vertices of a graph $G$.
 \begin{enumerate}
 \item We have $d(A,B)=d(B,A)$ and $0\leq d(A,B)\leq1$.
@@ -108,7 +108,7 @@ Let $A$ and $B$ be sets of vertices of a graph $G$, and let $\varepsilon>0$.
 \end{proof}
 
 \begin{definition}[Equipartition, uniform partition]\label{def:uniform-partition}
-\uses{def:uniform-pair}
+\uses{def:uniform-pair, def:set-partition}
 \origin{\cite[Section~2]{DilliesMehta2022}; \cite[Definition~2.1.7 and Theorem~2.1.20]{Zhao2023}}
 A partition of a finite set is an \emph{equipartition} if the numbers of elements of any two parts differ by at most $1$.
 
@@ -145,6 +145,7 @@ that a certain number, the energy, increases by a fixed amount. The energy is at
 bounded number of times. The new parts have to be of almost equal size, and for this we need the following lemma.
 
 \begin{lemma}[Division into parts of almost equal size]\label{lem:equitable-refinement}
+\uses{def:set-partition}
 \origin{\cite[Section~3]{DilliesMehta2022}}
 Let $P$ be a partition of a finite set $S$, and let $a,b\geq0$ and $m\geq1$ be integers such that $|S|=am+b(m+1)$. Then
 there is a partition $Q$ of $S$ into $a$ sets with $m$ elements and $b$ sets with $m+1$ elements such that for every part $U$
@@ -164,7 +165,7 @@ $m+1$ elements. So we could have chosen one more set, a contradiction.
 \end{proof}
 
 \begin{definition}[Energy]\label{def:partition-energy}
-\uses{def:edge-density}
+\uses{def:edge-density, def:set-partition}
 \origin{\cite[Section~2.1]{DilliesMehta2022}}
 Let $G$ be a graph, and let $P$ be a partition of $V(G)$ into $k\geq1$ parts. The \emph{energy} of $P$ is
 \[
