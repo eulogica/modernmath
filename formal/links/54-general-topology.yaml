@@ -5830,3 +5830,155 @@ prop:cadlag:
       The declarations are items (1), (2), and (4). Item (3), on the points of discontinuity, is not
       stated.
     checked: 2026-12-23
+
+def:semicontinuous:
+  - decl: [LowerSemicontinuousAt, UpperSemicontinuousAt, LowerSemicontinuous, UpperSemicontinuous, LowerSemicontinuousOn, UpperSemicontinuousOn]
+    match: definition
+    note: >-
+      Mathlib defines the notions for maps to a preordered set, and with Semicontinuous it has a
+      common form of them for a relation between the points of the space and the elements of a set.
+      LowerSemicontinuousOn is stated with the neighbourhood filters within the subset.
+    checked: 2026-12-23
+
+prop:semicontinuity-criteria:
+  - decl: [lowerSemicontinuous_iff_isOpen_preimage, lowerSemicontinuous_iff_isClosed_preimage, continuousAt_iff_lower_upperSemicontinuousAt, continuous_iff_lower_upperSemicontinuous, lowerSemicontinuous_iff_isClosed_epigraph, lowerSemicontinuousAt_iff_le_liminf]
+    match: same
+    note: >-
+      The declarations are items (1), (2), (3), and the first equivalence of item (4), in this order.
+      The other equivalence of item (4) is clear, because the limit inferior along the neighbourhood
+      filter of a point is at most the value at the point. Item (3) is stated for topologies on the
+      ordered set in which the sets of the elements that are at least a given one are closed.
+    checked: 2026-12-23
+
+prop:semicontinuous-indicator:
+  - decl: [IsOpen.lowerSemicontinuous_indicator, IsClosed.upperSemicontinuous_indicator]
+    match: partial
+    note: >-
+      The declarations show that the function is semicontinuous if the set is open or closed. They
+      allow every value that is at least 0 in place of the value 1. The converses are not stated.
+    checked: 2026-12-23
+
+prop:semicontinuous-composition:
+  - decl: [LowerSemicontinuousAt.comp, ContinuousAt.comp_lowerSemicontinuousAt, ContinuousAt.comp_lowerSemicontinuousAt_antitone]
+    match: partial
+    note: >-
+      The declarations are items (1), (2), and (3). In item (2) the outer map is continuous at the
+      point in question; that it is enough to assume lower semicontinuity is not stated.
+    checked: 2026-12-23
+
+prop:semicontinuous-operations:
+  - decl: [LowerSemicontinuousAt.sup, LowerSemicontinuousAt.inf, LowerSemicontinuousAt.add]
+    match: partial
+    note: >-
+      The declarations are items (1) and (2). The sum is treated for maps to linearly ordered
+      commutative monoids with a continuous addition. Item (3), on products, is not stated.
+    checked: 2026-12-23
+
+thm:semicontinuous-suprema:
+  - decl: [lowerSemicontinuousAt_iSup, lowerSemicontinuousAt_ciSup, lowerSemicontinuousAt_tsum]
+    match: partial
+    note: >-
+      Item (1) is stated for maps to complete linear orders, and for pointwise bounded families of
+      maps to conditionally complete linear orders. The last declaration is item (2).
+    checked: 2026-12-23
+
+thm:semicontinuous-minimum:
+  - decl: [LowerSemicontinuousOn.exists_isMinOn, LowerSemicontinuousOn.isCompact_inter_preimage_Iic]
+    match: same
+    note: >-
+      The declarations are items (1) and (2). LowerSemicontinuousOn.bddBelow_of_isCompact states
+      that the function is bounded below on the set.
+    checked: 2026-12-23
+
+thm:semicontinuous-countable-subfamily:
+  - decl: [exists_countable_lowerSemicontinuous_isLUB, exists_countable_upperSemicontinuous_isGLB]
+    match: partial
+    note: >-
+      The ordered set is densely ordered and separable in Mathlib, for a topology in which its order
+      is closed. The families are sets of maps, and the supremum is a least upper bound in the
+      ordered set of all maps. The second declaration is the dual result.
+    checked: 2026-12-23
+
+def:set-valued-map:
+  - decl: [HasOpenLowerSections, HasOpenCGraph]
+    match: definition
+    note: >-
+      A set-valued map is a map to the type of the subsets of the target. The declarations are the
+      maps with open lower sections and the maps with open graph. The upper inverse image of a set B
+      is the inverse image of Set.Iic B, and the lower one is written as a set of points. Graphs and
+      selections have no names.
+    checked: 2026-12-23
+
+def:hemicontinuous:
+  - decl: [UpperHemicontinuousAt, LowerHemicontinuousAt, UpperHemicontinuous, LowerHemicontinuous, upperHemicontinuousAt_iff_forall_isOpen]
+    match: definition
+    note: >-
+      In Mathlib the notions are cases of the semicontinuity of a relation. The last declaration is
+      the condition of this page for upper hemicontinuity; the definition is stated with
+      neighbourhoods of the set in place of open sets that contain it.
+    checked: 2026-12-23
+
+prop:hemicontinuity-criteria:
+  - decl: [upperHemicontinuous_iff_isOpen_preimage_Iic, upperHemicontinuous_iff_isClosed_compl_preimage_Iic_compl, lowerHemicontinuous_iff_isOpen_inter_nonempty, lowerHemicontinuous_iff_isClosed_preimage_Iic, upperHemicontinuousAt_singleton_iff, lowerHemicontinuousAt_singleton_iff]
+    match: partial
+    note: >-
+      The declarations are items (1), (2), and (3). Item (4), on the Vietoris topology, is not
+      stated.
+    checked: 2026-12-23
+
+prop:hemicontinuous-inverse:
+  - decl: [isClosedMap_iff_upperHemicontinuous, isOpenMap_iff_lowerHemicontinuous]
+    match: same
+    checked: 2026-12-23
+
+prop:hemicontinuous-operations:
+  - decl: [UpperHemicontinuousAt.comp, LowerHemicontinuousAt.comp, UpperHemicontinuousAt.union, UpperHemicontinuousAt.inter, UpperHemicontinuousAt.isInducing_comp, UpperHemicontinuous.isClosed_domain]
+    match: partial
+    note: >-
+      The declarations are item (1), the first claim of item (3), item (4), and the first claim of
+      item (5). The second claim of item (4) is the case of the inclusion of a closed subspace. The
+      composition of two set-valued maps, unions of lower hemicontinuous maps, and the second claim
+      of item (5) are not stated.
+    checked: 2026-12-23
+
+prop:hemicontinuity-limits:
+  - decl: [UpperHemicontinuousAt.mem_of_tendsto, UpperHemicontinuousAt.of_sequences, LowerHemicontinuousAt.of_sequences, LowerHemicontinuousAt.exists_seq_tendsto]
+    match: partial
+    note: >-
+      The first two declarations are items (1) and (2), the first one with limits along filters and
+      without the claim on the graph. The last two are the two directions of item (3). In the
+      criterion for lower hemicontinuity the points are in the values for all n, not only for all
+      sufficiently large ones.
+    checked: 2026-12-23
+
+prop:open-lower-sections:
+  - decl: [HasOpenCGraph.hasOpenLowerSections, HasOpenLowerSections.lowerHemicontinuous, LowerHemicontinuous.inter_hasOpenCGraph, LowerHemicontinuous.hasOpenCGraph_of_add_hasOpenCGraph]
+    match: same
+    note: >-
+      The declarations are item (1), the second claim of item (2), and item (3), which Mathlib states
+      for all topological groups, written additively. For the first claim of item (2) there are
+      HasOpenLowerSections.inter and HasOpenCGraph.inter.
+    checked: 2026-12-23
+
+prop:set-valued-uniform-limits:
+  - decl: [TendstoUniformly.lowerHemicontinuous, TendstoUniformly.upperHemicontinuous]
+    match: same
+    note: >-
+      Uniform convergence is taken for the Hausdorff uniformity on the set of the subsets of the
+      target, which is the condition of the proposition.
+    checked: 2026-12-23
+
+thm:selection-open-lower-sections:
+  - decl: [HasOpenLowerSections.exists_continuous_selection]
+    match: same
+    note: >-
+      The declaration is stated for real topological vector spaces. A complex one is also a real one.
+    checked: 2026-12-23
+
+thm:michael-selection:
+  - decl: [LowerHemicontinuous.exists_continuous_selection]
+    match: same
+    note: >-
+      Mathlib describes the Fréchet space as a complete first countable locally convex real
+      topological vector space, which need not be a Hausdorff space.
+    checked: 2026-12-23

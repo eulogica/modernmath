@@ -325,6 +325,8 @@ stem	primary	secondary	note
 54-general-topology/81-bounded-continuous-maps	54C35	46E15 54D35 40A30	spaces of bounded continuous maps and of maps vanishing at infinity (54C35, 46E15); the one-point compactification (54D35); normally convergent series of maps (40A30)
 54-general-topology/82-stone-weierstrass	54C40	41A65 41A10 46E25	dense algebras of continuous functions (54C40, 46E25); approximation by the elements of an algebra or a lattice of functions (41A65); approximation by polynomials (41A10)
 54-general-topology/83-ideals-continuous-functions	54C40	46J10 46J20 54D35	ideals and homomorphisms of algebras of continuous functions (54C40, 46J10); maximal ideals (46J20); the Stone--\v{C}ech compactification (54D35)
+54-general-topology/88-semicontinuous-functions	54C30	26A15 54D30	semicontinuous functions with values in the real numbers or a linearly ordered set (54C30, 26A15); least values on compact sets (54D30)
+54-general-topology/89-set-valued-maps	54C60	54C65 54C20	upper and lower hemicontinuous set-valued maps (54C60); continuous selections (54C65); extension and lifting of continuous maps (54C20)
 54-general-topology/16-bases-countability	54D70	54D65	bases and subbases, first and second countability (54D70); separable spaces and separable sets (54D65)
 54-general-topology/17-sequential-spaces	54D55	54A20	sequential closure, Fréchet–Urysohn spaces and sequential spaces (54D55); cluster points and subsequences in first countable spaces (54A20)
 54-general-topology/18-lindelof-spaces	54D20		Lindelöf and hereditarily Lindelöf sets and spaces, and Lindelöf's theorem
