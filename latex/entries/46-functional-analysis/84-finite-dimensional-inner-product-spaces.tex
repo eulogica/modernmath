@@ -398,10 +398,11 @@ any dimension, by Bourbaki \cite[Chapter~V, \S2]{Bourbaki1987TVS}.
 
 % formalisation-note
 
-The statements on this page are formalised in Mathlib, in the files
+Most of this page is formalised in Mathlib, in the files
 \texttt{PiL2.lean} (by Joseph Myers, Sébastien Gouëzel, and Heather Macbeth),
 \texttt{Orthonormal.lean} (by Zhouhang Zhou, Sébastien Gouëzel, and Frédéric Dupuis), and
-\texttt{ProdL2.lean} (by Moritz Doll) of the folder \texttt{Mathlib/Analysis/InnerProductSpace}.
+\texttt{ProdL2.lean} (by Moritz Doll) of the folder \texttt{Mathlib/Analysis/InnerProductSpace}; the
+unitary matrices are in \texttt{Mathlib/LinearAlgebra/UnitaryGroup.lean} (by Shing Tak Lam).
 There $\mathbb{F}^n$ with its inner product is the type \texttt{EuclideanSpace}, and an orthonormal
 basis of a space $E$, of type \texttt{OrthonormalBasis}, is by definition an isometric isomorphism of
 $E$ onto such a space, so that the correspondence of
