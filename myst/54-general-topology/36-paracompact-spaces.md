@@ -230,10 +230,11 @@ Two of these questions were answered soon. Sorgenfrey showed in 1947 that the pr
 paracompact spaces need not be paracompact {cite:p}`Sorgenfrey1947`. A. H. Stone proved in 1948
 that every metrisable space is paracompact, and that for Hausdorff spaces paracompactness agrees
 with full normality, which Tukey had defined in 1940 by means of open covers and had proved for
-metrisable spaces ({cite}`StoneAH1948`; {cite}`Tukey1940`). In 1953 Michael characterised
-paracompact spaces among the regular spaces by conditions that look weaker, such as the
-existence of locally finite refinements by arbitrary sets {cite:p}`Michael1953Paracompact`. For
-these results see also p. 313 of {cite}`Engelking1989`.
+metrisable spaces (Theorems 1 and 2, and Corollary 1 to Theorem 1, of {cite}`StoneAH1948`;
+{cite}`Tukey1940`). In 1953 Michael characterised paracompact spaces among the regular spaces by
+conditions that look weaker, such as the existence of locally finite refinements by arbitrary
+sets {cite:p}`Michael1953Paracompact`. For these results see also p. 313 of
+{cite}`Engelking1989`.
 
 The text follows Dieudonné's paper, and Bourbaki (Chapter I, §9, no. 10 of {cite}`Bourbaki1989`)
 and Engelking (Section 5.1 of {cite}`Engelking1989`) for locally finite families and precise

@@ -380,10 +380,10 @@ The equivalences of {prf:ref}`thm-separable-metric-spaces` were found in 1914 as
 metric spaces. Engelking credits Gross with the equivalence of separability and the Lindelöf
 property, and Hausdorff with that of separability and the second axiom of countability (notes to
 Section 4.1 of {cite}`Engelking1989`). {prf:ref}`thm-stone-paracompact` was proved by A. H.
-Stone in 1948, for metrizable spaces {cite:p}`StoneAH1948`; it answered a question of Dieudonné,
-whose paper of 1944 introduced paracompact spaces and settled the case of a countable base
-{cite:p}`Dieudonne1944`. The short proof in the text was found by M. E. Rudin in 1969
-({cite}`RudinME1969`; notes to Section 4.4 of {cite}`Engelking1989`).
+Stone in 1948, for metrizable spaces (Corollary 1 to Theorem 1 of {cite}`StoneAH1948`); it
+answered a question of Dieudonné, whose paper of 1944 introduced paracompact spaces and settled
+the case of a countable base {cite:p}`Dieudonne1944`. The short proof in the text was found by
+M. E. Rudin in 1969 ({cite}`RudinME1969`; notes to Section 4.4 of {cite}`Engelking1989`).
 
 The text follows the first section of the fourth chapter of Engelking's book
 {cite:p}`Engelking1989`, which treats metrics. The first four conditions of

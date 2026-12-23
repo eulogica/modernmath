@@ -180,12 +180,12 @@ The first paper that mentions $k$-spaces seems to be one of Gale, of 1950 {cite:
 attributes the notion and its name to Hurewicz, who gave seminars on the subject in Princeton in
 1948 and 1949 (p. 114 of {cite}`EscardoLawsonSimpson2004`). Gale defined the Hausdorff
 $k$-spaces as in {prf:ref}`prop-compactly-coherent-criteria` (b), and proved that locally
-compact spaces and first countable spaces are examples. In 1952 Dowker found two $k$-spaces
-whose product is not a $k$-space {cite:p}`Dowker1952`. In 1954 Cohen characterised the Hausdorff
-$k$-spaces as the Hausdorff spaces that are quotients of locally compact ones, and introduced
-the space $kX$ {cite:p}`Cohen1954`. The criterion for continuous maps on compact subsets is in
-Kelley's book of 1955 {cite:p}`Kelley1975`. These credits are given by Engelking (p. 155 of
-{cite}`Engelking1989`).
+compact spaces and first countable spaces are examples (pp. 303–304 of {cite}`Gale1950`). In
+1952 Dowker found two $k$-spaces whose product is not a $k$-space {cite:p}`Dowker1952`. In 1954
+Cohen characterised the Hausdorff $k$-spaces as the Hausdorff spaces that are quotients of
+locally compact ones, and introduced the space $kX$ {cite:p}`Cohen1954`. The criterion for
+continuous maps on compact subsets is in Kelley's book of 1955 {cite:p}`Kelley1975`. These
+credits are given by Engelking (p. 155 of {cite}`Engelking1989`).
 
 The notion became important in algebraic topology with the paper of 1967 in which Steenrod
 proposed the compactly generated Hausdorff spaces as a convenient category of spaces

@@ -264,9 +264,9 @@ this property characterises regular spaces {cite:p}`BourbakiDieudonne1939`.
 The condition that defines the completely regular spaces was stated by Urysohn in 1925, without
 a name {cite:p}`Urysohn1925`. Tychonoff named these spaces in 1930, showed that they are the
 subspaces of compact Hausdorff spaces, and gave an example of a regular space that is not
-completely regular {cite:p}`Tychonoff1930`. In 1940 Tukey proposed to call them Tychonoff spaces
-(pp. 264–265 of {cite}`HerrlichStrecker1997`). For the origin of the separation axioms see also
-Engelking's notes (p. 47 of {cite}`Engelking1989`).
+completely regular (p. 545, Satz II, and pp. 553–556 of {cite}`Tychonoff1930`). In 1940 Tukey
+proposed to call them Tychonoff spaces (pp. 264–265 of {cite}`HerrlichStrecker1997`). For the
+origin of the separation axioms see also Engelking's notes (p. 47 of {cite}`Engelking1989`).
 
 The text follows Section 14 of Willard's book {cite:p}`Willard1970` and Chapter 4 of Kelley's
 book {cite:p}`Kelley1975`, the latter for completely regular spaces. In these two books regular

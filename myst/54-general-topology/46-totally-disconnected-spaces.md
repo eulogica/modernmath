@@ -191,7 +191,7 @@ proved it for compact Hausdorff spaces in 1939 {cite:p}`Vedenissoff1939`, and
 {prf:ref}`thm-locally-compact-totally-disconnected` is the version for locally compact spaces in
 the books of Engelking and Willard. Meanwhile M. H. Stone had shown in 1937 that the totally
 disconnected locally compact Hausdorff spaces correspond to the Boolean rings, and had named
-them Boolean spaces {cite:p}`Stone1937`.
+them Boolean spaces (p. 375 and Theorem 4 of {cite}`Stone1937`).
 
 The terminology has not settled. Bourbaki (Chapter I, §11, no. 5 of {cite}`Bourbaki1989`) and
 Willard (Definition 29.1 of {cite}`Willard1970`) use the words “totally disconnected” as they

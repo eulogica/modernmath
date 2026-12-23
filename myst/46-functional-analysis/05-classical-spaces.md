@@ -121,14 +121,14 @@ space of the continuous functions on an interval, with the distance given by the
 studied by Fréchet in 1906 {cite:p}`Frechet1906`.
 
 Part (1) of {prf:ref}`thm-ck-classification` is in Banach's book of 1932 for metrizable spaces
-{cite:p}`Banach1932`, and Stone proved it in general in 1937 {cite:p}`Stone1937`. Banach also
-asked in the book whether the spaces of continuous functions on an interval and on a square are
-isomorphic. Miljutin's theorem answers this question. Miljutin proved it in a thesis of 1952,
-but it was published only in 1966, at the suggestion of Pełczyński {cite:p}`Miljutin1966`. The
-spaces $C(K)$ for countable compact spaces $K$ had been classified by Bessaga and Pełczyński in
-1960 {cite:p}`BessagaPelczynski1960`. That $L^\infty[0,1]$ is isomorphic to $\ell^\infty$ was
-shown by Pełczyński in 1958 {cite:p}`Pelczynski1958`. See Chapter 4 of the book of Albiac and
-Kalton for these credits {cite:p}`AlbiacKalton2006`.
+{cite:p}`Banach1932`, and Stone proved it in general in 1937 (Theorem 83 of {cite}`Stone1937`).
+Banach also asked in the book whether the spaces of continuous functions on an interval and on
+a square are isomorphic. Miljutin's theorem answers this question. Miljutin proved it in a
+thesis of 1952, but it was published only in 1966, at the suggestion of Pełczyński
+{cite:p}`Miljutin1966`. The spaces $C(K)$ for countable compact spaces $K$ had been classified
+by Bessaga and Pełczyński in 1960 {cite:p}`BessagaPelczynski1960`. That $L^\infty[0,1]$ is
+isomorphic to $\ell^\infty$ was shown by Pełczyński in 1958 {cite:p}`Pelczynski1958`. See
+Chapter 4 of the book of Albiac and Kalton for these credits {cite:p}`AlbiacKalton2006`.
 
 The definitions follow the book of Davidson {cite:p}`Davidson2025`, and the results on
 separability the books of Brezis {cite:p}`Brezis2011` and of Albiac and Kalton. Brezis proves

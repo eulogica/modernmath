@@ -205,7 +205,7 @@ space is the inverse limit of a system of finite discrete spaces, as in
 {prf:ref}`thm-discrete-quotients-compact`, is an exercise in Bourbaki (Chapter II, §4, Exercise
 22 of {cite}`Bourbaki1989`), which suggests the partitions into open sets. These spaces and
 their clopen subsets had been matched with the Boolean rings with unit by M. H. Stone in 1937
-{cite:p}`Stone1937`.
+(Theorems 1 and 4 of {cite}`Stone1937`).
 
 The analogue for groups is older. Krull made the Galois group of an infinite algebraic extension
 into a topological group in 1928 {cite:p}`Krull1928`, and this group is determined by the finite
