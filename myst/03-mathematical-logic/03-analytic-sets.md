@@ -4,7 +4,10 @@
 Continuous images of Borel sets need not be Borel. They form the class of
 analytic sets, the next step of complexity after the Borel sets. Souslin's
 theorem identifies the Borel sets as the analytic sets with analytic
-complements, and it is the main tool for showing that a set is Borel.
+complements, and it is the main tool for showing that a set is Borel. One
+consequence is that a Borel map from a standard Borel space onto a countably
+separated space determines the measurable sets of that space
+({prf:ref}`thm-borel-surjection`).
 
 :::{prf:definition} Analytic and coanalytic sets
 :label: def-analytic
@@ -89,6 +92,43 @@ Borel map has a Borel graph. If $A\subseteq Y$ is Borel, then
 $f^{-1}(A)=\mathrm{proj}_X(G\cap(X\times A))$ and
 $X\setminus f^{-1}(A)=\mathrm{proj}_X(G\cap(X\times(Y\setminus A)))$ are both
 analytic, so $f^{-1}(A)$ is Borel by {prf:ref}`thm-souslin`.
+:::
+
+:::{prf:theorem} Borel maps onto countably separated spaces
+:label: thm-borel-surjection
+
+Let $X$ be a standard Borel space, let $(Z,\mathcal{T})$ be a measurable space, and let
+$f\colon X\to Z$ be a measurable map such that $f(X)$, with the $\sigma$-algebra
+$\mathcal{T}|f(X)=\{T\cap f(X):T\in\mathcal{T}\}$, is countably separated.
+
+1. For $S\subseteq Z$, the set $f^{-1}(S)$ is Borel if and only if
+   $S\cap f(X)\in\mathcal{T}|f(X)$. If $f(X)\in\mathcal{T}$, this holds if and only if
+   $S\cap f(X)\in\mathcal{T}$. So if $f$ is surjective, $f^{-1}(S)$ is Borel if and only if
+   $S\in\mathcal{T}$.
+1. Let $W$ be a measurable space and $g\colon Z\to W$ a map. Then $g\circ f$ is measurable if
+   and only if the restriction of $g$ to $f(X)$ is measurable. So if $f$ is surjective,
+   $g\circ f$ is measurable if and only if $g$ is measurable.
+
+If $\mathcal{T}|f(X)$ is countably generated, (1) follows from Blackwell's theorem
+(Theorem 8.6.7 of {cite}`Cohn2013`), which Srivastava calls the Blackwell–Mackey theorem
+(Theorem 4.5.7 of {cite}`Srivastava1998`): a Borel set that is a union of atoms of a countably
+generated $\sigma$-algebra $\mathcal{A}$ of Borel sets belongs to $\mathcal{A}$.
+:::
+
+:::{prf:proof}
+The argument is that of the proof of Theorem 8.6.7 of {cite}`Cohn2013`. (1) As
+$f^{-1}(S)=f^{-1}(S\cap f(X))$, we may replace $Z$ by $f(X)$ and assume that $f$ is surjective
+and $Z$ is countably separated. If $S\in\mathcal{T}$, then $f^{-1}(S)$ is Borel, as $f$ is
+measurable. Conversely, let $f^{-1}(S)$ be Borel. By
+{prf:ref}`prop-countably-generated` there is a measurable injection
+$h\colon Z\to2^{\mathbb{N}}$. The map $h\circ f$ is Borel, so the sets
+$h(S)=(h\circ f)(f^{-1}(S))$ and $h(Z\setminus S)=(h\circ f)(X\setminus f^{-1}(S))$ are analytic
+({prf:ref}`def-analytic` and {prf:ref}`prop-analytic-closure`). They are disjoint,
+as $h$ is injective. {prf:ref}`thm-lusin-separation` gives a Borel set
+$C\subseteq2^{\mathbb{N}}$ with $h(S)\subseteq C$ and $C\cap h(Z\setminus S)=\emptyset$. So
+$S=h^{-1}(C)\in\mathcal{T}$. If $f(X)\in\mathcal{T}$, then $\mathcal{T}|f(X)$ consists of the sets
+in $\mathcal{T}$ that are contained in $f(X)$. (2) Apply (1) to the sets $S=g^{-1}(B)$ for the
+measurable sets $B\subseteq W$.
 :::
 
 :::{prf:theorem} Perfect set theorem for analytic sets
