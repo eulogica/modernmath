@@ -1792,3 +1792,262 @@ def:weak-star-topology:
       characterises convergence, for filters and so for nets. The comparison
       with σ(X*,X**) is not stated.
     checked: 2026-12-21
+
+prop:finite-orthonormal-bases:
+  - decl: [exists_orthonormalBasis, stdOrthonormalBasis, OrthonormalBasis.toBasis, OrthonormalBasis.mk, OrthonormalBasis.mkOfOrthogonalEqBot, Module.Basis.toOrthonormalBasis, basisOfOrthonormalOfCardEqFinrank, Orthonormal.exists_orthonormalBasis_extension, Orthonormal.exists_orthonormalBasis_extension_of_card_eq]
+    match: same
+    note: >-
+      Mathlib's OrthonormalBasis ι 𝕜 E, for a finite index type ι, is a linear
+      isometric equivalence of E onto EuclideanSpace 𝕜 ι. Item (1) is
+      exists_orthonormalBasis and stdOrthonormalBasis, the latter indexed by Fin
+      (finrank 𝕜 E), with toBasis, the underlying basis of the vector space. For
+      (2), an orthonormal family is an orthonormal basis if it spans (mk), if the
+      orthogonal complement of its span is trivial (mkOfOrthogonalEqBot), if it is
+      a basis (toOrthonormalBasis), or if it has as many members as the dimension
+      (basisOfOrthonormalOfCardEqFinrank, for a non-empty index type). Item (3) is
+      exists_orthonormalBasis_extension, for sets, and
+      exists_orthonormalBasis_extension_of_card_eq, for a family that is
+      orthonormal on a subset of the index type.
+    checked: 2026-12-23
+
+prop:orthonormal-coordinates:
+  - decl: [OrthonormalBasis, OrthonormalBasis.repr_apply_apply, OrthonormalBasis.sum_repr', OrthonormalBasis.sum_inner_mul_inner, OrthonormalBasis.sum_sq_norm_inner_right, OrthonormalBasis.norm_le_card_mul_iSup_norm_inner, OrthonormalBasis.map, OrthonormalBasis.equiv, OrthonormalBasis.equiv_apply_basis]
+    match: same
+    note: >-
+      Mathlib defines an orthonormal basis as its coordinate map, the linear
+      isometric equivalence b.repr of E onto EuclideanSpace 𝕜 ι, so the
+      correspondence of (2) is the definition; b.repr v i = ⟪b i, v⟫
+      (repr_apply_apply). Mathlib's inner product is linear in the second
+      variable, so ⟪b i, v⟫ is ⟨v, e_i⟩ here. Item (1) is sum_repr',
+      sum_inner_mul_inner, and sum_sq_norm_inner_right. The second inequality of
+      (3) is norm_le_card_mul_iSup_norm_inner; the first is the Cauchy–Schwarz
+      inequality. Item (4) is OrthonormalBasis.map, and OrthonormalBasis.equiv
+      with equiv_apply_basis.
+    checked: 2026-12-23
+
+ex:finite-orthonormal-bases:
+  - decl: [EuclideanSpace.basisFun, EuclideanSpace.orthonormal_single, EuclideanSpace.norm_eq, EuclideanSpace.dist_eq, finrank_euclideanSpace_fin, FiniteDimensional.orthonormalBasisSingleton, orthonormalBasis_one_dim, Complex.orthonormalBasisOneI, Complex.isometryOfOrthonormal, Complex.isometryOfOrthonormal_apply]
+    match: partial
+    note: >-
+      The standard basis is EuclideanSpace.basisFun. In dimension one,
+      orthonormalBasisSingleton is the orthonormal basis formed by a unit vector
+      v, and orthonormalBasis_one_dim says that an orthonormal basis of ℝ over ℝ
+      is 1 or -1; the description of all orthonormal bases of a one-dimensional
+      space over 𝕜 is not stated. Complex.orthonormalBasisOneI is the basis 1, i
+      of ℂ over ℝ, and Complex.isometryOfOrthonormal the isometric isomorphism of
+      (3).
+    checked: 2026-12-23
+
+prop:projection-orthonormal-basis:
+  - decl: [OrthonormalBasis.orthogonalProjectionOnto_apply_eq_sum, OrthonormalBasis.starProjection_eq_sum_rankOne, OrthonormalBasis.sum_rankOne_eq_id]
+    match: partial
+    note: >-
+      For a submodule U with an orthogonal projection and an orthonormal basis b
+      of U, the projection of x is ∑ i, ⟪b i, x⟫ • b i, and as an operator it is
+      the sum of the rank-one operators of the b i, in every inner product space
+      (starProjection_eq_sum_rankOne). Item (3) is sum_rankOne_eq_id. The formula
+      for the distance of x from its projection is not part of these declarations.
+    checked: 2026-12-23
+
+prop:orthonormal-basis-direct-sum:
+  - decl: [Pi.orthonormalBasis, OrthonormalBasis.prod, DirectSum.IsInternal.isometryL2OfOrthogonalFamily, DirectSum.IsInternal.collectedOrthonormalBasis, DirectSum.IsInternal.subordinateOrthonormalBasis, Submodule.orthogonalDecomposition, Submodule.finrank_add_finrank_orthogonal]
+    match: same
+    note: >-
+      Item (1) is Pi.orthonormalBasis, for a finite family of spaces and the
+      Hilbert sum PiLp 2, and OrthonormalBasis.prod for two spaces, with the sum
+      WithLp 2 (E × F). Item (2) is isometryL2OfOrthogonalFamily,
+      collectedOrthonormalBasis, and subordinateOrthonormalBasis, for an internal
+      direct sum of pairwise orthogonal submodules. Item (3) is the case of a
+      submodule and its orthogonal complement: orthogonalDecomposition is the
+      isometric isomorphism onto WithLp 2 (K × Kᗮ), and
+      finrank_add_finrank_orthogonal the formula for the dimensions.
+    checked: 2026-12-23
+
+def:unitary-matrix:
+  - decl: [Matrix.unitaryGroup, Matrix.orthogonalGroup, Matrix.mem_unitaryGroup_iff, Matrix.mem_unitaryGroup_iff']
+    match: definition
+    note: >-
+      Matrix.unitaryGroup n α is the submonoid of the square matrices A over a
+      commutative star ring α with star A * A = 1 and A * star A = 1, where star
+      is the conjugate transpose, and each of the two equations suffices
+      (mem_unitaryGroup_iff and mem_unitaryGroup_iff'). Matrix.orthogonalGroup n R
+      is the same with the trivial star of R.
+    checked: 2026-12-23
+
+prop:rows-columns-inner-products:
+  - decl: [inner_matrix_col_col, inner_matrix_row_row]
+    match: partial
+    note: >-
+      Item (1): the inner product of the i-th column of A and the j-th column of B
+      is the entry (Aᴴ * B) i j, and that of the i-th row of A and the j-th row of
+      B is (B * Aᴴ) j i, for Mathlib's inner product, which is linear in the
+      second variable. Items (2) and (3), which follow, are not stated.
+    checked: 2026-12-23
+
+prop:orthonormal-change-of-basis:
+  - decl: [OrthonormalBasis.toMatrix_orthonormalBasis_mem_unitary, OrthonormalBasis.toMatrix_orthonormalBasis_mem_orthogonal, OrthonormalBasis.toMatrix_orthonormalBasis_conjTranspose_mul_self, OrthonormalBasis.det_to_matrix_orthonormalBasis, OrthonormalBasis.det_to_matrix_orthonormalBasis_real]
+    match: partial
+    note: >-
+      The matrix that expresses an orthonormal basis b in an orthonormal basis a
+      is unitary, orthogonal over ℝ, and its determinant has absolute value 1, and
+      is 1 or -1 over ℝ. The converse in (1), that a unitary matrix takes an
+      orthonormal basis to an orthonormal basis, and the formula of (2) are not
+      part of these declarations.
+    checked: 2026-12-23
+
+prop:matrices-of-isometries:
+  - decl: [LinearMap.isometryOfOrthonormal, LinearIsometryEquiv.toMatrix_mem_unitaryGroup]
+    match: partial
+    note: >-
+      A linear map that takes a basis that is orthonormal to an orthonormal family
+      is a linear isometry (isometryOfOrthonormal), and the matrix of a linear
+      isometric equivalence in two orthonormal bases with the same index type is
+      unitary (toMatrix_mem_unitaryGroup). The converse of the second statement
+      and the determinant of an isometry are not part of these declarations.
+    checked: 2026-12-23
+
+prop:rank-one-matrix:
+  - decl: [InnerProductSpace.toMatrix_rankOne, InnerProductSpace.symm_toEuclideanLin_rankOne]
+    match: general
+    note: >-
+      rankOne 𝕜 x y is the operator z ↦ ⟪y, z⟫ • x, which is the operator θ here with the same x and y. Its
+      matrix in an orthonormal basis b' of the source and any basis b of the
+      target is vecMulVec (b.repr x) (star (b'.repr y)), the product of a column
+      and a row. The second declaration is the case of the standard bases.
+    checked: 2026-12-23
+
+prop:extension-of-isometries:
+  - decl: [LinearIsometry.extend, LinearIsometry.extend_apply]
+    match: partial
+    note: >-
+      Item (1): for a submodule S of a finite-dimensional inner product space V, a
+      linear isometry of S into V extends to a linear isometry of V into V, which
+      is surjective, V being finite-dimensional. Item (2), the case of the span of
+      an orthonormal family, is not stated.
+    checked: 2026-12-23
+
+def:weak-operator-topology:
+  - decl: [ContinuousLinearMapWOT, ContinuousLinearMapWOT.inducingFn, ContinuousLinearMapWOT.instTopologicalSpace, ContinuousLinearMapWOT.continuous_dual_apply, PointwiseConvergenceCLM]
+    match: definition
+    note: >-
+      E →SWOT[σ] F is a type copy of the space E →SL[σ] F of continuous semilinear
+      maps, with the topology induced by the map A ↦ (y (A x)) into the product of
+      copies of the scalar field indexed by the pairs (x, y), with x in E and y in
+      the dual of F. The spaces are topological vector spaces over normed fields.
+      The strong operator topology is that of PointwiseConvergenceCLM.
+    checked: 2026-12-23
+
+prop:wot-convergence:
+  - decl: [ContinuousLinearMapWOT.tendsto_iff_forall_dual_apply_tendsto, ContinuousLinearMapWOT.le_nhds_iff_forall_dual_apply_le_nhds, ContinuousLinearMapWOT.continuous_of_dual_apply_continuous, ContinuousLinearMapWOT.continuous_dual_apply, ContinuousLinearMapWOT.isInducing_inducingFn, ContinuousLinearMapWOT.isEmbedding_inducingFn, ContinuousLinearMapWOT.ext_dual, ContinuousLinearMapWOT.instT3Space]
+    match: same
+    note: >-
+      Item (1) is tendsto_iff_forall_dual_apply_tendsto, for filters instead of
+      nets, and (2) is continuous_of_dual_apply_continuous with
+      continuous_dual_apply. For (3), if the dual of F separates points
+      (SeparatingDual), the map into the product is an embedding
+      (isEmbedding_inducingFn) and the space is a T₃ space, that is, regular and
+      Hausdorff.
+    checked: 2026-12-23
+
+prop:wot-seminorms:
+  - decl: [ContinuousLinearMapWOT.seminorm, ContinuousLinearMapWOT.seminormFamily, ContinuousLinearMapWOT.withSeminorms, ContinuousLinearMapWOT.hasBasis_seminorms, ContinuousLinearMapWOT.instLocallyConvexSpace, ContinuousLinearMapWOT.instContinuousSMul, ContinuousLinearMapWOT.instIsTopologicalAddGroup]
+    match: same
+    note: >-
+      withSeminorms says that the topology is that of the family of seminorms A ↦
+      ‖y (A x)‖. The base of neighbourhoods of 0 is hasBasis_seminorms, made of
+      the balls of finite suprema of these seminorms, and local convexity is
+      instLocallyConvexSpace, stated over ℝ. The Hausdorff property is part of
+      ContinuousLinearMapWOT.instT3Space.
+    checked: 2026-12-23
+
+prop:wot-comparison:
+  - decl: [ContinuousLinearMapWOT.continuous_ofCLM, ContinuousLinearMap.WOTofCLM]
+    match: partial
+    note: >-
+      The part of (1) that compares the weak operator topology with the topology
+      of bounded convergence, which is Mathlib's topology on E →SL[σ] F and for
+      normed spaces that of the operator norm. The comparison with the strong
+      operator topology and items (2) and (3) are not stated.
+    checked: 2026-12-23
+
+prop:wot-composition:
+  - decl: [ContinuousLinearMapWOT.comp, ContinuousLinearMapWOT.continuous_precomp, ContinuousLinearMapWOT.continuous_postcomp, ContinuousLinearMapWOT.precompCLM, ContinuousLinearMapWOT.postcompCLM]
+    match: partial
+    note: >-
+      Item (1), for semilinear maps; precompCLM and postcompCLM are the two maps
+      as continuous linear (semilinear) maps. Item (2), on bounded nets, is not
+      stated.
+    checked: 2026-12-23
+
+prop:wot-hilbert:
+  - decl: [ContinuousLinearMapWOT.ext_inner, ContinuousLinearMapWOT.tendsto_iff_forall_inner_apply_tendsto, ContinuousLinearMapWOT.continuous_iff, ContinuousLinearMapWOT.continuousAt_iff, ContinuousLinearMapWOT.star_apply]
+    match: partial
+    note: >-
+      Item (1), with Mathlib's inner product ⟪y, A x⟫, which is ⟨Ax, y⟩ here. For
+      (2) Mathlib has the case H = K, an instance of ContinuousStar for F →WOT[𝕜]
+      F, where the star of A is its adjoint (star_apply). Item (3) is not stated.
+    checked: 2026-12-23
+
+def:operator-topologies:
+  - decl: [ContinuousLinearMapWOT, ContinuousLinearMapWOT.continuous_iff, ContinuousLinearMapWOT.tendsto_iff_forall_inner_apply_tendsto, PointwiseConvergenceCLM]
+    match: definition
+    note: >-
+      For a Hilbert space H, H →WOT[ℂ] H is the space of bounded operators with
+      the weak operator topology, described by the functions A ↦ ⟪y, A x⟫, which
+      is ⟨Ax, y⟩ here (continuous_iff and tendsto_iff_forall_inner_apply_tendsto).
+      The strong operator topology is that of PointwiseConvergenceCLM. See
+      Definition~\ref{def:weak-operator-topology} for the general case.
+    checked: 2026-12-23
+
+prop:underlying-real-hilbert-space:
+  - decl: ClosedSubmodule.inner_real_eq_re_inner
+    match: partial
+    note: >-
+      Mathlib has an instance, in the namespace ClosedSubmodule, that makes a
+      complex inner product space H an inner product space over ℝ with inner ℝ x y
+      = ⟪x, y⟫.re; this declaration is the formula. The other statements are not
+      separate declarations.
+    checked: 2026-12-23
+
+def:symplectic-complement:
+  - decl: [ClosedSubmodule.symplComp, ClosedSubmodule.mem_symplComp_iff]
+    match: definition
+    note: >-
+      For a closed real submodule S, symplComp S is the orthogonal complement of
+      iS for the real inner product, and mem_symplComp_iff says that it consists
+      of the x with ⟪y, x⟫.im = 0 for every y in S. Here the complement is defined
+      for every subset.
+    checked: 2026-12-23
+
+prop:symplectic-complement:
+  - decl: [ClosedSubmodule.mulI, ClosedSubmodule.mulI_orthogonal_eq_symplComp, ClosedSubmodule.mulI_orthogonal, ClosedSubmodule.mulI_symplComp, ClosedSubmodule.symplComp_symplComp_eq, ClosedSubmodule.symplComp_sup, ClosedSubmodule.symplComp_inf, ClosedSubmodule.mulI_mulI_eq, ClosedSubmodule.involutive_mulI, ClosedSubmodule.mulI_sup, ClosedSubmodule.mulI_inf]
+    match: partial
+    note: >-
+      For closed real submodules, where S ⊔ T is the closure of the sum. mulI S is
+      iS. Item (1) is mulI_orthogonal_eq_symplComp, mulI_orthogonal, and
+      mulI_symplComp; (3) is symplComp_symplComp_eq, for complete H; (4) is
+      symplComp_sup and symplComp_inf; and (5) is mulI_mulI_eq, mulI_inf, and
+      mulI_sup. The statements for sets that are not closed submodules are not in
+      Mathlib.
+    checked: 2026-12-23
+
+def:standard-subspace:
+  - decl: StandardSubspace
+    match: definition
+    note: >-
+      A structure: a closed real submodule S of a complex inner product space with
+      S ⊓ iS = ⊥ (IsSeparating) and S ⊔ iS = ⊤ (IsCyclic), where the supremum of
+      closed submodules is the closure of the sum. Mathlib has no separate
+      definitions of cyclic and of separating subspaces.
+    checked: 2026-12-23
+
+prop:standard-symplectic-complement:
+  - decl: [StandardSubspace.symplComp, StandardSubspace.mulI, StandardSubspace.symplComp_symplComp_eq, StandardSubspace.involutive_symplComp]
+    match: partial
+    note: >-
+      The symplectic complement of a standard subspace, and its multiple by i, are
+      standard subspaces (StandardSubspace.symplComp, for complete H, and
+      StandardSubspace.mulI), and the double symplectic complement is the subspace
+      itself. The equivalences of (2) for cyclic and for separating subspaces, and
+      (1) and (3), are not stated.
+    checked: 2026-12-23
