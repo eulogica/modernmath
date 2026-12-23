@@ -163,11 +163,14 @@ bases, which consist of the smallest neighbourhoods of the points, and noted tha
 results hold for spaces with only finitely many open sets (Sections 1 and 2 of {cite}`Stong1966`).
 McCord introduced the name *$A$-spaces* for the spaces on this page, and proved that every $T_0$
 space of this kind is weakly homotopy equivalent to a simplicial complex whose vertices are the
-points of the space (Theorem 2 of {cite}`McCord1966`). The first systematic study of their
-topological properties, with most of the results of this page for $T_0$ spaces, is the paper of
-Arenas of 1999, which was motivated by digital topology {cite:p}`Arenas1999`. The Krull dimension
-of a partially ordered set with this topology was determined by Wiederhold and Wilson, who defined
-the Krull dimension by means of the prime filters of the lattice of closed sets
+points of the space (Theorem 2 of {cite}`McCord1966`). In a paper of 1999, after these spaces had
+become relevant for digital topology, Arenas studied their topological properties systematically.
+The paper contains the statements on subspaces and finite products in
+{prf:ref}`prop-alexandrov-constructions` and, for $T_0$ spaces, the correspondence with partially
+ordered sets, first countability, local path-connectedness, and the equivalence of connectedness
+and path-connectedness (Section 2 of {cite}`Arenas1999`). The Krull dimension of a partially
+ordered set with this topology was determined by Wiederhold and Wilson, who defined the Krull
+dimension by means of the prime filters of the lattice of closed sets
 {cite:p}`WiederholdWilson1996`. The characterisation of the Noetherian upper set topologies is in
 the book of Goubault-Larrecq (Proposition 9.7.17 of {cite}`GoubaultLarrecq2013`).
 
