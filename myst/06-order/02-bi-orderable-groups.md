@@ -16,8 +16,7 @@ A *bi-order* of a group $G$ is a strict total order $<$ of $G$ such that
 $g<h$ implies $fg<fh$ and $gf<hf$ for all $f,g,h\in G$; the group is
 *bi-orderable* if it admits one, and $(G,<)$ is then an *ordered
 group*. The bi-orderable
-groups are also called orderable groups, or O-groups
-({prf:ref}`def-o-group`), and the ordered groups are also called fully ordered or totally
+groups are also called orderable groups, or O-groups (see also {prf:ref}`def-o-group`), and the ordered groups are also called fully ordered or totally
 ordered groups.
 :::
 

@@ -711,8 +711,10 @@ Let $\Gamma$ be a Bratteli graph and $L$ an ideal of $\Gamma$.
 1. The ideal $J_L$ of $A_\Gamma$ is a scattered C*-algebra if and only if $U_L$ is countable. In particular $A_\Gamma$ is scattered if and only if
    $\Gamma_\infty$ is countable.
 2. The ideal $J_L$ is nonzero and elementary if and only if $U_L$ is nonempty and countable and all the paths in $U_L$ have the same end. In particular
-   $A_\Gamma$ is nonzero and elementary if and only if $\Gamma_\infty$ is countable and $\operatorname{End}(\Gamma)$ has exactly one point. The second statement has an analogue for Bratteli
-diagrams, which is described in {prf:ref}`rem-lazar-taylor-diagrams`.
+   $A_\Gamma$ is nonzero and elementary if and only if $\Gamma_\infty$ is countable and $\operatorname{End}(\Gamma)$ has exactly one point.
+
+The second statement has an analogue for Bratteli
+diagrams (see also {prf:ref}`rem-lazar-taylor-diagrams`).
 :::
 
 :::{prf:proof}

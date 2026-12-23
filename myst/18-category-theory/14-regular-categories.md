@@ -60,7 +60,7 @@ have coequalisers there, and a morphism with that kernel pair factors through
 the coequaliser. A regular category is *exact*, or Barr-exact, if
 every equivalence relation in it is effective. An *exact
 subcategory* of an exact category is a regular subcategory that is exact. Exact categories in this
-sense are different from the Quillen-exact categories of {prf:ref}`def-exact-structure`.
+sense are different from the Quillen-exact categories (compare {prf:ref}`def-exact-structure`).
 :::
 
 :::{prf:theorem}

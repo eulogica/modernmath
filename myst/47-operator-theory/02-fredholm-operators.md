@@ -267,8 +267,7 @@ The text follows Section 5.3 of the book of Davidson {cite:p}`Davidson2025`, whe
 $X=Y$, the index of a product is computed with chosen complements, and the shifts are an example
 (Example 5.3.3(2) of {cite}`Davidson2025`). Brezis lists the main properties without proof; of
 {prf:ref}`thm-fredholm-characterisations` the list has the implications from (1) to (2) and from
-(4) to (1) (Comments on Chapter 6 of {cite}`Brezis2011`). Bourbaki works with Hausdorff locally
-convex spaces, takes invertibility modulo operators of finite rank as the definition, and gives
+(4) to (1) (Comments on Chapter 6 of {cite}`Brezis2011`). Bourbaki works mostly with locally convex spaces, takes invertibility modulo operators of finite rank as the definition, and gives
 the index the opposite sign (Chapter III, Section 3 of {cite}`Bourbaki2023Spectral`).
 
 % formalisation-note

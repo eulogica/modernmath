@@ -1033,7 +1033,7 @@ inner by {prf:ref}`thm-simple-derivations`;
 for the infinite-dimensional CAR algebra its inner automorphism
 group is a nonclosed $F_\sigma$ subgroup, giving $q=\tfrac12$.
 The exact tuple follows from the principal comparison and the
-low list; it is also part of {prf:ref}`thm-la-dlc-small-values`. In particular, the assertion $d=q$ must
+low list (see also {prf:ref}`thm-la-dlc-small-values`). In particular, the assertion $d=q$ must
 exclude $d=0$.
 :::
 
@@ -3345,10 +3345,12 @@ $$ (eq-afs-cartan-sequence-coboundaries)
 :::
 
 :::{prf:proof}
-Here the first space has the product topology. Indeed, a compact subset
-of $R$ meets only finitely many nonunit arrows, and every cocycle is zero
-(respectively one) on units and is determined on inverse arrows by its
-value on the chosen orientation.
+Every cocycle is zero (respectively one) on units and is determined on
+inverse arrows by its value on the chosen orientation. Since the nonunit
+arrows form a discrete component of $R$, the values on the chosen arrows can
+be prescribed arbitrarily, which gives the two identifications. The first
+space has the product topology, because a compact subset of $R$ meets only
+finitely many nonunit arrows.
 Let $f\in C(X,F)$ and let $h$ be its restriction to $Y$. The function $\widetilde h$ on $X$ that is $h$ on $Y$ and $h(r_i(s_m))$ at $(m,i)$ is continuous. Subtracting it from $f$, or dividing $f$ by it, gives a
 continuous function on $X$ that is zero, or one, on $Y$, so its values at the isolated points $(m,i)$ tend
 to zero, or to one. Hence the coboundary of $f$ is, written additively,
