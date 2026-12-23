@@ -7,13 +7,13 @@ the spaces whose topology is defined by a family of seminorms. Normed spaces,
 products of copies of the scalar field and the weak topologies of
 [](#sec-dual-pairs) are examples.
 
-In this entry and in the three that follow it ([](#sec-bounded-sets), [](#sec-dual-pairs) and
+On this page and in the three that follow it ([](#sec-bounded-sets), [](#sec-dual-pairs) and
 [](#sec-barrelled-spaces)) a *topological vector space* need not be Hausdorff; the Hausdorff
 property is assumed where it is needed. The scalar field $\mathbb{F}$ is $\mathbb{R}$ or
 $\mathbb{C}$, and the *dual* $E^*$ of a topological vector space $E$ is the space of continuous
 linear functionals on $E$.
 
-This entry contains topological vector spaces ({prf:ref}`def-topological-vector-space`);
+This page contains topological vector spaces ({prf:ref}`def-topological-vector-space`);
 balanced, absorbent and absolutely convex sets ({prf:ref}`def-balanced-absorbent` and
 {prf:ref}`prop-balanced-sets`), their hulls and cores ({prf:ref}`def-balanced-hull` and
 {prf:ref}`prop-balanced-hulls`) and the balanced neighbourhoods of the origin
@@ -509,7 +509,7 @@ and the core of Bourbaki {cite:p}`Bourbaki1987TVS`.
 
 % formalisation-note
 
-The formalisation links in this entry point to Mathlib, including the files
+The formalisation links on this page point to Mathlib, including the files
 `Basic.lean` (by Jean Lo, Bhavik Mehta and Yaël Dillies),
 `BalancedCoreHull.lean`, `AbsConvex.lean` and `AbsConvexOpen.lean`
 (by Moritz Doll) and `WithSeminorms.lean` (by Moritz Doll and Anatole Dedecker) of

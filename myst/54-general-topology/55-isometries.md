@@ -147,7 +147,7 @@ spaces and linear maps is {prf:ref}`thm-banach-mazur-universal`.
 
 The definitions follow Bridson and Haefliger (Chapter I.1 of {cite}`BridsonHaefliger1999`).
 Engelking calls the isometric maps of metric spaces isometries, and the isometries of this
-section isometries onto (Section 4.1, p. 253 of {cite}`Engelking1989`). For metric spaces the
+page isometries onto (Section 4.1, p. 253 of {cite}`Engelking1989`). For metric spaces the
 embedding is in the book of Benyamini and Lindenstrauss (Lemma 1.1(i) of
 {cite}`BenyaminiLindenstrauss2000`). Congruent and similar families are treated as in Mathlib.
 

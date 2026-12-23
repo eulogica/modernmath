@@ -9,7 +9,7 @@ soon as the homogeneous equation $\lambda x-Kx=0$ has only the solution $x=0$, a
 square matrix. A diagonal operator $(x_n)\mapsto(d_nx_n)$ on $\ell^p$ with $d_n\to0$ is
 compact, and its non-zero eigenvalues are the non-zero $d_n$.
 
-This entry contains the ideal property of the compact operators
+This page contains the ideal property of the compact operators
 ({prf:ref}`prop-compact-operator-ideal`), the characterisation of the
 finite-dimensional spaces as those whose identity is compact
 ({prf:ref}`prop-compact-identity`), the restriction of a compact operator to an
@@ -218,7 +218,7 @@ of the corresponding operators on the space of square-summable sequences: it con
 of eigenvalues of finite multiplicity, which form a finite set or a sequence tending to $0$ (p.
 146 of {cite}`Riesz1913`; Historical note, pp. V.518–V.521 of {cite}`Bourbaki2023Spectral`).
 
-The theory of this entry comes from a paper of Riesz of 1916 {cite:p}`Riesz1916`. It is written
+The theory of this page comes from a paper of Riesz of 1916 {cite:p}`Riesz1916`. It is written
 for the space of continuous functions on an interval, before the notion of a Banach space, with
 the remark that the method applies more generally. An operator is completely continuous there if
 it takes bounded sequences to sequences with convergent subsequences. Riesz proved that the
@@ -238,7 +238,7 @@ and 5.1.3 of {cite}`Davidson2025`; Section 6.3, Remark 7 of {cite}`Brezis2011`).
 
 % formalisation-note
 
-The formalisation links in this entry point to the Mathlib files
+The formalisation links on this page point to the Mathlib files
 `Basic.lean` (by Anatole Dedecker), `FiniteDimension.lean` (by Anatole
 Dedecker, Bhavik Mehta and Thomas Browning) and `FredholmAlternative.lean` (by
 Bhavik Mehta) of the directory `Mathlib/Analysis/Normed/Operator/Compact`, and to

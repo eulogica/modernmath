@@ -4,7 +4,7 @@
 A continuous homomorphism between Polish groups can have a range that is far from closed. Its
 range nevertheless carries a natural Polish group topology, inherited from the quotient by the
 kernel, and is a Borel subset of the target. These ranges are the Polish subgroups of this
-section; they are also called Polishable subgroups. The canonical approximation of a Polish
+page; they are also called Polishable subgroups. The canonical approximation of a Polish
 subgroup by a decreasing transfinite sequence of Polish subgroups, its Solecki subgroups,
 connects its intrinsic topology with its Borel complexity, which is the subject of
 [](#sec-complexity-classes).

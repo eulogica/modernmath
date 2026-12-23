@@ -164,7 +164,7 @@ $\mathrm{Ex}(\mathcal{A})$ of $\mathcal{A}$ as a regular category.
 
 % history
 
-Exact categories in the sense of this entry were defined by Barr {cite:p}`Barr1971`, who proved
+Exact categories in the sense of this page were defined by Barr {cite:p}`Barr1971`, who proved
 with them an embedding theorem without additivity. By Barr's account the study was begun by
 Tierney, who found that a category is abelian if and only if it is additive, has finite limits
 and colimits and has universally effective equivalence relations. Tierney did not publish this.

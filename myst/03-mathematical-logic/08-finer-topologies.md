@@ -2,7 +2,7 @@
 # Finer Polish topologies
 
 A Borel set can be made clopen by refining a Polish topology without changing the Borel sets
-({prf:ref}`thm-clopen-topology`). This entry gives the finer versions of this fact that the
+({prf:ref}`thm-clopen-topology`). This page gives the finer versions of this fact that the
 theory of Polish group actions needs: the sets that can be made clopen are exactly the Borel
 sets ({prf:ref}`cor-clopenable-borel`), Borel maps can be made continuous
 ({prf:ref}`thm-borel-continuous`), the new topology can be kept inside a given Borel class,

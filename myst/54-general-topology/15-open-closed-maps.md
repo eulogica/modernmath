@@ -229,7 +229,7 @@ and the closed embeddings are the embeddings that are open, or closed, maps.
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib. In the folder
+The statements on this page are formalised in Mathlib. In the folder
 `Mathlib/Topology` they are in the files `Defs/Basic.lean` and
 `Defs/Induced.lean` (by Johannes Hölzl, Mario Carneiro and Jeremy Avigad),
 `Constructions.lean` and `Maps/Basic.lean` (by Johannes Hölzl, Mario

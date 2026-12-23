@@ -8,7 +8,7 @@ not in general; their least upper bound, the two-sided uniformity, governs
 completions ([](#sec-group-completions)), and their greatest lower
 bound, the Roelcke uniformity, gives compactifications of many large groups.
 The right uniformity is the one of the right uniformly continuous functions of
-the entries on topological dynamics ({prf:ref}`def-ruc`). A
+the pages on topological dynamics ({prf:ref}`def-ruc`). A
 *uniform group* is a group with a uniformity for which the group
 operations are uniformly continuous; a topological group carries such a
 uniformity, compatible with its topology, exactly when its left and right

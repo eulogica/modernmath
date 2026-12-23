@@ -6,12 +6,12 @@ membership in it can be expressed by the solvability of a polynomial equation wi
 coefficients, in which the element to be tested is a parameter. Order, divisibility and
 congruence can be expressed in this way with little effort. For the exponential function this
 is a theorem, which was the last step in the proof that Hilbert's tenth problem has no
-algorithmic solution. The entry defines Diophantine sets and functions
+algorithmic solution. The page defines Diophantine sets and functions
 ({prf:ref}`def-diophantine-set`), and proves that they are closed under unions,
 intersections, projections and substitution ({prf:ref}`prop-diophantine-closure`) and
 that the arithmetical operations and relations are Diophantine
 ({prf:ref}`prop-diophantine-arithmetic`). {prf:ref}`ex-diophantine-sets` gives some
-sets. The larger part of the entry is a complete proof that the relation $m=n^k$ is
+sets. The larger part of the page is a complete proof that the relation $m=n^k$ is
 Diophantine ({prf:ref}`thm-matiyasevich-exponentiation`). It is based on the equation of
 Pell $x^2-(a^2-1)y^2=1$, whose solutions are given by two sequences of exponential growth,
 $x_n(a)$ and $y_n(a)$ ({prf:ref}`def-pell-sequences`, {prf:ref}`prop-pell-basic`
@@ -534,7 +534,7 @@ The definition of Diophantine sets, and the consequences drawn in
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/NumberTheory/Dioph.lean` and `Mathlib/NumberTheory/PellMatiyasevic.lean` (by Mario
 Carneiro). The theorem that every enumerable set is Diophantine is not formalised there; it is
 mentioned as an aim.

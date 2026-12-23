@@ -49,11 +49,11 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
 <main>
   <h1>Search</h1>
   <form role="search" action="./" method="get" onsubmit="return false">
-    <input type="search" id="q" name="q" placeholder="A title, a tag, a label, Theorem 5.2, an entry, an area, 46B20…" aria-label="Search ModernMath" autofocus autocomplete="off">
+    <input type="search" id="q" name="q" placeholder="A title, a tag, a label, Theorem 18A40.1.3, a page, an area, 46B20…" aria-label="Search ModernMath" autofocus autocomplete="off">
   </form>
   <p class="note">The search finds statements by title, tag, label, kind and number
-  (“Theorem 5.2”, “000I”, “thm:ellis”) and by the words of their text and of their
-  proofs, entries by title or number, the areas, and the classes of MSC2020 by code or
+  (“Theorem 18A40.1.3”, “000I”, “thm:ellis”) and by the words of their text and of their
+  proofs, pages by title or label (“18A05.1”), the areas, and the classes of MSC2020 by code or
   title. Every word of the query must begin a word of the title or of the name of a
   result, or of the text of a statement or of its proof, which come after; letters are
   compared without accents, and Greek letters may be written as words (“K sigma” finds
@@ -74,7 +74,7 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
 <script>
 {
   const q = document.getElementById("q"), out = document.getElementById("out");
-  const GROUPS = [["a", "Areas"], ["e", "Entries"], ["s", "Statements"], ["c", "Classes of MSC2020"]];
+  const GROUPS = [["a", "Areas"], ["e", "Pages"], ["s", "Statements"], ["c", "Classes of MSC2020"]];
   const FIRST = { a: 20, e: 30, s: 50, c: 30 };
   const shown = {};
   // The text of the statements is read once there is a query; after a failure, the next
@@ -101,7 +101,7 @@ button.more { margin-top: .5rem; font: inherit; font-size: .9rem; padding: .25re
     ask();
     if (!MMSearch.data()) { out.innerHTML = failure ? `<p>${esc(failure.message)}</p>` : '<p class="note">Loading the index…</p>'; return; }
     const all = MMSearch.find(v);
-    const lost = failure ? `<p class="note">${esc(failure.message)} The results are those found by title, tag, label, number, entry, area or code.</p>` : "";
+    const lost = failure ? `<p class="note">${esc(failure.message)} The results are those found by title, tag, label, number, page, area or code.</p>` : "";
     if (!all.length) { out.innerHTML = `<p>Nothing in ModernMath matches “${esc(v)}”.</p>` + lost; return; }
     const texts = all.filter((r) => r.via).length;
     let h = `<p class="note">${all.length} result${all.length === 1 ? "" : "s"} for “${esc(all.query || v)}”` +

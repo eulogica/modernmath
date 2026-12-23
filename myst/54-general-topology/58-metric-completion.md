@@ -6,7 +6,7 @@ way ({prf:ref}`thm-metric-completion`). This follows from the extension of unifo
 to the completions with the same constants ({prf:ref}`prop-completion-maps`). A completion is compact if and only if the space is totally bounded ({prf:ref}`prop-completion-properties`).
 
 As before, spaces are pseudometric spaces where this is possible, but a completion is always a metric space, and so limits in it are unique. Completions of uniform spaces are treated in [](#sec-uniform-completion), and completions of topological groups are
-treated in the section on them ({prf:ref}`def-cauchy-nets`).
+treated on the page about them ({prf:ref}`def-cauchy-nets`).
 
 :::{prf:theorem} Extension of uniformly continuous maps
 :label: thm-uniform-extension

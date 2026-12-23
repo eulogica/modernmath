@@ -5,7 +5,7 @@ description: "The duals of the classical Banach spaces, the adjoint of a bounded
 (sec-duality)=
 # Dual spaces and adjoint operators
 
-This section identifies the duals of the classical spaces of
+This page identifies the duals of the classical spaces of
 [](#sec-classical-spaces) and introduces the adjoint of a bounded
 operator. Duality turns questions about ranges of operators into questions
 about kernels of their adjoints, and the closed range theorem says when this is

@@ -10,7 +10,7 @@ finite index whose derived group has compact closure. The group C*-algebra of a
 second countable Moore group is a separable preliminary C*-algebra
 ({prf:ref}`def-type-i-continuous-trace`), so the Fell and Pedersen ranks of
 [](#sec-spectral-ranks) apply to it; they are determined in
-[](#sec-ranks-moore-groups). This entry recalls the structure theory used
+[](#sec-ranks-moore-groups). This page recalls the structure theory used
 there, and a formula for the upper multiplicities of the
 irreducible representations of a Moore group.
 

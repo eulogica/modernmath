@@ -9,7 +9,7 @@ structure $M$ for its language, the set of the tuples that satisfy it. The sets 
 arise in this way, when elements of a set $A\subseteq M$ of parameters may occur in the
 formula, are the $A$-definable sets ({prf:ref}`def-definable-set` and
 {prf:ref}`ex-definable-sets`); they are the sets that the language can describe, and
-much of model theory studies how complicated they are. This entry collects the
+much of model theory studies how complicated they are. This page collects the
 operations under which they are closed. After the dependence on the parameters and the
 language ({prf:ref}`prop-definable-parameters`) come the Boolean operations
 ({prf:ref}`prop-definable-sets-boolean-algebra`), the changes of variables
@@ -509,7 +509,7 @@ are at the start of the second chapter (Lemma 2.1.1 and Theorem 2.1.2 of {cite}`
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/ModelTheory/Definability.lean` (by Aaron Anderson) and
 `Mathlib/ModelTheory/Algebra/Ring/Definability.lean` (by Chris Hughes). Not in
 Mathlib are {prf:ref}`prop-definable-automorphisms`,

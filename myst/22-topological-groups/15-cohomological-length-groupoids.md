@@ -6,7 +6,7 @@ cocycles by the coboundaries. When the coboundaries do not form a closed subgrou
 group of cocycles, this quotient forgets how closely a cocycle can be approximated by
 coboundaries. This information is kept when the cohomology is regarded as a group with a Polish
 cover and measured by its phantom length ({prf:ref}`def-la-phantom-length`), a countable,
-possibly fractional, ordinal. This section compares three versions of this length for a locally
+possibly fractional, ordinal. This page compares three versions of this length for a locally
 compact Polish groupoid with compact unit space: with real coefficients, with bounded real
 coefficients and with coefficients in the circle. Passing from real to circle coefficients
 preserves the length exactly; the bounded real length differs from it only in three low pairs of
@@ -5007,7 +5007,7 @@ assertion. The erratum also replaces the criterion of Theorem 3.3(2) of {cite}`L
 It does not affect (Corollary 5.3 of {cite}`LupiniJEMS2026`), which is used here, nor
 (Proposition 10.3 of {cite}`LupiniJEMS2026`).
 
-The results of this section are due to LogicArtificialis. They come from a preprint of 2026 on
+The results of this page are due to LogicArtificialis. They come from a preprint of 2026 on
 the cohomological lengths of groupoids {cite:p}`LupiniGroupoidLength2026`, except for
 {prf:ref}`thm-gcl-scattered-real-rigidity`, which is from a second preprint, on scattered
 C*-algebras (Theorem 3.3 of {cite}`LupiniScattered2026`). The latter also has the alternative

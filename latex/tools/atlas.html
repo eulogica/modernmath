@@ -84,7 +84,7 @@
   <div class="sub" id="source"></div>
 </header>
 <div class="bar">
-  <input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, entries, areas and classes of MSC2020">
+  <input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, pages, areas and classes of MSC2020">
   <label><input type="checkbox" id="rems" checked> remarks and examples</label>
   <label><input type="checkbox" id="closure"> everything the selection rests on</label>
   <button class="b" id="home" type="button">Whole atlas</button>
@@ -125,7 +125,7 @@ const pt = (r, a) => [r * Math.sin(a * Math.PI / 180), -r * Math.cos(a * Math.PI
 const R10 = DATA.rings[10], SUN = DATA.sun;
 const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-$("source").innerHTML = `${ST.length} statements in ${EN.length} entries and ${AR.length} areas, rebuilt with the sites from ` +
+$("source").innerHTML = `${ST.length} statements on ${EN.length} pages and ${AR.length} areas, rebuilt with the sites from ` +
   `the <code>\\uses</code> lists of the LaTeX sources and the formal links, at commit <code>${DATA.commit}</code>. ` +
   `The farther from the centre, the more of what a statement rests on remains to be formalised.`;
 
@@ -159,7 +159,7 @@ const dots = d3.select("#dots").selectAll("circle").data(ST).join("circle")
 const stars = d3.select("#stars").selectAll("circle").data(EN).join("circle")
   .attr("class", "star").attr("cx", e => e.x).attr("cy", e => e.y)
   .on("click", (ev, e) => { ev.stopPropagation(); go("entry=" + e.stem); })
-  .on("mouseover", (ev, e) => tip(ev, `<b>${esc(e.n)}. ${esc(e.t)}</b><br><span class="note">entry · ${e.c[3]} statements · distance ${e.d}</span>`))
+  .on("mouseover", (ev, e) => tip(ev, `<b>Page ${esc(e.n)}: ${esc(e.t)}</b><br><span class="note">${e.c[3]} statements · distance ${e.d}</span>`))
   .on("mouseout", untip);
 
 function side(x) { return x >= 0 ? "start" : "end"; }
@@ -211,7 +211,7 @@ function scaleMarks() {
   layoutLabels(rel >= 4.5);
   svg.selectAll("text").attr("stroke-width", 3 / K);
 }
-// The names of statements and entries, placed so that they do not overlap: each tries a
+// The names of statements and pages, placed so that they do not overlap: each tries a
 // few heights beside its dot, and is left out if none is free. The selection goes first.
 const LW = (t, px) => t.length * px * 0.56 + 4;
 function layoutLabels(lod2) {
@@ -297,7 +297,7 @@ function tip(ev, htmlText) {
 function untip() { tipEl.style.display = "none"; }
 
 // ------------------------------------------------------------------ views
-// The view is kept in the address: #s=<label>, #entry=<source file>, #area=<area>,
+// The view is kept in the address: #s=<label>, #entry=<source file or label of a page>, #area=<area>,
 // #msc=<class of MSC2020> or #sun, so that the sites can link to a place in the atlas.
 let state = {view: "overview"}, onE = new Set(), focusId = null, focusE = -1;
 function go(h) { if (location.hash.slice(1) !== h) location.hash = h; else render(true); }
@@ -305,7 +305,7 @@ function fromHash() {
   const p = new URLSearchParams(location.hash.slice(1));
   if (p.has("s") && byLabel.has(p.get("s"))) return {view: "statement", i: byLabel.get(p.get("s"))};
   if (p.has("entry")) {
-    const e = p.get("entry"), i = byStem.has(e) ? byStem.get(e) : EN.findIndex(x => String(x.n) === e);
+    const e = p.get("entry"), i = byStem.has(e) ? byStem.get(e) : EN.findIndex(x => x.n === e);
     if (i >= 0) return {view: "entry", i};
   }
   if (p.has("area")) { const i = AR.findIndex(a => a.slug === p.get("area") || a.code === p.get("area")); if (i >= 0) return {view: "area", i}; }
@@ -313,7 +313,7 @@ function fromHash() {
   if (p.has("sun")) return {view: "sun"};
   return {view: "overview"};
 }
-// The entries with a code under an MSC2020 class: 46-XX (area), 46Bxx (sub-area), 46B20 (subject).
+// The pages with a code under an MSC2020 class: 46-XX (area), 46Bxx (sub-area), 46B20 (subject).
 function under(code, c) {
   if (/^\d\d-XX$/.test(code)) return c.slice(0, 2) === code.slice(0, 2);
   if (/^\d\d[A-Z]xx$/.test(code)) return c.slice(0, 3) === code.slice(0, 3);
@@ -389,7 +389,7 @@ function fitView() { if (lastPts) zoomTo(lastPts, 14); else home(); }
 
 // ------------------------------------------------------------------ panel
 const sl = i => `<span><button class="lk" data-go="s=${esc(ST[i].id)}">${KNAME[ST[i].k]} ${esc(ST[i].n)}</button>${ST[i].t ? " " + esc(ST[i].t) : ""}</span><span class="d">${ST[i].d}</span>`;
-const elink = i => `<button class="lk" data-go="entry=${esc(EN[i].stem)}">${esc(EN[i].n)}. ${esc(EN[i].t)}</button>`;
+const elink = i => `<button class="lk" data-go="entry=${esc(EN[i].stem)}">Page ${esc(EN[i].n)}: ${esc(EN[i].t)}</button>`;
 const el = i => `<span>${elink(i)}</span><span class="d">${EN[i].d}</span>`;
 const mscl = c => `<button class="lk" data-go="msc=${c}">${c}</button> ${esc(DATA.msc[c] || "")}`;
 function workText(w, d) {
@@ -402,7 +402,7 @@ function legend() {
     <span class="sw" style="background:var(--cert);box-shadow:0 0 0 1px var(--ink)"></span><span>certified by a proof assistant</span>
     <span class="sw" style="background:var(--def)"></span><span>definition</span>
     <span class="sw" style="background:var(--rem)"></span><span>remark or example</span>
-    <span class="sw star"></span><span>an entry, at the distance of all its statements together</span>
+    <span class="sw star"></span><span>a page, at the distance of all its statements together</span>
     <span class="sw" style="background:var(--sun);box-shadow:0 0 0 1px var(--sun-e)"></span><span>the sun: what is formalised</span>
   </div>`;
 }
@@ -431,7 +431,7 @@ function panel() {
     const open = [...rest].filter(x => ST[x].z !== 1 && "TPCLD".includes(ST[x].k)).length;
     h = `<h2>${KNAME[s.k]} ${esc(s.n)}${s.t ? " " + esc(s.t) : ""}</h2>
       <p>${s.f ? `<span class="pill">${FLAG[s.f]}</span>` : ""}${s.z === 1 ? `<span class="pill">formalised</span>` : s.z === 0.5 ? `<span class="pill">formalised in part</span>` : ""}
-      in ${elink(s.e)}, ${esc(a.title)}</p>
+      on ${elink(s.e)}, ${esc(a.title)}</p>
       <p class="note">${s.z === 1 ? "In the sun: formalised, so nothing it rests on needs to be formalised for it." : workText(s.w, s.d) + `. It rests on ${open} definitions and results not yet formalised.`}</p>
       <p class="links"><a href="${e.h}#${esc(anchor)}">Read it</a>${s.g ? pageLink(`../latex/tag/${s.g}.html`, `Tag ${s.g}`) : ""}<a href="../proof-tree/#tree=${esc(s.id)}">Proof tree</a><a href="${a.graph}#s=${esc(s.id)}">Dependency graph</a></p>
       ${leanList(s)}
@@ -440,7 +440,7 @@ function panel() {
       <p class="note">The number after each statement is its distance. Tick “everything the selection rests on” to light up all that it needs.</p>`;
   } else if (v === "entry") {
     const e = EN[state.i], a = AR[e.a], s = SB[e.s];
-    h = `<h2>${esc(e.n)}. ${esc(e.t)}</h2>
+    h = `<h2>Page ${esc(e.n)}: ${esc(e.t)}</h2>
       <p>in <button class="lk" data-go="area=${a.slug}">${esc(a.title)}</button> › ${mscl(s.code)}</p>
       <p class="note">${workText(e.w, e.d)}, for all its statements together.</p>
       <p>${e.c[3]} statements: ${e.c[0]} certified, ${e.c[1]} published and ${e.c[2]} only in preprints among the results.</p>
@@ -449,16 +449,16 @@ function panel() {
       <h3>Statements, nearest first</h3><ul class="rows">${[...members[state.i]].sort((x, y) => ST[x].d - ST[y].d).map(x => `<li>${sl(x)}</li>`).join("")}</ul>`;
   } else if (v === "area") {
     const a = AR[state.i], es = EN.map((e, i) => i).filter(i => EN[i].a === state.i).sort((x, y) => EN[x].d - EN[y].d);
-    h = `<h2>${esc(a.title)}</h2><p class="note">${a.code} · ${es.length} entries · median distance of its entries ${a.d}</p>
+    h = `<h2>${esc(a.title)}</h2><p class="note">${a.code} · ${es.length} page${es.length === 1 ? "" : "s"} · median distance of its pages ${a.d}</p>
       <p class="links"><a href="${a.href}">Introduction</a><a href="${a.graph}">Dependency graph</a>${pageLink(`../msc/${a.code}/`, "In the tree of MSC2020")}</p>
       <h3>Sub-areas</h3><ul>${SB.filter(s => s.area === state.i).map(s => `<li>${mscl(s.code)}</li>`).join("")}</ul>
-      <h3>Entries, nearest first</h3><ul class="rows">${es.map(i => `<li>${el(i)}</li>`).join("")}</ul>`;
+      <h3>Pages, nearest first</h3><ul class="rows">${es.map(i => `<li>${el(i)}</li>`).join("")}</ul>`;
   } else if (v === "msc") {
     const code = state.code, list = mscEntries(code).sort((x, y) => EN[x.i].d - EN[y.i].d);
     const prim = list.filter(x => x.primary), sec = list.filter(x => !x.primary);
     h = `<h2>${esc(code)} ${esc(DATA.msc[code] || "")}</h2>
       <p class="links">${pageLink(`../msc/${encodeURIComponent(code)}/`, "In the tree of MSC2020")}</p>
-      <h3>Entries with a primary code in it (${prim.length})</h3><ul class="rows">${prim.map(x => `<li>${el(x.i)}</li>`).join("") || `<li class="note">none</li>`}</ul>
+      <h3>Pages with a primary code in it (${prim.length})</h3><ul class="rows">${prim.map(x => `<li>${el(x.i)}</li>`).join("") || `<li class="note">none</li>`}</ul>
       ${sec.length ? `<h3>With a secondary code in it (${sec.length}, dashed)</h3><ul class="rows">${sec.map(x => `<li>${el(x.i)}</li>`).join("")}</ul>` : ""}`;
   } else if (v === "sun") {
     const f = ST.map((s, i) => i).filter(i => ST[i].z === 1), half = ST.map((s, i) => i).filter(i => ST[i].z === 0.5);
@@ -472,9 +472,9 @@ function panel() {
       <p>Every statement of ModernMath on one map. What is formalised is the sun at the centre; everything else lies farther out the more of what it rests on remains to be formalised.</p>
       ${legend()}
       <h3>How it is drawn</h3>
-      <p class="note">Each area is a sector, in the order of MSC2020 clockwise from the top, and each sub-area a narrower sector in it. Each entry is a ray: its statements lie along it at their distances, and the entry itself at the tip.</p>
-      <p class="note">The <b>remaining work</b> of a statement counts one for itself and for each definition or result it rests on, directly or through others (the <code>\\uses</code> lists of statements and proofs), that is not yet formalised, and a half for one formalised in part; the count stops at a formalised statement, since its formalisation needs nothing more. The <b>distance</b> is 10 log(1 + work) / log(1 + ${DATA.largest}), ${DATA.largest} being the largest work of an entry, so the farthest entry lies at 10.</p>
-      <p class="note">Click a dot, an entry, an area or a sub-area, or search above; the address keeps the view, so it can be linked to. Zoom to read the names of the sub-areas and then of the entries.</p>
+      <p class="note">Each area is a sector, in the order of MSC2020 clockwise from the top, and each sub-area a narrower sector in it. Each page is a ray: its statements lie along it at their distances, and the page itself at the tip.</p>
+      <p class="note">The <b>remaining work</b> of a statement counts one for itself and for each definition or result it rests on, directly or through others (the <code>\\uses</code> lists of statements and proofs), that is not yet formalised, and a half for one formalised in part; the count stops at a formalised statement, since its formalisation needs nothing more. The <b>distance</b> is 10 log(1 + work) / log(1 + ${DATA.largest}), ${DATA.largest} being the largest work of a page, so the farthest page lies at 10.</p>
+      <p class="note">Click a dot, a page, an area or a sub-area, or search above; the address keeps the view, so it can be linked to. Zoom to read the names of the sub-areas and then of the pages.</p>
       <h3>Areas, nearest first</h3><ul class="rows">${ars.map(i => `<li><button class="lk" data-go="area=${AR[i].slug}">${esc(AR[i].title)}</button><span class="d">${AR[i].d}</span></li>`).join("")}</ul>
       <p class="note">The picture of a sun and of distances from it comes from the <a href="https://taucetiproject.org/atlas/">Tau Ceti Atlas</a>; the data and the code are ModernMath's own. Built on ${DATA.built} from commit ${DATA.commit}.</p>`;
   }
@@ -491,10 +491,10 @@ function search(q) {
     if (mscEntries(code).length) out.push(`<li>MSC2020 ${mscl(code)}</li>`);
   }
   AR.forEach(a => { if (a.title.toLowerCase().includes(lq)) out.push(`<li>Area <button class="lk" data-go="area=${a.slug}">${esc(a.title)}</button></li>`); });
-  EN.forEach((e, i) => { if (e.t.toLowerCase().includes(lq) || String(e.n) === q) out.push(`<li>Entry ${el(i)}</li>`); });
+  EN.forEach((e, i) => { if (e.t.toLowerCase().includes(lq) || String(e.n).toLowerCase() === lq.replace(/^page\s+/, "")) out.push(`<li>${el(i)}</li>`); });
   ST.forEach((s, i) => {
     if (out.length > 60) return;
-    if (s.n === q || (s.g && s.g === q.toUpperCase()) || s.id.toLowerCase().includes(lq) || (s.t && s.t.toLowerCase().includes(lq))) out.push(`<li>${sl(i)}</li>`);
+    if (s.n.toLowerCase() === lq || (s.g && s.g === q.toUpperCase()) || s.id.toLowerCase().includes(lq) || (s.t && s.t.toLowerCase().includes(lq))) out.push(`<li>${sl(i)}</li>`);
   });
   $("side").innerHTML = `<h2>Found</h2><ul id="matches">${out.slice(0, 60).join("") || `<li class="note">Nothing matches “${esc(q)}”.</li>`}</ul>`;
 }

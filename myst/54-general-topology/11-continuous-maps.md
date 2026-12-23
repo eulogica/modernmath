@@ -16,7 +16,7 @@ of maps from topological spaces a finest topology on their common codomain
 ({prf:ref}`prop-initial-topologies` and {prf:ref}`prop-final-topologies`); the
 subspace, product, quotient and sum topologies are of this kind.
 
-This entry contains, besides these statements, the criteria for continuity at a
+This page contains, besides these statements, the criteria for continuity at a
 point ({prf:ref}`prop-continuity-at-point`), the comparison of continuity
 with the order of topologies ({prf:ref}`prop-continuity-comparison`), the
 properties of continuity relative to a subset
@@ -374,7 +374,7 @@ outside $A$.
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib. In the folder
+The statements on this page are formalised in Mathlib. In the folder
 `Mathlib/Topology` they are in the files `Defs/Basic.lean`,
 `Defs/Filter.lean`, `Defs/Induced.lean`, `Continuous.lean` and
 `Ultrafilter.lean` (by Johannes Hölzl, Mario Carneiro and Jeremy Avigad),

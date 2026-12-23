@@ -15,7 +15,7 @@ relation.
 :::{prf:definition} Compact metrizable structures
 :label: def-compact-metrizable-structure
 
-All spaces in this entry are nonempty. Every compact metrizable space is homeomorphic
+All spaces on this page are nonempty. Every compact metrizable space is homeomorphic
 to a compact subset of the Hilbert cube $Q=[0,1]^{\mathbb{N}}$
 ({prf:ref}`thm-hilbert-cube`), and the space $K(Q)$ of nonempty compact subsets of
 $Q$, with the Vietoris topology ({prf:ref}`prop-homeomorphism-compact`), is compact

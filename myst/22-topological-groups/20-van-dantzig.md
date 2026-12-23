@@ -6,20 +6,20 @@ form a basis of neighbourhoods of the identity: this is van Dantzig's theorem.
 It follows that in every locally compact group the identity component is the
 intersection of the open subgroups, and that the compact totally disconnected
 groups are the profinite groups of [](#sec-profinite). Recall that
-in the entries on topological groups in general a space is totally disconnected
+on the pages about topological groups in general a space is totally disconnected
 if its connected components are its points.
 
 :::{prf:remark} Kinds of disconnectedness
 :label: rem-kinds-of-disconnectedness
 
-In these entries a space is totally disconnected if the component of each
+On these pages a space is totally disconnected if the component of each
 point is the point alone ({prf:ref}`def-totally-disconnected`), and the spaces whose
 quasicomponents are points are the totally separated spaces of
 {prf:ref}`def-totally-separated`. Elsewhere a space is called *hereditarily
 disconnected* if its connected components are points, and *totally
 disconnected* if its quasicomponents are points. A space is *zero-dimensional*
 if it has a basis of clopen sets, as in {prf:ref}`def-zero-dimensional-space`.
-In the terms of these entries,
+In the terms of these pages,
 for $T_0$ spaces zero-dimensional implies
 totally separated, which implies totally disconnected, and a
 totally disconnected locally compact Hausdorff space is zero-dimensional.
@@ -131,5 +131,5 @@ The text follows Section 8.5 of the book of Außenhofer, Dikranjan and Giordano 
 {cite:p}`AussenhoferDikranjanGiordanoBruno2022`, together with the treatise of Bourbaki
 {cite:p}`Bourbaki1989`. The two differ in terminology: in the former a space is totally
 disconnected if its quasicomponents are points and hereditarily disconnected if its components
-are, while Bourbaki uses the first term for the second notion, as these entries do
+are, while Bourbaki uses the first term for the second notion, as these pages do
 ({prf:ref}`rem-kinds-of-disconnectedness`).

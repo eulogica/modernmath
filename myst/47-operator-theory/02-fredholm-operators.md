@@ -9,7 +9,7 @@ perturbations. The unilateral shift $S$ on $\ell^p$, $1\leq p<\infty$, is inject
 a range of codimension one, so it is Fredholm of index $-1$, and the backward shift is
 Fredholm of index $1$.
 
-This entry contains the definition of Fredholm operators and of the index
+This page contains the definition of Fredholm operators and of the index
 ({prf:ref}`def-fredholm-operator`); the closedness and complementation of their
 ranges and kernels ({prf:ref}`prop-fredholm-closed-range`); invertible operators
 as Fredholm operators of index zero ({prf:ref}`prop-invertible-fredholm`);
@@ -21,7 +21,7 @@ operators and the local constancy of the index ({prf:ref}`thm-fredholm-open` and
 the identity ({prf:ref}`prop-identity-minus-compact-index`); the multiplicativity
 of the Fredholm property with the additivity of the index
 ({prf:ref}`thm-index-product`); and the invariance of the index under compact
-perturbations ({prf:ref}`cor-compact-perturbation`). In this entry the
+perturbations ({prf:ref}`cor-compact-perturbation`). On this page the
 *codimension* of a subspace $M$ of a vector space $Y$ is the dimension of the
 quotient space $Y/M$, and an operator has *finite rank* if its range is
 finite-dimensional.
@@ -255,7 +255,7 @@ to Bourbaki the general notion took shape around 1950 in works of Atkinson
 {cite}`Bourbaki2023Spectral`).
 
 Atkinson's paper, submitted in 1948 and published in 1951, treats operators from a complex
-Banach space to itself, called generalised Fredholm operators, with the index of this entry. It
+Banach space to itself, called generalised Fredholm operators, with the index of this page. It
 proves the equivalence of (1) and (2) in {prf:ref}`thm-fredholm-characterisations`, where (1)
 asks that $TX$ be closed and that $\ker T$ and the annihilator of $TX$ in $X^*$ be
 finite-dimensional. For these operators it also proves {prf:ref}`thm-fredholm-open` and
@@ -272,7 +272,7 @@ the index the opposite sign (Chapter III, Section 3 of {cite}`Bourbaki2023Spectr
 
 % formalisation-note
 
-The formalisation links in this entry point to Mathlib's Fredholm theory, including
+The formalisation links on this page point to Mathlib's Fredholm theory, including
 `Basic.lean` (by Jon Bannon, Anatole Dedecker, Yongxi Lin, Patrick Massot, Oliver
 Nash and Filippo A. E. Nuccio) and `Open.lean` (by Anatole Dedecker) of the
 directory `Mathlib/Analysis/Normed/Operator/Fredholm`, and, where Mathlib does not

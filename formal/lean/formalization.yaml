@@ -75,10 +75,10 @@ sources:
   - name: LogicArtificialis
     role: editor
   id: https://modernmath.com/mathematical-logic/borel-reducibility/
-  type: encyclopaedia entry
+  type: encyclopaedia page
   location: prop:generically-ergodic-not-smooth (tag 9300)
   relationship: formalizes
-  note: An entry of ModernMath, whose own Lean library this is; each statement of the entry cites
+  note: A page of ModernMath, whose own Lean library this is; each statement on the page cites
     the works it comes from.
   license: CC BY 4.0
   author_endorsement: n/a
@@ -87,10 +87,10 @@ sources:
   - name: LogicArtificialis
     role: editor
   id: https://modernmath.com/mathematical-logic/ordinal-notations/
-  type: encyclopaedia entry
+  type: encyclopaedia page
   location: thm:fast-growing-domination (tag 93KG)
   relationship: formalizes
-  note: An entry of ModernMath, whose own Lean library this is; each statement of the entry cites
+  note: A page of ModernMath, whose own Lean library this is; each statement on the page cites
     the works it comes from.
   license: CC BY 4.0
   author_endorsement: n/a
@@ -99,12 +99,12 @@ sources:
   - name: LogicArtificialis
     role: editor
   id: https://modernmath.com/functional-analysis/baire-principles/
-  type: encyclopaedia entry
+  type: encyclopaedia page
   location: thm:uniform-boundedness (tag 5014), cor:banach-steinhaus (tag 5015), thm:open-mapping
     (tag 5017), cor:inverse-mapping (tag 5018), thm:closed-graph (tag 5019), prop:complemented-projections
     (tag 501B), cor:weakly-bounded (tag 5016)
   relationship: formalizes
-  note: An entry of ModernMath, whose own Lean library this is; each statement of the entry cites
+  note: A page of ModernMath, whose own Lean library this is; each statement on the page cites
     the works it comes from.
   license: CC BY 4.0
   author_endorsement: n/a
@@ -121,7 +121,7 @@ classification:
   - 46A30
   - 54H05
 status:
-  scope: ModernMath's own Lean code for 3 entries of ModernMath, with 4 definitions and 19 statements
+  scope: ModernMath's own Lean code for 3 pages of ModernMath, with 4 definitions and 19 statements
     in statement files, of which 11 are proved in proof files and checked by lake comparator and
     8 are stated with sorry. Other statements of ModernMath are linked to declarations of Mathlib
     or Tau Ceti that formalise them (formal/links/); that code is not part of this library.

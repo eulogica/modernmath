@@ -9,12 +9,12 @@ site_map.read(), as the map on the front page, the proof trees, the dependency g
 the atlas are, so its statements, numbers and titles are those of both sites. It holds:
 
   * the statements: label, kind, number, title (TeX as Unicode text, site_map.plain),
-    permanent tag (latex/tags), entry, flag (status.py) and whether it is a main result,
+    permanent tag (latex/tags), page, flag (status.py) and whether it is a main result,
     a theorem that no other statement uses (as on the page /proof-tree/main/);
-  * the entries: number, title, area, MSC2020 codes (msc/entries.tsv), address on the
+  * the pages ("entries"): label, title, area, MSC2020 codes (msc/entries.tsv), address on the
     MyST site and page of the LaTeX site, and whether they are the introduction of an area;
   * the areas, with their codes, as in latex/tools/layout.py;
-  * every class of MSC2020 (msc/MSC_2020.csv), with the number of entries under it.
+  * every class of MSC2020 (msc/MSC_2020.csv), with the number of pages under it.
 
 The text file holds the text of every statement, with its label, in the order of the
 statements of the index, and of every proof, with the statement it proves (plain_text():
@@ -213,7 +213,7 @@ def plain_text(tex, names):
 def names_of(src):
     """label -> its number, as \\ref prints it (the sources write "Theorem~\\ref{...}")."""
     out = {s["label"]: s["num"] for s in src["statements"]}
-    out.update({e["label"]: str(e["n"]) for e in src["entries"] if e["label"]})
+    out.update({e["label"]: e["page"] for e in src["entries"] if e["label"]})
     out.update({s["label"]: s["num"] for s in src["subsections"] if s["label"]})
     out.update({f["label"]: f["num"] for f in src["figures"] if f["label"]})
     for alias, label in src["aliases"].items():
@@ -275,7 +275,7 @@ def build(src=None, flags=None):
         part = layout.part_of(e["file"])
         c = codes.get(e["file"], {})
         entry_of[e["n"]] = len(entries)
-        entries.append([e["file"], e["n"], site_map.plain(e["title"]),
+        entries.append([e["file"], e["page"], site_map.plain(e["title"]),
                         area_of.get(part, -1), c.get("primary", ""), " ".join(c.get("secondary", [])),
                         layout.myst_slug(e["file"]), (e["label"] or "").replace(":", "-"),
                         1 if layout.is_intro(e["file"]) else 0])
@@ -286,7 +286,7 @@ def build(src=None, flags=None):
                            tags.get(s["label"], ""), entry_of.get(s["section"], -1),
                            FLAG.get(flags.get(s["label"]), ""), 1 if s["label"] in mains else 0])
 
-    # The number of entries under each class: its subject and the classes above it.
+    # The number of pages under each class: its subject and the classes above it.
     under = {}
     for e in codes.values():
         p = e["primary"]
@@ -395,7 +395,7 @@ def summary(data):
     return (f"{len(data['statements'])} statements ({sum(1 for s in data['statements'] if s[3])} with "
             f"titles, {sum(1 for s in data['statements'] if s[7])} main results), {len(entries)} entries, "
             f"{len(data['areas'])} areas, {len(data['classes'])} classes of MSC2020 "
-            f"({sum(1 for c in data['classes'] if c[3])} with entries under them)")
+            f"({sum(1 for c in data['classes'] if c[3])} with pages under them)")
 
 
 def main(argv):

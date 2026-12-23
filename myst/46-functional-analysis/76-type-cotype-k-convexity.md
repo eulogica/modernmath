@@ -12,7 +12,7 @@ and only if it does not contain the spaces $\ell_1^n$ uniformly, and this holds 
 if the noise semigroup of the infinite sign cube, tensored with the identity of the space, is a
 holomorphic semigroup. These two characterisations are not proved here.
 
-This entry gives polynomial bounds for $K(X)$. If the normalised Walsh transform of the
+This page gives polynomial bounds for $K(X)$. If the normalised Walsh transform of the
 $s$-dimensional cube has norm at most $1/2$ on $L_2(X)$, then $K(X)$ is at most
 $9000s\log(6000s^2)$ ({prf:ref}`thm-walsh-k-convexity`). Consequently $K(X)$ is bounded by a
 polynomial in the type-$p$ constant of $X$ for each $p>1$ ({prf:ref}`cor-type-k-convexity`),
@@ -27,7 +27,7 @@ Fourier coefficient indexed by a binary matrix of rank at least two, deduces tha
 norms of finite-rank operators decay at a uniform rate, and passes this decay to $X$ through a
 compact operator and the approximation property.
 
-In this entry Banach spaces are real unless they are called complex, and operators are bounded
+On this page Banach spaces are real unless they are called complex, and operators are bounded
 linear maps. Logarithms without a base are natural. We write $[N]=\{1,\dots,N\}$, $\mathbb{F}_2$
 for the field with two elements, $V_n=\mathbb{F}_2^n$ with the pairing
 $u\cdot v=\sum_iu_iv_i\in\mathbb{F}_2$, and $V_0$ for the space with one point. A binary matrix

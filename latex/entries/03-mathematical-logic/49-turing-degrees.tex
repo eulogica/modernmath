@@ -4,7 +4,7 @@ A function $f$ is recursive in a function $g$ if the values of $f$ can be comput
 an algorithm that may, at any moment, ask for a value of $g$. The function $g$ is
 called an oracle, because no method for finding its values is required. This compares
 the difficulty of functions that are not computable: two functions have the same
-Turing degree if each can be computed from the other. The entry defines the partial
+Turing degree if each can be computed from the other. The page defines the partial
 functions that are recursive in a set of oracles, as the least class that contains the
 oracles and some simple functions and is closed under the operations of the theory of
 partial recursive functions (Definition~\ref{def:recursive-in}). It proves the basic
@@ -16,7 +16,7 @@ equivalence are introduced in Definition~\ref{def:turing-reducibility} and are s
 be a preorder and an equivalence relation (Theorem~\ref{thm:turing-preorder});
 Proposition~\ref{prop:turing-sets-functions} compares functions, their graphs, sets and
 many-one reducibility, and Remark~\ref{rem:turing-total-functions} compares the
-equivalence with that of Section~\ref{sec:computability-relations}. The Turing degrees
+equivalence with that of Page~\ref{sec:computability-relations}. The Turing degrees
 (Definition~\ref{def:turing-degree}) form a partially ordered set with a least element
 (Theorem~\ref{thm:turing-degrees-order}), in which any two elements have a least upper
 bound (Theorem~\ref{thm:turing-join}). Every degree has only countably many degrees
@@ -299,11 +299,11 @@ total functions can be reduced to sets.
 Points of $2^{\mathbb{N}}$ are total functions from $\mathbb{N}$ to $\{0,1\}$, and for them
 the relation $\leq_T$ of Definition~\ref{def:turing-reducibility} is the relation ``$x$ is
 recursive in $y$'' of Definition~\ref{def:turing-equivalence}. So the equivalence relation
-$\equiv_T$ on $2^{\mathbb{N}}$ studied in Section~\ref{sec:computability-relations} is the
-restriction of the Turing equivalence of this entry to $2^{\mathbb{N}}$: the class of
+$\equiv_T$ on $2^{\mathbb{N}}$ studied on Page~\ref{sec:computability-relations} is the
+restriction of the Turing equivalence of this page to $2^{\mathbb{N}}$: the class of
 $x\in2^{\mathbb{N}}$ is the set of the elements of $2^{\mathbb{N}}$ that are Turing equivalent
-to $x$, and these classes correspond to the Turing degrees of sets of natural numbers. In this
-entry the oracles and the functions compared may be partial. If the value
+to $x$, and these classes correspond to the Turing degrees of sets of natural numbers. On this
+page the oracles and the functions compared may be partial. If the value
 $g(n)$ of a partial oracle is asked for and $g(n)\uparrow$, then the computation has no
 result, and nothing is learned from it; this is the effect of the convention that a composite
 expression is defined only if all its parts are. The classical theory of the Turing degrees
@@ -473,10 +473,10 @@ its proof. For Proposition~\ref{prop:turing-sets-functions} see also Section~11.
 
 % formalisation-note
 
-The definitions and the statements on reducibility of this entry are formalised in
+The definitions and the statements on reducibility of this page are formalised in
 Mathlib, in the files \texttt{Mathlib/Computability/RecursiveIn.lean} and
-\texttt{Mathlib/Computability/TuringDegree.lean} (by Tanner Duve and Elan Roth). There, as in
-this entry, the oracles and the functions compared may be partial.
+\texttt{Mathlib/Computability/TuringDegree.lean} (by Tanner Duve and Elan Roth). There, as on
+this page, the oracles and the functions compared may be partial.
 Propositions~\ref{prop:relative-cases}, \ref{prop:oracles-finite-countable}
 and~\ref{prop:turing-sets-functions}, Theorem~\ref{thm:turing-join} and
 Corollary~\ref{cor:turing-degrees-size} are not in Mathlib, and neither is the jump of

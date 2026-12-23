@@ -7,7 +7,7 @@ main tool for constructing structures in first-order logic. The proof given here
 ultraproducts: an ultrafilter on a set $I$ is a consistent choice of the subsets of
 $I$ that count as large, and the ultraproduct glues a family of structures indexed by
 $I$ into one structure, in which a sentence holds exactly when it holds in a large set
-of the given structures, by the theorem of Łoś ({prf:ref}`thm-los`). The entry
+of the given structures, by the theorem of Łoś ({prf:ref}`thm-los`). The page
 begins with filters and ultrafilters ({prf:ref}`def-ultrafilter` and
 {prf:ref}`prop-filter-generation`, {prf:ref}`prop-ultrafilter-properties`
 and {prf:ref}`prop-ultrafilter-images`), their existence
@@ -836,7 +836,7 @@ model is stated in Avigad's book (Theorem 5.5.3 of {cite}`Avigad2023`).
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib. In the folder
+The statements on this page are formalised in Mathlib. In the folder
 `Mathlib/ModelTheory` they are in the files `Ultraproducts.lean` and
 `Satisfiability.lean` (by Aaron Anderson) and, for
 {prf:ref}`lem-distinct-constants`(1), in `Semantics.lean` (by Aaron Anderson,
