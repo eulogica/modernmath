@@ -70,7 +70,7 @@ $r_3(n)$.
 \end{definition}
 
 \begin{proposition}[Properties of Roth numbers]\label{prop:roth-number}
-\uses{def:roth-number, def:freiman-homomorphism}
+\uses{def:roth-number, def:progression-free, def:freiman-homomorphism}
 Let $A$ and $B$ be finite subsets of commutative monoids.
 \begin{enumerate}
 \item We have $r_3(A)\leq|A|$, and equality holds if and only if $A$ is progression-free.
@@ -122,7 +122,7 @@ $r_3(\bar A)\leq r_3(k)$. If $2k<n$, then $r_3(\bar A)=r_3(k)$.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:roth-number, prop:freiman-homomorphism, prop:freiman-no-wraparound}
+\uses{prop:roth-number, def:freiman-homomorphism, prop:freiman-homomorphism, prop:freiman-no-wraparound}
 The map that sends an integer to its residue class gives a bijection from $\{0,1,\dots,k-1\}$ to $\bar A$, because $k<n$. It is a Freiman
 homomorphism of every order by Proposition~\ref{prop:freiman-homomorphism}(4). If $2k<n$, it is a Freiman isomorphism of order $2$ by
 Proposition~\ref{prop:freiman-no-wraparound}. So both assertions follow from Proposition~\ref{prop:roth-number}(4).
