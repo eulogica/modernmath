@@ -84,6 +84,12 @@ stem	primary	secondary	note
 05-combinatorics/16-cliques-and-independent-sets	05C69		
 05-combinatorics/17-graph-colourings	05C15	05C38	the chromatic number of paths and cycles (05C38)
 05-combinatorics/18-matchings-and-tutte-theorem	05C70	05C38	alternating cycles (05C38)
+05-combinatorics/19-turan-theorem	05C35	05C07	a bound for the minimum degree (05C07)
+05-combinatorics/20-andrasfai-erdos-sos-theorem	05C35	05C15	colourings of graphs of large minimum degree (05C15)
+05-combinatorics/21-erdos-stone-theorem	05C35	05C15	the chromatic number and the Turán density (05C15)
+05-combinatorics/22-zarankiewicz-problem	05C35		
+05-combinatorics/23-szemeredi-regularity-lemma	05C35	05C42	the edge density (05C42)
+05-combinatorics/24-triangle-removal-lemma	05C35	05C42	the edge density (05C42)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
