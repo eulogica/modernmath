@@ -224,6 +224,18 @@ theorem shape_eq (n : ℕ) : Shape n = match n with
         for name in ("abs_sub_le", "shape_eq", "zero_le'", "two_le"):
             self.assertNotIn("def last", found[name][1], name)
 
+    def test_names_with_universes(self):
+        found = excerpts("""\
+inductive BinTree.{u} (α : Type u) : Type u
+  | nil : BinTree α
+  | node (a : α) (l r : BinTree α) : BinTree α
+
+theorem BinTree.eq_self.{u} {α : Type u} (t : BinTree α) : t = t := rfl
+
+def next.{u, v} : ℕ := 0
+""")
+        self.assertEqual(sorted(found), ["BinTree", "BinTree.eq_self", "next"])
+
 
 if __name__ == "__main__":
     unittest.main()

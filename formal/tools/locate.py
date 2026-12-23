@@ -30,9 +30,10 @@ import formal  # noqa: E402
 
 KEYWORDS = ("theorem", "lemma", "def", "abbrev", "instance", "structure", "class",
             "inductive", "irreducible_def", "opaque", "alias")
+# The name stops before the universes in `inductive BinaryTree.{u} (α : Type u)`.
 DECL = re.compile(
     r"^(?:@\[.*?\]\s*)*(?P<mods>(?:(?:private|public|protected|noncomputable|partial|unsafe|nonrec|scoped)\s+)*)"
-    r"(?P<kw>" + "|".join(KEYWORDS) + r")\s+(?:\(priority\s*:=\s*[^)]*\)\s+)?(?P<name>[^\s:({\[⦃]+)")
+    r"(?P<kw>" + "|".join(KEYWORDS) + r")\s+(?:\(priority\s*:=\s*[^)]*\)\s+)?(?P<name>[^\s:({\[⦃]+?)(?=\.\{|[\s:({\[⦃]|$)")
 # A command that opens or closes a scope: `namespace N`, `section [N]` (possibly
 # `@[expose] public noncomputable meta section`), `end [N]`, or `mutual`, whose block
 # ends with a bare `end`. The name, if any, stops before a `--` comment.
