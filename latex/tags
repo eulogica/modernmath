@@ -7837,3 +7837,7 @@ X01A thm:cw-extension
 X01B cor:contractible-cw
 X01C thm:unitary-group-strong-contractible
 X01D thm:kuiper
+H617 prop:sigma-strong-compact
+H618 ex:commutant-types
+H619 ex:group-measure-space-translations
+H61A rem:afs-coboundary-topologies

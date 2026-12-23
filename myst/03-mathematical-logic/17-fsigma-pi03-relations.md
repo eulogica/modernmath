@@ -144,7 +144,7 @@ the sequences enumerate the same set.
 
 Three further facts are given here without proof. The spectral theorem makes $\equiv_m$ Borel
 bireducible with the orbit equivalence relation of the conjugation action of
-the unitary group of a separable Hilbert space on itself, so that $E_1$ is not
+the unitary group of an infinite-dimensional separable Hilbert space on itself, so that $E_1$ is not
 Borel reducible to $\equiv_m$ by {prf:ref}`thm-e1-orbit`. The comparison of product measures shows $E_{\ell^2}\leq_B{\equiv_m}$, hence
 $E_{\ell^p}\leq_B{\equiv_m}$ for $1\leq p\leq2$ by
 {prf:ref}`thm-dougherty-hjorth`. An

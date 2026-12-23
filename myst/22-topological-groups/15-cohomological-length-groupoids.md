@@ -9,8 +9,9 @@ cover and measured by its phantom length ({prf:ref}`def-la-phantom-length`), a c
 possibly fractional, ordinal. This page compares three versions of this length for a locally
 compact Polish groupoid with compact unit space: with real coefficients, with bounded real
 coefficients, and with coefficients in the circle. Passing from real to circle coefficients
-preserves the length exactly; the bounded real length differs from it only in three low pairs of
-values, two of which cannot occur when the source map is open, in particular for étale groupoids
+preserves the length exactly; the bounded real length differs from it only in two low pairs of
+values ({prf:ref}`thm-la-gcl-value-pairs` and {prf:ref}`rem-la-gcl-open-problems`), one of which
+cannot occur when the source map is open, in particular for étale groupoids
 and so for the Weyl groupoids of Cartan pairs. For these, once the circle length is at least
 $1$, all the lengths agree with the derivation and automorphism lengths of
 [](#sec-derivation-automorphism-length). When the unit space is compact and scattered, the real
