@@ -80,7 +80,8 @@ $\{11,22,33\}$. The other diagonal $\{13,22,31\}$ is not a combinatorial line.
 Let $A$, $I$ and $J$ be sets with $A\cap J=\emptyset$, and let $w$ be a variable word over $A$ with places $I$
 and variables $J$.
 
-1. The map $x\mapsto w(x)$ from $A^J$ to $A^I$ is injective.
+1. The map $x\mapsto w(x)$ from $A^J$ to $A^I$ is injective
+   (Section 2 of {cite}`DodosKanellopoulosTyros2014`).
 1. Suppose that $A$ has at least two elements. If $w'$ is a variable word over $A$ with places $I$ and
    variables $J$, and $w'(x)=w(x)$ for every $x\in A^J$, then $w'=w$. If there is only one variable, this
    holds already if $\{w'(a):a\in A\}=\{w(a):a\in A\}$.
