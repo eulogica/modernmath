@@ -73,7 +73,8 @@ The rules are those of the encyclopaedia (AGENTS.md, "Rules for content"):
   A matching name or a list entry is a lead, not a reason.
 * **Say how they differ.** The note says what a reader must know to compare the
   two: generality, a missing half, a different but equivalent definition, universe
-  restrictions. In a note, `Theorem~\ref{label}` becomes a link.
+  restrictions. In a note, `Theorem~\ref{label}` becomes a link; the rest is shown as
+  plain text, so write formulas in Unicode (`2⁻ᴺ`, not `2^{-N}`).
 * **No new mathematics or attributions.** Links never change the entries; they only
   point from them.
 
