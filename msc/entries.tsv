@@ -226,6 +226,7 @@ stem	primary	secondary	note
 46-functional-analysis/72-free-banach-lattices	46B42	46A40 46M15 46M40	
 46-functional-analysis/74-projective-banach-lattices	46B42	46E05 46M10 54C55	
 46-functional-analysis/20-hilbert-spaces	46C05		
+46-functional-analysis/83-reproducing-kernels	46E22	46C05	
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
 46-functional-analysis/22-cstar-algebras	46L05		
@@ -277,6 +278,8 @@ stem	primary	secondary	note
 47-operator-theory/01-invertible-operators	47A05	47A10	invertible operators, one-sided inverses and the spectrum of an operator (47A10)
 47-operator-theory/02-fredholm-operators	47A53	47B07	
 47-operator-theory/03-compact-operators	47B07	47A10 47A53	the Riesz theory of compact operators and the Fredholm alternative; their spectrum (47A10)
+47-operator-theory/04-hilbert-space-operators	47B02	47A05 47B15 47B65 47A35 46C05	
+47-operator-theory/05-unbounded-operators	47B25	47A05 46C05	partially defined operators; after the bounded ones, which it uses
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces
