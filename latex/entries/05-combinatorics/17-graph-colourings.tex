@@ -1,0 +1,249 @@
+\section{Colourings of graphs}\label{sec:graph-colourings}
+
+How many colours does one need to colour a map in such a way that countries with a common border have different
+colours? If the countries are the vertices of a graph, and two of them are adjacent when they have a common
+border, the question is about colourings of the vertices of a graph in which adjacent vertices have different
+colours. The least number of colours for which there is such a colouring is the chromatic number of the graph.
+This page proves the basic properties of colourings and computes the chromatic number of cycles and of complete
+multipartite graphs.
+
+This page contains the following statements.
+\begin{itemize}
+\item Definition~\ref{def:graph-colouring}: colourings and the chromatic number.
+\item Proposition~\ref{prop:colouring-homomorphism}: colourings and homomorphisms.
+\item Proposition~\ref{prop:colour-classes}: colourings and partitions into independent sets.
+\item Proposition~\ref{prop:chromatic-number-bounds}: bounds for the chromatic number.
+\item Proposition~\ref{prop:small-chromatic-number}: graphs with chromatic number at most $2$.
+\item Proposition~\ref{prop:chromatic-number-components}: colourings and components.
+\item Proposition~\ref{prop:surjective-colourings}: colourings that use every colour.
+\item Proposition~\ref{prop:chromatic-number-cycles}: the chromatic number of paths and cycles.
+\item Definition~\ref{def:complete-multipartite-graph}: complete multipartite graphs.
+\item Proposition~\ref{prop:complete-multipartite-graph}: their chromatic number and their cliques.
+\end{itemize}
+
+Graphs are defined in Definition~\ref{def:graph}: they have no loops and no multiple edges, and they may be
+infinite. In the set $\mathbb{N}\cup\{\infty\}$ we have $n<\infty$ for every $n\in\mathbb{N}$.
+
+\begin{definition}[Colouring, chromatic number]\label{def:graph-colouring}
+\uses{def:graph}
+\origin{\cite[Chapter~5, introduction]{Diestel2025}; \cite[Chapter~4, Section~1]{HandbookCombinatorics1995}}
+Let $G$ be a graph and let $C$ be a set. A \emph{colouring} of $G$ with colours in $C$ is a map
+$c\colon V(G)\to C$ such that $c(v)\neq c(w)$ for all adjacent vertices $v$ and $w$. For $i\in C$ the set
+$c^{-1}(i)$ is the \emph{colour class} of $i$.
+
+Let $k\in\mathbb{N}$. A \emph{$k$-colouring} is a colouring with colours in $\{1,\dots,k\}$. The graph is
+\emph{$k$-colourable} if it has a $k$-colouring. The \emph{chromatic number} $\chi(G)$ of $G$ is the least
+$k\in\mathbb{N}$ such that $G$ is $k$-colourable, and $\chi(G)=\infty$ if there is no such $k$.
+\end{definition}
+
+A $k$-colouring need not use every colour. The identity map of $V(G)$ is a colouring of $G$, in which all the
+vertices have different colours.
+
+\begin{proposition}[Colourings and homomorphisms]\label{prop:colouring-homomorphism}
+\uses{def:graph-colouring, def:graph-homomorphism, def:subgraph}
+Let $G$ and $H$ be graphs and let $k\in\mathbb{N}$.
+\begin{enumerate}
+\item Let $C$ be a set. The colourings of $G$ with colours in $C$ are the homomorphisms from $G$ to the complete
+  graph with vertex set $C$.
+\item If $C$ is a set with at most $k$ elements and $G$ has a colouring with colours in $C$, then $G$ is
+  $k$-colourable. So $G$ is $k$-colourable if and only if $\chi(G)\leq k$.
+\item If there is a homomorphism from $G$ to $H$ and $H$ is $k$-colourable, then $G$ is $k$-colourable. So
+  $\chi(G)\leq\chi(H)$.
+\end{enumerate}
+In particular, $\chi(G)\leq\chi(H)$ if $G$ is a subgraph of $H$, and isomorphic graphs have the same chromatic
+number.
+\end{proposition}
+
+\begin{proof}
+(1) In the complete graph with vertex set $C$ two vertices are adjacent if and only if they are different.
+
+(2) If $c$ is a colouring with colours in $C$ and $j\colon C\to\{1,\dots,k\}$ is an injective map, $j\circ c$ is
+a $k$-colouring. If $\chi(G)\leq k$, then $G$ has a colouring with colours in $\{1,\dots,\chi(G)\}$, so it is
+$k$-colourable. The converse holds by the definition of $\chi(G)$.
+
+(3) If $f$ is a homomorphism from $G$ to $H$ and $c$ is a $k$-colouring of $H$, then $c\circ f$ is a
+$k$-colouring of $G$, because $f$ sends adjacent vertices to adjacent vertices. The inclusion of a subgraph is a
+homomorphism, and an isomorphism and its inverse are homomorphisms.
+\end{proof}
+
+\begin{proposition}[Partitions into independent sets]\label{prop:colour-classes}
+\uses{def:graph-colouring, def:graph-clique}
+\origin{\cite[Chapter~5, introduction]{Diestel2025}; \cite[Chapter~4, Section~1]{HandbookCombinatorics1995}}
+Let $G$ be a graph and let $k\in\mathbb{N}$.
+\begin{enumerate}
+\item The colour classes of a colouring of $G$ are independent sets, and those that are not empty form a
+  partition of $V(G)$.
+\item The graph $G$ is $k$-colourable if and only if $V(G)$ has a partition into at most $k$ independent sets.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:colouring-homomorphism}
+Two vertices with the same colour are not adjacent, and every vertex belongs to exactly one colour class. This
+proves (1) and one direction of (2). Conversely, let $P$ be a partition of $V(G)$ into at most $k$ independent
+sets. The map that sends a vertex to the element of $P$ to which it belongs is a colouring with colours in $P$,
+because adjacent vertices belong to different elements of $P$. So $G$ is $k$-colourable by
+Proposition~\ref{prop:colouring-homomorphism}.
+\end{proof}
+
+\begin{proposition}[Bounds for the chromatic number]\label{prop:chromatic-number-bounds}
+\uses{def:graph-colouring, def:graph-clique}
+\origin{\cite[Section~5.5]{Diestel2025}}
+Let $G$ be a graph.
+\begin{enumerate}
+\item If $G$ has a clique with $m$ elements, then $m\leq\chi(G)$.
+\item If $G$ is finite with $n$ vertices, then $\omega(G)\leq\chi(G)\leq n$ and $n\leq\chi(G)\,\alpha(G)$.
+\item If $G$ is finite with $n$ vertices, then $\chi(G)=n$ if and only if $G$ is complete.
+\item If $G$ is complete and infinite, then $\chi(G)=\infty$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:colouring-homomorphism, prop:colour-classes}
+(1) The elements of a clique have pairwise different colours in every colouring.
+
+(2) The first inequality follows from (1), and the second one holds because the identity map of $V(G)$ is a
+colouring. By Proposition~\ref{prop:colour-classes} the set $V(G)$ is a union of at most $\chi(G)$ independent
+sets, and each of them has at most $\alpha(G)$ elements.
+
+(3) If $G$ is complete, $V(G)$ is a clique with $n$ elements, and $\chi(G)=n$ by (1) and (2). If $G$ is not
+complete, there are two different vertices $v$ and $w$ that are not adjacent. The map that is the identity on
+$V(G)\setminus\{w\}$ and sends $w$ to $v$ is a colouring with $n-1$ colours, so $\chi(G)\leq n-1$.
+
+(4) Every finite set of vertices is a clique, so this follows from (1).
+\end{proof}
+
+A graph can have a large chromatic number although it has no large clique. By
+Proposition~\ref{prop:chromatic-number-cycles} the chromatic number of a cycle with five vertices is $3$, and
+its clique number is $2$.
+
+\begin{proposition}[Small chromatic numbers]\label{prop:small-chromatic-number}
+\uses{def:graph-colouring, def:bipartite-graph, def:graph-walk}
+\origin{\cite[Chapter~5, introduction]{Diestel2025}; \cite[Chapter~4, Theorem~1.1]{HandbookCombinatorics1995}}
+Let $G$ be a graph.
+\begin{enumerate}
+\item We have $\chi(G)=0$ if and only if $G$ has no vertices.
+\item We have $\chi(G)=1$ if and only if $G$ has a vertex and is edgeless.
+\item We have $\chi(G)\leq2$ if and only if $G$ is bipartite. This is the case if and only if every closed walk
+  in $G$ has even length.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:bipartite-odd-cycles, prop:colouring-homomorphism}
+(1) There is a map from $V(G)$ to the empty set if and only if $V(G)$ is empty.
+
+(2) The only map from $V(G)$ to $\{1\}$ is a colouring if and only if there are no adjacent vertices.
+
+(3) If $c$ is a $2$-colouring, then $(c^{-1}(1),c^{-1}(2))$ is a bipartition. If $(A,B)$ is a bipartition, the
+map that sends the elements of $A$ to $1$ and the elements of $B$ to $2$ is a $2$-colouring. The second
+assertion is contained in Theorem~\ref{thm:bipartite-odd-cycles}.
+\end{proof}
+
+By Theorem~\ref{thm:bipartite-odd-cycles} it is also equivalent that $G$ has no cycle of odd length. So
+$\chi(G)\geq3$ if and only if $G$ has a cycle of odd length.
+
+\begin{proposition}[Colourings and components]\label{prop:chromatic-number-components}
+\uses{def:graph-colouring, def:connected-graph}
+Let $k\in\mathbb{N}$. A graph $G$ is $k$-colourable if and only if every component of $G$ is $k$-colourable. So
+$\chi(G)$ is the least upper bound of the chromatic numbers of the components of $G$.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:colouring-homomorphism, prop:graph-components}
+The restriction of a colouring of $G$ to a component is a colouring. Conversely, choose a $k$-colouring of every
+component. Since $V(G)$ is the disjoint union of the vertex sets of the components, by
+Proposition~\ref{prop:graph-components}, there is a map $c\colon V(G)\to\{1,\dots,k\}$ whose restriction to
+every component is the chosen colouring. Adjacent vertices belong to the same component, so $c$ is a colouring.
+The last assertion follows, since $G$ is $k$-colourable if and only if $\chi(G)\leq k$.
+\end{proof}
+
+\begin{proposition}[Colourings that use every colour]\label{prop:surjective-colourings}
+\uses{def:graph-colouring}
+Let $G$ be a graph and let $k\in\mathbb{N}$. We have $\chi(G)\geq k$ if and only if every $k$-colouring of $G$
+is surjective. So if $G$ is $k$-colourable, then $\chi(G)=k$ if and only if every $k$-colouring of $G$ uses all
+the $k$ colours.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:colouring-homomorphism}
+If some $k$-colouring is not surjective, its values belong to a set with $k-1$ elements, so $\chi(G)\leq k-1$ by
+Proposition~\ref{prop:colouring-homomorphism}. If $\chi(G)<k$, then $G$ has a $(k-1)$-colouring. Its values are
+different from $k$, so it is a $k$-colouring that is not surjective. If $G$ is $k$-colourable, then
+$\chi(G)\leq k$, and the last assertion follows.
+\end{proof}
+
+\begin{proposition}[Paths and cycles]\label{prop:chromatic-number-cycles}
+\uses{def:graph-colouring}
+\origin{\cite[Section~5.2]{Diestel2025}; \cite[Chapter~4, Theorem~1.1]{HandbookCombinatorics1995}}
+Let $n\in\mathbb{N}$.
+\begin{enumerate}
+\item If $n\geq2$, the graph with the vertices $0,\dots,n-1$ and the edges $\{i-1,i\}$ for $1\leq i\leq n-1$ has
+  the chromatic number $2$.
+\item If $n\geq3$, let $C_n$ be the graph with the same vertices whose edges are these edges and the edge
+  $\{n-1,0\}$. Then $\chi(C_n)=2$ if $n$ is even, and $\chi(C_n)=3$ if $n$ is odd.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:small-chromatic-number}
+All these graphs have an edge, so their chromatic numbers are at least $2$. Colour the even vertices with $1$
+and the odd vertices with $2$. The ends of $\{i-1,i\}$ have different colours. This proves (1). If $n$ is even,
+$n-1$ is odd, so the ends of $\{n-1,0\}$ have different colours too, and $\chi(C_n)=2$.
+
+Let $n$ be odd. The closed walk $(0,1,\dots,n-1,0)$ has the odd length $n$, so $\chi(C_n)\geq3$ by
+Proposition~\ref{prop:small-chromatic-number}. If we give the vertex $n-1$ the colour $3$ and leave the colours
+of the other vertices as they are, we get a $3$-colouring.
+\end{proof}
+
+\begin{definition}[Complete multipartite graph]\label{def:complete-multipartite-graph}
+\uses{def:graph}
+\origin{\cite[Section~1.6]{Diestel2025}}
+Let $(V_i)_{i\in I}$ be a family of pairwise disjoint sets. The \emph{complete multipartite graph} with the
+\emph{parts} $V_i$ is the graph with vertex set $\bigcup_{i\in I}V_i$ in which two vertices are adjacent if and
+only if they belong to different parts.
+\end{definition}
+
+If there are two parts, these graphs are the complete bipartite graphs of Definition~\ref{def:bipartite-graph}.
+If every part has exactly one element, the graph is complete.
+
+\begin{proposition}[Colourings of complete multipartite graphs]\label{prop:complete-multipartite-graph}
+\uses{def:complete-multipartite-graph, def:graph-colouring, def:graph-clique}
+Let $G$ be the complete multipartite graph with the parts $V_1,\dots,V_r$, and suppose that all the parts are
+nonempty. Then $\chi(G)=r$. There is a clique of $G$ with $r$ elements, and no clique of $G$ has more than $r$
+elements.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:chromatic-number-bounds}
+The map that sends the elements of $V_i$ to $i$ is an $r$-colouring, so $\chi(G)\leq r$. If we choose an element
+of every part, we get a clique with $r$ elements. So $\chi(G)\geq r$, and no clique has more than $\chi(G)=r$
+elements, by Proposition~\ref{prop:chromatic-number-bounds}.
+\end{proof}
+
+The chromatic number of an infinite graph depends only on its finite subgraphs. By the De Bruijn--Erdős theorem
+(Theorem~\ref{thm:de-bruijn-erdos}) a graph is $k$-colourable if all its finite induced subgraphs are
+$k$-colourable.
+
+\history
+
+The four colour problem asks whether every map can be coloured with four colours. It was raised by Francis
+Guthrie in 1852, and Cayley presented it to the London Mathematical Society in 1878
+\cite[Chapter~5, notes]{Diestel2025}. De Morgan mentioned it in a letter to Hamilton in 1852 and in print in
+1860. The \emph{Handbook of combinatorics} says that the theory of colourings and much of graph theory began
+with the work on this problem \cite[Chapter~4, Section~1]{HandbookCombinatorics1995}. Kempe published a proof in
+1879, in which Heawood found a gap in 1890. Heawood proved in the same paper that five colours are enough. The
+first proof for four colours that was widely accepted is the one of Appel and Haken, published in 1977
+\cite[Chapter~5, notes]{Diestel2025}.
+
+That a graph is $2$-colourable if and only if it has no cycle of odd length is Kőnig's theorem of 1916 on
+bipartite graphs. Its history is told on Page~\ref{sec:walks-paths-cycles}.
+
+% formalisation-note
+
+The results of this page are formalised in Mathlib in the folder \texttt{Mathlib/Combinatorics/SimpleGraph}:
+colourings in the file \texttt{Coloring/Vertex.lean}, and partitions into independent sets in
+\texttt{Partition.lean}, both by Arthur Paulino and Kyle Miller, the colourings of paths and cycles in
+\texttt{Coloring/Constructions.lean} by Iván Renison, and the cliques of complete multipartite graphs in
+\texttt{Clique.lean} by Yaël Dillies and Bhavik Mehta. A colouring is defined there as a homomorphism to a
+complete graph. The inequality $n\leq\chi(G)\,\alpha(G)$ is not stated there.
