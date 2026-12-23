@@ -4965,7 +4965,7 @@ $S(A)\times Q$, uniformly in the second coordinate.
 A finite partition of unity on $S(A)$ approximates it, uniformly,
 by sums $h_i(\rho)f_i(q)$ with $f_i$ right uniformly continuous.
 These sums extend to $S(A)\times S_R(Q)$.
-Conversely, Stone–Weierstrass gives uniform approximation of every
+Conversely, the Stone–Weierstrass theorem gives uniform approximation of every
 continuous function on the compact product by such sums.
 
 {prf:ref}`thm-un-marked-whirly` and {prf:ref}`lem-un-samuel` make every

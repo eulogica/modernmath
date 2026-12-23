@@ -3721,7 +3721,7 @@ contraposition. Assume no
 sequence in {eq}`eq-spr-co-co-eq-1` exists. The closed unital real subalgebra $I$
 is $\pi^*C(Z)$ for a continuous surjection $\pi:K\to Z$ onto
 a compact metrizable space: take the quotient by equality of all
-values of functions in $I$, and apply Stone–Weierstrass. Put
+values of functions in $I$, and apply the Stone–Weierstrass theorem. Put
 
 $$
 K_z=\pi^{-1}(z),\quad E=\{(x,y):\pi(x)=\pi(y)\},\quad
