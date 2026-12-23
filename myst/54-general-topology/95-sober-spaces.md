@@ -75,7 +75,7 @@ spaces and $T_0$ spaces ({prf:ref}`thm-hausdorff-criteria`), so the other claims
 :::{prf:example} Sober spaces, $T_1$ spaces, and subspaces
 :label: ex-sober-spaces
 
-1. The space $\{0,1\}$ whose open sets are $\emptyset$, $\{1\}$, and $\{0,1\}$ is called the *Sierpi\'nski space*. It is sober and not a $T_1$ space. Its irreducible closed sets are $\{0\}=\overline{\{0\}}$ and $\{0,1\}=\overline{\{1\}}$.
+1. The space $\{0,1\}$ whose open sets are $\emptyset$, $\{1\}$, and $\{0,1\}$ is called the *Sierpiński space*. It is sober and not a $T_1$ space. Its irreducible closed sets are $\{0\}=\overline{\{0\}}$ and $\{0,1\}=\overline{\{1\}}$.
 1. An infinite set $X$ with the cofinite topology is a $T_1$ space and not quasi-sober. The set $X$ is irreducible ({prf:ref}`ex-irreducible-spaces`), and the closure of each point has only one element.
 1. The set $\mathbb{N}$ with the upper set topology is a $T_0$ space and not quasi-sober. It is irreducible by {prf:ref}`ex-irreducible-spaces`, and the closure of $\{n\}$ is the finite set $\{0,\dots,n\}$.
 1. Let $X$ be an infinite set and $z\in X$. The finite subsets of $X\setminus\{z\}$ and the set $X$ are the closed sets of a topology on $X$. The irreducible closed sets are the sets $\{x\}$ with $x\neq z$ and the set $X=\overline{\{z\}}$, so $X$ is sober. The subspace
@@ -246,14 +246,14 @@ is a Jacobson space.
 :::{prf:example} Jacobson spaces and sober spaces
 :label: ex-jacobson-spaces
 
-An infinite set with the cofinite topology is a $T_1$ space, so it is a Jacobson space, but it is not quasi-sober ({prf:ref}`ex-sober-spaces`). The Sierpi\'nski space is sober. It is not a Jacobson space, because it is finite and not discrete. The space $X$ of
+An infinite set with the cofinite topology is a $T_1$ space, so it is a Jacobson space, but it is not quasi-sober ({prf:ref}`ex-sober-spaces`). The Sierpiński space is sober. It is not a Jacobson space, because it is finite and not discrete. The space $X$ of
 {prf:ref}`ex-sober-spaces`(4) is sober, and it is a Jacobson space that is not a $T_1$ space. Its closed points are the points different from $z$, and the closed set $X$ is the closure of $X\setminus\{z\}$.
 :::
 
 % history
 
 The notion of a generic point of an irreducible space is in the first part of Grothendieck's
-*\'Eléments de géométrie algébrique*, of 1960, together with most of
+*Éléments de géométrie algébrique*, of 1960, together with most of
 {prf:ref}`prop-generic-points` (Chapitre 0, 2.1.2–2.1.5 of {cite}`EGAI`). The French word *sobre*
 is used in the seminar on topoi and étale cohomology: there the sobrification appears because the
 topos of the sheaves on a space determines only the sobrification of the space (Exposé IV, 4.2.1
@@ -264,8 +264,8 @@ result on products, which its authors attribute to a communication of Heckmann (
 Exercise O-5.16 of {cite}`GierzEtAl2003`). Goubault-Larrecq's book has a chapter on sober spaces
 (Chapter 8 of {cite}`GoubaultLarrecq2013`).
 
-Jacobson spaces were defined in the third part of the fourth chapter of the *\'Eléments*, in 1966,
-by the condition that the set of the closed points is *tr\`es dense* (Section 10.3 of
+Jacobson spaces were defined in the third part of the fourth chapter of the *Éléments*, in 1966,
+by the condition that the set of the closed points is *très dense* (Section 10.3 of
 {cite}`EGAIV3`). Most of the equivalences in {prf:ref}`prop-jacobson-criteria` are proved there
 for an arbitrary set $X_0$ in place of the set of the closed points (Proposition 10.1.2 of
 {cite}`EGAIV3`). The Stacks Project contains most of the results of this page (Tags 004U and 005T

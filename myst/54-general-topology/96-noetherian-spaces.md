@@ -180,7 +180,7 @@ the sequences in the claim. The points of such a sequence are distinct if and on
 
 1. Let $X$ be an infinite set with the cofinite topology. A descending sequence of closed sets is stationary, because all of its members are equal to $X$ or almost all of them are finite. So $X$ is Noetherian. Its irreducible closed subsets are the sets with one point and $X$, and $\dim X=1$.
 1. The closed subsets of $\mathbb{N}$ with the upper set topology are $\emptyset$, the sets $\{0,\dots,n\}$ with $n\in\mathbb{N}$, and $\mathbb{N}$. So this space is Noetherian. All its nonempty closed subsets are irreducible, and $\dim\mathbb{N}=\infty$. Hence the Krull dimension of a Noetherian space can be infinite.
-1. The Sierpi\'nski space has Krull dimension $1$. The space $\{0,\dots,n\}$ with the upper set topology is a finite space of Krull dimension $n$.
+1. The Sierpiński space has Krull dimension $1$. The space $\{0,\dots,n\}$ with the upper set topology is a finite space of Krull dimension $n$.
 
 :::
 
@@ -224,7 +224,7 @@ these spaces *espaces de Zariski*. He defined their *dimension combinatoire* by 
 irreducible closed subsets, proved that the cohomology of abelian sheaves vanishes above this
 dimension, and remarked that well-ordered sets give examples of infinite dimension (Section 3.6 of
 {cite}`Grothendieck1957`). The adjective *noethérien* and the principle of Noetherian induction
-are in the first part of the *\'Eléments de géométrie algébrique* (Chapitre 0, 2.2 of
+are in the first part of the *Éléments de géométrie algébrique* (Chapitre 0, 2.2 of
 {cite}`EGAI`). The characterisation by compact subsets is also an exercise in the book of Atiyah
 and Macdonald (Chapter 6, Exercise 6 of {cite}`AtiyahMacdonald1969`). The statement on finite
 products is in Goubault-Larrecq's book, with a proof that uses sobrifications (Proposition 9.7.18

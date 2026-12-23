@@ -225,17 +225,17 @@ topological spaces by this condition on closed sets. It proves
 {prf:ref}`prop-irreducible-open-cover` for finite covers, and it uses the words *irreducible
 components* for the members of the decomposition of a space with the descending chain condition
 for closed sets (no. 30 of {cite}`Serre1955`). The preliminary chapter of Grothendieck's
-*\'Eléments de géométrie algébrique*, of 1960, defines the irreducible components of an arbitrary
+*Éléments de géométrie algébrique*, of 1960, defines the irreducible components of an arbitrary
 space as the maximal irreducible subsets. It contains the equivalence of the conditions (a) and
 (b) in {prf:ref}`prop-irreducible-open-cover`, for arbitrary covers, and the statement on open
 subsets in {prf:ref}`prop-irreducible-components-maps` (Chapitre 0, 2.1 of {cite}`EGAI`). Many of
 the results on this page are exercises in the book of Atiyah and Macdonald (Chapter 1, Exercises
-19 and 20 of {cite}`AtiyahMacdonald1969`), or are proved in the book of G\"ortz and Wedhorn
+19 and 20 of {cite}`AtiyahMacdonald1969`), or are proved in the book of Görtz and Wedhorn
 (Section (1.5) of {cite}`GortzWedhorn2020`) and in the Stacks Project (Tag 004U of
 {cite}`StacksProject`). The statement on products is in the book of Goubault-Larrecq (Proposition
 8.4.7 of {cite}`GoubaultLarrecq2013`).
 
 % formalisation-note
 
-The definitions and most of the results are formalised in Mathlib, in the file `Irreducible.lean` of the folder `Topology` (by Johannes H\"olzl, Mario Carneiro, and Yury Kudryashov). The statements on Hausdorff spaces are in `Separation/Hausdorff.lean`, and the ordered set of the irreducible
+The definitions and most of the results are formalised in Mathlib, in the file `Irreducible.lean` of the folder `Topology` (by Johannes Hölzl, Mario Carneiro, and Yury Kudryashov). The statements on Hausdorff spaces are in `Separation/Hausdorff.lean`, and the ordered set of the irreducible
 closed subsets is in `Sets/Closeds.lean`. The proposition on covers by irreducible open sets and the statement on products are not in Mathlib.

@@ -176,5 +176,5 @@ the book of Goubault-Larrecq (Proposition 9.7.17 of {cite}`GoubaultLarrecq2013`)
 
 % formalisation-note
 
-Alexandrov-discrete spaces are formalised in Mathlib, in the files `AlexandrovDiscrete.lean`, `Specialization.lean`, and `Order/Category/AlexDisc.lean` of the folder `Topology` (all by Ya\"el Dillies). The upper set topology is in `Order/UpperLowerSetTopology.lean` (by Christopher Hoskin). The statements on path-connectedness and on
+Alexandrov-discrete spaces are formalised in Mathlib, in the files `AlexandrovDiscrete.lean`, `Specialization.lean`, and `Order/Category/AlexDisc.lean` of the folder `Topology` (all by Yaël Dillies). The upper set topology is in `Order/UpperLowerSetTopology.lean` (by Christopher Hoskin). The statements on path-connectedness and on
 compact sets, and the last proposition, are not in Mathlib.
