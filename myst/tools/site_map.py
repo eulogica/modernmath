@@ -55,7 +55,8 @@ nothing the second time.
     references.bib with the same change, kept in the temporary folder: the LaTeX
     version uses references.bib as it is. In the copy the name of every journal is
     also marked so that mystmd shows it as written, not in English title case
-    (journals_as_written()).
+    (journals_as_written()), and family names such as "von Neumann" are kept whole
+    (names_in_full()).
 
 It fails (and the build with it) if a MyST statement has no LaTeX twin or the
 proofs of a page do not follow the LaTeX order.
@@ -131,6 +132,8 @@ LONGEST = 12  # longer lists end with a link to the tag page
 BIBLIOGRAPHY = re.compile(r"^(\s*)- \.\./references/([\w-]+)\.bib$", re.M)
 PLAIN_BIBLIOGRAPHY = Path(tempfile.gettempdir()) / "modernmath-references"
 JOURNAL = re.compile(r"^(\s*journal(?:title)?\s*=\s*)\{", re.M | re.I)
+PEOPLE = re.compile(r"^(\s*(?:author|editor)\s*=\s*)\{", re.M | re.I)
+PARTICLE = re.compile(r"^(\s*)([a-z][^,]*)(?=,)")  # "von Neumann" in "von Neumann, John"
 NOCASE = '<span class="nocase">{}</span>'  # citeproc leaves the case of this text alone
 
 
@@ -506,9 +509,24 @@ def journals_as_written(bib):
     return "".join(out) + bib[i:]
 
 
+def names_in_full(bib):
+    """The .bib text with every family name that begins with a small letter in braces.
+
+    citation-js takes "von" in "von Neumann, John" for a particle, not for a part of the
+    family name, and mystmd leaves the particle out of a citation: "Neumann, 1936". In
+    braces "von Neumann" is one name. The list of references is the same either way."""
+    out, i = [], 0
+    for m in PEOPLE.finditer(bib):
+        people, end = site_map.balanced(bib, m.end() - 1)
+        out += [bib[i:m.end()], *(PARTICLE.sub(r"\1{\2}", name)
+                                  for name in re.split(r"(\s+and\s+)", people)), "}"]
+        i = end
+    return "".join(out) + bib[i:]
+
+
 def plain_bibliography():
-    """Point the build at copies of the .bib files with their maths in Unicode and the
-    names of the journals as written."""
+    """Point the build at copies of the .bib files with their maths in Unicode, the
+    names of the journals as written and the family names whole."""
     yml = MYST / "myst.yml"
     text = yml.read_text(encoding="utf-8")
     if not BIBLIOGRAPHY.search(text):
@@ -519,8 +537,8 @@ def plain_bibliography():
         name = m.group(2)
         copy = PLAIN_BIBLIOGRAPHY / f"{name}.bib"
         bib = (ROOT / "references" / f"{name}.bib").read_text(encoding="utf-8")
-        copy.write_text(journals_as_written(site_map.untex(bib, superscripts=False)),
-                        encoding="utf-8", newline="\n")
+        bib = names_in_full(journals_as_written(site_map.untex(bib, superscripts=False)))
+        copy.write_text(bib, encoding="utf-8", newline="\n")
         return f"{m.group(1)}- {copy}"
     yml.write_text(BIBLIOGRAPHY.sub(plain, text), encoding="utf-8", newline="\n")
     return True
