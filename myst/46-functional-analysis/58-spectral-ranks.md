@@ -8255,8 +8255,9 @@ $(1,\omega+1)$.
 The fractional realisations at a nonzero limit base are genuine constructions, not a consequence
 of continuity of lengths. The AF construction uses cofinal delayed ordinal blocks and an
 additional hyperplane condition for the upper symbol. The upper constructions are given in
-[](#sec-spr-upper-scalar) and [](#sec-spr-upper-transport). The half-stage constructions and the
-successor-ordinal realisations are those of [](#sec-dynamical-spectra-af).
+[](#sec-spr-upper-scalar) and [](#sec-spr-upper-transport). The half-stage constructions are
+those of [](#sec-fractional-dynamical-lengths-af), and the successor-ordinal realisations those
+of [](#sec-dynamical-spectra-af).
 
 The distinction between the general and unital realisation problems
 is visible in the constructions. The diagonal pairs of
