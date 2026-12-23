@@ -26,8 +26,8 @@ this repository. To propose a change, see [CONTRIBUTING.md](CONTRIBUTING.md).
 A living, hypertextual encyclopaedia of modern mathematics. Editor:
 LogicArtificialis. Its pages are arranged in the tree of the Mathematics Subject
 Classification, MSC2020 ([msc/README.md](msc/README.md)): each lies in the area of its
-primary MSC2020 code, and fourteen areas hold pages so far, from mathematical logic and
-foundations to general topology. The seed pages were drafted with AI
+primary MSC2020 code, and fifteen areas hold pages so far, from mathematical logic and
+foundations to algebraic topology. The seed pages were drafted with AI
 assistance from the literature and still await expert review. ModernMath
 was formed on 28 November 2026 by merging five wikis into nine parts (MERGE-PLAN.md);
 on 2 December 2026 the areas of MSC2020 replaced the parts.
