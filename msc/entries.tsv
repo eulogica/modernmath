@@ -277,6 +277,7 @@ stem	primary	secondary	note
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces
 54-general-topology/68-derived-sets	54A05	54D10 54D30	derived sets, discrete subsets and codiscrete sets (54A05); T1 spaces (54D10) and compact sets (54D30)
+54-general-topology/75-uniform-convergence	54A20	54C05 54E15 40A30	uniform and locally uniform convergence of families of maps (54A20, 40A30); continuity of limits (54C05); maps into uniform spaces (54E15)
 54-general-topology/12-subspaces	54B05		subspaces, embeddings and locally closed sets
 54-general-topology/13-products-and-sums	54B10		product and sum topologies, their open sets, closures and maps
 54-general-topology/14-quotient-spaces	54B15		quotient spaces, quotient maps and open quotient maps
@@ -289,6 +290,9 @@ stem	primary	secondary	note
 54-general-topology/27-separated-maps	54C10	54D10	separated and locally injective maps (54C10); the relative Hausdorff property (54D10)
 54-general-topology/24-dense-embeddings	54C20	54C25	extension by continuity (54C20); dense embeddings (54C25)
 54-general-topology/32-proper-maps	54C10	54D30	proper maps (54C10); their description by compact fibres, and maps from compact spaces (54D30)
+54-general-topology/76-function-space-uniformities	54C35	54E15 46E15	uniformities on spaces of maps and their completeness (54C35, 54E15); spaces of continuous functions (46E15)
+54-general-topology/77-equicontinuity	54C35	54E15 54C05	equicontinuous and uniformly equicontinuous sets of maps (54C35, 54E15); continuity of pointwise limits (54C05)
+54-general-topology/78-arzela-ascoli	54C35	54D30 54E15 46E15	the Arzel\`a--Ascoli theorem on the compact sets of continuous maps (54C35, 54D30, 46E15); totally bounded sets of maps (54E15)
 54-general-topology/16-bases-countability	54D70	54D65	bases and subbases, first and second countability (54D70); separable spaces and separable sets (54D65)
 54-general-topology/17-sequential-spaces	54D55	54A20	sequential closure, Fréchet–Urysohn spaces and sequential spaces (54D55); cluster points and subsequences in first countable spaces (54A20)
 54-general-topology/18-lindelof-spaces	54D20		Lindelöf and hereditarily Lindelöf sets and spaces, and Lindelöf's theorem
