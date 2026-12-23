@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 6512 | 92 | 0 | 6604 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 6581 | 92 | 0 | 6673 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -256,10 +256,25 @@ group.
 | `Bornology.isVonNBounded_iUnion` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 103 | `prop:tvs-bounded-sets` | Mathlib |  |
 | `Bornology.isVonNBounded_iff` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 70 | `def:von-neumann-bounded`, `lem:bounded-scalars` | Mathlib |  |
 | `Bornology.isVonNBounded_iff_smul_tendsto_zero` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Bounded.lean`, line 239 | `prop:tvs-bounded-sequences` | Mathlib |  |
+| `BoundedContinuousFunction` | Mathlib | structure | `Mathlib/Topology/ContinuousMap/Bounded/Basic.lean`, line 41 | `def:bounded-continuous-maps` | Mathlib |  |
 | `BoundedContinuousFunction.arzela_ascoli` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/ArzelaAscoli.lean`, line 113 | `thm:arzela-ascoli` | Mathlib |  |
 | `BoundedContinuousFunction.arzela_ascoli₁` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/ArzelaAscoli.lean`, line 34 | `thm:arzela-ascoli` | Mathlib |  |
 | `BoundedContinuousFunction.arzela_ascoli₂` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/ArzelaAscoli.lean`, line 94 | `thm:arzela-ascoli` | Mathlib |  |
+| `BoundedContinuousFunction.dist_eq_iSup` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/Basic.lean`, line 237 | `def:bounded-continuous-maps` | Mathlib |  |
+| `BoundedContinuousFunction.dist_le` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/Basic.lean`, line 172 | `prop:bounded-continuous-maps` | Mathlib |  |
 | `BoundedContinuousFunction.exists_norm_eq_domRestrict_eq_of_closed` | Mathlib | theorem | `Mathlib/Topology/TietzeExtension.lean`, line 283 | `thm:tietze-extension` | Mathlib |  |
+| `BoundedContinuousFunction.instCStarRing` | Mathlib | instance | `Mathlib/Topology/ContinuousMap/Bounded/Star.lean`, line 87 | `prop:bounded-continuous-normed` | Mathlib |  |
+| `BoundedContinuousFunction.instCompleteSpace` | Mathlib | instance | `Mathlib/Topology/ContinuousMap/Bounded/Basic.lean`, line 313 | `prop:bounded-continuous-maps`, `prop:bounded-continuous-normed` | Mathlib |  |
+| `BoundedContinuousFunction.instNonUnitalNormedRing` | Mathlib | instance | `Mathlib/Topology/ContinuousMap/Bounded/Normed.lean`, line 413 | `prop:bounded-continuous-normed` | Mathlib |  |
+| `BoundedContinuousFunction.instNormedAddCommGroup` | Mathlib | instance | `Mathlib/Topology/ContinuousMap/Bounded/Normed.lean`, line 205 | `prop:bounded-continuous-normed` | Mathlib |  |
+| `BoundedContinuousFunction.instNormedSpace` | Mathlib | instance | `Mathlib/Topology/ContinuousMap/Bounded/Normed.lean`, line 273 | `prop:bounded-continuous-normed` | Mathlib |  |
+| `BoundedContinuousFunction.isInducing_coeFn` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/Basic.lean`, line 271 | `prop:bounded-continuous-maps` | Mathlib |  |
+| `BoundedContinuousFunction.lipschitz_comp` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/Basic.lean`, line 399 | `prop:bounded-continuous-composition` | Mathlib |  |
+| `BoundedContinuousFunction.lipschitz_compContinuous` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/Basic.lean`, line 360 | `prop:bounded-continuous-composition` | Mathlib |  |
+| `BoundedContinuousFunction.lipschitz_eval_const` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/Basic.lean`, line 294 | `prop:bounded-continuous-maps` | Mathlib |  |
+| `BoundedContinuousFunction.norm_const_eq` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/Normed.lean`, line 114 | `prop:bounded-continuous-normed` | Mathlib |  |
+| `BoundedContinuousFunction.norm_eq_iSup_norm` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/Normed.lean`, line 158 | `prop:bounded-continuous-normed` | Mathlib |  |
+| `BoundedContinuousFunction.tendsto_iff_tendstoUniformly` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Bounded/Basic.lean`, line 254 | `prop:bounded-continuous-maps` | Mathlib |  |
 | `BoundedOrder` | Mathlib | class | `Mathlib/Order/BoundedOrder/Basic.lean`, line 268 | `def:lattice` | Mathlib |  |
 | `CStarAlgebra.nonneg_iff_eq_star_mul_self` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 375 | `prop:positive-spectrum` | Mathlib |  |
 | `CantorBendixson.isClosed_iteratedDerivedSet` | Mathlib | alias | `Mathlib/Topology/CantorBendixson.lean`, line 127 | `prop:cantor-bendixson-derivatives` | Mathlib |  |
@@ -641,6 +656,8 @@ group.
 | `CompactlyGeneratedSpace` | Mathlib | abbrev | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 239 | `def:compactly-generated-space` | Mathlib |  |
 | `CompactlyGeneratedSpace.isClosed'` | Mathlib | theorem | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 271 | `prop:compactly-generated-criteria` | Mathlib |  |
 | `CompactlyGeneratedSpace.isOpen'` | Mathlib | theorem | `Mathlib/Topology/Compactness/CompactlyGeneratedSpace.lean`, line 294 | `prop:compactly-generated-criteria` | Mathlib |  |
+| `CompactlySupportedContinuousMap` | Mathlib | structure | `Mathlib/Topology/ContinuousMap/CompactlySupported.lean`, line 40 | `def:vanishing-at-infinity` | Mathlib |  |
+| `CompactlySupportedContinuousMap.continuousMapEquiv` | Mathlib | def | `Mathlib/Topology/ContinuousMap/CompactlySupported.lean`, line 138 | `prop:vanishing-at-infinity` | Mathlib |  |
 | `CompareReals.bourbakiPkg` | Mathlib | def | `Mathlib/Topology/UniformSpace/CompareReals.lean`, line 101 | `ex:completion-rationals` | Mathlib |  |
 | `CompareReals.compareEquiv` | Mathlib | def | `Mathlib/Topology/UniformSpace/CompareReals.lean`, line 105 | `ex:completion-rationals` | Mathlib |  |
 | `CompareReals.compare_uc` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompareReals.lean`, line 108 | `ex:completion-rationals` | Mathlib |  |
@@ -837,6 +854,7 @@ group.
 | `ContinuousLinearMap.adjoint_inner_right` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 124 | `lem:hilbert-adjoint-existence`, `prop:adjoint-wot-continuous` | Mathlib |  |
 | `ContinuousLinearMap.antilipschitz_of_forall_le_inner_map` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 435 | `lem:coercive-invertible` | Mathlib |  |
 | `ContinuousLinearMap.closedComplemented_ker_of_rightInverse` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Complement.lean`, line 385 | `thm:right-inverse-complemented-kernel` | Mathlib |  |
+| `ContinuousLinearMap.compLeftContinuousBounded` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Bounded/Normed.lean`, line 290 | `prop:bounded-continuous-normed` | Mathlib |  |
 | `ContinuousLinearMap.eq_adjoint_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 160 | `lem:hilbert-adjoint-existence` | Mathlib |  |
 | `ContinuousLinearMap.exists_preimage_norm_le` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 165 | `thm:open-mapping` | Mathlib |  |
 | `ContinuousLinearMap.forall_norm_sub_apply_le_iff_adjoint_apply_sub_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 212 | `prop:least-squares` | Mathlib |  |
@@ -891,12 +909,15 @@ group.
 | `ContinuousLinearMap.topologicalSpace` | Mathlib | instance | `Mathlib/Topology/Algebra/Module/Spaces/ContinuousLinearMap.lean`, line 71 | `def:s-topology` | Mathlib |  |
 | `ContinuousLinearMapWOT.continuous_iff` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean`, line 71 | `prop:adjoint-wot-continuous` | Mathlib |  |
 | `ContinuousLinearMapWOT.star_apply` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean`, line 83 | `prop:adjoint-wot-continuous` | Mathlib |  |
+| `ContinuousMap.abs_mem_subalgebra_closure` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 115 | `prop:closed-subalgebra-lattice` | Mathlib |  |
 | `ContinuousMap.coev` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 466 | `def:curried-map` | Mathlib |  |
+| `ContinuousMap.compStarAlgHom'` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Star.lean`, line 91 | `thm:homomorphisms-continuous` | Mathlib |  |
 | `ContinuousMap.compactConvergenceUniformSpace` | Mathlib | instance | `Mathlib/Topology/UniformSpace/CompactConvergence.lean`, line 172 | `thm:compact-open-compact-convergence` | Mathlib |  |
 | `ContinuousMap.compactOpen` | Mathlib | instance | `Mathlib/Topology/CompactOpen.lean`, line 54 | `def:compact-open-topology` | Mathlib |  |
 | `ContinuousMap.compactOpen_eq` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 58 | `def:compact-open-topology` | Mathlib |  |
 | `ContinuousMap.compactOpen_eq_generateFrom` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/SecondCountableSpace.lean`, line 28 | `prop:compact-open-subbase` | Mathlib |  |
 | `ContinuousMap.compactOpen_eq_iInf_induced` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 402 | `prop:compact-open-restriction` | Mathlib |  |
+| `ContinuousMap.continuousMap_mem_subalgebra_closure_of_separatesPoints` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 284 | `thm:stone-weierstrass` | Mathlib |  |
 | `ContinuousMap.continuous_coev` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 474 | `thm:compact-open-curry` | Mathlib |  |
 | `ContinuousMap.continuous_comp'` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 258 | `prop:compact-open-composition` | Mathlib |  |
 | `ContinuousMap.continuous_const'` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 543 | `thm:compact-open-curry` | Mathlib |  |
@@ -912,10 +933,23 @@ group.
 | `ContinuousMap.exists_extension` | Mathlib | theorem | `Mathlib/Topology/TietzeExtension.lean`, line 78 | `prop:tietze-extension-property` | Mathlib |  |
 | `ContinuousMap.exists_finite_approximation_of_mem_nhds_diagonal` | Mathlib | lemma | `Mathlib/Topology/Separation/DisjointCover.lean`, line 141 | `prop:locally-constant-approximation` | Mathlib |  |
 | `ContinuousMap.exists_finite_sum_const_mulIndicator_approximation_of_mem_nhds_diagonal` | Mathlib | lemma | `Mathlib/Topology/Separation/DisjointCover.lean`, line 168 | `prop:locally-constant-approximation` | Mathlib |  |
+| `ContinuousMap.exists_finite_sum_mul_approximation_of_mem_uniformity` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/ProdApproximation.lean`, line 64 | `cor:approximation-products` | Mathlib |  |
+| `ContinuousMap.exists_mem_subalgebra_near_continuousMap_of_separatesPoints` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 295 | `thm:stone-weierstrass` | Mathlib |  |
+| `ContinuousMap.exists_mem_subalgebra_near_continuous_of_isCompact_of_separatesPoints` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 321 | `cor:stone-weierstrass-compact-open` | Mathlib |  |
+| `ContinuousMap.exists_mem_subalgebra_near_continuous_of_separatesPoints` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 311 | `thm:stone-weierstrass` | Mathlib |  |
 | `ContinuousMap.exists_restrict_eq` | Mathlib | theorem | `Mathlib/Topology/TietzeExtension.lean`, line 69 | `thm:tietze-extension` | Mathlib |  |
 | `ContinuousMap.exists_restrict_eq_forall_mem_of_closed` | Mathlib | theorem | `Mathlib/Topology/TietzeExtension.lean`, line 507 | `prop:tietze-extension-property`, `thm:tietze-extension` | Mathlib |  |
 | `ContinuousMap.exists_tendsto_compactOpen_iff_forall` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 429 | `prop:compact-open-restriction` | Mathlib |  |
 | `ContinuousMap.homeoFnOfDiscrete` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 371 | `prop:compact-open-products` | Mathlib |  |
+| `ContinuousMap.idealOfSet` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 92 | `def:zero-set-ideal` | Mathlib |  |
+| `ContinuousMap.idealOfSet_closed` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 98 | `prop:zero-set-ideal` | Mathlib |  |
+| `ContinuousMap.idealOfSet_ofIdeal_eq_closure` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 188 | `thm:closed-ideals` | Mathlib |  |
+| `ContinuousMap.idealOfSet_ofIdeal_isClosed` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 291 | `thm:closed-ideals` | Mathlib |  |
+| `ContinuousMap.idealOf_compl_singleton_isMaximal` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 345 | `thm:maximal-ideals-continuous` | Mathlib |  |
+| `ContinuousMap.idealOpensGI` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 326 | `thm:closed-ideals` | Mathlib |  |
+| `ContinuousMap.ideal_gc` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 154 | `prop:zero-set-ideal` | Mathlib |  |
+| `ContinuousMap.ideal_isMaximal_iff` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 357 | `thm:maximal-ideals-continuous` | Mathlib |  |
+| `ContinuousMap.inf_mem_closed_subalgebra` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 134 | `prop:closed-subalgebra-lattice` | Mathlib |  |
 | `ContinuousMap.inseparable_coe` | Mathlib | lemma | `Mathlib/Topology/CompactOpen.lean`, line 331 | `prop:compact-open-separation` | Mathlib |  |
 | `ContinuousMap.instCompleteSpaceOfCompactlyCoherentSpace` | Mathlib | instance | `Mathlib/Topology/UniformSpace/CompactConvergence.lean`, line 436 | `thm:compact-open-metrizable` | Mathlib |  |
 | `ContinuousMap.instLocallyConvexSpace` | Mathlib | instance | `Mathlib/Topology/ContinuousMap/LocallyConvex.lean`, line 25 | `prop:compact-open-algebra` | Mathlib |  |
@@ -926,15 +960,30 @@ group.
 | `ContinuousMap.isClosed_setOfPred_mapsTo` | Mathlib | lemma | `Mathlib/Topology/CompactOpen.lean`, line 310 | `prop:compact-open-separation` | Mathlib |  |
 | `ContinuousMap.isEmbedding_postcomp` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 162 | `prop:compact-open-maps` | Mathlib |  |
 | `ContinuousMap.isInducing_postcomp` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 154 | `prop:compact-open-maps` | Mathlib |  |
+| `ContinuousMap.isUnit_iff_forall_ne_zero` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Units.lean`, line 102 | `prop:spectrum-continuous` | Mathlib |  |
+| `ContinuousMap.isometryEquivBoundedOfCompact` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Compact.lean`, line 92 | `prop:bounded-continuous-maps` | Mathlib |  |
 | `ContinuousMap.prodHomeomorph` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 238 | `prop:compact-open-products` | Mathlib |  |
 | `ContinuousMap.prodHomeomorph'` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 248 | `prop:compact-open-products` | Mathlib |  |
+| `ContinuousMap.setOfIdeal` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 115 | `def:zero-set-ideal` | Mathlib |  |
+| `ContinuousMap.setOfIdeal_eq_compl_singleton` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 350 | `thm:maximal-ideals-continuous` | Mathlib |  |
+| `ContinuousMap.setOfIdeal_ofSet_eq_interior` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 298 | `prop:zero-set-ideal` | Mathlib |  |
+| `ContinuousMap.setOfIdeal_ofSet_of_isOpen` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 319 | `thm:closed-ideals` | Mathlib |  |
+| `ContinuousMap.setOfIdeal_open` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 126 | `prop:zero-set-ideal` | Mathlib |  |
 | `ContinuousMap.sigmaCodHomeomorph` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Sigma.lean`, line 86 | `prop:compact-open-products` | Mathlib |  |
 | `ContinuousMap.specializes_coe` | Mathlib | lemma | `Mathlib/Topology/CompactOpen.lean`, line 324 | `prop:compact-open-separation` | Mathlib |  |
+| `ContinuousMap.spectrum_eq_range` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Units.lean`, line 113 | `prop:spectrum-continuous` | Mathlib |  |
+| `ContinuousMap.starSubalgebra_topologicalClosure_eq_top_of_separatesPoints` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 398 | `thm:stone-weierstrass-complex` | Mathlib |  |
+| `ContinuousMap.subalgebra_topologicalClosure_eq_top_of_separatesPoints` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 263 | `thm:stone-weierstrass` | Mathlib |  |
+| `ContinuousMap.sublattice_closure_eq_top` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 163 | `thm:lattice-approximation` | Mathlib |  |
+| `ContinuousMap.summable_of_locally_summable_norm` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Compact.lean`, line 479 | `thm:normal-convergence` | Mathlib |  |
+| `ContinuousMap.sup_mem_closed_subalgebra` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 154 | `prop:closed-subalgebra-lattice` | Mathlib |  |
 | `ContinuousMap.tendsto_compactOpen_iff_forall` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 421 | `prop:compact-open-restriction` | Mathlib |  |
 | `ContinuousMap.tendsto_iff_forall_isCompact_tendstoUniformlyOn` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompactConvergence.lean`, line 104 | `thm:compact-open-compact-convergence` | Mathlib |  |
 | `ContinuousMap.tendsto_iff_tendstoLocallyUniformly` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompactConvergence.lean`, line 257 | `thm:compact-open-compact-convergence` | Mathlib |  |
 | `ContinuousMap.tendsto_iff_tendstoUniformly` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompactConvergence.lean`, line 336 | `thm:compact-open-compact-convergence` | Mathlib |  |
+| `ContinuousMap.toZeroAtInfty` | Mathlib | def | `Mathlib/Topology/ContinuousMap/ZeroAtInftyUnitization.lean`, line 168 | `prop:vanishing-one-point` | Mathlib |  |
 | `ContinuousMap.uncurry` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 522 | `def:curried-map` | Mathlib |  |
+| `ContinuousMapZero.adjoin_id_dense` | Mathlib | lemma | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 627 | `cor:stone-weierstrass-vanishing` | Mathlib |  |
 | `ContinuousMulEquiv` | Mathlib | structure | `Mathlib/Topology/Algebra/ContinuousMonoidHom.lean`, line 306 | `def:topological-group` | Mathlib |  |
 | `ContinuousMulEquiv.piUnits` | Mathlib | def | `Mathlib/Topology/Algebra/Group/Units.lean`, line 41 | `prop:units-products` | Mathlib |  |
 | `ContinuousMulEquiv.quotientKerEquivRange` | Mathlib | def | `Mathlib/Topology/Maps/Strict/Group.lean`, line 66 | `prop:strict-morphisms` | Mathlib |  |
@@ -4577,6 +4626,7 @@ group.
 | `Set.InjOn.exists_isOpen_superset` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 257 | `prop:injective-near-compact` | Mathlib |  |
 | `Set.InjOn.exists_mem_nhdsSet` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 236 | `prop:injective-near-compact` | Mathlib |  |
 | `Set.PairwiseDisjoint.countable_of_isOpen` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 489 | `prop:separable-spaces` | Mathlib |  |
+| `Set.SeparatesPoints` | Mathlib | def | `Mathlib/Logic/Function/Basic.lean`, line 1240 | `def:separating-functions` | Mathlib |  |
 | `Set.Subsingleton.isDiscrete` | Mathlib | lemma | `Mathlib/Topology/DiscreteSubset.lean`, line 102 | `prop:discrete-subsets` | Mathlib |  |
 | `Set.TermDefinable` | Mathlib | def | `Mathlib/ModelTheory/Definability.lean`, line 589 | `def:term-definable-function` | Mathlib |  |
 | `Set.TermDefinable.comp` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 688 | `prop:term-definable-functions` | Mathlib |  |
@@ -4681,6 +4731,7 @@ group.
 | `StrongDual` | Mathlib | abbrev | `Mathlib/Topology/Algebra/Module/ContinuousLinearMap/Basic.lean`, line 98 | `def:topological-dual` | Mathlib |  |
 | `StrongDual.exists_extension` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/HahnBanach.lean`, line 91 | `thm:locally-convex-hahn-banach` | Mathlib |  |
 | `StrongDual.polar` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/Polar.lean`, line 194 | `def:polar` | Mathlib |  |
+| `Subalgebra.SeparatesPoints` | Mathlib | abbrev | `Mathlib/Topology/ContinuousMap/Algebra.lean`, line 727 | `def:separating-functions` | Mathlib |  |
 | `Subfield.cardinalMk_closure` | Mathlib | lemma | `Mathlib/SetTheory/Cardinal/Subfield.lean`, line 89 | `prop:free-constructions-cardinality` | Mathlib |  |
 | `Subfield.cardinalMk_closure_le_max` | Mathlib | lemma | `Mathlib/SetTheory/Cardinal/Subfield.lean`, line 76 | `prop:free-constructions-cardinality` | Mathlib |  |
 | `Subgroup.Commensurable.discreteTopology_iff` | Mathlib | lemma | `Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean`, line 77 | `cor:commensurable-discrete` | Mathlib |  |
@@ -5473,9 +5524,12 @@ group.
 | `WeakBilin` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean`, line 66 | `def:dual-pair` | Mathlib |  |
 | `WeakBilin.locallyConvexSpace` | Mathlib | instance | `Mathlib/Analysis/LocallyConvex/WeakDual.lean`, line 232 | `prop:weak-topology` | Mathlib |  |
 | `WeakDual` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean`, line 56 | `def:dual-pair`, `def:weak-star-topology` | Mathlib |  |
+| `WeakDual.CharacterSpace.continuousMapEval_bijective` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 406 | `thm:characters-continuous` | Mathlib |  |
 | `WeakDual.CharacterSpace.exists_apply_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 100 | `thm:gelfand-transform` | Mathlib |  |
 | `WeakDual.CharacterSpace.ext` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean`, line 75 | `thm:gelfand-transform` | Mathlib |  |
 | `WeakDual.CharacterSpace.ext_ker` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean`, line 188 | `thm:characters` | Mathlib |  |
+| `WeakDual.CharacterSpace.homeoEval` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Ideals.lean`, line 424 | `thm:characters-continuous` | Mathlib |  |
+| `WeakDual.CharacterSpace.homeoEval_naturality` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 471 | `thm:homomorphisms-continuous` | Mathlib |  |
 | `WeakDual.CharacterSpace.isClosed` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/Spaces/CharacterSpace.lean`, line 172 | `cor:maximal-ideal-space` | Mathlib |  |
 | `WeakDual.CharacterSpace.mem_spectrum_iff_exists` | Mathlib | theorem | `Mathlib/Analysis/CStarAlgebra/GelfandDuality.lean`, line 108 | `thm:gelfand-transform` | Mathlib |  |
 | `WeakDual.CharacterSpace.norm_toStrongDual_le_one` | Mathlib | theorem | `Mathlib/Analysis/Normed/Algebra/Basic.lean`, line 56 | `cor:maximal-ideal-space` | Mathlib |  |
@@ -5628,6 +5682,16 @@ group.
 | `ZFSet.vonNeumann_of_isSuccPrelimit` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/VonNeumann.lean`, line 127 | `thm:von-neumann-hierarchy` | Mathlib |  |
 | `ZFSet.vonNeumann_subset_vonNeumann_iff` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/VonNeumann.lean`, line 98 | `thm:von-neumann-hierarchy` | Mathlib |  |
 | `ZFSet.vonNeumann_zero` | Mathlib | theorem | `Mathlib/SetTheory/ZFC/VonNeumann.lean`, line 116 | `thm:von-neumann-hierarchy` | Mathlib |  |
+| `ZeroAtInftyContinuousMap` | Mathlib | structure | `Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean`, line 45 | `def:vanishing-at-infinity` | Mathlib |  |
+| `ZeroAtInftyContinuousMap.ContinuousMap.liftZeroAtInfty` | Mathlib | def | `Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean`, line 140 | `prop:vanishing-at-infinity` | Mathlib |  |
+| `ZeroAtInftyContinuousMap.comp` | Mathlib | def | `Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean`, line 601 | `prop:vanishing-at-infinity` | Mathlib |  |
+| `ZeroAtInftyContinuousMap.instCompleteSpace` | Mathlib | instance | `Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean`, line 451 | `prop:vanishing-at-infinity` | Mathlib |  |
+| `ZeroAtInftyContinuousMap.isClosed_range_toBCF` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean`, line 434 | `prop:vanishing-at-infinity` | Mathlib |  |
+| `ZeroAtInftyContinuousMap.isometry_toBCF` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean`, line 432 | `prop:vanishing-at-infinity` | Mathlib |  |
+| `ZeroAtInftyContinuousMap.toOnePoint` | Mathlib | def | `Mathlib/Topology/ContinuousMap/ZeroAtInftyUnitization.lean`, line 47 | `prop:vanishing-one-point` | Mathlib |  |
+| `ZeroAtInftyContinuousMap.uniformContinuous` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean`, line 346 | `prop:vanishing-at-infinity` | Mathlib |  |
+| `ZeroAtInftyContinuousMap.unitizationAlgEquiv` | Mathlib | def | `Mathlib/Topology/ContinuousMap/ZeroAtInftyUnitization.lean`, line 386 | `prop:vanishing-one-point` | Mathlib |  |
+| `ZeroAtInftyContinuousMap.unitizationEquiv` | Mathlib | def | `Mathlib/Topology/ContinuousMap/ZeroAtInftyUnitization.lean`, line 249 | `prop:vanishing-one-point` | Mathlib |  |
 | `ZeroDimensionalSpace` | Mathlib | abbrev | `Mathlib/Topology/InductiveDimension/Classes.lean`, line 105 | `def:zero-dimensional-space` | Mathlib |  |
 | `ZeroDimensionalSpace.of_hasBasis` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Classes.lean`, line 162 | `prop:zero-dimensional-spaces` | Mathlib |  |
 | `ZeroDimensionalSpace.of_isTopologicalBasis` | Mathlib | theorem | `Mathlib/Topology/InductiveDimension/Classes.lean`, line 134 | `prop:ultrametric-topology`, `prop:zero-dimensional-spaces` | Mathlib |  |
@@ -5961,6 +6025,7 @@ group.
 | `exists_orderEmbedding_covby_of_forall_covby_finite_of_bot` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 78 | `thm:koenig-ordered-sets` | Mathlib |  |
 | `exists_orthonormalBasis` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1054 | `thm:orthonormal-basis-existence` | Mathlib |  |
 | `exists_perfect_nonempty_of_isClosed_of_not_countable` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 259 | `cor:perfect-subset-closed` | Mathlib |  |
+| `exists_polynomial_near_of_continuousOn` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Weierstrass.lean`, line 111 | `thm:weierstrass-approximation` | Mathlib |  |
 | `exists_retractionCantorSet` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean`, line 74 | `thm:hausdorff-alexandroff` | Mathlib |  |
 | `exists_seq_covby_of_forall_covby_finite` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 64 | `thm:koenig-ordered-sets` | Mathlib |  |
 | `exists_seq_forall_proj_of_forall_finite` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 108 | `cor:koenig-inverse-sequences` | Mathlib |  |
@@ -6419,6 +6484,9 @@ group.
 | `perfect_iff_eq_derivedSet` | Mathlib | lemma | `Mathlib/Topology/DerivedSet.lean`, line 113 | `prop:derived-sets` | Mathlib |  |
 | `perfectlyNormalSpace_iff_forall_isClosed_preimage_zero` | Mathlib | theorem | `Mathlib/Topology/Separation/PerfectlyNormal.lean`, line 32 | `thm:perfectly-normal-zero-sets` | Mathlib |  |
 | `pi_properSpace` | Mathlib | instance | `Mathlib/Topology/MetricSpace/ProperSpace.lean`, line 132 | `prop:proper-metric-spaces` | Mathlib |  |
+| `polynomialFunctions.starClosure_topologicalClosure` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 455 | `thm:weierstrass-approximation` | Mathlib |  |
+| `polynomialFunctions.topologicalClosure` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 448 | `thm:weierstrass-approximation` | Mathlib |  |
+| `polynomialFunctions_closure_eq_top` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Weierstrass.lean`, line 55 | `thm:weierstrass-approximation` | Mathlib |  |
 | `preCantorSet` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 42 | `def:cantor-set` | Mathlib |  |
 | `preCantorSet_antitone` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 92 | `prop:cantor-set-basic` | Mathlib |  |
 | `preStoneCechUnit` | Mathlib | def | `Mathlib/Topology/Compactification/StoneCech.lean`, line 245 | `def:stone-cech-compactification` | Mathlib |  |
@@ -6472,6 +6540,7 @@ group.
 | `similar_of_dist_mul_eq_dist_mul_eq` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Similarity.lean`, line 329 | `prop:congruent-families` | Mathlib |  |
 | `smul_connectedComponent` | Mathlib | theorem | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 132 | `prop:identity-component` | Mathlib |  |
 | `smul_eq_self_of_preimage_zpow_eq_self` | Mathlib | theorem | `Mathlib/Dynamics/FixedPoints/Prufer.lean`, line 36 | `prop:invariant-under-power-preimage` | Mathlib |  |
+| `span_fourier_closure_eq_top` | Mathlib | alias | `Mathlib/Analysis/Fourier/AddCircle.lean`, line 689 | `ex:stone-weierstrass` | Mathlib |  |
 | `specializationOrder` | Mathlib | def | `Mathlib/Topology/Separation/Basic.lean`, line 146 | `prop:t0-criteria` | Mathlib |  |
 | `specializes_iff_inseparable` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 305 | `prop:r0-spaces` | Mathlib |  |
 | `specializes_iff_nhdsKer_subset` | Mathlib | lemma | `Mathlib/Topology/NhdsKer.lean`, line 91 | `prop:neighbourhood-kernel` | Mathlib |  |
