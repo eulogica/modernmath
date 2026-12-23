@@ -4,8 +4,8 @@
 If a finite set $A$ in a group satisfies $|AA|=|A|$, then $A$ is a coset of a subgroup. If the doubling $|AA|/|A|$ is a little larger
 than $1$, the set $A$ is still close to a finite subgroup. For doubling less than $3/2$, the set $A^{-1}A$ is a subgroup, and $A$
 fills more than two thirds of one of its cosets. As long as the doubling stays below $2$ by a fixed amount, $A$ is covered by a
-bounded number of cosets of a finite subgroup. For the doubling $2$ this is no longer true, as the arithmetic progressions in the
-integers show.
+bounded number of cosets of a finite subgroup. For all sets with doubling less than $2$ there is no common bound, as the
+arithmetic progressions in the integers show.
 
 This page contains the following statements.
 

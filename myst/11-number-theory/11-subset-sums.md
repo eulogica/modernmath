@@ -3,7 +3,7 @@
 
 A subset sum of a set $A$ in an abelian group is the sum of the elements of a finite subset of $A$. A set of $n$ elements has at most $2^n$
 subset sums. If the elements are positive real numbers, there are at least $\binom{n+1}2+1$ of them. The sets for which all
-subset sums are different are called dissociated. They play a role similar to that of linearly independent sets in linear algebra, where
+subset sums are different are called dissociated. They are similar to the linearly independent sets of linear algebra, but
 only the coefficients $-1$, $0$, and $1$ are allowed.
 
 This page contains the following statements.

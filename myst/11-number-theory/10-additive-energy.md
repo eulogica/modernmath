@@ -2,7 +2,7 @@
 # Additive energy
 
 The additive energy of a finite set $A$ in an abelian group is the number of solutions of the equation $a+b=a'+b'$ in $A$. Like the
-size of the sumset $A+A$ it measures how much additive structure the set has. A set with small doubling has large energy, but the converse
+size of the sumset $A+A$, it measures how much additive structure the set has. A set with small doubling has large energy, but the converse
 does not hold. The energy is the sum of the squares of the numbers of representations of the elements of the group as sums of two
 elements of $A$.
 
