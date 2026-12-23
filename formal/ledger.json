@@ -9940,6 +9940,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.inf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:topological-lattice-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.isClosedEmbedding",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -10338,6 +10351,19 @@
   "line": 658,
   "labels": [
    "prop:properly-discontinuous-quotient"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "class",
+  "line": 36,
+  "labels": [
+   "def:topological-lattice"
   ],
   "sha256": null,
   "group": 2,
@@ -12947,6 +12973,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousSup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "class",
+  "line": 45,
+  "labels": [
+   "def:topological-lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousWithinAt",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -14585,7 +14624,8 @@
   "kind": "def",
   "line": 48,
   "labels": [
-   "def:club-stationary"
+   "def:club-stationary",
+   "def:scott-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -14638,6 +14678,19 @@
   "line": 48,
   "labels": [
    "prop:direct-limit-cardinality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "DirectedOn",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Directed.lean",
+  "kind": "def",
+  "line": 51,
+  "labels": [
+   "def:scott-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -16617,6 +16670,19 @@
   "line": 175,
   "labels": [
    "prop:map-limits"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Filter.Tendsto.sup_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "lemma",
+  "line": 94,
+  "labels": [
+   "prop:topological-lattice-constructions"
   ],
   "sha256": null,
   "group": 2,
@@ -38798,6 +38864,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LinearOrder.topologicalLattice",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "instance",
+  "line": 66,
+  "labels": [
+   "prop:topological-lattice-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LinearPMap",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/LinearPMap.lean",
@@ -50180,6 +50259,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "OrderDual.topologicalLattice",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "instance",
+  "line": 62,
+  "labels": [
+   "prop:topological-lattice-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "OrderHom.isGreatest_gfp",
   "source": "mathlib",
   "file": "Mathlib/Order/FixedPoints.lean",
@@ -57236,6 +57328,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "PriestleySpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Priestley.lean",
+  "kind": "class",
+  "line": 41,
+  "labels": [
+   "def:priestley-space"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PriestleySpace.toTotallySeparatedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Priestley.lean",
+  "kind": "instance",
+  "line": 73,
+  "labels": [
+   "prop:totally-order-disconnected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Primcodable",
   "source": "mathlib",
   "file": "Mathlib/Computability/Primrec/Basic.lean",
@@ -57326,6 +57444,123 @@
   "labels": [
    "def:standard-codings",
    "prop:standard-codings-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.OrderGenerates",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "def",
+  "line": 179,
+  "labels": [
+   "def:hull-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.closedsGC_closureOperator",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "lemma",
+  "line": 207,
+  "labels": [
+   "prop:hull-kernel-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.gc",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "prop:hull-kernel-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.hull",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "abbrev",
+  "line": 70,
+  "labels": [
+   "def:hull-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.hull_inf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "lemma",
+  "line": 76,
+  "labels": [
+   "prop:hull-kernel-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.hull_sSup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "lemma",
+  "line": 141,
+  "labels": [
+   "prop:hull-kernel-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.isClosed_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "lemma",
+  "line": 157,
+  "labels": [
+   "prop:hull-kernel-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.kernel",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "abbrev",
+  "line": 162,
+  "labels": [
+   "def:hull-kernel"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "PrimitiveSpectrum.kernel_hull",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/HullKernel.lean",
+  "kind": "lemma",
+  "line": 197,
+  "labels": [
+   "prop:hull-kernel-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -60690,6 +60925,19 @@
   "line": 717,
   "labels": [
    "prop:relation-closures"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ScottContinuous",
+  "source": "mathlib",
+  "file": "Mathlib/Order/ScottContinuity.lean",
+  "kind": "def",
+  "line": 148,
+  "labels": [
+   "def:scott-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -68607,6 +68855,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "TopologicalLattice",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Lattice.lean",
+  "kind": "class",
+  "line": 57,
+  "labels": [
+   "def:topological-lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "TopologicalSpace",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Basic.lean",
@@ -72303,6 +72564,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsLawson.isTopologicalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+  "kind": "theorem",
+  "line": 89,
+  "labels": [
+   "prop:lawson-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsLawson.toT1Space",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+  "kind": "instance",
+  "line": 229,
+  "labels": [
+   "prop:lawson-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsLower.toContinuousInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "instance",
+  "line": 514,
+  "labels": [
+   "prop:lower-topology-meet"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsOpenEmbedding",
   "source": "mathlib",
   "file": "Mathlib/Topology/Defs/Induced.lean",
@@ -72680,6 +72980,162 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsScott.closure_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 312,
+  "labels": [
+   "prop:scott-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScott.isClosed_iff_isLowerSet_and_dirSupClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 285,
+  "labels": [
+   "prop:scott-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScott.isOpen_iff_Iic_compl_or_univ",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 350,
+  "labels": [
+   "prop:scott-topology-special"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScott.isOpen_iff_isUpperSet_and_dirSupInaccOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 276,
+  "labels": [
+   "prop:scott-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScott.isOpen_iff_scottContinuous_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 388,
+  "labels": [
+   "cor:scott-open-characteristic"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScott.monotone_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 319,
+  "labels": [
+   "thm:scott-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScott.scottContinuousOn_iff_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 324,
+  "labels": [
+   "thm:scott-continuous"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScott.scott_eq_upper_of_completeLinearOrder",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 368,
+  "labels": [
+   "prop:scott-topology-special"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScottHausdorff.closure_eq_setOfPred_isLUB",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "theorem",
+  "line": 205,
+  "labels": [
+   "prop:scott-hausdorff-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScottHausdorff.isClosed_iff_dirSupClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:scott-hausdorff-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScottHausdorff.isClosed_of_isUpperSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "prop:scott-hausdorff-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsScottHausdorff.isOpen_of_isLowerSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "theorem",
+  "line": 146,
+  "labels": [
+   "prop:scott-hausdorff-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsStrictMap",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
@@ -72715,6 +73171,253 @@
   "line": 117,
   "labels": [
    "prop:strict-map-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.closure_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "theorem",
+  "line": 418,
+  "labels": [
+   "prop:upper-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.continuous_iff_Iic",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "lemma",
+  "line": 426,
+  "labels": [
+   "prop:upper-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.isLowerSet_of_isClosed",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "theorem",
+  "line": 406,
+  "labels": [
+   "prop:upper-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.isTopologicalBasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "theorem",
+  "line": 421,
+  "labels": [
+   "prop:upper-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.isTopologicalBasis_insert_univ_subbasis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "lemma",
+  "line": 436,
+  "labels": [
+   "prop:upper-topology-linear-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.isTopologicalSpace_basis",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "lemma",
+  "line": 450,
+  "labels": [
+   "prop:upper-topology-linear-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.isUpperSet_of_isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "theorem",
+  "line": 403,
+  "labels": [
+   "prop:upper-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.tendsto_nhds_iff_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "theorem",
+  "line": 440,
+  "labels": [
+   "prop:upper-topology-linear-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.tendsto_nhds_iff_not_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "theorem",
+  "line": 409,
+  "labels": [
+   "prop:upper-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpper.toContinuousInf",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "instance",
+  "line": 528,
+  "labels": [
+   "prop:lower-topology-meet"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.closure_eq_lowerClosure",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 251,
+  "labels": [
+   "prop:upper-set-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.closure_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 262,
+  "labels": [
+   "prop:upper-set-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.isClosed_iff_isLower",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 247,
+  "labels": [
+   "prop:upper-set-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.monotone_iff_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 297,
+  "labels": [
+   "prop:upper-set-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.monotone_to_upperTopology_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 310,
+  "labels": [
+   "prop:upper-set-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.specializes_iff_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 266,
+  "labels": [
+   "prop:topologies-given-specialisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsUpperSet.upperSet_le_upper",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 316,
+  "labels": [
+   "prop:topologies-given-specialisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.instIsLowerProd",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "instance",
+  "line": 474,
+  "labels": [
+   "prop:lower-topology-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.instIsUpperProd",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "instance",
+  "line": 493,
+  "labels": [
+   "prop:lower-topology-product"
   ],
   "sha256": null,
   "group": 2,
@@ -72846,6 +73549,175 @@
   "line": 53,
   "labels": [
    "thm:strict-map-criteria"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.isUpperSet_iff_nhds",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "lemma",
+  "line": 283,
+  "labels": [
+   "prop:upper-set-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.lawson",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+  "kind": "def",
+  "line": 67,
+  "labels": [
+   "def:lawson-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.lawsonClosed_iff_dirSupClosed_of_isLowerSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+  "kind": "lemma",
+  "line": 215,
+  "labels": [
+   "prop:lawson-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.lawsonOpen_iff_scottOpen_of_isUpperSet'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+  "kind": "lemma",
+  "line": 203,
+  "labels": [
+   "prop:lawson-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.lower",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "def",
+  "line": 65,
+  "labels": [
+   "def:preorder-topologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.lowerSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "def",
+  "line": 74,
+  "labels": [
+   "def:preorder-topologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.lower_inf_upper_eq_preorderTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "theorem",
+  "line": 467,
+  "labels": [
+   "prop:upper-topology-linear-orders"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.scott",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "def",
+  "line": 247,
+  "labels": [
+   "def:scott-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.scottHausdorff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:lawson-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.scottHausdorff_le_lawson",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LawsonTopology.lean",
+  "kind": "lemma",
+  "line": 176,
+  "labels": [
+   "prop:scott-hausdorff-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.upper",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "def",
+  "line": 72,
+  "labels": [
+   "def:preorder-topologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.upperSet",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/UpperLowerSetTopology.lean",
+  "kind": "def",
+  "line": 64,
+  "labels": [
+   "def:preorder-topologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.upperSet_le_scott",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/ScottTopology.lean",
+  "kind": "lemma",
+  "line": 250,
+  "labels": [
+   "prop:scott-topology"
   ],
   "sha256": null,
   "group": 2,
@@ -83146,6 +84018,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "exists_isClopen_lower_of_not_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Priestley.lean",
+  "kind": "theorem",
+  "line": 54,
+  "labels": [
+   "prop:totally-order-disconnected"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "exists_isClopen_mem_of_isOpen",
   "source": "mathlib",
   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
@@ -83153,6 +84038,19 @@
   "line": 155,
   "labels": [
    "prop:zero-dimensional-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_isClopen_upper_or_lower_of_ne",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Priestley.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:totally-order-disconnected"
   ],
   "sha256": null,
   "group": 2,
@@ -90459,6 +91357,32 @@
   "line": 124,
   "labels": [
    "lem:riesz-lemma"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sInfHom.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "lemma",
+  "line": 505,
+  "labels": [
+   "prop:upper-topology-suprema"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "sSupHom.continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
+  "kind": "lemma",
+  "line": 524,
+  "labels": [
+   "prop:upper-topology-suprema"
   ],
   "sha256": null,
   "group": 2,

@@ -342,6 +342,9 @@ stem	primary	secondary	note
 54-general-topology/85-closed-orders	54F05	06F30	topological spaces with a closed preorder or partial order (54F05, 06F30)
 54-general-topology/86-complete-linear-orders	54F05	54D05 54D30 54D35	compactness and connectedness of linearly ordered spaces (54F05, 54D05, 54D30); order completions (54D35)
 54-general-topology/87-monotone-maps	54F05	26A48 26A15 40A05	monotone maps between linearly ordered spaces (54F05, 26A48); one-sided limits and points of discontinuity (26A15); monotone convergence, limit superior and limit inferior (40A05)
+54-general-topology/90-topologies-preordered-sets	54F05	06F30 54D10 06B15	topologies on preordered and partially ordered sets (54F05, 06F30); T_0 topologies and specialisation (54D10); lattices represented by sets of meet-prime elements (06B15)
+54-general-topology/91-scott-lawson-topologies	54F05	06B35 06F30 54D30	Scott and Lawson topologies of partially ordered sets (54F05, 06F30), as in the theory of continuous lattices (06B35); compactness of the Lawson topology (54D30)
+54-general-topology/92-priestley-spaces	54F05	06D50 06E15 54D30	compact spaces with a partial order separated by clopen upper sets (54F05, 54D30); representation and duality of bounded distributive lattices (06D50, 06E15)
 54-general-topology/42-zero-dimensional-spaces	54F45	54D30 54D15	zero-dimensional spaces (54F45); compact zero-dimensional spaces (54D30); completely regular spaces (54D15)
 54-general-topology/43-extremally-disconnected-spaces	54G05	54D30 54D35	extremally disconnected spaces (54G05); projective compact Hausdorff spaces (54D30); compactifications of discrete spaces (54D35)
 54-general-topology/44-connected-spaces	54D05	54D10 54D35	connected spaces (54D05); connected spaces with separation axioms (54D10); connected compactifications (54D35)
@@ -357,6 +360,7 @@ stem	primary	secondary	note
 54-general-topology/54-lipschitz-maps	54E40	54C20 26A16 51F30	Lipschitz and bi-Lipschitz maps between metric spaces (54E40); extension of Lipschitz functions (54C20)
 54-general-topology/55-isometries	54E40	54C25 51K05	isometries, dilations and similarities (54E40); isometric embeddings into spaces of bounded functions (54C25); congruent families of points (51K05)
 54-general-topology/56-contracting-maps	54H25	47H10 54E40 54E50	Banach's fixed-point theorem for contractions of complete metric spaces
+54-general-topology/93-topological-lattices	54H12	06B30 54F05 54D30	topological lattices and semilattices (54H12, 06B30); closed orders (54F05); compact topological semilattices (54D30)
 54-general-topology/57-ultrametric-spaces	54E35	54F45 26E30	ultrametrics and their balls (54E35); zero-dimensionality (54F45)
 54-general-topology/58-metric-completion	54E50	54E35 54C20	completions of metric spaces (54E50); extension of uniformly continuous maps from dense subsets (54C20)
 54-general-topology/59-thickenings	54E35	54E45	open and closed thickenings of sets in metric spaces (54E35), and of compact sets (54E45)
