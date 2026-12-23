@@ -188,9 +188,12 @@ with the work of Souslin and Lusin on the sets that are now called analytic
 {cite:p}`Souslin1917, Lusin1917`. Lusin's note already contains, in a different form, the
 statement that every Borel set of real numbers is the image of a closed set of such sequences
 under an injective continuous map (historical remarks to Chapter 2 of {cite}`Moschovakis1980`).
-For zero-dimensional spaces, Sierpiński proved in 1921 that every separable metrizable one is
+Sierpiński proved in 1921, by means of continued fractions, that every zero-dimensional subset of a
+Euclidean space is homeomorphic to a set of irrational numbers (§2, pp. 89–94 of
+{cite}`Sierpinski1921`). More generally, every separable metrizable zero-dimensional space is
 homeomorphic to a subspace of the Cantor set, and so to a subspace of the space of irrational
-numbers ({cite}`Sierpinski1921`; Theorem 1.3.15 of {cite}`Engelking1978`).
+numbers (Theorem 1.3.15 of {cite}`Engelking1978`); Engelking credits this theorem to Sierpiński's
+paper (p. 28 of {cite}`Engelking1978`).
 
 Bourbaki calls separable completely metrizable spaces Polish (Chapter IX, §6, no. 1 of
 {cite}`Bourbaki1989b`), and remarks that the development of the theory of metric spaces after
