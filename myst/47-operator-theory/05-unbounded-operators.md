@@ -52,8 +52,8 @@ G(T)=\{(x,Tx):x\in D(T)\}\subseteq X\times Y,\qquad
 \ker T=\{x\in D(T):Tx=0\},
 $$
 and $T$ is injective if and only if $\ker T=\{0\}$. A partially defined operator
-$S$ from $X$ to $Y$ is an *extension* of $T$, written $T\subseteq S$ (in
-Mathlib, $T\le S$), if $D(T)\subseteq D(S)$ and $Sx=Tx$ for all $x\in D(T)$. For a
+$S$ from $X$ to $Y$ is an *extension* of $T$, written $T\subseteq S$, if
+$D(T)\subseteq D(S)$ and $Sx=Tx$ for all $x\in D(T)$. For a
 subspace $D$ of $X$, the *restriction* $T|_D$ is the partially defined operator
 with domain $D\cap D(T)$ and values $T|_Dx=Tx$. A linear map $A\colon X\to Y$ is
 regarded as the partially defined operator with domain $X$, said to be
@@ -478,6 +478,33 @@ operator on $H$ is closed.
 If $T$ is self-adjoint, then $T=T^*$, which is closed by
 {prf:ref}`thm-unbounded-adjoint-closed`.
 :::
+
+% history
+
+A symmetric operator that is defined on the whole of a Hilbert space is bounded
+({prf:ref}`thm-hellinger-toeplitz`). The paper of von Neumann of 1929 that extends the spectral
+theory from bounded to unbounded operators therefore considers operators with a domain
+{cite:p}`vonNeumann1929Operators`. It calls Hermitian the symmetric operators whose domain spans
+a dense subspace, compares them by extension, and calls hypermaximal those that are called
+self-adjoint here, a notion that it credits to E. Schmidt (Definitions 6, 7 and 9 of
+{cite}`vonNeumann1929Operators`). The book of Stone of 1932 gives a systematic exposition
+{cite:p}`Stone1932`. Schmüdgen counts the papers of Carleman, von Neumann and Stone among the
+pioneering works on unbounded symmetric and self-adjoint operators (Section 3.6 of
+{cite}`Schmudgen2012`).
+
+The method of graphs, on which this entry rests, is due to von Neumann, in a paper of 1932 on
+adjoint operators {cite:p}`vonNeumann1932Adjungierte`; see the notes of Rudin (Appendix B of
+{cite}`Rudin1991`) and Schmüdgen (Section 3.6 of {cite}`Schmudgen2012`). In particular the
+adjoint is found from the orthogonal complement of a graph, as in
+{prf:ref}`thm-unbounded-adjoint-closed`.
+
+The text follows the books of Weidmann (Chapters 4 and 5 of {cite}`Weidmann1980`) and Schmüdgen
+(Chapters 1 and 3 of {cite}`Schmudgen2012`). Both treat operators between Hilbert spaces; the
+results on closed operators, closures and cores are stated here for normed spaces. In the
+terminology of Weidmann an operator is Hermitian if it satisfies the identity of
+{prf:ref}`def-unbounded-self-adjoint`, and symmetric if it is also densely defined (Section 4.4
+of {cite}`Weidmann1980`); Schmüdgen calls it symmetric in both cases (Definition 3.1 of
+{cite}`Schmudgen2012`).
 
 % formalisation-note
 

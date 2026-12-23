@@ -37,17 +37,12 @@ $\langle Tf,v\rangle=\langle f,T^*v\rangle$ (Definition~\ref{def:hilbert-adjoint
 set $X$ and a vector space $V$, $V^X$ is the vector space of all functions $X\to V$, with
 the pointwise operations. Kernels are vector-valued: the functions take values in a Hilbert
 space $V$ and the kernel in $B(V)$; for $V=\mathbb{F}$ one recovers scalar kernels
-$K\colon X\times X\to\mathbb{F}$. Mathlib's inner product is linear in the second variable,
-so that its $\langle x,y\rangle$ is the $\langle y,x\rangle$ of this entry: Mathlib's
-reproducing property $\langle k_xv,f\rangle=\langle v,f(x)\rangle$ is the identity
-$\langle f,k_xv\rangle=\langle f(x),v\rangle$ of Proposition~\ref{prop:rkhs-reproducing}.
-Mathlib writes a kernel as a matrix indexed by $X$ with entries in $B(V)$, and defines its
-positive semidefiniteness through the order of positive operators on $B(V)$, which
-Proposition~\ref{prop:positive-semidefinite-kernel-forms} relates to the definition used
-here.
+$K\colon X\times X\to\mathbb{F}$.
 
 \begin{definition}[Reproducing kernel Hilbert space]\label{def:reproducing-kernel-hilbert-space}
 \uses{def:hilbert-space, def:operator-norm}
+\source{\cite[Definitions~1.1 and~6.1]{PaulsenRaghupathi2016};
+  \cite[Definition~2.1]{CarmeliDeVitoToigo2006}}
 Let $X$ be a set and $V$ a Hilbert space over $\mathbb{F}$. A \emph{reproducing kernel
 Hilbert space} on $X$ with values in $V$ is a Hilbert space $H$ over $\mathbb{F}$ together
 with an injective linear map $H\to V^X$ such that, for every $x\in X$, the
@@ -62,6 +57,7 @@ every evaluation is continuous. When $V=\mathbb{F}$ the space is \emph{scalar-va
 
 \begin{definition}[Kernel functions and reproducing kernel]\label{def:rkhs-kernel}
 \uses{def:reproducing-kernel-hilbert-space, def:hilbert-adjoint, prop:hilbert-adjoint}
+\source{\cite[Definitions~1.2 and~6.3]{PaulsenRaghupathi2016}}
 Let $H$ be a reproducing kernel Hilbert space on a set $X$ with values in a Hilbert space
 $V$. For $x\in X$, the \emph{kernel function} of $H$ at $x$ is the Hilbert adjoint
 $k_x=\operatorname{ev}_x^*\in B(V,H)$ of the evaluation at $x$
@@ -81,6 +77,8 @@ number $\langle k_y,k_x\rangle$, the value at $x$ of the function $k_y$.
 
 \begin{proposition}[Reproducing property]\label{prop:rkhs-reproducing}
 \uses{def:rkhs-kernel}
+\source{\cite[Section~6.1]{PaulsenRaghupathi2016};
+  \cite[Equations~(2.1) to~(2.3)]{MicchelliPontil2005}}
 Let $H$ be a reproducing kernel Hilbert space on a set $X$ with values in a Hilbert space
 $V$, with kernel functions $k_x$ and reproducing kernel $K_H$. For $x,y\in X$, $v,w\in V$
 and $f\in H$:
@@ -122,6 +120,8 @@ for $x\neq y$.
 
 \begin{proposition}[Norms of kernels]\label{prop:rkhs-kernel-norms}
 \uses{def:rkhs-kernel}
+\source{\cite[Proposition~1]{MicchelliPontil2005};
+  \cite[Proposition~6.10]{PaulsenRaghupathi2016}}
 Let $H$ be a reproducing kernel Hilbert space on a set $X$ with values in a Hilbert space
 $V$, with kernel functions $k_x$ and reproducing kernel $K_H$. For $x,y\in X$ and $f\in H$:
 \begin{enumerate}
@@ -155,6 +155,8 @@ $\|f(x)\|\leq\|k_x^*\|\,\|f\|=\|k_x\|\,\|f\|$, which is the claim by (1).
 
 \begin{proposition}[Uniform convergence]\label{prop:rkhs-uniform-convergence}
 \uses{def:rkhs-kernel, prop:rkhs-kernel-norms}
+\source{\cite[Part~I, \S2, (5)]{Aronszajn1950};
+  \cite[Section~2.2, Remark~(3)]{CarmeliDeVitoToigo2006}}
 Let $H$ be a reproducing kernel Hilbert space on a set $X$ with values in a Hilbert space
 $V$, with kernel functions $k_x$. Let $S\subseteq X$ and $C\geq0$ with $\|k_x\|\leq C$ for
 all $x\in S$, equivalently $\|K_H(x,x)\|\leq C^2$ for all $x\in S$
@@ -174,6 +176,8 @@ the case $S=X$.
 
 \begin{theorem}[Continuous kernels]\label{thm:rkhs-continuous-kernel}
 \uses{def:rkhs-kernel}
+\source{\cite[Theorem~2.17]{PaulsenRaghupathi2016};
+  see also \cite[Proposition~5.1]{CarmeliDeVitoToigo2006}}
 Let $H$ be a reproducing kernel Hilbert space on a topological space $X$ with values in a
 Hilbert space $V$, with kernel functions $k_x$ and reproducing kernel $K_H$. Give $B(V)$,
 $B(V,H)$ and $B(H,V)$ their norm topologies and $X\times X$ the product topology. The
@@ -219,6 +223,7 @@ $\|f(y)-f(x)\|=\|(\operatorname{ev}_y-\operatorname{ev}_x)f\|\leq
 
 \begin{proposition}[Density of the kernel functions]\label{prop:rkhs-kernel-functions-dense}
 \uses{def:rkhs-kernel}
+\source{\cite[Propositions~2.1 and~6.8]{PaulsenRaghupathi2016}}
 Let $H$ be a reproducing kernel Hilbert space on a set $X$ with values in a Hilbert space
 $V$, with kernel functions $k_x$.
 \begin{enumerate}
@@ -240,6 +245,8 @@ of $D$ is $D^{\perp\perp}=\{0\}^\perp=H$ (Proposition~\ref{prop:orthogonal-compl
 
 \begin{theorem}[Representer theorem]\label{thm:representer}
 \uses{def:rkhs-kernel}
+\source{\cite[Theorem~1]{ScholkopfHerbrichSmola2001}; \cite[Theorem~5]{MicchelliPontil2005};
+  \cite[Theorem~8.7]{PaulsenRaghupathi2016}}
 Let $H$ be a reproducing kernel Hilbert space on a set $X$ with values in a Hilbert space
 $V$, with kernel functions $k_x$. Let $(x_i)_{i\in I}$ be a family of points of $X$, let
 $L\colon V^I\to\mathbb{R}$ be a function, let $\Omega\colon\mathbb{R}\to\mathbb{R}$ be a
@@ -265,6 +272,8 @@ product gives $\|f\|^2=\|Pf\|^2+\|f-Pf\|^2$. Hence $\|f-Pf\|=0$ and $f=Pf\in M$.
 
 \begin{definition}[Positive semidefinite kernel]\label{def:positive-semidefinite-kernel}
 \uses{def:hilbert-adjoint}
+\source{\cite[Definitions~2.12 and~6.11]{PaulsenRaghupathi2016};
+  \cite[Definition~2]{MicchelliPontil2005}}
 Let $X$ be a set and $V$ a Hilbert space over $\mathbb{F}$. A \emph{kernel} on $X$ with
 values in $B(V)$ is a function $K\colon X\times X\to B(V)$. It is \emph{Hermitian} if
 $K(y,x)=K(x,y)^*$ for all $x,y\in X$, and \emph{positive semidefinite} if it is Hermitian
@@ -319,6 +328,7 @@ $A=A^*$, and nonnegative by (3) for the vectors $v_i=T_iu$ and the scalars $c_i=
 
 \begin{theorem}[The kernel of a reproducing kernel Hilbert space]\label{thm:rkhs-kernel}
 \uses{def:rkhs-kernel, def:positive-semidefinite-kernel}
+\source{\cite[Propositions~2.13 and~6.6]{PaulsenRaghupathi2016}}
 The reproducing kernel $K_H$ of a reproducing kernel Hilbert space $H$ on a set $X$ with
 values in a Hilbert space $V$ is positive semidefinite.
 \end{theorem}
@@ -337,6 +347,7 @@ gives
 
 \begin{proposition}[A kernel determines its space]\label{prop:rkhs-same-kernel}
 \uses{def:rkhs-kernel, def:equivalent-norms}
+\source{\cite[Propositions~2.3 and~6.9]{PaulsenRaghupathi2016}}
 Let $H$ and $H'$ be reproducing kernel Hilbert spaces on a set $X$ with values in a Hilbert
 space $V$, with the same reproducing kernel, $K_H=K_{H'}$. There is a unique linear isometry
 $U$ of $H$ onto $H'$ with $(Uf)(x)=f(x)$ for all $f\in H$ and $x\in X$, and
@@ -373,6 +384,8 @@ Finally $Uk^H_xv=k^{H'}_xv$, as both have the function $y\mapsto K(y,x)v$.
 
 \begin{theorem}[Moore--Aronszajn theorem]\label{thm:moore-aronszajn}
 \uses{def:positive-semidefinite-kernel, def:rkhs-kernel, prop:rkhs-same-kernel}
+\source{\cite[Theorem~6.12]{PaulsenRaghupathi2016}; \cite[Part~I, \S2, (4)]{Aronszajn1950};
+  \cite[Theorem~1]{MicchelliPontil2005}}
 Let $X$ be a set, $V$ a Hilbert space over $\mathbb{F}$ and $K$ a positive semidefinite
 kernel on $X$ with values in $B(V)$. There is a reproducing kernel Hilbert space $H(K)$ on
 $X$ with values in $V$ whose reproducing kernel is $K$. It is unique: every reproducing
@@ -474,6 +487,7 @@ Proposition~\ref{prop:rkhs-reproducing}(3).
 
 \begin{proposition}[Closed subspaces]\label{prop:rkhs-closed-subspace}
 \uses{def:rkhs-kernel, thm:closed-convex-projection, def:orthonormal-basis}
+\source{\cite[Theorem~2.5]{PaulsenRaghupathi2016}; \cite[Part~I, \S2, (7)]{Aronszajn1950}}
 Let $H$ be a reproducing kernel Hilbert space on a set $X$ with values in a Hilbert space
 $V$, and let $M\subseteq H$ be a closed subspace, with orthogonal projection $P_M$
 (Theorem~\ref{thm:closed-convex-projection}).
@@ -511,6 +525,7 @@ $K_M(x,y)+K_{M^\perp}(x,y)=(k^H_x)^*(P_M+P_{M^\perp})k^H_y=(k^H_x)^*k^H_y=K_H(x,
 
 \begin{definition}[Kernel of rank one]\label{def:rank-one-kernel}
 \uses{def:positive-semidefinite-kernel, prop:cauchy-schwarz}
+\source{\cite[Proposition~6.22]{PaulsenRaghupathi2016}}
 Let $X$ be a set, $V$ a Hilbert space and $\varphi\colon X\to V$ a function. The kernel
 $K_\varphi$ on $X$ with values in $B(V)$ is given by
 $K_\varphi(x,y)v=\langle v,\varphi(y)\rangle\varphi(x)$ for $x,y\in X$ and $v\in V$; each
@@ -521,6 +536,7 @@ one.
 
 \begin{proposition}[Kernels of rank one]\label{prop:rank-one-kernel}
 \uses{def:rank-one-kernel, def:rkhs-kernel, prop:rkhs-closed-subspace}
+\source{\cite[Proposition~6.22 and Theorem~6.23]{PaulsenRaghupathi2016}}
 \begin{enumerate}
 \item Let $X$ be a set, $V$ a Hilbert space and $\varphi\colon X\to V$ a function. The
   kernel $K_\varphi$ is positive semidefinite.
@@ -567,6 +583,7 @@ with the nonnegative number $\|f\|^2$.
 
 \begin{definition}[Sum of two reproducing kernel Hilbert spaces]\label{def:rkhs-sum}
 \uses{def:reproducing-kernel-hilbert-space, def:hilbert-sum, prop:quotient-space}
+\source{\cite[Part~I, \S6]{Aronszajn1950}; \cite[Theorem~6.24]{PaulsenRaghupathi2016}}
 Let $H$ and $H'$ be reproducing kernel Hilbert spaces on a set $X$ with values in a Hilbert
 space $V$, and let $H\oplus_2H'$ be their Hilbert sum (Definition~\ref{def:hilbert-sum}),
 with the inner product $\langle(f,g),(f',g')\rangle=\langle f,f'\rangle+\langle g,g'\rangle$.
@@ -581,6 +598,7 @@ $N=\ker\Gamma$.
 
 \begin{theorem}[Sum of reproducing kernel Hilbert spaces]\label{thm:rkhs-sum}
 \uses{def:rkhs-sum, def:rkhs-kernel, def:orthonormal-basis}
+\source{\cite[Part~I, \S6]{Aronszajn1950}; \cite[Theorem~6.24]{PaulsenRaghupathi2016}}
 Let $H$ and $H'$ be reproducing kernel Hilbert spaces on a set $X$ with values in a Hilbert
 space $V$, with $N$ and $H+H'$ as in Definition~\ref{def:rkhs-sum}, and let
 $Q\colon H\oplus_2H'\to H+H'$ be the quotient map.
@@ -639,6 +657,7 @@ $x,y\in X$ and $v\in V$.
 
 \begin{corollary}[Sum of kernels]\label{cor:rkhs-kernel-sum}
 \uses{def:positive-semidefinite-kernel, thm:moore-aronszajn, def:rkhs-sum}
+\source{\cite[Theorems~5.4 and~6.24]{PaulsenRaghupathi2016}}
 Let $X$ be a set, $V$ a Hilbert space and $K$, $K'$ positive semidefinite kernels on $X$
 with values in $B(V)$. The kernel $K+K'$ is positive semidefinite, and there is a linear
 isometry of $H(K+K')$ onto $H(K)+H(K')$ that preserves functions. Hence a function
@@ -661,10 +680,56 @@ $H(K)+H(K')$ are the functions $f_1+f_2$ with $f_1\in H(K)$ and $f_2\in H(K')$
 norm, the minimum being attained.
 \end{proof}
 
+\history
+
+The early history of reproducing kernels is told in the introduction of a paper of Aronszajn of 1950
+\cite[pp.~338--342]{Aronszajn1950}, which the first two paragraphs follow. It distinguishes two
+lines of work. The first starts from a kernel. Mercer found in 1909 that the inequalities of
+Definition~\ref{def:positive-semidefinite-kernel} single out the kernels of the positive definite
+integral operators among the continuous kernels. In the second and third decades of the century
+Moore studied kernels with this property on an abstract set, under the name of positive Hermitian
+matrices, and proved that each of them belongs to a class of functions that forms a Hilbert space in
+which the kernel has the reproducing property. Bochner's positive definite functions, introduced for
+the theory of Fourier transforms, belong to the same line.
+
+The second line starts from a class of functions. Zaremba, in the first decade of the century, was
+the first to introduce, in a particular case, the kernel of a class of functions and to state its
+reproducing property, in work on boundary value problems for harmonic and biharmonic functions. In
+the third decade Bergman introduced the kernels of classes of harmonic and of analytic functions,
+under the name of kernel functions. Aronszajn based a general theory on the reproducing property, in
+a paper written in 1942 and 1943 and in the one of 1950, and stressed that a reproducing kernel
+always satisfies Moore's inequalities; those who followed one line seem not to have noticed the
+connection with the other. Theorem~\ref{thm:moore-aronszajn} is named after Moore and Aronszajn; in
+the book of Paulsen and Raghupathi it is Moore's theorem \cite[Theorem~2.14]{PaulsenRaghupathi2016}.
+The kernels of closed subspaces and of sums are in Aronszajn's paper
+\cite[Part~I, \S\S2 and~6]{Aronszajn1950}.
+
+Sch\"olkopf, Herbrich and Smola proved the representer theorem in 2001 for an arbitrary strictly
+increasing function of the norm \cite[Theorem~1]{ScholkopfHerbrichSmola2001}. They attribute its
+original form to Kimeldorf and Wahba, who treated spline functions in 1971
+\cite{KimeldorfWahba1971}.
+
+The text treats functions with values in a Hilbert space, for which the values of the kernel are
+operators. It follows the book of Paulsen and Raghupathi, which treats scalar functions first and
+the general case in its sixth chapter \cite{PaulsenRaghupathi2016}. Micchelli and Pontil treat
+functions with values in a real Hilbert space, for the theory of learning
+\cite{MicchelliPontil2005}; Carmeli, De Vito and Toigo study when the functions of the space are
+measurable, integrable or continuous \cite{CarmeliDeVitoToigo2006}. In these works a reproducing
+kernel Hilbert space is a space of functions; in
+Definition~\ref{def:reproducing-kernel-hilbert-space} it is a Hilbert space with an injective linear
+map to the functions, which is the same up to an isometric isomorphism.
+
 % formalisation-note
 
 The statements of this entry, except Example~\ref{ex:rkhs-ell2}, are formalised in
 Mathlib, in the files \texttt{Mathlib/Analysis/InnerProductSpace/Reproducing.lean} (by
 Hampus Nyberg and Yaël Dillies) and
 \texttt{Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean} (by Tjeerd Jan
-Heeringa).
+Heeringa). Mathlib's inner product is linear in the second variable, so that its
+$\langle x,y\rangle$ is the $\langle y,x\rangle$ of this entry: its reproducing property
+$\langle k_xv,f\rangle=\langle v,f(x)\rangle$ is the identity
+$\langle f,k_xv\rangle=\langle f(x),v\rangle$ of Proposition~\ref{prop:rkhs-reproducing}. A kernel
+is there a matrix indexed by $X$ with entries in $B(V)$, and its positive semidefiniteness
+is defined through the order of positive operators on $B(V)$, which
+Proposition~\ref{prop:positive-semidefinite-kernel-forms} relates to the definition used
+here.

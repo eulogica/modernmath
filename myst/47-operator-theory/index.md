@@ -56,8 +56,7 @@ $T$. A *complement* of a closed subspace is as in
 {prf:ref}`def-complemented-subspace`, and $X=V\oplus W$ means that $W$ is a
 complement of $V$ in $X$. The inner product $\langle\cdot,\cdot\rangle$ of an inner
 product space is linear in the first variable and conjugate linear in the second
-({prf:ref}`def-hilbert-space`); Mathlib's inner product is linear in the second
-variable, so that its $\langle x,y\rangle$ is the $\langle y,x\rangle$ of these entries.
+({prf:ref}`def-hilbert-space`).
 A *partially defined* operator from $H$ to $K$ is a linear map from a subspace of $H$,
 its domain, to $K$.
 

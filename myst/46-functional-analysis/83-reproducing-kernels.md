@@ -38,14 +38,7 @@ $\langle Tf,v\rangle=\langle f,T^*v\rangle$ ({prf:ref}`def-hilbert-adjoint`). Fo
 set $X$ and a vector space $V$, $V^X$ is the vector space of all functions $X\to V$, with
 the pointwise operations. Kernels are vector-valued: the functions take values in a Hilbert
 space $V$ and the kernel in $B(V)$; for $V=\mathbb{F}$ one recovers scalar kernels
-$K\colon X\times X\to\mathbb{F}$. Mathlib's inner product is linear in the second variable,
-so that its $\langle x,y\rangle$ is the $\langle y,x\rangle$ of this entry: Mathlib's
-reproducing property $\langle k_xv,f\rangle=\langle v,f(x)\rangle$ is the identity
-$\langle f,k_xv\rangle=\langle f(x),v\rangle$ of {prf:ref}`prop-rkhs-reproducing`.
-Mathlib writes a kernel as a matrix indexed by $X$ with entries in $B(V)$, and defines its
-positive semidefiniteness through the order of positive operators on $B(V)$, which
-{prf:ref}`prop-positive-semidefinite-kernel-forms` relates to the definition used
-here.
+$K\colon X\times X\to\mathbb{F}$.
 
 :::{prf:definition} Reproducing kernel Hilbert space
 :label: def-reproducing-kernel-hilbert-space
@@ -658,10 +651,57 @@ $H(K)+H(K')$ are the functions $f_1+f_2$ with $f_1\in H(K)$ and $f_2\in H(K')$
 norm, the minimum being attained.
 :::
 
+% history
+
+The early history of reproducing kernels is told in the introduction of a paper of Aronszajn of
+1950 (pp. 338–342 of {cite}`Aronszajn1950`), which the first two paragraphs follow. It
+distinguishes two lines of work. The first starts from a kernel. Mercer found in 1909 that the
+inequalities of {prf:ref}`def-positive-semidefinite-kernel` single out the kernels of the
+positive definite integral operators among the continuous kernels. In the second and third
+decades of the century Moore studied kernels with this property on an abstract set, under the
+name of positive Hermitian matrices, and proved that each of them belongs to a class of
+functions that forms a Hilbert space in which the kernel has the reproducing property. Bochner's
+positive definite functions, introduced for the theory of Fourier transforms, belong to the same
+line.
+
+The second line starts from a class of functions. Zaremba, in the first decade of the century,
+was the first to introduce, in a particular case, the kernel of a class of functions and to
+state its reproducing property, in work on boundary value problems for harmonic and biharmonic
+functions. In the third decade Bergman introduced the kernels of classes of harmonic and of
+analytic functions, under the name of kernel functions. Aronszajn based a general theory on the
+reproducing property, in a paper written in 1942 and 1943 and in the one of 1950, and stressed
+that a reproducing kernel always satisfies Moore's inequalities; those who followed one line
+seem not to have noticed the connection with the other. {prf:ref}`thm-moore-aronszajn` is named
+after Moore and Aronszajn; in the book of Paulsen and Raghupathi it is Moore's theorem (Theorem
+2.14 of {cite}`PaulsenRaghupathi2016`). The kernels of closed subspaces and of sums are in
+Aronszajn's paper (Part I, §§2 and 6 of {cite}`Aronszajn1950`).
+
+Schölkopf, Herbrich and Smola proved the representer theorem in 2001 for an arbitrary strictly
+increasing function of the norm (Theorem 1 of {cite}`ScholkopfHerbrichSmola2001`). They
+attribute its original form to Kimeldorf and Wahba, who treated spline functions in 1971
+{cite:p}`KimeldorfWahba1971`.
+
+The text treats functions with values in a Hilbert space, for which the values of the kernel are
+operators. It follows the book of Paulsen and Raghupathi, which treats scalar functions first
+and the general case in its sixth chapter {cite:p}`PaulsenRaghupathi2016`. Micchelli and Pontil
+treat functions with values in a real Hilbert space, for the theory of learning
+{cite:p}`MicchelliPontil2005`; Carmeli, De Vito and Toigo study when the functions of the space
+are measurable, integrable or continuous {cite:p}`CarmeliDeVitoToigo2006`. In these works a
+reproducing kernel Hilbert space is a space of functions; in
+{prf:ref}`def-reproducing-kernel-hilbert-space` it is a Hilbert space with an injective linear
+map to the functions, which is the same up to an isometric isomorphism.
+
 % formalisation-note
 
 The statements of this entry, except {prf:ref}`ex-rkhs-ell2`, are formalised in
 Mathlib, in the files `Mathlib/Analysis/InnerProductSpace/Reproducing.lean` (by
 Hampus Nyberg and Yaël Dillies) and
 `Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean` (by Tjeerd Jan
-Heeringa).
+Heeringa). Mathlib's inner product is linear in the second variable, so that its
+$\langle x,y\rangle$ is the $\langle y,x\rangle$ of this entry: its reproducing property
+$\langle k_xv,f\rangle=\langle v,f(x)\rangle$ is the identity
+$\langle f,k_xv\rangle=\langle f(x),v\rangle$ of {prf:ref}`prop-rkhs-reproducing`. A kernel
+is there a matrix indexed by $X$ with entries in $B(V)$, and its positive semidefiniteness
+is defined through the order of positive operators on $B(V)$, which
+{prf:ref}`prop-positive-semidefinite-kernel-forms` relates to the definition used
+here.

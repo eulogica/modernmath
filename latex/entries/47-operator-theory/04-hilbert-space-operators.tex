@@ -37,7 +37,7 @@ linear map (Definition~\ref{def:finite-dimensional-singular-values} and
 Proposition~\ref{prop:singular-values}). Finally, the adjoint is continuous for the weak
 operator topology (Proposition~\ref{prop:adjoint-wot-continuous}), and the averages of
 the powers of a contraction converge to the projection onto its fixed points, the mean
-ergodic theorem of von Neumann (Lemma~\ref{lem:mean-ergodic-normed} and
+ergodic theorem (Lemma~\ref{lem:mean-ergodic-normed} and
 Theorem~\ref{thm:mean-ergodic-hilbert}).
 
 The scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$. The inner product
@@ -62,6 +62,7 @@ complex number $z$, $z\geq0$ means that $z$ is real and nonnegative.
 
 \begin{lemma}[Norms through the inner product]\label{lem:operator-norm-inner}
 \uses{def:hilbert-space, def:operator-norm}
+\source{\cite[Theorem~4.3]{Weidmann1980}}
 Let $E$ and $F$ be inner product spaces, $T\colon E\to F$ a bounded linear map and
 $C\geq0$. If $\operatorname{Re}\langle Tx,y\rangle\leq C$ for all $x\in E$ and $y\in F$
 with $\|x\|=\|y\|=1$, then $\|T\|\leq C$.
@@ -77,6 +78,8 @@ $\|T\|\leq C$.
 
 \begin{lemma}[Existence of the adjoint]\label{lem:hilbert-adjoint-existence}
 \uses{thm:riesz-frechet, prop:cauchy-schwarz, def:operator-norm}
+\source{\cite[Proposition~4.2.2 and Definition~4.2.3]{Davidson2025};
+  \cite[Section~12.9]{Rudin1991}}
 Let $H$ and $K$ be Hilbert spaces and $T\in B(H,K)$. There is a unique map
 $T^*\colon K\to H$ with $\langle Tx,y\rangle=\langle x,T^*y\rangle$ for all $x\in H$ and
 $y\in K$. It is linear and bounded, with $\|T^*y\|\leq\|T\|\,\|y\|$ for $y\in K$. In
@@ -104,6 +107,7 @@ the estimate. The last assertion is the uniqueness.
 
 \begin{definition}[Adjoint of an operator]\label{def:hilbert-adjoint}
 \uses{lem:hilbert-adjoint-existence}
+\source{\cite[Definition~4.2.3]{Davidson2025}; \cite[Section~12.9]{Rudin1991}}
 Let $H$ and $K$ be Hilbert spaces and $T\in B(H,K)$. The \emph{adjoint} of $T$ is the
 operator $T^*\in B(K,H)$ of Lemma~\ref{lem:hilbert-adjoint-existence}, the unique map
 with
@@ -117,6 +121,8 @@ $T\mapsto T^*$ is the \emph{involution} of $B(H)$.
 \begin{proposition}[Properties of the adjoint]\label{prop:hilbert-adjoint}
 \uses{def:hilbert-adjoint, lem:hilbert-adjoint-existence, prop:cauchy-schwarz,
 prop:orthogonal-complement, def:operator-norm}
+\source{\cite[Proposition~4.2.4]{Davidson2025};
+  \cite[Section~12.9 and Theorem~12.10]{Rudin1991}}
 Let $H$, $K$ and $L$ be Hilbert spaces, $S,T\in B(H,K)$, $R\in B(K,L)$ and
 $\lambda\in\mathbb{F}$.
 \begin{enumerate}
@@ -171,12 +177,13 @@ $\|Tx\|^2=\langle T^*Tx,x\rangle=0$.
 
 \begin{proposition}[Hilbert and Banach space adjoints]\label{prop:banach-hilbert-adjoint}
 \uses{def:hilbert-adjoint, def:adjoint, thm:riesz-frechet}
+\source{\cite[Section~4.2]{Davidson2025}}
 Let $H$ and $K$ be Hilbert spaces, $T\in B(H,K)$, and $T'\in B(K^*,H^*)$, $T'g=g\circ T$,
 the Banach space adjoint of $T$ (Definition~\ref{def:adjoint}). For $y\in K$ let
 $R_Ky\in K^*$ be the functional $x\mapsto\langle x,y\rangle$, and define $R_H$ in the same
 way; by Theorem~\ref{thm:riesz-frechet}, $R_H$ and $R_K$ are conjugate linear isometries
 of $H$ onto $H^*$ and of $K$ onto $K^*$. Then $T'(R_Ky)=R_H(T^*y)$ for every $y\in K$,
-that is, $T'R_K=R_HT^*$ and $T^*=R_H^{-1}T'R_K$ \cite[Section~4.2]{Davidson2025}.
+that is, $T'R_K=R_HT^*$ and $T^*=R_H^{-1}T'R_K$.
 \end{proposition}
 
 \begin{proof}
@@ -219,13 +226,13 @@ Dividing by $s$ and letting $s\to0$ gives $\langle a,v\rangle=0$, so $a\perp M$.
 \begin{proposition}[The C*-algebra $B(H)$]\label{prop:bh-cstar-algebra}
 \uses{prop:hilbert-adjoint, prop:operator-space-complete, def:banach-algebra,
 def:cstar-algebra}
+\source{\cite[Example~5.4.3(2)]{Davidson2025}}
 Let $H$ be a Hilbert space. With the operator norm, composition as product and the
 adjoint as involution, $B(H)$ is a complete normed algebra with unit $I$, with
 $\|ST\|\leq\|S\|\,\|T\|$ for $S,T\in B(H)$, and its involution $T\mapsto T^*$ is
 conjugate linear and isometric, with $(ST)^*=T^*S^*$, $T^{**}=T$, $I^*=I$ and
 $\|T^*T\|=\|T\|^2$ for all $S,T\in B(H)$. In particular, if $H$ is a complex Hilbert
-space, then $B(H)$ is a C*-algebra (Definition~\ref{def:cstar-algebra})
-\cite[Examples~I.1.1 and~I.1.2]{Davidson1996}.
+space, then $B(H)$ is a C*-algebra (Definition~\ref{def:cstar-algebra}).
 \end{proposition}
 
 \begin{proof}
@@ -292,6 +299,7 @@ so $\theta_{w,w}^2=\theta_{w,w}$ if and only if $\|w\|^2=1$.
 \uses{def:hilbert-adjoint, prop:hilbert-adjoint, thm:finite-dimensional-norms,
 lem:hilbert-adjoint-existence, thm:orthonormal-basis-characterisation,
 prop:orthogonal-complement}
+\source{\cite[Example~4.2.5]{Davidson2025}; \cite[7.7 and~7.10]{Axler2015}}
 Let $E$ and $F$ be finite-dimensional inner product spaces and $T\colon E\to F$ a linear
 map.
 \begin{enumerate}
@@ -343,6 +351,7 @@ with $T^{**}=T$, this gives $\operatorname{ran}(TT^*)=\operatorname{ran}T$.
 
 \begin{definition}[Self-adjoint, normal and unitary operators]\label{def:self-adjoint-operator}
 \uses{def:hilbert-adjoint, def:equivalent-norms, def:cstar-algebra, prop:bh-cstar-algebra}
+\source{\cite[Definition~5.4.1]{Davidson2025}; \cite[Definitions~12.11]{Rudin1991}}
 Let $E$ be an inner product space and $H$ a Hilbert space.
 \begin{enumerate}
 \item A linear map $T\colon E\to E$ is \emph{symmetric} if
@@ -359,7 +368,7 @@ Let $E$ be an inner product space and $H$ a Hilbert space.
 \end{enumerate}
 \end{definition}
 
-\begin{proposition}\label{prop:self-adjoint-symmetric}
+\begin{proposition}[Self-adjoint and symmetric operators]\label{prop:self-adjoint-symmetric}
 \uses{def:self-adjoint-operator, lem:hilbert-adjoint-existence, prop:hilbert-adjoint}
 Let $H$ and $K$ be Hilbert spaces.
 \begin{enumerate}
@@ -378,14 +387,18 @@ Proposition~\ref{prop:hilbert-adjoint}, $(STS^*)^*=S^{**}T^*S^*=STS^*$ and
 $(S^*TS)^*=S^*T^*S^{**}=S^*TS$. The case $T=I$ gives the last assertion.
 \end{proof}
 
-\begin{theorem}[Hellinger--Toeplitz]\label{thm:hellinger-toeplitz}
+\begin{theorem}[Hellinger--Toeplitz theorem]\label{thm:hellinger-toeplitz}
 \uses{def:self-adjoint-operator, prop:self-adjoint-symmetric}
+\source{\cite[Example~2.4.13]{Davidson2025}; \cite[Theorem~5.7]{Weidmann1980};
+  see also \cite[\S10]{HellingerToeplitz1910};
+  see also \cite[Satz~48]{vonNeumann1929Operators}}
 Let $H$ be a Hilbert space and $T\colon H\to H$ a symmetric linear map. Then $T$ is
 bounded, and so it is a self-adjoint operator.
 \end{theorem}
 
 \begin{proof}
 \uses{thm:closed-graph, prop:cauchy-schwarz, prop:self-adjoint-symmetric}
+\source{\cite[Example~2.4.13]{Davidson2025}}
 By the closed graph theorem (Theorem~\ref{thm:closed-graph}) it suffices to show that
 $x_n\to0$ and $Tx_n\to y$ imply $y=0$. The inner product is continuous, by the
 Cauchy--Schwarz inequality (Proposition~\ref{prop:cauchy-schwarz}), so for every $z\in H$,
@@ -396,6 +409,8 @@ Proposition~\ref{prop:self-adjoint-symmetric}.
 
 \begin{proposition}[Polarization for operators]\label{prop:quadratic-form}
 \uses{def:self-adjoint-operator, def:hilbert-space}
+\source{\cite[Theorem~12.7]{Rudin1991}; \cite[Theorem~4.18]{Weidmann1980};
+  \cite[7.14 to~7.17]{Axler2015}}
 Let $E$ be an inner product space and $T\colon E\to E$ a linear map.
 \begin{enumerate}
 \item If $\mathbb{F}=\mathbb{C}$, then for all $x,y\in E$
@@ -446,6 +461,7 @@ where the last two steps substitute $j\equiv-k$ modulo $4$ and use (1).
 
 \begin{proposition}[Normal operators]\label{prop:normal-operators}
 \uses{def:self-adjoint-operator, prop:hilbert-adjoint}
+\source{\cite[Proposition~5.4.4]{Davidson2025}; \cite[Theorem~12.12]{Rudin1991}}
 Let $H$ be a Hilbert space and $T\in B(H)$.
 \begin{enumerate}
 \item $T$ is normal if and only if $\|Tx\|=\|T^*x\|$ for every $x\in H$.
@@ -466,6 +482,7 @@ $(\operatorname{ran}T)^\perp=\ker T^*$ by Proposition~\ref{prop:hilbert-adjoint}
 
 \begin{proposition}[Invariant subspaces]\label{prop:invariant-subspaces}
 \uses{def:hilbert-adjoint, def:self-adjoint-operator, prop:orthogonal-complement}
+\source{\cite[Chapter~V, \S4, Proposition~4]{Bourbaki1987TVS}; \cite[7.28]{Axler2015}}
 Let $H$ be a Hilbert space, $T\in B(H)$ and $U$ a subspace of $H$.
 \begin{enumerate}
 \item If $T^*U\subseteq U$, then $T(U^\perp)\subseteq U^\perp$.
@@ -493,6 +510,8 @@ $V$ is $W$, so $V=U\oplus W$ by Proposition~\ref{prop:orthogonal-complement}.
 
 \begin{proposition}[Isometries and unitary operators]\label{prop:isometries-unitaries}
 \uses{def:self-adjoint-operator, def:hilbert-adjoint}
+\source{\cite[Chapter~V, \S4, Proposition~3]{Bourbaki1987TVS};
+  \cite[Theorem~12.13]{Rudin1991}}
 Let $E$ and $F$ be inner product spaces and $H$ and $K$ Hilbert spaces.
 \begin{enumerate}
 \item A linear map $V\colon E\to F$ is an isometry if and only if
@@ -561,6 +580,7 @@ and $U=WW^*U=WC=cW$. Since $U$ and $W$ are isometries and $H\neq0$, $|c|=1$.
 
 \begin{definition}[Positive operators]\label{def:positive-operator}
 \uses{def:self-adjoint-operator, prop:self-adjoint-symmetric}
+\source{\cite[Definition~5.4.1]{Davidson2025}; \cite[Section~4.6]{Weidmann1980}}
 Let $E$ be an inner product space. A linear map $T\colon E\to E$ is \emph{positive},
 $T\geq0$, if it is symmetric and $\langle Tx,x\rangle\geq0$ for every $x\in E$; the
 number $\langle Tx,x\rangle=\langle x,Tx\rangle=\overline{\langle Tx,x\rangle}$ is real
@@ -572,6 +592,8 @@ $T^*=T$ and $\langle Tx,x\rangle\geq0$ for every $x\in H$
 
 \begin{proposition}[Positive operators]\label{prop:hilbert-positive-operators}
 \uses{def:positive-operator, def:rank-one-operator}
+\source{\cite[Remarks~5.4.2(3)]{Davidson2025};
+  \cite[Chapter~V, \S4, Proposition~12]{Bourbaki1987TVS}}
 Let $E$ be an inner product space and $H$, $K$ and $L$ Hilbert spaces.
 \begin{enumerate}
 \item If $\mathbb{F}=\mathbb{C}$, a linear map $T\colon E\to E$ is positive if and only
@@ -634,6 +656,7 @@ $\langle\theta_{w,w}z,z\rangle=|\langle z,w\rangle|^2\geq0$.
 
 \begin{lemma}[Coercive operators are invertible]\label{lem:coercive-invertible}
 \uses{def:operator-norm}
+\source{\cite[Section~5.3, Remark~8]{Brezis2011}}
 Let $H$ be a Hilbert space, $T\in B(H)$ and $c>0$ with $c\|x\|^2\leq|\langle Tx,x\rangle|$
 for every $x\in H$. Then $\|x\|\leq c^{-1}\|Tx\|$ for every $x\in H$, and $T$ is
 invertible, with $\|T^{-1}\|\leq c^{-1}$. Compare the Lax--Milgram theorem
@@ -654,6 +677,7 @@ applied to $x=T^{-1}y$ gives $\|T^{-1}y\|\leq c^{-1}\|y\|$.
 
 \begin{proposition}[Positive operators and the spectrum]\label{prop:positive-spectrum}
 \uses{def:positive-operator, prop:bh-cstar-algebra, def:cstar-algebra, def:spectrum}
+\source{\cite[Theorem~12.32]{Rudin1991}; \cite[Remarks~5.4.2(2)]{Davidson2025}}
 Let $H$ be a Hilbert space.
 \begin{enumerate}
 \item If $T\in B(H)$ is positive, then $T-\lambda I$ is invertible for every real
@@ -686,6 +710,8 @@ $S\leq T$ if and only if $T-S$ is positive, so they agree on the self-adjoint op
 
 \begin{proposition}[Projections]\label{prop:projections}
 \uses{def:self-adjoint-operator, def:positive-operator, thm:closed-convex-projection}
+\source{\cite[Theorem~12.14]{Rudin1991}; \cite[Theorems~4.29 to~4.31]{Weidmann1980};
+  \cite[Chapter~V, \S4, Proposition~11]{Bourbaki1987TVS}}
 Let $H$ be a Hilbert space.
 \begin{enumerate}
 \item For $P\in B(H)$ with $P^2=P$, the following are equivalent:
@@ -746,6 +772,7 @@ $\langle u,v\rangle=\langle Qu,v\rangle=\langle u,Qv\rangle=0$ for $u\in U$ and 
 
 \begin{definition}[Absolute value of an operator]\label{def:operator-absolute-value}
 \uses{prop:hilbert-positive-operators, prop:positive-spectrum, cor:square-root}
+\source{\cite[Theorem~9.4.5]{Davidson2025}; \cite[Theorem~12.33]{Rudin1991}}
 Let $H$ and $K$ be complex Hilbert spaces and $T\in B(H,K)$. The operator $T^*T\in B(H)$
 is positive (Proposition~\ref{prop:hilbert-positive-operators}), so it is a positive element of
 the C*-algebra $B(H)$ (Proposition~\ref{prop:positive-spectrum}). The
@@ -756,6 +783,7 @@ $S\in B(H)$ with $S^2=T^*T$.
 
 \begin{proposition}[Properties of the absolute value]\label{prop:operator-absolute-value}
 \uses{def:operator-absolute-value, def:positive-operator}
+\source{\cite[Theorem~12.34]{Rudin1991}; \cite[proof of Theorem~9.4.5]{Davidson2025}}
 Let $H$, $K$ and $L$ be complex Hilbert spaces and $T\in B(H,K)$.
 \begin{enumerate}
 \item $|T|$ is positive, hence self-adjoint, and $|T|^2=T^*T$.
@@ -796,6 +824,7 @@ $(VT)^*(VT)=T^*V^*VT=T^*T$.
 
 \begin{proposition}[Eigenvalues of symmetric maps]\label{prop:self-adjoint-eigenvalues}
 \uses{def:self-adjoint-operator, def:positive-operator, def:orthonormal-basis}
+\source{\cite[Theorem~5.18]{Weidmann1980}; \cite[7.13, 7.22 and~7.28]{Axler2015}}
 Let $E$ be an inner product space and $T\colon E\to E$ a symmetric linear map.
 \begin{enumerate}
 \item Every eigenvalue of $T$ is real.
@@ -825,6 +854,8 @@ $Tx=\lambda x$, then $x\in E_\lambda(T)$ and $x\perp x$, so $x=0$.
 
 \begin{proposition}[Rayleigh quotient and norm]\label{prop:rayleigh-norm}
 \uses{def:self-adjoint-operator, def:spectrum, def:operator-norm}
+\source{\cite[Chapter~V, \S4, Proposition~9]{Bourbaki1987TVS};
+  \cite[Proposition~6.9]{Brezis2011}}
 Let $E$ be an inner product space and $T\in B(E)$, and let
 $R_T(x)=\operatorname{Re}\langle Tx,x\rangle/\|x\|^2$ for $x\neq0$ and $R_T(0)=0$, the
 \emph{Rayleigh quotient} of $T$.
@@ -917,6 +948,7 @@ unit sphere, and (1) applies.
 
 \begin{theorem}[Spectral theorem in finite dimension]\label{thm:finite-dimensional-spectral-theorem}
 \uses{def:self-adjoint-operator, def:orthonormal-basis}
+\source{\cite[7.24 and~7.29]{Axler2015}; \cite[Theorem~5.4.6]{Davidson2025}}
 Let $E$ be an inner product space of finite dimension $n$ and $T\colon E\to E$ a
 symmetric linear map.
 \begin{enumerate}
@@ -960,6 +992,7 @@ $Tx=\sum_i\lambda_i\langle x,e_i\rangle e_i$, and the matrix of $T$ is diagonal.
 \begin{corollary}[Trace, determinant and positivity]\label{cor:spectral-invariants}
 \uses{thm:finite-dimensional-spectral-theorem, def:positive-operator,
 def:rank-one-operator, thm:finite-dimensional-norms}
+\source{\cite[7.35, 10.16 and~10.42]{Axler2015}}
 Let $E$ be an inner product space of finite dimension $n$, $T\colon E\to E$ a symmetric
 linear map and $\lambda_1\geq\dots\geq\lambda_n$ as in
 Theorem~\ref{thm:finite-dimensional-spectral-theorem}. The space $E$ is a Hilbert space
@@ -1029,6 +1062,7 @@ $E$.
 \begin{definition}[Singular values]\label{def:finite-dimensional-singular-values}
 \uses{prop:adjoint-finite-dimensional, prop:hilbert-positive-operators,
 thm:finite-dimensional-spectral-theorem, cor:spectral-invariants}
+\source{\cite[7.49 and~7.52]{Axler2015}}
 Let $E$ and $F$ be finite-dimensional inner product spaces, $n=\dim E$ and
 $T\colon E\to F$ a linear map. The map $T^*T\colon E\to E$
 (Proposition~\ref{prop:adjoint-finite-dimensional}) is positive
@@ -1041,6 +1075,7 @@ $s_k(T)=0$ for $k>n$.
 
 \begin{proposition}[Singular values]\label{prop:singular-values}
 \uses{def:finite-dimensional-singular-values}
+\source{\cite[Exercises~7.D, 13 and~14]{Axler2015}}
 Let $E$ and $F$ be finite-dimensional inner product spaces, $n=\dim E$ and
 $T\colon E\to F$ a linear map, with singular values $s_1(T),s_2(T),\dots$.
 \begin{enumerate}
@@ -1069,9 +1104,9 @@ if $r=0$.
 
 \begin{proposition}[Continuity of the adjoint]\label{prop:adjoint-wot-continuous}
 \uses{def:operator-topologies, def:hilbert-adjoint}
+\source{\cite[proof of Corollary~9.4.2]{Davidson2025}}
 Let $H$ be a Hilbert space. The map $T\mapsto T^*$ of $B(H)$ into itself is continuous
-for the weak operator topology (Definition~\ref{def:operator-topologies}). For
-complex Hilbert spaces see \cite[Section~I.6]{Davidson1996}.
+for the weak operator topology (Definition~\ref{def:operator-topologies}).
 \end{proposition}
 
 \begin{proof}
@@ -1110,6 +1145,8 @@ $A_Nx\to Px$.
 
 \begin{theorem}[Mean ergodic theorem]\label{thm:mean-ergodic-hilbert}
 \uses{thm:closed-convex-projection, def:operator-norm}
+\source{\cite[Exercise~5.21]{Brezis2011}; \cite[Theorem~12.44]{Rudin1991};
+  see also \cite[pp.~72--74]{vonNeumann1932Ergodic}}
 Let $H$ be a Hilbert space and $T\in B(H)$ with $\|T\|\leq1$, let $F=\ker(T-I)$ be the
 closed subspace of fixed points of $T$ and $P$ the orthogonal projection onto $F$
 (Theorem~\ref{thm:closed-convex-projection}). Then for every $x\in H$
@@ -1135,6 +1172,47 @@ so $x\in F$. Thus $(\operatorname{ran}(T-I))^\perp\subseteq F$, and taking ortho
 complements, $F^\perp\subseteq(\operatorname{ran}(T-I))^{\perp\perp}=
 \overline{\operatorname{ran}(T-I)}$ by Proposition~\ref{prop:orthogonal-complement}.
 \end{proof}
+
+\history
+
+Hilbert treated bounded forms in infinitely many variables in 1906 \cite{Hilbert1906}. F.~Riesz made
+the operators themselves the object of study, on the space of square-summable sequences, in a book
+of 1913 \cite{Riesz1913}. Hellinger and Toeplitz proved in 1910 that a bilinear form in infinitely
+many variables that converges for all square-summable sequences is bounded
+\cite[\S10]{HellingerToeplitz1910}. For symmetric operators defined on the whole of a Hilbert space
+von Neumann stated the result in 1929 as the known theorem of Toeplitz
+\cite[Satz~48]{vonNeumann1929Operators}; it is Theorem~\ref{thm:hellinger-toeplitz}, whose proof by
+the closed graph theorem is in Davidson's book \cite[Example~2.4.13]{Davidson2025}.
+
+In the same paper von Neumann developed the theory of operators on an abstract Hilbert space. It has
+the correspondence between projections and closed subspaces, and the conditions under which the
+product, the sum or the difference of two projections is a projection
+\cite[S\"atze~15 and~17]{vonNeumann1929Operators}; the adjoint $R^*$ of a bounded operator $R$ is in
+its appendix, with the remark that for matrices it is the conjugate transpose. Normal operators were
+treated by von Neumann in another paper of 1929, on algebras of operators and their weak topologies
+\cite{vonNeumann1929Algebra}. The adjoint of an operator between arbitrary Banach spaces was
+introduced by Banach in the same year \cite{Banach1929II}. The absolute value is one of the factors
+in the decomposition of a closed, densely defined operator that von Neumann gave in 1932
+\cite{vonNeumann1932Adjungierte}.
+
+Schmidt studied in 1907 integral equations whose kernel need not be symmetric, by means of pairs of
+functions $\varphi$ and $\psi$ such that the operator with the given kernel maps $\psi$ to a
+multiple of $\varphi$ and the operator with the transposed kernel maps $\varphi$ to the same
+multiple of $\psi$ \cite[\S14]{Schmidt1907}. The positive factors that occur in this way are the
+nonzero singular values of the operator.
+
+Von Neumann proved in 1932 that the means of a one-parameter group of unitary operators converge to
+the projection onto the fixed vectors, and applied this to the flows of mechanics
+\cite[pp.~72--74]{vonNeumann1932Ergodic}. The analogue for the powers of one unitary operator is
+deduced from the spectral theorem in Rudin's book \cite[Theorem~12.44]{Rudin1991}.
+Theorem~\ref{thm:mean-ergodic-hilbert}, for contractions, is an exercise in the book of Brezis,
+which connects it with the names of Kakutani and Yosida \cite[Exercise~5.21]{Brezis2011}.
+
+The text follows the books of Davidson \cite{Davidson2025}, Rudin \cite{Rudin1991} and Brezis
+\cite{Brezis2011}, and in finite dimension the textbook of Axler \cite{Axler2015}. Many of the
+results are also in the books of Weidmann \cite{Weidmann1980} and Bourbaki
+\cite[Chapter~V, \S4]{Bourbaki1987TVS}. A self-adjoint operator is also called Hermitian, and
+Weidmann calls non-negative the operators called positive here \cite[Section~4.6]{Weidmann1980}.
 
 % formalisation-note
 

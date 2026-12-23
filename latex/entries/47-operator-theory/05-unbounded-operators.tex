@@ -39,6 +39,7 @@ a normed space or of a product of normed spaces, $\overline{A}$ is its closure.
 
 \begin{definition}[Partially defined operator]\label{def:partially-defined-operator}
 \uses{def:normed-space}
+\source{\cite[Section~4.1]{Weidmann1980}; \cite[Definitions~1.1 and~1.2]{Schmudgen2012}}
 Let $X$ and $Y$ be vector spaces over $\mathbb{F}$. A \emph{partially defined
 operator} $T$ from $X$ to $Y$ is a pair of a subspace $D(T)$ of $X$, the
 \emph{domain} of $T$, and a linear map $T\colon D(T)\to Y$; two partially defined
@@ -50,8 +51,8 @@ G(T)=\{(x,Tx):x\in D(T)\}\subseteq X\times Y,\qquad
 \ker T=\{x\in D(T):Tx=0\},
 \]
 and $T$ is injective if and only if $\ker T=\{0\}$. A partially defined operator
-$S$ from $X$ to $Y$ is an \emph{extension} of $T$, written $T\subseteq S$ (in
-Mathlib, $T\le S$), if $D(T)\subseteq D(S)$ and $Sx=Tx$ for all $x\in D(T)$. For a
+$S$ from $X$ to $Y$ is an \emph{extension} of $T$, written $T\subseteq S$, if
+$D(T)\subseteq D(S)$ and $Sx=Tx$ for all $x\in D(T)$. For a
 subspace $D$ of $X$, the \emph{restriction} $T|_D$ is the partially defined operator
 with domain $D\cap D(T)$ and values $T|_Dx=Tx$. A linear map $A\colon X\to Y$ is
 regarded as the partially defined operator with domain $X$, said to be
@@ -62,6 +63,8 @@ a normed space, $T$ is \emph{densely defined} if $D(T)$ is dense in $X$.
 
 \begin{proposition}[Graphs]\label{prop:partially-defined-graph}
 \uses{def:partially-defined-operator}
+\source{\cite[Theorem~4.15]{Weidmann1980};
+  \cite[Definition~1.2 and Lemma~1.1]{Schmudgen2012}}
 Let $X$ and $Y$ be vector spaces over $\mathbb{F}$, and let $T$ and $S$ be partially
 defined operators from $X$ to $Y$.
 \begin{enumerate}
@@ -156,6 +159,7 @@ $D\subseteq D(U)$ and $Ux=T_ix=Tx$ for $x\in D(T_i)$, so $T\subseteq U$.
 
 \begin{definition}[Inverse]\label{def:partially-defined-inverse}
 \uses{def:partially-defined-operator}
+\source{\cite[Section~4.1]{Weidmann1980}}
 Let $X$ and $Y$ be vector spaces over $\mathbb{F}$ and $T$ an injective partially
 defined operator from $X$ to $Y$. The \emph{inverse} $T^{-1}$ of $T$ is the
 partially defined operator from $Y$ to $X$ with domain $D(T^{-1})=\operatorname{ran}T$
@@ -166,6 +170,8 @@ range is $D(T)$, and it is injective.
 
 \begin{definition}[Closed and closable operators, closure]\label{def:closed-operator}
 \uses{def:partially-defined-operator, prop:partially-defined-graph}
+\source{\cite[Section~5.1]{Weidmann1980};
+  \cite[Definition~1.3 and Proposition~1.5]{Schmudgen2012}}
 Let $X$ and $Y$ be normed spaces over $\mathbb{F}$, and give $X\times Y$ the product
 topology, which is the topology of the norm $\|(x,y)\|=\max\{\|x\|,\|y\|\}$. A
 partially defined operator $T$ from $X$ to $Y$ is \emph{closed} if its graph $G(T)$
@@ -182,6 +188,8 @@ bounded.
 
 \begin{proposition}[Closable operators and closures]\label{prop:operator-closure}
 \uses{def:closed-operator}
+\source{\cite[Section~5.1 and Theorem~5.4(a)]{Weidmann1980};
+  \cite[Propositions~1.4 and~1.5]{Schmudgen2012}}
 Let $X$ and $Y$ be normed spaces over $\mathbb{F}$, and let $T$ and $S$ be partially
 defined operators from $X$ to $Y$.
 \begin{enumerate}
@@ -232,6 +240,7 @@ is a closed extension of $T$, then $R$ is closable by (2), and $T$ is closable b
 
 \begin{definition}[Core]\label{def:core}
 \uses{def:closed-operator}
+\source{\cite[Section~5.1]{Weidmann1980}; \cite[Definition~1.5]{Schmudgen2012}}
 Let $X$ and $Y$ be normed spaces over $\mathbb{F}$ and $T$ a closed partially defined
 operator from $X$ to $Y$. A subspace $D$ of $D(T)$ is a \emph{core} of $T$ if the
 restriction $T|_D$ is closable and $\overline{T|_D}=T$, that is, if
@@ -257,6 +266,8 @@ $\overline{T}$.
 
 \begin{proposition}[Inverses of closed operators]\label{prop:inverse-closed}
 \uses{def:partially-defined-inverse, def:closed-operator}
+\source{\cite[Section~5.1, propositions before Theorem~5.1 and after Theorem~5.2]{Weidmann1980};
+  \cite[Theorem~1.8]{Schmudgen2012}}
 Let $X$ and $Y$ be normed spaces over $\mathbb{F}$ and $T$ an injective partially
 defined operator from $X$ to $Y$.
 \begin{enumerate}
@@ -287,6 +298,7 @@ Proposition~\ref{prop:partially-defined-graph}(1). So $\overline{T}$ is injectiv
 
 \begin{definition}[Formal adjoint]\label{def:formal-adjoint}
 \uses{def:partially-defined-operator, def:hilbert-space}
+\source{\cite[Section~4.4]{Weidmann1980}}
 Let $H$ and $K$ be inner product spaces over $\mathbb{F}$, $T$ a partially defined
 operator from $H$ to $K$ and $S$ a partially defined operator from $K$ to $H$. The
 operator $S$ is a \emph{formal adjoint} of $T$ if
@@ -297,6 +309,7 @@ $\langle Sy,x\rangle=\langle y,Tx\rangle$, so $T$ is then a formal adjoint of $S
 
 \begin{definition}[Adjoint of a densely defined operator]\label{def:unbounded-adjoint}
 \uses{def:formal-adjoint, prop:cauchy-schwarz}
+\source{\cite[Section~4.4]{Weidmann1980}; \cite[Definition~1.6]{Schmudgen2012}}
 Let $H$ and $K$ be Hilbert spaces over $\mathbb{F}$ and $T$ a densely defined
 partially defined operator from $H$ to $K$. The \emph{adjoint} $T^*$ of $T$ is the
 partially defined operator from $K$ to $H$ with domain
@@ -319,6 +332,7 @@ so $y+\lambda y'\in D(T^*)$ and $T^*(y+\lambda y')=T^*y+\lambda T^*y'$.
 
 \begin{proposition}[The adjoint]\label{prop:unbounded-adjoint}
 \uses{def:unbounded-adjoint}
+\source{\cite[Section~4.4]{Weidmann1980}}
 Let $H$ and $K$ be Hilbert spaces over $\mathbb{F}$ and $T$ a densely defined
 partially defined operator from $H$ to $K$.
 \begin{enumerate}
@@ -360,6 +374,8 @@ $x\in D(T)$, so $y\in D(T^*)$ and $T^*y=Sy$. Hence $S\subseteq T^*$.
 
 \begin{theorem}[The graph of the adjoint]\label{thm:unbounded-adjoint-closed}
 \uses{def:unbounded-adjoint, def:closed-operator, def:orthonormal-basis}
+\source{\cite[Theorems~4.16 and~5.3]{Weidmann1980};
+  \cite[Lemma~1.10 and Proposition~1.6]{Schmudgen2012}}
 Let $H$ and $K$ be Hilbert spaces over $\mathbb{F}$ and $T$ a densely defined
 partially defined operator from $H$ to $K$. Let $K\oplus_2H$ be the inner product
 space $K\times H$ with the inner product
@@ -399,6 +415,7 @@ product topology, and $T^*$ is closed (Definition~\ref{def:closed-operator}).
 
 \begin{definition}[Symmetric and self-adjoint operators]\label{def:unbounded-self-adjoint}
 \uses{def:formal-adjoint, def:unbounded-adjoint}
+\source{\cite[Section~4.4]{Weidmann1980}; \cite[Definitions~3.1 and~3.5]{Schmudgen2012}}
 Let $H$ be a Hilbert space over $\mathbb{F}$ and $T$ a densely defined partially
 defined operator on $H$. The operator $T$ is \emph{symmetric} if
 $\langle Tx,y\rangle=\langle x,Ty\rangle$ for all $x,y\in D(T)$, that is, if $T$ is a
@@ -410,6 +427,8 @@ whole of $H$.
 
 \begin{proposition}[Symmetric operators]\label{prop:symmetric-operators}
 \uses{def:unbounded-self-adjoint, def:closed-operator}
+\source{\cite[Section~4.4 and Theorem~5.4(b)]{Weidmann1980};
+  \cite[Section~3.1]{Schmudgen2012}}
 Let $H$ be a Hilbert space over $\mathbb{F}$ and $T$ a densely defined partially
 defined operator on $H$.
 \begin{enumerate}
@@ -436,6 +455,7 @@ Proposition~\ref{prop:operator-closure}(3).
 
 \begin{proposition}[Bounded operators]\label{prop:unbounded-adjoint-bounded}
 \uses{def:unbounded-self-adjoint, def:hilbert-adjoint, def:self-adjoint-operator}
+\source{\cite[Theorem~4.14]{Weidmann1980}}
 Let $H$ and $K$ be Hilbert spaces over $\mathbb{F}$ and $A\in B(H,K)$.
 \begin{enumerate}
 \item For every dense subspace $D$ of $H$, the adjoint of the densely defined
@@ -468,6 +488,7 @@ taking $x=A^*y-Ay$ gives $A^*y=Ay$, so $A^*=A$.
 
 \begin{proposition}[Self-adjoint operators are closed]\label{prop:self-adjoint-closed}
 \uses{def:unbounded-self-adjoint, def:closed-operator}
+\source{\cite[Theorem~5.3(a)]{Weidmann1980}; \cite[Proposition~1.6]{Schmudgen2012}}
 Let $H$ be a Hilbert space over $\mathbb{F}$. Every self-adjoint partially defined
 operator on $H$ is closed.
 \end{proposition}
@@ -477,6 +498,33 @@ operator on $H$ is closed.
 If $T$ is self-adjoint, then $T=T^*$, which is closed by
 Theorem~\ref{thm:unbounded-adjoint-closed}.
 \end{proof}
+
+\history
+
+A symmetric operator that is defined on the whole of a Hilbert space is bounded
+(Theorem~\ref{thm:hellinger-toeplitz}). The paper of von Neumann of 1929 that extends the spectral
+theory from bounded to unbounded operators therefore considers operators with a domain
+\cite{vonNeumann1929Operators}. It calls Hermitian the symmetric operators whose domain spans a
+dense subspace, compares them by extension, and calls hypermaximal those that are called
+self-adjoint here, a notion that it credits to E.~Schmidt
+\cite[Definitions~6, 7 and~9]{vonNeumann1929Operators}. The book of Stone of 1932 gives a systematic
+exposition \cite{Stone1932}. Schm\"udgen counts the papers of Carleman, von Neumann and Stone among
+the pioneering works on unbounded symmetric and self-adjoint operators
+\cite[Section~3.6]{Schmudgen2012}.
+
+The method of graphs, on which this entry rests, is due to von Neumann, in a paper of 1932 on
+adjoint operators \cite{vonNeumann1932Adjungierte}; see the notes of Rudin
+\cite[Appendix~B]{Rudin1991} and Schm\"udgen \cite[Section~3.6]{Schmudgen2012}. In particular the
+adjoint is found from the orthogonal complement of a graph, as in
+Theorem~\ref{thm:unbounded-adjoint-closed}.
+
+The text follows the books of Weidmann \cite[Chapters~4 and~5]{Weidmann1980} and Schm\"udgen
+\cite[Chapters~1 and~3]{Schmudgen2012}. Both treat operators between Hilbert spaces; the results on
+closed operators, closures and cores are stated here for normed spaces. In the terminology of
+Weidmann an operator is Hermitian if it satisfies the identity of
+Definition~\ref{def:unbounded-self-adjoint}, and symmetric if it is also densely defined
+\cite[Section~4.4]{Weidmann1980}; Schm\"udgen calls it symmetric in both cases
+\cite[Definition~3.1]{Schmudgen2012}.
 
 % formalisation-note
 

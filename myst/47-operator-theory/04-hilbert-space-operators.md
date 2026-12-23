@@ -38,7 +38,7 @@ linear map ({prf:ref}`def-finite-dimensional-singular-values` and
 {prf:ref}`prop-singular-values`). Finally, the adjoint is continuous for the weak
 operator topology ({prf:ref}`prop-adjoint-wot-continuous`), and the averages of
 the powers of a contraction converge to the projection onto its fixed points, the mean
-ergodic theorem of von Neumann ({prf:ref}`lem-mean-ergodic-normed` and
+ergodic theorem ({prf:ref}`lem-mean-ergodic-normed` and
 {prf:ref}`thm-mean-ergodic-hilbert`).
 
 The scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$. The inner product
@@ -177,7 +177,7 @@ the Banach space adjoint of $T$ ({prf:ref}`def-adjoint`). For $y\in K$ let
 $R_Ky\in K^*$ be the functional $x\mapsto\langle x,y\rangle$, and define $R_H$ in the same
 way; by {prf:ref}`thm-riesz-frechet`, $R_H$ and $R_K$ are conjugate linear isometries
 of $H$ onto $H^*$ and of $K$ onto $K^*$. Then $T'(R_Ky)=R_H(T^*y)$ for every $y\in K$,
-that is, $T'R_K=R_HT^*$ and $T^*=R_H^{-1}T'R_K$ (Section 4.2 of {cite}`Davidson2025`).
+that is, $T'R_K=R_HT^*$ and $T^*=R_H^{-1}T'R_K$.
 :::
 
 :::{prf:proof}
@@ -223,8 +223,7 @@ adjoint as involution, $B(H)$ is a complete normed algebra with unit $I$, with
 $\|ST\|\leq\|S\|\,\|T\|$ for $S,T\in B(H)$, and its involution $T\mapsto T^*$ is
 conjugate linear and isometric, with $(ST)^*=T^*S^*$, $T^{**}=T$, $I^*=I$ and
 $\|T^*T\|=\|T\|^2$ for all $S,T\in B(H)$. In particular, if $H$ is a complex Hilbert
-space, then $B(H)$ is a C\*-algebra ({prf:ref}`def-cstar-algebra`)
-(Examples I.1.1 and I.1.2 of {cite}`Davidson1996`).
+space, then $B(H)$ is a C\*-algebra ({prf:ref}`def-cstar-algebra`).
 :::
 
 :::{prf:proof}
@@ -352,7 +351,7 @@ Let $E$ be an inner product space and $H$ a Hilbert space.
    space $H$ onto a Hilbert space $K$ is a *unitary operator* of $H$ onto $K$.
 :::
 
-:::{prf:proposition}
+:::{prf:proposition} Self-adjoint and symmetric operators
 :label: prop-self-adjoint-symmetric
 
 Let $H$ and $K$ be Hilbert spaces.
@@ -370,7 +369,7 @@ $\langle Tx,y\rangle=\langle x,Ty\rangle$ for all $x,y\in H$. (2) By
 $(S^*TS)^*=S^*T^*S^{**}=S^*TS$. The case $T=I$ gives the last assertion.
 :::
 
-:::{prf:theorem} Hellinger–Toeplitz
+:::{prf:theorem} Hellinger–Toeplitz theorem
 :label: thm-hellinger-toeplitz
 
 Let $H$ be a Hilbert space and $T\colon H\to H$ a symmetric linear map. Then $T$ is
@@ -1041,8 +1040,7 @@ if $r=0$.
 :label: prop-adjoint-wot-continuous
 
 Let $H$ be a Hilbert space. The map $T\mapsto T^*$ of $B(H)$ into itself is continuous
-for the weak operator topology ({prf:ref}`def-operator-topologies`). For
-complex Hilbert spaces see Section I.6 of {cite}`Davidson1996`.
+for the weak operator topology ({prf:ref}`def-operator-topologies`).
 :::
 
 :::{prf:proof}
@@ -1104,6 +1102,48 @@ so $x\in F$. Thus $(\operatorname{ran}(T-I))^\perp\subseteq F$, and taking ortho
 complements, $F^\perp\subseteq(\operatorname{ran}(T-I))^{\perp\perp}=
 \overline{\operatorname{ran}(T-I)}$ by {prf:ref}`prop-orthogonal-complement`.
 :::
+
+% history
+
+Hilbert treated bounded forms in infinitely many variables in 1906 {cite:p}`Hilbert1906`. F.
+Riesz made the operators themselves the object of study, on the space of square-summable
+sequences, in a book of 1913 {cite:p}`Riesz1913`. Hellinger and Toeplitz proved in 1910 that a
+bilinear form in infinitely many variables that converges for all square-summable sequences is
+bounded (§10 of {cite}`HellingerToeplitz1910`). For symmetric operators defined on the whole of
+a Hilbert space von Neumann stated the result in 1929 as the known theorem of Toeplitz (Satz 48
+of {cite}`vonNeumann1929Operators`); it is {prf:ref}`thm-hellinger-toeplitz`, whose proof by the
+closed graph theorem is in Davidson's book (Example 2.4.13 of {cite}`Davidson2025`).
+
+In the same paper von Neumann developed the theory of operators on an abstract Hilbert space. It
+has the correspondence between projections and closed subspaces, and the conditions under which
+the product, the sum or the difference of two projections is a projection (Sätze 15 and 17 of
+{cite}`vonNeumann1929Operators`); the adjoint $R^*$ of a bounded operator $R$ is in its
+appendix, with the remark that for matrices it is the conjugate transpose. Normal operators were
+treated by von Neumann in another paper of 1929, on algebras of operators and their weak
+topologies {cite:p}`vonNeumann1929Algebra`. The adjoint of an operator between arbitrary Banach
+spaces was introduced by Banach in the same year {cite:p}`Banach1929II`. The absolute value is
+one of the factors in the decomposition of a closed, densely defined operator that von Neumann
+gave in 1932 {cite:p}`vonNeumann1932Adjungierte`.
+
+Schmidt studied in 1907 integral equations whose kernel need not be symmetric, by means of pairs
+of functions $\varphi$ and $\psi$ such that the operator with the given kernel maps $\psi$ to a
+multiple of $\varphi$ and the operator with the transposed kernel maps $\varphi$ to the same
+multiple of $\psi$ (§14 of {cite}`Schmidt1907`). The positive factors that occur in this way are
+the nonzero singular values of the operator.
+
+Von Neumann proved in 1932 that the means of a one-parameter group of unitary operators converge
+to the projection onto the fixed vectors, and applied this to the flows of mechanics (pp. 72–74
+of {cite}`vonNeumann1932Ergodic`). The analogue for the powers of one unitary operator is
+deduced from the spectral theorem in Rudin's book (Theorem 12.44 of {cite}`Rudin1991`).
+{prf:ref}`thm-mean-ergodic-hilbert`, for contractions, is an exercise in the book of Brezis,
+which connects it with the names of Kakutani and Yosida (Exercise 5.21 of {cite}`Brezis2011`).
+
+The text follows the books of Davidson {cite:p}`Davidson2025`, Rudin {cite:p}`Rudin1991` and
+Brezis {cite:p}`Brezis2011`, and in finite dimension the textbook of Axler {cite:p}`Axler2015`.
+Many of the results are also in the books of Weidmann {cite:p}`Weidmann1980` and Bourbaki
+(Chapter V, §4 of {cite}`Bourbaki1987TVS`). A self-adjoint operator is also called Hermitian,
+and Weidmann calls non-negative the operators called positive here (Section 4.6 of
+{cite}`Weidmann1980`).
 
 % formalisation-note
 

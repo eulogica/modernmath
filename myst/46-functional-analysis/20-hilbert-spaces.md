@@ -44,12 +44,10 @@ product of two inner product spaces
 Throughout, $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$, a *subspace* is a
 linear subspace, and $\operatorname{span}S$ is the linear span of a set $S$.
 Inner products are linear in the first variable and conjugate linear in the
-second ({prf:ref}`def-hilbert-space`); the inner product of $x$ and $y$ in
-Mathlib is conjugate linear in $x$, so it is $\langle y,x\rangle$ in the notation
-of this entry. Operators, the spaces $B(X,Y)$ and $B(X)$ and the dual space $X^*$
-are as in {prf:ref}`def-operator-norm`, isomorphisms and isometries as in
-{prf:ref}`def-equivalent-norms`, and an *isometric isomorphism* is a
-linear isometry onto. For a family $(t_i)_{i\in I}$ of numbers in $[0,\infty]$,
+second ({prf:ref}`def-hilbert-space`). Operators, the spaces $B(X,Y)$ and
+$B(X)$ and the dual space $X^*$ are as in {prf:ref}`def-operator-norm`,
+isomorphisms and isometries as in {prf:ref}`def-equivalent-norms`, and an
+*isometric isomorphism* is a linear isometry onto. For a family $(t_i)_{i\in I}$ of numbers in $[0,\infty]$,
 $\sum_{i\in I}t_i$ is the supremum of the finite partial sums
 $\sum_{i\in F}t_i$, $F\subseteq I$ finite. Cardinal numbers are compared using the
 axiom of choice, so that $\kappa\cdot\aleph_0=\kappa$ for every infinite cardinal
@@ -122,7 +120,7 @@ for instance the inner product of an inner product space, and let $x,y\in V$.
    $\langle x,y\rangle=\frac14(\|x+y\|^2-\|x-y\|^2)
   =\frac12(\|x+y\|^2-\|x\|^2-\|y\|^2)$, and if $\mathbb{F}=\mathbb{C}$, then
    $\langle x,y\rangle=\frac14\sum_{\varepsilon\in\{\pm1,\pm i\}}
-  \varepsilon\|x+\varepsilon y\|^2$ (Section 2.3 of {cite}`Davidson2025`).
+  \varepsilon\|x+\varepsilon y\|^2$.
 1. If $W$ is a vector space with a semi-inner product and $T\colon V\to W$ is
    a linear map with $\|Tv\|=\|v\|$ for all $v\in V$, then
    $\langle Tx,Ty\rangle=\langle x,y\rangle$.
@@ -155,7 +153,7 @@ Let $\langle\cdot,\cdot\rangle$ be a semi-inner product on a vector space $V$,
 for instance the inner product of an inner product space. Then
 $\|x+y\|^2+\|x-y\|^2=2\|x\|^2+2\|y\|^2$ for all $x,y\in V$; equivalently,
 $\|\frac{a+b}{2}\|^2+\|\frac{a-b}{2}\|^2=\frac12(\|a\|^2+\|b\|^2)$ for all
-$a,b\in V$ (Section 5.1 of {cite}`Brezis2011`).
+$a,b\in V$.
 :::
 
 :::{prf:proof}
@@ -274,12 +272,11 @@ $S^\perp=\{x\in V:x\perp y\text{ for all }y\in S\}$ is the *orthogonal
 complement* of $S$. A family $\{e_\alpha:\alpha\in A\}$ is *orthonormal*
 if $\langle e_\alpha,e_\beta\rangle=\delta_{\alpha\beta}$, and an
 *orthonormal basis* of a Hilbert space $H$ is an orthonormal family whose
-closed linear span is $H$ (Definitions 2.3.1 and 2.3.4 of {cite}`Davidson2025`). A
+closed linear span is $H$. A
 sum $\sum_{\alpha\in A}x_\alpha$ of vectors of a normed space converges
 *unconditionally* to $x$, and one writes $x=\sum_{\alpha\in A}x_\alpha$, if
 the net of finite partial sums $\sum_{\alpha\in F}x_\alpha$, indexed by the
-finite subsets $F$ of $A$ ordered by inclusion, converges to $x$
-(Definition 2.3.2 of {cite}`Davidson2025`).
+finite subsets $F$ of $A$ ordered by inclusion, converges to $x$.
 :::
 
 :::{prf:lemma} Cauchy criterion
@@ -463,8 +460,7 @@ $\|x^n-x\|\leq\varepsilon$ for $n\geq N$.
    for a set $X$ and a Hilbert space $V$ are Hilbert spaces
    ({prf:ref}`def-hilbert-sum`).
 1. For a measure space $(\Omega,\mathcal{M},\mu)$, $L^2(\mu)$ is a Hilbert
-   space with $\langle f,g\rangle=\int f\overline{g}\,d\mu$
-   (Example 2.1.5 of {cite}`Davidson2025`).
+   space with $\langle f,g\rangle=\int f\overline{g}\,d\mu$.
 1. A subspace of an inner product space is an inner product space with the
    restricted inner product, and a closed subspace of a Hilbert space is a
    Hilbert space.
@@ -477,8 +473,7 @@ Hölder's inequality in {prf:ref}`thm-lp-spaces`, with $p=p'=2$, gives
 $f\overline{g}\in L^1(\mu)$. The form is sesquilinear,
 $\langle g,f\rangle=\overline{\langle f,g\rangle}$, and
 $\langle f,f\rangle=\|f\|_2^2$, which vanishes only for $f=0$ in $L^2(\mu)$;
-the space is complete by the theorem of Fischer and Riesz in
-{prf:ref}`thm-lp-spaces`. (3) The axioms of an inner product survive
+the space is complete by {prf:ref}`thm-lp-spaces`. (3) The axioms of an inner product survive
 restriction, and a closed subset of a complete metric space is complete; the
 metric is that of {prf:ref}`prop-inner-product-norm`(1).
 :::
@@ -525,10 +520,6 @@ instance a nonempty closed convex subset of a Hilbert space $H$.
 1. If $K=M$ is a subspace, $u=P_Mf$ is characterised by $u\in M$ and
    $f-u\perp M$, and $P_M$ is a linear operator, the *orthogonal
    projection* onto $M$ (compare {prf:ref}`def-orthogonal-projection`).
-
-For a nonempty closed convex subset of a Hilbert space this is
-Theorem 5.2, Proposition 5.3, Corollary 5.4 and
-Proposition 11.26 of {cite}`Brezis2011`.
 :::
 
 :::{prf:proof}
@@ -547,8 +538,7 @@ $\|f-u\|^2\leq\|(f-u)-t(v-u)\|^2=\|f-u\|^2-2t\operatorname{Re}\langle
 f-u,v-u\rangle+t^2\|v-u\|^2$. Hence $2\operatorname{Re}\langle f-u,v-u\rangle\leq
 t\|v-u\|^2$, and $t\to0$ gives the inequality. Conversely, if $u\in K$ satisfies
 it, then $\|f-v\|^2=\|f-u\|^2-2\operatorname{Re}\langle
-f-u,v-u\rangle+\|v-u\|^2\geq\|f-u\|^2$ for all $v\in K$
-(proof of Theorem 5.2 of {cite}`Brezis2011`).
+f-u,v-u\rangle+\|v-u\|^2\geq\|f-u\|^2$ for all $v\in K$.
 (3) Let $u_k=P_Kf_k$. By (2),
 $\operatorname{Re}\langle f_1-u_1,u_2-u_1\rangle\leq0$ and
 $\operatorname{Re}\langle f_2-u_2,u_1-u_2\rangle\leq0$. Adding,
@@ -793,7 +783,7 @@ isometric image is complete, hence closed, and equals the closed linear span.
 (3) The closed linear span is then $H$.
 :::
 
-:::{prf:theorem}
+:::{prf:theorem} Orthonormal families
 :label: thm-orthonormal-sets
 
 Let $\{e_\alpha:\alpha\in A\}$ be an orthonormal family in a Hilbert space $H$
@@ -808,8 +798,6 @@ and $M$ its closed linear span.
    projection onto $M$, $\ker P=M^\perp$ and $H=M+M^\perp$.
 1. (Parseval's identity) $\|y\|^2=\sum_\alpha|\langle y,e_\alpha\rangle|^2$
    for $y\in M$.
-
-(Theorem 2.3.3 of {cite}`Davidson2025`).
 :::
 
 :::{prf:proof}
@@ -859,8 +847,7 @@ maps $e_\alpha$ to the family that is $1$ at $\alpha$ and $0$ elsewhere; and if
 $A=\{1,2,3,\dots\}$, then $(e_n)$ is an unconditional basis of $H$ with
 biorthogonal functionals $x\mapsto\langle x,e_n\rangle$. In particular, if
 $(e_n)$ is an orthonormal basis, then $u=\sum_n\langle u,e_n\rangle e_n$ for
-every $u\in H$, and every square summable sequence of coefficients occurs
-(Corollary 5.10 of {cite}`Brezis2011`).
+every $u\in H$, and every square summable sequence of coefficients occurs.
 :::
 
 :::{prf:proof}
@@ -913,7 +900,7 @@ and {prf:ref}`def-unconditional-basis`.
    maximal orthonormal subset of $V$.
 1. Every orthonormal subset of a Hilbert space $H$ is contained in an
    orthonormal basis of $H$. In particular every Hilbert space has an orthonormal
-   basis, by Zorn's lemma (Proposition 2.3.5 of {cite}`Davidson2025`).
+   basis, by Zorn's lemma.
 1. Every finite-dimensional inner product space $V$ is a Hilbert space and
    has a finite orthonormal basis, which is a basis of the vector space $V$.
 :::
@@ -940,7 +927,7 @@ so it equals its closed span $V$.
 :label: cor-separable-orthonormal-basis
 
 Every separable Hilbert space has a countable orthonormal basis, obtained by the
-Gram–Schmidt process (Theorem 5.11 of {cite}`Brezis2011`).
+Gram–Schmidt process.
 :::
 
 :::{prf:proof}
@@ -956,12 +943,10 @@ $\operatorname{span}\{x_n\}$, which is dense; so its closed linear span is $H$.
 All orthonormal bases of a Hilbert space $H$ have the same cardinality, the
 *dimension* of $H$, and two Hilbert spaces are isometrically isomorphic,
 that is, *unitarily equivalent*, if and only if they have the same
-dimension (Definition 2.3.7, Propositions 2.3.8 and 2.3.9,
-Definition 2.3.11 of {cite}`Davidson2025`). In particular every separable
-infinite-dimensional Hilbert space is isometric to $\ell^2$
-(Section 5.4, Remark 10 of {cite}`Brezis2011`). For Hilbert spaces $H$ and $K$, the
-direct sum $H\oplus_2K$ is a Hilbert space in which $H$ and $K$ are orthogonal
-complements (Remark 2.3.10 of {cite}`Davidson2025`).
+dimension. In particular every separable infinite-dimensional Hilbert space is
+isometric to $\ell^2$. For Hilbert spaces $H$ and $K$, the direct sum
+$H\oplus_2K$ is a Hilbert space in which $H$ and $K$ are orthogonal
+complements.
 :::
 
 :::{prf:proof}
@@ -1011,8 +996,7 @@ space, then for every $f\in H^*$ there is a unique $y\in H$ with
 $f(x)=\langle x,y\rangle$ for all $x\in H$, and $\|y\|=\|f\|$. The map $f\mapsto
 y$ is a conjugate linear isometry of $H^*$ onto $H$, and $H^*$ is a Hilbert
 space for the transported inner product $\langle f_y,f_z\rangle=\langle
-z,y\rangle$ (Theorem 2.3.6 of {cite}`Davidson2025`; Theorem 5.5 and
-Proposition 11.27 of {cite}`Brezis2011`).
+z,y\rangle$.
 :::
 
 :::{prf:proof}
@@ -1131,16 +1115,66 @@ e_\alpha\otimes f_\beta,e_{\alpha'}\otimes f_{\beta'}\rangle
 :label: rem-hilbert-characterisations
 
 A norm that satisfies the parallelogram law comes from an inner product
-({prf:ref}`thm-jordan-von-neumann`), a theorem of Fréchet, von Neumann and
-Jordan as attributed in Comments on Chapter 5, item 1,
-Theorem 5.12 of {cite}`Brezis2011`. Lindenstrauss and Tzafriri proved that a Banach space
-in which every closed subspace has a closed complement
-({prf:ref}`def-complemented-subspace`) is isomorphic to a Hilbert space
-(Theorem 1 of {cite}`LindenstraussTzafriri1971`; Comments on Chapter 5,
-item 1, Theorem 5.15 of {cite}`Brezis2011`; Theorem 12.4.4 of {cite}`AlbiacKalton2006`); so
-every Banach space not isomorphic to a Hilbert space has uncomplemented closed
-subspaces.
+({prf:ref}`thm-jordan-von-neumann`). A Banach space in which every closed
+subspace has a closed complement ({prf:ref}`def-complemented-subspace`) is
+isomorphic to a Hilbert space; this is given here without proof. So every Banach
+space that is not isomorphic to a Hilbert space has closed subspaces without a
+closed complement.
 :::
+
+% history
+
+Hilbert spaces come from the theory of integral equations, which Hilbert based in 1906 on
+quadratic forms in infinitely many variables whose squares have a convergent sum
+{cite:p}`Hilbert1906`. Schmidt studied the space $\ell^2$ of these sequences in 1908 with its
+inner product and norm {cite:p}`Schmidt1908`. The orthogonalisation process is in a paper of
+Schmidt of 1907 {cite:p}`Schmidt1907`, who regarded it as essentially the same as a procedure
+published by Gram in 1883 {cite:p}`Gram1883`; a related algorithm of Laplace is of 1820, see the
+survey by Leon, Björck and Gander {cite:p}`LeonBjorckGander2013`. For $L^2$, Riesz proved in
+1907 that every square summable sequence is the sequence of coefficients of a function with
+respect to a given orthonormal system {cite:p}`Riesz1907Orthogonal`, and Fischer, independently
+and at about the same time, that $L^2$ is complete {cite:p}`Fischer1907`. The representation of
+continuous linear functionals on $L^2$ by functions in $L^2$ was stated by Riesz
+{cite:p}`Riesz1907Geometry` and by Fréchet {cite:p}`Frechet1907` in two notes that appeared on
+the same day of that year.
+
+The abstract definition is due to von Neumann, who introduced it in work on the foundations of
+quantum mechanics in 1927 {cite:p}`vonNeumann1927Quantum` and used it for the theory of
+unbounded operators in 1929 {cite:p}`vonNeumann1929Operators`. In these papers a Hilbert space
+is separable and infinite-dimensional, which is not assumed here. Löwig studied complete inner
+product spaces of arbitrary dimension in 1934, proved the representation theorem for them and
+classified them by the cardinality of an orthonormal basis {cite:p}`Loewig1934`; Rellich, in the
+same year, carried the spectral theory over to spaces that are not separable
+{cite:p}`Rellich1934`. The representation theorem had usually been proved by means of a
+countable orthonormal basis. Riesz deduced it in 1934 from the existence of a vector orthogonal
+to a given subspace that is not dense, which was proved without separability by an argument that
+Levi had used for Dirichlet's principle {cite:p}`Riesz1934, Levi1906`.
+
+Fréchet proved in 1935 that a separable complete normed space can be identified with Hilbert
+space if and only if this is so for its three-dimensional subspaces and the three-dimensional
+Euclidean space {cite:p}`Frechet1935`. Jordan and von Neumann showed that two-dimensional
+subspaces suffice, by means of the parallelogram law {cite:p}`JordanVonNeumann1935`.
+{prf:ref}`thm-jordan-von-neumann` is therefore attributed to Fréchet, von Neumann and Jordan
+(Comments on Chapter 5, item 1, Theorem 5.12 of {cite}`Brezis2011`). The second statement of
+{prf:ref}`rem-hilbert-characterisations` is a theorem of Lindenstrauss and Tzafriri of 1971
+(Theorem 1 of {cite}`LindenstraussTzafriri1971`); there is an account in the book of Albiac and
+Kalton (Theorem 12.4.4 of {cite}`AlbiacKalton2006`).
+
+In the book of Brezis the Lax–Milgram theorem is a corollary of a theorem of Stampacchia on
+closed convex sets, and the proof of {prf:ref}`thm-lax-milgram` is the direct argument that the
+book adds (Section 5.3 of {cite}`Brezis2011`). The tensor product of two Hilbert spaces is the
+subject of the second chapter of a paper of Murray and von Neumann of 1936, where it is called
+the direct product (Chapter II of {cite}`MurrayvonNeumann1936`). The inner product of
+{prf:ref}`prop-tensor-product-inner-product` is the one on the algebraic tensor product, which
+is not completed here.
+
+The text follows the books of Davidson {cite:p}`Davidson2025` and Brezis {cite:p}`Brezis2011`.
+Inner product spaces that need not be complete, Hilbert sums and orthogonal families of
+subspaces are treated in the chapter on Hilbert spaces of Bourbaki (Chapter V of
+{cite}`Bourbaki1987TVS`), whose prehilbertian spaces carry what is called here a semi-inner
+product, and orthogonal projections also in the books of Rudin (Chapter 12 of {cite}`Rudin1991`)
+and Weidmann (Chapter 4 of {cite}`Weidmann1980`). The inner products of Bourbaki and Weidmann
+are linear in the second variable and conjugate linear in the first.
 
 % formalisation-note
 
@@ -1160,4 +1194,6 @@ Bentkamp), `ProdL2.lean` (by Moritz Doll), `PiL2.lean` (by Joseph
 Myers, Sébastien Gouëzel and Heather Macbeth), `TensorProduct.lean` (by
 Monica Omar) and `LaxMilgram.lean` (by Daniel Roca González). Mathlib
 often allows a semi-inner product, or an incomplete space where this entry
-assumes a Hilbert space; the links of the statements say so.
+assumes a Hilbert space; the links of the statements say so. Its inner product
+is conjugate linear in the first variable, so that the inner product of $x$ and
+$y$ there is $\langle y,x\rangle$ in the notation of this entry.
