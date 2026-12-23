@@ -435,7 +435,7 @@ matrices over the $p$-adic integers follow the book of Platonov and Rapinchuk (S
 
 % formalisation-note
 
-Most statements of this entry are formalised in Mathlib, in the files
+Most statements on this page are formalised in Mathlib, in the files
 `Mathlib/Topology/Algebra/Constructions.lean` (Nicolò Cavalleri),
 `Mathlib/Topology/Algebra/Group/Units.lean` (Ruben Van de Velde and David
 Ledvinka), `Mathlib/Topology/Algebra/GroupWithZero.lean` (Yury

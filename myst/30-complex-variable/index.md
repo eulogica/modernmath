@@ -6,12 +6,12 @@ description: "Complex analysis and Riemann surfaces, including conformal equival
 # Functions of a complex variable
 
 This area of [ModernMath](#sec-modernmath) is the area 30-XX of MSC2020, the
-Mathematics Subject Classification. Its entry treats the classification of
+Mathematics Subject Classification. Its page treats the classification of
 Riemann surfaces up to conformal equivalence, measured by Borel reducibility.
 Permanent tags assigned in this area begin with I; items that already had a tag
 keep it.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/30-XX/) shows the area
 with its sub-areas and subjects. *30Fxx Riemann surfaces* treats the

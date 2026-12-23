@@ -3,18 +3,18 @@
 
 Reads the LaTeX sources with site_map.read(), as the map on the front page and the
 proof trees do, so the statements, numbers and \\uses lists are those of both sites,
-and the flags of the results with status.py. For each area that holds entries it
+and the flags of the results with status.py. For each area that holds pages it
 writes depgraph/<area>/index.html, where <area> is the area's folder without its
 number (as in the addresses of the MyST site), and depgraph/index.html lists them.
 The page (template: depgraph.html, next to this file) draws three views with the
-dagre layout: the entries of the area, one entry, and the statements one statement
-rests on or that rest on it.
+dagre layout: the pages of the area, one page, and the statements one statement rests on
+or that rest on it.
 
 The graph is cleaned before it is drawn:
   * a statement's own \\uses and those of its proof are kept apart;
   * links implied by other links are removed (site_map.reduce_edges, which keeps what
     reaches what even where the links form cycles), between statements and between
-    entries; the page can show them again;
+    pages; the graph can show them again;
   * dependencies on other areas are grouped by area.
 
 Usage:
@@ -24,13 +24,12 @@ Usage:
       vault of the whole encyclopaedia into SITE/depgraph/, and links them from the
       pages.
 
-The graph of each entry is embedded in its page, and that of each area in its
-introduction, in the dropdown under the title that msc/tools/pages.py writes (with
-graph_url, embed_url, area_url and area_embed_url from here) for
-myst/tools/site_map.py and latex/tools/postprocess.py.
+The graph of each page is embedded in it, and that of each area in its introduction, in the
+dropdown under the title that msc/tools/pages.py writes (with graph_url, embed_url, area_url
+and area_embed_url from here) for myst/tools/site_map.py and latex/tools/postprocess.py.
 
-The page keeps its view in the address (#entry=<source file of an entry> or
-#s=<label>), so that entries and statements can link to their place in the graph;
+The graph keeps its view in the address (#entry=<source file of a page> or
+#s=<label>), so that pages and statements can link to their place in the graph;
 with ?embed it shows only the graph and its bar, as in these dropdowns.
 """
 import html
@@ -118,7 +117,7 @@ def area_data(src, flags, tags, part, commit):
         area=layout.PART_TITLE.get(part, part), code=area_code(part), slug=slug(part),
         commit=commit[:7],
         intro="../../" + layout.myst_slug(f"{part}/00-about"),
-        entries=[dict(n=e["n"], stem=e["file"], title=site_map.untex(e["title"]),
+        entries=[dict(n=e["n"], page=e["page"], stem=e["file"], title=site_map.untex(e["title"]),
                       href="../../" + layout.myst_slug(e["file"]),
                       src=blob + layout.tex_rel(e["file"])) for e in entries],
         nodes=[dict(id=s["label"], kind=s["kind"], num=s["num"],
@@ -196,10 +195,10 @@ part of the dependency graph that lies below the statement, followed into every 
 results of other works that it and what it rests on cite with a precise locator. Each statement
 links to its proof tree; the <a href="../proof-tree/">interactive proof tree</a> draws the
 dependency graph of the whole encyclopaedia, with these cited results.</p>
-<table><tr><th>Area</th><th>Entries</th><th>Statements</th><th>Links</th><th>After reduction</th><th>Obsidian vault</th></tr>
+<table><tr><th>Area</th><th>Pages</th><th>Statements</th><th>Links</th><th>After reduction</th><th>Obsidian vault</th></tr>
 {rows}
 </table>
-<p>Built from commit <a href="{repo}/commit/{commit}">{short}</a>. The text of the entries is
+<p>Built from commit <a href="{repo}/commit/{commit}">{short}</a>. The text of the pages is
 under <a rel="license" href="{licence_url}">{licence}</a>, in the vaults too. The
 vaults also contain the classes of MSC2020, © 2020 Mathematical Reviews and zbMATH, under
 CC BY-NC-SA 4.0.</p>
@@ -250,7 +249,7 @@ def main(argv):
                     f'<td class="n">{len(data["edges"])}</td><td class="n">{len(data["reduced"])}</td>'
                     f'<td>{vault_cell}</td></tr>')
         print(f"{title}: {len(data['nodes'])} statements, {len(data['edges'])} links "
-              f"({len(data['reduced'])} after reduction), {len(data['entries'])} entries")
+              f"({len(data['reduced'])} after reduction), {len(data['entries'])} pages")
     vault_note = (' The <a href="ModernMath.zip">Obsidian vault of the whole encyclopaedia</a> and '
                   'the vault of each area, written by <code>tools/obsidian/make_vaults.py</code>, '
                   'are rebuilt with them.') if whole else ""

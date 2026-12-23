@@ -4,11 +4,11 @@ A subset of a topological vector space is bounded if every neighbourhood of the 
 absorbs it; in a normed space these are the sets of bounded norm, and in a space whose
 topology is defined by seminorms they are the sets on which every seminorm is bounded.
 
-The conventions are those of Section~\ref{sec:locally-convex-spaces}: topological
+The conventions are those of Page~\ref{sec:locally-convex-spaces}: topological
 vector spaces need not be Hausdorff, and the scalar field $\mathbb{F}$ is $\mathbb{R}$ or
 $\mathbb{C}$.
 
-This entry contains bounded sets and bounded linear maps
+This page contains bounded sets and bounded linear maps
 (Definition~\ref{def:von-neumann-bounded}), with two equivalent forms of the definition
 (Lemma~\ref{lem:bounded-scalars}); their stability under the usual operations
 (Propositions~\ref{prop:tvs-bounded-sets} and~\ref{prop:bounded-closure}) and the sequential
@@ -141,8 +141,8 @@ is bounded if and only if it is bounded in norm.
 \begin{proof}
 \uses{prop:seminorm-topology, lem:bounded-scalars}
 \source{\cite[proof of Theorem~1.37(b)]{Rudin1991}}
-If $B$ is bounded and $i\in I$, then $B\subseteq cB_{p_i}(0,1)$ for some $c$, by
-Lemma~\ref{lem:bounded-scalars}, so $p_i<|c|$ on $B$. Conversely, let $p_i\leq M_i$ on $B$
+If $B$ is bounded and $i\in I$, then $B\subseteq cB_{p_i}(0,1)$ for some $c\neq0$, by
+Lemma~\ref{lem:bounded-scalars}(2), so $p_i<|c|$ on $B$. Conversely, let $p_i\leq M_i$ on $B$
 for every $i$, and let $V$ be a neighbourhood of $0$. By
 Proposition~\ref{prop:seminorm-topology}(1), $V$ contains some $B_{p_F}(0,r)$ with $F$
 finite. Let $M=\max_{i\in F}M_i$. If $|c|>M/r$, then $p_F(c^{-1}x)\leq M/|c|<r$ for $x\in B$, so
@@ -351,7 +351,7 @@ points of the spaces are closed.
 
 % formalisation-note
 
-The formalisation links in this entry point to Mathlib, including the files
+The formalisation links on this page point to Mathlib, including the files
 \texttt{Bounded.lean} and \texttt{ContinuousOfBounded.lean} (by Moritz Doll) and
 \texttt{WithSeminorms.lean} (by Moritz Doll and Anatole Dedecker) of the directory
 \texttt{Mathlib/Analysis/LocallyConvex}, \texttt{TotallyBounded.lean} (by Christopher

@@ -3,7 +3,7 @@
 
 A map $f\colon X\times Y\to Z$ is the same thing as a map that sends each point $x\in X$ to a map $Y\to Z$. If $f$ is
 continuous, the second map is continuous for the compact-open topology on $C(Y,Z)$, and the converse holds if $Y$ is
-locally compact ({prf:ref}`thm-compact-open-curry`). This correspondence is the subject of the section. It gives the
+locally compact ({prf:ref}`thm-compact-open-curry`). This correspondence is the subject of the page. It gives the
 continuity of the evaluation map ({prf:ref}`prop-compact-open-evaluation`) and of composition
 ({prf:ref}`prop-compact-open-composition`). Under suitable conditions it is a homeomorphism of $C_c(X\times Y,Z)$
 onto $C_c(X,C_c(Y,Z))$ ({prf:ref}`thm-exponential-law`). It also shows that the product of a quotient map with the
@@ -272,7 +272,7 @@ compact Hausdorff spaces $T$ (notes to Section 3.3 of {cite}`Engelking1989`;
 product of $\mathrm{id}_T$ with every quotient map is a quotient map (Problem 3.12.14(b) of
 {cite}`Engelking1989`; {cite}`Michael1968`).
 
-The section follows Bourbaki (Chapter X, §3, no. 4 of {cite}`Bourbaki1989b`) and Engelking
+The page follows Bourbaki (Chapter X, §3, no. 4 of {cite}`Bourbaki1989b`) and Engelking
 (Section 3.4 of {cite}`Engelking1989`), who treat Hausdorff spaces $X$ and locally compact
 Hausdorff spaces $Y$ in {prf:ref}`thm-exponential-law`.
 

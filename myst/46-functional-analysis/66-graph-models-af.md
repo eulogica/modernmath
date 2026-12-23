@@ -9,7 +9,7 @@ The AF algebras are exactly the C*-algebras of the groupoids called approximatel
 every AF algebra can be obtained from the paths in one of its Bratteli diagrams that start at
 certain chosen vertices.
 
-This entry treats such models for directed graphs that need not be divided into levels: a
+This page treats such models for directed graphs that need not be divided into levels: a
 Bratteli graph is a countable, locally finite and well-founded directed graph. Its paths form an
 inverse semigroup, whose tight groupoid is an approximately finite groupoid; every AF algebra
 arises in this way; and the ideals, the primitive ideal space, the type and the ordered

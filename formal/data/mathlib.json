@@ -259,6 +259,54 @@
    "start": 230,
    "kind": "theorem"
   },
+  "AhlswedeZhang.IsAntichain.le_infSum": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 370,
+   "end": 378,
+   "start": 370,
+   "kind": "lemma"
+  },
+  "AhlswedeZhang.infSum": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 348,
+   "end": 349,
+   "start": 346,
+   "kind": "def"
+  },
+  "AhlswedeZhang.infSum_compls_add_supSum": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 399,
+   "end": 405,
+   "start": 398,
+   "kind": "lemma"
+  },
+  "AhlswedeZhang.infSum_eq_one": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 430,
+   "end": 433,
+   "start": 429,
+   "kind": "lemma"
+  },
+  "AhlswedeZhang.supSum": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 353,
+   "end": 354,
+   "start": 351,
+   "kind": "def"
+  },
+  "AhlswedeZhang.supSum_of_univ_notMem": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 407,
+   "end": 427,
+   "start": 407,
+   "kind": "lemma"
+  },
   "AlgHom.norm_toStrongDual_toNonUnitalAlgHom": {
    "file": "Mathlib/Analysis/Normed/Algebra/Spectrum.lean",
    "module": "Mathlib.Analysis.Normed.Algebra.Spectrum",
@@ -7955,6 +8003,30 @@
     ]
    ]
   },
+  "Down.card_compression": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.Down",
+   "line": 263,
+   "end": 270,
+   "start": 261,
+   "kind": "theorem"
+  },
+  "Down.compression": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.Down",
+   "line": 215,
+   "end": 217,
+   "start": 213,
+   "kind": "def"
+  },
+  "Down.compression_idem": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.Down",
+   "line": 254,
+   "end": 259,
+   "start": 252,
+   "kind": "theorem"
+  },
   "Dynamics.IsDynCoverOf": {
    "file": "Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean",
    "module": "Mathlib.Dynamics.TopologicalEntropy.CoverEntropy",
@@ -9245,6 +9317,134 @@
    "start": 68,
    "kind": "theorem"
   },
+  "Finset.Colex.IsInitSeg": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 420,
+   "end": 422,
+   "start": 417,
+   "kind": "def"
+  },
+  "Finset.Colex.IsInitSeg.shadow": {
+   "file": "Mathlib/Combinatorics/SetFamily/KruskalKatona.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.KruskalKatona",
+   "line": 106,
+   "end": 117,
+   "start": 105,
+   "kind": "lemma"
+  },
+  "Finset.Colex.IsInitSeg.total": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 428,
+   "end": 437,
+   "start": 426,
+   "kind": "lemma"
+  },
+  "Finset.Colex.forall_lt_mono": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 160,
+   "end": 165,
+   "start": 159,
+   "kind": "lemma"
+  },
+  "Finset.Colex.initSeg": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 443,
+   "end": 443,
+   "start": 441,
+   "kind": "def"
+  },
+  "Finset.Colex.insert_lt_insert": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 247,
+   "end": 249,
+   "start": 247,
+   "kind": "lemma"
+  },
+  "Finset.Colex.instLE": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 78,
+   "end": 79,
+   "start": 78,
+   "kind": "instance"
+  },
+  "Finset.Colex.instLinearOrder": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 267,
+   "end": 277,
+   "start": 267,
+   "kind": "instance"
+  },
+  "Finset.Colex.isInitSeg_iff_exists_initSeg": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 473,
+   "end": 477,
+   "start": 472,
+   "kind": "lemma"
+  },
+  "Finset.Colex.shadow_initSeg": {
+   "file": "Mathlib/Combinatorics/SetFamily/KruskalKatona.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.KruskalKatona",
+   "line": 57,
+   "end": 103,
+   "start": 55,
+   "kind": "lemma"
+  },
+  "Finset.Colex.toColex_image_lt_toColex_image": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 395,
+   "end": 397,
+   "start": 394,
+   "kind": "lemma"
+  },
+  "Finset.Colex.toColex_le_toColex_of_subset": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 138,
+   "end": 138,
+   "start": 136,
+   "kind": "lemma"
+  },
+  "Finset.Colex.toColex_lt_toColex_iff_exists_forall_lt": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 286,
+   "end": 289,
+   "start": 286,
+   "kind": "lemma"
+  },
+  "Finset.Colex.toColex_lt_toColex_iff_max'_mem": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 315,
+   "end": 317,
+   "start": 315,
+   "kind": "lemma"
+  },
+  "Finset.Colex.toColex_sdiff_lt_toColex_sdiff'": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 225,
+   "end": 227,
+   "start": 225,
+   "kind": "lemma"
+  },
+  "Finset.Shatters": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shatter",
+   "line": 40,
+   "end": 40,
+   "start": 37,
+   "kind": "def"
+  },
   "Finset.all_card_le_biUnion_card_iff_existsInjective'": {
    "file": "Mathlib/Combinatorics/Hall/Finite.lean",
    "module": "Mathlib.Combinatorics.Hall.Finite",
@@ -9268,6 +9468,260 @@
     ]
    ]
   },
+  "Finset.card_biUnion_le_of_intersecting": {
+   "file": "Mathlib/Combinatorics/SetFamily/Kleitman.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Kleitman",
+   "line": 39,
+   "end": 88,
+   "start": 37,
+   "kind": "theorem"
+  },
+  "Finset.card_le_card_diffs": {
+   "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.FourFunctions",
+   "line": 399,
+   "end": 401,
+   "start": 398,
+   "kind": "lemma"
+  },
+  "Finset.card_le_card_shatterer": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shatter",
+   "line": 114,
+   "end": 155,
+   "start": 113,
+   "kind": "lemma"
+  },
+  "Finset.card_memberSubfamily_add_card_nonMemberSubfamily": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.Down",
+   "line": 84,
+   "end": 89,
+   "start": 84,
+   "kind": "theorem"
+  },
+  "Finset.card_shatterer_le_sum_vcDim": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shatter",
+   "line": 197,
+   "end": 201,
+   "start": 196,
+   "kind": "lemma"
+  },
+  "Finset.card_truncatedInf_union_add_card_truncatedInf_sups": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 324,
+   "end": 336,
+   "start": 324,
+   "kind": "lemma"
+  },
+  "Finset.card_truncatedSup_union_add_card_truncatedSup_infs": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 310,
+   "end": 322,
+   "start": 310,
+   "kind": "lemma"
+  },
+  "Finset.compl_truncatedSup": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 300,
+   "end": 301,
+   "start": 300,
+   "kind": "lemma"
+  },
+  "Finset.dualFamily": {
+   "file": "Mathlib/Combinatorics/SetFamily/DualVC.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.DualVC",
+   "line": 59,
+   "end": 61,
+   "start": 53,
+   "kind": "def"
+  },
+  "Finset.erdos_ko_rado": {
+   "file": "Mathlib/Combinatorics/SetFamily/KruskalKatona.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.KruskalKatona",
+   "line": 346,
+   "end": 388,
+   "start": 342,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q718875",
+     "Erdős–Ko–Rado theorem"
+    ]
+   ]
+  },
+  "Finset.exists_shatters_of_dualFamily_shatters": {
+   "file": "Mathlib/Combinatorics/SetFamily/DualVC.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.DualVC",
+   "line": 114,
+   "end": 150,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "Finset.falling": {
+   "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.LYM",
+   "line": 127,
+   "end": 128,
+   "start": 126,
+   "kind": "def"
+  },
+  "Finset.geomSum_lt_geomSum_iff_toColex_lt_toColex": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 507,
+   "end": 509,
+   "start": 505,
+   "kind": "lemma"
+  },
+  "Finset.isLowerSet_shatterer": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shatter",
+   "line": 93,
+   "end": 94,
+   "start": 93,
+   "kind": "lemma"
+  },
+  "Finset.iterated_kk": {
+   "file": "Mathlib/Combinatorics/SetFamily/KruskalKatona.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.KruskalKatona",
+   "line": 286,
+   "end": 292,
+   "start": 284,
+   "kind": "theorem"
+  },
+  "Finset.kruskal_katona": {
+   "file": "Mathlib/Combinatorics/SetFamily/KruskalKatona.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.KruskalKatona",
+   "line": 269,
+   "end": 282,
+   "start": 264,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q3527102",
+     "Kruskal–Katona theorem"
+    ]
+   ]
+  },
+  "Finset.kruskal_katona_lovasz_form": {
+   "file": "Mathlib/Combinatorics/SetFamily/KruskalKatona.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.KruskalKatona",
+   "line": 300,
+   "end": 338,
+   "start": 294,
+   "kind": "theorem"
+  },
+  "Finset.le_card_diffs_mul_card_diffs": {
+   "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.FourFunctions",
+   "line": 387,
+   "end": 396,
+   "start": 386,
+   "kind": "lemma"
+  },
+  "Finset.le_card_falling_div_choose": {
+   "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.LYM",
+   "line": 175,
+   "end": 192,
+   "start": 174,
+   "kind": "theorem"
+  },
+  "Finset.le_card_infs_mul_card_sups": {
+   "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.FourFunctions",
+   "line": 338,
+   "end": 341,
+   "start": 336,
+   "kind": "lemma"
+  },
+  "Finset.le_truncatedSup": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 140,
+   "end": 145,
+   "start": 140,
+   "kind": "lemma"
+  },
+  "Finset.local_lubell_yamamoto_meshalkin_inequality_div": {
+   "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.LYM",
+   "line": 94,
+   "end": 111,
+   "start": 92,
+   "kind": "theorem"
+  },
+  "Finset.local_lubell_yamamoto_meshalkin_inequality_mul": {
+   "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.LYM",
+   "line": 67,
+   "end": 87,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "Finset.lubell_yamamoto_meshalkin_inequality_sum_card_div_choose": {
+   "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.LYM",
+   "line": 202,
+   "end": 212,
+   "start": 198,
+   "kind": "theorem"
+  },
+  "Finset.lubell_yamamoto_meshalkin_inequality_sum_inv_choose": {
+   "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.LYM",
+   "line": 220,
+   "end": 229,
+   "start": 217,
+   "kind": "theorem"
+  },
+  "Finset.mem_shadow_iterate_iff_exists_sdiff": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shadow",
+   "line": 131,
+   "end": 138,
+   "start": 128,
+   "kind": "lemma"
+  },
+  "Finset.mem_upShadow_iterate_iff_exists_sdiff": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shadow",
+   "line": 248,
+   "end": 254,
+   "start": 245,
+   "kind": "lemma"
+  },
+  "Finset.memberSubfamily": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.Down",
+   "line": 51,
+   "end": 52,
+   "start": 49,
+   "kind": "def"
+  },
+  "Finset.nonMemberSubfamily": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/Down.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.Down",
+   "line": 47,
+   "end": 47,
+   "start": 46,
+   "kind": "def"
+  },
+  "Finset.orderIsoColex": {
+   "file": "Mathlib/Combinatorics/Colex.lean",
+   "module": "Mathlib.Combinatorics.Colex",
+   "line": 542,
+   "end": 547,
+   "start": 541,
+   "kind": "def"
+  },
   "Finset.rado_selection": {
    "file": "Mathlib/Combinatorics/Compactness.lean",
    "module": "Mathlib.Combinatorics.Compactness",
@@ -9283,6 +9737,190 @@
    "end": 98,
    "start": 84,
    "kind": "theorem"
+  },
+  "Finset.shadow": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shadow",
+   "line": 61,
+   "end": 62,
+   "start": 58,
+   "kind": "def"
+  },
+  "Finset.shadow_compls": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shadow",
+   "line": 303,
+   "end": 307,
+   "start": 303,
+   "kind": "lemma"
+  },
+  "Finset.shadow_mono": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shadow",
+   "line": 89,
+   "end": 89,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "Finset.shatterer": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shatter",
+   "line": 79,
+   "end": 80,
+   "start": 78,
+   "kind": "def"
+  },
+  "Finset.shatterer_compress_subset_shatterer": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shatter",
+   "line": 179,
+   "end": 181,
+   "start": 179,
+   "kind": "lemma"
+  },
+  "Finset.shatterer_eq": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shatter",
+   "line": 96,
+   "end": 101,
+   "start": 96,
+   "kind": "lemma"
+  },
+  "Finset.shatterer_idem": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shatter",
+   "line": 103,
+   "end": 103,
+   "start": 103,
+   "kind": "lemma"
+  },
+  "Finset.shatterer_mono": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shatter",
+   "line": 87,
+   "end": 88,
+   "start": 87,
+   "kind": "lemma"
+  },
+  "Finset.shatters_empty": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shatter",
+   "line": 62,
+   "end": 63,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "Finset.shatters_univ": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shatter",
+   "line": 75,
+   "end": 76,
+   "start": 75,
+   "kind": "lemma"
+  },
+  "Finset.slice": {
+   "file": "Mathlib/Data/Finset/Slice.lean",
+   "module": "Mathlib.Data.Finset.Slice",
+   "line": 116,
+   "end": 116,
+   "start": 115,
+   "kind": "def"
+  },
+  "Finset.truncatedInf": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 200,
+   "end": 201,
+   "start": 199,
+   "kind": "def"
+  },
+  "Finset.truncatedInf_le": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 210,
+   "end": 215,
+   "start": 210,
+   "kind": "lemma"
+  },
+  "Finset.truncatedInf_of_isAntichain": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 232,
+   "end": 237,
+   "start": 232,
+   "kind": "lemma"
+  },
+  "Finset.truncatedSup": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 125,
+   "end": 126,
+   "start": 124,
+   "kind": "def"
+  },
+  "Finset.truncatedSup_of_isAntichain": {
+   "file": "Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.AhlswedeZhang",
+   "line": 155,
+   "end": 160,
+   "start": 155,
+   "kind": "lemma"
+  },
+  "Finset.upShadow": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shadow",
+   "line": 186,
+   "end": 187,
+   "start": 183,
+   "kind": "def"
+  },
+  "Finset.upShadow_compls": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shadow",
+   "line": 309,
+   "end": 313,
+   "start": 309,
+   "kind": "lemma"
+  },
+  "Finset.upShadow_monotone": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shadow",
+   "line": 198,
+   "end": 199,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "Finset.vcDim": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shatter",
+   "line": 186,
+   "end": 186,
+   "start": 185,
+   "kind": "def"
+  },
+  "Finset.vcDim_compress_le": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shatter",
+   "line": 193,
+   "end": 194,
+   "start": 192,
+   "kind": "lemma"
+  },
+  "Finset.vcDim_dualFamily_le": {
+   "file": "Mathlib/Combinatorics/SetFamily/DualVC.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.DualVC",
+   "line": 159,
+   "end": 171,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "Finset.vcDim_mono": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shatter.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shatter",
+   "line": 188,
+   "end": 188,
+   "start": 188,
+   "kind": "lemma"
   },
   "Finsets": {
    "file": "Mathlib/SetTheory/Lists.lean",
@@ -9306,6 +9944,86 @@
    "line": 176,
    "end": 189,
    "start": 166,
+   "kind": "theorem"
+  },
+  "Fintype.card_numbering": {
+   "file": "Mathlib/Combinatorics/KatonaCircle.lean",
+   "module": "Mathlib.Combinatorics.KatonaCircle",
+   "line": 34,
+   "end": 35,
+   "start": 34,
+   "kind": "lemma"
+  },
+  "Fintype.exists_card_fiber_le_of_card_le_mul": {
+   "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+   "module": "Mathlib.Combinatorics.Pigeonhole",
+   "line": 446,
+   "end": 448,
+   "start": 442,
+   "kind": "theorem"
+  },
+  "Fintype.exists_card_fiber_lt_of_card_lt_mul": {
+   "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+   "module": "Mathlib.Combinatorics.Pigeonhole",
+   "line": 411,
+   "end": 413,
+   "start": 403,
+   "kind": "theorem"
+  },
+  "Fintype.exists_le_card_fiber_of_mul_le_card": {
+   "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+   "module": "Mathlib.Combinatorics.Pigeonhole",
+   "line": 429,
+   "end": 431,
+   "start": 425,
+   "kind": "theorem"
+  },
+  "Fintype.exists_le_sum_fiber_of_nsmul_le_sum": {
+   "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+   "module": "Mathlib.Combinatorics.Pigeonhole",
+   "line": 350,
+   "end": 354,
+   "start": 346,
+   "kind": "theorem"
+  },
+  "Fintype.exists_lt_card_fiber_of_mul_lt_card": {
+   "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+   "module": "Mathlib.Combinatorics.Pigeonhole",
+   "line": 391,
+   "end": 393,
+   "start": 383,
+   "kind": "theorem"
+  },
+  "Fintype.exists_lt_sum_fiber_of_nsmul_lt_sum": {
+   "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+   "module": "Mathlib.Combinatorics.Pigeonhole",
+   "line": 341,
+   "end": 344,
+   "start": 338,
+   "kind": "theorem"
+  },
+  "Fintype.exists_ne_map_eq_of_card_lt": {
+   "file": "Mathlib/Data/Fintype/Pigeonhole.lean",
+   "module": "Mathlib.Data.Fintype.Pigeonhole",
+   "line": 47,
+   "end": 50,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "Fintype.exists_sum_fiber_le_of_sum_le_nsmul": {
+   "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+   "module": "Mathlib.Combinatorics.Pigeonhole",
+   "line": 367,
+   "end": 369,
+   "start": 363,
+   "kind": "theorem"
+  },
+  "Fintype.exists_sum_fiber_lt_of_sum_lt_nsmul": {
+   "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+   "module": "Mathlib.Combinatorics.Pigeonhole",
+   "line": 359,
+   "end": 361,
+   "start": 356,
    "kind": "theorem"
   },
   "Fintype.toBoundedOrder": {
@@ -15973,6 +16691,29 @@
    "start": 192,
    "kind": "theorem"
   },
+  "IsAntichain": {
+   "file": "Mathlib/Order/Antichain.lean",
+   "module": "Mathlib.Order.Antichain",
+   "line": 43,
+   "end": 44,
+   "start": 42,
+   "kind": "def"
+  },
+  "IsAntichain.sperner": {
+   "file": "Mathlib/Combinatorics/SetFamily/LYM.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.LYM",
+   "line": 235,
+   "end": 246,
+   "start": 233,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q2226786",
+     "Sperner's theorem"
+    ]
+   ]
+  },
   "IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap": {
    "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
    "module": "Mathlib.Analysis.Normed.Operator.BoundedLinearMaps",
@@ -18309,6 +19050,22 @@
    "start": 148,
    "kind": "theorem"
   },
+  "IsLowerSet.card_inter_le_finset": {
+   "file": "Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.HarrisKleitman",
+   "line": 108,
+   "end": 112,
+   "start": 107,
+   "kind": "theorem"
+  },
+  "IsLowerSet.le_card_inter_finset": {
+   "file": "Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.HarrisKleitman",
+   "line": 93,
+   "end": 94,
+   "start": 92,
+   "kind": "theorem"
+  },
   "IsMaxChain": {
    "file": "Mathlib/Order/Preorder/Chain.lean",
    "module": "Mathlib.Order.Preorder.Chain",
@@ -20217,6 +20974,30 @@
    "line": 749,
    "end": 753,
    "start": 746,
+   "kind": "theorem"
+  },
+  "IsUpperSet": {
+   "file": "Mathlib/Order/Defs/Unbundled.lean",
+   "module": "Mathlib.Order.Defs.Unbundled",
+   "line": 274,
+   "end": 275,
+   "start": 270,
+   "kind": "def"
+  },
+  "IsUpperSet.card_inter_le_finset": {
+   "file": "Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.HarrisKleitman",
+   "line": 98,
+   "end": 105,
+   "start": 97,
+   "kind": "theorem"
+  },
+  "IsUpperSet.le_card_inter_finset": {
+   "file": "Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.HarrisKleitman",
+   "line": 115,
+   "end": 124,
+   "start": 114,
    "kind": "theorem"
   },
   "IsWellOrder": {
@@ -26691,6 +27472,14 @@
    "start": 206,
    "kind": "theorem"
   },
+  "Nat.exists_lt_modEq_of_infinite": {
+   "file": "Mathlib/Combinatorics/Pigeonhole.lean",
+   "module": "Mathlib.Combinatorics.Pigeonhole",
+   "line": 458,
+   "end": 461,
+   "start": 456,
+   "kind": "theorem"
+  },
   "Nat.hyperfilter_le_atTop": {
    "file": "Mathlib/Order/Filter/Ultrafilter/Basic.lean",
    "module": "Mathlib.Order.Filter.Ultrafilter.Basic",
@@ -27033,6 +27822,54 @@
    "end": 1133,
    "start": 1129,
    "kind": "theorem"
+  },
+  "Numbering": {
+   "file": "Mathlib/Combinatorics/KatonaCircle.lean",
+   "module": "Mathlib.Combinatorics.KatonaCircle",
+   "line": 32,
+   "end": 32,
+   "start": 31,
+   "kind": "abbrev"
+  },
+  "Numbering.IsPrefix": {
+   "file": "Mathlib/Combinatorics/KatonaCircle.lean",
+   "module": "Mathlib.Combinatorics.KatonaCircle",
+   "line": 42,
+   "end": 42,
+   "start": 40,
+   "kind": "def"
+  },
+  "Numbering.IsPrefix.subset_of_card_le_card": {
+   "file": "Mathlib/Combinatorics/KatonaCircle.lean",
+   "module": "Mathlib.Combinatorics.KatonaCircle",
+   "line": 44,
+   "end": 45,
+   "start": 44,
+   "kind": "lemma"
+  },
+  "Numbering.card_prefixed": {
+   "file": "Mathlib/Combinatorics/KatonaCircle.lean",
+   "module": "Mathlib.Combinatorics.KatonaCircle",
+   "line": 111,
+   "end": 112,
+   "start": 111,
+   "kind": "lemma"
+  },
+  "Numbering.dens_prefixed": {
+   "file": "Mathlib/Combinatorics/KatonaCircle.lean",
+   "module": "Mathlib.Combinatorics.KatonaCircle",
+   "line": 115,
+   "end": 116,
+   "start": 114,
+   "kind": "lemma"
+  },
+  "Numbering.disjoint_prefixed_prefixed": {
+   "file": "Mathlib/Combinatorics/KatonaCircle.lean",
+   "module": "Mathlib.Combinatorics.KatonaCircle",
+   "line": 119,
+   "end": 125,
+   "start": 118,
+   "kind": "lemma"
   },
   "ONote": {
    "file": "Mathlib/SetTheory/Ordinal/Notation.lean",
@@ -36048,6 +36885,54 @@
    "start": 229,
    "kind": "theorem"
   },
+  "Set.Intersecting": {
+   "file": "Mathlib/Combinatorics/SetFamily/Intersecting.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Intersecting",
+   "line": 46,
+   "end": 47,
+   "start": 45,
+   "kind": "def"
+  },
+  "Set.Intersecting.card_le": {
+   "file": "Mathlib/Combinatorics/SetFamily/Intersecting.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Intersecting",
+   "line": 153,
+   "end": 156,
+   "start": 153,
+   "kind": "theorem"
+  },
+  "Set.Intersecting.compl_notMem": {
+   "file": "Mathlib/Combinatorics/SetFamily/Intersecting.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Intersecting",
+   "line": 140,
+   "end": 141,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "Set.Intersecting.exists_card_eq": {
+   "file": "Mathlib/Combinatorics/SetFamily/Intersecting.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Intersecting",
+   "line": 182,
+   "end": 194,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "Set.Intersecting.isUpperSet'": {
+   "file": "Mathlib/Combinatorics/SetFamily/Intersecting.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Intersecting",
+   "line": 114,
+   "end": 122,
+   "start": 113,
+   "kind": "theorem"
+  },
+  "Set.Intersecting.is_max_iff_card_eq": {
+   "file": "Mathlib/Combinatorics/SetFamily/Intersecting.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Intersecting",
+   "line": 161,
+   "end": 180,
+   "start": 160,
+   "kind": "theorem"
+  },
   "Set.PairwiseDisjoint.countable_of_isOpen": {
    "file": "Mathlib/Topology/Bases.lean",
    "module": "Mathlib.Topology.Bases",
@@ -36055,6 +36940,38 @@
    "end": 492,
    "start": 488,
    "kind": "theorem"
+  },
+  "Set.Sized": {
+   "file": "Mathlib/Data/Finset/Slice.lean",
+   "module": "Mathlib.Data.Finset.Slice",
+   "line": 46,
+   "end": 46,
+   "start": 45,
+   "kind": "def"
+  },
+  "Set.Sized.shadow_iterate": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shadow",
+   "line": 158,
+   "end": 162,
+   "start": 157,
+   "kind": "lemma"
+  },
+  "Set.Sized.upShadow": {
+   "file": "Mathlib/Combinatorics/SetFamily/Shadow.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Shadow",
+   "line": 267,
+   "end": 271,
+   "start": 266,
+   "kind": "lemma"
+  },
+  "Set.Sized.uvCompression": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.UV",
+   "line": 275,
+   "end": 280,
+   "start": 275,
+   "kind": "lemma"
   },
   "Set.Subsingleton.isDiscrete": {
    "file": "Mathlib/Topology/DiscreteSubset.lean",
@@ -41950,6 +42867,94 @@
    "start": 78,
    "kind": "class"
   },
+  "UV.IsCompressed": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.UV",
+   "line": 131,
+   "end": 132,
+   "start": 130,
+   "kind": "def"
+  },
+  "UV.card_compress": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.UV",
+   "line": 268,
+   "end": 273,
+   "start": 267,
+   "kind": "theorem"
+  },
+  "UV.card_compression": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.UV",
+   "line": 191,
+   "end": 194,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "UV.card_shadow_compression_le": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.UV",
+   "line": 395,
+   "end": 399,
+   "start": 392,
+   "kind": "theorem"
+  },
+  "UV.compress": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.UV",
+   "line": 82,
+   "end": 83,
+   "start": 79,
+   "kind": "def"
+  },
+  "UV.compress_idem": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.UV",
+   "line": 111,
+   "end": 116,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "UV.compress_injOn": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.UV",
+   "line": 135,
+   "end": 144,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "UV.compress_mem_compression_of_mem_compression": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.UV",
+   "line": 173,
+   "end": 179,
+   "start": 172,
+   "kind": "theorem"
+  },
+  "UV.compression": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.UV",
+   "line": 122,
+   "end": 123,
+   "start": 120,
+   "kind": "def"
+  },
+  "UV.compression_idem": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.UV",
+   "line": 183,
+   "end": 187,
+   "start": 181,
+   "kind": "theorem"
+  },
+  "UV.shadow_compression_subset_compression_shadow": {
+   "file": "Mathlib/Combinatorics/SetFamily/Compression/UV.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.Compression.UV",
+   "line": 289,
+   "end": 390,
+   "start": 286,
+   "kind": "theorem"
+  },
   "Ultrafilter": {
    "file": "Mathlib/Order/Filter/Ultrafilter/Defs.lean",
    "module": "Mathlib.Order.Filter.Ultrafilter.Defs",
@@ -47353,6 +48358,29 @@
    "start": 910,
    "kind": "theorem"
   },
+  "fkg": {
+   "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.FourFunctions",
+   "line": 370,
+   "end": 378,
+   "start": 369,
+   "kind": "lemma"
+  },
+  "four_functions_theorem": {
+   "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.FourFunctions",
+   "line": 303,
+   "end": 334,
+   "start": 302,
+   "kind": "lemma",
+   "lists": [
+    [
+     "1000",
+     "Q4695203",
+     "Four functions theorem"
+    ]
+   ]
+  },
   "frontier": {
    "file": "Mathlib/Topology/Defs/Basic.lean",
    "module": "Mathlib.Topology.Defs.Basic",
@@ -47658,6 +48686,14 @@
    "end": 82,
    "start": 80,
    "kind": "theorem"
+  },
+  "holley": {
+   "file": "Mathlib/Combinatorics/SetFamily/FourFunctions.lean",
+   "module": "Mathlib.Combinatorics.SetFamily.FourFunctions",
+   "line": 352,
+   "end": 367,
+   "start": 351,
+   "kind": "lemma"
   },
   "iSup": {
    "file": "Mathlib/Order/SetNotation.lean",

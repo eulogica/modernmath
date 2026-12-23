@@ -12,8 +12,8 @@ it determines its models of a given cardinality. This has a strong consequence: 
 cardinal is complete, that is, it decides every sentence ({prf:ref}`thm-vaught-test`). The
 simplest case is that of infinite sets without further structure
 ({prf:ref}`prop-empty-language-categorical` and {prf:ref}`prop-infinite-sets-complete` and
-{prf:ref}`ex-categorical-not-complete`). The main example of the entry is the theory of dense
-linear orders without endpoints. The entry introduces the language of orders and the theories of
+{prf:ref}`ex-categorical-not-complete`). The main example of the page is the theory of dense
+linear orders without endpoints. The page introduces the language of orders and the theories of
 preorders, partial orders and linear orders ({prf:ref}`def-order-language` and
 {prf:ref}`prop-models-of-order-theories` and {prf:ref}`prop-order-theories-universal`) and the
 theory $\mathrm{DLO}$ ({prf:ref}`def-dense-linear-order-theory` and
@@ -27,7 +27,7 @@ is $\aleph_0$-categorical and complete ({prf:ref}`thm-dlo-complete`), although i
 categorical in the cardinality of the continuum ({prf:ref}`ex-dlo-not-continuum-categorical`).
 {prf:ref}`rem-categoricity-history` is about the names of the two main methods.
 
-In this entry, $L$ is a first-order language and $|L|$ is the cardinality of its set of
+On this page, $L$ is a first-order language and $|L|$ is the cardinality of its set of
 symbols ({prf:ref}`def-first-order-language`). Structures may be empty;
 $T\models\varphi$ means that the sentence $\varphi$ holds in every nonempty model of
 the theory $T$ ({prf:ref}`def-semantic-consequence`), and $T$ is satisfiable if
@@ -400,7 +400,7 @@ $\kappa$ (p. 43 of {cite}`Hodges1993`). The theorem on countable dense orders is
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/ModelTheory/Order.lean`, `Mathlib/ModelTheory/Complexity.lean`
 and `Mathlib/ModelTheory/Satisfiability.lean`, all by Aaron Anderson, and, for the
 theorems on countable orders, in the file

@@ -4,7 +4,7 @@
 The closed unit ball of an infinite-dimensional normed space is not compact
 ({prf:ref}`thm-riesz-compact-ball`). Weak topologies are the remedy: they have fewer open sets
 and so more compact sets, and the unit ball of a dual space is compact for the weak\* topology.
-This section collects their basic properties; reflexivity and separability are taken up in
+This page collects their basic properties; reflexivity and separability are taken up in
 [](#sec-reflexivity) and [](#sec-separability). The weak-star derived sets, the transfinite
 iterates of the weak-star sequential closure, are the subject of[](#sec-wsd-derived-sets).
 
@@ -1399,5 +1399,5 @@ and Ruiz-Risueño {cite:p}`JimenezSevillaLajaraRuizRisueno2026`.
 García, Kalenda and Maestre, and is close to their Example 4.6. It answers one direction of a
 question in the first version of their paper (Question 6.4 of {cite}`GarciaKalendaMaestre2009`).
 The notion of a norming subspace is used as in the paper of Banakh, Dobrowolski and Plichko
-{cite:p}`BDP2000`. The general part of the section follows the books of Brezis
+{cite:p}`BDP2000`. The general part of the page follows the books of Brezis
 {cite:p}`Brezis2011` and Davidson {cite:p}`Davidson2025`.

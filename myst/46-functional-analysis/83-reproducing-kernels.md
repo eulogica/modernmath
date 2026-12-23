@@ -21,7 +21,7 @@ reproducing kernel Hilbert space is positive semidefinite
 {prf:ref}`thm-rkhs-kernel`); it determines the space
 ({prf:ref}`prop-rkhs-same-kernel`), and every positive semidefinite kernel is the
 reproducing kernel of a reproducing kernel Hilbert space, the theorem known as the
-Moore–Aronszajn theorem ({prf:ref}`thm-moore-aronszajn`). The entry ends with the
+Moore–Aronszajn theorem ({prf:ref}`thm-moore-aronszajn`). The page ends with the
 kernels of closed subspaces ({prf:ref}`prop-rkhs-closed-subspace`), the kernels of
 rank one and the bound they give for the norm of an element
 ({prf:ref}`def-rank-one-kernel` and {prf:ref}`prop-rank-one-kernel`), and the
@@ -698,12 +698,12 @@ map to the functions, which is the same up to an isometric isomorphism.
 
 % formalisation-note
 
-The statements of this entry, except {prf:ref}`ex-rkhs-ell2`, are formalised in
+The statements on this page, except {prf:ref}`ex-rkhs-ell2`, are formalised in
 Mathlib, in the files `Mathlib/Analysis/InnerProductSpace/Reproducing.lean` (by
 Hampus Nyberg and Yaël Dillies) and
 `Mathlib/Analysis/InnerProductSpace/Reproducing/Operations.lean` (by Tjeerd Jan
 Heeringa). Mathlib's inner product is linear in the second variable, so that its
-$\langle x,y\rangle$ is the $\langle y,x\rangle$ of this entry: its reproducing property
+$\langle x,y\rangle$ is the $\langle y,x\rangle$ of this page: its reproducing property
 $\langle k_xv,f\rangle=\langle v,f(x)\rangle$ is the identity
 $\langle f,k_xv\rangle=\langle f(x),v\rangle$ of {prf:ref}`prop-rkhs-reproducing`. A kernel
 is there a matrix indexed by $X$ with entries in $B(V)$, and its positive semidefiniteness

@@ -6,10 +6,10 @@ description: "Mathematical logic: model theory, computability, ordinals and card
 # Mathematical logic and foundations
 
 This area of [ModernMath](#sec-modernmath) is the area 03-XX of MSC2020, the
-Mathematics Subject Classification. Its entries are grouped by the sub-areas of
+Mathematics Subject Classification. Its pages are grouped by the sub-areas of
 MSC2020 that hold their primary codes. Each sub-area below links to its page in the
 [tree of ModernMath](https://modernmath.com/msc/03-XX/), with its subjects and the
-entries in it. Permanent tags assigned in this area begin with 9; items that already
+pages in it. Permanent tags assigned in this area begin with 9; items that already
 had a tag keep it.
 
 * [03Axx Philosophical aspects of logic and foundations](https://modernmath.com/msc/03Axx/):
@@ -38,7 +38,7 @@ had a tag keep it.
   ultrapower of the real numbers on which nonstandard analysis does calculus with
   infinitesimals.
 
-The entries on descriptive set theory rely on the areas
+The pages on descriptive set theory rely on the areas
 [Topological groups, Lie groups](#sec-about-topological-groups) and
 [General topology](#sec-about-general-topology), and other areas measure their own
 classification problems against [the benchmark equivalence relations](#sec-benchmarks).
@@ -107,4 +107,4 @@ The notation for the Borel classes is that of Kechris's book {cite:p}`Kechris199
 notation of [](#sec-actions) that of Becker and Kechris {cite:p}`BeckerKechris1996`.
 [](#sec-polish-subgroups) to [](#sec-operator-ranges) keep the conventions of the preprint of
 Lupini from which most of their results come {cite:p}`LupiniPolishSubgroupsArXiv2026`; the
-preprint has not been refereed. The Histories of the single entries give the details.
+preprint has not been refereed. The Histories of the single pages give the details.

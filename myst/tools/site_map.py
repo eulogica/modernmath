@@ -8,11 +8,12 @@ contain what it adds, so authors do not maintain it. Running it twice does
 nothing the second time.
 
   * Every statement whose label has a LaTeX twin gets that twin's number, as
-    `:enumerator: 5.2`, so that both versions number it alike and a reference
-    from another page reads "Proposition 3.2" rather than "Proposition 1".
+    `:enumerator: 18A05.1.2` (the second statement of Page 18A05.1), so that both
+    versions number it alike and a reference from another page reads "Proposition
+    18A05.1.2" rather than "Proposition 1".
     Proofs are left unnumbered, as in the LaTeX version.
   * Every proof gets a label, proof-<label of the statement it proves>, taken
-    from its LaTeX twin (the proofs of an entry come in the same order in both
+    from its LaTeX twin (the proofs of a page come in the same order in both
     versions).
   * After every statement comes a short block of links, from the \\uses lists of
     the LaTeX sources: what the statement and its proof use, what uses it, its tag
@@ -28,15 +29,15 @@ nothing the second time.
     by link, as everywhere in ModernMath.
   * The line "% areas-of-modernmath" in index.md becomes the list of the areas of
     MSC2020, the children of the root of the tree of ModernMath (msc/tools/pages.py).
-  * The table of contents in myst.yml lists each area's entries by pattern; the
+  * The table of contents in myst.yml lists each area's pages by pattern; the
     sidebar, the menu of the site, groups them by sub-area of MSC2020, as the strands
     of the area's part.tex do, and within a sub-area by subject, the full code of
-    MSC2020 that is the entry's primary code (msc/entries.tsv). A sub-area lists all
-    its subjects; one that holds no entry links to its page in the tree (menu()).
-  * Under the title of every entry comes a dropdown with its primary and secondary
-    MSC2020 codes, its place in the tree of ModernMath, and its dependency graph, with
+    MSC2020 that is the page's primary code (msc/entries.tsv). A sub-area lists all
+    its subjects; one that holds no page links to its place in the tree (menu()).
+  * Under the title of every page comes a dropdown with its label, its primary and
+    secondary MSC2020 codes, its place in the tree of ModernMath, and its dependency graph, with
     links to its place in the dependency graph of its area and in the atlas; the
-    introduction of an area that holds entries has the same, for the area
+    introduction of an area that holds pages has the same, for the area
     (msc/tools/pages.py). The theme shows the path from the root to its subject above
     the title, as the menu has it.
   * The line "% map-of-the-encyclopaedia" in index.md becomes the map, drawn by
@@ -57,7 +58,7 @@ nothing the second time.
     (journals_as_written()).
 
 It fails (and the build with it) if a MyST statement has no LaTeX twin or the
-proofs of an entry do not follow the LaTeX order.
+proofs of a page do not follow the LaTeX order.
 
 Usage: python3 tools/site_map.py        (from the myst/ folder or anywhere)
 """
@@ -93,10 +94,10 @@ AREAS = "% areas-of-modernmath"
 # artwork (images/modernmath/art; see AGENTS.md): title, address, image, one line.
 EXPLORE = [
     ("Search", f"{SITE}/search/", "explore-search.jpg",
-     "Statements by title, tag, number or the words of their text; entries, areas "
+     "Statements by title, tag, number or the words of their text; pages, areas "
      "and classes of MSC2020."),
     ("Dependency graphs", f"{SITE}/depgraph/", "explore-dependency-graphs.jpg",
-     "For each area: its entries, one entry, or one statement with what it rests on "
+     "For each area: its pages, one page, or one statement with what it rests on "
      "and what rests on it."),
     ("Proof trees", f"{SITE}/proof-tree/", "explore-proof-trees.jpg",
      "The dependency graph of the whole encyclopaedia, with the main results at the top."),
@@ -141,6 +142,7 @@ class Context:
     def __init__(self, src):
         self.st = {s["label"]: s for s in src["statements"]}
         self.numbers = {l: s["num"] for l, s in self.st.items()}
+        self.order = {l: i for i, l in enumerate(self.st)}  # their places in the document
         self.aliases = src["aliases"]
         self.numbers.update({a: self.numbers[l] for a, l in self.aliases.items()})
         self.deps = src["deps"]
@@ -181,7 +183,7 @@ class Context:
 
     def listing(self, labels, label):
         keys = sorted((l for l in labels if l in self.st and l != label),
-                      key=lambda l: tuple(int(x) for x in self.st[l]["num"].split(".")))
+                      key=self.order.get)
         shown = ", ".join(self.ref(l) for l in keys[:LONGEST])
         if len(keys) > LONGEST and label in self.tags:
             shown += f", [and {len(keys) - LONGEST} more]({SITE}/latex/tag/{self.tags[label]}.html)"
@@ -707,14 +709,14 @@ def main():
             if text is not None:
                 path.write_text(text, encoding="utf-8", newline="\n")
                 placed[-1] += 1
-    print(f"Put the MSC2020 codes and the dependency graph under the titles of {placed[0]} entries "
+    print(f"Put the MSC2020 codes and the dependency graph under the titles of {placed[0]} pages "
           f"and {placed[1]} areas")
 
     titles = plain_titles([index] + intros + entries)
     if titles:
         print("Wrote the maths in Unicode in the titles:", "; ".join(titles))
     if grouped_toc(tree):
-        print("Grouped the entries of each area by sub-area and subject in the table of contents")
+        print("Grouped the pages of each area by sub-area and subject in the table of contents")
     if plain_bibliography():
         print(f"The build reads the bibliography with its maths in Unicode, from {PLAIN_BIBLIOGRAPHY}/")
 

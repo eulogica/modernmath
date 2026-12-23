@@ -5791,7 +5791,7 @@ in the affirmative for $n=2$, by {prf:ref}`thm-lupini-cuntz` and {prf:ref}`thm-c
 and a second preprint, of 15 September 2026, settles them {cite:p}`LupiniStable2026`; there
 {prf:ref}`thm-st-norm-dichotomy` extends Theorem 9.1 of {cite}`LupiniCuntz2026`. A third
 preprint of the same date treats unital Kirchberg algebras and AF algebras
-{cite:p}`LupiniUnital2026`. The section follows these three preprints from [](#sec-cu-prelim)
+{cite:p}`LupiniUnital2026`. The page follows these three preprints from [](#sec-cu-prelim)
 on. In {prf:ref}`thm-lupini-stable`, part (3) is proved in the first of them, except for the
 criterion of amenability, which is in the second. None of the preprints of Lupini has been
 refereed.

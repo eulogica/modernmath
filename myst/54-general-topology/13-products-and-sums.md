@@ -281,7 +281,7 @@ Engelking (Sections 2.2 and 2.3 of {cite}`Engelking1989`).
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib. In the folder
+The statements on this page are formalised in Mathlib. In the folder
 `Mathlib/Topology` they are in the files `Constructions.lean` and
 `Constructions/SumProd.lean` (by Johannes Hölzl, Mario Carneiro and Patrick
 Massot), `Bases.lean` (by Johannes Hölzl and Mario Carneiro),
@@ -289,8 +289,8 @@ Massot), `Bases.lean` (by Johannes Hölzl and Mario Carneiro),
 `Homeomorph/Lemmas.lean` (by Johannes Hölzl, Patrick Massot, Sébastien Gouëzel,
 Zhouhang Zhou and Reid Barton).
 Mathlib treats the product of a family, a type of dependent functions, and the product
-$X\times Y$ of two spaces, a type of pairs, separately, and most statements of this
-entry have a version for each; the same holds for the sum of a family, a type
+$X\times Y$ of two spaces, a type of pairs, separately, and most statements on this
+page have a version for each; the same holds for the sum of a family, a type
 `Sigma`, and the sum $X\sqcup Y$ of two spaces. The product and the sum
 topologies are the infimum of the induced topologies and the supremum of the
 coinduced topologies in Mathlib's order, in which a finer topology is smaller.

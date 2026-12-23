@@ -3,7 +3,7 @@
 
 Turbulence is not only sufficient for an orbit equivalence relation to resist classification by
 countable structures: for the GE groups, and in a broader sense for all Polish groups, it is the
-only obstruction. This entry collects characterisations of generic turbulence, the
+only obstruction. This page collects characterisations of generic turbulence, the
 classifiability of the actions of products of locally compact groups, the turbulence of the
 conjugation action of the unitary group, and the results showing that there is no small basis of
 turbulent orbit equivalence relations.
@@ -107,7 +107,7 @@ $\omega_1$, or $E_0\sqsubseteq_cE^X_G$.
 
 % history
 
-The results of this section belong to the theory of turbulence that Hjorth developed in the
+The results of this page belong to the theory of turbulence that Hjorth developed in the
 second half of the 1990s and published in the book of 2000 {cite:p}`Hjorth2000`. Condition (1)
 of {prf:ref}`thm-generic-turbulence-equivalences` is Hjorth's definition of a generically
 turbulent action (Definition 3.20 of {cite}`Hjorth2000`), and the GE groups of

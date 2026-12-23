@@ -72,7 +72,7 @@ footer{padding:0 max(4vw,16px) 28px;font-size:13px;color:var(--mute)}
 <div class="intro">
   <div>
     <h1>The tree of ModernMath</h1>
-    <p>The root of the tree is the <a href="/">home page of ModernMath</a>. Its children, of rank 1, are the areas of MSC2020; theirs, of rank 2, the sub-areas; theirs, of rank 3, the subjects; and theirs, of rank 4, the entries of ModernMath, each under the subject of its primary MSC2020 code. The <b>cross-reference graph</b> is the tree with the cross-references of MSC2020, and the entries' other codes, added as edges. Every class has its own page, with all its children.</p>
+    <p>The root of the tree is the <a href="/">home page of ModernMath</a>. Its children, of rank 1, are the areas of MSC2020; theirs, of rank 2, the sub-areas; theirs, of rank 3, the subjects; and theirs, of rank 4, the pages of ModernMath, each under the subject of its primary MSC2020 code. The <b>cross-reference graph</b> is the tree with the cross-references of MSC2020, and the pages' other codes, added as edges. Every class has an address of its own, with all its children.</p>
   </div>
   <div class="figs" id="figs" aria-label="Size of the tree"></div>
 </div>
@@ -87,18 +87,18 @@ footer{padding:0 max(4vw,16px) 28px;font-size:13px;color:var(--mute)}
         <button id="mTree" aria-pressed="false">Tree</button>
         <button id="mXref" aria-pressed="true">Cross-reference graph</button>
       </div>
-      <div class="key" id="key"><span><i style="background:var(--also)"></i>see also</span><span><i style="background:var(--mainly)"></i>see mainly</span><span><i style="background:var(--for)"></i>for … see</span><span><i style="background:var(--sec)"></i>secondary code of an entry</span></div>
+      <div class="key" id="key"><span><i style="background:var(--also)"></i>see also</span><span><i style="background:var(--mainly)"></i>see mainly</span><span><i style="background:var(--for)"></i>for … see</span><span><i style="background:var(--sec)"></i>secondary code of a page</span></div>
     </div>
-    <div class="fig" id="fig"><canvas id="cv" aria-label="The tree of ModernMath as a wheel: the root in the centre, then areas, sub-areas, subjects and entries; cross-references drawn through the middle"></canvas><div id="tip"></div><div id="load">Loading the tree…</div></div>
+    <div class="fig" id="fig"><canvas id="cv" aria-label="The tree of ModernMath as a wheel: the root in the centre, then areas, sub-areas, subjects and pages; cross-references drawn through the middle"></canvas><div id="tip"></div><div id="load">Loading the tree…</div></div>
   </section>
   <aside aria-label="Selected node">
-    <label class="s" for="q">Search ModernMath: classes, entries, statements</label>
+    <label class="s" for="q">Search ModernMath: classes, pages, statements</label>
     <input id="q" type="search" placeholder="46B20, Banach, universal minimal flow… (/)" autocomplete="off">
     <ul id="hits"></ul>
     <div id="card"></div>
   </aside>
 </main>
-<footer>"ModernMath" shows the classes under which ModernMath's entries are placed or which they name as secondary codes, with the entries as the outer ring; "All of MSC2020" shows every class, with a mark on each subject that has entries. Click a ring to select a node and to zoom into an area or sub-area; click the centre to go up. <!-- licence --></footer>
+<footer>"ModernMath" shows the classes under which ModernMath's pages are placed or which they name as secondary codes, with the pages as the outer ring; "All of MSC2020" shows every class, with a mark on each subject that has pages. Click a ring to select a node and to zoom into an area or sub-area; click the centre to go up. <!-- licence --></footer>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.8.5/dist/d3.min.js"></script>
 <script src="/search/search.js"></script>
 <script>
@@ -109,8 +109,8 @@ const untex = s => String(s).replace(/\\mathbb\{(\w)\}/g,(m,x)=>BB[x]||x).replac
   .replace(/\\infty/g,'∞').replace(/\\(?:le|leq)\b/g,'≤').replace(/\\(?:ge|geq)\b/g,'≥').replace(/\\ne\b/g,'≠').replace(/\\subset/g,'⊂').replace(/\\dots/g,'…').replace(/\\partial/g,'∂')
   .replace(/\\(Gamma|Omega|chi|zeta|sigma|delta|pi|phi|gamma|varepsilon)\b/g,(m,g)=>({Gamma:'Γ',Omega:'Ω',chi:'χ',zeta:'ζ',sigma:'σ',delta:'δ',pi:'π',phi:'φ',gamma:'γ',varepsilon:'ε'}[g]))
   .replace(/\\\(|\\\)|\$/g,'').replace(/\\\{|\\\}/g,m=>m[1]).replace(/\^\{([^}]*)\}/g,'^$1').replace(/_\{([^}]*)\}/g,'_$1').replace(/[{}]/g,'');
-const KIND = ['Root','Area','Sub-area','Subject','Entry'];
-const KIDS = ['areas','sub-areas','subjects','entries'];
+const KIND = ['Root','Area','Sub-area','Subject','Page'];
+const KIDS = ['areas','sub-areas','subjects','pages'];
 const $ = id => document.getElementById(id);
 const cv = $('cv'), fig = $('fig'), tip = $('tip'), card = $('card'), hits = $('hits'), q = $('q');
 const probe = document.createElement('span'); probe.style.display = 'none'; document.body.appendChild(probe);
@@ -129,7 +129,7 @@ async function load(){
   D = JSON.parse(new TextDecoder().decode(buf));
   for(const [id, t] of D.nodes) title.set(id, t);
   for(const [id, t] of D.forms){ title.set(id, t); forms.set(id, t); }
-  for(const [stem, t, url, part, primary, secondary] of D.entries){ entries.set(stem, {stem, title: t, url, part, primary, secondary}); title.set(stem, t); }
+  for(const [stem, t, url, part, primary, secondary, label] of D.entries){ entries.set(stem, {stem, title: t, url, part, primary, secondary, label}); title.set(stem, t); }
   edges = D.edges.map(([s,t,ty,scope,qual]) => ({s, t, ty, scope, qual}));
   $('load').remove();
   const h = fromHash();
@@ -156,7 +156,7 @@ function build(){
   focus = root;
   const nArea = root.children.length, nSub = root.descendants().filter(n => n.depth === 2).length, nSubj = root.descendants().filter(n => n.depth === 3).length;
   const nX = edges.filter(e => scope === 'all' ? e.ty < 3 : (node(e.s) && node(e.t))).length;
-  $('figs').innerHTML = [[nArea,'areas, rank 1'],[nSub,'sub-areas, rank 2'],[nSubj,'subjects, rank 3'],[entries.size,'entries, rank 4'],[nX,'cross-references']]
+  $('figs').innerHTML = [[nArea,'areas, rank 1'],[nSub,'sub-areas, rank 2'],[nSubj,'subjects, rank 3'],[entries.size,'pages, rank 4'],[nX,'cross-references']]
     .map(([n, l]) => `<span><b>${n.toLocaleString('en')}</b>${l}</span>`).join('');
 }
 function setScope(s, redraw = true){
@@ -226,7 +226,7 @@ function hit(ev){
   let n = focus; while(n.depth < depth && n.children){ n = n.children.find(c => c.x0 <= a0 && a0 < c.x1); if(!n) return null; }
   return {n};
 }
-const nameOf = id => id === 'ModernMath' ? 'ModernMath' : entries.has(id) ? entries.get(id).title : `${id} ${untex(title.get(id) || '')}`;
+const nameOf = id => id === 'ModernMath' ? 'ModernMath' : entries.has(id) ? `${entries.get(id).label} ${entries.get(id).title}` : `${id} ${untex(title.get(id) || '')}`;
 cv.addEventListener('mousemove', ev => { if(!root) return; const h = hit(ev), n = h && h.n;
   if(!n){ tip.style.display = 'none'; return; }
   const fr = fig.getBoundingClientRect(); tip.textContent = nameOf(n.id); tip.style.display = 'block';
@@ -247,7 +247,7 @@ function select(id, push = true){
 }
 function link(id, extra = ''){
   const e = entries.get(id);
-  return `<a href="#${e ? 'entry' : 'class'}=${esc(id)}" data-id="${esc(id)}"><span class="code${e ? ' ent' : ''}">${e ? 'Entry' : esc(id)}</span><span>${esc(e ? e.title : untex(title.get(id) || ''))}${extra}</span></a>`;
+  return `<a href="#${e ? 'entry' : 'class'}=${esc(id)}" data-id="${esc(id)}"><span class="code${e ? ' ent' : ''}">${esc(e ? e.label : id)}</span><span>${esc(e ? e.title : untex(title.get(id) || ''))}${extra}</span></a>`;
 }
 const TYPES = ['see also','see mainly','for … see','secondary code'];
 const why = e => `<span class="why"><span class="t${e.ty}">${TYPES[e.ty]}</span>${e.scope ? ' for ' + esc(untex(e.scope)) : ''}${e.qual && e.qual !== 'also' ? ' (' + esc(e.qual) + ')' : ''}</span>`;
@@ -258,8 +258,8 @@ function renderCard(id){
   const crumbs = anc.filter(a => a.id !== id).map(a => `<a href="#class=${esc(a.id)}" data-id="${esc(a.id)}">${esc(a.id)}</a>`).join('');
   let head, kind, open, body = '';
   if(e){
-    head = esc(e.title); kind = `Entry, rank 4, in ${esc(e.part)}`;
-    open = `<a href="${esc(e.url)}">Open the entry →</a>`;
+    head = esc(e.title); kind = `Page ${esc(e.label)}, rank 4, in ${esc(e.part)}`;
+    open = `<a href="${esc(e.url)}">Open the page →</a>`;
     body += `<h3>Primary code</h3><ul class="list"><li>${link(e.primary)}</li></ul>`;
     body += `<h3>Secondary codes (${e.secondary.length})</h3>` + (e.secondary.length ? `<ul class="list">${e.secondary.map(c => `<li>${link(c)}</li>`).join('')}</ul>` : '<p class="kind">None.</p>');
   } else {
@@ -269,9 +269,9 @@ function renderCard(id){
     open = isRoot ? '<a href="/">Go to the home page of ModernMath →</a>' : `<a href="/msc/${encodeURIComponent(id)}/">Open the page of ${esc(id)} →</a>`;
     const note = D.notes[id]; if(note) body += `<p class="note">${esc(untex(note))}</p>`;
     if(t && t.children) body += `<h3>${KIDS[depth][0].toUpperCase() + KIDS[depth].slice(1)}</h3><ul class="list kids">${t.children.map(c => `<li>${link(c.id)}</li>`).join('')}</ul>`;
-    else if(depth === 3) body += '<h3>Entries</h3><p class="kind">No entry of ModernMath is placed under this subject.</p>';
+    else if(depth === 3) body += '<h3>Pages</h3><p class="kind">No page of ModernMath is placed under this subject.</p>';
     const sec = edges.filter(x => x.ty === 3 && x.t === id);
-    if(sec.length) body += `<h3>Entries with ${esc(id)} as a secondary code (${sec.length})</h3><ul class="list">${sec.map(x => `<li>${link(x.s)}</li>`).join('')}</ul>`;
+    if(sec.length) body += `<h3>Pages with ${esc(id)} as a secondary code (${sec.length})</h3><ul class="list">${sec.map(x => `<li>${link(x.s)}</li>`).join('')}</ul>`;
     const out = edges.filter(x => x.ty < 3 && x.s === id), inc = edges.filter(x => x.ty < 3 && x.t === id);
     if(!isRoot) body += `<h3>Points to (${out.length})</h3>` + (out.length ? `<ul class="list">${out.map(x => `<li>${link(x.t, why(x))}</li>`).join('')}</ul>` : '<p class="kind">No cross-reference from this class.</p>');
     if(!isRoot) body += `<h3>Pointed to by (${inc.length})</h3>` + (inc.length ? `<ul class="list">${inc.map(x => `<li>${link(x.s, why(x))}</li>`).join('')}</ul>` : '<p class="kind">No class points here.</p>');
@@ -281,7 +281,7 @@ function renderCard(id){
 document.addEventListener('click', ev => { const a = ev.target.closest('a[data-id]'); if(!a) return; ev.preventDefault(); const id = a.dataset.id;
   const n = byId.get(id); focus = n ? focusFor(n) : focus; if(n && n.children && n.depth <= 2) focus = n;
   select(id); hits.innerHTML = ''; });
-// The search of ModernMath (/search/search.js): a class, an area or an entry opens here; a
+// The search of ModernMath (/search/search.js): a class, an area or a page opens here; a
 // statement opens on its page.
 if(window.MMSearch) MMSearch.attach(q, { onPick: r => {
   const id = r.type === 'c' || r.type === 'e' ? r.id : r.type === 'a' ? r.msc : null; if(!D || !id || !title.has(id)) return false;
@@ -289,7 +289,7 @@ if(window.MMSearch) MMSearch.attach(q, { onPick: r => {
   q.value = ''; select(id); return true; } });
 else q.addEventListener('input', () => { if(!D) return; const s = q.value.trim().toLowerCase(); if(s.length < 2){ hits.innerHTML = ''; return; }
   const words = s.split(/\s+/), found = [];
-  for(const e of entries.values()){ const hay = e.title.toLowerCase() + ' ' + e.part.toLowerCase(); if(words.every(w => hay.includes(w))) found.push(e.stem); if(found.length > 15) break; }
+  for(const e of entries.values()){ const hay = e.label.toLowerCase() + ' ' + e.title.toLowerCase() + ' ' + e.part.toLowerCase(); if(words.every(w => hay.includes(w))) found.push(e.stem); if(found.length > 15) break; }
   for(const [id, t] of D.nodes){ const hay = (id + ' ' + untex(t)).toLowerCase(); if(words.every(w => hay.includes(w))) found.push(id); if(found.length > 40) break; }
   hits.innerHTML = found.length ? found.map(id => `<li>${link(id)}</li>`).join('') : '<li class="kind" style="padding:6px 2px">Nothing matches.</li>'; });
 $('sMM').addEventListener('click', () => setScope('mm'));

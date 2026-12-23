@@ -715,6 +715,14 @@
    "start": 73,
    "kind": "def"
   },
+  "WeakDual.isCompact_polar_of_mem_nhds": {
+   "file": "TauCeti/Analysis/LocallyConvex/WeakDual/BanachAlaoglu.lean",
+   "module": "TauCeti.Analysis.LocallyConvex.WeakDual.BanachAlaoglu",
+   "line": 73,
+   "end": 93,
+   "start": 70,
+   "kind": "theorem"
+  },
   "WithSeminorms.hasBasis_frechetSeminorm_lt": {
    "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",
    "module": "TauCeti.Analysis.LocallyConvex.SeminormMetric",

@@ -9,10 +9,10 @@ theorem on convex sets.
 
 The conventions are those of [](#sec-locally-convex-spaces): topological vector
 spaces need not be Hausdorff, and the scalar field $\mathbb{F}$ is $\mathbb{R}$ or
-$\mathbb{C}$. For normed spaces, the weak topologies and several results of this entry are
+$\mathbb{C}$. For normed spaces, the weak topologies and several results of this page are
 treated in [](#sec-hahn-banach) and [](#sec-weak-topologies).
 
-This entry contains the dual of a topological vector space
+This page contains the dual of a topological vector space
 ({prf:ref}`def-topological-dual`); the Hahn–Banach extension theorem for locally
 convex spaces ({prf:ref}`thm-locally-convex-hahn-banach`) and the separation of points
 in Hausdorff ones ({prf:ref}`cor-separating-dual`); the separation of convex sets
@@ -383,7 +383,7 @@ the weakly closed convex hull of $A\cup\{0\}$ (Chapter IV, §1, Theorem 1.5 of
 
 % formalisation-note
 
-The formalisation links in this entry point to Mathlib, including the files
+The formalisation links on this page point to Mathlib, including the files
 `HahnBanach.lean` (by Yongxi Lin), `Separation.lean` (by Bhavik Mehta and
 Yaël Dillies), `Polar.lean` (by Moritz Doll and Kalle Kytölä),
 `WeakDual.lean` (by Moritz Doll) and `WeakSpace.lean` (by Jireh Loreaux) of the
@@ -395,4 +395,6 @@ the directory `TauCeti/Analysis/LocallyConvex` of Tau Ceti. Mathlib writes $E^*$
 topologies as the types `WeakBilin`, `WeakSpace` and `WeakDual`. Its
 separation theorems are stated for convex sets in the real sense, with real parts of
 functionals, and their complex forms ask $E$ to be locally convex as a real space, which is the
-same condition. Mathlib proves the Banach–Alaoglu theorem only for normed spaces.
+same condition. Mathlib proves the Banach–Alaoglu theorem only for seminormed spaces; for
+topological vector spaces it is in the file `BanachAlaoglu.lean` of the directory
+`TauCeti/Analysis/LocallyConvex/WeakDual` of Tau Ceti.

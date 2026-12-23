@@ -8,7 +8,7 @@ nodes of ranks 1, 2 and 3 are the classes of MSC2020:
   * rank 2, a *sub-area*: a three-character class such as ``46Bxx``;
   * rank 3, a *subject*: a five-character class such as ``46B20``.
 
-The nodes of rank 4 are the entries of ModernMath, each under the subject of its
+The nodes of rank 4 are the pages of ModernMath ("entries" in the code), each under the subject of its
 primary MSC2020 code, as msc/entries.tsv gives it; their other codes are edges of
 the cross-reference graph (type "secondary code").
 
@@ -219,6 +219,7 @@ def read_entries(classes):
     import layout
     import site_map
     stems = [s for s in layout.stems() if not layout.is_intro(s)]
+    label = layout.page_labels() if all(s in layout.primary_codes() for s in stems) else {}
     with ENTRIES.open(encoding="utf-8", newline="") as f:
         lines = [line for line in f if not line.startswith("#")]
     rows = list(csv.DictReader(lines, delimiter="\t"))
@@ -233,7 +234,7 @@ def read_entries(classes):
             problems.append(f"{stem} has two lines")
         seen.add(stem)
         if stem not in stems:
-            problems.append(f"{stem} is not an entry of ModernMath (latex/modernmath.tex)")
+            problems.append(f"{stem} is not a page of ModernMath (latex/modernmath.tex)")
             continue
         for code in [primary] + secondary:
             if not SUBJECT.fullmatch(code) or code not in classes:
@@ -242,12 +243,12 @@ def read_entries(classes):
             problems.append(f"{stem}: {primary} is both primary and secondary")
         text = (LATEX_TOOLS.parents[1] / "latex" / "entries" / f"{stem}.tex").read_text(encoding="utf-8")
         m = re.search(r"\\section\{(.*?)\}\\label", text)
-        out.append({"stem": stem, "title": site_map.plain(m.group(1)) if m else stem,
+        out.append({"stem": stem, "label": label.get(stem, ""), "title": site_map.plain(m.group(1)) if m else stem,
                     "url": f"/{site_map.myst_slug(stem)}", "part": layout.PART_TITLE[layout.part_of(stem)],
                     "primary": primary, "secondary": secondary, "note": (row.get("note") or "").strip()})
     missing = [s for s in stems if s not in seen]
     if missing:
-        problems.append("entries with no line, add them with their MSC2020 codes: " + ", ".join(missing))
+        problems.append("pages with no line, add them with their MSC2020 codes: " + ", ".join(missing))
     problems += placement(layout, classes, {e["stem"]: e["primary"] for e in out})
     if problems:
         raise SystemExit(f"{ENTRIES.name}:\n  " + "\n  ".join(problems))
@@ -422,7 +423,7 @@ def summary(nodes, forms, tree, crossref, missing):
     by_rank = {r: sum(1 for n in nodes if n["rank"] == r) for r in range(5)}
     by_type = {t: sum(1 for e in crossref if e["type"] == t) for t in TYPES + (SECONDARY,)}
     lines = [f"tree: 1 root, {by_rank[1]} areas, {by_rank[2]} sub-areas, {by_rank[3]} subjects, "
-             f"{by_rank[4]} entries ({len(tree)} edges); {len(forms)} forms outside the tree",
+             f"{by_rank[4]} pages ({len(tree)} edges); {len(forms)} forms outside the tree",
              "cross-references: " + ", ".join(f"{n} {t}" for t, n in by_type.items())
              + f" ({len(crossref)} edges)"]
     if missing:

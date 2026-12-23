@@ -5,7 +5,7 @@ Every contraction of a Banach space $X$ into a Banach lattice extends to a latti
 on the free Banach lattice over $X$. One can require the Banach lattices that receive the
 contractions to satisfy further inequalities, for example $p$-convexity with constant $1$, and
 one can prescribe an order on $X$ and consider only positive contractions. Both changes can make
-the norm of the free lattice smaller, and they never make it larger. In this entry an inequality
+the norm of the free lattice smaller, and they never make it larger. On this page an inequality
 may be required only for the tuples that satisfy an arbitrary set of homogeneous conditions, and
 $X$ is a pre-ordered Banach space.
 
@@ -1840,7 +1840,7 @@ constructions of both {cite:p}`Troitsky2019`. In 2022 Jardón-Sánchez, Laustsen
 and Troitsky showed that free lattices exist for classes given by further inequalities (Theorem
 3.3 of {cite}`JardonSanchezEtAl2022`) and found the norm for $p>1$ (Theorems 5.3 and 6.1 of
 {cite}`JardonSanchezEtAl2022`); for the definition by a supremum over a class of Banach lattices
-see Section 2.2 of {cite}`GarciaSanchezEtAl2025`. The setting of this entry is that of de Jeu
+see Section 2.2 of {cite}`GarciaSanchezEtAl2025`. The setting of this page is that of de Jeu
 and Jiang (Section 3.2 and Definition 5.1 of {cite}`DeJeuJiang2026`), who allow inequalities for
 some tuples only, several consequences of one condition, and pre-ordered Banach spaces, in which
 the wedge can be replaced by its closure (Remark 5.2 of {cite}`DeJeuJiang2026`). They proved

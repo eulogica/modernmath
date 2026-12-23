@@ -13,7 +13,7 @@ number. Every hyperreal number that is not infinite is infinitely close to exact
 real number, its standard part, and the standard part of the class of a convergent
 sequence is its limit.
 
-This entry first treats an arbitrary ordered field. It defines its infinitesimal, finite
+This page first treats an arbitrary ordered field. It defines its infinitesimal, finite
 and infinite elements ({prf:ref}`def-infinitesimal`), gives their arithmetic and
 shows that the finite elements form a valuation ring whose maximal ideal is the set of
 infinitesimals ({prf:ref}`prop-finite-elements`), and characterises the
@@ -511,7 +511,7 @@ principle (Theorem 2.37 and the remark after it of {cite}`DiNassoGoldbringLupini
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/Algebra/Order/Archimedean/Class.lean` (by Weiyi Wang),
 `Mathlib/Algebra/Order/Ring/Archimedean.lean` (by Weiyi Wang and Violeta
 Hernández Palacios), `Mathlib/Algebra/Order/Ring/StandardPart.lean` (by Violeta

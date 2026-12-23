@@ -41,7 +41,7 @@ Usage:
   python3 latex/tools/atlas.py --check
       computes the data and prints a summary, without writing anything.
 
-The page keeps its view in the address: #s=<label>, #entry=<source file of an entry>,
+The page keeps its view in the address: #s=<label>, #entry=<source file of a page>,
 #area=<area, as in the addresses of the MyST site> or #msc=<class of MSC2020>.
 """
 import json
@@ -303,7 +303,7 @@ def build(src, flags, links, certs=None, ledger=None, codes=None, titles=None, t
         flagged = [flags.get(l) for l in members[f]]
         entry_index[f] = i
         entry_out.append(dict(
-            stem=f, n=e["n"], t=site_map.untex(e["title"]), a=ai, s=si, x=n["x"], y=n["y"],
+            stem=f, n=e["page"], t=site_map.untex(e["title"]), a=ai, s=si, x=n["x"], y=n["y"],
             d=round(edist[f], 2), w=ework[f], z=round(n["size"], 1),
             m=[primary] + list(secondary),
             c=[flagged.count("certified"), flagged.count("published"), flagged.count("preprint"),
@@ -422,21 +422,21 @@ atlas.json is the data that /atlas/ draws, rebuilt with the sites on every chang
 latex/tools/atlas.py (its docstring says how every number is computed). Commit {commit}.
 
   areas      the areas of ModernMath: slug, title, code, the angles of their sector
-             (a0, a1, degrees clockwise from the top) and the median distance d of their entries
-  msc        the titles of the classes of MSC2020 that the entries name, and of those above them
-  subs       the sub-areas of MSC2020 that hold entries, with their sectors
-  entries    stem (source file), n (section number), t (title), a and s (area and sub-area,
-             as indices), x, y (place on the map), d (distance, 0 to 10), w (remaining work),
+             (a0, a1, degrees clockwise from the top) and the median distance d of their pages
+  msc        the titles of the classes of MSC2020 that the pages name, and of those above them
+  subs       the sub-areas of MSC2020 that hold pages, with their sectors
+  entries    the pages: stem (source file), n (label, as 18A05.1), t (title), a and s (area and
+             sub-area, as indices), x, y (place on the map), d (distance, 0 to 10), w (remaining work),
              m (MSC2020 codes, primary first), c (certified, published and preprint results,
              statements), h and l (pages of the MyST and LaTeX sites)
   statements id (label), k (kind: T theorem, P proposition, C corollary, L lemma,
              D definition, R remark, E example, J conjecture), n (number), t (title),
-             e (entry, as an index), g (permanent tag), x, y, d, w, u (the statements it
+             e (page, as an index in entries), g (permanent tag), x, y, d, w, u (the statements it
              uses, as indices),
              f (flag: p published, q preprint, c certified), z (1 formalised, 0.5 in part),
              lean ([declaration, source, match, group of the ledger]), cert (coverage, reviewed)
 
-Distances: 10 log(1 + work) / log(1 + {largest}), {largest} being the largest work of an entry.
+Distances: 10 log(1 + work) / log(1 + {largest}), {largest} being the largest work of a page.
 """
 
 
@@ -446,12 +446,12 @@ def git_commit():
 
 def summary(data):
     st = data["statements"]
-    lines = [f"{len(data['areas'])} areas, {len(data['subs'])} sub-areas, {len(data['entries'])} entries, "
-             f"{len(st)} statements; largest work of an entry {data['largest']}"]
+    lines = [f"{len(data['areas'])} areas, {len(data['subs'])} sub-areas, {len(data['entries'])} pages, "
+             f"{len(st)} statements; largest work of a page {data['largest']}"]
     lines.append(f"in the sun (formalised): {sum(1 for s in st if s.get('z') == 1)}; "
                  f"formalised in part: {sum(1 for s in st if s.get('z') == 0.5)}")
     far = sorted(data["entries"], key=lambda e: -e["d"])[:3]
-    lines.append("farthest entries: " + "; ".join(f"{e['t']} ({e['d']})" for e in far))
+    lines.append("farthest pages: " + "; ".join(f"{e['t']} ({e['d']})" for e in far))
     return "\n".join(lines)
 
 

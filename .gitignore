@@ -11,6 +11,7 @@ latex/*.paux
 latex/modernmath.pdf
 latex/_figures/
 latex/_msccontents.tex
+latex/_pagelabels.tex
 __pycache__/
 msc/_build/
 _roadmaps/

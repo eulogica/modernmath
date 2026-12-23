@@ -11,7 +11,7 @@ pair $(A,D)$ ([](#sec-cartan-pairs)) they are read off the Weyl twist: the
 continuous cocycles of the Weyl groupoid, modulo the coboundaries, correspond to the
 derivations of $A$ that vanish on $D$ and to the automorphisms that fix $D$
 pointwise, modulo the inner ones ([](#sec-dlc-cohomological-dictionary)).
-This section treats the relative lengths of a subalgebra and their comparison with
+This page treats the relative lengths of a subalgebra and their comparison with
 the absolute lengths, the outer derivations of Cartan pairs with exact twists and
 the diagonal Akemann–Pedersen–Elliott property, the small values of the relative
 lengths, and this cocycle–operator-algebra dictionary.
@@ -68,7 +68,7 @@ $B'\cap A=D$, so $\operatorname{inn}(A|D)=\{\operatorname{ad}(h):h\in iD_{\mathr
 
 We use the definitions and results of [](#sec-cohomological-length-groupoids) with their stated
 hypotheses. Here we recall the core notation; specialised notions not
-repeated below are used in the sense of that section. A group with a Polish
+repeated below are used in the sense of that page. A group with a Polish
 cover is a quotient $E/N$, where $E$ is Polish and $N\trianglelefteq E$ is a
 Polish normal subgroup, meaning that $N$ carries its intrinsic Polish group
 topology with continuous inclusion into $E$; equivalently, $N$ is

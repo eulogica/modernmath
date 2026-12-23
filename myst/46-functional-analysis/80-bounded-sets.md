@@ -9,7 +9,7 @@ The conventions are those of [](#sec-locally-convex-spaces): topological
 vector spaces need not be Hausdorff, and the scalar field $\mathbb{F}$ is $\mathbb{R}$ or
 $\mathbb{C}$.
 
-This entry contains bounded sets and bounded linear maps ({prf:ref}`def-von-neumann-bounded`),
+This page contains bounded sets and bounded linear maps ({prf:ref}`def-von-neumann-bounded`),
 with two equivalent forms of the definition ({prf:ref}`lem-bounded-scalars`); their stability
 under the usual operations ({prf:ref}`prop-tvs-bounded-sets` and
 {prf:ref}`prop-bounded-closure`) and the sequential criterion
@@ -127,8 +127,8 @@ is bounded if and only if it is bounded in norm.
 :::
 
 :::{prf:proof}
-If $B$ is bounded and $i\in I$, then $B\subseteq cB_{p_i}(0,1)$ for some $c$, by
-{prf:ref}`lem-bounded-scalars`, so $p_i<|c|$ on $B$. Conversely, let $p_i\leq M_i$ on $B$
+If $B$ is bounded and $i\in I$, then $B\subseteq cB_{p_i}(0,1)$ for some $c\neq0$, by
+{prf:ref}`lem-bounded-scalars`(2), so $p_i<|c|$ on $B$. Conversely, let $p_i\leq M_i$ on $B$
 for every $i$, and let $V$ be a neighbourhood of $0$. By
 {prf:ref}`prop-seminorm-topology`(1), $V$ contains some $B_{p_F}(0,r)$ with $F$
 finite. Let $M=\max_{i\in F}M_i$. If $|c|>M/r$, then $p_F(c^{-1}x)\leq M/|c|<r$ for $x\in B$, so
@@ -320,7 +320,7 @@ no. 6 of {cite}`Bourbaki1987TVS`). Rudin assumes that the points of the spaces a
 
 % formalisation-note
 
-The formalisation links in this entry point to Mathlib, including the files
+The formalisation links on this page point to Mathlib, including the files
 `Bounded.lean` and `ContinuousOfBounded.lean` (by Moritz Doll) and
 `WithSeminorms.lean` (by Moritz Doll and Anatole Dedecker) of the directory
 `Mathlib/Analysis/LocallyConvex`, `TotallyBounded.lean` (by Christopher

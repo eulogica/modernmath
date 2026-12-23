@@ -5,7 +5,7 @@ The dynamical spectrum of a class of separable unital C*-algebras is the set of 
 lengths $\ell(A)=(\ell_{\operatorname{aut}}(A),\ell_{\operatorname{Aut}}(A))$ of its members
 ({prf:ref}`def-la-dynamical-length`), and that of a class of Cartan pairs the set of their
 dynamical lengths $\ell(A,D)=(\rho,\tau,d,p,q)$ ({prf:ref}`def-la-dlc-dynamical-length`). This
-section computes the spectra of AF algebras, of their standard diagonals, of their C*-diagonals
+page computes the spectra of AF algebras, of their standard diagonals, of their C*-diagonals
 and of all their Cartan subalgebras. The positive derivation lengths of AF algebras are exactly
 the countable successor ordinals and the two upper fractional values $\alpha+\tfrac12$ and
 $\alpha+\tfrac12+\varepsilon$ of the scale $\omega_1^{\mathrm{Ph}}$ over every nonzero countable

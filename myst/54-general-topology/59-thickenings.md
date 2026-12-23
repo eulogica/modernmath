@@ -3,7 +3,7 @@
 
 The open and the closed $\delta$-thickening of a set $A$ in a pseudometric space consist of the points at distance less than $\delta$ and at most $\delta$ from $A$ ({prf:ref}`def-thickening`). For a one-point set they are balls, and
 they have similar properties in general ({prf:ref}`prop-thickenings` and {prf:ref}`prop-thickenings-intersections`). The thickenings of a compact set form a fundamental system of its neighbourhoods
-({prf:ref}`thm-compact-thickenings`). They are used to approximate the indicator function of a closed set by Lipschitz functions ({prf:ref}`prop-thickened-indicator`). The entry ends with sets that have a positive distance from each other
+({prf:ref}`thm-compact-thickenings`). They are used to approximate the indicator function of a closed set by Lipschitz functions ({prf:ref}`prop-thickened-indicator`). The page ends with sets that have a positive distance from each other
 ({prf:ref}`def-positively-separated`).
 
 As in {prf:ref}`def-neighbourhood` and {prf:ref}`def-distance-to-set`, a neighbourhood of a set $A$ is a set that contains an open set containing $A$, and $d(x,A)=\inf_{a\in A}d(x,a)$ for nonempty $A$.

@@ -5,7 +5,7 @@ A function $f$ is recursive in a function $g$ if the values of $f$ can be comput
 an algorithm that may, at any moment, ask for a value of $g$. The function $g$ is
 called an oracle, because no method for finding its values is required. This compares
 the difficulty of functions that are not computable: two functions have the same
-Turing degree if each can be computed from the other. The entry defines the partial
+Turing degree if each can be computed from the other. The page defines the partial
 functions that are recursive in a set of oracles, as the least class that contains the
 oracles and some simple functions and is closed under the operations of the theory of
 partial recursive functions ({prf:ref}`def-recursive-in`). It proves the basic
@@ -295,10 +295,10 @@ Points of $2^{\mathbb{N}}$ are total functions from $\mathbb{N}$ to $\{0,1\}$, a
 the relation $\leq_T$ of {prf:ref}`def-turing-reducibility` is the relation “$x$ is
 recursive in $y$” of {prf:ref}`def-turing-equivalence`. So the equivalence relation
 $\equiv_T$ on $2^{\mathbb{N}}$ studied in [](#sec-computability-relations) is the
-restriction of the Turing equivalence of this entry to $2^{\mathbb{N}}$: the class of
+restriction of the Turing equivalence of this page to $2^{\mathbb{N}}$: the class of
 $x\in2^{\mathbb{N}}$ is the set of the elements of $2^{\mathbb{N}}$ that are Turing equivalent
-to $x$, and these classes correspond to the Turing degrees of sets of natural numbers. In this
-entry the oracles and the functions compared may be partial. If the value
+to $x$, and these classes correspond to the Turing degrees of sets of natural numbers. On this
+page the oracles and the functions compared may be partial. If the value
 $g(n)$ of a partial oracle is asked for and $g(n)\uparrow$, then the computation has no
 result, and nothing is learned from it; this is the effect of the convention that a composite
 expression is defined only if all its parts are. The classical theory of the Turing degrees
@@ -463,9 +463,9 @@ and its proof. For {prf:ref}`prop-turing-sets-functions` see also Section 11.8 o
 
 % formalisation-note
 
-The definitions and the statements on reducibility of this entry are formalised in Mathlib, in
+The definitions and the statements on reducibility of this page are formalised in Mathlib, in
 the files `Mathlib/Computability/RecursiveIn.lean` and `Mathlib/Computability/TuringDegree.lean`
-(by Tanner Duve and Elan Roth). There, as in this entry, the oracles and the functions compared
+(by Tanner Duve and Elan Roth). There, as on this page, the oracles and the functions compared
 may be partial. {prf:ref}`prop-relative-cases`, {prf:ref}`prop-oracles-finite-countable` and
 {prf:ref}`prop-turing-sets-functions`, {prf:ref}`thm-turing-join` and
 {prf:ref}`cor-turing-degrees-size` are not in Mathlib, and neither is the jump of

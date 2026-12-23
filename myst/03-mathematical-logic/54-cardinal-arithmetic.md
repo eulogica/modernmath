@@ -3,7 +3,7 @@
 
 The addition and the multiplication of infinite cardinals are simple: an infinite set
 $X$ is equinumerous with $X\times X$, and so the sum and the product of two cardinals,
-one of which is infinite, are the greater of the two. This entry enumerates the
+one of which is infinite, are the greater of the two. This page enumerates the
 infinite cardinals by the ordinals, as $\aleph_0<\aleph_1<\aleph_2<\cdots$
 ({prf:ref}`def-aleph-numbers` and {prf:ref}`prop-aleph-numbers`), proves
 the theorem on $X\times X$ ({prf:ref}`thm-infinite-cardinal-square`) and deduces the
@@ -762,7 +762,7 @@ of {cite}`TentZiegler2012`.
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in files of the directory
+The statements on this page are formalised in Mathlib, in files of the directory
 `Mathlib/SetTheory/Cardinal`. These are `Aleph.lean` (by Johannes Hölzl,
 Mario Carneiro, Floris van Doorn and Violeta Hernández Palacios),
 `Arithmetic.lean` (by Johannes Hölzl, Mario Carneiro and Floris van Doorn),

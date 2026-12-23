@@ -8,7 +8,7 @@ and cokernels under pullbacks, but a morphism that is monic and epic need not be
 Banach spaces, Fréchet spaces and Hausdorff, locally compact or Polish abelian groups form
 quasi-abelian categories that are not abelian. A quasi-abelian category has a canonical
 completion to an abelian category, its left heart, with the same derived category. The notions
-of this entry are applied to topological groups in [](#sec-left-heart-polish).
+of this page are applied to topological groups in [](#sec-left-heart-polish).
 
 :::{prf:definition} Quasi-abelian category
 :label: def-quasi-abelian-category
@@ -101,8 +101,8 @@ cokernel of $F(A)\to F(B)$ for every such sequence; and it is *exact* if
 it is both.
 Such a functor is exact and
 finitely continuous if and only if it is additive, exact and preserves
-monomorphisms. In this entry and in the
-entries on topological groups that use it, “left exact” and “right exact”
+monomorphisms. On this page and on the
+pages about topological groups that use it, “left exact” and “right exact”
 have this meaning, which differs from the
 one of {prf:ref}`def-preserve-reflect-create`.
 Conditions of left exactness that are equivalent for functors between abelian categories can be
