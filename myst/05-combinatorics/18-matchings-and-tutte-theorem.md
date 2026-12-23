@@ -61,7 +61,7 @@ only if the number of its vertices is even.
 
 :::{prf:proof}
 If there is such a matching, $|U|$ is even by {prf:ref}`prop-matching-vertices`. Conversely, let
-$U=\{u_1,\dots,u_{2m}\}$ with $2m$ different elements. The edges $u_1u_2,u_3u_4,\dots,u_{2m-1}u_{2m}$ form a
+$U=\{u_1,\dots,u_{2m}\}$ with $2m$ different elements. The edges $u_{2i-1}u_{2i}$ for $1\leq i\leq m$ form a
 matching that covers $U$ and no other vertex.
 :::
 
