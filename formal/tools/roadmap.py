@@ -96,7 +96,7 @@ LEAN = ROOT / "formal" / "lean"
 TOPIC = {
     "03Cxx": "math.LO", "03Dxx": "math.LO", "03Exx": "math.LO", "03Fxx": "math.LO",
     "03Gxx": "math.LO", "03Hxx": "math.LO",
-    "05Cxx": "math.CO", "05Dxx": "math.CO",
+    "05Axx": "math.CO", "05Cxx": "math.CO", "05Dxx": "math.CO",
     "06Fxx": "math.RA",
     "11Bxx": "math.NT",
     "12Dxx": "math.AC", "12Jxx": "math.AC",

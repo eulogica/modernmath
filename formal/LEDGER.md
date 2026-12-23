@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8018 | 93 | 0 | 8111 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 8125 | 93 | 0 | 8218 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -282,6 +282,11 @@ group.
 | `Behrend.card_sphere_le_rothNumberNat` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 214 | `prop:lattice-points-on-spheres` | Mathlib |  |
 | `Behrend.roth_lower_bound` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 483 | `thm:behrend` | Mathlib |  |
 | `Behrend.sphere` | Mathlib | def | `Mathlib/Combinatorics/Additive/AP/Three/Behrend.lean`, line 112 | `prop:lattice-points-on-spheres` | Mathlib |  |
+| `BinaryTree` | Mathlib | inductive | `Mathlib/Data/Tree/Basic.lean`, line 31 | `def:binary-tree` | Mathlib |  |
+| `BinaryTree.mem_treesOfNumNodesEq` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Catalan/Tree.lean`, line 61 | `thm:catalan-binary-trees` | Mathlib |  |
+| `BinaryTree.numNodes` | Mathlib | def | `Mathlib/Data/Tree/Basic.lean`, line 108 | `def:binary-tree` | Mathlib |  |
+| `BinaryTree.treesOfNumNodesEq` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Catalan/Tree.lean`, line 34 | `thm:catalan-binary-trees` | Mathlib |  |
+| `BinaryTree.treesOfNumNodesEq_card_eq_catalan` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Catalan/Tree.lean`, line 74 | `thm:catalan-binary-trees` | Mathlib |  |
 | `BooleanAlgebra` | Mathlib | class | `Mathlib/Order/BooleanAlgebra/Defs.lean`, line 101 | `def:lattice` | Mathlib |  |
 | `BooleanAlgebra.ofRegular` | Mathlib | abbrev | `Mathlib/Order/Heyting/Regular.lean`, line 82 | `thm:boolean-heyting` | Mathlib |  |
 | `BooleanAlgebra.toBiheytingAlgebra` | Mathlib | instance | `Mathlib/Order/BooleanAlgebra/Basic.lean`, line 446 | `prop:heyting-examples` | Mathlib |  |
@@ -1307,6 +1312,28 @@ group.
 | `Down.card_compression` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 263 | `prop:down-compression` | Mathlib |  |
 | `Down.compression` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 215 | `def:down-compression` | Mathlib |  |
 | `Down.compression_idem` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 254 | `prop:down-compression` | Mathlib |  |
+| `DyckWord` | Mathlib | structure | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 65 | `def:dyck-word` | Mathlib |  |
+| `DyckWord.card_dyckWord_semilength_eq_catalan` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 545 | `cor:catalan-dyck-words` | Mathlib |  |
+| `DyckWord.equivTree` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 518 | `thm:dyck-words-binary-trees` | Mathlib |  |
+| `DyckWord.equivTreesOfNumNodesEq` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 538 | `cor:catalan-dyck-words` | Mathlib |  |
+| `DyckWord.firstReturn` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 256 | `thm:dyck-word-decomposition` | Mathlib |  |
+| `DyckWord.getLast_eq_D` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 122 | `prop:dyck-word-operations` | Mathlib |  |
+| `DyckWord.head_eq_U` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 114 | `prop:dyck-word-operations` | Mathlib |  |
+| `DyckWord.insidePart` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 331 | `thm:dyck-word-decomposition` | Mathlib |  |
+| `DyckWord.insidePart_add` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 354 | `thm:dyck-word-decomposition` | Mathlib |  |
+| `DyckWord.insidePart_nest` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 368 | `thm:dyck-word-decomposition` | Mathlib |  |
+| `DyckWord.nest` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 165 | `prop:dyck-word-operations` | Mathlib |  |
+| `DyckWord.nest_insidePart_add_outsidePart` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 381 | `thm:dyck-word-decomposition` | Mathlib |  |
+| `DyckWord.numNodes_toTree` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 525 | `thm:dyck-words-binary-trees` | Mathlib |  |
+| `DyckWord.ofTree` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 499 | `thm:dyck-words-binary-trees` | Mathlib |  |
+| `DyckWord.outsidePart` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 346 | `thm:dyck-word-decomposition` | Mathlib |  |
+| `DyckWord.outsidePart_add` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 362 | `thm:dyck-word-decomposition` | Mathlib |  |
+| `DyckWord.outsidePart_nest` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 374 | `thm:dyck-word-decomposition` | Mathlib |  |
+| `DyckWord.semilength` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 235 | `def:dyck-word` | Mathlib |  |
+| `DyckWord.semilength_add` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 238 | `prop:dyck-word-operations` | Mathlib |  |
+| `DyckWord.semilength_nest` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 239 | `prop:dyck-word-operations` | Mathlib |  |
+| `DyckWord.toTree` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 490 | `thm:dyck-words-binary-trees` | Mathlib |  |
+| `DyckWord.two_mul_semilength_eq_length` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/DyckWord.lean`, line 245 | `def:dyck-word` | Mathlib |  |
 | `Dynamics.IsDynCoverOf` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 84 | `def:dynamical-cover` | Mathlib |  |
 | `Dynamics.IsDynCoverOf.iterate_le_pow` | Mathlib | lemma | `Mathlib/Dynamics/TopologicalEntropy/CoverEntropy.lean`, line 121 | `lem:cover-multiple` | Mathlib |  |
 | `Dynamics.IsDynNetIn` | Mathlib | def | `Mathlib/Dynamics/TopologicalEntropy/NetEntropy.lean`, line 74 | `def:dynamical-cover` | Mathlib |  |
@@ -1433,6 +1460,7 @@ group.
 | `EquicontinuousOn.isUniformInducing_uniformOnFun_iff_pi` | Mathlib | lemma | `Mathlib/Topology/UniformSpace/Ascoli.lean`, line 274 | `thm:equicontinuous-convergence` | Mathlib |  |
 | `EquicontinuousOn.tendsto_uniformOnFun_iff_pi` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Ascoli.lean`, line 361 | `thm:equicontinuous-convergence` | Mathlib |  |
 | `Equiv.Computable` | Mathlib | def | `Mathlib/Computability/Reduce.lean`, line 177 | `prop:many-one-bijection` | Mathlib |  |
+| `Equiv.derangementsCongr` | Mathlib | def | `Mathlib/Combinatorics/Derangements/Basic.lean`, line 45 | `prop:derangements-fixed-points` | Mathlib |  |
 | `Equiv.inducedStructure` | Mathlib | def | `Mathlib/ModelTheory/Basic.lean`, line 811 | `prop:transport-of-structure` | Mathlib |  |
 | `Equiv.inducedStructureEquiv` | Mathlib | def | `Mathlib/ModelTheory/Basic.lean`, line 815 | `prop:transport-of-structure` | Mathlib |  |
 | `Equiv.polishSpace_induced` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Polish.lean`, line 94 | `def:standard-borel` | Mathlib |  |
@@ -1521,6 +1549,7 @@ group.
 | `FiniteDimensional.orthonormalBasisSingleton` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1284 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `FiniteDimensional.proper` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/FiniteDimension.lean`, line 552 | `thm:riesz-compact-ball` | Mathlib |  |
 | `FiniteDimensional.proper_rclike` | Mathlib | theorem | `Mathlib/Analysis/RCLike/Lemmas.lean`, line 72 | `thm:heine-borel` | Mathlib |  |
+| `Finpartition` | Mathlib | structure | `Mathlib/Order/Partition/Finpartition.lean`, line 85 | `def:set-partition` | Mathlib |  |
 | `Finpartition.IsEquipartition` | Mathlib | def | `Mathlib/Order/Partition/Equipartition.lean`, line 39 | `def:uniform-partition` | Mathlib |  |
 | `Finpartition.IsEquipartition.card_large_parts_eq_mod` | Mathlib | theorem | `Mathlib/Order/Partition/Equipartition.lean`, line 83 | `prop:uniform-partition` | Mathlib |  |
 | `Finpartition.IsEquipartition.card_parts_eq_average` | Mathlib | theorem | `Mathlib/Order/Partition/Equipartition.lean`, line 56 | `prop:uniform-partition` | Mathlib |  |
@@ -1556,6 +1585,8 @@ group.
 | `Finset.Shatters` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 40 | `def:shattering` | Mathlib |  |
 | `Finset.all_card_le_biUnion_card_iff_existsInjective'` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Finite.lean`, line 242 | `lem:hall-finite` | Mathlib |  |
 | `Finset.all_card_le_biUnion_card_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 116 | `thm:hall-selection` | Mathlib |  |
+| `Finset.bipartiteAbove` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 60 | `def:elements-above-below` | Mathlib |  |
+| `Finset.bipartiteBelow` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 57 | `def:elements-above-below` | Mathlib |  |
 | `Finset.card_biUnion_le_of_intersecting` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Kleitman.lean`, line 39 | `thm:union-intersecting-families` | Mathlib |  |
 | `Finset.card_choose_two_lt_card_subsetSum_of_nonneg` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/SubsetSum.lean`, line 106 | `thm:subset-sums-positive` | Mathlib |  |
 | `Finset.card_div_mul_le_card_div_mul_card_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 210 | `thm:ruzsa-triangle-inequality-sums` | Mathlib |  |
@@ -1564,10 +1595,21 @@ group.
 | `Finset.card_le_card_diffs` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 399 | `cor:marica-schonheim` | Mathlib |  |
 | `Finset.card_le_card_mul_left` | Mathlib | theorem | `Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean`, line 1162 | `prop:sumset-size` | Mathlib |  |
 | `Finset.card_le_card_mul_right` | Mathlib | theorem | `Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean`, line 1195 | `prop:sumset-size` | Mathlib |  |
+| `Finset.card_le_card_of_forall_subsingleton` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 190 | `cor:double-counting-unique` | Mathlib |  |
+| `Finset.card_le_card_of_forall_subsingleton'` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 202 | `cor:double-counting-unique` | Mathlib |  |
 | `Finset.card_le_card_shatterer` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 114 | `thm:number-shattered-sets`, `thm:sauer-shelah` | Mathlib |  |
 | `Finset.card_memberSubfamily_add_card_nonMemberSubfamily` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 84 | `prop:down-compression` | Mathlib |  |
+| `Finset.card_mul_eq_card_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 184 | `cor:double-counting-equality` | Mathlib |  |
 | `Finset.card_mul_finset_lt_two` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 723 | `thm:doubling-less-than-two` | Mathlib |  |
 | `Finset.card_mul_le` | Mathlib | theorem | `Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean`, line 348 | `prop:sumset-size` | Mathlib |  |
+| `Finset.card_mul_le_card_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 174 | `cor:double-counting-inequality` | Mathlib |  |
+| `Finset.card_mul_le_card_mul'` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 179 | `cor:double-counting-inequality` | Mathlib |  |
+| `Finset.card_nsmul_le_card_nsmul` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 98 | `cor:double-counting-inequality` | Mathlib |  |
+| `Finset.card_nsmul_le_card_nsmul'` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 111 | `cor:double-counting-inequality` | Mathlib |  |
+| `Finset.card_nsmul_lt_card_nsmul_of_le_of_lt` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 140 | `cor:double-counting-inequality` | Mathlib |  |
+| `Finset.card_nsmul_lt_card_nsmul_of_le_of_lt'` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 163 | `cor:double-counting-inequality` | Mathlib |  |
+| `Finset.card_nsmul_lt_card_nsmul_of_lt_of_le` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 126 | `cor:double-counting-inequality` | Mathlib |  |
+| `Finset.card_nsmul_lt_card_nsmul_of_lt_of_le'` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 154 | `cor:double-counting-inequality` | Mathlib |  |
 | `Finset.card_shatterer_le_sum_vcDim` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 197 | `thm:sauer-shelah` | Mathlib |  |
 | `Finset.card_smul_inter_smul` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 39 | `prop:representation-function` | Mathlib |  |
 | `Finset.card_sq_le_card_mul_mulEnergy` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Energy.lean`, line 140 | `thm:energy-product-set` | Mathlib |  |
@@ -1595,6 +1637,11 @@ group.
 | `Finset.exists_subset_mulSpan_card_le_of_forall_mulDissociated` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 139 | `thm:maximal-dissociated-set` | Mathlib |  |
 | `Finset.falling` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 127 | `lem:sets-below-antichain` | Mathlib |  |
 | `Finset.geomSum_lt_geomSum_iff_toColex_lt_toColex` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 507 | `prop:colex-binary` | Mathlib |  |
+| `Finset.inclusion_exclusion_card_biUnion` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/InclusionExclusion.lean`, line 155 | `thm:inclusion-exclusion-union` | Mathlib |  |
+| `Finset.inclusion_exclusion_card_inf_compl` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/InclusionExclusion.lean`, line 183 | `thm:inclusion-exclusion-complement` | Mathlib |  |
+| `Finset.inclusion_exclusion_sum_biUnion` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/InclusionExclusion.lean`, line 117 | `thm:inclusion-exclusion-union` | Mathlib |  |
+| `Finset.inclusion_exclusion_sum_inf_compl` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/InclusionExclusion.lean`, line 166 | `thm:inclusion-exclusion-complement` | Mathlib |  |
+| `Finset.indicator_biUnion_eq_sum_powerset` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/InclusionExclusion.lean`, line 66 | `lem:inclusion-exclusion-indicator` | Mathlib |  |
 | `Finset.invMulSubgroup` | Mathlib | def | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 155 | `thm:doubling-three-halves` | Mathlib |  |
 | `Finset.invMulSubgroup_eq_inv_mul` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 197 | `thm:doubling-three-halves` | Mathlib |  |
 | `Finset.invMulSubgroup_eq_mul_inv` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 199 | `thm:doubling-three-halves` | Mathlib |  |
@@ -1648,6 +1695,7 @@ group.
 | `Finset.pluennecke_ruzsa_inequality_pow_div_pow_div` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 255 | `thm:plunnecke-ruzsa` | Mathlib |  |
 | `Finset.pluennecke_ruzsa_inequality_pow_div_pow_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 236 | `cor:doubling-and-difference`, `thm:plunnecke-ruzsa` | Mathlib |  |
 | `Finset.pluennecke_ruzsa_inequality_pow_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 262 | `thm:plunnecke-ruzsa` | Mathlib |  |
+| `Finset.prod_prod_bipartiteAbove_eq_prod_prod_bipartiteBelow` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 81 | `thm:double-counting` | Mathlib |  |
 | `Finset.rado_selection` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 67 | `thm:rado-selection` | Mathlib |  |
 | `Finset.rado_selection_subtype` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 91 | `thm:rado-selection` | Mathlib |  |
 | `Finset.ruzsa_covering_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/RuzsaCovering.lean`, line 35 | `lem:ruzsa-covering` | Mathlib |  |
@@ -1680,6 +1728,8 @@ group.
 | `Finset.subsetSum_erase_zero` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/SubsetSum.lean`, line 53 | `prop:subset-sum` | Mathlib |  |
 | `Finset.subsetSum_mono` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/SubsetSum.lean`, line 50 | `prop:subset-sum` | Mathlib |  |
 | `Finset.subset_subsetSum` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/SubsetSum.lean`, line 46 | `prop:subset-sum` | Mathlib |  |
+| `Finset.sum_card_bipartiteAbove_eq_sum_card_bipartiteBelow` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 87 | `thm:double-counting` | Mathlib |  |
+| `Finset.sum_card_eq_sum_biUnion_card` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 209 | `cor:double-counting-family` | Mathlib |  |
 | `Finset.truncatedInf` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 200 | `def:truncated-infimum` | Mathlib |  |
 | `Finset.truncatedInf_le` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 210 | `prop:truncated-infimum` | Mathlib |  |
 | `Finset.truncatedInf_of_isAntichain` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 232 | `prop:truncated-infimum` | Mathlib |  |
@@ -1698,6 +1748,8 @@ group.
 | `Finsets` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 413 | `def:hereditarily-finite-list` | Mathlib |  |
 | `Fintype.all_card_le_filter_rel_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 198 | `cor:hall-relations` | Mathlib |  |
 | `Fintype.all_card_le_rel_image_card_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 176 | `cor:hall-relations` | Mathlib |  |
+| `Fintype.card_le_card_of_leftTotal_unique` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 224 | `cor:double-counting-unique` | Mathlib |  |
+| `Fintype.card_le_card_of_rightTotal_unique` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/DoubleCounting.lean`, line 228 | `cor:double-counting-unique` | Mathlib |  |
 | `Fintype.card_numbering` | Mathlib | lemma | `Mathlib/Combinatorics/KatonaCircle.lean`, line 34 | `prop:numbering-prefixes` | Mathlib |  |
 | `Fintype.exists_card_fiber_le_of_card_le_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Pigeonhole.lean`, line 446 | `thm:pigeonhole` | Mathlib |  |
 | `Fintype.exists_card_fiber_lt_of_card_lt_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Pigeonhole.lean`, line 411 | `thm:pigeonhole` | Mathlib |  |
@@ -3698,12 +3750,14 @@ group.
 | `MeasureTheory.embeddingReal` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean`, line 67 | `cor:standard-borel-real` | Mathlib |  |
 | `MeasureTheory.exists_measurableEmbedding_real` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean`, line 61 | `cor:standard-borel-real` | Mathlib |  |
 | `MeasureTheory.exists_subset_real_measurableEquiv` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean`, line 46 | `cor:standard-borel-real` | Mathlib |  |
+| `MeasureTheory.integral_biUnion_eq_sum_powerset` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Set.lean`, line 199 | `thm:inclusion-exclusion-integral` | Mathlib |  |
 | `MeasureTheory.isClopenable_iff_measurableSet` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 903 | `cor:clopenable-borel` | Mathlib |  |
 | `MeasureTheory.measurableEmbedding_embeddingReal` | Mathlib | lemma | `Mathlib/MeasureTheory/Constructions/Polish/EmbeddingReal.lean`, line 70 | `cor:standard-borel-real` | Mathlib |  |
 | `MeasureTheory.measurableSet_exists_tendsto` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 997 | `prop:convergence-set` | Mathlib |  |
 | `MeasureTheory.measurableSet_range_of_continuous_injective` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 662 | `thm:lusin-souslin` | Mathlib |  |
 | `MeasureTheory.measurableSet_tendsto_fun` | Mathlib | lemma | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 985 | `prop:convergence-set` | Mathlib |  |
 | `MeasureTheory.measurablySeparable_range_of_disjoint` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 401 | `thm:lusin-separation` | Mathlib |  |
+| `MeasureTheory.measureReal_biUnion_eq_sum_powerset` | Mathlib | theorem | `Mathlib/MeasureTheory/Integral/Bochner/Set.lean`, line 245 | `thm:inclusion-exclusion-integral` | Mathlib |  |
 | `MeasureTheory.measure_univ_of_isMulLeftInvariant` | Mathlib | theorem | `Mathlib/MeasureTheory/Group/Measure.lean`, line 674 | `thm:haar-integral` | Mathlib |  |
 | `MemHolder` | Mathlib | def | `Mathlib/Topology/MetricSpace/HolderNorm.lean`, line 62 | `def:holder-map` | Mathlib |  |
 | `MemHolder.add` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/HolderNorm.lean`, line 270 | `prop:holder-seminorm` | Mathlib |  |
@@ -3996,6 +4050,9 @@ group.
 | `MulHomClass.isMulFreimanHom` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 307 | `prop:freiman-homomorphism` | Mathlib |  |
 | `Multiset.IsDershowitzMannaLT` | Mathlib | def | `Mathlib/Data/Multiset/DershowitzManna.lean`, line 46 | `cor:multiset-ordering` | Mathlib |  |
 | `Multiset.IsDershowitzMannaLT.trans` | Mathlib | lemma | `Mathlib/Data/Multiset/DershowitzManna.lean`, line 54 | `cor:multiset-ordering` | Mathlib |  |
+| `Multiset.bell` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 53 | `def:partition-type-number` | Mathlib |  |
+| `Multiset.bell_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 102 | `def:partition-type-number` | Mathlib |  |
+| `Multiset.bell_mul_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 77 | `def:partition-type-number` | Mathlib |  |
 | `Multiset.wellFounded_isDershowitzMannaLT` | Mathlib | theorem | `Mathlib/Data/Multiset/DershowitzManna.lean`, line 165 | `cor:multiset-ordering` | Mathlib |  |
 | `NFA` | Mathlib | structure | `Mathlib/Computability/NFA.lean`, line 55 | `def:nondeterministic-automaton` | Mathlib |  |
 | `NFA.Path` | Mathlib | inductive | `Mathlib/Computability/NFA.lean`, line 268 | `def:nondeterministic-automaton` | Mathlib |  |
@@ -4074,11 +4131,17 @@ group.
 | `Nat.RecursiveIn.partrec_of_oracle` | Mathlib | theorem | `Mathlib/Computability/RecursiveIn.lean`, line 131 | `prop:recursive-in-basic` | Mathlib |  |
 | `Nat.RecursiveIn.subst` | Mathlib | theorem | `Mathlib/Computability/RecursiveIn.lean`, line 119 | `prop:recursive-in-basic` | Mathlib |  |
 | `Nat.add_le_pair` | Mathlib | theorem | `Mathlib/Data/Nat/Pairing.lean`, line 148 | `prop:pairing-function-basic` | Mathlib |  |
+| `Nat.bell` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 201 | `def:bell-number` | Mathlib |  |
+| `Nat.bell_eq_sum_erase` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 229 | `prop:partition-type-recurrence` | Mathlib |  |
+| `Nat.bell_eq_sum_partition` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 256 | `thm:bell-number-sum-types` | Mathlib |  |
+| `Nat.bell_succ` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 205 | `def:bell-number` | Mathlib |  |
+| `Nat.bell_succ'` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 209 | `def:bell-number` | Mathlib |  |
 | `Nat.beta` | Mathlib | def | `Mathlib/Logic/Godel/GodelBetaFunction.lean`, line 91 | `def:goedel-beta-function` | Mathlib |  |
 | `Nat.beta_unbeta_coe` | Mathlib | lemma | `Mathlib/Logic/Godel/GodelBetaFunction.lean`, line 102 | `thm:goedel-beta` | Mathlib |  |
 | `Nat.bijective_iff_injective_and_card` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Finite.lean`, line 111 | `prop:finite-cardinals` | Mathlib |  |
 | `Nat.bijective_iff_surjective_and_card` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Finite.lean`, line 121 | `prop:finite-cardinals` | Mathlib |  |
 | `Nat.cofinite_eq_atTop` | Mathlib | theorem | `Mathlib/Order/Filter/Cofinite.lean`, line 207 | `def:filter-convergence` | Mathlib |  |
+| `Nat.even_largeSchroder` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Schroder.lean`, line 67 | `prop:large-schroeder-even` | Mathlib |  |
 | `Nat.exists_lt_modEq_of_infinite` | Mathlib | theorem | `Mathlib/Combinatorics/Pigeonhole.lean`, line 458 | `cor:pigeonhole-congruence` | Mathlib |  |
 | `Nat.hyperfilter_le_atTop` | Mathlib | theorem | `Mathlib/Order/Filter/Ultrafilter/Basic.lean`, line 108 | `prop:hyperreal-limits` | Mathlib |  |
 | `Nat.isClosedEmbedding_coe_rat` | Mathlib | theorem | `Mathlib/Topology/Instances/Rat.lean`, line 64 | `prop:integers-in-line` | Mathlib |  |
@@ -4086,6 +4149,8 @@ group.
 | `Nat.isLinearSet_iff_exists_matrix` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Basic.lean`, line 206 | `prop:semilinear-basic` | Mathlib |  |
 | `Nat.isSemilinearSet_iff_ultimately_periodic` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Defs.lean`, line 394 | `prop:semilinear-ultimately-periodic` | Mathlib |  |
 | `Nat.isSemilinearSet_setOfPred_mulVec_eq` | Mathlib | theorem | `Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Basic.lean`, line 189 | `prop:linear-equations-semilinear` | Mathlib |  |
+| `Nat.largeSchroder` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Schroder.lean`, line 55 | `def:large-schroeder-number` | Mathlib |  |
+| `Nat.largeSchroder_succ` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Schroder.lean`, line 63 | `def:large-schroeder-number` | Mathlib |  |
 | `Nat.max_sq_add_min_le_pair` | Mathlib | theorem | `Mathlib/Data/Nat/Pairing.lean`, line 140 | `prop:pairing-function-basic` | Mathlib |  |
 | `Nat.pair` | Mathlib | def | `Mathlib/Data/Nat/Pairing.lean`, line 38 | `def:pairing-function` | Mathlib |  |
 | `Nat.pairEquiv` | Mathlib | def | `Mathlib/Data/Nat/Pairing.lean`, line 74 | `prop:pairing-function-basic` | Mathlib |  |
@@ -4093,9 +4158,29 @@ group.
 | `Nat.pair_lt_pair_left` | Mathlib | theorem | `Mathlib/Data/Nat/Pairing.lean`, line 112 | `prop:pairing-function-basic` | Mathlib |  |
 | `Nat.pair_lt_pair_right` | Mathlib | theorem | `Mathlib/Data/Nat/Pairing.lean`, line 126 | `prop:pairing-function-basic` | Mathlib |  |
 | `Nat.pair_unpair` | Mathlib | theorem | `Mathlib/Data/Nat/Pairing.lean`, line 48 | `prop:pairing-function-basic` | Mathlib |  |
+| `Nat.pow_eq_sum_stirlingSecond_mul_descFactorial` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Stirling.lean`, line 179 | `thm:powers-falling-factorials` | Mathlib |  |
 | `Nat.rfind` | Mathlib | def | `Mathlib/Computability/Partrec.lean`, line 87 | `def:partial-recursive` | Mathlib |  |
 | `Nat.rfindOpt` | Mathlib | def | `Mathlib/Computability/Partrec.lean`, line 131 | `prop:partial-recursive-closure` | Mathlib |  |
+| `Nat.smallSchroder` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Schroder.lean`, line 79 | `def:small-schroeder-number` | Mathlib |  |
+| `Nat.smallSchroder_succ` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Schroder.lean`, line 94 | `prop:small-schroeder-recurrence` | Mathlib |  |
+| `Nat.smallSchroder_succ_eq_largeSchroder_div_two` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/Schroder.lean`, line 87 | `def:small-schroeder-number` | Mathlib |  |
+| `Nat.stirlingFirst` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Stirling.lean`, line 55 | `def:stirling-first` | Mathlib |  |
+| `Nat.stirlingFirst_eq_zero_of_lt` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Stirling.lean`, line 88 | `prop:stirling-first-values` | Mathlib |  |
+| `Nat.stirlingFirst_one_right` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Stirling.lean`, line 106 | `prop:stirling-first-values` | Mathlib |  |
+| `Nat.stirlingFirst_self` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Stirling.lean`, line 95 | `prop:stirling-first-values` | Mathlib |  |
+| `Nat.stirlingFirst_succ_self_left` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Stirling.lean`, line 99 | `prop:stirling-first-values` | Mathlib |  |
+| `Nat.stirlingSecond` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Stirling.lean`, line 119 | `def:stirling-second` | Mathlib |  |
+| `Nat.stirlingSecond_eq_zero_of_lt` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Stirling.lean`, line 153 | `prop:stirling-second-values` | Mathlib |  |
+| `Nat.stirlingSecond_one_right` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Stirling.lean`, line 164 | `prop:stirling-second-values` | Mathlib |  |
+| `Nat.stirlingSecond_self` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Stirling.lean`, line 160 | `prop:stirling-second-values` | Mathlib |  |
+| `Nat.stirlingSecond_succ_self_left` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Stirling.lean`, line 169 | `prop:stirling-second-values` | Mathlib |  |
+| `Nat.two_mul_smallSchroder_succ` | Mathlib | lemma | `Mathlib/Combinatorics/Enumerative/Schroder.lean`, line 90 | `def:small-schroeder-number` | Mathlib |  |
 | `Nat.unbeta` | Mathlib | def | `Mathlib/Logic/Godel/GodelBetaFunction.lean`, line 95 | `thm:goedel-beta` | Mathlib |  |
+| `Nat.uniformBell` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 146 | `prop:uniform-bell-number` | Mathlib |  |
+| `Nat.uniformBell_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 148 | `prop:uniform-bell-number` | Mathlib |  |
+| `Nat.uniformBell_eq_div` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 189 | `prop:uniform-bell-number` | Mathlib |  |
+| `Nat.uniformBell_mul_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 177 | `prop:uniform-bell-number` | Mathlib |  |
+| `Nat.uniformBell_succ_left` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Bell.lean`, line 165 | `prop:uniform-bell-number` | Mathlib |  |
 | `Nat.unpair` | Mathlib | def | `Mathlib/Data/Nat/Pairing.lean`, line 43 | `def:pairing-function` | Mathlib |  |
 | `Nat.unpair_add_le` | Mathlib | theorem | `Mathlib/Data/Nat/Pairing.lean`, line 155 | `prop:pairing-function-basic` | Mathlib |  |
 | `Nat.unpair_lt` | Mathlib | theorem | `Mathlib/Data/Nat/Pairing.lean`, line 84 | `prop:pairing-function-basic` | Mathlib |  |
@@ -4886,6 +4971,10 @@ group.
 | `PolynormableSpace` | Mathlib | class | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 309 | `def:seminorm-topology` | Mathlib |  |
 | `PolynormableSpace.banach_steinhaus` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Barrelled.lean`, line 192 | `thm:barrelled-banach-steinhaus` | Mathlib |  |
 | `PolynormableSpace.withSeminorms` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WithSeminorms.lean`, line 320 | `thm:locally-convex-seminorms` | Mathlib |  |
+| `PowerSeries.catalanSeries` | Mathlib | def | `Mathlib/RingTheory/PowerSeries/Catalan.lean`, line 39 | `thm:catalan-generating-function` | Mathlib |  |
+| `PowerSeries.catalanSeries_sq_mul_X_add_one` | Mathlib | theorem | `Mathlib/RingTheory/PowerSeries/Catalan.lean`, line 50 | `thm:catalan-generating-function` | Mathlib |  |
+| `PowerSeries.largeSchroderSeries` | Mathlib | def | `Mathlib/RingTheory/PowerSeries/Schroder.lean`, line 41 | `thm:schroeder-functional-equation` | Mathlib |  |
+| `PowerSeries.largeSchroderSeries_eq_one_add_X_mul_largeSchroderSeries_add_X_mul_largeSchroderSeries_sq` | Mathlib | theorem | `Mathlib/RingTheory/PowerSeries/Schroder.lean`, line 100 | `thm:schroeder-functional-equation` | Mathlib |  |
 | `PreInnerProductSpace.Core` | Mathlib | structure | `Mathlib/Analysis/InnerProductSpace/Defs.lean`, line 143 | `def:hilbert-space` | Mathlib |  |
 | `PreStoneCech` | Mathlib | def | `Mathlib/Topology/Compactification/StoneCech.lean`, line 230 | `def:stone-cech-compactification` | Mathlib |  |
 | `PreconnectedSpace` | Mathlib | class | `Mathlib/Topology/Connected/Basic.lean`, line 694 | `def:connected-space` | Mathlib |  |
@@ -6998,6 +7087,13 @@ group.
 | `cantorToHilbert_surjective` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean`, line 69 | `lem:binary-expansions` | Mathlib |  |
 | `cantorToTernary` | Mathlib | def | `Mathlib/Topology/Instances/CantorSet.lean`, line 245 | `thm:cantor-set-ternary` | Mathlib |  |
 | `cantorToTernary_ne_one` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 252 | `thm:cantor-set-ternary` | Mathlib |  |
+| `card_derangements_eq_numDerangements` | Mathlib | theorem | `Mathlib/Combinatorics/Derangements/Finite.lean`, line 102 | `def:derangement` | Mathlib |  |
+| `card_derangements_fin_add_two` | Mathlib | theorem | `Mathlib/Combinatorics/Derangements/Finite.lean`, line 46 | `thm:derangement-recurrence` | Mathlib |  |
+| `card_derangements_invariant` | Mathlib | theorem | `Mathlib/Combinatorics/Derangements/Finite.lean`, line 42 | `prop:derangements-fixed-points` | Mathlib |  |
+| `catalan` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Catalan/Basic.lean`, line 52 | `def:catalan-number` | Mathlib |  |
+| `catalan_eq_centralBinom_div` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Catalan/Basic.lean`, line 102 | `thm:catalan-binomial` | Mathlib |  |
+| `catalan_succ` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Catalan/Basic.lean`, line 61 | `def:catalan-number` | Mathlib |  |
+| `catalan_succ'` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Catalan/Basic.lean`, line 64 | `def:catalan-number` | Mathlib |  |
 | `cauchySeq_iff` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 237 | `def:cauchy-filter` | Mathlib |  |
 | `cauchySeq_iff_le_tendsto_0` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Cauchy.lean`, line 125 | `prop:cauchy-sequences` | Mathlib |  |
 | `cauchySeq_of_summable_dist` | Mathlib | theorem | `Mathlib/Topology/Algebra/InfiniteSum/Real.lean`, line 37 | `prop:cauchy-sequences` | Mathlib |  |
@@ -7216,6 +7312,11 @@ group.
 | `dense_sUnion_interior_of_closed` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 273 | `thm:baire-closed-cover` | Mathlib |  |
 | `dense_univ` | Mathlib | theorem | `Mathlib/Topology/Closure.lean`, line 430 | `prop:dense` | Mathlib |  |
 | `denselyOrdered_of_preconnectedSpace` | Mathlib | theorem | `Mathlib/Topology/Order/IntermediateValue.lean`, line 227 | `thm:connected-linear-order` | Mathlib |  |
+| `derangements` | Mathlib | def | `Mathlib/Combinatorics/Derangements/Basic.lean`, line 35 | `def:derangement` | Mathlib |  |
+| `derangements.atMostOneFixedPointEquivSum_derangements` | Mathlib | def | `Mathlib/Combinatorics/Derangements/Basic.lean`, line 78 | `thm:derangements-one-more-element` | Mathlib |  |
+| `derangements.derangementsOptionEquivSigmaAtMostOneFixedPoint` | Mathlib | def | `Mathlib/Combinatorics/Derangements/Basic.lean`, line 172 | `thm:derangements-one-more-element` | Mathlib |  |
+| `derangements.derangementsRecursionEquiv` | Mathlib | def | `Mathlib/Combinatorics/Derangements/Basic.lean`, line 186 | `thm:derangements-one-more-element` | Mathlib |  |
+| `derangements.subtypeEquiv` | Mathlib | def | `Mathlib/Combinatorics/Derangements/Basic.lean`, line 53 | `prop:derangements-fixed-points` | Mathlib |  |
 | `derivedSet` | Mathlib | def | `Mathlib/Topology/DerivedSet.lean`, line 36 | `def:derived-set` | Mathlib |  |
 | `derivedSet_closure` | Mathlib | lemma | `Mathlib/Topology/DerivedSet.lean`, line 94 | `prop:derived-sets-t1` | Mathlib |  |
 | `derivedSet_mono` | Mathlib | lemma | `Mathlib/Topology/DerivedSet.lean`, line 45 | `prop:derived-sets` | Mathlib |  |
@@ -7831,6 +7932,11 @@ group.
 | `not_small_ordinal` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/Family.lean`, line 218 | `thm:burali-forti` | Mathlib |  |
 | `not_surjective_of_ordinal` | Mathlib | theorem | `Mathlib/SetTheory/Ordinal/Family.lean`, line 205 | `thm:burali-forti` | Mathlib |  |
 | `nullSubmodule` | Mathlib | def | `Mathlib/Analysis/Normed/Group/NullSubmodule.lean`, line 62 | `prop:inner-product-norm` | Mathlib |  |
+| `numDerangements` | Mathlib | def | `Mathlib/Combinatorics/Derangements/Finite.lean`, line 66 | `def:derangement` | Mathlib |  |
+| `numDerangements_add_two` | Mathlib | theorem | `Mathlib/Combinatorics/Derangements/Finite.lean`, line 79 | `thm:derangement-recurrence` | Mathlib |  |
+| `numDerangements_succ` | Mathlib | theorem | `Mathlib/Combinatorics/Derangements/Finite.lean`, line 83 | `thm:derangement-recurrence` | Mathlib |  |
+| `numDerangements_sum` | Mathlib | theorem | `Mathlib/Combinatorics/Derangements/Finite.lean`, line 107 | `thm:derangement-formula` | Mathlib |  |
+| `numDerangements_tendsto_inv_e` | Mathlib | theorem | `Mathlib/Combinatorics/Derangements/Exponential.lean`, line 31 | `thm:derangement-limit` | Mathlib |  |
 | `ofDigits_cantorToTernary` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 289 | `thm:cantor-set-ternary` | Mathlib |  |
 | `ofDigits_zero_two_sequence_mem_cantorSet` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 149 | `thm:cantor-set-ternary` | Mathlib |  |
 | `ofDigits_zero_two_sequence_unique` | Mathlib | theorem | `Mathlib/Topology/Instances/CantorSet.lean`, line 170 | `thm:cantor-set-ternary` | Mathlib |  |
@@ -7987,6 +8093,7 @@ group.
 | `subset_seqClosure` | Mathlib | theorem | `Mathlib/Topology/Sequences.lean`, line 79 | `prop:sequential-closure` | Mathlib |  |
 | `subtype_inseparable_iff` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 496 | `prop:specialisation-maps` | Mathlib |  |
 | `subtype_specializes_iff` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 182 | `prop:specialisation-maps` | Mathlib |  |
+| `succ_mul_catalan_eq_centralBinom` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Catalan/Basic.lean`, line 126 | `thm:catalan-binomial` | Mathlib |  |
 | `summable_iff_vanishing_norm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Group/InfiniteSum.lean`, line 54 | `lem:unconditional-cauchy` | Mathlib |  |
 | `sup_compl_eq_top` | Mathlib | theorem | `Mathlib/Order/BooleanAlgebra/Basic.lean`, line 419 | `thm:boolean-heyting` | Mathlib |  |
 | `sup_himp_distrib` | Mathlib | theorem | `Mathlib/Order/Heyting/Basic.lean`, line 280 | `prop:implication-rules` | Mathlib |  |

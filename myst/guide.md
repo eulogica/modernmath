@@ -143,11 +143,14 @@ which Borel classes Polish subgroups (the subgroups usually called
 Polishable) and operator ranges can have, and each of them ends with the proofs of
 its results, reproduced from the paper in which they appear.
 
-[Combinatorics](#sec-about-combinatorics) treats Kőnig's
-infinity lemma, by which an infinite connected graph whose vertices have finitely many
-neighbours contains an infinite path, with its versions for ordered sets, for sequences
-of sets, and for trees. Its introduction also lists the folders and files of Mathlib on
-the subjects of the area.
+[Combinatorics](#sec-about-combinatorics) treats questions of
+counting, with the inclusion–exclusion principle and the Stirling, Bell, and
+Catalan numbers; graphs, with their paths, trees, colourings, and matchings, and
+with extremal graph theory from Turán's theorem to Szemerédi's regularity lemma;
+Kőnig's infinity lemma, by which an infinite connected graph whose vertices have
+finitely many neighbours contains an infinite path; the theorems of Hindman, of
+Hales and Jewett, and of Hall; and extremal set theory. Its introduction also lists
+the folders and files of Mathlib on the subjects of the area.
 
 [Order, lattices, ordered algebraic structures](#sec-about-order) treats
 groups and rings with an order compatible with their operations: partially
