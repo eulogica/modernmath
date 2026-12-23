@@ -1,5 +1,5 @@
 ---
-description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, and extremal set theory."
+description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, cliques, colourings, matchings, Tutte's theorem, Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, and extremal set theory."
 ---
 
 (sec-about-combinatorics)=
@@ -10,7 +10,9 @@ Mathematics Subject Classification. Its pages treat, in the sub-area 05Cxx Graph
 [graphs and the degrees](#sec-graphs-and-degrees) of their vertices,
 [walks, paths, and cycles](#sec-walks-paths-cycles) with Kőnig's characterisation of bipartite graphs,
 [connected graphs](#sec-connected-graphs) and bridges, [Eulerian trails](#sec-eulerian-trails),
-[trees and forests](#sec-trees-and-forests), [distances in graphs](#sec-distance-in-graphs), and
+[trees and forests](#sec-trees-and-forests), [distances in graphs](#sec-distance-in-graphs),
+[cliques, independent sets, and vertex covers](#sec-cliques-and-independent-sets),
+[colourings of graphs](#sec-graph-colourings), [matchings](#sec-matchings-and-tutte-theorem) with Tutte's theorem, and
 [Kőnig's infinity lemma](#sec-koenig-infinity-lemma) for graphs, ordered
 sets, trees, and sequences of finite sets; and, in the sub-area 05Dxx Extremal combinatorics,
 [Hindman's theorem](#sec-hindman-theorem) on finite sums and products,
@@ -44,7 +46,11 @@ treated in the area of topological groups.
 The oldest theorem on graphs in this area is Euler's theorem on the bridges of Königsberg, printed in
 1741 {cite:p}`Euler1741`. It was proved completely by Hierholzer in 1873 {cite:p}`Hierholzer1873`. Trees
 got their name from Cayley in 1857 {cite:p}`Cayley1857`. The histories are told on the pages about
-[Eulerian trails](#sec-eulerian-trails) and [trees and forests](#sec-trees-and-forests).
+[Eulerian trails](#sec-eulerian-trails) and [trees and forests](#sec-trees-and-forests). The theory of
+colourings began with the four colour problem, which was raised by Francis Guthrie in 1852
+(Chapter 5, notes of {cite}`Diestel2025`). Tutte's theorem on perfect matchings is from 1947 (Theorem 2.2.1 of
+{cite}`Diestel2025`). More is said on
+the pages about [colourings](#sec-graph-colourings) and [matchings](#sec-matchings-and-tutte-theorem).
 
 Infinite graphs were introduced by Dénes Kőnig in 1916, in a paper on graphs and their
 applications to determinants and to set theory {cite:p}`Koenig1916`. The infinity lemma, which
