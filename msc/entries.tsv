@@ -81,6 +81,9 @@ stem	primary	secondary	note
 05-combinatorics/13-eulerian-trails	05C45		
 05-combinatorics/14-trees-and-forests	05C05		
 05-combinatorics/15-distance-in-graphs	05C12	05C38	the girth and the diameter (05C38)
+05-combinatorics/16-cliques-and-independent-sets	05C69		
+05-combinatorics/17-graph-colourings	05C15	05C38	the chromatic number of paths and cycles (05C38)
+05-combinatorics/18-matchings-and-tutte-theorem	05C70	05C38	alternating cycles (05C38)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian

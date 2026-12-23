@@ -23,12 +23,12 @@ This page contains the following statements.
 * {prf:ref}`cor-koenig-finite-sets`: the lemma for sequences of finite sets
   connected by relations.
 * {prf:ref}`prop-koenig-trees`: the lemma for trees of finite sequences.
-* {prf:ref}`prop-countable-graph-colouring`: a countable graph has a colouring
-  with $k$ colours if its finite subgraphs have one.
+* {prf:ref}`prop-countable-graph-colouring`: a countable graph is
+  $k$-colourable if its finite subgraphs are.
 
 Kőnig's theorem on sums and products of cardinals ({prf:ref}`thm-koenig-sum-product`) is a
 different result. The proofs below use the axiom of choice to make infinitely many choices one
-after the other.
+after the other. Colourings of graphs are defined in {prf:ref}`def-graph-colouring`.
 
 :::{prf:definition} Ray, locally finite graph
 :label: def-locally-finite-graph
@@ -188,17 +188,14 @@ therefore belongs to $T$.
 :::{prf:proposition} Colourings of countable graphs
 :label: prop-countable-graph-colouring
 
-Let $k\in\mathbb{N}$. A *colouring* with $k$ colours of a graph with vertex set $V$ is a
-map $c\colon V\to\{1,\dots,k\}$ with $c(v)\neq c(w)$ for all adjacent vertices $v$ and $w$.
-Let $G$ be a graph with a countable set $V$ of vertices. Suppose that for every finite set
-$F\subseteq V$ the induced subgraph $G[F]$ of {prf:ref}`def-subgraph` has a colouring with $k$
-colours. Then $G$ has a colouring with $k$ colours.
+Let $k\in\mathbb{N}$ and let $G$ be a graph with a countable set $V$ of vertices. Suppose that for every finite
+set $F\subseteq V$ the induced subgraph $G[F]$ is $k$-colourable. Then $G$ is $k$-colourable.
 :::
 
 :::{prf:proof}
 If $V$ is finite, take $F=V$. Otherwise let $v_0,v_1,v_2,\dots$ be an
 enumeration of $V$ without repetitions. For $n\in\mathbb{N}$ let $V_n=\{v_i:i<n\}$, and let
-$E_n$ be the set of the colourings with $k$ colours of $G[V_n]$. The set $E_n$ is finite, and by hypothesis it
+$E_n$ be the set of the $k$-colourings of $G[V_n]$. The set $E_n$ is finite, and by hypothesis it
 is nonempty. The restriction to $V_n$ of a colouring in $E_{n+1}$ belongs to $E_n$. By
 {prf:ref}`cor-koenig-inverse-sequences` there are $c_n\in E_n$ such that $c_n$ is the
 restriction of $c_{n+1}$ for every $n$. Let $c\colon V\to\{1,\dots,k\}$ be the map whose

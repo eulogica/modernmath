@@ -179,7 +179,7 @@ element of $B$.
 :::
 
 A bipartition is the same as a colouring of the vertices with two colours in which adjacent vertices have
-different colours. It need not be unique: in an edgeless graph every partition of the vertices into two sets is
+different colours ({prf:ref}`def-graph-colouring`). It need not be unique: in an edgeless graph every partition of the vertices into two sets is
 a bipartition. A graph is bipartite if and only if it has no cycle of odd length
 ({prf:ref}`thm-bipartite-odd-cycles`).
 
