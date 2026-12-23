@@ -104,6 +104,11 @@ stem	primary	secondary	note
 11-number-theory/05-progression-free-sets	11B25	11B30	Freiman homomorphisms (11B30)
 11-number-theory/06-corners-and-roth-theorem	11B25	05C35 11B30	the proof with the triangle removal lemma (05C35); Freiman homomorphisms (11B30)
 11-number-theory/07-behrend-construction	11B25	05C35	a bound for the triangle removal lemma (05C35)
+11-number-theory/08-plunnecke-ruzsa-inequality	11B30	11B13 11P70	sums of sets (11B13); sets with small sumsets (11P70)
+11-number-theory/09-approximate-groups	11B30	11P70 20N99	sets with small product sets (11P70); approximate groups (20N99)
+11-number-theory/10-additive-energy	11B30	11B13	sums of sets (11B13)
+11-number-theory/11-subset-sums	11B30	11B75	subset sums (11B75)
+11-number-theory/12-very-small-doubling	11B30	11P70 20D60	sets with small product sets (11P70); finite subsets of groups (20D60)
 12-field-theory/01-real-closed-fields	12D15	12J15 03C10	Tarski–Seidenberg under quantifier elimination
 12-field-theory/02-ordered-fields	12J15	12D15	
 12-field-theory/03-topological-fields	12J10	12J05 12J20	
@@ -232,6 +237,7 @@ stem	primary	secondary	note
 46-functional-analysis/87-bornologies	46A17	54E35 54A05 54H11	bornologies, bornologous maps, and products (46A17); bornologies of the bounded sets of a metric (54E35); compact sets of topological spaces (54A05); bornological groups (54H11)
 46-functional-analysis/81-dual-pairs	46A20	46A22 46A55	
 46-functional-analysis/82-barrelled-spaces	46A08	46A32	Montel spaces have no class of their own
+46-functional-analysis/85-weak-operator-topology	46A32	47L05 46C05	spaces of continuous linear maps with the weak operator topology
 46-functional-analysis/03-extreme-points	46A55	46B20	the Krein–Milman theorem, not the Krein–Milman property (46B22)
 46-functional-analysis/68-choquet-theory	46A55	52A07	
 46-functional-analysis/69-boundary-measures	46A55	28A12 28C15 03E35	
@@ -260,6 +266,7 @@ stem	primary	secondary	note
 46-functional-analysis/72-free-banach-lattices	46B42	46A40 46M15 46M40	
 46-functional-analysis/74-projective-banach-lattices	46B42	46E05 46M10 54C55	
 46-functional-analysis/20-hilbert-spaces	46C05		
+46-functional-analysis/84-finite-dimensional-inner-product-spaces	46C05	15A63 15B10	orthonormal bases, unitary and orthogonal matrices (15B10)
 46-functional-analysis/83-reproducing-kernels	46E22	46C05	
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
@@ -275,6 +282,7 @@ stem	primary	secondary	note
 46-functional-analysis/31-normal-functionals	46L10	46L30	
 46-functional-analysis/32-w-star-algebras	46L10	46L05	Sakai's characterisation, the enveloping von Neumann algebra
 46-functional-analysis/33-abelian-von-neumann	46L10		
+46-functional-analysis/86-standard-subspaces	46L10	46C05 47B25	real subspaces of complex Hilbert spaces and their Tomita operators
 46-functional-analysis/34-comparison-projections	46L10		
 46-functional-analysis/35-type-classification	46L10	46L36	
 46-functional-analysis/36-von-neumann-tensor-products	46L10	46L06	
@@ -311,6 +319,7 @@ stem	primary	secondary	note
 46-functional-analysis/61-operator-algebra-classification	46L35	46L40 46L36 03E15	Borel complexity of isomorphism of separable operator algebras
 47-operator-theory/01-invertible-operators	47A05	47A10	invertible operators, one-sided inverses and the spectrum of an operator (47A10)
 47-operator-theory/02-fredholm-operators	47A53	47B07	
+47-operator-theory/06-tensor-products-operators	47A80	46M05 46C05	
 47-operator-theory/03-compact-operators	47B07	47A10 47A53	the Riesz theory of compact operators and the Fredholm alternative; their spectrum (47A10)
 47-operator-theory/04-hilbert-space-operators	47B02	47A05 47B15 47B65 47A35 46C05	
 47-operator-theory/05-unbounded-operators	47B25	47A05 46C05	partially defined operators; after the bounded ones, which it uses

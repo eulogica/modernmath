@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 7642 | 93 | 0 | 7735 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 7880 | 93 | 0 | 7973 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -158,6 +158,7 @@ group.
 | `AccPt.isSuccLimit` | Mathlib | theorem | `Mathlib/Topology/Order/SuccPred.lean`, line 113 | `prop:order-topology-ordinals` | Mathlib |  |
 | `AccPt.map` | Mathlib | theorem | `Mathlib/Topology/DerivedSet.lean`, line 24 | `prop:derived-sets` | Mathlib |  |
 | `AccPt.nhds_inter` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 65 | `prop:derived-sets-t1`, `prop:preperfect-basic` | Mathlib |  |
+| `AddDissociated.randomisation` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Randomisation.lean`, line 33 | `lem:dissociated-randomisation` | Mathlib |  |
 | `AddMonoidHom.continuous_extension` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 235 | `thm:raikov-completion` | Mathlib |  |
 | `AddMonoidHom.extension` | Mathlib | def | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 218 | `thm:raikov-completion`, `thm:weil-completion` | Mathlib |  |
 | `AddMonoidHom.extension_coe` | Mathlib | theorem | `Mathlib/Topology/Algebra/GroupCompletion.lean`, line 230 | `thm:raikov-completion` | Mathlib |  |
@@ -639,6 +640,20 @@ group.
 | `CauchySeq.isBounded_range` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Bounded.lean`, line 251 | `prop:cauchy-sequences` | Mathlib |  |
 | `CauchySeq.totallyBounded_range` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Cauchy.lean`, line 771 | `prop:quasi-complete`, `prop:totally-bounded-uniform`, `prop:tvs-totally-bounded-sets` | Mathlib |  |
 | `Classical.allZFSetDefinable` | Mathlib | def | `Mathlib/SetTheory/ZFC/Basic.lean`, line 154 | `rem:zfset-mathlib` | Mathlib |  |
+| `ClosedSubmodule.inner_real_eq_re_inner` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 81 | `prop:underlying-real-hilbert-space` | Mathlib |  |
+| `ClosedSubmodule.involutive_mulI` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 142 | `prop:symplectic-complement` | Mathlib |  |
+| `ClosedSubmodule.mem_symplComp_iff` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 102 | `def:symplectic-complement` | Mathlib |  |
+| `ClosedSubmodule.mulI` | Mathlib | abbrev | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 92 | `prop:symplectic-complement` | Mathlib |  |
+| `ClosedSubmodule.mulI_inf` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 153 | `prop:symplectic-complement` | Mathlib |  |
+| `ClosedSubmodule.mulI_mulI_eq` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 131 | `prop:symplectic-complement` | Mathlib |  |
+| `ClosedSubmodule.mulI_orthogonal` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 122 | `prop:symplectic-complement` | Mathlib |  |
+| `ClosedSubmodule.mulI_orthogonal_eq_symplComp` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 115 | `prop:symplectic-complement` | Mathlib |  |
+| `ClosedSubmodule.mulI_sup` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 149 | `prop:symplectic-complement` | Mathlib |  |
+| `ClosedSubmodule.mulI_symplComp` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 126 | `prop:symplectic-complement` | Mathlib |  |
+| `ClosedSubmodule.symplComp` | Mathlib | abbrev | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 97 | `def:symplectic-complement` | Mathlib |  |
+| `ClosedSubmodule.symplComp_inf` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 164 | `prop:symplectic-complement` | Mathlib |  |
+| `ClosedSubmodule.symplComp_sup` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 158 | `prop:symplectic-complement` | Mathlib |  |
+| `ClosedSubmodule.symplComp_symplComp_eq` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 146 | `prop:symplectic-complement` | Mathlib |  |
 | `ClusterPt` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 279 | `def:cluster-point` | Mathlib |  |
 | `ClusterPt.exists_seq_tendsto` | Mathlib | theorem | `Mathlib/Topology/Bases.lean`, line 751 | `thm:cluster-point-subsequence` | Mathlib |  |
 | `ClusterPt.mono` | Mathlib | theorem | `Mathlib/Topology/ClusterPt.lean`, line 113 | `prop:cluster-points` | Mathlib |  |
@@ -720,6 +735,9 @@ group.
 | `CompletelyRegularSpace.of_isTopologicalBasis_clopens` | Mathlib | theorem | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 204 | `prop:zero-dimensional-spaces` | Mathlib |  |
 | `CompletelyRegularSpace.zeroDimensionalSpace_of_cardinalMk_lt_continuum` | Mathlib | theorem | `Mathlib/Topology/Separation/CompletelyRegular.lean`, line 210 | `prop:small-completely-regular`, `prop:totally-separated-spaces` | Mathlib |  |
 | `Complex.isAlgClosed` | Mathlib | instance | `Mathlib/Analysis/Complex/Polynomial/Basic.lean`, line 56 | `thm:lefschetz-principle` | Mathlib |  |
+| `Complex.isometryOfOrthonormal` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 887 | `ex:finite-orthonormal-bases` | Mathlib |  |
+| `Complex.isometryOfOrthonormal_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 903 | `ex:finite-orthonormal-bases` | Mathlib |  |
+| `Complex.orthonormalBasisOneI` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 860 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `Computability.Encoding` | Mathlib | structure | `Mathlib/Computability/Encoding.lean`, line 38 | `def:encoding-words` | Mathlib |  |
 | `Computability.Encoding.card_le_aleph0` | Mathlib | theorem | `Mathlib/Computability/Encoding.lean`, line 183 | `prop:encodings-examples` | Mathlib |  |
 | `Computability.Encoding.encode_injective` | Mathlib | theorem | `Mathlib/Computability/Encoding.lean`, line 48 | `def:encoding-words` | Mathlib |  |
@@ -884,6 +902,7 @@ group.
 | `ContinuousLinearMap.IsPositive.spectrumRestricts` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StarOrder.lean`, line 37 | `prop:positive-spectrum` | Mathlib |  |
 | `ContinuousLinearMap.IsStarNormal.ker_adjoint_eq_ker` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 432 | `prop:normal-operators` | Mathlib |  |
 | `ContinuousLinearMap.IsStarNormal.orthogonal_range` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 440 | `prop:normal-operators` | Mathlib |  |
+| `ContinuousLinearMap.WOTofCLM` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 434 | `prop:wot-comparison` | Mathlib |  |
 | `ContinuousLinearMap.abs` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Abs.lean`, line 51 | `def:operator-absolute-value` | Mathlib |  |
 | `ContinuousLinearMap.abs_abs` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Abs.lean`, line 74 | `prop:operator-absolute-value` | Mathlib |  |
 | `ContinuousLinearMap.abs_adjoint_comp_self` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Abs.lean`, line 139 | `prop:operator-absolute-value` | Mathlib |  |
@@ -934,6 +953,8 @@ group.
 | `ContinuousLinearMap.isUnit_of_forall_le_norm_inner_map` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 446 | `lem:coercive-invertible` | Mathlib |  |
 | `ContinuousLinearMap.ker_abs` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Abs.lean`, line 104 | `prop:operator-absolute-value` | Mathlib |  |
 | `ContinuousLinearMap.ker_adjoint_comp_self` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 229 | `prop:hilbert-adjoint` | Mathlib |  |
+| `ContinuousLinearMap.lTensor` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 559 | `thm:tensor-product-operators` | Mathlib |  |
+| `ContinuousLinearMap.lTensor_comp_rTensor` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 702 | `prop:tensor-operator-rules` | Mathlib |  |
 | `ContinuousLinearMap.le_def` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 478 | `def:positive-operator` | Mathlib |  |
 | `ContinuousLinearMap.lipschitz` | Mathlib | alias | `Mathlib/Analysis/Normed/Operator/NNNorm.lean`, line 140 | `prop:bounded-operators` | Mathlib |  |
 | `ContinuousLinearMap.mem_invtSubmodule_adjoint_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 496 | `prop:invariant-subspaces` | Mathlib |  |
@@ -943,14 +964,18 @@ group.
 | `ContinuousLinearMap.norm_adjoint_comp_self` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 281 | `prop:bh-cstar-algebra`, `prop:hilbert-adjoint` | Mathlib |  |
 | `ContinuousLinearMap.norm_eq_iInf_range_iff_adjoint_apply_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 205 | `prop:least-squares` | Mathlib |  |
 | `ContinuousLinearMap.norm_eq_iSup_rayleighQuotient` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Rayleigh.lean`, line 120 | `prop:rayleigh-norm` | Mathlib |  |
+| `ContinuousLinearMap.norm_lTensor_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 591 | `thm:tensor-product-operators` | Mathlib |  |
 | `ContinuousLinearMap.norm_map_iff_adjoint_comp_self` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 853 | `prop:isometries-unitaries` | Mathlib |  |
 | `ContinuousLinearMap.norm_map_le_norm_iff_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 516 | `prop:hilbert-positive-operators` | Mathlib |  |
 | `ContinuousLinearMap.norm_map_le_norm_map_iff_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 508 | `prop:hilbert-positive-operators` | Mathlib |  |
+| `ContinuousLinearMap.norm_rTensor_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 531 | `thm:tensor-product-operators` | Mathlib |  |
 | `ContinuousLinearMap.opNorm` | Mathlib | def | `Mathlib/Analysis/Normed/Operator/Basic.lean`, line 170 | `def:operator-norm` | Mathlib |  |
 | `ContinuousLinearMap.opNorm_le_of_re_inner_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearMap.lean`, line 412 | `lem:operator-norm-inner` | Mathlib |  |
 | `ContinuousLinearMap.orthogonal_ker` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 189 | `prop:hilbert-adjoint` | Mathlib |  |
 | `ContinuousLinearMap.orthogonal_mem_invtSubmodule` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 489 | `prop:invariant-subspaces` | Mathlib |  |
 | `ContinuousLinearMap.orthogonal_range` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 199 | `prop:hilbert-adjoint` | Mathlib |  |
+| `ContinuousLinearMap.rTensor` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 493 | `thm:tensor-product-operators` | Mathlib |  |
+| `ContinuousLinearMap.rTensor_comp_lTensor` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 705 | `prop:tensor-operator-rules` | Mathlib |  |
 | `ContinuousLinearMap.rayleighQuotient` | Mathlib | abbrev | `Mathlib/Analysis/InnerProductSpace/Rayleigh.lean`, line 56 | `prop:rayleigh-norm` | Mathlib |  |
 | `ContinuousLinearMap.rayleighQuotient_le_norm` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Rayleigh.lean`, line 112 | `prop:rayleigh-norm` | Mathlib |  |
 | `ContinuousLinearMap.spectralRadius_eq_eNorm` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Rayleigh.lean`, line 182 | `prop:rayleigh-norm` | Mathlib |  |
@@ -959,8 +984,35 @@ group.
 | `ContinuousLinearMap.toNormedAlgebra` | Mathlib | instance | `Mathlib/Analysis/Normed/Operator/Basic.lean`, line 421 | `prop:bh-cstar-algebra` | Mathlib |  |
 | `ContinuousLinearMap.toPMap_adjoint_eq_adjoint_toPMap_of_dense` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearPMap.lean`, line 211 | `prop:unbounded-adjoint-bounded` | Mathlib |  |
 | `ContinuousLinearMap.topologicalSpace` | Mathlib | instance | `Mathlib/Topology/Algebra/Module/Spaces/ContinuousLinearMap.lean`, line 71 | `def:s-topology` | Mathlib |  |
-| `ContinuousLinearMapWOT.continuous_iff` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean`, line 71 | `prop:adjoint-wot-continuous` | Mathlib |  |
-| `ContinuousLinearMapWOT.star_apply` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean`, line 83 | `prop:adjoint-wot-continuous` | Mathlib |  |
+| `ContinuousLinearMapWOT` | Mathlib | structure | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 57 | `def:operator-topologies`, `def:weak-operator-topology` | Mathlib |  |
+| `ContinuousLinearMapWOT.comp` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 464 | `prop:wot-composition` | Mathlib |  |
+| `ContinuousLinearMapWOT.continuousAt_iff` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean`, line 63 | `prop:wot-hilbert` | Mathlib |  |
+| `ContinuousLinearMapWOT.continuous_dual_apply` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 330 | `def:weak-operator-topology`, `prop:wot-convergence` | Mathlib |  |
+| `ContinuousLinearMapWOT.continuous_iff` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean`, line 71 | `def:operator-topologies`, `prop:adjoint-wot-continuous`, `prop:wot-hilbert` | Mathlib |  |
+| `ContinuousLinearMapWOT.continuous_ofCLM` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 428 | `prop:wot-comparison` | Mathlib |  |
+| `ContinuousLinearMapWOT.continuous_of_dual_apply_continuous` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 334 | `prop:wot-convergence` | Mathlib |  |
+| `ContinuousLinearMapWOT.continuous_postcomp` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 499 | `prop:wot-composition` | Mathlib |  |
+| `ContinuousLinearMapWOT.continuous_precomp` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 486 | `prop:wot-composition` | Mathlib |  |
+| `ContinuousLinearMapWOT.ext_dual` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 229 | `prop:wot-convergence` | Mathlib |  |
+| `ContinuousLinearMapWOT.ext_inner` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean`, line 38 | `prop:wot-hilbert` | Mathlib |  |
+| `ContinuousLinearMapWOT.hasBasis_seminorms` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 410 | `prop:wot-seminorms` | Mathlib |  |
+| `ContinuousLinearMapWOT.inducingFn` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 311 | `def:weak-operator-topology` | Mathlib |  |
+| `ContinuousLinearMapWOT.instContinuousSMul` | Mathlib | instance | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 370 | `prop:wot-seminorms` | Mathlib |  |
+| `ContinuousLinearMapWOT.instIsTopologicalAddGroup` | Mathlib | instance | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 375 | `prop:wot-seminorms` | Mathlib |  |
+| `ContinuousLinearMapWOT.instLocallyConvexSpace` | Mathlib | instance | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 414 | `prop:wot-seminorms` | Mathlib |  |
+| `ContinuousLinearMapWOT.instT3Space` | Mathlib | instance | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 359 | `prop:wot-convergence` | Mathlib |  |
+| `ContinuousLinearMapWOT.instTopologicalSpace` | Mathlib | instance | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 323 | `def:weak-operator-topology` | Mathlib |  |
+| `ContinuousLinearMapWOT.isEmbedding_inducingFn` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 342 | `prop:wot-convergence` | Mathlib |  |
+| `ContinuousLinearMapWOT.isInducing_inducingFn` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 339 | `prop:wot-convergence` | Mathlib |  |
+| `ContinuousLinearMapWOT.le_nhds_iff_forall_dual_apply_le_nhds` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 355 | `prop:wot-convergence` | Mathlib |  |
+| `ContinuousLinearMapWOT.postcompCLM` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 525 | `prop:wot-composition` | Mathlib |  |
+| `ContinuousLinearMapWOT.precompCLM` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 517 | `prop:wot-composition` | Mathlib |  |
+| `ContinuousLinearMapWOT.seminorm` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 392 | `prop:wot-seminorms` | Mathlib |  |
+| `ContinuousLinearMapWOT.seminormFamily` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 402 | `prop:wot-seminorms` | Mathlib |  |
+| `ContinuousLinearMapWOT.star_apply` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean`, line 83 | `prop:adjoint-wot-continuous`, `prop:wot-hilbert` | Mathlib |  |
+| `ContinuousLinearMapWOT.tendsto_iff_forall_dual_apply_tendsto` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 350 | `prop:wot-convergence` | Mathlib |  |
+| `ContinuousLinearMapWOT.tendsto_iff_forall_inner_apply_tendsto` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean`, line 47 | `def:operator-topologies`, `prop:wot-hilbert` | Mathlib |  |
+| `ContinuousLinearMapWOT.withSeminorms` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/WeakOperatorTopology.lean`, line 405 | `prop:wot-seminorms` | Mathlib |  |
 | `ContinuousMap.abs_mem_subalgebra_closure` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/StoneWeierstrass.lean`, line 115 | `prop:closed-subalgebra-lattice` | Mathlib |  |
 | `ContinuousMap.coev` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 466 | `def:curried-map` | Mathlib |  |
 | `ContinuousMap.compStarAlgHom'` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Star.lean`, line 91 | `thm:homomorphisms-continuous` | Mathlib |  |
@@ -1072,6 +1124,11 @@ group.
 | `Countable.LindelofSpace` | Mathlib | instance | `Mathlib/Topology/Compactness/Lindelof.lean`, line 669 | `prop:lindelof-spaces` | Mathlib |  |
 | `CountablyCompactSpace` | Mathlib | class | `Mathlib/Topology/Compactness/CountablyCompact.lean`, line 64 | `def:countably-compact` | Mathlib |  |
 | `CovBy` | Mathlib | def | `Mathlib/Order/Defs/PartialOrder.lean`, line 160 | `def:order-topology`, `thm:koenig-ordered-sets` | Mathlib |  |
+| `CovBySMul` | Mathlib | def | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 38 | `def:covered-by-translates` | Mathlib |  |
+| `CovBySMul.mono` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 53 | `prop:covered-by-translates` | Mathlib |  |
+| `CovBySMul.of_subset` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 44 | `prop:covered-by-translates` | Mathlib |  |
+| `CovBySMul.subset` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 80 | `prop:covered-by-translates` | Mathlib |  |
+| `CovBySMul.trans` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 56 | `prop:covered-by-translates` | Mathlib |  |
 | `DFA` | Mathlib | structure | `Mathlib/Computability/DFA.lean`, line 59 | `def:finite-automaton` | Mathlib |  |
 | `DFA.accepts` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 124 | `def:finite-automaton` | Mathlib |  |
 | `DFA.acceptsFrom` | Mathlib | def | `Mathlib/Computability/DFA.lean`, line 118 | `def:finite-automaton` | Mathlib |  |
@@ -1179,6 +1236,9 @@ group.
 | `DirectLimit.mk_eq_of_forall_lift_mk_eq` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/DirectLimit.lean`, line 88 | `prop:direct-limit-cardinality` | Mathlib |  |
 | `DirectLimit.mk_le_of_aleph0_le` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/DirectLimit.lean`, line 53 | `prop:direct-limit-cardinality` | Mathlib |  |
 | `DirectLimit.mk_le_sum` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/DirectLimit.lean`, line 48 | `prop:direct-limit-cardinality` | Mathlib |  |
+| `DirectSum.IsInternal.collectedOrthonormalBasis` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 999 | `prop:orthonormal-basis-direct-sum` | Mathlib |  |
+| `DirectSum.IsInternal.isometryL2OfOrthogonalFamily` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 264 | `prop:orthonormal-basis-direct-sum` | Mathlib |  |
+| `DirectSum.IsInternal.subordinateOrthonormalBasis` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1093 | `prop:orthonormal-basis-direct-sum` | Mathlib |  |
 | `DirectedOn` | Mathlib | def | `Mathlib/Order/Directed.lean`, line 51 | `def:scott-topology` | Mathlib |  |
 | `DiscreteQuotient` | Mathlib | structure | `Mathlib/Topology/DiscreteQuotient.lean`, line 77 | `def:discrete-quotient` | Mathlib |  |
 | `DiscreteQuotient.comap` | Mathlib | def | `Mathlib/Topology/DiscreteQuotient.lean`, line 178 | `prop:discrete-quotients` | Mathlib |  |
@@ -1300,6 +1360,10 @@ group.
 | `Equiv.toUniformEquivOfIsUniformInducing` | Mathlib | def | `Mathlib/Topology/UniformSpace/Equiv.lean`, line 431 | `prop:uniform-embeddings` | Mathlib |  |
 | `Equivalence.eqvGen_eq` | Mathlib | theorem | `Mathlib/Logic/Relation.lean`, line 1036 | `prop:relation-closures` | Mathlib |  |
 | `EuclideanSpace` | Mathlib | abbrev | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 113 | `def:hilbert-sum`, `ex:hilbert-spaces` | Mathlib |  |
+| `EuclideanSpace.basisFun` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 789 | `ex:finite-orthonormal-bases` | Mathlib |  |
+| `EuclideanSpace.dist_eq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 179 | `ex:finite-orthonormal-bases` | Mathlib |  |
+| `EuclideanSpace.norm_eq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 160 | `ex:finite-orthonormal-bases` | Mathlib |  |
+| `EuclideanSpace.orthonormal_single` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 332 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `ExtremallyDisconnected` | Mathlib | class | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 45 | `def:extremally-disconnected` | Mathlib |  |
 | `ExtremallyDisconnected.disjoint_closure_of_disjoint_isOpen` | Mathlib | lemma | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 209 | `prop:extremally-disconnected-criteria` | Mathlib |  |
 | `ExtremallyDisconnected.homeoCompactToT2` | Mathlib | def | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 248 | `lem:irreducible-homeomorphism` | Mathlib |  |
@@ -1375,6 +1439,7 @@ group.
 | `Finite.to_wellFoundedLT` | Mathlib | instance | `Mathlib/Data/Fintype/Card.lean`, line 450 | `prop:finite-ordinals` | Mathlib |  |
 | `FiniteDimensional.completeSpace` | Mathlib | theorem | `Mathlib/Topology/Algebra/Module/FiniteDimension.lean`, line 542 | `ex:hilbert-spaces`, `prop:adjoint-finite-dimensional`, `thm:finite-dimensional-norms`, `thm:orthonormal-basis-existence` | Mathlib |  |
 | `FiniteDimensional.of_isCompact_closedBall₀` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/FiniteDimension.lean`, line 474 | `thm:riesz-compact-ball` | Mathlib |  |
+| `FiniteDimensional.orthonormalBasisSingleton` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1284 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `FiniteDimensional.proper` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/FiniteDimension.lean`, line 552 | `thm:riesz-compact-ball` | Mathlib |  |
 | `FiniteDimensional.proper_rclike` | Mathlib | theorem | `Mathlib/Analysis/RCLike/Lemmas.lean`, line 72 | `thm:heine-borel` | Mathlib |  |
 | `Finpartition.IsEquipartition` | Mathlib | def | `Mathlib/Order/Partition/Equipartition.lean`, line 39 | `def:uniform-partition` | Mathlib |  |
@@ -1413,21 +1478,47 @@ group.
 | `Finset.all_card_le_biUnion_card_iff_existsInjective'` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Finite.lean`, line 242 | `lem:hall-finite` | Mathlib |  |
 | `Finset.all_card_le_biUnion_card_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 116 | `thm:hall-selection` | Mathlib |  |
 | `Finset.card_biUnion_le_of_intersecting` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Kleitman.lean`, line 39 | `thm:union-intersecting-families` | Mathlib |  |
+| `Finset.card_choose_two_lt_card_subsetSum_of_nonneg` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/SubsetSum.lean`, line 106 | `thm:subset-sums-positive` | Mathlib |  |
+| `Finset.card_div_mul_le_card_div_mul_card_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 210 | `thm:ruzsa-triangle-inequality-sums` | Mathlib |  |
+| `Finset.card_inter_smul` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 49 | `prop:representation-function` | Mathlib |  |
+| `Finset.card_inv_mul_of_doubling_lt_three_halves` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 289 | `thm:doubling-three-halves` | Mathlib |  |
 | `Finset.card_le_card_diffs` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 399 | `cor:marica-schonheim` | Mathlib |  |
 | `Finset.card_le_card_mul_left` | Mathlib | theorem | `Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean`, line 1162 | `prop:sumset-size` | Mathlib |  |
 | `Finset.card_le_card_mul_right` | Mathlib | theorem | `Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean`, line 1195 | `prop:sumset-size` | Mathlib |  |
 | `Finset.card_le_card_shatterer` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 114 | `thm:number-shattered-sets`, `thm:sauer-shelah` | Mathlib |  |
 | `Finset.card_memberSubfamily_add_card_nonMemberSubfamily` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 84 | `prop:down-compression` | Mathlib |  |
+| `Finset.card_mul_finset_lt_two` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 723 | `thm:doubling-less-than-two` | Mathlib |  |
 | `Finset.card_mul_le` | Mathlib | theorem | `Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean`, line 348 | `prop:sumset-size` | Mathlib |  |
 | `Finset.card_shatterer_le_sum_vcDim` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 197 | `thm:sauer-shelah` | Mathlib |  |
+| `Finset.card_smul_inter_smul` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 39 | `prop:representation-function` | Mathlib |  |
+| `Finset.card_sq_le_card_mul_mulEnergy` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Energy.lean`, line 140 | `thm:energy-product-set` | Mathlib |  |
+| `Finset.card_succ_choose_two_lt_card_subsetSum_of_pos` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/SubsetSum.lean`, line 95 | `thm:subset-sums-positive` | Mathlib |  |
 | `Finset.card_truncatedInf_union_add_card_truncatedInf_sups` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 324 | `prop:truncated-infimum` | Mathlib |  |
 | `Finset.card_truncatedSup_union_add_card_truncatedSup_infs` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 310 | `prop:truncated-infimum` | Mathlib |  |
 | `Finset.compl_truncatedSup` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 300 | `prop:truncated-infimum` | Mathlib |  |
+| `Finset.convolution` | Mathlib | def | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 36 | `def:representation-function` | Mathlib |  |
+| `Finset.convolution_inv` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 100 | `prop:representation-function` | Mathlib |  |
+| `Finset.convolution_le_card_left` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 90 | `prop:representation-function` | Mathlib |  |
+| `Finset.convolution_le_card_right` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 95 | `prop:representation-function` | Mathlib |  |
+| `Finset.convolution_op_smul_eq_convolution_mul_inv` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 118 | `prop:representation-function` | Mathlib |  |
+| `Finset.convolution_pos` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 77 | `prop:representation-function` | Mathlib |  |
+| `Finset.convolution_univ` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 131 | `prop:representation-function` | Mathlib |  |
+| `Finset.divConst` | Mathlib | def | `Mathlib/Combinatorics/Additive/DoublingConst.lean`, line 46 | `def:doubling-constant` | Mathlib |  |
+| `Finset.divConst_le_card` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/DoublingConst.lean`, line 139 | `prop:doubling-constant` | Mathlib |  |
+| `Finset.divConst_le_inv_dens` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/DoublingConst.lean`, line 155 | `prop:doubling-constant` | Mathlib |  |
+| `Finset.divConst_le_mulConst_sq` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/DoublingConst.lean`, line 191 | `cor:doubling-and-difference` | Mathlib |  |
+| `Finset.doubling_lt_golden_ratio` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 378 | `thm:doubling-golden-ratio` | Mathlib |  |
+| `Finset.doubling_lt_three_halves` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 324 | `thm:doubling-three-halves` | Mathlib |  |
+| `Finset.doubling_lt_two` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 790 | `thm:doubling-less-than-two` | Mathlib |  |
 | `Finset.dualFamily` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/DualVC.lean`, line 59 | `def:dual-family` | Mathlib |  |
 | `Finset.erdos_ko_rado` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/KruskalKatona.lean`, line 346 | `thm:erdos-ko-rado` | Mathlib |  |
 | `Finset.exists_shatters_of_dualFamily_shatters` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/DualVC.lean`, line 114 | `thm:dual-vc-dimension` | Mathlib |  |
+| `Finset.exists_subset_mulSpan_card_le_of_forall_mulDissociated` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 139 | `thm:maximal-dissociated-set` | Mathlib |  |
 | `Finset.falling` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 127 | `lem:sets-below-antichain` | Mathlib |  |
 | `Finset.geomSum_lt_geomSum_iff_toColex_lt_toColex` | Mathlib | lemma | `Mathlib/Combinatorics/Colex.lean`, line 507 | `prop:colex-binary` | Mathlib |  |
+| `Finset.invMulSubgroup` | Mathlib | def | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 155 | `thm:doubling-three-halves` | Mathlib |  |
+| `Finset.invMulSubgroup_eq_inv_mul` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 197 | `thm:doubling-three-halves` | Mathlib |  |
+| `Finset.invMulSubgroup_eq_mul_inv` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 199 | `thm:doubling-three-halves` | Mathlib |  |
 | `Finset.isLowerSet_shatterer` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 93 | `prop:shattering` | Mathlib |  |
 | `Finset.iterated_kk` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/KruskalKatona.lean`, line 286 | `cor:kruskal-katona-iterated` | Mathlib |  |
 | `Finset.kruskal_katona` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/KruskalKatona.lean`, line 269 | `thm:kruskal-katona` | Mathlib |  |
@@ -1435,6 +1526,8 @@ group.
 | `Finset.le_card_diffs_mul_card_diffs` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 387 | `cor:marica-schonheim` | Mathlib |  |
 | `Finset.le_card_falling_div_choose` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 175 | `lem:sets-below-antichain` | Mathlib |  |
 | `Finset.le_card_infs_mul_card_sups` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 338 | `cor:meets-and-joins` | Mathlib |  |
+| `Finset.le_card_mul_mul_mulEnergy` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Energy.lean`, line 152 | `cor:small-doubling-large-energy`, `thm:energy-product-set` | Mathlib |  |
+| `Finset.le_mulEnergy` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Energy.lean`, line 87 | `prop:additive-energy` | Mathlib |  |
 | `Finset.le_truncatedSup` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 140 | `prop:truncated-infimum` | Mathlib |  |
 | `Finset.local_lubell_yamamoto_meshalkin_inequality_div` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 94 | `lem:local-lym` | Mathlib |  |
 | `Finset.local_lubell_yamamoto_meshalkin_inequality_mul` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 67 | `lem:local-lym` | Mathlib |  |
@@ -1444,16 +1537,49 @@ group.
 | `Finset.mem_upShadow_iterate_iff_exists_sdiff` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 248 | `prop:shadow-properties` | Mathlib |  |
 | `Finset.memberSubfamily` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 51 | `def:down-compression` | Mathlib |  |
 | `Finset.mul` | Mathlib | def | `Mathlib/Algebra/Group/Pointwise/Finset/Basic.lean`, line 323 | `def:sumset` | Mathlib |  |
+| `Finset.mulConst` | Mathlib | def | `Mathlib/Combinatorics/Additive/DoublingConst.lean`, line 37 | `def:doubling-constant` | Mathlib |  |
+| `Finset.mulConst_inv_left` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/DoublingConst.lean`, line 208 | `prop:doubling-constant` | Mathlib |  |
+| `Finset.mulConst_inv_right` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/DoublingConst.lean`, line 107 | `prop:doubling-constant` | Mathlib |  |
+| `Finset.mulConst_le_card` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/DoublingConst.lean`, line 132 | `prop:doubling-constant` | Mathlib |  |
+| `Finset.mulConst_le_divConst_sq` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/DoublingConst.lean`, line 222 | `cor:doubling-and-difference` | Mathlib |  |
+| `Finset.mulConst_le_inv_dens` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/DoublingConst.lean`, line 150 | `prop:doubling-constant` | Mathlib |  |
 | `Finset.mulETransformLeft` | Mathlib | def | `Mathlib/Combinatorics/Additive/ETransform.lean`, line 114 | `lem:sumset-transform` | Mathlib |  |
 | `Finset.mulETransformLeft.card` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/ETransform.lean`, line 143 | `lem:sumset-transform` | Mathlib |  |
 | `Finset.mulETransformLeft.fst_mul_snd_subset` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/ETransform.lean`, line 131 | `lem:sumset-transform` | Mathlib |  |
 | `Finset.mulETransformRight` | Mathlib | def | `Mathlib/Combinatorics/Additive/ETransform.lean`, line 121 | `lem:sumset-transform` | Mathlib |  |
 | `Finset.mulETransformRight.card` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/ETransform.lean`, line 148 | `lem:sumset-transform` | Mathlib |  |
 | `Finset.mulETransformRight.fst_mul_snd_subset` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/ETransform.lean`, line 137 | `lem:sumset-transform` | Mathlib |  |
+| `Finset.mulEnergy` | Mathlib | def | `Mathlib/Combinatorics/Additive/Energy.lean`, line 56 | `def:additive-energy` | Mathlib |  |
+| `Finset.mulEnergy_comm` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Energy.lean`, line 167 | `prop:additive-energy` | Mathlib |  |
+| `Finset.mulEnergy_eq_sum_sq'` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Energy.lean`, line 125 | `prop:additive-energy` | Mathlib |  |
+| `Finset.mulEnergy_eq_zero_iff` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Energy.lean`, line 111 | `prop:additive-energy` | Mathlib |  |
+| `Finset.mulEnergy_mono` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Energy.lean`, line 78 | `prop:additive-energy` | Mathlib |  |
+| `Finset.mulEnergy_univ_left` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Energy.lean`, line 178 | `prop:additive-energy` | Mathlib |  |
+| `Finset.mulEnergy_univ_right` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Energy.lean`, line 195 | `prop:additive-energy` | Mathlib |  |
+| `Finset.mulSpan` | Mathlib | def | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 109 | `def:one-span` | Mathlib |  |
+| `Finset.mul_inv_eq_inv_mul_of_doubling_lt_two` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 139 | `lem:very-small-doubling` | Mathlib |  |
 | `Finset.nonMemberSubfamily` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Compression/Down.lean`, line 47 | `def:down-compression` | Mathlib |  |
+| `Finset.one_le_divConst` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/DoublingConst.lean`, line 124 | `prop:doubling-constant` | Mathlib |  |
+| `Finset.one_le_mulConst` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/DoublingConst.lean`, line 115 | `prop:doubling-constant` | Mathlib |  |
+| `Finset.op_smul_convolution_eq_convolution_smul` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 105 | `prop:representation-function` | Mathlib |  |
+| `Finset.op_smul_stabilizer_of_no_doubling` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 81 | `prop:no-doubling` | Mathlib |  |
 | `Finset.orderIsoColex` | Mathlib | def | `Mathlib/Combinatorics/Colex.lean`, line 542 | `prop:colex-binary` | Mathlib |  |
+| `Finset.pluennecke_petridis_inequality_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 122 | `lem:plunnecke-petridis` | Mathlib |  |
+| `Finset.pluennecke_ruzsa_inequality_pow_div` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 268 | `thm:plunnecke-ruzsa` | Mathlib |  |
+| `Finset.pluennecke_ruzsa_inequality_pow_div_pow_div` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 255 | `thm:plunnecke-ruzsa` | Mathlib |  |
+| `Finset.pluennecke_ruzsa_inequality_pow_div_pow_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 236 | `cor:doubling-and-difference`, `thm:plunnecke-ruzsa` | Mathlib |  |
+| `Finset.pluennecke_ruzsa_inequality_pow_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 262 | `thm:plunnecke-ruzsa` | Mathlib |  |
 | `Finset.rado_selection` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 67 | `thm:rado-selection` | Mathlib |  |
 | `Finset.rado_selection_subtype` | Mathlib | theorem | `Mathlib/Combinatorics/Compactness.lean`, line 91 | `thm:rado-selection` | Mathlib |  |
+| `Finset.ruzsa_covering_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/RuzsaCovering.lean`, line 35 | `lem:ruzsa-covering` | Mathlib |  |
+| `Finset.ruzsa_triangle_inequality_div_div_div` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 54 | `thm:ruzsa-triangle-inequality` | Mathlib |  |
+| `Finset.ruzsa_triangle_inequality_div_mul_div` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 203 | `thm:ruzsa-triangle-inequality-sums` | Mathlib |  |
+| `Finset.ruzsa_triangle_inequality_invMul_invMul_invMul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 75 | `thm:ruzsa-triangle-inequality` | Mathlib |  |
+| `Finset.ruzsa_triangle_inequality_invMul_mul_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 96 | `thm:ruzsa-triangle-inequality` | Mathlib |  |
+| `Finset.ruzsa_triangle_inequality_mulInv_mulInv_mulInv` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 69 | `thm:ruzsa-triangle-inequality` | Mathlib |  |
+| `Finset.ruzsa_triangle_inequality_mulInv_mul_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 90 | `thm:ruzsa-triangle-inequality` | Mathlib |  |
+| `Finset.ruzsa_triangle_inequality_mul_div_div` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 196 | `thm:ruzsa-triangle-inequality-sums` | Mathlib |  |
+| `Finset.ruzsa_triangle_inequality_mul_mul_mul` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean`, line 178 | `thm:ruzsa-triangle-inequality-sums` | Mathlib |  |
 | `Finset.shadow` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 61 | `def:shadow` | Mathlib |  |
 | `Finset.shadow_compls` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 303 | `prop:shadow-properties` | Mathlib |  |
 | `Finset.shadow_mono` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 89 | `prop:shadow-properties` | Mathlib |  |
@@ -1465,18 +1591,31 @@ group.
 | `Finset.shatters_empty` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 62 | `prop:shattering` | Mathlib |  |
 | `Finset.shatters_univ` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 75 | `prop:shattering` | Mathlib |  |
 | `Finset.slice` | Mathlib | def | `Mathlib/Data/Finset/Slice.lean`, line 116 | `def:set-family` | Mathlib |  |
+| `Finset.small_alternating_pow_of_small_tripling` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/SmallTripling.lean`, line 138 | `thm:small-tripling` | Mathlib |  |
+| `Finset.small_pow_of_small_tripling` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/SmallTripling.lean`, line 178 | `thm:small-tripling` | Mathlib |  |
+| `Finset.smul_convolution_eq_convolution_inv_mul` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 112 | `prop:representation-function` | Mathlib |  |
+| `Finset.smul_inv_mul_eq_inv_mul_opSMul` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 294 | `thm:doubling-three-halves` | Mathlib |  |
+| `Finset.smul_inv_mul_opSMul_eq_mul_of_doubling_lt_three_halves` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 285 | `thm:doubling-three-halves` | Mathlib |  |
+| `Finset.smul_stabilizer_of_no_doubling` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/VerySmallDoubling.lean`, line 76 | `prop:no-doubling` | Mathlib |  |
+| `Finset.subsetSum` | Mathlib | def | `Mathlib/Combinatorics/Additive/SubsetSum.lean`, line 37 | `def:subset-sum` | Mathlib |  |
+| `Finset.subsetSum_erase_zero` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/SubsetSum.lean`, line 53 | `prop:subset-sum` | Mathlib |  |
+| `Finset.subsetSum_mono` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/SubsetSum.lean`, line 50 | `prop:subset-sum` | Mathlib |  |
+| `Finset.subset_subsetSum` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/SubsetSum.lean`, line 46 | `prop:subset-sum` | Mathlib |  |
 | `Finset.truncatedInf` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 200 | `def:truncated-infimum` | Mathlib |  |
 | `Finset.truncatedInf_le` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 210 | `prop:truncated-infimum` | Mathlib |  |
 | `Finset.truncatedInf_of_isAntichain` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 232 | `prop:truncated-infimum` | Mathlib |  |
 | `Finset.truncatedSup` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 125 | `def:truncated-infimum` | Mathlib |  |
 | `Finset.truncatedSup_of_isAntichain` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/AhlswedeZhang.lean`, line 155 | `prop:truncated-infimum` | Mathlib |  |
+| `Finset.univ_convolution` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Convolution.lean`, line 127 | `prop:representation-function` | Mathlib |  |
 | `Finset.upShadow` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 186 | `def:shadow` | Mathlib |  |
 | `Finset.upShadow_compls` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 309 | `prop:shadow-properties` | Mathlib |  |
 | `Finset.upShadow_monotone` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/Shadow.lean`, line 198 | `prop:shadow-properties` | Mathlib |  |
+| `Finset.vadd_finset_subsetSum_subset_subsetSum_insert` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/SubsetSum.lean`, line 59 | `prop:subset-sum` | Mathlib |  |
 | `Finset.vcDim` | Mathlib | def | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 186 | `def:vc-dimension` | Mathlib |  |
 | `Finset.vcDim_compress_le` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 193 | `prop:vc-dimension` | Mathlib |  |
 | `Finset.vcDim_dualFamily_le` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/DualVC.lean`, line 159 | `thm:dual-vc-dimension` | Mathlib |  |
 | `Finset.vcDim_mono` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/Shatter.lean`, line 188 | `prop:vc-dimension` | Mathlib |  |
+| `Finset.zero_mem_subsetSum` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/SubsetSum.lean`, line 42 | `prop:subset-sum` | Mathlib |  |
 | `Finsets` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 413 | `def:hereditarily-finite-list` | Mathlib |  |
 | `Fintype.all_card_le_filter_rel_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 198 | `cor:hall-relations` | Mathlib |  |
 | `Fintype.all_card_le_rel_image_card_iff_exists_injective` | Mathlib | theorem | `Mathlib/Combinatorics/Hall/Basic.lean`, line 176 | `cor:hall-relations` | Mathlib |  |
@@ -2345,10 +2484,12 @@ group.
 | `InnerProductSpace.span_gramSchmidtNormed` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean`, line 282 | `thm:gram-schmidt` | Mathlib |  |
 | `InnerProductSpace.span_gramSchmidtNormed_range` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean`, line 294 | `cor:separable-orthonormal-basis` | Mathlib |  |
 | `InnerProductSpace.span_gramSchmidt_Iic` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean`, line 147 | `thm:gram-schmidt` | Mathlib |  |
+| `InnerProductSpace.symm_toEuclideanLin_rankOne` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1273 | `prop:rank-one-matrix` | Mathlib |  |
 | `InnerProductSpace.toDual` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Dual.lean`, line 136 | `prop:banach-hilbert-adjoint`, `thm:lax-milgram`, `thm:riesz-frechet` | Mathlib |  |
 | `InnerProductSpace.toDualMap` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Dual.lean`, line 67 | `thm:riesz-frechet` | Mathlib |  |
 | `InnerProductSpace.toDual_apply_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Dual.lean`, line 175 | `thm:riesz-frechet` | Mathlib |  |
 | `InnerProductSpace.toDual_symm_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Dual.lean`, line 178 | `thm:riesz-frechet` | Mathlib |  |
+| `InnerProductSpace.toMatrix_rankOne` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1260 | `prop:rank-one-matrix` | Mathlib |  |
 | `InnerProductSpace.toUniformConvexSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/Convex.lean`, line 35 | `ex:uniformly-convex-spaces` | Mathlib |  |
 | `InnerProductSpace.trace_rankOne` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Trace.lean`, line 51 | `cor:spectral-invariants` | Mathlib |  |
 | `InnerProductSpace.unique_continuousLinearMapOfBilin` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Dual.lean`, line 208 | `prop:bounded-sesquilinear-forms` | Mathlib |  |
@@ -2370,6 +2511,15 @@ group.
 | `IsAlgClosed.ringEquiv_of_equiv_of_char_eq` | Mathlib | theorem | `Mathlib/FieldTheory/IsAlgClosed/Classification.lean`, line 194 | `thm:steinitz-classification` | Mathlib |  |
 | `IsAntichain` | Mathlib | def | `Mathlib/Order/Antichain.lean`, line 43 | `def:set-family` | Mathlib |  |
 | `IsAntichain.sperner` | Mathlib | theorem | `Mathlib/Combinatorics/SetFamily/LYM.lean`, line 235 | `thm:sperner` | Mathlib |  |
+| `IsApproximateSubgroup` | Mathlib | structure | `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`, line 64 | `def:approximate-subgroup` | Mathlib |  |
+| `IsApproximateSubgroup.card_pow_le` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`, line 87 | `prop:approximate-subgroup` | Mathlib |  |
+| `IsApproximateSubgroup.image` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`, line 105 | `prop:approximate-subgroup` | Mathlib |  |
+| `IsApproximateSubgroup.mono` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`, line 81 | `prop:approximate-subgroup` | Mathlib |  |
+| `IsApproximateSubgroup.of_small_tripling` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`, line 128 | `thm:small-tripling-approximate` | Mathlib |  |
+| `IsApproximateSubgroup.one_le` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`, line 74 | `prop:approximate-subgroup` | Mathlib |  |
+| `IsApproximateSubgroup.pow_inter_pow` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`, line 170 | `thm:approximate-subgroup-intersection` | Mathlib |  |
+| `IsApproximateSubgroup.pow_inter_pow_covBySMul_sq_inter_sq` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`, line 142 | `thm:approximate-subgroup-intersection` | Mathlib |  |
+| `IsApproximateSubgroup.subgroup` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`, line 120 | `prop:approximate-subgroup` | Mathlib |  |
 | `IsBoundedLinearMap.isLinearMap_and_continuous_iff_isBoundedLinearMap` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean`, line 317 | `prop:bounded-operators` | Mathlib |  |
 | `IsCadlag` | Mathlib | structure | `Mathlib/Topology/Order/Cadlag.lean`, line 234 | `def:cadlag` | Mathlib |  |
 | `IsCadlag.continuous_comp₂` | Mathlib | lemma | `Mathlib/Topology/Order/Cadlag.lean`, line 258 | `prop:cadlag` | Mathlib |  |
@@ -3063,7 +3213,11 @@ group.
 | `LinearEquiv.continuous_symm` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 320 | `cor:inverse-mapping` | Mathlib |  |
 | `LinearEquiv.toContinuousLinearEquiv` | Mathlib | def | `Mathlib/Topology/Algebra/Module/FiniteDimension.lean`, line 372 | `thm:finite-dimensional-norms` | Mathlib |  |
 | `LinearIsometry` | Mathlib | structure | `Mathlib/Analysis/Normed/Operator/LinearIsometry.lean`, line 47 | `def:self-adjoint-operator` | Mathlib |  |
+| `LinearIsometry.extend` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1161 | `prop:extension-of-isometries` | Mathlib |  |
+| `LinearIsometry.extend_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1209 | `prop:extension-of-isometries` | Mathlib |  |
 | `LinearIsometry.inner_map_map` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearMap.lean`, line 111 | `prop:orthogonal-family`, `prop:polarization` | Mathlib |  |
+| `LinearIsometry.lTensor` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 248 | `prop:tensor-operator-classes` | Mathlib |  |
+| `LinearIsometry.rTensor` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 253 | `prop:tensor-operator-classes` | Mathlib |  |
 | `LinearIsometryEquiv` | Mathlib | structure | `Mathlib/Analysis/Normed/Operator/LinearIsometry.lean`, line 438 | `def:self-adjoint-operator` | Mathlib |  |
 | `LinearIsometryEquiv.adjoint_eq_symm` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 862 | `prop:isometries-unitaries` | Mathlib |  |
 | `LinearIsometryEquiv.conjStarAlgEquiv` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 905 | `prop:unitary-conjugation` | Mathlib |  |
@@ -3071,6 +3225,7 @@ group.
 | `LinearIsometryEquiv.conjStarAlgEquiv_ext_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 928 | `prop:unitary-conjugation` | Mathlib |  |
 | `LinearIsometryEquiv.inner_map_map` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearMap.lean`, line 116 | `prop:orthogonal-decomposition`, `thm:orthonormal-basis-characterisation` | Mathlib |  |
 | `LinearIsometryEquiv.symm_conjStarAlgEquiv_apply_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Adjoint.lean`, line 912 | `prop:unitary-conjugation` | Mathlib |  |
+| `LinearIsometryEquiv.toMatrix_mem_unitaryGroup` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 962 | `prop:matrices-of-isometries` | Mathlib |  |
 | `LinearMap.IsPositive` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 61 | `def:positive-operator` | Mathlib |  |
 | `LinearMap.IsPositive.add` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 126 | `prop:hilbert-positive-operators` | Mathlib |  |
 | `LinearMap.IsPositive.isPositive_smul_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 150 | `prop:hilbert-positive-operators` | Mathlib |  |
@@ -3140,6 +3295,7 @@ group.
 | `LinearMap.isPositive_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 106 | `prop:hilbert-positive-operators` | Mathlib |  |
 | `LinearMap.isSymmetricProjection_iff_eq_coe_starProjection_range` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 684 | `prop:orthogonal-projection` | Mathlib |  |
 | `LinearMap.isSymmetric_iff_inner_map_self_real` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Symmetric.lean`, line 179 | `prop:quadratic-form` | Mathlib |  |
+| `LinearMap.isometryOfOrthonormal` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Orthonormal.lean`, line 334 | `prop:matrices-of-isometries` | Mathlib |  |
 | `LinearMap.le_def` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Positive.lean`, line 181 | `def:positive-operator`, `prop:hilbert-positive-operators` | Mathlib |  |
 | `LinearMap.mem_span_iff_bound` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/WeakDual.lean`, line 161 | `lem:span-functionals` | Mathlib |  |
 | `LinearMap.norm_map_iff_inner_map_map` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearMap.lean`, line 151 | `prop:isometries-unitaries` | Mathlib |  |
@@ -3377,6 +3533,10 @@ group.
 | `Matrix.SpecialLinearGroup.isClosedEmbedding_val` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 118 | `prop:special-linear-groups` | Mathlib |  |
 | `Matrix.SpecialLinearGroup.isEmbedding_toGL` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 155 | `prop:special-linear-groups` | Mathlib |  |
 | `Matrix.SpecialLinearGroup.isTopologicalGroup` | Mathlib | instance | `Mathlib/Topology/Algebra/Group/Matrix.lean`, line 129 | `prop:special-linear-groups` | Mathlib |  |
+| `Matrix.mem_unitaryGroup_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/UnitaryGroup.lean`, line 117 | `def:unitary-matrix` | Mathlib |  |
+| `Matrix.mem_unitaryGroup_iff'` | Mathlib | theorem | `Mathlib/LinearAlgebra/UnitaryGroup.lean`, line 121 | `def:unitary-matrix` | Mathlib |  |
+| `Matrix.orthogonalGroup` | Mathlib | abbrev | `Mathlib/LinearAlgebra/UnitaryGroup.lean`, line 319 | `def:unitary-matrix` | Mathlib |  |
+| `Matrix.unitaryGroup` | Mathlib | abbrev | `Mathlib/LinearAlgebra/UnitaryGroup.lean`, line 105 | `def:unitary-matrix` | Mathlib |  |
 | `Measurable` | Mathlib | def | `Mathlib/MeasureTheory/MeasurableSpace/Defs.lean`, line 492 | `def:borel-sets` | Mathlib |  |
 | `Measurable.exists_continuous` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 332 | `thm:borel-continuous` | Mathlib |  |
 | `Measurable.map_measurableSpace_eq` | Mathlib | theorem | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 562 | `thm:borel-surjection` | Mathlib |  |
@@ -3682,6 +3842,7 @@ group.
 | `MetricSpace.induced` | Mathlib | abbrev | `Mathlib/Topology/MetricSpace/Basic.lean`, line 96 | `prop:induced-pseudometric` | Mathlib |  |
 | `MetricSpace.ofT0PseudoMetricSpace` | Mathlib | abbrev | `Mathlib/Topology/MetricSpace/Basic.lean`, line 48 | `thm:metric-perfectly-normal` | Mathlib |  |
 | `Minimal` | Mathlib | def | `Mathlib/Order/Defs/Unbundled.lean`, line 240 | `def:chain-partial-order` | Mathlib |  |
+| `Module.Basis.toOrthonormalBasis` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 587 | `prop:finite-orthonormal-bases` | Mathlib |  |
 | `Module.Dual.exists_continuous_extension_of_le_seminorm` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/HahnBanach.lean`, line 82 | `thm:locally-convex-hahn-banach` | Mathlib |  |
 | `Module.Dual.exists_extension_of_le_seminorm` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/HahnBanach.lean`, line 50 | `thm:locally-convex-hahn-banach` | Mathlib |  |
 | `Module.End.HasEigenvalue` | Mathlib | abbrev | `Mathlib/LinearAlgebra/Eigenspace/Basic.lean`, line 443 | `def:operator-spectrum` | Mathlib |  |
@@ -3732,6 +3893,9 @@ group.
 | `MulAction.pow_smul_eq_iff_period_dvd` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 584 | `prop:action-period` | Mathlib |  |
 | `MulAction.zpow_smul_eq_iff_period_dvd` | Mathlib | theorem | `Mathlib/Dynamics/PeriodicPts/Defs.lean`, line 589 | `prop:action-period` | Mathlib |  |
 | `MulArchimedeanClass.mulArchimedean_of_mk_eq_mk` | Mathlib | theorem | `Mathlib/Algebra/Order/Archimedean/Class.lean`, line 505 | `prop:archimedean-infinitesimals` | Mathlib |  |
+| `MulDissociated` | Mathlib | def | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 48 | `def:dissociated-set` | Mathlib |  |
+| `MulDissociated.subset` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 55 | `prop:dissociated-set` | Mathlib |  |
+| `MulEquiv.mulDissociated_preimage` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 83 | `prop:dissociated-set` | Mathlib |  |
 | `MulEquivClass.isMulFreimanIso` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 315 | `prop:freiman-homomorphism` | Mathlib |  |
 | `MulHomClass.isMulFreimanHom` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/FreimanHom.lean`, line 307 | `prop:freiman-homomorphism` | Mathlib |  |
 | `Multiset.IsDershowitzMannaLT` | Mathlib | def | `Mathlib/Data/Multiset/DershowitzManna.lean`, line 46 | `cor:multiset-ordering` | Mathlib |  |
@@ -4408,13 +4572,40 @@ group.
 | `OrthogonalFamily.range_linearIsometry` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/l2Space.lean`, line 233 | `prop:orthogonal-family` | Mathlib |  |
 | `OrthogonalFamily.summable_iff_norm_sq_summable` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Subspace.lean`, line 211 | `prop:orthogonal-family` | Mathlib |  |
 | `Orthonormal` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Orthonormal.lean`, line 51 | `def:orthonormal-basis` | Mathlib |  |
+| `Orthonormal.basisTensorProduct` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 839 | `prop:tensor-orthonormal-basis` | Mathlib |  |
 | `Orthonormal.exists_hilbertBasis_extension` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/l2Space.lean`, line 628 | `thm:orthonormal-basis-existence` | Mathlib |  |
+| `Orthonormal.exists_orthonormalBasis_extension` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1018 | `prop:finite-orthonormal-bases` | Mathlib |  |
+| `Orthonormal.exists_orthonormalBasis_extension_of_card_eq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1031 | `prop:finite-orthonormal-bases` | Mathlib |  |
 | `Orthonormal.inner_products_summable` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Orthonormal.lean`, line 466 | `thm:orthonormal-sets` | Mathlib |  |
 | `Orthonormal.inner_sum` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Orthonormal.lean`, line 171 | `prop:orthogonality` | Mathlib |  |
 | `Orthonormal.linearIndependent` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Orthonormal.lean`, line 187 | `prop:orthogonality` | Mathlib |  |
 | `Orthonormal.orthogonalFamily` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Subspace.lean`, line 102 | `thm:orthonormal-sets` | Mathlib |  |
-| `Orthonormal.tmul` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 830 | `prop:tensor-product-inner-product` | Mathlib |  |
+| `Orthonormal.tmul` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 830 | `prop:tensor-orthonormal-basis`, `prop:tensor-product-inner-product` | Mathlib |  |
 | `Orthonormal.tsum_inner_products_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Orthonormal.lean`, line 460 | `thm:orthonormal-sets` | Mathlib |  |
+| `OrthonormalBasis` | Mathlib | structure | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 373 | `prop:orthonormal-coordinates` | Mathlib |  |
+| `OrthonormalBasis.det_to_matrix_orthonormalBasis` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 955 | `prop:orthonormal-change-of-basis` | Mathlib |  |
+| `OrthonormalBasis.det_to_matrix_orthonormalBasis_real` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 979 | `prop:orthonormal-change-of-basis` | Mathlib |  |
+| `OrthonormalBasis.equiv` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 822 | `prop:orthonormal-coordinates` | Mathlib |  |
+| `OrthonormalBasis.equiv_apply_basis` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 831 | `prop:orthonormal-coordinates` | Mathlib |  |
+| `OrthonormalBasis.map` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 568 | `prop:orthonormal-coordinates` | Mathlib |  |
+| `OrthonormalBasis.mk` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 699 | `prop:finite-orthonormal-bases` | Mathlib |  |
+| `OrthonormalBasis.mkOfOrthogonalEqBot` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 737 | `prop:finite-orthonormal-bases` | Mathlib |  |
+| `OrthonormalBasis.norm_le_card_mul_iSup_norm_inner` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 527 | `prop:orthonormal-coordinates` | Mathlib |  |
+| `OrthonormalBasis.orthogonalProjectionOnto_apply_eq_sum` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 542 | `prop:projection-orthonormal-basis` | Mathlib |  |
+| `OrthonormalBasis.prod` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/ProdL2.lean`, line 57 | `prop:orthonormal-basis-direct-sum` | Mathlib |  |
+| `OrthonormalBasis.repr_apply_apply` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 423 | `prop:orthonormal-coordinates` | Mathlib |  |
+| `OrthonormalBasis.starProjection_eq_sum_rankOne` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 559 | `prop:projection-orthonormal-basis` | Mathlib |  |
+| `OrthonormalBasis.sum_inner_mul_inner` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 493 | `prop:orthonormal-coordinates` | Mathlib |  |
+| `OrthonormalBasis.sum_rankOne_eq_id` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 564 | `prop:projection-orthonormal-basis` | Mathlib |  |
+| `OrthonormalBasis.sum_repr'` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 486 | `prop:orthonormal-coordinates` | Mathlib |  |
+| `OrthonormalBasis.sum_sq_norm_inner_right` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 501 | `prop:orthonormal-coordinates` | Mathlib |  |
+| `OrthonormalBasis.tensorProduct` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 849 | `prop:tensor-orthonormal-basis` | Mathlib |  |
+| `OrthonormalBasis.tensorProduct_apply` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 856 | `prop:tensor-orthonormal-basis` | Mathlib |  |
+| `OrthonormalBasis.tensorProduct_repr_tmul_apply` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 865 | `prop:tensor-orthonormal-basis` | Mathlib |  |
+| `OrthonormalBasis.toBasis` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 465 | `prop:finite-orthonormal-bases` | Mathlib |  |
+| `OrthonormalBasis.toMatrix_orthonormalBasis_conjTranspose_mul_self` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 924 | `prop:orthonormal-change-of-basis` | Mathlib |  |
+| `OrthonormalBasis.toMatrix_orthonormalBasis_mem_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 974 | `prop:orthonormal-change-of-basis` | Mathlib |  |
+| `OrthonormalBasis.toMatrix_orthonormalBasis_mem_unitary` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 947 | `prop:orthonormal-change-of-basis` | Mathlib |  |
 | `PFun.fix` | Mathlib | def | `Mathlib/Data/PFun.lean`, line 257 | `prop:partial-recursive-closure` | Mathlib |  |
 | `PSet` | Mathlib | structure | `Mathlib/SetTheory/ZFC/PSet.lean`, line 45 | `def:pre-set` | Mathlib |  |
 | `PSet.Equiv` | Mathlib | def | `Mathlib/SetTheory/ZFC/PSet.lean`, line 66 | `def:extensional-equivalence` | Mathlib |  |
@@ -4526,6 +4717,7 @@ group.
 | `Pi.locallyConvexSpace` | Mathlib | instance | `Mathlib/Topology/Algebra/Module/LocallyConvex.lean`, line 215 | `ex:locally-convex-spaces` | Mathlib |  |
 | `Pi.locallyPathConnectedSpace_iff` | Mathlib | theorem | `Mathlib/Topology/Connected/LocallyPathConnected.lean`, line 366 | `prop:locally-path-connected-permanence` | Mathlib |  |
 | `Pi.orderClosedTopology'` | Mathlib | instance | `Mathlib/Topology/Order/OrderClosed.lean`, line 765 | `prop:closed-order-constructions` | Mathlib |  |
+| `Pi.orthonormalBasis` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 657 | `prop:orthonormal-basis-direct-sum` | Mathlib |  |
 | `Pi.t2Space` | Mathlib | instance | `Mathlib/Topology/Separation/Hausdorff.lean`, line 393 | `prop:hausdorff-permanence` | Mathlib |  |
 | `Pi.topologicalSpace` | Mathlib | instance | `Mathlib/Topology/Constructions.lean`, line 64 | `def:product-topology` | Mathlib |  |
 | `Pi.totallyDisconnectedSpace` | Mathlib | instance | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 67 | `prop:totally-disconnected-spaces` | Mathlib |  |
@@ -4577,7 +4769,7 @@ group.
 | `PiNat.res` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 198 | `def:cylinder` | Mathlib |  |
 | `PiNat.res_eq_res` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 214 | `def:cylinder` | Mathlib |  |
 | `PiNat.shortestPrefixDiff` | Mathlib | def | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 496 | `thm:retraction` | Mathlib |  |
-| `PointwiseConvergenceCLM` | Mathlib | abbrev | `Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean`, line 59 | `def:s-topology` | Mathlib |  |
+| `PointwiseConvergenceCLM` | Mathlib | abbrev | `Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean`, line 59 | `def:operator-topologies`, `def:s-topology`, `def:weak-operator-topology` | Mathlib |  |
 | `PointwiseConvergenceCLM.equivWeakDual` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/PointwiseConvergenceCLM.lean`, line 163 | `prop:s-topology` | Mathlib |  |
 | `PointwiseConvergenceCLM.withSeminorms` | Mathlib | lemma | `Mathlib/Analysis/LocallyConvex/PointwiseConvergence.lean`, line 65 | `prop:s-topology` | Mathlib |  |
 | `PolishSpace` | Mathlib | class | `Mathlib/Topology/MetricSpace/Polish.lean`, line 65 | `def:polish-space` | Mathlib |  |
@@ -5082,6 +5274,7 @@ group.
 | `Set.isClosed_centralizer` | Mathlib | lemma | `Mathlib/Topology/Algebra/Group/Basic.lean`, line 34 | `prop:extension-of-identities` | Mathlib |  |
 | `Set.isCompact_sigma` | Mathlib | lemma | `Mathlib/Topology/Compactness/Compact.lean`, line 1114 | `prop:compact-sums` | Mathlib |  |
 | `Set.mul` | Mathlib | def | `Mathlib/Algebra/Group/Pointwise/Set/Basic.lean`, line 304 | `def:sumset` | Mathlib |  |
+| `Set.ruzsa_covering_mul` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/RuzsaCovering.lean`, line 66 | `lem:ruzsa-covering` | Mathlib |  |
 | `Set.separableSpace` | Mathlib | instance | `Mathlib/Topology/Order/Separable.lean`, line 129 | `thm:order-topology-countability` | Mathlib |  |
 | `Set.termDefinable_empty_withConstants_iff` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 615 | `prop:term-definable-functions` | Mathlib |  |
 | `Set.termDefinable₁_iff_exists_term` | Mathlib | theorem | `Mathlib/ModelTheory/Definability.lean`, line 656 | `def:term-definable-function` | Mathlib |  |
@@ -5444,6 +5637,11 @@ group.
 | `StandardBorelSpace` | Mathlib | class | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 84 | `def:standard-borel` | Mathlib |  |
 | `StandardBorelSpace.pi_countable` | Mathlib | instance | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 155 | `def:standard-borel` | Mathlib |  |
 | `StandardBorelSpace.prod` | Mathlib | instance | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 149 | `def:standard-borel` | Mathlib |  |
+| `StandardSubspace` | Mathlib | structure | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 178 | `def:standard-subspace` | Mathlib |  |
+| `StandardSubspace.involutive_symplComp` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 221 | `prop:standard-symplectic-complement` | Mathlib |  |
+| `StandardSubspace.mulI` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 204 | `prop:standard-symplectic-complement` | Mathlib |  |
+| `StandardSubspace.symplComp` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 210 | `prop:standard-symplectic-complement` | Mathlib |  |
+| `StandardSubspace.symplComp_symplComp_eq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/StandardSubspace.lean`, line 218 | `prop:standard-symplectic-complement` | Mathlib |  |
 | `StarModule` | Mathlib | class | `Mathlib/Algebra/Star/Basic.lean`, line 421 | `def:banach-algebra` | Mathlib |  |
 | `StarOrderedRing.nonneg_iff_spectrum_nonneg` | Mathlib | lemma | `Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean`, line 942 | `prop:positive-spectrum` | Mathlib |  |
 | `StarRing` | Mathlib | class | `Mathlib/Algebra/Star/Basic.lean`, line 293 | `def:banach-algebra` | Mathlib |  |
@@ -5524,6 +5722,7 @@ group.
 | `Submodule.existsUnique_from_graph` | Mathlib | theorem | `Mathlib/LinearAlgebra/LinearPMap.lean`, line 949 | `prop:partially-defined-graph` | Mathlib |  |
 | `Submodule.exists_add_mem_mem_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 488 | `prop:orthogonal-complement` | Mathlib |  |
 | `Submodule.exists_norm_eq_iInf_of_complete_subspace` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Minimal.lean`, line 237 | `thm:closed-convex-projection` | Mathlib |  |
+| `Submodule.finrank_add_finrank_orthogonal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean`, line 110 | `prop:orthonormal-basis-direct-sum` | Mathlib |  |
 | `Submodule.inf_orthogonal_eq_bot` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Orthogonal.lean`, line 112 | `prop:invariant-subspaces`, `prop:orthogonality` | Mathlib |  |
 | `Submodule.innerProductSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/Subspace.lean`, line 36 | `ex:hilbert-spaces` | Mathlib |  |
 | `Submodule.inner_quotient_eq` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/ProdL2.lean`, line 188 | `prop:orthogonal-decomposition` | Mathlib |  |
@@ -5544,7 +5743,7 @@ group.
 | `Submodule.norm_sq_eq_add_norm_sq_starProjection` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 619 | `prop:orthogonal-complement`, `prop:orthogonal-projection` | Mathlib |  |
 | `Submodule.norm_starProjection` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 448 | `prop:orthogonal-projection` | Mathlib |  |
 | `Submodule.orthogonal` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Orthogonal.lean`, line 42 | `def:orthonormal-basis` | Mathlib |  |
-| `Submodule.orthogonalDecomposition` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/ProdL2.lean`, line 88 | `prop:orthogonal-decomposition` | Mathlib |  |
+| `Submodule.orthogonalDecomposition` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/ProdL2.lean`, line 88 | `prop:orthogonal-decomposition`, `prop:orthonormal-basis-direct-sum` | Mathlib |  |
 | `Submodule.orthogonalProjectionOnto` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean`, line 122 | `def:orthogonal-projection` | Mathlib |  |
 | `Submodule.orthogonal_closure` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Orthogonal.lean`, line 225 | `prop:orthogonality` | Mathlib |  |
 | `Submodule.orthogonal_eq_bot_iff` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Projection/Submodule.lean`, line 125 | `prop:orthogonal-complement` | Mathlib |  |
@@ -5659,9 +5858,36 @@ group.
 | `TendstoUniformlyOn.uniformCauchySeqOn` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 462 | `prop:uniform-convergence` | Mathlib |  |
 | `TendstoUniformlyOnFilter` | Mathlib | def | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 74 | `def:uniform-convergence` | Mathlib |  |
 | `TendstoUniformlyOnFilter.mono_left` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/UniformConvergence.lean`, line 164 | `prop:uniform-convergence` | Mathlib |  |
-| `TensorProduct.inner_tmul` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 69 | `prop:tensor-product-inner-product` | Mathlib |  |
-| `TensorProduct.instInnerProductSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 144 | `prop:tensor-product-inner-product` | Mathlib |  |
-| `TensorProduct.norm_tmul` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 146 | `prop:tensor-product-inner-product` | Mathlib |  |
+| `TensorProduct.adjoint_map` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 726 | `prop:tensor-operator-rules` | Mathlib |  |
+| `TensorProduct.adjoint_mapL` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 708 | `prop:tensor-operator-rules` | Mathlib |  |
+| `TensorProduct.assocIsometry` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 456 | `prop:tensor-canonical-unitaries` | Mathlib |  |
+| `TensorProduct.commIsometry` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 355 | `prop:tensor-canonical-unitaries` | Mathlib |  |
+| `TensorProduct.congrIsometry` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 277 | `prop:tensor-operator-classes` | Mathlib |  |
+| `TensorProduct.congrL` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 741 | `prop:tensor-operator-rules` | Mathlib |  |
+| `TensorProduct.continuous_tmul` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 216 | `prop:elementary-tensors` | Mathlib |  |
+| `TensorProduct.ext_iff_inner_left` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 186 | `prop:elementary-tensors` | Mathlib |  |
+| `TensorProduct.ext_iff_inner_right` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 181 | `prop:elementary-tensors` | Mathlib |  |
+| `TensorProduct.inner_map_map` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 72 | `prop:tensor-operator-classes` | Mathlib |  |
+| `TensorProduct.inner_tmul` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 69 | `def:hilbert-tensor-product`, `prop:tensor-product-inner-product` | Mathlib |  |
+| `TensorProduct.instInnerProductSpace` | Mathlib | instance | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 144 | `def:hilbert-tensor-product`, `prop:tensor-product-inner-product` | Mathlib |  |
+| `TensorProduct.lidIsometry` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 385 | `prop:tensor-canonical-unitaries` | Mathlib |  |
+| `TensorProduct.mapInclIsometry` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 336 | `prop:tensor-operator-classes` | Mathlib |  |
+| `TensorProduct.mapIsometry` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 223 | `prop:tensor-operator-classes` | Mathlib |  |
+| `TensorProduct.mapL` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 625 | `thm:tensor-product-operators` | Mathlib |  |
+| `TensorProduct.mapL_add_left` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 646 | `prop:tensor-operator-rules` | Mathlib |  |
+| `TensorProduct.mapL_add_right` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 649 | `prop:tensor-operator-rules` | Mathlib |  |
+| `TensorProduct.mapL_comp` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 671 | `prop:tensor-operator-rules` | Mathlib |  |
+| `TensorProduct.mapL_id_id` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 641 | `prop:tensor-operator-rules` | Mathlib |  |
+| `TensorProduct.mapL_pow` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 677 | `prop:tensor-operator-rules` | Mathlib |  |
+| `TensorProduct.mapL_smul_left` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 652 | `prop:tensor-operator-rules` | Mathlib |  |
+| `TensorProduct.mapL_smul_right` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 655 | `prop:tensor-operator-rules` | Mathlib |  |
+| `TensorProduct.mapL_tmul` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 636 | `thm:tensor-product-operators` | Mathlib |  |
+| `TensorProduct.mkL` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 209 | `prop:elementary-tensors` | Mathlib |  |
+| `TensorProduct.norm_mapL_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 628 | `thm:tensor-product-operators` | Mathlib |  |
+| `TensorProduct.norm_tmul` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 146 | `prop:elementary-tensors`, `prop:tensor-product-inner-product` | Mathlib |  |
+| `TensorProduct.ridIsometry` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 413 | `prop:tensor-canonical-unitaries` | Mathlib |  |
+| `TensorProduct.symm_congrL` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/TensorProduct.lean`, line 756 | `prop:tensor-operator-rules` | Mathlib |  |
+| `TensorProduct.toMatrix_map` | Mathlib | theorem | `Mathlib/LinearAlgebra/TensorProduct/Matrix.lean`, line 42 | `cor:kronecker-product` | Mathlib |  |
 | `ThreeGPFree` | Mathlib | def | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 73 | `def:progression-free` | Mathlib |  |
 | `ThreeGPFree.mono` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 84 | `prop:progression-free` | Mathlib |  |
 | `ThreeGPFree.mulRothNumber_eq` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 287 | `prop:roth-number` | Mathlib |  |
@@ -6627,6 +6853,7 @@ group.
 | `balanced_iUnion` | Mathlib | theorem | `Mathlib/Analysis/LocallyConvex/Basic.lean`, line 100 | `prop:balanced-sets` | Mathlib |  |
 | `ball_pi'` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Pseudo/Pi.lean`, line 136 | `prop:finite-product-metric` | Mathlib |  |
 | `banach_steinhaus` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/BanachSteinhaus.lean`, line 40 | `thm:uniform-boundedness` | Mathlib |  |
+| `basisOfOrthonormalOfCardEqFinrank` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/Orthonormal.lean`, line 281 | `prop:finite-orthonormal-bases` | Mathlib |  |
 | `biUnion_connectedComponent_pathComponent_eq` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 333 | `prop:path-components` | Mathlib |  |
 | `borel` | Mathlib | def | `Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean`, line 51 | `def:borel-sets` | Mathlib |  |
 | `bornology_eq_of_bilipschitz` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Bilipschitz.lean`, line 76 | `prop:bi-lipschitz-maps` | Mathlib |  |
@@ -6834,6 +7061,7 @@ group.
 | `countable_of_Lindelof_of_discrete` | Mathlib | theorem | `Mathlib/Topology/Compactness/Lindelof.lean`, line 576 | `prop:lindelof-sets` | Mathlib |  |
 | `countable_setOfPred_covBy_right` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 565 | `thm:order-topology-countability` | Mathlib |  |
 | `countablyGenerated_of_standardBorel` | Mathlib | instance | `Mathlib/MeasureTheory/Constructions/Polish/Basic.lean`, line 131 | `prop:countably-generated` | Mathlib |  |
+| `covBySMul_zero` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/CovBySMul.lean`, line 50 | `prop:covered-by-translates` | Mathlib |  |
 | `denseRange_pure` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 137 | `prop:ultrafilter-space` | Mathlib |  |
 | `denseRange_stoneCechUnit` | Mathlib | theorem | `Mathlib/Topology/Compactification/StoneCech.lean`, line 349 | `prop:connected-compactifications`, `thm:stone-cech-universal` | Mathlib |  |
 | `dense_biInter_of_Gδ` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 220 | `prop:baire-countable` | Mathlib |  |
@@ -6951,7 +7179,7 @@ group.
 | `exists_open_singleton_of_finite` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 208 | `prop:t0-spaces` | Mathlib |  |
 | `exists_orderEmbedding_covby_of_forall_covby_finite` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 72 | `thm:koenig-ordered-sets` | Mathlib |  |
 | `exists_orderEmbedding_covby_of_forall_covby_finite_of_bot` | Mathlib | theorem | `Mathlib/Order/KonigLemma.lean`, line 78 | `thm:koenig-ordered-sets` | Mathlib |  |
-| `exists_orthonormalBasis` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1054 | `thm:orthonormal-basis-existence` | Mathlib |  |
+| `exists_orthonormalBasis` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1054 | `prop:finite-orthonormal-bases`, `thm:orthonormal-basis-existence` | Mathlib |  |
 | `exists_perfect_nonempty_of_isClosed_of_not_countable` | Mathlib | theorem | `Mathlib/Topology/Perfect.lean`, line 259 | `cor:perfect-subset-closed` | Mathlib |  |
 | `exists_polynomial_near_of_continuousOn` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Weierstrass.lean`, line 111 | `thm:weierstrass-approximation` | Mathlib |  |
 | `exists_retractionCantorSet` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean`, line 74 | `thm:hausdorff-alexandroff` | Mathlib |  |
@@ -6969,6 +7197,7 @@ group.
 | `extendFrom` | Mathlib | def | `Mathlib/Topology/ExtendFrom.lean`, line 43 | `thm:extension-by-continuity` | Mathlib |  |
 | `extremallyDisconnected_of_homeo` | Mathlib | theorem | `Mathlib/Topology/ExtremallyDisconnected.lean`, line 49 | `prop:extremally-disconnected-spaces` | Mathlib |  |
 | `finite_of_compact_of_discrete` | Mathlib | theorem | `Mathlib/Topology/Compactness/Compact.lean`, line 911 | `prop:compact-sets` | Mathlib |  |
+| `finrank_euclideanSpace_fin` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 228 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `fkg` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 370 | `thm:fkg` | Mathlib |  |
 | `four_functions_theorem` | Mathlib | lemma | `Mathlib/Combinatorics/SetFamily/FourFunctions.lean`, line 303 | `thm:four-functions` | Mathlib |  |
 | `frontier` | Mathlib | def | `Mathlib/Topology/Defs/Basic.lean`, line 132 | `def:interior-closure` | Mathlib |  |
@@ -7033,6 +7262,8 @@ group.
 | `inner_eq_zero_of_left` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 481 | `prop:inner-product-norm` | Mathlib |  |
 | `inner_map_polarization'` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearMap.lean`, line 65 | `prop:quadratic-form` | Mathlib |  |
 | `inner_map_self_eq_zero` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/LinearMap.lean`, line 84 | `prop:quadratic-form` | Mathlib |  |
+| `inner_matrix_col_col` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1245 | `prop:rows-columns-inner-products` | Mathlib |  |
+| `inner_matrix_row_row` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1239 | `prop:rows-columns-inner-products` | Mathlib |  |
 | `inner_mul_inner_self_le` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 280 | `prop:cauchy-schwarz` | Mathlib |  |
 | `inseparableSetoid` | Mathlib | def | `Mathlib/Topology/Defs/Filter.lean`, line 244 | `def:separation-quotient`, `prop:inseparable-points` | Mathlib |  |
 | `inseparable_iff_closure_eq` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 486 | `prop:inseparable-points`, `prop:t0-criteria` | Mathlib |  |
@@ -7076,6 +7307,7 @@ group.
 | `irreducibleComponentsEquivOfIsPreirreducibleFiber` | Mathlib | def | `Mathlib/Topology/Irreducible.lean`, line 500 | `prop:irreducible-components-maps` | Mathlib |  |
 | `irreducibleComponents_eq_maximals_closed` | Mathlib | theorem | `Mathlib/Topology/Irreducible.lean`, line 112 | `thm:irreducible-components` | Mathlib |  |
 | `irreducibleSetEquivPoints` | Mathlib | def | `Mathlib/Topology/Sober.lean`, line 159 | `prop:sober-criteria` | Mathlib |  |
+| `isApproximateSubgroup_one` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/ApproximateSubgroup.lean`, line 188 | `prop:approximate-subgroup` | Mathlib |  |
 | `isBounded_iff_of_bilipschitz` | Mathlib | lemma | `Mathlib/Topology/MetricSpace/Bilipschitz.lean`, line 98 | `prop:bi-lipschitz-maps` | Mathlib |  |
 | `isBounded_image_of_isCadlag_of_isCompact` | Mathlib | lemma | `Mathlib/Topology/Order/Cadlag.lean`, line 356 | `prop:cadlag` | Mathlib |  |
 | `isBounded_pow` | Mathlib | lemma | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 101 | `ex:bounded-multiplications` | Mathlib |  |
@@ -7390,6 +7622,9 @@ group.
 | `metricSpacePi` | Mathlib | instance | `Mathlib/Topology/MetricSpace/Basic.lean`, line 159 | `prop:finite-product-metric` | Mathlib |  |
 | `minimal_nonempty_closed_eq_singleton` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 163 | `prop:t0-spaces` | Mathlib |  |
 | `minimal_nonempty_open_eq_singleton` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 186 | `prop:t0-spaces` | Mathlib |  |
+| `mulDissociated_empty` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 58 | `prop:dissociated-set` | Mathlib |  |
+| `mulDissociated_inv` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 89 | `prop:dissociated-set` | Mathlib |  |
+| `mulDissociated_singleton` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 62 | `prop:dissociated-set` | Mathlib |  |
 | `mulRothNumber` | Mathlib | def | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 263 | `def:roth-number` | Mathlib |  |
 | `mulRothNumber_le` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 271 | `prop:roth-number` | Mathlib |  |
 | `mulRothNumber_spec` | Mathlib | theorem | `Mathlib/Combinatorics/Additive/AP/Three/Defs.lean`, line 274 | `prop:roth-number` | Mathlib |  |
@@ -7451,6 +7686,7 @@ group.
 | `not_isMeagre_of_isOpen` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 200 | `prop:baire-space-equivalences` | Mathlib |  |
 | `not_isMeagre_of_mem_residual` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 300 | `prop:baire-comeagre` | Mathlib |  |
 | `not_isStationary_iff` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 293 | `prop:stationary-basics` | Mathlib |  |
+| `not_mulDissociated_iff_exists_disjoint` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Dissociation.lean`, line 73 | `prop:dissociated-set` | Mathlib |  |
 | `not_nat_primrec_ack_self` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 333 | `thm:ackermann-not-primitive-recursive` | Mathlib |  |
 | `not_primrec_ack_self` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 337 | `thm:ackermann-not-primitive-recursive` | Mathlib |  |
 | `not_primrec₂_ack` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 342 | `thm:ackermann-not-primitive-recursive` | Mathlib |  |
@@ -7470,6 +7706,7 @@ group.
 | `orderTopology_of_ordConnected` | Mathlib | instance | `Mathlib/Topology/Order/Basic.lean`, line 343 | `prop:order-topology-subspace` | Mathlib |  |
 | `order_separated` | Mathlib | theorem | `Mathlib/Topology/Order/Basic.lean`, line 409 | `prop:order-topology-separation` | Mathlib |  |
 | `ordered_connected_space` | Mathlib | instance | `Mathlib/Topology/Order/IntermediateValue.lean`, line 537 | `thm:connected-linear-order` | Mathlib |  |
+| `orthonormalBasis_one_dim` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1066 | `ex:finite-orthonormal-bases` | Mathlib |  |
 | `paracompact_of_compact` | Mathlib | instance | `Mathlib/Topology/Compactness/Paracompact.lean`, line 179 | `prop:paracompact-permanence` | Mathlib |  |
 | `paracompact_of_locallyCompact_sigmaCompact` | Mathlib | instance | `Mathlib/Topology/Compactness/Paracompact.lean`, line 285 | `thm:locally-compact-paracompact` | Mathlib |  |
 | `parallelogram_law_with_norm` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Basic.lean`, line 499 | `prop:parallelogram-law` | Mathlib |  |
@@ -7600,6 +7837,7 @@ group.
 | `stableUnderSpecialization_iff_exists_sUnion_eq` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 333 | `prop:stable-under-specialisation` | Mathlib |  |
 | `stableUnderSpecialization_sInter` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 294 | `prop:stable-under-specialisation` | Mathlib |  |
 | `stableUnderSpecialization_sUnion` | Mathlib | lemma | `Mathlib/Topology/Inseparable.lean`, line 290 | `prop:stable-under-specialisation` | Mathlib |  |
+| `stdOrthonormalBasis` | Mathlib | def | `Mathlib/Analysis/InnerProductSpace/PiL2.lean`, line 1060 | `prop:finite-orthonormal-bases` | Mathlib |  |
 | `stereoInvFun` | Mathlib | def | `Mathlib/Geometry/Manifold/Instances/Sphere.lean`, line 176 | `thm:one-point-sphere` | Mathlib |  |
 | `stereographic` | Mathlib | def | `Mathlib/Geometry/Manifold/Instances/Sphere.lean`, line 248 | `thm:one-point-sphere` | Mathlib |  |
 | `stoneCechExtend` | Mathlib | def | `Mathlib/Topology/Compactification/StoneCech.lean`, line 371 | `thm:stone-cech-universal` | Mathlib |  |

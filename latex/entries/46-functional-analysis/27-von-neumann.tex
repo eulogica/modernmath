@@ -38,12 +38,28 @@ Consequently, a convex subset of $B(H)$ is WOT-closed if and only if it is
 SOT-closed.
 \end{proposition}
 
+\begin{proof}
+\uses{prop:wot-hilbert, thm:operator-topology-functionals, cor:wot-sot-convex, thm:riesz-frechet}
+The two topologies are those of Definition~\ref{def:weak-operator-topology}, for $E=F=H$
+(Proposition~\ref{prop:wot-hilbert}(1)), and the elements of $H^*$ are the functionals
+$\langle\cdot,y\rangle$ with $y\in H$ (Theorem~\ref{thm:riesz-frechet}). So the first statement is
+Theorem~\ref{thm:operator-topology-functionals}, and the second is
+Corollary~\ref{cor:wot-sot-convex}.
+\end{proof}
+
 \begin{proposition}\label{prop:ball-metrizable}
 \uses{def:operator-topologies}
 \source{\cite[Proposition~I.6.3]{Davidson1996}}
 If $H$ is separable, the unit ball of $B(H)$ is metrizable in both the weak
 and the strong operator topology.
 \end{proposition}
+
+\begin{proof}
+\uses{prop:wot-hilbert, prop:wot-bounded-nets, thm:riesz-frechet}
+$H^*$ is separable, since $y\mapsto\langle\cdot,y\rangle$ is an isometry of $H$ onto $H^*$
+(Theorem~\ref{thm:riesz-frechet}). So Proposition~\ref{prop:wot-bounded-nets}(3) applies, by
+Proposition~\ref{prop:wot-hilbert}(1).
+\end{proof}
 
 \begin{lemma}\label{lem:monotone-convergence}
 \uses{def:operator-topologies}

@@ -158,8 +158,9 @@ lattice-ordered rings.
 [Number theory](#sec-about-number-theory) treats sums of sets of numbers, with the
 Cauchy–Davenport theorem and the Erdős–Ginzburg–Ziv theorem, the Schnirelmann density of a set of natural
 numbers, Freiman homomorphisms, and sets without arithmetic progressions with three terms, with Roth's
-theorem and Behrend's construction. Its introduction also lists the folders and files of Mathlib on the
-subjects of the area.
+theorem and Behrend's construction. It also treats sets with few sums or products in groups: the Plünnecke–Ruzsa
+inequality, approximate groups, the additive energy, and sets of very small doubling. Its introduction also lists the
+folders and files of Mathlib on the subjects of the area.
 
 [Field theory and polynomials](#sec-about-field-theory) treats fields with an
 order or a topology: ordered fields, real closed fields, and topological
