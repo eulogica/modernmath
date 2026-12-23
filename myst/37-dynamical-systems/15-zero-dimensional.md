@@ -100,10 +100,11 @@ Glasner and Weiss proved {prf:ref}`thm-gw-cantor` in 2003 {cite:p}`GlasnerWeiss2
 sequel to their description of the universal minimal flow of the permutation group of the
 integers {cite:p}`GlasnerWeiss2002`. The space of maximal chains came from Uspenskij
 {cite:p}`Uspenskij2000`, whose theorem already implied that the Cantor set is not the universal
-minimal flow. The combinatorial tool, a theorem on finite partitions dual to Ramsey's, is
-deduced from the theorem of Graham and Rothschild of 1971 {cite:p}`GrahamRothschild1971`.
-{prf:ref}`ex-standard-chain`, with its six fixed chains, and the proof of proximality are from
-the same paper (Theorems 1.2 and 1.3 of {cite}`GlasnerWeiss2003`).
+minimal flow. The combinatorial tool, a theorem on finite partitions dual to Ramsey's, is in
+the paper of Graham and Rothschild of 1971 (Corollary 10, p. 287 of
+{cite}`GrahamRothschild1971`). {prf:ref}`ex-standard-chain`, with its six fixed chains, and the
+proof of proximality are from the same paper (Theorems 1.2 and 1.3 of
+{cite}`GlasnerWeiss2003`).
 
 Pairs of proximal points were considered by Gottschalk and Hedlund under the name of
 nonseparated points; the terms proximal and distal were proposed by Gottschalk, as the notes to

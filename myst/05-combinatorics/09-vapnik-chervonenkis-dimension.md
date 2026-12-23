@@ -207,15 +207,17 @@ by (1), a contradiction.
 
 % history
 
-The bound for the number of members was found independently several times around 1970. Vapnik and Chervonenkis were interested in the uniform convergence of
-relative frequencies to probabilities {cite:p}`VapnikChervonenkis1971`. Shelah reports in a paper on stable theories, published in 1972, that Perles and he
-proved the result and that Sauer found it later and independently (p. 254 of {cite}`Shelah1972`), and Sauer's paper appeared in the same year
-{cite:p}`Sauer1972`. Frankl and Tokushige give the proof by down-compressions, which they call squashing, and which reduces the assertion to down-sets
-(Chapters 2 and 3 of {cite}`FranklTokushige2018`).
+The bound for the number of members was found independently more than once around 1970. Shelah reports in a paper on stable theories, published in 1972,
+that Perles and he proved the result and that Sauer found it later and independently (p. 254 of {cite}`Shelah1972`), and Sauer's paper appeared in the same
+year {cite:p}`Sauer1972`. Vapnik and Chervonenkis, who were interested in the uniform convergence of relative frequencies to probabilities, had published a
+slightly weaker bound in 1971. They show that a family of subsets of a set with $n$ elements shatters a set with $k$ elements if it has at least
+$\sum_{i=0}^{k}\binom{n}{i}$ members (Lemma 1, p. 266 of {cite}`VapnikChervonenkis1971`). By {prf:ref}`thm-sauer-shelah` more than
+$\sum_{i=0}^{k-1}\binom{n}{i}$ members are enough. Frankl and Tokushige give the proof by down-compressions, which they call squashing, and which reduces
+the assertion to down-sets (Chapters 2 and 3 of {cite}`FranklTokushige2018`).
 
 Assouad wrote a systematic account in 1983. Following Dudley, he named the classes of finite dimension after Vapnik and Chervonenkis, who
-had proved a law of large numbers for them. He introduced the dimension of the dual class and proved the
-bound of {prf:ref}`thm-dual-vc-dimension` (1 and 2 of {cite}`Assouad1983`).
+had proved a law of large numbers for them (Theorems 2 and 3 of {cite}`VapnikChervonenkis1971`). He introduced the dimension of the dual
+class and proved the bound of {prf:ref}`thm-dual-vc-dimension` (Sections 1 and 2 of {cite}`Assouad1983`).
 
 % formalisation-note
 

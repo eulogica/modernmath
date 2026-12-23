@@ -225,9 +225,10 @@ $\chi$ satisfies $\chi(g)^2=\chi(g^2)=1$ for every $g\in G$, and $G$ is connecte
 Markov introduced the free topological group and the free abelian topological group of a completely regular space in 1941,
 and published the proofs in 1945 {cite:p}`Markoff1941,Markoff1945`. Graev simplified the theory in 1948, and proved that the
 topology of the free topological group of a compact space is determined by the sets of words of bounded length
-{cite:p}`Graev1948`. Mack, Morris, and Ordman extended this to $k_\omega$-spaces in 1973 {cite:p}`MackMorrisOrdman1973`. The free
-Boolean topological group is one of the free objects of varieties of topological groups. A survey of Sipacheva of 2015
-compares it with the free topological group and the free abelian topological group and gives the history of the subject {cite:p}`Sipacheva2015`.
+{cite:p}`Graev1948`. Mack, Morris, and Ordman extended this to $k_\omega$-spaces in 1973 (Theorem 1 and Corollary 1 of
+{cite}`MackMorrisOrdman1973`). The free Boolean topological group is one of the free objects of varieties of topological groups. A survey of
+Sipacheva of 2015 compares it with the free topological group and the free abelian topological group and gives the history of the subject
+{cite:p}`Sipacheva2015`.
 
 The definition and the results before {prf:ref}`thm-free-boolean-homotopies` are in the survey of Sipacheva,
 {prf:ref}`thm-free-boolean-k-omega` in a slightly different form. There the free Boolean group of a connected space is shown to

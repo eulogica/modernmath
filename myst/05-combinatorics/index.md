@@ -52,8 +52,8 @@ The oldest theorem on graphs in this area is Euler's theorem on the bridges of K
 got their name from Cayley in 1857 {cite:p}`Cayley1857`. The histories are told on the pages about
 [Eulerian trails](#sec-eulerian-trails) and [trees and forests](#sec-trees-and-forests). The theory of
 colourings began with the four colour problem, which was raised by Francis Guthrie in 1852
-(Chapter 5, notes of {cite}`Diestel2025`). Tutte's theorem on perfect matchings is from 1947 (Theorem 2.2.1 of
-{cite}`Diestel2025`). More is said on
+(Chapter 5, notes of {cite}`Diestel2025`). Tutte's theorem on perfect matchings is from 1947 (Theorem IV of
+{cite}`Tutte1947`). More is said on
 the pages about [colourings](#sec-graph-colourings) and [matchings](#sec-matchings-and-tutte-theorem).
 
 Extremal graph theory goes back to Turán's theorem of 1941 (Chapter 23, Section 1.1 of {cite}`HandbookCombinatorics1995`).
@@ -70,8 +70,8 @@ the subject of one of 1927, which applies it to covering theorems, to the colour
 maps, to lines of descent, and to games such as chess {cite:p}`Koenig1927`. Its history is told in
 [](#sec-koenig-infinity-lemma).
 
-Hall's marriage theorem was found by Philip Hall in 1935 for finitely many sets
-{cite:p}`Hall1935`. In 1927 van der Waerden proved his theorem on arithmetic progressions
+Hall's marriage theorem was found by Philip Hall in 1935 for finitely many sets (Theorem 1 of
+{cite}`Hall1935`). In 1927 van der Waerden proved his theorem on arithmetic progressions
 {cite:p}`VanDerWaerden1927`, which Hales and Jewett derived in 1963 from a theorem on words
 {cite:p}`HalesJewett1963`. Hindman's theorem on finite sums is from 1974 {cite:p}`Hindman1974`.
 The histories of these theorems are told on the pages about

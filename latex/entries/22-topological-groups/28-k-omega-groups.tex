@@ -48,7 +48,7 @@ $k_\omega$-decomposition.
 
 \begin{proposition}[Elementary properties]\label{prop:k-omega-basic}
 \uses{def:k-omega-space, def:normal-space, def:continuous-map}
-\source{\cite{FranklinSmithThomas1977}}
+\source{\cite{FranklinSmithThomas1977}; \cite[Lemma~5]{Morita1956D}}
 Let $X$ be a topological space with a $k_\omega$-decomposition $(K_n)$.
 \begin{enumerate}
 \item Every $K_n$ is closed in $X$.
@@ -98,7 +98,7 @@ other implication holds because $L_m$ has the subspace topology.
 
 \begin{proposition}[Subspaces, quotients, and products]\label{prop:k-omega-permanence}
 \uses{def:k-omega-space, def:quotient-map, def:product-topology}
-\source{\cite{FranklinSmithThomas1977}; \cite{Milnor1956}}
+\source{\cite{FranklinSmithThomas1977}; \cite[Lemma~3]{Morita1956D}; see also \cite[Lemma~2.1]{Milnor1956}}
 Let $(K_n)$ be a $k_\omega$-decomposition of a space $X$, and let $(L_n)$ be a $k_\omega$-decomposition of a space $Y$.
 \begin{enumerate}
 \item If $A\subseteq X$ is closed, then $(K_n\cap A)$ is a $k_\omega$-decomposition of the subspace $A$.
@@ -144,7 +144,7 @@ $y'\in V_n$, so $(x',y')\in A_n\times B_n\subseteq W$. Hence $U_\infty\times V_\
 
 \begin{proposition}[Local compactness and metrizability]\label{prop:k-omega-local-compactness}
 \uses{def:k-omega-space, def:locally-compact-space, def:sigma-compact, def:compact-exhaustion, def:countability-axioms, def:metrizable-space}
-\source{\cite{FranklinSmithThomas1977}}
+\source{\cite{FranklinSmithThomas1977}; \cite[Lemma~2]{Morita1956D}}
 Let $X$ be a Hausdorff space.
 \begin{enumerate}
 \item Every exhaustion of $X$ by compact sets is a $k_\omega$-decomposition of $X$. So $X$ is a $k_\omega$-space if it is
@@ -189,7 +189,7 @@ metrizable.
 
 \begin{definition}[$k_\omega$-group]\label{def:k-omega-group}
 \uses{def:topological-group, def:k-omega-space}
-\source{\cite{MackMorrisOrdman1973}}
+\source{\cite[Section~2 and Theorem~4]{MackMorrisOrdman1973}}
 A \emph{$k_\omega$-group} is a topological group whose underlying space is a $k_\omega$-space.
 \end{definition}
 
@@ -371,11 +371,13 @@ induces the given topologies on the groups $G_n$.
 \history
 
 Spaces whose topology is determined by a sequence of compact sets occur in the work of Graev on free topological groups of
-1948 \cite{Graev1948}, in Milnor's construction of universal bundles, where the product of two of them is treated
-\cite{Milnor1956}, and in the work of Morita on quotients of locally compact spaces \cite{Morita1956D}, both of 1956.
-Franklin and Smith Thomas collected their properties in a survey of 1977, which gives the history of the notion
-\cite{FranklinSmithThomas1977}. Mack, Morris, and Ordman used $k_\omega$-groups in 1973 in the study of free topological
-groups \cite{MackMorrisOrdman1973}.
+1948 \cite{Graev1948}, in Milnor's construction of universal bundles, where the product of two countable CW complexes is
+treated \cite[Lemma~2.1, p.~272]{Milnor1956}, and in the work of Morita on quotients of locally compact spaces, both
+of 1956. Morita showed that the $k_\omega$-spaces are exactly the Hausdorff quotients of the locally compact Hausdorff
+spaces with the Lindelöf property, and that they are paracompact and normal \cite[Theorem~5 and Lemma~5,
+p.~546]{Morita1956D}. Franklin and Smith Thomas collected their properties in a survey of 1977, which gives the history of
+the notion \cite{FranklinSmithThomas1977}. Mack, Morris, and Ordman used $k_\omega$-groups in 1973 in the study of free
+topological groups \cite[Section~2 and Theorem~4]{MackMorrisOrdman1973}.
 
 In general the final topology on an increasing union of topological groups is not a group topology. Tatsuuma, Shimomura,
 and Hirai gave an example in 1998, and proved that for a sequence of locally compact groups it is one

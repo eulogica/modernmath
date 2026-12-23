@@ -40,7 +40,8 @@ additive properties of numbers appeared in Russian in that year and in German in
 
 Erdős and Turán asked in 1936 how many of the numbers $1,\dots,n$ can be chosen without three terms of an arithmetic progression
 {cite:p}`ErdosTuran1936`. Salem and Spencer in 1942 {cite:p}`SalemSpencer1942` and Behrend in 1946 {cite:p}`Behrend1946` found large sets of
-this kind, and Roth proved in 1953 that such a set has a small proportion of the numbers (Section 2.4 of {cite}`Zhao2023`). More is said on
+this kind, and Roth proved, in a note of 1952 and a paper of 1953, that such a set has a small proportion of the numbers (Section 1 of
+{cite}`Roth1953`). More is said on
 the pages about [these sets](#sec-progression-free-sets), [Roth's theorem](#sec-corners-and-roth-theorem), and
 [Behrend's construction](#sec-behrend-construction). Erdős, Ginzburg, and Ziv proved their theorem in 1961
 {cite:p}`ErdosGinzburgZiv1961`.

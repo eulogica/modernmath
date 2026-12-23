@@ -298,15 +298,16 @@ on sequences in {prf:ref}`prop-tvs-bounded-sequences`(2), and proved
 convex neighbourhood of the origin {cite:p}`Kolmogorov1934`. Rudin remarks that this may well be
 the first theorem about locally convex spaces (Appendix B, notes to Chapter 1 of
 {cite}`Rudin1991`). Wehausen proved in 1938 that continuous linear maps take bounded sets to
-bounded sets, and that the converse holds when the first space has a bounded open set
-{cite:p}`Wehausen1938`. In the same year Hyers studied the spaces with a bounded open set, which
-are metrizable but need not be normable {cite:p}`Hyers1938`. The locally convex spaces on which
-every bounded linear map into a locally convex space is continuous were described by Mackey in
-1946 ({cite}`Mackey1946`; §28, no. 2 of {cite}`Koethe1969`).
+bounded sets, and that the converse holds when the first space has a bounded open set (Theorems
+2 and 3, p. 159 of {cite}`Wehausen1938`). In the same year Hyers studied the spaces with a
+bounded open set, which are metrizable but need not be normable {cite:p}`Hyers1938`. The locally
+convex spaces on which every bounded linear map into a locally convex space is continuous were
+described by Mackey in 1946 ({cite}`Mackey1946`; §28, no. 2 of {cite}`Koethe1969`).
 
-Totally bounded sets in topological vector spaces are in the paper of von Neumann of 1935, which
-calls a space topologically complete if the closure of every totally bounded set is compact
-{cite:p}`vonNeumann1935Complete`. By {prf:ref}`thm-quasi-complete-compact` the Hausdorff
+The paper of von Neumann of 1935 defines bounded sets by the neighbourhoods of the origin. It
+also treats totally bounded sets in topological vector spaces, and calls a space topologically
+complete if the closure of every totally bounded set is compact (Definitions 5, 6, and 10 of
+{cite}`vonNeumann1935Complete`). By {prf:ref}`thm-quasi-complete-compact` the Hausdorff
 quasi-complete locally convex spaces have this property. That the closed convex hull of a
 compact set is compact was proved by Mazur in 1930 for Banach spaces {cite:p}`Mazur1930`.
 

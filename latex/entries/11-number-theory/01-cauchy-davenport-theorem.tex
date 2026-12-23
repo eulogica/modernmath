@@ -79,7 +79,7 @@ than $1$.
 
 \begin{lemma}[A transform of pairs of sets]\label{lem:sumset-transform}
 \uses{def:sumset}
-\origin{\cite[proof of Theorem~2]{DeVos2016}}
+\origin{\cite[proof of Theorem~5]{Kemperman1956}; \cite[proof of Theorem~2]{DeVos2016}}
 Let $A$ and $B$ be finite subsets of a group and let $g$ be an element of the group. Let
 \[
 (A_1,B_1)=(A\cap Ag,\ B\cup g^{-1}B)\qquad\text{and}\qquad(A_2,B_2)=(A\cup Ag,\ B\cap g^{-1}B).
@@ -135,7 +135,7 @@ $|A_2B_2|\leq|AB|$ and $|A_2|+|B_2|>|A|+|B|$, which contradicts the choice of $(
 
 \begin{theorem}[Cauchy--Davenport theorem]\label{thm:cauchy-davenport}
 \uses{def:sumset}
-\origin{\cite[Théorème~VII]{Cauchy1813}; \cite[Theorem~1]{DeVos2016}}
+\origin{\cite[Théorème~VII]{Cauchy1813}; \cite[Theorem~A]{Davenport1935}; \cite[Theorem~1]{DeVos2016}}
 Let $p$ be a prime number, and let $A$ and $B$ be nonempty subsets of $\mathbb{Z}/p\mathbb{Z}$. Then
 \[
 |A+B|\geq\min\{p,\ |A|+|B|-1\}.
@@ -154,7 +154,7 @@ $0,1,\dots,k+l-2$, so it has exactly $k+l-1$ elements.
 
 \begin{corollary}[Product sets in torsion-free groups]\label{cor:cauchy-davenport-torsion-free}
 \uses{def:sumset}
-\origin{\cite[Theorem~2]{DeVos2016}}
+\origin{\cite[Corollary of Theorem~5]{Kemperman1956}; \cite[Theorem~2]{DeVos2016}}
 Let $A$ and $B$ be nonempty finite subsets of a torsion-free group. Then $|AB|\geq|A|+|B|-1$.
 \end{corollary}
 
@@ -185,14 +185,18 @@ says that for a prime number $p$ and integers $B$ and $C$ that are not divisible
 divides $t^2+Bu^2+C$. His seventh theorem is Theorem~\ref{thm:cauchy-davenport} for two sets with $\alpha+1$ and $\beta+1$ elements
 such that $\alpha+\beta+1\leq p$. For the proof he moves to the first set those elements of the second one that do not belong to the
 first one, so the pair is replaced by the union and the intersection of the two sets \cite[pp.~39 and 44--48]{Cauchy1813}. Davenport
-found the theorem independently \cite[Section~1]{DeVos2016}. According to Wheeler, his paper appeared in 1935, and he learned of the
-memoir of Cauchy only in 1947 \cite[Section~1]{Wheeler2012}. We have not seen the papers of Davenport.
+found the theorem again in 1935, as an analogue modulo $p$ of a conjecture on the density of the sum of two sequences that the work
+of Khintchine had suggested \cite[Theorem~A, p.~30]{Davenport1935}. A note of Davenport of 1947 points out that Cauchy had already
+proved it \cite[pp.~100--101]{Davenport1947}.
 
 For finite groups Theorem~\ref{thm:cauchy-davenport-groups} was proved independently by Károlyi and by Wheeler, who used the theorem
 that every finite group of odd order is solvable \cite{Wheeler2012}. DeVos proved the theorem for all groups with the short
 argument that is given here. He says that the transform of Lemma~\ref{lem:sumset-transform} seems to have appeared first in a paper of
-Kemperman \cite[Section~1]{DeVos2016}. He defines $p(G)$ as the smallest order of a nontrivial finite subgroup, which is the same number
-by Proposition~\ref{prop:minimal-order}.
+Kemperman \cite[Section~1]{DeVos2016}. This paper, of 1956, uses it for semigroups, and shows that nonempty finite subsets $A$ and $B$
+of a group satisfy $|AB|\geq|A|+|B|-1$ if every element other than the identity has order at least $|A|+|B|-1$ \cite[proof of Theorem~5
+and its Corollary, pp.~251--252]{Kemperman1956}. This contains Corollary~\ref{cor:cauchy-davenport-torsion-free}, and the case
+$|A|+|B|-1\leq p(G)$ of Theorem~\ref{thm:cauchy-davenport-groups}. DeVos defines $p(G)$ as the smallest order of a nontrivial finite
+subgroup, which is the same number by Proposition~\ref{prop:minimal-order}.
 
 % formalisation-note
 

@@ -480,11 +480,16 @@ invariant metric (Chapter III of {cite}`Banach1932`). Two years later Kolmogorov
 vector space with a topology for which addition and multiplication by scalars are continuous,
 and proved that such a space is regular as soon as its points are closed
 {cite:p}`Kolmogorov1934`. Von Neumann started in 1935 from a system of neighbourhoods of the
-origin, and called the space convex if $U+U\subseteq2U$ for these neighbourhoods
-{cite:p}`vonNeumann1935Complete`; the notion of a locally convex space is traced to this paper
-(Chapter II, introduction of {cite}`Schaefer1966`). Wehausen showed in 1938 that the definitions
-of Kolmogorov and von Neumann agree {cite:p}`Wehausen1938`. Tychonoff's fixed point theorem for
-compact convex sets in locally convex spaces is from 1935 {cite:p}`Tychonoff1935Fixpunkt`.
+origin, and called the space convex if $U+U\subseteq2U$ for these neighbourhoods (Definition 2b,
+p. 4 of {cite}`vonNeumann1935Complete`); the notion of a locally convex space is traced to this
+paper (Chapter II, introduction of {cite}`Schaefer1966`). The definition also asks for a
+sequence of the neighbourhoods with only the origin in common. In a convex space von Neumann
+described the topology by the functionals $\|f\|_U=\inf\{a>0:f\in aU\}$ (Definition 13 and
+Theorems 25 and 26, pp. 18–19 of {cite}`vonNeumann1935Complete`). Wehausen, who leaves out the
+condition on sequences, showed in 1938 that the definitions of Kolmogorov and von Neumann agree,
+and that the convex spaces are the same as the locally convex spaces of Tychonoff (Theorem 1 and
+Corollary, p. 158 of {cite}`Wehausen1938`). Tychonoff's fixed point theorem for compact convex
+sets in locally convex spaces is from 1935 {cite:p}`Tychonoff1935Fixpunkt`.
 
 The functional of {prf:ref}`def-minkowski-functional` has its origin in Minkowski's geometry of
 numbers. The book of 1896 studies distance functions on the space of $n$ dimensions that are

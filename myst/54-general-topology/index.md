@@ -242,8 +242,8 @@ metric spaces, are due to Weil, in a note of 1936 {cite:p}`Weil1936` and a memoi
 non-Archimedean uniformities in 1950 ({cite}`Monna1950`; p. 21 of {cite}`vanRooij1970`). The
 study of spaces of maps is older: Ascoli introduced equicontinuity in 1883 and characterised the
 compact sets of continuous functions ({cite}`Ascoli1883`; Historical Note to Chapter X, p. 347
-of {cite}`Bourbaki1989b`). Fox defined the compact-open topology in 1945 ({cite}`Fox1945`; notes
-to Section 3.4 of {cite}`Engelking1989`). In 1937 Stone extended Weierstrass's theorem of 1885 on
+of {cite}`Bourbaki1989b`). Fox defined the compact-open topology in 1945 (pp. 429–430 of {cite}`Fox1945`; notes to
+Section 3.4 of {cite}`Engelking1989`). In 1937 Stone extended Weierstrass's theorem of 1885 on
 the approximation of functions by polynomials {cite:p}`Weierstrass1885` to compact Hausdorff
 spaces, and determined the closed ideals of their rings of continuous functions (Theorems 82 and
 85 of {cite}`Stone1937`). Linearly ordered sets are examples of topological spaces in Hausdorff's

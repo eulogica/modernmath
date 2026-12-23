@@ -141,7 +141,7 @@ antichain. By Lemma~\ref{lem:local-lym} and the hypothesis for $k+1$,
 
 \begin{theorem}[LYM inequality]\label{thm:lym}
 \uses{def:set-family}
-\origin{\cite[Theorem~5.2]{FranklTokushige2018}; \cite[Section~6]{Yamamoto1954}}
+\origin{\cite[Theorem~5.2]{FranklTokushige2018}; \cite[Section~6]{Yamamoto1954}; \cite[Lemma, p.~203]{Meshalkin1963}; \cite[Theorem, p.~299]{Lubell1966}}
 Let $\mathcal{A}$ be an antichain of subsets of $X$. Then
 \[
 \sum_{A\in\mathcal{A}}\frac{1}{\binom{n}{|A|}}=\sum_{r=0}^n\frac{|\mathcal{A}_r|}{\binom{n}{r}}\leq1.
@@ -335,9 +335,10 @@ an antichain by the sets in their shadow, and rests on the count of Lemma~\ref{l
 
 The LYM inequality is named after Lubell, Yamamoto, and Meshalkin. Yamamoto found it in 1954 when he estimated the number of
 elements of a free distributive lattice, which are described by antichains \cite[Section~6]{Yamamoto1954}. His argument is the
-one given here. It was found again by Meshalkin in 1963 \cite{Meshalkin1963} and by Lubell in 1966 \cite{Lubell1966}, as
-Frankl and Tokushige report, who give a proof by circular permutations \cite[Theorem~5.2]{FranklTokushige2018}. Lubell counted the
-maximal chains of subsets that pass through an antichain, as Ahlswede and Zhang recall \cite[Section~1]{AhlswedeZhang1990}.
+one given here. It was found again by Meshalkin in 1963, as the case of two parts of an inequality on ordered partitions of a set
+into $r$ parts \cite[Lemma, p.~203]{Meshalkin1963}, and by Lubell in 1966, who counted the maximal chains of subsets that pass
+through the members of an antichain \cite[Theorem, p.~299]{Lubell1966}. Frankl and Tokushige give a proof by circular permutations
+\cite[Theorem~5.2]{FranklTokushige2018}.
 
 Ahlswede and Zhang published their identity in 1990. They obtained it by counting also the chains that do not meet the
 antichain, and the proof above is theirs \cite[Theorem~1]{AhlswedeZhang1990}.

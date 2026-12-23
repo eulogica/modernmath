@@ -295,14 +295,19 @@ $\mathbb{Z}$ is not discrete, because $b(\mathbb{Z})$ is an infinite dense subgr
 
 % history
 
-Bohr published the theory of almost periodic functions of a real variable in the 1920s {cite:p}`Bohr1925`. Peter and Weyl proved
-in 1927 that the finite-dimensional representations of a compact Lie group separate its points {cite:p}`PeterWeyl1927`. Von Neumann extended the
-theory of almost periodic functions to arbitrary groups in 1934 {cite:p}`vonNeumann1934`, and Weil's book of 1940 treats it together with the
-representations of compact groups {cite:p}`Weil1940`. In the same year von Neumann and Wigner studied the minimally almost periodic groups
-{cite:p}`vonNeumannWigner1940`. Anzai and Kakutani studied the Bohr compactifications of locally compact abelian groups in 1943
-{cite:p}`AnzaiKakutani1943`, and an article of Holm of 1964 is devoted to the Bohr compactification {cite:p}`Holm1964`. Bekka described the
-Bohr compactifications of semidirect products of locally compact groups in 2024, and gave there the construction by finite-dimensional
-representations {cite:p}`Bekka2024`.
+Bohr published the theory of almost periodic functions of a real variable in the 1920s, and proved that they are the uniform limits of finite
+trigonometric sums (Satz XVI, p. 163 of {cite}`Bohr1925`). Peter and Weyl proved in 1927 that the finite-dimensional representations of a
+compact Lie group separate its points {cite:p}`PeterWeyl1927`. Von Neumann extended the theory of almost periodic functions to arbitrary groups
+in 1934. The same paper defines the maximally and the minimally almost periodic groups, and shows that locally compact abelian groups with a
+countable base are of the first kind and the groups $\mathrm{SL}(n,\mathbb{R})$ with $n\geq2$ of the second (Definitions 1 and 16, Theorem 36,
+and p. 483 of {cite}`vonNeumann1934`). Weil's book of 1940 treats almost periodic functions together with the representations of compact groups
+{cite:p}`Weil1940`. In the same year von Neumann and Wigner gave countable examples: the fractional linear transformations with rational
+coefficients and determinant $1$ form a minimally almost periodic group, and those with integer coefficients a maximally almost periodic one
+(Section 5 of {cite}`vonNeumannWigner1940`). Anzai and Kakutani described the Bohr compactifications of locally compact abelian groups by their
+dual groups in 1943 (Theorem 4, p. 480 of {cite}`AnzaiKakutani1943`). An article of Holm of 1964 defines the Bohr compactification by its
+universal property, and obtains it from the finest precompact uniformity that is compatible with the group and its topology (Section 1, pp.
+34–35 of {cite}`Holm1964`). Bekka described the Bohr compactifications of semidirect products of locally compact groups in 2024, and gave there
+the construction by finite-dimensional representations {cite:p}`Bekka2024`.
 
 The proof of {prf:ref}`thm-compact-group-representations` uses integral operators, as the original one does. The description of Bohr
 neighbourhoods of integers is that of Katznelson (Lemma 2.1 of {cite}`Katznelson2001`). The definition of minimally almost periodic groups
