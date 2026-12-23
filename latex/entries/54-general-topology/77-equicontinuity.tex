@@ -28,7 +28,7 @@ A family of maps $X\to Y$ has one of these properties if the set of its members 
 \end{definition}
 
 \begin{proposition}[Properties of equicontinuous sets]\label{prop:equicontinuity}
-\uses{def:equicontinuous, def:initial-uniformity, def:continuous-map, def:uniform-structure}
+\uses{def:equicontinuous, def:initial-uniformity, def:continuous-map, def:uniform-structure, def:neighbourhood}
 \source{\cite[Chapter~X, \S2, no.~1]{Bourbaki1989b}; \cite[Chapter~X, \S2, no.~2, Proposition~3]{Bourbaki1989b}}
 Let $X$ be a topological space, $x\in X$, $Y$ a uniform space and $H$ a set of maps $X\to Y$.
 \begin{enumerate}
@@ -104,7 +104,7 @@ the right uniformities we use $yx^{-1}$ instead.
 \end{proof}
 
 \begin{theorem}[Closures and pointwise limits]\label{thm:equicontinuous-closure}
-\uses{def:equicontinuous, def:s-convergence, def:uniform-convergence, def:continuous-map}
+\uses{def:equicontinuous, def:s-convergence, def:uniform-convergence, def:continuous-map, def:interior-closure}
 \source{\cite[Chapter~X, \S2, no.~3, Proposition~6]{Bourbaki1989b}; \cite[Chapter~7, Theorem~14]{Kelley1975};
   \cite[no.~16, p.~11]{Frechet1906}}
 Let $X$ be a topological space, $x\in X$, $Y$ a uniform space and $H$ a set of maps $X\to Y$.
@@ -134,7 +134,7 @@ entourage of $X$.
 \end{proof}
 
 \begin{theorem}[Convergence on equicontinuous sets]\label{thm:equicontinuous-convergence}
-\uses{def:equicontinuous, def:s-convergence, def:uniform-convergence, def:dense, def:compact-space, def:cauchy-filter, def:product-topology}
+\uses{def:equicontinuous, def:s-convergence, def:uniform-convergence, def:dense, def:compact-space, def:cauchy-filter, def:product-topology, def:continuous-map}
 \source{\cite[Chapter~X, \S2, no.~4, Theorem~1]{Bourbaki1989b};
   \cite[Chapter~X, \S2, no.~1, Corollary~4 to Proposition~1]{Bourbaki1989b}; \cite[Chapter~7, Theorem~15]{Kelley1975};
   \cite[nos.~16 and~17, pp.~11--13]{Frechet1906}}
@@ -198,7 +198,7 @@ Proposition~\ref{prop:uniform-convergence}(4).
 \end{proof}
 
 \begin{example}\label{ex:equicontinuous}
-\uses{def:equicontinuous, def:lipschitz-map, thm:uniform-boundedness, thm:barrelled-banach-steinhaus}
+\uses{def:equicontinuous, def:lipschitz-map, thm:uniform-boundedness, thm:barrelled-banach-steinhaus, def:metric-space, def:operator-norm}
 \source{\cite[Chapter~X, \S2, no.~1, Example~2]{Bourbaki1989b}}
 \begin{enumerate}
 \item Let $X$ and $Y$ be pseudometric spaces and $b\colon[0,\infty)\to[0,\infty)$ a function with $b(0)=0$ that is
