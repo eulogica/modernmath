@@ -23,6 +23,10 @@ $u\mapsto\mathrm{diag}(u,1)$ this defines the groups $SU(\infty)$,
 $SO(\infty)$, $Sp(\infty)$, $U(\infty)$, and $O(\infty)$.
 :::
 
+{prf:ref}`thm-union-locally-compact-groups` proves that the final topology is a Hausdorff
+group topology, more generally for increasing unions of locally compact groups. The groups
+of {prf:ref}`def-final-topology` are $k_\omega$-groups in the sense of [](#sec-k-omega-groups).
+
 For a compact Lie group $K$, write $K^0$ for its identity component. Since
 $K/K^0$ is finite and an abelian identity component is a torus (the trivial
 group allowed as a zero-dimensional torus), a compact Lie group $K$ is solvable
@@ -375,7 +379,8 @@ Hausdorff group $bG$ with a continuous homomorphism $\eta_G:G\to bG$
 having dense image, such that every continuous homomorphism from $G$
 to a compact Hausdorff group factors uniquely through $\eta_G$ by a
 continuous homomorphism. A group with $bG=\{1\}$ is called
-*minimally almost periodic*.
+*minimally almost periodic*. These notions are treated in
+[](#sec-bohr-compactification).
 
 :::{prf:lemma}
 :label: lem-ind-no-finite-representations
@@ -454,7 +459,8 @@ is the minimal flow admitting a continuous equivariant surjection onto
 every minimal $G$-flow; it exists and is unique up to isomorphism.
 We prove that the classical groups considered here have universal
 minimal flows containing $\beta\mathbb N$. The embedding is topological;
-no prescribed action on $\beta\mathbb N$ is asserted.
+no prescribed action on $\beta\mathbb N$ is asserted. The same conclusion is proved in
+[](#sec-meagre-orbits) for all $k_\omega$-groups that have a minimal flow with a meagre orbit.
 
 ### Finite-stage orbits and commuting tails
 
@@ -751,6 +757,9 @@ $$ (eq-ind-zabrodsky-mapping)
 
 is a weak equivalence.
 This formulation requires neither $B$ nor $Y$ to be simply connected.
+These facts are treated in more detail in [](#sec-infinite-loop-spaces), and they are used in
+[](#sec-torsion-fixed-points) for elements of all prime orders and for
+other groups that are infinite loop spaces.
 
 :::{prf:lemma}
 :label: lem-ind-no-odd-stable-su
@@ -896,7 +905,8 @@ $k_\omega$-space, since the stages are compact and determine its closed
 sets. By {prf:ref}`prop-ind-involution-fixed`, this
 $k_\omega$-group admits no free action on a nonempty compact Hausdorff
 space. The proof gives the same conclusion for all five classical
-limits.
+limits. There are also abelian $k_\omega$-groups without free actions on nonempty compact
+spaces, by {prf:ref}`thm-abelian-k-omega-ea`.
 :::
 
 ### Generic vectors and stage stabilisers
@@ -1254,6 +1264,11 @@ Both questions have a negative answer, by {prf:ref}`thm-lupini-inductive` and
 Lupini. They come from a preprint posted on Zenodo, which has not been refereed; its posted
 version, of 13 September 2026, lists Codenotti and Lupini as its authors
 {cite:p}`LupiniInductive2026`. The question in {prf:ref}`rem-ind-solvable-stages` is theirs.
+A manuscript of the three authors of December 2026, which has not been refereed either, contains a
+part of these results with variants of the proofs, extends them to other groups with a topology
+determined by compact sets, and shows that there are abelian groups of this kind without free
+actions on compact spaces {cite:p}`CodenottiGeissLupini2026`. The new results are in
+[](#sec-torsion-fixed-points) and [](#sec-meagre-orbits).
 
 The actions without fixed points start from work of Oliver of 1976. Oliver determined the
 families of subgroups of a compact Lie group for which there is a smooth action on a disk such

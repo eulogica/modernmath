@@ -1,19 +1,27 @@
 ---
-description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the folders and files of Mathlib on them."
+description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, equivariant CW complexes, infinite loop spaces, homotopy groups, and CW complexes."
 ---
 
 (sec-about-algebraic-topology)=
 # Algebraic topology
 
 This area of [ModernMath](#sec-modernmath) is the area 55-XX of MSC2020, the
-Mathematics Subject Classification. Permanent tags assigned in this area begin
+Mathematics Subject Classification. Its pages treat, in the sub-area 55Mxx Classical topics in algebraic
+topology, [the Borsuk–Ulam theorem](#sec-borsuk-ulam) and its version for free actions of finite groups;
+in the sub-area 55Pxx Homotopy theory, [equivariant CW complexes](#sec-equivariant-cw-complexes) and
+[infinite loop spaces](#sec-infinite-loop-spaces) with their maps to finite complexes; and, in the
+sub-area 55Qxx Homotopy groups, [homotopy groups and CW complexes](#sec-homotopy-groups), with the
+contractibility of the unitary group of a Hilbert space. Permanent tags assigned in this area begin
 with X.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/55-XX/) shows the area
-with its sub-areas and subjects. The folders and files of Mathlib on these
-subjects are listed at the foot of the page.
+with its sub-areas and subjects. The page on homotopy groups contains the notions that the other pages use. The
+results are applied to the actions of topological groups on compact spaces in
+[](#sec-torsion-fixed-points), in the area of dynamical systems.
+
+**Conventions.** Compact spaces are not assumed to be Hausdorff unless this is stated. Actions are left actions.
 
 ```{toctree}
 :maxdepth: 1
@@ -21,6 +29,16 @@ subjects are listed at the foot of the page.
 
 [0-9]*
 ```
+
+% history
+
+The fundamental group was introduced by Poincaré in 1895 {cite:p}`Poincare1895`, and CW complexes by Whitehead in 1949
+{cite:p}`Whitehead1949`. Borsuk published the theorem on maps from spheres to Euclidean spaces in 1933 {cite:p}`Borsuk1933`, and
+Dold gave a short proof of a version for all finite groups in 1983 {cite:p}`Dold1983`.
+
+Bott proved in 1959 that the homotopy groups of the infinite classical groups are periodic {cite:p}`Bott1959`. Miller proved in
+1984 that maps from the classifying space of a finite group to a finite complex are trivial up to homotopy {cite:p}`Miller1984`, and
+McGibbon deduced a theorem on maps from infinite loop spaces in 1996 {cite:p}`McGibbon1996`. Each page gives its own history.
 
 % formalisation-note
 

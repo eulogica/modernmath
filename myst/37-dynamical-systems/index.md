@@ -1,5 +1,5 @@
 ---
-description: "Dynamical systems and ergodic theory, including measure-preserving actions, topological dynamics, universal minimal flows, and entropy."
+description: "Dynamical systems and ergodic theory, including measure-preserving actions, topological dynamics, universal minimal flows, fixed points in flows, recurrence, and entropy."
 ---
 
 (sec-about-dynamical-systems)=
@@ -47,6 +47,10 @@ with the Borel complexity of
 [the topological entropy of maps of uniform spaces](#sec-topological-entropy), followed by the universal minimal
 flows of [groups of measurable maps and of measure-space transformations](#sec-measurable-umf)
 and of [wreath products](#sec-wreath-umf).
+Three more pages treat the
+[fixed points of elements of finite order](#sec-torsion-fixed-points) in flows, with groups that have no free
+action on a compact space, minimal flows with [meagre orbits](#sec-meagre-orbits) and what they say on the
+universal minimal flow, and [topological and Bohr recurrence](#sec-bohr-recurrence) of sets of integers.
 *37Cxx Smooth dynamical systems: general theory* treats the
 [fixed points and periodic points of maps of sets](#sec-periodic-points).
 
@@ -64,6 +68,9 @@ measure-preserving actions and on subshifts measure classification problems by
 the Borel reducibility of the area
 [Mathematical logic and foundations](#sec-about-mathematical-logic), with the
 [countable Borel equivalence relations](#sec-countable-borel) as benchmarks for subshifts.
+The [groups whose topology is determined by a sequence of compact sets](#sec-k-omega-groups) are introduced in the
+area Topological groups, Lie groups, and the [theorems of Borsuk–Ulam type](#sec-borsuk-ulam) in the area
+[Algebraic topology](#sec-about-algebraic-topology).
 
 **Conventions.** Topological groups and compact spaces are Hausdorff,
 except on the pages about topological entropy and on fixed points and periodic
@@ -106,6 +113,7 @@ equivalence was introduced by Dye in 1959 {cite:p}`Dye1959`. Topological entropy
 the complexity of conjugacy of subshifts over the integers in 2009 {cite:p}`Clemens2009`.
 
 Many results of the last pages, on groups of continuous and of measurable maps, automorphism
-groups of C*-algebras, inductive limits, wreath products, and minimal homeomorphisms of the
+groups of C*-algebras, inductive limits, wreath products, fixed points of elements of finite order,
+meagre orbits, and minimal homeomorphisms of the
 infinite torus, come from manuscripts of 2026 that have not been refereed. The Histories of
 these pages name them and their authors.
