@@ -3,7 +3,8 @@ an allowed match and a check date, and every linked declaration was located at t
 pinned commit (formal/data/), or, for ModernMath's own code, exists in formal/lean; and
 every record of formal/upstream.yaml names a file or declaration of formal/lean, a stage,
 and a link where the stage needs one; and ModernMath holds no copy of another library's
-code (copy_problems). Run by the build workflow.
+code (copy_problems); and no note shows raw TeX to readers (raw_tex). Run by the build
+workflow.
 
     python3 formal/tools/check.py
 """
@@ -39,6 +40,22 @@ def copy_problems(data):
     return out
 
 
+# What latex/tools/check_site.py takes for raw TeX on a page of the built site. A copy, so
+# that this check needs no more than PyYAML; latex/tools/tests/test_link_notes.py keeps the
+# two the same.
+TEX = re.compile(r"\\[A-Za-z]{2,}|\\[()\[\]]|\$(?!\s)[^$]+?(?<!\s)\$|[_^]\{")
+# What the sites make into a link in a note (formal.note_html, formal.note_markdown).
+NOTE_REF = re.compile(r"\w+~\\ref\{[^}]+\}")
+PLAIN = "readers see notes as plain text, so write formulas in Unicode, such as 2⁻ᴺ or xₙ₋₁"
+
+
+def raw_tex(note):
+    """The raw TeX in a text that the sites show as it is, with the words around it, or None.
+    The site check at the end of the build refuses it too, but only half an hour later."""
+    m = TEX.search(note)
+    return note[max(0, m.start() - 40):m.end() + 30].strip() if m else None
+
+
 def upstream_problems(native):
     """The records of formal/upstream.yaml that do not name a file or declaration of
     formal/lean, a stage after candidate, a link for a proposal, or a known target."""
@@ -67,6 +84,8 @@ def upstream_problems(native):
             out.append(f"{where}: target must be one of {', '.join(formal.TARGETS)}")
         if r.get("date") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(r["date"])):
             out.append(f"{where}: give the date as YYYY-MM-DD")
+        if raw_tex(str(r.get("note") or "")):
+            out.append(f"{where}: the note has raw TeX, in \"{raw_tex(str(r['note']))}\"; {PLAIN}")
     return out
 
 
@@ -105,6 +124,9 @@ def main():
             for ref in re.findall(r"\\ref\{([^}]+)\}", l["note"]):
                 if ref not in labels:
                     problems.append(f"{where}: the note refers to {ref}, which is not a label")
+            tex = raw_tex(NOTE_REF.sub(" ", l["note"]))
+            if tex:
+                problems.append(f"{where}: the note has raw TeX, in \"{tex}\"; {PLAIN}")
             if sources[l["source"]].get("kind") == "lean":
                 for d in l["decls"]:
                     info = data.get(l["source"], {}).get("declarations", {}).get(d)
@@ -126,4 +148,5 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(errors="backslashreplace")  # for a console that is not UTF-8
     main()
