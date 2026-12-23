@@ -67,6 +67,9 @@ stem	primary	secondary	note
 03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	
 03-mathematical-logic/60-hyperreal-numbers	03H05	26E35 12J15	
 05-combinatorics/01-koenig-infinity-lemma	05C63	05C15 03E05 06A07	rays in infinite, locally finite graphs (05C63); colourings of countable graphs (05C15); trees of finite sequences (03E05); the version for ordered sets (06A07)
+05-combinatorics/02-hindman-theorem	05D10	11B75 54D80 22A15	finite sums of integers (11B75); proof by idempotent ultrafilters (54D80, 22A15)
+05-combinatorics/03-hales-jewett-theorem	05D10	11B25 91A46	van der Waerden's theorem on arithmetic progressions (11B25); noughts and crosses in many dimensions (91A46)
+05-combinatorics/04-hall-marriage-theorem	05D15	05C70 05C15 05C63	matchings in bipartite graphs (05C70); the De Bruijn-Erdős theorem on colourings of infinite graphs (05C15, 05C63)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
@@ -159,6 +162,7 @@ stem	primary	secondary	note
 22-topological-groups/24-ranks-moore-groups	22D25	22D10 46L05 46L35	
 22-topological-groups/25-groups-of-units	22A05	16W80 54H13	
 22-topological-groups/26-properly-discontinuous-actions	22F05	22E40 54H15 57S30	
+22-topological-groups/27-ultrafilter-semigroups	22A15	54D80 05D10	idempotents in compact right topological semigroups; the ultrafilters on a semigroup (54D80), used for Hindman's theorem (05D10)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/02-flows	37B05	54H15	
@@ -333,6 +337,11 @@ stem	primary	secondary	note
 54-general-topology/64-gluing-metric-spaces	54E35	54B17	gluings, sums and direct limits of metric spaces (54E35); adjunction spaces and similar constructions (54B17)
 54-general-topology/65-gromov-hausdorff	54E35	53C23 51F30 54E45 54E50	the Gromov--Hausdorff distance and the space of compact metric spaces (54E35, 53C23); completeness (54E50) and precompactness (54E45)
 54-general-topology/66-metrizable-spaces	54E35	54E15 54D30 54D70	metrizable and pseudometrizable spaces and Urysohn's metrisation theorem (54E35); metrisation of uniformities (54E15); compact metrizable spaces (54D30); second countable spaces (54D70)
+54-general-topology/70-uniform-spaces	54E15	54A05 54B10 54D10	uniform spaces, their entourages and topologies (54E15); initial uniformities and products (54B10); separation in uniform spaces (54D10)
+54-general-topology/71-complete-uniform-spaces	54E15	54E50 54D30	Cauchy filters, complete and totally bounded uniform spaces (54E15); compact sets (54D30)
+54-general-topology/72-uniform-completion	54E15	54D35 54C20	Hausdorff completions of uniform spaces (54E15, 54D35); extension of uniformly continuous maps (54C20)
+54-general-topology/73-compact-uniform-spaces	54E15	54D30 54D15 54C05	uniformities of compact spaces and the Heine--Cantor theorem (54E15, 54D30); uniformisable spaces are the completely regular ones (54D15)
+54-general-topology/74-non-archimedean-uniformities	54E15	54F45 54E35	uniformities with a base of equivalence relations (54E15); zero-dimensional spaces (54F45); ultrametrics (54E35)
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	

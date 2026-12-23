@@ -368,13 +368,9 @@ left-invariant. Recall that a Polish group $G$ is:
 
 For example, the Polish group $S_{\infty }$ of permutations of $\mathbb{N}$
 endowed with the topology of pointwise convergence, where $\mathbb{N}$ has
-the discrete topology, is not CLI
-
-. Since a compatible two-sided invariant metric on a Polish group is
+the discrete topology, is not CLI. Since a compatible two-sided invariant metric on a Polish group is
 necessarily complete, every
-*abelian* Polish group is TSI, and every TSI Polish group is CLI
-
-. A Polish group is TSI if and only if it is SIN, i.e., it admits a basis of *conjugation-invariant* neighbourhoods of the identity. A Polish group is both TSI and
+*abelian* Polish group is TSI, and every TSI Polish group is CLI. A Polish group is TSI if and only if it is SIN, i.e., it admits a basis of *conjugation-invariant* neighbourhoods of the identity. A Polish group is both TSI and
 non-Archimedean if and only if it admits a basis of neighbourhoods of the
 identity consisting of *open normal subgroups*.
 
@@ -4271,9 +4267,7 @@ Then either $\mathrm{Prim}(A)$ is not Hausdorff, or there is an ideal $J$ of $A$
 quotient $B=A/J$ has $\mathrm{Prim}(B)$ homeomorphic to $\omega+1$ and $B$ has an outer
 derivation; this step is given here without proof. If such a quotient exists, then $B$ has
 Property APE$^{+}$ by {prf:ref}`lem-dal-omega`, hence Property APE by {prf:ref}`lem-dal-ape`;
-liftability ({prf:ref}`lem-dal-lifting`) shows that $A$ has Property APE
-
-. We may therefore assume that no such quotient exists, in which case $\mathrm{Prim}(A)$ is not Hausdorff.
+liftability ({prf:ref}`lem-dal-lifting`) shows that $A$ has Property APE. We may therefore assume that no such quotient exists, in which case $\mathrm{Prim}(A)$ is not Hausdorff.
 
 It remains to consider the case in which $\mathrm{Prim}(A)$ is $T_{1}$ but not Hausdorff. Choose
 distinct points $\rho _{0},\rho _{1}$ which do not have disjoint neighbourhoods. The separated

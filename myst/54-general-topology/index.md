@@ -1,5 +1,5 @@
 ---
-description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected and totally disconnected spaces, locally constant maps, extremally disconnected spaces, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
+description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected and totally disconnected spaces, locally constant maps, extremally disconnected spaces, metric spaces, complete and compact metric spaces, uniform spaces and their completions, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
 ---
 
 (sec-about-general-topology)=
@@ -20,7 +20,8 @@ spaces, locally constant maps, zero-dimensional
 and extremally disconnected spaces, scattered spaces, metric spaces, bounded sets, proper, complete and
 compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, completions,
 thickenings, covering numbers, Hölder maps, the Hausdorff distance and the Vietoris
-topology, gluing of metric spaces, the Gromov–Hausdorff distance, metrizable spaces, Baire
+topology, gluing of metric spaces, the Gromov–Hausdorff distance, metrizable spaces, uniform spaces
+and their completions, Baire
 category and Baire spaces, spaces of sequences and trees, Polish and completely metrizable spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -93,7 +94,12 @@ Lipschitz functions; [isometries, dilations and similarities](#sec-isometries);
 [gluings, sums and direct limits of metric spaces](#sec-gluing-metric-spaces);
 [the Gromov–Hausdorff distance](#sec-gromov-hausdorff);
 [metrizable spaces](#sec-metrizable-spaces), with Urysohn's metrisation theorem and the
-metrisation of uniformities; [Baire category](#sec-baire-category): $G_\delta$ sets,
+metrisation of uniformities; [uniform spaces](#sec-uniform-spaces), [complete
+and totally bounded uniform spaces](#sec-complete-uniform-spaces), [completions
+of uniform spaces](#sec-uniform-completion), [compact uniform spaces and
+uniformisable spaces](#sec-compact-uniform-spaces), with the Heine–Cantor
+theorem, and [non-Archimedean uniformities](#sec-non-archimedean-uniformities);
+[Baire category](#sec-baire-category): $G_\delta$ sets,
 nowhere dense, meagre and comeagre sets, and Baire spaces, with the second Baire
 theorem; [spaces of sequences and trees](#sec-sequence-spaces): the
 metric of first differences on products of discrete spaces, retractions onto
@@ -137,7 +143,7 @@ area Mathematical logic and foundations, seen with the topology inherited from t
 improper, and of two topologies on one set the finer has more open sets.
 Regular, completely regular and normal spaces need not be $T_1$ spaces, and compact,
 countably compact, sequentially compact, locally compact and paracompact spaces need not
-be Hausdorff spaces.
+be Hausdorff spaces. Uniform spaces need not be Hausdorff spaces, either.
 Lindelöf spaces need not be regular spaces. Countable sets are finite or equinumerous
 with $\mathbb{N}$ ({prf:ref}`def-cardinality`), and sequences are indexed by
 $\mathbb{N}$.
@@ -202,7 +208,10 @@ of closed subsets {cite:p}`Vietoris1922`, which Michael studied in general in 19
 {cite:p}`Michael1951`. The survey of Kolmogorov and Tikhomirov of 1959 presents the theory of
 covering numbers {cite:p}`KolmogorovTikhomirov1959`. A distance between compact metric spaces
 was defined by Edwards in 1975 {cite:p}`Edwards1975` and, in another form, by Gromov in 1981
-{cite:p}`Gromov1981`.
+{cite:p}`Gromov1981`. Uniform spaces, which extend uniform continuity and completeness beyond
+metric spaces, are due to Weil, in a note of 1936 {cite:p}`Weil1936` and a memoir of 1937
+({cite}`Weil1937`; notes to Section 8.1 of {cite}`Engelking1989`). Monna introduced
+non-Archimedean uniformities in 1950 ({cite}`Monna1950`; p. 21 of {cite}`vanRooij1970`).
 
 The entries on spaces, maps and constructions follow mainly Bourbaki (Chapter I of
 {cite}`Bourbaki1989`) and Engelking (Sections 1.1–1.6 and 2.1–2.4 of {cite}`Engelking1989`).
@@ -221,4 +230,7 @@ Engelking's. [](#sec-cantor-bendixson) follows Section 6.C of the book of Kechri
 {cite:p}`Kechris1995`. [](#sec-gluing-metric-spaces) and [](#sec-gromov-hausdorff) follow
 Chapter I.5 of the book of Bridson and Haefliger {cite:p}`BridsonHaefliger1999`. The meaning of
 an isomorphism of topological groups is as in Becker and Kechris (Section 1.2 of
-{cite}`BeckerKechris1996`). Each entry gives its own history.
+{cite}`BeckerKechris1996`). The entries on uniform spaces follow Bourbaki (Chapter II of
+{cite}`Bourbaki1989`), Kelley (Chapter 6 of {cite}`Kelley1975`) and Engelking (Chapter 8 of
+{cite}`Engelking1989`), and [](#sec-non-archimedean-uniformities) follows papers of van Rooij
+{cite:p}`vanRooij1970` and Windisch {cite:p}`Windisch2021`. Each entry gives its own history.

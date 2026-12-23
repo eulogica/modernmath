@@ -135,7 +135,7 @@ $U_1=X$, the direct sum $E=\bigoplus_kC_0(U_k)$ is full, and the irreducible
 representation of $\mathcal K(E)$ at $x$ has dimension the number of $k$ with
 $x\in U_k$. Taking $U_k=\{w\geq k\}$ for a lower semicontinuous function
 $w\colon X\to\{1,2,\ldots\}$ gives a preliminary algebra with dimension function $w$;
-these algebras realise the spectral ranks of {prf:ref}`thm-la-spr-ranks`.
+such algebras are used to realise the spectral ranks (see also {prf:ref}`thm-la-spr-ranks`).
 :::
 
 :::{prf:theorem} Norm attainment in finite-dimensional representations

@@ -698,7 +698,7 @@ compact groupoid $G$ with Haar system, a continuous real-valued cocycle
 $c:G\rightarrow\mathbb{R}$ gives on $C_{c}(G)$ the derivation
 
 $$
-\delta _{c}(f)(\gamma ):=ic(\gamma )f(\gamma );
+\delta _{c}(f)(\gamma ):=ic(\gamma )f(\gamma ).
 $$
 
 This derivation is closable, and it is bounded exactly

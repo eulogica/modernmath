@@ -459,9 +459,9 @@ Then, $\mathrm{rk}_\mathrm{P}(G) \ge \omega M + (M + 1)$.
 
 :::{prf:proof}
 
-Following, let $G_\mathrm{FC}$ be the subgroup of $G$ consisting of elements with relatively
+Let $G_\mathrm{FC}$ be the subgroup of $G$ consisting of elements with relatively
 compact conjugacy classes; it is an open subgroup of finite index. Consider any
-$t = [\pi] \in \widehat{G}$. Then, by the formula just mentioned, the upper multiplicity of
+$t = [\pi] \in \widehat{G}$. Then, by {prf:ref}`thm-archbold-kaniuth`, the upper multiplicity of
 $\pi$ is equal to the multiplicity of $\pi$ in the induced representation
 $\mathrm{Ind}_{G_\mathrm{FC}}^G \sigma$, where $\sigma$ is an irreducible summand in
 $\pi_{\restriction G_\mathrm{FC}}$. By Frobenius reciprocity, the latter is equal to the

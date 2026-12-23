@@ -942,3 +942,52 @@ prop:discrete-subgroup-covering:
       For a discrete subgroup S of a topological group G, not assumed to be
       Hausdorff, the projection of G onto the left cosets G ⧸ S is a covering map.
     checked: 2026-12-15
+
+# Batch 1 of the import of combinatorics from Mathlib (issue 313): 27 Semigroups of
+# ultrafilters.
+
+thm:compact-semigroup-idempotent:
+  - decl: exists_idempotent_of_compact_t2_of_continuous_mul_left
+    match: same
+    note: >-
+      The hypothesis is that x ↦ x * r is continuous for every r, as here. Mathlib generates
+      the version for additive semigroups from it (to_additive).
+    checked: 2026-12-23
+
+cor:compact-subsemigroup-idempotent:
+  - decl: exists_idempotent_in_compact_subsemigroup
+    match: same
+    note: >-
+      The set s is nonempty, compact and closed under products, in a semigroup M with a Hausdorff topology
+      for which x ↦ x * r is continuous for every r in M. Mathlib generates the version for
+      additive semigroups from it (to_additive).
+    checked: 2026-12-23
+
+def:ultrafilter-product:
+  - decl: [Ultrafilter.mul, Ultrafilter.eventually_mul]
+    match: definition
+    note: >-
+      Ultrafilter.mul defines the product through the monad of ultrafilters, and
+      Ultrafilter.eventually_mul says that a property holds for U * V-almost all m if and only if, for
+      U-almost all m and V-almost all m', it holds for m * m'. For the property of belonging to a set A
+      this is the definition given here. The product is a local instance, so files that use it have
+      to declare it. The sum of ultrafilters, Ultrafilter.add, is generated from it (to_additive).
+    checked: 2026-12-23
+
+prop:ultrafilter-semigroup:
+  - decl: [Ultrafilter.eventually_mul, Ultrafilter.semigroup, Ultrafilter.continuous_mul_left]
+    match: partial
+    note: >-
+      The three declarations are the first three assertions; in Lean the product is an ultrafilter by
+      its type. That the topology is compact and Hausdorff is in the file on ultrafilters. The assertions on
+      principal ultrafilters are not stated there.
+    checked: 2026-12-23
+
+cor:idempotent-ultrafilter:
+  - decl: [exists_idempotent_in_compact_subsemigroup, Ultrafilter.continuous_mul_left]
+    match: partial
+    note: >-
+      The first assertion is the first declaration for the semigroup of ultrafilters, whose hypothesis on
+      continuity is the second declaration. The proofs in the file on Hindman's theorem use it in this
+      way. The second assertion is not stated in Mathlib.
+    checked: 2026-12-23
