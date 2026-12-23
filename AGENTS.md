@@ -32,7 +32,9 @@ every tool reads; in the LaTeX document and in the code of the tools an area is 
 | Area of MSC2020 | Folder | Tag block |
 |---|---|---|
 | 03-XX Mathematical logic and foundations | `03-mathematical-logic` | `9` |
+| 05-XX Combinatorics | `05-combinatorics` | `L` |
 | 06-XX Order, lattices, ordered algebraic structures | `06-order` | `A` |
+| 11-XX Number theory | `11-number-theory` | `M` |
 | 12-XX Field theory and polynomials | `12-field-theory` | `B` |
 | 16-XX Associative rings and algebras | `16-associative-rings` | `C` |
 | 18-XX Category theory; homological algebra | `18-category-theory` | `D` |
@@ -43,6 +45,7 @@ every tool reads; in the LaTeX document and in the code of the tools an area is 
 | 46-XX Functional analysis | `46-functional-analysis` | `H` |
 | 47-XX Operator theory | `47-operator-theory` | `K` |
 | 54-XX General topology | `54-general-topology` | `J` |
+| 55-XX Algebraic topology | `55-algebraic-topology` | `X` |
 
 The areas replaced, on 2 December 2026, the nine parts into which the former wikis
 had been merged (category theory, noncommutative algebra, ordered algebraic
@@ -616,7 +619,9 @@ way upstream").
   put Unicode maths in the `.bib` files themselves: pdflatex rejects characters
   such as 𝕊 or ∞. In the copies the name of every journal is also marked so that
   mystmd shows it as written, not in English title case ("Journal für die reine
-  und angewandte Mathematik"): write each name as the journal does.
+  und angewandte Mathematik"): write each name as the journal does. And a family
+  name that begins with a small letter is put in braces in the copies, since mystmd
+  would cite "von Neumann" as "Neumann": write such names as "von Neumann, John".
 * The front page of both versions shows the map of ModernMath, drawn by
   `myst/widgets/encyclopaedia-map.mjs`: the areas, the pages of each by
   sub-area, and for each sub-area a map of its results. Its data come from the

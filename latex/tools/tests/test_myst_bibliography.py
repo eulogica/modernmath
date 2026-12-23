@@ -1,6 +1,7 @@
 """Tests of the copies of the .bib files that the MyST build reads (myst/tools/site_map.py):
 the name of every journal is marked so that mystmd shows it as written, not in English
-title case, and nothing else changes.
+title case, a family name such as "von Neumann" is put in braces so that mystmd cites it
+whole, and nothing else changes.
 
 Run with ``python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'``.
 """
@@ -54,6 +55,33 @@ class JournalsAsWrittenTest(unittest.TestCase):
                 self.assertEqual(marked.count('<span class="nocase">'),
                                  len(myst_site_map.JOURNAL.findall(bib)))
                 self.assertEqual(MARKED.sub(r"\1}", marked), bib)
+
+
+class NamesInFullTest(unittest.TestCase):
+    def test_a_family_name_with_a_particle_is_put_in_braces(self):
+        bib = ("  author = {Bekka, Bachir and de la Harpe, Pierre\n             and von Neumann, J.},\n"
+               "  Editor = {van der Waerden, B. L.}\n")
+        self.assertEqual(myst_site_map.names_in_full(bib),
+                         "  author = {Bekka, Bachir and {de la Harpe}, Pierre\n"
+                         "             and {von Neumann}, J.},\n"
+                         "  Editor = {{van der Waerden}, B. L.}\n")
+
+    def test_the_other_names_and_fields_are_left_alone(self):
+        for bib in (ENTRY, "  author = {Van Wesep, Robert and {\\'E}tale, A. and others},\n",
+                    "  author = {{von Neumann}, John},\n", "  title = {the rings of von Neumann, revisited},\n"):
+            self.assertEqual(myst_site_map.names_in_full(bib), bib)
+
+    def test_every_such_name_of_the_bibliography_is_whole_and_nothing_else_changes(self):
+        for path in layout.bibliographies():
+            bib = path.read_text(encoding="utf-8")
+            whole = myst_site_map.names_in_full(bib)
+            with self.subTest(path.name):
+                self.assertEqual(re.sub(r"(?<=[{\s])\{([a-z][^,{}]*)\}(?=, )", r"\1", whole), bib)
+                for m in myst_site_map.PEOPLE.finditer(whole):
+                    people, _ = myst_site_map.site_map.balanced(whole, m.end() - 1)
+                    for name in re.split(r"\s+and\s+", people):
+                        # A small first letter, or a small word in "John von Neumann".
+                        self.assertNotRegex(name, r"^(?!others$)[a-z]|^[^,]* [a-z][^,]*$")
 
 
 if __name__ == "__main__":
