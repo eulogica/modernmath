@@ -7,7 +7,7 @@ holes of a dovecote. More precisely, one box contains at least as many objects a
 boxes, and one contains at most as many. The principle is a statement about functions between finite sets:
 the function maps every object to its box, and the objects in a box form a fibre of the function.
 
-This entry contains the following statements.
+This page contains the following statements.
 
 * {prf:ref}`thm-pigeonhole`: a function between finite sets has a large fibre and a small one.
 * {prf:ref}`prop-weighted-pigeonhole`: the version for objects with weights.
@@ -89,6 +89,6 @@ hairs (1 and 2 of {cite}`RittaudHeeffer2014`).
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib in the files `Mathlib/Combinatorics/Pigeonhole.lean` by
+The statements of this page are formalised in Mathlib in the files `Mathlib/Combinatorics/Pigeonhole.lean` by
 Kyle Miller and Yury Kudryashov and `Mathlib/Data/Fintype/Pigeonhole.lean`, which contain many versions of the
 principle.

@@ -58,7 +58,7 @@ Ko, and Rado proved their theorem on intersecting families in 1938 and published
 {cite:p}`ErdosKoRado1961`, and the theorem on shadows is due to Kruskal in 1963
 {cite:p}`Kruskal1963` and Katona in 1968 {cite:p}`Katona1968`. The bound for the size of a family of
 given Vapnik–Chervonenkis dimension was found several times around 1970, among others by Sauer
-{cite:p}`Sauer1972`. More is said in the entries on [Sperner's theorem](#sec-sperner-theorem),
+{cite:p}`Sauer1972`. More is said on the pages about [Sperner's theorem](#sec-sperner-theorem),
 [intersecting families](#sec-intersecting-families), the
 [Kruskal–Katona theorem](#sec-kruskal-katona-theorem), and the
 [Vapnik–Chervonenkis dimension](#sec-vapnik-chervonenkis-dimension).

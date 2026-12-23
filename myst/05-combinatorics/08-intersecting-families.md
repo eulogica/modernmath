@@ -2,14 +2,14 @@
 # Intersecting families and correlation inequalities
 
 A family of sets is called intersecting if any two of its members have an element in common. All the subsets of a finite set $X$
-that contain a fixed element form an intersecting family. This entry shows that no intersecting family of subsets of $X$ is
+that contain a fixed element form an intersecting family. This page shows that no intersecting family of subsets of $X$ is
 larger, and that the same is true for families of sets with $r$ elements if $r\leq|X|/2$, which is the Erdős–Ko–Rado theorem.
 For unions of several intersecting families we need an inequality that compares the size of the intersection of two families with
 the product of their sizes. It says that, for a set chosen at random, the properties of belonging to one up-set
 and of belonging to another one are positively correlated. Such correlation inequalities are consequences of the four functions
 theorem, which holds in all distributive lattices.
 
-This entry contains the following statements.
+This page contains the following statements.
 
 * {prf:ref}`def-intersecting-family`: intersecting families.
 * {prf:ref}`prop-intersecting-bound`: maximal intersecting families contain exactly half of all subsets.
@@ -23,7 +23,7 @@ This entry contains the following statements.
 * {prf:ref}`thm-fkg`: the FKG inequality.
 
 Families of subsets, uniform families, up-sets, and down-sets are defined in {prf:ref}`def-set-family`, and lattices in
-{prf:ref}`def-lattice`. As in [](#sec-sperner-theorem), $\mathcal{P}(X)$ is the set of all subsets of $X$, and
+{prf:ref}`def-lattice`. As on [](#sec-sperner-theorem), $\mathcal{P}(X)$ is the set of all subsets of $X$, and
 $\mathcal{A}^{c}=\{X\setminus A:A\in\mathcal{A}\}$ for a family $\mathcal{A}$ of subsets of $X$. If $L$ is a lattice and
 $S,T\subseteq L$, we write
 
@@ -336,13 +336,13 @@ mechanics Fortuin, Kasteleyn, and Ginibre published the inequality that is named
 {cite:p}`FortuinKasteleynGinibre1971`, and Holley's paper on it is from 1974 {cite:p}`Holley1974`.
 
 The four functions theorem of Ahlswede and Daykin of 1978 contains all these inequalities as special cases {cite:p}`AhlswedeDaykin1978`. The authors
-derived them in a second paper in 1979 (Section 9 of {cite}`AhlswedeDaykin1979`), and most of the proofs in this entry are taken from there. The theorem
+derived them in a second paper in 1979 (Section 9 of {cite}`AhlswedeDaykin1979`), and their proofs on this page follow that paper. The theorem
 is also called the Ahlswede–Daykin inequality. The *Handbook of combinatorics* treats it together with an application to
 linear extensions of ordered sets (Chapter 8, Section 5 of {cite}`HandbookCombinatorics1995`).
 
 % formalisation-note
 
-The results of this entry are formalised in Mathlib in the folder `Mathlib/Combinatorics/SetFamily`, in the files
+The results of this page are formalised in Mathlib in the folder `Mathlib/Combinatorics/SetFamily`, in the files
 `Intersecting.lean`, `Kleitman.lean`, `HarrisKleitman.lean`, and `FourFunctions.lean` by Yaël Dillies, and in
 `KruskalKatona.lean` by Bhavik Mehta and Yaël Dillies, which contains the Erdős–Ko–Rado theorem. Mathlib names the correlation inequality after
 Harris and Kleitman. The cases of equality are not stated in Mathlib.

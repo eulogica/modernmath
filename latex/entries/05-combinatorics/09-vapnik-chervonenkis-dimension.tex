@@ -6,7 +6,7 @@ largest number of elements of a shattered set is the Vapnik--Chervonenkis dimens
 set: this is the Sauer--Shelah lemma, which gives the exact bound. The dimension is used in statistics and in the theory of machine learning, where it
 measures how complicated a class of sets is, and in model theory.
 
-This entry contains the following statements.
+This page contains the following statements.
 \begin{itemize}
 \item Definition~\ref{def:down-compression}: the down-compression of a family at an element.
 \item Proposition~\ref{prop:down-compression}: its properties, and how it leads to a down-set.
@@ -20,7 +20,7 @@ This entry contains the following statements.
 \item Theorem~\ref{thm:dual-vc-dimension}: the dimension of the dual family.
 \end{itemize}
 
-In this entry $X$ is a finite set with $n$ elements. Families of subsets and down-sets are defined in Definition~\ref{def:set-family}, and
+On this page $X$ is a finite set with $n$ elements. Families of subsets and down-sets are defined in Definition~\ref{def:set-family}, and
 $\mathcal{P}(S)$ is the set of all subsets of $S$.
 
 \begin{definition}[Down-compression]\label{def:down-compression}
@@ -219,7 +219,7 @@ bound of Theorem~\ref{thm:dual-vc-dimension} \cite[Sections~1 and~2]{Assouad1983
 
 % formalisation-note
 
-The results of this entry are formalised in Mathlib in the folder \texttt{Mathlib/Combinatorics/SetFamily}: down-compressions in the file
+The results of this page are formalised in Mathlib in the folder \texttt{Mathlib/Combinatorics/SetFamily}: down-compressions in the file
 \texttt{Compression/Down.lean} and shattered sets with the Sauer--Shelah lemma in \texttt{Shatter.lean}, both by Yaël Dillies, and the dual family in
 \texttt{DualVC.lean} by Dhruv Gupta. The dimension of the empty family is $0$ in Mathlib, as here. The case of equality in the Sauer--Shelah lemma is not
 stated in Mathlib.

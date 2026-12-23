@@ -6,7 +6,7 @@ subsets with $r$ elements of a set with $k$ elements, it has $\binom{k}{r}$ memb
 The Kruskal--Katona theorem says that this is best possible, and it answers the question for every number of members: the
 shadow is smallest if we take the first sets with $r$ elements in a certain linear order, the colexicographic order.
 
-This entry contains the following statements.
+This page contains the following statements.
 \begin{itemize}
 \item Definition~\ref{def:colex}: the colexicographic order.
 \item Proposition~\ref{prop:colex-order}: its basic properties.
@@ -22,8 +22,8 @@ This entry contains the following statements.
 \item Corollary~\ref{cor:kruskal-katona-lovasz}: a lower bound for the shadow by a binomial coefficient.
 \end{itemize}
 
-Families of subsets, uniform families, and shadows are defined in Section~\ref{sec:sperner-theorem}. The theorem is used in
-Section~\ref{sec:intersecting-families} for intersecting families. For sets $A$ and $B$ we write
+Families of subsets, uniform families, and shadows are defined on Page~\ref{sec:sperner-theorem}. The theorem is used on
+Page~\ref{sec:intersecting-families} for intersecting families. For sets $A$ and $B$ we write
 $A\mathbin{\triangle}B=(A\setminus B)\cup(B\setminus A)$ for their symmetric difference.
 
 \begin{definition}[Colexicographic order]\label{def:colex}
@@ -355,7 +355,7 @@ The proof given here, in which sets with several elements are exchanged at the s
 
 % formalisation-note
 
-The results of this entry are formalised in Mathlib: the colexicographic order and initial segments in
+The results of this page are formalised in Mathlib: the colexicographic order and initial segments in
 \texttt{Mathlib/Combinatorics/Colex.lean} by Bhavik Mehta, Alena Gusakov, and Yaël Dillies, and compressions and the
 Kruskal--Katona theorem in the files \texttt{Compression/UV.lean} and \texttt{KruskalKatona.lean} of the folder
 \texttt{Mathlib/Combinatorics/SetFamily}, by Yaël Dillies and Bhavik Mehta. Mathlib states the theorem for subsets of

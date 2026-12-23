@@ -7,7 +7,7 @@ theorem says that no choice is larger. It follows from an inequality for the num
 the LYM inequality, which in turn is a consequence of an identity that holds for every family of nonempty subsets, the
 Ahlswede–Zhang identity.
 
-This entry contains the following statements.
+This page contains the following statements.
 
 * {prf:ref}`def-set-family`: uniform families, antichains, up-sets, and down-sets.
 * {prf:ref}`def-shadow`: the shadow and the upper shadow of a family.
@@ -24,8 +24,8 @@ This entry contains the following statements.
 * {prf:ref}`cor-ahlswede-zhang-dual`: the dual identity, for truncated suprema.
 * {prf:ref}`cor-lym-deficiency`: the difference between the two sides of the LYM inequality.
 
-In this entry $X$ is a finite set with $n$ elements, and $\mathcal{P}(X)$ is the set of all subsets of $X$. The number
-of elements of a finite set $A$ is denoted by $|A|$. Other extremal problems for families of subsets are treated in
+On this page $X$ is a finite set with $n$ elements, and $\mathcal{P}(X)$ is the set of all subsets of $X$. The number
+of elements of a finite set $A$ is denoted by $|A|$. Other extremal problems for families of subsets are treated on
 [](#sec-kruskal-katona-theorem), [](#sec-intersecting-families),
 and [](#sec-vapnik-chervonenkis-dimension).
 
@@ -359,7 +359,7 @@ antichain, and the proof above is theirs (Theorem 1 of {cite}`AhlswedeZhang1990`
 
 % formalisation-note
 
-The results of this entry are formalised in Mathlib, in the folder `Mathlib/Combinatorics/SetFamily`: shadows in the
+The results of this page are formalised in Mathlib, in the folder `Mathlib/Combinatorics/SetFamily`: shadows in the
 file `Shadow.lean` and the theorems on antichains in `LYM.lean`, both by Bhavik Mehta, Alena Gusakov, and
 Yaël Dillies, and the Ahlswede–Zhang identity in `AhlswedeZhang.lean` by Yaël Dillies and Vladimir Ivanov, whose proof
 is by induction on the number of members. Numberings are in `Mathlib/Combinatorics/KatonaCircle.lean` by
