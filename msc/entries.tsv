@@ -226,6 +226,7 @@ stem	primary	secondary	note
 46-functional-analysis/72-free-banach-lattices	46B42	46A40 46M15 46M40	
 46-functional-analysis/74-projective-banach-lattices	46B42	46E05 46M10 54C55	
 46-functional-analysis/20-hilbert-spaces	46C05		
+46-functional-analysis/83-reproducing-kernels	46E22	46C05	
 46-functional-analysis/64-bilipschitz-derivatives	46G05	03E15 46T20	
 46-functional-analysis/21-banach-algebras	46H05	46J05 47A10	
 46-functional-analysis/22-cstar-algebras	46L05		
@@ -277,10 +278,13 @@ stem	primary	secondary	note
 47-operator-theory/01-invertible-operators	47A05	47A10	invertible operators, one-sided inverses and the spectrum of an operator (47A10)
 47-operator-theory/02-fredholm-operators	47A53	47B07	
 47-operator-theory/03-compact-operators	47B07	47A10 47A53	the Riesz theory of compact operators and the Fredholm alternative; their spectrum (47A10)
+47-operator-theory/04-hilbert-space-operators	47B02	47A05 47B15 47B65 47A35 46C05	
+47-operator-theory/05-unbounded-operators	47B25	47A05 46C05	partially defined operators; after the bounded ones, which it uses
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces
 54-general-topology/68-derived-sets	54A05	54D10 54D30	derived sets, discrete subsets and codiscrete sets (54A05); T1 spaces (54D10) and compact sets (54D30)
+54-general-topology/75-uniform-convergence	54A20	54C05 54E15 40A30	uniform and locally uniform convergence of families of maps (54A20, 40A30); continuity of limits (54C05); maps into uniform spaces (54E15)
 54-general-topology/12-subspaces	54B05		subspaces, embeddings and locally closed sets
 54-general-topology/13-products-and-sums	54B10		product and sum topologies, their open sets, closures and maps
 54-general-topology/14-quotient-spaces	54B15		quotient spaces, quotient maps and open quotient maps
@@ -293,6 +297,9 @@ stem	primary	secondary	note
 54-general-topology/27-separated-maps	54C10	54D10	separated and locally injective maps (54C10); the relative Hausdorff property (54D10)
 54-general-topology/24-dense-embeddings	54C20	54C25	extension by continuity (54C20); dense embeddings (54C25)
 54-general-topology/32-proper-maps	54C10	54D30	proper maps (54C10); their description by compact fibres, and maps from compact spaces (54D30)
+54-general-topology/76-function-space-uniformities	54C35	54E15 46E15	uniformities on spaces of maps and their completeness (54C35, 54E15); spaces of continuous functions (46E15)
+54-general-topology/77-equicontinuity	54C35	54E15 54C05	equicontinuous and uniformly equicontinuous sets of maps (54C35, 54E15); continuity of pointwise limits (54C05)
+54-general-topology/78-arzela-ascoli	54C35	54D30 54E15 46E15	the Arzel\`a--Ascoli theorem on the compact sets of continuous maps (54C35, 54D30, 46E15); totally bounded sets of maps (54E15)
 54-general-topology/16-bases-countability	54D70	54D65	bases and subbases, first and second countability (54D70); separable spaces and separable sets (54D65)
 54-general-topology/17-sequential-spaces	54D55	54A20	sequential closure, Fréchet–Urysohn spaces and sequential spaces (54D55); cluster points and subsequences in first countable spaces (54A20)
 54-general-topology/18-lindelof-spaces	54D20		Lindelöf and hereditarily Lindelöf sets and spaces, and Lindelöf's theorem

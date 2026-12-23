@@ -377,6 +377,681 @@ def:bidual:
       The canonical map into the bidual as a linear isometry, over ℝ or ℂ.
     checked: 2026-12-21
 
+def:hilbert-space:
+  - decl: [PreInnerProductSpace.Core, InnerProductSpace.Core, InnerProductSpace, HilbertSpace]
+    match: definition
+    note: >-
+      PreInnerProductSpace.Core is a semi-inner product (Hermitian, additive and
+      conjugate linear in the first variable, re ⟪x, x⟫ ≥ 0) and
+      InnerProductSpace.Core adds definiteness. The class InnerProductSpace 𝕜 E
+      is stated on a space that already carries a (semi)norm, with
+      ‖x‖^2 = re ⟪x, x⟫; an inner product space of the page is InnerProductSpace 𝕜 E
+      over a NormedAddCommGroup E. HilbertSpace 𝕜 E names a NormedAddCommGroup E
+      with InnerProductSpace 𝕜 E and CompleteSpace E. Mathlib's ⟪x, y⟫ is
+      conjugate linear in x, so it is ⟨y, x⟩ here.
+    checked: 2026-12-17
+
+prop:cauchy-schwarz:
+  - decl: [InnerProductSpace.Core.inner_mul_inner_self_le, inner_mul_inner_self_le, norm_inner_le_norm, norm_inner_eq_norm_tfae]
+    match: same
+    note: >-
+      InnerProductSpace.Core.inner_mul_inner_self_le is the inequality
+      ‖⟪x, y⟫‖ ‖⟪y, x⟫‖ ≤ re ⟪x, x⟫ re ⟪y, y⟫ for a semi-inner product
+      (PreInnerProductSpace.Core); inner_mul_inner_self_le and norm_inner_le_norm
+      state it in a seminormed inner product space. The case of equality,
+      for an inner product (NormedAddCommGroup), is norm_inner_eq_norm_tfae:
+      ‖⟪x, y⟫‖ = ‖x‖ ‖y‖ if and only if x = 0 or y = r • x for some scalar r.
+    checked: 2026-12-17
+
+prop:polarization:
+  - decl: [norm_add_sq, norm_sub_sq, norm_add_sq_eq_norm_sq_add_norm_sq_of_inner_eq_zero, re_inner_eq_norm_add_mul_self_sub_norm_sub_mul_self_div_four, inner_eq_sum_norm_sq_div_four, LinearIsometry.inner_map_map]
+    match: same
+    note: >-
+      For seminormed inner product spaces, which covers semi-inner products.
+      Item (1) is norm_add_sq and norm_sub_sq (with re ⟪x, y⟫ = Re ⟨x, y⟩) and
+      norm_add_sq_eq_norm_sq_add_norm_sq_of_inner_eq_zero. Item (2) is
+      re_inner_eq_norm_add_mul_self_sub_norm_sub_mul_self_div_four and
+      inner_eq_sum_norm_sq_div_four, ⟪x, y⟫ = (‖x+y‖² − ‖x−y‖²
+      + (‖x − I•y‖² − ‖x + I•y‖²)I)/4, where I = 0 over ℝ; since
+      ‖y + ix‖ = ‖x − iy‖ and ‖y − ix‖ = ‖x + iy‖, this is the formula of the
+      page for ⟨y, x⟩. Item (3) is LinearIsometry.inner_map_map, for linear
+      maps that preserve the norm.
+    checked: 2026-12-17
+
+prop:parallelogram-law:
+  - decl: parallelogram_law_with_norm
+    match: same
+    note: >-
+      ‖x + y‖^2 + ‖x − y‖^2 = 2 (‖x‖^2 + ‖y‖^2) in a seminormed inner product
+      space; the second form is the first for x = a/2 and y = b/2.
+    checked: 2026-12-17
+
+prop:inner-product-norm:
+  - decl: [InnerProductSpace.Core.toSeminormedAddCommGroup, InnerProductSpace.Core.toNormedAddCommGroup, InnerProductSpace.Core.toNormedSpace, InnerProductSpace.ofCore, continuous_inner, inner_eq_zero_of_left, nullSubmodule, SeparationQuotient.inner_mk_mk]
+    match: same
+    note: >-
+      Item (1): a semi-inner product (PreInnerProductSpace.Core) gives the
+      seminormed group InnerProductSpace.Core.toSeminormedAddCommGroup and the
+      normed space structure toNormedSpace, an inner product gives the normed
+      group toNormedAddCommGroup, and InnerProductSpace.ofCore makes the space
+      an InnerProductSpace with this norm. Item (2) is continuous_inner. Item (3):
+      inner_eq_zero_of_left says ⟪x, y⟫ = 0 when ‖x‖ = 0, and the converse is
+      ⟪x, x⟫ = ‖x‖^2; nullSubmodule is the subspace {x : ‖x‖ = 0}. The quotient
+      V/N is SeparationQuotient V (points at seminorm distance 0 are identified),
+      which carries an inner product space instance in
+      Mathlib/Analysis/InnerProductSpace/Completion.lean with
+      SeparationQuotient.inner_mk_mk: ⟪mk x, mk y⟫ = ⟪x, y⟫.
+    checked: 2026-12-17
+
+thm:jordan-von-neumann:
+  - decl: [InnerProductSpace.ofNorm, nonempty_innerProductSpace, inner_eq_sum_norm_sq_div_four]
+    match: same
+    note: >-
+      InnerProductSpace.ofNorm (whose docstring names the Fréchet–von Neumann–Jordan
+      theorem) makes a normed space over ℝ or ℂ whose norm satisfies the
+      parallelogram identity an inner product space with the given norm, by the
+      polarization formula; nonempty_innerProductSpace is the same under the class
+      InnerProductSpaceable. Uniqueness: every inner product with
+      ‖x‖^2 = re ⟪x, x⟫ is given by inner_eq_sum_norm_sq_div_four.
+    checked: 2026-12-17
+
+def:orthonormal-basis:
+  - decl: [Submodule.orthogonal, Submodule.IsOrtho, Orthonormal, HilbertBasis, HilbertBasis.mk]
+    match: definition
+    note: >-
+      Submodule.orthogonal K (written Kᗮ) is defined for a subspace K; for a set S,
+      S^⊥ of the page is (span S)ᗮ. Submodule.IsOrtho U V is U ⟂ V. Orthonormal 𝕜 v
+      says that the family v is orthonormal. HilbertBasis ι 𝕜 E is an isometric
+      isomorphism of E onto ℓ²(ι, 𝕜), and HilbertBasis.mk builds one from an
+      orthonormal family whose span is dense, which is an orthonormal basis in the
+      sense of the page. Unconditional convergence is Mathlib's HasSum, convergence
+      of the net of finite partial sums.
+    checked: 2026-12-17
+
+lem:unconditional-cauchy:
+  - decl: [summable_iff_vanishing_norm, Summable.of_norm]
+    match: same
+    note: >-
+      summable_iff_vanishing_norm is the Cauchy criterion in a complete
+      seminormed group, and Summable.of_norm says that a family with summable
+      norms is summable. Mathlib's Summable is unconditional convergence in the
+      sense of the page.
+    checked: 2026-12-17
+
+prop:orthogonality:
+  - decl: [Submodule.isClosed_orthogonal, Submodule.isOrtho_span, Submodule.orthogonal_closure, Submodule.orthogonal_le, Submodule.le_orthogonal_orthogonal, Submodule.triorthogonal_eq_orthogonal, Submodule.inf_orthogonal_eq_bot, Submodule.top_orthogonal_eq_bot, ext_inner_left, Dense.eq_zero_of_inner_left, linearIndependent_of_ne_zero_of_inner_eq_zero, Orthonormal.inner_sum, Orthonormal.linearIndependent]
+    match: partial
+    note: >-
+      Items (1) and (2) are stated in Mathlib mostly for subspaces K (a set S enters as span S,
+      and isOrtho_span describes orthogonality to a span): isClosed_orthogonal,
+      orthogonal_closure (the closure of K has the same orthogonal complement), orthogonal_le,
+      le_orthogonal_orthogonal, triorthogonal_eq_orthogonal, inf_orthogonal_eq_bot,
+      top_orthogonal_eq_bot, with ext_inner_left for two vectors and Dense.eq_zero_of_inner_left
+      for any dense set. In item (3), linearIndependent_of_ne_zero_of_inner_eq_zero,
+      Orthonormal.inner_sum (⟪∑ l₁ i • v i, ∑ l₂ i • v i⟫ = ∑ conj (l₁ i) l₂ i) and
+      Orthonormal.linearIndependent; the Pythagorean identity for n pairwise orthogonal vectors
+      is in Mathlib only for two vectors and for orthogonal families of isometries
+      (OrthogonalFamily.norm_sum).
+    checked: 2026-12-23
+
+thm:gram-schmidt:
+  - decl: [InnerProductSpace.gramSchmidt, InnerProductSpace.gramSchmidt_def'', InnerProductSpace.gramSchmidt_orthogonal, InnerProductSpace.span_gramSchmidt_Iic, InnerProductSpace.span_gramSchmidt, InnerProductSpace.gramSchmidt_of_orthogonal, InnerProductSpace.gramSchmidtNormed_orthonormal', InnerProductSpace.span_gramSchmidtNormed, InnerProductSpace.gramSchmidt_ne_zero, InnerProductSpace.gramSchmidtNormed_orthonormal]
+    match: general
+    note: >-
+      For families indexed by a linearly ordered type in which every initial
+      segment is finite (LocallyFiniteOrderBot), which includes {1, …, N} and
+      {1, 2, 3, …}, in an inner product space. gramSchmidt subtracts the
+      projections onto the lines spanned by the earlier vectors, which is zero for
+      a zero vector; gramSchmidt_def'' writes f n as u_n plus the sum of
+      (⟪u_i, f n⟫/‖u_i‖²) u_i over i < n, and ⟪u_i, f n⟫ = ⟨x_n, u_i⟩. Item (1) is
+      gramSchmidt_orthogonal, span_gramSchmidt_Iic and span_gramSchmidt; item (2)
+      gramSchmidt_of_orthogonal; item (3) gramSchmidtNormed_orthonormal' (the
+      normalised vectors that are nonzero) with span_gramSchmidtNormed; item (4)
+      gramSchmidt_ne_zero and gramSchmidtNormed_orthonormal.
+    checked: 2026-12-17
+
+def:hilbert-sum:
+  - decl: [lp, lp.instInnerProductSpace, WithLp.instProdInnerProductSpace, EuclideanSpace]
+    match: definition
+    note: >-
+      The Hilbert sum of a family G of inner product spaces is lp G 2, with the
+      inner product ∑' i, ⟪f i, g i⟫ of lp.instInnerProductSpace; ℓ²(X, V) is
+      lp (fun _ : X ↦ V) 2 and ℓ²(A) is ℓ²(A, 𝕜) in Mathlib's notation. For two
+      spaces Mathlib uses WithLp 2 (E × F), and 𝕜^n is EuclideanSpace 𝕜 (Fin n).
+    checked: 2026-12-17
+
+prop:hilbert-sum:
+  - decl: [lp.instInnerProductSpace, lp.summable_inner, lp.hasSum_inner, lp.inner_eq_tsum, lp.completeSpace]
+    match: same
+    note: >-
+      For a family G of inner product spaces (NormedAddCommGroup), lp G 2 is an
+      inner product space (lp.instInnerProductSpace) whose inner product is the
+      unconditionally convergent sum of the ⟪f i, g i⟫ (lp.summable_inner,
+      lp.hasSum_inner, lp.inner_eq_tsum); it is complete when every G i is
+      (lp.completeSpace, for p ≥ 1).
+    checked: 2026-12-17
+
+ex:hilbert-spaces:
+  - decl: [lp.completeSpace, EuclideanSpace, FiniteDimensional.completeSpace, MeasureTheory.L2.innerProductSpace, MeasureTheory.L2.inner_def, MeasureTheory.Lp.instCompleteSpace, Submodule.innerProductSpace, IsClosed.completeSpace_coe]
+    match: same
+    note: >-
+      Item (1): lp.completeSpace for ℓ²(A, 𝕜) and ℓ²(X, V) with complete V, and EuclideanSpace 𝕜
+      (Fin n) is complete by FiniteDimensional.completeSpace. Item (2):
+      MeasureTheory.L2.innerProductSpace on Lp E 2 μ, for any measure, with ⟪f, g⟫ = ∫ ⟪f x, g
+      x⟫ dμ (L2.inner_def), which for scalar functions is ∫ conj (f x) g x dμ, the ⟨g, f⟩ of the
+      page; MeasureTheory.Lp.instCompleteSpace gives completeness. Item (3):
+      Submodule.innerProductSpace and IsClosed.completeSpace_coe.
+    checked: 2026-12-23
+
+prop:hilbert-completion:
+  - decl: [UniformSpace.Completion.innerProductSpace, UniformSpace.Completion.inner_coe, UniformSpace.Completion.toComplₗᵢ, UniformSpace.Completion.denseRange_coe, UniformSpace.Completion.completeSpace]
+    match: general
+    note: >-
+      For a seminormed inner product space E (a semi-inner product), the
+      completion Completion E is an inner product space with
+      ⟪(a : Completion E), (b : Completion E)⟫ = ⟪a, b⟫ (inner_coe); the map
+      toComplₗᵢ is linear and isometric, its range is dense (denseRange_coe) and
+      the completion is complete. Mathlib builds the completion from Cauchy
+      filters, not Cauchy sequences.
+    checked: 2026-12-17
+
+thm:closed-convex-projection:
+  - decl: [exists_norm_eq_iInf_of_complete_convex, norm_eq_iInf_iff_real_inner_le_zero, Submodule.exists_norm_eq_iInf_of_complete_subspace, Submodule.norm_eq_iInf_iff_inner_eq_zero, Submodule.starProjection, Submodule.lipschitzWith_starProjection]
+    match: partial
+    note: >-
+      For a real inner product space F, exists_norm_eq_iInf_of_complete_convex is the existence
+      in (1) for a nonempty complete convex set, and norm_eq_iInf_iff_real_inner_le_zero is the
+      characterisation (2); a complex inner product space is a real one with the same norm
+      (InnerProductSpace.rclikeToReal), with real inner product re ⟪x, y⟫. For a complete
+      subspace over ℝ or ℂ, Submodule.exists_norm_eq_iInf_of_complete_subspace and
+      Submodule.norm_eq_iInf_iff_inner_eq_zero give (1) and (4), and the projection is the
+      continuous linear map Submodule.starProjection. For a convex set neither the uniqueness in
+      (1) nor the estimate (3) is stated; for a subspace, (3) is
+      Submodule.lipschitzWith_starProjection.
+    checked: 2026-12-23
+
+prop:orthogonal-complement:
+  - decl: [Submodule.exists_add_mem_mem_orthogonal, Submodule.isCompl_orthogonal, Submodule.norm_sq_eq_add_norm_sq_starProjection, Submodule.starProjection_orthogonal, Submodule.starProjection_minimal, Submodule.orthogonal_orthogonal, Submodule.orthogonal_eq_bot_iff, Submodule.orthogonal_orthogonal_eq_closure, Submodule.topologicalClosure_eq_top_iff]
+    match: general
+    note: >-
+      Items (1) to (3) are stated for a subspace K with K.HasOrthogonalProjection,
+      which holds for complete K (HasOrthogonalProjection.ofCompleteSpace):
+      exists_add_mem_mem_orthogonal and isCompl_orthogonal (K ⊓ Kᗮ = ⊥, so the
+      decomposition is unique), norm_sq_eq_add_norm_sq_starProjection with
+      starProjection_orthogonal (Kᗮ.starProjection = id − K.starProjection) for
+      the Pythagorean identity, starProjection_minimal for the nearest point,
+      orthogonal_orthogonal and orthogonal_eq_bot_iff. Item (4) is
+      orthogonal_orthogonal_eq_closure and topologicalClosure_eq_top_iff, for a
+      complete space E.
+    checked: 2026-12-17
+
+def:orthogonal-projection:
+  - decl: [Submodule.HasOrthogonalProjection, Submodule.HasOrthogonalProjection.ofCompleteSpace, Submodule.orthogonalProjectionOnto, Submodule.starProjection]
+    match: definition
+    note: >-
+      K.HasOrthogonalProjection says that every v has w ∈ K with v − w ∈ Kᗮ, which
+      is "K admits an orthogonal projection"; it holds for complete K
+      (HasOrthogonalProjection.ofCompleteSpace). orthogonalProjectionOnto K maps
+      E to K, and starProjection K, a continuous linear map from E to E, is P_K.
+    checked: 2026-12-17
+
+prop:orthogonal-projection:
+  - decl: [Submodule.starProjection, Submodule.norm_sq_eq_add_norm_sq_starProjection, Submodule.starProjection_norm_le, Submodule.norm_starProjection, Submodule.isIdempotentElem_starProjection, Submodule.range_starProjection, Submodule.starProjection_eq_self_iff, Submodule.ker_starProjection, Submodule.starProjection_minimal, Submodule.norm_eq_iInf_iff_inner_eq_zero, Submodule.eq_starProjection_of_mem_of_inner_eq_zero, Submodule.inner_starProjection_left_eq_right, Submodule.re_inner_starProjection_eq_normSq, Submodule.starProjection_orthogonal, LinearMap.isSymmetricProjection_iff_eq_coe_starProjection_range, Submodule.starProjection_comp_starProjection_of_le, Submodule.starProjection_comp_starProjection_eq_zero_iff]
+    match: same
+    note: >-
+      For K with K.HasOrthogonalProjection in an inner product space. (1)
+      starProjection is a continuous linear map, with
+      norm_sq_eq_add_norm_sq_starProjection, starProjection_norm_le and
+      norm_starProjection (‖P‖ = 1 for K ≠ ⊥). (2) isIdempotentElem_starProjection,
+      range_starProjection, starProjection_eq_self_iff, ker_starProjection. (3)
+      starProjection_minimal; for uniqueness, norm_eq_iInf_iff_inner_eq_zero (any
+      subspace) shows that a nearest point v of K has x − v orthogonal to K, and
+      then eq_starProjection_of_mem_of_inner_eq_zero gives v = P x. (4)
+      inner_starProjection_left_eq_right with idempotence, and
+      re_inner_starProjection_eq_normSq. (5) Kᗮ has an orthogonal projection by an
+      instance in Projection/Basic.lean, and starProjection_orthogonal. (6)
+      LinearMap.isSymmetricProjection_iff_eq_coe_starProjection_range: an
+      idempotent symmetric linear map is the projection onto its range. (7)
+      starProjection_comp_starProjection_of_le (and starProjection_eq_self_iff
+      for P_N P_M = P_M), and starProjection_comp_starProjection_eq_zero_iff,
+      where U ⟂ V is orthogonality of subspaces.
+    checked: 2026-12-17
+
+prop:projection-limits:
+  - decl: [Submodule.starProjection_tendsto_closure_iSup, Submodule.starProjection_tendsto_self, Submodule.coe_iSup_of_directed]
+    match: general
+    note: >-
+      starProjection_tendsto_closure_iSup is stated for a monotone family U of
+      subspaces indexed by a preorder, each with an orthogonal projection, and
+      convergence along atTop; for a sequence of closed subspaces of a Hilbert
+      space, the supremum of an increasing family is its union
+      (Submodule.coe_iSup_of_directed), so its closure is M.
+      starProjection_tendsto_self is the dense case.
+    checked: 2026-12-17
+
+prop:reflection:
+  - decl: [Submodule.reflection, Submodule.reflection_apply, Submodule.reflection_reflection, Submodule.reflection_eq_self_iff, Submodule.reflection_mem_subspace_orthogonalComplement_eq_neg, Submodule.reflection_orthogonal_apply, Submodule.reflection_sub]
+    match: same
+    note: >-
+      For K with K.HasOrthogonalProjection. reflection K is a linear isometric
+      equivalence of E onto E with reflection K p = 2 • K.starProjection p − p
+      (reflection_apply) and reflection_reflection. Item (2) is
+      reflection_eq_self_iff, reflection_mem_subspace_orthogonalComplement_eq_neg
+      and reflection_orthogonal_apply (Kᗮ.reflection v = −K.reflection v). Item (3)
+      is reflection_sub, for a real inner product space: ‖v‖ = ‖w‖ implies
+      reflection (ℝ ∙ (v − w))ᗮ v = w.
+    checked: 2026-12-17
+
+prop:orthogonal-decomposition:
+  - decl: [Submodule.orthogonalDecomposition, LinearIsometryEquiv.inner_map_map, Submodule.quotientEquivOrthogonal, Submodule.instQuotientInnerProductSpace, Submodule.inner_quotient_eq, Submodule.Quotient.inner_mk_mk, Submodule.Quotient.completeSpace]
+    match: general
+    note: >-
+      For K with K.HasOrthogonalProjection in an inner product space E. orthogonalDecomposition
+      is the linear isometric equivalence of E onto WithLp 2 (K × Kᗮ) inverse to (y, z) ↦ y + z,
+      and LinearIsometryEquiv.inner_map_map says that it preserves inner products.
+      quotientEquivOrthogonal is a linear isometric equivalence of E ⧸ K (with the quotient
+      norm) onto Kᗮ, the inverse of z ↦ z + K, and instQuotientInnerProductSpace transports the
+      inner product of Kᗮ to E ⧸ K (inner_quotient_eq, Quotient.inner_mk_mk), which is complete
+      when E is (Submodule.Quotient.completeSpace).
+    checked: 2026-12-23
+
+prop:orthogonal-family:
+  - decl: [OrthogonalFamily, OrthogonalFamily.summable_iff_norm_sq_summable, OrthogonalFamily.linearIsometry, OrthogonalFamily.hasSum_linearIsometry, OrthogonalFamily.range_linearIsometry, lp.hasSum_norm, LinearIsometry.inner_map_map, IsHilbertSum.mkInternal, IsHilbertSum.linearIsometryEquiv]
+    match: general
+    note: >-
+      Mathlib's OrthogonalFamily 𝕜 G V is a family of linear isometries
+      V i : G i → E with pairwise orthogonal ranges; closed subspaces M_i are the
+      case G i = M_i with the inclusions. In a complete space,
+      summable_iff_norm_sq_summable is item (1); linearIsometry is the map
+      lp G 2 → E of item (2), with hasSum_linearIsometry, and lp.hasSum_norm with
+      its isometry gives the norm identity; range_linearIsometry, for complete
+      G i, says that its range is the closure of the span of the ranges.
+      IsHilbertSum.mkInternal and IsHilbertSum.linearIsometryEquiv give item (3).
+    checked: 2026-12-17
+
+thm:orthonormal-sets:
+  - decl: [Orthonormal.tsum_inner_products_le, Orthonormal.inner_products_summable, Orthonormal.orthogonalFamily, OrthogonalFamily.hasSum_linearIsometry, HilbertBasis.mk, HilbertBasis.hasSum_repr_symm, HilbertBasis.repr_apply_apply, HilbertBasis.hasSum_orthogonalProjectionOnto, Submodule.ker_starProjection, Submodule.sup_orthogonal_of_hasOrthogonalProjection, HilbertBasis.hasSum_norm_inner_sq]
+    match: same
+    note: >-
+      Bessel's inequality (1) is Orthonormal.tsum_inner_products_le with
+      inner_products_summable, in any inner product space. For (2), an orthonormal
+      family is an orthogonal family of isometries 𝕜 → E (Orthonormal.orthogonalFamily),
+      and hasSum_linearIsometry sums ∑ a_α e_α for (a_α) in ℓ²(A, 𝕜). The family is
+      a Hilbert basis b of the closed subspace M it spans (HilbertBasis.mk). In
+      (2), x = b.repr.symm a is the sum ∑ a_α e_α (hasSum_repr_symm),
+      ⟨x, e_α⟩ = ⟪e_α, x⟫ = b.repr x α = a_α (repr_apply_apply), and
+      ‖x‖² = ∑ |a_α|² by hasSum_norm_inner_sq. For (3) and (4),
+      HilbertBasis.hasSum_orthogonalProjectionOnto gives
+      P x = ∑ ⟪e_α, x⟫ e_α, where ⟪e_α, x⟫ = ⟨x, e_α⟩, and hasSum_norm_inner_sq gives
+      Parseval's identity on M; ker_starProjection and
+      sup_orthogonal_of_hasOrthogonalProjection give the rest of (3).
+    checked: 2026-12-17
+
+thm:orthonormal-basis-characterisation:
+  - decl: [HilbertBasis.mk, HilbertBasis.mkOfOrthogonalEqBot, HilbertBasis.dense_span, maximal_orthonormal_iff_orthogonalComplement_eq_bot, HilbertBasis.hasSum_repr, HilbertBasis.repr_apply_apply, HilbertBasis.repr_self, LinearIsometryEquiv.inner_map_map, HilbertBasis.hasSum_norm_inner_sq, HilbertBasis.hasSum_inner_mul_inner, HilbertBasis.toUnconditionalSchauderBasis, HilbertBasis.toSchauderBasis]
+    match: partial
+    note: >-
+      In a Hilbert space, (1) gives a HilbertBasis by HilbertBasis.mk, and a HilbertBasis has
+      dense span (dense_span). (2) ⇔ (3) is maximal_orthonormal_iff_orthogonalComplement_eq_bot
+      (for orthonormal sets), and (3) gives a HilbertBasis by mkOfOrthogonalEqBot. For a
+      HilbertBasis b, (4) is hasSum_repr with repr_apply_apply (b.repr x i = ⟪b i, x⟫ = ⟨x,
+      e_i⟩), (5) is hasSum_norm_inner_sq and (6) is hasSum_inner_mul_inner, ⟪x, y⟫ = ∑ ⟪x, b i⟫
+      ⟪b i, y⟫, which is (6) for the pair (y, x). The converses, from (4), (5) or (6) back to
+      (1), (2) or (3), are not stated in Mathlib; each of the three gives (3) at once, since a
+      vector x orthogonal to every e_α is then 0 (in (6) take y = x). The isometric isomorphism
+      onto ℓ²(A) is b.repr itself, which maps b i to lp.single 2 i 1 (repr_self) and preserves
+      inner products (LinearIsometryEquiv.inner_map_map), and toSchauderBasis and
+      toUnconditionalSchauderBasis give the (unconditional) basis with the coordinate
+      functionals x ↦ ⟪b i, x⟫.
+    checked: 2026-12-23
+
+thm:orthonormal-basis-existence:
+  - decl: [exists_maximal_orthonormal, Orthonormal.exists_hilbertBasis_extension, exists_hilbertBasis, FiniteDimensional.completeSpace, exists_orthonormalBasis]
+    match: same
+    note: >-
+      exists_maximal_orthonormal (Zorn's lemma) is item (1), in any inner product space. In a
+      complete space, Orthonormal.exists_hilbertBasis_extension and exists_hilbertBasis are item
+      (2). In a finite-dimensional space, FiniteDimensional.completeSpace gives completeness and
+      exists_orthonormalBasis an OrthonormalBasis, a finite basis of the vector space that is
+      orthonormal.
+    checked: 2026-12-23
+
+cor:separable-orthonormal-basis:
+  - decl: [InnerProductSpace.gramSchmidtNormed_orthonormal', InnerProductSpace.span_gramSchmidtNormed_range, InnerProductSpace.span_gramSchmidt, HilbertBasis.mk]
+    match: partial
+    note: >-
+      The ingredients: for a sequence f indexed by ℕ, the nonzero normalised
+      Gram–Schmidt vectors form an orthonormal family
+      (gramSchmidtNormed_orthonormal') with the same span as f
+      (span_gramSchmidtNormed_range, span_gramSchmidt), and an orthonormal family
+      with dense span gives a HilbertBasis (HilbertBasis.mk). The statement that a
+      separable Hilbert space has a countable Hilbert basis is not stated.
+    checked: 2026-12-17
+
+prop:hilbert-dimension:
+  - decl: [HilbertBasis, HilbertBasis.reindex, WithLp.instProdInnerProductSpace, WithLp.instProdCompleteSpace]
+    match: partial
+    note: >-
+      A Hilbert basis indexed by ι is an isometric isomorphism onto ℓ²(ι, 𝕜) (its field repr),
+      and HilbertBasis.reindex transports it along a bijection of index sets, so Hilbert spaces
+      with Hilbert bases indexed by sets in bijection are isometrically isomorphic. That all
+      Hilbert bases have the same cardinality, and so the converse, is not in Mathlib, nor that
+      a separable infinite-dimensional Hilbert space is isometric to ℓ². WithLp 2 (E × F) is the
+      inner product space H ⊕₂ K, complete when E and F are (WithLp.instProdCompleteSpace); that
+      H and K are orthogonal complements in it is not stated in these declarations.
+    checked: 2026-12-23
+
+thm:riesz-frechet:
+  - decl: [InnerProductSpace.toDualMap, InnerProductSpace.toDual, InnerProductSpace.toDual_apply_apply, InnerProductSpace.toDual_symm_apply]
+    match: partial
+    note: >-
+      toDualMap, for a seminormed inner product space, is the conjugate linear
+      isometry y ↦ ⟪y, ·⟫ = ⟨·, y⟩ into the dual (StrongDual); for a complete space
+      toDual is a conjugate linear isometric equivalence onto the dual, with
+      ⟪(toDual 𝕜 E).symm ℓ, x⟫ = ℓ x. The inner product on the dual space is not
+      in Mathlib.
+    checked: 2026-12-17
+
+prop:bounded-sesquilinear-forms:
+  - decl: [InnerProductSpace.continuousLinearMapOfBilin, InnerProductSpace.continuousLinearMapOfBilin_apply, InnerProductSpace.unique_continuousLinearMapOfBilin]
+    match: same
+    note: >-
+      For a complete inner product space E and a continuous sesquilinear form
+      B : E →L⋆[𝕜] E →L[𝕜] 𝕜 (conjugate linear in the first variable), the operator
+      B♯ = continuousLinearMapOfBilin B satisfies ⟪B♯ v, w⟫ = B v w and is the only
+      such vector map. With B v w = b(w, v), this is b(x, y) = ⟨x, A y⟩ for A = B♯.
+    checked: 2026-12-17
+
+thm:lax-milgram:
+  - decl: [IsCoercive, IsCoercive.continuousLinearEquivOfBilin, IsCoercive.continuousLinearEquivOfBilin_apply, IsCoercive.unique_continuousLinearEquivOfBilin, InnerProductSpace.toDual]
+    match: same
+    note: >-
+      For a real Hilbert space V and a continuous bilinear form
+      B : V →L[ℝ] V →L[ℝ] ℝ that is coercive (IsCoercive B: C ‖u‖ ‖u‖ ≤ B u u for
+      some C > 0), continuousLinearEquivOfBilin is an isomorphism A of V onto V
+      with ⟪A v, w⟫ = B v w, unique by unique_continuousLinearEquivOfBilin; this is
+      item (1) with a = B. Item (2) follows with toDual: u = A⁻¹ y, where y
+      represents φ.
+    checked: 2026-12-17
+
+prop:tensor-product-inner-product:
+  - decl: [TensorProduct.instInnerProductSpace, TensorProduct.inner_tmul, TensorProduct.norm_tmul, Orthonormal.tmul]
+    match: same
+    note: >-
+      For inner product spaces E and F (not necessarily complete), the algebraic
+      tensor product E ⊗[𝕜] F is an inner product space with
+      ⟪x ⊗ y, x' ⊗ y'⟫ = ⟪x, x'⟫ ⟪y, y'⟫ (inner_tmul) and ‖x ⊗ y‖ = ‖x‖ ‖y‖
+      (norm_tmul), and Orthonormal.tmul says that the tensors of two orthonormal
+      families are orthonormal.
+    checked: 2026-12-17
+
+ex:uniformly-convex-spaces:
+  - decl: [InnerProductSpace.toUniformConvexSpace, InnerProductSpaceable.to_uniformConvexSpace, InnerProductSpace.rclikeToReal, exists_forall_closed_ball_dist_add_le_two_sub]
+    match: partial
+    note: >-
+      Item (1) only. A real inner product space is a UniformConvexSpace
+      (InnerProductSpace.toUniformConvexSpace), and so is a real normed space
+      whose norm satisfies the parallelogram law (InnerProductSpaceable.to_uniformConvexSpace);
+      a complex Hilbert space is a real one with the same norm
+      (InnerProductSpace.rclikeToReal). Mathlib's UniformConvexSpace asks, for x
+      and y of norm 1 with ‖x − y‖ ≥ ε, that ‖x + y‖ ≤ 2 − δ, a form on the unit
+      sphere of the condition on the unit ball of
+      Definition~\ref{def:uniformly-convex}; the form on the unit ball, with
+      ‖x‖ ≤ 1 and ‖y‖ ≤ 1, is exists_forall_closed_ball_dist_add_le_two_sub, and
+      with δ/4 in place of its δ it gives the condition of the definition, which
+      has strict inequalities and bounds ‖(x + y)/2‖.
+    checked: 2026-12-17
+
+def:reproducing-kernel-hilbert-space:
+  - decl: [RKHS, RKHS.eval, RKHS.continuous_eval_const]
+    match: definition
+    note: >-
+      The class RKHS 𝕜 H X V, for inner product spaces H and V over an RCLike field 𝕜 (ℝ or ℂ),
+      asks for an injective continuous linear map coeCLM : H →L[𝕜] (X → V), through which an
+      element of H is coerced to a function (an instance of FunLike). The space X → V carries the
+      product topology, so the continuity of coeCLM amounts to the continuity of every evaluation;
+      RKHS.eval H x, the composition of coeCLM with the projection at x, is the evaluation
+      ev_x, continuous by RKHS.continuous_eval_const. The class does not ask H or V to be
+      complete; the kernel functions and the kernel, and so the statements of this page that
+      involve them, assume CompleteSpace H and CompleteSpace V, which makes them Hilbert spaces
+      as here.
+    checked: 2026-12-17
+
+def:rkhs-kernel:
+  - decl: [RKHS.kerFun, RKHS.kernel, RKHS.kernel_apply, RKHS.kerFun_eq_adjoint_eval]
+    match: definition
+    note: >-
+      For complete H and V, RKHS.kerFun H x : V →L[𝕜] H is the adjoint
+      (ContinuousLinearMap.adjoint) of RKHS.eval H x, which is k_x here
+      (kerFun_eq_adjoint_eval). RKHS.kernel H is a Matrix X X (V →L[𝕜] V), that is, a function
+      of two variables in X with values in B(V), whose entry at (x, y) is
+      (kerFun H x)† ∘L kerFun H y (kernel_apply), which is K_H(x,y) here. Mathlib does not
+      single out the scalar case; the identification of k_x with a vector of H when V = 𝕜 is
+      not formalised.
+    checked: 2026-12-17
+
+prop:rkhs-reproducing:
+  - decl: [RKHS.kerFun_inner, RKHS.inner_kerFun, RKHS.adjoint_kerFun, RKHS.kerFun_apply, RKHS.kernel_inner]
+    match: same
+    note: >-
+      Mathlib's inner product ⟪x, y⟫ is conjugate linear in x and linear in y, so it is the
+      ⟨y, x⟩ of this page. kerFun_inner, ⟪kerFun H x v, f⟫ = ⟪v, f x⟫, is the first identity of
+      item (1), and inner_kerFun is its complex conjugate; adjoint_kerFun is the second identity
+      of item (1). kerFun_apply, kerFun H y v x = kernel H x y v, is item (2). kernel_inner,
+      ⟪kernel H x y v, w⟫ = ⟪kerFun H y v, kerFun H x w⟫, is the complex conjugate of item (3).
+      For complete H and V.
+    checked: 2026-12-17
+
+prop:rkhs-kernel-norms:
+  - decl: [RKHS.norm_kernel_eq_norm_kerFun_sq, RKHS.norm_kerFun_eq_sqrt_norm_kernel, RKHS.norm_kerFun_sub_kerFun_sq, RKHS.norm_kerFun_sub_kerFun, RKHS.norm_kernel_le, RKHS.norm_kernel_sq_le, RKHS.norm_apply_le]
+    match: same
+    note: >-
+      Items (1) to (4) in order, items (1) to (3) each in two forms (with squares and with square
+      roots); the norms of B(V) and B(V, H) are operator norms. For complete H and V.
+    checked: 2026-12-17
+
+prop:rkhs-uniform-convergence:
+  - decl: [RKHS.tendstoUniformlyOn_of_norm_kerFun_le, RKHS.tendstoUniformly_of_norm_kerFun_le]
+    match: general
+    note: >-
+      Mathlib states the result for convergence along any filter (Tendsto F l (𝓝 f)), which
+      covers nets, and for any real C; uniform convergence on S is TendstoUniformlyOn, and the
+      second declaration is the case S = X with TendstoUniformly. The equivalent form of the
+      hypothesis through K_H(x,x) is norm_kerFun_eq_sqrt_norm_kernel
+      (Proposition~\ref{prop:rkhs-kernel-norms}(1)). For complete H and V.
+    checked: 2026-12-17
+
+thm:rkhs-continuous-kernel:
+  - decl: [RKHS.continuous_kernel_tfae, RKHS.continuous_kernel_iff_continuous_kerFun, RKHS.continuous_eval_iff_continuous_kerFun, RKHS.continuous_kernel_iff_continuous_eval, RKHS.continuous_of_continuous_kernel]
+    match: same
+    note: >-
+      For a TopologicalSpace X and complete H and V. continuous_kernel_tfae says that the
+      continuity of p ↦ kernel H p.1 p.2 on X × X, of kerFun H and of x ↦ eval H x are
+      equivalent, the spaces of continuous linear maps carrying their norm topologies; the three
+      iff declarations are pairs of these, and continuous_of_continuous_kernel gives the
+      continuity of every f ∈ H from the continuity of the kernel.
+    checked: 2026-12-17
+
+prop:rkhs-kernel-functions-dense:
+  - decl: [RKHS.apply_eq_zero_of_mem_orthogonal_span_kerFun, RKHS.kerFun_dense]
+    match: same
+    note: >-
+      Item (1) is apply_eq_zero_of_mem_orthogonal_span_kerFun, for a family x : ι → X; its
+      hypothesis, that f lies in the orthogonal complement of the span of the elements
+      kerFun H (x i) v, says that f is orthogonal to each of them. Item (2) is kerFun_dense: the
+      topological closure of the span of the elements kerFun H x v is ⊤, the whole space. For
+      complete H and V.
+    checked: 2026-12-17
+
+thm:representer:
+  - decl: RKHS.mem_topologicalClosure_span_kerFun
+    match: same
+    note: >-
+      For data points x : ι → X, a function L : (ι → V) → ℝ and Ω : ℝ → ℝ with
+      StrictMonoOn Ω (Set.Ici 0); the hypothesis is the minimality of f for
+      p ↦ L (p ∘ x) + Ω ‖p‖, and the conclusion is that f lies in the topologicalClosure of the
+      span of the elements kerFun H (x i) v. The docstring calls it the representer theorem, in
+      a generalised vector-valued form. For complete H and V.
+    checked: 2026-12-17
+
+def:positive-semidefinite-kernel:
+  - decl: [Matrix.IsHermitian, Matrix.PosSemidef, RKHS.posSemidef_iff_re_sum_kernel']
+    match: definition
+    note: >-
+      Mathlib writes a kernel as a matrix K : Matrix X X (V →L[𝕜] V). Matrix.IsHermitian K says
+      that the conjugate transpose of K is K, that is, the adjoint of K x y is K y x.
+      Matrix.PosSemidef K, defined for matrices over a star ring with a partial order, asks that
+      K be Hermitian and that every sum of star (T i) * K i j * T j over a finitely supported
+      family T : X →₀ (V →L[𝕜] V) be nonnegative for the order of positive operators
+      (ContinuousLinearMap.instLoewnerPartialOrder): this is item (1) of
+      Proposition~\ref{prop:positive-semidefinite-kernel-forms}. posSemidef_iff_re_sum_kernel'
+      shows that it is equivalent to the definition here: K is Hermitian and the real part of
+      the sum of ⟪K x' x w, w'⟫ over the pairs of points of a finitely supported family X →₀ V
+      is nonnegative. Mathlib's ⟪K x' x w, w'⟫ is ⟨w', K(x',x)w⟩ here, with the same real part
+      as ⟨K(x',x)w, w'⟩, and for a Hermitian K the sum is real, so that a nonnegative real part
+      is a nonnegative sum as here; a finitely supported family has one vector at each of
+      finitely many distinct points, to which the families here reduce by adding the vectors at
+      a repeated point. For complete V. The scalar case, with K as a matrix over 𝕜, is not
+      treated separately; for such matrices Matrix.posSemidef_iff_submatrix_finset is the
+      condition on the finite principal submatrices.
+    checked: 2026-12-23
+
+prop:positive-semidefinite-kernel-forms:
+  - decl: [RKHS.posSemidef_tfae, RKHS.posSemidef_iff_re_sum_kernel, RKHS.posSemidef_iff_re_sum_kernel', Matrix.PosSemidef]
+    match: same
+    note: >-
+      For a matrix K : Matrix X X (V →L[𝕜] V) with V complete, posSemidef_tfae says that the
+      following are equivalent: K.PosSemidef, which is item (1), the order being that of
+      positive operators (IsPositive: symmetric, with re ⟪A u, u⟫ ≥ 0); K Hermitian with a
+      nonnegative real part of the sum of conj z * w * ⟪K x' x v, v'⟫ over the pairs of points
+      ((x, v), z) and ((x', v'), w) of the graph of a finitely supported f : X × V →₀ 𝕜, which is
+      item (3); and K Hermitian with a nonnegative real part of the sum of ⟪K x' x w, w'⟫ over
+      the pairs of points of a finitely supported family X →₀ V, which is item (2), the sum
+      being real for a Hermitian K (posSemidef_iff_re_sum_kernel and posSemidef_iff_re_sum_kernel' are two of these
+      equivalences). Mathlib's ⟪x, y⟫ is ⟨y, x⟩ here, and its families are finitely supported,
+      so indexed by distinct points or pairs, to which the families here reduce by grouping
+      terms. The statement here assumes K Hermitian, which Mathlib adds to items (2) and (3) and
+      which Matrix.PosSemidef contains.
+    checked: 2026-12-17
+
+thm:rkhs-kernel:
+  - decl: [RKHS.isHermitian_kernel, RKHS.posSemidef_kernel, RKHS.posSemidef_iff_re_sum_kernel']
+    match: same
+    note: >-
+      posSemidef_kernel says that kernel H is Matrix.PosSemidef, which is positive
+      semidefiniteness in the sense of Definition~\ref{def:positive-semidefinite-kernel} by
+      posSemidef_iff_re_sum_kernel'; isHermitian_kernel is its Hermitian part. For complete H
+      and V.
+    checked: 2026-12-17
+
+prop:rkhs-same-kernel:
+  - decl: [RKHS.equiv, RKHS.coe_equiv, RKHS.equiv_kerFun, RKHS.ext]
+    match: same
+    note: >-
+      For reproducing kernel Hilbert spaces H and H' with complete H, H' and V, and
+      h : kernel H = kernel H', RKHS.equiv h is a linear isometric equivalence H ≃ₗᵢ[𝕜] H';
+      coe_equiv says that it preserves functions and equiv_kerFun that it maps kerFun H x v to
+      kerFun H' x v. Its uniqueness follows from RKHS.ext, the injectivity of the coercion to
+      functions. Mathlib builds the isometry through the space RKHS.OfKernel (kernel H), not by
+      the argument of the proof here.
+    checked: 2026-12-17
+
+thm:moore-aronszajn:
+  - decl: [RKHS.OfKernel, RKHS.OfKernel.instRKHS, RKHS.OfKernel.kernel_ofKernel, RKHS.equiv, RKHS.coe_equiv, RKHS.kerFun_apply, RKHS.kerFun_dense, RKHS.kernel_inner]
+    match: same
+    note: >-
+      For a matrix K : Matrix X X (V →L[𝕜] V) with V complete and an instance Fact K.PosSemidef
+      (positive semidefinite in Mathlib's sense, which is the sense here by
+      posSemidef_iff_re_sum_kernel'), RKHS.OfKernel K is the completion of the space
+      X × V →₀ 𝕜 of finitely supported scalar functions on X × V with the semi-inner product
+      given by K; OfKernel.instRKHS makes it a reproducing kernel Hilbert space on X with values
+      in V, and kernel_ofKernel says that its kernel is K. The construction differs from that of the proof here, which completes the
+      span of the functions K(·, x)v. The uniqueness is RKHS.equiv with coe_equiv
+      (Proposition~\ref{prop:rkhs-same-kernel}); the description of the kernel functions, their
+      density and their inner products are kerFun_apply, kerFun_dense and kernel_inner, whose
+      ⟪x, y⟫ is ⟨y, x⟩ here.
+    checked: 2026-12-17
+
+prop:rkhs-closed-subspace:
+  - decl: [RKHS.instRKHSSubmodule, RKHS.kerFun_submodule, RKHS.kernel_submodule, RKHS.kernel_orthogonal, Submodule.isClosed_orthogonal]
+    match: same
+    note: >-
+      For a submodule M of H with CompleteSpace M, which for complete H says that M is closed,
+      and complete H and V. Items (1) to (4) in order. In kerFun_submodule the projection is
+      orthogonalProjectionOnto, with values in M; in kernel_submodule it is starProjection, the
+      same projection as an operator on H. kernel_orthogonal is the identity of item (4), and
+      Submodule.isClosed_orthogonal says that M^⊥ is closed.
+    checked: 2026-12-17
+
+def:rank-one-kernel:
+  - decl: [RKHS.outerKernel, RKHS.outerKernel_apply, InnerProductSpace.rankOne]
+    match: definition
+    note: >-
+      RKHS.outerKernel 𝕜 φ has the entry rankOne 𝕜 (φ x) (φ y) at (x, y), the operator v ↦ ⟪φ y,
+      v⟫ • φ x, which is v ↦ ⟨v, φ(y)⟩φ(x) in the convention of this page. Mathlib calls K_φ
+      the outer kernel of φ. Completeness of V is not needed. The norm of an entry is ‖φ x‖ * ‖φ
+      y‖ by InnerProductSpace.norm_rankOne, and its rank is 1 for nonzero φ x and φ y by
+      InnerProductSpace.rank_rankOne.
+    checked: 2026-12-23
+
+prop:rank-one-kernel:
+  - decl: [RKHS.posSemidef_outerKernel, RKHS.kernel_span_singleton, RKHS.posSemidef_norm_sq_smul_kernel_sub_outerKernel, RKHS.OfKernel.kernel_ofKernel, RKHS.equiv, RKHS.coe_equiv]
+    match: same
+    note: >-
+      Item (1) is posSemidef_outerKernel. Item (2) is kernel_span_singleton,
+      kernel (𝕜 ∙ f) = (‖f‖⁻¹)^2 • outerKernel 𝕜 f, which also holds for f = 0 with Mathlib's
+      convention 0⁻¹ = 0; that 𝕜 ∙ f is complete is an instance. Item (3) is
+      posSemidef_norm_sq_smul_kernel_sub_outerKernel, stated for the space RKHS.OfKernel K,
+      whose kernel is K (kernel_ofKernel); for any H it follows through RKHS.equiv, which maps H
+      onto OfKernel (kernel H) preserving norms and, by coe_equiv, functions. Positive
+      semidefiniteness is Matrix.PosSemidef, which is the sense here
+      (Proposition~\ref{prop:positive-semidefinite-kernel-forms}). For complete H and V.
+    checked: 2026-12-17
+
+def:rkhs-sum:
+  - decl: [RKHS.Add'.generator, RKHS.Add'.generator_apply, RKHS.Add'.sumSpace, RKHS.Add'.mk_eq]
+    match: definition
+    note: >-
+      generator H H' is the continuous linear map (f, g) ↦ ⇑f + ⇑g from WithLp 2 (H × H'), the
+      Hilbert sum H ⊕₂ H', to X → V (generator_apply), which is Γ here; sumSpace H H', written H
+      + H' with a notation scoped to RKHS.Add', is the quotient of WithLp 2 (H × H') by its
+      kernel, with the quotient norm, and mk_eq says that the class of (f, g) is the function
+      generator H H' (f, g). The kernel of generator is closed by an unnamed instance of the
+      same file, and for complete H and H' another one makes the quotient an RKHS, with the
+      injective map to X → V that generator induces; mk_eq is stated under this assumption.
+    checked: 2026-12-23
+
+thm:rkhs-sum:
+  - decl: [Submodule.quotientEquivOrthogonal, Submodule.instQuotientInnerProductSpace, RKHS.Add'.projection, RKHS.Add'.range_projection, RKHS.Add'.mk_projection, RKHS.Add'.exists_eq_add_and_norm_sq_eq_add, RKHS.Add'.norm_sq_le, RKHS.Add'.kerFun_mem_orthogonal, RKHS.Add'.kerFun_apply_eq_mk, RKHS.Add'.projection_kerFun, RKHS.Add'.norm_sq_kerFun_add, RKHS.Add'.kernel_sum_eq_sum_of_kernel]
+    match: same
+    note: >-
+      Item (1): quotientEquivOrthogonal is the linear isometry of the quotient by a complete
+      subspace N onto N^⊥, from which instQuotientInnerProductSpace transports the inner product
+      of the quotient, whose norm is the quotient norm; an unnamed instance of
+      Reproducing/Operations.lean makes H + H' an RKHS, for complete H and H', and its
+      completeness is the instance Submodule.Quotient.completeSpace; projection H H' is the
+      linear isometry Π, with range N^⊥ (range_projection), and mk_projection says that QΠ is
+      the identity. Item (2) is exists_eq_add_and_norm_sq_eq_add with norm_sq_le, for complete H
+      and H' (V need not be complete); that Π f gives f₁ and f₂ follows from mk_projection,
+      mk_eq and the norm of WithLp 2 (H × H'), as in the proof of
+      exists_eq_add_and_norm_sq_eq_add. Item (3) is kerFun_mem_orthogonal, kerFun_apply_eq_mk,
+      projection_kerFun and norm_sq_kerFun_add, and item (4) is kernel_sum_eq_sum_of_kernel, for
+      complete H, H' and V.
+    checked: 2026-12-23
+
+cor:rkhs-kernel-sum:
+  - decl: [Matrix.PosSemidef.add, RKHS.Add'.OfKernelAddEquiv, RKHS.coe_equiv, RKHS.Add'.exists_eq_add_and_norm_sq_eq_add, RKHS.Add'.norm_sq_le, RKHS.Add'.mk_eq, RKHS.Add'.generator_apply]
+    match: same
+    note: >-
+      Matrix.PosSemidef.add gives the positive semidefiniteness of K + K' (a scoped instance of
+      Reproducing/Operations.lean records it). OfKernelAddEquiv K K' is a linear isometric
+      equivalence of RKHS.OfKernel (K + K') onto OfKernel K + OfKernel K'; it is defined as
+      RKHS.equiv for the equality of kernels given by kernel_ofKernel and
+      kernel_sum_eq_sum_of_kernel, so it preserves functions by coe_equiv. The description of the
+      elements and of the norm then follows from exists_eq_add_and_norm_sq_eq_add and
+      norm_sq_le, and, for the functions f₁ + f₂ to be elements, from mk_eq and generator_apply:
+      the class of (f₁, f₂) is the function f₁ + f₂. For complete V.
+    checked: 2026-12-17
 
 def:topological-vector-space:
   - decl: ContinuousSMul

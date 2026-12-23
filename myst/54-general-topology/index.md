@@ -1,5 +1,5 @@
 ---
-description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected and totally disconnected spaces, locally constant maps, extremally disconnected spaces, metric spaces, complete and compact metric spaces, uniform spaces and their completions, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
+description: "General topology, including topological spaces, filters, subspaces, products and quotients, gluing, continuous and open maps, local homeomorphisms, separation axioms, Urysohn's lemma and Tietze's theorem, compact, locally compact and paracompact spaces, partitions of unity, proper maps, the one-point and Stone–Čech compactifications, connected, path-connected and totally disconnected spaces, locally constant maps, extremally disconnected spaces, metric spaces, complete and compact metric spaces, uniform spaces and their completions, uniform convergence, equicontinuity and compact sets of continuous maps, spaces of sequences and trees, Polish and compact metrizable spaces, Baire category, perfect sets, automatic continuity, and the topology of operator images."
 ---
 
 (sec-about-general-topology)=
@@ -21,7 +21,7 @@ and extremally disconnected spaces, scattered spaces, metric spaces, bounded set
 compact metric spaces, Lipschitz maps, isometries, contractions, ultrametric spaces, completions,
 thickenings, covering numbers, Hölder maps, the Hausdorff distance and the Vietoris
 topology, gluing of metric spaces, the Gromov–Hausdorff distance, metrizable spaces, uniform spaces
-and their completions, Baire
+and their completions, uniform convergence, equicontinuity and the Arzelà–Ascoli theorem, Baire
 category and Baire spaces, spaces of sequences and trees, Polish and completely metrizable spaces, the classification of compact metrizable spaces by Borel
 reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
@@ -36,8 +36,9 @@ neighbourhoods, interiors, closures, frontiers and dense sets;
 [limits and cluster points of filters](#sec-filter-convergence), with the
 description of closures by ultrafilters; the
 [comparison of topologies](#sec-comparison-of-topologies): generated topologies and
-the complete lattice of the topologies on a set; and
-[derived sets, discrete subsets and codiscrete sets](#sec-derived-sets). *54Bxx Basic constructions in
+the complete lattice of the topologies on a set;
+[derived sets, discrete subsets and codiscrete sets](#sec-derived-sets); and
+[uniform and locally uniform convergence of maps](#sec-uniform-convergence), with Dini's theorem. *54Bxx Basic constructions in
 general topology* treats [subspaces and embeddings](#sec-subspaces), with locally
 closed sets; [products and sums](#sec-products-and-sums);
 [quotient spaces and quotient maps](#sec-quotient-spaces), with open quotient maps;
@@ -49,8 +50,11 @@ continuity, continuity relative to a set and pasting, and initial and final topo
 embeddings; [strict maps](#sec-strict-maps);
 [partial and local homeomorphisms](#sec-local-homeomorphisms);
 [separated and locally injective maps](#sec-separated-maps);
-[dense embeddings and extension by continuity](#sec-dense-embeddings); and
-[proper maps](#sec-proper-maps). *54Dxx Fairly general properties of topological spaces* treats
+[dense embeddings and extension by continuity](#sec-dense-embeddings);
+[proper maps](#sec-proper-maps); and spaces of maps: the
+[uniformities of uniform, compact and pointwise convergence](#sec-function-space-uniformities),
+[equicontinuous sets of maps](#sec-equicontinuity) and the
+[Arzelà–Ascoli theorem](#sec-arzela-ascoli). *54Dxx Fairly general properties of topological spaces* treats
 [bases, first and second countable spaces and separable spaces](#sec-bases-countability);
 [sequential and Fréchet–Urysohn spaces](#sec-sequential-spaces), with subsequences converging to
 cluster points; [Lindelöf spaces](#sec-lindelof-spaces), with Lindelöf's theorem; the separation
@@ -211,7 +215,10 @@ was defined by Edwards in 1975 {cite:p}`Edwards1975` and, in another form, by Gr
 {cite:p}`Gromov1981`. Uniform spaces, which extend uniform continuity and completeness beyond
 metric spaces, are due to Weil, in a note of 1936 {cite:p}`Weil1936` and a memoir of 1937
 ({cite}`Weil1937`; notes to Section 8.1 of {cite}`Engelking1989`). Monna introduced
-non-Archimedean uniformities in 1950 ({cite}`Monna1950`; p. 21 of {cite}`vanRooij1970`).
+non-Archimedean uniformities in 1950 ({cite}`Monna1950`; p. 21 of {cite}`vanRooij1970`). The
+study of spaces of maps is older: Ascoli introduced equicontinuity in 1883 and characterised the
+compact sets of continuous functions ({cite}`Ascoli1883`; Historical Note to Chapter X, p. 347
+of {cite}`Bourbaki1989b`).
 
 The pages on spaces, maps and constructions follow mainly Bourbaki (Chapter I of
 {cite}`Bourbaki1989`) and Engelking (Sections 1.1–1.6 and 2.1–2.4 of {cite}`Engelking1989`).
@@ -232,5 +239,7 @@ Chapter I.5 of the book of Bridson and Haefliger {cite:p}`BridsonHaefliger1999`.
 an isomorphism of topological groups is as in Becker and Kechris (Section 1.2 of
 {cite}`BeckerKechris1996`). The pages on uniform spaces follow Bourbaki (Chapter II of
 {cite}`Bourbaki1989`), Kelley (Chapter 6 of {cite}`Kelley1975`) and Engelking (Chapter 8 of
-{cite}`Engelking1989`), and [](#sec-non-archimedean-uniformities) follows papers of van Rooij
+{cite}`Engelking1989`), those on uniform convergence and spaces of maps follow Bourbaki (Chapter
+X of {cite}`Bourbaki1989b`) and Kelley (Chapter 7 of {cite}`Kelley1975`), and
+[](#sec-non-archimedean-uniformities) follows papers of van Rooij
 {cite:p}`vanRooij1970` and Windisch {cite:p}`Windisch2021`. Each page gives its own history.

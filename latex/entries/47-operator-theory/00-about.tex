@@ -3,7 +3,10 @@
 This area of ModernMath (Page~\ref{sec:modernmath}) is the area 47-XX of MSC2020, the
 Mathematics Subject Classification. Its pages treat bounded linear operators between
 Banach spaces: invertibility and one-sided inverses, Fredholm operators and their index,
-and compact operators with the Fredholm alternative. Permanent tags assigned in this area
+and compact operators with the Fredholm alternative; and operators on Hilbert spaces: the
+adjoint, self-adjoint, normal, unitary and positive operators, projections, the spectral
+theorem in finite dimension and the mean ergodic theorem, and partially defined operators
+with their adjoints and closures. Permanent tags assigned in this area
 begin with K.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary
@@ -16,7 +19,10 @@ theorem, the openness of the set of Fredholm operators and the stability and add
 of the index (Page~\ref{sec:fredholm-operators}). \emph{47Bxx Special classes of linear
 operators} treats compact operators: the Riesz theory of $\lambda I-K$, the Fredholm
 alternative and the spectrum of a compact operator
-(Page~\ref{sec:compact-operator-theory}).
+(Page~\ref{sec:compact-operator-theory}); bounded operators on Hilbert spaces, from the
+adjoint to the spectral theorem in finite dimension and the mean ergodic theorem
+(Page~\ref{sec:hilbert-space-operators}); and partially defined operators on Hilbert
+spaces, their adjoints and closures (Page~\ref{sec:unbounded-operators}).
 
 The area rests on the basic theory of Banach spaces in the area Functional analysis
 (Page~\ref{sec:about-functional-analysis}): bounded operators and compact operators
@@ -25,7 +31,13 @@ The area rests on the basic theory of Banach spaces in the area Functional analy
 subspaces (Page~\ref{sec:baire-principles}). The spectrum of an element of a Banach
 algebra (Page~\ref{sec:banach-algebras}) is, for the algebra of operators on a complex
 Banach space, the spectrum of an operator treated here, and the compact operators on a
-Hilbert space as a C*-algebra are treated on Page~\ref{sec:compact-operators}.
+Hilbert space as a C*-algebra are treated on Page~\ref{sec:compact-operators}. The
+pages on operators on Hilbert spaces rest on Page~\ref{sec:hilbert-spaces}; the
+algebra $B(H)$ of bounded operators on a complex Hilbert space is the first example of a
+C*-algebra (Page~\ref{sec:cstar-algebras}), and the spectral theory of normal
+operators is continued there by the continuous functional calculus
+(Page~\ref{sec:commutative}) and the spectral theorem
+(Page~\ref{sec:spectral-theorem}).
 
 \paragraph{Conventions.} The scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$,
 and every statement of the area is asserted for both fields; the proofs
@@ -35,7 +47,11 @@ $B(X)=B(X,X)$ (Definition~\ref{def:operator-norm}), $B_X$ is the closed unit bal
 $I_X$ or $I$ is the identity of $X$, and $\ker T$ and $TX$ are the kernel and the range of
 $T$. A \emph{complement} of a closed subspace is as in
 Definition~\ref{def:complemented-subspace}, and $X=V\oplus W$ means that $W$ is a
-complement of $V$ in $X$.
+complement of $V$ in $X$. The inner product $\langle\cdot,\cdot\rangle$ of an inner
+product space is linear in the first variable and conjugate linear in the second
+(Definition~\ref{def:hilbert-space}).
+A \emph{partially defined} operator from $H$ to $K$ is a linear map from a subspace of $H$,
+its domain, to $K$.
 
 \history
 
@@ -50,11 +66,21 @@ operators on the space of continuous functions, in 1916 \cite{Riesz1916}. Banach
 The index comes from the singular integral equations that Fritz Noether treated in 1920
 \cite{NoetherF1920}. The general theory of Fredholm operators was formed around 1950, and Atkinson's
 paper of 1951 is one of its sources \cite{Atkinson1951}. The historical note in Bourbaki's volume on
-spectral theory describes this development \cite[Historical note,
-pp.~V.517--V.525]{Bourbaki2023Spectral}, and the histories of the three pages give the details.
+spectral theory describes this development
+\cite[Historical note, pp.~V.517--V.525]{Bourbaki2023Spectral}.
+
+Von Neumann's paper of 1929 on operators on an abstract Hilbert space treats bounded and unbounded
+operators, their adjoints, projections, and the spectral theory of self-adjoint operators
+\cite{vonNeumann1929Operators}. Two papers of von Neumann of 1932 study adjoints by means of graphs
+\cite{vonNeumann1932Adjungierte} and prove a mean ergodic theorem for one-parameter groups of
+unitary operators \cite{vonNeumann1932Ergodic}, and Stone's book of the same year gives a systematic
+exposition of the theory \cite{Stone1932}. The histories of the pages give the details.
 
 The pages follow the books of Brezis \cite{Brezis2011} and Davidson \cite{Davidson2025}. Brezis
 works with real scalars. Davidson allows both fields, and takes complex scalars for the spectrum.
+The pages on operators on Hilbert spaces also follow the books of Rudin \cite{Rudin1991}, Weidmann
+\cite{Weidmann1980}, Schm\"udgen \cite{Schmudgen2012} and, in finite dimension, Axler
+\cite{Axler2015}.
 
 % formalisation-note
 
