@@ -102,6 +102,7 @@ Let $r\geq1$ and $n\geq0$ be integers, and write $n=qr+s$ with integers $q$ and 
 \end{proposition}
 
 \begin{proof}
+\uses{thm:pigeonhole}
 (1) The part $V_i$ contains the numbers $i,i+r,\dots,i+(q-1)r$, and it contains $i+qr$ if and only if $i<s$.
 
 (2) Let $m$ be the least number of elements of a part of $G$, and let $a$ be the number of parts with $m+1$
@@ -110,7 +111,7 @@ vertices of $T_r(n)$ that sends parts to parts. It is an isomorphism, because in
 adjacent if and only if they belong to different parts.
 
 (3) The map that sends the elements of $V_i$ to $i+1$ is an $r$-colouring. Among $r+1$ vertices there are two that
-belong to the same part, and they are not adjacent.
+belong to the same part, by Theorem~\ref{thm:pigeonhole}, and they are not adjacent.
 
 (4) If $n\leq r$, every part has at most one element.
 \end{proof}

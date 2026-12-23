@@ -110,7 +110,7 @@ vertices of $T_r(n)$ that sends parts to parts. It is an isomorphism, because in
 adjacent if and only if they belong to different parts.
 
 (3) The map that sends the elements of $V_i$ to $i+1$ is an $r$-colouring. Among $r+1$ vertices there are two that
-belong to the same part, and they are not adjacent.
+belong to the same part, by {prf:ref}`thm-pigeonhole`, and they are not adjacent.
 
 (4) If $n\leq r$, every part has at most one element.
 :::

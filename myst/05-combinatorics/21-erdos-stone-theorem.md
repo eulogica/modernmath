@@ -166,8 +166,8 @@ The left hand side is $(r-1)Tn+r\varepsilon Tn$, and $r\varepsilon T\geq2t$. So 
 $T$ do not depend on $n$, we have $|W|>(t-1)\binom{T}{t}^r$ if $n$ is large.
 
 For every $x\in W$ we choose sets $B_i(x)\subseteq A_i\cap N(x)$ with $t$ elements, for $1\leq i\leq r$. There are at
-most $\binom{T}{t}^r$ possibilities for $(B_1(x),\dots,B_r(x))$. So there are $t$ elements of $W$ for which these sets are
-the same sets $B_1,\dots,B_r$. Let $B_{r+1}$ be the set of these $t$ elements. The sets $B_1,\dots,B_{r+1}$ are pairwise
+most $\binom{T}{t}^r$ possibilities for $(B_1(x),\dots,B_r(x))$. So by {prf:ref}`thm-pigeonhole` there are $t$
+elements of $W$ for which these sets are the same sets $B_1,\dots,B_r$. Let $B_{r+1}$ be the set of these $t$ elements. The sets $B_1,\dots,B_{r+1}$ are pairwise
 disjoint, and elements of different sets are adjacent. So $G$ contains a copy of $K_{r+1}(t)$.
 :::
 

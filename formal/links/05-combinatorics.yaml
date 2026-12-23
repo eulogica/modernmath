@@ -1318,7 +1318,7 @@ cor:mantel:
 
 def:maximal-clique-free-graph:
   - decl: SimpleGraph.CliqueFree
-    match: definition
+    match: partial
     note: >-
       There is no name for these graphs, and the declaration only says that a graph has no clique with n
       elements. The graphs are those with Maximal (fun H ↦ H.CliqueFree m) G, which means that no graph
@@ -1509,11 +1509,11 @@ lem:mean-of-squares:
     checked: 2026-12-23
 
 prop:energy-increment:
-  - decl: [SzemerediRegularity.increment, SzemerediRegularity.card_increment, SzemerediRegularity.increment_isEquipartition, SzemerediRegularity.energy_increment]
+  - decl: [SzemerediRegularity.increment, SzemerediRegularity.card_increment, SzemerediRegularity.increment_isEquipartition, SzemerediRegularity.energy_increment, SzemerediRegularity.stepBound]
     match: same
     note: >-
-      The first declaration is the partition Q. The others say that it has k * 4 ^ k parts, that it is an
-      equipartition, and that its energy is as large as asserted.
+      The first declaration is the partition Q. The next three say that it has k * 4 ^ k parts, that it is
+      an equipartition, and that its energy is as large as asserted. The number k * 4 ^ k is stepBound k.
     checked: 2026-12-23
 
 thm:szemeredi-regularity:

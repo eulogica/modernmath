@@ -5302,7 +5302,7 @@ group.
 | `SzemerediRegularity.increment` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean`, line 58 | `prop:energy-increment` | Mathlib |  |
 | `SzemerediRegularity.increment_isEquipartition` | Mathlib | theorem | `Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean`, line 81 | `prop:energy-increment` | Mathlib |  |
 | `SzemerediRegularity.initialBound` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean`, line 167 | `thm:szemeredi-regularity` | Mathlib |  |
-| `SzemerediRegularity.stepBound` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean`, line 42 | `thm:szemeredi-regularity` | Mathlib |  |
+| `SzemerediRegularity.stepBound` | Mathlib | def | `Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean`, line 42 | `prop:energy-increment`, `thm:szemeredi-regularity` | Mathlib |  |
 | `T0Space` | Mathlib | class | `Mathlib/Topology/Separation/Basic.lean`, line 74 | `def:t0-t1-spaces` | Mathlib |  |
 | `T0Space.of_open_cover` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 251 | `prop:t0-t1-permanence` | Mathlib |  |
 | `T1Space` | Mathlib | class | `Mathlib/Topology/Separation/Basic.lean`, line 363 | `def:t0-t1-spaces` | Mathlib |  |
