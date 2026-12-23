@@ -40,7 +40,7 @@ Let $h\colon[-\infty,\infty]\to[-1,1]$ be the map with $h(x)=\frac{x}{1+|x|}$ fo
 \end{proof}
 
 \begin{proposition}[Extended natural numbers]\label{prop:extended-natural-numbers}
-\uses{def:extended-real-numbers, def:open-closed-embedding, def:one-point-compactification, def:compact-space, def:neighbourhood}
+\uses{def:extended-real-numbers, def:open-closed-embedding, def:one-point-compactification, def:compact-space, def:neighbourhood, def:continuous-map, def:filter-convergence, def:finer-topology, def:metrizable-space}
 \begin{enumerate}
 \item The inclusion of $\overline{\mathbb{N}}$ in $[0,\infty]$ is a closed embedding. So $\overline{\mathbb{N}}$ is a compact metrizable space.
 \item Every point $n\in\mathbb{N}$ is isolated in $\overline{\mathbb{N}}$, and the sets $\{m\in\mathbb{N}:m\ge n\}\cup\{\infty\}$ with $n\in\mathbb{N}$ form a fundamental system of neighbourhoods of $\infty$.
@@ -100,7 +100,7 @@ Let $D$ be the set of all $(x,y)\in[-\infty,\infty]\times[-\infty,\infty]$ that 
 \end{proof}
 
 \begin{proposition}[Inversion and truncated subtraction]\label{prop:extended-inversion}
-\uses{def:extended-real-numbers, def:continuous-map, def:homeomorphism, def:product-topology}
+\uses{def:extended-real-numbers, def:continuous-map, def:homeomorphism, def:product-topology, def:filter-convergence}
 \begin{enumerate}
 \item The map $x\mapsto\frac1x$ is a strictly decreasing homeomorphism of $[0,\infty]$ onto itself.
 \item For $x,y\in[0,\infty]$ let $x\ominus y$ be the least element $z$ of $[0,\infty]$ with $x\le y+z$. So $x\ominus y=x-y$ if $y<\infty$ and $y\le x$, and $x\ominus y=0$ if $x\le y$. The map $(x,y)\mapsto x\ominus y$ from $[0,\infty]\times[0,\infty]$ to $[0,\infty]$ is continuous at every point except $(\infty,\infty)$, and it has no limit there.
@@ -151,7 +151,7 @@ Let $w=\liminf g$, and let $u+w$ be defined. If $u+w=-\infty$, there is nothing 
 \end{proof}
 
 \begin{proposition}[Extended pseudometrics as continuous functions]\label{prop:extended-distance}
-\uses{def:metric-space, def:metric-topology, def:extended-real-numbers, def:continuous-map, def:product-topology, def:cauchy-sequence, def:interior-closure, prop:extended-pseudometrics}
+\uses{def:metric-space, def:metric-topology, def:extended-real-numbers, def:continuous-map, def:product-topology, def:cauchy-sequence, def:interior-closure, prop:extended-pseudometrics, def:filter-convergence, def:subspace}
 Let $X$ be a set with an extended pseudometric $d\colon X\times X\to[0,\infty]$ and the topology of $d$.
 \begin{enumerate}
 \item Let $C\in[0,\infty)$, and let $f\colon X\to[0,\infty]$ be a function with $f(x)\le f(y)+C\,d(x,y)$ for all $x,y\in X$. Then $f$ is continuous.

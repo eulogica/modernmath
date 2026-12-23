@@ -13,7 +13,7 @@ Let $p>0$ be a real number. The \emph{group of real numbers modulo $p$} is the t
 \end{definition}
 
 \begin{theorem}[Topology of $\mathbb{T}_p$]\label{thm:circle-topology}
-\uses{def:circle-group, def:local-homeomorphism, def:open-closed-embedding, def:open-quotient-map, def:compact-space, def:hausdorff-space, def:path-connected-space, def:quotient-map, def:continuous-map}
+\uses{def:circle-group, def:local-homeomorphism, def:open-closed-embedding, def:open-quotient-map, def:compact-space, def:hausdorff-space, def:path-connected-space, def:quotient-map, def:continuous-map, def:homeomorphism, def:quotient-space, def:subspace}
 \origin{\cite[Chapter~V, \S1, no.~2, Proposition~4 and Remark]{Bourbaki1989b}}
 Let $p>0$ and $a$ be real numbers.
 \begin{enumerate}
@@ -62,7 +62,7 @@ d_p(\pi_p(x),\pi_p(y))=\min_{k\in\mathbb{Z}}|x-y-kp|.
 So $\mathbb{T}_p$ is a compact metrizable group.
 
 \begin{proposition}[Periodic maps]\label{prop:periodic-maps}
-\uses{def:circle-group, def:continuous-map, def:compact-space, def:uniform-structure}
+\uses{def:circle-group, def:continuous-map, def:compact-space, def:uniform-structure, def:metric-space, def:bounded-set}
 Let $p>0$, and let $Y$ be a topological space. A map $g\colon\mathbb{R}\to Y$ is called \emph{$p$-periodic} if $g(x+p)=g(x)$ for all $x\in\mathbb{R}$.
 \begin{enumerate}
 \item The assignment $f\mapsto f\circ\pi_p$ is a bijection from the set of the maps $\mathbb{T}_p\to Y$ onto the set of the $p$-periodic maps $\mathbb{R}\to Y$. The map $f$ is continuous if and only if $f\circ\pi_p$ is continuous.
@@ -161,7 +161,7 @@ Let $p>0$ and $a$ be real numbers, and let $u=\pi_p(a)$.
 \end{proof}
 
 \begin{proposition}[Removal of points]\label{prop:circle-cut-points}
-\uses{def:circle-group, def:homeomorphism, def:connected-space, def:path-connected-space}
+\uses{def:circle-group, def:homeomorphism, def:connected-space, def:path-connected-space, def:subspace}
 Let $p>0$, and let $u$ and $v$ be different points of $\mathbb{T}_p$.
 \begin{enumerate}
 \item The subspace $\mathbb{T}_p\setminus\{u\}$ is homeomorphic to $\mathbb{R}$. So it is path-connected.

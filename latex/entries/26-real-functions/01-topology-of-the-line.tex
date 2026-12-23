@@ -7,7 +7,7 @@ The integers form a closed discrete set (Proposition~\ref{prop:integers-in-line}
 General facts on $\mathbb{R}$ are on other pages: connected sets on Page~\ref{sec:connected-spaces}, compact sets and suprema on Page~\ref{sec:complete-linear-orders}, and the completion of $\mathbb{Q}$ on Page~\ref{sec:uniform-completion}. The extended real numbers are the subject of Page~\ref{sec:extended-real-numbers}. Subsets of $\mathbb{R}$ and of $\mathbb{C}$ carry the usual metric $|x-y|$ and the subspace topology. For a real number $x$ we denote by $\lfloor x\rfloor$ the greatest integer $n\le x$ and by $\lceil x\rceil$ the least integer $n\ge x$.
 
 \begin{proposition}[Integers]\label{prop:integers-in-line}
-\uses{def:metric-topology, def:open-closed-embedding, def:proper-metric-space, def:compact-space}
+\uses{def:metric-topology, def:open-closed-embedding, def:proper-metric-space, def:compact-space, def:finer-topology, def:subspace}
 \begin{enumerate}
 \item Every set of integers is closed in $\mathbb{R}$, and its subspace topology is discrete. So the inclusions of the discrete spaces $\mathbb{N}$ and $\mathbb{Z}$ in $\mathbb{R}$ and in $\mathbb{Q}$ are closed embeddings.
 \item Let $a\ne0$ be a real number. Every compact subset of $\mathbb{R}$ contains $na$ for only finitely many integers $n$.
@@ -58,7 +58,7 @@ Let $A$ be the set $\mathbb{Q}$ of rational numbers or the set $\mathbb{R}\setmi
 \end{proof}
 
 \begin{theorem}[Compact sets of rational numbers]\label{thm:rationals-one-point}
-\uses{def:compact-space, def:interior-closure, def:locally-compact-space, def:one-point-compactification, def:countability-axioms, def:hausdorff-space, def:metrizable-space, def:t0-t1-spaces, def:subspace}
+\uses{def:compact-space, def:interior-closure, def:locally-compact-space, def:one-point-compactification, def:countability-axioms, def:hausdorff-space, def:metrizable-space, def:t0-t1-spaces, def:subspace, def:dense, def:neighbourhood}
 \origin{\cite[Examples~18.3(b)]{Willard1970}}
 Let $\mathbb{Q}^{+}=\mathbb{Q}\cup\{\infty\}$ be the one-point compactification of the space $\mathbb{Q}$.
 \begin{enumerate}
@@ -69,7 +69,7 @@ Let $\mathbb{Q}^{+}=\mathbb{Q}\cup\{\infty\}$ be the one-point compactification 
 \end{theorem}
 
 \begin{proof}
-\uses{prop:rationals-irrationals-dense, thm:one-point-compactification, prop:one-point-separation, prop:compact-sets, prop:compact-sets-r1, prop:metrizable-spaces}
+\uses{prop:rationals-irrationals-dense, thm:one-point-compactification, prop:one-point-separation, prop:compact-sets, prop:compact-sets-r1, prop:metrizable-spaces, prop:second-countable}
 (1) Let $K\subseteq\mathbb{Q}$ be compact, and suppose that $K$ contains a nonempty open subset of $\mathbb{Q}$. Then there are real numbers $x<y$ with $(x,y)\cap\mathbb{Q}\subseteq K$. The set $K$ is compact also as a subset of $\mathbb{R}$, so it is closed in $\mathbb{R}$. By Proposition~\ref{prop:rationals-irrationals-dense}(4) it contains $[x,y]$, and so it contains irrational numbers. This is a contradiction.
 
 (2) By Theorem~\ref{thm:one-point-compactification}(3) a neighbourhood of $\infty$ contains $\mathbb{Q}\setminus K$ for a compact set $K\subseteq\mathbb{Q}$, and this set is dense in $\mathbb{Q}$ by (1). So a neighbourhood of $\infty$ meets every neighbourhood of $0$. The space $\mathbb{Q}^{+}$ is a $T_1$ space by Proposition~\ref{prop:one-point-separation}(2).
