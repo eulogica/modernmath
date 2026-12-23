@@ -130,8 +130,11 @@ $r_3(n)>n^{1-\frac{\log2+\varepsilon}{\log\log n}}$ for every $\varepsilon>0$ an
 numbers in which each of the digits $0,1,\dots,d-1$ occurs equally often \cite{SalemSpencer1942}.
 
 Behrend changed this construction in 1946. He took the numbers for which the sum of the squares of the digits has a fixed value. This gives
-$r_3(n)>n^{1-\frac{2\sqrt{2\log2}+\varepsilon}{\sqrt{\log n}}}$ for every $\varepsilon>0$ and every large $n$ \cite{Behrend1946}. Zhao says that the construction has not yet been substantially improved, and that there are improvements of lower
-order by Elkin and by Green and Wolf \cite[Section~2.5]{Zhao2023}. He also gives Corollary~\ref{cor:locally-linear-many-edges}, with a constant that is not specified. The choice of the
+$r_3(n)>n^{1-\frac{2\sqrt{2\log2}+\varepsilon}{\sqrt{\log n}}}$ for every $\varepsilon>0$ and every large $n$ \cite{Behrend1946}. Zhao writes in his
+book of 2023 that the construction has not yet been substantially improved, and that there are improvements of lower order by Elkin and by Green
+and Wolf \cite[Section~2.5]{Zhao2023}. Behrend's bound can be written as $r_3(n)\geq n\,2^{-(C+o(1))\sqrt{\log_2n}}$ with $C=2\sqrt2$. In 2024
+Elsholtz, Hunter, Proske, and Sauermann proved it with the smaller constant $C=2\sqrt{\log_2(24/7)}$, which is about $2.667$
+\cite[Theorem~1.1]{ElsholtzHunterProskeSauermann2024}. Zhao also gives Corollary~\ref{cor:locally-linear-many-edges}, with a constant that is not specified. The choice of the
 numbers $m$ and $d$ in the proof of Theorem~\ref{thm:behrend} is close to the one in Mathlib, and the constant $4$ is taken from there.
 
 % formalisation-note

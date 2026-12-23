@@ -144,7 +144,9 @@ this property for some $h$ is called a *basis* of the natural numbers.
 
 % history
 
-Schnirelmann introduced the density in 1933. He says that a sequence of natural numbers has a density of at least $\alpha$, for a
+According to Youschkevitch, Schnirelmann introduced the density in 1930 {cite:p}`Youschkevitch2008`. His first paper on it is in Russian and appeared in that
+year in the proceedings of the Don Polytechnic Institute in Novocherkassk. We have not seen it. This page follows the paper that he published in
+German in 1933. There he says that a sequence of natural numbers has a density of at least $\alpha$, for a
 positive number $\alpha$, if $\frac{A(x)}{x}\geq\alpha$ for all $x$, and he points out that the number $1$ then belongs to the sequence
 (Definition 1 of {cite}`Schnirelmann1933`). He formed the sumset of sequences without $0$ by allowing summands to be $0$
 (Definition 8 of {cite}`Schnirelmann1933`). This is why the sets on this page contain $0$.

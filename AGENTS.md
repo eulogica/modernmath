@@ -619,7 +619,9 @@ way upstream").
   put Unicode maths in the `.bib` files themselves: pdflatex rejects characters
   such as 𝕊 or ∞. In the copies the name of every journal is also marked so that
   mystmd shows it as written, not in English title case ("Journal für die reine
-  und angewandte Mathematik"): write each name as the journal does.
+  und angewandte Mathematik"): write each name as the journal does. And a family
+  name that begins with a small letter is put in braces in the copies, since mystmd
+  would cite "von Neumann" as "Neumann": write such names as "von Neumann, John".
 * The front page of both versions shows the map of ModernMath, drawn by
   `myst/widgets/encyclopaedia-map.mjs`: the areas, the pages of each by
   sub-area, and for each sub-area a map of its results. Its data come from the

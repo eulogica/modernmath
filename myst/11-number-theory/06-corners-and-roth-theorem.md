@@ -198,7 +198,10 @@ $\varepsilon n$ elements. So $r_3(n)<\varepsilon n$.
 % history
 
 Erdős and Turán wrote in 1936 that probably $r_3(n)=o(n)$ {cite:p}`ErdosTuran1936`. Roth proved this in 1953 with analytic methods. According to Szemerédi, his proof
-shows that $r_3(n)<\frac{cn}{\log\log n}$ for a constant $c$ {cite:p}`Szemeredi1990`. We have not seen the paper of Roth. Another proof, which is due to Ruzsa and
+shows that $r_3(n)<\frac{cn}{\log\log n}$ for a constant $c$ {cite:p}`Szemeredi1990`. We have not seen the paper of Roth. After many
+improvements Kelley and Meka found a much stronger bound in 2023 (Theorem 1.1 of {cite}`KelleyMeka2023`). According to Elsholtz, Hunter, Proske, and
+Sauermann, they proved that there is a constant $c>0$ with $r_3(n)\leq n\,e^{-c(\log n)^{1/12}}$ for all $n\geq3$
+(Section 1 of {cite}`ElsholtzHunterProskeSauermann2024`). Another proof of Roth's theorem, which is due to Ruzsa and
 Szemerédi and was published in 1978, uses graphs (Section 2.4 of {cite}`Zhao2023`). Its quantitative bounds are much weaker, because it rests
 on the regularity lemma (Remark 2.4.5 of {cite}`Zhao2023`).
 
