@@ -1,7 +1,7 @@
 (sec-vietoris-topology)=
 # The Vietoris topology
 
-The Vietoris topology is a topology on sets of subsets of a topological space $X$ ({prf:ref}`def-vietoris-topology`). This entry studies the space $\mathcal{K}(X)$ of nonempty compact subsets of $X$ with this topology. It contains $X$ as the subspace of sets with one point, and it is compact, locally compact, Hausdorff,
+The Vietoris topology is a topology on sets of subsets of a topological space $X$ ({prf:ref}`def-vietoris-topology`). This page studies the space $\mathcal{K}(X)$ of nonempty compact subsets of $X$ with this topology. It contains $X$ as the subspace of sets with one point, and it is compact, locally compact, Hausdorff,
 regular, second countable, separable, connected, or locally connected if and only if $X$ is ({prf:ref}`thm-vietoris-compact`, {prf:ref}`thm-vietoris-separation`, and {prf:ref}`thm-vietoris-connected`). If $X$ is a metric space, the topology of $\mathcal{K}(X)$ is the one of the Hausdorff metric
 ({prf:ref}`thm-hausdorff-vietoris`).
 

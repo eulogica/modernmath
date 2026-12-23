@@ -5,7 +5,7 @@ A cardinal measures the size of a set: two sets have the same cardinality when t
 bijection between them. As every set can be well-ordered, every set is in bijection with an
 ordinal, and the cardinality of a set is the least such ordinal. Cardinals are therefore certain
 ordinals, and they are compared as ordinals; the Schröder–Bernstein theorem says that this
-comparison is the one given by injective functions. This entry proves that theorem without the
+comparison is the one given by injective functions. This page proves that theorem without the
 axiom of choice ({prf:ref}`thm-schroeder-bernstein`), defines cardinality
 ({prf:ref}`def-cardinality` and {prf:ref}`prop-cardinality-basic`), shows that the cardinals are
 well-ordered ({prf:ref}`thm-cardinal-comparability`), and introduces the sum, the product, and
@@ -748,7 +748,7 @@ p. 146 of {cite}`Enderton1977`).
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in files of the directory
+The statements on this page are formalised in Mathlib, in files of the directory
 `Mathlib/SetTheory/Cardinal`. These are `Defs.lean`,
 `Order.lean`, and `Basic.lean` (by Johannes Hölzl, Mario Carneiro, and
 Floris van Doorn), `SchroederBernstein.lean` (by Johannes Hölzl and Mario
@@ -756,7 +756,7 @@ Carneiro), `Finite.lean` and `ToNat.lean` (by Aaron Anderson),
 `NatCard.lean` (by Kyle Miller), `ENat.lean` (by Yury Kudryashov),
 `Embedding.lean` (by Antoine Chambert-Loir), and `Rat.lean` (by Chris
 Hughes and Floris van Doorn). There a cardinal is a class of equinumerous types of a
-fixed universe, not an ordinal; the cardinals of this entry are the least ordinals of
+fixed universe, not an ordinal; the cardinals of this page are the least ordinals of
 given cardinality, which Mathlib treats in the file
 `Mathlib/SetTheory/Ordinal/Basic.lean` (by Mario Carneiro and Floris van
 Doorn).

@@ -6,13 +6,13 @@ description: "Order, lattices, and ordered algebraic structures, including parti
 # Order, lattices, ordered algebraic structures
 
 This area of [ModernMath](#sec-modernmath) is the area 06-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat ordered algebraic
+Mathematics Subject Classification. Its pages treat ordered algebraic
 structures, in the sub-area 06Fxx Ordered structures: partially ordered,
 bi-ordered, and lattice-ordered groups, ordered rings, and lattice-ordered rings.
 Permanent tags assigned in this area begin with A; items that already had a
 tag keep it.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/06-XX/) shows the area
 with its sub-areas and subjects. *06Fxx Ordered structures* runs from
@@ -74,7 +74,7 @@ chains {cite:p}`Holland1963`. The orders of fields had been treated by Artin and
 {cite:p}`BirkhoffPierce1956`.
 
 Fuchs collected the subject in a book of 1963 {cite:p}`Fuchs1963`, which also records who proved
-what, and on which most entries of this area rest. The entries on groups follow the later books
+what, and on which most pages of this area rest. The pages on groups follow the later books
 of Glass {cite:p}`Glass1999`, on partially ordered groups, and of Clay and Rolfsen
 {cite:p}`ClayRolfsen2016`, on ordered groups and their role in topology, as well. The set $G^+$
 is defined as in the books of Fuchs and Glass. Fuchs does not assume rings to be associative

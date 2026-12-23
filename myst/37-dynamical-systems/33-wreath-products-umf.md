@@ -480,7 +480,7 @@ proved that an extension of Polish groups with metrizable universal minimal flow
 metrizable universal minimal flow, and that unique ergodicity passes to such an extension; their
 examples include Polish wreath products (Theorem 5.1 of {cite}`JahelZucker2026`).
 
-The statements of this entry are taken from a preprint of Lupini of 2026, which has not been
+The statements on this page are taken from a preprint of Lupini of 2026, which has not been
 refereed {cite:p}`LupiniPointwise2026`; for these formulas the preprint makes no separate claim
 of priority. {prf:ref}`thm-lupini-wreath` is formulated there for an arbitrary Polish fibre
 group with metrizable universal minimal flow (Theorem 4.5 of {cite}`LupiniPointwise2026`), and

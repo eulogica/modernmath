@@ -283,7 +283,7 @@ close to the countable compactness of [](#sec-countably-compact-spaces). Riesz o
 that a family of bounded closed subsets of a Euclidean space has a common point as soon as its
 finite subfamilies have one {cite:p}`Riesz1909`.
 
-The spaces of this section were defined twice. In 1921 Vietoris introduced them among the
+The spaces of this page were defined twice. In 1921 Vietoris introduced them among the
 regular spaces, under the name *lückenlos* (without gaps), by a condition on cluster points of
 generalised sequences, and showed that it is equivalent to the finite intersection property for
 closed sets ({cite}`Vietoris1921`; Section 2 of {cite}`Reitberger1997`). Independently,

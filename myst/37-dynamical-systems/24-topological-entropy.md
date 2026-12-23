@@ -9,7 +9,7 @@ it can be expressed through the metrics $\rho_n(x,y)=\max_{0\leq i<n}\rho(T^ix,T
 $\lim_{\varepsilon\to0}\lim_{n\to\infty}H_n(\varepsilon)/n$, where $H_n(\varepsilon)$ is the
 $\varepsilon$-entropy of $(E,\rho_n)$. For uniformly continuous maps of metric spaces, it is
 defined by counting spanning sets and separated sets, and the same can be done in uniform
-spaces, with uniform neighbourhoods in place of balls. This entry works in uniform spaces, with
+spaces, with uniform neighbourhoods in place of balls. This page works in uniform spaces, with
 entourages in place of distances. It defines the entropy $h(T,F)$ of a map on an arbitrary
 subset $F$ of the space, with values in $[-\infty,+\infty]$, so that the empty set has entropy
 $-\infty$; the entropy of the restriction of $T$ to an invariant subset $F$ is then $h(T,F)$
@@ -20,7 +20,7 @@ closure ({prf:ref}`thm-entropy-closure`), it does not increase under uniformly c
 semiconjugacies ({prf:ref}`cor-entropy-semiconjugacy`), and on metric spaces it is the Bowen
 entropy ({prf:ref}`prop-entropy-metric`).
 
-In this entry $\mathbb{N}=\{0,1,2,\dots\}$, $T^0$ is the identity, and $T^{k+1}=T\circ T^k$.
+On this page $\mathbb{N}=\{0,1,2,\dots\}$, $T^0$ is the identity, and $T^{k+1}=T\circ T^k$.
 A *relation* on a set $X$ is a subset of $X\times X$. For relations $U$ and
 $V$ on $X$, $U^{-1}=\{(y,x):(x,y)\in U\}$,
 $U\circ V=\{(x,z):(x,y)\in U\text{ and }(y,z)\in V\text{ for some }y\in X\}$,
@@ -28,8 +28,8 @@ and $U(x)=\{y:(x,y)\in U\}$ for $x\in X$; $U$ is *reflexive* if it contains
 the diagonal and *symmetric* if $U^{-1}=U$. Uniform spaces are as in
 {prf:ref}`def-uniform-structure`; they are not assumed to be Hausdorff.
 A subset $K$ of a topological space is *compact* if every cover of $K$ by
-open sets has a finite subcover: unlike the other entries of this area
-([](#sec-about-dynamical-systems)), this entry assumes no separation
+open sets has a finite subcover: unlike the other pages of this area
+([](#sec-about-dynamical-systems)), this page assumes no separation
 axiom for compact sets. Cardinalities are taken in $\mathbb{N}\cup\{\infty\}$,
 with $\min\emptyset=\infty$; logarithms are taken in $[-\infty,+\infty]$, with
 $\log 0=-\infty$ and $\log\infty=+\infty$, and $\frac1n(\pm\infty)=\pm\infty$ for

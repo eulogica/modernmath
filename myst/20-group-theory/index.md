@@ -6,7 +6,7 @@ description: "Group theory and geometric group theory, including profinite and h
 # Group theory and generalizations
 
 This area of [ModernMath](#sec-modernmath) is the area 20-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat automorphism groups of
+Mathematics Subject Classification. Its pages treat automorphism groups of
 countable structures, profinite groups, groups acting on trees, and one-sided orders on
 groups, the geometric group theory of small cancellation, quasi-isometries, and
 hyperbolic groups, and the classification of finitely generated groups and of
@@ -14,7 +14,7 @@ countable abelian groups, measured by Borel reducibility.
 Permanent tags assigned in this area begin with E; items that already had a
 tag keep it.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
 the [front page](#sec-modernmath) shows these groups, and the
 [tree of ModernMath](https://modernmath.com/msc/20-XX/) shows the area with its sub-areas and
 subjects. *20Bxx Permutation groups* treats
@@ -47,17 +47,17 @@ automorphism groups of countable structures. The one-sided orders continue the
 [Order, lattices, ordered algebraic structures](#sec-about-order), and the
 area [Associative rings and algebras](#sec-about-associative-rings) treats
 [orders and zero divisors in group rings](#sec-group-rings). The two
-entries on classification rest on the
+pages on classification rest on the
 [countable Borel equivalence relations](#sec-countable-borel) and the
 [classification by countable structures](#sec-countable-structures) of the area
 [Mathematical logic and foundations](#sec-about-mathematical-logic).
 
-**Conventions.** In the entries on orders, groups are written
+**Conventions.** On the pages about orders, groups are written
 multiplicatively, with identity $1$, except that abelian groups may be written
 additively. An order on a group $G$ is a strict total order $<$ of its
 elements; it is a *left order* if $g<h$ implies $fg<fh$, a *right order* if
 $g<h$ implies $gf<hf$, and a *bi-order* if it is both, for all $f,g,h\in G$.
-The one-sided orders of these entries are left orders; elsewhere right orders are used, and
+The one-sided orders of these pages are left orders; elsewhere right orders are used, and
 the two kinds correspond to each other with the same positive cone
 ([](#sec-left-orderable)). The *positive cone* of an order is the set of
 elements greater than $1$, without the identity. In
@@ -65,9 +65,9 @@ elements greater than $1$, without the identity. In
 group $G$ is $1_G$, and *isomorphic* means isomorphic as topological groups. In [](#sec-profinite), the identity
 of a group $G$ is $e_G$, or $e$, compact groups are Hausdorff, and a space is
 *totally disconnected* if its connected components are points.
-In [](#sec-groups-acting-on-trees) and
-[](#sec-left-orderable)–[](#sec-acylindrically-hyperbolic),
-graphs are those of{prf:ref}`def-serre-graph`, with an
+In [](#sec-groups-acting-on-trees), in [](#sec-small-cancellation), and from
+[](#sec-left-orderable) to [](#sec-acylindrically-hyperbolic),
+graphs are those of {prf:ref}`def-serre-graph`, with an
 inverse for every edge; metric graphs, such as Cayley graphs, have edges of length one;
 and actions of groups on metric spaces are by isometries.
 
@@ -118,8 +118,8 @@ refereed ({cite}`LupiniQuasiIsometry2026`; {cite}`LupiniQIKsigma2026`), combine 
 small cancellation, hyperbolic groups, and pattern rigidity.
 
 The sources differ in their conventions. Clay and Rolfsen use left orders
-{cite:p}`ClayRolfsen2016`, as these entries do, and Glass right orders {cite:p}`Glass1999`. The
+{cite:p}`ClayRolfsen2016`, as these pages do, and Glass right orders {cite:p}`Glass1999`. The
 meaning of isomorphism in [](#sec-automorphism-groups) is that of Becker and Kechris (Section
 1.2 of {cite}`BeckerKechris1996`), and that of total disconnectedness in [](#sec-profinite) is
-that of Bourbaki (Chapter I, §11, no. 5 of {cite}`Bourbaki1989`). The History of each entry
+that of Bourbaki (Chapter I, §11, no. 5 of {cite}`Bourbaki1989`). The History of each page
 gives the details.

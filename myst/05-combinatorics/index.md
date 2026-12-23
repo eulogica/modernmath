@@ -6,7 +6,7 @@ description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with Kőni
 # Combinatorics
 
 This area of [ModernMath](#sec-modernmath) is the area 05-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat, in the sub-area 05Cxx Graph theory,
+Mathematics Subject Classification. Its pages treat, in the sub-area 05Cxx Graph theory,
 [Kőnig's infinity lemma](#sec-koenig-infinity-lemma) for graphs, ordered
 sets, trees, and sequences of finite sets; and, in the sub-area 05Dxx Extremal combinatorics,
 [Hindman's theorem](#sec-hindman-theorem) on finite sums and products,
@@ -14,7 +14,7 @@ the [Hales–Jewett theorem](#sec-hales-jewett-theorem) with van der Waerden's t
 progressions, and [Hall's marriage theorem](#sec-hall-marriage-theorem) with Rado's selection
 principle and the De Bruijn–Erdős theorem on colourings of infinite graphs. Permanent tags assigned in this area begin with L.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/05-XX/) shows the area
 with its sub-areas and subjects. Trees on which groups act are treated in
@@ -43,7 +43,7 @@ Hall's marriage theorem was found by Philip Hall in 1935 for finitely many sets
 {cite:p}`Hall1935`. In 1927 van der Waerden proved his theorem on arithmetic progressions
 {cite:p}`VanDerWaerden1927`, which Hales and Jewett derived in 1963 from a theorem on words
 {cite:p}`HalesJewett1963`. Hindman's theorem on finite sums is from 1974 {cite:p}`Hindman1974`.
-The histories of these theorems are told in the entries on
+The histories of these theorems are told on the pages about
 [Hall's marriage theorem](#sec-hall-marriage-theorem),
 [the Hales–Jewett theorem](#sec-hales-jewett-theorem), and
 [Hindman's theorem](#sec-hindman-theorem).

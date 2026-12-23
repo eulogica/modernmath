@@ -9,7 +9,7 @@ completely regular if they can be separated by continuous real functions
 and more generally to initial topologies
 ({prf:ref}`prop-regular-permanence` and {prf:ref}`prop-completely-regular`).
 
-In this section regular and completely regular spaces need not be Hausdorff spaces;
+On this page regular and completely regular spaces need not be Hausdorff spaces;
 elsewhere they are often required to be. The regular spaces that are Hausdorff are called $T_3$
 spaces, and the completely regular ones Tychonoff spaces. The conditions $T_0$, $R_1$, and
 $T_{2\frac12}$ are those of {prf:ref}`def-t0-t1-spaces`

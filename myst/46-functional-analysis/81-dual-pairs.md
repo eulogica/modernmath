@@ -9,10 +9,10 @@ theorem on convex sets.
 
 The conventions are those of [](#sec-locally-convex-spaces): topological vector
 spaces need not be Hausdorff, and the scalar field $\mathbb{F}$ is $\mathbb{R}$ or
-$\mathbb{C}$. For normed spaces, the weak topologies and several results of this entry are
+$\mathbb{C}$. For normed spaces, the weak topologies and several results of this page are
 treated in [](#sec-hahn-banach) and [](#sec-weak-topologies).
 
-This entry contains the dual of a topological vector space
+This page contains the dual of a topological vector space
 ({prf:ref}`def-topological-dual`); the Hahn–Banach extension theorem for locally
 convex spaces ({prf:ref}`thm-locally-convex-hahn-banach`) and the separation of points
 in Hausdorff ones ({prf:ref}`cor-separating-dual`); the separation of convex sets
@@ -383,7 +383,7 @@ the weakly closed convex hull of $A\cup\{0\}$ (Chapter IV, §1, Theorem 1.5 of
 
 % formalisation-note
 
-The formalisation links in this entry point to Mathlib, including the files
+The formalisation links on this page point to Mathlib, including the files
 `HahnBanach.lean` (by Yongxi Lin), `Separation.lean` (by Bhavik Mehta and
 Yaël Dillies), `Polar.lean` (by Moritz Doll and Kalle Kytölä),
 `WeakDual.lean` (by Moritz Doll), and `WeakSpace.lean` (by Jireh Loreaux) of the

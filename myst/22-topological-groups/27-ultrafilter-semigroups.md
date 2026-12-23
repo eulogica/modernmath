@@ -10,7 +10,7 @@ multiplication by a fixed ultrafilter on the right is continuous. Such a semigro
 idempotent, that is, an element $e$ with $ee=e$. Idempotent ultrafilters are not visible in the
 given semigroup, and they are the main tool in the proof of [Hindman's theorem](#sec-hindman-theorem).
 
-This entry contains the following statements.
+This page contains the following statements.
 
 * {prf:ref}`thm-compact-semigroup-idempotent`: a compact Hausdorff semigroup in which the
   product is continuous in the left factor contains an idempotent.

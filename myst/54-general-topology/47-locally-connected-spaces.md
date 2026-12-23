@@ -134,8 +134,8 @@ theorem.
 
 In 1921 Hahn proved that a metric space is locally connected if and only if the components of
 its open subsets are open {cite:p}`Hahn1921`. This is condition (b) of
-{prf:ref}`prop-locally-connected-criteria`, from which most of the other statements of this
-entry follow. The definition for all topological spaces is given here as in Bourbaki (Chapter I,
+{prf:ref}`prop-locally-connected-criteria`, from which most of the other statements on this
+page follow. The definition for all topological spaces is given here as in Bourbaki (Chapter I,
 §11, no. 6 of {cite}`Bourbaki1989`), and the theorems on quotients and on products are also
 taken from there.
 

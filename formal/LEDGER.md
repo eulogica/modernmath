@@ -14,7 +14,7 @@ review (ModernMath copies no code of Mathlib or Tau Ceti: it links to it):
 A review covers a declaration's code as it was when it was made: if the code changes, the
 declaration goes back to the first group until it is reviewed again. For ModernMath's own
 code, the last column says how far it has gone towards Mathlib or Tau Ceti: where its folder
-sends it (`ForMathlib/` to Mathlib, the files of the entries to a Tau Ceti roadmap) and the
+sends it (`ForMathlib/` to Mathlib, the files of the pages to a Tau Ceti roadmap) and the
 stage recorded in `formal/upstream.yaml` (`formal/README.md`, "The way upstream"). Only the person who
 made a review records it (`formal/README.md`, "The ledger"); the proofs themselves are
 checked by machine, by `lake comparator` (`.github/workflows/certify.yml`), whatever the

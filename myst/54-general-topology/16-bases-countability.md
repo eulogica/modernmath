@@ -9,7 +9,7 @@ products, sums, and open quotients ({prf:ref}`prop-basis-constructions`). A spac
 is separable if it has a countable dense subset ({prf:ref}`def-separable`), first
 countable if every point has a countable fundamental system of neighbourhoods, and
 second countable if its topology has a countable base
-({prf:ref}`def-countability-axioms`). The entry gives the basic theory of these
+({prf:ref}`def-countability-axioms`). The page gives the basic theory of these
 notions ({prf:ref}`prop-separable-spaces`, {prf:ref}`prop-separable-sets`,
 {prf:ref}`prop-first-countable`, and {prf:ref}`prop-second-countable`).
 

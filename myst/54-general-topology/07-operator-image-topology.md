@@ -2,7 +2,7 @@
 # Topology of operator images
 
 An operator image is the range of an injective continuous linear map between separable Fréchet
-spaces, with the topology inherited from the target. This entry studies operator images with the
+spaces, with the topology inherited from the target. This page studies operator images with the
 tools of infinite-dimensional topology: $Z$-sets, strong universality, and absorbing spaces. A
 noncomplete operator image is a countable union of $Z$-sets, is strongly universal for the
 $\sigma$-compact spaces, and is not countable dense homogeneous; when it belongs to, and is
@@ -1123,7 +1123,7 @@ continuous additive map, then $f$ is rationally homogeneous, hence real homogene
 continuity, so $f^{-1}(N)$ is a real linear subspace of $G$; it is never the cyclic
 subgroup $\mathbb Zx$ of a vector $x\neq0$. So a linear range is not universal for
 continuous homomorphic preimages for any class of subgroups containing these cyclic
-subgroups. The embeddings of compact spaces used in this entry give topological
+subgroups. The embeddings of compact spaces used on this page give topological
 universality, not homomorphic universality.
 :::
 
@@ -2283,7 +2283,7 @@ coverings by $Z$-sets and the transfer of compact operators in
 $\Sigma^{\mathbb N}$ {cite:p}`Banakh2000`. A problem list of Banakh, Cauty, and Zarichnyi of 2007
 took up the subject {cite:p}`BanakhCautyZarichnyi2007`.
 
-The results of this entry are due to Lupini and come from a preprint of 2026, posted on Zenodo,
+The results of this page are due to Lupini and come from a preprint of 2026, posted on Zenodo,
 which has not been refereed {cite:p}`LupiniOperatorImages2026`; they are proved here by its
 arguments. {prf:ref}`thm-toi-all-additive-universal` answers a question of Banakh, Dobrowolski,
 and Plichko, who knew the case $\alpha=0$ (Question 2.12 of {cite}`BDP2000`); the coding blocks

@@ -10,7 +10,7 @@ potential evaluated at the two ends of each arrow. For the groupoid of a single
 homeomorphism this is the classical cohomological equation of topological
 dynamics, which the Gottschalk–Hedlund theorem solves for bounded data
 over a minimal system; the theorem extends to minimal groupoids.
-This section collects these notions; the cohomological length of
+This page collects these notions; the cohomological length of
 [](#sec-cohomological-length-groupoids) measures how the coboundaries
 sit inside the space of cocycles.
 
@@ -180,7 +180,7 @@ introduced by Ehresmann for the needs of differential topology and geometry
 Westman developed a cohomology theory for groupoids that extends that of groups, in a paper of
 1969 on Borel groupoids {cite:p}`Westman1969`. Renault took it over in the book of 1980 on the
 C*-algebras of locally compact groupoids, whose introduction gives the preceding account of the
-subject {cite:p}`Renault1980`. The definitions of this entry follow that book. There a groupoid
+subject {cite:p}`Renault1980`. The definitions of this page follow that book. There a groupoid
 may act on its coefficients, and the coboundary in degree zero has the opposite sign. The book
 uses the name $r$-discrete groupoid. For étale groupoids the text also uses the notes of Sims
 {cite:p}`Sims2020`. The relation between effective and topologically principal groupoids is from

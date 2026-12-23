@@ -1232,7 +1232,7 @@ result from Pedersen's book {cite:p}`Pedersen2018`.
 
 The results on units and multipliers of the trace ideals are from a second unrefereed preprint
 of Lupini of 2026 {cite:p}`LupiniLocalUnits2026`. It also asks whether the Continuum Hypothesis
-is needed, and raises the question about stable isomorphism with which this entry ends (Section
+is needed, and raises the question about stable isomorphism with which this page ends (Section
 6 of {cite}`LupiniLocalUnits2026`). Its Proposition 6.1 is an earlier form of
 {prf:ref}`cor-af-corona-inner-invariance`; the estimate for all distances and the equivalences
 of {prf:ref}`prop-moved-corona` are proved here. Quotient maps that extend to surjections of the

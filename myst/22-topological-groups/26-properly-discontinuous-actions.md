@@ -12,7 +12,7 @@ case, on its quotients by compact subgroups; so the discrete subgroups of
 $\mathrm{SL}_2(\mathbb{R})$, such as $\mathrm{SL}_2(\mathbb{Z})$, act properly
 discontinuously on the upper half-plane.
 
-In this entry a subset of a topological space is *compact* if each of its
+On this page a subset of a topological space is *compact* if each of its
 open covers has a finite subcover, whether the space is Hausdorff or not, and a
 space is locally compact if it is Hausdorff and each of its points has a compact
 neighbourhood. For a group $\Gamma$ acting on a set $X$, $\gamma\in\Gamma$ and
@@ -349,7 +349,7 @@ that are not locally compact {cite:p}`Kapovich2024`.
 
 % formalisation-note
 
-Most statements of this entry are
+Most statements on this page are
 formalised in Mathlib, in the files
 `Mathlib/Topology/Algebra/ConstMulAction.lean` (Alex Kontorovich and
 Heather Macbeth), `Mathlib/Topology/Algebra/Group/Subgroup.lean`

@@ -10,7 +10,7 @@ dimension $w_A(t)$ of the irreducible representation with kernel $t$, and the
 weighted space $(\operatorname{Prim}(A),w_A)$ does not determine $A$: over one weighted
 space there may be continuum many algebras, and even when the weight is constant the
 algebras form the cohomology set $\check H^1(X,\mathcal{PU}(n))$ of
-{prf:ref}`thm-matrix-bundles-cech`. This section classifies the
+{prf:ref}`thm-matrix-bundles-cech`. This page classifies the
 separable preliminary algebras with a prescribed weighted spectrum exactly, up to
 $*$-isomorphisms compatible with the identification of the spectrum. The weighted
 spectrum has a countable filtration by homogeneous layers; an algebra is rebuilt
@@ -4287,7 +4287,7 @@ That upper multiplicity one is equivalent to Fell's condition was proved by Arch
 {prf:ref}`rem-rcl-preliminary-spaces-and-their-filtration` refers is due to Elliott (Sections
 2–3 and Theorems 4.3, 5.1, and 5.5 of {cite}`Elliott1976`).
 
-The results of this section are due to LogicArtificialis, in a preprint posted on Zenodo in
+The results of this page are due to LogicArtificialis, in a preprint posted on Zenodo in
 October 2026 {cite:p}`LupiniRecursive2026`, which the text follows. It has not been refereed.
 {prf:ref}`thm-rcl-cover-gluing`, {prf:ref}`thm-rcl-recursive`, and
 {prf:ref}`thm-rcl-complete-cech` are its three main theorems, there called Theorems A, B, and C,

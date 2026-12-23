@@ -6,7 +6,7 @@ can carry several natural group topologies, and extreme amenability depends on
 the choice. Concentration of measure gives extreme amenability for coarser
 operator topologies ([](#sec-gromov-milman)), such as the trace norm
 ({prf:ref}`thm-lupini-trace-class`); for the finest topology, the final
-topology, the answer is negative. This entry treats the dynamics of these groups
+topology, the answer is negative. This page treats the dynamics of these groups
 with the final topology: they act without fixed points on compact metrizable
 spaces, their universal minimal flows are not metrizable, and they admit no free
 action on a compact space, although their universal minimal flows are free on a

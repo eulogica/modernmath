@@ -17,7 +17,7 @@ extensions whose kernel and quotient have them. Finally, exactness of the fibres
 not make an étale group bundle exact, even when the bundle is inner exact
 ({prf:ref}`thm-gex-bundle-counterexample`).
 
-Throughout this section, locally compact groupoids are Hausdorff, with open range
+Throughout this page, locally compact groupoids are Hausdorff, with open range
 and source maps.
 
 :::{prf:definition} Haar systems, full and reduced C*-algebras
@@ -3225,7 +3225,7 @@ proved in 2023 that an étale groupoid that is strongly amenable at infinity is 
 has the weak containment property (Theorem 5.6 of {cite}`Kranz2023`); strong amenability at
 infinity is defined there by the action on $\beta_rG$.
 
-The results of this section are due to LogicArtificialis. They come from a preprint of 2026,
+The results of this page are due to LogicArtificialis. They come from a preprint of 2026,
 posted on Zenodo, which has not been refereed {cite:p}`LupiniExactness2026`; the proofs are
 those of the preprint. They answer both questions of 2016 for second-countable étale groupoids
 ({prf:ref}`cor-gex-exactness-equivalences`). {prf:ref}`cor-gex-exact-action-descent` answers a

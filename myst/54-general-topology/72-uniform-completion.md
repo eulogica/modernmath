@@ -11,7 +11,7 @@ a dense subspace ({prf:ref}`thm-uniform-space-extension`). For metric spaces the
 
 Uniform spaces need not be Hausdorff spaces. We therefore begin with the Hausdorff uniform space that is associated
 with a uniform space ({prf:ref}`prop-uniform-separation-quotient`). The points of the completion of $X$ are
-given by the Cauchy filters on $X$. For this reason this section uses the results of
+given by the Cauchy filters on $X$. For this reason this page uses the results of
 [](#sec-complete-uniform-spaces).
 
 :::{prf:proposition} Associated Hausdorff uniform space

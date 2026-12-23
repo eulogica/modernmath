@@ -1,8 +1,8 @@
 (sec-reducibility-map)=
 # A map of Borel reducibility
 
-The entry on benchmark equivalence relations ([](#sec-benchmarks)) places a dozen relations in
-the order $\leq_B$. This entry draws a larger part of the same order. To the benchmarks it adds
+The page on benchmark equivalence relations ([](#sec-benchmarks)) places a dozen relations in
+the order $\leq_B$. This page draws a larger part of the same order. To the benchmarks it adds
 the identity relations and $E_{\omega_1}$, the isomorphism relations of torsion-free abelian
 groups of rank two and three, Turing equivalence, conjugacy of minimal subshifts, virtual
 isomorphism and quasi-isometry of finitely generated groups, the countable powers
@@ -10,15 +10,15 @@ $E_0^{\mathbb{N}}$ and $E_\infty^{\mathbb{N}}$, the Friedman–Stanley jumps, me
 conjugacy of Cantor minimal systems, and isometry of zero-dimensional Polish metric spaces. Each
 arrow of the map is a statement of {prf:ref}`thm-map-reductions`, or, for three of the arrows,
 of {prf:ref}`thm-map-preprints` and {prf:ref}`thm-map-vi-qi`. Almost all of them follow by
-combining results of earlier entries; the new input is the upper bound for the relations on the
+combining results of earlier pages; the new input is the upper bound for the relations on the
 space of marked groups and the reductions of $E_\infty$, $E_1$, and virtual isomorphism to
-quasi-isometry, which are proved in the entry on the classification of finitely generated groups
+quasi-isometry, which are proved on the page about the classification of finitely generated groups
 ([](#sec-fg-groups-classification)).
 
 :::{prf:definition} Relations of the map
 :label: def-map-relations
 
-Besides the relations named in earlier entries, the map uses the following ones.
+Besides the relations named on earlier pages, the map uses the following ones.
 
 1. $E_{\Sigma^1_1}$ is an analytic equivalence relation to which every
    analytic equivalence relation is Borel reducible
@@ -58,7 +58,7 @@ Besides the relations named in earlier entries, the map uses the following ones.
 :alt: A map of Borel reducibility: 32 equivalence relations, from id(1) at the bottom to the complete analytic equivalence relation at the top, with an arrow from a relation to each relation above it to which it is Borel reducible, solid when the reduction is strict, dashed when strictness is not asserted, and orange when it rests on a preprint
 :width: 100%
 
-The relations of {prf:ref}`def-map-relations` and of earlier entries, with an arrow from a relation to a relation above it whenever {prf:ref}`thm-map-reductions`, {prf:ref}`thm-map-preprints`, or {prf:ref}`thm-map-vi-qi` gives a Borel reduction from the first to the second; reductions obtained by composing arrows of {prf:ref}`thm-map-reductions` are not drawn. An arrow is solid when the theorem states that the reduction is strict, and dashed when it does not. The three orange arrows are the following: those from $E_\infty$ and $E_1$ come from {prf:ref}`thm-map-preprints`, and the one from ${\approx}$ from {prf:ref}`thm-map-vi-qi`, by which ${\sim_{\mathrm{QI}}}$ is also Borel bireducible with $E_{\ell^\infty}$. The relations in blue boxes are Borel and those in grey boxes are not; the theorem says nothing about the Borelness of ${\cong_{\mathrm{CMS}}}$. The relations ${\cong^2_2}$ and ${\cong^3_2}$, and the relations $E_{\omega_1}$ and $\mathrm{id}(2^{\mathbb{N}})$, are incomparable.
+The relations of {prf:ref}`def-map-relations` and of earlier pages, with an arrow from a relation to a relation above it whenever {prf:ref}`thm-map-reductions`, {prf:ref}`thm-map-preprints`, or {prf:ref}`thm-map-vi-qi` gives a Borel reduction from the first to the second; reductions obtained by composing arrows of {prf:ref}`thm-map-reductions` are not drawn. An arrow is solid when the theorem states that the reduction is strict, and dashed when it does not. The three orange arrows are the following: those from $E_\infty$ and $E_1$ come from {prf:ref}`thm-map-preprints`, and the one from ${\approx}$ from {prf:ref}`thm-map-vi-qi`, by which ${\sim_{\mathrm{QI}}}$ is also Borel bireducible with $E_{\ell^\infty}$. The relations in blue boxes are Borel and those in grey boxes are not; the theorem says nothing about the Borelness of ${\cong_{\mathrm{CMS}}}$. The relations ${\cong^2_2}$ and ${\cong^3_2}$, and the relations $E_{\omega_1}$ and $\mathrm{id}(2^{\mathbb{N}})$, are incomparable.
 :::
 
 :::{prf:theorem}
@@ -338,7 +338,7 @@ showed that isomorphism of countable linear orders is as complicated as isomorph
 of countable structures {cite:p}`FriedmanStanley1989`. Harrington, Kechris, and Louveau placed
 $E_0$ directly above equality of real numbers among the Borel equivalence relations in 1990
 {cite:p}`HKL1990`. Most arrows of the map come from the papers that followed, and are credited
-in the entries to which the proof of {prf:ref}`thm-map-reductions` refers. The arrow to
+on the pages to which the proof of {prf:ref}`thm-map-reductions` refers. The arrow to
 conjugacy of Cantor minimal systems is due to Kaya (Theorems 1 and 2 of
 {cite}`Kaya2017Pointed`), and the strictness of the arrow to isometry of zero-dimensional Polish
 metric spaces to Clemens (Section 3 of {cite}`ClemensGaoKechris2001`).

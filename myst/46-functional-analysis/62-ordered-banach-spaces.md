@@ -4,7 +4,7 @@
 A closed cone in a Banach space orders it, and the order and the norm may agree
 to a greater or lesser extent. The cone is normal when a positive element below a
 small one is small; Dini's theorem then holds, that is, increasing sequences that
-converge weakly converge in norm. This entry treats normal cones and their
+converge weakly converge in norm. This page treats normal cones and their
 duality, the ordered spaces in which Dini's theorem holds for sequences, and the spaces
 in which every element is the difference of two positive ones that depend on it in a
 Lipschitz way.

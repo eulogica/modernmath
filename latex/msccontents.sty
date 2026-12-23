@@ -1,14 +1,17 @@
 % The table of contents of the PDF, in the four levels of the menu of the sites: the areas of
-% MSC2020 (\part), their sub-areas, the subjects that hold entries, and the entries
-% (\section), each with its number and its page. latex/tools/menu.py writes the lines to
+% MSC2020 (\part), their sub-areas, the subjects that hold pages, and the pages of
+% ModernMath (\section), each with its label (18A05.1) and its page number. latex/tools/menu.py writes the lines to
 % _msccontents.tex (build.sh runs it before pdflatex). They follow the menu and not the order
-% of the pages: within a sub-area the entries come in the document in an order where each
+% of the document: within a sub-area the pages come in an order where each
 % relies on those before it (AGENTS.md), and under their subjects in the contents.
 % Without that file, \tableofcontents is LaTeX's own. The bookmarks follow the pages.
 % Used only by pdfLaTeX, after hyperref: plasTeX does not read it, and postprocess.py writes
 % the menu of the LaTeX site.
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{msccontents}[2026/12/22 Contents of ModernMath by the tree of MSC2020]
+\ProvidesPackage{msccontents}[2026/12/23 Contents of ModernMath by the tree of MSC2020]
+% The heading of a page of ModernMath opens with its label: "Page 18A05.1".
+\renewcommand\@seccntformat[1]{\@ifundefined{msc@cnt@#1}{}{\csname msc@cnt@#1\endcsname}\csname the#1\endcsname\quad}
+\newcommand\msc@cnt@section{Page }
 \let\msc@tableofcontents\tableofcontents
 \renewcommand\tableofcontents{%
   \IfFileExists{_msccontents.tex}%
@@ -36,5 +39,5 @@
 \newcommand\mscsubarea[2]{\addpenalty\@secpenalty\addvspace{.5em}%
   \msc@line{1.5em}{3.6em}{\bfseries}{#1}{#2}{}\nobreak}
 \newcommand\mscsubject[2]{\msc@line{3em}{3.6em}{\itshape}{#1}{#2}{}\nobreak}
-\newcommand\mscentry[1]{\msc@line{4.5em}{2.6em}{}{\ref*{#1}}{\hyperref[#1]{\nameref*{#1}}}{#1}}
+\newcommand\mscentry[1]{\msc@line{4.5em}{4.8em}{}{\ref*{#1}}{\hyperref[#1]{\nameref*{#1}}}{#1}}
 \endinput

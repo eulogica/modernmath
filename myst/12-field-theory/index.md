@@ -6,13 +6,13 @@ description: "Field theory and polynomials, with definitions, theorems, and proo
 # Field theory and polynomials
 
 This area of [ModernMath](#sec-modernmath) is the area 12-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat fields with an order or a
+Mathematics Subject Classification. Its pages treat fields with an order or a
 topology: real closed fields, in the sub-area 12Dxx Real and complex fields,
 and ordered fields and topological fields, in the sub-area 12Jxx Topological
 fields. Permanent tags assigned in this area begin with B; items that already
 had a tag keep it.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/12-XX/) shows the area
 with its sub-areas and subjects. *12Dxx Real and complex fields* treats

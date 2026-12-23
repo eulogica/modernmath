@@ -11,7 +11,7 @@ Hahn's theorem.
 :::{prf:definition} Convex subgroup
 :label: def-convex-subgroup
 
-Let $<$ be an order of a group $G$, a bi-order in this section and a left
+Let $<$ be an order of a group $G$, a bi-order on this page and a left
 order in [](#sec-dynamical-realisation). A subset $C\subseteq G$ is
 *convex* if $g<f<h$ with $g,h\in C$ implies $f\in C$. If $C\subseteq D$
 are convex subgroups, $(C,D)$ is a *convex jump* if no convex subgroup

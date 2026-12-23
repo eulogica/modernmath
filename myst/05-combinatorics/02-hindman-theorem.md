@@ -10,7 +10,7 @@ is even. The theorem holds in every semigroup, with products in the place of sum
 here uses ultrafilters that are idempotent for the product of
 {prf:ref}`def-ultrafilter-product`.
 
-This entry contains the following statements.
+This page contains the following statements.
 
 * {prf:ref}`def-finite-products`: the set of the finite products of a sequence.
 * {prf:ref}`prop-finite-products`: basic properties of sets of finite products.

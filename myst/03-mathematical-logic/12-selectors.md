@@ -3,7 +3,7 @@
 
 A smooth equivalence relation is one whose classes can be told apart by countably many Borel
 sets. A stronger property is to have a Borel selector, which picks a point in each class in a
-Borel way. This entry compares the two and collects the characterisations of smoothness, and of
+Borel way. This page compares the two and collects the characterisations of smoothness, and of
 the relations above $E_0$, that the Glimm–Effros dichotomy yields.
 
 :::{prf:definition} Transversals and selectors

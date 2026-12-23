@@ -14,7 +14,7 @@ and {prf:ref}`prop-topology-from-neighbourhoods`), so that a topology can be giv
 its open sets, by its closed sets ({prf:ref}`prop-open-closed-sets`), or by
 its neighbourhoods.
 
-This entry contains the properties of open, closed, and clopen sets
+This page contains the properties of open, closed, and clopen sets
 ({prf:ref}`prop-open-closed-sets`), the description of open sets and of
 the neighbourhoods of a set by the neighbourhoods of points
 ({prf:ref}`prop-neighbourhoods`), the properties of the neighbourhood
@@ -371,7 +371,7 @@ neighbourhoods (Chapter I, §7, no. 5 of {cite}`Bourbaki1989`).
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib. In the folder
+The statements on this page are formalised in Mathlib. In the folder
 `Mathlib/Topology` they are in the files `Defs/Basic.lean`,
 `Defs/Filter.lean`, `Basic.lean`, `Closure.lean`,
 `Neighborhoods.lean`, and `ClusterPt.lean` (by Johannes Hölzl, Mario

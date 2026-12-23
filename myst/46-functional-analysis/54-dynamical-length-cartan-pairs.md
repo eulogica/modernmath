@@ -4,7 +4,7 @@
 The dynamical length of a Cartan pair $(A,D)$ ([](#sec-cartan-pairs)) collects five phantom
 lengths ({prf:ref}`def-la-phantom-length`) of its two kinds of symmetry: two from the continuous
 cocycles of its Weyl groupoid, modulo the coboundaries, and three from the derivations and
-automorphisms of the algebra, modulo the inner ones. This section determines all the relations
+automorphisms of the algebra, modulo the inner ones. This page determines all the relations
 among the five coordinates of $\ell(A,D)=(\rho,\tau,d,p,q)$. Above the first level of the scale
 $\omega_1^{\mathrm{Ph}}$ all five agree; at or below it exactly six quintuples occur; and only
 one coordinate, the setwise relative automorphism length, can depend on the twist, and only on
@@ -6816,7 +6816,7 @@ for their simplicity (Theorem 6.3 and Corollary 6.9 of {cite}`Armstrong2022`). T
 the bounded cohomology of minimal groupoids is Renault's version (Theorem 1.2 of
 {cite}`Renault2012`) of a theorem of Gottschalk and Hedlund {cite:p}`GottschalkHedlund1955`.
 
-The dynamical length and the results of this section are due to LogicArtificialis. They come
+The dynamical length and the results of this page are due to LogicArtificialis. They come
 from a preprint of 2026, posted on Zenodo, which has not been refereed
 {cite:p}`LupiniCartanLength2026`; its Corollary 6.5 is the case of effective étale groupoids of
 {prf:ref}`cor-gcl-six-bounded-integral-torsion-criterion` (Corollary 6.5 of

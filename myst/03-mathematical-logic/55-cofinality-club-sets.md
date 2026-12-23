@@ -4,7 +4,7 @@
 The cofinality of an ordinal is the least number of steps in which it can be reached
 from below. A cardinal that cannot be reached in fewer steps than its own size is
 called regular, and the subsets of a regular uncountable cardinal have a notion of
-size of their own, in which the large sets are the closed unbounded ones. This entry
+size of their own, in which the large sets are the closed unbounded ones. This page
 defines the cofinality of an ordered set and of an ordinal
 ({prf:ref}`def-cofinality`) and gives its properties
 ({prf:ref}`prop-cofinality-orders` and {prf:ref}`prop-cofinality-ordinals`); it
@@ -733,7 +733,7 @@ of uncountable cofinality (p. 99 of {cite}`Jech2003`).
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in files of the directory
+The statements on this page are formalised in Mathlib, in files of the directory
 `Mathlib/SetTheory/Cardinal`. These are `Cofinality/Basic.lean` and `Cofinality/Ordinal.lean`
 (by Mario Carneiro, Floris van Doorn, and Violeta Hernández Palacios), `Cofinality/Enum.lean`,
 `Cofinality/Club.lean`, and `EventuallyConst.lean` (by Violeta Hernández Palacios),

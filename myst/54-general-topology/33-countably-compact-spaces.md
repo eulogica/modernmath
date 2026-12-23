@@ -192,7 +192,7 @@ two by {prf:ref}`thm-sequentially-countably-compact`.
 
 % history
 
-The notions of this section are older than compactness in the present sense. In 1906 Fréchet
+The notions of this page are older than compactness in the present sense. In 1906 Fréchet
 called a set compact if each of its infinite subsets has a limit point, for a general class of
 sets with convergent sequences {cite:p}`Frechet1906`, and Engelking takes this as the
 introduction of countably compact spaces. In 1914 Hausdorff proved that accumulation points of

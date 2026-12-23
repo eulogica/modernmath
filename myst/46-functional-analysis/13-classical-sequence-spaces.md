@@ -13,7 +13,7 @@ $p$th powers have a finite sum, and in $\ell^\infty$ the terms are bounded
 
 The spaces $c_0$ and $\ell^p$, $1\leq p<\infty$, are the simplest infinite-dimensional Banach
 spaces, and the techniques of [](#sec-schauder-bases) determine their subspaces and complemented
-subspaces quite precisely. This section collects these results, together with the special
+subspaces quite precisely. This page collects these results, together with the special
 properties of $\ell^1$ and $\ell^\infty$ and the theorems on the complementation of $c_0$ in
 $\ell^\infty$ and in separable spaces.
 

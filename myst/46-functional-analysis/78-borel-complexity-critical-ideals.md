@@ -27,7 +27,7 @@ restrictions of critical ideals to positive sets ({prf:ref}`prop-hereditary-gap`
 ideals that are Polish subgroups, and the coefficient subgroups of bases
 ({prf:ref}`prop-coefficient-spectrum`).
 
-In this entry $\mathbb{N}=\{1,2,\dots\}$, and the conventions and notation of
+On this page $\mathbb{N}=\{1,2,\dots\}$, and the conventions and notation of
 [](#sec-ideal-schauder-bases) are used: $[1,N]=\{1,\dots,N\}$; Banach spaces are real or
 complex, with scalar field $\mathbb{F}$; operators are bounded linear maps; for a biorthogonal system
 $\widehat{a}=(a_n,a_n^*)$ in a Banach space $X$, $S_n$, $R_n$, and $D(x,\varepsilon)$ are its partial
@@ -52,7 +52,7 @@ of each space to those of the other, and lower semicontinuous submeasures to low
 submeasures. Through the bijection $n\mapsto n-1$, and through bijections onto other countably
 infinite sets, those results are applied here without further comment.
 
-This entry contains:
+This page contains:
 
 - [](#sec-bcc-finite-windows): the finite-window description of the width levels of a
   finite-dimensional decomposition, and the $\boldsymbol{\Sigma}^0_2$ criterion by the compact
@@ -1317,7 +1317,7 @@ Corollary 7.2 of {cite}`KwelaSwaczyna2025`, which is used in
 filter bases of real spaces: the smallest compatible filter is described in Lemma 3.1 of
 {cite}`AvilesRosendalTaylorTradacete2026`.
 
-The results on Borel complexity in this section are due to Lupini and come from a preprint of
+The results on Borel complexity on this page are due to Lupini and come from a preprint of
 2026, posted on Zenodo, which has not been refereed {cite:p}`LupiniCriticalIdeals2026`. The
 preprint proves the dichotomies and the trichotomy for critical ideals, with remarks on what the
 arguments use Remarks 5.19 and 5.21 of {cite}`LupiniCriticalIdeals2026`; the form for nested

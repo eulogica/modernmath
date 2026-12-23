@@ -5,7 +5,7 @@ The range of a continuous linear map between separable Fréchet spaces is a Poli
 the target, and its natural complete topology can differ substantially from the topology
 inherited from the target. The complexity of such ranges is unbounded, but not every Borel class
 occurs: the class of the range of an injective map is tied to the class of its inverse, and
-there are further restrictions in the additive and difference classes. This section records
+there are further restrictions in the additive and difference classes. This page records
 these restrictions and classifies the ranges, in the notation of
 {prf:ref}`def-cc-fractional-classes`. It describes the canonical models of injective maps, the
 definable linear maps between quotients by Banach subspaces, and the first half-step of their

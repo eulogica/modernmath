@@ -6,7 +6,7 @@ standard probability space, are extremely amenable when the measure has no atoms
 ({prf:ref}`thm-giordano-pestov`). In the presence of atoms, the atomless part contributes an
 extremely amenable factor, which can be divided out ({prf:ref}`prop-ea-normal`), and the atoms
 contribute compact coordinates and permutations, which make the universal minimal flow explicit.
-This entry computes it for groups of measurable maps and sections ([](#sec-pw-measure)), for
+This page computes it for groups of measurable maps and sections ([](#sec-pw-measure)), for
 groups of smooth maps with mixed sampling topologies ([](#sec-mixed-sampling-umf)), for the
 automorphism groups of a standard probability space and the isometry groups of its $L^p$-spaces
 ([](#sec-measure-aut-umf)), and for full groups of measured equivalence relations

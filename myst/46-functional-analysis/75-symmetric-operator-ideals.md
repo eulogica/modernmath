@@ -4,7 +4,7 @@
 A Banach space $E$ of sequences in which the unit vectors form a $1$-symmetric basis determines
 an ideal $S_E(H)$ of compact operators on a Hilbert space $H$: the operators whose sequence of
 singular values lies in $E$, with the norm of that sequence as norm. The Schatten classes are the
-ideals obtained from the spaces $\ell^p$. This entry sets up these ideals and shows that the
+ideals obtained from the spaces $\ell^p$. This page sets up these ideals and shows that the
 unit ball of $S_E(H)$ maps into a Hilbert space by a Lipschitz map whose inverse is Hölder
 continuous with exponent $2/p$, with constants independent of $H$, when $E$ has modulus of
 smoothness of power type $2$ and modulus of convexity of power type $p$
@@ -19,7 +19,7 @@ A positive block matrix reduces general operators to positive ones
 $S_E(H)$ with a constant that depends only on the convexity data of $E$
 ({prf:ref}`prop-ideal-absolute-value`).
 
-This entry contains:
+This page contains:
 
 - [](#sec-singular-values): symmetric sequence spaces, singular values, symmetric
   operator ideals and their norms, the moduli of convexity and smoothness, and convexity,
@@ -35,8 +35,8 @@ This entry contains:
   the absolute value with a controlled constant, and a positive dilation;
 - [](#sec-ideal-embeddings): the embedding of the unit ball into Hilbert space.
 
-Scalars are real or complex, and Hilbert spaces may be real: unlike the entries on C*-algebras,
-which take complex scalars, this entry allows real Hilbert spaces and reduces them to complex ones
+Scalars are real or complex, and Hilbert spaces may be real: unlike the pages on C*-algebras,
+which take complex scalars, this page allows real Hilbert spaces and reduces them to complex ones
 by complexification ({prf:ref}`def-singular-values`). We write $\mathcal{K}(H)$ for the
 space of compact operators on a Hilbert space $H$, $c_{00}$ for the space of finitely supported
 sequences, $e_1,e_2,\dots$ for the unit vectors, and $P_nx=(x_1,\dots,x_n,0,0,\dots)$. A finite sequence $(x_1,\dots,x_n)$ is identified
@@ -1090,7 +1090,7 @@ Lower estimates in Banach lattices go back to Shimogaki {cite:p}`Shimogaki1965` 
 and Johnson {cite:p}`FigielJohnson1974`. That a lower $p$-estimate implies $q$-concavity for
 $q>p$ is due to Maurey {cite:p}`Maurey1974` and to Maurey and Pisier {cite:p}`MaureyPisier1976`.
 These credits are from the book of Lindenstrauss and Tzafriri
-{cite:p}`LindenstraussTzafriri1979`, which the entry follows for lattices and for the moduli.
+{cite:p}`LindenstraussTzafriri1979`, which the page follows for lattices and for the moduli.
 The first two steps in the proof of {prf:ref}`lem-symmetric-renorming` have a counterpart there
 for $p>2$ (Lemma 1.f.11 of {cite}`LindenstraussTzafriri1979`), and the third is a renorming
 found in a survey of García-Sánchez (Theorems 6.1 and 6.4 of {cite}`GarciaSanchez2026`).

@@ -6,7 +6,7 @@ description: "Category theory and homological algebra, including functors, the Y
 # Category theory; homological algebra
 
 This area of [ModernMath](#sec-modernmath) is the area 18-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat the fundamentals of
+Mathematics Subject Classification. Its pages treat the fundamentals of
 category theory: categories, functors, and natural transformations, the Yoneda
 lemma, limits and colimits, adjunctions and monads, additive, abelian, exact,
 and quasi-abelian categories, and their non-additive analogues, with their
@@ -17,7 +17,7 @@ categories of topological groups of the area
 [Topological groups, Lie groups](#sec-about-topological-groups). Permanent
 tags assigned in this area begin with D; items that already had a tag keep it.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
 the [front page](#sec-modernmath) shows these groups, and the
 [tree of ModernMath](https://modernmath.com/msc/18-XX/) shows the area with its sub-areas and
 subjects. *18Axx General theory of categories and functors* gives the definitions of
@@ -53,7 +53,7 @@ topological groups in [](#sec-left-heart-polish) and [](#sec-exact-completion-po
 [](#sec-categories-abelian-groups), in the area
 [Topological groups, Lie groups](#sec-about-topological-groups), which shows that the Hausdorff,
 the locally compact, and the Polish abelian groups form quasi-abelian categories that are not
-abelian. These entries use the Polish subgroups of the area
+abelian. These pages use the Polish subgroups of the area
 [Mathematical logic and foundations](#sec-about-mathematical-logic) ([](#sec-polish-subgroups)).
 
 **Conventions.** Categories need not be small. Size is treated informally: a category is
@@ -65,7 +65,7 @@ $\mathcal{C}\to\mathcal{D}$ is $\mathcal{D}^{\mathcal{C}}$; a presheaf on
 $\mathcal{C}$ is a functor $\mathcal{C}^{\mathrm{op}}\to\mathbf{Set}$. A
 functor is *left exact* if it preserves finite limits, except that for
 functors between quasi-abelian categories [](#sec-quasi-abelian-categories)
-and the entries on topological groups use
+and the pages on topological groups use
 “left exact” and “right exact” as in {prf:ref}`def-exact-functors`; for
 additive functors between abelian categories the two meanings agree. An
 *exact category* without qualification is an additive category with an exact structure ({prf:ref}`def-exact-structure`); the regular categories in which every
@@ -108,7 +108,7 @@ The left heart of the abelian Polish groups was described by Lupini {cite:p}`Lup
 and the exact completion of all Polish groups in a preprint of Lupini
 {cite:p}`LupiniExactCompletion2026` that has not been refereed.
 
-The entries on general category theory follow mainly the book of Riehl {cite:p}`Riehl2016`, and
+The pages on general category theory follow mainly the book of Riehl {cite:p}`Riehl2016`, and
 those on categorical algebra and sheaves often the books of Borceux ({cite}`Borceux1994Vol2`;
 {cite}`Borceux1994Vol3`). The informal treatment of size is that of Riehl (Remark 1.1.5 of
 {cite}`Riehl2016`); the seminar SGA 4 uses universes (Exposé I of

@@ -6,7 +6,7 @@ which holds one letter: it looks at one cell at a time, and in each step it chan
 letter or moves to a neighbouring cell. Programs with a finite memory, and programs that
 work on several stacks, are more convenient to write and can be simulated by Turing
 machines; with them one proves that the functions computed by Turing machines are
-exactly the partial recursive functions. The entry begins with systems that run step by
+exactly the partial recursive functions. The page begins with systems that run step by
 step and with simulations between them ({prf:ref}`def-transition-system`
 and {prf:ref}`def-simulation-transition-systems`, {prf:ref}`prop-transition-evaluation`,
 and {prf:ref}`thm-simulation-transition-systems`). It defines Turing machines
@@ -991,7 +991,7 @@ Shannon showed in 1956 that two letters suffice, as in {prf:ref}`prop-two-letter
 that two states suffice as well if the alphabet may be large ({cite}`Shannon1956`; Section I.4,
 p. 51 of {cite}`Odifreddi1989`). In the following years machines were described that are easier
 to program. Wang replaced the table by a list of instructions with jumps in 1957
-{cite:p}`Wang1957`; the program machines and the stack machines of this section develop this
+{cite:p}`Wang1957`; the program machines and the stack machines of this page develop this
 idea. Shepherdson and Sturgis studied machines whose memory consists of registers for natural
 numbers {cite:p}`ShepherdsonSturgis1963`.
 
@@ -1019,7 +1019,7 @@ contained for these machines in the proof of Theorem 2.8 of {cite}`AroraBarak200
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in two files of the directory
+The statements on this page are formalised in Mathlib, in two files of the directory
 `Mathlib/Computability`, `StateTransition` (by Mario Carneiro, Pim Spelier,
 and Daan van Gent) and `Encoding` (by Pim Spelier and Daan van Gent), and in the
 files of its subdirectory `TuringMachine`: `Tape`, `Config`,

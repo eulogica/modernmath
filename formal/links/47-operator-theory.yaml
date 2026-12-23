@@ -388,7 +388,7 @@ lem:operator-norm-inner:
     note: >-
       For inner product spaces E and F over RCLike 𝕜, neither complete.
       Mathlib's hypothesis is re ⟪T x, y⟫ ≤ C for unit
-      vectors x and y; Mathlib's ⟪T x, y⟫ is the ⟨y, Tx⟩ of the entry, the complex
+      vectors x and y; Mathlib's ⟪T x, y⟫ is the ⟨y, Tx⟩ of the page, the complex
       conjugate of ⟨Tx, y⟩, which has the same real part.
     checked: 2026-12-17
 
@@ -400,9 +400,9 @@ lem:hilbert-adjoint-existence:
       constructed as a conjugate-linear isometric equivalence of E →L[𝕜] F onto
       F →L[𝕜] E, which gives existence, linearity, and the bound. adjoint_inner_right
       is ⟪x, A† y⟫ = ⟪A x, y⟫ in Mathlib's notation, that is,
-      ⟨A†y, x⟩ = ⟨y, Ax⟩, the complex conjugate of the identity of the entry, and
+      ⟨A†y, x⟩ = ⟨y, Ax⟩, the complex conjugate of the identity of the page, and
       eq_adjoint_iff is the characterisation (with the operators in the other
-      order: A = B† if and only if ⟪A x, y⟫ = ⟪x, B y⟫, which is the entry's
+      order: A = B† if and only if ⟪A x, y⟫ = ⟪x, B y⟫, which is the page's
       statement for T = B and S = A). The uniqueness among all maps of K into H
       is ext_inner_right: a vector z is determined by the inner products ⟪z, x⟫.
     checked: 2026-12-17
@@ -413,7 +413,7 @@ def:hilbert-adjoint:
     note: >-
       For complete inner product spaces E and F over RCLike 𝕜; Mathlib writes A†
       (notation in the scope InnerProduct). On E →L[𝕜] E the adjoint is the star
-      operation (star_eq_adjoint). The identity ⟨Tx, y⟩ = ⟨x, T*y⟩ of the entry is
+      operation (star_eq_adjoint). The identity ⟨Tx, y⟩ = ⟨x, T*y⟩ of the page is
       adjoint_inner_right with the two sides conjugated, since Mathlib's inner
       product is linear in the second variable.
     checked: 2026-12-17
@@ -437,7 +437,7 @@ prop:banach-hilbert-adjoint:
     match: same
     note: >-
       For complete inner product spaces over RCLike 𝕜. innerSL 𝕜 y is the functional x ↦ ⟪y, x⟫,
-      which is the R_K y = ⟨·, y⟩ of the entry, and innerSL_apply_comp says innerSL 𝕜 y ∘L T =
+      which is the R_K y = ⟨·, y⟩ of the page, and innerSL_apply_comp says innerSL 𝕜 y ∘L T =
       innerSL 𝕜 (T† y), that is, T'(R_K y) = R_H(T* y) with T'g = g ∘ T.
       InnerProductSpace.toDual is the conjugate-linear isometric equivalence of a Hilbert space
       with its dual (Riesz–Fréchet), which gives T* = R_H⁻¹ T' R_K. The Banach space adjoint T'
@@ -472,7 +472,7 @@ def:rank-one-operator:
   - decl: InnerProductSpace.rankOne
     match: definition
     note: >-
-      rankOne 𝕜 x y z = ⟪y, z⟫ • x, which is ⟨z, y⟩x in the convention of the entry
+      rankOne 𝕜 x y z = ⟪y, z⟫ • x, which is ⟨z, y⟩x in the convention of the page
       (rankOne_apply). Mathlib defines it for x in a seminormed space E and y in an
       inner product space F over RCLike 𝕜, as a map E →L[𝕜] F →L⋆[𝕜] F →L[𝕜] E,
       conjugate linear in y; neither space need be complete.
@@ -484,7 +484,7 @@ prop:rank-one-operators:
     note: >-
       Items (1) to (5) in order. rankOne_comp_rankOne reads
       rankOne x y ∘L rankOne z w = ⟪y, z⟫ • rankOne x w, and Mathlib's ⟪y, z⟫ is
-      the ⟨z, y⟩ of the entry. In (5), inner_left_rankOne_apply with y = x and
+      the ⟨z, y⟩ of the page. In (5), inner_left_rankOne_apply with y = x and
       w = z gives ⟪θ z, z⟫ = ⟪z, x⟫ * ⟪x, z⟫ = |⟨z, x⟩|². Several of these hold
       without completeness; adjoint_rankOne and rankOne_comp need complete spaces.
     checked: 2026-12-17
@@ -543,8 +543,8 @@ prop:quadratic-form:
     match: same
     note: >-
       Item (1) is inner_map_polarization', for a complex seminormed inner product
-      space: it expresses Mathlib's ⟪T x, y⟫, the complex conjugate of the entry's
-      ⟨Tx, y⟩, and its conjugate is the formula of the entry.
+      space: it expresses Mathlib's ⟪T x, y⟫, the complex conjugate of the page's
+      ⟨Tx, y⟩, and its conjugate is the formula of the page.
       IsSymmetric.inner_map_polarization is the formula for symmetric T over
       RCLike 𝕜, written with RCLike.I, which is 0 over ℝ, giving item (2). Item (3):
       inner_map_self_eq_zero and ext_inner_map (complex, normed) and
@@ -600,7 +600,7 @@ prop:unitary-conjugation:
       LinearIsometryEquiv.adjoint_eq_symm; conjStarAlgEquiv_ext_iff says that two
       of them agree if and only if f = α • g for some α in unitary 𝕜, that is, with
       |α| = 1. Mathlib's proof uses that the centre of the algebra of operators is
-      the scalars; the entry proves this with rank-one operators.
+      the scalars; the page proves this with rank-one operators.
     checked: 2026-12-17
 
 def:positive-operator:
@@ -610,7 +610,7 @@ def:positive-operator:
       LinearMap.IsPositive T is IsSymmetric T and 0 ≤ re ⟪T x, x⟫ for every x, over
       RCLike 𝕜 and without completeness; isPositive_iff restates it with
       0 ≤ ⟪T x, x⟫ in the order of 𝕜, under which a complex number is ≥ 0 when it
-      is real and nonnegative, as in the entry; for symmetric T, ⟪T x, x⟫ is real
+      is real and nonnegative, as on the page; for symmetric T, ⟪T x, x⟫ is real
       and equal to ⟨Tx, x⟩. ContinuousLinearMap.IsPositive is the same notion for
       continuous maps, and isPositive_iff' says, for complete spaces, that it means
       IsSelfAdjoint T and 0 ≤ ⟪T x, x⟫. The order f ≤ g if and only if g - f is
@@ -719,7 +719,7 @@ prop:rayleigh-norm:
     note: >-
       Over RCLike 𝕜. rayleighQuotient T x is re ⟪T x, x⟫ / ‖x‖ ^ 2, equal to
       Re⟨Tx, x⟩/‖x‖², with the value 0 at x = 0 since division by 0 gives 0 in
-      Mathlib, as in the entry. Items (1) and (2) need no completeness. Item (3):
+      Mathlib, as on the page. Items (1) and (2) need no completeness. Item (3):
       abs_rayleighQuotient_le_of_norm_mem_resolventSet says that if ‖T‖ and -‖T‖
       both lie in the resolvent set, then |R_T| stays below ‖T‖ - ε, which with
       (2) gives the non-invertibility; spectralRadius_eq_eNorm, for complete E and
@@ -734,7 +734,7 @@ thm:rayleigh-quotient:
       Item (1), for a complete inner product space over RCLike 𝕜: the maximum
       (minimum) is that of reApplyInnerSelf T x = re ⟪T x, x⟫ on the sphere of
       radius ‖x₀‖, and the eigenvalue is the supremum (infimum) of the Rayleigh
-      quotient over x ≠ 0. Mathlib proves it with Lagrange multipliers; the entry
+      quotient over x ≠ 0. Mathlib proves it with Lagrange multipliers; the page
       gives an argument without derivatives. Item (2): for a nontrivial
       finite-dimensional inner product space.
     checked: 2026-12-17
@@ -777,7 +777,7 @@ thm:simultaneous-diagonalisation:
       product space: the joint eigenspaces ⨅ j, eigenspace (T j) (α j), for
       α : n → 𝕜, are an orthogonal family whose supremum is ⊤, and E is their
       internal direct sum. Mathlib's proof goes through generalised eigenspaces and
-      the semisimplicity of symmetric maps; the entry argues by induction on the
+      the semisimplicity of symmetric maps; the page argues by induction on the
       dimension.
     checked: 2026-12-17
 
@@ -788,7 +788,7 @@ def:finite-dimensional-singular-values:
       For a linear map T : E →ₗ[𝕜] F of finite-dimensional inner product spaces
       over RCLike 𝕜, singularValues T : ℕ →₀ ℝ is the sequence of the square roots
       of the eigenvalues of T† ∘ₗ T in decreasing order, followed by zeros. It is
-      indexed from 0: Mathlib's singularValues T k is the sₖ₊₁(T) of the entry.
+      indexed from 0: Mathlib's singularValues T k is the sₖ₊₁(T) of the page.
     checked: 2026-12-17
 
 prop:singular-values:

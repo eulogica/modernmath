@@ -10,28 +10,29 @@ modernmath.com/*area*/; the LaTeX version of the whole encyclopaedia is at
 <https://modernmath.com/latex/>, the interactive proof tree of all statements at
 <https://modernmath.com/proof-tree/>, the proof trees of the main results at
 <https://modernmath.com/proof-tree/main/>, and the dependency graph of each area, with
-the Obsidian vaults to download, at <https://modernmath.com/depgraph/>; each entry opens
+the Obsidian vaults to download, at <https://modernmath.com/depgraph/>; each page opens
 with a folded dropdown under its title, "MSC2020 codes and dependency graph", which gives
-its MSC2020 codes one to a line, the primary code first, then its own graph and links to
+its label (such as Page 18A05.1: its primary MSC2020 code and its number among the pages
+with that code), its MSC2020 codes one to a line, the primary code first, then its own graph and links to
 its place in the graph of its area and in the atlas, and the introduction of each area
-that holds entries opens with the same for the area (see [CONTRIBUTING.md](CONTRIBUTING.md)
+that holds pages opens with the same for the area (see [CONTRIBUTING.md](CONTRIBUTING.md)
 and [AGENTS.md](AGENTS.md)); the atlas, every statement on one map by how much of what
 it rests on remains to be formalised, is at <https://modernmath.com/atlas/>; the search of
-all of them, statements by title or text, entries, areas, and classes of MSC2020, is at
+all of them, statements by title or text, pages, areas, and classes of MSC2020, is at
 <https://modernmath.com/search/>, and in a box or the menu of every page). Every page
 links to its source file in
 this repository. To propose a change, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 A living, hypertextual encyclopaedia of modern mathematics. Editor:
-LogicArtificialis. Its entries are arranged in the tree of the Mathematics Subject
+LogicArtificialis. Its pages are arranged in the tree of the Mathematics Subject
 Classification, MSC2020 ([msc/README.md](msc/README.md)): each lies in the area of its
-primary MSC2020 code, and twelve areas hold entries so far, from mathematical logic and
-foundations to general topology. The seed entries were drafted with AI
+primary MSC2020 code, and twelve areas hold pages so far, from mathematical logic and
+foundations to general topology. The seed pages were drafted with AI
 assistance from the literature and still await expert review. ModernMath
 was formed on 28 November 2026 by merging five wikis into nine parts (MERGE-PLAN.md);
 on 2 December 2026 the areas of MSC2020 replaced the parts.
 
-The same entries currently exist in two formats, so that the two toolchains
+The same pages currently exist in two formats, so that the two toolchains
 can be compared before one is chosen:
 
 * `latex/`: LaTeX source, built into a website with
@@ -52,13 +53,13 @@ marks in the proof trees; see [formal/README.md](formal/README.md) and
 
 Both share the bibliography in `references/`, number every statement alike, and
 show on their front page the same map of ModernMath: the areas and what each rests on,
-the entries of each area by sub-area, with the entries each one rests on, and for each
+the pages of each area by sub-area, with the pages each one rests on, and for each
 sub-area a map of its results.
 
-## Entries
+## Pages
 
-One file per entry in `latex/entries/<area>/` and `myst/<area>/`, with the same file
-name in both; the list of entries is the table of contents of the website.
+One file per page in `latex/entries/<area>/` and `myst/<area>/`, with the same file
+name in both; the list of pages is the table of contents of the website.
 
 | Topic | Where to start |
 | --- | --- |
@@ -67,7 +68,7 @@ name in both; the list of entries is the table of contents of the website.
 | Functional analysis | [Normed and Banach spaces](https://modernmath.com/functional-analysis/normed-spaces/) and [classical sequence spaces](https://modernmath.com/functional-analysis/classical-sequence-spaces/) |
 | Categories and logic | [Categories](https://modernmath.com/category-theory/categories/), [standard Borel spaces](https://modernmath.com/mathematical-logic/standard-borel-spaces/), and [infinitary logic](https://modernmath.com/mathematical-logic/infinitary-logic/) |
 
-For a citation or a reading list, link directly to the entry or to the
+For a citation or a reading list, link directly to the page or to the
 statement's permanent tag. For example, the
 [characterisation of profinite groups (701W)](https://modernmath.com/latex/tag/701W.html)
 gives its hypotheses, source references, and links to the proof and its
@@ -103,11 +104,11 @@ build at the root and the LaTeX build under `/latex/`.
 ## Licence
 
 The text, the figures, and the data of ModernMath are under the Creative Commons
-Attribution 4.0 International licence, [CC BY 4.0](LICENSE): the entries in `latex/` and
+Attribution 4.0 International licence, [CC BY 4.0](LICENSE): the pages in `latex/` and
 `myst/`, the figures in `figures/`, the [PDF](https://modernmath.com/latex/modernmath.pdf),
 the Markdown copies, and the [data of the statements](https://modernmath.com/data/statements.json).
 Anyone may copy, share, and adapt them, for any purpose, with credit: name ModernMath and its
-editor, LogicArtificialis, link to the entry (or to the tag of the statement) and to the
+editor, LogicArtificialis, link to the page (or to the tag of the statement) and to the
 licence, and say whether you changed anything. For example:
 
 > "Dual spaces and adjoint operators", ModernMath, edited by LogicArtificialis,
@@ -134,5 +135,5 @@ Neither licence covers:
 Changes are proposed by pull request and reviewed by the editor; see
 [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow and for how to compare
 revisions. Read [AGENTS.md](AGENTS.md) first. It gives the rules for content
-(no unverified attributions; people and works only in the History of an entry), labels,
+(no unverified attributions; people and works only in the History of a page), labels,
 dependencies, permanent tags, and bibliography, for human and AI contributors alike.

@@ -2,7 +2,7 @@
 # Completely metrizable spaces
 
 A complete metric and an incomplete metric can have the same topology. The property that depends only on the topology is that there is some compatible complete metric. Such spaces are called completely metrizable, and Polish if they are also separable ({prf:ref}`def-polish-space`). Completely metrizable spaces are Baire spaces
-({prf:ref}`thm-baire-category`). This entry treats the corresponding property for pseudometrics ({prf:ref}`def-completely-pseudometrizable`), the operations under which complete metrizability is stable ({prf:ref}`prop-completely-metrizable-permanence`), and the constructions for open sets and for $G_\delta$ sets
+({prf:ref}`thm-baire-category`). This page treats the corresponding property for pseudometrics ({prf:ref}`def-completely-pseudometrizable`), the operations under which complete metrizability is stable ({prf:ref}`prop-completely-metrizable-permanence`), and the constructions for open sets and for $G_\delta$ sets
 ({prf:ref}`prop-complete-metric-open-set` and {prf:ref}`lem-gdelta-closed-embedding`) that are used for {prf:ref}`thm-gdelta-polish`.
 
 :::{prf:definition} Completely pseudometrizable space

@@ -22,7 +22,7 @@ needed, decide the P-property: the critical ideal is a P-ideal exactly when they
 widths are computed by finite-dimensional covering costs
 ({prf:ref}`prop-block-witness-criterion`).
 
-In this entry $\mathbb{N}=\{1,2,\dots\}$. Ideals on
+On this page $\mathbb{N}=\{1,2,\dots\}$. Ideals on
 $\mathbb{N}$, P-ideals, tall ideals, the relation $\subseteq^*$, and the topology of
 $\mathcal{P}(\mathbb{N})=2^{\mathbb{N}}$ are as in {prf:ref}`def-ideal-countable-set`, which
 applies to every countably infinite set, and $\mathrm{Fin}$ is the ideal of finite subsets of
@@ -30,7 +30,7 @@ $\mathbb{N}$ ({prf:ref}`def-fin-ideals`). We write $[1,N]=\{1,\dots,N\}$ and
 $[N,\infty)=\{n\in\mathbb{N}:n\geq N\}$. Banach spaces are real or complex, with scalar field
 $\mathbb{F}$, $X^*$ is the dual of $X$, and operators are bounded linear maps.
 
-This entry contains:
+This page contains:
 
 - [](#sec-isb-critical-ideals): ideal convergence, biorthogonal systems, error
   ideals and covering widths, ideal Schauder bases, critical and compatible ideals, and the

@@ -16,7 +16,7 @@ which each residue reduces to the previous one, and two families are added term 
 term ({prf:ref}`ex-p-adic-integers`). Every integer gives such a family: for $p=2$, the
 integer $-1$ is the family of the residues $1,3,7,15,\dots$ modulo $2,4,8,16,\dots$.
 
-This entry contains:
+This page contains:
 
 - {prf:ref}`def-profinite-group`: profinite groups and pro-$p$ groups;
 - {prf:ref}`thm-profinite-characterisation`: the characterisation by compactness and

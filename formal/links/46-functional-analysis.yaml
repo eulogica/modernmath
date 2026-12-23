@@ -385,7 +385,7 @@ def:hilbert-space:
       conjugate linear in the first variable, re ⟪x, x⟫ ≥ 0) and
       InnerProductSpace.Core adds definiteness. The class InnerProductSpace 𝕜 E
       is stated on a space that already carries a (semi)norm, with
-      ‖x‖^2 = re ⟪x, x⟫; an inner product space of the entry is InnerProductSpace 𝕜 E
+      ‖x‖^2 = re ⟪x, x⟫; an inner product space of the page is InnerProductSpace 𝕜 E
       over a NormedAddCommGroup E. HilbertSpace 𝕜 E names a NormedAddCommGroup E
       with InnerProductSpace 𝕜 E and CompleteSpace E. Mathlib's ⟪x, y⟫ is
       conjugate linear in x, so it is ⟨y, x⟩ here.
@@ -414,7 +414,7 @@ prop:polarization:
       inner_eq_sum_norm_sq_div_four, ⟪x, y⟫ = (‖x+y‖² − ‖x−y‖²
       + (‖x − I•y‖² − ‖x + I•y‖²)I)/4, where I = 0 over ℝ; since
       ‖y + ix‖ = ‖x − iy‖ and ‖y − ix‖ = ‖x + iy‖, this is the formula of the
-      entry for ⟨y, x⟩. Item (3) is LinearIsometry.inner_map_map, for linear
+      page for ⟨y, x⟩. Item (3) is LinearIsometry.inner_map_map, for linear
       maps that preserve the norm.
     checked: 2026-12-17
 
@@ -460,11 +460,11 @@ def:orthonormal-basis:
     match: definition
     note: >-
       Submodule.orthogonal K (written Kᗮ) is defined for a subspace K; for a set S,
-      S^⊥ of the entry is (span S)ᗮ. Submodule.IsOrtho U V is U ⟂ V. Orthonormal 𝕜 v
+      S^⊥ of the page is (span S)ᗮ. Submodule.IsOrtho U V is U ⟂ V. Orthonormal 𝕜 v
       says that the family v is orthonormal. HilbertBasis ι 𝕜 E is an isometric
       isomorphism of E onto ℓ²(ι, 𝕜), and HilbertBasis.mk builds one from an
       orthonormal family whose span is dense, which is an orthonormal basis in the
-      sense of the entry. Unconditional convergence is Mathlib's HasSum, convergence
+      sense of the page. Unconditional convergence is Mathlib's HasSum, convergence
       of the net of finite partial sums.
     checked: 2026-12-17
 
@@ -475,7 +475,7 @@ lem:unconditional-cauchy:
       summable_iff_vanishing_norm is the Cauchy criterion in a complete
       seminormed group, and Summable.of_norm says that a family with summable
       norms is summable. Mathlib's Summable is unconditional convergence in the
-      sense of the entry.
+      sense of the page.
     checked: 2026-12-17
 
 prop:orthogonality:
@@ -539,7 +539,7 @@ ex:hilbert-spaces:
       (Fin n) is complete by FiniteDimensional.completeSpace. Item (2):
       MeasureTheory.L2.innerProductSpace on Lp E 2 μ, for any measure, with ⟪f, g⟫ = ∫ ⟪f x, g
       x⟫ dμ (L2.inner_def), which for scalar functions is ∫ conj (f x) g x dμ, the ⟨g, f⟩ of the
-      entry; MeasureTheory.Lp.instCompleteSpace gives completeness. Item (3):
+      page; MeasureTheory.Lp.instCompleteSpace gives completeness. Item (3):
       Submodule.innerProductSpace and IsClosed.completeSpace_coe.
     checked: 2026-12-23
 
@@ -812,7 +812,7 @@ def:reproducing-kernel-hilbert-space:
       product topology, so the continuity of coeCLM amounts to the continuity of every evaluation;
       RKHS.eval H x, the composition of coeCLM with the projection at x, is the evaluation
       ev_x, continuous by RKHS.continuous_eval_const. The class does not ask H or V to be
-      complete; the kernel functions and the kernel, and so the statements of this entry that
+      complete; the kernel functions and the kernel, and so the statements of this page that
       involve them, assume CompleteSpace H and CompleteSpace V, which makes them Hilbert spaces
       as here.
     checked: 2026-12-17
@@ -835,7 +835,7 @@ prop:rkhs-reproducing:
     match: same
     note: >-
       Mathlib's inner product ⟪x, y⟫ is conjugate linear in x and linear in y, so it is the
-      ⟨y, x⟩ of this entry. kerFun_inner, ⟪kerFun H x v, f⟫ = ⟪v, f x⟫, is the first identity of
+      ⟨y, x⟩ of this page. kerFun_inner, ⟪kerFun H x v, f⟫ = ⟪v, f x⟫, is the first identity of
       item (1), and inner_kerFun is its complex conjugate; adjoint_kerFun is the second identity
       of item (1). kerFun_apply, kerFun H y v x = kernel H x y v, is item (2). kernel_inner,
       ⟪kernel H x y v, w⟫ = ⟪kerFun H y v, kerFun H x w⟫, is the complex conjugate of item (3).
@@ -988,7 +988,7 @@ def:rank-one-kernel:
     match: definition
     note: >-
       RKHS.outerKernel 𝕜 φ has the entry rankOne 𝕜 (φ x) (φ y) at (x, y), the operator v ↦ ⟪φ y,
-      v⟫ • φ x, which is v ↦ ⟨v, φ(y)⟩φ(x) in the convention of this entry. Mathlib calls K_φ
+      v⟫ • φ x, which is v ↦ ⟨v, φ(y)⟩φ(x) in the convention of this page. Mathlib calls K_φ
       the outer kernel of φ. Completeness of V is not needed. The norm of an entry is ‖φ x‖ * ‖φ
       y‖ by InnerProductSpace.norm_rankOne, and its rank is 1 for nonzero φ x and φ y by
       InnerProductSpace.rank_rankOne.

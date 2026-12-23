@@ -27,7 +27,7 @@ theorem computes an index of a function from its parameters ({prf:ref}`thm-smn` 
 use their own index ({prf:ref}`thm-recursion-theorem`). As an example, the
 Ackermann function is computable ({prf:ref}`prop-ackermann-computable`).
 
-In this entry $\mathbb{N}=\{0,1,2,\dots\}$, $\bar x$ stands for a tuple
+On this page $\mathbb{N}=\{0,1,2,\dots\}$, $\bar x$ stands for a tuple
 $(x_1,\dots,x_n)$ with $n\geq0$, and $\langle\cdot,\cdot\rangle$, $(z)_0$, $(z)_1$, and
 $\langle x_1,\dots,x_n\rangle$ are the pairing function, its components and the codes
 of tuples of {prf:ref}`def-pairing-function`. Encoded sets, their codings
@@ -815,7 +815,7 @@ obtained by search on total functions alone is Corollary II.1.3 of {cite}`Odifre
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/Computability/Partrec.lean`, `Mathlib/Computability/PartrecBasis.lean`,
 `Mathlib/Computability/PartrecCode.lean`, and `Mathlib/Computability/RE.lean` (by Mario Carneiro)
 and, for the Ackermann function, `Mathlib/Computability/Ackermann.lean` (by Violeta Hernández

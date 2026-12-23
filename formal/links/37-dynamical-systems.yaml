@@ -17,7 +17,7 @@ prop:dynamical-entourage:
     note: >-
       Items (1) to (5) in order; (3) is stated as the instances that make
       dynEntourage T U n reflexive or symmetric when U is. Mathlib's composition
-      U ○ V of relations is the relation U ∘ V of this entry, and
+      U ○ V of relations is the relation U ∘ V of this page, and
       Function.Semiconj φ S R says that φ ∘ S = R ∘ φ.
     checked: 2026-12-10
 
@@ -28,7 +28,7 @@ def:dynamical-cover:
       IsDynCoverOf T F U n s says that every x ∈ F has some y ∈ s with
       (x, y) ∈ dynEntourage T U n; IsDynNetIn T F U n s says that s ⊆ F and that
       the sets (dynEntourage T U n).inv.ball x, which are the sets U^T_n(x) of
-      the entry, are pairwise disjoint for x ∈ s. coverMincard is the infimum
+      the page, are pairwise disjoint for x ∈ s. coverMincard is the infimum
       in ℕ∞ of the cardinalities of the finite dynamical covers (⊤ when there is
       none), and netMaxcard the supremum in ℕ∞ of those of the finite dynamical
       nets.
@@ -97,7 +97,7 @@ prop:entropy-compact:
   - decl: [Dynamics.coverMincard_finite_of_isCompact_uniformContinuous, Dynamics.coverMincard_finite_of_isCompact_invariant, Dynamics.coverEntropyEntourage_finite_of_isCompact_invariant]
     match: same
     note: >-
-      Mathlib's IsCompact assumes no separation axiom, as this entry does;
+      Mathlib's IsCompact assumes no separation axiom, as this page does;
       finiteness is stated as being less than ⊤.
     checked: 2026-12-10
 

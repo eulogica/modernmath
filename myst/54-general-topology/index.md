@@ -6,7 +6,7 @@ description: "General topology, including topological spaces, filters, subspaces
 # General topology
 
 This area of [ModernMath](#sec-modernmath) is the area 54-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat topological spaces, limits
+Mathematics Subject Classification. Its pages treat topological spaces, limits
 and cluster points of filters, the comparison of topologies, derived sets and discrete subsets, subspaces, products, sums and quotient spaces,
 gluing, continuous maps, homeomorphisms and open and closed maps, strict maps, local
 homeomorphisms, separated maps, extension by continuity, bases, the countability
@@ -27,7 +27,7 @@ reducibility, perfect sets and the Cantor set, Baire category and automatic
 continuity for Polish groups, and the topology of operator images. Permanent tags assigned
 in this area begin with J; items that already had a tag keep it.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/54-XX/) shows the area
 with its sub-areas and subjects. *54Axx Generalities in topology* treats
@@ -127,7 +127,7 @@ $Z$-sets, strong universality, and absorbing spaces, with universal operator ima
 in every additive class; and contractions of metric spaces ([](#sec-contracting-maps)), with
 Banach's fixed-point theorem.
 
-The entries on convergence and compactness use the
+The pages on convergence and compactness use the
 [filters and ultrafilters](#sec-ultraproducts-compactness) of the area Mathematical logic and
 foundations. [](#sec-baire-category), [](#sec-sequence-spaces), [](#sec-polish-spaces), and
 [](#sec-perfect-sets) set up the spaces and the notions of size of descriptive set theory, in
@@ -220,12 +220,12 @@ study of spaces of maps is older: Ascoli introduced equicontinuity in 1883 and c
 compact sets of continuous functions ({cite}`Ascoli1883`; Historical Note to Chapter X, p. 347
 of {cite}`Bourbaki1989b`).
 
-The entries on spaces, maps, and constructions follow mainly Bourbaki (Chapter I of
+The pages on spaces, maps, and constructions follow mainly Bourbaki (Chapter I of
 {cite}`Bourbaki1989`) and Engelking (Sections 1.1–1.6 and 2.1–2.4 of {cite}`Engelking1989`).
 Those on countability, separation, compactness, and compactifications also use Kelley (Chapters
 1, 2, 4, and 5 of {cite}`Kelley1975`), Willard (Sections 13–15, 18–20, and 43 of
 {cite}`Willard1970`), and Engelking (Chapter 3 of {cite}`Engelking1989`), and
-[](#sec-separated-maps) begins as in the Stacks Project {cite:p}`StacksProject`. The entries on
+[](#sec-separated-maps) begins as in the Stacks Project {cite:p}`StacksProject`. The pages on
 connectedness follow Bourbaki (Chapter I, §11 of {cite}`Bourbaki1989`), Hausdorff (Chapter VII,
 §7 of {cite}`Hausdorff1914`), Willard (Section 27 of {cite}`Willard1970`), and Engelking (Chapter
 6 of {cite}`Engelking1989`), whose Section 6.2 is also the source for zero-dimensional spaces.
@@ -237,9 +237,9 @@ Engelking's. [](#sec-cantor-bendixson) follows Section 6.C of the book of Kechri
 {cite:p}`Kechris1995`. [](#sec-gluing-metric-spaces) and [](#sec-gromov-hausdorff) follow
 Chapter I.5 of the book of Bridson and Haefliger {cite:p}`BridsonHaefliger1999`. The meaning of
 an isomorphism of topological groups is as in Becker and Kechris (Section 1.2 of
-{cite}`BeckerKechris1996`). The entries on uniform spaces follow Bourbaki (Chapter II of
+{cite}`BeckerKechris1996`). The pages on uniform spaces follow Bourbaki (Chapter II of
 {cite}`Bourbaki1989`), Kelley (Chapter 6 of {cite}`Kelley1975`), and Engelking (Chapter 8 of
 {cite}`Engelking1989`), those on uniform convergence and spaces of maps follow Bourbaki (Chapter
 X of {cite}`Bourbaki1989b`) and Kelley (Chapter 7 of {cite}`Kelley1975`), and
 [](#sec-non-archimedean-uniformities) follows papers of van Rooij
-{cite:p}`vanRooij1970` and Windisch {cite:p}`Windisch2021`. Each entry gives its own history.
+{cite:p}`vanRooij1970` and Windisch {cite:p}`Windisch2021`. Each page gives its own history.

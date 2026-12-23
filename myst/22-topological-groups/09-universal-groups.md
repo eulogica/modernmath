@@ -3,7 +3,7 @@
 
 The class of Polish groups has largest elements: every Polish group is a closed subgroup of the
 isometry group of the Urysohn space and of the homeomorphism group of the Hilbert cube. Dually,
-some Polish group maps onto every Polish group. For the classes of the later entries the answers
+some Polish group maps onto every Polish group. For the classes of the later pages the answers
 differ from class to class.
 
 :::{prf:definition} Universal groups

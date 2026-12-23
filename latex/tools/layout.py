@@ -3,13 +3,18 @@
 
 Every tool reads the structure of the encyclopaedia from here (standard library only).
 
-An entry is named by its *stem*, its path under latex/entries/ without ".tex":
+ModernMath is made of *pages*. The code calls the source of a page an *entry*, and names
+it by its *stem*, its path under latex/entries/ without ".tex":
 
   * ``00-modernmath``                          the front matter, twin of myst/index.md;
   * ``22-topological-groups/00-about``         the introduction of an area, twin of
                                                myst/22-topological-groups/index.md;
-  * ``22-topological-groups/07-polish-groups`` an entry, twin of
+  * ``22-topological-groups/07-polish-groups`` a page of the encyclopaedia, twin of
                                                myst/22-topological-groups/07-polish-groups.md.
+
+Readers know a page by its *label* and its title: "Page 18A05.1, Categories, objects and
+morphisms". The label is the primary MSC2020 code of the page (msc/entries.tsv) and its
+place, from 1, among the pages with the same code (page_labels()).
 
 ModernMath is a tree whose root is the front matter: below it come the areas of
 MSC2020 (msc/), and each area holds the entries whose primary MSC2020 code lies in it
@@ -42,6 +47,7 @@ BRANCH = "main"
 MAIN = "modernmath.tex"
 PDF = "modernmath.pdf"
 FRONT = "00-modernmath"
+CODES = "msc/entries.tsv"  # the MSC2020 codes of each page, by its stem
 
 # The areas of MSC2020 that hold entries, in the order of MSC2020: (folder and path,
 # title as in MSC2020, tag block). The folder is the area's two-digit code and a short
@@ -183,6 +189,42 @@ def strands(latex_dir=LATEX):
         text = (latex_dir / "entries" / f"{name}.tex").read_text(encoding="utf-8")
         out += [(f"{part}/{stem}", title) for stem, title in STRAND.findall(text)]
     return out
+
+
+def primary_codes(latex_dir=LATEX):
+    """The primary MSC2020 code of each page, by its stem (msc/entries.tsv, beside the folder
+    of the LaTeX sources). msc/tools/msc.py check says what is wrong with the file."""
+    lines = (Path(latex_dir).resolve().parent / CODES).read_text(encoding="utf-8").splitlines()
+    rows = [line.split("\t") for line in lines if line.strip() and not line.startswith("#")]
+    stem, primary = rows[0].index("stem"), rows[0].index("primary")
+    return {row[stem].strip(): row[primary].strip() for row in rows[1:]}
+
+
+def page_labels(latex_dir=LATEX):
+    """The label of each page, by its stem, in document order: "18A05.1" is the first page,
+    in document order, whose primary MSC2020 code is 18A05. That order is also the order of
+    the pages under a subject in the menu. An introduction has the class of its area, as
+    "18-XX", and the front matter, the root of the tree, has "0".
+
+    The labels are not stored: a new page, or a page whose code changes, can change those of
+    the pages after it under its code. The permanent name of a page is its tag."""
+    codes, count, out = primary_codes(latex_dir), {}, {}
+    for stem in stems(latex_dir):
+        if stem == FRONT:
+            out[stem] = "0"
+        elif is_intro(stem):
+            out[stem] = f"{part_of(stem)[:2]}-XX"
+        else:
+            code = codes.get(stem)
+            if not code:
+                raise SystemExit(f"{stem} has no line in {CODES}: its page has no label. Add the "
+                                 "line, with its primary MSC2020 code")
+            count[code] = count.get(code, 0) + 1
+            out[stem] = f"{code}.{count[code]}"
+    return out
+
+
+PAGE_LABEL = r"(?:0|\d\d-XX|\d\d[A-Z]\d\d\.\d+)"  # what page_labels() gives, as a pattern
 
 
 def part_of(stem):

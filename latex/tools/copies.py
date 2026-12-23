@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Copies of ModernMath for programs: each entry as Markdown, and the data of all statements.
+"""Copies of ModernMath for programs: each page as Markdown, and the data of all statements.
 
 Writes into SITE:
 
-  * <area>/<entry>.md, beside the page <area>/<entry>/ of the MyST site: the entry as plain
+  * <area>/<page>.md, beside the page <area>/<page>/ of the MyST site: the page as plain
     Markdown with its maths in TeX; also <area>.md, the introduction of an area, and
     guide.md. They are made from the MyST files. What only a MyST builder understands is
     written out: each statement opens with its number, name, tag and flag, references are
@@ -33,7 +33,7 @@ import search  # noqa: E402
 import site_map  # noqa: E402
 import status  # noqa: E402
 
-FORMAT = 1
+FORMAT = 2  # 1 until 23 December 2026: the numbers of pages were integers
 GUIDE = "guide"
 DATA = "data/statements.json"
 FLAG = {"certified": "certified by a proof assistant", "published": "published",
@@ -252,7 +252,8 @@ class Copies:
         text = self.blocks(text.split("\n"), stem, cited)
         title, _, text = text.strip().partition("\n")
         slug = layout.myst_slug(stem) if stem != GUIDE else GUIDE + "/"
-        about = [f"Page: <{layout.SITE}/{slug}>"]
+        label = next((e["page"] for e in self.src["entries"] if e["file"] == stem), None)
+        about = [f"Page{f' {label}' if label else ''}: <{layout.SITE}/{slug}>"]
         area = layout.PART_TITLE.get(layout.part_of(stem) or "")
         if area and not layout.is_intro(stem):
             about.append(f"Area: [{area}]({address(layout.part_of(stem) + '/00-about')})")
@@ -272,7 +273,7 @@ class Copies:
     def data(self):
         """The content of data/statements.json; entry() must have seen every entry."""
         mains = search.main_results(self.src)
-        entries = [dict(id=e["file"], number=e["n"], title=site_map.plain(e["title"]),
+        entries = [dict(id=e["file"], number=e["page"], title=site_map.plain(e["title"]),
                         area=layout.part_of(e["file"])[:2] + "-XX", url=address(e["file"]),
                         markdown=f"{layout.SITE}/{layout.markdown_rel(e['file'])}",
                         modified=self.changed.get(layout.myst_rel(e["file"])))

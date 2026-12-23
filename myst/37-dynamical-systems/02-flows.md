@@ -59,5 +59,5 @@ Gottschalk {cite:p}`EllisGottschalk1960`. Auslander's book of 1988, whose introd
 the books that came before it, gives an account of the theory for minimal flows
 {cite:p}`Auslander1988`.
 
-The definitions of this section are those of Kechris, Pestov, and Todorcevic (Section 1(A) of
+The definitions of this page are those of Kechris, Pestov, and Todorcevic (Section 1(A) of
 {cite}`KPT2005`), who study the flows of automorphism groups of countable structures.

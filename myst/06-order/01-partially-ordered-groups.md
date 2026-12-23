@@ -6,7 +6,7 @@ multiplications preserve. The order is determined by its positive elements,
 which form a normal subsemigroup meeting its inverse only in the identity, and
 the classes of directed, lattice-ordered, and totally ordered groups are
 singled out by properties of this semigroup. The totally ordered groups are
-the subject of the next entries, and the lattice-ordered groups of
+the subject of the next pages, and the lattice-ordered groups of
 [](#sec-l-groups).
 
 :::{prf:definition} Partially ordered group
@@ -106,7 +106,7 @@ An abelian group is an O*-group if and only if it is torsion-free.
 :label: rem-positive-cone-conventions
 
 For a total order the positive cone of {prf:ref}`def-po-group` contains
-the identity, whereas the positive cone of an order in the later sections does
+the identity, whereas the positive cone of an order on the later pages does
 not; the two differ by $\{1\}$.
 :::
 

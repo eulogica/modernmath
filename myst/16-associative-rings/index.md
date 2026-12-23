@@ -6,14 +6,14 @@ description: "Noncommutative algebra and associative rings, including modules, r
 # Associative rings and algebras
 
 This area of [ModernMath](#sec-modernmath) is the area 16-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat noncommutative rings and
+Mathematics Subject Classification. Its pages treat noncommutative rings and
 their modules: the structure of semisimple rings, von Neumann regular rings,
 division rings, and central simple algebras, the Jacobson radical and primitive
 rings, chain conditions and rings of fractions, group rings and topological
 rings, and two generalisations of rings, near-rings and semirings. Permanent
 tags assigned in this area begin with C; items that already had a tag keep it.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary codes; the map on
 the [front page](#sec-modernmath) shows these groups, and the
 [tree of ModernMath](https://modernmath.com/msc/16-XX/) shows the area with its sub-areas and
 subjects. *16Dxx Modules, bimodules and ideals in associative algebras* runs from
@@ -74,10 +74,10 @@ A *domain* is a non-zero ring without zero divisors, a *division ring* is a
 non-zero ring in which every non-zero element is invertible, and fields are
 commutative. A *semisimple* ring is one whose modules are all semisimple
 ([](#sec-wedderburn-artin)); the rings with zero Jacobson radical are called
-*J-semisimple*, which is what the entries on C\*-algebras call semisimple
-([](#sec-jacobson-radical)). The entries on rings of fractions work with right ideals and right modules. In the entries on
+*J-semisimple*, which is what the pages on C\*-algebras call semisimple
+([](#sec-jacobson-radical)). The pages on rings of fractions work with right ideals and right modules. On the pages about
 central simple algebras, algebras over a field are finite-dimensional unless
-stated otherwise. The entries on regular rings also work with right ideals and right modules. In [](#sec-group-rings), orders on
+stated otherwise. The pages on regular rings also work with right ideals and right modules. In [](#sec-group-rings), orders on
 groups are left orders, as in the area
 [Group theory and generalizations](#sec-about-group-theory). In
 [](#sec-topological-rings), rings need not have an identity, topological rings
@@ -121,10 +121,10 @@ to arbitrary rings was made by Jacobson in 1945, with a radical defined for ever
 The two generalisations of rings are nearly as old. Dickson constructed near-fields in 1905
 {cite:p}`Dickson1905`, and Vandiver studied semirings in 1934 {cite:p}`Vandiver1934`.
 
-The entries on semisimple rings, division rings, and the radical follow the book of Lam
+The pages on semisimple rings, division rings, and the radical follow the book of Lam
 {cite:p}`Lam2001`, who writes endomorphisms on the side opposite to the ring. Those on regular
 rings follow von Neumann's lectures {cite:p}`VonNeumann1960` and the book of Tuganbaev
 {cite:p}`Tuganbaev2002`, and those on rings of fractions the books of Cohn {cite:p}`Cohn2006`
 and Stenström {cite:p}`Stenstrom1971`; these authors work on the right. For near-rings the main
 source is Pilz {cite:p}`Pilz1983`, and for semirings Golan {cite:p}`Golan1999`. The History of
-each entry says more.
+each page says more.

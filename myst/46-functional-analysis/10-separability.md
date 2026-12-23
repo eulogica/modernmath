@@ -106,7 +106,7 @@ of the standard Borel space of separable Banach spaces in
 
 % history
 
-Most of this section goes back to Banach's book of 1932. Chapter XI proves that a Banach space
+Most of this page goes back to Banach's book of 1932. Chapter XI proves that a Banach space
 is separable when its dual is, and that every separable Banach space is isometrically isomorphic
 to a closed subspace of $C[0,1]$ (Chapter XI, Theorems 9 and 12 of {cite}`Banach1932`). The
 proof of the second theorem uses a metric on the unit ball of the dual, as in

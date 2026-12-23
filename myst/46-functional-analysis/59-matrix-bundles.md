@@ -4,7 +4,7 @@
 An $n$-homogeneous C*-algebra is the algebra of sections of a locally trivial bundle of
 $n\times n$ matrix algebras over its spectrum ({prf:ref}`thm-fell-homogeneous`). Such bundles
 are classified by their transition functions, that is, by a nonabelian Čech cohomology set with
-coefficients in the projective unitary group. This section recalls that classification, the
+coefficients in the projective unitary group. This page recalls that classification, the
 stable invariant in third integral cohomology ({prf:ref}`rem-dixmier-douady`), the language of
 prestacks and stacks in which local objects are glued, the recursive subhomogeneous algebras,
 and the primitive ideal space of an extension. These are the tools behind the recursive

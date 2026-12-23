@@ -4,7 +4,7 @@
 When a compact group $K$ is path-connected, continuous maps from a Tychonoff space $X$ to $K$
 can take any finitely many prescribed values, so the group $C_p(X,K)$ of continuous maps with
 the topology of pointwise convergence is dense in $K^X$, and its universal minimal flow is $K^X$
-({prf:ref}`prop-ea-normal`). This entry treats this computation ({prf:ref}`thm-lupini-cp`) and
+({prf:ref}`prop-ea-normal`). This page treats this computation ({prf:ref}`thm-lupini-cp`) and
 its variants: maps vanishing on a closed set, compact Lie groups that are not connected,
 projective quotients, sections of bundles, real-analytic, Lipschitz, compactly supported, and
 holomorphic maps, and the unitary groups of one-dimensional NCCW algebras. Groups of measurable
@@ -466,7 +466,7 @@ The universal minimal flow of a dense subgroup of a compact group is that compac
 ({prf:ref}`prop-ea-normal`). So {prf:ref}`thm-lupini-cp` is a consequence of these results, as
 is recorded in a preprint of Lupini posted on Zenodo in 2026, which has not been refereed
 {cite:p}`LupiniPointwise2026`. The proof given here is that of Theorem 2.7 of
-{cite}`LupiniPointwise2026`. All the other computations of this section, from maps that vanish
+{cite}`LupiniPointwise2026`. All the other computations of this page, from maps that vanish
 on a closed set to holomorphic maps and unitary groups, are from the same preprint, with the
 path, loop, and gauge groups of {prf:ref}`rem-lupini-cp` (Section 2.1 of
 {cite}`LupiniPointwise2026`). They rest on the interpolation of finitely many values. The

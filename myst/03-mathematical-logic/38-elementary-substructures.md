@@ -7,7 +7,7 @@ an elementary substructure therefore have the same first-order properties in the
 in the large structure. The Löwenheim–Skolem theorems say that an infinite structure has
 elementary substructures and elementary extensions of every infinite cardinality that the size
 of the language allows, so that a first-order theory cannot control the cardinality of its
-infinite models. This entry defines elementary embeddings ({prf:ref}`def-elementary-map` and
+infinite models. This page defines elementary embeddings ({prf:ref}`def-elementary-map` and
 {prf:ref}`prop-elementary-embeddings-basic`) and elementary substructures
 ({prf:ref}`def-elementary-substructure`, {prf:ref}`prop-elementary-substructures-basic` and
 {prf:ref}`prop-elementary-extensions`, and {prf:ref}`ex-elementary-substructures`). The
@@ -590,7 +590,7 @@ only of the atomic sentences that hold in $M$ and the negations of those that do
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/ModelTheory/ElementaryMaps.lean`,
 `Mathlib/ModelTheory/ElementarySubstructures.lean`,
 `Mathlib/ModelTheory/Skolem.lean`, and

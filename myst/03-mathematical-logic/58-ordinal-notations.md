@@ -8,7 +8,7 @@ expression for the ordinal, and the comparison and the arithmetic of ordinals be
 computations with expressions. The same expressions supply for every limit ordinal
 $\lambda<\varepsilon_0$ a definite increasing sequence with the supremum $\lambda$, and
 with these sequences functions $\mathbb{N}\to\mathbb{N}$ of faster and faster growth are
-defined by recursion along $\varepsilon_0$. This entry sets out the notations and their
+defined by recursion along $\varepsilon_0$. This page sets out the notations and their
 values ({prf:ref}`def-ordinal-notation` and
 {prf:ref}`thm-ordinal-notation-values`); their comparison
 ({prf:ref}`prop-ordinal-notation-comparison`); their arithmetic
@@ -731,7 +731,7 @@ $f_\alpha(n)=f_{\tau_n}(n)=f_{\varepsilon_0}(n)$.
 :::{prf:remark} Conventions
 :label: rem-fast-growing-conventions
 
-The definitions of this entry can be varied in the
+The definitions of this page can be varied in the
 following points.
 
 1.  A notation can be written as a finite sequence
@@ -807,7 +807,7 @@ the smaller index (Lemma 3.2, p. 143 of {cite}`Wainer1970`).
 
 % formalisation-note
 
-The definitions of this entry are those of Mathlib. Most statements of this entry are formalised
+The definitions of this page are those of Mathlib. Most statements on this page are formalised
 in Mathlib, in the files `Mathlib/SetTheory/Ordinal/Notation.lean` (by Mario Carneiro) and
 `Mathlib/SetTheory/Ordinal/FundamentalSequence.lean` (by Violeta Hernández Palacios and Mario
 Carneiro). These files do not contain the statement that the notations in normal form represent

@@ -6,10 +6,10 @@ Closed convex sets have nearest points, closed subspaces have orthogonal
 complements, every Hilbert space has an orthonormal basis, and every continuous
 linear functional is an inner product with a fixed vector. Hilbert spaces are
 classified up to isometry by the cardinality of an orthonormal basis; they are
-the spaces on which the operators of the entries on C\*-algebras act, from
+the spaces on which the operators of the pages on C\*-algebras act, from
 [](#sec-cstar-algebras) on.
 
-This entry sets out inner products and Hilbert spaces
+This page sets out inner products and Hilbert spaces
 ({prf:ref}`def-hilbert-space`) with the Cauchy–Schwarz inequality, the
 polarization identities, and the parallelogram law
 ({prf:ref}`prop-cauchy-schwarz`, {prf:ref}`prop-polarization`,
@@ -1178,7 +1178,7 @@ are linear in the second variable and conjugate linear in the first.
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, most of them completely,
+The statements on this page are formalised in Mathlib, most of them completely,
 in the files `Defs.lean`, `Basic.lean`, `Continuous.lean`,
 `Orthogonal.lean`, `Orthonormal.lean`, `Subspace.lean`,
 `Convex.lean`, `LinearMap.lean`, and `Completion.lean` (by
@@ -1193,7 +1193,7 @@ and Heather Macbeth), `Dual.lean` (by Frédéric Dupuis),
 Bentkamp), `ProdL2.lean` (by Moritz Doll), `PiL2.lean` (by Joseph
 Myers, Sébastien Gouëzel, and Heather Macbeth), `TensorProduct.lean` (by
 Monica Omar), and `LaxMilgram.lean` (by Daniel Roca González). Mathlib
-often allows a semi-inner product, or an incomplete space where this entry
+often allows a semi-inner product, or an incomplete space where this page
 assumes a Hilbert space; the links of the statements say so. Its inner product
 is conjugate linear in the first variable, so that the inner product of $x$ and
-$y$ there is $\langle y,x\rangle$ in the notation of this entry.
+$y$ there is $\langle y,x\rangle$ in the notation of this page.

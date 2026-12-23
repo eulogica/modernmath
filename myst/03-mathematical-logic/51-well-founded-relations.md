@@ -4,7 +4,7 @@
 A relation is well-founded if every nonempty set has a minimal element for it. This is what is
 needed to prove a property of all points by induction, from the points below a given one, and to
 define a function by recursion in the same way. It is also what is needed to show that a process
-of successive steps must stop. The entry defines well-founded relations
+of successive steps must stop. The page defines well-founded relations
 ({prf:ref}`def-well-founded-relation`) and the accessible points of an arbitrary relation
 ({prf:ref}`def-accessible-point`), and shows that a relation is well-founded if and only if it
 has no infinite descending sequence ({prf:ref}`prop-accessible-points`). It proves the
@@ -15,7 +15,7 @@ well-orderings ({prf:ref}`prop-comparable-well-founded` and
 {prf:ref}`prop-increasing-well-ordered`). Every point of a well-founded relation has a rank,
 which is an ordinal ({prf:ref}`def-rank-function-relation`,
 {prf:ref}`thm-rank-function-properties`, {prf:ref}`cor-ordinal-valued-well-founded`, and
-{prf:ref}`ex-rank-divisibility`). The second half of the entry concerns the reflexive,
+{prf:ref}`ex-rank-divisibility`). The second half of the page concerns the reflexive,
 transitive, and equivalence closures of a relation ({prf:ref}`def-relation-closures` and
 {prf:ref}`prop-relation-closures`) and the relations of reduction, where the question is whether
 two reductions that start at the same point can be brought together again
@@ -768,7 +768,7 @@ game on trees with an ordering of terms (p. 555 of {cite}`DershowitzPlaisted2001
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/Order/WellFounded.lean` (by Jeremy Avigad and Mario Carneiro),
 `Mathlib/Order/RelClasses.lean` (by Jeremy Avigad, Mario Carneiro, and Yury Kudryashov),
 `Mathlib/Order/GameAdd.lean` and `Mathlib/Logic/Hydra.lean` (by Junyan Xu),

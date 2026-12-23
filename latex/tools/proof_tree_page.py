@@ -81,11 +81,11 @@ def bibliography(pages):
 
 
 def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs, myst_dir, kind_abbr,
-          trees=None, legend="", sections=None, formal_of=None, status_of=None, too_large=None, quoted=()):
+          trees=None, legend="", labels=None, formal_of=None, status_of=None, too_large=None, quoted=()):
     """items: label -> dict(tag, page, kind, num, title); uses_*: label -> [labels];
     cites: label -> [(key, locator)]; bib_links: key -> (href, number). With trees, also
     write main/index.html beside out_file; legend is the key to the trees' colours and
-    sections maps a page to its section's (number, title). formal_of(label) is None or
+    labels maps the file of a page to its label and title ("18A05.1", "Categories, ..."). formal_of(label) is None or
     (status, phrase, links): how the statement is formalised ("yes" or "partial"), in
     words, and links to the declarations. status_of(label) is the flag of a result
     (status.py): "certified", "published", "preprint" or None. too_large(label) says
@@ -168,13 +168,13 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
     if trees:
         main_file = out_file.parent / "main" / "index.html"
         drawn = write_main(main_file, [n for n in nodes if n["main"]], items, uses_stmt, uses_proof,
-                           cites, bib_links, trees, legend, sections or {}, too_large)
+                           cites, bib_links, trees, legend, labels or {}, too_large)
         print("proof trees of the main results: %d of %d drawn, in %s"
               % (drawn, sum(n["main"] for n in nodes), main_file))
     return len(nodes), len(edges), sum(n["main"] for n in nodes)
 
 
-TREE_KINDS_LEFT_OUT = {"Section", "Remark", "Example"}
+TREE_KINDS_LEFT_OUT = {"Page", "Section", "Remark", "Example"}
 
 
 def plural(n, one, many):
@@ -207,7 +207,7 @@ def one_level_down(fragment, items):
     return str(soup)
 
 
-def write_main(out_file, mains, items, uses_stmt, uses_proof, cites, bib_links, trees, legend, sections,
+def write_main(out_file, mains, items, uses_stmt, uses_proof, cites, bib_links, trees, legend, labels,
                too_large=None):
     """The page of the proof trees of the main results. Returns how many trees it draws.
     A result without a tree rests on nothing, on too many statements (too_large), or has
@@ -216,16 +216,16 @@ def write_main(out_file, mains, items, uses_stmt, uses_proof, cites, bib_links, 
     for n in sorted(mains, key=lambda n: n["order"]):
         label, it = n["id"], items[n["id"]]
         title = f" ({html.escape(it['title'])})" if it["title"] else ""
-        sec = sections.get(it["page"])
-        sec_html = (f'Section {html.escape(str(sec[0]))}, <a href="../../latex/{html.escape(it["page"])}">'
-                    f'{html.escape(sec[1])}</a>') if sec else ""
+        on = labels.get(it["page"])
+        on_html = (f'Page {html.escape(on[0])}, <a href="../../latex/{html.escape(it["page"])}">'
+                   f'{html.escape(on[1])}</a>') if on else ""
         res, defs, cited = rests_on(label, items, uses_stmt, uses_proof, cites, bib_links)
         size = (f"{plural(res, 'result', 'results')}, {plural(defs, 'definition', 'definitions')} and "
                 f"{plural(cited, 'result', 'results')} of other works")
         svg = trees(label)
         anchor = html.escape(label)
         rows.append(f'<tr><td><a href="#{anchor}">{html.escape(n["name"])}</a>{title}</td>'
-                    f'<td>{sec_html}</td><td class="num">{res}</td><td class="num">{defs}</td>'
+                    f'<td>{on_html}</td><td class="num">{res}</td><td class="num">{defs}</td>'
                     f'<td class="num">{cited}</td></tr>')
         links = "".join(f'<a href="{html.escape("../" + h if h.startswith("../") else h)}">{html.escape(t)}</a>'
                         for t, h in n["links"])
@@ -243,7 +243,7 @@ def write_main(out_file, mains, items, uses_stmt, uses_proof, cites, bib_links, 
         else:
             tree = '<p class="size">Rests on no other statement of the encyclopaedia.</p>'
         blocks.append(f'<section class="result" id="{anchor}"><h2>{html.escape(n["name"])}{title}</h2>'
-                      f'<p class="meta">{sec_html}{" · " if sec_html else ""}Tag {html.escape(it["tag"])}</p>'
+                      f'<p class="meta">{on_html}{" · " if on_html else ""}Tag {html.escape(it["tag"])}</p>'
                       f'<p class="links">{links}</p><div class="stmt">{one_level_down(n["html"], items)}</div>'
                       f'{tree}</section>')
     page = (MAIN.replace("__COUNT__", str(len(mains))).replace("__LEGEND__", legend)
@@ -320,7 +320,7 @@ details{margin-top:12px}summary{cursor:pointer;font:500 14px system-ui,sans-seri
 </style></head><body>
 <nav><a href="../">ModernMath</a><a href="../latex/">LaTeX version</a><a href="main/">Proof trees of the main results</a><a href="../latex/graph.html">Dependency graph</a></nav>
 <header><div><h1 id="ttl"></h1><p class="sub" id="sub"></p></div><div class="counts" id="counts"></div></header>
-<div class="bar"><input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, entries, areas, and classes of MSC2020">
+<div class="bar"><input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, pages, areas, and classes of MSC2020">
 <label class="tg"><input type="checkbox" id="t-def"> Definitions</label><label class="tg"><input type="checkbox" id="t-aside"> Remarks and examples</label>
 <label class="tg"><input type="checkbox" id="t-ext" checked> Cited results</label><label class="tg"><input type="checkbox" id="t-all"> Implied edges</label>
 <span class="focus" id="focus"><span id="focus-t"></span><button class="btn" id="unfocus" type="button">Show all</button></span></div>
@@ -529,7 +529,7 @@ th{font-weight:600;color:var(--soft)}td.num,th.num{text-align:right;font-variant
 <h1>Proof trees of the main results</h1>
 <p class="intro">The main results are the __COUNT__ theorems of the encyclopaedia that no other statement uses. Each one appears below with its statement and its proof tree, the part of the dependency graph of ModernMath that lies below it: everything it rests on, directly or through other statements and in whatever area, as declared in its source and in the sources of its proof. An arrow means that the second item uses the first; implied arrows are left out. Dashed boxes are results of other works that these statements and proofs cite. Click a box to open its tag page. This page is rebuilt at every update of the encyclopaedia.</p>
 <p class="legend">__LEGEND__</p>
-<div class="toc"><table><thead><tr><th>Main result</th><th>Section</th><th class="num">Results</th><th class="num">Definitions</th><th class="num">Cited</th></tr></thead><tbody>__ROWS__</tbody></table></div>
+<div class="toc"><table><thead><tr><th>Main result</th><th>Page</th><th class="num">Results</th><th class="num">Definitions</th><th class="num">Cited</th></tr></thead><tbody>__ROWS__</tbody></table></div>
 __BLOCKS__
 </div>
 <script>

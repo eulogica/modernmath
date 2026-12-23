@@ -2,7 +2,8 @@
 """Turn the plasTeX output into the encyclopaedia website.
 
 Adds, on top of plasTeX + plastexdepgraph:
-  * a permanent-tag badge on every tagged section and statement;
+  * a permanent-tag badge on every tagged page, section and statement, and in the heading
+    of a page its label, as "Page 18A05.1" (name_pages());
   * one page per tag, tag/XXXX.html: the statement, what it uses and what uses
     it (in its statement or in its proof), its proof tree, and how to cite it.
     The proof tree of a definition or result draws everything it rests on,
@@ -14,18 +15,18 @@ Adds, on top of plasTeX + plastexdepgraph:
     time, so it needs no WebAssembly in the browser);
   * the menu of the site, the tree of ModernMath in four levels, as in the MyST version
     (menu.py);
-  * above the title of every entry, the path from the root of the tree of ModernMath to
-    the subject of its primary MSC2020 code, and under the title a dropdown with its codes,
-    its dependency graph and the links to its place in the dependency graph of its area and
-    in the atlas, and under the title of the introduction of an area that holds entries the
+  * above the title of every page, the path from the root of the tree of ModernMath to
+    the subject of its primary MSC2020 code, and under the title a dropdown with its label,
+    its codes, its dependency graph and the links to its place in the dependency graph of its area and
+    in the atlas, and under the title of the introduction of an area that holds pages the
     same dropdown for the area (msc/tools/pages.py);
   * after every statement, the flag of a result and a dropdown with its dependencies and
     links, and then its proof, folded;
-  * at the foot of every page a dropdown with the History of the entry (after the line \\history),
-    and one with the note on the formalisation of the entry, its source files on GitHub
+  * at the foot of every page a dropdown with the History of the page (after the line \\history),
+    and one with the note on the formalisation of the page, its source files on GitHub
     (LaTeX and MyST twins), their history and the GitHub editor, its date, copies and
     licence, and the works it cites (page_foot());
-  * on the page of every entry, of every area and of its introduction, the page in the
+  * on every page, and on that of every area and of its introduction, the page in the
     MyST version as the canonical address, with a link to it;
   * extra navigation links and a small stylesheet;
   * the interactive proof tree of the whole encyclopaedia, written by
@@ -254,6 +255,8 @@ nav.toc a,nav.toc a:visited{color:#2b3644}
 nav.toc li.current>a,nav.toc li.current>a .toc_entry{color:#012c68}
 nav.toc .toc_ref{color:#7b8794}
 .main-text h1,.main-text h2,.main-text h3,.main-text h4,.titlepage h1{color:#012c68}
+.main-text h1 .page-label{display:block;margin-bottom:.15em;color:#098a4d;letter-spacing:.02em;
+  font:600 .5em/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .main-text a,.main-text a:visited{color:#1f4e9c}
 .main-text a:hover{color:#098a4d}
 [class*="_thmheading"]{color:#012c68}
@@ -271,7 +274,10 @@ RESULT_LOCATOR = re.compile(r"\b(Theorems?|Lemmas?|Propositions?|Corollar(?:y|ie
 POINTER_BEFORE = re.compile(r"see also|compare|\bcf\.|fuller|for (?:a|another) (?:different|second)|"
                             r"history|in contrast|unlike", re.I)
 # Items with a tag that are not statements: no proof tree, no links after them.
-NOT_STATEMENTS = {"Section", "Figure", "Table", "Equation", "Item"}
+# A "Page" is the \\section of a file, which readers know by its label (layout.page_labels()),
+# and a "Section" is a \\subsection or a \\subsubsection of a page.
+HEADINGS = {"Page", "Section"}
+NOT_STATEMENTS = HEADINGS | {"Figure", "Table", "Equation", "Item"}
 TREE_SKIP = NOT_STATEMENTS | {"Remark", "Example"}
 LONGEST_LIST = 12  # longer lists of links after a statement end with a link to its tag page
 MAX_TREE = 120
@@ -383,9 +389,29 @@ def anchor_equations_and_items(pages):
                 a.string = f"({n})" if "eqref" in (a.get("class") or []) else n
 
 
+# The heading of a page, "18A05.1 Categories, ...", or of a section, "18A05.1.2 Functors".
+HEADING = re.compile(rf"({layout.PAGE_LABEL})((?:\.\d+)*)\s+(.*)")
+
+
+def name_pages(pages):
+    """Write the label of each page in its heading as readers name it: "Page 18A05.1", then
+    the title. (After describe(), which reads the headings as plasTeX writes them.)"""
+    for soup in pages.values():
+        for h in soup.select(".main-text h1[id]"):
+            first = next((s for s in h.find_all(string=True) if s.strip()), None)
+            m = first and re.match(rf"\s*({layout.PAGE_LABEL})(?=\s|$)", first)
+            if m:
+                rest = str(first)[m.end():]
+                first.replace_with(rest if rest[:1].isspace() else " " + rest)
+                label = soup.new_tag("span")
+                label["class"] = ["page-label"]
+                label.string = f"Page {m.group(1)}"
+                h.insert(0, label)
+
+
 def describe(el):
-    """(kind, number, title) of a statement block, a figure, a section heading, an
-    equation or an item of a list."""
+    """(kind, number, title) of a statement block, a figure, the heading of a page or of a
+    section of one, an equation or an item of a list."""
     classes = el.get("class") or []
     if el.name == "li":
         return "Item", NUMBERS.get(el["id"], ""), ""
@@ -403,8 +429,10 @@ def describe(el):
         title = re.sub(r"\s+([,;.:])", r"\1", title)
         return part("_thmcaption"), part("_thmlabel"), title
     text = " ".join(el.get_text(" ").split())
-    m = re.match(r"(\d+(?:\.\d+)*)\s+(.*)", text)
-    return ("Section", m.group(1), m.group(2)) if m else ("Section", "", text)
+    m = HEADING.match(text)
+    if not m:
+        return "Section", "", text
+    return "Section" if m.group(2) else "Page", m.group(1) + m.group(2), m.group(3)
 
 
 def uses_of(el):
@@ -427,7 +455,7 @@ def tag_page_title(it, name, entry):
     """The browser-tab title of a tag page, which search results show: the statement by its
     name, as in "Topological group (Definition in Topological groups, tag 7002)", or by its
     kind when it has none. None for an equation, an item, a figure or a table."""
-    if it["kind"] == "Section":
+    if it["kind"] in HEADINGS:
         return f'{it["title"]} (tag {it["tag"]})'
     if it["kind"] in NOT_STATEMENTS:
         return None
@@ -1042,17 +1070,18 @@ def main():
                 used_by[u].append(label)
             if u in it["uses_proof"]:
                 in_proof_of.add((u, label))
-    section_of = {}
-    for label, it in items.items():
-        if it["kind"] == "Section":
-            for other in items.values():
-                if other["page"] == it["page"]:
-                    section_of.setdefault(other["page"], (it["num"], it["title"]))
+    # The label and the title of each page, by its file on the site.
+    label_of_page = {}
+    for it in items.values():
+        if it["kind"] == "Page":
+            label_of_page.setdefault(it["page"], (it["num"], it["title"]))
+    name_pages(pages)
 
     def name_of(label):
         it = items[label]
-        if it["kind"] == "Section":
-            return f"Section {it['num']}: {it['title']}"
+        if it["kind"] in HEADINGS:
+            # Sections of a page have no number on the site: "Section: Direct products".
+            return " ".join(filter(None, (it["kind"], it["num"]))) + f": {it['title']}"
         if it["kind"] == "Equation":
             return f"Equation ({it['num']})" if it["num"] else "Equation"
         if it["kind"] == "Item":
@@ -1130,7 +1159,7 @@ def main():
                   f'{html.escape(src["licence"])}</a>.</p>')
 
     def lean_code_details(label):
-        """Under a statement on its section page: the Lean code of ModernMath's own
+        """Under a statement on its page: the Lean code of ModernMath's own
         declarations linked to it, folded, each with its credit. The code of Mathlib and
         Tau Ceti is not reproduced: lean_row() points to it."""
         parts, names = [], []
@@ -1347,7 +1376,7 @@ def main():
             heading.append(badge)
         add_chrome(soup, 0)
 
-    # The names of the statements, and the titles of the entries that hold them, for the
+    # The names of the statements, and the titles of the pages that hold them, for the
     # titles of the tag pages.
     statement_name = statement_names(sources)
     entry_title = {e["file"]: e["title"] for e in sources["entries"]}
@@ -1359,7 +1388,7 @@ def main():
         src = pages[it["page"]]
         soup = copy.deepcopy(src)
         block = copy.deepcopy(soup.find(id=label))
-        if it["kind"] == "Section":
+        if it["kind"] in HEADINGS:
             block = soup.new_tag("p")
             block.string = it["title"]
         elif "eq-anchor" in (block.get("class") or []):
@@ -1372,10 +1401,10 @@ def main():
             block = div
         for b in block.find_all("a", class_="tag-badge"):
             b.decompose()
-        sec = section_of.get(it["page"], ("", ""))
+        on = label_of_page.get(it["page"], ("", ""))
         ctx = (f'Appears as <a href="{it["page"]}#{label}">{html.escape(name_of(label))}</a>'
-               + (f' in Section {sec[0]}, <a href="{it["page"]}">{html.escape(sec[1])}</a>.'
-                  if it["kind"] != "Section" else "."))
+               + (f' on Page {on[0]}, <a href="{it["page"]}">{html.escape(on[1])}</a>.'
+                  if it["kind"] != "Page" else "."))
         name = statement_name.get(label, "") if it["kind"] not in NOT_STATEMENTS else ""
         heading = f'Tag {it["tag"]}' + (f": {html.escape(name)}" if name else "")
         nodes = frag(f'<h1>{heading}</h1><p class="context">{ctx}</p>')
@@ -1463,7 +1492,7 @@ def main():
         if not name:
             # Search engines keep the pages of the statements that have a name, which
             # readers look for. The others are addresses to cite, and their text is on the
-            # page of the entry: a statement without a name, a section, an equation, an
+            # page that holds it: a statement without a name, a section, an equation, an
             # item, a figure or a table.
             soup.head.append(soup.new_tag("meta", attrs={"name": "robots", "content": "noindex,follow"}))
         (SITE / "tag" / f"{it['tag']}.html").write_text(str(soup), encoding="utf-8", newline="\n")
@@ -1522,9 +1551,10 @@ def main():
         for l, it in sorted(items.items(), key=lambda kv: kv[1]["tag"]))
     nodes = frag(
         '<h1>All tags</h1>'
-        '<p>Every section and statement has a permanent four-character tag. Tags never '
+        '<p>Every page, section, and statement has a permanent four-character tag. Tags never '
         'change and are never reused, so they are the way to cite items of this '
-        'encyclopaedia.</p>'
+        'encyclopaedia: the label of a page, and with it the numbers of its statements, can '
+        'change when pages are added.</p>'
         '<form class="tag-lookup" id="tag-lookup"><label>Look up a tag: '
         '<input id="tag-input" maxlength="4" autocomplete="off" placeholder="0001"></label> '
         '<button type="submit">Go</button></form>'
@@ -1694,7 +1724,7 @@ def main():
         'reviews recorded in formal/reviews.yaml, which go back to <span class="lean-flag '
         'review-none">changed since its review</span> when the code changes. The second says how '
         'far it has gone towards the library it is meant for: the files of '
-        '<code>ModernMath/ForMathlib/</code> towards Mathlib, those of the entries towards a Tau '
+        '<code>ModernMath/ForMathlib/</code> towards Mathlib, those of the pages towards a Tau '
         'Ceti roadmap, as a <span class="lean-flag upstream-candidate">candidate</span>, then '
         '<span class="lean-flag upstream-revising">being revised</span>, <span class="lean-flag '
         'upstream-proposed">proposed</span> and <span class="lean-flag upstream-accepted">accepted'
@@ -1877,18 +1907,17 @@ def main():
         ROOT.parent / "myst", KIND_ABBR,
         trees=lambda label: proof_tree_svg(label, items, uses_all, cites, bib, name_of,
                                            tag_prefix="../../latex/tag/", bib_prefix="../../latex/"),
-        legend=tree_legend + STATUS_LEGEND, sections=section_of, formal_of=formal_of,
+        legend=tree_legend + STATUS_LEGEND, labels=label_of_page, formal_of=formal_of,
         status_of=lambda label: STATUS.get(label), too_large=too_large_tree,
         quoted=quoted)
     print("interactive proof tree: %d nodes, %d dependencies, %d main results, in %s" % (count + (out,)))
 
-    # The box after every statement on the section pages, as on the MyST site (block() in
+    # The box after every statement on its page, as on the MyST site (block() in
     # myst/tools/site_map.py): the flag of a result, and folded under it what the statement
     # and its proof use, what uses it, its formalisations and the links to its other views.
     # (Added last, so that tag pages and the proof tree pages, which copy the statements, do
     # not repeat it; the flag was in the heading of the statement for them.)
-    def number_key(label):
-        return tuple(int(x) for x in re.findall(r"\d+", items[label]["num"])) or (0,)
+    place = {s["label"]: i for i, s in enumerate(sources["statements"])}  # in document order
 
     def ref(label):
         it = items[label]
@@ -1896,7 +1925,7 @@ def main():
                 f'{KIND_ABBR.get(it["kind"], it["kind"])}&nbsp;{it["num"]}</a>')
 
     def listing(labels, label):
-        keys = sorted({l for l in labels if l in items and l != label}, key=number_key)
+        keys = sorted({l for l in labels if l in items and l != label}, key=lambda l: place.get(l, len(place)))
         shown = ", ".join(ref(l) for l in keys[:LONGEST_LIST])
         if len(keys) > LONGEST_LIST:
             shown += f', <a href="tag/{items[label]["tag"]}.html">and {len(keys) - LONGEST_LIST} more</a>'
@@ -2118,22 +2147,22 @@ def main():
 
     # Each entry is a node of the tree (rank 4): above its title, the path from the root
     # down to the subject of its primary MSC2020 code; under it, its codes and its graph.
-    first_section = {}
+    first_page = {}
     for label, it in items.items():
-        if it["kind"] == "Section" and label in locs:
+        if it["kind"] == "Page" and label in locs:
             path, line = locs[label]
             stem = path[len("latex/entries/"):-len(".tex")]
-            if stem in tree.entries and (stem not in first_section or line < first_section[stem][1]):
-                first_section[stem] = (label, line)
+            if stem in tree.entries and (stem not in first_page or line < first_page[stem][1]):
+                first_page[stem] = (label, line)
     placed = 0
-    for stem, (label, _) in first_section.items():
+    for stem, (label, _) in first_page.items():
         main_text = pages[items[label]["page"]].find("div", class_="main-text")
         heading = main_text.find(["h1", "h2"]) if main_text else None
         if not heading or main_text.find("p", class_="msc-path"):
             continue
         place_entry(heading, tree, stem)
         placed += 1
-    print(f"place in the tree of ModernMath on the pages of {placed} of {len(tree.entries)} entries")
+    print(f"place in the tree of ModernMath on {placed} of the {len(tree.entries)} pages under a subject")
 
     # The introduction of each area that holds entries, and so has a graph, has the same
     # dropdown, for the area.
@@ -2164,7 +2193,7 @@ def main():
                                                        encoding="utf-8", newline="\n")
     for name, soup in pages.items():
         # Browser tabs and tooltips (such as those of the arrows to the previous and
-        # next sections) show titles as they are, so write their maths in Unicode.
+        # next pages) show titles as they are, so write their maths in Unicode.
         if soup.title and soup.title.string:
             soup.title.string = site_map.untex(soup.title.string)
         for el in soup.find_all(title=True):

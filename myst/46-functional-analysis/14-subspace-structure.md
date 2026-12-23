@@ -6,7 +6,7 @@ $\ell^p$, an unconditional basic sequence, or a subspace that splits as a direct
 Rosenthal's $\ell^1$ theorem gives a sequential test for $\ell^1$, but the other questions have
 negative answers, through Tsirelson's space and the hereditarily indecomposable spaces. Gowers's
 dichotomy then explains what can be said in general, and it shows that $\ell^2$ is the only
-space isomorphic to all its subspaces. In this section a *subspace* is an infinite-dimensional
+space isomorphic to all its subspaces. On this page a *subspace* is an infinite-dimensional
 closed subspace.
 
 :::{prf:theorem} Rosenthal's $\ell^1$ theorem

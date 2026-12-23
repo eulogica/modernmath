@@ -5,7 +5,7 @@ description: "Sequence spaces in topology: the Cantor and Baire spaces, cylinder
 (sec-sequence-spaces)=
 # Sequence spaces and trees
 
-The *sequence spaces* of this entry are the products $X=\prod_nE_n$ of a sequence of
+The *sequence spaces* of this page are the products $X=\prod_nE_n$ of a sequence of
 discrete sets: a point of $X$ is a sequence $x=(x(0),x(1),\dots)$ with $x(n)\in E_n$, and
 two points are close when they agree on a long initial segment. The main examples are
 the *Cantor space* $2^{\mathbb{N}}$, of the sequences of zeros and ones, and the
@@ -21,7 +21,7 @@ $n$ terms, for some $n$, and so has every sequence with the same first $n$ terms
 tree of this closed set consists of the finite sequences of zeros and ones without two
 consecutive ones ({prf:ref}`prop-tree-closed-sets`).
 
-This entry contains:
+This page contains:
 
 - {prf:ref}`def-cylinder` and {prf:ref}`prop-cylinders`: the cylinders, a basis of the
   topology;
@@ -43,7 +43,7 @@ space, and from the trees of finite sequences that describe their closed sets. T
 retractions of {prf:ref}`thm-retraction` give the continuous surjections of the
 Baire space onto the nonempty Polish spaces ({prf:ref}`thm-baire-space-surjection`).
 
-In this entry $(E_n)_{n\in\mathbb{N}}$ is a sequence of sets and
+On this page $(E_n)_{n\in\mathbb{N}}$ is a sequence of sets and
 $X=\prod_nE_n$ is the set of sequences $x=(x(0),x(1),\dots)$ with $x(n)\in E_n$ for
 every $n$; for $n\in\mathbb{N}$, $x|n=(x(0),\dots,x(n-1))$. When each $E_n$ carries
 the discrete topology, $X$ carries the product topology. For a set $A$,
@@ -377,7 +377,7 @@ and 4 of {cite}`Kechris1995`).
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/Topology/MetricSpace/PiNat.lean` (by Sébastien Gouëzel) and
 `Mathlib/SetTheory/Descriptive/Tree.lean` (by Sven Manthe), except that
 Mathlib defines neither the body of a tree nor pruned trees, and does not state

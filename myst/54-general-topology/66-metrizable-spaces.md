@@ -1,7 +1,7 @@
 (sec-metrizable-spaces)=
 # Metrizable spaces
 
-A topological space is metrizable if its topology comes from a metric ({prf:ref}`def-metrizable-space`). This entry collects the topological properties of such spaces ({prf:ref}`prop-metrizable-spaces`) and the operations under which they are stable
+A topological space is metrizable if its topology comes from a metric ({prf:ref}`def-metrizable-space`). This page collects the topological properties of such spaces ({prf:ref}`prop-metrizable-spaces`) and the operations under which they are stable
 ({prf:ref}`prop-metrizable-permanence`). It contains two metrisation theorems. A uniformity comes from a pseudometric if and only if it has a countable fundamental system of entourages ({prf:ref}`thm-metrizable-uniformity`), and a second countable space is metrizable if and only if it is a $T_3$ space,
 which is Urysohn's metrisation theorem ({prf:ref}`thm-urysohn-metrization`). For compact Hausdorff spaces, metrizable and second countable mean the same ({prf:ref}`thm-compact-metrizable`).
 

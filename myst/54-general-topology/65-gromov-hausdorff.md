@@ -173,7 +173,7 @@ Let $X$ and $Y$ be nonempty compact metric spaces.
 
 Edwards defined a distance of compact metric spaces in 1975, in a paper on the space of all such
 spaces {cite:p}`Edwards1975`. Tuzhilin showed in a note of 2016 that it is the distance of this
-section, in another form, and that the basic properties are already proved there
+page, in another form, and that the basic properties are already proved there
 {cite:p}`Tuzhilin2016`. Gromov introduced the distance in 1981, by the metrics on the disjoint
 union of the two spaces, for the proof that a finitely generated group of polynomial growth has
 a nilpotent subgroup of finite index, and stated that it is a metric on the compact spaces up to

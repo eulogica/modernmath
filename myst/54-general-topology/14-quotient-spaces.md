@@ -221,7 +221,7 @@ and proves the equivalence with {prf:ref}`def-quotient-map` (Proposition 2.4.3 o
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib. In the folder
+The statements on this page are formalised in Mathlib. In the folder
 `Mathlib/Topology` they are in the files `Defs/Basic.lean` and
 `Defs/Induced.lean` (by Johannes Hölzl, Mario Carneiro, and Jeremy Avigad),
 `Constructions.lean`, `Constructions/SumProd.lean`, and

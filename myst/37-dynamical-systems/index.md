@@ -6,7 +6,7 @@ description: "Dynamical systems and ergodic theory, including measure-preserving
 # Dynamical systems and ergodic theory
 
 This area of [ModernMath](#sec-modernmath) is the area 37-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat the classification of
+Mathematics Subject Classification. Its pages treat the classification of
 measure-preserving actions, in the sub-area 37Axx Ergodic theory, and, in the
 sub-area 37Bxx Topological dynamics, the topological dynamics of topological
 groups, with an emphasis on universal minimal flows, and the topological entropy
@@ -14,7 +14,7 @@ of maps, and, in the sub-area 37Cxx Smooth dynamical systems: general theory, th
 fixed points and periodic points of maps. Permanent tags assigned in this area
 begin with G; items that already had a tag keep it.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/37-XX/) shows the area
 with its sub-areas and subjects. *37Axx Ergodic theory* treats the
@@ -50,23 +50,23 @@ and of [wreath products](#sec-wreath-umf).
 *37Cxx Smooth dynamical systems: general theory* treats the
 [fixed points and periodic points of maps of sets](#sec-periodic-points).
 
-Many of the groups studied here are Polish groups, the subject of entries of
+Many of the groups studied here are Polish groups, the subject of pages of
 the area [Topological groups, Lie groups](#sec-about-topological-groups),
 whose uniform structures ({prf:ref}`def-uniform-structure`) are those of the
-entry on topological entropy; the
-area [Group theory and generalizations](#sec-about-group-theory) has an entry
+page on topological entropy; the
+area [Group theory and generalizations](#sec-about-group-theory) has a page
 on [automorphism groups of countable structures](#sec-automorphism-groups).
 The [AF algebras](#sec-af-algebras) and the
 [Cuntz algebras](#sec-cuntz-algebras), whose automorphism groups appear in this
 area, are introduced in the area
-[Functional analysis](#sec-about-functional-analysis). The entries on
+[Functional analysis](#sec-about-functional-analysis). The pages on
 measure-preserving actions and on subshifts measure classification problems by
 the Borel reducibility of the area
 [Mathematical logic and foundations](#sec-about-mathematical-logic), with the
 [countable Borel equivalence relations](#sec-countable-borel) as benchmarks for subshifts.
 
 **Conventions.** Topological groups and compact spaces are Hausdorff,
-except in the entries on topological entropy and on fixed points and periodic
+except on the pages about topological entropy and on fixed points and periodic
 points, which say so. Actions
 are left actions. Which uniform structure of a group is called left and which right is
 a matter of convention; the names used here are fixed in {prf:ref}`def-ruc`.
@@ -105,7 +105,7 @@ equivalence was introduced by Dye in 1959 {cite:p}`Dye1959`. Topological entropy
 1965 by Adler, Konheim, and McAndrew {cite:p}`AdlerKonheimMcAndrew1965`, and Clemens determined
 the complexity of conjugacy of subshifts over the integers in 2009 {cite:p}`Clemens2009`.
 
-Many results of the last entries, on groups of continuous and of measurable maps, automorphism
+Many results of the last pages, on groups of continuous and of measurable maps, automorphism
 groups of C*-algebras, inductive limits, wreath products, and minimal homeomorphisms of the
 infinite torus, come from manuscripts of 2026 that have not been refereed. The Histories of
-these entries name them and their authors.
+these pages name them and their authors.

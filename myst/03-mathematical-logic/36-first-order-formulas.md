@@ -5,7 +5,7 @@ The formulas of a first-order language express properties of elements of a struc
 means of equality, the relations and functions of the language, the propositional
 connectives, and quantifiers that range over the elements of the structure. A set of
 formulas without free variables is a theory, and the structures in which all of them
-hold are its models. This entry defines terms and formulas
+hold are its models. This page defines terms and formulas
 ({prf:ref}`def-first-order-term` and {prf:ref}`def-first-order-formula` and
 {prf:ref}`lem-unique-readability`) and satisfaction
 ({prf:ref}`def-satisfaction`), with the rules of computation that are used
@@ -898,7 +898,7 @@ theories consistent. A complete theory need not be satisfiable for Marker (Defin
 
 % formalisation-note
 
-The statements of this entry are formalised in Mathlib, in the files
+The statements on this page are formalised in Mathlib, in the files
 `Mathlib/ModelTheory/Syntax.lean` and `Mathlib/ModelTheory/Semantics.lean` (by Aaron Anderson,
 Jesse Michael Han, and Floris van Doorn), and `Mathlib/ModelTheory/Complexity.lean`,
 `Mathlib/ModelTheory/Equivalence.lean`, `Mathlib/ModelTheory/Encoding.lean`,

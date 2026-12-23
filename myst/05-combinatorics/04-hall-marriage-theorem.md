@@ -10,7 +10,7 @@ group of people chooses a partner among finitely many acquaintances, and no two 
 partner. For infinitely many sets the theorem follows from the finite case by Rado's selection principle,
 which allows us to pass from choices on finite sets to a choice on an infinite set.
 
-This entry contains the following statements.
+This page contains the following statements.
 
 * {prf:ref}`thm-rado-selection`: Rado's selection principle.
 * {prf:ref}`thm-de-bruijn-erdos`: the De Bruijn–Erdős theorem on colourings of infinite graphs.

@@ -2,7 +2,7 @@
 # Fixed points and periodic points
 
 A point is periodic under a map when some iterate of the map returns it to
-itself, and fixed when the map itself does. This entry collects the elementary
+itself, and fixed when the map itself does. This page collects the elementary
 theory of fixed and periodic points of maps of sets: the
 minimal period of a point and the periods it determines
 ({prf:ref}`thm-minimal-period`), the minimal periods of iterates, composites,
@@ -12,15 +12,15 @@ $x\mapsto mx$ of a monoid action ({prf:ref}`prop-action-period`), the
 fixed points of continuous maps, and the fixed support of a map of a topological
 space ({prf:ref}`prop-fixed-points` and {prf:ref}`prop-fixed-support`).
 
-In this entry $\mathbb{N}=\{0,1,2,\dots\}$, $f^0$ is the identity, and
+On this page $\mathbb{N}=\{0,1,2,\dots\}$, $f^0$ is the identity, and
 $f^{k+1}=f\circ f^k$; maps $f$ and $g$ of a set into itself *commute* if
 $f\circ g=g\circ f$. A map $\varphi\colon X\to Y$ *semiconjugates*
 $f\colon X\to X$ to $g\colon Y\to Y$ if $\varphi\circ f=g\circ\varphi$; then
 $\varphi\circ f^k=g^k\circ\varphi$ for all $k$, by induction. Every natural
 number divides $0$, and $0$ divides only $0$. A subset $K$ of a topological space
 is *compact* if every cover of $K$ by open sets has a finite subcover: unlike
-the other entries of this area ([](#sec-about-dynamical-systems)), this
-entry assumes no separation axiom for compact sets.
+the other pages of this area ([](#sec-about-dynamical-systems)), this
+page assumes no separation axiom for compact sets.
 
 :::{prf:definition} Fixed points, periodic points, and minimal period
 :label: def-periodic-point
@@ -300,6 +300,6 @@ paper of 1964 determines for which numbers $m$ and $n$ the existence of an orbit
 implies the existence of one with $n$ points; the answer is a total order on the positive
 integers {cite:p}`Sharkovskii1964`.
 
-The statements of this entry hold for arbitrary maps of sets and are elementary. The
+The statements on this page hold for arbitrary maps of sets and are elementary. The
 definitions, among them the convention that the minimal period of a point that is not periodic
 is $0$, and the choice of the results follow Mathlib, the library of the proof assistant Lean.

@@ -9,7 +9,7 @@ The conventions are those of [](#sec-locally-convex-spaces): topological
 vector spaces need not be Hausdorff, and the scalar field $\mathbb{F}$ is $\mathbb{R}$ or
 $\mathbb{C}$.
 
-This entry contains bounded sets and bounded linear maps ({prf:ref}`def-von-neumann-bounded`),
+This page contains bounded sets and bounded linear maps ({prf:ref}`def-von-neumann-bounded`),
 with two equivalent forms of the definition ({prf:ref}`lem-bounded-scalars`); their stability
 under the usual operations ({prf:ref}`prop-tvs-bounded-sets` and
 {prf:ref}`prop-bounded-closure`) and the sequential criterion
@@ -320,7 +320,7 @@ no. 6 of {cite}`Bourbaki1987TVS`). Rudin assumes that the points of the spaces a
 
 % formalisation-note
 
-The formalisation links in this entry point to Mathlib, including the files
+The formalisation links on this page point to Mathlib, including the files
 `Bounded.lean` and `ContinuousOfBounded.lean` (by Moritz Doll) and
 `WithSeminorms.lean` (by Moritz Doll and Anatole Dedecker) of the directory
 `Mathlib/Analysis/LocallyConvex`, `TotallyBounded.lean` (by Christopher

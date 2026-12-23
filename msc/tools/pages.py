@@ -3,22 +3,22 @@
 
 The root of the tree is the home page of ModernMath; its children are the 63 areas
 of MSC2020, listed there (myst/tools/site_map.py and latex/tools/postprocess.py call
-areas_markdown() and areas_html()). The nodes of rank 4 are the entries, whose pages
-are the entries themselves: the same two scripts write under each entry's title a
-dropdown with its MSC2020 codes, its dependency graph and the links to its place in the
+areas_markdown() and areas_html()). The nodes of rank 4 are the pages of ModernMath
+("entries" in the code): the same two scripts write under the title of each a dropdown
+with its label ("Page 18A05.1"), its MSC2020 codes, its dependency graph and the links to its place in the
 dependency graph of its area and in the atlas (entry_info_markdown() and
 entry_info_html()), and the LaTeX site its breadcrumb above the title (crumbs_html()).
-The introduction of an area that holds entries has the same dropdown, for the area
+The introduction of an area that holds pages has the same dropdown, for the area
 (area_info_markdown() and area_info_html()). menu() gives both versions their menu. This
 script writes, into SITE/msc/:
 
   * one page for every class of MSC2020, at /msc/<code>/ (46-XX, 46Bxx, 46B20, and
     the hyphen classes such as 46-01, which cross-references can point to): its
-    place in the tree, all its children (for a subject, the entries of ModernMath
+    place in the tree, all its children (for a subject, the pages of ModernMath
     placed under it, msc/entries.tsv), its note, the cross-references from it and
     to it, and a drawing of its neighbourhood in the cross-reference graph; for the
     classes of msc/guides.yaml, all this follows a reading guide, what the subject is
-    and the entries to start with; and for the classes of msc/mathlib.yaml, and those
+    and the pages to start with; and for the classes of msc/mathlib.yaml, and those
     above them, the folders and files of Mathlib on the class (msc/tools/mathlib.py);
   * /msc/, the interactive tree and cross-reference graph (msc/tools/viewer.html);
   * /msc/data/: msc.sqlite, msc-tree.json and msc-crossref.json (msc.py build), and
@@ -51,8 +51,8 @@ SITE_URL = "https://modernmath.com"
 BASE = "/msc/"
 TYPE_CLASS = {"see also": "t-also", "see mainly": "t-mainly", "for ... see": "t-for"}
 TYPE_LABEL = {"see also": "see also", "see mainly": "see mainly", "for ... see": "for … see"}
-KIND = {0: "Root", 1: "Area", 2: "Sub-area", 3: "Subject", 4: "Entry"}
-CHILDREN = {0: "Areas", 1: "Sub-areas", 2: "Subjects", 3: "Entries of ModernMath"}
+KIND = {0: "Root", 1: "Area", 2: "Sub-area", 3: "Subject", 4: "Page"}
+CHILDREN = {0: "Areas", 1: "Sub-areas", 2: "Subjects", 3: "Pages of ModernMath"}
 # Classes that ModernMath's other domains forward to: pages that readers arrive at from
 # outside, so they are in the sitemap even while they hold no entry.
 SUBJECT_HUBS = {
@@ -179,7 +179,7 @@ def link(t, code, extra=""):
 
 def entry_link(t, stem):
     e = t.entries[stem]
-    return (f'<a href="{esc(e["url"])}"><span class="code ent">Entry</span>'
+    return (f'<a href="{esc(e["url"])}"><span class="code ent">{esc(e["label"])}</span>'
             f'<span class="ttl">{esc(e["title"])}<span class="why">{esc(e["part"])}</span></span></a>')
 
 
@@ -254,7 +254,7 @@ def neighbourhood(t, code):
         n = len(kids)
         rank = t.node[code]["rank"]
         if rank == 3:
-            label = plural(n, "entry", "entries") if n else "no entries"
+            label = plural(n, "page", "pages") if n else "no pages"
         else:
             label = plural(n, CHILDREN[rank].lower()[:-1], CHILDREN[rank].lower())
         parts.append(f'<rect class="kid" x="{cx:.0f}" y="{ky:.0f}" width="{BW}" height="{BH}" rx="6"/>'
@@ -305,14 +305,14 @@ def guides(t):
         linked += [e["entry"] for group in guide["start"] for e in group["entries"]]
         unknown = [stem for stem in linked if stem not in t.entries]
         if unknown:
-            raise ValueError(f"{GUIDES.name}: {code} links to unknown entries: {', '.join(unknown)}")
+            raise ValueError(f"{GUIDES.name}: {code} links to unknown pages: {', '.join(unknown)}")
         if len(guide["description"]) > 160:
             raise ValueError(f"{GUIDES.name}: the description of {code} is longer than 160 characters")
     return found
 
 
 def guide_html(t, code, guide):
-    """What a subject is and the entries to start with, above its place in the tree."""
+    """What a subject is and the pages to start with, above its place in the tree."""
     def linked(text):
         return GUIDE_LINK.sub(lambda m: f'<a href="{esc(t.entries[m.group(2)]["url"])}">{m.group(1)}</a>', tex(text))
     about = "".join(f"<p>{linked(text)}</p>" for text in guide["about"])
@@ -367,11 +367,11 @@ def page(t, code, guide=None, lib=None):
             kind += f"; {len(kids)} {CHILDREN[rank].lower()}, {t.subjects_under(code)} subjects in all"
         elif rank == 2:
             kind += f"; {len(kids)} subjects"
-        kind += "; " + (plural(m, "entry", "entries") + " of ModernMath" if m else "no entry of ModernMath yet")
+        kind += "; " + (plural(m, "page", "pages") + " of ModernMath" if m else "no page of ModernMath yet")
         if m:
             kind += f' (<a href="/atlas/#msc={esc(code)}">show {"it" if m == 1 else "them"} in the atlas</a>)'
         elif rank == 3 and t.secondary_of(code):
-            kind += f'; <a href="/atlas/#msc={esc(code)}">the entries with it as a secondary code, in the atlas</a>'
+            kind += f'; <a href="/atlas/#msc={esc(code)}">the pages with it as a secondary code, in the atlas</a>'
     blocks = []
     if not form:
         if rank < 3:
@@ -379,26 +379,26 @@ def page(t, code, guide=None, lib=None):
                 m = t.entries_under(c)
                 text = f"{t.subjects_under(c)} subj." if rank == 1 else ""
                 if m:
-                    text += (", " if text else "") + plural(m, "entry", "entries")
+                    text += (", " if text else "") + plural(m, "page", "pages")
                 return f'<span class="n{" has" if m else ""}">{text}</span>' if text else ""
             items = "".join(f'<li{" class=has" if t.entries_under(c) else ""}>' + link(t, c, counts(c)) + "</li>"
                             for c in kids)
             head = f"{CHILDREN[rank]} ({len(kids)})"
-            head += (' <span class="sub">with the number of subjects and of entries of ModernMath in each</span>'
-                     if rank == 1 else ' <span class="sub">with the number of entries of ModernMath in each</span>')
+            head += (' <span class="sub">with the number of subjects and of pages of ModernMath in each</span>'
+                     if rank == 1 else ' <span class="sub">with the number of pages of ModernMath in each</span>')
             blocks.append(f'<section class="kids"><h2>{head}</h2><ol class="list">{items}</ol></section>')
         else:
             if kids:
                 items = "".join("<li>" + entry_link(t, c) + "</li>" for c in kids)
                 body = f'<ol class="list">{items}</ol>'
             else:
-                body = '<p class="none">No entry of ModernMath is placed under this subject.</p>'
+                body = '<p class="none">No page of ModernMath is placed under this subject.</p>'
             sec = t.secondary_of(code)
             if sec:
-                body += (f'<h3>Entries with {esc(code)} as a secondary code ({len(sec)})</h3><ol class="list">'
+                body += (f'<h3>Pages with {esc(code)} as a secondary code ({len(sec)})</h3><ol class="list">'
                          + "".join("<li>" + entry_link(t, c) + "</li>" for c in sec) + "</ol>")
-            blocks.append(f'<section class="kids"><h2>Entries of ModernMath ({len(kids)})</h2>'
-                          f'<p class="sub">Each entry is placed under the subject of its primary MSC2020 code.</p>'
+            blocks.append(f'<section class="kids"><h2>Pages of ModernMath ({len(kids)})</h2>'
+                          f'<p class="sub">Each page is placed under the subject of its primary MSC2020 code, and its label is that code and its number under it.</p>'
                           f'{body}</section>')
     if lib and not form:
         blocks.append(mathlib_html(t, code, lib))
@@ -469,7 +469,7 @@ def compact(t):
                 notes[code] = rest
     types = list(msc.TYPES) + [msc.SECONDARY]
     return {"nodes": [[n["id"], n["title"]] for n in t.nodes[1:] if n["rank"] < 4],
-            "entries": [[e["stem"], e["title"], e["url"], e["part"], e["primary"], e["secondary"]]
+            "entries": [[e["stem"], e["title"], e["url"], e["part"], e["primary"], e["secondary"], e["label"]]
                         for e in t.entries.values()],
             "forms": [[f["id"], f["title"]] for f in t.forms_list],
             "notes": notes, "types": types,
@@ -486,14 +486,14 @@ def areas(t=None):
 
 
 def areas_markdown():
-    """The children of the root that hold entries, for the MyST home page, and a line
+    """The children of the root that hold pages, for the MyST home page, and a line
     that sends the reader to the tree of ModernMath for the others."""
     children = areas()
-    rows = [f"- [{c[:2]} {title}]({SITE_URL}{url(c)}) ({plural(m, 'entry', 'entries')})"
+    rows = [f"- [{c[:2]} {title}]({SITE_URL}{url(c)}) ({plural(m, 'page', 'pages')})"
             for c, title, m in children if m]
     empty = len(children) - len(rows)
     if empty:
-        rows += ["", f"The other {plural(empty, 'area', 'areas')} of MSC2020 hold no entries yet; "
+        rows += ["", f"The other {plural(empty, 'area', 'areas')} of MSC2020 hold no pages yet; "
                      f"the [tree of ModernMath]({SITE_URL}{BASE}) shows all {len(children)}, "
                      "with their sub-areas and subjects."]
     return "\n".join(rows)
@@ -502,7 +502,7 @@ def areas_markdown():
 def areas_html():
     """The children of the root, for the home page of the LaTeX site."""
     rows = "".join(f'<li><a href="{url(c)}"><span class="code">{esc(c[:2])}</span> {esc(title)}</a>'
-                   + (f" ({plural(m, 'entry', 'entries')})" if m else "") + "</li>"
+                   + (f" ({plural(m, 'page', 'pages')})" if m else "") + "</li>"
                    for c, title, m in areas())
     return f'<ul class="msc-areas">{rows}</ul>'
 
@@ -520,8 +520,8 @@ def class_title(t, code):
 
 def menu(t):
     """The menu of ModernMath, the same in both versions, in four levels: the areas, the
-    sub-areas that hold entries, under each of them every subject of MSC2020 in it, in the
-    order of MSC2020, and under each subject the entries whose primary code it is
+    sub-areas that hold pages, under each of them every subject of MSC2020 in it, in the
+    order of MSC2020, and under each subject the pages whose primary code it is
     (msc/entries.tsv), in the order of part.tex. A list of
     (stem of the area's introduction, [(title of the sub-area, [(code, [stem, ...]), ...]), ...]).
 
@@ -556,14 +556,18 @@ def menu(t):
     return out
 
 
-# ------------------------------------------------------------------- the entry pages
+# --------------------------------------------------- the dropdown under each title
 
 
-# The summary of the dropdown under the title of every entry (entry_info_markdown and
-# entry_info_html): its codes, its dependency graph and the links to its place in the
-# dependency graph of its area and in the atlas. The introduction of an area has the same
+# The dropdown under the title of every page (entry_info_markdown and entry_info_html): its
+# codes, its dependency graph and the links to its place in the dependency graph of its area
+# and in the atlas. On the MyST site its summary opens with the label of the page, which the
+# theme has no other place for; on the LaTeX site and in the PDF the label is in the heading.
+# The introduction of an area has the same, with the class of the area as its label
 # (area_info_markdown and area_info_html).
-INFO = "MSC2020 codes and dependency graph"
+SUMMARY = "MSC2020 codes and dependency graph"
+
+
 # CommonMark lets any ASCII punctuation be escaped; these are the ones that would
 # otherwise start markup in a title of MSC2020.
 MARKUP = re.compile(r"([\\`*_{}\[\]<>#+!|~^$&])")
@@ -588,7 +592,7 @@ def shown(graph, atlas):
     """The links to an entry's place in the dependency graph of its area
     (latex/tools/depgraph.py) and in the atlas (latex/tools/atlas.py), in the words of both
     versions: graph(text) and atlas(text) write them."""
-    return (f"Show this entry in {graph('the full dependency graph of its area')} "
+    return (f"Show this page in {graph('the full dependency graph of its area')} "
             f"or {atlas('in the atlas')}.")
 
 
@@ -618,19 +622,19 @@ def code_html(t, code):
     return f'<a href="{url(code)}">{esc(code)} {tex(t.title(code))}</a>'
 
 
-def info_markdown(codes, graph, title, links):
-    """The dropdown of a MyST page: codes, one to a line, the graph at the address graph,
+def info_markdown(label, codes, graph, title, links):
+    """The dropdown of the MyST page with this label: codes, one to a line, the graph at the address graph,
     and the line of links."""
     # A backslash at the end of a line breaks it (a hard line break of CommonMark).
-    return "\n".join([f"::::{{dropdown}} {INFO}", "\\\n".join(codes), "",
+    return "\n".join([f"::::{{dropdown}} Page {label} · {SUMMARY}", "\\\n".join(codes), "",
                       f":::{{iframe}} {graph}", ":width: 100%",
                       f":title: Dependency graph of {title}", ":::", "",
                       links, "::::"])
 
 
 def info_html(codes, graph, title, links):
-    """The same dropdown, for a LaTeX page."""
-    return (f'<details class="mm-entry-info mm-fold"><summary>{INFO}</summary>'
+    """The same dropdown, for a LaTeX page, whose heading has the label."""
+    return (f'<details class="mm-entry-info mm-fold"><summary>{SUMMARY}</summary>'
             f'<div class="mm-body"><p>{"<br>".join(codes)}</p>'
             f'<iframe src="{esc(graph)}" loading="lazy" title="Dependency graph of {esc(title)}" '
             'style="width:100%;height:32rem;border:1px solid #d6dbe0;border-radius:6px"></iframe>'
@@ -640,7 +644,7 @@ def info_html(codes, graph, title, links):
 def entry_info_markdown(t, stem):
     """The dropdown under the title of an entry's MyST page: its codes, its dependency
     graph, and the links to its place in the graph of its area and in the atlas."""
-    return info_markdown(classified(t, stem, lambda c: code_markdown(t, c)),
+    return info_markdown(t.entries[stem]["label"], classified(t, stem, lambda c: code_markdown(t, c)),
                          depgraph.embed_url(stem), t.entries[stem]["title"],
                          shown(lambda text: f"[{text}]({depgraph.graph_url(stem)})",
                                lambda text: f"[{text}]({SITE_URL}/atlas/#entry={stem})"))
@@ -649,10 +653,10 @@ def entry_info_markdown(t, stem):
 def area_info_markdown(t, part):
     """The dropdown of the introduction of the area in the folder part, on its MyST page:
     its class of MSC2020, its dependency graph, and the links to the whole graph and to its
-    place in the atlas. Only an area that holds entries has a graph
+    place in the atlas. Only an area that holds pages has a graph
     (depgraph.area_has_graph)."""
     code = depgraph.area_code(part)
-    return info_markdown([code_markdown(t, code)], depgraph.area_embed_url(part), plain(t.title(code)),
+    return info_markdown(code, [code_markdown(t, code)], depgraph.area_embed_url(part), plain(t.title(code)),
                          area_shown(lambda text: f"[{text}]({depgraph.area_url(part)})",
                                     lambda text: f"[{text}]({SITE_URL}/atlas/#area={depgraph.slug(part)})"))
 
@@ -667,7 +671,7 @@ def crumbs_html(t, stem):
         code = "" if t.node[c]["rank"] == 1 else f"{esc(c)} "
         return f'<a href="{url(c)}">{code}{tex(t.title(c))}</a>'
     return (f'<p class="msc-path mm-crumbs">{crumbs(t, stem, link)} · '
-            f'<a href="{esc(t.entries[stem]["url"])}">MyST version of this entry</a></p>')
+            f'<a href="{esc(t.entries[stem]["url"])}">MyST version of this page</a></p>')
 
 
 def entry_info_html(t, stem):

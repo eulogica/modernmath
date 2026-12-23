@@ -246,7 +246,7 @@ arbitrary set in a topological space were defined by Hausdorff in 1914, as the l
 subsets, in the section of the book that also gives the general definition of connectedness
 (Chapter VII, §7 of {cite}`Hausdorff1914`). Hausdorff proved there that every point lies in
 exactly one component and that the components are closed in the set
-({prf:ref}`prop-connected-components`). As in that section, connected sets are not empty here.
+({prf:ref}`prop-connected-components`). As on that page, connected sets are not empty here.
 
 The quasi-components come from the same section. Hausdorff showed that they contain the
 components, that the two agree when there are finitely many of them

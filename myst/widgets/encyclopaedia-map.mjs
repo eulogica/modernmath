@@ -1,6 +1,6 @@
 // Map of the encyclopaedia: its parts and what each rests on; for each part, its
-// entries by strand; and for each strand, a map of its results. Both versions use this
-// module on their front page: the MyST version through the anywidget directive
+// pages (the "entries" of the data) by strand; and for each strand, a map of its results.
+// Both versions use this module on their front page: the MyST version through the anywidget directive
 // (myst/tools/site_map.py writes it into index.md at build time), the LaTeX version
 // through a module script (latex/tools/postprocess.py). The data come from
 // latex/tools/site_map.py: the LaTeX version passes them to the widget, and for the MyST
@@ -192,12 +192,14 @@ export default {
     const strandOf = n => entries.get(n.entry).strand;
     const partOfEntry = n => D.strands[entries.get(n).strand].part;
     const label = n => `${n.kind} ${n.num}`;
+    // "Page 18A05.1", for the page with this place in the document.
+    const pageName = n => `Page ${entries.get(n).page}`;
     const partName = i => esc(D.parts[i].title);
     const partNames = set => {
       const names = [...(set || [])].sort((x, y) => x - y).map(partName);
       return names.length > 1 ? names.slice(0, -1).join(", ") + (names.length > 2 ? ", and " : " and ") + names[names.length - 1] : names.join("");
     };
-    // Part p rests on part q when an entry of p uses a statement of an entry of q.
+    // Part p rests on part q when a page of p uses a statement of a page of q.
     const restsOn = new Map(), usedBy = new Map();
     for (const [a, b] of D.partEdges) { add(restsOn, b, a); add(usedBy, a, b); }
     let view = { kind: "parts" }, showDefs = false, subPart = null;
@@ -269,8 +271,8 @@ export default {
     }
 
     const HINT = {
-      parts: "Hover over or focus an area to see the areas it rests on (blue) and those that rest on it (red). Click the name of an area to see its entries, or the name of a sub-area to see its results.",
-      part: "Hover over or focus an entry to see the entries it rests on (blue) and those that rest on it (red). Click to open it; click a sub-area's name to see its results.",
+      parts: "Hover over or focus an area to see the areas it rests on (blue) and those that rest on it (red). Click the name of an area to see its pages, or the name of a sub-area to see its results.",
+      part: "Hover over or focus a page to see the pages it rests on (blue) and those that rest on it (red). Click to open it; click a sub-area's name to see its results.",
       strand: "Hover over or focus a statement to see what it rests on (blue) and what uses it (red). Click to open it.",
     };
     function restore() { $(".em-info").innerHTML = HINT[view.kind]; }
@@ -308,7 +310,7 @@ export default {
 
     // ----- All parts: one card per part, with its strands and the parts it rests on.
     function parts() {
-      $(".em-intro").innerHTML = "The areas of the encyclopaedia, in the order of MSC2020. An area rests on another when a statement or a proof in one of its entries uses a statement of the other.";
+      $(".em-intro").innerHTML = "The areas of the encyclopaedia, in the order of MSC2020. An area rests on another when a statement or a proof on one of its pages uses a statement of the other.";
       $(".em-controls").innerHTML = "";
       const grid = document.createElement("div");
       grid.className = "em-parts";
@@ -321,7 +323,7 @@ export default {
         card.className = "em-n em-part";
         card.dataset.id = String(i);
         card.innerHTML = `<h4><button type="button" data-go="p${i}">${esc(p.title)}</button></h4>` +
-          `<p class="meta">${z.entries} entr${z.entries === 1 ? "y" : "ies"}, ${z.statements} statements` +
+          `<p class="meta">${z.entries} page${z.entries === 1 ? "" : "s"}, ${z.statements} statements` +
           (z.mains ? `, ${z.mains} main result${z.mains > 1 ? "s" : ""}` : "") + "</p>" +
           "<ul>" + p.strands.map(s => `<li><button type="button" data-go="s${s}">${esc(D.strands[s].title)}</button></li>`).join("") + "</ul>" +
           `<p class="meta">${restsOn.has(i) ? `Rests on ${partNames(restsOn.get(i))}.` : "Rests on no other area."} ` +
@@ -338,7 +340,7 @@ export default {
       $(".em-scroll").replaceChildren(grid);
       wire(grid, stringKeys(restsOn), stringKeys(usedBy), id => {
         const i = Number(id), z = sizes[i];
-        return `<b>${partName(i)}</b>: ${z.entries} entries in ${((k) => `${k} sub-area${k === 1 ? "" : "s"}`)(D.parts[i].strands.length)}. ` +
+        return `<b>${partName(i)}</b>: ${z.entries} page${z.entries === 1 ? "" : "s"} in ${((k) => `${k} sub-area${k === 1 ? "" : "s"}`)(D.parts[i].strands.length)}. ` +
           (restsOn.has(i) ? `Rests on ${partNames(restsOn.get(i))}. ` : "Rests on no other area. ") +
           (usedBy.has(i) ? `Used by ${partNames(usedBy.get(i))}.` : "No other area uses it.");
       });
@@ -348,7 +350,7 @@ export default {
       restore();
     }
 
-    // ----- One part: one column per strand, the entries in order, arrows between entries.
+    // ----- One part: one column per strand, the pages in order, arrows between pages.
     function part(pi) {
       const P = D.parts[pi], lanes = P.strands, L = lanes.length;
       const laneOf = s => lanes.indexOf(s);
@@ -360,8 +362,8 @@ export default {
         else if (here.has(b)) add(outside, b, a);
         else if (here.has(a)) add(outsideUsers, a, b);
       }
-      $(".em-intro").innerHTML = `The entries of <b>${esc(P.title)}</b>, by sub-area. An arrow runs from an entry to each entry with a statement or proof that uses one of its statements. A coloured edge marks the entries with main results: theorems that no other statement uses.` +
-        (restsOn.has(pi) ? ` The entries of other areas are not drawn; this area rests on ${partNames(restsOn.get(pi))}.` : "") +
+      $(".em-intro").innerHTML = `The pages of <b>${esc(P.title)}</b>, by sub-area. An arrow runs from a page to each page with a statement or proof that uses one of its statements. A coloured edge marks the pages with main results: theorems that no other statement uses.` +
+        (restsOn.has(pi) ? ` The pages of other areas are not drawn; this area rests on ${partNames(restsOn.get(pi))}.` : "") +
         (P.href ? ` <a href="${esc(P.href)}">Introduction to the area</a>.` : "");
       $(".em-controls").innerHTML = "";
       const laneW = 196, gap = 26, pad = 16, top = 56, vgap = 26;
@@ -377,7 +379,7 @@ export default {
         laneBottom[k] = y + h;
       }
       const H = Math.max(...laneBottom) + pad + 4;
-      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Map of the entries of ${P.title} by sub-area` });
+      const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Map of the pages of ${P.title} by sub-area` });
       svg.style.minWidth = Math.min(860, W) + "px";
       lanes.forEach((s, k) => {
         const x = pad + k * (laneW + gap);
@@ -405,36 +407,35 @@ export default {
       for (const e of mine) {
         const p = pos.get(e.n);
         const a = el("a", { href: e.href, class: "em-n" + (e.mains ? " has-main" : ""), "data-id": String(e.n),
-          "aria-label": `Section ${e.n}, ${e.title}${e.mains ? `, ${e.mains} main result${e.mains > 1 ? "s" : ""}` : ""}` }, svg);
-        el("title", {}, a).textContent = `Section ${e.n}: ${e.title}`;
+          "aria-label": `${pageName(e.n)}, ${e.title}` }, svg);
+        el("title", {}, a).textContent = `${pageName(e.n)}: ${e.title}`;
         el("rect", { x: p.x, y: p.y, width: p.w, height: p.h, rx: 5 }, a);
         if (e.mains) el("rect", { x: p.x + 0.6, y: p.y + 0.6, width: 5, height: p.h - 1.2, rx: 2, class: "stripe" }, a);
         const k = el("text", { x: p.x + 14, y: p.y + 19, class: "k" }, a);
-        k.textContent = `SECTION ${e.n}` + (e.mains ? ` · ${e.mains} MAIN RESULT${e.mains > 1 ? "S" : ""}` : "");
+        k.textContent = pageName(e.n).toUpperCase();
         p.lines.forEach((line, i) => { const t = el("text", { x: p.x + 14, y: p.y + 38 + i * 17, class: "t" }, a); t.textContent = line; });
       }
       $(".em-scroll").replaceChildren(svg);
-      // "Sections 3, 4 (Category theory); Section 60 (Polish groups)": the part is named
-      // for the entries of other parts.
-      const sections = list => {
+      // "Pages 18A05.1, 18A22.1 (Category theory); Page 54H05.2 (General topology)": the part
+      // is named for the pages of other parts.
+      const pages = list => {
         const by = new Map();
         for (const n of list) add(by, partOfEntry(n), n);
         return [...by].sort((x, y) => (x[0] === pi ? -1 : y[0] === pi ? 1 : x[0] - y[0])).map(([q, ns]) =>
-          `Section${ns.size > 1 ? "s" : ""} ${[...ns].sort((x, y) => x - y).join(", ")}` + (q === pi ? "" : ` (${partName(q)})`)).join("; ");
+          `Page${ns.size > 1 ? "s" : ""} ${[...ns].sort((x, y) => x - y).map(n => entries.get(n).page).join(", ")}` + (q === pi ? "" : ` (${partName(q)})`)).join("; ");
       };
       wire(svg, stringKeys(preds), stringKeys(succs), id => {
         const n = Number(id), e = entries.get(n);
         const rests = [...(preds.get(n) || []), ...(outside.get(n) || [])];
         const uses = [...(succs.get(n) || []), ...(outsideUsers.get(n) || [])];
-        return `<b>Section ${n}: ${esc(e.title)}</b>. ${e.statements} statement${e.statements === 1 ? "" : "s"}` +
-          (e.mains ? `, ${e.mains} main result${e.mains > 1 ? "s" : ""}` : "") + ". " +
-          (rests.length ? `Rests on ${sections(rests)}, and on what ${rests.length > 1 ? "they rest" : "it rests"} on. ` : "Rests on no other entry. ") +
-          (uses.length ? `Used by ${sections(uses)}.` : "No other entry uses it.");
+        return `<b>${pageName(n)}: ${esc(e.title)}</b>. ${e.statements} statement${e.statements === 1 ? "" : "s"}. ` +
+          (rests.length ? `Rests on ${pages(rests)}, and on what ${rests.length > 1 ? "they rest" : "it rests"} on. ` : "Rests on no other page. ") +
+          (uses.length ? `Used by ${pages(uses)}.` : "No other page uses it.");
       });
-      legend('<span><i class="stripe"></i>Entry with main results</span><span><i></i>Entry</span><span>Arrows lead from an entry to the entries that use it; implied arrows are left out.</span>');
+      legend('<span><i class="stripe"></i>Page with main results</span><span><i></i>Page</span><span>Arrows lead from a page to the pages that use it; implied arrows are left out.</span>');
       textList(mine.map(e => {
         const ps = [...(preds.get(e.n) || []), ...(outside.get(e.n) || [])].sort((x, y) => x - y);
-        return `<li><a href="${esc(e.href)}">Section ${e.n} (${esc(e.title)})</a>` + (ps.length ? ` uses ${ps.map(n => `<a href="${esc(entries.get(n).href)}">Section ${n}</a>`).join(", ")}.` : " uses no other entry.") + "</li>";
+        return `<li><a href="${esc(e.href)}">${pageName(e.n)} (${esc(e.title)})</a>` + (ps.length ? ` uses ${ps.map(n => `<a href="${esc(entries.get(n).href)}">${pageName(n)}</a>`).join(", ")}.` : " uses no other page.") + "</li>";
       }));
       restore();
     }
@@ -442,7 +443,7 @@ export default {
     // ----- One strand: its results (and definitions, if chosen), with what they rest on.
     function strand(si) {
       const s = D.strands[si];
-      $(".em-intro").innerHTML = `The results of the entries in <b>${esc(s.title)}</b>, in ${partName(s.part)}` +
+      $(".em-intro").innerHTML = `The results of the pages in <b>${esc(s.title)}</b>, in ${partName(s.part)}` +
         ". An arrow runs from a statement to each statement that rests on it, directly or through statements not shown here; implied arrows are left out. Boxes with a dotted border are results from other sub-areas that these rest on.";
       $(".em-controls").innerHTML = `<label><input type="checkbox"${showDefs ? " checked" : ""}> Show definitions</label>`;
       $(".em-controls input").addEventListener("change", ev => { showDefs = ev.target.checked; strand(si); });
@@ -464,7 +465,10 @@ export default {
       fix();
       const nLayers = Math.max(0, ...layerOf.values()) + 1;
       const layers = Array.from({ length: nLayers }, () => []);
-      const byNum = (a, b) => { const x = nodes.get(a).num.split(".").map(Number), y = nodes.get(b).num.split(".").map(Number); return x[0] - y[0] || x[1] - y[1]; };
+      // In document order: by page, then by the last part of the number (18A05.1.3 is the third
+      // statement of Page 18A05.1).
+      const place = n => Number(n.num.split(".").pop());
+      const byNum = (a, b) => { const x = nodes.get(a), y = nodes.get(b); return x.entry - y.entry || place(x) - place(y); };
       for (const id of ids) layers[layerOf.get(id)].push(id);
       for (const l of layers) l.sort(byNum);
       // A few barycentre sweeps to reduce crossings.
@@ -481,7 +485,7 @@ export default {
           l.forEach((id, i) => idx.set(id, i / Math.max(1, l.length - 1)));
         }
       }
-      const bw = 172, bgap = 14, perRow = 6, pad = 16, rowGap = 34;
+      const bw = 178, bgap = 14, perRow = 6, pad = 16, rowGap = 34;
       const W = pad * 2 + perRow * bw + (perRow - 1) * bgap;
       const kickFont = "600 11.5px system-ui,sans-serif", titleFont = "600 13.5px system-ui,sans-serif";
       const pos = new Map();
@@ -527,7 +531,7 @@ export default {
         k.textContent = label(n).toUpperCase();
         p.lines.forEach((line, i) => { const t = el("text", { x: p.x + 11, y: p.y + 38 + i * 17, class: "t" }, a); t.textContent = line; });
         if (n.status) el("circle", { cx: p.x + p.w - 9, cy: p.y + 9, r: 4.5, class: `flag ${n.status}` }, a);
-        const note = stub ? `in Section ${n.entry}` : n.proofIn ? `proof in Section ${n.proofIn}` : "";
+        const note = stub ? `on ${pageName(n.entry)}` : n.proofIn ? `proof on ${pageName(n.proofIn)}` : "";
         if (note) { const t = el("text", { x: p.x + 11, y: p.y + 38 + p.lines.length * 17 + (p.lines.length ? 0 : -2), class: "p" }, a); t.textContent = note; }
       }
       $(".em-scroll").replaceChildren(svg);
@@ -537,10 +541,10 @@ export default {
         const n = nodes.get(id), ps = preds.get(id) || new Set(), ss = succs.get(id) || new Set();
         return `<b>${esc(label(n))}${n.title ? " (" + esc(n.title) + ")" : ""}</b>` +
           (n.main ? ", a main result" : n.cited ? ", quoted from the literature" : "") +
-          (n.status ? `, ${FLAG[n.status]}` : "") + `, in Section ${n.entry}` +
+          (n.status ? `, ${FLAG[n.status]}` : "") + `, on ${pageName(n.entry)}` +
           (partOfEntry(n.entry) !== s.part ? ` (${partName(partOfEntry(n.entry))}). ` : ". ") +
           (ps.length ? `Rests on ${list(ps)}. ` : "") + (ss.length ? `Used by ${list(ss)}. ` : "") +
-          (n.proofIn ? `Its proof is in Section ${n.proofIn}. ` : "") +
+          (n.proofIn ? `Its proof is on ${pageName(n.proofIn)}. ` : "") +
           (n.kind !== "Definition" ? `<a href="${esc(D.proofTree)}#tree=${encodeURIComponent(id)}">Its full proof tree</a>.` : "");
       });
       legend('<span><i class="main"></i>Main result</span><span><i></i>Result</span>' +

@@ -5,7 +5,7 @@ A map between pseudometric spaces is Lipschitz if it multiplies distances by at 
 ({prf:ref}`prop-lipschitz-maps`). A real-valued Lipschitz function on a subset extends to the whole space with the same constant ({prf:ref}`thm-lipschitz-extension`). A map that is Lipschitz and does not contract distances by more
 than a constant factor is bi-Lipschitz, and two pseudometrics related in this way have the same topology, the same bounded sets, and the same Cauchy sequences ({prf:ref}`prop-bi-lipschitz-maps`).
 
-Quasi-isometries, for which the estimates need only hold up to an additive constant, are treated in the section on finitely generated groups ({prf:ref}`def-quasi-isometry`). Hölder maps are treated in a section of their own ({prf:ref}`def-holder-map`).
+Quasi-isometries, for which the estimates need only hold up to an additive constant, are treated on the page about finitely generated groups ({prf:ref}`def-quasi-isometry`). Hölder maps are treated in a section of their own ({prf:ref}`def-holder-map`).
 
 :::{prf:definition} Lipschitz map
 :label: def-lipschitz-map

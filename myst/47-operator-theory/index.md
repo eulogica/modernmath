@@ -6,7 +6,7 @@ description: "Operator theory: invertible operators and the spectrum, Fredholm o
 # Operator theory
 
 This area of [ModernMath](#sec-modernmath) is the area 47-XX of MSC2020, the
-Mathematics Subject Classification. Its entries treat bounded linear operators between
+Mathematics Subject Classification. Its pages treat bounded linear operators between
 Banach spaces: invertibility and one-sided inverses, Fredholm operators and their index,
 and compact operators with the Fredholm alternative; and operators on Hilbert spaces: the
 adjoint, self-adjoint, normal, unitary, and positive operators, projections, the spectral
@@ -14,7 +14,7 @@ theorem in finite dimension and the mean ergodic theorem, and partially defined 
 with their adjoints and closures. Permanent tags assigned in this area
 begin with K.
 
-Its entries are grouped by the sub-areas of MSC2020 that hold their primary
+Its pages are grouped by the sub-areas of MSC2020 that hold their primary
 codes; the map on the [front page](#sec-modernmath) shows these groups, and
 the [tree of ModernMath](https://modernmath.com/msc/47-XX/) shows the area
 with its sub-areas and subjects. *47Axx General theory of linear operators* treats
@@ -36,7 +36,7 @@ The area rests on the basic theory of Banach spaces in the area
 [spectrum of an element of a Banach algebra](#sec-banach-algebras) is, for the algebra of
 operators on a complex Banach space, the spectrum of an operator treated here, and the
 [compact operators on a Hilbert space as a C\*-algebra](#sec-compact-operators) are treated
-in their own entry. The entries on operators on Hilbert spaces rest on
+on their own page. The pages on operators on Hilbert spaces rest on
 [](#sec-hilbert-spaces); the algebra $B(H)$ of bounded operators on a complex Hilbert space
 is the first example of a [C\*-algebra](#sec-cstar-algebras), and the spectral theory of
 normal operators is continued there by the
@@ -87,11 +87,11 @@ operators {cite:p}`vonNeumann1929Operators`. Two papers of von Neumann of 1932 s
 means of graphs {cite:p}`vonNeumann1932Adjungierte` and prove a mean ergodic theorem for
 one-parameter groups of unitary operators {cite:p}`vonNeumann1932Ergodic`, and Stone's book of
 the same year gives a systematic exposition of the theory {cite:p}`Stone1932`. The histories of
-the entries give the details.
+the pages give the details.
 
-The entries follow the books of Brezis {cite:p}`Brezis2011` and Davidson {cite:p}`Davidson2025`.
+The pages follow the books of Brezis {cite:p}`Brezis2011` and Davidson {cite:p}`Davidson2025`.
 Brezis works with real scalars. Davidson allows both fields, and takes complex scalars for the
-spectrum. The entries on operators on Hilbert spaces also follow the books of Rudin
+spectrum. The pages on operators on Hilbert spaces also follow the books of Rudin
 {cite:p}`Rudin1991`, Weidmann {cite:p}`Weidmann1980`, Schmüdgen {cite:p}`Schmudgen2012`, and, in
 finite dimension, Axler {cite:p}`Axler2015`.
 
