@@ -16169,6 +16169,22 @@
    "start": 56,
    "kind": "def"
   },
+  "HasSmallInductiveDimensionLE": {
+   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Classes",
+   "line": 63,
+   "end": 64,
+   "start": 62,
+   "kind": "abbrev"
+  },
+  "HasSmallInductiveDimensionLT.mono": {
+   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Classes",
+   "line": 73,
+   "end": 82,
+   "start": 73,
+   "kind": "theorem"
+  },
   "HereditarilyLindelof.to_Lindelof": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
    "module": "Mathlib.Topology.Compactness.Lindelof",
@@ -16890,6 +16906,14 @@
    "end": 110,
    "start": 107,
    "kind": "def"
+  },
+  "Homeomorph.smallInductiveDimension_congr": {
+   "file": "Mathlib/Topology/InductiveDimension/Functions.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Functions",
+   "line": 128,
+   "end": 130,
+   "start": 127,
+   "kind": "theorem"
   },
   "Homeomorph.symm": {
    "file": "Mathlib/Topology/Homeomorph/Defs.lean",
@@ -18654,6 +18678,22 @@
    "start": 195,
    "kind": "theorem"
   },
+  "IsCompact.isClopen_constructibleTopology_of_isClosed": {
+   "file": "Mathlib/Topology/Spectral/ConstructibleTopology.lean",
+   "module": "Mathlib.Topology.Spectral.ConstructibleTopology",
+   "line": 93,
+   "end": 95,
+   "start": 93,
+   "kind": "lemma"
+  },
+  "IsCompact.isClopen_constructibleTopology_of_isOpen": {
+   "file": "Mathlib/Topology/Spectral/ConstructibleTopology.lean",
+   "module": "Mathlib.Topology.Spectral.ConstructibleTopology",
+   "line": 89,
+   "end": 91,
+   "start": 89,
+   "kind": "lemma"
+  },
   "IsCompact.isClosed": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
    "module": "Mathlib.Topology.Separation.Hausdorff",
@@ -18678,6 +18718,14 @@
    "start": 739,
    "kind": "theorem"
   },
+  "IsCompact.isConstructible": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 331,
+   "end": 332,
+   "start": 331,
+   "kind": "lemma"
+  },
   "IsCompact.isCountablyCompact": {
    "file": "Mathlib/Topology/Compactness/CountablyCompact.lean",
    "module": "Mathlib.Topology.Compactness.CountablyCompact",
@@ -18693,6 +18741,14 @@
    "end": 521,
    "start": 519,
    "kind": "theorem"
+  },
+  "IsCompact.isRetrocompact": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 327,
+   "end": 328,
+   "start": 327,
+   "kind": "lemma"
   },
   "IsCompact.isSeparable": {
    "file": "Mathlib/Topology/Metrizable/Basic.lean",
@@ -20831,6 +20887,14 @@
     "07VB"
    ]
   },
+  "IsOpenMap.exists_opens_image_eq_of_prespectralSpace": {
+   "file": "Mathlib/Topology/Spectral/Prespectral.lean",
+   "module": "Mathlib.Topology.Spectral.Prespectral",
+   "line": 143,
+   "end": 164,
+   "start": 141,
+   "kind": "lemma"
+  },
   "IsOpenMap.finite_connectedComponents_of_finite_preimage_singleton": {
    "file": "Mathlib/Topology/Connected/CardComponents.lean",
    "module": "Mathlib.Topology.Connected.CardComponents",
@@ -21290,6 +21354,14 @@
    "start": 207,
    "kind": "lemma"
   },
+  "IsProperMap.isSpectralMap": {
+   "file": "Mathlib/Topology/Spectral/Hom.lean",
+   "module": "Mathlib.Topology.Spectral.Hom",
+   "line": 63,
+   "end": 64,
+   "start": 63,
+   "kind": "theorem"
+  },
   "IsProperMap.pi_map": {
    "file": "Mathlib/Topology/Maps/Proper/Basic.lean",
    "module": "Mathlib.Topology.Maps.Proper.Basic",
@@ -21338,6 +21410,14 @@
    "start": 295,
    "kind": "theorem"
   },
+  "IsQuasiSeparated": {
+   "file": "Mathlib/Topology/QuasiSeparated.lean",
+   "module": "Mathlib.Topology.QuasiSeparated",
+   "line": 40,
+   "end": 41,
+   "start": 36,
+   "kind": "def"
+  },
   "IsQuotientCoveringMap.isCoveringMap": {
    "file": "Mathlib/Topology/Covering/Quotient.lean",
    "module": "Mathlib.Topology.Covering.Quotient",
@@ -21353,6 +21433,114 @@
    "end": 50,
    "start": 43,
    "kind": "class"
+  },
+  "IsRetrocompact": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 49,
+   "end": 49,
+   "start": 47,
+   "kind": "def",
+   "stacks": [
+    "005A"
+   ]
+  },
+  "IsRetrocompact.iUnion": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 78,
+   "end": 79,
+   "start": 78,
+   "kind": "lemma"
+  },
+  "IsRetrocompact.image_of_isEmbedding": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 140,
+   "end": 146,
+   "start": 139,
+   "kind": "lemma",
+   "stacks": [
+    "005B"
+   ]
+  },
+  "IsRetrocompact.inter_isOpen": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 123,
+   "end": 125,
+   "start": 123,
+   "kind": "lemma"
+  },
+  "IsRetrocompact.isCompact": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 321,
+   "end": 322,
+   "start": 321,
+   "kind": "lemma"
+  },
+  "IsRetrocompact.isConstructible": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 221,
+   "end": 222,
+   "start": 221,
+   "kind": "lemma"
+  },
+  "IsRetrocompact.preimage_of_isClosedEmbedding": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 156,
+   "end": 164,
+   "start": 155,
+   "kind": "lemma",
+   "stacks": [
+    "09YE"
+   ]
+  },
+  "IsRetrocompact.preimage_of_isOpenEmbedding": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 149,
+   "end": 153,
+   "start": 148,
+   "kind": "lemma",
+   "stacks": [
+    "005J"
+   ]
+  },
+  "IsRetrocompact.singleton": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 55,
+   "end": 56,
+   "start": 55,
+   "kind": "lemma"
+  },
+  "IsRetrocompact.union": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 58,
+   "end": 60,
+   "start": 58,
+   "kind": "lemma"
+  },
+  "IsRetrocompact.univ": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 52,
+   "end": 53,
+   "start": 52,
+   "kind": "lemma"
+  },
+  "IsRetrocompact_iff_isSpectralMap_subtypeVal": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 131,
+   "end": 137,
+   "start": 131,
+   "kind": "lemma"
   },
   "IsRightContinuous.separableSpace_range": {
    "file": "Mathlib/Topology/Order/Cadlag.lean",
@@ -21776,6 +21964,29 @@
    "end": 94,
    "start": 88,
    "kind": "lemma"
+  },
+  "IsSpectralMap": {
+   "file": "Mathlib/Topology/Spectral/Hom.lean",
+   "module": "Mathlib.Topology.Spectral.Hom",
+   "line": 42,
+   "end": 45,
+   "start": 39,
+   "kind": "structure",
+   "stacks": [
+    "005A",
+    "08YG"
+   ]
+  },
+  "IsSpectralMap.comp": {
+   "file": "Mathlib/Topology/Spectral/Hom.lean",
+   "module": "Mathlib.Topology.Spectral.Hom",
+   "line": 58,
+   "end": 61,
+   "start": 57,
+   "kind": "theorem",
+   "stacks": [
+    "005B"
+   ]
   },
   "IsStarNormal": {
    "file": "Mathlib/Algebra/Star/SelfAdjoint.lean",
@@ -29364,6 +29575,14 @@
    "start": 48,
    "kind": "class"
   },
+  "NoetherianSpace.to_quasiSeparatedSpace": {
+   "file": "Mathlib/Topology/QuasiSeparated.lean",
+   "module": "Mathlib.Topology.QuasiSeparated",
+   "line": 112,
+   "end": 114,
+   "start": 112,
+   "kind": "instance"
+  },
   "NonLindelofSpace": {
    "file": "Mathlib/Topology/Compactness/Lindelof.lean",
    "module": "Mathlib.Topology.Compactness.Lindelof",
@@ -35494,6 +35713,65 @@
    "start": 120,
    "kind": "theorem"
   },
+  "PrespectralSpace": {
+   "file": "Mathlib/Topology/Spectral/Prespectral.lean",
+   "module": "Mathlib.Topology.Spectral.Prespectral",
+   "line": 30,
+   "end": 31,
+   "start": 28,
+   "kind": "class",
+   "stacks": [
+    "08YG"
+   ]
+  },
+  "PrespectralSpace.exists_isCompact_and_isOpen_between": {
+   "file": "Mathlib/Topology/Spectral/Prespectral.lean",
+   "module": "Mathlib.Topology.Spectral.Prespectral",
+   "line": 166,
+   "end": 177,
+   "start": 166,
+   "kind": "lemma"
+  },
+  "PrespectralSpace.of_isClosedEmbedding": {
+   "file": "Mathlib/Topology/Spectral/Prespectral.lean",
+   "module": "Mathlib.Topology.Spectral.Prespectral",
+   "line": 77,
+   "end": 79,
+   "start": 77,
+   "kind": "lemma"
+  },
+  "PrespectralSpace.of_isInducing": {
+   "file": "Mathlib/Topology/Spectral/Prespectral.lean",
+   "module": "Mathlib.Topology.Spectral.Prespectral",
+   "line": 70,
+   "end": 75,
+   "start": 70,
+   "kind": "lemma"
+  },
+  "PrespectralSpace.of_isOpenCover": {
+   "file": "Mathlib/Topology/Spectral/Prespectral.lean",
+   "module": "Mathlib.Topology.Spectral.Prespectral",
+   "line": 62,
+   "end": 68,
+   "start": 62,
+   "kind": "lemma"
+  },
+  "PrespectralSpace.of_isTopologicalBasis": {
+   "file": "Mathlib/Topology/Spectral/Prespectral.lean",
+   "module": "Mathlib.Topology.Spectral.Prespectral",
+   "line": 34,
+   "end": 38,
+   "start": 33,
+   "kind": "lemma"
+  },
+  "PrespectralSpace.opensEquiv": {
+   "file": "Mathlib/Topology/Spectral/Prespectral.lean",
+   "module": "Mathlib.Topology.Spectral.Prespectral",
+   "line": 112,
+   "end": 138,
+   "start": 111,
+   "kind": "def"
+  },
   "PriestleySpace": {
    "file": "Mathlib/Topology/Order/Priestley.lean",
    "module": "Mathlib.Topology.Order.Priestley",
@@ -36464,6 +36742,49 @@
    "end": 573,
    "start": 567,
    "kind": "class"
+  },
+  "QuasiSeparatedSpace": {
+   "file": "Mathlib/Topology/QuasiSeparated.lean",
+   "module": "Mathlib.Topology.QuasiSeparated",
+   "line": 46,
+   "end": 49,
+   "start": 43,
+   "kind": "class"
+  },
+  "QuasiSeparatedSpace.isRetrocompact_iff_isCompact": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 335,
+   "end": 337,
+   "start": 334,
+   "kind": "lemma",
+   "stacks": [
+    "0069"
+   ]
+  },
+  "QuasiSeparatedSpace.of_isOpenCover": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 299,
+   "end": 314,
+   "start": 299,
+   "kind": "lemma"
+  },
+  "QuasiSeparatedSpace.of_isOpenEmbedding": {
+   "file": "Mathlib/Topology/QuasiSeparated.lean",
+   "module": "Mathlib.Topology.QuasiSeparated",
+   "line": 133,
+   "end": 135,
+   "start": 133,
+   "kind": "lemma"
+  },
+  "QuasiSeparatedSpace.of_isTopologicalBasis": {
+   "file": "Mathlib/Topology/QuasiSeparated.lean",
+   "module": "Mathlib.Topology.QuasiSeparated",
+   "line": 116,
+   "end": 125,
+   "start": 116,
+   "kind": "lemma"
   },
   "QuasiSober": {
    "file": "Mathlib/Topology/Sober.lean",
@@ -42029,6 +42350,17 @@
    "start": 143,
    "kind": "theorem"
   },
+  "SpectralSpace": {
+   "file": "Mathlib/Topology/Spectral/Basic.lean",
+   "module": "Mathlib.Topology.Spectral.Basic",
+   "line": 38,
+   "end": 47,
+   "start": 33,
+   "kind": "class",
+   "stacks": [
+    "08YG"
+   ]
+  },
   "StableUnderGeneralization": {
    "file": "Mathlib/Topology/Inseparable.lean",
    "module": "Mathlib.Topology.Inseparable",
@@ -43559,6 +43891,14 @@
    "line": 114,
    "end": 116,
    "start": 113,
+   "kind": "instance"
+  },
+  "T2Space.to_quasiSeparatedSpace": {
+   "file": "Mathlib/Topology/QuasiSeparated.lean",
+   "module": "Mathlib.Topology.QuasiSeparated",
+   "line": 109,
+   "end": 110,
+   "start": 109,
    "kind": "instance"
   },
   "T35Space": {
@@ -46039,6 +46379,125 @@
    "start": 475,
    "kind": "theorem"
   },
+  "Topology.IsConstructible": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 175,
+   "end": 176,
+   "start": 170,
+   "kind": "def"
+  },
+  "Topology.IsConstructible.empty": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 179,
+   "end": 179,
+   "start": 178,
+   "kind": "lemma"
+  },
+  "Topology.IsConstructible.image_of_isClosedEmbedding": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 273,
+   "end": 290,
+   "start": 272,
+   "kind": "lemma",
+   "stacks": [
+    "09YG"
+   ]
+  },
+  "Topology.IsConstructible.image_of_isOpenEmbedding": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 261,
+   "end": 270,
+   "start": 260,
+   "kind": "lemma",
+   "stacks": [
+    "09YD"
+   ]
+  },
+  "Topology.IsConstructible.induction_of_isTopologicalBasis": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 340,
+   "end": 368,
+   "start": 339,
+   "kind": "lemma"
+  },
+  "Topology.IsConstructible.inter": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 187,
+   "end": 188,
+   "start": 187,
+   "kind": "lemma"
+  },
+  "Topology.IsConstructible.isLocallyConstructible": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 379,
+   "end": 382,
+   "start": 379,
+   "kind": "lemma"
+  },
+  "Topology.IsConstructible.preimage": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 241,
+   "end": 248,
+   "start": 238,
+   "kind": "lemma",
+   "stacks": [
+    "005I"
+   ]
+  },
+  "Topology.IsConstructible.preimage_of_isClosedEmbedding": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 256,
+   "end": 258,
+   "start": 255,
+   "kind": "lemma",
+   "stacks": [
+    "09YE"
+   ]
+  },
+  "Topology.IsConstructible.preimage_of_isOpenEmbedding": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 251,
+   "end": 253,
+   "start": 250,
+   "kind": "lemma",
+   "stacks": [
+    "005J"
+   ]
+  },
+  "Topology.IsConstructible.sdiff": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 190,
+   "end": 191,
+   "start": 190,
+   "kind": "lemma"
+  },
+  "Topology.IsConstructible.union": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 184,
+   "end": 185,
+   "start": 184,
+   "kind": "lemma"
+  },
+  "Topology.IsConstructible.univ": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 182,
+   "end": 182,
+   "start": 181,
+   "kind": "lemma"
+  },
   "Topology.IsEmbedding": {
    "file": "Mathlib/Topology/Defs/Induced.lean",
    "module": "Mathlib.Topology.Defs.Induced",
@@ -46503,6 +46962,14 @@
    "start": 251,
    "kind": "theorem"
   },
+  "Topology.IsInducing.smallInductiveDimension_le": {
+   "file": "Mathlib/Topology/InductiveDimension/Functions.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Functions",
+   "line": 106,
+   "end": 108,
+   "start": 105,
+   "kind": "theorem"
+  },
   "Topology.IsInducing.specializes_iff": {
    "file": "Mathlib/Topology/Inseparable.lean",
    "module": "Mathlib.Topology.Inseparable",
@@ -46542,6 +47009,73 @@
    "end": 238,
    "start": 227,
    "kind": "instance"
+  },
+  "Topology.IsLocallyConstructible": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 377,
+   "end": 377,
+   "start": 374,
+   "kind": "def",
+   "stacks": [
+    "005G"
+   ]
+  },
+  "Topology.IsLocallyConstructible.iff_isConstructible_of_isOpenCover": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 533,
+   "end": 538,
+   "start": 533,
+   "kind": "lemma"
+  },
+  "Topology.IsLocallyConstructible.iff_of_isOpenCover": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 527,
+   "end": 531,
+   "start": 527,
+   "kind": "lemma"
+  },
+  "Topology.IsLocallyConstructible.inter": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 393,
+   "end": 404,
+   "start": 393,
+   "kind": "lemma"
+  },
+  "Topology.IsLocallyConstructible.isConstructible": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 487,
+   "end": 491,
+   "start": 487,
+   "kind": "lemma"
+  },
+  "Topology.IsLocallyConstructible.isConstructible_of_subset_of_isCompact": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 465,
+   "end": 485,
+   "start": 465,
+   "kind": "lemma"
+  },
+  "Topology.IsLocallyConstructible.preimage_of_isOpenEmbedding": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 457,
+   "end": 463,
+   "start": 457,
+   "kind": "lemma"
+  },
+  "Topology.IsLocallyConstructible.union": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 430,
+   "end": 443,
+   "start": 430,
+   "kind": "lemma"
   },
   "Topology.IsLower.toContinuousInf": {
    "file": "Mathlib/Topology/Order/LowerUpperTopology.lean",
@@ -46639,6 +47173,14 @@
    "start": 125,
    "kind": "lemma"
   },
+  "Topology.IsOpenEmbedding.prespectralSpace": {
+   "file": "Mathlib/Topology/Spectral/Prespectral.lean",
+   "module": "Mathlib.Topology.Spectral.Prespectral",
+   "line": 84,
+   "end": 95,
+   "start": 81,
+   "kind": "lemma"
+  },
   "Topology.IsOpenEmbedding.quasiSober": {
    "file": "Mathlib/Topology/Sober.lean",
    "module": "Mathlib.Topology.Sober",
@@ -46662,6 +47204,14 @@
    "end": 1293,
    "start": 1292,
    "kind": "lemma"
+  },
+  "Topology.IsOpenEmbedding.spectralSpace": {
+   "file": "Mathlib/Topology/Spectral/Basic.lean",
+   "module": "Mathlib.Topology.Spectral.Basic",
+   "line": 41,
+   "end": 47,
+   "start": 41,
+   "kind": "theorem"
   },
   "Topology.IsOpenEmbedding.toOpenPartialHomeomorph": {
    "file": "Mathlib/Topology/OpenPartialHomeomorph/Basic.lean",
@@ -47086,6 +47636,22 @@
    "end": 498,
    "start": 493,
    "kind": "instance"
+  },
+  "Topology.isConstructible_compl": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 196,
+   "end": 197,
+   "start": 196,
+   "kind": "lemma"
+  },
+  "Topology.isConstructible_preimage_iff_of_isOpenEmbedding": {
+   "file": "Mathlib/Topology/Constructible.lean",
+   "module": "Mathlib.Topology.Constructible",
+   "line": 292,
+   "end": 297,
+   "start": 292,
+   "kind": "lemma"
   },
   "Topology.isEmbedding_iff_isStrictMap_injective": {
    "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
@@ -49961,6 +50527,14 @@
    "start": 158,
    "kind": "theorem"
   },
+  "WithConstructibleTopology": {
+   "file": "Mathlib/Topology/Spectral/ConstructibleTopology.lean",
+   "module": "Mathlib.Topology.Spectral.ConstructibleTopology",
+   "line": 48,
+   "end": 49,
+   "start": 46,
+   "kind": "abbrev"
+  },
   "WithLp.instProdCompleteSpace": {
    "file": "Mathlib/Analysis/Normed/Lp/ProdLp.lean",
    "module": "Mathlib.Analysis.Normed.Lp.ProdLp",
@@ -52027,6 +52601,17 @@
    "start": 811,
    "kind": "theorem"
   },
+  "compactSpace_withConstructibleTopology": {
+   "file": "Mathlib/Topology/Spectral/ConstructibleTopology.lean",
+   "module": "Mathlib.Topology.Spectral.ConstructibleTopology",
+   "line": 161,
+   "end": 234,
+   "start": 157,
+   "kind": "instance",
+   "stacks": [
+    "0901"
+   ]
+  },
   "compact_basis_nhds": {
    "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
    "module": "Mathlib.Topology.Compactness.LocallyCompact",
@@ -52394,6 +52979,30 @@
    "end": 754,
    "start": 745,
    "kind": "theorem"
+  },
+  "constructibleTopology": {
+   "file": "Mathlib/Topology/Spectral/ConstructibleTopology.lean",
+   "module": "Mathlib.Topology.Spectral.ConstructibleTopology",
+   "line": 43,
+   "end": 44,
+   "start": 40,
+   "kind": "def"
+  },
+  "constructibleTopologySubbasis": {
+   "file": "Mathlib/Topology/Spectral/ConstructibleTopology.lean",
+   "module": "Mathlib.Topology.Spectral.ConstructibleTopology",
+   "line": 37,
+   "end": 38,
+   "start": 35,
+   "kind": "def"
+  },
+  "constructibleTopology_eq_generateFrom_isConstructible": {
+   "file": "Mathlib/Topology/Spectral/ConstructibleTopology.lean",
+   "module": "Mathlib.Topology.Spectral.ConstructibleTopology",
+   "line": 138,
+   "end": 142,
+   "start": 138,
+   "kind": "lemma"
   },
   "continuousAt_const": {
    "file": "Mathlib/Topology/Continuous.lean",
@@ -54410,6 +55019,14 @@
    "line": 62,
    "end": 103,
    "start": 60,
+   "kind": "theorem"
+  },
+  "hasSmallInductiveDimensionLT_zero_iff": {
+   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Classes",
+   "line": 67,
+   "end": 68,
+   "start": 66,
    "kind": "theorem"
   },
   "himp_bot": {
@@ -56559,6 +57176,22 @@
    "start": 326,
    "kind": "theorem"
   },
+  "isQuasiSeparated_iff_quasiSeparatedSpace": {
+   "file": "Mathlib/Topology/QuasiSeparated.lean",
+   "module": "Mathlib.Topology.QuasiSeparated",
+   "line": 103,
+   "end": 107,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "isQuasiSeparated_univ_iff": {
+   "file": "Mathlib/Topology/QuasiSeparated.lean",
+   "module": "Mathlib.Topology.QuasiSeparated",
+   "line": 51,
+   "end": 54,
+   "start": 51,
+   "kind": "theorem"
+  },
   "isQuotientCoveringMap_quotientMk_of_properlyDiscontinuousSMul": {
    "file": "Mathlib/Topology/Covering/Quotient.lean",
    "module": "Mathlib.Topology.Covering.Quotient",
@@ -56670,6 +57303,14 @@
    "end": 176,
    "start": 174,
    "kind": "lemma"
+  },
+  "isSpectralMap_id": {
+   "file": "Mathlib/Topology/Spectral/Hom.lean",
+   "module": "Mathlib.Topology.Spectral.Hom",
+   "line": 54,
+   "end": 55,
+   "start": 54,
+   "kind": "theorem"
   },
   "isStarProjection_iff_eq_starProjection_range": {
    "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
@@ -56797,6 +57438,14 @@
    "end": 185,
    "start": 184,
    "kind": "theorem"
+  },
+  "latticeClosure_constructibleTopologySubbasis": {
+   "file": "Mathlib/Topology/Spectral/ConstructibleTopology.lean",
+   "module": "Mathlib.Topology.Spectral.ConstructibleTopology",
+   "line": 106,
+   "end": 120,
+   "start": 106,
+   "kind": "lemma"
   },
   "le_compl_compl": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
@@ -58930,6 +59579,38 @@
    "start": 327,
    "kind": "theorem"
   },
+  "smallInductiveDimension": {
+   "file": "Mathlib/Topology/InductiveDimension/Functions.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Functions",
+   "line": 32,
+   "end": 33,
+   "start": 31,
+   "kind": "def"
+  },
+  "smallInductiveDimension_eq_bot": {
+   "file": "Mathlib/Topology/InductiveDimension/Functions.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Functions",
+   "line": 83,
+   "end": 85,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "smallInductiveDimension_le_iff": {
+   "file": "Mathlib/Topology/InductiveDimension/Functions.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Functions",
+   "line": 48,
+   "end": 51,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "smallInductiveDimension_subtype_le": {
+   "file": "Mathlib/Topology/InductiveDimension/Functions.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Functions",
+   "line": 111,
+   "end": 113,
+   "start": 110,
+   "kind": "theorem"
+  },
   "smul_connectedComponent": {
    "file": "Mathlib/Topology/Algebra/Group/Basic.lean",
    "module": "Mathlib.Topology.Algebra.Group.Basic",
@@ -60319,6 +61000,14 @@
    "module": "Mathlib.Analysis.LocallyConvex.AbsConvexOpen",
    "line": 112,
    "end": 133,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "zeroDimensionalSpace_def'": {
+   "file": "Mathlib/Topology/InductiveDimension/Classes.lean",
+   "module": "Mathlib.Topology.InductiveDimension.Classes",
+   "line": 111,
+   "end": 112,
    "start": 111,
    "kind": "theorem"
   },
