@@ -269,7 +269,7 @@ euclidean metric and the maximum metric on $\mathbb{R}^n$ have the same bounded 
 Let $G$ be a group. A *group bornology* on $G$ is a bornology on $G$ for which the multiplication $G\times G\to G$, $(x,y)\mapsto xy$, and the inversion $G\to G$, $x\mapsto x^{-1}$, are bornologous. A *bornological group* is a group with a group bornology.
 :::
 
-For subsets $A$ and $B$ of a group we write $AB=\{ab:a\in A,\ b\in B\}$ and $A^{-1}=\{a^{-1}:a\in A\}$.
+For subsets $A$ and $B$ of a monoid we write $AB=\{ab:a\in A,\ b\in B\}$, and in a group we write $A^{-1}=\{a^{-1}:a\in A\}$.
 
 :::{prf:proposition} Bornological groups
 :label: prop-bornological-groups
@@ -300,8 +300,8 @@ So the claim follows from (1). The metric of a normed space is invariant under t
 :::{prf:example} Bounded multiplications
 :label: ex-bounded-multiplications
 
-The multiplication of a monoid can be bornologous if there are no inverses. Let $M$ be a monoid with a bornology for which the multiplication $M\times M\to M$ is bornologous. If $B\subseteq M$ is bounded and $n\in\mathbb{N}$, then $\{x^n:x\in B\}$ is bounded. This follows by induction on $n$, because the case $n=0$ is clear and $\{x^{n+1}:x\in B\}$ is contained in the product of the sets $\{x^n:x\in B\}$ and $B$. For example, let $R$ be a normed space over $\mathbb{F}$ with a bilinear and associative multiplication, a unit, and
-$\|xy\|\le\|x\|\,\|y\|$ for all $x,y\in R$. If $\|x\|\le r$ for all $x\in A$ and $\|y\|\le s$ for all $y\in B$, then $\|z\|\le rs$ for all $z\in AB$. So the multiplication of $R$ is bornologous. This holds in particular for the multiplications of $\mathbb{R}$, $\mathbb{C}$, and $[0,\infty)$.
+The multiplication of a monoid can be bornologous also when there are no inverses. Let $M$ be a monoid with a bornology for which the multiplication $M\times M\to M$ is bornologous. If $B\subseteq M$ is bounded and $n\in\mathbb{N}$, then $\{x^n:x\in B\}$ is bounded. This follows by induction on $n$, because the case $n=0$ is clear and $\{x^{n+1}:x\in B\}$ is contained in the product of the sets $\{x^n:x\in B\}$ and $B$. For example, let $R$ be a normed space over $\mathbb{F}$ with a bilinear and associative multiplication, a unit, and
+$\|xy\|\le\|x\|\,\|y\|$ for all $x,y\in R$. If $\|x\|\le r$ for all $x\in A$ and $\|y\|\le s$ for all $y\in B$, then $\|z\|\le rs$ for all $z\in AB$. So the multiplication of $R$ is bornologous. This holds in particular for the multiplications of $\mathbb{R}$ and $\mathbb{C}$, and hence also for that of $[0,\infty)$.
 :::
 
 % history
