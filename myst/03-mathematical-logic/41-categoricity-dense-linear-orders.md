@@ -358,15 +358,22 @@ points are taken from one order only, the union is an embedding. {prf:ref}`thm-v
 
 % history
 
-Cantor proved in 1895 that the order of the rational numbers is determined by three properties:
-it is countable, it is dense, and it has no first and no last element ({cite}`Cantor1895`; p.
-128 of {cite}`Hodges1993`). The proof with maps that are extended alternately from both sides
-came later. It is due to Huntington, in an exposition of the theory of ordered sets, and to
-Hausdorff, in the treatise of 1914 ({cite}`Huntington1905`; {cite}`Hausdorff1914`; p. 128 of
-{cite}`Hodges1993`). Huntington refers to Cantor's paper, and assigns a partner in turn to the
-next element of the one order and to the next element of the other (§45, p. 178 of
-{cite}`Huntington1905`). The method has often been ascribed to Cantor, without evidence (p. 128
-of {cite}`Hodges1993`).
+In 1895 Cantor proved that every countably infinite dense linear order without
+endpoints is isomorphic to the order of the rational numbers
+(§9, pp. 504–506 of {cite}`Cantor1895`). He took the points of one order in turn and
+chose for each the first point in an enumeration of the other order that respected
+all earlier comparisons. He proved separately by induction that every point of the
+second order occurred.
+
+Hodges attributes the back-and-forth argument to Huntington and Hausdorff
+(p. 128 of {cite}`Hodges1993`). Huntington's account appeared in July 1905. Citing
+Cantor, he alternated between the two enumerations, skipping points already
+paired (§45, p. 178 of {cite}`Huntington1905`). His rule for finding the
+next partner assumes that the first $n$ points of one enumeration are paired
+with the first $n$ of the other. The earlier choices need not have this property.
+The proof of {prf:ref}`thm-cantor-dense-orders` uses all the pairs already chosen
+to determine the interval in which the next partner must lie. Hausdorff also
+used the method in his treatise of 1914 {cite:p}`Hausdorff1914`.
 
 A system of axioms was called categorical by Veblen in 1904, in a paper on the axioms of
 geometry, if all its models are isomorphic ({cite}`Veblen1904`; p. 650 of {cite}`Hodges1993`). A
