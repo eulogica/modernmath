@@ -1,5 +1,5 @@
 ---
-description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, cliques, colourings, matchings, Tutte's theorem, Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, and extremal set theory."
+description: "Combinatorics, the area 05-XX of MSC2020 in ModernMath, with graphs, their degrees, paths, cycles, and connectedness, Eulerian trails, trees, distances in graphs, cliques, colourings, matchings, Tutte's theorem, extremal graph theory, Turán's theorem, Szemerédi's regularity lemma, Kőnig's infinity lemma, Hindman's theorem, the Hales–Jewett theorem, Hall's marriage theorem, the pigeonhole principle, and extremal set theory."
 ---
 
 (sec-about-combinatorics)=
@@ -12,7 +12,11 @@ Mathematics Subject Classification. Its pages treat, in the sub-area 05Cxx Graph
 [connected graphs](#sec-connected-graphs) and bridges, [Eulerian trails](#sec-eulerian-trails),
 [trees and forests](#sec-trees-and-forests), [distances in graphs](#sec-distance-in-graphs),
 [cliques, independent sets, and vertex covers](#sec-cliques-and-independent-sets),
-[colourings of graphs](#sec-graph-colourings), [matchings](#sec-matchings-and-tutte-theorem) with Tutte's theorem, and
+[colourings of graphs](#sec-graph-colourings), [matchings](#sec-matchings-and-tutte-theorem) with Tutte's theorem,
+extremal graph theory with [Turán's theorem](#sec-turan-theorem), the
+[Andrásfai–Erdős–Sós theorem](#sec-andrasfai-erdos-sos-theorem), the [Erdős–Stone theorem](#sec-erdos-stone-theorem), the
+[Zarankiewicz problem](#sec-zarankiewicz-problem), [Szemerédi's regularity lemma](#sec-szemeredi-regularity-lemma), and the
+[triangle removal lemma](#sec-triangle-removal-lemma), and
 [Kőnig's infinity lemma](#sec-koenig-infinity-lemma) for graphs, ordered
 sets, trees, and sequences of finite sets; and, in the sub-area 05Dxx Extremal combinatorics,
 [Hindman's theorem](#sec-hindman-theorem) on finite sums and products,
@@ -51,6 +55,13 @@ colourings began with the four colour problem, which was raised by Francis Guthr
 (Chapter 5, notes of {cite}`Diestel2025`). Tutte's theorem on perfect matchings is from 1947 (Theorem 2.2.1 of
 {cite}`Diestel2025`). More is said on
 the pages about [colourings](#sec-graph-colourings) and [matchings](#sec-matchings-and-tutte-theorem).
+
+Extremal graph theory goes back to Turán's theorem of 1941 (Chapter 23, Section 1.1 of {cite}`HandbookCombinatorics1995`).
+Erdős and Stone proved their theorem in 1946 {cite:p}`ErdosStone1946`, and Erdős and Simonovits derived the Turán density of
+every graph from it in 1966 {cite:p}`ErdosSimonovits1966`. The regularity lemma was found by Szemerédi in the 1970s, for a
+theorem on arithmetic progressions (Section 7.7 of {cite}`Diestel2025`). More is said on the pages about
+[Turán's theorem](#sec-turan-theorem), the [Erdős–Stone theorem](#sec-erdos-stone-theorem), and
+[Szemerédi's regularity lemma](#sec-szemeredi-regularity-lemma).
 
 Infinite graphs were introduced by Dénes Kőnig in 1916, in a paper on graphs and their
 applications to determinants and to set theory {cite:p}`Koenig1916`. The infinity lemma, which

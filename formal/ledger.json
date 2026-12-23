@@ -17122,6 +17122,227 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Finpartition.IsEquipartition",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Partition/Equipartition.lean",
+  "kind": "def",
+  "line": 39,
+  "labels": [
+   "def:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.IsEquipartition.card_large_parts_eq_mod",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Partition/Equipartition.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.IsEquipartition.card_parts_eq_average",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Partition/Equipartition.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.IsUniform",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "def",
+  "line": 238,
+  "labels": [
+   "def:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.IsUniform.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "theorem",
+  "line": 254,
+  "labels": [
+   "prop:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.bot_isEquipartition",
+  "source": "mathlib",
+  "file": "Mathlib/Order/Partition/Equipartition.lean",
+  "kind": "theorem",
+  "line": 161,
+  "labels": [
+   "prop:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.bot_isUniform",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "lemma",
+  "line": 241,
+  "labels": [
+   "prop:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.card_eq_of_mem_parts_equitabilise",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+  "kind": "theorem",
+  "line": 155,
+  "labels": [
+   "lem:equitable-refinement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.card_filter_equitabilise_big",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "lem:equitable-refinement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.card_filter_equitabilise_small",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+  "kind": "theorem",
+  "line": 167,
+  "labels": [
+   "lem:equitable-refinement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.card_parts_equitabilise_subset_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+  "kind": "theorem",
+  "line": 189,
+  "labels": [
+   "lem:equitable-refinement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.energy",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "def:partition-energy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.energy_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:partition-energy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.energy_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean",
+  "kind": "theorem",
+  "line": 44,
+  "labels": [
+   "prop:partition-energy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.equitabilise",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+  "kind": "def",
+  "line": 150,
+  "labels": [
+   "lem:equitable-refinement"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.exists_equipartition_card_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "prop:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Finpartition.isUniform_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "lemma",
+  "line": 246,
+  "labels": [
+   "prop:uniform-partition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Finset.Colex.IsInitSeg",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/Colex.lean",
@@ -60253,6 +60474,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Rel.abs_edgeDensity_sub_edgeDensity_le_two_mul",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:edge-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Rel.card_interedges_finpartition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+  "kind": "theorem",
+  "line": 158,
+  "labels": [
+   "prop:edge-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "RelEmbedding.collapse",
   "source": "mathlib",
   "file": "Mathlib/Order/InitialSeg.lean",
@@ -63300,6 +63547,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.CliqueFree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "def",
+  "line": 376,
+  "labels": [
+   "def:maximal-clique-free-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.CliqueFree.anti_isContained",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
@@ -63307,6 +63567,33 @@
   "line": 441,
   "labels": [
    "prop:clique-complete-subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.CliqueFree.card_edgeFinset_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 432,
+  "labels": [
+   "cor:mantel",
+   "cor:turan-bound"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.CliqueFree.replaceVertex",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+  "kind": "theorem",
+  "line": 524,
+  "labels": [
+   "lem:vertex-duplication"
   ],
   "sha256": null,
   "group": 2,
@@ -63345,7 +63632,8 @@
   "kind": "theorem",
   "line": 286,
   "labels": [
-   "prop:colouring-homomorphism"
+   "prop:colouring-homomorphism",
+   "prop:complete-equipartite-graph"
   ],
   "sha256": null,
   "group": 2,
@@ -63412,6 +63700,19 @@
   "line": 121,
   "labels": [
    "prop:colour-classes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.CompleteEquipartiteSubgraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+  "kind": "structure",
+  "line": 355,
+  "labels": [
+   "def:complete-equipartite-graph"
   ],
   "sha256": null,
   "group": 2,
@@ -63613,6 +63914,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.EdgeDisjointTriangles",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "def:locally-linear-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.EdgeDisjointTriangles.card_edgeFinset_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "prop:locally-linear-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.Embedding",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
@@ -63633,6 +63960,84 @@
   "line": 601,
   "labels": [
    "prop:graph-homomorphism-image"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.FarFromTriangleFree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "def",
+  "line": 184,
+  "labels": [
+   "def:far-from-triangle-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.FarFromTriangleFree.cliqueFinset_nonempty",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "theorem",
+  "line": 281,
+  "labels": [
+   "prop:far-from-triangle-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.FarFromTriangleFree.le_card_cliqueFinset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "thm:triangle-removal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.FarFromTriangleFree.lt_half",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "lemma",
+  "line": 257,
+  "labels": [
+   "prop:far-from-triangle-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.FarFromTriangleFree.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "prop:far-from-triangle-free"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.Free",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Copy.lean",
+  "kind": "abbrev",
+  "line": 372,
+  "labels": [
+   "def:extremal-number"
   ],
   "sha256": null,
   "group": 2,
@@ -63847,6 +64252,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.IsContained.extremalNumber_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "theorem",
+  "line": 148,
+  "labels": [
+   "prop:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsContained.of_extremalNumber_lt_card_edgeFinset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "theorem",
+  "line": 109,
+  "labels": [
+   "prop:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.IsContained.vertexCoverNum_le_vertexCoverNum",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
@@ -63951,6 +64382,71 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.IsExtremal",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "def",
+  "line": 41,
+  "labels": [
+   "def:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsFiveWheelLike",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+  "kind": "structure",
+  "line": 124,
+  "labels": [
+   "def:five-wheel-like"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsFiveWheelLike.card_inter_lt_of_cliqueFree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+  "kind": "lemma",
+  "line": 204,
+  "labels": [
+   "prop:five-wheel-like-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsFiveWheelLike.minDegree_le_of_cliqueFree_fiveWheelLikeFree_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+  "kind": "lemma",
+  "line": 359,
+  "labels": [
+   "prop:five-wheel-like-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsFiveWheelLike.not_colorable_succ",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+  "kind": "lemma",
+  "line": 171,
+  "labels": [
+   "prop:five-wheel-like-colouring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.IsIndepSet",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
@@ -64042,6 +64538,84 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.IsTuranMaximal",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "def",
+  "line": 56,
+  "labels": [
+   "prop:extremal-graphs-multipartite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsTuranMaximal.card_parts",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 230,
+  "labels": [
+   "prop:extremal-graphs-multipartite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsTuranMaximal.degree_eq_of_not_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "lemma",
+  "line": 116,
+  "labels": [
+   "prop:extremal-graphs-multipartite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsTuranMaximal.equivalence_not_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:extremal-graphs-multipartite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsTuranMaximal.isEquipartition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 197,
+  "labels": [
+   "prop:extremal-graphs-multipartite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsTuranMaximal.not_adj_trans",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "lemma",
+  "line": 128,
+  "labels": [
+   "prop:extremal-graphs-multipartite"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.IsTutteViolator",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Tutte.lean",
@@ -64049,6 +64623,45 @@
   "line": 34,
   "labels": [
    "thm:tutte"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsUniform",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "def",
+  "line": 62,
+  "labels": [
+   "def:uniform-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsUniform.mono",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "theorem",
+  "line": 69,
+  "labels": [
+   "prop:uniform-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.IsUniform.symm",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:uniform-pair"
   ],
   "sha256": null,
   "group": 2,
@@ -64153,6 +64766,32 @@
   "line": 383,
   "labels": [
    "def:locally-finite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.LocallyLinear",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:locally-linear-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.LocallyLinear.card_edgeFinset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "lemma",
+  "line": 158,
+  "labels": [
+   "prop:locally-linear-graph"
   ],
   "sha256": null,
   "group": 2,
@@ -64721,6 +65360,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.antitoneOn_extremalNumber_div_choose_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "lemma",
+  "line": 46,
+  "labels": [
+   "prop:extremal-number-monotone"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.card_connectedComponent_eq_one_iff",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
@@ -64734,6 +65386,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.card_edgeFinset_completeEquipartiteGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+  "kind": "theorem",
+  "line": 307,
+  "labels": [
+   "prop:complete-equipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.card_edgeFinset_deleteIncidenceSet_le_extremalNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.card_edgeFinset_eq_extremalNumber_top_iff_nonempty_iso_turanGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "thm:turan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.card_edgeFinset_le_card_choose_two",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
@@ -64741,6 +65432,32 @@
   "line": 145,
   "labels": [
    "prop:maximal-number-of-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.card_edgeFinset_le_extremalNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "theorem",
+  "line": 103,
+  "labels": [
+   "prop:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.card_edgeFinset_replaceVertex_of_not_adj",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Operations.lean",
+  "kind": "theorem",
+  "line": 117,
+  "labels": [
+   "lem:vertex-duplication"
   ],
   "sha256": null,
   "group": 2,
@@ -65098,6 +65815,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.colorable_iff_isCompleteMultipartite_of_maximal_cliqueFree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "prop:five-wheel-like-colouring"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.colorable_of_cliqueFree_lt_minDegree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+  "kind": "theorem",
+  "line": 424,
+  "labels": [
+   "thm:andrasfai-erdos-sos"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.compl_adj",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
@@ -65105,6 +65848,58 @@
   "line": 249,
   "labels": [
    "def:graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.completeEquipartiteGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+  "kind": "abbrev",
+  "line": 221,
+  "labels": [
+   "def:complete-equipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.completeEquipartiteGraph.turanGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+  "kind": "def",
+  "line": 240,
+  "labels": [
+   "prop:complete-equipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.completeEquipartiteGraph_colorable",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean",
+  "kind": "theorem",
+  "line": 143,
+  "labels": [
+   "prop:complete-equipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.completeEquipartiteGraph_isContained_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+  "kind": "theorem",
+  "line": 469,
+  "labels": [
+   "def:complete-equipartite-graph"
   ],
   "sha256": null,
   "group": 2,
@@ -65228,6 +66023,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.degree_completeEquipartiteGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "prop:complete-equipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.degree_le_of_le",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
@@ -65300,6 +66108,58 @@
   "line": 144,
   "labels": [
    "def:subgraph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edgeDensity",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+  "kind": "def",
+  "line": 282,
+  "labels": [
+   "def:edge-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edgeDensity_comm",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+  "kind": "theorem",
+  "line": 375,
+  "labels": [
+   "prop:edge-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edgeDensity_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "prop:edge-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.edgeDensity_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+  "kind": "theorem",
+  "line": 352,
+  "labels": [
+   "prop:edge-density"
   ],
   "sha256": null,
   "group": 2,
@@ -65514,6 +66374,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.eventually_completeEquipartiteGraph_isContained_of_minDegree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/ErdosStoneSimonovits.lean",
+  "kind": "theorem",
+  "line": 180,
+  "labels": [
+   "thm:erdos-stone-minimum-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.eventually_isContained_of_card_edgeFinset",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "theorem",
+  "line": 139,
+  "labels": [
+   "prop:turan-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.exists_isAcyclic_reachable_eq_le_of_le_of_isAcyclic",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
@@ -65534,6 +66420,32 @@
   "line": 506,
   "labels": [
    "cor:tree-number-of-edges"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.exists_isExtremal_iff_exists",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "theorem",
+  "line": 47,
+  "labels": [
+   "prop:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.exists_isFiveWheelLike_of_maximal_cliqueFree_not_isCompleteMultipartite",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+  "kind": "lemma",
+  "line": 138,
+  "labels": [
+   "prop:five-wheel-like-existence"
   ],
   "sha256": null,
   "group": 2,
@@ -65573,6 +66485,71 @@
   "line": 159,
   "labels": [
    "cor:odd-degree-vertices"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.extremalNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.extremalNumber_congr_right",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "theorem",
+  "line": 172,
+  "labels": [
+   "prop:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.extremalNumber_le_choose_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+  "kind": "theorem",
+  "line": 196,
+  "labels": [
+   "prop:extremal-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.extremalNumber_top",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 311,
+  "labels": [
+   "thm:turan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.farFromTriangleFree_of_disjoint_triangles",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+  "kind": "lemma",
+  "line": 237,
+  "labels": [
+   "prop:far-from-triangle-free"
   ],
   "sha256": null,
   "group": 2,
@@ -65664,6 +66641,19 @@
   "line": 647,
   "labels": [
    "prop:connected-union"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.interedges",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+  "kind": "def",
+  "line": 278,
+  "labels": [
+   "def:edge-density"
   ],
   "sha256": null,
   "group": 2,
@@ -65828,6 +66818,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.isContained_completeEquipartiteGraph_of_colorable",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+  "kind": "theorem",
+  "line": 322,
+  "labels": [
+   "prop:complete-equipartite-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.isContained_iff_exists_iso_subgraph",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Copy.lean",
@@ -65887,6 +66890,32 @@
   "line": 161,
   "labels": [
    "prop:edge-connectivity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isEquivalent_extremalNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:turan-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isGLB_turanDensity",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "theorem",
+  "line": 83,
+  "labels": [
+   "prop:turan-density"
   ],
   "sha256": null,
   "group": 2,
@@ -65997,6 +67026,46 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 292,
+  "labels": [
+   "cor:mantel",
+   "thm:turan"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isUniform_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "lemma",
+  "line": 89,
+  "labels": [
+   "prop:uniform-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.isUniform_singleton",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "lemma",
+  "line": 103,
+  "labels": [
+   "prop:uniform-pair"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.isVertexCover_compl",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
@@ -66069,6 +67138,20 @@
   "line": 442,
   "labels": [
    "def:vertex-degree"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.mul_turanNumber_le",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 420,
+  "labels": [
+   "cor:turan-bound",
+   "prop:turan-number"
   ],
   "sha256": null,
   "group": 2,
@@ -66206,6 +67289,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.regularityReduced",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+  "kind": "def",
+  "line": 398,
+  "labels": [
+   "lem:reduced-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.regularityReduced_edges_card_aux",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+  "kind": "lemma",
+  "line": 109,
+  "labels": [
+   "lem:reduced-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.replaceVertex",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Operations.lean",
+  "kind": "def",
+  "line": 43,
+  "labels": [
+   "lem:vertex-duplication"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.structure",
   "source": "mathlib",
   "file": "Mathlib/ModelTheory/Graph.lean",
@@ -66232,6 +67354,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.tendsto_turanDensity",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "theorem",
+  "line": 118,
+  "labels": [
+   "def:turan-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.three_le_egirth",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
@@ -66245,6 +67380,215 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph.triangleRemovalBound",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "thm:triangle-removal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.triangleRemovalBound_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "thm:triangle-removal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.triangle_counting",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.lean",
+  "kind": "lemma",
+  "line": 152,
+  "labels": [
+   "thm:triangle-counting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.triangle_counting'",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.lean",
+  "kind": "lemma",
+  "line": 105,
+  "labels": [
+   "thm:triangle-counting"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.triangle_removal",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+  "kind": "lemma",
+  "line": 162,
+  "labels": [
+   "thm:triangle-removal"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanDensity",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "def",
+  "line": 80,
+  "labels": [
+   "def:turan-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanDensity_le_extremalNumber_div_choose_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "theorem",
+  "line": 100,
+  "labels": [
+   "prop:turan-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanDensity_le_one",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "theorem",
+  "line": 111,
+  "labels": [
+   "prop:turan-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanDensity_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+  "kind": "theorem",
+  "line": 105,
+  "labels": [
+   "prop:turan-density"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "def",
+  "line": 63,
+  "labels": [
+   "def:turan-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanGraph_cliqueFree",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 85,
+  "labels": [
+   "prop:turan-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanGraph_eq_top",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 75,
+  "labels": [
+   "prop:turan-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "abbrev",
+  "line": 331,
+  "labels": [
+   "def:turan-graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanNumber_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "prop:turan-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanNumber_three",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "lemma",
+  "line": 412,
+  "labels": [
+   "prop:turan-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.turanNumber_two",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+  "kind": "lemma",
+  "line": 406,
+  "labels": [
+   "cor:mantel",
+   "prop:turan-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.tutte",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Tutte.lean",
@@ -66252,6 +67596,19 @@
   "line": 316,
   "labels": [
    "thm:tutte"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.two_mul_extremalNumber_le_zarankiewicz_symm",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "prop:zarankiewicz-number"
   ],
   "sha256": null,
   "group": 2,
@@ -66317,6 +67674,32 @@
   "line": 161,
   "labels": [
    "prop:vertex-cover-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.zarankiewicz",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean",
+  "kind": "def",
+  "line": 32,
+  "labels": [
+   "def:zarankiewicz-number"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SimpleGraph.zarankiewicz_le_extremalNumber",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean",
+  "kind": "theorem",
+  "line": 119,
+  "labels": [
+   "prop:zarankiewicz-number"
   ],
   "sha256": null,
   "group": 2,
@@ -68548,6 +69931,111 @@
   "line": 215,
   "labels": [
    "lem:unconditional-cauchy"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.add_div_le_sum_sq_div_card",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+  "kind": "theorem",
+  "line": 213,
+  "labels": [
+   "lem:mean-of-squares"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.bound",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+  "kind": "def",
+  "line": 190,
+  "labels": [
+   "thm:szemeredi-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.card_increment",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+  "kind": "theorem",
+  "line": 66,
+  "labels": [
+   "prop:energy-increment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.energy_increment",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+  "kind": "theorem",
+  "line": 140,
+  "labels": [
+   "prop:energy-increment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.increment",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+  "kind": "def",
+  "line": 58,
+  "labels": [
+   "prop:energy-increment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.increment_isEquipartition",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+  "kind": "theorem",
+  "line": 81,
+  "labels": [
+   "prop:energy-increment"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.initialBound",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+  "kind": "def",
+  "line": 167,
+  "labels": [
+   "thm:szemeredi-regularity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SzemerediRegularity.stepBound",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+  "kind": "def",
+  "line": 42,
+  "labels": [
+   "prop:energy-increment",
+   "thm:szemeredi-regularity"
   ],
   "sha256": null,
   "group": 2,
@@ -92168,6 +93656,19 @@
   "line": 280,
   "labels": [
    "prop:implication-rules"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "szemeredi_regularity",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean",
+  "kind": "theorem",
+  "line": 76,
+  "labels": [
+   "thm:szemeredi-regularity"
   ],
   "sha256": null,
   "group": 2,

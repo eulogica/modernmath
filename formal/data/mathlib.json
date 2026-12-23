@@ -9831,6 +9831,142 @@
    "start": 68,
    "kind": "theorem"
   },
+  "Finpartition.IsEquipartition": {
+   "file": "Mathlib/Order/Partition/Equipartition.lean",
+   "module": "Mathlib.Order.Partition.Equipartition",
+   "line": 39,
+   "end": 40,
+   "start": 38,
+   "kind": "def"
+  },
+  "Finpartition.IsEquipartition.card_large_parts_eq_mod": {
+   "file": "Mathlib/Order/Partition/Equipartition.lean",
+   "module": "Mathlib.Order.Partition.Equipartition",
+   "line": 83,
+   "end": 91,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "Finpartition.IsEquipartition.card_parts_eq_average": {
+   "file": "Mathlib/Order/Partition/Equipartition.lean",
+   "module": "Mathlib.Order.Partition.Equipartition",
+   "line": 56,
+   "end": 58,
+   "start": 56,
+   "kind": "theorem"
+  },
+  "Finpartition.IsUniform": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 238,
+   "end": 239,
+   "start": 236,
+   "kind": "def"
+  },
+  "Finpartition.IsUniform.mono": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 254,
+   "end": 255,
+   "start": 254,
+   "kind": "theorem"
+  },
+  "Finpartition.bot_isEquipartition": {
+   "file": "Mathlib/Order/Partition/Equipartition.lean",
+   "module": "Mathlib.Order.Partition.Equipartition",
+   "line": 161,
+   "end": 162,
+   "start": 161,
+   "kind": "theorem"
+  },
+  "Finpartition.bot_isUniform": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 241,
+   "end": 244,
+   "start": 241,
+   "kind": "lemma"
+  },
+  "Finpartition.card_eq_of_mem_parts_equitabilise": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise",
+   "line": 155,
+   "end": 157,
+   "start": 155,
+   "kind": "theorem"
+  },
+  "Finpartition.card_filter_equitabilise_big": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise",
+   "line": 164,
+   "end": 165,
+   "start": 164,
+   "kind": "theorem"
+  },
+  "Finpartition.card_filter_equitabilise_small": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise",
+   "line": 167,
+   "end": 182,
+   "start": 167,
+   "kind": "theorem"
+  },
+  "Finpartition.card_parts_equitabilise_subset_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise",
+   "line": 189,
+   "end": 191,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "Finpartition.energy": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Energy",
+   "line": 41,
+   "end": 42,
+   "start": 39,
+   "kind": "def"
+  },
+  "Finpartition.energy_le_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Energy",
+   "line": 47,
+   "end": 58,
+   "start": 47,
+   "kind": "theorem"
+  },
+  "Finpartition.energy_nonneg": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Energy",
+   "line": 44,
+   "end": 45,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "Finpartition.equitabilise": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise",
+   "line": 150,
+   "end": 151,
+   "start": 145,
+   "kind": "def"
+  },
+  "Finpartition.exists_equipartition_card_eq": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise",
+   "line": 196,
+   "end": 206,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "Finpartition.isUniform_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 246,
+   "end": 250,
+   "start": 246,
+   "kind": "lemma"
+  },
   "Finset.Colex.IsInitSeg": {
    "file": "Mathlib/Combinatorics/Colex.lean",
    "module": "Mathlib.Combinatorics.Colex",
@@ -36495,6 +36631,22 @@
    "start": 459,
    "kind": "theorem"
   },
+  "Rel.abs_edgeDensity_sub_edgeDensity_le_two_mul": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Density",
+   "line": 225,
+   "end": 236,
+   "start": 223,
+   "kind": "theorem"
+  },
+  "Rel.card_interedges_finpartition": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Density",
+   "line": 158,
+   "end": 163,
+   "start": 158,
+   "kind": "theorem"
+  },
   "RelEmbedding.collapse": {
    "file": "Mathlib/Order/InitialSeg.lean",
    "module": "Mathlib.Order.InitialSeg",
@@ -38370,12 +38522,36 @@
    "start": 319,
    "kind": "theorem"
   },
+  "SimpleGraph.CliqueFree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Clique",
+   "line": 376,
+   "end": 377,
+   "start": 375,
+   "kind": "def"
+  },
   "SimpleGraph.CliqueFree.anti_isContained": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Clique",
    "line": 441,
    "end": 444,
    "start": 441,
+   "kind": "theorem"
+  },
+  "SimpleGraph.CliqueFree.card_edgeFinset_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 432,
+   "end": 439,
+   "start": 432,
+   "kind": "theorem"
+  },
+  "SimpleGraph.CliqueFree.replaceVertex": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Clique",
+   "line": 524,
+   "end": 544,
+   "start": 523,
    "kind": "theorem"
   },
   "SimpleGraph.Colorable": {
@@ -38441,6 +38617,14 @@
    "end": 122,
    "start": 121,
    "kind": "theorem"
+  },
+  "SimpleGraph.CompleteEquipartiteSubgraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite",
+   "line": 355,
+   "end": 363,
+   "start": 348,
+   "kind": "structure"
   },
   "SimpleGraph.Connected": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
@@ -38562,6 +38746,22 @@
    "start": 177,
    "kind": "def"
   },
+  "SimpleGraph.EdgeDisjointTriangles": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 45,
+   "end": 46,
+   "start": 44,
+   "kind": "def"
+  },
+  "SimpleGraph.EdgeDisjointTriangles.card_edgeFinset_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 143,
+   "end": 156,
+   "start": 143,
+   "kind": "lemma"
+  },
   "SimpleGraph.Embedding": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Maps",
@@ -38577,6 +38777,54 @@
    "end": 603,
    "start": 600,
    "kind": "def"
+  },
+  "SimpleGraph.FarFromTriangleFree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 184,
+   "end": 184,
+   "start": 182,
+   "kind": "def"
+  },
+  "SimpleGraph.FarFromTriangleFree.cliqueFinset_nonempty": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 281,
+   "end": 283,
+   "start": 281,
+   "kind": "theorem"
+  },
+  "SimpleGraph.FarFromTriangleFree.le_card_cliqueFinset": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Removal",
+   "line": 138,
+   "end": 158,
+   "start": 135,
+   "kind": "lemma"
+  },
+  "SimpleGraph.FarFromTriangleFree.lt_half": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 257,
+   "end": 264,
+   "start": 257,
+   "kind": "lemma"
+  },
+  "SimpleGraph.FarFromTriangleFree.mono": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 195,
+   "end": 196,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "SimpleGraph.Free": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Copy.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Copy",
+   "line": 372,
+   "end": 372,
+   "start": 371,
+   "kind": "abbrev"
   },
   "SimpleGraph.Hom": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Maps.lean",
@@ -38706,6 +38954,22 @@
    "start": 193,
    "kind": "theorem"
   },
+  "SimpleGraph.IsContained.extremalNumber_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 148,
+   "end": 153,
+   "start": 147,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsContained.of_extremalNumber_lt_card_edgeFinset": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 109,
+   "end": 112,
+   "start": 108,
+   "kind": "theorem"
+  },
   "SimpleGraph.IsContained.vertexCoverNum_le_vertexCoverNum": {
    "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.VertexCover",
@@ -38770,6 +39034,46 @@
    "start": 55,
    "kind": "lemma"
   },
+  "SimpleGraph.IsExtremal": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 41,
+   "end": 42,
+   "start": 39,
+   "kind": "def"
+  },
+  "SimpleGraph.IsFiveWheelLike": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.FiveWheelLike",
+   "line": 124,
+   "end": 136,
+   "start": 115,
+   "kind": "structure"
+  },
+  "SimpleGraph.IsFiveWheelLike.card_inter_lt_of_cliqueFree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.FiveWheelLike",
+   "line": 204,
+   "end": 210,
+   "start": 204,
+   "kind": "lemma"
+  },
+  "SimpleGraph.IsFiveWheelLike.minDegree_le_of_cliqueFree_fiveWheelLikeFree_succ": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.FiveWheelLike",
+   "line": 359,
+   "end": 414,
+   "start": 355,
+   "kind": "lemma"
+  },
+  "SimpleGraph.IsFiveWheelLike.not_colorable_succ": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.FiveWheelLike",
+   "line": 171,
+   "end": 195,
+   "start": 168,
+   "kind": "lemma"
+  },
   "SimpleGraph.IsIndepSet": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Clique",
@@ -38832,6 +39136,54 @@
    "start": 535,
    "kind": "theorem"
   },
+  "SimpleGraph.IsTuranMaximal": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 56,
+   "end": 56,
+   "start": 54,
+   "kind": "def"
+  },
+  "SimpleGraph.IsTuranMaximal.card_parts": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 230,
+   "end": 248,
+   "start": 227,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsTuranMaximal.degree_eq_of_not_adj": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 116,
+   "end": 125,
+   "start": 115,
+   "kind": "lemma"
+  },
+  "SimpleGraph.IsTuranMaximal.equivalence_not_adj": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 160,
+   "end": 163,
+   "start": 159,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsTuranMaximal.isEquipartition": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 197,
+   "end": 215,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsTuranMaximal.not_adj_trans": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 128,
+   "end": 154,
+   "start": 127,
+   "kind": "lemma"
+  },
   "SimpleGraph.IsTutteViolator": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Tutte.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Tutte",
@@ -38839,6 +39191,30 @@
    "end": 35,
    "start": 33,
    "kind": "def"
+  },
+  "SimpleGraph.IsUniform": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 62,
+   "end": 64,
+   "start": 59,
+   "kind": "def"
+  },
+  "SimpleGraph.IsUniform.mono": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 69,
+   "end": 71,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "SimpleGraph.IsUniform.symm": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 80,
+   "end": 81,
+   "start": 80,
+   "kind": "theorem"
   },
   "SimpleGraph.IsVertexCover": {
    "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
@@ -38903,6 +39279,22 @@
    "end": 384,
    "start": 382,
    "kind": "abbrev"
+  },
+  "SimpleGraph.LocallyLinear": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 49,
+   "end": 50,
+   "start": 48,
+   "kind": "def"
+  },
+  "SimpleGraph.LocallyLinear.card_edgeFinset": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 158,
+   "end": 175,
+   "start": 158,
+   "kind": "lemma"
   },
   "SimpleGraph.Preconnected": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
@@ -39248,6 +39640,14 @@
    "start": 401,
    "kind": "theorem"
   },
+  "SimpleGraph.antitoneOn_extremalNumber_div_choose_two": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 46,
+   "end": 74,
+   "start": 46,
+   "kind": "lemma"
+  },
   "SimpleGraph.card_connectedComponent_eq_one_iff": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
@@ -39256,12 +39656,52 @@
    "start": 519,
    "kind": "theorem"
   },
+  "SimpleGraph.card_edgeFinset_completeEquipartiteGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite",
+   "line": 307,
+   "end": 316,
+   "start": 307,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_edgeFinset_deleteIncidenceSet_le_extremalNumber": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 187,
+   "end": 193,
+   "start": 185,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_edgeFinset_eq_extremalNumber_top_iff_nonempty_iso_turanGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 322,
+   "end": 326,
+   "start": 318,
+   "kind": "theorem"
+  },
   "SimpleGraph.card_edgeFinset_le_card_choose_two": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
    "line": 145,
    "end": 148,
    "start": 144,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_edgeFinset_le_extremalNumber": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 103,
+   "end": 106,
+   "start": 102,
+   "kind": "theorem"
+  },
+  "SimpleGraph.card_edgeFinset_replaceVertex_of_not_adj": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Operations.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Operations",
+   "line": 117,
+   "end": 126,
+   "start": 117,
    "kind": "theorem"
   },
   "SimpleGraph.card_edgeFinset_top_eq_card_choose_two": {
@@ -39480,12 +39920,60 @@
    "start": 306,
    "kind": "theorem"
   },
+  "SimpleGraph.colorable_iff_isCompleteMultipartite_of_maximal_cliqueFree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.FiveWheelLike",
+   "line": 238,
+   "end": 249,
+   "start": 237,
+   "kind": "theorem"
+  },
+  "SimpleGraph.colorable_of_cliqueFree_lt_minDegree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.FiveWheelLike",
+   "line": 424,
+   "end": 451,
+   "start": 418,
+   "kind": "theorem"
+  },
   "SimpleGraph.compl_adj": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
    "line": 249,
    "end": 250,
    "start": 248,
+   "kind": "theorem"
+  },
+  "SimpleGraph.completeEquipartiteGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite",
+   "line": 221,
+   "end": 222,
+   "start": 214,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.completeEquipartiteGraph.turanGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite",
+   "line": 240,
+   "end": 267,
+   "start": 236,
+   "kind": "def"
+  },
+  "SimpleGraph.completeEquipartiteGraph_colorable": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Coloring/Constructions.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Coloring.Constructions",
+   "line": 143,
+   "end": 144,
+   "start": 142,
+   "kind": "theorem"
+  },
+  "SimpleGraph.completeEquipartiteGraph_isContained_iff": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite",
+   "line": 469,
+   "end": 471,
+   "start": 467,
    "kind": "theorem"
   },
   "SimpleGraph.completeGraph": {
@@ -39563,6 +40051,14 @@
    "start": 299,
    "kind": "theorem"
   },
+  "SimpleGraph.degree_completeEquipartiteGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite",
+   "line": 302,
+   "end": 305,
+   "start": 302,
+   "kind": "theorem"
+  },
   "SimpleGraph.degree_le_of_le": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Finite.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Finite",
@@ -39610,6 +40106,38 @@
    "end": 144,
    "start": 143,
    "kind": "def"
+  },
+  "SimpleGraph.edgeDensity": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Density",
+   "line": 282,
+   "end": 283,
+   "start": 281,
+   "kind": "def"
+  },
+  "SimpleGraph.edgeDensity_comm": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Density",
+   "line": 375,
+   "end": 377,
+   "start": 375,
+   "kind": "theorem"
+  },
+  "SimpleGraph.edgeDensity_le_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Density",
+   "line": 355,
+   "end": 356,
+   "start": 355,
+   "kind": "theorem"
+  },
+  "SimpleGraph.edgeDensity_nonneg": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Density",
+   "line": 352,
+   "end": 353,
+   "start": 352,
+   "kind": "theorem"
   },
   "SimpleGraph.edgeSet": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
@@ -39739,6 +40267,22 @@
    "start": 124,
    "kind": "theorem"
   },
+  "SimpleGraph.eventually_completeEquipartiteGraph_isContained_of_minDegree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/ErdosStoneSimonovits.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.ErdosStoneSimonovits",
+   "line": 180,
+   "end": 304,
+   "start": 176,
+   "kind": "theorem"
+  },
+  "SimpleGraph.eventually_isContained_of_card_edgeFinset": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 139,
+   "end": 158,
+   "start": 137,
+   "kind": "theorem"
+  },
   "SimpleGraph.exists_isAcyclic_reachable_eq_le_of_le_of_isAcyclic": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Acyclic.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
@@ -39754,6 +40298,22 @@
    "end": 508,
    "start": 505,
    "kind": "theorem"
+  },
+  "SimpleGraph.exists_isExtremal_iff_exists": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 47,
+   "end": 55,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "SimpleGraph.exists_isFiveWheelLike_of_maximal_cliqueFree_not_isCompleteMultipartite": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/FiveWheelLike.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.FiveWheelLike",
+   "line": 138,
+   "end": 144,
+   "start": 138,
+   "kind": "lemma"
   },
   "SimpleGraph.exists_isMatching_of_forall_ncard_le": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Hall.lean",
@@ -39785,6 +40345,46 @@
    "end": 168,
    "start": 159,
    "kind": "theorem"
+  },
+  "SimpleGraph.extremalNumber": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 78,
+   "end": 79,
+   "start": 74,
+   "kind": "def"
+  },
+  "SimpleGraph.extremalNumber_congr_right": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 172,
+   "end": 173,
+   "start": 171,
+   "kind": "theorem"
+  },
+  "SimpleGraph.extremalNumber_le_choose_two": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Basic",
+   "line": 196,
+   "end": 198,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "SimpleGraph.extremalNumber_top": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 311,
+   "end": 316,
+   "start": 310,
+   "kind": "theorem"
+  },
+  "SimpleGraph.farFromTriangleFree_of_disjoint_triangles": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Basic",
+   "line": 237,
+   "end": 246,
+   "start": 235,
+   "kind": "lemma"
   },
   "SimpleGraph.girth": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
@@ -39841,6 +40441,14 @@
    "end": 659,
    "start": 647,
    "kind": "lemma"
+  },
+  "SimpleGraph.interedges": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Density.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Density",
+   "line": 278,
+   "end": 279,
+   "start": 277,
+   "kind": "def"
   },
   "SimpleGraph.is3Clique_iff_exists_cycle_length_three": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Clique.lean",
@@ -39938,6 +40546,14 @@
    "start": 924,
    "kind": "theorem"
   },
+  "SimpleGraph.isContained_completeEquipartiteGraph_of_colorable": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/CompleteMultipartite.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite",
+   "line": 322,
+   "end": 340,
+   "start": 320,
+   "kind": "theorem"
+  },
   "SimpleGraph.isContained_iff_exists_iso_subgraph": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Copy.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Copy",
@@ -39976,6 +40592,22 @@
    "line": 161,
    "end": 165,
    "start": 160,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isEquivalent_extremalNumber": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 126,
+   "end": 135,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "SimpleGraph.isGLB_turanDensity": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 83,
+   "end": 93,
+   "start": 83,
    "kind": "theorem"
   },
   "SimpleGraph.isIndepSet_compl": {
@@ -40042,6 +40674,37 @@
    "start": 355,
    "kind": "lemma"
   },
+  "SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 292,
+   "end": 294,
+   "start": 290,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q1047749",
+     "Turán's theorem"
+    ]
+   ]
+  },
+  "SimpleGraph.isUniform_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 89,
+   "end": 94,
+   "start": 89,
+   "kind": "lemma"
+  },
+  "SimpleGraph.isUniform_singleton": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 103,
+   "end": 112,
+   "start": 103,
+   "kind": "lemma"
+  },
   "SimpleGraph.isVertexCover_compl": {
    "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.VertexCover",
@@ -40089,6 +40752,14 @@
    "end": 443,
    "start": 439,
    "kind": "def"
+  },
+  "SimpleGraph.mul_turanNumber_le": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 420,
+   "end": 430,
+   "start": 419,
+   "kind": "theorem"
   },
   "SimpleGraph.neighborSet": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
@@ -40170,6 +40841,30 @@
    "start": 171,
    "kind": "theorem"
   },
+  "SimpleGraph.regularityReduced": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+   "line": 398,
+   "end": 404,
+   "start": 396,
+   "kind": "def"
+  },
+  "SimpleGraph.regularityReduced_edges_card_aux": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Removal",
+   "line": 109,
+   "end": 133,
+   "start": 109,
+   "kind": "lemma"
+  },
+  "SimpleGraph.replaceVertex": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Operations.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Operations",
+   "line": 43,
+   "end": 46,
+   "start": 41,
+   "kind": "def"
+  },
   "SimpleGraph.structure": {
    "file": "Mathlib/ModelTheory/Graph.lean",
    "module": "Mathlib.ModelTheory.Graph",
@@ -40186,12 +40881,148 @@
    "start": 99,
    "kind": "theorem"
   },
+  "SimpleGraph.tendsto_turanDensity": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 118,
+   "end": 122,
+   "start": 117,
+   "kind": "theorem"
+  },
   "SimpleGraph.three_le_egirth": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Girth.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Girth",
    "line": 73,
    "end": 74,
    "start": 73,
+   "kind": "lemma"
+  },
+  "SimpleGraph.triangleRemovalBound": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Removal",
+   "line": 42,
+   "end": 43,
+   "start": 34,
+   "kind": "def"
+  },
+  "SimpleGraph.triangleRemovalBound_pos": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Removal",
+   "line": 45,
+   "end": 48,
+   "start": 45,
+   "kind": "lemma"
+  },
+  "SimpleGraph.triangle_counting": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Counting",
+   "line": 152,
+   "end": 164,
+   "start": 149,
+   "kind": "lemma"
+  },
+  "SimpleGraph.triangle_counting'": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Counting.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Counting",
+   "line": 105,
+   "end": 135,
+   "start": 102,
+   "kind": "lemma"
+  },
+  "SimpleGraph.triangle_removal": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Triangle.Removal",
+   "line": 162,
+   "end": 168,
+   "start": 160,
+   "kind": "lemma"
+  },
+  "SimpleGraph.turanDensity": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 80,
+   "end": 81,
+   "start": 76,
+   "kind": "def"
+  },
+  "SimpleGraph.turanDensity_le_extremalNumber_div_choose_two": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 100,
+   "end": 103,
+   "start": 100,
+   "kind": "theorem"
+  },
+  "SimpleGraph.turanDensity_le_one": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 111,
+   "end": 115,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "SimpleGraph.turanDensity_nonneg": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.TuranDensity",
+   "line": 105,
+   "end": 109,
+   "start": 105,
+   "kind": "theorem"
+  },
+  "SimpleGraph.turanGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 63,
+   "end": 63,
+   "start": 62,
+   "kind": "def"
+  },
+  "SimpleGraph.turanGraph_cliqueFree": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 85,
+   "end": 91,
+   "start": 85,
+   "kind": "theorem"
+  },
+  "SimpleGraph.turanGraph_eq_top": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 75,
+   "end": 83,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "SimpleGraph.turanNumber": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 331,
+   "end": 331,
+   "start": 330,
+   "kind": "abbrev"
+  },
+  "SimpleGraph.turanNumber_eq": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 373,
+   "end": 404,
+   "start": 372,
+   "kind": "theorem"
+  },
+  "SimpleGraph.turanNumber_three": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 412,
+   "end": 417,
+   "start": 412,
+   "kind": "lemma"
+  },
+  "SimpleGraph.turanNumber_two": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+   "line": 406,
+   "end": 410,
+   "start": 406,
    "kind": "lemma"
   },
   "SimpleGraph.tutte": {
@@ -40208,6 +41039,14 @@
      "Tutte theorem"
     ]
    ]
+  },
+  "SimpleGraph.two_mul_extremalNumber_le_zarankiewicz_symm": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Zarankiewicz",
+   "line": 133,
+   "end": 151,
+   "start": 132,
+   "kind": "theorem"
   },
   "SimpleGraph.vertexCoverNum": {
    "file": "Mathlib/Combinatorics/SimpleGraph/VertexCover.lean",
@@ -40247,6 +41086,22 @@
    "line": 161,
    "end": 179,
    "start": 160,
+   "kind": "theorem"
+  },
+  "SimpleGraph.zarankiewicz": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Zarankiewicz",
+   "line": 32,
+   "end": 35,
+   "start": 27,
+   "kind": "def"
+  },
+  "SimpleGraph.zarankiewicz_le_extremalNumber": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Extremal/Zarankiewicz.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Extremal.Zarankiewicz",
+   "line": 119,
+   "end": 130,
+   "start": 118,
    "kind": "theorem"
   },
   "Specializes": {
@@ -41617,6 +42472,70 @@
    "end": 216,
    "start": 215,
    "kind": "theorem"
+  },
+  "SzemerediRegularity.add_div_le_sum_sq_div_card": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Bound",
+   "line": 213,
+   "end": 232,
+   "start": 213,
+   "kind": "theorem"
+  },
+  "SzemerediRegularity.bound": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Bound",
+   "line": 190,
+   "end": 192,
+   "start": 188,
+   "kind": "def"
+  },
+  "SzemerediRegularity.card_increment": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Increment",
+   "line": 66,
+   "end": 77,
+   "start": 65,
+   "kind": "theorem"
+  },
+  "SzemerediRegularity.energy_increment": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Increment",
+   "line": 140,
+   "end": 183,
+   "start": 139,
+   "kind": "theorem"
+  },
+  "SzemerediRegularity.increment": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Increment",
+   "line": 58,
+   "end": 59,
+   "start": 52,
+   "kind": "def"
+  },
+  "SzemerediRegularity.increment_isEquipartition": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Increment",
+   "line": 81,
+   "end": 86,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "SzemerediRegularity.initialBound": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Bound",
+   "line": 167,
+   "end": 168,
+   "start": 165,
+   "kind": "def"
+  },
+  "SzemerediRegularity.stepBound": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Bound",
+   "line": 42,
+   "end": 43,
+   "start": 40,
+   "kind": "def"
   },
   "T0Space": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
@@ -56212,6 +57131,14 @@
    "line": 280,
    "end": 283,
    "start": 279,
+   "kind": "theorem"
+  },
+  "szemeredi_regularity": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Regularity.Lemma",
+   "line": 76,
+   "end": 155,
+   "start": 74,
    "kind": "theorem"
   },
   "t0Space_iff_exists_isOpen_xor_mem": {
