@@ -104,8 +104,11 @@ $d(x,f(y))\le d(x,f(x))+K\,d(x,y)<\infty$. So $f(A_x)\subseteq A_x$, and we can 
 
 % history
 
-Banach proved {prf:ref}`thm-banach-fixed-point` in the thesis of 1920, published in 1922, for
-maps of a complete normed space into itself {cite:p}`Banach1922`. The method is older. For
+Banach proved in the thesis of 1920, published in 1922, that a contraction of a complete normed
+space has a fixed point (Chapter II, §2, Théorème 6, p. 160 of {cite}`Banach1922`). The proof is
+the one given here: the iterates converge to a fixed point from every starting point. That the
+fixed point is unique, and the estimates of {prf:ref}`thm-banach-fixed-point`, are not stated
+there. The method is older. For
 square roots the iteration of {prf:ref}`ex-contractions`(1) was described by Heron of Alexandria
 in the first century (Section 5 of {cite}`BufetovZavolokin2025`), and in 1890 Picard developed
 the method of successive approximations for partial differential equations {cite:p}`Picard1890`,

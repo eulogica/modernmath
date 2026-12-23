@@ -162,6 +162,7 @@ it has a continuous extension $g$ to $X$.
 \begin{theorem}[Closed sets as zero sets]\label{thm:perfectly-normal-zero-sets}
 \uses{def:perfectly-normal, def:continuous-map}
 \source{\cite[Theorem~1.5.19]{Engelking1989};
+  see also \cite[Théorème and Lemme, p.~235]{Vedenissoff1936};
   see also \cite[Chapter~4, Problems~J and~K]{Kelley1975}}
 A topological space $X$ is perfectly normal if and only if for every closed set
 $F\subseteq X$ there is a continuous function $f\colon X\to[0,1]$ with $F=f^{-1}(0)$.
@@ -241,8 +242,14 @@ normal spaces with a countable base \cite{Urysohn1925Metrisation}. Tychonoff obs
 Hausdorff spaces are completely regular \cite[p.~545]{Tychonoff1930}.
 
 In 1936 Vedenissoff determined when the function of Urysohn's lemma can be chosen to take the values $0$
-and $1$ on the given closed sets only \cite{Vedenissoff1936}. Theorem~\ref{thm:perfectly-normal-zero-sets}
-goes back to this paper \cite[p.~47]{Engelking1989}; in Kelley's book it is contained in two problems
+and $1$ on the given closed sets only: this is possible for all pairs of disjoint closed sets if and only
+if the space is perfectly normal \cite[Théorème, p.~235]{Vedenissoff1936}.
+Theorem~\ref{thm:perfectly-normal-zero-sets} goes back to this paper \cite[p.~47]{Engelking1989}. A lemma
+there shows that every closed set of a perfectly normal space is the zero set of a continuous function with
+values in $[0,1]$ \cite[Lemme, p.~235]{Vedenissoff1936}. The converse, in which only one closed set is given
+at a time, is stated there for the spaces that were then called compact and bicompact
+\cite[pp.~237--238]{Vedenissoff1936}, and for all $T_1$ spaces by Engelking
+\cite[Theorem~1.5.19]{Engelking1989}. In Kelley's book the theorem is contained in two problems
 \cite[Chapter~4, Problems~J and~K]{Kelley1975}. The shrinking lemma is in Lefschetz's book of 1942
 \cite{Lefschetz1942}, and in the paper of Dieudonné that introduced paracompact spaces
 \cite[Théorème~6]{Dieudonne1944}. Absolute retracts were defined by Borsuk in 1931, for separable
