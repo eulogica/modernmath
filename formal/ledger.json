@@ -3067,6 +3067,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Bornology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Basic.lean",
+  "kind": "class",
+  "line": 52,
+  "labels": [
+   "def:bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.IsBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Basic.lean",
+  "kind": "def",
+  "line": 101,
+  "labels": [
+   "def:bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Bornology.IsBounded.cthickening",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
@@ -3100,6 +3126,19 @@
   "line": 164,
   "labels": [
    "prop:bounded-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.IsCobounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Basic.lean",
+  "kind": "def",
+  "line": 96,
+  "labels": [
+   "def:bornology"
   ],
   "sha256": null,
   "group": 2,
@@ -3151,6 +3190,7 @@
   "kind": "theorem",
   "line": 194,
   "labels": [
+   "prop:bornologous-maps",
    "prop:bounded-continuity",
    "prop:tvs-bounded-sets"
   ],
@@ -3211,6 +3251,216 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Bornology.cobounded_eq_bot_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Basic.lean",
+  "kind": "theorem",
+  "line": 298,
+  "labels": [
+   "prop:cobounded-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.cofinite",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Basic.lean",
+  "kind": "abbrev",
+  "line": 277,
+  "labels": [
+   "ex:bornologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.comap_cobounded_le_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Basic.lean",
+  "kind": "theorem",
+  "line": 178,
+  "labels": [
+   "prop:bornologous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.ext_iff_isBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Basic.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:cobounded-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.forall_isBounded_image_eval_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Constructions.lean",
+  "kind": "theorem",
+  "line": 99,
+  "labels": [
+   "prop:bornological-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.inCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "def",
+  "line": 682,
+  "labels": [
+   "ex:bornologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.inCompact.isBounded_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/Compact.lean",
+  "kind": "theorem",
+  "line": 686,
+  "labels": [
+   "ex:bornologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.induced",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Constructions.lean",
+  "kind": "abbrev",
+  "line": 39,
+  "labels": [
+   "def:product-bornology",
+   "thm:initial-bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.isBounded_biUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Basic.lean",
+  "kind": "theorem",
+  "line": 227,
+  "labels": [
+   "prop:cobounded-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.isBounded_iUnion",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Basic.lean",
+  "kind": "theorem",
+  "line": 239,
+  "labels": [
+   "prop:cobounded-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.isBounded_iff_isVonNBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 373,
+  "labels": [
+   "ex:bornologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.isBounded_image_fst_and_snd",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Constructions.lean",
+  "kind": "theorem",
+  "line": 56,
+  "labels": [
+   "prop:bornological-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.isBounded_image_subtypeVal",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Constructions.lean",
+  "kind": "theorem",
+  "line": 130,
+  "labels": [
+   "prop:bornological-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.isBounded_induced",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Constructions.lean",
+  "kind": "theorem",
+  "line": 126,
+  "labels": [
+   "prop:bornological-products",
+   "thm:initial-bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.isBounded_ofBounded_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Basic.lean",
+  "kind": "theorem",
+  "line": 203,
+  "labels": [
+   "prop:cobounded-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.isBounded_pi",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Constructions.lean",
+  "kind": "theorem",
+  "line": 114,
+  "labels": [
+   "prop:bornological-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Bornology.isBounded_pi_of_nonempty",
   "source": "mathlib",
   "file": "Mathlib/Topology/Bornology/Constructions.lean",
@@ -3218,6 +3468,32 @@
   "line": 110,
   "labels": [
    "prop:bounded-sets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.isBounded_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Constructions.lean",
+  "kind": "theorem",
+  "line": 82,
+  "labels": [
+   "prop:bornological-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.isBounded_prod_self",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Constructions.lean",
+  "kind": "theorem",
+  "line": 87,
+  "labels": [
+   "prop:bornological-products"
   ],
   "sha256": null,
   "group": 2,
@@ -3271,6 +3547,72 @@
   "line": 239,
   "labels": [
    "prop:tvs-bounded-sequences"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.ofBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Basic.lean",
+  "kind": "def",
+  "line": 69,
+  "labels": [
+   "def:bornology",
+   "prop:cobounded-filter"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.relativelyCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "def",
+  "line": 345,
+  "labels": [
+   "ex:bornologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.relativelyCompact.isBounded_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Separation/Basic.lean",
+  "kind": "theorem",
+  "line": 349,
+  "labels": [
+   "ex:bornologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bornology.vonNBornology",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "abbrev",
+  "line": 366,
+  "labels": [
+   "ex:bornologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedAdd",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+  "kind": "class",
+  "line": 81,
+  "labels": [
+   "def:bornological-group"
   ],
   "sha256": null,
   "group": 2,
@@ -3525,6 +3867,20 @@
   "review": "Mathlib"
  },
  {
+  "decl": "BoundedMul",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+  "kind": "class",
+  "line": 89,
+  "labels": [
+   "def:bornological-group",
+   "ex:bounded-multiplications"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "BoundedOrder",
   "source": "mathlib",
   "file": "Mathlib/Order/BoundedOrder/Basic.lean",
@@ -3532,6 +3888,32 @@
   "line": 268,
   "labels": [
    "def:lattice"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Basic.lean",
+  "kind": "class",
+  "line": 282,
+  "labels": [
+   "def:bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "BoundedSub",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+  "kind": "class",
+  "line": 39,
+  "labels": [
+   "def:bornological-group"
   ],
   "sha256": null,
   "group": 2,
@@ -26658,6 +27040,501 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Function.locallyFinsupp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "abbrev",
+  "line": 63,
+  "labels": [
+   "def:locally-finite-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsupp.map",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp/Pushforward.lean",
+  "kind": "def",
+  "line": 49,
+  "labels": [
+   "def:locally-finite-pushforward",
+   "thm:locally-finite-pushforward"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsupp.map_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp/Pushforward.lean",
+  "kind": "lemma",
+  "line": 67,
+  "labels": [
+   "def:locally-finite-pushforward"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsupp.map_id",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp/Pushforward.lean",
+  "kind": "lemma",
+  "line": 77,
+  "labels": [
+   "thm:locally-finite-pushforward"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsupp.support_map_subset_of_forall_mem",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp/Pushforward.lean",
+  "kind": "lemma",
+  "line": 70,
+  "labels": [
+   "thm:locally-finite-pushforward"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "structure",
+  "line": 50,
+  "labels": [
+   "def:locally-finite-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.addSubgroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "def",
+  "line": 310,
+  "labels": [
+   "prop:locally-finite-support-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.closedSupport",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "prop:locally-finite-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.discreteSupport",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "theorem",
+  "line": 225,
+  "labels": [
+   "prop:locally-finite-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.exists_single_le_pos",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 586,
+  "labels": [
+   "prop:locally-finite-support-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.finiteSupport",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "theorem",
+  "line": 261,
+  "labels": [
+   "prop:locally-finite-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.le_def",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 424,
+  "labels": [
+   "prop:locally-finite-support-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.mapRange",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "def",
+  "line": 789,
+  "labels": [
+   "prop:locally-finite-support-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.max_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 470,
+  "labels": [
+   "prop:locally-finite-support-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.memAddSubgroup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 315,
+  "labels": [
+   "prop:locally-finite-support-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.min_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 494,
+  "labels": [
+   "prop:locally-finite-support-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.negPart_add",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "theorem",
+  "line": 547,
+  "labels": [
+   "prop:locally-finite-support-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.negPart_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 518,
+  "labels": [
+   "prop:locally-finite-support-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.nsmul_negPart",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "theorem",
+  "line": 575,
+  "labels": [
+   "prop:locally-finite-support-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.nsmul_posPart",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "theorem",
+  "line": 563,
+  "labels": [
+   "prop:locally-finite-support-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.posPart_add",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "theorem",
+  "line": 534,
+  "labels": [
+   "prop:locally-finite-support-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.posPart_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 517,
+  "labels": [
+   "prop:locally-finite-support-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.restrict",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "def",
+  "line": 604,
+  "labels": [
+   "prop:locally-finite-support-restriction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.restrictLatticeHom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "def",
+  "line": 725,
+  "labels": [
+   "prop:locally-finite-support-restriction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.restrictMonoidHom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "def",
+  "line": 654,
+  "labels": [
+   "prop:locally-finite-support-restriction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.restrictOrderMonoidHom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "def",
+  "line": 671,
+  "labels": [
+   "prop:locally-finite-support-restriction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.restrict_negPart",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 753,
+  "labels": [
+   "prop:locally-finite-support-restriction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.restrict_posPart",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 744,
+  "labels": [
+   "prop:locally-finite-support-restriction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.single",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "def",
+  "line": 169,
+  "labels": [
+   "prop:locally-finite-support-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.sum_apply_smul_single_eq_self",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 692,
+  "labels": [
+   "prop:locally-finite-support-points"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.support_mapRange_subset",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "theorem",
+  "line": 802,
+  "labels": [
+   "prop:locally-finite-support-operations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.support_truncate",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 871,
+  "labels": [
+   "prop:locally-finite-support-truncation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.truncate",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "abbrev",
+  "line": 820,
+  "labels": [
+   "prop:locally-finite-support-truncation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.truncateLatticeHom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "def",
+  "line": 888,
+  "labels": [
+   "prop:locally-finite-support-truncation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.truncateOrderHom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "def",
+  "line": 877,
+  "labels": [
+   "prop:locally-finite-support-truncation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.truncate_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 843,
+  "labels": [
+   "prop:locally-finite-support-truncation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.truncate_nonneg",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 854,
+  "labels": [
+   "prop:locally-finite-support-truncation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Function.locallyFinsuppWithin.truncate_truncate",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 860,
+  "labels": [
+   "prop:locally-finite-support-truncation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Function.mem_periodicPts_iff_isPeriodicPt_factorial_card",
   "source": "mathlib",
   "file": "Mathlib/Dynamics/PeriodicPts/Lemmas.lean",
@@ -35199,6 +36076,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "IsOrderBornology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Bornology.lean",
+  "kind": "class",
+  "line": 55,
+  "labels": [
+   "def:order-bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOrderBornology.cobounded_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Bornology.lean",
+  "kind": "lemma",
+  "line": 137,
+  "labels": [
+   "prop:order-bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsOrderBornology.cobounded_eq_atTop",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Bornology.lean",
+  "kind": "lemma",
+  "line": 143,
+  "labels": [
+   "prop:order-bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "IsPathConnected",
   "source": "mathlib",
   "file": "Mathlib/Topology/Connected/PathConnected.lean",
@@ -41314,6 +42230,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "LipschitzWith.comap_cobounded_le",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
+  "kind": "theorem",
+  "line": 129,
+  "labels": [
+   "prop:bornologous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "LipschitzWith.comp",
   "source": "mathlib",
   "file": "Mathlib/Topology/EMetricSpace/Lipschitz.lean",
@@ -41437,6 +42366,7 @@
   "kind": "theorem",
   "line": 134,
   "labels": [
+   "prop:bornologous-maps",
    "prop:lipschitz-maps"
   ],
   "sha256": null,
@@ -41750,6 +42680,45 @@
   "line": 223,
   "labels": [
    "def:hereditarily-finite-list"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyBoundedMap",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Hom.lean",
+  "kind": "structure",
+  "line": 38,
+  "labels": [
+   "def:bornologous-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyBoundedMap.comp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Hom.lean",
+  "kind": "def",
+  "line": 144,
+  "labels": [
+   "prop:bornologous-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyBoundedMap.id",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Hom.lean",
+  "kind": "def",
+  "line": 127,
+  "labels": [
+   "prop:bornologous-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -42089,6 +43058,45 @@
   "line": 43,
   "labels": [
    "prop:locally-finite-families"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyFiniteSupport",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "def",
+  "line": 93,
+  "labels": [
+   "def:locally-finite-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyFiniteSupport.finite_inter_support_of_isCompact",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 108,
+  "labels": [
+   "prop:locally-finite-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyFiniteSupport.iff_locallyFinite_support",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "lemma",
+  "line": 96,
+  "labels": [
+   "def:locally-finite-support"
   ],
   "sha256": null,
   "group": 2,
@@ -45629,6 +46637,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Metric.hasBasis_cobounded_compl_ball",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/MetricSpace/Bounded.lean",
+  "kind": "theorem",
+  "line": 150,
+  "labels": [
+   "ex:bornologies"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Metric.hasBasis_nhdsSet_cthickening",
   "source": "mathlib",
   "file": "Mathlib/Topology/MetricSpace/Thickening.lean",
@@ -45986,7 +47007,8 @@
   "kind": "theorem",
   "line": 650,
   "labels": [
-   "def:bounded-set"
+   "def:bounded-set",
+   "ex:bornologies"
   ],
   "sha256": null,
   "group": 2,
@@ -46012,6 +47034,7 @@
   "kind": "theorem",
   "line": 114,
   "labels": [
+   "ex:bornologies",
    "prop:bounded-sets"
   ],
   "sha256": null,
@@ -49188,6 +50211,19 @@
   "line": 1131,
   "labels": [
    "ex:locally-convex-spaces"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "NormedSpace.vonNBornology_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/LocallyConvex/Bounded.lean",
+  "kind": "theorem",
+  "line": 535,
+  "labels": [
+   "ex:bornologies"
   ],
   "sha256": null,
   "group": 2,
@@ -57677,6 +58713,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Pi.instBornology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Constructions.lean",
+  "kind": "instance",
+  "line": 34,
+  "labels": [
+   "def:product-bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Pi.instHeytingAlgebra",
   "source": "mathlib",
   "file": "Mathlib/Order/Heyting/Basic.lean",
@@ -57684,6 +58733,19 @@
   "line": 741,
   "labels": [
    "prop:heyting-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Pi.instIsOrderBornology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Bornology.lean",
+  "kind": "instance",
+  "line": 97,
+  "labels": [
+   "prop:order-bornology"
   ],
   "sha256": null,
   "group": 2,
@@ -60226,6 +61288,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Prod.instBornology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Constructions.lean",
+  "kind": "instance",
+  "line": 29,
+  "labels": [
+   "def:product-bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Prod.instHeytingAlgebra",
   "source": "mathlib",
   "file": "Mathlib/Order/Heyting/Basic.lean",
@@ -60233,6 +61308,19 @@
   "line": 738,
   "labels": [
    "prop:heyting-examples"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Prod.instIsOrderBornology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Bornology.lean",
+  "kind": "instance",
+  "line": 91,
+  "labels": [
+   "prop:order-bornology"
   ],
   "sha256": null,
   "group": 2,
@@ -61984,6 +63072,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Real.instIsOrderBornology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Real.lean",
+  "kind": "instance",
+  "line": 26,
+  "labels": [
+   "prop:order-bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Real.instTietzeExtension",
   "source": "mathlib",
   "file": "Mathlib/Topology/TietzeExtension.lean",
@@ -62993,6 +64094,19 @@
   "line": 391,
   "labels": [
    "prop:seminorm-properties"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "SeminormedAddCommGroup.lipschitzWith_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+  "kind": "lemma",
+  "line": 155,
+  "labels": [
+   "prop:bornological-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -64257,6 +65371,19 @@
   "line": 61,
   "labels": [
    "lem:finite-dense-open"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Set.Finite.isBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Basic.lean",
+  "kind": "theorem",
+  "line": 266,
+  "labels": [
+   "prop:cobounded-filter"
   ],
   "sha256": null,
   "group": 2,
@@ -85331,6 +86458,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "boundedSpace_val_set_iff",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/Constructions.lean",
+  "kind": "theorem",
+  "line": 160,
+  "labels": [
+   "prop:bornological-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "boundedSub_of_lipschitzWith_sub",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+  "kind": "lemma",
+  "line": 60,
+  "labels": [
+   "prop:bornological-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "cantorSequence",
   "source": "mathlib",
   "file": "Mathlib/Topology/Instances/CantorSet.lean",
@@ -91120,6 +92273,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "isBounded_pow",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+  "kind": "lemma",
+  "line": 101,
+  "labels": [
+   "ex:bounded-multiplications"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "isClopen_connectedComponent",
   "source": "mathlib",
   "file": "Mathlib/Topology/Connected/LocallyConnected.lean",
@@ -96170,6 +97336,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "orderBornology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Bornology.lean",
+  "kind": "def",
+  "line": 38,
+  "labels": [
+   "def:order-bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "orderBornology_isBounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Order/Bornology.lean",
+  "kind": "lemma",
+  "line": 45,
+  "labels": [
+   "def:order-bornology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "orderTopology_of_ordConnected",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/Basic.lean",
@@ -98100,6 +99292,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "supportDiscreteWithin_iff_locallyFiniteWithin",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/LocallyFinsupp.lean",
+  "kind": "theorem",
+  "line": 80,
+  "labels": [
+   "prop:locally-finite-support"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "szemeredi_regularity",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean",
@@ -98426,6 +99631,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "tendsto_add_const_cobounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+  "kind": "lemma",
+  "line": 171,
+  "labels": [
+   "prop:bornological-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "tendsto_atTop_isLUB",
   "source": "mathlib",
   "file": "Mathlib/Topology/Order/MonotoneConvergence.lean",
@@ -98459,6 +99677,32 @@
   "line": 182,
   "labels": [
    "prop:closed-discrete-subsets"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_const_add_cobounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+  "kind": "lemma",
+  "line": 182,
+  "labels": [
+   "prop:bornological-groups"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_const_sub_cobounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+  "kind": "theorem",
+  "line": 198,
+  "labels": [
+   "prop:bornological-groups"
   ],
   "sha256": null,
   "group": 2,
@@ -98642,6 +99886,19 @@
   "line": 139,
   "labels": [
    "prop:order-topology-base"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "tendsto_sub_const_cobounded",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
+  "kind": "theorem",
+  "line": 193,
+  "labels": [
+   "prop:bornological-groups"
   ],
   "sha256": null,
   "group": 2,

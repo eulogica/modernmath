@@ -21,7 +21,7 @@ forms](#sec-hahn-banach),
 [the uniform boundedness principle, the open mapping and closed graph theorems,
 and complemented subspaces](#sec-baire-principles),
 seminorms and locally convex spaces ([](#sec-locally-convex-spaces)), bounded sets in
-topological vector spaces ([](#sec-bounded-sets)), the duality of locally convex spaces, with
+topological vector spaces ([](#sec-bounded-sets)), [bornologies on sets and groups](#sec-bornologies), the duality of locally convex spaces, with
 the separation theorems, polars, and the bipolar theorem ([](#sec-dual-pairs)), barrelled spaces,
 the Banach–Steinhaus theorem, and the topologies on spaces of operators
 ([](#sec-barrelled-spaces)), [the Krein–Milman theorem](#sec-extreme-points),
@@ -213,7 +213,8 @@ these spaces a subject of their own in the thesis of 1922 {cite:p}`Banach1922` a
 of 1932 {cite:p}`Banach1932`. Hahn proved the extension theorem in 1927 {cite:p}`Hahn1927`, and
 Banach found it again two years later {cite:p}`Banach1929`. General topological vector spaces
 were defined by Kolmogorov in 1934 and by von Neumann in 1935
-{cite:p}`Kolmogorov1934, vonNeumann1935Complete`. In 1940 Alaoglu published the theorem on the
+{cite:p}`Kolmogorov1934, vonNeumann1935Complete`. Hu studied boundedness in general topological
+spaces in 1949 {cite:p}`Hu1949`. In 1940 Alaoglu published the theorem on the
 compactness of the dual ball {cite:p}`Alaoglu1940`, and Krein and Milman the one on extreme
 points {cite:p}`KreinMilman1940`. Choquet announced the theory of integral representations by
 extreme points in 1956 {cite:p}`Choquet1956Unicite, Choquet1956Existence`. Enflo answered a

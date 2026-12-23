@@ -1792,3 +1792,166 @@ def:weak-star-topology:
       characterises convergence, for filters and so for nets. The comparison
       with σ(X*,X**) is not stated.
     checked: 2026-12-21
+
+def:bornology:
+  - decl: [Bornology, Bornology.ofBounded, Bornology.IsBounded, Bornology.IsCobounded, BoundedSpace]
+    match: definition
+    note: >-
+      Mathlib defines a bornology by its filter of cobounded sets, which must contain the cofinite filter;
+      see Proposition~\ref{prop:cobounded-filter}. The second declaration constructs a bornology from the
+      three properties of this definition. Bases of bornologies are given in Mathlib by bases of the
+      cobounded filter. The last declaration is the class of the bounded bornological sets.
+    checked: 2026-12-23
+
+prop:cobounded-filter:
+  - decl: [Set.Finite.isBounded, Bornology.isBounded_biUnion, Bornology.isBounded_iUnion]
+    match: partial
+    note: The two claims of item (1).
+    checked: 2026-12-23
+  - decl: Bornology.cobounded_eq_bot_iff
+    match: partial
+    note: The last claim of item (2). The rest of item (2) is the definition of a bornology in Mathlib.
+    checked: 2026-12-23
+  - decl: [Bornology.ofBounded, Bornology.isBounded_ofBounded_iff, Bornology.ext_iff_isBounded]
+    match: partial
+    note: >-
+      The bijection in item (3): the bounded sets can be prescribed, and they determine the bornology. The
+      comparison of two bornologies is not in Mathlib.
+    checked: 2026-12-23
+
+ex:bornologies:
+  - decl: Bornology.cofinite
+    match: partial
+    note: The first bornology in item (1), given by its cobounded filter.
+    checked: 2026-12-23
+  - decl: [Metric.isBounded_iff, Metric.isBounded_iff_subset_ball, Metric.hasBasis_cobounded_compl_ball]
+    match: partial
+    note: >-
+      Item (2). In Mathlib the bornology is a part of the data of a pseudometric space. The last
+      declaration says that the complements of the balls with a fixed centre form a base of the cobounded
+      filter.
+    checked: 2026-12-23
+  - decl: [Bornology.inCompact, Bornology.inCompact.isBounded_iff, Bornology.relativelyCompact, Bornology.relativelyCompact.isBounded_iff]
+    match: partial
+    note: >-
+      Item (3). Mathlib defines the bornology of the subsets of compact sets on every topological space,
+      and the bornology of the sets with compact closure on R₀ spaces. Their equality for R₁ spaces is not
+      stated for the bornologies.
+    checked: 2026-12-23
+  - decl: [Bornology.vonNBornology, Bornology.isBounded_iff_isVonNBounded, NormedSpace.vonNBornology_eq]
+    match: partial
+    note: Item (4), over a nontrivially normed field.
+    checked: 2026-12-23
+
+def:bornologous-map:
+  - decl: LocallyBoundedMap
+    match: definition
+    note: >-
+      Mathlib bundles the map with the property, which it states with the cobounded filters as in
+      Proposition~\ref{prop:bornologous-maps}(3). Bornological isomorphisms are not defined.
+    checked: 2026-12-23
+
+prop:bornologous-maps:
+  - decl: [LocallyBoundedMap.id, LocallyBoundedMap.comp]
+    match: partial
+    note: The claims on the identity map and on compositions in item (1).
+    checked: 2026-12-23
+  - decl: Bornology.comap_cobounded_le_iff
+    match: partial
+    note: >-
+      Item (3): the inverse image of the cobounded filter is compared with the cobounded filter of the
+      source.
+    checked: 2026-12-23
+  - decl: [LipschitzWith.isBounded_image, LipschitzWith.comap_cobounded_le, Bornology.IsVonNBounded.image]
+    match: partial
+    note: >-
+      The first and the third claim of item (5). The last declaration is stated for continuous semilinear
+      maps.
+    checked: 2026-12-23
+
+thm:initial-bornology:
+  - decl: [Bornology.induced, Bornology.isBounded_induced]
+    match: partial
+    note: >-
+      The case of one map. The first declaration defines the bornology by the inverse image of the
+      cobounded filter, which is item (4), and the second one describes the bounded sets as in item (1).
+    checked: 2026-12-23
+
+def:product-bornology:
+  - decl: [Bornology.induced, Prod.instBornology, Pi.instBornology]
+    match: definition
+    note: >-
+      Mathlib gives a subset of a bornological set the bornology induced by the inclusion map. The
+      bornologies of products of two sets and of families are defined by their cobounded filters, and
+      Proposition~\ref{prop:bornological-products}(2) shows that they are the product bornologies.
+    checked: 2026-12-23
+
+prop:bornological-products:
+  - decl: [Bornology.isBounded_induced, Bornology.isBounded_image_subtypeVal, boundedSpace_val_set_iff]
+    match: partial
+    note: The first two claims of item (1). Bases are not mentioned.
+    checked: 2026-12-23
+  - decl: [Bornology.forall_isBounded_image_eval_iff, Bornology.isBounded_image_fst_and_snd]
+    match: partial
+    note: The first equivalence in item (2), for families and for products of two sets.
+    checked: 2026-12-23
+  - decl: [Bornology.isBounded_pi, Bornology.isBounded_prod, Bornology.isBounded_prod_self]
+    match: partial
+    note: Item (3), for families, for products of two sets, and for the product of a set with itself.
+    checked: 2026-12-23
+
+def:order-bornology:
+  - decl: [orderBornology, orderBornology_isBounded, IsOrderBornology]
+    match: definition
+    note: >-
+      The first declaration is for nonempty lattices. The last one is the property of a bornology on a
+      preordered set that its bounded sets are the sets that have an upper bound and a lower bound. That
+      the intervals form a base is not stated.
+    checked: 2026-12-23
+
+prop:order-bornology:
+  - decl: [IsOrderBornology.cobounded_eq, IsOrderBornology.cobounded_eq_atTop]
+    match: partial
+    note: The two claims of item (2). Item (1) is contained in their proofs.
+    checked: 2026-12-23
+  - decl: [Prod.instIsOrderBornology, Pi.instIsOrderBornology]
+    match: partial
+    note: Item (3), for products of two sets and for families.
+    checked: 2026-12-23
+  - decl: Real.instIsOrderBornology
+    match: partial
+    note: >-
+      The claim on the real numbers in item (4). The claim on the nonnegative real numbers is an instance
+      without a name.
+    checked: 2026-12-23
+
+def:bornological-group:
+  - decl: [BoundedAdd, BoundedMul, BoundedSub]
+    match: related
+    note: >-
+      These classes say that an addition, a multiplication, or a subtraction maps products of bounded sets
+      to bounded sets. For an additive group the last one is the condition in
+      Proposition~\ref{prop:bornological-groups}(1) that characterises group bornologies.
+    checked: 2026-12-23
+
+prop:bornological-groups:
+  - decl: [tendsto_add_const_cobounded, tendsto_const_add_cobounded, tendsto_sub_const_cobounded, tendsto_const_sub_cobounded]
+    match: partial
+    note: >-
+      Item (2) for the additive groups of seminormed groups: translations tend to infinity along the
+      cobounded filter.
+    checked: 2026-12-23
+  - decl: [boundedSub_of_lipschitzWith_sub, SeminormedAddCommGroup.lipschitzWith_sub]
+    match: partial
+    note: >-
+      Together they show that the subtraction of a seminormed abelian group maps products of bounded sets
+      to bounded sets, which is a case of item (3).
+    checked: 2026-12-23
+
+ex:bounded-multiplications:
+  - decl: [BoundedMul, isBounded_pow]
+    match: partial
+    note: >-
+      The property of the multiplication, and the claim on powers. That seminormed rings and the
+      nonnegative real numbers have the property is shown by instances without a name.
+    checked: 2026-12-23
