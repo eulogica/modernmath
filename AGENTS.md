@@ -789,7 +789,8 @@ way upstream").
   --base`); if a MyST statement has no LaTeX twin or
   the proofs of a page are not in the LaTeX order (`myst/tools/site_map.py`);
   or if raw TeX shows anywhere on the built site, such as maths in a MyST page
-  title or a stray `\label` in a MyST file (`latex/tools/check_site.py`).
+  title or a stray `\label` in a MyST file, or a `\ref` shows as "??"
+  (`latex/tools/check_site.py`).
 * The dependency graph of each area (`/depgraph/<area>/`) is written by
   `latex/tools/depgraph.py` from the same `\uses` lists as the proof trees, with the
   links implied by others removed; the same step zips the Obsidian vaults of

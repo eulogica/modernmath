@@ -30,9 +30,10 @@ for run in 1 2 3 4 5 6; do
   if [ "$run" = 6 ]; then echo "warning: the PDF still asks for a rerun after $run runs" >&2; fi
 done
 
-# Website.
+# Website. Sections are numbered to depth 3, as in the PDF: at plasTeX's default of 2, a
+# \subsubsection has no number, and a \ref to it shows "??".
 rm -rf "$OUT"
-plastex --renderer=HTML5 --dir="$OUT" --split-level=1 --plugins plastexdepgraph \
+plastex --renderer=HTML5 --dir="$OUT" --split-level=1 --sec-num-depth=3 --plugins plastexdepgraph \
   --mathjax-url="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" modernmath.tex >/dev/null
 python3 tools/postprocess.py "$OUT"
 cp modernmath.pdf "$OUT/modernmath.pdf"
