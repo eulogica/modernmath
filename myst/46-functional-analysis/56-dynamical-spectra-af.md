@@ -1,38 +1,27 @@
 (sec-dynamical-spectra-af)=
 # Dynamical spectra of AF and scattered C*-algebras
 
-The dynamical spectrum of a class of separable unital C*-algebras is the set of
-the dynamical lengths $\ell(A)=(\ell_{\operatorname{aut}}(A),\ell_{\operatorname{Aut}}(A))$
-of its members ({prf:ref}`def-la-dynamical-length`), and that of a class of
-Cartan pairs the set of their dynamical lengths
-$\ell(A,D)=(\rho,\tau,d,p,q)$ ({prf:ref}`def-la-dlc-dynamical-length`). The
-results of this section, from a preprint of LogicArtificialis posted on Zenodo
-{cite}`LupiniAFSpectra2026`, compute the spectra of AF algebras, of their standard
-diagonals, of their C*-diagonals and of all their Cartan subalgebras. The positive
-derivation lengths of AF algebras are exactly the countable successor ordinals and
-the two upper fractional values $\alpha+\tfrac12$ and
-$\alpha+\tfrac12+\varepsilon$ of the scale $\omega_1^{\mathrm{Ph}}$ over every
-nonzero countable ordinal $\alpha$; each is the common value of the five
-coordinates of a standard diagonal of a $2$-subhomogeneous Fell AF algebra
-([](#sec-fell-algebras)). AF algebras thus realise every dynamical
-length of a separable unital C*-algebra and every dynamical length of a
-C*-diagonal; of the Cartan values, they miss only $(0,0,1,0,1)$. The fractional
-values come from zero-dimensional incidence systems: suspended along ordinal
-intervals over successor bases, and multiplied along cofinal ordinal blocks over
-limit bases. The section also computes the spectra of the scattered,
-continuous-trace, simple and homogeneous classes, and shows that a calculation on
-finite blocks need not determine the length of their compact wedge. The
-computation for scattered algebras and the compact endpoint of their Cartan
-spectrum ([](#sec-afs-scattered-algebras)) are from a second preprint of
-LogicArtificialis posted on Zenodo {cite}`LupiniScattered2026`: for scattered
-algebras the five coordinates are a common countable successor ordinal, except at
-the zero tuple and at the single tuple $\mathbf S$ of a compact Weyl groupoid with
-isotropy. The diagonal boundary extensions and the scattered Fell algebras of every
-countable successor derivation and automorphism length
-([](#sec-afs-boundary-fell)), on which the realisations of the successor
-values rest, are from a third preprint of LogicArtificialis posted on Zenodo
-{cite}`LupiniFell2026`. The preprints have not been refereed; their results are
-proved below by their arguments.
+The dynamical spectrum of a class of separable unital C*-algebras is the set of the dynamical
+lengths $\ell(A)=(\ell_{\operatorname{aut}}(A),\ell_{\operatorname{Aut}}(A))$ of its members
+({prf:ref}`def-la-dynamical-length`), and that of a class of Cartan pairs the set of their
+dynamical lengths $\ell(A,D)=(\rho,\tau,d,p,q)$ ({prf:ref}`def-la-dlc-dynamical-length`). This
+section computes the spectra of AF algebras, of their standard diagonals, of their C*-diagonals
+and of all their Cartan subalgebras. The positive derivation lengths of AF algebras are exactly
+the countable successor ordinals and the two upper fractional values $\alpha+\tfrac12$ and
+$\alpha+\tfrac12+\varepsilon$ of the scale $\omega_1^{\mathrm{Ph}}$ over every nonzero countable
+ordinal $\alpha$; each is the common value of the five coordinates of a standard diagonal of a
+$2$-subhomogeneous Fell AF algebra ([](#sec-fell-algebras)). AF algebras thus realise every
+dynamical length of a separable unital C*-algebra and every dynamical length of a C*-diagonal;
+of the Cartan values, they miss only $(0,0,1,0,1)$. The fractional values come from
+zero-dimensional incidence systems: suspended along ordinal intervals over successor bases, and
+multiplied along cofinal ordinal blocks over limit bases. The section also computes the spectra
+of the scattered, continuous-trace, simple and homogeneous classes, and shows that a calculation
+on finite blocks need not determine the length of their compact wedge. For scattered algebras
+([](#sec-afs-scattered-algebras)) the five coordinates are a common countable successor ordinal,
+except at the zero tuple and at the single tuple $\mathbf S$ of a compact Weyl groupoid with
+isotropy. The realisations of the successor values rest on diagonal boundary extensions, which
+give scattered Fell algebras of every countable successor derivation and automorphism length
+([](#sec-afs-boundary-fell)).
 
 :::{prf:definition} Dynamical spectra
 :label: def-la-afs-spectra
@@ -61,8 +50,6 @@ $$
 \mathbf J=(0,\tfrac12,1,\tfrac12,1),\quad
 \mathbf T=(0,0,1,0,1)
 $$
-
-Section 1 and equation (2) of {cite}`LupiniAFSpectra2026`.
 :::
 
 (sec-afs-notation-and-main-results)=
@@ -101,7 +88,7 @@ Write $\mathsf{AF}_{\mathsf{std}}$ for standard AF pairs, $\mathsf{AF}_{\mathsf{
 C*-diagonals in AF algebras, and $\mathsf{AF}_{\mathsf{Cart}}$ for arbitrary Cartan
 pairs whose ambient algebra is AF.
 
-:::{prf:theorem} Lower fractional exclusion, Theorem 1.2 of {cite}`LupiniAFSpectra2026`
+:::{prf:theorem} Lower fractional exclusion
 :label: thm-afs-lowerexclusion
 
 Let $A$ be a separable unital C*-algebra and let $\sigma$ be a countable
@@ -112,8 +99,7 @@ $$
 $$ (eq-afs-lowerexclusion)
 
 For any separable unital Cartan pair $(A,D)$, no coordinate of
-$\ell(A,D)$ takes such a value
-(Theorem 5.1 of {cite}`LupiniCartanLength2026`).
+$\ell(A,D)$ takes such a value.
 :::
 
 :::{prf:proof}
@@ -157,16 +143,11 @@ Such a subgroup is called *Polishable*; its Polish
 topology need not be the subspace topology. We write $P/N$ for the
 quotient equipped with this Polish cover. Write
 $H_\alpha=s_\alpha^N(P)$ for its canonically topologized Solecki
-stages, beginning with $H_0=\overline{N}^P$.
-The canonical subgroup construction originates in
-Theorem 2.1 and Lemma 2.3 of {cite}`Solecki1999`; see also
-p. 501 of {cite}`FarahSolecki2006` and p. 575 of {cite}`Solecki2009`.
-The possible Borel subgroup classes are studied in Section 2 of {cite}`FarahSolecki2006`.
+stages ({prf:ref}`def-cc-solecki-subgroups`), beginning with $H_0=\overline{N}^P$.
 When it exists, the least ordinal $\alpha$ such that $H_\alpha=N$ is
 the *Solecki rank* of the cover $P/N$.
 
-We use the scale of Sections 2.1–2.3 of {cite}`LupiniDerivationLength2026`, based on
-Amended Theorem 6.1 of {cite}`LupiniCorrigendum2026`. At a zero or limit base $\lambda$,
+Lengths are measured on the scale $\omega_1^{\mathrm{Ph}}$. At a zero or limit base $\lambda$,
 and at a successor base $\sigma$, respectively, its order is
 
 $$
@@ -230,8 +211,7 @@ the exact half-value without an ambient test. The phantom-to-Borel
 map $\theta$ sends $\sigma+\tfrac12+\varepsilon$ to $\sigma+\tfrac12$ at
 successor bases and fixes every other value; one has
 $\ell_{\boldsymbol\Delta}=\theta\circ\ell_{\mathrm{Ph}}$
-(Theorem 2.3 of {cite}`LupiniDerivationLength2026`); the notation $\theta$ is as in
-equation (1) and Lemma 2.1 of {cite}`LupiniGroupoidLength2026`.
+({prf:ref}`thm-dal-lupini-complexity`).
 
 In the additive cases used below the first operation has the formula
 
@@ -244,8 +224,8 @@ Successor stages carry the canonical neighbourhood topology; limit
 stages are projective intersections. For Banach denominators the successor
 stages are Banachable, while the limit stages are Fréchet.
 For arbitrary Polish groups we use the canonical stages of
-Section 4 and Theorem 5.4 of {cite}`LupiniJEMS2026`; the explicit
-multiplicative construction for TSI covers is in Section 4.1 of {cite}`LupiniDerivationLength2026`.
+{prf:ref}`def-cc-solecki-subgroups`, which are characterised in
+{prf:ref}`thm-cc-characterize-solecki`.
 
 Canonical iteration gives
 $s_\eta^N(s_\beta^N(P))=s_{\beta+\eta}^N(P)$. If
@@ -260,16 +240,15 @@ $$
 $$ (eq-afs-shift)
 
 The lower fractional values are governed by the ambient test above.
-For the absolute automorphism cover, Lemma 9.6 of {cite}`LupiniDerivationLength2026` gives
+For the absolute automorphism cover, {prf:ref}`lem-dal-automorphism-shift` gives
 an exact shift identity.
 
-For a Polishable subgroup, potential $\boldsymbol\Sigma^0_2$ complexity of its coset
-relation is equivalent to $\boldsymbol\Sigma^0_2$ membership of the subgroup in its
-original ambient topology (Amended Theorem 3.3(2) of {cite}`LupiniCorrigendum2026`), and
-the same equivalence holds at every level of the scale
-(Amended Theorem 3.3(3) of {cite}`LupiniCorrigendum2026`).
+For a Polishable subgroup, potential $\boldsymbol\Sigma^0_2$ complexity of its coset relation is
+equivalent to $\boldsymbol\Sigma^0_2$ membership of the subgroup in its original ambient
+topology, and the same equivalence holds at every level of the scale
+({prf:ref}`thm-cc-polishable-complexity`).
 
-:::{prf:lemma} Nesting of the successor thresholds, Lemma 2.1 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Nesting of the successor thresholds
 :label: lem-afs-threshold-nesting
 
 Let $N$ be a Polishable additive subgroup of $P$, and write
@@ -288,7 +267,7 @@ lower ambient additive alternative.
 :::
 
 :::{prf:proof}
-Both implications follow from Corollary 5.3 of {cite}`LupiniJEMS2026`.
+Both implications follow from {prf:ref}`cor-cc-relativize`.
 For the first, apply it with stage parameter $\beta$ and remaining
 exponent $2$, since $1+\sigma+1=1+\beta+2$.
 For the second, apply it inside $T=H_\beta$, with stage parameter $1$
@@ -312,7 +291,7 @@ This is a separable Banach space in its intrinsic quotient norm.
 Write $P_A=\overline{N_A}^{\,\|\cdot\|_{\operatorname{Der}(A)}}$. It is separable even if
 the full derivation space is not. The first outer-derivation residual is
 $\mathrm{Ph}^1\operatorname{out}(A)=P_A/N_A$, with this Banach cover.
-In the conventions of Definition 6.3 and Section 7.1 of {cite}`LupiniDerivationLength2026`,
+As in {prf:ref}`def-dal-derivation-length`, put
 
 $$
  d(A)=
@@ -339,12 +318,11 @@ $\mathcal C$ remains reserved for classes of Cartan pairs.
 (sec-afs-the-five-cartan-coordinates)=
 ### The five Cartan coordinates
 
-For a separable unital Cartan pair $(A,D)$, Renault's reconstruction
-(Theorem 5.9 of {cite}`Renault2008`) gives a second-countable locally compact
-Hausdorff topologically principal étale groupoid $G$ and a twist
-$\Sigma\to G$. The groupoid is effective by
-Proposition 3.6(i) of {cite}`Renault2008`; its unit space $X$ is compact
-because $D$ is unital. One has
+For a separable unital Cartan pair $(A,D)$, {prf:ref}`thm-renault-cartan` gives a
+second-countable locally compact Hausdorff topologically principal étale groupoid $G$ and a
+twist $\Sigma\to G$. The groupoid is effective by
+{prf:ref}`prop-effective-topologically-principal`; its unit space $X$ is compact because $D$ is
+unital. One has
 
 $$
                   (A,D)\cong(C^*_{\mathrm r}(G;\Sigma),C(X)).
@@ -384,11 +362,10 @@ Polish topology from the unitary normaliser. For pointwise preservation
 write $\operatorname{Aut}(A,D)$, with denominator
 $\operatorname{Inn}(A)\cap\operatorname{Aut}(A,D)$. The cocycle dictionary identifies its quotient
 with $Z^1(G,\mathbb T)/B^1(G,\mathbb T)$ as a group with a Polish cover
-(Proposition 3.2 of {cite}`LupiniCartanLength2026`).
+({prf:ref}`prop-dlc-cohomological-circle`).
 
-Following the coordinate selection in equation (6) of {cite}`LupiniCartanLength2026`, and retaining the
-phantom length at every entry, define the *dynamical length* of a
-Cartan pair and the *absolute dynamical length* of an algebra by
+Retaining the phantom length at every entry, define the *dynamical length* of a Cartan pair and
+the *absolute dynamical length* of an algebra by
 
 $$
  \ell(A,D)=(\rho(G),\tau(G),d(A),p(A;D),q(A)),
@@ -396,17 +373,15 @@ $$
  \ell(A)=(d(A),q(A)).
 $$ (eq-afs-elldef)
 
-The dynamical spectrum of a class of pairs is the range of the
-quintuple, and the dynamical spectrum of a class of algebras is the
-range of the pair $\ell(A)$. The ordinary real length $r$ is auxiliary and equals
-$\tau$ on the scale by the coefficient-stability theorem
-(Theorem 4.1 of {cite}`LupiniGroupoidLength2026`). No coordinate is projected in the displayed
-quintuple.
+The dynamical spectrum of a class of pairs is the range of the quintuple, and the dynamical
+spectrum of a class of algebras is the range of the pair $\ell(A)$. The ordinary real length $r$
+is auxiliary and equals $\tau$ on the scale by {prf:ref}`thm-la-gcl-coefficients`. No coordinate
+is projected in the displayed quintuple.
 
 (sec-afs-comparison-theorems)=
 ### Comparison theorems
 
-:::{prf:proposition} Comparison inputs on the scale, Proposition 2.2 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} Comparison inputs on the scale
 :label: prop-afs-inputs
 
 The following statements hold with the preceding conventions.
@@ -432,79 +407,75 @@ The following statements hold with the preceding conventions.
 
 :::{prf:proof}
 
-*Sources and conventions.* Part (i) is Theorem 9.29 (equality of derivation and automorphism lengths) and Corollary 8.5 of {cite}`LupiniDerivationLength2026` together
+*Sources and conventions.* Part (i) is {prf:ref}`thm-la-der-equality` and {prf:ref}`cor-la-der-excluded-values`, together
 with the shifted derivation definition. The bounded-real dictionary
-is an isomorphism of Banach covers
-(Proposition 3.1 of {cite}`LupiniCartanLength2026`); it therefore identifies the
+is an isomorphism of Banach covers ({prf:ref}`prop-dlc-cohomological`); it therefore identifies the
 length $\rho$ with the relative derivation length. Part (ii) follows
 from {prf:ref}`thm-dlc-main-derivation` for general Cartan pairs;
 metric normality is supplied by {prf:ref}`cor-cp-cartan-nc`(1).
 For the
-nuclear C*-diagonal clause, the Weyl groupoid is principal
-(Proposition 5.11 of {cite}`Renault2008`), hence residually topologically
+nuclear C*-diagonal clause, the Weyl groupoid is principal, hence residually topologically
 principal, and nuclearity makes its twist exact, as recorded in
 {prf:ref}`prop-dlc-semiregular-diagonal-ideal-generation`. Thus
 {prf:ref}`thm-dlc-inner-exact-diagonal-derivation-zero` applies.
 
-The circle dictionary is an isomorphism of Polish covers, so it
-identifies $\tau$ with the pointwise relative
-automorphism length. Apply Theorems 5.25 and 5.26 and Corollary 5.27 of {cite}`LupiniNormalizer2026`:
-parts (1) and (3) of Theorem 5.26 identify the first
-residuals and the global lengths above the first level; the Cartan
-clause is Corollary 5.27. The inequalities $\rho\leq\tau\leq p$ and the initial exclusions are
-in {prf:ref}`thm-dlc-cartan-refined-half-exclusion`; $p\leq q$ is
-{prf:ref}`prop-dlc-relative-basic-comparisons`(1).
-Together with part (ii) and the relative first dichotomy
-{prf:ref}`thm-dlc-relative-first-dichotomy`, these give both the high equality
-and the assertion that if one coordinate exceeds $1$, all five do.
-These statements use the scale, including its ambient tests.
+The circle dictionary is an isomorphism of Polish covers, so it identifies $\tau$ with the
+pointwise relative automorphism length. Apply {prf:ref}`thm-dlc-automorphism-main` and
+{prf:ref}`thm-dlc-high-relative-collapse`: parts (1) and (3) of
+{prf:ref}`thm-dlc-high-relative-collapse` identify the first residuals and the global lengths
+above the first level; the Cartan clause is {prf:ref}`cor-dlc-automorphism-main`. The
+inequalities $\rho\leq\tau\leq p$ and the initial exclusions are in
+{prf:ref}`thm-dlc-cartan-refined-half-exclusion`; $p\leq q$ is
+{prf:ref}`prop-dlc-relative-basic-comparisons`(1). Together with part (ii) and the relative
+first dichotomy {prf:ref}`thm-dlc-relative-first-dichotomy`, these give both the high equality
+and the assertion that if one coordinate exceeds $1$, all five do. These statements use the
+scale, including its ambient tests.
 
 The six low quintuples are the list in
-Theorem 4.2 of {cite}`LupiniCartanLength2026`, stated there on the same scale.
+{prf:ref}`thm-dlc-five-small-value-realization-rigidity`, stated there on the same scale.
 The initial relative fractional exclusions are also proved
 directly in {prf:ref}`thm-dlc-cartan-refined-half-exclusion`. The assertion about $r=0$
-follows from Theorem 3.6 of {cite}`LupiniGroupoidLength2026`.
+follows from {prf:ref}`thm-la-gcl-closed-range`.
 :::
 
 The low list in part (iv) is an additional theorem, not a consequence
 of the inequalities in parts (i)–(iii). The dependencies used below
 can be summarised as follows.
 
-- Positive absolute equality: Theorem 9.29 of {cite}`LupiniDerivationLength2026`;
+- Positive absolute equality: {prf:ref}`thm-la-der-equality`;
   {prf:ref}`prop-afs-inputs`(i).
-- Real and circle dictionaries: Propositions 3.1 and 3.2 of {cite}`LupiniCartanLength2026`;
-  coefficient stability: Theorem 4.1 of {cite}`LupiniGroupoidLength2026`.
+- Real and circle dictionaries: {prf:ref}`prop-dlc-cohomological` and
+  {prf:ref}`prop-dlc-cohomological-circle`; coefficient stability:
+  {prf:ref}`thm-la-gcl-coefficients`.
 - High comparison and independent low list: {prf:ref}`thm-dlc-relative-first-dichotomy`,
-  {prf:ref}`thm-dlc-high-relative-collapse` and {prf:ref}`thm-dlc-cartan-refined-half-exclusion`,
+  {prf:ref}`thm-dlc-high-relative-collapse` and
+  {prf:ref}`thm-dlc-cartan-refined-half-exclusion`,
   {prf:ref}`prop-dlc-relative-basic-comparisons`(1) and
   {prf:ref}`cor-dlc-automorphism-main`;
-  Theorem 4.2 of {cite}`LupiniCartanLength2026`.
-- Relative cocycle dichotomy: {prf:ref}`prop-dlc-relative-outer-diagonal-ape` and {prf:ref}`cor-dlc-relative-elliott-dichotomy`.
-- Boundary lifts and scalar terminal hardness: {prf:ref}`prop-afs-boundary-cartan-model` and {prf:ref}`prop-afs-boundary-derivations`,
+  {prf:ref}`thm-dlc-five-small-value-realization-rigidity`.
+- Relative cocycle dichotomy: {prf:ref}`prop-dlc-relative-outer-diagonal-ape` and
+  {prf:ref}`cor-dlc-relative-elliott-dichotomy`.
+- Boundary lifts and scalar terminal hardness: {prf:ref}`prop-afs-boundary-cartan-model` and
+  {prf:ref}`prop-afs-boundary-derivations`,
   {prf:ref}`lem-afs-boundary-cocycle-sequences` and {prf:ref}`lem-afs-boundary-cocycle-first-stage`
   and {prf:ref}`thm-afs-transfinite-summation`.
-- General lower-fraction exclusion: Theorem 5.1 of {cite}`LupiniCartanLength2026`; compact
+- General lower-fraction exclusion: {prf:ref}`thm-dlc-absolute-successor-exclusion`; compact
   incidence separation and tower transport.
-- Limit incidence gauges and towers: Lemma 5.7 and
-  Proposition 5.8 of {cite}`LupiniCartanLength2026`; {prf:ref}`lem-dlc-inc-lem-path-gauge` and
+- Limit incidence gauges and towers: {prf:ref}`lem-dlc-inc-lem-path-gauge` and
+  {prf:ref}`prop-dlc-inc-prop-relation-tower` and
   {prf:ref}`prop-afs-lim-prop-relation-tower`.
-- Finite products: Lemma 6.11 of {cite}`LupiniCartanLength2026`;
+- Finite products: {prf:ref}`lem-dlc-five-finite-product-operation` and
   {prf:ref}`lem-afs-directsum`.
-- Scattered rigidity and ordinal witnesses:
-  {prf:ref}`thm-gcl-scattered-real-rigidity`,
-  {prf:ref}`prop-afs-scattered-compact-endpoint` and
-  Theorems 1.1 and 1.2 of {cite}`LupiniScattered2026`;
+- Scattered rigidity and ordinal witnesses: {prf:ref}`thm-gcl-scattered-real-rigidity`,
+  {prf:ref}`prop-afs-scattered-compact-endpoint`, {prf:ref}`cor-afs-scattered-trichotomy`,
   {prf:ref}`prop-afs-realize` and {prf:ref}`cor-afs-ordinal-fell-cartan`.
-- Geometric decomposition and residual comparison: Theorem 4.28,
-  Proposition 4.33 and Corollary 4.37 of {cite}`LupiniCartanLength2026`;
-  [](#sec-afs-residual-vanishing) and the preliminary rows of
-  {prf:ref}`thm-afs-structural-spectra`.
+- Geometric decomposition and residual comparison: {prf:ref}`thm-dlc-geo-thm-main`,
+  {prf:ref}`prop-dlc-geo-prop-compact-remainder` and
+  {prf:ref}`cor-dlc-five-length-principal-inner-exact`; [](#sec-afs-residual-vanishing) and
+  the preliminary rows of {prf:ref}`thm-afs-structural-spectra`.
 
 In particular, the high comparison excludes unequal positive successor
 coordinates.
-The classical papers (Theorem 3.9 and Corollary 3.10 of {cite}`AkemannPedersen1979`), Theorem 1 of {cite}`Elliott1977`, Theorem 3.1 of {cite}`Phillips1987`, Theorem 5.3 of {cite}`KadisonLanceRingrose1967` and Corollary 4.6 of {cite}`Somerset1993` supply the innerness and
-closed-range background; the conclusions on the scale here
-use the stated comparison results.
 
 (sec-afs-periodic)=
 ## Intrinsic-ball gauges and terminal tests
@@ -513,7 +484,7 @@ We collect the completion and terminal tests used throughout the
 incidence constructions. At a successor base the terminal pointclass
 must be accompanied by its ambient additive test.
 
-:::{prf:lemma} Intrinsic-ball completion, Lemma 3.1 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Intrinsic-ball completion
 :label: lem-afs-suc-lem-completion
 
 Let $E$ be a separable Fréchet space and let $N\subseteq E$ be a
@@ -557,8 +528,7 @@ $v_n-v_m\in\varepsilon C$. Fix such an $n$ and let $m\to\infty$ in
 $E$. Since $\varepsilon C$ is closed, $v_n-v\in\varepsilon C$, or
 $p(v_n-v)\le\varepsilon$. Thus $(V,p)$ is a Banach space.
 
-By the canonical first-stage formula {eq}`eq-afs-solecki`, in the
-additive form of Section 4 and Proposition 10.1 of {cite}`LupiniJEMS2026`,
+By the canonical first-stage formula {eq}`eq-afs-solecki`,
 
 $$
  s_1^N(E)=\bigcap_{m\ge1}\bigl(N+2^{-m}C\bigr),
@@ -573,7 +543,7 @@ exactly its $p$-neighbourhoods of $0$, which identifies the canonical
 topology.
 :::
 
-:::{prf:corollary} Sandwich criterion, Corollary 3.2 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary} Sandwich criterion
 :label: cor-afs-suc-cor-sandwich
 
 Let $E$ and $N$ be as in {prf:ref}`lem-afs-suc-lem-completion` and let
@@ -636,8 +606,7 @@ $$ (eq-afs-terminalconstant)
 
 The ball is closed in stage $\alpha$, while its gauge $p_{\alpha+1}$
 induces the topology of stage $\alpha+1$. In particular, $p_1$ is
-the gauge of the intrinsic ball closed in $H_0=P$. These facts are also
-Lemma 4.1 of {cite}`LupiniScattered2026`.
+the gauge of the intrinsic ball closed in $H_0=P$.
 
 (sec-afs-an-exact-test-for-a-limit-half-step)=
 ### An exact test for a limit half-step
@@ -646,7 +615,7 @@ Let $N$ be a Banachable linear subspace of a separable
 Fréchet space $Y$, continuously included, and let
 $B_N$ denote its closed intrinsic unit ball.
 
-:::{prf:lemma} The closed-ball test, Lemma 3.3 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} The closed-ball test
 :label: lem-afs-fsigmatest
 
 The subspace $N$ is $F_\sigma$ in $Y$ if and only if
@@ -665,7 +634,7 @@ $n_0+a\overline{B_N}^{\,Y}\subseteq F_j\subseteq N$.
 Translate and scale to obtain the required containment.
 :::
 
-:::{prf:proposition} Limit-stage characterization, Proposition 3.4 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} Limit-stage characterization
 :label: prop-afs-limittest
 
 Let $N\subseteq P$ be a dense Banachable subspace of a separable
@@ -709,7 +678,7 @@ is how the two limit values are transported in
 (sec-afs-the-additional-successor-test)=
 ### The additional successor test
 
-:::{prf:proposition} Separating the two successor half-values, Proposition 3.6 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} Separating the two successor half-values
 :label: prop-afs-successortest
 
 Let $P/N$ have Solecki rank $\sigma+1$, with $\sigma$ a
@@ -733,23 +702,19 @@ then $\ell_{\mathrm{Ph}}(P/N)=\sigma+\tfrac12+\varepsilon$.
 The $F_\sigma$ hypothesis gives the half-threshold, while the
 rank hypothesis excludes all values at most $\sigma$. The
 ambient additive alternative is exactly the lower fractional
-threshold in the definition. Amended Theorem 6.1(2d) of {cite}`LupiniCorrigendum2026` gives the two alternatives. The last assertion
-is amended case (2b) and the phantom definition;
+threshold in the definition. {prf:ref}`thm-cc-complexity`(2d) gives the two alternatives. The last assertion
+is case (2b) of the same theorem and the phantom definition;
 {prf:ref}`lem-afs-threshold-nesting` excludes a lower ambient value.
 :::
 
-For derivation lengths this proposition is applied to the
-Banach residual $P_A/N_A$, and then the defining shift
-{eq}`eq-afs-ddef` is applied. For automorphism lengths it can be
-applied in the point-norm cover; alternatively the special
-shift lemma of Lemma 9.6 of {cite}`LupiniDerivationLength2026` applies to the first uniform
-residual. At a nonzero limit base the additional lower symbol
-does not exist, so {prf:ref}`prop-afs-limittest` needs no
-ambient additive split. Thus successor bases require an additional
-ambient test, while the
-two limit tests suffice at limit bases.
+For derivation lengths this proposition is applied to the Banach residual $P_A/N_A$, and then
+the defining shift {eq}`eq-afs-ddef` is applied. For automorphism lengths it can be applied in
+the point-norm cover; alternatively {prf:ref}`lem-dal-automorphism-shift` applies to the first
+uniform residual. At a nonzero limit base the additional lower symbol does not exist, so
+{prf:ref}`prop-afs-limittest` needs no ambient additive split. Thus successor bases require an
+additional ambient test, while the two limit tests suffice at limit bases.
 
-:::{prf:theorem} LogicArtificialis, Corollary 1.1 of {cite}`LupiniAFSpectra2026`
+:::{prf:theorem}
 :label: thm-la-afs-rigidity
 
 Let $A$ be a separable unital AF algebra with $\ell_{\operatorname{aut}}(A)>0$.
@@ -758,7 +723,7 @@ C*-diagonal of $A$, in particular a standard AF diagonal, then
 $\ell(A,D)=\Delta_5(\ell_{\operatorname{aut}}(A))$; for an arbitrary Cartan
 subalgebra $D$ of $A$ the same holds when $\ell_{\operatorname{aut}}(A)>1$.
 For every separable unital Cartan pair, $\tau\geq1$ implies
-$\rho=\tau=d=p=q$ (Corollary 1.1 of {cite}`LupiniAFSpectra2026`).
+$\rho=\tau=d=p=q$.
 :::
 
 :::{prf:proof}
@@ -774,7 +739,7 @@ The assertion for $\tau\geq1$ is part (iii).
 and automorphism lengths ({prf:ref}`thm-la-der-equality`), which needs no AF
 hypothesis. For a C*-diagonal of a nuclear algebra, the Weyl groupoid is principal
 and its twist exact, and the relative comparison of
-{cite}`LupiniNormalizer2026` gives $\rho=d$. If $d=1$, the list of low quintuples
+{prf:ref}`thm-dlc-inner-exact-diagonal-derivation-zero` gives $\rho=d$. If $d=1$, the list of low quintuples
 in {prf:ref}`thm-la-dlc-comparison`(4) leaves only $\Delta_5(1)$; if $d>1$, all
 five coordinates exceed $1$ and agree, by {prf:ref}`thm-la-dlc-comparison`, for
 every Cartan subalgebra. The last assertion is
@@ -785,10 +750,10 @@ every Cartan subalgebra. The last assertion is
 
 The positive rigidity theorem leaves a small number of low tuples to
 consider. Among them, $\mathbf T=(0,0,1,0,1)$ occurs for a compact
-groupoid with non-zero-dimensional unit space (Theorem 4.2, Table 2 of {cite}`LupiniCartanLength2026`). We show
+groupoid with non-zero-dimensional unit space. We show
 that it is excluded for every Cartan subalgebra of an AF algebra.
 
-:::{prf:lemma} Closed real coboundaries force compactness, Lemma 4.1 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Closed real coboundaries force compactness
 :label: lem-afs-compact
 
 Let $G$ be an effective second-countable locally compact Hausdorff
@@ -855,11 +820,10 @@ $c(\gamma\eta)=c(\gamma)+c(\eta)$. Hence
 $f(x)=f(y)+c(\eta)$, so, for the convention
 $\partial f(\eta)=f(r\eta)-f(s\eta)$ used here, $c=-\partial f$.
 Thus all real cocycles are coboundaries. For zero-dimensional unit spaces the
-same argument, with clopen sets in place of the functions $f_j$, is
-Proposition 6.1 of {cite}`LupiniScattered2026`.
+same argument works with clopen sets in place of the functions $f_j$.
 :::
 
-:::{prf:lemma} Compact groupoids with AF twisted algebras, Lemma 4.2 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Compact groupoids with AF twisted algebras
 :label: lem-afs-afunits
 
 Suppose $G$ is compact étale Hausdorff and
@@ -893,7 +857,7 @@ density of self-adjoint finite-spectrum elements, so the same
 conclusion holds when the twisted algebra has real rank zero.
 :::
 
-:::{prf:lemma} Free clopen matrix corners, Lemma 4.3 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Free clopen matrix corners
 :label: lem-afs-freematrix
 
 Let $G$ be a compact second-countable Hausdorff étale groupoid with
@@ -923,7 +887,7 @@ algebra with $C(B,M_m)$. Under this identification the functions on
 $O$ are precisely the diagonal matrices.
 :::
 
-:::{prf:lemma} Isotropy produces nonclosed inner normalisers, Lemma 4.4 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Isotropy produces nonclosed inner normalisers
 :label: lem-afs-normalizers
 
 Let $G$ be compact, effective, second-countable, Hausdorff, and
@@ -1002,12 +966,11 @@ compact open bisections. If $N_0$ were closed in $P$, this
 quotient would be a countable Polish group, hence discrete.
 But the nonidentity classes of $\operatorname{Ad}(u_n)$ converge to its
 identity. This contradiction proves $N_0$ is not closed,
-or equivalently $p>0$. For scattered unit spaces the argument is
-Proposition 6.2 of {cite}`LupiniScattered2026`, where the free units $y_n$ can be
+or equivalently $p>0$. For scattered unit spaces the free units $y_n$ can be
 chosen isolated, with pairwise distinct finite orbits.
 :::
 
-:::{prf:proposition} The additional low tuple is excluded in AF algebras, Proposition 4.5 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} The additional low tuple is excluded in AF algebras
 :label: prop-afs-lowexclude
 
 No Cartan pair with separable unital AF ambient algebra has
@@ -1020,28 +983,24 @@ is closed.
 {prf:ref}`lem-afs-compact` makes its Weyl groupoid compact, and
 {prf:ref}`lem-afs-afunits` makes the unit space zero-dimensional.
 Compactness makes the groupoid proper with Hausdorff orbit space.
-If it is principal, its isotropy is trivial, so it is measurewise
-amenable by Theorem 4 of {cite}`SimsWilliams2013`.
-The twist defines a Fell line bundle, and
-Theorem 1 of {cite}`SimsWilliams2013` identifies its full and
-reduced twisted algebras. Its full twisted algebra, hence also the
-reduced one, has continuous trace
-(Theorem 4.2 of {cite}`MuhlyWilliams1992`). Every bounded derivation of a
-separable unital continuous-trace algebra is inner
-(Theorem 3.9, (C) implies (B) of {cite}`AkemannPedersen1979`), so $d=0$,
+If it is principal, its isotropy is trivial. Three facts are then used without
+proof: the groupoid is measurewise
+amenable; therefore the full and
+reduced algebras of the Fell line bundle defined by the twist agree; and the full twisted algebra, hence also the
+reduced one, has continuous trace. Every bounded derivation of a
+separable unital continuous-trace algebra is inner ({prf:ref}`thm-continuous-trace-derivations`), so $d=0$,
 a contradiction.
 Otherwise {prf:ref}`lem-afs-normalizers` gives $p>0$, again a
 contradiction.
 :::
 
-:::{prf:proposition} LogicArtificialis, Proposition 4.5 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition}
 :label: prop-la-afs-low-exclusion
 
 No Cartan pair whose ambient algebra is a separable unital AF algebra has dynamical
 length $\mathbf T=(0,0,1,0,1)$, although $\mathbf T$ is the dynamical length of the
 reflection crossed product $(C([-1,1])\rtimes\mathbb{Z}/2\mathbb{Z},C([-1,1]))$
-({prf:ref}`thm-la-dlc-small-values`)
-(Proposition 4.5 of {cite}`LupiniAFSpectra2026`).
+({prf:ref}`thm-la-dlc-small-values`).
 :::
 
 :::{prf:proof}
@@ -1055,9 +1014,8 @@ groupoid with compact unit space this forces the groupoid to be compact, and a
 compact étale groupoid whose twisted algebra is AF has a zero-dimensional unit
 space. A compact
 principal groupoid has a Hausdorff orbit space and trivial isotropy, so it is
-measurewise amenable (Theorem 4 of {cite}`SimsWilliams2013`); the reduced algebra of its
-twist then has continuous trace (Theorem 1 of {cite}`SimsWilliams2013`),
-Theorem 4.2 of {cite}`MuhlyWilliams1992`, so every derivation is inner and $d=0$. If
+measurewise amenable; the reduced algebra of its
+twist then has continuous trace, so every derivation is inner and $d=0$. If
 the groupoid is not principal, a nonclosed set of inner normalisers coming from the
 isotropy over the zero-dimensional unit space gives $p>0$. Either conclusion is
 incompatible with $\mathbf T$.
@@ -1065,21 +1023,21 @@ incompatible with $\mathbf T$.
 (sec-afs-explicit-realisations-at-the-first-level)=
 ### Explicit realisations at the first level
 
-:::{prf:example} The tuples $\Delta_5(0)$ and $\mathbf H$, Example 4.6 of {cite}`LupiniAFSpectra2026`
+:::{prf:example} The tuples $\Delta_5(0)$ and $\mathbf H$
 :label: ex-afs-car
 
 A finite-dimensional matrix algebra with its diagonal realises
 $\Delta_5(0)$. The CAR algebra with a standard diagonal realises $\mathbf H$.
 For a simple unital AF algebra every bounded derivation is
-inner by Theorem 8.1, (3) implies (1) of {cite}`LupiniDerivationLength2026`;
+inner by {prf:ref}`thm-simple-derivations`;
 for the infinite-dimensional CAR algebra its inner automorphism
 group is a nonclosed $F_\sigma$ subgroup, giving $q=\tfrac12$.
 The exact tuple follows from the principal comparison and the
-low list. The endpoint computations are also recorded in Theorem 4.2 and Table 2 of {cite}`LupiniCartanLength2026`. In particular, the assertion $d=q$ must
+low list (see also {prf:ref}`thm-la-dlc-small-values`). In particular, the assertion $d=q$ must
 exclude $d=0$.
 :::
 
-:::{prf:example} The diagonal tuple at $1$, Example 4.7 of {cite}`LupiniAFSpectra2026`
+:::{prf:example} The diagonal tuple at $1$
 :label: ex-afs-one
 
 Let $A_1=(\bigoplus_{n\ge1}^{c_0}M_2)^{\sim}$, with its
@@ -1092,7 +1050,7 @@ norm-closed and proper, so $d(A_1)=1$.
 {prf:ref}`thm-la-afs-rigidity` gives $\ell(A_1,D_1)=\Delta_5(1)$.
 :::
 
-:::{prf:lemma} Finite direct sums, Lemma 4.9 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Finite direct sums
 :label: lem-afs-directsum
 
 For finitely many phantom-scale values $v_1,\ldots,v_m$, put
@@ -1118,9 +1076,8 @@ fraction is the largest input.
 :::{prf:proof}
 For a finite product of groups with Polish covers, the length rule
 {eq}`eq-afs-finite-product-operation` is
-Lemma 6.11 of {cite}`LupiniCartanLength2026`. Its proof uses the product formula for
-canonical stages and the corrected ambient pointclasses; in particular,
-it includes the exceptional mixture of an ordinal and a lower
+{prf:ref}`lem-dlc-five-finite-product-operation`. It rests on the product formula for
+canonical stages and on the ambient pointclasses, and includes the exceptional mixture of an ordinal and a lower
 successor fraction. We apply that rule to the covers defining the
 dynamical coordinates, with the following normalisation for derivations.
 
@@ -1145,17 +1102,14 @@ union are likewise finite products. Applying the product rule
 to these covers proves the remaining coordinate formulas.
 :::
 
-:::{prf:example} The countable reflection model, Example 4.8 of {cite}`LupiniAFSpectra2026`
+:::{prf:example} The countable reflection model
 :label: ex-afs-reflection
 
-This is the scattered Cartan-pair realisation from
-Example 7.2 of {cite}`LupiniScattered2026`, recalled here because it also supplies
-one of the AF low-spectrum points.
-Let $X=\{a_n,b_n:n\ge1\}\cup\{\infty\}$ be the one-point
-compactification of the displayed discrete set. The involution
-exchanges $a_n,b_n$ and fixes $\infty$. Its transformation
-groupoid is compact and effective, and its reduced crossed
-product has the concrete form
+The ambient algebra of the following example is scattered, and the example supplies one of the
+AF low-spectrum points. Let $X=\{a_n,b_n:n\ge1\}\cup\{\infty\}$ be the one-point
+compactification of the displayed discrete set. The involution exchanges $a_n,b_n$ and fixes
+$\infty$. Its transformation groupoid is compact and effective, and its reduced crossed product
+has the concrete form
 
 $$
  A_0=\{(F_n)\in\prod_nM_2:
@@ -1198,11 +1152,9 @@ $1$ to a common high-value tuple leaves the latter value unchanged.
 
 The diagonal boundary algebras are split essential extensions of a commutative
 algebra by $c_0(\mathbb N,M_2)$. Their Cartan subalgebras, derivations and
-automorphisms are computed from the boundary data. The results of this
-subsubsection and of [](#sec-afs-ordinal-fell) are from a preprint of
-LogicArtificialis posted on Zenodo {cite}`LupiniFell2026`.
+automorphisms are computed from the boundary data.
 
-:::{prf:definition} Diagonal boundary extensions, Section 6.1 of {cite}`LupiniFell2026`
+:::{prf:definition} Diagonal boundary extensions
 :label: def-afs-diagonal-boundary-extension
 
 All function spaces here carry the uniform norm. Let $Y$ and $S$
@@ -1269,13 +1221,14 @@ $$
 C(Y)\longrightarrow 0
 $$
 
-with splitting $\pi$. Since $C\left( Y\right)$ is $1$-homogeneous
-(commutative) and $J$ is $2$-homogeneous, it follows that $A$ is $2$-subhomogeneous. Furthermore, by Proposition 2.4 of {cite}`Jensen1977`,
-since $J$ is scattered, $A\left(
-Y,S,r_{0},r_{1}\right)$ is scattered if and only if $C\left( Y\right)$ is,
-which happens precisely when $Y$ is a countable compact Polish space.
+with splitting $\pi$. Since $C\left( Y\right)$ is $1$-homogeneous (commutative) and $J$ is
+$2$-homogeneous, it follows that $A$ is $2$-subhomogeneous. Furthermore, by
+{prf:ref}`thm-scattered-cstar`(2), since $J$ is scattered, $A\left(
+Y,S,r_{0},r_{1}\right)$ is
+scattered if and only if $C\left( Y\right)$ is, which happens precisely when $Y$ is a countable
+compact Polish space.
 
-:::{prf:proposition} Canonical Cartan model, Proposition 6.1 of {cite}`LupiniFell2026`
+:::{prf:proposition} Canonical Cartan model
 :label: prop-afs-boundary-cartan-model
 
 For boundary data $(Y,S,r_0,r_1,(s_m))$, the algebra $D(Y,S,r_{0},r_{1})$ is a
@@ -1330,13 +1283,13 @@ in $D$. The finitely supported coordinate matrix units normalise $D$;
 together with $D$ they generate $A$. Finally, $D$ contains the unit of
 $A$. These facts verify all the Cartan conditions.
 The preceding untwisted realisation identifies its Weyl groupoid with $R$
-and its Weyl twist with the trivial twist; compare {cite}`Renault2008`.
+and its Weyl twist with the trivial twist.
 :::
 
 (sec-afs-boundary-ranges)=
 ### Boundary ranges
 
-:::{prf:definition} Boundary ranges, Section 6.2 of {cite}`LupiniFell2026`
+:::{prf:definition} Boundary ranges
 :label: def-afs-boundary-ranges
 
 For boundary data $(Y,S,r_0,r_1,(s_m))$, define the additive and
@@ -1433,7 +1386,7 @@ $$
 ^{\infty }(\mathbb{N},\left( M_{2}\right) _{\mathrm{sa}}^{0})\text{.}
 $$
 
-:::{prf:proposition} Derivations of boundary extensions, Proposition 6.2 of {cite}`LupiniFell2026`
+:::{prf:proposition} Derivations of boundary extensions
 :label: prop-afs-boundary-derivations
 
 Let $Y$ and $S$ be compact Polish
@@ -1471,11 +1424,11 @@ $$
 \ell ^{\infty }(\mathbb{N},V)\text{;}
 $$
 
-see Lemmas 4.1.9 and 4.1.10 of {cite}`AraMathieu2003`. By the
-traceless-reduction formula above, this embedding maps $\mathrm{inn}\left(
+this is used here without proof. By the traceless-reduction formula above, this embedding maps
+$\mathrm{inn}\left(
 A\right)$ onto $\mathcal{N}_{\mathbb{R}}$; the factor $1/2$ does not change
-the range because $\mathcal{H}_{\mathbb{R}}$ is a real vector space. Using
-tail density of $\left( s_{m}\right)$, we have
+the range because $\mathcal{H}_{\mathbb{R}}$ is a real vector space. Using tail density of
+$\left( s_{m}\right)$, we have
 
 $$
 \operatorname{dist}(R(g),c_{0}(\mathbb{N},V))=\Vert g\Vert _{\infty }\qquad (g\in
@@ -1560,7 +1513,7 @@ $$ (eq-afs-general-inner-automorphism-model)
 which we equip with the Polish group topology transported from $\mathrm{Inn}(A)$
 by restriction.
 
-:::{prf:proposition} Automorphisms of boundary extensions, Proposition 6.3 of {cite}`LupiniFell2026`
+:::{prf:proposition} Automorphisms of boundary extensions
 :label: prop-afs-boundary-automorphisms
 
 Let $Y$ and $S$ be compact Polish
@@ -1758,12 +1711,10 @@ airomorphisms. This proves the second claimed iso-airomorphism.
 (sec-afs-length-one-example)=
 ### A Fell algebra of length one
 
-The algebra of sequences of $2\times2$ matrices that converge to a diagonal matrix
-(Example IV.1.1.9 of {cite}`Blackadar2006`) has as primitive spectrum the two-point $T_{1}$
-compactification of the discrete space $\mathbb{N}$
-(Section 2 and Section 3.2 of {cite}`LazarTaylor1980`).
+The algebra of sequences of $2\times2$ matrices that converge to a diagonal matrix has as primitive spectrum the two-point $T_{1}$
+compactification of the discrete space $\mathbb{N}$.
 
-:::{prf:proposition} A Fell algebra of length one, Proposition 6.4 of {cite}`LupiniFell2026`
+:::{prf:proposition} A Fell algebra of length one
 :label: prop-afs-length-one-fell
 
 Let $A_{0}\subseteq \ell ^{\infty }( \mathbb{N},M_{2})$ be the algebra of
@@ -1836,19 +1787,18 @@ need not have the compatibility demanded at limit points. This gap between
 small increments and continuous summability is what produces higher
 complexity.
 
-:::{prf:definition} Summation spaces, Section 7.2 of {cite}`LupiniFell2026`
+:::{prf:definition} Summation spaces
 :label: def-afs-summation-spaces
 
-Throughout the summation and peeling arguments, $K$ is a compact ordered
-subset of $\omega_1$ increasingly order-isomorphic to $[0,\omega^\theta]$
-for a nonzero countable ordinal $\theta$. All assertions are transported
-along this increasing order isomorphism. This ordered hypothesis is
-stronger than merely specifying the homeomorphism type of $K$; it ensures
-that the gaps used below have the required ordinal order types.
-We also use the elementary interval $[0,1]$ separately.
-For Cantor–Bendixson derivatives see Section 6.C of {cite}`Kechris1995`.
-For a
-subset $J$ of $K$ with a largest element $J_{\max }$, define $J^{-}=J\setminus \left\{ J_{\max }\right\}$. In particular, $K^{-}=K\setminus \left\{ K_{\max }\right\}$. Define then
+Throughout the summation and peeling arguments, $K$ is a compact ordered subset of $\omega_1$
+increasingly order-isomorphic to $[0,\omega^\theta]$ for a nonzero countable ordinal $\theta$.
+All assertions are transported along this increasing order isomorphism. This ordered hypothesis
+is stronger than merely specifying the homeomorphism type of $K$; it ensures that the gaps used
+below have the required ordinal order types. We also use the elementary interval $[0,1]$
+separately. The Cantor–Bendixson derivatives of $K$ are obtained by removing the isolated points
+repeatedly, with intersections at the limit steps. For a subset $J$ of $K$ with a largest
+element $J_{\max }$, define $J^{-}=J\setminus \left\{ J_{\max }\right\}$. In particular,
+$K^{-}=K\setminus \left\{ K_{\max }\right\}$. Define then
 
 $$
 c_{0}^{K}=\Delta _{0}^{K}:=c_{0}\left( K^{-},\mathbb{R}\right)
@@ -1926,7 +1876,7 @@ The following correction is made in the ambient increment norm. It is
 not a density assertion in the intrinsic primitive norm, in which the
 endpoint functional is continuous.
 
-:::{prf:lemma} Lemma 7.1 of {cite}`LupiniFell2026`
+:::{prf:lemma}
 :label: lem-afs-zero-correction
 
 Let $K$ be as in {prf:ref}`def-afs-summation-spaces`.
@@ -1962,7 +1912,7 @@ $\epsilon/2$. Before that tail the increments agree, proving the estimate.
 ### First phantom subspace recognition
 
 If $N$ is a separable Banach space continuously and densely included
-as a linear subspace of a separable Fr'{e}chet space $X$, we
+as a linear subspace of a separable Fréchet space $X$, we
 write
 
 $$
@@ -1986,9 +1936,9 @@ Polish topology*, namely the coarsest topology making the inclusion maps
 into all the earlier stages continuous.
 
 We will repeatedly use the following quantitative form of the first-stage
-recognition criterion. It is an immediate consequence of {prf:ref}`lem-cc-characterize-solecki`; compare Lemma 4.2 of {cite}`LupiniJEMS2026` and Lemma 2.3 of {cite}`Solecki1999`.
+recognition criterion. It is an immediate consequence of {prf:ref}`lem-cc-characterize-solecki`.
 
-:::{prf:lemma} Lemma 7.2 of {cite}`LupiniFell2026`
+:::{prf:lemma}
 :label: lem-afs-quantitative-solecki-recognition
 
 Let $X$ be a separable Fréchet space and let $N\subseteq H\subseteq X$ be Banach linear subspaces.
@@ -2015,7 +1965,7 @@ We also record the elementary ball-closure calculation for a $c_0$-sum.
 No identification of the corresponding quotient with a product quotient
 is implicit in this calculation.
 
-:::{prf:lemma} Lemma 7.3 of {cite}`LupiniFell2026`
+:::{prf:lemma}
 :label: lem-afs-c0-ball-closure
 
 For $i\in\omega$, let $N_i\subseteq X_i$ be Banach linear subspaces,
@@ -2041,7 +1991,7 @@ $\mathrm{Ball}(N)$ and approximates the original element in $X$.
 The next lemma separates the formal ordinal bookkeeping from the analytic
 peeling calculations.
 
-:::{prf:lemma} Delayed towers, Lemma 7.4 of {cite}`LupiniFell2026`
+:::{prf:lemma} Delayed towers
 :label: lem-afs-delayed-tower-bookkeeping
 
 Fix a countable ordinal $\alpha$, and
@@ -2090,7 +2040,7 @@ description of $s_{\gamma }^{N}$.
 (sec-afs-first-derivative)=
 ### First derivative
 
-:::{prf:definition} Rank-one gaps, Section 7.4 of {cite}`LupiniFell2026`
+:::{prf:definition} Rank-one gaps
 :label: def-afs-rank-one-gaps
 
 Let $K$ be as in {prf:ref}`def-afs-summation-spaces`, with exponent $\theta>0$. Recall the definition of $a+_{0}^{K}1$ as the least
@@ -2159,7 +2109,7 @@ $$
 $$ (eq-afs-gap-collapse-map)
 :::
 
-:::{prf:lemma} Lemma 7.5 of {cite}`LupiniFell2026`
+:::{prf:lemma}
 :label: lem-afs-one-level-peeling
 
 Let $K$ be as in {prf:ref}`def-afs-summation-spaces`, with the notation of
@@ -2271,7 +2221,7 @@ $\Delta_0^K$. The recognition lemma now gives
 (sec-afs-higher-derivatives)=
 ### Higher derivatives
 
-:::{prf:definition} Outer blocks, Section 7.5 of {cite}`LupiniFell2026`
+:::{prf:definition} Outer blocks
 :label: def-afs-outer-blocks
 
 Fix a countable ordinal $\beta$ and specialize the
@@ -2329,7 +2279,7 @@ S_{0}(d)=0,\qquad S_{n}(d)=\sum_{j<n}t_{j}(d).
 $$
 :::
 
-:::{prf:lemma} Lemma 7.6 of {cite}`LupiniFell2026`
+:::{prf:lemma}
 :label: lem-afs-primitive-gluing-criterion
 
 Let $\beta$ be a countable ordinal, with the notation of
@@ -2417,7 +2367,7 @@ imposes progressively stronger compatibility on the partial sums. At the top
 level there is one gap, so the condition is exactly the existence of a
 global continuous primitive.
 
-:::{prf:definition} Partial-primitive spaces, Section 7.5 of {cite}`LupiniFell2026`
+:::{prf:definition} Partial-primitive spaces
 :label: def-afs-partial-primitive-spaces
 
 Let $\beta$ be a countable ordinal and $K=K^{1+\beta}$. For $0<\delta \leq 1+\beta$, put
@@ -2458,7 +2408,7 @@ $\Delta _{1+\beta }^{K}=\Delta _{\infty }^{K}$, since $K^{\left(
 1+\beta \right) }=\{\omega ^{1+\beta }\}$, $K_{1+\beta }=\{0,\omega
 ^{1+\beta }\}$, and $\mathcal{G}_{1+\beta }^{K}=\left\{ K\right\}$.
 
-:::{prf:definition} Collapse maps, Section 7.5 of {cite}`LupiniFell2026`
+:::{prf:definition} Collapse maps
 :label: def-afs-collapse-maps
 
 With the notation of {prf:ref}`def-afs-partial-primitive-spaces`, fix
@@ -2506,7 +2456,7 @@ approximates any element of $\Delta_\delta^K$ in its intrinsic norm.
 We need a stronger form of zero-endpoint correction for the projective
 topology at a limit stage.
 
-:::{prf:lemma} Lemma 7.7 of {cite}`LupiniFell2026`
+:::{prf:lemma}
 :label: lem-afs-lower-norm-zero-correction
 
 Let $J$ be increasingly order-isomorphic to $[0,\omega^\theta]$, where
@@ -2557,7 +2507,7 @@ norm estimate. Notice that no small error in the top primitive norm is
 claimed.
 :::
 
-:::{prf:definition} Activation of the levels, Section 7.5 of {cite}`LupiniFell2026`
+:::{prf:definition} Activation of the levels
 :label: def-afs-activation
 
 With the notation of {prf:ref}`def-afs-partial-primitive-spaces`, the delay at a
@@ -2590,7 +2540,7 @@ P_{\lambda }^{K}=\bigcap_{\gamma <\lambda }P_{\gamma }^{K}=\bigcap_{\delta
 $$ (eq-afs-partial-primitive-limit)
 :::
 
-:::{prf:lemma} Lemma 7.8 of {cite}`LupiniFell2026`
+:::{prf:lemma}
 :label: lem-afs-derived-skeleton-one-level
 
 Let $\beta$ be a countable ordinal and $K=K^{1+\beta}$, with the notation of
@@ -2620,7 +2570,7 @@ successor peeling and the extra recognition step at a nonzero limit. The
 successor calculation is formal after collapsing the current skeleton: it is
 the one-level lemma on the collapsed ordinal.
 
-:::{prf:lemma} Lemma 7.9 of {cite}`LupiniFell2026`
+:::{prf:lemma}
 :label: lem-afs-successor-peeling
 
 Let $\beta$ be a countable ordinal and $K=K^{1+\beta}$, with the notation of
@@ -2659,7 +2609,7 @@ uniqueness of a Polish group topology continuously included in the
 ambient group.
 :::
 
-:::{prf:lemma} Lemma 7.10 of {cite}`LupiniFell2026`
+:::{prf:lemma}
 :label: lem-afs-limit-peeling
 
 Let $\beta$ be a countable ordinal and $K=K^{1+\beta}$, with the notation of
@@ -2809,7 +2759,7 @@ s_{1}^{\Delta _{\infty }^{K}}\left( \Delta _{<\lambda }^{K}\right)
 $$ (eq-afs-global-limit-gap-peeling)
 :::
 
-:::{prf:lemma} Lemma 7.11 of {cite}`LupiniFell2026`
+:::{prf:lemma}
 :label: lem-afs-terminal-complexity
 
 Let $\beta$ be a countable ordinal and $K=K^{1+\beta}$, with the notation of
@@ -2867,11 +2817,13 @@ $$
 j)(\forall k\geq j)\ x(i,k)=1\}.
 $$
 
-This is a $\boldsymbol{\Pi }_{3}^{0}$-complete set; see the proof of Theorem 8.5.2 of {cite}`Gao2009`. For $k\in \omega$ and $i\leq k$,
-associate to $x(i,k)$ a finite block $b_{i,k}(x)$ as follows. If $x(i,k)=1$,
-the block consists of $2^{k-i+1}$ zeros. If $x(i,k)=0$, it consists of $2^{k-i}$ copies of $2^{-k}$ followed by $2^{k-i}$ copies of $-2^{-k}$. Let $T(x)$ be the sequence obtained by concatenating the blocks $b_{i,k}(x)$
-first by $k$ and then by $i$. Every term occurring at stage $k$ has absolute
-value at most $2^{-k}$, so $T(x)\in c_{0}(\omega )$, and the map
+This is a $\boldsymbol{\Pi }_{3}^{0}$-complete set, a fact used here without proof. For
+$k\in \omega$ and $i\leq k$, associate to $x(i,k)$ a finite block $b_{i,k}(x)$ as follows. If
+$x(i,k)=1$, the block consists of $2^{k-i+1}$ zeros. If $x(i,k)=0$, it consists of $2^{k-i}$
+copies of $2^{-k}$ followed by $2^{k-i}$ copies of $-2^{-k}$. Let $T(x)$ be the sequence
+obtained by concatenating the blocks $b_{i,k}(x)$ first by $k$ and then by $i$. Every term
+occurring at stage $k$ has absolute value at most $2^{-k}$, so $T(x)\in c_{0}(\omega )$, and the
+map
 
 $$
 T:2^{\omega \times \omega }\longrightarrow c_{0}(\omega )
@@ -2898,7 +2850,7 @@ principally ordinal bookkeeping: finite ranks require one step per skeleton
 level, whereas an infinite rank carries the single delay introduced at its
 first limit stage.
 
-:::{prf:theorem} Transfinite summation, Theorem 7.12 of {cite}`LupiniFell2026`
+:::{prf:theorem} Transfinite summation
 :label: thm-afs-transfinite-summation
 
 Let $\beta$ be a countable ordinal, with the notation of
@@ -2953,7 +2905,7 @@ coordinate projections if and only if this difference data has a continuous
 primitive. Consequently the boundary-range quotient is isomorphic to the
 summation quotient already computed.
 
-:::{prf:definition} The ordinal incidence boundary, Section 7.6 of {cite}`LupiniFell2026`
+:::{prf:definition} The ordinal incidence boundary
 :label: def-afs-ordinal-incidence
 
 Let $\beta$ be a countable ordinal. Inside $K^{1+\beta }\times
@@ -3031,7 +2983,7 @@ $$
 This shows that $\delta ^{1+\beta }:C_{S}^{1+\beta }\rightarrow
 c_{0}^{1+\beta }$ is a split epimorphism.
 
-:::{prf:proposition} Proposition 7.13 of {cite}`LupiniFell2026`
+:::{prf:proposition}
 :label: prop-afs-ordinal-incidence-range
 
 Let $\beta$ be a countable ordinal, with the notation of
@@ -3125,7 +3077,7 @@ $$
 The conclusion follows from {prf:ref}`thm-afs-transfinite-summation`.
 :::
 
-:::{prf:lemma} Lemma 7.14 of {cite}`LupiniFell2026`
+:::{prf:lemma}
 :label: lem-afs-ordinal-incidence-circle
 
 Let $\beta$ be a countable ordinal, with the notation of
@@ -3218,7 +3170,7 @@ ensures that the primitive spectrum is exactly the intended boundary space,
 while the general results of [](#sec-afs-diagonal-boundary) provide the
 structural properties of the algebra.
 
-:::{prf:definition} The ordinal incidence algebras, Section 7.7 of {cite}`LupiniFell2026`
+:::{prf:definition} The ordinal incidence algebras
 :label: def-afs-ordinal-fell-algebras
 
 Let $\beta$ be a countable ordinal and retain the notation $K^{1+\beta
@@ -3260,7 +3212,7 @@ F(p_{0}(s_{m})) & 0 \\
 $$
 :::
 
-:::{prf:proposition} The ordinal incidence algebras, Proposition 7.15 of {cite}`LupiniFell2026`
+:::{prf:proposition} The ordinal incidence algebras
 :label: prop-afs-ordinal-fell-algebras
 
 Let $\beta$ be a countable ordinal.
@@ -3292,8 +3244,8 @@ Moreover, $Y^{1+\beta }$ is countable and compact. Since $c_{0}(\mathbb{N},M_{2}
 
 The ideal $c_{0}\left( \mathbb{N},M_{2}\right)$ corresponds to an open
 discrete subspace of $\mathrm{Prim}\left( A_{1+\beta }\right)$. Thus, it
-suffices to prove that every point in the complement is a Fell point. Define
-$\chi _{0}\in C\left( Y^{1+\beta }\right)$ to be the characteristic
+suffices to prove that Fell's condition holds at every point in the complement. Let
+$\chi _{0}\in C\left( Y^{1+\beta }\right)$ be the characteristic
 function of $(K^{1+\beta })^{(0)}$, and $e_{0}:=\pi ^{1+\beta }\left( \chi
 _{0}\right) \in A_{1+\beta }$. Then $e_{0}\in A_{1+\beta }$ is a projection
 whose image has rank one in every coordinate representation and value
@@ -3314,7 +3266,7 @@ length. The unital comparison theorem then determines the automorphism
 length. The circle-valued boundary calculation gives the corresponding
 complexity description independently.
 
-:::{prf:theorem} Lengths of the ordinal incidence algebras, Theorem 7.16 of {cite}`LupiniFell2026`
+:::{prf:theorem} Lengths of the ordinal incidence algebras
 :label: thm-afs-ordinal-fell-lengths
 
 For every countable ordinal $\beta$, the algebra $A_{1+\beta }$ of {prf:ref}`def-afs-ordinal-fell-algebras` satisfies
@@ -3364,7 +3316,7 @@ two-point-orbit groupoids, with the continuous cocycle cohomology and the length
 of {prf:ref}`def-la-cohomological-length`,
 {prf:ref}`def-la-bounded-cohomological-length` and {prf:ref}`def-la-dlc-relative-lengths`.
 
-:::{prf:lemma} Cocycles as sequences, Section 8.1 of {cite}`LupiniFell2026`
+:::{prf:lemma} Cocycles as sequences
 :label: lem-afs-boundary-cocycle-sequences
 
 Let $(Y,S,r_0,r_1,(s_m))$ be boundary data, and let $R$ be the Weyl groupoid of the
@@ -3375,12 +3327,12 @@ from $(m,1)$ to $(m,0)$, and identify a cocycle with its values on these arrows.
 
 $$
 Z^1(R;F)=F^{\mathbb N},\qquad
-Z^1_{\mathrm b}(R;\mathbb R)=\ell^\infty(\mathbb N,\mathbb R).
+Z^1_{\mathrm b}(R;\mathbb R)=\ell^\infty(\mathbb N,\mathbb R)
 $$ (eq-afs-cartan-cocycle-sequences)
 
 for $F\in\{\mathbb R,\mathbb T\}$, with the product topology on the first space.
 Let $E_F:C(S,F)\to F^{\mathbb N}$ be evaluation along $(s_m)$, and put
-$c_0(\mathbb N,\mathbb T)=\{z:z_m\to1\}$.
+$c_0(\mathbb N,\mathbb T)=\{z:z_m\to1\}$. Then
 
 $$
 \begin{split}
@@ -3393,17 +3345,26 @@ $$ (eq-afs-cartan-sequence-coboundaries)
 :::
 
 :::{prf:proof}
-Here the first space has the product topology. Indeed, a compact subset
-of $R$ meets only finitely many nonunit arrows, and every cocycle is zero
-(respectively one) on units and is determined on inverse arrows by its
-value on the chosen orientation.
-Restricting a function on $X$
-to $Y$ and subtracting, or dividing by, its diagonal extension gives
-This gives the inclusions from right to left. Conversely every null sequence in these formulas is a coboundary: assign
+Every cocycle is zero (respectively one) on units and is determined on
+inverse arrows by its value on the chosen orientation. Since the nonunit
+arrows form a discrete component of $R$, the values on the chosen arrows can
+be prescribed arbitrarily, which gives the two identifications. The first
+space has the product topology, because a compact subset of $R$ meets only
+finitely many nonunit arrows.
+Let $f\in C(X,F)$ and let $h$ be its restriction to $Y$. The function $\widetilde h$ on $X$ that is $h$ on $Y$ and $h(r_i(s_m))$ at $(m,i)$ is continuous. Subtracting it from $f$, or dividing $f$ by it, gives a
+continuous function on $X$ that is zero, or one, on $Y$, so its values at the isolated points $(m,i)$ tend
+to zero, or to one. Hence the coboundary of $f$ is, written additively,
+
+$$
+f(m,0)-f(m,1)=h(r_0(s_m))-h(r_1(s_m))+c_m,\qquad c_m\to0.
+$$
+
+This gives the inclusions from left to right. Conversely the sequences in $E_F(\mathcal H_F)$ are the coboundaries of
+the functions $\widetilde h$, and every null sequence in these formulas is a coboundary: assign
 its values to $(m,0)$ and zero, or one, to $(m,1)$ and to $Y$.
 :::
 
-:::{prf:lemma} Lemma 8.1 of {cite}`LupiniFell2026`
+:::{prf:lemma}
 :label: lem-afs-boundary-cocycle-first-stage
 
 With the notation of {prf:ref}`lem-afs-boundary-cocycle-sequences`, for either $F=\mathbb R$ or $F=\mathbb T$, let $W_F$ be the uniform closure
@@ -3480,7 +3441,7 @@ space $C(X,\mathbb R)$ in the uniform norm, whereas
 $\ell^\infty(\mathbb N,\mathbb R)$ is not separable. They cannot be equal.
 :::
 
-:::{prf:corollary} Cartan refinement, Corollary 8.2 of {cite}`LupiniFell2026`
+:::{prf:corollary} Cartan refinement
 :label: cor-afs-ordinal-fell-cartan
 
 Let $\beta$ be a countable ordinal. Let $A_\beta$ be the algebra $A_0$ of
@@ -3502,8 +3463,8 @@ For the base example $A_0$, formula {eq}`eq-afs-cartan-sequence-coboundaries`
 identifies $B_F=W_F$ with the convergent sequences in $F$. This set is
 $\boldsymbol\Pi^0_3$-complete in $F^{\mathbb N}$. For completeness, take
 the $\boldsymbol\Pi^0_3$-complete set of binary matrices all of whose rows
-are eventually zero (equivalently, use the eventual-one test in the proof
-of Theorem 8.5.2 of {cite}`Gao2009`). Enumerate the pairs $(i,j)$,
+are eventually zero (equivalently, use the set $\mathcal B_3$ in the proof
+of {prf:ref}`lem-afs-terminal-complexity`). Enumerate the pairs $(i,j)$,
 and interleave zeros with the sequence $2^{-i}x(i,j)$, where $i\geq1$.
 The resulting real sequence converges exactly when every row is
 eventually zero. Exponentiating it by $t\mapsto e^{it}$ gives the same
@@ -3632,7 +3593,7 @@ Finally, {prf:ref}`prop-afs-length-one-fell` and
 :::
 
 (sec-afs-realizations)=
-## Known realisations and the spectrum formulas
+## Realisations and the spectrum formulas
 
 We next connect the incidence constructions to AF algebras. The
 boundary algebra associated with a zero-dimensional vertex space is
@@ -3677,7 +3638,7 @@ is identified with this quotient by {prf:ref}`prop-afs-boundary-derivations`. Th
 linear lifts respecting the intrinsic quotient topologies and the
 uniform completions.
 
-:::{prf:lemma} Lemma 5.1 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma}
 :label: lem-afs-boundaryaf
 
 If $K$ is compact metrizable and zero-dimensional, then
@@ -3736,7 +3697,7 @@ The scalar presentation of a separable unital C*-algebra allows
 the boundary construction to realise every positive absolute length
 in the AF class.
 
-:::{prf:lemma} Compactifying a scalar incidence presentation, Lemma 5.2 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Compactifying a scalar incidence presentation
 :label: lem-afs-scalarcompact
 
 Let $A$ be a nonzero separable unital C*-algebra. There are a compact
@@ -3754,8 +3715,8 @@ $\mathrm{Ph}^1\operatorname{out}(A)$.
 :::
 
 :::{prf:proof}
-We recall the scalar-presentation and scalar-coboundary results of
-Proposition 9.20 and Lemma 9.21 of {cite}`LupiniDerivationLength2026`.
+We use {prf:ref}`prop-dal-scalar-presentations` and
+{prf:ref}`lem-dal-scalar-coboundary` in the following form.
 Put $X=\operatorname{Prim}(A)$, let $\mathcal B$ be the Boolean algebra
 generated by a countable base of $X$, and let $K$ be its Stone space.
 Then $K$ is compact metrizable and zero-dimensional. Evaluation gives
@@ -3767,7 +3728,7 @@ $$
  E=\bigcup_{x\in X}K_x\times K_x.
 $$
 
-The cited scalar presentation identifies the first phantom quotient
+The scalar presentation identifies the first phantom quotient
 with $P_E/N_E$, where $N_E=T_EC(K,\mathbb R)$, $P_E$ is its uniform
 completion, and $N_E$ carries the quotient norm from $C(K,\mathbb R)$.
 It preserves canonical stages and the exact additive, multiplicative,
@@ -3799,7 +3760,7 @@ contains the whole diagonal of $K$. The claimed identification now
 follows from the scalar presentation.
 :::
 
-:::{prf:proposition} AF transfer of positive absolute lengths, Proposition 5.3 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} AF transfer of positive absolute lengths
 :label: prop-afs-universalaf
 
 Let $A$ be a separable unital C*-algebra with $d(A)>0$. There are a
@@ -3884,7 +3845,7 @@ fractional values. Positive absolute equality and the standard AF
 comparison give the remaining assertions.
 :::
 
-:::{prf:corollary} Universality of the absolute AF spectrum, Corollary 5.4 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary} Universality of the absolute AF spectrum
 :label: cor-afs-absolutespectrumuniversal
 
 The absolute dynamical spectrum of all separable unital C*-algebras
@@ -3911,7 +3872,7 @@ The compact incidence models admit a separation of their source and
 target spaces without changing the residual cover. This gives Fell
 realisations as well as AF realisations.
 
-:::{prf:lemma} Polarizing a symmetric incidence relation, Lemma 5.5 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Polarizing a symmetric incidence relation
 :label: lem-afs-polarized-incidence
 
 Let $K$ be a compact metrizable space and let $F\subseteq K^2$ be
@@ -3989,7 +3950,7 @@ the common closed factor. Projection and the zero section also
 preserve and reflect every stated ambient pointclass.
 :::
 
-:::{prf:proposition} Fell boundary realisations, Proposition 5.6 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} Fell boundary realisations
 :label: prop-afs-polarized-fell-boundary
 
 If $K$ is nonempty and zero-dimensional in
@@ -4046,7 +4007,7 @@ now gives the asserted value. The standard AF diagonal is obtained
 from the finite-dimensional approximants in {prf:ref}`lem-afs-boundaryaf`.
 :::
 
-:::{prf:corollary} Direct Fell realisation of a compact incidence pair, Corollary 5.7 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary} Direct Fell realisation of a compact incidence pair
 :label: cor-afs-direct-incidence-fell
 
 Let $(K,E,s,t)$ be a compact incidence system with $K$ nonempty and
@@ -4066,14 +4027,14 @@ preserves the intrinsic quotient norm and the uniform completion.
 Apply {prf:ref}`prop-afs-polarized-fell-boundary` to this pair.
 :::
 
-:::{prf:corollary} Structural form of every positive realisation, Corollary 5.8 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary} Structural form of every positive realisation
 :label: cor-afs-universal-fell-structure
 
 Every positive derivation length occurring for a separable unital
 C*-algebra occurs for a separable unital $2$-subhomogeneous Fell AF
 algebra with a standard AF diagonal, whose five lengths all have
 that value. Hence this strengthening applies to all the positive
-values realised in this paper. The lower fractional values are excluded
+values realised in this section. The lower fractional values are excluded
 by {prf:ref}`thm-afs-lowerexclusion`.
 
 For each fixed integer $n\geq2$, the realising algebra may instead
@@ -4094,16 +4055,14 @@ derivation length. It preserves the Fell and AF properties and gives
 largest irreducible dimension $n$. Equip it with its coordinate
 diagonal. The same argument applies when $n=2$ without adding a summand.
 Finally an $n$-homogeneous algebra has continuous trace, so its absolute
-automorphism length is zero and every derivation is inner
-(Theorems 8.1 and 8.3 of {cite}`LupiniDerivationLength2026`).
+automorphism length is zero and every derivation is inner.
 :::
 
 :::{prf:remark} The zero–half point and the structural spectrum
 :label: rem-afs-the-zero-half-point-and-the-structural-spectrum
 
 The exceptional absolute value $\ell(A)=(0,\tfrac12)$ has no preliminary realisation.
-Indeed, the zero-derivation classification
-(Corollary 3.10 of {cite}`AkemannPedersen1979`) writes its ambient algebra as a finite direct
+Indeed, the zero-derivation classification writes its ambient algebra as a finite direct
 sum of homogeneous algebras and simple unital algebras. When the algebra is preliminary, every simple summand is a matrix algebra, so the
 whole algebra has continuous trace, so its automorphism length is
 zero, a contradiction. In particular the CAR realisation of this pair is
@@ -4115,7 +4074,7 @@ removed. This assertion is about $\ell(A)$; excluding a Cartan
 quintuple with $d=1$ requires a separate relative argument.
 :::
 
-:::{prf:proposition} Relative vanishing for preliminary Cartan pairs, Proposition 5.10 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} Relative vanishing for preliminary Cartan pairs
 :label: prop-afs-preliminary-relative-zero
 
 Let $(A,D)$ be a separable unital Cartan pair, and suppose every
@@ -4157,8 +4116,7 @@ eigenspaces. Thus these vectors are nonzero and mutually orthogonal,
 and the orbit of $x$ has cardinality at most $\dim H$.
 
 Every orbit is consequently closed and minimal. Assume $\rho=0$.
-The Weyl groupoid is effective, so
-(Proposition 4.33 of {cite}`LupiniCartanLength2026`) gives a finite invariant
+The Weyl groupoid is effective, so gives a finite invariant
 clopen decomposition of its unit space into minimal pieces
 $M_1,\ldots,M_k$ and a remainder $P$ such that $G|_P$ is compact.
 Each $M_j$ is now a finite orbit. Since $M_j$ is open and finite,
@@ -4177,13 +4135,11 @@ given twist throughout and assumes no residual principality.
 ### Scattered algebras
 
 For scattered algebras the dynamical spectra are those of the scattered row of
-{prf:ref}`thm-afs-structural-spectra`. The results of this subsection are from a
-preprint of LogicArtificialis on scattered C*-algebras {cite}`LupiniScattered2026`:
-the real rigidity of groupoids with compact scattered unit space
-({prf:ref}`thm-gcl-scattered-real-rigidity`) leaves only ordinal derivation
-lengths, and the compact Weyl groupoids give the bottom of the Cartan spectrum.
+{prf:ref}`thm-afs-structural-spectra`. The real rigidity of groupoids with compact scattered
+unit space ({prf:ref}`thm-gcl-scattered-real-rigidity`) leaves only ordinal derivation lengths,
+and the compact Weyl groupoids give the bottom of the Cartan spectrum.
 
-:::{prf:lemma} Lemma 5.1 of {cite}`Lin1989` and Theorem 2.2 of {cite}`HidaKoszmider2020`
+:::{prf:lemma}
 :label: lem-afs-scattered-basics
 
 Let $A$ be a separable unital scattered C*-algebra.
@@ -4198,12 +4154,11 @@ Let $A$ be a separable unital scattered C*-algebra.
 :::{prf:proof}
 (1) Every scattered C*-algebra is AF in the local sense: for every
 $\varepsilon>0$ and $a_1,\ldots,a_n\in A$ there is a finite-dimensional
-C*-subalgebra $B$ of $A$ with $\operatorname{dist}(a_i,B)<\varepsilon$ for all $i$
-(Lemma 5.1 of {cite}`Lin1989`). As $A$ is separable, it is AF by
+C*-subalgebra $B$ of $A$ with $\operatorname{dist}(a_i,B)<\varepsilon$ for all $i$. As $A$ is separable, it is AF by
 {prf:ref}`thm-af-local`. It is of type I by {prf:ref}`thm-scattered-cstar`.
 
 (2) A C*-algebra is scattered if and only if every self-adjoint element has
-countable spectrum (Theorem 2.2 of {cite}`HidaKoszmider2020`). If $B$ is a C*-subalgebra
+countable spectrum. If $B$ is a C*-subalgebra
 of $A$ containing its unit, the spectrum of a self-adjoint element of $B$ is the
 same in $B$ and in $A$ ({prf:ref}`cor-spectral-permanence`), so it is
 countable, and $B$ is scattered.
@@ -4220,7 +4175,7 @@ $f\colon X\to[0,1]$ with $f(x)=0$ and $f=1$ off $W$, and $c\in(0,1)\setminus f(X
 then $\{f<c\}$ is a clopen neighbourhood of $x$ contained in $W$.
 :::
 
-:::{prf:corollary} Corollary 3.4 of {cite}`LupiniScattered2026`
+:::{prf:corollary}
 :label: cor-afs-scattered-derivation-length
 
 If $A$ is a separable unital scattered C*-algebra, then $d(A)$ is $0$ or a
@@ -4242,7 +4197,7 @@ scattered by {prf:ref}`lem-afs-scattered-basics`(3). By
 successor ordinal.
 :::
 
-:::{prf:proposition} The compact endpoint, Proposition 6.3 of {cite}`LupiniScattered2026`
+:::{prf:proposition} The compact endpoint
 :label: prop-afs-scattered-compact-endpoint
 
 Let $(A,D)$ be a separable unital Cartan pair with $A$ scattered, with Weyl groupoid
@@ -4288,7 +4243,7 @@ $p(A;D)>0$, so the tuple is $\mathbf S$.
 (sec-afs-the-structural-spectra)=
 ### The structural spectra
 
-:::{prf:theorem} Structural spectra, Theorem 5.11 of {cite}`LupiniAFSpectra2026`
+:::{prf:theorem} Structural spectra
 :label: thm-afs-structural-spectra
 
 Throughout this statement all algebras are separable and unital.
@@ -4338,8 +4293,7 @@ For unital algebras, liminarity is equivalent to being preliminary: in a liminar
 irreducible representation the identity operator is compact, so the
 representation is finite dimensional, and conversely an irreducible
 finite-dimensional image is the full matrix algebra.
-Fell algebras are liminary
-(proof of Theorem 5.14(2) of {cite}`anHuefKumjianSims2011`), and $n$-subhomogeneous algebras are preliminary.
+Fell algebras are liminary, and $n$-subhomogeneous algebras are preliminary.
 
 The comparisons in {prf:ref}`prop-afs-inputs`, the zero–half
 exclusion above, and
@@ -4367,8 +4321,7 @@ condition. The countable reflection model is AF. Adding a matrix
 summand with its coordinate diagonal gives any prescribed largest
 dimension $n\geq2$ without changing a listed value.
 
-The scattered row is Theorems 1.1 and 1.2 of {cite}`LupiniScattered2026`, by the
-following argument. Let $A$ be a separable unital scattered C*-algebra. By
+The scattered row is obtained as follows. Let $A$ be a separable unital scattered C*-algebra. By
 {prf:ref}`cor-afs-scattered-derivation-length`, $d(A)$ is $0$ or a successor
 ordinal. If $d(A)=0$, then $q(A)=0$ by {prf:ref}`cor-dal-type-i-zero`, as $A$
 is of type I ({prf:ref}`lem-afs-scattered-basics`); if $d(A)>0$, then
@@ -4382,8 +4335,8 @@ realises $\mathbf S$ with a scattered algebra; and {prf:ref}`prop-afs-realize`
 and {prf:ref}`cor-afs-scattered-successor-pairs` realise $\Delta_2(O)$ and
 $\Delta_5(O)$ by scattered $2$-subhomogeneous Fell AF algebras, with standard AF
 diagonals, which are C*-diagonals.
-For simple unital algebras, Sakai's theorem gives $d=0$ (Theorem, p. 205 of {cite}`Sakai1968`); see also Theorem 8.1 of {cite}`LupiniDerivationLength2026`.
-By Theorems 8.3 and 8.4 of {cite}`LupiniDerivationLength2026`, $q=0$ exactly in the
+For simple unital algebras, Sakai's theorem ({prf:ref}`thm-simple-derivations`) gives $d=0$.
+By {prf:ref}`thm-la-der-continuous-trace` and {prf:ref}`thm-la-der-unital`, $q=0$ exactly in the
 continuous-trace case, and $q=\tfrac12$ otherwise. A simple unital
 continuous-trace algebra is a matrix algebra: its faithful
 irreducible image is an algebra of compact operators containing
@@ -4393,19 +4346,17 @@ $\Delta_5(0)$ for every Cartan pair in finite dimension and $\mathbf H$
 for every such pair in infinite dimension.
 Matrix algebras and the CAR algebra with their standard diagonals
 realise the two cases, also within the simple AF class.
-For continuous-trace algebras $q=0$ by Theorem 8.3 of {cite}`LupiniDerivationLength2026`, and
+For continuous-trace algebras $q=0$ by {prf:ref}`thm-la-der-continuous-trace`, and
 the comparison inequalities force every other coordinate to vanish.
 An $n$-homogeneous algebra has continuous trace. The scattered row
 also excludes every fractional value from every scattered algebra.
 Finally positive $d=q$ excludes continuous trace. A Fell algebra has
-Hausdorff spectrum if and only if it has continuous trace
-(Introduction of {cite}`anHuefKumjianSims2011`); Fell algebras are liminary
-(proof of Theorem 5.14(2) of {cite}`anHuefKumjianSims2011`), so the
+Hausdorff spectrum if and only if it has continuous trace; Fell algebras are liminary, so the
 representation spectrum and the primitive ideal space agree. This gives the last
 assertion.
 :::
 
-:::{prf:corollary} Completely determined structural subclasses, Corollary 5.12 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary} Completely determined structural subclasses
 :label: cor-afs-resolved-structural
 
 The scattered row of {prf:ref}`thm-afs-structural-spectra` remains
@@ -4438,7 +4389,7 @@ finite-dimensional witnesses, and $\mathbb C$ supplies the commutative
 witness.
 :::
 
-:::{prf:corollary} Geometric trichotomy, Corollary 7.4 of {cite}`LupiniScattered2026`
+:::{prf:corollary} Geometric trichotomy
 :label: cor-afs-scattered-trichotomy
 
 Let $(A,D)$ be a separable unital Cartan pair with $A$ scattered, and let $G$ be its
@@ -4461,7 +4412,7 @@ $\tau(G)\geq1$, {prf:ref}`prop-afs-inputs`(iii) gives
 $\rho=\tau=d=p=q=\alpha$.
 :::
 
-:::{prf:remark} The low tuples of scattered algebras, Remark 7.5 of {cite}`LupiniScattered2026`
+:::{prf:remark} The low tuples of scattered algebras
 :label: rem-afs-scattered-low-tuples
 
 Of the six tuples of {prf:ref}`prop-afs-inputs`(iv), exactly $\Delta_5(0)$,
@@ -4474,7 +4425,7 @@ algebras with their diagonals, {prf:ref}`ex-afs-reflection` and
 {prf:ref}`cor-afs-scattered-successor-pairs` realise the other three.
 :::
 
-:::{prf:corollary} Two Cartan subalgebras of one algebra, Corollary 7.3 of {cite}`LupiniScattered2026`
+:::{prf:corollary} Two Cartan subalgebras of one algebra
 :label: cor-afs-scattered-two-cartan
 
 The algebra $A_0$ of {prf:ref}`ex-afs-reflection` has a Cartan subalgebra $D$ and a
@@ -4497,7 +4448,7 @@ derivations, automorphisms and Weyl twist of one pair onto those of the other, s
 preserves the five coordinates; the two pairs are therefore not isomorphic.
 :::
 
-:::{prf:proposition} Ordinal realisations, Proposition 5.13 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} Ordinal realisations
 :label: prop-afs-realize
 
 For every countable ordinal $\beta$ there is a separable unital
@@ -4505,7 +4456,7 @@ scattered $2$-subhomogeneous AF Fell algebra with $d=q=\beta+1$.
 :::
 
 :::{prf:proof}
-The following argument is from Theorem 1.1 of {cite}`LupiniFell2026`. For $\beta =0$,
+For $\beta =0$,
 the algebra $A_{0}$ of {prf:ref}`prop-afs-length-one-fell` is separable,
 unital, $2$-subhomogeneous, scattered and a Fell algebra, with
 $d(A_0)=q(A_0)=1$. Now let $\beta >0$ be countable, and choose a countable ordinal
@@ -4528,7 +4479,7 @@ of the compact incidence system $(Y,S,r_0,r_1)$, which is AF by
 {prf:ref}`lem-afs-boundaryaf`.
 :::
 
-:::{prf:corollary} Successor Cartan realisations, Proposition 7.1 of {cite}`LupiniScattered2026`
+:::{prf:corollary} Successor Cartan realisations
 :label: cor-afs-scattered-successor-pairs
 
 For every countable successor ordinal $\alpha$ there are a separable unital scattered
@@ -4544,7 +4495,7 @@ Let $D$ be a standard AF diagonal of $A$. It is a C*-diagonal
 equal to $\alpha$.
 :::
 
-:::{prf:theorem} LogicArtificialis, Theorem 1.4 of {cite}`LupiniAFSpectra2026`
+:::{prf:theorem}
 :label: thm-la-afs-spectrum
 
 1. If $A$ is a separable unital AF algebra with $\ell_{\operatorname{aut}}(A)=0$,
@@ -4588,7 +4539,6 @@ equal to $\alpha$.
    \end{aligned}
    $$ (eq-afs-speccart)
 
-   Theorem 1.4 of {cite}`LupiniAFSpectra2026`.
 :::
 
 :::{prf:proof}
@@ -4601,16 +4551,14 @@ and the fractional part $\mathcal F$ by
 {prf:ref}`thm-la-afs-realizations`. {prf:ref}`ex-afs-car` supplies the two
 low endpoints. This proves {eq}`eq-afs-specabs`.
 
-For standard AF pairs and arbitrary C*-diagonals in AF algebras,
-nuclearity and {prf:ref}`prop-afs-inputs`(ii) give $\rho=d$. The low list reduces to $\Delta_5(0),\mathbf H,\Delta_5(1)$, and the
-high tuples are constant by {prf:ref}`thm-la-afs-rigidity`. Every
-separable unital AF algebra admits a standard AF diagonal
-(Chapter I, Sections 1.1.1–1.1.10 of {cite}`StratilaVoiculescu1975`): choose coordinate diagonals along a finite-dimensional
-inductive system with regular connecting embeddings and take their
-inductive limit. The resulting masa is a C*-diagonal by
-Theorem 3 of {cite}`Drinen2000`. Thus every realised positive absolute value has a
-standard realisation.
-This proves {eq}`eq-afs-specstd` and {eq}`eq-afs-specdiag`.
+For standard AF pairs and arbitrary C*-diagonals in AF algebras, nuclearity and
+{prf:ref}`prop-afs-inputs`(ii) give $\rho=d$. The low list reduces to
+$\Delta_5(0),\mathbf H,\Delta_5(1)$, and the high tuples are constant by
+{prf:ref}`thm-la-afs-rigidity`. Every separable unital AF algebra admits a standard AF diagonal:
+choose coordinate diagonals along a finite-dimensional inductive system with regular connecting
+embeddings and take their inductive limit. The resulting masa is a C*-diagonal by
+{prf:ref}`prop-standard-af-diagonal`. Thus every realised positive absolute value has a standard
+realisation. This proves {eq}`eq-afs-specstd` and {eq}`eq-afs-specdiag`.
 
 For arbitrary Cartan pairs with AF ambient algebra the high tuples
 are likewise constant. The low list reduces to
@@ -4636,7 +4584,7 @@ Cartan subalgebras, {prf:ref}`prop-la-afs-low-exclusion` removes $\mathbf T$,
 and $\mathbf S$ and $\mathbf J$ are realised by a reflection crossed product of a
 countable compact space, alone and added to the CAR algebra.
 
-:::{prf:theorem} LogicArtificialis, Proposition 5.3 and Corollary 5.4 of {cite}`LupiniAFSpectra2026`
+:::{prf:theorem}
 :label: thm-la-afs-transfer
 
 For every separable unital C*-algebra $A$ with $\ell_{\operatorname{aut}}(A)>0$ there
@@ -4649,8 +4597,7 @@ $$
 $$
 
 Consequently $\operatorname{Spec}_{\mathrm{dyn}}(\mathcal A)
-=\operatorname{Spec}_{\mathrm{dyn}}(\mathsf{AF})$
-(Proposition 5.3 and Corollaries 5.4 and 5.8 of {cite}`LupiniAFSpectra2026`).
+=\operatorname{Spec}_{\mathrm{dyn}}(\mathsf{AF})$.
 :::
 
 :::{prf:proof}
@@ -4662,7 +4609,7 @@ Fell algebra. The equality of spectra is
 :::
 
 *Proof summary.* The first derivation residual of $A$ has a scalar
-presentation (Proposition 9.20 and Lemma 9.21 of {cite}`LupiniDerivationLength2026`)
+presentation
 over the Stone space $K$ of the Boolean algebra generated by a countable base of
 $\operatorname{Prim}(A)$: it is the quotient of the uniform closure of the gradients
 $f(u)-f(v)$, for pairs $(u,v)$ in a symmetric relation $E\subseteq K^2$ determined
@@ -4680,20 +4627,17 @@ same residual. Both zero-derivation values already occur in $\mathsf{AF}$.
 (sec-afs-residual-vanishing)=
 ## Residual comparison and the general spectra
 
-The geometric input is proved in
-Theorem 4.28 of {cite}`LupiniCartanLength2026`: for a residually
+The geometric input is {prf:ref}`thm-dlc-geo-thm-main`: for a residually
 topologically principal groupoid with compact unit space and
 $H_b^1(G;\mathbb R)=0$, the unit space has a finite invariant clopen
 partition into a compact principal part and finitely many minimal
 parts. Every twist then has exact invariant-open restriction sequences,
 and every associated reduced algebra has only inner bounded derivations.
-The effective-groupoid compact-remainder argument used in
+The compact-remainder argument for effective groupoids used in
 {prf:ref}`prop-afs-preliminary-relative-zero` is
-Proposition 4.33 of {cite}`LupiniCartanLength2026`.
-The localised slow-function proof and its geometric lemmas are contained
-there; we use the resulting comparison here.
+{prf:ref}`prop-dlc-geo-prop-compact-remainder`.
 
-:::{prf:corollary} Residual comparison and C*-diagonals, Corollary 6.1 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary} Residual comparison and C*-diagonals
 :label: cor-afs-rt-cor-comparison
 
 Let $(A,D)$ be a separable unital Cartan pair whose Weyl groupoid $G$
@@ -4711,20 +4655,18 @@ $$
 $$
 
 These conclusions hold for every separable unital C*-diagonal pair,
-and all three displayed values occur for standard AF diagonals
-(Corollary 4.37 of {cite}`LupiniCartanLength2026`).
+and all three displayed values occur for standard AF diagonals.
 :::
 
 :::{prf:proof}
-The equalities and the low list are the cited residual comparison
-({prf:ref}`cor-dlc-five-length-principal-inner-exact`).
+The equalities and the low list are{prf:ref}`cor-dlc-five-length-principal-inner-exact`.
 A C*-diagonal has principal Weyl groupoid by
-Proposition 5.11 of {cite}`Renault2008`, and a principal groupoid is residually
+{prf:ref}`prop-cstar-diagonal`, and a principal groupoid is residually
 topologically principal. {prf:ref}`ex-afs-car` and {prf:ref}`ex-afs-one`
 realise the three low values with standard AF diagonals.
 :::
 
-The exactness assertion of the cited geometric theorem concerns
+The exactness assertion of {prf:ref}`thm-dlc-geo-thm-main` concerns
 invariant-open restriction sequences; it is not an assertion of
 C*-algebra exactness of the minimal reductions. The comparison itself
 requires no exactness hypothesis.
@@ -4732,20 +4674,19 @@ requires no exactness hypothesis.
 (sec-afs-companion-scope)=
 ### The scope of the AF spectra
 
-For general locally compact Polish groupoids with compact unit space,
-the companion proves further cohomological results
-(Corollary 7.2 and Theorems 7.12 and 7.14 of {cite}`LupiniCartanLength2026`).
-Its split-point realisation of $(\rho,\tau)=(1,\tfrac12+\varepsilon)$ has a
-nonopen source map, so it is not étale and cannot be a Weyl groupoid.
-It therefore contributes no additional value to the AF or Cartan
-spectra in {prf:ref}`thm-la-afs-spectrum` and {prf:ref}`thm-la-afs-general-spectrum`.
-The full statements and proofs of these general-groupoid results are
-contained in that companion.
+For general locally compact Polish groupoids with compact unit space further pairs of lengths
+have to be considered. The groupoid of {prf:ref}`thm-la-dlc-exceptional-pair`, which realises
+$(\rho,\tau)=(1,\tfrac12+\varepsilon)$, has a nonopen source map, so it is not étale and cannot
+be a Weyl groupoid. It therefore contributes no additional value to the AF or Cartan spectra in
+{prf:ref}`thm-la-afs-spectrum` and {prf:ref}`thm-la-afs-general-spectrum`. The pair is
+impossible when the fibres of the continuous invariant quotient are countable
+({prf:ref}`thm-dlc-op-thm-countable-fibers`), and the pair $(\tfrac32,\tfrac32-\varepsilon)$
+never occurs ({prf:ref}`cor-la-dlc-no-lower-pair`).
 
 (sec-afs-the-general-spectra-and-their-common-residual-reduction)=
 ### The general spectra and their common residual reduction
 
-:::{prf:theorem} LogicArtificialis, Theorem 1.5 of {cite}`LupiniAFSpectra2026`
+:::{prf:theorem}
 :label: thm-la-afs-general-spectrum
 
 $$
@@ -4769,15 +4710,15 @@ $$ (eq-afs-specallcartan)
 Every positive value of the derivation length of a separable unital C*-algebra is
 realised by a standard AF pair whose algebra is $2$-subhomogeneous and Fell, and in
 each of the three spectra the positive values of constant tuples form
-$V_{\mathsf{AF}}$ (Theorem 1.5 of {cite}`LupiniAFSpectra2026`).
+$V_{\mathsf{AF}}$.
 :::
 
 :::{prf:proof}
 {prf:ref}`cor-afs-absolutespectrumuniversal` proves
 {eq}`eq-afs-specallabsolute`, and
 {prf:ref}`cor-afs-universal-fell-structure` gives the asserted Fell
-realisations. For a general Cartan pair, the imported universal
-comparison says that every tuple above the first level is constant.
+realisations. For a general Cartan pair,
+{prf:ref}`prop-afs-inputs`(iii) says that every tuple above the first level is constant.
 Its third coordinate is a positive absolute length, so
 {prf:ref}`prop-afs-universalaf` realises the same constant tuple
 with a standard AF diagonal. Conversely a standard AF pair is both
@@ -4800,7 +4741,7 @@ $$
  \bigl(C([-1,1])\rtimes_{x\mapsto-x}\mathbb Z/2\mathbb Z,\ C([-1,1])\bigr)
 $$
 
-has tuple $\mathbf T$ by Theorem 4.2, Table 2 of {cite}`LupiniCartanLength2026`,
+has tuple $\mathbf T$ by {prf:ref}`thm-la-dlc-small-values`,
 and {prf:ref}`prop-afs-lowexclude` excludes that tuple from the
 AF class. This proves {eq}`eq-afs-specallcartan`.
 :::
@@ -4809,8 +4750,7 @@ AF class. This proves {eq}`eq-afs-specallcartan`.
 Above the first level every Cartan quintuple is constant, with a positive derivation
 length as common value, so {prf:ref}`thm-la-afs-transfer` realises it by a
 standard AF pair. At or below the first level, a residual comparison for
-residually topologically principal Weyl groupoids
-(Theorem 4.28 and Corollary 4.37 of {cite}`LupiniCartanLength2026`), which applies to
+residually topologically principal Weyl groupoids, which applies to
 every C*-diagonal because its Weyl groupoid is principal, leaves only
 $\Delta_5(0)$, $\mathbf H$ and $\Delta_5(1)$, the low values of standard AF pairs.
 For arbitrary Cartan pairs the low list of {prf:ref}`thm-la-dlc-comparison`(4)
@@ -4818,7 +4758,7 @@ adds $\mathbf S$, $\mathbf J$ and $\mathbf T$; the first two occur in AF algebra
 and $\mathbf T$ occurs for the reflection crossed product of the interval but, by
 {prf:ref}`prop-la-afs-low-exclusion`, in no AF algebra.
 
-:::{prf:theorem} LogicArtificialis, Theorem 5.11 of {cite}`LupiniAFSpectra2026`
+:::{prf:theorem}
 :label: thm-la-afs-structural
 
 All algebras below are separable and unital. Put $V=V_{\mathsf{AF}}$ and
@@ -4847,7 +4787,7 @@ the largest dimension of an irreducible representation is required to equal $n$;
 the last row applies to $n$-homogeneous algebras for every $n\geq1$. An algebra
 with a fractional common length is not scattered. Every positive value has a Fell
 AF realisation, which is liminal, does not have continuous trace and has a
-non-Hausdorff primitive ideal space (Theorem 5.11 of {cite}`LupiniAFSpectra2026`).
+non-Hausdorff primitive ideal space.
 :::
 
 :::{prf:proof}
@@ -4860,19 +4800,19 @@ algebras are liminal ({prf:ref}`prop-unital-liminal-fdi` and
 {prf:ref}`thm-fell-algebras`). For preliminary Cartan pairs the orbits of the Weyl
 groupoid are finite, because the vectors obtained from normalisers at a point of the
 orbit are orthogonal in a finite-dimensional irreducible representation; then the
-compact-remainder decomposition of Proposition 4.33 of {cite}`LupiniCartanLength2026`
+compact-remainder decomposition of {prf:ref}`prop-dlc-geo-prop-compact-remainder`
 shows that $\rho=0$ only for compact Weyl groupoids, which excludes $\mathbf H$ and
-$\mathbf J$. preliminary algebras are nuclear, so $\rho=d$ for C*-diagonals. The reflection
+$\mathbf J$. Preliminary algebras are nuclear, so $\rho=d$ for C*-diagonals. The reflection
 crossed products realising $\mathbf S$ and $\mathbf T$ are $2$-subhomogeneous and
 Fell, the rank-one projections $(1\pm u)/2$ given by the order-two unitary $u$
-covering the spectrum. The scattered row is the scattered spectrum of
-Theorems 1.1 and 1.2 of {cite}`LupiniScattered2026`. Simple unital algebras have only
+covering the spectrum. The scattered row is computed from the real rigidity of
+[](#sec-afs-scattered-algebras). Simple unital algebras have only
 inner derivations; a separable unital algebra has automorphism length $0$ exactly
 when it has continuous trace ({prf:ref}`thm-la-der-continuous-trace`), which for
 a simple unital algebra means that it is a matrix algebra. A Fell algebra has
 Hausdorff spectrum exactly when it has continuous trace.
 
-:::{prf:corollary} LogicArtificialis, Corollary 5.12 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary}
 :label: cor-la-afs-structural-subclasses
 
 The scattered row of {prf:ref}`thm-la-afs-structural` remains valid under any
@@ -4882,7 +4822,7 @@ classes is $\{\Delta_5(0)\}\cup\Delta_5(O)$. The simple row remains valid in the
 simple AF class, also for standard AF pairs, while simple preliminary, liminal, Fell and
 subhomogeneous algebras are matrix algebras. The continuous-trace, homogeneous,
 commutative and finite-dimensional classes, and their AF subclasses, have spectra
-$\{(0,0)\}$ and $\{\Delta_5(0)\}$ (Corollary 5.12 of {cite}`LupiniAFSpectra2026`).
+$\{(0,0)\}$ and $\{\Delta_5(0)\}$.
 :::
 
 :::{prf:proof}
@@ -4900,10 +4840,8 @@ algebra is a matrix algebra, and the remaining classes have continuous trace.
 This example tests what a terminal calculation on finite pieces says
 about their compact wedge. The first global stage is controlled by
 the closure gauge; the oscillation quotient norms of the pieces give
-a different answer. The block discrepancy is
-Proposition A.1 of {cite}`LupiniScattered2026`, where non-termination of the first
-stage is also noted. Here we compute the exact first stage and length,
-making the gauge obstruction explicit in the AF setting.
+a different answer. We compute the exact first stage and length,
+which makes the gauge obstruction explicit in the AF setting.
 
 (sec-afs-one-finite-corridor-block)=
 ### One finite corridor block
@@ -4936,7 +4874,7 @@ Let $p_m$ be the gauge of the uniform closure in $X_m$
 of the intrinsic unit ball $\{\omega_m\le1\}$. This gauge
 is not the same norm as $\omega_m$ on $N_m$.
 
-:::{prf:lemma} Lemma 7.1 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma}
 :label: lem-afs-blockestimate
 
 For every $z\in N_m$,
@@ -4965,7 +4903,7 @@ The norm $\omega_m$ makes $N_m$ Banach, and
 {prf:ref}`lem-afs-suc-lem-completion` then gives the Solecki assertion.
 :::
 
-:::{prf:lemma} An explicit block discrepancy, Lemma 7.2 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} An explicit block discrepancy
 :label: lem-afs-triangular
 
 For every even $m\ge4$ there is $y_m\in N_m$ such that
@@ -5036,7 +4974,7 @@ Choose a sequence $(e_n)$ in the compact edge space that is dense in
 every tail, and use it in the boundary algebra
 {eq}`eq-afs-boundaryalgebra`.
 
-:::{prf:proposition} Proposition 7.3 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition}
 :label: prop-afs-wedgestage
 
 The canonical first Solecki stage is
@@ -5083,7 +5021,7 @@ $$
 is $\boldsymbol\Pi^0_3$.
 To prove completeness, use the standard
 $\boldsymbol\Pi^0_3$-complete null-sequence subset of
-$[-1,1]^{\mathbb N}$ (Exercise 23.11 of {cite}`Kechris1995`). Map $(t_k)_{k\ge1}$ to
+$[-1,1]^{\mathbb N}$. Map $(t_k)_{k\ge1}$ to
 the vector with coordinate $2k+2$ equal to $t_k y_{2k+2}$
 and all other coordinates zero.
 By {eq}`eq-afs-trianglevalues` its $p_m$-tails tend to zero
@@ -5095,8 +5033,7 @@ $\omega_{2k+2}(t_ky_{2k+2})=|t_k|$.
 This proves $\boldsymbol\Pi^0_3$-completeness.
 
 The first Solecki subgroup is the least
-$\boldsymbol\Pi^0_3$ Polishable subgroup containing the denominator
-(Section 4 and Theorem 5.4 of {cite}`LupiniJEMS2026`). Applied inside the first stage,
+$\boldsymbol\Pi^0_3$ Polishable subgroup containing the denominator. Applied inside the first stage,
 this gives $s_2^N(X)=N$. The $\boldsymbol\Pi^0_3$-completeness shows that $N$
 is neither $F_\sigma$ nor $D(\boldsymbol\Pi^0_2)$ there; in
 particular this is an ordinal terminal stage. It also
@@ -5107,7 +5044,7 @@ $\boldsymbol\Pi^0_3$-completeness. This excludes the ambient lower alternative.
 The thresholds of [](#sec-afs-definitions) therefore give length $2$.
 :::
 
-:::{prf:theorem} LogicArtificialis, Theorem 1.7 of {cite}`LupiniAFSpectra2026`
+:::{prf:theorem}
 :label: thm-la-afs-corridor
 
 For $m\geq2$ let $K_m$ be the compact countable space with vertices
@@ -5117,8 +5054,7 @@ nearest-neighbour edges along each copy, their limiting loops at the vertices, a
 one edge from $v_0$ to $v_m$. On the one-point compactification of the disjoint
 union of the $K_m$, the uniform closure $X$ of the real incidence gradients and the
 space $N$ of gradients have $\ell_{\mathrm{Ph}}(X/N)=2$, and the corresponding
-standard AF pair $(A,D)$ has $\ell(A)=(3,3)$ and $\ell(A,D)=\Delta_5(3)$
-(Theorem 1.7 of {cite}`LupiniAFSpectra2026`).
+standard AF pair $(A,D)$ has $\ell(A)=(3,3)$ and $\ell(A,D)=\Delta_5(3)$.
 :::
 
 :::{prf:proof}
@@ -5139,7 +5075,7 @@ of [](#sec-afs-corridor).
 
 *Proof summary.* On each block the oscillation norm of a gradient and the
 gauge of the closure of the intrinsic unit ball are inequivalent, with constants
-depending on $m$ (Proposition A.1 of {cite}`LupiniScattered2026`). The first canonical
+depending on $m$. The first canonical
 Solecki stage of the wedge consists of the families of block gradients whose gauges
 tend to zero, and in it $N$ is $\boldsymbol\Pi^0_3$-complete, so the phantom length
 is $2$, not $1$. The vertex space is countable and compact, hence zero-dimensional,
@@ -5195,7 +5131,7 @@ $$
  N=N_\beta(B)=\{\Delta F: F\in C(L,Y),\ F(0)=0,\ F(\Omega)\in B\}.
 $$ (eq-afs-suc-eq-range)
 
-:::{prf:lemma} Lemma 8.1 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma}
 :label: lem-afs-suc-lem-primitive
 
 For $F\in C(L,Y)$ one has $\Delta F\in Z$. A field $d\in Z$ admits at
@@ -5241,7 +5177,7 @@ divides $\xi$, we have
 $D_\delta=\{\omega^\delta\cdot\nu:\omega^\delta\cdot\nu\le\Omega\}$,
 and $D_\delta\subseteq D_\eta$ whenever $\eta\le\delta$.
 
-:::{prf:definition} Definition 8.2 of {cite}`LupiniAFSpectra2026`
+:::{prf:definition}
 :label: def-afs-suc-def-gap
 
 A *$\delta$-gap* is a closed order interval
@@ -5282,7 +5218,7 @@ $\beta$-gap $L$, up to the factor $2$ coming from
 $\|\Delta F\|_\infty\le2\|F\|_\infty$, together with the extra
 requirement $F(\Omega)\in X$. We write $P^d_L=F$ in this case.
 
-:::{prf:lemma} Lemma 8.3 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma}
 :label: lem-afs-suc-lem-tower
 
 Each $\mathsf H_\delta$, $0\le\delta\le\beta$, is a separable Banach space
@@ -5338,7 +5274,7 @@ $c_0$ property follows from continuity of $F$ by the oscillation
 argument just given, and $\|n\|_\delta\le2\|n\|_N$.
 :::
 
-:::{prf:definition} Definition 8.4 of {cite}`LupiniAFSpectra2026`
+:::{prf:definition}
 :label: def-afs-suc-def-pred
 
 For $0<\delta\le\beta$ put
@@ -5367,7 +5303,7 @@ $$ (eq-afs-suc-eq-stagestep)
 (sec-afs-density)=
 ### Density
 
-:::{prf:lemma} Lemma 8.5 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma}
 :label: lem-afs-suc-lem-dense
 
 For every $\delta$ with $0\le\delta\le\beta$ the subspace $N$ is dense
@@ -5416,7 +5352,7 @@ as in {prf:ref}`lem-afs-suc-lem-completion` applied to $E=E_\delta$.
 Here the subscript $\delta$ is the gap rank of $E_\delta$; the
 canonical stage indices are assigned below by $\operatorname{ind}$.
 
-:::{prf:lemma} Predecessor continuity of partial primitives, Lemma 8.6 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Predecessor continuity of partial primitives
 :label: lem-afs-suc-lem-partial
 
 Let $0<\delta\le\beta$, let $J=[a,b]$ be a $\delta$-gap and let
@@ -5447,7 +5383,7 @@ $\|P^d_J(\xi)\|\le\|d\|_\eta$ and $c=1$ works. The case $J=L$,
 $a=0$, $b=\Omega$ at the top is covered by the same two computations.
 :::
 
-:::{prf:proposition} Gauge estimates, Proposition 8.7 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} Gauge estimates
 :label: prop-afs-suc-prop-gauge
 
 Let $0<\delta\le\beta$. Then $\mathsf H_\delta\subseteq V_\delta$, and
@@ -5536,7 +5472,7 @@ top one may use $F_i(0)=0$ to get the better bound $t$; the bound $2t$
 suffices. Taking the infimum over $t$ gives the lower estimate.
 :::
 
-:::{prf:proposition} Canonical stages of the suspension, Proposition 8.8 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} Canonical stages of the suspension
 :label: prop-afs-suc-prop-canonical
 
 For every $\delta$ with $0<\delta\le\beta$,
@@ -5557,7 +5493,7 @@ hypothesis (b) is {prf:ref}`prop-afs-suc-prop-gauge`.
 (sec-afs-strictness-and-the-transfinite-bookkeeping)=
 ### Strictness and the transfinite bookkeeping
 
-:::{prf:proposition} Strictness, Proposition 8.9 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} Strictness
 :label: prop-afs-suc-prop-strict
 
 Assume $Y\ne0$. Then $\mathsf H_\delta\subsetneq E_\delta$ for every
@@ -5635,7 +5571,7 @@ segment of the nonzero countable successor ordinals, and that
 $\operatorname{ind}$ never
 takes a limit value.
 
-:::{prf:proposition} Transfinite bookkeeping, Proposition 8.10 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} Transfinite bookkeeping
 :label: prop-afs-suc-prop-stages
 
 For every $\gamma\le \operatorname{ind}(\beta)$ one has $s_\gamma^N(Z)=Q_\gamma$, as
@@ -5682,7 +5618,7 @@ $\mathsf H_\beta\subseteq \mathsf H_\delta$ for every such $\delta$ by
 {prf:ref}`lem-afs-suc-lem-tower`, so $Q_{\operatorname{ind}(\beta)}=\mathsf H_\beta$.
 :::
 
-:::{prf:lemma} Endpoint product decomposition, Lemma 8.11 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Endpoint product decomposition
 :label: lem-afs-suc-lem-endpoint
 
 The endpoint map $q:\mathsf H_\beta\to X$, $q(\Delta F)=F(\Omega)$, is a
@@ -5730,7 +5666,7 @@ $$
 
 with unrestricted endpoint.
 
-:::{prf:lemma} Scalar section, Lemma 8.12 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Scalar section
 :label: lem-afs-suc-lem-scalar
 
 Let $u\in B$, $u\ne0$, and let
@@ -5753,7 +5689,7 @@ $g=\varphi\circ F$. Then $g\in C(L,\mathbb R)$, $g(0)=0$ and
 $\Delta g=\varphi(J_ua)=a$.
 :::
 
-:::{prf:proposition} The exact phantom length, Proposition 8.13 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} The exact phantom length
 :label: prop-afs-suc-prop-length
 
 Write $\beta=1+\gamma$, so that $\gamma=\beta-1$ for finite $\beta>0$
@@ -5790,11 +5726,10 @@ $\sigma+\tfrac12$ otherwise.
 We exclude the first alternative. Pick $u\in B$, $u\ne0$. By
 {prf:ref}`thm-afs-transfinite-summation`(2) the scalar range $\Delta_\infty(L)$ is
 $\boldsymbol\Pi^0_{1+\gamma+2}$ and not $\boldsymbol\Sigma^0_{1+\gamma+2}$ in
-$c_0(\Omega,\mathbb R)$. This conclusion uses the companion's separate
-terminal hardness argument: a continuous convergent-series reduction
-shows that the terminal denominator is $\boldsymbol\Pi^0_3$-hard, hence not
-$D(\boldsymbol\Pi^0_2)$, before Amended Theorem 6.1(2a) is applied.
-Ordinal arithmetic gives
+$c_0(\Omega,\mathbb R)$. This conclusion uses the terminal hardness argument of
+{prf:ref}`lem-afs-terminal-complexity`: a continuous convergent-series reduction shows that the
+terminal denominator is $\boldsymbol\Pi^0_3$-hard, hence not $D(\boldsymbol\Pi^0_2)$, before
+{prf:ref}`thm-cc-complexity`(2a) is applied. Ordinal arithmetic gives
 
 $$
  1+\gamma+2=1+\operatorname{ind}(\beta)+1=1+\sigma+1
@@ -5856,7 +5791,7 @@ Thus loop edges $(e,(\xi,\xi))$ have both endpoints equal to
 $[e,\xi]$, and the edge $(e,(\xi,\xi+1))$ joins $[e,\xi]$ to
 $[e,\xi+1]$.
 
-:::{prf:lemma} Lemma 8.15 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma}
 :label: lem-afs-suc-lem-zerodim
 
 $K_\beta$ and $\mathcal E_\beta$ are compact metrizable and
@@ -5902,7 +5837,7 @@ a compact zero-dimensional metrizable space, and so is
 $\mathcal E_\beta$. Finally $s_\beta$ and $t_\beta$ are continuous.
 :::
 
-:::{prf:lemma} Transport of the pair, Lemma 8.16 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Transport of the pair
 :label: lem-afs-suc-lem-range
 
 Write $N_\beta=\partial C(K_\beta,\mathbb R)\subseteq C(\mathcal E_\beta,\mathbb R)$.
@@ -5969,12 +5904,10 @@ $\operatorname{dist}(F,\ker\partial)\le\|P\|_\infty+\|P(\cdot,\Omega)\|_B+\epsil
 isomorphism of Banach covers.
 :::
 
-We now specify the two base systems. Their only external dynamical input
-is the bounded-cocycle form of Gottschalk–Hedlund
-(Theorem 1.1 of {cite}`Renault2012`); the descriptive-set-theoretic
-calculations are included below.
+We now specify the two base systems. Their only dynamical input
+is the bounded-cocycle form of the Gottschalk–Hedlund theorem ({prf:ref}`lem-afs-lim-lem-gh`).
 
-:::{prf:proposition} The two bases, Proposition 8.17 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} The two bases
 :label: prop-afs-suc-prop-bases
 
 There are compact metrizable zero-dimensional incidence systems
@@ -5990,8 +5923,7 @@ $B=\partial C(K,\mathbb R)$ and $X=\overline{B}^{\,Y}$ such that, respectively,
 For (i), let $K=\mathcal E$ be the $2$-adic integers, set
 $s=\mathrm{id}$, and let $t=T$ be translation by a topological
 generator.
-Fix $x_0\in K$. By Gottschalk–Hedlund
-(Theorem 1.1 of {cite}`Renault2012`),
+Fix $x_0\in K$. By the Gottschalk–Hedlund theorem,
 
 $$
  B=\bigcup_{M\in\mathbb N}\bigcap_{n\geq1}
@@ -6127,7 +6059,7 @@ $$
  b_N(g)=(P_NF)(\xi^+)-(P_NF)(\xi^-)\longrightarrow0.
 $$
 
-Conversely, if $Q(g)<\infty$, Gottschalk–Hedlund supplies
+Conversely, if $Q(g)<\infty$, the Gottschalk–Hedlund theorem supplies
 $F\in C(\widetilde K,\mathbb R)$ with $g=DF$. The same calculation gives
 $b_N(g)\to F(\xi^+)-F(\xi^-)$; the assumed zero limit therefore puts
 $F$ in $X_0$, proving {eq}`eq-afs-suc-eq-base-range`.
@@ -6176,14 +6108,12 @@ $$
  Q(Rx)=\sum_{n\geq1}|\delta_n|,
 $$ (eq-afs-suc-eq-base-variation)
 
-with both sides allowed to be infinite. If the series on the right is
-finite, the transfer function
-$F_x=\sum_n\delta_n\varphi_n/\rho_n$ converges uniformly. Independence
-of the product coordinates and
-$\operatorname{osc}(\varphi_n)=\rho_n$ give
+with both sides allowed to be infinite. If the series on the right is finite, the transfer
+function $F_x=\sum_n\delta_n\varphi_n/\rho_n$ converges uniformly. Independence of the product
+coordinates and $\operatorname{osc}(\varphi_n)=\rho_n$ give
 $\operatorname{osc}(F_x)=\sum_n|\delta_n|$, while minimality gives
-$Q(DF_x)=\operatorname{osc}(F_x)$. Conversely, if $Q(Rx)<\infty$, write $Rx=DF$ by
-Gottschalk–Hedlund. The function $P_NF$ differs by a constant from
+$Q(DF_x)=\operatorname{osc}(F_x)$. Conversely, if $Q(Rx)<\infty$, write $Rx=DF$ by the
+Gottschalk–Hedlund theorem. The function $P_NF$ differs by a constant from
 $\sum_{n\leq N}\delta_n\varphi_n/\rho_n$, and hence
 
 $$
@@ -6207,7 +6137,7 @@ closure by definition, and proper because it is not closed in (i) and
 not $F_\sigma$ in (ii).
 :::
 
-:::{prf:theorem} Theorem 8.18 of {cite}`LupiniAFSpectra2026`
+:::{prf:theorem}
 :label: thm-afs-suc-thm-successor-halves
 
 Let $\alpha$ be a nonzero countable successor ordinal. Then there are
@@ -6241,7 +6171,7 @@ $\sigma=\operatorname{ind}(\beta)=\alpha$.
 (sec-afs-af-algebras-and-the-constant-quintuple)=
 ### AF algebras and the constant quintuple
 
-:::{prf:corollary} Corollary 8.19 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary}
 :label: cor-afs-suc-cor-af
 
 Let $\mu$ be a nonzero countable successor ordinal. Then there are
@@ -6363,7 +6293,7 @@ stages. We repeatedly use {prf:ref}`lem-afs-suc-lem-completion`: the successor
 stage $H_{\alpha+1}$ is the closure of $N$ in the Banach space
 $(V_\alpha,p_{\alpha+1})$ obtained from the gauge of the closure of an
 intrinsic ball in $H_\alpha$. We also use the Solecki formula
-{eq}`eq-afs-solecki` and the ambient classes of [](#sec-afs-definitions), with the corrections in Amended Theorem 6.1 of {cite}`LupiniCorrigendum2026`.
+{eq}`eq-afs-solecki` and the ambient classes of [](#sec-afs-definitions).
 
 (sec-afs-lim-sec-gauges)=
 ### Compact incidence relations and their canonical gauges
@@ -6397,16 +6327,15 @@ map in $K^2$; gradients and their uniform limits descend through this
 compact quotient. Adding the transpose relation and the diagonal changes
 neither the intrinsic pair nor its uniform norm.
 
-Lemma 9.1 of {cite}`LupiniAFSpectra2026` is {prf:ref}`lem-dlc-inc-lem-path-gauge`, which
-applies here because $K$ is compact metrizable and $F$ is compact, reflexive and
-symmetric: the gauge $p_1$ of $\overline{B_{N_F}}^{\,P_F}$ is half the supremum
-of the path sums of $c\in P_F$ along $F$, both sides possibly infinite.
+{prf:ref}`lem-dlc-inc-lem-path-gauge` applies here because $K$ is compact metrizable and $F$ is
+compact, reflexive and symmetric: the gauge $p_1$ of $\overline{B_{N_F}}^{\,P_F}$ is half the
+supremum of the path sums of $c\in P_F$ along $F$, both sides possibly infinite.
 
 :::{prf:remark}
 :label: rem-afs-lim-rem-discontinuous-potential
 
 The bounded Borel primitive used in the proof of
-Lemma 5.7 of {cite}`LupiniCartanLength2026` determines the gauge of the closed intrinsic
+{prf:ref}`lem-dlc-inc-lem-path-gauge` determines the gauge of the closed intrinsic
 ball through uniform approximation. This gauge can differ from the
 quotient norm of a continuous primitive.
 :::
@@ -6428,7 +6357,7 @@ under $F$ is invariant under every $Q_\beta$, and conversely,
 so their kernels $I_F$ agree. We can consequently identify the
 abstract intrinsic space $C(K,\mathbb R)/I_F$ in all these pairs.
 
-:::{prf:proposition} The tower represented by compact relations, Proposition 9.3 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} The tower represented by compact relations
 :label: prop-afs-lim-prop-relation-tower
 
 For every countable $\beta$, the canonical norm on
@@ -6453,7 +6382,7 @@ to restriction from $Q_\gamma$ to $Q_\beta$.
 :::
 
 :::{prf:proof}
-Apply Proposition 5.8 of {cite}`LupiniCartanLength2026` to the same compact relation $F$.
+Apply {prf:ref}`prop-dlc-inc-prop-relation-tower` to the same compact relation $F$.
 The recursion {eq}`eq-afs-lim-eq-relation-recursion`, invariant kernel,
 and intrinsic quotient norm agree with those in that proposition,
 which proves {eq}`eq-afs-lim-eq-relation-norm` and
@@ -6484,7 +6413,7 @@ $$ (eq-afs-lim-eq-limit-gauge)
 allowing $+\infty$.
 :::
 
-:::{prf:corollary} Corollary 9.4 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary}
 :label: cor-afs-lim-cor-compatible
 
 Let $\lambda$ be a nonzero countable limit. Every $h\in H_\lambda$
@@ -6532,7 +6461,7 @@ We include the final interval when it is a singleton.
 In particular $B_0^a$ consists of the diagonal together with
 the adjacent ordinal pairs and their reverses.
 
-:::{prf:lemma} Block identities, Lemma 9.5 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Block identities
 :label: lem-afs-lim-lem-blocks
 
 Each $B_\eta^a$ is a compact reflexive symmetric relation.
@@ -6610,7 +6539,7 @@ Induction using {eq}`eq-afs-lim-eq-block-successor` and
 at a nonzero limit $\beta$, $1+\beta=\beta$.
 :::
 
-:::{prf:lemma} Continuous staircase functions, Lemma 9.6 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Continuous staircase functions
 :label: lem-afs-lim-lem-staircase
 
 Let $\gamma$ be a countable ordinal, and put $\eta=1+\gamma$ and
@@ -6645,7 +6574,7 @@ occurs outside the block. Hence its oscillation is at most $1/k$.
 (sec-afs-lim-sec-products)=
 ### Products of compact incidence systems
 
-:::{prf:lemma} Product relations, Lemma 9.7 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Product relations
 :label: lem-afs-lim-lem-product-relations
 
 Let $Z_n$ be compact metrizable spaces and $F_n\subseteq Z_n^2$
@@ -6698,7 +6627,7 @@ which can all be met at one sufficiently late stage.
 Transfinite induction proves {eq}`eq-afs-lim-eq-product-relations`.
 :::
 
-:::{prf:lemma} A bounded cocycle on a minimal action, Lemma 9.8 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} A bounded cocycle on a minimal action
 :label: lem-afs-lim-lem-gh
 
 Let a countable group $\Gamma$ act minimally by homeomorphisms
@@ -6708,7 +6637,7 @@ real cocycle for this action is a continuous coboundary.
 
 :::{prf:proof}
 This is a special case of
-Theorem 1.2 of {cite}`Renault2012`; the transformation groupoid
+{prf:ref}`thm-renault-bounded-cocycles`; the transformation groupoid
 has open range and source maps. A scalar proof is short.
 For a cocycle $b(g,x)$, form the skew action
 
@@ -6728,7 +6657,7 @@ projection $Z\to X$ is a homeomorphism; its continuous graph
 function $f$ satisfies $b(g,x)=f(gx)-f(x)$.
 :::
 
-:::{prf:theorem} The product realisation criterion, Theorem 9.9 of {cite}`LupiniAFSpectra2026`
+:::{prf:theorem} The product realisation criterion
 :label: thm-afs-lim-thm-product-criterion
 
 Let $\lambda$ be a nonzero countable limit ordinal. Suppose
@@ -6853,7 +6782,7 @@ therefore gives {eq}`eq-afs-lim-eq-product-half`.
 (sec-afs-lim-sec-all-limits)=
 ### Every nonzero countable limit admits an incidence half-step
 
-:::{prf:theorem} Half-step values at all countable limits, Theorem 9.10 of {cite}`LupiniAFSpectra2026`
+:::{prf:theorem} Half-step values at all countable limits
 :label: thm-afs-lim-thm-all-limit-halves
 
 For every nonzero countable limit ordinal $\lambda$, there
@@ -6942,7 +6871,7 @@ $M$ denotes the ambient intrinsic range, which in the application is the
 coboundary space $N_F$ of the product system, and $N$ denotes the
 hyperplane cut out inside it.
 
-:::{prf:lemma} Refinement by a hyperplane, Lemma 9.12 of {cite}`LupiniAFSpectra2026`
+:::{prf:lemma} Refinement by a hyperplane
 :label: lem-afs-limref-hyperplane
 
 Let $M$ be a dense Banachable subspace of a separable Banach space $P$,
@@ -7298,7 +7227,7 @@ functions, and pullback preserves suprema and infima.
 Thus the identification preserves the Banachable pairs and their
 intrinsic topologies.
 
-:::{prf:corollary} Corollary 9.14 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary}
 :label: cor-afs-limref-incidence-refined
 
 For every nonzero countable limit ordinal $\lambda$, the compact
@@ -7405,7 +7334,7 @@ $A_\lambda$ and $A_\lambda^\sharp$ are the boundary models just
 computed. {prf:ref}`cor-afs-direct-incidence-fell` gives Fell AF
 models directly from the same incidence systems, preserving these values.
 
-:::{prf:corollary} Both fractional limit values in the AF class, Corollary 9.15 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary} Both fractional limit values in the AF class
 :label: cor-afs-limref-af-realization
 
 For every nonzero countable limit ordinal $\lambda$, there are
@@ -7436,14 +7365,13 @@ $d(A_\lambda^\sharp)=\lambda+\tfrac12+\varepsilon$ and the constancy of the
 quintuples. {prf:ref}`thm-la-afs-rigidity` gives $q=d$ in both cases.
 :::
 
-:::{prf:theorem} LogicArtificialis, Theorem 1.3 of {cite}`LupiniAFSpectra2026`
+:::{prf:theorem}
 :label: thm-la-afs-realizations
 
 For every $v\in\mathcal F$ there are a separable unital $2$-subhomogeneous AF Fell
 algebra $A$ and a standard AF diagonal $D$ of $A$ with
 $\ell(A,D)=\Delta_5(v)$; in particular
-$\ell_{\operatorname{aut}}(A)=\ell_{\operatorname{Aut}}(A)=v$
-(Theorem 1.3 of {cite}`LupiniAFSpectra2026`).
+$\ell_{\operatorname{aut}}(A)=\ell_{\operatorname{Aut}}(A)=v$.
 :::
 
 :::{prf:proof}
@@ -7471,7 +7399,7 @@ matrix with entries $f(s(e_n))$ and $f(t(e_n))$; with its diagonal it is a Carta
 pair whose first derivation residual is $P/N$ ({prf:ref}`prop-afs-boundary-cartan-model`
 and {prf:ref}`prop-afs-boundary-derivations`). When $K$ is zero-dimensional the algebra is AF and
 $2$-subhomogeneous, and its diagonal is a standard AF diagonal. Over a nonzero
-successor base the preprint suspends a zero-dimensional incidence system along an
+successor base one suspends a zero-dimensional incidence system along an
 ordinal interval $[0,\omega^\beta]$ and computes every canonical Solecki stage of
 the suspended cover through the gauges of the closures of intrinsic balls; two base
 systems, one built from the translation of the $2$-adic integers by a topological
@@ -7498,14 +7426,13 @@ show the role of the incidence structure in the lower exclusion.
 The following obstruction distinguishes the geometry of
 directions that become small in a canonical stage from the Banach
 space structure of the whole denominator. Its descriptive-set-theoretic
-input is
-proof of Proposition 12 and Section 2.5 of {cite}`LupiniCorrigendum2026`.
+input is {prf:ref}`lem-dlc-inc-lem-regularization`.
 
-{prf:ref}`thm-afs-terminal-c0` is also proved by a category argument in
-Theorem 5.3 of {cite}`LupiniCartanLength2026`. We retain the alternative Banach-space
-proof below to explain its relation to the geometry of operator ranges.
+The first assertion of {prf:ref}`thm-afs-terminal-c0` is also
+{prf:ref}`thm-dlc-inc-thm-terminal`, which is proved there by a category argument. The Banach-space
+proof below explains its relation to the geometry of operator ranges.
 
-:::{prf:definition} Definition 10.1 of {cite}`LupiniAFSpectra2026`
+:::{prf:definition}
 :label: def-afs-terminal-c0
 
 Let $N$ be a separable Banach space continuously and injectively
@@ -7529,7 +7456,7 @@ For a dense Banachable pair $(P,N)$ and $H_\alpha=s_\alpha^N(P)$,
 topology.
 :::
 
-:::{prf:theorem} The terminal $c_0$-obstruction, Definition 10.1 of {cite}`LupiniAFSpectra2026`
+:::{prf:theorem} The terminal $c_0$-obstruction
 :label: thm-afs-terminal-c0
 
 Under the hypotheses of {prf:ref}`def-afs-terminal-c0`, the
@@ -7553,7 +7480,7 @@ Estimate {eq}`eq-afs-terminal-c0-upper` also shows that
 $\Phi(c_0)\subseteq N$ and that $\Phi:c_0\to N$ is bounded.
 
 Suppose $N\in\boldsymbol\Sigma^0_3(Y)$. The additive Vaught-transform
-regularization (Lemma 5.2 of {cite}`LupiniCartanLength2026`), whose proof uses Baire
+regularization, whose proof uses Baire
 category in the intrinsic topology of $N$, gives a
 $G_\delta$ set $F\subseteq Y$ and $\rho>0$ such that
 
@@ -7582,7 +7509,7 @@ Viewed as a map $\ell^\infty\to N$, $\Phi$ has closed graph:
 both a limit in $N$ and the image of a limit in $\ell^\infty$
 give the same limit in $Y$. Thus it is bounded. Grothendieck's
 theorem makes every bounded operator from $\ell^\infty$ into a
-separable Banach space weakly compact (Théorème 9 and Corollaire 1, p. 168 of {cite}`Grothendieck1953`).
+separable Banach space weakly compact.
 For completeness, $\ell^\infty$ is a Grothendieck space, so the
 adjoint of such an operator takes weak-star convergent sequences
 to weakly convergent sequences. The dual unit ball of the
@@ -7591,12 +7518,11 @@ image is therefore relatively weakly sequentially compact.
 Eberlein–Šmulian and Gantmacher give weak compactness of the
 operator. Hence $\Phi|_{c_0}:c_0\to N$ is weakly compact.
 The Dunford–Pettis property of $c_0$ then implies
-$\|\Phi(e_n)\|_N\to0$, since $(e_n)$ is weakly null
-(Chapter VII, Exercises 1(i), 1(iii), and 2(i), with Schur's theorem on p. 85 of {cite}`Diestel1984`). This contradicts $\Phi(e_n)=u_n$ and
+$\|\Phi(e_n)\|_N\to0$, since $(e_n)$ is weakly null. This contradicts $\Phi(e_n)=u_n$ and
 $\|u_n\|_N=1$.
 :::
 
-:::{prf:corollary} Tests at the terminal and preceding stages, Corollary 10.3 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary} Tests at the terminal and preceding stages
 :label: cor-afs-terminal-c0-tests
 
 Let $(P,N)$ be a dense Banachable pair. A terminally small
@@ -7621,15 +7547,13 @@ $D(\boldsymbol\Pi^0_2)$ in $H_\alpha$, contrary to
 {prf:ref}`thm-afs-terminal-c0`. For
 {eq}`eq-afs-lower-predecessor-sigma3`, the exact lower fractional
 value gives $N\in\boldsymbol\Sigma^0_{1+\sigma+1}(P)$.
-Corollary 5.3 of {cite}`LupiniJEMS2026`, applied at stage $\beta$, gives
+{prf:ref}`cor-cc-relativize`, applied at stage $\beta$, gives
 $N\in\boldsymbol\Sigma^0_3(H_\beta)$, since
-$1+\sigma+1=1+\beta+2$. This is the same preceding-stage
-relativization used in proof of Amended Theorem 6.1(2d) of {cite}`LupiniCorrigendum2026`. Apply {prf:ref}`thm-afs-terminal-c0` once more.
+$1+\sigma+1=1+\beta+2$. Apply {prf:ref}`thm-afs-terminal-c0` once more.
 :::
 
 For absolute derivation lengths, apply the defining left shift
-{eq}`eq-afs-ddef`. Positive equality
-(Theorem 9.29 of {cite}`LupiniDerivationLength2026`) gives the corresponding automorphism
+{eq}`eq-afs-ddef`. Positive equality gives the corresponding automorphism
 exclusion. {prf:ref}`thm-afs-lowerexclusion` obtains the required
 terminally small sequences from the geometry of the incidence
 completion.
@@ -7662,7 +7586,7 @@ Cauchy sequence are weakly null; the sequence itself need not be.
 The preceding criterion makes precise why a compact wedge of
 independent components cannot replace the product constructions.
 
-:::{prf:proposition} Cofinal $c_0$-sums, Proposition 10.5 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} Cofinal $c_0$-sums
 :label: prop-afs-cofinal-c0
 
 Let $(P_n,N_n)$ be dense Banachable pairs such that
@@ -7692,8 +7616,7 @@ $\|u_n\|_{N_n}=1$ and canonical gauge
 $p_{\gamma_n+1}^{(n)}(u_n)\leq2^{-n}$.
 Write $\iota_n$ for coordinate inclusion. Splitting off one
 coordinate is a finite product of pairs; canonical Solecki
-stages commute with this product
-(Lemma 4.3 of {cite}`LupiniJEMS2026`). The intrinsic unit ball is a
+stages commute with this product. The intrinsic unit ball is a
 product of the two balls, and the gauge of its closure is
 the maximum of the two gauges. Thus
 
@@ -7731,7 +7654,7 @@ $\lambda+1$.
 (sec-afs-terminal-ellone)=
 ### The terminal directions in the product realisations
 
-:::{prf:proposition} Explicit $\ell_1$ directions, Proposition 10.6 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} Explicit $\ell_1$ directions
 :label: prop-afs-terminal-ellone
 
 In {prf:ref}`thm-afs-lim-thm-product-criterion`, let
@@ -7794,7 +7717,7 @@ Recall that a Banach space has Pełczyński's property (V) if every
 operator defined on it which does not fix a copy of $c_0$ is weakly
 compact.
 
-:::{prf:proposition} Geometry of incidence ranges, Proposition 10.7 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} Geometry of incidence ranges
 :label: prop-afs-incidencebidual
 
 Let $K$ be compact metrizable, let $s,t:E\to K$ be continuous maps
@@ -7829,7 +7752,7 @@ The space $N$ is isometrically $C(K,\mathbb R)/\ker T$. Hence $N^*$ embeds
 isometrically as a closed subspace of $M(K,\mathbb R)$. This measure space
 is an abstract $L$-space and is weakly sequentially complete; the
 property passes to closed subspaces. Property (V) holds for $C(K,\mathbb R)$
-by Pełczyński's theorem, in the formulation recalled in Section 2.1.3, p. 351 of {cite}`Pfitzner1994`. For quotient inheritance, let $q:X\to X/Y$ be a
+by Pełczyński's theorem, used here without proof. For quotient inheritance, let $q:X\to X/Y$ be a
 Banach quotient and let $S:X/Y\to Z$ be unconditionally converging.
 Then $Sq$ is unconditionally converging, hence weakly compact when
 $X$ has property (V). Every element of the unit ball of $X/Y$ has
@@ -7843,20 +7766,16 @@ $$
  T^*\delta_e=\delta_{s(e)}-\delta_{t(e)}.
 $$
 
-Suppose that $N$ is infinite-dimensional. There must be infinitely
-many distinct nonzero measures of this form: otherwise finitely many
-coordinate functionals determine $Tf$, forcing finite rank. Choose
-distinct such measures $\mu_n$. Their supports lie in a countable
-subset $A\subseteq K$, so they belong to the closed isometric
-subspace $\ell^1(A)$ of $M(K,\mathbb R)$. Any two distinct measures of this
-form have variation distance at least two. If a subsequence converged
-weakly in $M(K,\mathbb R)$, its limit would lie in the weakly closed subspace
-$\ell^1(A)$, and Hahn–Banach would give weak convergence in that
-subspace. The Schur property would then force norm convergence,
-contradicting the separation. By Gantmacher's theorem and
-Eberlein–Šmulian, $T$ cannot be weakly compact; see
-Chapter III, p. 18 and Exercise 3(iii), p. 21 of {cite}`Diestel1984`.
-The converse for finite-dimensional $N$ is immediate.
+Suppose that $N$ is infinite-dimensional. There must be infinitely many distinct nonzero
+measures of this form: otherwise finitely many coordinate functionals determine $Tf$, forcing
+finite rank. Choose distinct such measures $\mu_n$. Their supports lie in a countable subset
+$A\subseteq K$, so they belong to the closed isometric subspace $\ell^1(A)$ of $M(K,\mathbb R)$.
+Any two distinct measures of this form have variation distance at least two. If a subsequence
+converged weakly in $M(K,\mathbb R)$, its limit would lie in the weakly closed subspace
+$\ell^1(A)$, and Hahn–Banach would give weak convergence in that subspace. The Schur property
+would then force norm convergence, contradicting the separation. By Gantmacher's theorem and the
+Eberlein–Šmulian theorem, $T$ cannot be weakly compact. The converse for finite-dimensional $N$
+is immediate.
 
 Property (V) now supplies a closed subspace $U\subseteq C(K,\mathbb R)$
 isomorphic to $c_0$ and a constant $a>0$ such that
@@ -7873,8 +7792,8 @@ $$
 $$
 
 The space $P$ is separable, since it is the closure of the continuous
-image of $C(K,\mathbb R)$. Sobczyk's theorem (p. 946 of {cite}`Sobczyk1941`),
-in its isomorphic form (Chapter VII, Theorem 4 of {cite}`Diestel1984`),
+image of $C(K,\mathbb R)$. Sobczyk's theorem,
+in its isomorphic form,
 therefore gives a bounded projection $R:P\to W$. For $n\in N$,
 
 $$
@@ -7897,7 +7816,7 @@ onto $P_0$ and its inclusion induce inverse continuous linear lifts
 between $P/N$ and $P_0/N_0$. Consequently this common summand supplies
 no lower bound for the residual length.
 
-:::{prf:corollary} The restriction for Cartan and Kumjian pairs, Corollary 10.8 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary} The restriction for Cartan and Kumjian pairs
 :label: cor-afs-cartanbidual
 
 Let $(A,D)$ be a separable unital Cartan pair, with Weyl groupoid $G$,
@@ -7926,16 +7845,13 @@ This proves the asserted equivalence and the last statement.
 :::{prf:remark}
 :label: rem-afs-absolutebidual
 
-The original intrinsic restrictions also apply to the absolute length $\ell(A)$
-of every separable unital C*-algebra. Indeed
-$N_A=\operatorname{inn}(A)$ is isometrically $A_\mathrm{sa}/Z(A)_\mathrm{sa}$, so $N_A^*$ embeds
-as a closed subspace of the hermitian part of $A^*$. The latter is
-weakly sequentially complete: $A^*$ is the predual of the von
-Neumann algebra $A^{**}$ by Theorem 1.17.2, p. 43 of {cite}`Sakai1971`,
-and preduals are weakly sequentially complete by
-concluding remark 1 to Section 1.8, p. 21 of {cite}`Sakai1971`.
-Moreover $A$ has property (V) by
-Corollary 6, p. 369 of {cite}`Pfitzner1994`.
+The original intrinsic restrictions also apply to the absolute length $\ell(A)$ of every
+separable unital C*-algebra. Indeed $N_A=\operatorname{inn}(A)$ is isometrically
+$A_\mathrm{sa}/Z(A)_\mathrm{sa}$, so $N_A^*$ embeds as a closed subspace of the hermitian part
+of $A^*$. The latter is weakly sequentially complete: $A^*$ is the predual of the von Neumann
+algebra $A^{**}$ by {prf:ref}`thm-second-dual`, and the preduals of von Neumann algebras are
+weakly sequentially complete, a fact used here without proof. Moreover every C*-algebra has
+property (V), which is also used without proof.
 
 If $s_1^{N_A}(P_A)\ne N_A$, then $N_A$ is not reflexive. Otherwise
 its intrinsic unit ball would have weakly compact, hence closed,
@@ -7946,21 +7862,19 @@ not weakly compact. Property (V) makes this map fix a copy of $c_0$.
 Equivalently, there is a weakly unconditionally Cauchy series in
 $A/Z(A)=N_A\oplus iN_A$ which is not unconditionally convergent.
 At least one real coordinate has the same property. The
-Bessaga–Pełczyński characterization (Chapter V, Theorem 8, p. 45 of {cite}`Diestel1984`)
+Bessaga–Pełczyński characterization
 then gives a copy of $c_0$ in $N_A$, so $N_A^{**}$ is nonseparable.
 :::
 
 (sec-afs-additive-ranges-on-a-continuous-function-domain)=
 ### Additive ranges on a continuous-function domain
 
-The preceding restrictions do not exclude the lower additive Borel
-classes. Our construction is a variant of
-Propositions 6.1 and 6.5(1) of {cite}`Banakh2000`, where the operator
-image is shown to be homeomorphic to a product. The isomorphism of
-ambient pairs and preservation of ambient Borel classes are proved
-below; the resulting domain is $C(2^{\mathbb N},\mathbb R)$.
+The preceding restrictions do not exclude the lower additive Borel classes. To see this, an
+operator range is extended to the larger domain $C(2^{\mathbb N},\mathbb R)$. The extended range
+is a product of the given one with a Banach space, by an isomorphism of ambient pairs, and so
+has the same ambient Borel classes.
 
-:::{prf:proposition} Extension of an operator range, Proposition 10.10 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition} Extension of an operator range
 :label: prop-afs-lr-prop-pushout
 
 Let $T:X\to Y$ be an injective bounded operator between separable
@@ -8008,8 +7922,7 @@ $$
 $$
 
 is a bounded surjection with kernel $j(Y)$, since
-$[y,c]=[y+Tc,0]$ when $c\in X$. By the Bartle–Graves theorem
-(Theorem 4, p. 404, and Corollary, p. 407 of {cite}`BartleGraves1952`), choose a continuous right inverse $b:Q\to C$
+$[y,c]=[y+Tc,0]$ when $c\in X$. By the Bartle–Graves theorem, choose a continuous right inverse $b:Q\to C$
 of $q$, with $b(0)=0$. Define
 
 $$
@@ -8039,7 +7952,7 @@ projection, and the converse follows by restriction to
 $Y\times\{0\}$. Transporting by $F$ proves the last assertion.
 :::
 
-:::{prf:corollary} Lower additive classes on the Cantor domain, Corollary 10.11 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary} Lower additive classes on the Cantor domain
 :label: cor-afs-lr-cor-cantor
 
 For every nonzero countable successor ordinal $\beta$ there are a
@@ -8060,7 +7973,7 @@ $$
 :::
 
 :::{prf:proof}
-The additive-range theorem (Theorem 21 of {cite}`LupiniCorrigendum2026`) supplies an injective
+{prf:ref}`thm-cc-additive-ranges` supplies an injective
 Banach operator with exact class
 $\boldsymbol\Sigma^0_{1+\beta+1}\setminus\boldsymbol\Pi^0_{1+\beta+1}$. Replace its target
 by the closure of its range. This preserves the exact class: passage
@@ -8068,11 +7981,11 @@ to a closed subspace preserves membership, while membership in the
 smaller multiplicative class in that closed subspace would imply
 the same membership in the original target.
 
-By Banach–Mazur, its separable domain embeds as a closed subspace of
+By the Banach–Mazur theorem ({prf:ref}`thm-banach-mazur-universal`), its separable domain embeds as a closed subspace of
 $C([0,1],\mathbb R)$. Pullback along a continuous surjection
 $2^{\mathbb N}\to[0,1]$ embeds this space isometrically in $C(2^{\mathbb N},\mathbb R)$.
 Apply {prf:ref}`prop-afs-lr-prop-pushout`. The resulting range has
-the same exact ambient additive class. Amended Theorem 6.1 of {cite}`LupiniCorrigendum2026` then determines its Solecki rank as $\beta+1$ and
+the same exact ambient additive class. {prf:ref}`thm-cc-complexity` then determines its Solecki rank as $\beta+1$ and
 its terminal class as $\boldsymbol\Sigma^0_2$ in the $\beta$-th stage.
 {prf:ref}`prop-afs-successortest` gives the displayed phantom
 length. Thus the rank and length are recovered from the exact Borel
@@ -8080,7 +7993,7 @@ class, without assuming that the nonlinear homeomorphism $F$
 identifies canonical vector-space stages.
 :::
 
-:::{prf:proposition} LogicArtificialis, Corollary 10.11 of {cite}`LupiniAFSpectra2026`
+:::{prf:proposition}
 :label: prop-la-afs-cantor
 
 For every nonzero countable successor ordinal $\beta$ there are a separable real
@@ -8088,8 +8001,7 @@ Banach space $Z_\beta$ and an injective bounded operator
 $S_\beta\colon C(2^{\mathbb{N}},\mathbb{R})\to Z_\beta$ with dense range $N_\beta$
 such that $N_\beta\in\boldsymbol\Sigma^0_{1+\beta+1}(Z_\beta)\setminus
 \boldsymbol\Pi^0_{1+\beta+1}(Z_\beta)$ and
-$\ell_{\mathrm{Ph}}(Z_\beta/N_\beta)=\beta+\tfrac12-\varepsilon$
-(Corollary 10.11 of {cite}`LupiniAFSpectra2026`).
+$\ell_{\mathrm{Ph}}(Z_\beta/N_\beta)=\beta+\tfrac12-\varepsilon$.
 :::
 
 :::{prf:proof}
@@ -8097,12 +8009,9 @@ This is {prf:ref}`cor-afs-lr-cor-cantor`.
 :::
 
 *Proof summary.* An injective operator between separable Banach spaces whose
-range has exactly the additive class $\boldsymbol\Sigma^0_{1+\beta+1}$
-(Theorem 21 of {cite}`LupiniCorrigendum2026`) is extended to the domain
-$C(2^{\mathbb{N}},\mathbb{R})$ in the manner of the product decompositions of
-operator images of Propositions 6.1 and 6.5(1) of {cite}`Banakh2000`, preserving its
-ambient Borel class; the amended classification
-(Amended Theorem 6.1 of {cite}`LupiniCorrigendum2026`) then gives the Solecki rank and the
+range has exactly the additive class $\boldsymbol\Sigma^0_{1+\beta+1}$ is extended to the domain
+$C(2^{\mathbb{N}},\mathbb{R})$, as a product with a Banach space, which preserves its
+ambient Borel class; {prf:ref}`thm-cc-complexity` then gives the Solecki rank and the
 length.
 
 :::{prf:remark}
@@ -8115,7 +8024,7 @@ coordinate of every Cartan pair by {prf:ref}`thm-la-dlc-successor-exclusion`.
 the Banach space geometry of the incidence residuals alone, since operator ranges
 on the domain $C(2^{\mathbb{N}},\mathbb{R})$ of incidence gradients take these
 values; it rests on the two-point form of the incidence operator and its ambient
-norm (Section 1 and Corollary 10.15 of {cite}`LupiniAFSpectra2026`). At a zero or limit
+norm. At a zero or limit
 base there is no lower symbol, and the two upper values are told apart by terminal
 $F_\sigma$ and terminal $D(\boldsymbol\Pi^0_2)\setminus\boldsymbol\Sigma^0_2$
 membership.
@@ -8136,25 +8045,21 @@ maps onto $C(2^{\mathbb N},\mathbb R)$ and has a bounded right inverse. This
 particular incidence range is closed. It is therefore the operator
 and its ambient norm, rather than the intrinsic isomorphism type
 alone, that distinguish incidence ranges from the abstract models and
-permit the companion exclusion.
+permit the exclusion of the lower values.
 
-The available realisation tools have complementary roles. The
-additive-range theorem (Theorem 21 of {cite}`LupiniCorrigendum2026`) establishes the exact
-additive alternative and its terminal $F_\sigma$ condition.
-{prf:ref}`thm-toi-all-additive-universal` additionally realises these
-classes on a fixed $\ell^1$ domain in every infinite-dimensional
-separable Banach target, with simultaneous compact tests of range
-and ball membership. The operators may be chosen $r$-nuclear for
-every $0<r\leq1$, with approximation numbers below any prescribed
-positive sequence decreasing to zero. The ball tests use an
-equivalent norm on $\ell^1$ fixed independently of the target;
-the approximation numbers use its usual norm. These flexibility
-properties do not impose the two-point incidence form.
-The inverse-class and nuclear realisation
-results of Section 7 of {cite}`LupiniOperatorImages2026`, based on Saint Raymond's criterion as stated in Theorem 2.9 of {cite}`LupiniOperatorImages2026`, prescribe ranks and multiplicative bounds but
-do not choose the terminal additive or difference class.
-{prf:ref}`prop-afs-lr-prop-pushout` supplies the independent change
-of domain to $C(2^{\mathbb N},\mathbb R)$.
+The available realisation tools have complementary roles. {prf:ref}`thm-cc-additive-ranges`
+establishes the exact additive alternative and its terminal $F_\sigma$ condition.
+{prf:ref}`thm-toi-all-additive-universal` additionally realises these classes on a fixed
+$\ell^1$ domain in every infinite-dimensional separable Banach target, with simultaneous compact
+tests of range and ball membership. The operators may be chosen $r$-nuclear for every
+$0<r\leq1$, with approximation numbers below any prescribed positive sequence decreasing to
+zero. The ball tests use an equivalent norm on $\ell^1$ fixed independently of the target; the
+approximation numbers use its usual norm. These flexibility properties do not impose the
+two-point incidence form. The nuclear realisations of {prf:ref}`cor-cc-nuclear-successor-ranks`
+and {prf:ref}`cor-cc-nuclear-c0-limit`, which use the dual criterion of
+{prf:ref}`thm-cc-oi-saint-raymond`, prescribe ranks and multiplicative bounds but do not choose
+the terminal additive or difference class. {prf:ref}`prop-afs-lr-prop-pushout` supplies the
+independent change of domain to $C(2^{\mathbb N},\mathbb R)$.
 
 (sec-afs-incidence-structure-and-preceding-stage-tests)=
 ### Incidence structure and preceding-stage tests
@@ -8167,9 +8072,8 @@ $$
  T^*\delta_e=\delta_{s(e)}-\delta_{t(e)}.
 $$ (eq-afs-lr-eq-two-dirac)
 
-This identity expresses each coordinate functional as the difference
-of two point evaluations. It is the incidence structure used by the
-companion exclusion in {prf:ref}`thm-afs-lowerexclusion`.
+This identity expresses each coordinate functional as the difference of two point evaluations.
+It is the incidence structure used in the exclusion of {prf:ref}`thm-afs-lowerexclusion`.
 
 :::{prf:remark} First-level and preceding-stage obstructions
 :label: rem-afs-apelevel
@@ -8196,7 +8100,7 @@ are compact symmetric relations, and need not themselves be groupoids.
 Consequently a bounded field on a forced relation need not have
 bounded path sums on its generated equivalence relation. This limits
 a direct reuse of a groupoid bounded-primitive argument. The compact
-graph separation and tower transport in Theorem 5.1 of {cite}`LupiniCartanLength2026`
+graph separation and tower transport in the proof of {prf:ref}`thm-dlc-absolute-successor-exclusion`
 supply the additional incidence argument needed for the exclusion.
 :::
 
@@ -8257,10 +8161,10 @@ $v=\sigma+\tfrac12-\varepsilon$ from every one of them.
 (sec-afs-the-final-excluded-values)=
 ### The final excluded values
 
-We restate the companion exclusion in terms of the residual pairs
+We restate the exclusion of the lower values in terms of the residual pairs
 and ambient tests used in this section.
 
-:::{prf:corollary} Exclusion of the remaining lower values, Corollary 10.15 of {cite}`LupiniAFSpectra2026`
+:::{prf:corollary} Exclusion of the remaining lower values
 :label: cor-afs-remaining
 
 Let $\sigma\geq2$ be a countable successor ordinal and let
@@ -8294,3 +8198,98 @@ $q(A)=\ell_{\operatorname{Aut}}(A)$, by {eq}`eq-afs-ddef`, {eq}`eq-afs-qdef` and
 condition in the sense of [](#sec-afs-structural-realizations) is a Fell
 algebra ({prf:ref}`def-fell-algebra`), and standard AF pairs are those of
 {prf:ref}`def-standard-af-diagonal`.
+
+% history
+
+The absolute coordinates continue an older study of derivations. Kadison, Lance and Ringrose
+showed in 1967 that the inner derivations of a C*-algebra are norm closed if and only if its
+inner automorphisms are so (Theorem 5.3 of {cite}`KadisonLanceRingrose1967`), and in the
+following year Sakai proved that every derivation of a simple unital C*-algebra is inner
+(Theorem, p. 205 of {cite}`Sakai1968`). Elliott (Theorem 1 of {cite}`Elliott1977`) and Akemann
+and Pedersen (Theorem 3.9 and Corollary 3.10 of {cite}`AkemannPedersen1979`) determined the
+separable C*-algebras all of whose derivations are inner. Phillips proved in 1987 that, when a
+separable C*-algebra does not have continuous trace, the closure of its inner automorphisms
+modulo the inner ones is not countably separated (Theorem 3.1 of {cite}`Phillips1987`), and
+Somerset proved in 1993 that the inner derivations are closed exactly when the connecting order
+of the algebra is finite (Corollary 4.6 of {cite}`Somerset1993`). For the restriction of
+derivations to an essential ideal see the book of Ara and Mathieu (Lemmas 4.1.9 and 4.1.10 of
+{cite}`AraMathieu2003`).
+
+The scale of lengths rests on the sequence of subgroups that Solecki attached to a Polish
+subgroup in 1999 (Theorem 2.1 and Lemma 2.3 of {cite}`Solecki1999`); see also p. 575 of
+{cite}`Solecki2009`. The possible Borel classes of such subgroups were studied by Farah and
+Solecki in 2006 (p. 501 and Section 2 of {cite}`FarahSolecki2006`). Lupini characterised the
+subgroups of the sequence by their Borel class, and compared the Borel classes of a subgroup in
+the group and in a term of the sequence (Section 4, Lemmas 4.2 and 4.3, Corollary 5.3, Theorem
+5.4 and Proposition 10.1 of {cite}`LupiniJEMS2026`). The classification of the Borel classes and
+the criterion for potential classes are used in the form given to them by a corrigendum, posted
+on Zenodo and not refereed (Amended Theorems 3.3(2), 3.3(3) and 6.1 of
+{cite}`LupiniCorrigendum2026`), and {prf:ref}`lem-dlc-inc-lem-regularization` is taken from it
+(proof of Proposition 12 and Section 2.5 of {cite}`LupiniCorrigendum2026`). For the descriptive
+set theory of the examples see the books of Kechris (Section 6.C and Exercise 23.11 of
+{cite}`Kechris1995`) and Gao (Theorem 8.5.2 of {cite}`Gao2009`).
+
+The diagonals of AF algebras were constructed by Strătilă and Voiculescu in 1975 (Chapter I,
+Sections 1.1.1–1.1.10 of {cite}`StratilaVoiculescu1975`), and Drinen showed in 2000 that they
+are C*-diagonals (Theorem 3 of {cite}`Drinen2000`). Kumjian had described the C*-diagonals by
+groupoids in 1986 {cite:p}`Kumjian1986`. The Weyl groupoid and the twist of a Cartan pair are
+those of Renault (Proposition 3.6(i), Theorem 5.9 and Proposition 5.11 of {cite}`Renault2008`).
+The case of a compact principal groupoid uses the theorem of Muhly and Williams on twisted
+algebras with continuous trace (Theorem 4.2 of {cite}`MuhlyWilliams1992`) and results of Sims
+and Williams on the amenability of Fell bundles (Theorems 1 and 4 of {cite}`SimsWilliams2013`).
+The facts on Fell algebras are in the paper of an Huef, Kumjian and Sims (Introduction and proof
+of Theorem 5.14(2) of {cite}`anHuefKumjianSims2011`). The sequences of matrices that converge to
+a diagonal matrix are an example in Blackadar's book (Example IV.1.1.9 of
+{cite}`Blackadar2006`); for their primitive spectrum see the paper of Lazar and Taylor (Section
+2 and Section 3.2 of {cite}`LazarTaylor1980`). Scattered C*-algebras were introduced by Jensen
+in 1977, who showed that extensions preserve them (Proposition 2.4 of {cite}`Jensen1977`). For
+the fact that they are AF see the paper of Lin of 1989 (Lemma 5.1 of {cite}`Lin1989`), and for
+their description by countable spectra that of Hida and Koszmider (Theorem 2.2 of
+{cite}`HidaKoszmider2020`). The vanishing of the bounded cocycles of a minimal action is a form,
+given by Renault (Theorems 1.1 and 1.2 of {cite}`Renault2012`), of a theorem of Gottschalk and
+Hedlund {cite:p}`GottschalkHedlund1955`.
+
+The dynamical spectra and the results on them are due to LogicArtificialis. They come from three
+preprints of 2026, posted on Zenodo, which have not been refereed. The first
+{cite:p}`LupiniAFSpectra2026` computes the spectra of the AF algebras and of their Cartan
+subalgebras; the path gauge of {prf:ref}`lem-dlc-inc-lem-path-gauge` is also proved there (Lemma
+9.1 of {cite}`LupiniAFSpectra2026`). The second {cite:p}`LupiniScattered2026` treats the
+scattered algebras of [](#sec-afs-scattered-algebras). It also contains the facts on the gauges
+of intrinsic balls (Lemma 4.1 of {cite}`LupiniScattered2026`), and the discrepancy on finite
+blocks (Proposition A.1 of {cite}`LupiniScattered2026`) for which [](#sec-afs-corridor) computes
+the exact first stage. The third {cite:p}`LupiniFell2026` constructs the diagonal boundary
+extensions and the Fell algebras of [](#sec-afs-boundary-fell).
+
+The comparison of the coordinates is taken from four further preprints of the same year and
+author, which have not been refereed either. The first defines the scale and the absolute
+lengths, and proves that the two agree when the derivation length is positive (Sections 2.1–2.3,
+Theorem 2.3, Section 4.1, Definition 6.3, Section 7.1, Lemma 9.6 and Theorem 9.29 of
+{cite}`LupiniDerivationLength2026`). The second compares the relative lengths of a Cartan
+subalgebra {cite:p}`LupiniNormalizer2026`, and the third the real and the circle-valued cocycles
+(equation (1), Lemma 2.1 and Theorem 4.1 of {cite}`LupiniGroupoidLength2026`). The last defines
+the dynamical length (equation (6) of {cite}`LupiniCartanLength2026`) and contains the
+correspondence between cocycles and derivations (Propositions 3.1 and 3.2 of
+{cite}`LupiniCartanLength2026`), the geometric decomposition (Theorem 4.28, Proposition 4.33 and
+Corollary 4.37 of {cite}`LupiniCartanLength2026`), the exclusion of the lower fractions
+(Theorems 5.1 and 5.3, Lemma 5.7 and Proposition 5.8 of {cite}`LupiniCartanLength2026`), and the
+results on general locally compact Polish groupoids quoted in [](#sec-afs-companion-scope)
+(Corollary 7.2 and Theorems 7.12 and 7.14 of {cite}`LupiniCartanLength2026`).
+
+The last part rests on the geometry of Banach spaces. Property (V) goes back to a paper of
+Pełczyński of 1962, which proves it for the spaces $C(K)$ {cite:p}`Pelczynski1962PropertyV`, and
+Pfitzner proved it in 1994 for all C*-algebras (Section 2.1.3, p. 351, and Corollary 6, p. 369
+of {cite}`Pfitzner1994`). Sobczyk showed in 1941 that a separable Banach space that contains
+$c_0$ has a bounded projection onto it (p. 946 of {cite}`Sobczyk1941`), Bartle and Graves proved
+in 1952 that surjections between Banach spaces have continuous right inverses (Theorem 4, p.
+404, and Corollary, p. 407 of {cite}`BartleGraves1952`), and Grothendieck studied in 1953 the
+weakly compact operators on spaces of continuous functions (Théorème 9 and Corollaire 1, p. 168
+of {cite}`Grothendieck1953`). For the second dual of a C*-algebra and its predual see Sakai's
+book (Theorem 1.17.2, p. 43, and concluding remark 1 to Section 1.8, p. 21 of
+{cite}`Sakai1971`), and for sequences and series that of Diestel (Chapters III, V and VII of
+{cite}`Diestel1984`). The extension of an operator range in {prf:ref}`prop-afs-lr-prop-pushout`
+is a variant of a construction of Banakh, whose ranges are homeomorphic to products
+(Propositions 6.1 and 6.5(1) of {cite}`Banakh2000`). The ranges of exact additive class are
+those of Lupini (Theorem 21 of {cite}`LupiniCorrigendum2026`), and the nuclear ones come from
+another preprint of Lupini, which has not been refereed (Section 7 of
+{cite}`LupiniOperatorImages2026`) and which applies a criterion of Saint Raymond (Theorem 2.9 of
+{cite}`LupiniOperatorImages2026`).

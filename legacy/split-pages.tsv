@@ -3,9 +3,6 @@
 # Do not route unknown or ephemeral renderer-generated IDs.
 /functional-analysis/dynamical-length-cartan-pairs/	/functional-analysis/relative-lengths-cartan-pairs/	cite-Kadison1966
 /functional-analysis/dynamical-length-cartan-pairs/	/functional-analysis/relative-lengths-cartan-pairs/	cite-KadisonRingrose1967
-/functional-analysis/dynamical-length-cartan-pairs/	/functional-analysis/relative-lengths-cartan-pairs/	cite-LorentzWillett2020
-/functional-analysis/dynamical-length-cartan-pairs/	/functional-analysis/relative-lengths-cartan-pairs/	cite-LupiniCorrigendum2026
-/functional-analysis/dynamical-length-cartan-pairs/	/functional-analysis/relative-lengths-cartan-pairs/	cite-LupiniDerivationLength2026v3
 /functional-analysis/dynamical-length-cartan-pairs/	/functional-analysis/relative-lengths-cartan-pairs/	cite-Pedersen1979
 /functional-analysis/dynamical-length-cartan-pairs/	/functional-analysis/relative-lengths-cartan-pairs/	cite-Renault2012
 /functional-analysis/dynamical-length-cartan-pairs/	/functional-analysis/relative-lengths-cartan-pairs/	cite-Renault2012Derivations
@@ -492,3 +489,6 @@
 /latex/sec-dynamical-length-cartan-pairs.html	/latex/sec-relative-lengths-cartan-pairs.html	thm:dlc-relative-canonical-first-stage-comparison
 /latex/sec-dynamical-length-cartan-pairs.html	/latex/sec-relative-lengths-cartan-pairs.html	thm:dlc-relative-first-dichotomy
 /latex/sec-dynamical-length-cartan-pairs.html	/latex/sec-relative-lengths-cartan-pairs.html	thm:dlc-relative-forward-comparison
+# Hall's theorem left the entry on quasi-isometries for the entry of its subject (issue 313).
+/group-theory/quasi-isometries/	/combinatorics/hall-marriage-theorem/	thm-hall-selection
+/latex/sec-quasi-isometries.html	/latex/sec-hall-marriage-theorem.html	thm:hall-selection

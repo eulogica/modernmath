@@ -1052,3 +1052,734 @@ cor:rkhs-kernel-sum:
       norm_sq_le, and, for the functions f₁ + f₂ to be elements, from mk_eq and generator_apply:
       the class of (f₁, f₂) is the function f₁ + f₂. For complete V.
     checked: 2026-12-17
+
+def:topological-vector-space:
+  - decl: ContinuousSMul
+    match: definition
+    note: >-
+      Mathlib has no class of topological vector spaces: a topological vector
+      space over 𝕜 is a 𝕜-module E with a topology and the classes
+      IsTopologicalAddGroup E, of topological additive groups, and
+      ContinuousSMul 𝕜 E, of continuous scalar multiplication, the one linked
+      here, over any topological field 𝕜. Neither class asks for the Hausdorff
+      property. Continuity of negation, part of IsTopologicalAddGroup, follows
+      from that of scalar multiplication.
+    checked: 2026-12-21
+
+def:balanced-absorbent:
+  - decl: [Balanced, Absorbs, Absorbent, AbsConvex]
+    match: definition
+    note: >-
+      Over any seminormed ring of scalars. Absorbs 𝕜 A B says that B ⊆ c • A
+      for every c of large enough norm, through the filter of cobounded sets
+      of 𝕜; Absorbent 𝕜 A says that A absorbs every point. AbsConvex 𝕜 A is
+      Balanced 𝕜 A ∧ Convex 𝕜 A, so it needs an order on 𝕜; over ℝ and ℂ the
+      non-negative scalars of that order are the non-negative reals, and
+      convexity over 𝕜 is convexity over ℝ.
+    checked: 2026-12-21
+
+prop:balanced-sets:
+  - decl: [balanced_iInter, balanced_iUnion, Balanced.add, Balanced.smul, Balanced.image, Balanced.mulActionHom_preimage, Balanced.zero_mem, Balanced.neg_mem_iff, Balanced.closure, Balanced.interior, absorbent_nhds_zero]
+    match: general
+    note: >-
+      Over a seminormed ring of scalars for the algebraic parts. Images are
+      taken under linear maps and preimages under 𝕜-equivariant maps, which
+      include linear maps; Balanced.neg_mem_iff gives −A = A. Closures need
+      only ContinuousConstSMul 𝕜 E. Balanced.interior and absorbent_nhds_zero
+      are over a normed field with ContinuousSMul 𝕜 E, and the first asks, as
+      (3) does, that 0 lie in the interior.
+    checked: 2026-12-21
+
+def:balanced-hull:
+  - decl: [balancedHull, balancedCore, absConvexHull, closedAbsConvexHull]
+    match: definition
+    note: >-
+      balancedHull, absConvexHull and closedAbsConvexHull are closure
+      operators on the subsets of E, giving the smallest balanced, absolutely
+      convex and closed absolutely convex superset; balancedCore is the union
+      of the balanced subsets.
+    checked: 2026-12-21
+
+prop:balanced-hulls:
+  - decl: [balancedHull_eq_iUnion, balancedCore_eq_iInter, balancedCore_nonempty_iff, absConvexHull_eq_convexHull_balancedHull, convexHull_union_neg_eq_absConvexHull, closedAbsConvexHull_eq_closure_absConvexHull]
+    match: same
+    note: >-
+      (1) and (2) over a normed division ring (with a norm of one in (1));
+      balancedCore_nonempty_iff gives the empty core when 0 ∉ A. (3) over a
+      nontrivially normed ordered field, the real case through
+      convexHull_union_neg_eq_absConvexHull, and (4) in any topological space.
+    checked: 2026-12-21
+
+prop:balanced-neighbourhoods:
+  - decl: [balancedCore_mem_nhds_zero, nhds_basis_balanced, nhds_basis_open_balanced, nhds_basis_closed_balanced]
+    match: same
+    note: >-
+      For a module over a normed division ring with ContinuousSMul; the
+      closed basis assumes RegularSpace E, which every topological group is.
+    checked: 2026-12-21
+
+def:locally-convex-space:
+  - decl: LocallyConvexSpace
+    match: definition
+    note: >-
+      LocallyConvexSpace 𝕜 E says that every point has a base of
+      neighbourhoods convex over the ordered semiring 𝕜, and is used with 𝕜 = ℝ;
+      it does not ask for a topological vector space.
+    checked: 2026-12-21
+
+prop:locally-convex-bases:
+  - decl: [locallyConvexSpace_iff_zero, nhds_hasBasis_absConvex, nhds_hasBasis_absConvex_open, nhds_hasBasis_absConvex_closed]
+    match: same
+    note: >-
+      (1) for a topological additive group, and (2) for a locally convex space
+      over a nontrivially normed ordered field 𝕜 with ContinuousSMul, with
+      absolute convexity over 𝕜; the open basis also needs 0 ≤ 1 in 𝕜.
+    checked: 2026-12-21
+
+def:seminorm:
+  - decl: [Seminorm, Seminorm.ball, Seminorm.closedBall, Seminorm.finset_sup_apply]
+    match: definition
+    note: >-
+      Seminorm 𝕜 E is over any seminormed ring, with values in ℝ, and the sup of
+      a finite family of seminorms is a seminorm, given pointwise by
+      finset_sup_apply. Mathlib has no name for separating families: they
+      appear as the hypothesis ∀ x, x ≠ 0 → ∃ i, p i x ≠ 0.
+    checked: 2026-12-21
+
+prop:seminorm-properties:
+  - decl: [Seminorm.norm_sub_map_le_sub, Seminorm.balanced_ball_zero, Seminorm.convex_ball, Seminorm.absorbent_ball_zero, Seminorm.ball_finset_sup_eq_iInter]
+    match: general
+    note: >-
+      (1) as |p x − p y| ≤ p (x − y), from which p 0 = 0 and p ≥ 0 follow by
+      taking y = 0 and x = y. In (2) the ball is balanced over a seminormed
+      ring, convex over ℝ and absorbent over a normed division ring; in (3)
+      the radius is positive.
+    checked: 2026-12-21
+
+def:minkowski-functional:
+  - decl: gauge
+    match: definition
+    note: >-
+      gauge s x = inf {r > 0 : x ∈ r • s}, for any subset s of a real vector
+      space (a complex space by restriction of scalars); it is 0 when that set
+      is empty, so it agrees with the definition on absorbent sets.
+    checked: 2026-12-21
+
+prop:minkowski-functionals:
+  - decl: [gauge_add_le, gauge_smul_of_nonneg, setOfPred_gauge_lt_one_subset_self, gauge_le_one_of_mem, gaugeSeminorm, Seminorm.gauge_ball]
+    match: general
+    note: >-
+      (1) and (2) for real vector spaces, (2) with 0 ∈ A in place of
+      absorbency for the first inclusion. gaugeSeminorm gives (3) over an
+      RCLike field. Seminorm.gauge_ball gives (4) for real seminorms; a complex
+      seminorm is a real seminorm with the same unit ball, so (4) follows.
+    checked: 2026-12-21
+
+prop:minkowski-functional-continuity:
+  - decl: [continuous_gauge, gauge_lt_one_iff_mem_interior, gauge_le_one_iff_mem_closure]
+    match: same
+    note: >-
+      For a convex neighbourhood of 0 in a real topological vector space.
+    checked: 2026-12-21
+
+def:seminorm-topology:
+  - decl: [WithSeminorms, PolynormableSpace, IsNormableSpace]
+    match: definition
+    note: >-
+      WithSeminorms p says that the topology of E is the one whose
+      neighbourhood basis at 0 is formed by the balls of finite sups of the
+      family p, over a normed field; it asks neither for a separating family
+      nor for the Hausdorff property. PolynormableSpace 𝕜 E says that the
+      continuous seminorms define the topology, and IsNormableSpace 𝕜 E that a
+      single seminorm does.
+    checked: 2026-12-21
+
+prop:seminorm-topology:
+  - decl: [WithSeminorms.isTopologicalAddGroup, WithSeminorms.continuousSMul, WithSeminorms.hasBasis, WithSeminorms.continuous_seminorm, WithSeminorms.continuous_finsetSup_seminorm, WithSeminorms.tendsto_nhds, WithSeminorms.topologicalSpace_eq_iInf, WithSeminorms.toLocallyConvexSpace, norm_withSeminorms]
+    match: same
+    note: >-
+      Convergence is stated for filters, which covers nets. Local convexity is
+      over ℝ, for a normed field 𝕜 that is a real normed space.
+    checked: 2026-12-21
+
+thm:locally-convex-seminorms:
+  - decl: [LocallyConvexSpace.toPolynormableSpace, gaugeSeminormFamily, with_gaugeSeminormFamily, PolynormableSpace.withSeminorms, WithSeminorms.toLocallyConvexSpace]
+    match: same
+    note: >-
+      For a topological vector space over an RCLike field 𝕜 that is locally
+      convex over 𝕜. gaugeSeminormFamily is the family of gauges of the open
+      absolutely convex neighbourhoods of 0, which defines the topology;
+      PolynormableSpace.withSeminorms gives the family of all continuous
+      seminorms; WithSeminorms.toLocallyConvexSpace gives the converse.
+    checked: 2026-12-21
+
+prop:seminorm-hausdorff:
+  - decl: [WithSeminorms.T1_of_separating, WithSeminorms.separating_iff_T1]
+    match: general
+    note: >-
+      Separating is equivalent to T1, that is, to closed points. A topological
+      additive group that is T1 is Hausdorff (and regular) by Mathlib's
+      instances, which gives the third condition.
+    checked: 2026-12-21
+
+prop:seminorm-continuity:
+  - decl: [Seminorm.continuous_of_continuousAt_zero, Seminorm.continuous, Seminorm.continuous_of_le, Seminorm.bound_of_continuous, WithSeminorms.continuous_finsetSup_seminorm, WithSeminorms.continuous_iff_continuous_comp, WithSeminorms.continuous_of_isBounded]
+    match: general
+    note: >-
+      Over a nontrivially normed field, for topological additive groups.
+      Seminorm.continuous derives continuity from the ball of one radius
+      being a neighbourhood of 0. (3) is bound_of_continuous with
+      continuous_of_le; (4) is continuous_iff_continuous_comp, with
+      continuous_of_isBounded and bound_of_continuous applied to q ∘ T for
+      the bounds.
+    checked: 2026-12-21
+
+thm:locally-convex-metrizable:
+  - decl: WithSeminorms.firstCountableTopology
+    match: partial
+    note: >-
+      A topology defined by a countable family of seminorms is first
+      countable, for any topological vector space over a nontrivially normed
+      field; this is (4) ⇒ (1) and the last assertion.
+    checked: 2026-12-21
+  - decl: [SeminormFamily.frechetSeminorm, WithSeminorms.toNormedAddCommGroup, WithSeminorms.uniformity_eq_frechetSeminorm, WithSeminorms.hasBasis_frechetSeminorm_lt]
+    source: tauceti
+    match: partial
+    note: >-
+      For a countable family of seminorms defining the topology, the series
+      of the statement, written as a seminorm on E; it is a norm when the
+      family is separating, and it defines the uniform structure and the
+      topology of E, which gives (4) ⇒ (3) and the formula for the metric.
+      (1) ⇒ (4) is not covered.
+    checked: 2026-12-21
+
+ex:locally-convex-spaces:
+  - decl: [norm_withSeminorms, NormedSpace.toLocallyConvexSpace', Pi.locallyConvexSpace, withSeminorms_pi]
+    match: partial
+    note: >-
+      (1): the norm defines the topology, and normed spaces over a real normed
+      field are locally convex. (2): products of locally convex spaces are
+      locally convex, and a product of spaces whose topologies are defined by
+      seminorms has the topology defined by the seminorms composed with the
+      projections; the case of 𝔽^S follows. Metrizability for countable S is
+      not linked.
+    checked: 2026-12-21
+
+def:von-neumann-bounded:
+  - decl: [Bornology.IsVonNBounded, Bornology.isVonNBounded_iff]
+    match: definition
+    note: >-
+      IsVonNBounded 𝕜 B says that every neighbourhood of 0 absorbs B, over a
+      seminormed ring. Mathlib has no name for bounded linear maps: their
+      property is written ∀ s, IsVonNBounded 𝕜 s → IsVonNBounded 𝕜' (f '' s).
+    checked: 2026-12-21
+
+lem:bounded-scalars:
+  - decl: [Bornology.isVonNBounded_iff, absorbs_iff_norm]
+    match: partial
+    note: >-
+      Boundedness unfolded as in (1): for every neighbourhood V of 0 there is r
+      with B ⊆ c • V for all c of norm at least r. (2) and (3) are not stated.
+    checked: 2026-12-21
+
+prop:tvs-bounded-sets:
+  - decl: [Bornology.IsVonNBounded.subset, Bornology.IsVonNBounded.union, Bornology.isVonNBounded_iUnion, Set.Finite.isVonNBounded, Bornology.IsVonNBounded.add, Bornology.IsVonNBounded.neg, IsCompact.isVonNBounded, Bornology.IsVonNBounded.image]
+    match: same
+    note: >-
+      Images are under continuous semilinear maps; cB is the image under
+      multiplication by c. Finite sets, sums and compact sets need a normed
+      field and continuous addition or a topological vector space.
+    checked: 2026-12-21
+
+prop:bounded-closure:
+  - decl: Bornology.IsVonNBounded.closure
+    match: partial
+    note: >-
+      For spaces that are T1 and regular, that is, Hausdorff topological
+      vector spaces; the statement holds without the Hausdorff property.
+    checked: 2026-12-21
+
+prop:tvs-bounded-sequences:
+  - decl: [Bornology.IsVonNBounded.smul_tendsto_zero, Bornology.isVonNBounded_iff_smul_tendsto_zero]
+    match: general
+    note: >-
+      With filters in place of sequences. The first gives (1) ⇒ (2); the
+      second, over a nontrivially normed field with ContinuousSMul, says that B
+      is bounded if and only if ε • x tends to 0 for every family x in B, for
+      one fixed family of non-zero scalars ε tending to 0, which with
+      ε n = 1/n gives (1) ⇔ (3).
+    checked: 2026-12-21
+
+prop:bounded-seminorms:
+  - decl: [WithSeminorms.isVonNBounded_iff_seminorm_bounded, NormedSpace.isVonNBounded_iff]
+    match: same
+    note: >-
+      Over a nontrivially normed field, for any family of seminorms, separating
+      or not; in normed spaces von Neumann boundedness is metric boundedness.
+    checked: 2026-12-21
+
+thm:kolmogorov-normability:
+  - decl: [withSeminorms_iff_mem_nhds_isVonNBounded, WithSeminorms.separating_iff_T1]
+    match: partial
+    note: >-
+      For a given seminorm p over a nontrivially normed field: p defines the
+      topology if and only if its open unit ball is a bounded neighbourhood of
+      0, and then E is T1, so Hausdorff, if and only if p is a norm. That a
+      convex bounded neighbourhood of 0 yields such a seminorm, through its
+      Minkowski functional, is not stated.
+    checked: 2026-12-21
+
+prop:bounded-continuity:
+  - decl: [Bornology.IsVonNBounded.image, LinearMap.clmOfExistsBoundedImage, LinearMap.continuous_of_locally_bounded]
+    match: same
+    note: >-
+      For semilinear maps over nontrivially normed fields with ContinuousSMul.
+      (2) turns a linear map with a bounded image of a neighbourhood of 0 into
+      a continuous one; (3) assumes FirstCountableTopology E and topological
+      additive groups.
+    checked: 2026-12-21
+
+def:quasi-complete:
+  - decl: [TotallyBounded, IsComplete, QuasiCompleteSpace]
+    match: definition
+    note: >-
+      For uniform spaces: a topological vector space carries the uniform
+      structure of its additive group, in which TotallyBounded says that the
+      set lies in finitely many translates of each neighbourhood of 0 (the
+      centres need not lie in the set) and completeness is stated for Cauchy
+      filters, which is equivalent to Cauchy nets.
+      QuasiCompleteSpace 𝕜 E says that closed bounded sets are complete.
+    checked: 2026-12-21
+
+prop:quasi-complete:
+  - decl: [CauchySeq.totallyBounded_range, TotallyBounded.isVonNBounded]
+    match: partial
+    note: >-
+      The range of a Cauchy sequence is totally bounded, hence bounded, in a
+      uniform additive group with ContinuousSMul over a normed field, locally
+      convex or not: this is (3). (1) is an unnamed instance of Mathlib, and
+      (2) is not stated.
+    checked: 2026-12-21
+
+prop:tvs-totally-bounded-sets:
+  - decl: [IsCompact.totallyBounded, CauchySeq.totallyBounded_range, TotallyBounded.isVonNBounded, TotallyBounded.closure, TotallyBounded.subset, TotallyBounded.union, TotallyBounded.convexHull, TotallyBounded.isCompact_of_isComplete]
+    match: general
+    note: >-
+      In uniform spaces, without the Hausdorff property, except that bounded
+      sets are those of a uniform additive group with ContinuousSMul and
+      convex hulls are real convex hulls in a real locally convex space.
+    checked: 2026-12-21
+
+thm:quasi-complete-compact:
+  - decl: isCompact_closure_of_totallyBounded_quasiComplete
+    match: general
+    note: >-
+      For a uniform additive group with ContinuousSMul over a normed field that
+      is quasi-complete, Hausdorff and locally convex or not.
+    checked: 2026-12-21
+
+cor:closed-convex-hull-compact:
+  - decl: [IsCompact.totallyBounded, TotallyBounded.convexHull, isCompact_closure_of_totallyBounded_quasiComplete, closedConvexHull_eq_closure_convexHull]
+    match: general
+    note: >-
+      A compact set is totally bounded, so is its real convex hull in a real
+      locally convex space, and the closure of the hull is compact in a
+      quasi-complete space; a complex space is treated as a real one, with the
+      same bounded sets.
+    checked: 2026-12-21
+
+def:topological-dual:
+  - decl: [StrongDual, SeparatingDual]
+    match: definition
+    note: >-
+      StrongDual R M is the space M →L[R] R of continuous linear functionals,
+      over any topological semiring R; as a type it is the dual of the
+      statement, and Mathlib gives it the topology of bounded convergence.
+      SeparatingDual R V says that every nonzero vector is sent to a nonzero
+      scalar by some continuous linear functional, which is the separation of
+      points of the statement.
+    checked: 2026-12-21
+
+thm:locally-convex-hahn-banach:
+  - decl: [Module.Dual.exists_extension_of_le_seminorm, Module.Dual.exists_continuous_extension_of_le_seminorm, StrongDual.exists_extension]
+    match: partial
+    note: >-
+      Over a normed field with IsRCLikeNormedField, that is ℝ or ℂ, and for a
+      subspace S given as a Submodule. exists_extension_of_le_seminorm is the
+      algebraic part of (1): a linear g on S with ‖g x‖ ≤ p x extends to E
+      with the same bound, with no topology. exists_continuous_extension_of_le_seminorm
+      gives the continuous extension of (1) when p is continuous and E is a
+      PolynormableSpace, a space whose topology is defined by a family of
+      seminorms; the statement allows any topological vector space, where the
+      extension is continuous because it is dominated by p, and no declaration
+      states that case. StrongDual.exists_extension is (2) for polynormable
+      spaces, which over ℝ and ℂ are the locally convex spaces.
+    checked: 2026-12-21
+
+cor:separating-dual:
+  - decl: TauCeti.instSeparatingDualOfLocallyConvexSpace
+    source: tauceti
+    match: general
+    note: >-
+      Over ℝ or ℂ (RCLike 𝕜, with E also a real module through
+      IsScalarTower), for a topological additive group E with
+      ContinuousSMul 𝕜 E, LocallyConvexSpace ℝ E and T1Space E: E has a
+      separating dual. A topological vector space that is T1 is Hausdorff,
+      and the T1 hypothesis is weaker than the statement's. Mathlib has the
+      real case as an unnamed instance in
+      Mathlib/Analysis/LocallyConvex/SeparatingDual.lean.
+    checked: 2026-12-21
+
+thm:locally-convex-separation:
+  - decl: [RCLike.geometric_hahn_banach_open, RCLike.geometric_hahn_banach_compact_closed, RCLike.iInter_halfSpaces_eq']
+    match: general
+    note: >-
+      Over ℝ or ℂ (RCLike 𝕜, with E also a real module through
+      IsScalarTower), for a topological additive group E with
+      ContinuousSMul 𝕜 E; convexity is over ℝ, which is convexity over 𝕜.
+      geometric_hahn_banach_open is (1), with re (f a) < u ≤ re (f b), and
+      needs no local convexity. geometric_hahn_banach_compact_closed is (2),
+      with re (f a) < u < v < re (f b), and iInter_halfSpaces_eq' is (3), the
+      equality of a closed convex set with the intersection of the half-spaces
+      {re l ≤ c} that contain it; both ask LocallyConvexSpace ℝ E. None of the
+      three asks the sets to be non-empty.
+    checked: 2026-12-21
+
+cor:absolutely-convex-separation:
+  - decl: AbsConvex.exists_mem_polar_norm_apply_gt_one
+    source: tauceti
+    match: partial
+    note: >-
+      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E and
+      LocallyConvexSpace ℝ E: if s is non-empty and absolutely convex and x
+      lies outside the closure of s, some f in StrongDual.polar 𝕜 s, so with
+      ‖f y‖ ≤ 1 on s, has ‖f x‖ > 1. This is the last clause of the
+      statement, for the closure of any non-empty absolutely convex set; the
+      bound re (f x₀) > 1 is not stated.
+    checked: 2026-12-21
+
+def:dual-pair:
+  - decl: [WeakBilin, LinearMap.SeparatingLeft, LinearMap.SeparatingRight, WeakSpace, WeakDual]
+    match: definition
+    note: >-
+      A pairing is a bilinear map B : E →ₗ[𝕜] F →ₗ[𝕜] 𝕜, over a commutative
+      semiring 𝕜 with a topology. WeakBilin B is a type copy of E with
+      σ(E,F), the topology induced by x ↦ (y ↦ B x y) into the product
+      F → 𝕜; σ(F,E) is WeakBilin B.flip. SeparatingLeft B and
+      SeparatingRight B say that B separates the points of E and of F.
+      WeakSpace 𝕜 E and WeakDual 𝕜 E are E and its dual with the weak and the
+      weak* topologies, the weak topologies of the pairing of E with
+      StrongDual 𝕜 E.
+    checked: 2026-12-21
+
+prop:weak-topology:
+  - decl: [LinearMap.weakBilin_withSeminorms, LinearMap.hasBasis_weakBilin, WeakBilin.locallyConvexSpace, LinearMap.IsWeak.tendsto_iff_forall_eval_tendsto, LinearMap.IsWeak.continuous_iff, WeakDual.instT2Space, toWeakSpaceCLM]
+    match: partial
+    note: >-
+      Over a normed field. weakBilin_withSeminorms is (1): the topology of
+      WeakBilin B is defined by the seminorms x ↦ ‖B x y‖, and
+      hasBasis_weakBilin gives the basis of neighbourhoods of 0 by finite
+      suprema of their balls; WeakBilin.locallyConvexSpace also needs 𝕜 to be
+      a normed space over ℝ. IsWeak.continuous_iff is (3), for any topology
+      induced by a pairing. IsWeak.tendsto_iff_forall_eval_tendsto is (2), for
+      filters, under the hypothesis that B is injective, that is, that it
+      separates the points of E; the statement needs no such hypothesis. (4)
+      is not stated for general pairings: WeakDual.instT2Space gives the
+      Hausdorff property of the weak* topology when 𝕜 is Hausdorff, and the
+      continuous linear map toWeakSpaceCLM : E →L[𝕜] WeakSpace 𝕜 E says that
+      the weak topology is coarser than the topology of E.
+    checked: 2026-12-21
+
+lem:span-functionals:
+  - decl: [LinearMap.mem_span_iff_bound, mem_span_of_iInf_ker_le_ker]
+    match: partial
+    note: >-
+      mem_span_iff_bound, over a nontrivially normed field and for any family
+      of linear functionals, is (1) ⇔ (2), with the bound by c times the
+      supremum of finitely many of the |fᵢ|. mem_span_of_iInf_ker_le_ker,
+      over a field and for a finite family, is (3) ⇒ (1). The implication
+      (1) ⇒ (3) is not stated.
+    checked: 2026-12-21
+
+thm:weak-dual-representation:
+  - decl: [LinearMap.dualEmbedding_surjective, LinearMap.dualEmbedding_injective_of_separatingRight, LinearMap.rightDualEquiv]
+    match: general
+    note: >-
+      Over a nontrivially normed field. For a pairing B, the map
+      IsWeak.eval (WeakBilin.pairing B), which sends y to the continuous
+      functional x ↦ B x y on WeakBilin B, is surjective onto
+      StrongDual 𝕜 (WeakBilin B), and injective when B separates the points
+      of F (SeparatingRight); rightDualEquiv is the resulting linear
+      equivalence F ≃ₗ[𝕜] StrongDual 𝕜 (WeakBilin B). The weak and weak*
+      topologies are the cases WeakSpace and WeakDual, which are WeakBilin of
+      the pairing of E with its dual and of its flip.
+    checked: 2026-12-21
+
+def:polar:
+  - decl: [LinearMap.polar, StrongDual.polar]
+    match: definition
+    note: >-
+      For a bilinear map B over a normed commutative ring, B.polar s is
+      {y | ∀ x ∈ s, ‖B x y‖ ≤ 1}, and the polar of a subset of F is
+      B.flip.polar. StrongDual.polar 𝕜 s is the polar of s ⊆ E in the dual,
+      for the pairing topDualPairing 𝕜 E; the bipolar of s is
+      (topDualPairing 𝕜 E).polar (StrongDual.polar 𝕜 s).
+    checked: 2026-12-21
+
+prop:polar-properties:
+  - decl: [LinearMap.subset_bipolar, LinearMap.tripolar_eq_polar, LinearMap.polar_antitone, LinearMap.polar_iUnion, LinearMap.polar_AbsConvex, LinearMap.zero_mem_polar, LinearMap.polar_isClosed, LinearMap.polar_empty, LinearMap.polar_zero, LinearMap.polar_subMulAction, LinearMap.polar_univ]
+    match: general
+    note: >-
+      Over a normed commutative ring unless said otherwise. (1) is
+      subset_bipolar and tripolar_eq_polar; (2) is polar_antitone and
+      polar_iUnion. (3) is polar_AbsConvex, over ℝ or ℂ, zero_mem_polar and
+      polar_isClosed, which is closedness in WeakBilin B.flip, that is for
+      σ(F,E). (4) is polar_empty, polar_zero, polar_subMulAction, which over
+      a nontrivially normed field computes the polar of any set closed under
+      scalar multiplication, a subspace for instance, as
+      {y | ∀ x ∈ m, B x y = 0}, and polar_univ, which gives E° = {0} when B
+      separates the points of F (SeparatingRight).
+    checked: 2026-12-21
+
+thm:bipolar:
+  - decl: [StrongDual.bipolar_eq_closedAbsConvexHull, AbsConvex.bipolar_eq_closure]
+    source: tauceti
+    match: same
+    note: >-
+      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E and
+      LocallyConvexSpace ℝ E. bipolar_eq_closedAbsConvexHull: the bipolar of
+      any s ⊆ E, the empty set included, is closedAbsConvexHull 𝕜 (insert 0 s).
+      bipolar_eq_closure: the bipolar of a non-empty absolutely convex s is
+      its closure, so s itself when s is closed.
+    checked: 2026-12-21
+
+thm:tvs-banach-alaoglu:
+  - decl: WeakDual.isCompact_polar
+    match: partial
+    note: >-
+      For a seminormed space E over a nontrivially normed field with
+      ProperSpace 𝕜, such as ℝ or ℂ: the polar in WeakDual 𝕜 E of a
+      neighbourhood of 0 in E is compact. Topological vector spaces that are
+      not normed are not covered.
+    checked: 2026-12-21
+
+thm:locally-convex-mazur:
+  - decl: Convex.toWeakSpace_closure
+    match: same
+    note: >-
+      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E and
+      LocallyConvexSpace ℝ E: for a convex s, toWeakSpace maps the closure of
+      s onto the closure of its image in WeakSpace 𝕜 E, that is its weak
+      closure. Convexity is over ℝ, which is convexity over 𝕜.
+    checked: 2026-12-21
+
+cor:weak-convex-combinations:
+  - decl: TauCeti.exists_tendsto_sum_smul_of_tendsto_weak
+    source: tauceti
+    match: general
+    note: >-
+      Over ℝ or ℂ, for E with IsTopologicalAddGroup, ContinuousSMul 𝕜 E and
+      LocallyConvexSpace ℝ E, and a sequence u converging weakly to x, that
+      is with toWeakSpace 𝕜 E ∘ u converging to toWeakSpace 𝕜 E x, when 𝓝 x
+      is countably generated: there are finite sets s n and real weights
+      w n i ≥ 0 summing to 1 such that ∑ i ∈ s n, w n i • u (n + i)
+      converges to x. The n-th combination uses only terms from u n on.
+    checked: 2026-12-21
+
+def:barrelled-space:
+  - decl: [BarrelledSpace, LowerSemicontinuous, lowerSemicontinuous_iff_isClosed_preimage]
+    match: definition
+    note: >-
+      BarrelledSpace 𝕜 E, over any seminormed ring, says that every lower
+      semicontinuous seminorm on E is continuous, as in the statement.
+      LowerSemicontinuous is the pointwise definition, which
+      lowerSemicontinuous_iff_isClosed_preimage shows equivalent to the
+      closedness of the sets {p ≤ t}. Mathlib has no notion of barrel, and its
+      docstring notes that the definition by seminorms works over any
+      nontrivially normed field.
+    checked: 2026-12-21
+
+prop:barrels:
+  - decl: [LowerSemicontinuous.isClosed_preimage, Seminorm.closedBall_zero_eq, Seminorm.convex_closedBall, Seminorm.balanced_closedBall_zero, Seminorm.absorbent_closedBall_zero]
+    match: partial
+    note: >-
+      These give (1): for a seminorm p, closedBall p 0 1 is {p ≤ 1}, it is
+      closed when p is lower semicontinuous, and it is convex (over ℝ),
+      balanced and absorbent. (2) and (3) are not stated: Mathlib defines
+      barrelled spaces by seminorms and has no barrels.
+    checked: 2026-12-21
+
+thm:baire-barrelled:
+  - decl: [BaireSpace.instBarrelledSpace, BaireSpace.of_completelyPseudoMetrizable]
+    match: general
+    note: >-
+      Over a nontrivially normed field: a topological additive group E with
+      ContinuousConstSMul 𝕜 E that is a Baire space is barrelled. The
+      instance BaireSpace.of_completelyPseudoMetrizable makes every completely
+      pseudo-metrizable space a Baire space, which covers Fréchet and Banach
+      spaces.
+    checked: 2026-12-21
+  - decl: [Absorbent.interior_nonempty]
+    match: related
+    note: >-
+      The step of the proof that uses the hypothesis: a closed absorbent set in a nonempty Baire space has
+      nonempty interior, here for the action of a group with zero, such as a field.
+    checked: 2026-12-22
+
+thm:barrelled-banach-steinhaus:
+  - decl: [PolynormableSpace.banach_steinhaus, WithSeminorms.banach_steinhaus]
+    match: general
+    note: >-
+      Over nontrivially normed fields, for continuous semilinear maps
+      𝓕 i : E →SL[σ₁₂] F with σ₁₂ isometric. E carries a uniform structure
+      making it a uniform additive group, as the translation-invariant
+      uniformity of any topological vector space does, with ContinuousSMul
+      and BarrelledSpace; F is a uniform additive group that is a
+      PolynormableSpace, which over ℝ and ℂ means locally convex.
+      PolynormableSpace.banach_steinhaus: if every set {𝓕 i x} is von
+      Neumann bounded, the family is UniformEquicontinuous, which for linear
+      maps is the equicontinuity of the statement. WithSeminorms.banach_steinhaus
+      is the same with the boundedness given by seminorms.
+    checked: 2026-12-21
+
+cor:barrelled-pointwise-limit:
+  - decl: continuousLinearMapOfTendsto
+    match: general
+    note: >-
+      With E and F as for PolynormableSpace.banach_steinhaus, F also T2 and
+      with ContinuousSMul: if g : α → E →SL[σ₁₂] F converges pointwise to a
+      function f along a countably generated non-trivial filter, for instance
+      atTop on ℕ, then continuousLinearMapOfTendsto is a continuous semilinear
+      map whose underlying function is f.
+    checked: 2026-12-21
+
+def:s-topology:
+  - decl: [UniformConvergenceCLM, PointwiseConvergenceCLM, CompactConvergenceCLM, ContinuousLinearMap.topologicalSpace]
+    match: definition
+    note: >-
+      Over normed fields and for semilinear maps. UniformConvergenceCLM σ F 𝔖,
+      written E →SLᵤ[σ, 𝔖] F, is a type copy of E →SL[σ] F with the topology
+      of uniform convergence on the members of 𝔖, induced from UniformOnFun,
+      for any family 𝔖 and any topological additive group F; Mathlib does not
+      ask 𝔖 to be non-empty, directed or made of bounded sets.
+      PointwiseConvergenceCLM (E →SLₚₜ[σ] F) and CompactConvergenceCLM
+      (E →SL_c[σ] F) take for 𝔖 the finite and the compact sets. The instance
+      ContinuousLinearMap.topologicalSpace gives E →SL[σ] F itself, and so
+      StrongDual, the topology of uniform convergence on von Neumann bounded
+      sets.
+    checked: 2026-12-21
+
+prop:s-topology:
+  - decl: [UniformConvergenceCLM.locallyConvexSpace, PointwiseConvergenceCLM.withSeminorms, UniformConvergenceCLM.tendsto_iff_tendstoUniformlyOn, UniformConvergenceCLM.t2Space, UniformConvergenceCLM.topologicalSpace_mono, PointwiseConvergenceCLM.equivWeakDual]
+    match: partial
+    note: >-
+      For general 𝔖 only the local convexity of (1) is stated:
+      locallyConvexSpace, for a non-empty directed 𝔖 and a locally convex F.
+      The seminorms are stated only for pointwise convergence into a normed
+      space, by PointwiseConvergenceCLM.withSeminorms. (2) is
+      tendsto_iff_tendstoUniformlyOn, for filters and the uniformity of a
+      uniform additive group F. (3) is t2Space, when ⋃₀ 𝔖 = univ and F is T2.
+      (4) is topologicalSpace_mono: if 𝔖₂ ⊆ 𝔖₁, the topology for 𝔖₁ is
+      finer, which Mathlib's order writes ≤. (5) is equivWeakDual, a
+      continuous linear equivalence E →Lₚₜ[𝕜] 𝕜 ≃L[𝕜] WeakDual 𝕜 E that is
+      the identity on functionals.
+    checked: 2026-12-21
+
+def:montel-space:
+  - decl: MontelSpace
+    match: definition
+    note: >-
+      MontelSpace 𝕜 E is the Heine–Borel property alone: every closed von
+      Neumann bounded set is compact. Its docstring notes that the usual
+      definition of a Montel space adds BarrelledSpace 𝕜 E; with
+      LocallyConvexSpace and T2Space as well, these classes give the Montel
+      spaces of the statement.
+    checked: 2026-12-21
+
+prop:heine-borel-normed:
+  - decl: MontelSpace.finiteDimensional_of_normedSpace
+    match: partial
+    note: >-
+      Over a complete nontrivially normed field, a normed space with the
+      Heine–Borel property (MontelSpace) is finite-dimensional. The converse
+      is not stated as a MontelSpace instance; FiniteDimensional.proper gives
+      that a finite-dimensional normed space over ℝ or ℂ is proper.
+    checked: 2026-12-21
+
+prop:heine-borel-permanence:
+  - decl: [MontelSpace.of_isClosedEmbedding, MontelSpace.pi]
+    source: tauceti
+    match: general
+    note: >-
+      Over a normed field. of_isClosedEmbedding: if a continuous linear map
+      E →L[𝕜] F into a space with the Heine–Borel property is a closed
+      embedding, E has the property; the inclusion of a closed subspace is
+      such a map, which gives (1). pi is (2) for products of topological
+      additive groups with ContinuousConstSMul that are T1, which for
+      topological vector spaces is the Hausdorff property.
+    checked: 2026-12-21
+
+prop:montel-compact-convergence:
+  - decl: ContinuousLinearEquiv.toCompactConvergenceCLM
+    match: general
+    note: >-
+      Over normed fields and for semilinear maps: for a T1 topological vector
+      space E with the Heine–Borel property (MontelSpace) and any topological
+      vector space F, the identity is a continuous linear equivalence between
+      E →SL[σ] F, with the topology of bounded convergence, and E →SL_c[σ] F.
+      F need not be locally convex.
+    checked: 2026-12-21
+
+thm:separation:
+  - decl: [RCLike.geometric_hahn_banach_open, RCLike.geometric_hahn_banach_closed_compact]
+    match: general
+    note: >-
+      Over ℝ or ℂ, for topological vector spaces, locally convex for the
+      second declaration, which normed spaces are. geometric_hahn_banach_open
+      gives (1) when A is open, with re (f a) < u ≤ re (f b); f ≠ 0 because
+      A and B are non-empty, and the case B open is the same declaration
+      applied to B and A, with −f. geometric_hahn_banach_closed_compact gives
+      (2) with re (f a) < u < v < re (f b): take α = (u + v)/2 and
+      ε = (v − u)/2.
+    checked: 2026-12-21
+
+thm:mazur:
+  - decl: [Convex.toWeakSpace_closure, WeakDual.isClosed_closedBall]
+    match: partial
+    note: >-
+      Over ℝ or ℂ, for locally convex spaces, normed ones included:
+      Convex.toWeakSpace_closure says that the weak closure of a convex set is
+      its closure, which gives the first assertion. WeakDual.isClosed_closedBall
+      says that closed balls of the dual are weak* closed. The convex
+      combinations are in Tau Ceti.
+    checked: 2026-12-21
+  - decl: TauCeti.exists_tendsto_sum_smul_of_tendsto_weak
+    source: tauceti
+    match: partial
+    note: >-
+      The second assertion: for a sequence converging weakly to x in a locally
+      convex space where 𝓝 x is countably generated, normed spaces included,
+      convex combinations of terms of the sequence converge to x.
+    checked: 2026-12-21
+
+def:weak-topology:
+  - decl: [WeakSpace, toWeakSpace]
+    match: definition
+    note: >-
+      WeakSpace 𝕜 E is a type copy of E with the coarsest topology making
+      every continuous linear functional continuous, and toWeakSpace the
+      identity E ≃ₗ[𝕜] WeakSpace 𝕜 E. WeakSpace 𝕜 E is WeakBilin of the
+      pairing of E with its dual, so LinearMap.hasBasis_weakBilin gives the
+      neighbourhood base, and LinearMap.IsWeak.tendsto_iff_forall_eval_tendsto
+      the convergence of sequences.
+    checked: 2026-12-21
+
+def:weak-star-topology:
+  - decl: WeakDual
+    match: definition
+    note: >-
+      WeakDual 𝕜 E is a type copy of the dual of E with the coarsest topology
+      making every evaluation continuous; WeakDual.tendsto_iff_forall_eval_tendsto
+      characterises convergence, for filters and so for nets. The comparison
+      with σ(X*,X**) is not stated.
+    checked: 2026-12-21

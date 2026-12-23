@@ -1,11 +1,11 @@
 """Suggest declarations to link, for whoever checks the links: statements of the
 encyclopaedia without a link whose name matches an entry of Mathlib's lists of
-theorems (formal/vendor/mathlib/docs/100.yaml and 1000.yaml), and, given a Mathlib
-checkout, declarations that Mathlib itself tags with the Wikidata item of such an
-entry (@[wikidata Q...]). A suggestion is only a lead: link a declaration only
-after reading it against the statement (formal/README.md).
+theorems (docs/100.yaml and docs/1000.yaml of a Mathlib checkout, read at its commit;
+ModernMath keeps no copy of them), and declarations that Mathlib itself tags with the
+Wikidata item of such an entry (@[wikidata Q...]). A suggestion is only a lead: link a
+declaration only after reading it against the statement (formal/README.md).
 
-    python3 formal/tools/suggest.py [mathlib-checkout] > candidates.md
+    python3 formal/tools/suggest.py <mathlib-checkout> > candidates.md
 """
 import re
 import subprocess
@@ -33,20 +33,23 @@ def words(title):
 
 
 def main():
+    if len(sys.argv) != 2:
+        sys.exit(__doc__)
+    repo = sys.argv[1]
     latex = formal.ROOT / "latex"
     linked = set(formal.links())
     entries = {}
     for name in ("100", "1000"):
-        doc = yaml.safe_load((formal.FORMAL / "vendor" / "mathlib" / "docs" / f"{name}.yaml").read_text(encoding="utf-8"))
-        for key, e in doc.items():
+        text = subprocess.run(["git", "-C", repo, "show", f"HEAD:docs/{name}.yaml"],
+                              capture_output=True, text=True, encoding="utf-8", check=True).stdout
+        for key, e in (yaml.safe_load(text) or {}).items():
             entries.setdefault(words(e["title"]), []).append((name, str(key), e))
     tagged = {}
-    if len(sys.argv) > 1:
-        out = subprocess.run(["grep", "-rnoE", r"wikidata Q[0-9]+", "Mathlib"], cwd=sys.argv[1],
-                             capture_output=True, text=True).stdout
-        for line in out.splitlines():
-            path, n, q = line.split(":", 2)
-            tagged.setdefault(q.split()[1], []).append(f"{path}:{n}")
+    out = subprocess.run(["grep", "-rnoE", r"wikidata Q[0-9]+", "Mathlib"], cwd=repo,
+                         capture_output=True, text=True).stdout
+    for line in out.splitlines():
+        path, n, q = line.split(":", 2)
+        tagged.setdefault(q.split()[1], []).append(f"{path}:{n}")
     print("| Statement | Part | Mathlib list entry | Declaration | Tagged in Mathlib |")
     print("|---|---|---|---|---|")
     for stem in layout.stems(latex):

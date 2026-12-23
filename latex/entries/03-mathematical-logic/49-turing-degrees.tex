@@ -22,8 +22,8 @@ equivalence with that of Section~\ref{sec:computability-relations}. The Turing d
 bound (Theorem~\ref{thm:turing-join}). Every degree has only countably many degrees
 below it, there are uncountably many degrees, and none of them is maximal
 (Corollary~\ref{cor:turing-degrees-size}). Example~\ref{ex:halting-degree} gives a
-degree above the least one, and Remark~\ref{rem:turing-degrees-history} collects some
-history.
+degree above the least one, and Remark~\ref{rem:turing-degrees-history} describes the
+jump, which gives a larger degree explicitly.
 
 The pairing function $\mathbb{N}\times\mathbb{N}\to\mathbb{N}$,
 $(m,n)\mapsto\langle m,n\rangle$, is the bijection of
@@ -67,9 +67,8 @@ $\{g\}$, and for a set $A\subseteq\mathbb{N}$, \emph{recursive in $A$} means rec
 $\chi_A$. A set is recursive in $\mathcal{O}$ if its characteristic function is.
 \end{definition}
 
-For $\mathcal{O}=\{g\}$ this is \cite[Definition~II.3.5]{Odifreddi1989}. Another definition
-uses Turing machines with an oracle tape, on which the characteristic function of the
-oracle is written \cite[Definitions~3.2.1 and~3.2.2]{Soare2016}.
+Another definition uses Turing machines with an oracle tape, on which the characteristic
+function of the oracle is written.
 
 \begin{proposition}[Basic properties]\label{prop:recursive-in-basic}
 \uses{def:recursive-in, def:partial-recursive, def:primitive-recursive}
@@ -218,9 +217,9 @@ $\mathcal{O}$.
 
 \begin{definition}[Turing reducibility and Turing equivalence]\label{def:turing-reducibility}
 \uses{def:recursive-in}
+\source{\cite[Definitions~II.3.2 and~II.3.5]{Odifreddi1989}}
 Let $f,g\colon\subseteq\mathbb{N}\to\mathbb{N}$ be partial functions. The partial function
-$f$ is \emph{Turing reducible} to $g$, in symbols $f\leq_Tg$, if $f$ is recursive in $g$
-\cite[Definitions~II.3.2 and~II.3.5]{Odifreddi1989}. The partial functions $f$ and $g$ are
+$f$ is \emph{Turing reducible} to $g$, in symbols $f\leq_Tg$, if $f$ is recursive in $g$. The partial functions $f$ and $g$ are
 \emph{Turing equivalent}, in symbols $f\equiv_Tg$, if $f\leq_Tg$ and $g\leq_Tf$. For sets
 $A,B\subseteq\mathbb{N}$, $A\leq_TB$ means $\chi_A\leq_T\chi_B$, and $A\equiv_TB$ means
 $\chi_A\equiv_T\chi_B$; mixed expressions such as $f\leq_TB$ are understood in the same way.
@@ -254,14 +253,15 @@ definition.
 
 \begin{proposition}[Functions, graphs and sets]\label{prop:turing-sets-functions}
 \uses{def:turing-reducibility, def:computable-set, def:many-one-reducibility, def:pairing-function}
+\source{\cite[Exercises~II.3.4]{Odifreddi1989}; \cite[Section~11.8]{Avigad2023};
+  \cite[Proposition~11.8.3]{Avigad2023}}
 Let $A,B\subseteq\mathbb{N}$.
 \begin{enumerate}
 \item Every total function $f\colon\mathbb{N}\to\mathbb{N}$ is Turing equivalent to the set
-  $G_f=\{\langle x,y\rangle:f(x)=y\}$ \cite[Exercises~II.3.4]{Odifreddi1989}.
-\item If $A$ is many-one reducible to $B$, then $A\leq_TB$ \cite[Section~11.8]{Avigad2023}.
-\item $A\equiv_T\mathbb{N}\setminus A$ \cite[Section~11.8]{Avigad2023}.
-\item If $B$ is computable and $A\leq_TB$, then $A$ is computable
-  \cite[Proposition~11.8.3]{Avigad2023}. If $A$ is computable, then
+  $G_f=\{\langle x,y\rangle:f(x)=y\}$.
+\item If $A$ is many-one reducible to $B$, then $A\leq_TB$.
+\item $A\equiv_T\mathbb{N}\setminus A$.
+\item If $B$ is computable and $A\leq_TB$, then $A$ is computable. If $A$ is computable, then
   $A\leq_Tg$ for every partial function $g\colon\subseteq\mathbb{N}\to\mathbb{N}$.
 \end{enumerate}
 \end{proposition}
@@ -291,10 +291,11 @@ The second claim is Theorem~\ref{thm:turing-preorder}(3) for $f=\chi_A$.
 \end{proof}
 
 By Proposition~\ref{prop:turing-sets-functions}(1), questions about Turing reducibility of
-total functions can be reduced to sets \cite[Definition~3.2.2(vi)]{Soare2016}.
+total functions can be reduced to sets.
 
 \begin{remark}[Total and partial functions]\label{rem:turing-total-functions}
 \uses{def:turing-reducibility, def:turing-equivalence}
+\source{\cite[Definition~II.3.3]{Odifreddi1989}}
 Points of $2^{\mathbb{N}}$ are total functions from $\mathbb{N}$ to $\{0,1\}$, and for them
 the relation $\leq_T$ of Definition~\ref{def:turing-reducibility} is the relation ``$x$ is
 recursive in $y$'' of Definition~\ref{def:turing-equivalence}. So the equivalence relation
@@ -302,11 +303,11 @@ $\equiv_T$ on $2^{\mathbb{N}}$ studied in Section~\ref{sec:computability-relatio
 restriction of the Turing equivalence of this entry to $2^{\mathbb{N}}$: the class of
 $x\in2^{\mathbb{N}}$ is the set of the elements of $2^{\mathbb{N}}$ that are Turing equivalent
 to $x$, and these classes correspond to the Turing degrees of sets of natural numbers. In this
-entry, as in Mathlib, the oracles and the functions compared may be partial. If the value
+entry the oracles and the functions compared may be partial. If the value
 $g(n)$ of a partial oracle is asked for and $g(n)\uparrow$, then the computation has no
 result, and nothing is learned from it; this is the effect of the convention that a composite
 expression is defined only if all its parts are. The classical theory of the Turing degrees
-is about total functions \cite[Definition~II.3.3]{Odifreddi1989}.
+is about total functions.
 \end{remark}
 
 \begin{definition}[Turing degree]\label{def:turing-degree}
@@ -342,6 +343,8 @@ Theorem~\ref{thm:turing-preorder}(4).
 
 \begin{theorem}[Joins]\label{thm:turing-join}
 \uses{def:turing-degree, def:pairing-function}
+\source{\cite[Proposition~V.1.2]{Odifreddi1989};
+  \cite[Definition~3.4.1(v) and Exercise~3.4.6]{Soare2016}}
 For partial functions $f,g\colon\subseteq\mathbb{N}\to\mathbb{N}$ let $f\oplus g$ be the
 partial function with $(f\oplus g)(2n)\simeq f(n)$ and $(f\oplus g)(2n+1)\simeq g(n)$ for all
 $n\in\mathbb{N}$.
@@ -350,8 +353,6 @@ $n\in\mathbb{N}$.
   $\mathcal{D}$. So any two Turing degrees have a least upper bound.
 \item Every countable set of Turing degrees has an upper bound in $\mathcal{D}$.
 \end{enumerate}
-For the degrees of sets, (1) is \cite[Proposition~V.1.2]{Odifreddi1989} and
-\cite[Definition~3.4.1(v) and Exercise~3.4.6]{Soare2016}.
 \end{theorem}
 
 \begin{proof}
@@ -379,6 +380,7 @@ therefore again the degree of a set.
 
 \begin{corollary}[Number of degrees]\label{cor:turing-degrees-size}
 \uses{def:turing-degree}
+\source{\cite[Proposition~V.1.12]{Odifreddi1989}}
 \begin{enumerate}
 \item For every Turing degree $d$ the set $\{e\in\mathcal{D}:e\leq d\}$ is countable, and $d$
   is a countable set of partial functions.
@@ -387,9 +389,6 @@ therefore again the degree of a set.
   $\deg(A)\not\leq d$, and there is a Turing degree $e$ with $d<e$. So $\mathcal{D}$ has no
   maximal element.
 \end{enumerate}
-For the degrees of total functions this is contained in
-\cite[Proposition~V.1.12]{Odifreddi1989} and its proof, where the proposition is attributed
-to Kleene and Post.
 \end{corollary}
 
 \begin{proof}
@@ -423,27 +422,62 @@ Proposition~\ref{prop:turing-sets-functions}(2) fails, and a degree can contain 
 enumerable and sets that are not.
 \end{example}
 
-\begin{remark}[History]\label{rem:turing-degrees-history}
+\begin{remark}[The jump]\label{rem:turing-degrees-history}
 \uses{thm:turing-join, cor:turing-degrees-size}
-Odifreddi attributes the definition of the functions recursive in a function to Turing
-(1939), who also introduced the word oracle, and the notion of degree to Post (1948)
-\cite[Definitions~II.3.1 and~II.3.3]{Odifreddi1989}. The classical form of the results on
-the order is a proposition of Kleene and Post (1954): the degrees of total functions are an
-upper semilattice of the cardinality of the continuum with a least and no maximal element, and
-every degree has at most countably many predecessors
-\cite[Proposition~V.1.12]{Odifreddi1989}. The proof given there that no degree is maximal uses
-the \emph{jump} of a set $A$, the halting problem for computations with the oracle $A$, whose
-degree is larger than that of $A$; it gives an explicit larger degree, where
-Corollary~\ref{cor:turing-degrees-size} uses a counting argument. The jump is not formalised
-in Mathlib. In the order of the degrees of total functions, two degrees need not have a greatest
-lower bound \cite[p.~449]{Odifreddi1989}.
+\source{\cite[Definitions~II.3.1 and~II.3.3]{Odifreddi1989};
+  \cite[Proposition~V.1.12]{Odifreddi1989}; \cite[p.~449]{Odifreddi1989}}
+With total functions in place of partial ones, the degrees are an upper semilattice of the
+cardinality of the continuum with a least and no maximal element, and every degree has at most
+countably many predecessors. That no degree is maximal can also be proved with the \emph{jump} of a set $A$,
+the halting problem for computations with the oracle $A$, whose degree is larger than that of
+$A$; it gives an explicit larger degree, where Corollary~\ref{cor:turing-degrees-size} uses a
+counting argument. In the order of the degrees of total functions, two degrees need not have a
+greatest lower bound.
 \end{remark}
+
+\history
+
+Computation with an oracle first appears in Turing's dissertation, printed in 1939. A machine is
+supplied there with an unspecified means of answering certain questions on natural numbers, which
+Turing called an oracle \cite[Section~4]{Turing1939}. The device served to find a problem of a more
+complicated form than those which the rest of the paper treats, and Turing showed that the halting
+problem for machines with an oracle cannot be solved with that oracle
+\cite[Section~17.4]{Soare2016}. Odifreddi attributes to this paper the definition of the functions
+recursive in a given function \cite[Definition~II.3.1]{Odifreddi1989}.
+
+Post took the idea up in 1944, and proposed to say that two unsolvable problems have the same degree
+of unsolvability when each can be reduced to the other, and asked whether there are different
+degrees among the enumerable sets that are not computable \cite{Post1944}. The Turing degrees as
+classes of an equivalence relation are attributed to a note of Post of 1948
+\cite[Definition~II.3.3]{Odifreddi1989}. Post, who died in 1954, had handed the notes to Kleene,
+and the joint paper of that year is the first systematic study of the order of the degrees
+\cite{KleenePost1954}. It contains the results on the order for total functions that
+Remark~\ref{rem:turing-degrees-history} lists \cite[Proposition~V.1.12]{Odifreddi1989} and develops
+the properties of the jump \cite[Section~17.5.4]{Soare2016}. Post's question was answered by Muchnik
+in 1956 \cite{Muchnik1956} and by Friedberg in 1957 \cite{Friedberg1957}, independently: there are
+enumerable sets neither of which is recursive in the other. That two degrees need not have a
+greatest lower bound is a theorem of Kleene, Post and Spector \cite[Theorem~V.4.7]{Odifreddi1989}.
+
+The definition of Turing reducibility for partial functions follows Odifreddi, who first treats
+total functions \cite[Definition~II.3.2]{Odifreddi1989} and then partial oracles
+\cite[Definition~II.3.5]{Odifreddi1989}. The classical theory is about total functions, and Soare
+defines reducibility for sets, by Turing machines with an oracle tape
+\cite[Definitions~3.2.1 and~3.2.2]{Soare2016}; the case of a total function is reduced to that of
+its graph \cite[Definition~3.2.2(vi)]{Soare2016}. For the degrees of sets, the join of
+Theorem~\ref{thm:turing-join} is in
+\cite[Definition~V.1.1 and Proposition~V.1.2, p.~449]{Odifreddi1989} and in
+\cite[Definition~3.4.1(v) and Exercise~3.4.6]{Soare2016}, and
+Corollary~\ref{cor:turing-degrees-size} is contained in \cite[Proposition~V.1.12]{Odifreddi1989} and
+its proof. For Proposition~\ref{prop:turing-sets-functions} see also Section~11.8 of Avigad's book
+\cite{Avigad2023}.
 
 % formalisation-note
 
 The definitions and the statements on reducibility of this entry are formalised in
 Mathlib, in the files \texttt{Mathlib/Computability/RecursiveIn.lean} and
-\texttt{Mathlib/Computability/TuringDegree.lean} (by Tanner Duve and Elan Roth).
+\texttt{Mathlib/Computability/TuringDegree.lean} (by Tanner Duve and Elan Roth). There, as in
+this entry, the oracles and the functions compared may be partial.
 Propositions~\ref{prop:relative-cases}, \ref{prop:oracles-finite-countable}
 and~\ref{prop:turing-sets-functions}, Theorem~\ref{thm:turing-join} and
-Corollary~\ref{cor:turing-degrees-size} are not in Mathlib.
+Corollary~\ref{cor:turing-degrees-size} are not in Mathlib, and neither is the jump of
+Remark~\ref{rem:turing-degrees-history}.

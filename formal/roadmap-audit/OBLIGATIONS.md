@@ -14,13 +14,13 @@ has 45 sub-areas, 274 roadmaps and 3,101 sections. Its written *Needs* still agr
 the source graph: 8,158 dependencies, none omitted, none to a later layer, and no cycle.
 Tau Ceti's reader finds the same 7,282 edges as ModernMath's. A1, B2 and the counts in
 D1 give the figures of that check. A2, A3 and B1 were unchanged, and the other items were
-not rechecked. B1, C1 and C2 have since been closed.
+not rechecked. A1, B1, C1 and C2 have since been closed.
 
 ## A. Layer ordering
 
-**A1. Fifteen entries have no section at all (advisory `unbuilt`).** Every statement of
-these entries is either supplied by Mathlib or Tau Ceti, or prose, so their roadmaps are
-text only:
+**A1. Fifteen entries have no section at all (advisory `unbuilt`; closed on 22 December
+2026).** Every statement of these entries is either supplied by Mathlib or Tau Ceti, or
+prose, so their roadmaps are text only:
 
 | Entry | Layer 1 size (characters) | Tau Ceti `check_sections` |
 | --- | ---: | --- |
@@ -49,6 +49,17 @@ the Polish trial. *To close:* decide whether a roadmap with nothing to formalise
 exported at all (or filed under `Completed/`), or what its sections are. This is a
 policy decision for the maintainers; the exporter reports it and does not invent
 sections.
+
+*Closed:* the maintainers decided that a roadmap with nothing to formalise is not
+exported. The exporter leaves such an entry out, prints it, and lists it in the report
+under `left_out` with its supplied statements (LEAN-PLAN.md, "Exporting to Tau Ceti as
+roadmaps"). On `main` at `483bc9c` there are 35 of them, 34 supplied in full and one of
+prose only (06-groups-and-actions). The whole-corpus export goes from 313 roadmaps to
+278, and from 50 sub-areas to 46: 37Cxx, 54Axx, 54Bxx and 54Cxx have nothing to
+formalise. Its 3,216 sections, their *Needs* and the 7,790 edges that Tau Ceti's reader
+finds are the same as before. `check_sections.py`, which found 11 UNSECTIONED layers,
+finds none. The text of four roadmaps referred to entries left out, and now links to
+their pages.
 
 **A2. Seven groups of subsections need each other (advisory `divided`).** No section
 needs itself (no section cycle anywhere in the corpus), so each group was divided into
@@ -124,8 +135,9 @@ the other is named `CompactOperators` again.
 inventory, `formal/data/tauceti.json` (this item first called the folder
 `formal/inventories/`), recorded no axioms for its declarations, then 62 and now 81, and the
 exporter took a missing record for an empty one. They now have a Lean shard,
-`formal/data/tauceti-lean.json`, written as `mathlib-lean.json` is: signature, axioms
-(`#print axioms`) and dependencies, read with Lean 4.37.0-rc1 at Tau Ceti `860c6c9`, and again
+`formal/data/tauceti-lean.json`, written as `mathlib-lean.json` is: signature (dropped from
+both since: formal/README.md, "Credits and licences"), axioms (`#print axioms`) and
+dependencies, read with Lean 4.37.0-rc1 at Tau Ceti `860c6c9`, and again
 at the new pin `f98bd9c3c` (C2) with the same result, by `formal/lean/Extract.lean` through `formal/tools/lean_data.py input tauceti` and
 `output tauceti` ([TAUCETI-PIN.md](TAUCETI-PIN.md)). Lean found all 81. 74 rest on `propext`,
 `Classical.choice` and `Quot.sound`, one on `propext` and `Quot.sound`, one on `Quot.sound`
@@ -139,10 +151,11 @@ as `...Ultraproduct.structure`, the key of `mathlib-lean.json`. `lean_data.py` n
 shards by the spelling of the links; the Mathlib declarations were read again with Lean
 (at `9a422c5`, outside the workflow), and the new `mathlib-lean.json` differs from the old
 only in that key and the 23 `uses_linked` lists that name it. All 659 covering links to
-Mathlib and 20 to Tau Ceti pass the check, as before. *Still open:* no workflow writes the
-Tau Ceti shard. It must be written again by hand (formal/README.md, "Mathlib first, then
-Tau Ceti") when the links to Tau Ceti or its pin change; until then a new covering link to
-Tau Ceti is not accepted as a supplier.
+Mathlib and 20 to Tau Ceti pass the check, as before. Since 22 December 2026 the workflow
+that writes the Mathlib shard writes the Tau Ceti shard too (`extract-tauceti` in
+`.github/workflows/formal.yml`), when the links, the pins or `formal/data/tauceti.json`
+change. As for Mathlib, its artifact must then be committed; until it is, a new covering
+link to Tau Ceti is not accepted as a supplier.
 
 **C2. Pin difference (closed on 21 December 2026).** ModernMath pinned Tau Ceti
 `860c6c9a179f1e0b50ebf0c325d8c7ae5242a0f1`. TauCetiRoadmap `a47988c` builds against Tau Ceti

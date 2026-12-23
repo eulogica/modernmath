@@ -14,31 +14,26 @@ open half-line $V=(0,\infty)$ has $V\cup\neg V=\mathbb{R}\setminus\{0\}$: the la
 double negation and the law of excluded middle both fail. Every Heyting algebra is
 isomorphic to a subalgebra of such an algebra of open sets.
 
-This entry defines lattices and Boolean algebras ({prf:ref}`def-lattice`) and
-Heyting algebras ({prf:ref}`def-heyting-algebra`). It shows that the implication is
-determined by the order and that Heyting algebras are distributive lattices
-({prf:ref}`prop-heyting-adjunction`), and it gives the rules of computation of the
-implication ({prf:ref}`prop-implication-rules`) and of the pseudocomplement
-({prf:ref}`prop-pseudocomplement-rules`). Boolean algebras, bounded chains and
-products of Heyting algebras are Heyting algebras
-({prf:ref}`prop-heyting-examples`), and a Heyting algebra is a Boolean algebra
-exactly when $a\vee\neg a=1$ for every $a$, or $\neg\neg a=a$ for every $a$
-({prf:ref}`thm-boolean-heyting`). The complete Heyting algebras are the frames
-({prf:ref}`def-frame` and {prf:ref}`thm-frame-heyting`); among them are the
-finite distributive lattices ({prf:ref}`cor-finite-distributive-heyting`) and the
-lattices of open sets of topological spaces ({prf:ref}`thm-open-sets-heyting`), and
-{prf:ref}`ex-heyting-not-boolean` works out the open sets of $\mathbb{R}$ above. After
-the homomorphisms of Heyting algebras ({prf:ref}`def-heyting-homomorphism`), the
-entry shows that the regular elements, those with $\neg\neg a=a$
-({prf:ref}`def-regular-element`), form a Boolean algebra, onto which
-$a\mapsto\neg\neg a$ is a homomorphism ({prf:ref}`thm-regular-boolean`); for the open
-sets of a space they are the regular open sets ({prf:ref}`cor-regular-open-sets`).
-Finally it proves, with prime filters ({prf:ref}`def-lattice-filter` and
-{prf:ref}`lem-prime-filter`), that every Heyting algebra is isomorphic to a subalgebra of
-the algebra of open sets of a topological space
-({prf:ref}`thm-heyting-representation`).
-{prf:ref}`rem-heyting-logic` recalls the origins of these algebras and their connection
-with intuitionistic logic.
+This entry defines lattices and Boolean algebras ({prf:ref}`def-lattice`) and Heyting algebras
+({prf:ref}`def-heyting-algebra`). It shows that the implication is determined by the order and
+that Heyting algebras are distributive lattices ({prf:ref}`prop-heyting-adjunction`), and it
+gives the rules of computation of the implication ({prf:ref}`prop-implication-rules`) and of the
+pseudocomplement ({prf:ref}`prop-pseudocomplement-rules`). Boolean algebras, bounded chains and
+products of Heyting algebras are Heyting algebras ({prf:ref}`prop-heyting-examples`), and a
+Heyting algebra is a Boolean algebra exactly when $a\vee\neg a=1$ for every $a$, or
+$\neg\neg a=a$ for every $a$ ({prf:ref}`thm-boolean-heyting`). The complete Heyting algebras are
+the frames ({prf:ref}`def-frame` and {prf:ref}`thm-frame-heyting`); among them are the finite
+distributive lattices ({prf:ref}`cor-finite-distributive-heyting`) and the lattices of open sets
+of topological spaces ({prf:ref}`thm-open-sets-heyting`), and {prf:ref}`ex-heyting-not-boolean`
+works out the open sets of $\mathbb{R}$ above. After the homomorphisms of Heyting algebras
+({prf:ref}`def-heyting-homomorphism`), the entry shows that the regular elements, those with
+$\neg\neg a=a$ ({prf:ref}`def-regular-element`), form a Boolean algebra, onto which
+$a\mapsto\neg\neg a$ is a homomorphism ({prf:ref}`thm-regular-boolean`); for the open sets of a
+space they are the regular open sets ({prf:ref}`cor-regular-open-sets`). Finally it proves, with
+prime filters ({prf:ref}`def-lattice-filter` and {prf:ref}`lem-prime-filter`), that every
+Heyting algebra is isomorphic to a subalgebra of the algebra of open sets of a topological space
+({prf:ref}`thm-heyting-representation`). {prf:ref}`rem-heyting-logic` describes the connection
+of these algebras with intuitionistic logic.
 
 Partial orders and chains are as in {prf:ref}`def-chain-partial-order`. The least
 and the greatest element of a lattice, when they exist, are written $0$ and $1$. For a
@@ -57,16 +52,15 @@ least upper bound $a\vee b$, their *join*, and a greatest lower bound $a\wedge b
 their *meet*. Equivalently, a lattice is a set with two binary operations $\vee$ and
 $\wedge$ that are commutative and associative and satisfy $(a\wedge b)\vee b=b$ and
 $a\wedge(a\vee b)=a$; the order is then given by $a\leq b$ if and only if $a\vee b=b$,
-that is, $a\wedge b=a$ (Section III.1, pp. 39–40 of {cite}`Rasiowa1974`). A lattice is
+that is, $a\wedge b=a$. A lattice is
 *bounded* if it has a least element $0$ and a greatest element $1$. It is
 *distributive* if $a\wedge(b\vee c)=(a\wedge b)\vee(a\wedge c)$ for all $a,b,c$; then
-also $a\vee(b\wedge c)=(a\vee b)\wedge(a\vee c)$ for all $a,b,c$
-(Section III.2, p. 43 of {cite}`Rasiowa1974`). It is *complete* if every subset $S$ has a
+also $a\vee(b\wedge c)=(a\vee b)\wedge(a\vee c)$ for all $a,b,c$. It is *complete* if every subset $S$ has a
 least upper bound $\bigvee S$; then every subset $S$ also has a greatest lower bound
 $\bigwedge S$, the least upper bound of the set of lower bounds of $S$. In a bounded
 lattice, a *complement* of an element $a$ is an element $b$ with $a\vee b=1$ and
 $a\wedge b=0$. A *Boolean algebra* is a bounded distributive lattice in which every
-element has a complement (Theorem VI.1.4, p. 112 of {cite}`Rasiowa1974`). A *lattice
+element has a complement. A *lattice
 homomorphism* is a map between lattices that preserves the join and the meet of any two
 elements; it then preserves the order.
 :::
@@ -80,12 +74,11 @@ $$
 c\leq a\Rightarrow b\quad\text{if and only if}\quad c\wedge a\leq b.
 $$
 The *pseudocomplement* of $a\in H$ is $\neg a=a\Rightarrow0$. A *complete
-Heyting algebra* is a Heyting algebra that is a complete lattice. Rasiowa calls a lattice
-with an operation $\Rightarrow$ that satisfies this condition a relatively
+Heyting algebra* is a Heyting algebra that is a complete lattice. A lattice,
+with or without a
+least element, that has an operation $\Rightarrow$ with this property is also called a relatively
 pseudo-complemented lattice, and $a\Rightarrow b$ the pseudo-complement of $a$ relative to
-$b$; such a lattice with a least element, together with the operation $\neg$, is what she
-calls a pseudo-Boolean algebra, a name that she gives together with those of Heyting
-algebra and pseudocomplemented lattice (pp. 52, 62 and 64 of {cite}`Rasiowa1974`).
+$b$. Heyting algebras are also called pseudo-Boolean algebras.
 :::
 
 :::{prf:proposition} Implication and order
@@ -103,8 +96,6 @@ Let $H$ be a Heyting algebra and let $a,b\in H$.
    $a\wedge(b\vee c)=(a\wedge b)\vee(a\wedge c)$ for all $a,b,c\in H$, and $H$ is a bounded
    distributive lattice.
 
-Item (2) and the distributivity of $H$ are
-Theorems IV.1.1, IV.1.2 and IV.1.3(2), p. 53 of {cite}`Rasiowa1974`.
 :::
 
 :::{prf:proof}
@@ -139,8 +130,6 @@ Let $H$ be a Heyting algebra and let $a,a',b,b',c\in H$.
 1. $(a\Rightarrow b)\wedge(b\Rightarrow c)\leq a\Rightarrow c$.
 1. If $a'\leq a$ and $b\leq b'$, then $a\Rightarrow b\leq a'\Rightarrow b'$.
 
-The rules in (1)–(5), except $0\Rightarrow b=1$, are rules (4), (7), (13)–(18)
-and (20) of Theorems IV.1.3 and IV.1.5, pp. 53 and 55 of {cite}`Rasiowa1974`.
 :::
 
 :::{prf:proof}
@@ -189,8 +178,6 @@ Let $H$ be a Heyting algebra and let $a,b\in H$.
 1. $\neg\neg(a\wedge b)=\neg\neg a\wedge\neg\neg b$ and
    $\neg\neg(a\Rightarrow b)=\neg\neg a\Rightarrow\neg\neg b$.
 
-The rules in (1)–(3) are among rules (1)–(12) of
-Theorems IV.6.1 and IV.6.2, pp. 62–63 of {cite}`Rasiowa1974`.
 :::
 
 :::{prf:proof}
@@ -250,7 +237,6 @@ and therefore $\neg\neg a\Rightarrow\neg\neg b\leq\neg\neg(a\Rightarrow b)$.
 1. The product $\prod_{i\in I}H_i$ of a family of Heyting algebras, ordered
    coordinatewise, is a Heyting algebra, with coordinatewise operations.
 
-Item (1) is part of Theorem VI.1.4, p. 112 of {cite}`Rasiowa1974`.
 :::
 
 :::{prf:proof}
@@ -281,11 +267,8 @@ For a Heyting algebra $H$ the following are equivalent:
 1. $\neg\neg a=a$ for every $a\in H$.
 
 In this case $\neg a$ is the only complement of $a$, and $a\Rightarrow b=\neg a\vee b$ for
-all $a,b\in H$. Rasiowa defines a Boolean algebra as a pseudo-Boolean algebra in which
-$a\vee\neg a=1$ for every $a$, shows that $\neg\neg a=a$ in it, and shows that it is the
-same as a bounded distributive lattice in which every element has a complement, with
-$a\Rightarrow b=\neg a\vee b$ (Section VI.1, Theorems VI.1.1 and VI.1.4,
-pp. 111–112 of {cite}`Rasiowa1974`).
+all $a,b\in H$. Elsewhere a Boolean algebra is defined as a Heyting algebra in which
+$a\vee\neg a=1$ for every $a$.
 :::
 
 :::{prf:proof}
@@ -322,8 +305,7 @@ A *frame* is a complete lattice $L$ that satisfies the infinite distributive law
 $$
 a\wedge\bigvee_{i\in I}b_i=\bigvee_{i\in I}(a\wedge b_i)
 $$
-for every $a\in L$ and every family $(b_i)_{i\in I}$ of elements of $L$
-(Definition C1.1.1, pp. 471–472 of {cite}`Johnstone2002Vol2`).
+for every $a\in L$ and every family $(b_i)_{i\in I}$ of elements of $L$.
 :::
 
 :::{prf:theorem} Frames are complete Heyting algebras
@@ -331,7 +313,7 @@ for every $a\in L$ and every family $(b_i)_{i\in I}$ of elements of $L$
 
 A complete lattice $L$ is a frame if and only if it is a Heyting algebra for some operation
 $\Rightarrow$. In this case $a\Rightarrow b=\bigvee\{c\in L:c\wedge a\leq b\}$ for all
-$a,b\in L$. The equivalence is Remark C1.1.2, p. 472 of {cite}`Johnstone2002Vol2`.
+$a,b\in L$.
 :::
 
 :::{prf:proof}
@@ -352,9 +334,7 @@ So $L$ is a Heyting algebra.
 :::{prf:corollary} Finite distributive lattices
 :label: cor-finite-distributive-heyting
 
-Every finite nonempty distributive lattice is a complete Heyting algebra. That a finite
-distributive lattice is a pseudo-Boolean algebra is
-Exercise IV.2, p. 65 of {cite}`Rasiowa1974`.
+Every finite nonempty distributive lattice is a complete Heyting algebra.
 :::
 
 :::{prf:proof}
@@ -377,15 +357,11 @@ by inclusion, is a frame, and hence a complete Heyting algebra. The join of a fa
 open sets is their union, the meet of two open sets is their intersection, and the meet of
 a family $(U_i)_{i\in I}$ is $\operatorname{int}(\bigcap_{i\in I}U_i)$, with
 $\operatorname{int}(\bigcap_{i\in\emptyset}U_i)=X$. For $U,V\in\mathcal{O}(X)$,
+
 $$
 U\Rightarrow V=\operatorname{int}\bigl((X\setminus U)\cup V\bigr),\qquad
 \neg U=\operatorname{int}(X\setminus U)=X\setminus\overline{U}.
 $$
-Johnstone observes that $\mathcal{O}(X)$ is a complete lattice that satisfies the infinite
-distributive law, in which arbitrary joins are unions and the meet of an infinite family
-is the interior of its intersection (p. 471 of {cite}`Johnstone2002Vol2`); the formulas for
-$U\Rightarrow V$ and $\neg U$ are (12) of Section IV.1 and (18) of
-Section IV.6, pp. 55 and 64 of {cite}`Rasiowa1974`.
 :::
 
 :::{prf:proof}
@@ -427,15 +403,13 @@ injective homomorphism. A *Heyting subalgebra* of $K$ is a subset that contains 
 and is closed under $\wedge$, $\vee$ and $\Rightarrow$; it is a Heyting algebra with the
 restricted order and operations, and the image of a homomorphism into $K$ is a Heyting
 subalgebra of $K$. A *frame homomorphism* is a map between frames that preserves
-finite meets and arbitrary joins; frame homomorphisms need not preserve the implication
-(Definition C1.1.1 and Remark C1.1.2, p. 472 of {cite}`Johnstone2002Vol2`).
+finite meets and arbitrary joins; frame homomorphisms need not preserve the implication.
 :::
 
 :::{prf:definition} Regular element
 :label: def-regular-element
 
-An element $a$ of a Heyting algebra $H$ is *regular* if $\neg\neg a=a$
-(Exercise IV.7, p. 66 of {cite}`Rasiowa1974`). The set of regular elements of $H$ is written
+An element $a$ of a Heyting algebra $H$ is *regular* if $\neg\neg a=a$. The set of regular elements of $H$ is written
 $\mathrm{Reg}(H)$.
 :::
 
@@ -454,9 +428,6 @@ Let $H$ be a Heyting algebra.
 1. The map $r\colon H\to\mathrm{Reg}(H)$, $r(a)=\neg\neg a$, is a surjective
    homomorphism of Heyting algebras.
 
-That $\mathrm{Reg}(H)$ is a Boolean algebra with the join $\neg\neg(a\vee b)$ is
-Exercise IV.7, p. 66 of {cite}`Rasiowa1974`, where the study of regular elements is credited
-to McKinsey and Tarski.
 :::
 
 :::{prf:proof}
@@ -516,7 +487,7 @@ $\neg U=X\setminus\overline{U}$.
 A *filter* in a lattice $L$ is a nonempty subset $F$ of $L$ such that $a\wedge b\in F$
 for all $a,b\in F$, and $b\in F$ whenever $a\in F$ and $a\leq b$. It is *proper* if
 $F\neq L$, and *prime* if it is proper and $a\vee b\in F$ implies that $a\in F$ or
-$b\in F$ (Section III.1, pp. 41–42 of {cite}`Rasiowa1974`). The filters on a set $I$ of
+$b\in F$. The filters on a set $I$ of
 {prf:ref}`def-ultrafilter` are the filters in the lattice of subsets of $I$, ordered
 by inclusion.
 :::
@@ -525,8 +496,7 @@ by inclusion.
 :label: lem-prime-filter
 
 Let $L$ be a distributive lattice and let $a,b\in L$ with $a\not\leq b$. There is a prime
-filter $P$ in $L$ with $a\in P$ and $b\notin P$. This is
-Theorem III.2.2, p. 43 of {cite}`Rasiowa1974`.
+filter $P$ in $L$ with $a\in P$ and $b\notin P$.
 :::
 
 :::{prf:proof}
@@ -555,8 +525,8 @@ let $h(a)=\{P\in X:a\in P\}$. The sets $h(a)$, for $a\in H$, form a base of a to
 $X$, and $h$ is an embedding of Heyting algebras of $H$ into $\mathcal{O}(X)$, with
 $a\leq b$ if and only if $h(a)\subseteq h(b)$. In particular, every Heyting algebra is
 isomorphic to a Heyting subalgebra of the algebra of open sets of a topological space.
-This is Theorem IV.6.7, p. 65 of {cite}`Rasiowa1974`, which also shows that the space $X$ is
-compact and $T_0$, and derives it from Theorem IV.3.1, pp. 57–58 of {cite}`Rasiowa1974`.
+The space $X$ is
+compact and $T_0$, which is given here without proof.
 :::
 
 :::{prf:proof}
@@ -586,22 +556,59 @@ $P\in h(a\Rightarrow b)$. So $h$ is a homomorphism of Heyting algebras, and an i
 of $H$ onto its image, which is a Heyting subalgebra of $\mathcal{O}(X)$.
 :::
 
-:::{prf:remark} Origins and intuitionistic logic
+:::{prf:remark} Intuitionistic logic
 :label: rem-heyting-logic
 
-Rasiowa writes that relatively pseudo-complemented lattices were introduced by Birkhoff,
-and that pseudo-Boolean algebras, also called Heyting algebras, characterise
-intuitionistic logic algebraically (her Chapter X), and are dual to the Brouwerian
-algebras studied in detail by McKinsey and Tarski (pp. 51–52 of {cite}`Rasiowa1974`). She
-credits {prf:ref}`thm-heyting-representation` to Stone and to McKinsey and Tarski, and
-its version for relatively pseudo-complemented lattices to Rasiowa and Sikorski
-(pp. 57 and 65 of {cite}`Rasiowa1974`). An instance of the connection with logic is the theorem
-of Glivenko, which Rasiowa gives as an exercise, crediting Glivenko and Tarski: a formula
+Heyting algebras characterise
+intuitionistic logic algebraically. They are dual to the Brouwerian
+algebras. An instance of the connection with logic is Glivenko's theorem, given here without proof: a formula
 $\alpha$ of the intuitionistic propositional calculus is semantically valid, that is, takes
 the value $1$ under every valuation in the two-element Boolean algebra, if and only if
-$\neg\neg\alpha$ is derivable in that calculus (Exercise XI.5, pp. 274–275, and
-p. 315 of {cite}`Rasiowa1974`).
+$\neg\neg\alpha$ is derivable in that calculus.
 :::
+
+% history
+
+The algebras are named after Heyting, who published a formal system of intuitionistic logic in
+1930 {cite:p}`Heyting1930`. Glivenko had already shown in 1929 that the double negation of every
+classically provable formula is provable in intuitionistic propositional logic
+{cite:p}`Glivenko1929`. This is the theorem in {prf:ref}`rem-heyting-logic`.
+
+The connection with ordered sets and with topology was found in the second half of the 1930s.
+Stone extended the representation of Boolean algebras to distributive lattices in 1937, with
+prime ideals as the points of a $T_0$-space, and in the same paper represented the
+intuitionistic propositional calculus by systems of open sets {cite:p}`Stone1937Lattices`.
+Tarski interpreted propositional formulas in 1938 by the operations on open sets in
+{prf:ref}`thm-open-sets-heyting`, and showed that for many spaces, among them the real line, the
+formulas that always take the value $X$ are those provable in intuitionistic logic
+{cite:p}`Tarski1938Topologie`. Ogasawara described the corresponding lattices in 1939 by the
+condition of {prf:ref}`def-heyting-algebra` {cite:p}`Ogasawara1939`. McKinsey and Tarski studied
+the dual algebras, under the name of Brouwerian algebras, as the algebras of closed elements of
+closure algebras {cite:p}`McKinseyTarski1946`. Rasiowa attributes relatively pseudo-complemented
+lattices to Birkhoff (pp. 51–52 of {cite}`Rasiowa1974`), the study of regular elements to
+McKinsey and Tarski (Exercise IV.7, p. 66 of {cite}`Rasiowa1974`),
+{prf:ref}`thm-heyting-representation` to Stone and to McKinsey and Tarski, and its version for
+relatively pseudo-complemented lattices to Rasiowa and Sikorski (pp. 57 and 65 of
+{cite}`Rasiowa1974`). For Glivenko's theorem Rasiowa names Glivenko and Tarski (Exercise XI.5,
+pp. 274–275, and p. 315 of {cite}`Rasiowa1974`).
+
+Complete Heyting algebras returned in the late 1950s as a form of topology without points. The
+word frame comes from the seminar of Ehresmann (p. xvi of {cite}`PicadoPultr2012`), where
+Bénabou spoke on local lattices {cite:p}`Benabou1959`. Dowker and Papert studied quotients of
+frames in 1966 {cite:p}`DowkerPapert1966`.
+
+The text follows Rasiowa's book {cite:p}`Rasiowa1974` for lattices and Heyting algebras, and
+Johnstone's book (Section C1.1 of {cite}`Johnstone2002Vol2`) for frames. Rasiowa speaks of
+pseudo-Boolean algebras, and mentions the names Heyting algebra and pseudocomplemented lattice
+(pp. 52, 62 and 64 of {cite}`Rasiowa1974`). There a Boolean algebra is a pseudo-Boolean algebra
+in which $a\vee\neg a=1$ for every $a$, and this is shown to agree with {prf:ref}`def-lattice`
+(Theorem VI.1.4, p. 112 of {cite}`Rasiowa1974`). The rules of {prf:ref}`prop-implication-rules`
+and {prf:ref}`prop-pseudocomplement-rules` are taken from this book, except the rules for
+$0\Rightarrow b$, for monotonicity and for the double negation. The representation theorem is
+Theorem IV.6.7, p. 65 of {cite}`Rasiowa1974`, which also shows that the space is compact and
+$T_0$, and derives the result from Theorem IV.3.1, pp. 57–58 of {cite}`Rasiowa1974`. The
+algebraic characterisation of intuitionistic logic is the subject of Chapter X of
+{cite}`Rasiowa1974`.
 
 % formalisation-note
 

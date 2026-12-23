@@ -38,6 +38,8 @@ GUIDE = "guide"
 DATA = "data/statements.json"
 FLAG = {"certified": "certified by a proof assistant", "published": "published",
         "preprint": "only in preprints"}
+# The lines before what ends an entry, on the site in dropdowns at the foot of the page.
+ENDS = {"% history": "History", "% formalisation-note": "Formalisation"}
 CITED = ("author", "editor", "title", "journal", "booktitle", "publisher", "volume", "number",
          "year", "pages", "doi", "eprint", "url")
 
@@ -230,6 +232,8 @@ class Copies:
                 written = self.block(name, self.inline(title, stem, cited), options, body, stem, cited)
                 if written:
                     out += ["", written, ""]
+            elif line in ENDS:
+                out += ["", f"## {ENDS[line]}", ""]
             elif not TARGET.fullmatch(line) and not line.startswith("%"):
                 out.append(line)
         text = "\n".join(out)

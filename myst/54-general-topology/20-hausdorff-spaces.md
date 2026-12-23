@@ -11,23 +11,13 @@ neighbourhoods, and the $T_{2\frac12}$ spaces, in which distinct points have
 neighbourhoods with disjoint closures. Every space has a largest Hausdorff quotient
 ({prf:ref}`thm-hausdorff-quotient`).
 
-The section follows Chapter I, §8 of {cite}`Bourbaki1989` and
-Section 13 of {cite}`Willard1970`; the condition $R_1$ is stated as in Mathlib. Inseparable
-points and $T_0$, $T_1$ and $R_0$ spaces are those of [](#sec-t0-t1-spaces).
-
-The statements are formalised in Mathlib, in the files
-`Topology/Separation/SeparatedNhds.lean`,
-`Topology/Separation/Basic.lean` and
-`Topology/Separation/Hausdorff.lean`, by Johannes Hölzl and Mario Carneiro, with
-the definition of $T_{2\frac12}$ spaces in `Topology/Separation/Regular.lean`, by
-the same authors.
+Inseparable points and $T_0$, $T_1$ and $R_0$ spaces are those of [](#sec-t0-t1-spaces).
 
 :::{prf:definition} Separation by neighbourhoods
 :label: def-separated-by-neighbourhoods
 
 Subsets $A$ and $B$ of a topological space $X$ are *separated by neighbourhoods* if
-there are disjoint open sets $U$ and $V$ of $X$ with $A\subseteq U$ and $B\subseteq V$
-(Section 3, p. 265 of {cite}`Urysohn1925`).
+there are disjoint open sets $U$ and $V$ of $X$ with $A\subseteq U$ and $B\subseteq V$.
 :::
 
 :::{prf:proposition} Separation by neighbourhoods
@@ -73,15 +63,13 @@ $f^{-1}(V)$ are disjoint open sets that contain $f^{-1}(A)$ and $f^{-1}(B)$.
 Let $X$ be a topological space.
 
 1. The space $X$ is a *Hausdorff space*, or a *$T_2$ space*, if every two
-   distinct points of $X$ have disjoint neighbourhoods
-   (Chapter I, §8, no. 1, Definition 1 of {cite}`Bourbaki1989`; Definition 13.5 of {cite}`Willard1970`).
-1. The space $X$ is an *$R_1$ space*, or *preregular*, if every two points of
-   $X$ that are not inseparable have disjoint neighbourhoods. Davis asks, equivalently,
-   that the closures of two points have disjoint neighbourhoods if they do not coincide
-   (pp. 889–890 of {cite}`Davis1961`).
+   distinct points of $X$ have disjoint neighbourhoods.
+1. The space $X$ is an *$R_1$ space*, or *preregular*, if every two points of $X$ that are
+   not inseparable have disjoint neighbourhoods. Equivalently, the closures of two points
+   have disjoint neighbourhoods if they do not coincide.
 1. The space $X$ is a *$T_{2\frac12}$ space*, or a *Urysohn space*, if every
    two distinct points of $X$ have neighbourhoods $U$ and $V$ with
-   $\overline{U}\cap\overline{V}=\emptyset$ (Section 5, p. 267 of {cite}`Urysohn1925`; Problem 14F of {cite}`Willard1970`).
+   $\overline{U}\cap\overline{V}=\emptyset$.
 
 :::
 
@@ -96,9 +84,6 @@ Let $X$ be a topological space. The following are equivalent:
 - (d) the diagonal $\{(x,x):x\in X\}$ is closed in $X\times X$;
 - (e) $X$ is a $T_0$ space and an $R_1$ space.
 
-The equivalence of (a), (b) and (d) is
-Chapter I, §8, no. 1, Proposition 1 of {cite}`Bourbaki1989` and
-Theorem 13.7 of {cite}`Willard1970`.
 :::
 
 :::{prf:proof}
@@ -177,19 +162,15 @@ complement of the set is open by {prf:ref}`prop-product-topology`.
 
 Let $X$ be a topological space, $Y$ a Hausdorff space and $f,g\colon X\to Y$ maps.
 
-1. If $f$ and $g$ are continuous, the set $\{x\in X:f(x)=g(x)\}$ is closed in $X$
-   (Chapter I, §8, no. 1, Proposition 2 of {cite}`Bourbaki1989`; Theorem 1.5.4 of {cite}`Engelking1989`). If $A\subseteq X$ is closed and $f$ and $g$ are
+1. If $f$ and $g$ are continuous, the set $\{x\in X:f(x)=g(x)\}$ is closed in $X$. If $A\subseteq X$ is closed and $f$ and $g$ are
    continuous on $A$, then $\{x\in A:f(x)=g(x)\}$ is closed in $X$.
 1. If $f$ and $g$ are continuous and agree on a set $A\subseteq X$, they agree on
-   $\overline{A}$. In particular $f=g$ if $f$ and $g$ agree on a dense set
-   (Chapter I, §8, no. 1, Corollary 1 to Proposition 2 of {cite}`Bourbaki1989`).
-1. If $f$ is continuous, its graph $\{(x,f(x)):x\in X\}$ is closed in $X\times Y$
-   (Chapter I, §8, no. 1, Corollary 2 to Proposition 2 of {cite}`Bourbaki1989`).
+   $\overline{A}$. In particular $f=g$ if $f$ and $g$ agree on a dense set.
+1. If $f$ is continuous, its graph $\{(x,f(x)):x\in X\}$ is closed in $X\times Y$.
 1. If $r\colon Y\to X$ and $s\colon X\to Y$ are continuous maps with $r(s(x))=x$ for
    every $x\in X$, then $s$ is a closed embedding. In particular, if $X$ is a subspace of
    $Y$ and a *retract* of $Y$, that is, if there is a continuous map $r\colon Y\to X$
-   with $r(x)=x$ for every $x\in X$, then $X$ is closed in $Y$
-   (Exercise 1.5.C of {cite}`Engelking1989`; Problem 15D.1 of {cite}`Willard1970`).
+   with $r(x)=x$ for every $x\in X$, then $X$ is closed in $Y$.
 1. Let $f$ and $g$ be continuous at $a\in X$. Then $f(a)\neq g(a)$ if and only if
    $f(x)\neq g(x)$ for every $x$ in some neighbourhood of $a$. If $\{a\}$ is not open and
    $f(x)=g(x)$ for every $x\neq a$ in some neighbourhood of $a$, then $f(a)=g(a)$.
@@ -226,15 +207,12 @@ Let $X$ and $Y$ be topological spaces.
 
 1. If there is an injective continuous map $X\to Y$ and $Y$ is a Hausdorff space, or a
    $T_{2\frac12}$ space, then so is $X$. In particular this holds for subspaces of $Y$ and
-   for the spaces obtained from $Y$ by passing to a finer topology
-   (Chapter I, §8, no. 1, Proposition 5 and its Corollary of {cite}`Bourbaki1989`).
+   for the spaces obtained from $Y$ by passing to a finer topology.
 1. If there is an inducing map $X\to Y$ and $Y$ is an $R_1$ space, then $X$ is an $R_1$
    space. If a set carries the coarsest topology that is finer than each topology of a
    family of $R_1$ topologies, it is an $R_1$ space.
-1. Products of Hausdorff spaces are Hausdorff spaces
-   (Chapter I, §8, no. 2, Proposition 7 of {cite}`Bourbaki1989`; Theorem 13.8 of {cite}`Willard1970`), and products of $R_1$ spaces are $R_1$ spaces.
-1. Sums of Hausdorff spaces are Hausdorff spaces
-   (Chapter I, §8, no. 2 of {cite}`Bourbaki1989`).
+1. Products of Hausdorff spaces are Hausdorff spaces, and products of $R_1$ spaces are $R_1$ spaces.
+1. Sums of Hausdorff spaces are Hausdorff spaces.
 
 :::
 
@@ -274,8 +252,7 @@ injections are open embeddings.
 Let $X$ be a Hausdorff space.
 
 1. For every finite set $S\subseteq X$ there are open sets $U_x\ni x$ ($x\in S$) such
-   that $U_x\cap U_y=\emptyset$ for all distinct $x,y\in S$
-   (Chapter I, §8, no. 1, Proposition 3 of {cite}`Bourbaki1989`).
+   that $U_x\cap U_y=\emptyset$ for all distinct $x,y\in S$.
 1. Every two disjoint finite subsets of $X$ are separated by neighbourhoods.
 
 :::
@@ -297,8 +274,7 @@ Let $X$ be a topological space.
 1. Let $f\colon X\to Y$ be an open quotient map. Then $Y$ is a Hausdorff space if and
    only if the set $\{(x,x')\in X\times X:f(x)=f(x')\}$ is closed in $X\times X$. In
    particular, if $R$ is an open equivalence relation on $X$, then $X/R$ is a Hausdorff
-   space if and only if the graph of $R$ is closed
-   (Chapter I, §8, no. 3, Proposition 8 of {cite}`Bourbaki1989`; Theorem 13.12 of {cite}`Willard1970`).
+   space if and only if the graph of $R$ is closed.
 1. The separation quotient of $X$ is a Hausdorff space if and only if $X$ is an $R_1$
    space.
 
@@ -340,8 +316,6 @@ its largest Hausdorff quotient.
    map $\bar f\colon X_{\mathrm{H}}\to Y$ with $f=\bar f\circ\pi$, and $\bar f$ is
    continuous.
 
-The existence of a Hausdorff space with this universal property is
-Chapter I, §8, Exercise 27 of {cite}`Bourbaki1989`.
 :::
 
 :::{prf:proof}
@@ -359,3 +333,41 @@ $X/E(f)$ is a Hausdorff space by {prf:ref}`prop-hausdorff-permanence`. Hence
 $x\equiv x'$ implies $f(x)=f(x')$, and $\bar f$ exists and is continuous by
 {prf:ref}`prop-quotient-universal`. It is unique because $\pi$ is surjective.
 :::
+
+% history
+
+The Hausdorff property is the last of the four axioms on neighbourhoods by which Hausdorff
+defined topological spaces in 1914: any two distinct points have disjoint neighbourhoods
+(Chapter VII, §1, p. 213 of {cite}`Hausdorff1914`). When Kuratowski
+{cite:p}`Kuratowski1922Closure` and Alexandroff {cite:p}`Alexandroff1925` founded the theory on
+closures and on open sets ([](#sec-topological-spaces)), the condition became a separate one,
+which a space may satisfy or not. A paper of Urysohn, also of 1925, compares several conditions
+of separation. It says when two sets are separated by neighbourhoods (Section 3, p. 265 of
+{cite}`Urysohn1925`), and it introduces the spaces in which distinct points have neighbourhoods
+with disjoint closures (Section 5, p. 267 of {cite}`Urysohn1925`), which are therefore also
+called Urysohn spaces.
+
+The $R_1$ spaces are due to Davis, who defined them in 1961 by the closures of points, together
+with the $R_0$ spaces (pp. 889–890 of {cite}`Davis1961`); the Hausdorff spaces are the $T_0$
+spaces among them ({prf:ref}`thm-hausdorff-criteria`). The largest Hausdorff quotient of a space
+was constructed by Alexandroff in 1939 {cite:p}`Alexandroff1939`, and in another way by Samuel
+in 1948 {cite:p}`Samuel1948Ultrafilters`, according to Herrlich and Strecker (p. 302 of
+{cite}`HerrlichStrecker1997`).
+
+The text follows Bourbaki (Chapter I, §8 of {cite}`Bourbaki1989`), where the Hausdorff spaces
+are also called separated, and Willard's book (Section 13 of {cite}`Willard1970`). The
+equivalence of (a), (b) and (d) in {prf:ref}`thm-hausdorff-criteria` is proved by Bourbaki
+(Chapter I, §8, no. 1, Proposition 1 of {cite}`Bourbaki1989`) and by Willard (Theorem 13.7 of
+{cite}`Willard1970`). The existence of a Hausdorff space with the universal property of
+{prf:ref}`thm-hausdorff-quotient` is an exercise in Bourbaki (Chapter I, §8, Exercise 27 of
+{cite}`Bourbaki1989`). The results on retracts and on graphs are also in the books of Engelking
+(Section 1.5 of {cite}`Engelking1989`) and Willard. The condition $R_1$ is stated as in Mathlib.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+`Topology/Separation/SeparatedNhds.lean`,
+`Topology/Separation/Basic.lean` and
+`Topology/Separation/Hausdorff.lean`, by Johannes Hölzl and Mario Carneiro, with
+the definition of $T_{2\frac12}$ spaces in `Topology/Separation/Regular.lean`, by
+the same authors.

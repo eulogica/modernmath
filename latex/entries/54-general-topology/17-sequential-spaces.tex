@@ -13,37 +13,30 @@ sequences in Fréchet--Urysohn spaces (Proposition~\ref{prop:frechet-urysohn}), 
 continuity can be tested on sequences in sequential spaces, a class closed under
 quotients and sums (Proposition~\ref{prop:sequential-spaces}). In a first countable
 space every cluster point of a sequence is the limit of a subsequence
-(Theorem~\ref{thm:cluster-point-subsequence}). The treatment follows Section~1.6 of
-\cite{Engelking1989} and Chapter~2 of \cite{Kelley1975}. By Engelking's account
-\cite[p.~55]{Engelking1989}, both classes of spaces long belonged to folklore, and were
-first examined thoroughly by Franklin, in \cite{Franklin1965} and its sequel.
+(Theorem~\ref{thm:cluster-point-subsequence}).
 
 Sequences are maps $\mathbb{N}\to X$, and their limits and cluster points are taken
 along the filter of sections of $\mathbb{N}$, the cofinite filter
-(Definitions~\ref{def:filter-convergence} and~\ref{def:cluster-point}). Engelking and
-Franklin call Fréchet--Urysohn spaces Fréchet spaces
-\cite[Section~1.6]{Engelking1989}, \cite[Section~2]{Franklin1965}; the name used here is
-Mathlib's, and avoids a clash with the Fréchet spaces of functional analysis.
-
-The statements are formalised in Mathlib, in the files
-\texttt{Topology/Defs/Sequences.lean} and \texttt{Topology/Sequences.lean}, by
-Jan-David Salchow, Patrick Massot and Yury Kudryashov, and, for subsequences, in
-\texttt{Topology/Bases.lean}, by Johannes Hölzl and Mario Carneiro.
+(Definitions~\ref{def:filter-convergence} and~\ref{def:cluster-point}). A subsequence of
+$(x_n)$ is a sequence $(x_{\varphi(k)})$ with $\varphi\colon\mathbb{N}\to\mathbb{N}$
+strictly increasing. The
+Fréchet--Urysohn spaces are elsewhere called Fréchet spaces; the name used here
+avoids a clash with the Fréchet spaces of functional analysis.
 
 \begin{definition}[Sequential closure, sequentially closed set, sequential continuity]\label{def:sequential-closure}
 \uses{def:filter-convergence}
+\source{\cite[Exercise~1.6.F]{Engelking1989}; \cite[Section~1.6]{Engelking1989}}
 Let $X$ be a topological space and $A\subseteq X$. The \emph{sequential closure} of $A$
 is the set $[A]_{\mathrm{seq}}$ of the points $x\in X$ such that some sequence of
-points of $A$ converges to $x$ \cite[Exercise~1.6.F]{Engelking1989}. The set $A$ is
+points of $A$ converges to $x$. The set $A$ is
 \emph{sequentially closed} if it contains the limits of all convergent sequences of its
 points, that is, if $x\in A$ whenever $x_n\in A$ for every $n$ and $(x_n)$ converges to
-$x$ \cite[Section~1.6]{Engelking1989}. A map $f\colon X\to Y$ to a topological space $Y$
+$x$. A map $f\colon X\to Y$ to a topological space $Y$
 is \emph{sequentially continuous} if $(f(x_n))$ converges to $f(x)$ for every sequence
 $(x_n)$ in $X$ that converges to a point $x$.
 \end{definition}
 
-The sequential closure of a set need not be sequentially closed
-\cite[Exercise~1.6.F]{Engelking1989}.
+The sequential closure of a set need not be sequentially closed.
 
 \begin{proposition}[Sequential closure]\label{prop:sequential-closure}
 \uses{def:sequential-closure, def:interior-closure, def:continuous-map}
@@ -76,18 +69,19 @@ so $f(x)\in B$.
 
 \begin{definition}[Fréchet--Urysohn space, sequential space]\label{def:sequential-space}
 \uses{def:sequential-closure, def:interior-closure}
+\source{\cite[Section~1.6]{Engelking1989}; \cite[Sections~1 and~2]{Franklin1965}}
 A topological space $X$ is a \emph{Fréchet--Urysohn space} if $\overline{A}\subseteq
 [A]_{\mathrm{seq}}$ for every $A\subseteq X$, that is, if every point of the closure of a
 set is the limit of a sequence of points of the set. It is a \emph{sequential space} if
-every sequentially closed subset of $X$ is closed
-\cite[Section~1.6]{Engelking1989}, \cite[Sections~1 and~2]{Franklin1965}.
+every sequentially closed subset of $X$ is closed.
 \end{definition}
 
 \begin{theorem}[First countable spaces are Fréchet--Urysohn spaces]\label{thm:first-countable-frechet}
 \uses{def:sequential-space, def:countability-axioms}
+\source{\cite[Theorem~1.6.14]{Engelking1989};
+  \cite[Chapter~2, Theorem~8(a) and~(b)]{Kelley1975}; \cite[Section~2]{Franklin1965}}
 Every first countable space is a Fréchet--Urysohn space, and every Fréchet--Urysohn space
-is a sequential space \cite[Theorem~1.6.14]{Engelking1989},
-\cite[Chapter~2, Theorem~8(a) and~(b)]{Kelley1975}, \cite[Section~2]{Franklin1965}.
+is a sequential space.
 \end{theorem}
 
 \begin{proof}
@@ -106,6 +100,7 @@ so $A$ is closed (Proposition~\ref{prop:closure}).
 
 \begin{proposition}[Fréchet--Urysohn spaces]\label{prop:frechet-urysohn}
 \uses{def:sequential-space, def:filter-convergence, def:embedding, def:subspace}
+\source{\cite[Exercise~2.1.H(b)]{Engelking1989}; \cite[Proposition~2.1(a)]{Franklin1965}}
 Let $X$ be a Fréchet--Urysohn space, $A\subseteq X$ and $x\in X$.
 \begin{enumerate}
 \item The point $x$ belongs to $\overline{A}$ if and only if some sequence of points of
@@ -115,8 +110,7 @@ Let $X$ be a Fréchet--Urysohn space, $A\subseteq X$ and $x\in X$.
   sequence $(x_n)$ that converges to $x$.
 \item If $g\colon Z\to X$ is an inducing map of topological spaces, then $Z$ is a
   Fréchet--Urysohn space. In particular every subspace of a Fréchet--Urysohn space is a
-  Fréchet--Urysohn space \cite[Exercise~2.1.H(b)]{Engelking1989},
-  \cite[Proposition~2.1(a)]{Franklin1965}.
+  Fréchet--Urysohn space.
 \end{enumerate}
 \end{proposition}
 
@@ -146,20 +140,21 @@ inclusion of a subspace is an embedding, hence inducing (Proposition~\ref{prop:e
 
 \begin{proposition}[Sequential spaces]\label{prop:sequential-spaces}
 \uses{def:sequential-space, def:continuous-map, def:quotient-map, def:quotient-space, def:induced-coinduced, def:sum-topology, def:finer-topology}
+\source{\cite[Proposition~1.6.15]{Engelking1989}; \cite[Proposition~1.2]{Franklin1965};
+  \cite[Exercise~2.4.G(a)]{Engelking1989}; \cite[Proposition~1.6]{Franklin1965}}
 \begin{enumerate}
 \item Let $X$ be a sequential space. A subset of $X$ is closed if and only if it is
   sequentially closed, and a map $f\colon X\to Y$ to a topological space is continuous
-  if and only if it is sequentially continuous \cite[Proposition~1.6.15]{Engelking1989}.
+  if and only if it is sequentially continuous.
 \item Let $X$ be a sequential space, $S$ a set and $f\colon X\to S$ a map. Then $S$ with
   the topology coinduced by $f$ is a sequential space. In particular, if
   $f\colon X\to Y$ is a quotient map of topological spaces, then $Y$ is a sequential
-  space \cite[Proposition~1.2]{Franklin1965}, \cite[Exercise~2.4.G(a)]{Engelking1989},
+  space,
   and every quotient space of $X$ is sequential.
 \item Let $(\mathcal{T}_i)_{i\in I}$ be a family of topologies on a set $S$, for each of
   which $S$ is a sequential space. Then $S$ is a sequential space for the topology whose
   open sets are the sets open for every $\mathcal{T}_i$.
-\item The sum of a family of sequential spaces is a sequential space
-  \cite[Proposition~1.6]{Franklin1965}.
+\item The sum of a family of sequential spaces is a sequential space.
 \end{enumerate}
 \end{proposition}
 
@@ -198,6 +193,7 @@ Proposition~\ref{prop:sum-topology}.
 
 \begin{theorem}[Cluster points and subsequences]\label{thm:cluster-point-subsequence}
 \uses{def:countability-axioms, def:cluster-point, def:filter-convergence, prop:filter-generation}
+\source{\cite[Chapter~2, Theorem~8(c)]{Kelley1975}}
 Let $X$ be a first countable space and $x\in X$.
 \begin{enumerate}
 \item Let $I$ be a set, $\mathcal{F}$ the filter on $I$ generated by a countable set of
@@ -208,7 +204,7 @@ Let $X$ be a first countable space and $x\in X$.
   some sequence converges to $x$ and lies eventually in every set of $\mathcal{F}$.
 \item If $x$ is a cluster point of a sequence $(x_n)$ in $X$, there is a strictly
   increasing map $\varphi\colon\mathbb{N}\to\mathbb{N}$ such that the subsequence
-  $(x_{\varphi(k)})$ converges to $x$ \cite[Chapter~2, Theorem~8(c)]{Kelley1975}.
+  $(x_{\varphi(k)})$ converges to $x$.
 \end{enumerate}
 \end{theorem}
 
@@ -235,3 +231,40 @@ $j_{n_{k+1}}>j_{n_k}$; then $\varphi(k)=j_{n_k}$ is strictly increasing, and
 $(x_{\varphi(k)})$ converges to $x$, since for every neighbourhood $V$ of $x$ all but
 finitely many $x_{j_n}$ lie in $V$ and $n_k\geq k$.
 \end{proof}
+
+\history
+
+The study of abstract spaces began with sequences. In 1906 Fréchet considered sets on which certain
+sequences have a limit, subject to the two conditions that a constant sequence converge to its value
+and that every subsequence of a convergent sequence have the same limit; closed sets, derived sets
+and continuity are defined there by sequences \cite{Frechet1906}. Urysohn showed, in a note written
+in 1922 or 1923 and published in 1926, which convergences can be recovered from the derived sets
+that they define: those for which a sequence converges to a point as soon as each of its
+subsequences has a subsequence converging to the point \cite{Urysohn1926}.
+
+The relation between such convergences and topologies was worked out around 1960. Kisyński extended
+the result of Urysohn to the topology whose closed sets are the sequentially closed ones
+\cite{Kisynski1960}, Dolcher studied the passage from convergences to topologies and back as a pair
+of functors \cite{Dolcher1960}, and Dudley wrote on sequential convergence in 1964
+\cite{Dudley1964}. Herrlich and Strecker describe this development, and call Dolcher's paper the
+first systematic investigation of it by categories \cite[pp.~289--292]{HerrlichStrecker1997}.
+
+Sequential spaces and Fréchet--Urysohn spaces were known informally for a long time, and Franklin
+was the first to examine them thoroughly, in 1965 \cite{Franklin1965} and 1967 \cite{Franklin1967},
+as Engelking notes \cite[p.~55]{Engelking1989}. Franklin does not assume that limits are unique, and
+describes the sequential spaces as the quotients of the first countable spaces, or of the metric
+spaces. The Fréchet--Urysohn spaces are the sequential spaces all of whose subspaces are sequential;
+Franklin and Engelking call them Fréchet spaces, as Arhangel'skii did in 1963 in a note that relates
+them to the images of metric spaces under certain maps \cite{Arhangelskii1963}.
+
+The text follows Engelking \cite[Section~1.6]{Engelking1989}, the second chapter of Kelley's book
+\cite{Kelley1975}, from which Theorem~\ref{thm:cluster-point-subsequence} is taken, and Franklin's
+first paper. Kelley's subsequences are more general: only the indices have to tend to infinity
+\cite[Chapter~2, p.~63]{Kelley1975}. The name Fréchet--Urysohn space is the one used in Mathlib.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+\texttt{Topology/Defs/Sequences.lean} and \texttt{Topology/Sequences.lean}, by
+Jan-David Salchow, Patrick Massot and Yury Kudryashov, and, for subsequences, in
+\texttt{Topology/Bases.lean}, by Johannes Hölzl and Mario Carneiro.

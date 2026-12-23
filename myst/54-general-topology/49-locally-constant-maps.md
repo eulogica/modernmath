@@ -134,7 +134,7 @@ Let $X$ be a compact space, and let $\mathcal{D}$ be the set of its discrete quo
 $E\in\mathcal{D}$ that consists of the families $(y_E)_{E\in\mathcal{D}}$ with $\pi_{E,F}(y_E)=y_F$ for all $E,F\in\mathcal{D}$ such that $E$ is finer than $F$.
 
 1. The map $x\mapsto(\pi_E(x))_{E\in\mathcal{D}}$ from $X$ to $L$ is continuous and surjective.
-1. If $X$ is a totally disconnected Hausdorff space, this map is a homeomorphism (Proposition 1.1.7 of {cite}`Wilson1998`). See also Tag 08ZY of {cite}`StacksProject`.
+1. If $X$ is a totally disconnected Hausdorff space, this map is a homeomorphism.
 
 :::
 
@@ -155,7 +155,7 @@ homeomorphism ({prf:ref}`thm-compact-to-hausdorff`).
 
 Let $X$ be a topological space, $Y$ a compact space and $W$ a clopen subset of $X\times Y$.
 
-1. For every $(a,b)\in W$ there are clopen sets $U\subseteq X$ and $V\subseteq Y$ with $(a,b)\in U\times V\subseteq W$ (Theorem 2 of {cite}`Buzyakova2001`).
+1. For every $(a,b)\in W$ there are clopen sets $U\subseteq X$ and $V\subseteq Y$ with $(a,b)\in U\times V\subseteq W$.
 1. If $X$ is also compact, there are clopen sets $U_1,\dots,U_n\subseteq X$ and $V_1,\dots,V_n\subseteq Y$ with
    $W=(U_1\times V_1)\cup\dots\cup(U_n\times V_n)$.
 1. If $X$ is also compact, and $X$ and $Y$ have only countably many clopen subsets, then $X\times Y$ has only countably many clopen subsets. The same is true with
@@ -176,8 +176,9 @@ finitely many of them cover $W$.
 the set of its finite subsets ({prf:ref}`prop-countable-sets`).
 :::
 
-Without a compact factor (1) is not true: there are a locally compact subspace $X$ of $\mathbb{R}^2$, a countable subspace $Z$ of $\mathbb{R}$ and a clopen subset of $X\times Z$ that is not a union of
-products of clopen sets (Example 1 of {cite}`Buzyakova2001`). According to that paper, the question whether every clopen subset of a product is such a union was asked by Bauer and by Shostak.
+Without a compact factor (1) is not true: there are a locally compact subspace $X$ of
+$\mathbb{R}^2$, a countable subspace $Z$ of $\mathbb{R}$ and a clopen subset of $X\times Z$ that
+is not a union of products of clopen sets. This is given here without proof.
 
 :::{prf:proposition} Spaces with countably many clopen subsets
 :label: prop-countably-many-clopen-sets
@@ -191,6 +192,33 @@ Let $X$ be such a space. It is locally compact ({prf:ref}`prop-locally-compact-r
 ({prf:ref}`prop-compact-sets`), and it is a union of sets of $\mathcal{B}$ ({prf:ref}`prop-topological-basis`), so it is the union of finitely many of them. The set of the finite subsets of
 $\mathcal{B}$ is countable ({prf:ref}`prop-countable-sets`).
 :::
+
+% history
+
+The representation of a compact space by discrete spaces belongs to the history of inverse
+limits. Alexandroff represented compact metric spaces by sequences of simpler ones in 1929
+{cite:p}`Alexandroff1929`, and Lefschetz defined the limit of a sequence of spaces and maps in
+its present form in 1931 {cite:p}`Lefschetz1931` and the limit of a system over any directed set
+in the book of 1942 {cite:p}`Lefschetz1942`; this account of the origins is Engelking's (notes
+to Section 2.5 of {cite}`Engelking1989`). That every totally disconnected compact Hausdorff
+space is the inverse limit of a system of finite discrete spaces, as in
+{prf:ref}`thm-discrete-quotients-compact`, is an exercise in Bourbaki (Chapter II, §4, Exercise
+22 of {cite}`Bourbaki1989`), which suggests the partitions into open sets. These spaces and
+their clopen subsets had been matched with the Boolean rings with unit by M. H. Stone in 1937
+(Theorems 1 and 4 of {cite}`Stone1937`).
+
+The analogue for groups is older. Krull made the Galois group of an infinite algebraic extension
+into a topological group in 1928 {cite:p}`Krull1928`, and this group is determined by the finite
+Galois groups in the same way. The proof of {prf:ref}`thm-discrete-quotients-compact` follows
+Wilson's book on profinite groups (Proposition 1.1.7 of {cite}`Wilson1998`); see also the Stacks
+Project (Tag 08ZY of {cite}`StacksProject`).
+
+The theorem on clopen subsets of a product with a compact factor ({prf:ref}`thm-clopen-boxes`)
+is from a paper of Buzyakova of 2001 (Theorem 2 of {cite}`Buzyakova2001`). According to that
+paper, the question whether every clopen subset of a product is a union of products of clopen
+sets was asked by Bauer and by Shostak. Buzyakova answered it in the negative, also for
+separable metrizable factors; the example mentioned after the theorem is Example 1 of
+{cite}`Buzyakova2001`.
 
 % formalisation-note
 

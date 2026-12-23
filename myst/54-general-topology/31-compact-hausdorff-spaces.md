@@ -12,15 +12,7 @@ this holds in all $R_1$ spaces, with inseparable points in place of equal points
 
 Compact sets are those of {prf:ref}`def-compact-space`; no separation axiom is part of the
 definition. Hausdorff and $R_1$ spaces are in [](#sec-hausdorff-spaces), regular spaces
-in [](#sec-regular-spaces) and normal spaces in [](#sec-normal-spaces). The
-section follows Chapter I, §9 of {cite}`Bourbaki1989`, Section 3.1 of {cite}`Engelking1989` and
-Chapter 5 of {cite}`Kelley1975`; the statements on $R_1$ spaces are as in Mathlib.
-
-The statements are formalised in Mathlib, in the files `Topology/Separation/Basic.lean`,
-`Topology/Separation/Hausdorff.lean` and `Topology/Separation/Regular.lean`, by
-Johannes Hölzl and Mario Carneiro, `Topology/DenseEmbedding.lean`, by Johannes Hölzl, Mario
-Carneiro and Patrick Massot, and `Topology/Homeomorph/Lemmas.lean`, by Johannes Hölzl,
-Patrick Massot, Sébastien Gouëzel, Zhouhang Zhou and Reid Barton.
+in [](#sec-regular-spaces) and normal spaces in [](#sec-normal-spaces).
 
 :::{prf:proposition} Compact sets in $R_1$ spaces
 :label: prop-compact-sets-r1
@@ -33,8 +25,7 @@ Let $X$ be an $R_1$ space and let $K$ and $L$ be compact subsets of $X$.
    of $K$, and $\overline{K}=\bigcup_{x\in K}\overline{\{x\}}$. Every open set that contains $K$
    contains $\overline{K}$.
 1. The closure $\overline{K}$ is compact. A set $S\subseteq X$ is contained in a compact subset
-   of $X$ if and only if $\overline{S}$ is compact; for Hausdorff spaces this is
-   Chapter I, §9, no. 3, Proposition 6 of {cite}`Bourbaki1989`.
+   of $X$ if and only if $\overline{S}$ is compact.
 
 :::
 
@@ -67,10 +58,8 @@ K$, then $\overline{S}$ is a closed subset of $\overline{K}$, so it is compact
 
 Let $X$ be a Hausdorff space.
 
-1. Every two disjoint compact subsets of $X$ are separated by neighbourhoods
-   (Chapter 5, Theorem 9 of {cite}`Kelley1975`; Theorem 3.1.6 of {cite}`Engelking1989`).
-1. Every compact subset of $X$ is closed
-   (Chapter I, §9, no. 3, Proposition 4 of {cite}`Bourbaki1989`; Theorem 3.1.8 of {cite}`Engelking1989`). In particular the intersection of two compact subsets of
+1. Every two disjoint compact subsets of $X$ are separated by neighbourhoods.
+1. Every compact subset of $X$ is closed. In particular the intersection of two compact subsets of
    $X$ is compact.
 1. If $K$ and $L$ are compact subsets of $X$, every neighbourhood of $K\cap L$ contains $U\cap V$
    for some neighbourhood $U$ of $K$ and some neighbourhood $V$ of $L$.
@@ -103,10 +92,10 @@ $U=U'\cup W$. Then $K\subseteq U$ and $U\cap V=W\cap V\subseteq W$.
 Let $X$ be a regular space and $K\subseteq X$ a compact set.
 
 1. The set $K$ and every closed set $F\subseteq X$ with $K\cap F=\emptyset$ are separated by
-   neighbourhoods (Theorem 3.1.6 of {cite}`Engelking1989`).
+   neighbourhoods.
 1. For every open set $U\supseteq K$ there is an open set $V$ with
    $K\subseteq V\subseteq\overline{V}\subseteq U$. So the closed neighbourhoods of $K$ form a
-   fundamental system of neighbourhoods of $K$ (Chapter 5, Theorem 10 of {cite}`Kelley1975`).
+   fundamental system of neighbourhoods of $K$.
 1. $\overline{K}=\ker(K)$.
 
 :::
@@ -129,7 +118,7 @@ $x$, and $x\notin\ker(K)$ ({prf:ref}`prop-neighbourhood-kernel`).
 :::{prf:theorem} Compact Hausdorff spaces are normal
 :label: thm-compact-normal
 
-Every compact Hausdorff space is normal (Chapter I, §9, no. 2, Proposition 2 of {cite}`Bourbaki1989`; Theorem 3.1.9 of {cite}`Engelking1989`), and therefore a $T_4$ space. More generally, every compact
+Every compact Hausdorff space is normal, and therefore a $T_4$ space. More generally, every compact
 $R_1$ space is normal.
 :::
 
@@ -150,10 +139,8 @@ Let $X$ be a compact space, $Y$ a Hausdorff space and $f\colon X\to Y$ a continu
 
 1. The map $f$ is closed, and $f^{-1}(B)$ is compact for every compact set $B\subseteq Y$.
 1. If $f$ is injective, it is a closed embedding; if $f$ is surjective, it is a quotient map; if
-   $f$ is bijective, it is a homeomorphism
-   (Chapter I, §9, no. 4, Corollary 2 to Theorem 2 of {cite}`Bourbaki1989`; Theorems 3.1.12 and 3.1.13 of {cite}`Engelking1989`).
-1. A Hausdorff topology on the set $X$ that is coarser than the topology of $X$ is equal to it
-   (Chapter I, §9, no. 4, Corollary 3 to Theorem 2 of {cite}`Bourbaki1989`).
+   $f$ is bijective, it is a homeomorphism.
+1. A Hausdorff topology on the set $X$ that is coarser than the topology of $X$ is equal to it.
 1. Let $Z$ be a topological space, $A\subseteq Z$ a set with compact closure and
    $g\colon Z\to Y$ a map that is continuous on $\overline{A}$. Then
    $g(\overline{A})=\overline{g(A)}$.
@@ -233,3 +220,35 @@ closed, so $W\subseteq i(K)\subseteq i(X)$. An open set that does not meet the d
 $Y\setminus i(X)$ is empty, so $W=\emptyset$ and $U=\emptyset$. For the last assertion take for $i$
 the inclusion of $\mathbb{Q}$ in $\mathbb{R}$.
 :::
+
+% history
+
+The first theorems on compact sets in general spaces are in the paper of 1921 in which Vietoris
+defined compactness. Vietoris proved there, for compact spaces that are regular, that compact
+sets are closed and that disjoint closed sets have disjoint neighbourhoods
+({cite}`Vietoris1921`; p. 133 of {cite}`Engelking1989`); Reitberger reports that Vietoris
+regarded the second as the main result of the paper, and that the proof is the one that Bourbaki
+gives (Section 2 of {cite}`Reitberger1997`). Alexandroff and Urysohn, who did not know this
+work, proved both statements for compact Hausdorff spaces in their memoir on compact spaces
+{cite:p}`AlexandroffUrysohn1929`. The histories of regular and normal spaces are in
+[](#sec-regular-spaces) and [](#sec-normal-spaces).
+
+Alexandroff studied the continuous maps of compact spaces in a paper of 1927 and showed that a
+continuous map from a compact space to a Hausdorff space is closed, and a homeomorphism if it is
+bijective {cite:p}`Alexandroff1927`. The paper relates these maps to decompositions of a space
+into closed sets, and also shows that the first assertion fails for spaces that are not
+Hausdorff.
+
+The text follows Bourbaki (Chapter I, §9 of {cite}`Bourbaki1989`), Engelking (Section 3.1 of
+{cite}`Engelking1989`) and Kelley (Chapter 5 of {cite}`Kelley1975`). In the first two, compact
+spaces are Hausdorff spaces by definition. The extension of these results to $R_1$ spaces
+replaces equal points by inseparable ones; for the axiom $R_1$ see [](#sec-hausdorff-spaces).
+
+% formalisation-note
+
+The statements on $R_1$ spaces are as in Mathlib. The statements are formalised in Mathlib, in
+the files `Topology/Separation/Basic.lean`, `Topology/Separation/Hausdorff.lean` and
+`Topology/Separation/Regular.lean`, by Johannes Hölzl and Mario Carneiro,
+`Topology/DenseEmbedding.lean`, by Johannes Hölzl, Mario Carneiro and Patrick Massot, and
+`Topology/Homeomorph/Lemmas.lean`, by Johannes Hölzl, Patrick Massot, Sébastien Gouëzel,
+Zhouhang Zhou and Reid Barton.

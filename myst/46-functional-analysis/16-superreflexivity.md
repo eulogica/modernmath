@@ -3,7 +3,7 @@
 
 Reflexivity is not determined by the finite-dimensional subspaces of a space,
 but superreflexivity is: it asks that every space whose finite-dimensional
-subspaces look like those of $X$ be reflexive. Enflo's theorem identifies the
+subspaces look like those of $X$ be reflexive. The main theorem identifies the
 superreflexive spaces with the spaces admitting an equivalent uniformly convex
 norm.
 
@@ -14,28 +14,24 @@ An infinite-dimensional Banach space $X$ is *finitely representable* in an
 infinite-dimensional Banach space $Y$ if for every finite-dimensional subspace
 $E$ of $X$ and $\varepsilon>0$ there are a subspace $F$ of $Y$ with $\dim
 F=\dim E$ and an isomorphism $T\colon E\to F$ with
-$\|T\|\,\|T^{-1}\|<1+\varepsilon$ (Definition 11.1.1 of {cite}`AlbiacKalton2006`).
-The notion is due to James as attributed in (Section 11.1 of {cite}`AlbiacKalton2006`).
+$\|T\|\,\|T^{-1}\|<1+\varepsilon$.
 :::
 
 :::{prf:proposition} Finite representability
 :label: prop-finitely-representable
 
-Finite representability is transitive (Proposition 11.1.4 of {cite}`AlbiacKalton2006`);
+Finite representability is transitive;
 $\ell^\infty$ is finitely representable in $c_0$ without embedding in it, and
-$L^p$ is finitely representable in $\ell^p$ for $1\leq p<\infty$
-(Remark 11.1.3(b) and Proposition 11.1.7 of {cite}`AlbiacKalton2006`). A separable
-space finitely representable in $\ell^p$ is isometric to a subspace of $L^p$
-(Theorem 11.1.8 of {cite}`AlbiacKalton2006`).
+$L^p$ is finitely representable in $\ell^p$ for $1\leq p<\infty$. A separable
+space finitely representable in $\ell^p$ is isometric to a subspace of $L^p$.
 :::
 
 :::{prf:definition} Superreflexive space
 :label: def-superreflexive
 
 A Banach space $X$ is *superreflexive* if every Banach space finitely
-representable in $X$ is reflexive (Problem 11.6 of {cite}`AlbiacKalton2006`). Since
+representable in $X$ is reflexive. Since
 $X$ is finitely representable in itself, a superreflexive space is reflexive.
-The concept was introduced by James (p. 287 of {cite}`Enflo1972`).
 :::
 
 :::{prf:definition} Finite tree property
@@ -47,11 +43,10 @@ $(n+1,\varepsilon)$-part of a tree if $\|x_{2j-1}-x_{2j}\|>\varepsilon$ for all
 $j$ and the midpoints $((x_1+x_2)/2,\dots,(x_{2^{n+1}-1}+x_{2^{n+1}})/2)$ form an
 $(n,\varepsilon)$-part of a tree. A Banach space has the *finite tree
 property* if for some $\varepsilon>0$ and every $n$ there is an
-$(n,\varepsilon)$-part of a tree in its unit ball
-(Definitions of {cite}`Enflo1972`).
+$(n,\varepsilon)$-part of a tree in its unit ball.
 :::
 
-:::{prf:theorem} Enflo
+:::{prf:theorem} Renorming of superreflexive spaces
 :label: thm-enflo-renorming
 
 For a Banach space $X$ the following are equivalent:
@@ -62,32 +57,56 @@ For a Banach space $X$ the following are equivalent:
 1. $X$ has an equivalent uniformly smooth norm;
 1. $X$ has an equivalent norm that is both uniformly convex and uniformly
    smooth;
-1. $X$ has an equivalent norm whose unit ball is uniformly non-square.
-
-(Main Theorem and Corollaries 1, 2 and 3 of {cite}`Enflo1972`). Moreover $X$ has an
-equivalent uniformly smooth norm if and only if $X^*$ has one
-(Corollary 4 of {cite}`Enflo1972`), so by the equivalence of (3) and (4), $X$ is
+1. $X$ has an equivalent norm whose unit ball is uniformly non-square.Moreover $X$ has an
+equivalent uniformly smooth norm if and only if $X^*$ has one, so by the equivalence of (3) and (4), $X$ is
 superreflexive if and only if $X^*$ is.
 :::
 
-Enflo's proof of the equivalences uses James's theorem that a uniformly
-non-square space does not have the finite tree property, James's theorem that a
-space isomorphic to a uniformly convex or uniformly non-square space is
-superreflexive, and Asplund's averaging theorem for (5), as quoted in
-(statement (1) and p. 287 of {cite}`Enflo1972`); Corollary 4 there is obtained
-from the duality between uniform convexity and uniform Fréchet
-differentiability of the norm. Albiac and Kalton attribute the renorming of
-superreflexive spaces by uniformly convex norms to Enflo and Pisier
-(Problem 11.6 of {cite}`AlbiacKalton2006`), and Diestel records Pisier's theorem that
-every uniformly convexifiable space has an equivalent uniformly convex norm with
-modulus of convexity of power type
-(Chapter VIII, Notes and Remarks, p. 143 of {cite}`Diestel1984`).
+The equivalences rest on four facts: a space without the finite tree property has an equivalent
+uniformly convex norm, a uniformly non-square space does not have the finite tree property, a
+space isomorphic to a uniformly convex or uniformly non-square space is superreflexive, and a
+space with an equivalent uniformly convex norm and an equivalent uniformly smooth norm has, by
+averaging the two, one that is both, which gives (5). The last assertion follows from the
+duality between uniform convexity and uniform Fréchet differentiability of the norm. Moreover
+every space with an equivalent uniformly convex norm has one with modulus of convexity of power
+type. All this is given here without proof.
 
 :::{prf:example}
 :label: ex-superreflexive-spaces
 
 Hilbert spaces and $L^p$, $1<p<\infty$, are superreflexive
 ({prf:ref}`ex-uniformly-convex-spaces`). Tsirelson's space is reflexive but
-contains no superreflexive subspace (introduction of {cite}`FigielJohnson1974`),
+contains no infinite-dimensional superreflexive subspace,
 so it is not superreflexive.
 :::
+
+% history
+
+Reflexivity cannot be read off from the finite-dimensional subspaces of a space. James isolated
+the part of it that can, in papers of 1972 that go back to a lecture of 1967. There James
+introduced finite representability, the finite tree property and superreflexivity
+({cite}`James1972SelfDual`; {cite}`James1972SuperReflexive`); see Section 11.1 of
+{cite}`AlbiacKalton2006`. This continued the work of 1964 on uniformly non-square spaces
+{cite:p}`James1964NonSquare`. James showed that a uniformly non-square space does not have the
+finite tree property, and that a space isomorphic to a uniformly convex or to a uniformly
+non-square space is superreflexive, and asked whether the converses hold; see statement (1) and
+p. 287 of {cite}`Enflo1972` and Section 11.9 of {cite}`Pisier2016`.
+
+Enflo answered in 1972 by constructing an equivalent uniformly convex norm on every space
+without the finite tree property (Main Theorem of {cite}`Enflo1972`). Together with the results
+of James this gives the equivalence of (1) to (4) and (6) in {prf:ref}`thm-enflo-renorming`, and
+it shows that superreflexivity passes to the dual. Condition (5) comes from a theorem of Asplund
+of 1967 on averaging two norms {cite:p}`Asplund1967`. Pisier gave another proof in 1975, by
+inequalities for martingales, and showed that the norm can be chosen with modulus of convexity
+of power type {cite:p}`Pisier1975`; see Chapter VIII, Notes and Remarks, p. 143 of
+{cite}`Diestel1984`. Albiac and Kalton credit the renorming to Enflo and Pisier together
+(Problem 11.6 of {cite}`AlbiacKalton2006`).
+
+James had conjectured in 1964 that a space is reflexive if for some $n$ its subspaces stay
+uniformly away from the $n$-dimensional $\ell^1$ space, and Enflo remarked that such spaces
+would then be superreflexive too. James refuted the conjecture in 1974, already for $n=3$
+{cite:p}`James1974Nonoctahedral`. The reflexive space without infinite-dimensional
+superreflexive subspaces in {prf:ref}`ex-superreflexive-spaces` is Tsirelson's space of 1974
+{cite:p}`Tsirelson1974`, as Figiel and Johnson noted (introduction of
+{cite}`FigielJohnson1974`). The text follows Section 11.1 of the book of Albiac and Kalton
+{cite:p}`AlbiacKalton2006` and the paper of Enflo {cite:p}`Enflo1972`.

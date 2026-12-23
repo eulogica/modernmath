@@ -58,3 +58,30 @@ orbit equivalence relation of a Borel action of a Polish group is analytic and
 all its classes are Borel. It need not be Borel itself: isomorphism of
 countable graphs is an example ({prf:ref}`thm-complete-analytic`).
 :::
+
+% history
+
+Borel actions of groups were first studied for second countable locally compact groups, in
+ergodic theory, in operator algebras and in the theory of unitary representations. Mackey
+{cite:p}`Mackey1962`, Varadarajan {cite:p}`Varadarajan1963` and Glimm
+{cite:p}`Glimm1961Transformation` are the early works from which later ones on Polish groups set
+out. Such groups have a Haar measure, which other Polish groups lack; Baire category takes its
+place there. Effros used it in 1965 for actions of Polish groups on Polish spaces, with
+applications to C*-algebras {cite:p}`Effros1965`, and Miller in 1977 for Borel actions
+{cite:p}`Miller1977`.
+
+A second source was logic. Scott proved, in a paper that appeared in 1965, that a countable
+structure is determined among the countable structures by one sentence of the infinitary logic
+$L_{\omega_1\omega}$ {cite:p}`Scott1965`; hence its isomorphism class is a Borel set. Vaught
+treated the isomorphism relation in 1974 as the orbit equivalence relation of an action of
+$S_\infty$, and with this paper invariant descriptive set theory began {cite:p}`Vaught1974`.
+Vaught's conjecture on the number of countable models, stated in 1961 {cite:p}`Vaught1961`, was
+carried over to orbits of Polish groups by Miller, and motivated much of the later work
+{cite:p}`BeckerKechris1996`. The example in {prf:ref}`rem-orbit-er-not-borel` is from a paper of
+Friedman and Stanley of 1989 on the isomorphism relations of classes of countable structures
+{cite:p}`FriedmanStanley1989`.
+
+Becker and Kechris brought the two lines together. In the introduction to their book they
+describe the actions of general Polish groups as a subject of its own, and show that the
+continuous and the Borel theory agree {cite:p}`BeckerKechris1996`. Hjorth's book
+{cite:p}`Hjorth2000` and Gao's textbook {cite:p}`Gao2009` continue this work.

@@ -1,0 +1,305 @@
+\section{Barrelled spaces and spaces of operators}\label{sec:barrelled-spaces}
+
+Barrelled spaces are the locally convex spaces in which the uniform boundedness principle
+holds: every pointwise bounded family of continuous linear maps on them is equicontinuous. Baire
+spaces, and so Banach and Fr\'echet spaces, are barrelled. Spaces of continuous linear maps
+carry the topologies of uniform convergence on families of bounded sets, among them the
+topologies of pointwise, compact and bounded convergence; on spaces with the Heine--Borel
+property the last two agree. For Banach spaces the Banach--Steinhaus theorem below is
+Theorem~\ref{thm:uniform-boundedness}.
+
+The conventions are those of Section~\ref{sec:locally-convex-spaces}: topological vector spaces
+need not be Hausdorff, and the scalar field $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$. We
+write $L(E,G)$ for the space of continuous linear maps between topological vector spaces $E$
+and $G$ over $\mathbb{F}$.
+
+This entry contains barrels and barrelled spaces (Definition~\ref{def:barrelled-space} and
+Proposition~\ref{prop:barrels}); the theorem that Baire spaces are barrelled
+(Theorem~\ref{thm:baire-barrelled}); the Banach--Steinhaus theorem for barrelled spaces
+(Theorem~\ref{thm:barrelled-banach-steinhaus}) and the continuity of pointwise limits
+(Corollary~\ref{cor:barrelled-pointwise-limit}); the topologies of uniform convergence on spaces
+of operators (Definition~\ref{def:s-topology} and Proposition~\ref{prop:s-topology}); and the
+Heine--Borel property and Montel spaces (Definition~\ref{def:montel-space} and
+Propositions~\ref{prop:heine-borel-normed}, \ref{prop:heine-borel-permanence}
+and~\ref{prop:montel-compact-convergence}).
+
+\begin{definition}[Barrels and barrelled spaces]\label{def:barrelled-space}
+\uses{def:topological-vector-space, def:seminorm, def:balanced-absorbent}
+\source{\cite[Definition~4.1(i)]{Osborne2014}; \cite[Definition~4.1(ii)]{Osborne2014};
+  \cite[Chapter~III, \S4, no.~1, Definitions~1 and~2]{Bourbaki1987TVS}}
+Let $E$ be a topological vector space over $\mathbb{F}$. A \emph{barrel} in $E$ is a closed,
+absolutely convex, absorbent subset of $E$. A seminorm $p$
+on $E$ is \emph{lower semicontinuous} if $\{x\in E:p(x)\leq t\}$ is closed for every
+$t\in\mathbb{R}$. The space $E$ is \emph{barrelled} if every lower semicontinuous seminorm on
+$E$ is continuous. Equivalently, every barrel in $E$ is a neighbourhood of $0$ (see also Proposition~\ref{prop:barrels}(3)).
+\end{definition}
+
+\begin{proposition}[Barrels and lower semicontinuous seminorms]\label{prop:barrels}
+\uses{def:barrelled-space, prop:minkowski-functionals, prop:seminorm-properties, prop:seminorm-continuity}
+\source{\cite[\S21, no.~2, proof of~(3)]{Koethe1969};
+  \cite[\S21, no.~2, (2) and~(3)]{Koethe1969};
+  \cite[Chapter~III, \S4, no.~1, Proposition~1 and its corollary]{Bourbaki1987TVS};
+  \cite[Proposition~7.5]{Treves1967}}
+Let $E$ be a topological vector space over $\mathbb{F}$.
+\begin{enumerate}
+\item If $p$ is a lower semicontinuous seminorm on $E$, then $\{x:p(x)\leq1\}$ is a barrel.
+\item If $B$ is a barrel, its Minkowski functional $g_B$ is a lower semicontinuous seminorm and
+  $B=\{x:g_B(x)\leq1\}$.
+\item $E$ is barrelled if and only if every barrel in $E$ is a neighbourhood of $0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:minkowski-functionals, prop:seminorm-properties, prop:seminorm-continuity}
+\source{\cite[Theorem~1.35(c) and~(d)]{Rudin1991}}
+(1) The set is closed by lower semicontinuity. It is absolutely convex by the argument for
+balls in Proposition~\ref{prop:seminorm-properties}(2), and absorbent because it contains the
+absorbent set $B_p(0,1)$. (2) By Proposition~\ref{prop:minkowski-functionals}(2) and~(3), $g_B$ is a seminorm and $B\subseteq\{g_B\leq1\}$. If $g_B(x)\leq1$ and $t>1$, then $x\in tB$, so $t^{-1}x\in
+B$; letting $t\to1$ and using that $B$ is closed gives $x\in B$. Hence $\{g_B\leq t\}=tB$ is
+closed for $t>0$, so is $\{g_B\leq0\}=\bigcap_{t>0}tB$, and $\{g_B\leq t\}=\emptyset$ for $t<0$.
+(3) If $E$ is barrelled and $B$ is a barrel, then $g_B$ is continuous, so $B$ contains the open
+neighbourhood $\{g_B<1\}$ of $0$. Conversely, if every barrel is a neighbourhood of $0$ and $p$ is
+a lower semicontinuous seminorm, then the barrel $\{p\leq1\}$, which lies in $B_p(0,2)$, is a
+neighbourhood of $0$, and $p$ is continuous by Proposition~\ref{prop:seminorm-continuity}(1).
+\end{proof}
+
+\begin{theorem}[Baire spaces are barrelled]\label{thm:baire-barrelled}
+\uses{def:barrelled-space, def:baire-space, prop:seminorm-continuity, thm:baire-category, def:frechet-space}
+\source{\cite[Theorem~4.5]{Osborne2014};
+  \cite[Chapter~III, \S4, no.~1, Proposition~2 and its corollary]{Bourbaki1987TVS};
+  \cite[Proposition~23.23]{MeiseVogt1997}}
+A topological vector space over $\mathbb{F}$ that is a Baire space is barrelled. In particular,
+Fr\'echet spaces, and so Banach spaces, are barrelled.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:seminorm-continuity, thm:baire-category}
+Let $p$ be a lower semicontinuous seminorm on $E$. The sets $\{p\leq n\}$, $n\geq1$, are closed
+and cover $E$, so, as $E$ is a Baire space, one of them has an interior point $x_0$: there is a neighbourhood $V$ of $0$
+with $x_0+V\subseteq\{p\leq n\}$. For $v\in V$, $p(v)\leq p(x_0+v)+p(x_0)\leq2n$, so $V\subseteq
+B_p(0,2n+1)$, and $p$ is continuous by Proposition~\ref{prop:seminorm-continuity}(1). A Fr\'echet
+space is completely metrizable, hence a Baire space by Theorem~\ref{thm:baire-category}.
+\end{proof}
+
+\begin{theorem}[Banach--Steinhaus theorem]\label{thm:barrelled-banach-steinhaus}
+\uses{def:barrelled-space, def:von-neumann-bounded, prop:bounded-seminorms, thm:locally-convex-seminorms, prop:seminorm-topology, prop:seminorm-continuity}
+\source{\cite[Proposition~4.14(a) and Theorem~4.16(d)]{Osborne2014};
+  \cite[Chapter~III, \S4, no.~2, Theorem~1]{Bourbaki1987TVS};
+  \cite[Proposition~23.27]{MeiseVogt1997}}
+Let $E$ be a barrelled space and $G$ a locally convex space over $\mathbb{F}$, and let
+$\mathcal{T}\subseteq L(E,G)$ be \emph{pointwise bounded}, that is, $\{T(x):T\in\mathcal{T}\}$
+is bounded for every $x\in E$. Then $\mathcal{T}$ is \emph{equicontinuous}: for every
+neighbourhood $V$ of $0$ in $G$ there is a neighbourhood $U$ of $0$ in $E$ with $T(U)\subseteq V$
+for every $T\in\mathcal{T}$.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:bounded-seminorms, thm:locally-convex-seminorms, prop:seminorm-topology, prop:seminorm-continuity}
+If $\mathcal{T}$ is empty there is nothing to prove. Otherwise, by
+Theorem~\ref{thm:locally-convex-seminorms} and Proposition~\ref{prop:seminorm-topology}(1),
+$V$ contains $B_q(0,r)$ for a continuous seminorm $q$ on $G$ and some $r>0$. By
+Proposition~\ref{prop:bounded-seminorms}, $p(x)=\sup_{T\in\mathcal{T}}q(T(x))$ is finite for
+every $x$; it is a seminorm, and it is lower semicontinuous, as
+$\{p\leq t\}=\bigcap_T\{x:q(T(x))\leq t\}$ is an intersection of closed sets. Since $E$ is
+barrelled, $p$ is continuous, so $U=B_p(0,r)$ is a neighbourhood of $0$, and $q(T(x))<r$ for
+$x\in U$ and $T\in\mathcal{T}$.
+\end{proof}
+
+\begin{corollary}[Pointwise limits of continuous linear maps]\label{cor:barrelled-pointwise-limit}
+\uses{thm:barrelled-banach-steinhaus, prop:tvs-bounded-sets, prop:balanced-neighbourhoods}
+\source{\cite[Proposition~4.19]{Osborne2014}; \cite[Theorem~2.8]{Rudin1991};
+  \cite[Chapter~III, \S4, no.~2, Corollary~2 to Theorem~1]{Bourbaki1987TVS}}
+Let $E$ be a barrelled space and $G$ a Hausdorff locally convex space over $\mathbb{F}$, and let
+$(T_n)$ be a sequence in $L(E,G)$ such that $T(x)=\lim_nT_n(x)$ exists for every $x\in E$. Then
+$T$ is linear and continuous.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:barrelled-banach-steinhaus, prop:tvs-bounded-sets, prop:balanced-neighbourhoods}
+\source{\cite[proof of Proposition~4.19]{Osborne2014}}
+Limits in $G$ are unique, and addition and scalar multiplication are continuous, so
+$T(ax+by)=\lim_n(aT_n(x)+bT_n(y))=aT(x)+bT(y)$.
+For each $x$, the set $\{T(x)\}\cup\{T_n(x):n\geq1\}$ is compact, hence bounded
+(Proposition~\ref{prop:tvs-bounded-sets}(3)), so $\{T_n\}$ is pointwise bounded and, by
+Theorem~\ref{thm:barrelled-banach-steinhaus}, equicontinuous. Let $V$ be a closed neighbourhood
+of $0$ in $G$ (Proposition~\ref{prop:balanced-neighbourhoods}) and $U$ a neighbourhood of $0$ in
+$E$ with $T_n(U)\subseteq V$ for all $n$. Then $T(U)\subseteq V$, as $V$ is closed, so $T$ is
+continuous at $0$, hence continuous.
+\end{proof}
+
+\begin{definition}[Topologies of uniform convergence]\label{def:s-topology}
+\uses{def:von-neumann-bounded, def:topological-vector-space}
+\source{\cite[Section~3.6]{Osborne2014};
+  \cite[Chapter~III, \S3, no.~1, Remark~2]{Bourbaki1987TVS};
+  \cite[Chapter~III, \S3, no.~1, Examples~1 to~4]{Bourbaki1987TVS}}
+Let $E$ and $G$ be topological vector spaces over $\mathbb{F}$, and let $\mathfrak{S}$ be a
+non-empty family of bounded subsets of $E$ that is directed, that is, any two members of
+$\mathfrak{S}$ are contained in a third. For $A\in\mathfrak{S}$ and a neighbourhood $V$ of $0$ in
+$G$, let $N(A,V)=\{T\in L(E,G):T(A)\subseteq V\}$. The \emph{topology of uniform
+convergence} on $\mathfrak{S}$ is the topology on $L(E,G)$ in which a set $\mathcal{O}$ is open if and only if
+for every $T_0\in\mathcal{O}$ there are $A\in\mathfrak{S}$ and $V$ with
+$T_0+N(A,V)\subseteq\mathcal{O}$. For the families of finite subsets, of compact subsets and of
+bounded subsets of $E$ it is the topology of \emph{pointwise}, of \emph{compact} and of
+\emph{bounded convergence}; the space $E^*$ with the topology of bounded convergence is the
+\emph{strong dual} of $E$. The topology of uniform convergence on
+$\mathfrak{S}$ is also called the $\mathfrak{S}$-topology, and pointwise convergence is also
+called simple convergence.
+\end{definition}
+
+\begin{proposition}[Topologies of uniform convergence]\label{prop:s-topology}
+\uses{def:s-topology, prop:bounded-seminorms, prop:tvs-bounded-sets, thm:locally-convex-seminorms, prop:seminorm-topology, prop:seminorm-hausdorff, prop:weak-topology}
+\source{\cite[Section~3.6]{Osborne2014};
+  \cite[Chapter~III, \S3, no.~1, corollary to Proposition~1, and formula~(1)]{Bourbaki1987TVS};
+  \cite[Chapter~III, \S3, no.~2, Proposition~3]{Bourbaki1987TVS};
+  \cite[Chapter~III, \S3, no.~1, Example~4]{Bourbaki1987TVS}}
+Let $E$ be a topological vector space and $G$ a locally convex space over $\mathbb{F}$, and let
+$\mathfrak{S}$ be as in Definition~\ref{def:s-topology}.
+\begin{enumerate}
+\item The topology of uniform convergence on $\mathfrak{S}$ is defined by the seminorms
+  $p_{A,q}(T)=\sup_{x\in A}q(T(x))$, with $A\in\mathfrak{S}$ and $q$ a continuous seminorm on
+  $G$. In particular $L(E,G)$ with this topology is a locally convex space.
+\item A net $(T_\lambda)$ converges to $T$ in this topology if and only if it converges to $T$
+  uniformly on each $A\in\mathfrak{S}$: for every $A\in\mathfrak{S}$ and every neighbourhood $V$
+  of $0$ in $G$ there is $\lambda_0$ with $T_\lambda(x)-T(x)\in V$ for all $x\in A$ and
+  $\lambda\geq\lambda_0$.
+\item If $G$ is Hausdorff and the members of $\mathfrak{S}$ cover $E$, the topology is
+  Hausdorff.
+\item If $\mathfrak{S}\subseteq\mathfrak{S}'$, the topology of uniform convergence on
+  $\mathfrak{S}$ is coarser than that on $\mathfrak{S}'$.
+\item On $E^*=L(E,\mathbb{F})$ the topology of pointwise convergence is the weak* topology.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:bounded-seminorms, prop:tvs-bounded-sets, thm:locally-convex-seminorms, prop:seminorm-topology, prop:seminorm-hausdorff, prop:weak-topology}
+(1) If $T\in L(E,G)$ and $A\in\mathfrak{S}$, then $T(A)$ is bounded
+(Proposition~\ref{prop:tvs-bounded-sets}(4)), so $p_{A,q}(T)<\infty$ by
+Proposition~\ref{prop:bounded-seminorms} and Theorem~\ref{thm:locally-convex-seminorms}; and
+$p_{A,q}$ is a seminorm. By Theorem~\ref{thm:locally-convex-seminorms} and
+Proposition~\ref{prop:seminorm-topology}(1), every neighbourhood $V$ of $0$ in $G$ contains some
+$B_q(0,r)$ with $q$ a continuous seminorm, and then $\{p_{A,q}<r\}\subseteq N(A,V)$; conversely
+$N(A,B_q(0,r))\subseteq\{p_{A,q}\leq r\}$. A finite set of seminorms $p_{A_i,q_i}$ is dominated
+by $p_{A,q}$ with $A\in\mathfrak{S}$ containing every $A_i$ and $q=\max_iq_i$. So the sets
+$T_0+N(A,V)$ and the balls of the seminorms $p_{A,q}$ define the same topology, and
+Proposition~\ref{prop:seminorm-topology} applies. (2) By (1), the sets $T+N(A,V)$ form a base
+of neighbourhoods of $T$, and $T_\lambda\in T+N(A,V)$ means that $T_\lambda(x)-T(x)\in V$ for
+all $x\in A$. (3) If $T\neq0$, then $T(x)\neq0$ for some $x$ in
+some $A\in\mathfrak{S}$, and $q(T(x))>0$ for a continuous seminorm $q$
+(Proposition~\ref{prop:seminorm-hausdorff}); so $p_{A,q}(T)>0$, and
+Proposition~\ref{prop:seminorm-hausdorff} applies. (4) Every set $N(A,V)$ with $A\in\mathfrak{S}$
+is a basic neighbourhood for $\mathfrak{S}'$. (5) For finite $A$ and $q=c|\cdot|$, the seminorms
+$p_{A,q}$ are $c\max_{x\in A}|f(x)|$, which define the weak* topology by
+Proposition~\ref{prop:weak-topology}(1).
+\end{proof}
+
+\begin{definition}[Heine--Borel property and Montel spaces]\label{def:montel-space}
+\uses{def:von-neumann-bounded, def:barrelled-space, def:locally-convex-space}
+\source{\cite[Section~1.8(i)]{Rudin1991}; \cite[Definition~5.19]{Osborne2014}}
+A topological vector space over $\mathbb{F}$ has the \emph{Heine--Borel property} if every
+closed bounded subset of it is compact. A \emph{Montel space}
+is a Hausdorff barrelled locally convex space with the Heine--Borel property.
+\end{definition}
+
+\begin{proposition}[Normed spaces with the Heine--Borel property]\label{prop:heine-borel-normed}
+\uses{def:montel-space, prop:bounded-seminorms, thm:riesz-compact-ball}
+\source{\cite[Theorem~1.23]{Rudin1991}}
+A normed space over $\mathbb{F}$ has the Heine--Borel property if and only if it is
+finite-dimensional.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:bounded-seminorms, thm:riesz-compact-ball}
+By Proposition~\ref{prop:bounded-seminorms}, the bounded subsets of a normed space are those
+contained in a closed ball. If the space has the Heine--Borel property, its closed unit ball is
+compact, and it is finite-dimensional by Theorem~\ref{thm:riesz-compact-ball}. If it is
+finite-dimensional, every closed ball $\bar B(0,r)=r\bar B(0,1)$ is compact by the same theorem,
+and a closed bounded set is a closed subset of such a ball.
+\end{proof}
+
+\begin{proposition}[Subspaces and products]\label{prop:heine-borel-permanence}
+\uses{def:montel-space, prop:tvs-bounded-sets, prop:bounded-closure}
+\source{\cite[\S27, no.~2, (4)]{Koethe1969}}
+Let $E$ be a topological vector space over $\mathbb{F}$.
+\begin{enumerate}
+\item If $E$ has the Heine--Borel property, so does every closed linear subspace of $E$ with the
+  subspace topology.
+\item A product of Hausdorff topological vector spaces with the Heine--Borel property, with the
+  product topology, has the Heine--Borel property.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:tvs-bounded-sets, prop:bounded-closure}
+(1) If $M$ is a closed subspace and $B\subseteq M$ is closed and bounded in $M$, it is closed in
+$E$, and bounded in $E$ by Proposition~\ref{prop:tvs-bounded-sets}(4) applied to the inclusion; so it
+is compact. (2) Let $B$ be a closed bounded subset of $\prod_iE_i$. Each projection $\pi_i(B)$ is
+bounded (Proposition~\ref{prop:tvs-bounded-sets}(4)), so its closure $K_i$ is closed and bounded
+(Proposition~\ref{prop:bounded-closure}), hence compact. Then $B$ is a closed subset of
+$\prod_iK_i$, which is compact by Tychonoff's theorem, so $B$ is compact.
+\end{proof}
+
+\begin{proposition}[Compact and bounded convergence]\label{prop:montel-compact-convergence}
+\uses{def:montel-space, def:s-topology, prop:s-topology, prop:tvs-bounded-sets, prop:bounded-closure}
+\source{\cite[Definition~34.2]{Treves1967}; \cite[Proposition~34.5]{Treves1967}}
+Let $E$ be a Hausdorff topological vector space over $\mathbb{F}$ with the Heine--Borel
+property and $G$ a locally convex space over $\mathbb{F}$. On $L(E,G)$ the topologies of compact
+convergence and of bounded convergence coincide.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:s-topology, prop:tvs-bounded-sets, prop:bounded-closure}
+Compact sets are bounded (Proposition~\ref{prop:tvs-bounded-sets}(3)), so the topology of compact
+convergence is coarser, by Proposition~\ref{prop:s-topology}(4). Conversely, a bounded set $A$
+lies in its closure $\bar A$, which is closed and bounded (Proposition~\ref{prop:bounded-closure})
+and so compact; and $N(\bar A,V)\subseteq N(A,V)$. So every basic neighbourhood of $0$ for bounded
+convergence contains one for compact convergence.
+\end{proof}
+
+\history
+
+The uniform boundedness principle was proved for Banach spaces in the 1920s; its history is in
+Section~\ref{sec:baire-principles}. Banach and Steinhaus, whose names it now often carries, treated it in a
+paper of 1927 \cite{BanachSteinhaus1927}. Bourbaki introduced the barrelled spaces in 1950
+\cite{Bourbaki1950}. They are the locally convex spaces to which the theorem extends, and
+include the Fr\'echet spaces, whose duality Dieudonn\'e and Schwartz had studied in
+1949 \cite{DieudonneSchwartz1949}. K\"othe traces the investigation of barrelled spaces, and of the
+related bornological spaces, to Mackey and Bourbaki \cite[Chapter~6, introduction]{Koethe1969}.
+
+Topologies on spaces of operators weaker than that of the norm were studied by von Neumann in 1929, on
+Hilbert space \cite{vonNeumann1929Algebra}. Arens considered topologies on sets of continuous maps in
+1946 \cite{Arens1946Topology}. The topologies of uniform convergence on the members of a family of
+sets are presented in this generality in the treatise of Bourbaki
+\cite[Chapter~III, \S3]{Bourbaki1987TVS}.
+
+Montel studied normal families of holomorphic functions, in which every sequence has a
+subsequence that converges or diverges uniformly, in a paper of 1912 \cite{Montel1912}. The theorem of
+Montel, in the language of this section, says that the Fr\'echet space of the holomorphic functions on
+an open subset of the plane has the Heine--Borel property, and Montel spaces are named after it
+\cite[Chapter~IV, Supplement, (2)]{RobertsonRobertson1973}, \cite[Theorem~14.6]{Treves1967}.
+Proposition~\ref{prop:heine-borel-normed} is Riesz's theorem of 1916 on the compactness of the unit ball
+\cite{Riesz1916}. Rudin proves more generally that a topological vector space with the Heine--Borel property
+in which $0$ has a bounded neighbourhood is finite-dimensional \cite[Theorem~1.23]{Rudin1991}.
+
+The text follows the books of Osborne \cite{Osborne2014} and Bourbaki \cite{Bourbaki1987TVS} for
+barrelled spaces and topologies on spaces of operators, with statements also from those of K\"othe
+\cite{Koethe1969}, Meise and Vogt \cite{MeiseVogt1997}, Tr\`eves \cite{Treves1967} and Rudin
+\cite{Rudin1991}. Most of these authors assume that the spaces are locally convex or Hausdorff where the
+statements here do not. Bourbaki adds to Corollary~\ref{cor:barrelled-pointwise-limit} that the
+convergence is uniform on totally bounded sets \cite[Chapter~III, \S4, no.~2]{Bourbaki1987TVS}.
+
+% formalisation-note
+
+The formalisation links in this entry point to Mathlib, including the files
+\texttt{Barrelled.lean} and \texttt{StrongTopology.lean} (by Anatole Dedecker) and
+\texttt{Montel.lean} (by Moritz Doll) of the directory \texttt{Mathlib/Analysis/LocallyConvex},
+and \texttt{UniformConvergenceCLM.lean} and \texttt{ContinuousLinearMap.lean} (by Anatole
+Dedecker and Yury Kudryashov), \texttt{PointwiseConvergenceCLM.lean} (by Moritz Doll) and
+\texttt{CompactConvergenceCLM.lean} (by Anatole Dedecker, Yury Kudryashov and Moritz Doll) of the
+directory \texttt{Mathlib/Topology/Algebra/Module/Spaces}; and to the file \texttt{Montel.lean}
+of the directory \texttt{TauCeti/Analysis/LocallyConvex} of Tau Ceti. Mathlib defines barrelled
+spaces by lower semicontinuous seminorms, over any non-trivially normed field, and does not
+define barrels. Its class \texttt{MontelSpace} is the Heine--Borel property alone, without the
+barrelled and Hausdorff conditions of Definition~\ref{def:montel-space}. Its spaces of operators
+are type synonyms of the space of continuous linear maps, one for each family $\mathfrak{S}$, and
+its Banach--Steinhaus theorem concludes uniform equicontinuity, which for linear maps is
+equicontinuity in the sense of Theorem~\ref{thm:barrelled-banach-steinhaus}.

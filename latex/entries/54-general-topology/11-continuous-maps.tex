@@ -13,9 +13,7 @@ along covers by closed sets or by sets whose interiors cover the space
 defines a coarsest topology on its domain making the maps continuous, and a family
 of maps from topological spaces a finest topology on their common codomain
 (Propositions~\ref{prop:initial-topologies} and~\ref{prop:final-topologies}); the
-subspace, product, quotient and sum topologies are of this kind
-\cite[Chapter~I, \S2, no.~3--4, Examples]{Bourbaki1989}. The treatment follows
-Chapter~I, \S2, \S3, no.~2, and \S7, no.~4--5 of \cite{Bourbaki1989}.
+subspace, product, quotient and sum topologies are of this kind.
 
 This entry contains, besides these statements, the criteria for continuity at a
 point (Proposition~\ref{prop:continuity-at-point}), the comparison of continuity
@@ -26,75 +24,78 @@ coinduced topology of a single map (Definition~\ref{def:induced-coinduced}).
 
 \begin{definition}[Continuity at a point, continuous map]\label{def:continuous-map}
 \uses{def:neighbourhood, def:filter-convergence}
+\source{\cite[Chapter~I, \S2, no.~1, Definition~1]{Bourbaki1989};
+  \cite[Chapter~I, \S7, no.~4, Proposition~9]{Bourbaki1989};
+  \cite[Chapter~I, \S2, no.~1, Definition~2]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map and $x\in X$. The map $f$
 is \emph{continuous at} $x$ if for every neighbourhood $W$ of $f(x)$ there is a
 neighbourhood $V$ of $x$ with $f(V)\subseteq W$, that is, if $f^{-1}(W)$ is a
-neighbourhood of $x$ for every neighbourhood $W$ of $f(x)$
-\cite[Chapter~I, \S2, no.~1, Definition~1]{Bourbaki1989}; in other words, $f(x')$
-tends to $f(x)$ as $x'$ tends along $\mathcal{N}(x)$
-\cite[Chapter~I, \S7, no.~4, Proposition~9]{Bourbaki1989}. The map $f$ is
-\emph{continuous} if it is continuous at every point of $X$
-\cite[Chapter~I, \S2, no.~1, Definition~2]{Bourbaki1989}.
+neighbourhood of $x$ for every neighbourhood $W$ of $f(x)$; in other words, $f(x')$
+tends to $f(x)$ as $x'$ tends along $\mathcal{N}(x)$. The map $f$ is
+\emph{continuous} if it is continuous at every point of $X$.
 \end{definition}
 
 \begin{proposition}[Continuity at a point]\label{prop:continuity-at-point}
 \uses{def:continuous-map, prop:closure, prop:filter-convergence, prop:map-limits, lem:ultrafilter-lemma}
+\source{\cite[Chapter~I, \S2, no.~1]{Bourbaki1989};
+  \cite[Chapter~I, \S2, no.~1, Proposition~1]{Bourbaki1989};
+  \cite[Chapter~I, \S7, no.~4, Corollary~1 to Proposition~9]{Bourbaki1989};
+  \cite[Chapter~I, \S7, no.~4, Corollary~2 to Proposition~9]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map and $x\in X$.
 \begin{enumerate}
 \item Let $\mathcal{B}$ be a fundamental system of neighbourhoods of $f(x)$. Then $f$
   is continuous at $x$ if and only if $f^{-1}(W)$ is a neighbourhood of $x$ for every
-  $W\in\mathcal{B}$ \cite[Chapter~I, \S2, no.~1]{Bourbaki1989}.
+  $W\in\mathcal{B}$.
 \item If $f$ is continuous at $x$ and $x\in\overline{A}$ for a set $A\subseteq X$, then
-  $f(x)\in\overline{f(A)}$ \cite[Chapter~I, \S2, no.~1, Proposition~1]{Bourbaki1989}.
+  $f(x)\in\overline{f(A)}$.
 \item The following are equivalent: $f$ is continuous at $x$; for every filter
   $\mathcal{F}$ on $X$ that converges to $x$, $f_*(\mathcal{F})$ converges to $f(x)$;
   for every ultrafilter $\mathcal{U}$ on $X$ that converges to $x$,
-  $f_*(\mathcal{U})$ converges to $f(x)$
-  \cite[Chapter~I, \S7, no.~4, Corollary~1 to Proposition~9]{Bourbaki1989}.
+  $f_*(\mathcal{U})$ converges to $f(x)$.
 \item Let $I$ be a set, $\mathcal{F}$ a filter on $I$ and $g\colon I\to X$ a map with
   limit $x$ along $\mathcal{F}$. If $f$ is continuous at $x$, then $f\circ g$ has limit
-  $f(x)$ along $\mathcal{F}$
-  \cite[Chapter~I, \S7, no.~4, Corollary~2 to Proposition~9]{Bourbaki1989}.
+  $f(x)$ along $\mathcal{F}$.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
 \uses{prop:closure, prop:map-limits, lem:ultrafilter-lemma}
+\source{\cite[Chapter~I, \S2, no.~1, proof of Proposition~1]{Bourbaki1989};
+  \cite[Chapter~I, \S7, no.~4, proof of Corollary~1]{Bourbaki1989}}
 The first part is the first part of Proposition~\ref{prop:map-limits} for the filter
 $\mathcal{N}(x)$. For the second, let $W$ be a neighbourhood of $f(x)$. Then
 $f^{-1}(W)$ is a neighbourhood of $x$, so it meets $A$, and $W$ meets $f(A)$; hence
-$f(x)\in\overline{f(A)}$ by Proposition~\ref{prop:closure}
-\cite[Chapter~I, \S2, no.~1, proof of Proposition~1]{Bourbaki1989}. In the third part,
+$f(x)\in\overline{f(A)}$ by Proposition~\ref{prop:closure}. In the third part,
 if $f$ is continuous at $x$ and $\mathcal{F}\supseteq\mathcal{N}(x)$, then
 $f^{-1}(W)\in\mathcal{N}(x)\subseteq\mathcal{F}$ for every neighbourhood $W$ of $f(x)$;
 the second condition implies the third. Suppose that $f$ is not continuous at $x$:
 there is a neighbourhood $W$ of $f(x)$ such that $f^{-1}(W)\notin\mathcal{N}(x)$. By the
 ultrafilter lemma (Lemma~\ref{lem:ultrafilter-lemma}) there is an ultrafilter
 $\mathcal{U}\supseteq\mathcal{N}(x)$ with $f^{-1}(W)\notin\mathcal{U}$; then
-$W\notin f_*(\mathcal{U})$, and $f_*(\mathcal{U})$ does not converge to $f(x)$
-\cite[Chapter~I, \S7, no.~4, proof of Corollary~1]{Bourbaki1989}. For the fourth,
+$W\notin f_*(\mathcal{U})$, and $f_*(\mathcal{U})$ does not converge to $f(x)$. For the fourth,
 if $W$ is a neighbourhood of $f(x)$, then $f^{-1}(W)$ is a neighbourhood of $x$, so
 $(f\circ g)^{-1}(W)=g^{-1}(f^{-1}(W))\in\mathcal{F}$.
 \end{proof}
 
 \begin{theorem}[Criteria for continuity]\label{thm:continuity-criteria}
 \uses{def:continuous-map, prop:continuity-at-point, prop:closure}
+\source{\cite[Chapter~I, \S2, no.~1, Theorem~1]{Bourbaki1989};
+  \cite[Chapter~I, \S7, no.~4, Corollary~1 to Proposition~9]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a map. The following are
 equivalent:
 \begin{enumerate}
 \item $f$ is continuous;
 \item $f(\overline{A})\subseteq\overline{f(A)}$ for every $A\subseteq X$;
 \item $f^{-1}(F)$ is closed in $X$ for every closed set $F\subseteq Y$;
-\item $f^{-1}(U)$ is open in $X$ for every open set $U\subseteq Y$
-  \cite[Chapter~I, \S2, no.~1, Theorem~1]{Bourbaki1989};
+\item $f^{-1}(U)$ is open in $X$ for every open set $U\subseteq Y$;
 \item for every $x\in X$ and every ultrafilter $\mathcal{U}$ on $X$ that converges to
-  $x$, $f_*(\mathcal{U})$ converges to $f(x)$
-  \cite[Chapter~I, \S7, no.~4, Corollary~1 to Proposition~9]{Bourbaki1989}.
+  $x$, $f_*(\mathcal{U})$ converges to $f(x)$.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
 \uses{prop:continuity-at-point, prop:closure}
+\source{\cite[Chapter~I, \S2, no.~1, proof of Theorem~1]{Bourbaki1989}}
 The first condition implies the second by Proposition~\ref{prop:continuity-at-point}.
 If the second holds and $F\subseteq Y$ is closed, let $E=f^{-1}(F)$; then
 $f(\overline{E})\subseteq\overline{f(E)}\subseteq\overline{F}=F$, so
@@ -102,23 +103,23 @@ $\overline{E}\subseteq E$ and $E$ is closed (Proposition~\ref{prop:closure}). Th
 condition implies the fourth because $f^{-1}(Y\setminus U)=X\setminus f^{-1}(U)$. If
 the fourth holds, $x\in X$ and $W$ is a neighbourhood of $f(x)$, then $W$ contains an
 open set $U$ containing $f(x)$, and $f^{-1}(U)$ is an open set containing $x$ and
-contained in $f^{-1}(W)$, so $f$ is continuous at $x$
-\cite[Chapter~I, \S2, no.~1, proof of Theorem~1]{Bourbaki1989}. The first and the last
+contained in $f^{-1}(W)$, so $f$ is continuous at $x$. The first and the last
 conditions are equivalent by the third part of
 Proposition~\ref{prop:continuity-at-point}.
 \end{proof}
 
 \begin{proposition}[Composition and examples]\label{prop:continuous-composition}
 \uses{def:continuous-map, thm:continuity-criteria, def:dense}
+\source{\cite[Chapter~I, \S2, no.~1, Proposition~2]{Bourbaki1989};
+  \cite[Chapter~I, \S2, no.~1, Theorem~2]{Bourbaki1989};
+  \cite[Chapter~I, \S2, no.~1, Examples]{Bourbaki1989}}
 Let $X$, $Y$ and $Z$ be topological spaces.
 \begin{enumerate}
 \item Let $f\colon X\to Y$ and $g\colon Y\to Z$ be maps and $x\in X$. If $f$ is
   continuous at $x$ and $g$ is continuous at $f(x)$, then $g\circ f$ is continuous at
-  $x$ \cite[Chapter~I, \S2, no.~1, Proposition~2]{Bourbaki1989}. If $f$ and $g$ are
-  continuous, then $g\circ f$ is continuous
-  \cite[Chapter~I, \S2, no.~1, Theorem~2]{Bourbaki1989}.
-\item The identity map of $X$ and every constant map from $X$ to $Y$ are continuous
-  \cite[Chapter~I, \S2, no.~1, Examples]{Bourbaki1989}.
+  $x$. If $f$ and $g$ are
+  continuous, then $g\circ f$ is continuous.
+\item The identity map of $X$ and every constant map from $X$ to $Y$ are continuous.
 \item If $f\colon X\to Y$ is continuous and has dense range and $D\subseteq X$ is
   dense, then $f(D)$ is dense in $Y$.
 \end{enumerate}
@@ -126,9 +127,9 @@ Let $X$, $Y$ and $Z$ be topological spaces.
 
 \begin{proof}
 \uses{thm:continuity-criteria}
+\source{\cite[Chapter~I, \S2, no.~1, proof of Proposition~2]{Bourbaki1989}}
 If $W$ is a neighbourhood of $g(f(x))$, then $g^{-1}(W)$ is a neighbourhood of $f(x)$,
-so $(g\circ f)^{-1}(W)=f^{-1}(g^{-1}(W))$ is a neighbourhood of $x$
-\cite[Chapter~I, \S2, no.~1, proof of Proposition~2]{Bourbaki1989}; the second
+so $(g\circ f)^{-1}(W)=f^{-1}(g^{-1}(W))$ is a neighbourhood of $x$; the second
 statement of the first part follows. The preimage of a neighbourhood $W$ under the
 identity is $W$, and under a constant map with value in $W$ it is $X$. For the third
 part, Theorem~\ref{thm:continuity-criteria} gives
@@ -138,19 +139,20 @@ $Y=\overline{f(X)}\subseteq\overline{f(D)}$.
 
 \begin{proposition}[Continuity and the comparison of topologies]\label{prop:continuity-comparison}
 \uses{def:finer-topology, def:continuous-map, thm:continuity-criteria}
+\source{\cite[Chapter~I, \S2, no.~2, Definition~3 and Proposition~3]{Bourbaki1989};
+  \cite[Chapter~I, \S2, no.~2, Remark~3]{Bourbaki1989};
+  \cite[Chapter~I, \S2, no.~1, Examples]{Bourbaki1989}}
 Let $X$ and $Y$ be sets.
 \begin{enumerate}
 \item Let $\mathcal{T}_1$ and $\mathcal{T}_2$ be topologies on $X$. Then
   $\mathcal{T}_1$ is finer than $\mathcal{T}_2$ if and only if the identity map from
-  $X$ with $\mathcal{T}_1$ to $X$ with $\mathcal{T}_2$ is continuous
-  \cite[Chapter~I, \S2, no.~2, Definition~3 and Proposition~3]{Bourbaki1989}.
+  $X$ with $\mathcal{T}_1$ to $X$ with $\mathcal{T}_2$ is continuous.
 \item Let $f\colon X\to Y$ be a map that is continuous for a topology $\mathcal{T}$ on
   $X$ and a topology $\mathcal{S}$ on $Y$. If $\mathcal{T}'$ is a topology on $X$ finer than
   $\mathcal{T}$ and $\mathcal{S}'$ a topology on $Y$ coarser than $\mathcal{S}$, then
-  $f$ is continuous from $X$ with $\mathcal{T}'$ to $Y$ with $\mathcal{S}'$
-  \cite[Chapter~I, \S2, no.~2, Remark~3]{Bourbaki1989}.
+  $f$ is continuous from $X$ with $\mathcal{T}'$ to $Y$ with $\mathcal{S}'$.
 \item Every map from $X$ with the discrete topology to a topological space is
-  continuous \cite[Chapter~I, \S2, no.~1, Examples]{Bourbaki1989}, and so is every map
+  continuous, and so is every map
   from a topological space to $Y$ with the indiscrete topology. A map $f$ from a
   topological space to $Y$ with the discrete topology is continuous if and only if
   $f^{-1}(\{y\})$ is open for every $y\in Y$.
@@ -170,6 +172,8 @@ singletons decide continuity.
 
 \begin{definition}[Continuity relative to a set]\label{def:relative-continuity}
 \uses{def:neighbourhood, def:continuous-map}
+\source{\cite[Chapter~I, \S3, no.~1--2]{Bourbaki1989};
+  \cite[Chapter~I, \S7, no.~5]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces, $f\colon X\to Y$ a map, $A\subseteq X$ and
 $x\in X$. The map $f$ is \emph{continuous at $x$ relative to} $A$ if $f$ has limit
 $f(x)$ along the neighbourhood filter $\mathcal{N}_A(x)$ of $x$ within $A$, that is,
@@ -177,13 +181,13 @@ if for every neighbourhood $W$ of $f(x)$ there is a neighbourhood $V$ of $x$ wit
 $f(V\cap A)\subseteq W$. The map $f$ is \emph{continuous on} $A$ if it is continuous
 at every point of $A$ relative to $A$. For $x\in A$, this is continuity at $x$ of the
 restriction of $f$ to the subspace $A$, whose neighbourhoods of $x$ are the sets
-$V\cap A$ with $V\in\mathcal{N}(x)$, as Bourbaki defines continuity relative to $A$
-\cite[Chapter~I, \S3, no.~1--2]{Bourbaki1989}, and it says that $f(x)$ is the limit of
-$f$ at $x$ relative to $A$ \cite[Chapter~I, \S7, no.~5]{Bourbaki1989}.
+$V\cap A$ with $V\in\mathcal{N}(x)$, and it says that $f(x)$ is the limit of
+$f$ at $x$ relative to $A$.
 \end{definition}
 
 \begin{proposition}[Continuity relative to a set]\label{prop:relative-continuity}
 \uses{def:relative-continuity, prop:neighbourhood-axioms, thm:continuity-criteria}
+\source{\cite[Chapter~I, \S3, no.~2]{Bourbaki1989}}
 Let $X$, $Y$ and $Z$ be topological spaces, $f\colon X\to Y$ a map, $A\subseteq X$ and
 $x\in X$.
 \begin{enumerate}
@@ -193,8 +197,7 @@ $x\in X$.
   $B\subseteq A$; and if it is continuous on $A$, it is continuous on every
   $B\subseteq A$.
 \item If $A$ is a neighbourhood of $x$, then $f$ is continuous at $x$ relative to $A$
-  if and only if it is continuous at $x$
-  \cite[Chapter~I, \S3, no.~2]{Bourbaki1989}. In particular, if $U\subseteq X$ is open,
+  if and only if it is continuous at $x$. In particular, if $U\subseteq X$ is open,
   $f$ is continuous on $U$ if and only if it is continuous at every point of $U$.
 \item The map $f$ is continuous on $A$ if and only if for every open set $W\subseteq Y$
   there is an open set $U\subseteq X$ with $f^{-1}(W)\cap A=U\cap A$, and if and only
@@ -207,13 +210,13 @@ $x\in X$.
 
 \begin{proof}
 \uses{prop:neighbourhood-axioms, prop:neighbourhoods, thm:continuity-criteria}
+\source{\cite[Chapter~I, \S3, no.~2]{Bourbaki1989}}
 Since $\mathcal{N}_X(x)=\mathcal{N}(x)$ (Proposition~\ref{prop:neighbourhood-axioms}),
 continuity on $X$ is continuity. If $B\subseteq A$, every set $V\cap A$ contains
 $V\cap B$, so a condition $f(V\cap A)\subseteq W$ implies $f(V\cap B)\subseteq W$; with
 $A=X$ this gives the second statement of the first part, and the others follow. In the
 second part, if $A\in\mathcal{N}(x)$, then $V\cap A\in\mathcal{N}(x)$ for every
-$V\in\mathcal{N}(x)$, so continuity relative to $A$ at $x$ is continuity at $x$
-\cite[Chapter~I, \S3, no.~2]{Bourbaki1989}; an open set is a neighbourhood of each of
+$V\in\mathcal{N}(x)$, so continuity relative to $A$ at $x$ is continuity at $x$; an open set is a neighbourhood of each of
 its points (Proposition~\ref{prop:neighbourhoods}). In the third part, suppose that $f$ is continuous on $A$ and let
 $W\subseteq Y$ be open. For every $a\in A\cap f^{-1}(W)$ there is an open set $V_a$
 containing $a$ with $f(V_a\cap A)\subseteq W$; the union $U$ of the sets $V_a$ is open
@@ -230,14 +233,14 @@ B$, $g(f(V\cap A))\subseteq W$.
 
 \begin{proposition}[Pasting continuous maps]\label{prop:pasting}
 \uses{prop:relative-continuity, prop:interior, prop:frontier}
+\source{\cite[Chapter~I, \S3, no.~2, Proposition~4]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a map.
 \begin{enumerate}
 \item Let $(A_i)_{i\in I}$ be a family of subsets of $X$ whose interiors cover $X$. If
-  $f$ is continuous on every $A_i$, then $f$ is continuous
-  \cite[Chapter~I, \S3, no.~2, Proposition~4]{Bourbaki1989}.
+  $f$ is continuous on every $A_i$, then $f$ is continuous.
 \item Let $A$ and $B$ be closed subsets of $X$. If $f$ is continuous on $A$ and on $B$,
   then $f$ is continuous on $A\cup B$; in particular, if $X=A\cup B$, then $f$ is
-  continuous \cite[Chapter~I, \S3, no.~2, Proposition~4]{Bourbaki1989}.
+  continuous.
 \item Let $g,h\colon X\to Y$ be continuous and $A\subseteq X$ such that $g$ and $h$
   agree on $\partial A$. Then the map equal to $g$ on $A$ and to $h$ on $X\setminus A$
   is continuous.
@@ -265,16 +268,18 @@ that set, so $k$ is continuous on $\overline{A}$ and $\overline{X\setminus A}$
 
 \begin{definition}[Induced and coinduced topologies, initial and final topologies]\label{def:induced-coinduced}
 \uses{def:topological-space, def:finer-topology, prop:lattice-of-topologies}
+\source{\cite[Chapter~I, \S2, no.~3, Example~1]{Bourbaki1989};
+  \cite[Chapter~I, \S2, no.~4, Proposition~6]{Bourbaki1989}}
 Let $f\colon X\to Y$ be a map of sets.
 \begin{enumerate}
 \item If $\mathcal{S}$ is a topology on $Y$, then
   $f^{-1}(\mathcal{S})=\{f^{-1}(V):V\in\mathcal{S}\}$ is a topology on $X$, the
   \emph{inverse image} of $\mathcal{S}$ under $f$, or the topology \emph{induced} by
-  $f$ \cite[Chapter~I, \S2, no.~3, Example~1]{Bourbaki1989}.
+  $f$.
 \item If $\mathcal{T}$ is a topology on $X$, then
   $f_*(\mathcal{T})=\{V\subseteq Y:f^{-1}(V)\in\mathcal{T}\}$ is a topology on $Y$, the
-  topology \emph{coinduced} by $f$, which is the final topology of Bourbaki for the map
-  $f$ alone \cite[Chapter~I, \S2, no.~4, Proposition~6]{Bourbaki1989}.
+  topology \emph{coinduced} by $f$, which is the final topology, in the sense below, for the map
+$f$ alone.
 \end{enumerate}
 Let $X$ be a set. For a family of maps $f_i\colon X\to Y_i$ into topological spaces
 $(Y_i,\mathcal{S}_i)$, the \emph{initial topology} on $X$ is the coarsest topology finer
@@ -286,22 +291,22 @@ Proposition~\ref{prop:lattice-of-topologies}.
 
 \begin{proposition}[Initial topologies]\label{prop:initial-topologies}
 \uses{def:induced-coinduced, thm:continuity-criteria, prop:continuous-composition, prop:lattice-of-topologies, prop:generated-topology}
+\source{\cite[Chapter~I, \S2, no.~3, Example~1]{Bourbaki1989};
+  \cite[Chapter~I, \S2, no.~3, Proposition~4]{Bourbaki1989}}
 Let $X$ be a set, $(f_i\colon X\to Y_i)_{i\in I}$ a family of maps into topological
 spaces $(Y_i,\mathcal{S}_i)$, and $\mathcal{T}$ the initial topology on $X$.
 \begin{enumerate}
 \item A map $f$ from $X$ with a topology $\mathcal{T}'$ to $Y$ with a topology
   $\mathcal{S}$ is continuous if and only if $\mathcal{T}'$ is finer than
-  $f^{-1}(\mathcal{S})$ \cite[Chapter~I, \S2, no.~3, Example~1]{Bourbaki1989}.
+  $f^{-1}(\mathcal{S})$.
   Consequently, $\mathcal{T}$ is the coarsest topology on $X$ for which every $f_i$ is
-  continuous \cite[Chapter~I, \S2, no.~3, Proposition~4]{Bourbaki1989}.
+  continuous.
 \item A map $g$ from a topological space $Z$ to $X$ with $\mathcal{T}$ is continuous if
-  and only if $f_i\circ g$ is continuous for every $i\in I$
-  \cite[Chapter~I, \S2, no.~3, Proposition~4]{Bourbaki1989}.
+  and only if $f_i\circ g$ is continuous for every $i\in I$.
 \item Let $f\colon X\to Y$ be a map to a topological space and $x\in X$. The closed sets
   of $f^{-1}(\mathcal{S})$ are the sets $f^{-1}(F)$ with $F$ closed in $Y$, and a set is
   a neighbourhood of $x$ for $f^{-1}(\mathcal{S})$ if and only if it contains
-  $f^{-1}(W)$ for some neighbourhood $W$ of $f(x)$
-  \cite[Chapter~I, \S2, no.~3, Example~1]{Bourbaki1989}.
+  $f^{-1}(W)$ for some neighbourhood $W$ of $f(x)$.
 \item If $f\colon X\to Y$ and $g\colon Y\to Z$ are maps and $\mathcal{R}$ is a topology
   on $Z$, then $f^{-1}(g^{-1}(\mathcal{R}))=(g\circ f)^{-1}(\mathcal{R})$.
 \end{enumerate}
@@ -309,6 +314,7 @@ spaces $(Y_i,\mathcal{S}_i)$, and $\mathcal{T}$ the initial topology on $X$.
 
 \begin{proof}
 \uses{thm:continuity-criteria, prop:continuous-composition, prop:generated-topology}
+\source{\cite[Chapter~I, \S2, no.~3, Example~1]{Bourbaki1989}}
 By Theorem~\ref{thm:continuity-criteria}, $f$ is continuous if and only if
 $f^{-1}(V)\in\mathcal{T}'$ for every $V\in\mathcal{S}$, that is,
 $f^{-1}(\mathcal{S})\subseteq\mathcal{T}'$. A topology therefore makes every $f_i$
@@ -323,28 +329,27 @@ and this topology contains the generators, hence contains $\mathcal{T}$
 (Proposition~\ref{prop:generated-topology}). The third part follows from
 $f^{-1}(Y\setminus F)=X\setminus f^{-1}(F)$ and from the description of the open sets:
 a neighbourhood of $x$ contains an open set $f^{-1}(V)$ with $V$ open and $f(x)\in V$,
-and $f^{-1}(W)$ contains such a set for every neighbourhood $W$ of $f(x)$
-\cite[Chapter~I, \S2, no.~3, Example~1]{Bourbaki1989}. The last part holds because
+and $f^{-1}(W)$ contains such a set for every neighbourhood $W$ of $f(x)$. The last part holds because
 $(g\circ f)^{-1}(U)=f^{-1}(g^{-1}(U))$ for every $U\subseteq Z$.
 \end{proof}
 
 \begin{proposition}[Final topologies]\label{prop:final-topologies}
 \uses{def:induced-coinduced, thm:continuity-criteria, prop:continuous-composition, prop:lattice-of-topologies, prop:initial-topologies}
+\source{\cite[Chapter~I, \S2, no.~4, Proposition~6 and its Corollary]{Bourbaki1989};
+  \cite[Chapter~I, \S2, no.~4, Proposition~6]{Bourbaki1989}}
 Let $X$ be a set, $(f_i\colon Y_i\to X)_{i\in I}$ a family of maps from topological
 spaces $(Y_i,\mathcal{T}_i)$, and $\mathcal{T}$ the final topology on $X$.
 \begin{enumerate}
 \item A set $U\subseteq X$ is $\mathcal{T}$-open if and only if $f_i^{-1}(U)$ is open in
   $Y_i$ for every $i\in I$, and it is $\mathcal{T}$-closed if and only if
-  $f_i^{-1}(U)$ is closed in $Y_i$ for every $i\in I$
-  \cite[Chapter~I, \S2, no.~4, Proposition~6 and its Corollary]{Bourbaki1989}.
+  $f_i^{-1}(U)$ is closed in $Y_i$ for every $i\in I$.
 \item A map $f$ from $X$ with a topology $\mathcal{T}'$ to $Y$ with a topology
   $\mathcal{S}$ is continuous if and only if $f_*(\mathcal{T}')$ is finer than
   $\mathcal{S}$, and if and only if $\mathcal{T}'$ is finer than $f^{-1}(\mathcal{S})$.
   Consequently, $\mathcal{T}$ is the finest topology on $X$ for which every $f_i$ is
-  continuous \cite[Chapter~I, \S2, no.~4, Proposition~6]{Bourbaki1989}.
+  continuous.
 \item A map $g$ from $X$ with $\mathcal{T}$ to a topological space $Z$ is continuous if
-  and only if $g\circ f_i$ is continuous for every $i\in I$
-  \cite[Chapter~I, \S2, no.~4, Proposition~6]{Bourbaki1989}.
+  and only if $g\circ f_i$ is continuous for every $i\in I$.
 \item If $f\colon X\to Y$ and $g\colon Y\to Z$ are maps and $\mathcal{T}'$ is a topology
   on $X$, then $g_*(f_*(\mathcal{T}'))=(g\circ f)_*(\mathcal{T}')$.
 \end{enumerate}
@@ -352,6 +357,7 @@ spaces $(Y_i,\mathcal{T}_i)$, and $\mathcal{T}$ the final topology on $X$.
 
 \begin{proof}
 \uses{thm:continuity-criteria, prop:continuous-composition, prop:lattice-of-topologies, prop:initial-topologies}
+\source{\cite[Chapter~I, \S2, no.~4, proof of Proposition~6]{Bourbaki1989}}
 By the first part of Proposition~\ref{prop:lattice-of-topologies}, the
 $\mathcal{T}$-open sets are the sets that are open for every $(f_i)_*(\mathcal{T}_i)$,
 that is, the sets $U$ with $f_i^{-1}(U)$ open for every $i$; the condition for closed
@@ -365,10 +371,33 @@ $(f_i)_*(\mathcal{T}_i)$, hence if and only if it is coarser than $\mathcal{T}$.
 In the third part, if $g$ is continuous, so is every $g\circ f_i$
 (Proposition~\ref{prop:continuous-composition}); conversely, if every $g\circ f_i$ is
 continuous and $V\subseteq Z$ is open, then $f_i^{-1}(g^{-1}(V))$ is open for every
-$i$, so $g^{-1}(V)$ is $\mathcal{T}$-open by the first part
-\cite[Chapter~I, \S2, no.~4, proof of Proposition~6]{Bourbaki1989}. The last part holds
+$i$, so $g^{-1}(V)$ is $\mathcal{T}$-open by the first part. The last part holds
 because $(g\circ f)^{-1}(U)=f^{-1}(g^{-1}(U))$ for every $U\subseteq Z$.
 \end{proof}
+
+\history
+
+Fréchet defined continuous functions on abstract sets in the thesis of 1906, first by the limits of
+sequences and then by a number that measures how near two elements are, a kind of distance
+\cite{Frechet1906}. In 1910 Fréchet considered continuous maps between two abstract sets
+\cite{Frechet1910}. Hausdorff gave the general theory in the ninth chapter of the book of 1914,
+where a function between two spaces is continuous at a point if every neighbourhood of the value
+contains the image of a neighbourhood of the point, as in Definition~\ref{def:continuous-map}
+\cite[Chapter~IX, \S1, pp.~358ff.]{Hausdorff1914}; Engelking counts this as the first systematic
+study of continuous maps \cite[notes to Section~1.4]{Engelking1989}. The description by limits,
+which in general spaces fails for sequences, was recovered with the filters of Cartan, in 1937
+\cite{Cartan1937Ultrafilters}.
+
+Topologies defined by families of maps are a contribution of Bourbaki. The first edition, of 1940,
+builds the constructions of general topology on continuous maps, with initial and final topologies
+\cite{Bourbaki1940}, as Herrlich and Strecker emphasise \cite[p.~272]{HerrlichStrecker1997}.
+Particular cases are older, among them the subspaces of Hausdorff, the products of Tychonoff and the
+quotients of Baer and Levi (Sections~\ref{sec:subspaces}, \ref{sec:products-and-sums}
+and~\ref{sec:quotient-spaces}).
+
+The text follows Bourbaki \cite[Chapter~I, \S2, \S3, no.~2, and \S7, no.~4--5]{Bourbaki1989}, where
+continuity relative to a subset $A$ is defined as the continuity of the restriction to the subspace
+$A$; Definition~\ref{def:relative-continuity} expresses it by limits, and allows points outside $A$.
 
 % formalisation-note
 

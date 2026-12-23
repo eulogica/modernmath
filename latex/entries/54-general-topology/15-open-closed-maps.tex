@@ -12,40 +12,35 @@ homeomorphism if and only if it is continuous and open, or continuous and closed
 (Proposition~\ref{prop:homeomorphism-criteria}), and the embeddings with open, or
 closed, image are the continuous injective open, or closed, maps
 (Definition~\ref{def:open-closed-embedding} and
-Proposition~\ref{prop:open-closed-embeddings}). The treatment follows Chapter~I, \S1,
-no.~1, \S2, no.~1, and \S5, no.~1 and~3 of \cite{Bourbaki1989}, and Sections~1.4
-and~2.1 of \cite{Engelking1989}.
+Proposition~\ref{prop:open-closed-embeddings}). 
 
-Open and closed maps are not assumed to be continuous, as in
-\cite[Chapter~I, \S5, no.~1, Definition~1]{Bourbaki1989} and in Mathlib; Engelking
-defines closed and open mappings among the continuous ones
-\cite[Section~1.4]{Engelking1989}. Embeddings and subspaces are those of
+Open and closed maps are not assumed to be continuous; elsewhere the
+closed and the open maps are defined among the continuous ones. Embeddings and subspaces are those of
 Definitions~\ref{def:embedding} and~\ref{def:subspace}.
 
 \begin{definition}[Homeomorphism]\label{def:homeomorphism}
 \uses{def:topological-space, def:continuous-map}
+\source{\cite[Section~1.4]{Engelking1989};
+  \cite[Chapter~I, \S1, no.~1, Definition~3, and \S2, no.~1, Theorem~2]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces. A \emph{homeomorphism} of $X$ onto $Y$ is a
 bijection $f\colon X\to Y$ such that $f$ and its inverse $f^{-1}$ are continuous; the
-spaces $X$ and $Y$ are \emph{homeomorphic} if there is a homeomorphism of $X$ onto $Y$
-\cite[Section~1.4]{Engelking1989}. Equivalently, a homeomorphism is a bijection that
+spaces $X$ and $Y$ are \emph{homeomorphic} if there is a homeomorphism of $X$ onto $Y$. Equivalently, a homeomorphism is a bijection that
 maps the set of open subsets of $X$ onto the set of open subsets of $Y$, an isomorphism
-of the topological structures
-\cite[Chapter~I, \S1, no.~1, Definition~3, and \S2, no.~1, Theorem~2]{Bourbaki1989}.
+of the topological structures.
 \end{definition}
 
 \begin{proposition}[Homeomorphisms]\label{prop:homeomorphisms}
 \uses{def:homeomorphism, def:interior-closure, def:neighbourhood, prop:continuous-composition}
+\source{\cite[Section~1.4]{Engelking1989}; \cite[Chapter~I, \S1, no.~1 and~4]{Bourbaki1989}}
 Let $X$, $Y$ and $Z$ be topological spaces.
 \begin{enumerate}
 \item The identity of $X$ is a homeomorphism; the inverse of a homeomorphism
   $f\colon X\to Y$ is a homeomorphism of $Y$ onto $X$; and the composite of
   homeomorphisms $f\colon X\to Y$ and $g\colon Y\to Z$ is a homeomorphism of $X$ onto
-  $Z$. Consequently, being homeomorphic is an equivalence relation
-  \cite[Section~1.4]{Engelking1989}.
+  $Z$. Consequently, being homeomorphic is an equivalence relation.
 \item Let $f\colon X\to Y$ be a homeomorphism. A set $A\subseteq X$ is open, or closed,
   if and only if $f(A)$ is open, or closed, and a set $B\subseteq Y$ is open, or
-  closed, if and only if $f^{-1}(B)$ is open, or closed
-  \cite[Chapter~I, \S1, no.~1 and~4]{Bourbaki1989}. For every $A\subseteq X$, $f$ maps
+  closed, if and only if $f^{-1}(B)$ is open, or closed. For every $A\subseteq X$, $f$ maps
   the closure, the interior and the frontier of $A$ onto the closure, the interior and
   the frontier of $f(A)$, and for every $x\in X$ it maps the neighbourhoods of $x$ onto
   the neighbourhoods of $f(x)$.
@@ -71,43 +66,45 @@ $f(x)$.
 
 \begin{definition}[Open map, closed map]\label{def:open-closed-map}
 \uses{def:topological-space}
+\source{\cite[Chapter~I, \S5, no.~1, Definition~1]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces. A map $f\colon X\to Y$ is \emph{open} if $f(U)$ is
 open in $Y$ for every open set $U\subseteq X$, and \emph{closed} if $f(F)$ is closed in
-$Y$ for every closed set $F\subseteq X$
-\cite[Chapter~I, \S5, no.~1, Definition~1]{Bourbaki1989}. If $f$ is open, or closed,
+$Y$ for every closed set $F\subseteq X$. If $f$ is open, or closed,
 then $f(X)$ is open, or closed, in $Y$.
 \end{definition}
 
 \begin{proposition}[Composites and restrictions of open and closed maps]\label{prop:open-closed-maps}
 \uses{def:open-closed-map, def:subspace, def:continuous-map}
+\source{\cite[Chapter~I, \S5, no.~1, Proposition~1]{Bourbaki1989};
+  \cite[Chapter~I, \S5, no.~1, Proposition~2]{Bourbaki1989};
+  \cite[Proposition~2.1.4]{Engelking1989};
+  \cite[Chapter~I, \S5, no.~1, Example~1]{Bourbaki1989}; \cite[Section~2.1]{Engelking1989};
+  \cite[Chapter~I, \S5, no.~1, Example~6]{Bourbaki1989}}
 Let $X$, $Y$ and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$
 maps.
 \begin{enumerate}
 \item The identity of $X$ is open and closed, and if $f$ and $g$ are open, or closed,
   then $g\circ f$ is open, or closed.
 \item If $g\circ f$ is open, or closed, and $f$ is continuous and surjective, then $g$ is
-  open, or closed \cite[Chapter~I, \S5, no.~1, Proposition~1]{Bourbaki1989}.
+  open, or closed.
 \item If $f$ is open, or closed, and $B\subseteq Y$, then the map from the subspace
-  $f^{-1}(B)$ to the subspace $B$ that agrees with $f$ is open, or closed
-  \cite[Chapter~I, \S5, no.~1, Proposition~2]{Bourbaki1989},
-  \cite[Proposition~2.1.4]{Engelking1989}.
+  $f^{-1}(B)$ to the subspace $B$ that agrees with $f$ is open, or closed.
 \item If $A\subseteq X$ is open, or closed, the inclusion of the subspace $A$ in $X$ is
-  open, or closed \cite[Chapter~I, \S5, no.~1, Example~1]{Bourbaki1989},
-  \cite[Section~2.1]{Engelking1989}.
-\item If $f$ is a bijection whose inverse is continuous, then $f$ is open and closed
-  \cite[Chapter~I, \S5, no.~1, Example~6]{Bourbaki1989}.
+  open, or closed.
+\item If $f$ is a bijection whose inverse is continuous, then $f$ is open and closed.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
 \uses{prop:subspaces, thm:continuity-criteria}
+\source{\cite[Chapter~I, \S5, no.~1, proof of Proposition~2]{Bourbaki1989}}
 The first part holds because $(g\circ f)(A)=g(f(A))$. For the second, let $A\subseteq Y$
 be open, or closed; then $f^{-1}(A)$ is open, or closed
 (Theorem~\ref{thm:continuity-criteria}), and $g(A)=(g\circ f)(f^{-1}(A))$ since $f$ is
 surjective. For the third, the open, or closed, sets of $f^{-1}(B)$ are the sets
 $C\cap f^{-1}(B)$ with $C$ open, or closed, in $X$
 (Proposition~\ref{prop:subspaces}), and $f(C\cap f^{-1}(B))=f(C)\cap B$ is open, or
-closed, in $B$ \cite[Chapter~I, \S5, no.~1, proof of Proposition~2]{Bourbaki1989}. The
+closed, in $B$. The
 fourth part is the third part of Proposition~\ref{prop:subspaces}. For the last, $f(A)$
 is the inverse image of $A$ under the continuous map $f^{-1}$, so it is open if $A$ is
 open and closed if $A$ is closed.
@@ -115,17 +112,17 @@ open and closed if $A$ is closed.
 
 \begin{proposition}[Criteria for open and closed maps]\label{prop:open-map-criteria}
 \uses{def:open-closed-map, def:interior-closure, def:neighbourhood, def:continuous-map}
+\source{\cite[Chapter~I, \S5, no.~3, Proposition~5]{Bourbaki1989};
+  \cite[Exercise~1.4.C]{Engelking1989}}
 Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a map.
 \begin{enumerate}
 \item The map $f$ is open if and only if for every $x\in X$ and every neighbourhood $V$
-  of $x$, $f(V)$ is a neighbourhood of $f(x)$
-  \cite[Chapter~I, \S5, no.~3, Proposition~5]{Bourbaki1989}, and if and only if
+  of $x$, $f(V)$ is a neighbourhood of $f(x)$, and if and only if
   $f(\operatorname{int}(A))\subseteq\operatorname{int}(f(A))$ for every $A\subseteq X$.
 \item The map $f$ is closed if and only if $\overline{f(A)}\subseteq f(\overline{A})$ for
   every $A\subseteq X$.
 \item If $f$ is continuous, then $f$ is closed if and only if
-  $\overline{f(A)}=f(\overline{A})$ for every $A\subseteq X$
-  \cite[Exercise~1.4.C]{Engelking1989}.
+  $\overline{f(A)}=f(\overline{A})$ for every $A\subseteq X$.
 \end{enumerate}
 \end{proposition}
 
@@ -149,6 +146,9 @@ the equality of the third.
 
 \begin{proposition}[Criteria for homeomorphisms]\label{prop:homeomorphism-criteria}
 \uses{def:homeomorphism, def:continuous-map, def:open-closed-map, def:embedding, prop:homeomorphisms}
+\source{\cite[Chapter~I, \S2, no.~1, Theorem~2]{Bourbaki1989};
+  \cite[Chapter~I, \S5, no.~1, Example~2]{Bourbaki1989};
+  \cite[Proposition~1.4.18]{Engelking1989}}
 Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a map. The following are
 equivalent:
 \begin{enumerate}
@@ -159,20 +159,18 @@ equivalent:
 \item[(d)] $f$ is bijective, continuous and closed;
 \item[(e)] $f$ is a surjective embedding.
 \end{enumerate}
-The equivalence of (a) and (b) is \cite[Chapter~I, \S2, no.~1, Theorem~2]{Bourbaki1989},
-and that of (a), (c) and (d) is \cite[Chapter~I, \S5, no.~1, Example~2]{Bourbaki1989}
-and \cite[Proposition~1.4.18]{Engelking1989}.
+
 \end{proposition}
 
 \begin{proof}
 \uses{prop:homeomorphisms, prop:embeddings, thm:continuity-criteria}
+\source{\cite[Proposition~1.4.18]{Engelking1989}}
 A map with a two-sided inverse is a bijection whose inverse is that map, so (a) and (b)
 are equivalent. A homeomorphism is open and closed
 (Proposition~\ref{prop:homeomorphisms}), so (a) implies (c) and (d). Conversely, if $f$
 is a bijection, then $(f^{-1})^{-1}(A)=f(A)$ for every $A\subseteq X$, so $f^{-1}$ is
 continuous if and only if $f$ is open, and if and only if $f$ is closed
-(Theorem~\ref{thm:continuity-criteria}); so (c) and (d) imply (a)
-\cite[Proposition~1.4.18]{Engelking1989}. A homeomorphism is an embedding
+(Theorem~\ref{thm:continuity-criteria}); so (c) and (d) imply (a). A homeomorphism is an embedding
 (Proposition~\ref{prop:embeddings}) and surjective. If $f$ is a surjective embedding,
 then $f(X)=Y$ carries the topology of $Y$, and the map from $X$ to the subspace
 $f(X)$ agreeing with $f$, which is $f$, is a homeomorphism
@@ -181,20 +179,20 @@ $f(X)$ agreeing with $f$, which is $f$, is a homeomorphism
 
 \begin{definition}[Open embedding, closed embedding]\label{def:open-closed-embedding}
 \uses{def:embedding}
+\source{\cite[Section~2.1]{Engelking1989}}
 Let $X$ and $Y$ be topological spaces. An embedding $f\colon X\to Y$ is an
 \emph{open embedding} if $f(X)$ is open in $Y$, and a \emph{closed embedding} if $f(X)$ is closed
-in $Y$. These are the embeddings that are open maps, or closed maps, as Engelking
-observes \cite[Section~2.1]{Engelking1989}; cf. Proposition~\ref{prop:open-closed-embeddings}.
+in $Y$. These are the embeddings that are open maps, or closed maps (see also Proposition~\ref{prop:open-closed-embeddings}).
 \end{definition}
 
 \begin{proposition}[Open and closed embeddings]\label{prop:open-closed-embeddings}
 \uses{def:open-closed-embedding, def:open-closed-map, def:continuous-map, def:subspace, prop:embeddings, prop:open-closed-maps}
+\source{\cite[Section~2.1]{Engelking1989}}
 Let $X$, $Y$ and $Z$ be topological spaces and $f\colon X\to Y$ and $g\colon Y\to Z$
 maps.
 \begin{enumerate}
 \item The map $f$ is an open embedding if and only if it is an embedding and an open
-  map, and a closed embedding if and only if it is an embedding and a closed map
-  \cite[Section~2.1]{Engelking1989}. It is an open embedding if and only if it is
+  map, and a closed embedding if and only if it is an embedding and a closed map. It is an open embedding if and only if it is
   continuous, injective and open, and a closed embedding if and only if it is
   continuous, injective and closed.
 \item If $A\subseteq X$ is open, or closed, the inclusion of the subspace $A$ in $X$ is
@@ -219,6 +217,31 @@ embedding, and open, or closed, by what was shown first. The second part follows
 Propositions~\ref{prop:embeddings} and~\ref{prop:open-closed-maps}, and the third from
 the first and from the composition of embeddings and of open, or closed, maps.
 \end{proof}
+
+\history
+
+The word homeomorphism goes back to Poincaré, who used it in 1895 in a narrower sense, for maps with
+continuous derivatives \cite{Poincare1895}; the evolution of the concept is traced in an article by
+G.~H.~Moore \cite{Moore2007}. For abstract spaces, homeomorphisms appear with the continuous maps,
+in the paper of Fréchet of 1910 \cite{Frechet1910} and in Hausdorff's book \cite[Chapter~IX,
+\S1]{Hausdorff1914} \cite[notes to Section~1.4]{Engelking1989}.
+
+According to Engelking, closed maps were introduced by Hurewicz in 1926 \cite{Hurewicz1926} and by
+Alexandroff in 1927 \cite{Alexandroff1927}. Hurewicz studied the maps of zero-dimensional spaces
+onto spaces of dimension~$n$, and Alexandroff the decompositions of a space into closed sets
+(Section~\ref{sec:quotient-spaces}). Open maps were considered first in the plane, where the
+non-constant analytic functions are examples: by Weyl in the book on Riemann surfaces, of 1913, and
+by Stoïlow, who in 1928 characterised the analytic functions topologically by the property of
+mapping domains to domains without collapsing a continuum \cite{Stoilow1928}. For general spaces
+they are in a paper of Aronszajn of 1931, which calls them inner maps and shows that they preserve
+local connectedness \cite{Aronszajn1931} \cite[notes to Section~1.4]{Engelking1989}.
+
+The text follows Bourbaki \cite[Chapter~I, \S1, no.~1, \S2, no.~1, and \S5, no.~1
+and~3]{Bourbaki1989} and Engelking \cite[Sections~1.4 and~2.1]{Engelking1989}. Open and closed maps
+are defined without continuity in Bourbaki \cite[Chapter~I, \S5, no.~1, Definition~1]{Bourbaki1989},
+whereas Engelking requires them to be continuous. The parts of
+Proposition~\ref{prop:homeomorphism-criteria} are in both books, and Engelking remarks that the open
+and the closed embeddings are the embeddings that are open, or closed, maps.
 
 % formalisation-note
 

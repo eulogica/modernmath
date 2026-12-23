@@ -12,13 +12,13 @@ Baire space.
 
 A topological space $X$ is *completely metrizable* if it admits a
 compatible metric $d$ such that $(X,d)$ is complete. A separable completely
-metrizable space is called *Polish* (Definition 3.1 of {cite}`Kechris1995`).
+metrizable space is called *Polish*.
 :::
 
 :::{prf:example}
 :label: ex-polish-spaces
 
-The following spaces are Polish (Section 3.A of {cite}`Kechris1995`; Example 1.1.3 of {cite}`Gao2009`).
+The following spaces are Polish.
 
 1. Every countable set with the discrete topology, in particular $\mathbb{N}$.
 1. $\mathbb{R}^n$, $\mathbb{C}^n$, $\mathbb{R}^{\mathbb{N}}$, the unit
@@ -31,19 +31,32 @@ The following spaces are Polish (Section 3.A of {cite}`Kechris1995`; Example 1.1
    $1\leq p<\infty$; the space $\ell^\infty$ is not separable, so it is not
    Polish.
 1. Every compact metrizable space.
-1. The open interval $(0,1)$, although its usual metric is not complete
-   (Exercise 3.2 of {cite}`Kechris1995`).
+1. The open interval $(0,1)$, although its usual metric is not complete.
 :::
 
 :::{prf:proposition}
 :label: prop-polish-operations
 
-1. The completion of a separable metric space is Polish.
+1. The completion of a separable metric space
+   ({prf:ref}`def-metric-completion`) is Polish.
 1. A closed subspace of a Polish space is Polish.
 1. The product of a sequence of Polish spaces is Polish, and so is the
    sum of a sequence of Polish spaces.
+:::
 
-This is Proposition 3.3 of {cite}`Kechris1995`.
+:::{prf:proof}
+By {prf:ref}`prop-separable-pseudometrizable`(1) a metrizable space is
+separable if and only if it is second countable.
+(1) The completion is a complete metric space with a dense separable subspace, and so
+it is separable.
+(2) A closed subspace of a completely metrizable space is completely metrizable by
+{prf:ref}`prop-completely-metrizable-permanence`(1), and subspaces of second
+countable spaces are second countable ({prf:ref}`prop-second-countable`(3)).
+(3) Products and sums are completely metrizable by
+{prf:ref}`prop-completely-metrizable-permanence`(2) and (3). A countable
+product of second countable spaces is second countable
+({prf:ref}`prop-second-countable`(3)), and in a sum of a sequence of separable
+spaces the union of countable dense subsets of the summands is dense.
 :::
 
 :::{prf:theorem}
@@ -53,7 +66,32 @@ If $X$ is metrizable and $Y\subseteq X$ is completely metrizable, then $Y$ is
 a $G_\delta$ subset of $X$. Conversely, if $X$ is completely metrizable and
 $Y\subseteq X$ is $G_\delta$, then $Y$ is completely metrizable. In
 particular, a subspace of a Polish space is Polish if and only if it is a
-$G_\delta$ subset (Theorem 3.11 of {cite}`Kechris1995`).
+$G_\delta$ subset.
+:::
+
+:::{prf:proof}
+Let $d$ be a compatible metric on $X$ and $e$ a compatible complete metric on $Y$.
+For $n\geq1$ let $W_n$ be the union of all open sets $U\subseteq X$ such that
+$e(y,y')\leq\frac1n$ for all $y,y'\in U\cap Y$. We show that
+$Y=\overline{Y}\cap\bigcap_{n\geq1}W_n$. If $y\in Y$, the ball of radius $\frac1{2n}$
+about $y$ for $e$ is open in $Y$, so it is $U\cap Y$ for some open set
+$U\subseteq X$, and $y\in U\subseteq W_n$. Conversely, let $x$ belong to the right
+side. For every $n\geq1$ there is an open set $U_n$ with $x\in U_n$ such that
+$e(y,y')\leq\frac1n$ for all $y,y'\in U_n\cap Y$. As $x\in\overline{Y}$, there is
+$y_n\in Y\cap U_1\cap\dots\cap U_n$ with $d(x,y_n)<\frac1n$. Then
+$e(y_m,y_n)\leq\frac1k$ for $m,n\geq k$, so $(y_n)$ is a Cauchy sequence for $e$ and
+converges to a point $y\in Y$. It also converges to $x$ in $X$, and so $x=y\in Y$. The
+closed set $\overline{Y}$ is a $G_\delta$ set ({prf:ref}`prop-closed-gdelta`),
+and hence $Y$ is one ({prf:ref}`prop-gdelta-operations`).
+
+Now let $X$ be completely metrizable and $Y$ the intersection of a sequence of open
+sets. By {prf:ref}`lem-gdelta-closed-embedding` there is a closed embedding of $Y$
+into $X\times[0,\infty)^{\mathbb{N}}$, which is completely metrizable by
+{prf:ref}`prop-completely-metrizable-permanence`(2). So $Y$ is completely
+metrizable by {prf:ref}`prop-completely-metrizable-permanence`(1). The last
+claim follows, because subspaces of separable metrizable spaces are separable
+({prf:ref}`prop-separable-pseudometrizable`(1)
+and {prf:ref}`prop-second-countable`(3)).
 :::
 
 :::{prf:theorem}
@@ -61,15 +99,21 @@ $G_\delta$ subset (Theorem 3.11 of {cite}`Kechris1995`).
 
 Every separable metrizable space is homeomorphic to a subspace of the Hilbert
 cube $[0,1]^{\mathbb{N}}$. Hence the Polish spaces are, up to homeomorphism,
-exactly the $G_\delta$ subspaces of $[0,1]^{\mathbb{N}}$
-(Theorem 4.14 of {cite}`Kechris1995`).
+exactly the $G_\delta$ subspaces of $[0,1]^{\mathbb{N}}$.
+:::
+
+:::{prf:proof}
+A separable metrizable space is second countable
+({prf:ref}`prop-separable-pseudometrizable`(1)), and so the first claim is
+part of {prf:ref}`thm-urysohn-metrization`(2). The Hilbert cube is a Polish space
+({prf:ref}`ex-polish-spaces`). So the second claim follows from the first one and
+{prf:ref}`thm-gdelta-polish`.
 :::
 
 :::{prf:remark}
 :label: rem-polish-quotient
 
-A quotient space of a Polish space need not be Polish
-(Proposition 1.1.2 of {cite}`Gao2009`). This is one reason why the quotient of a
+A quotient space of a Polish space need not be Polish. This is one reason why the quotient of a
 Polish space by an equivalence relation is studied through Borel reductions
 rather than through its quotient topology; see
 [](#sec-borel-reducibility).
@@ -80,7 +124,7 @@ rather than through its quotient topology; see
 
 Every completely metrizable space is a Baire space
 ({prf:ref}`def-baire-space`): the intersection of a sequence of dense open
-sets is dense (Theorem 8.4 of {cite}`Kechris1995`).
+sets is dense.
 :::
 
 :::{prf:proof}
@@ -98,12 +142,11 @@ closure of every $B_n$, hence in $U\cap\bigcap_nU_n$.
 
 Let $X$ be a Polish space. There are a closed set $F\subseteq\mathcal{N}$ and
 a continuous bijection $f\colon F\to X$. In particular, if $X$ is nonempty,
-there is a continuous surjection $g\colon\mathcal{N}\to X$ extending $f$
-(Theorem 7.9 of {cite}`Kechris1995`).
+there is a continuous surjection $g\colon\mathcal{N}\to X$ extending $f$.
 :::
 
 :::{prf:proof}
-The first claim is Theorem 7.9 of {cite}`Kechris1995`. For the second, $F$ is
+The first claim is given here without proof. For the second, $F$ is
 nonempty, as $f$ maps it onto the nonempty space $X$, and $\mathcal{N}$ is a
 product of discrete spaces. By {prf:ref}`thm-retraction` there is a
 continuous map $r\colon\mathcal{N}\to F$ with $r(x)=x$ for every $x\in F$, and
@@ -115,6 +158,42 @@ $g=f\circ r$ is a continuous surjection extending $f$.
 
 A space is zero-dimensional if it has a basis of clopen sets
 ({prf:ref}`def-zero-dimensional-space`). Every zero-dimensional Polish space is homeomorphic to a closed subspace of
-$\mathcal{N}$ and to a $G_\delta$ subspace of $2^{\mathbb{N}}$
-(Theorem 7.8 of {cite}`Kechris1995`).
+$\mathcal{N}$ and to a $G_\delta$ subspace of $2^{\mathbb{N}}$.
 :::
+
+% history
+
+Fréchet introduced the metric spaces in 1906, and with them completeness, as the convergence of
+all the sequences that satisfy Cauchy's condition {cite:p}`Frechet1906`. Hausdorff developed the
+theory of complete spaces in the book of 1914, with the completion of a metric space and the
+category theorem, whose history is in [](#sec-baire-category) (Chapter VIII, §§8–9 of
+{cite}`Hausdorff1914`). The credits of these two sentences are those of Engelking (notes to
+Sections 4.1 and 4.3 of {cite}`Engelking1989`).
+
+The description of the completely metrizable subspaces was found in 1924. Alexandroff proved
+that the separable metric spaces that are $G_\delta$ sets are exactly those that are
+homeomorphic to a complete metric space {cite:p}`Alexandroff1924Premiere`. Hausdorff gave a
+simpler proof that the $G_\delta$ sets in a complete space are of this kind, without the
+assumption of separability {cite:p}`Hausdorff1924`. In the same year Lavrentieff showed that a
+homeomorphism between two subsets of Euclidean spaces extends to a homeomorphism between
+$G_\delta$ sets that contain them, and deduced that the classes of the Borel sets are invariant
+under homeomorphisms {cite:p}`Lavrentieff1924`; for the $G_\delta$ sets in Euclidean spaces the
+invariance had been proved by Mazurkiewicz in 1916 (notes to Section 4.3 of
+{cite}`Engelking1989`). Also in 1924, Urysohn proved that every separable metric space is
+homeomorphic to a subset of Hilbert space {cite:p}`Urysohn1924Hilbert`; the Hilbert cube serves
+equally well, as in {prf:ref}`thm-hilbert-cube`.
+
+The continuous images of the space of sequences of natural numbers entered the subject in 1917
+with the work of Souslin and Lusin on the sets that are now called analytic
+{cite:p}`Souslin1917, Lusin1917`. Lusin's note already contains, in a different form, the
+statement that every Borel set of real numbers is the image of a closed set of such sequences
+under an injective continuous map (historical remarks to Chapter 2 of {cite}`Moschovakis1980`).
+For zero-dimensional spaces, Sierpiński proved in 1921 that every separable metrizable one is
+homeomorphic to a subspace of the Cantor set, and so to a subspace of the space of irrational
+numbers ({cite}`Sierpinski1921`; Theorem 1.3.15 of {cite}`Engelking1978`).
+
+Bourbaki calls separable completely metrizable spaces Polish (Chapter IX, §6, no. 1 of
+{cite}`Bourbaki1989b`), and remarks that the development of the theory of metric spaces after
+1910 was largely the work of the Russian and Polish schools (Historical Note to Chapter IX of
+{cite}`Bourbaki1989b`). The text follows Kechris (Sections 3, 4, 7 and 8 of {cite}`Kechris1995`)
+and Gao (Section 1.1 of {cite}`Gao2009`).

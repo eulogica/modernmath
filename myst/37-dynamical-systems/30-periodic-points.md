@@ -3,7 +3,7 @@
 
 A point is periodic under a map when some iterate of the map returns it to
 itself, and fixed when the map itself does. This entry collects the elementary
-theory of fixed and periodic points of maps of sets, as Mathlib states it: the
+theory of fixed and periodic points of maps of sets: the
 minimal period of a point and the periods it determines
 ({prf:ref}`thm-minimal-period`), the minimal periods of iterates, composites
 and products ({prf:ref}`prop-minimal-period-operations`), periodic points
@@ -284,3 +284,22 @@ $(hy)^{n^j}=h^{n^j}y^{n^j}=y^{n^j}\in S$, so $hy\in S$; thus $hS\subseteq S$. Th
 applies to $h=g$ and to $h=g^{-1}$, as $(g^{-1})^{n^j}=1$; from $g^{-1}S\subseteq S$
 we get $S\subseteq gS$, so $gS=S$.
 :::
+
+% history
+
+Periodic motions were studied in celestial mechanics before periodic points of maps. The first
+volume of Poincaré's treatise on the three-body problem, of 1892, treats periodic solutions
+{cite:p}`Poincare1892`. In 1912 Poincaré published, without a general proof, the statement that
+a map of an annulus onto itself which preserves area and moves the two boundary circles in
+opposite directions has fixed points {cite:p}`Poincare1912`. Birkhoff proved it in the following
+year {cite:p}`Birkhoff1913`, and derived from it in 1927 that a ball on a convex billiard table
+has infinitely many periodic paths {cite:p}`Birkhoff1927Periodic`.
+
+The periods that occur together were studied by Sharkovskii for continuous maps of the line. A
+paper of 1964 determines for which numbers $m$ and $n$ the existence of an orbit with $m$ points
+implies the existence of one with $n$ points; the answer is a total order on the positive
+integers {cite:p}`Sharkovskii1964`.
+
+The statements of this entry hold for arbitrary maps of sets and are elementary. The
+definitions, among them the convention that the minimal period of a point that is not periodic
+is $0$, and the choice of the results follow Mathlib, the library of the proof assistant Lean.

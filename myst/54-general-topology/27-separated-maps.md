@@ -14,19 +14,13 @@ The topology of $Y$ plays no part in these notions, so $Y$ is only a set in this
 topological spaces $X$ and $Z$ and maps $f\colon X\to Y$ and $g\colon Z\to Y$, the subspace
 $\{(x,z):f(x)=g(z)\}$ of $X\times Z$ is written $X\times_YZ$.
 
-The statements are formalised in Mathlib, in the file `Topology/SeparatedMap.lean`, by
-Junyan Xu; that on local homeomorphisms is in `Topology/IsLocalHomeomorph.lean`, by
-Thomas Browning.
-
 :::{prf:definition} Separated map
 :label: def-separated-map
 
 Let $X$ be a topological space and $Y$ a set. A map $f\colon X\to Y$ is *separated* if every
-two distinct points $x,x'\in X$ with $f(x)=f(x')$ have disjoint neighbourhoods in $X$. For a
-continuous map between topological spaces, the Stacks Project asks that the diagonal map
-$x\mapsto(x,x)$ from $X$ to the subspace $\{(x,x'):f(x)=f(x')\}$ of $X\times X$ be closed
-(Tag 0CY0 of {cite}`StacksProject`), which is equivalent
-(cf. {prf:ref}`thm-separated-map-criteria`).
+two distinct points $x,x'\in X$ with $f(x)=f(x')$ have disjoint neighbourhoods in $X$. Elsewhere a
+continuous map between topological spaces is called separated if the diagonal map
+$x\mapsto(x,x)$ from $X$ to the subspace $\{(x,x'):f(x)=f(x')\}$ of $X\times X$ is closed, which is equivalent (see also {prf:ref}`thm-separated-map-criteria`).
 :::
 
 :::{prf:theorem} Characterisations of separated maps
@@ -42,8 +36,6 @@ following are equivalent:
 - (c) $\delta$ is a closed map;
 - (d) $\delta$ is a closed embedding.
 
-For a continuous map of topological spaces, the equivalence of (a), (b) and (c) is in
-Tag 0CY0 of {cite}`StacksProject`.
 :::
 
 :::{prf:proof}
@@ -76,8 +68,6 @@ Let $X$ and $A$ be topological spaces, $Y$ and $Z$ sets and $f\colon X\to Y$ a m
 1. If $f$ is separated and $g\colon A\to Y$ is a map, then the projection $(x,a)\mapsto a$ from the
    subspace $\{(x,a):f(x)=g(a)\}$ of $X\times A$ to $A$ is separated.
 
-For continuous maps of topological spaces, (3) and the assertion on Hausdorff spaces $X$ in (1) are
-in Tag 0CY0 of {cite}`StacksProject`.
 :::
 
 :::{prf:proof}
@@ -173,3 +163,31 @@ inverse image of the diagonal of $X$, which is closed in $X\times_YX$ if $f$ is 
 ({prf:ref}`thm-separated-map-criteria`) and open if $f$ is locally injective
 ({prf:ref}`thm-locally-injective-criteria`).
 :::
+
+% history
+
+The relative form of the Hausdorff property comes from two directions. In algebraic geometry,
+where the Zariski topology is rarely Hausdorff, a morphism of schemes is separated if its
+diagonal is a closed immersion, as Grothendieck defined it in 1960 (Definition 5.4.1 of
+{cite}`EGAI`). In general topology the separated maps are credited to Ul'yanov, who used them in
+1975, with the condition of {prf:ref}`def-separated-map`, to study compactifications
+{cite:p}`Ulyanov1975`. Pasynkov then extended the separation axioms and other properties of
+spaces to maps systematically, in a paper of 1984 {cite:p}`Pasynkov1984`, and James did so in
+the language of spaces over a base in a book of 1989 {cite:p}`James1989`. There the separated
+maps are called Hausdorff maps, or fibrewise Hausdorff spaces.
+
+The locally injective maps correspond in the same way to the unramified morphisms, whose
+diagonal is an open immersion; for morphisms locally of finite type this property characterises
+them (Tag 02GE of {cite}`StacksProject`).
+
+The text follows Mathlib in treating the two notions side by side. For continuous maps between
+topological spaces, the equivalence of the conditions (a), (b) and (c) of
+{prf:ref}`thm-separated-map-criteria`, and the parts of {prf:ref}`prop-separated-maps` on
+Hausdorff spaces and on base change, are in the Stacks Project, which defines separated maps by
+the condition that the diagonal map is closed (Tag 0CY0 of {cite}`StacksProject`).
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the file `Topology/SeparatedMap.lean`, by
+Junyan Xu; that on local homeomorphisms is in `Topology/IsLocalHomeomorph.lean`, by
+Thomas Browning.

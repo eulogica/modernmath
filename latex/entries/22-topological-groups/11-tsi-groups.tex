@@ -1,98 +1,100 @@
 \section{TSI groups}\label{sec:tsi}
 
 A Polish group is TSI when it admits a compatible metric invariant under both
-left and right translations. Klee characterised these groups by the existence
-of a neighbourhood basis of the identity invariant under conjugation, and
-showed that such a metric is automatically complete. Abelian and compact
+left and right translations. These are the Polish groups with
+a neighbourhood basis of the identity invariant under conjugation, and
+such a metric is automatically complete. Abelian and compact
 Polish groups are TSI; $\mathrm{SL}(2,\mathbb{R})$ is not. Graev's metrics on
 free groups give a surjectively universal TSI group.
 
 \begin{definition}[TSI group]\label{def:tsi}
 \uses{def:polish-group}
+\source{\cite[Section~2.1]{Gao2009}; \cite[Section~1]{GaoXuan2014};
+  \cite[Definition~7.1 and Section~7.2]{Hjorth2000}}
 A metric $d$ on a group $G$ is \emph{two-sided invariant} if
-$d(g_1hg_2,g_1kg_2)=d(h,k)$ for all $g_1,g_2,h,k\in G$
-\cite[Section~2.1]{Gao2009}. A Polish group is \emph{TSI} if it admits a
-compatible two-sided invariant metric \cite[Section~1]{GaoXuan2014}. Hjorth
-calls such groups \emph{invariantly metrizable}
-\cite[Definition~7.1 and Section~7.2]{Hjorth2000}.
+$d(g_1hg_2,g_1kg_2)=d(h,k)$ for all $g_1,g_2,h,k\in G$. A Polish group is \emph{TSI} if it admits a
+compatible two-sided invariant metric. Elsewhere
+such groups are called \emph{invariantly metrizable}.
 \end{definition}
 
 \begin{lemma}\label{lem:invariant-metrics}
 \uses{def:tsi}
+\source{\cite[(1.2)]{Klee1952}; \cite[(1.3)]{Klee1952}; \cite[Exercise~2.1.6]{Gao2009}}
 Let $d$ be a left-invariant metric on a group $G$. The following are
-equivalent \cite[(1.2)]{Klee1952}.
+equivalent.
 \begin{enumerate}
 \item $d$ is right-invariant.
 \item $d(g^{-1},h^{-1})=d(g,h)$ for all $g,h\in G$.
 \item $d(fgf^{-1},fhf^{-1})=d(g,h)$ for all $f,g,h\in G$.
 \end{enumerate}
 A metric $d$ on $G$ is two-sided invariant if and only if
-$d(h_1h_2,k_1k_2)\leq d(h_1,k_1)+d(h_2,k_2)$ for all $h_1,h_2,k_1,k_2\in G$
-\cite[(1.3)]{Klee1952}, \cite[Exercise~2.1.6]{Gao2009}.
+$d(h_1h_2,k_1k_2)\leq d(h_1,k_1)+d(h_2,k_2)$ for all $h_1,h_2,k_1,k_2\in G$.
 \end{lemma}
 
 \begin{proof}
+\source{\cite[(1.2)]{Klee1952}}
 If $d$ is right-invariant, then
 $d(g^{-1},h^{-1})=d(g^{-1}g,h^{-1}g)=d(1_G,h^{-1}g)=d(h,g)$. If $d$ is invariant
 under inversion, then $d(fgf^{-1},fhf^{-1})=d(gf^{-1},hf^{-1})=d(fg^{-1},fh^{-1})
 =d(g^{-1},h^{-1})=d(g,h)$. If $d$ is invariant under conjugation, then
-$d(gf,hf)=d(f(gf)f^{-1},f(hf)f^{-1})=d(fg,fh)=d(g,h)$ \cite[(1.2)]{Klee1952}.
+$d(gf,hf)=d(f(gf)f^{-1},f(hf)f^{-1})=d(fg,fh)=d(g,h)$.
 \end{proof}
 
-\begin{theorem}[Klee]\label{thm:klee}
+\begin{theorem}[Existence and completeness of two-sided invariant metrics]\label{thm:klee}
 \uses{lem:invariant-metrics, prop:completion, prop:closed-subgroups}
+\source{\cite[(1.5)]{Klee1952}; \cite[Theorem~2.3]{GaoXuan2014};
+  \cite[Exercise~2.1.4]{Gao2009}; \cite[Theorem~7.3]{Hjorth2000};
+  \cite[(2.3) and (2.4)]{Klee1952}; \cite[Corollary~1.2.2]{BeckerKechris1996};
+  \cite[Lemma~7.4]{Hjorth2000}}
 A metrizable group $G$ admits a compatible two-sided invariant metric if and
 only if the identity has a countable neighbourhood basis $\{V_n\}$ with
-$gV_ng^{-1}=V_n$ for all $g\in G$ and all $n$ \cite[(1.5)]{Klee1952},
-\cite[Theorem~2.3]{GaoXuan2014}, \cite[Exercise~2.1.4]{Gao2009},
-\cite[Theorem~7.3]{Hjorth2000}. If $G$ is Polish, every compatible two-sided
-invariant metric on $G$ is complete \cite[(2.3) and (2.4)]{Klee1952},
-\cite[Corollary~1.2.2]{BeckerKechris1996}, \cite[Lemma~7.4]{Hjorth2000}.
+$gV_ng^{-1}=V_n$ for all $g\in G$ and all $n$. If $G$ is Polish, every compatible two-sided
+invariant metric on $G$ is complete.
 \end{theorem}
 
 \begin{proof}
+\source{\cite[Corollary~1.2.2]{BeckerKechris1996}; \cite[(2.3)]{Klee1952}}
 For the second statement, let $d$ be a compatible two-sided invariant metric.
 Then $d(x,y)=d(x^{-1},y^{-1})$ by Lemma~\ref{lem:invariant-metrics}, so the
 metric $D=d+d\circ(\text{inversion})$ of Proposition~\ref{prop:completion} is
 $2d$, and the completion of $(G,d)$ is a Polish group in which $G$ is a dense
 subgroup that is Polish in the relative topology. By Proposition~\ref{prop:closed-subgroups}, $G$ is the whole
-completion, so $d$ is complete \cite[Corollary~1.2.2]{BeckerKechris1996},
-\cite[(2.3)]{Klee1952}.
+completion, so $d$ is complete.
 \end{proof}
 
 \begin{proposition}\label{prop:tsi-examples}
 \uses{thm:klee}
-Every abelian Polish group and every compact metrizable group is TSI
-\cite[Section~9.A]{Kechris1995}, \cite[(2.4)]{Klee1952},
-\cite[Exercise~2.1.5]{Gao2009}. The group $\mathrm{SL}(2,\mathbb{R})$ is not TSI
-\cite[Exercise~2.1.9]{Gao2009}; it is locally compact, so locally compact
-Polish groups need not be TSI \cite[Section~1]{GaoXuan2014}.
+\source{\cite[Section~9.A]{Kechris1995}; \cite[(2.4)]{Klee1952};
+  \cite[Exercise~2.1.5]{Gao2009}; \cite[Exercise~2.1.9]{Gao2009};
+  \cite[Section~1]{GaoXuan2014}}
+Every abelian Polish group and every compact metrizable group is TSI. The group $\mathrm{SL}(2,\mathbb{R})$ is not TSI; it is locally compact, so locally compact
+Polish groups need not be TSI.
 \end{proposition}
 
 \begin{proposition}\label{prop:tsi-closure}
 \uses{thm:klee}
+\source{\cite[Section~2]{GaoXuan2014}; \cite[Exercise~2.2.8]{Gao2009}}
 Closed subgroups of TSI Polish groups, and quotients of TSI Polish groups by
-closed normal subgroups, are TSI \cite[Section~2]{GaoXuan2014},
-\cite[Exercise~2.2.8]{Gao2009}.
+closed normal subgroups, are TSI.
 \end{proposition}
 
-\begin{theorem}[Graev]\label{thm:graev}
+\begin{theorem}[Graev metrics]\label{thm:graev}
 \uses{def:tsi, def:universal}
+\source{\cite[Theorem~2.6.6]{Gao2009}; \cite[Definition~2.6.7 and Theorem~2.6.8]{Gao2009};
+  \cite[Section~2.6]{Gao2009}}
 Let $(X,d)$ be a metric space and $F(X)$ the free group on $X$. The Graev metric
 $\delta$ on $F(X)$ is a two-sided invariant metric extending $d$, $F(X)$ is a
 topological group in the topology of $\delta$, and $F(X)$ is separable if $X$
-is \cite[Theorem~2.6.6]{Gao2009}. For the free group on the Baire space
+is. For the free group on the Baire space
 $\mathbb{N}^{\mathbb{N}}$ with its usual ultrametric, the completion is a Polish
 group, the \emph{Graev metric group}, which is surjectively universal for the
-TSI Polish groups \cite[Definition~2.6.7 and Theorem~2.6.8]{Gao2009}. Gao
-attributes this universality to Shakhmatov, Pelant and Watson
-\cite[Section~2.6]{Gao2009}.
+TSI Polish groups.
 \end{theorem}
 
-\begin{theorem}[Gao--Xuan]\label{thm:gao-xuan}
+\begin{theorem}[TSI non-Archimedean groups]\label{thm:gao-xuan}
 \uses{thm:klee, thm:non-archimedean}
-For a topological group $G$ the following are equivalent
-\cite[Theorem~1.1]{GaoXuan2014}.
+\source{\cite[Theorem~1.1]{GaoXuan2014}}
+For a topological group $G$ the following are equivalent.
 \begin{enumerate}
 \item $G$ is a TSI non-Archimedean Polish group.
 \item $G$ is isomorphic to a closed subgroup of a product $\prod_n\Gamma_n$ of
@@ -101,31 +103,60 @@ For a topological group $G$ the following are equivalent
   $\Gamma_0\leftarrow\Gamma_1\leftarrow\cdots$ of countable discrete groups.
 \item $G$ is Polish and admits a compatible two-sided invariant ultrametric.
 \end{enumerate}
-Gao and Xuan note that Megrelishvili and Shlossberg obtained the theorem
-independently.
 \end{theorem}
 
 \begin{proof}
+\source{\cite[Section~2]{GaoXuan2014}}
 If $G$ is TSI and non-Archimedean, Theorem~\ref{thm:klee} gives a basis of
 conjugation-invariant neighbourhoods of the identity, and the subgroups they
 generate form a basis of open normal subgroups $V_n$. Each $G/V_n$ is countable
 and discrete, and $g\mapsto(gV_n)_n$ embeds $G$ as a closed subgroup of
 $\prod_nG/V_n$. On such a product, $d(f,g)=2^{-k}$, with $k$ least such that
-$f(k)\neq g(k)$, is a two-sided invariant ultrametric
-\cite[Section~2]{GaoXuan2014}.
+$f(k)\neq g(k)$, is a two-sided invariant ultrametric.
 \end{proof}
 
 \begin{proposition}\label{prop:transitive-tsi}
 \uses{thm:klee, ex:s-infinity}
+\source{\cite[Proposition~2.6]{GaoXuan2014}}
 A transitive closed subgroup of $S_\infty$ is TSI if and only if it is countable,
-and then it is discrete \cite[Proposition~2.6]{GaoXuan2014}.
+and then it is discrete.
 \end{proposition}
 
-\begin{theorem}[Gao--Xuan]\label{thm:tsi-non-archimedean-universal}
+\begin{theorem}[Universal TSI non-Archimedean groups]\label{thm:tsi-non-archimedean-universal}
 \uses{thm:gao-xuan, def:universal}
+\source{\cite[Theorems~1.2 and~1.3]{GaoXuan2014};
+  \cite[Proposition~3.2 and Theorem~4.1]{GaoXuan2014}}
 There is no universal TSI non-Archimedean Polish group, but there is a
-surjectively universal one \cite[Theorems~1.2 and~1.3]{GaoXuan2014}. There are
+surjectively universal one. There are
 both a universal and a surjectively universal compact non-Archimedean Polish
-group \cite[Proposition~3.2 and Theorem~4.1]{GaoXuan2014}, results Gao and Xuan
-describe as folklore.
+group.
 \end{theorem}
+
+\history
+
+Van Dantzig proved in 1932, for groups with a countable basis, that a two-sided invariant metric exists if
+and only if $y_ix_iy_i^{-1}\to1$ whenever $x_i\to1$, and noted that commutative and compact groups have
+this property \cite{VanDantzig1932}. The form of Theorem~\ref{thm:klee}, with neighbourhoods that are
+invariant under conjugation, and the completeness of the metric are due to Klee \cite{Klee1952}, who
+refers to the work of van Dantzig, Birkhoff and Kakutani, and answered with the second result a question of
+Banach on linear metric spaces.
+
+Graev extended a metric on a set to a two-sided invariant metric on the free group in 1948
+\cite{Graev1948}, on the basis of the earlier work of Markoff on free topological groups
+\cite{Markoff1945}, \cite[Section~2.6]{Gao2009}. Shakhmatov, Pelant and Watson proved in 1995 that there
+is a surjectively universal group for the Polish groups with a two-sided invariant metric
+\cite{ShakhmatovPelantWatson1995}. The version for the free group on the Baire space is that of Gao
+\cite[Theorem~2.6.8]{Gao2009}, who credits the result to them.
+
+The description of the non-Archimedean groups in Theorem~\ref{thm:gao-xuan} is a theorem of Gao and Xuan
+\cite{GaoXuan2014}. They note that Megrelishvili and Shlossberg found it independently
+\cite{MegrelishviliShlossberg2013}, and that a part of it was in an article of Hjorth and Kechris of 1997
+\cite{HjorthKechris1997}. Gao and Xuan also proved the results on universal groups in
+Theorem~\ref{thm:tsi-non-archimedean-universal}. The absence of a universal group follows from a theorem of
+Camm of 1953 on simple groups with two generators \cite{Camm1953}. The statements on compact groups are
+recorded in the same paper without a claim to novelty.
+
+The name TSI is used in the paper of Gao and Xuan. Hjorth speaks of invariantly metrizable groups
+\cite[Section~7.2]{Hjorth2000}. That compact metrizable groups are TSI is also in the book of Kechris
+\cite[Section~9.A]{Kechris1995}, and the proof of the completeness of the metric follows Becker and Kechris
+\cite[Corollary~1.2.2]{BeckerKechris1996}.

@@ -12,36 +12,28 @@ both $T_0$ and $R_0$ (Theorem~\ref{thm:t1-criteria}). Identifying inseparable po
 turns every space into a $T_0$ space with the same open sets, its separation quotient
 (Theorem~\ref{thm:separation-quotient}).
 
-The axioms $T_0$ and $T_1$ and the separation quotient follow Section~13 of
-\cite{Willard1970}, \cite{AullThron1962} and the exercises of Chapter~I of
-\cite{Bourbaki1989}, and specialisation follows \cite[Tag~0060]{StacksProject}. The
-condition $R_0$ is stated as in Mathlib. For a point $x$ of a topological space,
+For a point $x$ of a topological space,
 $\mathcal{N}(x)$ is its neighbourhood filter (Definition~\ref{def:neighbourhood}), and
 a point is \emph{isolated} if $\{x\}$ is open.
 
-The statements are formalised in Mathlib, in the files
-\texttt{Topology/Inseparable.lean}, by Andrew Yang and Yury Kudryashov,
-\texttt{Topology/NhdsKer.lean}, by Yaël Dillies and Yury Kudryashov, and
-\texttt{Topology/Separation/Basic.lean}, by Johannes Hölzl and Mario Carneiro.
-
 \begin{definition}[Specialisation, inseparable points]\label{def:specialisation}
 \uses{def:neighbourhood, prop:neighbourhood-axioms}
+\source{\cite[Tag~0061]{StacksProject}}
 Let $X$ be a topological space and $x,y\in X$. The point $x$ \emph{specialises to} $y$,
 written $x\rightsquigarrow y$, if $\mathcal{N}(y)\subseteq\mathcal{N}(x)$, that is, if
 every neighbourhood of $y$ is a neighbourhood of $x$. Then $y$ is a
-\emph{specialisation} of $x$, and $x$ a \emph{generalisation} of $y$. The Stacks Project
-defines $x\rightsquigarrow y$ by $y\in\overline{\{x\}}$
-\cite[Tag~0061]{StacksProject}, which is equivalent
-(cf. Proposition~\ref{prop:specialisation-criteria}). The points $x$ and $y$ are
+\emph{specialisation} of $x$, and $x$ a \emph{generalisation} of $y$. Equivalently,
+$y\in\overline{\{x\}}$ (cf. Proposition~\ref{prop:specialisation-criteria}). The points $x$ and $y$ are
 \emph{inseparable} if $\mathcal{N}(x)=\mathcal{N}(y)$.
 
 A set $A\subseteq X$ is \emph{stable under specialisation} if $x\in A$ and
 $x\rightsquigarrow y$ imply $y\in A$, and \emph{stable under generalisation} if $y\in A$
-and $x\rightsquigarrow y$ imply $x\in A$ \cite[Tag~0061]{StacksProject}.
+and $x\rightsquigarrow y$ imply $x\in A$.
 \end{definition}
 
 \begin{proposition}[Specialisation]\label{prop:specialisation-criteria}
 \uses{def:specialisation, def:interior-closure, def:filter-convergence, def:ultrafilter}
+\source{\cite[Theorem~2.1(c)]{AullThron1962}}
 Let $X$ be a topological space and $x,y\in X$.
 \begin{enumerate}
 \item The following are equivalent:
@@ -54,7 +46,6 @@ Let $X$ be a topological space and $x,y\in X$.
   \item[(f)] the principal ultrafilter at $x$ converges to $y$, that is, $x$ belongs to
     every neighbourhood of $y$.
   \end{enumerate}
-  The equivalence of (b) and (d) is \cite[Theorem~2.1(c)]{AullThron1962}.
 \item Let $\mathcal{B}$ be a fundamental system of neighbourhoods of $y$. Then
   $x\rightsquigarrow y$ if and only if $x\in V$ for every $V\in\mathcal{B}$.
 \item The relation $\rightsquigarrow$ is reflexive and transitive.
@@ -81,17 +72,17 @@ $\mathcal{B}$.
 
 \begin{proposition}[Sets stable under specialisation]\label{prop:stable-under-specialisation}
 \uses{def:specialisation, def:continuous-map, def:interior-closure}
+\source{\cite[Tag~0062]{StacksProject}; \cite[Tag~0EES]{StacksProject}}
 Let $X$ be a topological space and $A\subseteq X$.
 \begin{enumerate}
 \item If $A$ is closed, it is stable under specialisation, and if $A$ is open, it is
   stable under generalisation. The set $A$ is stable under specialisation if and only if
-  $X\setminus A$ is stable under generalisation \cite[Tag~0062]{StacksProject}.
+  $X\setminus A$ is stable under generalisation.
 \item Unions and intersections of families of sets that are stable under specialisation
   are stable under specialisation, and the same holds for stability under
   generalisation.
 \item The set $A$ is stable under specialisation if and only if
-  $A=\bigcup_{x\in A}\overline{\{x\}}$, and if and only if $A$ is a union of closed sets
-  \cite[Tag~0EES]{StacksProject}. It is stable under generalisation if and only if it is
+  $A=\bigcup_{x\in A}\overline{\{x\}}$, and if and only if $A$ is a union of closed sets. It is stable under generalisation if and only if it is
   an intersection of open sets.
 \item If $f\colon X\to Y$ is a continuous map to a topological space $Y$ and
   $B\subseteq Y$ is stable under specialisation, or under generalisation, then so is
@@ -125,10 +116,9 @@ assertion follows.
 
 \begin{definition}[Neighbourhood kernel]\label{def:neighbourhood-kernel}
 \uses{def:neighbourhood}
+\source{\cite[Definition~2.1 and~(2.2)]{AullThron1962}}
 Let $X$ be a topological space and $A\subseteq X$. The \emph{neighbourhood kernel}
-$\ker(A)$ of $A$ is the intersection of all neighbourhoods of $A$. The kernel
-$\ker(\{x\})$ of a point $x$ is the kernel of $x$ of Aull and Thron
-\cite[Definition~2.1 and~(2.2)]{AullThron1962}.
+$\ker(A)$ of $A$ is the intersection of all neighbourhoods of $A$.
 \end{definition}
 
 \begin{proposition}[Neighbourhood kernels]\label{prop:neighbourhood-kernel}
@@ -260,26 +250,26 @@ $x_i\rightsquigarrow y_i$ for every $i$.
 
 \begin{definition}[$T_0$, $R_0$ and $T_1$ spaces]\label{def:t0-t1-spaces}
 \uses{def:topological-space, def:specialisation}
+\source{\cite[Definition~13.1]{Willard1970};
+  \cite[Chapter~I, \S1, Exercise~2(b)]{Bourbaki1989}; \cite[Tag~004X]{StacksProject};
+  \cite[Theorem~2, p.~888]{Davis1961}; \cite[Chapter~1, Problem~D]{Kelley1975};
+  \cite[Definition~13.3]{Willard1970}; \cite[Chapter~I, \S8, Exercise~1]{Bourbaki1989}}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item The space $X$ is a \emph{$T_0$ space}, or a \emph{Kolmogorov space}, if for every
-  two distinct points of $X$ some open set contains exactly one of them
-  \cite[Definition~13.1]{Willard1970},
-  \cite[Chapter~I, \S1, Exercise~2(b)]{Bourbaki1989}, \cite[Tag~004X]{StacksProject}.
+  two distinct points of $X$ some open set contains exactly one of them.
 \item The space $X$ is an \emph{$R_0$ space} if $x\rightsquigarrow y$ implies
-  $y\rightsquigarrow x$ for all $x,y\in X$. Davis defines these spaces by equivalent
-  conditions \cite[Theorem~2, p.~888]{Davis1961}.
-\item The space $X$ is a \emph{$T_1$ space} if $\{x\}$ is closed for every $x\in X$
-  \cite[Chapter~1, Problem~D]{Kelley1975}. Willard asks instead that of two distinct
-  points each has a neighbourhood that does not contain the other
-  \cite[Definition~13.3]{Willard1970}, which is equivalent
-  (cf. Theorem~\ref{thm:t1-criteria}); Bourbaki calls these spaces accessible
-  \cite[Chapter~I, \S8, Exercise~1]{Bourbaki1989}.
+  $y\rightsquigarrow x$ for all $x,y\in X$.
+\item The space $X$ is a \emph{$T_1$ space} if $\{x\}$ is closed for every $x\in X$.
+  Equivalently, of two distinct points each has a neighbourhood that does not contain the
+  other (cf. Theorem~\ref{thm:t1-criteria}). These spaces are also called \emph{accessible}.
 \end{enumerate}
 \end{definition}
 
 \begin{proposition}[Characterisations of $T_0$ spaces]\label{prop:t0-criteria}
 \uses{def:t0-t1-spaces, def:specialisation, def:interior-closure, def:chain-partial-order}
+\source{\cite[13.2(c)]{Willard1970}; \cite[Exercise~1.5.A]{Engelking1989};
+  \cite[Theorem~2.3]{AullThron1962}}
 Let $X$ be a topological space. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $X$ is a $T_0$ space;
@@ -290,9 +280,6 @@ Let $X$ be a topological space. The following are equivalent:
   $x,y\in X$;
 \item[(e)] the relation $\rightsquigarrow$ is a partial order on $X$.
 \end{enumerate}
-The equivalence of (a) and (c) is \cite[13.2(c)]{Willard1970} and
-\cite[Exercise~1.5.A]{Engelking1989}, and that of (a) and (d) is
-\cite[Theorem~2.3]{AullThron1962}.
 \end{proposition}
 
 \begin{proof}
@@ -308,6 +295,7 @@ and only if $x\rightsquigarrow y$ and $y\rightsquigarrow x$ imply $x=y$, which i
 
 \begin{proposition}[Properties of $T_0$ spaces]\label{prop:t0-spaces}
 \uses{def:t0-t1-spaces, def:embedding, def:cardinality}
+\source{\cite[Chapter~I, \S1, Exercise~2(d)]{Bourbaki1989}}
 Let $X$ be a $T_0$ space.
 \begin{enumerate}
 \item Every inducing map from $X$ to a topological space is injective, so it is an
@@ -316,8 +304,7 @@ Let $X$ be a $T_0$ space.
   $F'\subseteq F$ equals $F$. Then $F$ has exactly one point. The same holds for a
   nonempty open set $U$ such that every nonempty open set $U'\subseteq U$ equals $U$.
 \item Every nonempty finite open subset of $X$ contains an isolated point of $X$, that is,
-  a point $x$ such that $\{x\}$ is open. In particular, a nonempty finite $T_0$ space has an isolated point
-  \cite[Chapter~I, \S1, Exercise~2(d)]{Bourbaki1989}.
+  a point $x$ such that $\{x\}$ is open. In particular, a nonempty finite $T_0$ space has an isolated point.
 \end{enumerate}
 \end{proposition}
 
@@ -340,19 +327,20 @@ one point, and this point is isolated.
 
 \begin{theorem}[Characterisations of $T_1$ spaces]\label{thm:t1-criteria}
 \uses{def:t0-t1-spaces, def:specialisation, def:finer-topology, def:neighbourhood-kernel}
+\source{\cite[Theorem~13.4]{Willard1970}}
 Let $X$ be a topological space. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $X$ is a $T_1$ space;
 \item[(b)] $X\setminus\{x\}$ is open for every $x\in X$;
 \item[(c)] for all distinct $x,y\in X$ there is an open set that contains $x$ and does not
-  contain $y$ \cite[Theorem~13.4]{Willard1970};
+  contain $y$;
 \item[(d)] $x\rightsquigarrow y$ implies $x=y$ for all $x,y\in X$;
 \item[(e)] $X$ is a $T_0$ space and an $R_0$ space;
 \item[(f)] the topology of $X$ is finer than the topology on $X$ whose closed sets are
   $X$ and the finite subsets of $X$.
 \end{enumerate}
 If $X$ is a $T_1$ space, every subset $A$ of $X$ is the intersection of the open sets that
-contain it, that is, $\ker(A)=A$ \cite[Theorem~13.4]{Willard1970}.
+contain it, that is, $\ker(A)=A$.
 \end{theorem}
 
 \begin{proof}
@@ -379,11 +367,11 @@ $y\in A$ (Proposition~\ref{prop:neighbourhood-kernel}), which is $A$ by (d).
 
 \begin{proposition}[Properties of $T_1$ spaces]\label{prop:t1-spaces}
 \uses{def:t0-t1-spaces, def:finer-topology, def:dense, def:filter-convergence, def:continuous-map}
+\source{\cite[Exercise~1.5.B]{Engelking1989}}
 Let $X$ be a $T_1$ space.
 \begin{enumerate}
 \item Every finite subset of $X$ is closed. If a point $x\in X$ has a finite
-  neighbourhood, then $x$ is isolated, that is, $\{x\}$ is open; in particular every finite $T_1$ space is discrete
-  \cite[Exercise~1.5.B]{Engelking1989}.
+  neighbourhood, then $x$ is isolated, that is, $\{x\}$ is open; in particular every finite $T_1$ space is discrete.
 \item If no point of $X$ is isolated, then $D\setminus F$ is dense for every dense set
   $D\subseteq X$ and every finite set $F$. If $X$ is infinite, every dense subset of $X$
   is infinite.
@@ -414,16 +402,16 @@ is continuous at $y$.
 
 \begin{proposition}[Permanence of $T_0$, $R_0$ and $T_1$]\label{prop:t0-t1-permanence}
 \uses{def:t0-t1-spaces, def:continuous-map, def:embedding, def:subspace, def:product-topology, def:finer-topology}
+\source{\cite[Chapter~I, \S8, Exercise~4]{Bourbaki1989}; \cite[Problem~13B.1]{Willard1970};
+  \cite[Problem~13B.2]{Willard1970}}
 Let $X$ and $Y$ be topological spaces.
 \begin{enumerate}
 \item If there is an injective continuous map $X\to Y$ and $Y$ is $T_0$, or $T_1$, then so
   is $X$. In particular, subspaces of $T_0$ spaces, or of $T_1$ spaces, are $T_0$, or
-  $T_1$, and so are the spaces with a finer topology
-  \cite[Chapter~I, \S8, Exercise~4]{Bourbaki1989}, \cite[Problem~13B.1]{Willard1970}.
+  $T_1$, and so are the spaces with a finer topology.
 \item If there is an inducing map $X\to Y$ and $Y$ is $R_0$, then $X$ is $R_0$. In
   particular, subspaces of $R_0$ spaces are $R_0$.
-\item Products of $T_0$ spaces are $T_0$, products of $T_1$ spaces are $T_1$
-  \cite[Problem~13B.2]{Willard1970}, and products of $R_0$ spaces are $R_0$.
+\item Products of $T_0$ spaces are $T_0$, products of $T_1$ spaces are $T_1$, and products of $R_0$ spaces are $R_0$.
 \item If every point of $X$ has an open neighbourhood that is a $T_0$ space, then $X$ is a
   $T_0$ space.
 \end{enumerate}
@@ -457,26 +445,27 @@ Proposition~\ref{prop:specialisation-maps}, so $x=y$.
 
 \begin{definition}[Separation quotient]\label{def:separation-quotient}
 \uses{def:specialisation, prop:inseparable-points, def:quotient-space}
+\source{\cite[13.2(c)]{Willard1970}; \cite[Exercise~2.4.A]{Engelking1989}}
 Let $X$ be a topological space. The \emph{separation quotient} of $X$, or its
 \emph{Kolmogorov quotient}, is the quotient space $X_0=X/{\sim}$ of $X$ by the relation
 ``$x$ and $y$ are inseparable'', which is an equivalence relation by
 Proposition~\ref{prop:inseparable-points}. Since $x\sim y$ if and only if
-$\overline{\{x\}}=\overline{\{y\}}$, it is the space that Willard calls the
-$T_0$-identification of $X$ \cite[13.2(c)]{Willard1970}; the construction is due to
-M.~H.~Stone \cite[Exercise~2.4.A]{Engelking1989}.
+$\overline{\{x\}}=\overline{\{y\}}$, it is also called the
+\emph{$T_0$-identification} of $X$.
 \end{definition}
 
 \begin{theorem}[The separation quotient]\label{thm:separation-quotient}
 \uses{def:separation-quotient, def:t0-t1-spaces, def:embedding, def:open-closed-map, def:open-quotient-map, def:specialisation, def:continuous-map, def:interior-closure, def:filter-convergence}
+\source{\cite[Theorem~2.2]{AullThron1962}; \cite[Problem~13C]{Willard1970};
+  \cite[Exercise~2.4.A]{Engelking1989}; \cite[Chapter~I, \S8, Exercise~27(a)]{Bourbaki1989}}
 Let $X$ be a topological space, $X_0$ its separation quotient and $\pi\colon X\to X_0$ the
 canonical map.
 \begin{enumerate}
 \item If $A\subseteq X$ is open or closed, then $\pi^{-1}(\pi(A))=A$. The map $\pi$ is
   continuous, surjective, open, closed and inducing. So $U\mapsto\pi(U)$ is a bijection of
   the set of open subsets of $X$ onto the set of open subsets of $X_0$, with inverse
-  $V\mapsto\pi^{-1}(V)$ \cite[Theorem~2.2]{AullThron1962}.
-\item $X_0$ is a $T_0$ space \cite[Problem~13C]{Willard1970},
-  \cite[Exercise~2.4.A]{Engelking1989}.
+  $V\mapsto\pi^{-1}(V)$.
+\item $X_0$ is a $T_0$ space.
 \item For $x\in X$ one has $\pi_*(\mathcal{N}(x))=\mathcal{N}(\pi(x))$, and
   for $B\subseteq X_0$ one has $\pi^{-1}(\overline{B})=\overline{\pi^{-1}(B)}$,
   $\pi^{-1}(\operatorname{int}(B))=\operatorname{int}(\pi^{-1}(B))$ and
@@ -486,8 +475,7 @@ canonical map.
   inseparable points, and let $\bar f\colon X_0\to Y$ be the map with
   $f=\bar f\circ\pi$. Then $\bar f$ is continuous if and only if $f$ is continuous. In
   particular, for every continuous map $f$ from $X$ to a $T_0$ space $Y$ there is exactly
-  one continuous map $\bar f\colon X_0\to Y$ with $f=\bar f\circ\pi$
-  \cite[Chapter~I, \S8, Exercise~27(a)]{Bourbaki1989}.
+  one continuous map $\bar f\colon X_0\to Y$ with $f=\bar f\circ\pi$.
 \end{enumerate}
 \end{theorem}
 
@@ -545,3 +533,34 @@ $y\rightsquigarrow x$ (Proposition~\ref{prop:neighbourhood-kernel}).
 Proposition~\ref{prop:specialisation-maps}. Since $X_0$ is $T_0$, it is $R_0$ if and only
 if it is $T_1$, by Theorem~\ref{thm:t1-criteria}.
 \end{proof}
+
+\history
+
+The $T_0$ spaces are named after Kolmogorov, and the axiom entered the literature in the
+1930s. In 1936 M.~H.~Stone showed that every topological space becomes a $T_0$ space when the
+points with the same closure are identified \cite{Stone1936Topology}; this is the separation
+quotient of Definition~\ref{def:separation-quotient}, which Willard calls the
+$T_0$-identification \cite[13.2(c)]{Willard1970} and Engelking treats in an exercise
+\cite[Exercise~2.4.A]{Engelking1989}. The $T_1$ spaces are the accessible spaces of Bourbaki
+\cite[Chapter~I, \S8, Exercise~1]{Bourbaki1989}.
+
+The spaces in which specialisation is symmetric were introduced by Shanin in 1943
+\cite{Shanin1943}. Davis found them again in 1961, defined them by equivalent conditions on
+systems of neighbourhoods and gave them the name $R_0$
+\cite[Theorem~2, p.~888]{Davis1961}. In the following year Aull and Thron studied the axioms
+between $T_0$ and $T_1$ \cite{AullThron1962}: the kernel of a point is theirs, and so are the
+description of $T_0$ spaces by closures of points and the statement that the separation
+quotient of every space is a $T_0$ space with the same lattice of open sets.
+
+The text follows Section~13 of Willard's book \cite{Willard1970}, the exercises of Chapter~I
+of Bourbaki \cite{Bourbaki1989} and, for further properties of $T_0$ and $T_1$ spaces, the
+books of Kelley \cite{Kelley1975} and Engelking \cite{Engelking1989}. The language of
+specialisations and generalisations comes from algebraic geometry, and is used here as in the
+Stacks Project \cite[Tag~0060]{StacksProject}.
+
+% formalisation-note
+
+The condition $R_0$ is stated as in Mathlib. The statements are formalised in Mathlib, in the files
+\texttt{Topology/Inseparable.lean}, by Andrew Yang and Yury Kudryashov,
+\texttt{Topology/NhdsKer.lean}, by Yaël Dillies and Yury Kudryashov, and
+\texttt{Topology/Separation/Basic.lean}, by Johannes Hölzl and Mario Carneiro.

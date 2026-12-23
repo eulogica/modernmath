@@ -13,8 +13,6 @@ Locally finite families and paracompact spaces are in [](#sec-paracompact-spaces
 $f\colon X\to\mathbb{R}$ is the closure $\operatorname{supp}(f)$ of the set where $f$ is not zero
 ({prf:ref}`def-function-support`).
 
-The statements are formalised in Mathlib, in the file `Topology/PartitionOfUnity.lean`, by Yury Kudryashov.
-
 :::{prf:definition} Partition of unity
 :label: def-partition-of-unity
 
@@ -25,8 +23,8 @@ $x\in X$. These sums have only finitely many nonzero terms. The partition of uni
 family $(U_i)_{i\in I}$ of subsets of $X$ if $\operatorname{supp}(f_i)\subseteq U_i$ for every $i\in I$.
 :::
 
-For $A=X$ see also Chapter 5, Problem W of {cite}`Kelley1975`, where a partition of unity is subordinate to a cover if each of its
-functions vanishes outside some set of the cover, and Problem 20C of {cite}`Willard1970`.
+Elsewhere a partition of unity on $X$ is called subordinate to a cover if each of its
+functions vanishes outside some set of the cover, which is a weaker condition.
 
 :::{prf:proposition} Sums of locally finite families of functions
 :label: prop-partition-of-unity-sums
@@ -63,11 +61,12 @@ open and $h_i$ is continuous on $U_i$, then $h_i$ is continuous at every point o
 Let $X$ be a normal space, $F\subseteq X$ a closed set and $(U_i)_{i\in I}$ a family of open sets with
 $F\subseteq\bigcup_{i\in I}U_i$.
 
-1. If the family $(U_i)_{i\in I}$ is locally finite, there is a partition of unity $(f_i)_{i\in I}$ on $F$ in $X$ that is
-   subordinate to $(U_i)_{i\in I}$. For $F=X$ see also Chapter 5, Problem W of {cite}`Kelley1975`.
-1. If $X$ is paracompact, there is a partition of unity $(f_i)_{i\in I}$ on $F$ in $X$ that is subordinate to
-   $(U_i)_{i\in I}$. In particular every open cover of a paracompact Hausdorff space has a partition of unity subordinate to it
-   (Theorem 5.1.9 of {cite}`Engelking1989`).
+1. If the family $(U_i)_{i\in I}$ is locally finite, there is a partition of unity
+   $(f_i)_{i\in I}$ on $F$ in $X$ that is subordinate to $(U_i)_{i\in I}$.
+1. If $X$ is paracompact, there is a partition of unity $(f_i)_{i\in I}$ on $F$ in $X$ that is
+   subordinate to
+   $(U_i)_{i\in I}$. In particular every open cover of a paracompact Hausdorff space has a
+   partition of unity subordinate to it.
 
 :::
 
@@ -114,3 +113,34 @@ sum $h/\max(h,1)$ is $\leq1$ on $X$, and it is equal to $1$ on $K$, because $h\g
 
 If $(U_i)_{i\in I}$ is an arbitrary family of open sets that covers $K$, the theorem applies to a finite subfamily that covers $K$; for
 the other indices one takes $f_i=0$.
+
+% history
+
+Partitions of unity are usually credited to Dieudonné and Bochner, independently, in 1937. In a
+paper of that year Dieudonné showed that continuous functions on the product of two compact
+spaces can be approximated uniformly by sums of products of functions of one variable, by means
+of the functions that Urysohn's lemma provides {cite:p}`Dieudonne1937`. Bochner's paper of the
+same year gives a proof of the theorem of Green on manifolds that avoids the integral over a
+boundary {cite:p}`Bochner1937`.
+
+Dieudonné's paper of 1944 on paracompact spaces contains the tools for infinite covers: every
+open cover of a paracompact Hausdorff space has a locally finite open refinement, and every open
+cover of a normal space in which each point belongs to finitely many sets can be shrunk
+{cite:p}`Dieudonne1944`. Michael stated in 1953 that a $T_1$ space is paracompact and Hausdorff
+if and only if every open cover has a partition of unity subordinate to it, and that it makes no
+difference whether this is required to be locally finite. Michael remarked that the existence of
+partitions of unity on paracompact spaces seemed to be known; the converse is the new part
+{cite:p}`Michael1953Paracompact`.
+
+The theorem of Michael is Theorem 5.1.9 of {cite}`Engelking1989`, and the statement for locally
+finite covers of normal spaces is a problem in Kelley's book (Chapter 5, Problem W of
+{cite}`Kelley1975`); see also Problem 20C of {cite}`Willard1970`. For Michael, Kelley and
+Engelking the functions have sum $1$ on the whole space, and a partition of unity is subordinate
+to a cover if each function vanishes outside some set of the cover. The text works with
+partitions of unity on a closed set and with supports, and the proof of
+{prf:ref}`thm-partition-of-unity-normal` is the usual one, by the shrinking lemma and Urysohn's
+lemma.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the file `Topology/PartitionOfUnity.lean`, by Yury Kudryashov.

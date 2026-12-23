@@ -32,9 +32,9 @@ subsets of $X$ are exactly the sets $f^{-1}(V)$ with $V\subseteq Y$ open; an
 homeomorphism onto an open subspace of $Y$.
 
 \begin{definition}[$G_\delta$ set]\label{def:gdelta}
+\source{\cite[Section~1.A]{Kechris1995}}
 A subset of a topological space $X$ is a \emph{$G_\delta$ set} if it is the
-intersection of a sequence $(U_n)_{n\in\mathbb{N}}$ of open subsets of $X$
-\cite[Section~1.A]{Kechris1995}. Equivalently, it is the intersection of a
+intersection of a sequence $(U_n)_{n\in\mathbb{N}}$ of open subsets of $X$. Equivalently, it is the intersection of a
 countable family of open subsets of $X$, where the intersection of the empty
 family is $X$.
 \end{definition}
@@ -90,28 +90,30 @@ set, and so is every finite set, by Proposition~\ref{prop:gdelta-operations}~(3)
 
 \begin{proposition}\label{prop:closed-gdelta}
 \uses{def:gdelta}
-In a metrizable space every closed set is a $G_\delta$ set
-\cite[Proposition~3.7]{Kechris1995}.
+\source{\cite[Proposition~3.7]{Kechris1995}}
+In a metrizable space every closed set is a $G_\delta$ set.
 \end{proposition}
 
 \begin{proof}
-\uses{def:gdelta}
+\uses{def:gdelta, prop:distance-to-set}
+\source{\cite[proof of Proposition~3.7]{Kechris1995}}
 Let $d$ be a compatible metric on the space $X$ and $F\subseteq X$ closed; we may
 assume $F\neq\emptyset$. The map $x\mapsto d(x,F)=\inf_{y\in F}d(x,y)$ is
 continuous, since $|d(x,F)-d(y,F)|\leq d(x,y)$, so the sets
 $B_n=\{x:d(x,F)<1/(n+1)\}$ are open. As $F$ is closed, $d(x,F)=0$ if and only if
-$x\in F$, so $F=\bigcap_nB_n$ \cite[proof of Proposition~3.7]{Kechris1995}.
+$x\in F$, so $F=\bigcap_nB_n$.
 \end{proof}
 
 \begin{proposition}\label{prop:continuity-gdelta}
 \uses{def:gdelta}
+\source{\cite[Proposition~3.6]{Kechris1995}}
 Let $X$ be a topological space, $Y$ a metrizable space and $f\colon X\to Y$ a map.
-The set of points of $X$ at which $f$ is continuous is a $G_\delta$ set
-\cite[Proposition~3.6]{Kechris1995}.
+The set of points of $X$ at which $f$ is continuous is a $G_\delta$ set.
 \end{proposition}
 
 \begin{proof}
 \uses{def:gdelta}
+\source{\cite[Section~3.B]{Kechris1995}}
 Let $d$ be a compatible metric on $Y$, and for $x\in X$ let $\omega(x)$ be the
 infimum of the diameters of the sets $f(U)$, $U$ an open neighbourhood of $x$. If
 $f$ is continuous at $x$ and $\varepsilon>0$, there is an open neighbourhood $U$
@@ -123,24 +125,25 @@ continuous at $x$ if and only if $\omega(x)=0$. The set
 $A_\varepsilon=\{x:\omega(x)<\varepsilon\}$ is open: if $\omega(x)<\varepsilon$,
 there is an open neighbourhood $U$ of $x$ with $f(U)$ of diameter less than
 $\varepsilon$, and then $\omega(y)<\varepsilon$ for every $y\in U$. So the set of
-points of continuity is $\bigcap_nA_{1/(n+1)}$ \cite[Section~3.B]{Kechris1995}.
+points of continuity is $\bigcap_nA_{1/(n+1)}$.
 \end{proof}
 
 \begin{definition}[Nowhere dense set]\label{def:nowhere-dense}
+\source{\cite[Section~8.A]{Kechris1995}}
 A subset $A$ of a topological space $X$ is \emph{nowhere dense} if its closure has
 empty interior, $\operatorname{int}(\overline{A})=\emptyset$; equivalently,
-$X\setminus\overline{A}$ is dense \cite[Section~8.A]{Kechris1995}.
+$X\setminus\overline{A}$ is dense.
 \end{definition}
 
 \begin{proposition}\label{prop:nowhere-dense}
 \uses{def:nowhere-dense}
+\source{\cite[Section~8.A]{Kechris1995}}
 Let $X$ and $Y$ be topological spaces and $A,B\subseteq X$.
 \begin{enumerate}
 \item The empty set is nowhere dense, a subset of a nowhere dense set is nowhere
   dense, and the union of finitely many nowhere dense sets is nowhere dense: the
-  nowhere dense subsets of $X$ form an ideal \cite[Section~8.A]{Kechris1995}.
-\item $A$ is nowhere dense if and only if $\overline{A}$ is nowhere dense
-  \cite[Section~8.A]{Kechris1995}. Hence every nowhere dense set is contained in a
+  nowhere dense subsets of $X$ form an ideal.
+\item $A$ is nowhere dense if and only if $\overline{A}$ is nowhere dense. Hence every nowhere dense set is contained in a
   closed nowhere dense set.
 \item A closed set $F\subseteq X$ is nowhere dense if and only if
   $\operatorname{int}(F)=\emptyset$, if and only if $X\setminus F$ is dense (it is
@@ -179,14 +182,15 @@ $a\in W\cap A$. Hence $x\in A\cap\operatorname{int}(\overline{A})$, contradictin
 
 \begin{proposition}\label{prop:meagre}
 \uses{def:baire-property, prop:nowhere-dense}
+\source{\cite[Section~8.A]{Kechris1995}}
 Let $X$ and $Y$ be topological spaces, with meagre and comeagre sets as in
 Definition~\ref{def:baire-property}.
 \begin{enumerate}
 \item The empty set is meagre, a subset of a meagre set is meagre, and the union
   of a countable family of meagre sets is meagre: the meagre subsets of $X$ form a
-  $\sigma$-ideal \cite[Section~8.A]{Kechris1995}.
+  $\sigma$-ideal.
 \item Every nowhere dense set is meagre, and a set is meagre if and only if it is
-  the union of a sequence of nowhere dense sets \cite[Section~8.A]{Kechris1995}.
+  the union of a sequence of nowhere dense sets.
 \item Every non-meagre set is nonempty.
 \item If $f\colon X\to Y$ is inducing and $A\subseteq X$ is meagre in $X$, then
   $f(A)$ is meagre in $Y$. In particular, a subset of a subspace $Z\subseteq X$
@@ -217,11 +221,12 @@ $N_n$. So $f^{-1}(N_n)$ is nowhere dense by Proposition~\ref{prop:nowhere-dense}
 
 \begin{proposition}\label{prop:comeagre}
 \uses{def:baire-property, def:gdelta, prop:nowhere-dense, prop:meagre}
+\source{\cite[Section~8.A]{Kechris1995}}
 Let $X$ be a topological space and $A\subseteq X$.
 \begin{enumerate}
 \item $A$ is comeagre if and only if it contains the intersection of a sequence of
   dense open subsets of $X$, if and only if it contains the intersection of a
-  countable family of dense open subsets of $X$ \cite[Section~8.A]{Kechris1995}.
+  countable family of dense open subsets of $X$.
 \item Every dense open set and every dense $G_\delta$ set is comeagre. A set that
   contains a comeagre set is comeagre, and the intersection of a countable family
   of comeagre sets is comeagre.
@@ -246,11 +251,11 @@ Proposition~\ref{prop:meagre}~(1) for the complements.
 
 \begin{lemma}\label{lem:locally-closed-boundary}
 \uses{def:locally-closed, prop:nowhere-dense, prop:meagre}
+\source{\cite[proof of Proposition~8.22]{Kechris1995}}
 Let $X$ be a topological space and $A\subseteq X$ a locally closed set
 (Definition~\ref{def:locally-closed}), the intersection of an open set and a closed set. Then $\overline{A}\setminus A$ is
 closed and nowhere dense; in particular it is meagre, so the symmetric difference
-of $\overline{A}$ and $A$ is meagre. This applies to every open set $A$
-\cite[proof of Proposition~8.22]{Kechris1995}.
+of $\overline{A}$ and $A$ is meagre. This applies to every open set $A$.
 \end{lemma}
 
 \begin{proof}
@@ -266,9 +271,9 @@ Proposition~\ref{prop:meagre}~(2).
 \end{proof}
 
 \begin{definition}[Baire space]\label{def:baire-space}
+\source{\cite[Proposition~8.1 and Definition~8.2]{Kechris1995}}
 A topological space $X$ is a \emph{Baire space} if the intersection of every
-sequence of dense open subsets of $X$ is dense in $X$
-\cite[Proposition~8.1 and Definition~8.2]{Kechris1995}.
+sequence of dense open subsets of $X$ is dense in $X$.
 \end{definition}
 
 \begin{lemma}\label{lem:finite-dense-open}
@@ -292,6 +297,7 @@ finitely many of them, which is dense by (1).
 
 \begin{proposition}\label{prop:baire-space-equivalences}
 \uses{def:baire-space, prop:nowhere-dense, prop:meagre, prop:comeagre}
+\source{\cite[Proposition~8.1]{Kechris1995}}
 For a topological space $X$ the following are equivalent:
 \begin{enumerate}
 \item $X$ is a Baire space;
@@ -300,7 +306,6 @@ For a topological space $X$ the following are equivalent:
 \item every nonempty open subset of $X$ is non-meagre;
 \item every comeagre subset of $X$ is dense.
 \end{enumerate}
-The equivalence of (1), (3) and (4) is \cite[Proposition~8.1]{Kechris1995}.
 \end{proposition}
 
 \begin{proof}
@@ -348,12 +353,13 @@ Proposition~\ref{prop:gdelta-operations}~(2).
 
 \begin{proposition}\label{prop:baire-comeagre}
 \uses{def:baire-space, prop:comeagre, prop:baire-space-equivalences, def:gdelta}
+\source{\cite[Section~8.B, after Definition~8.5]{Kechris1995}}
 Let $X$ be a Baire space.
 \begin{enumerate}
 \item A subset of $X$ is comeagre if and only if it contains a dense $G_\delta$ set.
 \item If $X$ is nonempty, no subset of $X$ is both comeagre and meagre. In
   particular, if $X$ is nonempty, every comeagre set and every dense $G_\delta$ set
-  is non-meagre, and so nonempty \cite[Section~8.B, after Definition~8.5]{Kechris1995}.
+  is non-meagre, and so nonempty.
 \end{enumerate}
 \end{proposition}
 
@@ -394,11 +400,11 @@ nonempty space is nonempty.
 
 \begin{proposition}\label{prop:baire-subspaces}
 \uses{def:baire-space, def:gdelta, lem:finite-dense-open}
+\source{\cite[Proposition~8.3]{Kechris1995}}
 Let $X$ be a Baire space.
 \begin{enumerate}
 \item If $p\colon Y\to X$ is an open embedding, then $Y$ is a Baire space. In
-  particular, every open subspace of $X$ is a Baire space
-  \cite[Proposition~8.3]{Kechris1995}.
+  particular, every open subspace of $X$ is a Baire space.
 \item Every dense $G_\delta$ subset of $X$, with the subspace topology, is a Baire
   space.
 \item If $f\colon X\to Y$ is a continuous open surjection, then $Y$ is a Baire
@@ -408,6 +414,7 @@ Let $X$ be a Baire space.
 
 \begin{proof}
 \uses{def:baire-space, def:gdelta, lem:finite-dense-open}
+\source{\cite[proof of Proposition~8.3]{Kechris1995}}
 (1) Being a Baire space is invariant under homeomorphism, so it is enough to
 consider an open subspace $U\subseteq X$. Let $(V_n)$ be dense open subsets of $U$;
 they are open in $X$, and so are the sets $W_n=V_n\cup(X\setminus\overline{U})$.
@@ -416,8 +423,7 @@ $X\setminus\overline{U}$, or lies in $\overline{U}$, and then $O\cap U$ is a
 nonempty open subset of $U$, which meets $V_n$. So
 $\bigcap_nW_n=(\bigcap_nV_n)\cup(X\setminus\overline{U})$ is dense in $X$. A
 nonempty open subset of $U$ is open in $X$ and disjoint from $X\setminus\overline{U}$,
-so it meets $\bigcap_nV_n$, which is therefore dense in $U$
-\cite[proof of Proposition~8.3]{Kechris1995}.
+so it meets $\bigcap_nV_n$, which is therefore dense in $U$.
 (2) Let $G=\bigcap_nU_n$ be dense with $U_n$ open in $X$, and let $(O_n)$ be dense
 open subsets of $G$. Write $O_n=G\cap g_n$ with $g_n$ open in $X$. Each $g_n$ is
 dense in $X$: a nonempty open set $W\subseteq X$ meets $G$, and $W\cap G$ is a
@@ -436,14 +442,15 @@ $\bigcap_nV_n$.
 
 \begin{theorem}[Second Baire theorem]\label{thm:baire-locally-compact}
 \uses{def:baire-space, def:gdelta, prop:baire-subspaces, def:locally-compact-space}
+\source{\cite[Theorem~8.4]{Kechris1995}}
 Let $X$ be a Hausdorff space in which every point has a compact neighbourhood (a
 locally compact Hausdorff space, see Definition~\ref{def:locally-compact-space}). Then
-$X$ is a Baire space
-\cite[Theorem~8.4]{Kechris1995}, and so is every $G_\delta$ subset of $X$.
+$X$ is a Baire space, and so is every $G_\delta$ subset of $X$.
 \end{theorem}
 
 \begin{proof}
 \uses{def:baire-space, def:gdelta, prop:baire-subspaces}
+\source{\cite[proof of Theorem~8.4]{Kechris1995}}
 First, if $x\in X$ and $U$ is an open neighbourhood of $x$, there is an open
 neighbourhood $V$ of $x$ with $\overline{V}$ compact and contained in $U$. Indeed,
 let $K$ be a compact neighbourhood of $x$ and $U'=U\cap\operatorname{int}(K)$. The
@@ -460,7 +467,7 @@ $\overline{B_{n+1}}\subseteq B_n\cap U_{n+1}$; this is possible as
 $B_n\cap U_{n+1}$ is nonempty and open. The sets $\overline{B_n}$ form a decreasing
 sequence of nonempty closed subsets of the compact set $\overline{B_0}$, so their
 intersection is nonempty, and it is contained in $W\cap\bigcap_nU_n$. So
-$\bigcap_nU_n$ is dense \cite[proof of Theorem~8.4]{Kechris1995}.
+$\bigcap_nU_n$ is dense.
 
 Let $G\subseteq X$ be a $G_\delta$ set. Its closure $\overline{G}$ is a Hausdorff
 space in which every point has a compact neighbourhood (the intersection of
@@ -469,6 +476,27 @@ first part, and $G$ is a dense $G_\delta$ subset of $\overline{G}$ (the intersec
 with $\overline{G}$ of open subsets of $X$). So $G$ is a Baire space by
 Proposition~\ref{prop:baire-subspaces}~(2).
 \end{proof}
+
+\history
+
+The theorem on countable intersections of dense open sets was first proved for the real line by Osgood, in a paper of 1897 on the integration of series term by term
+\cite{Osgood1897}, and, independently, for Euclidean spaces by Baire, in the thesis of 1899 on functions of real variables \cite{Baire1899}; the credit is Bourbaki's
+\cite[Historical Note to Chapter~IX]{Bourbaki1989b}. Baire divided the sets of points into those of the first and of the second category, which are the meagre sets and the
+sets that are not meagre, and characterised by means of these notions the limits of sequences of continuous functions. Hausdorff took the two categories into the book of 1914, with credit
+to Baire, and proved there that the theorem holds in every complete metric space \cite[Chapter~VIII, \S9, pp.~327--328]{Hausdorff1914}.
+
+The $G_\delta$ sets appear in papers of W.~H. Young of 1903, under the name of inner limiting sets: these are the sets of the points that lie, for every member of a sequence of families of
+intervals, inside at least one interval of the family \cite{Young1903}. In the same year Young studied how the points of continuity of a function can be distributed on the line
+\cite{Young1903Stetigkeitspunkte}. The notation $G_\delta$ is in Hausdorff's book, with the
+proofs that a closed set in a metric space is a $G_\delta$ set and that the points of continuity of a function form one
+\cite[Chapter~VIII, \S7 and Chapter~IX, \S3]{Hausdorff1914}.
+
+\v{C}ech proved the category theorem in 1937 for the spaces that are $G_\delta$ sets in a compact Hausdorff space \cite{Cech1937}. They include the completely metrizable
+spaces and the locally compact Hausdorff spaces of Theorem~\ref{thm:baire-locally-compact} \cite[Section~3.9]{Engelking1989}. The words meagre set and Baire space are those of
+Bourbaki, who defined Baire spaces in 1948 by the conclusion of the theorem \cite{Bourbaki1948}, \cite[notes to Section~3.9]{Engelking1989}. A product of two Baire spaces need not be a Baire space;
+the first example was given by Oxtoby in 1961, with the continuum hypothesis as an assumption \cite{Oxtoby1961}, \cite[Exercise~3.9.J]{Engelking1989}.
+
+The text follows Kechris's book on descriptive set theory \cite[Sections~3 and~8]{Kechris1995}.
 
 % formalisation-note
 

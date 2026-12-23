@@ -33,8 +33,9 @@ $\mathbf{B}'\in\binom{\mathbf{C}}{\mathbf{B}}$ on which $c$ is constant, in
 the sense that $c$ is constant on $\binom{\mathbf{B}'}{\mathbf{A}}$.
 \end{definition}
 
-\begin{theorem}[Kechris--Pestov--Todorcevic \cite{KPT2005}]\label{thm:kpt}
+\begin{theorem}[Kechris--Pestov--Todorcevic correspondence]\label{thm:kpt}
 \uses{def:fraisse, def:ramsey, def:ea}
+\origin{\cite{KPT2005}}
 Let $\mathcal{K}$ be a Fraïssé order class with Fraïssé limit $\mathbf{F}$.
 Then $\mathrm{Aut}(\mathbf{F})$ is extremely amenable if and only if
 $\mathcal{K}$ has the Ramsey property.
@@ -57,13 +58,35 @@ $\mathrm{Aut}(\mathbb{Q},<)$.
 
 \begin{remark}\label{rem:kpt-general}
 \uses{thm:kpt}
+\source{\cite{NguyenVanThe2014}; \cite{KPT2005}}
 More generally, for any Fraïssé structure $\mathbf{F}$, the group
 $\mathrm{Aut}(\mathbf{F})$ is extremely amenable if and only if the class of
 finite substructures of $\mathbf{F}$ has the Ramsey property and consists of
-rigid structures; see \cite{NguyenVanThe2014}. Since every closed subgroup of
+rigid structures. Since every closed subgroup of
 $S_\infty$ is the automorphism group of a Fraïssé structure, this
 characterises the extremely amenable closed subgroups of $S_\infty$.
-Kechris, Pestov and Todorcevic also developed a method for computing universal
-minimal flows from order expansions with the Ramsey property and the ordering
-property \cite{KPT2005}; see Section~\ref{sec:kpt-umf}.
+Universal minimal flows can also be computed, from order expansions with the Ramsey property and the
+ordering property; see Section~\ref{sec:kpt-umf}.
 \end{remark}
+
+\history
+
+The theorem on limits of classes of finite structures is due to Fra\"iss\'e, in a paper of 1954 that extends
+to relations properties of linear orders \cite{Fraisse1954}. Ramsey's theorem for finite sets is of 1930 \cite{Ramsey1930}.
+The search for classes of finite structures that satisfy a similar theorem began around 1970, with the
+theorem of Graham and Rothschild on parameter sets \cite{GrahamRothschild1971} and that of Graham, Leeb and
+Rothschild on vector spaces over a finite field \cite{GrahamLeebRothschild1972}. Ne\v{s}et\v{r}il and
+R\"odl proved the Ramsey property for finite ordered graphs, and for those without
+complete subgraphs of a given size \cite{NesetrilRodl1977,NesetrilRodl1983}; Abramson and
+Harrington found the result for ordered graphs and hypergraphs independently \cite{AbramsonHarrington1978}.
+
+The two theories met topological dynamics in Pestov's paper of 1998, where Ramsey's theorem gives the extreme
+amenability of $\mathrm{Aut}(\mathbb{Q},<)$ \cite{Pestov1998}, and in the work of Glasner and Weiss on $S_\infty$
+\cite{GlasnerWeiss2002}. Kechris, Pestov and Todorcevic explained both by the general correspondence of
+Theorem~\ref{thm:kpt}, published in 2005 \cite[Theorem~4.8]{KPT2005}. They also state it for groups: the
+extremely amenable closed subgroups of $S_\infty$ are the automorphism groups of the limits of Fra\"iss\'e
+order classes with the Ramsey property \cite[Theorem~4.7]{KPT2005}.
+
+The form with rigid structures in Remark~\ref{rem:kpt-general} is taken from a survey of Nguyen Van Th\'e,
+who attributes it to the same paper \cite[Theorem~3]{NguyenVanThe2014}. The survey lists the classes
+to which the correspondence had been applied by then.

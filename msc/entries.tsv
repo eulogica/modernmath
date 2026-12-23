@@ -66,6 +66,10 @@ stem	primary	secondary	note
 03-mathematical-logic/59-presburger-arithmetic	03F30	03C10 20M14	
 03-mathematical-logic/61-heyting-algebras	03G25	06D20 06D22	
 03-mathematical-logic/60-hyperreal-numbers	03H05	26E35 12J15	
+05-combinatorics/01-koenig-infinity-lemma	05C63	05C15 03E05 06A07	rays in infinite, locally finite graphs (05C63); colourings of countable graphs (05C15); trees of finite sequences (03E05); the version for ordered sets (06A07)
+05-combinatorics/02-hindman-theorem	05D10	11B75 54D80 22A15	finite sums of integers (11B75); proof by idempotent ultrafilters (54D80, 22A15)
+05-combinatorics/03-hales-jewett-theorem	05D10	11B25 91A46	van der Waerden's theorem on arithmetic progressions (11B25); noughts and crosses in many dimensions (91A46)
+05-combinatorics/04-hall-marriage-theorem	05D15	05C70 05C15 05C63	matchings in bipartite graphs (05C70); the De Bruijn-Erdős theorem on colourings of infinite graphs (05C15, 05C63)
 06-order/01-partially-ordered-groups	06F15	20F60	
 06-order/02-bi-orderable-groups	06F15	20F60	
 06-order/03-archimedean-groups	06F15	06F20	Hölder: Archimedean groups are abelian
@@ -158,6 +162,7 @@ stem	primary	secondary	note
 22-topological-groups/24-ranks-moore-groups	22D25	22D10 46L05 46L35	
 22-topological-groups/25-groups-of-units	22A05	16W80 54H13	
 22-topological-groups/26-properly-discontinuous-actions	22F05	22E40 54H15 57S30	
+22-topological-groups/27-ultrafilter-semigroups	22A15	54D80 05D10	idempotents in compact right topological semigroups; the ultrafilters on a semigroup (54D80), used for Hindman's theorem (05D10)
 30-complex-variable/01-riemann-surfaces	30F20	03E15 32Q99	conformal equivalence under Borel reducibility, as Hjorth and Kechris
 37-dynamical-systems/01-measure-preserving-classification	37A35	37A20 03E15	conjugacy and orbit equivalence under Borel reducibility
 37-dynamical-systems/02-flows	37B05	54H15	
@@ -189,6 +194,10 @@ stem	primary	secondary	note
 37-dynamical-systems/30-periodic-points	37C25	37B02	
 46-functional-analysis/01-hahn-banach	46A22	46B10 46A20	
 46-functional-analysis/02-baire-principles	46A30	46A08	uniform boundedness under barrelled spaces
+46-functional-analysis/79-locally-convex-spaces	46A03	46A04	
+46-functional-analysis/80-bounded-sets	46A17	46A03 46A50	von Neumann bounded sets, the bornology of a topological vector space
+46-functional-analysis/81-dual-pairs	46A20	46A22 46A55	
+46-functional-analysis/82-barrelled-spaces	46A08	46A32	Montel spaces have no class of their own
 46-functional-analysis/03-extreme-points	46A55	46B20	the Krein–Milman theorem, not the Krein–Milman property (46B22)
 46-functional-analysis/68-choquet-theory	46A55	52A07	
 46-functional-analysis/69-boundary-measures	46A55	28A12 28C15 03E35	
@@ -274,10 +283,12 @@ stem	primary	secondary	note
 54-general-topology/08-topological-spaces	54A05		open and closed sets, neighbourhoods, interior, closure, frontier and dense sets
 54-general-topology/09-filter-convergence	54A20		limits and cluster points of filters, maps, sequences and nets
 54-general-topology/10-comparison-of-topologies	54A10		finer and coarser topologies, generated topologies, the lattice of topologies, discrete and indiscrete spaces
+54-general-topology/68-derived-sets	54A05	54D10 54D30	derived sets, discrete subsets and codiscrete sets (54A05); T1 spaces (54D10) and compact sets (54D30)
 54-general-topology/12-subspaces	54B05		subspaces, embeddings and locally closed sets
 54-general-topology/13-products-and-sums	54B10		product and sum topologies, their open sets, closures and maps
 54-general-topology/14-quotient-spaces	54B15		quotient spaces, quotient maps and open quotient maps
 54-general-topology/28-gluing	54B17	54B15 54C10	gluing along open sets and coherent topologies (54B17); the glued space as a quotient (54B15); properties of maps local on the target (54C10)
+54-general-topology/63-vietoris-topology	54B20	54E35 54D30 54D05	the Vietoris topology on spaces of compact sets (54B20); its relation to the Hausdorff distance (54E35); compactness (54D30) and connectedness (54D05)
 54-general-topology/11-continuous-maps	54C05	54A10	continuity, relative continuity and pasting (54C05); induced, coinduced, initial and final topologies (54A10)
 54-general-topology/15-open-closed-maps	54C10	54C05	open and closed maps, open and closed embeddings (54C10); homeomorphisms (54C05)
 54-general-topology/25-strict-maps	54C10	54B15	strict maps (54C10); the quotient by the fibres of a map (54B15)
@@ -313,10 +324,33 @@ stem	primary	secondary	note
 54-general-topology/47-locally-connected-spaces	54D05	54B10 54B15	locally connected spaces (54D05); their products and sums (54B10) and quotients (54B15)
 54-general-topology/48-path-connected-spaces	54D05	54B10 54D55	path-connected and locally path-connected spaces (54D05); their products and sums (54B10); delta-generated spaces are sequential (54D55)
 54-general-topology/49-locally-constant-maps	54D05	54C05 54D30	locally constant maps on connected and totally disconnected spaces (54D05); locally constant maps as continuous maps (54C05); compact spaces and their finite discrete quotients (54D30)
+54-general-topology/50-metric-spaces	54E35	54E15 54D65 54D20	pseudometrics, metrics and their topologies (54E35); the uniformity of a pseudometric (54E15); separable metric spaces (54D65); paracompactness of metric spaces (54D20)
+54-general-topology/51-bounded-sets-proper-spaces	54E45	54E35 54D30	proper metric spaces, whose closed bounded sets are compact (54E45); bounded sets and diameters (54E35); extreme values of continuous functions on compact sets (54D30)
+54-general-topology/52-complete-metric-spaces	54E50	54E35	complete metric spaces (54E50); Cauchy sequences (54E35)
+54-general-topology/53-compact-metric-spaces	54E45	54E35 54E50 54D30	totally bounded and compact sets in metric spaces (54E45)
+54-general-topology/54-lipschitz-maps	54E40	54C20 26A16 51F30	Lipschitz and bi-Lipschitz maps between metric spaces (54E40); extension of Lipschitz functions (54C20)
+54-general-topology/55-isometries	54E40	54C25 51K05	isometries, dilations and similarities (54E40); isometric embeddings into spaces of bounded functions (54C25); congruent families of points (51K05)
+54-general-topology/56-contracting-maps	54H25	47H10 54E40 54E50	Banach's fixed-point theorem for contractions of complete metric spaces
+54-general-topology/57-ultrametric-spaces	54E35	54F45 26E30	ultrametrics and their balls (54E35); zero-dimensionality (54F45)
+54-general-topology/58-metric-completion	54E50	54E35 54C20	completions of metric spaces (54E50); extension of uniformly continuous maps from dense subsets (54C20)
+54-general-topology/59-thickenings	54E35	54E45	open and closed thickenings of sets in metric spaces (54E35), and of compact sets (54E45)
+54-general-topology/60-covering-numbers	54E35	54E45 41A46	covering and packing numbers of sets in metric spaces (54E35); total boundedness (54E45); epsilon-entropy (41A46)
+54-general-topology/61-holder-maps	54E40	54E35 26A16	Hölder maps between metric spaces (54E40); powers of metrics (54E35)
+54-general-topology/62-hausdorff-distance	54E35	54B20 54E50 54E45	the Hausdorff distance of sets in metric spaces (54E35); spaces of closed and of compact sets (54B20), their completeness (54E50) and compactness (54E45)
+54-general-topology/64-gluing-metric-spaces	54E35	54B17	gluings, sums and direct limits of metric spaces (54E35); adjunction spaces and similar constructions (54B17)
+54-general-topology/65-gromov-hausdorff	54E35	53C23 51F30 54E45 54E50	the Gromov--Hausdorff distance and the space of compact metric spaces (54E35, 53C23); completeness (54E50) and precompactness (54E45)
+54-general-topology/66-metrizable-spaces	54E35	54E15 54D30 54D70	metrizable and pseudometrizable spaces and Urysohn's metrisation theorem (54E35); metrisation of uniformities (54E15); compact metrizable spaces (54D30); second countable spaces (54D70)
+54-general-topology/70-uniform-spaces	54E15	54A05 54B10 54D10	uniform spaces, their entourages and topologies (54E15); initial uniformities and products (54B10); separation in uniform spaces (54D10)
+54-general-topology/71-complete-uniform-spaces	54E15	54E50 54D30	Cauchy filters, complete and totally bounded uniform spaces (54E15); compact sets (54D30)
+54-general-topology/72-uniform-completion	54E15	54D35 54C20	Hausdorff completions of uniform spaces (54E15, 54D35); extension of uniformly continuous maps (54C20)
+54-general-topology/73-compact-uniform-spaces	54E15	54D30 54D15 54C05	uniformities of compact spaces and the Heine--Cantor theorem (54E15, 54D30); uniformisable spaces are the completely regular ones (54D15)
+54-general-topology/74-non-archimedean-uniformities	54E15	54F45 54E35	uniformities with a base of equivalence relations (54E15); zero-dimensional spaces (54F45); ultrametrics (54E35)
 54-general-topology/01-baire-category	54E52	54H05 03E15	G-delta, nowhere dense, meagre and comeagre sets; Baire spaces
 54-general-topology/02-sequence-spaces	54E35	03E15 54C15 54B10	the metric of first differences on products of discrete spaces, retractions onto closed sets and countable products of metric spaces (54E35); trees, as in descriptive set theory (03E15)
 54-general-topology/03-polish-spaces	54E50	54E52 03E15	
+54-general-topology/67-completely-metrizable-spaces	54E50	54E35 54E52	completely metrizable spaces, their open and G-delta subspaces (54E50); the irrational numbers (54E52)
 54-general-topology/04-compact-metrizable-classification	54E45	03E15 54F15	homeomorphism of compact metrizable spaces under Borel reducibility
+54-general-topology/69-cantor-bendixson	54G12	54H05 03E15	scattered spaces (54G12); Cantor--Bendixson derivatives, rank and perfect kernel (54H05, 03E15)
 54-general-topology/05-perfect-sets	54H05	03E15 54E50	perfect sets, the Cantor-Bendixson theorem and Cantor sets, as in descriptive set theory; schemes in complete metric spaces (54E50)
 54-general-topology/06-automatic-continuity	54H11	22A05 54E52	
 54-general-topology/07-operator-image-topology	54H05	57N20 46A04 47A05 47B10	absolute Borel classes of operator images and their universality (54H05); Z-sets, strong universality and absorbing spaces (57N20); operator images of Fréchet spaces (46A04, 47A05); nuclear operators (47B10)

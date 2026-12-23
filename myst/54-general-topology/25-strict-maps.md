@@ -7,15 +7,11 @@ bijection is a homeomorphism. Continuous open maps, continuous closed maps, quot
 embeddings are strict; quotient maps are the surjective strict maps, and embeddings the
 injective ones ({prf:ref}`prop-strict-surjective-injective`). For homomorphisms of
 topological groups, strict maps are the strict morphisms of
-{prf:ref}`prop-strict-morphisms`, the setting in which Bourbaki uses the word
-(Chapter III, §2, no. 8, Definition 1 of {cite}`Bourbaki1989`).
+{prf:ref}`prop-strict-morphisms`.
 
 For a map $f\colon X\to Y$, the relation $f(x)=f(x')$ on $X$ is written $E(f)$, as in
 [](#sec-quotient-spaces), and $\bar f\colon X/E(f)\to f(X)$ is the bijection that
 sends the class of $x$ to $f(x)$.
-
-The statements are formalised in Mathlib, in the file
-`Topology/Maps/Strict/Basic.lean`, by Ziyan Wei and Anatole Dedecker.
 
 :::{prf:definition} Strict map
 :label: def-strict-map
@@ -39,8 +35,6 @@ continuous map. The following are equivalent:
 - (e) $f(F)$ is closed in the subspace $f(X)$ for every closed set $F\subseteq X$ with
    $f^{-1}(f(F))=F$.
 
-The equivalence of (b), (d) and (e) is
-Chapter I, §3, no. 5, Proposition 8 of {cite}`Bourbaki1989`.
 :::
 
 :::{prf:proof}
@@ -141,3 +135,28 @@ bijective. If it were strict, it would be a homeomorphism, and the image $B$ of 
 $[0,\frac12)$ of $[0,1)$ would be open. But
 $\pi^{-1}(B)=\bigcup_{n\in\mathbb{Z}}[n,n+\frac12)$ is not open in $\mathbb{R}$.
 :::
+
+% history
+
+Whether a continuous map determines the topology of its image was first settled for special
+maps. In 1927 Alexandroff answered the question for the closed ones: such a map identifies its
+image with the space of its fibres {cite:p}`Alexandroff1927`. In 1932 Baer and Levi showed that
+this holds for a map onto a space exactly when the topology of the image is the finest one for
+which the map is continuous {cite:p}`BaerLevi1932`. For topological groups, van Dantzig asserted
+in 1932 that every continuous homomorphism arises from a quotient {cite:p}`VanDantzig1932`;
+Freudenthal pointed out in 1936 that this fails in general, and proved it for open homomorphisms
+of separable groups {cite:p}`Freudenthal1936`.
+
+The criterion of {prf:ref}`thm-strict-map-criteria` by open and by closed sets is a proposition
+of Bourbaki (Chapter I, §3, no. 5, Proposition 8 of {cite}`Bourbaki1989`), who decomposes every
+continuous map into a surjection onto a quotient space, a bijection, and the inclusion of a
+subspace. Bourbaki gives no name to the maps whose bijection is a homeomorphism, but calls the
+continuous homomorphisms of topological groups with this property strict morphisms (Chapter III,
+§2, no. 8, Definition 1 of {cite}`Bourbaki1989`). The use of the word for maps between arbitrary
+topological spaces, which the text adopts, is that of Mathlib, as is the division of the results
+into {prf:ref}`prop-strict-map-examples` to {prf:ref}`prop-strict-map-composition`.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the file
+`Topology/Maps/Strict/Basic.lean`, by Ziyan Wei and Anatole Dedecker.

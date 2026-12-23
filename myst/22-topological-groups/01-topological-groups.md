@@ -49,11 +49,9 @@ A topology on a group $G$ is a *group topology* if the map
 $G\times G\to G$, $(x,y)\mapsto xy^{-1}$, is continuous, or equivalently if
 the multiplication $(x,y)\mapsto xy$ and the inversion $x\mapsto x^{-1}$ are
 continuous for the product topology on $G\times G$. A *topological
-group* is a group with a group topology
-(Definition 2.1.1 and Remark 2.1.2 of {cite}`AussenhoferDikranjanGiordanoBruno2022`; Chapter III, §1, no. 1, Definition 1 of {cite}`Bourbaki1989`). A
+group* is a group with a group topology. A
 *topological isomorphism* of topological groups is a group isomorphism
-that is also a homeomorphism
-(Definition 2.1.19 of {cite}`AussenhoferDikranjanGiordanoBruno2022`; Chapter III, §1, no. 3 of {cite}`Bourbaki1989`). We write $e_G$, or $e$, for
+that is also a homeomorphism. We write $e_G$, or $e$, for
 the identity of $G$ and $\mathcal{V}(e_G)$ for the filter of its
 neighbourhoods. For the Polish groups, the topological groups whose topology
 is Polish, see also {prf:ref}`def-polish-group`.
@@ -67,12 +65,11 @@ topologies. The additive groups $\mathbb{R}^n$ with the Euclidean topology,
 the groups $\mathrm{GL}_n(\mathbb{R})$ and $\mathrm{GL}_n(\mathbb{C})$ with the
 topologies induced by $\mathbb{R}^{n^2}$ and $\mathbb{C}^{n^2}$, and the
 circle group $\mathbb{S}=\{z\in\mathbb{C}:|z|=1\}$, a closed subgroup of the
-multiplicative group $\mathbb{C}\setminus\{0\}$, are topological groups
-(Examples 2.1.3, 2.1.4 and 3.1.5 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+multiplicative group $\mathbb{C}\setminus\{0\}$, are topological groups.
 For the general and special linear groups over a commutative topological ring,
 see [](#sec-groups-of-units).
 If $G$ is a topological group, its topology is a group topology on the
-opposite group of $G$ (Chapter III, §1, no. 1, Example 3 of {cite}`Bourbaki1989`).
+opposite group of $G$.
 :::
 
 :::{prf:proposition}
@@ -82,22 +79,18 @@ Let $G$ be a topological group and $a\in G$. The left translation
 $x\mapsto ax$, the right translation $x\mapsto xa$, the inner automorphism
 $x\mapsto axa^{-1}$ and the inversion $x\mapsto x^{-1}$ are homeomorphisms of
 $G$, and the neighbourhoods of $a$ are the sets $aV$, and also the sets $Va$,
-for $V\in\mathcal{V}(e_G)$
-(Lemmas 2.1.6 and 2.1.9 of {cite}`AussenhoferDikranjanGiordanoBruno2022`; Chapter III, §1, nos. 1 and 2 of {cite}`Bourbaki1989`). If $A\subseteq G$ is
-open and $B\subseteq G$ is arbitrary, then $AB$ and $BA$ are open
-(Chapter III, §1, no. 1 of {cite}`Bourbaki1989`). In particular $G$ is
+for $V\in\mathcal{V}(e_G)$. If $A\subseteq G$ is
+open and $B\subseteq G$ is arbitrary, then $AB$ and $BA$ are open. In particular $G$ is
 homogeneous as a topological space, and $G$ is discrete if and only if
-$\{e_G\}$ is open (Section 2.1.1 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+$\{e_G\}$ is open.
 :::
 
 :::{prf:proof}
 The left translation by $a$ is continuous by the continuity of the
 multiplication, and its inverse is the left translation by $a^{-1}$; the same
 holds for right translations, and $x\mapsto axa^{-1}$ is the composite of a
-left and a right translation
-(Lemma 2.1.6 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). The set $AB$ is
-the union of the open sets $Ab$, $b\in B$
-(Chapter III, §1, no. 1 of {cite}`Bourbaki1989`).
+left and a right translation. The set $AB$ is
+the union of the open sets $Ab$, $b\in B$.
 :::
 
 :::{prf:theorem} Neighbourhoods of the identity
@@ -114,13 +107,11 @@ $\mathcal{V}$ of neighbourhoods of $e_G$ satisfies:
 Conversely, if $\mathcal{V}$ is a filter on $G$ satisfying (i)–(iii), there is a
 unique group topology on $G$ for which $\mathcal{V}$ is the filter of
 neighbourhoods of $e_G$; the neighbourhoods of $a\in G$ are then the sets $aU$,
-$U\in\mathcal{V}$
-(Theorem 2.1.10 of {cite}`AussenhoferDikranjanGiordanoBruno2022`; Chapter III, §1, no. 2, Proposition 1 of {cite}`Bourbaki1989`). A filter base
+$U\in\mathcal{V}$. A filter base
 satisfying (i)–(iii) generates such a filter, and the symmetric
-neighbourhoods $U=U^{-1}$ of $e_G$ form a basis of $\mathcal{V}$
-(Definition 2.1.11 and Remark 2.1.14 of {cite}`AussenhoferDikranjanGiordanoBruno2022`; Chapter III, §1, no. 2 of {cite}`Bourbaki1989`). Condition (iii) holds
+neighbourhoods $U=U^{-1}$ of $e_G$ form a basis of $\mathcal{V}$. Condition (iii) holds
 automatically when $G$ is abelian, but it does not follow from (i) and (ii)
-in general (Chapter III, §1, no. 2, Remark of {cite}`Bourbaki1989`).
+in general.
 :::
 
 :::{prf:proof}
@@ -131,8 +122,7 @@ $V\in\mathcal{V}$; condition (i) shows that the neighbourhood filter of $g$ in
 this topology is $g\mathcal{V}$, and, given $U\in\mathcal{V}$, condition (iii)
 gives $W$ with $Wy^{-1}\subseteq y^{-1}U$ and then (i) and (ii) give $V$ with
 $VV^{-1}\subseteq W$, so that $(xV)(yV)^{-1}\subseteq xy^{-1}U$, which is the
-continuity of $(x,y)\mapsto xy^{-1}$ at $(x,y)$
-(Theorem 2.1.10 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+continuity of $(x,y)\mapsto xy^{-1}$ at $(x,y)$.
 :::
 
 :::{prf:example} Linear topologies
@@ -141,20 +131,17 @@ continuity of $(x,y)\mapsto xy^{-1}$ at $(x,y)$
 Let $\mathcal{B}$ be a filter base on a group $G$ consisting of normal
 subgroups. Then $\mathcal{B}$ is a basis of neighbourhoods of $e_G$ for a group
 topology, in which the cosets $gN$, $N\in\mathcal{B}$, form a basis of
-neighbourhoods of $g$; such topologies are called *linear*
-(Section 2.2.1 of {cite}`AussenhoferDikranjanGiordanoBruno2022`), and the
+neighbourhoods of $g$; such topologies are called *linear*, and the
 topology is Hausdorff if and only if the subgroups in $\mathcal{B}$ have trivial
-intersection (Chapter III, §1, no. 2, Example of {cite}`Bourbaki1989`). Taking for
+intersection. Taking for
 $\mathcal{B}$ the normal subgroups of finite index gives the *profinite
 topology* of $G$, and, for a prime $p$, taking the subgroups generated by
-$\{g^{p^n}:g\in G\}$, $n\in\mathbb{N}$, gives the *$p$-adic topology*
-(Example 2.2.1 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). Every
+$\{g^{p^n}:g\in G\}$, $n\in\mathbb{N}$, gives the *$p$-adic topology*. Every
 homomorphism between groups carrying their profinite (or their $p$-adic)
-topologies is continuous
-(Lemma 2.2.4 of {cite}`AussenhoferDikranjanGiordanoBruno2022`). On the group
+topologies is continuous. On the group
 $\mathbb{J}_p$ of $p$-adic integers the subgroups $p^n\mathbb{J}_p$ form a basis
 of neighbourhoods of $0$ for its compact topology, which is its $p$-adic
-topology (Examples 2.1.5 and 2.2.2 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+topology.
 :::
 
 :::{prf:proposition}
@@ -164,8 +151,7 @@ Let $f\colon G\to H$ be a homomorphism of topological groups. Then $f$ is
 continuous if and only if it is continuous at $e_G$, if and only if for every
 $U\in\mathcal{V}(e_H)$ there is $V\in\mathcal{V}(e_G)$ with $f(V)\subseteq U$;
 and $f$ is open if and only if $f(U)$ is a neighbourhood of $e_H$ for every
-$U\in\mathcal{V}(e_G)$
-(Lemma 2.1.20 of {cite}`AussenhoferDikranjanGiordanoBruno2022`; Chapter III, §2, no. 8, Proposition 23 of {cite}`Bourbaki1989`).
+$U\in\mathcal{V}(e_G)$.
 :::
 
 :::{prf:remark}
@@ -175,8 +161,7 @@ The supremum of a family of group topologies on a group $G$, taken in the
 lattice of all topologies on $G$, is again a group topology, so the group
 topologies on $G$ form a complete lattice; their infimum, however, is in
 general not the intersection of the topologies, which need not be a group
-topology (Section 2.1.3, Remark 2.1.22 and
-Proposition 2.1.23 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+topology.
 :::
 
 :::{prf:proposition} Final group topology
@@ -188,9 +173,8 @@ the *final group topology* of $f$. It is the supremum, in the lattice of
 all topologies on $G$, of the group topologies for which $f$ is continuous, and
 a group topology $\sigma$ on $G$ makes $f$ continuous if and only if $\sigma$
 is coarser than the final group topology of $f$. When $X$ is a topological
-group and $f$ is a homomorphism, the final group topology of $f$ is what
-Außenhofer, Dikranjan and Giordano Bruno call the final topology of the family
-$\{f\}$ (Definition 3.3.9 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
+group and $f$ is a homomorphism, the final group topology of $f$ is also called the final topology of the family
+$\{f\}$.
 :::
 
 :::{prf:proof}
@@ -205,6 +189,42 @@ largest element of $S$. If a group topology $\sigma$ is coarser than $\tau$,
 every $\sigma$-open set is $\tau$-open, so $f$ is continuous for $\sigma$; the
 converse holds because $\tau$ is an upper bound of $S$.
 :::
+
+% history
+
+The continuous groups of transformations that Lie studied in the second half of the nineteenth
+century were topological groups before there was a general notion (Chapter III, Historical Note
+of {cite}`Bourbaki1989`). Schreier gave one in 1925, in order to study continuous groups without
+assuming that they are differentiable {cite:p}`Schreier1925`: Schreier's groups are spaces with
+a notion of limit, given by axioms, for which the product and the inverse are continuous. Two
+years later Leja defined topological groups by neighbourhoods, for topological spaces in the
+sense of Hausdorff {cite:p}`Leja1927`. Van Dantzig treated topological groups with a countable
+base, and with them topological rings and fields, in a series of papers on topological algebra
+that began in 1932 {cite:p}`VanDantzig1932`. Pontrjagin wrote a book on topological groups in
+1939 {cite:p}`Pontrjagin1939`. In the following year Weil gave an account that assumes no axiom
+of countability and uses filters in place of sequences {cite:p}`Weil1940`.
+
+Arhangel'skii and Tkachenko credit the axioms for the topology of a group, as in
+{prf:ref}`thm-identity-neighbourhoods`, to Weil's memoir of 1937 on uniform spaces
+{cite:p}`Weil1937`, in their historical comments (Section 1.10 of
+{cite}`ArhangelskiiTkachenko2008`). The linear topologies of {prf:ref}`ex-linear-topologies` are
+older. In 1928 Krull made the Galois group of an infinite algebraic extension a topological
+space, in which the subgroups that belong to the finite intermediate extensions, and their
+cosets, are the neighbourhoods {cite:p}`Krull1928`. Van Dantzig studied the topologies that
+decreasing sequences of normal subgroups define on countable groups {cite:p}`VanDantzig1936`.
+The topology of a free group given by its subgroups of finite index was introduced by M. Hall in
+1950 {cite:p}`HallM1950`.
+
+A finest group topology for which a given map is continuous
+({prf:ref}`prop-final-group-topology`) occurs in the theory of free topological groups, which
+Markov announced in 1941 {cite:p}`Markoff1941`: the topology of the free topological group on a
+completely regular space $X$ is the finest group topology that induces on $X$ its own topology
+(Corollary 7.1.8 of {cite}`ArhangelskiiTkachenko2008`).
+
+The text follows the book of Außenhofer, Dikranjan and Giordano Bruno
+{cite:p}`AussenhoferDikranjanGiordanoBruno2022` and Chapter III of Bourbaki
+{cite:p}`Bourbaki1989`. For families of homomorphisms the final group topology is the final
+topology of the former (Definition 3.3.9 of {cite}`AussenhoferDikranjanGiordanoBruno2022`).
 
 % formalisation-note
 

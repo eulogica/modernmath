@@ -1,0 +1,217 @@
+\section{Bounded sets and proper spaces}\label{sec:bounded-sets-proper-spaces}
+
+A set in a pseudometric space is bounded if the distances between its points are bounded (Definition~\ref{def:bounded-set}). Compact sets are bounded, but in general closed bounded sets are not
+compact. The spaces in which they are compact are the proper spaces (Definition~\ref{def:proper-metric-space}); among them are the spaces $\mathbb{R}^n$ (Theorem~\ref{thm:heine-borel}). In proper spaces
+bounded sequences have convergent subsequences (Proposition~\ref{prop:bounded-sequences}), and continuous functions with bounded sublevel sets attain their minimum
+(Proposition~\ref{prop:minimum-proper-space}).
+
+Boundedness and properness depend on the pseudometric, and not only on its topology (Example~\ref{ex:proper-spaces}). The notation for balls is that of Definition~\ref{def:metric-topology}, and closed
+subsets and finite products carry the pseudometrics of Propositions~\ref{prop:induced-pseudometric} and~\ref{prop:finite-product-metric}.
+
+\begin{definition}[Bounded set, diameter]\label{def:bounded-set}
+\uses{def:metric-space}
+\source{\cite[Section~4.1, p.~250]{Engelking1989}}
+Let $X$ be a pseudometric space. The \emph{diameter} of a nonempty set $A\subseteq X$ is
+\[
+\operatorname{diam}(A)=\sup\{d(x,y):x,y\in A\}\in[0,\infty],
+\]
+and $\operatorname{diam}(\emptyset)=0$. The set $A$ is \emph{bounded} if $\operatorname{diam}(A)<\infty$, that is, if there is $C\in\mathbb{R}$ with $d(x,y)\le C$ for all $x,y\in A$. A map from a set to $X$ is \emph{bounded} if its image is bounded.
+\end{definition}
+
+\begin{proposition}[Bounded sets]\label{prop:bounded-sets}
+\uses{def:bounded-set, def:metric-topology, def:interior-closure, def:compact-space, prop:finite-product-metric, prop:metric-convergence}
+\source{\cite[Section~4.1, p.~250]{Engelking1989}; \cite[no.~35]{Frechet1906}}
+Let $X$ be a pseudometric space, $A,B\subseteq X$ and $x\in X$.
+\begin{enumerate}
+\item If $A\subseteq B$, then $\operatorname{diam}(A)\le\operatorname{diam}(B)$. Moreover $\operatorname{diam}(\overline{A})=\operatorname{diam}(A)$, and
+$\operatorname{diam}(B[x,r])\le2r$ for $r\ge0$. If $a\in A$ and $b\in B$, then $\operatorname{diam}(A\cup B)\le\operatorname{diam}(A)+d(a,b)+\operatorname{diam}(B)$.
+\item The set $A$ is bounded if and only if $A\subseteq B[x,r]$ for some $r\in\mathbb{R}$, and if and only if $A\subseteq B(x,r)$ for some $r\in\mathbb{R}$.
+\item Subsets, closures and finite unions of bounded sets are bounded.
+\item Every compact subset of $X$ is bounded. The set of the terms of a convergent sequence is bounded.
+\item Let $(X_i)_{i\in I}$ be a finite nonempty family of pseudometric spaces, and let $A_i\subseteq X_i$ be nonempty for every $i\in I$. The set $\prod_{i\in I}A_i$ is bounded in $\prod_{i\in I}X_i$ if and only if every $A_i$ is bounded.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:metric-balls, prop:compact-sets, prop:metric-convergence}
+(1) The first claim is clear. Let $y,z\in\overline{A}$ and $\varepsilon>0$. There are $a,b\in A$ with $d(y,a)<\varepsilon$ and $d(z,b)<\varepsilon$ (Proposition~\ref{prop:metric-convergence}(2)), so
+$d(y,z)\le d(a,b)+2\varepsilon\le\operatorname{diam}(A)+2\varepsilon$. For $y,z\in B[x,r]$ we have $d(y,z)\le d(y,x)+d(x,z)\le2r$. For $y\in A$ and $z\in B$ we have $d(y,z)\le d(y,a)+d(a,b)+d(b,z)$, and this gives
+the last claim.
+
+(2) If $A$ is bounded and $a\in A$, then $A\subseteq B[x,r]$ for $r=d(x,a)+\operatorname{diam}(A)$, and $B[x,r]\subseteq B(x,r+1)$. If $A$ is contained in a ball with centre $x$, it is bounded by (1). For $A=\emptyset$ all
+conditions hold.
+
+(3) This follows from (1), and for unions from (2).
+
+(4) If $A$ is compact, it is covered by finitely many of the open sets $B(x,n)$ with $n\in\mathbb{N}$ (Proposition~\ref{prop:metric-balls}(4)), so it is contained in one of them. The terms of a convergent sequence and its
+limit form a compact set (Proposition~\ref{prop:compact-sets}(7)).
+
+(5) By Definition~\ref{def:bounded-set} and the formula for the pseudometric of the product, $\operatorname{diam}(\prod_{i\in I}A_i)=\max_{i\in I}\operatorname{diam}(A_i)$.
+\end{proof}
+
+\begin{theorem}[Extreme values]\label{thm:extreme-values}
+\uses{def:compact-space, def:relative-continuity}
+\source{\cite[Corollary~3.2.9]{Engelking1989}}
+Let $X$ be a topological space, $K\subseteq X$ a nonempty compact set and $f\colon X\to\mathbb{R}$ a function that is continuous on $K$. Then there are $x,y\in K$ with $f(x)\le f(z)\le f(y)$ for all $z\in K$.
+\end{theorem}
+
+\begin{proof}
+\uses{prop:compact-sets}
+The set $f(K)$ is compact (Proposition~\ref{prop:compact-sets}(3)). Suppose that it has no least element. Then the open sets $(t,\infty)$ with $t\in f(K)$ cover it, and so do finitely many of them. The least of these finitely
+many numbers $t$ lies in $f(K)$ and in none of the sets, a contradiction. So there is $x\in K$ such that $f(x)$ is the least element of $f(K)$. The existence of $y$ follows from this for $-f$.
+\end{proof}
+
+\begin{proposition}[Distance to a compact set]\label{prop:distance-to-compact}
+\uses{def:distance-to-set, def:compact-space, def:metric-topology}
+\source{\cite[Corollary~4.1.14]{Engelking1989}}
+Let $X$ be a pseudometric space and $K\subseteq X$ a compact set.
+\begin{enumerate}
+\item If $K$ is not empty, then for every $x\in X$ there is $a\in K$ with $d(x,a)=d(x,K)$.
+\item If $U\subseteq X$ is open and $K\subseteq U$, there is $r>0$ such that $B(a,r)\subseteq U$ for every $a\in K$.
+\item If $F\subseteq X$ is closed and disjoint from $K$, there is $r>0$ such that $d(a,b)\ge r$ for all $a\in K$ and $b\in F$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:extreme-values, prop:distance-function, prop:distance-to-set}
+(1) Apply Theorem~\ref{thm:extreme-values} to the function $a\mapsto d(x,a)$, which is continuous (Proposition~\ref{prop:distance-function}).
+
+(2) If $K=\emptyset$ or $U=X$, take $r=1$. Otherwise the continuous function $a\mapsto d(a,X\setminus U)$ is positive on $K$, because $X\setminus U$ is closed (Proposition~\ref{prop:distance-to-set}). By
+Theorem~\ref{thm:extreme-values} it has a least value $r>0$ on $K$, and $B(a,r)\cap(X\setminus U)=\emptyset$ for every $a\in K$ (Proposition~\ref{prop:distance-to-set}(3)).
+
+(3) This is (2) for $U=X\setminus F$.
+\end{proof}
+
+\begin{definition}[Proper pseudometric space]\label{def:proper-metric-space}
+\uses{def:metric-topology, def:compact-space}
+\source{\cite[Chapter~I.1, Definitions~1.1]{BridsonHaefliger1999}}
+A pseudometric space $X$ is \emph{proper} if the closed ball $B[x,r]$ is compact for every $x\in X$ and every $r\in\mathbb{R}$.
+\end{definition}
+
+\begin{theorem}[Closed bounded sets in proper spaces]\label{thm:heine-borel}
+\uses{def:proper-metric-space, def:bounded-set, def:interior-closure, def:compact-space}
+\source{\cite[Theorem~3.2.8]{Engelking1989}}
+\begin{enumerate}
+\item A pseudometric space $X$ is proper if and only if every closed bounded subset of $X$ is compact, and if and only if every bounded subset of $X$ has compact closure.
+\item A subset of a proper metric space is compact if and only if it is closed and bounded.
+\item For every $n\ge1$ the space $\mathbb{R}^n$ with the Euclidean metric is proper, and so is $\mathbb{R}^n$ with the metric $\max_i|x_i-y_i|$. So a subset of $\mathbb{R}^n$ is compact if and only if it is closed and bounded.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{prop:metric-balls, prop:bounded-sets, prop:compact-sets, thm:compact-sets-hausdorff, thm:metric-perfectly-normal, prop:finite-product-metric, thm:tychonoff}
+(1) If $X$ is proper and $A\subseteq X$ is bounded, then $\overline{A}$ is contained in a closed ball (Proposition~\ref{prop:bounded-sets}). So it is a closed subset of a compact set, and it is compact
+(Proposition~\ref{prop:compact-sets}(2)). In particular $A$ is compact if it is closed. Closed balls are closed and bounded (Propositions~\ref{prop:metric-balls}(3) and~\ref{prop:bounded-sets}(1)), so both conditions imply that $X$ is
+proper.
+
+(2) Metric spaces are Hausdorff spaces (Theorem~\ref{thm:metric-perfectly-normal}), so their compact subsets are closed (Theorem~\ref{thm:compact-sets-hausdorff}(2)), and they are bounded by
+Proposition~\ref{prop:bounded-sets}(4). The converse is (1).
+
+(3) Let $a\le b$ be real numbers. We show that $[a,b]$ is compact. Let $(U_i)_{i\in I}$ be an open cover of $[a,b]$, let $S$ be the set of all $t\in[a,b]$ such that $[a,t]$ is covered by finitely many of the sets $U_i$, and let
+$s=\sup S$. There are $i\in I$ and $\varepsilon>0$ with $(s-\varepsilon,s+\varepsilon)\subseteq U_i$, and there is $t\in S$ with $t>s-\varepsilon$. If $t'\in[a,b]$ and $t'<s+\varepsilon$, then $[a,t']\subseteq[a,t]\cup U_i$, so $t'\in S$.
+Hence $s\in S$ and $s=b$, and $[a,b]$ is covered by finitely many sets $U_i$.
+
+The closed balls of radius $r\ge0$ for the metric $\max_i|x_i-y_i|$ are the products of $n$ intervals $[x_i-r,x_i+r]$ (Proposition~\ref{prop:finite-product-metric}), and they are compact by Theorem~\ref{thm:tychonoff}. The
+Euclidean metric has the same topology, and its closed ball with centre $x$ and radius $r$ is a closed subset of the ball for the other metric. So it is compact. A subset of $\mathbb{R}^n$ is bounded for one metric if and only if it
+is bounded for the other, and the last claim is (2).
+\end{proof}
+
+\begin{proposition}[Proper spaces]\label{prop:proper-metric-spaces}
+\uses{def:proper-metric-space, def:proper-map, def:locally-compact-space, def:sigma-compact, def:countability-axioms, prop:finite-product-metric, prop:induced-pseudometric, def:compact-space, def:subspace}
+\source{\cite[Chapter~I.3, Remark~3.9]{BridsonHaefliger1999};
+  \cite[Remark~2.A.8(6)]{CornulierHarpe2016}}
+Let $X$ be a pseudometric space.
+\begin{enumerate}
+\item If $X$ is nonempty, the following are equivalent: $X$ is proper; there are $x\in X$ and a sequence $(r_n)$ of real numbers with $r_n\to\infty$ such that $B[x,r_n]$ is compact for every $n$; there is $x\in X$ such that the map $X\to\mathbb{R}$, $y\mapsto d(x,y)$, is
+proper. If they hold, this map is proper for every $x\in X$.
+\item If $X$ is a compact space, it is proper.
+\item If $X$ is proper, it is locally compact, $\sigma$-compact and second countable.
+\item Closed subspaces of proper spaces and products of finite nonempty families of proper spaces are proper.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{prop:metric-balls, prop:compact-sets, prop:distance-function, thm:proper-maps-compact-sets, prop:sigma-compact-sets, thm:separable-metric-spaces, thm:tychonoff}
+(1) Let $x\in X$ and let $(r_n)$ be such a sequence. For $y\in X$ and $r\in\mathbb{R}$ there is $n$ with $d(x,y)+r\le r_n$. So $B[y,r]$ is a closed subset of the compact set $B[x,r_n]$ (Proposition~\ref{prop:metric-balls}), and it
+is compact. The map $f\colon y\mapsto d(x,y)$ is continuous (Proposition~\ref{prop:distance-function}). So it is proper if and only if $f^{-1}(K)$ is compact for every compact set $K\subseteq\mathbb{R}$
+(Theorem~\ref{thm:proper-maps-compact-sets}). If this holds, the sets $B[x,n]=f^{-1}([0,n])$ are compact, and $X$ is proper. Conversely let $X$ be proper. A compact set $K\subseteq\mathbb{R}$ is contained in an interval $(-\infty,r]$, and
+$f^{-1}(K)$ is a closed subset of $B[x,r]$, hence compact. So $f$ is proper, for every $x\in X$.
+
+(2) Closed balls are closed subsets of the compact space $X$.
+
+(3) The sets $B[x,r]$ with $r>0$ are compact and form a fundamental system of neighbourhoods of $x$, so $X$ is locally compact. As $X=\bigcup_{n\in\mathbb{N}}B[x,n]$, it is $\sigma$-compact; for $X=\emptyset$ this is clear. So $X$ is a Lindelöf space
+(Proposition~\ref{prop:sigma-compact-sets}(5)), and it is second countable (Theorem~\ref{thm:separable-metric-spaces}).
+
+(4) Closed balls of a closed subspace $A\subseteq X$ are the intersections of $A$ with closed balls of $X$ with centres in $A$. Closed balls of a finite product are products of closed balls, and these are compact by
+Theorem~\ref{thm:tychonoff}.
+\end{proof}
+
+\begin{proposition}[Bounded sequences in proper spaces]\label{prop:bounded-sequences}
+\uses{def:proper-metric-space, def:bounded-set, def:interior-closure}
+Let $X$ be a proper pseudometric space, $A\subseteq X$ a bounded set and $(x_n)$ a sequence in $X$ with $x_n\in A$ for infinitely many $n$. Then $(x_n)$ has a subsequence that converges to a point of $\overline{A}$. In particular every
+bounded sequence in $\mathbb{R}^n$ has a convergent subsequence.
+\end{proposition}
+
+\begin{proof}
+\uses{thm:heine-borel, prop:metric-balls, thm:sequentially-countably-compact, prop:sequentially-compact-sets}
+The set $\overline{A}$ is compact by Theorem~\ref{thm:heine-borel}(1). As $X$ is first countable (Proposition~\ref{prop:metric-balls}(2)), $\overline{A}$ is sequentially compact
+(Theorem~\ref{thm:sequentially-countably-compact}(2)), and the claim is Proposition~\ref{prop:sequentially-compact-sets}(1). The spaces $\mathbb{R}^n$ are proper by Theorem~\ref{thm:heine-borel}(3).
+\end{proof}
+
+\begin{proposition}[Minima on proper spaces]\label{prop:minimum-proper-space}
+\uses{def:proper-metric-space, def:bounded-set, def:continuous-map, def:distance-to-set}
+Let $X$ be a proper pseudometric space.
+\begin{enumerate}
+\item Let $f\colon X\to\mathbb{R}$ be a continuous function and $x_0\in X$ a point such that the set $\{x\in X:f(x)\le f(x_0)\}$ is bounded. Then there is $x\in X$ with $f(x)\le f(y)$ for all $y\in X$.
+\item Let $A\subseteq X$ be a nonempty closed set. For every $x\in X$ there is $a\in A$ with $d(x,a)=d(x,A)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{thm:heine-borel, thm:extreme-values, prop:proper-metric-spaces, prop:distance-function, prop:bounded-sets}
+(1) The set $K=\{x\in X:f(x)\le f(x_0)\}$ is closed and bounded, so it is compact (Theorem~\ref{thm:heine-borel}(1)), and it contains $x_0$. By Theorem~\ref{thm:extreme-values} there is $x\in K$ with $f(x)\le f(y)$ for all
+$y\in K$. If $y\notin K$, then $f(x)\le f(x_0)<f(y)$.
+
+(2) The subspace $A$ is proper (Proposition~\ref{prop:proper-metric-spaces}(4)), and the function $a\mapsto d(x,a)$ on $A$ is continuous. For $a_0\in A$ the set of all $a\in A$ with $d(x,a)\le d(x,a_0)$ is contained in a ball, so it is bounded.
+Apply (1).
+\end{proof}
+
+\begin{example}\label{ex:proper-spaces}
+\uses{def:proper-metric-space, def:bounded-set, ex:metric-spaces, prop:extended-pseudometrics, thm:heine-borel}
+\begin{enumerate}
+\item An infinite set $X$ with the discrete metric of Example~\ref{ex:metric-spaces} is locally compact, closed and bounded in itself, but it is not compact. So it is not proper.
+\item The interval $(0,1)$ with the metric $|x-y|$ is closed and bounded in itself, and it is not compact. So it is not proper, although it is homeomorphic to the proper space $\mathbb{R}$.
+\item The metric $\min(1,|x-y|)$ on $\mathbb{R}$ defines the usual topology (Proposition~\ref{prop:extended-pseudometrics}(1)). All subsets of $\mathbb{R}$ are bounded for this metric, and $\mathbb{R}$ is not proper for it.
+\end{enumerate}
+\end{example}
+
+\history
+
+Bounded sets and extreme values belong to the oldest results on metric spaces. Fréchet showed in 1906 that a
+continuous real function on a compact closed set of an abstract space attains its greatest value, a theorem that
+Weierstrass had stated for sets of points and Arzelà for sets of curves \cite[no.~11]{Frechet1906}. Fréchet also
+proved a converse: if every continuous function on a set of a metric space is bounded and attains its
+greatest value, the set is compact and closed \cite[no.~50]{Frechet1906}.
+
+For the line, Borel showed in 1895 that finitely many intervals of a countable family suffice to cover a closed
+interval \cite{Borel1895}, and Lebesgue extended the statement to arbitrary families
+\cite[p.~132]{Engelking1989}. Theorem~\ref{thm:heine-borel} for Euclidean spaces is in Hausdorff's book of 1914, in
+the form that a set is bounded if and only if every infinite subset has a limit point
+\cite[p.~317]{Hausdorff1914}. The same book notes that in the space of rational numbers a bounded set can
+be without limit points \cite[p.~311]{Hausdorff1914}.
+
+Spaces in which all bounded closed sets are compact are important in geometry. Hopf and Rinow proved in 1931 that
+on a surface with a Riemannian metric this property is equivalent to the convergence of all Cauchy sequences
+\cite{HopfRinow1931}. The extension to locally compact spaces in which the distance is measured along curves is
+called the Hopf--Rinow theorem \cite[Chapter~I.3, Proposition~3.7]{BridsonHaefliger1999}. The word proper refers to
+the condition that the distance to a point be a proper map, as in Proposition~\ref{prop:proper-metric-spaces}
+\cite[Chapter~I.3, Remark~3.9]{BridsonHaefliger1999}.
+
+The text follows Engelking \cite[Sections~3.2 and~4.1]{Engelking1989} for bounded and compact sets, and Bridson and
+Haefliger \cite{BridsonHaefliger1999} and Cornulier and de la Harpe
+\cite[Remark~2.A.8(6)]{CornulierHarpe2016} for proper spaces.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the folder \texttt{Topology/MetricSpace}: in the files \texttt{Bounded.lean}, by Jeremy Avigad, Robert Y. Lewis, Johannes Hölzl, Mario Carneiro and Sébastien Gouëzel, and
+\texttt{ProperSpace.lean}, by Sébastien Gouëzel.

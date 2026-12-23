@@ -246,8 +246,10 @@ ModernMath builds on Mathlib and Tau Ceti, not beside them.
   linked to them, both sites link, under the statement and on its tag page, to the
   documentation of each declaration and to its source at the pinned commit (file and
   lines). `formal/tools/locate.py` reads those locations from a checkout of the library
-  at the pinned commit (only the files it needs); the Lean extraction adds the full
-  statements and the axioms, which the tools use but the pages do not show.
+  at the pinned commit (only the files it needs); the Lean extraction adds the axioms and
+  the dependencies. Nothing of their code is kept in the repository either: `formal/data/`
+  holds only the locations, and Mathlib's lists of theorems are read from the checkout
+  instead of being copied (decided on 19 December 2026).
 * **Certificates for Mathlib's results.** A result linked to Mathlib with match `same`
   or `general` is flagged certified today on the strength of the reviewed link. With
   the library it also gets a certificate: its statement file states it in ModernMath's
@@ -341,7 +343,7 @@ line:
 * **After a merge**, the ModernMath declaration is removed, its uses point to
   Mathlib's, the statement's link becomes a link to Mathlib (match `same`), and the
   certificate is issued again at the Mathlib commit that contains it. The sites then
-  show Mathlib's code, with its new copyright notice and authors.
+  link to Mathlib's code, where its new copyright notice and authors are.
 
 ## Exporting to Tau Ceti as roadmaps
 
@@ -367,7 +369,8 @@ inherit that topic. So:
   sub-area and whose overview names the area (46-XX) and the sub-area;
 * each **entry** of the sub-area becomes a sub-roadmap inside it, in the order of
   `part.tex`, and its overview records its MSC2020 subjects, primary and secondary, from
-  `msc/entries.tsv`;
+  `msc/entries.tsv`; an entry with nothing left to formalise is no roadmap and is left out
+  (below);
 * the boundaries of the roadmaps are those of the MSC2020 classes. Where an existing
   roadmap of Tau Ceti covers part of the same ground (for instance its roadmaps on
   C*-algebras, their classification, and Banach spaces), the exported roadmap consumes
@@ -386,7 +389,7 @@ version:
 | `## Layer k: …`, in build order, each with its `### Dependencies` | the subsections of the entry, in the order of the dependency graph (`\uses`) where it differs from theirs; each definition and result is a section `### k.i`, with a `*Needs:*` paragraph from the `\uses` of its statement and proof, and the remarks, tables and prose between them stay in their layer |
 | `## Worked examples` | the entry's examples that no statement uses (an example that one uses is a section) |
 | `## Scope and ownership`, `## Exact supplier contracts` (`### From …`) | the links to Mathlib and Tau Ceti (match `same`, `general` or `definition`) of the statements used: such a statement is not a target, and is cited by its declarations; and the sections needed from the other roadmaps |
-| `## Provenance`, kept secondary | the entry, and each section's statement in it, with its tag |
+| `## Provenance`, kept secondary | the entry, and each section's statement in it, with its tag and the works it comes from (its `\origin` and `\source` lines) |
 | `## References` | the works the roadmap cites, from the bibliography |
 | `Suggested.lean`, opened with Tau Ceti's standard note that the `README.md` is definitive | the entry's statement file, with the ModernMath declarations it uses written in place, so that it imports only Mathlib and Tau Ceti, in the namespace `TauCetiRoadmap.<Roadmap>.<Entry>` |
 | `metadata.toml`, `topic` (an arXiv class), for the sub-area's roadmap only | the sub-area, by the table `TOPIC` of the tool: for instance 03Exx → math.LO, 37Bxx → math.DS, 46Bxx → math.FA, 46Lxx → math.OA, 22Axx → math.GR, 18Axx → math.CT, 16Dxx → math.RA, 54Hxx → math.GN |
@@ -397,9 +400,9 @@ with `--name`), and the roadmap of an entry after the entry's file name
 the name of one of its entries, the table `NAME` of the tool names it instead, by what
 MSC2020 puts under it: 12Jxx is `TopologicalFieldsAndValuations` and 30Fxx
 `RiemannSurfaceTheory`, beside their entries `TopologicalFields` and `RiemannSurfaces`. A section takes its heading from the
-statement's title, or, when the title only attributes the statement (`Becker–Kechris`,
-`Lemma 5.1 of …`), from its label (`Topological realisation (Becker–Kechris)`): such
-headings are to be read, and improved where the label is terse. For example:
+statement's title, or, when it has none, from its label: such headings are to be read, and
+improved where the label is terse. (Titles that only attribute the statement, such as
+`Becker–Kechris`, are no longer written: AGENTS.md, "People, works and links".) For example:
 
     python3 formal/tools/roadmap.py --list
     python3 formal/tools/roadmap.py 03Exx --entries polish-group-actions vaught-transforms \
@@ -460,8 +463,19 @@ order, each remark staying with the next section of its subsection; a subsection
 without sections (notation, background, remarks or supplied statements) opens the next
 layer under its title in bold, as Tau Ceti reads a layer without sections as unfinished
 work. No statement, need or text is dropped by this. Each such decision is printed as a
-note and recorded in the report under `advisories`; an entry with no section at all
-stays text only and is reported, as is a cycle of sections, which no division removes.
+note and recorded in the report under `advisories`, as is a cycle of sections, which no
+division removes.
+
+An entry with no section at all asks for no Lean code: Mathlib or Tau Ceti supplies all
+its definitions and results, or it has none. No roadmap is written for it. The run prints
+it as left out, and the report lists it under `left_out` with its supplied statements,
+whose contracts stay under `suppliers`. No dependency is lost by this: a section that
+needs such an entry, or a part of it, needs the declarations that supply it and what its
+prose rests on, and cites those; `--strict` follows the same needs and does not count the
+entry as an unresolved requirement. Where the text of another roadmap refers to the
+entry, it links to its page in ModernMath. A selection of such entries only writes
+nothing and is no error. An entry whose unsupplied definition or result is missing from
+the MyST version is not left out, so that `--strict` reports what is missing.
 
 A named external roadmap is a requirement, not evidence that its targets have been
 proved. Only a covering `same`, `general` or `definition` link to Mathlib or Tau Ceti,
@@ -485,9 +499,9 @@ Exit status **0** means the selected mode's checks passed. Status **1** means va
 failed, including local problems in partial mode or unresolved requirements in strict
 mode. Status **2** denotes usage or input/output errors. Draft files remain available
 after validation failure. `--report PATH` writes a JSON report with the mode, counts,
-required and exported entries, unresolved entries, problems, notes, the layer
-`advisories`, and supplier contracts with their pins and declaration evidence. The
-report must be a file outside the exported sub-area directories, neither one of them nor
+required and exported entries, the entries left out, unresolved entries, problems, notes,
+the layer `advisories`, and supplier contracts with their pins and declaration evidence.
+The report must be a file outside the exported sub-area directories, neither one of them nor
 above them, under directories only, so that it cannot overwrite or remove validated
 roadmap files; this is checked before anything is written. On Windows, a path of
 `--report` or `--out` with a name ending in a dot or a space, which Windows writes

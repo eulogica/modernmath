@@ -1,14 +1,11 @@
 (sec-fg-groups-classification)=
 # Classification of finitely generated groups
 
-The finitely generated groups with underlying set $\mathbb{N}$ form a standard
-Borel space, on which isomorphism is an essentially countable Borel equivalence
-relation. Thomas and Veličković showed that it is as complicated as such
-a relation can be. The coarser relations of commensurability, virtual
-isomorphism and quasi-isometry, which geometric group theory uses to compare
-finitely generated groups, have been placed in the same hierarchy of Borel
-reducibility by Thomas. LogicArtificialis settled Thomas's conjectures on
-quasi-isometry in two preprints, which have not been refereed; their results are
+The finitely generated groups with underlying set $\mathbb{N}$ form a standard Borel space, on
+which isomorphism is an essentially countable Borel equivalence relation. It is as complicated
+as such a relation can be. The coarser relations of commensurability, virtual isomorphism and
+quasi-isometry, which geometric group theory uses to compare finitely generated groups, are
+placed here in the same hierarchy of Borel reducibility. The results on quasi-isometry are
 proved in [](#sec-qo-main-results) to [](#sec-qk-vi-reduction).
 
 :::{prf:definition} The space of finitely generated groups
@@ -17,123 +14,100 @@ proved in [](#sec-qo-main-results) to [](#sec-qk-vi-reduction).
 Identify a group with underlying set $\mathbb{N}$ with the graph of its
 multiplication, a point of $2^{\mathbb{N}^3}$. The infinite finitely generated
 groups with underlying set $\mathbb{N}$ form a Borel subset $\mathcal{G}$ of
-$2^{\mathbb{N}^3}$, hence a standard Borel space
-(Section 1 of {cite}`Thomas2006Cayley`); it is an isomorphism-invariant Borel class
+$2^{\mathbb{N}^3}$, hence a standard Borel space; it is an isomorphism-invariant Borel class
 of countable structures, in the language of a ternary relation for the graph of
 multiplication, and isomorphism of finitely generated groups is the
-isomorphism relation $\cong$ of this class
-(Section 2 of {cite}`ThomasVelickovic1999`). It is essentially countable
-({prf:ref}`def-countable-er`) (Remark 3.26 of {cite}`Kechris2024`). Thomas also
-works in Grigorchuk's Polish space of marked groups, whose points are the
+isomorphism relation $\cong$ of this class. It is essentially countable
+({prf:ref}`def-countable-er`). Another
+space of finitely generated groups is the Polish space of marked groups, whose points are the
 isomorphism types of finitely generated groups with a finite sequence of
-generators (Section 1 of {cite}`Thomas2009`).
+generators.
 :::
 
-:::{prf:theorem} Thomas–Veličković
+:::{prf:theorem} Isomorphism of finitely generated groups
 :label: thm-thomas-velickovic
 
 Isomorphism of finitely generated groups is a universal essentially countable
-Borel equivalence relation: ${\cong}\sim_BE_\infty$ on $\mathcal{G}$
-(Theorem 3 of {cite}`ThomasVelickovic1999`). This confirms a conjecture of Hjorth and
-Kechris (abstract of {cite}`ThomasVelickovic1999`). The proof assigns to each non-empty
+Borel equivalence relation: ${\cong}\sim_BE_\infty$ on $\mathcal{G}$. The proof assigns to each non-empty
 proper subset $S$ of the free group $F_2$ a finitely generated group $G_S$, given by a
 presentation over the wreath product of the group of order two by $F_2$, such
 that $G_S\cong G_T$ exactly when $S$ and $T$ lie in the same orbit of the
-holomorph of $F_2$ (Theorem 2 of {cite}`ThomasVelickovic1999`), and shows that this
-orbit equivalence relation is a universal countable Borel equivalence relation
-(Theorem 1 of {cite}`ThomasVelickovic1999`). The proofs are arguments in
-combinatorial group theory (Introduction of {cite}`ThomasVelickovic1999`).
+holomorph of $F_2$, and shows that this
+orbit equivalence relation is a universal countable Borel equivalence relation. The proofs are arguments in
+combinatorial group theory.
 :::
 
-:::{prf:theorem} Thomas–Veličković
+:::{prf:theorem} Conjugacy of subgroups
 :label: thm-conjugacy-subgroups-f2
 
 The free group $F_2$ acts by conjugation on the compact space of its subgroups,
 and the orbit equivalence relation of this action is a universal countable Borel
-equivalence relation (Theorem 7 of {cite}`ThomasVelickovic1999`). This strengthens a
-theorem of Stuck and Zimmer that it is not smooth
-(Introduction of {cite}`ThomasVelickovic1999`). The same holds for every countable
-group that contains $F_2$, by a theorem of Andretta, Camerlo and Hjorth
-(Theorem 11.11 of {cite}`Kechris2024`).
+equivalence relation. In particular it is not smooth. The same holds for every countable
+group that contains $F_2$.
 :::
 
-:::{prf:theorem} Thomas
+:::{prf:theorem} Commensurability
 :label: thm-commensurability
 
 Two groups are *commensurable* if they have isomorphic subgroups of finite
-index. On $\mathcal{G}$, isomorphism and commensurability are Borel bireducible
-(Theorem 1.1 of {cite}`Thomas2009`), so commensurability is also a universal
-essentially countable Borel equivalence relation
-(Section 11.2.2 of {cite}`Kechris2024`). But there is no Borel reduction $f$ of
+index. On $\mathcal{G}$, isomorphism and commensurability are Borel bireducible, so commensurability is also a universal
+essentially countable Borel equivalence relation. But there is no Borel reduction $f$ of
 commensurability to isomorphism such that $f(G)$ is commensurable with $G$ for
-every $G\in\mathcal{G}$ (Theorem 1.3 of {cite}`Thomas2009`): there is no Borel way of
-selecting an isomorphism class within each commensurability class
-(abstract of {cite}`Thomas2009`).
+every $G\in\mathcal{G}$: there is no Borel way of
+selecting an isomorphism class within each commensurability class.
 :::
 
-:::{prf:theorem} Thomas
+:::{prf:theorem} Virtual isomorphism
 :label: thm-virtual-isomorphism
 
 Groups $G_1$ and $G_2$ are *virtually isomorphic* if there are subgroups
 $N_i\leq H_i\leq G_i$, for $i=1,2$, such that $H_i$ has finite index in $G_i$,
 $N_i$ is a finite normal subgroup of $H_i$, and $H_1/N_1\cong H_2/N_2$. Virtual
 isomorphism $\approx$ is a Borel equivalence relation on $\mathcal{G}$, and
-${\cong}<_B{\approx}$ (Section 1 and Theorem 1.5 of {cite}`Thomas2003BLMS`). For a
+${\cong}<_B{\approx}$. For a
 fixed infinite finitely generated simple group $S$, the map
-$A\mapsto(\mathrm{Alt}(5)\wr A)\wr S$ is a Borel reduction of $\cong$ to $\approx$
-(Section 1 and Theorem 1.1 of {cite}`Thomas2003BLMS`); conversely $E_1\leq_B{\approx}$
-(Theorem 1.4 of {cite}`Thomas2003BLMS`), so that $\approx$ is not Borel reducible to
+$A\mapsto(\mathrm{Alt}(5)\wr A)\wr S$ is a Borel reduction of $\cong$ to $\approx$; conversely $E_1\leq_B{\approx}$, so that $\approx$ is not Borel reducible to
 the orbit equivalence relation of any Borel action of a Polish group
 ({prf:ref}`thm-e1-orbit`), and in particular not to $\cong$.
 :::
 
-:::{prf:theorem} Thomas
+:::{prf:theorem} Quasi-isometry is not smooth
 :label: thm-quasi-isometry-fg
 
-Quasi-isometry of finitely generated groups is not smooth on $\mathcal{G}$
-(Theorem 3.6 of {cite}`Thomas2006Cayley`). This strengthens a theorem of Bowditch,
-that there are $2^{\aleph_0}$ finitely generated groups up to quasi-isometry
-(Section 3 of {cite}`Thomas2006Cayley`). Thomas also shows that there is no Borel map
+Quasi-isometry of finitely generated groups is not smooth on $\mathcal{G}$. In particular there are $2^{\aleph_0}$ finitely generated groups up to quasi-isometry. Moreover, there is no Borel map
 assigning to each $G\in\mathcal{G}$ a finite generating set $f(G)$ such that
-isomorphic groups receive isomorphic Cayley graphs
-(Theorem 1.1 of {cite}`Thomas2006Cayley`).
+isomorphic groups receive isomorphic Cayley graphs.
 :::
 
-:::{prf:theorem} Williams
+:::{prf:theorem} Embeddability
 :label: thm-williams-embeddability
 
 A Borel quasi-order on a standard Borel space is *countable* if every
 element has only countably many predecessors, and a countable Borel quasi-order
-is *universal* if every countable Borel quasi-order is Borel reducible to it
-(Section 1 of {cite}`Williams2014`). The embeddability quasi-order of finitely
+is *universal* if every countable Borel quasi-order is Borel reducible to it. The embeddability quasi-order of finitely
 generated groups is a universal countable Borel quasi-order; in particular,
 bi-embeddability of finitely generated groups is a universal countable Borel
-equivalence relation (Theorem 1.6 and Corollary 6.10 of {cite}`Williams2014`; Theorem 11.17 of {cite}`Kechris2024`). This answers a question of Louveau and Rosendal
-(Section 1 of {cite}`Williams2014`).
+equivalence relation.
 :::
 
 :::{prf:remark}
 :label: rem-fg-other-universal
 
-Kechris lists further isomorphism relations that are Borel bireducible with
-$E_\infty$: isomorphism of $2$-generated groups (Hjorth), of fields of finite
-transcendence degree over $\mathbb{Q}$ (Thomas and Veličković), and of
-locally finite trees (Jackson, Kechris and Louveau)
-(Theorem 11.10 of {cite}`Kechris2024`).
+Further isomorphism relations are Borel bireducible with
+$E_\infty$: isomorphism of $2$-generated groups, of fields of finite
+transcendence degree over $\mathbb{Q}$, and of
+locally finite trees.
 :::
 
 (sec-qo-main-results)=
 ## Isomorphism and quasi-isometry of marked groups
 
-This subsection and the ten that follow prove, following the paper of
-LogicArtificialis {cite}`LupiniQuasiIsometry2026` in its second version, of
-17 October 2026, deposited on Zenodo, that on the space of finitely generated marked
+This subsection and the ten that follow prove that on the space of finitely generated marked
 groups continuous maps reduce $E_\infty$ to isomorphism and to quasi-isometry at once
 and $E_1$ to quasi-isometry ({prf:ref}`thm-qo-continuous`). Hence isomorphism is
-strictly Borel reducible to quasi-isometry, as Thomas conjectured, and quasi-isometry
+strictly Borel reducible to quasi-isometry, and quasi-isometry
 is not Borel reducible to the orbit equivalence relation of a Borel action of a Polish
-group ({prf:ref}`thm-qo-main`). The paper has not been refereed. Its passages that
-compare its methods with the literature are left out. The groups, spaces and theorems
+group ({prf:ref}`thm-qo-main`). The groups, spaces and theorems
 of geometric group theory on which the proofs rest are those of the entries on trees,
 small cancellation, quasi-isometries and hyperbolic groups of this area
 ([](#sec-about-group-theory)), and these subsections fix their own
@@ -160,17 +134,38 @@ $$
  x_n=y_n\text{ for all but finitely many }n.
 $$
 
-Here a coordinate $x_n$ is an entire binary sequence. Kechris and Louveau proved that $E_1$ does not Borel reduce to an orbit relation of a Borel Polish-group action (Theorem 4.2 of {cite}`KechrisLouveau1997`). Write $\mathcal G_d$ for the space of groups marked by an ordered generating $d$-tuple. {prf:ref}`thm-qo-continuous` below gives these lower bounds concretely, and
-implies {prf:ref}`thm-qo-main`.
+Here a coordinate $x_n$ is an entire binary sequence. By {prf:ref}`thm-e1-orbit`, $E_1$ does not
+Borel reduce to an orbit relation of a Borel Polish-group action. Write $\mathcal G_d$ for the
+space of groups marked by an ordered generating $d$-tuple. {prf:ref}`thm-qo-continuous` below
+gives these lower bounds concretely, and implies {prf:ref}`thm-qo-main`.
 
 (sec-qo-background)=
 ## Marked groups and coarse conventions
 
 For $d\geq1$, let $F_d$ be the free group with its ordered free basis. The space $\mathcal G_d$ is the closed subspace of $2^{F_d}$ consisting of normal subgroups, with $N$ representing the marked quotient $F_d/N$. A basic neighbourhood specifies finitely many relations and nonrelations. We take $\mathcal G$ to be the disjoint union of the $\mathcal G_d$, with its standard Borel structure. Repeated or trivial marking entries are allowed. Adding trivial entries lets us put finitely many constructions into the same $\mathcal G_d$.
 
-The isomorphism relation on this space is countable: a countable group has only countably many finite generating tuples. It is Borel because an isomorphism between two finitely generated groups is specified by finite word tuples for the images of the generators and their inverse images; the required identities are countable intersections of relation-coordinate conditions, followed by a countable union over those tuples. Universality of this relation is the theorem of Thomas and Veličković cited above. The deduction of {prf:ref}`thm-qo-main` uses only its countability and Borelness: universality of $E_\infty$ gives $\cong_{\mathrm{fg}}\mathrel{\le_B} E_\infty$. We use the full shift $2^U$, including points with stabilisers, as the standard representative of $E_\infty$, by Dougherty–Jackson–Kechris (Proposition 1.8 of {cite}`DJK1994`); see also pp. 357–358 of {cite}`ThomasVelickovic1999`. The quasi-isometry relation is $K_\sigma$, by Theorem 3.2 of {cite}`Thomas2008`.
+The isomorphism relation on this space is countable: a countable group has only countably many
+finite generating tuples. It is Borel because an isomorphism between two finitely generated
+groups is specified by finite word tuples for the images of the generators and their inverse
+images; the required identities are countable intersections of relation-coordinate conditions,
+followed by a countable union over those tuples. Its universality is
+{prf:ref}`thm-thomas-velickovic`. The deduction of {prf:ref}`thm-qo-main` uses only its
+countability and Borelness: universality of $E_\infty$ gives
+$\cong_{\mathrm{fg}}\mathrel{\le_B} E_\infty$. We use the full shift $2^U$, including points
+with stabilisers, as the standard representative of $E_\infty$
+({prf:ref}`thm-e-infinity-universal`). The quasi-isometry relation is $K_\sigma$.
 
-Thomas's original coding space consists of infinite finitely generated groups with universe $\mathbb N$ (pp. 777–778 of {cite}`Thomas2003BLMS`). Isomorphism there is an $S_\infty$-orbit relation with uncountable classes. The following interchange maps make it Borel bireducible with isomorphism on the infinite marked groups, and transfer the strict comparison between the two settings. The two codings are Borel interchangeable on infinite groups: from a structure on $\mathbb N$, choose the first finite generating tuple in a fixed enumeration and take its relation kernel; from an infinite marked quotient, enumerate its elements by the shortlex-least word representatives and transport multiplication to $\mathbb N$. Generation is a Borel condition, and each word-representative test uses relation coordinates, so both maps are Borel and preserve and reflect isomorphism and quasi-isometry. All our output doubles contain $\Gamma$ and are therefore infinite. Thus the reductions also give the asserted answers in Thomas's original setting.
+The space of {prf:ref}`def-fg-groups-space` consists of infinite finitely generated groups with
+universe $\mathbb N$. Isomorphism there is an $S_\infty$-orbit relation with uncountable
+classes. The following interchange maps make it Borel bireducible with isomorphism on the
+infinite marked groups, and transfer the strict comparison between the two settings. The two
+codings are Borel interchangeable on infinite groups: from a structure on $\mathbb N$, choose
+the first finite generating tuple in a fixed enumeration and take its relation kernel; from an
+infinite marked quotient, enumerate its elements by the shortlex-least word representatives and
+transport multiplication to $\mathbb N$. Generation is a Borel condition, and each
+word-representative test uses relation coordinates, so both maps are Borel and preserve and
+reflect isomorphism and quasi-isometry. All our output doubles contain $\Gamma$ and are
+therefore infinite. Thus the reductions also give the same results on that space.
 
 All word metrics come from finite symmetric generating sets and are left invariant. A map $f:X\to Y$ is a $(\lambda,\epsilon)$ quasi-isometric embedding if
 
@@ -184,7 +179,7 @@ It is a quasi-isometry if its image is a bounded distance from all of $Y$. Every
 
 We use closed neighbourhoods, $N_R(A)=\{x:d(x,A)\leq R\}$. For subsets $A,B$ of a metric space, write $A\mathrel{\preccurlyeq_c} B$ if $A\subseteq N_R(B)$ for some finite $R$, and $A\mathrel{\sim_c} B$ if $d_{\mathrm H}(A,B)<\infty$. Thus $\mathrel{\sim_c}$ is the equivalence relation associated with the preorder $\mathrel{\preccurlyeq_c}$. Every subgroup or edge fibre below carries the metric induced from the ambient word metric or graph metric, unless another metric is specified. In particular, we do not assign a finite word metric to an infinitely generated subgroup.
 
-:::{prf:lemma} Lemma 2.1 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:lemma}
 :label: lem-qo-coarse-index
 
 With the notation of [](#sec-qo-background), for subgroups $A,B$ of a finitely generated group,
@@ -230,7 +225,7 @@ $$
 
 This is the symmetry group of the full geodesic pattern.
 
-:::{prf:lemma} Lemma 3.1 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:lemma}
 :label: lem-qo-pattern-group
 
 With the notation of [](#sec-qo-fixed), the group $Q$ is discrete and contains $\Gamma$ with finite index. The stabiliser of $\ell$ in $\Gamma$ and the commensurator $\operatorname{Comm}_\Gamma(C)$ are both equal to $C$.
@@ -242,9 +237,13 @@ The pattern is locally finite: a compact segment of $\ell$ is a fundamental doma
 The stabiliser of an axis in a torsion-free discrete hyperbolic group is cyclic. Its generator cannot have a proper power equal to $c$, by $\pi(c)=1$. Thus that stabiliser is $C$. A commensurating element preserves the two limit points of $C$, so it stabilises $\ell$; hence $\operatorname{Comm}_\Gamma(C)=C$.
 :::
 
-For a torsion-free hyperbolic ambient group, Kapovich proved that every nonelementary subgroup contains a rank-two free subgroup which is malnormal and quasiconvex in the ambient group (Theorem 7.7 in arXiv v1 of {cite}`Kapovich1999`). Here malnormality is required in $Q$, because the isometry supplied by pattern rigidity lies in $Q$, and $Q$ may have torsion. We also require rank four and containment in the height-zero subgroup of $\Gamma$. The following consequence of established hyperbolic-group constructions records these requirements.
+In a torsion-free hyperbolic group, every nonelementary subgroup contains a rank-two free
+subgroup which is malnormal and quasiconvex in the whole group. Here malnormality is required in
+$Q$, because the isometry supplied by pattern rigidity lies in $Q$, and $Q$ may have torsion. We
+also require rank four and containment in the height-zero subgroup of $\Gamma$. The following
+lemma records these requirements.
 
-:::{prf:lemma} Lemma 3.2 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:lemma}
 :label: lem-qo-free-subgroup
 
 With the notation of [](#sec-qo-fixed), there is a quasiconvex free subgroup $P\leq\ker\pi$ of rank four which is malnormal in $Q$.
@@ -253,7 +252,12 @@ With the notation of [](#sec-qo-fixed), there is a quasiconvex free subgroup $P\
 :::{prf:proof}
 Let $\Gamma_0=\operatorname{core}_Q(\Gamma)$ and $N_0=[\Gamma_0,\Gamma_0]$. Then $N_0\lhd Q$ and $N_0\leq\ker\pi$. It is infinite and nonelementary: $\Gamma_0$ is a torsion-free nonabelian cocompact lattice, and the nontrivial normal subgroup $N_0$ has the whole sphere as its limit set. If $N_0$ normalised a finite subgroup $K$ of $Q$, a finite-index subgroup of $N_0$ would centralise $K$. Each element of $K$ would fix the attracting endpoints of all loxodromic elements of that finite-index subgroup of $N_0$. Those endpoints are dense in the sphere, so faithfulness of the boundary action gives $K=1$.
 
-Fix a finite generating set $S$ of $Q$. Its Cayley graph is hyperbolic, and its proper cocompact action is acylindrical. Thus $Q$ is acylindrically hyperbolic, and the preceding paragraph shows that $N_0$ is suitable with respect to $S$ in the sense of Definition 1.4 of {cite}`Hull2016`: it is nonelementary and normalises no nontrivial finite subgroup. This is the intended reading of the definition, equivalently $K_Q(N_0)=\{1\}$ by Lemma 5.5 and the discussion on p. 1104 of {cite}`Hull2016`. By Corollary 5.7 of {cite}`Hull2016`, there are twelve pairwise noncommensurable elements $h_1,\ldots,h_{12}\in N_0$ such that
+Fix a finite generating set $S$ of $Q$. Its Cayley graph is hyperbolic, and its proper cocompact
+action is acylindrical. Thus $Q$ is acylindrically hyperbolic, and the preceding paragraph shows
+that $N_0$ is suitable with respect to $S$ in the sense of {prf:ref}`def-suitable-subgroup`: it
+is nonelementary and normalises no nontrivial finite subgroup. Equivalently, the largest finite
+subgroup $K_Q(N_0)$ of $Q$ that $N_0$ normalises is trivial. By {prf:ref}`thm-hull-suitable`,
+there are twelve pairwise noncommensurable elements $h_1,\ldots,h_{12}\in N_0$ such that
 
 $$
  E_Q(h_i)=\langle h_i\rangle,
@@ -264,13 +268,18 @@ $$
 
 Here $E_Q(h_i)$ is the maximal elementary subgroup containing $h_i$, and $\hookrightarrow_h$ denotes hyperbolic embedding. The cyclic groups have pairwise trivial intersection.
 
-We apply the disjoint-triple construction from the proof of Theorem 6.14(c), Memoir pp. 94–95 of {cite}`DahmaniGuirardelOsin2017`, checking its hypotheses in the present rank-four setting. Put $H_i=\langle h_i\rangle$ and let
+We group these elements into disjoint triples. Put $H_i=\langle h_i\rangle$ and let
 
 $$
  \mathcal C=\operatorname{Cay}\!\left(Q,S\sqcup\bigsqcup_{i=1}^{12}(H_i\setminus\{1\})\right).
 $$
 
-This relative Cayley graph is hyperbolic. Let $\widehat d_i$ be the relative metric on $H_i$, and let $D_0=D(1,0)$ be the constant from Proposition 4.14 of {cite}`DahmaniGuirardelOsin2017`. Local finiteness of these twelve relative metrics, meaning that their finite-radius balls are finite, permits a common exponent $m$ such that
+This relative Cayley graph is hyperbolic. Let $\widehat d_i$ be the relative metric on $H_i$,
+and let $D_0$ be a constant with the following property: for every $n$ and every $n$-gon in
+$\mathcal C$ whose sides are geodesics or isolated components, the relative lengths of the sides
+that are isolated components have sum at most $D_0n$. Local finiteness of these twelve relative
+metrics, meaning that their finite-radius balls are finite, permits a common exponent $m$ such
+that
 
 $$
  \widehat d_i(1,h_i^m)>50D_0\qquad(1\leq i\leq12).
@@ -284,9 +293,16 @@ $$
  P=\langle p_1,p_2,p_3,p_4\rangle.
 $$
 
-Hull's theorem has supplied pure infinite cyclic factors, so no finite normal factor has to be carried through these blocks.
+The groups $E_Q(h_i)$ are infinite cyclic, so no finite normal factor has to be carried through these blocks.
 
-Expand a freely reduced word $W$ in the $p_j^{\pm1}$ into three-letter blocks. The three conditions (W1)–(W3) of Lemma 4.21 of {cite}`DahmaniGuirardelOsin2017` hold: there are no $S$ letters, so (W1) is vacuous; every cyclic-factor letter satisfies the displayed relative-length bound, giving (W2), also for $h_i^{-m}$ by symmetry and left invariance of $\widehat d_i$; and consecutive letters belong to distinct cyclic factors, giving (W3). The last assertion holds also at block joins, since the triples are disjoint and inverse adjacent blocks are excluded. Part (a) therefore makes every expanded path a $(4,1)$ quasigeodesic in $\mathcal C$. In the path convention of that paper this means $\ell(q)\leq4d(q_-,q_+)+1$ for every subpath $q$. In particular,
+Expand a freely reduced word $W$ in the $p_j^{\pm1}$ into three-letter blocks. The expanded word
+has three properties: (W1) no two consecutive letters lie in $S$, since there are no $S$
+letters; (W2) every cyclic-factor letter satisfies the displayed relative-length bound, also
+$h_i^{-m}$, by symmetry and left invariance of $\widehat d_i$; and (W3) consecutive letters
+belong to distinct cyclic factors. The last assertion holds also at block joins, since the
+triples are disjoint and inverse adjacent blocks are excluded. These properties make every
+expanded path a $(4,1)$ quasigeodesic in $\mathcal C$, which means here that
+$\ell(q)\leq4d(q_-,q_+)+1$ for every subpath $q$. In particular,
 
 $$
  d_{\mathcal C}(1,W)\geq\frac{3|W|-1}{4}.
@@ -294,9 +310,36 @@ $$ (eq-qo-relative-block-bound)
 
 Even a single nonempty block has distinct endpoints, and this proves that the four $p_j$ freely generate $P$. The same estimate shows that a bounded relative ball meets $P$ in finitely many elements. Thus the $P$-action on $\mathcal C$ is proper. Expanded paths between elements of $P$ stay within distance two of $P$, because their complete-block vertices lie in $P$. Stability of quasigeodesics in the hyperbolic graph $\mathcal C$ consequently makes the orbit $P\cdot1$ quasiconvex.
 
-We next verify geometric separation, in the sense of Definition 4.40 of {cite}`DahmaniGuirardelOsin2017`. Fix $\varepsilon>0$. Put $R_0=R(\varepsilon+1,4)$, the threshold in Lemma 4.21(b) of {cite}`DahmaniGuirardelOsin2017`, and take $R_{\mathrm{sep}}=R_0+2(\varepsilon+1)+2$. If $P\cap N_\varepsilon(gP)$ has diameter at least $R_{\mathrm{sep}}$, choose $u_0,u_1\in P$ at distance greater than $R_0+2(\varepsilon+1)$ and $v_0,v_1\in gP$ with $d_{\mathcal C}(u_i,v_i)\leq\varepsilon+1$. Join $u_0$ to $u_1$ and $v_0$ to $v_1$ by expanded reduced words, oriented in that order. Their endpoints are $(\varepsilon+1)$-close and both lengths exceed $R_0$. That lemma gives four consecutive components $a_1,\ldots,a_4$ on the first path connected respectively to four consecutive components $b_1,\ldots,b_4$ on the second, *in the same order*. The ordered factor indices synchronise a complete-block boundary: an ordered pair occurring at a block join never occurs inside a block, including joins of a block with another copy of itself. Indeed, a window of four components either contains a complete triple, or contains an internal pair on each side of a block boundary. Each internal ordered pair determines its triple and its direction, so in either case an intervening vertex is a complete-block boundary on both paths. At that vertex the connector belongs to each of the two distinct cyclic factors on its sides. Their intersection is trivial; hence the two vertices coincide. Reading complete blocks from the initial vertices puts this common vertex in both $P$ and $gP$, and therefore $g\in P$. This proves geometric separation at the basepoint $1$, which suffices by Remark 4.41 of {cite}`DahmaniGuirardelOsin2017`.
+We next verify geometric separation, in the sense of {prf:ref}`def-geometrically-separated`. Fix
+$\varepsilon>0$. For words with the properties (W1)–(W3) there is a threshold $R_0$ such that,
+if two paths labelled by such words have initial points and terminal points at distance at most
+$\varepsilon+1$ and the first has length at least $R_0$, then four consecutive components of the
+first are connected to four consecutive components of the second. Take
+$R_{\mathrm{sep}}=R_0+2(\varepsilon+1)+2$. If $P\cap N_\varepsilon(gP)$ has diameter at least
+$R_{\mathrm{sep}}$, choose $u_0,u_1\in P$ at distance greater than $R_0+2(\varepsilon+1)$ and
+$v_0,v_1\in gP$ with $d_{\mathcal C}(u_i,v_i)\leq\varepsilon+1$. Join $u_0$ to $u_1$ and $v_0$
+to $v_1$ by expanded reduced words, oriented in that order. Their endpoints are
+$(\varepsilon+1)$-close and both lengths exceed $R_0$. Hence there are four consecutive
+components $a_1,\ldots,a_4$ on the first path connected respectively to four consecutive
+components $b_1,\ldots,b_4$ on the second, *in the same order*. The ordered factor indices
+synchronise a complete-block boundary: an ordered pair occurring at a block join never occurs
+inside a block, including joins of a block with another copy of itself. Indeed, a window of four
+components either contains a complete triple, or contains an internal pair on each side of a
+block boundary. Each internal ordered pair determines its triple and its direction, so in either
+case an intervening vertex is a complete-block boundary on both paths. At that vertex the
+connector belongs to each of the two distinct cyclic factors on its sides. Their intersection is
+trivial; hence the two vertices coincide. Reading complete blocks from the initial vertices puts
+this common vertex in both $P$ and $gP$, and therefore $g\in P$. This proves geometric
+separation at the basepoint $1$, which suffices, since separation at one point implies
+separation at every point.
 
-The hypotheses (a)–(c) of Theorem 4.42 of {cite}`DahmaniGuirardelOsin2017` now hold for the one-element family $\{P\}$: $Q$ acts isometrically on the hyperbolic space $\mathcal C$, the $P$-orbit is quasiconvex, and the family is geometrically separated. The theorem supplies a relative generating set $X$ of $Q$ with respect to $P$. Since the $P$-action is also proper, its final clause gives $\{P\}\hookrightarrow_h(Q,X)$. This new set $X$ need not be the original set $S$. Almost malnormality (Proposition 4.33(b) of {cite}`DahmaniGuirardelOsin2017`), together with torsion-freeness of $P$, gives malnormality. All the chosen blocks lie in $N_0$, so the construction retains the height-zero constraint.
+The hypotheses of {prf:ref}`thm-dgo-geometric-separation` now hold for the one-element family
+$\{P\}$: $Q$ acts isometrically on the hyperbolic space $\mathcal C$, the $P$-orbit is
+quasiconvex, and the family is geometrically separated. The theorem supplies a relative
+generating set $X$ of $Q$ with respect to $P$. Since the $P$-action is also proper, its final
+clause gives $\{P\}\hookrightarrow_h(Q,X)$. This new set $X$ need not be the original set $S$.
+Almost malnormality, together with torsion-freeness of $P$, gives malnormality. All the chosen
+blocks lie in $N_0$, so the construction retains the height-zero constraint.
 
 We also require quasiconvexity in the ordinary metric, rather than merely a relative metric. Since the latter has more edges, the same expanded-word estimate gives
 
@@ -319,7 +362,7 @@ All these groups have a fixed finite marking, obtained from the two copies of fi
 
 Write $\operatorname{Sub}(P)$ for the closed space of subgroups of $P$ in $2^P$, equipped with the product topology.
 
-:::{prf:lemma} Lemma 3.3 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:lemma}
 :label: lem-qo-continuity
 
 With the notation of [](#sec-qo-fixed), the map $H\mapsto D(H)$ from $\operatorname{Sub}(P)$ to that fixed marked-group space is continuous.
@@ -344,7 +387,7 @@ Subscripts here distinguish copies, and do not refer to the normal core used in 
 
 This construction uses no generating set for $H$. The projection $p_H:X_H\to T_H$ collapses vertex spaces and maps each bridge isometrically onto its tree edge. The fibre $E_e$ over an edge midpoint consists of bridge midpoints and separates the two tree sides of $X_H$, although it can be disconnected at every fixed coarse scale. The two endpoint subsets of that bridge family will be called the edge endpoint sets.
 
-:::{prf:lemma} Lemma 4.1 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:lemma}
 :label: lem-qo-model-properties
 
 With the notation of [](#sec-qo-fixed) and [](#sec-qo-models), the following statements hold, uniformly over $H\leq P$.
@@ -378,7 +421,7 @@ If height equals $k$ on $A$, the points on $J$ contributing to the intersection 
 
 The only coarse-duality input is the following special case of Mosher–Sageev–Whyte's arbitrary-subset nonseparation lemma. We state the quantitative part because uniformity over edge fibres is essential.
 
-:::{prf:lemma} Lemma 3.8 of {cite}`MosherSageevWhyte2011`
+:::{prf:lemma}
 :label: lem-qo-MSW
 
 With the notation of [](#sec-qo-background) and [](#sec-qo-fixed), let $Y$ be $\mathbb H^3$ or $\mathbb R^3$, with a fixed triangulation lifted from the compact quotient $\mathbb H^3/\Gamma$ or $\mathbb R^3/\mathbb Z^3$, respectively, and let $T_*$ be a fixed bounded-valence tree. If $A\subseteq Y$ is uniformly properly equivalent to a subset of $T_*$, then for every $r$ there is $R(r)$ such that all points of $Y\setminus N_r(A)$ at depth greater than $R(r)$ belong to one component of that complement. This component contains points of arbitrarily large depth. The function depends only on the fixed spaces and the uniform properness controls. Moreover, $Y$ itself is not uniformly properly equivalent to a subset of $T_*$.
@@ -387,7 +430,7 @@ With the notation of [](#sec-qo-background) and [](#sec-qo-fixed), let $Y$ be $\
 Here depth means distance from the complement of the open region $Y\setminus N_r(A)$. Uniform proper equivalence means that maps in both directions have distance controls and their compositions are a bounded distance from the identities. Quasi-isometric equivalence with the induced metrics is more than sufficient.
 
 :::{prf:proof}
-The lifted triangulations have bounded geometry and bounded mesh. Their CW path metrics are quasi-isometric to the Riemannian metrics: the same group acts properly and cocompactly on both. These uniformly contractible triangulated manifolds are therefore good coarse Poincaré duality spaces of dimension three, while the tree is uniformly contractible of dimension one. Thus the hypotheses of the cited lemma hold. Its statement includes both the nonembedding assertion and arbitrarily deep points; the printed proof concentrates on the duality bound for components. We give that manifold argument with explicit neighbourhoods in Step 1, and verify the other two assertions in Steps 2–3.
+The lifted triangulations have bounded geometry and bounded mesh. Their CW path metrics are quasi-isometric to the Riemannian metrics: the same group acts properly and cocompactly on both. These uniformly contractible triangulated manifolds are therefore good coarse Poincaré duality spaces of dimension three, while the tree is uniformly contractible of dimension one. Step 1 bounds the components by a duality argument with explicit neighbourhoods, and Steps 2–3 prove the other two assertions.
 
 *Step 1. Controlled neighbourhoods and duality.*
 
@@ -419,14 +462,20 @@ $$
  \cong\widetilde H_0(Y\setminus K;\mathbb Z).
 $$
 
-Here $\check H$ is Čech cohomology; using it at $K^+$ avoids any local-contractibility assumption at the added point. On the locally finite complex $K$, compactly supported Čech and cellular cohomology agree. The identifications are natural under closed-subcomplex inclusions, as follows from the one-point compactification and the natural compact-set form of Alexander duality; see §3.3, pp. 244–245 and 254–257 of {cite}`Hatcher2002`. Consequently the inclusion
+Here $\check H$ is Čech cohomology; using it at $K^+$ avoids any local-contractibility
+assumption at the added point. On the locally finite complex $K$, compactly supported Čech and
+cellular cohomology agree. The identifications are natural under closed-subcomplex inclusions,
+as follows from the one-point compactification and the natural compact-set form of Alexander
+duality. Consequently the inclusion
 
 $$
  \widetilde H_0(Y\setminus A_{r'})\longrightarrow
  \widetilde H_0(Y\setminus A_r)
 $$
 
-is zero. Hence all points outside $A_{r'}$, when present, lie in one component of $Y\setminus A_r$, and therefore in one component of $Y\setminus N_r(A)$. The neighbourhood bounds give the asserted function $R(r)$. This is the manifold case of the argument in Memoir pp. 37–38 of {cite}`MosherSageevWhyte2011` (pp. 39–40 in arXiv v2), whose general form uses Kapovich–Kleiner's coarse Alexander duality (Theorem 7.5, p. 318 of {cite}`KapovichKleiner2005`).
+is zero. Hence all points outside $A_{r'}$, when present, lie in one component of
+$Y\setminus A_r$, and therefore in one component of $Y\setminus N_r(A)$. The neighbourhood
+bounds give the asserted function $R(r)$.
 
 *Step 2. No uniformly proper map into a tree.*
 Neither $\mathbb H^3$ nor $\mathbb R^3$ admits a uniformly proper map $f$ to a tree with an upper distance control. Choose $\lambda_0\geq1$ bounding image distances of source pairs at distance at most one, then choose $R_0$ so that image distance at most $2\lambda_0$ implies source distance at most $R_0$. Let $M_0$ bound image distances of source pairs at distance at most $R_0+2$. Uniform properness and unboundedness permit points $x,y$ with $d(f(x),f(y))>2(M_0+\lambda_0)$. Let $p$ be the midpoint of $[f(x),f(y)]$. Sample any path from $x$ to $y$ in steps of length at most one. The tree polygon joining its image points contains $p$, so some sample $z$ satisfies $d(f(z),p)\leq\lambda_0$. It follows that $x,y$ lie outside the closed ball of radius $R_0+2$ about $z$. The complement of the closed ball of radius $R_0+1$ is path connected in either manifold. Sample a second path there from $x$ to $y$. Some sample $w$ again satisfies $d(f(w),p)\leq\lambda_0$, whence $d(f(w),f(z))\leq2\lambda_0$ and $d(w,z)\leq R_0$, a contradiction. This argument does not require $f$ to be continuous.
@@ -435,11 +484,13 @@ Neither $\mathbb H^3$ nor $\mathbb R^3$ admits a uniformly proper map $f$ to a t
 If $A$ were coarsely dense in $Y$, nearest-point choices would extend its map to a uniformly proper map from all of $Y$ to the tree, contradicting Step 2. Thus $d(\,\cdot\,,A)$ is unbounded. Points arbitrarily far from $A$ also have arbitrarily large depth in $Y\setminus N_r(A)$, proving the existence assertion in the lemma.
 :::
 
-We may consequently use the arbitrary-subset lemma without a finite-type hypothesis on the edge groups, as anticipated in the remark after Proposition 3.16 of {cite}`MosherSageevWhyte2011`.
+{prf:ref}`lem-qo-MSW` concerns arbitrary subsets of $Y$, so it applies without a finite-type
+hypothesis on the edge groups.
 
-The confinement argument below follows the orientation-to-a-sink method of Papasoglu–Whyte (Lemma 3.2, p. 143 of {cite}`PapasogluWhyte2002`). The separation input here is dimension rather than a growth bound.
+The confinement argument below follows the orientation-to-a-sink method. The separation input
+here is dimension rather than a growth bound.
 
-:::{prf:proposition} Proposition 5.2 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:proposition}
 :label: prop-qo-confinement
 
 With the notation of [](#sec-qo-fixed)–[](#sec-qo-vertices), let $Y$ be either of the two fixed models in {prf:ref}`lem-qo-MSW`. Every quasi-isometric embedding $F:Y\to X_H$ lies within a bounded distance of a unique vertex space. The bound depends only on the constants of $F$ and the fixed data, and not on $H$.
@@ -485,7 +536,7 @@ Let $v$ be this sink. A point on an initial half-bridge incident to $V_v$ is alr
 Finally suppose $F(Y)$ lay near distinct vertex spaces $V_v,V_w$. The short-path observation following {prf:ref}`lem-qo-model-properties` would put it near a midpoint fibre on $[v,w]$. The last assertion of {prf:ref}`lem-qo-MSW` again gives a contradiction. This proves uniqueness, for any finite containment bound.
 :::
 
-:::{prf:corollary} Corollary 5.3 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:corollary}
 :label: cor-qo-vertices
 
 With the notation of [](#sec-qo-fixed)–[](#sec-qo-vertices), a quasi-isometry $f:X_H\to X_K$ induces a bijection $f_\#$ between their vertex spaces, with uniformly bounded Hausdorff distance between $f(V)$ and $f_\#(V)$. It matches $\Gamma$ spaces to $\Gamma$ spaces and $B$ spaces to $B$ spaces.
@@ -500,7 +551,7 @@ Use the uniform quasi-isometries from the vertex spaces to their $\mathbb H^3$ a
 
 We now separate two recovery problems. The cyclic marker pattern must be preserved with a uniform Hausdorff bound, in order to invoke Schwartz's theorem. Recovery of a particular variable edge coset requires only a finite bound, which may depend on that coset. Keeping these assertions distinct avoids imposing an unnecessary uniformity condition on the infinitely generated subgroups.
 
-:::{prf:lemma} Lemma 6.1 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:lemma}
 :label: lem-qo-markers
 
 With the notation of [](#sec-qo-background)–[](#sec-qo-vertices), let $H,K\leq P$ and let $f:X_H\to X_K$ be a quasi-isometry. At every matched pair of $\Gamma$ vertex spaces, $f$ induces a bijection between the incident $C$ endpoint lines, up to finite Hausdorff distance. The Hausdorff bounds are uniform over all such lines and vertices.
@@ -514,7 +565,7 @@ Nearest-point choices give a quasi-isometric embedding $\mathbb Z\to\mathbb Z$ w
 Different $C$ cosets in a $\Gamma$ vertex have different coarse classes. By {prf:ref}`lem-qo-pattern-group` their corresponding axes have stabiliser $C$; two axes at finite Hausdorff distance coincide. Applying the same argument to a coarse inverse of $f$ now gives the asserted bijection of full patterns.
 :::
 
-:::{prf:lemma} Lemma 6.2 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:lemma}
 :label: lem-qo-H-recovery
 
 With the notation of [](#sec-qo-background)–[](#sec-qo-vertices), suppose $H,K\leq P$ are infinitely generated and their $\Gamma$ cosets satisfy {eq}`eq-qo-antichain`. Let $f:X_H\to X_K$ be a quasi-isometry. Identify the distinguished source vertex $V_{\Gamma_0}$ with $\Gamma$ by its labels, and identify its matched vertex $V_{y\Gamma_i}$ with $\Gamma$ by $z\mapsto y^{-1}z$ and the fixed identification $\Gamma_i\cong\Gamma$. The induced quasi-isometry $f_0:\Gamma\to\Gamma$ then satisfies
@@ -536,7 +587,7 @@ By hypothesis there are no proper coarse inclusions between the incident $H$ cos
 Put $V'=f_\#(V)$ and move $f|_V$ a uniform bounded distance into $V'$ to obtain $f_0:V\to V'$. Type preservation in {prf:ref}`cor-qo-vertices` ensures that $f_\#(W)$ is another $\Gamma$ space whenever $W\ne V$ is one. Hence $[S]\mapsto[f_0(S)]$ is a well-defined order-preserving map $\mathcal P(V)\to\mathcal P(V')$, independent of the bounded-distance choices. A coarse inverse induces its inverse, because the two compositions are a bounded distance from the identities. This order-isomorphism preserves maximality and coarse connectedness. Under the specified identification of $V'$ with $\Gamma$, its incident variable-edge endpoint sets are the cosets $gK$. Thus the class of the distinguished endpoint set $H$ maps to the class of some $gK$, as asserted.
 :::
 
-:::{prf:theorem} Geometric reflection, Theorem 6.3 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:theorem} Geometric reflection
 :label: thm-qo-reflection
 
 With the notation of [](#sec-qo-background)–[](#sec-qo-vertices), let $H,K\leq P$ be infinitely generated subgroups whose $\Gamma$ cosets satisfy {eq}`eq-qo-antichain`. If $D(H)\mathrel{\approx_{\mathrm{QI}}} D(K)$, then there is $q\in Q$ such that $qHq^{-1}$ and $K$ are commensurable as subgroups of $Q$.
@@ -554,7 +605,14 @@ $$
 \end{aligned}
 $$
 
-Thus $\theta$ is uniformly proper in the sense of §1.1 of {cite}`Schwartz1997`. All hypotheses of Theorem 1.1, pp. 177–178 of {cite}`Schwartz1997` are satisfied. The dimension is three. The pattern is symmetric: its full symmetry group $Q$ is a cocompact lattice, each axis stabiliser acts cocompactly because it contains a conjugate of $C$, and there is a single $Q$-orbit of axes. The full pattern has bounded geometry in Schwartz's sense, since the coarsely dense $\Gamma$ orbit of $o$ lies in its union. The bijection $\theta$ is uniformly proper by the common control just established. His theorem therefore supplies an isometry $q_0\in Q$ inducing $\theta$.
+Thus $\theta$ is uniformly proper in the sense of {prf:ref}`def-symmetric-pattern`. All
+hypotheses of {prf:ref}`thm-schwartz-pattern-rigidity` are satisfied. The dimension is three.
+The pattern is symmetric: its full symmetry group $Q$ is a cocompact lattice, each axis
+stabiliser acts cocompactly because it contains a conjugate of $C$, and there is a single
+$Q$-orbit of axes. The full pattern has bounded geometry in the sense of the same definition,
+since the coarsely dense $\Gamma$ orbit of $o$ lies in its union. The bijection $\theta$ is
+uniformly proper by the common control just established. The theorem therefore supplies an
+isometry $q_0\in Q$ inducing $\theta$.
 
 We check that $F$ is a bounded distance from $q_0$; this does not follow merely by choosing an ordering of each axis's two endpoints. The boundary homeomorphism
 
@@ -572,9 +630,10 @@ It follows that $q_0(Ho)\mathrel{\sim_c} g(Ko)$ in $\mathbb H^3$. The proper coc
 
 For the $E_1$ reduction we need a converse in a particular algebraic situation. Equality of the two finite indices will match the incident edge multiplicities, while exact left translations on vertex spaces keep the metric errors uniform. The following elementary gluing lemma supplies this converse without a finite-generation assumption on the edge subgroups.
 
-Recursive matching of vertex spaces has predecessors in the gluing argument of Papasoglu and Whyte for groups with infinitely many ends (Lemma 1.1 of {cite}`PapasogluWhyte2002`). We prove the required gluing statement directly, with both bridge estimates and the prescribed incoming-edge constraint made explicit.
+The vertex spaces are matched recursively. The proof gives both bridge estimates and the
+prescribed incoming-edge constraint explicitly.
 
-:::{prf:lemma} Lemma 7.1 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:lemma}
 :label: lem-qo-balanced
 
 Let $L$ be a finitely generated group and let $H,K\leq M\leq L$ satisfy
@@ -638,7 +697,12 @@ The lemma deliberately assumes a common finite-index overgroup and equality of t
 (sec-qo-shift)=
 ## The full-shift reduction
 
-Gao's coding sends an infinite subset $A$ of a countable group $G$ to $\langle gtg^{-1}:g\in A\rangle\leq G*\langle t\rangle$, where $\langle t\rangle$ is nontrivial cyclic, and reflects subset shift by subgroup conjugacy (Lemma 2, pp. 654–656 of {cite}`Gao2000`). It gives a shorter proof of the subgroup-conjugacy universality theorem of Thomas and Veličković (Theorem 7, p. 371 of {cite}`ThomasVelickovic1999`). We use the selected-basis mechanism with two choices over each coordinate. The extra requirement is that even a one-sided finite-index intersection reflect the shift orbit, as needed for geometric reflection.
+An infinite subset $A$ of a countable group $G$ is coded by the subgroup
+$\langle gtg^{-1}:g\in A\rangle$ of $G*\langle t\rangle$, where $\langle t\rangle$ is nontrivial
+cyclic. This coding reflects subset shift by subgroup conjugacy, and gives a short proof of
+{prf:ref}`thm-conjugacy-subgroups-f2`. We use the same mechanism of selected basis elements with
+two choices over each coordinate. The extra requirement is that even a one-sided finite-index
+intersection reflect the shift orbit, as needed for geometric reflection.
 
 Write $P=F(a,b,t_0,t_1)$ as in [](#sec-qo-fixed), and put $U=\langle a,b\rangle$. Let $N$ be the kernel of the retraction $P\to U$ killing $t_0,t_1$. The free-product normal form, or Schreier rewriting, gives a free basis
 
@@ -661,7 +725,7 @@ $$ (eq-qo-shift-equivariance)
 
 For a fixed element of $N$, membership in $H_x$ says that each basis letter occurring in its reduced word is selected by $x$. It therefore depends on finitely many coordinates. Elements outside $N$ never belong to $H_x$, so the map $x\mapsto H_x$ is continuous in $\operatorname{Sub}(P)$.
 
-:::{prf:lemma} Lemma 8.1 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:lemma}
 :label: lem-qo-basis-intersection
 
 Let $V,W$ be subsets of a free basis of a free group $N$, and write $J(V)=\langle V\rangle$. If
@@ -677,7 +741,7 @@ then $n\in J(V)J(W)$. Writing $n=vw$ with $v\in J(V)$ and $w\in J(W)$, the inter
 Choose a shortest reduced representative $d$ of the double coset $J(V)nJ(W)$. If $d$ is nonempty, its first letter does not belong to $V^{\pm1}$ and its last letter does not belong to $W^{\pm1}$. For any nonidentity $w\in J(W)$, the word $dwd^{-1}$ has no cancellation at the two displayed joins and begins outside $V^{\pm1}$. It cannot belong to $J(V)$. Thus a nontrivial intersection forces $d$ to be empty, giving the asserted factorisation of $n$. Intersecting the two basis-generated subgroups now gives the formula. Finally a missing basis element can be sent to $1\in\mathbb Z$, with all retained elements sent to zero; the kernel containing the smaller subgroup has infinite index.
 :::
 
-:::{prf:lemma} Lemma 8.2 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:lemma}
 :label: lem-qo-shift-algebra
 
 With the notation of [](#sec-qo-fixed) and [](#sec-qo-shift), if $p=nu\in P=N\rtimes U$ and either of the indices
@@ -701,7 +765,8 @@ For a conjugator $q\in Q$, either finite index makes the intersection infinite. 
 (sec-qo-E1)=
 ## A normalised commensurability code for $E_1$
 
-We adapt Thomas's coding of eventual equality by central quotients (§3 of {cite}`Thomas2003BLMS`), reused in Lemma 5.7 and Theorem 5.6 of {cite}`Thomas2008`. Our version uses normalised binary characters, and the central extension it needs has an elementary construction. Let
+We code eventual equality by central quotients. The code uses normalised binary characters, and
+the central extension it needs has an elementary construction. Let
 
 $$
  A=\bigoplus_{i\in\mathbb Z}\mathbb Z e_i,
@@ -759,7 +824,7 @@ $$ (eq-qo-normal-code)
 
 where $\eta:P\to T$ is the epimorphism sending $a$ to $s$, $b$ to $u_0$, and $t_0,t_1$ to the identity. The fixed coefficient $1$ distinguishes this normalisation from an arbitrary binary character. It makes every row surjective and forces distinct binary rows to contribute equal indices on both sides.
 
-:::{prf:lemma} Lemma 9.1 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:lemma}
 :label: lem-qo-normal-code
 
 With the notation of [](#sec-qo-background), [](#sec-qo-fixed) and [](#sec-qo-E1), the map $x\mapsto K_x$ is continuous, and each $K_x$ is a nontrivial infinitely generated normal subgroup of infinite index in $P$. Let $m$ denote the number of rows in which $x$ and $y$ differ, with $m=\infty$ if there are infinitely many. Then
@@ -803,7 +868,7 @@ $$
 This proves {eq}`eq-qo-common-overgroup`.
 :::
 
-:::{prf:lemma} Lemma 9.2 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:lemma}
 :label: lem-qo-normal-reflection
 
 With the notation of [](#sec-qo-background), [](#sec-qo-fixed) and [](#sec-qo-E1), the $\Gamma$ cosets of each $K_x$ satisfy {eq}`eq-qo-antichain`. If $q\in Q$ and $qK_xq^{-1}$ is commensurable with $K_y$, then $x\mathrel E_1y$.
@@ -816,7 +881,7 @@ Any one-sided finite-index intersection between $qK_xq^{-1}$ and $K_y$ is infini
 (sec-qo-reductions)=
 ## Isomorphism is strictly Borel reducible to quasi-isometry
 
-:::{prf:theorem} Theorem 1.2 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:theorem}
 :label: thm-qo-continuous
 
 With the notation of [](#sec-qo-main-results), there is an integer $d$ and continuous maps
@@ -860,7 +925,7 @@ $$
 This map is continuous. If $x\mathrel E_1y$, equations {eq}`eq-qo-common-overgroup` and {prf:ref}`lem-qo-balanced`, applied inside the fixed group $L$, give $D(K_x)\mathrel{\approx_{\mathrm{QI}}} D(K_y)$. Conversely, {prf:ref}`thm-qo-reflection` and {prf:ref}`lem-qo-normal-reflection` turn any such quasi-isometry into $x\mathrel E_1y$. This proves the second assertion of {prf:ref}`thm-qo-continuous`. The two constructions use the same $L$ and the same output marking, so their target dimension $d$ is common.
 :::
 
-:::{prf:theorem} Theorem 1.1 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:theorem}
 :label: thm-qo-main
 
 With the notation of [](#sec-qo-main-results), on the space of finitely generated marked groups,
@@ -873,15 +938,16 @@ Moreover, quasi-isometry is not Borel reducible to the orbit equivalence relatio
 :::
 
 :::{prf:proof}
-Since $\cong_{\mathrm{fg}}$ is a countable Borel relation, it reduces to $E_\infty$. Composition with $\Phi$ gives $\mathord{\cong_{\mathrm{fg}}}\mathrel{\le_B}\mathord{\mathrel{\approx_{\mathrm{QI}}}}$. If $\mathord{\mathrel{\approx_{\mathrm{QI}}}}\mathrel{\le_B}\mathord{\cong_{\mathrm{fg}}}$, composition with $\Psi$ would give $E_1\mathrel{\le_B}\mathord{\cong_{\mathrm{fg}}}\mathrel{\le_B} E_\infty$. This contradicts (Theorem 4.2 of {cite}`KechrisLouveau1997`), since $E_\infty$ is the orbit relation of the countable discrete, hence Polish, group $U$. The same theorem excludes $E_1$ from the orbit relation of every Borel Polish-group action, so composition with $\Psi$ gives the stronger final assertion.
+Since $\cong_{\mathrm{fg}}$ is a countable Borel relation, it reduces to $E_\infty$. Composition with $\Phi$ gives $\mathord{\cong_{\mathrm{fg}}}\mathrel{\le_B}\mathord{\mathrel{\approx_{\mathrm{QI}}}}$. If $\mathord{\mathrel{\approx_{\mathrm{QI}}}}\mathrel{\le_B}\mathord{\cong_{\mathrm{fg}}}$, composition with $\Psi$ would give $E_1\mathrel{\le_B}\mathord{\cong_{\mathrm{fg}}}\mathrel{\le_B} E_\infty$. This contradicts {prf:ref}`thm-e1-orbit`, since $E_\infty$ is the orbit relation of the countable discrete, hence Polish, group $U$. The same theorem excludes $E_1$ from the orbit relation of every Borel Polish-group action, so composition with $\Psi$ gives the stronger final assertion.
 :::
 
 (sec-qo-consequences)=
 ## Consequences and the remaining comparisons
 
-The $E_1$ lower bound gives an immediate answer to the isomorphism-class selection question accompanying Thomas's complexity conjectures. Thomas stated this as Conjecture 4.1 in §4, p. 907 of {cite}`Thomas2009`, and repeated it as Conjecture 2.6 in {cite}`Thomas2026`. The following corollary formalises that selection question.
+The $E_1$ lower bound gives an immediate answer to the question whether isomorphism classes can
+be selected in a Borel way. The following corollary formalises that selection question.
 
-:::{prf:corollary} Corollary 10.1 of {cite}`LupiniQuasiIsometry2026`
+:::{prf:corollary}
 :label: cor-qo-nonselection
 
 With the notation of [](#sec-qo-main-results), there is no Borel map $\sigma:\mathcal G\to\mathcal G$ such that
@@ -898,27 +964,26 @@ $$
 Such a map would be a reduction from quasi-isometry to isomorphism. The forward implication is assumed; the reverse follows because isomorphic outputs are quasi-isometric and each output is quasi-isometric to its input. This contradicts {prf:ref}`thm-qo-main`.
 :::
 
-This proves the cited nonselection conjecture. More generally, the main theorem rules out classification by the orbit relation of any Borel Polish-group action, including isomorphism of countable structures. It does not settle the stronger question of choosing a virtual-isomorphism class inside each quasi-isometry class (Conjecture 4.2 of {cite}`Thomas2009`), Conjecture 2.5 of {cite}`Thomas2026`.
+More generally, {prf:ref}`thm-qo-main` rules out classification by the orbit relation of any
+Borel Polish-group action, including isomorphism of countable structures. It does not settle the
+stronger question whether a virtual-isomorphism class can be chosen in a Borel way inside each
+quasi-isometry class; {prf:ref}`cor-qk-answers` answers it negatively.
 
 (sec-qk-main-results)=
 ## Quasi-isometry and virtual isomorphism
 
-This subsection and the four that follow prove, following the paper of
-LogicArtificialis {cite}`LupiniQIKsigma2026` in its second version, of 28 November
-2026, deposited on Zenodo, that quasi-isometry of finitely generated groups is a
-universal $K_\sigma$ equivalence relation ({prf:ref}`thm-qk-universal`), that
-virtual isomorphism is strictly Borel reducible to it, by a continuous reduction
-({prf:ref}`thm-qk-vi`), and that no Borel map selects a virtual-isomorphism class,
-or an isomorphism class, within each quasi-isometry class
-({prf:ref}`cor-qk-answers`). These answer Thomas's universality conjecture, his
-question whether virtual isomorphism is strictly Borel reducible to quasi-isometry,
-and his non-selection conjectures ({prf:ref}`rem-quasi-isometry-problems`). The
-paper has not been refereed. Its Section 6, a second proof of the non-selection
-theorem, and its Sections 7 and 8, on the Borel degree of virtual isomorphism and its
-relation to the summable ideal, are not used here. These subsections fix their own
-conventions in [](#sec-qk-prelim).
+This subsection and the four that follow prove that quasi-isometry of finitely generated groups
+is a universal $K_\sigma$ equivalence relation ({prf:ref}`thm-qk-universal`), that virtual
+isomorphism is strictly Borel reducible to it, by a continuous reduction ({prf:ref}`thm-qk-vi`),
+and that no Borel map selects a virtual-isomorphism class, or an isomorphism class, within each
+quasi-isometry class ({prf:ref}`cor-qk-answers`).{prf:ref}`rem-quasi-isometry-problems` compares
+the three relations. These subsections fix their own conventions in [](#sec-qk-prelim).
 
-A finitely generated group carries a word metric that is well defined up to bi-Lipschitz equivalence, and Gromov's programme classifies such groups by the large-scale geometry of these metrics. The coarsest natural notion of sameness is *quasi-isometry*. Two finitely generated groups $G$ and $H$ are quasi-isometric, written $G\mathrel{\simeq_{\mathrm{QI}}} H$, if there are a map $\varphi\colon G\to H$ and constants $\lambda\ge1$, $\epsilon\ge0$ with
+A finitely generated group carries a word metric that is well defined up to bi-Lipschitz
+equivalence, and geometric group theory classifies such groups by the large-scale geometry of
+these metrics. The coarsest natural notion of sameness is *quasi-isometry*. Two finitely
+generated groups $G$ and $H$ are quasi-isometric, written $G\mathrel{\simeq_{\mathrm{QI}}} H$,
+if there are a map $\varphi\colon G\to H$ and constants $\lambda\ge1$, $\epsilon\ge0$ with
 
 $$
  \lambda^{-1}d_G(x,y)-\epsilon\le d_H(\varphi(x),\varphi(y))\le\lambda d_G(x,y)+\epsilon
@@ -930,35 +995,83 @@ $$
  {\cong}\ \subseteq\ {\mathrel{\simeq_{\mathrm{VI}}}}\ \subseteq\ {\mathrel{\simeq_{\mathrm{QI}}}}.
 $$
 
-Let $\mathcal G_d$ be the compact space of normal subgroups of the free group $F_d$ with ordered basis; a normal subgroup $N$ represents the marked group $F_d/N$, and a basic neighbourhood prescribes finitely many relations and nonrelations. The space of finitely generated marked groups is $\mathcal G=\bigsqcup_{d\ge1}\mathcal G_d$, and we compare marked groups through their underlying groups. If $E$ and $F$ are equivalence relations on standard Borel spaces $X$ and $Y$, then $E\mathrel{\le_B} F$ means that there is a Borel map $f\colon X\to Y$ with $x\mathrel Ey\Leftrightarrow f(x)\mathrel Ff(y)$, and $E\mathrel{<_B} F$ means $E\mathrel{\le_B} F$ and $F\mathrel{\not\le_B} E$. An equivalence relation on a Polish space is *$K_\sigma$* if it is a countable union of compact subsets of the square; it is a *universal $K_\sigma$ equivalence relation* if moreover every $K_\sigma$ equivalence relation on a Polish space is Borel reducible to it. Rosendal showed that the relation
+Let $\mathcal G_d$ be the compact space of normal subgroups of the free group $F_d$ with ordered
+basis; a normal subgroup $N$ represents the marked group $F_d/N$, and a basic neighbourhood
+prescribes finitely many relations and nonrelations. The space of finitely generated marked
+groups is $\mathcal G=\bigsqcup_{d\ge1}\mathcal G_d$, and we compare marked groups through their
+underlying groups. If $E$ and $F$ are equivalence relations on standard Borel spaces $X$ and
+$Y$, then $E\mathrel{\le_B} F$ means that there is a Borel map $f\colon X\to Y$ with
+$x\mathrel Ey\Leftrightarrow f(x)\mathrel Ff(y)$, and $E\mathrel{<_B} F$ means
+$E\mathrel{\le_B} F$ and $F\mathrel{\not\le_B} E$. An equivalence relation on a Polish space is
+*$K_\sigma$* if it is a countable union of compact subsets of the square; it is a *universal
+$K_\sigma$ equivalence relation* if moreover every $K_\sigma$ equivalence relation on a Polish
+space is Borel reducible to it. The relation
 
 $$
  x\mathrel{E_{\mathrm{bd}}}y\quad\Longleftrightarrow\quad \sup_{i\ge1}|x_i-y_i|<\infty
  \qquad\Bigl(x,y\in X_{\mathrm{bd}}=\prod_{i\ge1}\{0,\ldots,i\}\Bigr)
 $$
 
-of bounded coordinate difference is universal $K_\sigma$ (Theorem 17, Definition 18 and Proposition 19, pp. 1333–1335 of {cite}`Rosendal2005`). His coordinate sets are $\{0,\ldots,i-1\}$. Dropping the one-point first coordinate and reindexing gives the displayed model. The coordinatewise translation $x_i\mapsto x_i-1$ takes the convention in Definition 4.1 and Theorem 4.2, p. 290 of {cite}`Thomas2008` to Rosendal's model.
+of bounded coordinate difference is universal $K_\sigma$ by {prf:ref}`thm-rosendal`. The
+coordinate sets of that theorem are $\{0,\ldots,i-1\}$. Dropping the one-point first coordinate
+and reindexing gives the displayed model. If the coordinate sets are $\{1,\ldots,i\}$ instead,
+the coordinatewise translation $x_i\mapsto x_i-1$ gives the model of that theorem.
 
 (sec-qk-prelim)=
 ## Preliminaries
 
-This section fixes conventions and proves two geometric tools used in [](#sec-qk-universal) and [](#sec-qk-vi-reduction), and in Section 6 of {cite}`LupiniQIKsigma2026`. The first, {prf:ref}`thm-qk-confinement`, confines quasi-isometric embeddings of high-dimensional manifolds into trees of spaces whose edge spaces are coarsely low-dimensional. The coarse separation input develops the method of Mosher, Sageev and Whyte (Proposition 3.7 and Lemma 3.8, pp. 36–37 of {cite}`MosherSageevWhyte2011`) and applies to midpoint fibres that may be disconnected. The orientation of the tree follows the argument of Papasoglu and Whyte for bounded edge spaces (Lemma 3.2 of {cite}`PapasogluWhyte2002`). The domain is an admissible manifold homeomorphic to $\mathbb R^n$, with $n\ge3$. The midpoint fibres are uniformly coarsely equivalent to subsets of finitely many admissible models of dimension at most $n-2$. The second, {prf:ref}`lem-qk-pattern-rigidity`, recovers an isometry of $\mathbb H^3$ from a quasi-isometry that permutes a symmetric pattern of geodesics, combining Schwartz's theorem with a boundary argument.
+This section fixes conventions and proves two geometric tools used in [](#sec-qk-universal) and
+[](#sec-qk-vi-reduction). The first, {prf:ref}`thm-qk-confinement`, confines quasi-isometric
+embeddings of high-dimensional manifolds into trees of spaces whose edge spaces are coarsely
+low-dimensional. The coarse separation input applies to midpoint fibres that may be
+disconnected. The domain is an admissible manifold homeomorphic to $\mathbb R^n$, with $n\ge3$.
+The midpoint fibres are uniformly coarsely equivalent to subsets of finitely many admissible
+models of dimension at most $n-2$. The second, {prf:ref}`lem-qk-pattern-rigidity`, recovers an
+isometry of $\mathbb H^3$ from a quasi-isometry that permutes a symmetric pattern of geodesics,
+combining {prf:ref}`thm-schwartz-pattern-rigidity` with a boundary argument.
 
 (sec-qk-marked)=
 ### Marked groups and Borel reducibility
 
-We use the space $\mathcal G=\bigsqcup_{d\ge1}\mathcal G_d$ of marked groups of [](#sec-qk-main-results). Trivial and repeated entries in a marking are allowed. The trivial group occurs in each $\mathcal G_d$, and every finite group occurs in some $\mathcal G_d$ and in every higher component by padding its marking. A Borel map defined on each $\mathcal G_d$ is Borel on $\mathcal G$, and a map that is continuous on each $\mathcal G_d$ is continuous on $\mathcal G$. Isomorphism, virtual isomorphism and quasi-isometry compare the underlying groups. Thomas works in the space of infinite finitely generated groups with universe $\mathbb N$ (pp. 777–778 of {cite}`Thomas2003BLMS`); to obtain a marking, choose the first generating tuple in a fixed enumeration of finite tuples and take its relation kernel. Conversely, enumerate the elements of an infinite marked quotient by their shortlex-least word representatives and transport the group law to $\mathbb N$. Generation is Borel because each element must be the value of some word in the tuple. The tests for least word representatives and multiplication use membership in the relation kernel. Both maps are thus Borel and preserve the isomorphism type of the underlying group, so they preserve and reflect all three relations. For each relation, adjoining the finite marked groups leaves its Borel degree unchanged. Indeed, finite groups form countably many classes disjoint from the infinite-group locus, and these classes can be absorbed into a sequence of pairwise distinct classes there, for example the classes of the groups $\mathbb Z^n$, $n\ge1$. To do this, send the classes in the sequence and the finite-group classes to distinct representatives in the sequence, and use the identity elsewhere. Thus the Borel degree comparisons apply in both codings. All continuity statements refer to the marked-group topology.
+We use the space $\mathcal G=\bigsqcup_{d\ge1}\mathcal G_d$ of marked groups of
+[](#sec-qk-main-results). Trivial and repeated entries in a marking are allowed. The trivial
+group occurs in each $\mathcal G_d$, and every finite group occurs in some $\mathcal G_d$ and in
+every higher component by padding its marking. A Borel map defined on each $\mathcal G_d$ is
+Borel on $\mathcal G$, and a map that is continuous on each $\mathcal G_d$ is continuous on
+$\mathcal G$. Isomorphism, virtual isomorphism and quasi-isometry compare the underlying groups.
+The space of {prf:ref}`def-fg-groups-space` consists of infinite finitely generated groups with
+universe $\mathbb N$; to obtain a marking, choose the first generating tuple in a fixed
+enumeration of finite tuples and take its relation kernel. Conversely, enumerate the elements of
+an infinite marked quotient by their shortlex-least word representatives and transport the group
+law to $\mathbb N$. Generation is Borel because each element must be the value of some word in
+the tuple. The tests for least word representatives and multiplication use membership in the
+relation kernel. Both maps are thus Borel and preserve the isomorphism type of the underlying
+group, so they preserve and reflect all three relations. For each relation, adjoining the finite
+marked groups leaves its Borel degree unchanged. Indeed, finite groups form countably many
+classes disjoint from the infinite-group locus, and these classes can be absorbed into a
+sequence of pairwise distinct classes there, for example the classes of the groups
+$\mathbb Z^n$, $n\ge1$. To do this, send the classes in the sequence and the finite-group
+classes to distinct representatives in the sequence, and use the identity elsewhere. Thus the
+Borel degree comparisons apply in both codings. All continuity statements refer to the
+marked-group topology.
 
-It is often convenient to stabilise markings. Let $A=F(x_1,x_2,\ldots)$ and let $p_d\colon A\to F_d$ kill $x_j$ for $j>d$. Then $N\mapsto p_d^{-1}(N)$ is a homeomorphism of $\mathcal G_d$ onto a closed subset $\mathcal A_d$ of the space of subgroups of $A$, and $\mathcal A=\bigcup_d\mathcal A_d$ is the space of normal subgroups of $A$ that contain all but finitely many of the $x_j$ (Section 2 of {cite}`Thomas2008`). For such $N$ the quotient $A/N$ is the underlying group of the corresponding marked group, and every $N\in\mathcal A$ is infinite.
+It is often convenient to stabilise markings. Let $A=F(x_1,x_2,\ldots)$ and let $p_d\colon A\to F_d$ kill $x_j$ for $j>d$. Then $N\mapsto p_d^{-1}(N)$ is a homeomorphism of $\mathcal G_d$ onto a closed subset $\mathcal A_d$ of the space of subgroups of $A$, and $\mathcal A=\bigcup_d\mathcal A_d$ is the space of normal subgroups of $A$ that contain all but finitely many of the $x_j$. For such $N$ the quotient $A/N$ is the underlying group of the corresponding marked group, and every $N\in\mathcal A$ is infinite.
 
-Two subgroups $U,V$ of a group are *commensurable*, written $U\mathrel{\sim_{\mathrm{com}}} V$, if $U\cap V$ has finite index in both. Two groups are *abstractly commensurable* if they have isomorphic finite-index subgroups. Thomas proved that abstract commensurability is a countable Borel equivalence relation on $\mathcal G$ (proof of Theorem 1.1, p. 903 of {cite}`Thomas2009`). We write $E_1$ for eventual equality on $(2^\mathbb N)^\mathbb N$ and $E_\infty$ for the orbit relation of the shift action of $F_2$ on $2^{F_2}$. By Kechris and Louveau, $E_1$ is not Borel reducible to any countable Borel equivalence relation (Proposition 1.4, p. 220 of {cite}`KechrisLouveau1997`); a Borel equivalence relation is *hypersmooth* if it is an increasing union of smooth Borel equivalence relations, equivalently if it is Borel reducible to $E_1$ (Proposition 1.3, p. 220 of {cite}`KechrisLouveau1997`).
+Two subgroups $U,V$ of a group are *commensurable*, written $U\mathrel{\sim_{\mathrm{com}}} V$,
+if $U\cap V$ has finite index in both. Two groups are *abstractly commensurable* if they have
+isomorphic finite-index subgroups. Abstract commensurability is a countable Borel equivalence
+relation on $\mathcal G$. We write $E_1$ for eventual equality on $(2^\mathbb N)^\mathbb N$ and
+$E_\infty$ for the orbit relation of the shift action of $F_2$ on $2^{F_2}$. By
+{prf:ref}`thm-e1-orbit`, $E_1$ is not Borel reducible to any countable Borel equivalence
+relation; a Borel equivalence relation is *hypersmooth* if it is an increasing union of smooth
+Borel equivalence relations, equivalently if it is Borel reducible to $E_1$.
 
 (sec-qk-coarse)=
 ### Coarse conventions
 
 Word metrics are left invariant and come from finite symmetric generating sets. A map $f\colon X\to Y$ is a *$(\lambda,\epsilon)$ quasi-isometric embedding* if $\lambda^{-1}d(x,x')-\epsilon\le d(f(x),f(x'))\le\lambda d(x,x')+\epsilon$, and a quasi-isometry if moreover its image is $\epsilon$-dense. We write $N_r(S)$ for the closed $r$-neighbourhood of $S$, $S\mathrel{\preccurlyeq_c} T$ if $S\subseteq N_r(T)$ for some $r<\infty$, and $S\mathrel{\sim_c} T$ if $S$ and $T$ have finite Hausdorff distance $d_{\mathrm H}(S,T)$. Subsets and subgroups carry the metric induced from the ambient space; in particular, no word metric is assigned to an infinitely generated subgroup.
 
-:::{prf:lemma} Lemma 2.1 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-coarse-index
 
 With the notation of [](#sec-qk-marked) and [](#sec-qk-coarse), for subgroups $U,V$ of a finitely generated group, $U\mathrel{\preccurlyeq_c} V$ if and only if $[U:U\cap V]<\infty$. Consequently $U\mathrel{\sim_c} V$ if and only if $U\mathrel{\sim_{\mathrm{com}}} V$. For every fixed $g$, the sets $gV$ and $gVg^{-1}$ have finite Hausdorff distance.
@@ -973,11 +1086,18 @@ A *coarse equivalence* between metric spaces $S$ and $S'$ consists of maps $\var
 (sec-qk-nonseparation)=
 ### Coarse nonseparation
 
-We call a metric space *admissible* if it is CAT(0) and has a locally finite triangulation invariant under a cocompact group of isometries. The spaces $\mathbb H^3\times\mathbb R^k$ for $k\ge0$, the spaces $\mathbb R^k$, and the regular Cayley trees used below are admissible. The dimension is that of the triangulation. These spaces are proper. Indeed, local compactness and cocompactness give a uniform radius of relatively compact balls, hence completeness, and the locally compact length-space version of Hopf–Rinow gives properness. Cocompactness and local finiteness then give a uniform bound on simplex diameters and, for each radius, on the number of simplices that meet a ball of that radius.
+We call a metric space *admissible* if it is CAT(0) and has a locally finite triangulation
+invariant under a cocompact group of isometries. The spaces $\mathbb H^3\times\mathbb R^k$ for
+$k\ge0$, the spaces $\mathbb R^k$, and the regular Cayley trees used below are admissible. The
+dimension is that of the triangulation. These spaces are proper. Indeed, local compactness and
+cocompactness give a uniform radius of relatively compact balls, hence completeness, and the
+Hopf–Rinow theorem for locally compact length spaces gives properness. Cocompactness and local
+finiteness then give a uniform bound on simplex diameters and, for each radius, on the number of
+simplices that meet a ball of that radius.
 
 A vertex map that sends adjacent vertices within distance $\rho$ of one another extends continuously over the complex. Inductively extend over each simplex by coning the map on its boundary to the image of one of its vertices. Geodesics in the target vary continuously with their endpoints, and the image of each simplex lies in the closed convex hull of its vertex images. In particular it lies in the ball of radius $\rho$ about any one of those images.
 
-:::{prf:lemma} Lemma 2.2 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-nonseparation
 
 With the notation of [](#sec-qk-coarse) and [](#sec-qk-nonseparation), let $Y$ be an admissible manifold homeomorphic to $\mathbb R^n$, with $n\ge3$, and let $Z$ be an admissible space of dimension at most $n-2$. Suppose $S\subseteq Y$ is coarsely equivalent to a subset of $Z$ with control data $c$. For every $r\ge0$ there is $R\ge r$, depending only on $r$, $c$, $Y$ and $Z$, such that $Y\setminus N_R(S)$ lies in a single path component of $Y\setminus N_r(S)$; this component contains points arbitrarily far from $S$. Moreover, there is no coarse embedding of $Y$ into an admissible space of dimension less than $n$.
@@ -986,9 +1106,13 @@ With the notation of [](#sec-qk-coarse) and [](#sec-qk-nonseparation), let $Y$ b
 :::{prf:proof}
 For the construction below let $S\subseteq Y$ be nonempty and coarsely equivalent to a subset of an admissible space $Z$ of any dimension. Let $K_s$ be the subcomplex formed by the closed simplices meeting $N_s(S)$ and their faces. If $\delta$ bounds the simplex diameters, then $N_s(S)\subseteq K_s\subseteq N_{s+\delta}(S)$. Use the coarse maps $\varphi\colon S\to Z$ and $\psi\colon\varphi(S)\to S$. At every vertex of $K_s$, choose a point of $S$ within $s+\delta+1$ and apply $\varphi$. Images of adjacent vertices are at distance at most $\rho_+(2s+3\delta+2)$. The simplicial extension described above gives a continuous map $\alpha\colon K_s\to Z$ with image in a controlled neighbourhood of $\varphi(S)$. The lower control $\rho_-$ bounds the distance between points with images in a bounded set, so $\alpha$ is proper. Let $L\subseteq Z$ be the subcomplex formed by the simplices meeting that neighbourhood and their faces. At its vertices, choose nearby points of $\varphi(S)$ and apply $\psi$. This gives a proper continuous map $\beta\colon L\to Y$ with image in a controlled neighbourhood of $S$. The composite $\beta\alpha$ moves each point of $K_s$ by a uniformly bounded amount. The geodesic homotopy to the inclusion is proper and has image in $K_{s'}$ for a controlled $s'\ge s$.
 
-Proper maps and proper homotopies extend to the one-point compactifications. The finite subcomplexes in an exhaustion of $L$, together with the compactification point, form a countable closed cover of the compact metrizable space $L^+$. The countable closed sum theorem for covering dimension (Theorem 3.1.8, p. 212 of {cite}`Engelking1978`) gives $\dim L^+\le\dim L$, so $L^+$ has no Čech cohomology in higher degrees. In particular, there is no coarse embedding of $Y$ into an admissible space of dimension less than $n$. Indeed, a coarse embedding is a coarse equivalence onto its image. Applying the construction with $S=Y$, and hence $K_s=K_{s'}=Y$, would factor the identity on $Y^+=S^n$ up to homotopy through the compactification of a complex of dimension less than $n$. This contradicts $\check H^n(S^n;\mathbb Z)\cong\mathbb Z$.
+Proper maps and proper homotopies extend to the one-point compactifications. The finite subcomplexes in an exhaustion of $L$, together with the compactification point, form a countable closed cover of the compact metrizable space $L^+$. The countable closed sum theorem for covering dimension gives $\dim L^+\le\dim L$, so $L^+$ has no Čech cohomology in higher degrees. In particular, there is no coarse embedding of $Y$ into an admissible space of dimension less than $n$. Indeed, a coarse embedding is a coarse equivalence onto its image. Applying the construction with $S=Y$, and hence $K_s=K_{s'}=Y$, would factor the identity on $Y^+=S^n$ up to homotopy through the compactification of a complex of dimension less than $n$. This contradicts $\check H^n(S^n;\mathbb Z)\cong\mathbb Z$.
 
-Under the dimension bound $\dim Z\le n-2$ the same factorisation makes the restriction $\check H^{n-1}(K_{s'}^+;\mathbb Z)\to\check H^{n-1}(K_s^+;\mathbb Z)$ zero. Also, $S$ cannot be coarsely dense in $Y$, for otherwise $Y$ would coarsely embed in $Z$ by choosing a nearby point of $S$ first. Hence $K_s^+$ and $K_{s'}^+$ are proper subsets of $S^n$. Alexander duality for compact subsets of $S^n$, in the Čech form of Theorem 3.44 and the discussion on pp. 254–257 of {cite}`Hatcher2002`, gives the zero map
+Under the dimension bound $\dim Z\le n-2$ the same factorisation makes the restriction
+$\check H^{n-1}(K_{s'}^+;\mathbb Z)\to\check H^{n-1}(K_s^+;\mathbb Z)$ zero. Also, $S$ cannot be
+coarsely dense in $Y$, for otherwise $Y$ would coarsely embed in $Z$ by choosing a nearby point
+of $S$ first. Hence $K_s^+$ and $K_{s'}^+$ are proper subsets of $S^n$. Alexander duality for
+compact subsets of $S^n$, in the form for Čech cohomology, gives the zero map
 
 $$
  \widetilde H_0(Y\setminus K_{s'};\mathbb Z)\longrightarrow
@@ -1003,7 +1127,7 @@ Thus $Y\setminus K_{s'}$ lies in one path component of $Y\setminus K_s$. Taking 
 
 The graphs that model our groups have the following structure. A *tree of spaces* is a connected metric graph $X$ whose edges have length one, together with a simplicial tree $T$ and a $1$-Lipschitz map $p\colon X\to T$ that maps vertices to vertices and maps each edge of $X$ either to a vertex or isometrically onto an edge. For a vertex $v$ of $T$, the *vertex subset* $X_v$ is the set of vertices of $X$ over $v$, with the metric induced from $X$; it need not be connected. For an edge $e$ of $T$ with midpoint $m_e$, the *midpoint fibre* is $E_e=p^{-1}(m_e)$. Its complement is the disjoint union of the two open sets $p^{-1}(T_\pm)$, where $T_\pm$ are the components of $T\setminus\{m_e\}$, and every path from one of these *sides* to the other meets $E_e$.
 
-:::{prf:lemma} Cut observation, Lemma 2.3 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma} Cut observation
 :label: lem-qk-cut
 
 With the notation of [](#sec-qk-trees-of-spaces), let $u\ne w$ be vertices of $T$. If a subset $S\subseteq X$ lies within distance $r$ of both $X_u$ and $X_w$, then $S$ lies within distance $r$ of the midpoint fibre of every edge on the geodesic from $u$ to $w$.
@@ -1013,7 +1137,7 @@ With the notation of [](#sec-qk-trees-of-spaces), let $u\ne w$ be vertices of $T
 Fix $s\in S$ and $\eta>0$. There are paths of length less than $r+\eta$ from $s$ to $X_u$ and to $X_w$. As $u,w$ lie on opposite sides of $m_e$ for every $e$ on $[u,w]$, at least one path meets $E_e$. Thus $d(s,E_e)\le r$ by taking the infimum over $\eta>0$.
 :::
 
-:::{prf:theorem} Confinement, Theorem 2.4 of {cite}`LupiniQIKsigma2026`
+:::{prf:theorem} Confinement
 :label: thm-qk-confinement
 
 With the notation of [](#sec-qk-coarse)–[](#sec-qk-trees-of-spaces), let $X$ be a tree of spaces, and suppose that every midpoint fibre, with its induced metric, is coarsely equivalent to a subset of one of finitely many admissible spaces $Z_1,\ldots,Z_k$, with control data independent of the fibre. Let $Y$ be an admissible manifold homeomorphic to $\mathbb R^n$ with $n\ge3$ and $n\ge\max_j\dim Z_j+2$. For all $\lambda,\epsilon$ there is $D$, depending only on $\lambda,\epsilon$, $Y$, the spaces $Z_j$ and the control data, such that every $(\lambda,\epsilon)$ quasi-isometric embedding $F\colon Y\to X$ satisfies $F(Y)\subseteq N_D(X_v)$ for a vertex $v$ of $T$. The vertex $v$ is unique: $F(Y)$ is not contained in a finite neighbourhood of $X_w$ for any $w\ne v$.
@@ -1040,7 +1164,7 @@ If an image point projects to $v$ or to the segment from $v$ to the midpoint of 
 
 Let $\Gamma_0<\operatorname{Isom}(\mathbb H^3)$ be a torsion-free uniform lattice, $c\in\Gamma_0$ a nontrivial element, $\ell$ its axis and $C=\operatorname{Stab}_{\Gamma_0}(\ell)$, which is infinite cyclic. The *pattern* of $\ell$ is $\mathcal J=\{g\ell:g\in\Gamma_0\}$, and $Q=\operatorname{Isom}(\mathbb H^3,\mathcal J)$ is its setwise stabiliser. Fix $o\in\ell$ and identify $\Gamma_0$ with the orbit $\Gamma_0o$; by the Švarc–Milnor lemma this is a quasi-isometry for any word metric.
 
-:::{prf:lemma} Lemma 2.5 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-pattern-group
 
 With the notation of [](#sec-qk-patterns), the group $Q$ is discrete and contains $\Gamma_0$ with finite index. The map $gC\mapsto g\ell$ is a bijection from left cosets of $C$ onto $\mathcal J$, and $d_{\mathrm H}(gC\cdot o,g\ell)$ is bounded independently of $g$.
@@ -1050,14 +1174,14 @@ With the notation of [](#sec-qk-patterns), the group $Q$ is discrete and contain
 The pattern is locally finite: a compact segment of $\ell$ is a fundamental domain for $C$, and only finitely many translates of it meet a given compact set. Hence $Q$ is closed, and its identity component preserves every axis and fixes both endpoints of each. The endpoints of axes in $\mathcal J$ form a $\Gamma_0$-invariant subset of the sphere at infinity, which is dense because $\Gamma_0$ acts minimally on the sphere. An isometry fixing a dense set of boundary points is the identity, so the identity component is trivial and $Q$ is discrete. A discrete group containing a uniform lattice contains it with finite index. The bijection follows from $C=\operatorname{Stab}_{\Gamma_0}(\ell)$, and the Hausdorff bound from the cocompactness of $C$ on $\ell$.
 :::
 
-:::{prf:lemma} Lemma 2.6 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-pattern-rigidity
 
 With the notation of [](#sec-qk-patterns), let $f_0\colon\Gamma_0\to\Gamma_0$ be a quasi-isometry. Suppose there are $M<\infty$ and a bijection $\theta$ of $\Gamma_0/C$ with $d_{\mathrm H}(f_0(gC),\theta(gC))\le M$ for all $g\in\Gamma_0$, the Hausdorff distance being taken in a word metric. Then there is $q\in Q$ such that $\sup_{g\in\Gamma_0}d(f_0(g)o,q\,go)<\infty$ and $q(g\ell)$ is the axis corresponding to $\theta(gC)$ for every $g$.
 :::
 
 :::{prf:proof}
-Extend the orbit map of $f_0$ to a quasi-isometry $F\colon\mathbb H^3\to\mathbb H^3$ by bounded-distance choices from the orbit net, and let $\bar\theta$ be the bijection of $\mathcal J$ induced by $\theta$ through {prf:ref}`lem-qk-pattern-group`. Then $d_{\mathrm H}(F(\ell_1),\bar\theta(\ell_1))\le M'$ for all $\ell_1\in\mathcal J$ and a fixed $M'$. The pattern is symmetric in the sense of Schwartz (p. 177 of {cite}`Schwartz1997`): by {prf:ref}`lem-qk-pattern-group` its symmetry group is a cocompact lattice, each axis stabiliser contains a conjugate of $C$ and acts cocompactly on its axis, and $\Gamma_0$ acts transitively on $\mathcal J$. It has bounded geometry, since the orbit $\Gamma_0o$ lies in its union and is coarsely dense. If $F$ has constants $(\lambda,\epsilon)$, the infimal distances $\delta$ between axes satisfy
+Extend the orbit map of $f_0$ to a quasi-isometry $F\colon\mathbb H^3\to\mathbb H^3$ by bounded-distance choices from the orbit net, and let $\bar\theta$ be the bijection of $\mathcal J$ induced by $\theta$ through {prf:ref}`lem-qk-pattern-group`. Then $d_{\mathrm H}(F(\ell_1),\bar\theta(\ell_1))\le M'$ for all $\ell_1\in\mathcal J$ and a fixed $M'$. The pattern is symmetric in the sense of {prf:ref}`def-symmetric-pattern`: by {prf:ref}`lem-qk-pattern-group` its symmetry group is a cocompact lattice, each axis stabiliser contains a conjugate of $C$ and acts cocompactly on its axis, and $\Gamma_0$ acts transitively on $\mathcal J$. It has bounded geometry, since the orbit $\Gamma_0o$ lies in its union and is coarsely dense. If $F$ has constants $(\lambda,\epsilon)$, the infimal distances $\delta$ between axes satisfy
 
 $$
  \delta(\bar\theta\ell_1,\bar\theta\ell_2)\le\lambda\delta(\ell_1,\ell_2)+\epsilon+2M',
@@ -1065,7 +1189,9 @@ $$
  \delta(\ell_1,\ell_2)\le\lambda\bigl(\delta(\bar\theta\ell_1,\bar\theta\ell_2)+\epsilon+2M'\bigr),
 $$
 
-so $\bar\theta$ is uniformly proper in the sense of Section 1.1, pp. 177–178 of {cite}`Schwartz1997`. By Theorem 1.1, p. 178 of {cite}`Schwartz1997`, $\bar\theta$ is induced by an isometry $q$, which preserves $\mathcal J$ and so lies in $Q$.
+so $\bar\theta$ is uniformly proper in the sense of that definition. By
+{prf:ref}`thm-schwartz-pattern-rigidity`, $\bar\theta$ is induced by an isometry $q$, which
+preserves $\mathcal J$ and so lies in $Q$.
 
 It remains to show that $F$ is a bounded distance from $q$. The quasi-isometry $q^{-1}F$ moves each axis of $\mathcal J$ within bounded Hausdorff distance of itself, so its boundary homeomorphism $h$ preserves each unordered pair of endpoints of an axis. Let $\gamma\in\Gamma_0$ be nontrivial with attracting and repelling fixed points $\gamma^\pm$, and choose an axis $\ell_1\in\mathcal J$ with both endpoints different from $\gamma^-$. Both endpoints of $\gamma^k\ell_1\in\mathcal J$ converge to $\gamma^+$, and $h$ preserves their endpoint pairs, so $h(\gamma^+)=\gamma^+$ by continuity. Attracting fixed points of elements of $\Gamma_0$ are dense in the sphere, hence $h$ is the identity. For every $u\in\mathbb H^3$ choose two perpendicular geodesics through $u$. Their images under $q^{-1}F$ are uniform quasigeodesics with the same endpoints, so by quasigeodesic stability $q^{-1}F(u)$ lies within a constant $M''$ of both geodesics, depending only on $(\lambda,\epsilon)$. If $u'$ is the projection of $q^{-1}F(u)$ to the first geodesic, perpendicularity gives $d(u',u)\le 2M''$, so $d(q^{-1}F(u),u)\le3M''$.
 :::
@@ -1088,7 +1214,7 @@ $$
 
 the product being taken in increasing order of $l$. Let $N\lhd F$ be the normal closure of $\{r_i,s_i:i\ge1\}$ and write $L_u=|u|_F$ for the length of a relator $u$; thus $L_{w_j}=10000j+5150$.
 
-:::{prf:lemma} Lemma 3.1 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-presentation
 
 With the notation of [](#sec-qk-main-results) and [](#sec-qk-presentation), the symmetrised closure of $\{w_j:j\ge1\}$ satisfies $C'(1/12)$. No $w_j$ is a proper power, and no two distinct $w_j$ are conjugate or inverse-conjugate in $F$.
@@ -1098,9 +1224,16 @@ With the notation of [](#sec-qk-main-results) and [](#sec-qk-presentation), the 
 The words $w_j$ are positive, and the $b$-runs of $w_j$ have the pairwise distinct lengths $100j+1,\ldots,100j+100$; runs of different relators have different lengths. A common subword of two cyclic permutations of relators or their inverses lies in two positive or in two negative words. If it contains two occurrences of $a^{\pm1}$, it contains a complete $b$-run between them, whose length determines the relator and the position; the two cyclic permutations then coincide. Hence a piece contains at most one occurrence of $a^{\pm1}$ and has length at most $2(100j+100)+1<L_{w_j}/12$ in $w_j$. The distinct run lengths also show that $w_j$ is not a proper power and that distinct relators are not cyclic permutations of one another or of their inverses.
 :::
 
-We use two standard consequences of {prf:ref}`lem-qk-presentation`. Greendlinger's lemma gives an ordinary subword of a cyclic permutation of some $w_j^{\pm1}$ of length greater than $(1-3/12)L_{w_j}$ in every nontrivial freely reduced word of $N$ (Chapter V, Theorem 4.4, p. 249 of {cite}`LyndonSchupp2001`). The presentation complex is also aspherical. The original relator list is concise, since no two distinct defining relators are conjugate up to inversion, and none is a proper power. Its $C'(1/12)$ condition implies $C(6)$. Under these hypotheses the classical presentation is a graphical $C(6)$ presentation with the same presentation complex, and Gruber's theorem gives asphericity for the whole complex, including an infinite relator list (§1.1, p. 2053, and Theorem 2.18 with the preceding paragraph, p. 2063 of {cite}`Gruber2015`). The classical diagrammatic argument is due to Ol'shanskii (Theorem 13.3, p. 147 of {cite}`Olshanskii1991`). The relation between combinatorial asphericity and asphericity of the presentation complex is given in Propositions 1.3 and 1.5, pp. 6–7 of {cite}`ChiswellCollinsHuebschmann1981`.
+We use two standard consequences of {prf:ref}`lem-qk-presentation`. Greendlinger's lemma gives
+an ordinary subword of a cyclic permutation of some $w_j^{\pm1}$ of length greater than
+$(1-3/12)L_{w_j}$ in every nontrivial freely reduced word of $N$. The presentation complex is
+also aspherical. The original relator list is concise, since no two distinct defining relators
+are conjugate up to inversion, and none is a proper power. Its $C'(1/12)$ condition implies
+$C(6)$. Under these hypotheses the classical presentation is a graphical $C(6)$ presentation
+with the same presentation complex, and {prf:ref}`thm-gruber-aspherical` gives asphericity for
+the whole complex, including an infinite relator list.
 
-:::{prf:lemma} Lemma 3.2 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-relation-module
 
 With the notation of [](#sec-qk-main-results) and [](#sec-qk-presentation), the abelian group $N/[F,N]$ is free on the images of the relators $r_i,s_i$. Consequently, for every $x\in X_{\mathrm{bd}}$ there is a unique homomorphism $\phi_x\colon N\to\mathbb Z$, invariant under conjugation by $F$, such that
@@ -1121,7 +1254,7 @@ Let $\widetilde X$ be the universal cover of the presentation complex and $Y$ it
 
 The forward direction of {prf:ref}`thm-qk-universal` needs an explicit bi-Lipschitz map from $J_x$ to $J_y$ when $x\mathrel{E_{\mathrm{bd}}}y$. Its source is the following observation: the difference of the two characters, although it is defined only on $N$ and is unbounded there, grows at most linearly in word length and extends to a Lipschitz function on $F$ with the right covariance.
 
-:::{prf:lemma} Lemma 3.3 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-character-extension
 
 With the notation of [](#sec-qk-main-results) and [](#sec-qk-presentation), suppose $\Delta=\sup_i|x_i-y_i|<\infty$ and put $\delta=\phi_x-\phi_y$. Then $|\delta(n)|\le2\Delta|n|_F$ for all $n\in N$, and $\delta$ extends to a Lipschitz function $\beta\colon F\to\mathbb Z$ with $\beta(1)=0$ and
@@ -1154,7 +1287,7 @@ $$ (eq-qk-period-subgroup)
 
 This is a subgroup, as the graph of a homomorphism. It is normal in $V$, since conjugation by $(g,z)$ sends $(p,-\psi_x(p)e_1)$ to $(gpg^{-1},-\psi_x(gpg^{-1})e_1)$. For each fixed element of $V$, membership in $M_x$ is a clopen condition on $x$ by {prf:ref}`lem-qk-relation-module`.
 
-:::{prf:proposition} Proposition 3.4 of {cite}`LupiniQIKsigma2026`
+:::{prf:proposition}
 :label: prop-qk-period-cosets
 
 With the notation of [](#sec-qk-presentation) and [](#sec-qk-periods), if $\sup_i|x_i-y_i|<\infty$, there is a bi-Lipschitz bijection $B\colon V\to V$ such that $B(vM_x)=B(v)M_y$ for every $v\in V$ and $B(v(c^k,w))=B(v)(c^k,w)$ for all $v\in V$, $c\in\ker\pi$, $k\in\mathbb Z$ and $w\in\mathbb Z^5$. In particular $B$ maps each left coset of $\langle c\rangle\times\mathbb Z^5$, for $c\in\ker\pi$, onto itself.
@@ -1170,7 +1303,7 @@ $$
 because $\delta(\pi p)=\psi_x(p)-\psi_y(p)$. As $p$ ranges over $\widetilde N$, this gives $B(vM_x)=B(v)M_y$. If $c\in\ker\pi$, then $\beta(\pi(gc^k))=\beta(\pi g)$, which gives the second identity.
 :::
 
-:::{prf:lemma} Period detection, Lemma 3.5 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma} Period detection
 :label: lem-qk-period-detection
 
 With the notation of [](#sec-qk-presentation) and [](#sec-qk-periods), let $f\colon V\to V$ be coarse Lipschitz. Suppose that there is a constant $C$ such that $d_\Gamma(\operatorname{pr}_\Gamma f(g,z),g)\le C$ for all $(g,z)\in V$, and that $f(M_x)$ lies in a finite neighbourhood of a left coset of $M_y$. Then $\sup_i|x_i-y_i|<\infty$.
@@ -1210,7 +1343,7 @@ We now construct the groups $J_x$ of {prf:ref}`thm-qk-universal`. After choosing
 
 The central vertex group of $J_x$ is built from a hyperbolic lattice. A surjection onto $F(a,b)$ lets us pull back the characters of [](#sec-qk-characters). In its kernel we choose two elements whose axes give distinct orbit patterns and whose common pattern stabiliser is the original lattice. The two patterns will determine the horizontal part of a quasi-isometry up to bounded distance from a left translation.
 
-:::{prf:lemma} Lemma 4.1 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-lattice
 
 With the notation of [](#sec-qk-patterns), there are a torsion-free uniform lattice $\Gamma<\operatorname{Isom}^+(\mathbb H^3)$, a split epimorphism $\pi\colon\Gamma\to F(a,b)$, and elements $c_1,c_2\in\ker\pi$ with axes $\ell_1,\ell_2$ and $C_i=\langle c_i\rangle=\operatorname{Stab}_\Gamma(\ell_i)$, such that the following hold.
@@ -1221,9 +1354,9 @@ With the notation of [](#sec-qk-patterns), there are a torsion-free uniform latt
 :::
 
 :::{prf:proof}
-By Agol's theorem, the fundamental group of a closed hyperbolic three-manifold is large (Theorem 9.2, p. 1065 of {cite}`Agol2013`), so some finite-index subgroup $\Gamma$ of a torsion-free uniform lattice in $\operatorname{Isom}^+(\mathbb H^3)$ maps onto $F(a,b)$; lifting the two generators gives a section. The kernel $\ker\pi$ is nontrivial, since $\Gamma$ has cohomological dimension three; as an infinite normal subgroup of $\Gamma$ it has the whole sphere as limit set. Choose a nontrivial $c_1\in\ker\pi$ generating its maximal cyclic subgroup; its root lies in $\ker\pi$ because $F(a,b)$ is torsion-free, and $\operatorname{Stab}_\Gamma(\ell_1)=C_1$ because $\Gamma$ is torsion-free. {prf:ref}`lem-qk-pattern-group` gives (2).
+The fundamental group of a closed hyperbolic three-manifold is large by {prf:ref}`thm-agol-virtual-fibering`, so some finite-index subgroup $\Gamma$ of a torsion-free uniform lattice in $\operatorname{Isom}^+(\mathbb H^3)$ maps onto $F(a,b)$; lifting the two generators gives a section. The kernel $\ker\pi$ is nontrivial, since $\Gamma$ has cohomological dimension three; as an infinite normal subgroup of $\Gamma$ it has the whole sphere as limit set. Choose a nontrivial $c_1\in\ker\pi$ generating its maximal cyclic subgroup; its root lies in $\ker\pi$ because $F(a,b)$ is torsion-free, and $\operatorname{Stab}_\Gamma(\ell_1)=C_1$ because $\Gamma$ is torsion-free. {prf:ref}`lem-qk-pattern-group` gives (2).
 
-The group $Q$ is a cocompact lattice, hence hyperbolic, and acts acylindrically on its Cayley graph. We claim that $\ker\pi$ is a suitable subgroup of $Q$ in the sense of Hull (Definition 1.4 of {cite}`Hull2016`). It is non-elementary. If it normalised a finite subgroup $K\le Q$, a finite-index subgroup of $\ker\pi$ would centralise $K$; that subgroup still has the whole sphere as limit set, so its attracting fixed points are dense and are fixed by every element of $K$, forcing $K=1$. By Corollary 5.7, p. 1105 of {cite}`Hull2016` there are two noncommensurable loxodromic elements $h\in\ker\pi$ with maximal elementary subgroup $E_Q(h)=\langle h\rangle$. At most one of them is commensurable with $c_1$ in $Q$. Choose $c_2$ among them with no nonzero power conjugate in $Q$ to a power of $c_1$. This gives (1), and $\operatorname{Stab}_\Gamma(\ell_2)=E_Q(c_2)\cap\Gamma=C_2$. If $q\in Q$ preserves $\Gamma\ell_2$, then $q\ell_2=\gamma\ell_2$ for some $\gamma\in\Gamma$, and $\gamma^{-1}q$ preserves the endpoint pair of $c_2$, so $\gamma^{-1}q\in E_Q(c_2)=C_2\le\Gamma$. This proves (3).
+The group $Q$ is a cocompact lattice, hence hyperbolic, and acts acylindrically on its Cayley graph. We claim that $\ker\pi$ is a suitable subgroup of $Q$ in the sense of {prf:ref}`def-suitable-subgroup`. It is non-elementary. If it normalised a finite subgroup $K\le Q$, a finite-index subgroup of $\ker\pi$ would centralise $K$; that subgroup still has the whole sphere as limit set, so its attracting fixed points are dense and are fixed by every element of $K$, forcing $K=1$. By {prf:ref}`thm-hull-suitable` there are two noncommensurable loxodromic elements $h\in\ker\pi$ with maximal elementary subgroup $E_Q(h)=\langle h\rangle$. At most one of them is commensurable with $c_1$ in $Q$. Choose $c_2$ among them with no nonzero power conjugate in $Q$ to a power of $c_1$. This gives (1), and $\operatorname{Stab}_\Gamma(\ell_2)=E_Q(c_2)\cap\Gamma=C_2$. If $q\in Q$ preserves $\Gamma\ell_2$, then $q\ell_2=\gamma\ell_2$ for some $\gamma\in\Gamma$, and $\gamma^{-1}q$ preserves the endpoint pair of $c_2$, so $\gamma^{-1}q\in E_Q(c_2)=C_2\le\Gamma$. This proves (3).
 :::
 
 From now on we fix these data. We choose a finite symmetric generating set of $\Gamma$ containing $c_1^{\pm1},c_2^{\pm1}$, and we fix the presentation of [](#sec-qk-characters) in $F=F(a,b)$, the subgroup $\widetilde N=\pi^{-1}(N)$ and the subgroups $M_x\le V=\Gamma\times\mathbb Z^5$ of {eq}`eq-qk-period-subgroup`.
@@ -1239,7 +1372,7 @@ $$
 
 It is generated by the fixed generators of $V$ together with the standard bases of $D_1,D_2,D_3$; this is the marking of $J_x$, and its length $d$ does not depend on $x$. The subgroup $M_x$ lies in $\Gamma\times\mathbb Z e_1$ and maps onto $N$ by projection to $\Gamma$ followed by $\pi$. Since $N/[F,N]$ has infinite rank by {prf:ref}`lem-qk-relation-module`, every $M_x$ is infinitely generated.
 
-:::{prf:lemma} Lemma 4.2 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-Jx-structure
 
 With the notation of [](#sec-qk-periods)–[](#sec-qk-groups-jx), the following hold.
@@ -1253,7 +1386,7 @@ With the notation of [](#sec-qk-periods)–[](#sec-qk-groups-jx), the following 
 (1) The maps are compatible with the edge inclusions. (2) The conjugate $uD_ju^{-1}$ depends only on $uA_j$ because $A_j$ centralises $D_j$, and these conjugates generate $K_x$. The universal property of the free product defines a homomorphism from the free product of the indexed copies, extended by the left translation action of $V$, to $J_x$; conversely the defining relations of $J_x$ hold in the semidirect product, since the copy indexed by the coset $A_j$ commutes with $A_j$. The two homomorphisms are inverse to each other on generators. (3) A marked word determines a final $V$-coordinate and a finite sequence of factor symbols, each consisting of a colour $j$, a coset $vA_j$ given by a fixed element $v\in V$, and a basis letter. The word is trivial in $J_x$ if and only if its $V$-coordinate is trivial and the free-product reduction of the symbol sequence is empty. This reduction depends only on which of finitely many pairs of indices define the same coset. For $j=1,2$ these equalities are fixed; for $j=3$ each is a membership test of a fixed element of $V$ in $M_x$, which is clopen in $x$.
 :::
 
-:::{prf:proposition} Forward direction, Proposition 4.3 of {cite}`LupiniQIKsigma2026`
+:::{prf:proposition} Forward direction
 :label: prop-qk-forward
 
 With the notation of [](#sec-qk-periods)–[](#sec-qk-groups-jx), if $\sup_i|x_i-y_i|<\infty$, then there is a bi-Lipschitz bijection $J_x\to J_y$ for the marked word metrics.
@@ -1268,7 +1401,7 @@ Let $B$ be the bijection of {prf:ref}`prop-qk-period-cosets`. It maps every left
 
 Let $T_x$ be the Bass–Serre tree of the star of groups. Its vertices are the left cosets of $V$ and of the $P_j$, and its edges the left cosets of the $A_j$. Build a graph $X_x$ as follows. At a vertex $gV$ place a copy of the Cayley graph of $V$ with vertices labelled by the elements of $gV$. At $gP_j$ with $j=1,2$ place the standard Cayley graph of $P_j\cong\mathbb Z^{6+t_j}$, generated by $c_j$, the basis of $\mathbb Z^5$ and the basis of $D_j$, with labels in $gP_j$. At $gP_3$ place the disjoint union of the lattice graphs $ghD_3$, $h\in M_x$, each a copy of the standard Cayley graph of $\mathbb Z^{60}$; these disjoint flats together form one vertex subset. For each edge $uA_j$ join the two copies of every element of $uA_j$ in the adjacent charts by a bridge of length one. The map to $T_x$ that collapses charts and sends bridges to edges makes $X_x$ a tree of spaces.
 
-:::{prf:lemma} Lemma 4.4 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-univ-model
 
 With the notation of [](#sec-qk-groups-jx) and [](#sec-qk-univ-model), uniformly in $x$:
@@ -1291,7 +1424,7 @@ With the notation of [](#sec-qk-groups-jx) and [](#sec-qk-univ-model), uniformly
 
 The admissible model spaces of the vertex charts are $\mathbb H^3\times\mathbb R^5$ for central charts, and $\mathbb R^{26}$, $\mathbb R^{46}$, $\mathbb R^{60}$ for $P_1$-charts, $P_2$-charts and flats in $P_3$-vertices. Their dimensions are $8,26,46,60$, while the midpoint fibres are modelled on spaces of dimension $6$ and $4$; so {prf:ref}`thm-qk-confinement` applies to all of them in $X_y$ for every $y$, with constants independent of $y$.
 
-:::{prf:proposition} Proposition 4.5 of {cite}`LupiniQIKsigma2026`
+:::{prf:proposition}
 :label: prop-qk-univ-matching
 
 With the notation of [](#sec-qk-groups-jx) and [](#sec-qk-univ-model), let $f\colon X_x\to X_y$ be a quasi-isometry with coarse inverse $\bar f$. Then $f$ induces a bijection from the vertex subsets of $X_x$ to those of $X_y$ that preserves the four types (central, $P_1$, $P_2$, $P_3$) and moves each vertex subset within a uniformly bounded Hausdorff distance of its image; the inverse bijection is induced by $\bar f$. For matched central charts, nearest-point projection of the restriction of $f$ is a quasi-isometry between the charts.
@@ -1303,7 +1436,7 @@ Consider first a $P_3$-vertex subset $W$. By {prf:ref}`lem-qk-univ-model`(2) and
 Next let $U$ be a vertex subset of one of the other three types. By {prf:ref}`thm-qk-confinement`, $f(U)$ lies uniformly near a unique vertex subset $U'$. If $U'$ were of type $P_3$, then $U\subseteq N_{R_2}(\bar f(U'))$ for a constant $R_2$ and $\bar f(U')$ lies near a $P_3$-vertex subset of $X_x$, which is different from $U$; by {prf:ref}`lem-qk-cut`, $U$ would lie near a midpoint fibre, which is impossible. Arguing as before, the assignments are inverse bijections with uniform Hausdorff bounds, and restrictions to matched vertex subsets are quasi-isometries of the induced metrics. A quasi-isometry between charts of different types would give a coarse embedding of an admissible manifold into one of smaller dimension, so the types are preserved.
 :::
 
-:::{prf:proposition} Proposition 4.6 of {cite}`LupiniQIKsigma2026`
+:::{prf:proposition}
 :label: prop-qk-univ-horizontal
 
 With the notation of [](#sec-qk-periods)–[](#sec-qk-groups-jx), if $J_x\mathrel{\simeq_{\mathrm{QI}}} J_y$, there are a quasi-isometry $f\colon V\to V$ and an element $\eta\in\Gamma$ such that $f(M_x)$ lies in a finite neighbourhood of a left coset of $M_y$ and
@@ -1333,7 +1466,7 @@ The same construction applied to $\bar f$ gives a map $\bar f_0$, and the unifor
 
 The shear gives the forward reduction. In the reverse direction the matched central chart and its marker patterns give a map to which period detection applies. The Borel consequences then follow from the known degree bounds.
 
-:::{prf:theorem} Theorem A of {cite}`LupiniQIKsigma2026`
+:::{prf:theorem}
 :label: thm-qk-universal
 
 With the notation of [](#sec-qk-main-results), there are an integer $d$ and a continuous map $x\mapsto J_x$ from $X_{\mathrm{bd}}=\prod_{i\ge1}\{0,\ldots,i\}$ to $\mathcal G_d$ such that, for all $x,y\in X_{\mathrm{bd}}$,
@@ -1349,9 +1482,9 @@ If $\sup_i|x_i-y_i|<\infty$, there is a bi-Lipschitz bijection $J_x\to J_y$ for 
 Continuity is {prf:ref}`lem-qk-Jx-structure`(3), and the forward direction is {prf:ref}`prop-qk-forward`. Suppose $J_x\mathrel{\simeq_{\mathrm{QI}}} J_y$, and let $f$ and $\eta$ be as in {prf:ref}`prop-qk-univ-horizontal`. Composing $f$ with left translation by $(\eta^{-1},0)$, which maps left cosets of $M_y$ to left cosets of $M_y$, we obtain a coarse Lipschitz map satisfying the hypotheses of {prf:ref}`lem-qk-period-detection`. Hence $\sup_i|x_i-y_i|<\infty$.
 :::
 
-Combined with Thomas's theorems, {prf:ref}`thm-qk-universal` implies the following answers.
+{prf:ref}`thm-qk-universal` has the following consequences.
 
-:::{prf:corollary} Corollary B of {cite}`LupiniQIKsigma2026`
+:::{prf:corollary}
 :label: cor-qk-answers
 
 With the notation of [](#sec-qk-main-results), the following hold.
@@ -1362,9 +1495,9 @@ With the notation of [](#sec-qk-main-results), the following hold.
 :::
 
 :::{prf:proof}
-(1) Quasi-isometry is $K_\sigma$ (Theorem 3.2, p. 288 of {cite}`Thomas2008`), and $E_{\mathrm{bd}}$ is universal $K_\sigma$ by Rosendal's theorem (Theorem 4.2, p. 290 of {cite}`Thomas2008`), Proposition 19 of {cite}`Rosendal2005`. {prf:ref}`thm-qk-universal` gives $E_{\mathrm{bd}}\mathrel{\le_B}{\mathrel{\simeq_{\mathrm{QI}}}}$.
+(1) Quasi-isometry is $K_\sigma$, and $E_{\mathrm{bd}}$ is universal $K_\sigma$ by {prf:ref}`thm-rosendal`. {prf:ref}`thm-qk-universal` gives $E_{\mathrm{bd}}\mathrel{\le_B}{\mathrel{\simeq_{\mathrm{QI}}}}$.
 
-(2) Isomorphism and virtual isomorphism are $K_\sigma$ (Theorems 3.1 and 6.4 of {cite}`Thomas2008`), so both reduce to quasi-isometry by (1), and ${\cong}\mathrel{<_B}{\mathrel{\simeq_{\mathrm{VI}}}}$ by Theorem 1.5 of {cite}`Thomas2003BLMS`. If quasi-isometry reduced to virtual isomorphism, then so would the universal $K_\sigma$ relation, contradicting (Theorem 6.11 of {cite}`Thomas2008`).
+(2) Isomorphism and virtual isomorphism are $K_\sigma$, so both reduce to quasi-isometry by (1), and ${\cong}\mathrel{<_B}{\mathrel{\simeq_{\mathrm{VI}}}}$ by {prf:ref}`thm-virtual-isomorphism`. If quasi-isometry reduced to virtual isomorphism, then so would every $K_\sigma$ equivalence relation, but virtual isomorphism is not a universal $K_\sigma$ equivalence relation.
 
 (3) A map $\sigma$ as in (3) satisfies $G\mathrel{\simeq_{\mathrm{QI}}} H\Leftrightarrow\sigma(G)\mathrel{\simeq_{\mathrm{VI}}}\sigma(H)$: the forward implication is assumed, and conversely $\sigma(G)\mathrel{\simeq_{\mathrm{VI}}}\sigma(H)$ implies $G\mathrel{\simeq_{\mathrm{QI}}}\sigma(G)\mathrel{\simeq_{\mathrm{QI}}}\sigma(H)\mathrel{\simeq_{\mathrm{QI}}} H$. It would therefore be a Borel reduction of quasi-isometry to virtual isomorphism, contrary to (2). A selection of isomorphism classes is in particular a selection of virtual-isomorphism classes.
 :::
@@ -1375,41 +1508,47 @@ With the notation of [](#sec-qk-main-results), the following hold.
 Composing {prf:ref}`thm-qk-universal` with explicit reductions to $E_{\mathrm{bd}}$ gives concrete families. For instance, enumerate the nonempty finite binary strings in order of nondecreasing length as $u_1,u_2,\ldots$; for $t\in2^\mathbb N$ and $u_j$ of length $m\le j$ put $b_j(t)=\lfloor\sum_{k<m}|t(k)-u_j(k)|/(k+1)\rfloor\in\{0,\ldots,j\}$. Then $b(t)\mathrel{E_{\mathrm{bd}}}b(t')$ if and only if $\sum_k|t(k)-t'(k)|/(k+1)<\infty$: if the sum is finite, every coordinate difference is at most its ceiling, and otherwise the coordinates at $u_j=t\restriction m$ are $0$ and the integer part of an unbounded partial sum. Hence $t\mapsto J_{b(t)}$ is a continuous family whose quasi-isometry relation is equality modulo the summable ideal, and every summable change of parameter is realised by a bi-Lipschitz bijection.
 :::
 
-:::{prf:corollary} Corollary 4.8 of {cite}`LupiniQIKsigma2026`
+:::{prf:corollary}
 :label: cor-qk-bilipschitz-universal
 
 With the notation of [](#sec-qk-main-results), bi-Lipschitz equivalence of the marked word metrics on $\mathcal G$ is a universal $K_\sigma$ equivalence relation.
 :::
 
 :::{prf:proof}
-{prf:ref}`thm-qk-universal` reduces $E_{\mathrm{bd}}$ to bi-Lipschitz equivalence, since a bi-Lipschitz bijection is a quasi-isometry. For the upper bound, fix marking sizes $d,e$ and an integer $L\ge1$. Give each ball its induced word metric. Left translation in the target lets us require that an $L$-bi-Lipschitz bijection send identity to identity. Such a bijection exists if and only if, for every integer $n\ge1$, there is an identity-preserving $L$-bi-Lipschitz map from the radius-$n$ ball in the source to the radius-$Ln$ ball in the target whose image contains the target ball of radius $\lfloor n/L\rfloor$. Necessity follows by restriction. For sufficiency, each map on a larger ball restricts to one satisfying the conditions on a smaller ball. Indeed, a preimage of a point of target length at most $\lfloor n/L\rfloor$ has source length at most $n$ by the lower Lipschitz bound. König's lemma gives a coherent sequence of maps whose union is an $L$-bi-Lipschitz bijection.
+{prf:ref}`thm-qk-universal` reduces $E_{\mathrm{bd}}$ to bi-Lipschitz equivalence, since a bi-Lipschitz bijection is a quasi-isometry. For the upper bound, fix marking sizes $d,e$ and an integer $L\ge1$. Give each ball its induced word metric. Left translation in the target lets us require that an $L$-bi-Lipschitz bijection send identity to identity. Such a bijection exists if and only if, for every integer $n\ge1$, there is an identity-preserving $L$-bi-Lipschitz map from the radius-$n$ ball in the source to the radius-$Ln$ ball in the target whose image contains the target ball of radius $\lfloor n/L\rfloor$. Necessity follows by restriction. For sufficiency, each map on a larger ball restricts to one satisfying the conditions on a smaller ball. Indeed, a preimage of a point of target length at most $\lfloor n/L\rfloor$ has source length at most $n$ by the lower Lipschitz bound. The maps on each ball are finitely many, so Kőnig's lemma ({prf:ref}`cor-koenig-inverse-sequences`) gives a coherent sequence of maps whose union is an $L$-bi-Lipschitz bijection.
 
-For fixed $n$, the condition is clopen in $\mathcal G_d\times\mathcal G_e$ because the balls and all required word distances are determined by finitely many relation tests. Intersecting over $n$ gives a closed subset of the compact product, as in the finite-ball argument for quasi-isometry (Theorem 3.2 of {cite}`Thomas2008`). The union over $d,e,L$ is $K_\sigma$.
+For fixed $n$, the condition is clopen in $\mathcal G_d\times\mathcal G_e$ because the balls and all required word distances are determined by finitely many relation tests. Intersecting over $n$ gives a closed subset of the compact product, as in the finite-ball argument for quasi-isometry. The union over $d,e,L$ is $K_\sigma$.
 :::
 
 (sec-qk-vi-reduction)=
 ## A continuous reduction of virtual isomorphism
 
-By {prf:ref}`cor-qk-answers`, virtual isomorphism Borel reduces to quasi-isometry, but the resulting reduction passes through Rosendal's universality theorem and is not explicit. This section constructs a continuous reduction with a fixed number of output generators, proving {prf:ref}`thm-qk-vi`. The construction has two independent halves. [](#sec-qk-code) encodes virtual isomorphism as conjugacy up to commensurability among subgroups of a free group $P$ of rank four. [](#sec-qk-vi-fixed)–[](#sec-qk-vi-realization) realise the latter relation, for arbitrary subgroups of $P$, by quasi-isometry of the groups $J_m(H)$.
+By {prf:ref}`cor-qk-answers`, virtual isomorphism Borel reduces to quasi-isometry, but the
+resulting reduction passes through {prf:ref}`thm-rosendal` and is not explicit. This section
+constructs a continuous reduction with a fixed number of output generators, proving
+{prf:ref}`thm-qk-vi`. The construction has two independent halves. [](#sec-qk-code) encodes
+virtual isomorphism as conjugacy up to commensurability among subgroups of a free group $P$ of
+rank four. [](#sec-qk-vi-fixed)–[](#sec-qk-vi-realization) realise the latter relation, for
+arbitrary subgroups of $P$, by quasi-isometry of the groups $J_m(H)$.
 
 (sec-qk-code)=
 ### A faithful subgroup code
 
 We use the stabilised kernels $\mathcal A$ of [](#sec-qk-marked). Write $\operatorname{Aut}_f(A)$ for the group of automorphisms of $A=F(x_1,x_2,\ldots)$ generated by the elementary Nielsen moves $x_i\mapsto x_i^{-1}$ and $x_i\mapsto x_ix_j$ ($i\ne j$), which fix all other generators.
 
-:::{prf:lemma} Lemma 5.1 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-stabilized-kernels
 
 With the notation of [](#sec-qk-marked) and [](#sec-qk-code), if $K_1,K_2\in\mathcal A$ and $A/K_1\cong A/K_2$, then $\tau(K_1)=K_2$ for some $\tau\in\operatorname{Aut}_f(A)$.
 :::
 
 :::{prf:proof}
-This is the stabilised form of Tietze's theorem (Proposition 3.1 of {cite}`Champetier2000`); we recall the argument. Choose $n$ such that both kernels contain $x_j$ for all $j>n$, and fix an isomorphism $\theta\colon A/K_1\to A/K_2$. In $A/K_2$ the tuples $\mathbf a=(x_1K_2,\ldots,x_nK_2)$ and $\mathbf b=(\theta(x_1K_1),\ldots,\theta(x_nK_1))$ both generate. Finitely many Nielsen moves transform $(\mathbf a,\mathbf 1)$ into $(\mathbf a,\mathbf b)$, then into $(\mathbf 1,\mathbf b)$, and finally into $(\mathbf b,\mathbf1)$: first multiply the spare generators by words in $\mathbf a$ representing the entries of $\mathbf b$, then cancel the entries of $\mathbf a$ by words in $\mathbf b$, and interchange the two blocks. The corresponding automorphism $\tau$ of $A$, acting on the first $2n$ basis elements, satisfies $q_2\tau=\theta q_1$ for the quotient maps $q_i$, hence $\tau(K_1)=K_2$.
+This is the stabilised form of Tietze's theorem; we recall the argument. Choose $n$ such that both kernels contain $x_j$ for all $j>n$, and fix an isomorphism $\theta\colon A/K_1\to A/K_2$. In $A/K_2$ the tuples $\mathbf a=(x_1K_2,\ldots,x_nK_2)$ and $\mathbf b=(\theta(x_1K_1),\ldots,\theta(x_nK_1))$ both generate. Finitely many Nielsen moves transform $(\mathbf a,\mathbf 1)$ into $(\mathbf a,\mathbf b)$, then into $(\mathbf 1,\mathbf b)$, and finally into $(\mathbf b,\mathbf1)$: first multiply the spare generators by words in $\mathbf a$ representing the entries of $\mathbf b$, then cancel the entries of $\mathbf a$ by words in $\mathbf b$, and interchange the two blocks. The corresponding automorphism $\tau$ of $A$, acting on the first $2n$ basis elements, satisfies $q_2\tau=\theta q_1$ for the quotient maps $q_i$, hence $\tau(K_1)=K_2$.
 :::
 
 A *chart map* is an isomorphism between finite-index subgroups of $A$ of the following form. Choose $n_0\ge1$, finite-index subgroups $U,V\le F_{n_0}$ with inverse images $U',V'\le A$, ordered free bases of $U,V$, and ordered finite Schreier transversals. To each free basis append the transversal conjugates of $x_j$ in increasing order of $j>n_0$, using the transversal order for each fixed $j$. These are ordered bases of $U',V'$ and give isomorphisms $\varphi_U\colon U'\to A$ and $\varphi_V\colon V'\to A$. For $\tau\in\operatorname{Aut}_f(A)$ the map $\varphi_V^{-1}\tau\varphi_U\colon U'\to V'$ is a chart map. There are countably many chart maps, and the identity of $A$ is one of them. Enumerate them as $\alpha_i\colon D_i\to R_i$, $i\in\mathbb N$.
 
-:::{prf:lemma} Lemma 5.2 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-coverage
 
 With the notation of [](#sec-qk-marked) and [](#sec-qk-code), for all $N,M\in\mathcal A$,
@@ -1420,7 +1559,7 @@ $$ (eq-qk-coverage)
 :::
 
 :::{prf:proof}
-Chart maps are the maps used by Thomas in proof of Lemma 6.9, pp. 304–305 of {cite}`Thomas2008`; we make the finite-kernel step explicit. If both quotients are finite, then $N\mathrel{\sim_{\mathrm{com}}} M$ and the identity suffices; an infinite group is not virtually isomorphic to a finite one. Otherwise choose $n_0$ such that both kernels are stabilised from $F_{n_0}$, and finite-index subgroups $U,V\le F_{n_0}$ containing the respective images of the kernels, such that $U'/N$ and $V'/M$ have isomorphic quotients by finite normal subgroups $E_1,E_2$. Choose bases and transversals as above. For all sufficiently large $j$, every transversal conjugate of $x_j$ belongs to the corresponding kernel, by stabilisation and normality in $A$. Only finitely many basis vectors precede those blocks. Thus $\varphi_U(N)$ and $\varphi_V(M)$ belong to $\mathcal A$. Let $K_1,K_2\in\mathcal A$ be the inverse images of $E_1,E_2$ under $A/\varphi_U(N)\cong U'/N$ and $A/\varphi_V(M)\cong V'/M$. Then $K_1$ and $K_2$ contain $\varphi_U(N)$ and $\varphi_V(M)$ with finite index and $A/K_1\cong A/K_2$, so {prf:ref}`lem-qk-stabilized-kernels` gives $\tau\in\operatorname{Aut}_f(A)$ with $\tau(K_1)=K_2$. Thus $\tau\varphi_U(N)$ and $\varphi_V(M)$ have finite index in $K_2$ and are commensurable, and the chart map $\varphi_V^{-1}\tau\varphi_U\colon U'\to V'$ satisfies {eq}`eq-qk-coverage`.
+If both quotients are finite, then $N\mathrel{\sim_{\mathrm{com}}} M$ and the identity suffices; an infinite group is not virtually isomorphic to a finite one. Otherwise choose $n_0$ such that both kernels are stabilised from $F_{n_0}$, and finite-index subgroups $U,V\le F_{n_0}$ containing the respective images of the kernels, such that $U'/N$ and $V'/M$ have isomorphic quotients by finite normal subgroups $E_1,E_2$. Choose bases and transversals as above. For all sufficiently large $j$, every transversal conjugate of $x_j$ belongs to the corresponding kernel, by stabilisation and normality in $A$. Only finitely many basis vectors precede those blocks. Thus $\varphi_U(N)$ and $\varphi_V(M)$ belong to $\mathcal A$. Let $K_1,K_2\in\mathcal A$ be the inverse images of $E_1,E_2$ under $A/\varphi_U(N)\cong U'/N$ and $A/\varphi_V(M)\cong V'/M$. Then $K_1$ and $K_2$ contain $\varphi_U(N)$ and $\varphi_V(M)$ with finite index and $A/K_1\cong A/K_2$, so {prf:ref}`lem-qk-stabilized-kernels` gives $\tau\in\operatorname{Aut}_f(A)$ with $\tau(K_1)=K_2$. Thus $\tau\varphi_U(N)$ and $\varphi_V(M)$ have finite index in $K_2$ and are commensurable, and the chart map $\varphi_V^{-1}\tau\varphi_U\colon U'\to V'$ satisfies {eq}`eq-qk-coverage`.
 :::
 
 Form the multiple HNN extension
@@ -1429,7 +1568,7 @@ $$
  \Lambda=\bigl\langle A,(s_i)_{i\in\mathbb N}\ \big|\ s_ids_i^{-1}=\alpha_i(d)\ \ (i\in\mathbb N,\ d\in D_i)\bigr\rangle .
 $$ (eq-qk-hnn)
 
-:::{prf:lemma} Lemma 5.3 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-hnn
 
 With the notation of [](#sec-qk-marked) and [](#sec-qk-code), the group $\Lambda$ is countable and torsion-free, $A$ embeds in $\Lambda$, and every element of $\Lambda$ commensurates $A$.
@@ -1439,7 +1578,7 @@ With the notation of [](#sec-qk-marked) and [](#sec-qk-code), the group $\Lambda
 The normal form theorem for graphs of groups embeds $A$. The action on the Bass–Serre tree is without inversions, and an element of finite order fixes a vertex, namely the centre of the finite subtree spanned by one of its orbits; it is therefore conjugate into the torsion-free group $A$. The subgroup $R_i=s_iD_is_i^{-1}$ has finite index in $A$ and in $s_iAs_i^{-1}$, so each $s_i$ commensurates $A$; so do the elements of $A$, and the commensurator of $A$ is a subgroup.
 :::
 
-:::{prf:lemma} Lemma 5.4 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-range
 
 With the notation of [](#sec-qk-main-results) and [](#sec-qk-marked), let $A$ be a commensurated subgroup of a group $\Lambda$ and $N,M\lhd A$. If $wNw^{-1}\mathrel{\sim_{\mathrm{com}}} M$ for some $w\in\Lambda$, then $A/N\mathrel{\simeq_{\mathrm{VI}}} A/M$.
@@ -1455,11 +1594,17 @@ $$
  A/N\mathrel{\simeq_{\mathrm{VI}}} A/M\quad\Longleftrightarrow\quad(\exists w\in\Lambda)\ wNw^{-1}\mathrel{\sim_{\mathrm{com}}} M ;
 $$ (eq-qk-lambda-faithful)
 
-for the forward implication, the stable letter $s_i$ conjugates $N\le D_i$ onto $\alpha_i(N)$. By Minasyan's theorem (Lemma 3.4, p. 269 of {cite}`Minasyan2009`), the countable torsion-free group $\Lambda$ embeds as a malnormal subgroup of a two-generated group $\Omega=\langle b_1,b_2\rangle$. If $vNv^{-1}\mathrel{\sim_{\mathrm{com}}} M$ with $v\in\Omega$, then the intersection is infinite, because $N$ contains every sufficiently late $x_j$, and lies in $v\Lambda v^{-1}\cap\Lambda$, so $v\in\Lambda$. Thus {eq}`eq-qk-lambda-faithful` remains valid with $\Omega$ in place of $\Lambda$. These choices are made once and for all.
+for the forward implication, the stable letter $s_i$ conjugates $N\le D_i$ onto $\alpha_i(N)$.
+By {prf:ref}`thm-minasyan-malnormal`, the countable torsion-free group $\Lambda$ embeds as a
+malnormal subgroup of a two-generated group $\Omega=\langle b_1,b_2\rangle$. If
+$vNv^{-1}\mathrel{\sim_{\mathrm{com}}} M$ with $v\in\Omega$, then the intersection is infinite,
+because $N$ contains every sufficiently late $x_j$, and lies in $v\Lambda v^{-1}\cap\Lambda$, so
+$v\in\Lambda$. Thus {eq}`eq-qk-lambda-faithful` remains valid with $\Omega$ in place of
+$\Lambda$. These choices are made once and for all.
 
 Let $P$ be free with basis $a,b,t_0,t_1$, let $\eta\colon P\to\Omega$ send $a\mapsto b_1$, $b\mapsto b_2$, $t_0,t_1\mapsto1$, and put $H_N=\eta^{-1}(N)$ for $N\in\mathcal A$. Every $H_N$ contains $t_0$.
 
-:::{prf:theorem} Theorem 5.5 of {cite}`LupiniQIKsigma2026`
+:::{prf:theorem}
 :label: thm-qk-code
 
 With the notation of [](#sec-qk-marked) and [](#sec-qk-code), the map $N\mapsto H_N$ from $\mathcal A$ to the space $\operatorname{Sub}(P)\subseteq2^P$ of subgroups of $P$ is continuous, and
@@ -1482,9 +1627,9 @@ The realisation below must accommodate proper coarse inclusions among conjugates
 (sec-qk-vi-fixed)=
 ### The fixed geometric data
 
-The notation $\Gamma$, $\pi$, $C$ and $Q$ in this and the following subsections is independent of [](#sec-qk-universal). By the virtual fibring theorem (Theorem 9.2 of {cite}`Agol2013`), there exists a closed orientable hyperbolic three-manifold fibring over the circle. Let $\Gamma$ be its fundamental group and $\pi\colon\Gamma\to\mathbb Z$ its fibration homomorphism. Choose $c\in\Gamma$ with $\pi(c)=1$ and put $C=\langle c\rangle$. Generate $\Gamma$ by $c^{\pm1}$ and a finite symmetric generating set of the surface group $\ker\pi$. Then $\pi$ is $1$-Lipschitz and $|c^n|_\Gamma=|n|$ for every $n\in\mathbb Z$. In particular, $c$ is not a proper power. The stabiliser of its axis $\ell$ in the torsion-free lattice $\Gamma$ is cyclic, so it is $C$. Let $\mathcal J=\{g\ell:g\in\Gamma\}$ and $Q=\operatorname{Isom}(\mathbb H^3,\mathcal J)$. {prf:ref}`lem-qk-pattern-group` gives that $Q$ is discrete and $[Q:\Gamma]<\infty$.
+The notation $\Gamma$, $\pi$, $C$ and $Q$ in this and the following subsections is independent of [](#sec-qk-universal). By the virtual fibring theorem, there exists a closed orientable hyperbolic three-manifold fibring over the circle. Let $\Gamma$ be its fundamental group and $\pi\colon\Gamma\to\mathbb Z$ its fibration homomorphism. Choose $c\in\Gamma$ with $\pi(c)=1$ and put $C=\langle c\rangle$. Generate $\Gamma$ by $c^{\pm1}$ and a finite symmetric generating set of the surface group $\ker\pi$. Then $\pi$ is $1$-Lipschitz and $|c^n|_\Gamma=|n|$ for every $n\in\mathbb Z$. In particular, $c$ is not a proper power. The stabiliser of its axis $\ell$ in the torsion-free lattice $\Gamma$ is cyclic, so it is $C$. Let $\mathcal J=\{g\ell:g\in\Gamma\}$ and $Q=\operatorname{Isom}(\mathbb H^3,\mathcal J)$. {prf:ref}`lem-qk-pattern-group` gives that $Q$ is discrete and $[Q:\Gamma]<\infty$.
 
-:::{prf:lemma} Lemma 5.7 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-vi-malnormal
 
 With the notation of [](#sec-qk-vi-fixed), there is a quasiconvex free subgroup $P\leq\ker\pi$ of rank four which is malnormal in $Q$.
@@ -1493,7 +1638,12 @@ With the notation of [](#sec-qk-vi-fixed), there is a quasiconvex free subgroup 
 :::{prf:proof}
 Let $\Gamma_0=\operatorname{core}_Q(\Gamma)$ and $N_0=[\Gamma_0,\Gamma_0]$. Then $N_0\lhd Q$ and $N_0\leq\ker\pi$. It is infinite and nonelementary: $\Gamma_0$ is a torsion-free nonabelian cocompact lattice, and the nontrivial normal subgroup $N_0$ has the whole sphere as its limit set. If $N_0$ normalised a finite subgroup $K$ of $Q$, a finite-index subgroup of $N_0$ would centralise $K$. Each element of $K$ would fix the attracting endpoints of all loxodromic elements of that finite-index subgroup of $N_0$. Those endpoints are dense in the sphere, so faithfulness of the boundary action gives $K=1$.
 
-Fix a finite generating set $S$ of $Q$. Its Cayley graph is hyperbolic, and its proper cocompact action is acylindrical. Thus $Q$ is acylindrically hyperbolic, and the preceding paragraph shows that $N_0$ is suitable with respect to $S$ in the sense of Definition 1.4 of {cite}`Hull2016`: it is nonelementary and normalises no nontrivial finite subgroup. Equivalently, $K_Q(N_0)=\{1\}$ by Lemma 5.5 and the discussion on p. 1104 of {cite}`Hull2016`. By Corollary 5.7 of {cite}`Hull2016`, there are twelve pairwise noncommensurable elements $h_1,\ldots,h_{12}\in N_0$ such that
+Fix a finite generating set $S$ of $Q$. Its Cayley graph is hyperbolic, and its proper cocompact
+action is acylindrical. Thus $Q$ is acylindrically hyperbolic, and the preceding paragraph shows
+that $N_0$ is suitable with respect to $S$ in the sense of {prf:ref}`def-suitable-subgroup`: it
+is nonelementary and normalises no nontrivial finite subgroup. Equivalently, the largest finite
+subgroup $K_Q(N_0)$ of $Q$ that $N_0$ normalises is trivial. By {prf:ref}`thm-hull-suitable`,
+there are twelve pairwise noncommensurable elements $h_1,\ldots,h_{12}\in N_0$ such that
 
 $$
  E_Q(h_i)=\langle h_i\rangle,
@@ -1504,13 +1654,18 @@ $$
 
 Here $E_Q(h_i)$ is the maximal elementary subgroup containing $h_i$, and $\hookrightarrow_h$ denotes hyperbolic embedding. The cyclic groups have pairwise trivial intersection.
 
-We apply the disjoint-triple construction from the proof of Theorem 6.14(c), Memoir pp. 94–95 of {cite}`DahmaniGuirardelOsin2017`, checking its hypotheses in the present rank-four setting. Put $H_i=\langle h_i\rangle$ and let
+We group these elements into disjoint triples. Put $H_i=\langle h_i\rangle$ and let
 
 $$
  \mathcal C=\operatorname{Cay}\!\left(Q,S\sqcup\bigsqcup_{i=1}^{12}(H_i\setminus\{1\})\right).
 $$
 
-This relative Cayley graph is hyperbolic. Let $\widehat d_i$ be the relative metric on $H_i$, and let $D_0=D(1,0)$ be the constant from Proposition 4.14 of {cite}`DahmaniGuirardelOsin2017`. Local finiteness of these twelve relative metrics, meaning that their finite-radius balls are finite, permits a common exponent $m$ such that
+This relative Cayley graph is hyperbolic. Let $\widehat d_i$ be the relative metric on $H_i$,
+and let $D_0$ be a constant with the following property: for every $n$ and every $n$-gon in
+$\mathcal C$ whose sides are geodesics or isolated components, the relative lengths of the sides
+that are isolated components have sum at most $D_0n$. Local finiteness of these twelve relative
+metrics, meaning that their finite-radius balls are finite, permits a common exponent $m$ such
+that
 
 $$
  \widehat d_i(1,h_i^m)>50D_0\qquad(1\leq i\leq12).
@@ -1524,9 +1679,16 @@ $$
  P=\langle p_1,p_2,p_3,p_4\rangle.
 $$
 
-Hull's theorem has supplied pure infinite cyclic factors, so no finite normal factor has to be carried through these blocks.
+The groups $E_Q(h_i)$ are infinite cyclic, so no finite normal factor has to be carried through these blocks.
 
-Expand a freely reduced word $W$ in the $p_j^{\pm1}$ into three-letter blocks. The three conditions (W1)–(W3) of Lemma 4.21 of {cite}`DahmaniGuirardelOsin2017` hold: there are no $S$ letters, so (W1) is vacuous; every cyclic-factor letter satisfies the displayed relative-length bound, giving (W2), also for $h_i^{-m}$ by symmetry and left invariance of $\widehat d_i$; and consecutive letters belong to distinct cyclic factors, giving (W3). The last assertion holds also at block joins, since the triples are disjoint and inverse adjacent blocks are excluded. Part (a) therefore makes every expanded path a $(4,1)$ quasigeodesic in $\mathcal C$. In the path convention of that paper this means $\ell(q)\leq4d(q_-,q_+)+1$ for every subpath $q$. In particular,
+Expand a freely reduced word $W$ in the $p_j^{\pm1}$ into three-letter blocks. The expanded word
+has three properties: (W1) no two consecutive letters lie in $S$, since there are no $S$
+letters; (W2) every cyclic-factor letter satisfies the displayed relative-length bound, also
+$h_i^{-m}$, by symmetry and left invariance of $\widehat d_i$; and (W3) consecutive letters
+belong to distinct cyclic factors. The last assertion holds also at block joins, since the
+triples are disjoint and inverse adjacent blocks are excluded. These properties make every
+expanded path a $(4,1)$ quasigeodesic in $\mathcal C$, which means here that
+$\ell(q)\leq4d(q_-,q_+)+1$ for every subpath $q$. In particular,
 
 $$
  d_{\mathcal C}(1,W)\geq\frac{3|W|-1}{4}.
@@ -1534,9 +1696,36 @@ $$ (eq-qk-relative-block-bound)
 
 Even a single nonempty block has distinct endpoints, and this proves that the four $p_j$ freely generate $P$. The same estimate shows that a bounded relative ball meets $P$ in finitely many elements. Thus the $P$-action on $\mathcal C$ is proper. Expanded paths between elements of $P$ stay within distance two of $P$, because their complete-block vertices lie in $P$. Stability of quasigeodesics in the hyperbolic graph $\mathcal C$ consequently makes the orbit $P\cdot1$ quasiconvex.
 
-We next verify geometric separation, in the sense of Definition 4.40 of {cite}`DahmaniGuirardelOsin2017`. Fix $\varepsilon>0$. Put $R_0=R(\varepsilon+1,4)$, the threshold in Lemma 4.21(b) of {cite}`DahmaniGuirardelOsin2017`, and take $R_{\mathrm{sep}}=R_0+2(\varepsilon+1)+2$. If $P\cap N_\varepsilon(gP)$ has diameter at least $R_{\mathrm{sep}}$, choose $u_0,u_1\in P$ at distance greater than $R_0+2(\varepsilon+1)$ and $v_0,v_1\in gP$ with $d_{\mathcal C}(u_i,v_i)\leq\varepsilon+1$. Join $u_0$ to $u_1$ and $v_0$ to $v_1$ by expanded reduced words, oriented in that order. Their endpoints are $(\varepsilon+1)$-close and both lengths exceed $R_0$. That lemma gives four consecutive components $a_1,\ldots,a_4$ on the first path connected respectively to four consecutive components $b_1,\ldots,b_4$ on the second, *in the same order*. The ordered factor indices synchronise a complete-block boundary: an ordered pair occurring at a block join never occurs inside a block, including joins of a block with another copy of itself. Indeed, a window of four components either contains a complete triple, or contains an internal pair on each side of a block boundary. Each internal ordered pair determines its triple and its direction, so in either case an intervening vertex is a complete-block boundary on both paths. At that vertex the connector belongs to each of the two distinct cyclic factors on its sides. Their intersection is trivial; hence the two vertices coincide. Reading complete blocks from the initial vertices puts this common vertex in both $P$ and $gP$, and therefore $g\in P$. This proves geometric separation at the basepoint $1$, which suffices by Remark 4.41 of {cite}`DahmaniGuirardelOsin2017`.
+We next verify geometric separation, in the sense of {prf:ref}`def-geometrically-separated`. Fix
+$\varepsilon>0$. For words with the properties (W1)–(W3) there is a threshold $R_0$ such that,
+if two paths labelled by such words have initial points and terminal points at distance at most
+$\varepsilon+1$ and the first has length at least $R_0$, then four consecutive components of the
+first are connected to four consecutive components of the second. Take
+$R_{\mathrm{sep}}=R_0+2(\varepsilon+1)+2$. If $P\cap N_\varepsilon(gP)$ has diameter at least
+$R_{\mathrm{sep}}$, choose $u_0,u_1\in P$ at distance greater than $R_0+2(\varepsilon+1)$ and
+$v_0,v_1\in gP$ with $d_{\mathcal C}(u_i,v_i)\leq\varepsilon+1$. Join $u_0$ to $u_1$ and $v_0$
+to $v_1$ by expanded reduced words, oriented in that order. Their endpoints are
+$(\varepsilon+1)$-close and both lengths exceed $R_0$. Hence there are four consecutive
+components $a_1,\ldots,a_4$ on the first path connected respectively to four consecutive
+components $b_1,\ldots,b_4$ on the second, *in the same order*. The ordered factor indices
+synchronise a complete-block boundary: an ordered pair occurring at a block join never occurs
+inside a block, including joins of a block with another copy of itself. Indeed, a window of four
+components either contains a complete triple, or contains an internal pair on each side of a
+block boundary. Each internal ordered pair determines its triple and its direction, so in either
+case an intervening vertex is a complete-block boundary on both paths. At that vertex the
+connector belongs to each of the two distinct cyclic factors on its sides. Their intersection is
+trivial; hence the two vertices coincide. Reading complete blocks from the initial vertices puts
+this common vertex in both $P$ and $gP$, and therefore $g\in P$. This proves geometric
+separation at the basepoint $1$, which suffices, since separation at one point implies
+separation at every point.
 
-The hypotheses (a)–(c) of Theorem 4.42 of {cite}`DahmaniGuirardelOsin2017` now hold for the one-element family $\{P\}$: $Q$ acts isometrically on the hyperbolic space $\mathcal C$, the $P$-orbit is quasiconvex, and the family is geometrically separated. The theorem supplies a relative generating set $X$ of $Q$ with respect to $P$. Since the $P$-action is also proper, its final clause gives $\{P\}\hookrightarrow_h(Q,X)$. Almost malnormality (Proposition 4.33(b) of {cite}`DahmaniGuirardelOsin2017`), together with torsion-freeness of $P$, gives malnormality. All the chosen blocks lie in $N_0$, so the construction retains the height-zero constraint.
+The hypotheses of {prf:ref}`thm-dgo-geometric-separation` now hold for the one-element family
+$\{P\}$: $Q$ acts isometrically on the hyperbolic space $\mathcal C$, the $P$-orbit is
+quasiconvex, and the family is geometrically separated. The theorem supplies a relative
+generating set $X$ of $Q$ with respect to $P$. Since the $P$-action is also proper, its final
+clause gives $\{P\}\hookrightarrow_h(Q,X)$. Almost malnormality, together with torsion-freeness
+of $P$, gives malnormality. All the chosen blocks lie in $N_0$, so the construction retains the
+height-zero constraint.
 
 We also require quasiconvexity in the ordinary metric, rather than merely a relative metric. Since the latter has more edges, the same expanded-word estimate gives
 
@@ -1558,19 +1747,26 @@ marked by the fixed generators of $L$ and the standard bases of $Z_1,Z_2$.
 (sec-qk-absorption)=
 ### Absorbing finite-index changes
 
-We first show that commensurable subgroups give quasi-isometric groups. A finite-index change replaces one copy of $K_m$ by a free product of finitely many copies of $\mathbb Z^m$, and such free products are bi-Lipschitz equivalent to $K_m$. Whyte's theorem already gives a bi-Lipschitz equivalence for these quasi-isometric nonamenable groups (Theorem 5.2 of {cite}`Whyte1999`). For the gluing, we construct one that fixes the identity by using Hall's selection theorem in the form of Lemma 4.2 and Theorem 4.3 of {cite}`Whyte1999`. The example $N=A$ and $M=\ker(A\to\mathbb Z/2)$, where $x_1\mapsto1$ and the other generators die, gives $[H_N:H_M]=2$; no common finite-index overgroup gives equal indices for these two subgroups.
+We first show that commensurable subgroups give quasi-isometric groups. A finite-index change
+replaces one copy of $K_m$ by a free product of finitely many copies of $\mathbb Z^m$, and such
+free products are bi-Lipschitz equivalent to $K_m$. {prf:ref}`thm-whyte-bilipschitz` already
+gives a bi-Lipschitz equivalence for these quasi-isometric nonamenable groups. For the gluing,
+we construct one that fixes the identity by using Hall's selection theorem
+({prf:ref}`thm-hall-selection`). The example $N=A$ and $M=\ker(A\to\mathbb Z/2)$, where
+$x_1\mapsto1$ and the other generators die, gives $[H_N:H_M]=2$; no common finite-index
+overgroup gives equal indices for these two subgroups.
 
-:::{prf:lemma} Lemma 5.8 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-freeproducts
 
 With the notation of [](#sec-qk-vi-fixed), for each $r\ge2$ there is a bi-Lipschitz bijection between $*_{j=1}^r\mathbb Z^m$ and $K_m$, with their standard word metrics, fixing the identity.
 :::
 
 :::{prf:proof}
-Put $d=r-1$, map one coordinate of $Z_1$ onto $\mathbb Z/d$, killing $Z_2$, and let $N$ be the kernel. By the normal form theorem, $N$ is the free product of $\ker(Z_1\to\mathbb Z/d)$ and the conjugates $a^jZ_2a^{-j}$, $0\le j<d$, where $a$ is the chosen coordinate generator; so $N\cong*_{j=1}^{r}\mathbb Z^m$, and by Schreier rewriting its word metric is bi-Lipschitz to the metric induced from $K_m$. It remains to find a bounded-displacement bijection $N\to K_m$ fixing the identity. Choose nontrivial standard generators $a\in Z_1$, $b\in Z_2$. Their edges partition the Cayley graph of $K_m$ into left cosets of the $4$-regular tree of $\langle a,b\rangle\cong F_2$. A finite set $E$ of vertices of such a tree has at least $2|E|$ boundary edges, and an exterior vertex meets at most four of them, so $|N_1(E)|\ge\frac32|E|$ and $|N_s(E)|\ge(\frac32)^s|E|$ for every finite $E\subseteq K_m$. Choose a finite right transversal of $N$; the map $p(nu)=n$ has fibres of size $d$ and displacement at most some $R_0$. Choose $s$ with $(3/2)^s\ge d$ and consider the bipartite graph on $N\sqcup K_m$ joining points at distance at most $s+R_0$. Hall's condition for finite subsets of $N$ follows from $N\subseteq K_m$, and for finite subsets $E$ of $K_m$ from $|p(N_s(E))|\ge|N_s(E)|/d\ge|E|$. The locally finite marriage theorem gives a perfect matching, that is, a bijection of bounded displacement; exchanging two values makes it fix the identity. A bijection of bounded displacement between uniformly discrete spaces is bi-Lipschitz.
+Put $d=r-1$, map one coordinate of $Z_1$ onto $\mathbb Z/d$, killing $Z_2$, and let $N$ be the kernel. By the normal form theorem, $N$ is the free product of $\ker(Z_1\to\mathbb Z/d)$ and the conjugates $a^jZ_2a^{-j}$, $0\le j<d$, where $a$ is the chosen coordinate generator; so $N\cong*_{j=1}^{r}\mathbb Z^m$, and by Schreier rewriting its word metric is bi-Lipschitz to the metric induced from $K_m$. It remains to find a bounded-displacement bijection $N\to K_m$ fixing the identity. Choose nontrivial standard generators $a\in Z_1$, $b\in Z_2$. Their edges partition the Cayley graph of $K_m$ into left cosets of the $4$-regular tree of $\langle a,b\rangle\cong F_2$. A finite set $E$ of vertices of such a tree has at least $2|E|$ boundary edges, and an exterior vertex meets at most four of them, so $|N_1(E)|\ge\frac32|E|$ and $|N_s(E)|\ge(\frac32)^s|E|$ for every finite $E\subseteq K_m$. Choose a finite right transversal of $N$; the map $p(nu)=n$ has fibres of size $d$ and displacement at most some $R_0$. Choose $s$ with $(3/2)^s\ge d$ and consider the bipartite graph on $N\sqcup K_m$ joining points at distance at most $s+R_0$. Hall's condition for finite subsets of $N$ follows from $N\subseteq K_m$, and for finite subsets $E$ of $K_m$ from $|p(N_s(E))|\ge|N_s(E)|/d\ge|E|$. The locally finite marriage theorem ({prf:ref}`cor-hall-matchings`) gives a perfect matching, that is, a bijection of bounded displacement; exchanging two values makes it fix the identity. A bijection of bounded displacement between uniformly discrete spaces is bi-Lipschitz.
 :::
 
-:::{prf:proposition} Proposition 5.9 of {cite}`LupiniQIKsigma2026`
+:::{prf:proposition}
 :label: prop-qk-absorption
 
 With the notation of [](#sec-qk-vi-fixed), let $G$ be a finitely generated group and define $J_m^G(U)=G*_U(U\times K_m)$ for $U\le G$. If $H,K\le G$ are commensurable, then $J_m^G(H)\mathrel{\simeq_{\mathrm{QI}}} J_m^G(K)$. The subgroups need not be finitely generated.
@@ -1593,7 +1789,7 @@ Use Bass–Serre models of $G*_VW_H$ and $G*_VW_V$ whose points are the group el
 
 Expand {eq}`eq-qk-Jm` as a star of groups with centre $\Gamma$, one edge with group $C$ to $B$, and one edge with group $H$ to each $W_i=H\times Z_i$. Let $T_H$ be its Bass–Serre tree. At $\Gamma$- and $B$-vertices place Cayley graphs labelled by the elements of the corresponding cosets; at a $W_i$-vertex place the disjoint union of the lattice graphs $\{h\}\times Z_i$, $h\in H$ (translated by the coset representative). For each edge coset join equally labelled points of the adjacent charts by bridges of length one, and let $X_m(H)$ be the resulting tree of spaces.
 
-:::{prf:lemma} Lemma 5.10 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-vi-model
 
 With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), uniformly over $H\le P$:
@@ -1620,7 +1816,7 @@ With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), uniformly o
 
 All midpoint fibres are modelled on the tree $T_*$, of dimension one, and the vertex charts on $\mathbb H^3$, $\mathbb R^3$ and $\mathbb R^m$. {prf:ref}`thm-qk-confinement` therefore applies to all of them, with constants independent of $H$.
 
-:::{prf:proposition} Proposition 5.11 of {cite}`LupiniQIKsigma2026`
+:::{prf:proposition}
 :label: prop-qk-vi-vertices
 
 With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), a quasi-isometry $f\colon X_m(H)\to X_m(K)$ induces a bijection of vertex subsets that preserves the types $\Gamma$, $B$ and $W$ (not necessarily the index $i$ of $W_i$) and moves each vertex subset within a uniform Hausdorff distance of its image.
@@ -1630,7 +1826,7 @@ With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), a quasi-iso
 The argument of {prf:ref}`prop-qk-univ-matching` applies verbatim. Each flat of a $W$-vertex subset is confined near a unique vertex subset, which is of type $W$ because $\mathbb R^m$, $m\ge4$, does not coarsely embed into $\mathbb H^3$ or $\mathbb R^3$ ({prf:ref}`lem-qk-nonseparation`); all flats of one $W$-vertex subset have the same target by uniqueness; and the remaining vertex subsets cannot be matched with $W$-vertex subsets by the cut observation. Finally $\mathbb H^3$ and $\mathbb R^3$ are not quasi-isometric, for instance by their volume growth.
 :::
 
-:::{prf:lemma} Lemma 5.12 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-greatest
 
 With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), let $W$ be a $W$-vertex subset. Among subsets $S\subseteq W$ with $S\mathrel{\preccurlyeq_c} U$ for some $\Gamma$-vertex subset $U$, ordered by coarse inclusion, there is a greatest coarse class; in a chart it is represented by $H\times\{0\}$.
@@ -1640,7 +1836,7 @@ With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), let $W$ be 
 If $S\subseteq W$ lies near a $\Gamma$-vertex subset $U$, then short paths from $S$ to $U$ cross the first endpoint set on the tree path from $W$ to $U$, so $S$ lies near that endpoint set. The endpoint sets in $W$ are the slices $H\times\{z\}$, which have finite Hausdorff distance from $H\times\{0\}$ by {eq}`eq-qk-W-metric`, and each of them is near its adjacent $\Gamma$-vertex subset.
 :::
 
-:::{prf:lemma} Lemma 5.13 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-recover
 
 With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), let $f\colon X_m(H)\to X_m(K)$ be a quasi-isometry, $U$ the $\Gamma$-chart at the identity, and $U'=h\Gamma$ its matched $\Gamma$-chart. Let $f_0\colon\Gamma\to\Gamma$ be the quasi-isometry obtained by moving $f|_U$ a bounded distance into $U'$ and translating by $h^{-1}$. Then $f_0(H)\mathrel{\sim_c} aK$ in $\Gamma$ for some $a\in\Gamma$.
@@ -1650,7 +1846,7 @@ With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), let $f\colo
 Let $W$ be a $W$-vertex subset adjacent to $U$ along the identity $H$-edge, and $W'=g(K\times Z_j)$ its matched vertex subset. Project $f(W)$ a uniformly bounded distance into $W'$, and project the image of $W'$ under a coarse inverse back into $W$. These maps preserve coarse containment, and their composites are a bounded distance from the corresponding identities. Since all $\Gamma$-vertex subsets are matched, they send subsets coarsely contained in some $\Gamma$-vertex subset to subsets with the same property. They therefore give inverse order isomorphisms of the coarse classes in {prf:ref}`lem-qk-greatest`. The greatest class maps to the greatest class, so $f(H\times\{0\})\mathrel{\sim_c} gK$. The copy of $H$ in $U$ is one bridge away from the slice $H\times\{0\}$, so $f_0(H)\mathrel{\sim_c} h^{-1}gK$ in $J_m(K)$. Applying the $1$-Lipschitz retraction $\rho_\Gamma$, which fixes $\Gamma\supseteq K$, gives $f_0(H)\mathrel{\sim_c}\rho_\Gamma(h^{-1}g)K$ in $\Gamma$.
 :::
 
-:::{prf:lemma} Lemma 5.14 of {cite}`LupiniQIKsigma2026`
+:::{prf:lemma}
 :label: lem-qk-markers
 
 With the notation of [](#sec-qk-vi-fixed) and [](#sec-qk-vi-models), at every matched pair of $\Gamma$-charts, the induced quasi-isometry maps the endpoint lines of $C$-edges at the source within a uniform Hausdorff distance of the endpoint lines of $C$-edges at the target, inducing a bijection between them.
@@ -1665,7 +1861,7 @@ A source $C$-line is uniformly close to its adjacent $\Gamma$- and $B$-vertex su
 
 We can now combine the recognition of vertex spaces with the absorption of finite-index changes. The following theorem is the geometric half of {prf:ref}`thm-qk-vi`; composed with the subgroup code of {prf:ref}`thm-qk-code`, it yields the reduction.
 
-:::{prf:theorem} Theorem 5.15 of {cite}`LupiniQIKsigma2026`
+:::{prf:theorem}
 :label: thm-qk-realization
 
 With the notation of [](#sec-qk-vi-fixed), let $m\ge4$. The map $H\mapsto J_m(H)$ is continuous from $\operatorname{Sub}(P)$ to one fixed marking space, and for all subgroups $H,K\le P$,
@@ -1685,7 +1881,7 @@ For continuity, a fixed marked word alternates between fixed blocks in $L$ and f
 
 The following theorem gives the continuous reduction used in {prf:ref}`cor-qk-answers`(2) and describes the family of output groups.
 
-:::{prf:theorem} Theorem C of {cite}`LupiniQIKsigma2026`
+:::{prf:theorem}
 :label: thm-qk-vi
 
 With the notation of [](#sec-qk-main-results) and [](#sec-qk-marked), there are an integer $D$ and a continuous map $\mathcal R\colon\mathcal G\to\mathcal G_D$ such that $G\mathrel{\simeq_{\mathrm{VI}}} H\Leftrightarrow\mathcal R(G)\mathrel{\simeq_{\mathrm{QI}}}\mathcal R(H)$ for all finitely generated marked groups $G,H$, including finite ones. More precisely, there are a fixed finitely generated group $L$ and a free subgroup $P\le L$ of rank four such that the groups
@@ -1710,15 +1906,104 @@ including finite and trivial quotients. Stabilisation, the code and the realisat
 :::{prf:remark}
 :label: rem-quasi-isometry-problems
 
-Virtually isomorphic groups are quasi-isometric. Thomas conjectured that
-isomorphism is strictly Borel reducible to quasi-isometry on $\mathcal{G}$
-(Conjecture 1.6 of {cite}`Thomas2003BLMS`), and asked whether the same holds for
-virtual isomorphism (Question 1.7 of {cite}`Thomas2003BLMS`). He also conjectured
-that there is no Borel way of selecting an isomorphism class, or a virtual
-isomorphism class, within each quasi-isometry class
-(Conjectures 4.1 and 4.2 of {cite}`Thomas2009`). LogicArtificialis proved the first conjecture
-({prf:ref}`thm-map-preprints`) and the first non-selection conjecture
-({prf:ref}`cor-qo-nonselection`), answered the question affirmatively
-({prf:ref}`thm-map-vi-qi`), and proved the second non-selection conjecture
-({prf:ref}`cor-qk-answers`).
+Virtually isomorphic groups are quasi-isometric. On $\mathcal{G}$,
+isomorphism is strictly Borel reducible to quasi-isometry
+({prf:ref}`thm-map-preprints`),
+and so is virtual isomorphism
+({prf:ref}`thm-map-vi-qi`). There is no Borel way of selecting an
+isomorphism class ({prf:ref}`cor-qo-nonselection`), or a virtual
+isomorphism class
+({prf:ref}`cor-qk-answers`), within each quasi-isometry class.
 :::
+
+% history
+
+Dougherty, Jackson and Kechris showed in 1994 that the shift of the free group $F_2$ gives a
+universal countable Borel equivalence relation (Proposition 1.8 of {cite}`DJK1994`). Thomas and
+Veličković proved in 1999 that isomorphism of finitely generated groups is equally complicated,
+as Hjorth and Kechris had conjectured, and that the same holds for conjugacy of subgroups of
+$F_2$ (Theorem 7, p. 371 of {cite}`ThomasVelickovic1999`). Stuck and Zimmer had shown that this
+conjugacy relation is not smooth {cite:p}`StuckZimmer1994`. Gao found a shorter proof, by the
+code described in [](#sec-qo-shift) (Lemma 2, pp. 654–656 of {cite}`Gao2000`), and Andretta,
+Camerlo and Hjorth extended the result to all countable groups that contain $F_2$
+{cite:p}`AndrettaCamerloHjorth2001`. The further examples of {prf:ref}`rem-fg-other-universal`
+are listed by Kechris {cite:p}`Kechris2024`: the one on $2$-generated groups is due to Hjorth,
+the one on fields to Thomas and Veličković, and the one on trees to Jackson, Kechris and Louveau
+{cite:p}`JacksonKechrisLouveau2002`. Williams proved the universality of embeddability in 2014
+{cite:p}`Williams2014`, in answer to a question of Louveau and Rosendal, who had studied such
+quasi-orders in {cite}`LouveauRosendal2005`.
+
+The space of marked groups goes back to Grigorchuk's paper of 1984 on growth
+{cite:p}`Grigorchuk1984`, and was studied further by Champetier {cite:p}`Champetier2000`. The
+groups constructed by Grigorchuk already lie in $2^{\aleph_0}$ quasi-isometry classes, as Thomas
+points out (p. 282 of {cite}`Thomas2008`). Bowditch stated this result in 1998 and gave an
+elementary proof with small cancellation groups {cite:p}`Bowditch1998`. Thomas began to compare
+the coarser relations with isomorphism: virtual isomorphism in 2003, on the space of infinite
+finitely generated groups with universe $\mathbb{N}$ (pp. 777–778 of {cite}`Thomas2003BLMS`),
+quasi-isometry in 2006 {cite:p}`Thomas2006Cayley`, and commensurability in 2009, where it is
+also shown that commensurability is a countable Borel equivalence relation (proof of Theorem
+1.1, p. 903 of {cite}`Thomas2009`). That $E_1$ is not Borel reducible to a countable Borel
+equivalence relation, nor to an orbit equivalence relation of a Polish group, is due to Kechris
+and Louveau, who also characterised the hypersmooth relations as those reducible to $E_1$
+(Proposition 1.4, p. 220 of {cite}`KechrisLouveau1997`; Theorem 4.2 of
+{cite}`KechrisLouveau1997`; Proposition 1.3, p. 220 of {cite}`KechrisLouveau1997`).
+
+Thomas conjectured in 2003 that isomorphism is strictly Borel reducible to quasi-isometry, and
+asked whether virtual isomorphism is too (Conjecture 1.6 and Question 1.7 of
+{cite}`Thomas2003BLMS`). In 2008 Thomas proved that the three relations are $K_\sigma$ (Theorems
+3.1, 3.2 and 6.4 of {cite}`Thomas2008`) and that virtual isomorphism is not universal among the
+$K_\sigma$ equivalence relations (Theorem 6.11 of {cite}`Thomas2008`), and conjectured that
+quasi-isometry is Conjecture 1.9 of {cite}`Thomas2008`. The paper rests on the universal
+$K_\sigma$ relation of Rosendal {cite:p}`Rosendal2005`, with the coordinate sets shifted by one
+(Definition 4.1 and Theorem 4.2, p. 290 of {cite}`Thomas2008`). In 2009 Thomas added the
+conjectures that neither an isomorphism class nor a virtual isomorphism class can be selected in
+a Borel way within each quasi-isometry class (§4, p. 907 of {cite}`Thomas2009`; Conjectures 4.1
+and 4.2 of {cite}`Thomas2009`). Both are repeated in a preprint of 2026 (Conjectures 2.5 and 2.6
+of {cite}`Thomas2026`).
+
+LogicArtificialis proved these conjectures, and answered the question affirmatively, in two
+preprints of 2026 that are deposited on Zenodo and have not been refereed. The first
+{cite:p}`LupiniQuasiIsometry2026`, read in its second version, of 17 October 2026, contains
+{prf:ref}`thm-qo-continuous` and {prf:ref}`thm-qo-main` and {prf:ref}`cor-qo-nonselection`, and
+is followed in [](#sec-qo-main-results) to [](#sec-qo-consequences). The second
+{cite:p}`LupiniQIKsigma2026`, read in its second version, of 28 November 2026, contains
+{prf:ref}`thm-qk-universal` and {prf:ref}`thm-qk-vi` and {prf:ref}`cor-qk-answers`, and is
+followed in the rest of the entry. A second proof of the theorem on selection (Section 6 of
+{cite}`LupiniQIKsigma2026`), for which the tools of [](#sec-qk-prelim) are also used, and
+Sections 7 and 8 of the preprint, on the Borel degree of virtual isomorphism and its relation to
+the summable ideal, are not used here.
+
+The proofs draw on geometric group theory. {prf:ref}`lem-qo-MSW` is a lemma of Mosher, Sageev
+and Whyte (Lemma 3.8 of {cite}`MosherSageevWhyte2011`). Its statement contains all three
+assertions, while the printed proof concentrates on the bound for components; the general case
+uses the coarse Alexander duality of Kapovich and Kleiner (Theorem 7.5, p. 318 of
+{cite}`KapovichKleiner2005`), and Step 1 is the case of manifolds (pp. 37–38, or pp. 39–40 in
+arXiv v2 of {cite}`MosherSageevWhyte2011`). That the lemma helps with edge groups that are not
+of finite type is anticipated in the remark after Proposition 3.16 of
+{cite}`MosherSageevWhyte2011`. {prf:ref}`lem-qk-nonseparation` develops the same method, with
+the topology of Engelking {cite:p}`Engelking1978` and Hatcher {cite:p}`Hatcher2002`. The
+orientation of the tree in {prf:ref}`prop-qo-confinement` and {prf:ref}`thm-qk-confinement`
+follows Papasoglu and Whyte, who treat bounded edge spaces (Lemma 3.2 of
+{cite}`PapasogluWhyte2002`). The matching of vertex spaces in {prf:ref}`lem-qo-balanced` has a
+predecessor in their gluing argument for groups with infinitely many ends (Lemma 1.1 of
+{cite}`PapasogluWhyte2002`). Pattern rigidity is a theorem of Schwartz {cite:p}`Schwartz1997`.
+Kapovich proved that every nonelementary subgroup of a torsion-free hyperbolic group contains a
+free subgroup of rank two that is malnormal and quasiconvex in the whole group (Theorem 7.7 in
+arXiv v1 of {cite}`Kapovich1999`). The variant in {prf:ref}`lem-qo-free-subgroup` and
+{prf:ref}`lem-qk-vi-malnormal` is proved by a construction of Dahmani, Guirardel and Osin
+{cite:p}`DahmaniGuirardelOsin2017`, applied to elements supplied by a theorem of Hull
+{cite:p}`Hull2016`.
+
+The codes have their own sources. The coding of eventual equality by central quotients in
+[](#sec-qo-E1) adapts one of Thomas, used again in Lemma 5.7 and Theorem 5.6 of
+{cite}`Thomas2008`, and the maps in the proof of {prf:ref}`lem-qk-coverage` are those of proof
+of Lemma 6.9, pp. 304–305 of {cite}`Thomas2008`. Asphericity in
+{prf:ref}`lem-qk-relation-module` is taken from Gruber {cite:p}`Gruber2015`; the classical
+argument with diagrams is due to Ol'shanskii {cite:p}`Olshanskii1991`, and the relation between
+asphericity of presentations and of their complexes is explained by Chiswell, Collins and
+Huebschmann (Propositions 1.3 and 1.5, pp. 6–7 of {cite}`ChiswellCollinsHuebschmann1981`).
+Greendlinger's lemma is used as in the book of Lyndon and Schupp {cite:p}`LyndonSchupp2001`.
+{prf:ref}`lem-qk-lattice` rests on a theorem of Agol {cite:p}`Agol2013`, the code of
+{prf:ref}`thm-qk-code` on an embedding lemma of Minasyan {cite:p}`Minasyan2009`, and
+{prf:ref}`lem-qk-freeproducts` on methods of Whyte (Lemma 4.2 and Theorems 4.3 and 5.2 of
+{cite}`Whyte1999`).

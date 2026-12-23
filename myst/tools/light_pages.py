@@ -48,15 +48,19 @@ HIDDEN_ICON = re.compile(r'(<a\b[^>]*\bhref="https://modernmath\.com/[^>]*>(?:(?
 SPAN = re.compile(r"<span\b|</span>")
 
 # Draws the formulas near the screen, a few milliseconds at a time, also those that the
-# theme adds later (the previews of links); all of them before the page is printed.
+# theme adds later (the previews of links); all of them before the page is printed. The
+# theme writes a displayed formula again, as MathML, when it starts or stops being wider
+# than its box, and KaTeX and MathML differ in width: a formula that was drawn is drawn
+# again at once, before the browser measures it, or the two would alternate without end.
 DRAW = """<script>document.addEventListener("DOMContentLoaded",function(){
 if(!window.katex||!window.IntersectionObserver)return;
-var queue=[],busy=false;
+var queue=[],busy=false,drawn=new WeakSet();
+function box(m){return(m.closest(".katex-display")||m).parentNode}
 function draw(m){var a=m.querySelector("annotation"),x=a?a.textContent:m.getAttribute("data-tex"),s=document.createElement("span"),k;
 if(x===null||!m.isConnected||m.closest(".katex"))return;
 try{s.innerHTML=katex.renderToString(x,{displayMode:m.getAttribute("display")==="block",throwOnError:false,strict:false})}
 catch(e){return}
-if(k=s.querySelector(".katex"))m.replaceWith(k)}
+if(k=s.querySelector(".katex")){drawn.add(box(m));m.replaceWith(k)}}
 function work(){var t=performance.now();while(queue.length&&performance.now()-t<8)draw(queue.shift());
 if(queue.length)requestAnimationFrame(work);else busy=false}
 var near=new IntersectionObserver(function(seen){seen.forEach(function(e){
@@ -65,7 +69,9 @@ if(queue.length&&!busy){busy=true;requestAnimationFrame(work)}},{rootMargin:"150
 function watch(n){if(n.nodeType!==1||n.closest(".katex"))return;
 (n.localName==="math"?[n]:n.querySelectorAll("math")).forEach(function(m){if(!m.closest(".katex"))near.observe(m)})}
 watch(document.body);
-new MutationObserver(function(all){all.forEach(function(c){c.addedNodes.forEach(watch)})})
+new MutationObserver(function(all){all.forEach(function(c){c.addedNodes.forEach(function(n){
+if(n.nodeType===1&&drawn.has(c.target))(n.localName==="math"?[n]:n.querySelectorAll("math")).forEach(draw);
+else watch(n)})})})
 .observe(document.body,{childList:true,subtree:true});
 addEventListener("beforeprint",function(){document.querySelectorAll("math").forEach(draw)})
 })</script>"""

@@ -7,15 +7,15 @@ A path is a continuous map from $[0,1]$ ({prf:ref}`def-path`), and a space is pa
 ({prf:ref}`thm-locally-path-connected-components`). The spaces whose topology is determined by their paths are the delta-generated spaces
 ({prf:ref}`def-delta-generated-space`); they are locally path-connected and sequential ({prf:ref}`thm-delta-generated-spaces`).
 
-Path-connected spaces are not empty, like connected spaces ({prf:ref}`def-connected-space`). Some authors, among them ({cite}`Engelking1989`) and
-{cite}`Willard1970`, say *pathwise connected* and admit the empty space. Homotopies of paths are not treated here.
+Path-connected spaces are not empty, like connected spaces ({prf:ref}`def-connected-space`).
+Another name is *pathwise connected*, and with some definitions the empty space has this
+property. Homotopies of paths are not treated here.
 
 :::{prf:definition} Path
 :label: def-path
 
 Let $X$ be a topological space and $x,y\in X$. A *path from $x$ to $y$* is a continuous map $\gamma\colon[0,1]\to X$ with $\gamma(0)=x$ and $\gamma(1)=y$. If
-there is such a path, $x$ is *joined* to $y$. If moreover $\gamma([0,1])\subseteq S$ for a set $S\subseteq X$, then $x$ is joined to $y$ *in $S$*
-(Definition 27.1 of {cite}`Willard1970`). The *reverse* of a path $\gamma$ from $x$ to $y$ is the map $t\mapsto\gamma(1-t)$. The *concatenation* of $\gamma$ with a
+there is such a path, $x$ is *joined* to $y$. If moreover $\gamma([0,1])\subseteq S$ for a set $S\subseteq X$, then $x$ is joined to $y$ *in $S$*. The *reverse* of a path $\gamma$ from $x$ to $y$ is the map $t\mapsto\gamma(1-t)$. The *concatenation* of $\gamma$ with a
 path $\delta$ from $y$ to $z$ is the map $\gamma\cdot\delta$ with $(\gamma\cdot\delta)(t)=\gamma(2t)$ for $0\le t\le\frac12$ and
 $(\gamma\cdot\delta)(t)=\delta(2t-1)$ for $\frac12\le t\le1$.
 :::
@@ -46,7 +46,7 @@ $[0,1]$, and $\gamma$ is continuous.
 
 A topological space is *path-connected* if it is not empty and any two of its points are joined by a path. A subset $S$ of a topological space $X$ is
 *path-connected* if it is so as a subspace, that is, if $S$ is not empty and any two points of $S$ are joined in $S$. The *path component* $P(x)$ of a point $x\in X$ is the
-set of the points of $X$ to which $x$ is joined (Definition 27.1 and Problem 27D of {cite}`Willard1970`). The path components of a subset of $X$ are those of the subspace.
+set of the points of $X$ to which $x$ is joined. The path components of a subset of $X$ are those of the subspace.
 :::
 
 :::{prf:proposition} Path components
@@ -55,7 +55,7 @@ set of the points of $X$ to which $x$ is joined (Definition 27.1 and Problem 27D
 Let $X$ be a topological space.
 
 1. For $x\in X$ the set $P(x)$ is path-connected and contains every path-connected set that contains $x$. The path components of $X$ form a partition of $X$.
-1. For every $x\in X$ we have $P(x)\subseteq C(x)$ (Problem 27D.1 of {cite}`Willard1970`). Every connected component of $X$ is a union of path components.
+1. For every $x\in X$ we have $P(x)\subseteq C(x)$. Every connected component of $X$ is a union of path components.
 1. If $f\colon X\to Y$ is a continuous map to a topological space $Y$, then $f(P(x))\subseteq P(f(x))$ for every $x\in X$.
 1. The path component of a point $(x_i)_{i\in I}$ of a product $\prod_{i\in I}X_i$ of topological spaces is $\prod_{i\in I}P(x_i)$.
 
@@ -78,11 +78,11 @@ $t\mapsto\gamma(s-st)$. So $\gamma$ is a path in $P(x)$, and any two points of $
 
 Let $X$ and $Y$ be topological spaces and $S\subseteq X$.
 
-1. If $S$ is path-connected, $S$ is connected (Theorem 27.2 of {cite}`Willard1970`).
-1. If $S$ is path-connected and $f\colon X\to Y$ is continuous, or only continuous on $S$, then $f(S)$ is path-connected (Problem 6.3.9 of {cite}`Engelking1989`). In particular quotient spaces of
+1. If $S$ is path-connected, $S$ is connected.
+1. If $S$ is path-connected and $f\colon X\to Y$ is continuous, or only continuous on $S$, then $f(S)$ is path-connected. In particular quotient spaces of
    path-connected spaces are path-connected.
 1. If $S$ and $T\subseteq X$ are path-connected and $S\cap T$ is not empty, $S\cup T$ is path-connected.
-1. A product of nonempty topological spaces is path-connected if and only if every factor is path-connected (Problem 6.3.9 of {cite}`Engelking1989`).
+1. A product of nonempty topological spaces is path-connected if and only if every factor is path-connected.
 1. If $S$ is path-connected and $x_0,\dots,x_n\in S$, there is a path $\gamma$ from $x_0$ to $x_n$ in $S$ with $x_i\in\gamma([0,1])$ for every $i$.
 
 :::
@@ -105,7 +105,7 @@ product is not empty, surjective.
 :label: ex-sine-curve
 
 Let $T=\{(t,\sin(1/t)):0<t\le1\}\subseteq\mathbb{R}^2$ and $X=\overline{T}=T\cup(\{0\}\times[-1,1])$. The set $T$ is the image of $(0,1]$ under a continuous map, so it is path-connected, and its closure $X$ is a connected compact
-space ({prf:ref}`prop-connected-closure`). It is not path-connected (Problem 27A of {cite}`Willard1970`): suppose that $\gamma=(\gamma_1,\gamma_2)$ is a path in $X$ from $(0,0)$ to $(1,\sin1)$, and let $s$ be the
+space ({prf:ref}`prop-connected-closure`). It is not path-connected: suppose that $\gamma=(\gamma_1,\gamma_2)$ is a path in $X$ from $(0,0)$ to $(1,\sin1)$, and let $s$ be the
 greatest number in $[0,1]$ with $\gamma_1(s)=0$. For every $r\in(s,1]$ the set $\gamma_1([s,r])$ is an interval that contains $0$ and a positive number, so it contains numbers $t>0$ with $\sin(1/t)=1$ and with
 $\sin(1/t)=-1$. So $\gamma_2$ takes the values $1$ and $-1$ on $[s,r]$ for every $r$, and it is not continuous at $s$, a contradiction. In particular the closure of a path-connected set need not be path-connected.
 :::
@@ -113,7 +113,7 @@ $\sin(1/t)=-1$. So $\gamma_2$ takes the values $1$ and $-1$ on $[s,r]$ for every
 :::{prf:definition} Locally path-connected space
 :label: def-locally-path-connected-space
 
-A topological space $X$ is *locally path-connected* if for every $x\in X$ every neighbourhood of $x$ contains a path-connected neighbourhood of $x$ (Definition 27.4 of {cite}`Willard1970`).
+A topological space $X$ is *locally path-connected* if for every $x\in X$ every neighbourhood of $x$ contains a path-connected neighbourhood of $x$.
 :::
 
 :::{prf:proposition} Criteria for local path-connectedness
@@ -122,7 +122,7 @@ A topological space $X$ is *locally path-connected* if for every $x\in X$ every 
 For a topological space $X$ the following conditions are equivalent.
 
 - (a) $X$ is locally path-connected.
-- (b) The path components of every open subset of $X$ are open in $X$ (Problem 27D.2 of {cite}`Willard1970`).
+- (b) The path components of every open subset of $X$ are open in $X$.
 - (c) The path-connected open subsets of $X$ form a base of the topology of $X$.
 
 :::
@@ -139,9 +139,9 @@ neighbourhood of each of its points, and it is open ({prf:ref}`prop-neighbourhoo
 
 Let $X$ be a locally path-connected space.
 
-1. The space $X$ is locally connected (Problem 6.3.10 of {cite}`Engelking1989`).
-1. The path components of $X$ are clopen, and they are the connected components of $X$ (Problem 27D.3 of {cite}`Willard1970`). If $X$ is compact, there are only finitely many of them.
-1. The space $X$ is path-connected if and only if it is connected (Theorem 27.5 of {cite}`Willard1970`). More generally an open subset of $X$ is path-connected if and only if it is connected.
+1. The space $X$ is locally connected.
+1. The path components of $X$ are clopen, and they are the connected components of $X$. If $X$ is compact, there are only finitely many of them.
+1. The space $X$ is path-connected if and only if it is connected. More generally an open subset of $X$ is path-connected if and only if it is connected.
 
 :::
 
@@ -161,8 +161,6 @@ $C(x)\subseteq P(x)$ ({prf:ref}`prop-connected-subsets`(3)), and the other inclu
 1. If $f\colon X\to Y$ is a quotient map, or only a coinducing map, and $X$ is locally path-connected, then $Y$ is locally path-connected.
 1. Sums of locally path-connected spaces are locally path-connected.
 1. A product of nonempty topological spaces is locally path-connected if and only if all factors are locally path-connected and all but finitely many factors are path-connected.
-
-See Problem 6.3.10 of {cite}`Engelking1989`.
 :::
 
 :::{prf:proof}
@@ -194,14 +192,14 @@ A topological space $X$ is *delta-generated* if a set $U\subseteq X$ is open whe
 :::{prf:theorem} Delta-generated spaces
 :label: thm-delta-generated-spaces
 
-1. For a topological space $X$ the following conditions are equivalent (Section 3.2 of {cite}`ChristensenSinnamonWu2014`).
+1. For a topological space $X$ the following conditions are equivalent.
    - (a) $X$ is delta-generated.
    - (b) A set $U\subseteq X$ is open whenever $\gamma^{-1}(U)$ is open in $[0,1]$ for every path $\gamma$ in $X$.
    - (c) A set $U\subseteq X$ is open whenever $f^{-1}(U)$ is open in $\Delta^n$ for every $n\in\mathbb{N}$ and every continuous map $f\colon\Delta^n\to X$ from the standard simplex $\Delta^n\subseteq\mathbb{R}^{n+1}$.
 
-   In Definition 3.9 of {cite}`ChristensenSinnamonWu2014` condition (c) is the definition of the delta-generated spaces.
-1. Every delta-generated space is locally path-connected (Propositions 3.4 and 3.10 of {cite}`ChristensenSinnamonWu2014`) and sequential.
-1. Every locally path-connected first countable space is delta-generated (Proposition 3.11 of {cite}`ChristensenSinnamonWu2014`).
+   The name delta-generated refers to condition (c).
+1. Every delta-generated space is locally path-connected and sequential.
+1. Every locally path-connected first countable space is delta-generated.
 
 :::
 
@@ -226,6 +224,38 @@ $x_k\in W_k\setminus U$. The points $x_{k+1}$ and $x_k$ belong to $W_k$, so ther
 path, parametrised by an affine map. It maps $[0,2^{-k}]$ into $W_k\subseteq V_k$, so it is continuous at $0$, and it is a path. The set $\gamma^{-1}(U)$ is open and contains $0$ but none of the numbers $2^{-k}$, a contradiction. So $U$ is open, and $X$ is
 delta-generated by (1).
 :::
+
+% history
+
+Sets whose points can be joined by lines are older than connected sets in general. In the
+function theory of Weierstrass a region is an open set in which any two points are joined by a
+polygonal line; Hausdorff reports this in 1914 and proves that every connected open subset of
+$\mathbb{R}^n$ has the property (Chapter VIII, §10, Theorem VII of {cite}`Hausdorff1914`). It is
+the case of open sets of $\mathbb{R}^n$ in {prf:ref}`thm-locally-path-connected-components`.
+Hausdorff's notes also show, with the graph of $\sin(1/x)$ for $x>0$ and the origin, that a
+connected set need not have a stronger property of this kind, that any two of its points belong
+to a closed connected part of it (p. 458 of {cite}`Hausdorff1914`). The closure of this graph is
+the space of {prf:ref}`ex-sine-curve`.
+
+The search for the sets that are continuous images of a segment led to the local notion.
+Mazurkiewicz gave a criterion in 1913 for bounded closed connected sets in $\mathbb{R}^n$: any
+two points are joined by an arc in the set, and the diameter of the arc tends to $0$ when the
+points approach each other {cite:p}`Mazurkiewicz1913`. That any two points of such an image are
+joined by an arc in it was proved by R. L. Moore in 1917 {cite:p}`MooreRL1917`, by Tietze
+{cite:p}`Tietze1919` and by Mazurkiewicz {cite:p}`Mazurkiewicz1920`, independently of one
+another.
+
+The delta-generated spaces go back to J. Smith, who proposed them for homotopy theory. Fajstrup
+and Rosický proved in 2008 that they form a locally presentable category
+{cite:p}`FajstrupRosicky2008`. Christensen, Sinnamon and Wu showed that they are the spaces that
+arise from diffeological spaces, and proved that they are locally path-connected and that
+locally path-connected first countable spaces are among them (Section 3.2 of
+{cite}`ChristensenSinnamonWu2014`); their definition is condition (c) of
+{prf:ref}`thm-delta-generated-spaces` (Definition 3.9 of {cite}`ChristensenSinnamonWu2014`).
+
+The rest of the text follows Section 27 of Willard's book {cite:p}`Willard1970` and Problems
+6.3.9 and 6.3.10 of Engelking's {cite:p}`Engelking1989`. Both books say “pathwise connected”,
+and both admit the empty space.
 
 % formalisation-note
 

@@ -9,13 +9,14 @@ alone.
 
 \begin{definition}[Equivalence of categories]\label{def:equivalence-of-categories}
 \uses{def:natural-transformation}
+\source{\cite[Definition~1.5.4 and Lemma~1.5.5]{Riehl2016}}
 An \emph{equivalence} of categories consists of functors
 $F\colon\mathcal{C}\to\mathcal{D}$ and $G\colon\mathcal{D}\to\mathcal{C}$ and
 natural isomorphisms $\eta\colon1_{\mathcal{C}}\Rightarrow GF$ and
 $\epsilon\colon FG\Rightarrow1_{\mathcal{D}}$; then $\mathcal{C}$ and
 $\mathcal{D}$ are \emph{equivalent}, $\mathcal{C}\simeq\mathcal{D}$, and $G$ is
 a \emph{quasi-inverse} of $F$. Equivalence of categories is an equivalence
-relation \cite[Definition~1.5.4 and Lemma~1.5.5]{Riehl2016}. An
+relation. An
 \emph{isomorphism} of categories is a functor with an inverse functor; and a
 \emph{duality}, or \emph{anti-equivalence}, between $\mathcal{C}$ and
 $\mathcal{D}$ is an equivalence $\mathcal{C}^{\mathrm{op}}\simeq\mathcal{D}$.
@@ -23,13 +24,14 @@ $\mathcal{D}$ is an equivalence $\mathcal{C}^{\mathrm{op}}\simeq\mathcal{D}$.
 
 \begin{theorem}\label{thm:equivalence-criterion}
 \uses{def:equivalence-of-categories, def:full-faithful}
+\source{\cite[Theorem~1.5.9]{Riehl2016}}
 A functor that is part of an equivalence of categories is fully faithful and
 essentially surjective. Conversely, assuming the axiom of choice, every fully
-faithful and essentially surjective functor is part of an equivalence
-\cite[Theorem~1.5.9]{Riehl2016}.
+faithful and essentially surjective functor is part of an equivalence.
 \end{theorem}
 
 \begin{proof}
+\source{\cite[proof of Theorem~1.5.9]{Riehl2016}}
 Let $F$, $G$, $\eta$ and $\epsilon$ form an equivalence. The isomorphisms
 $\epsilon_d\colon FGd\to d$ show that $F$ is essentially surjective. Since
 $GFf=\eta_{c'}f\eta_c^{-1}$ for $f\colon c\to c'$, the functor $F$ is faithful,
@@ -42,60 +44,80 @@ by full faithfulness, a unique morphism $G\ell$ with
 $F(G\ell)=\epsilon_{d'}^{-1}\,\ell\,\epsilon_d$; uniqueness makes $G$ a functor
 and $\epsilon$ natural. Finally $\eta_c\colon c\to GFc$ is defined as the
 unique morphism with $F\eta_c=\epsilon_{Fc}^{-1}$; it is an isomorphism because
-$F$ reflects isomorphisms, and it is natural by faithfulness of $F$
-\cite[proof of Theorem~1.5.9]{Riehl2016}.
+$F$ reflects isomorphisms, and it is natural by faithfulness of $F$.
 \end{proof}
 
 \begin{example}\label{ex:equivalences}
 \uses{thm:equivalence-criterion, ex:categories, thm:pontryagin-duality-equivalence}
+\source{\cite[Example~1.5.6 and Corollary~1.5.11]{Riehl2016};
+  \cite[Proposition~1.5.12 and Corollary~1.5.13]{Riehl2016}; \cite[Example~1.5.6]{Riehl2016}}
 \begin{enumerate}
 \item For a field $k$, the non-zero finite-dimensional vector spaces over
   $k$ form a category equivalent to the category of matrices over $k$ of
   Example~\ref{ex:categories}, whose objects are the positive integers; the
   equivalence sends $n$ to
-  $k^n$, and a quasi-inverse requires the choice of a basis of each space
-  \cite[Example~1.5.6 and Corollary~1.5.11]{Riehl2016}.
+  $k^n$, and a quasi-inverse requires the choice of a basis of each space.
 \item A groupoid is \emph{connected} if any two objects are joined by a
   morphism. A connected groupoid is equivalent to the automorphism group of
   any of its objects, viewed as a one-object category; for the fundamental
   groupoid of a path-connected space, this shows that the fundamental groups
-  at different base points are isomorphic
-  \cite[Proposition~1.5.12 and Corollary~1.5.13]{Riehl2016}.
+  at different base points are isomorphic.
 \item The category of pointed sets is equivalent to the category of sets and
-  partially defined functions \cite[Example~1.5.6]{Riehl2016}.
+  partially defined functions.
 \item Pontryagin duality is a duality of the category of locally compact
   abelian groups with itself (Theorem~\ref{thm:pontryagin-duality-equivalence}).
 \end{enumerate}
 \end{example}
 
 \begin{definition}[Skeleton]\label{def:skeleton-category}
+\source{\cite[Definition~1.5.15 and Remark~1.5.16]{Riehl2016}}
 A category is \emph{skeletal} if isomorphic objects in it are equal. Choosing
 one object in each isomorphism class of a category $\mathcal{C}$ and taking
 the full subcategory on these objects gives the \emph{skeleton} of
-$\mathcal{C}$ \cite[Definition~1.5.15 and Remark~1.5.16]{Riehl2016}.
+$\mathcal{C}$.
 \end{definition}
 
 \begin{proposition}[Skeletons]\label{prop:skeleton-category}
 \uses{def:skeleton-category, thm:equivalence-criterion}
+\source{\cite[Definition~1.5.15 and Remark~1.5.16]{Riehl2016}}
 The skeleton of a category $\mathcal{C}$ is a skeletal category equivalent to
 $\mathcal{C}$, by Theorem~\ref{thm:equivalence-criterion}, and it is unique up
 to isomorphism. An equivalence between skeletal categories is an isomorphism,
-so two categories are equivalent if and only if their skeletons are isomorphic
-\cite[Definition~1.5.15 and Remark~1.5.16]{Riehl2016}.
+so two categories are equivalent if and only if their skeletons are isomorphic.
 \end{proposition}
 
 \begin{remark}\label{rem:equivalence-invariance}
 \uses{def:equivalence-of-categories, prop:creation}
+\source{\cite[p.~30, footnote~37]{Riehl2016}; \cite[Remark~1.5.14]{Riehl2016}}
 Notions defined by composition and by the existence of morphisms, such as
 isomorphisms, monomorphisms, epimorphisms and the limits and colimits of
 Section~\ref{sec:limits}, are invariant under equivalence: an equivalence
 preserves, reflects and creates all limits and colimits
-(Proposition~\ref{prop:creation}). Riehl notes that Grothendieck introduced
-equivalences of categories in the form of adjoint equivalences
-(Proposition~\ref{prop:adjoint-equivalence}) \cite[p.~30, footnote~37]{Riehl2016}.
+(Proposition~\ref{prop:creation}). Every equivalence can be made into an adjoint equivalence
+(Proposition~\ref{prop:adjoint-equivalence}).
 Properties that depend on the objects themselves, such as having exactly one
 object in an isomorphism class, are not invariant; a choice of quasi-inverse
 generally requires the axiom of choice, and even when one functor of an
-equivalence is natural in some parameter the quasi-inverse need not be
-\cite[Remark~1.5.14]{Riehl2016}.
+equivalence is natural in some parameter the quasi-inverse need not be.
 \end{remark}
+
+\history
+
+Equivalences of categories were introduced by Grothendieck in the paper on homological algebra of
+1957 \cite[\S1.2]{Grothendieck1957}, with the remark that the equivalences met in practice are
+hardly ever isomorphisms. The definition given there asks in addition that the two natural
+isomorphisms be compatible, so that it is the notion of an adjoint equivalence of
+Proposition~\ref{prop:adjoint-equivalence}, as Riehl notes \cite[p.~30, footnote~37]{Riehl2016}.
+
+Gabriel \cite[Chapitre~I, \S8]{Gabriel1962} started from the same definition and proved that the
+compatibility can be left out when only the existence of an equivalence matters. The same
+proposition contains Theorem~\ref{thm:equivalence-criterion}: a functor is part of an equivalence
+if and only if it is bijective on morphisms between any two objects and reaches every object up to
+isomorphism \cite[Chapitre~I, Proposition~12]{Gabriel1962}. Gabriel remarked in the introduction
+that two categories are equivalent when they are isomorphic in the category whose morphisms are
+the isomorphism classes of functors.
+
+Skeletal categories and the facts of Proposition~\ref{prop:skeleton-category} are in an exercise
+of the book of Freyd \cite[Chapter~3, Exercise~A]{Freyd1964}, who believed the term skeleton to be
+due to Isbell and stated that Isbell knew these facts \cite[Appendix]{Freyd1964}. The text follows
+Section~1.5 of the book of Riehl \cite{Riehl2016}.

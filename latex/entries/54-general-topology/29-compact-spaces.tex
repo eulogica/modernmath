@@ -8,31 +8,25 @@ passes to closed subsets and to continuous images (Proposition~\ref{prop:compact
 and it can be tested on covers by sets of a subbase, by Alexander's theorem
 (Theorem~\ref{thm:alexander-subbase}).
 
-No separation axiom is part of the definition, as in \cite[Chapter~5]{Kelley1975} and in
-Mathlib. Bourbaki and Engelking call the spaces defined here quasi-compact, and call them
-compact if they are also Hausdorff spaces \cite[Chapter~I, \S9, no.~1]{Bourbaki1989},
-\cite[Section~3.1]{Engelking1989}. Several other parts of this encyclopaedia follow the
-second convention, and say so. Products of compact spaces are in
+No separation axiom is part of the definition. Elsewhere the spaces defined here are often
+called quasi-compact, and compact if they are also Hausdorff spaces. Several other parts of
+this encyclopaedia follow the second convention, and say so. Products of compact spaces are in
 Section~\ref{sec:products-of-compact-spaces}, and compact sets in Hausdorff and regular
 spaces in Section~\ref{sec:compact-hausdorff-spaces}.
 
-The statements are formalised in Mathlib, in the files
-\texttt{Topology/Compactness/Compact.lean}, by Johannes Hölzl, Mario Carneiro and Yury
-Kudryashov, \texttt{Topology/Compactness/Bases.lean}, by Andrew Yang and Dagur Asgeirsson,
-\texttt{Topology/Compactness/NhdsKer.lean}, by Yury Kudryashov, and
-\texttt{Topology/Separation/Basic.lean}, by Johannes Hölzl and Mario Carneiro.
-
 \begin{definition}[Compact set, compact space]\label{def:compact-space}
 \uses{def:topological-space}
+\source{\cite[Chapter~5, p.~135]{Kelley1975}}
 Let $X$ be a topological space. A set $A\subseteq X$ is \emph{compact} if every open cover
 of $A$ has a finite subcover: for every family $(U_i)_{i\in I}$ of open subsets of $X$ with
 $A\subseteq\bigcup_{i\in I}U_i$ there is a finite set $J\subseteq I$ with
 $A\subseteq\bigcup_{i\in J}U_i$. The space $X$ is a \emph{compact space} if the set $X$ is
-compact \cite[Chapter~5, p.~135]{Kelley1975}, and a \emph{noncompact space} otherwise.
+compact, and a \emph{noncompact space} otherwise.
 \end{definition}
 
 \begin{theorem}[Characterisations of compact sets]\label{thm:compact-criteria}
 \uses{def:compact-space, def:cluster-point, def:filter-convergence, def:ultrafilter}
+\source{\cite[Chapter~5, Theorem~1]{Kelley1975}; \cite[Chapter~I, \S9, no.~1]{Bourbaki1989}}
 Let $X$ be a topological space and $A\subseteq X$. The following are equivalent:
 \begin{enumerate}
 \item[(a)] $A$ is compact;
@@ -43,10 +37,8 @@ Let $X$ be a topological space and $A\subseteq X$. The following are equivalent:
 \item[(d)] every ultrafilter on $X$ that contains $A$ converges to a point of $A$.
 \end{enumerate}
 In particular, $X$ is a compact space if and only if every family of closed subsets of $X$
-with the finite intersection property has a nonempty intersection
-\cite[Chapter~5, Theorem~1]{Kelley1975}, if and only if every proper filter on $X$ has a
-cluster point, and if and only if every ultrafilter on $X$ converges
-\cite[Chapter~I, \S9, no.~1]{Bourbaki1989}.
+with the finite intersection property has a nonempty intersection, if and only if every proper filter on $X$ has a
+cluster point, and if and only if every ultrafilter on $X$ converges.
 \end{theorem}
 
 \begin{proof}
@@ -77,19 +69,22 @@ The last assertion is the case $A=X$.
 
 \begin{proposition}[Compact sets]\label{prop:compact-sets}
 \uses{def:compact-space, def:continuous-map, def:relative-continuity, def:subspace, def:embedding, def:open-closed-embedding, def:quotient-space, def:finer-topology, def:filter-convergence, def:neighbourhood-kernel}
+\source{\cite[Chapter~I, \S9, no.~3, Proposition~5]{Bourbaki1989};
+  \cite[Chapter~I, \S9, no.~3, Proposition~3]{Bourbaki1989};
+  \cite[Chapter~I, \S9, no.~4, Theorem~2]{Bourbaki1989};
+  \cite[Chapter~5, Theorem~8]{Kelley1975};
+  \cite[Chapter~I, \S9, no.~1, Example~1]{Bourbaki1989};
+  \cite[Chapter~I, \S9, no.~3, Example~2]{Bourbaki1989}}
 Let $X$ and $Y$ be topological spaces.
 \begin{enumerate}
 \item Every finite subset of $X$ is compact, and the union of a finite family of compact
-  subsets of $X$ is compact \cite[Chapter~I, \S9, no.~3, Proposition~5]{Bourbaki1989}.
+  subsets of $X$ is compact.
 \item If $A\subseteq X$ is compact, $F\subseteq X$ is closed and $U\subseteq X$ is open,
   then $A\cap F$ and $A\setminus U$ are compact. In particular a closed subset of a compact
-  set is compact, and so is a closed subset of a compact space
-  \cite[Chapter~I, \S9, no.~3, Proposition~3]{Bourbaki1989}.
+  set is compact, and so is a closed subset of a compact space.
 \item If $A\subseteq X$ is compact and $f\colon X\to Y$ is continuous, or only continuous
-  on $A$, then $f(A)$ is compact
-  \cite[Chapter~I, \S9, no.~4, Theorem~2]{Bourbaki1989}. If $X$ is a compact space and
-  $f\colon X\to Y$ is continuous and surjective, then $Y$ is a compact space
-  \cite[Chapter~5, Theorem~8]{Kelley1975}; in particular quotient spaces of compact spaces
+  on $A$, then $f(A)$ is compact. If $X$ is a compact space and
+  $f\colon X\to Y$ is continuous and surjective, then $Y$ is a compact space; in particular quotient spaces of compact spaces
   are compact.
 \item A set $A\subseteq X$ is compact if and only if the subspace $A$ is a compact space. If
   $f\colon X\to Y$ is inducing, a set $A\subseteq X$ is compact if and only if $f(A)$ is
@@ -99,9 +94,9 @@ Let $X$ and $Y$ be topological spaces.
   is a compact space if $Y$ is one.
 \item A compact set $A\subseteq X$ whose subspace topology is discrete is finite. So a subset
   of a discrete space is compact if and only if it is finite, and a discrete space is compact
-  if and only if it is finite \cite[Chapter~I, \S9, no.~1, Example~1]{Bourbaki1989}.
+  if and only if it is finite.
 \item If a sequence $(x_n)$ in $X$ converges to $x$, the set $\{x\}\cup\{x_n:n\in\mathbb{N}\}$
-  is compact \cite[Chapter~I, \S9, no.~3, Example~2]{Bourbaki1989}.
+  is compact.
 \item A set $A\subseteq X$ is compact if and only if its neighbourhood kernel $\ker(A)$ is
   compact.
 \end{enumerate}
@@ -144,21 +139,22 @@ only if it is a cover of $\ker(A)$, and the same holds for its finite subfamilie
 
 \begin{proposition}[Cluster points and limits in compact sets]\label{prop:compact-cluster-points}
 \uses{def:compact-space, def:cluster-point, def:filter-convergence, def:accumulation-point, def:neighbourhood}
+\source{\cite[Chapter~I, \S9, no.~1]{Bourbaki1989}; \cite[Chapter~5, Theorem~2]{Kelley1975};
+  \cite[Chapter~I, \S9, no.~1, Theorem~1]{Bourbaki1989};
+  \cite[Chapter~5, Theorem~5]{Kelley1975}}
 Let $X$ be a topological space, $A\subseteq X$ a compact set, $I$ a set, $\mathcal{F}$ a
 filter on $I$ and $f\colon I\to X$ a map.
 \begin{enumerate}
 \item If $f^{-1}(A)$ meets every set of $\mathcal{F}$, then $f$ has a cluster point along
   $\mathcal{F}$ that belongs to $A$. In particular every net and every sequence of points of
-  $A$ has a cluster point in $A$ \cite[Chapter~I, \S9, no.~1]{Bourbaki1989},
-  \cite[Chapter~5, Theorem~2]{Kelley1975}.
+  $A$ has a cluster point in $A$.
 \item Suppose that $f^{-1}(A)\in\mathcal{F}$, and let $B\subseteq X$ be a set that contains
   every cluster point of $f$ along $\mathcal{F}$ that belongs to $A$. Then
-  $f^{-1}(V)\in\mathcal{F}$ for every neighbourhood $V$ of $B$
-  \cite[Chapter~I, \S9, no.~1, Theorem~1]{Bourbaki1989}. In particular, if $y\in X$ and no
+  $f^{-1}(V)\in\mathcal{F}$ for every neighbourhood $V$ of $B$. In particular, if $y\in X$ and no
   point of $A$ other than $y$ is a cluster point of $f$ along $\mathcal{F}$, then $f$ has
   limit $y$ along $\mathcal{F}$.
 \item If $S\subseteq A$ is infinite, there is a point $x\in A$ such that every neighbourhood of
-  $x$ contains infinitely many points of $S$ \cite[Chapter~5, Theorem~5]{Kelley1975}; in
+  $x$ contains infinitely many points of $S$; in
   particular $x$ is an accumulation point of $S$.
 \end{enumerate}
 \end{proposition}
@@ -188,11 +184,12 @@ for every finite set $E$, so $V\cap S$ is infinite.
 
 \begin{proposition}[Directed families]\label{prop:compact-intersections}
 \uses{def:compact-space, def:neighbourhood}
+\source{\cite[Corollary~3.1.5]{Engelking1989}}
 Let $X$ be a topological space.
 \begin{enumerate}
 \item Let $(K_i)_{i\in I}$ be a nonempty family of closed compact subsets of $X$ such that for
   all $i,j\in I$ there is $k\in I$ with $K_k\subseteq K_i\cap K_j$. Every neighbourhood of
-  $\bigcap_{i\in I}K_i$ contains some $K_i$ \cite[Corollary~3.1.5]{Engelking1989}. In
+  $\bigcap_{i\in I}K_i$ contains some $K_i$. In
   particular, if every $K_i$ is nonempty, then $\bigcap_{i\in I}K_i\neq\emptyset$.
 \item If $K_0\supseteq K_1\supseteq K_2\supseteq\cdots$ are nonempty closed subsets of $X$ and
   $K_0$ is compact, then $\bigcap_{n\in\mathbb{N}}K_n\neq\emptyset$.
@@ -220,10 +217,11 @@ any $i\in I$ will do.
 
 \begin{theorem}[Alexander's subbase theorem]\label{thm:alexander-subbase}
 \uses{def:compact-space, def:generated-topology}
+\source{\cite[Chapter~5, Theorem~6]{Kelley1975}}
 Let $X$ be a topological space, $\mathcal{S}$ a subbase of its topology and $A\subseteq X$. If
 every cover of $A$ by sets of $\mathcal{S}$ has a finite subcover, then $A$ is compact. In
 particular, $X$ is a compact space if every cover of $X$ by sets of $\mathcal{S}$ has a finite
-subcover \cite[Chapter~5, Theorem~6]{Kelley1975}.
+subcover.
 \end{theorem}
 
 \begin{proof}
@@ -241,10 +239,11 @@ impossible. So this cover of $A$ by sets of $\mathcal{S}$ has no finite subcover
 
 \begin{proposition}[Compact sets and bases]\label{prop:compact-bases}
 \uses{def:compact-space, def:topological-basis}
+\source{\cite[Chapter~5, p.~139]{Kelley1975}}
 Let $X$ be a topological space and $\mathcal{B}$ a base of its topology.
 \begin{enumerate}
 \item A set $A\subseteq X$ is compact if and only if every cover of $A$ by sets of
-  $\mathcal{B}$ has a finite subcover \cite[Chapter~5, p.~139]{Kelley1975}.
+  $\mathcal{B}$ has a finite subcover.
 \item Every compact open subset of $X$ is the union of a finite subset of $\mathcal{B}$. If
   every set of $\mathcal{B}$ is compact, the compact open subsets of $X$ are exactly the unions
   of the finite subsets of $\mathcal{B}$.
@@ -284,3 +283,44 @@ of the nonempty closed subsets of $S$ has a minimal element $M$ by Zorn's lemma
 $M$, so $\overline{\{x\}}=M$, and likewise $\overline{\{y\}}=M$. Hence $x=y$, because $X$ is a
 $T_0$ space (Proposition~\ref{prop:t0-criteria}). So $M=\{x\}$ for a point $x\in S$.
 \end{proof}
+
+\history
+
+Compactness was abstracted from a property of closed intervals. In a paper of 1895 Borel showed that
+finitely many intervals of a countable family suffice to cover a closed interval whose points are
+interior to some of them \cite{Borel1895}, and Lebesgue removed the restriction to countable families
+\cite[p.~132]{Engelking1989}. Fréchet introduced the word compact in 1906, for sets in which every
+infinite subset has a limit point \cite{Frechet1906}; this is close to the countable compactness of
+Section~\ref{sec:countably-compact-spaces}. Riesz observed in 1908 that a family of bounded closed
+subsets of a Euclidean space has a common point as soon as its finite subfamilies have one
+\cite{Riesz1909}.
+
+The spaces of this section were defined twice. In 1921 Vietoris introduced them among the regular
+spaces, under the name \emph{lückenlos} (without gaps), by a condition on cluster points of
+generalised sequences, and showed that it is equivalent to the finite intersection property for closed
+sets \cite{Vietoris1921}, \cite[Section~2]{Reitberger1997}. Independently, Alexandroff and Urysohn
+defined the bicompact spaces in 1923, as those in which every infinite set $M$ has a point all of
+whose neighbourhoods contain as many points of $M$ as $M$ has \cite{AlexandroffUrysohn1923}. In their
+memoir, written in 1923 and published in 1929, they showed that this means that every open cover has a
+finite subcover, and that every decreasing well-ordered family of nonempty closed sets has a common
+point \cite{AlexandroffUrysohn1929}. Kuratowski and Sierpiński had proved a similar equivalence in
+1921 for the spaces that Fréchet defined by convergent sequences \cite{KuratowskiSierpinski1921}.
+
+The characterisation by ultrafilters is due to Cartan, in the second of the two notes of 1937 that
+introduced filters \cite{Cartan1937Ultrafilters}. Alexander's theorem goes back to a lemma on families
+of sets with the finite intersection property, which Alexander proved in 1939 \cite{Alexander1939}.
+
+The text follows Chapter~5 of Kelley's book \cite{Kelley1975}, where compact spaces need not be
+Hausdorff, and Bourbaki, where cluster points of filters define compactness
+\cite[Chapter~I, \S9]{Bourbaki1989}. Bourbaki and Engelking call the spaces defined here
+quasi-compact, and call them compact if they are also Hausdorff spaces
+\cite[Chapter~I, \S9, no.~1]{Bourbaki1989}, \cite[Section~3.1]{Engelking1989}. The older name
+bicompact stood for compact in the present sense, usually for Hausdorff spaces.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+\texttt{Topology/Compactness/Compact.lean}, by Johannes Hölzl, Mario Carneiro and Yury
+Kudryashov, \texttt{Topology/Compactness/Bases.lean}, by Andrew Yang and Dagur Asgeirsson,
+\texttt{Topology/Compactness/NhdsKer.lean}, by Yury Kudryashov, and
+\texttt{Topology/Separation/Basic.lean}, by Johannes Hölzl and Mario Carneiro.

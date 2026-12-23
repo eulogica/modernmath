@@ -2,25 +2,20 @@
 # Extremally disconnected spaces
 
 A topological space is extremally disconnected if the closure of every open set is open
-({prf:ref}`def-extremally-disconnected`). Gleason proved that the extremally disconnected compact Hausdorff spaces are the
-projective objects among the compact Hausdorff spaces: the spaces from which every continuous map lifts along every continuous
-surjection ({prf:ref}`thm-gleason-projective`). The Stone–Čech compactifications of discrete spaces are examples, and every
-compact Hausdorff space is a continuous image of one of them ({prf:ref}`prop-projective-compact-spaces` and
+({prf:ref}`def-extremally-disconnected`). The extremally disconnected compact Hausdorff spaces
+are the projective objects among the compact Hausdorff spaces: the spaces from which every
+continuous map lifts along every continuous surjection ({prf:ref}`thm-gleason-projective`). The
+Stone–Čech compactifications of discrete spaces are examples, and every compact Hausdorff space
+is a continuous image of one of them ({prf:ref}`prop-projective-compact-spaces` and
 {prf:ref}`cor-stone-cech-extremally-disconnected`).
 
-No separation axiom is included in the definition, as in Problem 15G of {cite}`Willard1970`. In {cite}`Gleason1958`, where every
-space is a Hausdorff space, in Section 6.2 of {cite}`Engelking1989` and in Chapter I, §11, Exercise 21 of {cite}`Bourbaki1989` an
-extremally disconnected space is moreover a Hausdorff space. The proof of Gleason's theorem follows Section 2 of {cite}`Gleason1958`.
-
-The statements are formalised in Mathlib, in the files `Topology/ExtremallyDisconnected.lean` and
-`Topology/Category/CompHaus/Projective.lean`, by Johan Commelin, and
-`Topology/Category/Stonean/Adjunctions.lean`, by Dagur Asgeirsson.
+No separation axiom is included in the definition. With some definitions an
+extremally disconnected space is moreover a Hausdorff space.
 
 :::{prf:definition} Extremally disconnected space
 :label: def-extremally-disconnected
 
-A topological space $X$ is *extremally disconnected* if the closure of every open subset of $X$ is open
-(Definition 1.1 of {cite}`Gleason1958`; Problem 15G of {cite}`Willard1970`).
+A topological space $X$ is *extremally disconnected* if the closure of every open subset of $X$ is open.
 :::
 
 :::{prf:proposition} Disjoint open sets
@@ -32,8 +27,6 @@ Let $X$ be a topological space. The following are equivalent:
 - (b) every two disjoint open subsets of $X$ have disjoint closures;
 - (c) the interior of every closed subset of $X$ is closed.
 
-The equivalence of (a) and (b) is Problem 15G.1 of {cite}`Willard1970`, and for Hausdorff spaces
-Theorem 6.2.26 of {cite}`Engelking1989`; that (a) implies (b) is also Lemma 2.2 of {cite}`Gleason1958`.
 :::
 
 :::{prf:proof}
@@ -50,13 +43,12 @@ $X\setminus U$ ({prf:ref}`prop-closure`).
 
 1. Discrete spaces are extremally disconnected, and a space that is homeomorphic to an extremally disconnected space is
    extremally disconnected.
-1. Open subspaces and dense subspaces of extremally disconnected spaces are extremally disconnected
-   (Problem 15G.2 of {cite}`Willard1970`).
+1. Open subspaces and dense subspaces of extremally disconnected spaces are extremally disconnected.
 1. The sum of a family $(X_i)_{i\in I}$ of topological spaces is extremally disconnected if and only if every $X_i$ is
-   extremally disconnected (Theorem 6.2.30 of {cite}`Engelking1989`).
+   extremally disconnected.
 1. Let $X$ be an extremally disconnected Hausdorff space. For all $x\neq y$ in $X$ there is a clopen set that contains $x$ and
-   does not contain $y$. Every convergent sequence in $X$ is eventually constant (Theorem 1.3 of {cite}`Gleason1958`).
-1. Every extremally disconnected regular space is zero-dimensional (Theorem 6.2.25 of {cite}`Engelking1989`). In particular this
+   does not contain $y$. Every convergent sequence in $X$ is eventually constant.
+1. Every extremally disconnected regular space is zero-dimensional. In particular this
    holds for compact Hausdorff spaces.
 
 :::
@@ -106,15 +98,14 @@ extremally disconnected ({prf:ref}`prop-extremally-disconnected-spaces`).
 :label: def-irreducible-surjection
 
 Let $E$ and $A$ be topological spaces. A continuous surjective map $f\colon E\to A$ is *irreducible* if $f(E_0)\neq A$ for
-every closed subset $E_0\neq E$ of $E$ (Exercise 3.1.C of {cite}`Engelking1989`).
+every closed subset $E_0\neq E$ of $E$.
 :::
 
 :::{prf:lemma} Restriction to an irreducible surjection
 :label: lem-irreducible-restriction
 
 Let $D$ be a compact space, $A$ a $T_1$ space and $f\colon D\to A$ a continuous surjective map. There is a compact set
-$E\subseteq D$ such that the restriction $f|_E\colon E\to A$ is an irreducible surjection. For compact Hausdorff spaces this is
-Lemma 2.4 of {cite}`Gleason1958` and Problem 17P.1 of {cite}`Willard1970`.
+$E\subseteq D$ such that the restriction $f|_E\colon E\to A$ is an irreducible surjection.
 :::
 
 :::{prf:proof}
@@ -130,7 +121,7 @@ closed subset of the subspace $E$, it is closed in $D$, and $f(E_0)\neq A$, beca
 :label: lem-irreducible-open-image
 
 Let $E$ and $A$ be topological spaces, $f\colon E\to A$ an irreducible surjection and $G\subseteq E$ an open set. Then
-$f(G)\subseteq\overline{A\setminus f(E\setminus G)}$. For Hausdorff spaces this is Lemma 2.1 of {cite}`Gleason1958`.
+$f(G)\subseteq\overline{A\setminus f(E\setminus G)}$.
 :::
 
 :::{prf:proof}
@@ -145,7 +136,7 @@ $E\setminus G\subseteq E\setminus G'$. So $N$ meets $A\setminus f(E\setminus G)$
 :label: lem-irreducible-homeomorphism
 
 Let $E$ be a compact Hausdorff space, $A$ an extremally disconnected Hausdorff space and $f\colon E\to A$ an irreducible surjection.
-Then $f$ is a homeomorphism (Lemma 2.3 of {cite}`Gleason1958`; Problem 17P.2 of {cite}`Willard1970`).
+Then $f$ is a homeomorphism.
 :::
 
 :::{prf:proof}
@@ -161,8 +152,7 @@ homeomorphism ({prf:ref}`thm-compact-to-hausdorff`).
 :label: def-projective-compact-space
 
 A compact Hausdorff space $P$ is *projective* if for all compact Hausdorff spaces $Y$ and $Z$, every continuous map
-$f\colon P\to Z$ and every continuous surjective map $g\colon Y\to Z$ there is a continuous map $h\colon P\to Y$ with $g\circ h=f$
-(Problem 17Q of {cite}`Willard1970`; p. 482 of {cite}`Gleason1958`).
+$f\colon P\to Z$ and every continuous surjective map $g\colon Y\to Z$ there is a continuous map $h\colon P\to Y$ with $g\circ h=f$.
 :::
 
 :::{prf:proposition} Examples of projective compact Hausdorff spaces
@@ -170,8 +160,7 @@ $f\colon P\to Z$ and every continuous surjective map $g\colon Y\to Z$ there is a
 
 1. For every discrete space $X$ the space $\beta X$, which is homeomorphic to the ultrafilter space $\operatorname{Ult}(X)$, is
    projective.
-1. Every compact Hausdorff space is the image of a projective compact Hausdorff space under a continuous map
-   (Corollary 3.3 of {cite}`Gleason1958`).
+1. Every compact Hausdorff space is the image of a projective compact Hausdorff space under a continuous map.
 
 :::
 
@@ -186,11 +175,10 @@ $s\colon X\to Y$ is continuous, because $X$ is discrete, so there is a continuou
 extends to a continuous map $\beta X\to Y$, which is surjective, and $\beta X$ is projective by (1).
 :::
 
-:::{prf:theorem} Gleason's theorem
+:::{prf:theorem} Projective and extremally disconnected compact spaces
 :label: thm-gleason-projective
 
-A compact Hausdorff space is projective if and only if it is extremally disconnected
-(Theorem 2.5 of {cite}`Gleason1958`).
+A compact Hausdorff space is projective if and only if it is extremally disconnected.
 :::
 
 :::{prf:proof}
@@ -214,13 +202,49 @@ $(a,h(a))\in D$.
 :label: cor-stone-cech-extremally-disconnected
 
 For every discrete space $X$ the space $\beta X$, which is homeomorphic to the ultrafilter space $\operatorname{Ult}(X)$, is
-extremally disconnected (Corollary 6.2.28 of {cite}`Engelking1989`). Every compact Hausdorff space is the image of an extremally disconnected
-compact Hausdorff space under a continuous map (Theorem 3.2 of {cite}`Gleason1958`).
+extremally disconnected. Every compact Hausdorff space is the image of an extremally disconnected
+compact Hausdorff space under a continuous map.
 :::
 
 :::{prf:proof}
 This follows from {prf:ref}`prop-projective-compact-spaces` and {prf:ref}`thm-gleason-projective`.
 :::
 
-Gleason shows moreover that the extremally disconnected space and the map onto a given compact Hausdorff space can be chosen so that the
-map is irreducible, and that the pair is then unique up to homeomorphism (Theorem 3.2 of {cite}`Gleason1958`).
+Moreover, the extremally disconnected space and the map onto a given compact Hausdorff space can
+be chosen so that the map is irreducible, and the pair is then unique up to homeomorphism. This
+is given here without proof.
+
+% history
+
+Extremally disconnected spaces were defined by M. H. Stone in 1937, in a paper that classifies
+Boolean rings by means of their ideals and of the corresponding locally compact totally
+disconnected spaces ({cite}`Stone1937Special`; notes to Section 6.2 of {cite}`Engelking1989`).
+In a paper of 1936 on unions of $\aleph_1$ sets Hausdorff had proved, in other language, that
+the complement of the integers in their Stone–Čech compactification is not extremally
+disconnected ({cite}`Hausdorff1936Summen`; notes to Section 6.2 of {cite}`Engelking1989`).
+
+{prf:ref}`thm-gleason-projective` is due to Gleason. In a paper of 1958 Gleason took the notion
+of a projective object over from homological algebra to categories of topological spaces, showed
+that the projective spaces of many such categories are extremally disconnected, and in several
+of them therefore discrete, and determined the projective compact Hausdorff spaces
+{cite:p}`Gleason1958`. The proof given here, with the lemmas on irreducible surjections, is the
+one of that paper. So is the argument on convergent sequences in
+{prf:ref}`prop-extremally-disconnected-spaces`. Gleason also proved that every compact Hausdorff
+space is the image of an extremally disconnected one under an irreducible map, which is unique
+up to homeomorphism, and constructed it as the space of a complete Boolean algebra (Section 3 of
+{cite}`Gleason1958`). By duality this gives a theorem of Sikorski, that the injective Boolean
+algebras are the complete ones (Theorem 5.2 of {cite}`Gleason1958`). Rainwater returned to the
+subject in a note of 1959 {cite:p}`Rainwater1959`. Iliadis and Ponomarev extended the
+construction to wider classes of spaces in 1963, under the name of absolute
+({cite}`Iliadis1963, Ponomarev1963`; Problems 6.3.19 and 6.3.20 of {cite}`Engelking1989`).
+
+Willard's definition includes no separation axiom (Problem 15G of {cite}`Willard1970`); the
+spaces of Gleason, Engelking (Section 6.2 of {cite}`Engelking1989`) and Bourbaki (Chapter I,
+§11, Exercise 21 of {cite}`Bourbaki1989`) are Hausdorff spaces. The text follows Gleason for the
+theorem and Willard and Engelking for the elementary properties.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files `Topology/ExtremallyDisconnected.lean` and
+`Topology/Category/CompHaus/Projective.lean`, by Johan Commelin, and
+`Topology/Category/Stonean/Adjunctions.lean`, by Dagur Asgeirsson.

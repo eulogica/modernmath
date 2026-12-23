@@ -7,16 +7,15 @@ Section~\ref{sec:spectral-ranks} measure how the dimension of the irreducible
 representations drops in the limit. For C*-algebras in general these invariants take
 arbitrarily large countable values; for Moore groups the structure theory of
 Section~\ref{sec:moore-groups} confines them below $\omega^2$ and ties them together. The
-results of this section, from a preprint of LogicArtificialis with Alessandro Codenotti and Francesco Milizia
-posted on Zenodo \cite{CodenottiLupiniMilizia2026}, determine exactly
+results of this section determine exactly
 which pairs of Fell and Pedersen ranks occur: they are the pairs $(\omega m+1,\beta)$ with
 $m\geq0$ an integer and $\omega m+(m+1)\leq\beta<\omega^2$. Every pair is realised by a
 finite product of finite groups, $SU(2)$, infinite dihedral groups and semidirect
-products $\mathbb C^d\rtimes F$ with $F$ finite. The preprint has not been refereed; the results are proved below by its
-arguments.
+products $\mathbb C^d\rtimes F$ with $F$ finite.
 
 \begin{definition}[Ranks of Moore groups]\label{def:la-mgr-ranks}
 \uses{def:la-spr-weighted-space, def:la-spr-ranks, thm:moore-groups}
+\source{\cite[Section~3]{CodenottiLupiniMilizia2026}}
 Let $G$ be a second countable Moore group and $A=C^*(G)$. Identify $\widehat G$ with
 $\widehat A$ and with $\operatorname{Prim}(A)$ (Theorem~\ref{thm:moore-groups}), and give
 it the \emph{dimension weight} $w_G(\pi)=\dim\pi$, which makes it a preliminary space
@@ -29,30 +28,29 @@ it the \emph{dimension weight} $w_G(\pi)=\dim\pi$, which makes it a preliminary 
 \]
 and at a point $t\in\widehat G$ put $\ell_P(t,G)=o_{w_G}(t)$,
 $\operatorname{rk}_P(t,G)=\omega\,\ell_P(t,G)+w_G(t)$ and
-$\operatorname{rk}_F(t,G)=\operatorname{rk}_F(t,A)$
-\cite[Section~3]{CodenottiLupiniMilizia2026}.
+$\operatorname{rk}_F(t,G)=\operatorname{rk}_F(t,A)$.
 \end{definition}
 
 \subsection{Moore groups}\label{sec:mgr-introduction}
 
 A locally compact group is a \emph{Moore group} if all its irreducible unitary representations are finite dimensional. Compact groups and Abelian locally compact groups are basic examples, and finite extensions of groups in these classes provide many others.
-The condition imposes strong restrictions on the group: Moore described such groups as inverse limits of finite extensions of groups with cocompact centre \cite[Theorem~3]{Moore1972}, and Robertson proved that every Moore group has a characteristic subgroup of finite index whose commutator subgroup has compact closure \cite[Theorem~1]{Robertson1969}.
+The condition imposes strong restrictions on the group: such groups are inverse limits of finite extensions of groups with cocompact centre, and every Moore group has a characteristic subgroup of finite index whose commutator subgroup has compact closure (Theorem~\ref{thm:moore-groups}).
 
 The joint restriction of Theorem~\ref{thm:la-mgr-classification} is stronger than the general inequality $\mathrm{rk}_\mathrm{F}(G)\leq\mathrm{rk}_\mathrm{P}(G)$, which is easy to prove (Proposition~\ref{prop:fpr-fell-locality}).
-By contrast, it has been shown in \cite[Corollaries~7.4 and~7.5]{LupiniPreliminary2026} that there are separable C*-algebras without infinite-dimensional irreducible representations whose Fell or Pedersen ranks are arbitrarily high countable ordinals.
+By contrast, there are separable C*-algebras without infinite-dimensional irreducible representations whose Fell or Pedersen ranks are arbitrarily high countable ordinals.
 
 \subsection{Prerequisites}\label{sec:mgr-prerequisites}
 
 \subsubsection{Unitary duals of groups and C*-algebras}\label{sec:mgr-unitary-duals-of-groups-and-c-algebras}
 
 Let $G$ be a topological group.
-A unitary representation $\pi$ of $G$ consists of a complex Hilbert space $\mathcal{H}_\pi$ with a continuous homomorphism $\pi\colon G \to U(\mathcal{H}_\pi)$, where $U(\mathcal{H}_\pi)$ is the group of unitary operators of $\mathcal{H}_\pi$. The topology considered on $U(\mathcal{H}_\pi)$ is the restriction of the strong (equivalently, weak) topology on the algebra of bounded linear operators on $\mathcal{H}_\pi$ (see, e.g., \cite[I.3.1.1 and I.3.2.9]{Blackadar2006}).
+A unitary representation $\pi$ of $G$ consists of a complex Hilbert space $\mathcal{H}_\pi$ with a continuous homomorphism $\pi\colon G \to U(\mathcal{H}_\pi)$, where $U(\mathcal{H}_\pi)$ is the group of unitary operators of $\mathcal{H}_\pi$. The topology considered on $U(\mathcal{H}_\pi)$ is the restriction of the strong (equivalently, weak) topology  on the algebra of bounded linear operators on $\mathcal{H}_\pi$.
 The dimension of $\pi$ is $\dim(\pi) = \dim(\mathcal{H}_\pi)$, which is either a natural number or $\infty$.
 Two unitary representations $\pi$, $\rho$ of a group $G$ are equivalent if there is a $G$-equivariant isomorphism between $\mathcal{H}_\pi$ and $\mathcal{H}_\rho$.
 A subrepresentation of $\pi$ is given by a closed $G$-invariant subspace of $\mathcal{H}_\pi$; a unitary representation $\pi$ is irreducible if $\mathcal{H}_\pi \neq \{0\}$ and its only subrepresentations are $\mathcal{H}_\pi$ and $\{0\}$.
 The unitary dual of $G$, denoted by $\widehat{G}$, is the set of equivalence classes of irreducible unitary representations of $G$.
 
-All these notions, at least in the case where $G$ is a locally compact group, are special instances of analogous notions for C*-algebras; as a reference for representations of C*-algebras, the reader can consult, e.g., \cite[II.6]{Blackadar2006}.
+All these notions, at least in the case where $G$ is a locally compact group, are special instances of analogous notions for C*-algebras.
 Henceforth, we assume that $G$ is (Hausdorff) locally compact, so that its representations can be identified with the nondegenerate representations of its (full) group C*-algebra $A = C^*(G)$; in particular the unitary duals $\widehat{G}$ and $\widehat{A}$ are naturally identified.
 
 \subsubsection{Topology on duals}\label{sec:mgr-topology-on-duals}
@@ -60,25 +58,25 @@ Henceforth, we assume that $G$ is (Hausdorff) locally compact, so that its repre
 Let $A$ be a C*-algebra.
 A (closed, two-sided) ideal of $A$ is \emph{primitive} if it is the kernel of an irreducible representation of $A$; the set of primitive ideals is denoted by $\mathrm{Prim}(A)$ and is called the primitive dual of $A$.
 
-Given a set of representations $\mathcal{S}$ of $A$, and a representation $\pi$ of $A$, we say that $\pi$ is weakly contained in $\mathcal{S}$ if $\ker(\pi)\supseteq\cap_{\sigma \in \mathcal{S}}\ker(\sigma)$, as ideals of $A$ (\cite[Theorem~1.2 and Section~3]{Fell1960}).
+Given a set of representations $\mathcal{S}$ of $A$, and a representation $\pi$ of $A$, we say that $\pi$ is weakly contained in $\mathcal{S}$ if $\ker(\pi)\supseteq\cap_{\sigma \in \mathcal{S}}\ker(\sigma)$, as ideals of $A$.
 This relation defines a closure operation and, thus, a topology, both on the unitary dual $\widehat{A}$ and the primitive dual $\mathrm{Prim}(A)$. The natural map $\widehat{A}\to\mathrm{Prim}(A)$ sending (an equivalence class of) an irreducible representation $\pi$ to its kernel is, by construction, continuous, surjective and open.
 
 In turn, this gives a topology to $\widehat{G}$ for any locally compact group, by taking $A = C^*(G)$.
-Weak containment of representations can be also defined in a purely group representation-theoretic way, avoiding the use of C*-algebras (see, e.g., \cite[Definition~F.1.1]{BekkaHarpeValette2008}).
+Weak containment of representations can be also defined in a purely group representation-theoretic way, avoiding the use of C*-algebras.
 
 \subsubsection{Type I and preliminary C*-algebras}\label{sec:mgr-type-i-and-preliminary-c-algebras}
 
 There is a class of C*-algebras for which the map $\widehat{A}\to\mathrm{Prim}(A)$ is also injective (hence, a homeomorphism): this is the class of Type I C*-algebras.
 For separable C*-algebras, being Type I is actually equivalent to $\widehat{A}\to\mathrm{Prim}(A)$ being injective.
-Type I C*-algebras are also known as postliminary (or postliminal) or GCR --- see \cite[Section~9.1]{Dixmier1977} or \cite[IV.1]{Blackadar2006}.
+Type I C*-algebras are also known as postliminary (or postliminal) or GCR.
 
-If every irreducible representation of $A$ is finite dimensional, then $A$ is called preliminary \cite[Section~1]{LupiniPreliminary2026} (such algebras have also been called FDI, for finite-dimensional irreducible); every preliminary C*-algebra is Type I.
+If every irreducible representation of $A$ is finite dimensional, then $A$ is called preliminary (such algebras have also been called FDI, for finite-dimensional irreducible); every preliminary C*-algebra is Type I.
 
 A Moore group is a locally compact group whose irreducible unitary representations are all finite dimensional; thus, a locally compact group $G$ is Moore if and only if $C^*(G)$ is preliminary. In particular, in this case $A = C^*(G)$ is Type I, and we have natural identifications between $\widehat{G}$, $\widehat{A}$ and $\mathrm{Prim}(A)$.
 
 \subsection{Weighted spaces and ranks}\label{sec:mgr-weights}
 
-In this section, mostly following \cite[Sections~2--4]{LupiniPreliminary2026}, we give the definitions concerning weighted spaces, their ranks, and the Pedersen and Fell ranks of (primitive duals of) C*-algebras that are needed here.
+In this section, we give the definitions concerning weighted spaces, their ranks, and the Pedersen and Fell ranks of (primitive duals of) C*-algebras that are needed here.
 We also prove some lemmas and propositions that are used in subsequent sections.
 
 In the notation of this section, the Pedersen and Fell ranks of a second countable Moore
@@ -87,15 +85,15 @@ the local sections of Definition~\ref{def:la-spr-ranks}.
 
 \subsubsection{Fell spaces and weights}\label{sec:mgr-fell-spaces-and-weights}
 
-Fell spaces, weights and preliminary spaces are those of Definition~\ref{def:fpr-fell-space}
-\cite[Definitions~3.1, 3.2 and~3.4]{CodenottiLupiniMilizia2026}. A Fell space weakens the property of being a
+Fell spaces, weights and preliminary spaces are those of Definition~\ref{def:fpr-fell-space}. A Fell space weakens the property of being a
 locally compact Polish space: the Hausdorff property is not enforced. Both open and closed
 subsets of a Fell space are Fell themselves, with the subspace topology. The \emph{support}
 of a weight $w$ on $X$ is $\{x\in X\mid w(x)>0\}$, so that $w$ is fully supported when its
 support is $X$, and a preliminary space $X$ carries its fully supported finite weight $w_X$.
 
-\begin{remark}[{\cite[Remark~3.3]{CodenottiLupiniMilizia2026}}]\label{rem:mgr-weight-sequences}
+\begin{remark}\label{rem:mgr-weight-sequences}
 \uses{def:fpr-fell-space}
+\origin{\cite[Remark~3.3]{CodenottiLupiniMilizia2026}}
 Equivalently, one could impose the inequality \eqref{eq:fpr-weight} only on sequences whose accumulation points (i.e., limits of subsequences) are all limits.
 Indeed, suppose that $w$ satisfies the inequality for such sequences, and let $(x_i)$ be any sequence. If $q = \liminf_i w(x_i)$ is infinite, the required inequality is automatic. Otherwise, pass to a subsequence on which $w$ is constantly $q$.
 Then, pass to a further subsequence for which all accumulation points are limits (use that $X$ has a countable basis: extract subsequences so that $x_i$ either all belong to or are all outside the $n$-th basic open subset, and then extract a diagonal subsequence so that this assertion becomes true for all $n$).
@@ -107,9 +105,9 @@ It is clear from the definition that $w$ is lower semicontinuous; moreover, if $
 
 
 If $X$ is a preliminary space, then any open or closed subset of $X$ is again a preliminary space, endowed with the subspace topology and the restriction of $w_X$.
-If $X$ is a preliminary space with a locally constant weight, then $X$ is Polish; see \cite[Lemma~2.2]{LupiniPreliminary2026}.
+If $X$ is a preliminary space with a locally constant weight, then $X$ is Polish.
 
-We now define, following \cite[Section~2]{LupiniPreliminary2026}, a canonical stratification of a preliminary space $X$ into Polish subspaces.
+We now define a canonical stratification of a preliminary space $X$ into Polish subspaces.
 Given any subspace $Y \subseteq X$, denote by $w_Y$ the restriction of the weight on $Y$, and by $Y_\mathrm{lc}$ the subset of $Y$ consisting of the points where $w_Y$ is locally constant.
 Then, define recursively on ordinals:
 \begin{itemize}
@@ -120,14 +118,14 @@ Then, define recursively on ordinals:
 This is a descending chain of closed subsets. If $Y = \partial_\alpha X$ is nonempty, the closed subsets $\{w_Y \le n\}$ cover the Baire space $Y$, so one of them contains a nonempty relatively open set $V$. Let $m$ be the maximum value of $w_Y$ on $V$. By lower semicontinuity, $V \cap \{w_Y > m-1\}$ is a nonempty relatively open set on which the weight is constant. Thus $Y_\mathrm{lc}$ is a nonempty open subset of $Y$.
 The strata are $\sigma_\alpha X = \partial_\alpha X \setminus \partial_{\alpha+1} X = (\partial_\alpha X)_\mathrm{lc}$, and they are Polish.
 
-The process exhausts $X$ at a countable stage \cite[Lemma~2.3]{LupiniPreliminary2026}: whenever $\partial_\alpha X$ is nonempty, select, from a countable basis, an open set $B_\alpha$ meeting $\partial_\alpha X$ but disjoint from $\partial_{\alpha+1} X$. If $\alpha < \beta$, then $B_\alpha$ misses $\partial_\beta X$, whereas $B_\beta$ meets it, so the sets $B_\alpha$ are distinct. Since the basis is countable, there can be only countably many nonempty strata.
+The process exhausts $X$ at a countable stage: whenever $\partial_\alpha X$ is nonempty, select, from a countable basis, an open set $B_\alpha$ meeting $\partial_\alpha X$ but disjoint from $\partial_{\alpha+1} X$. If $\alpha < \beta$, then $B_\alpha$ misses $\partial_\beta X$, whereas $B_\beta$ meets it, so the sets $B_\alpha$ are distinct. Since the basis is countable, there can be only countably many nonempty strata.
 
 For $x\in X$, the \emph{order} $o_X(x)$ is the ordinal $\alpha$ with $x\in\sigma_\alpha X$ and
 the \emph{rank} is $r_X(x)=\omega o_X(x)+w_X(x)$; the order $o(X)$ of $X$ is the least
 $\alpha$ with $\partial_\alpha X=\emptyset$, and its rank is $r(X)=\sup_{x\in X}r_X(x)$. These
 are the invariants of Definition~\ref{def:fpr-canonical-space-rank}, written there
 $o_{(X,w_X)}(x)$, $r_{(X,w_X)}(x)$, $o(X,w_X)$ and $r(X,w_X)$, where $o(X,w_X)$ is called the
-length \cite[Definition~3.5]{CodenottiLupiniMilizia2026}.
+length.
 
 It follows from the second countability assumption of $X$ that orders and ranks are countable ordinals.
 Unless $X$ is empty, $o(X)$ and $r(X)$ are nonzero ordinals.
@@ -136,15 +134,16 @@ Moreover, if $o(X)$ is a limit ordinal, then $r(X) = \omega o(X)$.
 If, instead, $o(X) = \beta + 1$ is a successor, then $r(X) = \omega \beta + \sup\{n<\omega \mid \sigma_\beta X \cap \{w_X = n\} \neq\emptyset \}.$
 In particular, the order is determined by the rank, which additionally records the supremum of the values of $w_X$ on the last stratum, if there is one. In all cases, the following inequalities hold:
 
-\begin{lemma}[{\cite[Lemma~3.6]{CodenottiLupiniMilizia2026}}]\label{lem:mgr-order-rank-bounds}
+\begin{lemma}\label{lem:mgr-order-rank-bounds}
 \uses{def:fpr-fell-space, def:fpr-canonical-space-rank}
+\origin{\cite[Lemma~3.6]{CodenottiLupiniMilizia2026}}
 Let $X$ be a preliminary space.
 Then, $r(X) \le \omega o(X)$.
 If $o(X) = \beta + 1$, then $\omega \beta + 1 \le r(X) \le \omega(\beta+1)$.
 \end{lemma}
 
 \begin{proof}
-(Added for the encyclopaedia.) Let $x \in X$. Since $x \in \sigma_{o_X(x)} X \subseteq \partial_{o_X(x)} X$, the set $\partial_{o_X(x)} X$ is nonempty, and as the sets $\partial_\alpha X$ decrease and $\partial_{o(X)} X = \emptyset$, we have $o_X(x) < o(X)$. As the weight is finite, $w_X(x) < \omega$, so
+Let $x \in X$. Since $x \in \sigma_{o_X(x)} X \subseteq \partial_{o_X(x)} X$, the set $\partial_{o_X(x)} X$ is nonempty, and as the sets $\partial_\alpha X$ decrease and $\partial_{o(X)} X = \emptyset$, we have $o_X(x) < o(X)$. As the weight is finite, $w_X(x) < \omega$, so
 \[ r_X(x) = \omega o_X(x) + w_X(x) < \omega o_X(x) + \omega = \omega(o_X(x)+1) \le \omega o(X). \]
 Taking the supremum over $x \in X$ gives $r(X) \le \omega o(X)$, which is $\omega(\beta+1)$ if $o(X) = \beta+1$.
 In that case $\partial_\beta X \neq \emptyset$, by the minimality of $o(X)$, while $\partial_{\beta+1} X = \emptyset$, so $\sigma_\beta X = \partial_\beta X$ is nonempty.
@@ -153,16 +152,17 @@ For $x \in \sigma_\beta X$ we have $w_X(x) \ge 1$, because the weight is fully s
 
 The order and rank of any point can be computed inside any of its open neighbourhoods,
 and passing to a subspace that is a Fell space does not increase the rank: this is
-Lemma~\ref{lem:fpr-open-locality} \cite[Lemma~3.7 and Remark~3.8]{CodenottiLupiniMilizia2026}. Every point
+Lemma~\ref{lem:fpr-open-locality}. Every point
 $x\in X$ has an open neighbourhood $U$ with $r_X(x)=r(U)$, by
-Lemma~\ref{lem:fpr-rank-neighborhood} \cite[Lemma~3.9]{CodenottiLupiniMilizia2026}.
+Lemma~\ref{lem:fpr-rank-neighborhood}.
 
 If the weight has finite range, there are easy bounds on order and rank: if its values
 are $v_1<\dots<v_N$, then $o(X)\leq N$ and $r(X)\leq\omega(N-1)+v_1$, by
-Proposition~\ref{prop:fpr-finite-range} \cite[Lemma~3.10]{CodenottiLupiniMilizia2026}.
+Proposition~\ref{prop:fpr-finite-range}.
 
-\begin{lemma}[{\cite[Lemma~3.11]{CodenottiLupiniMilizia2026}}]\label{lem:mgr-disjoint-open}
+\begin{lemma}\label{lem:mgr-disjoint-open}
 \uses{def:fpr-fell-space, def:fpr-canonical-space-rank}
+\origin{\cite[Lemma~3.11]{CodenottiLupiniMilizia2026}}
 Let $X$ be a preliminary space.
 Suppose that $X$ is a disjoint union of open subsets, on each of which $w_X$ takes at most $N$ values, for some $N \in \mathbb{N}$.
 Then, $o(X) \le N$.
@@ -170,12 +170,12 @@ Then, $o(X) \le N$.
 
 \begin{proof}
 \uses{lem:fpr-open-locality, prop:fpr-finite-range}
-By Lemma~\ref{lem:fpr-open-locality}, it is enough to prove that the order of each of the open subsets $Y$ of the partition is at most $N$. This is a consequence of Lemma~\ref{prop:fpr-finite-range}.
+By Lemma~\ref{lem:fpr-open-locality}, it is enough to prove that the order of each of the open subsets $Y$ of the partition is at most $N$. This is a consequence of Proposition~\ref{prop:fpr-finite-range}.
 \end{proof}
 
 \subsubsection{Pedersen rank of a C*-algebra}\label{sec:mgr-pedersen-rank-of-a-c-algebra}
 
-For any separable C*-algebra $A$, the primitive dual $\mathrm{Prim}(A)$ is a Fell space, see \cite[Section~3]{LupiniPreliminary2026}.
+For any separable C*-algebra $A$, the primitive dual $\mathrm{Prim}(A)$ is a Fell space.
 In particular, if $A$ is a separable Type I C*-algebra, then $\widehat{A} \cong \mathrm{Prim}(A)$ is a Fell space.
 
 For a separable preliminary C*-algebra $A$, the \emph{Pedersen weight}
@@ -183,8 +183,7 @@ $w_A([\pi])=\dim(\pi)$ is a fully supported finite weight on $\widehat A$, makin
 $\widehat A$ a preliminary space; the Pedersen length $\ell_\mathrm{P}(A)=o(\widehat A)$, the
 Pedersen rank $\mathrm{rk}_\mathrm{P}(A)=r(\widehat A)$ and their values
 $\ell_\mathrm{P}(t,A)=o_{\widehat A}(t)$ and $\mathrm{rk}_\mathrm{P}(t,A)=r_{\widehat A}(t)$ at
-$t\in\widehat A$ are those of Definition~\ref{def:fpr-pedersen}
-\cite[Definitions~3.12 and~3.13]{CodenottiLupiniMilizia2026}.
+$t\in\widehat A$ are those of Definition~\ref{def:fpr-pedersen}.
 
 If $G$ is a second countable Moore group, then $A = C^*(G)$ is separable and preliminary, and we identify $\widehat{G}$ with $\widehat{A}$.
 Then, $\widehat{G}$ becomes a preliminary space, and we have the Pedersen length $\ell_\mathrm{P}(G) = o(\widehat{G})$ and Pedersen rank $\mathrm{rk}_\mathrm{P}(G) = r(\widehat{G})$, as well as, for every $t \in \widehat{G}$, $\ell_\mathrm{P}(t,G) = o_{\widehat{G}}(t)$ and $\mathrm{rk}_\mathrm{P}(t,G) = r_{\widehat{G}}(t)$.
@@ -200,15 +199,15 @@ Definition~\ref{def:fpr-local-section}: a pair $(U,a)$ with $U$ an open neighbou
 and $a\in A_+$ such that ${w_a}_{\restriction U}$ is a fully supported finite weight on $U$;
 its rank $r(U,a)$ and order $o(U,a)$ are those of $U$ with this weight. The Fell rank
 $\mathrm{rk}_\mathrm{F}(t,A)$ at $t$ and the Fell rank $\mathrm{rk}_\mathrm{F}(A)$ are those of
-Definition~\ref{def:fpr-fell-rank}, where $\infty$ is an additional symbol, not an ordinal
-\cite[Definitions~3.14--3.16]{CodenottiLupiniMilizia2026}.
+Definition~\ref{def:fpr-fell-rank}, where $\infty$ is an additional symbol, not an ordinal.
 
 If $G$ is a locally compact second countable group, of Type I, then we have the corresponding notions $\mathrm{rk}_\mathrm{F}(t,G) = \mathrm{rk}_\mathrm{F}(t,A)$ and $\mathrm{rk}_\mathrm{F}(G) = \mathrm{rk}_\mathrm{F}(A)$, where $A = C^*(G)$ and $t \in \widehat{G}\cong\widehat{A}$.
 
 The following lemma proves that, when computing the Fell rank at a point $t \in \widehat{A}$, we can equivalently consider the ranks \emph{of $t$} in the local sections, instead of the ranks of the local sections.
 
-\begin{lemma}[{\cite[Lemma~3.17]{CodenottiLupiniMilizia2026}}]\label{lem:mgr-frank-equivalent}
+\begin{lemma}\label{lem:mgr-frank-equivalent}
 \uses{def:fpr-fell-rank, def:fpr-local-section, prop:fpr-representation-weights}
+\origin{\cite[Lemma~3.17]{CodenottiLupiniMilizia2026}}
 Let $A$ be a separable Type I C*-algebra.
 Let $t \in \widehat{A}$.
 Then, $\mathrm{rk}_\mathrm{F}(t,A) = \inf\{\omega o_{(U,a)}(t) + w_a(t) \mid (U,a) \text{ positive local section around }t\}$.
@@ -223,54 +222,55 @@ On the other hand, suppose that $(V,a)$ is a positive local section around $t$.
 By Lemma~\ref{lem:fpr-rank-neighborhood}, $t$ has an open neighbourhood $U \subseteq V$ such that $r(U,a) = \omega o_{(U,a)}(t) + w_a(t)$. This implies the remaining inequality.
 \end{proof}
 
-By Lemma~\ref{lem:fpr-hereditary-section} \cite[Lemma~3.18]{CodenottiLupiniMilizia2026}, the preliminary space
+By Lemma~\ref{lem:fpr-hereditary-section}, the preliminary space
 associated to a positive local section $(U,a)$ is isomorphic to the unitary dual of a
 C*-algebra with its Pedersen weight: if $I$ is the ideal of $A$ corresponding to $U$ and
 $B=I\cap\overline{aAa}$, then $\widehat B$ is homeomorphic to $U$, with $w_B$ corresponding to
 ${w_a}_{\restriction U}$.
 
-\begin{remark}[{\cite[Remark~3.19]{CodenottiLupiniMilizia2026}}]\label{rem:mgr-subalgebra-weight}
+\begin{remark}\label{rem:mgr-subalgebra-weight}
 \uses{lem:fpr-hereditary-section, prop:fpr-representation-weights}
+\origin{\cite[Remark~3.19]{CodenottiLupiniMilizia2026}}
 Let $B$ be the subalgebra of Lemma~\ref{lem:fpr-hereditary-section}, and consider a positive element $b \in B_+ \subseteq A_+$.
-According to Definition~\ref{prop:fpr-representation-weights}, this element gives a weight on $\widehat{A}$, but also a weight on $\widehat{B}\cong U$.
+According to Proposition~\ref{prop:fpr-representation-weights}, this element gives a weight on $\widehat{A}$, but also a weight on $\widehat{B}\cong U$.
 The latter is the restriction of the former, because for every $[\pi] \in U$ we have $\overline{\pi(b)\mathcal{H}_\pi} = \overline{\pi(b)\pi(B)\mathcal{H}_\pi}$.
 \end{remark}
 
 The Fell rank at a point $t\in\widehat{A}$ can be estimated by replacing a given positive
 local section with another one assuming weight $1$ at $t$, without increasing its order or
 rank: if $(U,a)$ is a positive local section around $t$, then
-$\mathrm{rk}_\mathrm{F}(t,A)\leq\omega o_{(U,a)}(t)+1$, by Lemma~\ref{lem:fpr-rank-one-reduction}
-\cite[Lemma~3.20]{CodenottiLupiniMilizia2026}. Hence, if $t$ admits positive local sections, then
+$\mathrm{rk}_\mathrm{F}(t,A)\leq\omega o_{(U,a)}(t)+1$, by Lemma~\ref{lem:fpr-rank-one-reduction}. Hence, if $t$ admits positive local sections, then
 $\mathrm{rk}_\mathrm{F}(t,A)$ is of the form $\omega\alpha+1$ for some ordinal $\alpha$, by
-Corollary~\ref{cor:fpr-fell-point-form} \cite[Corollary~3.21]{CodenottiLupiniMilizia2026}.
+Corollary~\ref{cor:fpr-fell-point-form}.
 
 \subsection{Upper bound for the Pedersen rank}\label{sec:mgr-pedersenbound}
 
 The aim of this section is to prove the following result.
 
-\begin{theorem}[{\cite[Theorem~4.1]{CodenottiLupiniMilizia2026}}]\label{thm:mgr-pedersen-rank-bound}
+\begin{theorem}\label{thm:mgr-pedersen-rank-bound}
 \uses{def:fpr-pedersen}
+\origin{\cite[Theorem~4.1]{CodenottiLupiniMilizia2026}}
 Let $G$ be a second countable Moore group.
 Then, $\mathrm{rk}_\mathrm{P}(G) < \omega^2$.
 \end{theorem}
 
-The main structural result about Moore groups that we use in the proof is Robertson's
-theorem, Theorem~\ref{thm:moore-groups}(3) \cite[Theorem~4.2]{CodenottiLupiniMilizia2026}: a locally compact
+The main structural result about Moore groups that we use in the proof is
+Theorem~\ref{thm:moore-groups}(3): a locally compact
 group $G$ is Moore if and only if it has a characteristic subgroup $H$ of finite index,
 admitting a monomorphism into a compact group, such that $[H,H]$ has compact closure
 in $H$.
 
-The other key ingredient is Pahor's theorem, Theorem~\ref{thm:pahor}
-\cite[Theorem~4.3]{CodenottiLupiniMilizia2026}: if $H$ is a second countable locally compact group of type I with
+The other key ingredient is Theorem~\ref{thm:pahor}: if $H$ is a second countable locally compact group of type I with
 a compact normal subgroup $K$ such that $H/K$ is abelian, then $\widehat H$ is a disjoint
 union of open subsets on which the dimension is constant. It implies that the characteristic
-subgroup $H$ of Robertson's theorem has a particularly nice unitary dual.
+subgroup $H$ of Theorem~\ref{thm:moore-groups}(3) has a particularly nice unitary dual.
 
 Now, we can obtain an upper bound for the Pedersen length of a second countable Moore group.
-In the proof, we use a basic property of weak containment between (not necessarily irreducible) representations: continuity of the restriction operation \cite[Proposition~F.3.4]{BekkaHarpeValette2008}. This means that, if $H$ is a closed subgroup of $G$, and $\pi$ is a unitary representation of $G$ weakly contained in $\mathcal{S}$, a set of unitary representations of $G$, then $\pi_{\restriction H}$ is weakly contained in $\{\sigma_{\restriction H} \mid \sigma \in \mathcal{S}\}$.
+In the proof, we use a basic property of weak containment between (not necessarily irreducible) representations: continuity of the restriction operation. This means that, if $H$ is a closed subgroup of $G$, and $\pi$ is a unitary representation of $G$ weakly contained in $\mathcal{S}$, a set of unitary representations of $G$, then $\pi_{\restriction H}$ is weakly contained in $\{\sigma_{\restriction H} \mid \sigma \in \mathcal{S}\}$.
 More precisely, we use this fact in the following form, which we record separately for convenience.
 
-\begin{lemma}[{\cite[Lemma~4.4]{CodenottiLupiniMilizia2026}}]\label{lem:mgr-restriction-continuous}
+\begin{lemma}\label{lem:mgr-restriction-continuous}
+\origin{\cite[Lemma~4.4]{CodenottiLupiniMilizia2026}}
 Let $G$ be a locally compact group, and $H$ be a closed subgroup of $G$.
 Given a subset $X \subseteq \widehat{H}$, consider
 \[Y = \{[\pi] \in \widehat{G} \mid \pi_{\restriction H} \text{ is weakly contained in } X\}.\]
@@ -284,18 +284,20 @@ By definition, for each $[\rho] \in Y$ the restriction $\rho_{\restriction H}$ i
 By transitivity of weak containment, we obtain that $\pi_{\restriction H}$ is weakly contained in $X$, which means that $[\pi] \in Y$.
 \end{proof}
 
-\begin{theorem}[{\cite[Theorem~4.5]{CodenottiLupiniMilizia2026}}]\label{thm:mgr-pedersen-length-bound}
+\begin{theorem}\label{thm:mgr-pedersen-length-bound}
 \uses{def:fpr-pedersen}
+\origin{\cite[Theorem~4.5]{CodenottiLupiniMilizia2026}}
 Let $G$ be a second countable Moore group.
 Then, $\ell_\mathrm{P}(G) < \omega$.
 \end{theorem}
 
 \begin{proof}
 \uses{thm:moore-groups, thm:pahor, lem:mgr-disjoint-open, lem:mgr-restriction-continuous}
-Let $H$ be the characteristic (hence, normal) subgroup given by Robertson's theorem,
+\source{\cite[Proposition~2.1 and p.~402]{Moore1972}; \cite[Section~4, p.~365]{Moore1962}}
+Let $H$ be the characteristic (hence, normal) subgroup given by
 Theorem~\ref{thm:moore-groups}(3).
 Up to substituting $H$ with its closure, we can assume that $H$ is closed (still satisfying the condition that $[H,H]$ has compact closure).
-Being a finite-index subgroup of a Moore group, $H$ is itself Moore and in particular it is Type I \cite[Proposition~2.1 and p.~402]{Moore1972}.
+Being a finite-index subgroup of a Moore group, $H$ is itself Moore and in particular it is Type I.
 Moreover, its subgroup $K = \overline{[H,H]}$ satisfies the hypotheses of Theorem~\ref{thm:pahor}.
 Therefore, if we write
 \[ \widehat{H} = \bigsqcup_{i=1}^\infty X_i \]
@@ -312,7 +314,7 @@ Notice that $[\pi] \in Y_i$ if and only if the restriction $\pi_{\restriction H}
 
 Let $[\pi] \in Y_i$. We now prove that the dimension of $\pi$ is constrained to be in a finite set of natural numbers (which depends on $i$) of cardinality $[G:H]$.
 Let $\rho$ be one of the irreducible subrepresentations of $\pi_{\restriction H}$; we have $\dim(\pi) = \dim(\pi_{\restriction H}) = M \cdot \dim(\rho) = M \cdot i$, for some $M \in \mathbb{N}$.
-By Frobenius reciprocity (see, e.g., \cite[Section~4, p.~365]{Moore1962}), the induced representation $\mathrm{Ind}_H^G(\rho)$ contains $\pi$; since $\mathrm{Ind}_H^G(\rho)$ has dimension $[G:H]\cdot \dim(\rho)$, we deduce that $[G:H] \cdot i \ge \dim(\pi) = M \cdot i$, therefore, $M \le [G:H]$.
+By Frobenius reciprocity, the induced representation $\mathrm{Ind}_H^G(\rho)$ contains $\pi$; since $\mathrm{Ind}_H^G(\rho)$ has dimension $[G:H]\cdot \dim(\rho)$, we deduce that $[G:H] \cdot i \ge \dim(\pi) = M \cdot i$, therefore, $M \le [G:H]$.
 Hence, $\dim(\pi) \in \{i, 2i, \dots, [G:H] \cdot i\}$.
 
 In light of Lemma~\ref{lem:mgr-disjoint-open}, to conclude we only need to prove that each $Y_i$ is an open subset of $\widehat{G}$, or, equivalently, that $\widehat{G}\setminus Y_i$ is closed.
@@ -325,14 +327,16 @@ This follows from Lemma~\ref{lem:mgr-restriction-continuous}, applied to the set
 Now, the fact that $\mathrm{rk}_\mathrm{P}(G) < \omega^2$ (Theorem~\ref{thm:mgr-pedersen-rank-bound}) follows readily from $\ell_\mathrm{P}(G) < \omega$ (Theorem~\ref{thm:mgr-pedersen-length-bound}) and the fact that $\mathrm{rk}_\mathrm{P}(G) \le \omega\ell_\mathrm{P}(G)$ (a consequence of Lemma~\ref{lem:mgr-order-rank-bounds}).
 \end{proof}
 
-\begin{theorem}[LogicArtificialis, with Alessandro Codenotti and Francesco Milizia {\cite[Theorem~4.5, Theorem~4.1, Lemma~3.11]{CodenottiLupiniMilizia2026}}]\label{thm:la-mgr-pedersen}
+\begin{theorem}[Pedersen length and rank of a Moore group]\label{thm:la-mgr-pedersen}
 \uses{def:la-mgr-ranks, thm:moore-groups, thm:pahor, thm:unitary-dual, thm:frobenius-reciprocity, prop:la-spr-basic}
+\origin{\cite[Theorem~4.5, Theorem~4.1, Lemma~3.11]{CodenottiLupiniMilizia2026}}
+\source{\cite[Theorems~4.1 and~4.5]{CodenottiLupiniMilizia2026}}
 Let $G$ be a second countable Moore group, and let $H$ be a closed normal subgroup of
 finite index with relatively compact derived group, as in
 Theorem~\ref{thm:moore-groups}. Then $\widehat G$ is a disjoint union of open subsets
 $Y_1,Y_2,\ldots$ such that the dimensions of the representations in $Y_i$ belong to
 $\{i,2i,\ldots,[G:H]\,i\}$. Consequently $\ell_P(G)\leq[G:H]<\omega$ and
-$\operatorname{rk}_P(G)<\omega^2$ \cite[Theorems~4.1 and~4.5]{CodenottiLupiniMilizia2026}.
+$\operatorname{rk}_P(G)<\omega^2$.
 \end{theorem}
 
 \begin{proof}
@@ -344,7 +348,7 @@ $\ell_P(G)\leq[G:H]$; the bound $\operatorname{rk}_P(G)<\omega^2$ is
 Theorem~\ref{thm:mgr-pedersen-rank-bound}.
 \end{proof}
 
-\emph{Proof summary.} By Pahor's theorem (Theorem~\ref{thm:pahor}) the dimension is locally
+\emph{Proof summary.} By Theorem~\ref{thm:pahor} the dimension is locally
 constant on $\widehat H$, so $\widehat H$ is the disjoint union of the clopen sets $X_i$ of
 its representations of dimension $i$. The constituents of the restriction to $H$ of an
 irreducible representation $\pi$ of $G$ are conjugate, hence lie in one $X_i$, and $Y_i$
@@ -360,15 +364,16 @@ We start by recording an easy constraint which holds, in general, for Fell ranks
 C*-algebras, not necessarily coming from Moore groups: for a separable preliminary
 C*-algebra $A$ and $t\in\widehat A$, one has $\mathrm{rk}_\mathrm{F}(t,A)\leq\mathrm{rk}_\mathrm{P}(t,A)$,
 and hence $\mathrm{rk}_\mathrm{F}(A)\leq\mathrm{rk}_\mathrm{P}(A)$, by
-Proposition~\ref{prop:fpr-fell-locality} \cite[Proposition~5.1]{CodenottiLupiniMilizia2026}.
+Proposition~\ref{prop:fpr-fell-locality}.
 
 In particular, for any second countable Moore group $G$, we have $\mathrm{rk}_\mathrm{F}(G) \le \mathrm{rk}_\mathrm{P}(G)$.
 We will see in Proposition~\ref{prop:mgr-fell-constraint} that this inequality can be refined further.
 
-In the proof of Proposition~\ref{prop:mgr-fell-constraint} below, we use a result of Archbold and Kaniuth \cite[Theorem~2.1]{ArchboldKaniuth1999} about the \emph{upper multiplicity} of irreducible representations of Moore groups.
+In the proof of Proposition~\ref{prop:mgr-fell-constraint} below, we use a formula for the \emph{upper multiplicity} of irreducible representations of Moore groups (Theorem~\ref{thm:archbold-kaniuth}).
 One of the possible definitions of the upper multiplicity is given by the following characterisation.
 
-\begin{theorem}[{\cite[Theorem~2.5]{ArchboldSomersetSpielberg1997}}]\label{thm:mgr-upper-multiplicity}
+\begin{theorem}\label{thm:mgr-upper-multiplicity}
+\origin{\cite[Theorem~2.5]{ArchboldSomersetSpielberg1997}}
 Let $A$ be a C*-algebra, $k$ be a positive integer, and $[\pi] \in \widehat{A}$. The following conditions are equivalent:
 \begin{itemize}
 \item The upper multiplicity of $\pi$ is at most $k$;
@@ -378,8 +383,9 @@ Let $A$ be a C*-algebra, $k$ be a positive integer, and $[\pi] \in \widehat{A}$.
 
 In particular, we have the following estimate for Fell ranks of points.
 
-\begin{proposition}[{\cite[Proposition~5.3]{CodenottiLupiniMilizia2026}}]\label{prop:mgr-mu-rank}
+\begin{proposition}\label{prop:mgr-mu-rank}
 \uses{def:fpr-fell-rank}
+\origin{\cite[Proposition~5.3]{CodenottiLupiniMilizia2026}}
 Let $A$ be a separable Type I C*-algebra, and $t = [\pi] \in \widehat{A}$.
 If the upper multiplicity of $\pi$ is finite, equal to $M \in \mathbb{N}$, then $\mathrm{rk}_\mathrm{F}(t,A) \le \omega (M-1) + 1$.
 \end{proposition}
@@ -387,23 +393,26 @@ If the upper multiplicity of $\pi$ is finite, equal to $M \in \mathbb{N}$, then 
 \begin{proof}
 \uses{thm:mgr-upper-multiplicity, prop:fpr-finite-range}
 Take $U$ and $a$ given by Theorem~\ref{thm:mgr-upper-multiplicity}, with $k = M$.
-Then, $(U,a)$ is a positive local section around $t$, and $r(U,a) \le \omega (M-1) + 1$ by Lemma~\ref{prop:fpr-finite-range}.
+Then, $(U,a)$ is a positive local section around $t$, and $r(U,a) \le \omega (M-1) + 1$ by Proposition~\ref{prop:fpr-finite-range}.
 \end{proof}
 
 We know from Theorem~\ref{thm:mgr-pedersen-rank-bound} that $\mathrm{rk}_\mathrm{F}(G) \le \mathrm{rk}_\mathrm{P}(G) < \omega^2$; then, Corollary~\ref{cor:fpr-fell-point-form} implies that $\mathrm{rk}_\mathrm{F}(G) = \omega M + 1$ for some $M \in \mathbb{N}$.
 
-\begin{proposition}[{\cite[Proposition~5.4]{CodenottiLupiniMilizia2026}}]\label{prop:mgr-fell-constraint}
+\begin{proposition}\label{prop:mgr-fell-constraint}
 \uses{def:fpr-fell-rank, def:fpr-pedersen}
+\origin{\cite[Proposition~5.4]{CodenottiLupiniMilizia2026}}
 Let $G$ be a second countable Moore group, with $\mathrm{rk}_\mathrm{F}(G) = \omega M + 1$.
 Then, $\mathrm{rk}_\mathrm{P}(G) \ge \omega M + (M + 1)$.
 \end{proposition}
 
 \begin{proof}
-\uses{prop:mgr-mu-rank, prop:fpr-fell-locality}
-Following \cite[p.~695]{ArchboldKaniuth1999}, let $G_\mathrm{FC}$ be the subgroup of $G$ consisting of elements with relatively compact conjugacy classes; it is an open subgroup of finite index.
+\uses{prop:mgr-mu-rank, prop:fpr-fell-locality, thm:archbold-kaniuth}
+\source{\cite[p.~695]{ArchboldKaniuth1999}; \cite[Theorem~2.1]{ArchboldKaniuth1999};
+  \cite[Section~4, p.~365]{Moore1962}}
+Let $G_\mathrm{FC}$ be the subgroup of $G$ consisting of elements with relatively compact conjugacy classes; it is an open subgroup of finite index.
 Consider any $t = [\pi] \in \widehat{G}$.
-Then, \cite[Theorem~2.1]{ArchboldKaniuth1999} states that the upper multiplicity of $\pi$ is equal to the multiplicity of $\pi$ in the induced representation $\mathrm{Ind}_{G_\mathrm{FC}}^G \sigma$, where $\sigma$ is an irreducible summand in $\pi_{\restriction G_\mathrm{FC}}$.
-By Frobenius reciprocity (\cite[Section~4, p.~365]{Moore1962}), the latter is equal to the multiplicity of $\sigma$ in $\pi_{\restriction G_\mathrm{FC}}$, which is at most $\dim(\pi)$.
+Then, by Theorem~\ref{thm:archbold-kaniuth}, the upper multiplicity of $\pi$ is equal to the multiplicity of $\pi$ in the induced representation $\mathrm{Ind}_{G_\mathrm{FC}}^G \sigma$, where $\sigma$ is an irreducible summand in $\pi_{\restriction G_\mathrm{FC}}$.
+By Frobenius reciprocity, the latter is equal to the multiplicity of $\sigma$ in $\pi_{\restriction G_\mathrm{FC}}$, which is at most $\dim(\pi)$.
 Now, Proposition~\ref{prop:mgr-mu-rank} implies that
 \begin{equation}\label{eq:mgr-bound-with-dim}\mathrm{rk}_\mathrm{F}(t,G) \le \omega(\dim(\pi)-1)+1.\end{equation}
 
@@ -415,20 +424,21 @@ We deduce that $\mathrm{rk}_\mathrm{P}(t,G) \ge \omega M + \dim(\pi) \ge \omega 
 The conclusion follows, since $\mathrm{rk}_\mathrm{P}(G) = \sup\{\mathrm{rk}_\mathrm{P}(t,G) \mid t \in \widehat{G}\}$.
 \end{proof}
 
-\begin{proposition}[LogicArtificialis, with Alessandro Codenotti and Francesco Milizia {\cite[Proposition~5.3, Proposition~5.4, Corollary~3.21, Proposition~5.1, Theorem~4.1]{CodenottiLupiniMilizia2026}}]\label{prop:la-mgr-fell}
+\begin{proposition}[Fell rank and dimension]\label{prop:la-mgr-fell}
 \uses{def:la-mgr-ranks, thm:upper-multiplicity, thm:archbold-kaniuth, prop:la-spr-basic, thm:la-mgr-pedersen}
+\origin{\cite[Proposition~5.3, Proposition~5.4, Corollary~3.21, Proposition~5.1, Theorem~4.1]{CodenottiLupiniMilizia2026}}
+\source{\cite[Proposition~5.3]{CodenottiLupiniMilizia2026};
+  \cite[Proposition~5.4]{CodenottiLupiniMilizia2026}}
 \begin{enumerate}
 \item Let $A$ be a separable C*-algebra of type~I and $t=[\pi]\in\widehat A$. If the upper
   multiplicity of $\pi$ is a finite number $M$, then
-  $\operatorname{rk}_F(t,A)\leq\omega(M-1)+1$
-  \cite[Proposition~5.3]{CodenottiLupiniMilizia2026}.
+  $\operatorname{rk}_F(t,A)\leq\omega(M-1)+1$.
 \item Let $G$ be a second countable Moore group. Then
   $\operatorname{rk}_F(t,G)\leq\omega(\dim\pi-1)+1$ for every $t=[\pi]\in\widehat G$, and
   $\operatorname{rk}_F(G)=\omega M+1$ for an integer $M\geq0$; moreover
   \[
-  \operatorname{rk}_P(G)\geq\omega M+(M+1)
+  \operatorname{rk}_P(G)\geq\omega M+(M+1).
   \]
-  \cite[Proposition~5.4]{CodenottiLupiniMilizia2026}.
 \end{enumerate}
 \end{proposition}
 
@@ -446,7 +456,7 @@ Proposition~\ref{prop:mgr-fell-constraint}.
 \emph{Proof summary.} By the characterisation of upper multiplicity
 (Theorem~\ref{thm:upper-multiplicity}) there is a local section at $t$ whose weight takes
 values in $\{1,\ldots,M\}$, and such a weight has rank at most $\omega(M-1)+1$. For a Moore
-group the formula of Archbold and Kaniuth (Theorem~\ref{thm:archbold-kaniuth}) and
+group the formula of Theorem~\ref{thm:archbold-kaniuth} and
 Frobenius reciprocity bound the upper multiplicity of $\pi$ by $\dim\pi$. The Fell rank of
 $G$ is at most its Pedersen rank, hence below $\omega^2$, and every Fell rank of a point is
 of the form $\omega\alpha+1$ (Proposition~\ref{prop:la-spr-basic}), so
@@ -463,10 +473,11 @@ The strategy is to construct several specific groups with certain Fell and Peder
 
 If $G$ and $L$ are locally compact groups, then the group C*-algebra of $G\times L$ is canonically isomorphic to the maximal tensor product of the group C*-algebras of $G$ and $L$:
 \[ C^*(G\times L) \cong C^*(G) \otimes_{\mathrm{max}} C^*(L). \]
-Moreover, if either $G$ or $L$ is Type I (here, we are only concerned about Moore groups, which are Type I), then there is a canonical homeomorphism $\widehat{G\times L} \cong \widehat{G} \times \widehat{L}$. For a reference of these facts see, e.g., \cite[Remark~2.14, Proposition~A.1 and Remark~A.3]{Choi2023}.
+Moreover, if either $G$ or $L$ is Type I (here, we are only concerned about Moore groups, which are Type I), then there is a canonical homeomorphism $\widehat{G\times L} \cong \widehat{G} \times \widehat{L}$.
 
-\begin{lemma}[{\cite[Lemma~6.1]{CodenottiLupiniMilizia2026}}]\label{lem:mgr-product-f}
+\begin{lemma}\label{lem:mgr-product-f}
 \uses{def:fpr-fell-rank}
+\origin{\cite[Lemma~6.1]{CodenottiLupiniMilizia2026}}
 Let $G$ and $L$ be second countable Moore groups.
 Then, $\mathrm{rk}_\mathrm{F}(G\times L) \ge \mathrm{rk}_\mathrm{F}(G)$.
 If $\mathrm{rk}_\mathrm{F}(L) = 1$, then $\mathrm{rk}_\mathrm{F}(G\times L) = \mathrm{rk}_\mathrm{F}(G)$.
@@ -491,8 +502,9 @@ Therefore, $\mathrm{rk}_\mathrm{F}(([\pi],[\rho]),G\times L) \le \mathrm{rk}_\ma
 
 The next result allows us to easily compute the Pedersen rank of the product of two Moore groups, if we know in advance the Pedersen ranks of the factors.
 
-\begin{lemma}[{\cite[Lemma~6.2]{CodenottiLupiniMilizia2026}}]\label{lem:mgr-product-p}
+\begin{lemma}\label{lem:mgr-product-p}
 \uses{def:fpr-pedersen}
+\origin{\cite[Lemma~6.2]{CodenottiLupiniMilizia2026}}
 Let $G$ and $L$ be second countable Moore groups.
 Then, \[\ell_\mathrm{P}((x,y),G\times L) = \ell_\mathrm{P}(x,G) + \ell_\mathrm{P}(y,L)\] for every $(x,y) \in \widehat{G}\times\widehat{L}$.
 \end{lemma}
@@ -523,19 +535,20 @@ This proves \eqref{eq:mgr-sum} for every $k \in \mathbb{N}$, from which it follo
 which is equivalent to the statement we wanted to prove.
 \end{proof}
 
-\begin{proposition}[LogicArtificialis, with Alessandro Codenotti and Francesco Milizia {\cite[Lemma~6.1, Lemma~6.2]{CodenottiLupiniMilizia2026}}]\label{prop:la-mgr-products}
+\begin{proposition}[Ranks of direct products]\label{prop:la-mgr-products}
 \uses{def:la-mgr-ranks, thm:dual-products}
+\origin{\cite[Lemma~6.1, Lemma~6.2]{CodenottiLupiniMilizia2026}}
+\source{\cite[Lemma~6.1]{CodenottiLupiniMilizia2026}; \cite[Lemma~6.2]{CodenottiLupiniMilizia2026}}
 Let $G$ and $L$ be second countable Moore groups, and identify
 $(G\times L)^\wedge$ with $\widehat G\times\widehat L$ (Theorem~\ref{thm:dual-products}).
 \begin{enumerate}
 \item $\operatorname{rk}_F(G\times L)\geq\operatorname{rk}_F(G)$, with equality if
-  $\operatorname{rk}_F(L)=1$ \cite[Lemma~6.1]{CodenottiLupiniMilizia2026}.
+  $\operatorname{rk}_F(L)=1$.
 \item The dimension weight of $G\times L$ is $w_G(x)\,w_L(y)$ at $(x,y)$, and
   \[
   \ell_P((x,y),G\times L)=\ell_P(x,G)+\ell_P(y,L)
   \]
-  for all $x\in\widehat G$ and $y\in\widehat L$
-  \cite[Lemma~6.2]{CodenottiLupiniMilizia2026}.
+  for all $x\in\widehat G$ and $y\in\widehat L$.
 \end{enumerate}
 \end{proposition}
 
@@ -556,8 +569,10 @@ rank. For (2), induction on $k$ shows that the $k$-th derivative of
 $\widehat G\times\widehat L$ is the union of the products of the $i$-th and $j$-th derivatives
 with $i+j=k$.
 
-\begin{proposition}[LogicArtificialis, with Alessandro Codenotti and Francesco Milizia {\cite[Proposition~5.4, Proposition~5.1, Lemma~6.1, Lemma~6.2]{CodenottiLupiniMilizia2026}}]\label{prop:la-mgr-fell-one}
+\begin{proposition}[Moore groups of Fell rank one]\label{prop:la-mgr-fell-one}
 \uses{def:la-mgr-ranks, prop:la-mgr-fell, prop:la-mgr-products, ex:moore-groups}
+\origin{\cite[Proposition~5.4, Proposition~5.1, Lemma~6.1, Lemma~6.2]{CodenottiLupiniMilizia2026}}
+\source{\cite[Section~6.2]{CodenottiLupiniMilizia2026}}
 \begin{enumerate}
 \item Every second countable compact group $K$ has Fell rank one, and
   $\operatorname{rk}_P(K)\leq\omega$ is the supremum of the dimensions of its irreducible
@@ -574,7 +589,6 @@ with $i+j=k$.
   $D_\infty^m\times\Gamma_k$ have Fell rank one and Pedersen ranks $\omega(m+1)$ and
   $\omega m+k$.
 \end{enumerate}
-\cite[Section~6.2]{CodenottiLupiniMilizia2026}.
 \end{proposition}
 
 \begin{proof}
@@ -630,7 +644,8 @@ giving a semidirect product $G = B \rtimes F$. Such a group $G$ is Moore because
 Let $X$ be the unitary dual of $B$; every $x \in X$ is represented by a character $\chi_x:B\to U(1)\subset\mathbb{C}$.
 The group $F$ acts on $X$ as usual, with $\chi_{f\cdot x}(t) = (f\cdot\chi_x)(t) = \chi_x(f^{-1}tf)$ for every $f \in F$ and $t \in B$.
 
-\begin{definition}[{\cite[Definition~6.3]{CodenottiLupiniMilizia2026}}]\label{def:mgr-lies-over}
+\begin{definition}\label{def:mgr-lies-over}
+\origin{\cite[Definition~6.3]{CodenottiLupiniMilizia2026}}
 Let $x \in X$ and let $\pi$ be an irreducible representation of $G$. We say that $\pi$ (or $[\pi] \in \widehat{G}$) lies over $x$ if the restriction $\pi_{\restriction B}$ contains $\chi_x$ as an irreducible summand.
 \end{definition}
 
@@ -639,7 +654,8 @@ We have that $\pi(f)V_x = V_{f\cdot x}$ for every $f \in F$.
 In particular, the dimension of $V_x$ is constant as $x$ varies in a $F$-orbit, and if $\pi$ is irreducible then there must be exactly one such orbit with $V_x \neq \{0\}$.
 In particular, we have the following observation.
 
-\begin{remark}[{\cite[Remark~6.4]{CodenottiLupiniMilizia2026}}]\label{rem:mgr-lies-over}
+\begin{remark}\label{rem:mgr-lies-over}
+\origin{\cite[Remark~6.4]{CodenottiLupiniMilizia2026}}
 For every $[\pi] \in \widehat{G}$ there is $x \in X$ such that $[\pi]$ lies over $x$.
 Let $x_1,x_2 \in X$ and suppose that $[\pi] \in \widehat{G}$ lies over $x_1$. Then, $[\pi]$ lies over $x_2$ if and only if $x_2 = f\cdot x_1$ for some $f \in F$.
 \end{remark}
@@ -658,7 +674,8 @@ Notice that $\dim(\pi_{x,\sigma}) = [F:H]\dim(\sigma)$.
 
 The following lemma describes how $\pi_{x,\sigma}$ decomposes when $\sigma$ is an irreducible representation of a proper subgroup $H<H_x$.
 
-\begin{lemma}[{\cite[Lemma~6.5]{CodenottiLupiniMilizia2026}}]\label{lem:mgr-decomposition}
+\begin{lemma}\label{lem:mgr-decomposition}
+\origin{\cite[Lemma~6.5]{CodenottiLupiniMilizia2026}}
 Let $x \in X$, let $H$ be a subgroup of $H_x$, and let $\sigma$ be an irreducible representation of $H$.
 Then, for every irreducible representation $\rho$ of $H_x$, the multiplicity of $\pi_{x,\rho}$ in $\pi_{x,\sigma}$ is equal to the multiplicity of $\sigma$ in $\rho_{\restriction H}$.
 \end{lemma}
@@ -676,8 +693,9 @@ proving the assertion.
 
 The following auxiliary lemmas are used in the subsequent calculations of Pedersen and Fell ranks. Although we apply them only in the case $B = \mathbb{C}^k$, they hold in general.
 
-\begin{lemma}[{\cite[Lemma~6.6]{CodenottiLupiniMilizia2026}}]\label{lem:mgr-limits-lie-over}
+\begin{lemma}\label{lem:mgr-limits-lie-over}
 \uses{def:mgr-lies-over}
+\origin{\cite[Lemma~6.6]{CodenottiLupiniMilizia2026}}
 Let $[\pi_i] \to [\pi]$ be a converging sequence in $\widehat{G}$, and suppose that $[\pi_i]$ lies over some $x_i \in X$.
 Then, the sequence $\{x_i\}$ has accumulation points in $X$ and, for any accumulation point $x$, $\pi$ lies over $x$.
 \end{lemma}
@@ -697,8 +715,9 @@ The set $\mathcal{O}_h = \{[\rho] \in \widehat{G}\mid \rho(h)\neq 0\}$ is open, 
 The convergence $[\pi_i] \to [\pi]$ now implies $\pi_i(h)\neq 0$ eventually, therefore $x_i$ is eventually contained in the support of $h$, proving the lemma.
 \end{proof}
 
-\begin{lemma}[{\cite[Lemma~6.7]{CodenottiLupiniMilizia2026}}]\label{lem:mgr-lifting-limits}
+\begin{lemma}\label{lem:mgr-lifting-limits}
 \uses{def:mgr-lies-over}
+\origin{\cite[Lemma~6.7]{CodenottiLupiniMilizia2026}}
 If $[\pi]\in\widehat{G}$ lies over $x$, and $\{x_i\}$ is a sequence in $X$ that converges to $x$, then there exists a sequence $\{[\pi_i]\}$ in $\widehat{G}$, with each $\pi_i$ lying over $x_i$, such that $[\pi_i]\to[\pi]$.
 \end{lemma}
 
@@ -731,7 +750,7 @@ Let $m,k$ be positive integers, with $k > m$.
 Here, we describe a group $A_{m,k}$ with Fell rank $\omega m + 1$ and Pedersen rank $\omega m + k$.
 It is of the form $\mathbb{C}^k \rtimes F$, with $F$ a finite group, as in the previous paragraphs.
 
-Fix a prime number $p$ such that $p \equiv 1 \mod k$; it exists by Dirichlet theorem.
+Fix a prime number $p$ such that $p \equiv 1 \mod k$; it exists by Dirichlet's theorem.
 Fix $r \in \mathbb{F}_p^\times$ an element of order $k$, and denote $N = \mathbb{F}_p^m$.
 We define $F = N \rtimes C_{k^2}$, where $C_{k^2} = \langle b \rangle$ is a cyclic group of order $k^2$, generated by an element $b$ acting (linearly) on $N$ so that
 \begin{align*} b(n_1,\dots,n_m)b^{-1} &= (rn_1, \dots, r^mn_m) & \text{in }F. \end{align*}
@@ -743,7 +762,8 @@ Then, set $\lambda_j = v_j - v_{j+1}$.
 Notice that, for every $j \in \mathbb{Z}$ and $n \in N$, it holds $v_j(bnb^{-1}) = v_{j+1}(n)$.
 Hence, we also have $\lambda_j(bnb^{-1}) = \lambda_{j+1}(n)$.
 
-\begin{remark}[{\cite[Remark~6.8]{CodenottiLupiniMilizia2026}}]\label{rem:mgr-span}
+\begin{remark}\label{rem:mgr-span}
+\origin{\cite[Remark~6.8]{CodenottiLupiniMilizia2026}}
 The functionals $\lambda_j$ span the whole $N^*$. In fact, let $n \in N$ be such that $v_j(n)$ does not depend on $j$; then, the polynomial $P(T) = \sum_{i=1}^m n_i T^i$ outputs the same value when evaluated at $r^0, \dots, r^{k-1}$, which are $k>m$ distinct points, implying that $P(T)$ is constant and, therefore, that $n = 0$.
 \end{remark}
 
@@ -755,7 +775,8 @@ b \cdot (x_0, \dots, x_{k-1}) &= e^{\frac{2\pi\iota}{k^2}}(x_1,\dots,x_{k-1},x_0
 The fact that the definition of the action is well posed follows from the equality $\lambda_j(bnb^{-1}) = \lambda_{j+1}(n)$.
 This completes the definition of the group $A_{m,k}$.
 
-\begin{lemma}[{\cite[Lemma~6.9]{CodenottiLupiniMilizia2026}}]\label{lem:mgr-stabiliser}
+\begin{lemma}\label{lem:mgr-stabiliser}
+\origin{\cite[Lemma~6.9]{CodenottiLupiniMilizia2026}}
 Let $0 \neq x \in X$.
 Then, $H_x$ (the stabiliser of $x$ in $F$) is contained in $N$. In particular, it is Abelian.
 \end{lemma}
@@ -789,7 +810,8 @@ Consider the representation $\tau$ of $F$ of dimension $k$ (on the Hilbert space
 where the index $j$ is considered modulo $k$.
 This representation is irreducible: it corresponds to the representation lying over the point $(1,\dots,1) \in \mathbb{F}_p^m \cong \widehat{N}$, whose stabiliser in $\langle b\rangle$ is $\langle b^k \rangle$, on which we consider the trivial representation.
 
-\begin{proposition}[{\cite[Proposition~6.10]{CodenottiLupiniMilizia2026}}]\label{prop:mgr-first-family-pedersen}
+\begin{proposition}\label{prop:mgr-first-family-pedersen}
+\origin{\cite[Proposition~6.10]{CodenottiLupiniMilizia2026}}
 $\mathrm{rk}_\mathrm{P}(A_{m,k}) = \omega m + k$.
 \end{proposition}
 
@@ -804,7 +826,8 @@ By Lemma~\ref{lem:mgr-limits-lie-over}, this implies that every $[\pi]$ lying ov
 Thus $\partial_m \widehat{A_{m,k}}$ consists precisely of the classes of representations lying over $0$, thus is homeomorphic to $\widehat{F}$, which is discrete; all these points belong to the stratum $\sigma_m \widehat{A_{m,k}}$, and they have Pedersen weight at most $k$, with $[\tau]$ having weight exactly $k$. This proves that $\mathrm{rk}_\mathrm{P}(A_{m,k}) = \omega m + k$.
 \end{proof}
 
-\begin{proposition}[{\cite[Proposition~6.11]{CodenottiLupiniMilizia2026}}]\label{prop:mgr-first-family-fell}
+\begin{proposition}\label{prop:mgr-first-family-fell}
+\origin{\cite[Proposition~6.11]{CodenottiLupiniMilizia2026}}
 $\mathrm{rk}_\mathrm{F}(A_{m,k}) = \omega m + 1$.
 \end{proposition}
 
@@ -855,7 +878,8 @@ If $\pi$ lies over a point $(x,w) \in X\oplus\mathbb{C}$, with $x\neq 0$, then i
 If $\pi$ lies over $(0,w)$, with $w\neq 0$, then it has dimension $k$, because the stabiliser of $(0,w)$ is the Abelian group $N\times\langle b^k \rangle$.
 Instead, since the stabiliser of $(0,0)$ is $F$, the representations over it correspond to irreducible representations of $F$; these have dimensions $1$ and $k$ (recall that $k$ is prime).
 
-\begin{proposition}[{\cite[Proposition~6.12]{CodenottiLupiniMilizia2026}}]\label{prop:mgr-second-family}
+\begin{proposition}\label{prop:mgr-second-family}
+\origin{\cite[Proposition~6.12]{CodenottiLupiniMilizia2026}}
 $\mathrm{rk}_\mathrm{P}(B_m) = \omega(m+1) + 1$ and $\mathrm{rk}_\mathrm{F}(B_m) = \omega m + 1$.
 \end{proposition}
 
@@ -869,8 +893,12 @@ Corollary~\ref{cor:fpr-fell-point-form} and Proposition~\ref{prop:mgr-fell-const
 On the other hand, $\mathrm{rk}_\mathrm{F}(B_m) \ge \mathrm{rk}_\mathrm{F}(A_{m,k}) = \omega m + 1$, because $\widehat{B_m}$ contains $\widehat{A_{m,k}}$ as a closed subspace, corresponding to representations lying over $X\times\{0\}$ (and positive local sections for $B_m$ restrict to positive local sections for $A_{m,k}$, with the same weights), thus the inequality follows from Remark~\ref{lem:fpr-open-locality}.
 \end{proof}
 
-\begin{proposition}[LogicArtificialis, with Alessandro Codenotti and Francesco Milizia {\cite[Proposition~6.10, Proposition~6.11, Proposition~6.12, Lemma~6.1, Lemma~6.2]{CodenottiLupiniMilizia2026}}]\label{prop:la-mgr-higher}
+\begin{proposition}[Moore groups of higher Fell rank]\label{prop:la-mgr-higher}
 \uses{def:la-mgr-ranks, prop:la-mgr-fell, prop:la-mgr-products, prop:la-mgr-fell-one, thm:unitary-dual, thm:frobenius-reciprocity}
+\origin{\cite[Proposition~6.10, Proposition~6.11, Proposition~6.12, Lemma~6.1, Lemma~6.2]{CodenottiLupiniMilizia2026}}
+\source{\cite[Propositions~6.10 and~6.11]{CodenottiLupiniMilizia2026};
+  \cite[Proposition~6.12]{CodenottiLupiniMilizia2026};
+  \cite[Section~6.3]{CodenottiLupiniMilizia2026}}
 Let $m\geq1$ and $k>m$ be integers, $p$ a prime with $p\equiv1\pmod k$ and $r$ an element
 of order $k$ of $\mathbb F_p^\times$. Let $N=\mathbb F_p^m$ and
 $F=N\rtimes\langle b\rangle$, where $b$ has order $k^2$ and
@@ -885,18 +913,16 @@ b\cdot(x_0,\ldots,x_{k-1})=e^{2\pi i/k^2}(x_1,\ldots,x_{k-1},x_0),
 and let $A_{m,k}=\mathbb C^k\rtimes F$ be the semidirect product whose action of $F$ on
 the dual $\mathbb C^k$ of the normal subgroup is this one.
 \begin{enumerate}
-\item $\operatorname{rk}_P(A_{m,k})=\omega m+k$ and $\operatorname{rk}_F(A_{m,k})=\omega m+1$
-  \cite[Propositions~6.10 and~6.11]{CodenottiLupiniMilizia2026}.
+\item $\operatorname{rk}_P(A_{m,k})=\omega m+k$ and $\operatorname{rk}_F(A_{m,k})=\omega m+1$.
 \item If $k$ is a prime larger than $m$, extend the action to $\mathbb C^k\oplus\mathbb C$,
   with $N$ acting trivially and $b$ by $e^{2\pi i/k}$ on the last coordinate, and let
   $B_m=\mathbb C^{k+1}\rtimes F$. Then $\operatorname{rk}_P(B_m)=\omega(m+1)+1$ and
-  $\operatorname{rk}_F(B_m)=\omega m+1$
-  \cite[Proposition~6.12]{CodenottiLupiniMilizia2026}.
+  $\operatorname{rk}_F(B_m)=\omega m+1$.
 \item For $m\geq1$, $k>m$, $n\geq0$ and $l\geq1$ the pairs
   $(\operatorname{rk}_F,\operatorname{rk}_P)$ of $A_{m,k}\times SU(2)$,
   $B_m\times D_\infty^n\times SU(2)$ and $B_m\times D_\infty^n\times\Gamma_l$ are
   $(\omega m+1,\omega(m+1))$, $(\omega m+1,\omega(m+n+2))$ and
-  $(\omega m+1,\omega(m+n+1)+l)$ \cite[Section~6.3]{CodenottiLupiniMilizia2026}.
+  $(\omega m+1,\omega(m+n+1)+l)$.
 \end{enumerate}
 \end{proposition}
 
@@ -939,8 +965,10 @@ $m\ge 1, n\ge 0, k\ge 1$ & $B_m\times D_\infty^n\times \Gamma_k$ & $\omega m + 1
 \end{tabular}
 \end{center}
 
-\begin{theorem}[LogicArtificialis, with Alessandro Codenotti and Francesco Milizia {\cite[Theorem~1.1]{CodenottiLupiniMilizia2026}}]\label{thm:la-mgr-classification}
+\begin{theorem}[Fell and Pedersen ranks of Moore groups]\label{thm:la-mgr-classification}
 \uses{def:la-mgr-ranks, thm:la-mgr-pedersen, prop:la-mgr-fell, prop:la-mgr-products, prop:la-mgr-fell-one, prop:la-mgr-higher}
+\origin{\cite[Theorem~1.1]{CodenottiLupiniMilizia2026}}
+\source{\cite[Theorem~1.1]{CodenottiLupiniMilizia2026}; \cite[Section~1]{CodenottiLupiniMilizia2026}}
 Let $\alpha$ and $\beta$ be ordinals. There is a second countable Moore group $G$ with
 \[
 (\operatorname{rk}_F(G),\operatorname{rk}_P(G))=(\alpha,\beta)
@@ -950,18 +978,15 @@ if and only if there is an integer $m\geq0$ such that
 \alpha=\omega m+1\qquad\text{and}\qquad\omega m+(m+1)\leq\beta<\omega^2.
 \]
 Every such pair is realised by a finite direct product of finite groups, $SU(2)$,
-infinite dihedral groups and semidirect products $\mathbb C^d\rtimes F$ with $F$ finite
-\cite[Theorem~1.1]{CodenottiLupiniMilizia2026}. In particular the Pedersen ranks of
+infinite dihedral groups and semidirect products $\mathbb C^d\rtimes F$ with $F$ finite. In particular the Pedersen ranks of
 second countable Moore groups are exactly the nonzero ordinals below $\omega^2$, and
-their Fell ranks are exactly the ordinals $\omega m+1$ with $m\geq0$ an integer
-\cite[Section~1]{CodenottiLupiniMilizia2026}.
+their Fell ranks are exactly the ordinals $\omega m+1$ with $m\geq0$ an integer.
 \end{theorem}
 
 \begin{proof}
 \uses{thm:mgr-pedersen-rank-bound, prop:mgr-fell-constraint, cor:fpr-fell-point-form, prop:fpr-fell-locality, prop:mgr-first-family-pedersen, prop:mgr-first-family-fell, prop:mgr-second-family, lem:mgr-product-f, lem:mgr-product-p}
-The preprint proves this theorem in
-Subsections~\ref{sec:mgr-pedersenbound} to~\ref{sec:mgr-realizations}; we collect the
-argument. If $G$ is a second countable Moore group, then $\mathrm{rk}_\mathrm{P}(G)<\omega^2$
+We collect the argument of
+Subsections~\ref{sec:mgr-pedersenbound} to~\ref{sec:mgr-realizations}. If $G$ is a second countable Moore group, then $\mathrm{rk}_\mathrm{P}(G)<\omega^2$
 by Theorem~\ref{thm:mgr-pedersen-rank-bound}, $\mathrm{rk}_\mathrm{F}(G)=\omega m+1$ for an
 integer $m\geq0$ by the paragraph before Proposition~\ref{prop:mgr-fell-constraint}, and
 $\mathrm{rk}_\mathrm{P}(G)\geq\omega m+(m+1)$ by Proposition~\ref{prop:mgr-fell-constraint}.
@@ -974,7 +999,7 @@ $l\geq1$, realised by $B_m\times D_\infty^n\times\Gamma_l$, or $\omega(m+n+2)$ w
 realised by $B_m\times D_\infty^n\times SU(2)$; the Fell rank of each of these groups is
 $\omega m+1$ (Subsection~\ref{sec:mgr-higher-fell-ranks}).
 
-(Added for the encyclopaedia.) By the case $m=0$, every ordinal $\beta$ with
+By the case $m=0$, every ordinal $\beta$ with
 $1\leq\beta<\omega^2$ is a Pedersen rank, and no other ordinal is, since
 $\omega m+(m+1)\geq1$; every ordinal $\omega m+1$ with $m\geq0$ is a Fell rank, with
 $\beta=\omega m+m+1$. This is the last assertion of the theorem.
@@ -988,3 +1013,45 @@ Proposition~\ref{prop:la-mgr-higher} the pairs $(\omega m+1,\omega m+k)$ with $k
 pair $(\omega m+1,\omega(m+1)+1)$, and their products with $SU(2)$, with powers of the
 infinite dihedral group and with finite groups, computed with
 Proposition~\ref{prop:la-mgr-products}, realise the others.
+
+\history
+
+The dual of a C*-algebra, with the topology given by weak containment, was studied by Fell in 1960
+\cite[Theorem~1.2 and Section~3]{Fell1960}. In 1994 Archbold introduced upper and lower multiplicities, which measure how
+far an irreducible representation is from satisfying Fell's condition \cite{Archbold1994}. The characterisation of upper
+multiplicity by local sections in Theorem~\ref{thm:mgr-upper-multiplicity} was proved by Archbold, Somerset and Spielberg in
+1997 \cite[Theorem~2.5]{ArchboldSomersetSpielberg1997}. In 1999 Archbold and Kaniuth computed the multiplicities for Moore
+groups \cite[Theorem~2.1]{ArchboldKaniuth1999}.
+
+The structure of Moore groups was described by Moore, as inverse limits of finite extensions of groups with cocompact centre
+\cite[Theorem~3]{Moore1972}, and by Robertson, who found the characteristic subgroup of finite index whose derived group has
+compact closure \cite[Theorem~1]{Robertson1969}. The decomposition of the dual of such a subgroup is due to Pahor
+\cite{Pahor1993}. Section~\ref{sec:moore-groups} gives more on these results.
+
+The canonical stratification of a weighted space, the Pedersen length and the Pedersen and Fell ranks were introduced by
+LogicArtificialis in an arXiv preprint \cite[Sections~2--4]{LupiniPreliminary2026}. The stratification and its basic properties are in
+Section~2 there, with the Polish strata in \cite[Lemma~2.2]{LupiniPreliminary2026} and the countable length in
+\cite[Lemma~2.3]{LupiniPreliminary2026}; the primitive ideal space of a separable C*-algebra is treated as a Fell space in
+\cite[Section~3]{LupiniPreliminary2026}. The same preprint shows that the ranks take arbitrarily large countable values on
+separable preliminary C*-algebras \cite[Corollaries~7.4 and~7.5]{LupiniPreliminary2026}.
+
+The bounds for Moore groups, the examples and the classification of the pairs of ranks in
+Theorem~\ref{thm:la-mgr-classification} are due to LogicArtificialis, with
+Alessandro Codenotti and Francesco Milizia, in a preprint posted on Zenodo
+\cite[Theorem~1.1]{CodenottiLupiniMilizia2026}. The text follows it closely. Neither preprint has been refereed. The proof of
+Lemma~\ref{lem:mgr-order-rank-bounds} and the last paragraph of the proof of Theorem~\ref{thm:la-mgr-classification} were
+added here. The preprint recalls the notions and facts that the text takes from Section~\ref{sec:spectral-ranks}: weighted
+spaces and their ranks \cite[Definitions~3.1, 3.2 and~3.4]{CodenottiLupiniMilizia2026}, \cite[Definition~3.5]{CodenottiLupiniMilizia2026}, the behaviour of the
+rank on subspaces and for weights of finite range
+\cite[Lemma~3.7 and Remark~3.8]{CodenottiLupiniMilizia2026}, \cite[Lemma~3.9]{CodenottiLupiniMilizia2026},
+\cite[Lemma~3.10]{CodenottiLupiniMilizia2026}, the Pedersen and Fell ranks
+\cite[Definitions~3.12 and~3.13]{CodenottiLupiniMilizia2026}, \cite[Definitions~3.14--3.16]{CodenottiLupiniMilizia2026}, and the reduction to hereditary
+subalgebras and to sections of rank one \cite[Lemma~3.18]{CodenottiLupiniMilizia2026}, \cite[Lemma~3.20]{CodenottiLupiniMilizia2026}. It also quotes the theorems
+of Robertson \cite[Theorem~4.2]{CodenottiLupiniMilizia2026} and Pahor \cite[Theorem~4.3]{CodenottiLupiniMilizia2026}.
+
+For the topology on the unitary group see also \cite[I.3.1.1 and I.3.2.9]{Blackadar2006}. Representations of C*-algebras are
+treated in \cite[II.6]{Blackadar2006}, and algebras of type~I in \cite[IV.1]{Blackadar2006}; for the latter see also
+\cite[Section~9.1]{Dixmier1977}. Weak containment of representations of groups and the continuity of restriction are treated in
+\cite[Definition~F.1.1 and Proposition~F.3.4]{BekkaHarpeValette2008}. Frobenius reciprocity is used in the form given by Moore
+in 1962 \cite[Section~4, p.~365]{Moore1962}. For C*-algebras and duals of direct products see
+\cite[Remark~2.14, Proposition~A.1 and Remark~A.3]{Choi2023}.

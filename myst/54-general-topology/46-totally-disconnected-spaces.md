@@ -8,36 +8,32 @@ equivalent ({prf:ref}`thm-locally-compact-totally-disconnected`), but in general
 ({prf:ref}`ex-erdos-space`). The space of components of a space is its largest totally disconnected quotient
 ({prf:ref}`thm-space-of-components`).
 
-The names are those of Mathlib. A totally disconnected space in the sense of Chapter I, §11, no. 5 of {cite}`Bourbaki1989`, Definition 29.1 of {cite}`Willard1970` and {prf:ref}`def-totally-disconnected` is called *hereditarily disconnected* in
-Section 6.2 of {cite}`Engelking1989`, where the totally separated spaces are called *totally disconnected*. See also
-{prf:ref}`rem-kinds-of-disconnectedness`.
-
-The statements are formalised in Mathlib, in the files `Topology/Connected/TotallyDisconnected.lean`, by Kenny Lau, Patrick Massot and Yury
-Kudryashov, `Topology/Separation/Regular.lean` and `Topology/Separation/Connected.lean`, by Johannes Hölzl and Mario Carneiro,
-`Topology/Order/IntermediateValue.lean`, by Yury Kudryashov, Alistair Tucker and Wen Yang, and other files.
+The names vary. A totally disconnected space in the sense of {prf:ref}`def-totally-disconnected`
+is also called *hereditarily disconnected*, and then the totally separated spaces are called
+*totally disconnected*. See also {prf:ref}`rem-kinds-of-disconnectedness`.
 
 :::{prf:definition} Totally disconnected space
 :label: def-totally-disconnected
 
 A topological space is *totally disconnected* if its connected subsets have only one point, that is, if the connected component of every point
-$x$ is $\{x\}$ (Chapter I, §11, no. 5 of {cite}`Bourbaki1989`). A subset of a topological space is *totally disconnected* if it is so as a subspace.
+$x$ is $\{x\}$. A subset of a topological space is *totally disconnected* if it is so as a subspace.
 :::
 
 :::{prf:definition} Totally separated space
 :label: def-totally-separated
 
 A topological space $X$ is *totally separated* if for all distinct $x,y\in X$ there is a clopen set $D$ with $x\in D$ and $y\notin D$, that is, if
-the quasi-component of every point $x$ is $\{x\}$. In Section 6.2, p. 369 of {cite}`Engelking1989` this property is called total disconnectedness.
+the quasi-component of every point $x$ is $\{x\}$.
 :::
 
 :::{prf:proposition} Totally disconnected spaces
 :label: prop-totally-disconnected-spaces
 
-1. Every totally disconnected space is a $T_1$ space (Section 6.2 of {cite}`Engelking1989`).
+1. Every totally disconnected space is a $T_1$ space.
 1. If there is an injective continuous map from a space $X$ to a totally disconnected space, $X$ is totally disconnected. In particular subspaces of
-   totally disconnected spaces are totally disconnected (Theorem 6.2.11 of {cite}`Engelking1989`). If $f\colon X\to Y$ is an embedding, a set
+   totally disconnected spaces are totally disconnected. If $f\colon X\to Y$ is an embedding, a set
    $S\subseteq X$ is totally disconnected if and only if $f(S)$ is.
-1. Products and sums of totally disconnected spaces are totally disconnected (Theorems 6.2.13 and 6.2.14 of {cite}`Engelking1989`).
+1. Products and sums of totally disconnected spaces are totally disconnected.
 1. Every continuous map from a connected space to a totally disconnected space is constant.
 
 :::
@@ -58,7 +54,7 @@ because $f$ defines a homeomorphism $S\to f(S)$ ({prf:ref}`prop-embeddings`).
 :label: prop-totally-separated-spaces
 
 1. Every totally separated space is a totally disconnected Hausdorff space.
-1. Every zero-dimensional $T_0$ space is totally separated (Section 6.2, p. 369 of {cite}`Engelking1989`). In particular discrete spaces and Tychonoff
+1. Every zero-dimensional $T_0$ space is totally separated. In particular discrete spaces and Tychonoff
    spaces with fewer than $2^{\aleph_0}$ points are totally separated.
 1. Every extremally disconnected Hausdorff space is totally separated.
 
@@ -82,11 +78,10 @@ it does not contain $y$, because $V$ is a neighbourhood of $y$ that does not mee
 
 Let $X$ be a topological space and $\pi_X\colon X\to\operatorname{Comp}(X)$ the canonical map to its space of components.
 
-1. The space $\operatorname{Comp}(X)$ is totally disconnected (Chapter I, §11, no. 5, Proposition 9 of {cite}`Bourbaki1989`).
+1. The space $\operatorname{Comp}(X)$ is totally disconnected.
 1. For every continuous map $f\colon X\to Y$ to a totally disconnected space $Y$ there is exactly one continuous map
    $g\colon\operatorname{Comp}(X)\to Y$ with $g\circ\pi_X=f$.
-1. If $X$ is a compact Hausdorff space, so is $\operatorname{Comp}(X)$ (Chapter II, §4, no. 4, Proposition 7 of {cite}`Bourbaki1989`). See also
-   Tag 0900 of {cite}`StacksProject`.
+1. If $X$ is a compact Hausdorff space, so is $\operatorname{Comp}(X)$.
 
 :::
 
@@ -111,8 +106,6 @@ For a locally compact Hausdorff space $X$ the following conditions are equivalen
 - (a) $X$ is zero-dimensional.
 - (b) $X$ is totally separated.
 - (c) $X$ is totally disconnected.
-
-See Theorem 6.2.9 of {cite}`Engelking1989` and Theorem 29.7 of {cite}`Willard1970`.
 :::
 
 :::{prf:proof}
@@ -130,7 +123,7 @@ A compact Hausdorff space with these properties is also called a *profinite spac
 :label: prop-totally-disconnected-line
 
 A set $S\subseteq\mathbb{R}$ is totally disconnected if and only if for all $x,y\in S$ with $x<y$ there is $z\in\mathbb{R}\setminus S$ with $x<z<y$, that is, if and
-only if $S$ contains no interval with more than one point. See Chapter IV, §2, no. 5 of {cite}`Bourbaki1989`. If this is the case, $S$ is zero-dimensional.
+only if $S$ contains no interval with more than one point. If this is the case, $S$ is zero-dimensional.
 :::
 
 :::{prf:proof}
@@ -150,25 +143,70 @@ $S\cap(c,d)=S\cap[c,d]$ is clopen in $S$, and it contains $x$ and is contained i
    and irrational numbers ({prf:ref}`prop-totally-disconnected-line`). They are not discrete.
 1. The one-point compactification of a discrete space is totally separated: two distinct points $x\neq\infty$ and $y$ are separated by the set $\{x\}$, which is
    open and closed. If the discrete space is infinite, its one-point compactification is not discrete, because it is compact.
-1. The Cantor set is a compact Hausdorff space that is totally disconnected and has no isolated points
-   (Example 26.13 of {cite}`Willard1970`). See [](#sec-perfect-sets).
+1. The Cantor set is a compact Hausdorff space that is totally disconnected and has no isolated points. See [](#sec-perfect-sets).
 
 :::
 
 :::{prf:example} Spaces that separate the three notions
 :label: ex-erdos-space
 
-Let $E$ be the set of the sequences $x=(x_n)_{n\in\mathbb{N}}$ of rational numbers with $\|x\|^2=\sum_nx_n^2<\infty$, a subspace of the Hilbert space $\ell^2$. The
-space $E$, called *Erdős' example* in Example 6.2.19 of {cite}`Engelking1989`, is totally separated but not zero-dimensional; its dimension is $1$
-(Theorem, p. 734 of {cite}`Erdos1940`). If $x\neq y$, say
-$x_n<y_n$, there is an irrational number $t$ with $x_n<t<y_n$, and the set of the $z\in E$ with $z_n<t$ is clopen, contains $x$ and does not contain $y$. Suppose that
-$E$ is zero-dimensional. Then there is a clopen set $D$ with $0\in D$ and $\|x\|<1$ for every $x\in D$. We define rational numbers $a_0,a_1,\dots$ such that the
-sequence $a^{(n)}=(a_0,\dots,a_{n-1},0,0,\dots)$ belongs to $D$ for every $n$ and has a distance at most $1/(n+1)$ from some point of $E\setminus D$ for $n\ge1$. If
-$a^{(n)}$ is defined, let $k$ be the least natural number such that the sequence that is obtained from $a^{(n)}$ by changing the coordinate $n$ to $k/(n+2)$ does not
-belong to $D$. It exists because $D$ is bounded, and $k\ge1$. Let $a_n=(k-1)/(n+2)$. For every $n$ we have $a_0^2+\dots+a_{n-1}^2=\|a^{(n)}\|^2<1$, so
-$a=(a_n)_{n\in\mathbb{N}}$ belongs to $E$, and it is the limit of the sequence $(a^{(n)})$. So $a\in D$, because $D$ is closed, and $a$ is in the closure of $E\setminus D$.
-This contradicts the fact that $D$ is open.
+Let $E$ be the set of the sequences $x=(x_n)_{n\in\mathbb{N}}$ of rational numbers with
+$\|x\|^2=\sum_nx_n^2<\infty$, a subspace of the Hilbert space $\ell^2$. The space $E$, called
+*Erdős space*, is totally separated but not zero-dimensional; its dimension is $1$. If
+$x\neq y$, say $x_n<y_n$, there is an irrational number $t$ with $x_n<t<y_n$, and the set of the
+$z\in E$ with $z_n<t$ is clopen, contains $x$ and does not contain $y$. Suppose that $E$ is
+zero-dimensional. Then there is a clopen set $D$ with $0\in D$ and $\|x\|<1$ for every $x\in D$.
+We define rational numbers $a_0,a_1,\dots$ such that the sequence
+$a^{(n)}=(a_0,\dots,a_{n-1},0,0,\dots)$ belongs to $D$ for every $n$ and has a distance at most
+$1/(n+1)$ from some point of $E\setminus D$ for $n\ge1$. If $a^{(n)}$ is defined, let $k$ be the
+least natural number such that the sequence that is obtained from $a^{(n)}$ by changing the
+coordinate $n$ to $k/(n+2)$ does not belong to $D$. It exists because $D$ is bounded, and
+$k\ge1$. Let $a_n=(k-1)/(n+2)$. For every $n$ we have $a_0^2+\dots+a_{n-1}^2=\|a^{(n)}\|^2<1$,
+so $a=(a_n)_{n\in\mathbb{N}}$ belongs to $E$, and it is the limit of the sequence $(a^{(n)})$.
+So $a\in D$, because $D$ is closed, and $a$ is in the closure of $E\setminus D$. This
+contradicts the fact that $D$ is open.
 
-The Knaster–Kuratowski fan without its vertex is a subspace of the plane that is totally disconnected but not totally separated
-(Problem 6.3.23 of {cite}`Engelking1989`).
+The Knaster–Kuratowski fan without its vertex is a subspace of the plane that is totally disconnected but not totally separated.
 :::
+
+% history
+
+Hausdorff's book of 1914 (Chapter VIII, §9 of {cite}`Hausdorff1914`) contains the first of the
+two notions: a set is called *punkthaft* there if all its components are points. Hausdorff also
+observed that the components of a compact set in a metric space form a set of this kind, a case
+of {prf:ref}`thm-space-of-components`. The second notion is due to Sierpiński, who asked in 1921
+whether any two points of a set without connected subsets of more than one point can be
+separated by a decomposition of the set into two disjoint sets closed in it, and answered in the
+negative with a subset of the plane {cite:p}`Sierpinski1921`. The same paper contains the first
+totally separated space that is not zero-dimensional. In the same volume Knaster and Kuratowski
+constructed a connected subset of the plane that contains no connected subset with more than one
+point once a certain point is removed {cite:p}`KnasterKuratowski1921`; this is the fan of
+{prf:ref}`ex-erdos-space`. The space of the rational points of Hilbert space is studied in a
+paper of 1940 in which Erdős showed that it has dimension $1$ (Theorem, p. 734 of
+{cite}`Erdos1940`).
+
+That all these notions agree in compact metric spaces was proved by Menger {cite:p}`Menger1923`
+and Urysohn {cite:p}`Urysohn1925Cantoriennes`, in papers on the theory of dimension. Vedenissoff
+proved it for compact Hausdorff spaces in 1939 {cite:p}`Vedenissoff1939`, and
+{prf:ref}`thm-locally-compact-totally-disconnected` is the version for locally compact spaces in
+the books of Engelking and Willard. Meanwhile M. H. Stone had shown in 1937 that the totally
+disconnected locally compact Hausdorff spaces correspond to the Boolean rings, and had named
+them Boolean spaces (p. 375 and Theorem 4 of {cite}`Stone1937`).
+
+The terminology has not settled. Bourbaki (Chapter I, §11, no. 5 of {cite}`Bourbaki1989`) and
+Willard (Definition 29.1 of {cite}`Willard1970`) use the words “totally disconnected” as they
+are used here. Engelking (Section 6.2 of {cite}`Engelking1989`) calls these spaces hereditarily
+disconnected, and calls the totally separated spaces totally disconnected. The text follows
+these three books, Bourbaki in particular for the space of components (Chapter II, §4, no. 4,
+Proposition 7 of {cite}`Bourbaki1989`) and for sets of real numbers, and Engelking for the
+comparison of the notions (Section 6.2, p. 369 of {cite}`Engelking1989`). For the space of
+components see also the Stacks Project (Tag 0900 of {cite}`StacksProject`).
+
+% formalisation-note
+
+The names of the two notions, totally disconnected and totally separated, are those of Mathlib.
+The statements are formalised in Mathlib, in the files
+`Topology/Connected/TotallyDisconnected.lean`, by Kenny Lau, Patrick Massot and Yury Kudryashov,
+`Topology/Separation/Regular.lean` and `Topology/Separation/Connected.lean`, by Johannes Hölzl
+and Mario Carneiro, `Topology/Order/IntermediateValue.lean`, by Yury Kudryashov, Alistair Tucker
+and Wen Yang, and other files.

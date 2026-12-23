@@ -1,29 +1,30 @@
 \section{Ore localisation}\label{sec:ore}
 
 A commutative ring has a field of fractions exactly when it is an integral
-domain; for noncommutative rings being a domain is necessary but, as Mal'cev
-showed, not sufficient \cite[p.~37]{Cohn2006}. Ore found a simple sufficient
+domain; for noncommutative rings being a domain is necessary for an embedding in a
+division ring, but not sufficient. The Ore condition is a simple sufficient
 condition: fractions $as^{-1}$ can be added and multiplied as soon as every
 left fraction $s^{-1}a$ can be rewritten as a right fraction. Rings of
-fractions are constructed here on the right, as in the sources; the left
+fractions are constructed here on the right; the left
 versions are symmetric.
 
 \begin{definition}[Right Ore set]\label{def:ore-set}
+\source{\cite[p.~38]{Cohn2006}; \cite[Section~15, axioms S3 and S5]{Stenstrom1971}}
 Let $R$ be a ring and $S$ a multiplicative subset, that is, $1\in S$ and $S$
-is closed under products. Then $S$ is a \emph{right Ore set}
-\cite[p.~38]{Cohn2006} if
+is closed under products. Then $S$ is a \emph{right Ore set} if
 \begin{enumerate}
 \item for all $a\in R$ and $s\in S$ there are $b\in R$ and $t\in S$ with
 $at=sb$ ($S$ is \emph{right permutable}), and
 \item for all $a\in R$ and $s\in S$, $sa=0$ implies $at=0$ for some $t\in S$
 ($S$ is \emph{right reversible}), and $0\notin S$.
 \end{enumerate}
-Stenström calls the two conditions right permutability and right
-reversibility \cite[Section~15, axioms S3 and S5]{Stenstrom1971}.
+The two conditions are called right permutability and right
+reversibility.
 \end{definition}
 
 \begin{definition}[Right ring of fractions]\label{def:ring-of-fractions}
 \uses{def:ore-set}
+\source{\cite[Section~15, Proposition~15.4 and Corollary~15.5]{Stenstrom1971}}
 Let $S$ be a multiplicative subset of a ring $R$. A \emph{right ring of
 fractions} of $R$ with respect to $S$ is a ring $R[S^{-1}]$ with a ring
 homomorphism $\varphi\colon R\to R[S^{-1}]$ such that $\varphi(s)$ is
@@ -31,22 +32,23 @@ invertible for every $s\in S$, every element of $R[S^{-1}]$ has the form
 $\varphi(a)\varphi(s)^{-1}$ with $a\in R$ and $s\in S$, and $\varphi(a)=0$ if
 and only if $as=0$ for some $s\in S$. It is unique up to isomorphism, and
 every ring homomorphism $\psi\colon R\to B$ with $\psi(S)$ invertible factors
-uniquely through $\varphi$ \cite[Section~15, Proposition~15.4 and
-Corollary~15.5]{Stenstrom1971}.
+uniquely through $\varphi$.
 \end{definition}
 
 \begin{theorem}[Ore's theorem]\label{thm:ore}
 \uses{def:ore-set, def:ring-of-fractions}
+\source{\cite[Proposition~15.7]{Stenstrom1971}; \cite[Theorem~0.7.1]{Cohn2006};
+  \cite[p.~37]{Cohn2006}}
 Let $S$ be a multiplicative subset of a ring $R$. A right ring of fractions
 $R[S^{-1}]$ exists if and only if $S$ is right permutable and right
-reversible \cite[Proposition~15.7]{Stenstrom1971}. If $S$ is a right Ore set,
+reversible. If $S$ is a right Ore set,
 then $R[S^{-1}]$ is the universal $S$-inverting ring, every element of it is
 of the form $as^{-1}$, and the natural map $R\to R[S^{-1}]$ is injective when
-the elements of $S$ are not zero divisors \cite[Theorem~0.7.1]{Cohn2006}.
-Cohn attributes these conditions to Ore (1931) \cite[p.~37]{Cohn2006}.
+the elements of $S$ are not zero divisors.
 \end{theorem}
 
 \begin{proof}
+\source{\cite[Theorem~0.7.1 and p.~39]{Cohn2006}; \cite[Proposition~15.7]{Stenstrom1971}}
 On $R\times S$ put $(a_1,s_1)\sim(a_2,s_2)$ if $s_1t_1=s_2t_2\in S$ and
 $a_1t_1=a_2t_2$ for some $t_1,t_2\in R$; write $a/s$ for the class of
 $(a,s)$. By permutability any two fractions have a common denominator, and
@@ -55,67 +57,98 @@ chooses $a_3\in R$ and $s_3\in S$ with $s_1a_3=a_2s_3$ and puts
 $(a_1/s_1)(a_2/s_2)=a_1a_3/(s_2s_3)$. Checking that these operations are
 well defined and satisfy the ring axioms is routine, and $a\mapsto a/1$ is
 the required homomorphism, whose kernel is $\{a:at=0\text{ for some }t\in
-S\}$ \cite[Theorem~0.7.1 and p.~39]{Cohn2006}. Conversely, if $R[S^{-1}]$
+S\}$. Conversely, if $R[S^{-1}]$
 exists, writing $\varphi(s)^{-1}\varphi(a)$ as $\varphi(b)\varphi(t)^{-1}$
-gives permutability, and $sa=0$ gives $\varphi(a)=0$, hence reversibility
-\cite[Proposition~15.7]{Stenstrom1971}.
+gives permutability, and $sa=0$ gives $\varphi(a)=0$, hence reversibility.
 \end{proof}
 
 \begin{definition}[Classical ring of quotients]\label{def:classical-quotients}
 \uses{def:ring-of-fractions}
+\source{\cite[Section~15, Example~2 and Proposition~15.9]{Stenstrom1971}}
 The \emph{classical right ring of quotients} $Q_{\mathrm{cl}}(R)$ of a ring $R$
 is the right ring of fractions with respect to the set of non-zero-divisors
 of $R$, when it exists. It exists if and only if $R$ satisfies the right Ore
 condition: for every $a\in R$ and every non-zero-divisor $s$ there are $b\in
-R$ and a non-zero-divisor $t$ with $sb=at$
-\cite[Section~15, Example~2 and Proposition~15.9]{Stenstrom1971}. Then $R$
+R$ and a non-zero-divisor $t$ with $sb=at$. Then $R$
 embeds in $Q_{\mathrm{cl}}(R)$.
 \end{definition}
 
 \begin{definition}[Ore domain]\label{def:ore-domain}
 \uses{def:ore-set}
+\source{\cite[p.~39]{Cohn2006}}
 A domain $R$ is a \emph{right Ore domain} if the set of its non-zero elements
 is a right Ore set, that is, if $aR\cap bR\neq0$ for all non-zero
 $a,b\in R$; left Ore domains are defined symmetrically, and every commutative
-domain is a left and right Ore domain \cite[p.~39]{Cohn2006}.
+domain is a left and right Ore domain.
 \end{definition}
 
 \begin{corollary}\label{cor:ore-domain}
 \uses{thm:ore, def:ore-domain}
+\source{\cite[Theorem~0.7.1 and Corollary~0.7.2]{Cohn2006}}
 A right Ore domain $R$ embeds in a division ring $K$ every element of which
 has the form $ab^{-1}$ with $a,b\in R$, $b\neq0$. This division ring of right
 fractions is unique up to isomorphism over $R$, and it is the universal ring
-in which the non-zero elements of $R$ become invertible
-\cite[Theorem~0.7.1 and Corollary~0.7.2]{Cohn2006}.
+in which the non-zero elements of $R$ become invertible.
 \end{corollary}
 
 \begin{proposition}\label{prop:non-ore}
 \uses{def:ore-domain, def:chain-conditions}
+\source{\cite[Proposition~0.7.6]{Cohn2006}; \cite[Corollary~0.7.7]{Cohn2006}}
 Let $R$ be a domain that is not right Ore, and let $a,b\neq0$ with
 $aR\cap bR=0$. Then the elements $a^nb$, $n\geq0$, are right linearly
 independent, so $\sum_na^nbR$ is a direct sum of non-zero right ideals, each
-isomorphic to $R$ \cite[Proposition~0.7.6]{Cohn2006}. Consequently every right
-noetherian domain is a right Ore domain \cite[Corollary~0.7.7]{Cohn2006}.
+isomorphic to $R$. Consequently every right
+noetherian domain is a right Ore domain.
 \end{proposition}
 
 \begin{proof}
+\source{\cite[Proposition~0.7.6 and Corollary~0.7.7]{Cohn2006}}
 If $\sum_ia^ibc_i=0$ with not all $c_i$ zero, cancel as many factors $a$ on
 the left as possible to get $bc_0+abc_1+\dots+a^rbc_r=0$ with $c_0\neq0$;
 then $bc_0\in aR\cap bR$, a contradiction. In a right noetherian ring the
-chain $bR\subseteq bR\oplus abR\subseteq\cdots$ must stop
-\cite[Proposition~0.7.6 and Corollary~0.7.7]{Cohn2006}.
+chain $bR\subseteq bR\oplus abR\subseteq\cdots$ must stop.
 \end{proof}
 
 \begin{example}\label{ex:non-ore}
 \uses{prop:non-ore, ex:non-artinian-simple, cor:malcev-neumann}
+\source{\cite[p.~41]{Cohn2006}; \cite[Corollary~3.17 and p.~43]{Lam2001};
+  \cite[Example~1.25]{Lam2001}}
 Free associative algebras on at least two generators are domains that are not
-Ore domains \cite[p.~41]{Cohn2006}. By Proposition~\ref{prop:non-ore},
+Ore domains. By Proposition~\ref{prop:non-ore},
 Weyl algebras over fields of characteristic zero, which are noetherian
-domains \cite[Corollary~3.17 and p.~43]{Lam2001}, are left and right Ore
+domains, are left and right Ore
 domains, and the skew polynomial rings $k[x;\sigma]$ over a division ring $k$,
-which are left noetherian domains \cite[Example~1.25]{Lam2001}, are left Ore
+which are left noetherian domains, are left Ore
 domains by the left version of the proposition. Embeddings in division rings
 can also come from other constructions: group rings of ordered groups over
 division rings embed in division rings of formal power series, by the
-construction of Mal'cev and Neumann (Corollary~\ref{cor:malcev-neumann}).
+Mal'cev--Neumann construction (Corollary~\ref{cor:malcev-neumann}).
 \end{example}
+
+\history
+
+In 1931 Ore wanted to solve linear equations over noncommutative rings, and defined for this purpose
+the rings without zero divisors in which any two elements have a common multiple. Ore showed that
+these are the domains that have a division ring of fractions \cite{Ore1931}; this is
+Corollary~\ref{cor:ore-domain}, and the condition of Definition~\ref{def:ore-domain} bears Ore's name.
+Two years later the condition appeared in Littlewood's study of algebras with an infinite basis,
+which constructs division algebras of fractions for the first Weyl algebras over the real and the
+complex numbers \cite{Littlewood1933}, and Ore developed the theory of the skew polynomials of
+Example~\ref{ex:non-ore} \cite{Ore1933}.
+
+That some domains do not embed in any division ring was shown by Mal'cev in 1937. The example is the
+algebra of a semigroup that does not embed in a group \cite{Malcev1937}.
+
+The Ore condition was then carried over from domains to other rings. Asano proved in 1939 that a
+ring has a classical right ring of quotients if and only if its non-zero-divisors satisfy the Ore
+condition \cite{Asano1939}, and in 1949 the same for a multiplicative set of non-zero-divisors
+\cite{Asano1949}. The general form of Theorem~\ref{thm:ore}, with the condition of reversibility for
+sets that contain zero divisors, was given by Gabriel in 1962 \cite{Gabriel1962}. These origins are
+recorded by Goodearl and Warfield \cite[Chapters~2, 4, 6 and~10, Notes]{GoodearlWarfield2004}. That
+a right noetherian domain is a right Ore domain is also a consequence of Goldie's theorem of 1958
+(Section~\ref{sec:goldie}).
+
+The text follows Cohn's book \cite{Cohn2006}, which attributes the conditions of
+Theorem~\ref{thm:ore} to Ore, and Section~15 of Stenström's lecture notes \cite{Stenstrom1971}, from
+which the terms permutable and reversible are taken. The examples are also in Lam's book
+\cite{Lam2001}.

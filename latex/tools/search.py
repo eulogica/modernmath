@@ -191,7 +191,7 @@ def skip_title(body):
 
 def plain_text(tex, names):
     """A statement or proof as plain text; names maps labels to their numbers (names_of)."""
-    s = DROP.sub(" ", skip_title(tex))
+    s = DROP.sub(" ", site_map.without_literature(skip_title(tex)))
     s = REF.sub(lambda m: names.get(m.group(1).split(",")[0].strip(), ""), s)
     s = CITE.sub(lambda m: f" [{m.group(2) or m.group(1) or '…'}]", s)
     s = MATH.sub(_math_in_text, s)

@@ -7,7 +7,7 @@ conditions on right ideals, finite dimension and the ascending chain
 condition on right annihilators. In particular every semiprime right
 noetherian ring has a semisimple classical right ring of quotients, just as
 every right noetherian domain has a division ring of right fractions. The
-statements follow Stenström, who works with right modules.
+statements are about right ideals and right modules.
 
 :::{prf:definition} Goldie's conditions
 :label: def-goldie-conditions
@@ -15,25 +15,23 @@ statements follow Stenström, who works with right modules.
 Let $A$ be a ring. A right ideal $I$ of $A$ is *essential* if it meets
 every non-zero right ideal non-trivially. The ring $A$ is *right
 finite-dimensional* if no right ideal of $A$ is the direct sum of infinitely
-many non-zero right ideals (Section 11, Exercise 4 of {cite}`Stenstrom1971`). The
+many non-zero right ideals. The
 *right annihilator* of a subset $X$ is $r(X)=\{a\in A:Xa=0\}$, and the
 left annihilator $l(X)$ is defined symmetrically; $A$ satisfies *ACC on
 right annihilators* if the right ideals of the form $r(X)$ satisfy the
-ascending chain condition (p. 124 of {cite}`Stenstrom1971`). The *singular
+ascending chain condition. The *singular
 right ideal* is $Z(A)=\{a\in A:r(a)\text{ is essential}\}$, a two-sided
-ideal, and $A$ is *right non-singular* if $Z(A)=0$ (Section 3,
-Proposition 3.3 and pp. 14–17 of {cite}`Stenstrom1971`). Passman says that $A$ has
+ideal, and $A$ is *right non-singular* if $Z(A)=0$. The ring $A$ is said to have
 max-rc if it is right finite-dimensional and max-ra if the right annihilators
-$r(x)$ of single elements satisfy the ascending chain condition, calls rings
-with both properties Goldie rings, and proves that the singular right ideal
-is an ideal (Chapter 10, pp. 452 and 455, and Lemma 4.6 of {cite}`Passman1977`).
+$r(x)$ of single elements satisfy the ascending chain condition; rings
+with both properties are called Goldie rings.
 :::
 
 :::{prf:lemma}
 :label: lem-singular-nilpotent
 
 If $A$ satisfies ACC on right annihilators, then its singular right ideal is
-nilpotent (Lemma 22.3 of {cite}`Stenstrom1971`).
+nilpotent.
 :::
 
 :::{prf:proof}
@@ -42,16 +40,15 @@ $Z^n\neq0$. By the chain condition, choose $a\in Z$ with $Z^{n-1}a\neq0$ and
 $r(a)$ maximal among such elements. For $b\in Z$, $r(b)$ is essential, so
 $r(b)\cap aA\neq0$: there is $c$ with $ac\neq0$ and $bac=0$, so $r(ba)\supsetneq r(a)$ and the choice of
 $a$ gives $Z^{n-1}ba=0$. Hence $Z^na=0$, and $a\in r(Z^n)\setminus
-r(Z^{n-1})$ (Lemma 22.3 of {cite}`Stenstrom1971`).
+r(Z^{n-1})$.
 :::
 
 :::{prf:lemma}
 :label: lem-goldie-nil
 
 If $A$ satisfies ACC on right annihilators and has no non-zero nilpotent
-ideals, then every nil right or left ideal of $A$ is zero
-(Lemma 22.7 of {cite}`Stenstrom1971`). Passman proves this for semiprime rings with
-max-ra, by the argument below (Chapter 10, Lemma 4.7 of {cite}`Passman1977`).
+ideals, then every nil right or left ideal of $A$ is zero. It suffices that $A$ is semiprime and has
+max-ra, by the argument below.
 :::
 
 :::{prf:proof}
@@ -61,28 +58,26 @@ let $k$ be such that $(cb)^k=0\neq(cb)^{k-1}$. If $k\geq2$, then
 $(cb)^{k-1}$ is a non-zero element of $Aa$ and $r(b)\subseteq
 r((cb)^{k-1})$, so equality holds, and $cb\in r((cb)^{k-1})=r(b)$; if $k=1$,
 then $cb=0$. Thus
-$bAb=0$, so $(AbA)^2=0$ and $b=0$, a contradiction
-(Lemma 22.7 of {cite}`Stenstrom1971`).
+$bAb=0$, so $(AbA)^2=0$ and $b=0$, a contradiction.
 :::
 
 :::{prf:lemma}
 :label: lem-goldie-essential
 
 If $A$ is right finite-dimensional and $r(c)=0$, then $cA$ is an essential
-right ideal (Lemma 22.8 of {cite}`Stenstrom1971`).
+right ideal.
 :::
 
 :::{prf:proof}
 If $I$ is a right ideal with $cA\cap I=0$, then the sum
 $I+cI+c^2I+\cdots$ is direct, because $r(c)=0$; so $I=0$ by finite
-dimension (Lemma 22.8 of {cite}`Stenstrom1971`).
+dimension.
 :::
 
 :::{prf:theorem} Goldie's theorem
 :label: thm-goldie
 
-For a ring $A$ the following are equivalent
-(Theorem 22.6 of {cite}`Stenstrom1971`):
+For a ring $A$ the following are equivalent:
 
 1. the classical right ring of quotients of $A$ exists and is semisimple;
 1. $A$ is right finite-dimensional and right non-singular, and has no
@@ -92,13 +87,10 @@ For a ring $A$ the following are equivalent
 1. $A$ is right finite-dimensional and every essential right ideal of $A$
    contains a non-zero-divisor.
 
-Stenström calls this Goldie's theorem and refers to the work of Goldie
-(p. 126 and Section 22, References of {cite}`Stenstrom1971`). Passman attributes
-to Goldie the equivalence of (1) with the form of (3) in which the chain
+Condition (1) is also equivalent to the form of (3) in which the chain
 condition is required only for the right annihilators of single elements:
 the classical right ring of quotients of $A$ exists and is semisimple if and
-only if $A$ is a semiprime ring with max-ra and max-rc
-(Chapter 10, Theorem 4.10 of {cite}`Passman1977`).
+only if $A$ is a semiprime ring with max-ra and max-rc.
 :::
 
 :::{prf:proof}
@@ -112,10 +104,8 @@ $I\cap r(a_1)\cap\dots\cap r(a_k)=0$ for some $k$, and since $I$ is essential,
 $r(a_1)\cap\dots\cap r(a_k)=0$. As the sum is direct, $c=a_1+\dots+a_k\in I$
 has $r(c)=r(a_1)\cap\dots\cap r(a_k)=0$, so
 $cA$ is essential by {prf:ref}`lem-goldie-essential`; if $xc=0$, then $r(x)$
-contains $cA$, so $x\in Z(A)=0$, and $c$ is a non-zero-divisor. Stenström
-derives the remaining implications from the theory of the maximal right ring
-of quotients (Theorem 20.2 and Propositions 19.7, 22.1
-and 22.5 of {cite}`Stenstrom1971`).
+contains $cA$, so $x\in Z(A)=0$, and $c$ is a non-zero-divisor. The remaining implications, which follow from the theory of the maximal right ring
+of quotients, are given here without proof.
 :::
 
 :::{prf:corollary}
@@ -123,9 +113,8 @@ and 22.5 of {cite}`Stenstrom1971`).
 
 Every semiprime right noetherian ring has a classical right ring of quotients,
 and it is semisimple. This is a direct consequence of
-{prf:ref}`thm-goldie`, deduced below; it also follows from Passman's form
-of the theorem, since every right noetherian ring is a Goldie ring
-(Chapter 10, p. 455 and Theorem 4.10 of {cite}`Passman1977`).
+{prf:ref}`thm-goldie`, deduced below; it also follows from the form
+of the theorem for semiprime Goldie rings, since every right noetherian ring is a Goldie ring.
 :::
 
 :::{prf:proof}
@@ -148,3 +137,33 @@ finite-dimensional domain therefore has a division ring of right fractions
 domain has no non-zero nilpotent ideals and is right non-singular: if $r(a)$
 is essential, it is non-zero, and $a=0$.
 :::
+
+% history
+
+For domains the question was settled by Ore in 1931 ({prf:ref}`thm-ore`). For rings with zero
+divisors Asano showed in 1939 when the ring of quotients exists {cite:p}`Asano1939`, but no
+condition on the ideals was known that would guarantee it and describe the quotients.
+
+Goldie found such conditions in 1958. A ring has a classical ring of quotients on both sides
+which is a matrix ring over a division ring if and only if it is prime and satisfies, on both
+sides, the ascending chain condition on annihilators and the condition that direct sums of
+ideals are finite {cite:p}`Goldie1958`. The one-sided version for prime rings is due to Lesieur
+and Croisot, who modified Goldie's methods {cite:p}`LesieurCroisot1959`. In 1960 Goldie
+characterised the rings with a semisimple classical right ring of quotients, as in
+{prf:ref}`thm-goldie`, and proved on the way that the essential right ideals of a semiprime ring
+with these conditions contain non-zero-divisors {cite:p}`Goldie1960`. The modules of finite
+dimension and their dimension also come from these papers. This account follows the notes of
+Goodearl and Warfield, which give the places in the papers (Chapters 5 and 6, Notes of
+{cite}`GoodearlWarfield2004`).
+
+The singular ideal was introduced by Johnson in 1951 {cite:p}`Johnson1951`. That it is nilpotent
+under the ascending chain condition on right annihilators, {prf:ref}`lem-singular-nilpotent`,
+comes from a proof of Mewborn and Winton {cite:p}`MewbornWinton1969`. {prf:ref}`lem-goldie-nil`
+is close to a theorem of Levitzki of 1945, that the nil one-sided ideals of a right noetherian
+ring are nilpotent {cite:p}`Levitzki1945`.
+
+The text follows Section 22 of Stenström's lecture notes {cite:p}`Stenstrom1971`, which prove
+the theorem by means of the maximal right ring of quotients. The names max-ra, max-rc and Goldie
+ring are used here as in Passman's book (Chapter 10 of {cite}`Passman1977`), where the chain
+condition is required only for the annihilators of single elements and Goldie is credited with
+the theorem in this form.

@@ -3,9 +3,8 @@
 The rational numbers with their order contain a copy of every finite linear order, and
 every isomorphism between two finite sets of rational numbers extends to an automorphism
 of the ordered set $\mathbb{Q}$. These two properties determine $\mathbb{Q}$ among the
-countable linearly ordered sets. Fraïssé described a way of building $\mathbb{Q}$ from
-the finite linear orders, which works for many other countable structures
-\cite[Section~7.1]{Hodges1993}. The age of a
+countable linearly ordered sets. There is a way of building $\mathbb{Q}$ from
+the finite linear orders, which works for many other countable structures. The age of a
 structure is the class of the finitely generated structures that embed in it
 (Definition~\ref{def:age}). Fraïssé's theorem (Theorem~\ref{thm:fraisse-theorem}) characterises, for an arbitrary first-order language,
 the classes $\mathcal{K}$ that are ages of countable ultrahomogeneous structures
@@ -36,8 +35,8 @@ Fraïssé's theorem are necessary (Theorem~\ref{thm:fraisse-necessity}) and that
 is unique (Theorem~\ref{thm:fraisse-uniqueness}), and then proves the theorem itself.
 The finite sets and the finite linear orders are examples
 (Proposition~\ref{prop:fraisse-finite-sets} and
-Theorem~\ref{thm:fraisse-linear-orders}); Remark~\ref{rem:fraisse-history} is on the
-countability hypotheses and on the origin of the results.
+Theorem~\ref{thm:fraisse-linear-orders}); Remark~\ref{rem:fraisse-history} is on
+further examples, the countability hypotheses and the terminology.
 
 In this entry, $L$ is a first-order language and structures are $L$-structures, which
 may be empty. For a subset $A$ of a structure $M$, $\langle A\rangle$ is the
@@ -50,6 +49,7 @@ every member of $\mathcal{K}$ is isomorphic to a structure in it.
 
 \begin{definition}[Direct limit of a system of embeddings]\label{def:direct-limit-structures}
 \uses{def:first-order-structure, def:structure-homomorphism}
+\source{\cite[Section~2.4, pp.~50--51]{Hodges1993}}
 Let $I$ be a nonempty set with a preorder $\le$ that is \emph{directed}: for all
 $i,j\in I$ there is $k\in I$ with $i\le k$ and $j\le k$. A \emph{directed system of
 embeddings} over $I$ consists of structures $G_i$ for $i\in I$ and embeddings
@@ -70,8 +70,8 @@ R^G([k,b_1],\dots,[k,b_n])\ \Leftrightarrow\ R^{G_k}(b_1,\dots,b_n).
 \]
 The \emph{canonical map} $f_i\colon G_i\to G$ is given by $f_i(a)=[i,a]$. For the
 fact that $\sim$ is an equivalence relation and that $f^G$ and $R^G$ are well defined
-see also Proposition~\ref{prop:direct-limit-basic}(1). In \cite[Section~2.4,
-pp.~50--51]{Hodges1993} the maps $f_{ij}$ may be arbitrary homomorphisms.
+see also Proposition~\ref{prop:direct-limit-basic}(1). Elsewhere the maps $f_{ij}$ may be
+arbitrary homomorphisms.
 \end{definition}
 
 \begin{proposition}[Direct limits]\label{prop:direct-limit-basic}
@@ -331,14 +331,15 @@ is an isomorphism that extends $p$.
 
 \begin{definition}[Age]\label{def:age}
 \uses{def:finitely-generated-structure, def:structure-homomorphism}
+\source{\cite[Section~7.1, p.~324]{Hodges1993}; \cite[Definition~4.4.1]{TentZiegler2012}}
 The \emph{age} of a structure $M$ is the class of all finitely generated structures
 that embed in $M$. These are the structures isomorphic to a finitely generated
-substructure of $M$ \cite[Section~7.1, p.~324]{Hodges1993}. Tent and Ziegler call the
-age the \emph{skeleton} of $M$ \cite[Definition~4.4.1]{TentZiegler2012}.
+substructure of $M$. The age is also called the \emph{skeleton} of $M$.
 \end{definition}
 
 \begin{definition}[Fraïssé class]\label{def:amalgamation-class}
 \uses{def:finitely-generated-structure, def:structure-homomorphism}
+\source{\cite[Section~7.1, (1.1)--(1.3)]{Hodges1993}}
 Let $\mathcal{K}$ be a class of structures.
 
 \begin{enumerate}
@@ -357,8 +358,7 @@ Let $\mathcal{K}$ be a class of structures.
 \end{enumerate}
 
 A class of finitely generated structures with the hereditary property contains with a
-structure every structure isomorphic to it. See \cite[Section~7.1,
-(1.1)--(1.3)]{Hodges1993}. For relational languages and classes of finite structures
+structure every structure isomorphic to it. For relational languages and classes of finite structures
 with members of arbitrarily large finite cardinality, compare
 Definition~\ref{def:fraisse}.
 \end{definition}
@@ -409,6 +409,7 @@ $S$ is isomorphic to $T$ and belongs to the age of $G_i$.
 
 \begin{theorem}[Ages of countable structures]\label{thm:countable-age}
 \uses{def:age, def:amalgamation-class}
+\source{\cite[Theorem~7.1.1]{Hodges1993}}
 Let $\mathcal{K}$ be a class of $L$-structures.
 
 \begin{enumerate}
@@ -421,7 +422,6 @@ Let $\mathcal{K}$ be a class of $L$-structures.
   finitely generated structures, has countably many isomorphism types, and has the
   hereditary property and the joint embedding property.
 \end{enumerate}
-See \cite[Theorem~7.1.1]{Hodges1993}.
 \end{theorem}
 
 \begin{proof}
@@ -449,6 +449,7 @@ function symbols (Proposition~\ref{prop:finitely-generated-structures}(4)).
 
 \begin{example}[Joint embedding and amalgamation]\label{ex:joint-embedding-independent}
 \uses{def:amalgamation-class}
+\source{\cite[Section~7.1, p.~325]{Hodges1993}}
 The joint embedding property does not follow from the amalgamation property in
 general. Let $L$ have a single symbol, a relation symbol $P$ of arity $0$, so that a
 structure is a set together with a truth value for $P$, and the embeddings are the
@@ -460,7 +461,7 @@ union of $B$ and $C$ in which $f(a)$ is identified with $g(a)$ for every $a\in A
 with this truth value. The maps $B\to D$ and $C\to D$ are injective, because $f$ and
 $g$ are, and they agree on $A$. But a structure in which $P$ is true and one in which
 $P$ is false do not embed in a common structure, so the joint embedding property
-fails. Hodges mentions fields as an example \cite[Section~7.1, p.~325]{Hodges1993}.
+fails. Fields are another example.
 
 Let now $L$ be a relational language without relation symbols of arity $0$, and let
 $\mathcal{K}$ be a nonempty class with the hereditary property and the amalgamation
@@ -471,10 +472,11 @@ amalgamation over the empty structure is the joint embedding property.
 
 \begin{definition}[Ultrahomogeneous structure, Fraïssé limit]\label{def:ultrahomogeneous-structure}
 \uses{def:finitely-generated-structure, def:age}
+\source{\cite[Section~7.1, p.~325]{Hodges1993}}
 A structure $M$ is \emph{ultrahomogeneous} if for every finitely generated
 substructure $S$ of $M$ every embedding $S\to M$ extends to an automorphism of $M$.
 Equivalently, every isomorphism between finitely generated substructures of $M$
-extends to an automorphism of $M$ \cite[Section~7.1, p.~325]{Hodges1993}.
+extends to an automorphism of $M$.
 
 Let $\mathcal{K}$ be a class of $L$-structures. A \emph{Fraïssé limit} of $\mathcal{K}$ is a countable ultrahomogeneous
 structure whose age is $\mathcal{K}$.
@@ -514,13 +516,13 @@ of a finitely generated substructure of $M$ in $M$ to an automorphism of $M$.
 
 \begin{theorem}[Ages of ultrahomogeneous structures]\label{thm:fraisse-necessity}
 \uses{def:ultrahomogeneous-structure, def:amalgamation-class, def:age}
+\source{\cite[Theorem~7.1.7]{Hodges1993}}
 Let $M$ be an ultrahomogeneous structure.
 
 \begin{enumerate}
 \item The age of $M$ has the amalgamation property.
 \item If $M$ is countable, the age of $M$ is a Fraïssé class.
 \end{enumerate}
-See \cite[Theorem~7.1.7]{Hodges1993}.
 \end{theorem}
 
 \begin{proof}
@@ -541,6 +543,7 @@ hold by (1) and by Proposition~\ref{prop:age-properties}(1) and~(3).
 
 \begin{theorem}[Uniqueness of Fraïssé limits]\label{thm:fraisse-uniqueness}
 \uses{def:ultrahomogeneous-structure, def:extension-pair}
+\source{\cite[Lemma~7.1.4]{Hodges1993}; \cite[Theorem~4.4.2]{TentZiegler2012}}
 Let $\mathcal{K}$ be a class of $L$-structures, and let $M$ and $N$ be Fraïssé limits
 of $\mathcal{K}$.
 
@@ -550,7 +553,6 @@ of $\mathcal{K}$.
 generated substructure of $N$ extends to an isomorphism $M\to N$.
 \item The structures $M$ and $N$ are isomorphic.
 \end{enumerate}
-See \cite[Lemma~7.1.4]{Hodges1993} and \cite[Theorem~4.4.2]{TentZiegler2012}.
 \end{theorem}
 
 \begin{proof}
@@ -578,12 +580,12 @@ generated substructure of $N$. By (2) it extends to an isomorphism $M\to N$.
 
 \begin{theorem}[Fraïssé's theorem]\label{thm:fraisse-theorem}
 \uses{def:amalgamation-class, def:ultrahomogeneous-structure, def:age}
+\source{\cite[Theorems~7.1.2 and~7.1.7]{Hodges1993}; \cite[Theorem~4.4.4]{TentZiegler2012}}
 Let $L$ be any first-order language and let $\mathcal{K}$ be a class of $L$-structures.
 The class $\mathcal{K}$ has a Fraïssé limit if and only if it is a Fraïssé class and
 every member of $\mathcal{K}$ is countable. Any two Fraïssé limits of $\mathcal{K}$ are
 isomorphic. If $L$ has only countably many function symbols, the members of a Fraïssé
-class are countable, so every Fraïssé class has a Fraïssé limit. For countable languages see \cite[Theorems~7.1.2 and~7.1.7]{Hodges1993} and
-\cite[Theorem~4.4.4]{TentZiegler2012}.
+class are countable, so every Fraïssé class has a Fraïssé limit.
 \end{theorem}
 
 \begin{proof}
@@ -591,6 +593,7 @@ class are countable, so every Fraïssé class has a Fraïssé limit. For countab
 prop:direct-limit-basic, prop:age-properties, prop:ultrahomogeneous-extension,
 prop:extension-pair-equivalent, prop:finitely-generated-structures,
 prop:countable-sets}
+\source{\cite[Corollary~3.8, p.~12 of the author version]{Kubis2014}}
 The age of a countable ultrahomogeneous structure is a Fraïssé class by
 Theorem~\ref{thm:fraisse-necessity}(2), and its members embed in a countable structure
 and hence are countable, by Definition~\ref{def:age}. Any two Fraïssé limits are
@@ -602,7 +605,7 @@ are countable.
 
 The construction makes no assumption on the language: Step 1 uses only that
 $\mathcal{K}_0$ and its members are countable. Compare the more general construction of Fraïssé sequences in
-categories \cite[Corollary~3.8, p.~12 of the author version]{Kubis2014}.
+categories.
 
 Step 1: tasks. Let $\mathcal{K}_0\subseteq\mathcal{K}$ be a countable set that
 contains a structure isomorphic to $A$ for every $A\in\mathcal{K}$, and let
@@ -738,17 +741,21 @@ is a Fraïssé limit of this class, which is a Fraïssé class by
 Theorem~\ref{thm:fraisse-necessity}(2).
 \end{proof}
 
-\begin{remark}\label{rem:fraisse-history}
+\begin{remark}[Examples, countability and terminology]\label{rem:fraisse-history}
 \uses{thm:fraisse-linear-orders, thm:fraisse-uniqueness,
 prop:ultrahomogeneous-extension, thm:fraisse-theorem, def:age,
 def:amalgamation-class, prop:substructure-lattice, prop:finitely-generated-structures}
+\source{\cite[Example~2.2.1]{Macpherson2011}; \cite[Théorème~II, p.~366]{Fraisse1954};
+  \cite[5.5.1, p.~379]{Fraisse1954};
+  \cite[7.1 and Théorème~VI, p.~381 and pp.~383--385]{Fraisse1954};
+  \cite[p.~357]{Hodges1993}}
 Theorem~\ref{thm:fraisse-linear-orders}(3) and the uniqueness of Fraïssé limits
 (Theorem~\ref{thm:fraisse-uniqueness}) give a second proof that any two nonempty
 countable dense linear orders without endpoints are isomorphic, compare
 Theorem~\ref{thm:cantor-dense-orders}. The Ramsey property of the finite linear
 orders is treated elsewhere, compare Example~\ref{ex:kpt-rationals}. The finite
 graphs form another Fraïssé class; its limit is known as Rado's graph or the random
-graph \cite[Example~2.2.1]{Macpherson2011}.
+graph.
 
 The countability condition in Theorem~\ref{thm:fraisse-theorem} concerns the members of
 the class, not the language. In a relational language, with any number of relation
@@ -762,20 +769,49 @@ copies. The age is a Fraïssé class, since all embeddings between its members a
 isomorphisms, but it has no Fraïssé limit: every structure in which $I$ embeds is
 uncountable.
 
-The results go back to a paper of Fraïssé of 1954. It treats relations with a fixed
-number $n$ of arguments, that is, structures for a language whose only symbol is a
-relation symbol of arity $n$, and it proves the following for them. A nonempty class
-of finite structures is the age of a structure if and only if it has the hereditary
-property and the joint embedding property \cite[Théorème~II, p.~366]{Fraisse1954}. A
-countable structure is ultrahomogeneous if and only if it has the extension property
-for finite structures, as in Proposition~\ref{prop:ultrahomogeneous-extension}(1) \cite[5.5.1,
-p.~379]{Fraisse1954}. An age is the age of an ultrahomogeneous structure if and only
-if it has the amalgamation property, and there is then exactly one countable
-structure of this kind, up to isomorphism \cite[7.1 and Théorème~VI,
-p.~381 and pp.~383--385]{Fraisse1954}. Fraïssé calls these structures \emph{homogeneous}, and so
-do many other authors. The word \emph{ultrahomogeneous} comes from Woodrow, who used
-it with a slightly different definition \cite[p.~357]{Hodges1993}.
+For a language whose only symbol is a relation symbol of arity $n\geq1$ the results take a simpler
+form. Every class of finite structures then has countably many isomorphism types, so a nonempty class
+of finite structures is the age of a structure if and only if it has the hereditary property and the
+joint embedding property, and it has a Fraïssé limit if and only if it has the amalgamation property
+as well. Elsewhere the shorter word homogeneous is used for ultrahomogeneous structures.
 \end{remark}
+
+\history
+
+Cantor's theorem of 1895, that $\mathbb{Q}$ is the only nonempty countable dense linear order
+without endpoints up to isomorphism \cite{Cantor1895}, was the starting point of Fraïssé. In a note of 1953 and in a
+paper of 1954 Fraïssé studied which properties of the class of finite orders, and of the order of the
+rational numbers, can be extended to other relations \cite{Fraisse1953}, \cite{Fraisse1954}. The paper
+treats relations with a fixed number $n$ of arguments, that is, structures for a language whose only
+symbol is a relation symbol of arity $n$. It proves that a nonempty class of finite structures is
+the age of a structure if and only if it has the hereditary property and the joint embedding property
+\cite[Théorème~II, p.~366]{Fraisse1954}. A countable structure is homogeneous, or ultrahomogeneous in
+the terms used here, if and only if it has the extension property for finite structures, as in
+Proposition~\ref{prop:ultrahomogeneous-extension}(1) \cite[5.5.1, p.~379]{Fraisse1954}. An age is the
+age of a homogeneous structure if and only if it has the amalgamation property, and there is then
+exactly one countable structure of this kind, up to isomorphism
+\cite[7.1 and Théorème~VI, p.~381 and pp.~383--385]{Fraisse1954}. The arguments carry over to
+arbitrary countable languages \cite[p.~357]{Hodges1993}.
+
+Jónsson extended the method in 1956 and 1960 to classes of uncountable structures, under assumptions
+on cardinal arithmetic \cite{Jonsson1956}, \cite{Jonsson1960}, \cite[Section~1]{Kubis2014}. The limit
+of the finite graphs was described by Erdős and Rényi in 1963 and by Rado in 1964, before it was seen
+as an instance of the construction; this was pointed out by Henson in 1971 \cite{ErdosRenyi1963},
+\cite{Rado1964}, \cite{Henson1971}, \cite[p.~359]{Hodges1993}. Versions for categories, in which
+the embeddings are replaced by the morphisms of a category, were given by Droste and Göbel
+\cite{DrosteGoebel1992} and by Kubiś \cite{Kubis2014}.
+
+The word ultrahomogeneous comes from a paper of Woodrow of 1979, where the definition is slightly
+different \cite{Woodrow1979}, \cite[p.~357]{Hodges1993}. Homogeneous is the usual word in Macpherson's
+survey, which treats the example of the rational order \cite[Example~2.2.1]{Macpherson2011}. Tent and
+Ziegler call the age of a structure its skeleton \cite[Definition~4.4.1]{TentZiegler2012}.
+
+The definitions and the order of the text follow Hodges
+\cite[Section~7.1]{Hodges1993}, where the language is countable in the main theorem
+\cite[Theorems~7.1.2 and~7.1.7]{Hodges1993}; this is also the case for Tent and Ziegler
+\cite[Theorem~4.4.4]{TentZiegler2012}. Direct limits are defined by Hodges for systems of
+homomorphisms \cite[pp.~50--51]{Hodges1993}. The construction of the limit from a sequence in which all
+extensions are absorbed is close to the one of Kubiś \cite[Corollary~3.8]{Kubis2014}.
 
 % formalisation-note
 

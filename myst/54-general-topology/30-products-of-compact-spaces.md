@@ -10,20 +10,14 @@ $Y$ ({prf:ref}`thm-closed-projection`). It follows that a map into a compact spa
 continuous if its graph is closed ({prf:ref}`prop-closed-graph`).
 
 Compact spaces are those of [](#sec-compact-spaces); they need not be Hausdorff
-spaces. The section follows Chapter I, §§9–10 of {cite}`Bourbaki1989`, Chapter 5 of {cite}`Kelley1975` and Sections 3.1 and 3.2 of {cite}`Engelking1989`.
-
-The statements are formalised in Mathlib, in the files
-`Topology/Compactness/Compact.lean`, by Johannes Hölzl, Mario Carneiro and Yury
-Kudryashov, and `Topology/Maps/Proper/Basic.lean` and
-`Topology/Maps/Proper/UniversallyClosed.lean`, by Anatole Dedecker and Etienne Marion.
+spaces.
 
 :::{prf:theorem} Tube lemma
 :label: thm-tube-lemma
 
 Let $X$ and $Y$ be topological spaces, $A\subseteq X$ and $B\subseteq Y$ compact sets and
 $W\subseteq X\times Y$ a neighbourhood of $A\times B$. Then there are open sets $U\supseteq A$
-of $X$ and $V\supseteq B$ of $Y$ with $U\times V\subseteq W$
-(Chapter 5, Theorem 12 of {cite}`Kelley1975`; Theorem 3.2.10 of {cite}`Engelking1989`). In particular,
+of $X$ and $V\supseteq B$ of $Y$ with $U\times V\subseteq W$. In particular,
 if $W$ is a neighbourhood of $\{x\}\times B$ for a point $x\in X$, there is a neighbourhood $U$
 of $x$ with $U\times B\subseteq W$.
 :::
@@ -49,9 +43,6 @@ $i\in I$.
    $\prod_{i\in I}X_i$. In particular every product of compact spaces is a compact space.
 1. If $\prod_{i\in I}A_i$ is compact and nonempty, then every $A_i$ is compact.
 
-For $A_i=X_i$ this is Chapter I, §9, no. 5, Theorem 3 of {cite}`Bourbaki1989` and
-Theorem 3.2.4 of {cite}`Engelking1989`; the first part is also
-Chapter 5, Theorem 13 of {cite}`Kelley1975`.
 :::
 
 :::{prf:proof}
@@ -82,7 +73,7 @@ Let $X$, $Y$ and $(X_i)_{i\in I}$ be topological spaces.
    compact for every $i\in I$.
 1. A set $A\subseteq\prod_{i\in I}X_i$ is contained in a compact subset of
    $\prod_{i\in I}X_i$ if and only if $\mathrm{pr}_i(A)$ is contained in a compact subset of
-   $X_i$ for every $i\in I$ (Chapter I, §9, no. 5, Corollary to Theorem 3 of {cite}`Bourbaki1989`).
+   $X_i$ for every $i\in I$.
 
 :::
 
@@ -103,8 +94,7 @@ $A$ is closed, it is compact as a closed subset of a compact set.
 Let $(X_i)_{i\in I}$ be a family of topological spaces and $X=\bigsqcup_{i\in I}X_i$. A set
 $K\subseteq X$ is compact if and only if $\mathrm{in}_i^{-1}(K)$ is compact for every $i\in I$ and
 empty for all but finitely many $i$. In particular, $X$ is a compact space if and only if every
-$X_i$ is a compact space and $X_i=\emptyset$ for all but finitely many $i$
-(Theorem 3.2.3 of {cite}`Engelking1989`).
+$X_i$ is a compact space and $X_i=\emptyset$ for all but finitely many $i$.
 :::
 
 :::{prf:proof}
@@ -124,9 +114,6 @@ Let $X$ be a topological space. The following are equivalent:
 - (a) $X$ is a compact space;
 - (b) for every topological space $Y$ the projection $X\times Y\to Y$ is a closed map.
 
-This is Theorem 3.1.16 of {cite}`Engelking1989`, stated there for Hausdorff spaces and extended to
-all spaces at the end of the same section; see also
-Chapter I, §10, no. 2, Corollaries 1 and 5 to Theorem 1 of {cite}`Bourbaki1989`.
 :::
 
 :::{prf:proof}
@@ -157,7 +144,7 @@ $G=\{(x,f(x)):x\in X\}$.
 
 1. If $G$ is closed in $X\times Y$, then $f$ is continuous.
 1. If $Y$ is a compact Hausdorff space, then $f$ is continuous if and only if $G$ is closed in
-   $X\times Y$ (Exercise 3.1.D(a) of {cite}`Engelking1989`).
+   $X\times Y$.
 
 :::
 
@@ -170,3 +157,45 @@ by {prf:ref}`thm-closed-projection`. So $f$ is continuous
 (2) The graph of a continuous map into a Hausdorff space is closed
 ({prf:ref}`prop-coincidence-set`). The converse is (1).
 :::
+
+% history
+
+In 1930 Tychonoff defined the product topology on an arbitrary power of the interval $[0,1]$ and
+showed that these cubes are compact (pp. 546 and 548–550 of {cite}`Tychonoff1930`). The theorem
+for all products of compact spaces is stated in Tychonoff's paper of 1935 on fixed points, with
+the remark that the proof for intervals applies word for word (p. 772 of
+{cite}`Tychonoff1935Fixpunkt`). Čech stated and proved it in 1937 without crediting Tychonoff
+for it {cite:p}`Cech1937`. Herrlich and Strecker discuss the credit for the theorem and compare
+the two proofs, which both construct the coordinates of a complete accumulation point of an
+infinite set by transfinite induction (pp. 265–267 of {cite}`HerrlichStrecker1997`).
+
+Shorter proofs came with the new descriptions of compactness. In 1939 Alexander deduced the
+theorem from the lemma that is now the subbase theorem {cite:p}`Alexander1939`
+({prf:ref}`thm-alexander-subbase`), and in 1941 Chevalley and Frink proved it with the finite
+intersection property, for spaces that need not satisfy a separation axiom
+{cite:p}`ChevalleyFrink1941`. The proof by ultrafilters given here is that of Bourbaki (Chapter
+I, §9, no. 5, Theorem 3 of {cite}`Bourbaki1989`). Kelley showed in 1950 that Tychonoff's
+theorem, for all compact spaces, implies the axiom of choice {cite:p}`Kelley1950Tychonoff`.
+
+Kelley ascribes {prf:ref}`thm-tube-lemma` to Wallace (Chapter 5, Theorem 12 of
+{cite}`Kelley1975`); it is also called the Wallace theorem, and it holds in a suitable form for
+products of any number of compact sets (Theorem 3.2.10 and p. 145 of {cite}`Engelking1989`).
+That projections along a compact space are closed was proved by Kuratowski in 1931 for metric
+spaces {cite:p}`Kuratowski1931` and by Bourbaki in 1940 for topological spaces; Mrówka showed in
+1959 that this property characterises compact spaces ({cite}`Mrowka1959`; p. 133 of
+{cite}`Engelking1989`).
+
+The text follows Bourbaki (Chapter I, §§9–10 of {cite}`Bourbaki1989`), Chapter 5 of Kelley's
+book {cite:p}`Kelley1975` and Engelking (Sections 3.1 and 3.2 of {cite}`Engelking1989`).
+Engelking states {prf:ref}`thm-closed-projection` for Hausdorff spaces, and extends it to all
+spaces at the end of Section 3.1; in Bourbaki it is a special case of the theorem on proper maps
+(Chapter I, §10, no. 2, Corollaries 1 and 5 to Theorem 1 of {cite}`Bourbaki1989`).
+{prf:ref}`prop-closed-graph` is an exercise in Engelking's book (Exercise 3.1.D(a) of
+{cite}`Engelking1989`).
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+`Topology/Compactness/Compact.lean`, by Johannes Hölzl, Mario Carneiro and Yury
+Kudryashov, and `Topology/Maps/Proper/Basic.lean` and
+`Topology/Maps/Proper/UniversallyClosed.lean`, by Anatole Dedecker and Etienne Marion.

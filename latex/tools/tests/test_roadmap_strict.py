@@ -560,7 +560,7 @@ class PlannedLibrary(TinyLibrary):
         return self.name[stem], "Fixture.", [dict(x) for x in self.myst[stem]]
 
     def plan(self, stem):
-        return roadmap.Library.plan(self, stem)
+        return super(TinyLibrary, self).plan(stem)   # the real one, also when Library is patched
 
 
 def needs_of(markdown):
@@ -861,6 +861,142 @@ class RealPlanner(unittest.TestCase):
         _, _, md = self.written()
         self.assertEqual(needs_of(md)["1.2"], "Mathlib.", md)
         self.assertTrue(any("Alpha §1.2" in p and "holding it" in p for p in self.coverage()))
+
+
+class NothingToFormalise(unittest.TestCase):
+    """An entry without a section (every definition and result supplied, or prose only)
+    asks for no Lean code: it is left out of the export, and the report names it."""
+
+    C = "03-mathematical-logic/02-gamma"
+
+    def setUp(self):
+        self.lib = lib = PlannedLibrary()
+        lib.strands["03Exx"][1].append(self.C)
+        lib.subarea = {A: "03Exx", self.C: "03Exx", B: "22Axx"}
+        lib.name[self.C] = lib.entry_title[self.C] = "Gamma"
+        lib.entry_label[self.C] = "sec:gamma"
+        lib.section_entry["sec:gamma"] = self.C
+        lib.myst[self.C] = []
+        # Gamma: a supplied theorem, and a remark that rests on it.
+        lib.contract("thm:c")
+        lib.section(self.C, "Gamma first", "sec:gamma-first")
+        lib.item(self.C, "thm:c")
+        lib.item(self.C, "rem:c", "remark", ["thm:c"])
+        patcher = patch.object(roadmap, "read_myst", side_effect=lib.read)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    run_main = PolishTrialAndStatuses.run_main
+
+    def target(self, **kwargs):
+        self.lib.section(A, "Only", "sec:only")
+        self.lib.item(A, "thm:a", **kwargs)
+
+    def export(self, *args, code="03Exx"):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        out = Path(tmp.name) / "out"
+        status, output = self.run_main([code, "--out", str(out), "--report",
+                                        str(Path(tmp.name) / "report.json"), *args])
+        self.assertNotIn("Traceback", output)
+        report = json.loads((Path(tmp.name) / "report.json").read_text(encoding="utf-8"))
+        return status, output, report, out
+
+    def test_it_is_left_out_and_the_report_names_it(self):
+        self.target()
+        status, output, report, out = self.export()
+        self.assertEqual(status, 0, output)
+        self.assertEqual([p.parent.name for p in out.glob("*/*/README.md")], ["Alpha"])
+        self.assertNotIn("Gamma", (out / "SetTheory" / "README.md").read_text(encoding="utf-8"))
+        self.assertEqual(report["exported"], [A])
+        self.assertEqual(report["counts"]["roadmaps"], 1)
+        self.assertEqual(report["counts"]["left_out"], 1)
+        self.assertEqual(report["left_out"], [dict(entry=self.C, name="Gamma", supplied=["thm:c"])])
+        self.assertIn(f"left out: Gamma ({self.C})", output)
+        # What supplies its statements stays in the report, with its evidence.
+        self.assertIn("thm:c", report["suppliers"])
+
+    def test_strict_validation_requires_nothing_of_it(self):
+        # A section that needs the entry as a whole, and one that needs its remark, need the
+        # declaration behind them; the entry itself is no unresolved requirement.
+        self.target(needs=["sec:gamma"])
+        self.lib.item(A, "thm:a2", needs=["rem:c"])
+        for args in (["--strict"], ["--strict", "--with-dependencies"]):
+            for chosen in ([], ["--entries", "alpha"]):
+                with self.subTest(args=args + chosen):
+                    status, output, report, out = self.export(*args, *chosen)
+                    self.assertEqual(status, 0, output)
+                    self.assertEqual(report["unresolved"], [])
+                    self.assertEqual(report["exported"], [A])
+                    self.assertEqual(report["required"], [A])
+                    self.assertEqual(report["counts"]["required_roadmaps"], 1)
+                    text = (out / "SetTheory" / "Alpha" / "README.md").read_text(encoding="utf-8")
+                    self.assertEqual(needs_of(text), {"1.1": "Mathlib `Fixture.proved`.",
+                                                      "1.2": "Mathlib `Fixture.proved`."})
+
+    def test_a_dependency_reached_through_it_is_still_required(self):
+        # Its remark rests on a target of Beta: leaving the entry out must not hide that.
+        self.lib.section(B, "Beta first", "sec:beta-first")
+        self.lib.item(B, "thm:b")
+        self.lib.item(self.C, "rem:c2", "remark", ["thm:b"])
+        self.target(needs=["rem:c2"])
+        status, output, report, out = self.export("--strict")
+        self.assertEqual(status, 1, output)
+        self.assertEqual(report["unresolved"], [B])
+        status, output, report, out = self.export("--strict", "--with-dependencies")
+        self.assertEqual(status, 0, output)
+        self.assertEqual(set(report["exported"]), {A, B})
+        text = (out / "SetTheory" / "Alpha" / "README.md").read_text(encoding="utf-8")
+        self.assertEqual(needs_of(text), {"1.1": "Beta §1.1."})
+
+    def test_a_mention_of_it_links_to_the_entry_and_names_no_roadmap(self):
+        self.target(body="As in [the topic](#sec-gamma) and {prf:ref}`rem-c`; see "
+                         "{prf:ref}`thm-c`.")
+        status, output, _, out = self.export()
+        self.assertEqual(status, 0, output)
+        text = (out / "SetTheory" / "Alpha" / "README.md").read_text(encoding="utf-8")
+        url = "https://modernmath.com/mathematical-logic/gamma/"
+        self.assertIn(f"As in the topic (the ModernMath entry [Gamma]({url})) and "
+                      f"the ModernMath entry [Gamma]({url}#rem-c); see thm:c (Mathlib "
+                      "`Fixture.proved`).",
+                      text)
+
+    def test_a_selection_with_nothing_to_formalise_writes_no_roadmap(self):
+        for args in ([], ["--strict"], ["--strict", "--with-dependencies"]):
+            with self.subTest(args=args):
+                status, output, report, out = self.export("--entries", "gamma", *args)
+                self.assertEqual(status, 0, output)
+                self.assertFalse(out.exists())
+                self.assertIn("Nothing to export", output)
+                self.assertTrue(report["valid"])
+                self.assertEqual(report["exported"], [])
+                self.assertEqual([x["entry"] for x in report["left_out"]], [self.C])
+
+    def test_an_earlier_export_is_left_as_it_is_when_nothing_is_written(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            old = Path(tmp) / "SetTheory" / "Gamma" / "README.md"
+            old.parent.mkdir(parents=True)
+            old.write_text("An earlier export.\n", encoding="utf-8")
+            status, output = self.run_main(["03Exx", "--entries", "gamma", "--out", tmp])
+            self.assertEqual(status, 0, output)
+            self.assertEqual(old.read_text(encoding="utf-8"), "An earlier export.\n")
+            self.assertIn("earlier export", output)
+            # The report may not be written into it either, as when roadmaps are written.
+            status, output = self.run_main(["03Exx", "--entries", "gamma", "--out", tmp,
+                                            "--report", str(old)])
+            self.assertEqual(status, 2, output)
+            self.assertEqual(old.read_text(encoding="utf-8"), "An earlier export.\n")
+
+    def test_a_target_missing_from_the_myst_version_keeps_its_roadmap(self):
+        # Only the LaTeX version has the unsupplied thm:lost: the entry has something to
+        # formalise, whatever its plan says, and the strict check must still report it.
+        self.target()
+        self.lib.add("thm:lost", self.C)
+        status, output, report, out = self.export("--strict")
+        self.assertEqual(status, 1, output)
+        self.assertEqual(report["left_out"], [])
+        self.assertIn(self.C, report["exported"])
+        self.assertTrue(any("thm:lost" in p for p in report["problems"]), report["problems"])
 
 
 def empty_layer_readme(name, first):

@@ -1,6 +1,190 @@
 {
  "commit": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
  "declarations": {
+  "AbsConvex.bipolar_eq_closure": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "RCLike",
+    "AddCommGroup",
+    "Module",
+    "CommSemiring.toSemiring",
+    "Semifield.toCommSemiring",
+    "Field.toSemifield",
+    "NormedField.toField",
+    "DenselyNormedField.toNormedField",
+    "RCLike.toDenselyNormedField",
+    "AddCommGroup.toAddCommMonoid",
+    "TopologicalSpace",
+    "Real",
+    "Real.semiring",
+    "IsScalarTower",
+    "Algebra.toSMul",
+    "Real.normedField",
+    "Ring.toSemiring",
+    "SeminormedRing.toRing",
+    "SeminormedCommRing.toSeminormedRing",
+    "NormedCommRing.toSeminormedCommRing",
+    "NormedField.toNormedCommRing",
+    "NormedAlgebra.toAlgebra",
+    "RCLike.toNormedAlgebra",
+    "SMulZeroClass.toSMul",
+    "AddZero.toZero",
+    "AddZeroClass.toAddZero",
+    "AddMonoid.toAddZeroClass",
+    "SubNegMonoid.toAddMonoid",
+    "AddGroup.toSubNegMonoid",
+    "AddCommGroup.toAddGroup",
+    "DistribSMul.toSMulZeroClass",
+    "DistribMulAction.toDistribSMul",
+    "Semiring.toMonoid",
+    "Module.toDistribMulAction",
+    "Real.instMonoid",
+    "IsTopologicalAddGroup",
+    "ContinuousSMul",
+    "UniformSpace.toTopologicalSpace",
+    "PseudoMetricSpace.toUniformSpace",
+    "SeminormedRing.toPseudoMetricSpace",
+    "LocallyConvexSpace",
+    "Real.partialOrder",
+    "Set",
+    "AbsConvex",
+    "RCLike.toPartialOrder",
+    "Set.Nonempty",
+    "Eq",
+    "LinearMap.polar",
+    "ContinuousLinearMap",
+    "RingHom.id",
+    "Semiring.toNonAssocSemiring",
+    "Semiring.toAddCommMonoid",
+    "Semiring.toModule",
+    "ContinuousLinearMap.addCommMonoid",
+    "IsSemitopologicalSemiring.toContinuousAdd",
+    "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
+    "NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing",
+    "NonUnitalCommRing.toNonUnitalNonAssocCommRing",
+    "CommRing.toNonUnitalCommRing",
+    "Field.toCommRing",
+    "IsSemitopologicalRing.toIsSemitopologicalSemiring",
+    "IsTopologicalRing.toIsSemitopologicalRing",
+    "IsTopologicalDivisionRing.toIsTopologicalRing",
+    "Field.toDivisionRing",
+    "NormedDivisionRing.to_isTopologicalDivisionRing",
+    "NormedField.toNormedDivisionRing",
+    "ContinuousLinearMap.module",
+    "Algebra.to_smulCommClass",
+    "Algebra.id",
+    "SeparatelyContinuousMul.to_continuousSMul",
+    "Distrib.toMul",
+    "instDistribOfSemiring",
+    "IsSemitopologicalSemiring.toSeparatelyContinuousMul",
+    "topDualPairing",
+    "StrongDual.polar",
+    "closure",
+    "Set.Subset.antisymm",
+    "Membership.mem",
+    "Set.instMembership",
+    "Classical.byContradiction"
+   ],
+   "uses_linked": [
+    "AbsConvex.exists_mem_polar_norm_apply_gt_one"
+   ]
+  },
+  "AbsConvex.exists_mem_polar_norm_apply_gt_one": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "RCLike",
+    "AddCommGroup",
+    "Module",
+    "CommSemiring.toSemiring",
+    "Semifield.toCommSemiring",
+    "Field.toSemifield",
+    "NormedField.toField",
+    "DenselyNormedField.toNormedField",
+    "RCLike.toDenselyNormedField",
+    "AddCommGroup.toAddCommMonoid",
+    "TopologicalSpace",
+    "Real",
+    "Real.semiring",
+    "IsScalarTower",
+    "Algebra.toSMul",
+    "Real.normedField",
+    "Ring.toSemiring",
+    "SeminormedRing.toRing",
+    "SeminormedCommRing.toSeminormedRing",
+    "NormedCommRing.toSeminormedCommRing",
+    "NormedField.toNormedCommRing",
+    "NormedAlgebra.toAlgebra",
+    "RCLike.toNormedAlgebra",
+    "SMulZeroClass.toSMul",
+    "AddZero.toZero",
+    "AddZeroClass.toAddZero",
+    "AddMonoid.toAddZeroClass",
+    "SubNegMonoid.toAddMonoid",
+    "AddGroup.toSubNegMonoid",
+    "AddCommGroup.toAddGroup",
+    "DistribSMul.toSMulZeroClass",
+    "DistribMulAction.toDistribSMul",
+    "Semiring.toMonoid",
+    "Module.toDistribMulAction",
+    "Real.instMonoid",
+    "IsTopologicalAddGroup",
+    "ContinuousSMul",
+    "UniformSpace.toTopologicalSpace",
+    "PseudoMetricSpace.toUniformSpace",
+    "SeminormedRing.toPseudoMetricSpace",
+    "LocallyConvexSpace",
+    "Real.partialOrder",
+    "Set",
+    "AbsConvex",
+    "RCLike.toPartialOrder",
+    "Set.Nonempty",
+    "Not",
+    "Membership.mem",
+    "Set.instMembership",
+    "closure",
+    "Exists",
+    "StrongDual",
+    "CommRing.toCommSemiring",
+    "NormedCommRing.toCommRing",
+    "And",
+    "StrongDual.polar",
+    "LT.lt",
+    "Real.instLT",
+    "OfNat.ofNat",
+    "One.toOfNat1",
+    "Real.instOne",
+    "Norm.norm",
+    "NormedField.toNorm",
+    "DFunLike.coe",
+    "ContinuousLinearMap.funLike",
+    "RingHom.id",
+    "Semiring.toNonAssocSemiring",
+    "Semiring.toAddCommMonoid",
+    "Semiring.toModule",
+    "Real.pseudoMetricSpace",
+    "IsScalarTower.continuousSMul",
+    "DistribMulAction.toMulAction",
+    "AddCommMonoid.toAddMonoid",
+    "PolynormableSpace.continuousSMul",
+    "Ring.toAddCommGroup",
+    "DivisionRing.toRing",
+    "Field.toDivisionRing",
+    "NormedSpace.toModule",
+    "NonUnitalSeminormedRing.toSeminormedAddCommGroup",
+    "NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing"
+   ],
+   "uses_linked": []
+  },
   "BaireMeasurableSet.eventually_eventually_left_iff_mem_residual": {
    "axioms": [
     "propext",
@@ -8,7 +192,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "BaireMeasurableSet.eventually_eventually_left_iff_mem_residual.{u_1, u_2} {X : Type u_1} {Y : Type u_2}\n  [TopologicalSpace X] [TopologicalSpace Y] [SecondCountableTopology Y] {s : Set (X × Y)} (hs : BaireMeasurableSet s) :\n  (∀ᶠ (x : X) in residual X, ∀ᶠ (y : Y) in residual Y, (x, y) ∈ s) ↔ s ∈ residual (X × Y)",
    "uses": [
     "TopologicalSpace",
     "SecondCountableTopology",
@@ -53,7 +236,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "BaireMeasurableSet.eventually_eventually_right_iff_mem_residual.{u_1, u_2} {X : Type u_1} {Y : Type u_2}\n  [TopologicalSpace X] [TopologicalSpace Y] [SecondCountableTopology X] {s : Set (X × Y)} (hs : BaireMeasurableSet s) :\n  (∀ᶠ (y : Y) in residual Y, ∀ᶠ (x : X) in residual X, (x, y) ∈ s) ↔ s ∈ residual (X × Y)",
    "uses": [
     "TopologicalSpace",
     "SecondCountableTopology",
@@ -98,7 +280,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.IsFredholm.add_of_isCompactOperator.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}\n  [NontriviallyNormedField 𝕜] [IsRCLikeNormedField 𝕜] [CompleteSpace 𝕜] [NormedAddCommGroup E] [NormedSpace 𝕜 E]\n  [CompleteSpace E] [NormedAddCommGroup F] [NormedSpace 𝕜 F] [CompleteSpace F] {T C : E →L[𝕜] F} (hT : T.IsFredholm)\n  (hC : IsCompactOperator ⇑C) : (T + C).IsFredholm",
    "uses": [
     "NontriviallyNormedField",
     "IsRCLikeNormedField",
@@ -188,7 +369,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.IsFredholm.of_finite_ker_coker.{u_1, u_2, u_3} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜]\n  [IsRCLikeNormedField 𝕜] {E : Type u_2} {F : Type u_3} [NormedAddCommGroup E] [NormedSpace 𝕜 E] [CompleteSpace E]\n  [NormedAddCommGroup F] [NormedSpace 𝕜 F] [CompleteSpace F] (T : E →L[𝕜] F) (hker : FiniteDimensional 𝕜 ↥(↑T).ker)\n  (hcoker : FiniteDimensional 𝕜 (F ⧸ (↑T).range)) : T.IsFredholm",
    "uses": [
     "NontriviallyNormedField",
     "IsRCLikeNormedField",
@@ -282,7 +462,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "ContinuousLinearMap.index.{u_1, u_2, u_3} {𝕜 : Type u_1} [Ring 𝕜] {E : Type u_2} {F : Type u_3} [AddCommGroup E]\n  [_root_.Module 𝕜 E] [TopologicalSpace E] [AddCommGroup F] [_root_.Module 𝕜 F] [TopologicalSpace F] (T : E →L[𝕜] F) : ℤ",
    "uses": [
     "Ring",
     "AddCommGroup",
@@ -306,7 +485,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.index_add_of_isCompactOperator.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}\n  [NontriviallyNormedField 𝕜] [IsRCLikeNormedField 𝕜] [CompleteSpace 𝕜] [NormedAddCommGroup E] [NormedSpace 𝕜 E]\n  [CompleteSpace E] [NormedAddCommGroup F] [NormedSpace 𝕜 F] [CompleteSpace F] {T C : E →L[𝕜] F} (hT : T.IsFredholm)\n  (hC : IsCompactOperator ⇑C) : (T + C).index = T.index",
    "uses": [
     "NontriviallyNormedField",
     "IsRCLikeNormedField",
@@ -408,7 +586,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.index_one_sub_eq_zero.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2} [NontriviallyNormedField 𝕜]\n  [IsRCLikeNormedField 𝕜] [CompleteSpace 𝕜] [NormedAddCommGroup E] [NormedSpace 𝕜 E] [CompleteSpace E] {K : E →L[𝕜] E}\n  (hK : IsCompactOperator ⇑K) : (1 - K).index = 0",
    "uses": [
     "NontriviallyNormedField",
     "IsRCLikeNormedField",
@@ -511,7 +688,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousLinearMap.isClosed_range_of_finite_coker.{u_1, u_2, u_3} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜]\n  {E : Type u_2} {F : Type u_3} [NormedAddCommGroup E] [NormedSpace 𝕜 E] [CompleteSpace E] [NormedAddCommGroup F]\n  [NormedSpace 𝕜 F] [CompleteSpace F] [CompleteSpace 𝕜] (T : E →L[𝕜] F) [FiniteDimensional 𝕜 (F ⧸ (↑T).range)] :\n  IsClosed ↑(↑T).range",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -603,7 +779,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "ContinuousOn.index_eq_of_isPreconnected.{u_1, u_2, u_3, u_4} {K : Type u_1} {E : Type u_2} {F : Type u_3} {X : Type u_4}\n  [NontriviallyNormedField K] [CompleteSpace K] [NormedAddCommGroup E] [NormedSpace K E] [CompleteSpace E]\n  [NormedAddCommGroup F] [NormedSpace K F] [TopologicalSpace X] {A : X → E →L[K] F} {s : Set X} (hA : ContinuousOn A s)\n  (hFredholm : ∀ x ∈ s, (A x).IsFredholm) (hs : IsPreconnected s) {x y : X} (hx : x ∈ s) (hy : y ∈ s) :\n  (A x).index = (A y).index",
    "uses": [
     "NontriviallyNormedField",
     "CompleteSpace",
@@ -660,7 +835,6 @@
   "FirstOrder.Language.BoundedFormulaInf": {
    "axioms": [],
    "lean_kind": "inductive",
-   "signature": "FirstOrder.Language.BoundedFormulaInf.{u, v, u', uι} (L : FirstOrder.Language) (ι : Type uι) (α : Type u') :\n  ℕ → Type (max u v u' uι)",
    "uses": [
     "FirstOrder.Language",
     "Nat",
@@ -679,7 +853,6 @@
   "FirstOrder.Language.BoundedFormulaω": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "FirstOrder.Language.BoundedFormulaω.{u, v, u'} (L : FirstOrder.Language) (α : Type u') (n : ℕ) : Type (max u v u')",
    "uses": [
     "FirstOrder.Language",
     "Nat",
@@ -696,7 +869,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsCompactOperator.exists_succ_eq_of_ascending_chain.{u_1, u_2} {𝕜 : Type u_1} {X : Type u_2} [NontriviallyNormedField 𝕜]\n  [SeminormedAddCommGroup X] [NormedSpace 𝕜 X] {K : X →L[𝕜] X} (hK : IsCompactOperator ⇑K) {V : ℕ → Submodule 𝕜 X}\n  {μ : ℕ → 𝕜} {ε : ℝ} (hε : 0 < ε) (hμ : ∀ (n : ℕ), ε ≤ ‖μ n‖) (hmono : ∀ (n : ℕ), V n ≤ V (n + 1))\n  (hclosed : ∀ (n : ℕ), IsClosed (Subtype.val ⁻¹' ↑(V n))) (hstep : ∀ (n : ℕ), ∀ x ∈ V (n + 1), K x - μ n • x ∈ V n) :\n  ∃ p, V (p + 1) = V p",
    "uses": [
     "NontriviallyNormedField",
     "SeminormedAddCommGroup",
@@ -788,7 +960,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsCompactOperator.finiteDimensional_ker_one_sub.{u_1, u_2} {𝕜 : Type u_1} {M : Type u_2} [NontriviallyNormedField 𝕜]\n  [CompleteSpace 𝕜] [AddCommGroup M] [_root_.Module 𝕜 M] [TopologicalSpace M] [T2Space M] [IsTopologicalAddGroup M]\n  [ContinuousSMul 𝕜 M] {K : M →L[𝕜] M} (hK : IsCompactOperator ⇑K) : FiniteDimensional 𝕜 ↥(↑(1 - K)).ker",
    "uses": [
     "NontriviallyNormedField",
     "CompleteSpace",
@@ -880,7 +1051,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsCompactOperator.finiteDimensional_quotient_range_one_sub.{u_1, u_2} {𝕜 : Type u_1} {X : Type u_2}\n  [NontriviallyNormedField 𝕜] [NormedAddCommGroup X] [NormedSpace 𝕜 X] {K : X →L[𝕜] X} [CompleteSpace 𝕜]\n  (hK : IsCompactOperator ⇑K) : FiniteDimensional 𝕜 (X ⧸ (↑(1 - K)).range)",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -975,7 +1145,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsCompactOperator.finite_spectrum_norm_ge.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2} [NontriviallyNormedField 𝕜]\n  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {K : E →L[𝕜] E} [CompleteSpace E] (hK : IsCompactOperator ⇑K) {ε : ℝ}\n  (hε : 0 < ε) : {μ | μ ∈ spectrum 𝕜 K ∧ ε ≤ ‖μ‖}.Finite",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -1069,7 +1238,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsCompactOperator.isClosed_range_one_sub.{u_1, u_2} {𝕜 : Type u_1} {X : Type u_2} [NontriviallyNormedField 𝕜]\n  [NormedAddCommGroup X] [NormedSpace 𝕜 X] {K : X →L[𝕜] X} (hK : IsCompactOperator ⇑K) : IsClosed ↑(↑(1 - K)).range",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -1138,7 +1306,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "IsCompactOperator.zero_mem_spectrum.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2} [NontriviallyNormedField 𝕜]\n  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {K : E →L[𝕜] E} [CompleteSpace 𝕜] (hK : IsCompactOperator ⇑K)\n  (hE : ¬FiniteDimensional 𝕜 E) : 0 ∈ spectrum 𝕜 K",
    "uses": [
     "NontriviallyNormedField",
     "NormedAddCommGroup",
@@ -1230,7 +1397,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "LinearMap.HasFiniteRange.isCompactOperator.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}\n  [NontriviallyNormedField 𝕜] [LocallyCompactSpace 𝕜] [AddCommGroup E] [_root_.Module 𝕜 E] [TopologicalSpace E]\n  [AddCommGroup F] [_root_.Module 𝕜 F] [TopologicalSpace F] [IsTopologicalAddGroup F] [ContinuousSMul 𝕜 F]\n  {T : E →L[𝕜] F} (hT : (↑T).HasFiniteRange) : IsCompactOperator ⇑T",
    "uses": [
     "NontriviallyNormedField",
     "LocallyCompactSpace",
@@ -1319,7 +1485,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "MeasurableSet.exists_nat_bool_injection_of_not_countable.{u} {X : Type u} [TopologicalSpace X] [PolishSpace X]\n  [MeasurableSpace X] [BorelSpace X] {s : Set X} (hs : MeasurableSet s) (hunc : ¬s.Countable) :\n  ∃ f, Set.range f ⊆ s ∧ Continuous f ∧ Function.Injective f",
    "uses": [
     "TopologicalSpace",
     "PolishSpace",
@@ -1361,7 +1526,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "MeasurableSet.mk_eq_continuum_of_not_countable.{u} {X : Type u} [MeasurableSpace X] [StandardBorelSpace X] {s : Set X}\n  (hs : MeasurableSet s) (hunc : ¬s.Countable) : Cardinal.mk ↑s = Cardinal.continuum",
    "uses": [
     "MeasurableSpace",
     "StandardBorelSpace",
@@ -1432,7 +1596,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "MeasurableSet.vaughtTransform.{u_1, u_2} {G : Type u_1} {X : Type u_2} [TopologicalSpace G] [SMul G X] {A : Set X}\n  {U : Set G} [MeasurableSpace G] [BorelSpace G] [SecondCountableTopology G] [MeasurableSpace X] [MeasurableSMul₂ G X]\n  (hA : MeasurableSet A) (hU : MeasurableSet U) : MeasurableSet (A.vaughtTransform U)",
    "uses": [
     "TopologicalSpace",
     "SMul",
@@ -1467,7 +1630,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "MeasureTheory.AnalyticSet.exists_measurable_uniformization.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X]\n  [TopologicalSpace Y] [T1Space X] [MeasurableSpace Y] [BorelSpace Y] [Nonempty Y] {R : Set (X × Y)}\n  (hR : MeasureTheory.AnalyticSet R) : ∃ f, Measurable f ∧ ∀ x ∈ Prod.fst '' R, (x, f x) ∈ R",
    "uses": [
     "TopologicalSpace",
     "T1Space",
@@ -1559,7 +1721,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "MeasureTheory.AnalyticSet.exists_nat_bool_injection_of_not_countable.{u} {X : Type u} [TopologicalSpace X] [T2Space X]\n  {s : Set X} (hs : MeasureTheory.AnalyticSet s) (hunc : ¬s.Countable) :\n  ∃ f, Set.range f ⊆ s ∧ Continuous f ∧ Function.Injective f",
    "uses": [
     "TopologicalSpace",
     "T2Space",
@@ -1608,7 +1769,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "MeasureTheory.analyticSet_setOf_orbitRel.{u_1, u_3} {α : Type u_1} [TopologicalSpace α] {G : Type u_3} [Group G]\n  [TopologicalSpace G] [PolishSpace G] [MulAction G α] [ContinuousSMul G α] [PolishSpace α] :\n  MeasureTheory.AnalyticSet {p | (MulAction.orbitRel G α) p.1 p.2}",
    "uses": [
     "TopologicalSpace",
     "Group",
@@ -1662,6 +1822,155 @@
    ],
    "uses_linked": []
   },
+  "MontelSpace.of_isClosedEmbedding": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "NormedField",
+    "AddCommGroup",
+    "Module",
+    "CommSemiring.toSemiring",
+    "Semifield.toCommSemiring",
+    "Field.toSemifield",
+    "NormedField.toField",
+    "AddCommGroup.toAddCommMonoid",
+    "TopologicalSpace",
+    "MontelSpace",
+    "SeminormedCommRing.toSeminormedRing",
+    "NormedCommRing.toSeminormedCommRing",
+    "NormedField.toNormedCommRing",
+    "NegZeroClass.toZero",
+    "SubNegZeroMonoid.toNegZeroClass",
+    "SubtractionMonoid.toSubNegZeroMonoid",
+    "SubtractionCommMonoid.toSubtractionMonoid",
+    "AddCommGroup.toDivisionAddCommMonoid",
+    "SMulZeroClass.toSMul",
+    "AddZero.toZero",
+    "AddZeroClass.toAddZero",
+    "AddMonoid.toAddZeroClass",
+    "SubNegMonoid.toAddMonoid",
+    "AddGroup.toSubNegMonoid",
+    "AddCommGroup.toAddGroup",
+    "DistribSMul.toSMulZeroClass",
+    "DistribMulAction.toDistribSMul",
+    "Semiring.toMonoid",
+    "Module.toDistribMulAction",
+    "ContinuousLinearMap",
+    "RingHom.id",
+    "Semiring.toNonAssocSemiring",
+    "Topology.IsClosedEmbedding",
+    "DFunLike.coe",
+    "ContinuousLinearMap.funLike",
+    "Set",
+    "IsClosed",
+    "Bornology.IsVonNBounded",
+    "IsCompact",
+    "Set.image",
+    "MontelSpace.isCompact_of_isClosed_of_isVonNBounded",
+    "Ring.toSemiring",
+    "DivisionRing.toRing",
+    "NormedDivisionRing.toDivisionRing",
+    "NormedField.toNormedDivisionRing",
+    "Topology.IsClosedEmbedding.isClosedMap",
+    "Bornology.IsVonNBounded.image",
+    "RingHomSurjective.ids",
+    "RingHomIsometric.ids",
+    "Eq.mp",
+    "Set.preimage",
+    "congrArg",
+    "Set.preimage_image_eq",
+    "Topology.IsEmbedding.injective",
+    "Topology.IsClosedEmbedding.toIsEmbedding",
+    "Topology.IsClosedEmbedding.isCompact_preimage"
+   ],
+   "uses_linked": []
+  },
+  "MontelSpace.pi": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "NormedField",
+    "AddCommGroup",
+    "Module",
+    "CommSemiring.toSemiring",
+    "Semifield.toCommSemiring",
+    "Field.toSemifield",
+    "NormedField.toField",
+    "AddCommGroup.toAddCommMonoid",
+    "TopologicalSpace",
+    "IsTopologicalAddGroup",
+    "AddCommGroup.toAddGroup",
+    "ContinuousConstSMul",
+    "SMulZeroClass.toSMul",
+    "AddZero.toZero",
+    "AddZeroClass.toAddZero",
+    "AddMonoid.toAddZeroClass",
+    "SubNegMonoid.toAddMonoid",
+    "AddGroup.toSubNegMonoid",
+    "DistribSMul.toSMulZeroClass",
+    "DistribMulAction.toDistribSMul",
+    "Semiring.toMonoid",
+    "Module.toDistribMulAction",
+    "T1Space",
+    "MontelSpace",
+    "SeminormedCommRing.toSeminormedRing",
+    "NormedCommRing.toSeminormedCommRing",
+    "NormedField.toNormedCommRing",
+    "NegZeroClass.toZero",
+    "SubNegZeroMonoid.toNegZeroClass",
+    "SubtractionMonoid.toSubNegZeroMonoid",
+    "SubtractionCommMonoid.toSubtractionMonoid",
+    "AddCommGroup.toDivisionAddCommMonoid",
+    "Pi.instZero",
+    "Pi.instSMul",
+    "Pi.topologicalSpace",
+    "Set",
+    "IsClosed",
+    "Bornology.IsVonNBounded",
+    "IsCompact",
+    "closure",
+    "Set.image",
+    "Function.eval",
+    "MontelSpace.isCompact_of_isClosed_of_isVonNBounded",
+    "isClosed_closure",
+    "Bornology.IsVonNBounded.closure",
+    "IsTopologicalAddTorsor.regularSpace",
+    "AddGroup.instAddTorsor",
+    "instIsTopologicalAddTorsor",
+    "DFunLike.coe",
+    "ContinuousLinearMap",
+    "Ring.toSemiring",
+    "DivisionRing.toRing",
+    "NormedDivisionRing.toDivisionRing",
+    "NormedField.toNormedDivisionRing",
+    "RingHom.id",
+    "Semiring.toNonAssocSemiring",
+    "Pi.addCommGroup",
+    "Pi.module",
+    "ContinuousLinearMap.funLike",
+    "ContinuousLinearMap.proj",
+    "Bornology.IsVonNBounded.image",
+    "RingHomSurjective.ids",
+    "RingHomIsometric.ids",
+    "IsCompact.of_isClosed_subset",
+    "Set.pi",
+    "Set.univ",
+    "isCompact_univ_pi",
+    "Membership.mem",
+    "Set.instMembership",
+    "subset_closure",
+    "Set.mem_image_of_mem"
+   ],
+   "uses_linked": []
+  },
   "Path.index_eq": {
    "axioms": [
     "propext",
@@ -1669,7 +1978,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Path.index_eq.{u_1, u_2, u_3} {K : Type u_1} {E : Type u_2} {F : Type u_3} [NontriviallyNormedField K] [CompleteSpace K]\n  [NormedAddCommGroup E] [NormedSpace K E] [CompleteSpace E] [NormedAddCommGroup F] [NormedSpace K F] {T S : E →L[K] F}\n  (A : Path T S) (hFredholm : ∀ (t : ↑unitInterval), (A t).IsFredholm) : T.index = S.index",
    "uses": [
     "NontriviallyNormedField",
     "CompleteSpace",
@@ -1736,6 +2044,71 @@
     "ContinuousLinearMap.index"
    ]
   },
+  "SeminormFamily.frechetSeminorm": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "NormedField",
+    "AddCommGroup",
+    "Module",
+    "CommSemiring.toSemiring",
+    "Semifield.toCommSemiring",
+    "Field.toSemifield",
+    "NormedField.toField",
+    "AddCommGroup.toAddCommMonoid",
+    "SeminormFamily",
+    "Nat",
+    "SeminormedCommRing.toSeminormedRing",
+    "NormedCommRing.toSeminormedCommRing",
+    "NormedField.toNormedCommRing",
+    "AddGroupSeminorm",
+    "AddCommGroup.toAddGroup",
+    "tsum",
+    "Real",
+    "Real.instAddCommMonoid",
+    "UniformSpace.toTopologicalSpace",
+    "PseudoMetricSpace.toUniformSpace",
+    "Real.pseudoMetricSpace",
+    "HMul.hMul",
+    "instHMul",
+    "Real.instMul",
+    "HPow.hPow",
+    "instHPow",
+    "NPow.toPow",
+    "Monoid.toNPow",
+    "Real.instMonoid",
+    "Inv.inv",
+    "Real.instInv",
+    "OfNat.ofNat",
+    "instOfNatAtLeastTwo",
+    "Real.instNatCast",
+    "Min.min",
+    "Real.instMin",
+    "One.toOfNat1",
+    "Real.instOne",
+    "DFunLike.coe",
+    "Seminorm",
+    "SMulZeroClass.toSMul",
+    "AddZero.toZero",
+    "AddZeroClass.toAddZero",
+    "AddMonoid.toAddZeroClass",
+    "SubNegMonoid.toAddMonoid",
+    "AddGroup.toSubNegMonoid",
+    "DistribSMul.toSMulZeroClass",
+    "DistribMulAction.toDistribSMul",
+    "Semiring.toMonoid",
+    "Ring.toSemiring",
+    "SeminormedRing.toRing",
+    "Module.toDistribMulAction",
+    "Seminorm.instFunLike",
+    "SummationFilter.unconditional"
+   ],
+   "uses_linked": []
+  },
   "Set.Countable.exists_polishSpace_forall_isClopen": {
    "axioms": [
     "propext",
@@ -1743,7 +2116,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Set.Countable.exists_polishSpace_forall_isClopen.{u_1} {X : Type u_1} [t : TopologicalSpace X] [PolishSpace X]\n  [MeasurableSpace X] [BorelSpace X] {S : Set (Set X)} (hS : S.Countable) (hmeas : ∀ s ∈ S, MeasurableSet s) :\n  ∃ t' ≤ t, PolishSpace X ∧ BorelSpace X ∧ ∀ s ∈ S, IsClopen s",
    "uses": [
     "TopologicalSpace",
     "PolishSpace",
@@ -1795,7 +2167,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Set.smul_vaughtTransform.{u_1, u_2} {G : Type u_1} {X : Type u_2} [TopologicalSpace G] [Group G] [MulAction G X]\n  [SeparatelyContinuousMul G] (g : G) (A : Set X) (U : Set G) : g • A.vaughtTransform U = A.vaughtTransform (U * {g⁻¹})",
    "uses": [
     "TopologicalSpace",
     "Group",
@@ -1847,7 +2218,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Set.smul_vaughtTransform_univ.{u_1, u_2} {G : Type u_1} {X : Type u_2} [TopologicalSpace G] [Group G] [MulAction G X]\n  [SeparatelyContinuousMul G] (g : G) (A : Set X) : g • A.vaughtTransform Set.univ = A.vaughtTransform Set.univ",
    "uses": [
     "TopologicalSpace",
     "Group",
@@ -1904,7 +2274,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Set.vaughtTransform.{u_1, u_2} {G : Type u_1} {X : Type u_2} [TopologicalSpace G] [SMul G X] (A : Set X) (U : Set G) :\n  Set X",
    "uses": [
     "TopologicalSpace",
     "SMul",
@@ -1926,7 +2295,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Set.vaughtTransform_compl_left.{u_1, u_2} {G : Type u_1} {X : Type u_2} [TopologicalSpace G] [SMul G X] {A : Set X}\n  {U : Set G} (hA : ∀ (x : X), BaireMeasurableSet ((fun x_1 => x_1 • x) ⁻¹' A)) (hU : IsOpen U) {b : Set (Set G)}\n  (hb : TopologicalSpace.IsTopologicalBasis b) (hbc : b.Countable) :\n  Aᶜ.vaughtTransform U = ⋃ V ∈ {V | V ∈ b ∧ V ⊆ U ∧ ¬IsMeagre V}, (A.vaughtTransform V)ᶜ",
    "uses": [
     "TopologicalSpace",
     "SMul",
@@ -1964,7 +2332,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Set.vaughtTransform_iUnion_left.{u_1, u_2, u_3} {G : Type u_1} {X : Type u_2} [TopologicalSpace G] [SMul G X]\n  {ι : Sort u_3} [Countable ι] (A : ι → Set X) (U : Set G) : (⋃ i, A i).vaughtTransform U = ⋃ i, (A i).vaughtTransform U",
    "uses": [
     "TopologicalSpace",
     "SMul",
@@ -2006,7 +2373,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Set.vaughtTransform_iUnion_right.{u_1, u_2, u_3} {G : Type u_1} {X : Type u_2} [TopologicalSpace G] [SMul G X]\n  {ι : Sort u_3} [Countable ι] (A : Set X) (U : ι → Set G) : A.vaughtTransform (⋃ i, U i) = ⋃ i, A.vaughtTransform (U i)",
    "uses": [
     "TopologicalSpace",
     "SMul",
@@ -2047,7 +2413,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Set.vaughtTransform_subset.{u_1, u_2} {G : Type u_1} {X : Type u_2} [TopologicalSpace G] [SMul G X] {A B : Set X}\n  {U V : Set G} (hAB : A ⊆ B) (hUV : U ⊆ V) : A.vaughtTransform U ⊆ B.vaughtTransform V",
    "uses": [
     "TopologicalSpace",
     "SMul",
@@ -2078,7 +2443,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Set.vaughtTransform_univ_eq_self.{u_1, u_2} {G : Type u_1} {X : Type u_2} [TopologicalSpace G] [Group G] [MulAction G X]\n  {A : Set X} [BaireSpace G] (hA : MulAction.IsInvariantBlock G A) : A.vaughtTransform Set.univ = A",
    "uses": [
     "TopologicalSpace",
     "Group",
@@ -2161,7 +2525,6 @@
   "Setoid.BorelBireducible": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "Setoid.BorelBireducible.{u, v} {X : Type u} {Y : Type v} [MeasurableSpace X] [MeasurableSpace Y] (E : Setoid X)\n  (F : Setoid Y) : Prop",
    "uses": [
     "MeasurableSpace",
     "Setoid",
@@ -2175,7 +2538,6 @@
   "Setoid.BorelReducible": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "Setoid.BorelReducible.{u, v} {X : Type u} {Y : Type v} [MeasurableSpace X] [MeasurableSpace Y] (E : Setoid X)\n  (F : Setoid Y) : Prop",
    "uses": [
     "MeasurableSpace",
     "Setoid",
@@ -2194,7 +2556,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Setoid.BorelReducible.lift_mk_quotient_le.{u, v} {X : Type u} {Y : Type v} [MeasurableSpace X] [MeasurableSpace Y]\n  {E : Setoid X} {F : Setoid Y} (h : E.BorelReducible F) :\n  Cardinal.lift.{v, u} (Cardinal.mk (Quotient E)) ≤ Cardinal.lift.{u, v} (Cardinal.mk (Quotient F))",
    "uses": [
     "MeasurableSpace",
     "Setoid",
@@ -2226,7 +2587,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Setoid.HasCantorAntichainOn.borelReducible_bot.{u} {X : Type u} [MeasurableSpace X] {E : Setoid X} [TopologicalSpace X]\n  [BorelSpace X] {A : Set X} (h : E.HasCantorAntichainOn A) : ⊥.BorelReducible E",
    "uses": [
     "MeasurableSpace",
     "Setoid",
@@ -2292,7 +2652,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "Setoid.IsSmooth.{u} {X : Type u} [MeasurableSpace X] (E : Setoid X) : Prop",
    "uses": [
     "MeasurableSpace",
     "Setoid",
@@ -2323,7 +2682,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Setoid.IsSmooth.measurableSet_setOf.{u} {X : Type u} [MeasurableSpace X] {E : Setoid X} (h : E.IsSmooth) :\n  MeasurableSet {p | E p.1 p.2}",
    "uses": [
     "MeasurableSpace",
     "Setoid",
@@ -2372,7 +2730,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Setoid.borelReducibility_trichotomy.{u_1} {X : Type u_1} [MeasurableSpace X] [StandardBorelSpace X] (E : Setoid X)\n  (hE : MeasurableSet {p | E p.1 p.2}) : (∃ n, E.BorelBireducible ⊥) ∨ E.BorelBireducible ⊥ ∨ ⊥.BorelReducible E",
    "uses": [
     "MeasurableSpace",
     "StandardBorelSpace",
@@ -2433,7 +2790,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Setoid.exists_invariant_measurableSet_separating.{u_1} {X : Type u_1} [TopologicalSpace X] [T2Space X]\n  [MeasurableSpace X] [OpensMeasurableSpace X] (E : Setoid X) (hE : MeasureTheory.AnalyticSet {p | E p.1 p.2})\n  {A B : Set X} (hA : MeasureTheory.AnalyticSet A) (hB : MeasureTheory.AnalyticSet B)\n  (hAB : Disjoint (Quotient.mk E '' A) (Quotient.mk E '' B)) :\n  ∃ C, MeasurableSet C ∧ Quotient.mk E ⁻¹' Quotient.mk E '' C = C ∧ A ⊆ C ∧ Disjoint C B",
    "uses": [
     "TopologicalSpace",
     "T2Space",
@@ -2503,7 +2859,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Setoid.hasCantorAntichainOn_iff_hasPerfectAntichainOn.{u} {X : Type u} [TopologicalSpace X] {E : Setoid X} {A : Set X}\n  [TopologicalSpace.IsCompletelyMetrizableSpace X] : E.HasCantorAntichainOn A ↔ E.HasPerfectAntichainOn A",
    "uses": [
     "TopologicalSpace",
     "Setoid",
@@ -2526,7 +2881,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Setoid.hasCantorAntichainOn_univ_of_isMeagre.{u_1} {X : Type u_1} [TopologicalSpace X]\n  [TopologicalSpace.IsCompletelyMetrizableSpace X] [Nonempty X] (E : Setoid X) (hE : IsMeagre {p | E p.1 p.2}) :\n  E.HasCantorAntichainOn Set.univ",
    "uses": [
     "TopologicalSpace",
     "TopologicalSpace.IsCompletelyMetrizableSpace",
@@ -2602,7 +2956,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Setoid.isSmooth_iff_borelReducible_bot.{u, v} {X : Type u} {Y : Type v} [MeasurableSpace X] [MeasurableSpace Y]\n  {E : Setoid X} [StandardBorelSpace Y] (hY : ¬Countable Y) : E.IsSmooth ↔ E.BorelReducible ⊥",
    "uses": [
     "MeasurableSpace",
     "Setoid",
@@ -2654,7 +3007,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Setoid.isSmooth_iff_countablySeparated.{u} {X : Type u} [MeasurableSpace X] {E : Setoid X} :\n  E.IsSmooth ↔ MeasurableSpace.CountablySeparated (Quotient E)",
    "uses": [
     "MeasurableSpace",
     "Setoid",
@@ -2721,7 +3073,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Setoid.isSmooth_of_isClosed.{u_1} {X : Type u_1} [TopologicalSpace X] [PolishSpace X] [MeasurableSpace X]\n  [OpensMeasurableSpace X] (E : Setoid X) (hE : IsClosed {p | E p.1 p.2}) : E.IsSmooth",
    "uses": [
     "TopologicalSpace",
     "PolishSpace",
@@ -2755,7 +3106,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Setoid.not_countablySeparated_quotient_of_isMeagre_or_mem_residual.{u_1} {X : Type u_1} [TopologicalSpace X]\n  [BaireSpace X] [Nonempty X] [MeasurableSpace X] (E : Setoid X) (hclass : ∀ (x : X), IsMeagre {y | E x y})\n  (herg :\n    ∀ (s : Set (Quotient E)), MeasurableSet s → IsMeagre (Quotient.mk E ⁻¹' s) ∨ Quotient.mk E ⁻¹' s ∈ residual X) :\n  ¬MeasurableSpace.CountablySeparated (Quotient E)",
    "uses": [
     "TopologicalSpace",
     "BaireSpace",
@@ -2825,7 +3175,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Setoid.silver_dichotomy.{u_1} {X : Type u_1} [TopologicalSpace X] [PolishSpace X] [MeasurableSpace X] [BorelSpace X]\n  (E : Setoid X) (hE : MeasurableSet {p | E p.1 p.2}) : Countable (Quotient E) ∨ E.HasCantorAntichainOn Set.univ",
    "uses": [
     "TopologicalSpace",
     "PolishSpace",
@@ -2879,7 +3228,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "Setoid.silver_dichotomy_standardBorel.{u_1} {X : Type u_1} [MeasurableSpace X] [StandardBorelSpace X] (E : Setoid X)\n  (hE : MeasurableSet {p | E p.1 p.2}) :\n  Countable (Quotient E) ∨ ∃ f, MeasurableEmbedding f ∧ ∀ (a b : ℕ → Bool), a ≠ b → ¬E (f a) (f b)",
    "uses": [
     "MeasurableSpace",
     "StandardBorelSpace",
@@ -2944,6 +3292,100 @@
     "TauCeti.mycielski"
    ]
   },
+  "StrongDual.bipolar_eq_closedAbsConvexHull": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "RCLike",
+    "AddCommGroup",
+    "Module",
+    "CommSemiring.toSemiring",
+    "Semifield.toCommSemiring",
+    "Field.toSemifield",
+    "NormedField.toField",
+    "DenselyNormedField.toNormedField",
+    "RCLike.toDenselyNormedField",
+    "AddCommGroup.toAddCommMonoid",
+    "TopologicalSpace",
+    "Real",
+    "Real.semiring",
+    "IsScalarTower",
+    "Algebra.toSMul",
+    "Real.normedField",
+    "Ring.toSemiring",
+    "SeminormedRing.toRing",
+    "SeminormedCommRing.toSeminormedRing",
+    "NormedCommRing.toSeminormedCommRing",
+    "NormedField.toNormedCommRing",
+    "NormedAlgebra.toAlgebra",
+    "RCLike.toNormedAlgebra",
+    "SMulZeroClass.toSMul",
+    "AddZero.toZero",
+    "AddZeroClass.toAddZero",
+    "AddMonoid.toAddZeroClass",
+    "SubNegMonoid.toAddMonoid",
+    "AddGroup.toSubNegMonoid",
+    "AddCommGroup.toAddGroup",
+    "DistribSMul.toSMulZeroClass",
+    "DistribMulAction.toDistribSMul",
+    "Semiring.toMonoid",
+    "Module.toDistribMulAction",
+    "Real.instMonoid",
+    "IsTopologicalAddGroup",
+    "ContinuousSMul",
+    "UniformSpace.toTopologicalSpace",
+    "PseudoMetricSpace.toUniformSpace",
+    "SeminormedRing.toPseudoMetricSpace",
+    "LocallyConvexSpace",
+    "Real.partialOrder",
+    "Set",
+    "Eq",
+    "LinearMap.polar",
+    "ContinuousLinearMap",
+    "RingHom.id",
+    "Semiring.toNonAssocSemiring",
+    "Semiring.toAddCommMonoid",
+    "Semiring.toModule",
+    "ContinuousLinearMap.addCommMonoid",
+    "IsSemitopologicalSemiring.toContinuousAdd",
+    "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
+    "NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing",
+    "NonUnitalCommRing.toNonUnitalNonAssocCommRing",
+    "CommRing.toNonUnitalCommRing",
+    "Field.toCommRing",
+    "IsSemitopologicalRing.toIsSemitopologicalSemiring",
+    "IsTopologicalRing.toIsSemitopologicalRing",
+    "IsTopologicalDivisionRing.toIsTopologicalRing",
+    "Field.toDivisionRing",
+    "NormedDivisionRing.to_isTopologicalDivisionRing",
+    "NormedField.toNormedDivisionRing",
+    "ContinuousLinearMap.module",
+    "Algebra.to_smulCommClass",
+    "Algebra.id",
+    "SeparatelyContinuousMul.to_continuousSMul",
+    "Distrib.toMul",
+    "instDistribOfSemiring",
+    "IsSemitopologicalSemiring.toSeparatelyContinuousMul",
+    "topDualPairing",
+    "StrongDual.polar",
+    "DFunLike.coe",
+    "ClosureOperator",
+    "PartialOrder.toPreorder",
+    "ChainCompletePartialOrder.toPartialOrder",
+    "ChainCompletePartialOrder.instOfCompleteLattice",
+    "CompleteBooleanAlgebra.toCompleteLattice",
+    "CompleteAtomicBooleanAlgebra.toCompleteBooleanAlgebra",
+    "Set.instCompleteAtomicBooleanAlgebra"
+   ],
+   "uses_linked": [
+    "AbsConvex.bipolar_eq_closure",
+    "AbsConvex.exists_mem_polar_norm_apply_gt_one"
+   ]
+  },
   "TauCeti.CalkinAlgebra.isUnit_mk_iff": {
    "axioms": [
     "propext",
@@ -2951,7 +3393,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.CalkinAlgebra.isUnit_mk_iff.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2} [NontriviallyNormedField 𝕜]\n  [IsRCLikeNormedField 𝕜] [CompleteSpace 𝕜] [NormedAddCommGroup E] [NormedSpace 𝕜 E] [CompleteSpace E] {T : E →L[𝕜] E} :\n  IsUnit ((TauCeti.CalkinAlgebra.mk 𝕜 E) T) ↔ T.IsFredholm",
    "uses": [
     "NontriviallyNormedField",
     "IsRCLikeNormedField",
@@ -3048,7 +3489,6 @@
   "TauCeti.RelationalConfiguration": {
    "axioms": [],
    "lean_kind": "def",
-   "signature": "TauCeti.RelationalConfiguration.{u_1, u_2, u_3} (L : FirstOrder.Language) (V : Type u_1) : Type (max u_1 u_3)",
    "uses": [
     "FirstOrder.Language",
     "TauCeti.RelationalConfiguration.Atom",
@@ -3063,7 +3503,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "TauCeti.RelationalConfiguration.BorelComplete.{u, v} {L : FirstOrder.Language} [L.IsRelational]\n  (K : Set (TauCeti.RelationalConfiguration L ℕ)) : Prop",
    "uses": [
     "FirstOrder.Language",
     "FirstOrder.Language.IsRelational",
@@ -3094,7 +3533,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.RelationalConfiguration.analyticSet_compl_wellOrderClass.{u, v, w} {L : FirstOrder.Language} {V : Type w}\n  [∀ (n : ℕ), Countable (L.Relations n)] [Countable V] (lt : L.Relations 2) :\n  MeasureTheory.AnalyticSet (TauCeti.RelationalConfiguration.wellOrderClass lt)ᶜ",
    "uses": [
     "FirstOrder.Language",
     "Nat",
@@ -3188,7 +3626,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.RelationalConfiguration.analyticSet_setOf_isoSetoid.{u, v, w} {L : FirstOrder.Language} [L.IsRelational]\n  {V : Type w} [∀ (n : ℕ), Countable (L.Relations n)] [Countable V] :\n  MeasureTheory.AnalyticSet {p | (TauCeti.RelationalConfiguration.isoSetoid L V) p.1 p.2}",
    "uses": [
     "FirstOrder.Language",
     "FirstOrder.Language.IsRelational",
@@ -3231,7 +3668,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.RelationalConfiguration.borelComplete_graphClass :\n  TauCeti.RelationalConfiguration.BorelComplete TauCeti.RelationalConfiguration.graphClass",
    "uses": [
     "TauCeti.RelationalConfiguration.BorelComplete",
     "FirstOrder.Language.graph",
@@ -3269,7 +3705,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.RelationalConfiguration.borelComplete_linearOrderClass :\n  TauCeti.RelationalConfiguration.BorelComplete TauCeti.RelationalConfiguration.linearOrderClass",
    "uses": [
     "TauCeti.RelationalConfiguration.BorelComplete",
     "FirstOrder.Language.order",
@@ -3330,7 +3765,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.RelationalConfiguration.borelComplete_treeClass :\n  TauCeti.RelationalConfiguration.BorelComplete TauCeti.RelationalConfiguration.treeClass",
    "uses": [
     "TauCeti.RelationalConfiguration.BorelComplete",
     "FirstOrder.Language.order",
@@ -3391,7 +3825,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.RelationalConfiguration.borelReducible_orbitRel_isoSetoid_universalLanguage.{u_1} {X : Type u_1}\n  [MulAction (Equiv.Perm ℕ) X] [TopologicalSpace X] [SecondCountableTopology X] [T3Space X]\n  [ContinuousSMul (Equiv.Perm ℕ) X] [MeasurableSpace X] [OpensMeasurableSpace X] :\n  (MulAction.orbitRel (Equiv.Perm ℕ) X).BorelReducible\n    (TauCeti.RelationalConfiguration.isoSetoid TauCeti.RelationalConfiguration.universalLanguage ℕ)",
    "uses": [
     "MulAction",
     "Equiv.Perm",
@@ -3456,7 +3889,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.RelationalConfiguration.exists_measurableEmbedding_universalCode.{u_1} {X : Type u_1}\n  [MulAction (Equiv.Perm ℕ) X] [TopologicalSpace X] [SecondCountableTopology X] [T3Space X]\n  [ContinuousSMul (Equiv.Perm ℕ) X] [MeasurableSpace X] [OpensMeasurableSpace X] [StandardBorelSpace X] :\n  ∃ S, MeasurableEmbedding ⇑(TauCeti.RelationalConfiguration.universalCode S)",
    "uses": [
     "MulAction",
     "Equiv.Perm",
@@ -3524,7 +3956,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.RelationalConfiguration.exists_modelsOf_eq_iff.{u, v, w} {L : FirstOrder.Language} [L.IsRelational] {V : Type w}\n  [Countable V] {B : Set (TauCeti.RelationalConfiguration L V)} :\n  (∃ θ, TauCeti.RelationalConfiguration.modelsOf θ = B) ↔\n    MeasurableSet B ∧ TauCeti.RelationalConfiguration.IsomorphismInvariant B",
    "uses": [
     "FirstOrder.Language",
     "FirstOrder.Language.IsRelational",
@@ -3613,7 +4044,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.RelationalConfiguration.instContinuousSMulPerm.{u_1, u_2, u_3} {L : FirstOrder.Language} {V : Type u_1}\n  [TopologicalSpace V] [DiscreteTopology V] : ContinuousSMul (Equiv.Perm V) (TauCeti.RelationalConfiguration L V)",
    "uses": [
     "FirstOrder.Language",
     "TopologicalSpace",
@@ -3656,7 +4086,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "TauCeti.RelationalConfiguration.instMulActionPerm.{u_1, u_4, u_5} {L : FirstOrder.Language} {V : Type u_1} :\n  MulAction (Equiv.Perm V) (TauCeti.RelationalConfiguration L V)",
    "uses": [
     "FirstOrder.Language",
     "MulAction",
@@ -3679,7 +4108,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.RelationalConfiguration.isClosed_linearOrderClass.{u_1} {V : Type u_1} :\n  IsClosed TauCeti.RelationalConfiguration.linearOrderClass",
    "uses": [
     "IsClosed",
     "TauCeti.RelationalConfiguration",
@@ -3699,7 +4127,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.RelationalConfiguration.isoSetoid_eq_orbitRel.{u, v, w} {L : FirstOrder.Language} [L.IsRelational]\n  {V : Type w} :\n  TauCeti.RelationalConfiguration.isoSetoid L V =\n    MulAction.orbitRel (Equiv.Perm V) (TauCeti.RelationalConfiguration L V)",
    "uses": [
     "FirstOrder.Language",
     "FirstOrder.Language.IsRelational",
@@ -3749,7 +4176,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.RelationalConfiguration.measurableSet_modelsOf.{u, v, w, uι} {L : FirstOrder.Language} [L.IsRelational]\n  {V : Type w} {ι : Type uι} [Countable ι] [Countable V] (φ : L.SentenceInf ι) :\n  MeasurableSet (TauCeti.RelationalConfiguration.modelsOf φ)",
    "uses": [
     "FirstOrder.Language",
     "FirstOrder.Language.IsRelational",
@@ -3793,7 +4219,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "TauCeti.RelationalConfiguration.modelsOf.{u, v, w, uι} {L : FirstOrder.Language} [L.IsRelational] {V : Type w}\n  {ι : Type uι} (φ : L.SentenceInf ι) : Set (TauCeti.RelationalConfiguration L V)",
    "uses": [
     "FirstOrder.Language",
     "FirstOrder.Language.IsRelational",
@@ -3815,7 +4240,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.RelationalConfiguration.not_analyticSet_wellOrderClass.{u, v, w} {L : FirstOrder.Language} {V : Type w}\n  [Countable V] [Infinite V] (lt : L.Relations 2) :\n  ¬MeasureTheory.AnalyticSet (TauCeti.RelationalConfiguration.wellOrderClass lt)",
    "uses": [
     "FirstOrder.Language",
     "Countable",
@@ -3887,7 +4311,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.RelationalConfiguration.not_measurableSet_classIso_of_borelComplete.{v, u} {L : FirstOrder.Language}\n  [L.IsRelational] {K : Set (TauCeti.RelationalConfiguration L ℕ)}\n  (hK : TauCeti.RelationalConfiguration.BorelComplete K) :\n  ¬MeasurableSet {p | (TauCeti.RelationalConfiguration.classIso K) p.1 p.2}",
    "uses": [
     "FirstOrder.Language",
     "FirstOrder.Language.IsRelational",
@@ -3988,7 +4411,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.analyticSet_graph_iff_measurable.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [PolishSpace X]\n  [MeasurableSpace X] [BorelSpace X] [TopologicalSpace Y] [PolishSpace Y] [MeasurableSpace Y] [BorelSpace Y]\n  {f : X → Y} : MeasureTheory.AnalyticSet (Function.graph f) ↔ Measurable f",
    "uses": [
     "TopologicalSpace",
     "PolishSpace",
@@ -4027,7 +4449,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.countable_infEquivAt_nat_iff_iso.{u, v, w, w'} {L : FirstOrder.Language} {M : Type w} {N : Type w'}\n  [L.Structure M] [L.Structure N] [L.IsRelational] [Countable M] [Countable N] :\n  TauCeti.InfEquivAt ℕ M N ↔ Nonempty (L.Equiv M N)",
    "uses": [
     "FirstOrder.Language",
     "FirstOrder.Language.Structure",
@@ -4057,7 +4478,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "TauCeti.eZero : Setoid (ℕ → Bool)",
    "uses": [
     "Setoid",
     "Nat",
@@ -4068,6 +4488,188 @@
    ],
    "uses_linked": []
   },
+  "TauCeti.exists_tendsto_sum_smul_of_tendsto_weak": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "RCLike",
+    "AddCommGroup",
+    "Module",
+    "CommSemiring.toSemiring",
+    "Semifield.toCommSemiring",
+    "Field.toSemifield",
+    "NormedField.toField",
+    "DenselyNormedField.toNormedField",
+    "RCLike.toDenselyNormedField",
+    "AddCommGroup.toAddCommMonoid",
+    "Real",
+    "Real.semiring",
+    "IsScalarTower",
+    "Algebra.toSMul",
+    "Real.normedField",
+    "Ring.toSemiring",
+    "SeminormedRing.toRing",
+    "SeminormedCommRing.toSeminormedRing",
+    "NormedCommRing.toSeminormedCommRing",
+    "NormedField.toNormedCommRing",
+    "NormedAlgebra.toAlgebra",
+    "RCLike.toNormedAlgebra",
+    "SMulZeroClass.toSMul",
+    "AddZero.toZero",
+    "AddZeroClass.toAddZero",
+    "AddMonoid.toAddZeroClass",
+    "SubNegMonoid.toAddMonoid",
+    "AddGroup.toSubNegMonoid",
+    "AddCommGroup.toAddGroup",
+    "DistribSMul.toSMulZeroClass",
+    "DistribMulAction.toDistribSMul",
+    "Semiring.toMonoid",
+    "Module.toDistribMulAction",
+    "Real.instMonoid",
+    "TopologicalSpace",
+    "IsTopologicalAddGroup",
+    "ContinuousSMul",
+    "UniformSpace.toTopologicalSpace",
+    "PseudoMetricSpace.toUniformSpace",
+    "SeminormedRing.toPseudoMetricSpace",
+    "LocallyConvexSpace",
+    "Real.partialOrder",
+    "Nat",
+    "Filter.IsCountablyGenerated",
+    "nhds",
+    "Filter.Tendsto",
+    "WeakSpace",
+    "IsSemitopologicalSemiring.toContinuousAdd",
+    "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
+    "NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing",
+    "NonUnitalCommRing.toNonUnitalNonAssocCommRing",
+    "CommRing.toNonUnitalCommRing",
+    "Field.toCommRing",
+    "IsSemitopologicalRing.toIsSemitopologicalSemiring",
+    "IsTopologicalRing.toIsSemitopologicalRing",
+    "IsTopologicalDivisionRing.toIsTopologicalRing",
+    "Field.toDivisionRing",
+    "NormedDivisionRing.to_isTopologicalDivisionRing",
+    "NormedField.toNormedDivisionRing",
+    "SeparatelyContinuousMul.to_continuousSMul",
+    "Distrib.toMul",
+    "instDistribOfSemiring",
+    "IsSemitopologicalSemiring.toSeparatelyContinuousMul",
+    "DFunLike.coe",
+    "LinearEquiv",
+    "RingHom.id",
+    "Semiring.toNonAssocSemiring",
+    "RingHomInvPair.ids",
+    "instAddCommMonoidWeakSpace",
+    "WeakSpace.instModule",
+    "EquivLike.toFunLike",
+    "DFinsupp.instEquivLikeLinearEquiv",
+    "toWeakSpace",
+    "Filter.atTop",
+    "Nat.instPreorder",
+    "instTopologicalSpaceWeakSpace",
+    "Exists",
+    "Finset",
+    "And",
+    "Membership.mem"
+   ],
+   "uses_linked": []
+  },
+  "TauCeti.instSeparatingDualOfLocallyConvexSpace": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "RCLike",
+    "AddCommGroup",
+    "Module",
+    "CommSemiring.toSemiring",
+    "Semifield.toCommSemiring",
+    "Field.toSemifield",
+    "NormedField.toField",
+    "DenselyNormedField.toNormedField",
+    "RCLike.toDenselyNormedField",
+    "AddCommGroup.toAddCommMonoid",
+    "Real",
+    "Real.semiring",
+    "IsScalarTower",
+    "Algebra.toSMul",
+    "Real.normedField",
+    "Ring.toSemiring",
+    "SeminormedRing.toRing",
+    "SeminormedCommRing.toSeminormedRing",
+    "NormedCommRing.toSeminormedCommRing",
+    "NormedField.toNormedCommRing",
+    "NormedAlgebra.toAlgebra",
+    "RCLike.toNormedAlgebra",
+    "SMulZeroClass.toSMul",
+    "AddZero.toZero",
+    "AddZeroClass.toAddZero",
+    "AddMonoid.toAddZeroClass",
+    "SubNegMonoid.toAddMonoid",
+    "AddGroup.toSubNegMonoid",
+    "AddCommGroup.toAddGroup",
+    "DistribSMul.toSMulZeroClass",
+    "DistribMulAction.toDistribSMul",
+    "Semiring.toMonoid",
+    "Module.toDistribMulAction",
+    "Real.instMonoid",
+    "TopologicalSpace",
+    "IsTopologicalAddGroup",
+    "ContinuousSMul",
+    "UniformSpace.toTopologicalSpace",
+    "PseudoMetricSpace.toUniformSpace",
+    "SeminormedRing.toPseudoMetricSpace",
+    "LocallyConvexSpace",
+    "Real.partialOrder",
+    "T1Space",
+    "SeparatingDual",
+    "DivisionRing.toRing",
+    "Field.toDivisionRing",
+    "Ne",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "NegZeroClass.toZero",
+    "SubNegZeroMonoid.toNegZeroClass",
+    "SubtractionMonoid.toSubNegZeroMonoid",
+    "SubtractionCommMonoid.toSubtractionMonoid",
+    "AddCommGroup.toDivisionAddCommMonoid",
+    "Exists.imp",
+    "StrongDual",
+    "LT.lt",
+    "Real.instLT",
+    "DFunLike.coe",
+    "AddMonoidHom",
+    "AddMonoid.toZero",
+    "AddCommMonoid.toAddMonoid",
+    "Semiring.toAddCommMonoid",
+    "CommRing.toRing",
+    "Field.toCommRing",
+    "AddMonoid.toAdd",
+    "Real.instAddMonoid",
+    "AddMonoidHom.instFunLike",
+    "RCLike.re",
+    "ContinuousLinearMap.funLike",
+    "RingHom.id",
+    "Semiring.toNonAssocSemiring",
+    "Semiring.toModule",
+    "MulZeroClass.toZero",
+    "instMulZeroClassOfSemiring",
+    "Eq",
+    "False.elim",
+    "False",
+    "Eq.mp",
+    "Eq.trans"
+   ],
+   "uses_linked": []
+  },
   "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one": {
    "axioms": [
     "propext",
@@ -4075,7 +4677,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.isFredholm_iff_exists_isCompactOperator_comp_sub_one.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2}\n  {F : Type u_3} [NontriviallyNormedField 𝕜] [IsRCLikeNormedField 𝕜] [CompleteSpace 𝕜] [NormedAddCommGroup E]\n  [NormedSpace 𝕜 E] [CompleteSpace E] [NormedAddCommGroup F] [NormedSpace 𝕜 F] [CompleteSpace F] {T : E →L[𝕜] F} :\n  T.IsFredholm ↔ ∃ S, IsCompactOperator ⇑(S ∘SL T - 1) ∧ IsCompactOperator ⇑(T ∘SL S - 1)",
    "uses": [
     "NontriviallyNormedField",
     "IsRCLikeNormedField",
@@ -4144,7 +4745,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.isFredholm_iff_finite_ker_coker.{u_1, u_2, u_3} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜]\n  [IsRCLikeNormedField 𝕜] {E : Type u_2} {F : Type u_3} [NormedAddCommGroup E] [NormedSpace 𝕜 E] [CompleteSpace E]\n  [NormedAddCommGroup F] [NormedSpace 𝕜 F] [CompleteSpace F] (T : E →L[𝕜] F) :\n  T.IsFredholm ↔ FiniteDimensional 𝕜 ↥(↑T).ker ∧ FiniteDimensional 𝕜 (F ⧸ (↑T).range)",
    "uses": [
     "NontriviallyNormedField",
     "IsRCLikeNormedField",
@@ -4205,7 +4805,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.isFredholm_one_sub.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2} [NontriviallyNormedField 𝕜] [IsRCLikeNormedField 𝕜]\n  [CompleteSpace 𝕜] [NormedAddCommGroup E] [NormedSpace 𝕜 E] [CompleteSpace E] {K : E →L[𝕜] E}\n  (hK : IsCompactOperator ⇑K) : (1 - K).IsFredholm",
    "uses": [
     "NontriviallyNormedField",
     "IsRCLikeNormedField",
@@ -4275,7 +4874,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.measurableSet_graph_iff_measurable.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [MeasurableSpace X]\n  [StandardBorelSpace X] [MeasurableSpace Y] [StandardBorelSpace Y] {f : X → Y} :\n  MeasurableSet (Function.graph f) ↔ Measurable f",
    "uses": [
     "MeasurableSpace",
     "StandardBorelSpace",
@@ -4313,7 +4911,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.mycielski.{u_1} {X : Type u_1} [TopologicalSpace X] [TopologicalSpace.IsCompletelyMetrizableSpace X]\n  [PerfectSpace X] [Nonempty X] (k : ℕ → ℕ) (R : (n : ℕ) → Set (Fin (k n) → X)) (hR : ∀ (n : ℕ), IsMeagre (R n)) :\n  ∃ f, Continuous f ∧ Function.Injective f ∧ ∀ (n : ℕ) (a : Fin (k n) → ℕ → Bool), Function.Injective a → f ∘ a ∉ R n",
    "uses": [
     "TopologicalSpace",
     "TopologicalSpace.IsCompletelyMetrizableSpace",
@@ -4405,7 +5002,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.not_isSmooth_eZero : ¬TauCeti.eZero.IsSmooth",
    "uses": [
     "Not",
     "Setoid.IsSmooth",
@@ -4437,7 +5033,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.realize_scottSentence_iff.{u, v, w, w'} {L : FirstOrder.Language} [L.IsRelational]\n  [Countable ((k : ℕ) × L.Relations k)] (M : Type w) [L.Structure M] [Countable M] (N : Type w') [L.Structure N]\n  [Countable N] : FirstOrder.Language.SentenceInf.Realize (TauCeti.scottSentence M) N ↔ Nonempty (L.Equiv M N)",
    "uses": [
     "FirstOrder.Language",
     "FirstOrder.Language.IsRelational",
@@ -4469,7 +5064,6 @@
     "Quot.sound"
    ],
    "lean_kind": "theorem",
-   "signature": "TauCeti.scott_isomorphism.{u, v, w, w'} {L : FirstOrder.Language} [Countable ((k : ℕ) × L.Functions k)]\n  [Countable ((k : ℕ) × L.Relations k)] (M : Type w) [L.Structure M] [Countable M] :\n  ∃ σ,\n    FirstOrder.Language.SentenceInf.Realize σ M ∧\n      ∀ (N : Type w') [inst : L.Structure N] [Countable N],\n        FirstOrder.Language.SentenceInf.Realize σ N ↔ Nonempty (L.Equiv M N)",
    "uses": [
     "FirstOrder.Language",
     "Countable",
@@ -4529,7 +5123,6 @@
     "Quot.sound"
    ],
    "lean_kind": "def",
-   "signature": "TauCeti.vitaliRel : Setoid ℝ",
    "uses": [
     "Setoid",
     "Real",
@@ -4547,6 +5140,221 @@
     "Rat.castHom"
    ],
    "uses_linked": []
+  },
+  "WithSeminorms.hasBasis_frechetSeminorm_lt": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "NormedField",
+    "AddCommGroup",
+    "Module",
+    "CommSemiring.toSemiring",
+    "Semifield.toCommSemiring",
+    "Field.toSemifield",
+    "NormedField.toField",
+    "AddCommGroup.toAddCommMonoid",
+    "SeminormFamily",
+    "Nat",
+    "SeminormedCommRing.toSeminormedRing",
+    "NormedCommRing.toSeminormedCommRing",
+    "NormedField.toNormedCommRing",
+    "TopologicalSpace",
+    "WithSeminorms",
+    "Filter.HasBasis",
+    "Real",
+    "nhds",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "NegZeroClass.toZero",
+    "SubNegZeroMonoid.toNegZeroClass",
+    "SubtractionMonoid.toSubNegZeroMonoid",
+    "SubtractionCommMonoid.toSubtractionMonoid",
+    "AddCommGroup.toDivisionAddCommMonoid",
+    "LT.lt",
+    "Real.instLT",
+    "Real.instZero",
+    "DFunLike.coe",
+    "AddGroupSeminorm",
+    "AddCommGroup.toAddGroup",
+    "AddGroupSeminorm.funLike",
+    "SeminormFamily.frechetSeminorm",
+    "Filter.HasBasis.to_hasBasis",
+    "Prod",
+    "Finset",
+    "Prod.snd",
+    "Seminorm.ball",
+    "SMulZeroClass.toSMul",
+    "AddZero.toZero",
+    "AddZeroClass.toAddZero",
+    "AddMonoid.toAddZeroClass",
+    "SubNegMonoid.toAddMonoid",
+    "AddGroup.toSubNegMonoid",
+    "DistribSMul.toSMulZeroClass",
+    "DistribMulAction.toDistribSMul",
+    "Semiring.toMonoid",
+    "Ring.toSemiring",
+    "SeminormedRing.toRing",
+    "Module.toDistribMulAction",
+    "Finset.sup",
+    "Seminorm",
+    "Seminorm.instSemilatticeSup",
+    "Seminorm.instOrderBot",
+    "Prod.fst",
+    "WithSeminorms.hasBasis_zero_ball",
+    "Prod.casesOn",
+    "Exists",
+    "And",
+    "LE.le",
+    "Set",
+    "Set.instLE",
+    "Exists.casesOn",
+    "Preorder.toLE",
+    "PartialOrder.toPreorder",
+    "Finset.instPartialOrder",
+    "Finset.range",
+    "Finset.exists_nat_subset_range",
+    "HMul.hMul",
+    "instHMul",
+    "Real.instMul",
+    "HPow.hPow",
+    "instHPow",
+    "NPow.toPow",
+    "Monoid.toNPow",
+    "Real.instMonoid",
+    "Inv.inv",
+    "Real.instInv",
+    "instOfNatAtLeastTwo",
+    "Real.instNatCast"
+   ],
+   "uses_linked": [
+    "SeminormFamily.frechetSeminorm"
+   ]
+  },
+  "WithSeminorms.toNormedAddCommGroup": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "def",
+   "uses": [
+    "NormedField",
+    "AddCommGroup",
+    "Module",
+    "CommSemiring.toSemiring",
+    "Semifield.toCommSemiring",
+    "Field.toSemifield",
+    "NormedField.toField",
+    "AddCommGroup.toAddCommMonoid",
+    "SeminormFamily",
+    "Nat",
+    "SeminormedCommRing.toSeminormedRing",
+    "NormedCommRing.toSeminormedCommRing",
+    "NormedField.toNormedCommRing",
+    "UniformSpace",
+    "IsUniformAddGroup",
+    "AddCommGroup.toAddGroup",
+    "WithSeminorms",
+    "UniformSpace.toTopologicalSpace",
+    "T0Space",
+    "NormedAddCommGroup",
+    "NormedAddCommGroup.ofSeparation",
+    "WithSeminorms.toSeminormedAddCommGroup",
+    "Eq",
+    "Real",
+    "Norm.norm",
+    "SeminormedAddCommGroup.toNorm",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "Real.instZero"
+   ],
+   "uses_linked": [
+    "WithSeminorms.uniformity_eq_frechetSeminorm",
+    "WithSeminorms.hasBasis_frechetSeminorm_lt",
+    "SeminormFamily.frechetSeminorm"
+   ]
+  },
+  "WithSeminorms.uniformity_eq_frechetSeminorm": {
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "lean_kind": "theorem",
+   "uses": [
+    "NormedField",
+    "AddCommGroup",
+    "Module",
+    "CommSemiring.toSemiring",
+    "Semifield.toCommSemiring",
+    "Field.toSemifield",
+    "NormedField.toField",
+    "AddCommGroup.toAddCommMonoid",
+    "SeminormFamily",
+    "Nat",
+    "SeminormedCommRing.toSeminormedRing",
+    "NormedCommRing.toSeminormedCommRing",
+    "NormedField.toNormedCommRing",
+    "UniformSpace",
+    "IsUniformAddGroup",
+    "AddCommGroup.toAddGroup",
+    "WithSeminorms",
+    "UniformSpace.toTopologicalSpace",
+    "Eq",
+    "Filter",
+    "Prod",
+    "uniformity",
+    "PseudoMetricSpace.toUniformSpace",
+    "SeminormedAddCommGroup.toPseudoMetricSpace",
+    "AddGroupSeminorm.toSeminormedAddCommGroup",
+    "SeminormFamily.frechetSeminorm",
+    "Filter.HasBasis.eq_of_same_basis",
+    "Real",
+    "LT.lt",
+    "Real.instLT",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "Real.instZero",
+    "DFunLike.coe",
+    "AddGroupSeminorm",
+    "AddGroupSeminorm.funLike",
+    "HSub.hSub",
+    "instHSub",
+    "SubNegMonoid.toSub",
+    "AddGroup.toSubNegMonoid",
+    "Prod.fst",
+    "Prod.snd",
+    "WithSeminorms.hasBasis_uniformity_frechetSeminorm",
+    "SeminormedAddCommGroup",
+    "Eq.mpr",
+    "Filter.HasBasis",
+    "Dist.dist",
+    "PseudoMetricSpace.toDist",
+    "eq_of_heq",
+    "Set",
+    "Eq.casesOn",
+    "HEq",
+    "Eq.ndrec",
+    "Eq.symm",
+    "funext",
+    "Iff",
+    "Norm.norm",
+    "SeminormedAddCommGroup.toNorm",
+    "SeminormedAddCommGroup.toAddCommGroup",
+    "id",
+    "congrArg",
+    "dist_eq_norm",
+    "Iff.rfl",
+    "Metric.uniformity_basis_dist"
+   ],
+   "uses_linked": [
+    "WithSeminorms.hasBasis_frechetSeminorm_lt",
+    "SeminormFamily.frechetSeminorm"
+   ]
   }
  },
  "note": "Read from Tau Ceti with Lean by formal/lean/Extract.lean; Tau Ceti is under the Apache License 2.0.",

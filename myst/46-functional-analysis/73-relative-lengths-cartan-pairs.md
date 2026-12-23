@@ -4,9 +4,9 @@
 The relative lengths of a separable unital C*-algebra $A$ over a unital abelian
 C*-subalgebra $B$ grade, by countable and possibly fractional ordinals, how far the
 derivations and automorphisms of $A$ that preserve $B$ are from being inner by
-elements of $B$. LogicArtificialis defines them, as the derivation and automorphism
+elements of $B$. They are defined, like the derivation and automorphism
 lengths of $A$ ([](#sec-derivation-automorphism-length)), by phantom lengths
-({prf:ref}`def-la-phantom-length`), and compares the two kinds. For a Cartan
+({prf:ref}`def-la-phantom-length`). For a Cartan
 pair $(A,D)$ ([](#sec-cartan-pairs)) they are read off the Weyl twist: the
 continuous cocycles of the Weyl groupoid, modulo the coboundaries, correspond to the
 derivations of $A$ that vanish on $D$ and to the automorphisms that fix $D$
@@ -17,10 +17,7 @@ the diagonal Akemann–Pedersen–Elliott property, the small values of the rela
 lengths, and this cocycle–operator-algebra dictionary.
 [](#sec-dynamical-length-cartan-pairs) combines the relative lengths with
 the cohomological lengths of the Weyl groupoid in the dynamical length of a Cartan
-pair. The results up to the small values are from a preprint of LogicArtificialis
-{cite}`LupiniNormalizer2026`, and the dictionary from a later one
-{cite}`LupiniCartanLength2026`, both posted on Zenodo. Neither preprint has been
-refereed; the results are proved below by their arguments.
+pair.
 
 The cohomological lengths $\ell^1(G;\mathbb{R})$, $\ell^1(G;\mathbb{T})$ and
 $\ell^1_{\mathrm b}(G;\mathbb{R})$ of a groupoid are those of
@@ -30,10 +27,9 @@ automorphism lengths $\ell_{\operatorname{aut}}(A)$ and
 $\ell_{\operatorname{Aut}}(A)$ those of {prf:ref}`def-la-dynamical-length`.
 A locally compact Hausdorff étale groupoid $G$ is *residually topologically
 principal* if its reduction $G|_F$ to every closed invariant subset $F$ of
-$G^{(0)}$ is topologically principal (Definition 6.1 and the paragraph after
-it of {cite}`LupiniNormalizer2026`).
+$G^{(0)}$ is topologically principal.
 
-:::{prf:definition} Relative lengths, Definitions 5.1 and 5.13 of {cite}`LupiniNormalizer2026`
+:::{prf:definition} Relative lengths
 :label: def-la-dlc-relative-lengths
 
 Let $A$ be a separable unital C*-algebra and $B$ a unital abelian C*-subalgebra
@@ -64,17 +60,15 @@ $\ell_{\operatorname{Aut}}(A|B)=\ell_{\mathrm{Ph}}(\operatorname{Out}(A|B))$. Th
 setwise length is defined in the same way for an arbitrary unital C*-subalgebra
 $B$ of $A$; commutativity of $B$ is needed for the pointwise length, so that
 $\operatorname{Inn}^B(A)\subseteq\operatorname{Aut}^B(A)$. If $B=D$ is a masa, then
-$B'\cap A=D$, so $\operatorname{inn}(A|D)=\{\operatorname{ad}(h):h\in iD_{\mathrm{sa}}\}$;
-for a Cartan subalgebra these are the lengths of
-Section 2 of {cite}`LupiniCartanLength2026`.
+$B'\cap A=D$, so $\operatorname{inn}(A|D)=\{\operatorname{ad}(h):h\in iD_{\mathrm{sa}}\}$.
 :::
 
 (sec-dlc-part-two-input)=
 ## Background, notation, and imported results
 
-We use the definitions and results of Sections 2–4 of {cite}`LupiniGroupoidLength2026` with their stated
+We use the definitions and results of [](#sec-cohomological-length-groupoids) with their stated
 hypotheses. Here we recall the core notation; specialised notions not
-repeated below are used in the sense of that paper. A group with a Polish
+repeated below are used in the sense of that section. A group with a Polish
 cover is a quotient $E/N$, where $E$ is Polish and $N\trianglelefteq E$ is a
 Polish normal subgroup, meaning that $N$ carries its intrinsic Polish group
 topology with continuous inclusion into $E$; equivalently, $N$ is
@@ -82,12 +76,9 @@ Polishable. This topology need not be the subspace topology. The associated
 Solecki subgroups are denoted $s_\xi^N(E)$, and the phantom length of
 $E/N$ by $\ell_{\mathrm{Ph}}(E/N)$.
 
-We use the fractional-ordinal phantom scale of
-Sections 2.1–2.3 of {cite}`LupiniDerivationLength2026`
-and Section 2 of {cite}`LupiniNormalizer2026`, based on
-Amended Theorem 6.1 of {cite}`LupiniCorrigendum2026`.
-For a zero or limit ordinal $\lambda$ and a successor ordinal $\sigma$,
-respectively, the order is
+We use the fractional-ordinal phantom scale of [](#sec-derivation-automorphism-length), based on
+{prf:ref}`thm-dal-lupini-complexity`. For a zero or limit ordinal $\lambda$ and a successor
+ordinal $\sigma$, respectively, the order is
 
 $$
  \lambda<\lambda+\tfrac12<\lambda+\tfrac12+\varepsilon<\lambda+1,
@@ -173,7 +164,7 @@ The same conventions apply to homogeneous spaces and to separable
 Banach covers; nonseparable Banach covers are used only before passing
 to the separable first residual specified below.
 
-All five coordinates and all Borel lengths in this paper use this
+All five coordinates and all Borel lengths in this section use this
 scale. Borel-definable isomorphisms preserve these invariants, and
 {prf:ref}`thm-la-gcl-coefficients` supplies the additional test
 in the Polish cocycle groups $Z^1(G;\mathbb R)$ and $Z^1(G;\mathbb T)$ for
@@ -186,21 +177,16 @@ $$
 f(gN)=\varphi(g)M\qquad(g\in G).
 $$
 
-When $N$ and $M$ are normal, a group homomorphism that is Borel-definable in
-this sense is called a *Borel-definable homomorphism*. A pointed map is
-an *airomorphism* if it admits a lift that is a continuous homomorphism
-of the covering Polish groups. An *iso-airomorphism* is a bijective
-airomorphism whose inverse is also an airomorphism.
-Here a *space with a Banach cover* means a quotient $V/L$, where
-$V$ is a Banach space and $L\subseteq V$ is a linear subspace carrying
-a Banach topology for which the inclusion into $V$ is continuous.
-When both Banach spaces are separable, this is a Banach space with a
-Polish cover in the terminology of
-Section 2.4 of {cite}`LupiniDerivationLength2026`.
-The analogous terminology for maps uses continuous linear lifts
-between the covering Banach spaces. The covers need not be separable;
-the first residual covers used to define the derivation lengths below
-are separable.
+When $N$ and $M$ are normal, a group homomorphism that is Borel-definable in this sense is
+called a *Borel-definable homomorphism*. A pointed map is an *airomorphism* if it admits a lift
+that is a continuous homomorphism of the covering Polish groups. An *iso-airomorphism* is a
+bijective airomorphism whose inverse is also an airomorphism. Here a *space with a Banach cover*
+means a quotient $V/L$, where $V$ is a Banach space and $L\subseteq V$ is a linear subspace
+carrying a Banach topology for which the inclusion into $V$ is continuous. When both Banach
+spaces are separable, this is a Banach space with a Polish cover in the terminology of
+[](#sec-derivation-automorphism-length). The analogous terminology for maps uses continuous
+linear lifts between the covering Banach spaces. The covers need not be separable; the first
+residual covers used to define the derivation lengths below are separable.
 
 We use the Borel length $\ell_{\mathbf{\Delta}}$ and the
 phantom-to-Borel transfer map
@@ -215,25 +201,20 @@ p, & \text{otherwise},
 $$ (eq-dlc-part-two-delta-transfer)
 
 so that $\ell_{\mathbf{\Delta}}=\theta\circ\ell_{\mathrm{Ph}}$ by
-{prf:ref}`lem-gcl-phantom-vs-delta`.
-The map $\theta$ fixes every lower successor value. The
-classification is used in the corrected form of
-Amended Theorems 3.3 and 6.1 of {cite}`LupiniCorrigendum2026`.
+{prf:ref}`lem-gcl-phantom-vs-delta`. The map $\theta$ fixes every lower successor value. The
+classification is used in the form of {prf:ref}`lem-dal-complexity-class` and
+{prf:ref}`thm-dal-lupini-complexity`.
 
-We shall use the following functorial consequences of the Solecki
-construction. Let $\varphi :G/N\rightarrow H/M$ be an injective
-Borel-definable homomorphism between groups with a Polish cover. By
-{prf:ref}`cor-cc-solecki-isomorphism`(2), for every $\alpha <\omega _{1}$
-it restricts to an injective homomorphism
+We shall use the following functorial consequences of the Solecki construction. Let
+$\varphi :G/N\rightarrow H/M$ be an injective Borel-definable homomorphism between groups with a
+Polish cover. By {prf:ref}`cor-cc-solecki-isomorphism`(2), for every $\alpha <\omega _{1}$ it
+restricts to an injective homomorphism
 $\operatorname{Ph}^{\alpha }(G/N)=s_{\alpha }^{N}(G)/N\rightarrow
-\operatorname{Ph}^{\alpha }(H/M)=s_{\alpha }^{M}(H)/M$, and these restrictions
-are bijective when $\varphi$ is, by item (3). By
-{prf:ref}`lem-gcl-airo2`(3) and (4),
-$\ell _{\mathrm{Ph}}(G/N)\leq \ell _{\mathrm{Ph}}(H/M)$, with equality when
-$\varphi$ is bijective; the length inequalities are also recorded in
-Subsection 2.5 of {cite}`LupiniDerivationLength2026` and
-{prf:ref}`lem-dal-compare-phantom`. Stagewise functoriality was first given
-in Corollaries 8–9 of {cite}`LupiniCorrigendum2026`.
+\operatorname{Ph}^{\alpha }(H/M)=s_{\alpha }^{M}(H)/M$,
+and these restrictions are bijective when $\varphi$ is, by item (3). By
+{prf:ref}`lem-gcl-airo2`(3) and (4), $\ell _{\mathrm{Ph}}(G/N)\leq \ell _{\mathrm{Ph}}(H/M)$,
+with equality when $\varphi$ is bijective; the length inequalities are also contained in
+{prf:ref}`lem-dal-compare-phantom`.
 
 We write $\omega_1^{\mathrm{Ph}}$ for the phantom scale and
 $\omega_1^{\mathbf{\Delta}}=\theta(\omega_1^{\mathrm{Ph}})$ for the
@@ -305,14 +286,14 @@ $$
 \ell^1(G;\mathbb{T}),
 $$
 
-with the bounded normalisation of Section 3 of {cite}`LupiniGroupoidLength2026`. When $G^{(0)}$ is
+with the bounded normalisation of {prf:ref}`def-la-bounded-cohomological-length`. When $G^{(0)}$ is
 compact, one has
 
 $$
 B_{\mathrm{b}}^1(G;\mathbb{R})=B^1(G;\mathbb{R}),
 $$
 
-and, following the notation of the cohomology companion, we write
+and we write
 
 $$
 \begin{aligned}
@@ -325,12 +306,11 @@ $$
 $$
 
 The closures are taken in the corresponding cocycle groups. The
-Solecki-subgroup identification is Proposition 3.3 of {cite}`LupiniGroupoidLength2026`.
+Solecki-subgroup identification is {prf:ref}`prop-la-gcl-first-solecki`.
 
 In the operator-algebraic discussion, $G$ is locally compact Polish and
 étale with compact unit space, unless different hypotheses are stated
-explicitly. Effectiveness then agrees with topological principality
-(Proposition 3.6 of {cite}`Renault2008`). We
+explicitly. Effectiveness then agrees with topological principality. We
 use reduced twisted groupoid algebras throughout. A twist over $G$ is a
 central groupoid extension
 
@@ -353,11 +333,9 @@ G\text{ is effective}\quad\Longleftrightarrow\quad D^{\prime }\cap A=D
 \quad\Longleftrightarrow\quad (A,D)\text{ is a Cartan pair}.
 $$ (eq-dlc-effective-cartan-characterization)
 
-See Theorem 4.2, Proposition 4.3, and Corollary 4.9 of {cite}`Renault2008`. In this case the conditional expectation is unique.
-The conclusion is uniform in the twist. If the full and reduced twisted
-algebras coincide—for example, when $G$ is measurewise amenable—all the
-relative operator conclusions below apply equally to the full completion
-(Theorem 1 of {cite}`SimsWilliams2013`).
+In this case the conditional expectation is unique. The conclusion is uniform in the twist. If
+the full and reduced twisted algebras coincide—for example, when $G$ is measurewise amenable—all
+the relative operator conclusions below apply equally to the full completion.
 
 For later use, write
 
@@ -526,32 +504,25 @@ stabiliser $\operatorname{Aut}(G)_{[\Sigma]}$ and its canonical quotient Polish
 topology are defined in {prf:ref}`prop-dlc-twisted-weyl-extensions`; the
 liftable topological full group $[[G]]_\Sigma$ is the image there of $\operatorname{Inn}(A|D)$.
 
-The covered-pair identifications are proved in
-{prf:ref}`prop-dlc-cohomological` and {prf:ref}`prop-dlc-cohomological-circle`,
-and the Weyl extensions in
-{prf:ref}`prop-dlc-twisted-weyl-extensions`. The cohomological
-comparisons and closed-range results are imported from
-Sections 3 and 4 of {cite}`LupiniGroupoidLength2026`. The exact twists, inner exactness and the diagonal
-Akemann–Pedersen–Elliott (APE) property are those of
+The covered-pair identifications are proved in {prf:ref}`prop-dlc-cohomological` and
+{prf:ref}`prop-dlc-cohomological-circle`, and the Weyl extensions in
+{prf:ref}`prop-dlc-twisted-weyl-extensions`. The cohomological comparisons and closed-range
+results are those of [](#sec-cohomological-length-groupoids). The exact twists, inner exactness
+and the diagonal Akemann–Pedersen–Elliott (APE) property are those of
 {prf:ref}`def-dlc-exact-twist` and {prf:ref}`def-dlc-diagonal-ape`. The groupoid $G$ is
-*residually topologically principal* when $G|_F$ is topologically
-principal for every closed invariant $F\subseteq G^{(0)}$; under the present
-second-countability hypotheses this is effectiveness of every such
-reduction. The diagonal APE property forces the Borel reductions of
-{prf:ref}`prop-dlc-diagonal-ape-complexity`.
-In particular, the cohomological inputs are
-Theorems 3.42, 4.1, and 4.3 of {cite}`LupiniGroupoidLength2026`
-and the groupoid-level assertions of Corollary 4.6 of that paper: ordinary
-real–circle coefficient stability, the bounded-real–circle value pairs,
-and exclusion of the exceptional low pairs for open source maps.
-In $\omega_1^{\mathrm{Ph}}$, {prf:ref}`thm-la-gcl-coefficients`
-supplies ordinary coefficient equality, while the relative operator
-theorem supplies positive bounded-real–circle equality for the
-effective étale groupoids considered here. Numbered references to the
-cohomology companion refer to the Zenodo version of September 10, 2026.
+*residually topologically principal* when $G|_F$ is topologically principal for every closed
+invariant $F\subseteq G^{(0)}$; under the present second-countability hypotheses this is
+effectiveness of every such reduction. The diagonal APE property forces the Borel reductions of
+{prf:ref}`prop-dlc-diagonal-ape-complexity`. In particular, the cohomological inputs are
+{prf:ref}`thm-la-gcl-open-source`, {prf:ref}`thm-la-gcl-coefficients` and
+{prf:ref}`thm-la-gcl-value-pairs` and the groupoid-level assertions of
+{prf:ref}`cor-la-gcl-cartan`: ordinary real–circle coefficient stability, the
+bounded-real–circle value pairs, and exclusion of the exceptional low pairs for open source
+maps. In $\omega_1^{\mathrm{Ph}}$, {prf:ref}`thm-la-gcl-coefficients` supplies ordinary
+coefficient equality, while the relative operator theorem supplies positive bounded-real–circle
+equality for the effective étale groupoids considered here.
 
-{prf:ref}`thm-la-gcl-coefficients`, which is
-Theorem 4.1 of {cite}`LupiniGroupoidLength2026`, compares $B^1(G;\mathbb R)$ in
+{prf:ref}`thm-la-gcl-coefficients` compares $B^1(G;\mathbb R)$ in
 $Z^1(G;\mathbb R)$ with $B^1(G;\mathbb T)$ in $Z^1(G;\mathbb T)$ for a locally
 compact Polish groupoid $G$ with compact unit space. Its additive tests separate
 $\sigma+\tfrac12-\varepsilon$ from both $\sigma$ and $\sigma+\tfrac12$,
@@ -576,7 +547,7 @@ C*-subalgebra. The $B$-invariant derivation length $\ell_{\mathrm{aut}}(A|B)$ is
 that of {prf:ref}`def-la-dlc-relative-lengths`, computed from the groups of
 {prf:ref}`def-cp-relative-groups`.
 
-:::{prf:lemma} Lemma 5.2 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-inner-implies-relative-vanishing
 
 Let $A$ be a separable unital
@@ -590,7 +561,7 @@ b\right) =0$, so $x\in B^{\prime }\cap A$. Since $B$ is a masa, $B^{\prime
 }\cap A=B$, and hence $x\in iB_{\mathrm{sa}}$.
 :::
 
-:::{prf:lemma} Lemma 5.3 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-bounded-inner-derivation-approximation
 
 Let $A$ be a separable
@@ -603,9 +574,9 @@ $$
 :::
 
 :::{prf:proof}
-By Theorem 8.6.5 of {cite}`Pedersen1979`, there is a positive element
+There is a positive element
 $k\in A^{\ast\ast}$ such that $\delta=\mathrm{ad}(ik)$ on $A$ and $\Vert
-k\Vert\leq\Vert\delta\Vert$. Kaplansky's density theorem gives a net $(a_\lambda)$ in $A_+$, with $\Vert a_\lambda\Vert\leq\Vert k\Vert$,
+k\Vert\leq\Vert\delta\Vert$; this fact is used here without proof. Kaplansky's density theorem gives a net $(a_\lambda)$ in $A_+$, with $\Vert a_\lambda\Vert\leq\Vert k\Vert$,
 converging ultraweakly to $k$.
 
 Fix $x_1,\ldots,x_m\in A$. The tuples
@@ -631,7 +602,7 @@ every $j$. Since $\Vert\mathrm{ad}(h_n)\Vert\leq2\Vert\delta\Vert$ uniformly
 in $n$, convergence extends by density to every element of $A$.
 :::
 
-:::{prf:lemma} Lemma 5.4 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-expected-derivation-approximation
 
 Let $A$ be a unital C*-algebra
@@ -714,40 +685,44 @@ the desired convergence on $N(A|B)$, and regularity together with uniform
 boundedness extends it to all of $A$.
 :::
 
-:::{prf:remark} Remark 5.5 of {cite}`LupiniNormalizer2026`
+:::{prf:remark}
 :label: rem-dlc-expected-derivation-literature
 
-Together with {prf:ref}`lem-dlc-bounded-inner-derivation-approximation`, {prf:ref}`lem-dlc-expected-derivation-approximation` shows that every bounded $\ast$-derivation $\delta$ of $A$ that vanishes on a regular masa $B$ in the
-range of a conditional expectation is the pointwise limit of a sequence of
-inner derivations $\mathrm{ad}(b_{n})$ with $b_{n}\in iB_{\mathrm{sa}}$ and $\Vert b_{n}\Vert \leq \Vert \delta \Vert$. For Cartan pairs this conclusion
-can be compared with Renault's scalar-cocycle construction. For a locally
-compact groupoid $G$ with Haar system, a continuous real-valued cocycle $c:G\rightarrow\mathbb{R}$ gives on $C_{c}(G)$ the derivation
+Together with {prf:ref}`lem-dlc-bounded-inner-derivation-approximation`,
+{prf:ref}`lem-dlc-expected-derivation-approximation` shows that every bounded $\ast$-derivation
+$\delta$ of $A$ that vanishes on a regular masa $B$ in the range of a conditional expectation is
+the pointwise limit of a sequence of inner derivations $\mathrm{ad}(b_{n})$ with
+$b_{n}\in iB_{\mathrm{sa}}$ and $\Vert b_{n}\Vert \leq \Vert \delta \Vert$. For Cartan pairs
+this conclusion can be compared with the derivations given by scalar cocycles. For a locally
+compact groupoid $G$ with Haar system, a continuous real-valued cocycle
+$c:G\rightarrow\mathbb{R}$ gives on $C_{c}(G)$ the derivation
 
 $$
-\delta _{c}(f)(\gamma ):=ic(\gamma )f(\gamma );
+\delta _{c}(f)(\gamma ):=ic(\gamma )f(\gamma ).
 $$
 
-Renault shows that it is closable and recalls that it is bounded exactly
-when $c$ is bounded (Introduction and Propositions 4.2–4.3 of {cite}`Renault2012Derivations`). If $q:\Sigma\rightarrow G$ is a twist, the same
+This derivation is closable, and it is bounded exactly
+when $c$ is bounded. If $q:\Sigma\rightarrow G$ is a twist, the same
 formula, with $c$ replaced by $c\circ q$, applies to the equivariant
 convolution algebra $C_{c}(G;\Sigma)$ and vanishes on $C_{c}(G^{(0)})$,
 hence on the canonical diagonal $C_{0}(G^{(0)})$. If $G^{(0)}$ is compact
 and $c=b\circ r-b\circ s$ for $b\in C(G^{(0)},\mathbb{R})$, put $k:=ib\in
 iC(G^{(0)})_{\mathrm{sa}}$; then $\delta _{c}=\mathrm{ad}(k)$. For the étale groupoids considered here, if $G$ is minimal and $G^{(0)}$ is compact,
-Renault's groupoid Gottschalk–Hedlund theorem implies that every bounded
-continuous real-valued cocycle is a continuous coboundary (Theorem 1.2 of {cite}`Renault2012`); hence the corresponding derivation is inner. Thus
+the Gottschalk–Hedlund theorem for groupoids implies that every bounded
+continuous real-valued cocycle is a continuous coboundary; hence the corresponding derivation is inner. Thus
 the preceding lemma supplies an approximate diagonal implementation without
-the minimality assumption. A related averaging of a spatial implementer over
-the diagonal unitary group occurs in Lorentz–Willett's proof for uniform
-Roe algebras (Proof of Theorem 1.1 of {cite}`LorentzWillett2020`).
+the minimality assumption.
 :::
 
-The next lemma characterises the norm closure $\mathrm{Ph}^{1}\mathrm{aut}(A|B)$ of $\mathrm{inn}(A|B)$ by point-norm approximation with small
-witnesses. It is the relative analogue of the approximation property (Lemma 6.2 of {cite}`LupiniDerivationLength2026v3`) that motivates the definition of $\mathrm{Ph}^{1}\mathrm{aut}(A)$ in Section 6 of {cite}`LupiniDerivationLength2026v3`; the
-arguments below use only the norm closure itself. Here $q_N$ denotes the
-quotient norm on $N:=\mathrm{inn}(A|B)$ induced by $iB_{\mathrm{sa}}/iZA_{\mathrm{sa}}$; since $\mathrm{ad}(ib)=\mathrm{ad}(i(b-c))$ for $c\in ZA_{\mathrm{sa}}$, one has $\Vert z\Vert \leq 2q_N(z)$ for every $z\in N$.
+The next lemma characterises the norm closure $\mathrm{Ph}^{1}\mathrm{aut}(A|B)$ of
+$\mathrm{inn}(A|B)$ by point-norm approximation with small witnesses. It is the relative
+analogue of the approximation property of $\mathrm{Ph}^{1}\mathrm{aut}(A)$ in
+{prf:ref}`lem-dal-phantom-derivation-order-1`; the arguments below use only the norm closure
+itself. Here $q_N$ denotes the quotient norm on $N:=\mathrm{inn}(A|B)$ induced by
+$iB_{\mathrm{sa}}/iZA_{\mathrm{sa}}$; since $\mathrm{ad}(ib)=\mathrm{ad}(i(b-c))$ for
+$c\in ZA_{\mathrm{sa}}$, one has $\Vert z\Vert \leq 2q_N(z)$ for every $z\in N$.
 
-:::{prf:lemma} Lemma 5.6 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-relative-derivation-first-stage
 
 Suppose that $B\subseteq A$ is a
@@ -785,7 +760,7 @@ $$
 Thus $z$ and $z_{n}:=\mathrm{ad}(b_n)$ are as required in (2).
 :::
 
-:::{prf:lemma} Lemma 5.7 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-phout
 
 Assume that $A$ is a separable unital C*-algebra, and $B\subseteq A$ is a masa that satisfies metric normality. Then:
@@ -892,7 +867,7 @@ A=B$, and hence $\mathrm{ad}\left( h\right) \in \mathrm{inn}(A|B)$. The
 reverse inclusion is immediate.
 :::
 
-:::{prf:lemma} Lemma 5.8 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-phout-complemented
 
 Assume that $A$ is a separable unital
@@ -1037,7 +1012,7 @@ decomposition of $\mathrm{inn}(A)$.
 
 Recall the definitions of airomorphism and iso-airomorphism from {prf:ref}`def-gcl-airomorphism`.
 
-:::{prf:corollary} Corollary 5.9 of {cite}`LupiniNormalizer2026`
+:::{prf:corollary}
 :label: cor-dlc-cartan-relative-length
 
 Assume that $A$ is a separable
@@ -1068,7 +1043,7 @@ pointclass assertion.
 
 As a consequence of the above results, we can obtain the following estimates:
 
-:::{prf:theorem} Theorem 5.10 of {cite}`LupiniNormalizer2026`
+:::{prf:theorem}
 :label: thm-dlc-main-derivation
 
 Let $A$ be a separable unital C*-algebra and let
@@ -1111,7 +1086,7 @@ This is (2), and the description of when it occurs is immediate from the
 definitions.
 :::
 
-:::{prf:remark} Remark 5.11 of {cite}`LupiniNormalizer2026`
+:::{prf:remark}
 :label: rem-dlc-main-derivation
 
 The projection $P_E$ gives continuous
@@ -1120,62 +1095,48 @@ Borel-definable group homomorphism already suffices for equality of
 phantom lengths, by {prf:ref}`lem-dal-compare-phantom`; the projection provides the
 stronger conclusion about the lifts and the denominator pointclasses.
 By {prf:ref}`thm-dlc-main-derivation` and
-Theorem 9.29 of {cite}`LupiniDerivationLength2026v3`, the relative derivation length
+{prf:ref}`thm-la-der-equality`, the relative derivation length
 under these hypotheses is never a nonzero limit ordinal.
 :::
 
 (sec-dlc-history-derivations)=
-### Some historical antecedents for derivations
+### Derivations that vanish on a masa
 
-The spaces $\mathrm{aut}(A|B)$, $\mathrm{inn}(A|B)$, and $\mathrm{out}(A|B)$
-considered above have a number of antecedents in the literature, which we
-briefly recall. Throughout this subsection, $A$ is a separable unital
-C*-algebra, $B\subseteq A$ is a masa, and a *derivation* is an
+The spaces $\mathrm{aut}(A|B)$, $\mathrm{inn}(A|B)$, and $\mathrm{out}(A|B)$ considered above
+can be compared with other spaces of derivations that vanish on a maximal abelian subalgebra.
+The facts recalled in this subsection are given without proof. Throughout this subsection, $A$
+is a separable unital C*-algebra, $B\subseteq A$ is a masa, and a *derivation* is an
 everywhere-defined derivation of $A$. The elements of $\mathrm{aut}\left(
-A|B\right)$ are precisely the elements of $\mathrm{aut}\left( A\right)$
-that are also $B$-module maps, i.e., satisfy $\delta (bx)=b\delta (x)$ and $\delta (xb)=\delta (x)b$ for $b\in B$ and $x\in A$.
+A|B\right)$ are
+precisely the elements of $\mathrm{aut}\left( A\right)$ that are also $B$-module maps, i.e.,
+satisfy $\delta (bx)=b\delta (x)$ and $\delta (xb)=\delta (x)b$ for $b\in B$ and $x\in A$.
 
-Kadison proved that a derivation of a C*-algebra $A\subseteq B(H)$ is
-spatial, $\delta =\mathrm{ad}(T)|_{A}$ for some $T\in B(H)$, and that $T$
-can be chosen to commute with any prescribed masa of the commutant $A^{\prime }$ (Theorem 4 of {cite}`Kadison1966`). Kadison's argument
-gives an ultraweakly continuous extension of $\delta$ to the weak closure $M$ in any faithful representation, and Sakai then showed
-that every derivation of a von Neumann algebra is inner, so that this
-extension is $\mathrm{ad}(T)$ for some $T\in M$ {cite}`Sakai1966`; see also {cite}`KadisonRingrose1967,KadisonLanceRingrose1967`. If $\delta$
-vanishes on $B$, then $T$ can be
-taken in $B^{\prime }\cap M$. Since $B$ is in general not maximal abelian in
-$M$, this does not force $T$ to lie in $B^{\prime \prime }$, let alone in $B$. The relative derivation length $\ell _{\mathrm{aut}}(A|B)$ quantifies the
-failure of such an implementing element to be found in $B$ itself. The same
-argument as in the von Neumann case shows that $\mathrm{out}(A|B)=0$ for
-every masa $B$ whenever every derivation of $A$ is inner; see {prf:ref}`lem-dlc-inner-implies-relative-vanishing`.
+A derivation of a C*-algebra $A\subseteq B(H)$ is spatial, $\delta =\mathrm{ad}(T)|_{A}$ for
+some $T\in B(H)$, and $T$ can be chosen to commute with any prescribed masa of the commutant
+$A^{\prime }$. In any faithful representation $\delta $ has an ultraweakly continuous extension
+to the weak closure $M$, and every derivation of a von Neumann algebra is inner
+({prf:ref}`thm-von-neumann-derivations`), so that this extension is $\mathrm{ad}(T)$ for some
+$T\in M$. If $\delta$ vanishes on $B$, then $T$ can be taken in $B^{\prime }\cap M$. Since $B$
+is in general not maximal abelian in $M$, this does not force $T$ to lie in
+$B^{\prime \prime }$, let alone in $B$. The relative derivation length
+$\ell _{\mathrm{aut}}(A|B)$ quantifies the failure of such an implementing element to be found
+in $B$ itself. The same argument as in the von Neumann case shows that $\mathrm{out}(A|B)=0$ for
+every masa $B$ whenever every derivation of $A$ is inner; see
+{prf:ref}`lem-dlc-inner-implies-relative-vanishing`.
 
-By a theorem of Johnson, every bounded derivation from an abelian C*-algebra
-into a dual Banach bimodule is inner (Section 8, p. 85 of {cite}`Johnson1972`). Applied
-to $B\subseteq A\subseteq A^{\ast\ast}$, this shows that, for every
-derivation $\delta$ of $A$, there is $k\in A^{\ast\ast}$ such that $\delta|_B=\mathrm{ad}(k)|_B$. Thus $\delta-\mathrm{ad}(k)$ vanishes on $B$
-as an $A^{\ast\ast}$-valued derivation. In general, $\mathrm{ad}(k)$ need
-not map $A$ into $A$.
+Every bounded derivation from an abelian C*-algebra into a dual Banach bimodule is inner.
+Applied to $B\subseteq A\subseteq A^{\ast\ast}$, this shows that, for every derivation $\delta$
+of $A$, there is $k\in A^{\ast\ast}$ such that $\delta|_B=\mathrm{ad}(k)|_B$. Thus
+$\delta-\mathrm{ad}(k)$ vanishes on $B$ as an $A^{\ast\ast}$-valued derivation. In general,
+$\mathrm{ad}(k)$ need not map $A$ into $A$.
 
-Derivations vanishing on a masa have also been studied for non-selfadjoint
-operator algebras. For certain algebras generated by a masa together with a
-semigroup of unitaries normalising it, related to the triangular algebras of
-Kadison and Singer (Definition 2.1.1 of {cite}`KadisonSinger1960`), Solel showed that a
-skew-adjoint derivation vanishing on the masa is implemented by a
-self-adjoint operator affiliated with the masa if and only if it satisfies
-his local uniform-boundedness condition; under the standing amenability
-hypothesis, bounded such derivations are inner (Theorem 2.2,
-pp. 265–266, and Theorem 4.7, p. 272 of {cite}`Solel1983`). Example 4.9
-shows that the affiliated implementer need not exist without that condition
-(pp. 272–273 of {cite}`Solel1983`). Every derivation of a nest
-algebra into itself is inner (Corollary 3.11, p. 161 of {cite}`Christensen1977Nest`), and such derivations are automatically
-continuous (Corollary 2.3, p. 157 of {cite}`Christensen1977Nest`), while Gilfeather and Smith showed that every
-bounded derivation of the joins of CSL algebras they study may, after
-subtracting an inner derivation, be chosen to vanish on the distinguished
-masa, and is then a bimodule map over it (pp. 441–442; see also
-pp. 449–451 of {cite}`GilfeatherSmith1999`). Finally, a purely algebraic
-counterpart of the space $\mathrm{aut}(A\Vert B)=\mathrm{inn}(A)+\mathrm{aut}(A|B)$ appears in Baclawski's theorem that every derivation of an incidence
-algebra is the sum of an inner derivation and of an “
-additive” derivation, namely one that vanishes on the
-diagonal idempotents and acts on the matrix units by multiplication by a $1$-cocycle {cite}`Baclawski1972`.
+Derivations vanishing on a masa also occur for non-selfadjoint operator algebras. Every
+derivation of a nest algebra into itself is inner, and such derivations are automatically
+continuous. A purely algebraic counterpart of the space
+$\mathrm{aut}(A\Vert B)=\mathrm{inn}(A)+\mathrm{aut}(A|B)$ appears for incidence algebras: every
+derivation of an incidence algebra is the sum of an inner derivation and of an *additive*
+derivation, namely one that vanishes on the diagonal idempotents and acts on the matrix units by
+multiplication by a $1$-cocycle.
 
 (sec-dlc-fixed-and-invariant-automorphism-lengths)=
 ### $B$-fixed and $B$-invariant automorphism lengths
@@ -1195,7 +1156,7 @@ $$
 }{\mathrm{Inn}^{B}\left( A\right) }\text{.}
 $$
 
-:::{prf:corollary} Equivalent presentations of the $B$-fixed length, Corollary 5.12 of {cite}`LupiniNormalizer2026`
+:::{prf:corollary} Equivalent presentations of the $B$-fixed length
 :label: cor-dlc-fixed-quotient-presentations
 
 Let $A$ be a separable unital
@@ -1244,7 +1205,7 @@ $$
 \ell_{\mathrm{Aut}}^{B}(A) =\ell_{\mathrm{Ph}}\bigl(\mathrm{Out}(A\ddagger B)\bigr).
 $$ (eq-dlc-fixed-length-ddagger-formula)
 
-:::{prf:lemma} Lemma 5.14 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-relative-kernels
 
 Suppose that $A$ is a separable unital
@@ -1265,7 +1226,7 @@ C*-algebra and that $B\subseteq A$ is a masa. The following assertions hold.
 maximal abelianness gives $u\in U(B)$. For (2), the kernel of the action of $U(A|B)$ on $B$ is $U(B)$, while the kernel of $\mathrm{Ad}$ is $U(ZA)\subseteq U(B)$. The assertion now follows from {prf:ref}`cor-cp-normalizer-sheets`.
 :::
 
-:::{prf:lemma} Lemma 5.15 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-pointwise-setwise-first-sheet
 
 Let $G$ be a Polish group, let $Z$
@@ -1321,7 +1282,7 @@ lift is the continuous inclusion between the canonical first-stage Polish
 groups.
 :::
 
-:::{prf:corollary} Corollary 5.16 of {cite}`LupiniNormalizer2026`
+:::{prf:corollary}
 :label: cor-dlc-pointwise-setwise-first-sheet
 
 Suppose that $A$ is a separable
@@ -1362,7 +1323,7 @@ when its first phantom space is trivial. This gives
 {eq}`eq-dlc-pointwise-setwise-low-bound`.
 :::
 
-:::{prf:lemma} Lemma 2.2 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-neighbourhood-criterion
 
 Let $N$ be a Polish subgroup of a Polish group $G$, and let $x\in G$.
@@ -1378,7 +1339,7 @@ Apply the formula for $s_1^N(G)$ of
 {prf:ref}`def-cc-solecki-subgroups`.
 :::
 
-:::{prf:lemma} Lemma 5.17 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-phantom-restricted
 
 Let $A$ be a separable unital C*-algebra
@@ -1417,7 +1378,7 @@ expectation $E:A\rightarrow B$. The following assertions hold.
 :::
 
 :::{prf:proof}
-(1) We adapt the neighbourhood proof of Lemma 7.2 of {cite}`LupiniDerivationLength2026v3`. For $k\geq1$, let $V_k$ consist of the
+(1) We adapt the neighbourhood proof of {prf:ref}`lem-dal-phantom-automorphism-1`. For $k\geq1$, let $V_k$ consist of the
 automorphisms $\mathrm{Ad}(u)$ with $u\in U(A|B)$ and $\Vert
 u-1\Vert\leq2^{-k}$. These sets form an identity-neighbourhood basis for the
 quotient Polish topology of $\mathrm{Inn}(A|B)$. A countable dense subset of
@@ -1449,7 +1410,7 @@ $$
 \delta:=\mathrm{Log}(\gamma)
 $$
 
-is therefore a bounded $\ast$-derivation which vanishes on $B$ (Theorem 8.7.7 of {cite}`Pedersen1979`), and
+is therefore a bounded $\ast$-derivation which vanishes on $B$, and
 
 $$
 \gamma=\mathrm{exp}(\delta),\qquad \Vert\delta\Vert\leq-\log(1-\Vert\gamma-\mathrm{id}_{A}\Vert)<\xi.
@@ -1599,7 +1560,7 @@ Finally, assume normaliser correction. Intersecting {eq}`eq-dlc-relative-uniform
 airomorphism from $\mathrm{Ph}^{1}\mathrm{Out}^{B}(A)$ onto $\mathrm{Ph}^{1}\mathrm{Out}(A|B)$. Composing it with the bijective airomorphism in {eq}`eq-dlc-relative-first-stage-bijection` proves {eq}`eq-dlc-fixed-first-stage-bijection`.
 :::
 
-:::{prf:proposition} Proposition 5.18 of {cite}`LupiniNormalizer2026`
+:::{prf:proposition}
 :label: prop-dlc-relative-basic-comparisons
 
 Suppose that $A$ is a separable
@@ -1662,7 +1623,7 @@ there, agree. All lower fractional thresholds agree as well: the
 multiplicative half of
 $\Gamma_{\sigma+1/2-\varepsilon}$ is the ordinal threshold at $\sigma$,
 just seen to agree, while (2) supplies the required ambient additive
-membership for the other half. The amended
+membership for the other half. The
 classification therefore gives equality whenever both lengths exceed
 $1$. It also excludes an unequal pair with one length equal to $1$:
 a length below $1$ has a $\boldsymbol{\Sigma}^0_3$ denominator,
@@ -1676,7 +1637,7 @@ Together with (1) and (2), this leaves only $(0,1/2)$ as an unequal pair.
 No formal shift formula for general phantom lengths is used here.
 :::
 
-:::{prf:lemma} Lemma 5.19 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-relative-exponential-identities
 
 Suppose that $A$ is a separable
@@ -1709,8 +1670,7 @@ $$
 
 so the exponential identity for commuting bounded operators gives {eq}`eq-dlc-relative-exponential-correction`.
 
-For the last assertion, the Kadison–Lance–Ringrose inner–inner theorem
-(Theorem 4.3 of {cite}`KadisonLanceRingrose1967`) gives $\delta=\mathrm{ad}(ih)$
+For the last assertion, {prf:ref}`lem-dal-inner-inner` gives $\delta=\mathrm{ad}(ih)$
 for some $h=h^{*}\in A$. The equality $\delta|_{B}=0$ implies that $h$
 commutes with $B$; maximal abelianness gives $h\in B$, and therefore $\delta\in\mathrm{inn}(A|B)$.
 :::
@@ -1726,7 +1686,7 @@ U(ZA)}\Vert v-w\Vert.
 \end{aligned}
 $$
 
-:::{prf:theorem} Theorem 5.20 of {cite}`LupiniNormalizer2026`
+:::{prf:theorem}
 :label: thm-dlc-relative-canonical-first-stage-comparison
 
 Suppose that $B\subseteq A$ is a regular masa that is the range of a conditional
@@ -1798,11 +1758,9 @@ $$ (eq-dlc-relative-exponential-stagewise)
 
 with continuous restrictions for the canonical stage topologies.
 
-We verify pointclass reflection directly, including the additional
-additive classes of the amended classification. Put
-$N=\mathrm{inn}(A|B)$ and $M=\mathrm{Inn}^{B}(A)$.
-The canonical topology makes $D_\beta$ a Fréchet space.
-The map
+We verify pointclass reflection directly, including the additional additive classes of the
+classification. Put $N=\mathrm{inn}(A|B)$ and $M=\mathrm{Inn}^{B}(A)$. The canonical topology
+makes $D_\beta$ a Fréchet space. The map
 
 $$
 F:D_\beta\times(0,1)\longrightarrow K_\beta,\qquad
@@ -1839,11 +1797,9 @@ $$
 D(\boldsymbol{\Pi}^0_\eta)\},
 $$
 
-membership $M\in\Gamma(K_\beta)$ implies $N\in\Gamma(D_\beta)$.
-This is the relative form of the pointclass-reflection argument in
-Lemma 9.4 of {cite}`LupiniDerivationLength2026v3`; in particular it does not
-infer $D(\boldsymbol{\Pi}^0_2)$ merely from
-$\boldsymbol{\Sigma}^0_3$.
+membership $M\in\Gamma(K_\beta)$ implies $N\in\Gamma(D_\beta)$. This is the relative form of the
+pointclass-reflection argument of {prf:ref}`lem-dal-comparison-pointclass`; in particular it
+does not infer $D(\boldsymbol{\Pi}^0_2)$ merely from $\boldsymbol{\Sigma}^0_3$.
 
 If $K_\beta=M$, then for $\delta\in D_\beta$ all
 $\mathrm{exp}(t\delta)$ are inner. {prf:ref}`lem-dlc-relative-exponential-identities` gives $\delta\in N$,
@@ -1855,11 +1811,11 @@ $\sigma+1/2-\varepsilon$, use the ordinal case if the target
 length is at most $\sigma$; otherwise apply the additive
 reflection at $\beta=0$ to
 $\boldsymbol{\Sigma}^0_{1+\sigma+1}$.
-These are all four types of threshold in the amended definition,
+These are all four types of threshold in the definition,
 and prove {eq}`eq-dlc-relative-canonical-first-stage-inequality`.
 :::
 
-:::{prf:theorem} Relative first dichotomy, Theorem 5.21 of {cite}`LupiniNormalizer2026`
+:::{prf:theorem} Relative first dichotomy
 :label: thm-dlc-relative-first-dichotomy
 
 Let $A$ be a separable unital
@@ -1874,14 +1830,16 @@ conditional expectation. The following conditions are equivalent:
 :::
 
 :::{prf:proof}
-The following argument is from Theorem 5.21 of {cite}`LupiniNormalizer2026`.
 The equivalence of (2) with (4), and of (3) with (5), follows from the
 definition of the phantom length and the classification of the first Borel
-classes; equivalently, it is the relative instance of Theorem 2.3 of {cite}`LupiniDerivationLength2026v3`.
+classes; equivalently, it is the relative instance of {prf:ref}`thm-dal-lupini-complexity`.
 
-Assume (1). If $\alpha\in\mathrm{Aut}(A|B)$ and $\Vert\alpha-\mathrm{id}_{A}\Vert<1$, then the restriction of $\alpha$ to $B$ is the identity by
-{prf:ref}`lem-cp-normalizer-zero-two`. Its principal logarithm is a bounded $\ast$-derivation vanishing on $B$, by Theorem 8.7.7 of {cite}`Pedersen1979`; hence it is $\mathrm{ad}(b)$ for some $b\in iB_{\mathrm{sa}}$, and $\alpha=\mathrm{Ad}(e^{b})\in\mathrm{Inn}^{B}(A)$. The
-same conclusion holds, a fortiori, when $\alpha\in\mathrm{Aut}^{B}(A)$.
+Assume (1). If $\alpha\in\mathrm{Aut}(A|B)$ and $\Vert\alpha-\mathrm{id}_{A}\Vert<1$, then the
+restriction of $\alpha$ to $B$ is the identity by {prf:ref}`lem-cp-normalizer-zero-two`. Its
+principal logarithm is a bounded $\ast$-derivation vanishing on $B$, by
+{prf:ref}`thm-kadison-ringrose-log`; hence it is $\mathrm{ad}(b)$ for some
+$b\in iB_{\mathrm{sa}}$, and $\alpha=\mathrm{Ad}(e^{b})\in\mathrm{Inn}^{B}(A)$. The same
+conclusion holds, a fortiori, when $\alpha\in\mathrm{Aut}^{B}(A)$.
 
 For either pair
 
@@ -1943,7 +1901,7 @@ This is an uncountable set of return times, so {prf:ref}`lem-dlc-relative-expone
 Thus (1) holds.
 :::
 
-:::{prf:lemma} Relative change of topology, Lemma 5.22 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma} Relative change of topology
 :label: lem-dlc-relative-automorphism-shift
 
 Under the hypotheses of {prf:ref}`thm-dlc-relative-first-dichotomy`,
@@ -1987,8 +1945,7 @@ Canonical iteration preserves all ordinal thresholds and the
 relative $\boldsymbol{\Sigma}^0_2$ and
 $D(\boldsymbol{\Pi}^0_2)$ thresholds after the first stage.
 For a successor $\sigma$, put $\alpha=1+\sigma$.
-The restriction theorem for canonical stages
-(Corollary 5.3 of {cite}`LupiniJEMS2026`) takes the
+The restriction theorem for canonical stages takes the
 ambient additive bound $\boldsymbol{\Sigma}^0_{1+\alpha+1}$
 to $\boldsymbol{\Sigma}^0_{1+\sigma+1}$ in $Y$.
 The preceding change-of-topology bound gives the converse.
@@ -2000,7 +1957,7 @@ exactly. The only remaining initial distinction is between
 $3/2-\varepsilon$ and $3/2$ when $b_B=1/2$.
 This proves the assertion, following the change-of-topology
 argument for the absolute automorphism group in
-{cite}`LupiniDerivationLength2026v3`.
+{prf:ref}`lem-dal-automorphism-shift`.
 The absolute proof additionally excludes $3/2-\varepsilon$;
 that exclusion is not an automatic property of a relative cover.
 For a Cartan subalgebra, however, $r_B\geq1$ implies
@@ -2013,7 +1970,7 @@ $\Gamma_{3/2-\varepsilon}\setminus\Gamma_1
 =\boldsymbol{\Sigma}^0_3\setminus\boldsymbol{\Pi}^0_3$.
 :::
 
-:::{prf:theorem} Theorem 5.23 of {cite}`LupiniNormalizer2026`
+:::{prf:theorem}
 :label: thm-dlc-relative-forward-comparison
 
 Under the hypotheses of {prf:ref}`thm-dlc-relative-first-dichotomy`,
@@ -2062,7 +2019,7 @@ excludes both configurations in
 {eq}`eq-dlc-relative-forward-low-exception`, so the forward comparison
 holds without exception.
 
-:::{prf:lemma} Lemma 5.24 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-upper-bound-automorphism
 
 Let $A$ be a separable unital C*-algebra and let $B\subseteq A$ be a
@@ -2095,7 +2052,7 @@ $$ (eq-dlc-phantom-at-most-one)
 
 The bijection in {prf:ref}`lem-dlc-phantom-restricted`(1)
 therefore proves (2). The absolute automorphism length is
-never $1/2+\varepsilon$ (Corollary 8.5 of {cite}`LupiniDerivationLength2026v3`);
+never $1/2+\varepsilon$;
 together with (1) and (2), this gives (3).
 For (4)–(6), apply the transfer rule
 
@@ -2110,7 +2067,7 @@ The map $\tau$ is monotone, is the identity on $[0,1]$, and
 satisfies $\tau^{-1}([0,1])=[0,1]$.
 :::
 
-:::{prf:theorem} Theorem 5.25 of {cite}`LupiniNormalizer2026`
+:::{prf:theorem}
 :label: thm-dlc-automorphism-main
 
 Let $A$ be a separable unital C*-algebra and let $B\subseteq A$ be a
@@ -2170,8 +2127,8 @@ the subsequent canonical stages. This proves (2).
 
 Write $b$ for the common first-quotient phantom length.
 If the invariant length is at least $1$, so is the absolute
-length. The special absolute shift formula in
-Lemma 9.6 of {cite}`LupiniDerivationLength2026v3` gives
+length. The special absolute shift formula of
+{prf:ref}`lem-dal-automorphism-shift` gives
 $\ell_{\mathrm{Aut}}(A)=1+b$.
 {prf:ref}`lem-dlc-relative-automorphism-shift` gives the same
 formula on the relative side, apart from its stated
@@ -2198,7 +2155,7 @@ as a Banach space with a Polish cover; no Polish topology on the entire relative
 derivation space is being asserted. The analogous convention for
 outer automorphism groups agrees with canonical iteration.
 
-:::{prf:theorem} Theorem 5.26 of {cite}`LupiniNormalizer2026`
+:::{prf:theorem}
 :label: thm-dlc-high-relative-collapse
 
 Suppose that $A$ is a separable unital C*-algebra and that
@@ -2263,13 +2220,12 @@ outer derivation spaces by an iso-airomorphism; this identifies
 their subsequent canonical stages as well.
 {prf:ref}`thm-dlc-automorphism-main`(2) does the same for the
 three automorphism quotients by Borel-definable group isomorphisms.
-The revised absolute stagewise comparison
-(Proposition 9.28 of {cite}`LupiniDerivationLength2026v3`) identifies the phantom lengths and
+The absolute stagewise comparison ({prf:ref}`prop-la-der-stagewise`) identifies the phantom lengths and
 all denominator pointclass memberships on the absolute derivation
 and automorphism sides. For the isomorphic relative presentations,
 the corresponding pointclass memberships follow from the
-coset-complexity comparison in
-{cite}`LupiniErratum2026`, applied in both directions
+coset-complexity comparison of
+{prf:ref}`lem-dal-complexity-class`, applied in both directions
 at each stage. This proves (1), including the Borel-length equality.
 
 Suppose that $\ell_{\mathrm{Aut}}(A|B)\geq1$.
@@ -2278,12 +2234,10 @@ $\mathrm{out}(A|B)\neq0$.
 The derivation dichotomy in {prf:ref}`thm-dlc-main-derivation`
 therefore gives
 $\ell_{\mathrm{aut}}(A|B)=\ell_{\mathrm{aut}}(A)>0$.
-The revised absolute equality theorem
-(Theorem 9.29 of {cite}`LupiniDerivationLength2026v3`) identifies these with
+{prf:ref}`thm-la-der-equality` identifies these with
 $\ell_{\mathrm{Aut}}(A)$.
 {prf:ref}`thm-dlc-automorphism-main`(3) now proves all the alternatives
-in (2). The absolute length is never a nonzero limit ordinal
-(Theorem 9.29 of {cite}`LupiniDerivationLength2026v3`);
+in (2). The absolute length is never a nonzero limit ordinal;
 the only permitted discrepancy has the displayed finite lower
 fractional value. Lengths below $1$ cannot be nonzero limit ordinals,
 and {prf:ref}`prop-dlc-relative-basic-comparisons`(3) identifies
@@ -2295,7 +2249,7 @@ in (2), proving (3); equality of Borel lengths follows by applying
 the transfer rule $\tau$.
 :::
 
-:::{prf:corollary} Corollary 5.27 of {cite}`LupiniNormalizer2026`
+:::{prf:corollary}
 :label: cor-dlc-automorphism-main
 
 Let $A$ be a separable unital C*-algebra and let $D\subseteq A$ be
@@ -2322,92 +2276,64 @@ conditional expectation. {prf:ref}`cor-cp-cartan-nc` gives
 metric normality and normaliser correction.
 :::
 
-The Borel-definable group isomorphisms used here need not be
-iso-airomorphisms: their inverses need not admit continuous
-homomorphic lifts. Equality of the first phantom lengths also
-does not by itself establish equality of the global lengths.
-The lower fractional possibility in
-{eq}`eq-dlc-high-pointwise-collapse` is retained for the general masa
-hypotheses because the amended complexity classification makes that
-distinction necessary. For Cartan subalgebras, the diagonal APE
-argument supplies the additional exclusion and hence global equality.
+The Borel-definable group isomorphisms used here need not be iso-airomorphisms: their inverses
+need not admit continuous homomorphic lifts. Equality of the first phantom lengths also does not
+by itself establish equality of the global lengths. The lower fractional possibility in
+{eq}`eq-dlc-high-pointwise-collapse` is retained for the general masa hypotheses because the
+complexity classification makes that distinction necessary. For Cartan subalgebras, the diagonal
+APE argument supplies the additional exclusion and hence global equality.
 
 (sec-dlc-history-automorphisms)=
-### Some historical antecedents for automorphisms
+### Automorphisms that preserve a masa
 
-The groups $\mathrm{Aut}^{B}(A)$, $\mathrm{Aut}(A|B)$, $\mathrm{Inn}^{B}(A)$, and $\mathrm{Inn}(A|B)$, and the Weyl group $\mathcal{W}(A|B)$ of the
-previous subsection, have a long history, which we briefly recall.
-Throughout this subsection, $A$ is a separable unital C*-algebra and $B\subseteq A$ is a masa.
+The groups $\mathrm{Aut}^{B}(A)$, $\mathrm{Aut}(A|B)$, $\mathrm{Inn}^{B}(A)$, and
+$\mathrm{Inn}(A|B)$, and the Weyl group $\mathcal{W}(A|B)$ of the previous subsection, have a
+dynamical description in many cases. The facts recalled in this subsection are given without
+proof. Throughout this subsection, $A$ is a separable unital C*-algebra and $B\subseteq A$ is a
+masa.
 
-For a free ergodic probability-measure-preserving action of a countable
-group $\Lambda$ on a standard probability space $X$, Singer showed that every automorphism of the
-associated group-measure-space factor that preserves the canonical masa
-restricts to a measure-preserving transformation of $X$ preserving the orbit
-relation. The kernel of this restriction is described by measurable $\mathbb{T}$-valued $1$-cocycles, with coboundaries corresponding to inner
-automorphisms implemented by unitaries in the masa (Theorems 3.1–3.3
-and 5.1 of {cite}`Singer1955`). Dye introduced the corresponding full
-group (Definition 3.1, pp. 126–127 of {cite}`Dye1959`) and proved that
-every abstract isomorphism between full groups of type II is implemented by
-a weak equivalence (Theorem 2, p. 569 of {cite}`Dye1963`). These results
-were systematized by Feldman and Moore (Theorem 1 of {cite}`FeldmanMoore1977II`); see also {cite}`Krieger1976`. If $M$ is a von Neumann algebra with
-separable predual and a Cartan subalgebra $D$, $\mathrm{Out}^{D}(M)$ is the first cohomology group
-$H^{1}(R,\mathbb{T})$ where $R$ is the equivalence relation associated with $D\subseteq M$. The outer automorphism groups of ergodic equivalence
-relations have been computed in a number of cases; see for instance {cite}`Furman2005`. The Polish topologies of full groups and of their
-normalisers are discussed in {cite}`Kechris2010,KittrellTsankov2010`.
+For a free ergodic probability-measure-preserving action of a countable group $\Lambda$ on a
+standard probability space $X$, every automorphism of the associated group-measure-space factor
+that preserves the canonical masa restricts to a measure-preserving transformation of $X$
+preserving the orbit relation. The kernel of this restriction is described by measurable
+$\mathbb{T}$-valued $1$-cocycles, with coboundaries corresponding to inner automorphisms
+implemented by unitaries in the masa. If $M$ is a von Neumann algebra with separable predual and
+a Cartan subalgebra $D$, $\mathrm{Out}^{D}(M)$ is the first cohomology group
+$H^{1}(R,\mathbb{T})$ where $R$ is the equivalence relation associated with $D\subseteq M$.
 
-The C*-algebraic counterpart of the Feldman–Moore description is provided
-by Kumjian's theory of C*-diagonals and Renault's reconstruction theorem.
-Kumjian showed that the automorphisms of a C*-algebra with a C*-diagonal
-that commute with the diagonal conditional expectation, and in particular
-those fixing the diagonal pointwise, are induced by automorphisms of the
-associated twist (Corollary 3.4 of {cite}`Kumjian1986`). Taylor
-obtained the corresponding twist description for essential Cartan
-subalgebras (Theorem 5.10 of {cite}`Taylor2025`). For the reduced
-C*-algebra of an effective étale groupoid $G$, building on Proposition 5.7 of {cite}`Matui2012`, Komura identified the group of
-automorphisms preserving $C_{0}(G^{(0)})$ setwise with the semidirect
-product $\mathrm{Aut}(G)\ltimes Z^1(G;\mathbb{T})$ of the groupoid
-automorphisms and the continuous circle-valued $1$-cocycles, the cocycles
-corresponding to the automorphisms fixing $C_{0}(G^{(0)})$ pointwise (Corollaries 2.2.2 and 2.2.6 of {cite}`Komura2026Homomorphisms`), Theorem 1.5.7 of {cite}`Komura2025`. These descriptions provide a groupoid interpretation of
-the pointwise and setwise groups above; the comparison proofs below
-are operator-algebraic and do not require a splitting of either group.
+The C*-algebraic counterpart of this description is provided by C*-diagonals and twists
+({prf:ref}`thm-renault-cartan` and {prf:ref}`prop-cstar-diagonal`). The automorphisms of a
+C*-algebra with a C*-diagonal that commute with the diagonal conditional expectation, and in
+particular those fixing the diagonal pointwise, are induced by automorphisms of the associated
+twist. For the reduced C*-algebra of an effective étale groupoid $G$, the group of automorphisms
+preserving $C_{0}(G^{(0)})$ setwise is the semidirect product
+$\mathrm{Aut}(G)\ltimes Z^1(G;\mathbb{T})$ of the groupoid automorphisms and the continuous
+circle-valued $1$-cocycles, the cocycles corresponding to the automorphisms fixing
+$C_{0}(G^{(0)})$ pointwise. These descriptions provide a groupoid interpretation of the
+pointwise and setwise groups above; the comparison proofs below are operator-algebraic and do
+not require a splitting of either group.
 
-The setwise stabiliser $\mathrm{Aut}(A|B)$ is also the natural home of the
-rigidity theorems that express isomorphisms carrying a distinguished masa
-onto another in dynamical terms. Arveson encoded conjugacy of ergodic measure-preserving
-automorphisms of the unit interval by unitary equivalence of associated
-non-selfadjoint operator algebras (Theorem 1.8 of {cite}`Arveson1967`).
-Giordano, Putnam, and Skau characterised strong orbit equivalence of Cantor
-minimal systems by crossed-product isomorphism
-(Theorem 2.1 of {cite}`GiordanoPutnamSkau1995`); this is the contrasting
-diagonal-free statement, in which no preservation of the canonical masa is
-required. Boyle
-and Tomiyama characterised the existence of an isomorphism $C(X)\rtimes
-_{\varphi }\mathbb{Z}\cong C(Y)\rtimes _{\psi }\mathbb{Z}$ carrying $C(X)$
-onto $C(Y)$, for topologically free homeomorphisms of compact Hausdorff
-spaces, by decompositions of $X$ and $Y$ into invariant clopen pieces
-on which the homeomorphisms are conjugate or conjugate to each other's
-inverse. For Cantor minimal systems this reduces to flip conjugacy
-(Theorem 3.6 of {cite}`BoyleTomiyama1998`). Matsumoto characterised topological
-orbit equivalence of one-sided topological Markov shifts, for $\{0,1\}$-matrices $A$ and $B$ such that $A$, $B$, $A^{\mathrm{t}}$ and $B^{\mathrm{t}}$ satisfy condition (I), by the existence of an isomorphism of
-Cuntz–Krieger algebras carrying the canonical masa onto the canonical masa
-(Theorem 1.1 of {cite}`Matsumoto2010`); Matsumoto and Matui obtained the
-corresponding characterisation of *continuous* orbit equivalence for
-irreducible non-permutation matrices (Theorem 2.3 of {cite}`MatsumotoMatui2014`).
-Li obtained the analogous
-characterisation for topologically free actions of countable groups, as the
-topological analogue of the theorems of Singer and Feldman–Moore {cite}`Li2018`, Brownlowe, Carlsen, and Whittaker treated graph
-C*-algebras {cite}`BrownloweCarlsenWhittaker2017`, and Carlsen, Ruiz, Sims, and
-Tomforde proved that if $(G_i,c_i)$ are $\Lambda$-graded second-countable
-locally compact Hausdorff étale groupoids, where $\Lambda$ is discrete
-and $e$ is its identity, and $\mathrm{Iso}(c_i^{-1}(e))^{\circ}$ is
-torsion-free and abelian, then an equivariant diagonal-preserving
-isomorphism between their reduced groupoid C*-algebras induces a graded
-groupoid isomorphism (Theorem 6.2 of {cite}`CarlsenRuizSimsTomforde2021`). The
-proof of the supporting isotropy lemma (Lemma 5.2 of {cite}`CarlsenRuizSimsTomforde2021`) was corrected in {cite}`CarlsenDuwenigRuizSims2025`. For uniform Roe algebras, whose diagonal $\ell
-^{\infty }(X)$ is a Cartan subalgebra {cite}`WhiteWillett2020`, isomorphisms
-carrying the diagonal onto the diagonal are implemented by bijective coarse
-equivalences; see {cite}`SpakulaWillett2013,WhiteWillett2020`, and {cite}`BragaFarah2021,BaudierBragaFarahKhukhroVignatiWillett2022` for rigidity without any
-assumption on the diagonal.
+The setwise stabiliser $\mathrm{Aut}(A|B)$ is also the natural home of the rigidity theorems
+that express isomorphisms carrying a distinguished masa onto another in dynamical terms. Two
+Cantor minimal systems are strongly orbit equivalent if and only if their crossed products are
+isomorphic; this is the contrasting diagonal-free statement, in which no preservation of the
+canonical masa is required. An isomorphism
+$C(X)\rtimes
+_{\varphi }\mathbb{Z}\cong C(Y)\rtimes _{\psi }\mathbb{Z}$ carrying $C(X)$ onto
+$C(Y)$ exists, for topologically free homeomorphisms of compact Hausdorff spaces, if and only if
+there are decompositions of $X$ and $Y$ into invariant clopen pieces on which the homeomorphisms
+are conjugate or conjugate to each other's inverse. For Cantor minimal systems this reduces to
+flip conjugacy. For $\{0,1\}$-matrices $A$ and $B$ such that $A$, $B$, $A^{\mathrm{t}}$ and
+$B^{\mathrm{t}}$ satisfy condition (I), the one-sided topological Markov shifts are
+topologically orbit equivalent if and only if there is an isomorphism of the Cuntz–Krieger
+algebras carrying the canonical masa onto the canonical masa. If $(G_i,c_i)$ are
+$\Lambda$-graded second-countable locally compact Hausdorff étale groupoids, where $\Lambda$ is
+discrete and $e$ is its identity, and $\mathrm{Iso}(c_i^{-1}(e))^{\circ}$ is torsion-free and
+abelian, then an equivariant diagonal-preserving isomorphism between their reduced groupoid
+C*-algebras induces a graded groupoid isomorphism. For uniform Roe algebras, whose diagonal
+$\ell
+^{\infty }(X)$ is a Cartan subalgebra, isomorphisms carrying the diagonal onto the
+diagonal are implemented by bijective coarse equivalences.
 
 (sec-dlc-inner-exactness)=
 ## Outer derivations and exact reference twists
@@ -2428,10 +2354,9 @@ automorphism length.
 (sec-dlc-exact-twists-and-inner-exact-groupoids)=
 ### Exact twists and inner exact groupoids
 
-Inner exactness of groupoids ({prf:ref}`def-gex-exact`; see also
-Section 2 of {cite}`BrixCarlsenSims2024`) has the following twisted version.
+Inner exactness of groupoids ({prf:ref}`def-gex-exact`) has the following twisted version.
 
-:::{prf:definition} Definition 6.1 of {cite}`LupiniNormalizer2026`
+:::{prf:definition}
 :label: def-dlc-exact-twist
 
 Let $G$ be a locally compact Hausdorff étale
@@ -2453,7 +2378,7 @@ Recall that $G$ is *residually topologically principal* if $G|_F$ is
 topologically principal for every closed invariant subset $F\subseteq
 G^{(0)}$. For second-countable locally compact Hausdorff étale
 groupoids this is equivalent to *strong effectiveness*, namely
-effectiveness of every such reduction (Proposition 3.6 of {cite}`Renault2008`). Principality implies residual topological
+effectiveness of every such reduction. Principality implies residual topological
 principality. Residual topological principality is the exact freeness
 hypothesis needed below to retain the ideal-intersection property in every
 quotient.
@@ -2462,7 +2387,7 @@ There is also an intrinsic formulation of the joint groupoid hypothesis.
 Recall that, if $I\triangleleft A$ and $q_I:A\rightarrow A/I$ is the
 quotient map, then $q_I(D)$ is canonically isomorphic to $D/(I\cap D)$.
 
-:::{prf:proposition} Cartan-pair characterisation, Proposition 6.2 of {cite}`LupiniNormalizer2026`
+:::{prf:proposition} Cartan-pair characterisation
 :label: prop-dlc-residually-cartan-characterization
 
 Let $(A,D)$ be a separable
@@ -2500,12 +2425,13 @@ $$
 A/I_U\cong C_r^{\ast}(G|_F;\Sigma|_F).
 $$
 
-The image $I/I_U$ has zero intersection with $C_0(F)$: if an element of $(I/I_U)\cap C_0(F)$ is represented both by $a\in I$ and by $e\in D$, then $a-e\in I_U\subseteq I$, so $e\in I\cap D=C_0(U)$ and the image of $e$ in $C_0(F)$ is zero. Since $G|_F$ is topologically principal, the twisted
-ideal-intersection theorem (Theorem 6.3 of {cite}`Armstrong2022`) gives $I/I_U=0$. (Armstrong's theorem is
-stated in terms of the reduced algebra of the interior of the isotropy;
-topological principality of $G|_F$ makes that interior the unit space $F$,
-which yields exactly the ideal-intersection statement used here.)
-Consequently $I=I_U$, proving {eq}`eq-dlc-residually-cartan-ideal-generation`.
+The image $I/I_U$ has zero intersection with $C_0(F)$: if an element of $(I/I_U)\cap C_0(F)$ is
+represented both by $a\in I$ and by $e\in D$, then $a-e\in I_U\subseteq I$, so
+$e\in I\cap D=C_0(U)$ and the image of $e$ in $C_0(F)$ is zero. Since $G|_F$ is topologically
+principal, the twisted ideal-intersection theorem gives $I/I_U=0$. (That theorem is stated in
+terms of the reduced algebra of the interior of the isotropy; topological principality of $G|_F$
+makes that interior the unit space $F$, which yields exactly the ideal-intersection statement
+used here.) Consequently $I=I_U$, proving {eq}`eq-dlc-residually-cartan-ideal-generation`.
 Moreover,
 
 $$
@@ -2513,11 +2439,11 @@ $$
 $$
 
 which is a Cartan pair by residual topological principality and the standard
-twisted-groupoid construction (Proposition 3.6 and Theorem 4.2 of {cite}`Renault2008`).
+twisted-groupoid construction.
 
 Conversely, suppose that every proper quotient pair is Cartan. Given a
 proper ideal $I\triangleleft A$, set $K:=\langle I\cap D\rangle_A\subseteq I$. The ideal $I/K$ of $A/K$ has zero intersection with $q_K(D)$. Every Cartan
-inclusion has the ideal-intersection property (Remark 4.5 of {cite}`BrownFullerPittsReznikoff2024`); hence $I/K=0$, and {eq}`eq-dlc-residually-cartan-ideal-generation` follows.
+inclusion has the ideal-intersection property; hence $I/K=0$, and {eq}`eq-dlc-residually-cartan-ideal-generation` follows.
 
 Now let $U\subseteq G^{(0)}$ be open and invariant. The cases $U=\varnothing$
 and $U=G^{(0)}$ are immediate, so assume otherwise, let $F:=G^{(0)}\setminus
@@ -2526,46 +2452,36 @@ intersection $C_0(U)$ with $D$. The ideal-generation formula therefore
 identifies this kernel with $\langle C_0(U)\rangle_A$, which is the image of
 $C_r^{\ast}(G|_U;\Sigma|_U)$. This proves exactness of the fixed twist $\Sigma$. It also identifies the quotient pair with the pair of the reduction
 to $F$. By hypothesis its diagonal is a masa, so $G|_F$ is effective by
-Renault's masa criterion (Theorem 4.2 of {cite}`Renault2008`), and
-hence topologically principal in the present second-countable Hausdorff étale setting (Proposition 3.6 of {cite}`Renault2008`). Since $F$ was
+{eq}`eq-dlc-effective-cartan-characterization`, and
+hence topologically principal in the present second-countable Hausdorff étale setting. Since $F$ was
 arbitrary, $G$ is residually topologically principal.
 :::
 
-In the terminology of Kwaśniewski–Meyer, the equivalent conditions say
-that the commutative inclusion $(A,D)$ is *residually Cartan*. Their
-inverse-semigroup formulation gives the same characterisation through
-exactness, residual aperiodicity, and separation of ideals; see Example 4.18, Theorems 5.8–5.9, Proposition 5.12, and Corollary 5.14 of {cite}`KwasniewskiMeyer2023`. For comparison, quotients by regular ideals of an
-arbitrary Cartan inclusion are again Cartan (Theorem 4.8 of {cite}`BrownFullerPittsReznikoff2024`); the proposition above promotes this to all ideals
-under the residual hypothesis. The quotient-masa clause is essential: ideal
-separation alone does not force the closed invariant reductions of $G$ to be
+The commutative inclusion $(A,D)$ is *residually Cartan* if it satisfies the equivalent
+conditions of {prf:ref}`prop-dlc-residually-cartan-characterization`. For comparison, quotients
+by regular ideals of an arbitrary Cartan inclusion are again Cartan; the proposition above
+promotes this to all ideals under the residual hypothesis. The quotient-masa clause is
+essential: ideal separation alone does not force the closed invariant reductions of $G$ to be
 effective.
 
-Inner exactness was introduced by Anantharaman–Delaroche in connection with
-the weak-containment problem (Definition 2.6 of {cite}`AnantharamanDelaroche2021`). It is weaker than
-Kirchberg–Wassermann exactness: every exact groupoid is inner exact, and
-the class also contains all amenable and all minimal groupoids (Examples 2.8 of {cite}`AnantharamanDelaroche2021`); partial transformation
-groupoids of exact discrete groups provide further examples (Section 2 of {cite}`BrixCarlsenSims2024`). The condition is now a standard hypothesis in results
-on ideal structure and pure infiniteness (Theorem 3.10 and Section 4 of {cite}`BonickeLi2020`), as well as in ideal-sandwiching and parametrisation
-results (Lemma 3.4 and Theorem 3.7 of {cite}`BrixCarlsenSims2024`).
+Inner exactness is weaker than Kirchberg–Wassermann exactness: every exact groupoid is inner
+exact, and the class also contains all amenable and all minimal groupoids; partial
+transformation groupoids of exact discrete groups provide further examples.
 
-Exactness of a chosen twist is the condition isolated in Examples 4.18–4.19 of {cite}`KwasniewskiMeyer2023`. We deliberately do not
-identify it with inner exactness of the underlying groupoid. What is known
-uniformly is that Kirchberg–Wassermann exactness makes every separable Fell
-bundle, and hence every twist in the present second-countable setting, exact
-(Theorem 4.14 and Corollary 4.15 of {cite}`LaLonde2019`). The same
-is true for separable Fell bundles over amenable groupoids, and hence for
-the twists considered here, since amenability passes to invariant reductions
-and makes full and reduced Fell-bundle algebras agree (Example 4.32 of {cite}`KwasniewskiMeyer2023`). Thus the ideal-theoretic statements below may be
-read either for one fixed exact twist or, uniformly over all twists, under
-Kirchberg–Wassermann exactness or amenability. In statements that also
-assume residual topological principality, that hypothesis is retained in
-either reading. This distinction is essential: the cited Fell-bundle theorem
-does not promote bare untwisted inner exactness to exactness of an arbitrary
-twist. The main length theorem uses a different route: after proving its
-conclusion for one exact reference twist, we transfer the diagonal APE
-property and absolute derivation vanishing to every twist. In particular,
-{prf:ref}`cor-dlc-inner-exact-reference-twist` will use untwisted inner
-exactness without asserting exactness of the chosen twist.
+We deliberately do not identify exactness of a chosen twist with inner exactness of the
+underlying groupoid. What is known uniformly is that Kirchberg–Wassermann exactness makes every
+separable Fell bundle, and hence every twist in the present second-countable setting, exact. The
+same is true for separable Fell bundles over amenable groupoids, and hence for the twists
+considered here, since amenability passes to invariant reductions and makes full and reduced
+Fell-bundle algebras agree. Thus the ideal-theoretic statements below may be read either for one
+fixed exact twist or, uniformly over all twists, under Kirchberg–Wassermann exactness or
+amenability. In statements that also assume residual topological principality, that hypothesis
+is retained in either reading. This distinction is essential: the result on Fell bundles does
+not promote bare untwisted inner exactness to exactness of an arbitrary twist. The main length
+theorem uses a different route: after proving its conclusion for one exact reference twist, we
+transfer the diagonal APE property and absolute derivation vanishing to every twist. In
+particular, {prf:ref}`cor-dlc-inner-exact-reference-twist` will use untwisted inner exactness
+without asserting exactness of the chosen twist.
 
 (sec-dlc-summable-central)=
 ### Summable and central sequences
@@ -2577,10 +2493,9 @@ $C$ is a bounded sequence $(x_{n})$ such that $\Vert \lbrack x_{n},c]\Vert
 *trivial* if $\lim_{n}\mathrm{dist}(x_{n},ZC)=0$.
 
 We first collect the ideal-theoretic consequences that will allow the
-central-sequence arguments of Akemann–Pedersen {cite}`AkemannPedersen1979`
-and Elliott {cite}`Elliott1977` to be performed inside the diagonal.
+central-sequence arguments behind {prf:ref}`thm-dal-aep` to be performed inside the diagonal.
 
-:::{prf:lemma} Lemma 6.3 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-inner-exact-diagonal-ideals
 
 Let
@@ -2643,8 +2558,7 @@ combinations of elements of a tail of it. Starting from an approximate
 identity contained in the closed convex subset $C_{0}(U)_{+}$ of $I$, all
 such convex combinations again lie in $C_{0}(U)$, so the resulting
 quasicentral approximate identity stays inside $I\cap D_C=C_{0}(U)$.
-Separability allows a sequence to be chosen. This is the same
-Day–Akemann–Pedersen argument used in Lemma 1.1 of {cite}`AkemannPedersen1979`.
+Separability allows a sequence to be chosen.
 
 For (4), apply the order-lifting property (AP1) (see also the paragraph before
 the proof of {prf:ref}`thm-dlc-inner-exact-diagonal-derivation-zero` below, which recalls it)
@@ -2712,7 +2626,7 @@ sequences, which are nontrivial when the canonical unit-space algebra is a
 masa. Its proof includes the case where every orbit is finite; this point
 will be important below.
 
-:::{prf:lemma} Lemma 6.4 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-diagonal-slow-functions
 
 Let $G$ be a second-countable locally
@@ -2868,8 +2782,9 @@ which proves {eq}`eq-dlc-slow-functions-nontrivial`.
 (sec-dlc-diagonal-ape-and-outer-derivations)=
 ### Diagonal APE and outer derivations
 
-We use a relative form of the Akemann–Pedersen–Elliott (APE) property from
-Section 8 of {cite}`LupiniDerivationLength2026v3`. A subset $Y\subseteq (0,1)^{\mathbb{N}}$ is *well-separated* if there is a $\theta >0$ such that
+We use a relative form of the Akemann–Pedersen–Elliott (APE) property of
+{prf:ref}`def-dal-ape-property`. A subset $Y\subseteq (0,1)^{\mathbb{N}}$ is *well-separated* if
+there is a $\theta >0$ such that
 
 $$
 \Vert \boldsymbol{t}-\boldsymbol{s}\Vert _{\infty }\geq \theta
@@ -2877,7 +2792,7 @@ $$
 
 for all distinct $\boldsymbol{t},\boldsymbol{s}\in Y$.
 
-:::{prf:definition} Definition 6.5 of {cite}`LupiniNormalizer2026`
+:::{prf:definition}
 :label: def-dlc-diagonal-ape
 
 Let $A$ be a separable unital C*-algebra, let $B\subseteq A$ be a masa, and let $\boldsymbol{c}=(c_{j})$ be dense in $\mathrm{Ball}(A)$. A sequence $\boldsymbol{x}=(x_{n})$ in $B_{+}$ is a *diagonal APE sequence for $\boldsymbol{c}$* if
@@ -2908,7 +2823,7 @@ sequence for $\boldsymbol{c}$.
 The next lemma justifies the definition and records the relative coset
 calculation used below.
 
-:::{prf:lemma} Lemma 6.6 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-diagonal-ape-family
 
 Let $A$ be a separable unital C*-algebra,
@@ -2980,7 +2895,7 @@ This proves (3).
 We shall use two concrete ways of verifying the separation clause in
 {prf:ref}`def-dlc-diagonal-ape`.
 
-:::{prf:lemma} Lemma 6.7 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-diagonal-ape-separation
 
 Let $A$ be a separable unital
@@ -3077,10 +2992,10 @@ This is an uncountable separated subset of the separable algebra $B$, again
 a contradiction.
 :::
 
-The following is the diagonal counterpart of the APE lifting argument in
-Lemma 8.10 of {cite}`LupiniDerivationLength2026v3`.
+The following is the diagonal counterpart of the APE lifting argument of
+{prf:ref}`lem-dal-lifting`.
 
-:::{prf:lemma} Lemma 6.8 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-diagonal-ape-lifting
 
 Let $(A,B)$ be a Cartan pair satisfying the
@@ -3124,7 +3039,7 @@ same property upstairs.
 
 The point of the diagonal APE property is the following
 descriptive-set-theoretic obstruction. It is the relative version of the APE
-argument in Section 8 of {cite}`LupiniDerivationLength2026v3`. Recall that an
+argument behind {prf:ref}`thm-la-der-dichotomy`. Recall that an
 equivalence relation $F$ on a Polish space $Y$ is $c_{0}$-*orthogonal*
 if for every Borel map
 
@@ -3132,12 +3047,12 @@ $$
 f:(0,1)^{\mathbb{N}}\longrightarrow Y
 $$
 
-which sends $c_{0}$-equivalent parameters to $F$-equivalent points, there is
-an uncountable well-separated set $S\subseteq \left( 0,1\right) ^{\mathbb{N}}$ such that $f\left( S\right)$ is contained in a single $F$-class; see
-Section 3 of {cite}`LupiniDerivationLength2026v3`. We write $E_{0}$ for tail
-equivalence on $2^{\mathbb{N}}$ and $E_{0}^{\mathbb{N}}$ for its countable
-product. Given a Polish subgroup $N$ of a Polish group $G$, we let $E_{N}^{G}$ be the coset relation of $N$ in $G$. In particular, for
-automorphisms $\alpha ,\beta$ of $A$ fixing $B$,
+which sends $c_{0}$-equivalent parameters to $F$-equivalent points, there is an uncountable
+well-separated set $S\subseteq \left( 0,1\right) ^{\mathbb{N}}$ such that $f\left( S\right)$ is
+contained in a single $F$-class ({prf:ref}`def-dal-c0-orthogonal`). We write $E_{0}$ for tail
+equivalence on $2^{\mathbb{N}}$ and $E_{0}^{\mathbb{N}}$ for its countable product. Given a
+Polish subgroup $N$ of a Polish group $G$, we let $E_{N}^{G}$ be the coset relation of $N$ in
+$G$. In particular, for automorphisms $\alpha ,\beta$ of $A$ fixing $B$,
 
 $$
 \begin{aligned}
@@ -3149,7 +3064,7 @@ A\right) \\
 \end{aligned}
 $$
 
-:::{prf:proposition} Proposition 6.9 of {cite}`LupiniNormalizer2026`
+:::{prf:proposition}
 :label: prop-dlc-diagonal-ape-complexity
 
 Let $A$ be a separable unital
@@ -3197,10 +3112,9 @@ $$
 \alpha_{\boldsymbol{t}}\alpha_{\boldsymbol{s}}^{-1}\in \mathrm{Inn}^{B}(A)\subseteq\mathrm{Inn}(A|B),
 $$
 
-whereas the defining separation property supplies, in every uncountable
-well-separated set of parameters, a pair whose difference is not even in $\mathrm{Inn}(A|B)$. Thus the map witnesses failure of $c_0$-orthogonality
-for both coset relations. The consequence of Shani's Dichotomy Theorem
-recorded in Corollary 3.3 of {cite}`LupiniDerivationLength2026v3` gives both
+whereas the defining separation property supplies, in every uncountable well-separated set of
+parameters, a pair whose difference is not even in $\mathrm{Inn}(A|B)$. Thus the map witnesses
+failure of $c_0$-orthogonality for both coset relations. {prf:ref}`cor-dal-shani` gives both
 displayed automorphism reductions.
 
 For the derivation assertion, put
@@ -3226,9 +3140,8 @@ $$
 contrary to the APE separation clause for a suitable pair in every
 uncountable well-separated set. Thus the derivation relation is not $c_0$-orthogonal, and the same dichotomy gives the third reduction.
 
-Finally, $E_0^{\mathbb{N}}$ has exact potential complexity $\boldsymbol{\Pi}_3^0$ (Proposition 4.14 of {cite}`Lupini2024Heart`); see also Lemma 5.7 of {cite}`LupiniJEMS2026`. The coset relation of a $\boldsymbol{\Sigma}_3^0$ Polish subgroup of an arbitrary Polish group is
-potentially $\boldsymbol{\Sigma}_3^0$
-(Amended Theorem 3.3 of {cite}`LupiniErratum2026`).
+Finally, $E_0^{\mathbb{N}}$ has exact potential complexity $\boldsymbol{\Pi}_3^0$. The coset relation of a $\boldsymbol{\Sigma}_3^0$ Polish subgroup of an arbitrary Polish group is
+potentially $\boldsymbol{\Sigma}_3^0$.
 The two automorphism kernels are therefore not
 $\boldsymbol{\Sigma}_3^0$. Since every phantom length below $1$ has
 denominator in $\boldsymbol{\Sigma}_3^0$, this proves
@@ -3240,7 +3153,7 @@ in $\Gamma_{3/2-\varepsilon}\setminus\Gamma_1
 $\boldsymbol{\Sigma}_3^0$.
 :::
 
-:::{prf:lemma} The bounded real-cocycle dictionary, Lemma 6.10 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma} The bounded real-cocycle dictionary
 :label: lem-dlc-bounded-real-cocycle-dictionary
 
 Let $(A,D)=(C_r^*(G;\Sigma),C(X))$ be the Weyl realisation of a separable unital Cartan pair.
@@ -3285,7 +3198,7 @@ with $D$ and therefore lies in $D$. The norm comparison proves the last
 assertion.
 :::
 
-:::{prf:lemma} Monotone approximation of a bounded cocycle, Lemma 6.11 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma} Monotone approximation of a bounded cocycle
 :label: lem-dlc-monotone-bounded-cocycle-approximation
 
 Let $G$ be a
@@ -3338,7 +3251,7 @@ $$
 which proves summability.
 :::
 
-:::{prf:lemma} Separation from a bounded image, Lemma 6.12 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma} Separation from a bounded image
 :label: lem-dlc-bounded-image-separation
 
 Let $T:E\to F$ be a bounded linear map between real Banach spaces.
@@ -3367,7 +3280,7 @@ Completeness of $E$ and continuity of $T$ give
 $T(\sum_n e_n)=f$. Thus $T$ is surjective, a contradiction.
 :::
 
-:::{prf:proposition} Relative outer derivations give diagonal APE, Proposition 6.13 of {cite}`LupiniNormalizer2026`
+:::{prf:proposition} Relative outer derivations give diagonal APE
 :label: prop-dlc-relative-outer-diagonal-ape
 
 Let $(A,D)$ be a separable
@@ -3445,8 +3358,7 @@ $$
 \sum_{j\in M\setminus\{k\}}f_k(j)<\eta\qquad(k\in M).
 $$
 
-This is a special case of Lemma 1.1, p. 16 of {cite}`Rosenthal1970`. Here
-one can see the selection directly. Partition an infinite set $S$ into
+The selection can be seen directly. Partition an infinite set $S$ into
 infinitely many infinite pieces. If each piece contains an index $k$ for
 which the $f_k$-mass of its complement in $S$ is less than $\eta$, select
 one such index from each piece. Otherwise restrict to a piece $S^{\prime }$
@@ -3537,7 +3449,7 @@ diagonal APE property holds. Since the dense sequence $(a_j)$ was arbitrary,
 the proposition follows.
 :::
 
-:::{prf:corollary} Relative separability and the additive collapse, Corollary 6.14 of {cite}`LupiniNormalizer2026`
+:::{prf:corollary} Relative separability and the additive collapse
 :label: cor-dlc-relative-elliott-dichotomy
 
 Let $(A,D)$ be a separable unital Cartan pair. The following are equivalent:
@@ -3573,13 +3485,12 @@ $\Gamma_{3/2-\varepsilon}\setminus\Gamma_1
 bounds the corresponding length by $1/2$.
 :::
 
-The equivalence of (1) and (2) is a relative form of Elliott's
-norm-separability theorem for derivations (Section 3 of {cite}`Elliott1977`).
-The proof above also covers outer relative derivations that are norm
-limits of inner derivations: separation is taken from the image of a
-fixed unit ball, not from the whole space of coboundaries.
+The equivalence of (1) and (2) is a relative form of a norm-separability theorem for
+derivations. The proof above also covers outer relative derivations that are norm limits of
+inner derivations: separation is taken from the image of a fixed unit ball, not from the whole
+space of coboundaries.
 
-:::{prf:lemma} Nested diagonal quasicentral approximate identities, Lemma 6.15 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma} Nested diagonal quasicentral approximate identities
 :label: lem-dlc-nested-diagonal-quasicentral-ai
 
 Let $(A,D)$ be a separable
@@ -3612,7 +3523,7 @@ remain in $C^*(h)\subseteq D$, and the standard diagonal selection over a
 dense sequence in $A$ makes them quasicentral. This proves {eq}`eq-dlc-nested-diagonal-quasicentral-ai`.
 :::
 
-:::{prf:proposition} Visible primitive-quotient ideals force diagonal APE, Proposition 6.16 of {cite}`LupiniNormalizer2026`
+:::{prf:proposition} Visible primitive-quotient ideals force diagonal APE
 :label: prop-dlc-primitive-quotient-visibility
 
 Let $(A,D)$ be a separable unital
@@ -3692,7 +3603,7 @@ diagonal APE sequence for $(c_j)$. Since the dense sequence was arbitrary, $(A,D
 {prf:ref}`prop-dlc-diagonal-ape-complexity`.
 :::
 
-:::{prf:lemma} Lemma 6.17 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma}
 :label: lem-dlc-no-derivation
 
 Let $A$ be a separable unital C*-algebra and let
@@ -3707,7 +3618,7 @@ $$ (eq-dlc-no-relative-derivations-half-bound)
 Put $G:=\mathrm{Aut}(A|B)$ and $N:=\mathrm{Inn}(A|B)$. If $\alpha \in G$ and
 $\Vert \alpha -\mathrm{id}_{A}\Vert <1$, then $\delta :=\mathrm{Log}(\alpha
 )$ is a bounded $\ast$-derivation and $\alpha =\mathrm{exp}(\delta )$ by
-Theorem 8.7.7 of {cite}`Pedersen1979`. The convergent power series
+{prf:ref}`thm-kadison-ringrose-log`. The convergent power series
 defining the logarithm shows that $\delta (B)\subseteq B$. Since $B$ is
 commutative, $\delta |_{B}=0$, so $\delta \in \mathrm{aut}(A|B)$ and the
 hypothesis gives $\delta =\mathrm{ad}(k)$ for some $k\in i(B^{\prime }\cap
@@ -3736,10 +3647,10 @@ N=\bigcup_{j}\theta _{j}W_{r}\subseteq \bigcup_{j}\theta _{j}C_{r}\subseteq
 N.
 $$
 
-Thus $N$ is $\boldsymbol{\Sigma }_{2}^{0}$ in $G$, and {eq}`eq-dlc-no-relative-derivations-half-bound` follows from Theorem 2.3 of {cite}`LupiniDerivationLength2026v3`.
+Thus $N$ is $\boldsymbol{\Sigma }_{2}^{0}$ in $G$, and {eq}`eq-dlc-no-relative-derivations-half-bound` follows from {prf:ref}`thm-dal-lupini-complexity`.
 :::
 
-:::{prf:remark} Remark 6.18 of {cite}`LupiniNormalizer2026`
+:::{prf:remark}
 :label: rem-dlc-no-derivation-not-needed
 
 {prf:ref}`lem-dlc-no-derivation` is not needed for {prf:ref}`thm-dlc-inner-exact-diagonal-derivation-zero` below, where the implication from
@@ -3752,14 +3663,13 @@ regularity, or expectation hypothesis.
 Before stating the main theorems of this section we isolate the classical
 inputs on which their proofs rest.
 
-The proofs of {prf:ref}`thm-dlc-diagonal-generation-nonhausdorff-ape` and {prf:ref}`thm-dlc-inner-exact-diagonal-derivation-zero` are diagonal versions of
-arguments of Elliott {cite}`Elliott1977` and Akemann–Pedersen {cite}`AkemannPedersen1979`. Since we apply them inside the distinguished
-diagonal, rather than in the ambient algebra, we state here exactly what is
-imported from those papers; {prf:ref}`lem-dlc-nested-diagonal-quasicentral-ai`
-above is the diagonal form of Elliott's convexification argument (Lemma 6 of {cite}`Elliott1977`). In each item, $C$ denotes a separable
-C*-algebra.
+The proofs of {prf:ref}`thm-dlc-diagonal-generation-nonhausdorff-ape` and
+{prf:ref}`thm-dlc-inner-exact-diagonal-derivation-zero` are diagonal versions of the arguments
+with central sequences behind {prf:ref}`thm-dal-aep`. Since we apply them inside the
+distinguished diagonal, rather than in the ambient algebra, we state here exactly which facts
+are used; they are given without proof. In each item, $C$ denotes a separable C*-algebra.
 
-- (E1) *Best scalar approximants *(Lemma 14 of {cite}`Elliott1977`)*.* Let $C$ be unital with $\mathrm{Prim}(C)$
+- (E1) *Best scalar approximants.* Let $C$ be unital with $\mathrm{Prim}(C)$
   homeomorphic to $\omega +1$, and let $x\in C_{\mathrm{sa}}$. Then there is $z\in ZC_{\mathrm{sa}}$ whose value in each primitive fibre is a best
   scalar approximant to the value of $x$ in that fibre; consequently, writing $\pi _{s}$ for an irreducible representation with kernel $s$,
 
@@ -3767,18 +3677,12 @@ C*-algebra.
   \mathrm{dist}\left( x,ZC\right) =\Vert x-z\Vert =\sup_{s\in \mathrm{Prim}(C)}\ \inf_{\lambda \in \mathbb{R}}\Vert \pi _{s}(x)-\lambda 1\Vert \text{.}
   $$
 
-  Elliott states this for a positive $h\in C$ with $h+s\neq 0$ for every $s\in
-  \mathrm{Prim}(C)$, the approximation being measured after compression by $h$; we use it with $h=1$, which is legitimate since $C$ is unital. It is
-  remarked in Remark 15 of {cite}`Elliott1977` that the lemma extends to
-  every $C$ with separated paracompact primitive spectrum, but only the case
-  of the spectrum $\omega +1$ is needed below, and that is the case actually
-  proved there.
-- (E2) *Reduction to the spectrum *$\omega +1$ (Theorem 16 of {cite}`Elliott1977`)*.* If $C$ is unital with Hausdorff
+- (E2) *Reduction to the spectrum* $\omega +1$. If $C$ is unital with Hausdorff
   primitive spectrum and has an outer bounded $\ast$-derivation, then $C$ has
   a quotient $Q$ which has an outer bounded $\ast$-derivation and whose
   primitive spectrum is homeomorphic to $\omega +1$.
 - (E3) *Reduction to a convergent sequence of isolated
-  points *(Lemma 12 of {cite}`Elliott1977`)*.* Suppose that $\mathrm{Prim}(C)$ is $T_{1}$ but not Hausdorff. Then there are a sequence $\left(
+  points.* Suppose that $\mathrm{Prim}(C)$ is $T_{1}$ but not Hausdorff. Then there are a sequence $\left(
   P_{n}\right)$ of distinct closed separated points of $\mathrm{Prim}(C)$ and
   a set $F\subseteq \mathrm{Prim}(C)$ containing at least two points such that
   the union
@@ -3787,45 +3691,36 @@ C*-algebra.
   S:=\{P_{n}:n\in \mathbb{N}\}\cup F
   $$
 
-  is disjoint and *closed* in $\mathrm{Prim}(C)$, each $P_{n}$ is
-  isolated in $S$, and $F$ is *precisely* the set of limits of every
-  subsequence of $\left( P_{n}\right)$. Elliott's lemma is stated for a
-  locally compact space with a countable basis which is not separated but has
-  a dense set of closed separated points; $\mathrm{Prim}(C)$ is such a space,
-  the density of the separated points being (Proposition 1 of {cite}`Dixmier1961`), a result stated there for the spectrum $\hat{C}$ and
-  applied to $\mathrm{Prim}(C)$ in the proof of Lemma 13 of {cite}`Elliott1977`. Only the following consequence is used below: every
-  point of $F$ is a limit of every subsequence of $\left( P_{n}\right)$. All
-  these properties are inherited by every subsequence of $\left( P_{n}\right)$, and so persist through the further passages to subsequences performed
-  below.
-- (AP1) *Order lifting *(the proof of Lemma 3.4 of {cite}`AkemannPedersen1979`)*.* Let $q:C\rightarrow C/I$ be a quotient map
+  is disjoint and *closed* in $\mathrm{Prim}(C)$, each $P_{n}$ is isolated in $S$, and $F$
+  is *precisely* the set of limits of every subsequence of $\left( P_{n}\right)$. This holds
+  more generally for every locally compact space with a countable basis which is not
+  separated but has a dense set of closed separated points; $\mathrm{Prim}(C)$ is such a
+  space. Only the following consequence is used below: every point of $F$ is a limit of
+  every subsequence of $\left( P_{n}\right)$. All these properties are inherited by every
+  subsequence of $\left( P_{n}\right)$, and so persist through the further passages to
+  subsequences performed below.
+- (AP1) *Order lifting.* Let $q:C\rightarrow C/I$ be a quotient map
   and let $\left( b_{n}\right)$ be a sequence in $\left( C/I\right) _{+}$
   with $\sum_{n\leq N}b_{n}\leq 1$ for every $N$. Then there are $c_{n}\in
   C_{+}$ with $q(c_{n})=b_{n}$ and $\sum_{n\leq N}c_{n}\leq 1$ for every $N$.
-  The statement of that lemma concerns the lifting of central sequences; the
-  order-lifting property is what is established in the course of its proof, on
-  the basis of Pedersen's decomposition theorem {cite}`Pedersen1968Decomposition`.
-- (AP2) *Separated points *(the proof of Lemma 3.6 of {cite}`AkemannPedersen1979`)*.* A convergent sequence of distinct separated
+- (AP2) *Separated points.* A convergent sequence of distinct separated
   points of $\mathrm{Prim}(C)$ admits a subsequence with pairwise disjoint
-  open neighbourhoods in $\mathrm{Prim}(C)$. (Again this is extracted from the
-  proof rather than from the statement of the lemma.)
-- (AP3) *Non-Hausdorff spectra *(the proof of
-  Proposition 3.8 of {cite}`AkemannPedersen1979`)*.* If $\mathrm{Prim}(C)$ is $T_{1}$ but not
+  open neighbourhoods in $\mathrm{Prim}(C)$.
+- (AP3) *Non-Hausdorff spectra.* If $\mathrm{Prim}(C)$ is $T_{1}$ but not
   Hausdorff, then there are a closed subset $F\subseteq \mathrm{Prim}(C)$
   containing at least two points and a sequence $\left( P_{n}\right)$ of
   distinct pairwise separated points of $\mathrm{Prim}(C)$ such that every
-  subsequence of $\left( P_{n}\right)$ converges to every point of $F$. The
-  statement of that proposition is that $\mathrm{Prim}(C)$ is Hausdorff when
-  every derivation of $C$ is inner; the assertion above is what its proof
-  constructs, taking $F$ to be the set of limit points of
-  $\left( P_{n}\right)$, which is the sharper form recorded in (E3);
+  subsequence of $\left( P_{n}\right)$ converges to every point of $F$. A sharper form, in which $F$ is
+  the set of limit points of
+  $\left( P_{n}\right) $, is (E3);
   either form suffices for the argument below.
 
 The first main theorem of this section needs only the diagonal generation of
 ideals, and neither residual topological principality nor an outer
-derivation: it isolates the part of the Akemann–Pedersen argument that the
+derivation: it isolates the part of the argument that the
 diagonal can carry on its own.
 
-:::{prf:theorem} Non-Hausdorff spectra under diagonal ideal generation, Theorem 6.19 of {cite}`LupiniNormalizer2026`
+:::{prf:theorem} Non-Hausdorff spectra under diagonal ideal generation
 :label: thm-dlc-diagonal-generation-nonhausdorff-ape
 
 Let $(A,D)$ be a separable
@@ -3934,10 +3829,11 @@ APE sequence for $(c_j)$. Since the dense sequence was arbitrary, the proof
 is complete.
 :::
 
-We shall also use the two theorems of Akemann–Pedersen that every central
-sequence of a separable unital continuous-trace C*-algebra is trivial (Theorem 2.4 of {cite}`AkemannPedersen1979`), and that every bounded $\ast$-derivation of such an algebra is determined by a multiplier (Theorem 3.9, the implication from (C) to (B) of {cite}`AkemannPedersen1979`);
-for a *unital* algebra, which is the only case we use, multipliers are
-elements and this says that every bounded $\ast$-derivation is inner.
+We shall also use two facts about a separable C*-algebra with continuous trace. If it is unital,
+then every central sequence of it is trivial; this is stated here without proof. Every bounded
+$\ast$-derivation of such an algebra is determined by a multiplier ({prf:ref}`thm-dal-aep`); for
+a *unital* algebra, which is the only case we use, multipliers are elements and this says that
+every bounded $\ast$-derivation is inner.
 
 (sec-dlc-transfer-between-twists-and-the-main-theorem)=
 ### Transfer between twists and the main theorem
@@ -3946,7 +3842,7 @@ The next three lemmas allow us to use an exact reference twist over the Weyl
 groupoid, without assuming exactness of the twist defining the given Cartan
 pair.
 
-:::{prf:lemma} The fixed covered pair is independent of the twist, Lemma 6.20 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma} The fixed covered pair is independent of the twist
 :label: lem-dlc-fixed-pair-twist-independent
 
 Let $G$ be a second-countable
@@ -3981,15 +3877,16 @@ The cocycle law makes this a $\ast$-homomorphism, with inverse $\alpha_{\overlin
 the diagonal unitary that multiplies the coordinate at $\gamma$ by $c(\gamma)$. It therefore preserves the reduced norm and extends to an
 automorphism of $A_\Sigma$ fixing $D$ pointwise.
 
-Conversely, Weyl reconstruction associates to a $D$-fixed automorphism a
-twist automorphism whose induced groupoid automorphism fixes $X$ pointwise;
-see Theorem 5.9 of {cite}`Renault2008`. The induced groupoid
-automorphism is the identity. Indeed, effectiveness and second countability
-make $G$ topologically principal. An arrow with free source is uniquely
-determined by its source and range, so such an arrow is fixed. These arrows
-are dense because the source map is open, and continuity and the Hausdorff
-property give the assertion on all of $G$. On each one-dimensional fibre of $L$, the twist automorphism is thus multiplication by a scalar in $\mathbb{T}$. Local trivialisations show that these scalars form a continuous function $c$ on $G$, and preservation of multiplication is exactly the cocycle
-identity. This recovers the original automorphism as $\alpha_c$.
+Conversely, Weyl reconstruction associates to a $D$-fixed automorphism a twist automorphism
+whose induced groupoid automorphism fixes $X$ pointwise ({prf:ref}`thm-renault-cartan`). The
+induced groupoid automorphism is the identity. Indeed, effectiveness and second countability
+make $G$ topologically principal. An arrow with free source is uniquely determined by its source
+and range, so such an arrow is fixed. These arrows are dense because the source map is open, and
+continuity and the Hausdorff property give the assertion on all of $G$. On each one-dimensional
+fibre of $L$, the twist automorphism is thus multiplication by a scalar in $\mathbb{T}$. Local
+trivialisations show that these scalars form a continuous function $c$ on $G$, and preservation
+of multiplication is exactly the cocycle identity. This recovers the original automorphism as
+$\alpha_c$.
 
 If $a$ is supported on an open bisection, the reduced norm is the supremum
 norm, and hence
@@ -4027,7 +3924,7 @@ which is exactly the stipulated topology on $B^1(G;\mathbb{T})$ and is
 independent of the twist.
 :::
 
-:::{prf:lemma} Diagonal APE is independent of the twist, Lemma 6.21 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma} Diagonal APE is independent of the twist
 :label: lem-dlc-diagonal-ape-twist-independent
 
 Let $G$ be a second-countable
@@ -4106,7 +4003,7 @@ As that dense sequence was arbitrary, $(A_\Sigma,D)$ has the diagonal APE
 property. Interchanging the twists proves the equivalence.
 :::
 
-:::{prf:lemma} Absolute derivation vanishing is independent of the twist, Lemma 6.22 of {cite}`LupiniNormalizer2026`
+:::{prf:lemma} Absolute derivation vanishing is independent of the twist
 :label: lem-dlc-absolute-vanishing-twist-independent
 
 Let $G$ be a
@@ -4116,7 +4013,7 @@ principal étale groupoid with compact unit space $X$. For a twist $\Sigma\to G$
 
 :::{prf:proof}
 Suppose that $\mathrm{out}(A_{\Sigma_0})=0$. The Akemann–Elliott–Pedersen
-decomposition, in the form of Theorem 8.1 of {cite}`LupiniDerivationLength2026v3`,
+decomposition ({prf:ref}`thm-dal-aep`)
 gives
 
 $$
@@ -4139,34 +4036,32 @@ $$
 
 and the corresponding decomposition into twisted reductions for every twist $\Sigma$. The groupoids of these reductions do not depend on the twist.
 
-For each $j$, the groupoid $G|_{X_j}$ is minimal. Otherwise a nonempty
-proper invariant open subset would give a nonzero proper ideal of $C_r^\ast(G|_{X_j};\Sigma_0|_{X_j})=S_j$, a contradiction. It is also
-topologically principal. Hence, for every twist, the canonical unit-space
-subalgebra of its reduced algebra is Cartan and has the ideal-intersection
-property; see Remark 4.5 of {cite}`BrownFullerPittsReznikoff2024`. The intersection of an
-ideal with $C(X_j)$ is an invariant ideal of $C(X_j)$, since it is preserved
-by bisection normalisers. Minimality therefore implies simplicity of $C_r^\ast(G|_{X_j};\Sigma|_{X_j})$ for every $\Sigma$.
+For each $j$, the groupoid $G|_{X_j}$ is minimal. Otherwise a nonempty proper invariant open
+subset would give a nonzero proper ideal of $C_r^\ast(G|_{X_j};\Sigma_0|_{X_j})=S_j$, a
+contradiction. It is also topologically principal. Hence, for every twist, the canonical
+unit-space subalgebra of its reduced algebra is Cartan and has the ideal-intersection property.
+The intersection of an ideal with $C(X_j)$ is an invariant ideal of $C(X_j)$, since it is
+preserved by bisection normalisers. Minimality therefore implies simplicity of
+$C_r^\ast(G|_{X_j};\Sigma|_{X_j})$ for every $\Sigma$.
 
-If $C\neq0$, put $H=G|_{X_C}$. If $H$ were noncompact, {prf:ref}`lem-dlc-diagonal-slow-functions` would give a central sequence of positive
-contractions in $C(X_C)$ whose distance from $ZC$ is at least $1/2$. This
-contradicts triviality of central sequences in a separable continuous-trace
-algebra (Theorem 2.4 of {cite}`AkemannPedersen1979`). Thus $H$ is compact. Each
-source fibre of $H$ is compact and discrete, hence finite, so each orbit is
-finite and closed. Residual topological principality, applied to such a
-closed invariant orbit, forces its isotropy to be trivial. Hence $H$ is
-principal. Compactness also makes it proper, and thus amenable and
-measurewise amenable (Corollary 2.1.17 and Proposition 3.3.5 of {cite}`AnantharamanDelarocheRenault2000`). For every twist over $H$, its full and reduced
-algebras agree by Theorem 1 of {cite}`SimsWilliams2013`; the
-continuous-trace theorem for the full twisted algebra (Theorem 4.2 of {cite}`MuhlyWilliams1992`) therefore shows that its reduced algebra has
-continuous trace.
+If $C\neq0$, put $H=G|_{X_C}$. If $H$ were noncompact,
+{prf:ref}`lem-dlc-diagonal-slow-functions` would give a central sequence of positive
+contractions in $C(X_C)$ whose distance from $ZC$ is at least $1/2$. This contradicts triviality
+of central sequences in a separable continuous-trace algebra. Thus $H$ is compact. Each source
+fibre of $H$ is compact and discrete, hence finite, so each orbit is finite and closed. Residual
+topological principality, applied to such a closed invariant orbit, forces its isotropy to be
+trivial. Hence $H$ is principal. Compactness also makes it proper, and thus amenable and
+measurewise amenable. For every twist over $H$, its full and reduced algebras agree. The full
+twisted algebra of a proper principal groupoid has continuous trace; the reduced algebra
+therefore has continuous trace as well. These two facts are used here without proof.
 
 Consequently, $A_\Sigma$ is a finite direct sum of a unital continuous-trace
-algebra and simple unital algebras for every twist $\Sigma$. Bounded $\ast$-derivations of the continuous-trace summand are inner by Theorem 3.9 of {cite}`AkemannPedersen1979`, and those of each simple summand are inner by Theorem, p. 205 of {cite}`Sakai1968`. Derivations preserve the central
+algebra and simple unital algebras for every twist $\Sigma$. Bounded $\ast$-derivations of the continuous-trace summand are inner by {prf:ref}`thm-dal-aep`, and those of each simple summand are inner by {prf:ref}`thm-simple-derivations`. Derivations preserve the central
 summands, so the finite sum of the implementing elements implements any
 bounded $\ast$-derivation of $A_\Sigma$. This proves $\mathrm{out}(A_\Sigma)=0$. Interchanging the twists proves the assertion.
 :::
 
-:::{prf:theorem} Theorem 6.23 of {cite}`LupiniNormalizer2026`
+:::{prf:theorem}
 :label: thm-dlc-inner-exact-diagonal-derivation-zero
 
 Let $A$ be a separable
@@ -4201,10 +4096,9 @@ $$
 APE property};
 $$ (eq-dlc-inner-exact-diagonal-ape-conclusion)
 
-this is the substantive part of the theorem, and the remaining implications
-will be read off from it. First suppose that the chosen twist $\Sigma$ is
-exact, and assume that $\mathrm{out}(A)\neq 0$. By Renault's groupoid model
-(Theorem 5.9 and Proposition 5.11 of {cite}`Renault2008`), we identify
+this is the substantive part of the theorem, and the remaining implications will be read off
+from it. First suppose that the chosen twist $\Sigma$ is exact, and assume that
+$\mathrm{out}(A)\neq 0$. By the groupoid model of {prf:ref}`thm-renault-cartan`, we identify
 
 $$
 (A,D)=\bigl(C_{r}^{\ast }(G;\Sigma ),C(X)\bigr),\qquad X=G^{(0)}.
@@ -4237,22 +4131,19 @@ $$
 
 and $D_n=e_nD_Q$ is Cartan in $J_n$.
 
-Recall that a separable C*-algebra is *full*, in Elliott's sense, if
-all its central sequences are trivial. Suppose first that infinitely many $J_n$ are not full. The residually topologically principal Weyl groupoid $G_n$
-of such a $J_n$ is not compact. Indeed, a compact residually topologically
-principal étale groupoid is principal: every orbit is finite and closed,
-while topological principality of the reduction to that orbit forces its
-isotropy to be trivial. Compactness would therefore make $G_n$ proper and
-the twisted algebra $J_n$ continuous trace: a compact groupoid is proper,
-hence amenable and therefore measurewise amenable (Corollary 2.1.17 and
-Proposition 3.3.5 of {cite}`AnantharamanDelarocheRenault2000`), so the full and reduced
-twisted algebras agree by Theorem 1 of {cite}`SimsWilliams2013`, and the
-continuous-trace theorem (Theorem 4.2 of {cite}`MuhlyWilliams1992`), which
-concerns the full twisted algebra, then applies. Hence $J_n$ would be full
-by Theorem 2.4 of {cite}`AkemannPedersen1979`, contrary to the choice of $J_n$. {prf:ref}`lem-dlc-diagonal-slow-functions`, applied in each of infinitely
-many such summands, supplies positive diagonal contractions. Choosing one
-term in each summand sufficiently far along its central sequence gives $d_n\in D_n$ such that the commutators with the first $n$ members of a fixed
-dense sequence in $Q$ are at most $2^{-n}$ and
+Recall that a separable C*-algebra is *full* if all its central sequences are trivial. Suppose
+first that infinitely many $J_n$ are not full. The residually topologically principal Weyl
+groupoid $G_n$ of such a $J_n$ is not compact. Indeed, a compact residually topologically
+principal étale groupoid is principal: every orbit is finite and closed, while topological
+principality of the reduction to that orbit forces its isotropy to be trivial. Compactness would
+therefore make $G_n$ proper and the twisted algebra $J_n$ continuous trace: a compact groupoid
+is proper, hence amenable and therefore measurewise amenable, so the full and reduced twisted
+algebras agree, and the continuous-trace theorem, which concerns the full twisted algebra, then
+applies. Hence $J_n$ would be full, contrary to the choice of $J_n$.
+{prf:ref}`lem-dlc-diagonal-slow-functions`, applied in each of infinitely many such summands,
+supplies positive diagonal contractions. Choosing one term in each summand sufficiently far
+along its central sequence gives $d_n\in D_n$ such that the commutators with the first $n$
+members of a fixed dense sequence in $Q$ are at most $2^{-n}$ and
 
 $$
 \inf_{t\in\mathbb{R}}\Vert d_n-te_n\Vert\geq\frac12.
@@ -4273,17 +4164,17 @@ $$
 Q=\left(\bigoplus_{n\leq N}J_n\right)\oplus Q_{\mathrm{tail}},
 $$
 
-where the original outer derivation restricts to each central summand. Its
-restrictions to the simple unital $J_n$ are inner by Theorem, p. 205 of {cite}`Sakai1968`; if its restriction to $Q_{\mathrm{tail}}$ were
-inner as well, the finite direct sum of the implementing elements would
-implement the original derivation on $Q$, a contradiction. We hence replace $Q$ by $Q_{\mathrm{tail}}$ and $D_Q$ by its quotient diagonal. The residually
-topologically principal Weyl groupoid $G_Q$ of the resulting quotient is
-noncompact. Otherwise the compactness argument in the preceding paragraph
-would make $G_Q$ principal and proper, and $Q$ would be a continuous-trace
-algebra: a compact groupoid is topologically amenable and therefore
-measurewise amenable (Corollary 2.1.17 and Proposition 3.3.5 of {cite}`AnantharamanDelarocheRenault2000`), so the full and reduced twisted algebras agree
-by Theorem 1 of {cite}`SimsWilliams2013`, and Theorem 4.2 of {cite}`MuhlyWilliams1992` applies to the full twisted algebra. All derivations
-of $Q$ would then be inner by Theorem 3.9 of {cite}`AkemannPedersen1979`.
+where the original outer derivation restricts to each central summand. Its restrictions to the
+simple unital $J_n$ are inner by {prf:ref}`thm-simple-derivations`; if its restriction to
+$Q_{\mathrm{tail}}$ were inner as well, the finite direct sum of the implementing elements would
+implement the original derivation on $Q$, a contradiction. We hence replace $Q$ by
+$Q_{\mathrm{tail}}$ and $D_Q$ by its quotient diagonal. The residually topologically principal
+Weyl groupoid $G_Q$ of the resulting quotient is noncompact. Otherwise the compactness argument
+in the preceding paragraph would make $G_Q$ principal and proper, and $Q$ would be a
+continuous-trace algebra: a compact groupoid is topologically amenable and therefore measurewise
+amenable, so the full and reduced twisted algebras agree, and the continuous-trace theorem
+applies to the full twisted algebra. All derivations of $Q$ would then be inner by
+{prf:ref}`thm-dal-aep`.
 
 Apply {prf:ref}`lem-dlc-diagonal-slow-functions` to $G_Q$. We obtain a
 nontrivial central sequence $(f_m)$ in $(D_Q)_+$. To pass from distance to
@@ -4387,7 +4278,7 @@ equivalence of (1) and (2). Therefore only the equality alternative can
 occur, which proves {eq}`eq-dlc-inner-exact-diagonal-equal-derivation-length`.
 :::
 
-:::{prf:corollary} Inner exact groupoids and arbitrary twists, Corollary 6.24 of {cite}`LupiniNormalizer2026`
+:::{prf:corollary} Inner exact groupoids and arbitrary twists
 :label: cor-dlc-inner-exact-reference-twist
 
 Let $(A,D)$ be a separable unital
@@ -4400,7 +4291,7 @@ requiring exactness of its chosen Weyl twist.
 The trivial twist is an exact reference twist by inner exactness of $G$.
 :::
 
-:::{prf:remark} Remark 6.25 of {cite}`LupiniNormalizer2026`
+:::{prf:remark}
 :label: rem-dlc-exactness-not-asserted
 
 The theorem and corollary do not assert exactness of the chosen twist or the
@@ -4410,7 +4301,7 @@ cannot be removed even for compact amenable groupoids: {prf:ref}`prop-dlc-reflec
 exact trivial twist for which $\mathrm{out}(A|D)=0\neq\mathrm{out}(A)$.
 :::
 
-:::{prf:remark} Remark 6.26 of {cite}`LupiniNormalizer2026`
+:::{prf:remark}
 :label: rem-dlc-expectation-does-not-diagonalize-ap
 
 The conditional expectation
@@ -4431,7 +4322,7 @@ $$
 E(p_{n})=k_{n}^{-1}1_{M_{k_{n}}}\longrightarrow 0.
 $$
 
-This is why the proofs of {prf:ref}`thm-dlc-diagonal-generation-nonhausdorff-ape` and {prf:ref}`thm-dlc-inner-exact-diagonal-derivation-zero` keep the Akemann–Pedersen
+This is why the proofs of {prf:ref}`thm-dlc-diagonal-generation-nonhausdorff-ape` and {prf:ref}`thm-dlc-inner-exact-diagonal-derivation-zero` keep the
 cutdowns in the diagonal and retain their original uniform fibre-separation
 estimates.
 :::
@@ -4449,16 +4340,16 @@ of a topological space is *regular* if $U=\mathrm{int}(\overline U)$,
 and that a space is *semiregular* if its regular open subsets form a
 basis. An ideal $J$ of a C*-algebra is *regular* if $J=J^{\perp\perp}$,
 where $J^{\perp}=\{a:aJ=Ja=0\}$; the regular ideals of $A$ correspond
-exactly to the regular open subsets of $\mathrm{Prim}(A)$ (Proposition 2.4 of {cite}`BrownFullerPittsReznikoff2024`).
+exactly to the regular open subsets of $\mathrm{Prim}(A)$.
 
-:::{prf:proposition} Diagonal ideal generation, Proposition 6.27 of {cite}`LupiniNormalizer2026`
+:::{prf:proposition} Diagonal ideal generation
 :label: prop-dlc-semiregular-diagonal-ideal-generation
 
 Let $(A,D)$ be a
 separable Cartan pair whose Weyl twist $\Sigma\rightarrow G$ is exact in the
 sense of {prf:ref}`def-dlc-exact-twist`; this holds, for instance,
-whenever $A$ is nuclear, since the Weyl groupoid is then amenable (Theorem 5.4 of {cite}`Takeishi2014`) and every twist over an amenable
-groupoid is exact (Example 4.32 of {cite}`KwasniewskiMeyer2023`). Suppose that $\mathrm{Prim}(A)$ is semiregular. Then every ideal $I\triangleleft A$ is
+whenever $A$ is nuclear, since the Weyl groupoid is then amenable and every twist over an amenable
+groupoid is exact. Suppose that $\mathrm{Prim}(A)$ is semiregular. Then every ideal $I\triangleleft A$ is
 generated by its intersection with the diagonal:
 
 $$
@@ -4482,22 +4373,23 @@ $$
 J=\langle J\cap D\rangle_A.
 $$ (eq-dlc-regular-ideal-diagonal-generation)
 
-The Cartan inclusion $D\subseteq A$ is regular, has the ideal-intersection
-property (Remark 4.5 of {cite}`BrownFullerPittsReznikoff2024`), and its conditional
-expectation $E$ is faithful and invariant under every normaliser (Examples 3.15(ii)(b) of {cite}`BrownFullerPittsReznikoff2024`). By Theorem 3.24 of {cite}`BrownFullerPittsReznikoff2024`, $J=J_K$, where $K:=J\cap D$ and
+The Cartan inclusion $D\subseteq A$ is regular, has the ideal-intersection property, and its
+conditional expectation $E$ is faithful and invariant under every normaliser. For such an
+inclusion $J=J_K$, where $K:=J\cap D$ and
 
 $$
 J_K:=\{a\in A:E(a^{\ast}a)\in K\}.
 $$
 
-Since $K$ is an ideal of $D$ preserved by every normaliser, $K=C_0(U)$ for
-an open invariant subset $U\subseteq G^{(0)}$; put $F:=G^{(0)}\setminus U$.
-By Proposition 5.4 of {cite}`BrownFullerPittsReznikoff2024`, $J_K$ is the kernel of the
+This description of regular ideals is used here without proof.
+
+Since $K$ is an ideal of $D$ preserved by every normaliser, $K=C_0(U)$ for an open invariant
+subset $U\subseteq G^{(0)}$; put $F:=G^{(0)}\setminus U$. Then $J_K$ is the kernel of the
 restriction homomorphism $C_r^{\ast}(G;\Sigma)\rightarrow
-C_r^{\ast}(G|_F;\Sigma|_F)$, and exactness of $\Sigma$ identifies this
-kernel with $C_r^{\ast}(G|_U;\Sigma|_U)=\langle C_0(U)\rangle_A$. This
-proves {eq}`eq-dlc-regular-ideal-diagonal-generation`. When $A$ is nuclear, {eq}`eq-dlc-regular-ideal-diagonal-generation` is
-Brown–Fuller–Pitts–Reznikoff's regular-ideal theorem (Proposition 6.3 of {cite}`BrownFullerPittsReznikoff2024`); compare Theorem 5.6 and Remark 5.8 of {cite}`BrownFullerPittsReznikoff2024`.
+C_r^{\ast}(G|_F;\Sigma|_F)$, and
+exactness of $\Sigma$ identifies this kernel with
+$C_r^{\ast}(G|_U;\Sigma|_U)=\langle C_0(U)\rangle_A$. This proves
+{eq}`eq-dlc-regular-ideal-diagonal-generation`.
 
 Now let $I\triangleleft A$ and let $O_I\subseteq\mathrm{Prim}(A)$ be the
 open subset corresponding to $I$. By semiregularity, $O_I$ is the union of
@@ -4519,9 +4411,9 @@ q_I(D)=0$, then $L\cap D=I\cap D$. Applying {eq}`eq-dlc-semiregular-diagonal-ide
 
 The last conclusion does not assert that $q_I(D)$ is a masa, or that the
 quotient inclusion is Cartan. Indeed, quotient maximal abelianness can fail
-for a nonregular ideal even when the original Cartan pair is nuclear (Example 4.6 of {cite}`BrownFullerPittsReznikoff2024`).
+for a nonregular ideal even when the original Cartan pair is nuclear.
 
-:::{prf:corollary} Semiregular non-Hausdorff spectra force the first level, Corollary 6.28 of {cite}`LupiniNormalizer2026`
+:::{prf:corollary} Semiregular non-Hausdorff spectra force the first level
 :label: cor-dlc-semiregular-nonhausdorff-refined-half-exclusion
 
 Let $(A,D)$ be a
@@ -4548,15 +4440,13 @@ A,D\right)$ whenever they are at most $1$.
 (sec-dlc-automorphism-length-zero)=
 ### Automorphism length zero
 
-Throughout this subsection, $A$ is a separable unital C*-algebra and $B\subseteq A$ is a unital C*-subalgebra. We use the central-sequence
-terminology of [](#sec-dlc-summable-central). By a theorem of
-Phillips (Theorem 3.1 and Remarks 3.3 of {cite}`Phillips1987`), refining a
-remark of Elliott {cite}`Elliott1977` and building on the work of
-Akemann–Pedersen (Theorem 2.4 of {cite}`AkemannPedersen1979`), $\ell _{\mathrm{Aut}}(A)=0$, i.e., $\mathrm{Inn}(A)$ is closed in $\mathrm{Aut}(A)$ with
-respect to the point-norm topology, if and only if every central sequence of
-$A$ is trivial, if and only if $A$ has continuous trace; see also Theorem 8.3 of {cite}`LupiniDerivationLength2026v3`. Indeed, this can be seen as a
-manifestation of the Open Mapping Theorem for continuous homomorphisms
-between Polish groups (§ 9.C of {cite}`Kechris1995`).
+Throughout this subsection, $A$ is a separable unital C*-algebra and $B\subseteq A$ is a unital
+C*-subalgebra. We use the central-sequence terminology of [](#sec-dlc-summable-central). The
+group $\mathrm{Inn}(A)$ is closed in $\mathrm{Aut}(A)$ with respect to the point-norm topology,
+so that $\ell _{\mathrm{Aut}}(A)=0$, if and only if $A$ has continuous trace
+({prf:ref}`thm-la-der-continuous-trace`), and this happens if and only if every central sequence
+of $A$ is trivial. Indeed, this can be seen as a manifestation of the Open Mapping Theorem for
+continuous homomorphisms between Polish groups.
 
 In this subsection we record the relative analogue: the role of central
 sequences is played by the central sequences of *unitary normalisers*,
@@ -4564,14 +4454,14 @@ and for masas the characterisation decomposes, by way of the normaliser gap
 of {prf:ref}`thm-cp-normalizer-gap`, into a tangential and a transverse
 condition.
 
-As recalled in {prf:ref}`def-cp-relative-groups`, $\mathrm{Aut}(A|B)$ is
-a closed subgroup of the Polish group $\mathrm{Aut}(A)$, and $\mathrm{Inn}(A|B)\cong U(A|B)/U(ZA)$ is a Polish subgroup of $\mathrm{Aut}(A|B)$; here
-$U(A|B)$ is a closed subgroup of $U(A)$. Note that, in the notation of
-{prf:ref}`def-la-dlc-relative-lengths`, $\mathrm{Inn}(A|B)$ is closed in $\mathrm{Aut}(A|B)$ if and only if $\ell _{\mathrm{Aut}}(A|B)=0$. The
-following proof adapts (Theorem 3.1 of {cite}`Phillips1987`) to this
-relative setting.
+As recalled in {prf:ref}`def-cp-relative-groups`, $\mathrm{Aut}(A|B)$ is a closed subgroup of
+the Polish group $\mathrm{Aut}(A)$, and $\mathrm{Inn}(A|B)\cong U(A|B)/U(ZA)$ is a Polish
+subgroup of $\mathrm{Aut}(A|B)$; here $U(A|B)$ is a closed subgroup of $U(A)$. Note that, in the
+notation of {prf:ref}`def-la-dlc-relative-lengths`, $\mathrm{Inn}(A|B)$ is closed in
+$\mathrm{Aut}(A|B)$ if and only if $\ell _{\mathrm{Aut}}(A|B)=0$. The following proposition
+describes this case in the relative setting.
 
-:::{prf:proposition} Proposition 7.1 of {cite}`LupiniNormalizer2026`
+:::{prf:proposition}
 :label: prop-dlc-relative-phillips
 
 Let $A$ be a separable unital C*-algebra and
@@ -4607,7 +4497,7 @@ is a continuous bijective homomorphism, where the range has the topology
 inherited from $\mathrm{Aut}(A|B)$.
 
 Suppose first that $\mathrm{Inn}(A|B)$ is closed. Its inherited topology is
-then Polish, so the Open Mapping Theorem for Polish groups (§ 9.C of {cite}`Kechris1995`) makes the displayed homomorphism a homeomorphism.
+then Polish, so the Open Mapping Theorem for Polish groups makes the displayed homomorphism a homeomorphism.
 If $(u_n)$ is central, then $\mathrm{Ad}(u_n)\to\mathrm{id}_{A}$, and hence
 
 $$
@@ -4628,7 +4518,7 @@ and the Pettis theorem makes it open in its closure. This proves (1).
 For masas, the normaliser gap separates the two ways a central sequence of
 normalisers can be nontrivial.
 
-:::{prf:proposition} Proposition 7.2 of {cite}`LupiniNormalizer2026`
+:::{prf:proposition}
 :label: prop-dlc-relative-phillips-masa
 
 Let $A$ be a separable unital C*-algebra
@@ -4657,11 +4547,11 @@ u_{n}-z_{n}\Vert \rightarrow 0$; setting $z_{n}:=1$ for $n<n_{0}$ shows that
 $(u_{n})$ is trivial.
 :::
 
-:::{prf:remark} Remark 7.3 of {cite}`LupiniNormalizer2026`
+:::{prf:remark}
 :label: rem-dlc-relative-phillips-cartan
 
 Suppose that $B$ is a Cartan subalgebra
-of $A$, realised by Renault's reconstruction theorem as the canonical masa $C(X)\subseteq C_{r}^{\ast }(G;\Sigma )$ of a twist over an effective étale groupoid $G$ with compact unit space $X$, and recall that $ZA\subseteq B$ consists of the $G$-invariant functions in $C(X)$. The two
+of $A$, realised by {prf:ref}`thm-renault-cartan` as the canonical masa $C(X)\subseteq C_{r}^{\ast }(G;\Sigma )$ of a twist over an effective étale groupoid $G$ with compact unit space $X$, and recall that $ZA\subseteq B$ consists of the $G$-invariant functions in $C(X)$. The two
 conditions of {prf:ref}`prop-dlc-relative-phillips-masa`(2) then acquire
 a dynamical meaning. Condition (b) concerns sequences $(b_{n})$ of unitaries
 of $C(X)$: for a *unitary* normaliser $v\in U(A|B)$ one has $\Vert
@@ -4677,7 +4567,7 @@ such a sequence would have to stay at distance at least $1$ from $B$ while
 asymptotically commuting with every element of $A$.
 :::
 
-:::{prf:remark} Remark 7.4 of {cite}`LupiniNormalizer2026`
+:::{prf:remark}
 :label: rem-dlc-relative-phillips-expectation
 
 For a Cartan subalgebra $B$ (more
@@ -4688,7 +4578,7 @@ diagonal compressions of arbitrary central sequences of $A$, and not merely
 the sequences appearing in {prf:ref}`prop-dlc-relative-phillips-masa`.
 :::
 
-:::{prf:proposition} Proposition 7.5 of {cite}`LupiniNormalizer2026`
+:::{prf:proposition}
 :label: prop-dlc-diagonal-relative-absolute-inner-closedness
 
 Suppose that $A$ is
@@ -4705,16 +4595,14 @@ We prove (1)$\Rightarrow$(3)$\Rightarrow$(2)$\Rightarrow$(1). Note that
 (2)$\Rightarrow$(1) follows from {prf:ref}`lem-dlc-upper-bound-automorphism`(1), or directly: if $\mathrm{Inn}(A)$ is point-norm closed in $\mathrm{Aut}(A)$, then $\mathrm{Inn}(A|D)=\mathrm{Inn}(A)\cap \mathrm{Aut}(A|D)$ is
 point-norm closed in $\mathrm{Aut}(A|D)$.
 
-(1)$\Rightarrow$(3). By {prf:ref}`prop-cstar-diagonal`, Proposition 5.11 of {cite}`Renault2008`, and Renault's reconstruction
-theorem, there are a second-countable locally compact Hausdorff principal
+(1)$\Rightarrow$(3). By {prf:ref}`prop-cstar-diagonal` and {prf:ref}`thm-renault-cartan`, there are a second-countable locally compact Hausdorff principal
 étale groupoid $G$ and a twist $\Sigma$ over $G$ such that, with $X:=G^{(0)}$,
 
 $$
 (A,D)\cong \bigl(C_{r}^{\ast }(G;\Sigma ),C(X)\bigr).
 $$
 
-The space $X$ is compact because $A$ is unital; see Proposition 5.11
-and Theorem 5.9 of {cite}`Renault2008`.
+The space $X$ is compact because $A$ is unital.
 
 If $G$ is not compact, {prf:ref}`lem-dlc-diagonal-slow-functions` gives $f_{n}\in C(X,[0,1])$ and $\gamma _{n}\in G$ satisfying {eq}`eq-dlc-diagonal-slow-functions-values` and {eq}`eq-dlc-diagonal-slow-functions-variation`. Put
 
@@ -4750,16 +4638,14 @@ $$ (eq-dlc-diagonal-relative-inner-far-from-center)
 By {eq}`eq-dlc-diagonal-relative-inner-far-from-center`, the central sequence $(d_{n})$ is not trivial: there are no $z_{n}\in U(ZA)$ with $\Vert
 d_{n}-z_{n}\Vert \rightarrow 0$. Thus condition (2)(b) of {prf:ref}`prop-dlc-relative-phillips-masa` fails, and that proposition gives $\ell _{\mathrm{Aut}}(A|D)\neq 0$, contradicting (1). It follows that $G$ is
 compact. Since $X$ is compact, this is equivalent to properness of $G$. The
-groupoid $G$ is proper, hence amenable and therefore measurewise amenable
-(Corollary 2.1.17 and Proposition 3.3.5 of {cite}`AnantharamanDelarocheRenault2000`).
+groupoid $G$ is proper, hence amenable and therefore measurewise amenable.
 Hence the full and reduced C*-algebras of the associated Fell line bundle
-agree (Theorem 1 of {cite}`SimsWilliams2013`), and the continuous-trace
+agree, and the continuous-trace
 theorem for twisted principal groupoids, which concerns the full twisted
-algebra, now implies that $A$ has continuous trace (Theorem 4.2 of {cite}`MuhlyWilliams1992`). This proves (1)$\Rightarrow$(3).
+algebra, now implies that $A$ has continuous trace. This proves (1)$\Rightarrow$(3).
 
-(3)$\Rightarrow$(2). By the Akemann–Pedersen characterisation, every
-central sequence in the separable continuous-trace C*-algebra $A$ is trivial
-(Theorem 2.4 of {cite}`AkemannPedersen1979`). In particular, if $(u_{n})$ is a
+(3)$\Rightarrow$(2). As recalled above, every
+central sequence in the separable continuous-trace C*-algebra $A$ is trivial. In particular, if $(u_{n})$ is a
 central sequence of unitaries in $U(A)$, there are $c_{n}\in ZA$ with $\Vert u_{n}-c_{n}\Vert \rightarrow 0$; for all sufficiently large $n$ the
 element $c_{n}$ is invertible, and its polar unitary $z_{n}:=c_{n}|c_{n}|^{-1}$ belongs to $U(ZA)$ and satisfies $\Vert
 u_{n}-z_{n}\Vert \rightarrow 0$. Thus every central sequence of unitaries in
@@ -4768,10 +4654,10 @@ conclude that $\mathrm{Inn}(A)$ is point-norm closed in $\mathrm{Aut}(A)$,
 that is, $\ell _{\mathrm{Aut}}(A)=0$.
 :::
 
-:::{prf:remark} Remark 7.6 of {cite}`LupiniNormalizer2026`
+:::{prf:remark}
 :label: rem-dlc-relative-phillips-recovers
 
-The equivalence of (2) and (3) recovers (Theorem 8.3 of {cite}`LupiniDerivationLength2026v3`); the proof of (3)$\Rightarrow$(2) via {prf:ref}`prop-dlc-relative-phillips` is a rendering of the argument of Theorem 3.1 of {cite}`Phillips1987`.
+The equivalence of (2) and (3) recovers the equivalence of (1) and (2) in {prf:ref}`thm-la-der-continuous-trace`; the proof of (3)$\Rightarrow$(2) goes via {prf:ref}`prop-dlc-relative-phillips`.
 :::
 
 (sec-dlc-small-values-bounds)=
@@ -4792,7 +4678,7 @@ with infinite unit space, and the slowly varying functions supplied by {prf:ref}
 unitaries lying inside the diagonal. By {prf:ref}`prop-dlc-relative-phillips` this already forces the $D$-invariant length to be
 positive, and the inequality above then pins it to $1/2$.
 
-:::{prf:proposition} $D$-fixed and $D$-invariant Cartan half rigidity, Proposition 7.7 of {cite}`LupiniNormalizer2026`
+:::{prf:proposition} $D$-fixed and $D$-invariant Cartan half rigidity
 :label: prop-dlc-cartan-half-length-rigidity
 
 Let $A$ be a separable unital
@@ -4810,8 +4696,8 @@ $$
 :::
 
 :::{prf:proof}
-By Theorems 8.3 and 8.4 of {cite}`LupiniDerivationLength2026v3`, every bounded $\ast$-derivation of $A$ is inner, while $A$ does not have continuous trace. The
-Akemann–Elliott–Pedersen characterisation (Theorem 8.1 of {cite}`LupiniDerivationLength2026v3`) therefore writes $A$ as the direct sum of a
+By {prf:ref}`thm-la-der-continuous-trace` and {prf:ref}`thm-la-der-unital`, every bounded $\ast$-derivation of $A$ is inner, while $A$ does not have continuous trace. The
+Akemann–Elliott–Pedersen decomposition ({prf:ref}`thm-dal-aep`) therefore writes $A$ as the direct sum of a
 continuous-trace algebra and a $c_{0}$-direct sum of simple C*-algebras.
 Since $A$ is unital, only finitely many nonzero simple summands occur. Thus
 
@@ -4838,7 +4724,7 @@ a faithful conditional expectation $A_{0}\rightarrow D_{0}$, and $px\in
 N(A_{0}|D_{0})$ whenever $x\in N(A|D)$. Multiplying the dense linear span of
 $N(A|D)$ by $p$ proves regularity.
 
-Apply Renault's reconstruction theorem to $(A_{0},D_{0})$. There are a
+Apply {prf:ref}`thm-renault-cartan` to $(A_{0},D_{0})$. There are a
 second-countable locally compact Hausdorff topologically principal étale
 groupoid $G$, a twist $\Sigma$ over $G$, and an identification
 
@@ -4846,7 +4732,7 @@ $$
 (A_{0},D_{0})\cong\bigl(C_{r}^{\ast}(G;\Sigma),C(X)\bigr), \qquad X:=G^{(0)}.
 $$
 
-The space $X$ is compact because $A_{0}$ is unital; see Proposition 5.11 and Theorem 5.9 of {cite}`Renault2008`. Furthermore, $G$ is
+The space $X$ is compact because $A_{0}$ is unital. Furthermore, $G$ is
 minimal: reduction to a nonempty proper invariant open subset of $X$ would
 give a nonzero proper ideal of $C_{r}^{\ast}(G;\Sigma)$, contrary to the
 simplicity of $A_{0}$.
@@ -4942,8 +4828,7 @@ $$
 0<\ell_{\mathrm{Aut}}^{D}(A) \leq\ell_{\mathrm{Aut}}(A|D) =\tfrac12,
 $$
 
-so both relative automorphism lengths are $1/2$. Finally, Theorems 8.3
-and 8.4 of {cite}`LupiniDerivationLength2026v3` gives $\ell_{\mathrm{aut}}(A)=0$.
+so both relative automorphism lengths are $1/2$. Finally, {prf:ref}`thm-la-der-unital` gives $\ell_{\mathrm{aut}}(A)=0$.
 :::
 
 (sec-dlc-the-initial-fractional-values)=
@@ -4956,10 +4841,11 @@ $$
 \ell_{\mathrm{Aut}}^{D}(A)\leq\frac12 \quad\Longleftrightarrow\quad \ell_{\mathrm{Aut}}(A|D)\leq\frac12 \quad\Longleftrightarrow\quad \ell_{\mathrm{aut}}(A|D)=0.
 $$ (eq-dlc-relative-first-level-alignment)
 
-This is the fixed and invariant relative analogue of Theorem 8.4 of {cite}`LupiniDerivationLength2026v3`. Its key analytic input is the
-uncountable-return-time theorem of Kadison–Lance–Ringrose, used in {prf:ref}`lem-dlc-relative-exponential-identities`.
+This is the fixed and invariant relative analogue of {prf:ref}`thm-la-der-unital`. Its key
+analytic input is {prf:ref}`lem-dal-inner-inner`, used in
+{prf:ref}`lem-dlc-relative-exponential-identities`.
 
-:::{prf:theorem} Cartan initial-fractional exclusion, Theorem 7.8 of {cite}`LupiniNormalizer2026`
+:::{prf:theorem} Cartan initial-fractional exclusion
 :label: thm-dlc-cartan-refined-half-exclusion
 
 Let $(A,D)$ be a separable unital
@@ -4979,7 +4865,6 @@ $$ (eq-dlc-cartan-unconditional-forward-comparison)
 :::
 
 :::{prf:proof}
-The following argument is from Theorem 7.8 of {cite}`LupiniNormalizer2026`.
 If either relative automorphism length had one of the displayed values,
 {prf:ref}`thm-dlc-relative-first-dichotomy` would give
 $\mathrm{out}(A|D)\neq0$.
@@ -5016,7 +4901,7 @@ fixed bounded ball of continuous transfer functions. This is the
 additional input that excludes the lower fractional value and gives the
 unconditional Cartan equality in {eq}`eq-dlc-cartan-high-five-lengths`.
 
-:::{prf:theorem} Prime nonsimple Cartan pairs, Theorem 7.9 of {cite}`LupiniNormalizer2026`
+:::{prf:theorem} Prime nonsimple Cartan pairs
 :label: thm-dlc-prime-nonsimple-diagonal-ape
 
 Let $A$ be a separable unital prime
@@ -5028,14 +4913,14 @@ $$
 :::
 
 :::{prf:proof}
-By Dixmier's primitivity theorem, the separable prime algebra $A$ is
-primitive (3.9.1(c) of {cite}`Dixmier1977`). Choose a nonzero
+The separable prime algebra $A$ is
+primitive by {prf:ref}`thm-prime-primitive`. Choose a nonzero
 proper ideal $K\triangleleft A$. Every Cartan inclusion has the
-ideal-intersection property (Remark 4.5 of {cite}`BrownFullerPittsReznikoff2024`), so $K\cap
+ideal-intersection property, so $K\cap
 D\neq0$. {prf:ref}`prop-dlc-primitive-quotient-visibility`, applied with $P=0$, gives the result.
 :::
 
-:::{prf:corollary} Lengths for prime Cartan pairs, Corollary 7.10 of {cite}`LupiniNormalizer2026`
+:::{prf:corollary} Lengths for prime Cartan pairs
 :label: cor-dlc-prime-refined-half-exclusion
 
 Let $A$ be a separable unital prime
@@ -5047,12 +4932,12 @@ nonsimple.
 
 :::{prf:proof}
 The nonsimple case is {prf:ref}`thm-dlc-prime-nonsimple-diagonal-ape`.
-Suppose that $A$ is simple. The Akemann–Elliott–Pedersen decomposition, in
-the form of Theorem 8.1 of {cite}`LupiniDerivationLength2026v3`, shows that every
+Suppose that $A$ is simple. The Akemann–Elliott–Pedersen decomposition
+({prf:ref}`thm-dal-aep`) shows that every
 bounded $\ast$-derivation of $A$ is inner. If $A$ is finite-dimensional,
 then its absolute automorphism length is zero and hence so are the two
 relative lengths. If $A$ is infinite-dimensional, then it is not continuous
-trace, so (Theorems 8.3 and 8.4 of {cite}`LupiniDerivationLength2026v3`) gives
+trace, so {prf:ref}`thm-la-der-continuous-trace` and {prf:ref}`thm-la-der-unital` give
 
 $$
 \ell_{\mathrm{Aut}}(A)=\frac12.
@@ -5065,7 +4950,7 @@ $$
 $$
 :::
 
-:::{prf:corollary} Finite sums of prime Cartan pairs, Corollary 7.11 of {cite}`LupiniNormalizer2026`
+:::{prf:corollary} Finite sums of prime Cartan pairs
 :label: cor-dlc-finite-prime-sum-refined-half-exclusion
 
 Let $A$ be a finite
@@ -5084,12 +4969,12 @@ diagonal APE property for $(A,D)$, and hence both relative lengths are at
 least $1$.
 
 If every $A_r$ is simple, every bounded $\ast$-derivation of $A$ is inner by
-the Akemann–Elliott–Pedersen decomposition (Theorem 8.1 of {cite}`LupiniDerivationLength2026v3`). A derivation preserving $D$ restricts to a
+the Akemann–Elliott–Pedersen decomposition. A derivation preserving $D$ restricts to a
 derivation of the commutative algebra $D$, hence vanishes there; an inner
 implementer therefore commutes with $D$ and belongs to $D$. Thus $\mathrm{aut}(A|D)=\mathrm{inn}(A|D)$, and {prf:ref}`lem-dlc-no-derivation` gives $\ell_{\mathrm{Aut}}(A|D)\leq1/2$. The equivalence {eq}`eq-dlc-relative-first-level-alignment` gives the same conclusion for the $D$-fixed length.
 :::
 
-:::{prf:corollary} Regular primitive quotients, Corollary 7.12 of {cite}`LupiniNormalizer2026`
+:::{prf:corollary} Regular primitive quotients
 :label: cor-dlc-regular-primitive-refined-half-exclusion
 
 Let $(A,D)$ be a
@@ -5099,7 +4984,7 @@ both relative automorphism lengths are at least $1$.
 :::
 
 :::{prf:proof}
-Brown–Fuller–Pitts–Reznikoff's quotient theorem says that $q_P(D)\subseteq A/P$ is a Cartan inclusion (Theorem 4.8 of {cite}`BrownFullerPittsReznikoff2024`). Nonmaximality of $P$ makes $A/P$ nonsimple. A nonzero
+Quotients of Cartan inclusions by regular ideals are again Cartan inclusions, so $q_P(D)\subseteq A/P$ is a Cartan inclusion; this fact is used here without proof. Nonmaximality of $P$ makes $A/P$ nonsimple. A nonzero
 proper ideal $K\triangleleft A/P$ therefore satisfies $K\cap q_P(D)\neq0$ by
 the ideal-intersection property. {prf:ref}`prop-dlc-primitive-quotient-visibility` applies. The last assertion follows
 from {prf:ref}`prop-dlc-diagonal-ape-complexity`.
@@ -5112,7 +4997,7 @@ We now realise all five small-value pairs in {prf:ref}`cor-dlc-small-values-summ
 principality cannot be omitted from {prf:ref}`thm-dlc-inner-exact-diagonal-derivation-zero`, even for a compact amenable Weyl
 groupoid with trivial exact twist and nuclear C*-algebra.
 
-:::{prf:proposition} Interval reflection, Proposition 7.13 of {cite}`LupiniNormalizer2026`
+:::{prf:proposition} Interval reflection
 :label: prop-dlc-reflection-lengths
 
 Let $X=[-1,1]$, let $\varphi(x)=-x$, and put
@@ -5168,7 +5053,7 @@ $D_{\varphi}$. Every element of $D_{\varphi}$ or $D_{\varphi}v$ is a
 normaliser, so the inclusion is regular. Thus $(A_{\varphi},D_{\varphi})$ is a
 Cartan pair. Its Weyl groupoid is $X\rtimes_{\varphi}\mathbb{Z}/2\mathbb{Z}$:
 the action is topologically free, since its nonidentity element fixes only $0$, and its transformation groupoid agrees with its groupoid of germs. This
-is also the groupoid obtained from Cartan reconstruction (Section 5 of {cite}`Renault2008`). It is compact and amenable. For every invariant open $U\subseteq X$, the kernel of the restriction to $X\setminus U$ consists
+is also the groupoid obtained from Cartan reconstruction. It is compact and amenable. For every invariant open $U\subseteq X$, the kernel of the restriction to $X\setminus U$ consists
 precisely of $f+gv$ with $f,g\in C_0(U)$, so the trivial twist is exact.
 Moreover, evaluation at zero in {eq}`eq-dlc-reflection-matrix-model`
 gives an extension with ideal $C_0((0,1],M_2)$ and quotient $C^{\ast}(J)$,
@@ -5226,8 +5111,7 @@ therefore satisfy $\Vert c_n-b_n\Vert\to0$. For all sufficiently large $n$,
 their polar unitaries belong to $U(ZA_{\varphi})$ and approximate $b_n$ in
 norm. {prf:ref}`prop-dlc-relative-phillips` gives $\ell_{\mathrm{Aut}}(A_{\varphi}|D_{\varphi})=0$, and the fixed length is zero as well.
 
-{prf:ref}`lem-dlc-upper-bound-automorphism`(2) now gives $\ell_{\mathrm{Aut}}(A_{\varphi})\leq1$. The outer derivation and Theorem 8.4 of {cite}`LupiniDerivationLength2026v3` force this length to be greater than $1/2$, while
-(Corollary 8.5 of {cite}`LupiniDerivationLength2026v3`) excludes the value $1/2+\varepsilon$. Thus
+{prf:ref}`lem-dlc-upper-bound-automorphism`(2) now gives $\ell_{\mathrm{Aut}}(A_{\varphi})\leq1$. The outer derivation and {prf:ref}`thm-la-der-unital` force this length to be greater than $1/2$, while {prf:ref}`cor-la-der-excluded-values` excludes the value $1/2+\varepsilon$. Thus
 $\ell_{\mathrm{Aut}}(A_{\varphi})=1$.
 :::
 
@@ -5240,7 +5124,7 @@ residual topological principality in that theorem.
 A countable version of the reflection construction also separates the fixed
 and invariant automorphism lengths.
 
-:::{prf:proposition} Proposition 7.14 of {cite}`LupiniNormalizer2026`
+:::{prf:proposition}
 :label: prop-dlc-countable-reflection-lengths
 
 Let $X_0=\{0\}\cup\{\pm1/n:n\geq1\}$, let $\varphi(x)=-x$, and put
@@ -5324,10 +5208,10 @@ $$
 {prf:ref}`prop-dlc-relative-phillips` makes $\ell_{\mathrm{Aut}}(A_0|D_0)$
 positive, and {prf:ref}`thm-dlc-relative-first-dichotomy` bounds it by $1/2$.
 It is therefore $1/2$. Finally, {prf:ref}`lem-dlc-upper-bound-automorphism`(2) bounds the absolute length by $1$, and the outer derivation, together
-with Theorem 8.4 and Corollary 8.5 of {cite}`LupiniDerivationLength2026v3`, makes it $1$.
+with {prf:ref}`thm-la-der-unital` and {prf:ref}`cor-la-der-excluded-values`, makes it $1$.
 :::
 
-:::{prf:proposition} Proposition 7.15 of {cite}`LupiniNormalizer2026`
+:::{prf:proposition}
 :label: prop-dlc-five-small-value-realizations
 
 Each of the following five
@@ -5362,10 +5246,11 @@ The following table gives the examples. Here $D_2$ is the diagonal masa of $M_2$
 ```
 
 The finite-dimensional row is immediate. The two reflection rows are
-{prf:ref}`prop-dlc-reflection-lengths` and {prf:ref}`prop-dlc-countable-reflection-lengths`. The CAR algebra is simple, unital
-and infinite-dimensional. Its bounded derivations are inner, and it is not
-continuous trace, so (Theorems 8.3 and 8.4 of {cite}`LupiniDerivationLength2026v3`)
-gives absolute automorphism length $1/2$; {prf:ref}`prop-dlc-cartan-half-length-rigidity` then gives the same relative length.
+{prf:ref}`prop-dlc-reflection-lengths` and {prf:ref}`prop-dlc-countable-reflection-lengths`. The
+CAR algebra is simple, unital and infinite-dimensional. Its bounded derivations are inner, and
+it is not continuous trace, so it has absolute automorphism length $1/2$ by
+{prf:ref}`thm-la-der-continuous-trace` and {prf:ref}`thm-la-der-unital`;
+{prf:ref}`prop-dlc-cartan-half-length-rigidity` then gives the same relative length.
 
 For the last row, put
 
@@ -5403,12 +5288,12 @@ $$
 \Vert\mathrm{ad}(ih_n)\Vert=2\Vert h_n\Vert
 $$
 
-by Stampfli's norm formula {cite}`Stampfli1970`, the distance from a
+the norm of an inner derivation of $M_2$ being twice the distance of the implementing element from the scalars, and the distance from a
 traceless self-adjoint element of $M_{2}$ to the scalars being its norm.
 Conversely, every bounded sequence of such matrices implements a bounded $\ast$-derivation of $A$ coordinatewise. This derivation is inner precisely
 when $h_n\to0$: the traceless parts of the coordinates of an element of $A$
 tend to zero, and a null sequence itself belongs to $A$. It follows that
-inner derivations form a norm-closed proper subspace of the bounded $\ast$-derivations. The absolute first-level criterion (Theorem 8.4 of {cite}`LupiniDerivationLength2026v3`) therefore gives $\ell_{\mathrm{Aut}}(A)=1$. The
+inner derivations form a norm-closed proper subspace of the bounded $\ast$-derivations. The absolute first-level criterion therefore gives $\ell_{\mathrm{Aut}}(A)=1$. The
 inequality $\ell_{\mathrm{Aut}}(A|D)\leq\ell_{\mathrm{Aut}}(A)$ completes
 the last row.
 :::
@@ -5428,7 +5313,7 @@ point of part (1) is that at or below the first level the phantom and Borel
 lengths coincide, so that the entire small-value analysis can be carried out
 with either of them.
 
-:::{prf:corollary} Corollary 7.16 of {cite}`LupiniNormalizer2026`
+:::{prf:corollary}
 :label: cor-dlc-small-values-summary
 
 Let $A$ be a separable unital C*-algebra
@@ -5506,7 +5391,7 @@ Borel lengths, note that an element $r$ of $\omega _{1}^{\mathrm{Ph}}$ with $r>1
 conditions are equivalent.
 
 (2) {prf:ref}`cor-dlc-automorphism-main` gives $\ell _{\mathrm{Aut}}(A|D)\leq\ell _{\mathrm{Aut}}(A)$. The automorphism length of a separable
-unital C*-algebra is never equal to $\frac{1}{2}+\varepsilon$ (Corollary 8.5 of {cite}`LupiniDerivationLength2026v3`), so
+unital C*-algebra is never equal to $\frac{1}{2}+\varepsilon$, so
 
 $$
 \ell _{\mathrm{Aut}}(A)\in\{0,1/2,1\}.
@@ -5525,7 +5410,7 @@ asserts that $\ell_{\mathrm{Aut}}(A)=\frac12$ implies $\ell_{\mathrm{Aut}}(A|D)=
 $\ell_{\mathrm{Aut}}(A|D)=\ell_{\mathrm{Aut}}(A)$, and the Borel lengths
 agree by the transfer rule. It remains to
 consider $\ell _{\mathrm{Aut}}(A|D)\leq1$. By {prf:ref}`thm-dlc-inner-exact-diagonal-derivation-zero`, the conditions $\mathrm{out}(A)=0$ and $\ell _{\mathrm{Aut}}(A|D)\leq\frac{1}{2}$ are equivalent, and
-so are $\ell _{\mathrm{Aut}}(A|D)<1$ and $\ell _{\mathrm{Aut}}(A|D)\leq\frac{1}{2}$; the latter equivalence rules out $\ell _{\mathrm{Aut}}(A|D)=\frac{1}{2}+\varepsilon$. By Theorem 8.4 of {cite}`LupiniDerivationLength2026v3`, the
+so are $\ell _{\mathrm{Aut}}(A|D)<1$ and $\ell _{\mathrm{Aut}}(A|D)\leq\frac{1}{2}$; the latter equivalence rules out $\ell _{\mathrm{Aut}}(A|D)=\frac{1}{2}+\varepsilon$. By {prf:ref}`thm-la-der-unital`, the
 condition $\mathrm{out}(A)=0$ is also equivalent to $\ell _{\mathrm{Aut}}(A)\leq\frac{1}{2}$. Hence
 
 $$
@@ -5547,7 +5432,7 @@ two automorphism lengths agree in every case. The statement about the Borel
 lengths follows from part (1).
 :::
 
-:::{prf:remark} Remark 7.17 of {cite}`LupiniNormalizer2026`
+:::{prf:remark}
 :label: rem-dlc-upper-fractional-excluded
 
 {prf:ref}`thm-dlc-cartan-refined-half-exclusion` excludes the upper fractional value
@@ -5574,9 +5459,9 @@ A=C_{\mathrm{r}}^*(G;\Sigma),\qquad D=C(G^{(0)}).
 $$
 
 The next two propositions prove, uniformly over the twist, the covered-pair
-identifications used throughout the paper.
+identifications used throughout this section.
 
-:::{prf:proposition} Cohomology and relative derivations, Proposition 3.1 of {cite}`LupiniCartanLength2026`
+:::{prf:proposition} Cohomology and relative derivations
 :label: prop-dlc-cohomological
 
 For a continuous function $c:G\to\mathbb{R}$,
@@ -5665,8 +5550,7 @@ and the injectivity supplied by the lower norm estimate proves (2).
 Suppose now that $G$ is effective and let $\delta\in\operatorname{aut}(A|D)$. The
 one-parameter group $\alpha_t=\exp(t\delta)$ fixes $D$ pointwise. The
 twisted Cartan-fixing correspondence gives unique $\sigma_t\in Z^1(G;\mathbb{
-T})$ such that $\alpha_t(f)=\sigma_tf$ on $C_c(G,L)$ (Corollary 2.1.17
-and Proposition 2.1.19 of {cite}`Komura2026`). Uniqueness makes $t\mapsto\sigma_t$ a one-parameter group. The estimate
+T})$ such that $\alpha_t(f)=\sigma_tf$ on $C_c(G,L)$. Uniqueness makes $t\mapsto\sigma_t$ a one-parameter group. The estimate
 
 $$
 |\sigma_t(\gamma)-\sigma_u(\gamma)| \leq\|\alpha_t-\alpha_u\| \leq
@@ -5679,11 +5563,11 @@ bisection-supported sections gives $\delta=D_c$. This proves surjectivity.
 The norm comparison and (2) then identify the two covered pairs, their
 closures, and their first residual quotients. The equality of the normalised
 lengths follows. The final comparison with ordinary real cohomology follows
-from {prf:ref}`thm-la-gcl-coefficients` and Theorem 4.3 of {cite}`LupiniGroupoidLength2026`, since the source map
+from {prf:ref}`thm-la-gcl-coefficients` and {prf:ref}`thm-la-gcl-value-pairs`, since the source map
 of an étale groupoid is open.
 :::
 
-:::{prf:proposition} Cohomology and pointwise relative automorphisms, Proposition 3.2 of {cite}`LupiniCartanLength2026`
+:::{prf:proposition} Cohomology and pointwise relative automorphisms
 :label: prop-dlc-cohomological-circle
 
 For a continuous function $\sigma:G\to
@@ -5766,7 +5650,7 @@ and density. Conversely, finitely many norm-one sections on trivialising
 bisections covering a given compact subset of $G$ recover uniform
 convergence of the cocycles there. Thus the map is a homeomorphism onto its
 image; when $G$ is effective, the twisted Cartan-fixing correspondence makes
-it surjective (Corollary 2.1.17 and Proposition 2.1.19 of {cite}`Komura2026`). Part (2) identifies the covered inner
+it surjective. Part (2) identifies the covered inner
 subgroups, proving (3). The induced iso-airomorphism preserves the complete
 filtration of phantom subgroups and yields (4).
 :::
@@ -5774,7 +5658,7 @@ filtration of phantom subgroups and yields (4).
 These identifications immediately give their twist-uniform consequences at
 the level of the covered pairs.
 
-:::{prf:corollary} Twist independence of the pointwise covered pairs, Corollary 3.3 of {cite}`LupiniCartanLength2026`
+:::{prf:corollary} Twist independence of the pointwise covered pairs
 :label: cor-dlc-five-pointwise-covered-pair-twist-independence
 
 Let $G$ be an
@@ -5869,7 +5753,7 @@ u_\Sigma:\operatorname{Aut}(G)_{[\Sigma]}\longrightarrow \operatorname{Homeo}
 (G^{(0)}),\qquad \Phi\longmapsto\Phi^{(0)}.
 $$
 
-:::{prf:proposition} Twisted Weyl extensions, Proposition 3.4 of {cite}`LupiniCartanLength2026`
+:::{prf:proposition} Twisted Weyl extensions
 :label: prop-dlc-twisted-weyl-extensions
 
 Let $[[G]]_\Sigma$ be the image of $\operatorname{Inn}(A|D)$ under $\kappa_\Sigma$. Equivalently, it consists of the
@@ -5913,24 +5797,21 @@ No splitting is asserted for a general twist.
 :::
 
 :::{prf:proof}
-Taylor's twisted Weyl reconstruction identifies $\operatorname{Aut}(A|D)$ with
-$\operatorname{Aut}(\Sigma;G)$ (Theorem 5.10 of {cite}`Taylor2025`); see also
-Theorem 2.1.16 of {cite}`Komura2026`. The surjection
-$\kappa_\Sigma$ is given by
-Theorem 2.1.15 and Corollary 2.1.17 of {cite}`Komura2026`.
+Twisted Weyl reconstruction ({prf:ref}`thm-renault-cartan`) identifies $\operatorname{Aut}(A|D)$ with
+$\operatorname{Aut}(\Sigma;G)$, and it gives the surjection
+$\kappa_\Sigma$.
 Its closed gauge kernel is the group in {prf:ref}`prop-dlc-cohomological-circle`; hence the quotient is Polish and the map is
 open. The composite $u_\Sigma\kappa_\Sigma$ is the restriction homomorphism $\operatorname{Aut}(A|D)\to\operatorname{Aut}(D)$ under the standard identification $\operatorname{Aut
 }(D)\cong\operatorname{Homeo}(G^{(0)})$. It follows that $u_\Sigma$ is continuous,
 and effectiveness makes it injective.
 
-Renault's normaliser–bisection correspondence shows that each unitary
-normaliser has a unique supporting full compact open bisection on which it
-is represented by a continuous unit-norm section of $L_\Sigma$ (
-Proposition 4.8 and Corollary 5.6(ii) of {cite}`Renault2008`). If the
-underlying groupoid automorphism of an inner automorphism is trivial, its
-supporting bisection lies in the interior of the isotropy. Effectiveness
-forces this bisection to be $G^{(0)}$, so the implementing unitary lies in $D$. {prf:ref}`prop-dlc-cohomological-circle`(2) therefore identifies the
-kernel in {eq}`eq-dlc-twisted-weyl-inner` with $B^1(G;\mathbb{T})$.
+The correspondence between normalisers and bisections shows that each unitary normaliser has a
+unique supporting full compact open bisection on which it is represented by a continuous
+unit-norm section of $L_\Sigma$. If the underlying groupoid automorphism of an inner
+automorphism is trivial, its supporting bisection lies in the interior of the isotropy.
+Effectiveness forces this bisection to be $G^{(0)}$, so the implementing unitary lies in $D$.
+{prf:ref}`prop-dlc-cohomological-circle`(2) therefore identifies the kernel in
+{eq}`eq-dlc-twisted-weyl-inner` with $B^1(G;\mathbb{T})$.
 
 The full group $[[G]]$ is normal in $\operatorname{Aut}(G)$ because $\Phi\Phi_O\Phi^{-1}=\Phi_{\Phi(O)}$. It is countable: relative to a
 countable basis, every compact open bisection is a finite union of basis
@@ -5965,7 +5846,7 @@ The second isomorphism theorem, using $K$ as a homomorphic lift, gives
 {eq}`eq-dlc-twisted-uniform-first-sheet`.
 :::
 
-:::{prf:corollary} Trivial-twist Weyl decomposition, Corollary 3.5 of {cite}`LupiniCartanLength2026`
+:::{prf:corollary} Trivial-twist Weyl decomposition
 :label: cor-dlc-trivial-twist-weyl-decomposition
 
 Suppose that the twist is
@@ -6024,8 +5905,7 @@ Then:
 :::
 
 :::{prf:proof}
-The algebraic decomposition is the untwisted form of Weyl reconstruction
-(Theorem 1.5.7 of {cite}`Komura2025`). Its topology can be checked
+The algebraic decomposition is the untwisted form of Weyl reconstruction. Its topology can be checked
 directly. Suppose that $(\Phi_n,\sigma_n)$ converges compact-open,
 including the inverse groupoid maps. For a bisection-supported function,
 the transformed functions have supports in the union of two bisections
@@ -6081,7 +5961,7 @@ the circle-valued cohomological length, equivalently the pointwise relative
 automorphism length, is not formally the same invariant as the phantom
 length of $\operatorname{Out}(A|D)$.
 
-:::{prf:lemma} Countable extension sheets, Lemma 3.6 of {cite}`LupiniCartanLength2026`
+:::{prf:lemma} Countable extension sheets
 :label: lem-dlc-countable-discrete-sheets
 
 Let $Z\triangleleft P$ be an abelian
@@ -6118,12 +5998,11 @@ intrinsic homeomorphism of $B$, because a Borel automorphism of a Polish
 group is continuous. Normality of $N$ and $Z$ gives $[n,z]\in B$
 for $n\in N$ and $z\in Z$, so conjugation by $N$ acts trivially on $Z/B$.
 
-Let $U$ range over intrinsic identity neighbourhoods in $B$. Since $Z$ is
-closed in $P$, one has $\overline U^{\,P}=\overline U^{\,Z}$. The two-sided
-first-Solecki formula (Lemma 2.3 of {cite}`Solecki1999`), in the notation of
-Section 4 of {cite}`LupiniJEMS2026`, shows that every element of
-$s_1^N(P)$ lies in $NZ$. Write such an element as $nz$, with $n\in N$ and $z\in Z$. Its two
-membership conditions are, for every $U$,
+Let $U$ range over intrinsic identity neighbourhoods in $B$. Since $Z$ is closed in $P$, one has
+$\overline U^{\,P}=\overline U^{\,Z}$. The two-sided first-Solecki formula of
+{prf:ref}`def-cc-solecki-subgroups` shows that every element of $s_1^N(P)$ lies in $NZ$. Write
+such an element as $nz$, with $n\in N$ and $z\in Z$. Its two membership conditions are, for
+every $U$,
 
 $$
 z\in B\overline U^{\,Z}, \qquad z\in\bigl(n^{-1}\overline U^{\,Z}n\bigr)B.
@@ -6143,7 +6022,7 @@ Each such conjugation is a canonical homeomorphism of $s_1^B(Z)$ because it
 is an automorphism of the covered pair $(Z,B)$. Since $N/B$ is discrete, the
 topological sum is therefore a Polish group topology. It contains $N$
 densely and embeds continuously in $P$; uniqueness of a Polish group
-topology with a given Borel structure (p. 339 of {cite}`Solecki1999`)
+topology with a given Borel structure
 identifies it with the canonical first-stage topology. At
 a successor stage repeat this argument inside the preceding canonical
 Solecki subgroup; functoriality under automorphisms of $(Z,B)$ ensures that the
@@ -6154,7 +6033,7 @@ induction proves the assertion. The final semidirect-product formula is
 immediate.
 :::
 
-:::{prf:proposition} Twisted and split sheetwise filtrations of phantom subgroups, Proposition 3.7 of {cite}`LupiniCartanLength2026`
+:::{prf:proposition} Twisted and split sheetwise filtrations of phantom subgroups
 :label: prop-dlc-effective-sheetwise-solecki-tower
 
 Let $\Sigma\to G$ be a twist
@@ -6323,7 +6202,7 @@ but not closed and so has exact length $\tfrac12$. This proves
 (sec-dlc-operator-consequences-of-the-cohomological-comparisons)=
 ### Operator consequences of the cohomological comparisons
 
-:::{prf:corollary} Twist-uniform operator closed-range criteria, Corollary 3.8 of {cite}`LupiniCartanLength2026`
+:::{prf:corollary} Twist-uniform operator closed-range criteria
 :label: cor-dlc-five-twist-uniform-operator-closed-range
 
 Let $G$ be an effective
@@ -6371,16 +6250,16 @@ $$
 $$
 
 for every twist $\Omega$. Thus conditions (2)–(4) are
-equivalent, and Theorem 3.22 of {cite}`LupiniGroupoidLength2026` identifies them with
+equivalent, and {prf:ref}`thm-gcl-value-uniform-closed-range` identifies them with
 condition (1).
 
 The same dictionary identifies conditions (a) and (b) with
-$\ell^1(G;\mathbb{T})=0$. Theorem 3.6 and Proposition 3.23 of {cite}`LupiniGroupoidLength2026` give the remaining
+$\ell^1(G;\mathbb{T})=0$. {prf:ref}`thm-la-gcl-closed-range` and {prf:ref}`prop-la-gcl-zero-half` give the remaining
 equivalences and also give $H_{\mathrm{b}}^1(G;\mathbb{R})=0$. {prf:ref}`prop-dlc-cohomological`(3) then yields $\operatorname{out}(A_\Omega|D)=0$ for every
 twist.
 :::
 
-:::{prf:proposition} Outer bounded cocycles and diagonal APE, Proposition 3.9 of {cite}`LupiniCartanLength2026`
+:::{prf:proposition} Outer bounded cocycles and diagonal APE
 :label: prop-dlc-uniformly-outer-cohomological-lower-bounds
 
 Let $G$ be an
@@ -6447,25 +6326,22 @@ $$
 of the product group $2^{\mathbb{N}\times\mathbb{N}}$, with addition
 modulo two. Indeed, $P_3$ has the finer Polish group topology of the
 product of the countable discrete groups of finitely supported rows.
-It is $\mathbf{\Pi}^0_3$-complete
-(Section 23.A, p. 179 of {cite}`Kechris1995`), hence is not
+It is $\mathbf{\Pi}^0_3$-complete, hence is not
 $\mathbf{\Sigma}^0_3$. Therefore $E_0^{\mathbb{N}}$ is not potentially
 $\mathbf{\Sigma}^0_3$ by
-Amended Theorem 3.3(3) of {cite}`LupiniCorrigendum2026`.
+{prf:ref}`thm-cc-potential-coset`.
 On the other hand, the coset relation of a $\mathbf{\Sigma}^0_3$ subgroup
 is itself $\mathbf{\Sigma}^0_3$, by continuity of $(x,y)\mapsto x^{-1}y$.
 Thus neither coboundary group is $\mathbf{\Sigma}^0_3$ in its cocycle group. The first-level classification gives the
 claimed lower bounds.
 :::
 
-The cohomology companion already gives the following cohomological
-endpoints for every compact-unit groupoid whose source map is open, without
-effectiveness or étaleness: these are the groupoid-level assertions of
-Theorem 3.42 and Corollary 4.6 of {cite}`LupiniGroupoidLength2026`.
-For effective étale groupoids the Cartan dictionary also identifies
+{prf:ref}`thm-la-gcl-open-source` and {prf:ref}`cor-la-gcl-cartan` already give the
+cohomological endpoints for every compact-unit groupoid whose source map is open, without
+effectiveness or étaleness. For effective étale groupoids the Cartan dictionary also identifies
 the corresponding relative operator conditions.
 
-:::{prf:theorem} The effective low endpoint, Theorem 3.10 of {cite}`LupiniCartanLength2026`
+:::{prf:theorem} The effective low endpoint
 :label: thm-dlc-effective-low-endpoint
 
 Let $G$ be an effective locally compact
@@ -6536,8 +6412,168 @@ Suppose that $\rho=1$. The shifted normalisation says that the relative
 inner derivations form a proper norm-closed subspace of the relative
 derivations. The dictionary therefore gives
 {eq}`eq-dlc-uniformly-outer-bounded-cocycle`, and {prf:ref}`prop-dlc-uniformly-outer-cohomological-lower-bounds` gives $\ell^1(G;\mathbb{R}
-),\tau\geq1$. The comparisons among the bounded-real, ordinary real, and circle-valued lengths (
-Theorem 4.3 of {cite}`LupiniGroupoidLength2026`), whose exceptional pairs are excluded because the source map of an étale groupoid is open, bound both lengths by $1$, so they equal $1$. Conversely, if $\tau=1$, the unconditional forward
+),\tau\geq1$. The comparisons among the bounded-real, ordinary real, and circle-valued lengths, whose exceptional pairs are excluded because the source map of an étale groupoid is open, bound both lengths by $1$, so they equal $1$. Conversely, if $\tau=1$, the unconditional forward
 comparison {eq}`eq-dlc-cartan-unconditional-forward-comparison` gives $\rho\leq1$, while {eq}`eq-dlc-effective-zero-half-equivalence` excludes $\rho=0$. Every nonzero shifted bounded-real length is at least one, so $\rho=1$. The zero/half equivalence and the initial-fractional exclusion now give
 {eq}`eq-dlc-value-effective-low-candidates`.
 :::
+
+% history
+
+In 1966 Kadison proved that a derivation of a C*-algebra of operators is given by a bounded
+operator, which can be chosen to commute with a prescribed maximal abelian subalgebra of the
+commutant (Theorem 4 of {cite}`Kadison1966`), and Sakai proved that every derivation of a von
+Neumann algebra is inner {cite:p}`Sakai1966`; see also {cite}`KadisonRingrose1967` and
+{cite}`KadisonLanceRingrose1967`. The positive implementing element used for
+{prf:ref}`lem-dlc-bounded-inner-derivation-approximation` is in Theorem 8.6.5 of
+{cite}`Pedersen1979`, and the principal logarithm of an automorphism in Theorem 8.7.7 of
+{cite}`Pedersen1979`. {prf:ref}`lem-dlc-relative-exponential-identities` rests on a theorem of
+Kadison, Lance and Ringrose (Theorem 4.3 of {cite}`KadisonLanceRingrose1967`). Sakai treated
+simple C*-algebras in 1968 (Theorem, p. 205 of {cite}`Sakai1968`), and Stampfli computed the
+norm of an inner derivation in 1970 {cite:p}`Stampfli1970`. Johnson showed in 1972 that bounded
+derivations from an abelian C*-algebra into a dual bimodule are inner (Section 8, p. 85 of
+{cite}`Johnson1972`).
+
+Derivations that vanish on a maximal abelian subalgebra also occur in the theory of the
+triangular algebras of Kadison and Singer (Definition 2.1.1 of {cite}`KadisonSinger1960`). For
+certain algebras of this kind, generated by such a subalgebra and a semigroup of unitaries that
+normalise it, Solel characterised in 1983 the skew-adjoint derivations that are implemented by a
+self-adjoint operator affiliated with the subalgebra, by a condition of local uniform
+boundedness, and showed that the bounded ones are inner under a hypothesis of amenability
+(Theorem 2.2, pp. 265–266, and Theorem 4.7, p. 272 of {cite}`Solel1983`); the condition cannot
+be omitted (pp. 272–273 of {cite}`Solel1983`). Christensen proved in 1977 that the derivations
+of a nest algebra into itself are continuous (Corollary 2.3, p. 157 of
+{cite}`Christensen1977Nest`) and inner (Corollary 3.11, p. 161 of {cite}`Christensen1977Nest`).
+Gilfeather and Smith showed in 1999 that a bounded derivation of certain joins of CSL algebras
+can be changed by an inner one so that it vanishes on the distinguished maximal abelian
+subalgebra (pp. 441–442; see also pp. 449–451 of {cite}`GilfeatherSmith1999`). The decomposition
+of the derivations of an incidence algebra is due to Baclawski {cite:p}`Baclawski1972`. Renault
+studied the derivations given by scalar cocycles of a groupoid (Introduction and Propositions
+4.2–4.3 of {cite}`Renault2012Derivations`) and extended to minimal groupoids (Theorem 1.2 of
+{cite}`Renault2012`) the theorem of Gottschalk and Hedlund {cite:p}`GottschalkHedlund1955`.
+Lorentz and Willett average an implementing operator over the diagonal unitary group in their
+proof for uniform Roe algebras (Proof of Theorem 1.1 of {cite}`LorentzWillett2020`).
+
+The arguments with central sequences come from the study of the separable C*-algebras all of
+whose derivations are inner. Elliott gave in 1977 the convexification argument (Lemma 6 of
+{cite}`Elliott1977`) of which {prf:ref}`lem-dlc-nested-diagonal-quasicentral-ai` is the diagonal
+form, and the norm-separability theorem (Section 3 of {cite}`Elliott1977`) behind
+{prf:ref}`cor-dlc-relative-elliott-dichotomy`. The facts (E1), (E2) and (E3) are taken from
+Lemma 14 of {cite}`Elliott1977`, Theorem 16 of {cite}`Elliott1977` and Lemma 12 of
+{cite}`Elliott1977`. The first of them is stated there for a positive element $h$, with the
+approximation measured after compression by $h$; here $h=1$. By Remark 15 of {cite}`Elliott1977`
+it extends to separated paracompact primitive spectra. The density of the separated points, used
+in the proof of Lemma 13 of {cite}`Elliott1977`, is a theorem of Dixmier of 1961 (Proposition 1
+of {cite}`Dixmier1961`). From the paper of Akemann and Pedersen of 1979 come the quasicentral
+approximate identities (Lemma 1.1 of {cite}`AkemannPedersen1979`), the triviality of central
+sequences in algebras with continuous trace (Theorem 2.4 of {cite}`AkemannPedersen1979`), the
+theorem on inner derivations (Theorem 3.9 of {cite}`AkemannPedersen1979`), and the facts (AP1),
+(AP2) and (AP3), which are extracted from the proof of Lemma 3.4 of {cite}`AkemannPedersen1979`,
+the proof of Lemma 3.6 of {cite}`AkemannPedersen1979` and the proof of Proposition 3.8 of
+{cite}`AkemannPedersen1979`; the first of these three rests on a decomposition theorem of
+Pedersen {cite:p}`Pedersen1968Decomposition`. Phillips refined a remark of Elliott in 1987 and
+characterised the algebras whose inner automorphisms are closed (Theorem 3.1 and Remarks 3.3 of
+{cite}`Phillips1987`); the implication from (3) to (2) in
+{prf:ref}`prop-dlc-diagonal-relative-absolute-inner-closedness` follows Theorem 3.1 of
+{cite}`Phillips1987`. Rosenthal's disjointness lemma is of 1970 (Lemma 1.1, p. 16 of
+{cite}`Rosenthal1970`). That separable prime C*-algebras are primitive was proved by Dixmier in
+1960 {cite:p}`Dixmier1960`; see also 3.9.1(c) of {cite}`Dixmier1977`.
+
+Singer described in 1955 the automorphisms of a group-measure-space factor that preserve the
+canonical maximal abelian subalgebra, by means of measurable cocycles (Theorems 3.1–3.3 and 5.1
+of {cite}`Singer1955`). Dye introduced the full group in 1959 (Definition 3.1, pp. 126–127 of
+{cite}`Dye1959`) and proved in 1963 that every abstract isomorphism between full groups of type
+II is implemented by a weak equivalence (Theorem 2, p. 569 of {cite}`Dye1963`). In 1977 Feldman
+and Moore made a systematic theory of these results (Theorem 1 of {cite}`FeldmanMoore1977II`);
+see also {cite}`Krieger1976`. Furman computed the outer automorphism groups of some equivalence
+relations {cite:p}`Furman2005`, and the Polish topologies of full groups and of their
+normalisers are discussed in {cite}`Kechris2010` and {cite}`KittrellTsankov2010`. For
+C*-algebras, Kumjian showed in 1986 that the automorphisms that commute with the expectation
+onto a C*-diagonal are induced by automorphisms of the twist (Corollary 3.4 of
+{cite}`Kumjian1986`), and Renault extended the description by twists to Cartan subalgebras in
+2008 (Proposition 5.11 and Theorem 5.9 of {cite}`Renault2008`); the criterion
+{eq}`eq-dlc-effective-cartan-characterization` is in Theorem 4.2, Proposition 4.3, and Corollary
+4.9 of {cite}`Renault2008`, the density of the units with trivial isotropy in Proposition 3.6 of
+{cite}`Renault2008`, the description of the supports of normalisers in Proposition 4.8 and
+Corollary 5.6(ii) of {cite}`Renault2008`, and the Cartan pair of a twist in Section 5 of
+{cite}`Renault2008`. Building on a result of Matui (Proposition 5.7 of {cite}`Matui2012`),
+Komura described the automorphisms that preserve $C_0(G^{(0)})$ by those of the groupoid and by
+cocycles (Corollaries 2.2.2 and 2.2.6 of {cite}`Komura2026Homomorphisms`; Theorem 1.5.7 of
+{cite}`Komura2025`). Taylor obtained the description by twists for essential Cartan subalgebras
+(Theorem 5.10 of {cite}`Taylor2025`). For {prf:ref}`prop-dlc-twisted-weyl-extensions` see also a
+preprint of Komura (Theorems 2.1.15 and 2.1.16, Corollary 2.1.17 and Proposition 2.1.19 of
+{cite}`Komura2026`).
+
+The rigidity theorems compare dynamical systems with operator algebras. Arveson encoded in 1967
+the conjugacy of ergodic measure-preserving automorphisms of the interval by the unitary
+equivalence of non-selfadjoint operator algebras (Theorem 1.8 of {cite}`Arveson1967`). Giordano,
+Putnam and Skau characterised the strong orbit equivalence of Cantor minimal systems in 1995
+(Theorem 2.1 of {cite}`GiordanoPutnamSkau1995`), and Boyle and Tomiyama proved in 1998 the
+theorem on topologically free homeomorphisms (Theorem 3.6 of {cite}`BoyleTomiyama1998`). For
+one-sided topological Markov shifts Matsumoto treated topological orbit equivalence in 2010
+(Theorem 1.1 of {cite}`Matsumoto2010`), and Matsumoto and Matui continuous orbit equivalence for
+irreducible non-permutation matrices in 2014 (Theorem 2.3 of {cite}`MatsumotoMatui2014`).
+Brownlowe, Carlsen and Whittaker treated graph C*-algebras
+{cite:p}`BrownloweCarlsenWhittaker2017`, and Li topologically free actions of countable groups
+{cite:p}`Li2018`. The theorem on graded groupoids is that of Carlsen, Ruiz, Sims and Tomforde
+(Theorem 6.2 of {cite}`CarlsenRuizSimsTomforde2021`); the proof of a lemma on isotropy (Lemma
+5.2 of {cite}`CarlsenRuizSimsTomforde2021`) was corrected in {cite}`CarlsenDuwenigRuizSims2025`.
+For uniform Roe algebras see {cite}`SpakulaWillett2013` and {cite}`WhiteWillett2020`; rigidity
+without any assumption on the diagonal is studied in {cite}`BragaFarah2021` and
+{cite}`BaudierBragaFarahKhukhroVignatiWillett2022`.
+
+Inner exactness was introduced by Anantharaman-Delaroche in connection with the weak containment
+problem (Definition 2.6 of {cite}`AnantharamanDelaroche2021`); amenable and minimal groupoids
+have it (Examples 2.8 of {cite}`AnantharamanDelaroche2021`), and further examples are in Section
+2 of {cite}`BrixCarlsenSims2024`. It is a hypothesis in the work of Bönicke and Li on ideal
+structure and pure infiniteness (Theorem 3.10 and Section 4 of {cite}`BonickeLi2020`), and in
+that of Brix, Carlsen and Sims, who place every ideal between two ideals that come from the unit
+space (Lemma 3.4 and Theorem 3.7 of {cite}`BrixCarlsenSims2024`). LaLonde proved in 2019 that
+exactness of the groupoid makes separable Fell bundles over it exact (Theorem 4.14 and Corollary
+4.15 of {cite}`LaLonde2019`). The exactness of a single twist is a condition of Kwaśniewski and
+Meyer (Examples 4.18–4.19 of {cite}`KwasniewskiMeyer2023`). The term residually Cartan is also
+theirs, and their formulation by inverse semigroups gives the characterisation of
+{prf:ref}`prop-dlc-residually-cartan-characterization` through exactness, residual aperiodicity
+and separation of ideals (Example 4.18, Theorems 5.8–5.9, Proposition 5.12, and Corollary 5.14
+of {cite}`KwasniewskiMeyer2023`). The ideal-intersection theorem for twists is Armstrong's
+(Theorem 6.3 of {cite}`Armstrong2022`). Regular ideals and quotients of Cartan inclusions follow
+Brown, Fuller, Pitts and Reznikoff (Proposition 2.4, Remark 4.5, Example 4.6 and Theorem 4.8 of
+{cite}`BrownFullerPittsReznikoff2024`), whose results on invariant expectations (Theorem 3.24
+and Proposition 5.4 of {cite}`BrownFullerPittsReznikoff2024`) include the generation of regular
+ideals by the diagonal for nuclear algebras (Theorem 5.6 and Remark 5.8 of
+{cite}`BrownFullerPittsReznikoff2024`). The continuous-trace theorem for principal groupoids was
+proved by Muhly and Williams in 1990 {cite:p}`MuhlyWilliams1990`, and its form for twists in
+1992 (Theorem 4.2 of {cite}`MuhlyWilliams1992`). Sims and Williams showed that full and reduced
+algebras agree over amenable groupoids (Theorem 1 of {cite}`SimsWilliams2013`); for amenability
+see Corollary 2.1.17 and Proposition 3.3.5 of {cite}`AnantharamanDelarocheRenault2000`. Takeishi
+characterised the twists with nuclear algebras in 2014 (Theorem 5.4 of {cite}`Takeishi2014`);
+see also Example 4.32 of {cite}`KwasniewskiMeyer2023`.
+
+The relative derivation and automorphism lengths, the diagonal APE property and the results up
+to the small values are due to LogicArtificialis. They come from a preprint of 2026
+{cite:p}`LupiniNormalizer2026`; the scale of lengths is recalled in Section 2 of
+{cite}`LupiniNormalizer2026`. The dictionary with cohomology is from a later one of the same
+year {cite:p}`LupiniCartanLength2026`, where the lengths of a Cartan pair are those of Section 2
+of {cite}`LupiniCartanLength2026`. The two preprints continue a third, on the absolute lengths
+{cite:p}`LupiniDerivationLength2026v3`: the approximation of derivations is in Section 6 of
+{cite}`LupiniDerivationLength2026v3`, the uniform topology in Lemma 7.2 of
+{cite}`LupiniDerivationLength2026v3`, the APE property and the first values in Section 8 of
+{cite}`LupiniDerivationLength2026v3`, with Theorems 8.1, 8.3 and 8.4, Corollary 8.5 and Lemma
+8.10 of {cite}`LupiniDerivationLength2026v3`, and the equality of the two lengths in Lemmas 9.4
+and 9.6, Proposition 9.28 and Theorem 9.29 of {cite}`LupiniDerivationLength2026v3`. A fourth
+treats the cohomological lengths of groupoids (Sections 2–4 of
+{cite}`LupiniGroupoidLength2026`), with Theorems 3.6, 3.22, 3.42, 4.1 and 4.3, Propositions 3.3
+and 3.23, and Corollary 4.6 of {cite}`LupiniGroupoidLength2026`. All of them are posted on
+Zenodo and have not been refereed.
+
+The canonical sequence of subgroups behind these lengths was defined by Solecki in 1999 (Lemma
+2.3 and p. 339 of {cite}`Solecki1999`). Lupini studied its Borel classes (Section 4, Corollary
+5.3 and Lemma 5.7 of {cite}`LupiniJEMS2026`), and the quotients by Polish subgroups in
+Proposition 4.14 of {cite}`Lupini2024Heart`; the terminology of covers is also in Sections
+2.1–2.3 and 2.4 of {cite}`LupiniDerivationLength2026`, and the comparison of lengths in
+Subsection 2.5 of {cite}`LupiniDerivationLength2026`. The classification of the Borel classes
+was corrected in an erratum of 2026, posted on Zenodo {cite:p}`LupiniErratum2026`, and the
+corrected form is used here (Amended Theorems 3.3 and 6.1 of {cite}`LupiniCorrigendum2026`). The
+functoriality of the canonical sequence was first given there (Corollaries 8–9 of
+{cite}`LupiniCorrigendum2026`). The reductions of $E_0^{\mathbb N}$ rest on a theorem of Shani
+of 2024 (Theorem 1.1 of {cite}`Shani2024`). For the facts on Polish groups see § 9.C and Section
+23.A, p. 179 of {cite}`Kechris1995`.

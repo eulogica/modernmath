@@ -8,17 +8,11 @@ $i_X\colon X\to\beta X$ through which every continuous map from $X$ to a compact
 ({prf:ref}`prop-stone-cech-cube`). The map $i_X$ is an embedding exactly when $X$ is a Tychonoff space, so the Tychonoff
 spaces are the spaces that embed in compact Hausdorff spaces ({prf:ref}`thm-stone-cech-embedding`).
 
-The space $\beta X$ is defined here for every topological space $X$, as in Example 4.6.12 of {cite}`Riehl2016`. In
-Section 3.6 of {cite}`Engelking1989`, Section 19 of {cite}`Willard1970` and Chapter 5, p. 152 of {cite}`Kelley1975` the space $X$ is a
-Tychonoff space, and $\beta X$ is a compactification in the sense that $X$ is a dense subspace of it. This is also the
-setting of Čech, who studied the space $\beta X$ and credited the proof of its existence to Tychonoff
-(pp. 823 and 831 of {cite}`Cech1937`). The construction with
-ultrafilters agrees with that of Chapter I, §9, Exercise 25 of {cite}`Bourbaki1989` for discrete spaces; for other spaces
-Bourbaki uses maximal filters of closed sets. The categorical form of the universal property, that $X\mapsto\beta X$ is left
-adjoint to the inclusion of the compact Hausdorff spaces in the topological spaces, is {prf:ref}`ex-stone-cech`.
-
-The statements are formalised in Mathlib, in the files `Topology/Compactification/StoneCech.lean`, by Reid Barton,
-and `Topology/Separation/CompletelyRegular.lean`, by Matias Heikkilä.
+The space $\beta X$ is defined here for every topological space $X$. Elsewhere $X$ is often
+required to be a Tychonoff space; then $\beta X$ is a compactification in the sense that $X$ is
+a dense subspace of it. The categorical form of the universal property, that $X\mapsto\beta X$
+is left adjoint to the inclusion of the compact Hausdorff spaces in the topological spaces, is
+{prf:ref}`ex-stone-cech`.
 
 :::{prf:definition} Stone–Čech compactification
 :label: def-stone-cech-compactification
@@ -45,10 +39,6 @@ Let $X$ be a topological space.
 1. For $x,y\in X$ we have $i_X(x)=i_X(y)$ if and only if $f(x)=f(y)$ for every continuous map $f$ from $X$ to a compact
    Hausdorff space.
 
-For all topological spaces, (2) is contained in Example 4.6.12 of {cite}`Riehl2016`. For Tychonoff spaces, (2) and (3) are
-Theorem 3.6.1 of {cite}`Engelking1989` and Theorem 19.5 and Corollary 19.10 of {cite}`Willard1970`, and (2) is
-Chapter 5, Theorem 24 of {cite}`Kelley1975`. The statement on bounded functions, and the uniqueness of the space that it
-determines, are in Chapter II, pp. 831–832 of {cite}`Cech1937`.
 :::
 
 :::{prf:proof}
@@ -87,8 +77,7 @@ Let $X$ be a topological space.
 
 1. The space $X$ is completely regular if and only if $i_X$ is inducing.
 1. The space $X$ is a Tychonoff space if and only if $i_X$ is an embedding. In this case $i_X$ is a dense embedding.
-1. The space $X$ is a Tychonoff space if and only if there is an embedding of $X$ in a compact Hausdorff space
-   (Chapter II, p. 831 of {cite}`Cech1937`; Theorem 3.2.6 of {cite}`Engelking1989`).
+1. The space $X$ is a Tychonoff space if and only if there is an embedding of $X$ in a compact Hausdorff space.
 
 :::
 
@@ -117,8 +106,7 @@ Tychonoff space, because it is homeomorphic to a subspace of a Tychonoff space (
 Let $X$ be a topological space, $C$ the set of the continuous functions $X\to[0,1]$, and $e\colon X\to[0,1]^C$ the map
 $x\mapsto(f(x))_{f\in C}$. The space $[0,1]^C$ is a compact Hausdorff space, $e$ is continuous, and
 $\beta e\colon\beta X\to[0,1]^C$ is a closed embedding with image $\overline{e(X)}$. So $\overline{e(X)}$ with the map $e$ is the
-Stone–Čech compactification of $X$ up to homeomorphism. For Tychonoff spaces $X$ this is the construction of $\beta X$ in
-Chapter II, p. 831 of {cite}`Cech1937`, Definition 19.4 of {cite}`Willard1970` and Chapter 5, p. 152 of {cite}`Kelley1975`.
+Stone–Čech compactification of $X$ up to homeomorphism.
 :::
 
 :::{prf:proof}
@@ -137,8 +125,7 @@ contained in $\overline{e(X)}$ ({prf:ref}`thm-continuity-criteria`).
 :label: prop-stone-cech-discrete
 
 Let $X$ be a discrete space. The canonical map $q_X\colon\operatorname{Ult}(X)\to\beta X$ is a homeomorphism, and
-$q_X\circ\pi_X=i_X$. So the Stone–Čech compactification of $X$ is the space of the ultrafilters on $X$; see also
-Chapter I, §9, Exercises 25 and 26 of {cite}`Bourbaki1989`.
+$q_X\circ\pi_X=i_X$. So the Stone–Čech compactification of $X$ is the space of the ultrafilters on $X$.
 :::
 
 :::{prf:proof}
@@ -148,3 +135,43 @@ property of {prf:ref}`thm-stone-cech-universal`(3). So there is a homeomorphism 
 $h\circ i_X=\pi_X$. Then $h\circ q_X\circ\pi_X=\pi_X$, and $h\circ q_X$ is the identity, because $\pi_X(X)$ is dense in
 $\operatorname{Ult}(X)$ ({prf:ref}`prop-closed-conditions-dense`). So $q_X=h^{-1}$ is a homeomorphism.
 :::
+
+% history
+
+Tychonoff proved in 1930 that the completely regular Hausdorff spaces are exactly the subspaces
+of compact Hausdorff spaces, by embedding such a space in a cube, a product of intervals (Satz
+II, p. 545 of {cite}`Tychonoff1930`). The compactification $\beta X$ was introduced in 1937 in
+two papers. Čech embedded $X$ in the cube with one factor for every continuous function from $X$
+to $[0,1]$, as in {prf:ref}`prop-stone-cech-cube`, characterised the closure of $X$ by the
+extension of bounded continuous functions, and showed that the space is determined by this
+property (Chapter II, pp. 831–832 of {cite}`Cech1937`). M. H. Stone, in a long paper that
+applies the theory of Boolean rings to topology, obtained a compact space whose points
+correspond to the maximal ideals of the ring of the bounded continuous real functions on $X$, as
+a quotient of the space of the prime ideals of a Boolean ring of subsets of $X$ (Theorem 78 of
+{cite}`Stone1937`). Stone proved that every function of the ring extends to this space (Theorem
+79 of {cite}`Stone1937`), and that the space maps continuously onto every other compactification
+of $X$ (Theorem 88 of {cite}`Stone1937`).
+
+Čech credited the proof of the existence of $\beta X$ to Tychonoff (pp. 823 and 831 of
+{cite}`Cech1937`). Herrlich and Strecker remark that this is too generous: Tychonoff kept the
+number of factors small, and the compactification obtained in this way need not have the
+extension property (pp. 265–266 of {cite}`HerrlichStrecker1997`).
+
+In 1938 Wallman constructed a compact space from the maximal filters of closed sets of a $T_1$
+space {cite:p}`Wallman1938`. For normal spaces it is again $\beta X$ (Corollary 3.6.23 of
+{cite}`Engelking1989`). Samuel used ultrafilters to compactify uniform spaces in 1948
+{cite:p}`Samuel1948Ultrafilters`.
+
+The text constructs $\beta X$ for every topological space. This generality is that of Riehl's
+book, where the existence of $\beta X$ is an application of the general theory of adjoint
+functors (Example 4.6.12 of {cite}`Riehl2016`). Engelking (Section 3.6 of
+{cite}`Engelking1989`), Willard (Section 19 of {cite}`Willard1970`) and Kelley (Chapter 5, p.
+152 of {cite}`Kelley1975`) treat Tychonoff spaces, and construct $\beta X$ as Čech did or as a
+largest compactification. The construction with ultrafilters agrees for discrete spaces with
+that of Bourbaki (Chapter I, §9, Exercise 25 of {cite}`Bourbaki1989`); for other spaces Bourbaki
+uses maximal filters of closed sets.
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files `Topology/Compactification/StoneCech.lean`, by Reid Barton,
+and `Topology/Separation/CompletelyRegular.lean`, by Matias Heikkilä.

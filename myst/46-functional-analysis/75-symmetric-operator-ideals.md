@@ -8,11 +8,7 @@ ideals obtained from the spaces $\ell^p$. This entry sets up these ideals and sh
 unit ball of $S_E(H)$ maps into a Hilbert space by a Lipschitz map whose inverse is Hölder
 continuous with exponent $2/p$, with constants independent of $H$, when $E$ has modulus of
 smoothness of power type $2$ and modulus of convexity of power type $p$
-({prf:ref}`thm-symmetric-ideal-embedding`). Naor and Ren conjectured this
-(Section 1.4, pp. 16–17 of {cite}`NaorRen2026`). For the Schatten classes they deduce it
-(Section 1.4, p. 16 of {cite}`NaorRen2026`) from Ricard's Hölder estimates for the noncommutative
-Mazur maps (Section 1 of {cite}`Ricard2015`). The results headed Lupini are from the preprint
-{cite}`LupiniSymmetricIdeals2026` of Lupini, which has not been refereed.
+({prf:ref}`thm-symmetric-ideal-embedding`).
 
 The map is built in three steps. First, a renorming of $E$ makes it $2$-convex and $q$-concave,
 with a lower $p$-estimate, all with constant one ({prf:ref}`lem-symmetric-renorming`). On positive
@@ -35,7 +31,7 @@ This entry contains:
   a modulus of convexity of power type;
 - [](#sec-positive-spectral-map): the positive spectral map and its two-sided
   estimates;
-- [](#sec-ideal-absolute-value): Davies's multiplier estimate, a Lipschitz bound for
+- [](#sec-ideal-absolute-value): a multiplier estimate for the Schatten norms, a Lipschitz bound for
   the absolute value with a controlled constant, and a positive dilation;
 - [](#sec-ideal-embeddings): the embedding of the unit ball into Hilbert space.
 
@@ -61,9 +57,8 @@ $$
 $$
 
 for every $x\in E$, every permutation $\pi$ of $\mathbb{N}$ and all scalars $\theta_n$ of modulus
-one, the left-hand series converging (Section 1 of {cite}`LupiniSymmetricIdeals2026`). The
-restriction of the norm to $c_{00}$ is then a symmetric norm in the sense of
-Section 1 of {cite}`Kosaki1992`, up to the normalisation $\|e_1\|=1$. A *symmetric norm* on $E$ is an equivalent norm under which $E$
+one, the left-hand series converging. The normalisation $\|e_1\|=1$, often made part of the
+definition, is not required here. A *symmetric norm* on $E$ is an equivalent norm under which $E$
 is again a symmetric sequence space. For a symmetric norm $L$ on $E$ we also write $L(x)$ for the
 norm of $x$.
 :::
@@ -78,8 +73,7 @@ Let $E$ be a symmetric sequence space.
    $\pi$ of $\mathbb{N}$ and all scalars $\theta_n$ of modulus one; for instance, the restriction of
    the norm of $E$. Let $x,y\in c_{00}$, and let $x^*$ and $y^*$ be the decreasing rearrangements
    of $|x|$ and $|y|$. If $\sum_{i\leq k}x^*_i\leq\sum_{i\leq k}y^*_i$ for every $k$, then
-   $\Lambda(x)\leq\Lambda(y)$
-   (Proposition 2.a.5 and Remark 1 following it of {cite}`LindenstraussTzafriri1979`).
+   $\Lambda(x)\leq\Lambda(y)$.
 2. If $y\in E$ and $x$ is a sequence with $|x|\leq|y|$, then $x\in E$ and
    $\|x\|\leq\|y\|=\||y|\|$. Hence the real sequences in $E$ form a Banach lattice under the
    coordinatewise order.
@@ -90,8 +84,8 @@ Let $E$ be a symmetric sequence space.
 :::
 
 :::{prf:proof}
-(1) Lindenstrauss and Tzafriri prove this for a norm on $\mathbb{R}^n$ under which the unit
-vectors have symmetric constant one. For $x,y\in c_{00}$ supported in $\{1,\dots,n\}$, $\Lambda$ is
+(1) For a norm on $\mathbb{R}^n$ under which the unit
+vectors have symmetric constant one, this is given here without proof. For $x,y\in c_{00}$ supported in $\{1,\dots,n\}$, $\Lambda$ is
 such a norm on the real span of $e_1,\dots,e_n$, and $\Lambda(x)=\Lambda(|x|)$,
 $\Lambda(y)=\Lambda(|y|)$, so the assertion follows.
 
@@ -117,8 +111,8 @@ Let $X$ be a compact operator on a complex Hilbert space $H$, and $|X|=(X^*X)^{1
 eigenvalues of $|X|$, counted with multiplicity and arranged in decreasing order, followed by
 zeros if there are only finitely many of them, form the sequence
 $s(X)=(s_1(X),s_2(X),\dots)$ of *singular values* of $X$. It tends to zero,
-$s_1(X)=\|X\|$, and $s(X^*)=s(X)$ (I.8.4.1 and I.8.4.2 of {cite}`Blackadar2006`), where it is called
-the characteristic list and is numbered from $0$. Clearly $s(|X|)=s(X)$, and
+$s_1(X)=\|X\|$, and $s(X^*)=s(X)$. The sequence is also called
+the characteristic list of $X$, and is then often numbered from $0$. Clearly $s(|X|)=s(X)$, and
 $s(X^*X)=(s_i(X)^2)_i$.
 
 If $H$ is a real Hilbert space, let $H_{\mathbb{C}}=H\oplus H$, whose elements are written
@@ -146,8 +140,7 @@ and final spaces as $U$, since $C$ commutes with $|X_{\mathbb{C}}|$ and $X_{\mat
 $CUC|X_{\mathbb{C}}|=X_{\mathbb{C}}$, so $CUC=U$ by uniqueness; the restriction
 $V$ of $U$ to $H$ is a partial isometry on $H$ with $X=V|X|$, initial space
 $\overline{\operatorname{Ran}|X|}$ and final space $\overline{\operatorname{Ran}X}$. In this way
-the results below for real Hilbert spaces follow from the complex case; compare the end of
-Section 5 of {cite}`LupiniSymmetricIdeals2026`.
+the results below for real Hilbert spaces follow from the complex case.
 :::
 
 :::{prf:lemma} Singular-value inequalities
@@ -162,25 +155,26 @@ $m,n,k\geq1$.
 4. If $X$ has finite rank, then $|\operatorname{Tr}X|\leq\sum_is_i(X)$.
 5. If $\xi_1,\dots,\xi_k$ are orthonormal, then
    $\sum_{i\leq k}|\langle X\xi_i,\xi_i\rangle|\leq\sum_{i\leq k}s_i(X)$.
-
-See Lemma 2.5 and Theorem 4.4 of {cite}`FackKosaki1986`.
 :::
 
 :::{prf:proof}
 By {prf:ref}`def-singular-values` we may assume that $H$ is complex: for real $H$, each
 assertion follows from the one for the complexifications of $X$, $Y$, $R$ and $S$, since
 $\operatorname{Tr}X_{\mathbb{C}}=\operatorname{Tr}X$ and
-$\langle X_{\mathbb{C}}\xi,\xi\rangle=\langle X\xi,\xi\rangle$ for $\xi\in H$. Fack and Kosaki work
-in a von Neumann algebra with a faithful normal semifinite trace $\tau$; take $B(H)$ with its usual
-trace. For $t>0$ and a bounded operator $T$ their $t$th singular number is
-$\mu_t(T)=\inf\{s\geq0:\tau(E_{(s,\infty)}(|T|))\leq t\}$
-(Definitions 1.3 and 2.1 and Proposition 2.2 of {cite}`FackKosaki1986`). If $T$ is compact,
+$\langle X_{\mathbb{C}}\xi,\xi\rangle=\langle X\xi,\xi\rangle$ for $\xi\in H$. Generalised singular
+numbers are defined
+in every von Neumann algebra with a faithful normal semifinite trace $\tau$; take $B(H)$ with its usual
+trace. For $t>0$ and a bounded operator $T$ the $t$th singular number is
+$\mu_t(T)=\inf\{s\geq0:\tau(E_{(s,\infty)}(|T|))\leq t\}$. If $T$ is compact,
 $\tau(E_{(s,\infty)}(|T|))$ is the number of indices $i$ with $s_i(T)>s$, so
-$\mu_t(T)=s_n(T)$ for $n-1\leq t<n$. Now (1) is Lemma 2.5(vi) of {cite}`FackKosaki1986`. By
-Lemma 2.5(v) of {cite}`FackKosaki1986` with $t=m-1+\varepsilon$ and $s=n-1+\varepsilon$, where
+$\mu_t(T)=s_n(T)$ for $n-1\leq t<n$. The inequalities $\mu_t(RTS)\leq\|R\|\|S\|\mu_t(T)$,
+$\mu_{t+s}(T+T')\leq\mu_t(T)+\mu_s(T')$ and
+$\int_0^k\mu_t(T+T')\,dt\leq\int_0^k\mu_t(T)\,dt+\int_0^k\mu_t(T')\,dt$ are given here without
+proof. The first is (1). By
+the second with $t=m-1+\varepsilon$ and $s=n-1+\varepsilon$, where
 $0<\varepsilon<1/2$, $s_{m+n-1}(X+Y)\leq s_m(X)+s_n(Y)$; with $m=1$ and $X-Y$ in place of $X$ this
 gives $s_n(X)\leq\|X-Y\|+s_n(Y)$, and by symmetry the second assertion of (2). Since
-$\int_0^k\mu_t(T)\,dt=\sum_{i\leq k}s_i(T)$, (3) is Theorem 4.4(ii) of {cite}`FackKosaki1986`.
+$\int_0^k\mu_t(T)\,dt=\sum_{i\leq k}s_i(T)$, the third is (3).
 
 (4) Let $X=V|X|$ be the polar decomposition ({prf:ref}`thm-polar-decomposition`) and let
 $u_1,\dots,u_r$ be orthonormal eigenvectors of $|X|$ with $|X|u_i=s_i(X)u_i$, where
@@ -201,17 +195,13 @@ $\sum_i|\langle X\xi_i,\xi_i\rangle|\leq\sum_{i\leq k}s_i(PWXP)\leq\sum_{i\leq k
 
 Let $E$ be a symmetric sequence space with norm $L$, and $H$ a Hilbert space. The
 *symmetric operator ideal* $S_E(H)$ is the set of compact operators $X$ on $H$ with
-$s(X)\in E$, normed by $\|X\|_{S_E}=L(X)=L(s(X))$
-(Section 1 of {cite}`LupiniSymmetricIdeals2026`). For every symmetric norm $N$ on $E$ we likewise write
-$N(X)=N(s(X))$. When $H$ is separable it is the space
-$I(\mathfrak{S}_\Phi^{(0)})$ of Section 1 of {cite}`Kosaki1992` for the symmetric norm
-$\Phi(x)=L(x)/L(e_1)$ on $c_{00}$, with the norm multiplied by $L(e_1)$. For $E=\ell^p$, $1\leq p<\infty$, it is the Schatten
-class $S_p(H)$ with norm $\|X\|_p=(\sum_is_i(X)^p)^{1/p}$
-(I.8.7.3 of {cite}`Blackadar2006`). The class $S_2(H)$ of Hilbert–Schmidt operators is a Hilbert
+$s(X)\in E$, normed by $\|X\|_{S_E}=L(X)=L(s(X))$. For every symmetric norm $N$ on $E$ we likewise write
+$N(X)=N(s(X))$. When $H$ is separable, $S_E(H)$ is also the closure of the finite-rank operators in the space of the compact operators $X$ with $\sup_nL(P_ns(X))<\infty$, normed by this supremum. For $E=\ell^p$, $1\leq p<\infty$, it is the Schatten
+class $S_p(H)$ with norm $\|X\|_p=(\sum_is_i(X)^p)^{1/p}$. The class $S_2(H)$ of Hilbert–Schmidt operators is a Hilbert
 space with inner product $\langle X,Y\rangle=\operatorname{Tr}(Y^*X)$, and its norm
 $\|X\|_{\mathrm{HS}}=\|X\|_2$ satisfies
 $\|X\|_{\mathrm{HS}}^2=\sum_{i,j}|\langle X\xi_j,\xi_i\rangle|^2$ for every orthonormal basis
-$(\xi_i)$ of $H$ (I.8.5.5 and I.8.5.7 of {cite}`Blackadar2006`).
+$(\xi_i)$ of $H$.
 :::
 
 :::{prf:proposition}
@@ -232,8 +222,6 @@ Let $E$ be a symmetric sequence space with norm $L$, and $H$ a Hilbert space.
    $s(X)=s(X|_{H_0})$. Hence, with $H_0$ containing the ranges of finitely many finite-rank
    operators and of their adjoints, inequalities between the singular values of square matrices,
    and between their norms $L$, hold for these operators.
-
-See Section 1 of {cite}`Kosaki1992` and I.8.7.5 of {cite}`Blackadar2006`.
 :::
 
 :::{prf:proof}
@@ -278,13 +266,11 @@ $$
  \|x-y\|\geq\varepsilon\Bigr\}\quad(0\leq\varepsilon\leq2)
 $$
 
-Section 1 of {cite}`LupiniSymmetricIdeals2026`; Lindenstrauss and Tzafriri take $x$ and $y$ of norm
-one with $\|x-y\|=\varepsilon$ in the definition of the modulus of convexity
-(Definition 1.e.1 of {cite}`LindenstraussTzafriri1979`), which gives the same function
-(p. 60 of {cite}`LindenstraussTzafriri1979`). The modulus of smoothness is *of power
+If $X$ has dimension at least $2$ over $\mathbb{R}$, taking $x$ and $y$ of norm
+one with $\|x-y\|=\varepsilon$ in the definition of the modulus of convexity gives the same function. The modulus of smoothness is *of power
 type $2$* if $\rho_X(t)\leq St^2$ for some constant $S$ and all $t$, and the modulus of
 convexity is *of power type $p$* if $\delta_X(\varepsilon)\geq K\varepsilon^p$ for some
-$K>0$ and all $\varepsilon$ (p. 63 of {cite}`LindenstraussTzafriri1979`).
+$K>0$ and all $\varepsilon$.
 :::
 
 :::{prf:definition} Convexity, concavity and lower estimates
@@ -296,7 +282,7 @@ $$
  \Bigl(\sum_j\|x_j\|^p\Bigr)^{1/p}\leq Q\Bigl\|\sum_jx_j\Bigr\|
 $$
 
-for all pairwise disjoint $x_1,\dots,x_m\in X$ (Definition 1.f.4 of {cite}`LindenstraussTzafriri1979`).
+for all pairwise disjoint $x_1,\dots,x_m\in X$.
 The real sequences in a symmetric sequence space $E$ form a Banach lattice, by part (2) of
 {prf:ref}`lem-weak-majorisation`. The space $E$ is *$p$-convex*, or *$q$-concave*, with constant $M$ if this
 lattice is ({prf:ref}`def-p-convex-lattice`), and $E$ has a lower $p$-estimate with constant
@@ -308,7 +294,7 @@ lower estimates.
 (sec-symmetric-renorming)=
 ## A renorming
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} Lattice constants from the moduli
 :label: lem-lattice-constants-from-moduli
 
 Let $2\leq p<\infty$, $0\leq S<\infty$ and $K>0$, and let $E$ be a symmetric sequence space with
@@ -319,8 +305,7 @@ $$
  C_0=\max\{4,2S+S^2+1\},\qquad A_0=(3C_0)^{1/2},\qquad Q_0=(2^pK)^{-1/p}.
 $$
 
-Then $E$ is $2$-convex with constant $A_0$ and has a lower $p$-estimate with constant $Q_0$
-(Lemma 2.1 of {cite}`LupiniSymmetricIdeals2026`).
+Then $E$ is $2$-convex with constant $A_0$ and has a lower $p$-estimate with constant $Q_0$.
 :::
 
 :::{prf:proof}
@@ -376,11 +361,6 @@ inequality also holds. Summing over $j$ gives $2^pK\sum_j\|x_j\|^p\leq\|\sum_jx_
 Let $1<p<q<\infty$. There is a constant $C_{p,q}$ such that for every $n$ and every norm $M$ on
 $\mathbb{R}^n$ that is a lattice norm for the coordinatewise order and has a lower $p$-estimate
 with constant one, $(\mathbb{R}^n,M)$ is $q$-concave with constant $C_{p,q}$.
-See Section 2 of {cite}`LupiniSymmetricIdeals2026`, which attributes it to
-Theorem 1.f.7 and Lemma 1.f.8 of {cite}`LindenstraussTzafriri1979`. By
-Theorem 1.f.7 of {cite}`LindenstraussTzafriri1979`, a Banach lattice with a lower $p$-estimate is
-$q$-concave for every $q>p$; the proof below, from the same section of the preprint, deduces the
-uniform constant from this.
 :::
 
 :::{prf:proof}
@@ -394,13 +374,13 @@ $$
  \geq\sum_k\sum_jM_k(u^{(j)}_k)^p=\sum_j\|u^{(j)}\|^p.
 $$
 
-So $X$ has a lower $p$-estimate, and therefore it is $q$-concave with some constant $C$
-(Theorem 1.f.7 of {cite}`LindenstraussTzafriri1979`). Each $(\mathbb{R}^{n_k},M_k)$ is a sublattice of
+So $X$ has a lower $p$-estimate, and therefore it is $q$-concave with some constant $C$; this
+implication, which holds in every Banach lattice, is given here without proof. Each $(\mathbb{R}^{n_k},M_k)$ is a sublattice of
 $X$ on which the norm of $X$ is $M_k$, so its $q$-concavity constant is at most $C$, which fails
 for $k>C$.
 :::
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} Renorming with constants one
 :label: lem-symmetric-renorming
 
 Let $2\leq p<q<\infty$, and let $E$ be a symmetric sequence space that is $2$-convex with
@@ -412,11 +392,6 @@ such that
 2. $(E,N)$ is $2$-convex, $q$-concave and has a lower $p$-estimate, all with constant one;
 3. for every $r$, the function $N^2$ is infinitely differentiable on $(0,\infty)^r$, the set of
    sequences supported in $\{1,\dots,r\}$ with positive coordinates there.
-
-See Lemma 2.2 of {cite}`LupiniSymmetricIdeals2026`. For $p>2$, a renorming as in the first two
-steps of the proof below exists by Lemma 1.f.11 of {cite}`LindenstraussTzafriri1979`; the explicit
-formulas also cover $p=2$. The third step is the $q$-concavity renorming of
-Theorems 6.1 and 6.4 of {cite}`GarciaSanchez2026`.
 :::
 
 :::{prf:proof}
@@ -559,7 +534,6 @@ $z\in c_{00}$ put $G(z)=N(\sqrt{|z|})^2$, where $\sqrt{|z|}=(|z_n|^{1/2})_n$.
 3. If $2\leq p<\infty$ and $E$ has a lower $p$-estimate with constant one, then
    $G(z+z')^{p/2}\geq G(z)^{p/2}+G(z')^{p/2}$ for all $z,z'\in c_{00}$ with disjoint supports.
 
-See the proof of Lemma 3.1 of {cite}`LupiniSymmetricIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -583,7 +557,7 @@ $$
 $$
 :::
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} A Clarkson inequality
 :label: lem-ideal-clarkson
 
 Let $2\leq p<\infty$, let $E$ be a symmetric sequence space, with norm $N$, that is $2$-convex and
@@ -600,8 +574,6 @@ $$
  \delta_{S_E(H)}(\varepsilon)\geq1-\bigl(1-(\varepsilon/2)^p\bigr)^{1/p}\geq k_p\varepsilon^p
  \qquad(0\leq\varepsilon\leq2)
 $$
-
-Lemma 3.1 of {cite}`LupiniSymmetricIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -644,7 +616,7 @@ $B=(U-V)/2$ gives $2\geq2N((U+V)/2)^p+2(\varepsilon/2)^p$, and
 $(1-u)^{1/p}\leq1-u/p$ for $0\leq u\leq1$.
 :::
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} Monotonicity of duality maps
 :label: lem-duality-gap
 
 Let $2\leq p<\infty$ and $k>0$, and let $X$ be a real or complex normed space with
@@ -655,8 +627,6 @@ all $y$. Then for every $R>0$ and all $x,y\in X$ with $\|x\|,\|y\|\leq R$,
 $$
  (J_x-J_y)(x-y)\geq2^{2-p}kR^{2-p}\|x-y\|^p
 $$
-
-Lemma 3.2 of {cite}`LupiniSymmetricIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -679,7 +649,7 @@ term is at least $4ks^{2-p}(d/2)^p\geq2^{2-p}kR^{2-p}d^p$.
 (sec-positive-spectral-map)=
 ## The positive spectral map
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} Second derivatives of a symmetric norm
 :label: lem-symmetric-hessians
 
 Let $2<q<\infty$, let $E$ be a symmetric sequence space, with norm $N$, that is $2$-convex and
@@ -697,8 +667,6 @@ and if $x_i\geq x_j$, then
 $$
  1\leq\frac{D_i}{D_j}\leq\Bigl(\frac{x_i}{x_j}\Bigr)^{q-2}
 $$
-
-Lemma 4.1 of {cite}`LupiniSymmetricIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -727,7 +695,7 @@ if $x_i>x_j$; if $x_i=x_j$, then $D_i=D_j$ by symmetry. The same argument for th
 symmetric function $h$ gives $D_ix_i^{2-q}\leq D_jx_j^{2-q}$.
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} The positive spectral map
 :label: prop-positive-spectral-map
 
 Let $2\leq p<q<\infty$, and let $E$ be a symmetric sequence space, with norm $N$, that is
@@ -752,7 +720,7 @@ $$
 \end{aligned}
 $$
 
-where $k_p=1/(p2^p)$ (Proposition 4.2 of {cite}`LupiniSymmetricIdeals2026`).
+where $k_p=1/(p2^p)$.
 :::
 
 :::{prf:proof}
@@ -866,28 +834,27 @@ density of the positive finite-rank operators among the positive operators in $S
 The norm of $\ell^p$, for $2\leq p<q$, satisfies the hypotheses of
 {prf:ref}`prop-positive-spectral-map`. Its gradient is
 $J(a)=\|a\|_p^{2-p}(a_i^{p-1})_i$, so $\mathcal{F}(A)=\|A\|_p^{1-p/2}A^{p/2}$ for positive
-$A\neq0$, a homogeneous form of the noncommutative Mazur map
-(Section 6 of {cite}`LupiniSymmetricIdeals2026`).
+$A\neq0$, a homogeneous form of the noncommutative Mazur map.
 
 (sec-ideal-absolute-value)=
 ## Absolute values and a positive dilation
 
-:::{prf:lemma} Davies
+:::{prf:lemma} A multiplier estimate
 :label: lem-davies-multiplier
 
 For every $1<s<\infty$ there is a constant $\gamma_s$ with the following property. For all $n$,
 all $\lambda_1,\dots,\lambda_n>0$ and $\mu_1,\dots,\mu_n>0$, and every complex $n\times n$ matrix
 $C$, the matrix $C'$ with entries
 $C'_{ij}=\frac{\lambda_i-\mu_j}{\lambda_i+\mu_j}C_{ij}$ satisfies
-$\|C'\|_s\leq\gamma_s\|C\|_s$ (Corollary 5 of {cite}`Davies1988`), Lemma 5 of {cite}`Kosaki1992`.
+$\|C'\|_s\leq\gamma_s\|C\|_s$.
 :::
 
 :::{prf:proof}
-This is Corollary 5 of {cite}`Davies1988`; see also Lemma 6 of {cite}`Davies1988` for nonnegative
+It is given here without proof, also for nonnegative
 $\lambda_i$ and $\mu_j$.
 :::
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} Interpolation
 :label: lem-ideal-interpolation
 
 Let $2\leq p<\infty$, $1<a<2$ and $p<b<\infty$, and let $E$ be a symmetric sequence space, with
@@ -898,8 +865,6 @@ $\|TX\|_b\leq M_b\|X\|_b$ for all $X$. Then for every $n\times n$ matrix $X$,
 $$
  L(TX)\leq\Bigl(\frac{2M_a}{1-2^{1/2-1/a}}+\frac{\sqrt2M_b}{1-2^{1/b-1/p}}\Bigr)L(X)
 $$
-
-Section 5 of {cite}`LupiniSymmetricIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -952,7 +917,7 @@ Hence $s(TX)\leq D_2(M_aH_a(x)+M_bR_b(x))$, and the bounds above with
 {prf:ref}`lem-weak-majorisation`(2) give the assertion.
 :::
 
-:::{prf:proposition} Lupini
+:::{prf:proposition} Lipschitz bound for the absolute value
 :label: prop-ideal-absolute-value
 
 Let $2\leq p<\infty$, let $E$ be a symmetric sequence space, with norm $L$, that is $2$-convex and
@@ -969,8 +934,6 @@ Then
 $$
  L(|A|-|B|)\leq K_pL(A-B)\qquad(A,B\in S_E(H))
 $$
-
-Section 5 of {cite}`LupiniSymmetricIdeals2026`; compare Corollary 7 and Theorem 11 of {cite}`Kosaki1992`.
 :::
 
 :::{prf:proof}
@@ -1011,12 +974,12 @@ $L(P_ms(|A|-|B|))=\lim_kL(P_ms(|A_k|-|B_k|))\leq K_pL(A-B)$, and
 {prf:ref}`lem-weak-majorisation`(3) gives the assertion.
 :::
 
-For separable $H$, Kosaki showed that an estimate $L(|A|-|B|)\leq CL(A-B)$ holds on $S_E(H)$,
-for some constant $C$, if and only if the Boyd indices of the norm of $E$, which he defines
-through dilation operators on sequences, are non-trivial (Theorem 11 of {cite}`Kosaki1992`). The point of
+For separable $H$, an estimate $L(|A|-|B|)\leq CL(A-B)$ holds on $S_E(H)$,
+for some constant $C$, if and only if the Boyd indices of the norm of $E$, which are defined
+through dilation operators on sequences, are non-trivial. The point of
 {prf:ref}`prop-ideal-absolute-value` is the control of the constant.
 
-:::{prf:lemma} Lupini
+:::{prf:lemma} A positive dilation
 :label: lem-positive-dilation
 
 Let $2\leq p<\infty$, let $E$ be a symmetric sequence space, with norm $L$, that is $2$-convex and
@@ -1034,8 +997,6 @@ for $A,B\in S_E(H)$,
 $$
  L(A-B)\leq L(\mathcal{P}(A)-\mathcal{P}(B))\leq2(K_p+1)L(A-B)
 $$
-
-Section 5 of {cite}`LupiniSymmetricIdeals2026`.
 :::
 
 :::{prf:proof}
@@ -1057,7 +1018,7 @@ matrix with a single non-zero entry $X$ has the singular values of $X$, so the t
 (sec-ideal-embeddings)=
 ## Lipschitz embeddings into Hilbert space
 
-:::{prf:theorem} Lupini
+:::{prf:theorem} Lipschitz embedding of the unit ball
 :label: thm-symmetric-ideal-embedding
 
 Let $2\leq p<\infty$, $0\leq S<\infty$ and $K>0$, and let $E$ be a real or complex symmetric
@@ -1074,9 +1035,6 @@ $$
  c\|A-B\|_{S_E}^{p/2}\leq\|F(A)-F(B)\|_{\mathrm{HS}}\leq C\|A-B\|_{S_E}
  \qquad(A,B\in B_{S_E(H)})
 $$
-
-Theorem 1.1 of {cite}`LupiniSymmetricIdeals2026`. This answers a conjecture of Naor and Ren
-(Section 1.4, pp. 16–17 of {cite}`NaorRen2026`).
 :::
 
 :::{prf:proof}
@@ -1105,8 +1063,49 @@ So $C=2\sqrt2\,p\beta(K_p+1)$ and $c=(2^{2-p}k_p(2\beta)^{2-p}\alpha^p)^{1/2}$ s
 depend only on $p$, $S$ and $K$.
 :::
 
-For $p=2$ there is a simpler argument (Section 6 of {cite}`LupiniSymmetricIdeals2026`). Applying
+For $p=2$ there is a simpler argument. Applying
 {prf:ref}`lem-lattice-constants-from-moduli` to the vectors $x_ie_i$ gives
 $Q_0^{-1}\|e_1\|\|x\|_{\ell^2}\leq\|x\|\leq A_0\|e_1\|\|x\|_{\ell^2}$, so
 $\|A\|_{S_E}$ and $\|e_1\|\|A\|_{\mathrm{HS}}$ are equivalent with constants depending on $S$ and
 $K$, and a multiple of the identity is a bi-Lipschitz map into $S_2(H)$.
+
+% history
+
+Calkin began the study of the ideals of operators on a Hilbert space in 1941 and matched them
+with ideals of sequences {cite:p}`Calkin1941`. Norms of the kind used here had been considered
+for matrices by von Neumann in 1937: a symmetric norm on $n$-tuples, applied to the singular
+values, gives a norm on the $n\times n$ matrices {cite:p}`vonNeumann1937Matrix`. Schatten and
+von Neumann carried this over to compact operators in their papers on cross-spaces
+{cite:p}`SchattenvonNeumann1946, SchattenvonNeumann1948`, from which the Schatten classes have
+their name. This early history is told by Diestel, Jarchow and Pietsch
+{cite:p}`DiestelJarchowPietsch2001`. The books of Schatten {cite:p}`Schatten1960` and of Gohberg
+and Krein {cite:p}`GohbergKrein1969` give a full account of the ideals defined by symmetric
+norms. Fack and Kosaki extended the singular numbers and their inequalities to von Neumann
+algebras with a trace {cite:p}`FackKosaki1986`; the proof of
+{prf:ref}`lem-singular-value-inequalities` uses their form. The other basic facts follow
+Blackadar's book {cite:p}`Blackadar2006` and a paper of Kosaki (Section 1 of
+{cite}`Kosaki1992`).
+
+Lower estimates in Banach lattices go back to Shimogaki {cite:p}`Shimogaki1965` and to Figiel
+and Johnson {cite:p}`FigielJohnson1974`. That a lower $p$-estimate implies $q$-concavity for
+$q>p$ is due to Maurey {cite:p}`Maurey1974` and to Maurey and Pisier {cite:p}`MaureyPisier1976`.
+These credits are from the book of Lindenstrauss and Tzafriri
+{cite:p}`LindenstraussTzafriri1979`, which the entry follows for lattices and for the moduli.
+The first two steps in the proof of {prf:ref}`lem-symmetric-renorming` have a counterpart there
+for $p>2$ (Lemma 1.f.11 of {cite}`LindenstraussTzafriri1979`), and the third is a renorming
+found in a survey of García-Sánchez (Theorems 6.1 and 6.4 of {cite}`GarciaSanchez2026`).
+
+Davies proved in 1988 that the absolute value is a Lipschitz map for the Schatten norm with
+$1<p<\infty$, and that it is not for $p=1$ and $p=\infty$ {cite:p}`Davies1988`. The multiplier
+estimate of {prf:ref}`lem-davies-multiplier` is the main tool of that paper. Kosaki
+characterised in 1992 the symmetric norms for which the absolute value is Lipschitz
+{cite:p}`Kosaki1992`, without a bound for the constant in terms of convexity.
+
+Naor and Ren conjectured {prf:ref}`thm-symmetric-ideal-embedding` (Section 1.4, pp. 16–17 of
+{cite}`NaorRen2026`). For the Schatten classes, and more generally for the noncommutative
+$L^p$-spaces, they deduce it (Section 1.4, p. 16 of {cite}`NaorRen2026`) from the Hölder
+estimates that Ricard proved for the noncommutative Mazur maps (Section 1 of
+{cite}`Ricard2015`). The theorem was proved by Lupini in a preprint of 2026 that has not been
+refereed {cite:p}`LupiniSymmetricIdeals2026`. The renorming, the inequalities for the ideals and
+the constants of [](#sec-symmetric-renorming) to [](#sec-ideal-embeddings) are taken from it, as
+is the simpler argument for $p=2$ (Section 6 of {cite}`LupiniSymmetricIdeals2026`).

@@ -5,134 +5,136 @@ The closed unit ball of an infinite-dimensional normed space is not compact
 have fewer open sets and so more compact sets, and the unit ball of a dual
 space is compact for the weak* topology. This section collects their basic
 properties; reflexivity and separability are taken up in
-Sections~\ref{sec:reflexivity} and~\ref{sec:separability}. The weak-star derived sets
-(Section~\ref{sec:wsd-derived-sets}), the transfinite iterates of the weak-star
-sequential closure, are from a preprint of Lupini posted on Zenodo
-\cite{LupiniOperatorImages2026}, which has not been refereed; its results are proved
-there by its arguments.
+Sections~\ref{sec:reflexivity} and~\ref{sec:separability}. The weak-star derived sets, the transfinite iterates of the weak-star
+sequential closure, are the subject of
+Section~\ref{sec:wsd-derived-sets}.
 
 \begin{definition}[Weak topology]\label{def:weak-topology}
 \uses{def:operator-norm}
+\source{\cite[Section~3.2, Definition, and Proposition~3.4]{Brezis2011};
+  \cite[Examples~3.1.4(2)]{Davidson2025}; \cite[Proposition~3.5(i)]{Brezis2011}}
 The \emph{weak topology} $\sigma(X,X^*)$ of a normed space $X$ is the coarsest
 topology on $X$ for which every $f\in X^*$ is continuous. A neighbourhood base
 of $x_0$ consists of the sets $\{x:|f_i(x-x_0)|<\varepsilon,\ i=1,\dots,k\}$
-with $f_1,\dots,f_k\in X^*$ and $\varepsilon>0$
-\cite[Section~3.2, Definition, and Proposition~3.4]{Brezis2011},
-\cite[Examples~3.1.4(2)]{Davidson2025}. A sequence $(x_n)$ converges weakly
+with $f_1,\dots,f_k\in X^*$ and $\varepsilon>0$. A sequence $(x_n)$ converges weakly
 to $x$, written $x_n\rightharpoonup x$, if and only if $f(x_n)\to f(x)$ for every
-$f\in X^*$ \cite[Proposition~3.5(i)]{Brezis2011}.
+$f\in X^*$.
 \end{definition}
 
 \begin{definition}[Weak* topology]\label{def:weak-star-topology}
 \uses{def:bidual}
+\source{\cite[Section~3.4, Definition, and Propositions~3.12 and~3.13(i)]{Brezis2011};
+  \cite[Definition~2.6.13 and Remark~2.6.14]{Davidson2025};
+  \cite[Section~3.4, Remark~11]{Brezis2011}}
 The \emph{weak* topology} $\sigma(X^*,X)$ on the dual $X^*$ of a normed space
 $X$ is the coarsest topology for which the evaluations $f\mapsto f(x)$, $x\in
 X$, are continuous; a net $(f_\lambda)$ converges weak* to $f$ if and only if
-$f_\lambda(x)\to f(x)$ for every $x\in X$ \cite[Section~3.4, Definition, and
-Propositions~3.12 and~3.13(i)]{Brezis2011}, \cite[Definition~2.6.13 and
-Remark~2.6.14]{Davidson2025}. Since $X\subseteq X^{**}$, it is coarser than the
-weak topology $\sigma(X^*,X^{**})$, and strictly so unless $X$ is reflexive
-\cite[Section~3.4, Remark~11]{Brezis2011}.
+$f_\lambda(x)\to f(x)$ for every $x\in X$. Since $X\subseteq X^{**}$, it is coarser than the
+weak topology $\sigma(X^*,X^{**})$, and strictly so unless $X$ is reflexive.
 \end{definition}
 
 \begin{proposition}\label{prop:weak-convergence}
 \uses{def:weak-topology, def:weak-star-topology, cor:weakly-bounded, cor:norming-functionals}
+\source{\cite[Propositions~3.3, 3.5, 3.11 and~3.13]{Brezis2011};
+  \cite[Section~3.4, Remark~9]{Brezis2011}}
 Let $X$ be a Banach space. The weak topology of $X$ and the weak* topology of
 $X^*$ are Hausdorff. If $x_n\rightharpoonup x$ in $X$, then $(x_n)$ is
 bounded and $\|x\|\leq\liminf_n\|x_n\|$; if moreover $f_n\to f$ in norm in
 $X^*$, then $f_n(x_n)\to f(x)$. Likewise, a weak* convergent sequence
-$f_n\to f$ in $X^*$ is bounded and $\|f\|\leq\liminf_n\|f_n\|$
-\cite[Propositions~3.3, 3.5, 3.11 and~3.13]{Brezis2011}. In general one
+$f_n\to f$ in $X^*$ is bounded and $\|f\|\leq\liminf_n\|f_n\|$. In general one
 cannot conclude that $f_n(x_n)\to f(x)$ when both sequences converge only
-weakly \cite[Section~3.4, Remark~9]{Brezis2011}.
+weakly.
 \end{proposition}
 
 \begin{proof}
 \uses{def:weak-topology, def:weak-star-topology, cor:weakly-bounded, cor:norming-functionals}
+\source{\cite[proof of Proposition~3.5]{Brezis2011}}
 Boundedness follows from Corollary~\ref{cor:weakly-bounded}. Passing to the limit
 in $|f(x_n)|\leq\|f\|\,\|x_n\|$ and taking the supremum over $\|f\|\leq1$
 gives $\|x\|\leq\liminf\|x_n\|$ by Corollary~\ref{cor:norming-functionals}, and
-$|f_n(x_n)-f(x)|\leq\|f_n-f\|\,\|x_n\|+|f(x_n-x)|$
-\cite[proof of Proposition~3.5]{Brezis2011}.
+$|f_n(x_n)-f(x)|\leq\|f_n-f\|\,\|x_n\|+|f(x_n-x)|$.
 \end{proof}
 
 \begin{proposition}\label{prop:weak-infinite-dimension}
 \uses{def:weak-topology, thm:finite-dimensional-norms}
+\source{\cite[Proposition~3.6 and Section~3.2, Remarks~2 and~3]{Brezis2011}}
 On a finite-dimensional space the weak and norm topologies coincide. If $X$ is
 infinite-dimensional, every weak neighbourhood of a point contains a line
 through it; the weak closure of the unit sphere is the closed unit ball, the open
-unit ball is not weakly open, and the weak topology is not metrizable
-\cite[Proposition~3.6 and Section~3.2, Remarks~2 and~3]{Brezis2011}.
+unit ball is not weakly open, and the weak topology is not metrizable.
 \end{proposition}
 
 \begin{proposition}[Weakly continuous functionals]\label{prop:weak-continuous-functionals}
 \uses{def:weak-topology, def:weak-star-topology, def:bidual}
+\source{\cite[Proposition~3.14, Lemma~3.2 and Corollary~3.15]{Brezis2011};
+  \cite[Lemma~3.1.7 and Corollary~3.1.8]{Davidson2025}}
 The linear functionals on a normed space $X$ that are continuous for
 $\sigma(X,X^*)$ are exactly the elements of $X^*$. The linear functionals on
 $X^*$ that are continuous for $\sigma(X^*,X)$ are exactly the evaluations at
 points of $X$; consequently a weak* closed hyperplane in $X^*$ has the form
-$\{f:f(x_0)=\alpha\}$ with $x_0\in X$ \cite[Proposition~3.14, Lemma~3.2 and
-Corollary~3.15]{Brezis2011}, \cite[Lemma~3.1.7 and
-Corollary~3.1.8]{Davidson2025}.
+$\{f:f(x_0)=\alpha\}$ with $x_0\in X$.
 \end{proposition}
 
-\begin{theorem}[Mazur]\label{thm:mazur}
+\begin{theorem}[Mazur's theorem]\label{thm:mazur}
 \uses{def:weak-topology, thm:separation}
+\source{\cite[Theorem~3.7 and Corollary~3.8]{Brezis2011};
+  \cite[Proposition~3.3.13]{Davidson2025}}
 A convex subset of a normed space is weakly closed if and only if it is norm
 closed. Consequently, if $x_n\rightharpoonup x$, then some sequence of convex
 combinations of the $x_n$ converges to $x$ in norm, and every norm-closed ball
-of $X^*$ is weak* closed \cite[Theorem~3.7 and Corollary~3.8]{Brezis2011},
-\cite[Proposition~3.3.13]{Davidson2025}.
+of $X^*$ is weak* closed.
 \end{theorem}
 
 \begin{proof}
 \uses{def:weak-topology, thm:separation}
+\source{\cite[proof of Theorem~3.7]{Brezis2011}; \cite[proof of Corollary~3.8]{Brezis2011}}
 If $C$ is norm closed and convex and $x_0\notin C$, the second geometric form of
 the Hahn--Banach theorem (Theorem~\ref{thm:separation}) gives $f\in X^*$ and
 $\alpha$ with $\operatorname{Re}f(x_0)<\alpha<\operatorname{Re}f(y)$ for all
 $y\in C$; so $\{x:\operatorname{Re}f(x)<\alpha\}$ is a weak neighbourhood of
-$x_0$ disjoint from $C$ \cite[proof of Theorem~3.7]{Brezis2011}. For the
+$x_0$ disjoint from $C$. For the
 second statement apply this to the norm closure of the convex hull of
-$\{x_n\}$ \cite[proof of Corollary~3.8]{Brezis2011}. A closed ball of $X^*$ is an
+$\{x_n\}$. A closed ball of $X^*$ is an
 intersection of the weak* closed sets $\{f:|f(x)|\leq r\}$, $\|x\|\leq1$.
 \end{proof}
 
 \begin{proposition}[Continuity of operators]\label{prop:weak-continuity-operators}
 \uses{def:weak-topology, def:weak-star-topology, def:adjoint}
+\source{\cite[Propositions~4.1.4 and~4.1.5 and Theorem~4.1.2(6)]{Davidson2025};
+  \cite[Theorem~3.10]{Brezis2011}}
 Let $X$ and $Y$ be Banach spaces. A linear map $T\colon X\to Y$ is bounded if and
 only if it is continuous for the weak topologies. The adjoint of $T\in B(X,Y)$ is
 continuous for the weak* topologies, and conversely every linear map $Y^*\to
 X^*$ that is continuous for the weak* topologies is the adjoint of some
-$T\in B(X,Y)$ \cite[Propositions~4.1.4 and~4.1.5 and
-Theorem~4.1.2(6)]{Davidson2025}, \cite[Theorem~3.10]{Brezis2011}.
+$T\in B(X,Y)$.
 \end{proposition}
 
-\begin{theorem}[Banach--Alaoglu]\label{thm:banach-alaoglu}
+\begin{theorem}[Banach--Alaoglu theorem]\label{thm:banach-alaoglu}
 \uses{def:weak-star-topology, def:operator-norm}
-The closed unit ball of the dual of a Banach space is weak* compact
-\cite[Theorem~3.4.1]{Davidson2025}, \cite[Theorem~3.16]{Brezis2011}. Brezis
-names it after Banach, Alaoglu and Bourbaki \cite[Theorem~3.16]{Brezis2011}.
+\source{\cite[Theorem~3.4.1]{Davidson2025}; \cite[Theorem~3.16]{Brezis2011}}
+The closed unit ball of the dual of a Banach space is weak* compact.
 \end{theorem}
 
 \begin{proof}
 \uses{def:weak-star-topology, def:operator-norm}
+\source{\cite[proof of Theorem~3.4.1]{Davidson2025}}
 Let $D=\prod_{x\in X}\{z\in\mathbb{F}:|z|\leq\|x\|\}$, which is compact by
 Tychonoff's theorem. The map $f\mapsto(f(x))_{x\in X}$ is a homeomorphism of
 the unit ball of $X^*$ with its weak* topology onto its image in $D$, and the
-image, the set of linear elements of $D$, is closed
-\cite[proof of Theorem~3.4.1]{Davidson2025}.
+image, the set of linear elements of $D$, is closed.
 \end{proof}
 
-\begin{theorem}[Goldstine]\label{thm:goldstine}
+\begin{theorem}[Goldstine's theorem]\label{thm:goldstine}
 \uses{def:bidual, def:weak-star-topology, thm:separation, thm:mazur}
+\source{\cite[Theorem~3.3.14]{Davidson2025}; \cite[Lemma~3.4]{Brezis2011}}
 For a Banach space $X$, the image of the closed unit ball of $X$ in $X^{**}$ is
 weak* dense in the closed unit ball of $X^{**}$; in particular $X$ is weak*
-dense in $X^{**}$ \cite[Theorem~3.3.14]{Davidson2025},
-\cite[Lemma~3.4]{Brezis2011}.
+dense in $X^{**}$.
 \end{theorem}
 
 \begin{proof}
 \uses{def:bidual, def:weak-star-topology, thm:separation, thm:mazur, prop:weak-continuous-functionals}
+\source{\cite[proof of Theorem~3.3.14]{Davidson2025}}
 Let $A$ be the weak* closure of the unit ball of $X$ in $X^{**}$; it is convex
 and contained in the unit ball of $X^{**}$, which is weak* closed by
 Theorem~\ref{thm:mazur}. If $\Phi$ is in that ball but not in $A$, separation
@@ -140,52 +142,49 @@ in the locally convex space $(X^{**},\sigma(X^{**},X^*))$
 (Theorem~\ref{thm:separation}), whose continuous functionals are given by $X^*$
 (Proposition~\ref{prop:weak-continuous-functionals}), yields $f\in X^*$ with
 $\|f\|=\sup_{a\in A}\operatorname{Re}a(f)<\operatorname{Re}\Phi(f)\leq\|f\|$,
-which is absurd \cite[proof of Theorem~3.3.14]{Davidson2025}.
+which is absurd.
 \end{proof}
 
-\begin{theorem}[Krein--\v{S}mulian]\label{thm:krein-smulian}
+\begin{theorem}[Krein--\v{S}mulian theorem]\label{thm:krein-smulian}
 \uses{def:weak-star-topology}
+\source{\cite[Theorem~3.6.2 and Corollaries~3.6.3 and~3.6.4]{Davidson2025};
+  \cite[Theorem~3.33]{Brezis2011}; \cite[Corollary~3.6.7]{Davidson2025}}
 Let $X$ be a Banach space and $K\subseteq X^*$ convex. Then $K$ is weak* closed
 if and only if $K\cap rB_{X^*}$ is weak* closed for every $r>0$. In particular a
 subspace of $X^*$ is weak* closed if and only if its intersection with the
 closed unit ball is weak* closed, and an element of $X^{**}$ belongs to $X$ if
-and only if it is weak* continuous on the unit ball of $X^*$
-\cite[Theorem~3.6.2 and Corollaries~3.6.3 and~3.6.4]{Davidson2025},
-\cite[Theorem~3.33]{Brezis2011}. If $X$ is separable, a convex subset of $X^*$
-is weak* closed as soon as it is weak* sequentially closed
-\cite[Corollary~3.6.7]{Davidson2025}. Brezis names the theorem after Banach,
-Dieudonn\'e, Krein and \v{S}mulian \cite[Theorem~3.33]{Brezis2011}.
+and only if it is weak* continuous on the unit ball of $X^*$. If $X$ is separable, a convex subset of $X^*$
+is weak* closed as soon as it is weak* sequentially closed.
 \end{theorem}
 
 \begin{proposition}[Weak* closed subspaces]\label{prop:weak-star-closed-subspaces}
 \uses{prop:annihilators, prop:subspace-quotient-duals, def:weak-star-topology, prop:weak-continuous-functionals}
+\source{\cite[Lemma~2.6.15 and Corollary~2.6.17]{Davidson2025}}
 Let $X$ be a Banach space and $Z\subseteq X^*$. The annihilator $Y^\perp$ of
 any $Y\subseteq X$ is weak* closed, and $(Z_\perp)^\perp$ is the weak* closed
 linear span of $Z$. Consequently every weak* closed subspace $N$ of $X^*$ is
 isometrically isomorphic to the dual of $X/N_\perp$, through
-Proposition~\ref{prop:subspace-quotient-duals}
-\cite[Lemma~2.6.15 and Corollary~2.6.17]{Davidson2025}.
+Proposition~\ref{prop:subspace-quotient-duals}.
 \end{proposition}
 
 \subsection{Weak-star derived sets}\label{sec:wsd-derived-sets}
 
 The weak-star closure of a subset of a dual Banach space is in general not reached
-by taking limits of weak-star convergent sequences once: Mazurkiewicz gave the
-first example in which the set of such limits is not weak-star sequentially closed
-\cite{Mazurkiewicz1930}, and Banach iterated the operation transfinitely. The
-resulting \emph{weak-star derived sets} measure how far a subspace of a dual space
-is from being weak-star closed; see Ostrovskii's survey \cite{Ostrovskii2001}. For
-the dual of a separable nonquasireflexive Banach space, Ostrovskii showed that
-every countable successor order occurs for total subspaces \cite{Ostrovskii1987};
+by taking limits of weak-star convergent sequences once, because the set of such
+limits need not be weak-star sequentially closed. The transfinite iterates of the
+operation, the \emph{weak-star derived sets}, measure how far a subspace of a dual space
+is from being weak-star closed. In
+the dual of a separable nonquasireflexive Banach space
+every countable successor order occurs for total subspaces;
 these subspaces are the input of the Borel classification of operator ranges
-(Section~\ref{sec:operator-ranges}). The results of this subsection, from a preprint
-of Lupini \cite{LupiniOperatorImages2026}, show that a first derived set need not be norm closed, characterise the
+(Section~\ref{sec:operator-ranges}). The results of this subsection
+show that a first derived set need not be norm closed, characterise the
 adjoint ranges, and construct subspaces with proper norm-dense derived sets at
-every countable limit order, answering a question of Silber and Ostrovskii on the
-convex sets of limit order. They are proved here by its arguments.
+every countable limit order. They also give convex sets of every countable limit order.
 
-\begin{definition}[Weak-star derived sets {\cite[Section~7]{LupiniOperatorImages2026}}]\label{def:wsd-derived-sets}
+\begin{definition}[Weak-star derived sets]\label{def:wsd-derived-sets}
 \uses{def:weak-star-topology, def:bidual}
+\origin{\cite[Section~7]{LupiniOperatorImages2026}}
 Let $V$ be a Banach space, not necessarily separable, with closed dual unit ball
 $B_{V^*}$, and let $A\subseteq V^*$. The \emph{weak-star derived sets} of $A$ are
 \[
@@ -217,8 +216,9 @@ is bounded by the uniform boundedness principle and converges at every
 $e_m\in\ell^1$.  We write $e_m$ for the unit vectors of both $\ell^1$ and
 $\ell^\infty$, and $\mathbf 1_S$ for the indicator function of $S\subseteq\mathbb N$.
 
-\begin{proposition}[Derived sets that are not norm closed {\cite[Proposition~6.1]{LupiniOperatorImages2026}}]\label{prop:wsd-not-closed}
+\begin{proposition}[Derived sets that are not norm closed]\label{prop:wsd-not-closed}
 \uses{def:wsd-derived-sets}
+\origin{\cite[Proposition~6.1]{LupiniOperatorImages2026}}
 There is a total linear subspace $M\subseteq\ell^\infty=(\ell^1)^*$ such
 that $M_{(1)}$ is not norm closed while $M_{(2)}=\ell^\infty$.  The same
 holds for the norm closure $\overline M$ of $M$ in place of $M$.
@@ -293,6 +293,7 @@ and $\overline M$ is total because $M$ is.
 
 \begin{definition}[Norming and total subspaces]\label{def:wsd-norming}
 \uses{def:bidual}
+\source{\cite[Remark~1.6]{BDP2000}}
 Let $X$ be a Banach space, let $B_X$ and $B^*$ be the closed unit balls of $X$
 and $X^*$, respectively, and let $M$ be a linear subspace of $X^*$. Then
 $M$ is \emph{norming} if there is $c>0$ such that
@@ -300,20 +301,23 @@ $\sup\{|f(x)|:f\in M,\ \|f\|\le1\}\ge c\|x\|$ for every $x\in X$, and $M$
 is \emph{total} if $f(x)=0$ for all $f\in M$ implies $x=0$.  We write
 $M_\perp=\{z\in X^{**}:z(f)=0\ \text{for all}\ f\in M\}$; note that
 $X\cap M_\perp=\{0\}$ if and only if $M$ is total, where $X$ is identified
-with its canonical image in $X^{**}$ \cite[Remark~1.6]{BDP2000}.
+with its canonical image in $X^{**}$.
 \end{definition}
 
-\begin{lemma}[Norming subspaces {\cite[Lemma~6.3]{LupiniOperatorImages2026}}]\label{lem:wsd-norming}
+\begin{lemma}[Norming subspaces]\label{lem:wsd-norming}
 \uses{def:wsd-norming, def:wsd-derived-sets}
+\origin{\cite[Lemma~6.3]{LupiniOperatorImages2026}}
+\source{see also \cite[Chapter~II, \S1, Theorems~1 and~2]{PetuninPlichko1980};
+  \cite[Th\'eor\`emes~6 and~7]{Dixmier1948};
+  see also \cite[Chapter~II, \S2, Theorem~1]{PetuninPlichko1980};
+  \cite[Th\'eor\`eme~10]{Dixmier1948}}
 Let $X$ be a separable Banach space and $M$ a linear subspace of $X^*$.
 \begin{enumerate}
 \item[(a)] $M_{(1)}=\bigcup_{k\ge1}\overline{M\cap kB^*}^{\,\text{weak}^*}=\bigcup_{k\ge1}k\cdot\overline{M\cap B^*}^{\,\text{weak}^*}$,
       and each $\overline{M\cap kB^*}^{\,\text{weak}^*}$ is weak-star compact, hence norm
-      closed (cf.~\cite[Chapter~II, \S1, Theorems~1 and~2]{PetuninPlichko1980}).
-\item[(b)] $M$ is norming if and only if $M_{(1)}=X^*$
-      (Dixmier \cite[Th\'eor\`emes~6 and~7]{Dixmier1948}; cf.\
-      \cite[Chapter~II, \S2, Theorem~1]{PetuninPlichko1980}).
-\item[(c)] (Dixmier \cite[Th\'eor\`eme~10]{Dixmier1948}) If $M$ is total, then $M$ is
+      closed.
+\item[(b)] $M$ is norming if and only if $M_{(1)}=X^*$.
+\item[(c)] If $M$ is total, then $M$ is
       norming if and only if $X+M_\perp$ is closed in $X^{**}$.
 \end{enumerate}
 \end{lemma}
@@ -374,7 +378,9 @@ quotient map.
 
 \subsubsection{Adjoint ranges}\label{sec:wsd-limit-derived}
 
-\begin{proposition}[Characterisation of adjoint ranges {\cite[Proposition~7.1]{LupiniOperatorImages2026}}]\label{prop:wsd-adjoint-range-recognition}
+\begin{proposition}[Characterisation of adjoint ranges]\label{prop:wsd-adjoint-range-recognition}
+\origin{\cite[Proposition~7.1]{LupiniOperatorImages2026}}
+\source{\cite[Theorem~2.2 and Corollary~2.4]{JimenezSevillaLajaraRuizRisueno2026}}
 Let $E$ be a real Banach space and $R\subseteq E^*$ a linear subspace.
 The following conditions are equivalent:
 \begin{enumerate}
@@ -384,12 +390,11 @@ real Banach space $F$.
 symmetric set $K\subseteq E^*$.
 \end{enumerate}
 Moreover, finite sums and finite intersections of adjoint ranges in
-$E^*$ are adjoint ranges. These are
-\cite[Theorem~2.2 and Corollary~2.4]{JimenezSevillaLajaraRuizRisueno2026}.
+$E^*$ are adjoint ranges.
 \end{proposition}
 \begin{proof}
-If (i) holds, take $K=S^*(B_{F^*})$ and use Banach--Alaoglu and
-weak-star continuity of $S^*$. Conversely, given $K$ as in (ii), put
+If (i) holds, take $K=S^*(B_{F^*})$ and use the Banach--Alaoglu theorem and
+the weak-star continuity of $S^*$. Conversely, given $K$ as in (ii), put
 $p(x)=\sup_{f\in K}|f(x)|$. Uniform boundedness makes $p$ a continuous
 seminorm on $E$. Let $F$ be the completion of the normed space
 $E/\ker p$ with its norm induced by $p$, and let $S:E\to F$ be the
@@ -406,21 +411,21 @@ and rescale by $\max(n,m)$. Induction gives the finite assertions.
 
 \subsubsection{The convex limit-order question}\label{sec:wsd-the-convex-limit-order-question}
 
-The first question of \cite[Section~3]{Silber2021}, also recorded as
-\cite[Question~1.2, p.~294]{Ostrovskii2023}, asks whether a convex
-set can have nonzero countable limit derived order. This differs from
-\cite[Question~1]{Silber2023}, which asks for a linear subspace
-whose limit derivative is proper and norm dense in each Banach space
-satisfying the stated nonquasireflexivity and separable-dual-subspace
-hypotheses. The results below answer the existential convex question
-(Corollary~\ref{cor:wsd-convex-limit-orders}), and the latter question for spaces
+Two questions are considered here. The first is whether a convex
+set can have nonzero countable limit derived order. The second is whether, for each
+nonquasireflexive Banach space that contains an infinite-dimensional subspace with
+separable dual, there is a linear subspace of the dual
+whose limit derivative is proper and norm dense.
+The results below answer the first question
+(Corollary~\ref{cor:wsd-convex-limit-orders}), and the second question for spaces
 containing a closed nonquasireflexive subspace with separable dual
-(Corollary~\ref{cor:wsd-silber-limit}); Silber's question in its full generality
-remains open (Remark~\ref{rem:wsd-silber-remaining-case}).
+(Corollary~\ref{cor:wsd-silber-limit}). They do not settle the second question
+in general (Remark~\ref{rem:wsd-silber-remaining-case}).
 
 
-\begin{lemma}[A direct-sum construction at a limit ordinal {\cite[Lemma~7.2]{LupiniOperatorImages2026}}]\label{lem:wsd-derived-direct-sum}
+\begin{lemma}[A direct-sum construction at a limit ordinal]\label{lem:wsd-derived-direct-sum}
 \uses{def:wsd-derived-sets}
+\origin{\cite[Lemma~7.2]{LupiniOperatorImages2026}}
 Let $\lambda$ be a nonzero countable limit ordinal, let $(X_n)$ be
 Banach spaces, and put either $X=(\bigoplus_n X_n)_{\ell^p}$ with
 $1<p<\infty$, or $X=(\bigoplus_n X_n)_{c_0}$.
@@ -478,8 +483,9 @@ by induction. At a nonzero limit the zeroth stage causes no difficulty
 because $A\subseteq (A_0)_{(1)}$. This proves the assertion.
 \end{proof}
 
-\begin{lemma}[Passing to a containing Banach space {\cite[Lemma~7.3]{LupiniOperatorImages2026}}]\label{lem:wsd-derived-restriction}
+\begin{lemma}[Passing to a containing Banach space]\label{lem:wsd-derived-restriction}
 \uses{def:wsd-derived-sets}
+\origin{\cite[Lemma~7.3]{LupiniOperatorImages2026}}
 Let $W$ be a closed linear subspace of a Banach space $V$, and let
 $q:V^*\to W^*$ be restriction. For every linear subspace $D\subseteq W^*$
 and every ordinal $\gamma$,
@@ -493,8 +499,8 @@ pass to the corresponding derivative in $V^*$.
 \begin{proof}
 One inclusion at the first stage follows from bounded weak-star
 continuity of $q$. For the other, let $qv^*$ be the weak-star limit of
-a bounded net $(b_i)$ in $D$. By Hahn--Banach choose bounded lifts
-$v_i^*$ with $qv_i^*=b_i$. Banach--Alaoglu gives a weak-star convergent
+a bounded net $(b_i)$ in $D$. By the Hahn--Banach theorem choose bounded lifts
+$v_i^*$ with $qv_i^*=b_i$. The Banach--Alaoglu theorem gives a weak-star convergent
 subnet, with limit $v_0^*$ satisfying $qv_0^*=qv^*$. Translating the
 subnet by $v^*-v_0^*\in\ker q$ gives a bounded net in $q^{-1}D$
 converging to $v^*$. This proves the first-stage equality. Successor
@@ -519,7 +525,8 @@ $E_{\mathrm J,\mathbb C}$. We write $E_{\mathrm J}=E_{\mathrm J,\mathbb K}$ over
 under consideration. It has separable bidual, is nonquasireflexive, and is
 isomorphic to $(\bigoplus_n E_{\mathrm J})_{\ell^2}$, by flattening the double sum.
 
-\begin{lemma}[A shrinking auxiliary decomposition {\cite[Lemma~7.4]{LupiniOperatorImages2026}}]\label{lem:wsd-silber-shrinking-system}
+\begin{lemma}[A shrinking auxiliary decomposition]\label{lem:wsd-silber-shrinking-system}
+\origin{\cite[Lemma~7.4]{LupiniOperatorImages2026}}
 Let $X$ be a nonquasireflexive Banach space with separable dual, over
 $\mathbb R$ or $\mathbb C$. There is a closed subspace $W\subseteq X$ with a
 fundamental minimal system
@@ -538,8 +545,9 @@ In particular,
 \end{lemma}
 
 \begin{proof}
-Use the auxiliary construction in \cite{Ostrovskii2011}, as
-formulated in \cite[Lemma~2.2]{Silber2023}. It supplies the
+\source{\cite{Ostrovskii2011}; \cite[Lemma~2.2]{Silber2023}}
+There is a known auxiliary construction for a nonquasireflexive Banach space with an
+infinite-dimensional subspace that has separable dual. It supplies the
 bounded minimal system, bounded row partial sums, and a finite-dimensional
 decomposition. We specify the choice that makes the whole decomposition
 shrinking.
@@ -551,7 +559,7 @@ norm dense in $X^*$. The induction constructs increasing
 finite-dimensional subspaces $G_i\subseteq X^*$ containing $s_i$, and
 places every subsequent block of the minimal system in $G_i^\perp$.
 Thus $s_i|_W$ is supported on finitely many blocks and belongs to the
-span of the coordinate biorthogonal functionals. By Hahn--Banach, the
+span of the coordinate biorthogonal functionals. By the Hahn--Banach theorem, the
 restrictions $(s_i|_W)$ are norm dense in $W^*$.
 
 If $P_n$ are the partial-sum projections of the decomposition, then
@@ -562,8 +570,9 @@ property. These choices and the auxiliary construction apply over
 either scalar field.
 \end{proof}
 
-\begin{definition}[Silber's recursive trees {\cite[Construction~2.4]{Silber2023}, \cite[Section~7.1]{LupiniOperatorImages2026}}]\label{def:wsd-silber-trees}
+\begin{definition}[Recursive trees]\label{def:wsd-silber-trees}
 \uses{lem:wsd-silber-shrinking-system}
+\origin{\cite[Construction~2.4]{Silber2023}; \cite[Section~7.1]{LupiniOperatorImages2026}}
 Let $W$ and $\mathcal W$ be as in Lemma~\ref{lem:wsd-silber-shrinking-system}, and
 choose weak-star cluster points
 \[
@@ -578,8 +587,7 @@ The row bounds and biorthogonality give
 \end{equation}
 Let $B\subseteq\mathbb N$ be infinite with infinite complement, and let
 $g=z+af_k$, where $a\ne0$, $k\notin B$, and either $z=u_i$ or
-$z=x_j^l$ with $l\notin B\cup\{k\}$. Following
-\cite[Construction~2.4]{Silber2023}, define
+$z=x_j^l$ with $l\notin B\cup\{k\}$. Define
 $\Omega(\alpha,B,g)\subseteq W^{**}$ by recursion. At zero put
 $\Omega(0,B,g)=\{g\}$. For $\alpha>0$, partition
 $B=B_0\sqcup B_1\sqcup\cdots$ into infinite sets, enumerate
@@ -604,9 +612,10 @@ other than its root has the form $x_s^t+cf_l$, with
 $t\in B\cup\{k\}$ and $l\in B$.
 \end{definition}
 
-\begin{lemma}[The recursive annihilator estimates {\cite[Lemma~7.5]{LupiniOperatorImages2026}}]\label{lem:wsd-silber-forest-estimates}
+\begin{lemma}[The recursive annihilator estimates]\label{lem:wsd-silber-forest-estimates}
 \uses{def:wsd-silber-trees}
 \uses{def:wsd-derived-sets}
+\origin{\cite[Lemma~7.5]{LupiniOperatorImages2026}}
 With the notation of Definition~\ref{def:wsd-silber-trees},
 \[
  K(\alpha,B,g)_{(\alpha)}\subseteq\ker g.
@@ -624,9 +633,7 @@ If also $g(v^*)=0$, then $v^*\in Q_d(\alpha,B,g)_{(\alpha)}$.
 \end{lemma}
 
 \begin{proof}
-These are \cite[Proposition~2.6 and Lemma~2.8]{Silber2023}.
-We include the estimates and the finite-support induction.
-
+\source{\cite[Proposition~2.6 and Lemma~2.8]{Silber2023}}
 For the first assertion, induct on $\alpha$ and, for a fixed $\alpha$,
 on the derivative stage $\beta\le\alpha$. Suppose $\beta<\alpha$ and
 $(v_m^*)$ is a bounded sequence in $K(\alpha,B,g)_{(\beta)}$ converging
@@ -696,8 +703,9 @@ This also completes the simultaneous induction used for the descendant
 trees.
 \end{proof}
 
-\begin{theorem}[Proper norm-dense limit derivatives with separable dual {\cite[Theorem~7.6]{LupiniOperatorImages2026}}]\label{thm:wsd-silber-separable-dual}
+\begin{theorem}[Proper norm-dense limit derivatives with separable dual]\label{thm:wsd-silber-separable-dual}
 \uses{def:wsd-derived-sets}
+\origin{\cite[Theorem~7.6]{LupiniOperatorImages2026}}
 Let $X$ be a nonquasireflexive Banach space with separable dual.
 For every nonzero countable limit ordinal $\lambda$, there is a
 norm-closed total linear subspace $A\subseteq X^*$ such that
@@ -775,8 +783,9 @@ properness, and norm density to $X^*$. The resulting subspace is
 norm closed and total.
 \end{proof}
 
-\begin{corollary}[A partial answer to Silber's limit question {\cite[Corollary~7.7]{LupiniOperatorImages2026}}]\label{cor:wsd-silber-limit}
+\begin{corollary}[Preduals containing a nonquasireflexive subspace with separable dual]\label{cor:wsd-silber-limit}
 \uses{def:wsd-derived-sets}
+\origin{\cite[Corollary~7.7]{LupiniOperatorImages2026}}
 Let $V$ be a Banach space containing a closed nonquasireflexive
 subspace with separable dual. For every nonzero countable limit
 ordinal $\lambda$, there is a norm-closed total linear subspace
@@ -800,15 +809,17 @@ Both $c_0$ and $E_{\mathrm J}$ are nonquasireflexive and have
 separable dual.
 \end{proof}
 
-\begin{corollary}[Asplund preduals {\cite[Corollary~7.8]{LupiniOperatorImages2026}}]\label{cor:wsd-silber-asplund}
+\begin{corollary}[Asplund preduals]\label{cor:wsd-silber-asplund}
 \uses{cor:wsd-silber-limit}
+\origin{\cite[Corollary~7.8]{LupiniOperatorImages2026}}
 The conclusion of Corollary~\ref{cor:wsd-silber-limit} holds for every
 nonquasireflexive Asplund Banach space $V$, over $\mathbb R$ or $\mathbb C$.
 \end{corollary}
 
 \begin{proof}
 \uses{cor:wsd-silber-limit}
-Davis--Johnson \cite{DavisJohnson1973} prove that a nonquasireflexive
+\source{\cite{DavisJohnson1973}}
+Every nonquasireflexive
 Banach space contains a basic sequence whose closed linear span is
 nonquasireflexive. This span is separable, and the Asplund property
 makes its dual separable. Corollary~\ref{cor:wsd-silber-limit} applies.
@@ -821,13 +832,15 @@ bidual quotient embeds in that of the containing space. The closed
 complex span is separable and again has separable dual.
 \end{proof}
 
-\begin{remark}[The remaining geometric hypothesis {\cite[Remark~7.9]{LupiniOperatorImages2026}}]\label{rem:wsd-silber-remaining-case}
+\begin{remark}[The remaining geometric hypothesis]\label{rem:wsd-silber-remaining-case}
 \uses{cor:wsd-silber-limit}
-Silber's question assumes that the predual is nonquasireflexive
-and contains an infinite-dimensional subspace with separable dual
-\cite[Question~1]{Silber2023}. This does not imply the
+\origin{\cite[Remark~7.9]{LupiniOperatorImages2026}}
+\source{\cite[Question~1]{Silber2023}}
+The second question of Section~\ref{sec:wsd-the-convex-limit-order-question} assumes
+only that the predual is nonquasireflexive
+and contains an infinite-dimensional subspace with separable dual. This does not imply the
 hypothesis of Corollary~\ref{cor:wsd-silber-limit}. For example,
-$V=\ell^1\oplus\ell^2$ satisfies Silber's hypotheses, but every
+$V=\ell^1\oplus\ell^2$ satisfies the assumptions of the question, but every
 closed subspace of $V$ with separable dual is reflexive.
 
 Indeed, $V$ is weakly sequentially complete, and this property passes
@@ -842,8 +855,9 @@ nonquasireflexive subspace with separable dual, rather than only
 an infinite-dimensional one.
 \end{remark}
 
-\begin{corollary}[A weakly sequentially complete limit-profile domain {\cite[Corollary~7.10]{LupiniOperatorImages2026}}]\label{cor:wsd-silber-hilbert-sum}
+\begin{corollary}[A weakly sequentially complete limit-profile domain]\label{cor:wsd-silber-hilbert-sum}
 \uses{def:wsd-derived-sets}
+\origin{\cite[Corollary~7.10]{LupiniOperatorImages2026}}
 Put $E_2=(\bigoplus_{n\ge1}\ell^1)_{\ell^2}$.
 For every nonzero countable limit ordinal $\lambda$ and every Banach
 space $V$ containing a closed subspace isomorphic to $E_2$, there is
@@ -858,9 +872,10 @@ closed subspace with separable dual.
 \end{corollary}
 \begin{proof}
 \uses{lem:wsd-derived-direct-sum, lem:wsd-derived-restriction}
+\source{\cite[Theorem~2.3]{Ostrovskii2001}}
 Choose $\alpha_n<\beta_n<\lambda$ with $\sup_n\alpha_n=\lambda$
-and $\beta_n=\alpha_n+1$. Since $\ell^1$ is nonquasireflexive,
-\cite[Theorem~2.3]{Ostrovskii2001} supplies total subspaces
+and $\beta_n=\alpha_n+1$. Since $\ell^1$ is separable and nonquasireflexive, every countable successor
+order occurs for total subspaces of its dual. Hence there are total subspaces
 $A_n\subseteq(\ell^1)^*$ satisfying
 $(A_n)_{(\alpha_n)}\ne(\ell^1)^*=(A_n)_{(\beta_n)}$.
 Lemma~\ref{lem:wsd-derived-direct-sum}, with outer exponent two, gives
@@ -880,7 +895,8 @@ gives its weak limit, and Eberlein--\v{S}mulian applies.
 Thus this example is not covered by finding a nonquasireflexive
 separable-dual subspace inside the domain.
 \end{proof}
-\begin{lemma}[Simultaneous compact restrictions {\cite[Lemma~7.11]{LupiniOperatorImages2026}}]\label{lem:wsd-compact-restrictions}
+\begin{lemma}[Simultaneous compact restrictions]\label{lem:wsd-compact-restrictions}
+\origin{\cite[Lemma~7.11]{LupiniOperatorImages2026}}
 Let $E$ be a Banach space over $\mathbb R$ or $\mathbb C$, and let
 $(M_n)_{n\ge1}$ be an increasing sequence of total nonnorming
 linear subspaces of $E^*$.  There is a normalised basic sequence
@@ -944,8 +960,9 @@ $(N_n|_W)^*(B_{E_n^*})$.  Compactness of the adjoint proves the
 assertion.
 \end{proof}
 
-\begin{theorem}[Necessary geometry at every positive stage {\cite[Theorem~7.12]{LupiniOperatorImages2026}}]\label{thm:wsd-all-positive-derived-necessity}
+\begin{theorem}[Necessary geometry at every positive stage]\label{thm:wsd-all-positive-derived-necessity}
 \uses{def:wsd-derived-sets}
+\origin{\cite[Theorem~7.12]{LupiniOperatorImages2026}}
 Let $E$ be a Banach space over $\mathbb R$ or $\mathbb C$ and let
 $A\subseteq E^*$ be linear.  If $A_{(\alpha)}$ is proper and
 norm dense in $E^*$ for a positive countable ordinal $\alpha$,
@@ -956,6 +973,7 @@ the derivatives are formed using bounded weak-star convergent nets.
 
 \begin{proof}
 \uses{lem:wsd-norming, lem:wsd-compact-restrictions}
+\source{\cite[Theorem~1]{Ostrovskii2011}}
 The weak-star closure of $A$ contains every derivative of $A$.
 Consequently the norm density of $A_{(\alpha)}$ makes $A$,
 and all its derivatives, total.  We shall use the implication
@@ -981,8 +999,8 @@ of restrictions of bounded pieces.  Since
  A_{(\lambda)}|_W=\bigcup_nM_n|_W,
 \]
 this restriction space is also norm separable.  It is norm dense
-in $W^*$: extend an arbitrary element of $W^*$ to $E^*$ by
-Hahn--Banach and approximate the extension by elements of
+in $W^*$: extend an arbitrary element of $W^*$ to $E^*$ by the
+Hahn--Banach theorem and approximate the extension by elements of
 $A_{(\lambda)}$.  Thus $W^*$ is separable.
 
 Suppose next that $\alpha=\beta+1$ and put $M=A_{(\beta)}$.
@@ -999,9 +1017,6 @@ net in some $M\cap mB_{E^*}$, so
  M_{(1)}|_W\subseteq\bigcup_{m\ge1}K_m.
 \]
 Its norm density in $W^*$ now proves separability of $W^*$.
-This recovers the first-stage necessity in
-\cite[Theorem~1]{Ostrovskii2011} and applies it at any
-successor stage.
 
 Finally, a total subspace of the dual of a quasireflexive Banach
 space is norming.  To see this directly, let
@@ -1012,14 +1027,15 @@ then $Z_\perp$ is finite dimensional and $E+Z_\perp$ is closed.
 The quotient map $E^{**}\to E^{**}/Z_\perp$, restricted to $E$,
 is therefore an injective operator with closed range and hence
 is bounded below.  Its quotient norm is
-$\sup\{|f(x)|:f\in Z,\ \|f\|\le1\}$, by Hahn--Banach.
+$\sup\{|f(x)|:f\in Z,\ \|f\|\le1\}$, by the Hahn--Banach theorem.
 This equals the corresponding supremum over $A\cap B_{E^*}$
 by norm density and rescaling.  Thus $A$ would be norming, and
 $A_{(1)}=E^*$ would contradict the asserted properness.
 \end{proof}
 
-\begin{corollary}[Schur preduals {\cite[Corollary~7.13]{LupiniOperatorImages2026}}]\label{cor:wsd-schur-no-dense-derivative}
+\begin{corollary}[Schur preduals]\label{cor:wsd-schur-no-dense-derivative}
 \uses{def:wsd-derived-sets}
+\origin{\cite[Corollary~7.13]{LupiniOperatorImages2026}}
 If $E$ has the Schur property, no linear subspace of $E^*$
 has a proper norm-dense derivative at a positive countable stage.
 In particular this holds for $E=\ell^1$.
@@ -1045,11 +1061,14 @@ $E=\ell^1\oplus\ell^2$ the subspace it supplies may be reflexive,
 as explained in Remark~\ref{rem:wsd-silber-remaining-case}.
 Corollaries~\ref{cor:wsd-silber-limit} and
 \ref{cor:wsd-silber-hilbert-sum} give two families of positive
-limit examples.  The fixed-$\ell^1$ additive realisations use
-different geometric properties.
+limit examples. By Corollary~\ref{cor:wsd-schur-no-dense-derivative}, no such example
+has the predual $\ell^1$. The operators of Theorem~\ref{thm:toi-all-additive-universal},
+which are defined on $\ell^1$ and whose ranges realise every additive class
+$\boldsymbol\Sigma^0_{1+\alpha+1}$, are therefore constructed in a different way.
 
-\begin{lemma}[Thickening a subspace {\cite[Lemma~7.14]{LupiniOperatorImages2026}}]\label{lem:wsd-derived-tube}
+\begin{lemma}[Thickening a subspace]\label{lem:wsd-derived-tube}
 \uses{def:wsd-derived-sets}
+\origin{\cite[Lemma~7.14]{LupiniOperatorImages2026}}
 Let $A$ be a linear subspace of a dual Banach space $V^*$, and let
 $\lambda$ be a nonzero limit ordinal such that
 $A_{(\lambda)}$ is proper and norm dense in $V^*$.
@@ -1088,7 +1107,7 @@ Transfinite induction, with unions at limit stages, therefore gives
 For $\gamma<\lambda$ the subspace $A_{(\gamma)}$ is not norm dense:
 otherwise its first derivative would be $V^*$, contradicting
 $\gamma+1<\lambda$ and $A_{(\lambda)}\ne V^*$.
-By Hahn--Banach, there is a nonzero bounded linear functional on
+By the Hahn--Banach theorem, there is a nonzero bounded linear functional on
 $V^*$ annihilating the norm closure of $A_{(\gamma)}$.
 Its absolute value is bounded on $A_{(\gamma)}+rB$ and unbounded
 on $V^*$, so $U_{(\gamma)}\ne V^*$.
@@ -1107,8 +1126,9 @@ linear subspace is a continuous seminorm, so $C$ is norm closed and
 absolutely convex.
 \end{proof}
 
-\begin{corollary}[Convex sets of all countable limit orders {\cite[Corollary~7.15]{LupiniOperatorImages2026}}]\label{cor:wsd-convex-limit-orders}
+\begin{corollary}[Convex sets of all countable limit orders]\label{cor:wsd-convex-limit-orders}
 \uses{cor:wsd-silber-limit, cor:wsd-silber-hilbert-sum}
+\origin{\cite[Corollary~7.15]{LupiniOperatorImages2026}}
 For every nonzero countable limit ordinal $\lambda$, there are a
 norm-open absolutely convex subset $U$ and a norm-closed absolutely
 convex subset $C$ of $\ell^1=(c_0)^*$, each having weak-star derived
@@ -1127,18 +1147,19 @@ Lemma~\ref{lem:wsd-derived-tube}.
 \end{proof}
 
 
-The construction remains a partial answer under Silber's original
-geometric hypothesis, as explained in
+The construction does not settle the second question of
+Section~\ref{sec:wsd-the-convex-limit-order-question} in general, as explained in
 Remark~\ref{rem:wsd-silber-remaining-case}.
 The restriction hypothesis also has geometric content: for a quasireflexive
 predual, every absolutely convex subset reaches its weak-star closure in
-one step \cite[Theorem~3]{Ostrovskii2011}. The nonbalanced convex
+one step. The nonbalanced convex
 problem has different behaviour.
 
 \subsubsection{Exact envelope chains}\label{sec:wsd-exact-envelope-chains}
 
-\begin{definition}[Envelopes and bounded regularity {\cite[Section~1]{GarciaKalendaMaestre2010}}]\label{def:wsd-envelope-chains}
+\begin{definition}[Envelopes and bounded regularity]\label{def:wsd-envelope-chains}
 \uses{def:wsd-derived-sets}
+\origin{\cite[Section~1]{GarciaKalendaMaestre2010}}
 Let $V$ be a Banach space. For a norm-open set $U\subseteq V^*$, let
 \[
  \widetilde U=\bigcup\{\overline{B}^{\,\text{weak}^*}: B\subseteq U
@@ -1157,12 +1178,12 @@ with distance to the empty set taken as $+\infty$.
 The set $W$ is \emph{boundedly regular} if every
 $\widetilde W$-bounded subset is contained in some
 $\overline{W_n}^{\,\text{weak}^*}$; equivalently, these closures form a
-fundamental sequence of $\widetilde W$-bounded sets
-\cite[Section~1]{GarciaKalendaMaestre2010}.
+fundamental sequence of $\widetilde W$-bounded sets.
 \end{definition}
 
-\begin{corollary}[Envelope chains of countable limit length {\cite[Corollary~7.16]{LupiniOperatorImages2026}}]\label{cor:wsd-exact-envelope-chain}
+\begin{corollary}[Envelope chains of countable limit length]\label{cor:wsd-exact-envelope-chain}
 \uses{def:wsd-derived-sets, def:wsd-envelope-chains}
+\origin{\cite[Corollary~7.16]{LupiniOperatorImages2026}}
 Suppose $A\subseteq V^*$ is linear and $A_{(\lambda)}$ is proper
 and norm dense for a nonzero countable limit $\lambda$.
 For $r>0$ and $U=A+r\mathring B_{V^*}$, one has
@@ -1180,8 +1201,11 @@ from the complement, that has no extension with the same property
 to $U^{\langle\gamma+1\rangle}$.
 \end{corollary}
 \begin{proof}
-The exact tube formula is
-\cite[Proposition~3.4]{GarciaKalendaMaestre2010}; successor
+\source{\cite[Proposition~3.4]{GarciaKalendaMaestre2010};
+  \cite[Theorem~3.1(3)]{GarciaKalendaMaestre2010};
+  \cite[Theorem~5.1]{GarciaKalendaMaestre2010}}
+For a linear subspace $L\subseteq V^*$, the envelope of the tube
+$L+r\mathring B_{V^*}$ is $L_{(1)}+r\mathring B_{V^*}$; successor
 iteration and unions give the displayed equality.
 For $\gamma<\lambda$, the subspace $A_{(\gamma)}$ is not norm
 dense, since otherwise $A_{(\gamma+1)}=V^*$ would contradict
@@ -1194,22 +1218,22 @@ iteration would remain stationary, contradicting this exhaustion.
 
 
 For convex open sets, bounded regularity implies
-$\widetilde{\widetilde U}=\widetilde U$
-\cite[Theorem~3.1(3)]{GarciaKalendaMaestre2010}.
+$\widetilde{\widetilde U}=\widetilde U$.
 Since $\gamma+2<\lambda$ for every $\gamma<\lambda$, strictness
 of the chain excludes bounded regularity at every preterminal
 stage. In the complex case all these tubes are absolutely convex;
 the last assertion is exactly the failure of the extension
-property characterised by
-\cite[Theorem~5.1]{GarciaKalendaMaestre2010}.
+property, which for absolutely convex open sets is equivalent to bounded
+regularity.
 \end{proof}
 
 Thus the proper norm-dense limit profiles above also give exact
 envelope chains. Bounded regularity is not an assumption for the
 tube equality; its failure yields the stated holomorphic consequence.
 
-\begin{example}[First derivative and regularity of thickenings {\cite[Example~7.17]{LupiniOperatorImages2026}}]\label{ex:wsd-first-derivative-thickenings}
+\begin{example}[First derivative and regularity of thickenings]\label{ex:wsd-first-derivative-thickenings}
 \uses{def:wsd-derived-sets, def:wsd-envelope-chains}
+\origin{\cite[Example~7.17]{LupiniOperatorImages2026}}
 There is a norm-open absolutely convex set $A\subseteq\ell^1=c_0^*$
 such that
 \[
@@ -1219,8 +1243,9 @@ such that
 \]
 \end{example}
 \begin{proof}
-We recall the subspace from
-\cite[Example~4.4]{GarciaKalendaMaestre2010}. Using coordinates
+\source{\cite[Example~4.4]{GarciaKalendaMaestre2010};
+  \cite[Proposition~4.5]{GarciaKalendaMaestre2010}}
+Using coordinates
 $(k,n)\in\mathbb N\times\mathbb N$ with $k,n\ge1$, set
 \[
  L=\left\{x\in\ell^1(\mathbb N\times\mathbb N):
@@ -1248,15 +1273,63 @@ weak-star approximating sequence gives
 \]
 On the other hand,
 $A+r\mathring B_{\ell^1}=L+(1+r)\mathring B_{\ell^1}$.
-The tube criterion
-\cite[Proposition~4.5]{GarciaKalendaMaestre2010} says that this is
+The tube criterion says that this is
 boundedly regular if and only if $L_{(1)}=\ell^1$, which fails.
 \end{proof}
 
-This is a consequence of the example and criterion already in
-Garc\'ia--Kalenda--Maestre, closely related to their Example~4.6.
-It answers negatively the implication from first-step exhaustion to
-regularity of all thickenings in
-\cite[Question~6.4]{GarciaKalendaMaestre2009}.
-The example is unbounded and does not address their
-separate questions about bounded balanced sets.
+So a norm-open absolutely convex set whose first derived set is weak-star closed can
+have thickenings none of which is boundedly regular. The set in the example is unbounded.
+
+\history
+
+Weak convergence of sequences was used by Hilbert in $\ell^2$ and by Riesz in the spaces $L^p$ and $\ell^p$
+\cite{Hilbert1906}, \cite{Riesz1910}, \cite{Riesz1913}, and Banach's book of 1932 treats it in general
+Banach spaces, for elements and for functionals \cite{Banach1932}. Von Neumann introduced the weak topology on
+Hilbert space in 1929 \cite{vonNeumann1929Algebra}. The weak topologies of arbitrary normed spaces were studied by
+Bourbaki in 1938 and Alaoglu in 1940 \cite{Bourbaki1938}, \cite{Alaoglu1940}. Mazur proved in 1933
+that closed convex sets are weakly sequentially closed, by a method that also gives
+Theorem~\ref{thm:mazur} \cite{Mazur1933}; see \cite[Theorem~2.5.16]{Megginson1998}.
+
+The compactness of the dual unit ball has a sequential form for separable spaces in Banach's book
+\cite[Chapter~VIII, Theorem~3]{Banach1932}. The general theorem was proved by Alaoglu
+\cite{Alaoglu1940}, and Brezis names it after Banach, Alaoglu and Bourbaki \cite{Brezis2011}. Goldstine's theorem is
+from 1938 \cite{Goldstine1938}. Banach proved that a subspace of the dual of a separable space is weak* closed as soon as
+it is weak* sequentially closed \cite[p.~124]{Banach1932}. Krein and \v{S}mulian proved the criterion by balls for
+convex sets in 1940 \cite{KreinSmulian1940}. Dieudonn\'e gave it for subspaces in a general study of duality in 1942
+\cite{Dieudonne1942Duality}, and in 1950 studied the bounded weak* topology, which leads to another proof \cite{Dieudonne1950}. Brezis names
+the theorem after all four authors.
+
+Banach asked whether the weak* limits of sequences in a subspace form a weak* sequentially
+closed set. Mazurkiewicz answered in the negative in 1930 \cite{Mazurkiewicz1930}, and Banach then
+introduced the derived sets of transfinite order. Banach also stated that in the dual of $c_0$ there
+are subspaces with arbitrarily long countable chains. Sarason constructed the first such chains, in the dual of
+another space \cite{Sarason1968}, and McGehee proved Banach's statement in 1968
+\cite{McGehee1968}. For separable spaces part~(b) of
+Lemma~\ref{lem:wsd-norming} is due to Banach. Dixmier extended it to all Banach spaces in 1948 and proved part~(c)
+\cite[Th\'eor\`emes~6, 7 and~10]{Dixmier1948}; see also the book of Petunin and Plichko
+\cite{PetuninPlichko1980}. Davis and Lindenstrauss showed that every
+nonquasireflexive space has a total nonnorming subspace in its dual \cite{DavisLindenstrauss1972}, and
+Davis and Johnson found a special basic sequence in every such space \cite{DavisJohnson1973}. With its help Ostrovskii proved
+in 1987 that every countable successor order occurs in the dual of a separable nonquasireflexive
+space \cite{Ostrovskii1987}. The survey of Ostrovskii gives this history in detail \cite{Ostrovskii2001}.
+
+Garc\'ia, Kalenda and Maestre studied the envelopes and the bounded regularity of
+Definition~\ref{def:wsd-envelope-chains}, which come from the extension of holomorphic functions, and connected them
+with the derived sets \cite{GarciaKalendaMaestre2010}. They asked when a first derived set can be proper and norm dense. Ostrovskii
+answered this in 2011 \cite[Theorem~1]{Ostrovskii2011}, and Silber extended the answer to all countable successor orders in
+2023, with the recursive trees of Definition~\ref{def:wsd-silber-trees} \cite{Silber2023}. For limit orders Silber left
+the question open \cite[Question~1]{Silber2023}. Whether a convex set can have limit order was
+asked by Silber and by Ostrovskii \cite[Section~3]{Silber2021},
+\cite[Question~1.2, p.~294]{Ostrovskii2023}.
+
+The results of Section~\ref{sec:wsd-derived-sets} on limit orders, on derived sets that are not norm closed and on
+envelope chains are from a preprint of Lupini \cite{LupiniOperatorImages2026}, which is not
+refereed, and are proved here by its arguments. They answer the question on convex sets, and the question on
+subspaces when the predual contains a nonquasireflexive subspace with separable dual.
+The estimates of Lemma~\ref{lem:wsd-silber-forest-estimates} are due to Silber. The characterisation of adjoint ranges
+is also contained in a paper of Jim\'enez-Sevilla, Lajara and Ruiz-Risue\~no
+\cite{JimenezSevillaLajaraRuizRisueno2026}. Example~\ref{ex:wsd-first-derivative-thickenings} follows from an example and a
+criterion of Garc\'ia, Kalenda and Maestre, and is close to their Example~4.6. It answers one direction of
+a question in the first version of their paper \cite[Question~6.4]{GarciaKalendaMaestre2009}. The notion of a norming
+subspace is used as in the paper of Banakh, Dobrowolski and Plichko \cite{BDP2000}. The general part of the section
+follows the books of Brezis \cite{Brezis2011} and Davidson \cite{Davidson2025}.

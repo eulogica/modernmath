@@ -1,0 +1,242 @@
+# Formalisations of statements of the area Combinatorics (05-XX)
+# (see formal/README.md).
+
+# 01 Kőnig's infinity lemma
+
+def:locally-finite-graph:
+  - decl: [SimpleGraph, SimpleGraph.Walk, SimpleGraph.Walk.IsPath, SimpleGraph.Connected, SimpleGraph.LocallyFinite]
+    match: definition
+    note: >-
+      SimpleGraph V is given by a symmetric and irreflexive relation of adjacency on V, which is the same
+      as a set of two-element subsets of V. Walk v w is the type of the walks from v to w, in which
+      vertices may be repeated, and IsPath says that they are not. Connected asks for walks instead of paths,
+      which is equivalent, and for a nonempty V. LocallyFinite is given by an instance of finiteness
+      for the set of neighbours of every vertex. Rays have no name in Mathlib.
+    checked: 2026-12-22
+
+thm:koenig-ordered-sets:
+  - decl: [exists_seq_covby_of_forall_covby_finite, exists_orderEmbedding_covby_of_forall_covby_finite, exists_orderEmbedding_covby_of_forall_covby_finite_of_bot, IsStronglyAtomic, CovBy]
+    match: same
+    note: >-
+      CovBy a c, written a ⋖ c, says that c covers a, and the class IsStronglyAtomic is condition (1). The
+      second declaration gives the sequence as an order embedding of ℕ, and the third one is the case
+      of an infinite order with a least element, at which the sequence starts.
+    checked: 2026-12-22
+
+thm:koenig-infinity-lemma:
+  - decl: SimpleGraph.nonempty_ends_of_infinite
+    match: related
+    note: >-
+      An infinite, connected and locally finite graph has an end, where an end is a compatible choice of a
+      connected component of the complement of every finite set of vertices. The statement on rays is not
+      in Mathlib, where Mathlib/Order/KonigLemma.lean lists it as still to be done.
+    checked: 2026-12-22
+
+cor:koenig-inverse-sequences:
+  - decl: exists_seq_forall_proj_of_forall_finite
+    match: same
+    note: >-
+      Stated for a family of maps π from α j to α i for all i ≤ j that is compatible with composition; it is
+      determined by the maps from α (i + 1) to α i, which are the maps p_i of the entry.
+    checked: 2026-12-22
+
+prop:countable-graph-colouring:
+  - decl: SimpleGraph.nonempty_hom_of_forall_finite_subgraph_hom
+    match: general
+    note: >-
+      Stated for a graph with any set of vertices and for homomorphisms to a graph F with finitely many
+      vertices, with a hypothesis on all finite subgraphs. The colourings with k colours are
+      the homomorphisms to the complete graph with k vertices, and the restriction of a colouring to a subgraph
+      is a colouring.
+    checked: 2026-12-22
+
+# Batch 1 of the import of combinatorics from Mathlib (issue 313).
+
+# 02 Hindman's theorem
+
+def:finite-products:
+  - decl: [Hindman.FP, Hindman.FS]
+    match: definition
+    note: >-
+      FP a m says that m is a finite product of the sequence a. It is defined by induction, by the recursion of
+      Proposition~\ref{prop:finite-products}: the first term is a finite product, and if m is a finite
+      product of the sequence without its first term a₀, then so are m and a₀m for a. FS is the version for
+      additive semigroups.
+    checked: 2026-12-23
+
+prop:finite-products:
+  - decl: [Hindman.FP_drop_subset_FP, Hindman.FP.mul, Hindman.FP.singleton, Hindman.FP.mul_two, Hindman.FP.finsetProd]
+    match: partial
+    note: >-
+      FP_drop_subset_FP is the inclusion in the second assertion, and FP.mul is the fourth assertion. The third one
+      is the definition in Mathlib. FP.singleton, FP.mul_two and FP.finsetProd say that single terms,
+      products of two terms in their order and, in a commutative monoid, products over nonempty finite
+      sets of indices are finite products. The products a_F for sets F are not defined for semigroups
+      that are not commutative.
+    checked: 2026-12-23
+
+lem:idempotent-finite-products:
+  - decl: Hindman.exists_idempotent_ultrafilter_le_FP
+    match: same
+    note: >-
+      The ultrafilter U satisfies U * U = U, and U-almost all elements are finite products of a. Mathlib
+      generates the version for additive semigroups from it (to_additive).
+    checked: 2026-12-23
+
+thm:idempotent-finite-products:
+  - decl: [Hindman.exists_FP_of_large, Hindman.exists_idempotent_ultrafilter_le_FP]
+    match: same
+    note: >-
+      The two declarations are the two directions: a set that belongs to an idempotent ultrafilter contains all
+      finite products of a sequence, and the finite products of a sequence belong to an idempotent
+      ultrafilter, which then contains every larger set.
+    checked: 2026-12-23
+
+thm:hindman-partition-regular:
+  - decl: Hindman.FP_partition_regular
+    match: same
+    note: >-
+      For a finite set s of subsets whose union contains the finite products of a, one of its elements contains
+      the finite products of a sequence b. That these are also finite products of a follows when the
+      declaration is applied to the intersections of the elements of s with the set of the finite products of
+      a. Mathlib generates the version for additive semigroups from it (to_additive).
+    checked: 2026-12-23
+
+thm:hindman-semigroups:
+  - decl: Hindman.exists_FP_of_finite_cover
+    match: same
+    note: >-
+      The finitely many sets are the elements of a finite set of subsets whose union is the semigroup. Mathlib
+      generates the version for additive semigroups, Hindman.exists_FS_of_finite_cover, from it
+      (to_additive).
+    checked: 2026-12-23
+
+cor:hindman-integers:
+  - decl: Hindman.exists_FP_of_finite_cover
+    match: general
+    note: >-
+      Mathlib generates the version for additive semigroups, Hindman.exists_FS_of_finite_cover, from this
+      declaration (to_additive), and the corollary is its case for the positive integers. For the semigroup of the
+      natural numbers with zero it would say nothing, because 0 + 0 = 0.
+    checked: 2026-12-23
+
+# 03 The Hales-Jewett theorem
+
+def:combinatorial-line:
+  - decl: [Combinatorics.Subspace, Combinatorics.Subspace.toFun, Combinatorics.Subspace.IsMono, Combinatorics.Line, Combinatorics.Line.toFun, Combinatorics.Line.IsMono]
+    match: definition
+    note: >-
+      A term of Subspace η α ι is a map idxFun from ι to the sum of α and η that takes every value in η, so it
+      is a variable word with places ι and variables η, and not the set of its values. A term of
+      Line α ι is a map from ι to Option α that takes the value none, which plays the part of the
+      variable. IsMono says that the subspace or line is monochromatic.
+    checked: 2026-12-23
+
+prop:combinatorial-lines:
+  - decl: [Combinatorics.Subspace.coe_injective, Combinatorics.Line.coe_injective, Combinatorics.Line.horizontal, Combinatorics.Line.vertical, Combinatorics.Line.prod, Combinatorics.Line.toSubspace]
+    match: partial
+    note: >-
+      The first two declarations are the first part of the second assertion: if α has two elements, a variable
+      word is determined by the map that it defines. Line.horizontal, Line.vertical and Line.prod are the
+      cases of the third assertion that the proof of the theorem uses, for lines, and Line.toSubspace is
+      the construction in the fourth assertion.
+    checked: 2026-12-23
+
+thm:hales-jewett:
+  - decl: Combinatorics.Line.exists_mono_in_high_dimension
+    match: partial
+    note: >-
+      For finite types α and κ there is a finite type ι such that every colouring of the maps from ι to α with
+      colours κ has a monochromatic line. This is the assertion for one dimension n, the number of elements
+      of ι. That it holds in all larger dimensions follows by fixing the additional coordinates, and is
+      not part of the declaration.
+    checked: 2026-12-23
+
+thm:hales-jewett-multidimensional:
+  - decl: [Combinatorics.Subspace.exists_mono_in_high_dimension, Combinatorics.Subspace.exists_mono_in_high_dimension_fin]
+    match: partial
+    note: >-
+      The variables form an arbitrary finite type η. The second declaration has words of length n, and like the
+      first one it is the assertion for one n. That it holds for all larger n follows by fixing the additional
+      coordinates.
+    checked: 2026-12-23
+
+cor:homothetic-copies:
+  - decl: Combinatorics.exists_mono_homothetic_copy
+    match: partial
+    note: >-
+      The declaration is for commutative monoids: there are a > 0, an element b and a colour c such that a • s + b
+      has the colour c for every s in S. For semigroups without a neutral element one adds a fixed element of S to
+      all sums, as in the proof given here.
+    checked: 2026-12-23
+
+thm:van-der-waerden:
+  - decl: Combinatorics.exists_mono_homothetic_copy
+    match: partial
+    note: >-
+      For the monoid of the natural numbers and S = {1, …, k} the declaration gives a monochromatic
+      progression of length k, and with it the second part. The first part, on finite intervals, is listed in the
+      file as still to be done.
+    checked: 2026-12-23
+
+# 04 Hall's marriage theorem and Rado's selection principle
+
+thm:rado-selection:
+  - decl: [Finset.rado_selection_subtype, Finset.rado_selection, Set.Finite.rado_selection_subtype, Set.Finite.rado_selection]
+    match: same
+    note: >-
+      The first declaration has functions on the finite sets, as here. In the second one the functions are
+      defined everywhere, and their values outside the finite set do not matter. The last two are the same
+      for finite sets given as sets with a proof of finiteness.
+    checked: 2026-12-23
+
+thm:de-bruijn-erdos:
+  - decl: SimpleGraph.nonempty_hom_of_forall_finite_subgraph_hom
+    match: general
+    note: >-
+      If every finite subgraph of a graph G has a homomorphism to a fixed finite graph F, then G has one. For the
+      complete graph F with k vertices the homomorphisms are the colourings with k colours. The finite
+      subgraphs may have fewer edges than those in the theorem, so the hypothesis follows from the one given here.
+    checked: 2026-12-23
+
+def:distinct-representatives:
+  - decl: hallMatchingsOn
+    match: definition
+    note: >-
+      For a family t of finite sets and a finite set ι' of indices, hallMatchingsOn t ι' is the set of the
+      systems of distinct representatives of the members of the family with indices in ι'. Hall's condition has no
+      name in Mathlib; it is written out in the theorems.
+    checked: 2026-12-23
+
+lem:hall-finite:
+  - decl: Finset.all_card_le_biUnion_card_iff_existsInjective'
+    match: same
+    note: >-
+      The declaration is an equivalence, and one direction is the lemma.
+    checked: 2026-12-23
+
+thm:hall-selection:
+  - decl: Finset.all_card_le_biUnion_card_iff_exists_injective
+    match: same
+    note: >-
+      The index set is an arbitrary type, and the sets are finite sets (Finset) of elements of a type α.
+    checked: 2026-12-23
+
+cor:hall-relations:
+  - decl: [Fintype.all_card_le_rel_image_card_iff_exists_injective, Fintype.all_card_le_filter_rel_iff_exists_injective]
+    match: partial
+    note: >-
+      The first declaration is the first assertion. The second declaration is the case in which Y is finite. The
+      assertion on bijections is not stated for relations; for graphs see
+      Corollary~\ref{cor:hall-matchings}.
+    checked: 2026-12-23
+
+cor:hall-matchings:
+  - decl: [SimpleGraph.exists_isMatching_of_forall_ncard_le, SimpleGraph.exists_isPerfectMatching_of_forall_ncard_le, SimpleGraph.Subgraph.IsMatching, SimpleGraph.Subgraph.IsPerfectMatching]
+    match: partial
+    note: >-
+      The first two declarations say that the conditions are sufficient. They compare the numbers of elements of
+      arbitrary sets of vertices through Set.ncard, which is 0 for infinite sets, so only finite sets matter
+      in the hypothesis. That the conditions are necessary is not stated. A matching is a subgraph in which
+      every vertex has exactly one neighbour.
+    checked: 2026-12-23

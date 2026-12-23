@@ -50,17 +50,18 @@ if $t=s^\frown u$ for some $u$. The empty sequence is written $\emptyset$. A
 countable set is finite or countably infinite.
 
 \begin{definition}[First difference, cylinder]\label{def:cylinder}
+\source{\cite[Section~2.B]{Kechris1995}}
 For distinct $x,y\in X$, the \emph{first difference} $\Delta(x,y)$ of $x$ and $y$ is
 the least $n$ with $x(n)\neq y(n)$; by convention $\Delta(x,x)=0$. For $x\in X$ and
 $n\in\mathbb{N}$, the \emph{cylinder} of length $n$ around $x$ is
 \[
-N_n(x)=\{y\in X:y(i)=x(i)\text{ for all }i<n\}=\{y\in X:y|n=x|n\},
+N_n(x)=\{y\in X:y(i)=x(i)\text{ for all }i<n\}=\{y\in X:y|n=x|n\}.
 \]
-the set written $N_{x|n}$ in Section~2.B of \cite{Kechris1995}.
 \end{definition}
 
 \begin{proposition}\label{prop:cylinders}
 \uses{def:cylinder}
+\source{\cite[Section~2.B]{Kechris1995}}
 Let $x,y,z\in X$ and $m,n\in\mathbb{N}$.
 \begin{enumerate}
 \item $N_0(x)=X$, and $N_n(x)\subseteq N_m(x)$ if $m\leq n$.
@@ -69,7 +70,7 @@ Let $x,y,z\in X$ and $m,n\in\mathbb{N}$.
   $n\leq\Delta(x,y)$. If $x\neq z$, then $\min(\Delta(x,y),\Delta(y,z))\leq
   \Delta(x,z)$.
 \item If each $E_n$ is discrete, every cylinder is open, and the cylinders form a
-  basis of the topology of $X$ \cite[Section~2.B]{Kechris1995}.
+  basis of the topology of $X$.
 \end{enumerate}
 \end{proposition}
 
@@ -89,17 +90,19 @@ is contained in $U_i$.
 \end{proof}
 
 \begin{definition}[Metric of first differences]\label{def:first-difference-metric}
-\uses{def:cylinder}
+\uses{def:cylinder, def:metric-space}
+\source{\cite[Section~2.B]{Kechris1995}}
 The \emph{metric of first differences} on $X$ is
 \[
 d(x,y)=2^{-\Delta(x,y)}\quad(x\neq y),\qquad d(x,x)=0.
 \]
-On $A^{\mathbb{N}}$, Section~2.B of \cite{Kechris1995} uses $2^{-\Delta(x,y)-1}$,
-which differs from $d$ by a factor $1/2$.
+The metric with $2^{-\Delta(x,y)-1}$ in place of $2^{-\Delta(x,y)}$ is also in use;
+it differs from $d$ by a factor $1/2$.
 \end{definition}
 
 \begin{proposition}\label{prop:first-difference-metric}
-\uses{def:first-difference-metric, prop:cylinders}
+\uses{def:first-difference-metric, prop:cylinders, def:ultrametric-space}
+\source{see also \cite[Section~2.B and Exercise~2.2]{Kechris1995}}
 \begin{enumerate}
 \item The function $d$ is a metric on $X$ with values in $[0,1]$, and it is an
   ultrametric: $d(x,z)\leq\max(d(x,y),d(y,z))$ for all $x,y,z\in X$.
@@ -108,7 +111,6 @@ which differs from $d$ by a factor $1/2$.
 \item If each $E_n$ is discrete, $d$ is compatible with the topology of $X$, and
   $(X,d)$ is complete.
 \end{enumerate}
-For $A^{\mathbb{N}}$, compare Section~2.B and Exercise~2.2 of \cite{Kechris1995}.
 \end{proposition}
 
 \begin{proof}
@@ -148,16 +150,17 @@ $n=\Delta(x,y)$: then $y\in N_n(x)$, so $\rho(f(x),f(y))\leq2^{-n}=d(x,y)$.
 
 \begin{theorem}\label{thm:retraction}
 \uses{prop:first-difference-metric}
+\source{\cite[Proposition~2.8]{Kechris1995}}
 Suppose that each $E_n$ is discrete, and let $F\subseteq X$ be a nonempty closed
 set. There is a map $r\colon X\to F$ with $r(x)=x$ for every $x\in F$ and
 $d(r(x),r(y))\leq d(x,y)$ for all $x,y\in X$; in particular $r$ is continuous, and
-$F$ is a retract of $X$. For $X=A^{\mathbb{N}}$, that $F$ is a retract of $X$ is Proposition~2.8 of
-\cite{Kechris1995}.
+$F$ is a retract of $X$.
 \end{theorem}
 
 \begin{proof}
 \uses{prop:first-difference-metric, prop:lipschitz-cylinders}
-We follow the proof of Proposition~2.8 of \cite{Kechris1995}. Let $S$ be the set of
+\source{\cite[proof of Proposition~2.8]{Kechris1995}}
+Let $S$ be the set of
 finite sequences $x|n$ with $x\in F$ and $n\in\mathbb{N}$. Every element of $S$ is a
 proper initial segment of another element of $S$, and every initial segment of an
 element of $S$ is in $S$. For every finite sequence $s$ with $s(i)\in E_i$ for all
@@ -184,6 +187,7 @@ to $r$ as a map into $X$), $d(r(x),r(y))\leq d(x,y)$.
 \end{proof}
 
 \begin{definition}[Metric on a countable product]\label{def:countable-product-metric}
+\uses{def:metric-space}
 Let $I$ be a countable set with an injection $e\colon I\to\mathbb{N}$, and let
 $(Y_i,d_i)_{i\in I}$ be metric spaces. The \emph{product metric} on $\prod_{i\in
 I}Y_i$, for $e$, is
@@ -195,6 +199,7 @@ The series converges, as $\sum_{i\in I}2^{-e(i)}\leq\sum_n2^{-n}=2$.
 
 \begin{proposition}\label{prop:countable-product-metric}
 \uses{def:countable-product-metric}
+\source{see also \cite[Section~1.B]{Kechris1995}}
 With the notation of Definition~\ref{def:countable-product-metric}:
 \begin{enumerate}
 \item $d$ is a metric on $\prod_iY_i$, and
@@ -203,9 +208,8 @@ With the notation of Definition~\ref{def:countable-product-metric}:
 \item $d$ is compatible with the product topology. In particular a countable
   product of metrizable spaces is metrizable.
 \end{enumerate}
-Compare Section~1.B of \cite{Kechris1995}, which uses the metric
-$\sum_n2^{-n-1}d_n(x(n),y(n))/(1+d_n(x(n),y(n)))$ on a product of a sequence of
-metric spaces $(Y_n,d_n)$.
+On a product of a sequence of metric spaces $(Y_n,d_n)$ the metric
+$\sum_n2^{-n-1}d_n(x(n),y(n))/(1+d_n(x(n),y(n)))$ is also in use.
 \end{proposition}
 
 \begin{proof}
@@ -243,35 +247,36 @@ $f_i(z)\neq f_i(w)$. Let $F\colon Z\to\prod_iY_i$, $F(z)=(f_i(z))_{i\in I}$.
 
 \begin{proof}
 \uses{prop:countable-product-metric}
+\source{\cite[Proposition~4.1(v)]{Kechris1995}}
 (1) $F$ is injective because the $f_i$ separate points, so $d_Z$ is the metric $d$
 carried over to $Z$ by $F$. (2) The coordinates of $F$ are the continuous maps
 $f_i$, so $F$ is continuous for the product topology, which is the topology of $d$
 (Proposition~\ref{prop:countable-product-metric}(2)). If $Z$ is compact, a
 continuous injection of $Z$ into the metrizable, hence Hausdorff, space
-$\prod_iY_i$ is a homeomorphism onto its image
-\cite[Proposition~4.1(v)]{Kechris1995}, and $d_Z$ corresponds to the metric of the
+$\prod_iY_i$ is a homeomorphism onto its image, and $d_Z$ corresponds to the metric of the
 image.
 \end{proof}
 
 \begin{definition}[Tree]\label{def:tree}
+\source{\cite[Definition~2.1]{Kechris1995}}
 Let $A$ be a set. A \emph{tree} on $A$ is a set $T\subseteq A^{<\mathbb{N}}$ closed
 under initial segments: if $t\in T$ and $s$ is an initial segment of $t$, then
 $s\in T$; equivalently, $s\in T$ whenever $s^\frown a\in T$ for some $a\in A$. The
 elements of $T$ are its \emph{nodes}. An \emph{infinite branch} of $T$ is an
 $x\in A^{\mathbb{N}}$ with $x|n\in T$ for every $n$, and the \emph{body} of $T$ is
 the set $[T]$ of its infinite branches. The tree $T$ is \emph{pruned} if every
-$s\in T$ is a proper initial segment of some $t\in T$
-\cite[Definition~2.1]{Kechris1995}.
+$s\in T$ is a proper initial segment of some $t\in T$.
 \end{definition}
 
 \begin{proposition}\label{prop:tree-closed-sets}
 \uses{def:tree, prop:cylinders}
+\source{\cite[Proposition~2.4]{Kechris1995}}
 Let $A$ be a set with the discrete topology.
 \begin{enumerate}
 \item For every tree $T$ on $A$, the body $[T]$ is closed in $A^{\mathbb{N}}$.
 \item The map $T\mapsto[T]$ is a bijection from the pruned trees on $A$ onto the
   closed subsets of $A^{\mathbb{N}}$, whose inverse sends $F$ to its tree
-  $T_F=\{x|n:x\in F,\ n\in\mathbb{N}\}$ \cite[Proposition~2.4]{Kechris1995}.
+  $T_F=\{x|n:x\in F,\ n\in\mathbb{N}\}$.
 \end{enumerate}
 \end{proposition}
 
@@ -296,9 +301,9 @@ maps are inverse to each other.
 
 \begin{definition}[Subtree at a node, grafting]\label{def:tree-operations}
 \uses{def:tree}
+\source{\cite[Section~2.B]{Kechris1995}}
 Let $T$ be a tree on a set $A$ and $s\in A^{<\mathbb{N}}$. The
-\emph{subtree of $T$ at $s$} is $T_s=\{t\in A^{<\mathbb{N}}:s^\frown t\in T\}$
-\cite[Section~2.B]{Kechris1995}. The tree $T$ \emph{grafted at $s$}, written
+\emph{subtree of $T$ at $s$} is $T_s=\{t\in A^{<\mathbb{N}}:s^\frown t\in T\}$. The tree $T$ \emph{grafted at $s$}, written
 $s^\frown T$, is the set of $u\in A^{<\mathbb{N}}$ such that the initial segment of
 $u$ of length $\min(\operatorname{length}(u),\operatorname{length}(s))$ is an initial
 segment of $s$ and the rest of $u$, after its first $\operatorname{length}(s)$
@@ -342,6 +347,23 @@ $s^\frown(T_s)\subseteq T$. Finally, if $s^\frown S\subseteq T$, then
 $S=(s^\frown S)_s\subseteq T_s$ by (2); and if $S\subseteq T_s$, then
 $s^\frown S\subseteq s^\frown(T_s)\subseteq T$.
 \end{proof}
+
+\history
+
+Cantor gave the set of the numbers in the unit interval whose ternary expansion needs only the digits $0$ and $2$ as an example of a perfect set that is dense in no interval, in the
+fifth part of the study of linear sets of points \cite{Cantor1883}; the history of this set and of its characterisation is in
+Section~\ref{sec:perfect-sets}. The space of the sequences of natural numbers was introduced by Baire in the second part of a paper on
+the representation of discontinuous functions, published in 1909 \cite{Baire1909}. Baire observed that sets of points are often described most simply by sequences of whole
+numbers, as with decimal expansions and continued fractions, and developed a theory of such sequences for its own sake. A sequence of them converges when, for every $n$, its members
+agree with the limit in the first $n$ terms from some index on, and with this notion the theorems on closed and perfect sets and on the classes of
+functions carry over from the line. Baire also showed that the space is homeomorphic to the space of irrational numbers \cite[Exercise~4.3.G]{Engelking1989}. In 1910 Fréchet called the result Baire's space of dimension zero, and compared its dimension with those of other sets \cite{Frechet1910}.
+
+Products of two abstract spaces were first considered by Fréchet, in the same paper of 1910; those of a sequence of metric spaces were in common use in
+the nineteen twenties \cite[notes to Section~2.3]{Engelking1989}.
+
+That a closed subset of a sequence space is a retract (Theorem~\ref{thm:retraction}) is attributed by Engelking to Sierpiński, for zero-dimensional
+separable metric spaces, as contained implicitly in a paper of 1928 on the projections of sets \cite{Sierpinski1928}, \cite[Problem~1.3.C]{Engelking1978}. The proof given here, by means of
+the tree of the closed set, is that of Kechris's book, which the text follows also for the metrics and the trees \cite[Sections~1.B, 2 and~4]{Kechris1995}.
 
 % formalisation-note
 

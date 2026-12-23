@@ -1,31 +1,25 @@
 (sec-maps-transformations)=
 # Universal minimal flows of groups of continuous maps
 
-When a compact group $K$ is path-connected, continuous maps from a Tychonoff space
-$X$ to $K$ can take any finitely many prescribed values, so the group $C_p(X,K)$ of
-continuous maps with the topology of pointwise convergence is dense in $K^X$, and
-its universal minimal flow is $K^X$ ({prf:ref}`prop-ea-normal`). This entry
-treats this computation ({prf:ref}`thm-lupini-cp`, a consequence of results of
-Hernández and Ródenas and of Shakhmatov and Spěvák) and its variants:
-maps vanishing on a closed set, compact Lie groups that are not connected,
-projective quotients, sections of bundles, real-analytic, Lipschitz, compactly
-supported and holomorphic maps, and the unitary groups of one-dimensional NCCW
-algebras. The variants are from a preprint of Lupini posted on Zenodo
-{cite}`LupiniPointwise2026`, which has not been refereed. Groups of measurable maps,
-with convergence in measure, are treated in [](#sec-measurable-umf).
+When a compact group $K$ is path-connected, continuous maps from a Tychonoff space $X$ to $K$
+can take any finitely many prescribed values, so the group $C_p(X,K)$ of continuous maps with
+the topology of pointwise convergence is dense in $K^X$, and its universal minimal flow is $K^X$
+({prf:ref}`prop-ea-normal`). This entry treats this computation ({prf:ref}`thm-lupini-cp`) and
+its variants: maps vanishing on a closed set, compact Lie groups that are not connected,
+projective quotients, sections of bundles, real-analytic, Lipschitz, compactly supported and
+holomorphic maps, and the unitary groups of one-dimensional NCCW algebras. Groups of measurable
+maps, with convergence in measure, are treated in [](#sec-measurable-umf).
 
 (sec-pw-umf)=
 ## Pointwise convergence
 
-:::{prf:theorem} Hernández–Ródenas, Shakhmatov–Spěvák {cite}`HernandezRodenas2007,ShakhmatovSpevak2010`
+:::{prf:theorem} Continuous maps with pointwise convergence
 :label: thm-lupini-cp
 
 Let $X$ be a Tychonoff space and $K$ a compact path-connected topological
 group, and let $C_p(X,K)$ be the group of continuous maps $X\to K$, with
 pointwise multiplication and the topology of pointwise convergence. Then
-$M(C_p(X,K))\cong K^X$, with $C_p(X,K)$ acting by left translation
-(Definition 2.1 and Remark 2.2 of {cite}`HernandezRodenas2007`),
-proof of Theorem 3.3, equation (10) of {cite}`ShakhmatovSpevak2010`.
+$M(C_p(X,K))\cong K^X$, with $C_p(X,K)$ acting by left translation.
 :::
 
 :::{prf:proof}
@@ -40,25 +34,20 @@ $$
 
 is continuous and $f(x_i)=k_i$ for every $i$. So $C_p(X,K)$ is dense in $K^X$,
 whose topology induces the pointwise topology, and part (2) of
-{prf:ref}`prop-ea-normal` gives $M(C_p(X,K))\cong K^X$. The argument is
-that of Theorem 2.7 of {cite}`LupiniPointwise2026`.
+{prf:ref}`prop-ea-normal` gives $M(C_p(X,K))\cong K^X$.
 :::
 
 :::{prf:remark}
 :label: rem-lupini-cp
 
-The density of $C_p(X,K)$ in $K^X$ is implicit in the separation property of
-Hernández and Ródenas, and Shakhmatov and Spěvák state the completion of
-$C_p(X,K)$ explicitly; the theorem is therefore a consequence of existing results
-{cite}`LupiniPointwise2026`. The same argument computes, for the pointwise topology,
+The argument of {prf:ref}`thm-lupini-cp` computes, for the pointwise topology,
 the universal minimal flows of path, loop and gauge groups of compact Lie groups;
 in the finer natural topologies of path and loop groups the same compact group is
 still a factor of the universal minimal flow, which is therefore not metrizable
-when the target group has nontrivial identity component
-(Section 2.1 of {cite}`LupiniPointwise2026`).
+when the target group has nontrivial identity component.
 :::
 
-:::{prf:theorem} Theorem 2.7 of {cite}`LupiniPointwise2026`
+:::{prf:theorem}
 :label: thm-pw-cp-umf
 
 Let $X$ be a Tychonoff space, let $K$ be a compact path-connected topological
@@ -113,7 +102,7 @@ $$
 \end{aligned}
 $$
 
-:::{prf:theorem} Theorem 2.8 of {cite}`LupiniPointwise2026`
+:::{prf:theorem}
 :label: thm-pw-cp-disconnected-umf
 
 Let $X$ be Tychonoff and let $K$ be a compact Lie group, not necessarily
@@ -167,7 +156,7 @@ which are their compact group completions. Apply
 There is also a projective version. If $Z\leq K$ is closed and central,
 write $\Delta Z$ for the compact subgroup of constant $Z$-valued maps.
 
-:::{prf:corollary} Corollary 2.9 of {cite}`LupiniPointwise2026`
+:::{prf:corollary}
 :label: cor-pw-projective-cp-umf
 
 With the quotient of the pointwise topology,
@@ -192,7 +181,7 @@ of topological groups with typical fibre $K$, and let
 $\Gamma_p(X,\mathcal H)$ be its continuous-section group with pointwise
 convergence.
 
-:::{prf:corollary} Corollary 2.10 of {cite}`LupiniPointwise2026`
+:::{prf:corollary}
 :label: cor-pw-topological-section-umf
 
 Let $X$ be paracompact Hausdorff and let $\mathcal H\to X$ be a locally
@@ -225,7 +214,7 @@ $A$, choose the scalar functions to vanish on $A$. Apply
 The finite-interpolation principle also applies to a regularity class which
 does not contain the smooth maps.
 
-:::{prf:corollary} Corollary 2.11 of {cite}`LupiniPointwise2026`
+:::{prf:corollary}
 :label: cor-pw-analytic-mapping-umf
 
 Let $X$ be a compact real-analytic manifold and let $K$ be a connected
@@ -237,7 +226,7 @@ $$
 :::
 
 :::{prf:proof}
-By the real-analytic embedding theorem {cite}`Grauert1958`, choose a real-analytic
+By the real-analytic embedding theorem, choose a real-analytic
 embedding $j:X\to\mathbb R^N$. For distinct
 $x_1,\ldots,x_m$, ordinary polynomial interpolation on the finite subset
 $\{j(x_1),\ldots,j(x_m)\}$ gives polynomials $p_i$ with
@@ -261,7 +250,7 @@ $\operatorname{Lip}_p(X,K)$ for all Lipschitz maps with pointwise
 convergence, and, for $0<\gamma\leq1$, define
 $C_p^{0,\gamma}(X,K)$ analogously.
 
-:::{prf:corollary} Corollary 2.12 of {cite}`LupiniPointwise2026`
+:::{prf:corollary}
 :label: cor-pw-lipschitz-mapping-umf
 
 Let $X$ be any metric space and let $K$ be a compact connected Lie group.
@@ -295,7 +284,7 @@ There is also a topological compact-support version, extending {prf:ref}`thm-lup
 maps $f:X\to K$ that equal the identity outside a compact subset of $X$,
 equipped with the topology of pointwise convergence.
 
-:::{prf:corollary} Corollary 2.13 of {cite}`LupiniPointwise2026`
+:::{prf:corollary}
 :label: cor-pw-lch-compact-support-umf
 
 Let $X$ be locally compact Hausdorff and let $K$ be a compact
@@ -319,7 +308,7 @@ manifold and $T$ is a complex Lie group, write
 $\mathcal O_p(S,T)$ for the holomorphic mapping group with pointwise
 convergence.
 
-:::{prf:theorem} Theorem 2.14 of {cite}`LupiniPointwise2026`
+:::{prf:theorem}
 :label: thm-pw-holomorphic-mapping-umf
 
 Let $S$ be a Stein manifold and let $T$ be a connected compact complex Lie
@@ -354,16 +343,12 @@ $$
 
 is a holomorphic interpolant. Thus $\mathcal O_p(S,T)$ is dense in
 $T^S$, and {prf:ref}`prop-ea-normal` and the compact central
-quotient give the two formulas. The Oka interpolation theorem
-(Theorem 1.1 of {cite}`ForstnericPrezelj2001`) provides a more general route, but is unnecessary
+quotient give the two formulas. The Oka interpolation theorem provides a more general route, but is unnecessary
 under the present compact-target hypotheses.
 :::
 
 These regularity examples are applications of finite interpolation and the
-precompact-flow calculation of {prf:ref}`prop-ea-normal`. The continuous
-case uses the explicit completion of {cite}`ShakhmatovSpevak2010`; the other
-completions are derived directly in {cite}`LupiniPointwise2026`, which claims
-neither a new interpolation principle nor priority for every formulation.
+precompact-flow calculation of {prf:ref}`prop-ea-normal`.
 
 (sec-nccw-umf)=
 ## Unitary groups of one-dimensional NCCW algebras
@@ -398,7 +383,7 @@ $$ (eq-pw-nccw-pointwise-completion)
 Equip $\mathrm U(A)$ with the pointwise topology induced by the
 $\mathrm U(E)$-coordinate and by all evaluations of the path coordinate.
 
-:::{prf:proposition} Proposition 2.16 of {cite}`LupiniPointwise2026`
+:::{prf:proposition}
 :label: prop-pw-nccw-umf
 
 The compact group $\mathcal B_A$ is the group completion and universal
@@ -462,3 +447,39 @@ $$
 factor in the norm topology, not as the full norm-topological universal
 minimal flow.
 :::
+
+% history
+
+Groups of continuous maps into a topological group have been studied for what they say about the
+space on which the maps are defined. In 2007 Hernández and Ródenas treated the question which
+homomorphisms between two groups of continuous maps come from a continuous map between the
+spaces {cite:p}`HernandezRodenas2007`. They assume that a map can take any prescribed value at a
+point and be trivial on a given closed set that does not contain the point, and note that this
+is so when the target group is path-connected (Definition 2.1 and Remark 2.2 of
+{cite}`HernandezRodenas2007`); the density of $C_p(X,K)$ in $K^X$ is implicit in this condition.
+Shakhmatov and Spěvák considered in 2010 the topology of pointwise convergence, and the
+properties of the space that the topological group $C_p(X,G)$ determines
+{cite:p}`ShakhmatovSpevak2010`. The completion of $C_p(X,G)$ is explicit in their paper (proof
+of Theorem 3.3, equation (10) of {cite}`ShakhmatovSpevak2010`).
+
+The universal minimal flow of a dense subgroup of a compact group is that compact group
+({prf:ref}`prop-ea-normal`). So {prf:ref}`thm-lupini-cp` is a consequence of these results, as
+is recorded in a preprint of Lupini posted on Zenodo in 2026, which has not been refereed
+{cite:p}`LupiniPointwise2026`. The proof given here is that of Theorem 2.7 of
+{cite}`LupiniPointwise2026`. All the other computations of this section, from maps that vanish
+on a closed set to holomorphic maps and unitary groups, are from the same preprint, with the
+path, loop and gauge groups of {prf:ref}`rem-lupini-cp` (Section 2.1 of
+{cite}`LupiniPointwise2026`). They rest on the interpolation of finitely many values. The
+preprint claims neither a new principle of interpolation nor priority for every formulation.
+
+Two theorems of analytic geometry stand behind the variants. Grauert proved in 1958 that
+real-analytic manifolds embed in Euclidean spaces {cite:p}`Grauert1958`, which
+{prf:ref}`cor-pw-analytic-mapping-umf` uses. Forstnerič and Prezelj extended holomorphic maps
+from closed complex subvarieties of Stein manifolds in 2001 (Theorem 1.1 of
+{cite}`ForstnericPrezelj2001`), generalising results of Grauert and of Forster and Ramspott;
+this is the more general route mentioned in the proof of
+{prf:ref}`thm-pw-holomorphic-mapping-umf`. The one-dimensional NCCW algebras of
+[](#sec-nccw-umf) are C*-algebras with a cell structure. Eilers, Loring and Pedersen proved in
+1998 that they are semiprojective {cite:p}`EilersLoringPedersen1998`; the pullbacks of
+C*-algebras, by which they are defined, are the subject of a paper of Pedersen of 1999
+{cite:p}`Pedersen1999`.

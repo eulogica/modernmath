@@ -9,27 +9,20 @@ completely regular if they can be separated by continuous real functions
 and more generally to initial topologies
 ({prf:ref}`prop-regular-permanence` and {prf:ref}`prop-completely-regular`).
 
-In this section regular and completely regular spaces need not be Hausdorff spaces, as in
-{cite}`Willard1970` and {cite}`Kelley1975`; in {cite}`Bourbaki1989` and
-{cite}`Engelking1989` they are. The regular spaces that are Hausdorff are called $T_3$
+In this section regular and completely regular spaces need not be Hausdorff spaces;
+elsewhere they are often required to be. The regular spaces that are Hausdorff are called $T_3$
 spaces, and the completely regular ones Tychonoff spaces. The conditions $T_0$, $R_1$ and
 $T_{2\frac12}$ are those of {prf:ref}`def-t0-t1-spaces`
 and {prf:ref}`def-hausdorff-space`. The set $\mathbb{R}$ and its subsets carry the usual
 topology.
-
-The statements are formalised in Mathlib, in the files
-`Topology/Separation/Regular.lean`, by Johannes Hölzl and Mario Carneiro, and
-`Topology/Separation/CompletelyRegular.lean`, by Matias Heikkilä; those on
-continuous real functions are in the files on topological algebra and on uniform
-convergence.
 
 :::{prf:definition} Regular and $T_3$ spaces
 :label: def-regular-space
 
 A topological space $X$ is *regular* if $\{x\}$ and $F$ are separated by
 neighbourhoods for every closed set $F\subseteq X$ and every $x\in X\setminus F$. A
-*$T_3$ space* is a regular $T_0$ space. Willard asks that a $T_3$ space be a regular
-$T_1$ space (Definition 14.1 of {cite}`Willard1970`), which is equivalent
+*$T_3$ space* is a regular $T_0$ space. Elsewhere a $T_3$ space is a regular
+$T_1$ space, which is equivalent
 (cf. {prf:ref}`prop-regular-hierarchy`).
 :::
 
@@ -51,8 +44,6 @@ are equivalent:
 - (f) for every $S\in\mathcal{S}$ and every $x\in S$, the sets $\{x\}$ and
    $X\setminus S$ are separated by neighbourhoods.
 
-The equivalence of (a), (b) and (c) is Theorem 14.3 of {cite}`Willard1970`, and for $T_1$
-spaces that of (a) and (f) is Proposition 1.5.5 of {cite}`Engelking1989`.
 :::
 
 :::{prf:proof}
@@ -99,8 +90,7 @@ assertions follow, since every such $V$ and its closure are contained in $U$.
 
 Every regular space is an $R_1$ space, and every $T_3$ space is a $T_{2\frac12}$ space. In
 particular, for a regular space $X$ the following are equivalent: $X$ is a $T_0$ space, $X$
-is a $T_1$ space, $X$ is a Hausdorff space, and $X$ is a $T_{2\frac12}$ space
-(Problem 14F of {cite}`Willard1970`).
+is a $T_1$ space, $X$ is a Hausdorff space, and $X$ is a $T_{2\frac12}$ space.
 :::
 
 :::{prf:proof}
@@ -125,10 +115,10 @@ Let $X$ be a topological space.
 
 1. If there is an inducing map from $X$ to a regular space, then $X$ is regular. In
    particular, subspaces of regular spaces are regular, and subspaces of $T_3$ spaces are
-   $T_3$ spaces (Theorem 14.4 of {cite}`Willard1970`; Chapter I, §8, no. 4, Proposition 12 of {cite}`Bourbaki1989`).
+   $T_3$ spaces.
 1. If $X$ carries the initial topology for a family of maps from $X$ to regular spaces,
    then $X$ is regular. In particular, products of regular spaces are regular and products
-   of $T_3$ spaces are $T_3$ spaces (Theorem 14.4 of {cite}`Willard1970`; Theorem 2.3.11 of {cite}`Engelking1989`).
+   of $T_3$ spaces are $T_3$ spaces.
 
 :::
 
@@ -171,11 +161,9 @@ is continuous at $x$ relative to $B$.
 Let $X$ be a topological space.
 
 1. If $f,g\colon X\to\mathbb{R}$ are continuous, so are $f+g$, $f-g$, $fg$, $|f|$,
-   $\min(f,g)$ and $\max(f,g)$, and so is $f/g$ if $g(x)\neq0$ for every $x\in X$
-   (Section 1.4 of {cite}`Engelking1989`).
+   $\min(f,g)$ and $\max(f,g)$, and so is $f/g$ if $g(x)\neq0$ for every $x\in X$.
 1. Let $f,f_1,f_2,\dots\colon X\to\mathbb{R}$ be functions such that every $f_n$ is
-   continuous and $\sup_{x\in X}|f(x)-f_n(x)|\to0$. Then $f$ is continuous
-   (Theorem 1.4.7 of {cite}`Engelking1989`).
+   continuous and $\sup_{x\in X}|f(x)-f_n(x)|\to0$. Then $f$ is continuous.
 1. Let $f_1,f_2,\dots\colon X\to\mathbb{R}$ be continuous functions and $M_n\geq0$ real
    numbers with $\sum_nM_n<\infty$ and $|f_n(x)|\leq M_n$ for all $n$ and $x$. Then
    $x\mapsto\sum_nf_n(x)$ is a continuous function on $X$.
@@ -212,9 +200,8 @@ $\bigl|\sum_kf_k(x)-s_n(x)\bigr|\leq\sum_{k>n}M_k$, so (2) applies.
 
 A topological space $X$ is *completely regular* if for every closed set $F\subseteq X$
 and every $x\in X\setminus F$ there is a continuous function $f\colon X\to[0,1]$ with
-$f(x)=0$ and $f(y)=1$ for every $y\in F$ (Definition 14.8 of {cite}`Willard1970`; Chapter 4, p. 117 of {cite}`Kelley1975`). A *Tychonoff space*, or
-*$T_{3\frac12}$ space*, is a completely regular $T_0$ space. Willard and Kelley ask
-that a Tychonoff space be a completely regular $T_1$ space, which is equivalent
+$f(x)=0$ and $f(y)=1$ for every $y\in F$. A *Tychonoff space*, or
+*$T_{3\frac12}$ space*, is a completely regular $T_0$ space. Elsewhere a Tychonoff space is a completely regular $T_1$ space, which is equivalent
 (cf. {prf:ref}`prop-completely-regular`).
 :::
 
@@ -224,18 +211,17 @@ that a Tychonoff space be a completely regular $T_1$ space, which is equivalent
 Let $X$ be a topological space.
 
 1. If $X$ is completely regular, it is regular, and if $X$ is a Tychonoff space, it is a
-   $T_3$ space (Chapter 4, p. 117 of {cite}`Kelley1975`). In particular, a completely regular space is a
+   $T_3$ space. In particular, a completely regular space is a
    Tychonoff space if and only if it is a $T_1$ space.
 1. If $X$ is a Tychonoff space and $x\neq y$ in $X$, there is a continuous function
    $f\colon X\to[0,1]$ with $f(x)\neq f(y)$.
 1. If there is an inducing map from $X$ to a completely regular space, then $X$ is
    completely regular. In particular, subspaces of completely regular spaces are completely
-   regular, and subspaces of Tychonoff spaces are Tychonoff spaces
-   (Theorem 14.10 of {cite}`Willard1970`).
+   regular, and subspaces of Tychonoff spaces are Tychonoff spaces.
 1. If $X$ carries the initial topology for a family of maps from $X$ to completely
    regular spaces, then $X$ is completely regular. In particular, products of completely
    regular spaces are completely regular, and products of Tychonoff spaces are Tychonoff
-   spaces (Theorem 14.10 of {cite}`Willard1970`; Chapter 4, Theorem 6 of {cite}`Kelley1975`).
+   spaces.
 
 :::
 
@@ -262,3 +248,39 @@ $F=\emptyset$ and there is nothing more to prove.
 (3) This is the case of (4) with one map. The assertions on Tychonoff spaces in (3) and (4)
 follow from {prf:ref}`prop-t0-t1-permanence`.
 :::
+
+% history
+
+Regularity entered topology as an axiom on neighbourhoods. In 1921 Vietoris added to Hausdorff's
+axioms the requirement that every neighbourhood of a point contain a smaller one whose closure
+lies in it {cite:p}`Vietoris1921`; this is condition (c) of {prf:ref}`thm-regular-criteria`. The
+form with a point and a closed set is due to Tietze, in 1923 {cite:p}`Tietze1923`, and the name
+goes back to Alexandroff, as Reitberger recounts (Section 3 of {cite}`Reitberger1997`). In 1939
+Bourbaki and Dieudonné showed that a map from a dense subset of a topological space to a regular
+space extends continuously to the whole space as soon as it has a limit at every point, and that
+this property characterises regular spaces {cite:p}`BourbakiDieudonne1939`.
+{prf:ref}`prop-regular-continuity` rests on the same argument.
+
+The condition that defines the completely regular spaces was stated by Urysohn in 1925, without
+a name {cite:p}`Urysohn1925`. Tychonoff named these spaces in 1930, showed that they are the
+subspaces of compact Hausdorff spaces, and gave an example of a regular space that is not
+completely regular (p. 545, Satz II, and pp. 553–556 of {cite}`Tychonoff1930`). In 1940 Tukey
+proposed to call them Tychonoff spaces (pp. 264–265 of {cite}`HerrlichStrecker1997`). For the
+origin of the separation axioms see also Engelking's notes (p. 47 of {cite}`Engelking1989`).
+
+The text follows Section 14 of Willard's book {cite:p}`Willard1970` and Chapter 4 of Kelley's
+book {cite:p}`Kelley1975`, the latter for completely regular spaces. In these two books regular
+and completely regular spaces need not be Hausdorff, but $T_3$ spaces and Tychonoff spaces are
+$T_1$ spaces by definition. For Bourbaki {cite:p}`Bourbaki1989` and Engelking
+{cite:p}`Engelking1989` regular spaces are Hausdorff spaces. The criterion with a subbase and
+the facts on continuous real functions are taken from Engelking's book, and the permanence of
+regularity from all three (Theorem 14.4 of {cite}`Willard1970`; Chapter I, §8, no. 4,
+Proposition 12 of {cite}`Bourbaki1989`; Theorem 2.3.11 of {cite}`Engelking1989`).
+
+% formalisation-note
+
+The statements are formalised in Mathlib, in the files
+`Topology/Separation/Regular.lean`, by Johannes Hölzl and Mario Carneiro, and
+`Topology/Separation/CompletelyRegular.lean`, by Matias Heikkilä; those on
+continuous real functions are in the files on topological algebra and on uniform
+convergence.

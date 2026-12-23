@@ -49,11 +49,13 @@ what is formalised at the centre.
 ## How the entries are written and reviewed
 
 The editor of ModernMath is LogicArtificialis. The seed entries were drafted with
-AI assistance from the cited literature and still await expert review. Each entry
-names the works that its statements and proofs come from, as a rule with the number of
-the theorem or the section, so that they can be compared with their sources; where the
-two differ, trust the source. The flag of a result says what evidence there is for the
-result itself, not that its wording here has been reviewed.
+AI assistance from the literature and still await expert review. The text of an entry names
+people only in the names of mathematical objects. Where its notions and results come from is
+told at its foot, under "History", which credits their authors and cites their works, as a rule
+with the number of the theorem or the section, so that the entry can be compared with its
+sources; where the two differ, trust the source. The works are listed below it, under "Source,
+licence, and references". The flag of a result says what evidence there is for the result
+itself, not that its wording here has been reviewed.
 
 The foot of each page gives the date when its text last changed, with links to its
 source file and its history. Corrections are welcome:
@@ -132,6 +134,12 @@ turbulence and a scale of benchmark relations. The last entries determine
 which Borel classes Polish subgroups (the subgroups usually called
 Polishable) and operator ranges can have, and each of them ends with the proofs of
 its results, reproduced from the paper in which they appear.
+
+[Combinatorics](#sec-about-combinatorics) treats Kőnig's
+infinity lemma, by which an infinite connected graph whose vertices have finitely many
+neighbours contains an infinite path, with its versions for ordered sets, for sequences
+of sets and for trees. Its introduction also lists the folders and files of Mathlib on
+the subjects of the area.
 
 [Order, lattices, ordered algebraic structures](#sec-about-order) treats
 groups and rings with an order compatible with their operations: partially
@@ -265,10 +273,9 @@ The entries on descriptive set theory rely on those on Polish groups for these
 groups and their actions, and study the orbit equivalence relations of the
 actions under Borel reducibility.
 
-Thirty-three other areas of MSC2020 open with an introduction that lists the folders
+Thirty-two other areas of MSC2020 open with an introduction that lists the folders
 and files of Mathlib on their subjects, by sub-area and subject:
-[Combinatorics](#sec-about-combinatorics), [Number
-theory](#sec-about-number-theory), [Commutative
+[Number theory](#sec-about-number-theory), [Commutative
 algebra](#sec-about-commutative-algebra), [Algebraic
 geometry](#sec-about-algebraic-geometry), [Linear and multilinear algebra; matrix
 theory](#sec-about-linear-algebra), [Nonassociative rings and

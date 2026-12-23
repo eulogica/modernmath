@@ -11,22 +11,22 @@ C*-algebras, the building blocks of the AF algebras of
 Section~\ref{sec:af-algebras}.
 
 We write $\mathcal{K}(H)$ for the C*-algebra of compact operators on $H$,
-which is $M_n$ when $\dim H=n$, and $\mathcal{K}=\mathcal{K}(\ell^2)$
-\cite[Section~I.10]{Davidson1996}.
+which is $M_n$ when $\dim H=n$, and $\mathcal{K}=\mathcal{K}(\ell^2)$.
 
 \begin{lemma}\label{lem:minimal-projection}
 \uses{cor:functional-calculus, def:representation}
+\source{\cite[Lemma~I.10.1]{Davidson1996}}
 Every non-zero C*-algebra $A$ of compact operators contains a minimal
 projection $e$, and $eAe=\mathbb{C}e$. If $\pi$ is a non-zero representation
 of $A$, there is a minimal projection $e$ of $A$ with $\pi(e)\neq0$, and
-$\pi(e)$ has rank one when $\pi$ is irreducible
-\cite[Lemma~I.10.1]{Davidson1996}.
+$\pi(e)$ has rank one when $\pi$ is irreducible.
 \end{lemma}
 
 \begin{lemma}\label{lem:irreducible-compact}
 \uses{lem:minimal-projection, cor:topological-algebraic}
+\source{\cite[Lemma~I.10.2]{Davidson1996}}
 The only irreducible C*-subalgebra of $\mathcal{K}(H)$ is $\mathcal{K}(H)$
-itself \cite[Lemma~I.10.2]{Davidson1996}.
+itself.
 \end{lemma}
 
 \begin{proof}
@@ -40,84 +40,121 @@ $\mathcal{K}(H)$.
 
 \begin{corollary}\label{cor:compacts-simple}
 \uses{lem:irreducible-compact, lem:restriction-to-ideal}
+\source{\cite[Corollaries~I.10.3 and~I.10.4]{Davidson1996}}
 The C*-algebra $\mathcal{K}(H)$ is simple. An irreducible C*-subalgebra of
-$B(H)$ that contains a non-zero compact operator contains $\mathcal{K}(H)$
-\cite[Corollaries~I.10.3 and~I.10.4]{Davidson1996}.
+$B(H)$ that contains a non-zero compact operator contains $\mathcal{K}(H)$.
 \end{corollary}
 
 \begin{corollary}\label{cor:representations-compacts}
 \uses{lem:minimal-projection, cor:compacts-simple}
+\source{\cite[Corollary~I.10.6]{Davidson1996}}
 Every irreducible representation of $M_n$ or of $\mathcal{K}$ is unitarily
-equivalent to the identity representation
-\cite[Corollary~I.10.6]{Davidson1996}.
+equivalent to the identity representation.
 \end{corollary}
 
 \begin{theorem}\label{thm:compact-representations}
 \uses{cor:representations-compacts, prop:cyclic-decomposition}
+\source{\cite[Theorem~I.10.7]{Davidson1996}}
 Let $A$ be a non-degenerate C*-subalgebra of $\mathcal{K}(H)$. Every
 non-degenerate representation of $A$ is a direct sum of irreducible representations, each
-unitarily equivalent to a subrepresentation of the identity representation
-\cite[Theorem~I.10.7]{Davidson1996}.
+unitarily equivalent to a subrepresentation of the identity representation.
 \end{theorem}
 
 \begin{theorem}\label{thm:compact-structure}
 \uses{thm:compact-representations, lem:irreducible-compact}
+\source{\cite[Theorem~I.10.8]{Davidson1996}}
 Let $A$ be a C*-subalgebra of $\mathcal{K}(H)$. There are Hilbert spaces
 $H_i$, $i\geq1$, and integers $k_i\geq1$ such that, up to unitary equivalence,
 $H=H_0\oplus\bigoplus_{i\geq1}H_i^{(k_i)}$ and
 $A=0\oplus\bigoplus_{i\geq1}\mathcal{K}(H_i)^{(k_i)}$, where $H^{(k)}$ is
-the direct sum of $k$ copies of $H$ and $T^{(k)}$ that of $k$ copies of $T$
-\cite[Theorem~I.10.8]{Davidson1996}. Here $H_0$ is the common null space of
+the direct sum of $k$ copies of $H$ and $T^{(k)}$ that of $k$ copies of $T$. Here $H_0$ is the common null space of
 $A$.
 \end{theorem}
 
 \begin{theorem}\label{thm:finite-dimensional}
 \uses{thm:compact-structure, thm:gelfand-naimark}
+\source{\cite[Theorem~III.1.1]{Davidson1996}; \cite[Lemma~III.2.1]{Davidson1996}}
 Every finite-dimensional C*-algebra is $*$-isomorphic to a direct sum
 $M_{n_1}\oplus\cdots\oplus M_{n_k}$ of full matrix algebras; in particular it
-is unital \cite[Theorem~III.1.1]{Davidson1996}. Every unital $*$-homomorphism
+is unital. Every unital $*$-homomorphism
 between two such algebras is determined, up to unitary equivalence, by the
 matrix of multiplicities with which each summand of the first is embedded in
-each summand of the second \cite[Lemma~III.2.1]{Davidson1996}.
+each summand of the second.
 Compare the Wedderburn--Molien theorem, Corollary~\ref{cor:wedderburn-algebras}.
 \end{theorem}
 
 \begin{proposition}\label{prop:calkin}
 \uses{cor:compacts-simple, thm:quotients-cs}
+\source{\cite[1.5.15]{Pedersen2018}; \cite[Exercise~I.12]{Davidson1996}}
 If $H$ is a separable infinite-dimensional Hilbert space, then
 $\mathcal{K}(H)$ is the only ideal of $B(H)$ other than $0$ and $B(H)$, and
-the \emph{Calkin algebra} $Q(H)=B(H)/\mathcal{K}(H)$ is a simple C*-algebra
-\cite[1.5.15]{Pedersen2018}, \cite[Exercise~I.12]{Davidson1996}.
+the \emph{Calkin algebra} $Q(H)=B(H)/\mathcal{K}(H)$ is a simple C*-algebra.
 \end{proposition}
 
 \begin{corollary}\label{cor:automorphisms-compacts}
 \uses{thm:finite-dimensional}
+\source{\cite[Lemma~V.6.1]{Davidson1996}}
 Every automorphism of $M_n$ has the form $\mathrm{Ad}\,u\colon a\mapsto
 uau^*$ for a unitary $u$ in $M_n$, and every automorphism of $\mathcal{K}$ has
-the form $\mathrm{Ad}\,U$ for a unitary $U$ in $B(\ell^2)$
-\cite[Lemma~V.6.1]{Davidson1996}.
+the form $\mathrm{Ad}\,U$ for a unitary $U$ in $B(\ell^2)$.
 Compare the Skolem--Noether theorem, Theorem~\ref{thm:skolem-noether}.
 \end{corollary}
 
 \begin{proof}
+\source{\cite[Lemma~V.6.1]{Davidson1996}}
 An automorphism $\alpha$ of $M_n$ is a unital $*$-homomorphism of $M_n$ into
 itself, and comparing dimensions shows that it embeds $M_n$ in $M_n$ with
 multiplicity one, as the identity map does. By
 Theorem~\ref{thm:finite-dimensional} it is unitarily equivalent to the
-identity: $\alpha=\mathrm{Ad}\,u$ for a unitary $u$ of $M_n$. The case of
-$\mathcal{K}$ is \cite[Lemma~V.6.1]{Davidson1996}: if $e$ is a unit vector
+identity: $\alpha=\mathrm{Ad}\,u$ for a unitary $u$ of $M_n$. In the case of
+$\mathcal{K}$, if $e$ is a unit vector
 and $\alpha(ee^*)=ff^*$, then $Ux=\alpha(xe^*)f$ defines a unitary $U$ with
 $\alpha=\mathrm{Ad}\,U$.
 \end{proof}
 
 \begin{lemma}[Glimm's lemma]\label{lem:glimm-vector-states}
 \uses{def:state, ex:cstar-algebras}
+\source{\cite[Lemma~II.5.1]{Davidson1996};
+  \cite[Chapter~II, Notes and Remarks]{Davidson1996}}
 Let $A$ be a separable C*-subalgebra of $B(H)$ and $\varphi$ a state of $A$
 that vanishes on $A\cap\mathcal{K}(H)$. Then there is a sequence of unit
 vectors $x_n\in H$ converging weakly to $0$ such that the vector states
 $a\mapsto\langle ax_n,x_n\rangle$ converge to $\varphi$ in the weak*
-topology \cite[Lemma~II.5.1]{Davidson1996}. In particular, if
+topology. In particular, if
 $A\cap\mathcal{K}(H)=0$, every state of $A$ is a weak* limit of vector
-states. According to Davidson, Glimm proved this lemma in a different
-context \cite[Chapter~II, Notes and Remarks]{Davidson1996}.
+states.
 \end{lemma}
+
+\history
+
+The ideals of $B(H)$ were first studied for their own sake by Calkin in 1941. The paper observes that, for a
+separable space $H$, every two-sided ideal other than $B(H)$ consists of compact operators, and that every
+non-zero one contains the operators of finite rank; this gives Proposition~\ref{prop:calkin}
+\cite{Calkin1941}. Most of the paper is about the quotient by the compact operators, now called the
+Calkin algebra: Calkin gave it a norm and represented it faithfully by operators on a larger Hilbert
+space. Calkin also noted that $B(H)$ has further ideals when $H$ is not separable.
+
+Naimark showed in 1948 that the algebra of compact operators has only one irreducible representation
+up to unitary equivalence \cite{Naimark1948}, as Kaplansky recalls
+\cite[Section~2]{Kaplansky1951Structure}. The structure of the algebras of compact operators
+(Theorem~\ref{thm:compact-structure}) grew out of Kaplansky's work on dual rings, in which every closed
+one-sided ideal is the annihilator of its annihilator. In 1949 Kaplansky determined the dual
+C*-algebras: they are the sums, with coefficients that vanish at infinity, of the algebras of all
+compact operators on Hilbert spaces \cite[Theorem~8.3]{Kaplansky1949Normed}. In the paper of 1951 that
+introduced the CCR algebras Kaplansky showed that these are exactly the C*-algebras with a faithful
+representation by compact operators \cite[Theorem~2.1]{Kaplansky1951Structure}.
+
+That a finite-dimensional C*-algebra is a direct sum of matrix algebras was already standard when Bratteli
+founded the theory of AF algebras on it in 1972. The description of the unital inclusions between such
+algebras by their multiplicities, in Theorem~\ref{thm:finite-dimensional}, is the first step of that
+paper \cite[Proposition~1.7]{Bratteli1972}.
+
+Glimm proved Lemma~\ref{lem:glimm-vector-states} in 1960, in a paper on the extension of the
+Stone--Weierstrass theorem to C*-algebras \cite{Glimm1960StoneWeierstrass}; Davidson remarks that the context was
+different \cite[Chapter~II, Notes and Remarks]{Davidson1996}.
+
+The text follows Section~I.10 of Davidson's book \cite{Davidson1996}, and its Chapters~II, III and~V
+for Glimm's lemma, the finite-dimensional algebras and the automorphisms. The simplicity of the
+Calkin algebra is also in Pedersen's book \cite[1.5.15]{Pedersen2018}, and Dixmier's book treats the
+representations and the isomorphisms of the algebras of compact operators on arbitrary Hilbert spaces
+\cite[Section~4.1]{Dixmier1977}.

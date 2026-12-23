@@ -10,37 +10,36 @@ if its connected components are its points.
 
 \begin{remark}[Kinds of disconnectedness]\label{rem:kinds-of-disconnectedness}
 \uses{def:four-components, def:zero-dimensional-space, def:totally-disconnected, def:totally-separated, thm:locally-compact-totally-disconnected}
-Außenhofer, Dikranjan and Giordano Bruno call a space \emph{hereditarily
-disconnected} if its connected components are points, \emph{totally
-disconnected} if its quasicomponents are points, and \emph{zero-dimensional}
-if it has a basis of clopen sets, as in Definition~\ref{def:zero-dimensional-space};
-for $T_0$ spaces zero-dimensional implies
-totally disconnected, which implies hereditarily disconnected, and a
-hereditarily disconnected locally compact space is zero-dimensional
-\cite[Definitions~B.6.6 and~B.6.9, Theorem~B.6.10]{AussenhoferDikranjanGiordanoBruno2022}.
+\source{\cite[Definitions~B.6.6 and~B.6.9, Theorem~B.6.10]{AussenhoferDikranjanGiordanoBruno2022};
+  \cite[Chapter~I, \S11, no.~5]{Bourbaki1989}}
+In these entries a space is totally disconnected if the component of each
+point is the point alone (Definition~\ref{def:totally-disconnected}), and the spaces whose
+quasicomponents are points are the totally separated spaces of
+Definition~\ref{def:totally-separated}. Elsewhere a space is called \emph{hereditarily
+disconnected} if its connected components are points, and \emph{totally
+disconnected} if its quasicomponents are points. A space is \emph{zero-dimensional}
+if it has a basis of clopen sets, as in Definition~\ref{def:zero-dimensional-space}.
+In the terms of these entries, for $T_0$ spaces zero-dimensional implies
+totally separated, which implies totally disconnected, and a
+totally disconnected locally compact Hausdorff space is zero-dimensional.
 So for locally compact Hausdorff spaces the three notions agree
-(Theorem~\ref{thm:locally-compact-totally-disconnected}). Bourbaki,
-like these entries, calls a space totally disconnected if the component of each
-point is the point alone \cite[Chapter~I, \S11, no.~5]{Bourbaki1989}; see
-Definition~\ref{def:totally-disconnected}. The spaces whose quasicomponents are points
-are the totally separated spaces of Definition~\ref{def:totally-separated}.
+(Theorem~\ref{thm:locally-compact-totally-disconnected}).
 \end{remark}
 
 \begin{theorem}[van Dantzig's theorem]\label{thm:van-dantzig}
 \uses{def:locally-compact-group, prop:open-subgroups, prop:compact-sets-in-groups, rem:kinds-of-disconnectedness}
+\source{\cite[Theorems~8.5.1 and~8.5.2(a)]{AussenhoferDikranjanGiordanoBruno2022};
+  \cite[Chapter~III, \S4, no.~6, Corollary~1 to Proposition~14]{Bourbaki1989}}
 Let $G$ be a totally disconnected locally compact group. Then every
 neighbourhood of $e_G$ contains a compact open subgroup of $G$. If $G$ is
 compact, the subgroup can be chosen normal; so a totally disconnected locally
 compact group that is compact or abelian has a basis of neighbourhoods of the
-identity consisting of open normal subgroups
-\cite[Theorems~8.5.1 and~8.5.2(a)]{AussenhoferDikranjanGiordanoBruno2022},
-\cite[Chapter~III, \S4, no.~6, Corollary~1 to Proposition~14]{Bourbaki1989}.
-Außenhofer, Dikranjan and Giordano Bruno attribute the theorem to van Dantzig's
-dissertation (1931).
+identity consisting of open normal subgroups.
 \end{theorem}
 
 \begin{proof}
 \uses{prop:compact-open-subgroups, prop:operations-open-subgroups, prop:normal-core-closed}
+\source{\cite[Theorem~8.5.2]{AussenhoferDikranjanGiordanoBruno2022}}
 By Remark~\ref{rem:kinds-of-disconnectedness} the compact symmetric clopen
 neighbourhoods of $e_G$ form a basis. For such a $U$, compactness gives a
 symmetric neighbourhood $V\subseteq U$ with $UV=U$; then $V^n\subseteq U$ for
@@ -51,58 +50,57 @@ is compact, an open subgroup $H$ has finite index
 conjugates, since $gHg^{-1}$ depends only on the coset $gH$; their intersection
 is the normal core of $H$, an open normal subgroup contained in $H$
 (Propositions~\ref{prop:operations-open-subgroups}
-and~\ref{prop:normal-core-closed})
-\cite[Theorem~8.5.2]{AussenhoferDikranjanGiordanoBruno2022}.
+and~\ref{prop:normal-core-closed}).
 \end{proof}
 
 \begin{proposition}\label{prop:lc-identity-component}
 \uses{thm:van-dantzig, prop:connectedness-extensions, def:four-components, prop:connected-generated}
+\source{\cite[Theorem~8.5.2(b) and Corollary~8.5.4]{AussenhoferDikranjanGiordanoBruno2022};
+  \cite[Chapter~III, \S4, no.~6, Proposition~14]{Bourbaki1989};
+  \cite[Chapter~III, \S4, no.~6, Corollary~2 to Proposition~14]{Bourbaki1989}}
 Let $G$ be a locally compact group. Then the identity component $c(G)$ is the
 intersection of all open subgroups of $G$, so that
 $c(G)=Q(G)=o(G)$ in the notation of Definition~\ref{def:four-components}; if
-$G$ is compact, $c(G)$ is the intersection of the open normal subgroups
-\cite[Theorem~8.5.2(b) and Corollary~8.5.4]{AussenhoferDikranjanGiordanoBruno2022},
-\cite[Chapter~III, \S4, no.~6, Proposition~14]{Bourbaki1989}. In particular
+$G$ is compact, $c(G)$ is the intersection of the open normal subgroups. In particular
 a locally compact group is connected if and only if it is generated by every
-neighbourhood of its identity
-\cite[Chapter~III, \S4, no.~6, Corollary~2 to Proposition~14]{Bourbaki1989}.
+neighbourhood of its identity.
 \end{proposition}
 
 \begin{proof}
 \uses{prop:locally-compact-permanence}
+\source{\cite[Theorem~8.5.2(b)]{AussenhoferDikranjanGiordanoBruno2022}}
 The quotient $G/c(G)$ is locally compact and totally disconnected
 (Propositions~\ref{prop:locally-compact-permanence}
 and~\ref{prop:connectedness-extensions}), so by van Dantzig's theorem the
 intersection of its open subgroups is trivial; their inverse images in $G$ are
-open subgroups with intersection $c(G)$
-\cite[Theorem~8.5.2(b)]{AussenhoferDikranjanGiordanoBruno2022}.
+open subgroups with intersection $c(G)$.
 \end{proof}
 
 \begin{example}\label{ex:no-open-normal-subgroups}
 \uses{thm:van-dantzig}
+\source{\cite[Example~8.5.3]{AussenhoferDikranjanGiordanoBruno2022};
+  \cite[Chapter~III, \S4, Exercise~18]{Bourbaki1989}}
 Normality cannot be required in general. Let $p$ be a prime and $G$ the
 semidirect product of the additive group $\mathbb{Q}_p$ of $p$-adic numbers
 by $\mathbb{Z}$, acting by multiplication by powers of $p$, in which
 $\mathbb{Q}_p$ is an open subgroup with its usual topology. Then $G$ is a
 totally disconnected locally compact group, the subgroups $p^n\mathbb{J}_p$
 of $\mathbb{Q}_p$ form a basis of compact open subgroups at the identity, and
-$G$ has no compact open normal subgroup
-\cite[Example~8.5.3]{AussenhoferDikranjanGiordanoBruno2022}. On the other
+$G$ has no compact open normal subgroup. On the other
 hand, if the left and right uniformities of a totally disconnected locally
 compact group coincide, every neighbourhood of the identity contains a compact
-open normal subgroup \cite[Chapter~III, \S4, Exercise~18]{Bourbaki1989}.
+open normal subgroup.
 \end{example}
 
 \begin{corollary}\label{cor:totally-disconnected-quotients}
 \uses{thm:van-dantzig, prop:locally-compact-permanence}
+\source{\cite[Corollary~8.5.9]{AussenhoferDikranjanGiordanoBruno2022};
+  \cite[Remark~8.5.8]{AussenhoferDikranjanGiordanoBruno2022}}
 Every Hausdorff quotient $G/N$, for $N$ a closed normal subgroup, of a totally
-disconnected locally compact group $G$ is totally disconnected
-\cite[Corollary~8.5.9]{AussenhoferDikranjanGiordanoBruno2022}. Without local
-compactness this fails: as Außenhofer, Dikranjan and Giordano Bruno record,
-$\mathbb{R}$ is a quotient of a zero-dimensional metrizable group (Kaplan),
+disconnected locally compact group $G$ is totally disconnected. Without local
+compactness this fails: $\mathbb{R}$ is a quotient of a zero-dimensional metrizable group,
 and every second countable topological group is a quotient of a second
-countable zero-dimensional group (Arhangel'skii)
-\cite[Remark~8.5.8]{AussenhoferDikranjanGiordanoBruno2022}.
+countable zero-dimensional group.
 \end{corollary}
 
 \begin{remark}\label{rem:van-dantzig-polish}
@@ -114,3 +112,28 @@ and so it is isomorphic to a closed subgroup of $S_\infty$
 zero-dimensional Polish group need not be non-Archimedean
 (Remark~\ref{rem:zero-dimensional}).
 \end{remark}
+
+\history
+
+Groups homeomorphic to the Cantor set were found by Brouwer in 1910, as limits of finite groups. Van Dantzig took up
+their study in a dissertation of 1931 \cite{VanDantzig1931} and in a series of papers on topological algebra. The
+third of these, published in 1936, contains Theorem~\ref{thm:van-dantzig} for groups with a countable basis
+\cite{VanDantzig1936}: an open or closed Cantor group, that is, a zero-dimensional locally compact group, has arbitrarily
+small open subgroups, and a compact one has arbitrarily small open normal subgroups. It also shows that a locally
+compact group generated by every neighbourhood of the identity is connected (compare
+Proposition~\ref{prop:lc-identity-component}), and that open normal subgroups need not exist in the locally compact case, by the
+group of Example~\ref{ex:no-open-normal-subgroups}. Van Dantzig states there that these theorems
+had been published for the first time in the dissertation, and that it was Freudenthal who pointed out the priority of
+Brouwer. According to Hewitt and Ross the theorem was also proved by van Kampen
+\cite[Notes to Section~7]{HewittRoss1979}, in the paper of 1935 that dispenses with countability in the duality
+theory \cite{VanKampen1935}.
+
+That $\mathbb{R}$ is a quotient of a zero-dimensional metrizable group (Corollary~\ref{cor:totally-disconnected-quotients})
+was shown by Kaplan in 1948 \cite{Kaplan1948Quotient}. Arhangel'skii extended this in 1968 to all second countable groups
+\cite{Arhangelskii1968}.
+
+The text follows Section~8.5 of the book of Außenhofer, Dikranjan and Giordano Bruno
+\cite{AussenhoferDikranjanGiordanoBruno2022}, together with the treatise of Bourbaki \cite{Bourbaki1989}. The two differ in terminology:
+in the former a space is totally disconnected if its quasicomponents are points and hereditarily disconnected if its
+components are, while Bourbaki uses the first term for the second notion, as these entries do
+(Remark~\ref{rem:kinds-of-disconnectedness}).

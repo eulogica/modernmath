@@ -1,27 +1,23 @@
 (sec-subspaces)=
 # Subspaces and embeddings
 
-A subset of a topological space carries the coarsest topology for which its inclusion
-is continuous, whose open sets are the traces of the open sets of the space
-({prf:ref}`def-subspace`). Closed sets, neighbourhoods and closures in a
-subspace are traced in the same way ({prf:ref}`prop-subspaces`
-and {prf:ref}`prop-subspace-closure`), and a map into a subspace is continuous if and only
-if it is continuous as a map into the whole space
-({prf:ref}`prop-subspace-maps`). An embedding is an injective map for which
-its domain carries the inverse image of the topology of its codomain
-({prf:ref}`def-embedding`); the embeddings are the homeomorphisms onto
-subspaces ({prf:ref}`prop-embeddings`). Finally, the locally closed sets, the
-intersections of an open set and a closed set, are the sets that are open in their
-closures ({prf:ref}`def-locally-closed` and
-{prf:ref}`prop-locally-closed`). The treatment follows Chapter I, §3,
-no. 1–3 of {cite}`Bourbaki1989` and Section 2.1 of {cite}`Engelking1989`.
+A subset of a topological space carries the coarsest topology for which its inclusion is
+continuous, whose open sets are the traces of the open sets of the space
+({prf:ref}`def-subspace`). Closed sets, neighbourhoods and closures in a subspace are traced in
+the same way ({prf:ref}`prop-subspaces` and {prf:ref}`prop-subspace-closure`), and a map into a
+subspace is continuous if and only if it is continuous as a map into the whole space
+({prf:ref}`prop-subspace-maps`). An embedding is an injective map for which its domain carries
+the inverse image of the topology of its codomain ({prf:ref}`def-embedding`); the embeddings are
+the homeomorphisms onto subspaces ({prf:ref}`prop-embeddings`). Finally, the locally closed
+sets, the intersections of an open set and a closed set, are the sets that are open in their
+closures ({prf:ref}`def-locally-closed` and {prf:ref}`prop-locally-closed`).
 
 A subset $A$ of a topological space $X$ is regarded as a topological space with the
 topology of {prf:ref}`def-subspace`, unless the contrary is said, and
-$\iota_A\colon A\to X$ denotes its inclusion. Following Mathlib, a map whose domain
+$\iota_A\colon A\to X$ denotes its inclusion. A map whose domain
 carries the inverse image of the topology of its codomain is called *inducing*,
-and an injective inducing map an *embedding*; Engelking calls the embeddings
-homeomorphic embeddings (Section 2.1 of {cite}`Engelking1989`). Homeomorphisms are those of
+and an injective inducing map an *embedding*; elsewhere the embeddings are also called
+homeomorphic embeddings. Homeomorphisms are those of
 {prf:ref}`def-homeomorphism`.
 
 :::{prf:definition} Subspace
@@ -31,8 +27,7 @@ Let $X$ be a topological space and $A\subseteq X$. The *topology induced* on $A$
 by the topology of $X$, or *subspace topology*, is the inverse image of the
 topology of $X$ under the inclusion $\iota_A\colon A\to X$: its open sets are the sets
 $U\cap A$ with $U$ open in $X$, and it is the coarsest topology on $A$ for which
-$\iota_A$ is continuous. The set $A$ with this topology is a *subspace* of $X$
-(Chapter I, §3, no. 1, Definition 1 of {cite}`Bourbaki1989`; Section 2.1 of {cite}`Engelking1989`).
+$\iota_A$ is continuous. The set $A$ with this topology is a *subspace* of $X$.
 :::
 
 :::{prf:proposition} Subspaces
@@ -41,14 +36,12 @@ $\iota_A$ is continuous. The set $A$ with this topology is a *subspace* of $X$
 Let $X$ be a topological space and $B\subseteq A\subseteq X$.
 
 1. The closed sets of the subspace $A$ are the sets $F\cap A$ with $F$ closed in
-   $X$ (Proposition 2.1.1 of {cite}`Engelking1989`), and for $x\in A$ the neighbourhoods of
-   $x$ in $A$ are the sets $V\cap A$ with $V$ a neighbourhood of $x$ in $X$
-   (Chapter I, §3, no. 1 of {cite}`Bourbaki1989`).
+   $X$, and for $x\in A$ the neighbourhoods of
+   $x$ in $A$ are the sets $V\cap A$ with $V$ a neighbourhood of $x$ in $X$.
 1. The topology of $B$ as a subspace of the subspace $A$ is the topology of $B$ as a
-   subspace of $X$ (Chapter I, §3, no. 1 of {cite}`Bourbaki1989`; Proposition 2.1.2 of {cite}`Engelking1989`).
+   subspace of $X$.
 1. If $A$ is open in $X$, every set open in $A$ is open in $X$; if $A$ is closed in
-   $X$, every set closed in $A$ is closed in $X$
-   (Chapter I, §3, no. 1 of {cite}`Bourbaki1989`; Section 2.1 of {cite}`Engelking1989`).
+   $X$, every set closed in $A$ is closed in $X$.
 
 :::
 
@@ -71,8 +64,7 @@ case is the same with closed sets ({prf:ref}`prop-open-closed-sets`).
 
 Let $X$ be a topological space and $B\subseteq A\subseteq X$. The closure of $B$ in the
 subspace $A$ is $A\cap\overline{B}$, where $\overline{B}$ is the closure of $B$ in $X$.
-Consequently $B$ is dense in $A$ if and only if $A\subseteq\overline{B}$
-(Chapter I, §3, no. 1, Proposition 1 and Corollary of {cite}`Bourbaki1989`; Proposition 2.1.1 of {cite}`Engelking1989`).
+Consequently $B$ is dense in $A$ if and only if $A\subseteq\overline{B}$.
 :::
 
 :::{prf:proof}
@@ -80,8 +72,7 @@ Let $x\in A$. By {prf:ref}`prop-subspaces`, the neighbourhoods of $x$ in $A$
 are the sets $V\cap A$ with $V$ a neighbourhood of $x$ in $X$, and
 $(V\cap A)\cap B=V\cap B$. So every neighbourhood of $x$ in $A$ meets $B$ if and only
 if every neighbourhood of $x$ in $X$ meets $B$, that is, $x$ lies in the closure of $B$
-in $A$ if and only if $x\in\overline{B}$ ({prf:ref}`prop-closure`)
-(Chapter I, §3, no. 1, proof of Proposition 1 of {cite}`Bourbaki1989`). The set $B$ is dense
+in $A$ if and only if $x\in\overline{B}$ ({prf:ref}`prop-closure`). The set $B$ is dense
 in $A$ if and only if its closure in $A$, which is $A\cap\overline{B}$, is $A$.
 :::
 
@@ -99,8 +90,6 @@ Let $X$, $Y$ and $Z$ be topological spaces, $A\subseteq X$ and $B\subseteq Y$.
    is continuous.
 1. A map $f\colon X\to Y$ is continuous on $A$ if and only if its restriction
    $f|_A\colon A\to Y$ is continuous.
-
-(Chapter I, §3, no. 2 of {cite}`Bourbaki1989`; Section 2.1 of {cite}`Engelking1989`).
 :::
 
 :::{prf:proof}
@@ -124,10 +113,8 @@ Let $X$ and $Y$ be topological spaces and $f\colon X\to Y$ a map. The map $f$ is
 *inducing* if the topology of $X$ is the inverse image under $f$ of the topology
 of $Y$, that is, if the open sets of $X$ are the sets $f^{-1}(V)$ with $V$ open in $Y$.
 It is an *embedding* if it is inducing and injective. The inclusion of a subspace
-is an embedding ({prf:ref}`def-subspace`); Engelking calls the embeddings
-homeomorphic embeddings and defines them as the composites of a homeomorphism of $X$
-onto a subspace $L$ of $Y$ with the inclusion of $L$ (Section 2.1 of {cite}`Engelking1989`),
-which is equivalent (cf. {prf:ref}`prop-embeddings`).
+is an embedding ({prf:ref}`def-subspace`); equivalently, the embeddings are the composites of a homeomorphism of $X$
+onto a subspace $L$ of $Y$ with the inclusion of $L$ (cf. {prf:ref}`prop-embeddings`).
 :::
 
 :::{prf:proposition} Embeddings
@@ -138,17 +125,16 @@ $g\colon Y\to Z$ maps.
 
 1. The map $f$ is inducing if and only if for every $x\in X$ a set $V\subseteq X$ is
    a neighbourhood of $x$ exactly when it contains $f^{-1}(U)$ for a neighbourhood $U$
-   of $f(x)$ (Chapter I, §2, no. 3, Example 1 of {cite}`Bourbaki1989`). If $f$ is
+   of $f(x)$. If $f$ is
    inducing, it is continuous, a map $h\colon W\to X$ is continuous if and only if
-   $f\circ h$ is continuous (Chapter I, §2, no. 3, Proposition 4 of {cite}`Bourbaki1989`),
+   $f\circ h$ is continuous,
    and the closure of every $A\subseteq X$ is $f^{-1}\bigl(\overline{f(A)}\bigr)$.
 1. If $f$ and $g$ are inducing, so is $g\circ f$; if $g$ is inducing, then $g\circ f$
    is inducing if and only if $f$ is. The same holds with embeddings in place of
-   inducing maps; in particular composites of embeddings are embeddings
-   (Section 2.1 of {cite}`Engelking1989`).
+   inducing maps; in particular composites of embeddings are embeddings.
 1. The inclusion of a subspace and every homeomorphism are embeddings. If $f$ is an
    embedding, the map from $X$ to the subspace $f(X)$ of $Y$ that agrees with $f$ is a
-   homeomorphism (Section 2.1 of {cite}`Engelking1989`).
+   homeomorphism.
 
 :::
 
@@ -186,10 +172,8 @@ Let $X$ be a topological space, $L\subseteq X$ and $x\in X$. The set $L$ is
 *locally closed at* $x$ if there are a neighbourhood $V$ of $x$ and a closed set
 $F\subseteq X$ with $V\cap L=V\cap F$, that is, if $V\cap L$ is closed in the subspace
 $V$ ({prf:ref}`prop-subspaces`). The set $L$ is *locally closed* if it is
-the intersection of an open set and a closed set of $X$. Bourbaki calls $L$ locally
-closed when it is locally closed at each of its points, which is equivalent
-(cf. {prf:ref}`prop-locally-closed`)
-(Chapter I, §3, no. 3, Definition 2 and Proposition 5 of {cite}`Bourbaki1989`).
+the intersection of an open set and a closed set of $X$. Equivalently, $L$ is locally closed at each of its points
+(cf. {prf:ref}`prop-locally-closed`).
 :::
 
 :::{prf:proposition} Locally closed sets
@@ -203,12 +187,10 @@ Let $X$ be a topological space and $L\subseteq X$. The following are equivalent:
    for an open set $U\subseteq X$;
 - (d) $\overline{L}\setminus L$ is closed in $X$.
 
-The equivalence of (a), (b) and (c) is
-(Chapter I, §3, no. 3, Proposition 5 of {cite}`Bourbaki1989`). Moreover, open sets and
+Moreover, open sets and
 closed sets are locally closed, the intersection of two locally closed sets is locally
 closed, and if $f\colon Y\to X$ is a continuous map from a topological space $Y$ and
-$L$ is locally closed, then $f^{-1}(L)$ is locally closed
-(Chapter I, §3, no. 3, Corollary to Proposition 5 of {cite}`Bourbaki1989`).
+$L$ is locally closed, then $f^{-1}(L)$ is locally closed.
 :::
 
 :::{prf:proof}
@@ -232,6 +214,28 @@ $(U\cap F)\cap(U'\cap F')=(U\cap U')\cap(F\cap F')$; and
 $f^{-1}(U\cap F)=f^{-1}(U)\cap f^{-1}(F)$, whose terms are open and closed for
 continuous $f$ ({prf:ref}`thm-continuity-criteria`).
 :::
+
+% history
+
+Subspaces are due to Hausdorff, who in the book of 1914 called a subset of a set $M$ relatively
+closed, or relatively open, when it is the trace on $M$ of a closed or of an open set, and
+observed that the traces on $M$ of the neighbourhoods of its points satisfy the axioms on
+neighbourhoods again, so that every set of points is itself a space (Chapter VII, §6, pp.
+240–242 of {cite}`Hausdorff1914`); the systematic study of subspaces begins there (notes to
+Section 2.1 of {cite}`Engelking1989`). Kuratowski introduced the corresponding relative notions
+for the closure in 1922 {cite:p}`Kuratowski1922Closure`. Before that, in 1910, Fréchet had
+compared the dimensions of two abstract sets by asking whether the one is homeomorphic to a part
+of the other, that is, whether there is an embedding between them {cite:p}`Frechet1910`. The
+subspace topology as the coarsest topology for which the inclusion is continuous, a case of the
+initial topologies, is the point of view of Bourbaki.
+
+The text follows Bourbaki (Chapter I, §3, no. 1–3 of {cite}`Bourbaki1989`) and Engelking
+(Section 2.1 of {cite}`Engelking1989`). Bourbaki defines a set to be locally closed when it is
+locally closed at each of its points, and proves the equivalence with the definition given here
+and with the condition (c) of {prf:ref}`prop-locally-closed` (Chapter I, §3, no. 3, Proposition
+5 of {cite}`Bourbaki1989`). Engelking calls the embeddings homeomorphic embeddings, and defines
+them as the composites of a homeomorphism onto a subspace with the inclusion of the subspace.
+The word “inducing” is that of Mathlib.
 
 % formalisation-note
 

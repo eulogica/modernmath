@@ -77,8 +77,6 @@ with the values $n$ and $\omega$.
    $\operatorname{val}(a)<\operatorname{val}(b)$, are a well-ordered set of order type
    $\varepsilon_0$.
 
-For slightly different notations, (2) and (3) are
-(Theorem 3.3.17 and Lemma 3.3.18 of {cite}`Pohlers2009`).
 :::
 
 :::{prf:proof}
@@ -475,9 +473,7 @@ $$
 $$
 In the second case $\gamma<\lambda$: one has
 $\gamma\leq\omega^\gamma\leq\lambda<\varepsilon_0$, and $\gamma=\omega^\gamma$ is
-impossible by {prf:ref}`prop-epsilon-numbers`(3). These sequences are those of
-Section 4.2.1 of {cite}`SchwichtenbergWainer2012` and of
-Definition 10.6.1 of {cite}`Pohlers2009`. For example
+impossible by {prf:ref}`prop-epsilon-numbers`(3). For example
 $\omega[i]=i+1$, $\omega^2[i]=\omega(i+1)$ and $\omega^\omega[i]=\omega^{i+1}$.
 :::
 
@@ -486,7 +482,7 @@ $\omega[i]=i+1$, $\omega^2[i]=\omega(i+1)$ and $\omega^\omega[i]=\omega^{i+1}$.
 
 Let $\lambda<\varepsilon_0$ be a limit ordinal. One has
 $\lambda[i]<\lambda[i+1]<\lambda$ for every $i\in\mathbb{N}$, and
-$\sup_{i\in\mathbb{N}}\lambda[i]=\lambda$ (Section 4.2.1, p. 157 of {cite}`SchwichtenbergWainer2012`). So $\operatorname{cf}(\lambda)=\omega$, and
+$\sup_{i\in\mathbb{N}}\lambda[i]=\lambda$. So $\operatorname{cf}(\lambda)=\omega$, and
 $i\mapsto\lambda[i]$ is a fundamental sequence for $\lambda$.
 :::
 
@@ -575,7 +571,7 @@ where $f_\alpha^n$ is the $n$-th iterate of $f_\alpha$. The family
 $(f_\alpha)_{\alpha<\varepsilon_0}$ is the *fast-growing hierarchy*. It is extended by
 one function: $f_{\varepsilon_0}(n)=f_{\tau_n}(n)$, where $\tau_0=0$ and
 $\tau_{n+1}=\omega^{\tau_n}$. By {prf:ref}`prop-epsilon-numbers`(2) the supremum
-of the ordinals $\tau_n$ is $\varepsilon_0$. Conventions differ between authors, see also
+of the ordinals $\tau_n$ is $\varepsilon_0$. Other conventions are in use, see also
 {prf:ref}`rem-fast-growing-conventions`.
 :::
 
@@ -618,8 +614,6 @@ For each fixed $\alpha$, the first bound is the least $n_0$ that works for all
 $\beta$ with $\alpha<\beta<\varepsilon_0$ simultaneously, and the second is the least
 that works for all $\beta$ with $\alpha<\beta\leq\varepsilon_0$; for a particular pair
 $(\alpha,\beta)$, neither need be the least.
-For Odifreddi's conventions, Proposition VIII.9.14, pp. 327–329 of {cite}`Odifreddi1999` gives eventual
-non-strict domination when $\beta<\varepsilon_0$.
 :::
 
 :::{prf:proof}
@@ -634,17 +628,7 @@ reached from $\beta$ by finitely many $n$-steps, possibly by none. Every nonzero
 below $\varepsilon_0$ admits a step to a smaller ordinal, so $\beta\to_n0$ for every
 $\beta<\varepsilon_0$. For $n\geq1$ and $\beta\to_n\alpha$,
 $f_\beta(n)\geq f_\alpha(n)$: the values agree at a limit step, and at a successor step
-$f_{\xi+1}(n)=f_\xi^n(n)\geq f_\xi(n)$ by the preceding inequality. The descent used below
-for the bound $\max\{2,c(\alpha)\}$ is in {cite}`SchwichtenbergWainer2012` (Section 4.2.1, p. 158),
-with the same fundamental sequences: if $\alpha<\beta$ and $c(\alpha)\leq n$, then
-$\alpha$ lies in the finite set denoted by $\beta[n]$ there, that is,
-$\beta\to_n\alpha+1$; see also {cite}`Schmitz2014` (Section 3.2.4, equations (18)–(19) of the author version). In the
-hierarchy of Schwichtenberg and Wainer the function with the index $\alpha+1$ iterates
-once more, and they derive the corresponding strict inequality for $n\geq1$
-(Section 4.2.2, pp. 162–163 of {cite}`SchwichtenbergWainer2012`). In Wainer's original hierarchy, whose fundamental
-sequences and functions differ from those used here, the function with a smaller index
-is strictly below the function with a larger index at every argument larger than a code
-number of the smaller index (Lemma 3.2, p. 143 of {cite}`Wainer1970`).
+$f_{\xi+1}(n)=f_\xi^n(n)\geq f_\xi(n)$ by the preceding inequality.
 
 The $n$-steps have two properties. First, if $\sigma=0$ or the last exponent in
 the Cantor normal form of $\sigma$ is at least $\gamma$, an $n$-step from
@@ -747,39 +731,86 @@ $f_\alpha(n)=f_{\tau_n}(n)=f_{\varepsilon_0}(n)$.
 :::{prf:remark} Conventions
 :label: rem-fast-growing-conventions
 
-The definitions of this entry are those of Mathlib. The sources differ from it in the
+The definitions of this entry can be varied in the
 following points.
 
-1. In Section 3.3.1 of {cite}`Pohlers2009` a notation is a finite sequence
+1.  A notation can be written as a finite sequence
    $\langle a_1,\dots,a_k\rangle$ with the value
    $\omega^{|a_1|}+\dots+\omega^{|a_k|}$, where $|a_1|\geq\dots\geq|a_k|$ are the values of
-   the terms, so that a term with the coefficient $n$ is written $n$ times. The notations are
-   coded by natural numbers there, and the set of the notations and the order of their values
-   are shown to be primitive recursive.
-1. In Definition VIII.7.13, p. 281 of {cite}`Odifreddi1999` the fundamental sequences are
+   the terms, so that a term with the coefficient $n$ is written $n$ times. The notations can be
+   coded by natural numbers, and the set of the notations and the order of their values
+   are then primitive recursive.
+1.  The fundamental sequences can be chosen as
    $(\omega^{\gamma+1})_x=\omega^\gamma x$ in place of $\omega^\gamma(x+1)$, so that
    $\omega_x=x$, while the rules for the other limit ordinals are the same.
-1. The functions of the hierarchy in Definition VIII.9.13, pp. 326–327 of {cite}`Odifreddi1999`, where it
-   is denoted by $(h_\alpha)$ and attributed to works of Robbin, Constable, Löb and Wainer, and Schwichtenberg from
-   the years 1965 to 1971, are defined by the same rules as here, with $f_{\alpha+1}(n)$ the
-   $n$-fold iterate at $n$. With the sequences of (2) the function with the index $\omega$ is
+1. The functions $h_\alpha$ that are defined by the same rules as here, with $h_{\alpha+1}(n)$ the
+   $n$-fold iterate at $n$, but with the sequences of (2), differ from the functions $f_\alpha$: the function with the index $\omega$ is
    $n\mapsto h_n(n)$ there and $n\mapsto f_{n+1}(n)$ here.
-1. In Section 4.2.2 of {cite}`SchwichtenbergWainer2012` the fundamental sequences are the same
-   as here, but the function with the index $\alpha+1$ is $n\mapsto F_\alpha^{n+1}(n)$, with
+1.  One can take the same fundamental sequences
+   as here, but as the function with the index $\alpha+1$ the function $n\mapsto F_\alpha^{n+1}(n)$, with
    one iteration more. So $F_1(n)=2n+1$, while $f_1(n)=2n$.
-1. For $\varepsilon_0$ itself (Definition VIII.7.13, p. 281 of {cite}`Odifreddi1999`) and
-   Section 4.2.3 of {cite}`SchwichtenbergWainer2012` take the sequence
+1. For $\varepsilon_0$ itself one can take the sequence
    $\omega,\omega^\omega,\dots$, which starts with $\tau_2$ in the notation of
    {prf:ref}`def-fast-growing-hierarchy`.
 :::
 
+% history
+
+The normal form of {prf:ref}`thm-cantor-normal-form` for countable ordinals, and the numbers
+$\varepsilon$ with $\omega^\varepsilon=\varepsilon$, are due to Cantor {cite:p}`Cantor1897`.
+Finite expressions for the ordinals below $\varepsilon_0$ were used in 1936 by Gentzen, whose
+consistency proof for arithmetic attaches to every derivation a finite decimal fraction from a
+set that is well-ordered in the order type $\varepsilon_0$ {cite:p}`Gentzen1936`. Church and
+Kleene treated effective definitions of ordinals and their functions in 1937
+{cite:p}`ChurchKleene1937`. A year later Kleene gave a system of notations that reaches far
+beyond $\varepsilon_0$, in which one can decide whether a number is zero, a successor or a
+limit, and find its predecessor or a sequence that converges to it {cite:p}`Kleene1938`. For
+$\varepsilon_0$ this is {prf:ref}`prop-fundamental-sequence-notation`.
+
+The hierarchy of functions grew out of the classification of recursive functions. Grzegorczyk
+arranged the primitive recursive functions in an increasing sequence of classes in 1953
+{cite:p}`Grzegorczyk1953`. Robbin continued the sequence through the ordinals below
+$\omega^\omega$ in a thesis of 1965, and Löb and Wainer extended it in 1970 to all countable
+ordinals for which fundamental sequences are given {cite:p}`LobWainer1970`. In the same year
+Wainer proved that the classes below $\varepsilon_0$ exhaust the ordinal recursive functions
+{cite:p}`Wainer1970`, and in 1971 Schwichtenberg compared three constructions of the hierarchy,
+one of them with the rule $f_{\alpha+1}(n)=f_\alpha^n(n)$ {cite:p}`Schwichtenberg1971`. The
+functions concerned are those that Peano arithmetic proves to be total, by a theorem of Kreisel
+{cite:p}`Schwichtenberg1971`. Ketonen and Solovay used a variant of the hierarchy in 1981 to
+find the growth of a function of Ramsey theory whose totality is not provable there
+{cite:p}`KetonenSolovay1981`.
+
+In slightly different notations, the second and third parts of
+{prf:ref}`thm-ordinal-notation-values` are in Pohlers's book (Theorem 3.3.17 and Lemma 3.3.18 of
+{cite}`Pohlers2009`), and the coding described in {prf:ref}`rem-fast-growing-conventions`(1) is
+found there as well (Section 3.3.1 of {cite}`Pohlers2009`). The fundamental sequences are those
+of Section 4.2.1 of {cite}`SchwichtenbergWainer2012` and of Definition 10.6.1 of
+{cite}`Pohlers2009`. Odifreddi uses the sequences of {prf:ref}`rem-fast-growing-conventions`(2)
+(Definition VIII.7.13, p. 281 of {cite}`Odifreddi1999`) and the functions $h_\alpha$ of its
+third part, which are attributed there to Robbin, Constable, Löb and Wainer, and Schwichtenberg
+(Definition VIII.9.13, pp. 326–327 of {cite}`Odifreddi1999`). The functions $F_\alpha$ are those
+of Schwichtenberg and Wainer (Section 4.2.2 of {cite}`SchwichtenbergWainer2012`). Both books
+take the sequence $\omega,\omega^\omega,\dots$ for $\varepsilon_0$ (Section 4.2.3 of
+{cite}`SchwichtenbergWainer2012`).
+
+For Odifreddi's functions, eventual domination without strictness is Proposition VIII.9.14, pp.
+327–329 of {cite}`Odifreddi1999`. The descent in the proof of
+{prf:ref}`thm-fast-growing-domination` is in the book of Schwichtenberg and Wainer, with the
+same fundamental sequences: if $\alpha<\beta$ and $c(\alpha)\leq n$, then $\alpha$ lies in a
+finite set $\beta[n]$, that is, $\beta\to_n\alpha+1$ (Section 4.2.1, p. 158 of
+{cite}`SchwichtenbergWainer2012`); see also Section 3.2.4, equations (18)–(19) of the author
+version of {cite}`Schmitz2014`. For their hierarchy they derive the strict inequality for
+$n\geq1$ (Section 4.2.2, pp. 162–163 of {cite}`SchwichtenbergWainer2012`). In Wainer's original
+hierarchy, whose sequences and functions are different, the function with a smaller index is
+strictly below the function with a larger index at every argument larger than a code number of
+the smaller index (Lemma 3.2, p. 143 of {cite}`Wainer1970`).
+
 % formalisation-note
 
-Most statements of this entry are formalised in Mathlib, in the files
-`Mathlib/SetTheory/Ordinal/Notation.lean` (by Mario Carneiro) and
-`Mathlib/SetTheory/Ordinal/FundamentalSequence.lean` (by Violeta Hernández Palacios
-and Mario Carneiro). These files do not contain the statement that the notations in normal
-form represent all the ordinals below $\varepsilon_0$, in
-{prf:ref}`thm-ordinal-notation-values`, or the comparison of the growth of the
-functions, {prf:ref}`thm-fast-growing-domination`, and only special cases of
-{prf:ref}`prop-cantor-normal-form-arithmetic` are separate statements there.
+The definitions of this entry are those of Mathlib. Most statements of this entry are formalised
+in Mathlib, in the files `Mathlib/SetTheory/Ordinal/Notation.lean` (by Mario Carneiro) and
+`Mathlib/SetTheory/Ordinal/FundamentalSequence.lean` (by Violeta Hernández Palacios and Mario
+Carneiro). These files do not contain the statement that the notations in normal form represent
+all the ordinals below $\varepsilon_0$, in {prf:ref}`thm-ordinal-notation-values`, or the
+comparison of the growth of the functions, {prf:ref}`thm-fast-growing-domination`, and only
+special cases of {prf:ref}`prop-cantor-normal-form-arithmetic` are separate statements there.
