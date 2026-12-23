@@ -11474,6 +11474,228 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousMap.coev",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "def",
+  "line": 466,
+  "labels": [
+   "def:curried-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.compactConvergenceUniformSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/CompactConvergence.lean",
+  "kind": "instance",
+  "line": 172,
+  "labels": [
+   "thm:compact-open-compact-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.compactOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "instance",
+  "line": 54,
+  "labels": [
+   "def:compact-open-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.compactOpen_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 58,
+  "labels": [
+   "def:compact-open-topology"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.compactOpen_eq_generateFrom",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/SecondCountableSpace.lean",
+  "kind": "theorem",
+  "line": 28,
+  "labels": [
+   "prop:compact-open-subbase"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.compactOpen_eq_iInf_induced",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 402,
+  "labels": [
+   "prop:compact-open-restriction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.continuous_coev",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 474,
+  "labels": [
+   "thm:compact-open-curry"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.continuous_comp'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 258,
+  "labels": [
+   "prop:compact-open-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.continuous_const'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 543,
+  "labels": [
+   "thm:compact-open-curry"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.continuous_curry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 506,
+  "labels": [
+   "thm:exponential-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.continuous_of_continuous_uncurry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 495,
+  "labels": [
+   "thm:compact-open-curry"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.continuous_postcomp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 142,
+  "labels": [
+   "prop:compact-open-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.continuous_precomp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "prop:compact-open-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.continuous_uncurry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 527,
+  "labels": [
+   "thm:exponential-law"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.continuous_uncurry_of_continuous",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "thm:compact-open-curry"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.curry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "def",
+  "line": 485,
+  "labels": [
+   "def:curried-map",
+   "thm:compact-open-curry"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.dist_eq_iSup",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Compact.lean",
+  "kind": "theorem",
+  "line": 136,
+  "labels": [
+   "thm:compact-open-compact-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousMap.exists_disjoint_nonempty_clopen_cover_of_mem_nhds_diagonal",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/DisjointCover.lean",
@@ -11547,6 +11769,279 @@
   "labels": [
    "prop:tietze-extension-property",
    "thm:tietze-extension"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.exists_tendsto_compactOpen_iff_forall",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 429,
+  "labels": [
+   "prop:compact-open-restriction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.homeoFnOfDiscrete",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "def",
+  "line": 371,
+  "labels": [
+   "prop:compact-open-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.inseparable_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "lemma",
+  "line": 331,
+  "labels": [
+   "prop:compact-open-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.instCompleteSpaceOfCompactlyCoherentSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/CompactConvergence.lean",
+  "kind": "instance",
+  "line": 436,
+  "labels": [
+   "thm:compact-open-metrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.instLocallyConvexSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/LocallyConvex.lean",
+  "kind": "instance",
+  "line": 25,
+  "labels": [
+   "prop:compact-open-algebra"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.instPseudoMetricSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Compact.lean",
+  "kind": "instance",
+  "line": 80,
+  "labels": [
+   "thm:compact-open-compact-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.instSecondCountableTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/SecondCountableSpace.lean",
+  "kind": "instance",
+  "line": 86,
+  "labels": [
+   "thm:compact-open-metrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.instSeparableSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/SecondCountableSpace.lean",
+  "kind": "instance",
+  "line": 110,
+  "labels": [
+   "thm:compact-open-metrizable"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.isClopen_setOfPred_mapsTo",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "lemma",
+  "line": 317,
+  "labels": [
+   "prop:compact-open-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.isClosed_setOfPred_mapsTo",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "lemma",
+  "line": 310,
+  "labels": [
+   "prop:compact-open-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.isEmbedding_postcomp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 162,
+  "labels": [
+   "prop:compact-open-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.isInducing_postcomp",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 154,
+  "labels": [
+   "prop:compact-open-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.prodHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "def",
+  "line": 238,
+  "labels": [
+   "prop:compact-open-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.prodHomeomorph'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "def",
+  "line": 248,
+  "labels": [
+   "prop:compact-open-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.sigmaCodHomeomorph",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/ContinuousMap/Sigma.lean",
+  "kind": "def",
+  "line": 86,
+  "labels": [
+   "prop:compact-open-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.specializes_coe",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "lemma",
+  "line": 324,
+  "labels": [
+   "prop:compact-open-separation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.tendsto_compactOpen_iff_forall",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 421,
+  "labels": [
+   "prop:compact-open-restriction"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.tendsto_iff_forall_isCompact_tendstoUniformlyOn",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/CompactConvergence.lean",
+  "kind": "theorem",
+  "line": 104,
+  "labels": [
+   "thm:compact-open-compact-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.tendsto_iff_tendstoLocallyUniformly",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/CompactConvergence.lean",
+  "kind": "theorem",
+  "line": 257,
+  "labels": [
+   "thm:compact-open-compact-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.tendsto_iff_tendstoUniformly",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/UniformSpace/CompactConvergence.lean",
+  "kind": "theorem",
+  "line": 336,
+  "labels": [
+   "thm:compact-open-compact-convergence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "ContinuousMap.uncurry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "def",
+  "line": 522,
+  "labels": [
+   "def:curried-map"
   ],
   "sha256": null,
   "group": 2,
@@ -26179,6 +26674,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Homeomorph.arrowCongr",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "def",
+  "line": 182,
+  "labels": [
+   "prop:compact-open-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Homeomorph.comp_isStrictMap_iff",
   "source": "mathlib",
   "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
@@ -26186,6 +26694,32 @@
   "line": 182,
   "labels": [
    "prop:strict-map-composition"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homeomorph.continuousMapOfUnique",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "def",
+  "line": 617,
+  "labels": [
+   "prop:compact-open-products"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Homeomorph.curry",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "def",
+  "line": 612,
+  "labels": [
+   "thm:exponential-law"
   ],
   "sha256": null,
   "group": 2,
@@ -38621,6 +39155,19 @@
   "line": 223,
   "labels": [
    "def:hereditarily-finite-list"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "LocallyCompactPair",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Defs/Filter.lean",
+  "kind": "class",
+  "line": 345,
+  "labels": [
+   "lem:compact-neighbourhood-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -68389,6 +68936,32 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Topology.IsQuotientMap.continuous_lift_prod_left",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 643,
+  "labels": [
+   "thm:quotient-map-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Topology.IsQuotientMap.continuous_lift_prod_right",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/CompactOpen.lean",
+  "kind": "theorem",
+  "line": 656,
+  "labels": [
+   "thm:quotient-map-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Topology.IsQuotientMap.homeomorph",
   "source": "mathlib",
   "file": "Mathlib/Topology/ContinuousMap/Basic.lean",
@@ -78576,6 +79149,19 @@
   "line": 268,
   "labels": [
    "thm:orthonormal-basis-existence"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "exists_mem_nhdsSet_isCompact_mapsTo",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
+  "kind": "lemma",
+  "line": 162,
+  "labels": [
+   "lem:compact-neighbourhood-maps"
   ],
   "sha256": null,
   "group": 2,

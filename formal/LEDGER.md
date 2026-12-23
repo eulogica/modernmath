@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 92 | 92 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 6593 | 93 | 0 | 6686 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 6638 | 93 | 0 | 6731 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -897,12 +897,50 @@ group.
 | `ContinuousLinearMap.topologicalSpace` | Mathlib | instance | `Mathlib/Topology/Algebra/Module/Spaces/ContinuousLinearMap.lean`, line 71 | `def:s-topology` | Mathlib |  |
 | `ContinuousLinearMapWOT.continuous_iff` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean`, line 71 | `prop:adjoint-wot-continuous` | Mathlib |  |
 | `ContinuousLinearMapWOT.star_apply` | Mathlib | lemma | `Mathlib/Analysis/InnerProductSpace/WeakOperatorTopology.lean`, line 83 | `prop:adjoint-wot-continuous` | Mathlib |  |
+| `ContinuousMap.coev` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 466 | `def:curried-map` | Mathlib |  |
+| `ContinuousMap.compactConvergenceUniformSpace` | Mathlib | instance | `Mathlib/Topology/UniformSpace/CompactConvergence.lean`, line 172 | `thm:compact-open-compact-convergence` | Mathlib |  |
+| `ContinuousMap.compactOpen` | Mathlib | instance | `Mathlib/Topology/CompactOpen.lean`, line 54 | `def:compact-open-topology` | Mathlib |  |
+| `ContinuousMap.compactOpen_eq` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 58 | `def:compact-open-topology` | Mathlib |  |
+| `ContinuousMap.compactOpen_eq_generateFrom` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/SecondCountableSpace.lean`, line 28 | `prop:compact-open-subbase` | Mathlib |  |
+| `ContinuousMap.compactOpen_eq_iInf_induced` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 402 | `prop:compact-open-restriction` | Mathlib |  |
+| `ContinuousMap.continuous_coev` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 474 | `thm:compact-open-curry` | Mathlib |  |
+| `ContinuousMap.continuous_comp'` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 258 | `prop:compact-open-composition` | Mathlib |  |
+| `ContinuousMap.continuous_const'` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 543 | `thm:compact-open-curry` | Mathlib |  |
+| `ContinuousMap.continuous_curry` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 506 | `thm:exponential-law` | Mathlib |  |
+| `ContinuousMap.continuous_of_continuous_uncurry` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 495 | `thm:compact-open-curry` | Mathlib |  |
+| `ContinuousMap.continuous_postcomp` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 142 | `prop:compact-open-maps` | Mathlib |  |
+| `ContinuousMap.continuous_precomp` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 168 | `prop:compact-open-maps` | Mathlib |  |
+| `ContinuousMap.continuous_uncurry` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 527 | `thm:exponential-law` | Mathlib |  |
+| `ContinuousMap.continuous_uncurry_of_continuous` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 514 | `thm:compact-open-curry` | Mathlib |  |
+| `ContinuousMap.curry` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 485 | `def:curried-map`, `thm:compact-open-curry` | Mathlib |  |
+| `ContinuousMap.dist_eq_iSup` | Mathlib | theorem | `Mathlib/Topology/ContinuousMap/Compact.lean`, line 136 | `thm:compact-open-compact-convergence` | Mathlib |  |
 | `ContinuousMap.exists_disjoint_nonempty_clopen_cover_of_mem_nhds_diagonal` | Mathlib | lemma | `Mathlib/Topology/Separation/DisjointCover.lean`, line 128 | `prop:locally-constant-approximation` | Mathlib |  |
 | `ContinuousMap.exists_extension` | Mathlib | theorem | `Mathlib/Topology/TietzeExtension.lean`, line 78 | `prop:tietze-extension-property` | Mathlib |  |
 | `ContinuousMap.exists_finite_approximation_of_mem_nhds_diagonal` | Mathlib | lemma | `Mathlib/Topology/Separation/DisjointCover.lean`, line 141 | `prop:locally-constant-approximation` | Mathlib |  |
 | `ContinuousMap.exists_finite_sum_const_mulIndicator_approximation_of_mem_nhds_diagonal` | Mathlib | lemma | `Mathlib/Topology/Separation/DisjointCover.lean`, line 168 | `prop:locally-constant-approximation` | Mathlib |  |
 | `ContinuousMap.exists_restrict_eq` | Mathlib | theorem | `Mathlib/Topology/TietzeExtension.lean`, line 69 | `thm:tietze-extension` | Mathlib |  |
 | `ContinuousMap.exists_restrict_eq_forall_mem_of_closed` | Mathlib | theorem | `Mathlib/Topology/TietzeExtension.lean`, line 507 | `prop:tietze-extension-property`, `thm:tietze-extension` | Mathlib |  |
+| `ContinuousMap.exists_tendsto_compactOpen_iff_forall` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 429 | `prop:compact-open-restriction` | Mathlib |  |
+| `ContinuousMap.homeoFnOfDiscrete` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 371 | `prop:compact-open-products` | Mathlib |  |
+| `ContinuousMap.inseparable_coe` | Mathlib | lemma | `Mathlib/Topology/CompactOpen.lean`, line 331 | `prop:compact-open-separation` | Mathlib |  |
+| `ContinuousMap.instCompleteSpaceOfCompactlyCoherentSpace` | Mathlib | instance | `Mathlib/Topology/UniformSpace/CompactConvergence.lean`, line 436 | `thm:compact-open-metrizable` | Mathlib |  |
+| `ContinuousMap.instLocallyConvexSpace` | Mathlib | instance | `Mathlib/Topology/ContinuousMap/LocallyConvex.lean`, line 25 | `prop:compact-open-algebra` | Mathlib |  |
+| `ContinuousMap.instPseudoMetricSpace` | Mathlib | instance | `Mathlib/Topology/ContinuousMap/Compact.lean`, line 80 | `thm:compact-open-compact-convergence` | Mathlib |  |
+| `ContinuousMap.instSecondCountableTopology` | Mathlib | instance | `Mathlib/Topology/ContinuousMap/SecondCountableSpace.lean`, line 86 | `thm:compact-open-metrizable` | Mathlib |  |
+| `ContinuousMap.instSeparableSpace` | Mathlib | instance | `Mathlib/Topology/ContinuousMap/SecondCountableSpace.lean`, line 110 | `thm:compact-open-metrizable` | Mathlib |  |
+| `ContinuousMap.isClopen_setOfPred_mapsTo` | Mathlib | lemma | `Mathlib/Topology/CompactOpen.lean`, line 317 | `prop:compact-open-separation` | Mathlib |  |
+| `ContinuousMap.isClosed_setOfPred_mapsTo` | Mathlib | lemma | `Mathlib/Topology/CompactOpen.lean`, line 310 | `prop:compact-open-separation` | Mathlib |  |
+| `ContinuousMap.isEmbedding_postcomp` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 162 | `prop:compact-open-maps` | Mathlib |  |
+| `ContinuousMap.isInducing_postcomp` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 154 | `prop:compact-open-maps` | Mathlib |  |
+| `ContinuousMap.prodHomeomorph` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 238 | `prop:compact-open-products` | Mathlib |  |
+| `ContinuousMap.prodHomeomorph'` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 248 | `prop:compact-open-products` | Mathlib |  |
+| `ContinuousMap.sigmaCodHomeomorph` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Sigma.lean`, line 86 | `prop:compact-open-products` | Mathlib |  |
+| `ContinuousMap.specializes_coe` | Mathlib | lemma | `Mathlib/Topology/CompactOpen.lean`, line 324 | `prop:compact-open-separation` | Mathlib |  |
+| `ContinuousMap.tendsto_compactOpen_iff_forall` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 421 | `prop:compact-open-restriction` | Mathlib |  |
+| `ContinuousMap.tendsto_iff_forall_isCompact_tendstoUniformlyOn` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompactConvergence.lean`, line 104 | `thm:compact-open-compact-convergence` | Mathlib |  |
+| `ContinuousMap.tendsto_iff_tendstoLocallyUniformly` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompactConvergence.lean`, line 257 | `thm:compact-open-compact-convergence` | Mathlib |  |
+| `ContinuousMap.tendsto_iff_tendstoUniformly` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/CompactConvergence.lean`, line 336 | `thm:compact-open-compact-convergence` | Mathlib |  |
+| `ContinuousMap.uncurry` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 522 | `def:curried-map` | Mathlib |  |
 | `ContinuousMulEquiv` | Mathlib | structure | `Mathlib/Topology/Algebra/ContinuousMonoidHom.lean`, line 306 | `def:topological-group` | Mathlib |  |
 | `ContinuousMulEquiv.piUnits` | Mathlib | def | `Mathlib/Topology/Algebra/Group/Units.lean`, line 41 | `prop:units-products` | Mathlib |  |
 | `ContinuousMulEquiv.quotientKerEquivRange` | Mathlib | def | `Mathlib/Topology/Maps/Strict/Group.lean`, line 66 | `prop:strict-morphisms` | Mathlib |  |
@@ -2023,7 +2061,10 @@ group.
 | `HolderWith.uniformContinuous` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/Holder.lean`, line 270 | `prop:holder-maps` | Mathlib |  |
 | `Homeomorph` | Mathlib | structure | `Mathlib/Topology/Homeomorph/Defs.lean`, line 43 | `def:homeomorphism` | Mathlib |  |
 | `Homeomorph.Set.prod` | Mathlib | def | `Mathlib/Topology/Homeomorph/Lemmas.lean`, line 361 | `prop:product-subspaces` | Mathlib |  |
+| `Homeomorph.arrowCongr` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 182 | `prop:compact-open-maps` | Mathlib |  |
 | `Homeomorph.comp_isStrictMap_iff` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 182 | `prop:strict-map-composition` | Mathlib |  |
+| `Homeomorph.continuousMapOfUnique` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 617 | `prop:compact-open-products` | Mathlib |  |
+| `Homeomorph.curry` | Mathlib | def | `Mathlib/Topology/CompactOpen.lean`, line 612 | `thm:exponential-law` | Mathlib |  |
 | `Homeomorph.image_closure` | Mathlib | theorem | `Mathlib/Topology/Homeomorph/Defs.lean`, line 304 | `prop:homeomorphisms` | Mathlib |  |
 | `Homeomorph.image_frontier` | Mathlib | theorem | `Mathlib/Topology/Homeomorph/Defs.lean`, line 316 | `prop:homeomorphisms` | Mathlib |  |
 | `Homeomorph.image_interior` | Mathlib | theorem | `Mathlib/Topology/Homeomorph/Defs.lean`, line 310 | `prop:homeomorphisms` | Mathlib |  |
@@ -2975,6 +3016,7 @@ group.
 | `Lists.instSetoidLists` | Mathlib | instance | `Mathlib/SetTheory/Lists.lean`, line 315 | `def:hereditarily-finite-list` | Mathlib |  |
 | `Lists.mem` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 263 | `def:hereditarily-finite-list` | Mathlib |  |
 | `Lists.ofList` | Mathlib | def | `Mathlib/SetTheory/Lists.lean`, line 223 | `def:hereditarily-finite-list` | Mathlib |  |
+| `LocallyCompactPair` | Mathlib | class | `Mathlib/Topology/Defs/Filter.lean`, line 345 | `lem:compact-neighbourhood-maps` | Mathlib |  |
 | `LocallyCompactSpace` | Mathlib | class | `Mathlib/Topology/Defs/Filter.lean`, line 327 | `def:locally-compact-group`, `def:locally-compact-space` | Mathlib |  |
 | `LocallyCompactSpace.of_hasBasis` | Mathlib | theorem | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 84 | `def:locally-compact-space` | Mathlib |  |
 | `LocallyConnectedSpace` | Mathlib | class | `Mathlib/Topology/Connected/LocallyConnected.lean`, line 34 | `def:locally-connected-space` | Mathlib |  |
@@ -5251,6 +5293,8 @@ group.
 | `Topology.IsQuotientMap.comp` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 336 | `prop:quotient-map-composition` | Mathlib |  |
 | `Topology.IsQuotientMap.continuous` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 361 | `prop:quotient-maps` | Mathlib |  |
 | `Topology.IsQuotientMap.continuous_iff` | Mathlib | theorem | `Mathlib/Topology/Maps/Basic.lean`, line 357 | `prop:quotient-universal` | Mathlib |  |
+| `Topology.IsQuotientMap.continuous_lift_prod_left` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 643 | `thm:quotient-map-product` | Mathlib |  |
+| `Topology.IsQuotientMap.continuous_lift_prod_right` | Mathlib | theorem | `Mathlib/Topology/CompactOpen.lean`, line 656 | `thm:quotient-map-product` | Mathlib |  |
 | `Topology.IsQuotientMap.homeomorph` | Mathlib | def | `Mathlib/Topology/ContinuousMap/Basic.lean`, line 467 | `prop:quotient-maps` | Mathlib |  |
 | `Topology.IsQuotientMap.isStrictMap` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 129 | `prop:strict-map-examples` | Mathlib |  |
 | `Topology.IsQuotientMap.isStrictMap_iff` | Mathlib | lemma | `Mathlib/Topology/Maps/Strict/Basic.lean`, line 121 | `prop:strict-map-composition` | Mathlib |  |
@@ -6028,6 +6072,7 @@ group.
 | `exists_isStationary_preimage_singleton` | Mathlib | theorem | `Mathlib/SetTheory/Cardinal/Cofinality/Club.lean`, line 419 | `thm:fodor` | Mathlib |  |
 | `exists_lt_ack_of_nat_primrec` | Mathlib | theorem | `Mathlib/Computability/Ackermann.lean`, line 268 | `thm:ackermann-domination` | Mathlib |  |
 | `exists_maximal_orthonormal` | Mathlib | theorem | `Mathlib/Analysis/InnerProductSpace/Orthonormal.lean`, line 268 | `thm:orthonormal-basis-existence` | Mathlib |  |
+| `exists_mem_nhdsSet_isCompact_mapsTo` | Mathlib | lemma | `Mathlib/Topology/Compactness/LocallyCompact.lean`, line 162 | `lem:compact-neighbourhood-maps` | Mathlib |  |
 | `exists_mem_nhds_isCompact_isClosed` | Mathlib | theorem | `Mathlib/Topology/Separation/Basic.lean`, line 1205 | `prop:locally-compact-r1` | Mathlib |  |
 | `exists_nat_bool_continuous_surjective_of_compact` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/HausdorffAlexandroff.lean`, line 81 | `thm:hausdorff-alexandroff` | Mathlib |  |
 | `exists_nat_nat_continuous_surjective_of_completeSpace` | Mathlib | theorem | `Mathlib/Topology/MetricSpace/PiNat.lean`, line 704 | `thm:baire-space-surjection` | Mathlib |  |

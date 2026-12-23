@@ -6327,6 +6327,142 @@
    "start": 83,
    "kind": "lemma"
   },
+  "ContinuousMap.coev": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 466,
+   "end": 467,
+   "start": 463,
+   "kind": "def"
+  },
+  "ContinuousMap.compactConvergenceUniformSpace": {
+   "file": "Mathlib/Topology/UniformSpace/CompactConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.CompactConvergence",
+   "line": 172,
+   "end": 177,
+   "start": 164,
+   "kind": "instance"
+  },
+  "ContinuousMap.compactOpen": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 54,
+   "end": 55,
+   "start": 53,
+   "kind": "instance"
+  },
+  "ContinuousMap.compactOpen_eq": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 58,
+   "end": 60,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "ContinuousMap.compactOpen_eq_generateFrom": {
+   "file": "Mathlib/Topology/ContinuousMap/SecondCountableSpace.lean",
+   "module": "Mathlib.Topology.ContinuousMap.SecondCountableSpace",
+   "line": 28,
+   "end": 67,
+   "start": 28,
+   "kind": "theorem"
+  },
+  "ContinuousMap.compactOpen_eq_iInf_induced": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 402,
+   "end": 409,
+   "start": 398,
+   "kind": "theorem"
+  },
+  "ContinuousMap.continuous_coev": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 474,
+   "end": 476,
+   "start": 473,
+   "kind": "theorem"
+  },
+  "ContinuousMap.continuous_comp'": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 258,
+   "end": 267,
+   "start": 255,
+   "kind": "theorem"
+  },
+  "ContinuousMap.continuous_const'": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 543,
+   "end": 544,
+   "start": 542,
+   "kind": "theorem"
+  },
+  "ContinuousMap.continuous_curry": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 506,
+   "end": 511,
+   "start": 505,
+   "kind": "theorem"
+  },
+  "ContinuousMap.continuous_of_continuous_uncurry": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 495,
+   "end": 497,
+   "start": 493,
+   "kind": "theorem"
+  },
+  "ContinuousMap.continuous_postcomp": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 142,
+   "end": 144,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "ContinuousMap.continuous_precomp": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 168,
+   "end": 170,
+   "start": 166,
+   "kind": "theorem"
+  },
+  "ContinuousMap.continuous_uncurry": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 527,
+   "end": 532,
+   "start": 526,
+   "kind": "theorem"
+  },
+  "ContinuousMap.continuous_uncurry_of_continuous": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 514,
+   "end": 516,
+   "start": 513,
+   "kind": "theorem"
+  },
+  "ContinuousMap.curry": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 485,
+   "end": 487,
+   "start": 482,
+   "kind": "def"
+  },
+  "ContinuousMap.dist_eq_iSup": {
+   "file": "Mathlib/Topology/ContinuousMap/Compact.lean",
+   "module": "Mathlib.Topology.ContinuousMap.Compact",
+   "line": 136,
+   "end": 138,
+   "start": 136,
+   "kind": "theorem"
+  },
   "ContinuousMap.exists_disjoint_nonempty_clopen_cover_of_mem_nhds_diagonal": {
    "file": "Mathlib/Topology/Separation/DisjointCover.lean",
    "module": "Mathlib.Topology.Separation.DisjointCover",
@@ -6374,6 +6510,174 @@
    "end": 512,
    "start": 501,
    "kind": "theorem"
+  },
+  "ContinuousMap.exists_tendsto_compactOpen_iff_forall": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 429,
+   "end": 455,
+   "start": 427,
+   "kind": "theorem"
+  },
+  "ContinuousMap.homeoFnOfDiscrete": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 371,
+   "end": 374,
+   "start": 368,
+   "kind": "def"
+  },
+  "ContinuousMap.inseparable_coe": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 331,
+   "end": 332,
+   "start": 330,
+   "kind": "lemma"
+  },
+  "ContinuousMap.instCompleteSpaceOfCompactlyCoherentSpace": {
+   "file": "Mathlib/Topology/UniformSpace/CompactConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.CompactConvergence",
+   "line": 436,
+   "end": 442,
+   "start": 431,
+   "kind": "instance"
+  },
+  "ContinuousMap.instLocallyConvexSpace": {
+   "file": "Mathlib/Topology/ContinuousMap/LocallyConvex.lean",
+   "module": "Mathlib.Topology.ContinuousMap.LocallyConvex",
+   "line": 25,
+   "end": 33,
+   "start": 25,
+   "kind": "instance"
+  },
+  "ContinuousMap.instPseudoMetricSpace": {
+   "file": "Mathlib/Topology/ContinuousMap/Compact.lean",
+   "module": "Mathlib.Topology.ContinuousMap.Compact",
+   "line": 80,
+   "end": 81,
+   "start": 80,
+   "kind": "instance"
+  },
+  "ContinuousMap.instSecondCountableTopology": {
+   "file": "Mathlib/Topology/ContinuousMap/SecondCountableSpace.lean",
+   "module": "Mathlib.Topology.ContinuousMap.SecondCountableSpace",
+   "line": 86,
+   "end": 108,
+   "start": 86,
+   "kind": "instance"
+  },
+  "ContinuousMap.instSeparableSpace": {
+   "file": "Mathlib/Topology/ContinuousMap/SecondCountableSpace.lean",
+   "module": "Mathlib.Topology.ContinuousMap.SecondCountableSpace",
+   "line": 110,
+   "end": 112,
+   "start": 110,
+   "kind": "instance"
+  },
+  "ContinuousMap.isClopen_setOfPred_mapsTo": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 317,
+   "end": 319,
+   "start": 317,
+   "kind": "lemma"
+  },
+  "ContinuousMap.isClosed_setOfPred_mapsTo": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 310,
+   "end": 312,
+   "start": 310,
+   "kind": "lemma"
+  },
+  "ContinuousMap.isEmbedding_postcomp": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 162,
+   "end": 164,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "ContinuousMap.isInducing_postcomp": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 154,
+   "end": 158,
+   "start": 152,
+   "kind": "theorem"
+  },
+  "ContinuousMap.prodHomeomorph": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 238,
+   "end": 241,
+   "start": 234,
+   "kind": "def"
+  },
+  "ContinuousMap.prodHomeomorph'": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 248,
+   "end": 251,
+   "start": 244,
+   "kind": "def"
+  },
+  "ContinuousMap.sigmaCodHomeomorph": {
+   "file": "Mathlib/Topology/ContinuousMap/Sigma.lean",
+   "module": "Mathlib.Topology.ContinuousMap.Sigma",
+   "line": 86,
+   "end": 90,
+   "start": 80,
+   "kind": "def"
+  },
+  "ContinuousMap.specializes_coe": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 324,
+   "end": 328,
+   "start": 323,
+   "kind": "lemma"
+  },
+  "ContinuousMap.tendsto_compactOpen_iff_forall": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 421,
+   "end": 425,
+   "start": 421,
+   "kind": "theorem"
+  },
+  "ContinuousMap.tendsto_iff_forall_isCompact_tendstoUniformlyOn": {
+   "file": "Mathlib/Topology/UniformSpace/CompactConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.CompactConvergence",
+   "line": 104,
+   "end": 147,
+   "start": 101,
+   "kind": "theorem"
+  },
+  "ContinuousMap.tendsto_iff_tendstoLocallyUniformly": {
+   "file": "Mathlib/Topology/UniformSpace/CompactConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.CompactConvergence",
+   "line": 257,
+   "end": 262,
+   "start": 252,
+   "kind": "theorem"
+  },
+  "ContinuousMap.tendsto_iff_tendstoUniformly": {
+   "file": "Mathlib/Topology/UniformSpace/CompactConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.CompactConvergence",
+   "line": 336,
+   "end": 339,
+   "start": 334,
+   "kind": "theorem"
+  },
+  "ContinuousMap.uncurry": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 522,
+   "end": 523,
+   "start": 518,
+   "kind": "def"
   },
   "ContinuousMulEquiv": {
    "file": "Mathlib/Topology/Algebra/ContinuousMonoidHom.lean",
@@ -15441,6 +15745,14 @@
    "start": 359,
    "kind": "def"
   },
+  "Homeomorph.arrowCongr": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 182,
+   "end": 189,
+   "start": 180,
+   "kind": "def"
+  },
   "Homeomorph.comp_isStrictMap_iff": {
    "file": "Mathlib/Topology/Maps/Strict/Basic.lean",
    "module": "Mathlib.Topology.Maps.Strict.Basic",
@@ -15448,6 +15760,22 @@
    "end": 184,
    "start": 181,
    "kind": "lemma"
+  },
+  "Homeomorph.continuousMapOfUnique": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 617,
+   "end": 625,
+   "start": 616,
+   "kind": "def"
+  },
+  "Homeomorph.curry": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 612,
+   "end": 614,
+   "start": 611,
+   "kind": "def"
   },
   "Homeomorph.image_closure": {
    "file": "Mathlib/Topology/Homeomorph/Defs.lean",
@@ -23151,6 +23479,14 @@
    "end": 224,
    "start": 222,
    "kind": "def"
+  },
+  "LocallyCompactPair": {
+   "file": "Mathlib/Topology/Defs/Filter.lean",
+   "module": "Mathlib.Topology.Defs.Filter",
+   "line": 345,
+   "end": 350,
+   "start": 332,
+   "kind": "class"
   },
   "LocallyCompactSpace": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
@@ -41507,6 +41843,22 @@
    "start": 357,
    "kind": "theorem"
   },
+  "Topology.IsQuotientMap.continuous_lift_prod_left": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 643,
+   "end": 654,
+   "start": 643,
+   "kind": "theorem"
+  },
+  "Topology.IsQuotientMap.continuous_lift_prod_right": {
+   "file": "Mathlib/Topology/CompactOpen.lean",
+   "module": "Mathlib.Topology.CompactOpen",
+   "line": 656,
+   "end": 661,
+   "start": 656,
+   "kind": "theorem"
+  },
   "Topology.IsQuotientMap.homeomorph": {
    "file": "Mathlib/Topology/ContinuousMap/Basic.lean",
    "module": "Mathlib.Topology.ContinuousMap.Basic",
@@ -47775,6 +48127,14 @@
    "end": 276,
    "start": 266,
    "kind": "theorem"
+  },
+  "exists_mem_nhdsSet_isCompact_mapsTo": {
+   "file": "Mathlib/Topology/Compactness/LocallyCompact.lean",
+   "module": "Mathlib.Topology.Compactness.LocallyCompact",
+   "line": 162,
+   "end": 169,
+   "start": 157,
+   "kind": "lemma"
   },
   "exists_mem_nhds_isCompact_isClosed": {
    "file": "Mathlib/Topology/Separation/Basic.lean",
