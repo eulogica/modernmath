@@ -116,7 +116,8 @@ $T$ is linear and continuous.
 
 \begin{proof}
 \uses{thm:barrelled-banach-steinhaus, prop:tvs-bounded-sets, prop:balanced-neighbourhoods}
-\source{\cite[proof of Proposition~4.19]{Osborne2014}}
+\source{\cite[proof of Proposition~4.19]{Osborne2014};
+  \cite[Chapter~III, \S4, no.~2, Corollary~2 to Theorem~1]{Bourbaki1987TVS}}
 Limits in $G$ are unique, and addition and scalar multiplication are continuous, so
 $T(ax+by)=\lim_n(aT_n(x)+bT_n(y))=aT(x)+bT(y)$.
 For each $x$, the set $\{T(x)\}\cup\{T_n(x):n\geq1\}$ is compact, hence bounded
@@ -218,7 +219,7 @@ and a closed bounded set is a closed subset of such a ball.
 
 \begin{proposition}[Subspaces and products]\label{prop:heine-borel-permanence}
 \uses{def:montel-space, prop:tvs-bounded-sets, prop:bounded-closure}
-\source{\cite[\S27, no.~2, (4)]{Koethe1969}}
+\source{for (2) and Montel spaces, \cite[\S27, no.~2, (4)]{Koethe1969}}
 Let $E$ be a topological vector space over $\mathbb{F}$.
 \begin{enumerate}
 \item If $E$ has the Heine--Borel property, so does every closed linear subspace of $E$ with the

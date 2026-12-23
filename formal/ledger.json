@@ -88811,6 +88811,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "WeakDual.isCompact_polar_of_mem_nhds",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/LocallyConvex/WeakDual/BanachAlaoglu.lean",
+  "kind": "theorem",
+  "line": 73,
+  "labels": [
+   "thm:tvs-banach-alaoglu"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "WithSeminorms.hasBasis_frechetSeminorm_lt",
   "source": "tauceti",
   "file": "TauCeti/Analysis/LocallyConvex/SeminormMetric.lean",

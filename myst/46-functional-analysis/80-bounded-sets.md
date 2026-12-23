@@ -127,8 +127,8 @@ is bounded if and only if it is bounded in norm.
 :::
 
 :::{prf:proof}
-If $B$ is bounded and $i\in I$, then $B\subseteq cB_{p_i}(0,1)$ for some $c$, by
-{prf:ref}`lem-bounded-scalars`, so $p_i<|c|$ on $B$. Conversely, let $p_i\leq M_i$ on $B$
+If $B$ is bounded and $i\in I$, then $B\subseteq cB_{p_i}(0,1)$ for some $c\neq0$, by
+{prf:ref}`lem-bounded-scalars`(2), so $p_i<|c|$ on $B$. Conversely, let $p_i\leq M_i$ on $B$
 for every $i$, and let $V$ be a neighbourhood of $0$. By
 {prf:ref}`prop-seminorm-topology`(1), $V$ contains some $B_{p_F}(0,r)$ with $F$
 finite. Let $M=\max_{i\in F}M_i$. If $|c|>M/r$, then $p_F(c^{-1}x)\leq M/|c|<r$ for $x\in B$, so
