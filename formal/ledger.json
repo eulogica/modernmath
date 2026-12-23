@@ -62303,6 +62303,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "SimpleGraph",
+  "source": "mathlib",
+  "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+  "kind": "structure",
+  "line": 93,
+  "labels": [
+   "def:graph"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "SimpleGraph.Adj.diff_dist_adj",
   "source": "mathlib",
   "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",

@@ -37759,6 +37759,17 @@
    "start": 98,
    "kind": "lemma"
   },
+  "SimpleGraph": {
+   "file": "Mathlib/Combinatorics/SimpleGraph/Basic.lean",
+   "module": "Mathlib.Combinatorics.SimpleGraph.Basic",
+   "line": 93,
+   "end": 97,
+   "start": 87,
+   "kind": "structure",
+   "wikidata": [
+    "Q141488"
+   ]
+  },
   "SimpleGraph.Adj.diff_dist_adj": {
    "file": "Mathlib/Combinatorics/SimpleGraph/Metric.lean",
    "module": "Mathlib.Combinatorics.SimpleGraph.Metric",

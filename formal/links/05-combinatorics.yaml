@@ -631,7 +631,7 @@ thm:dual-vc-dimension:
 # 10 Graphs and degrees
 
 def:graph:
-  - decl: [SimpleGraph.edgeSet, SimpleGraph.neighborSet, SimpleGraph.completeGraph, SimpleGraph.emptyGraph, SimpleGraph.compl_adj]
+  - decl: [SimpleGraph, SimpleGraph.edgeSet, SimpleGraph.neighborSet, SimpleGraph.completeGraph, SimpleGraph.emptyGraph, SimpleGraph.compl_adj]
     match: definition
     note: >-
       SimpleGraph V is given by a symmetric and irreflexive relation of adjacency on a type V, all of
