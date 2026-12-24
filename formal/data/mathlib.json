@@ -235,6 +235,246 @@
    "start": 63,
    "kind": "theorem"
   },
+  "AddCircle": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 189,
+   "end": 190,
+   "start": 188,
+   "kind": "abbrev"
+  },
+  "AddCircle.addOrderOf_div_of_gcd_eq_one'": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 621,
+   "end": 627,
+   "start": 621,
+   "kind": "theorem"
+  },
+  "AddCircle.card_addOrderOf_eq_totient": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 701,
+   "end": 714,
+   "start": 700,
+   "kind": "theorem"
+  },
+  "AddCircle.closedBall_eq_univ_of_half_period_le": {
+   "file": "Mathlib/Analysis/Normed/Group/AddCircle.lean",
+   "module": "Mathlib.Analysis.Normed.Group.AddCircle",
+   "line": 132,
+   "end": 135,
+   "start": 132,
+   "kind": "theorem"
+  },
+  "AddCircle.coe_equivIco_mk_apply": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 574,
+   "end": 576,
+   "start": 573,
+   "kind": "theorem"
+  },
+  "AddCircle.compactSpace": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Real",
+   "line": 36,
+   "end": 38,
+   "start": 35,
+   "kind": "instance"
+  },
+  "AddCircle.continuousAt_equivIco": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 434,
+   "end": 437,
+   "start": 434,
+   "kind": "theorem"
+  },
+  "AddCircle.continuous_equivIco_symm": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 425,
+   "end": 426,
+   "start": 424,
+   "kind": "theorem"
+  },
+  "AddCircle.denseRange_zsmul_coe_iff": {
+   "file": "Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.DenseSubgroup",
+   "line": 58,
+   "end": 64,
+   "start": 57,
+   "kind": "theorem"
+  },
+  "AddCircle.denseRange_zsmul_iff": {
+   "file": "Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.DenseSubgroup",
+   "line": 68,
+   "end": 71,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "AddCircle.dense_addSubgroup_iff_ne_zmultiples": {
+   "file": "Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.DenseSubgroup",
+   "line": 75,
+   "end": 92,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "AddCircle.equivAddCircle": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 512,
+   "end": 515,
+   "start": 511,
+   "kind": "def"
+  },
+  "AddCircle.equivIco": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 318,
+   "end": 319,
+   "start": 316,
+   "kind": "def"
+  },
+  "AddCircle.exists_norm_eq_of_isOfFinAddOrder": {
+   "file": "Mathlib/Analysis/Normed/Group/AddCircle.lean",
+   "module": "Mathlib.Analysis.Normed.Group.AddCircle",
+   "line": 199,
+   "end": 205,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "AddCircle.homeoIccQuot": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 786,
+   "end": 800,
+   "start": 784,
+   "kind": "def"
+  },
+  "AddCircle.homeomorphAddCircle": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 537,
+   "end": 540,
+   "start": 536,
+   "kind": "def"
+  },
+  "AddCircle.homeomorphCircle": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+   "line": 435,
+   "end": 436,
+   "start": 434,
+   "kind": "def"
+  },
+  "AddCircle.homeomorphCircle_apply": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+   "line": 438,
+   "end": 443,
+   "start": 438,
+   "kind": "theorem"
+  },
+  "AddCircle.isOfFinAddOrder_iff_exists_rat_eq_div": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 679,
+   "end": 681,
+   "start": 679,
+   "kind": "lemma"
+  },
+  "AddCircle.le_add_order_smul_norm_of_isOfFinAddOrder": {
+   "file": "Mathlib/Analysis/Normed/Group/AddCircle.lean",
+   "module": "Mathlib.Analysis.Normed.Group.AddCircle",
+   "line": 207,
+   "end": 217,
+   "start": 207,
+   "kind": "theorem"
+  },
+  "AddCircle.liftIco": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 328,
+   "end": 329,
+   "start": 326,
+   "kind": "def"
+  },
+  "AddCircle.liftIco_continuous": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 845,
+   "end": 849,
+   "start": 845,
+   "kind": "theorem"
+  },
+  "AddCircle.norm_coe_eq_abs_iff": {
+   "file": "Mathlib/Analysis/Normed/Group/AddCircle.lean",
+   "module": "Mathlib.Analysis.Normed.Group.AddCircle",
+   "line": 109,
+   "end": 128,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "AddCircle.norm_eq": {
+   "file": "Mathlib/Analysis/Normed/Group/AddCircle.lean",
+   "module": "Mathlib.Analysis.Normed.Group.AddCircle",
+   "line": 70,
+   "end": 88,
+   "start": 70,
+   "kind": "theorem"
+  },
+  "AddCircle.norm_half_period_eq": {
+   "file": "Mathlib/Analysis/Normed/Group/AddCircle.lean",
+   "module": "Mathlib.Analysis.Normed.Group.AddCircle",
+   "line": 104,
+   "end": 107,
+   "start": 103,
+   "kind": "theorem"
+  },
+  "AddCircle.norm_le_half_period": {
+   "file": "Mathlib/Analysis/Normed/Group/AddCircle.lean",
+   "module": "Mathlib.Analysis.Normed.Group.AddCircle",
+   "line": 96,
+   "end": 101,
+   "start": 96,
+   "kind": "theorem"
+  },
+  "AddCircle.nsmul_eq_zero_iff": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 636,
+   "end": 652,
+   "start": 636,
+   "kind": "theorem"
+  },
+  "AddCircle.openPartialHomeomorphCoe": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Defs.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Defs",
+   "line": 445,
+   "end": 467,
+   "start": 444,
+   "kind": "def"
+  },
+  "AddCircle.pathConnectedSpace": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Real",
+   "line": 32,
+   "end": 33,
+   "start": 32,
+   "kind": "instance"
+  },
+  "AddCircle.toCircle_add": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+   "line": 386,
+   "end": 389,
+   "start": 386,
+   "kind": "theorem"
+  },
   "AddDissociated.randomisation": {
    "file": "Mathlib/Combinatorics/Additive/Randomisation.lean",
    "module": "Mathlib.Combinatorics.Additive.Randomisation",
@@ -265,6 +505,22 @@
    "line": 230,
    "end": 232,
    "start": 230,
+   "kind": "theorem"
+  },
+  "AddMonoidHom.toRealLinearMap": {
+   "file": "Mathlib/Topology/Instances/RealVectorSpace.lean",
+   "module": "Mathlib.Topology.Instances.RealVectorSpace",
+   "line": 39,
+   "end": 42,
+   "start": 37,
+   "kind": "def"
+  },
+  "AddSubgroup.tendsto_zmultiples_subtype_cofinite": {
+   "file": "Mathlib/Topology/Instances/ZMultiples.lean",
+   "module": "Mathlib.Topology.Instances.ZMultiples",
+   "line": 72,
+   "end": 76,
+   "start": 70,
    "kind": "theorem"
   },
   "AhlswedeZhang.IsAntichain.le_infSum": {
@@ -4243,6 +4499,22 @@
    "start": 770,
    "kind": "theorem"
   },
+  "Circle.isPathConnected_compl_singleton": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+   "line": 305,
+   "end": 318,
+   "start": 305,
+   "kind": "lemma"
+  },
+  "Circle.not_isPreconnected_compl_pair": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+   "line": 320,
+   "end": 333,
+   "start": 320,
+   "kind": "lemma"
+  },
   "Classical.allZFSetDefinable": {
    "file": "Mathlib/SetTheory/ZFC/Basic.lean",
    "module": "Mathlib.SetTheory.ZFC.Basic",
@@ -5071,6 +5343,22 @@
    "end": 864,
    "start": 859,
    "kind": "def"
+  },
+  "Complex.subfield_eq_of_closed": {
+   "file": "Mathlib/Topology/Instances/Complex.lean",
+   "module": "Mathlib.Topology.Instances.Complex",
+   "line": 32,
+   "end": 51,
+   "start": 31,
+   "kind": "theorem"
+  },
+  "Complex.uniformContinuous_ringHom_eq_id_or_conj": {
+   "file": "Mathlib/Topology/Instances/Complex.lean",
+   "module": "Mathlib.Topology.Instances.Complex",
+   "line": 56,
+   "end": 121,
+   "start": 53,
+   "kind": "theorem"
   },
   "Computability.Encoding": {
    "file": "Mathlib/Computability/Encoding.lean",
@@ -5905,6 +6193,22 @@
    "line": 86,
    "end": 87,
    "start": 85,
+   "kind": "theorem"
+  },
+  "Continuous.matrix_det": {
+   "file": "Mathlib/Topology/Instances/Matrix.lean",
+   "module": "Mathlib.Topology.Instances.Matrix",
+   "line": 214,
+   "end": 218,
+   "start": 213,
+   "kind": "theorem"
+  },
+  "Continuous.matrix_mul": {
+   "file": "Mathlib/Topology/Instances/Matrix.lean",
+   "module": "Mathlib.Topology.Instances.Matrix",
+   "line": 156,
+   "end": 160,
+   "start": 154,
    "kind": "theorem"
   },
   "Continuous.max": {
@@ -10059,6 +10363,14 @@
    "start": 181,
    "kind": "lemma"
   },
+  "EMetric.cauchySeq_iff_le_tendsto_0": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 596,
+   "end": 616,
+   "start": 594,
+   "kind": "theorem"
+  },
   "EMetricSpace": {
    "file": "Mathlib/Topology/EMetricSpace/Defs.lean",
    "module": "Mathlib.Topology.EMetricSpace.Defs",
@@ -10066,6 +10378,118 @@
    "end": 799,
    "start": 783,
    "kind": "class"
+  },
+  "ENNReal": {
+   "file": "Mathlib/Basic/ENNReal/Basic.lean",
+   "module": "Mathlib.Basic.ENNReal.Basic",
+   "line": 104,
+   "end": 104,
+   "start": 102,
+   "kind": "def"
+  },
+  "ENNReal.continuousAt_const_mul": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 381,
+   "end": 383,
+   "start": 381,
+   "kind": "theorem"
+  },
+  "ENNReal.continuous_const_mul": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 390,
+   "end": 391,
+   "start": 389,
+   "kind": "theorem"
+  },
+  "ENNReal.continuous_pow": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 406,
+   "end": 417,
+   "start": 405,
+   "kind": "theorem"
+  },
+  "ENNReal.inv_liminf": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 462,
+   "end": 464,
+   "start": 462,
+   "kind": "theorem"
+  },
+  "ENNReal.inv_limsup": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 458,
+   "end": 460,
+   "start": 458,
+   "kind": "theorem"
+  },
+  "ENNReal.le_limsup_mul": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 815,
+   "end": 818,
+   "start": 815,
+   "kind": "lemma"
+  },
+  "ENNReal.limsup_mul_le'": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 821,
+   "end": 825,
+   "start": 820,
+   "kind": "lemma"
+  },
+  "ENNReal.ltTopHomeomorphNNReal": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 121,
+   "end": 123,
+   "start": 120,
+   "kind": "def"
+  },
+  "ENNReal.orderIsoUnitIntervalBirational": {
+   "file": "Mathlib/Basic/ENNReal/Inv.lean",
+   "module": "Mathlib.Basic.ENNReal.Inv",
+   "line": 644,
+   "end": 645,
+   "start": 643,
+   "kind": "def"
+  },
+  "ENNReal.powOrderIso": {
+   "file": "Mathlib/Topology/Instances/NNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.NNReal.Lemmas",
+   "line": 258,
+   "end": 260,
+   "start": 255,
+   "kind": "def"
+  },
+  "ENNReal.tendsto_mul": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 318,
+   "end": 338,
+   "start": 318,
+   "kind": "theorem"
+  },
+  "ENNReal.tendsto_sub": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 293,
+   "end": 310,
+   "start": 293,
+   "kind": "theorem"
+  },
+  "ENat": {
+   "file": "Mathlib/Data/ENat/Defs.lean",
+   "module": "Mathlib.Data.ENat.Defs",
+   "line": 21,
+   "end": 21,
+   "start": 20,
+   "kind": "def"
   },
   "ENat.card": {
    "file": "Mathlib/SetTheory/Cardinal/Finite.lean",
@@ -10097,6 +10521,217 @@
    "line": 311,
    "end": 313,
    "start": 310,
+   "kind": "theorem"
+  },
+  "ENat.continuousAt_sub": {
+   "file": "Mathlib/Topology/Instances/ENat.lean",
+   "module": "Mathlib.Topology.Instances.ENat",
+   "line": 99,
+   "end": 110,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "ENat.isClosedEmbedding_toENNReal": {
+   "file": "Mathlib/Topology/Instances/ENNReal/ENatENNReal.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.ENatENNReal",
+   "line": 37,
+   "end": 38,
+   "start": 37,
+   "kind": "theorem"
+  },
+  "ENat.isOpenEmbedding_natCast": {
+   "file": "Mathlib/Topology/Instances/ENat.lean",
+   "module": "Mathlib.Topology.Instances.ENat",
+   "line": 41,
+   "end": 42,
+   "start": 41,
+   "kind": "theorem"
+  },
+  "ENat.isOpen_singleton": {
+   "file": "Mathlib/Topology/Instances/ENat.lean",
+   "module": "Mathlib.Topology.Instances.ENat",
+   "line": 52,
+   "end": 53,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "ENat.tendsto_nhds_top_iff_natCast_lt": {
+   "file": "Mathlib/Topology/Instances/ENat.lean",
+   "module": "Mathlib.Topology.Instances.ENat",
+   "line": 61,
+   "end": 64,
+   "start": 61,
+   "kind": "theorem"
+  },
+  "EReal": {
+   "file": "Mathlib/Data/EReal/Basic.lean",
+   "module": "Mathlib.Data.EReal.Basic",
+   "line": 36,
+   "end": 36,
+   "start": 34,
+   "kind": "def",
+   "wikidata": [
+    "Q2039387"
+   ]
+  },
+  "EReal.continuousAt_add": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 431,
+   "end": 443,
+   "start": 429,
+   "kind": "theorem"
+  },
+  "EReal.continuousAt_mul": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 540,
+   "end": 557,
+   "start": 538,
+   "kind": "theorem"
+  },
+  "EReal.denseRange_ratCast": {
+   "file": "Mathlib/Topology/Order/Real.lean",
+   "module": "Mathlib.Topology.Order.Real",
+   "line": 42,
+   "end": 43,
+   "start": 42,
+   "kind": "lemma"
+  },
+  "EReal.isClosedEmbedding_coe_ennreal": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 86,
+   "end": 87,
+   "start": 86,
+   "kind": "theorem"
+  },
+  "EReal.isOpenEmbedding_coe": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 44,
+   "end": 45,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "EReal.le_liminf_add": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 260,
+   "end": 263,
+   "start": 260,
+   "kind": "lemma"
+  },
+  "EReal.le_limsup_add": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 271,
+   "end": 274,
+   "start": 271,
+   "kind": "lemma"
+  },
+  "EReal.le_limsup_mul": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 331,
+   "end": 341,
+   "start": 331,
+   "kind": "lemma"
+  },
+  "EReal.liminf_add_le": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 276,
+   "end": 280,
+   "start": 276,
+   "kind": "lemma"
+  },
+  "EReal.liminf_neg": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 254,
+   "end": 255,
+   "start": 254,
+   "kind": "lemma"
+  },
+  "EReal.limsup_add_le": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 265,
+   "end": 269,
+   "start": 265,
+   "kind": "lemma"
+  },
+  "EReal.limsup_mul_le": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 343,
+   "end": 359,
+   "start": 343,
+   "kind": "lemma"
+  },
+  "EReal.limsup_neg": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 257,
+   "end": 258,
+   "start": 257,
+   "kind": "lemma"
+  },
+  "EReal.lowerSemicontinuous_add": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 445,
+   "end": 451,
+   "start": 445,
+   "kind": "lemma"
+  },
+  "EReal.neBotTopHomeomorphReal": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 75,
+   "end": 78,
+   "start": 74,
+   "kind": "def"
+  },
+  "EReal.negOrderIso": {
+   "file": "Mathlib/Data/EReal/Operations.lean",
+   "module": "Mathlib.Data.EReal.Operations",
+   "line": 295,
+   "end": 299,
+   "start": 294,
+   "kind": "def"
+  },
+  "EReal.nhds_bot_basis": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 124,
+   "end": 128,
+   "start": 124,
+   "kind": "theorem"
+  },
+  "EReal.nhds_top_basis": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 106,
+   "end": 110,
+   "start": 106,
+   "kind": "theorem"
+  },
+  "EReal.tendsto_nhds_bot_iff_real": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 136,
+   "end": 138,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "EReal.tendsto_nhds_top_iff_real": {
+   "file": "Mathlib/Topology/Instances/EReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.EReal.Lemmas",
+   "line": 117,
+   "end": 119,
+   "start": 117,
    "kind": "theorem"
   },
   "Encodable.encode_inl": {
@@ -17330,6 +17965,38 @@
    "start": 545,
    "kind": "theorem"
   },
+  "Function.Periodic.compact_of_continuous": {
+   "file": "Mathlib/Topology/Instances/Real/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.Real.Lemmas",
+   "line": 135,
+   "end": 138,
+   "start": 134,
+   "kind": "theorem"
+  },
+  "Function.Periodic.isBounded_of_continuous": {
+   "file": "Mathlib/Topology/Instances/Real/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.Real.Lemmas",
+   "line": 141,
+   "end": 143,
+   "start": 140,
+   "kind": "theorem"
+  },
+  "Function.Periodic.lift": {
+   "file": "Mathlib/Algebra/Ring/Periodic.lean",
+   "module": "Mathlib.Algebra.Ring.Periodic",
+   "line": 217,
+   "end": 221,
+   "start": 216,
+   "kind": "def"
+  },
+  "Function.Periodic.lift_coe": {
+   "file": "Mathlib/Algebra/Ring/Periodic.lean",
+   "module": "Mathlib.Algebra.Ring.Periodic",
+   "line": 224,
+   "end": 226,
+   "start": 223,
+   "kind": "theorem"
+  },
   "Function.Semiconj.mapsTo_fixedPoints": {
    "file": "Mathlib/Dynamics/FixedPoints/Basic.lean",
    "module": "Mathlib.Dynamics.FixedPoints.Basic",
@@ -19698,6 +20365,22 @@
    "start": 551,
    "kind": "theorem"
   },
+  "Int.ball_eq_Ioo": {
+   "file": "Mathlib/Topology/Instances/Int.lean",
+   "module": "Mathlib.Topology.Instances.Int",
+   "line": 58,
+   "end": 59,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "Int.closedBall_eq_Icc": {
+   "file": "Mathlib/Topology/Instances/Int.lean",
+   "module": "Mathlib.Topology.Instances.Int",
+   "line": 61,
+   "end": 62,
+   "start": 61,
+   "kind": "theorem"
+  },
   "Int.erdos_ginzburg_ziv": {
    "file": "Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.lean",
    "module": "Mathlib.Combinatorics.Additive.ErdosGinzburgZiv",
@@ -19712,6 +20395,70 @@
    "line": 190,
    "end": 193,
    "start": 186,
+   "kind": "theorem"
+  },
+  "Int.isClosedEmbedding_coe_rat": {
+   "file": "Mathlib/Topology/Instances/Rat.lean",
+   "module": "Mathlib.Topology.Instances.Rat",
+   "line": 74,
+   "end": 75,
+   "start": 74,
+   "kind": "theorem"
+  },
+  "Int.isClosedEmbedding_coe_real": {
+   "file": "Mathlib/Topology/Instances/Int.lean",
+   "module": "Mathlib.Topology.Instances.Int",
+   "line": 49,
+   "end": 50,
+   "start": 49,
+   "kind": "theorem"
+  },
+  "Int.pairwise_one_le_dist": {
+   "file": "Mathlib/Topology/Instances/Int.lean",
+   "module": "Mathlib.Topology.Instances.Int",
+   "line": 42,
+   "end": 44,
+   "start": 42,
+   "kind": "theorem"
+  },
+  "Int.tendsto_coe_cofinite": {
+   "file": "Mathlib/Topology/Instances/ZMultiples.lean",
+   "module": "Mathlib.Topology.Instances.ZMultiples",
+   "line": 53,
+   "end": 56,
+   "start": 52,
+   "kind": "theorem"
+  },
+  "Int.tendsto_zmultiplesHom_cofinite": {
+   "file": "Mathlib/Topology/Instances/ZMultiples.lean",
+   "module": "Mathlib.Topology.Instances.ZMultiples",
+   "line": 60,
+   "end": 64,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "Irrational.eventually_forall_le_dist_cast_div": {
+   "file": "Mathlib/Topology/Instances/Irrational.lean",
+   "module": "Mathlib.Topology.Instances.Irrational",
+   "line": 78,
+   "end": 89,
+   "start": 78,
+   "kind": "theorem"
+  },
+  "Irrational.eventually_forall_le_dist_cast_div_of_denom_le": {
+   "file": "Mathlib/Topology/Instances/Irrational.lean",
+   "module": "Mathlib.Topology.Instances.Irrational",
+   "line": 91,
+   "end": 93,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "Irrational.eventually_forall_le_dist_cast_rat_of_den_le": {
+   "file": "Mathlib/Topology/Instances/Irrational.lean",
+   "module": "Mathlib.Topology.Instances.Irrational",
+   "line": 95,
+   "end": 98,
+   "start": 95,
    "kind": "theorem"
   },
   "IrreducibleSpace": {
@@ -23452,6 +24199,14 @@
    "start": 134,
    "kind": "theorem"
   },
+  "IsPreconnected.sign_eq_of_continuousOn": {
+   "file": "Mathlib/Topology/Instances/Sign.lean",
+   "module": "Mathlib.Topology.Instances.Sign",
+   "line": 57,
+   "end": 61,
+   "start": 57,
+   "kind": "theorem"
+  },
   "IsPreconnected.subset_closure": {
    "file": "Mathlib/Topology/Connected/Basic.lean",
    "module": "Mathlib.Topology.Connected.Basic",
@@ -26484,6 +27239,14 @@
    "start": 74,
    "kind": "theorem"
   },
+  "LinearOrder.bot_topologicalSpace_eq_preorderTopology": {
+   "file": "Mathlib/Topology/Instances/Discrete.lean",
+   "module": "Mathlib.Topology.Instances.Discrete",
+   "line": 44,
+   "end": 48,
+   "start": 44,
+   "kind": "theorem"
+  },
   "LinearOrder.toBiheytingAlgebra": {
    "file": "Mathlib/Order/Heyting/Basic.lean",
    "module": "Mathlib.Order.Heyting.Basic",
@@ -28142,6 +28905,14 @@
    "end": 319,
    "start": 317,
    "kind": "abbrev"
+  },
+  "Matrix.topologicalRing": {
+   "file": "Mathlib/Topology/Instances/Matrix.lean",
+   "module": "Mathlib.Topology.Instances.Matrix",
+   "line": 169,
+   "end": 170,
+   "start": 169,
+   "kind": "instance"
   },
   "Matrix.unitaryGroup": {
    "file": "Mathlib/LinearAlgebra/UnitaryGroup.lean",
@@ -31884,6 +32655,22 @@
    "start": 108,
    "kind": "theorem"
   },
+  "Nat.isClosedEmbedding_coe_rat": {
+   "file": "Mathlib/Topology/Instances/Rat.lean",
+   "module": "Mathlib.Topology.Instances.Rat",
+   "line": 64,
+   "end": 65,
+   "start": 64,
+   "kind": "theorem"
+  },
+  "Nat.isClosedEmbedding_coe_real": {
+   "file": "Mathlib/Topology/Instances/Nat.lean",
+   "module": "Mathlib.Topology.Instances.Nat",
+   "line": 43,
+   "end": 44,
+   "start": 43,
+   "kind": "theorem"
+  },
   "Nat.isLinearSet_iff_exists_matrix": {
    "file": "Mathlib/ModelTheory/Arithmetic/Presburger/Semilinear/Basic.lean",
    "module": "Mathlib.ModelTheory.Arithmetic.Presburger.Semilinear.Basic",
@@ -34052,6 +34839,14 @@
    "end": 183,
    "start": 182,
    "kind": "theorem"
+  },
+  "OrderIso.invENNReal": {
+   "file": "Mathlib/Basic/ENNReal/Inv.lean",
+   "module": "Mathlib.Basic.ENNReal.Inv",
+   "line": 330,
+   "end": 332,
+   "start": 328,
+   "kind": "def"
   },
   "OrderIso.toHomeomorph": {
    "file": "Mathlib/Topology/Order/MonotoneContinuity.lean",
@@ -40490,6 +41285,54 @@
    "start": 261,
    "kind": "theorem"
   },
+  "Rat.dense_compl_compact": {
+   "file": "Mathlib/Topology/Instances/RatLemmas.lean",
+   "module": "Mathlib.Topology.Instances.RatLemmas",
+   "line": 51,
+   "end": 52,
+   "start": 51,
+   "kind": "theorem"
+  },
+  "Rat.interior_compact_eq_empty": {
+   "file": "Mathlib/Topology/Instances/RatLemmas.lean",
+   "module": "Mathlib.Topology.Instances.RatLemmas",
+   "line": 48,
+   "end": 49,
+   "start": 48,
+   "kind": "theorem"
+  },
+  "Rat.isDenseEmbedding_coe_real": {
+   "file": "Mathlib/Topology/Instances/Rat.lean",
+   "module": "Mathlib.Topology.Instances.Rat",
+   "line": 46,
+   "end": 47,
+   "start": 46,
+   "kind": "theorem"
+  },
+  "Rat.not_countably_generated_nhds_infty_opc": {
+   "file": "Mathlib/Topology/Instances/RatLemmas.lean",
+   "module": "Mathlib.Topology.Instances.RatLemmas",
+   "line": 67,
+   "end": 71,
+   "start": 67,
+   "kind": "theorem"
+  },
+  "Rat.not_firstCountableTopology_opc": {
+   "file": "Mathlib/Topology/Instances/RatLemmas.lean",
+   "module": "Mathlib.Topology.Instances.RatLemmas",
+   "line": 73,
+   "end": 75,
+   "start": 73,
+   "kind": "theorem"
+  },
+  "Rat.not_secondCountableTopology_opc": {
+   "file": "Mathlib/Topology/Instances/RatLemmas.lean",
+   "module": "Mathlib.Topology.Instances.RatLemmas",
+   "line": 77,
+   "end": 79,
+   "start": 77,
+   "kind": "theorem"
+  },
   "Rat.uniformSpace_eq": {
    "file": "Mathlib/Topology/UniformSpace/CompareReals.lean",
    "module": "Mathlib.Topology.UniformSpace.CompareReals",
@@ -40514,12 +41357,76 @@
    "start": 1189,
    "kind": "theorem"
   },
+  "Real.diam_Icc": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 733,
+   "end": 734,
+   "start": 733,
+   "kind": "theorem"
+  },
+  "Real.diam_Ico": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 736,
+   "end": 737,
+   "start": 736,
+   "kind": "theorem"
+  },
+  "Real.diam_Ioc": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 739,
+   "end": 740,
+   "start": 739,
+   "kind": "theorem"
+  },
+  "Real.diam_Ioo": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 742,
+   "end": 743,
+   "start": 742,
+   "kind": "theorem"
+  },
+  "Real.diam_eq": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 707,
+   "end": 709,
+   "start": 706,
+   "kind": "theorem"
+  },
   "Real.dist_eq": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
    "line": 1164,
    "end": 1164,
    "start": 1164,
+   "kind": "theorem"
+  },
+  "Real.ediam_eq": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 694,
+   "end": 704,
+   "start": 692,
+   "kind": "theorem"
+  },
+  "Real.exists_seq_rat_strictAnti_tendsto": {
+   "file": "Mathlib/Topology/Instances/Real/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.Real.Lemmas",
+   "line": 91,
+   "end": 93,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "Real.exists_seq_rat_strictMono_tendsto": {
+   "file": "Mathlib/Topology/Instances/Real/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.Real.Lemmas",
+   "line": 87,
+   "end": 89,
+   "start": 87,
    "kind": "theorem"
   },
   "Real.fromBinary": {
@@ -40569,6 +41476,30 @@
    "end": 521,
    "start": 516,
    "kind": "instance"
+  },
+  "Real.isScalarTower": {
+   "file": "Mathlib/Topology/Instances/RealVectorSpace.lean",
+   "module": "Mathlib.Topology.Instances.RealVectorSpace",
+   "line": 59,
+   "end": 61,
+   "start": 56,
+   "kind": "instance"
+  },
+  "Real.isTopologicalBasis_Ioo_rat": {
+   "file": "Mathlib/Topology/Instances/Real/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.Real.Lemmas",
+   "line": 34,
+   "end": 44,
+   "start": 34,
+   "kind": "theorem"
+  },
+  "Real.subfield_eq_of_closed": {
+   "file": "Mathlib/Topology/Instances/Real/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.Real.Lemmas",
+   "line": 81,
+   "end": 85,
+   "start": 81,
+   "kind": "theorem"
   },
   "RecursiveIn": {
    "file": "Mathlib/Computability/RecursiveIn.lean",
@@ -45769,6 +46700,30 @@
    "start": 105,
    "kind": "def"
   },
+  "Subgroup.dense_of_not_isolated_one": {
+   "file": "Mathlib/Topology/Algebra/Order/Archimedean.lean",
+   "module": "Mathlib.Topology.Algebra.Order.Archimedean",
+   "line": 50,
+   "end": 61,
+   "start": 44,
+   "kind": "theorem"
+  },
+  "Subgroup.dense_or_isCyclic": {
+   "file": "Mathlib/Topology/Algebra/Order/ArchimedeanDiscrete.lean",
+   "module": "Mathlib.Topology.Algebra.Order.ArchimedeanDiscrete",
+   "line": 67,
+   "end": 71,
+   "start": 62,
+   "kind": "theorem"
+  },
+  "Subgroup.dense_xor_isCyclic": {
+   "file": "Mathlib/Topology/Algebra/Order/ArchimedeanDiscrete.lean",
+   "module": "Mathlib.Topology.Algebra.Order.ArchimedeanDiscrete",
+   "line": 86,
+   "end": 94,
+   "start": 76,
+   "kind": "theorem"
+  },
   "Subgroup.discreteTopology_iff_of_finiteIndex": {
    "file": "Mathlib/Topology/Algebra/IsUniformGroup/DiscreteSubgroup.lean",
    "module": "Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup",
@@ -45807,6 +46762,14 @@
    "line": 299,
    "end": 301,
    "start": 298,
+   "kind": "lemma"
+  },
+  "Subgroup.isCyclic_iff_discreteTopology": {
+   "file": "Mathlib/Topology/Algebra/Order/ArchimedeanDiscrete.lean",
+   "module": "Mathlib.Topology.Algebra.Order.ArchimedeanDiscrete",
+   "line": 111,
+   "end": 119,
+   "start": 107,
    "kind": "lemma"
   },
   "Subgroup.isMulCommutative_topologicalClosure": {
@@ -54731,6 +55694,22 @@
    "start": 106,
    "kind": "lemma"
   },
+  "ZMod.toAddCircle": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Real",
+   "line": 64,
+   "end": 66,
+   "start": 63,
+   "kind": "def"
+  },
+  "ZMod.toAddCircle_injective": {
+   "file": "Mathlib/Topology/Instances/AddCircle/Real.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.Real",
+   "line": 85,
+   "end": 90,
+   "start": 85,
+   "kind": "lemma"
+  },
   "ZeroAtInftyContinuousMap": {
    "file": "Mathlib/Topology/ContinuousMap/ZeroAtInfty.lean",
    "module": "Mathlib.Topology.ContinuousMap.ZeroAtInfty",
@@ -55749,6 +56728,22 @@
    "start": 250,
    "kind": "theorem"
   },
+  "closure_of_rat_image_lt": {
+   "file": "Mathlib/Topology/Instances/Real/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.Real.Lemmas",
+   "line": 112,
+   "end": 117,
+   "start": 112,
+   "kind": "theorem"
+  },
+  "closure_ordConnected_inter_rat": {
+   "file": "Mathlib/Topology/Instances/Real/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.Real.Lemmas",
+   "line": 97,
+   "end": 110,
+   "start": 97,
+   "kind": "theorem"
+  },
   "closure_pi_set": {
    "file": "Mathlib/Topology/NhdsWithin.lean",
    "module": "Mathlib.Topology.NhdsWithin",
@@ -55779,6 +56774,14 @@
    "line": 361,
    "end": 376,
    "start": 361,
+   "kind": "theorem"
+  },
+  "closure_submonoidClosure_eq_closure_subgroupClosure": {
+   "file": "Mathlib/Topology/Algebra/Group/SubmonoidClosure.lean",
+   "module": "Mathlib.Topology.Algebra.Group.SubmonoidClosure",
+   "line": 118,
+   "end": 120,
+   "start": 117,
    "kind": "theorem"
   },
   "closure_subtype": {
@@ -56400,6 +57403,14 @@
    "start": 838,
    "kind": "theorem"
   },
+  "continuousAt_sign_of_ne_zero": {
+   "file": "Mathlib/Topology/Instances/Sign.lean",
+   "module": "Mathlib.Topology.Instances.Sign",
+   "line": 52,
+   "end": 55,
+   "start": 52,
+   "kind": "theorem"
+  },
   "continuousLinearMapOfTendsto": {
    "file": "Mathlib/Analysis/LocallyConvex/Barrelled.lean",
    "module": "Mathlib.Analysis.LocallyConvex.Barrelled",
@@ -56543,6 +57554,14 @@
    "end": 252,
    "start": 251,
    "kind": "lemma"
+  },
+  "continuous_edist": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 627,
+   "end": 635,
+   "start": 627,
+   "kind": "theorem"
   },
   "continuous_finprod": {
    "file": "Mathlib/Topology/Algebra/Monoid.lean",
@@ -56768,6 +57787,14 @@
    "start": 350,
    "kind": "theorem"
   },
+  "continuous_of_le_add_edist": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 618,
+   "end": 625,
+   "start": 618,
+   "kind": "theorem"
+  },
   "continuous_pi_iff": {
    "file": "Mathlib/Topology/Constructions.lean",
    "module": "Mathlib.Topology.Constructions",
@@ -56981,6 +58008,22 @@
    "line": 349,
    "end": 353,
    "start": 347,
+   "kind": "theorem"
+  },
+  "denseRange_zpow_iff_pow": {
+   "file": "Mathlib/Topology/Algebra/Group/SubmonoidClosure.lean",
+   "module": "Mathlib.Topology.Algebra.Group.SubmonoidClosure",
+   "line": 100,
+   "end": 102,
+   "start": 99,
+   "kind": "theorem"
+  },
+  "dense_addSubgroupClosure_pair_iff": {
+   "file": "Mathlib/Topology/Instances/AddCircle/DenseSubgroup.lean",
+   "module": "Mathlib.Topology.Instances.AddCircle.DenseSubgroup",
+   "line": 32,
+   "end": 53,
+   "start": 27,
    "kind": "theorem"
   },
   "dense_biInter_of_Gδ": {
@@ -57277,6 +58320,14 @@
    "line": 386,
    "end": 390,
    "start": 384,
+   "kind": "theorem"
+  },
+  "discreteTopology_iff_orderTopology_of_pred_succ": {
+   "file": "Mathlib/Topology/Instances/Discrete.lean",
+   "module": "Mathlib.Topology.Instances.Discrete",
+   "line": 50,
+   "end": 53,
+   "start": 50,
    "kind": "theorem"
   },
   "discreteTopology_of_noAccPts": {
@@ -61003,6 +62054,14 @@
    "start": 349,
    "kind": "theorem"
   },
+  "lipschitzOnWith_closure_iff": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 685,
+   "end": 688,
+   "start": 685,
+   "kind": "lemma"
+  },
   "lipschitzWith_iff_dist_le_mul": {
    "file": "Mathlib/Topology/MetricSpace/Lipschitz.lean",
    "module": "Mathlib.Topology.MetricSpace.Lipschitz",
@@ -61266,6 +62325,22 @@
    "start": 186,
    "kind": "theorem"
   },
+  "mapClusterPt_atTop_pow_iff_mem_topologicalClosure_zpowers": {
+   "file": "Mathlib/Topology/Algebra/Group/SubmonoidClosure.lean",
+   "module": "Mathlib.Topology.Algebra.Group.SubmonoidClosure",
+   "line": 84,
+   "end": 86,
+   "start": 83,
+   "kind": "theorem"
+  },
+  "mapClusterPt_atTop_pow_tfae": {
+   "file": "Mathlib/Topology/Algebra/Group/SubmonoidClosure.lean",
+   "module": "Mathlib.Topology.Algebra.Group.SubmonoidClosure",
+   "line": 65,
+   "end": 81,
+   "start": 64,
+   "kind": "theorem"
+  },
   "mapClusterPt_iff_frequently": {
    "file": "Mathlib/Topology/ClusterPt.lean",
    "module": "Mathlib.Topology.ClusterPt",
@@ -61304,6 +62379,14 @@
    "line": 59,
    "end": 59,
    "start": 58,
+   "kind": "theorem"
+  },
+  "map_real_smul": {
+   "file": "Mathlib/Topology/Instances/RealVectorSpace.lean",
+   "module": "Mathlib.Topology.Instances.RealVectorSpace",
+   "line": 28,
+   "end": 33,
+   "start": 27,
    "kind": "theorem"
   },
   "maximal_orthonormal_iff_orthogonalComplement_eq_bot": {
@@ -61561,6 +62644,14 @@
    "end": 421,
    "start": 398,
    "kind": "theorem"
+  },
+  "metricSpaceEMetricBall": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 574,
+   "end": 575,
+   "start": 571,
+   "kind": "def"
   },
   "metricSpacePi": {
    "file": "Mathlib/Topology/MetricSpace/Basic.lean",
@@ -61843,6 +62934,14 @@
    "line": 346,
    "end": 347,
    "start": 345,
+   "kind": "theorem"
+  },
+  "nhds_eq_nhds_emetric_ball": {
+   "file": "Mathlib/Topology/Instances/ENNReal/Lemmas.lean",
+   "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+   "line": 577,
+   "end": 579,
+   "start": 577,
    "kind": "theorem"
   },
   "nhds_eq_order": {
@@ -64101,6 +65200,14 @@
    "end": 471,
    "start": 471,
    "kind": "lemma"
+  },
+  "topologicalClosure_subgroupClosure_toSubmonoid": {
+   "file": "Mathlib/Topology/Algebra/Group/SubmonoidClosure.lean",
+   "module": "Mathlib.Topology.Algebra.Group.SubmonoidClosure",
+   "line": 105,
+   "end": 115,
+   "start": 104,
+   "kind": "theorem"
   },
   "topologicalKrullDim": {
    "file": "Mathlib/Topology/KrullDimension.lean",

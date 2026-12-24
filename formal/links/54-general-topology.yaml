@@ -6756,3 +6756,12 @@ thm:locally-finite-pushforward:
     match: partial
     note: The first claim of item (2), for prespectral spaces.
     checked: 2026-12-23
+
+ex:order-topology:
+  - decl: [LinearOrder.bot_topologicalSpace_eq_preorderTopology, discreteTopology_iff_orderTopology_of_pred_succ]
+    match: partial
+    note: >-
+      A general form of the second claim of item (1): on a linearly ordered set in which every element
+      has an immediate successor and an immediate predecessor, unless it is the greatest or the least
+      element, the order topology is discrete.
+    checked: 2026-12-23
