@@ -26,7 +26,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 93 | 93 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9060 | 198 | 0 | 9258 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 9109 | 198 | 0 | 9307 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -365,29 +365,48 @@ group.
 | `BoundedOrder` | Mathlib | class | `Mathlib/Order/BoundedOrder/Basic.lean`, line 268 | `def:lattice` | Mathlib |  |
 | `BoundedSpace` | Mathlib | class | `Mathlib/Topology/Bornology/Basic.lean`, line 282 | `def:bornology` | Mathlib |  |
 | `BoundedSub` | Mathlib | class | `Mathlib/Topology/Bornology/BoundedOperation.lean`, line 39 | `def:bornological-group` | Mathlib |  |
+| `Bundle.ContinuousAlternatingMap.instVectorBundle` | Mathlib | instance | `Mathlib/Topology/VectorBundle/ContinuousAlternatingMap.lean`, line 307 | `prop:bundle-of-alternating-maps` | Mathlib |  |
+| `Bundle.ContinuousAlternatingMap.vectorPrebundle` | Mathlib | def | `Mathlib/Topology/VectorBundle/ContinuousAlternatingMap.lean`, line 262 | `prop:bundle-of-alternating-maps` | Mathlib |  |
+| `Bundle.ContinuousLinearMap.topologicalSpaceTotalSpace` | Mathlib | instance | `Mathlib/Topology/VectorBundle/Hom.lean`, line 216 | `def:dual-vector-bundle` | Mathlib |  |
+| `Bundle.ContinuousLinearMap.vectorBundle` | Mathlib | instance | `Mathlib/Topology/VectorBundle/Hom.lean`, line 226 | `def:dual-vector-bundle`, `thm:bundle-of-linear-maps` | Mathlib |  |
+| `Bundle.ContinuousLinearMap.vectorPrebundle` | Mathlib | def | `Mathlib/Topology/VectorBundle/Hom.lean`, line 177 | `thm:bundle-of-linear-maps` | Mathlib |  |
+| `Bundle.ContinuousRiemannianMetric` | Mathlib | structure | `Mathlib/Topology/VectorBundle/Riemannian.lean`, line 469 | `def:riemannian-metric-vector-bundle` | Mathlib |  |
+| `Bundle.Pretrivialization.continuousAlternatingMapCoordChange_apply` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/ContinuousAlternatingMap.lean`, line 222 | `prop:bundle-of-alternating-maps` | Mathlib |  |
+| `Bundle.Pretrivialization.continuousLinearMapCoordChange_apply` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/Hom.lean`, line 149 | `thm:bundle-of-linear-maps` | Mathlib |  |
 | `Bundle.Pullback` | Mathlib | def | `Mathlib/Data/Bundle.lean`, line 124 | `def:pullback-bundle` | Mathlib |  |
 | `Bundle.Pullback.lift` | Mathlib | def | `Mathlib/Data/Bundle.lean`, line 139 | `def:pullback-bundle` | Mathlib |  |
+| `Bundle.Trivial.vectorBundle` | Mathlib | instance | `Mathlib/Topology/VectorBundle/Constructions.lean`, line 56 | `def:vector-bundle` | Mathlib |  |
 | `Bundle.Trivialization` | Mathlib | structure | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 377 | `def:local-trivialisation` | Mathlib |  |
+| `Bundle.Trivialization.IsLinear` | Mathlib | class | `Mathlib/Topology/VectorBundle/Basic.lean`, line 166 | `def:vector-bundle` | Mathlib |  |
+| `Bundle.Trivialization.coe_coordChangeL'` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/Basic.lean`, line 300 | `prop:linear-coordinate-changes` | Mathlib |  |
 | `Bundle.Trivialization.compHomeomorph` | Mathlib | def | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 614 | `prop:products-of-fibre-bundles` | Mathlib |  |
 | `Bundle.Trivialization.continuousAt_of_comp_right` | Mathlib | theorem | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 637 | `prop:fibre-bundle-continuity` | Mathlib |  |
+| `Bundle.Trivialization.continuousLinearEquivAt` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 450 | `prop:vector-bundle-fibres` | Mathlib |  |
 | `Bundle.Trivialization.continuous_coordChange` | Mathlib | theorem | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 784 | `prop:coordinate-changes` | Mathlib |  |
+| `Bundle.Trivialization.continuous_zeroSection` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/Basic.lean`, line 498 | `prop:vector-bundle-fibres` | Mathlib |  |
 | `Bundle.Trivialization.coordChange` | Mathlib | def | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 754 | `prop:coordinate-changes` | Mathlib |  |
 | `Bundle.Trivialization.coordChangeHomeomorph` | Mathlib | def | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 795 | `prop:coordinate-changes` | Mathlib |  |
+| `Bundle.Trivialization.coordChangeL` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 271 | `prop:linear-coordinate-changes` | Mathlib |  |
+| `Bundle.Trivialization.coordChangeL_prod` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/Constructions.lean`, line 113 | `prop:direct-sums-vector-bundles` | Mathlib |  |
 | `Bundle.Trivialization.coordChange_apply_snd` | Mathlib | theorem | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 766 | `prop:coordinate-changes` | Mathlib |  |
 | `Bundle.Trivialization.coordChange_coordChange` | Mathlib | theorem | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 778 | `prop:coordinate-changes` | Mathlib |  |
 | `Bundle.Trivialization.coordChange_same` | Mathlib | theorem | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 774 | `prop:coordinate-changes` | Mathlib |  |
 | `Bundle.Trivialization.disjointUnion` | Mathlib | def | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 936 | `lem:gluing-trivialisations` | Mathlib |  |
 | `Bundle.Trivialization.homeomorphComp` | Mathlib | def | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 626 | `prop:products-of-fibre-bundles` | Mathlib |  |
+| `Bundle.Trivialization.mk_coordChangeL` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/Basic.lean`, line 317 | `prop:linear-coordinate-changes` | Mathlib |  |
 | `Bundle.Trivialization.piecewise` | Mathlib | def | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 890 | `lem:gluing-trivialisations` | Mathlib |  |
 | `Bundle.Trivialization.piecewiseLe` | Mathlib | def | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 924 | `lem:gluing-trivialisations` | Mathlib |  |
 | `Bundle.Trivialization.preimageSingletonHomeomorph` | Mathlib | def | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 581 | `prop:fibre-bundle-projection` | Mathlib |  |
 | `Bundle.Trivialization.prod` | Mathlib | def | `Mathlib/Topology/FiberBundle/Constructions.lean`, line 195 | `prop:products-of-fibre-bundles` | Mathlib |  |
+| `Bundle.Trivialization.prod.isLinear` | Mathlib | instance | `Mathlib/Topology/VectorBundle/Constructions.lean`, line 108 | `prop:direct-sums-vector-bundles` | Mathlib |  |
 | `Bundle.Trivialization.pullback` | Mathlib | def | `Mathlib/Topology/FiberBundle/Constructions.lean`, line 304 | `prop:pullback-bundles` | Mathlib |  |
+| `Bundle.Trivialization.pullback_linear` | Mathlib | instance | `Mathlib/Topology/VectorBundle/Constructions.lean`, line 201 | `prop:pullback-vector-bundles` | Mathlib |  |
 | `Bundle.Trivialization.restrOpen` | Mathlib | def | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 813 | `def:local-trivialisation` | Mathlib |  |
 | `Bundle.Trivialization.restrictPreimage` | Mathlib | def | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 838 | `prop:pullback-bundles` | Mathlib |  |
 | `Bundle.Trivialization.sourceHomeomorphBaseSetProd` | Mathlib | def | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 562 | `def:local-trivialisation` | Mathlib |  |
 | `Bundle.Trivialization.tendsto_nhds_iff` | Mathlib | theorem | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 520 | `prop:fibre-bundle-continuity` | Mathlib |  |
 | `Bundle.Trivialization.transFiberHomeomorph` | Mathlib | def | `Mathlib/Topology/FiberBundle/Trivialization.lean`, line 737 | `prop:products-of-fibre-bundles` | Mathlib |  |
+| `Bundle.zeroSection` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 354 | `prop:vector-bundle-fibres` | Mathlib |  |
 | `CStarAlgebra.nonneg_iff_eq_star_mul_self` | Mathlib | theorem | `Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Basic.lean`, line 375 | `prop:positive-spectrum` | Mathlib |  |
 | `CantorBendixson.isClosed_iteratedDerivedSet` | Mathlib | alias | `Mathlib/Topology/CantorBendixson.lean`, line 127 | `prop:cantor-bendixson-derivatives` | Mathlib |  |
 | `CantorBendixson.isClosed_perfectKernel` | Mathlib | alias | `Mathlib/Topology/CantorBendixson.lean`, line 194 | `thm:perfect-kernel` | Mathlib |  |
@@ -960,6 +979,9 @@ group.
 | `ContextFreeRule` | Mathlib | structure | `Mathlib/Computability/ContextFreeGrammar.lean`, line 46 | `def:context-free-grammar` | Mathlib |  |
 | `ContextFreeRule.rewrites_iff` | Mathlib | theorem | `Mathlib/Computability/ContextFreeGrammar.lean`, line 104 | `def:context-free-grammar` | Mathlib |  |
 | `Continuous` | Mathlib | structure | `Mathlib/Topology/Defs/Basic.lean`, line 158 | `def:continuous-map` | Mathlib |  |
+| `Continuous.clm_apply` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean`, line 471 | `lem:operator-norm-continuity` | Mathlib |  |
+| `Continuous.clm_bundle_apply` | Mathlib | lemma | `Mathlib/Topology/VectorBundle/Hom.lean`, line 453 | `thm:bundle-of-linear-maps` | Mathlib |  |
+| `Continuous.clm_comp` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean`, line 448 | `lem:operator-norm-continuity` | Mathlib |  |
 | `Continuous.codRestrict` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 557 | `prop:subspace-maps` | Mathlib |  |
 | `Continuous.comp` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 115 | `prop:continuous-composition` | Mathlib |  |
 | `Continuous.connectedComponentsLift` | Mathlib | def | `Mathlib/Topology/Connected/TotallyDisconnected.lean`, line 262 | `thm:space-of-components` | Mathlib |  |
@@ -985,6 +1007,7 @@ group.
 | `Continuous.image_derivedSet` | Mathlib | theorem | `Mathlib/Topology/DerivedSet.lean`, line 58 | `prop:derived-sets` | Mathlib |  |
 | `Continuous.image_pathComponent_subset` | Mathlib | theorem | `Mathlib/Topology/Connected/PathConnected.lean`, line 314 | `prop:path-components` | Mathlib |  |
 | `Continuous.inf` | Mathlib | theorem | `Mathlib/Topology/Order/Lattice.lean`, line 78 | `prop:topological-lattice-constructions` | Mathlib |  |
+| `Continuous.inner_bundle` | Mathlib | lemma | `Mathlib/Topology/VectorBundle/Riemannian.lean`, line 129 | `prop:riemannian-metric-continuity` | Mathlib |  |
 | `Continuous.isClosedEmbedding` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 684 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `Continuous.isClosedMap` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 680 | `thm:compact-to-hausdorff` | Mathlib |  |
 | `Continuous.isClosed_graph` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 507 | `prop:coincidence-set` | Mathlib |  |
@@ -1014,12 +1037,14 @@ group.
 | `ContinuousAt.comp_lowerSemicontinuousAt_antitone` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 400 | `prop:semicontinuous-composition` | Mathlib |  |
 | `ContinuousAt.continuousWithinAt` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 337 | `prop:relative-continuity` | Mathlib |  |
 | `ContinuousAt.eventuallyEq_nhds_iff_eventuallyEq_nhdsNE` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 665 | `prop:coincidence-set` | Mathlib |  |
+| `ContinuousAt.inner_bundle` | Mathlib | lemma | `Mathlib/Topology/VectorBundle/Riemannian.lean`, line 112 | `prop:riemannian-metric-continuity` | Mathlib |  |
 | `ContinuousAt.ne_iff_eventually_ne` | Mathlib | theorem | `Mathlib/Topology/Separation/Hausdorff.lean`, line 645 | `prop:coincidence-set` | Mathlib |  |
 | `ContinuousAt.prodMap` | Mathlib | theorem | `Mathlib/Topology/Constructions/SumProd.lean`, line 363 | `prop:product-continuity` | Mathlib |  |
 | `ContinuousAt.tendsto` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 59 | `prop:continuity-at-point` | Mathlib |  |
 | `ContinuousConstSMul.secondCountableTopology` | Mathlib | theorem | `Mathlib/Topology/Algebra/ConstMulAction.lean`, line 658 | `prop:properly-discontinuous-quotient` | Mathlib |  |
 | `ContinuousInf` | Mathlib | class | `Mathlib/Topology/Order/Lattice.lean`, line 36 | `def:topological-lattice` | Mathlib |  |
-| `ContinuousLinearEquiv.ofBijective` | Mathlib | def | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 439 | `cor:inverse-mapping`, `prop:invertibility-criteria` | Mathlib |  |
+| `ContinuousLinearEquiv.isOpen` | Mathlib | theorem | `Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean`, line 543 | `lem:operator-norm-continuity` | Mathlib |  |
+| `ContinuousLinearEquiv.ofBijective` | Mathlib | def | `Mathlib/Analysis/Normed/Operator/Banach.lean`, line 439 | `cor:inverse-mapping`, `lem:operator-norm-continuity`, `prop:invertibility-criteria` | Mathlib |  |
 | `ContinuousLinearEquiv.toCompactConvergenceCLM` | Mathlib | def | `Mathlib/Analysis/LocallyConvex/Montel.lean`, line 104 | `prop:montel-compact-convergence` | Mathlib |  |
 | `ContinuousLinearMap.HasLeftInverse` | Mathlib | def | `Mathlib/Analysis/Normed/Module/ContinuousInverse.lean`, line 85 | `def:one-sided-inverse` | Mathlib |  |
 | `ContinuousLinearMap.HasLeftInverse.closedComplemented_range` | Mathlib | lemma | `Mathlib/Analysis/Normed/Module/ContinuousInverse.lean`, line 206 | `thm:left-inverse-complemented-range` | Mathlib |  |
@@ -3254,6 +3279,7 @@ group.
 | `IsConnected.preimage_of_isOpenMap` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 375 | `thm:connected-image` | Mathlib |  |
 | `IsConnected.prod` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 453 | `thm:products-connected-spaces` | Mathlib |  |
 | `IsConnected.subset_closure` | Mathlib | theorem | `Mathlib/Topology/Connected/Basic.lean`, line 277 | `prop:connected-closure` | Mathlib |  |
+| `IsContinuousRiemannianBundle` | Mathlib | class | `Mathlib/Topology/VectorBundle/Riemannian.lean`, line 61 | `def:riemannian-metric-vector-bundle` | Mathlib |  |
 | `IsCorner` | Mathlib | structure | `Mathlib/Combinatorics/Additive/Corner/Defs.lean`, line 40 | `def:corner` | Mathlib |  |
 | `IsCornerFree` | Mathlib | def | `Mathlib/Combinatorics/Additive/Corner/Defs.lean`, line 47 | `def:corner` | Mathlib |  |
 | `IsCornerFree.of_image` | Mathlib | lemma | `Mathlib/Combinatorics/Additive/Corner/Defs.lean`, line 82 | `prop:corner-free-freiman` | Mathlib |  |
@@ -7706,6 +7732,22 @@ group.
 | `UpperSemicontinuous` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 316 | `def:semicontinuous` | Mathlib |  |
 | `UpperSemicontinuousAt` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 310 | `def:semicontinuous` | Mathlib |  |
 | `UpperSemicontinuousOn` | Mathlib | abbrev | `Mathlib/Topology/Semicontinuity/Defs.lean`, line 304 | `def:semicontinuous` | Mathlib |  |
+| `VectorBundle` | Mathlib | class | `Mathlib/Topology/VectorBundle/Basic.lean`, line 376 | `def:vector-bundle` | Mathlib |  |
+| `VectorBundle.completeSpace` | Mathlib | lemma | `Mathlib/Topology/VectorBundle/Basic.lean`, line 544 | `prop:vector-bundle-fibres` | Mathlib |  |
+| `VectorBundle.continuousLinearEquivAt` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 539 | `prop:vector-bundle-fibres` | Mathlib |  |
+| `VectorBundle.finiteDimensional` | Mathlib | lemma | `Mathlib/Topology/VectorBundle/FiniteDimensional.lean`, line 31 | `prop:vector-bundle-fibres` | Mathlib |  |
+| `VectorBundle.finrank_eq` | Mathlib | lemma | `Mathlib/Topology/VectorBundle/FiniteDimensional.lean`, line 34 | `prop:vector-bundle-fibres` | Mathlib |  |
+| `VectorBundle.prod` | Mathlib | instance | `Mathlib/Topology/VectorBundle/Constructions.lean`, line 144 | `def:direct-sum-vector-bundles`, `prop:direct-sums-vector-bundles` | Mathlib |  |
+| `VectorBundle.pullback` | Mathlib | instance | `Mathlib/Topology/VectorBundle/Constructions.lean`, line 205 | `prop:pullback-vector-bundles` | Mathlib |  |
+| `VectorBundleCore` | Mathlib | structure | `Mathlib/Topology/VectorBundle/Basic.lean`, line 559 | `thm:vector-bundle-from-coordinate-changes` | Mathlib |  |
+| `VectorBundleCore.fiberBundle` | Mathlib | instance | `Mathlib/Topology/VectorBundle/Basic.lean`, line 743 | `thm:vector-bundle-from-coordinate-changes` | Mathlib |  |
+| `VectorBundleCore.localTriv` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 668 | `thm:vector-bundle-from-coordinate-changes` | Mathlib |  |
+| `VectorBundleCore.localTriv_coordChange_eq` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/Basic.lean`, line 711 | `thm:vector-bundle-from-coordinate-changes` | Mathlib |  |
+| `VectorBundleCore.vectorBundle` | Mathlib | instance | `Mathlib/Topology/VectorBundle/Basic.lean`, line 748 | `thm:vector-bundle-from-coordinate-changes` | Mathlib |  |
+| `VectorPrebundle` | Mathlib | structure | `Mathlib/Topology/VectorBundle/Basic.lean`, line 828 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
+| `VectorPrebundle.toFiberBundle` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 922 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
+| `VectorPrebundle.toVectorBundle` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/Basic.lean`, line 932 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
+| `VectorPrebundle.totalSpaceTopology` | Mathlib | def | `Mathlib/Topology/VectorBundle/Basic.lean`, line 886 | `thm:vector-bundle-from-trivialisations` | Mathlib |  |
 | `WeakBilin` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean`, line 66 | `def:dual-pair` | Mathlib |  |
 | `WeakBilin.locallyConvexSpace` | Mathlib | instance | `Mathlib/Analysis/LocallyConvex/WeakDual.lean`, line 232 | `prop:weak-topology` | Mathlib |  |
 | `WeakDual` | Mathlib | def | `Mathlib/Topology/Algebra/Module/Spaces/WeakDual.lean`, line 56 | `def:dual-pair`, `def:weak-star-topology` | Mathlib |  |
@@ -8108,8 +8150,10 @@ group.
 | `constructibleTopology` | Mathlib | def | `Mathlib/Topology/Spectral/ConstructibleTopology.lean`, line 43 | `def:constructible-topology` | Mathlib |  |
 | `constructibleTopologySubbasis` | Mathlib | def | `Mathlib/Topology/Spectral/ConstructibleTopology.lean`, line 37 | `def:constructible-topology` | Mathlib |  |
 | `constructibleTopology_eq_generateFrom_isConstructible` | Mathlib | lemma | `Mathlib/Topology/Spectral/ConstructibleTopology.lean`, line 138 | `prop:constructible-topology` | Mathlib |  |
+| `contDiffAt_map_inverse` | Mathlib | theorem | `Mathlib/Analysis/Calculus/ContDiff/Operations.lean`, line 851 | `lem:operator-norm-continuity` | Mathlib |  |
 | `continuousAt_const` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 159 | `prop:continuous-composition` | Mathlib |  |
 | `continuousAt_def` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 63 | `def:continuous-map` | Mathlib |  |
+| `continuousAt_hom_bundle` | Mathlib | theorem | `Mathlib/Topology/VectorBundle/Hom.lean`, line 297 | `thm:bundle-of-linear-maps` | Mathlib |  |
 | `continuousAt_id` | Mathlib | theorem | `Mathlib/Topology/Continuous.lean`, line 174 | `prop:continuous-composition` | Mathlib |  |
 | `continuousAt_iff_lower_upperSemicontinuousAt` | Mathlib | theorem | `Mathlib/Topology/Semicontinuity/Basic.lean`, line 1280 | `prop:semicontinuity-criteria` | Mathlib |  |
 | `continuousAt_iff_ultrafilter` | Mathlib | theorem | `Mathlib/Topology/Ultrafilter.lean`, line 55 | `prop:continuity-at-point` | Mathlib |  |
@@ -8128,6 +8172,7 @@ group.
 | `continuousWithinAt_iff_continuousAt` | Mathlib | theorem | `Mathlib/Topology/ContinuousOn.lean`, line 341 | `prop:relative-continuity` | Mathlib |  |
 | `continuous_apply` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 799 | `prop:product-continuity` | Mathlib |  |
 | `continuous_bot` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 862 | `prop:continuity-comparison` | Mathlib |  |
+| `continuous_clm_apply` | Mathlib | theorem | `Mathlib/Analysis/Normed/Module/FiniteDimension.lean`, line 537 | `lem:operator-norm-continuity` | Mathlib |  |
 | `continuous_coinduced_dom` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 789 | `prop:final-topologies` | Mathlib |  |
 | `continuous_coinduced_rng` | Mathlib | theorem | `Mathlib/Topology/Order.lean`, line 785 | `prop:final-topologies` | Mathlib |  |
 | `continuous_congr_of_inseparable` | Mathlib | theorem | `Mathlib/Topology/Inseparable.lean`, line 807 | `prop:inseparable-points` | Mathlib |  |
@@ -8264,6 +8309,10 @@ group.
 | `eulerFunction` | Mathlib | def | `Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean`, line 88 | `thm:pentagonal-number-theorem-analytic` | Mathlib |  |
 | `eulerFunction_eq_tprod` | Mathlib | theorem | `Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.lean`, line 134 | `thm:pentagonal-number-theorem-analytic` | Mathlib |  |
 | `eventually_mem_nhds_iff` | Mathlib | theorem | `Mathlib/Topology/Neighborhoods.lean`, line 143 | `prop:neighbourhood-axioms` | Mathlib |  |
+| `eventually_norm_symmL_trivializationAt_comp_self_lt` | Mathlib | lemma | `Mathlib/Topology/VectorBundle/Riemannian.lean`, line 244 | `prop:riemannian-metric-comparison` | Mathlib |  |
+| `eventually_norm_symmL_trivializationAt_lt` | Mathlib | lemma | `Mathlib/Topology/VectorBundle/Riemannian.lean`, line 329 | `prop:riemannian-metric-comparison` | Mathlib |  |
+| `eventually_norm_symmL_trivializationAt_self_comp_lt` | Mathlib | lemma | `Mathlib/Topology/VectorBundle/Riemannian.lean`, line 140 | `prop:riemannian-metric-comparison` | Mathlib |  |
+| `eventually_norm_trivializationAt_lt` | Mathlib | lemma | `Mathlib/Topology/VectorBundle/Riemannian.lean`, line 224 | `prop:riemannian-metric-comparison` | Mathlib |  |
 | `eventually_residual` | Mathlib | theorem | `Mathlib/Topology/Baire/Lemmas.lean`, line 187 | `prop:baire-comeagre` | Mathlib |  |
 | `eventually_residual_irrational` | Mathlib | theorem | `Mathlib/Topology/Instances/Irrational.lean`, line 55 | `prop:irrational-numbers-gdelta` | Mathlib |  |
 | `eventually_uniformity_iterate_comp_subset` | Mathlib | theorem | `Mathlib/Topology/UniformSpace/Basic.lean`, line 91 | `prop:entourage-bases` | Mathlib |  |

@@ -1,5 +1,5 @@
 ---
-description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, the fundamental groupoid, loop spaces, H-spaces, the fundamental group of the circle, and fibre bundles."
+description: "Algebraic topology, the area 55-XX of MSC2020 in ModernMath, with the Borsuk–Ulam theorem, equivariant CW complexes, infinite loop spaces, homotopy equivalences, homotopy groups, CW complexes, the fundamental groupoid, loop spaces, H-spaces, the fundamental group of the circle, fibre bundles, and vector bundles."
 ---
 
 (sec-about-algebraic-topology)=
@@ -16,8 +16,10 @@ sub-area 55Qxx Homotopy groups, [homotopy groups and CW complexes](#sec-homotopy
 contractibility of the unitary group of a Hilbert space, [the fundamental groupoid](#sec-fundamental-groupoid) of a space,
 [the fundamental group](#sec-fundamental-group) with simply connected spaces, [loop spaces](#sec-loop-spaces) with the
 higher homotopy groups, and [the fundamental group of the circle](#sec-fundamental-group-circle) with winding numbers; and, in the sub-area 55Rxx Fiber spaces and
-bundles in algebraic topology, [fibre bundles](#sec-fibre-bundles) with their local trivialisations and coordinate changes and
-[their pullbacks, products, and construction from coordinate changes](#sec-fibre-bundle-constructions). Permanent tags assigned in this area begin
+bundles in algebraic topology, [fibre bundles](#sec-fibre-bundles) with their local trivialisations and coordinate changes,
+[their pullbacks, products, and construction from coordinate changes](#sec-fibre-bundle-constructions),
+[vector bundles](#sec-vector-bundles) with their homomorphisms and frames, and
+[direct sums, bundles of linear maps, and Riemannian metrics](#sec-vector-bundle-constructions). Permanent tags assigned in this area begin
 with X.
 
 Its pages are grouped by the sub-areas of MSC2020 that hold their primary

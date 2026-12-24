@@ -4534,6 +4534,111 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Bundle.ContinuousAlternatingMap.instVectorBundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/ContinuousAlternatingMap.lean",
+  "kind": "instance",
+  "line": 307,
+  "labels": [
+   "prop:bundle-of-alternating-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bundle.ContinuousAlternatingMap.vectorPrebundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/ContinuousAlternatingMap.lean",
+  "kind": "def",
+  "line": 262,
+  "labels": [
+   "prop:bundle-of-alternating-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bundle.ContinuousLinearMap.topologicalSpaceTotalSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Hom.lean",
+  "kind": "instance",
+  "line": 216,
+  "labels": [
+   "def:dual-vector-bundle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bundle.ContinuousLinearMap.vectorBundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Hom.lean",
+  "kind": "instance",
+  "line": 226,
+  "labels": [
+   "def:dual-vector-bundle",
+   "thm:bundle-of-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bundle.ContinuousLinearMap.vectorPrebundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Hom.lean",
+  "kind": "def",
+  "line": 177,
+  "labels": [
+   "thm:bundle-of-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bundle.ContinuousRiemannianMetric",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+  "kind": "structure",
+  "line": 469,
+  "labels": [
+   "def:riemannian-metric-vector-bundle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bundle.Pretrivialization.continuousAlternatingMapCoordChange_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/ContinuousAlternatingMap.lean",
+  "kind": "theorem",
+  "line": 222,
+  "labels": [
+   "prop:bundle-of-alternating-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bundle.Pretrivialization.continuousLinearMapCoordChange_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Hom.lean",
+  "kind": "theorem",
+  "line": 149,
+  "labels": [
+   "thm:bundle-of-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Bundle.Pullback",
   "source": "mathlib",
   "file": "Mathlib/Data/Bundle.lean",
@@ -4560,6 +4665,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Bundle.Trivial.vectorBundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Constructions.lean",
+  "kind": "instance",
+  "line": 56,
+  "labels": [
+   "def:vector-bundle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Bundle.Trivialization",
   "source": "mathlib",
   "file": "Mathlib/Topology/FiberBundle/Trivialization.lean",
@@ -4567,6 +4685,32 @@
   "line": 377,
   "labels": [
    "def:local-trivialisation"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bundle.Trivialization.IsLinear",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "class",
+  "line": 166,
+  "labels": [
+   "def:vector-bundle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bundle.Trivialization.coe_coordChangeL'",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "theorem",
+  "line": 300,
+  "labels": [
+   "prop:linear-coordinate-changes"
   ],
   "sha256": null,
   "group": 2,
@@ -4599,6 +4743,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Bundle.Trivialization.continuousLinearEquivAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "def",
+  "line": 450,
+  "labels": [
+   "prop:vector-bundle-fibres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Bundle.Trivialization.continuous_coordChange",
   "source": "mathlib",
   "file": "Mathlib/Topology/FiberBundle/Trivialization.lean",
@@ -4606,6 +4763,19 @@
   "line": 784,
   "labels": [
    "prop:coordinate-changes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bundle.Trivialization.continuous_zeroSection",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "theorem",
+  "line": 498,
+  "labels": [
+   "prop:vector-bundle-fibres"
   ],
   "sha256": null,
   "group": 2,
@@ -4632,6 +4802,32 @@
   "line": 795,
   "labels": [
    "prop:coordinate-changes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bundle.Trivialization.coordChangeL",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "def",
+  "line": 271,
+  "labels": [
+   "prop:linear-coordinate-changes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bundle.Trivialization.coordChangeL_prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Constructions.lean",
+  "kind": "theorem",
+  "line": 113,
+  "labels": [
+   "prop:direct-sums-vector-bundles"
   ],
   "sha256": null,
   "group": 2,
@@ -4703,6 +4899,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Bundle.Trivialization.mk_coordChangeL",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "theorem",
+  "line": 317,
+  "labels": [
+   "prop:linear-coordinate-changes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Bundle.Trivialization.piecewise",
   "source": "mathlib",
   "file": "Mathlib/Topology/FiberBundle/Trivialization.lean",
@@ -4755,6 +4964,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Bundle.Trivialization.prod.isLinear",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Constructions.lean",
+  "kind": "instance",
+  "line": 108,
+  "labels": [
+   "prop:direct-sums-vector-bundles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Bundle.Trivialization.pullback",
   "source": "mathlib",
   "file": "Mathlib/Topology/FiberBundle/Constructions.lean",
@@ -4762,6 +4984,19 @@
   "line": 304,
   "labels": [
    "prop:pullback-bundles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bundle.Trivialization.pullback_linear",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Constructions.lean",
+  "kind": "instance",
+  "line": 201,
+  "labels": [
+   "prop:pullback-vector-bundles"
   ],
   "sha256": null,
   "group": 2,
@@ -4827,6 +5062,19 @@
   "line": 737,
   "labels": [
    "prop:products-of-fibre-bundles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Bundle.zeroSection",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "def",
+  "line": 354,
+  "labels": [
+   "prop:vector-bundle-fibres"
   ],
   "sha256": null,
   "group": 2,
@@ -12292,6 +12540,45 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Continuous.clm_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
+  "kind": "theorem",
+  "line": 471,
+  "labels": [
+   "lem:operator-norm-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.clm_bundle_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Hom.lean",
+  "kind": "lemma",
+  "line": 453,
+  "labels": [
+   "thm:bundle-of-linear-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.clm_comp",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
+  "kind": "theorem",
+  "line": 448,
+  "labels": [
+   "lem:operator-norm-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Continuous.codRestrict",
   "source": "mathlib",
   "file": "Mathlib/Topology/Constructions.lean",
@@ -12611,6 +12898,19 @@
   "line": 78,
   "labels": [
    "prop:topological-lattice-constructions"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "Continuous.inner_bundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+  "kind": "lemma",
+  "line": 129,
+  "labels": [
+   "prop:riemannian-metric-continuity"
   ],
   "sha256": null,
   "group": 2,
@@ -12995,6 +13295,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousAt.inner_bundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+  "kind": "lemma",
+  "line": 112,
+  "labels": [
+   "prop:riemannian-metric-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousAt.ne_iff_eventually_ne",
   "source": "mathlib",
   "file": "Mathlib/Topology/Separation/Hausdorff.lean",
@@ -13060,6 +13373,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "ContinuousLinearEquiv.isOpen",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.lean",
+  "kind": "theorem",
+  "line": 543,
+  "labels": [
+   "lem:operator-norm-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "ContinuousLinearEquiv.ofBijective",
   "source": "mathlib",
   "file": "Mathlib/Analysis/Normed/Operator/Banach.lean",
@@ -13067,6 +13393,7 @@
   "line": 439,
   "labels": [
    "cor:inverse-mapping",
+   "lem:operator-norm-continuity",
    "prop:invertibility-criteria"
   ],
   "sha256": null,
@@ -42233,6 +42560,19 @@
   "line": 277,
   "labels": [
    "prop:connected-closure"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "IsContinuousRiemannianBundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+  "kind": "class",
+  "line": 61,
+  "labels": [
+   "def:riemannian-metric-vector-bundle"
   ],
   "sha256": null,
   "group": 2,
@@ -100451,6 +100791,215 @@
   "review": "Mathlib"
  },
  {
+  "decl": "VectorBundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "class",
+  "line": 376,
+  "labels": [
+   "def:vector-bundle"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorBundle.completeSpace",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "lemma",
+  "line": 544,
+  "labels": [
+   "prop:vector-bundle-fibres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorBundle.continuousLinearEquivAt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "def",
+  "line": 539,
+  "labels": [
+   "prop:vector-bundle-fibres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorBundle.finiteDimensional",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/FiniteDimensional.lean",
+  "kind": "lemma",
+  "line": 31,
+  "labels": [
+   "prop:vector-bundle-fibres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorBundle.finrank_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/FiniteDimensional.lean",
+  "kind": "lemma",
+  "line": 34,
+  "labels": [
+   "prop:vector-bundle-fibres"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorBundle.prod",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Constructions.lean",
+  "kind": "instance",
+  "line": 144,
+  "labels": [
+   "def:direct-sum-vector-bundles",
+   "prop:direct-sums-vector-bundles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorBundle.pullback",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Constructions.lean",
+  "kind": "instance",
+  "line": 205,
+  "labels": [
+   "prop:pullback-vector-bundles"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorBundleCore",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "structure",
+  "line": 559,
+  "labels": [
+   "thm:vector-bundle-from-coordinate-changes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorBundleCore.fiberBundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "instance",
+  "line": 743,
+  "labels": [
+   "thm:vector-bundle-from-coordinate-changes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorBundleCore.localTriv",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "def",
+  "line": 668,
+  "labels": [
+   "thm:vector-bundle-from-coordinate-changes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorBundleCore.localTriv_coordChange_eq",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "theorem",
+  "line": 711,
+  "labels": [
+   "thm:vector-bundle-from-coordinate-changes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorBundleCore.vectorBundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "instance",
+  "line": 748,
+  "labels": [
+   "thm:vector-bundle-from-coordinate-changes"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorPrebundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "structure",
+  "line": 828,
+  "labels": [
+   "thm:vector-bundle-from-trivialisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorPrebundle.toFiberBundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "def",
+  "line": 922,
+  "labels": [
+   "thm:vector-bundle-from-trivialisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorPrebundle.toVectorBundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "theorem",
+  "line": 932,
+  "labels": [
+   "thm:vector-bundle-from-trivialisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "VectorPrebundle.totalSpaceTopology",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Basic.lean",
+  "kind": "def",
+  "line": 886,
+  "labels": [
+   "thm:vector-bundle-from-trivialisations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "WeakBilin",
   "source": "mathlib",
   "file": "Mathlib/Topology/Algebra/Module/Spaces/WeakBilin.lean",
@@ -105719,6 +106268,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "contDiffAt_map_inverse",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Calculus/ContDiff/Operations.lean",
+  "kind": "theorem",
+  "line": 851,
+  "labels": [
+   "lem:operator-norm-continuity"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "continuousAt_const",
   "source": "mathlib",
   "file": "Mathlib/Topology/Continuous.lean",
@@ -105739,6 +106301,19 @@
   "line": 63,
   "labels": [
    "def:continuous-map"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuousAt_hom_bundle",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Hom.lean",
+  "kind": "theorem",
+  "line": 297,
+  "labels": [
+   "thm:bundle-of-linear-maps"
   ],
   "sha256": null,
   "group": 2,
@@ -105973,6 +106548,19 @@
   "line": 862,
   "labels": [
    "prop:continuity-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "continuous_clm_apply",
+  "source": "mathlib",
+  "file": "Mathlib/Analysis/Normed/Module/FiniteDimension.lean",
+  "kind": "theorem",
+  "line": 537,
+  "labels": [
+   "lem:operator-norm-continuity"
   ],
   "sha256": null,
   "group": 2,
@@ -107745,6 +108333,58 @@
   "line": 143,
   "labels": [
    "prop:neighbourhood-axioms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eventually_norm_symmL_trivializationAt_comp_self_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+  "kind": "lemma",
+  "line": 244,
+  "labels": [
+   "prop:riemannian-metric-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eventually_norm_symmL_trivializationAt_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+  "kind": "lemma",
+  "line": 329,
+  "labels": [
+   "prop:riemannian-metric-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eventually_norm_symmL_trivializationAt_self_comp_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+  "kind": "lemma",
+  "line": 140,
+  "labels": [
+   "prop:riemannian-metric-comparison"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "eventually_norm_trivializationAt_lt",
+  "source": "mathlib",
+  "file": "Mathlib/Topology/VectorBundle/Riemannian.lean",
+  "kind": "lemma",
+  "line": 224,
+  "labels": [
+   "prop:riemannian-metric-comparison"
   ],
   "sha256": null,
   "group": 2,
